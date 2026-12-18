@@ -625,7 +625,7 @@ And of course, God knows what they're talking about. It had very little to do wi
 [01:03:58] Art Bell:  
 All right, doctor, hold on. Traffic comes to a standstill. Imagine, 300, 350 miles an hour through the air, instead of bumper to bumper on your way to work every morning, from the high desert in the middle of the night. This is Coast to Coast AM.
 
-[01:05:12] Ross Mitchell:  
+[01:05:12] Ross Mitchell (recording):  
 Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:05:50] Art Bell:  
@@ -859,7 +859,7 @@ That's just great.
 [01:25:05] Art Bell:  
 Good, because it is fascinating. Oh gosh, is it fascinating? Thing is, folks, it's really happening. And again, if you want to see the model M400, go to `coasttocoastam.com`. Click right there on my guest's website. You'll be looking right at the vehicle itself, the Skycar. If you've got questions, we've got Dr. Paul Moller, and we'll-
 
-[01:26:14] Ross Mitchell:  
+[01:26:14] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:27:12] Art Bell:  
@@ -2284,7 +2284,7 @@ But it does seem that it does make the transition for those people who do this.
 [02:51:07] Art Bell:  
 That is, Nemo, we're at a break point here. So rest your wings and whatever. We'll be right back. Nemo is a vampire, a real vampire. You can see his website. We've got a link to his website. You have to admit, you have to admit, as you listen to him, that he's very serious with a good humor. I might add about what he says he is, and that's a vampire from the high desert. I'm another creature of the night. My name is Art Bell. Be right back.
 
-[02:52:40] Ross Mitchell:  
+[02:52:40] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:53:49] Art Bell:  
