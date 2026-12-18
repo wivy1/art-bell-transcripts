@@ -1321,13 +1321,13 @@ Well, what do you want to know about Hale-Bopp? I mean, you know, it's gonna it'
 [01:19:13] Caller 11 (Aaron):  
 Yeah, I think it's heading for Central California, or is
 
-[01:19:16] Art Bell:  
+[01:19:16] Caller 11 (Aaron):  
 That
 
 [01:19:16] Caller 11 (Aaron):  
 Southern California?
 
-[01:19:17] Art Bell:  
+[01:19:17] Caller 11 (Aaron):  
 What
 
 [01:19:18] Caller 11 (Aaron):  
