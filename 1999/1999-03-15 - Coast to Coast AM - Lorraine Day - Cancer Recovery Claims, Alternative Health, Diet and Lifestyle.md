@@ -523,7 +523,7 @@ Oh, they'll be eating with key lime juice.
 [00:38:58] Art Bell:  
 Yes. All right. Thank you. We're going to break here at the top of the hour, and when we come back, a really, really remarkable woman named Dr. Lorraine Day. She worked at one of the largest hospitals in San Francisco. Well, actually, her entire story is incredible, and I'll let her tell it. That's coming up next. I'm Art Bell. This is Coast to Coast AM.
 
-[00:40:13] Ross Mitchell:  
+[00:40:13] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:40:56] Art Bell:  
@@ -870,7 +870,7 @@ I got the stress out of my life. And in fact, this was a very important thing. I
 [01:17:14] Art Bell:  
 All right, doctor, hold on. We'll get right back to you after the top of the hour. My guest is Dr. Lorraine Day, and if you doubt what she's saying, go to the website, go down to her name, and look at the photographs and gasp. I'm Art Bell. We'll be right back.
 
-[01:18:44] Ross Mitchell:  
+[01:18:44] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:19:54] Art Bell:  
@@ -1098,7 +1098,7 @@ And your adrenal glands pour out all sorts of immune suppressing hormones.
 [01:35:13] Art Bell:  
 Oh no, you're absolutely right. I know you're right. Hold on, doctor. We'll be right back. She is so right. Anger does all of that to you and more. I know she's right, but I also know that I'm doing all the wrong stuff, and I mean all the wrong stuff. The opposite of almost everything. The only place I got any points at all was sugar, and I don't think that's gonna save me. We'll be right back. I'm Art Bell.
 
-[01:35:59] Ross Mitchell:  
+[01:35:59] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:37:14] Art Bell:  
@@ -1404,7 +1404,7 @@ I am one satisfied woman.
 [01:58:16] Art Bell:  
 You know we should save that tape and use it as a promo.
 
-[01:58:29] Ross Mitchell:  
+[01:58:29] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [01:59:44] Art Bell:  
@@ -2118,7 +2118,7 @@ Thank you.
 [02:39:47] Art Bell:  
 Take care. All right, there you have it. That's Doctor Lorraine Day. Agree, disagree? I don't know. Deep in your heart, you know she's right, even if you can't make the changes. And I'm probably in that category. You've got to know she's right. We'll be right back.
 
-[02:40:29] Ross Mitchell:  
+[02:40:29] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:41:23] Art Bell:  
@@ -2514,7 +2514,7 @@ Yeah.
 [02:58:38] Art Bell:  
 Okay, well that's one way to go, I guess. Sure. Public domain generally means something that is free for you to use. For example, in software. There is software that people write, and they allow it to go into the public domain, which means you don't have to pay anybody or request anybody's permission to use it. It is in the public domain, free to use. As you will, usually for you not to profit by, but free for you to use in the public domain. And then there are copyright questions regarding a lot of other materials. So there you have it. All right, we're going to break here at the bottom of the hour. And again, I remind you to get a copy if you would like a copy of this program, and I'm sure many of you would. I understand. The number is 1-800-917-4278. The program with Dr. Day would be a three-hour program. In this one, she just laid it all out. So, if I were you, I'd get a copy and send it to somebody you love, care about. 1-800-917-4278. We'll break here and be right back.
 
-[03:01:11] Ross Mitchell:  
+[03:01:11] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222 . From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [03:01:55] Art Bell:  
