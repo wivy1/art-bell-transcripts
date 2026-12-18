@@ -119,7 +119,7 @@ Well, I'll be damned. Congratulations to you, amazing! The name Phaedra, you get
 Oh wow!
 
 [00:25:43] Art Bell:  
-Coming your way, you get let's see a complimentary copy of Roswell: The Naked Truth Revealed, autographed by the Mark Easter, actually of Easter Films, and we're going to send you a KNYE T-shirt, autographed by myself and Ramona, and who knows what all. So-
+Coming your way, you get let's see a complimentary copy of Roswell: The Naked Truth Revealed, autographed by Mark Easter, actually of Easter Films, and we're going to send you a KNYE T-shirt, autographed by myself and Ramona, and who knows what all. So-
 
 [00:26:00] Caller 1 (Mark):  
 Fantastic!
@@ -2252,7 +2252,7 @@ I'm calling from Fairbanks, Alaska. But my question is, what part of the country
 We're in Utah.
 
 [02:45:47] Caller 11:  
-You're in Utah. Have you ever tried going into California to the gold camp country?
+You're in Utah. Have you ever tried going into California, into the gold camp country?
 
 [02:45:54] Barbara McBeath:  
 We have so many places that we want to go.
