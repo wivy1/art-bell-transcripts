@@ -1082,7 +1082,7 @@ And you're suggesting. I will say one thing about remote viewers. You brought th
 I mean, I found the
 
 [01:15:25] Art Bell:  
-Like we said the archaeological evidence, the ruins from past civilizations. Stay good and close to the phone for me. You yes well that's obvious. I mean now we know that is true that they have come and gone before, and roughly mathematically about when you're suggesting this thing is going to happen. How sure of this on a scale of one to ten? How sure are you that this information is legit and accurate, time wise, and in every other way?
+Like we said the archaeological evidence of the ruins from past civilizations. Stay good and close to the phone for me. You yes well that's obvious. I mean now we know that is true that they have come and gone before, and roughly mathematically about when you're suggesting this thing is going to happen. How sure of this on a scale of one to ten? How sure are you that this information is legit and accurate, time wise, and in every other way?
 
 [01:15:59] Mark Hazlewood:  
 I would have never written this book if I didn't know for sure. Okay, but that knowing is my knowing, and each person has to find their own individual knowing. The reason I wrote this book is because after poring through shelves of books with scant information about this Planet X and thousands of pages of websites that talk about Planet X, I suddenly developed the clarity of the simplicity of what is about to happen, and I thought to myself, no one out there yet, as far as I can see, has presented this in such a way, so where someone with no knowledge can look at all the angles of this very, very quickly.
