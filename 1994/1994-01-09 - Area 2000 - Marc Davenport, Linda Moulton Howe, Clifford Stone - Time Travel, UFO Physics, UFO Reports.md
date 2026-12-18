@@ -581,7 +581,7 @@ Thank you.
 [00:53:42] Art Bell:  
 Fabulous interview, Marc Davenport. We're talking about visitors from time, and we're talking about time. I'm Art Bell.
 
-[00:53:55] Unknown Speaker 2:  
+[00:53:55] Unknown Speaker 2 (recording):  
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas,
 
 [00:54:00] Unknown Speaker 3:  
@@ -832,7 +832,7 @@ Yeah, the lights go out. There is electricity flowing, but it's flowing very slu
 [01:19:18] Art Bell:  
 All right, hold that thought, Marc, for just a second while I ID the radio station.
 
-[01:19:27] Unknown Speaker 2:  
+[01:19:27] Unknown Speaker 2 (recording):  
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas
 
 [01:19:31] Art Bell:  
