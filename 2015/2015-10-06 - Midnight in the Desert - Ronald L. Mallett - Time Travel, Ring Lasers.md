@@ -143,7 +143,7 @@ Well, I don't know about rules, but the thing is, is that the reason why I said 
 [00:25:03] Art Bell:  
 Well, I mean, let's take an example. Let's say you did have the ability to travel in time, and you went back, and you had your dad go and see a heart specialist, and the heart attack he was going to have would be prevented. Then you would be changing something in this time stream without a doubt. Your dad would be living on. It would be a very, very different situation indeed, Professor. I'm. We're at a break point, so relax. We'll come back. We've got so much territory to cover. Professor Ronald Mallett, a professor of theoretical physicists, professor of theoretical physics. How about that? Is my guest, and God, I love this topic. I really do. We'll be back.
 
-[00:26:27] Ross Mitchell:  
+[00:26:27] Ross Mitchell (recording):  
 Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA. Well, you know. To call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART
 
 [00:26:42] Art Bell:  
@@ -281,7 +281,7 @@ Right.
 [00:46:15] Art Bell:  
 I tell you what, we've got a real quick break to do. So hold on, Professor. I'm getting so wrapped up in what I'm doing. We'll be right back.
 
-[00:46:33] Ross Mitchell:  
+[00:46:33] Ross Mitchell (recording):  
 From the Kingdom of Nye in the high desert, this is Midnight in the Desert with Art Bell. Please ring Art's bell at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:46:46] Art Bell:  
@@ -497,7 +497,7 @@ Well, that's the reason why I said that time travel to the past is a much more c
 [01:14:57] Art Bell:  
 I'm sorry, Professor. Before you get into that, we're right up against a break. So hold that thought. We'll come back to it following the break. Grab some coffee. I know in Connecticut it's getting really late. Professor Ronald Mallett is my guest. Time travel is the subject. Midnight in the Desert is the show. I'm Art Bell.
 
-[01:15:37] Ross Mitchell:  
+[01:15:37] Ross Mitchell (recording):  
 Coming to you at the speed of light in the darkness. This is Midnight in the Desert with Art Bell. Now here's Art.
 
 [01:15:44] Art Bell:  
@@ -671,7 +671,7 @@ You know, so yeah, it's a possibility. The thing is, is that once again, as a sc
 [01:34:50] Art Bell:  
 All right, hold tight, professor. When we come back, I'll give you the open lines instructions. And if you have a question for the professor, you're welcome to ask it. If you've been listening carefully to all this and you don't have a question, then you have not been listening carefully. This is Midnight in the Desert. I'm Art Bell.
 
-[01:35:33] Ross Mitchell:  
+[01:35:33] Ross Mitchell (recording):  
 No call screening, no waiting on hold, no requirement to kiss Art's ring. Just good talk. Join Art by calling 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:35:47] Art Bell:  
@@ -1090,7 +1090,7 @@ Everyone else outside of the time stream doesn't realize that.
 [02:04:08] Art Bell:  
 All right, you two. I'm sorry, we've got to call a halt to it there. We'll take a break, and then more questions for Professor Mallett. I'm Art Bell, and this is Midnight in the Desert, stumbling through the night.
 
-[02:04:43] Ross Mitchell:  
+[02:04:43] Ross Mitchell (recording):  
 Coming to you at the speed of light in the darkness. This is Midnight in the Desert with Art Bell. Now here's Art.
 
 [02:04:50] Art Bell:  
