@@ -477,7 +477,7 @@ Quick question.
 Yes.
 
 [00:24:32] Caller 2 (Gene):  
-Do you feel amateur radio? You know, with the loss of Heathkit, is dying, or what do you what do you think about it? Still, somewhat of a viable hobby. I know, it's a kid next door came over and looked at my equipment, and was explaining to him, showing everything, and I said, "You know, you got to learn to send Morse code at 13 words a minute to get a license, or five words minute for a novice."
+Do you feel amateur radio? You know, with the loss of Heathkit, is dying, or what do you what do you think about it? It's still somewhat of a viable hobby. I know, it's a kid next door came over and looked at my equipment, and was explaining to him, showing everything, and I said, "You know, you got to learn to send Morse code at 13 words a minute to get a license, or five words minute for a novice."
 
 [00:24:52] Art Bell:  
 Well, yeah, but there's a wait a minute now. There's a no code license. Where have you been?
@@ -877,7 +877,7 @@ Yes, that's cool. I mean, I that is a really cool station up there. They're not 
 As of course, well, I can only I can only hope that all of my commercial broadcast affiliates, and there are many, have a good sense of humor with regard to this morning's program.
 
 [00:40:49] Caller 5 (Hurricane Frank):  
-Well, you keep up the good word, Art Bell, and I we all love you.
+Well, you keep up the good work, Art Bell, and I, we all love you.
 
 [00:40:53] Art Bell:  
 Take care out there.
@@ -890,7 +890,7 @@ And I don't think 100 watts at 100 feet is going to wash. This is just my person
 
 But even then, there's a lot to work out. But I, I want to tell you that I am very much in favor of it - a sort of a local anarchy. But of course, it cannot interfere and should not interfere with commercial licensed broadcasting. So I think there is a place for it, and I will fight for it in any way I can. And I, I think that broadcasters also should be in support of it at that level. But I'm telling you right now, you, you try to do rulemaking that's going to go after the broadcasters commercially or seriously threaten their ability to get ratings, and you're going to be up against a brick wall.
 
-So realistically, I think it can be done, but my position would be it's going to have to be done at a very local, low power level, and so you know that I support. I really support that. I think it would be need for the American public. I think it would be good for the First Amendment. I think a lot of things, and so I support that. In case you wondered, West of the Rockies, you're on the air. Hello.
+So realistically, I think it can be done, but my position would be it's going to have to be done at a very local, low power level, and so you know that I support. I really support that. I think it would be neat for the American public. I think it would be good for the First Amendment. I think a lot of things, and so I support that. In case you wondered, West of the Rockies, you're on the air. Hello.
 
 [00:44:09] Caller 6 (John):  
 Yeah. Go ahead, talk to your radios, John. This is John in Cupertino.
@@ -1091,7 +1091,7 @@ in Berkeley.
 That's correct.
 
 [00:52:15] Caller 9 (Johnny):  
-And one of the, I guess, the offshoot you might say, was a program on that aired on PBS is called Thinking Aloud. I don't know if you ever saw it or not.
+And one of the, I guess, the offshoot you might say, was a program that aired on PBS. It's called Thinking Aloud. I don't know if you ever saw it or not.
 
 [00:52:27] Art Bell:  
 Okay, where are we going here?
@@ -1114,7 +1114,7 @@ And that one was supposed to be around thirty million. Now he has been disqualif
 [00:53:30] Art Bell:  
 Well, look, I don't doubt that goes on for a second. Thank you. I believe firmly that there is going to be shortly evidence finally admitted to of prior civilizations on probably every continent on Earth. I am coming more and more to embrace that concept.
 
-Now, it's almost like Planet of the Apes. You remember Planet of the Apes? Do you remember why the apes suppressed any contemporary knowledge of what had been? All of you who remember that, hold your hands up. It's because mankind had destroyed itself, and the apes, of course, wanted none of the knowledge that led to that destruction to affect their civilization, which was progressing in a very different way. So, is it not possible that what that caller just had to say about the suppression of archaeological information that would open up a very different paradigm would be suppressed for exactly the same reason? Possible.
+Now, it's almost like Planet of the Apes. Do you remember Planet of the Apes? Do you remember why the apes suppressed any contemporary knowledge of what had been? All of you who remember that, hold your hands up. It's because mankind had destroyed itself, and the apes, of course, wanted none of the knowledge that led to that destruction to affect their civilization, which was progressing in a very different way. So, is it not possible that what that caller just had to say about the suppression of archaeological information that would open up a very different paradigm would be suppressed for exactly the same reason? Possible.
 
 First time caller line, you're on the air.
 
