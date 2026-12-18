@@ -287,7 +287,7 @@ Week before last.
 This is such an amazing story that okay, it appeared in the press. There, you would think, wouldn't you? As incredible as this is, that at least some tabloid or something here would pick that up.
 
 [00:18:32] Whitley Strieber:  
-Well, I know, but the thing is, you'll find that stories that appear in the non-English language press do not arrive in the United States very quickly.
+Well, I know, but the thing is that you'll find that stories that appear in the non-English language press do not arrive in the United States very quickly.
 
 [00:18:45] Art Bell:  
 That's a very good point.
