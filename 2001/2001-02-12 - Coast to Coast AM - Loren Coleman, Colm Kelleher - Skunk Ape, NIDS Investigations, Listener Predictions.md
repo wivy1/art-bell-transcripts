@@ -479,7 +479,7 @@ Well, what they did was they photographed. There was an investigator up in White
 Did she think that somebody with some chains and boards could have accomplished that?
 
 [00:54:35] Colm Kelleher:  
-Well, you know, we looked for things like exploded nodes, and we looked for the standard features of crop formations that had been reported over in England, there was none of that. The breaks were very near the ground, but the lie of the formation as reported by the people up there was not consistent with boards. So there is a bit of a paradox there. We were not able to get into the molecular level because of the lack of preservatives.
+Well, you know, we looked for things like exploded nodes, and we looked for the standard features of crop formations that had been reported over in England. There was none of that. The breaks were very near the ground, but the lie of the formation as reported by the people up there was not consistent with boards. So there is a bit of a paradox there. We were not able to get into the molecular level because of the lack of preservatives.
 
 [00:55:08] Art Bell:  
 A lot of people have thought that crop circles might be some attempt at education, and that's why in the early '90s they started out simply in Europe and became more and more complex as time went on. Or you could imagine the guys with the boards and chains got better. I don't know. I don't know which to believe, but I wonder if we're going to follow a similar track here in North America. In other words, they begin simple and they become more and more complex.
@@ -491,7 +491,7 @@ Well, certainly the types of formations that were seen up in Utah, for example, 
 Do you have any speculation on what they might be? In other words, something from aliens, something from satellites, something from magnetic anomalies here on Earth, or do you lean more toward the human aspect of it, or you know, what's your best guess, or is there one?
 
 [00:56:22] Colm Kelleher:  
-Well, I'm pretty sure that there's a percentage, and I think it's a really variable percentage year to year that are done not on the ground from the air. But whether that means that there's some kind of a an experiment going on with aircraft, or if it's something more esoteric, I don't know. But we're pretty sure that there is a percentage of the of these formations being done from the air. In other words, they're not people going in into the fields with boards or garden rollers, or whatever else is used.
+Well, I'm pretty sure that there's a percentage, and I think it's a really variable percentage year to year, that are done not on the ground, from the air. But whether that means that there's some kind of a an experiment going on with aircraft, or if it's something more esoteric, I don't know. But we're pretty sure that there is a percentage of the of these formations being done from the air. In other words, they're not people going in into the fields with boards or garden rollers, or whatever else is used.
 
 [00:57:02] Art Bell:  
 How can you imagine it would be done from the air, Colm? Unless a helicopter, perhaps, but you wouldn't think a helicopter would do that. So what else is left? Well, lasers.
