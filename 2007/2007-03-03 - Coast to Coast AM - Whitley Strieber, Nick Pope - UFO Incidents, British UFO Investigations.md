@@ -942,7 +942,7 @@ No, I didn't. And I mean, I've seen there's an awful lot of speculation on the i
 How much awareness do you have, Nick, of this object in 2036 that'll either hit or come very close?
 
 [02:23:53] Nick Pope:  
-Oh, I mean, I these stories just seem to crop up so regularly, and I mean, to me, on that, I know a lot of your listeners will hound me down for this, but I'll wait to see what NASA say on this. I think, you know, I think they'll be honest if there's a danger of a collision, and they'll say so. And of course, we'll get the resources and we'll do something about it. And of course, there's been a recent initiative, as you know, Congress have said they're not satisfied with really what's been done on this issue, and the United Nations have there's to be a report that's going to the UN.
+Oh, I mean, I these stories just seem to crop up so regularly, and I mean, to me, on that, I know a lot of your listeners will howl me down for this, but I'll wait to see what NASA say on this. I think, you know, I think they'll be honest if there's a danger of a collision, and they'll say so. And of course, we'll get the resources and we'll do something about it. And of course, there's been a recent initiative, as you know, Congress have said they're not satisfied with really what's been done on this issue, and the United Nations have there's to be a report that's going to the UN.
 
 [02:24:36] Art Bell:  
 Well,
