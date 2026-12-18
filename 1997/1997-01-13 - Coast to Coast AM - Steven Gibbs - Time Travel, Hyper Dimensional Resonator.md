@@ -1041,7 +1041,7 @@ CBC Chancellor Broadcasting Company. Coast to Coast AM with Art Bell.
 [00:52:26] Art Bell (recording):  
 CBC Chancellor Broadcasting Company. For the strange and unusual, it's Dreamland with Art Bell. What do we discuss on Dreamland? Two fascinating areas: is there life after death, and are we alone in the universe? Two ultimate questions mankind's been trying to answer for thousands of years. We'll be talking about it this week, right here on Dreamland.
 
-[00:52:52] Announcer:  
+[00:52:52] Announcer (recording):  
 Now, here again, Art Bell.
 
 [00:52:55] Art Bell:  
@@ -1887,7 +1887,7 @@ Sure.
 [01:30:02] Art Bell:  
 All right, stay right there then, and we'll be back to both of you. This is the American CBC Radio Network. Time travel.
 
-[01:30:22] Announcer:  
+[01:30:22] Announcer (recording):  
 Now, here again, Art Bell.
 
 [01:30:24] Art Bell:  
@@ -2381,7 +2381,7 @@ Oh, and there were too many of these. It took a little too long to come up with 
 [02:05:21] Art Bell:  
 Well, no, no. See, you're a little wrong. It's just Steven's personality. It's his persona. It's the way he speaks. Not everybody is a professional speaker. You're talking about an amateur here. I mean, you know, a guy who's just a guy. And that's what a lot of people have to understand. I appreciate the call. Same deal with Madman Marcum and a lot of other people I've interviewed. These are not professional speakers. These guys aren't going on the lecture circuit. They don't, you know, they're just guys. But that's why it's so interesting because they're just guys. I'm Art Bell.
 
-[02:05:56] Announcer:  
+[02:05:56] Announcer (recording):  
 Now, here again, Art Bell.
 
 [02:05:59] Art Bell:  
