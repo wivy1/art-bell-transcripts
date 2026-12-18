@@ -2713,7 +2713,7 @@ Oh, okay. Yeah.
 Okay.
 
 [02:52:19] Caller 47:  
-Years ago, there was a fellow KDKA radio used to read ghost stories every Halloween.
+Years ago, there was a fellow from KDKA radio who used to read ghost stories every Halloween.
 
 [02:52:24] Art Bell:  
 Oh.
