@@ -186,7 +186,7 @@ Yes, in fact, I've seen the green mist off of Key Biscayne.
 Green,
 
 [00:10:30] Bill Miller:  
-Mist. It was a green cloud. I can't explain what exactly it was. I was out there for several months. I was doing a survey of the Gulf Stream, and every day we'd go out and throw a buoy overboard and track it. We were in the same area twice a day for months, and one day there was a green fog just off of Key Biscayne. And of course, right away we turned on all our electronics, our radar, and everything we had, and I sure fired up the engines quick because I didn't want to get caught in it. And then it was there, and and and it was gone just suddenly. And I had a civil engineer with me aboard the boat. He's a real skeptical guy, and I said, "Well, how do you explain that one?" And he didn't have an explanation for that one.
+Mist. It was a green cloud. I can't explain what exactly it was. I was out there for several months. I was doing a survey of the Gulf Stream, and every day we'd go out and throw a buoy overboard and track it. We were in the same area twice a day for months, and one day there was a green fog just off of Key Biscayne. And of course, right away we turned on all our electronics, our radar, and everything we had, and I sure fired up the engines quick because I didn't want to get caught in it. And then it was there, and and and it was gone just suddenly. And I had a civil engineer with me aboard the boat, and he's a real skeptical guy, and I said, "Well, how do you explain that one?" And he didn't have an explanation for that one.
 
 [00:11:14] Art Bell:  
 All right. What about all your electronics? Did anything tell you that something was going crackers? I mean, what about the compass? Any other magnetic or heading equipment that would tell you something weird is going on?
@@ -1057,7 +1057,7 @@ My God, this must be the night for first person testimony.
 Yeah, but the reason Herbie got caught was because he went to my husband's parents' home in Chicago to let them know that he was okay, and my and his parents were arrested because they didn't turn him in. In fact, they had been given the death penalty as well. He had that part of it right anyway.
 
 [01:10:47] Art Bell:  
-All right, thank you very much. God, I don't know where everybody's coming from tonight, but you touched something in them, Captain. Strange, strange stories indeed. Again, the Tampa Tampa Triangle Dead Zone is available by calling. Give the eight hundred number if you would.
+All right, thank you very much. God, I don't know where everybody's coming from tonight, but you've touched something in them, Captain. Strange, strange stories indeed. Again, the Tampa Tampa Triangle Dead Zone is available by calling. Give the eight hundred number if you would.
 
 [01:11:06] Bill Miller:  
 800-929-7447. 800-929-7447.
@@ -1098,7 +1098,7 @@ Yeah, well, you know, I can say it was a pretty unusual story, and of course I'm
 Yes, sir.
 
 [01:12:06] Caller 9 (Jim):  
-My father died two years ago in the VA hospital in Cincinnati, Ohio. And the day before he died, I drove up there and visited him for the last time. And the next morning, I came home and my mother lives here with me at the time. And she left at three thirty in the morning, going to work. But five o'clock, something woke me up. I heard footsteps in my house, and I was only one here. I'd already you, my mother, had done gone to work. I heard her leave. I went back to sleep. At five o'clock, I heard footsteps. Somebody walking around in my house. Now, for some reason, it didn't bother me. It just it felt natural. I dozed back off, and the phone rang at twenty minutes after five, and it was the doctor at the VA hospital in Cincinnati. Called me and said my dad had died at five o'clock that morning.
+My father died two years ago in the VA hospital in Cincinnati, Ohio. And the day before he died, I drove up there and visited him for the last time. And the next morning, I came home and my mother lives here with me at the time. And she left at three thirty in the morning, going to work. But at five o'clock, something woke me up. I heard footsteps in my house, and I was only one here. I'd already you, my mother, had done gone to work. I'd heard her leave. I went back to sleep. At five o'clock, I heard footsteps. Somebody walking around in my house. Now, for some reason, it didn't bother me. It just it felt natural. I dozed back off, and the phone rang at twenty minutes after five, and it was the doctor at the VA hospital in Cincinnati. Called me and said my dad had died at five o'clock that morning.
 
 [01:12:48] Art Bell:  
 So, I appreciate the story, sir. Thank you.
@@ -1113,7 +1113,7 @@ Yes.
 Let me ask you a question, and because this this reminds me of something that I'm looking into now, and that is, does the body lose weight at the time of death if a soul escapes the body?
 
 [01:13:05] Art Bell:  
-Well, I for many years, Captain, I looked and I looked and I looked and I searched, and there was a rumor of a medical report indicating that yes, at the instant of death, there was a three-quarter ounce loss of weight to the physical body, and this story remained myth until a physician. somehow, out of an obscure medical journal, found a medical study indicating this was exactly so, and proved it in a medical study, and I posted that up on my website. Now I'm sure it's still there somewhere, and I suppose if you go to the website and enter keywords "soul" or something like that, you might be able to find it. But the answer is in one big medical study. Yes, three quarters of an ounce at the instant of death, and they go into all kinds of gory details about gases and things escaping the body, and they were very careful to scientifically be sure that none of that, which is what everybody always tries to say, had anything to do with it? So, you tell me. Wonderful.
+Well, I for many years, Captain, I looked and I looked and I looked and I searched, and there was a rumor of a medical report indicating that yes, at the instant of death, there was a three-quarter ounce loss of weight to the physical body, and this story remained myth until a physician. somehow, out of an obscure medical journal, found a medical study indicating this was exactly so, and proved it in a medical study, and I posted that up on my website. Now I'm sure it's still there somewhere, and I suppose if you go to the website and enter a keyword, "soul" or something like that, you might be able to find it. But the answer is in one big medical study. Yes, three quarters of an ounce at the instant of death, and they go into all kinds of gory details about gases and things escaping the body, and they were very careful to scientifically be sure that none of that, which is what everybody always tries to say, had anything to do with it? So, you tell me. Wonderful.
 
 [01:14:18] Unknown Speaker 1:  
 Yeah.
@@ -1305,7 +1305,7 @@ I'm in Addy, Washington.
 Okay.
 
 [01:21:16] Caller 13:  
-I was in high school in a suburb of Northern Chicago, Highland Park. I her parents went out of town. My girlfriend and I, you know, the parents are out of town. You know, the cats away. We woke up four o'clock in the morning. I went to the bathroom. At seven o'clock in the morning, we woke up and the bed was in the middle of the room. And I said, Tony, what's what's going on here? She goes, It happens all the time. All kinds of. She lived in one of the oldest houses in that in that area, which is right along the lake shore. She says there's all kinds of stuff. She said we eat dinner, we hear people running up and down. There's only three of us in the household. We hear children and noise running up and down the hallway.
+I was in high school in a suburb of Northern Chicago, Highland Park. I her parents went out of town. My girlfriend and I, you know, the parents are out of town. You know, the cat's away. We woke up four o'clock in the morning. I went to the bathroom. At seven o'clock in the morning, we woke up and the bed was in the middle of the room. And I said, Tony, what's what's going on here? She goes, It happens all the time. All kinds of. She lived in one of the oldest houses in that in that area, which is right along the lake shore. She says there's all kinds of stuff. She said we eat dinner, we hear people running up and down. There's only three of us in the household. We hear children and noise running up and down the hallway.
 
 [01:22:02] Art Bell:  
 I'd be out of there so fast.
