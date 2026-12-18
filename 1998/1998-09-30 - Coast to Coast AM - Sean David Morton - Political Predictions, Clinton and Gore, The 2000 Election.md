@@ -859,7 +859,7 @@ Yes, he sounds like Jimmy Carter. So maybe there is something to this. You know 
 [00:58:07] Art Bell:  
 Well, yeah. If Steve can be Jimmy Carter, then Sean David Morton can easily be the Antichrist. And he's coming up next. So stay right where you are. For all of you rushing to defend me, you need not. I really loved the piece, actually. And when you look at the way networks put together pieces, I think you'll find that it was better than average. Believe me. From the high desert, this is Coast to Coast AM. Sean David Morton is next.
 
-[01:00:46] Unknown Speaker 1:  
+[01:00:46] Unknown Speaker 1 (recording):  
 Only one man keeps going all night long. Art Bell on Hot Talk 970 WMAY Springfield.
 
 [01:00:54] Gil Fox:  
@@ -1362,7 +1362,7 @@ All coming out of Africa and then coming across South America and then slamming 
 [01:58:28] Art Bell:  
 All right, hold on. We'll be right back.
 
-[02:00:45] Unknown Speaker 1:  
+[02:00:45] Unknown Speaker 1 (recording):  
 Only one man keeps going all night long. Art Bell on Hot Talk 970 WMAY Springfield.
 
 [02:00:54] Gil Fox:  
@@ -1770,7 +1770,7 @@ Well, within all crisis is opportunity.
 [02:58:05] Art Bell:  
 There you go. The optimistic prophet of doom. Sean David Morton is here. If you don't want a copy of this and you're not listening, number is 1-800-917-4278.
 
-[03:00:46] Unknown Speaker 1:  
+[03:00:46] Unknown Speaker 1 (recording):  
 Only one man keeps going all night long. Art Bell on Hot Talk 970 WMAY Springfield.
 
 [03:00:57] Gil Fox:  
@@ -2081,7 +2081,7 @@ That have ever lived are here right now to fight this final battle of the tribul
 [03:58:14] Art Bell:  
 All right, hold it, hold it right there. We're going to do an hour of specific calls for Sean David Morton when we come back. To get a copy of this program. Yes, I know. 1-800-917-4278. That's 1-800-917-4278. My vacation schedule is on the website tonight. Tomorrow I'll tell the rest of you.
 
-[04:00:45] Unknown Speaker 1:  
+[04:00:45] Unknown Speaker 1 (recording):  
 Only one man keeps going all night long. Art Bell on Hot Talk 970 WMAY Springfield.
 
 [04:00:57] Gil Fox:  
