@@ -338,7 +338,7 @@ I'm in California, but I live in Denver. I'm in a truck. I'm listening on XM rad
 You know, I get better connections from across the Atlantic, but anyway, sir.
 
 [00:39:42] Caller 8:  
-I just wanted to ask if ever done a show on that? I'm trying to read the name here. Majestic, the book Majestic.
+I just wanted to ask if you've ever done a show on that? I'm trying to read the name here. Majestic, the book Majestic.
 
 [00:39:54] Art Bell:  
 Majestic, have I ever done? Well, sure, yes. Thank you very much. We've done lots of shows on what is said to be Majestic Twelve, the control behind the government, that sort of thing. Did you hear that connection? Did you hear that connection? 2525. Maybe they'll have real telephones that are wireless and work like telephones and don't sound like that.  Good point.
