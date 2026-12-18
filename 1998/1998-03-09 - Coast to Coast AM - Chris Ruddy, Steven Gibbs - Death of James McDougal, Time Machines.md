@@ -466,7 +466,7 @@ All right, you take care.
 [00:32:53] Art Bell:  
 All right, from the Tribune-Review in Pittsburgh, that's Chris Ruddy.
 
-[00:33:42] Ross Mitchell:  
+[00:33:42] Ross Mitchell (recording):  
 Is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222, 702-727-1222. Now here again is Art.
 
 [00:33:52] Art Bell:  
@@ -802,7 +802,7 @@ Okay. Maybe I'm jumping too fast there.
 [00:52:10] Art Bell:  
 Well, you might be. You might be. All right, I'll tell you what. We're coming to a break, so let's pick up on that point right after the break. All right? Okay. All right, hold it right where you are. And by the way, don't forget to check out that photograph on my website, the one that says Art wants to know who this girl is. See if you can figure out who is for me. From the high desert, this is Coast to Coast AM. I'm Art Bell.
 
-[00:53:14] Ross Mitchell:  
+[00:53:14] Ross Mitchell (recording):  
 The Kingdom of Nye on the Wildcard Line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [00:53:37] Art Bell:  
@@ -1219,7 +1219,7 @@ Negative grids will send you into Earth's past, and zero grids will send you int
 [01:15:45] Art Bell:  
 Excellent. All right, Steven, hold on. We're going to take a break here at the top of the hour. And yes, we will. You can go take a look at the sketch on the website. It's only one page of his time travel catalog. We'll tell you how to get Steven's time travel catalog. Now, Steven is sending me a time machine. I'm going to have to think very hard about when I want to go. I've been waiting for this opportunity. This is Coast to Coast AM.
 
-[01:16:19] Ross Mitchell:  
+[01:16:19] Ross Mitchell (recording):  
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now, here again is Art.
 
 [01:16:51] Art Bell:  
