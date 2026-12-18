@@ -86,7 +86,7 @@ What we do have in radio, which is why is my favorite medium, is we have a littl
 Theater of the mind,
 
 [00:07:04] Richard C. Hoagland:  
-Richard. Exactly, and with all the data that we have presented over the years, we're going to draw upon all of that this evening, in the wee hours of this morning, as the Terminator sweeps westward, and we are going to lim out the most extraordinary puzzle, connecting the dots, as my friend Zohar Anima said in Washington this morning, and by the end of this program, I hope that people will be intrigued. They will want to pursue the evidence we're going to lay out on the worldwide web and enterprise on our website. They are going to want to join us at Cape Canaveral on the third of November when Doctor Doctor, yes yes Ken I have just promoted you when Engineer Ken Johnston Jr. Formerly at NASA currently at Boeing
+Richard. Exactly, and with all the data that we have presented over the years, we're going to draw upon all of that this evening, in the wee hours of this morning, as the Terminator sweeps westward, and we are going to limn out the most extraordinary puzzle, connecting the dots, as my friend Zohar Anima said in Washington this morning, and by the end of this program, I hope that people will be intrigued. They will want to pursue the evidence we're going to lay out on the worldwide web at Enterprise on our website. They are going to want to join us at Cape Canaveral on the third of November when Doctor Doctor, yes yes Ken I have just promoted you when Engineer Ken Johnston Jr. Formerly at NASA currently at Boeing
 
 [00:07:46] Art Bell:  
 Is
@@ -140,7 +140,7 @@ Invisible that had been dead 3.5 billion years.
 Yes.
 
 [00:10:21] Richard C. Hoagland:  
-Well, one of our associates actually was able to ask the question. Elaine Douglas in the audience there at NASA headquarters asked the question of Dr. Goldin, Dan Goldin, who is the administrator of NASA, and Dr. Wes Huntress, who is the deputy administrator or associate administrator for space science, where they going to take new pictures of Cydonia? And on our web, you will see the verbatim transcript of their respective replies, which is the most artful example, you know, Bill Clinton notwithstanding, of saying two simultaneous things to two simultaneous audiences, neither of which they think, I guess, will ever talk to each other. Because according to Dr. Goldin, this is not a high priority. In fact, it's not a priority at all. And then he demurred to Dr. Huntress for the details. Dr. Huntress picked up the theme and said, " Well, it's not a priority. It's not a priority at all. I'm paraphrasing, and it's unlikely that we're going to get a picture, but we certainly are going to get better pictures than we got last time, huh? Come again, West. In other words, it began in a paradox and a puzzle because it's not in the database, it's not being prioritized, but they say they're going to get much better pictures than they got last time.
+Well, one of our associates actually was able to ask the question. Elaine Douglas in the audience there at NASA headquarters asked the question of Dr. Goldin, Dan Goldin, who is the administrator of NASA, and Dr. Wes Huntress, who is the deputy administrator or associate administrator for space science, where are they going to take new pictures of Cydonia? And on our web, you will see the verbatim transcript of their respective replies, which is the most artful example, you know, Bill Clinton notwithstanding, of saying two simultaneous things to two simultaneous audiences, neither of which they think, I guess, will ever talk to each other. Because according to Dr. Goldin, this is not a high priority. In fact, it's not a priority at all. And then he demurred to Dr. Huntress for the details. Dr. Huntress picked up the theme and said, " Well, it's not a priority. It's not a priority at all. I'm paraphrasing, and it's unlikely that we're going to get a picture, but we certainly are going to get better pictures than we got last time, huh? Come again, West. In other words, it began in a paradox and a puzzle because it's not in the database, it's not being prioritized, but they say they're going to get much better pictures than they got last time.
 
 [00:11:34] Art Bell:  
 Can I read you what I've got?
@@ -170,7 +170,7 @@ And after that, Paul Hoversten, who was the science editor for USA Today, appare
 No, not necessarily. Mine says, let's see, Cydonia Face to be image FaceTime while Sojourner is set to crawl around the floor of an ancient channel that scientists believe once carried liquid water. The Mars Global Surveyor is going to map the planet from a polar orbit that will take it over most points on the surface 26 times during a 687-day Martian year. That is going to include the so-called face on Mars, touted in the tabloids as evidence of a past Martian civilization that NASA is trying to cover up. Arden Albee, Global Surveyor project scientist, says the project plans to alert the vocal face on Mars lobby (read Richard C. Hoagland and Company) whenever imagery from the region where the face was spotted is coming up, and post that imagery on the internet as soon as it is collected. Quote, "We think we have done all the things that we can possibly do in the framework of this mission to try to address this question of the face on Mars." End quote.
 
 [00:13:02] Richard C. Hoagland:  
-Okay, this is the statement by Golden, and the and the spokesperson there is Arden Albee, who is the project scientist for the for the mission.
+Okay, this is the statement by Goldin, and the and the spokesperson there is Arden Albee, who is the project scientist for the for the mission.
 
 [00:13:09] Art Bell:  
 This was the article ten twenty one ninety six.
@@ -227,7 +227,7 @@ Now, having said that, and I'm going to present hopefully some of that evidence 
 All right, well I've got to stop you here, Richard. And I listen. I try to listen very carefully to what you say. And in a previous program, you said that NASA was shooting straight, was really a good agency, told the truth up until a certain point. And now you've said you think they've lied since the beginning. You've changed your mind.
 
 [00:17:40] Richard C. Hoagland:  
-No, the data has moved on. See, everyone in this game-and I went by game-I mean the whole UFO, ET, anomalous phenomenology community. Most of the people out there are basically voicing opinions. The problem with opinion is you can change it any day of the week, and it doesn't matter. What this investigation from the beginning has tried to do is to follow the data where the data leads.
+No, the data has moved on. See, everyone in this game-and I went by game-I mean the whole UFO, ET, anomalous phenomenology community. Most of the people out there are basically voicing opinions. The problem with opinion is you can change it any day of the week, and it doesn't matter. What this investigation from the beginning, Art, has tried to do is to follow the data where the data leads.
 
 [00:18:05] Art Bell:  
 All right.
@@ -254,7 +254,7 @@ I want to do this in a very orderly way because it's going to be hard to follow 
 Got a lot of listeners in Florida, so
 
 [00:19:08] Richard C. Hoagland:  
-And a lot will not be able to get to the web because they don't have computers not on the web. Right. That's changing every day. But when we did a survey in Seattle, as you know, I just came back from there. The MC actually asked for a show of hands as to how many people had been aware of what we're doing through advertisements, through newspapers, through television, through radio, through the web, and overwhelmingly are most of the people who came to our seminars listen to the show.
+And a lot will not be able to get to the web because they don't have computers not on the web. Right. That's changing every day. But when we did a survey in Seattle, as you know, I just came back from there. The MC actually asked for a show of hands as to how many people had been aware of what we're doing through advertisements, through newspapers, through television, through radio, through the web, and overwhelmingly, Art, most of the people who came to our seminars listen to the show.
 
 [00:19:35] Art Bell:  
 Sure.
