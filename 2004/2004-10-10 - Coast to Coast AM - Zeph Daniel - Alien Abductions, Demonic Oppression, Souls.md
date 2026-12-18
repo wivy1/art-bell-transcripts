@@ -100,7 +100,7 @@ Hello. Yeah. I was wondering about remote viewing. They were talking about it, b
 All right. If you listened very carefully last night, Ed Dames told you that he understands the mechanics of it. He understands the discipline of remote viewing, how to implement it, how to do it successfully, and now even you know he may have made a leap forward in being able to get it right down to GPS coordinates. But he also said very clearly, sir, he doesn't even have a clue what medium he's going through or how you know how he's doing what he's doing. He admitted that.
 
 [00:29:25] Caller 3:  
-Right. So he just these things just kind of come to him, in other words, and he tries to understand.
+Right. So he just said these things just kind of come to him, in other words, and he tries to understand.
 
 [00:29:30] Art Bell:  
 Well, yes. Again, it probably is related to something quantum. We don't know. It's occurring at the speed of thought, not light. The speed of thought, and that apparently is instantaneous. So Ed Dames own words last night, he does not understand the medium that he does this through. Only how to do it, and he has refined the method of doing remote viewing. Certainly, since he was in the CIA program. Wildcard line, you are on the air. Hello. Hello.
@@ -211,7 +211,7 @@ Well, you know, listen. You heard the stories I read tonight, right?
 Yeah.
 
 [00:33:20] Art Bell:  
-And that I collect and read nearly every weekend. These are getting more serious and more serious every week I'm here. The feminization of mammals and birds and dolphins and you know the killer flu stuff we're experimenting with and my God, what's going on in the world right now?
+And that I collect and read nearly every weekend. These are getting more serious and more serious and more serious every week I'm here. The feminization of mammals and birds and dolphins and you know the killer flu stuff we're experimenting with and my God, what's going on in the world right now?
 
 [00:33:40] Caller 6:  
 Yeah. Well, just kick it around and I don't know. It might not be such a bad place if we weren't around for a while. And all right.
