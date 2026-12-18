@@ -432,7 +432,7 @@ You know, then maybe slide it down to 120 and take a tap from the other side and
 [00:42:33] Art Bell:  
 All right, thank you very much. I appreciate the suggestion and the research will go on. We'll let you know what we find. All right, coming up we're going to talk about global warming. And the big chill that may follow. You might want to read the NASA article. It's on the website right now.
 
-[00:44:26] Ross Mitchell:  
+[00:44:26] Ross Mitchell (recording):  
 Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:45:07] Art Bell:  
