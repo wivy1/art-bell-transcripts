@@ -2168,4 +2168,4 @@ Gotta go. Good night. Good night, my friend.
 Good night.
 
 [02:53:10] Art Bell:  
-And thank you again. What an incredible program, Michael Drosnin. That's Michael. My God, what a program! I hope you recorded this. Here's Crystal Gayle. Good night.
+And thank you again. What an incredible program, Michael Drosnin. That's Michael Drosnin. My God, what a program! I hope you recorded this. Here's Crystal Gayle. Good night.
