@@ -2007,7 +2007,7 @@ Yes.
 She asked the question, "Do you pray to God?" And it was in English the question, and all of a sudden the French program-it's almost like it morphed into English, and the French in the background said, "Of course, I pray to God."
 
 [02:27:37] Art Bell:  
-That's right. That is odd. That's an interesting question, one that several people ask. Do you get? Of course, you might not recognize it, but do you get voices in other languages?
+That's right. That is odd. That's an interesting question, one that several people ask. Do you get- of course, you might not recognize it, but do you get voices in other languages?
 
 [02:27:52] Brendan Cook:  
 Yes, we do.
@@ -2016,7 +2016,7 @@ Yes, we do.
 Yes, we do.
 
 [02:27:53] Art Bell:  
-Oh, you do.
+Oh, you do?
 
 [02:27:54] Brendan Cook:  
 Yes, and we have, I believe, five or six examples posted on our website right now.
