@@ -1791,7 +1791,7 @@ Right.
 So I don't think he could have confirmed or denied what Ed Dames had to say. But listen, Tim, one more time, I want to give you a chance. You're in Denver, and you've got a club there, devoted to this program.
 
 [01:39:59] Caller 9 (Tim):  
-Right. It's not it's not devoted to you personally. Sorry. That's good. It's devoted to to the show, and and it's kind of an extension. Gives people an opportunity to to get together and discuss the topics and the guests that you have on the show.
+Right. It's not it's not devoted to you personally. Sorry. That's good. It's devoted to to the show, and and it's kind of an extension. It gives people an opportunity to to get together and discuss the topics and the guests that you have on the show.
 
 [01:40:14] Art Bell:  
 That's good. I wouldn't want it devoted to me.
@@ -1922,7 +1922,7 @@ Boy, I'll tell you, Strange Universe and this program-we sure do go down similar
 Well, you know, people like you need to do it because we're not getting the information we need.
 
 [01:48:35] Art Bell:  
-I know. I appreciate the call, sir. Thank you, Montgomery, Alabama. Okay, let me tell you what I was going to tell you before the break at the bottom of the hour. It is tentative at this point, but I got a fax earlier today. Well, let me read it to you, okay? "Dear Mr. Bell, I am with the CBS News program Forty-Eight Hours, which airs Thursdays at 10 p.m. Last week, I read an interesting Associated Press report on you and your coast-to-coast radio program. I was very intrigued by it and thought your story might make an interesting piece for our nationally broadcast show. I would greatly appreciate it if you would contact me, so that we could chat a bit." I can be, and then she tells me how to be reach, how I can reach her. I have a message machine on my phone. Blah blah blah. "Look forward to hearing from you, Barbara Lippman, producer, CBS News." Now, forty-eight hours has been trying to contact me apparently for some time. In the effort to try to contact me, they called. I guess most of the bells. You know, now I've got an unlisted phone number, so don't try to call the bells in the phone book here in Pahrump. but that's what 48 Hours did, along with a lot of my listeners. And there is listed in the phone book an R Bell, and this producer at 48 Hours thought, well, Ramona Bell, and so she called R Bell. Turns out, of course, it is not my Ramona. Now, please don't call R Bell. That is not my number, and this poor lady, it turns out, has been awakened in the middle of the night, ah, several times every night, every night of the week, with people trying to get hold of her, she got a call from a preacher last week. It might have been J.C. And she's this R. Bell in the phone book is a very nice lady, apparently quite religious. And this guy called her about two or three in the morning and talked her ear off about me for two hours, two hours. And of course, being polite, I mean, who's going to hang up on a preacher? So this poor lady lost half her night's sleep talking to this preacher, raging on about me for two hours. So finally, somehow, forty-eight hours, got my phone number, my fax number, and faxed me, and we went from there. Now that would be an interesting experience. My understanding of 48 hours modus operandi is that they literally come and live with you for 48 hours. Is that the way it works? So that is looming on the horizon. But please, folks, do not call people in the phone book in here in Barrow Nevada because I have an unlisted number. None of the bells who are listed in Pahrump would be me. None of the bells would be my wife or anybody connected with me. They are poor souls who simply share my name and take the blame. If you follow me east of the Rockies, you're on the air. Hi.
+I know. I appreciate the call, sir. Thank you, Montgomery, Alabama. Okay, let me tell you what I was going to tell you before the break at the bottom of the hour. It is tentative at this point, but I got a fax earlier today. Well, let me read it to you, okay? "Dear Mr. Bell, I am with the CBS News program Forty-Eight Hours, which airs Thursdays at 10 p.m. Last week, I read an interesting Associated Press report on you and your coast-to-coast radio program. I was very intrigued by it and thought your story might make an interesting piece for our nationally broadcast show. I would greatly appreciate it if you would contact me, so that we could chat a bit." I can be, and then she tells me how to be reach, how I can reach her. I have a message machine on my phone. Blah blah blah. "Look forward to hearing from you, Barbara Lippman, producer, CBS News." Now, forty-eight hours has been trying to contact me apparently for some time. In the effort to try to contact me, they called. I guess most of the bells. You know, now I've got an unlisted phone number, so don't try to call the bells in the phone book here in Pahrump. but that's what 48 Hours did, along with a lot of my listeners. And there is listed in the phone book an R Bell, and this producer at 48 Hours thought, well, Ramona Bell, and so she called R Bell. Turns out, of course, it is not my Ramona. Now, please don't call R Bell. That is not my number, and this poor lady, it turns out, has been awakened in the middle of the night, ah, several times every night, every night of the week, with people trying to get hold of her, she got a call from a preacher last week. It might have been J.C. And she's this R. Bell in the phone book is a very nice lady, apparently quite religious. And this guy called her about two or three in the morning and talked her ear off about me for two hours, two hours. And of course, being polite, I mean, who's going to hang up on a preacher? So this poor lady lost half her night's sleep talking to this preacher, raging on about me for two hours. So finally, somehow, forty-eight hours, got my phone number, my fax number, and faxed me, and we went from there. Now that would be an interesting experience. My understanding of 48 hours modus operandi is that they literally come and live with you for 48 hours. Is that the way it works? So that is looming on the horizon. But please, folks, do not call people in the phone book in here in Pahrump, Nevada, because I have an unlisted number. None of the bells who are listed in Pahrump would be me. None of the bells would be my wife or anybody connected with me. They are poor souls who simply share my name and take the blame. If you follow me east of the Rockies, you're on the air. Hi.
 
 [01:52:48] Caller 11:  
 Yeah, Art. I just wanted to tell you make sure you get a USA Today today. Hale-Bopp is the front page cover story.
@@ -2716,7 +2716,7 @@ Well, I think I think there is a lot of people who listen to a lot of truckers. 
 I know. I appreciate your call, sir. Thank you. And what I'm trying to prove here is that truckers are not a class unto themselves in the sense that they can be programmed to and they will automatically go to the Truckers Network, whatever it is, west of the Rockies. You're on the air. Hello.
 
 [02:28:17] Caller 23:  
-Yes, I call them from Jubilant Truck Stop in Portland.
+Yes, I call them from Jubitz Truck Stop in Portland.
 
 [02:28:21] Art Bell:  
 Yes, sir.
@@ -3094,7 +3094,7 @@ Hi, from a fellow ham and a trucker. All right. I just want to let you know, me 
 Yes, sir.
 
 [02:37:01] Caller 34 (Nick):  
-But there's a bunch of us get together on a pretty good coverage repeater in middle of the night. Oh, about a half a dozen of us, sometimes more or less, and we listen to you. And during the breaks, we talk to each other on two meters about what's going on. So really enjoy your show.
+But there's a bunch of us get together on a pretty good coverage repeater in middle of the night. Oh, about a half a dozen of us, sometimes more or less, and we listen to you. And during the breaks, we talk to each other on two meters about what's going on. So I really enjoy your show.
 
 [02:37:15] Art Bell:  
 Well, what I'm trying to do is to talk to the broadcasters in a sense and let them hear from you guys because I know we've got more truckers listening than these so-called truckers networks. Yeah,
@@ -3450,7 +3450,7 @@ Did you know?
 Just a guess.
 
 [02:52:54] Caller 44:  
-Tried to get through earlier. Just, just wanted to say that I break the stereotypical mold of the truckers. Driving along here, I have a master's degree. I'm in blue jeans and tennis shoes. I don't have a cowboy hat in the truck with me.
+Tried to get through earlier. Just, just wanted to say that I break the stereotypical mold of the truckers. I'm driving along here. I have a master's degree. I'm in blue jeans and tennis shoes. I don't have a cowboy hat in the truck with me.
 
 [02:53:07] Art Bell:  
 No.
@@ -3486,7 +3486,7 @@ Okay. Took me a while to get to a phone. First-time caller. For me, myself, I do
 Well, I was simply trying to prove a point that these truckers' networks that that are popping up here and there across the country are not necessarily an automatic listen for truckers.
 
 [02:55:05] Caller 45 (Benson):  
-I agree. You know, there is one old trucker's network, I guess you would say, that I was born in that city. So every now and then I catch to see what the weather's like or whatever if I'm on that side or whatever. But if I'm going down the road and everything and I want to listen to something besides the clock box, I turn that sucker off and listen to you. If it's daytime, you know, I listen to some doctor shows or whatever, but not really into music that much.
+I agree. You know, there is one old trucker's network, I guess you would say, that I was born in that city. So every now and then I catch to see what the weather's like or whatever if I'm on that side or whatever. But if I'm going down the road and everything and I want to listen to something besides the clock box, I turn that sucker off and listen to you. If it's daytime, you know, I listen to some doctor shows or whatever, but I'm not really into music that much.
 
 [02:55:32] Art Bell:  
 I hear you. I hear you. Thank you very much for the call and the support. Look, music is all right, and you know me-I love music, but it's only good for a while, and it kind of wears on you after a while. And what will really pass the hours is talk radio. So you know, after you've musicked out, and that doesn't take very long, then you're ready for something a little more stimulating that keeps your mind going instead of just going thump thump thump. First time caller line, you're on the air. Hi.
