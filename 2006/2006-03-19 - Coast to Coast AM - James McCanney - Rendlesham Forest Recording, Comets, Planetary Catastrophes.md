@@ -400,7 +400,7 @@ Apart. This right now looks like an area here. Possibly it
 [00:24:29] Rendlesham patrol recording:  
 Could be a blast. The thinner sound. Here, you got to take it. My fingers, buddy. You too. Up to what? Seven. What? Just jumped up to seven tenths. Seven tenths, Seven tenths, right here in the center. huh. We found a small blast. What looks like a blasted or scruffed up area here. We're getting very positive reads. See, is that here in the center? Yes, it is. This is what we would assume would be the dead center. Just making up more as we go
 
-[00:25:03] Rendlesham patrol recording:  
+[00:25:03] Monroe Nevels (recording):  
 Along the whole area
 
 [00:25:06] Rendlesham patrol recording:  
@@ -412,10 +412,10 @@ Flying. Put it on the ground every once in a while. This looks like an abrasion 
 [00:25:55] Rendlesham patrol recording:  
 Okay, we'll catch that one way back. It's going around. Hold on, hit it there. I got the interest right over here. It looks like an abrasion point near the center. It is. Landing area. It may be old though. There's some stamp marks or something on it. It's going back around. And... Yeah, this is an awkward thing to use, isn't it? I don't want to see how carried I'm actually on my ears, but... Are we getting any further? I'm going to shut the recorder off until we find something. Picking up. Picking up? What are we up to? We're up to two or three units. Deflection. You're getting any close to one pod?
 
-[00:26:53] Rendlesham patrol recording:  
+[00:26:53] Monroe Nevels (recording):  
 Picking up something.
 
-[00:26:57] Rendlesham patrol recording:  
+[00:26:57] Monroe Nevels (recording):  
 Picking up.
 
 [00:27:00] Rendlesham patrol recording:  
