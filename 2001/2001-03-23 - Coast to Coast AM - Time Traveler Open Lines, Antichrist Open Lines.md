@@ -3325,7 +3325,7 @@ We had a tough time. Yes, yes. In the stock market, and I suppose we have you to
 Well, not exactly. I want people to build wealth. I think that people need to build wealth, and I think that people need to.
 
 [02:33:03] Art Bell:  
-If you want people to build wealth, and what are you doing? Screwing around, taking the Nasdaq from what, about 5,000 down to the paltry figure it's at now, what nineteen something or another.
+If you want people to build wealth, then what are you doing? Screwing around, taking the Nasdaq from what, about 5,000 down to the paltry figure it's at now, what nineteen something or another.
 
 [02:33:16] Caller 25:  
 Yeah, down there. Catastrophic. Well, however, you know that happens, and also I'd like to mention on these kids killing kids. Well, that is a bit overboard. I wouldn't suggest that. That's kind of.
@@ -4798,7 +4798,7 @@ Damn. I don't know how to respond to that. It's too evil for even me.
 Then I will wish you a good night.
 
 [03:18:59] Art Bell:  
-Yeah, I'm not going to say thanks for the call. That's for sure. That was bad. Maybe that was the one the guy was talking about earlier. Boy, he sounded bad. East of the Rockies, you're on the air. Turn your radio off, please. Hello.
+Yeah, I'm not going to say thanks for the call. That's for sure. That was bad. Maybe that was the one that I was talking about earlier. Boy, he sounded bad. East of the Rockies, you're on the air. Turn your radio off, please. Hello.
 
 [03:19:17] Caller 39:  
 Yes, my radio is off.
