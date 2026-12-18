@@ -1509,7 +1509,7 @@ It is with what we're playing here.
 That's correct.
 
 [01:53:47] Art Bell:  
-So, I agree with the people who say that if we don't tell people what it is, they're probably going to come up with a million different interpretations, as we just proved. A few of which will be very much like what you heard or I heard, but they'll still be very, very different. The only unambiguous thing here is that these do appear to be voices from the other side. Unless there's any other answer, is there any other possible answer that the two of you have come up with regard to what you're hearing, other than voices from the other side?
+So, I agree with the people who say that if we don't tell people what it is, they're probably going to come up with a million different interpretations, as we just proved. A few of which will be very much like what you heard or I heard, but they'll still be very, very different. The only unambiguous thing here is that these do appear to be voices from the other side. Unless there's any other answer, is there any other possible answer that the two of you have come up with, with regard to what you're hearing, other than voices from the other side?
 
 [01:54:24] Brendan Cook:  
 You know, really, there isn't any other answer that I've come up with. As I mentioned before, it is possible to get radio transmission, which we have picked up before.
@@ -1887,7 +1887,7 @@ All right. Well, this was recorded by GIS member Jenny, and in this clip, this w
 It's a child again, huh? All right. Here we go. That's so clear. Stay with me is so clear. One more time. Oh, no, question about it. That's a child saying " stay with me."
 
 [02:19:34] Brendan Cook:  
-And you know, honestly, I think that's one of the clearest child's voices that I've heard. With the exception of that, it's dark in here that we played on your show before.
+And you know, honestly, I think that's one of the clearest child's voices that I've heard. With the exception of that "It's dark in here" that we played on your show before.
 
 [02:19:43] Art Bell:  
 Yes.
@@ -2196,7 +2196,7 @@ Okay.
 Must be kind of weird cruising through the night in a truck, listening to this.
 
 [02:34:08] Caller 5 (Don):  
-Oh, it's terrific. I love it. I was up there in Wyoming just deeping it up, you know. Okay. My question is, okay, I go back east a lot, up into Massachusetts, and I ran into some just some ancient cemeteries up there, the middle of nowhere, very quiet, weeds growing up, stones kind of half tipped over and stuff. Have you ever done an investigation like in a place like that, before.
+Oh, it's terrific. I love it. I was up there in Wyoming just deeping it up, you know. Okay. My question is, okay, I go back east a lot, up into Massachusetts, and I ran into some just some ancient cemeteries up there, in the middle of nowhere, very quiet, weeds growing up, stones kind of half tipped over and stuff. Have you ever done an investigation like in a place like that, before.
 
 [02:34:32] Barbara McBeath:  
 Yes, we have, and we've recorded voices in those locations.
