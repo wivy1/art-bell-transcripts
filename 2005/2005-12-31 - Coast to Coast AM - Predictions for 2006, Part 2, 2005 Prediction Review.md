@@ -3334,7 +3334,7 @@ That's you.
 Oh my gosh, I feel blessed to be in, and I have everything from outer space to cows. Which would you prefer?
 
 [02:23:34] Art Bell:  
-From outer space to cows. Well, first of all, you can only make one prediction. That's one of the.
+From outer space to cows. Well, first of all, you can only make one prediction. That's one of the reasons.
 
 [02:23:41] Caller 65:  
 And there's no way that I can possibly tie these in. So let me.
