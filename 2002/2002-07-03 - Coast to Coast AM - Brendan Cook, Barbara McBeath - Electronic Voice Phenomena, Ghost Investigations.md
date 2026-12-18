@@ -1205,7 +1205,7 @@ Yeah, well, that's human nature-is to try and discern voices,
 Make order from disorder. Yes,
 
 [01:21:31] Brendan Cook:  
-Exactly. I mean, when we hear these, we automatically try to put them into languages, especially the English language, and make phrases out of them. And that's especially hard when we get voices and say German or other languages.
+Exactly. I mean, when we hear these, we automatically try to put them into languages, especially the English language, and make phrases out of them. And that's especially hard when we get voices in, say, German or other languages.
 
 [01:21:45] Art Bell:  
 I've got somebody asking my computer, why you're only getting snatches and parts of sentences and not more complete, you know, soliloquies of some sort, some real big message. You're just getting few words. Why do you think that is? They ask.
