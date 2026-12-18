@@ -4,7 +4,7 @@
 **Topics:** Truth or Trash, Fast Blast, Open Lines  
 
 [00:00:31] Art Bell:  
-From the high desert and the great American Southwest on the Fourth of July. I bid you all good morning, good evening, as the case may be. Yes, we are live tonight. Not yet another regurgitated recycling, relentless repeat with the real thing right now from the Tahitian and Hawaiian Islands eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, and worldwide on the internet. This is Coast to Coast AM. Top o' the morning, everybody. I'm Art Bell. It's good to be here, and as I said, we're live, not taking a day off, nor will we tomorrow. Be here both days and Sunday on Dreamland as well. So you get live talk radio, and I imagine across the dial it is nothing but regurgitation. Anyway, we may do we may do a little truth or trash. It seems like kind of a truth or trash night to me, and that's a lot of fun. Some of you will not know what truth or trash is, but you're about to find out. Let me roll by a few things here. One, I thought this was appropriate, Mr. Bell. All of you, happy Independence Day to you and your family. 220 years and counting. I hope it is not a countdown. Cheyenne in Palm Springs. That's a good question. You think it's a count up or a count down? Are we counting forward, or are we counting counting forward to some end point? I don't know. Hard 
+From the high desert in the great American Southwest on the Fourth of July. I bid you all good morning, good evening, as the case may be. Yes, we are live tonight. Not yet another regurgitated recycling, relentless repeat with the real thing right now from the Tahitian and Hawaiian Islands eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, and worldwide on the internet. This is Coast to Coast AM. Top o' the morning, everybody. I'm Art Bell. It's good to be here, and as I said, we're live, not taking a day off, nor will we tomorrow. Be here both days and Sunday on Dreamland as well. So you get live talk radio, and I imagine across the dial it is nothing but regurgitation. Anyway, we may do we may do a little truth or trash. It seems like kind of a truth or trash night to me, and that's a lot of fun. Some of you will not know what truth or trash is, but you're about to find out. Let me roll by a few things here. One, I thought this was appropriate, Mr. Bell. All of you, happy Independence Day to you and your family. 220 years and counting. I hope it is not a countdown. Cheyenne in Palm Springs. That's a good question. You think it's a count up or a count down? Are we counting forward, or are we counting counting forward to some end point? I don't know. Hard 
 
 Now, the latest from Saudi Arabia is kind of a surprise. No fertilizer bomb over there, folks. Three thousand pounds of plastic, normal construction type plastic, called RDX, rapid explosive type plastic, and they found part of a timer. This then is a sophisticated weapon, and not not some crude, thrown together fertilizer type bomb. So, in other words, somebody with a lot of money did this. Now, it still may be somebody inside Saudi Arabia, but they have ruled out Iraq. They have ruled out Syria, and they have not ruled out Iran. It may be Iran. If it is, we've got a problem, or the president has a problem. The day is going to come when we are going to come to blows with the nation of Iran. It is not if; it's when. We'll see. An independent safety inspection team has a dire warning for the U.S. Space Agency: either use slow plans to cut shuttle program costs, or you risk a serious accident. Anybody want to take a ride? Boris Yeltsin appealing in his victory for reconciliation with the communists, not very likely. President Clinton praising Yeltsin's victory. L.A. partying as usual. Five injured there in an immigration protest. The question whether illegal aliens should or should not receive benefits when they come to this country, and one person was injured seriously, several others injured somewhat less seriously. No more bodies found in the fireworks factory that blew up, and so that story continues. The first lady has marked American independence by being overseas in Czechoslovakia. Very patriotic. And Charles has made Diana an offer of, I don't know, 30 million, something like that, and she can keep her title. And that is about the extent of the news as it is on this day. 
 
@@ -1436,7 +1436,7 @@ Yeah.
 All right.
 
 [01:05:00] Caller 37 (Lance):  
-I'll tell you in a minute because I saw this, and telepathically, one guy said to the second guy, "Do you think he saw us?" The second one said, "No, I don't think so." The first one said, "Good, it saved his life." Now you understand. I did. I couldn't hear him doing seventy miles an hour, but I heard him say it. Believe me. Well, I I went back home. I was living in a on the mainland. Next morning, God went bought a newspaper trying to find out what had happened. The the names were kind of sketchy. One of them was named Doctor Valentine. One was named Doctor Jessup. I think, and an article said that Doctor Jessup was taking a manuscript that involved the Philadelphia Project out to out Rickenbacker Causeway to Key Biscayne Island to give him the book, but he never made it. So, and but these two guys were the the last two living doctors that had been involved in in for four days. I walked around in 1959, and it was the scariest. One of the scariest.
+I'll tell you in a minute because I saw this, and telepathically, one guy said to the second guy, "Do you think he saw us?" The second one said, "No, I don't think so." The first one said, "Good, it saved his life." Now you understand. I did. I couldn't hear him doing seventy miles an hour, but I heard him say it. Believe me. Well, I I went back home. I was living in a on the mainland. Next morning, I got- went and bought a newspaper trying to find out what had happened. The the names were kind of sketchy. One of them was named Doctor Valentine. One was named Doctor Jessup. I think, and an article said that Doctor Jessup was taking a manuscript that involved the Philadelphia Project out to out Rickenbacker Causeway to Key Biscayne Island to give him the book, but he never made it. So, and but these two guys were the the last two living doctors that had been involved in in for four days. I walked around in 1959, and it was the scariest. One of the scariest.
 
 [01:05:59] Art Bell:  
 And and what was the real date?
@@ -2515,7 +2515,7 @@ He's still alive.
 I see. It's truth.
 
 [01:49:06] Art Bell:  
-You say it's truth. All right. You like that? All right. Thank you. There's one says truth. East of the Rockies, you're on the air. What do you say, truth or trash? Truth. Truth. Really.
+You say it's truth. All right. You like that? All right. Thank you. There's one that says truth. East of the Rockies, you're on the air. What do you say, truth or trash? Truth. Truth. Really.
 
 [01:49:17] Caller 73:  
 Just the way he told it.
@@ -2886,7 +2886,7 @@ So I'm not into plants, but I decided, "Hey, why not take care of it, nurse it, 
 Right.
 
 [02:00:43] Caller 78 (Raven):  
-So I kept it around. on top of the hut. It's beautiful. It grows the whole thing. Well, about six, seven days ago, it had come out, and we have smudge. We have two cats, and one's named Smudge. Smudge had gotten tangled up in the ivy plant, and we thought maybe he had a heart attack or died or was frustrated or whatever, and he was all wrapped up into the plant. Yeah, we took him to the vet, and he said that either he choked on it, something happened, and the cat died. We were really upset about it, the whole thing. Tonight, to celebrate the Fourth of July, we went out to dinner. We went into the restaurant. We had to wait because the lines were so long and everything.
+So I kept it around. on top of the hut. It's beautiful. It grows the whole thing. Well, about six, seven days ago, it had come out, and we have smudge. We have two cats, and one's named Smudge. Smudge had gotten tangled up in the ivy plant, and we thought maybe he had a heart attack or died or was frustrated or whatever, and he was all wrapped up into the plant. Yeah, we took him to the vet, and he said that either he choked on it, something happened, and the cat died. We were really upset about it, the whole thing. Tonight, to celebrate the Fourth of July, we went out to dinner. When we went into the restaurant, we had to wait because the lines were so long and everything.
 
 [02:01:29] Art Bell:  
 Yes,
@@ -2937,7 +2937,7 @@ All right. East of the Rockies, Ravens, Ivy, killing plant story. Truth or trash
 This is the plant. The story is true.
 
 [02:03:15] Art Bell:  
-Really? All right. Thank you. Wild card line, Ivy's no, Ivy Ravens, Ivy plant story. Truth or trash?
+Really? All right. Thank you. Wild card line, Ivy's, no, Ivy. Raven's ivy plant story. Truth or trash?
 
 [02:03:23] Caller 81:  
 I believe it's trash because I'd be still so shook up I wouldn't even have called.
@@ -3227,7 +3227,7 @@ Do you know where your cat comet is right now?
 Actually, I do. Yes, I do. East of the Rockies, you're on the air.
 
 [02:13:33] Caller 114:  
-Yes, Art. I just like to tell you that I love your show. This first time I've ever listened to it, and I'd like for you to tell me other times that it's going to be on.
+Yes, Art. I just like to tell you that I love your show. This is the first time I've ever listened to it, and I'd like for you to tell me other times that it's going to be on.
 
 [02:13:41] Art Bell:  
 Probably every now and then. Keep listening. First time caller line, you're on the air.
@@ -3793,7 +3793,7 @@ Did he use a number one or number two lens?
 That's disgusting. First time caller line. You're on the air.
 
 [02:33:14] Caller 189:  
-Hi Art. I just have a little poem for you about Fourth of July. Can I read it?
+Hi Art. I just have a little poem for you about the Fourth of July. Can I read it?
 
 [02:33:18] Art Bell:  
 If it's little.
