@@ -927,7 +927,7 @@ Truth is, it's a it's a toss up. All my indicators are that it is that it is abs
 [01:18:36] Art Bell:  
 Going to be a close one. All right, Michael Lindemann, hold on for a moment while we ID. Be right back to you.
 
-[01:18:47] Unknown Speaker 2:  
+[01:18:47] Unknown Speaker 2 (recording):  
 Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
 
 [01:18:54] Art Bell:  
