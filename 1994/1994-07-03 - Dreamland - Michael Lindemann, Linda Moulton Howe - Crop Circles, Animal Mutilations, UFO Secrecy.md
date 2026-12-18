@@ -245,7 +245,7 @@ All right. Well, listen, we've got to hold it right there, Michael. Okay. At the
 [00:21:43] Unknown Speaker 1:  
 You are listening. A listen. You'll get an earful.
 
-[00:21:49] Ross Mitchell:  
+[00:21:49] Ross Mitchell (recording):  
 Talk Radio 102 FM.
 
 [00:23:30] Janet Rudd:  
