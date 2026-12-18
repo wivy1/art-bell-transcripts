@@ -641,10 +641,10 @@ Hello.
 Hello.
 
 [00:34:40] Unknown Speaker 1:  
-Hi. Hi.
+Hi.
 
 [00:34:41] Art Bell:  
-Where, where are you, ma'am?
+Hi. Where, where are you, ma'am?
 
 [00:34:42] Caller 4:  
 I'm in Houston.
