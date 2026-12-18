@@ -222,7 +222,7 @@ Oh yes.
 And I remember I was laying in bed, I was drifting off to sleep, and you had a bumper music. You know, I found out it was a Highwayman.
 
 [00:35:59] Caller 4 (Caleb):  
-And well, next morning I was talking to my dad about it, talking about your show and everything. And he told me what the song was. I just couldn't get out of my head. I remember waking up in middle of night, you know, just writing down little notes, you know, little lyrics for the song.
+And well, next morning I was talking to my dad about it, talking about your show and everything. And he told me what the song was. I just couldn't get out of my head. I remember waking up in the middle of the night, you know, just writing down little notes, you know, little lyrics for the song.
 
 [00:36:13] Art Bell:  
 When I when I first heard that song, it was like a haunting had descended on me. I'm not kidding you, like a haunting, almost like a haunting. Music does that to you, of course. It it haunts you, and that's what that song did to me. And so the other day when I heard that Johnny Cash had unexpectedly passed away, I understand he was ill, but man, that really, really hit me hard. The Ritter death, and then I was up very late and then within hours, of course, the death of Johnny Cash and I don't know, I don't know what you know. I'm not exactly what you would call a monstrous country music fan, but for some reason, the death of Johnny Cash almost hit me like Lennon's death.
