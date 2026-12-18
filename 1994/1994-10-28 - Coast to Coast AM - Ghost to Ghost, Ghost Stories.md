@@ -642,7 +642,7 @@ Morning, Art.
 Hi.
 
 [00:54:26] Caller 11 (Dave):  
-Dave from Portland, Oregon, KEX Country.
+This is Dave from Portland, Oregon, KEX Country.
 
 [00:54:28] Art Bell:  
 Wonderful, Dave. Glad to have you.
@@ -2302,7 +2302,7 @@ Yes, I have two quick ghost stories to tell you about. My girlfriend lives in a 
 Yes.
 
 [02:32:59] Caller 35 (Kevin):  
-And her house was buried on Chalmette Battlefield, and her mother and father will always tell me about these ghost stories that they was happen in the house and everything. And I never really believed it too much, you know. So I would always make fun of it and everything. And we went and rented a bunch of ghost stories from the video store, and we're all in the living room together alone, and we're watching Amityville Horror.
+And her house was buried on Chalmette Battlefield, and her mother and father would always tell me about these ghost stories that they was happening in the house and everything. And I never really believed it too much, you know. So I would always make fun of it and everything. And we went and rented a bunch of ghost stories from the video store, and we're all in the living room together alone, and we're watching Amityville Horror.
 
 [02:33:25] Art Bell:  
 Yes.
@@ -3043,7 +3043,7 @@ That's all right.
 [03:21:46] Caller 48:  
 I drove out to the country one night and drove out to our house. We had a long gravel road, and our house was about 200 yards back from the main road. We actually lived at the end of a cul-de-sac, and we were the only house out there.
 
-And I got home, and I pulled into the driveway, and we were all sitting around the living room- my sister, my mom, and I. And the dog started barking. We had two Labrador retrievers, and they were barking at the front door. And I opened the front door, thinking it might be a deer they were barking at, or you know, another wild dog or something.
+And I got home, and I pulled into the driveway, and we were all sitting around the living room- my sister, my mom, and I. And the dogs started barking. We had two Labrador retrievers, and they were barking at the front door. And I opened the front door, thinking it might be a deer they were barking at, or you know, another wild dog or something.
 
 [03:22:14] Art Bell:  
 Of course.
