@@ -513,7 +513,7 @@ As far as we know, other all other mammals do not, as far as we know, contemplat
 Based on animal behavior, there's no reason to believe at this point that no animal has given evidence for you know reasons for us to believe that they are spiritual creatures. The only other animal that was spiritual that we do believe was religious was Neanderthal man, which was basically our closest descendant. And Neanderthal man, for instance, buried his dead with artifacts implying that he believed he was sending the dead somewhere else. So they did have certain spirit-like religious icons and iconologies, which were iconographs, which lead us to believe that there was another animal that walked the earth at one time that looked out there with some form of a belief system. Again, it's more than likely that Neanderthal man also had an incipient sense of self-conscious awareness and therefore his own mortality. He must have, if he was burying his dead with a ritual. Other than that, no other animal. The only other animal that people throw out of you know, well, what about elephants? And elephants have an elephant graveyard. It's really just that elephants, you know, isolate themselves when they're dying, and probably the adaptive value of that is simply that they're these tremendous animals. If an amoeba dies, it disintegrates in seconds. It doesn't have to isolate itself. If elephants live in a certain community and they just drop dead all the time in the midst of their communities, they're going to be ten tons of rotting flesh, spreading bacteria and killing off their you know their animals, so they tend to isolate themselves and die in what we call elephant cemetery. But it's not because they're believing that they're going somewhere special. You know they don't erect edifices which are suggestive of shrines. They don't gather in groups and look upward at the sky and chant or pray. None of their behaviors indicate that they're that they are religious creatures.
 
 [01:07:57] Art Bell:  
-I think your arguments are so compelling that in my view the religious community should snap your book up like crazy. Now that that may not occur, and in fact they just may be very very angry, which they are a lot of when they listen to you, but I would think the objective out there, the thinking would snap your book up and try and shoot holes in the whole thing. And I actually would hope that that would happen,
+I think your arguments are so compelling that in my view the religious community should snap your book up like crazy. Now that that may not occur, and in fact they just may be very very angry, which they are a lot of times when they listen to you. But I would think the objective out there, the thinking, would snap your book up and try and shoot holes in the whole thing. And I actually would hope that that would happen,
 
 [01:08:27] Matthew Alper:  
 Or maybe not shoot holes necessarily, but maybe start to adjust and adapt to science, just like the church has had to do throughout the progress of time.
@@ -534,7 +534,7 @@ Yeah, it's in Barnes and Noble.
 Oh, it is.
 
 [01:09:50] Matthew Alper:  
-Yeah, it can be ordered through any bookstore, through Borders, any even local bookshops. Or again, in New York City, I suggest people go to Coliseum Books, where all the copies are signed. That's on Broadway in Fifty Seventh Street.
+Yeah, it can be ordered through any bookstore, through Borders, any even local bookshops. Or again, in New York City, I suggest people go to Coliseum Books, where all the copies are signed. That's on Broadway and 57th Street.
 
 [01:10:07] Art Bell:  
 Really?
@@ -549,7 +549,7 @@ Have you ever heard the words John Lennon's "Imagine"? Have you ever heard "Imag
 Ah, yes, I have. Yeah. You played it last time.
 
 [01:10:26] Art Bell:  
-Yeah, it's an Alper song all the way. Hold on. We'll go to the phones if you're up for it. All right?
+Yeah, it's an Alper song all the way. Listen, hold on. We'll go to the phones if you're up for it. All right?
 
 [01:10:34] Matthew Alper:  
 I'm up for it.
