@@ -412,13 +412,13 @@ Stay planted, everybody. I've got guests, Mike Rogers, who was the crew chief, a
 A lot slower. Yeah, we we headed back up there and very very slowly, very cautiously. We were still in a mild state of panic. I mean, it wouldn't have taken much to cause us to turn around and run, but we were headed that way, and we did get back to the site where where this had happened. Upon doing so, since the thing was gone and there was no trace of it, it took a little bit of time to actually make certain that we had the right clearing, but once we had done that and were certain we had the right place, and we're sure that we were in the right spot, we took a flashlight out of the glove box and shone it around there while we were still in the truck. Not seeing anything, shone the flashlight into the clearing where Travis had fallen, and he wasn't there either.
 
 [00:24:27] Art Bell:  
-No depression in the ground like in the cartoons, you know, a Travis Walton depression in the ground.
+No depression in the ground, like in the cartoons? You know, a Travis Walton depression in the ground.
 
 [00:24:32] Mike Rogers:  
-Well,
+Well...
 
 [00:24:32] Art Bell:  
-Nothing like that.
+Nothing like that?
 
 [00:24:33] Mike Rogers:  
 This was 90 to 100 feet away where he fell, 90 to 100 feet from the road.
@@ -427,25 +427,25 @@ This was 90 to 100 feet away where he fell, 90 to 100 feet from the road.
 Right.
 
 [00:24:39] Mike Rogers:  
-And so you know you couldn't have seen a depression from that distance, but we you know we was a slash pile, a pile of logging debris, there in the middle of this clearing, which Travis had been standing next to when when he'd gotten hit, and so we used that as kind of a locating device, and he wasn't anywhere in that clearing that we could see. Brother. So we just shone the light around for a while, still being very cautious, very timid, frightened, completely mentally overwrought. Just you know, emotions were at a high point.
+And so, you know, you couldn't have seen a depression from that distance. But we, you know, we... there was a slash pile, a pile of logging debris there in the middle of this clearing, which Travis had been standing next to when when he'd gotten hit, and so we used that as kind of a locating device, and he wasn't anywhere in that clearing that we could see. Brother. So we just shone the light around for a while, still being very cautious, very timid, frightened, completely mentally overwrought. Just you know, emotions were at a high point.
 
 [00:25:24] Art Bell:  
 You were probably in a state of shock.
 
 [00:25:26] Mike Rogers:  
-Oh yeah, I'm sure that that we were. I mean, I know a shock has been explained to me like, and I was definitely in a state of shock. And the other guys later on explained their feelings of it similarly. But we eventually pulled the truck up into the clearing, where the headlights of the truck shone right into the clearing and right where Travis had fallen. And then there was another discussion that had to take place about getting out of the truck and looking around. And again, it was a unanimous decision that everybody do it together, rather than me or Ken getting out. Everybody decided to go with us rather than stay in the truck alone. So we were all walking around out there, but we were all very close to each other, you know, shoulder to shoulder.
+Oh yeah, I'm sure that that we were. I mean, I know what shock has been explained to me like, and I was definitely in a state of shock. And the other guys later on explained their feelings of it similarly. But we eventually pulled the truck up into the clearing, where the headlights of the truck shone right into the clearing and right where Travis had fallen. And then there was another discussion that had to take place about getting out of the truck and looking around. And again, it was a unanimous decision that everybody do it together, rather than me or Ken getting out. Everybody decided to go with us rather than stay in the truck alone. So we were all walking around out there, but we were all very close to each other, you know, shoulder to shoulder.
 
 [00:26:15] Art Bell:  
 Sure,
 
 [00:26:15] Mike Rogers:  
-Six men. You know, just as close together as they could get.
+Six men, you know, just as close together as they could get.
 
 [00:26:19] Art Bell:  
 I understand.
 
 [00:26:20] Mike Rogers:  
-And we had the one flashlight, but we walked up and down the ridge. We looked for everything. The only tracks we could find, which were barely visible in the pine needles, intermittently a heel mark in the edge of the road that I saw before we got out of the truck. And then, you know, there was you could see the pine needles were disturbed there where Travis had fallen, where he had stood. But that was the only sign of him. There was nothing else there, and there were no footprints in the road leading out. But you know, from what we saw of the way that this thing hit him and how he flew backwards and how he hit the ground, it, it was pretty unanimous feeling among us that that he wouldn't have gotten up from where he lay, you know.
+And we had the one flashlight, but we walked up and down the ridge. We looked for everything. The only tracks we could find, which were barely visible in the pine needles, intermittently a heel mark in the edge of the road that I saw before we got out of the truck. And then, you know, there was... you could see the pine needles were disturbed there where Travis had fallen, where he had stood. But that was the only sign of him. There was nothing else there, and there were no footprints in the road leading out. But you know, from what we saw of the way that this thing hit him and how he flew backwards and how he hit the ground, it, it was pretty unanimous feeling among us that that he wouldn't have gotten up from where he lay, you know.
 
 [00:27:12] Art Bell:  
 So he had to be taken.
