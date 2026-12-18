@@ -1810,7 +1810,7 @@ Yeah,
 [01:39:52] Art Bell:  
 Sort of. Again, okay. It's obvious to me that Zahi's accent and the fact that he is thinking in Egyptian is, you know, is obviously tarnishing what we can get clearly. Hold right where you are, David. When we come back, we will move into some classic reversals, all-time classic reversals in the final half hour. This is Coast to Coast AM.
 
-[01:40:41] Ross Mitchell:  
+[01:40:41] Ross Mitchell (recording):  
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499. 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now, here again is Art.
 
 [01:41:02] Art Bell:  
