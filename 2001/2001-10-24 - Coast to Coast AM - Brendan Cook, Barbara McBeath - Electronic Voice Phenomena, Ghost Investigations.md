@@ -1019,7 +1019,7 @@ Yes, she's gorgeous. She's cool.
 She's an absolute beauty.
 
 [00:42:32] Caller 15 (Anne):  
-Art, we love your show. I'm not going to spend a long time on here. I just wanted to tell you that I live here in an old farmhouse in the Missouri Ozarks, and at night time, during the quiet hours, I turn on my CCRadio and light my candle, can fasten my seat belt and prepare to take a ride.
+Art, we love your show. I'm not going to spend a long time on here. I just wanted to tell you that I live here in an old farmhouse in the Missouri Ozarks, and at night time, during the quiet hours, I turn on my CCRadio and light my candle and fasten my seat belt and prepare to take a ride.
 
 [00:42:48] Art Bell:  
 Well, you're going for a ride this next hour. Thank you very much, hon. Here she is. This is Crystal Gayle, and yes, she sang this one for me, and I guess all of you, all about the program.
@@ -2096,7 +2096,7 @@ They're just too new.
 Well, you know, along with some other ones we haven't posted yet, and other ones that we haven't played on the show.
 
 [01:57:40] Art Bell:  
-I have a. Can I ask a question?
+I have a- can I ask a question?
 
 [01:57:42] Brendan Cook:  
 Yes.
