@@ -2472,7 +2472,7 @@ Yes,
 [02:33:15] Caller 47 (Milton):  
 I know where he can get it for eight bucks.
 
-[02:33:17] Unknown Speaker 7:  
+[02:33:17] Art Bell:  
 Well,
 
 [02:33:18] Art Bell:  
