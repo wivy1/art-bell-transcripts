@@ -318,7 +318,7 @@ Well, the Phoenix 1997 lights were... There were quite a few parallels with the 
 Now, do you mean actual physical parallels or media coverage parallels, or both?
 
 [00:36:08] Colm Kelleher:  
-Well, parallels in the fact that there were hundreds of people who saw the V-shaped formation of lights. They were... There was a lot of media attention. Eventually, the Phoenix lights. You know, USA Today did a fairly big spread, but several months after the event.
+Well, parallels in the fact that there were hundreds of people who saw the V-shaped formation of lights. They were... There was a lot of media attention eventually out of the Phoenix lights. You know, USA Today did a fairly big spread, but several months after the event.
 
 [00:36:30] Art Bell:  
 That's right. We reported on it here, and it seems to me about three or four months later, kaboom! All of a sudden, it was like it happened last night.
@@ -766,7 +766,7 @@ All right. First of all, I just want to say, Art, I really have to admire you be
 Thank you.
 
 [01:19:00] Caller 3:  
-And secondly, I was wondering. I was listening to the news the other day, and I was wondering if you thought that maybe there was a connection between all the wildfires. And I was listening. There's going to be a volcano eruption that could cause 150-foot waves, tsunami.
+And secondly, I was wondering. I was listening to the news the other day, and I was wondering if you thought that maybe there was a connection between all of the wildfires. And I was listening. There's going to be a volcano eruption that could cause 150-foot waves, tsunami.
 
 [01:19:16] Art Bell:  
 Oh no! Well, no. Wait a minute. These are all different things. There is a story saying that if there is a an earthquake in the mid-Atlantic, that it could produce tsunamis that would wipe out East Coast cities. That's what you're referring to, right?
@@ -784,7 +784,7 @@ Yes, definitely. I think in the last several months, certainly we've had a lot m
 Let me tell you something that NIDS probably should be looking at right now. I'm sure you've heard about this, but all of a sudden, Colm, there are animal attacks going on all over the world. Shark attacks in absolutely incredible numbers. I mean, sharks have always, from time to time, attacked, but it's going on almost constantly now. Bears are attacking people. Animals are behaving suddenly in a very, very bizarre fashion. Some insects are virtually disappearing that ought to be around. Some pretty weird things are going on. I don't know what it means, but I do observe it is occurring.
 
 [01:21:11] Colm Kelleher:  
-Yeah, I've seen those reports too, especially the sharks. It seems pretty intense if you're living out in Florida. But we're not aware though of any specific linkage between the you know between these attacks and anything else in the paranormal area. But I do know that the incidents and the intensity of the paranormal slash UFOs are definitely on the increase.
+Yeah, I've seen those reports too, especially the sharks. It seems pretty intense if you're living out in Florida. But we're not aware though of any specific linkage between the you know between these attacks and anything else in the paranormal area. But I do know that the incidence and the intensity of the paranormal slash UFOs are definitely on the increase.
 
 [01:21:42] Art Bell:  
 Right, right. West of the Rockies, you're on the air with Colm Kelleher. Good morning.
