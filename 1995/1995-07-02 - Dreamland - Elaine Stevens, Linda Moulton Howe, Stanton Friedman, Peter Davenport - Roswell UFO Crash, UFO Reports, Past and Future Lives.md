@@ -150,7 +150,7 @@ Most recently, we took a call from Adair County in Southwest Iowa. Two young gen
 [00:19:47] Art Bell:  
 All right, I actually that one I want to hear about. All right, hold on, stay right where you are, Peter Davenport. We'll be right back to you. Packing a lot into tonight's Dreamland. Listen, a very special issue of our newsletters coming out. If you don't order it by midnight tonight, you won't get it. The number is 1-800-917-4278. 1-800-917-4278.
 
-[00:20:22] Unknown Speaker 1:  
+[00:20:22] WTAZ call-in promo:  
 Quit the talking and start talking. Call now and get in on the conversation on Talk One O Two.
 
 [00:20:29] Ross Mitchell (recording):  
