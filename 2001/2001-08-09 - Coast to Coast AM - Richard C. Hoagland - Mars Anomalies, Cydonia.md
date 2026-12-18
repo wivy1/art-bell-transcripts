@@ -1877,7 +1877,7 @@ It comes up in two places.
 Right. Bipolar disorder. Sure, sure.
 
 [01:33:48] Richard C. Hoagland:  
-There is no way that these can be dust, because dust. I mean, the airs of Mars flow all around the planet. You have global dust storms, boys and girls. That's what we just stopped discussing, right? So how can you falling down, you know, steep cliffs and other places on Mars only in two areas that are 180 degrees apart? So I looked at this, I looked at this, I looked at this.
+There is no way that these can be dust, because dust. I mean, the airs of Mars flow all around the planet. You have global dust storms, boys and girls. That's what we just stopped discussing, right? So how can you be falling down, you know, steep cliffs and other places on Mars only in two areas that are 180 degrees apart? So I looked at this, I looked at this, I looked at this.
 
 [01:34:11] Art Bell:  
 You can't. It's water.
@@ -2219,7 +2219,7 @@ So what we did is we had Efrain wrap his map around a globe of Mars, and you win
 Right.
 
 [01:46:47] Richard C. Hoagland:  
-Fewer stains are on the opposite side, and what are called the Arabia bulge.
+Fewer stains are on the opposite side of what are called the Arabia bulge.
 
 [01:46:50] Art Bell:  
 Right.
@@ -3062,7 +3062,7 @@ Live off the land. Live on Mars, and perhaps even begin slowly converting Mars b
 What it was.
 
 [02:20:19] Art Bell:  
-All right, hold on, Richard. We're at the bottom of the hour. My guest is Richard C. Hoagland, and he's laid it out for you. What he thinks the mystery of Mars was and is, and what it would mean for us, and might mean for us relatively soon if we get up our butts and get on the way back to Mars. We'll be right back.
+All right, hold on, Richard. We're at the bottom of the hour. My guest is Richard C. Hoagland, and he's laid it out for you. What he thinks the mystery of Mars was and is, and what it would mean for us, and might mean for us relatively soon if we get off our butts and get on the way back to Mars. We'll be right back.
 
 [02:20:45] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
@@ -3257,10 +3257,10 @@ So no one knows. But because it's so powerful and it answers so many things, wha
 It almost is because
 
 [02:29:42] Richard C. Hoagland:  
-The net is democratic. The net is everywhere, and everybody talks to everybody, particularly with email. So it's going to get read, and we're going to make sure we're going to send copies to all the key people in electronic form, so they can't avoid having it come in their mailbox. It's going to have to take root somewhere because it answers too many questions, and if you're serious about finding out, if you're really a scientist at heart and you want to know what makes things tick, it's got to percolate down to where even if they never acknowledge that we came up with it, which I doubt they would do, like Europa, it will get used and moved, and it will move, processed, and we'll have missions based on this model. And that is another political prediction tonight. I think this is so powerful. You know, an idea whose time has come, that it will get used even if it's abused, and we again, you know, kind of get ignored. But in the short term, I don't care about that because, as you said very rightly, opening the show, if this is true, if the water is there in the amounts we now believe, it makes a man mission mandated for a whole bunch of reasons and economically trivial to do.
+The net is democratic. The net is everywhere, and everybody talks to everybody, particularly with email. So it's going to get read, and we're going to make sure we're going to send copies to all the key people in electronic form, so they can't avoid having it come in their mailbox. It's going to have to take root somewhere because it answers too many questions, and if you're serious about finding out, if you're really a scientist at heart and you want to know what makes things tick, it's got to percolate down to where even if they never acknowledge that we came up with it, which I doubt they would do, like Europa, it will get used and moved, and it will move, processed, and we'll have missions based on this model. And that is another political prediction tonight. I think this is so powerful. You know, an idea whose time has come, that it will get used even if it's abused, and we again, you know, kind of get ignored. But in the short term, I don't care about that because, as you said very rightly, opening the show, if this is true, if the water is there in the amounts we now believe, it makes a manned mission mandated for a whole bunch of reasons and economically trivial to do.
 
 [02:30:51] Art Bell:  
-How hard would it be, assuming that you are correct and the water is there, for a man mission to derive everything they would need to virtually sustain life? I don't see that part yet.
+How hard would it be, assuming that you are correct and the water is there, for a manned mission to derive everything they would need to virtually sustain life? I don't see that part yet.
 
 [02:31:05] Richard C. Hoagland:  
 Well, here's what happens: you land on Mars where these stains are, and there are areas. By the way, you know the
