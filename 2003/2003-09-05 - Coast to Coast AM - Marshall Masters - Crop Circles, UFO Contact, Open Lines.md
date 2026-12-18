@@ -2508,7 +2508,7 @@ Look into this historical artwork thing. You've had to get.
 Wait a minute. Slow up. Hold it. Hold it. Hold it. Slow up. Turn your radio off.
 
 [02:30:39] Caller 30 (Ryan):  
-Gosh, I'm going to run further away from the room. I'm at a friend's house here, this this has just been the best evidence of of
+Gosh, I'm going to run further away from the room. I'm at a friend's house here. But to me, this has just been the best evidence of of
 
 [02:30:49] Art Bell:  
 Historical. Hold on, hold on, slow down. Historical artwork. What historical artwork?
