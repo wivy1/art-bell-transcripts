@@ -649,7 +649,7 @@ And they do, in fact, allow her to come in with her winnings. And when she wins 
 [00:56:49] Art Bell:  
 All right. All right. All right. We're at the bottom of the hour. This is incredible. I want you to hold on. Neil Slade is my guest, and we're going to take a break here and be right back. This is Coast to Coast AM. I'm Art Bell.
 
-[00:57:04] Ross Mitchell:  
+[00:57:04] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell.
 
 [00:57:07] Art Bell:  
@@ -1615,7 +1615,7 @@ Okay, we're talking about the frontal lobes pop. Imagine what that feels like.
 [01:54:43] Art Bell:  
 Yeah. Oh, it must be incredible! All right, Neil Slade, hang on. We're going to take calls when we come back. If you've been with us for a while, then I do presume you're following this, and it absolutely makes sense. Think about that puddle, though, folks.
 
-[01:55:01] Ross Mitchell:  
+[01:55:01] Ross Mitchell (recording):  
 Now again, here's Art.
 
 [01:55:03] Art Bell:  
@@ -2005,7 +2005,7 @@ It's been a great pleasure for me as well, Art. Thank you very much.
 [02:29:15] Art Bell:  
 Take care. That's Neil Slade. All right. Tomorrow night, his condition allowing, we are going to have Dannion Brinkley here, and he will be here in the second hour of the program. Dannion Brinkley. Again, though, as you know, he is recovering from a very serious condition, which you'll hear more about tomorrow night. And his health allowing, he will be with us tomorrow evening. I would like to remind you that I have two books. Actually, now I'm sorry to say, just one book. We have a new offer. All of The Art of Talk. The Art of Talk is gone, sold out. I warned you that it was about to be sold out. Well, it's sold out. Here's the deal that we've got for you. You can order the Art of Talk, the first book I wrote about talk radio and myself and my life, blah blah, all the rest of it, on audio. We do have audio versions of it available that I will autograph for you, and/or of course my new book, The Quickening. We are offering autographed copies of that as well. This will only extend for a very few more days. In other words, it's almost all over. But the shouting. I said I would do this for a very slim period of time near Christmas. That slim period of time is now. The Art of Talk hardback is already sold out as of tonight, but we are offering one. Well, actually, two things. You can get either one or both, and that is the audio version of The Art of Talk, autographed. I say, and of course The Quickening autographed. But this offer is only going to last a few more days. The number to call is 1-800-864-7991. Write that number down. Better yet, call it right now. It is good 24 hours a day. It's 1-800-864-7991. You know, I'm out here in the desert where they have those little signs, last chance gas for 200 miles or something like that. They used to have them anyway. This is kind of like that. This offer is kind of like that. It is the last time I'm ever going to be autographing, so either take advantage of it now or it's going to be gone. 1-800-864-7991. In some markets, we'll be back with one more hour. We'll cover what has occurred in Reno and take some reports, and I've got several other things for you. This is Coast to Coast AM. I'm Art Bell.
 
-[02:32:03] Ross Mitchell:  
+[02:32:03] Ross Mitchell (recording):  
 This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:32:11] Art Bell:  
