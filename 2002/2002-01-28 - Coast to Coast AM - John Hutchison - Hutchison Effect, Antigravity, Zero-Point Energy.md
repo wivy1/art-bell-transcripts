@@ -484,7 +484,7 @@ Yeah,
 You didn't even like leaving your agoraphobia. That's a fear of leaving a house, right?
 
 [00:26:17] John Hutchison:  
-Basically, yeah. I didn't have any, you know, a bit of an oddball then, and didn't have that many friends. So to be instantly thrust into the limelight, yeah, it was intriguing. Probably
+Basically, yeah. I didn't have any, you know, I was a bit of an oddball then, and didn't have that many friends. So to be instantly thrust into the limelight, yeah, it was intriguing. Probably
 
 [00:26:31] Art Bell:  
 Very scary for you.
@@ -511,7 +511,7 @@ Until this happened for a couple of years. Until and rolling Super 8 film, the o
 Sure.
 
 [00:27:59] John Hutchison:  
-I don't think you got that, but it's about 500 hours of stuff. What happened was that Alex Pezarro, George Hathaway, suggested I go to Toronto and sign a document.
+I don't think you got that, but there's about 500 hours of stuff. What happened was that Alex Pezarro, George Hathaway, suggested I go to Toronto and sign a document.
 
 [00:28:12] Art Bell:  
 Sign a document?
