@@ -279,7 +279,7 @@ I'd love to see her get on the air. I have to force her on the air. We do a litt
 Speaking of your radio station, you don't stream.
 
 [00:39:10] Art Bell:  
-No, we don't stream. Well, you know, there's good reason for that, and and and I'm glad you asked the question because I can answer this for everybody. Do you know? And I I don't have the exact figures with me, but you play music like for our audience here in in Pahrump, right? And we pay BMI and ASCAP and whoever that other one is. You know, we pay for that. But if you stream, then you have to pay like 200% or 300% more. It's incredible, and so that stops the streaming. Believe me, it stops it. That's why so many stations stop their streaming because of those charges.
+No, we don't stream. Well, you know, there's a good reason for that, and and and I'm glad you asked the question because I can answer this for everybody. Do you know? And I I don't have the exact figures with me, but you play music like for our audience here in in Pahrump, right? And we pay BMI and ASCAP and whoever that other one is. You know, we pay for that. But if you stream, then you have to pay like 200% or 300% more. It's incredible, and so that stops the streaming. Believe me, it stops it. That's why so many stations stop their streaming because of those charges.
 
 [00:39:48] Caller 5 (Max):  
 Okay.
@@ -1495,7 +1495,7 @@ Actually, it's a law in the United States. There is an actual law that prevents 
 What law is that?
 
 [02:18:09] James McCanney:  
-It's it came into effect probably in the early '90s, possibly even the '80s. And it is an extension of martial law, basically, of the Western Hemisphere. Where and this this has to do also, for example, all of the scientists within NASA have signed non-disclosure agreements. So that's why scientists at NASA, you never see them at a press conference where they just get up and freely talk. All the information comes out of a press release, which is done through a centralized offices, JPL or Goddard or whoever; those are the two big ones.
+It's it came into effect probably in the early '90s, possibly even the '80s. And it is an extension of martial law, basically, of the Western Hemisphere. Where and this this has to do also, for example, all of the scientists within NASA have signed non-disclosure agreements. So that's why scientists at NASA, you never see them at a press conference where they just get up and freely talk. All the information comes out of a press release, which is done through centralized offices, JPL or Goddard or whoever; those are the two big ones.
 
 [02:18:47] Art Bell:  
 I did have a couple of NASA guys on the show once. They never came back, though. All right, back back to the lines. You're on the air with the Wildcard Line with James McCanney. Hello. Hello, hello, hello.
