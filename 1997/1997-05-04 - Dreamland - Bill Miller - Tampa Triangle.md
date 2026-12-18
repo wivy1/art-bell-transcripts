@@ -140,7 +140,7 @@ No, it's a total mystery.
 A total mystery. Well, Bob, I want to thank you because it kind of leads into where we're going. Mysterious things seem to happen down around the Tampa area and on up into the Bermuda Triangle. And I guess you just you have nothing to offer in terms of what you think it might be.
 
 [00:05:33] Robert Bodell:  
-No, not at all. In fact, it was I had heard about the Bermuda Triangle and all that, sailing through it, and you know some of the strange stuff started happening. You know, in the beginning, so I started looking into it, and I've never found any explanation for anything.
+No, not at all. In fact, it was I had heard about the Bermuda Triangle and all that and sailing through it, and you know some of the strange stuff started happening. You know, in the beginning, so I started looking into it, and I've never found any explanation for anything.
 
 [00:05:51] Art Bell:  
 Well, I really, really, really appreciate it, Bob. And I know that you took a little time off work to be able to tell us this, and I appreciate your coming on the program.
@@ -336,7 +336,7 @@ Yes, sir. In fact, right on the Sunshine Skyway Bridge (the same place where the
 Right.
 
 [00:21:55] Bill Miller:  
-And she gets into the back seat of the car. Now they say that she appears to be dressed in '70s fashion. She has a white peasant blouse and I think a jeans skirt and and long blonde hair, which appears to be disheveled. And she climbs into the back seat of the car, and they they continue forward, and they they have conversation with this woman as they cross the bridge, as they're going up the incline to the top of the bridge, and and then as they get to the apex of the bridge, the top of the bridge, they they hear no noise from the back seat. The woman's not talking, and and when they turn around to look, they don't see her, and they think, well, gosh, perhaps she's passed out or something. Maybe she's falling down onto the floor. So they they really look over the back seat, and that's when they see she's gone. Gone, not there. She's disappeared. So then they stop at the toll plaza, which is on either side of the bridge, and they they tell what happened to them. And and the toll plaza people have had so many people stop and and tell them about this that they're pretty blasé about it. And they say yes, yes, we'll tell the highway patrol and and go on and about their business. In fact, one of the toll pl the lady that is the manager of the north toll plaza on the Sunshine Skyway Bridge has actually seen the ghost herself, and she's a pretty plausible witness.
+And she gets into the back seat of the car. Now they say that she appears to be dressed in '70s fashion. She has a white peasant blouse and I think a jeans skirt and and long blonde hair, which appears to be disheveled. And she climbs into the back seat of the car, and they they continue forward, and they they have conversation with this woman as they crest the bridge, as they're going up the incline to the top of the bridge, and and then as they get to the apex of the bridge, the top of the bridge, they they hear no noise from the back seat. The woman's not talking, and and when they turn around to look, they don't see her, and they think, well, gosh, perhaps she's passed out or something. Maybe she's falling down onto the floor. So they they really look over the back seat, and that's when they see she's gone. Gone, not there. She's disappeared. So then they stop at the toll plaza, which is on either side of the bridge, and they they tell what happened to them. And and the toll plaza people have had so many people stop and and tell them about this that they're pretty blasé about it. And they say yes, yes, we'll tell the highway patrol and and go on and about their business. In fact, one of the toll pl the lady that is the manager of the north toll plaza on the Sunshine Skyway Bridge has actually seen the ghost herself, and she's a pretty plausible witness.
 
 [00:23:09] Art Bell:  
 What history is there of this young lady? I mean, do we know that she was killed at that location, or that a blonde was killed, or anything at all?
@@ -477,7 +477,7 @@ Are there any photographs of this?
 Oh yes, in fact, it's very big. It's a very big thing. It's in Clearwater, Florida. It's the image of the Virgin Mary. In fact, the owners of the building are kicking the tenants out, and they're turning it into a shrine. Really, they've had over a million visitors since December.
 
 [00:35:13] Art Bell:  
-Well, I have a, I have a kind of a theory about these things, and I don't know whether you want to hear it or not. It involves. I wrote a book called The Quickening, which, by the way, folks, please don't call. You cannot order it right now; it's not even available. It's all sold out. But the idea, Captain, is that things on this Earth, human behavior, social human behavior, the way we're treating each other, our economy, our ecology, the environment-in other words, everything, the weather, you name it-everything is getting faster. Everything is speeding up at an exponential rate, and we're headed toward an event. and as we get closer to this event, things like apparitions, Marian apparitions, and that sort of thing are increasing, and they definitely are. And that's my theory about that. I believe we're being given a message of some kind. I'm not exactly sure what or what we're being told, but I suspect it has something to do with straightening out our act, or else. You have any thoughts?
+Well, Captain, I have a kind of a theory about these things, and I don't know whether you want to hear it or not. It involves. I wrote a book called The Quickening, which, by the way, folks, please don't call. You cannot order it right now; it's not even available. It's all sold out. But the idea, Captain, is that things on this Earth, human behavior, social human behavior, the way we're treating each other, our economy, our ecology, the environment-in other words, everything, the weather, you name it-everything is getting faster. Everything is speeding up at an exponential rate, and we're headed toward an event. and as we get closer to this event, things like apparitions, Marian apparitions, and that sort of thing are increasing, and they definitely are. And that's my theory about that. I believe we're being given a message of some kind. I'm not exactly sure what or what we're being told, but I suspect it has something to do with straightening out our act, or else. You have any thoughts?
 
 [00:36:34] Bill Miller:  
 I think you're right on target, Art.
@@ -856,7 +856,7 @@ And also, may I ask?
 Yes, sir.
 
 [00:59:13] Caller 4:  
-I'm sorry. you're an agent of the government, don't they frown upon your book? I mean, no offense. It seems
+I'm sorry. Since you're an agent of the government, don't they frown upon your book? I mean, no offense. It seems
 
 [00:59:19] Bill Miller:  
 No, sir.
@@ -1092,7 +1092,7 @@ That's what I was thinking.
 It might be more than giant birds.
 
 [01:11:56] Caller 9 (Jim):  
-Yeah, well, you know, I can say it was a pretty unusual story, and of course I'm interested subject anyway. But the other thing I was wanting to tell you, this is a personal thing. When you was talking about ghosts earlier,
+Yeah, well, you know, like I say, it's a pretty unusual story, and of course I'm interested in the subject anyway. But the other thing I was wanting to tell you, this is a personal thing. When you was talking about ghosts earlier,
 
 [01:12:05] Bill Miller:  
 Yes, sir.
@@ -1182,7 +1182,7 @@ I'm in Dayton, Ohio.
 Okay.
 
 [01:15:57] Caller 11:  
-At my farm. Ah, my dad got a great bunch of ghost stories for you. But I wanted to tell you first of all, my dad's a retired security specialist out of Wright-Patterson.
+At my farm. Ah, my dad, I've got a great bunch of ghost stories for you. But I wanted to tell you first of all, my dad's a retired security specialist out of Wright-Patterson.
 
 [01:16:10] Art Bell:  
 Aha.
@@ -1230,7 +1230,7 @@ It is. We hear footsteps at night. We I've seen I've seen black like black shado
 That would do it.
 
 [01:17:26] Caller 11:  
-We hear we hear all kinds of things like doors opening. I mean, you know, it's really. I'd be more than happy to give you the key to the trailer. I need glasses. Stay a week.
+We hear we hear all kinds of things like doors opening. I mean, you know, it's really. I'd be more than happy to give you the key to the trailer. And you'd go out there and stay a week.
 
 [01:17:39] Art Bell:  
 All right, thank you. No, thank you. Actually, Captain Miller, I was once very close. I was very interested in investigating ghosts, and I actually had an open offer to my audience. You know, if somebody could actually invite me to a place where I could see a ghost, I was ready to go. I think that I've changed my mind about that. I might still do it, but you know, I I really don't know if I would want to see something like that. Would you?
