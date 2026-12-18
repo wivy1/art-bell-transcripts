@@ -737,7 +737,7 @@ There is an open huge cavern that would have be illuminated would have a bright 
 Why? Where would the light come from?
 
 [00:48:56] Dallas Thompson:  
-Okay, there's several sources, and you have to remember that the tribes of old were actually very intelligent people. They walked barefoot a lot. They were in touch with Mother Earth. They understood the energy grid system. They understood the electromagnetic cleansing that can be performed to remove the negative residue, etc. They would traverse into the caves and caverns, and which is a mantle. I never really claim exact numbers and dates, but the mantle is anywhere from 800 feet in some spots to 1,200, 1,400 feet in feet, another spot, and that can consist of a cavern. It could be a pocket of oil, pocket of diamonds, a pocket of gold, different elements within the mantle itself. The cave cavern system is elaborate, and it actually goes around the whole circumference of the Earth. There's actual water tunnels within the mantle as well, and there's aquatic beings, if you will, that can go around the whole mantle. It's even possible submarines can traverse the whole mantle in the water tunnels. I learned about the Hawaiian tunnel and the cavern systems. I learned that.
+Okay, there's several sources, and you have to remember that the tribes of old were actually very intelligent people. They walked barefoot a lot. They were in touch with Mother Earth. They understood the energy grid system. They understood the electromagnetic cleansing that can be performed to remove the negative residue, etc. They would traverse into the caves and caverns, and which is a mantle. I never really claim exact numbers and dates, but the mantle is anywhere from 800 feet in some spots to 1,200, 1,400 feet in feet, another spot, and that can consist of a cavern. It could be a pocket of oil, pocket of diamonds, a pocket of gold, different elements within the mantle itself. The cave cavern system is a labyrinth, and it actually goes around the whole circumference of the Earth. There's actual water tunnels within the mantle as well, and there's aquatic beings, if you will, that can go around the whole mantle. It's even possible submarines can traverse the whole mantle in the water tunnels. I learned about the Hawaiian tunnel and the cavern systems. I learned that.
 
 [00:50:09] Art Bell:  
 Yeah, how do you know all this?
@@ -1907,7 +1907,7 @@ I'm just excited.
 Yeah, I can tell.
 
 [01:34:05] Dallas Thompson:  
-I get the SoloTrek to me is like the best toy I could ever imagine.
+I get the SoloTrek to me is like the best toy I could have ever imagined.
 
 [01:34:08] Art Bell:  
 It is a hell of a toy. I'd actually like to have one myself.
@@ -2996,7 +2996,7 @@ I understand that that's your intent.
 My essence and my being is love and light.
 
 [02:09:43] Art Bell:  
-No, I understand. Certainly, that's your intent, but you've got to face up to the possibility that everything you think is might not be so, or there might be something that you didn't think about, Dallas. Like you know, like the lizard people, like the dinosaurs, like what like the sounds that we have from Dallas. Whatever it is, some little fact that you missed or got wrong, and that would be, of course, the reason for the. I mean, you can't call AAA when you're down there. So-
+No, I understand. Certainly, that's your intent, but you've got to face up to the possibility that everything you think is might not be so, or there might be something that you didn't think about, Dallas. Like you know, like the lizard people, like the dinosaurs, like what like the sounds that we have from down there. Whatever it is, some little fact that you missed or got wrong, and that would be, of course, the reason for the. I mean, you can't call AAA when you're down there. So-
 
 [02:10:08] Dallas Thompson:  
 Right.
@@ -3029,7 +3029,7 @@ I may do a few fly arounds and then go for it. So and if I just get some aerial 
 It's very interesting, Dallas. Do you remember Mel's hole?
 
 [02:11:11] Dallas Thompson:  
-I do. As a fact, I do, and I know.
+I do. As a matter of fact, I do, and I know.
 
 [02:11:13] Art Bell:  
 Well, there were dimensional characteristics associated with Mel's hole as well. I mean, so that of course wouldn't surprise you.
@@ -4007,7 +4007,7 @@ It really is. I'm looking to make some movies. Like I said, I ask all people to 
 Yeah,
 
 [02:37:25] Dallas Thompson:  
-Just email me in a week or two, and keep at it until you get hold of me.
+Just email me in a week or two, and keep at it until you get a hold of me.
 
 [02:37:29] Art Bell:  
 Uh-huh.
