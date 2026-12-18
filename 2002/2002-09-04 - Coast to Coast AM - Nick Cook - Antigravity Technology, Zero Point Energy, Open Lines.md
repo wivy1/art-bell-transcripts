@@ -113,7 +113,7 @@ Listen to me, you can rest assured, my dear. I will ask about that and a lot mor
 Thank you.
 
 [00:34:53] Art Bell:  
-You're very welcome. Take care. We'll see. You know, I wonder if somebody like this at Jane's. I mean, more obviously, we're more likely to get good information from somebody like Nick, who works for Jane's and doesn't work for the government. But still, you got to wonder if there's things you know like that even he can't say. We'll ask that a lot more about what flies in our skies. Wildcard line, you're on the air. Good morning.
+You're very welcome. Take care. We'll see. You know, I wonder if somebody like this at Jane's. I mean, more obviously, we're more likely to get good information from somebody like Nick, who works for Jane's and doesn't work for the government. But still, you've got to wonder if there's things you know like that even he can't say. We'll ask that a lot more about what flies in our skies. Wildcard line, you're on the air. Good morning.
 
 [00:35:28] Caller 2:  
 Art.
@@ -479,7 +479,7 @@ Yeah, then what could Boeing do with all their? So you wrote the article, and th
 Well, they came down saying that they really watered it down. They said it's it was just a proposal, which it was, but they said that they weren't working in the area, which is technically true, but they have been looking in the past. In fact, shown a great deal of interest in these so-called propellantless propulsion devices. They were working with a guy, for example, in 1999 at their Phantom Works facility in Seattle, a chap called Robert Cook, funnily enough, no relation, who claimed to have developed something which uses rotating arms to produce a linear force from centrifugal force. This, traditionalists would say, contravenes Newton's basic laws, but and Boeing was interested.
 
 [01:12:05] Art Bell:  
-Isn't that sort of a long line of Dean Kamen's IT? You know that machine Dean Kamen invented that uses centrifugal devices, and I'm not really sure of all the technical details and gyroscopes and that sort of thing to act as though to act in ways you couldn't imagine such a device would act in. I mean, there's a it's a cousin of it somehow, isn't it?
+Isn't that sort of along the line of Dean Kamen's IT? You know that machine Dean Kamen invented that uses centrifugal devices, and I'm not really sure of all the technical details and gyroscopes and that sort of thing to act as though to act in ways you couldn't imagine such a device would act in. I mean, there's a it's a cousin of it somehow, isn't it?
 
 [01:12:30] Nick Cook:  
 Well, it sounds like it. I'm not actually familiar with that, but I mean there are a number of devices that are similar to this Robert Cook device. But you know, Cook appeared to be making real progress with this thing, sufficient for Boeing to run some tests on it at their facility in 19- in November 1999, so you know they have a history of and I think you know it's commendable that an aerospace company should show the bravery to try and explore these concepts.
