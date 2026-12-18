@@ -208,8 +208,8 @@ Sure. What happened is is in the history, the of course the was part of the Army
 [00:15:32] Art Bell:  
 All right, both of you hold on a moment. We're at the bottom of the hour. Kevin Randle, who wrote the history of UFO crashes, and René Barnett from Strange Universe are my guests.
 
-[00:16:14] Ross Mitchell:  
-Of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
+[00:16:14] Ross Mitchell (recording):  
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:16:32] Art Bell:  
 Ah, it is. There's René Barnett from Strange Universe and Kevin Randle and René. How tough was it to put all this together to make decisions?
@@ -430,7 +430,7 @@ I'll stick around.
 [00:37:15] Art Bell:  
 All right, this is where we break at the top of the hour. Everybody, you're listening to the American CBC Radio Network. I'm Art Bell.
 
-[00:37:44] Ross Mitchell:  
+[00:37:44] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:38:09] Art Bell:  
@@ -576,7 +576,7 @@ All right, well I want to talk to you about Heaven's Gate, and I want to talk to
 [00:55:41] Art Bell:  
 Don't touch that dial.
 
-[00:55:43] Ross Mitchell:  
+[00:55:43] Ross Mitchell (recording):  
 Eight two five five east of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:56:11] Art Bell:  
@@ -792,7 +792,7 @@ It's kind of like the question of what is so incredible about the Roswell case t
 [01:16:10] Art Bell:  
 Or maybe, maybe exactly the same thing. Hold on, we're at the top of the hour. We'll be right back. My guest is Kevin Randle. I'm Art Bell, and this, this is CBC. It
 
-[01:16:26] Ross Mitchell:  
+[01:16:26] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [01:16:54] Art Bell:  
@@ -1035,8 +1035,8 @@ There have been there have been suggestions that that that life on Earth was tra
 [01:36:03] Art Bell:  
 All right, all right, Kevin. Hold on. We'll do another half hour with Kevin Randle. I'm Art Bell, and this is the CBC Radio
 
-[01:36:56] Ross Mitchell:  
-West of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+[01:36:56] Ross Mitchell (recording):  
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:37:15] Art Bell:  
 It is, and I want to remind the audience tomorrow night for the first time NASA reacts in personage is of Don Savage, who is the public affairs officer, the Space Science and Ray Villard, who is the Public Affairs Officer for the Hubble Space Sciences Institute, both apparently NASA taxpayer-funded organizations, they wrote me a two-page letter after the last appearance of Richard C. Hoagland, and so they are obviously reacting. They would rather not. In fact, they said they would rather not confront Mr. Hoagland on the air. I'm sad about that, but their reasoning was that we've had Mr. Hoagland on many times by himself, and they wanted the opportunity to present their information in the same manner, and I found that hard to refuse. So they will be here tomorrow and my guest right now is Kevin Randle, and we're going to get back to him in just a moment. And I've got a very, very, very good question for Kevin relating to the Security Act and the thing that most people say they are forced to sign, and that thing that prevents them from coming forward. Are you overweight? Would you like to lose an average eight to ten pounds? But those symptoms, so call 1-800-249-6060 again 1-800-249-6060. All right, Kevin. Kevin Randle is my guest, author of many books, history of UFO crashes, and most recently the Randle Report and others. By the way, where can people get the Randle Report?
@@ -1385,7 +1385,7 @@ I'd be delighted to delighted to stay for another hour if you'd like.
 [01:57:47] Art Bell:  
 All right, I would like. So sit right there and we'll be back to you. Got a pretty good break here. It is the top of the hour. I'm Art Bell. I think we've got about one or two openings in our cruise situations. We're going to Alaska, August twenty third. Then we're going to Egypt and elsewhere, October first. If you're interested in coming along, call 1-800-633-2732. That's 1-800-633-2732. We'll be right
 
-[01:58:40] Ross Mitchell:  
+[01:58:40] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:59:14] Art Bell:  
@@ -1607,7 +1607,7 @@ Old green men run around here all the time.
 [02:17:17] Art Bell:  
 I hear you. I, I live in Pahrump, adjacent to or not far from Area 51, and we get the same questions all the time. And there are some good answers to it, by the way. All right, listen, Kevin. We're at the bottom of the hour. Hang tight. We'll be right back to you. My guest is Kevin Randle. The subject: ufology. I'm Art Bell, and this, of course, is CBC.
 
-[02:18:07] Ross Mitchell:  
+[02:18:07] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:18:29] Art Bell:  
