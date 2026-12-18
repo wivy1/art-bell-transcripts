@@ -32,7 +32,7 @@ You know, so watching all this happen, I watched the you know Chicago. I watched
 
 And there's more, but I've got to take a break. So we will do that, and I will continue. So anything goes tonight, but I'm definitely not ruling out politics. If you want to call about that, it's going to be just fine. I'm Art Bell.
 
-[00:13:46] Ross Mitchell:  
+[00:13:46] Ross Mitchell (recording):  
 While midnight sweeps across America, you've found an oasis for the mind. To call Midnight in the Desert, please dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:13:59] Art Bell:  
@@ -54,7 +54,7 @@ So I don't know whether you can get into it. It's getting more affordable all th
 
 All right, well I suppose I've eaten up enough time, but I did want to do what. Oh, dare I do it? I'm sure you'll hate my guts by the end of the program. Absolutely hate my guts for bringing up politics, but I don't care. I can live with hate. Anyway, the rally breakup was kind of interesting, and CNN sure did try and pin it directly on Donald. I mean, really pin it on Donald. I'm not buying into it. It was MoveOn.org. They're the ones who went there and, you know, we're a rowdy bunch, and they took away his right to speak. I'm Art Bell, and this is Midnight in the Desert. Would love to have you join. Stay right where you are.
 
-[00:22:40] Ross Mitchell:  
+[00:22:40] Ross Mitchell (recording):  
 While midnight sweeps across America, you found an oasis for the mind. To call Midnight in the Desert, please dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:22:53] Art Bell:  
@@ -388,7 +388,7 @@ Exactly. Yeah. Maybe even Mars. That would be very tempting to do. And I think i
 [00:46:12] Art Bell:  
 Yeah. Mars. Yeah, that is probably a one-way ticket. A lot of people signed up to do it. I don't know what that says about people. Maybe it says there's a lot of people out there without any fear at all. I don't know. Anyway, I gave you mine. I'd like to fly like a, you know, like a bird. I guess you know, on one of those uniforms, jump off something really high and fly. That's what we're doing tonight, flying. Anything you want to talk about? Open lines, anything goes. I'm Art Bell.
 
-[00:46:54] Ross Mitchell:  
+[00:46:54] Ross Mitchell (recording):  
 To initiate a dialogue sequence with Art Bell, please coordinate your phalanges and call 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:47:19] Art Bell:  
@@ -916,7 +916,7 @@ Sure.
 [01:11:08] Art Bell:  
 All right. Stay right where you are.
 
-[01:11:37] Ross Mitchell:  
+[01:11:37] Ross Mitchell (recording):  
 Take a walk on the wild side of midnight. From the Kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:11:49] Art Bell:  
@@ -1354,7 +1354,7 @@ Yeah, I've got two photographs I'd like to show you of things that I've actually
 [01:35:30] Art Bell:  
 All right, that's good enough for me. So, yeah, send it, send it, send it, send it. It's `artbell@knye.com`. That's me, Art Bell at KNYE, kilowatt, Nancy, Yokohama, easy, dot com. And if you've got really good photos of something, I'll put them up.
 
-[01:36:19] Ross Mitchell:  
+[01:36:19] Ross Mitchell (recording):  
 Midnight in the Desert via Skype worldwide, if on a computer, please be sure to use a headphone mic and call MITD51. That's MITD51.
 
 [01:36:30] Art Bell:  
@@ -1696,7 +1696,7 @@ Hey there, Art. Hey, I want to transition from this. Here we are listening to yo
 [02:00:02] Art Bell:  
 Well, I say that if we have this human alien hybrid thing going on, then yeah, the rest of it doesn't matter much.
 
-[02:00:25] Ross Mitchell:  
+[02:00:25] Ross Mitchell (recording):  
 This is Midnight in the Desert. To call the show, if you're east of midnight, call 1-952-CALL-ART. If you're west of midnight, call 1-952-225-5278.
 
 [02:00:48] Art Bell:  
