@@ -705,7 +705,7 @@ Right.
 [00:41:50] Art Bell:  
 So the Norman baby and pipe. Oh, all right. Listen, I'm out of time. I the show is over this hour. I've got to go, and we've got to get a call in to Great Britain, because he's gone and done it. Professor Warwick has gone and had the operation. Details coming up.
 
-[00:43:40] Ross Mitchell:  
+[00:43:40] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:44:17] Art Bell:  
@@ -913,7 +913,7 @@ I rather not. I've just become instantly attached. I mean, I almost don't notice
 [01:02:53] Art Bell:  
 Instantly attached. All right, professor. Hold on. We're the instantly attached. Great line. The world's first human cyborg is my guest, and he is Professor Kevin Warwick. From the High Desert, I'm Art Bell. Stay right there.
 
-[01:04:14] Ross Mitchell:  
+[01:04:14] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:04:50] Art Bell:  
@@ -1207,7 +1207,7 @@ I think it is. Philip Kennedy's work at Emory. He had been working really with s
 [01:23:49] Art Bell:  
 Wow. Ah, all right. Well, that brings on many questions. In other words, when we get back, I'll be interested to know if I guess this is in parallel with your nerves. Not obviously they haven't been broken, so it's in parallel, which means that the wires are also connected to the professor's brain. We'll be right back.
 
-[01:26:00] Ross Mitchell:  
+[01:26:00] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:26:35] Art Bell:  
@@ -1888,7 +1888,7 @@ Unless you had another army which had slightly upgraded chips and was able to gi
 [02:24:27] Art Bell:  
 Either way, it's the same old story.
 
-[02:26:12] Ross Mitchell:  
+[02:26:12] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:26:47] Art Bell:  
