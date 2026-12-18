@@ -144,7 +144,7 @@ The way a bird lands. Just have you ever watched a bird land?
 Well, sure.
 
 [00:30:38] Art Bell:  
-Well, same way. I mean, you sort of, if you watch bird, they they'll zoom in and they'll sort of the wings will come up for a second, and they'll brake in the air, and sort of gently come down on their little clawed feet.
+Well, same way. I mean, you sort of, if you watch a bird, they they'll zoom in and they'll sort of the wings will come up for a second, and they'll brake in the air, and sort of gently come down on their little clawed feet.
 
 [00:30:51] Caller 3:  
 Yeah, I get the idea that people who would be happiest about the wings would be the leg doctors, you know, the people dealing with human knees, which are, you know, already kind of bad.
@@ -608,7 +608,7 @@ Why am I forbidden that?
 I don't know it. It must be something in your past life. It it it worked. We we tried it here; it worked. But maybe I'll have the operator, the tele the telescope operator, Willie, is sitting behind me, and he might be able to try the SETI cams and see if they work. He's on the web.
 
 [00:57:21] Art Bell:  
-Well, actually, I am. I am getting one good photograph, about an inch an hour here, so I'll eventually get it. All right. You obviously are down there looking for extra terrestrial intelligence, a signal of some kind, and you do this in the spring and you do it in the fall. And why why would that be? Why not go down in the summer or the winter or, In other words, what's special about spring and fall?
+Well, actually, I am. I am getting one good photograph at about an inch an hour here, so I'll eventually get it. All right. You obviously are down there looking for extra terrestrial intelligence, a signal of some kind, and you do this in the spring and you do it in the fall. And why why would that be? Why not go down in the summer or the winter or, In other words, what's special about spring and fall?
 
 [00:57:47] Seth Shostak:  
 Well, there's nothing terribly special about spring and fall. We originally chose those times of year in connection with various satellites, you know, space probes actually that were available for calibration of our equipment. We sometimes look at these space probes, including Pioneer 10, by the way, which we looked at about a week ago.
