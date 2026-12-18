@@ -508,7 +508,7 @@ Dannion, bottom of the hour, rest. We'll be right back to you. My guest is Danni
 [01:04:07] Ross Mitchell (recording):  
 Talk on the FM? You bet. We're Talk 102, WTAZ.
 
-[01:05:19] Unknown Speaker 3:  
+[01:05:19] Unknown Speaker 3 (recording):  
 Twinkle, twinkle little star. I wonder what you are. Up above the world so high. Like a diamond in the sky.
 
 [01:05:37] Unknown Speaker 4:  
