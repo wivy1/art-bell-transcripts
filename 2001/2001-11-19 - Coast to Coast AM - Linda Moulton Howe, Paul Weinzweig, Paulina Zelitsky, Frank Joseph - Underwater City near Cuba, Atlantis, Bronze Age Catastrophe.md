@@ -182,7 +182,7 @@ I wanted to say welcome back.
 Thank you.
 
 [00:30:09] Caller 4 (Jennifer):  
-I just started out your show a little while ago, and I've been waiting for you to come back because I call and ask you about a question about shadow people.
+I just started out your show a little while ago, and I've been waiting for you to come back so I could call and ask you about a question about shadow people.
 
 [00:30:15] Art Bell:  
 Okay.
