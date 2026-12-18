@@ -176,7 +176,7 @@ Now, I got a letter from John Rhodes, and I'll read to you in part what he said.
 
 I've received information from a number of guests that we are going to book in the future that also maintain that if not reptilian, certainly there has been a very advanced and there is evidence of a very advanced civilization that has lived here on Earth previously. And that's always interesting since we're here now, and I, I assume we would not- we'd prefer not being relics of some future civilization's examination. So we'll get all into that in a moment.
 
-[00:17:07] Unknown Speaker 1:  
+[00:17:07] Unknown Speaker 1 (recording):  
 Talk is cheap, so get your money's worth. We're Talk 102.
 
 [00:18:19] Unknown Speaker 2:  
