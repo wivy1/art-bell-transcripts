@@ -205,7 +205,7 @@ Yeah, I will prove that there's a Cosmic Watergate. There's no- you see-
 [00:24:13] Art Bell:  
 All right, hold the Cosmic Watergate thought. We've got to take a quick station identification. We'll be right back. Stanton Friedman, my guest from Canada. We'll get back to it in just a moment.
 
-[00:24:31] Unknown Speaker 2:  
+[00:24:31] Unknown Speaker 2 (recording):  
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
 
 [00:24:38] Art Bell:  
@@ -485,7 +485,7 @@ Sure.
 [00:53:20] Art Bell:  
 All right. Good. Stay right there. My guest is Stanton Friedman. This is Area 2000 from Las Vegas. I'm Art Bell, and there'll be more right after the nine o'clock news.
 
-[00:53:45] Unknown Speaker 3:  
+[00:53:45] Unknown Speaker 3 (recording):  
 From Jackie Gaughan's Plaza downtown. This is KDWN, Las Vegas.
 
 [00:54:00] Art Bell:  
@@ -766,7 +766,7 @@ He has done that.
 [01:18:10] Art Bell:  
 All right, both of you, hold on just one second. We'll be right back. You're listening to Area 2000 at the moment. George Knapp and Stanton Friedman. We'll be right back.
 
-[01:18:21] Unknown Speaker 4:  
+[01:18:21] Unknown Speaker 4 (recording):  
 From Jackie Gaughan's Plaza downtown. This is KDWN Las Vegas.
 
 [01:18:31] Art Bell:  
