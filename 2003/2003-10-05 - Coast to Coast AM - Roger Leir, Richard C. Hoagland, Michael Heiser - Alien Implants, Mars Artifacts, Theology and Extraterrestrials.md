@@ -1511,10 +1511,10 @@ Hi there.
 Hi. And let us now add to the mix, Mike Heiser. Mike, are you there?
 
 [01:29:16] Michael Heiser:  
-I'm here. Hello, Art. Hi, Richard. I'm Mike.
+I'm here. Hello, Art. Hi, Richard.
 
 [01:29:19] Art Bell:  
-Oh, good. All right, Mike, you're going to have to be very careful to kind of breathe away from the phone, otherwise it kind of comes through like, hook it up, like a. So anyway, here we gather to sort of give people, I guess, a little bit of a preview of God, Man, and ET. Is that fair?
+Hi, Mike. Oh, good. All right, Mike, you're going to have to be very careful to kind of breathe away from the phone, otherwise it kind of comes through like, hook it up, like a. So anyway, here we gather to sort of give people, I guess, a little bit of a preview of God, Man, and ET. Is that fair?
 
 [01:29:39] Michael Heiser:  
 I would say that's fair.
@@ -1610,7 +1610,7 @@ It says, big letters, Hollywood sign size, intervention by someone, some alien p
 There you are, Mike.
 
 [01:37:18] Michael Heiser:  
-Right. Well, there's there's there's a large difference between human and humanoid. Richard, you use both terms
+Right. Well, there's there's there's a large difference between human and humanoid. Richard, you used both terms
 
 [01:37:24] Richard C. Hoagland:  
 Because if you actually look at the numbers and the biology people and their independent evolutionary statistics, even humanoid is impossible, unless it's related.
@@ -1775,7 +1775,7 @@ These people again asked really good questions, and wherever I wanted to go in t
 Yes,
 
 [01:44:30] Richard C. Hoagland:  
-They would follow. And there didn't seem to be the castigation and the shame on you for thinking those outrageous.
+They would follow. And there didn't seem to be the castigation and the shame on you for thinking those outrageous thoughts.
 
 [01:44:37] Art Bell:  
 Okay, but but Richard, did you?
@@ -2608,7 +2608,7 @@ No, all you've done with that question, Art. All you've done with that question 
 It's the same question.
 
 [02:37:45] Richard C. Hoagland:  
-Which is historically been with us. It's just been moved one planet over.
+Which has historically been with us. It's just been moved one planet over.
 
 [02:37:48] Art Bell:  
 Well,
@@ -2623,7 +2623,7 @@ But it said something about Earth being created.
 Yeah, but Earth is an ill-defined term.
 
 [02:38:03] Michael Heiser:  
-And Genesis says that God created everything in the heavenly host. I mean, you have to realize, Art. Again, this is not a road that theology has not been down. The laity doesn't realize that because the laity, quite frankly, is complacent, and the negative way of saying that is they're smug. They're theologically smug, and I, I just think that if this is reality, and again I'm not omniscient. I don't know if Richard's right. I, I look at his what he's doing as a credible attempt to try to establish this. You know, and I'm not going to compare him. You know, the people I don't think are credible that you know I've dealt with before, but this is not a road that theology has not been down. And if he's right, this, this is part of general revelation. It's part of the creation. It's part of what God did, and we need to understand it.
+And Genesis says that God created everything in the heavenly host. I mean, you have to realize, Art. Again, this is not a road that theology has not been down. The laity doesn't realize that because the laity, quite frankly, is complacent, and the negative way of saying that is they're smug. They're theologically smug, and I, I just think that if this is reality, and again I'm not omniscient. I don't know if Richard's right. I, I look at his what he's doing as a credible attempt to try to establish this. You know, and I'm not going to compare him to people I don't think are credible that you know I've dealt with before, but this is not a road that theology has not been down. And if he's right, this, this is part of general revelation. It's part of the creation. It's part of what God did, and we need to understand it.
 
 [02:38:54] Richard C. Hoagland:  
 You want to hear something really freaky, gentlemen? When Mike and I planned this, you know, and discussed it, and he finally got the go ahead from the university. I had no idea that the lead story in this month's Atlantic Monthly, which is a main mainstream publication,
@@ -2746,7 +2746,7 @@ Art, we had Richard C. Hoagland there. Let that sink in. You know, and and along
 The only ungodly thing, Art, is they made me get up at seven o'clock on a Sunday morning. As I said, I've never been anywhere on a Sunday morning talking about God for many years.
 
 [02:45:03] Michael Heiser:  
-Well, we wanted to show. Look, it's not the Christians who have this interest that are shutting the, you know, the the non you know Christians out or the non, you know, evangelicals or whatever label you want. It usually works the other way around. I mean, we don't get invited to a lot of things. I've said before on the air, and I'll say it again because and I'll stand by it. Coast to coast is one of the few shows that even have me on. Hey, it is it is the other side that tends to be closed minded, and I appreciated what Richard said earlier about. There, there is a significant section of Christianity that's used to thinking cosmically, you know, the big picture kind of thing.
+Well, we wanted to show. Look, it's not the Christians who have this interest that are shutting the, you know, the the non you know Christians out or the non, you know, evangelicals or whatever label you want. It usually works the other way around. I mean, we don't get invited to a lot of things. I've said before on the air, and I'll say it again because and I'll stand by it. Coast to coast is one of the few shows that will even have me on. Hey, it is it is the other side that tends to be closed minded, and I appreciated what Richard said earlier about. There, there is a significant section of Christianity that's used to thinking cosmically, you know, the big picture kind of thing.
 
 [02:45:42] Richard C. Hoagland:  
 That's the thing.
@@ -2800,7 +2800,7 @@ Well, I am preparing a special paper. I've never done this before in this becaus
 Yes.
 
 [02:48:11] Richard C. Hoagland:  
-So I have titled my talk very provocatively. For certain people, The Gods of Cydonia, knowing. I see you didn't look at my face. And we shall go from there.
+So I have titled my talk very provocatively. For certain people, The Gods of Cydonia. Knowing that, I see you didn't look at my page. And we shall go from there.
 
 [02:48:25] Art Bell:  
 The Gods of Cydonia.
