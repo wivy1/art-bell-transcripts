@@ -4,7 +4,7 @@
 **Guests:** David Jacobs, John Hogue  
 **Topics:** Alien Abductions, The Threat, Nostradamus Predictions  
 
-[00:00:01] Ross Mitchell:  
+[00:00:01] Ross Mitchell (recording):  
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now, here again is Art.
 
 [00:00:27] Art Bell:  
