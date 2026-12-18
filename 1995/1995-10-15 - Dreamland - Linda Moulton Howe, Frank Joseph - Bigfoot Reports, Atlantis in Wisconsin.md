@@ -137,7 +137,7 @@ So, in other words, if Atlantis were in front of Judge Ito, it would walk.
 Well, I guess you could say that. That's a very excellent analogy. I hope to steal that from you and use that in the future.
 
 [00:22:48] Art Bell:  
-With my permission.
+You have my permission.
 
 [00:22:50] Frank Joseph:  
 Yeah, I think Atlantis will be around and remembered long after all that nonsense. But no, as far as the evidence is concerned, trying to explain that or prove that, even on a wonderful radio show like this, is like trying to build a battleship between sunrise and sunset. But there are some things that I, I think I can provide. One of the things that I think is particularly interesting is that the date associated for the destruction of Atlantis, the true and proper date, after the Greek figures have been scaled down correctly, is about 1200 BC, and 1200 BC is a very pivotal time in ancient history because up until that time there was something known as the Bronze Age. It was filled with great civilizations in Turkey, like the Hittite civilization, the Mycenaean Greeks. Homer's Greeks were strong. Troy was a major city. Egypt was at its height under Ramses the Third, and after 1200 BC, all those civilizations were shattered and Egypt had gone in decline. What is interesting about that time also is that we know that there was a major volcanic eruption at that time, and it appears that this coincides directly with what Plato told us about that the Atlantis was destroyed in 1198 B.C. That is the final destruction for the island and city of Atlantis. And I think that is from that point on we can move to some wonderful particulars.
@@ -746,7 +746,7 @@ And we're not talking about one. We're talking about a series of major devices s
 So either straighten out our act, or we will one day be a mythological memory.
 
 [01:16:35] Frank Joseph:  
-You got it. That's it. People five thousand years from now are saying, "Oh, America and Europe, all those are just myths." You know, there's going to be just because we have refrigerators and airplanes. It believe me, has no claim on immortality.
+You got it. That's it. People five thousand years from now are going to be saying, "Oh, America and Europe, all those are just myths." You know, there's going to be just because we have refrigerators and airplanes. It believe me, has no claim on immortality.
 
 [01:16:47] Art Bell:  
 Maybe there won't even be the Empire State Building sticking up out of the sand and water washing ashore, as in that movie once. West of the Rockies, you're on the air with Frank Joseph and Art Bell.
@@ -764,7 +764,7 @@ Yes. Some time ago, I read a book. It's an older book by Charles Berlitz. Are yo
 Yes, sure. Charles has done wonderful work.
 
 [01:17:09] Caller 6:  
-Yes, and there were some amazing photographs in that book, underwater photographs. Yes. I'm not sure where they were taken. I think they were in the Mediter. I'm not sure the Caribbean somewhere.
+Yes, and there were some amazing photographs in that book, underwater photographs. Yes. I'm not sure where they were taken. I think they were in the Mediterranean. I'm not sure the Caribbean somewhere.
 
 [01:17:19] Frank Joseph:  
 That's the the island that I mentioned earlier. It's called Bimini.
