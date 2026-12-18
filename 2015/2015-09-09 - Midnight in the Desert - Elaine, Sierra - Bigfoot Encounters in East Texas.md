@@ -718,7 +718,7 @@ Right.
 [01:01:54] Art Bell:  
 All right. What I'd like to do is pause. When we come back, I want to open the lines for you, Elaine. I want people to be able to ask questions, and if that's okay with you. All right. Good. Good. Good. Good. Elaine and her son Sierra both have been dealing with this creature now for years. If you have questions, let's rock.
 
-[01:03:30] Asia Bell:  
+[01:03:30] Asia Bell (recording):  
 Hi, I'm Asia Bell, and it's very late, so I'm sleeping now. But you’re awake! So call my daddy because he's awake too. The number is 1-952-225-5278. That's one nine five two. Call us.
 
 [01:03:49] Art Bell:  
