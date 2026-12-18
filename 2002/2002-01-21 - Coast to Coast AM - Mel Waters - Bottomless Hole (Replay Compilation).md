@@ -101,7 +101,7 @@ And so that's at the bottom of it at first.
 So in other words, it would go down kind of like a plumb bob.
 
 [00:04:48] Mel Waters:  
-Exactly. Exactly. In fact, I have a rig across the center of it there, and it goes, you know, goes straight down from the center there. And occasionally, I try to move the line there, but when you're moving that much line, you really can't do a whole lot with it. But it seems to, you know, there seems to be, it's not resting against anything at this point here, and it continues to go down freely. And so when I was out there earlier, I let out a little bit more line.
+Exactly. Exactly. In fact, I have it rigged across the center of it there, and it goes, you know, goes straight down from the center there. And occasionally, I try to move the line there, but when you're moving that much line, you really can't do a whole lot with it. But it seems to, you know, there seems to be, it's not resting against anything at this point here, and it continues to go down freely. And so when I was out there earlier, I let out a little bit more line.
 
 [00:05:13] Art Bell:  
 And so you actually went out there tonight after I read this?
@@ -323,7 +323,7 @@ No, I'm not, and I'm one of the reasons that I went out to the property tonight,
 Well, there may be, but we have not identified specifically where it is.
 
 [00:13:47] Mel Waters:  
-Well, there aren't, as far as I can tell, too many big holes like that around, and so at least the people in my neck of the woods are familiar with it, and you know I kind of almost expect to see a small party of people.
+Well, there aren't, as far as I can tell, too many big holes like that around, and so at least the people in my neck of the woods are familiar with it, and you know I kind of almost expected to see a small party of people looking at it.
 
 [00:14:03] Art Bell:  
 Well, there may be. Now, I mean, you know, come daylight, there may be. But remember, folks, this is private property. This is Mel's hole. This
@@ -1004,7 +1004,7 @@ Hello there. That is absolutely amazing. All right, this is Ken from Scottsdale.
 Yes, sir.
 
 [00:33:57] Caller 10 (Ken):  
-And one thing I wanted to mention about that, when you mentioned about a car that had fallen, finally fallen from the sky.
+And one thing I wanted to mention about that, when you mentioned about a car that had fallen, apparently fallen from the sky.
 
 [00:34:06] Art Bell:  
 The Chevrolet, yeah.
@@ -1426,7 +1426,7 @@ So you know, I drew it on the napkin there, and I said it's very interesting. We
 You're kidding.
 
 [00:58:09] Mel Waters:  
-He said that they had these like pillars lined up, you know, and just like that. He says it wasn't, you know, he didn't have that thing on the top, you know, they had some like things on top of the pillars, Stonehenge.
+He said that they had these like pillars lined up, you know, and just like that. He says it wasn't, you know, he didn't have that thing on the top, you know, they had some like things on top of the pillars at Stonehenge.
 
 [00:58:23] Art Bell:  
 Oh, that's really odd. Listen, you can't get photographs, Mel. I'm sorry to interrupt, but I asked you about photographs. They won't let you close enough to take any photographs.
