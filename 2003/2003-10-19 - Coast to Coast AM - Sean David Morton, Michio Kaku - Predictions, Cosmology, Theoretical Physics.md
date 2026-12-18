@@ -175,7 +175,7 @@ The Hopis, but it's also a political cycle, it's an economic cycle.
 [00:20:11] Art Bell:  
 But they say it in roughly the same way, Sean. They really do. And usually events will be prefaced by something. You know, a comet, for example, is a precursor to something that will occur. Listen, we're at the bottom of the hour. Hang tough. We'll be right back. Sean David Morton is my guest from the island of Kauai. From the high desert, of course, I'm Art Bell, and this is Coast to Coast AM. Stay right where you are.
 
-[00:22:20] Ross Mitchell:  
+[00:22:20] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:22:56] Art Bell:  
