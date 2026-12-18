@@ -364,7 +364,7 @@ Right. And you know, this is you know going a little further, that same document
 [01:16:47] Art Bell:  
 All right. Well, I'll tell you what. We're at a break point, so we'll touch on that. I want to ask you about the effects of HAARP with regard to the weather, and there certainly has been plenty of that lately, and the biological effects that it may have on human beings if it were targeted on human beings. So relax for a few moments, and we'll get back to you. Eight plus earthquake near Indonesia between eight and eight point two. We're awaiting final word at 33 kilometers depth. We'll be right back.
 
-[01:17:14] Ross Mitchell:  
+[01:17:14] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 702-727-1222.
 
 [01:18:04] Art Bell:  
@@ -932,7 +932,7 @@ Yeah, and there's more and more evidence. In fact, I believe the evidence is con
 [02:29:16] Art Bell:  
 All right, boy. Does that does that ever bring up a question? And we'll get to it right after the news. Relax, have another cup of coffee. And I guess we'll take you the whole way. I'm going to ask the doctor about something Wayne Green said when he was on the program. When we come back.
 
-[02:30:08] Ross Mitchell:  
+[02:30:08] Ross Mitchell (recording):  
 On the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:30:30] Art Bell:  
