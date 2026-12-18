@@ -1370,7 +1370,7 @@ Well, I've been advocating, and I appreciate everything he has said. I've been a
 Yes.
 
 [02:35:44] Tom Horn:  
-Seth Brundle, who's conducting these teleportation experiments, he accidentally has his DNA combined with a common housefly during a teleportation.
+Seth Brundle, who's conducting these teleportation experiments, he accidentally has his DNA combined with a common housefly during a teleportation experiment.
 
 [02:35:52] Art Bell:  
 That's right. All right, Tom. We've got to stop here. Your book is Nephilim Stargates: The Year 2012 and the Return of the Watchers, and that's the exit point for us, my friend. Tom, thank you for being on the program.
