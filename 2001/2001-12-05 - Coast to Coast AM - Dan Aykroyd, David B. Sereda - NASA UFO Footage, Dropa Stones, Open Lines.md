@@ -871,7 +871,7 @@ Yeah, at the moment of oh, you mean at the moment? Sorry, at the moment of conce
 I think is mostly. I mean, that seems to be the Catholic and good Christian.
 
 [01:14:03] David B. Sereda:  
-Yeah, and that would mean that you cannot abort. So really, the issue is whether there's suffering and whether there's murder, and again, when you cross section religion, if you go to Buddhism and you go Hinduism, you get different views. Certainly, it's a very sensitive subject, and I do believe from profound evidence from researchers like Zecharia Sitchin and other ancient gospels, such as the Nag Hammadi Library, the new found gospels of Christ that were found in Egypt in 1945, reveal a much different story of the creation of the human species. And it is possible, just as we are now embarking on modifying DNA and improving DNA. In fact, there are scientists now who can actually stop aging in single cell tissues. I believe a scientist named Dr. Michael West at the University of Dallas Southwest Medical Center years ago had discovered how to stop aging in single cell tissues.
+Yeah, and that would mean that you cannot abort. So really, the issue is whether there's suffering and whether there's murder, and again, when you cross section religion, if you go to Buddhism and you go to Hinduism, you get different views. Certainly, it's a very sensitive subject, and I do believe from profound evidence from researchers like Zecharia Sitchin and other ancient gospels, such as the Nag Hammadi Library, the new found gospels of Christ that were found in Egypt in 1945, reveal a much different story of the creation of the human species. And it is possible, just as we are now embarking on modifying DNA and improving DNA. In fact, there are scientists now who can actually stop aging in single cell tissues. I believe a scientist named Dr. Michael West at the University of Dallas Southwest Medical Center years ago had discovered how to stop aging in single cell tissues.
 
 [01:15:01] Art Bell:  
 Well, that's his company, and
@@ -1033,7 +1033,7 @@ That's in the mountain. It's on the border of Tibet and China in the mountains o
 So, like a lifesaver with a notch out of it.
 
 [01:30:24] David B. Sereda:  
-Exactly. And so, what does this mean? We know that ancient civilizations and ancient peoples recorded history in stone. That's how a lot of the ancient peoples recorded their history, the same way we record things in paper and in computers today. So, what did it mean? And basically, what happened is that there were two answers that came. One, another Chinese professor in 1962, Doctor Tsum Um Nui, actually translated the characters in the Dropa stone. And when he was about to publish his findings at the university, he was banished from the university for what he was about to state publicly.
+Exactly. And so, what does this mean? We know that ancient civilizations and ancient peoples recorded history in stone. That's how a lot of the ancient peoples recorded their history, the same way we record things on paper and in computers today. So, what did it mean? And basically, what happened is that there were two answers that came. One, another Chinese professor in 1962, Doctor Tsum Um Nui, actually translated the characters in the Dropa stone. And when he was about to publish his findings at the university, he was banished from the university for what he was about to state publicly.
 
 [01:31:03] Art Bell:  
 And what was that? What was he going to say?
@@ -1221,7 +1221,7 @@ So, there's a lot more energy in the zero of space, in what's now called the qua
 Well, maybe they're not ready for us to tap into it just yet.
 
 [01:42:27] Dan Aykroyd:  
-Maybe not. Maybe that could be part of it. But also, there seems to be a benevolent intervention here, David. And in your book, you go on to postulate a theory as to why these crafts are visiting our outer atmospheres, our ionosphere, stratosphere, and that would be why are why is this particular species with this particular crowd? What are they doing with these huge? Are they just observing or are they acting on a benevolent impulse here?
+Maybe not. Maybe that could be part of it. But also, there seems to be a benevolent intervention here, David. And in your book, you go on to postulate a theory as to why these crafts are visiting our outer atmospheres, our ionosphere, stratosphere, and that would be why are why is this particular species with this particular craft? What are they doing with these huge? Are they just observing or are they acting on a benevolent impulse here?
 
 [01:43:04] David B. Sereda:  
 Well, well, the first thing I'd have to backtrack a bit to answer the question. My original investigation at NASA started with Dr. Nuth, the head of Astrochemistry at NASA, talking about a discovery NASA had made in space of something they couldn't explain: giant 40-ton balls of water doing 35,000 miles an hour, or entering our atmosphere at a rate of 10 to 20 million impacts a year, and
@@ -1369,7 +1369,7 @@ Well, when you've got frogs, you know, missing limbs and growing extra limbs and
 The weather would also seem to be undergoing a fairly profound change at the moment. Even the major networks are beginning to take note.
 
 [02:09:16] Dan Aykroyd:  
-Yeah, I'm up here in eastern Ontario, near Ottawa, the capital city of Canada, which is on the same latitude as Moscow. And you know, it is. It is. You know, today was like almost 65 degrees, and we're sitting at night. I got the door open here.
+Yeah, I'm up here in eastern Ontario, near Ottawa, the capital city of Canada, which is on the same latitude as Moscow. And you know, it is. It is. You know, today it was like almost 65 degrees, and we're sitting at night. I got the door open here.
 
 [02:09:34] Art Bell:  
 Really, I'm on the other hand, Dan. I'm about 20 miles from Death Valley.
