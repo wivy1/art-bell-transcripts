@@ -29,7 +29,7 @@ Yeah.
 Now, people will fax me and say, "But glaciers go through periods of retreat and then growth." But I think I want to tackle that argument. What we're seeing right now is an unprecedented retreat.
 
 [00:01:24] Linda Moulton Howe:  
-Yes, and this is what you are going to hear from a couple of scientists that I've interviewed on this story tonight, and to drive this point home, in Spain alone, the number of glaciers has dropped by half, from 27 to 13 since 1980.
+And this is, yes, and this is what you are going to hear from a couple of scientists that I've interviewed on this story tonight, and to drive this point home, in Spain alone, the number of glaciers has dropped by half, from 27 to 13 since 1980.
 
 [00:01:48] Art Bell:  
 Wow.
@@ -119,7 +119,7 @@ No, this problem- and it depends on the regions. There's several things happenin
 All right, and here comes that report.
 
 [00:06:44] Greg Wiles (recording):  
-Well, yeah, there's certain areas where trees are becoming moisture-stressed as permafrost melts, and especially in the Arctic region. And furthermore, that those trees are being preferentially attacked by bugs and such. And so there are large parts of what we call the boreal forest in the north that are being impacted. When you have permafrost melting, the water table, you know, where the trees draw their water from, is becoming lower because the frozen ground is actually melting, and therefore there's a drop in the water table. So those trees don't have the same moisture source that they did in the past, and in that sense, they're not getting drowned. They're actually, you know, dying of thirst.
+Well, yeah, there's certain areas where trees are becoming moisture-stressed as permafrost melts, and especially in the Arctic region. And furthermore, that those trees are being preferentially attacked by bugs and such. And so there are large parts of what we call the boreal forest in the north that are being impacted. When you have permafrost melting, the water table, you know, where the trees draw their water from, is becoming lower because the actual frozen ground is actually melting, and therefore there's a drop in the water table. So those trees don't have the same moisture source that they did in the past, and in that sense, they're not getting drowned. They're actually, you know, dying of thirst.
 
 [00:07:30] Linda Moulton Howe (recording):  
 What is your projection over the next, let's say, 100 years, this next century, for what will happen at the poles, Alaska? Are we going to be in 100 years of continual melt and retreat?
@@ -188,7 +188,7 @@ Furthermore, the retreat of a coastline of 150 feet will not only damage real es
 So far, in Western civilizations or this industrial civilization, we have not been through a 100-year period with a projected global temperature rise of 2 to 6 degrees Fahrenheit before. Could there be surprises out there?
 
 [00:12:00] Mark Meier (recording):  
-There could be. Science always progresses, you know. Even though nature throws little surprises at us occasionally, there could be some surprises that we do not anticipate, cannot anticipate. But I think that the models are robust. The physics is very simple about greenhouse gas concentrations, so that although there may be some fluctuations that we didn't think about, in general terms, the global mean annual temperature is going to rise by about the amounts you said. Sea level will rise, and so on.
+There could be. Science always progresses, you know. Even though nature throws little surprises at us occasionally, there could be some surprises that we do not anticipate, cannot anticipate. But I think that the models are robust, and the physics is very simple about greenhouse gas concentrations, so that although there may be some fluctuations that we didn't think about, in general terms, the global mean annual temperature is going to rise by about the amount you said. Sea level will rise, and so on.
 
 [00:12:39] Linda Moulton Howe (recording):  
 It's very clear from all of your research that we're headed for a foot and a half increase in sea levels over the next 100 years. It means that getting close to the oceans is problematic, no matter where you are.
@@ -227,7 +227,7 @@ What would you say to everyone?
 Well, I would be scared to death because there's so many considerations beyond just the science. But I would say that the science does point out, without much doubt at all, that sea level is going to rise, the climate is changing, and so on, and that ought to be factored into any decisions the policymakers make.
 
 [00:15:00] Linda Moulton Howe (recording):  
-But from a scientist's point of view, if you are talking to your family or your neighbors about what they should try to do as homeowners and as people who are going to have some kind of stake in what kind of future we're having, what would you say?
+But from a scientist's point of view, if you were talking to your family or your neighbors about what they should try to do as homeowners and as people who are going to have some kind of stake in what kind of future we're having, what would you say?
 
 [00:15:21] Mark Meier (recording):  
 Well, I would say that you better take into consideration the fact that sea level is rising and will rise even more rapidly in the future. That this will cause shoreline retreat, storm surges from storms will go further inland, wetlands will be endangered, and so on. And you should consider this before you buy or develop property or whatever.
