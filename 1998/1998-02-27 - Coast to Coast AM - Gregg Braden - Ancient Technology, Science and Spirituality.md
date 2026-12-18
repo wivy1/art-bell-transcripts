@@ -41,7 +41,7 @@ This is once again synchronicity chimes in, and as I was thinking about how we m
 Sure.
 
 [00:08:36] Gregg Braden:  
-I believe this is an example of a question that I ask. I actually just wrote an entire article about this in our most recent newsletter.
+I believe this is an example of a question that I asked. I actually just wrote an entire article about this in our most recent newsletter.
 
 [00:08:48] Art Bell:  
 Okay.
@@ -71,7 +71,7 @@ There are subtexts that suggest that there are many halls of records, and that p
 Oh yes.
 
 [00:11:01] Gregg Braden:  
-In that moment, humanity never can look at itself the same again. All of a sudden, we're not Egyptians and Americans and blacks and whites and Native Americans. All of a sudden, we're human with a collective history, and if we're to believe what the text suggests, we're on a collective path towards a great turning point that is apparently very close at hand, and we'll lead into that for the rest of the evening.
+In that moment, humanity never can look at itself the same again. All of a sudden, we're not Egyptians and Americans and blacks and whites and Native Americans. All of a sudden, we're human with a collective history, and if we're to believe what the texts suggest, we're on a collective path towards a great turning point that is apparently very close at hand, and we'll lead into that for the rest of the evening.
 
 [00:11:28] Art Bell:  
 Oh, I believe that.
@@ -236,10 +236,10 @@ Back now to scientist and author Gregg Braden. Welcome back, Gregg.
 It's a pleasure to be back, Art. I have to say that was the fastest twenty minutes of discussion I think we've had in a long time. By very quickly.
 
 [00:20:47] Art Bell:  
-Yes. Well, it's. I think it's at the very root of everything else that we talk about. I mean, we can discuss the evidence for past civilizations, and I think there's damn good evidence. We can discuss the fact that they may have left artifacts on the moon. They might have had space travel. Might have had genetic altering capabilities. We could discuss the possibility of extraterrestrial visitors who have tampered with our genetics, or may even be our creators for all we know. But whatever we're talking, the Hall of Records, you name it, it all comes down to the same thing: is society prepared to accept this knowledge without toppling?
+Yes. Well, it's. I think it's at the very root of everything else that we talk about. I mean, we can discuss the evidence for past civilizations, and I think there's damn good evidence. We can discuss the fact that they may have left artifacts on the moon. They might have had space travel. Might have had genetic altering capabilities. We could discuss the possibility of extraterrestrial visitors who have tampered with our genetics, or may even be our creators for all we know. But whatever we're talking about, the Hall of Records, you name it, it all comes down to the same thing: is society prepared to accept this knowledge without toppling?
 
 [00:21:28] Gregg Braden:  
-Art, this is exactly the place. Actually, I thought we might end up here in about four hours in our discussion, and so we're beginning here. Who knows where we'll go? I believe this is the opportunity of discussions like this and of a program like yours. And I agree with you. I believe there are more people who are ready to embrace the possibility of a heritage much greater than we've ever been led to believe. Relatively few people who believe we're not ready for it, and those few, in many instances, are the ones who are dictating the policies that are preventing us from accessing that heritage. And I believe, and I've seen this in my own program. This is the 12th year now that I've offered these programs in one form or another. They watch the programs, they listen to shows like this. I'm sure. And I believe if we develop this information responsibly, and say yes, information was taken from us 1,700 years ago. Maybe, maybe it wasn't. I think it's how we go about embracing it and implementing it into our lives today that determines how quickly it is actually acknowledged and made public.
+Art, this is exactly the place. Actually, I thought we might end up here in about four hours in our discussion, and so we're beginning here. Who knows where we'll go? I believe this is the opportunity of discussions like this and of a program like yours. And I agree with you. I believe there are more people who are ready to embrace the possibility of a heritage much greater than we've ever been led to believe. Relatively few people who believe we're not ready for it, and those few, in many instances, are the ones who are dictating the policies that are preventing us from accessing that heritage. And I believe, and I've seen this in my own program. This is the 12th year now that I've offered these programs in one form or another. They watch the programs, they listen to shows like this. I'm sure. And I believe if we develop this information responsibly, and say yes, maybe that information was taken from us 1,700 years ago. Maybe, maybe it wasn't. I think it's how we go about embracing it and implementing it into our lives today that determines how quickly it is actually acknowledged and made public.
 
 [00:22:45] Art Bell:  
 And this is good. You're going to be the optimist. I'm going to be the pessimist. I'm going to, for example, say now, Gregg, I'm even willing to entertain the notion that there is a cabal of some sort, generally separate from our elected representative government, that is preventing this information from coming forth.
@@ -353,7 +353,7 @@ Almost universally, ancient texts, traditions, calendars point to this time in h
 Oh, I think something's going to happen.
 
 [00:31:24] Gregg Braden:  
-Sure, they point to all kinds of changes that we can expect. I'm looking at social changes, political changes, economic changes. I'm looking at you know the very obvious things, the breaking down of communist ideals, the way that families are restructuring the family units globally, not just in the West. I'm looking at how many new ideas, new kinds of ideas, we've had to embrace to bring us to the point we are right now, and for me that's very exciting. What I see is a relatively small handful of people who are holding on to the old ideas that we're not ready, and they're watching really carefully, Art, to see how people embrace the new ideas. Let me give you an example.
+Sure, they point to all kinds of changes that we can expect. I'm looking at social changes, political changes, economic changes. I'm looking at you know the very obvious things, the breaking down of communist ideals, the way that families are restructuring the family units globally, not just in the West. I'm looking at how many new ideas, new kinds of ideas, we've had to embrace to bring us to the point where we are right now, and for me that's very exciting. What I see is a relatively small handful of people who are holding on to the old ideas that we're not ready, and they're watching really carefully, Art, to see how people embrace the new ideas. Let me give you an example.
 
 [00:32:12] Art Bell:  
 Gregg, this is the same handful of people that burned witches at the stake.
@@ -671,7 +671,7 @@ He said, "Let's count the number of layers of silt on top of this." And he said,
 I believe, Gregg, that it that in fact there were prior high, technologically achieving civilizations on Earth that may have come and gone many times. I believe that almost without question.
 
 [00:49:59] Gregg Braden:  
-I believe that as well, Art, and that's precisely where the rest of our conversation tonight is going to lead to. Because up until seventeen hundred years ago, we knew pretty much what they knew. We understood fundamental key relationships between ourselves, our world, the way that we function within our world, and when those left, when they were taken out of our texts 1,700 years ago, we developed a science, a mathematics, a technology that it's the best we could do with what we had, and it's based on incomplete information. Now, even though those texts were taken from us, as we're going back into the great libraries in Lhasa and Tibet, for example, or through the Nag Hammadi Library, or the Dead Sea Scrolls, or the Gnostic traditions, or wherever the in Ethiopia, the translations in Ethiopia, wherever they're coming from, they're telling us about they're reminding us of what I think many people always felt inside-that's just what you're saying, Art-that that our history predates what our texts are saying to us, and that we lived our lives much differently then than we do now. The reason this is important is because I know you've had many guests on your show, and I certainly have people that come to my conferences and my seminars, and they're saying, "Well, Gregg, what about the breakdown of the ozone layer and high-frequency ultraviolet light?"
+I believe that as well, Art, and that's precisely where the rest of our conversation tonight is going to lead to. Because up until seventeen hundred years ago, we knew pretty much what they knew. We understood fundamental key relationships between ourselves, our world, the way that we function within our world, and when those left, when they were taken out of our texts 1,700 years ago, we developed a science, a mathematics, a technology that it's the best we could do with what we had, and it's based on incomplete information. Now, even though those texts were taken from us, as we're going back into the great libraries in Lhasa, in Tibet, for example, or through the Nag Hammadi Library, or the Dead Sea Scrolls, or the Gnostic traditions, or wherever the in Ethiopia, the translations in Ethiopia, wherever they're coming from, they're telling us about they're reminding us of what I think many people always felt inside-that's just what you're saying, Art-that that our history predates what our texts are saying to us, and that we lived our lives much differently then than we do now. The reason this is important is because I know you've had many guests on your show, and I certainly have people that come to my conferences and my seminars, and they're saying, "Well, Gregg, what about the breakdown of the ozone layer and high-frequency ultraviolet light?"
 
 [00:51:26] Art Bell:  
 Just before we're going to get to specifics, but just before we delve into that, Gregg, you must know of Professor Michio Kaku.
@@ -883,7 +883,7 @@ You know, it's interesting, Art. We've done very little advertising. We've got a
 I believe that.
 
 [00:59:44] Gregg Braden:  
-Worldwide, they're showing up all over the-
+Worldwide, they're showing up all over the world.
 
 [00:59:46] Art Bell:  
 All right, books and tapes. 1-800-243-1438. All right, and now you made an incredible statement. You said that there is evidence that human DNA is changing.
@@ -1807,7 +1807,7 @@ Combined, and obviously, this DNA, this conscious evolution that you're speaking
 Barbara Marx Hubbard coined that word, conscious evolution, back in the late '80s.
 
 [02:11:03] Caller 6 (Heather):  
-I was in one of her resonating corporate groups back in the '80s when I was 18.
+I was in one of her resonating corporate groups back in the late '80s when I was 18.
 
 [02:11:07] Gregg Braden:  
 Yeah, that's where that comes from.
@@ -1918,7 +1918,7 @@ Well, I definitely agree with everything your guests are saying tonight. That's 
 Oh, I don't think anybody would disagree with that. The bigger question, though, is whether we can actually modify our gene structure through those sort of mental and emotional actions.
 
 [02:17:56] Caller 8:  
-Well, it's good. It's good news to hear if that is
+Well, it's good. It's good news to hear if that is the case.
 
 [02:17:59] Art Bell:  
 Indeed, it is. Good to hear.
