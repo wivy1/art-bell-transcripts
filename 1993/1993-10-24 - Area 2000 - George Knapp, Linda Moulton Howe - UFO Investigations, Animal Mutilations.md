@@ -172,7 +172,7 @@ With my colleagues, I think there was a lot of damage, but with the people that 
 [00:24:28] Art Bell:  
 Let me quickly. I need the station, George. We'll be right back. Good evening, everybody. You're listening to Area 2000.
 
-[00:24:45] Unknown Speaker 2:  
+[00:24:45] KDWN Station ID:  
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
 
 [00:24:49] Art Bell:  
@@ -488,7 +488,7 @@ Okay.
 [00:53:45] Art Bell:  
 All right. Stay right there. If you want to start stacking up on the lines for George Knapp, this will be your opportunity. We'll get the numbers out as soon as we come back from the news. This is Area 2000.
 
-[00:53:59] Unknown Speaker 2:  
+[00:53:59] KDWN Station ID:  
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
 
 [00:54:09] Art Bell:  
@@ -796,7 +796,7 @@ I do. I find it intriguing. Like I said, I think somebody got to him or infiltra
 [01:18:40] Art Bell:  
 No question about it, George. Hold on, just one sec while I ID. You're listening to Area 2000 from Las Vegas, I'm Art Bell. My guest, George Knapp.
 
-[01:18:51] Unknown Speaker 2:  
+[01:18:51] KDWN Station ID:  
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
 
 [01:18:56] Art Bell:  
@@ -1278,7 +1278,7 @@ Well, you're the guest. You answer.
 [01:42:08] George Knapp:  
 Put it this way: is that it's often it's the cliche you hear the most in UFO circles is there's so many planets, so many galaxies, there has to be life out there, which is a good point, and it's from even people like [unclear: from].
 
-[01:42:22] Unknown Speaker 3:  
+[01:42:22] Unknown Speaker 2:  
 We will not spoil the mystery of the question by giving extra details.
 
 [01:42:28] George Knapp:  
@@ -1361,7 +1361,7 @@ All right. Right, George. Thank you, George Knapp, our guest. That's it. Area 20
 
 Remember, if you have something that you want investigated, you have comments on the show. You're welcome to make them to the Bigelow Foundation. Angela Thompson is your contact. Angela Thompson. Area code 702-456-1606. Back next Sunday at about same time. Good morning, everybody. Make that good evening. Take care. See you next week.
 
-[01:47:13] Unknown Speaker 4 (recording):  
+[01:47:13] Unknown Speaker 3 (recording):  
 The preceding program was made possible by a grant from the Bigelow Foundation. This has been Area 2000, a program that introduces our listeners to the scientific approach for discussion of two particular subjects: UFOs and near-death and after-death experiences.
 
 To contact Bigelow Foundation, call area code 702-456-1606. Ask for Angela Thompson. That's area code 702-456-1606. And be with us next Sunday evening at eight for another edition of Area 2000.
