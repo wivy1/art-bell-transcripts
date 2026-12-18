@@ -319,7 +319,7 @@ Well, that can happen. I've been a teacher. I know they can pull that trick. But
 [00:18:32] Art Bell:  
 All right. Well, let's see what we can find out. Opening lines to that area, Joyce. Stand by. We'll be right back to you. I'm Art Bell. This is CBC.
 
-[00:19:47] Ross Mitchell:  
+[00:19:47] Ross Mitchell (recording):  
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:20:09] Art Bell:  
