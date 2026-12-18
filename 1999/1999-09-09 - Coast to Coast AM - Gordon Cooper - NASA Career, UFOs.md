@@ -309,7 +309,7 @@ Oh yes.
 And yourself contemplate everything that you're seeing, which is a lot more than we see down here. And did those kinds of thoughts and wonderings cross your mind then, Gordon?
 
 [00:24:23] Gordon Cooper:  
-Oh, I suppose so. Yes, and you're right. And the interesting thing that when you're up in orbit, out of all the atmosphere and everything, you see about 100 times the amount of stars that you see here on Earth. It's really amazing. You know, you realize that they're just millions and millions and millions of them out there. And many, many, many of those stars you're looking at are the suns of another solar system.
+Oh, I suppose so. Yes, and you're right. And the interesting thing that when you're up in orbit, out of all the atmosphere and everything, you see about 100 times the amount of stars that you see here on Earth. It's really amazing. You know, you realize that there are just millions and millions and millions of them out there. And many, many, many of those stars you're looking at are the suns of another solar system.
 
 [00:24:49] Art Bell:  
 Yeah, kind of like from 2010. "Oh my God," he said. "The stars."
@@ -327,7 +327,7 @@ We haven't even totally ruled out the fact that there may, if not now, but certa
 In fact, it is likely that at one time, or at least possible, there was life on Mars. We know there was an atmosphere. We know there was water once on Mars. All of that's true. I guess I can't resist, Gordon. So I'll ask you. There's been a lot of controversy about the face, the so-called face on Mars, and they have gone back and they have rephotographed the face on Mars, in what many people consider to be an angle that did not do service to the first photograph that we saw. In other words, it was at such a terrible angle that, frankly, it looked like a, you know, a filled cat box or something rather than a face. What do you think about the face on Mars?
 
 [00:26:29] Gordon Cooper:  
-I just don't know. You know, it could either be something that someone made, like some of the big symbols that were done down in Central and South America, or it could be just a natural erosion of some kind, possibly. But I just don't know what to really- what to make of it. I guess that's one of the reasons we need to send some manned missions to Mars and check some of the things out a little closer.
+I just don't know. You know, it could either be something that someone made, like some of the big symbols that were done down in Central and South America, or it could be just a natural erosion of some kind, possibly. But I just don't know what to really- what to make of it. I guess that's one of the reasons we need to send some manned missions to Mars and check some of those things out a little closer.
 
 [00:26:55] Art Bell:  
 Gordon, let me ask you this, and I'm sure that you are very loyal to NASA, but is NASA today the same NASA when you flew?
@@ -393,7 +393,7 @@ In my opinion, that's what it was, right?
 Okay. Gordon, in your opinion, should there be a modern-day version of Project Blue Book or whatever it is they would like to call it today that would investigate what is in our skies? Is there sufficient evidence to warrant reopening all of this legitimately this time?
 
 [00:31:18] Gordon Cooper:  
-Well, I suppose if you could have a centralized- I had recommended several years ago that we use the United Nations, you know, as a repository for all information and all investigative teams' data to come into to one central location that was sort of a neutral ground. I don't know where it's- you know, I don't really care where it's done, but you do need somewhere where to kind of correlate all these sightings and all the data that's brought in to see whether it's good, bad, or indifferent.
+Well, I suppose if you could have a centralized- I had recommended several years ago that we use the United Nations, you know, as a repository for all the information and all the investigative teams' data to come into to one central location that was sort of a neutral ground. I don't know where it's- you know, I don't really care where it's done, but you do need somewhere where to kind of correlate all these sightings and all the data that's brought in to see whether it's good, bad, or indifferent.
 
 [00:32:00] Art Bell:  
 Do you think such a thing is politically possible right now?
@@ -537,7 +537,7 @@ Right.
 It would be lost in the shuffle. It would be part of the noise. There's so much noise on the subject that, of course, coming from somebody like yourself, or Neil Armstrong, or anybody who's been in our space program, the words that you're saying tonight carry a lot of weight with the American people. Could you have spoken out in the way you're speaking out now, when your career was active, when you were still in the space program, and if you had, what would have happened?
 
 [00:38:49] Gordon Cooper:  
-Well, I don't think anything would have happened. I always have spoken out pretty loud and clear on it. I've never had any warnings from anybody in the Department of Defense or NASA against speaking out or saying things, contrary to what some news media are always saying that you know we're always warned not to say anything. I've never had any suppression of all of my speaking out.
+Well, I don't think anything would have happened. I always have spoken out pretty loud and clear on it. I've never had any warnings from anybody in the Department of Defense or NASA against speaking out or saying anything, contrary to what some news media are always saying that you know we're always warned not to say anything. I've never had any suppression of all of my speaking out.
 
 [00:39:15] Art Bell:  
 Would it be your opinion, Gordon, that our government is very well aware of these things, doing tremendous speeds and maneuvers in and just above our atmosphere, that they are fully aware of this?
@@ -615,7 +615,7 @@ Right.
 Interesting balloon.
 
 [00:44:21] Gordon Cooper:  
-Yeah, only balloon I've ever seen with a landing gear. Although, you know, it's funny. One time I was- two T-38s, four of us, Pete Conrad and I, and Neil Armstrong, Elliot See were heading up to St. Louis to do some work on Gemini Five spacecraft, and we were cruising along around forty-some thousand feet in two T-38s, this loose formation. And I looked out about ten o'clock high and said, "What do you see out there about ten o'clock high?" Neil came back with, "I don't know that I really want to say what it looks like."
+Yeah, the only balloon I've ever seen with a landing gear. Although, you know, it's funny. One time I was- two T-38s, four of us, Pete Conrad and I, and Neil Armstrong, Elliot See were heading up to St. Louis to do some work on Gemini Five spacecraft, and we were cruising along around forty-some thousand feet in two T-38s, this loose formation. And I looked out about ten o'clock high and said, "What do you see out there about ten o'clock high?" Neil came back with, "I don't know that I really want to say what it looks like."
 
 [00:45:02] Art Bell:  
 Really?
@@ -648,7 +648,7 @@ Gordon, most Americans, unfortunately, because- at least Americans my age, are n
 Don't give up yet.
 
 [00:46:17] Art Bell:  
-Well, I'm not giving up, but I mean, I just you know, kind of looking around at the odds right now, I'd say it doesn't look too good. What- when you first experience weightlessness, a terrifying feeling of falling, as I've heard people describe it? Do you get used to it? Do you enjoy it after a while? What's it like?
+Well, I'm not giving up, but I mean, I just you know, kind of looking around at the odds right now, I'd say it doesn't look too good. What- when you first experience weightlessness, is it a terrifying feeling of falling, as I've heard people describe it? Do you get used to it? Do you enjoy it after a while? What's it like?
 
 [00:46:40] Gordon Cooper:  
 Oh, you get used to it very rapidly. It's an unusual feeling, but it's very relaxing, and you get used to it very rapidly, and it is a very enjoyable feeling. And when you come back to- when you have weight again back on Earth, you realize how heavy you are.
@@ -723,7 +723,7 @@ This is Space Mummy at AOL. You probably remember me. I've sent you numerous ema
 Ah, yes, sir.
 
 [00:50:57] Caller 1 (Space Mummy):  
-Okay. Anyway, I listen to your show almost every night, and you got a great show, Art.
+Okay. Anyway, I listen to your show almost every night, and you've got a great show, Art.
 
 [00:51:02] Art Bell:  
 Thank you. Do you have a question for Gordon?
@@ -965,10 +965,10 @@ Star Wars is not dead, huh?
 Mm-hmm. One more wild question, and that is, obviously, I mean, I think all Americans know that the astronauts had an awful lot of camaraderie. You guys were very close, very competitive, but very close. And there must have been a lot of times when you got to sit in a bar somewhere, knocking back a few with some of the other guys. Were you ever told anything by any of the other astronauts about anything that was seen on the moon or elsewhere that they didn't really particularly want to talk about in public?
 
 [01:05:55] Gordon Cooper:  
-No, I never have, and I certainly would have been, you know, had they said anything of that kind.
+No, I never have, and I certainly would have been, you know, had they seen anything of that kind.
 
 [01:06:02] Art Bell:  
-I interviewed Edgar Mitchell, got to walk on the moon, and he made some comments that to this day I wonder about, Gordon. And they were- he said, "You know, it's kind of strange, but when I try to think back and remember my emotions and my feelings as I was walking on the moon, I can't." And that always puzzled me. You would think that would be such a high point in your life that there would be almost nothing that you would forget about it, or you know that you didn't notice. But he did make that comment on the air with me, and I thought that was very strange.
+I interviewed Edgar Mitchell, who got to walk on the moon, and he made some comments that to this day I wonder about, Gordon. And they were- he said, "You know, it's kind of strange, but when I try to think back and remember my emotions and my feelings as I was walking on the moon, I can't." And that always puzzled me. You would think that would be such a high point in your life that there would be almost nothing that you would forget about it, or you know that you didn't notice. But he did make that comment on the air with me, and I thought that was very strange.
 
 [01:06:46] Gordon Cooper:  
 Well, one of the things that people don't realize is that all through every space flight, it's so well planned in every little detail, and practically every second of the whole flight is planned out because the time is so valuable, you know.
@@ -1118,7 +1118,7 @@ No?
 I think there've been a lot of very reliable people who've had contacts to, you know, to refute possibility that they're for real.
 
 [01:14:05] Art Bell:  
-Gee, Gordon, you seem to think like a lot of the rest of us do, and you say you've been this outspoken on the subject all your life?
+Gee, Gordon, you seem to think like a lot of the rest of us do, and you say you've been this outspoken on this subject all your life?
 
 [01:14:17] Gordon Cooper:  
 Pretty much so. Right.
