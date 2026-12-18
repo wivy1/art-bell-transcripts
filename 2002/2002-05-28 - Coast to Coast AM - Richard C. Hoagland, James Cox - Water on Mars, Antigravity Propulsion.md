@@ -1762,7 +1762,7 @@ I certainly need to publish all my research, which would be a lot of work just t
 [01:32:32] Art Bell:  
 Gotcha. Hold it right there, James. We will be right back. Jay Cox is my guest. Anti-gravity backpack. That's what he's talking about. That's what he's going to be trying pretty soon. Up on website, you can see it right now.
 
-[01:33:44] Ross Mitchell:  
+[01:33:44] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:34:37] Art Bell:  
