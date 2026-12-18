@@ -2024,7 +2024,7 @@ Eric,
 I don't know. Well, where were you? Where was it at the time? Do you remember?
 
 [02:32:05] Caller 16:  
-Yeah, it was. It was in L.A. Going down. I don't exactly remember where, the exact geography of it, but it was going down towards USC area, I guess. Or, but I don't know. I don't know. But I remember it was you and you were like really cool about you know you. It just you mentioned that you were in a band and I thought it was just a little band and said, you know, the Animals. The Animals! Oh my gosh! And-
+Yeah, it was. It was in L.A. Going down. I don't exactly remember where, the exact geography of it, but it was going down towards USC area, I guess. Or, but I don't know. I don't know. But I remember it was you and you were like really cool about you know you. It just you mentioned that you were in a band and I thought it was just a little band and you said, you know, the Animals. The Animals! Oh my gosh! And-
 
 [02:32:38] Eric Burdon:  
 Do you remember what car I was driving?
