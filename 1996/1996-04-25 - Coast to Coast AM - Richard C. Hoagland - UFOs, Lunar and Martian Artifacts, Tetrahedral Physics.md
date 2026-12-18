@@ -174,7 +174,7 @@ They kept trying to call him over to look at the pictures. Sagan tried to get Fr
 Yes,
 
 [00:17:08] Richard C. Hoagland:  
-That's a perspective on how Carl views planet Earth, you know, right now. listener who called in at the end of the program, asking about me and the Cydonia work and all that, saying after the usual diatribe about eggplants and Richard Nixon and lookalikes and faces being seen anywhere, he suddenly says to Michael Jackson, stunned amazement, "But I could be wrong. There could be something there." And then he called for intensive rephotography via the new missions that NASA now has going back, leaving later this year for intensive rephotography, a la what we thought from Mars Observer when the missions arrive in the next year or two,
+That's a perspective on how Carl views planet Earth, you know, right now. Saying to a listener who called in at the end of the program, asking about me and the Cydonia work and all that, saying after the usual diatribe about eggplants and Richard Nixon and lookalikes and faces being seen anywhere, he suddenly says to Michael Jackson, stunned amazement, "But I could be wrong. There could be something there." And then he called for intensive rephotography via the new missions that NASA now has going back, leaving later this year for intensive rephotography, a la what we thought from Mars Observer when the missions arrive in the next year or two,
 
 [00:17:54] Art Bell:  
 Specifically of Cydonia, of
@@ -750,13 +750,13 @@ Oh, it was Alan Bean.
 I'm sorry. Ed Mitchell is the wide angle photo showing him putting up the TV camera underneath this remarkable geometric bluish structure which arches overhead.
 
 [01:00:30] Caller 2 (Charles):  
-Also, I was watching a video the other night of Infinity and Beyond, narrated by Patrick Stewart, which also shows distorted Earth coming up over the Moon. There was a small section in there that you might want
+Also, I was watching a video the other night of Infinity and Beyond, narrated by Patrick Stewart, which also shows distorted Earth coming up over the Moon. There was a small section in there that you might want to look at.
 
 [01:00:45] Art Bell:  
 All right, let me ask you generally. Since Richard's right here, you don't have to be nice to him because it's his birthday. You know, did were the other people at the talk? Do you think they were equally impressed with the the clarity once they understood what they were looking at? Because I really do get a lot of email from people who say, " Gee whiz, I can't see anything. What about Bologna?
 
 [01:01:10] Caller 2 (Charles):  
-Absolutely, the Clementine. The Clementine pictures was I mean you you saw the parallel parallel and vertical lines running cross and forth. And Mister Hoagland talked from seven to twelve thirty, and he still had a full audience, and they stayed another half an hour asking questions. And the only way that he could get out of there was just say, "Hey, I gotta go."
+Absolutely, the Clementine. The Clementine pictures was I mean you you saw the parallel parallel and vertical lines running cross and forth. And Mister Hoagland talked from seven to twelve thirty, and he still had a full audience, and they stayed another half an hour asking him questions. And the only way that he could get out of there was just say, "Hey, I gotta go."
 
 [01:01:31] Art Bell:  
 All right, my friend.
@@ -885,7 +885,7 @@ What there has to be a short version to this.
 There has to be.
 
 [01:09:59] Art Bell:  
-Yeah, there has to be hyperdimensional physics. That stumps a lot of people when they first hear it. They don't know what you're talking.
+Yeah, there has to be hyperdimensional physics. That stumps a lot of people when they first hear it. They don't know what you're talking about.
 
 [01:10:05] Richard C. Hoagland:  
 Well, first of all, physics.
@@ -980,7 +980,7 @@ All right. To that physics, it was an impossibility.
 Magic.
 
 [01:12:22] Richard C. Hoagland:  
-It was magic. Magic is any, as Arthur C. says, “Any sufficiently advanced technology is indistinguishable from magic.”
+It was magic. Magic is any, as Arthur C. Clarke says, “Any sufficiently advanced technology is indistinguishable from magic.”
 
 [01:12:30] Art Bell:  
 Mm-hmm.
@@ -1439,7 +1439,7 @@ Now, a reason why I had done this was I just happened to be looking at your book
 Yeah, what's changed?
 
 [01:38:25] Art Bell:  
-Yeah, what did? Well, okay. So how did he answer? What has changed?
+Yeah, what did? Well, okay. So how did he answer it? What has changed?
 
 [01:38:28] Caller 3 (Aaron):  
 That's that's yeah, that's an interesting question. You know, if if NASA wanted to cover this up, butch as say for example, maybe they did some kind of pressuring with his publicity or something on that line. Some pressured him in a way to kind of get him to to take a back door to this.
@@ -1457,7 +1457,7 @@ Thank you.
 Glad to see you. Glad to. I cannot believe that I am directly responsible for making a turning point in this whole thing, for you.
 
 [01:39:01] Richard C. Hoagland:  
-Well, if you read if you read Carl's book, which I recommend everybody, you know, the Demon-Haunted World, which I think is a remarkable title, given a lot of the things we discussed on your show, Art. There is a section, it's chapter three in his book, where even prior to your question, Carl officially says, at the end of this chapter called The Man in the Moon and the Face on Mars, after taking Cydonia apart, you know, giving every every possible reason why it can't be real, it's idiocy, lunacy, projection, you know, eggplants, you name it. He then pauses in mid-flight, and he says in a stunning line in print, "I could be wrong." And then he goes into all of the criteria, all of the testable criteria that he would expect if we could get new high-resolution imagery of Cydonia, either from Mars Global Surveyor, leaving later this year, or from the Mars Pathfinder mission. He even goes so far as to say, as I have said from the beginning, that unlike the UFO phenomenon, this is objective, testable science. He uses that phraseology.
+Well, if you read if you read Carl's book, which I recommend to everybody, you know, the Demon-Haunted World, which I think is a remarkable title, given a lot of the things we discussed on your show, Art. There is a section, it's chapter three in his book, where even prior to your question, Carl officially says, at the end of this chapter called The Man in the Moon and the Face on Mars, after taking Cydonia apart, you know, giving every every possible reason why it can't be real, it's idiocy, lunacy, projection, you know, eggplants, you name it. He then pauses in mid-flight, and he says in a stunning line in print, "I could be wrong." And then he goes into all of the criteria, all of the testable criteria that he would expect if we could get new high-resolution imagery of Cydonia, either from Mars Global Surveyor, leaving later this year, or from the Mars Pathfinder mission. He even goes so far as to say, as I have said from the beginning, that unlike the UFO phenomenon, this is objective, testable science. He uses that phraseology.
 
 [01:40:17] Art Bell:  
 All right, Aaron.
@@ -2648,7 +2648,7 @@ I certainly hope so. And the reason I call tonight is, first of all, something a
 You don't sound it.
 
 [02:47:08] Caller 9:  
-Well, I certainly am, but that's because of my training. When I was very very young, my father was Greek, and I have from the old world and the new world here. And I was taught many, many things, and I just love hearing what was said. Art spoke about lying on a quilt, looking up at the stars, and when I was a child, that was fun every night to go out and look up. And my father would explain about all the constellations they're put in, all the many the seven sisters, and all the many things that were there. So I learned to think, and I was very lucky to be in a church where they would bring down Doctor William Pettingill, who helped write the footnotes for the Scofield Reference Bibles, and studied many, many things under him, both in the old and the New Testaments. And I remembered studying about the Tower of Babel and about the when God it said, and we, whomever we were, decided that they could not let this go on because it was not time yet for this reference cycle, which I think is close to six thousand years, and so it had to be put down. I do not know to what extent they were developed, except we certainly are not to that stage yet. And I was thinking as you were talking, perhaps some of the glass that's around there is when this was destroyed. Perhaps that building was made; those blocks were made of some kind of glass-like material. And in thinking of that, everything comes together. And I've done many reading around the clock, and I do know that the wheel of life that I've been on has brought me directly right down the hub to where we're speaking of divine intelligence.
+Well, I certainly am, but that's because of my training. When I was very very young, my father was Greek, and I'm from the old world and the new world here. And I was taught many, many things, and I just love hearing what was said. Art spoke about lying on a quilt, looking up at the stars, and when I was a child, that was fun every night to go out and look up. And my father would explain about all the constellations they're put in, all the many the seven sisters, and all the many things that were there. So I learned to think, and I was very lucky to be in a church where they would bring down Doctor William Pettingill, who helped write the footnotes for the Scofield Reference Bibles, and studied many, many things under him, both in the old and the New Testaments. And I remembered studying about the Tower of Babel and about the when God it said, and we, whomever we were, decided that they could not let this go on because it was not time yet for this reference cycle, which I think is close to six thousand years, and so it had to be put down. I do not know to what extent they were developed, except we certainly are not to that stage yet. And I was thinking as you were talking, perhaps some of the glass that's around there is when this was destroyed. Perhaps that building was made; those blocks were made of some kind of glass-like material. And in thinking of that, everything comes together. And I've done many reading around the clock, and I do know that the wheel of life that I've been on has brought me directly right down the hub to where we're speaking of divine intelligence.
 
 [02:48:48] Art Bell:  
 All right, well, ma'am, we've got to hold it there. I will, with reference to the glass, Richard. Glass is actually, as she was pointing out, glass is a surprisingly proper building material given the conditions. For example, on the moon, isn't it?
@@ -3113,13 +3113,13 @@ Which they do routinely,
 Yes, for what they call flat field frame,
 
 [03:11:41] Art Bell:  
-They can sure point at the. They
+They can sure point at the moon. They
 
 [03:11:42] Richard C. Hoagland:  
 Can sure point it, so they’re lying to us, and we've caught them in the lie. It's not that I haven't asked the question, sir. It's that NASA, your friendly local space agency, taking your money, is not telling you the truth.
 
 [03:11:56] Art Bell:  
-Because they don't want to point at the.
+Because they don't want to point at the moon.
 
 [03:11:57] Richard C. Hoagland:  
 Of course not. They're not They know that if they started looking at the moon with Hubble, they'd see all kinds of things. And the people who were not bought, who were not part of the system, the honest people, would say, "Gee whiz, look at that!" And the cat would be out of the bag. Well, so they're not going to point Hubble at the moon unless we elegantly demand it. Why don't you get Dr. Mitchell use his influence to get Hubble to look at the moon, and we'll give you a set of interesting objects to look at.
