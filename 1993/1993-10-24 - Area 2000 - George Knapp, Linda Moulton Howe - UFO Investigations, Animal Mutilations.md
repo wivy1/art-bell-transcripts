@@ -4,7 +4,7 @@
 **Guest:** George Knapp  
 **Topics:** UFO Investigations, Animal Mutilations  
 
-[00:00:01] Unknown Speaker 1 (recording):  
+[00:00:01] Area 2000 opening announcement (recording):  
 This program introduces our listeners to the scientific approach to discussion of two particular subjects: UFOs and near-death and after-death experiences. To contact the Bigelow Foundation during the work week, call Angela Thompson between 9 a.m. and 5 p.m. at area code 702-456-1606. That's Angela Thompson at area code 702-456-1606. And now, Area 2000.
 
 [00:00:35] Art Bell:  
@@ -1278,7 +1278,7 @@ Well, you're the guest. You answer.
 [01:42:08] George Knapp:  
 Put it this way: is that it's often it's the cliche you hear the most in UFO circles is there's so many planets, so many galaxies, there has to be life out there, which is a good point, and it's from even people like [unclear: from].
 
-[01:42:22] Unknown Speaker 2:  
+[01:42:22] Unknown Speaker 1:  
 We will not spoil the mystery of the question by giving extra details.
 
 [01:42:28] George Knapp:  
@@ -1361,7 +1361,7 @@ All right. Right, George. Thank you, George Knapp, our guest. That's it. Area 20
 
 Remember, if you have something that you want investigated, you have comments on the show. You're welcome to make them to the Bigelow Foundation. Angela Thompson is your contact. Angela Thompson. Area code 702-456-1606. Back next Sunday at about same time. Good morning, everybody. Make that good evening. Take care. See you next week.
 
-[01:47:13] Unknown Speaker 3 (recording):  
+[01:47:13] Area 2000 closing announcement (recording):  
 The preceding program was made possible by a grant from the Bigelow Foundation. This has been Area 2000, a program that introduces our listeners to the scientific approach for discussion of two particular subjects: UFOs and near-death and after-death experiences.
 
 To contact Bigelow Foundation, call area code 702-456-1606. Ask for Angela Thompson. That's area code 702-456-1606. And be with us next Sunday evening at eight for another edition of Area 2000.
