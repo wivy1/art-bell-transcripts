@@ -566,7 +566,7 @@ You're on a cell phone, not that easy to understand. But go ahead.
 Okay, I'm fighting a cold. That's why.
 
 [00:38:45] Art Bell:  
-So you've got a cell phone and a cold. That's exactly.
+So you've got a cell phone and a cold. That's really deadly.
 
 [00:38:48] Caller 11 (Ken):  
 Ken calling from Las Vegas.
@@ -578,7 +578,7 @@ Yes, sir.
 You know, most of us look at a hero as a guy with a cape who can jump over a building in a single bound, you know, spin himself around and drill through the earth and come out the other side. All just you know, jumping, going out of space. Well, in actuality, no pun intended. You know, he's a guy that can fall off a horse and paralyze himself. But we don't look at a hero as a true hero is a person who can get millions of people to listen to him, like Jesus did, and that's what you do. And you got this power that you don't, you know, you got it, but you don't want it. You're afraid to use it. That's this power of I don't want to say prayer, but you.
 
 [00:39:34] Art Bell:  
-No, I'm afraid you misuse it.
+No, I'm afraid to misuse it.
 
 [00:39:36] Caller 11 (Ken):  
 I know. I know you are.
@@ -727,7 +727,7 @@ And this pattern, this grid pattern, which you saw in the previous image as a cl
 That's what it is.
 
 [00:50:20] Richard C. Hoagland:  
-And the image on the right, the black and white, is from the 1989 Phobos 2 mission, where the Russians flew a infrared thermal infrared scanner, somewhat cruder than the THEMIS camera on the Odyssey spacecraft because it's the THEMIS image resolution is roughly 100 meters. The Russian imagery here is somewhat bigger. I think it's maybe 500 meters, something on that order, but it's on the same order of magnitude. It's in the factor of 10. And this is a totally different region.
+And the image on the right, the black and white, is from the 1989 Phobos 2 mission, where the Russians flew a infrared thermal infrared scanner, somewhat cruder than the THEMIS camera on the Odyssey spacecraft because it's the THEMIS image resolution is roughly 100 meters. The Russian imagery here is somewhat bigger. I think it's maybe 500 meters, something on that order, but it's on the same order of magnitude. It isn't a factor of 10. And this is a totally different region.
 
 [00:50:58] Art Bell:  
 It doesn't matter. It's obviously the same stuff.
@@ -2461,7 +2461,7 @@ If you'll notice, the glow stops basically at the western tip,
 It does. Yes,
 
 [02:04:32] Richard C. Hoagland:  
-It does not extend around to the northwestern.
+It does not extend around to the northwest tip.
 
 [02:04:35] Art Bell:  
 That's right, which tells us exactly where the sun was. Yes.
