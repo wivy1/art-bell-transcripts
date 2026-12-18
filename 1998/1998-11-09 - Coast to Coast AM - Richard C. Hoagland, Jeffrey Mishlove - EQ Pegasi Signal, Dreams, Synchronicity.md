@@ -42,13 +42,13 @@ Well, it gets even more curious. I was sent a fax copy this afternoon of some em
 Okay.
 
 [00:09:55] Richard C. Hoagland:  
-Sent him a series of questions. I'm going to keep the correspondent's name private because I don't have permission to divulge the name.
+Sent him a series of questions. And I'm going to keep the correspondent's name private because I don't have permission to divulge the name.
 
 [00:10:01] Art Bell:  
 All right.
 
 [00:10:02] Richard C. Hoagland:  
-But they sent me the correspondence, and I think is actually fascinating because after they established in the first couple three questions, you know, how did you find out about this? And he says that he was emailed by a friend of his who's apparently this FFTDSP42 program that he claimed that- the ostensible Paul Dore claimed he was using for the signal search.
+But they sent me the correspondence, and I think it's actually fascinating because after they established in the first couple three questions, you know, how did you find out about this? And he says that he was emailed by a friend of his who's apparently this FFTDSP42 program that he claimed that- the ostensible Paul Dore claimed he was using for the signal search.
 
 [00:10:24] Art Bell:  
 Yes.
@@ -144,7 +144,7 @@ And then everybody says, "Oh, it's only a Halloween hoax," as Linda said, and ev
 Yes, no matter how I feel about this, Richard, I cannot rule that out as certainly a possibility. That if you want to turn attention away from something that's beginning to get it, you set up an obvious false story hoax, and you air the fact that it was a hoax, and everybody's attention for a while turns away.
 
 [00:14:46] Richard C. Hoagland:  
-Well, we have some additional evidence in that vein. Remember, I said a couple nights ago that I was looking at the quote Dore letter unquote, and we got to probably find a better name for this person if it's not Paul Dore.
+Well, we have some additional evidence in that vein. Remember, I said a couple nights ago that I was looking at the quote Dore letter unquote, and we've got to probably find a better name for this person if it's not Paul Dore.
 
 [00:14:59] Art Bell:  
 I don't think it is, but-
@@ -261,7 +261,7 @@ All right.
 In the meantime, we're prosecuting the technical search, and we have our own team ginning up to put a dish, you know, in operation with electronics and low-noise front ends and all that, to scan the frequency in the region of the sky where we think this thing might be, based on the last data point, which was Australia, on November 2nd.
 
 [00:17:40] Art Bell:  
-Yes, all those dishes are now offline.
+Yes, and all those dishes are now offline.
 
 [00:17:44] Richard C. Hoagland:  
 The big ones,
@@ -438,7 +438,7 @@ And they have now been going on private funding, and that's why they call the pr
 On the SETI site?
 
 [00:25:14] Richard C. Hoagland:  
-On the SETI site, and it's in a way that, frankly, is politically incorrect if you're in NASA. Now, every night when I come on, you make this big thing about all the pictures and the genuflection and all that, right?
+On the SETI site, and it's in a way that, frankly, is politically incorrect if you're in NASA. Now, every night when you, I come on, you make this big thing about all the pictures and the genuflection and all that, right?
 
 [00:25:27] Art Bell:  
 You mean your portrait-
@@ -474,7 +474,7 @@ The initials RCH also appear on the bottom of the graphic, presumably a referenc
 I know.
 
 [00:26:28] Richard C. Hoagland:  
-My work on the Pioneer 10 plaque. My work on the hammer and feather drop by David Scott on the moon. My work, in other words, they have gone out of their way to try to bury me.
+My work on the Pioneer 10 plaque. My work on the hammer and feather dropped by David Scott on the moon. My work, in other words, they have gone out of their way to try to bury me.
 
 [00:26:38] Art Bell:  
 I know.
@@ -642,7 +642,7 @@ That's one of the possibilities that we ourselves, the so-called secret black te
 Sure.
 
 [00:33:14] Richard C. Hoagland:  
-And that's what's going on in terms of what happened in England. Part of the decoding of the message is trending in that direction. I don't want to say too much because I haven't finished it, and I don't want to get ahead of myself. But it will be a pretty interesting discussion when we finally get it done and up on the web.
+And that, that's what's going on in terms of what happened in England. Part of the decoding of the message is trending in that direction. I don't want to say too much because I haven't finished it, and I don't want to get ahead of myself. But it will be a pretty interesting discussion when we finally get it done and up on the web.
 
 [00:33:32] Art Bell:  
 Well, look, my attitude about this now is that I'm going to follow it until I find out who's behind it and why they did it. And in other words, I don't think this was some Orson Welles after 60 years.
@@ -651,7 +651,7 @@ Well, look, my attitude about this now is that I'm going to follow it until I fi
 No. It's not a prank. It's not a Halloween.
 
 [00:33:49] Art Bell:  
-Retry. Yeah, I don't think so either. Here's something you should hear. I received. "Dear Art, You probably have come to this conclusion by now, but just in case, here's one scenario behind the Pegasus hoax. There's been a long-standing behind-the-scenes plan by the secret government, a gang, to stage, I repeat, stage an alien landing. The purpose, of course, is to have an excuse to bring about the long-planned one-world government. This plan was coming together very nicely with a projected landing date, obviously soon, within weeks or months. Ed Dames was on the mark when he said the source of the Pegasus phenomena was a military base. Since there is no real radio wave, he tuned in on the source of the information being disseminated out, which is someone in the know within the military. This person used his genius to fabricate a story, and use the internet and press to make it public. Very top secret, devious plot without exposing him or herself." Now-
+Retry. Yeah, I don't think so either. Here's something you should hear. I received. "Dear Art, You probably have come to this conclusion by now, but just in case, here's one scenario behind the Pegasi hoax. There's been a long-standing behind-the-scenes plan by the secret government, a gang, to stage, I repeat, stage an alien landing. The purpose, of course, is to have an excuse to bring about the long-planned one-world government. This plan was coming together very nicely with a projected landing date, obviously soon, within weeks or months. Ed Dames was on the mark when he said the source of the Pegasus phenomena was a military base. Since there is no real radio wave, he tuned in on the source of the information being disseminated out, which is someone in the know within the military. This person used his genius to fabricate a story, and use the internet and press to make it public. Very top secret, devious plot without exposing him or herself." Now-
 
 [00:34:50] Richard C. Hoagland:  
 Well, this story-I mean, this scenario-is one of the reasons why, beginning back in June, when I got my calls from my Pentagon source,
