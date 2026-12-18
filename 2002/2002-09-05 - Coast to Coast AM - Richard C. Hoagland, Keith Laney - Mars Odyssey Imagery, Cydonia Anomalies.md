@@ -1640,7 +1640,7 @@ It's not the same.
 It's not the same.
 
 [01:11:13] Richard C. Hoagland:  
-And that's where you go to pick number three.
+And that's where you go to picture number three.
 
 [01:11:15] Art Bell:  
 So then, okay.
@@ -2666,7 +2666,7 @@ Exactly, exactly. In other words, you basically do things with the left hand tha
 Yep.
 
 [01:55:37] Richard C. Hoagland:  
-Whereas in fact, under the cover of that, you have slipped us real data, and you are praying that we will know politically and technically what to do with it. And furthermore, you've ace your bet. You have gone on in private emails to about six separate imaging people and given them private tutorials in how to work with this data.
+Whereas in fact, under the cover of that, you have slipped us real data, and you are praying that we will know politically and technically what to do with it. And furthermore, you've aced your bet. You have gone on in private emails to about six separate imaging people and given them private tutorials in how to work with this data.
 
 [01:55:57] Art Bell:  
 Do it, yeah.
@@ -3176,7 +3176,7 @@ So, and when I take the other bands and correlate them in the same way, in the s
 But Keith, you're pretty tight with people at NASA. I mean, you've done volunteer work for them. They like your work. They asked you to go ahead and do work. And so, once you had like image number two with the city, why didn't why did why you know why can't you just go to somebody at NASA?
 
 [02:24:03] Keith Laney:  
-Well, I sent them some representative pictures, yes, and they were thrilled.
+Well, I sent them some representative pictures yesterday, and they were thrilled.
 
 [02:24:08] Art Bell:  
 They were thrilled.
@@ -3197,7 +3197,7 @@ I don't know, and he won't come on. So you know, he's to me it's a person at a k
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:27:26] Art Bell:  
-It is. Good morning, everybody. What a quandary! I think there's a genuine quandary here. Either it's legitimate information fed in a very unusual, I don't know, smoke and mirrors way to Richard through Keith, and we've got a city on Mars, or it's a big, complex setup. And I don't know. I can't make that call. I was asking Keith to try and make that call for me in his own estimation, and I'll sort of refresh that. We'll continue and also take some calls coming up shortly. Stay right where you are. Just of time, I would like to finish with Keith and sort of get a definitive answer from you, Keith. I mean, as you honestly weigh this in your own head, if you're you know, I know you're immersed in it, it may be hard to step back from it and assign probabilities of fraud versus you know the real McCoy. How would you stack it up?
+It is. Good morning, everybody. What a quandary! I think there's a genuine quandary here. Either it's legitimate information fed in a very unusual, I don't know, smoke and mirrors way to Richard through Keith, and we've got a city on Mars, or it's a big, complex setup. And I don't know. I can't make that call. I was asking Keith to try and make that call for me in his own estimation, and I'll sort of refresh that. We'll continue and also take some calls coming up shortly. Stay right where you are. In the interest of time, I would like to finish with Keith and sort of get a definitive answer from you, Keith. I mean, as you honestly weigh this in your own head, if you're you know, I know you're immersed in it, it may be hard to step back from it and assign probabilities of fraud versus you know the real McCoy. How would you stack it up?
 
 [02:28:30] Keith Laney:  
 I would think it was. I would think it was fraud if it were the other way around, and I got the crappy image. The thing about it is, is this image is so good. The data is all there. It's so clear, and you can replicate the results using this image. Okay, it's not just a one-time thing. If I take their image, or if I take the other version of the image that I have, and run it through the same processing, I get completely separate results, and it's degraded, as you can see in the in your picture on your site.
