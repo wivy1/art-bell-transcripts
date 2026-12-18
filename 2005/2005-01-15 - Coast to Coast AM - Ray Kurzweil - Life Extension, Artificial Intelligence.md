@@ -459,7 +459,7 @@ Well, yeah, they would be though. I mean, they would be so unhappy with Bush adm
 No, not - no, not that they're gonna -
 
 [00:42:03] Art Bell:  
-I'm cutting through what I hear here, and I can tell you are not a President Bush fan, and you also feel the aliens wouldn't be, and you are saying the world would be wiped out. So let's cut straight quick here. That is what you're saying.
+I'm cutting through what I hear here, and I can tell you are not a President Bush fan, and you also feel the aliens wouldn't be, and you are saying the world would be wiped out. So let's cut straight to the quick here. That is what you're saying.
 
 [00:42:17] Caller 9 (Karina):  
 I'm actually saying that the beings that made us made humans.
@@ -549,7 +549,7 @@ And the impact of technology, such as economic change, was also accelerating.
 Yes.
 
 [00:50:04] Ray Kurzweil:  
-What I've done is actually create mathematical models of that acceleration, and this really stemmed from my interest in being an inventor. I realized that my inventions had to make sense when I finished the project, and so no, most inventions fail actually because the timing is wrong. So I became an ardent student of technology trends and have developed mathematical models of how technology evolves. And this has actually taken on a life of its own. I have a group of ten people now that gathers data about technology in many different areas, and then I develop mathematical models. And been actually doing this for 25 years. A book I wrote in the 1980s had hundreds of predictions about the 1990s and the early 2000 years, which have tracked very accurately.
+What I've done is actually create mathematical models of that acceleration, and this really stemmed from my interest in being an inventor. I realized that my inventions had to make sense when I finished the project, and so no, most inventions fail actually because the timing is wrong. So I became an ardent student of technology trends and have developed mathematical models of how technology evolves. And this has actually taken on a life of its own. I have a group of ten people now that gathers data about technology in many different areas, and then I develop mathematical models. I've been actually doing this for 25 years. A book I wrote in the 1980s had hundreds of predictions about the 1990s and the early 2000 years, which have tracked very accurately.
 
 [00:50:49] Art Bell:  
 So you did well.
@@ -915,7 +915,7 @@ In the dark, that's where we do business this night with Ray Kurzweil, and he co
 Gee, you know, during the break, I was thinking of interviewing a machine. Bad enough, right? But maybe by 2029, you'll be listening to your new host, the Talkmaster 500, the talk show host that really is a machine, not a human being at all. And I hadn't considered that. Now I think I'm not as happy. Anyway,
 
 [01:30:10] Ray Kurzweil:  
-Well, you know, actually, what's really going to happen is we're going to merge with our machines. I mean, in Fantastic Voyage, we talk about the third bridge, which is nanotechnology, and the killer app is nanobots or nano robots. We'll be able to send millions of them into the capillaries of your brain. They'll keep you healthy from inside your body by killing pathogens and so forth. But they'll also communicate with your biological neurons and actually extend our intelligence, so that even biological humans like you and I will be enhancing our technology through this very intimate integration with our technology. And it's the nature of non-biological intelligence that it basically doubles in power every year, whereas our biological intelligence is fixed. So ultimately, get to the 2030s, it's going to be the non-biological portion of our intelligence that predominates.
+Well, you know, actually, what's really going to happen is we're going to merge with our machines. I mean, in Fantastic Voyage, we talk about the third bridge, which is nanotechnology, and the killer app is nanobots or nano robots. We'll be able to send millions of them into the capillaries of your brain. They'll keep you healthy from inside your body by killing pathogens and so forth. But they'll also communicate with your biological neurons and actually extend our intelligence, so that even biological humans like you and I will be enhancing our technology through this very intimate integration with our technology. And it's the nature of non-biological intelligence that it basically doubles in power every year, whereas our biological intelligence is fixed. So ultimately, when we get to the 2030s, it's going to be the non-biological portion of our intelligence that predominates.
 
 [01:31:07] Art Bell:  
 The non-biological portion. In other words, by then we're more. That's another way of saying we're more machine than man.
@@ -1572,7 +1572,7 @@ Yeah, well, that's a good argument for continuing stem cell research because the
 See, Ray, the kind of world that you say we're on the edge of is the kind of world that Dr. Michio Kaku describes as a stage one, for example. We're zero, Type 0 now, and we'd be Type I. We'd make that leap. Recently, he's upped the odds and he's a little more optimistic. But for years, he told me the chance of our getting, you know, he looks at all the stars and all the planets that we can see and those we can't even see, and imagines one of the reasons we might not have had contact yet from anywhere else is because a lot of civilizations have come to the point where we are now or near that point, and instead of making the leap to Type I, the optimistic scenario, the more likely scenario is that they kill themselves.
 
 [02:25:16] Ray Kurzweil:  
-Yeah, I don't agree with that. I think it's possible that a civilization might destroy itself when it gets to a particularly powerful stage, but it's hard to, you know, the assumption underlying the search for extraterrestrial intelligence is that there must be, since there are trillions of planets out there must be millions of civilizations, and many of them would be ahead of us.
+Yeah, I don't agree with that. I think it's possible that a civilization might destroy itself when it gets to a particularly powerful stage, but it's hard to, you know, the assumption underlying the search for extraterrestrial intelligence is that there must be, since there are trillions of planets out there, there must be millions of civilizations, and many of them would be ahead of us.
 
 [02:25:42] Art Bell:  
 Yes.
