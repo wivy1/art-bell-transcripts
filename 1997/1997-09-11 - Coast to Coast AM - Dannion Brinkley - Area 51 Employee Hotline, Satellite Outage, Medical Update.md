@@ -202,7 +202,7 @@ So you've got people slipping food in for you.
 [00:22:35] Dannion Brinkley:  
 Well, I bring my stuff with me. That's what I mean. Put it in the bag. I've been here before, and I know what this body. This body must have certain things in it. Full. It must have its trace minerals. It must have this. And nutrition is not a part of medicine.
 
-[00:23:04] Ross Mitchell:  
+[00:23:04] Ross Mitchell (recording):  
 From the Kingdom of Nye, Coast to Coast AM continues with Art Bell.
 
 [00:23:09] Art Bell:  
@@ -1360,7 +1360,7 @@ Hey, thanks, Art.
 [01:18:15] Art Bell:  
 All right, take care. That's it. We're going to break here at the top of the hour. See what's new in the world. I suspect not very much. There's not much new under the sun these days, is there? And we will continue. Don't forget, my first time caller line is not that tonight. It is an Area 51 employee sing-song line at 702-727-1222. This is Coast to Coast AM.
 
-[01:20:18] Ross Mitchell:  
+[01:20:18] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell.
 
 [01:20:21] Art Bell:  
@@ -2908,7 +2908,7 @@ Okay.
 [02:20:31] Art Bell:  
 Thanks.
 
-[02:21:11] Ross Mitchell:  
+[02:21:11] Ross Mitchell (recording):  
 Now, from the Kingdom of Nye, more Coast to Coast AM with Art Bell. Here again is Art.
 
 [02:21:19] Art Bell:  
@@ -3910,7 +3910,7 @@ Okay.
 [02:58:37] Art Bell:  
 Thank you. Well, there's a bunch of people saying it then. I'm in a very strange business, you know.
 
-[02:58:50] Ross Mitchell:  
+[02:58:50] Ross Mitchell (recording):  
 From the Kingdom of Nye, across the country, around the world, and throughout the universe, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [02:59:18] Art Bell:  
