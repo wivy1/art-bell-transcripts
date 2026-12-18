@@ -1202,7 +1202,7 @@ Well, I.
 Really interested.
 
 [01:54:15] John A. Keel:  
-That was part of the growing paranoia in that period, which, of course, I, given detail in my book and in the movie, you know, but it was a very frightening period.
+That was part of the growing paranoia in that period, which, of course, I give in detail in my book and in the movie, you know, but it was a very frightening period.
 
 [01:54:31] Art Bell:  
 Why do you think they've decided to make this big motion picture? And oh, by the way, have you seen it yet?
