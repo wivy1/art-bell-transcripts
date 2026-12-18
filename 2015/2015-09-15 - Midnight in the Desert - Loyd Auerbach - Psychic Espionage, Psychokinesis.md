@@ -1012,7 +1012,7 @@ Yeah, yeah, I'm listening.
 [01:32:43] Art Bell:  
 You win. I'm going to hold you over. I'm going to try and get my guests back. I could never possibly describe all of this to them, so I'm going to let you do it. Okay. That's hard to write. All right, that's right. Hold on, please. Thank you.
 
-[01:32:54] Ross Mitchell:  
+[01:32:54] Ross Mitchell (recording):  
 Want to take a ride from the high desert and the great American Southwest? This is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:33:11] Art Bell:  
