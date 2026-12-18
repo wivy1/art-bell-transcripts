@@ -127,8 +127,8 @@ Under normal circumstance, and we've heard no other reports of this. I want to e
 [00:21:13] Art Bell:  
 Oh my! So, all right, Peter, hold on. We're at the bottom of the hour. When we come back, we'll get your contact information on the air, okay? Okay. All right, Peter Davenport, keeping us up on the latest. Chicago, Kansas City, and how's your compass tonight? Still pointing north? Morning, everybody. This is Coast to Coast
 
-[00:21:58] Ross Mitchell:  
-Talk with Art Bell from west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, dial 1-800-618-8255. That's 1-800-618-8255. Now again, here's Art.
+[00:21:58] Ross Mitchell (recording):  
+To talk with Art Bell from west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, dial 1-800-618-8255. That's 1-800-618-8255. Now again, here's Art.
 
 [00:22:15] Art Bell:  
 Well, once again, here I am, and again, we just heard a story about a pilot, who saw at about eighteen thirty two hours central near Chicago, Route forty three, witnessed a large red fireball descend through solid overcast, continue to descend slowly to the ground in about twenty to thirty seconds time, and that, and a similar report in Kansas City. If you know anything about those, or you can report a magnetic anomaly, then we would like you to talk to Peter Davenport. Peter, how do they best contact you?
@@ -547,7 +547,7 @@ Well, I believe that basically the test itself is is very unspecific, and HIV ha
 [00:44:49] Art Bell:  
 Well, they have definitely though isolated the HIV virus. Now I know exactly what you're saying, and I've heard a lot of testimony on all sides of this, but still the doubling of the numbers. Can you imagine that? This is Coast to Coast AM. Stay right there.
 
-[00:45:58] Ross Mitchell:  
+[00:45:58] Ross Mitchell (recording):  
 Art Bell is talking to first-time callers at area code 702-727-1222. That's area code 702-727-1222. This is Coast to Coast AM with Art Bell from the Kingdom of Nye. That's the place. Here is Art.
 
 [00:46:17] Art Bell:  
@@ -913,8 +913,8 @@ Well, do we want to talk about where we came from before we do that?
 [01:48:14] Art Bell:  
 All right, we'll do that and then open the lines.
 
-[01:49:05] Ross Mitchell:  
-With Art Bell on Coast to Coast AM from outside the U.S., first dial your access numbers to the U.S.A. Then dial 1-800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+[01:49:05] Ross Mitchell (recording):  
+To talk with Art Bell on Coast to Coast AM from outside the U.S., first dial your access numbers to the U.S.A. Then dial 1-800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:49:24] Art Bell:  
 It is, and this is a one-time offer, folks. I told you I was going to do it around Christmas time, and so here it is. I have authored two books: The Art of Talk, the first one I wrote that many of you actually don't know about talk radio, how I got in, what it's like behind the scenes, all that kind of thing, and of course more recently, The Quickening, on the New York Times bestseller list now. If you would like autographed copies, I promised I would do it around Christmas, and so this is it. It's a one-time offer. You can get either one or both books, and I'm going to give you the phone number. I'm not even going to go through the pricing thing. I'm just going to give you the phone number, and I'm going to tell you this is talk about limited time offers. This really is one because I signed wrist is ready to fall off, and this is the last time we're going to do it. So I promised. Here it is, either one or both books autographed. Final offer: 1-800-864-7991. 1-800-864-7991. You can call right now. All right, back now to Lloyd Pye. Lloyd, you were about to drop the big one on us.
@@ -1591,8 +1591,8 @@ Are you willing to allow for the fact that your basic theory regarding how we go
 [02:52:20] Lloyd Pye:  
 That's always possible. Now, as far as the sequencing, excuse me, sequencing and the details, as you may know if you've read both Sitchin and Alan Alford, there are some there is some debate between those two about the timing sequences, let's say, right, and other things where they're not quite sure. And I believe that we're only in the beginning phase, as far as I know. Zecharia Sitchin is first. Alan Alford is second, and I and he's recent. He's just last year, and I'm third in this line, moving the paradigm in a whole new direction. So I believe we're just getting started, and there are going to be obviously refinements as more and more people come into the field of ancient astronauts and begin to study this stuff the way that we have. We are going to find more and more scholars who get into it and say, ah, but this makes a little more sense, or this is a little more of a refinement. I think in general terms, though, I think in general terms that Zecharia-
 
-[02:54:12] Ross Mitchell:  
-With Art Bell from west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, dial 1-800-618-8255. That's 1-800-618-8255. Now again, here's Art.
+[02:54:12] Ross Mitchell (recording):  
+To talk with Art Bell from west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, dial 1-800-618-8255. That's 1-800-618-8255. Now again, here's Art.
 
 [02:54:29] Art Bell:  
 Now again, here I am. Good morning, everybody. Lloyd Pye is my guest. If you have questions, come now. You know, I get private calls, and I got another one earlier today from somebody I know very well, and they will call me up and they'll ask, "Art, you know, I want to buy a Christmas present for so and so, and is what you say on the air really true about the Sangean ATS-909?" And I always pause and I say, "Come on, do you honestly think that I say things on the air that I don't mean? Particularly when I'm talking about the ATS-909. Is it the best? Yes. If you've got the money, you want to buy somebody a Christmas present, and you want to buy the best portable radio in the world for them. Yes, this is the one. There is simply no contest. Now, if of course if you don't have this kind of money, $259.95. It's down by the way, ten bucks. Then fine. There's other very good radios you can buy, including some in the Sangean line. But if you want the best, there's no question about it. This is it: AM, FM, shortwave. Every bell and whistle you could possibly imagine. Memories beyond anybody have two hundred memories pre-done with all the most popular shortwave stations to give you an idea. RDS on FM, which gives you the call letters of the station or their logo, whatever. Exquisite sound quality. The size is just perfect for travel. Selectivity, sensitivity, all the important things. Sideband reception, upper and lower individual filtering. There is not a radio that even comes close to the 909. So, if you want to buy the best for Christmas, and by the way, not having to go to the mall, you pick up your phone in the morning and call Bob Crane at 1-800-522-8863. It's that simple. 1-800-522-8863. The C. Crane Company. Alaska, Hawaii, or Canada. Call area code 918-687-0404. Okay, back to Lloyd Pye. Here he is once again. You're doing very well, having hung in there. Now this would be your fourth hour, Lloyd.
@@ -1813,8 +1813,8 @@ Right. The moon is clearly outsized for the planet Earth. There's no question. B
 [03:13:53] Art Bell:  
 All right, Lloyd. Hold it right there. We're at the bottom of the hour stretch. Run is coming up. My guest is Lloyd Pye. Have we got you thinking? Well, that's good. I'm Art Bell, and this, of course, is Coast to Coast AM.
 
-[03:14:06] Ross Mitchell:  
-Keep first-time callers at area code 702-727-1222. That's area code 702-727-1222. This is Coast to Coast AM with Art Bell from the Kingdom of Nye. Now again, here's Art.
+[03:14:06] Ross Mitchell (recording):  
+Art Bell is talking to first-time callers at area code 702-727-1222. That's area code 702-727-1222. This is Coast to Coast AM with Art Bell from the Kingdom of Nye. Now again, here's Art.
 
 [03:14:52] Art Bell:  
 Once again, here I am. Good morning, everybody. It is a wonderful world, isn't it? What a wonderful world. Once again, here is Lloyd Pye. Lloyd, yes. All right, here we go. First time caller line. You are on the air now with Lloyd Pye. Good morning.
