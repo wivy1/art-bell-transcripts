@@ -741,7 +741,7 @@ We have the New York Times for crying out loud mentioned the Roswell case on the
 [00:59:40] Art Bell:  
 Oh, that it would be so. I hope so, Kevin. Hold on, we're at the bottom of the hour. We'll be right back. You're listening to Dreamland on a Sunday evening. This is Kevin Randle. He's talking about The Truth About the UFO Crash at Roswell.
 
-[01:00:01] Unknown Speaker 4 (recording):  
+[01:00:01] WTAZ Dreamland promo (recording):  
 The unknown. This is Dreamland on Talk Radio 102 FM.
 
 [01:00:20] Ross Mitchell (recording):  
@@ -804,7 +804,7 @@ He was asking you about the possibility of another craft or a small-
 [01:03:11] Kevin Randle:  
 Yes, yes, I know, and the thing is, we just don't have enough information. We've got a field of metallic debris. We've got a an area, an impact site where where craft and bodies were found. We don't know what else we picked up there. We we're basing it on the eyewitness testimony of the people who were involved, and until we can get better better data, it's very hard to guess exactly why we had such a large field of metallic debris.
 
-[01:03:34] Unknown Speaker 5:  
+[01:03:34] Unknown Speaker 4:  
 Mm-hmm.
 
 [01:03:34] Kevin Randle:  
@@ -1619,7 +1619,7 @@ Well, what have you found, or Don?
 [01:56:00] Kevin Randle:  
 I found another witness named Leo Spear, who was an MP at Roswell in July of 1947, and he's in the yearbook. We can document him there.
 
-[01:56:08] Unknown Speaker 6:  
+[01:56:08] Unknown Speaker 5:  
 Wow.
 
 [01:56:09] Kevin Randle:  
