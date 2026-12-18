@@ -266,7 +266,7 @@ Hi, I'm Evelyn Franklin. I'm with the [unclear: Poodle] Promenaders Square Dance
 [00:25:55] Unknown Speaker 4:  
 What's up in Central Illinois? Just listen for Central Illinois Spotlight from Talk Radio 102 FM.
 
-[00:26:02] Unknown Speaker 5 (recording):  
+[00:26:02] WTAZ Dreamland promo (recording):  
 The unexplained, the unusual, the unknown. This is Dreamland on Talk Radio 102 FM.
 
 [00:26:15] Ross Mitchell (recording):  
@@ -312,7 +312,7 @@ But today we have, you know, dozens of first-hand eyewitnesses and many, many ot
 
 Now, if Roswell happened as we think it happened, then the military is in possession of a substantial amount of legitimate UFO wreckage. That is to say, machinery built by a non-human, technically advanced intelligence. And they are probably- This made the-
 
-[00:31:26] Unknown Speaker 6:  
+[00:31:26] Unknown Speaker 5:  
 Rock 106
 
 [00:31:27] Michael Lindemann:  
@@ -468,7 +468,7 @@ But the question is, where in, you know, the devil did the Sumerians get their f
 [00:49:59] Art Bell:  
 All right, Michael, we've got to hold it there. We're at the top of the hour. Relax for about six minutes. We'll be right back to you. This is CBC.
 
-[00:50:14] Unknown Speaker 7:  
+[00:50:14] Unknown Speaker 6:  
 We're sorry, but due to satellite transmission problems, Talk Radio 102 FM presents a previously recorded Art Bell Dreamland program.
 
 [00:50:55] Ross Mitchell (recording):  
@@ -1080,7 +1080,7 @@ We've never built anything that big, Art. We have no idea how. And the thing, if
 [01:33:44] Art Bell:  
 And all right, stand by. We'll come back to you right after the break at the top of the hour and try to get to more calls this next hour. My guest, Michael Lindemann. You're listening to Dreamland on the CBC Radio Network.
 
-[01:33:57] Unknown Speaker 8:  
+[01:33:57] Unknown Speaker 7:  
 What you think during our local talk radio programming? Call Star 102. All right, but due to satellite transmission problems, Talk Radio 102 FM presents a previously recorded Art Bell Dreamland program.
 
 [01:34:11] Ross Mitchell (recording):  
@@ -1489,7 +1489,7 @@ I would believe that because it certainly would fit the one sighting that I've h
 
 We will also give you the address again. Get a pencil for the Roswell Declaration when we come back. So get a pencil and a piece of paper and get ready. This is the CBC Radio Network and Dreamland.
 
-[01:55:49] Unknown Speaker 9 (recording):  
+[01:55:49] WTAZ station ID (recording):  
 You're listening to Dreamland on Talk Radio 102 FM.
 
 [01:55:58] Ross Mitchell (recording):  
@@ -1692,7 +1692,7 @@ Hi, Mike.
 [02:09:36] Caller 20 (Mike):  
 I'm a MUFON member up here, and I - we're busily getting out these Roswell declarations, also.
 
-[02:09:44] Unknown Speaker 10:  
+[02:09:44] Unknown Speaker 8:  
 Great.
 
 [02:09:44] Caller 20 (Mike):  
