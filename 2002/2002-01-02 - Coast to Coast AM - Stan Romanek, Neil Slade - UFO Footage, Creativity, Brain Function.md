@@ -416,7 +416,7 @@ Exactly.
 All right. Well, let's jump to that just for the second, for the sake of time here. Okay. What, where, when, what?
 
 [00:28:22] Stan Romanek:  
-Well, the fifth sighting, the last sighting, was probably the biggest sighting. I had a couple others. The two other sightings before then were actually the same object. The third sighting was over my work. The second sighting was over a amateur astronomy get together up at a place called Daniels Park. In fact, there's a person that you should know named Gar, who's the head of the Art Bell Chat Club. That was a witness to the fourth sighting.
+Well, the fifth sighting, the last sighting, was probably the biggest sighting. I had a couple others. The two other sightings before then were actually the same object. The third sighting was over my work. The second sighting was over an amateur astronomy get together up at a place called Daniels Park. In fact, there's a person that you should know named Gar, who's the head of the Art Bell Chat Club. That was a witness to the fourth sighting.
 
 [00:28:51] Art Bell:  
 Okay. At any rate, the fifth sighting.
@@ -1820,7 +1820,7 @@ It was part of the experiment.
 You were waiting for this.
 
 [02:05:12] Neil Slade:  
-I was waiting, and you know, I was kind of trying hard, you know. I mean, I was looking up. You know, most people, if they were to count up the amount of time they spend looking actually up into the sky, probably wouldn't amount to one minute a week.
+I was waiting, and you know, I was kind of trying hard, you know. I mean, I was looking up. You know, most people, if they were to count up the amount of time they spend looking actually up into the sky, it probably wouldn't amount to one minute a week.
 
 [02:05:26] Art Bell:  
 Oh, that's right. That's correct.
