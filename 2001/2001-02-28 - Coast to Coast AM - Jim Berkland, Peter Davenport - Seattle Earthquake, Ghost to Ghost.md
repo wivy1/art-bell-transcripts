@@ -416,22 +416,22 @@ But still, even at that point, a logical mind would say somebody's breaking in.
 Yeah.
 
 [00:28:03] Art Bell:  
-Or had you already gone past that, you knew nobody was in. I mean, where was your head at this point?
+Or had you already gone past that and you knew nobody was in? I mean, where was your head at this point?
 
 [00:28:07] Mark Schwab:  
-Well, at this point, I knew I had looked over and I didn't see anybody. But not really one to assume. Oh, must be a ghost. The logical explanation to me is there's got to be somebody in here and I just didn't see him.
+Well, at this point, I knew I had looked over and I didn't see anybody. But not really one to assume, "Oh, must be a ghost." The logical explanation to me is, "There's got to be somebody in here and I just didn't see him."
 
 [00:28:20] Art Bell:  
 Sure.
 
 [00:28:21] Mark Schwab:  
-So I'm listening. I'm still hearing. Every once in a while, it sounds like people walking around. And for about 15, 10, 15 minutes of listening to this, from laying in my bed, I could see a little nightlight plugged in down the hall, and it's one of the really cheap nightlights that just plug right into the wall. And there's a little bulb on it that lights up orange. Yeah. Must be like a half a candle power, and they've been around since like 1920.
+So I'm listening, and I'm still hearing, every once in a while, what sounds like people walking around. And for about 15, 10, 15 minutes of listening to this, from laying in my bed, I could see a little nightlight plugged in down the hall, and it's one of the really cheap nightlights that just plug right into the wall. And there's a little bulb on it that lights up orange. Yeah. It must be like a half a candlepower, and they've been around since like 1920.
 
 [00:28:49] Art Bell:  
 I know the ones.
 
 [00:28:50] Mark Schwab:  
-Okay, so there's one out there, and all of a sudden it just goes off like the flash bulb in a camera. Just goes off that bright, and gets dark. I'm thinking, what is that? And I figure, okay, bulb must have just been burning out. That was its last hurrah. Right. That's why it's dark now. Uh huh. I still can't figure out why every once in a while I'm hearing footsteps. And then there's a sliding door next to the bed, and leading out to the pool. And I hear this next to the sliding door, and the porch isn't closed. I knew it couldn't have been anybody in there.
+Okay, so there's one out there, and all of a sudden it just goes off like the flash bulb in a camera. Just goes off that bright, and gets dark. I'm thinking, "What is that?" And I figure, "Okay, bulb must have just been burning out. That was its last hurrah." Right. That's why it's dark now. Uh huh. I still can't figure out why every once in a while I'm hearing footsteps. And then there's a sliding door next to the bed, and leading out to the pool. And I hear this next to the sliding door, and the porch isn't closed. I knew it couldn't have been anybody in there.
 
 [00:29:29] Art Bell:  
 Uh huh.
@@ -440,10 +440,10 @@ Uh huh.
 So I'm like, what the?
 
 [00:29:32] Art Bell:  
-Well, that would have been enough for me right there. That's that would have been my limit.
+Well, that would have been enough for me right there. That's... that would have been my limit.
 
 [00:29:35] Mark Schwab:  
-Oh yeah. Yeah. Okay, so. I hear a swish, and I had no idea what that was. I'm thinking middle of the night, maybe I'm hearing stuff. I don't know. Well, I don't know. Another 10, 15 minutes goes by, and it sounds like somebody. You know what it sounds like when you put a glass of water down on a counter?
+Oh yeah. Yeah. Okay, so I hear a swish, and I had no idea what that was. I'm thinking, "Middle of the night, maybe I'm hearing stuff." I don't know. Well, I don't know. Another 10, 15 minutes goes by, and it sounds like somebody... you know what it sounds like when you put a glass of water down on a counter?
 
 [00:29:51] Art Bell:  
 Ah, sure.
