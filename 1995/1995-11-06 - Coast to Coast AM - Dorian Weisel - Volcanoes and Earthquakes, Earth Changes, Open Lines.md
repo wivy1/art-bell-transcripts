@@ -772,7 +772,7 @@ In 1979.
 '79.
 
 [00:50:59] Dorian Weisel:  
-And actually moved here as a carpenter and became very very fascinated by the volcanic activity and made a major jump in my life where I just weasled weasled my way into a profession other than the one I sort of took up as a young adult and that be being specifically photographically documenting volcanic activity.
+And actually moved here as a carpenter and became very very fascinated by the volcanic activity and made a major jump in my life where I just weasled weasled my way into a profession other than the one that I sort of took up as a young adult and that be being specifically photographically documenting volcanic activity.
 
 [00:51:22] Art Bell:  
 How far are you from the Big Island's volcano?
@@ -1473,7 +1473,7 @@ Eighty kilometers long.
 Yeah.
 
 [01:56:15] Dorian Weisel:  
-Yeah. The shelf broke off. That was before it broke off. It's gone. It's a it's a floating iceberg, and it's melting. And and I have have recently read scientific accounts of what just without the mankind part of this, what we know about cycles of the freezing and the releasing it back into water of water, and and it's now understood that when the water releases, let's say the Earth is warming, we understand that generically we are warming a very small amount all the time, and as that's happening, we are coming out of an ice age, and there's there's something like 300 feet of ocean level fluctuation between ice age and thawing, and ice age and thawing, and we've only released about a hundred feet of that three hundred feet as we're coming out of the ice age that we're coming out of. Thus, we are destined to have something like two hundred feet of ocean rise without all these other discussions. Just forget the other ones.
+Yeah. The shelf broke off. That was before it broke off. It's gone. It's a it's a floating iceberg, and it's melting. And and I have have recently read scientific accounts of what just without the mankind part of this, what we know about these cycles of the freezing and the releasing it back into water of water, and and it's now understood that when the water releases, let's say the Earth is warming, we understand that generically we are warming a very small amount all the time, and as that's happening, we are coming out of an ice age, and there's there's something like 300 feet of ocean level fluctuation between ice age and thawing, and ice age and thawing, and we've only released about a hundred feet of that three hundred feet as we're coming out of the ice age that we're coming out of. Thus, we are destined to have something like two hundred feet of ocean rise without all these other discussions. Just forget the other ones.
 
 [01:57:19] Art Bell:  
 Wait, wait a minute. Let me get this straight. Hold it, Dorian. Let me get it straight. Two hundred feet of ocean rise.
@@ -2350,7 +2350,7 @@ Some people are seeing some changes in visions, like saying that here in Decembe
 Well, let's stick with the science. He said the water is getting hotter in that area. Hot springs are getting hotter.
 
 [02:49:30] Dorian Weisel:  
-Well, that makes sense. I I told you that it is understood that there is an increase in volcanism underneath Yellowstone. So, I mean, what what I basically been trying to say is look at all these pieces as as symptoms of one thing, as as something. So, if you're reporting the same type of behavior somewhere in between point A and point B, but are both behaving the same, just consider that you know somehow it fits in there. I don't know about your area specifically.
+Well, that makes sense. I I told you that it is understood that there is an increase in volcanism underneath Yellowstone. So, I mean, what what I basically have been trying to say is look at all these pieces as as symptoms of one thing, as as something. So, if you're reporting the same type of behavior somewhere in between point A and point B, but are both behaving the same, just consider that you know somehow it fits in there. I don't know about your area specifically.
 
 [02:50:01] Art Bell:  
 All right, interesting. First time caller line, you're on the air with Dorian Weisel. Hi.
