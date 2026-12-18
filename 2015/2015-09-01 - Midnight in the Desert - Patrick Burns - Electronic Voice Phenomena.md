@@ -15,7 +15,7 @@ This little thing from me: Roman Senator Pliny the Younger, who died way back ju
 
 Paranormal investigator Patrick Burns is best known for his starring role on truTV's, formerly Court TV's, Haunting Evidence. He was there for three seasons, actually, able to apply his vast knowledge of electronics and computer systems toward the goal of documenting paranormal activity. Most recently, he has been seen as a recurring guest judge on Zak Bagans' Paranormal Challenge on the Travel Channel. Burns is one of the most respected and in-demand paranormal researchers today, conducting investigations, lecturing on many many topics, and headlining on college campuses literally from coast to coast. His numerous technical skills include a mastery of advanced audio filtering techniques for enhancing faint and they are faint EVP or electronic voice recordings, which frankly I consider to be evidence of the presence of the afterlife, and if there is a more important question in our lives, all of our lives, than whether or not there's anything that comes next, I can't imagine what it would be. Wouldn't that be the most important question you would want answered? I know it certainly is for me. Midnight in the Desert. Stand by.
 
-[00:08:22] Ross Mitchell:  
+[00:08:22] Ross Mitchell (recording):  
 Take a walk on the wild side of midnight. From the Kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:08:36] Art Bell:  
