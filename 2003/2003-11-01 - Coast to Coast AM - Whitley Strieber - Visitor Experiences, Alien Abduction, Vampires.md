@@ -974,7 +974,7 @@ They had been abducted, and here's what happened the next morning. The friend co
 Meanwhile, I mean, how did they report this? I mean, when something like this happens,
 
 [01:14:03] Whitley Strieber:  
-They had Brian Vike is up there, and they reported it, I believe, directly to him because he's in the newspapers up there is the person to call if you have a UFO experience.
+They had Brian Vike is up there, and they reported it, I believe, directly to him because he's in the newspapers up there as the person to call if you have a UFO experience.
 
 [01:14:15] Art Bell:  
 Right.
