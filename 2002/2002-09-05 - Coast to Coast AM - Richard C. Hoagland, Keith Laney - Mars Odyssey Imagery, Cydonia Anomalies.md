@@ -2762,7 +2762,7 @@ So what astronomers have done over the years is they would take a very fine-grai
 I got shivers when I looked at it, Richard. It looks like a damn city.
 
 [02:02:31] Richard C. Hoagland:  
-It is a damn city. I will be. I'd be willing to bet that almost anything that this is real data, and all of this noise, all of this spaghetti, all of this stuff on the wall, is a desperate last minute effort, Art, to keep you and the people who are listening to us right now from really understanding that this, finally, after 20 years, is the truth. And what we need to do is we need to do two, two or three things,
+It is a damn city. I will be. I'd be willing to bet almost anything that this is real data, and all of this noise, all of this spaghetti, all of this stuff on the wall, is a desperate last minute effort, Art, to keep you and the people who are listening to us right now from really understanding that this, finally, after 20 years, is the truth. And what we need to do is we need to do two, two or three things,
 
 [02:02:59] Art Bell:  
 Richard. If BAMF gave you this data, then what's BAMF doing in there calling Keith a liar?
