@@ -2456,7 +2456,7 @@ All right. You stay right there on the line for a minute, all right?
 Yes.
 
 [02:17:01] Art Bell:  
-Because I'm going to have to come back to you and find out if indeed you're telling us the truth or whether that's utter trash. Let's see what you all have to say about story you just heard. East of the Rockies, you're on the air. Do you think that was possibly the truth, or do you think it was utter trash?
+Because I'm going to have to come back to you and find out if indeed you're telling us the truth or whether that's utter trash. Let's see what you all have to say about the story you just heard. East of the Rockies, you're on the air. Do you think that was possibly the truth, or do you think it was utter trash?
 
 [02:17:18] Caller 18:  
 I think it was the truth.
@@ -2502,6 +2502,9 @@ Trash. Uh-oh, leaning over in the trash direction here. All right, we take a tot
 
 [02:18:15] Caller 21 (Gabriel):  
 Oh shoot, I had a story, but it's trash.
+
+[02:18:15] Caller 21 (Gabriel):  
+Oh, shoot, I had a story, but it's trash.
 
 [02:18:18] Art Bell:  
 Trash, huh?
