@@ -1999,7 +1999,7 @@ There still has not been a single solitary shred of anything dishonest I have do
 [03:00:52] David John Oates:  
 And backwards he says denied the habit, and I said damn you. And then I say how does, and I say damn you. And then I say how does, and I say damn you. Yeah, I think that one's fairly clear. Ah, it certainly is. Yeah, it's just one of my favourites. And actually, let me put an amusing one in. This was emailed to me this week, and I played it, and I just burst out laughing. It's not probably not one of the clearest reversals, but the message of it is hilarious. It's actually the Star Trek computer, which is appropriate for the program tonight.
 
-[03:01:28] Tape playback:  
+[03:01:28] Star Trek computer (recording):  
 Transfer complete.
 
 [03:01:29] David John Oates:  
