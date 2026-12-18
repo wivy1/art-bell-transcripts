@@ -251,10 +251,10 @@ Talk Radio 102 FM.
 [00:23:30] Janet Rudd:  
 The number one key to success in all relationships is communication. We'll talk about communication on The New Single and the issues that affect us. Join me, Janet Rudd, at 11:30 every Saturday morning for a thought-provoking program, The New Single, sponsored by Dates, with 48 marriages and 22 engagements. I'll share the secrets to success on The New Single every Saturday morning at 11:30 on Talk Radio 102 FM.
 
-[00:23:59] Unknown Speaker 2:  
+[00:23:59] WTAZ Pet Patrol promo:  
 Make every weekend a talk radio weekend. Keep it on Talk Radio 102. Every Saturday afternoon, be here for the Pet Patrol with Dr. Art Herm from the Morton Animal Hospital. Whether it's a seasonal pet problem, nutrition, pet care, whatever, you can bet you'll hear about it on the Pet Patrol every Saturday afternoon, starting at noon, here on Talk Radio 102 FM.
 
-[00:24:32] Unknown Speaker 3:  
+[00:24:32] Unknown Speaker 2:  
 Did you know that babies need most of their shots by the time they are two years old? Without a full series of shots, babies are vulnerable to one or more dangerous diseases. If you don't have a doctor, call this toll-free hotline number, sponsored by the U.S. Centers for Disease Control and Prevention, for the nearest address for shots. The number is 1-800-232-2522. That's 1-800-232-2522. A public service message from the U.S. Department of Health and Human Services, the Ad Council, and Talk Radio 102 FM.
 
 [00:25:01] WTAZ Central Illinois Spotlight announcer:  
@@ -312,7 +312,7 @@ But today we have, you know, dozens of first-hand eyewitnesses and many, many ot
 
 Now, if Roswell happened as we think it happened, then the military is in possession of a substantial amount of legitimate UFO wreckage. That is to say, machinery built by a non-human, technically advanced intelligence. And they are probably- This made the-
 
-[00:31:26] Unknown Speaker 4:  
+[00:31:26] Unknown Speaker 3:  
 Rock 106
 
 [00:31:27] Michael Lindemann:  
@@ -1080,7 +1080,7 @@ We've never built anything that big, Art. We have no idea how. And the thing, if
 [01:33:44] Art Bell:  
 And all right, stand by. We'll come back to you right after the break at the top of the hour and try to get to more calls this next hour. My guest, Michael Lindemann. You're listening to Dreamland on the CBC Radio Network.
 
-[01:33:57] Unknown Speaker 5:  
+[01:33:57] Unknown Speaker 4:  
 What you think during our local talk radio programming? Call Star 102. All right, but due to satellite transmission problems, Talk Radio 102 FM presents a previously recorded Art Bell Dreamland program.
 
 [01:34:11] Ross Mitchell (recording):  
@@ -1692,7 +1692,7 @@ Hi, Mike.
 [02:09:36] Caller 20 (Mike):  
 I'm a MUFON member up here, and I - we're busily getting out these Roswell declarations, also.
 
-[02:09:44] Unknown Speaker 6:  
+[02:09:44] Unknown Speaker 5:  
 Great.
 
 [02:09:44] Caller 20 (Mike):  
