@@ -556,7 +556,7 @@ But it gets absolutely no serious coverage here. It's as if it's not really happ
 [00:54:58] Art Bell:  
 That many people to see it. We'll be right back. George Knapp is my guest. This is Dreamland.
 
-[00:55:13] Unknown Speaker 2:  
+[00:55:13] Unknown Speaker 2 (recording):  
 Issues and ideals, conversation and controversy. You have it all on Talk One and Two.
 
 [00:55:20] Art Bell:  
