@@ -160,7 +160,7 @@ Thank you. Just wanted to say congratulations.
 Thank you. Have you yet seen the photographs?
 
 [00:28:31] Caller 4:  
-No, I'm at work right now. I'm doing a naughty thing, calling in. But I hear how happy Art and I'm just really happy for you, Art.
+No, I'm at work right now. I'm doing a naughty thing, calling in. But I hear how happy you are, and I'm just really happy for you, Art.
 
 [00:28:38] Art Bell:  
 Oh, thank you. So you're using the boss's phone to call in?
@@ -646,7 +646,7 @@ Well, now, yeah, yeah, now. It's really anywhere that is connected with you know
 Okay, but that that you know it takes us back to the question of whether it's a residual something, yes, strong emotions. But is it a residual something that's left, or have you had enough contemporary communication to be absolutely convinced now that these are actual spirits in real time saying things to you?
 
 [00:48:24] Brendan Cook:  
-We get both. I would say easily right now, seventy percent over seventy percent of what we deal with is an intelligent. I get haunting is what we'd call it. It is aware of us. It seems to be aware somewhat of its surroundings. And then there's another, just under thirty percent that seems to be like its residual,
+We get both. I would say easily right now, seventy percent over seventy percent of what we deal with is an intelligent, I guess, haunting is what we'd call it. It is aware of us. It seems to be aware somewhat of its surroundings. And then there's another, just under thirty percent that seems to be like its residual,
 
 [00:48:48] Art Bell:  
 Huh? Isn't that fascinating? So some real time stuff and some apparent residual from the life that was being lived at that particular location.
@@ -2698,7 +2698,7 @@ You were referred to in that movie.
 Was I?
 
 [02:23:01] Caller 19 (Cat):  
-Yes, and it was about an investigative team and the executive assistant being so excited about it. You're really excited about this. He said, "Yes, this is really great stuff." That get me Art Bell on the phone kind of stuff. I must have reran that thing at least ten times the first night. But no, my question is, I have a answering machine, old time answering machine, in the kitchen.
+Yes, and it was about an investigative team and the executive assistant being so excited about it. You're really excited about this. He said, "Yes, this is really great stuff." That get me Art Bell on the phone kind of stuff. I must have reran that thing at least ten times the first night. But no, my question is, I have an answering machine, old time answering machine, in the kitchen.
 
 [02:23:25] Art Bell:  
 Oh yes.
