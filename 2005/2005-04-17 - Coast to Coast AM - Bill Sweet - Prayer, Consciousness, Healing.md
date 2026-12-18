@@ -603,7 +603,7 @@ Yes, but then again, one person with a clear thought in a way that nobody else i
 All right. Let's take a what if, Bill. Okay. What if we had found out ahead of time the what the goal of these men was? That is, that their goal was to drive these planes into buildings, into the Pentagon. had the world or the U.S. known about that. Do you think that the prayers that would be on the other side of the question, heaven knows, God, I'm sure, is getting sick of being appealed to by two sides of an argument.
 
 [01:19:46] Bill Sweet:  
-Well, there are three times that Jesus says, "Don't just pray; also watch," which is translated to mean being alert to what's happening around you. And if we had been more alert to what's happening around you, we would have known to pray about and what physical actions to take too. We were asleep.
+Well, there are three times that Jesus says, "Don't just pray; also watch," which is translated to mean being alert to what's happening around you. And if we had been more alert to what's happening around you, we would have known what to pray about and what physical actions to take too. We were asleep.
 
 [01:20:02] Art Bell:  
 How okay?
@@ -984,7 +984,7 @@ Yes, having a they were introverts and they had odd beliefs. Now, that doesn't d
 I don't know. It depends on how odd their beliefs are. I guess.
 
 [01:45:43] Bill Sweet:  
-Yes. Yeah. Well, they had plenty of. I think we all do. I think in our group we have very different, unconventional ideas about things. And I think sometimes maybe this would identify with some of the people you've interviewed, and you'd understand that sometimes when you're out there in a new area, you're hanging on a flagpole and blowing in the wind, you're all alone. You don't have that many people you can talk to, and it's hard to find references, find things to reference. You're kind of hanging out there, and nobody wants to have anything to do with you.
+Yes. Yeah. Well, they had plenty of odd beliefs. I think we all do. I think in our group we have very different, unconventional ideas about things. And I think sometimes maybe this would identify with some of the people you've interviewed, and you'd understand that sometimes when you're out there in a new area, you're hanging on a flagpole and blowing in the wind, you're all alone. You don't have that many people you can talk to, and it's hard to find references, find things to reference. You're kind of hanging out there, and nobody wants to have anything to do with you.
 
 [01:46:08] Art Bell:  
 All right.
@@ -1903,7 +1903,7 @@ Absolutely.
 Do you, Bill?
 
 [02:50:06] Bill Sweet:  
-Oh, I well, I think one can. I think that a person we're trying to establish in our research that one person praying for one object one experiment. You can show an interrelationship. They're going on interaction. We believe that that prayerful interaction can be shown. It and it as you cut right away. You say, well, where does this field go? Does it go out and affect other things? Well, it can't be isolated enough that it's not going out and affecting everything else. I think everything does affect everything else. Everything is an input, but I think too that prayer can be individualistic, and I think that's what the caller is talking about.
+Oh, I well, I think one can. I think that a person we're trying to establish in our research that one person praying for one object one experiment. You can show an interrelationship there going on, an interaction. We believe that that prayerful interaction can be shown. It and it as you cut right away. You say, well, where does this field go? Does it go out and affect other things? Well, it can't be isolated enough that it's not going out and affecting everything else. I think everything does affect everything else. Everything is an input, but I think too that prayer can be individualistic, and I think that's what the caller is talking about.
 
 [02:50:40] Art Bell:  
 For all we know, it affects the sender. It does, you know, kind of like some weapons the military is developing right now. They they they have these new weapons that they can't figure out how to use because it affects the guy who pulls the trigger.
