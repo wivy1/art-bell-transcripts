@@ -1078,7 +1078,7 @@ This one was recorded by GIS member Barry. We were in a mausoleum, and there was
 [01:18:18] Art Bell:  
 So you didn't get the. So, do you hear? Well, okay. Why ask?
 
-[01:18:26] EVP recording:  
+[01:18:26] Barry (recording):  
 What was that?
 
 [01:18:33] Art Bell:  
