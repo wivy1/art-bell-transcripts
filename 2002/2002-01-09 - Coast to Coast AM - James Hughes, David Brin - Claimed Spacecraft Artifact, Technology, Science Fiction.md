@@ -490,7 +490,7 @@ Hey, Paul. So you're a webmaster?
 Yes.
 
 [00:26:42] Art Bell:  
-Okay. James tells me that that the you know a TV station has been there and taking pictures and so forth and so on and so.
+Okay. James tells me that that the you know a TV station has been there and taken pictures and so forth and so on and so.
 
 [00:26:50] Paul:  
 Yeah, that was last Friday.
@@ -1030,7 +1030,7 @@ You know, I just saw On the Beach. They're running it now. I think is it Showtim
 That that scary, horrifying view of a possible future, or Soylent Green, or or the best of all the self-preventing prophecies, George Orwell's 1984, which armed us all with not only the vocabulary "Big Brother" and you know watch out for telescreens that only look one way, which I think we'll talk about later when we talk about transparency. The but also just basically girding us ourselves as as citizens to never let that particular failure mode happen, and we won't.
 
 [00:53:48] Art Bell:  
-Ah, you know I I hate to just jump to it, but you mentioned to it and I mentioned it, so it occurs to me I have webcams all over the place. I have them all around me, and I use them. You know, I turn them on when I want to smile at the camera and tell the audience, "Yo!" And there's webcam photo that'll stay up there for 24 hours, or I can change it every minute. But you know, when it's off, it's off, and I relax. I heard the other day that it's possible to get inside somebody else's computer, and if they have a webcam hooked up to their computer, once you're in, you can turn it on and watch them, and they'll never even know you turned it on. They're sitting a thousand miles away, watching everything you do.
+Ah, you know I I hate to just jump to it, but you mentioned to it and I mentioned it, so it occurs to me I have webcams all over the place. I have them all around me, and I use them. You know, I turn them on when I want to smile at the camera and tell the audience, "Yo!" And there's a webcam photo that'll stay up there for 24 hours, or I can change it every minute. But you know, when it's off, it's off, and I relax. I heard the other day that it's possible to get inside somebody else's computer, and if they have a webcam hooked up to their computer, once you're in, you can turn it on and watch them, and they'll never even know you turned it on. They're sitting a thousand miles away, watching everything you do.
 
 [00:54:35] David Brin:  
 Well, that is a scenario. That's a technological scenario, and under the right circumstances, of course, it can happen. The question that we have to face when we're looking at all these things that are rushing toward us is: a) How are you going to stop the advance of technology? And b) You're
