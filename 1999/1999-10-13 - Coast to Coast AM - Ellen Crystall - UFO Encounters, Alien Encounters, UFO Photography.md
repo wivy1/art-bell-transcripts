@@ -930,7 +930,7 @@ Some place in the photo. It appears that the emission moves around like it's spr
 [01:16:03] Art Bell:  
 All right, hold it right there for a moment, Ellen, and we'll be right back. It's the bottom of the hour, and thought this might be appropriate to friends leaving this mortal coil. We continue the music of the current millennia. Enjoy it now, because the clock is ticking.
 
-[01:17:04] Ross Mitchell:  
+[01:17:04] Ross Mitchell (recording):  
 Wake up in the morning and ask, "Was that a dream, or was that Art Bell?" Well, here's how to keep track of the strange things you hear on this program with Art Bell's After Dark newsletter for only $39.95, After Dark helps you see in print before your very eyes what you hear about on our show. Amazing articles, color pictures, evidence. Plus, you'll get Art's monthly article where Art gets up close and personal. You don't always hear this stuff on the air or see it on Art's website `www.artbell.com`. Subscribe now for the new and improved look of After Dark. Call toll free 1-888-727-5505. That's 1-888-727-5505. A one year subscription is only $39.95 for twelve monthly issues. This is not a weird dream. After Dark is very real. Call right now 1-888-727-5505.
 
 [01:22:39] Ross Mitchell (recording):  
@@ -1870,7 +1870,7 @@ Well, it's not working. Whatever they're doing isn't working. I mean, it should 
 [02:16:04] Art Bell:  
 All right, listen, we've got to hold that. Hold it right. Stay right there, and we'll come back and talk about the breeding thing. You know, they want our genes. Both times, we'll be right back.
 
-[02:17:03] Ross Mitchell:  
+[02:17:03] Ross Mitchell (recording):  
 Weird stuff on the radio. Art Bell wrote the book. Actually, Art really did write the book. His bestseller, The Quickening. Art's also behind one of the hottest websites on the internet. `ArtBell.com`. It should come as no surprise to you that Art Bell has a radical newsletter as well. It's called After Dark. It's not the internet. It's not a newsstand. It's not to be missed. To subscribe, call 1-888-727-5505. After Dark is chock full of beautiful color photos, detailed articles on the very subjects that fascinate Art, and articles written by who else but Art. A one year subscription is only $39.95 for twelve monthly issues. Call toll free 1-888-727-5505. We've never looked this good. Call right now 1-888-727-5505. It's called After Dark.
 
 [02:22:53] Ross Mitchell (recording):  
