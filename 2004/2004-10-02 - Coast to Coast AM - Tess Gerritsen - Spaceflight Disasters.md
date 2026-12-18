@@ -738,7 +738,7 @@ How dangerous is it?
 Well, okay, I asked when I was at NASA. I asked, you know,
 
 [01:04:15] Art Bell:  
-No, no, wait, wait. I'll tell you what. Hold on. That's a good one. That's a good hook. We'll just leave them all right there. We're at the bottom of the hour. My guest is Tess Doctor Tess Gerritsen. She's with us from Maine, and she's written a book that I just I'm in love with it. It's called Gravity. Go to `Amazon.com` or wherever, find Gravity and buy it.
+No, no, wait, wait. I'll tell you what. Hold on. That's a good one. That's a good hook. We'll just leave them all right there. We're at the bottom of the hour. My guest is Tess Doctor Tess Gerritsen. She's with us from Maine, and she's written a book that I just I'm in love with it. It's called Gravity. Go to `amazon.com` or wherever, find Gravity and buy it.
 
 [01:06:14] Ross Mitchell (recording):  
 Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
@@ -1495,7 +1495,7 @@ So that was that was the basis for the first serial killer novel, *The Surgeon*,
 Oh my God!
 
 [01:54:08] Tess Gerritsen:  
-And here's the part about the male fantasy that kind of creeps me out. I went on book tour for that book, and one of my readers came up to me-a very normal-looking man-and as I was signing his book, he bent over and he whispered in my ear. He said, "Thank you for writing this book," and I said, "Why?" And he said, "You let me enjoy my fantasies," and he walked out of the door.
+And here's the part about the male fantasy that kind of creeps me out. I went on a book tour for that book, and one of my readers came up to me-a very normal-looking man-and as I was signing his book, he bent over and he whispered in my ear. He said, "Thank you for writing this book," and I said, "Why?" And he said, "You let me enjoy my fantasies," and he walked out of the door.
 
 [01:54:32] Art Bell:  
 Oh man, that must have totally creeped you out.
@@ -2059,7 +2059,7 @@ I am not aware of that. They send up body bags, but I'm not aware of suicide pil
 You know, you would think they might. I mean, rather than face, there are very some pretty awful possibilities for ways to die in space, right?
 
 [02:23:57] Tess Gerritsen:  
-Yes, there are, but you know, that's something I never even occurred to me.
+Yes, there are, but you know, that's something. It never even occurred to me.
 
 [02:24:05] Art Bell:  
 Next time you talk to him.
