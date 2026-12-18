@@ -344,7 +344,7 @@ Hi, this is Donette from Oregon.
 Welcome.
 
 [00:32:47] Caller 9 (Donette):  
-I had a couple things I wanted to mention. One time, of you know, the chemtrails from like the jets.
+I had a couple things I just wanted to mention. One time, of you know, the chemtrails from like the jets.
 
 [00:32:53] Art Bell:  
 Yes.
@@ -746,7 +746,7 @@ Well, as this as following through from this, I went from the plants, and I got 
 Well, let's stay with chicken eggs for a second. What did you discover about chicken eggs?
 
 [00:55:42] Cleve Backster:  
-Well, I had a Doberman Pinscher in the lab back in New York, and I would feed the dog a naked egg. I would separate the yolk from the white.
+Well, I had a Doberman Pinscher in the lab back in New York, and I would feed the dog an egg a day. I would separate the yolk from the white.
 
 [00:55:53] Art Bell:  
 Right.
@@ -1226,7 +1226,7 @@ Well, I'm not sure about the hate, but strong words. There have been, for instan
 I hope your stems rot and your leaves turning brown. That kind of stuff, you mean?
 
 [01:24:48] Cleve Backster:  
-Yeah. In fact, there was a Reverend Franklin Loehr that wrote a book once on the power of prayer on plants, and it wasn't just the prayer that did it, but it was the attention. Where, in fact, there was a documentary that I participated in, a Nova show.
+Yeah. In fact, there was a Reverend Franklin Loehr that wrote a book once on the power of prayer on plants, and it wasn't just the prayer that did it, but it was the attention that did it. In fact, there was a documentary that I participated in, a Nova show.
 
 [01:25:05] Art Bell:  
 Yes.
