@@ -35,7 +35,7 @@ Creation is evolving.
 Consciousness is evolving.
 
 [00:06:01] Art Bell:  
-Yeah. Okay. I can get behind that. It could be either one, really, or both. Actually, in other words, it could be what we call evolution. It could have begun. I suppose the whole thing could have started as the process of creation, and evolution is what we see unfolding scientifically.
+Yeah. Okay. I can get behind that. It could be either one, really, or both, actually. In other words, it could be what we call evolution. It could have begun. I suppose the whole thing could have started as the process of creation, and evolution is what we see unfolding scientifically.
 
 [00:06:21] Ian Xel Lungold:  
 Yes.
@@ -116,7 +116,7 @@ Because the future is predicated on what has already passed. We can predict the 
 Now you did this by correlating two calendars, right? The Mayan and the Gregorian.
 
 [00:10:14] Ian Xel Lungold:  
-Matter of fact, yeah. The Mayan calendar is actually a calendar system. It's based on two different calendars. One is the Tzolkin calendar. That is a 260-day periodicity, and every 260 days it repeats the same pattern,
+As a matter of fact, yeah. The Mayan calendar is actually a calendar system. It's based on two different calendars. One is the Tzolkin calendar. That is a 260-day periodicity, and every 260 days it repeats the same pattern,
 
 [00:10:31] Art Bell:  
 Okay,
@@ -170,7 +170,7 @@ And intuitively, inside, each of us knows that we need to get back to the natura
 That's for sure.
 
 [00:13:47] Ian Xel Lungold:  
-That our artificial systems are, well, in many ways, destroying us, or imperiling us, and returning to a more natural way is something that's desired by almost everyone. So, if you're putting your attention on something which is measuring all those natural cycles, then your consciousness is naturally tuned or entrained to those natural rhythms, and that's really the end goal of the whole Mayan calendar. It was never to keep track of time; it was always to be a measuring device or a tuning device for human consciousness or for consciousness of creation to know itself and its own path.
+That our artificial systems are, well, in many ways, destroying us, or imperiling us, and returning to a more natural way is something that's desired by almost everyone. So, if you're putting your attention on something which is measuring all those natural cycles, then your consciousness is naturally tuned or entrained to those natural rhythms, and that's really the end goal of the whole Mayan calendar. It was never to keep track of time; it was always to be a measuring device or a tuning device for human consciousness or for consciousness of creation to know itself in its own path.
 
 [00:14:35] Art Bell:  
 Okay.
