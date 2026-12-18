@@ -201,7 +201,7 @@ Okay, good. So you, you moved into a haunted house.
 I mean, how do you know your house is haunted?
 
 [00:17:29] Dave Oester:  
-The first night we were there, we were unloading the van and moving boxes into the house, and we'd moved in a shortwave radio and placed it on top of a file cabinet in the den. The radio wasn't plugged in and there was no batteries in it. Later that evening, get ready to retire, is close to midnight, and all of a sudden we started hearing music coming from the den. A “Waltzing Matilda.” Huh. And it played like, like twelve, thirteen times, and we went in. It was coming from the shortwave radio, but it was still unplugged, and there's no batteries in it.
+The first night we were there, we were unloading the van and moving boxes into the house, and we'd moved in a shortwave radio and placed it on top of a file cabinet in the den. The radio wasn't plugged in and there was no batteries in it. Later that evening, we got ready to retire. It was close to midnight, and all of a sudden we started hearing music coming from the den. A “Waltzing Matilda.” Huh. And it played like, like twelve, thirteen times, and we went in. It was coming from the shortwave radio, but it was still unplugged, and there's no batteries in it.
 
 [00:18:09] Art Bell:  
 Bad sign. We're
@@ -216,7 +216,7 @@ The beginning.
 Waltzing Matilda, huh? Yes. Interesting. See, what I've always wondered about, Dave. Now maybe you had an interest in ghosts before this, or was this the beginning of the interest?
 
 [00:18:27] Dave Oester:  
-Is it? This was probably really the beginning. I grew up at a house that was haunted as a child, an old farmhouse that you could hear the somebody walking up downstairs, but you really didn't think much of that. And then over the years, nothing has really happened until we moved to Seaside, and that's when, really, the lid came off the bucket.
+Is it? This was probably really the beginning. I grew up at a house that was haunted as a child, an old farmhouse that you could hear somebody walking up and down the stairs, but you really didn't think much of that. And then over the years, nothing has really happened until we moved to Seaside, and that's when, really, the lid came off the bucket.
 
 [00:18:50] Art Bell:  
 Okay, well, I, I take it it's going to probably worsen from here. Waltzing Matilda, even out of a dead radio. Oh, it gets bad, but you know, now what I've always wondered about since I've got a couple of real life characters who have gone through this, I want to ask.
@@ -1365,7 +1365,7 @@ Went back to Seaside just to look at the house, found your - the new residents o
 Or maybe the entities left when Dave and Sharon did.
 
 [01:36:45] Sharon Gill:  
-No, actually they didn't. And we do have pictures of the book of the people who moved in after us. They took pictures on Halloween night of their grandchildren dressed up, and they do have a film around them, a mist.
+No, actually they didn't. And we do have pictures in the book of the people who moved in after us. They took pictures on Halloween night of their grandchildren dressed up, and they do have a film around them, a mist.
 
 [01:37:00] Caller 6:  
 We did see those pictures in the book. Yes.
