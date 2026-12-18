@@ -141,7 +141,7 @@ Relatively soon, within a few weeks, and I will call you, let you know. We can t
 [00:19:17] Art Bell:  
 You know what? You're not the only one to have suggested this vegetative light thing to me. I've heard it, and I can't put my finger where. I mean, you just told me about it hours ago, and I kind of freaked out a bit, but I've heard it before, and so I think there's something to it. And just one more little thing to worry about, I suppose, vegetables. All right, stay right where you are, Whitley, and we'll be right back to you. We'll talk about the key and a whole lot more than New York UFO. I think Whitley can tell me a little bit about it. I saw this thing. There's a link to it right now up on my website under the tonight's guest thing, where you see Whitley's name. Look there, and you'll see a link to this site where I hope you can see this New York UFO. It comes out from behind a building. It is it's a most remarkable shot, one of the most remarkable pieces of footage that I've ever seen in my whole life, and then it takes off like a bat out of hell. How this could have been missed in New York, I have no idea. From the high desert, I'm Art Bell. This is Coast to Coast AM.
 
-[00:20:30] Ross Mitchell:  
+[00:20:30] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye on the wildcard line at 1-775-727-1295. That's 1-775-727-1295. This is Coast to Coast AM, with Art Bell on the Premiere Radio Network.
 
 [00:20:57] Art Bell:  
@@ -471,7 +471,7 @@ Sure. Oh, see, he but he maybe here's another thing. Maybe it's me in a future l
 [01:01:39] Art Bell:  
 He could have been. He also said there is no supernatural. There is only the natural world, and you have access to all of it. Souls are part of nature. On that note, we'll pick up on that when we get back. Stay right there. No ordinary visitor. That's for sure. It's called The Key. From the desert of the sea, this is Coast to Coast AM, and we'll be right back.
 
-[01:02:57] Ross Mitchell:  
+[01:02:57] Ross Mitchell (recording):  
 Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222. Or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:04:14] Art Bell:  
@@ -633,7 +633,7 @@ I'd love it.
 [01:22:15] Art Bell:  
 Coming up. Stay right there. Whitley Strieber is my guest. His latest book is The Key, and you've got to call to get it. It's not in bookstores, and it's a very special book. Believe me. That number is 1-800-898-0284. That's 1-800-898-0284. This is Coast to Coast AM.
 
-[01:22:38] Ross Mitchell:  
+[01:22:38] Ross Mitchell (recording):  
 East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:23:10] Art Bell:  
@@ -840,7 +840,7 @@ Not true at all. And also, the way we would see angels, because if angel an ange
 [01:42:40] Art Bell:  
 Yeah, gonna on us. For example, me. Gabe is my guy. I'm kind of partial to Gabe, but many of you know that. I'm Art Bell. From the high desert, this is Coast to Coast AM. Yo Gabe!
 
-[01:44:07] Ross Mitchell:  
+[01:44:07] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. Wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [01:44:33] Art Bell:  
