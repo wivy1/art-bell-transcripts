@@ -1694,7 +1694,7 @@ Well, that's your opinion from looking.
 It's shared by many, many educated people who studied these.
 
 [01:47:15] Kent Hovind:  
-Well, it's not shared by other many educated people though. Jack Cuozzo is probably one of the world's experts on the Neanderthals. He went to Europe and actually with held an X-ray machine with him. He's the dentist from New Jersey who actually X-rayed the original Neanderthal bones. He didn't get just castings like most people see when they study it in America here. He saw the originals. He found numerous mistakes. He's got a tremendous book. It's called the Think of the brain went blank, but it's on my website under the Caveman issue. Just go to Dr. Dino, D-R-D-I-N-O.
+Well, it's not shared by other many educated people though. Jack Cuozzo is probably one of the world's experts on the Neanderthals. He went to Europe and actually hauled an X-ray machine with him. He's the dentist from New Jersey who actually X-rayed the original Neanderthal bones. He didn't get just castings like most people see when they study it in America here. He saw the originals. He found numerous mistakes. He's got a tremendous book. It's called the Think of the brain went blank, but it's on my website under the Caveman issue. Just go to Dr. Dino, D-R-D-I-N-O.
 
 [01:47:48] Caller 10:  
 Right. I was there a while ago.
@@ -2108,7 +2108,7 @@ Even if we confined it to what the doctor is talking about, 8,000 species. We co
 Well, it's in your good book, brother.
 
 [02:09:37] Art Bell:  
-But 8,000 species in that size, that's just unworth.
+But 8,000 species in that size, that just doesn't work.
 
 [02:09:41] Caller 12:  
 That's getting tight. Plus all the food. You got to bring all the food to keep them alive.
@@ -2582,7 +2582,7 @@ Well, we have a free little booklet called "Are You Being Brainwashed by Your Sc
 Oh, they'll love that. It's the telephone number is 1-877-479-DINO. That's 1-877-479-D-I-N-O. And then your website?
 
 [02:29:46] Kent Hovind:  
-Yeah, now if they're in Canada, the 877 won't work. It's just 850 as the area code here. But then the rest of the number is the same.
+Yeah, now if you're in Canada, the 877 won't work. It's just 850 as the area code here. But then the rest of the number is the same.
 
 [02:29:51] Art Bell:  
 All right.
