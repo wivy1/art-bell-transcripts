@@ -303,7 +303,7 @@ Strictly, just what my therapist had taught me, and I had only been to him twice
 [00:19:59] Art Bell:  
 All right, Doctor Turner, hold on just a moment. We'll come right back to you. We're at the bottom of the hour. This is Dreamland on the CBC Radio Network. I'm Art Bell, and it sounds like there's a lot more of this story and her follow-up research to hear. Stay right there.
 
-[00:20:22] Ross Mitchell:  
+[00:20:22] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-129- 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:21:06] Art Bell:  
