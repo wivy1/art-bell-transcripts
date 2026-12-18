@@ -273,7 +273,7 @@ What do you think the media ultimately is going to do? There is a warming up tha
 Yeah.
 
 [00:28:02] Art Bell:  
-So it's beginning to move from the fringes to the mainstream. Do you think it'll keep going? Do you think the night will come that soon? You know, Tom Brokaw, whoever, is going to report on this?
+So it's beginning to move from the fringes to the mainstream. Do you think it'll keep going? Do you think the night will come that soon- you know, Tom Brokaw, whoever, is going to report on this?
 
 [00:32:34] Colm Kelleher:  
 I think there's a definite change in the tone of the media reporting in the last 12 months. It's pretty obvious to me. And yes, I think the trend is going to continue. I think the numbers of print articles and the number of TV coverages of the different UFO phenomena, as well as the crop formations,
@@ -1269,7 +1269,7 @@ Symmetry.
 Yeah, that there's a lack of symmetry. I could walk you through it if you're looking at the actual picture that I'm looking at by Steve Alexander. It's on Art's website. Let me see. It's at `artbell.com/circles5.html`.
 
 [01:56:59] Art Bell:  
-Okay, well, I can't put all that in right now, but I'll see if I can get to the. I think at a moment I can get to the big picture of it here. Hold on, just one second.
+Okay, well, I can't put all that in right now, but I'll see if I can get to the- I think at a moment I can get to the big picture of it here. Hold on, just one second.
 
 [01:57:07] Caller 12 (Indo):  
 Okay.
