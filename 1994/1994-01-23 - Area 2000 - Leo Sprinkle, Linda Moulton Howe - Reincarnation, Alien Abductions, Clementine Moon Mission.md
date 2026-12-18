@@ -4,7 +4,7 @@
 **Guests:** Leo Sprinkle, Linda Moulton Howe  
 **Topics:** Reincarnation, Alien Abductions, Clementine Moon Mission  
 
-[00:00:01] Unknown Speaker 1:  
+[00:00:01] Unknown Speaker 1 (recording):  
 The following program is made possible by a grant from the Bigelow Foundation. Welcome to Area 2000. This program introduces our listeners to the scientific approach to discussion of two particular subjects: UFOs and near death and after death experiences. To contact the Bigelow Foundation during the work week, call Angela Thompson between 9 a.m. and 5 p.m. at area code 702-456-1606. That's Angela Thompson at area code 702-456-1606. And now, Area 2000.
 
 [00:00:40] Art Bell:  
@@ -1233,5 +1233,5 @@ That means that it, for example, may or may not even be on in Las Vegas. I don't
 
 That's my suggestion. Contact the radio station that you would like to hear it on and ask them to carry a new program coming up between 7 p.m. and 10 p.m. Sunday nights, called Dreamland, for the Bigelow Foundation. Good night.
 
-[01:46:56] Unknown Speaker 1:  
+[01:46:56] Unknown Speaker 1 (recording):  
 The preceding program was made possible by a grant from the Bigelow Foundation. This has been Area 2000, a program that introduces our listeners to the scientific approach for discussion of two particular subjects: UFOs and near-death and after-death experiences. To contact the Bigelow Foundation, please call during the week between 9 a.m. and 5 p.m. Area code 702-456-1606. Ask for Angela Thompson. That's area code 702-456-1606. And be with us next Sunday evening at eight for another edition of Area 2000.
