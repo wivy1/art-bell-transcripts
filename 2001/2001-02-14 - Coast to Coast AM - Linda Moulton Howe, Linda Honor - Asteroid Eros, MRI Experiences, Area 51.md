@@ -422,7 +422,7 @@ Yes, indeed. Imagine what's not being reported. I really appreciate your call. T
 All right, thank you.
 
 [01:32:09] Art Bell:  
-I can tell you what's not being reported. One of the things, anyway, because I had to come straight over my head, it definitely was defying gravity. Now I wonder just what kind of field you've got to generate to take a craft at least 150 feet from one point of a triangle to another and have it defy gravity. What kind of field do you generate to do that? Well, I guess we all wish we knew that, huh? Wildcard Line, you're on the air. Hi.
+I can tell you what's not being reported. One of the things, anyway, because I had it come straight over my head, it definitely was defying gravity. Now I wonder just what kind of field you've got to generate to take a craft at least 150 feet from one point of a triangle to another and have it defy gravity. What kind of field do you generate to do that? Well, I guess we all wish we knew that, huh? Wildcard Line, you're on the air. Hi.
 
 [01:32:37] Caller 2 (Hollywood Bob):  
 Hello, is that me?
