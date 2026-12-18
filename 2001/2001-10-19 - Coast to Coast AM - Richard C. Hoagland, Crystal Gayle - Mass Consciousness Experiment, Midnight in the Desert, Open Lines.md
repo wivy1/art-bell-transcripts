@@ -1570,7 +1570,7 @@ Yeah. About 30 years ago, I had an out-of-body experience.
 Mm-hmm.
 
 [02:00:59] Caller 22 (Bob):  
-And during that experience, I was counseled by-I don't know whether they were angels or beams of light-but they taught me of the power. And they taught me that sometime in my future, there'd be a time that I needed to come together with my brothers and sisters to use that power to sit there and bring some future event.
+And during that experience, I was counseled by-I don't know whether they were angels or beings of light-but they taught me of the power. And they taught me that sometime in my future, there'd be a time that I needed to come together with my brothers and sisters to use that power to sit there and bring some future event.
 
 [02:01:23] Art Bell:  
 Use the force, Luke.
