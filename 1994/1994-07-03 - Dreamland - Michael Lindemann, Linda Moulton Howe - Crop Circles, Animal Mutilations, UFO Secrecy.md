@@ -257,13 +257,13 @@ Make every weekend a talk radio weekend. Keep it on Talk Radio 102. Every Saturd
 [00:24:32] Unknown Speaker 3:  
 Did you know that babies need most of their shots by the time they are two years old? Without a full series of shots, babies are vulnerable to one or more dangerous diseases. If you don't have a doctor, call this toll-free hotline number, sponsored by the U.S. Centers for Disease Control and Prevention, for the nearest address for shots. The number is 1-800-232-2522. That's 1-800-232-2522. A public service message from the U.S. Department of Health and Human Services, the Ad Council, and Talk Radio 102 FM.
 
-[00:25:01] Unknown Speaker 4:  
+[00:25:01] WTAZ Central Illinois Spotlight announcer:  
 It's Talk Radio 102 Central Illinois Spotlight, a look ahead at upcoming not-for-profit organization events or programs and services of community interest.
 
 [00:25:13] Evelyn Franklin:  
 Hi, I'm Evelyn Franklin. I'm with the [unclear: Poodle] Promenaders Square Dance Club. It's a group of energetic youth and adults that like to have good, clean fun square dancing and doing country lines. You can join in that fun by taking square dance lessons starting Sunday, September 18th, from 2 to 5 in the afternoon at the Masonic Hall at 700 South Fourth Street, Morton. It's only $1 per person per week. The instructor is [unclear: Mavis Franklin]. For more information, call Talk Radio 102 or the instructor at 266-9870.
 
-[00:25:55] Unknown Speaker 4:  
+[00:25:55] WTAZ Central Illinois Spotlight announcer:  
 What's up in Central Illinois? Just listen for Central Illinois Spotlight from Talk Radio 102 FM.
 
 [00:26:02] WTAZ Dreamland promo (recording):  
@@ -312,7 +312,7 @@ But today we have, you know, dozens of first-hand eyewitnesses and many, many ot
 
 Now, if Roswell happened as we think it happened, then the military is in possession of a substantial amount of legitimate UFO wreckage. That is to say, machinery built by a non-human, technically advanced intelligence. And they are probably- This made the-
 
-[00:31:26] Unknown Speaker 5:  
+[00:31:26] Unknown Speaker 4:  
 Rock 106
 
 [00:31:27] Michael Lindemann:  
@@ -468,7 +468,7 @@ But the question is, where in, you know, the devil did the Sumerians get their f
 [00:49:59] Art Bell:  
 All right, Michael, we've got to hold it there. We're at the top of the hour. Relax for about six minutes. We'll be right back to you. This is CBC.
 
-[00:50:14] Unknown Speaker 6:  
+[00:50:14] WTAZ outage announcement:  
 We're sorry, but due to satellite transmission problems, Talk Radio 102 FM presents a previously recorded Art Bell Dreamland program.
 
 [00:50:55] Ross Mitchell (recording):  
@@ -1080,7 +1080,7 @@ We've never built anything that big, Art. We have no idea how. And the thing, if
 [01:33:44] Art Bell:  
 And all right, stand by. We'll come back to you right after the break at the top of the hour and try to get to more calls this next hour. My guest, Michael Lindemann. You're listening to Dreamland on the CBC Radio Network.
 
-[01:33:57] Unknown Speaker 7:  
+[01:33:57] Unknown Speaker 5:  
 What you think during our local talk radio programming? Call Star 102. All right, but due to satellite transmission problems, Talk Radio 102 FM presents a previously recorded Art Bell Dreamland program.
 
 [01:34:11] Ross Mitchell (recording):  
@@ -1692,7 +1692,7 @@ Hi, Mike.
 [02:09:36] Caller 20 (Mike):  
 I'm a MUFON member up here, and I - we're busily getting out these Roswell declarations, also.
 
-[02:09:44] Unknown Speaker 8:  
+[02:09:44] Unknown Speaker 6:  
 Great.
 
 [02:09:44] Caller 20 (Mike):  
