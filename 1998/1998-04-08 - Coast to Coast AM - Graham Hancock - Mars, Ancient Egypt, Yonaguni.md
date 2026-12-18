@@ -106,7 +106,7 @@ Yes, we have. It's as though the cosmos decided to give us a warning call, you k
 [00:19:24] Art Bell:  
 Yes, we did. All right, Graham, hold on. We're at the bottom of the hour. Rest. We'll be right back to you, my guest from Great Britain, live, is Graham Hancock, a very, very prolific author, and also one of those who will be along debating with Zahi Hawass, Dannion Brinkley, Robert Bauval, Dr. Krupp. Oh, that's going to be some cruise. We'll tell you about it. I'm Art Bell. This is Coast to Coast AM.
 
-[00:20:27] Ross Mitchell:  
+[00:20:27] Ross Mitchell (recording):  
 Talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
 
 [00:20:49] Art Bell:  
