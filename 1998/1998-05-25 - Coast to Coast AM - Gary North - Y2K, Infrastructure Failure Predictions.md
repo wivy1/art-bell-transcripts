@@ -1171,7 +1171,7 @@ Belief is a very complex thing, Art. Belief has to do with people's conditions a
 [01:39:43] Art Bell:  
 Good enough, Gary. That's generally what I do on this program too. Hold tight, we'll be right back. It's the bottom of the hour. Gary North is my guest. He's up late, never up this late, so I really want to thank him for hanging in there with us to tell this story tonight. This is Coast to Coast AM.
 
-[01:40:24] Ross Mitchell:  
+[01:40:24] Ross Mitchell (recording):  
 Now from the Kingdom of Nye, more Coast to Coast AM with Art Bell. Here again is Art.
 
 [01:40:31] Art Bell:  
