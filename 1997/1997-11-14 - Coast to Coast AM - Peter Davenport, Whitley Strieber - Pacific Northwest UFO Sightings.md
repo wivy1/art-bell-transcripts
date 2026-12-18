@@ -4,7 +4,7 @@
 **Guests:** Peter Davenport, Whitley Strieber  
 **Topic:** Pacific Northwest UFO Sightings  
 
-[00:00:19] Ross Mitchell:  
+[00:00:19] Ross Mitchell (recording):  
 You're hearing Coast to Coast AM with Art Bell. International callers may reach Art in the Kingdom of Nye by first dialing their access number to the USA, then 1-800-893-0903. 1-800-893-0903. And you may fax Art by calling area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. Now again, here is Art Bell.
 
 [00:00:54] Art Bell:  
