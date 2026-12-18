@@ -898,7 +898,7 @@ Well, I'm in Connecticut.
 Okay.
 
 [01:41:57] Caller 12:  
-And I want to tell you story, which brings streams tears to my eyes every time I talk about it.
+And I want to tell you an amazing story, which brings streams tears to my eyes every time I talk about it.
 
 [01:42:04] Art Bell:  
 Sure.
@@ -1372,7 +1372,7 @@ Hi. I'm calling from Albuquerque, listening to you on KKOB.
 Yes, ma'am.
 
 [02:15:59] Caller 15:  
-Yeah. What I wanted to tell you, I listened to your show last night, and I was very excited to also by the mention of the Pam Reynolds story that you aired last week.
+Yeah. What I wanted to tell you, I listened to your show last night, and I was very intrigued also by the mention of the Pam Reynolds story that you aired last week.
 
 [02:16:07] Art Bell:  
 I can't let go of it.
@@ -1567,7 +1567,7 @@ East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-7
 You know that's kind of what we do here: run with a knife, chase the shadows, playing in the shadows. We do that here. It is true, isn't it? More of it coming up at a moment. Don't forget the first time caller line restricted away to the clinical death line tonight. Boy, it's been a lot of that.
 
 [02:34:24] Art Bell:  
-I suppose we could call this the Night of the Walking Dead, but it really wouldn't same spiritual significance, would it? Hey, listen, I'm going to be off Monday and Tuesday, Christmas Eve and Christmas, and on those nights you're going to have an unusual opportunity. On Monday night, Tuesday, we're going to play, replay the show from '97 with Bob Lazar and Gene Huff. Bob Lazar is a man who worked at Area 51. He worked on alien craft, and if you have never heard the show, it is dynamic, impressive, truthful-sounding, and if you've been wondering what goes on at Area 51. You're not going to want to miss that. That's Monday, Tuesday night. We're going to have Graham Hancock going back yet another year to '96. We'll be talking about Egypt, and of course that subject is absolutely ageless. And so if you've never heard Graham, that's going to be an extremely unusual opportunity for you. Hope you have all have a good Christmas. On my clinically dead line, you're on the air.
+I suppose we could call this the Night of the Walking Dead, but it really wouldn't have quite the same spiritual significance, would it? Hey, listen, I'm going to be off Monday and Tuesday, Christmas Eve and Christmas, and on those nights you're going to have an unusual opportunity. On Monday night, Tuesday, we're going to play, replay the show from '97 with Bob Lazar and Gene Huff. Bob Lazar is a man who worked at Area 51. He worked on alien craft, and if you have never heard the show, it is dynamic, impressive, truthful-sounding, and if you've been wondering what goes on at Area 51. You're not going to want to miss that. That's Monday, Tuesday night. We're going to have Graham Hancock going back yet another year to '96. We'll be talking about Egypt, and of course that subject is absolutely ageless. And so if you've never heard Graham, that's going to be an extremely unusual opportunity for you. Hope you have all have a good Christmas. On my clinically dead line, you're on the air.
 
 [02:35:45] Caller 17:  
 Well, well, well.
@@ -1765,7 +1765,7 @@ Medication may disturb your brain to cause you to you know hear something false,
 Yes, sir.
 
 [02:49:13] Art Bell:  
-Simple as that. So you can look at it either way. You can take your experience and suggest it was just drug induced, or because you were having poor sleeping patterns. Or you can imagine that those things are simply opening doors, allowing you to know you would not know otherwise. Either one could easily be true. West of the Rockies, you are on the air. Hello.
+Simple as that. So you can look at it either way. You can take your experience and suggest it was just drug induced, or because you were having poor sleeping patterns. Or you can imagine that those things are simply opening doors, allowing you to know things that you would not know otherwise. Either one could easily be true. West of the Rockies, you are on the air. Hello.
 
 [02:49:38] Caller 20:  
 Hello. Yeah, I wanted to you know talk about some near death experiences.
@@ -2382,7 +2382,7 @@ Yeah, two other me's. One was at the foot of the bed, and the other one, the goo
 Okay, do you, sir, remember anything? Do you think of the thirty-three days that you were just in coma? Are there any flashes of anything that you remember of that time?
 
 [03:44:09] Caller 26 (Jeff):  
-Well, I remember watching the football game that year, the Super Bowl, parts it against the Philadelphia Eagles
+Well, I remember watching the football game that year, the Super Bowl, parts of it against the Philadelphia Eagles
 
 [03:44:18] Art Bell:  
 And the during the time is this during the time that you were in coma?
@@ -2400,7 +2400,7 @@ Vaguely
 All right anyway continue. And there were three of you?
 
 [03:44:45] Caller 26 (Jeff):  
-Yeah there was three of me and like the good me was on the headboard of the bed and then all of a sudden this the room went dark and then it went know, I could see it again. I could see the little guy down before the bed poking his head up.
+Yeah there was three of me and like the good me was on the headboard of the bed and then all of a sudden this the room went dark and then it went know, I could see it again. I could see the little guy down at the foot of the bed poking his head up.
 
 [03:45:05] Art Bell:  
 Yeah.
