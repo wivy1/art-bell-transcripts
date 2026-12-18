@@ -398,7 +398,7 @@ Interesting.
 Okay. So, and this is all open. I mean, you can anybody with access to Google can figure this stuff out. You know. So
 
 [00:38:59] Art Bell:  
-Yes, I instantly was trying to figure out where you were talking about.
+Yes, I incidentally was trying to figure out where you were talking about.
 
 [00:39:03] Matt Savinar:  
 Yeah,
@@ -434,7 +434,7 @@ No, that's not going to happen.
 I know.
 
 [00:39:49] Art Bell:  
-I'm a realist. I just know that's not.
+I'm a realist. I just know that's not going to happen.
 
 [00:39:52] Matt Savinar:  
 I don't think it's going to happen either. That's why I'm pretty pessimistic about our about you know what the future holds for us.
