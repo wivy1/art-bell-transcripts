@@ -498,7 +498,7 @@ Gotcha. All right. So I think as I said, that boils down to the massively expose
 There's one over you, Art.
 
 [00:33:20] Art Bell:  
-It figures.
+Yeah, it figures.
 
 [00:33:21] Richard C. Hoagland:  
 You are under a dome of some kind.
@@ -591,7 +591,7 @@ All right, and Richard, thank you as well, and we'll talk to you soon, Richard.
 Okay, Art.
 
 [00:37:26] Art Bell:  
-All right, take care. All right, there it is, the Mountain Adventure, if that's what you want to call it, and surely as you listened to him, can there be any question with the Humvee's electrical system doing what it did, the thumping, the strange feeling, the changed weather, that something was definitely going on at Turret Peak? Ah, you heard him. He sounded articulate and honest to me. That was Daryl Smith, and of course Richard C. Hoagland. Coming up is Peter Gersten. For those of you who don't know him, prepare to meet him.
+All right, take care. All right, there it is, the Turret Mountain Adventure, if that's what you want to call it, and surely as you listened to him, can there be any question with the Humvee's electrical system doing what it did, the thumping, the strange feeling, the changed weather, that something was definitely going on at Turret Peak? Ah, you heard him. He sounded articulate and honest to me. That was Daryl Smith, and of course Richard C. Hoagland. Coming up is Peter Gersten. For those of you who don't know him, prepare to meet him.
 
 [00:38:20] Ross Mitchell:  
 With Art Bell.
@@ -1992,7 +1992,7 @@ Hi, this is Bill from Ohio, Youngstown, Ohio.
 Yes, Bill.
 
 [02:17:28] Caller 5 (Bill):  
-Before I address my question, you just brought up the 11:11 again. Maybe be interesting if somebody would research each book in the Bible, 11th chapter, 11th verse. Maybe there's a clue. Be something to -
+Before I address my question, you just brought up the 11:11 again. Maybe it'd be interesting if somebody would research each book in the Bible, 11th chapter, 11th verse. Maybe there's a clue. Be something to -
 
 [02:17:40] Art Bell:  
 Maybe.
@@ -2016,7 +2016,7 @@ Yes, I understand.
 So basically, everything you see are mere props for this final conflict for sovereignty and self determination.
 
 [02:19:37] Caller 5 (Bill):  
-Just a little addendum: I've also had the 11:11 experience many times. Seems like I'm driving every time I look up. The license plate in front of me is 1111.
+Just a little addendum: I've also had the 11:11 experience many times. It seems like I'm driving every time I look up. The license plate in front of me is 1111.
 
 [02:19:44] Peter Gersten:  
 Well, now you got to see what the message is.
@@ -2283,7 +2283,7 @@ Hi, gentlemen. This is Kevin from Dallas.
 Kevin, you're going to have to yell at us.
 
 [02:33:49] Caller 11 (Kevin):  
-Okay. This is Kevin from Dallas. Yeah, I'm kind of curious or intrigued. There, there's a statement that appears many several times. Something's coming, and there's a certain tentativeness about the way he's saying that, or vague. It sounds like an intentional vagueness. I know.
+Okay. This is Kevin from Dallas. Yeah, I'm kind of curious or intrigued. There, there's a statement that Peter's made several times. Something's coming, and there's a certain tentativeness about the way he's saying that, or vague. It sounds like an intentional vagueness. I know.
 
 [02:34:08] Art Bell:  
 No, that's from me, Art Bell. I'm vague about it because I don't know. Peter has been quite a bit more specific.
@@ -2301,13 +2301,13 @@ Well, so the expelled thing is interesting. I mean, there's the concept, the old
 Yes.
 
 [02:35:35] Caller 11 (Kevin):  
-Which is sort of a keeping place for entities gone bad or what have you. Is that along the lines of what you're?
+Which is sort of a keeping place for entities gone bad or what have you. Is that along the lines of what you're talking about?
 
 [02:35:44] Peter Gersten:  
 Well, it's possible that there are a lot of messages, a lot of metaphors that we have to translate. The information is there for us to look at to draw some inferences as to what is coming back.
 
 [02:35:58] Caller 11 (Kevin):  
-Can you be a little bit more specific about your source, you had, or you're saying this information was kind of channel. Also, not really clear on exactly what your source of your information.
+Can you be a little bit more specific about your source, you had, or you're saying this information was kind of channel. I'm also not really clear on exactly what your source of your information was.
 
 [02:36:07] Peter Gersten:  
 I for a week period back in 1996, when I finished the day after I finished taking the bar, I was inundated with very intense thoughts to the point where my mind could not think of anything else for a period of one week, and it was the second time that had happened to me. The first time it had happened, it was after the United States Supreme Court's decision in the National Security Agency case, and that's when at first I started receiving these messages, and I didn't took some notes, but there were certain things at that time that couldn't be concluded, so I just dropped it, and then it started again. And basically, I some of those events that I talked about then are coming true now.
