@@ -406,7 +406,7 @@ Thank you.
 [00:40:01] Art Bell:  
 Take care. Doctor Olivier Hainaut, an astronomer at the Institute for Astronomy, University of Hawaii. The photograph, original photograph taken. Bear in mind now, this was on their website since September 1, the original image taken by Doctor David Tholen. When we come back, Whitley Strieber and Professor Courtney Brown, and myself will discuss all of this. This is the American CBC Radio Network.
 
-[00:43:51] Ross Mitchell:  
+[00:43:51] Ross Mitchell (recording):  
 This is the CBC Radio Network.
 
 [00:43:54] Art Bell:  
@@ -1617,7 +1617,7 @@ It really is. It does seem.
 [01:43:03] Art Bell:  
 Hold on, we're at the bottom of the hour. Hold on a moment.
 
-[01:44:32] Ross Mitchell:  
+[01:44:32] Ross Mitchell (recording):  
 From the Kingdom of Nye, Coast to Coast AM continues with Art Bell.
 
 [01:44:37] Art Bell:  
