@@ -4,7 +4,7 @@
 **Guest:** Richard C. Hoagland  
 **Topics:** NASA Secrecy, Rosenthal Article Rebuttal, Apollo 1 Fire  
 
-[00:00:01] Unknown Speaker 1 (recording):  
+[00:00:01] KSTP Station ID (recording):  
 Geography scholars, Minnesota is east of the Rockies, and you're listening to AM 1500 KSTP.
 
 [00:00:21] Art Bell:  
@@ -347,7 +347,7 @@ Now this is astonishing news. This is absolutely you know front page. Stop the p
 [00:43:02] Art Bell:  
 Well, it it may be. Now, are are you know fingerprints can be wiped off. Ah, so it is possible, Mr. McVeigh wiped off the fingerprints. You've got to imagine that to be possible. But you are correct. They reported today, and they had to admit that they had found no fingerprints whatsoever. However, there is a lot of other evidence, Richard, pointing to Mr. McVeigh that has been unveiled very So anyway, listen. Stand by. The top of the hour is coming. We are going. Richard, get out the. I think the way to do it is get out the article by Rosenthal, and we'll read it at the top of the hour and go from there. Okay. All right. We'll be right back. This is CBC.
 
-[00:43:55] Unknown Speaker 2:  
+[00:43:55] Unknown Speaker 1:  
 St. Paul, Minneapolis.
 
 [00:44:01] Ross Mitchell (recording):  
@@ -1019,7 +1019,7 @@ Exactly in this case because sometimes of the excruciating experience I put your
 [01:41:00] Art Bell:  
 No, it's dangerous. I want to read something very quickly, then you can react to it after the bottom of the hour. It's from the Los Angeles Times. Dateline Florida: Astronaut's Widow Blasts NASA Probe. Now listen to this. Betty Grissom said her said her resignation from the U.S. Astronaut Hall of Fame, governing board, resulted from 30 years of frustration over the launch pad fire that killed her husband and two other Apollo One crewmen. At the heart of the issue was the board's decision not to induct Roger Chaffee, the junior member of that crew, because the January 1967 onboard fire killed him before he actually flew in space. " Quote: This might be the last straw," unquote, said Grissom, widow of space pioneer Virgil Gus Grissom. Grissom said NASA's investigation of the Apollo One fire was quote, a cover-up from the beginning, unquote. Led, she said, by many of the same astronauts now honored in the hall. Now, as we get down to content of cover-ups and lies and/or half-truths or things unsaid that amount to lies, I think that here is the widow of an American who died in a fire on the ground Apollo One, who is now herself accusing NASA of a cover-up. And when we get back, we'll discuss this a little bit with Richard. I'm Art Bell. This is attend to the letter I already read? Letter, I guess, a news article by Mrs. Grissom, and then I've got a letter for Richard, and we'll go back to the Rosenthal piece.
 
-[01:43:50] Unknown Speaker 3:  
+[01:43:50] Unknown Speaker 2:  
 Then on AM 1500 KSTP.
 
 [01:44:05] Art Bell:  
@@ -1813,5 +1813,5 @@ Our question is, which is it?
 [02:39:30] Art Bell:  
 Which is it, indeed? All right, Richard. Hold it right there, and we'll be right back. We're at the bottom of the hour. Clock says we must stop. This is CBC.
 
-[02:39:46] Unknown Speaker 4 (recording):  
+[02:39:46] KSTP Station ID (recording):  
 The Talk Station, AM 1500, KSTP.
