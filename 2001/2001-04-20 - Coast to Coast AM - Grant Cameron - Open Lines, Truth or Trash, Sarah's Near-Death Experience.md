@@ -1916,7 +1916,7 @@ I just- I held on to 'em because I didn't know what to do.
 So you still have them?
 
 [02:00:17] Caller 9 (Claudia):  
-Actually, I had written one time a letter to Whitley Strieber, but didn't get a response.
+Actually, I had written one time a letter to Whitley Strieber, but I didn't get a response.
 
 [02:00:21] Art Bell:  
 All right, well, you're talking to me right now, so I'm asking you: you have the drawing?
@@ -1931,7 +1931,7 @@ Would you like people to see these drawings?
 Yes. Yes.
 
 [02:00:31] Art Bell:  
-You would.
+You would?
 
 [02:00:32] Caller 9 (Claudia):  
 Yes, definitely.
