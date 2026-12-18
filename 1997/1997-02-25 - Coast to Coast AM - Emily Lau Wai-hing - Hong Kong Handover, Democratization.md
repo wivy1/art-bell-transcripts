@@ -101,10 +101,10 @@ You've got to be kidding. Talking about reports, I mean there was another report
 Oh my God! Hong Kong is full of lots of dissidents, lots of people who enjoy freedom and have had freedom for a very long time now, and I think they will not be easily conquered. Emily, what is your feeling?
 
 [00:13:19] Emily Lau Wai-hing:  
-Well, the Hong Kong people feel very powerless and fatalistic, because after all, most of our parents fled from China, and mine came in '48, the year before the communists came to power, and then the other half of the population are people like myself, children of such refugees. So they are very very scared of the communists, and before the might of the communist giant, they feel very very defenceless and powerless. And so I think people here are now getting more and more quiet because they don't want to say things and then become marked enemies. And because the Chinese have a habit of settling accounts with its enemies, even if it's long time later, people are very scared. So people, you know, if you come to Hong Kong, you don't see many people demonstrating, speaking out. Although deep down inside, they are very frustrated.
+Well, the Hong Kong people feel very powerless and fatalistic, because after all, most of our parents fled from China, and mine came in '48, the year before the communists came to power, and then the other half of the population are people like myself, children of such refugees. So they are very very scared of the communists, and before the might of the communist giant, they feel very very defenceless and powerless. And so I think people here are now getting more and more quiet because they don't want to say things and then become marked enemies. And because the Chinese have a habit of settling accounts with its enemies, even if it's a long time later, people are very scared. So people, you know, if you come to Hong Kong, you don't see many people demonstrating, speaking out. Although deep down inside, they are very frustrated.
 
 [00:14:18] Art Bell:  
-But still, they are used. Even in one generation, Emily, they are used to freedom now. And if China comes in with an iron hand, it is going to be big trouble, and potentially much bigger trouble than there ever was in Tiananmen Square. Or do you think the Chinese will wait a period of time and slowly bring on the iron hand?
+But still, they are used. Even in one generation, Emily, they are used to freedom now. And if China comes in with an iron hand, there's going to be big trouble, and potentially much bigger trouble than there ever was in Tiananmen Square. Or do you think the Chinese will wait a period of time and slowly bring on the iron hand?
 
 [00:14:45] Emily Lau Wai-hing:  
 Well, I think they have brought on the iron hand already by dismantling the legislature and throwing all of us out of work in July. So that is something quite drastic. But of course, sadly, many countries all over the world, including Britain and the United States, have been quite restrained in criticizing China. But this is a very big thing to throw a legitimately constituted legislature out of work, and then to impose an appointed legislature. And also the recent decision to roll back on our civil liberties laws. These things are quite drastic, Art. I mean, what are you talking about? You sound as if they haven't done anything.
@@ -208,7 +208,7 @@ No, no. And of course, I mean, for journalists, for people who've been in Hong K
 Yes.
 
 [00:28:26] Emily Lau Wai-hing:  
-And so it is. It's true that people just feel you know. They just feel that it is useless to take to the streets. They don't think we can change China, and also, of course, they feel quite comfortable right now. I mean, in Hong Kong, it's not as if we are all terribly intimidated yet, and the economy is not doing too badly. So the people feel they're okay. But if the- if and when the crackdown comes, I guess people will want to rush out and show, you know, how they feel.
+And so it is. It's true that people just feel so, you know. They just feel that it is useless to take to the streets. They don't think we can change China, and also, of course, they feel quite comfortable right now. I mean, in Hong Kong, it's not as if we are all terribly intimidated yet, and the economy is not doing too badly. So the people feel they're okay. But if the- if and when the crackdown comes, I guess people will want to rush out and show, you know, how they feel.
 
 [00:29:00] Art Bell:  
 Would you lead them if it comes to that?
@@ -220,7 +220,7 @@ Well, it's not a question of me leading them. I think I would want to demonstrat
 Well, isn't it true, Emily, that sometimes you don't know what you have lost until it is gone, and that the current generation of young people in Hong Kong have never known anything but freedom, and so they may not know what they have lost until it is gone.
 
 [00:29:57] Emily Lau Wai-hing:  
-Well, if that's the case, it's very sad, and we have actually even a cruder expression. It's "Your tears only come out when you see the coffin." I mean that's terrible, and that's what we are doing, urging them not to wait until they see the coffin, but stand up now because it is not that difficult to envisage losing our freedoms. All they have to do is look across the border, then they know what to expect. And sometimes I get a bit exasperated with the people saying, "Oh well, oh well, there's not much we can do." I said, "What do you mean? Come on, stand up and fight."
+Well, if that's the case, it's very sad, and we have actually even a cruder expression. It's "Your tears only come out when you see the coffin." I mean that's terrible, and that's what we are doing, urging them not to wait until they see the coffin, but stand up now because it is not that difficult to envisage losing our freedoms. All they have to do is look across the border, and they know what to expect. And sometimes I get a bit exasperated with the people saying, "Oh well, oh well, there's not much we can do." I said, "What do you mean? Come on, stand up and fight."
 
 [00:30:35] Art Bell:  
 Do many Hong Kong residents regularly go across the border and experience what is in China, or is that not the case?
@@ -391,7 +391,7 @@ Is it the best hope, Emily, that economics? You know, the Americans can say what
 Well, I'm not so sure. If we are going to lose our political freedoms, how on earth can we help the rest of China? But on the other hand, if we can succeed in persuading the communist government to allow Western-style democracy to flourish in Hong Kong in some shape or form, and to allow us to enjoy some of our basic freedoms, I think that would be a step forward. That would be unprecedented in communist history.
 
 [00:51:04] Art Bell:  
-Well, will they keep a separation? In other words, the Chinese are very worried about infection of the ideas of democracy and political freedom. And are they worried that there will be a big infection from Hong Kong into China?
+Well, would they keep a separation? In other words, the Chinese are very worried about infection of the ideas of democracy and political freedom. And are they worried that there will be a big infection from Hong Kong into China?
 
 [00:51:22] Emily Lau Wai-hing:  
 Oh, obviously they are. I mean, if you were sitting in Peking, you would probably be concerned as well. But infection being one thing, but even without the infection, I don't think they would like to see a free and democratic Hong Kong. But nevertheless, of course, they are saying that if we allow democracy to flourish in Hong Kong, it could spread like cancer to the rest of the Chinese nation.
@@ -1228,7 +1228,7 @@ And rather than there's really not a whole lot to see out in Gakona at the HAARP
 Well, we're going to get to if you were in Anchorage or Denali.
 
 [02:07:43] Art Bell:  
-Yeah, I've got you. We're going to get to hear HAARP online pretty soon. There's a big HAARP test coming up. We've got the frequencies on the website and transmit times. So if you're a ham or a SWL out there, check it out. Hey, we are coming to Alaska. Boy, are we ever coming to Alaska? Now, what I would like you to do is to get out a pen, would you please? Because when we come back from the break, I'm going to give you the numbers for the Alaskan cruise. Now, there are a lot of Alaskan cruises out there, folks. You'll hear other people talking about cruises going hither and yon, but the cruise that we're going to take to Alaska is the real thing. Now, what do I mean by the real thing? I mean that when we get to Alaska, we're not just going to cruise by the ice, the Inside Passage. Oh yeah, we'll do all of that, but we're going to go see the real Alaska, and to see the real Alaska, every Alaskan will tell you, you can't just sort of move on by in a cruise ship. We're going to do that, all the beautiful sights, but then we're going to do so much more because we're going to Interior Alaska, Anchorage, Fairbanks, Denali. You'll be seeing the real thing. So, run and get a pencil or a pen. And after the break, I'll tell you a little bit about the Alaskan cruise. It's coming up and why you're going to want to choose this one.
+Yeah, I've got you. We're going to get to hear HAARP online pretty soon. There's a big HAARP test coming up. We've got the frequencies on the website and transmit times. So if you're a ham or a SWL out there, check it out. Hey, we are coming to Alaska. Boy, are we ever coming to Alaska? Now, what I would like you to do is to get out a pen, would you please? Because when we come back from the break, I'm going to give you the numbers for the Alaskan cruise. Now, there are a lot of Alaskan cruises out there, folks. You'll hear other people talking about cruises going hither and yon, but the cruise that we're going to take to Alaska is the real thing. Now, what do I mean by the real thing? I mean that when we get to Alaska, we're not just going to cruise by the ice, the Inside Passage. Oh yeah, we'll do all of that, but we're going to go see the real Alaska, and to see the real Alaska, as any Alaskan will tell you, you can't just sort of move on by in a cruise ship. We're going to do that, all the beautiful sights, but then we're going to do so much more because we're going to Interior Alaska, Anchorage, Fairbanks, Denali. You'll be seeing the real thing. So, run and get a pencil or a pen. And after the break, I'll tell you a little bit about the Alaskan cruise. It's coming up and why you're going to want to choose this one.
 
 [02:10:56] Art Bell:  
 This is typical of what I'm getting, Art. Please clone Cindy Crawford for me. I promise not to abuse her. Signed, waiting for Cindy, baby. Ah, we're doomed. I'm telling you, folks, this is it. The end is closing in. can't you tell? Do you believe them? I've got a bridge for you, the cloned bridge. They will be interesting times, though. We've been cursed to live through the exciting times, wouldn't you say?
@@ -1303,7 +1303,7 @@ Okay. I came across a hole in the same kind of spot in Ellensburg.
 Oh.
 
 [02:16:46] Caller 15 (Todd):  
-My aunt and uncle have a cabin, and he was explaining this hole, and my dad listened to your show. We both listened to this, and I got to this point where he was like telling me about the same hole, but ended up I don't think being the same one. But I remember.
+My aunt and uncle have a cabin, and he was explaining this hole, and my dad listens to your show. We both listened to this, and I got to this point where he was like telling me about the same hole, but ended up I don't think being the same one. But I remember.
 
 [02:17:04] Art Bell:  
 You think you know of a hole like that?
@@ -1420,7 +1420,7 @@ Well, okay, Mel's big hole.
 Potentially endless.
 
 [02:22:59] Caller 17 (Jason):  
-I've heard something like that. Just a few miles from where I live here in Vancouver, we got Battle Ground Lake, and supposedly this thing is bottomless. I've never actually found the bottom of it.
+I've heard something like that. Just a few miles from where I live here in Vancouver, we've got a Battle Ground Lake, and supposedly this thing is bottomless. I've never actually found the bottom of it.
 
 [02:23:07] Art Bell:  
 Really?
@@ -1486,7 +1486,7 @@ I guess you people better be careful where you walk.
 Yeah.
 
 [02:24:51] Art Bell:  
-All right. Thank you very much for the call. Appreciate it. East of the Rockies, you're on the air. Good morning.
+All right. Thank you very much for the call. I appreciate it. East of the Rockies, you're on the air. Good morning.
 
 [02:24:57] Caller 18 (Will):  
 Good morning, Art. Will KSTP, Saint Paul. Hello. The Scottish scientist cloning paper was embargoed. The research to be stolen, to be published by another research group. This true story was not published by a New York newspaper.
@@ -1576,7 +1576,7 @@ Thank you. By the way, would you accept a clone to be your slave? Tell the tell 
 I think we go the way of ancient Greece.
 
 [02:27:40] Art Bell:  
-Yeah, so do I. Thank you very much. See, the audience is generally green on this. they're all-all of you are being honest, and I appreciate that. I've yet to hear my first person say I wouldn't take a clone. I wouldn't be part of that. A slave? For me? No. I'm an individual. I'm an American. I'm me. I don't-I don't need a slave. I don't need anybody doing work for things for me. Not me. No, we're getting more honesty around here. I bet on the other shows, they're all decrying it. Right? I saw a survey that said eighty-I think it was seventy-eight or eighty-seven percent of the people think there ought to be a law against cloning. Wildcard line, you're on the air. Hello.
+Yeah, so do I. Thank you very much. See, the audience is generally agreeing on this. they're all-all of you are being honest, and I appreciate that. I've yet to hear my first person say I wouldn't take a clone. I wouldn't be part of that. A slave? For me? No. I'm an individual. I'm an American. I'm me. I don't-I don't need a slave. I don't need anybody doing work for things for me. Not me. No, we're getting more honesty around here. I bet on the other shows, they're all decrying it. Right? I saw a survey that said eighty-I think it was seventy-eight or eighty-seven percent of the people think there ought to be a law against cloning. Wildcard line, you're on the air. Hello.
 
 [02:28:26] Caller 20:  
 KQMS, Redding, California.
