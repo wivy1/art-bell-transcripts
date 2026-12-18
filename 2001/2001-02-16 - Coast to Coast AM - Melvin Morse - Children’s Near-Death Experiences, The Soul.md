@@ -356,7 +356,7 @@ The God part of the brain,
 Yes. Yeah, what you know, I mean, he basically agrees with that too. He just happens to think that there is no God. But
 
 [00:31:25] Art Bell:  
-Well, I think you and I talked for a moment. We did a pre-interview when I wanted to get you on the air, and I mentioned Matthew to you.
+Well, I think you and I talked for a moment when we did a pre-interview when I wanted to get you on the air, and I mentioned Matthew to you.
 
 [00:31:32] Melvin Morse:  
 Sure.
@@ -2009,7 +2009,7 @@ And she says to me, she doesn't remember anything except she said suddenly I rem
 Oh.
 
 [02:23:03] Melvin Morse:  
-And I think that's you know I think that an adult who had the same experience would blend in their own preconceptions, their religious beliefs, their you know, and you go you know you hear these adult stories that just go on and on and on. When you hear these childhood stories, they are just these very brief impressions of something that they can't quite understand.
+And I think that's you know I think that an adult who had the same experience would blend in their own preconceptions, their religious beliefs, their you know, and you go you know you hear these adult stories that just go on and on and on. When you hear these children's stories, they are just these very brief impressions of something that they can't quite understand.
 
 [02:23:24] Art Bell:  
 Well, doctor, if I was conscious enough to see you coming at me with a needle that you were going to thrust into my heart, that would kill me. Right there, if I wasn't already dead, that would do it.
