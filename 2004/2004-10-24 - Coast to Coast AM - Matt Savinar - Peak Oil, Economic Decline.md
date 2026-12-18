@@ -23,7 +23,7 @@ It is absolutely, and you're on the air.
 Oh God, that was fast.
 
 [00:18:28] Art Bell:  
-Well, that's how I do. I don't screen. I just go. That's right.
+Well, that's how I do it. I don't screen. I just go. That's right.
 
 [00:18:32] Caller 1:  
 I'm sorry about that, Art. I got you and George mixed up.
@@ -407,7 +407,7 @@ You're not.
 Oh, I'm not. I tell. Sorry. Excuse me.
 
 [00:39:56] Art Bell:  
-That's right. You see these little children in pointy hats and all the rest of that.
+That's right. You see these little children in the pointy hats and all the rest of that.
 
 [00:39:59] Caller 7 (Sheila):  
 Oh, I dress my girls dressed that way every other year when they were little.
@@ -1892,7 +1892,7 @@ Right. There are there's a good
 And they were capped some time ago. And then of course we do have ANWR, and we do have some oil capability ourselves if we chose to begin to exploit it with fervor. Now, it said Matt that we have a national policy of basically keeping our oil in the ground, what we have, while using foreign oil, so that when the crunch does come, we still have ours left. Do you think that's what they're doing?
 
 [02:30:13] Matt Savinar:  
-No, that's not how oil is. Oil is a globally traded commodity, so the price would because you're selling it. The oil companies will sell to whoever can buy it. They don't necessarily prefer. They don't care if you're a U.S. consumer or a Chinese consumer or whoever. They sell to whoever can pay the highest price. Now we do have a lot of wells that are capped simply because at a certain point it became cheaper to get oil from other sources.
+No, that's not how oil is traded. Oil is a globally traded commodity, so the price would because you're selling it. The oil companies will sell to whoever can buy it. They don't necessarily prefer. They don't care if you're a U.S. consumer or a Chinese consumer or whoever. They sell to whoever can pay the highest price. Now we do have a lot of wells that are capped simply because at a certain point it became cheaper to get oil from other sources.
 
 [02:30:37] Art Bell:  
 Yes,
