@@ -989,7 +989,7 @@ Yes, I did. I couldn't. I couldn't read. I started with kids' books, like you kn
 Did parts of your- I know we're jumping ahead here, but did parts of your previous life, the reading you did, the things you enjoyed, did they slowly begin to return to you?
 
 [00:59:50] Caller 6 (Sarah) (recording):  
-Only parts of it, actually. What I actually had to do as part of my remembering who I was, I went back and visited my childhood home and tried to find as many people as I knew that I'd grown up with, so they could tell me about myself, and so I could sort of fit it as, oh, well, I guess this happened to me because you're telling me that it did, even though I don't really have a conscious memory of it.
+Only parts of it, actually. What I actually had to do as part of my remembering who I was was I went back and visited my childhood home and tried to find as many people as I knew that I'd grown up with, so they could tell me about myself, and so I could sort of fit it as, oh, well, I guess this happened to me because you're telling me that it did, even though I don't really have a conscious memory of it.
 
 [01:00:14] Art Bell (recording):  
 Were you married then?
