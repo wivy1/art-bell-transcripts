@@ -874,7 +874,7 @@ There's something wrong with this picture, Art, and you and I are on the side of
 [01:01:28] Art Bell:  
 I agree with you, Richard. Hold on, we're at the bottom of the hour. And having said all I said, you're damn right. I want the truth, and the way I see that we can get it is to have you participate with us. Write to Dan Goldin, tell him you want these photographs taken. You don't want the camera turned off. Dan Goldin's fax number is area code 202-358-2810. Area code 202-358-2810. Please copy Ted Koppel at ABC News at area code 202-222-7976. Please also copy John Holliman at CNN at area code 404-681-3578. That's John Holliman at CNN at area code 404-681-3578. Even knowing what I believe I know about what will occur if it turns out the way I think it's going to, I want the truth. How about you? I'm Art Bell. Richard C. Hoagland is my guest, and he'll be right back. This is Coast to Coast AM.
 
-[01:03:16] Ross Mitchell:  
+[01:03:16] Ross Mitchell (recording):  
 Talk with Art Bell in the Kingdom of Nye from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
 
 [01:03:43] Art Bell:  
@@ -1825,7 +1825,7 @@ Was totally shut down. And if there was sabotage, and if this was a conspiracy, 
 [02:26:58] Art Bell:  
 All right, good enough. Hold tight, Richard. We're at the bottom of the hour. My guest is Richard C. Hoagland. If you have a question for him, that's what phones and phone lines are for. Boy, is it raining from the high desert. This is Coast to Coast AM. I'm Art Bell.
 
-[02:27:45] Ross Mitchell:  
+[02:27:45] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:30:58] Art Bell:  
