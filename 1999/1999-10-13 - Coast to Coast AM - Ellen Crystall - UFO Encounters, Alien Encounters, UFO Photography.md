@@ -105,9 +105,9 @@ All right. Well, good luck to you. You got to get permission to sue the governme
 Taking your calls from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. This is coast to coast AM with Art Bell. Now here again is Art.
 
 [00:23:19] Art Bell:  
-I'll tell you, this thing is just going around and around in my head. And it was only a moderate hit a long time ago, but I love it. Maybe it's a harmony or something. I don't know. There's something about it. It just keeps going round and round. Ah, music. Anyway, we're going to continue to do this and sort of play music that is going to take you on a trip through the millennium, what we have left of this one before the next one begins, and please, please stop sending me things saying this is not going to be the new millennium, because whether you are technically right or wrong does not matter. I know people say I get these messages during the day. Don't embarrass yourself. Don't be calling this the new millennium coming up because you're off by a year. It doesn't actually begin until 2001. No, you people are fighting a losing battle. The American public, the media, everybody else has decided the new millennium shall begin with the year 2000, and I'm with you. As far as I'm concerned, once the tick goes to 2000, that is significant. And so you can send these faxes until the cows come home. But to me, it's going to be the new millennium. And with the new millennium, no doubt there will be some surprises, some good, some bad.
+I'll tell you, this thing is just going around and around in my head. And it was only a moderate hit a long time ago, but I love it. Maybe it's a harmony or something. I don't know. There's something about it. It just keeps going round and round. Ah, music. Anyway, we're going to continue to do this and sort of play music that is going to take you on a trip through the millennium, what we have left of this one before the next one begins, and please, please stop sending me things saying this is not going to be the new millennium, because whether you are technically right or wrong does not matter. I know people say I get these faxes during the day. Don't embarrass yourself. Don't be calling this the new millennium coming up because you're off by a year. It doesn't actually begin until 2001. No, you people are fighting a losing battle. The American public, the media, everybody else has decided the new millennium shall begin with the year 2000, and I'm with you. As far as I'm concerned, once the tick goes to 2000, that is significant. And so you can send these faxes until the cows come home. But to me, it's going to be the new millennium. And with the new millennium, no doubt there will be some surprises, some good, some bad.
 
-Stock market has not had a lot of good surprises for us lately, has it? Last couple of days, have you been watching it? We're down to what 10 to something now. October. Not a good psychological month for anybody in the market ever. Ever since the crash, I guess that these kinds of things haunt us, and I wonder if there's an economic reality to it, or whether it's just sort of a myth that has become reality. I'm not sure it's worth thinking about. The Baygen Freeplay Radio will account and help you through one of these uncertainties, because it doesn't require batteries, nor does it require being plugged into the wall. It's unique. It has a crank on the side. It's built like a tank. Was invented in Great Britain and manufactured in South Africa for third world countries that didn't have much power or sporadic power at best, because you don't need power. But here is where it's selling in the U.S. That's where it's selling. You turn the crank for 30 seconds, and this amazing device plays at a full room volume on AM, FM, and seven shortwave bands for 30 minutes. Think about it: 30 seconds of cranking, 30 minutes of playing. Moreover, it has a light, an LED array that'll last about 100,000 hours. Plug a magnetic light plugs into the back of the radio. A 12-foot cord, so you can work on stuff. Now, every time you crank the radio, you get for 30 seconds. You get not only the radio I described, but you get light as well, a nice diffused white light. It's really neat. So you've got information and you've got light, and you're not dependent on the grid. You think about that. The price was $149.95 right now until they're gone, which is soon. They're $119.95, $119.95. It's the only place you can get a Baygen with a light. C. Crane Company. Call them at 1-800-522-8863. That's 1-800-522-8863.
+Stock market has not had a lot of good surprises for us lately, has it? Last couple of days, have you been watching it? We're down to what 10 to something now. October. Not a good psychological month for anybody in the market ever. Ever since the crash, I guess that these kinds of things haunt us, and I wonder if there's an economic reality to it, or whether, or whether it's just sort of a myth that has become reality. I'm not sure it's worth thinking about. The Baygen Freeplay Radio will account and help you through one of these uncertainties, because it doesn't require batteries, nor does it require being plugged into the wall. It's unique. It has a crank on the side. It's built like a tank. Was invented in Great Britain and manufactured in South Africa for third world countries that didn't have much power or sporadic power at best, because you don't need power. But here is where it's selling in the U.S. That's where it's selling. You turn the crank for 30 seconds, and this amazing device plays at a full room volume on AM, FM, and seven shortwave bands for 30 minutes. Think about it: 30 seconds of cranking, 30 minutes of playing. Moreover, it has a light, an LED array that'll last about 100,000 hours. Plug a magnetic light plugs into the back of the radio. A 12-foot cord, so you can work on stuff. Now, every time you crank the radio, you get for 30 seconds. You get not only the radio I described, but you get light as well, a nice diffused white light. It's really neat. So you've got information and you've got light, and you're not dependent on the grid. You think about that. The price was $149.95 right now until they're gone, which is soon. They're $119.95, $119.95. It's the only place you can get a Baygen with a light. C. Crane Company. Call them at 1-800-522-8863. That's 1-800-522-8863.
 
 All right, we've got a couple of more things to do here, and it's back to open lines. Stay right there. This is Glenn. Glenn is forty six and still uses the 1040 Easy form. So why is Glenn so popular? `Tickets.com`, a new website where Glenn gets great seats for sporting events and the hottest shows. With his personalized My Ticket web page, Glenn gets the latest on his favorite bands, teams and venues. `Tickets.com` emails updates so Glenn won't miss out. And when you've got tickets to a sold out show, everyone's your friend, or pretends to be. `Tickets.com`, log on. If prostate problems are a concern in your life, listen to Ron in Pennington, New Jersey. Ron writes, quote, Being well aware of the problems prostate medication can cause, I elected to try the Super Prostate Formula. Months later, my urologist checked me again. The results were my prostate gland decreased in size by approximately 10 percent, and my PSA dropped from 6.0 to 4.4. Close quote. Millions of men suffer from enlarged prostate symptoms like frequent bathroom trips, lowered sex drive. Dr. Toplinski's Super Prostate Formula contains natural ingredients clinically proven to reduce the size of the prostate and relieve the symptoms. This is your lucky day because right now you can buy two bottles of Super Prostate Formula and get a third free. Now that's a three-month supply for the price of two. So call Physicians' Choice right now at 1-800-472-5151. Guaranteed to work, or your money back. 1-800-472-5151. That's 1-800-472-5151. Buy two and get one free. Call now.
 
@@ -228,7 +228,7 @@ Yeah, something.
 Right.
 
 [00:33:38] Caller 2:  
-Yeah. All right. Okay, enjoy. You, my chart, still listening and passing the word around. Many do listen to you here in La Crosse.
+Yeah. All right. Okay, enjoy you much, Art. Still listening and passing the word around. Many do listen to you here in La Crosse.
 
 [00:33:45] Art Bell:  
 La Crosse, Wisconsin.
@@ -288,7 +288,7 @@ Because if I have one beer, I will continue on.
 I see.
 
 [00:34:32] Caller 2:  
-A little bit of a problem there.
+See, a little bit of a problem there.
 
 [00:34:34] Art Bell:  
 I fully understand, and now I know you've got this lady dialing like crazy up north. All right,
@@ -1523,7 +1523,7 @@ Right.
 Here's the alien. I take the alien emerged from the ship, or it was just there.
 
 [02:02:04] Ellen Crystall:  
-Well, what had happened is I made. First of all my friends thought I was going to be abducted because I was. I wanted to call myself this experiment. I didn't know what else to do because we're always trying to provoke reactions. So everybody thought I would be abducted, and I figured, no, no, no.
+Well, what had happened is I made. First of all, all my friends thought I was going to be abducted because I was. I wanted to call myself this experiment. I didn't know what else to do because we're always trying to provoke reactions. So everybody thought I would be abducted, and I figured, no, no, no.
 
 [02:02:21] Art Bell:  
 Did you want to be abducted?
@@ -1601,7 +1601,7 @@ And I'm looking around, and I happen to turn around. I see a craft fully lit go 
 Right.
 
 [02:04:52] Ellen Crystall:  
-Now, this was my one stipulation. Some think, you know, they're already calling my bluff. So I thought about it for a while, and I mean, it's pitch black. Anybody that knows the country at night knows how dark it is.
+Now, this was my one stipulation. So I'm thinking, you know, they're already calling my bluff. So I thought about it for a while, and I mean, it's pitch black. Anybody that knows the country at night knows how dark it is.
 
 [02:05:08] Art Bell:  
 Very dark.
@@ -1679,7 +1679,7 @@ So, I'm trying to go, and nothing's coming out. And the thing is, is standing th
 Oh.
 
 [02:09:25] Ellen Crystall:  
-That this isn't like pincher toys now, or you know, this isn't a child on a playground. I mean, I just got this awesome feeling of power, and I said.
+That this isn't like Tinker Toys now, or you know, this isn't a child on a playground. I mean, I just got this awesome feeling of power, and I said.
 
 [02:09:35] Art Bell:  
 You mean just generally power, or power over it?
@@ -1835,7 +1835,7 @@ And yeah, and so do my colleagues.
 That's all right. But again, the question is, what do you think they want?
 
 [02:14:44] Ellen Crystall:  
-I think in these hot spots, a lot of the hot spots, they built something underground.
+I think in these hot spots, a lot of the hot spots, they've built something underground.
 
 [02:14:49] Art Bell:  
 Oh.
@@ -2138,7 +2138,7 @@ Well, not always, not always.
 Roswell and there's some other.
 
 [02:41:59] Ellen Crystall:  
-Well, was only one. You know, there are about three hundred crashes since Roswell.
+Well, Roswell was only one. You know, there are about three hundred crashes since Roswell.
 
 [02:42:06] Art Bell:  
 Three hundred crashes.
