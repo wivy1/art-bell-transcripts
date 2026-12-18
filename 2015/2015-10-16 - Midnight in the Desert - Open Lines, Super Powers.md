@@ -18,7 +18,7 @@ All right, a little bit of news, and that's all there is. A little bit of news. 
 
 Regarding the chilling message that I played last night, remember that the coded message, it was chilling too. I said it came from a SAC frequency, and sure enough, it did. I got this anonymous response today from somebody who obviously knows what it was, and it reads: "Dear Art, very nice EAM or emergency action message you played for us last night. If it had been an actual emergency, we would not have seen the sun today, nor drank coffee above ground. The EAMs are uncommon, but other instances have been recorded that follow the same format as the ones you played. The phone tones at the end, number sign and nine, were unique. EAMs best received upper sideband 40.724 megahertz, 6.739 megahertz, 8.992 megahertz, and 11.175 megahertz." That's where we got that one, or that's where somebody on Reddit got that one. Boy. It is chilling to listen to too. I mean, if it was the real thing, you know, all-out nuclear, whatever. That's what that's kind of thing that you would hear, just exactly like that. So it's we caught a pretty rare one actually. All right, so that's kind of the story for tonight. Again, all the phone lines are now full. Everything is going full tilt boogie already. So I have no idea what awaits. But on open lines nights, I just try to have fun. So anything you've got that's good, you're going to want to phone in. You've got the numbers, so let's rock, shall we? Friday night, open lines, anything goes. Bring it on. I think I'm ready. I'm Art Bell, and this is Midnight in the Desert.
 
-[00:15:44] Ross Mitchell:  
+[00:15:44] Ross Mitchell (recording):  
 Taking you from today into tomorrow. This is Midnight in the Desert with Art Bell. To call the show. Dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:15:58] Art Bell:  
@@ -264,7 +264,7 @@ No. For the first time in history, men will finally be able to read Playboy whil
 [00:25:56] Art Bell:  
 Well, I did hear it with sales. Right. If you want to hold on, I'll come back to you after the break. This is Midnight in the Desert.
 
-[00:26:38] Ross Mitchell:  
+[00:26:38] Ross Mitchell (recording):  
 Wanna take a ride? Your conductor Art Bell will punch your ticket when you call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:26:45] Art Bell:  
@@ -594,7 +594,7 @@ Yeah, that's what some people fear. Anyway, I was thinking it would be great to 
 [00:44:40] Art Bell:  
 You mean literally that we all? Well, okay. Thank you very much for the call, and I'll consider it. How might that occur? How might our society devolve, or, depending on your point of view, I guess, evolve into a technological singularity? For all I know, we're not all that far away from it right now. The smartest person I know is Google, and I use her all the time. You notice I give it the feminine reference. Google is awesome. What is there that you can ask Google that she cannot answer? Nothing. She knows it all. Virtually knows it all. I think it's cool. I love Google. Whatever it is, I turn to Google. Sounds like an ad, doesn't it? I'm Art Bell. This is Midnight in the Desert, and yeah, I like this song.
 
-[00:46:08] Ross Mitchell:  
+[00:46:08] Ross Mitchell (recording):  
 Wanna take a ride? Exclusively on the Dark Matter Digital Network. This is Midnight in the Desert with your host Art Bell. To call Art, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:46:23] Art Bell:  
@@ -1224,7 +1224,7 @@ Okay,
 [01:15:07] Art Bell:  
 You got it, buddy. Later. Remember, email your stories to `artbell@knye.com` and put your phone number there.
 
-[01:15:40] Ross Mitchell:  
+[01:15:40] Ross Mitchell (recording):  
 Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA? Well, you know. To call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:15:54] Art Bell:  
@@ -1632,7 +1632,7 @@ And it will actually make me nauseous. And like one time, I was taking some clas
 [01:33:07] Art Bell:  
 No, I don't think it takes super smell to get that one. Listen, I want to make a suggestion to some of you. There is, I live out here in an area where, to be frank, cell phone coverage is virtually non-existent. I live sort of down a hill from the bad area, anyway. AT&T, which is happens to be my provider, just started something that is really cool, and this is yet another way for some of you to sound really, really good when you call. So here it is, AT&T has just rolled out what they call Wi-Fi calling, and if you're in a bad cell area, oh man, give it a try. Whatever, there are other cell services that do this, but Wi-Fi calling is about 5,000% better than normal cell phone calling from a quality point of view, or even a reliability point of view. If you happen to live in a very bad area, what I would say is, if you've got AT&T and an iPhone or something like that, check into it because Wi-Fi calling can sound every bit as good as Skype. It's that much better. It's kind of worth giving a try. So, I think nationwide Wi-Fi calling has simply just been rolled out by AT&T. And you might want to give it a try, and then you know, call a friend or something and say, "How do I sound?" And oh my, you're going to sound a lot better. So, something to play with. Wi-Fi calling. T-Mobile, I think, also does it, and others are on the way. And it sounds really, really good.
 
-[01:35:28] Asia Bell:  
+[01:35:28] Asia Bell (recording):  
 Hi, I'm Asia Bell, and it's very late, so I'm sleeping now. But you're awake, so call my daddy because he's awake too. The number is 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:35:48] Art Bell:  
@@ -2220,7 +2220,7 @@ Maybe.
 [02:03:32] Art Bell:  
 All right, hold on, sir. We're at a break. I don't get too many walk the plank stories, so we'll hold over this one. What a way to die! You walked the plank. Normally, they would tie your hands behind your back and maybe a little sack of something, sand or stones or something. So you go straight down. I mean, otherwise, you swim. I'm Art Bell, and this is Midnight in the Desert.
 
-[02:04:27] Ross Mitchell:  
+[02:04:27] Ross Mitchell (recording):  
 Want to take a ride? From the High Desert and the great American Southwest. This is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [02:04:45] Art Bell:  
