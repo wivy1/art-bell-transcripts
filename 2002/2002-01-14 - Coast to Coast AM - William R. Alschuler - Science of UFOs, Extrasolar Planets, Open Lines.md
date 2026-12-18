@@ -1848,7 +1848,7 @@ About radio contact.
 The second question is shorter than the first.
 
 [02:12:25] Art Bell:  
-Yeah. So let's try the first. SETI@home, of course, is number crunching on everybody's personal sat or computer to help SETI out.
+Yeah. So let's try the first. SETI@home, of course, is number crunching on everybody's personal computer to help SETI out.
 
 [02:12:34] William R. Alschuler:  
 Right. And anybody can participate as long as you've got a handy PC. You go find SETI@home on the internet, which is actually spelled out SETI and then A-T-H-O-M-E dot S-S-L dot Berkeley dot edu, and it sends you when you sign up a routine which looks like a screensaver, but hidden behind that is a number cruncher which will acquire periodically a batch of information taken from the radio telescope somewhere in the world which was running to do an astronomical project, but for which the data was swiped for this project and cataloged on big storage capacity disks at Berkeley and sent out for processing using the sophisticated number cruncher and when it gets through doing the batch that you've been sent, it gives the results both to you on the screensaver and sends them back to Berkeley. And it basically does this whenever you leave your machine on, but you're not using it.
