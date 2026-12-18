@@ -293,7 +293,7 @@ Not a lot.
 No. So I -
 
 [00:20:53] Art Bell:  
-Mostly I go through Chicago. Chicago is the kind of place that you know you land at O'Hare and then you take off from O'Hare and you go wow that Chicago under that mess there,
+Mostly I go through Chicago. Chicago is the kind of place that you know you land at O'Hare and then you take off from O'Hare and you go, wow, that's Chicago under that mess there,
 
 [00:21:01] Caller 5:  
 Absolutely. Yeah. So I, I came up with a gift for you,
