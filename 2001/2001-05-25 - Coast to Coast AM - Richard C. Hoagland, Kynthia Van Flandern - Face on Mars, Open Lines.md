@@ -596,22 +596,22 @@ We have been grappling most of the evening, you know, with getting a movie to wo
 Right.
 
 [00:51:30] Richard C. Hoagland:  
-Which you created from the.
+Which you created from the...
 
 [00:51:32] Kynthia:  
-With Red Taurus, by the way. Red Taurus is a big hand in this.
+With Fred Torres, by the way. Fred Torres is a big hand in this.
 
 [00:51:35] Richard C. Hoagland:  
-At Insight Media, and what I like people to do is to click on that link, and send Art a fast blast to see if you can get the movie to work, because
+At Insight Media. And what I'd like people to do is to click on that link, and send Art a Fast Blast to see if you can get the movie to work, because...
 
 [00:51:45] Art Bell:  
-Yeah, new face comparison movie, 2.6 megabytes. It says, click on that.
+Yeah, "New Face Comparison Movie, 2.6 megabytes," it says. Click on that.
 
 [00:51:50] Kynthia:  
-I noticed that on Internet Explorer it works for me. On Netscape, for some reason, it isn't working, and it did work an hour ago. It works
+I noticed that on Internet Explorer it works for me. On Netscape, for some reason, it isn't working, and it did work an hour ago.
 
 [00:51:57] Richard C. Hoagland:  
-On my computer with Explorer.
+It works on my computer with Explorer.
 
 [00:52:00] Art Bell:  
 All right.
@@ -626,7 +626,7 @@ No, I am not Netscape.
 All right.
 
 [00:52:04] Richard C. Hoagland:  
-If you click on that and look at it, you will see a series of dissolves where Kynthia and Fred have registered the face, the lion, the pharaoh image, and made them all superimposed. So you go from one to the other, and you can look at features that are very very intrinsically similar in the same positions where they would be if this is the work of art that we are contending it is, that has a duality, which is identical to the Mayan and Olmec and other indigenous culture imagery that George Haas brought to my attention five years ago. Art, you know, you talk about science. The science of anthropology is to put the data points together. What we're finding is that these ancient Central American cultures, for some reason, chose to exhibit their art, their symbology, in a way that I am saying is identical to what we see on Mars. And I want to take one step further, because this gets into another investigation that we're all quietly working on, which is the Paulina Zelitsky Atlantis thing. You know, half a mile down somewhere off Cuba.
+If you click on that and look at it, you will see a series of dissolves where Kynthia and Fred have registered the face, the lion, the pharaoh image, and made them all superimposed. So you go from one to the other, and you can look at features that are very, very intrinsically similar in the same positions where they would be if this is the work of art that we are contending it is, that has a duality, which is identical to the Mayan and Olmec and other indigenous culture imagery that George Haas brought to my attention five years ago. Art, you know, you talk about science. The science of anthropology is to put the data points together. What we're finding is that these ancient Central American cultures, for some reason, chose to exhibit their art, their symbology, in a way that I am saying is identical to what we see on Mars. And I want to take one step further, because this gets into another investigation that we're all quietly working on, which is the Paulina Zelitsky Atlantis thing. You know, half a mile down somewhere off Cuba.
 
 [00:53:16] Art Bell:  
 Yes.
