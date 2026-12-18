@@ -1134,7 +1134,10 @@ Oh, okay. No, well, okay. Let's take your first question. Okay, the thing is tha
 Professor, we're out of time.
 
 [02:38:31] Ronald Mallett:  
-What out of time?
+What?
+
+[02:38:32] Art Bell:  
+Out of time.
 
 [02:38:33] Art Bell:  
 What a wonderful program this has been. Guarantee we'll do it again. Your book is Time Traveler. It's just hitting the shelves. Although we talked to somebody who's already got it. So anybody who was fascinated with tonight's program should immediately go out and buy your book, Time Traveler. Professor, I just cannot thank you enough for finally being here with me tonight.
