@@ -1333,7 +1333,7 @@ No, but with certain stipulations, the stipulation would be as long as the hospi
 [01:45:33] Art Bell:  
 No, I know, but okay. Listen, I've got a break here. Can you hold on through the break and we'll hash this out? All right. Stay right there. I'm Art Bell. This is Coast to Coast AM. Where we talk about strange things.
 
-[01:47:17] Ross Mitchell:  
+[01:47:17] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:47:54] Art Bell:  
@@ -2491,7 +2491,7 @@ Well, I'm in the process of getting one. I'll have one soon. In fact, I'm workin
 [02:47:15] Art Bell:  
 Well, you'll be lucky to get it soon enough to see our whirlpool. But I suggest you take a look. It's `artbell.com`. That's the best way to say it. `artbell.com`. Take a look at that thing. I'd like to talk to some of you who have actually seen the whirlpool. Then we could talk intelligently about it because I think it's impossible myself.
 
-[02:49:00] Ross Mitchell:  
+[02:49:00] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:49:37] Art Bell:  
