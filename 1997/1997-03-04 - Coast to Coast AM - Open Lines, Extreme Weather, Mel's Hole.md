@@ -608,13 +608,13 @@ You're talking about Loihi.
 Loihi.
 
 [00:31:57] Caller 8:  
-Yeah. The vowels in Hawaiian are exactly the same as Spanish. A,
+Yeah. The vowels in Hawaiian are exactly the same as in Spanish. A,
 
 [00:32:01] Art Bell:  
 E, U, I, O. Loihi.
 
 [00:32:03] Caller 8:  
-So Hilo would be H-I-L-O. It would be Hilo, Hilo.
+So Hilo would be H-I-L-O. It wouldn't be Hilo, Hilo.
 
 [00:32:08] Art Bell:  
 Loihi. Oh, that's cool. All right. So that's going to be the new Hawaiian island when it breaks water.
@@ -764,7 +764,7 @@ Oh.
 Oh yeah.
 
 [00:36:29] Caller 9 (James):  
-Not surprised. I do enjoy your show. Sometimes I'm asleep when it comes on because of my schedule. But I do enjoy it when I can listen to it. What I was calling about is, in regards to truck driving, is that there seems to be some spots. Like I drive all around the U.S. and we drive up into Canada, up into Ontario, Quebec. There seems to be some spots in the states where, like, for lack of a better phrasing for it, time seems to pass a bit faster.
+I'm not surprised. I do enjoy your show. Sometimes I'm asleep when it comes on because of my schedule. But I do enjoy it when I can listen to it. What I was calling about is, in regards to truck driving, is that there seems to be some spots. Like I drive all around the U.S. and I drive up into Canada, up into Ontario, Quebec. There seems to be some spots in the states where, like, for lack of a better phrasing for it, time seems to pass a bit faster.
 
 [00:37:01] Art Bell:  
 Really.
@@ -998,7 +998,7 @@ This guy called in. His name is Mark McCandlish.
 Oh, from Mark McCandlish. All right, thank you. Yes, we've had Mark on as a guest, but I have never seen a list that would allow you. I talked to Mark about this as a matter of fact. That would allow you to invest in the Aurora. I've heard this from Mark and from others, but I have never heard the government admit anywhere that the Aurora even exists. So I would very much like to see that paper. It may exist. It may. East of the Rockies, you're on the air. Hi.
 
 [00:48:42] Caller 13:  
-Hi, Art. Any of that song radio that guy in North Dakota on I ninety four is listening to is probably that Peter Frampton song. Goes on for like ten or fifteen minutes. That's why we're fifteen twenty miles. And also since you got so many truckers out there, you should have a trucker telephone line. It's really hard to get you sitting here
+Hi, Art. Hey, that song on the radio that guy in North Dakota on I ninety four is listening to is probably that Peter Frampton song. It goes on for like ten or fifteen minutes. That's why we're fifteen twenty miles. And also since you've got so many truckers out there, you should have a trucker cell phone. It's really hard to get you sitting here
 
 [00:49:05] Art Bell:  
 Hitting. I know, I know, I know. But if you've got a good redial, you can sit there punching that like everybody else.
@@ -1009,31 +1009,31 @@ Yeah, it's true, I suppose. But anyway, we probably listen to that song. Somebod
 [00:49:18] Art Bell:  
 Thank you very much. A very long song. There was a trucker who called and said that there are some parts of the country where, as a trucker, he feels he moves through these very quickly, covering many miles, and documents it by talking about a song on the radio. And it was kind of weird, but you know, you never know. West of the Rockies, you're on the air. Hi.
 
-[00:49:47] Caller 14 (Dave):  
+[00:49:47] Caller 14 (Steve):  
 Hello, Art. How you doing?
 
 [00:49:48] Art Bell:  
 All right.
 
-[00:49:49] Caller 14 (Dave):  
-This is Dave in Grand Junction, Colorado.
+[00:49:49] Caller 14 (Steve):  
+This is Steve in Grand Junction, Colorado.
 
 [00:49:50] Art Bell:  
 Yes, sir.
 
-[00:49:51] Caller 14 (Dave):  
+[00:49:51] Caller 14 (Steve):  
 I was wanting to ask you if you joke about the cloning of sheep.
 
 [00:49:59] Art Bell:  
 Is it a clean joke?
 
-[00:50:01] Caller 14 (Dave):  
+[00:50:01] Caller 14 (Steve):  
 Yes, indeed. Made for everyone.
 
 [00:50:04] Art Bell:  
 I'm listening.
 
-[00:50:06] Caller 14 (Dave):  
+[00:50:06] Caller 14 (Steve):  
 This guy, friend of mine, told me after he heard about it, couldn't get to sleep the night before. He kept counting. Sheep one, one, one.
 
 [00:50:21] Art Bell:  
@@ -1094,7 +1094,7 @@ How you doing?
 Fine.
 
 [00:52:25] Caller 16 (Mark):  
-The gentleman called in about the the basketball-sized rock in the swimming pool. That's about the size of the rock to hit Windfall, Arizona.
+The gentleman called in about the the basketball-sized rock in the swimming pool. That's about the size of the rock that hit Windfall, Arizona.
 
 [00:52:35] Art Bell:  
 So, so in other words, his swimming. But well, of course, when he got to the business about trading it for the Tickle Me Elmo doll, it was obvious that he was, you know, had rocks in other places than his pool.
