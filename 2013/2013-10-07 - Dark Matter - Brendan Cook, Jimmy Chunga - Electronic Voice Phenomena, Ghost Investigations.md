@@ -4,7 +4,7 @@
 **Guests:** Brendan Cook, Jimmy Chunga  
 **Topics:** Electronic Voice Phenomena, Ghost Investigations  
 
-[00:01:31] Ross Mitchell:  
+[00:01:31] Ross Mitchell (recording):  
 Want to take a ride? From the high desert and the Great American Southwest, exclusively on SiriusXM Radio. This is Dark Matter with your host Art Bell. Now here's Art.
 
 [00:01:47] Art Bell:  
@@ -13,7 +13,7 @@ Extra Terrestrial Radio, actually. Hey there, everybody. It's another Monday, an
 [00:14:11] Art Bell:  
 Anyway, I don't want to dwell on it, and if I do have to do that, why I'm sure that Sirius XM can, you know, I've got a got the ability to do a show from the Philippines. I would hope I wouldn't have to do that. So anyway, I wanted to cover that with you. I know it sounds crazy, but look into it. And we're going to look into a guest on the subject of what would come with a default. As I said, I don't dwell on politics, but this is of a such it's of such a very serious nature that I thought I'd bring it up. All right, on with the show, as it says. A lot of people, a lot of you that I've talked to, who have had trouble, you know, and thinking that it's SiriusXM dropping out. Well, guess what? In a lot of cases, because I know, because I've called people, you know, they email me. Oh, Art, it's just no good. It keeps dropping out. Well, guess what? About well, better than 50% of the time, it's turned out that the reason people are having dropouts is because their internet is too weak, their Wi-Fi signal is too weak, and so you get dropouts. It's dependent on that Wi-Fi signal, right? Well, if you would like to boost your Wi-Fi signal. I've got it right here. The Super USB Wi-Fi Antenna 3. This thing kicks butt. It's like a little wand with a couple of suction cups on each end, a 15 foot cord. All the electronics, by the way, are in the wand. A 15 foot cord and a USB plug on the end. So all you do is plug this baby into your computer. You've got a 15 foot cord. Suction cup it to a window. And when you check, you're going to be seeing Wi-Fi signals that are coming from far, far away. And you're gonna go, oh my goodness! And if you're lucky, you can lock on to one of them. Now, if you're a trucker, there isn't anything better in the world. You pull into a truck stop or something, suction cup it to the window, put it to your computer, and you'll be seeing Wi-Fi signals emanating from all over the place-coffee houses and who knows who, you know, houses and businesses - and you're gonna be in business for Wi-Fi. And of course, if you just have a weak Wi-Fi signal, this is gonna lock you in. So, what can I tell you? It is $99.95, and it's worth every penny. Call C. Crane right now and get one on the way. The number is 800-522-8863. Once again, and operators are sitting around right now waiting for you to call. You know, trust me on this. As everything I sell from C. Crane, it's good stuff. 800-522-8863. The C. Crane Company. I'm Art Bell and this is Dark Matter.
 
-[00:19:29] Ross Mitchell:  
+[00:19:29] Ross Mitchell (recording):  
 It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [00:20:00] Art Bell:  
@@ -445,7 +445,7 @@ Yeah.
 [00:44:07] Art Bell:  
 I guess here comes a question. Well, you know what? I have to take a break. You guys relax for a moment, and we'll be right back to you. We're going to be playing these cuts for you shortly, and I do warn you, these really are scary, seriously scary things. But that's what we do. It's called Dark Matter. I'm Art Bell.
 
-[00:46:26] Ross Mitchell:  
+[00:46:26] Ross Mitchell (recording):  
 From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [00:46:38] Art Bell:  
@@ -837,7 +837,7 @@ Yeah, it's not exactly the ball crawl at McDonald's, you know.
 [01:11:05] Art Bell:  
 Oh, you can talk light about that. All right, hang loose, guys. We're going to take a break here. I was pretty sure it said you need to hang me, now that isn't what I wanted to hear because, well, who wants to hear that? But that's what I heard. This is Dark Matter.
 
-[01:13:12] Ross Mitchell:  
+[01:13:12] Ross Mitchell (recording):  
 Space, the new frontier for Art Bell's Dark Matter. To call the show, please dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:13:21] Art Bell:  
@@ -1232,7 +1232,7 @@ That's pretty grim.
 [01:35:38] Art Bell:  
 Here it is again. Ah, you know, if I was in an 18-wheeler in the middle of the night driving across the country and I heard that, I would be a mess, an absolute mess. Gentlemen, hold on. EVP, the G I S are here tonight.
 
-[01:37:33] Ross Mitchell:  
+[01:37:33] Ross Mitchell (recording):  
 Dark Matter, much like Sirius XM, is all around you. To beam up with us, please dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:37:44] Art Bell:  
@@ -2018,7 +2018,7 @@ Can you tell us what it's like where you're at?
 [02:16:43] Art Bell:  
 All right. I didn't eat today. I think I'm overtime for a break here, so let me do that. You're listening to Dark Matter and Voices from the Other Side. Clearly, I believe that.
 
-[02:19:27] Ross Mitchell:  
+[02:19:27] Ross Mitchell (recording):  
 Wanna take a ride? To call Dark Matter with Art Bell and be part of the Sirius XM's VLS, very large signal. Please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:19:42] Art Bell:  
@@ -2246,7 +2246,7 @@ This isn't looped. We didn't. And I want everybody to take a moment and lock tha
 [02:33:07] Art Bell:  
 All right, remember that little voice there. I need to take a break. More ways than one. I had a cigarette. I was still smoking. I light up about now. This is Dark Matter, exclusively on Sirius XM Radio.
 
-[02:35:14] Ross Mitchell:  
+[02:35:14] Ross Mitchell (recording):  
 To be part of Dark Matter this night, please direct your finger digits to dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:35:43] Art Bell:  
@@ -2408,7 +2408,7 @@ How old are you?
 [02:47:52] Art Bell:  
 All right, there you've got it. We're gonna go to the phones. So 855-REAL-UFO. Come get it.
 
-[02:49:39] Ross Mitchell:  
+[02:49:39] Ross Mitchell (recording):  
 You're listening to Dark Matter with Art Bell. For you to really matter, please dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:49:49] Art Bell:  
@@ -2929,7 +2929,7 @@ Know, it's very interesting that a lot of those audible EVPs that you can hear w
 [03:20:32] Art Bell:  
 Okay, gotcha. Hold it right there. We've got a final break and then more questions and what a show. GIS on Dark Matter. Sirius XM in action.
 
-[03:22:17] Ross Mitchell:  
+[03:22:17] Ross Mitchell (recording):  
 It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [03:22:29] Art Bell:  
