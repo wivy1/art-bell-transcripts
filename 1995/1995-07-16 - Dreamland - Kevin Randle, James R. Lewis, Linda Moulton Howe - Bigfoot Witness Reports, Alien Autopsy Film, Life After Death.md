@@ -871,7 +871,7 @@ In the contemporary angel literature, that that boundary gets not just confused,
 Does this mean I might get wings? I mean, I've always said I kind of always envisioned. I like the wing part of it, but
 
 [01:05:29] James R. Lewis:  
-Well, I don't know. I mean, I think the wings are symbolic, symbolic of the of power and and spiritual flight and all of that. I don't think that that meant to be taken quite so literally.
+Well, I don't know. I mean, I think the wings are symbolic, symbolic of the of power and and spiritual flight and all of that. I don't think that that's meant to be taken quite so literally.
 
 [01:05:41] Art Bell:  
 I see. Let's take a couple of calls for the fun of it. See what's going on here. East of the Rockies, you're on the air with Doctor Lewis. Where are you calling from, please? Yes, it is. Where are you calling from?
@@ -924,7 +924,7 @@ That supposedly our bodies exude a certain energy, and that people or entities o
 Do you believe you have documented evidence of that?
 
 [01:08:36] James R. Lewis:  
-Well, I think that enough people have seen apparitions and enough credible people have seen apparitions that I tend to give credence. I mean, I what what can I say? I I have all this background in academia, but basically, I'm a believer. I mean, I I mean, I I mean, I have a skeptical training as a skeptical scholar, but
+Well, I think that enough people have seen apparitions and enough credible people have seen apparitions that I tend to give it credence. I mean, I what what can I say? I I have all this background in academia, but basically, I'm a believer. I mean, I I mean, I I mean, I have a skeptical training as a skeptical scholar, but
 
 [01:09:02] Art Bell:  
 As it should be,
@@ -1295,7 +1295,7 @@ Well, I'm still here.
 Probably not the easiest two and a half hours you've ever done.
 
 [01:35:36] James R. Lewis:  
-Oh, no, you're a- you're- you're a very good interviewer. I've, I've, I've been on radio programs where I'm discussing the cult issue because I don't believe the cult brainwash people, and I get in arguments, and those kind of shows are much more draining.
+Oh, no, you're a- you're- you're a very good interviewer. I've, I've, I've been on radio programs where I'm discussing the cult issue because I don't believe that cults brainwash people, and I get in arguments, and those kind of shows are much more draining.
 
 [01:35:52] Art Bell:  
 Uh-huh. All right, west of the Rockies, you're on the air with Dr. Lewis.
