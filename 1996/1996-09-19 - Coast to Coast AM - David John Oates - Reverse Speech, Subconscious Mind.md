@@ -8,7 +8,7 @@
 From the high desert in the great American Southwest. I bid you all good evening, good morning, as the case may be in your time zone of all these many stretching from the Hawaiian and Tahitian Islands in the west, on east across this great land to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole. And thanks to our good friends in Dallas at Audionet, worldwide on the internet. Good morning, everybody. I'm Art Bell. This is Coast to Coast AM. And as usual, we're about to do the unusual. I've got a different kind of guest for you this morning, surprise guest. His name is David John Oates, and I'll tell you all about Mr. Oates and what he studies, which is reverse speech, not backmasking, but reverse speech, and we'll delineate the difference here in a moment. And you will hear examples of it by the likes of O.J. Simpson, Bob Dole, Bill Clinton, and others. It'll be interesting. He's got examples. I've heard them. And we'll get to all that and John in a moment.
 
 [00:04:20] Art Bell:  
-All right, a very brief bio on David John Oates. He is Australian-born, an Australian native, so he's got an accent, An Aussie, David John Oates, is founder and developer of Reverse Speech Technologies, and has been reversing, researching, reversing, I guess reversing, researching reverse speech full time for the past 13 years. He proposes a theory that language is twofold. This is very interesting. Forward and backward. By analyzing speech played in reverse, newly discovered voices from the unconscious may easily be heard by a trained ear, and frankly, an untrained ear. David's next training course in reverse speech begins in January of '97 at San Diego County, and will meet one week, weekend, a month-that is-for a year following that. Now, we will give out an 800 number for you as the program goes on, but we're going to begin by asking David a couple of questions about what reverse speech is. David himself has a speech impediment; he, on occasion, stutters. And I spoke to him. You know, I did a pre-interview earlier in the day, and I thought this was a fascinating thing, and is indeed. And I think that David's own speech impediment led him into study of speech, which then, well, we'll let him tell you how that happened. David, welcome to the program.
+All right, a very brief bio on David John Oates. He is Australian-born, an Australian native, so he's got an accent, An Aussie, David John Oates, is founder and developer of Reverse Speech Technologies, and has been reversing, researching, reversing, I guess reversing, researching reverse speech full time for the past 13 years. He proposes a theory that language is twofold. This is very interesting. Forward and backward. By analyzing speech played in reverse, newly discovered voices from the unconscious may easily be heard by a trained ear, and frankly, an untrained ear. David's next training course in reverse speech begins in January of '97 at San Diego County, and will meet one week, weekend, a month-that is-for a year following that. Now, we will give out an 800 number for you as the program goes on, but we're going to begin by asking David a couple of questions about what reverse speech is. David himself has a speech impediment; he, on occasion, stutters. And I spoke to him. You know, I did a pre-interview earlier in the day, and I thought this was a fascinating thing. It is indeed. And I think that David's own speech impediment led him into study of speech, which then, well, we'll let him tell you how that happened. David, welcome to the program.
 
 [00:06:11] David John Oates:  
 Thank you very much for having me, Art. I really appreciate it.
@@ -53,7 +53,7 @@ Oh yeah. Well, I've been quiet now for several for several years. You know, I've
 Well, one of the days the the sun cycle is going to improve, and it's going to be worth doing that.
 
 [00:08:06] David John Oates:  
-Yeah, I hope so. I've been I've been out of touch for quite some time. So you know, so I've got a fairly good ear sounds, and you know, and I've been pulling out faint sounds out of the static for many, many years. And when I started to hear these things in the verse, they had a real genuine ring to them. You know, I the first thing I looked for was superimposed soundtracks. I mean, that's obviously the first thing you're going to check.
+Yeah, I hope so. I've been I've been out of touch for quite some time. So you know, so I've got a fairly good ear tuned to sounds, and you know, and I've been pulling out faint sounds out of the static for many, many years. And when I started to hear these things in the verse, they had a real genuine ring to them. You know, I the first thing I looked for was superimposed soundtracks. I mean, that's obviously the first thing you're going to check.
 
 [00:08:34] Art Bell:  
 Sure.
@@ -245,7 +245,7 @@ Okay. Well, actually, I just cued up a famous soundbite. I actually moved on to 
 Neil Armstrong.
 
 [00:18:57] David John Oates:  
-Neil Armstrong walking on the moon. Oh, son! Sorry, my computer just glitched for one second.
+Neil Armstrong walking on the moon. Oops, I'm sorry, my computer just glitched for one second.
 
 [00:19:03] Art Bell:  
 All right.
@@ -320,7 +320,7 @@ I understand, David. Hold tight. David John Oates is my guest. Reverse speech is
 Well, this certainly is fascinating. David John Oates is my guest. The subject is one you probably haven't heard about before: reverse speech. I mean, if we don't do it, who will? More in a moment. This is amazing stuff. And David, I know you're listening on the line. Get that Armstrong thing out again. I've got to hear that again. That was incredible.
 
 [00:23:42] Art Bell:  
-Back to my most fascinating guest, David John Oates believes reverse speech is in fact a message from the unconscious, our unconscious minds. That if we are lying, the truth is revealed in reverse speech. If we tell the truth, the truth is confirmed in reverse speech, and there's every reason to believe that that's a pretty good theory. That our subconscious minds drive what we say, and in both directions. And there have been a couple pretty good examples. And David, if you wouldn't mind, I was so impressed with that Neil Armstrong thing. Would you play it forward, then reverse again one more time, please?
+Back to my most fascinating guest, David John Oates believes reverse speech is in fact a message from the unconscious, our unconscious minds. That if we are lying, the truth is revealed in reverse speech. If we tell the truth, the truth is confirmed in reverse speech, and there's every reason to believe that that's a pretty good theory. That our subconscious minds drive what we say, and in both directions. And there have been a couple of pretty good examples. And David, if you wouldn't mind, I was so impressed with that Neil Armstrong thing. Would you play it forward, then reverse again one more time, please?
 
 [00:24:29] David John Oates:  
 Sure. Here it is forward, coming up. Now.
@@ -1658,7 +1658,7 @@ Yes,
 You've been a blessing.
 
 [01:53:39] Art Bell:  
-Thank you very much. Glad to help out. Yeah, I've had some insomnia problems myself from time to time. Maybe because of the hours that I work, I don't know. I sleep in split shifts, and that's probably not good. You know, you know how I got started with that. I used to sleep solidly during the day, and you know who I have to thank for that? O.J. Simpson. Because I had to see that trial, I was hooked on it, and so I would sleep early in the morning, get up, watch the trial. That generally would start around ten, sometimes eleven or twelve. They would delay it endlessly, and I would watch the trial during the day and then go back sleep at night. And I got into that habit, and I am still not out of it. East of the Rockies, you're on the air. Hi.
+Thank you very much. Glad to help out. Yeah, I've had some insomnia problems myself from time to time. Maybe because of the hours that I work, I don't know. I sleep in split shifts, and that's probably not good. You know, you know how I got started with that. I used to sleep solidly during the day, and you know who I have to thank for that? O.J. Simpson. Because I had to see that trial, I was hooked on it, and so I would sleep early in the morning, get up, watch the trial. That generally would start around ten, sometimes eleven or twelve. They would delay it endlessly, and I would watch the trial during the day and then go back to sleep at night. And I got into that habit, and I am still not out of it. East of the Rockies, you're on the air. Hi.
 
 [01:54:26] Caller 4:  
 Hello. How's it going?
@@ -1970,7 +1970,7 @@ Yeah, but the problem is, is they don't carry you until I think it's two o'clock
 That is correct.
 
 [02:05:45] Caller 8 (George):  
-Three hours of your show I missed. I didn't get to hear that gentleman talking about reverse speech.
+Three hours of your show I missed. I didn't even get to hear that gentleman talking about reverse speech.
 
 [02:05:50] Art Bell:  
 I know, and it was an absolutely awesome, awesome program. Now that maybe they carry more of it on the weekend, we'll have to find out. In the meantime, it was such an unusual, interesting interview that maybe I'll figure a way to carry it one of these nights later in the show, so you can. In the meantime, you guys call CHED if you want to hear more of the program.
@@ -2492,7 +2492,7 @@ A couple things. The reverse speech stuff was fascinating.
 Oh, yes, it was.
 
 [02:35:06] Caller 15 (Matt):  
-I was kind of got into listening a little bit of you know back when the big rock music scare and all the satanic stuff.
+I was kind of got into listening to a little bit of you know back when the big rock music scare and all the satanic stuff.
 
 [02:35:12] Art Bell:  
 The masking, yes.
@@ -2795,7 +2795,7 @@ Interesting.
 And then one other comment about the reverse speech when I think it was a fax. They said, "Did he ever study animals?" Yes. I have a parrot that talks, and since he said that the reverse speech was in metaphors, didn't he say that?
 
 [02:51:56] Art Bell:  
-Yes, he did. Well, sometimes it is in metaphors. Sometimes it's quite clear, and we heard examples of both. You want to record your parrot?
+Yes, he did. Well, sometimes it is in metaphors. Sometimes it's quite clear, and we heard examples of both. You ought to record your parrot.
 
 [02:52:02] Caller 19 (Jane):  
 Yeah, that'd be fun.
