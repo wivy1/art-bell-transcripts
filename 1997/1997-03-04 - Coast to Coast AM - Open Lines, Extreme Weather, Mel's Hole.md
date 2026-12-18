@@ -3927,7 +3927,7 @@ Well, you're wonderful, Art, and thanks for your, your keeping me awake all nigh
 [02:47:32] Art Bell:  
 All right, my friend. Take care, and report immediately to the John Birch Society. All right. Well, we're going to pause here. And again, if you want proof of my power in my recent trilateral association, check out the Las Vegas Sun newspaper. I ordered them to print an article. You'll see it.
 
-[02:48:10] Unknown Speaker 11:  
+[02:48:10] Unknown Speaker 11 (recording):  
 This is CBC.
 
 [02:48:30] Unknown Speaker 12:  
