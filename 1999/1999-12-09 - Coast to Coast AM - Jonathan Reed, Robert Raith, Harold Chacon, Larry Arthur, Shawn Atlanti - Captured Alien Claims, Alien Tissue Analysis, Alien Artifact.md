@@ -585,7 +585,7 @@ No. No. No. There's got it's got some differences.
 [01:03:42] Art Bell:  
 All right. When we get back, we will explore those differences. Everybody, hold on. You're going to have to be listening very carefully tonight because we're going to be presenting a great deal of information that you're going to want to assimilate and check out. Remember, this is something you can either believe and embrace as the facts unfold before you, or dismiss. That's up to you. It all comes from the same place, coast to coast. AM. Stay right where you are.
 
-[01:05:14] Ross Mitchell:  
+[01:05:14] Ross Mitchell (recording):  
 Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wild Card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:06:06] Art Bell:  
@@ -2842,7 +2842,7 @@ Will you damn well better believe that there's a rogue element that are keeping 
 [03:15:29] Art Bell:  
 All right, Doctor. Hold it there. We're at the bottom of the hour. I clearly understand what you're saying, and the odds of us ever going back to where we started from, I think, are slim and nil. I'm Art Bell. This is Coast to Coast AM.
 
-[03:16:53] Ross Mitchell:  
+[03:16:53] Ross Mitchell (recording):  
 Want to take a ride? Call Art Bell from West of the Rockies at one eight hundred six one eight two five five. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295, and to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [03:17:32] Art Bell:  
