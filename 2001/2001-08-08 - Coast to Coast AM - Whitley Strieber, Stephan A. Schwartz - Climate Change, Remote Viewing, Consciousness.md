@@ -172,7 +172,7 @@ That's what Ronald Reagan said.
 Well, he wasn't wrong either. I mean, this is a darn good study. It's a really important study, and there's another thing, and that is, and this is why this shouldn't even be part of politics. It's not. It's nothing to do with politics. It happens all the time. It's part of the way the Earth works. It's happened. I think we found 11 instances during our when we were doing the research on our book where this had happened before. It happened as recently as 14,000 years ago.
 
 [00:17:09] Art Bell:  
-But everything, Whitley, that is political and that affects our- let me put it this way: everything that affects our lives in such a profound way is inherently political.
+But everything, Whitley, that is political and that affects our lives, or let me put it this way: everything that affects our lives in such a profound way is inherently political.
 
 [00:17:20] Whitley Strieber:  
 Yeah, well that's true. But instead of making it into these agendas and basically just debating about it, we ought to just accept. Yes, it's part of nature. Yes, we can plan for it. And yes, without a whole lot of effort, we can probably make ourselves reasonably safe from it.
@@ -244,7 +244,7 @@ All right. Well, we'll have to think about that one. It is warm out there, but t
 Well,
 
 [00:21:02] Art Bell:  
-It will. But it's also gonna get cold in strange places. People have kind of a twisted, wrong idea what global warming really is. When we come back, we'll talk a little bit about that with Whitley Strieber. I'm Art Bell. This is Coast to Coast AM.
+It will. But it's also gonna get cold in strange places. People have kind of a twisted, wrong idea of what global warming really is. When we come back, we'll talk a little bit about that with Whitley Strieber. I'm Art Bell. This is Coast to Coast AM.
 
 [00:22:29] Art Bell:  
 It's written on the wind. I can feel it in my fingers. I can feel it in my bones. Can't you? The change is already underway. As Whitley pointed out, we wrote about something we thought would happen in the fairly distant future from a current mortal's perspective, but we were wrong. It's already begun.
