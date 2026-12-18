@@ -90,7 +90,7 @@ Yeah.
 And I kind of wonder if there's beginning to be a crossover in the field.
 
 [00:09:25] John Ronner:  
-Well, there's always been kind of a linkage there. I often get asked about that. Some parapsychological observers, I guess for want of a better term, have constructed the term EHE, exceptional human experience as kind of a blanket term to cover all sorts of paranormal experiences, everything from angel encounters to UFO contactee cases and so on. What they're I think what they're trying to get at is that the spiritual reality that is larger than our physical world encompasses a lot of possibilities out there, and it, as you said at the beginning of your program, it's not always easy to wrap all this stuff up in the neat little packages. Sometimes there's a crossover.
+Well, there's always been kind of a linkage there. I often get asked about that. Some parapsychological observers, I guess for want of a better term, have constructed the term EHE, exceptional human experience as kind of a blanket term to cover all sorts of paranormal experiences, everything from angel encounters to UFO contactee cases and so on. What they're I think what they're trying to get at is that the spiritual reality that is larger than our physical world encompasses a lot of possibilities out there, and it, as you said at the beginning of your program, it's not always easy to wrap all this stuff up into neat little packages. Sometimes there's a crossover.
 
 [00:10:12] Art Bell:  
 Well, what about the perception of the person having the experience? In other words, if we have a fairly heavily religious person who has an experience with an entity,
@@ -198,7 +198,7 @@ Helping us.
 Angels.
 
 [00:20:06] John Ronner:  
-Angels. Yes, I think. Well, what came to my mind when you were talking about that was the fact that I think that our world is in flux, and we clearly see signs of that. I think even the materialists would concede that. We've got a technological revolution. We've gone from Kitty Hawk to Voyager in about seventy-eight years.
+Angels. Yes, I think. Well, what came to my mind when you were talking about that was the fact that I think that our world is in flux, and we clearly see signs of that. I think even the materialists would concede that. We've got a technological revolution. We've gone from Kitty Hawk to Voyager in about seventy or eighty years.
 
 [00:20:21] Art Bell:  
 Exactly.
@@ -747,7 +747,7 @@ Done an awful lot of things that contributed to the science of the world.
 You've come along
 
 [01:16:59] Caller 3:  
-In the very cutting edge of technology, and I believe I didn't realize it at that time. That about a decade later, I realized that that was indeed a possible guiding angel.
+In the very cutting edge of technology, and I believe I didn't realize it at that time. That about a decade later, I realized that that was indeed a possible guardian angel.
 
 [01:17:10] Art Bell:  
 Oh, that's an incredible story. Where are you calling from, please?
