@@ -118,7 +118,7 @@ They were quite quite interested. I spent an hour and a half with them, showing 
 [00:20:46] Art Bell:  
 Sit right down here, sir. Have a glass of water. We'll talk to you about it. But that that is interesting. That they apparently took you seriously. All right, we're going to break here at the bottom of the hour and be right back. I'm Art Bell from the High desert, where it's getting cold at night, this is Coast to Coast AM. Stay right where you are.
 
-[00:22:26] Unknown Speaker 1:  
+[00:22:26] The Flirtations (recording):  
 [unclear: driving me all white. Can I get healed? heal.]
 
 [00:23:35] Art Bell:  
@@ -154,7 +154,7 @@ Okay. Well, then on modern airplanes on the seven forty sevens, like when you go
 [00:29:52] Caller 2 (Ron):  
 Magnificent! I wish I could have seen that. Well, anyway, I'll get to what I was talking about. I saw some contrails just about two months ago. I tried to get through to you, but I couldn't at the time.
 
-[00:30:00] Unknown Speaker 2:  
+[00:30:00] Unknown Speaker 1:  
 Yeah.
 
 [00:30:00] Caller 2 (Ron):  
@@ -314,7 +314,7 @@ Well, what happened, sir, is that our State Department all of a sudden said, "Oh
 [00:33:01] Caller 4 (Eric):  
 But when I read that book about that free fall, about that the jet, the seven six seven that made a landing without any power.
 
-[00:33:07] Unknown Speaker 3:  
+[00:33:07] Unknown Speaker 2:  
 Yes.
 
 [00:33:09] Caller 4 (Eric):  
@@ -810,7 +810,7 @@ Doctor, we're at the bottom of the hour. Hold on just a moment.
 
 Yes, I I saw an interview with an NFL linebacker the other day. I forget who it was, but his biggest wish was. He said, " I can't wait to get out on the field and really hit somebody, and I mean, really crush him out there." And you know, you could see his eyes light up as he considered the prospect of crushing somebody on the other team, and he was living for that. A little bit of all of that in some of us, huh?
 
-[01:05:57] Unknown Speaker 4:  
+[01:05:57] Unknown Speaker 3:  
 [unclear: and let]
 
 [01:06:41] Art Bell:  
@@ -1176,7 +1176,7 @@ But for all of that, believe me, fundamentalists will come to you and they will 
 [01:44:56] Walter Semkiw:  
 Well, I guess it depends on if you go back to the actual sayings of, I mean, I'm not a theologian. I can't tell you exactly what the argument is. Nor am I. But but I can tell you this: that the early church fathers did believe in reincarnation, at least some of them. And being a church father was no small thing. I mean, that's kind of like being in the Christian Hall of Fame.
 
-[01:45:21] Unknown Speaker 5:  
+[01:45:21] Unknown Speaker 4:  
 Right.
 
 [01:45:22] Walter Semkiw:  
@@ -1964,7 +1964,7 @@ You mean you were thinking this could have been your neighbor, and you didn't ev
 [02:39:29] Caller 13 (Robert):  
 I don't know. I was scared, basically. It was terrifying. The thing followed me everywhere, and it was eerie.
 
-[02:39:38] Unknown Speaker 6:  
+[02:39:38] Unknown Speaker 5:  
 I know.
 
 [02:39:38] Caller 13 (Robert):  
@@ -1991,7 +1991,7 @@ Okay, Art.
 [02:39:57] Art Bell:  
 Take care. Yeah,
 
-[02:39:59] Unknown Speaker 7:  
+[02:39:59] Unknown Speaker 6:  
 Yeah.
 
 [02:39:59] Art Bell:  
