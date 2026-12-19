@@ -439,6 +439,12 @@ Oh.
 [00:49:22] Art Bell:  
 I don't hear the "say" part. I hear "goodbye." I don't hear the man saying "say goodbye." Maybe I'm just not listening carefully enough.
 
+[00:49:53] Art Bell:  
+I don't even know if I hear a goodbye. I'm not sure what I hear there, but it doesn't sound pleasant.
+
+[00:50:00] Brendan Cook:  
+No, not at all.
+
 [00:50:14] Brendan Cook:  
 And so your brain is obviously going to listen for that.
 
@@ -910,13 +916,10 @@ I mean, there was no talking. I mean, we. I think Brendan had set his recorder d
 Yeah, I said that.
 
 [01:17:47] Art Bell:  
-Okay, and we ought to add for the audience that was not looped. In other words, most of them we play three times or something, right? That was just straight.
+Okay, and we ought to add for the audience that was not looped. In other words, most of them we play three times or something, right? That was just straight stuff.
 
 [01:17:54] Barbara McBeath:  
 Yeah.
-
-[01:17:55] Art Bell:  
-Stuff.
 
 [01:17:56] Barbara McBeath:  
 There was no reason to loop that one. That's evident of what it was.
@@ -1816,10 +1819,10 @@ With me, only once, with seeing a boy, Barbara, I think has been a few times.
 Roger, Roger, and Jenny and Barry.
 
 [02:30:09] Brendan Cook:  
-Yeah,
+Yeah, everybody at least once.
 
-[02:30:09] Barbara McBeath:  
-Everybody at least once over the years.
+[02:30:11] Barbara McBeath:  
+Over the years.
 
 [02:30:13] Art Bell:  
 Okay, all right, right there in Utah, along with you all, Red. Hello, Red.

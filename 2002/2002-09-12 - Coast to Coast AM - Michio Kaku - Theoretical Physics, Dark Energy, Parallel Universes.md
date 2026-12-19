@@ -83,7 +83,7 @@ Now there's a pretty good shot, sir. Not bad. I hadn't considered that. Could I 
 Oh, Uncle Sam wouldn't do that to us.
 
 [00:27:29] Art Bell:  
-Oh, baloney! I've seen a virtual magnetic, electromagnetic blanket settling over this valley, and I saw 2.4 gigahertz internet go to zero. The radios were suddenly copying zero. I saw my own uplink here during when I was on the air go to zero. In other words, total saturation. No signal was reaching the satellite. Nothing was coming back from the satellite. I've seen that over this valley. So your thought is a pretty good one.
+Oh, baloney! I've seen a virtual magnetic, electromagnetic blanket settle in over this valley, and I saw 2.4 gigahertz internet go to zero. The radios were suddenly copying zero. I saw my own uplink here during when I was on the air go to zero. In other words, total saturation. No signal was reaching the satellite. Nothing was coming back from the satellite. I've seen that over this valley. So your thought is a pretty good one.
 
 [00:28:01] Caller 2 (Stan):  
 Also in addition, do you remember the story about Nikola Tesla when he died? Various government-looking type people went into his hotel room and.
@@ -857,7 +857,7 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 All right, good morning everybody. One of our nation's greatest theoretical physicists, Dr. Michio Kaku, is my guest, and it's going to be a very interesting night. Already has been. So stay planted right where you are. We'll be right back. Well, all right. So let's finish this up. So I built this monster antenna, bearing in mind it's great circle. It's a loop, and it's supported at the highest point 100 feet, 60 feet the rest of the way around, and 1,000 feet in circumference. Now, it makes an unbelievable antenna. There's not much information on the internet about loops this big, but I decided, what the hell, I can afford it. Let's construct it and see what happens. Well, what happened is it's the best antenna anybody's ever used. But a couple of anomalies. I happen to be holding. I bring the feed line for the antennas, open wire feeder, 450 ohm open wire feeder, and I bring it all the way into the house. And I noticed when I was holding on to one side of the antenna, and then I happen to touch ground, you know, chassis of one of the pieces of my equipment here, I got a hell of a shock. Shock, and I said, "What?" And I thought immediately, "Well, static buildup, you know." Now bear in mind, this is number 10 wire, copper, coated with a really good ultraviolet protective cover, so that in wind you don't get static buildup. That's a real problem with antennas, long antennas. I learned that long ago. So it's not the wind. In totally calm skies, not a cloud in the sky, no wind. There is- I measured it before airtime tonight, Professor. There's 349 to 350 volts consistently on that line. I mean, you can take it and you can discharge it to ground and see a blue spark, and immediately there is still that consistent voltage there. And it's obviously at a very low current, but it's consistently there. It's not like a buildup. It's not like static electricity. It's there all the time. What the hell is that?
 
 [01:28:25] Michio Kaku:  
-Well, sounds like a mystery, huh? You know, when you walk across the carpet and there's a spark that goes across from your fingertip,
+Wow, sounds like a mystery, huh? You know, when you walk across the carpet and there's a spark that goes across from your fingertip,
 
 [01:28:32] Art Bell:  
 Right,
@@ -1199,7 +1199,7 @@ That's right. They're only looking at one frequency, one frequency.
 Hydrogen. Well, they are. They are expanding now into light. But I mean, even so, is it a pretty long, pretty big long shot that, in other words, is it likely that eventually we'll discover an Earth-like planet and signs of some sort of intelligence or civilization before we hear from them in one way or another?
 
 [01:48:29] Michio Kaku:  
-It's possible within the next 10 to 15 years. NASA is going to be sending up what are called interferometry satellites. These are satellites that are so accurate they would, in fact, be able to detect Earth-like planets, not Jupiter-sized planets, but planets that look just like good old terra firma, orbiting other star systems, and so the current generation of telescopes and radio telescopes can't do it. We can only pick up Jupiter size, so it's no wonder we pick up these abnormal oddballs out there, because that's all our instruments can pick up.
+If possible, within the next 10 to 15 years, NASA is going to be sending up what are called interferometry satellites. These are satellites that are so accurate they would, in fact, be able to detect Earth-like planets, not Jupiter-sized planets, but planets that look just like good old terra firma, orbiting other star systems, and so the current generation of telescopes and radio telescopes can't do it. We can only pick up Jupiter size, so it's no wonder we pick up these abnormal oddballs out there, because that's all our instruments can pick up.
 
 [01:49:00] Art Bell:  
 Of course. But I mean, when we get to the life part, then would we infer that they're so far ahead of us that they left electromagnetic type communications in the dust millions or billions of years ago, or they just don't care to contact us, or don't care whether we're here or not?
@@ -1292,7 +1292,7 @@ Well, well, this is why we get old and pass away, so we don't have to put up wit
 Right.
 
 [01:55:19] Art Bell:  
-Another subject. There's absolutely no question about it. Of course, I live in the desert, so we expect dry conditions here in the desert, but all across the United States, the world, well, certainly across the U.S. and North America, we are seeing an intense, really gigantic drought that hardly anybody's talking about, and somehow they haven't put it together with for example, what's going down in Europe, where they're flooding.
+Another subject. There's absolutely no question about it. Of course, I live in the desert, so we expect dry conditions here in the desert, but all across the United States, the world, well, certainly across the U.S. and North America, we are seeing an intense, really gigantic drought that hardly anybody's talking about, and somehow they haven't put it together with what's going together in, for example, what's going down in Europe, where they're flooding.
 
 [01:55:51] Michio Kaku:  
 Right.
@@ -1607,7 +1607,7 @@ Well, I think it's gotten worse. The last time I talked to you, I mean, who woul
 Son of a gun. Well, so then the odds, in the interest of disclosure here, are not better but worse.
 
 [02:31:34] Michio Kaku:  
-Yeah, I think they worsened in the sense that we are seeing, you know, erratic swings in the weather. All of a sudden, we have once-in-a-hundred-year floods, once-in-a-hundred-year droughts. Everything is now once in a hundred year, once-in-a-hundred-year forest fires.
+Yeah, I think they've worsened in the sense that we are seeing, you know, erratic swings in the weather. All of a sudden, we have once-in-a-hundred-year floods, once-in-a-hundred-year droughts. Everything is now once in a hundred year, once-in-a-hundred-year forest fires.
 
 [02:31:52] Art Bell:  
 Well, hey, what are the odds?

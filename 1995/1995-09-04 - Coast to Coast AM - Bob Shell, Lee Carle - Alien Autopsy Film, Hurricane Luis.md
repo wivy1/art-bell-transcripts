@@ -116,7 +116,7 @@ And my job was to try to determine if the film was actually from 1947.
 Right.
 
 [00:05:35] Bob Shell:  
-And based on preliminary, and I say preliminary because I have not finished the test, based on preliminary analysis, it is because it's the right chemical type of film base for 1947, and it corresponds in all the other characteristics to Kodak Super XX, which is the type of film the cameraman says it is from.
+And based on preliminary, and I say preliminary because I have not finished the test, based on preliminary analysis, it is. Because it's the right chemical type of film base for 1947, and it corresponds in all the other characteristics to Kodak Super XX, which is the type of film the cameraman says it is, from 1947.
 
 [00:06:01] Art Bell:  
 Boy, that's big news if it's true. Now, let me ask you this: Would it have? A lot of people say, "Well, fine, maybe somebody saved some old 1947 film and exposed it here in the last several years or whatever." Would the film have had to have been exposed roughly in that time period? That's very critical.
@@ -128,7 +128,7 @@ Well, there are several points to know about. One of them is that Super XX is a 
 Right.
 
 [00:06:54] Bob Shell:  
-This film shows very low fog levels, and this, this puts us within a fairly narrow window. I can't say that this film was absolutely exposed and processed in 1947, but I can say it was exposed and processed while it was still quite fresh, which in this case probably means a window of two, three years at most.
+This film shows very low fog levels, and this, this puts us within a fairly narrow window. I can't say that this film was absolutely exposed and processed in 1947, but I can say it was exposed and processed while it was still quite fresh, which in this case probably means a window of two, three years at the most.
 
 [00:07:15] Art Bell:  
 Well, that's very narrow. In other words, somebody could not have done this last year, say.
@@ -274,7 +274,7 @@ When he paused between rolls of film, his rolls of film were about two minutes a
 Right.
 
 [00:13:08] Bob Shell:  
-He had to pause to reload the camera between those rolls. When he took that pause to reload, there was a stills photographer who came in and was taking high quality still images, some of which would have been in color.
+He had to pause to reload the camera between those rolls. When he took that pause to reload, there was a still photographer who came in and was taking high quality still images, some of which would have been in color.
 
 [00:13:20] Art Bell:  
 I see.
@@ -298,7 +298,7 @@ Color existed, but color had to be sent out for processing. For reasons of secur
 That makes sense.
 
 [00:13:59] Bob Shell:  
-So that's one of the reasons that they didn't use color for this. The other reason being that that the color films of those days were quite slow, required a whole lot more light, and he was working under marginal conditions for a lot of this filming, and would not have been able to use the existing color films because they just weren't fast enough, or sensitive enough.
+So that's one of the reasons that they didn't use color for this. The other reason being that that the color films of those days were quite slow, required a whole lot more light, and he was working under marginal conditions for a lot of this filming, and would not have been able to use the existing color films because they just weren't fast enough, not sensitive enough.
 
 [00:14:23] Art Bell:  
 Have you seen anything? They referred, of course, you know, to the clock on the wall and said, "Yes, it was of the right period." In the telephone with the curly cord, yes, it was of the right period. Have you yet seen anything in the film that shoots a hole in the possible validity of it? I'm waiting for that, an expert like yourself to say, "Aha, here it's fake."
@@ -421,7 +421,7 @@ Some some people have already criticized it for being too good as it is. But wha
 Right. Well, that, that was another question. People will say, well, old film like that ought to have streaks, and I'm not the expert. You are in this area, but you know we've all seen it- the streaks and the little blurs and white blobs that appear and all the rest of that.
 
 [00:23:33] Bob Shell:  
-That comes from, from duplication and from repeated projection. This film has not been duplicated or projected, so it has no scratches from projection and this has no dust spots, which is what those blobs are from being copied.
+That comes from, from duplication and from repeated projection. This film has not been duplicated or projected, so it has no scratches from projection and it has no dust spots, which is what those blobs are from being copied.
 
 [00:23:51] Art Bell:  
 So it was, in essence, really a pristine copy.
@@ -474,7 +474,7 @@ Oh yes, the one in which Truman is supposedly present.
 The camera- the cameraman says Truman was there to inspect the crash himself, and should be on this roll of film. But this roll of film has not yet been. Actually, what's wrong with it is it's stuck together. It hasn't been unstuck yet. [unclear: None way out.]
 
 [00:26:17] Art Bell:  
-Holy mackerel. Bob, here's a fax that just came in, and I'm going to deal with the question, then I'm going to let you deal with it. It says, "Please ask these questions. I'd like to know, as a tax-paying citizen, how he can justify to himself and others keeping the cameraman's identity and related info a secret." I assume here he's referring to Santilli. "If Fox or a representative intercepted a package from Santilli addressed to Shell. This is a federal crime. Like to know why he hasn't reported it to the authorities?" I don't know where she gets that. It's signed Rebecca. Bob, I, I have the name of the cameraman, and you do too, don't you?
+Holy mackerel. Bob, here's a fax that just came in, and I'm going to deal with the question, then I'm going to let you deal with it. It says, "Please ask these questions. I'd like to know, as a tax-paying citizen, how he can justify to himself and others keeping the cameraman's identity and related info a secret." I assume here he's referring to Santilli. "If Fox or a representative intercepted a package from Santilli addressed to Shell. This is a federal crime. I'd like to know why he hasn't reported it to the authorities?" I don't know where she gets that. It's signed Rebecca. Bob, I, I have the name of the cameraman, and you do too, don't you?
 
 [00:27:01] Bob Shell:  
 Of course.
@@ -483,7 +483,7 @@ Of course.
 Now, I- my position on it, and I've had it for a few days, is this guy is in his 80s, and I'm just now 50. I can imagine that somebody in their 80s might well not want the world descending on them, which is exactly what would occur if his name gets out, and it's going to get out. I'm just not going to be part of it. And so, how do you feel about that?
 
 [00:27:29] Bob Shell:  
-Well, I feel the same way, but the reason I'm not revealing his name is a very simple one. I promise not to. It was given to me in confidence, and for me to keep my position as a independent consultant, I have to keep confidences when they're given to me. If I violate one confidence, that's the end of my trust within the camera industry.
+Well, I feel the same way, but the reason I'm not revealing his name is a very simple one. I promise not to. It was given to me in confidence, and for me to keep my position as an independent consultant, I have to keep confidences when they're given to me. If I violate one confidence, that's the end of my trust within the camera industry.
 
 [00:27:53] Art Bell:  
 I think that it's this man's, this man's own struggle. I'm sure he's struggling now with his conscience about whether or not he should come forward. But if he doesn't want to, I'm not going to out him, and I'm going to be a little upset with whoever does. Even given the importance of this story. Don't- I don't think we have any right to do that. I- I don't feel like that anyway. Okay, I would like you to take a few phone calls in the balance of this hour, if you wouldn't mind.
@@ -543,7 +543,7 @@ Well, I'm not, I'm not going to say that, that I'm giving it the thumbs up yet. 
 All right, that's I would say that's about my position. West, whoops, whoops, whoops. First time caller line. You're on the air with Bob Shell. Hi.
 
 [00:30:27] Caller 2:  
-Hello. How you doing tonight? Las Vegas calling in.
+Hello. How are you doing tonight? Las Vegas calling in.
 
 [00:30:29] Art Bell:  
 Yes, sir.
@@ -619,7 +619,7 @@ Oh yeah.
 You know, I- you told me at the beginning of the show you were once CIA for a short time, and that that is not relevant to this at all. But maybe, maybe you can comment on that aspect of it. In other words, having been on the inside, is that something that you would consider likely or not? I
 
 [00:34:29] Bob Shell:  
-Don't consider it likely. I consider it possible. Possible. I'd say it's fairly remote because I think there would be easier ways to scare the Russians and, and in more productive ways. So I don't I don't really know how likely that scenario is. I think it's pretty low on the likelihood scale at this p-
+I don't consider it likely. I consider it possible. Possible. I'd say it's fairly remote because I think there would be easier ways to scare the Russians and, and in more productive ways. So I don't I don't really know how likely that scenario is. I think it fits pretty low on the likelihood scale at this point.
 
 [00:34:47] Art Bell:  
 Well, I would have to agree because we were at, obviously, the beginning of the nuclear age, and if you wanted to scare the Russians, we had some pretty real things to scare them with.
@@ -700,7 +700,7 @@ Well, I frequently said, Bob, that if somebody suddenly came forward with a film
 Right. My big hope about this film is that it will bring out a lot more eyewitnesses before they all die off, because there's still a lot of people out there who have not come forward.
 
 [00:37:34] Art Bell:  
-What would you think the government's? Well, for example, so far utter silence from our government. Now, there's a lot of ways looking at this. Ray Santilli bought the film, but if this is an- is really an authentic film, that means it's actually U.S. government property, and I don't see how you can copyright U.S. government property.
+What would you think the government's? Well, for example, so far utter silence from our government. Now, there's a lot of ways of looking at this. Ray Santilli bought the film, but if this is an- is really an authentic film, that means it's actually U.S. government property, and I don't see how you can copyright U.S. government property.
 
 [00:37:57] Bob Shell:  
 You can't. But the problem is for the government to come out and tell him you can't copyright it, they have to admit it's legit.
@@ -726,7 +726,7 @@ Right.
 And his comment was, "No, they decided to let it out because if they hadn't wanted to let it out, Ray Santilli and the cameraman would both have disappeared and be dead weeks ago."
 
 [00:39:38] Art Bell:  
-Then, this calls for conjecture, of course. But why would you think they would make the decision to let it out?
+Then, this calls for a conjecture, of course. But why would you think they would make the decision to let it out?
 
 [00:39:48] Bob Shell:  
 I'm not sure they made the decision to let it out, but I think that the fact that it's come out, they may have decided just to let this play itself out and see what happens, rather than to try to intervene and confiscate the film, which is far too late to try to do that.
@@ -735,10 +735,10 @@ I'm not sure they made the decision to let it out, but I think that the fact tha
 Oh, much too late.
 
 [00:40:03] Bob Shell:  
-Already come out with another cover story, and their cover stories have so far not gotten them very far. Nobody's believed them anyway.
+Or to come out with another cover story, and their cover stories have so far not gotten them very far. Nobody's believed them anyway.
 
 [00:40:10] Art Bell:  
-Well, to me, it's a little like the Fuhrman tapes. They first said it's a saucer, Major Jesse Marcel. Then, what, twenty minutes, forty minutes later, they said, "Oh no, it's a weather balloon." And that story was the, the one they stuck to for all those years. And here recently, they came out and said, "Wrong, wasn't a weather balloon. We lied. We admit it. It was a weather balloon. It was a, a special balloon train or something to detect Russian nuclear testing or whatever. Sort of a it wasn't a balloon. It was a different kind of balloon story."
+Well, to me, it's a little like the Fuhrman tapes. They first said it's a saucer, Major Jesse Marcel. Then, what, twenty minutes, forty minutes later, they said, "Oh no, it's a weather balloon." And that story was the, the one they stuck to for all those years. And here recently, they came out and said, "Wrong, it wasn't a weather balloon. We lied. We admit it. It was a weather balloon. It was a, a special balloon train or something to detect Russian nuclear testing or whatever. Sort of a it wasn't a balloon. It was a different kind of balloon story."
 
 [00:40:41] Bob Shell:  
 And as of last week, they were, they were thinking about releasing a new story, claiming it was a crashed B-26 carrying an A-bomb.
@@ -841,7 +841,7 @@ Well, [unclear: if this news or would have had to have been], you said, within a
 Right.
 
 [00:48:22] Art Bell:  
-So, you know, that adds so much to the credibility of this whole thing. Then why God's name hasn't Fox come to you? Extend the story and the credibility of what they've got.
+So, you know, that adds so much to the credibility of this whole thing. Then why in God's name hasn't Fox come to you to extend the story and the credibility of what they've got?
 
 [00:48:36] Bob Shell:  
 Fox, Fox, and I have had a sort of a, I would say, rocky relationship on this from the beginning. I was quite surprised when I saw the, the TV special the first time because I had been promised repeatedly that I would have a credit in the end credits of the film, and when I saw, saw the program, it wasn't there. Fox has been pushing me to, to do things faster than I'm comfortable to do them.
@@ -926,7 +926,7 @@ Well, I can tell you with, with some authority that, that this film and this cra
 That's what I thought.
 
 [00:53:53] Bob Shell:  
-The traditional Roswell incident. This happened a month earlier, and has happened about 10 miles southwest of Socorro, not on the Plains of San Agustin.
+The traditional Roswell incident. This happened a month earlier, and it happened about 10 miles southwest of Socorro, not on the Plains of San Agustin.
 
 [00:54:03] Art Bell:  
 Okay.
@@ -1007,16 +1007,16 @@ Really?
 Oh yes,
 
 [00:58:17] Art Bell:  
-God.
+My God.
 
 [00:58:17] Bob Shell:  
-Part of the same sequence.
+It's part of the same sequence.
 
 [00:58:19] Art Bell:  
-Why isn't this- well, I guess public now, but why has this not been made public?
+Why isn't this- well, I guess it's public now, but why has this not been made public?
 
 [00:58:25] Bob Shell:  
-It has been made public overseas. Some of the overseas documentaries actually used this footage.
+It has been made public overseas. Some of the overseas documentaries actually use this footage.
 
 [00:58:32] Art Bell:  
 It's far too important to- for people not to know that all of this exists. And then you've told me there is even another canister of film which is yet to be processed, which purports to show Truman. Is that correct?
@@ -1076,7 +1076,7 @@ In the middle of what we're usually in the middle of, whatever is going on, a re
 I have no idea. It may turn up on some kind of a program. It may not. I've done quite a number of interviews since this whole thing blew open, and most of the better ones are still in the can somewhere.
 
 [01:04:16] Art Bell:  
-This one's not in the can, except our can, and it's live on the air. Now, here's a question from Paul in San Jose. Did you see even so much as one second of what appeared to be any footage of a live creature?
+Well, this one's not in the can, except our can, and it's live on the air. Now, here's a question from Paul in San Jose. Did you see even so much as one second of what appeared to be any footage of a live creature?
 
 [01:04:31] Bob Shell:  
 That is an unanswered question at this point because we don't know if the creature in the tent footage is live or not. It may be because the lighting is iffy. It's hard to tell exactly what the technicians are doing, and some people who have looked at the footage have said that what they're doing is they're applying a bandage to a wound in the creature's side.
@@ -1217,7 +1217,7 @@ Well, in some cases, because they don't even know about it themselves, because t
 All right. Try this question: Could a hoaxer, hoaxer of today manufacture a film that would simulate the chemical makeup of the '47 film and fool somebody?
 
 [01:12:57] Bob Shell:  
-If you own the film factory, you might, and I put that "might" in very large letters. You might be able to do that, but I place the odds of that very low. And we will have confirming corroborative testing by Kodak fairly soon, that will do a chemical analysis of the film and compare it to their records of what they know that the film of that date should have had in it.
+If you owned a film factory, you might, and I put that "might" in very large letters. You might be able to do that, but I place the odds of that very low. And we will have confirming corroborative testing by Kodak fairly soon, that will do a chemical analysis of the film and compare it to their records of what they know that the film of that date should have had in it.
 
 [01:13:26] Art Bell:  
 All right.
@@ -1229,7 +1229,7 @@ These are proprietary records that no one else would have access to.
 I see. All right, going back to the phones west of the Rockies, you're on the air with Bob Shell. Hi.
 
 [01:13:36] Caller 5:  
-Yes. Hi. How you doing?
+Yes. Hi. How are you doing?
 
 [01:13:37] Art Bell:  
 All right.
@@ -1247,7 +1247,7 @@ Yeah, that was a very small, a medium bomber.
 Yeah, he may have misspoken.
 
 [01:14:07] Caller 5:  
-You mentioned the chemical test on the film. What type of test? The spectroscopic tests or otherwise that, that identified this as being consistent with the Super XX, 1947?
+You mentioned the chemical tests on the film. What type of tests, spectroscopic tests or otherwise, that, that identified this as being consistent with the Super XX, 1947?
 
 [01:14:19] Art Bell:  
 That's good question.
@@ -1268,13 +1268,13 @@ A cold atmosphere, yes, but you can't protect it from cosmic rays. It would stil
 Thank you very much.
 
 [01:14:51] Art Bell:  
-All right, thank you. This, this plot is really, really, really thickening, and it seems to me, Bob, that at some point is going to reach an absolute critical mass. Whether or not the networks have access to the film, which they don't, Fox has the right- rights. It seems like it's going to reach some sort of critical mass. Maybe I'm going to help that process. Maybe you are too.
+All right, thank you. This, this plot is really, really, really thickening, and it seems to me, Bob, that at some point it's going to reach an absolute critical mass. Whether or not the networks have access to the film, which they don't, Fox has the right- rights. It seems like it's going to reach some sort of critical mass. Maybe I'm going to help that process. Maybe you are too.
 
 [01:15:15] Bob Shell:  
 I hope so. It it has already done so outside of the U.S. For some reason, we've had very little coverage of this here in the U.S., whereas it's been covered quite extensively in England, in major newspapers, in Germany, in France.
 
 [01:15:30] Art Bell:  
-Going to tell- I'm going to tell you one reason why I know why, because I do programs and have for years on these kinds of subjects, Bob. We are Judeo-Christian. The whole idea, the whole concept of aliens, is challenging to many people's religious faith in this country, and that's one answer. I don't know. It's the totality of the answer, but it's at least one answer.
+Going to tell- I'm going to tell you one reason why I know why, because I do programs and have for years on these kinds of subjects, Bob. We are Judeo-Christian. The whole idea, the whole concept of aliens, is challenging to many people's religious faith in this country, and that's one answer. I don't know what's the totality of the answer, but it's at least one answer.
 
 [01:15:56] Bob Shell:  
 And I don't really understand that because I've seen nothing in the Bible as I read it that says that God created intelligent human creatures only once, only once on this planet. But it says nothing about other planets.
@@ -1304,7 +1304,7 @@ Well, that's really outside of my, my range of expertise, but it doesn't seem un
 And the, the crystal.
 
 [01:17:13] Bob Shell:  
-And the crystal, right? So you have to wonder: is this thing something that evolved somewhere? Is this thing something that was built?
+And the crystal, right? So you have to wonder: is this thing something that evolved somewhere, or is this thing something that was built?
 
 [01:17:21] Caller 6 (Kirby):  
 Well, the Grays we know do have biologically engineered beings that they use in their tasks. I've experienced some mental telepathy from one of the Grays, and they indicated something along these lines.
@@ -1468,7 +1468,7 @@ Okay, you saw the, or you've talked to people who have seen the first autopsy, t
 That one has a flat abdomen.
 
 [01:28:34] Art Bell:  
-And you were saying that there was actually appeared to be a bandage being put on one of them, indicating obviously you don't put- as I said, you don't put a bandage on a cadaver.
+And you were saying that there was actually, or appeared to be, a bandage being put on one of them, indicating obviously you don't put- as I said, you don't put a bandage on a cadaver.
 
 [01:28:43] Bob Shell:  
 Well, that's, that's the interpretation some people have made of the film. It's not my personal interpretation. I really don't know what they're doing. They're doing something to the side of the creature.
@@ -1501,7 +1501,7 @@ There's something I was- fascinated me about what you're talking about. What I w
 Okay, that is a very good question. In fact, it coincides with the fax I've got here, Bob. Hangar 18. Do you or your guest know? Well, I've heard about Hangar 18. I was given to understand the ship or a ship is at Hangar 18 or was and is intact, Don in Wilmington, North Carolina.
 
 [01:29:55] Bob Shell:  
-Well, not according to the cameraman. According to the cameraman, the, the entire craft was taken to Wright-Patterson and studied and stored there. And as far as he knows, is still there. He, he has not commented about Hangar 18 and possibly has no personal knowledge about this, this part of the thing. It's old mythology that's been built up later on.
+Well, not according to the cameraman. According to the cameraman, the, the entire craft was taken to Wright-Patterson and studied and stored there. And as far as he knows, it's still there. He, he has not commented about Hangar 18 and possibly has no personal knowledge about this, this part of the thing, this whole mythology that's been built up later on.
 
 [01:30:19] Art Bell:  
 All right, I have. I always thought it was mythology, Bob. But I've got a tape of Mike Murphy in at KCMO in Kansas City, who interviewed Barry Goldwater, and in Barry Goldwater's voice, and I played it several times in the last week. Barry Goldwater says he asked Curt LeMay about Wright-Patterson Air Force Base. General LeMay. General LeMay replied to him in four-letter words that nobody can repeat and said, "Don't you dare ever ask me about this again, ever." To me, that lends quite a bit of credit. I always thought that was some sort of urban legend, but I've got it in Goldwater's words.
@@ -1806,7 +1806,7 @@ Oh, you have?
 Oh, yes, and those are in the process of working their way through channels, at the moment.
 
 [01:50:19] Art Bell:  
-Question is whether they'll come back with big black blobs or-
+The question is whether they'll come back with big black blobs or-
 
 [01:50:23] Bob Shell:  
 They may. But if they do, the blobs are sometimes as, as important as the stuff that's not blobs.
@@ -1857,7 +1857,7 @@ I was just wondering what you thought about the possibility that this thing coul
 No, it's a pretty good question, Bob. Whether this will be a big ninety-day wonder, and we're all excited about it, and then in ninety days it will just fade and go away.
 
 [01:52:07] Bob Shell:  
-I suspect that, that the average person, you know, who goes- gets up in the morning and eats breakfast and goes to work and does their job and comes home at the end of day, is not going to be directly affected that much by it. They're still going to go to the same job and still do the same thing and all the rest of that. So, in terms of the basic structure of society, I don't think it's going to change dramatically, but the, the emotional aspect of society may change quite a bit. And that's something we can't even guess at the implications at this point.
+I suspect that, that the average person, you know, who goes- gets up in the morning and eats breakfast and goes to work and does their job and comes home at the end of the day, is not going to be directly affected that much by it. They're still going to go to the same job and still do the same thing and all the rest of that. So, in terms of the basic structure of society, I don't think it's going to change dramatically, but the, the emotional aspect of society may change quite a bit. And that's something we can't even guess at the implications at this point.
 
 [01:52:38] Art Bell:  
 Now, on the wild card line, you're on the air with Bob Shell in Washington, D.C. Hello.
@@ -1995,13 +1995,13 @@ Channel five. I mean NBC or ABC.
 Well, I've been asking that. I would imagine after the program we're doing this morning that indeed the other networks are going to be approaching Mr. Shell. I- you know, one answer he gave earlier was that they don't have rights to the film. Fox bought rights to the film. They've got no right to show it without permission from Fox. And one can presume when Fox paid all the money, they're not going to be just handing out permission for everybody to broadcast.
 
 [01:59:43] Caller 16:  
-Yeah, but if you think of that big of a story, you think they would they would get the right?
+Yeah, but if you think of that big of a story, you think they would they would get the rights?
 
 [01:59:46] Art Bell:  
 I agree. I, I mean I absolutely agree. Their news departments would be pursuing this. I also think, sir, that if there was a major hole that could be shot in this, NBC or ABC or one of the others would, would do it and, and get Fox at the same time. Wouldn't you?
 
 [02:00:07] Caller 16:  
-Yeah, I would. I just- I just seems like you know, the thing looks like a doll when you first look at it. It's kind of hard to believe, you know, because I was reading one of those alien books and I was reading true stories of this guy and his wife that got snatched up by an aircraft and it was unbelievable. Or something like that. You can't believe it. It's hard to-
+Yeah, I would. I just- I just seems like you know, the thing looks like a doll when you first look at it. It's kind of hard to believe, you know, because I was reading one of those alien books and I was reading true stories of this guy and his wife that got snatched up by an aircraft and it was unbelievable to read something like that. You can't believe it. It's hard to-
 
 [02:00:27] Art Bell:  
 It is. It is. But of course, this is fairly hard evidence.
@@ -2122,13 +2122,13 @@ I'm in St. Thomas, Virgin Islands, in an area we call Tutu.
 Okay. I'm, I'm, I'm hearing some noise there. Okay.
 
 [02:09:16] Caller 17 (Roy):  
-It was a radio. We've been turning down.
+It was a radio. We're going to turn it down.
 
 [02:09:18] Art Bell:  
 Okay. Thank you. Now, tell us what do you know about the hurricane? What kind of preparations are going on there now?
 
 [02:09:27] Caller 17 (Roy):  
-Well, everything is being taken care of by the governor and all the other emergency agencies are being in readiness. They have already called off some of the walk-in situations for tomorrow. As a matter of fact, I'm just waiting for one of the Red Cross personnel to come and get me to open some of the- one of the shelters. So all the shelters will be open at six.
+Well, everything is being taken care of by the governor and all the other emergency agencies are being in readiness. They have already called off some of the working situations for tomorrow. As a matter of fact, I'm just waiting for one of the Red Cross personnel to come and get me to open some of the- one of the shelters. So all the shelters will be open at six.
 
 The winds here, you know, is quite breezy. We understand the storm is pounding Antigua right now with winds of over 70 to 100 miles an hour. Okay. But and they haven't been hit directly as yet. And we are all right.
 
@@ -2154,7 +2154,7 @@ Not the middle. The eye would not pass over us. But when I say the midst, [uncle
 Why?
 
 [02:11:39] Caller 17 (Roy):  
-And I can give you a number of one of the radio stations that is doing a very good job, which is WSTA, and he can probably give you some of the other numbers or some of the other stations.
+And I can give you a number of one of the radio stations that is doing a very good job, which is WSTA, and he can probably give you some of the other numbers of some of the other stations.
 
 [02:11:50] Art Bell:  
 That is our- that is our affiliate there.
@@ -2176,7 +2176,7 @@ So what they do is just ask most people to stay indoors- their shelters. There a
 Even with good construction, are there a lot of people now trying to get out of the Caribbean?
 
 [02:13:45] Caller 17 (Roy):  
-Well, American Airlines is sending a flight direct to Miami this morning. As they announced, they stop flights. Some people have stopped flights. A lot of people. I haven't been to the airport. It's not a, a helter-skelter. People are preparing, you know. But the airlines are promising a flight to Kennedy and a flight to a Miami airport in the morning. American's one of the biggest airline we have in here. I think we have a couple others.
+Well, American Airlines is sending a flight direct to Miami this morning. As they announced, they stop flights. Some people have stopped flights. A lot of people. I haven't been to the airport. It's not a, a helter-skelter. People are preparing, you know. But the airlines are promising a flight to Kennedy and a flight to a Miami airport in the morning. American's one of the biggest airlines we have in here. I think we have a couple others.
 
 But all in all, like I said, is most of the people are calm indoors. Most people went shopping Friday- yesterday. Most of the stores were open yesterday, even though it was Labor Day. And we, I would like to commend all the people who came out to work yesterday, so we could get our gas and oil. And
 
@@ -2232,7 +2232,7 @@ No, no, I'm going to be a shelter manager.
 A shelter manager.
 
 [02:16:20] Caller 17 (Roy):  
-Yeah, and so I'm going to go down and get a briefing, and they will talk to me and tell me how to probably register people who would have to come to the shelter, and you know if there are any other volunteers, we'll charter some, some volunteers, you know, because at this time most people are trying to help with their own families, you know.
+Yeah, and so I'm going to go down and get the briefing, and they will talk to me and tell me how to probably register people who would have to come to the shelter, and you know if there are any other volunteers, we'll charter some, some volunteers, you know, because at this time most people are trying to help with their own families, you know.
 
 [02:16:41] Art Bell:  
 Roy, I've got to go, but I want to thank you, and we will pray for you.
@@ -2401,7 +2401,7 @@ I hear you just fine.
 Okay. Stand by one. If you'll hold on just a second.
 
 [02:20:55] Art Bell:  
-Hold on. Indeed, I will. As will the whole nation. All right. I'll tell you. We're getting fed back. Tell you what we're going to do. We are going- We're heading into a break here. We're having to take a break at the bottom of the hour. So I'm going to- we'll try and get this straightened out. And coming out of the break, assuming that he can hold on, and I believe he can. We've got the news director from WSTA, our affiliate in the Virgin Islands, which would appear now to be very nearly the target of one of the very worst hurricanes in 50 years to come through the Caribbean, and of course, had- if it continues in the direction it's heading now toward the U.S. mainland, that would be quite some time yet. But first, the U.S. Virgin Islands. When we come back from the break, we'll try and get all this straightened out for you. We'll get the news director from WSTA on the air. You're listening to live radio because this radio station cares enough to have live talk radio on. I'm Art Bell. We'll be right back.
+Hold on. Indeed, I will. As will the whole nation. All right. I'll tell you. We're getting fed back. I'll tell you what we're going to do. We are going- We're heading into a break here. We're having to take a break at the bottom of the hour. So I'm going to- we'll try and get this straightened out. And coming out of the break, assuming that he can hold on, and I believe he can. We've got the news director from WSTA, our affiliate in the Virgin Islands, which would appear now to be very nearly the target of one of the very worst hurricanes in 50 years to come through the Caribbean, and of course, head- if it continues in the direction it's heading now toward the U.S. mainland, that would be quite some time yet. But first, the U.S. Virgin Islands. When we come back from the break, we'll try and get all this straightened out for you. We'll get the news director from WSTA on the air. You're listening to live radio because this radio station cares enough to have live talk radio on. I'm Art Bell. We'll be right back.
 
 [02:22:11] Art Bell:  
 Good morning. This is live talk radio at its very best. My name is Art Bell. On the line with me is Lee Carle. He is the news director of WSTA in St. Thomas in the U.S. Virgin Islands, our affiliate there. Normally, we're off the air at just about this hour. We are not off the air this morning. They're holding us over. And Lee, good morning. Welcome to the program.
@@ -2413,16 +2413,16 @@ Good morning, Art. And to your many listeners across the United States.
 Yes, you would appear to be in the path of this monster. What can you tell us, and what would you like to tell the people on St. Thomas?
 
 [02:23:42] Lee Carle:  
-Well, actually, we have a newscast that comes up at about six thirty. That's when we really do our report. But we have already gone on the air at five o'clock to put the five o'clock coordinates on. And as you know, those coordinates do say that it is heading toward our area. This is the way it shapes up so far. Antigua has been reporting about seventy-five mile an hour winds or more. St. Kitts and the telephone systems and power systems were down. We've been hearing from nationals who live in the Virgin Islands about what's happening to their islands. And of course, we are expecting now- winds just begin to pick up in Saint Croix. Saint Croix is to the south of us, 40 miles, and those same winds will about 140 knots will move this way by 12 noon today. Where it is, preparations are being made.
+Well, actually, we have a newscast that comes up at about six thirty. That's when we really do our report. But we have already gone on the air at five o'clock to put the five o'clock coordinates on. And as you know, those coordinates do say that it is heading toward our area. This is the way it shapes up so far. Antigua has been reporting about seventy-five mile an hour winds or more. St. Kitts and the telephone systems and power systems were down. We've been hearing from nationals who live in the Virgin Islands about what's happening to their islands. And of course, we are expecting now- winds just begin to pick up in Saint Croix. Saint Croix is to the south of us, 40 miles, and those same winds will about 140 knots will move this way by 12 noon today, the word is. Preparations are being made.
 
 [02:24:32] Lee Carle:  
-In fact, the governor made a decision after receiving the reports and indicating that preparations in the Virgin Islands should be completed before 5 a.m. Tuesday. That's this morning when the 50 mile an hour winds are expected to reach Saint Croix and impact Saint Thomas. According to the Weather Service, the onset of the 50 mile an hour winds for the territory expected around 12 noon today, and at that time all residents should remain indoors in shelters. 75 mile an hour winds will begin to affect the territory at 4 p.m. today.
+In fact, the governor made a decision after receiving the reports and indicating that preparations in the Virgin Islands should be completed before 5 a.m. Tuesday. That's this morning when the 50 mile an hour winds are expected to reach Saint Croix and impact Saint Thomas. According to the Weather Service, the onset of the 50 mile an hour winds for the territory are expected around 12 noon today, and at that time all residents should remain indoors in shelters. 75 mile an hour winds will begin to affect the territory at 4 p.m. today.
 
 [02:25:01] Lee Carle:  
 Art, I'm reading from an official communique from Government House and from Governor Roy Schneider. The Red Cross has begun preparing shelters for evacuation process. Shelters on Saint Croix will be open at 4 a.m. That's this morning already for those voluntarily choosing to evacuate their homes. Saint Thomas shelters are open at six o'clock this morning. That's a twenty-five minutes or so away. And on Saint John, the shelters are open at 7 a.m.
 
 [02:25:27] Lee Carle:  
-Of course, for those of you don't know the Caribbean and know the American Virgin Islands, Saint John is our smaller island, more pristine. But there are a number of residents there, of course, and they're listening right now, as well as, as well as Saint Croix and all of the island.
+Of course, for those of you who don't know the Caribbean and know the American Virgin Islands, Saint John is our smaller island, more pristine. But there are a number of residents there, of course, and they're listening right now, as well as, as well as Saint Croix and all of the islands.
 
 [02:25:41] Art Bell:  
 Okay, so you are heard. WSTA is heard throughout the islands.
@@ -2449,7 +2449,7 @@ That's so
 You see, we, we learned our lessons.
 
 [02:28:31] Art Bell:  
-Would appear so, and it's good advice to those to the west of you, I suppose, who have yet to experience this. And if it continues on its present track, what, by the way, is the forecast? Is it forecast to continue moving generally west, or what do they say?
+It would appear so, and it's good advice to those to the west of you, I suppose, who have yet to experience this. And if it continues on its present track, what, by the way, is the forecast? Is it forecast to continue moving generally west, or what do they say?
 
 [02:28:50] Lee Carle:  
 West northwest was the last. In fact, I'll read it for you, if I may do that.
@@ -2522,7 +2522,7 @@ I would think though, Art. I want to just say this that where we may- that may h
 Well, when, when I, when I, when I said communications going down, I meant telephone communications and lines probably will go down.
 
 [02:34:53] Lee Carle:  
-Well, the governor assured us that he has satellite communication telephones. You know those little ones that the- he'll be able to contact people in the states to let them know Washington and the like. He's already indicated that he's talked to the FEMA people. In fact, have you got just a moment to hear the governor for a second?
+Well, the governor assured us that he has satellite communication telephones. You know those little ones that the- he'll be able to contact people in the states and let them know, Washington and the like. He's already indicated that he's talked to the FEMA people. In fact, have you got just a moment to hear the governor for a second?
 
 [02:35:10] Art Bell:  
 I, I do absolutely. Go right ahead.
@@ -2549,7 +2549,7 @@ All right.
 The
 
 [02:35:38] Roy Schneider (recording):  
-[unclear: president reads.] [unclear: The honorable William J. President] of the United States, the White House. Dear Mr. President, following the conversation with your director of FEMA, Mr. James Lee Witt, and having received the most recent weather report at 11:00 a.m. Tuesday, September 4th, I am sending this letter in support of immediate response of an emergency declaration if Hurricane Luis hits the United States Virgin Islands. The force of the hurricane winds is more than 140 miles per hour. The tropical-storm-force winds extend outward 200 miles, which suggests a heavy blow to the island if it continues on the same course.
+[unclear: president reads.] The Honorable William J. Clinton, President of the United States, the White House. Dear Mr. President, following the conversation with your director of FEMA, Mr. James Lee Witt, and having received the most recent weather report at 11:00 a.m. Tuesday, September 4th, I am sending this letter in support of immediate response of an emergency declaration if Hurricane Luis hits the United States Virgin Islands. The force of the hurricane winds is more than 140 miles per hour. The tropical-storm-force winds extend outward 200 miles, which suggests a heavy blow to the island if it continues on the same course.
 
 The Director of FEMA has assured me that the Mobile Emergency Response Team is on the alert, and he is preparing his agency for expedient assistance to the territory. All agencies of all government, including our National Guard, [unclear: is preparedness] and carrying out their functions as per our emergency plan, waiting the arrival of the storm. On behalf of all of the people of the Virgin Islands, I wish to thank you in advance for your expeditious declaration [unclear] emergency, with the appropriate assistance would be needed. Roy Schneider, Governor of the Virgin Islands.
 
@@ -2560,10 +2560,10 @@ That was a letter the governor sent to President Clinton asking the- for the dec
 Lee, I want to thank you for sharing this with all of America and Godspeed to you.
 
 [02:37:22] Lee Carle:  
-Thanks very much.
+Thanks very much, Art.
 
 [02:37:24] Art Bell:  
-All right, take care, and we'll- and
+Take care, and we'll- and
 
 [02:37:25] Lee Carle:  
 We'll keep listening.
@@ -2571,7 +2571,8 @@ We'll keep listening.
 [02:37:26] Art Bell:  
 Take care. We'll be right back.
 
-All right, I think we're up to date now from the U.S. Virgin Islands, and so I will open all lines for everybody once again. I feel as though I've been through the wringer with everything we've done this morning. This has been quite some morning, and again, it's the reason why you have live talk radio in the nighttime. There is frequently breaking news. There frequently- in other parts of the world, for example, in the U.S. Virgin Islands, it's now coming up on six o'clock in the morning, and we appreciate the words. We appreciate the call, Lee. We certainly appreciate what you told us and your fellow islanders. And as I said, I wish you Godspeed. This is a very, very serious, very dangerous hurricane. On the wild card line, you're on the air. Good morning.
+[02:37:38] Art Bell:  
+All right, I think we're up to date now from the U.S. Virgin Islands, and so I will open all lines for everybody once again. I feel as though I've been through the wringer with everything we've done this morning. This has been quite some morning, and again, it's the reason why you have live talk radio in the nighttime. There is frequently breaking news. There are frequently- in other parts of the world, for example, in the U.S. Virgin Islands, it's now coming up on six o'clock in the morning, and we appreciate the words. We appreciate the call, Lee. We certainly appreciate what you told us and your fellow islanders. And as I said, I wish you Godspeed. This is a very, very serious, very dangerous hurricane. On the wild card line, you're on the air. Good morning.
 
 [02:38:35] Caller 20 (Charles):  
 Yes.
@@ -2598,10 +2599,10 @@ To one of the largest storms in recent history.
 Yes.
 
 [02:38:49] Caller 20 (Charles):  
-This is almost like Gordon Michael Scallion's prophecy is coming true. I mean, I'm not even one, you know, bent to that kind of belief. But I, what can I say? Do you need to believe it?
+This is almost like Gordon Michael Scallion's prophecies coming true. I mean, I'm not even one, you know, bent to that kind of belief. But I, what can I say? I'm beginning to believe it.
 
 [02:38:59] Art Bell:  
-I know you could take me and ring me out right now,
+I know. You could take me and wring me out right now. Believe me.
 
 [02:39:01] Caller 20 (Charles):  
 But one thing I wanted to say, you know, aside from that one lunatic that called from Oregon, wherever it was, that the guy was panicking.
@@ -3591,19 +3592,19 @@ Right, right, exactly. I have something else too, Art.
 Sure. Where, where are you in Florida, by the way?
 
 [03:17:09] Caller 30:  
-Cape Coral.
+In Cape Coral.
 
 [03:17:10] Art Bell:  
 All right.
 
 [03:17:10] Caller 30:  
-Okay, you're not on the air anymore here, but I'm getting it very faintly on the station. I don't even know where it's coming from. But I am a Christian, okay, but this stuff doesn't anger me at all, or even threaten me in any way.
+Okay, you're not on the air anymore here, but I'm getting you very faintly on a station. I don't even know where it's coming from. But I am a Christian, okay, but this stuff doesn't anger me at all, or even threaten me in any way.
 
 [03:17:23] Art Bell:  
 Well,
 
 [03:17:24] Caller 30:  
-I don't think that has anything to do with Jesus in any way.
+I don't think that it has anything to do with Jesus in any way.
 
 [03:17:26] Art Bell:  
 Well, then maybe you can tell me from your perspective why it does threaten some Christians.

@@ -398,7 +398,7 @@ Yeah. Fifth world, huh?
 It makes you think.
 
 [00:41:27] Art Bell:  
-It makes you think. All right. Thank you very much. That's what we're here for, you know, to make you think. The world, as they've always said, is going to hell in a handbasket, and I don't really know if that's happening, but I do know that things going on around us right now seem to point to what the Hopis, as the gentleman pointed out, have said for a long time. You can come to your own conclusions. Think. We'll be back, and when we are, we'll talk about the small things in life, stay right there.
+It makes you think. All right. Thank you very much. That's what we're here for, you know, to make you think. The world, as they've always said, is going to hell in a handbasket, and I don't really know if that's happening, but I do know that things going on around us right now seem to point to what the Hopi, as this gentleman pointed out, have said for a long time. You can come to your own conclusions. Think. We'll be back, and when we are, we'll talk about the small things in life, stay right there.
 
 [00:43:01] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at one eight hundred six one eight two five five. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
@@ -977,7 +977,7 @@ So if diamonds are plentiful and diamonds compute, away we go. Is what you're sa
 Yes. Diamondoid structures are going to replace silicon in computing when this price drop happens, which is already beginning to occur, and when they get into mass manufacturing with these technologies,
 
 [01:38:18] Art Bell:  
-Do you have any idea, for example, what what they imagine a diamond type processor would do, speed wise, and and and computing?
+Do you have any idea of, for example, what what they imagine a diamond type processor would do, speed wise, and and and computing?
 
 [01:38:29] Douglas Mulhall:  
 The estimates are a hundred times faster than what we have today.
@@ -1316,7 +1316,7 @@ Be happy, ' cause upon
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:09:15] Art Bell:  
-All right, we are about, believe it or not, to go to the telephone, but I'm going to turn this show over to you and let you ask Douglas Mulhall any question you want about nanotechnology. Obviously, this is coming. Correction: parts of it are already here, and the rest of it is coming very quickly, and it's going to change our entire lives. So, if you don't have any questions about some of what you've heard, well, then you just haven't been listening, I guess. So, those are the numbers. Get ready. I've got one little thing I'd like to pop to him before that. Then we'll go directly to the phones, and it's all yours. A question, perhaps Douglas cannot answer. I recognize that as nanotechnology comes, nano computing, genetic, virtually genetic computing arrives, and it's around the corner, folks. As quickly as we're going, it's around the corner. Well, as storage increases and we begin to get these incredible leaps, I mean, imagine a hundred times the processing power suddenly. Just like that. We have right now a hundred times, not twice, but a hundred times. Now, somewhere along along the line, I've got a feeling something is going to happen. We're going to get machines that are smarter than we are. That's what we were talking about of artificial intelligence. But here's the thing, though, Douglas. At some point, at some amount of storage, or some computing speed, or somewhere along the line, maybe not too very many years away, we're going to arrive at something that becomes aware of itself.
+All right, we are about, believe it or not, to go to the telephone, but I'm going to turn this show over to you and let you ask Douglas Mulhall any question you want about nanotechnology. Obviously, this is coming. Oh, correction. Parts of it are already here, and the rest of it is coming very quickly, and it's going to change our entire lives. So, if you don't have any questions about some of what you've heard, well, then you just haven't been listening, I guess. So, those are the numbers. Get ready. I've got one little thing I'd like to pop to him before that. Then we'll go directly to the phones, and it's all yours. A question, perhaps Douglas cannot answer. I recognize that as nanotechnology comes, nano computing, genetic, virtually genetic computing arrives, and it's around the corner, folks. As quickly as we're going, it's around the corner. Well, as storage increases and we begin to get these incredible leaps, I mean, imagine a hundred times the processing power suddenly. Just like that. We have right now a hundred times, not twice, but a hundred times. Now, somewhere along along the line, I've got a feeling something is going to happen. We're going to get machines that are smarter than we are. That's what we were talking about of artificial intelligence. But here's the thing, though, Douglas. At some point, at some amount of storage, or some computing speed, or somewhere along the line, maybe not too very many years away, we're going to arrive at something that becomes aware of itself.
 
 [02:11:01] Douglas Mulhall:  
 Absolutely.
@@ -1584,8 +1584,11 @@ Modern technology.
 [02:30:40] Caller 10:  
 Yeah, amazing. When when is NASA going to get its elevator going?
 
+[02:30:46] Art Bell:  
+Douglas?
+
 [02:30:47] Douglas Mulhall:  
-Two things are elevator and NASA, which may not fit into the same sentence. But basically, they've already got it going in the sense that the feasibility studies have already been awarded. This scientist Edwards that I mentioned at the top of the show has been given a half a million dollar grant to go and determine how his Wright brothers version of the space elevator might in fact be developed. So the feasibility studies are already underway.
+Well, the two things are elevator and NASA, which may not fit into the same sentence. But basically, they've already got it going in the sense that the feasibility studies have already been awarded. This scientist Edwards that I mentioned at the top of the show has been given a half a million dollar grant to go and determine how his Wright brothers version of the space elevator might in fact be developed. So the feasibility studies are already underway.
 
 [02:31:16] Art Bell:  
 The Wright brothers version. I assume you refer to just the the very first of whatever it's going to be, right?

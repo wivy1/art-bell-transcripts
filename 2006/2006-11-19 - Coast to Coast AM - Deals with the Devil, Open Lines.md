@@ -659,7 +659,7 @@ I'm calling from Glassboro, New Jersey.
 New Jersey, okay. Well, land where many people have made deals with the devil, to be sure. So, what kind of deal did you strike up?
 
 [01:21:22] Caller 15 (Chris):  
-Well, that's you mentioned earlier that it may not be like a contractual deal, but a deal that you make yourself at end.
+Well, that's you mentioned earlier that it may not be like a contractual deal, but a deal that you make yourself, as in your own mind.
 
 [01:21:32] Art Bell:  
 No, absolutely. It's just something you can say in your mind. You can say, "Look, well, let's find out what you did say." So, you kind of made a deal in your mind. What's what was your situation when you made the deal?
