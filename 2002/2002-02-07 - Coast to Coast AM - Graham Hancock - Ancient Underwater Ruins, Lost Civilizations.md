@@ -147,7 +147,13 @@ Your eyes.
 As if he was trying to touch what he was seeing. At that time.
 
 [00:37:32] Art Bell:  
-That's pretty cool. Yeah. Maybe your son is the heir apparent to John Edward, you know, the crossing over guy. Maybe he's a budding young psychic who will be next in line to be the greatest. Who knows? Sees mom's third eye. East of the Rockies, you're on the air. Hello.
+That's pretty cool.
+
+[00:37:33] Caller 2:  
+Yeah.
+
+[00:37:34] Art Bell:  
+Maybe your son is the heir apparent to John Edward, you know, the crossing over guy. Maybe he's a budding young psychic who will be next in line to be the greatest. Who knows? Sees mom's third eye. East of the Rockies, you're on the air. Hello.
 
 [00:37:53] Caller 3 (Maurice):  
 Hello, Art.

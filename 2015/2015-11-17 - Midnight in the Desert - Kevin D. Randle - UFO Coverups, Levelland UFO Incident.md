@@ -555,7 +555,10 @@ Seems to me the end of the Blue Book operation was something that said that what
 They said that they pose no threat to national security, and further study would not result in anything of a scientific value being learned, and the Air Force was wasting its time. If you look at, and that was a result of the Condon Committee investigation at the University of Colorado. And what you have to look at from that is 30% of the sightings in the Condon report were not explained. One of them was explained as a natural phenomenon so rare it had never been seen before or since. And I'm thinking, to my unscientific mind, that if you've identified a natural phenomenon that rare, maybe something of a scientific value could be learned by attempting to study that. And then they said, you know, the Air Force had done a good job of their investigation. And you look at a letter written by a Lieutenant Colonel named Hippler to the Condon Committee before they started their investigation, and Hippler outlined exactly what they wanted the Condon Committee to find, and the Condon Committee found exactly those sorts of things. I mean, he laid it out. Say some nice things about what the Air Force has done. It doesn't pose a threat to national security, and we should conclude the investigation. That's what the Condon Committee said. Condon was at a speech in Corning, New York, eighteen months before the end of the study period, and he said to the scientists there, "I'm inclined to tell them that there's nothing to this, and they should end this thing right now. But I'm not supposed to reach that conclusion for another eighteen months."
 
 [01:01:08] Art Bell:  
-Really? So,
+Really?
+
+[01:01:08] Kevin D. Randle:  
+So,
 
 [01:01:11] Kevin D. Randle:  
 I mean, we've got all that evidence that the Condon Committee was a put-up job, and yet we still have scientists citing it as proof that there's no such thing as UFOs.

@@ -1039,7 +1039,7 @@ That's because the ice in that part of Alaska that you're talking about is very 
 Yes,
 
 [01:41:26] Art Bell:  
-Is that simple? Yeah. So they notice it first in a temperate climate like Los Angeles.
+It's that simple. Yeah. So they notice it first in a temperate climate like Los Angeles.
 
 [01:41:31] John Cogan:  
 I see.
@@ -1549,7 +1549,7 @@ What did you? What did you see?
 Well, I didn't see anything. Obviously.
 
 [02:15:59] John Cogan:  
-Well, no, but I mean, what was the? Was there debris somewhere that you?
+Well, no, but I mean, what was the- was there debris somewhere that you're seeing?
 
 [02:16:03] Caller 12:  
 There was debris fields in North America, some I believe 500 to 600 miles away from the actual impact site.

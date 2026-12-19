@@ -557,7 +557,13 @@ Yes,
 Way ahead, so you couldn't take students.
 
 [00:51:17] Ed Dames:  
-We have only two more classes left. The tapes are a far more effective way of getting that information on the streets to the masses. Our next class is an interesting class. There are two neuros. We it's a class of three: two neurosurgeons and a kung fu master in the same class. Really? Yes.
+We have only two more classes left. The tapes are a far more effective way of getting that information on the streets to the masses. Our next class is an interesting class. There are two neuros. We it's a class of three: two neurosurgeons and a kung fu master in the same class.
+
+[00:51:35] Art Bell:  
+Really?
+
+[00:51:36] Ed Dames:  
+Yes.
 
 [00:51:37] Art Bell:  
 That's quite a combination.

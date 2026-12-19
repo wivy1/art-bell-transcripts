@@ -247,7 +247,7 @@ Okay. I just I'm not looking.
 [00:30:42] Art Bell:  
 I'll tell you a little story about how I ate when I was there, that might amuse you, sir. Yeah, I spent a year, a year, a decade, oh, better than a decade, on Okinawa. And first in the Air Force at Kadena Air Force Base on Okinawa, and then, following that, working for the only commercial English-speaking broadcast station in the Far East, KSBK. In fact, I got an email from somebody who had some tapes from KSBK on Okinawa, and I wrote back to them and asked with me on it. And I wrote back and asked and begged they send me copies, and I hope I get them. If I do, I'll play them for you. It's remarkable stuff.
 
-Anyway, Okinawa was a kind of an interesting place, and I lived when I went back in Naha, which is the main city, capital city of was of Okinawa, and now a prefecture actually, the island is a prefecture of Japan. But it wasn't then. At any rate, I lived as a civilian. You know, once I came back and I was no longer associated with the air force, I liked it so much I went back. Then I had to sort of live as a Japanese person, an Okinawan would live, and that means that I had to eat mostly what they would eat. And so the only way you could do it would be to go into a restaurant, and they had many of those, and all the menus were put on little little strips of paper that would hang from above the counter, and of course not knowing how to read Kanagani at that point, and certainly not Kanji, still can't read Kanji. What I was forced to do would be I would go into the restaurant and I would just look at the pieces of paper, not knowing what any of them meant, and I would point at one of them, and they would bring me stuff. Now, sometimes there was stuff in this bowl that you know, like you wouldn't recognize, floating stuff like teeth. I mean, not really teeth, I suppose, but you know, you never quite tell exactly what it was. It's floating in there, and sometimes you'd get rice, which was always easy and good, and sometimes you'd get other things that were indiscernible, and so, but you ate them, you know. And instead of starving to death, you ate them. But that's the way you had order until I learned. And you know, I made friends and I began to learn which strip to point to. West of the Rockies, you are on the air. Hello, hello there. Going once, going twice, on first time caller line. You're on the air.
+Anyway, Okinawa was a kind of an interesting place, and I lived when I went back in Naha, which is the main city, capital city of was of Okinawa, and now a prefecture actually, the island is a prefecture of Japan. But it wasn't then. At any rate, I lived as a civilian. You know, once I came back and I was no longer associated with the air force, I liked it so much I went back. Then I had to sort of live as a Japanese person, an Okinawan would live, and that means that I had to eat mostly what they would eat. And so the only way you could do it would be to go into a restaurant, and they had many of those, and all the menus were put on little little strips of paper that would hang from above the counter, and of course not knowing how to read Kanagani at that point, and certainly not Kanji, still can't read Kanji. What I was forced to do would be I would go into the restaurant and I would just look at the pieces of paper, not knowing what any of them meant, and I would point at one of them, and they would bring me stuff. Now, sometimes there was stuff in this bowl that you know, like you wouldn't recognize, floating stuff like teeth. I mean, not really teeth, I suppose, but you know, you never quite tell exactly what it was. It's floating in there, and sometimes you'd get rice, which was always easy and good, and sometimes you'd get other things that were indiscernible, and so, but you ate them, you know. And instead of starving to death, you ate them. But that's the way you had order until I learned. And you know, I made friends and I began to learn which strip to point to. West of the Rockies, you are on the air. Hello, hello there. Going once, going twice, gone. First-time caller line. You're on the air.
 
 [00:33:21] Caller 5 (Leonard):  
 Hello, Art.
@@ -457,7 +457,13 @@ I don't think that we understand, or at least the general public, a great deal a
 Well, sometimes it's an absolute conversation stopper. And of course, though there's this incredible fascination with death, and what we do is so public that many times people say, "Oh, so you handled such and such a case," and I'll say, "Yes, I did," but you know, I can't really talk about it-not the specifics of it. But the comment I get most frequently is, "How do you do that work? How do you do that work and not get depressed about it?"
 
 [00:47:40] Art Bell:  
-Okay, can I ask that? Yeah. How?
+Okay, can I ask that?
+
+[00:47:41] Janis Amatuzio:  
+Yeah.
+
+[00:47:41] Art Bell:  
+How?
 
 [00:47:42] Janis Amatuzio:  
 Well, for one thing, you really feel like you're making a difference. In order for people to get on with living, they have to grieve, and in order to grieve, they have to have answers. And what we can do is to go in dispassionately and examine some very tragic and horrible circumstances, make sense of them, put them together, give people answers, and give people a chance to go on living.
@@ -475,7 +481,7 @@ Oh, they have the two detectives that come into the room to talk some to somebod
 No, absolutely not.
 
 [00:48:45] Art Bell:  
-I've always wanted to ask that question.
+No, I've always wanted to ask that question.
 
 [00:48:47] Janis Amatuzio:  
 I do have to tell you, when I started in 1978 with Doctor John Coe, the Hennepin County Medical Examiner, I actually did see him smoke a cigar once down in the autopsy room. But that is not done at all anymore. We're now in all of our no smoking zones. But

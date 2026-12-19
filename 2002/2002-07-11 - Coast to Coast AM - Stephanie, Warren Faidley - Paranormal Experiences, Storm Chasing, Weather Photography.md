@@ -1951,7 +1951,7 @@ Yeah, hail.
 And you know you're talking about a softball-size hailstone.
 
 [01:49:34] Art Bell:  
-Saw? Did you say softball?
+Saw? Did you say softball size?
 
 [01:49:35] Warren Faidley:  
 Softball size hail.
@@ -2077,7 +2077,7 @@ Sir, you were in an extremely dangerous situation. The two meter antenna Warren 
 Right? Yeah,
 
 [01:57:20] Art Bell:  
-Maybe 19 inches, or maybe double that, but no bigger. And so for that to be picking up, that means that he was in the immediate electrical field, immediately under electrical field of a storm. Yes.
+Maybe 19 inches, or maybe double that, but no bigger. And so for that to be picking up, that means that he was in the immediate electrical field, immediately under electrical field of a storm, yes?
 
 [01:57:33] Warren Faidley:  
 Oh, absolutely. Matter of fact, our chase vehicles we probably have four or five antennas on there for CBs and scanners and cell phones and all kinds, and also two-meter, 440 rigs we carry to communicate, and I

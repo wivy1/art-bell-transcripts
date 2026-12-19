@@ -526,10 +526,10 @@ Right.
 And I saw radiation, and I was seeing mutations, and I was seeing children dying, and I was seeing abandoned places in this big explosion. And I knew it was called Wormwood. Now I didn't know that back then because I didn't speak Russian or Ukrainian. That wormwood, which is a bittersweet herb that's used for detesting and tonics or natural remedies, that the Ukrainian word for wormwood is Chernobyl. And I just wrote all this down. I said the Soviet Union would collapse in 1989 as part of it. I said the America would go to war in the early parts of 1990, and it would be in the Middle East, and it would be called Storm something. I mean, I said that by 1995, America would be in a place in economic collapse because of literally a conspiracy.
 
 [00:55:37] Art Bell:  
-Dannion, how did you this manner of recording? You wrote these things down. and how do we know? In other words, did somebody else see them? Did you put them in print? Did you publish them? All of this done? No,
+Dannion, how did you this manner of recording? You wrote these things down. and how do we know? In other words, did somebody else see them? Did you put them in print? Did you publish them? All of this done?
 
 [00:55:52] Dannion Brinkley:  
-This went on in the early days, Art. I met with Dr. Raymond Moody. These were conversations that he recorded on tape.
+No, this went on in the early days, Art. I met with Dr. Raymond Moody. These were conversations that he recorded on tape.
 
 [00:55:59] Art Bell:  
 Oh, good, good. That's important. So there are cassette tapes that exist of this conversation from 1975.
@@ -750,10 +750,10 @@ Institutions would collapse.
 That's right.
 
 [01:15:52] Dannion Brinkley:  
-Well, I think that's a thrilling idea, Art. I'm sick of tired of the lying dogs myself. I can't wait. I'm so excited because what happens if the government collapses, Art? You know what you'll do? You'll go next door. Well, maybe not you, Art, because you hide out in the desert. Yes,
+Well, I think that's a thrilling idea, Art. I'm sick of tired of the lying dogs myself. I can't wait. I'm so excited because what happens if the government collapses, Art? You know what you'll do? You'll go next door. Well, maybe not you, Art, because you hide out in the desert.
 
 [01:16:09] Art Bell:  
-I do.
+Yes, I do.
 
 [01:16:09] Dannion Brinkley:  
 But you would go next door to see what your friends doing and what your neighbors doing, and then you would create a true economy instead of a piece of green paper with a dead man's picture on it, and we'd help each other again, and we would begin to build a true way. I mean, when you hear economic collapse, okay, so what? Big deal. We we are collapsed. We are at bankruptcy. It's just a big lie. I mean, and that's what it is. I

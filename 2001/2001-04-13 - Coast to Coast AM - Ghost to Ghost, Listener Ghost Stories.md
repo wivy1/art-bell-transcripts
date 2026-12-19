@@ -814,7 +814,7 @@ Hello, party.
 Yes.
 
 [00:56:36] Caller 11:  
-Hi, I'm from Indiana. I'm private in the U.S. military army.
+Hi, I'm from Indiana. I'm a private in the U.S. military army.
 
 [00:56:42] Art Bell:  
 Oh.

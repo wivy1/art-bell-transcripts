@@ -1425,16 +1425,16 @@ That's chupacabras. Well,
 See, I can't even pronounce
 
 [02:15:15] Art Bell:  
-It. I could easily be. You know, you might
+It. I could easily be.
 
 [02:15:17] Caller 24 (Sam):  
-Be sitting there chomping away right now on a lamb chop.
+You know, you might be sitting there chomping away right now on a lamb chop.
 
 [02:15:19] Art Bell:  
-There may be no real Art Bell. The whole thing may
+There may be no real Art Bell. The whole thing may be a-
 
-[02:15:23] Unknown Speaker 5:  
-Be a. No, this
+[02:15:23] Caller 24 (Sam):  
+No, this
 
 [02:15:24] Caller 24 (Sam):  
 Might be a front. Here's my proposal.
@@ -1472,7 +1472,7 @@ There is a big difference.
 [02:16:22] Art Bell:  
 Yes, sir. What
 
-[02:16:22] Unknown Speaker 6:  
+[02:16:22] Unknown Speaker 5:  
 Is
 
 [02:16:23] Caller 24 (Sam):  
@@ -1979,7 +1979,7 @@ Oh, I don't know about that, but I do have a crystal ball.
 [02:37:03] Caller 32:  
 I Know,
 
-[02:37:04] Unknown Speaker 7:  
+[02:37:04] Unknown Speaker 6:  
 and the
 
 [02:37:04] Art Bell:  
@@ -2441,7 +2441,7 @@ I think it's hilarious that these guys they can say that about Christianity or s
 [02:58:33] Art Bell:  
 No, it's true.
 
-[02:58:36] Unknown Speaker 8:  
+[02:58:36] Unknown Speaker 7:  
 So
 
 [02:58:36] Art Bell:  
@@ -2483,7 +2483,7 @@ Well, that's why Rittmeister here voted for Pat Buchanan
 [02:59:55] Art Bell:  
 Because no, no, you, you, you have, you're not going to be able to vote for Pat Buchanan. I know.
 
-[02:59:59] Unknown Speaker 9:  
+[02:59:59] Unknown Speaker 8:  
 Be
 
 [03:00:00] Caller 38 (Gerhardt):  
@@ -2675,7 +2675,7 @@ Hi,
 [03:10:05] Caller 42:  
 Art. Hi.
 
-[03:10:05] Unknown Speaker 10:  
+[03:10:05] Unknown Speaker 9:  
 Hi.
 
 [03:10:05] Art Bell:  
@@ -2702,7 +2702,7 @@ Have no problem with that. We probably talk about religion more than anybody els
 [03:11:31] Caller 42:  
 You do. One other, a couple of comments I wanted to make to you is, you know, the lady that called in and talked about the fact that, oh, God had separated the races and everything, and a lot of people. Oh, you
 
-[03:11:43] Unknown Speaker 11:  
+[03:11:43] Unknown Speaker 10:  
 Mean
 
 [03:11:44] Art Bell:  
@@ -2942,7 +2942,7 @@ I don't know.
 [03:21:04] Caller 46 (Dan):  
 Yeah. Well, I'm glad that he missed a few on the. The.
 
-[03:21:07] Unknown Speaker 12:  
+[03:21:07] Unknown Speaker 11:  
 Didn't.
 
 [03:21:08] Caller 46 (Dan):  

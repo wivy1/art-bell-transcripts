@@ -38,7 +38,13 @@ Well, I'm going to make a prediction that the Dow Jones average will trade down 
 Oh yeah, you're. Of course, you can make whatever prediction you want. A financial impact Dow to 3,800, but Vince, I will bow down and kiss your foot if that happens. I don't think there's a chance.
 
 [00:15:11] Caller 1 (Vince):  
-Art, do you have your money in the stock market right now? No, and neither do I. Not most of it, you know, pretty much. And you know what, Art? Just about every one of my friends is fully invested. They're all fully invested in the stock market, and
+Art, do you have your money in the stock market right now?
+
+[00:15:14] Art Bell:  
+No.
+
+[00:15:14] Caller 1 (Vince):  
+And neither do I. Not most of it, you know, pretty much. And you know what, Art? Just about every one of my friends is fully invested. They're all fully invested in the stock market, and
 
 [00:15:25] Art Bell:  
 Well, that's just plain foolish.
@@ -62,7 +68,13 @@ Art, about two months ago, I was fishing off the back end of Catalina Island, an
 You mean you lost ten hours of time?
 
 [00:17:00] Caller 2 (Pat):  
-Ten hours of time, minimum. And the reason why I know is because the area that I was in, I happened to have a Loran which checks the bottom of the ocean for its contour, and I had set the Loran at a certain time, that I had found the spot, I had clicked it in. Right. And when I went back to it was ten hours later. And at that time, the only thing that I remember about the experience was that a major contact with alien life will make place November 15th-ish.
+Ten hours of time, minimum. And the reason why I know is because the area that I was in, I happened to have a Loran which checks the bottom of the ocean for its contour, and I had set the Loran at a certain time, that I had found the spot, I had clicked it in.
+
+[00:17:19] Art Bell:  
+Right.
+
+[00:17:20] Caller 2 (Pat):  
+And when I went back to it was ten hours later. And at that time, the only thing that I remember about the experience was that a major contact with alien life will make place November 15th-ish.
 
 [00:17:38] Art Bell:  
 Wait a minute. Take place, right? Is what you're trying to say?

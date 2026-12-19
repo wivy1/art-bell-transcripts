@@ -533,7 +533,7 @@ There you go, Larry Hunter. Evening, Richard, or not Richard, but Art.
 Good evening, Larry. Welcome back again. And for those who don't recall, Larry Hunter joined Richard as we explained what was going on in Egypt. Basically, a secret dig going from the king's to the queen's chamber for some unknown reason. And Larry Hunter actually sent me a piece of limestone from the center of the Great Pyramid. And Larry, it's all yours.
 
 [01:03:15] Larry Hunter:  
-Thank you, Art. What I was going to do was take off the lead of Vance and kind of introduce what I had suggested to him. Is that astroarchaeology is really a new science that if we listen to the words of people, is that what's up above is also on the earth? Well, I spent a good amount of time in Egypt, as you know, and not only was I doing a project for Richard, but I have my own research that I was doing in conjunction at the same time, overhead, please.
+Thank you, Art. What I was going to do was take off the lead of Vance and kind of introduce what I had suggested to him, is that astroarchaeology is really a new science that if we listen to the words of people, is that what's up above is also on the earth? Well, I spent a good amount of time in Egypt, as you know, and not only was I doing a project for Richard, but I have my own research that I was doing in conjunction at the same time, overhead, please.
 
 [01:03:51] Art Bell:  
 I'm sorry.
@@ -584,7 +584,13 @@ Yes, sir.
 Would you tell the audience, for the sake of time, please, what all of this means?
 
 [01:13:55] Larry Hunter:  
-Well, it means that they're trying to get in and finish off these sequences that Vance is talking about when he's describing the phoenix as a bird that has destroyed itself. That in the mercury or the what was the element you talked about, myrrh? Well, in Egypt they call it mercury and they bring the genies with it. But this myrrh in this egg is sort of the symbolic transferring of the power of that phoenix to someone, and I don't think that Zahi Hawass and the group that are up there going through the methods that they're going through are the ones that all this is for. There's someone out there for sure that's supposed to receive this and bring the age of enlightenment to humanity, and it's in the openness and the rightfulness of which we proceed that that can take place in the open with eyes and awareness of all humanity, because it isn't for their own personal egos or their own personal. Part.
+Well, it means that they're trying to get in and finish off these sequences that Vance is talking about when he's describing the phoenix as a bird that has destroyed itself. That in the mercury or the, what was the element you talked about, Vance?
+
+[01:14:08] Vance Davis:  
+Myrrh.
+
+[01:14:09] Larry Hunter:  
+Myrrh. Well, in Egypt they call it mercury and they bring the genies with it. But this myrrh in this egg is sort of the symbolic transferring of the power of that phoenix to someone, and I don't think that Zahi Hawass and the group that are up there going through the methods that they're going through are the ones that all this is for. There's someone out there for sure that's supposed to receive this and bring the age of enlightenment to humanity, and it's in the openness and the rightfulness of which we proceed that that can take place in the open with eyes and awareness of all humanity, because it isn't for their own personal egos or their own personal. Part.
 
 [01:14:51] Art Bell:  
 Yes.
