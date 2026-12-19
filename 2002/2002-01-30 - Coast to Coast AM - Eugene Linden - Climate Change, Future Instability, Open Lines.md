@@ -221,7 +221,10 @@ Yeah, it was a freezing rain.
 Freezing rain. Yeah. Okay.
 
 [00:26:11] Caller 2 (Tyler):  
-Yeah. With thunder and lightning and all the work, good work, lightning.
+Yeah. With thunder and lightning and all the work, good work, good stuff.
+
+[00:26:15] Art Bell:  
+Thunder and lightning.
 
 [00:26:16] Art Bell:  
 Where do you say you were in Wichita, Kansas?

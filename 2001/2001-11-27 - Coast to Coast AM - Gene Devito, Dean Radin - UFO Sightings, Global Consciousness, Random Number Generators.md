@@ -134,7 +134,7 @@ And it's not a Cessna.
 No,
 
 [00:09:14] Gene DeVito:  
-And what was really amazing was when it faded out and reappeared again, several miles west. It was only like two or three seconds, you know. I think well, just travel from there to there so fast, unless it was another one that popped up, but I don't think so because it was at the same latitude, you know. Then it, just then it faded out, then shot back again to the left, and I could see it when it got bright again. Of course, there was no sound, and it just hovered, you know. It was just really weird.
+And what was really amazing was when it faded out and reappeared again, several miles west. It was only like two or three seconds, you know. I think, well, it just traveled from there to there so fast, unless it was another one that popped up, but I don't think so because it was at the same latitude, you know. Then it, just then it faded out, then shot back again to the left, and I could see it when it got bright again. Of course, there was no sound, and it just hovered, you know. It was just really weird.
 
 [00:09:43] Art Bell:  
 Of course, was there anybody else in your house that also saw it?
@@ -680,7 +680,7 @@ I saw that V object,
 Some sort of V-shaped object.
 
 [00:37:30] Caller 7:  
-Yeah, and I over Henderson,
+Yeah, and I saw it over Henderson,
 
 [00:37:34] Art Bell:  
 Henderson, Nevada.
@@ -1103,7 +1103,7 @@ Well, it's worse than that. It's the-
 It is worse.
 
 [01:13:48] Dean Radin:  
-I guess it's the astronomer looking up at the sky and finding some amazing thing, and then goes out over the newswires, and everyone turns on their lights and tries to see it. And of course, the use of the telescope immediately disappears.
+I guess it's the astronomer looking up at the sky and finding some amazing thing, and then it goes out over the newswires, and everyone turns on their lights and tries to see it. And of course, the use of the telescope immediately disappears.
 
 [01:14:00] Art Bell:  
 Precisely. So, just the news of your project, your ongoing project, creates additional non-randomness as people consider the concept. Is that- would that be fair?
@@ -1892,7 +1892,7 @@ Is it?
 It's a reverie state.
 
 [02:24:08] Art Bell:  
-If that's the perfect state that I should be having, all kinds of psychic experiences. Hold on, doctor, we're at the bottom of the hour, and I really do have to get some calls on. But this is surely fascinating stuff, isn't it? My guest is Dr. Dean Radin. I'm Art Bell, and you're listening to Coast to Coast AM.
+Well, if that's the perfect state, then I should be having all kinds of psychic experiences. Hold on, doctor, we're at the bottom of the hour, and I really do have to get some calls on. But this is surely fascinating stuff, isn't it? My guest is Dr. Dean Radin. I'm Art Bell, and you're listening to Coast to Coast AM.
 
 [02:25:29] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.

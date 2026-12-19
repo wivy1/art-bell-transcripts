@@ -1282,7 +1282,7 @@ I know movies, and I've been on a bunch of sets. There's always a whole lot of t
 Now they there's a there's a lot of places to get them out here. Believe me,
 
 [01:31:33] Art Bell:  
-I'm sure that would.
+Yeah, I'm sure. That would be—
 
 [01:31:36] Caller 7 (John):  
 So anyway, the the thing I wanted to discuss with you is, you know, I was obviously you know horrified by the events of nine eleven like everybody else. But funny enough, I was actually going to Paramount that morning
@@ -1633,7 +1633,7 @@ Well, he was kind of wasted, so it's possible that he was tuned into that kind o
 Could be. I mean, you think she'd go for the hubby instead of the guy next door? But well,
 
 [01:50:35] Caller 13 (Tim):  
-It was kind of hard to figure out. Maybe he beat her or something.
+It was kind of hard to figure out. Maybe he beat her or something. I don't know.
 
 [01:50:38] Art Bell:  
 Yeah, I mean, how are we to know, right? Very interesting. Thank you. Well, tapping on the shoulder is a strong hint. No, hey yo, I'm here. But the next door neighbor's wife, huh? And he was wasted. His word at the time. West of the Rockies, you're on the air. Good morning.

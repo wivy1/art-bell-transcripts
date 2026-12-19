@@ -1571,7 +1571,7 @@ Yes, hi, Art.
 Hello.
 
 [02:12:45] Caller 27 (Bill):  
-Eberhart. Have you heard about the electrical vehicles that GM produced? They called them the EV1. They were produced in California, and the batteries that they had developed at those time at that time got approximately 60 miles on a charge, which the average person drives about 29 miles.
+Dr. Eberhart. Have you heard about the electrical vehicles that GM produced? They called them the EV1. They were produced in California, and the batteries that they had developed at those time at that time got approximately 60 miles on a charge, which the average person drives about 29 miles.
 
 [02:13:11] Mark Eberhart:  
 Right.
