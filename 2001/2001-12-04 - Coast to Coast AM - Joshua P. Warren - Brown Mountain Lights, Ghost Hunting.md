@@ -1742,7 +1742,7 @@ So anyway, he took me over to his house. He showed me to the backyard, and he sh
 And what do you mean to no avail? I would think human remains would be of high interest.
 
 [02:21:36] Caller 10 (Eric):  
-Well, I certainly would too. And the best thing I got out of him, I said, "Well, you know, I'm going to just go back and get that bone." He said, and one of the sheriff said, "No, no, you know, you don't run ramifications if you know, you have a human bone, blah, blah, blah."
+Well, I certainly would too. And the best thing I got out of him, I said, "Well, you know, I'm going to just go back and get that bone." He said, and one of the sheriff said, "No, no, you know, you don't want ramifications if you know, you have a human bone, blah, blah, blah."
 
 [02:21:48] Art Bell:  
 That was my point. So if you're telling him that someone has a human bone, you would think, oh
