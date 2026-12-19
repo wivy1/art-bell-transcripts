@@ -401,7 +401,7 @@ Okay.
 He said, "Look, why would they answer with a crop circle? Why would they answer by tampering with our crops? A signal that we would send out such a strong signal near the hydrogen frequency. Why answer in crops?" Now, bear in mind, Seth has not had an opportunity to personally see this yet because, of course, it'll blow you away, and he is going to see it by the time he's on Monday in the first hour. He's a skeptical guy, and that's fine. And his big question was, why answer in crops?
 
 [00:17:03] Richard C. Hoagland:  
-Well, why not? I mean, the whole SETI idea that you send a radio signal out and maybe get a message back is terrestrial. It's our idea of how ET would phone home, but that doesn't mean it's their idea. I years ago had an idea myself regarding why the crops, why the glyphs in the crops, and it goes back to something that Marshall McLuhan said. Remember Marshall McLuhan, the big media guy who was the philosopher in Canada who was commenting about television and radio and hot and cold media and how people relate to information more through one than the other. And I mean that's why you're such a success on radio because it's the medium of imagination, and you cannot separate, he said, the medium from the message. So I started thinking, why would you know E.T.s or aliens or extraterrestrials deliver information in crop fields? Well, one thing about crops is their biology. They're living organisms, and so are we.
+Well, why not? I mean, the whole SETI idea that you send a radio signal out and maybe get a message back is terracentric. It's our idea of how ET would phone home, but that doesn't mean it's their idea. I years ago had an idea myself regarding why the crops, why the glyphs in the crops, and it goes back to something that Marshall McLuhan said. Remember Marshall McLuhan, the big media guy who was the philosopher in Canada who was commenting about television and radio and hot and cold media and how people relate to information more through one than the other. And I mean that's why you're such a success on radio because it's the medium of imagination, and you cannot separate, he said, the medium from the message. So I started thinking, why would you know E.T.s or aliens or extraterrestrials deliver information in crop fields? Well, one thing about crops is their biology. They're living organisms, and so are we.
 
 [00:18:03] Art Bell:  
 That's true.
@@ -908,7 +908,7 @@ Right.
 Which just coincidentally has now lost a key instrument.
 
 [00:42:15] Art Bell:  
-I know they're working hard trying to.
+I know they're working hard trying to find out.
 
 [00:42:16] Richard C. Hoagland:  
 The radiation measuring instrument MARIE, which would be a critical part of testing our model, suddenly went bonkers last week.
@@ -1430,7 +1430,7 @@ They sure are. Oh my! Hold on.
 There's more. There's more.
 
 [01:46:18] Art Bell:  
-I'm sure there is. Hold it right there. Can't imagine that one drop of a woman's blood, a pregnant woman analyzed in Europe, produces a picture of the fetus the woman is carrying. I'm Art Bell and this is Coast to Coast AM. We're calling this the Isaiah Effect.
+I'm sure there is. Hold it right there. Try and imagine that. One drop of a woman's blood, a pregnant woman analyzed in Europe, produces a picture of the fetus the woman is carrying. I'm Art Bell and this is Coast to Coast AM. We're calling this the Isaiah Effect.
 
 [01:48:24] Art Bell:  
 This has merit. It says it's a fax that just arrived. It says "Hi, Art and Gregg. There is no question that group consciousness with prayer or what I call willful intent not only saved my life, but also allowed me to enter a parallel universe. I'm very grateful and hope you both continue this type of research. By the way, I think the work of the German scientist Max Planck proved that we have come nowhere near understanding the quantum nature of ourselves and the universe in the 101 years since he put forth his theory of quantum physics. I thoroughly support the work that Gregg is doing, and have a first-hand understanding that it is true." Signed, with purpose, Dannion Brinkley.
