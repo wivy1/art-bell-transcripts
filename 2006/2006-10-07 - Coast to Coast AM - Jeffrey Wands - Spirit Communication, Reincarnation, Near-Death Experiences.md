@@ -1179,7 +1179,7 @@ I was going to ask what he thought about 2012 and all the things leading up to t
 All right, good. I'm glad you did. We've been a lot of speculation, Jeffrey. I know this is not necessarily your forte, but 2012, of course, is the end of the Mayan calendar, and many people want to know whether it's the end of everything else.
 
 [01:54:09] Jeffrey Wands:  
-Well, I mean, I would say to you, I haven't had any indication of that, so I wouldn't go out on the limb tonight and say to you that I'm 100 convinced in that time frame. I mean, I know we're constantly being tested in the world, and I'm sure you know you were talking about North Korea and you know the whole idea of the nuclear stuff. But I'm not inclined to believe that we're not going to be here in 2012.
+Well, I mean, I would say to you, I haven't had any indication of that, so I wouldn't go out on the limb tonight and say to you that I'm 100% convinced in that time frame. I mean, I know we're constantly being tested in the world, and I'm sure you know you were talking about North Korea and you know the whole idea of the nuclear stuff. But I'm not inclined to believe that we're not going to be here in 2012.
 
 [01:54:32] Art Bell:  
 Is there anything at all as you look out ahead of all of us, Jeffrey? If you ever do that, if you ever try to simply look out ahead, you don't see any sudden darkness or a sudden wall or inability to see past a certain time, as in the whole world ending? Do you?

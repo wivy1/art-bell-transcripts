@@ -1120,7 +1120,7 @@ It's too bad for people who are in that point of view about me. It just doesn't 
 Ah, they're reacting. Ah, to a challenge to their faith and belief system.
 
 [01:51:35] John Hogue:  
-And you know, it's a strange thing because if people are 100 sure of their beliefs, how can somebody like me, a gossip, a
+And you know, it's a strange thing because if people are 100% sure of their beliefs, how can somebody like me, a gossip, a
 
 [01:51:44] Art Bell:  
 Dilettante,

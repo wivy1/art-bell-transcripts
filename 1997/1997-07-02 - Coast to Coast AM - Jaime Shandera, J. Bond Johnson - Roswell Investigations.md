@@ -104,19 +104,34 @@ Well, that's a very good question. It's one that nobody can answer on the street
 As a matter of fact, if you look at the Roswell celebration coming up as a commercial venture, it seems to me that the people who are putting this on should have authored a letter of absolute thanks to the Air Force for that press conference because nothing could have given it a bigger boost than what they did. Do you agree?
 
 [00:20:53] Jaime Shandera:  
-I totally agree, 100.
+I totally agree, 100%.
 
 [00:20:55] Art Bell:  
 Jaime, hold on. We'll be back to you in a moment. This will be quite an evening from the high desert, near Dreamland, this is Coast to Coast AM.
 
 [00:21:44] Ross Mitchell (recording):  
-Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:22:06] Art Bell:  
-That's who we are. My guest is Jaime Shandera. Coming up at the beginning of the next hour, we will be joined by J. Bond Johnson, Ph.D., who is the photographer who actually shot the photographs, most of the pictures in General Ramey's office, the pictures of the Roswell debris. And this is the only way that I can see that we are going to begin to get to the truth about what really occurred in 1947, not 1953 through 1969. So that's what we're all about tonight and for the next few days. We'll get back to Jaime in a moment. Back now to Jaime. Are you there? I hear him. Okay, Jaime. Good. If you would, how sure are you that what crashed at Roswell was not a balloon or a balloon train, and that the dummies that they showed us were not, in fact, the bodies that everybody were recovered along with a craft at Roswell or near Roswell.
+That's who we are. My guest is Jaime Shandera. Coming up at the beginning of the next hour, we will be joined by J. Bond Johnson, Ph.D., who is the photographer who actually shot the photographs, most of the pictures in General Ramey's office, the pictures of the Roswell debris. And this is the only way that I can see that we are going to begin to get to the truth about what really occurred in 1947, not 1953 through 1969. So that's what we're all about tonight and for the next few days. We'll get back to Jaime in a moment.
+
+[00:22:52] Art Bell:  
+Back now to Jaime. Are you there?
+
+[00:22:54] Jaime Shandera:  
+I sure am.
+
+[00:22:55] Art Bell:  
+Okay, Jaime. Good. If you would, how sure are you that what crashed at Roswell was not a balloon or a balloon train, and that the dummies that they showed us were not, in fact, the bodies that everybody has claimed were recovered along with a craft at Roswell or near Roswell?
 
 [00:23:21] Jaime Shandera:  
-I'm absolutely 100 positive. How? All right. It's a whole stacked and layered scenario that is actually quite fascinating because it takes place over several time zones all at the same time.
+I'm absolutely 100% positive.
+
+[00:23:23] Art Bell:  
+How?
+
+[00:23:24] Jaime Shandera:  
+All right. It's a whole stacked and layered scenario that is actually quite fascinating because it takes place over several time zones all at the same time.
 
 [00:23:32] Art Bell:  
 All right.
