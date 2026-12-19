@@ -25,7 +25,7 @@ So Ray Santilli was willing to give a piece of the original 16-millimeter autops
 Wow!
 
 [00:05:21] Michael Hesemann:  
-And it would be impossible to take unexposed double-edged film from 1947 and then expose it today and get any sort of usable image. So we can clearly exclude any photographic fake or forgery.
+And it would be impossible to take unexposed Super XX film from 1947 and then expose it today and get any sort of usable image. So we can clearly exclude any photographic fake or forgery.
 
 [00:05:38] Art Bell:  
 All right. Let me be clear, Michael. Are you able to hear me all right?
@@ -43,7 +43,7 @@ Right. That is absolutely correct.
 All right. One thing, Michael, that many people are asking about here in the states is that many of the old films of that kind have little lines and streaks and blurs in them, and they did not notice that in this film.
 
 [00:06:21] Michael Hesemann:  
-Because it's never, never run through a projector. Actually, the cameraman developed it and kept it, and it never run through a projector. And another thing is that, of course, Ray Santilli chemically cleaned the material before he projected it on Betacam material.
+Because the film was never, never run through a projector. Actually, the cameraman developed it and kept it, and it never run through a projector. And another thing is that, of course, Ray Santilli chemically cleaned the material before he projected it on Betacam material.
 
 [00:06:41] Art Bell:  
 Of course. Well, that would answer that as well. This is beginning to look more and more like the real thing.
@@ -650,7 +650,10 @@ Yeah, that that you know as I said, I mean it it it it is it is in my in my unde
 But it has this profound effect. And when you go into that King's Chamber or any of the other chambers, and go quiet, you get into a meditative state. You can't do it when there's a whole bunch of people around. It's like listening to Bach when you're in the middle of the Super Bowl. When you go in there and you really listen, you get hit with something inexplicable, and almost everybody gets hit. I think the only way you don't get hit is if you're dead inside. If you're really dead, you probably do get hit. I think that's how what they were used for. But so yes, they're instruments, whether or not they're you know in the sense of our radio transmitter or something like that. Who knows? But they they certainly served some some kind of incredible technological function that we don't really understand. That we're just beginning to understand.
 
 [01:15:28] Art Bell:  
-All right, John, hold it right there. Now to my guest. We've only got about a minute before the bottom of the hour, so a quick question from somewhere out east of the Rockies. Where are you, sir?
+All right, John, hold it right there.
+
+[01:15:38] Art Bell:  
+Now to my guest. We've only got about a minute before the bottom of the hour, so a quick question from somewhere out east of the Rockies. Where are you, sir?
 
 [01:15:46] Caller 5 (Transformer):  
 Ah, yes, I'm in Montana.

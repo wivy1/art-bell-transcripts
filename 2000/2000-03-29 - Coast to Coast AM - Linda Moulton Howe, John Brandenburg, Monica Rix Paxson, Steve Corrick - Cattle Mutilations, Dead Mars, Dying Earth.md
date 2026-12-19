@@ -515,7 +515,7 @@ Well, I'm afraid this happens sometimes.
 Well, you're the closest person to NASA that I have ever, ever heard admit that.
 
 [00:51:12] John Brandenburg:  
-Well, I, you know, it was as stunning to us as to me as it was to Steve Korak was also there and heard this, and it was just astonishing. And it was. I went then later in the day to a meeting where a fellow was talking about landings to prepare for a man landing, and this was being done by JPL's cooperative program. And he spoke glowingly of the man mission, and everyone else on his team looked like they were having terrible migraine headaches. They one of his deputy actually covered his face with his hands during the little preliminary speech about this landing. So there is a great deal of conflict, I believe, between people who feel that Mars ought to be preserved for the unmanned robotic exploration, and those who
+Well, I, you know, it was as stunning to us as to me as it was to Steve Corrick was also there and heard this, and it was just astonishing. And it was. I went then later in the day to a meeting where a fellow was talking about landings to prepare for a man landing, and this was being done by JPL's cooperative program. And he spoke glowingly of the man mission, and everyone else on his team looked like they were having terrible migraine headaches. They one of his deputy actually covered his face with his hands during the little preliminary speech about this landing. So there is a great deal of conflict, I believe, between people who feel that Mars ought to be preserved for the unmanned robotic exploration, and those who
 
 [00:52:09] Art Bell:  
 At the expense of the

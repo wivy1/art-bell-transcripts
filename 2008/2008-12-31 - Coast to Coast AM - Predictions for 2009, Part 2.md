@@ -424,7 +424,7 @@ Really? There's going to be so many meteors that they're going to be on the grou
 Yeah, just in a small area, not worldwide, but just in one little neck of the woods.
 
 [00:25:16] Art Bell:  
-That's a very unusual, specific prediction, if I might ask. How did you come by this?
+That's a very unusual, specific prediction. If I might ask, how did you come by this?
 
 [00:25:24] Caller 8 (Tommy):  
 Well, I'm just into astronomy and space and all that. It's just a feeling that I've had for a while. I was almost going to say that the Earth would shake; the whole Earth would shake. But I went with the meteorites instead.
@@ -436,7 +436,7 @@ Okay, done deal. Number 53 and a very unusual one at that.
 All right, all right. It's been a pleasure talking with you.
 
 [00:25:48] Art Bell:  
-Well, pleasure talking to you too. Don't worry, huh? Wouldn't that be something if it was in a? And I guess it actually could be in a fairly specific area. If there was a cluster of meteors that came in, they could hit in a sort of a regional area, and that would be that. Wildcard line, you are on the air. Good morning.
+Well, a pleasure talking to you too. February, huh? Wouldn't that be something if it was in a? And I guess it actually could be in a fairly specific area. If there was a cluster of meteors that came in, they could hit in a sort of a regional area, and that would be that. Wildcard line, you are on the air. Good morning.
 
 [00:26:10] Caller 9 (Jim):  
 How you doing, Art? Happy New Year!

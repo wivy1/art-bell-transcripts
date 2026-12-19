@@ -338,7 +338,10 @@ But now the question you're asking are: is it sexual or is it reproductive that 
 Well, you know, I've heard both. In other words, I've had people on my show that I consider very serious, who have reported what they say is sexual contact, which results, I guess, in reproduction. But then the opposite as well. Those who report sort of a clinical type of reproductive investigation, Doctor. Hold on, we're at the top of the hour. We'll be right back. Doctor David M. Jacobs is my guest, associate professor of history at Temple University. And by now, you should be listening very carefully. I'm Art Bell. This is Coast to Coast AM.
 
 [00:44:01] Art Bell:  
-That would be me. Good morning, Dr. David M. Jacobs, associate professor of history at Temple University, is my guest, and he'll be right back. Back now to Temple University's Dr. David Jacobs. Dr. Jacobs, welcome back.
+That would be me. Good morning, Dr. David M. Jacobs, associate professor of history at Temple University, is my guest, and he'll be right back.
+
+[00:44:17] Art Bell:  
+Back now to Temple University's Dr. David Jacobs. Dr. Jacobs, welcome back.
 
 [00:44:22] David M. Jacobs:  
 Thank you, Art.

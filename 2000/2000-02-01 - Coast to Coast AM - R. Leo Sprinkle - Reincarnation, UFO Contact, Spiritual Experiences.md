@@ -1727,10 +1727,10 @@ Ah, I do.
 Okay.
 
 [02:22:36] Caller 16 (James):  
-Yeah. This is James talking to you from Lumberton, North Carolina.
+Yeah. This is James talking to you from Lumberton, North Carolina. Listen to WFNC.
 
 [02:22:44] Art Bell:  
-Listen, WFNC. Lumberton, North Carolina.
+Lumberton, North Carolina.
 
 [02:22:46] Caller 16 (James):  
 Yeah, we've had double whammies with the
