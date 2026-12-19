@@ -214,7 +214,7 @@ Yeah.
 But it just-it seems like there's too many stories.
 
 [00:26:41] Caller 2:  
-That's it, and you know, that that's that's exactly my point. I mean, I can see the skeptic's point of view, but you know, until you've experienced it, it's just it's too real, and you know, too many people experience the same kinds of feelings. You know what I'm saying? It's almost like with the UFOs and aliens. You know, all these people that describe the exact same thing that they've never met. You know, it's kind of almost like the same scenario.
+That's it, and you know, that that's that's exactly my point. I mean, I can see the skeptic's point of view, but you know, until you've experienced it, it's just it's too real, and you know, too many people experience the same kinds of feelings. You know what I'm saying? It's almost like with the UFOs and aliens. You know, all these people that describe the exact same thing, that have never met. You know, it's kind of almost like the same scenario.
 
 [00:27:06] Art Bell:  
 I appreciate your call, sir.
@@ -294,7 +294,7 @@ Why don't we protect ourselves against the corporations who are embezzling money
 Well, I know you can serve it up the way you are, which is a compassionate way. But in fact, if you look at all the money we spend, about two thirds of it to three quarters goes for the kind of programs that you're talking about. A big part of our budget.
 
 [00:30:38] Caller 3:  
-Does a big part of our budget go for the defense too?
+But doesn't a big part of our budget go for the defense, too?
 
 [00:30:40] Art Bell:  
 Well, defense has been scaled back drastically, and it's continuing to go down. No, most of our budget goes for social programs and paying back the debt that we've incurred.
@@ -318,7 +318,7 @@ So what do you propose to do about it?
 Well, I'll tell you. Most revolutions that have occurred in the world occur when the middle class, the great middle class, is no longer more or less satisfied. Revolutions rarely occur where you have a big middle class in any society. So it will eventually take care of itself. If things get too far out of proportion, there will be a revolution. If the middle class basically gets too unhappy, there will be a revolution. And I suppose it's a self-correcting process. Other than that, I don't know what to tell you.
 
 [00:32:10] Caller 3:  
-Well, thanks. The other thing I throw out maybe to listeners is the concept of a single-payer health care plan. What people think about that?
+Well, thanks. The other thing I want to throw out maybe to listeners is the concept of a single-payer health care plan. What people think about that?
 
 [00:32:16] Art Bell:  
 All right, thank you. Actually, I'm not in favor of that. That, of course, is out-and-out socialism. However, I have frequently thought that a single payer plan might be better than what it is that President Clinton is presently proposing. It's so damn complicated and screws everything up. If we're going to do it, we might as well do it with the simple single payer plan. On the toll free line, you're on the air. Hello.
@@ -348,7 +348,7 @@ Yeah.
 Yes. Okay. Is your radio off, sir?
 
 [00:33:00] Caller 4:  
-No, it's not.
+No, it's on.
 
 [00:33:00] Art Bell:  
 Would you turn it off, please?
@@ -411,7 +411,7 @@ Yes,
 But that is not a reason to start risking the rights of Americans. As Abraham Lincoln said, "Those who trade rights for security, neither ask nor deserve either of them."
 
 [00:34:23] Art Bell:  
-Right, exactly right. All right, sir. Well, I take your comment and I thank you. And it is yet another comment dimension to the card business. I don't know. There's a lot of ills that would be controllable with such a card. A lot of crime would be eliminated. A lot of welfare cheating would be eliminated. A lot of cheating the government period would be eliminated. Illegal immigration could be taken care of. At least we'd have the right to ask who's an American citizen and who is not. But there would be a trade-off, wouldn't there? There might be more comfort. There might be more security for the average citizen, even economic security. I mean, you look at California, and they're spending about $3 billion a year on illegal immigrants. That amounts to about a tenth of the total state budget. They're going broke. They are going broke. They cannot continue to do it. So something's got to be done. Here is a proposal to do it. What do you think about it? So far, kind of a mixed reaction. On the toll-free line, you're on the air. Good morning.
+Right, exactly right. All right, sir. Well, I take your comment and I thank you. And it is yet another comment dimension to the card business. I don't know. There's a lot of ills that would be controllable with such a card. A lot of crime would be eliminated. A lot of welfare cheating would be eliminated. A lot of cheating in the government, period, would be eliminated. Illegal immigration could be taken care of. At least we'd have the right to ask who's an American citizen and who is not. But there would be a trade-off, wouldn't there? There might be more comfort. There might be more security for the average citizen, even economic security. I mean, you look at California, and they're spending about $3 billion a year on illegal immigrants. That amounts to about a tenth of the total state budget. They're going broke. They are going broke. They cannot continue to do it. So something's got to be done. Here is a proposal to do it. What do you think about it? So far, kind of a mixed reaction. On the toll-free line, you're on the air. Good morning.
 
 [00:35:37] Caller 5:  
 Good morning.
@@ -520,7 +520,7 @@ And the show on angels has received all kinds of comment. I saw it on NBC. I hop
 All right. So that's kind of a catch up on what we've been talking about. Back to the lines on the wild card line. You're on the air. Good morning.
 
 [00:46:13] Caller 6:  
-Good morning, Art. Calling from Bakersfield.
+Good morning, Art. I'm calling from Bakersfield.
 
 [00:46:15] Art Bell:  
 Bakersfield, KNZR. Yes.
@@ -532,7 +532,7 @@ I wondered if you had a chance to watch Dateline NBC tonight, also on alien abdu
 No, you know I missed that one.
 
 [00:46:23] Caller 6:  
-Oh, that's shame. It was interesting, actually, though. I believe Forty Eight Hours pretty much covered this piece. It was like a copycat piece, but
+Oh, that's a shame. It was interesting, actually, though. I believe Forty Eight Hours pretty much covered this piece. It was like a copycat piece, but
 
 [00:46:33] Art Bell:  
 Oh, I see.
@@ -571,10 +571,10 @@ It is shocking. I agree with you. It is shocking. And I I too I I kind of wonder
 I don't know. There's nothing to dislike about people than their skin color.
 
 [00:48:00] Art Bell:  
-It's such a waste-god awful waste of energy and time and productivity-and even arguing about things that really matter. It's just a waste.
+It's such a waste, a god-awful waste of energy and time and productivity-and even arguing about things that really matter. It's just a waste.
 
 [00:48:09] Caller 6:  
-I bet. I wanted to ask you also. What was your take on the Angels program? How does it make you feel? Because I just tuned in at twelve, and I noticed your.
+You bet. I wanted to ask you also. What was your take on the Angels program? How does it make you feel? Because I just tuned in at twelve, and I noticed your.
 
 [00:48:17] Art Bell:  
 Yeah, my. I guess my answer would be it left me hopeful. I'm. You know, I'm a terrible doubter. I. I hate to say it, but I am. It left me hopeful. It left me. It scared me a couple of times. It not scared me. Put a chill up my spine. Whatever it is, it does that. It put a big one right up my spine.
@@ -616,7 +616,7 @@ I really believe the last lady that you just talked to, she spoke about that the
 Right,
 
 [00:50:22] Caller 7 (Jerry):  
-And I kind of sort of believe along that line that the God, I believe in God, believe in pretty fundamental Bible believing, believe that God created the angels and below him and man's created below the angels, and that we are spiritual beings with a body and.
+And I kind of sort of believe along that line that the God, I believe in God, believe in pretty fundamental Bible believing, I believe that God created the angels and below him and man's created below the angels, and that we are spiritual beings with a body and.
 
 [00:50:45] Art Bell:  
 But angels are not the departed.
@@ -658,7 +658,7 @@ And you know, there's a lot of discussion about why that is. And without going i
 Well, there's two ways to look at it. Either the human mind once used a lot more of its brain, and now is actually using less. Kind of depressing, or the other way around-that we are progressing, that evolution continues with the hand of God. Thank you, and that we will eventually use more and more of our brain. That's a more pleasant one to believe.
 
 [00:52:41] Caller 7 (Jerry):  
-That's maybe the more pleasant, but I tend to agree with the first-that that at one time, you know, if you believe in a literal translation, that at one time man didn't have that full use and capacity of his brain.
+That's maybe the more pleasant, but I tend to agree with the first-that that at one time, you know, if you believe in a literal translation, that at one time man did have that full use and capacity of his brain.
 
 [00:52:55] Art Bell:  
 Well, that's depressing. I mean, that that means that we are in effect devolving and not evolving.
@@ -754,7 +754,7 @@ Art Phoenix.
 Yes, sir. KFYI.
 
 [00:57:11] Caller 9:  
-Yep, glad that they made that smart choice in the air.
+Yep, glad that they made that smart choice to get me on the air.
 
 [00:57:14] Art Bell:  
 Thank you.
@@ -808,10 +808,10 @@ Oh, she said she was.
 Who had? Yeah, but who had first offered you food stamps and and proven that she was willing to commit a crime? I mean, I mean, you kind of walked into that one.
 
 [00:59:20] Caller 9:  
-Well, maybe I did, but see, I just I feel sorry for people, and I I've learned my lesson not to help.
+Well, maybe I did, but see, I just I feel sorry for people, and I I've learned my lesson not to help anyone.
 
 [00:59:24] Art Bell:  
-You know what? You know what? Let me tell you. Same thing happened to me. I was at a little Seven Eleven in Las Vegas. This lady came to me with this terrible story with a child. Said she needed to get back to California. Please, please, would you help me? Give me some money. I'll send it back to you. I said okay. I think I gave her $35, and I expected she was with her child on the way to California. Next night, went back to the same place. There she was, hustling somebody with the exact same story.
+You know what? You know what? Let me tell you. Same thing happened to me. I was at a little Seven Eleven in Las Vegas. This lady came to me with this terrible story with a child. Said she needed to get back to California. Oh, please, please, would you help me? Give me some money. I'll send it back to you. I said okay. I think I gave her $35, and I expected she was with her child on the way to California. Next night, went back to the same place. There she was, hustling somebody with the exact same story.
 
 [00:59:52] Caller 9:  
 Feel real bad inside, honest.
@@ -1041,7 +1041,7 @@ Well, you know, I don't know. It's like being in a warehouse kind of store tonig
 Didn't have the feel of handwork, good, solid American product.
 
 [01:11:42] Caller 12 (Bryce):  
-Not even Americans, so much as human, you know, as human spirit behind it. And it's quantity versus quality, you know. And
+Not even Americans, so much as human, you know, there's a human spirit behind it. And it's quantity versus quality, you know. And
 
 [01:11:56] Art Bell:  
 Well, I tell you, sir, it is. It is. I say to you, it is depressing.
@@ -1104,7 +1104,7 @@ Yes, one of the great ones was the Forbin Project.
 Yeah. Well, I kind of look at our government like that, in the fact that what we got on right now is a race between between the government, the big computer, and the creator, the states of America. And the big big races can the states of America unplug it before it demolishes its creator?
 
 [01:14:54] Art Bell:  
-I'm not sure that it's a process that can be reversed. You know, it sounds good, unplug it. But the way civilization is going right now, and the social structure appears to be breaking down, I'm not sure the answer is that there's a way to stop it. Now I'm the one who's digging out the depression. Thank you very much for the call.
+I'm not sure that it's a process that can be reversed. You know, it sounds good, unplug it. But the way civilization is going right now, and the social structure appears to be breaking down, I'm not sure the answer is that there's a way to stop it. Now I'm the one who's dishing out the depression. Thank you very much for the call.
 
 [01:15:15] Caller 13:  
 Thank you.
@@ -1321,7 +1321,7 @@ That's true.
 And and that is not in fact what's going on, is it?
 
 [01:31:09] Caller 16 (Dave):  
-That's true. The reason I called, I just wanted to comment on that St. Louis call. Yes. Let's see what was going to say about Hoagland. A couple nights ago, somebody mentioned Hoagland is supposed to make an announcement.
+That's true. The reason I called, I just wanted to comment on that St. Louis call. Yes. Let's see what was I going to say about Hoagland. A couple nights ago, somebody mentioned Hoagland is supposed to make an announcement.
 
 [01:31:23] Art Bell:  
 Yes.
@@ -1362,7 +1362,7 @@ Right alongside yours, I'm sure.
 Yes.
 
 [01:33:36] Caller 17 (Greg):  
-I can enlighten you a little bit on on the lecture he's going to be given on the moon.
+I can enlighten you a little bit on on the lecture he's going to be giving on the moon.
 
 [01:33:43] Art Bell:  
 All right.
@@ -1400,7 +1400,7 @@ With the the Apollos and whatnot,
 Yes,
 
 [01:34:32] Caller 17 (Greg):  
-He was saying with a home computer where you can enhance the picture, you will see these things clearly. And what he said led him there was the
+He was saying with a home computer where you can enhance the picture, you would see these things clearly. And what he said led him there was the
 
 [01:34:42] Art Bell:  
 Clementine pictures.
@@ -1433,7 +1433,7 @@ All right well we'll we'll all know soon thank you very much for the call and we
 On the wild card line, you're on the air.
 
 [01:36:02] Caller 18 (Bob):  
-Good morning, Art. This is Bob from Sacramento.
+Hello. Good morning, Art. This is Bob from Sacramento.
 
 [01:36:05] Art Bell:  
 Hello, Bob.
@@ -1604,7 +1604,7 @@ Well, yes, yes.
 And I said clearly on the air last hour, some of you would not have heard it, that to me that would have been way over the line, way over the line. But this is not.
 
 [01:42:27] Caller 20 (Craig):  
-Well, I agree. You know, that when I first heard the the second follow up fact, I said, "Wow, that sounds reasonable." Now, as I think to myself,
+Well, I agree. You know, that when I first heard the the second follow up fact, I said, "Well, yeah, that sounds reasonable." Now, as I started thinking to myself,
 
 [01:42:36] Art Bell:  
 Right, sir, I've got to go. We're out of time. We'll be back.
@@ -1705,7 +1705,7 @@ I agree. I agree again.
 All right.
 
 [01:46:58] Art Bell:  
-All right. Thank you very much. Good to know you're out there. Well, I hope that makes you a conservative instead of making me a new Democrat. I got to run.
+All right. Thank you very much. Good to know you're out there. Well, I hope that makes you a conservative instead of making me a new Democrat. I've got to run.
 
 [01:47:04] Caller 21 (Tony):  
 Okay.
@@ -1720,7 +1720,7 @@ Ah, this is Charlie Liberal in California.
 Yes.
 
 [01:47:20] Caller 22 (Charlie Liberal):  
-First of all, if you any guy that agrees with everything you say is not a new Democrat. You might be a new Neanderthal, but he's definitely not a new Democrat. There is a difference between Democrat and Republican.
+First of all, if you any guy that agrees with everything you say is not a new Democrat. He might be a new Neanderthal, but he's definitely not a new Democrat. There is a difference between Democrat and Republican.
 
 [01:47:32] Art Bell:  
 Ah, in your ear, Charlie.
@@ -1762,7 +1762,7 @@ But I honestly don't believe that it's gone far enough, which is what the proble
 Well, isn't that like saying the end justifies the means, Charlie?
 
 [01:49:09] Caller 22 (Charlie Liberal):  
-In that situation, yes, these people don't have freedom anyway. You can't go if you're afraid to go outside your house six o'clock in the in the evening, and you're you're basically a prisoner in your own home. You don't have freedom to begin with.
+In that situation, yes, these people don't have freedom anyway. You can't go if you're afraid to go outside your house at six o'clock in the in the evening, and you're you're basically a prisoner in your own home. You don't have freedom to begin with.
 
 [01:49:22] Art Bell:  
 Gee, no, Charlie. I'm curious. Why would you say the end justifies the means here? But when you look at something like support of the contras and anti-communist activity, Then all of a sudden, why the end does not justify the means? Because the means, because the means is anti-communist.
@@ -1895,13 +1895,13 @@ Me too. I have hum in my body. Just old.
 Yeah, I was curious about the angels here. Now that I switched phones, I wanted to get you this title to this book. I thought you'd be really interested. Let Let me grab that.
 
 [01:54:26] Art Bell:  
-All right. Yeah, it happens to you when you get old, like an old phone. You get hum.
+All right. What happens to you when you get old? Like an old phone, you get hum.
 
 [01:54:32] Caller 24:  
 Sorry about that.
 
 [01:54:32] Art Bell:  
-That's right.
+That's all right.
 
 [01:54:34] Caller 24:  
 It's called Where Angels Walk.
@@ -1928,10 +1928,10 @@ Okay.
 Did you happen to see the NBC program on angels last night?
 
 [01:54:58] Caller 24:  
-Well, actually, I didn't. That's why I called because I had to work. And I did hear you say though that it took you, and I was kind of curious what about it. I mean, could you tell us anything about it?
+Well, actually, I didn't, and that's why I called, because I had to work. And I did hear you say though that it took you, and I was kind of curious what about it. I mean, could you tell us anything about it?
 
 [01:55:12] Art Bell:  
-Well, it it ranged all the way from World War One to present day, and it gave many. It was a two hour special, and it gave example after example of people who have been visited by angels, and without relating each story to you, I just tell you some of them caused the hair on the back of my neck to go straight up.
+Well, it it ranged all the way from World War One to present day, and it gave many. It was a two hour special, and it gave example after example of people who have been visited by angels, and without relating each story to you, I just tell you some of them cause the hair on the back of my neck to go straight up.
 
 [01:55:32] Caller 24:  
 It sounds a lot like about about this book too. Each each individual story. So.
@@ -1955,7 +1955,7 @@ All right.
 All right. Thanks.
 
 [01:55:50] Art Bell:  
-Thank. Thanks very much for the call. Was very very good. Did any of the rest of you catch that program? It was an NBC special, two hours long on angels, and it was very very good. And I guess here is where I would like to stop for a second and note and don't you? Why do you suppose we're beginning to see so many programs about this? About past life regression, about life after death or near death experiences and UFOs. Why is there so much suddenly in the media about this, this subject that almost nobody until recently would touch? On the first time caller line, you're on the air.
+Thank. Thanks very much for the call. It was very very good. Did any of the rest of you catch that program? It was an NBC special, two hours long on angels, and it was very very good. And I guess here is where I would like to stop for a second and note and don't you? Why do you suppose we're beginning to see so many programs about this? About past life regression, about life after death or near death experiences and UFOs. Why is there so much suddenly in the media about this, this subject that almost nobody until recently would touch? On the first time caller line, you're on the air.
 
 [01:56:34] Caller 25 (Ron):  
 Hello, Art.
@@ -2024,7 +2024,7 @@ Get it to me.
 But well, all right.
 
 [01:57:24] Caller 25 (Ron):  
-But you got a good point. You're right. So sometimes it's perception. Dreamland, I listen to on KVI because I don't want to miss a word of Dreamland.
+But you got a good point. You're right. So sometimes it's the perception. Dreamland, I listen to on KVI because I don't want to miss a word of Dreamland.
 
 [01:57:31] Art Bell:  
 Well, what kind of miserable double standard is that?
@@ -2051,7 +2051,7 @@ Oh, yeah, yeah, you're not going to want to miss the one. Well, really, anything
 And you've been talking about him for quite a while now.
 
 [01:57:59] Art Bell:  
-That's right. And Tom Van Flandern this coming Sunday. He wrote Dark Matter and Missing Planets. He is a astronomer.
+That's right. And Tom Van Flandern this coming Sunday. He wrote Dark Matter and Missing Planets. He is an astronomer.
 
 [01:58:08] Caller 25 (Ron):  
 It sounds very interesting. Well, I'll definitely be listening. I never miss Dreamland.
@@ -2072,7 +2072,7 @@ Yeah, I can I can believe it. I guess
 I I read them and I say to myself nobody could be that bad.
 
 [01:58:40] Caller 25 (Ron):  
-Well, I think maybe two people. Oftentimes, just because you don't disagree with somebody doesn't necessarily mean you agree with them, but they interpret it as you agreeing with them.
+Well, I think maybe, too, people oftentimes, just because you don't disagree with somebody doesn't necessarily mean you agree with them, but they interpret it as you agreeing with them.
 
 [01:58:49] Art Bell:  
 Well, or the other way around. If if they disagree with you violently, politically, then nothing you can do and nothing you can say is right, and they hate your guts, and that's okay. You know that's all right.
@@ -2160,7 +2160,7 @@ Right, it was a good call, and what to say to that man? I know what a lot of peo
 On the toll-free line, you're on the air. Hello.
 
 [02:02:48] Caller 26:  
-Oh, Oh, Art.
+Hello, Art.
 
 [02:02:49] Art Bell:  
 Yes.
@@ -2178,7 +2178,7 @@ Of course.
 All right, in Denver, stand by, and we'll come back to you. We'll come back to you all. The man I've got holding, though I don't do this frequently, I'm in Denver. I'm going to continue to have you hold. It would not be fair to pick you up now, So you will be the first customer after the news at the top of the hour, which I might add is coming up immediately. So lots and lots to talk about this morning. Angels, police searches, new diseases, trouble in Haiti, and you can tell that one's escalating towards some sort of a crisis, and I think very soon now, so we're going to blockade the Dominican Republic, choke them off too. Great idea.
 
 [02:04:19] Art Bell:  
-Good morning. Don't forget this Friday night, Saturday morning. Friday night, actually, eleven o'clock Pacific time. We'll have Preston Nichols here, Preston Nichols of the Montauk Project or the Philadelphia Experiment Part Two. You're not going to want to miss that. Eleven o'clock. Your radio station doesn't yet carry the program at eleven. You might make a polite, discreet inquiry and see if they're going to be able to do so.
+Good morning. Don't forget this Friday night, Saturday morning. Friday night, actually, at eleven o'clock Pacific time. We'll have Preston Nichols here, Preston Nichols of the Montauk Project or the Philadelphia Experiment Part Two. You're not going to want to miss that. Eleven o'clock. Your radio station doesn't yet carry the program at eleven. You might make a polite, discreet inquiry and see if they're going to be able to do so.
 
 Going back now quickly to a gentleman in Denver, and then I've got a couple of hot faxes here for you. See, hot talk. A lot of stations calling it hot talk these days. These are hot faxes. We'll get to them in just a moment. In Denver, you're on the air. Thank you for waiting, sir.
 
@@ -2250,7 +2250,7 @@ So there you have that.
 On the toll-free line, you're on the air. Hello.
 
 [02:12:09] Caller 27:  
-Morning, Art.
+Good morning, Art.
 
 [02:12:10] Art Bell:  
 Good morning.
@@ -2280,7 +2280,7 @@ I guess that's a pickup from. I'm so used to hearing Howard Stern referred to as
 Well, he is.
 
 [02:12:32] Caller 27:  
-At any rate, the local gentleman who was really investigating a lot of the background regarding Linda Thompson, I had a guest on just before he was let go, and I cannot remember the name of the guest. But he published a thing that he called white papers, and I guess they were very voluminous, very scholarly pieces. Like, and if you sent away from one, you paid $25 for it.
+At any rate, the local gentleman who was really investigating a lot of the background regarding Linda Thompson, I had a guest on just before he was let go, and I cannot remember the name of the guest. But he published a thing that he called white papers, and I guess they were very voluminous, very scholarly pieces. Like, and if you sent away for one, you paid $25 for it.
 
 [02:13:00] Art Bell:  
 Yes.
@@ -2304,7 +2304,7 @@ That right away Linda would not. I mean, she she'd freeze up. You know, she woul
 They've had a feud going for a while now.
 
 [02:14:10] Caller 27:  
-I was wondering if you had ever carried. I very rarely get an opportunity to listen to you at length, and I was wondering if you ever had anybody along those lines that would have honest, legitimate criticism, maybe about technical aspects of a work, not necessarily antagonistic towards her her perspective. But
+I was wondering if you had ever carried. I very rarely get an opportunity to listen to you at length, and I was wondering if you ever had anybody along those lines that would have honest, legitimate criticism, maybe about technical aspects of her work, not necessarily antagonistic towards her her perspective. But
 
 [02:14:30] Art Bell:  
 Well, yes, I've had a number of people on in that category. Quite a number, actually.
@@ -2318,11 +2318,8 @@ Well, yeah, sure. There was the talk host down in Dallas that I had on not long 
 [02:14:50] Caller 27:  
 I think I caught the tail end of that show.
 
-[02:14:52] Art Bell:  
-I saw.
-
 [02:14:52] Caller 27:  
-Right after you had Miss Thompson on.
+It was right after you had Miss Thompson on.
 
 [02:14:53] Art Bell:  
 I had I had Agent X on, with Linda Thompson in debate. Did you hear that?
@@ -2337,7 +2334,7 @@ I see. So we've done quite quite a little bit in that regard. I had a Branch Dav
 No, my brother just told me about that tonight.
 
 [02:15:16] Art Bell:  
-So there there are. She really knew all the answers. You just missed the programs.
+So there, there are... See, you really knew all the answers. You just missed the programs.
 
 [02:15:20] Caller 27:  
 Yeah. Do you ever intend to have anything similar along a similar vein in the future? That
@@ -2509,7 +2506,7 @@ I I agree, and that's why I said, of course, I'm not for it. But I actually migh
 On the toll-free line, you're on the air. Hello.
 
 [02:24:10] Caller 30:  
-Yes. Hi, Art. How are you? Art, a couple of things. Always enjoy your program. I'm calling you from Seattle, but listening, D1KGO. A couple of comments.
+Yes. Hi, Art. How are you? Art, a couple of things. Always enjoy your program. I'm calling you from Seattle, but listening to you on KGO. A couple of comments.
 
 [02:24:21] Art Bell:  
 No, no, no.
@@ -2521,7 +2518,7 @@ Pardon?
 No, you're not listening to me on KGO.
 
 [02:24:26] Caller 30:  
-I certainly am. In fact, I'm also listening. You on one of those nice little television portable?
+I certainly am. In fact, I'm also listening to you on one of those nice little television portable?
 
 [02:24:32] Art Bell:  
 Well, that that's great, but we're not on KGO.
@@ -2545,7 +2542,7 @@ Yeah, I really do, and I'm.
 Oh.
 
 [02:25:01] Caller 30:  
-In fact, I even had some things I liked, Mister Nixon, and had some things that were recently went up in the political collection of the Smithsonian that I created for him several years ago, but that's my honest opinion there. Not anything.
+In fact, I even had some things I liked, Mister Nixon, and had some things that were recently went up in the political collection in the Smithsonian that I created for him several years ago, but that's my honest opinion there. Not anything.
 
 [02:25:15] Art Bell:  
 Wait, wait a minute, wait a minute.
@@ -2569,7 +2566,7 @@ From the Kingdom of Nye, This is Coast to Coast AM with Art Bell on the CBC Radi
 Once again, here I am, and Also, once again, here is the caller who was just about to provide us with evidence of the social irresponsibility of conservatives when we got to the bottom of the hour. And so here you are, back on the air again, sir. And that evidence.
 
 [02:26:22] Caller 30:  
-Well, I've lived all over this planet. I've worked in the same industry that you're in with a great amount of intensity, and I've known and had the pleasure of several presidents. I'm a son of a physician. I'm 60 years old. I've lived under socialized medicine.
+Well, I've lived all over this planet. I've worked in the same industry that you're in with a great amount of intimacy, and I've known and had the pleasure of several presidents. I'm a son of a physician. I'm 60 years old. I've lived under socialized medicine.
 
 When I said socially irresponsible, Art, I mean I am a firm believer that of government, of the people, by the people, and for the people. I believe that that's the basic premise of the United States of America, which I love very dearly. And I'm, in fact, I'm something of a flag waver. I've been endorsed for my defense of the American flag.
 
@@ -2611,7 +2608,7 @@ I've lived in Germany. I've lived in Sweden. I've worked, you know, for all of t
 All right, we already went over this. I still don't quite understand how it is you're suggesting conservatives are, as you suggest, they are.
 
 [02:29:04] Caller 30:  
-All right, let me give you real good ones.
+All right, let me give you a real good one.
 
 [02:29:06] Art Bell:  
 I mean, for example, well, no, before you give me a good one, you've given me a lot here. Let me give you one thing to chew on.
@@ -2775,7 +2772,7 @@ How did you, sir? Sir, how did you die?
 [02:35:38] Caller 32:  
 I was with some friends, and we were talking, and I turned to talk to one of my friends, and the next thing I knew, I was out. I was blacked out.
 
-But what? Only thing I want to relate to you about the about what happened was, is that the word love came up and it came up in letter L and then there was like it was seemed like a thousand words between that and then the letter O and then the letter V and then the letter E and I was standing up straight with my arms stretched out like in the position of a cross and anyway I was changed after that I was a totally changed person.
+But the only thing I want to relate to you about the about what happened was, is that the word love came up and it came up in the letter L and then there was like it was seemed like a thousand words between that and then the letter O and then the letter V and then the letter E and I was standing up straight with my arms stretched out like in the position of a cross and anyway I was changed after that I was a totally changed person.
 
 [02:36:16] Art Bell:  
 Were you were you high?
@@ -3519,13 +3516,7 @@ And I want to talk to you about gold.
 Ah,
 
 [03:14:18] Caller 41:  
-You've been asking somebody
-
-[03:14:19] Art Bell:  
-Probably
-
-[03:14:19] Caller 41:  
-About gold.
+You've been asking somebody to tell you about gold.
 
 [03:14:20] Art Bell:  
 Gold, yes, gold.
@@ -3543,7 +3534,7 @@ So I live with the stuff daily.
 So you're not so entranced with it, huh?
 
 [03:14:33] Caller 41:  
-Well, you know, after you get over the initial beauty of it, and once you live with the stuff for a long time, you get to know her very well.
+Well, you know, after you get over the initial beauty of it, and once you live with her for a long time, you get to know her very well.
 
 [03:14:40] Art Bell:  
 And then pretty soon you take her for granted.
@@ -3594,7 +3585,13 @@ From gold.
 Yes, and luckily these gods are in wholesale, so they don't take it all at once. Just a little pain at a time, just over a long period of time.
 
 [03:15:37] Art Bell:  
-All right. I goodbye. I must go.
+All right. I...
+
+[03:15:39] Caller 41:  
+Goodbye.
+
+[03:15:40] Art Bell:  
+I must go.
 
 [03:15:42] Caller 41:  
 But stick to tuna, Art. Stick to tuna. Yeah.
