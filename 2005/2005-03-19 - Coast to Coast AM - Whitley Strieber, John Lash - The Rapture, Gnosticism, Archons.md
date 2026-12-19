@@ -380,7 +380,13 @@ Right, yeah, and lots more cloud cover, and now as far as these sudden breaks ar
 Yes.
 
 [00:40:07] Whitley Strieber:  
-Things like this, if methane starts outgassing from the seafloor, well, we're in trouble, and there's unfortunately no way to turn it around. You can't, we won't be able to stop it if it starts. However, the upside of this is the discovery of all of these hydrates of methane down there, mean that there's a gigantic energy reservoir that can be safely tapped. In other words, this methane would be a wonderful fuel if we can start if we can use it. And give you an idea of how much is down there, there are 10,000 gigatons of it on the sea floor. In the air, all of the carbon in the air consists of 700 gigatons, and that's it. Wow! So this is absolutely it would be an inexhaustible energy supply if we can figure out how to use it before it gets to us. So you know it's always a mixed bag in nature. And nature in nature is a funny way of always adding up perfectly. In other words, two and two always equal four in nature. We're always trying for three point nine or four point one or something.
+Things like this, if methane starts outgassing from the seafloor, well, we're in trouble, and there's unfortunately no way to turn it around. You can't, we won't be able to stop it if it starts. However, the upside of this is the discovery of all of these hydrates of methane down there, mean that there's a gigantic energy reservoir that can be safely tapped. In other words, this methane would be a wonderful fuel if we can start if we can use it. And give you an idea of how much is down there, there are 10,000 gigatons of it on the sea floor. In the air, all of the carbon in the air consists of 700 gigatons, and that's it.
+
+[00:40:54] Art Bell:  
+Wow!
+
+[00:40:55] Whitley Strieber:  
+So this is absolutely it would be an inexhaustible energy supply if we can figure out how to use it before it gets to us. So you know it's always a mixed bag in nature. And nature in nature is a funny way of always adding up perfectly. In other words, two and two always equal four in nature. We're always trying for three point nine or four point one or something.
 
 [00:41:15] Art Bell:  
 Whitley, basically, what happens if it were to suddenly release? If something caused it to relatively suddenly release, what would the results be?
@@ -392,7 +398,13 @@ Well, it depends on where it releases. If it releases in, like, in the in this s
 So the first warning might be some poor slob out on a fishing boat somewhere suddenly not having oxygen.
 
 [00:42:25] Whitley Strieber:  
-Right, it's happened around the lake in Africa. Yes, people just suddenly keeled over because they were they were suffocated. That would be a possibility. Another possibility is that onshore winds and suddenly people at the beach would start keeling over because they couldn't breathe anymore. It's odorless, by the way, so you know, it would be something like that might happen. And what's interesting to me is, if it happens during the time when people who are in power now are running the thing,
+Right, it's happened around the lake in Africa.
+
+[00:42:29] Art Bell:  
+Yes.
+
+[00:42:30] Whitley Strieber:  
+People just suddenly keeled over because they were they were suffocated. That would be a possibility. Another possibility is that onshore winds and suddenly people at the beach would start keeling over because they couldn't breathe anymore. It's odorless, by the way, so you know, it would be something like that might happen. And what's interesting to me is, if it happens during the time when people who are in power now are running the thing,
 
 [00:42:57] Art Bell:  
 Yes.
@@ -529,7 +541,13 @@ Absolutely, and they describe them in quite quite vivid terms, which correspond 
 Out of curiosity, how did they come to the realization, if you know, John, that these were alien creatures as opposed to some sort of religious manifestation or supernatural manifestation?
 
 [00:56:59] John Lash:  
-Good question. Good question. Let me see if I can just give a little background on that answer before I go directly to the answer. Sure. There was a very famous man named Mircea Eliade. He taught at the University of Chicago, history of religions, and he was one of the great comparative mythologists of the 20th century. He's a little less known than Joseph Campbell, but certainly of the same stature. And one of Eliade's books was called Shamanism, and it's a classic text on shamanism. And he coined this term, "archaic techniques of ecstasy." It's a very famous term in the study of shamanism and history of religions. Now, what I believe is that the pagan seers and the Gnostics, who were the cream of the crop of pagan seers, were actually highly sophisticated shamans. And over many, many generations, they practiced the cultivation of occult powers. As I said, remote viewing, telekinesis, clairaudience, clairvoyance-they develop these powers, which is known to be what is done in the path of shamanism. You could compare them to very advanced Hindu or Tibetan yogis and lamas.
+Good question. Good question. Let me see if I can just give a little background on that answer before I go directly to the answer.
+
+[00:57:07] Art Bell:  
+Sure.
+
+[00:57:08] John Lash:  
+There was a very famous man named Mircea Eliade. He taught at the University of Chicago, history of religions, and he was one of the great comparative mythologists of the 20th century. He's a little less known than Joseph Campbell, but certainly of the same stature. And one of Eliade's books was called Shamanism, and it's a classic text on shamanism. And he coined this term, "archaic techniques of ecstasy." It's a very famous term in the study of shamanism and history of religions. Now, what I believe is that the pagan seers and the Gnostics, who were the cream of the crop of pagan seers, were actually highly sophisticated shamans. And over many, many generations, they practiced the cultivation of occult powers. As I said, remote viewing, telekinesis, clairaudience, clairvoyance-they develop these powers, which is known to be what is done in the path of shamanism. You could compare them to very advanced Hindu or Tibetan yogis and lamas.
 
 [00:58:21] Art Bell:  
 Okay.

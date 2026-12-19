@@ -1885,7 +1885,13 @@ Well, not if all is preordained, then there is no original thinking.
 It wasn't exactly preordained. It's just that we don't understand what's running us.
 
 [02:49:30] Art Bell:  
-Wildcard line, you're on the air with Bill Sweet. Good morning. Hello. Going once, going twice. Hello. Yes, hello. Turn your radio off, please. Okay. That's good. Off, off, off.
+Wildcard line, you're on the air with Bill Sweet. Good morning. Hello. Going once, going twice.
+
+[02:49:37] Caller 19:  
+Hello?
+
+[02:49:38] Art Bell:  
+Yes, hello. Turn your radio off, please. Okay. That's good. Off, off, off.
 
 [02:49:44] Caller 19:  
 I was listening to you. I've been listening to your program for about six months now.

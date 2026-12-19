@@ -1536,7 +1536,13 @@ Okay. Sorry. I'll speak.
 From Toronto. Yes.
 
 [01:46:24] Caller 20:  
-Yeah. There was an earlier call from Toronto, and you responded towards the end saying, "Thank you for your Canadian call," yes, with a sarcastic tone. I'm wondering what exactly you meant by that.
+Yeah. There was an earlier call from Toronto, and you responded towards the end saying, "Thank you for your Canadian call."
+
+[01:46:31] Art Bell:  
+Yes.
+
+[01:46:31] Caller 20:  
+With a sarcastic tone. I'm wondering what exactly you meant by that.
 
 [01:46:35] Art Bell:  
 Well, exactly, there was intended to be a little bit of sarcasm there. He was coming down on us, and I'm
@@ -2822,7 +2828,13 @@ Well, you're about the fifth person this morning, at least, to tell me that. You
 It seems that Bush's energy solution is all centers around ANWR, which the the stories differ, the estimates differ. You know, is it six months worth of supply up there or a couple of years? Regardless, I think that we should conserve that for national emergencies, primarily war and protection of our country, rather than just squandering that as we do much of the other.
 
 [02:53:33] Art Bell:  
-I'm - I absolutely agree with you. Listen, thank you so very much for calling. Thank you. Have a very good morning. It's been a wonderful weekend. This has been a particularly excellent program, in my opinion. And I now return you to the weeknights, and I'll see you next weekend. Until then, this is Crystal Gayle, the perfect words.
+I'm - I absolutely agree with you. Listen, thank you so very much for calling.
+
+[02:53:38] Caller 36 (Brian):  
+Thank you.
+
+[02:53:38] Art Bell:  
+Have a very good morning. It's been a wonderful weekend. This has been a particularly excellent program, in my opinion. And I now return you to the weeknights, and I'll see you next weekend. Until then, this is Crystal Gayle, the perfect words.
 
 [02:54:00] Art Bell:  
 Good night.

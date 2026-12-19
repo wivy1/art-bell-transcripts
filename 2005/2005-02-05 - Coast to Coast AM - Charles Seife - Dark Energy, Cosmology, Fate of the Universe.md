@@ -183,7 +183,13 @@ Why?
 Maybe one house would be fine, but when you start getting millions of houses powered by this, you'd have to ask what would happen to the Earth's magnetic field. And I thank you, Art, for the time, and I'll hang up and listen to you.
 
 [00:28:10] Art Bell:  
-All right, sir. Thank you. Well, I don't know. I think the monkey wrench in the free energy thing is that it's not real. That's the monkey wrench. If somebody would once show me even so much as a overunity gain toy, just a little toy, something that would scoot across the floor and make me go, "Wow, look at that! It goes forever. It's perpetual motion. It's free energy." I would be jumping up and down, as many others would be. But I've never seen. I've heard a lot of talk. Talk is cheap. Toys, even little demo toys, apparently are not. So I remain open. Do not send me diagrams. Do not send me ideas. Send me something that demonstrates actual overunity, and I will lead the parade. I will get out front, and I will broadcast your name from here to wherever. I know I'm being a little facetious, but I've been, you know, I've just been - I don't know - deluged with claims over the years, and that's all they've ever been of free energy. So I sort of toss out this challenge to anybody who thinks they've got an overunity anything. Get me an actual example of it, and I'm sure you will become very rich indeed. Wildcard line, you are on the air.
+All right, sir.
+
+[00:28:11] Caller 2 (Tim):  
+Thank you.
+
+[00:28:13] Art Bell:  
+Well, I don't know. I think the monkey wrench in the free energy thing is that it's not real. That's the monkey wrench. If somebody would once show me even so much as a overunity gain toy, just a little toy, something that would scoot across the floor and make me go, "Wow, look at that! It goes forever. It's perpetual motion. It's free energy." I would be jumping up and down, as many others would be. But I've never seen. I've heard a lot of talk. Talk is cheap. Toys, even little demo toys, apparently are not. So I remain open. Do not send me diagrams. Do not send me ideas. Send me something that demonstrates actual overunity, and I will lead the parade. I will get out front, and I will broadcast your name from here to wherever. I know I'm being a little facetious, but I've been, you know, I've just been - I don't know - deluged with claims over the years, and that's all they've ever been of free energy. So I sort of toss out this challenge to anybody who thinks they've got an overunity anything. Get me an actual example of it, and I'm sure you will become very rich indeed. Wildcard line, you are on the air.
 
 [00:29:38] Caller 3:  
 Thank you.
@@ -750,7 +756,13 @@ Right.
 And by looking at these supernovae at various distances, you can measure how fast the universe is expanding. At and since looking at great distance in astronomy is the same as looking very far back in time, because light takes a certain amount of time to reach us, something that is 13 billion light years away will take 13 billion years for that light to reach us. That's a long way of saying the further something is away, the further back in time you're looking.
 
 [00:57:37] Art Bell:  
-You're looking back 13 billion years or something like that. Yes. Okay. But it also means that that light emitter 13 billion years ago might now be dead as a doornail, and we might not know that for 11 billion more years or something.
+You're looking back 13 billion years or something like that.
+
+[00:57:37] Charles Seife:  
+Yes. Okay.
+
+[00:57:38] Art Bell:  
+But it also means that that light emitter 13 billion years ago might now be dead as a doornail, and we might not know that for 11 billion more years or something.
 
 [00:57:52] Charles Seife:  
 That's absolutely correct. Much of what scientists are looking at in the universe has long since ceased to exist.
