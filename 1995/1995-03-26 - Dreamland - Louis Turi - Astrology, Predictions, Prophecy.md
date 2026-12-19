@@ -47,7 +47,7 @@ The only thing again that was different is when we arrive at the discotheque. Wh
 Well, what had he what had he said to you after after the incident? I'm sure that even in the car, he had been looking out at least. So-
 
 [00:03:42] Louis Turi:  
-Wrong, wrong, wrong. We know what he says?
+Wrong, wrong, wrong. You know what he says?
 
 [00:03:44] Art Bell:  
 What?
