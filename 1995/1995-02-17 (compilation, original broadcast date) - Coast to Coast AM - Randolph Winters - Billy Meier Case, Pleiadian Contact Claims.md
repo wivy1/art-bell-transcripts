@@ -1027,31 +1027,31 @@ That goes toward your, your - All right, we're going to pause right here, Randol
 [01:26:22] Randolph Winters:  
 …first just kind of a white ball of light, and looked kind of like a shooting star going backwards when I first saw it. And a craft come flying up over the horizon, then shot up over the farmhouse, slowed down, and just kind of spun around there for a couple seconds, and then shot off.
 
-[01:26:38] Unknown Speaker 1:  
+[01:26:38] Greg Batton:  
 I mean, did it look like a disc?
 
 [01:26:40] Randolph Winters:  
 No, I couldn't tell you, to be quite honest. What I saw was a round ball of light at night. They put off an energy field around them that at night it kind of glows, so you can't, you don't know exactly what you're looking at, except you're looking at something white that's round, that's awful fast. And when it took off, it just zigzagged out of there and shot off, and was gone like in a flash. So, you know, I didn't get to see them in the daytime, and I didn't get to see, you know, take any photos or anything. So, but I did have an appointment, which I thought was nice.
 
-[01:27:12] Unknown Speaker 1:  
+[01:27:12] Greg Batton:  
 An appointment.
 
 [01:27:13] Randolph Winters:  
 Yeah, I asked to see them, and he arranged it, and says, Oh, I see. They're at ten minutes after twelve. They're coming over the house.
 
-[01:27:19] Unknown Speaker 1:  
+[01:27:19] Greg Batton:  
 Yeah, that doesn't happen too often. Yeah, he got a phone call, and how does he communicate? Telepathically? Does he?
 
 [01:27:25] Randolph Winters:  
 Yeah, he says it's telepathic. That when he was a small boy, he had his first contacts, and they took him on board the craft, and he said they did something to his mind. That some sort of device was attached to his head, and it changed the way that he thought. And after that, he could telepathically hear them quite well, and he can understand them. Previous to that, he said he had heard them in his head, but didn't know what the heck it was, and it kind of, you know, scared him and confused him. But after he had a contact, they did something and opened up something in his spiritual self, and he can understand them.
 
-[01:28:01] Unknown Speaker 1:  
+[01:28:01] Greg Batton:  
 Well, and the name of the book is The Pleiadian -
 
 [01:28:03] Randolph Winters:  
 Pleiadian Mission. He says that they come from a small cluster of stars that we call the Pleiades, and that's in the Taurus section of the sky for people that might be looking out there. Right. And there are seven little stars out there that kind of look like a mini Dipper, very small. And he says that they come from that area of the sky. There's one of the stars in the Pleiades is called Taygeta, and he says they come from that area. It's about 500 light-years away. And
 
-[01:28:33] Unknown Speaker 1:  
+[01:28:33] Greg Batton:  
 Has this changed your life? I mean, obviously, if you have written a book about it, you're getting publicity. You have a business. You say of software for banks. Has this hurt you in any way?
 
 [01:28:45] Randolph Winters:  
@@ -1063,22 +1063,22 @@ So I - Sunday afternoon came and I ran down the market I think and got a couple 
 
 And so the next week I rented. I think it was called the Woman's Club, something like that, a local hall in our community there. And about four or five hundred people showed up to hear about this. Well one thing led to another, and I was asked if I'd come back the next week, and more people showed up, and that just kept on going on. People were showing up every week wanting to hear about this, and I found myself in kind of a unique position. So it's changed my life a lot over the years. Just you know, falling into that situation and then realizing there was so much to be learned from these people from other worlds. I finally just wrote a book all about it.
 
-[01:30:58] Unknown Speaker 1:  
+[01:30:58] Greg Batton:  
 All right, I tell you what, can we put you on hold a second? We're going to come back and talk more with you in a minute. We need to take care of some business. Randy Winters, the author of a book called The Pleiadian Mission and his visit to Switzerland to talk to this man who has been supposedly communicating with extraterrestrials for many, many years. He's coming to Pekin. That's why we're talking with Randy. He's going to be in Pekin Saturday night, and we'll tell you where and when and how all those details coming up after Rush Limbaugh on Talk 102.
 
-[01:31:30] Unknown Speaker 2:  
+[01:31:30] Unknown Speaker 1:  
 twenty-six. It's
 
-[01:31:33] Unknown Speaker 3:  
-thirty-four degrees. Our next news coming up in less than twenty minutes. The first, more of the Batten experience on Talk 102.
+[01:31:33] Unknown Speaker 2:  
+thirty-four degrees. Our next news coming up in less than twenty minutes. The first, more of the Batton Experience on Talk 102.
 
-[01:31:40] Unknown Speaker 1:  
+[01:31:40] Greg Batton:  
 See, I like the - I like this kind of music, and I like to hear that the aliens that have visited Mr. Meier over there in Switzerland that he that he's a calm human being. I would hate to think that they would cause us to be like all jumpy, freaking out. He's at peace with himself. Randy Winters written a book about this guy, Pleiadian Mission, right?
 
 [01:32:07] Randolph Winters:  
 Yeah, The Pleiadian Mission. The book concerns itself really with these beings, who they are, and why they came here. It, I think the book is kind of a spiritual experience because it definitely changes your consciousness even to read it and to experience what's in there.
 
-[01:32:22] Unknown Speaker 1:  
+[01:32:22] Greg Batton:  
 So why are they here? Why are they visiting us? According to Billy and you and, and all your research?
 
 [01:32:28] Randolph Winters:  
@@ -1086,7 +1086,7 @@ Well, as we're finding out, they've been here a long time. Apparently, they've b
 
 They, as individuals, seem to have a personal code that doesn't allow them to, to, you know, get involved in our decision making. They, they don't want to impede upon our right of free will. But yet they seem to be trying to find a way to kind of help us out a little bit. So.
 
-[01:33:08] Unknown Speaker 3:  
+[01:33:08] Unknown Speaker 2:  
 Now, now, Randy, there's been so many hundreds and thousands of reports of people who claim to have alien encounters. Now we know all of them aren't true, but let's say that some of them are true. If there are people from other planets or solar systems or galaxies that have the capability to come here, why hasn't, say, a race of a certain, a certain alien race, a maybe not so nice alien race, who whose intention was basically just to overtake the Earth and to rule the Earth, why haven't we had them show up?
 
 [01:33:44] Randolph Winters:  
@@ -1098,13 +1098,13 @@ Well, when he got out there, the military there was you know they had surrounded
 
 But we've had some contact with this race. Some people call them draconians. Some people call them dracos. We don't know the exact name that the military is given to them. But these beings do come here occasionally and are apparently quite harmful to us.
 
-[01:36:34] Unknown Speaker 1:  
+[01:36:34] Greg Batton:  
 Okay, so my question is, why doesn't - if enough of this information is out there to detail it in that much detail, So why doesn't the government or the military just come out and say, "All right, yeah, okay, we have had encounters. Here's the situation. There's nothing to panic about, or maybe there is something to panic about.
 
 [01:36:56] Randolph Winters:  
 Well, there is something to panic about.
 
-[01:36:57] Unknown Speaker 1:  
+[01:36:57] Greg Batton:  
 But I don't think people would panic.
 
 [01:36:59] Randolph Winters:  
@@ -1112,7 +1112,7 @@ Well, we don't know for sure, but you know, you must remember that this has star
 
 And then over the years, it's kind of got out of hand, and now the military is aware that most of the major governments on earth have had some sort of contact with ETs at different levels. And there's kind of a scramble going on the past few years of trying to learn and develop technology from the ETs, not only to defend ourselves, but to defend ourselves from different countries here, even on Earth. So there's a real race going on, a technical race, at trying to learn and develop weapons from the extraterrestrial information.
 
-[01:38:32] Unknown Speaker 1:  
+[01:38:32] Greg Batton:  
 Man, the people just - I got to ask you this question, Randy. Did anybody go up to you and say, “Randy, this, this is just goofy, and I absolutely don't believe you, and I think you ought to seek some help”? No, I mean, you're a very reasonable man. You have a software company. You haven't been doing this for very long. I mean, this is not some possession. You know, some people get into a subject and that's all they ever think about. Mm-hmm. You don't impress me as being that kind of a person.
 
 [01:38:59] Randolph Winters:  
@@ -1120,22 +1120,22 @@ No, and you have to keep kind of an open mind because, you know, you - as you ge
 
 We are going to go through some major changes historically here in our civilization soon because I think we're only a short period away from the whole extraterrestrial thing going public as you talked about.
 
-[01:39:41] Unknown Speaker 1:  
+[01:39:41] Greg Batton:  
 That's because Geraldo is going to get a hold of it and it's all over.
 
 [01:39:43] Randolph Winters:  
 Yeah, that might do it right there, wouldn't it? But there are a lot of strange things going on, and we don't know all the answers. Even the situation with Meier. Now, this is the most dramatic UFO case we've ever had, as far as proofs, evidence, and photos. But still, we don't know who exactly is in those craft and what's going on.
 
-[01:40:00] Unknown Speaker 1:  
+[01:40:00] Greg Batton:  
 Okay.
 
 [01:40:01] Randolph Winters:  
 So far, we're - they're telling us they're from the Pleiades, and they fly in magnetic craft, and that we know for sure now. But that doesn't mean they're from the Pleiades. It just means somebody's flying around a magnetic craft claiming they are.
 
-[01:40:14] Unknown Speaker 4:  
+[01:40:14] Unknown Speaker 3:  
 Randolph, there's still a mystery to be solved here, and we have a lot more to learn.
 
-[01:40:18] Unknown Speaker 3:  
+[01:40:18] Unknown Speaker 2:  
 There's one thing that I want to ask you. I heard you talking the other day on the Art Bell program about when Neil Armstrong was on the moon, that he was out of the craft on the moon, but then he saw some flying disc, and then jumped back in the craft and called back to ground control. Now I've heard a similar story to this. I want to know if you've heard of this and if you know a little bit of the background. It was one of the Apollo missions. They were in space, roughly halfway in between the Earth and the Moon.
 
 And this was a satellite broadcast I heard, which is supposedly of an astronaut calling back to Houston. And the basic, the kind of general, general transmission was, “Ground control, this is Apollo. We have a bogey at 12 o'clock.” NASA, “Come again.” “We have a bogey at 12 o'clock. It's been following us for 20 minutes and we can't shake it.” And then they switched over to a protected channel. Now my question is, have you heard of this before? And number one, is it legitimate? Is this a legitimate transmission that was recorded by someone overhearing that, that channel?
@@ -1143,23 +1143,23 @@ And this was a satellite broadcast I heard, which is supposedly of an astronaut 
 [01:41:16] Randolph Winters:  
 I would think it would be in private circles. If you talk to the astronauts, you'll find almost every Apollo mission was followed. I think I don't remember how many astronauts there's been, but there are 29 or something like that. That quite a few of them have issued reports and/or written books later on claiming sightings of some kind. So it seems like most of our Apollo missions, and I'm not talking about where they met ETs or something. Mostly they've seen lights, something they can't explain, or the craft has been followed, you know, by some object that they don't understand. But yeah, I think they've been watching them pretty close.
 
-[01:41:54] Unknown Speaker 1:  
+[01:41:54] Greg Batton:  
 All right, Randy, we're out of time. But to tell folks more, you are going to be Saturday night at the Elks Club in Pekin, 6 p.m. Five bucks to get in. You're going to be bringing photos.
 
 [01:42:05] Randolph Winters:  
 Yeah, actually, we didn't have too much time today, but there are some new photos just taken recently here in America. There's another gentleman having contacts, and we'll be showing those. And by the way, for those listeners out there that don't have a chance to get out to the Elks, I've got an 800 number, and people could call and get some information on the books. And I'm actually selling some some of the new photos, so people can get them.
 
-[01:42:28] Unknown Speaker 1:  
+[01:42:28] Greg Batton:  
 All right, give me the number.
 
 [01:42:29] Randolph Winters:  
 Any of your listeners can call me at 800-934-6423.
 
-[01:42:33] Unknown Speaker 1:  
+[01:42:33] Greg Batton:  
 Got it.
 
 [01:42:35] Randolph Winters:  
 And we can give us some info. And if it's just too cold for him to get out.
 
-[01:42:40] Unknown Speaker 1:  
+[01:42:40] Greg Batton:  
 No, you kidding? I'll be out in shirt sleeves and shorts this weekend in Pekin. But six o'clock Saturday night, Pekin Elks Club. I think that's on Ann Eliza Street down there, folks. And if you need more information on exactly how to get there or whatever, you can call me. But...
