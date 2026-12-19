@@ -557,7 +557,7 @@ Okay.
 Like it kind of like ding like that up the entire sky. What just happened? Like five minutes ago. Oh. So it was like 12:40 our time. About mom. Mom says about 10 seconds.
 
 [01:15:56] Unknown Speaker 2 (recording):  
-10s.
+10 seconds.
 
 [01:15:56] Unknown Speaker 1 (recording):  
 To go, it seemed to go really fast, but yet it was going from north to south.
@@ -581,7 +581,7 @@ Reporter five minutes ago. I saw what looked like a nuclear explosion in the sky
 Oh really?
 
 [01:17:28] Unknown Speaker 3 (recording):  
-I mean, it lit up the whole neighborhood. More than one flash. Okay. Like three, maybe four. But the size of it, the math of it, was so great that it was
+I mean, it lit up the whole neighborhood. More than one flash. Okay. Like three, maybe four. But the size of it, the mass of it, was so great that it was
 
 [01:17:41] Peter Davenport (recording):  
 Yeah
