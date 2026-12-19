@@ -133,10 +133,10 @@ You know what I mean. You know what I mean. Do they come to you the same way, or
 I have a real high IQ, although I had damage from being born, so I was a bad student. But I have pretty good recollection from about nine months on. My cousins are like that. My sisters.
 
 [00:37:17] Art Bell:  
-That's an odd lot. That's absolutely an amazing story, sir. I appreciate it. Thank you. That's a first for me. One ah wow being born dead and recollecting the whole thing, huh? Try and figure what that one means. You know, there are many arguments about when the soul is inculcated in the fetus. You know, many religious will argue at the instant of conception. Other less reverent people will say when a guy says, "How you doing, babe?" That's conception. However, many believe that after the first trimester, there's some sort of entering of the soul. But there's a man who was born dead and yet recalls the details of the. Well, they gave up on him. He said, "Oh, that's an amazing story." Wildcard line, you're
+That's an odd lot. That's absolutely an amazing story, sir. I appreciate it. Thank you. That's a first for me. One ah wow being born dead and recollecting the whole thing, huh? Try and figure what that one means. You know, there are many arguments about when the soul is inculcated in the fetus. You know, many religious will argue at the instant of conception. Other less reverent people will say when a guy says, "How you doing, babe?" That's conception. However, many believe that after the first trimester, there's some sort of entering of the soul. But there's a man who was born dead and yet recalls the details of the. Well, they gave up on him. He said, "Oh, that's an amazing story." Wildcard line, you're on the air. Hello.
 
 [00:38:16] Caller 2 (George):  
-Hello. Hello, Art. This is George from Queens, listening to you on WABC.
+Hello, Art. This is George from Queens, listening to you on WABC.
 
 [00:38:21] Art Bell:  
 WABC 77.
@@ -2469,10 +2469,10 @@ After 33 days.
 Yeah, after 33 days.
 
 [03:46:16] Art Bell:  
-All right. Well, that's interesting. That's the near death experience of a Christian. Now, I wonder what would happen if he'd been Buddhist. I wonder if it would have been Buddha. Or would a Buddhist be surprised, shocked, and dismayed to find it was Jesus? You ever wonder about that? I've wondered a lot about that. On my clinically dead line, you're on the air.
+All right. Well, that's interesting. That's the near death experience of a Christian. Now, I wonder what would happen if he'd been Buddhist. I wonder if it would have been Buddha. Or would a Buddhist be surprised, shocked, and dismayed to find it was Jesus? You ever wonder about that? I've wondered a lot about that. On my clinically dead line, you're on the air. Hello.
 
 [03:46:46] Caller 27 (Crystal):  
-Hello. Hi, this is Crystal from Nebraska.
+Hi, this is Crystal from Nebraska.
 
 [03:46:50] Art Bell:  
 Hi, Crystal.

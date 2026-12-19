@@ -2255,10 +2255,10 @@ All right. Thank you. So then, if somebody dies, whose life while they were aliv
 You know what I would say, not any more than you had when they were alive.
 
 [02:28:46] Art Bell:  
-Exactly. Yeah, except you might not see it coming, as you did when they were alive. West of the Rockies, you're on the air with James Van Praagh.
+Exactly. Yeah, except you might not see it coming, as you did when they were alive. West of the Rockies, you're on the air with James Van Praagh. Hi.
 
 [02:28:55] Caller 18 (Darlene):  
-Hi. Hi. Oh, Art. You and James are my two favorite men. You're the greatest light workers. I'm so excited. Well, thank you. I'm Darlene from Seattle.
+Hi. Oh, Art. You and James are my two favorite men. You're the greatest light workers. I'm so excited. Well, thank you. I'm Darlene from Seattle.
 
 [02:29:07] Art Bell:  
 Okay.
@@ -2279,10 +2279,10 @@ Can you say where?
 Check out my website.
 
 [02:29:13] Caller 18 (Darlene):  
-I will. Thank you. I wondered if you could explain a little bit about the differences between what you do, which is positive mediumship, and the types of negative mediumship, where people allow themselves to be taken over or used. You know, they get out of the way so that so an entity can actually
+I will. Thank you. I wondered if you could explain a little bit about the differences between what you do, which is positive mediumship, and the types of negative mediumship, where people allow themselves to be taken over or used.
 
-[02:29:41] James Van Praagh:  
-Right, trance mediumship. Right. Well, you know, again, I mean, it's hard to say this because I know some wonderful physical mediums who do trance work. You know, like attracts like, and if you're working from a high vibration of energy and a loving energy, you will attract that. I personally have gone into trance, but I do not like it. And the reason I don't like it is because I'm a control freak. I like to be in control. I'm on the physical earth. I want to stay on the earth. There's no reason for me to walk out of the earth this time. I'm really leery of those who do trance. I'm sorry to say, I'm very leery. And I must, when someone goes into trance, I must hear what that message, the nuances of that message are, in order to know if that person is real or it's their ego getting through and doing that. Because I've seen so much of that where it's ego. But I also must say to you, there is some overshadowing of spirit where there could be. You have to listen to the truth of that message, what it sounds like. As far as evil trance work, I really don't know what you mean by evil per se. When they go into trance.
+[02:29:36] James Van Praagh:  
+You know, they get out of the way so that so an entity can actually... Right, trance mediumship. Right. Well, you know, again, I mean, it's hard to say this because I know some wonderful physical mediums who do trance work. You know, like attracts like, and if you're working from a high vibration of energy and a loving energy, you will attract that. I personally have gone into trance, but I do not like it. And the reason I don't like it is because I'm a control freak. I like to be in control. I'm on the physical earth. I want to stay on the earth. There's no reason for me to walk out of the earth this time. I'm really leery of those who do trance. I'm sorry to say, I'm very leery. And I must, when someone goes into trance, I must hear what that message, the nuances of that message are, in order to know if that person is real or it's their ego getting through and doing that. Because I've seen so much of that where it's ego. But I also must say to you, there is some overshadowing of spirit where there could be. You have to listen to the truth of that message, what it sounds like. As far as evil trance work, I really don't know what you mean by evil per se. When they go into trance.
 
 [02:30:45] Art Bell:  
 All right. Listen, we're rapidly running out of time, but I want to cover a couple of things. Your new book is, I guess, in bookstores now.

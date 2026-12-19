@@ -39,7 +39,7 @@ So what do you think?
 Well, I don't know anything about Steven's work. I mean, we're in sort of different orbits in the same subject. I don't know who his contacts are. I don't know how willing he is to share those with other researchers.
 
 [00:08:18] Art Bell:  
-I- You can't speak for him.
+I- You can't speak for him. That's a good answer.
 
 [00:08:19] Peter Davenport:  
 I can't speak for him at all.

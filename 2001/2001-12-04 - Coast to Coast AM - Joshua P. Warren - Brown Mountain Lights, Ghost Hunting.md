@@ -347,16 +347,22 @@ Well, this would not surprise me, and it wouldn't surprise me to see Korea, Nort
 Yeah, yeah, and he made a statement. April and December was the eight-month minimum. So here we are, and they've been. And the Japanese cut off these laundering money operations that was laundering billions to the North Koreans, kind of like what Bush did today with Hamas. And Kim Il Sung's just been going nuts ever since we sent these additional fighter aircraft over. But the reason we sent them over is because the Kitty Hawk is off Pakistan.
 
 [00:28:12] Art Bell:  
-You're exactly right, sir. And let me follow up with something somebody sent me earlier. A fax somebody sent me. Aren't looking at the language of Israel's declaration of the PLO as a terror sponsoring entity? It looks as if Israel is going to topple the whole regime. Today in the U.S. we froze Hamas foundation money, which makes the U.S. and Israel look like blood brothers in the eyes of the Muslim world, and will give the terrorist organization Hamas reason to launch attacks in the U.S. The entire Middle East is well on its way to a regional war, and this is not even taking into consideration our own war on terror, with fugitive targets including Iraq, possibly Syria, and Iran. The war dice are rolling ominously, and the atomic clock is about five till the top of the hour. And I could not agree with that more. The war dice indeed are rolling ominously, and there is a lot going on. Could something suddenly pop in Korea? You bet. East of the Rockies, you're on the air. Hello.
+You're exactly right, sir. And let me follow up with something somebody sent me earlier. A fax somebody sent me. Aren't looking at the language of Israel's declaration of the PLO as a terror sponsoring entity? It looks as if Israel is going to topple the whole regime. Today in the U.S. we froze Hamas foundation money, which makes the U.S. and Israel look like blood brothers in the eyes of the Muslim world, and will give the terrorist organization Hamas reason to launch attacks in the U.S. The entire Middle East is well on its way to a regional war, and this is not even taking into consideration our own war on terror, with fugitive targets including Iraq, possibly Syria, and Iran. The war dice are rolling ominously, and the atomic clock is about five till the top of the hour. And I could not agree with that more. The war dice indeed are rolling ominously, and there is a lot going on. Could something suddenly pop in Korea? You bet. East of the Rockies, you're on the air.
 
-[00:29:30] Caller 3:  
-How are you, Madar?
+[00:29:28] Caller 3:  
+Hello. How are you, Madar?
 
 [00:29:31] Art Bell:  
 Hello. I can barely hear you, sir. You're on a cell phone, apparently.
 
 [00:29:35] Caller 3:  
-Ah yes, sir. There you go. Ah, all righty. Sorry about that. I'll speak up. Yeah, I'm from Corpus Christi, Texas. Currently, just crossed into Alabama from Tennessee. I'm driving a truck.
+Ah yes, sir.
+
+[00:29:36] Art Bell:  
+There you go.
+
+[00:29:37] Caller 3:  
+Ah, all righty. Sorry about that. I'll speak up. Yeah, I'm from Corpus Christi, Texas. Currently, just crossed into Alabama from Tennessee. I'm driving a truck.
 
 [00:29:47] Art Bell:  
 Yes, sir.
