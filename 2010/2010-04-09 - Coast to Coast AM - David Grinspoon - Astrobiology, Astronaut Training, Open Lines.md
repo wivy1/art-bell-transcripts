@@ -802,10 +802,10 @@ All right, thank you so very much, and good night. Yeah, I guess we all do go ba
 Hello.
 
 [02:05:16] Art Bell:  
-Yes. Hi.
+Yes.
 
 [02:05:18] Caller 7:  
-I'm sorry.
+Hi. I'm sorry.
 
 [02:05:21] Art Bell:  
 Don't be sorry. Just proceed.

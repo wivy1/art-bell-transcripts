@@ -1340,10 +1340,10 @@ Better off without, right? Got it. Okay. This is an intense program, no doubt ab
 From the flip side of the world, I'm Art Bell. This is Coast to Coast AM. Intense, definitely an intense program. Good morning. I'm Art Bell, filling in for George Noory, who has the evening off, or the morning off? I guess. And my guest is Dr. Evelyn Paglini. And now we go to one one zero. You know what? Let's not do that right now. We have to take these commercial breaks, or we get in big trouble. So, commercial break. Go ahead, and we'll be right back.
 
 [02:15:46] Art Bell:  
-Well, all right. Let us correct an injustice, and let's actually go to Baton Rouge, Louisiana. And Tara, you're on the air.
+Well, all right. Let us correct an injustice, and let's actually go to Baton Rouge, Louisiana. And Tara, you're on the air. Hi.
 
 [02:15:55] Caller 14 (Tara):  
-Hi. Hi. Yes, I was calling to ask Evelyn about the house I live in. It feels that it has something in it that is attacking me specifically. My husband and I moved in about nine years ago, and there's sounds, there's things in the attic, and there's bumps like in the on the front door and things. And physically, I have just gone downhill. I have aches, pains, and we've cleansed the house. We, my husband's planted crystals at each corner of the property, and you know what can we do?
+Hi. Yes, I was calling to ask Evelyn about the house I live in. It feels that it has something in it that is attacking me specifically. My husband and I moved in about nine years ago, and there's sounds, there's things in the attic, and there's bumps like in the on the front door and things. And physically, I have just gone downhill. I have aches, pains, and we've cleansed the house. We, my husband's planted crystals at each corner of the property, and you know what can we do?
 
 [02:16:32] Evelyn Paglini:  
 Honey, when you said you cleansed the house, what did you do?

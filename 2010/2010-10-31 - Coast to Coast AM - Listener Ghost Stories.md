@@ -1147,7 +1147,7 @@ Right. Well, I guess a lot of things are never to be known. We our brains try an
 [02:14:53] Caller 31 (Elaine):  
 Oh, hello.
 
-[02:14:54] Art Bell:  
+[02:14:54] Caller 31 (Elaine):  
 Hi.
 
 [02:14:55] Caller 31 (Elaine):  

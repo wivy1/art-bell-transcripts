@@ -541,10 +541,10 @@ Well, and I actually asked the lady that submitted these to us from this organiz
 Why do you not provoke ghosts?
 
 [00:55:55] Brendan Cook:  
-The main reason is because I guess it's the way we look at it. We look at these things that we're recording as people. They're not entertainment. They're not you know a circus act. They're people that lived. They had families and they died, and for whatever reason, they're here. So we look at more as like a personal level, and we try and talk to them, ask them their names. You know, what is it like where you're at? Are you happy where you're at? Things like that. Try
+The main reason is because I guess it's the way we look at it. We look at these things that we're recording as people. They're not entertainment. They're not you know a circus act. They're people that lived. They had families and they died, and for whatever reason, they're here. So we look at more as like a personal level, and we try and talk to them, ask them their names. You know, what is it like where you're at? Are you happy where you're at? Things like that.
 
 [00:56:24] Barbara McBeath:  
-to show respect.
+Try to show respect.
 
 [00:56:26] Art Bell:  
 Have you ever had a voice that you suspect came from fully on the other side, or just from this mid area that we talk of?
