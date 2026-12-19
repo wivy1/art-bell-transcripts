@@ -582,7 +582,13 @@ Oh. Okay. Well, listen. What can I tell you, my friend? But hang in there, and h
 Thank you, Art. Hey, Art, welcome back.
 
 [00:39:35] Art Bell:  
-Thank you. Very nice. Going to I'm married to an alien line. I believe in New Orleans, Louisiana. Hello, hello there. Yes. Oh, you are there. Okay, good.
+Thank you. Very nice. Going to I'm married to an alien line. I believe in New Orleans, Louisiana. Hello, hello there.
+
+[00:39:52] Caller 10:  
+Yes.
+
+[00:39:53] Art Bell:  
+Oh, you are there. Okay, good.
 
 [00:39:55] Caller 10:  
 Oh, I'm sorry. I was talking to you for a second, but you must not have heard me. I was talking myself over here.
