@@ -395,7 +395,7 @@ I I remember when I started doing a talk show long ago, and people used to make 
 [00:21:40] Rendlesham patrol recording:  
 150 feet or more from the initial, I should say, suspected impact point. Having a little difficulty, we can't get the Light-all to work. There seems to be some kind of mechanical problem. I'm going to send back another light. Meantime we're gonna take some readings with the Geiger counter and, uh, chase around the area a little bit. Wait for the Light-all to come back in. Six. Standing up for the security distress. That's marked one of the clients. Okay, we're now approaching the area within about 25, 30 feet. What kind of readings do we get? Anything? Just minor clicks. Minor clicks. You want me to go the left way after this? No. Reading impressions. There's one. Is that all the bigger they are? Well, there's one more well-defined. Security control. We're still getting clicks. Click. I'm trying to put these up. I can't. Okay. Thanks. All right. Thank you. six. Three. Can we read that on the scale? Yes sir, we're now on the 510 scale and we're reading about the 4th acorn. Over here we're still covered but it's safe here. Can you tell them to have a right-of-fall stance, ready? Getting security. Can you hear me? Sorry, just a little minor emergency. Have a right-of-fall? With care? Did he have station? Getting security. Nope. This one's dead. Let's go to the third one over here. Got it. I can hear them. Yes, now I'm getting some residual. I can read now. Yeah, the meter is definitely giving a little pulse. That's what I was going to say, let's go to the center of the area next and see what kind of reading we get out there. You're reading the clicks, I can't hear the clicks. Yes, sir. That about the center, Bruce? Yes. Okay, let's go to the center. Yes, I'm getting more. That's the best deflection of the needle I've seen yet.
 
-[00:23:57] Rendlesham patrol recording:  
+[00:23:57] Charles Halt (recording):  
 Okay, can you give me an estimation?
 
 We're on the .5 scale ... go farther. Okay, we'll go out toward the. Now it's picking up. This is out toward the number one indentation where we first got the strongest reading. It's similar to what we got last time. Cut it
@@ -436,10 +436,10 @@ Zero. That two other trees there with twenty. You find the movement. Tell them n
 [00:28:18] Rendlesham patrol recording:  
 We'll tell them when they can come out here. We don't want them out here right now. The sample you're going to mark. This sample number one. Yes. Have them cut it off and include some of that sap and all. Is between indentation 2 and 3 on a pine tree about 5 feet away, about 3 1⁄2 feet off the ground. There's a round abrasion on the tree about 3 1⁄2, 4 inches in diameter. It looks like it might be old, but strange as a crystalline pine sap has come out that fast. There's other trees here that are damaged in a similar fashion. Your picture, and you got to be writing this down. It's going to be on the tape. You got a tape measure with you? This is the picture. Your first picture will be at the first tree, the one between mark two and three. Meantime, I'm going to look a couple of these trees over here. We are getting. Are getting readings on the tree? Taking samples from on the side facing the suspected landing site. Four clicks max, up to four. Interesting. That's right. We're taking a sample now. Four. That's the strongest point on the tree. Yes, sir. If you come to the back, there's no clicks whatsoever. No clicks at all on the back. It's all on the side facing. Interesting. The indentations look like something twisted as it got, you know, as it sat down on them. Looks like someone took something and sat it down and twisted it from side to side. Very strange. We're looking at the same tree we took the sample off with this. What do you call it, star scope? Starlight. Get the definite heat reflection off the tree, about three to four feet off the ground. Yes. Where the spot is, same place. Same spot. We're getting the heat. Spot on the tree directly behind us. I picked up the same thing. One off to your right. All right. Look, three trees in the area, immediately adjacent to the site, within ten feet of the suspected landing site. We're picking up heat reflection off the trees. Like five and up. What's that again? Well, shine the light on again, Bob. When you turn the light on, the spot, and then when you want them, you turn the light on, you'll notice the white streak on the tree. Indicates.
 
-[00:30:46] Rendlesham patrol recording:  
+[00:30:46] Charles Halt (recording):  
 Let me turn around to this tree over here now. Just a second. Which direction? Tree. I can see it. Give me a little side light, so I can find the tree. Okay, off.
 
-[00:30:59] Rendlesham patrol recording:  
+[00:30:59] Unknown Speaker 1 (recording):  
 Alpha 2 Security.
 
 [00:31:02] Charles Halt (recording):  
@@ -459,7 +459,7 @@ Yeah. I see the first spot.
 [00:32:00] Rendlesham patrol recording:  
 Okay, that's what we call spot number three. Let's go to the back corner and get spot number one. Spot number one. Here's spot number one, right here. Spot number one, right here. You - let's go look at spot number two. Spot number two is right over here. Right here. See?
 
-[00:32:38] Rendlesham patrol recording:  
+[00:32:38] Charles Halt (recording):  
 Okay, get focused on it. Tell me when. Okay.
 
 [00:32:43] Rendlesham patrol recording:  
@@ -468,7 +468,7 @@ Lights on. Let's see if we get on it. Just a slight increase. Try to center. Cen
 [00:34:20] Rendlesham patrol recording:  
 Zero one forty-eight, we're hearing very strange sounds out of the farmer's barnyard. Animals. 1:48. Seven. Very, very active, making a awful lot of noise. It wasn't a figmentation. You just saw a light. Where? Right in this position here, straight ahead, in between. There it is again. Watch. Straight ahead off my flashlight right there. There it is. I see it too. What is it? We don't know, sir. Show you. Yeah, it's a strange, small red light. Looks to be maybe a quarter to half mile, maybe further out. And I switch off the light. The light is gone now. It was approximately 120 degrees. Your sight is it back again? Yes, sir. Hold down the flashlight, son. Let's move out to the edge of the clearing so we can get a better look at it. See if we can get the star scope on it. The light's still there, and all the barnyard animals have gotten quiet now. Yeah,
 
-[00:35:13] Rendlesham patrol recording:  
+[00:35:13] Charles Halt (recording):  
 We're 110, 120 degrees from the site. True to the clearing now. Still getting a reading on the meter, about two clicks. Meter jumped three to four clicks, getting stronger.
 
 [00:35:22] Rendlesham patrol recording:  
@@ -495,7 +495,7 @@ There are definitely two lights.
 [00:36:22] Rendlesham patrol recording:  
 One light to the front. One light to the left. Keep flashlights off. There's something very, very strange. Get the headset on, see if it gets any stronger. Okay. Give us a. We've got a notation that this is on a beta reading too. On beta reading. Okay. The beta shield has been removed. Okay. Pieces are falling off it again. It just moved to the right. Yeah. Off to the right. Strange. I don't want to get left. Let's push to the edge of the woods up there. Can you undo a lot of lights? Let's do it carefully. Come on. Next field. Now we have multiple sightings of up to five lights with a similar shape and all, but they seem to be steady now, rather than pulsating or glow with a red flash. We just crossed the creek.
 
-[00:37:30] Rendlesham patrol recording:  
+[00:37:30] Charles Halt (recording):  
 And we're getting what kind of readings? Getting three good clicks on the meter. We're seeing strange lights in the sky.
 
 [00:37:36] Charles Halt (recording):  
@@ -1940,7 +1940,7 @@ The other quick question I wanted to know is, what - would that radiation belt p
 [02:06:02] James McCanney:  
 Well, no, it wouldn't deflect anything particularly in that sense. And if an object were coming to us, for example, they're just it's extremely low density out there. The thing with the radiation belts is the speed of these particles. They're at relativistic speeds. They're zipping around out there, trapped in our magnetic field, and they're moving at extreme high velocity. So when they hit a metal spacecraft, that turns into an X-ray, and therein lies the radiation problem.
 
-[02:06:37] Unknown Speaker 1:  
+[02:06:37] Unknown Speaker 2:  
 Mm.
 
 [02:06:38] Art Bell:  

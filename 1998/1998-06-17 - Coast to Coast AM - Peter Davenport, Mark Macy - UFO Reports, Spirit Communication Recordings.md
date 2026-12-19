@@ -58,7 +58,7 @@ We'll run it for about 30 or 40 seconds. I think is what we have.
 [00:06:56] Art Bell:  
 Sure.
 
-[00:06:56] Witness (recording):  
+[00:06:56] Unknown Speaker 2 (recording):  
 We were coming up Highway 330, going toward Running Springs, and it was like a light at first, but it just came on. It was really bright. We swerved, and the people behind us even swerved because it lit up the whole valley and the highway. It was right above a house or a building, probably I don't know. I guess 2, 300 feet away from it. It was luminous, real bright. It had, it was so bright that it had rays all the way around it. You could see the rays coming from it, and there were like a luminous green too.
 
 [00:07:33] Art Bell:  
@@ -679,7 +679,7 @@ Firefighters have been able to keep the fire from reaching any homes in Waldo. T
 [00:49:43] Jim Sciutto:  
 The floods of 1993 are still etched in the memories of many Iowans. But for one resident of Hamburg, Iowa, the nearby Nishnabotna River has never been so threatening.
 
-[00:49:53] Unknown Speaker 2:  
+[00:49:53] Unknown Speaker 3:  
 This is very awesome. Scares me, and I'm not afraid anything.
 
 [00:49:57] Jim Sciutto:  
@@ -688,7 +688,7 @@ Flooding in Hamburg engulfed roads and forced hundreds of people to flee their h
 [00:50:18] Joe Born:  
 You're listening to ABC News.
 
-[00:50:20] Unknown Speaker 3:  
+[00:50:20] Unknown Speaker 4:  
 The top stories now from KOMO News Talk 1000. KOMO, Seattle's news, traffic and weather station.
 
 [00:50:34] Jeff French:  
@@ -973,7 +973,7 @@ In the TV frequencies.
 [01:16:11] Art Bell:  
 VHF. Oh, that would make sense. All right. Mark, hold on. Fascinating. That one will be with me for a while. Time just passes here. Here too. I'm Art Bell, and this is Coast to Coast AM.
 
-[01:16:30] Unknown Speaker 3:  
+[01:16:30] Unknown Speaker 4:  
 Now from KOMO News Talk One Thousand K O M O Seattle's news, traffic, and weather station.
 
 [01:16:39] Jeff French:  
@@ -1483,7 +1483,7 @@ Okay,
 [02:05:44] Mark Macy:  
 For the benefit of the planet. So I'm all queued up now. If you want me to fire away, okay. This is a conversation between myself and Konstantin Raudive about a year ago on the telephone.
 
-[02:06:00] Unknown Speaker 4 (recording):  
+[02:06:00] Unknown Speaker 5 (recording):  
 The Progress here in Colorado is my group. How soon will people be able to expand into television contacts and computer contacts while we've been stuck with voice for quite a while? I'm thinking of incorporating several energy technologies into the system on my system. See you next time. Thank you, Bob. I got 40 years, and you both have to wait for the uh, thought you, um, you will have to wait for the, uh, thank you that, uh, you can tell me. Okay. Um, can you tell me about the equipment that you use to produce such a perfect, almost perfect, voice. I must take a lot of work on your side. Well, it depends on your... perception. Or, mainly, on your psyche perception. We intend to give plants power systems And to that, too, we also wanted to give a word from that as our work several important things were.
 
 [02:07:48] Mark Macy:  
@@ -1504,7 +1504,7 @@ I suppose it was hearing George Meek give his presentation back in 1992, in whic
 [02:10:12] Art Bell:  
 All right, thanks. Stay right there, Mark. We will be right back.
 
-[02:10:21] Unknown Speaker 3:  
+[02:10:21] Unknown Speaker 4:  
 The top story now from KOMO News Talk One Thousand KOMO, Seattle's news, traffic, and weather station. KOMO News 12:29.
 
 [02:10:30] Eric Kirschner:  
@@ -2227,7 +2227,7 @@ All right. You said you had one more to play.
 [03:29:04] Mark Macy:  
 Yeah. This is as I mentioned earlier. It's very difficult for our spirit colleagues to contact us, especially if they've been away from the Earth for a while. They have to revert to old patterns of thinking and acting that were that they were used to on Earth that they've long forgotten. And with this is a contact from Scott Joplin. He was a ragtime composer. He composed the music for a movie that came out a few years ago called The Sting. And he's been in contact with us a little bit off and on for the past ten years. And this was his very first contact with Earth after he had died. It came in 1987. He called Maggy Harsch-Fischbach in Luxembourg, and you can tell the difficulty he had trying to just say the word hello at the beginning of the conversation. It took about four efforts before he could finally say hello. Okay, so you'll hear that now.
 
-[03:30:08] Unknown Speaker 5 (recording):  
+[03:30:08] Unknown Speaker 6 (recording):  
 Hello? Hello? Hello? Hello? Hello? Hello? I'm Mr. Chaplin. Tell me if you want to speak. Chaplin. Chaplin Scott. Hello? Chaplin. Yes, I can hear you. Okay. I'm Mr. Chaplin. I'm here with me. Hello, Mr. Chaplin. I'm here with me. Hello. Mr. Chaplin. Yes? We see...
 
 [03:30:32] Mark Macy:  
@@ -2839,7 +2839,7 @@ Yeah, all right, Art.
 [04:07:30] Art Bell:  
 All right, stay right there. I'm Art Bell from the High Desert. This is Coast to Coast AM. Good morning.
 
-[04:07:40] Unknown Speaker 3:  
+[04:07:40] Unknown Speaker 4:  
 The news now from KOMO News Talk 1000, Seattle's news, traffic, and weather station. KOMO news time 2:29.
 
 [04:07:51] Eric Kirschner:  

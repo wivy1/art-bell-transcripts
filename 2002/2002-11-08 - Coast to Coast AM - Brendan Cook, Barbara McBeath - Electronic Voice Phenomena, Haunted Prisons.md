@@ -1546,7 +1546,7 @@ Okay, listen everybody to this one. This is really trippy. This one really is tr
 [01:50:29] Unknown Speaker 5 (recording):  
 Hey, buddy.
 
-[01:50:33] EVP recording:  
+[01:50:33] Unknown Speaker 6 (recording):  
 Okay. Okay. Okay. Okay. Okay. Okay.
 
 [01:50:52] Art Bell:  
@@ -1555,13 +1555,13 @@ Oh my God. The, you know, the earlier caller said it so emotive. Oh my God, this
 [01:51:25] Unknown Speaker 5 (recording):  
 Hey, buddy.
 
-[01:51:29] EVP recording:  
+[01:51:29] Unknown Speaker 6 (recording):  
 Okay. Okay.
 
 [01:51:40] Art Bell:  
 It's incredible.
 
-[01:51:41] EVP recording:  
+[01:51:41] Unknown Speaker 6 (recording):  
 Okay. Okay.
 
 [01:51:47] Art Bell:  
@@ -1831,7 +1831,7 @@ Here we go.
 [02:10:35] Barbara McBeath (recording):  
 Parker, don't leave.
 
-[02:10:37] EVP recording:  
+[02:10:37] Unknown Speaker 7 (recording):  
 Ha! Ha!
 
 [02:10:43] Art Bell:  
@@ -1852,7 +1852,7 @@ Let's see. I'm not far. Well, maybe.
 [02:11:04] Barbara McBeath (recording):  
 Parker, don't leave.
 
-[02:11:04] EVP recording:  
+[02:11:04] Unknown Speaker 7 (recording):  
 Ha! Ha! I'm not far.
 
 [02:11:14] Art Bell:  
@@ -1915,7 +1915,7 @@ Oh my! Yes, it would be a perfect circle. Of course, the lens would be a perfect
 [02:13:54] Barbara McBeath (recording):  
 Come and see Brendan if it makes a difference with the infrared.
 
-[02:13:59] EVP recording:  
+[02:13:59] Unknown Speaker 8 (recording):  
 You can hear how. You can hear how. You can hear how.
 
 [02:14:05] Art Bell:  
@@ -2008,7 +2008,7 @@ Will you stay here? Huh? All right. Here we go.
 [02:18:45] Jenny (recording):  
 Will you please show yourself to us? Will you make a noise?
 
-[02:18:45] EVP recording:  
+[02:18:45] Unknown Speaker 9 (recording):  
 Will you stay here? Will you stay here?
 
 [02:19:05] Art Bell:  
@@ -2089,7 +2089,7 @@ Did you just pull down the blanket?
 [02:22:04] Barbara McBeath (recording):  
 No.
 
-[02:22:04] EVP recording:  
+[02:22:04] Unknown Speaker 10 (recording):  
 I did.
 
 [02:22:06] Jenny (recording):  
@@ -2098,7 +2098,7 @@ Did you feel like a tug?
 [02:22:08] Barbara McBeath (recording):  
 No.
 
-[02:22:10] EVP recording:  
+[02:22:10] Unknown Speaker 10 (recording):  
 I did. I did.
 
 [02:22:17] Art Bell:  
@@ -2110,7 +2110,7 @@ Did you just pull on the blanket?
 [02:22:47] Barbara McBeath (recording):  
 No.
 
-[02:22:47] EVP recording:  
+[02:22:47] Unknown Speaker 10 (recording):  
 I did.
 
 [02:22:49] Jenny (recording):  
@@ -2128,7 +2128,7 @@ Did you just pull on the blanket?
 [02:23:05] Barbara McBeath (recording):  
 No.
 
-[02:23:05] EVP recording:  
+[02:23:05] Unknown Speaker 10 (recording):  
 I did.
 
 [02:23:07] Jenny (recording):  
@@ -2323,13 +2323,13 @@ Well, I mean, if you just look at the voice that we played earlier tonight at th
 [02:33:58] Unknown Speaker 5 (recording):  
 Hey, buddy.
 
-[02:34:02] EVP recording:  
+[02:34:02] Unknown Speaker 6 (recording):  
 I see. Okay. Okay.
 
 [02:34:08] Art Bell:  
 This is one that gets me.
 
-[02:34:09] EVP recording:  
+[02:34:09] Unknown Speaker 6 (recording):  
 I see. Okay. Okay. I see. Okay. Okay.
 
 [02:34:23] Art Bell:  
