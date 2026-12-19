@@ -1799,343 +1799,349 @@ So I would like to know if there was remarkable heat flow in the days and weeks 
 [02:01:22] Art Bell:  
 All right. Well, we can certainly find out for you. We can certainly find out for you. All right. Let's. We've got a couple more calls here. In fact, the whole bank is going crazy, so we better try to take care of them.
 
-[02:01:39] Caller 11:  
+[02:01:39] Art Bell:  
+West of the Rockies, you're on the air with Jim Berkland. Hello.
+
+[02:01:44] Caller 11 (Brad):  
+Hi. Yes, this is Brad in Saint Joseph, Missouri.
+
+[02:01:46] Art Bell:  
+Yes, hi, Brad.
+
+[02:01:47] Jim Berkland:  
+Just here last year.
+
+[02:01:49] Caller 11 (Brad):  
+Great. Pony
+
+[02:01:50] Jim Berkland:  
+Express.
+
+[02:01:51] Caller 11 (Brad):  
+Oh yes, Huh. Okay, I don't know about that part of the farm belt, but we're getting flooded out.
+
+[02:01:57] Jim Berkland:  
+Ah.
+
+[02:01:58] Caller 11 (Brad):  
+My question was though, a few years ago when I was in high school, they were preparing us for an earthquake that somebody had announced was going to come. Iben
+
+[02:02:06] Jim Berkland:  
+Browning.
+
+[02:02:07] Caller 11 (Brad):  
+Huh?
+
+[02:02:07] Jim Berkland:  
+Iben Browning. Yes, geographer, meteorologist.
+
+[02:02:10] Caller 11 (Brad):  
+Yes, we were. I mean, they crammed us through all the earthquake drills you could think of.
+
+[02:02:16] Jim Berkland:  
+See, that's helpful as long as it wasn't creating any panic.
+
+[02:02:20] Caller 11 (Brad):  
+Well, I'm afraid it was. That's all that was on the news, and everybody figured the housing that was around here couldn't handle it, and we were all going to be homeless.
+
+[02:02:30] Jim Berkland:  
+Well, I understand they they call it the National Guard, and they had the school holiday. Oh,
+
+[02:02:35] Caller 11 (Brad):  
+They did.
+
+[02:02:35] Jim Berkland:  
+Yeah. Now the local paper was, let's see, the in Memphis, they were sending me the radio station was sending me the paper so I could count the animals down there, and they did reach a high. But you had about a five magnitude quake a couple of months in advance of that December date
+
+[02:02:51] Caller 11 (Brad):  
+In Saint Joe, Missouri,
+
+[02:02:53] Jim Berkland:  
+In near New Madrid, in Missouri.
+
+[02:02:57] Caller 11 (Brad):  
+Yeah, it
+
+[02:02:57] Jim Berkland:  
+Was in September, and they said, "Boy, we're getting close to the December critical date, and maybe he's right." Now, Iben Browning was also looking at tides from the sun and moon, but he went way overboard on the data because he was calling for a particular place to have this almost unprecedented earthquake a year in advance, and you can't. There's no way you can logically do that. You don't know if that area is susceptible to a big, big earthquake, especially at the time that you've selected a year in advance.
+
+[02:03:27] Art Bell:  
+So that was a big, big miss, is what it was.
+
+[02:03:29] Jim Berkland:  
+Yes, and I unsolved mysteries came out and interviewed me about that.
+
+[02:03:33] Art Bell:  
+Well, they
+
+[02:03:33] Jim Berkland:  
+Did. Yes, and I told them I didn't put any credence in it. I gave it less than one half of one percent chance of happening, and they didn't want to hear that. And I got left on the cutting room floor.
+
+[02:03:43] Art Bell:  
+Uh huh. Well, those things happen when you're not saying what they want to hear.
+
+[02:03:47] Art Bell:  
+East of the Rockies, you're on the air with geologist Jim Berkland. Hi.
+
+[02:03:52] Caller 12:  
 Good morning, Mr. Bell.
 
-[02:01:40] Art Bell:  
+[02:03:53] Art Bell:  
 Good morning. Where are you?
 
-[02:01:41] Caller 11:  
+[02:03:54] Caller 12:  
 I'm in Windsor, Ontario.
 
-[02:01:42] Art Bell:  
+[02:03:55] Art Bell:  
 All right,
 
-[02:01:43] Jim Berkland:  
+[02:03:56] Jim Berkland:  
 Great.
 
 Head up that way.
 
-[02:01:44] Caller 11:  
+[02:03:57] Caller 12:  
 Heard me?
 
-[02:01:45] Jim Berkland:  
+[02:03:58] Jim Berkland:  
 Head up that way next week to Montreal.
 
-[02:01:46] Caller 11:  
+[02:03:59] Caller 12:  
 Yes. Well, what I was doing, I was listening to you talk about the Yucca Mountain area where the you put a nuclear repository. Yeah.
 
-[02:01:56] Jim Berkland:  
+[02:04:09] Jim Berkland:  
 Yes.
 
-[02:01:57] Caller 11:  
+[02:04:10] Caller 12:  
 Well, they're doing the same thing here in Canada.
 
-[02:02:00] Jim Berkland:  
+[02:04:13] Jim Berkland:  
 Are they?
 
-[02:02:00] Caller 11:  
+[02:04:13] Caller 12:  
 And they've got an environment. Like I was just looking at a when you mentioned that, I pull out this environmental impact statement, and it shows a seismic map of Canada and part of the United States, and in the area that they show that they want to put this thing in, it's on the Canadian Shield near you know in the Hudson Bay area. Mm-hmm. And on this map, there's absolutely no seismic activity except for a few little things, but everywhere else, you know,
 
-[02:02:27] Jim Berkland:  
+[02:04:40] Jim Berkland:  
 That matches everything I know about the area. Yeah. If you had to have that that site, that nuclear waste site, the Canadian Shield, is the best probably in the world.
 
-[02:02:37] Caller 11:  
+[02:04:50] Caller 12:  
 Yeah,
 
-[02:02:37] Jim Berkland:  
+[02:04:50] Jim Berkland:  
 Maybe central Australia would match it.
 
-[02:02:39] Caller 11:  
+[02:04:52] Caller 12:  
 So this map would be correct then.
 
-[02:02:41] Jim Berkland:  
+[02:04:54] Jim Berkland:  
 As far as I know, as long as you get away from the St. Lawrence Seaway. Yeah. And up in Northwest Territories, they've had some very large earthquakes, but around the Hudson Bay, it's been pretty cool.
 
-[02:02:54] Art Bell:  
+[02:05:07] Art Bell:  
 There you are, sir. All right.
 
-[02:02:56] Caller 11:  
+[02:05:09] Caller 12:  
 Okay, thank you.
 
-[02:02:56] Art Bell:  
+[02:05:09] Art Bell:  
 Okay, thank you very much for the call. And what we're going to have to do is pause here. Are you? You sound very much awake, Jim. Are you still?
 
-[02:03:04] Jim Berkland:  
+[02:05:17] Jim Berkland:  
 Very much so. Oh boy, I have a cup of coffee here, by the way.
 
-[02:03:06] Art Bell:  
+[02:05:19] Art Bell:  
 Oh, you do. All right. Well, then in that case, I would suggest you sit tight, and we'll come back to you after the top of the hour and touch on so much more. That's sitting here waiting. I mean, the faxes. Oh,
 
-[02:03:16] Jim Berkland:  
+[02:05:29] Jim Berkland:  
 I've got some stories that won't quit.
 
-[02:03:17] Art Bell:  
+[02:05:30] Art Bell:  
 Oh, right, stay right where you are.
 
-[02:04:41] Art Bell:  
+[02:06:44] Art Bell:  
 Just slipping and sliding. But it's all right as long as it's not your fault. Smile out there. My guest is geologist Jim Berkland, and we'll get back to him in just a moment.
 
-[02:05:03] Ross Mitchell (recording):  
+[02:07:06] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
-[02:05:27] Art Bell:  
+[02:07:30] Art Bell:  
 Once again, here I am, and it's good to be here. Glad to have you along, and we'll get back to Jim Berkland in just a moment. I don't know why I like this thing so much, Jim. This is an interesting fax from ML in Anchorage, Alaska. "Here in Anchorage, Jim, we have unusually high numbers of moose in town right now. Common in winter, but not for the summer. They head for the hills, yet they're here. We're also having current salmon runs that have confounded fish and game. They don't even have a clue why the reds are coming in such huge numbers and have raised the daily sports take limit to six per day." That's pretty weird.
 
-[02:06:08] Jim Berkland:  
+[02:08:11] Jim Berkland:  
 That is weird, and we know that off Kobe, unusual fish that they never had seen in numbers before swarmed in the waters off Kobe, and they had ten extra boats out there to harvest them. Really, this was about two weeks before the Kobe quake, and so in *When the Snakes Awake*, there are countless examples of this in the Alps before a big quake in Italy. The deer would cluster around the village without fear of people just before the quakes. They said sometimes they do that before a great storm, but in this case, it was a seven magnitude quake that killed about a thousand people, including a lot of friends of Helmut Tributsch, and that's why he got into this. And he he just shrugged off the naysayers. He said, "When you're faced with these reports that are legitimate from your friends and family, you have to believe what they're saying about the reports about these animals. And so then, if you still value your reputation, you are you have this conflict of conscience. You know what do you do with the information?
 
-[02:07:13] Art Bell:  
+[02:09:16] Art Bell:  
 Sure.
 
-[02:07:13] Jim Berkland:  
+[02:09:16] Jim Berkland:  
 The farmer, for example, looked around for his five cats. They were nowhere to be seen because there were rats and mice running around his barnyard. The cats came back two days after the quake. When Darwin was in Concepción, Chile, in 1835, there was a great earthquake of about eight magnitude, and the sea coast moved up about five feet. And hit around noon time. And he said there were very few clues of the coming quake except the seabirds moved many miles inland, and the dogs all took to the hills before the quake.
 
-[02:07:45] Art Bell:  
+[02:09:48] Art Bell:  
 Jim, I guess I should ask you this. It's a good point to ask you this. If you had information and you were convinced there was going to be an eight-point or greater quake, either in southern or northern California, or anywhere for that matter, in a very populated area of the U.S., you would have to struggle, wouldn't you, before making such a prediction? I mean, predicting six or even six and a half quakes or something in that range is one thing. Predicting a massive killer quake is something else. Even for a man with your average,
 
-[02:08:17] Jim Berkland:  
+[02:10:20] Jim Berkland:  
 yeah,
 
-[02:08:17] Art Bell:  
+[02:10:20] Art Bell:  
 wouldn't you have to sit down and think pretty hard about it before you?
 
-[02:08:21] Jim Berkland:  
+[02:10:24] Jim Berkland:  
 Well, see, that's exactly what happened in the case of the Loma Prieta quake. Early on in January, I said that period of October fourteenth to twenty-first had an eighty-five percent chance of a three-point-five to five-point-five. And then, as all of the animals begin to disappear and the springs begin to change the temperature, and the deer were clustering around the homes and all these missing animals.
 
-[02:08:45] Art Bell:  
+[02:10:48] Art Bell:  
 Yes.
 
-[02:08:45] Jim Berkland:  
+[02:10:48] Jim Berkland:  
 When I called the newspaper, I said, "I think it's going to be stronger than the five-five, but let's cut it off at six because I don't want to really scare anybody."
 
-[02:08:56] Art Bell:  
+[02:10:59] Art Bell:  
 Right.
 
-[02:08:56] Jim Berkland:  
+[02:10:59] Jim Berkland:  
 If you get ready for a six, you'll be ready for a seven, but you wouldn't be ready for an eight.
 
-[02:09:00] Art Bell:  
+[02:11:03] Art Bell:  
 Right.
 
-[02:09:00] Jim Berkland:  
+[02:11:03] Jim Berkland:  
 But anyway, to my friends and the people that I could talk to and explain the background, everything, and they just wouldn't read it as an article in the newspaper. I told them I expected a six and a half to seven, but you can imagine the the criticism I've taken from some of my critics, saying you didn't predict the World Series quake because you only said it'd be up to a six, and it was a seven.
 
-[02:09:21] Art Bell:  
+[02:11:24] Art Bell:  
 So you you were thinking about that?
 
-[02:09:22] Jim Berkland:  
+[02:11:25] Jim Berkland:  
 Oh yes, definitely. You have to be. In fact, there was a lady here after the quake. USA Today came out to interview me, and they said, "Well, what good does it really do to predict earthquakes?" And I said, "Well, talk to this lady over in Campbell about four days before the quake." She said, "Well, should I take down my china?" And I said, "Well, if you've ever really seriously considered it, now's the time."
 
-[02:09:44] Art Bell:  
+[02:11:47] Art Bell:  
 Yeah.
 
-[02:09:45] Jim Berkland:  
+[02:11:48] Jim Berkland:  
 She did, and she had it packed away when her whole china cabinet toppled over, and what she would have lost six thousand dollars worth of crystal and china, and she told that to the reporter, and she said, "I don't care whether he reads chicken entrails. He's been accurate too often for me to ignore him."
 
-[02:10:00] Art Bell:  
+[02:12:03] Art Bell:  
 I know that's the way a lot of Californians feel about it. But if you if you if you saw an eight point quake coming, say for L.A., the truth is, you really couldn't publicize that.
 
-[02:10:11] Jim Berkland:  
+[02:12:14] Jim Berkland:  
 Well, I don't know how I could come up with that number. I could say a massive earthquake. Okay, like I did. I was speaking to the Foundation for the Study of Cycles. They invited me down to speak to their annual meeting in February of 1990. And on February 25th, I talked all about Loma Prieta and its twin quake of 1865 under identical astronomical conditions.
 
-[02:10:33] Art Bell:  
+[02:12:36] Art Bell:  
 Yes.
 
-[02:10:35] Jim Berkland:  
+[02:12:38] Jim Berkland:  
 And then I pulled out of my pocket that day's clipping from the L.A. Times showing 57 missing dogs, about the second high total I'd ever seen. Well, my seismic window had three days to run, and I said, "I'm afraid that Los Angeles is going to experience a 5 plus in the next three days." With that statement, it was like an electric current went around the room, and a fellow in the back got up and walked out the door, and I never saw him again. But ten days later, I got a letter from New York: “Jim, congratulations on another hit. I didn't want to share in it. I checked out of the hotel and took the first plane back home.” And what hit was three days later the Upland quake of about 5.6, 30 miles from where I was giving the talk.
 
-[02:11:11] Art Bell:  
+[02:13:14] Art Bell:  
 People need to understand that are just tuning in this morning. You are predicting with an 85 percent assurance that there are going to be three earthquakes,
 
-[02:11:19] Jim Berkland:  
+[02:13:22] Jim Berkland:  
 at least three.
 
-[02:11:20] Art Bell:  
+[02:13:23] Art Bell:  
 L.A., San Francisco area, and Washington near Seattle, in the in this period between now and July 6th, so that's really sticking your neck out.
 
-[02:11:32] Jim Berkland:  
+[02:13:35] Jim Berkland:  
 Sure. Well, I've been doing it monthly, but this one just happens to be the most probable. See, the the when the window is really transparent like this one with extremely high tides, the record tides of the year, the probabilities go up, but not necessarily the magnitudes. But if there are other indications as to the magnitudes, for example, if we saw a hundred missing dogs here instead of what I see now, 38, which is the highest in a couple of months, if I saw a hundred missing dogs, then boy, I would be calling every person that's called me in the past with all of these 50 different methods to try to pin down just where and how big. There be no doubt in my mind that something big was in the offing. Now, to show how this works in the lost and found column, the maximum number of missing dogs in the Mercury News ever was was July ninth, nineteen eighty, when there were eighty eight missing dogs in the ads. And then in nineteen eighty two, on July ninth, there were eighty five missing dogs, but there was no quake to account for that. But the previous week, we know what happened to the dogs. They their senses were assailed by tremendous phenomenon called Independence Day, and it's just
 
-[02:12:50] Art Bell:  
+[02:14:53] Art Bell:  
 like that's right. All the all the firecrackers.
 
-[02:12:52] Jim Berkland:  
+[02:14:55] Jim Berkland:  
 Yeah, drives them batty. Our family had ripped out our screen door a few years ago on the evening of the Fourth of July. I raised in the country, and I know what hunting dogs do. Young dogs go out and they hear a volley of shots, and they go ki-yi-ing away, and you might, might run for twenty miles.
 
-[02:13:06] Art Bell:  
+[02:15:09] Art Bell:  
 I had a golden retriever, Jim. Supposed to be a hunting dog, right? At the slightest gunshot, would go and get into bathtub and not get out.
 
-[02:13:17] Jim Berkland:  
+[02:15:20] Jim Berkland:  
 Well, isn't that interesting? Because people with large dogs have told me that's what their big dogs do before earthquakes.
 
-[02:13:23] Art Bell:  
+[02:15:26] Art Bell:  
 Really?
 
-[02:13:23] Jim Berkland:  
+[02:15:26] Jim Berkland:  
 Yeah. Other, if they're out in the yard, they'll dig holes right next to a fence or the house.
 
-[02:13:27] Art Bell:  
+[02:15:30] Art Bell:  
 Otherwise, a bathtub looks like a hole. Yeah, there you go. All right, to the lines. A lot of people want to talk to you.
 
-[02:13:32] Art Bell:  
+[02:15:35] Art Bell:  
 Wildcard line, you're on the air with Jim Berkland. Hello.
 
-[02:13:35] Caller 12 (Reggie):  
+[02:15:38] Caller 13 (Reggie):  
 Good morning. This is Reggie in Vallejo, California.
 
-[02:13:37] Art Bell:  
+[02:15:40] Art Bell:  
 Hi, Reggie.
 
-[02:13:38] Caller 12 (Reggie):  
+[02:15:41] Caller 13 (Reggie):  
 Two questions and then a silly observation.
 
-[02:13:42] Art Bell:  
+[02:15:45] Art Bell:  
 Sure.
 
-[02:13:42] Caller 12 (Reggie):  
+[02:15:45] Caller 13 (Reggie):  
 A friend of mine says that right before the Loma Prieta earthquake, a naval receiving station received some very strong, either high or low frequency RF energy.
 
-[02:13:56] Art Bell:  
+[02:15:59] Art Bell:  
 Oh yes. Oh yes.
 
-[02:13:59] Caller 12 (Reggie):  
+[02:16:02] Caller 13 (Reggie):  
 And the second question is, if earthquakes can be created by injecting a fluid into, like, the mantle.
 
-[02:14:07] Jim Berkland:  
+[02:16:10] Jim Berkland:  
 Mm-hmm. Well, yeah, not that far down.
 
-[02:14:10] Caller 12 (Reggie):  
+[02:16:13] Caller 13 (Reggie):  
 Yeah. What about the dropping water table that I've heard about?
 
-[02:14:14] Art Bell:  
+[02:16:17] Art Bell:  
 Oh, it's a. They're both really. Let's take them one at a time. Both good questions. I've heard a lot of research going on with people who listen to the RF radiation coming from the Earth, Jim. What do you know about that?
 
-[02:14:28] Jim Berkland:  
+[02:16:31] Jim Berkland:  
 Yes, well, Doctor Tony Fraser-Smith at Stanford is one. He was working with the Navy, trying to find quiet periods when they could get send signals to the naval nuclear submarine fleet around the Pacific.
 
-[02:14:40] Art Bell:  
+[02:16:43] Art Bell:  
 Yes,
 
-[02:14:40] Jim Berkland:  
+[02:16:43] Jim Berkland:  
 and the BART electric stations here and the industry create a lot of static, and and they have to have extremely high power, extremely low frequency to get through to a submarine a couple hundred feet below the surface.
 
-[02:14:52] Art Bell:  
+[02:16:55] Art Bell:  
 That's right.
 
-[02:14:53] Jim Berkland:  
+[02:16:56] Jim Berkland:  
 So they needed those quiet spells, and so he was just monitoring the Earth signals. And about a month or two before the Loma Prieta quake, the background level rose to a higher plateau, and then about two hours before the quake, it just went off scale, just a huge spike, and then the quake came and shut his power off, and so for a day and a half, two days, he didn't have any results. When he came back and turned it back on, it was just spiking all the time from the aftershocks. Boy, so in the Coalinga earthquake, a deputy sheriff told me that morning he couldn't call back to his office in Coalinga from Fresno, about 60 miles away. There was interference, and the same thing happened in Chile with the 8.9 down there in 1960. There was so much interference and static that Radio Chile couldn't get around the country six days before the quake. Then, when the quake itself happened, a big volcano about 200 miles away began to erupt. So a lot of independent things, and following that tremendous quake, the strongest we've ever measured with our instruments, there were nine quakes of Loma Prieta size as aftershocks.
 
-[02:16:02] Art Bell:  
+[02:18:05] Art Bell:  
 Wow! All right, the second part of his question, and it's a good one too, relates to our Plains states. They're going through a horrible drought. I saw, I think it was ABC or NBC. I can't recall. Did a big story on the fact that our Plains states, our food belt, farm belt, may be turning into a desert. Now, if water has one effect, what does drought or the opposite have, if any?
 
-[02:16:31] Jim Berkland:  
+[02:18:34] Jim Berkland:  
 Well, it sets you up for reinfiltration when the rains hit again.
 
-[02:16:36] Art Bell:  
+[02:18:39] Art Bell:  
 Yes.
 
-[02:16:36] Jim Berkland:  
+[02:18:39] Jim Berkland:  
 And this extra loading. Remember, every foot of water is nearly a million tons per square mile. Then that sets you up for activity. If a fault line nearby is ready to fail, this reintroduction of the water is is the big problem. It's not so much the drying up, although that does often cause the land surface to to settle. It's not the same. It's not a tectonic. It's not a mountain building type of earthquake or reaction to the surface, but it's a you know just a settlement. That quake in… let’s see… in, uh…
 
-[02:17:15] Art Bell:  
+[02:19:18] Art Bell:  
 There was one not long ago in a very weird place like in West Texas or something.
 
-[02:17:20] Jim Berkland:  
+[02:19:23] Jim Berkland:  
 Oh yeah, they had a five plus, but they also had one over about six point five down there in when was that nineteen early thirties the biggest one ever in Texas and yeah about a six point five in the in the Big Bend area there have been West Virginia had about a four magnitude quake here a couple of months ago
 
-[02:17:40] Art Bell:  
+[02:19:43] Art Bell:  
 Really?
 
-[02:17:41] Jim Berkland:  
+[02:19:44] Jim Berkland:  
 And in the biggest quake in the eastern U.S. was in Charleston on October—on August 31 of 1886, and it was about a seven, maybe a little more.
 
-[02:17:57] Art Bell:  
+[02:20:00] Art Bell:  
 oh that'd be a big big quake in Charleston my gosh
 
-[02:18:00] Jim Berkland:  
+[02:20:03] Jim Berkland:  
 and they still haven't really identified the fault that it occurred on but that a quake came after one day after the new moon and one day after perigee it was a classic seismic window
 
-[02:18:09] Art Bell:  
-again and again and again the same thing.
-
-[02:18:13] Caller 13 (Brad):  
-Hi. Yes, this is Brad in Saint Joseph, Missouri.
-
-[02:18:15] Art Bell:  
-Yes, hi, Brad.
-
-[02:18:16] Jim Berkland:  
-Just here last year.
-
-[02:18:18] Caller 13 (Brad):  
-Great. Pony
-
-[02:18:19] Jim Berkland:  
-Express.
-
-[02:18:20] Caller 13 (Brad):  
-Oh yes, Huh. Okay, I don't know about that part of the farm belt, but we're getting flooded out.
-
-[02:18:26] Jim Berkland:  
-Ah.
-
-[02:18:27] Caller 13 (Brad):  
-My question was though, a few years ago when I was in high school, they were preparing us for an earthquake that somebody had announced was going to come. Iben
-
-[02:18:35] Jim Berkland:  
-Browning.
-
-[02:18:36] Caller 13 (Brad):  
-Huh?
-
-[02:18:36] Jim Berkland:  
-Iben Browning. Yes, geographer, meteorologist.
-
-[02:18:39] Caller 13 (Brad):  
-Yes, we were. I mean, they crammed us through all the earthquake drills you could think of.
-
-[02:18:45] Jim Berkland:  
-See, that's helpful as long as it wasn't creating any panic.
-
-[02:18:49] Caller 13 (Brad):  
-Well, I'm afraid it was. That's all that was on the news, and everybody figured the housing that was around here couldn't handle it, and we were all going to be homeless.
-
-[02:18:59] Jim Berkland:  
-Well, I understand they they call it the National Guard, and they had the school holiday. Oh,
-
-[02:19:04] Caller 13 (Brad):  
-They did.
-
-[02:19:04] Jim Berkland:  
-Yeah. Now the local paper was, let's see, the in Memphis, they were sending me the radio station was sending me the paper so I could count the animals down there, and they did reach a high. But you had about a five magnitude quake a couple of months in advance of that December date
-
-[02:19:20] Caller 13 (Brad):  
-In Saint Joe, Missouri,
-
-[02:19:22] Jim Berkland:  
-In near New Madrid, in Missouri.
-
-[02:19:26] Caller 13 (Brad):  
-Yeah, it
-
-[02:19:26] Jim Berkland:  
-Was in September, and they said, "Boy, we're getting close to the December critical date, and maybe he's right." Now, Iben Browning was also looking at tides from the sun and moon, but he went way overboard on the data because he was calling for a particular place to have this almost unprecedented earthquake a year in advance, and you can't. There's no way you can logically do that. You don't know if that area is susceptible to a big, big earthquake, especially at the time that you've selected a year in advance.
-
-[02:19:56] Art Bell:  
-So that was a big, big miss, is what it was.
-
-[02:19:58] Jim Berkland:  
-Yes, and I unsolved mysteries came out and interviewed me about that.
-
-[02:20:02] Art Bell:  
-Well, they
-
-[02:20:02] Jim Berkland:  
-Did. Yes, and I told them I didn't put any credence in it. I gave it less than one half of one percent chance of happening, and they didn't want to hear that. And I got left on the cutting room floor.
-
 [02:20:12] Art Bell:  
-Uh huh. Well, those things happen when you're not saying what they want to hear.
+again and again and again the same thing.
 
 [02:20:16] Art Bell:  
 West of the Rockies, you're on the air with Jim Berkland. Hello.
