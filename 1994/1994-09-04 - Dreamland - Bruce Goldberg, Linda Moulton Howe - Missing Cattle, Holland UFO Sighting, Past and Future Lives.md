@@ -79,16 +79,16 @@ First, I would like you to hear one of the very first callers who describes a ci
 [00:07:39] Art Bell:  
 All right. Direct from the PD up there, I guess.
 
-[00:07:44] Recorded caller:  
+[00:07:44] Unknown Speaker 1 (recording):  
 Have you heard anything about these lights that are flickering up here in the, what is it, the east, east-southeast area? The string of Christmas lights is way up in the sky. And we wondered if you had heard anything about it.
 
-[00:08:05] Recorded caller:  
+[00:08:05] Unknown Speaker 1 (recording):  
 Wow, you might ought to have somebody take a look. It's different. I've never seen anything like it.
 
-[00:08:11] Recorded caller:  
+[00:08:11] Unknown Speaker 1 (recording):  
 I don't know. It's strange, um, but it's right out east-southeast. It's way up, and it's just a circle of a lot of different lights flickering, and it's different than any airplane.
 
-[00:08:26] Unknown Speaker 1:  
+[00:08:26] Unknown Speaker 2:  
 Okay.
 
 [00:08:30] Art Bell:  
@@ -109,13 +109,13 @@ Wow. All right, go ahead. Once again with our new audio system. I think it's com
 [00:09:22] Jack Bushong (recording):  
 I've never seen. Now I'm getting multiple returns.
 
-[00:09:29] Recorded dispatcher:  
+[00:09:29] Unknown Speaker 3 (recording):  
 One of the people that called that I had happened to talk to said it looked like a bunch of cylinder-shaped objects.
 
 [00:09:34] Jack Bushong (recording):  
 Well, oh my God, what is this?
 
-[00:09:35] Recorded dispatcher:  
+[00:09:35] Unknown Speaker 3 (recording):  
 They were going together and coming apart.
 
 [00:09:36] Jack Bushong (recording):  
@@ -124,19 +124,19 @@ Yeah, well, it's there's three. Now the lengthwise. Now I'm getting three of the
 [00:09:43] Jack Bushong (recording):  
 And I'm getting a third one now. And they're about, they're separated by about, looks like about five thousand feet in height, and about maybe...
 
-[00:10:06] Recorded dispatcher:  
+[00:10:06] Unknown Speaker 3 (recording):  
 An officer just sent me a message here. He says...
 
 [00:10:09] Jack Bushong (recording):  
 About maybe they're separated by about fifty kilometers. And they're, they're very, they're very strong returns. I'm getting a real... they're spiking, so there's something pretty, something pretty solid. No precipitation or anything, especially up at that height.
 
-[00:10:34] Recorded dispatcher:  
+[00:10:34] Unknown Speaker 3 (recording):  
 Yeah. An officer in Holland City just sent me a message. He says, you know, can we identify anything further? He says it looks like three to four of them.
 
 [00:10:42] Jack Bushong (recording):  
 I'm seeing three. I'm seeing three, and they're separated by... It looks like a triangle on my scope. I'm looking one around down by, let's see, I'm seeing one down near South Haven. I'm seeing another one over Lake Michigan about northwest of Benton Harbor, and another one over, well, west of or east of Benton Harbor, which would be near, looks like Decatur. I'm seeing three of those. They're very strong. I'm getting another one down in Berrien County. These are huge returns. I've never seen anything like this, not even when I'm doing storms. These aren't storms. They're like, they're just popping up all over the place. This is strange.
 
-[00:11:29] Recorded dispatcher:  
+[00:11:29] Unknown Speaker 3 (recording):  
 Yeah, because the officer says it's green and red lights and does not look like an airplane. They come together and then they separate, and they just keep doing this all the time.
 
 [00:11:39] Art Bell:  
@@ -318,7 +318,7 @@ Yeah, it's another good measure.
 [00:31:45] Bruce Goldberg:  
 Yeah, and I guess you also, by the way, another thing too is here's another interesting measure. People always talk about the finances. You know, we always like to get down to the old greenbacks.
 
-[00:31:52] Unknown Speaker 2:  
+[00:31:52] Unknown Speaker 4:  
 Yeah.
 
 [00:31:52] Bruce Goldberg:  
@@ -358,7 +358,7 @@ Actually, it really wasn't. I'll tell you why. I'll tell you why that wasn't suc
 
 While I was being trained, one of the psychiatrists who was training me, he said to me, he says, you know, doctor, he says, you're a young doctor, and I was just right out of dental school, and he said, you know, most people take this course to the CE units and they go home and they they put a plaque on the wall and they talk to their grandchildren about it later on, but no one ever uses it. Very few, very few of us ever ever use it. He says, you are very talented. You've got a great voice and technique, and you're very assertive. And you've got a lot of characteristics here that are ideal. So I want you to just know that, from my perspective, I want you to use this in your practice. And I said, you know, I said I drove hundreds of miles to take this class, and I didn't do it just to impress my my wall with my other degrees. I said I intend to use this very fully. So that was a very nice compliment.
 
-[00:36:19] Unknown Speaker 3:  
+[00:36:19] Unknown Speaker 5:  
 Yes.
 
 [00:36:20] Bruce Goldberg:  
@@ -1154,7 +1154,7 @@ You know what you're describing here sounds like more like an energy mist of exp
 [01:43:46] Art Bell:  
 All right, we'll have to hold it there. Thank you very much, caller, doctor. Hold on, we're at bottom of the hour. We are ruled by the clock. We will break here and be back with Doctor Bruce Goldberg. He's my guest. His latest book, The Search for Grace, was a CBS movie. Hope you caught it. If not, maybe in repeats. You're listening to the CBC Radio Network.
 
-[01:44:15] Unknown Speaker 4:  
+[01:44:15] Unknown Speaker 6:  
 Four.
 
 [01:44:26] Ross Mitchell (recording):  
@@ -1476,7 +1476,7 @@ Do you have a question?
 [02:02:06] Caller 17 (Jim):  
 Yes, sir. I do.
 
-[02:02:07] Unknown Speaker 5:  
+[02:02:07] Unknown Speaker 7:  
 Go ahead.
 
 [02:02:07] Caller 17 (Jim):  

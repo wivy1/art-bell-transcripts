@@ -150,7 +150,7 @@ Most recently, we took a call from Adair County in Southwest Iowa. Two young gen
 [00:19:47] Art Bell:  
 All right, I actually that one I want to hear about. All right, hold on, stay right where you are, Peter Davenport. We'll be right back to you. Packing a lot into tonight's Dreamland. Listen, a very special issue of our newsletters coming out. If you don't order it by midnight tonight, you won't get it. The number is 1-800-917-4278. 1-800-917-4278.
 
-[00:20:22] WTAZ call-in promo:  
+[00:20:22] Unknown Speaker 1:  
 Quit the talking and start talking. Call now and get in on the conversation on Talk One O Two.
 
 [00:20:29] Ross Mitchell (recording):  
@@ -1017,7 +1017,7 @@ All right. Well, that that absolutely makes sense and brings out another questio
 
 Don't forget, you've got to order this newsletter by midnight to get the next issue. It's 1-800-917-4278. Don't blow that off. 1-800-917-4278. We'll be right back.
 
-[01:15:49] Unknown Speaker 1:  
+[01:15:49] Unknown Speaker 3:  
 Talk 102.
 
 [01:15:52] Bob Tebow (recording):  
@@ -1034,7 +1034,7 @@ You might not lose weight if you snack after exercising, but the act of exercisi
 
 Dr. Calles says in those who did not exercise, the amount of fat burn fell significantly, while expenditure of carbohydrates rose. Those who exercised burned more fat and their carbohydrate expenditure fell. This may help explain why some people seemed to be able to eat a lot without gaining weight. It also supports the idea that exercise alone can help people lose weight. To Your Health, brought to you by Proctor Hospital, proud to be one of Peoria's three fine hospitals. I'm Lyle Dean.
 
-[01:17:54] WTAZ Station ID:  
+[01:17:54] Unknown Speaker 4:  
 This is Talk 102, WTAZ, Morton-Peoria.
 
 [01:18:05] Jan Johnson:  
@@ -1048,7 +1048,7 @@ You can never bring back the vegetation. For instance, the saguaros, as we menti
 
 In a Los Angeles suburb, police say a postal worker with an otherwise spotless record gunned down his supervisor overnight. Officers say the suspect clubbed his boss in the head at a mail processing center, and then pulled a pistol out of a paper bag when the boss turned him in. Co-workers wrestled him down until police arrived. I'm Jan Johnson.
 
-[01:19:30] Unknown Speaker 3:  
+[01:19:30] Unknown Speaker 5:  
 Ed Dorchuk.
 
 [01:19:42] Ross Mitchell (recording):  
@@ -1407,7 +1407,7 @@ I see.
 [01:34:50] Elaine Stevens:  
 Well, once again, my feeling is one of our little problems as humans is that we have wonderful egos.
 
-[01:35:00] Unknown Speaker 4:  
+[01:35:00] Unknown Speaker 6:  
 Yes.
 
 [01:35:01] Elaine Stevens:  
@@ -1522,16 +1522,16 @@ But what would be the point?
 [01:42:19] Art Bell:  
 You know. Well, well, all right. We'll have to pick up on that when we come back, which we will do in just a moment.
 
-[01:42:39] Unknown Speaker 1:  
+[01:42:39] Unknown Speaker 3:  
 Talk is cheap, so get your money's worth. We're Talk One and Two.
 
-[01:42:47] Unknown Speaker 5:  
+[01:42:47] Unknown Speaker 7:  
 The G. Gordon Liddy Show, only on Talk One Hundred and Two.
 
-[01:42:50] Unknown Speaker 6:  
+[01:42:50] Unknown Speaker 8:  
 The Ohio Radio Commission has a device, as you can probably hear, which any time any of us has a sexual thought, such as right now, I'm looking out the window and I've just seen a, and it works that way. It's just automatic, and the the the more intense are why the more this goes. So throughout the
 
-[01:43:14] Unknown Speaker 6:  
+[01:43:14] Unknown Speaker 8:  
 Call,
 
 [01:43:16] Ross Mitchell (recording):  
@@ -1569,7 +1569,7 @@ I certainly presume that. Yes.
 [01:47:26] Elaine Stevens:  
 Yes.
 
-[01:47:26] Unknown Speaker 7:  
+[01:47:26] Unknown Speaker 9:  
 Yes.
 
 [01:47:26] Art Bell:  

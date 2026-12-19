@@ -4,7 +4,7 @@
 **Guest:** John Ronner  
 **Topics:** Guardian Angels, Angelic Encounters  
 
-[00:00:20] Dreamland announcer (recording):  
+[00:00:20] Unknown Speaker 1 (recording):  
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
 
 [00:00:43] Art Bell:  
@@ -225,16 +225,16 @@ Last year we had a whole raft of specials on angel encounters in which the spiri
 [00:22:44] Art Bell:  
 Oh, John, I could tell you so many stories, John. We're at the bottom of the hour. Hold on, we'll be right back to you. Believe me, doing a standard five hour per night talk show on regular subjects during the week and then doing this on the weekend gives everybody in the world an opportunity to take a cheap shot at me. I'm used to it. We'll be right back.
 
-[00:23:12] Talk 102 announcer:  
+[00:23:12] Unknown Speaker 2:  
 Talk is cheap, so get your money's worth. We're Talk 102.
 
-[00:23:22] Talk 102 promo voice:  
+[00:23:22] Unknown Speaker 3:  
 Light rock, classic rock, easy listening. There's plenty of music all over the dial. Now, there's nothing wrong with music, but sometimes you want more. That's where we come in, Talk 102. If you want a place where you can hear about and discuss what's going on in Central Illinois and around the country, you're right where you should be. Talk 102. Stay with us. We're Talk 102, Central Illinois' talk radio.
 
-[00:23:52] Talk 102 weather announcer:  
+[00:23:52] Unknown Speaker 4:  
 And here's the Talk 102 forecast for Central Illinois. Look for partly cloudy skies tonight. We'll have an overnight low of around 60 degrees. Tomorrow there's a 40% chance of thunderstorms. Look for a high of 85. And Tuesday for the Fourth of July again a 40% chance of thunderstorms. Look for a high near 88. At 6:30, it's 78 degrees. Keep listening. More of Dreamland is coming up here on Talk 102.
 
-[00:24:21] Talk 102 announcer:  
+[00:24:21] Unknown Speaker 2:  
 This is Talk 102. Think of us as food for the mind.
 
 [00:24:42] Ross Mitchell (recording):  
@@ -547,13 +547,13 @@ And Greeley went back ten years later and did the same survey with another scien
 [01:02:08] Art Bell:  
 All right, John, hold it right there. We're at the bottom of the hour. We'll be back. Yes, we're about to begin taking phone calls, so get ready. John Ronner is my guest. The subject: angels.
 
-[01:02:32] Talk 102 announcer:  
+[01:02:32] Unknown Speaker 2:  
 Issues and ideals. Conversation and controversy. You have it all on Talk 102.
 
-[01:02:41] Talk 102 weather announcer:  
+[01:02:41] Unknown Speaker 4:  
 And the Talk 102 forecast for Central Illinois calls for partly cloudy skies tonight. Look for an overnight low around 60 degrees. Tomorrow there's a 40% chance of thunderstorms, with a high expected around 85 degrees. Tuesday for Independence Day, a 40% chance of thunderstorms again. Look for a high near 88. At 7:30, it's 76 degrees. Keep listening. More of Dreamland is coming up here on Talk 102.
 
-[01:03:11] Talk 102 announcer (recording):  
+[01:03:11] Unknown Speaker 2 (recording):  
 Don't go changing. You're right where you should be. Talk 102.
 
 [01:03:25] Ross Mitchell (recording):  
@@ -1353,5 +1353,5 @@ Don't forget our bulletin board service number, area code 702-727-1709, to get a
 
 From the High Desert, good night.
 
-[01:59:40] Dreamland announcer (recording):  
+[01:59:40] Unknown Speaker 1 (recording):  
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe, but don't see. Please join us again next week at this time for Dreamland.
