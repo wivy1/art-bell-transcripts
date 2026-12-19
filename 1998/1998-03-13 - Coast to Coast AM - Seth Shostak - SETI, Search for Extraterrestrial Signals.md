@@ -719,7 +719,7 @@ Well, I was. I have to say, I personally had seen something similar about a year
 Oh, yes, right.
 
 [00:53:13] Seth Shostak:  
-And know that's sort of interesting because I think a lot of people feel that if we do get a signal that turns out not to be the Soho satellite, but really ET, that somehow that information will be buried, it'll be covered up, that sort of thing. But you know, this shows you there's no secrecy in this business. There's no policy of secrecy.
+And indeed, you know, that's sort of interesting because I think a lot of people feel that if we do get a signal that turns out not to be the Soho satellite, but really ET, that somehow that information will be buried, it'll be covered up, that sort of thing. But you know, this shows you there's no secrecy in this business. There's no policy of secrecy.
 
 [00:53:31] Art Bell:  
 Well, I'm not sure that shows us that. In fact, how did he find out?
@@ -1112,7 +1112,7 @@ Good lord!
 For those who care, there are at least another hundred billion galaxies, each with tens of
 
 [01:26:15] Art Bell:  
-Stay right there. We'll be right back to you.
+All right, that'll do it. Stay right there. We'll be right back to you.
 
 [01:26:22] Unknown Speaker 1 (recording):  
 AM 1500 KSTP.
@@ -1355,7 +1355,7 @@ Hi, Scott.
 Hi. Yeah. Well, I guess you guys kind of answered my question. I had originally wanted to know why our ears weren't pointing towards the Earth. So I guess I'll carry it a little further. And you know, with all the evidence that our government and I know there's no genuine proof, but it seems like there's so much talk nowadays from people like you and me, just the average Joe who lives on planet Earth who's seen things and you know talk of abduction. Why are we not spending this great amount of money on listening and viewing and honing in on planet Earth where all the action is supposedly going on?
 
 [01:39:41] Art Bell:  
-Just speculatively, I mean, you said abductions and the rest of it. Sure, put together a program of the kind you're talking about, how would you go about looking? How would you spend your money?
+Just speculatively, I mean, you said abductions and the rest of it. Sure. If you were to put together a program of the kind you're talking about, how would you go about looking? How would you spend your money?
 
 [01:39:54] Caller 3 (Scott):  
 I'm not sure I'm following the question. I don't know anything about radios or anything like that.
@@ -1619,7 +1619,7 @@ Well, I think that's you know that at those frequencies the ionosphere, the uppe
 Yeah,
 
 [01:57:20] Seth Shostak:  
-That's right, like a mirror. So your signal. I understand. I mean, the listeners can consider this: the signal sort of bouncing between the ground and this mirror in the sky, right? And it bounces around the Earth a couple of times, and it can be delayed by you know a fraction of a second or even a second if it bounces around.
+That's right, like a mirror. So your signal. I understand. I mean, the listeners can consider this: the signal sort of bouncing between the ground and this mirror in the sky, right? And it bounces around the Earth a couple of times, and it can be delayed by you know a fraction of a second or even a second if it bounces around the Earth.
 
 [01:57:35] Art Bell:  
 Pretty unusual conditions in the 3.8 megahertz range.

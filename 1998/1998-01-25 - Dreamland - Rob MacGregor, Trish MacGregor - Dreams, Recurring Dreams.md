@@ -125,10 +125,10 @@ Well, it doesn't feel like the hardest part. The hardest part feels like letting
 Well, it's a fascinating field. It's also interesting that Monroe really his work was the precursor stuff to all the remote viewing, or to a lot of it.
 
 [00:06:38] Art Bell:  
-Now, I've also interviewed most of the remote viewers from the U.S. government program, and they are a remarkable group. I take it that you all feel that remote viewing is absolutely a real discipline, as real as out-of-body experiences. Yeah, we
+Now, I've also interviewed most of the remote viewers from the U.S. government program, and they are a remarkable group. I take it that you all feel that remote viewing is absolutely a real discipline, as real as out-of-body experiences and stuff.
 
 [00:06:58] Trish MacGregor:  
-Participated for a while in Leonard Buchanan's web. He has that wonderful web page. Oh yes, where he does these target sites, and I recommend every I recommend anybody who's interested in this stuff to go to his website and to try his targets. It's very interesting what you come up with. Rob and I were surprised that we got a number of hits. You know, just without even once your mind has something to direct itself to, it's remarkably easy to pick up something.
+Yeah, we participated for a while in Leonard Buchanan's web. He has that wonderful web page. Oh yes, where he does these target sites, and I recommend every I recommend anybody who's interested in this stuff to go to his website and to try his targets. It's very interesting what you come up with. Rob and I were surprised that we got a number of hits. You know, just without even once your mind has something to direct itself to, it's remarkably easy to pick up something.
 
 [00:07:25] Rob MacGregor:  
 Yeah, it's amazing that he can give you these numbers, and they you can go to relate, start getting images just on this number, and that other people are doing the same numbers and getting images that they may not be exactly the same thing, but having but
@@ -266,7 +266,7 @@ Record them, and you mean like visually?
 Like on a VCR. In other words, to come up with some sort of device that would actually record a dream.
 
 [00:17:34] Rob MacGregor:  
-Great idea.
+That's a great idea.
 
 [00:17:35] Trish MacGregor:  
 Well, you know, according to Seth, all inventions begin

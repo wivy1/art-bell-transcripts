@@ -695,7 +695,7 @@ And found that of the people who had near-death experiences, not all, but a rath
 Yes,
 
 [01:29:06] Douglas G. Richards:  
-For some of them, it's a little bit gentler. One woman that I talk about in my book was very lucky that she had parents who were spiritualists. They were already into this, and she'd never had a psychic experience before. She had a motorcycle accident at the age of 16, but after the accident, everything just flooded in, and she probably would have been in a mental institution, except that with her parents and a group, it took them five years to get her abilities under control. And now she is a practicing psychic and a perfectly well-adjusted person. But it was some rather intense kind of stuff that came through after the near-death experience. So for some people, it can be very traumatic. Stuff just kind of floods in after one.
+For some of them, it's a little bit gentler. One woman that I talk about in my book was very lucky that she had parents who were spiritualists. They were already into this, and she'd never had a psychic experience before. She had a motorcycle accident at the age of 16, but after the accident, everything just flooded in, and she probably would have been in a mental institution, except that with her parents and a group, it took them five years to get her abilities under control. And now she is a practicing psychic and a perfectly well-adjusted person. But it was some rather intense kind of stuff that came through after the near-death experience. So for some people, it can be very traumatic. Stuff just kind of floods in after one of those things.
 
 [01:29:44] Art Bell:  
 Well, yes. In fact, Dannion told me that in the early years, he could not be in a crowd of people because the images, the sensing, the hearing, telepathically, all of it would come rushing in like a great loud cacophony of noise that drove him crazy, and he really hated it for a long time.
@@ -1277,10 +1277,10 @@ Tell you a little interesting story. My wife is able to water witch. She's reall
 There has been some research, and as usual with these things, some of it shows that it works, and some of it shows that it doesn't work so well. But there have been some interesting studies, some published in a journal called the Journal of Scientific Exploration, which is a great journal of basically scientists studying anomalous phenomena, ranging from psychic things to the face on Mars, and some evidence that that people can do that. I have formulated my first rule of dowsing, which is that when a dowser finds a site, say an archaeological site, they get to dig and I get to watch.
 
 [02:33:19] Art Bell:  
-Very practical. Very practical, and I assume that you try and remain fairly serious when they dig and stop finally digging.
+Very practical. Very practical, and I assume that you try and remain fairly serious when they dig and dig and dig and dig and stop finally digging.
 
 [02:33:33] Douglas G. Richards:  
-I have to. I at one point ended up doing the digging while they watched, and that's why I formed my rule. But on the other hand, we were out on a boat near Bimini back several years ago, and we had a dowser with rods on the back of the boat looking for a dive site for us, and the dive captain thought we were all crazy. But this fellow said, "Drop your anchor here," and we went overboard. And within about ten minutes, we'd found a wreck, and so the dive captain was reasonably impressed with that.
+Well, I have to say that. I at one point ended up doing the digging while they watched, and that's why I formed my rule. But on the other hand, we were out on a boat near Bimini back several years ago, and we had a dowser with rods on the back of the boat looking for a dive site for us, and the dive captain thought we were all crazy. But this fellow said, "Drop your anchor here," and we went overboard. And within about ten minutes, we'd found a wreck, and so the dive captain was reasonably impressed with that.
 
 [02:34:01] Art Bell:  
 Well, you can't help it. I mean, when you see it happen, it is impressive. All right, east of the Rockies, you're on the air with Doctor Richards. Good morning.

@@ -431,7 +431,7 @@ Very interesting. Good Good question. I think that the soul again. That's why I 
 I have mostly listeners, but I suspect some of them.
 
 [00:35:29] Mark Smith:  
-I'm sorry, sitting there thinking in visual terms.
+I'm sorry. I'm sitting there thinking in visual terms.
 
 [00:35:34] Art Bell:  
 Yes, I understand.

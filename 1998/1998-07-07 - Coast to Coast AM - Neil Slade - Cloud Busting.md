@@ -917,7 +917,7 @@ So we know what the reptile brain is. Okay.
 Right.
 
 [00:50:35] Neil Slade:  
-Typical talk radio. The next layer surrounding this inner core of the brain is called the mammal brain, and it's like the core of an apple around the reptile brain seeds. And what the mammal brain does is it adds on emotions and very basic social behaviors, and it allows you to function on the same level as your pet dog or cat. Okay. It allows you to do things with other individuals, like wolves in a pack or like a tribe of gorillas. That's what the mammals.
+Typical talk radio. The next layer surrounding this inner core of the brain is called the mammal brain, and it's like the core of an apple around the reptile brain seeds. And what the mammal brain does is it adds on emotions and very basic social behaviors, and it allows you to function on the same level as your pet dog or cat. Okay. It allows you to do things with other individuals, like wolves in a pack or like a tribe of gorillas. That's what the mammal brain does.
 
 [00:51:05] Art Bell:  
 Is it cooperative behavior?
@@ -992,10 +992,10 @@ The only one I can remember, Young Frankenstein. Remember Abby Normal?
 Mm-hmm.
 
 [00:54:28] Art Bell:  
-Well, anyway, so I haven't looked at a lot of brains, but I sort of understand what we think of the wrinkly part, right?
+Well, anyway, so I haven't looked at a lot of brains, but I sort of understand what we're doing.
 
-[00:54:34] Neil Slade:  
-Yeah. See the big thing, and then we kind of see the stem sticking out at the bottom, right?
+[00:54:32] Neil Slade:  
+We think of the wrinkly part, right? Yeah. See the big thing, and then we kind of see the stem sticking out at the bottom, right?
 
 [00:54:38] Art Bell:  
 Oh yeah.

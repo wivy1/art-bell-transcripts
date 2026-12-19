@@ -686,7 +686,7 @@ He is one of the nation's premier theoretical physicists.
 Huh?
 
 [00:51:42] Art Bell:  
-I interviewed him, I think, two or three days ago. Theory that I want you to listen to.
+I interviewed him, I think, two or three days ago. He has a theory that I want you to listen to.
 
 [00:51:49] Gregg Braden:  
 All right.
@@ -1618,7 +1618,7 @@ And very well done videotape. It was just released in January this year, and tho
 Okay. You ready for a question?
 
 [02:00:14] Gregg Braden:  
-I am ready for actually. You asked me a question before the top of the hour, and I'd like to have completion on these.
+I am ready for a question. Actually, you asked me a question before the top of the hour, and I'd like to have completion on these.
 
 [02:00:19] Art Bell:  
 I'm always doing that
