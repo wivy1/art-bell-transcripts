@@ -968,7 +968,7 @@ What's that?
 I understand.
 
 [01:51:08] David Jacobs:  
-Well, no, this is personal reasons that have to do with my family and so forth. Not my immediate family, but and but they have the question is when there's a guard who comes around to check to see whether they're there or not. Is there a small gray alien standing in the cell controlling that guard who looks in and says, "Oh, nothing here. Everything is fine. No problem." And goes on to the next cell. That would be the only way that they could do it, because there's checks all the time. I would assume to see whether the prisoners are asleep or not and all that. If they're missing during the daytime, that would be noticed.
+Well, no, this is personal, personal, personal, personal reasons that have to do with my family and so forth. Not my immediate family, but and but they have the question is when there's a guard who comes around to check to see whether they're there or not. Is there a small gray alien standing in the cell controlling that guard who looks in and says, "Oh, nothing here. Everything is fine. No problem." And goes on to the next cell. That would be the only way that they could do it, because there's checks all the time. I would assume to see whether the prisoners are asleep or not and all that. If they're missing during the daytime, that would be noticed.
 
 [01:51:56] Art Bell:  
 Indeed, so all right. I want to move along here. Atlanta, Georgia. I think you're on the air with Dr. Jacobs.
@@ -1174,7 +1174,7 @@ Taking this kind of-
 So did he finally cough up what he meant?
 
 [02:08:26] Caller 9:  
-So this is the finale. So I said, you know, giving him all the respect, I said, sir, could you give me an idea, a general idea of what you saw? End of conversation. Not one further word. That was it. And I am convinced now, looking back, and I've had a lot of time to review this in my mind over and over again. This man was sworn to secrecy. He went to locations around the country and probably around the world that nobody gets to see With this extremely high federal official. In my opinion, is he saw the unthinkable, something like from another world that shook him, rattled him, and this man was not the same, and he wanted to tell somebody.
+So this is the finale. So I said, you know, giving him all the respect, I said, sir, could you give me an idea, a general idea of what you saw? End of conversation. Not one further word. That was it. And I am convinced now, looking back, and I've had a lot of time to review this in my mind over and over again. This man was sworn to secrecy. He went to locations around the country and probably around the world that nobody gets to see With this extremely high federal official. And my opinion is, he saw, he saw the unthinkable, something like from another world that shook him, rattled him, and this man was not the same, and he wanted to tell somebody.
 
 [02:09:18] Art Bell:  
 Okay, well, I get it. I get it. And thank you for the call. It may well be that he had contact from some sort of alien or some sort of who knows. But people do get affected like that, and I think that what Doctor Jacobs is saying is that when the change comes, a lot of people are going to have these sudden- oh, what's the right way to put it? Epiphanies? No, not really. They're simply going to change their behavior immediately, Doctor.
