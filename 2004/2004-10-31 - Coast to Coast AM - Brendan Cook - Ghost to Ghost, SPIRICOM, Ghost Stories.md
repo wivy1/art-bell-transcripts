@@ -419,7 +419,7 @@ All right, my dear. Thank you. Take care. There you have it. That would change y
 Hello, John.
 
 [01:15:58] Art Bell:  
-Your name is John.
+Your name is John?
 
 [01:15:59] Caller 4 (John):  
 My name is John.
@@ -433,8 +433,11 @@ Okay, John. I'm Art.
 [01:16:04] Art Bell:  
 Yes, sir. What's up, John?
 
-[01:16:06] Caller 4 (John):  
-Hello. I just got a real quick one. About fifteen years ago, I was sleeping in my bedroom and the door was locked, and it was sort of early morning. Art.
+[01:16:06] Art Bell:  
+Hello.
+
+[01:16:07] Caller 4 (John):  
+I just got a real quick one. About fifteen years ago, I was sleeping in my bedroom and the door was locked, and it was sort of early morning. Art.
 
 [01:16:16] Art Bell:  
 Yes.
@@ -1883,4 +1886,4 @@ Oh, brother.
 Ten. Oh, brother. So we took the painting out of the house, and nothing ever happened after that.
 
 [02:52:22] Art Bell:  
-All right. Well, that's quite enough. Believe me, the show is over. We have got to go. This has been Ghost to Ghost on Halloween, Now the day of the dead. From the high desert, Crystal Gayle always has just the right words to get us out of here. With it's been a great weekend, and I hope you'll think about what you heard.
+All right. Well, that's quite enough. Believe me, the show is over. We have got to go. This has been Ghost to Ghost on Halloween, Now the day of the dead. From the high desert, Crystal Gayle always has just the right words to get us out of here with. It's been a great weekend, and I hope you'll think about what you heard.
