@@ -1060,7 +1060,7 @@ And go, and they would. They were. They were. You know, really sort of like deat
 Great atmosphere.
 
 [01:26:38] Tess Gerritsen:  
-Yeah, a great atmosphere. Exactly. So, and you know, things were dirty. And women, the reason women actually went into these hospitals is number one, they maybe did not have enough money. The real reason, though, is that if you went into a hospital and you died there, your baby would be taken care of by the state. If you died at home, your baby was left to the elements. So, I mean, a lot of these women were concerned about what happened to their children.
+Yeah, a great atmosphere. Exactly. So, and you know, things were dirty. And women, the reason women actually went into these hospitals is number one, they maybe did not have enough money. The real reason, though, is that if you went into a hospital and you died there, your baby would be taken care of by the state. If you died at home, your baby was left to the elements. So, I mean, a lot of these women were concerned about what would happen to their children.
 
 [01:27:05] Art Bell:  
 Under the circumstances, your chances sounded better at home.
