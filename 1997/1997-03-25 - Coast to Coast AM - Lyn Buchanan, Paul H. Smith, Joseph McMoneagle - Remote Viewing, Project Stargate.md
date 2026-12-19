@@ -2110,10 +2110,10 @@ I don't think we're devolving. Up until the beginning of this year, I would have
 That implies some sort of mass consciousness, doesn't it?
 
 [03:12:29] Lyn Buchanan:  
-That's right, and the CRV process, I mean, ties right straight into
+That's right, and the CRV process, I mean, ties right straight into that.
 
 [03:12:34] Art Bell:  
-That. All right, Lyn, hold tight there. We're at the bottom of the hour. We'll be right back and pick up on that point.
+All right, Lyn, hold tight there. We're at the bottom of the hour. We'll be right back and pick up on that point.
 
 [03:14:25] Art Bell:  
 Top of the morning, everybody. It's great to be here. Lyn Buchanan is my guest. Remote viewing is the topic, and it is fascinating. So many targets, so little…

@@ -56,10 +56,10 @@ That
 Have anywhere from an 18 month to a 30 year maturity.
 
 [00:06:34] Art Bell:  
-All right, this is what we call the national debt, isn't
+All right, this is what we call the national debt, isn't it?
 
 [00:06:37] Andrew Gause:  
-It? Yes, it is.
+Yes, it is.
 
 [00:06:37] Art Bell:  
 In other words, that's how the national debt is financed. We've got to start for many people from the beginning. There are a lot of people out there who don't know the difference between the deficit and the debt, and how the debt is financed. And I will have people call up on talk shows, and they will say that the whole debt is a mirage. We don't really owe anybody anything. Why don't we just declare it persona non grata and say it's now zero? Well, we really can't do that, can we?

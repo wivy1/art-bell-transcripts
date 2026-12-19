@@ -5,10 +5,10 @@
 **Topic:** Roswell Crash Debris  
 
 [00:00:00] Art Bell (recording):  
-Well, it's as good as any other explanation you've come up with, and there are many.
+Well, it's as good as any other explanation you can come up with, and there are many.
 
 [00:00:05] Linda Moulton Howe (recording):  
-And we know ours, the Tarot in these stories, is supporting the silver discs with non-human beings being found in Mexico and other places. And you got that. You've now had one correspondence that you have put out. You've gotten another, and both you are going to distribute that publicly. But it comes down to the fact that some somebody says that they have had pieces of artifacts from a crash. In the letter, it says Roswell. We don't know where. There's no specific coordinates.
+And we know, Art, that there have been these stories since the '40s of silver discs with non-human beings being found in New Mexico and other places. And you got that. You've now had one correspondence that you have put out. You've gotten another. I don't know if you are going to distribute that publicly, but it comes down to the fact that some somebody says that they have had pieces of artifacts from a crash. In the letter, it says Roswell. We don't know where. There's no specific coordinates.
 
 [00:00:43] Art Bell (recording):  
 All right, if I might, let me stop you and tell everybody: the second letter, the one Linda is now referring to, with regard to the Roswell pieces, is now on the internet. It's under anonymous letters. You see first the photographs of the material, then the first letter, and now the second letter has been added to it as of this moment on my web page.
@@ -38,7 +38,7 @@ Yes, and he is in a major Midwestern university. He has been helping me and seve
 All right, can you can you before we get to that, tell us what kind of tests were done on the material?
 
 [00:02:36] Linda Moulton Howe (recording):  
-Yes, you gave him ten pieces, and the ten pieces broke down into five small, turn out to be very interesting. They are perfect squares. They've been measured, and they are exactly six millimeters by six millimeters square and less than one millimeter thick, and every one of those five little squares weighs exactly 160 milligrams each.
+Yes, you gave him ten pieces, and the ten pieces broke down into five small, turn out to be—this is very interesting. They are perfect squares. They've been measured, and they are exactly six millimeters by six millimeters square and less than one millimeter thick, and every one of those five little squares weighs exactly 160 milligrams each.
 
 [00:03:14] Art Bell (recording):  
 How likely is that? Because the pieces I gave you, Linda, were not all shaped the same. I gave you some circles, I think, some oblongs, and some squares.
@@ -50,13 +50,13 @@ That's right. The five squares are exactly
 Perfect
 
 [00:03:28] Linda Moulton Howe (recording):  
-Squares, and they exactly weigh 160 milligrams each, and they are machined. The edges of each one of those little squares, when you look at, and this comes to your question, he used and scanning electron microscope, which is used with a scanning electron microscope, is used with the energy dispersive spectroscopy. Now, what this all means, these big words, is that they have the ability now with scanning electron microscope to take something. Let's say this is six millimeters wide, which is just a little bit over a quarter of an inch,
+Squares, and they exactly weigh 160 milligrams each, and they are machined. The edges of each one of those little squares, when you look at, and this comes to your question, he used a scanning electron microscope, which is used with a scanning electron microscope, is used with the energy dispersive spectroscopy. Now, what this all means, these big words, is that they have the ability now with scanning electron microscope to take something. Let's say this is six millimeters wide, which is just a little bit over a quarter of an inch,
 
 [00:04:11] Art Bell (recording):  
 And
 
 [00:04:12] Linda Moulton Howe (recording):  
-They can go down to the surface, and they can keep going down and down, and get down to one to two microns. And to show you how small that is, if you could take and isolate a single blood cell out of your blood stream, it would be about seven microns in diameter. A blood cell, They're going down to one, two microns, which is about a third the size of a blood cell. To take a look at things on these artifacts that you sent, and when they get to a place that they're interested in, or various places, they then can a ratchet change into a particular kind of a switch, which is the energy dispersive spectroscopy. And when you find out what you want to measure, you're on a spot. This will determine exactly what elements are there. Well, when they did this on the five little squares, on the two ellipses, which also were six millimeters wide.
+They can go down to the surface, and they can keep going down and down, and get down to one to two microns. And to show you how small that is, if you could take and isolate a single blood cell out of your blood stream, it would be about seven microns in diameter. A blood cell. They're going down to one to two microns, which is about a third the size of a blood cell. To take a look at things on these artifacts that you sent, and when they get to a place that they're interested in, or various places, they then can a ratchet change into a particular kind of a switch, which is the energy dispersive spectroscopy. And when you find out what you want to measure, you're on a spot. This will determine exactly what elements are there. Well, when they did this on the five little squares, on the two ellipticals, which also were six millimeters wide.
 
 [00:05:15] Art Bell (recording):  
 I'm asking to hold on for just just a moment, if you would, and we'll be right back to you. We are at the half hour mark, folks. Linda, are you there?
@@ -116,13 +116,13 @@ Right. So by next weekend, we may have a little bit more at least professional i
 All right, and there's some chance that they impacted on something.
 
 [00:13:55] Linda Moulton Howe (recording):  
-Well, it's speculation about the silicon granules in one of the five little squares. It could also be a manufacturing process, and these are the kinds of things that are very difficult for us to know beyond the fact that we've got these two letters from this man claiming that these are artifacts from a crash. Now I think it's also important to point out that Jesse Marcel Jr., who saw some of this material at his father's, what his father brought home to the kitchen in 1947 July, described completely different types of material. A
+Well, it's speculation about the silicon granules in one of the five little squares. It could also be a manufacturing process, and these are the kinds of things that are very difficult for us to know beyond the fact that we've got these two letters from this man claiming that these are artifacts from a crash. Now I think it's also important to point out that Jesse Marcel Jr., who saw some of this material at his father's, what his father brought home to the kitchen in 1947 July, described completely different types of material.
 
 [00:14:40] Art Bell (recording):  
-Type of crinkly thing that would retain its shape.
+A type of crinkly thing that would regain its shape.
 
 [00:14:43] Linda Moulton Howe (recording):  
-And and he said he told me in that interview that he never personally crinkled them up. His mother told me told him that he never did it himself. But he said that he did handle the material. He saw for himself those fuchsia-colored symbols in these little three-eighths of an inch wide, little beams that were so light and have been compared in other research to balsa wood, looking like sort of a silvery, coppery color, but being compared to balsa wood. Again, all of that is quite different from this aluminum, aluminum, aluminum.
+And and he said he told me in that interview that he never personally crinkled them up. His father told me told him that he never did it himself. But he said that he did handle the material. He saw for himself those fuchsia-colored symbols in these little three-eighths of an inch wide, little beams that were so light and have been compared in other research to balsa wood, looking like sort of a silvery, coppery color, but being compared to balsa wood. Again, all of that is quite different from this aluminum, aluminum, aluminum.
 
 [00:15:21] Linda Moulton Howe:  
 Okay, for round two, one of the packages that I received was from Mr. Edward Stork of Denver, Pennsylvania, who has studied on his own a lot about metallurgy, and he called me to say that a piece of 99% pure aluminum, exactly six millimeters by six millimeters by one millimeter, would have to weigh ninety-seven milligrams, not the one hundred sixty milligrams that the university scientists found for each of the five little squares.
@@ -131,7 +131,7 @@ Okay, for round two, one of the packages that I received was from Mr. Edward Sto
 No, they they did photography. They did the electron scanning microscope and all the rest on the little piece on the outside of it, and found nothing. As you said, aluminum, aluminum, aluminum. Right. And so that should weigh a ninety-seven. And instead,
 
 [00:16:14] Linda Moulton Howe:  
-Yeah, I went back to the scientist and I said, "Here's the situation." And he went back to the lab. He checked his calibration on his scale, and he re-measured each of the little squares, and the answers were the same. but he also did a calculation and said yes that it was true. If the little squares are 99% pure aluminum at 6 by 6 by 1 millimeters, they really should weigh 97 milligrams, not 150 milligrams. So now we have a weight discrepancy to solve. Another factor is that he had worked in an aluminum diecast plant and proposed that all the pieces are sample molds used to determine material content. He said that the grooves in the round piece that resembles a phonograph record are created by the metal lathe used to smooth the surface to be tested. This is a quote from his desk. The squares, oblong, and round fragments are punchouts that are material that is removed from the casting to make openings for mechanical connections unfold, and therefore they are scrap material and thrown away. I spent a lot of time the past few days talking with metallurgists, including two who worked with aluminum almost exclusively at Sandia Labs in Albuquerque from the early 1950s until they retired a few years ago. Both suggested that if so far the scientific analysis of the electronic versus spectroscopy showed only aluminum atoms on the surface of the object, because remember, Art, at first you wanted to keep them all intact, so the first round of testing was really only on the surface of the object. When he punched through a little bit on one Sunday just before the program, that was not where the EDS testing. Well, the logical conclusion is, according to these men, that there is a coating of aluminum around another different metal on the inside. It can be a way to manufacture aluminum alloys with aluminum that is non-corrosive and might be used as a coating. Now, this is what a retired Sandia Laboratory metallurgist, Charlie Maak, had to say about why the EDS might have picked up only aluminum, and whether or not the pieces could be scrap punchouts.
+Yeah, I went back to the scientist and I said, "Here's the situation." And he went back to the lab. He checked his calibration on his scale, and he re-measured each of the little squares, and the answers were the same. but he also did a calculation and said yes that it was true. If the little squares are 99% pure aluminum at 6 by 6 by 1 millimeters, they really should weigh 97 milligrams, not 150 milligrams. So now we have a weight discrepancy to solve. Another factor is that he had worked in an aluminum diecast plant and proposed that all the pieces are sample molds used to determine material content. He said that the grooves in the round piece that resembles a phonograph record are created by the metal lathe used to smooth the surface to be tested. This is a quote from his desk. The squares, oblong, and round fragments are punchouts that are material that is removed from the casting to make openings for mechanical connections, unquote, and therefore they are scrap material and thrown away. I spent a lot of time the past few days talking with metallurgists, including two who worked with aluminum almost exclusively at Sandia Labs in Albuquerque from the early 1950s until they retired a few years ago. Both suggested that if so far the scientific analysis of the electronic dispersive spectroscopy showed only aluminum atoms on the surface of the object, because remember, Art, at first you wanted to keep them all intact, so the first round of testing was really only on the surface of the object. When he punched through a little bit on one Sunday just before the program, that was not where the EDS testing. Well, the logical conclusion is, according to these men, that there is a coating of aluminum around another different metal on the inside. It can be a way to manufacture aluminum alloys with aluminum that is non-corrosive and might be used as a coating. Now, this is what a retired Sandia Laboratory metallurgist, Charlie Maak, had to say about why the EDS might have picked up only aluminum, and whether or not the pieces could be scrap punchouts.
 
 [00:18:50] Linda Moulton Howe (recording):  
 Fairly thick, coated with aluminum on the outside, right?
@@ -191,10 +191,10 @@ Fascinating.
 It is.
 
 [00:22:57] Art Bell:  
-And they cut it open. They cut one of the spars open. They found nothing but a shiny, apparent aluminum interior as well. So
+And they cut it open. They cut one of the spars open. They found nothing but a shiny, apparent aluminum interior as well.
 
 [00:23:06] Linda Moulton Howe:  
-Far, but they haven't put it under the EDS, and that will happen in that last week of May.
+So far, but they haven't put it under the EDS, and that will happen in that last week of May.
 
 [00:23:12] Art Bell:  
 All right, and if they find nothing but aluminum, aluminum, aluminum. Then we've really got a problem, don't we?

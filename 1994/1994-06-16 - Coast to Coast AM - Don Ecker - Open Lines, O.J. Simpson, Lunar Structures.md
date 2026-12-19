@@ -67,31 +67,31 @@ So, okay, there it is. Lots to talk about. If you would like to join us, pick up
 [00:25:00] Art Bell:  
 On the wild card line, you are on the air. Hello.
 
-[00:25:03] Caller 43:  
+[00:25:03] Caller 1:  
 Yeah, Art, are you guys talking to anything about that? That those comets that are going to hit that one planet and?
 
 [00:25:09] Art Bell:  
 No, no, sir. And call us when you can hear us. Okay.
 
-[00:25:12] Caller 43:  
+[00:25:12] Caller 1:  
 Well, I can hear you fine.
 
 [00:25:13] Art Bell:  
 Oh, what are you listening on?
 
-[00:25:16] Caller 43:  
+[00:25:16] Caller 1:  
 Well, if you if you really don't want to talk,
 
 [00:25:18] Art Bell:  
 no, I'm just asking what station you're listening to.
 
-[00:25:21] Caller 43:  
+[00:25:21] Caller 1:  
 Well, I'm I'm not listening to yours right now.
 
 [00:25:23] Art Bell:  
 Well, then you're not listening, sir.
 
-[00:25:25] Caller 43:  
+[00:25:25] Caller 1:  
 Okay.
 
 [00:25:25] Art Bell:  
@@ -100,55 +100,55 @@ Thank you. See, I happen to know he's in Las Vegas. I happen to know Las Vegas d
 [00:25:43] Art Bell:  
 First-time caller line, you're on the air. Hello.
 
-[00:25:45] Caller 1 (Kirk):  
+[00:25:45] Caller 2 (Kirk):  
 Yes, sir. Good morning. How are you?
 
 [00:25:46] Art Bell:  
 Just fine, sir. Where are you?
 
-[00:25:49] Caller 1 (Kirk):  
+[00:25:49] Caller 2 (Kirk):  
 I'm sorry.
 
 [00:25:49] Art Bell:  
 Where are you?
 
-[00:25:50] Caller 1 (Kirk):  
+[00:25:50] Caller 2 (Kirk):  
 Ah, yes, sir. This is Kirk. I'm calling from Phoenix.
 
 [00:25:52] Art Bell:  
 Phoenix, KFYI. Yes, sir.
 
-[00:25:54] Caller 1 (Kirk):  
+[00:25:54] Caller 2 (Kirk):  
 Right. Yes. You talk an awful lot about shortwave radios, and there's one thing I wanted to mention, if I possibly can, to help people who have one.
 
 [00:26:03] Art Bell:  
 All right.
 
-[00:26:04] Caller 1 (Kirk):  
+[00:26:04] Caller 2 (Kirk):  
 There's a resource out on the market. Been out for a while. It's called- May I give the name of the book?
 
 [00:26:09] Art Bell:  
 Yeah, of course.
 
-[00:26:10] Caller 1 (Kirk):  
+[00:26:10] Caller 2 (Kirk):  
 Passport to World Band Radio.
 
 [00:26:11] Art Bell:  
 That's right. Bob Crane has it.
 
-[00:26:14] Caller 1 (Kirk):  
+[00:26:14] Caller 2 (Kirk):  
 Okay. Okay. This just gives the entire spectrum of the shortwave arena, as well as transmission times and-
 
 [00:26:24] Art Bell:  
 Oh, absolutely. It's almost a necessity if you're serious about listening to shortwave radio. There's no question about it.
 
-[00:26:30] Caller 1 (Kirk):  
+[00:26:30] Caller 2 (Kirk):  
 Exactly, exactly. Just want to make sure your listeners knew about that.
 
 [00:26:34] Art Bell:  
 Oh, all right. Well, thank you.
 
-[00:26:35] Caller 1 (Kirk):  
+[00:26:35] Caller 2 (Kirk):  
 All righty. Thank you.
 
 [00:26:36] Art Bell:  
@@ -156,13 +156,13 @@ Our listener from KFYI. Oh, heavens yes. That's a great publication, and Bob fre
 
 On the toll-free line, you're on the air. Hello.
 
-[00:26:55] Caller 2:  
+[00:26:55] Caller 3:  
 Hi, Art. You know, I tried to get in till four in the morning last night, and it just was so frustrating. I'm so glad I got in earlier, so-
 
 [00:27:01] Art Bell:  
 I'm glad you're here.
 
-[00:27:03] Caller 2:  
+[00:27:03] Caller 3:  
 But anyway, I wanted- nobody wanted to talk about the welfare, and I wanted to go ahead and do that. All right. I know firsthand. I'm kind of an expert. I was in the GAIN program, and I'm still currently on welfare, but I am now on the way of getting off.
 
 And my suggestion, or my opinion, anyway, is that no one who doesn't want to get off welfare isn't going to like the GAIN program. Is not going to help anybody unless they want it to help them.
@@ -170,13 +170,13 @@ And my suggestion, or my opinion, anyway, is that no one who doesn't want to get
 [00:27:30] Art Bell:  
 Well, that's what California seemed to show. I mean, they've been doing it at a state level now for quite a while, and there was a 3% improvement over no program at all.
 
-[00:27:40] Caller 2:  
+[00:27:40] Caller 3:  
 Well, my experience with it is that it was kind of a waste of time. They- it was just kind of silly, kind of high schoolish. And from- and then I moved to Oregon. I'm calling from Portland. And-
 
 [00:27:51] Art Bell:  
 Actually, I would like to know, what did they attempt to do for you? What kind of classes did you go through, or what?
 
-[00:27:59] Caller 2:  
+[00:27:59] Caller 3:  
 They- what they did was try to teach you how to make a résumé. If you didn't have your GED or high school diploma, to get you to do that. I mean, it was okay, but for people- I mean, I had a lot of people in that class, and for people who just didn't care to even be there, they force you to go. And people who don't even care to be there, just doesn't- it doesn't work for them.
 
 And I don't think anybody's going to be motivated to get off welfare unless they want to do it. So I think altogether, the two-year thing and then cut off is a good idea. I mean, even coming from somebody who's on welfare.
@@ -184,31 +184,31 @@ And I don't think anybody's going to be motivated to get off welfare unless they
 [00:28:32] Art Bell:  
 You think it was kind of like the equivalent of going to traffic school?
 
-[00:28:39] Caller 2:  
+[00:28:39] Caller 3:  
 The GAIN program, you mean?
 
 [00:28:41] Art Bell:  
 Yeah.
 
-[00:28:42] Caller 2:  
+[00:28:42] Caller 3:  
 Yeah, it was pretty- they were rude, too. I don't know. I just- it wasn't- I, it just didn't help me at all. I just, I mean, unless, I mean, the only thing that was going to help me was me.
 
 [00:28:51] Art Bell:  
 Well, okay, then the bigger question is: if we don't reform it the way the president wants to, how do we reform welfare?
 
-[00:28:58] Caller 2:  
+[00:28:58] Caller 3:  
 I say two years and you're off. I mean, that's plenty of time. I went, I went to a vocational school. I'm now a dental assistant. I feel great. I don't, you know. But what my point is, is if they're not forced to get off, the people who don't want to get off aren't going to get off. I mean, why should they? They have free money coming.
 
 [00:29:14] Art Bell:  
 Yeah. Okay. Here is my question, though. What about the welfare cow, the mom, 355 pounds? She's sitting there usually on the couch being interviewed. Has six kids running around the house. Seventh, seventh one's in the cooker. And what happens to those kids when you cut her off?
 
-[00:29:33] Caller 2:  
+[00:29:33] Caller 3:  
 I don't know. That's a really good question. And what's sad is that that she got in that situation in the first place. You know, I mean, I was- I'm only 20 years old. I was 17. I was a teenage pregnancy, and I mean, one was enough for me. So I never really had that problem where I started having more and more. You know, and usually people who do keep having kids, it seems to me as though they just want more and more money.
 
 [00:29:56] Art Bell:  
 You know,
 
-[00:29:56] Caller 2:  
+[00:29:56] Caller 3:  
 And they end up getting it. It's just, there's nothing to motivate them, and the GAIN program doesn't help. And I think the only thing that's going to motivate them is if they're forced to be motivated. So I don't know what you'd say to those ones. That's pretty sad, you know. I don't know.
 
 [00:30:09] Art Bell:  
@@ -223,85 +223,85 @@ And now back to the stress. Did you believe Pauline Corbin? Did you believe the 
 
 On the wildcard line, you're on the air. Hello.
 
-[00:31:47] Caller 3 (Sean):  
+[00:31:47] Caller 4 (Sean):  
 Hey, Art, this is Sean. How's it going? From San Diego.
 
 [00:31:51] Art Bell:  
 Yes, indeed. Welcome to the program.
 
-[00:31:52] Caller 3 (Sean):  
+[00:31:52] Caller 4 (Sean):  
 Hey, I'm looking at the moon right now, and I can see those buildings. And I think there's some men working on them.
 
 [00:31:59] Art Bell:  
 Really?
 
-[00:32:00] Caller 3 (Sean):  
+[00:32:00] Caller 4 (Sean):  
 Yeah.
 
 [00:32:00] Art Bell:  
 Well, then you have damage to your eyes, sir.
 
-[00:32:03] Caller 3 (Sean):  
+[00:32:03] Caller 4 (Sean):  
 Oh.
 
 [00:32:03] Art Bell:  
 Severe damage.
 
-[00:32:05] Caller 3 (Sean):  
+[00:32:05] Caller 4 (Sean):  
 Hey, I got a couple things I want to talk about, especially like Paula.
 
 [00:32:08] Art Bell:  
 Yes.
 
-[00:32:08] Caller 3 (Sean):  
+[00:32:08] Caller 4 (Sean):  
 And then the welfare.
 
 [00:32:09] Art Bell:  
 Yes.
 
-[00:32:10] Caller 3 (Sean):  
+[00:32:10] Caller 4 (Sean):  
 First of all, Paula, I watched her on that show tonight, and I don't know. I hope she's telling the truth so Clinton can get out of office, but I don't believe her.
 
 [00:32:22] Art Bell:  
 You don't believe her?
 
-[00:32:23] Caller 3 (Sean):  
+[00:32:23] Caller 4 (Sean):  
 No.
 
 [00:32:24] Art Bell:  
 You didn't buy the act, the shy little country girl act?
 
-[00:32:28] Caller 3 (Sean):  
+[00:32:28] Caller 4 (Sean):  
 No, not at all. Hold on a second. Hey, come here and take care of the front desk. All right, I'm working.
 
 [00:32:33] Art Bell:  
 Oh, I see. I heard you delegate there.
 
-[00:32:36] Caller 3 (Sean):  
+[00:32:36] Caller 4 (Sean):  
 Yeah, delegate my authority.
 
 [00:32:38] Art Bell:  
 But-
 
-[00:32:39] Caller 3 (Sean):  
+[00:32:39] Caller 4 (Sean):  
 No, I didn't believe her, but I wished it was true. I think that she went up there, and maybe it was the opposite way around, that she made the pass on Clinton, and Clinton didn't like her and turned her down, and she got upset about it.
 
 [00:32:56] Art Bell:  
 Well, there's nothing like a woman's scorn.
 
-[00:32:58] Caller 3 (Sean):  
+[00:32:58] Caller 4 (Sean):  
 That's true.
 
 [00:32:59] Art Bell:  
 And a woman will act to protect her reputation. There's no question about that. And I suppose the scorn could have caused her to go tell her family all this stuff.
 
-[00:33:09] Caller 3 (Sean):  
+[00:33:09] Caller 4 (Sean):  
 Yeah. Well, oh no. See, her sister straight up says she's after the money. You know, nobody- her own family's not going to lie again.
 
 [00:33:18] Art Bell:  
 Well, but she's giving the money to charity.
 
-[00:33:21] Caller 3 (Sean):  
+[00:33:21] Caller 4 (Sean):  
 Well, yeah, that's true. I don't know. It- I just hope it's- I want Clinton out of office. I'm- am anti-Clinton.
 
 [00:33:29] Art Bell:  
@@ -311,79 +311,79 @@ I'm not a good judge of women. Well, actually, if you want to know the truth, mo
 
 On our toll-free line, you're on the air.
 
-[00:34:28] Caller 4 (Gary):  
+[00:34:28] Caller 5 (Gary):  
 Good morning, Art. This is Gary in Scottsdale, Arizona.
 
 [00:34:30] Art Bell:  
 Hi, Gary.
 
-[00:34:31] Caller 4 (Gary):  
+[00:34:31] Caller 5 (Gary):  
 How you doing this morning?
 
 [00:34:31] Art Bell:  
 Fine.
 
-[00:34:32] Caller 4 (Gary):  
+[00:34:32] Caller 5 (Gary):  
 As far as Korea goes, I think this is part of their stalling plan. I don't think that this is-
 
 [00:34:38] Art Bell:  
 It is not peace in our time.
 
-[00:34:40] Caller 4 (Gary):  
+[00:34:40] Caller 5 (Gary):  
 No, well, and I don't really think it had anything to do with Bill Clinton or Jimmy Carter either. I think this is part of their plan that they may not be exactly ready with whatever their ultimate plan is, and they're just trying to hold off the international community.
 
 [00:34:53] Art Bell:  
 Well, I'm not saying the peanut guy is not a bright fellow. He, I suppose, he is, but I rather just don't believe that he could go over and just charm the socks right off Kim Il Sung. And, "Sure, you can keep your inspectors here." This is something Kim Il Sung is doing.
 
-[00:35:10] Caller 4 (Gary):  
+[00:35:10] Caller 5 (Gary):  
 Right, and I have the same question like you did. Why is he over there and not our secretary of state? Isn't that what his job is?
 
 [00:35:17] Art Bell:  
 That's- Wouldn't they
 
-[00:35:18] Caller 4 (Gary):  
+[00:35:18] Caller 5 (Gary):  
 Let him in?
 
 [00:35:19] Art Bell:  
 That's the way I read it.
 
-[00:35:20] Caller 4 (Gary):  
+[00:35:20] Caller 5 (Gary):  
 Right, and the other thing with this GAIN program.
 
 [00:35:24] Art Bell:  
 Yes.
 
-[00:35:24] Caller 4 (Gary):  
+[00:35:24] Caller 5 (Gary):  
 You know, this is another typical liberal policy that they're going to take care of everybody, putting everybody on the public dole. You know, and like the statistics you're giving, it's not effective. Why are we going to add that much to the deficit and not really get any results?
 
 [00:35:43] Art Bell:  
 Well, that's it. They want to add roughly a third to the overall welfare budget, claiming that it will, in the end, mean fewer people on welfare, when in fact it'll mean more people on welfare, and the bureaucracy administering welfare will grow.
 
-[00:35:58] Caller 4 (Gary):  
+[00:35:58] Caller 5 (Gary):  
 Right. Well, if people would bring it down to a more personal level and try to look at your own personal household budget, if somebody offered you a proposition like that, you'd boot them right out your door.
 
 [00:36:09] Art Bell:  
 Well, unless I was getting the money.
 
-[00:36:11] Caller 4 (Gary):  
+[00:36:11] Caller 5 (Gary):  
 Well, yeah, unless you were on the receiving end.
 
 [00:36:13] Art Bell:  
 Going to increase my budget by a third? I might go for that.
 
-[00:36:16] Caller 4 (Gary):  
+[00:36:16] Caller 5 (Gary):  
 Right. Okay. Well, that's all I had to put in tonight.
 
 [00:36:19] Art Bell:  
 I am glad you called.
 
-[00:36:21] Caller 4 (Gary):  
+[00:36:21] Caller 5 (Gary):  
 Oh, one more thing. Happy birthday.
 
 [00:36:23] Art Bell:  
 Ah, thank you.
 
-[00:36:23] Caller 4 (Gary):  
+[00:36:23] Caller 5 (Gary):  
 Okay. Good night.
 
 [00:36:24] Art Bell:  
@@ -395,43 +395,43 @@ Not working tonight. In about a little less than nine minutes, the tick goes toc
 
 On the toll-free line, you're on the air. Hello.
 
-[00:37:20] Caller 5 (Leonard):  
+[00:37:20] Caller 6 (Leonard):  
 Good morning, Mr. Bell.
 
 [00:37:21] Art Bell:  
 Mr. Leonard in South Dakota.
 
-[00:37:24] Caller 5 (Leonard):  
+[00:37:24] Caller 6 (Leonard):  
 You claim you run a wide-open show that anybody can call in about anything they want.
 
 [00:37:28] Art Bell:  
 Your presence proves it, Leonard.
 
-[00:37:30] Caller 5 (Leonard):  
+[00:37:30] Caller 6 (Leonard):  
 And so they can. I'm an example. I witness to the truth of being able to call in. But what you don't tell is what happens to you when Art guesses what you might be going to say and pushes the goodbye button before you have a chance to say anything.
 
 [00:37:44] Art Bell:  
 No, what happens, Leonard? You get misunderstood and misrepresented, huh?
 
-[00:37:48] Caller 5 (Leonard):  
+[00:37:48] Caller 6 (Leonard):  
 Well, once in a while. Since that lady called in and complained about you cutting Leonard off before he ever gets to his point, I started keeping track of the times you cut me off long before the three-minute limit, or before I get to the point-
 
 [00:38:01] Art Bell:  
 Leonard, I got to tell you something. There is no three-minute limit. The limit is when I push the button, and depending on the interest level of the call, that will depend upon the time that you get. So there's no real limit, Leonard.
 
-[00:38:17] Caller 5 (Leonard):  
+[00:38:17] Caller 6 (Leonard):  
 Well, I'd like to talk about Bill Clinton for a minute.
 
 [00:38:21] Art Bell:  
 Okay, that- that would have a high interest level. Go right ahead.
 
-[00:38:25] Caller 5 (Leonard):  
+[00:38:25] Caller 6 (Leonard):  
 If the only thing we can trust him to do in peacetime is to cut our military down and destroy it, what are we going to trust him to do in wartime?
 
 [00:38:36] Art Bell:  
 Well, Leonard, in wartime, if you have cut your military in peacetime, you're in deep trouble.
 
-[00:38:44] Caller 5 (Leonard):  
+[00:38:44] Caller 6 (Leonard):  
 Isn't that the truth?
 
 [00:38:46] Art Bell:  
@@ -439,79 +439,79 @@ Yep. Thank- thanks for the call, Leonard. Mark that one down right there.
 
 On the wild card line, you're on the air. Good morning.
 
-[00:38:53] Caller 6:  
+[00:38:53] Caller 7 (Bill):  
 Hi, Art. Happy Art- you'll excuse that. Happy birthday.
 
 [00:38:59] Art Bell:  
 Oh, happy! Thank you very much. It's not my birthday yet. I have seven minutes. Do you hear me? Seven minutes.
 
-[00:39:05] Caller 6:  
+[00:39:05] Caller 7 (Bill):  
 Oh, you're getting to be an old man fast. You got seven minutes to be young.
 
 [00:39:08] Art Bell:  
 Oh, yeah. Oh, jeez.
 
-[00:39:10] Caller 6:  
+[00:39:10] Caller 7 (Bill):  
 Listen.
 
 [00:39:11] Art Bell:  
 There is- there is no such dividing line between 48 and 49. It's 49 and 50.
 
-[00:39:17] Caller 6:  
+[00:39:17] Caller 7 (Bill):  
 This is FYI from Phoenix.
 
 [00:39:19] Art Bell:  
 Yeah.
 
-[00:39:20] Caller 6:  
+[00:39:20] Caller 7 (Bill):  
 Judy, dear, how many people do you know who've died of lung cancer?
 
 [00:39:27] Art Bell:  
 Nobody.
 
-[00:39:29] Caller 6:  
+[00:39:29] Caller 7 (Bill):  
 How many people do you know of who got lung cancer? My question is, how the hell much did they smoke in order to die of lung cancer or to get lung cancer?
 
 [00:39:42] Art Bell:  
 I don't know.
 
-[00:39:43] Caller 6:  
+[00:39:43] Caller 7 (Bill):  
 A hell of a lot.
 
 [00:39:44] Art Bell:  
 I- you know, I don't know. I guess they had to smoke, as you say, a hell of a lot. Or maybe some people- I've known a few people, actually heard of a few people, I guess I ought to say, who have contracted lung cancer and they didn't smoke cigarettes.
 
-[00:39:56] Caller 6:  
+[00:39:56] Caller 7 (Bill):  
 Well, absolutely. There's chemical burns of people who work in chemical factories, for crying out loud.
 
 [00:40:01] Art Bell:  
 Sure.
 
-[00:40:02] Caller 6:  
+[00:40:02] Caller 7 (Bill):  
 Well, the secondhand smoke. I'm not a hell of a big smoker. I probably- I'd be stretching it to say I smoke about eight cigarettes a day. It's probably more like six. But second- for someone around secondhand smoke, they'd have to be doing some massive inhaling of a group of smokers on a daily basis.
 
 [00:40:20] Art Bell:  
 I don't, I don't believe it, ma'am. I don't believe it.
 
-[00:40:24] Caller 6:  
+[00:40:24] Caller 7 (Bill):  
 Well, I don't believe it either, but that's my whole point. You'd have to kind of hook them up to the exhaust of a car, for Pete's sake. You know, it just makes it makes me so damn mad every time I hear the freaks from the left and the creeps out of Washington trying to put put all kinds of controls on people who go about their business, just minding their own business. We've got HIV positive people serving in our restaurants. We've got dentists HIV positive doing teeth. Healthcare workers HIV positive. We've got strep that literally eats you bloody alive. There's TB on the rise, and some freak in Washington's worried about some secondhand smoke.
 
 [00:41:01] Art Bell:  
 Wait a minute. There's also- you missed one. There's a new disease
 
-[00:41:04] Caller 6:  
+[00:41:04] Caller 7 (Bill):  
 Oh, there's a new one. Yeah.
 
 [00:41:04] Art Bell:  
 Where you can get it by touching the person's skin. Now, don't forget that one.
 
-[00:41:08] Caller 6:  
+[00:41:08] Caller 7 (Bill):  
 Well, for crying out loud, secondhand smoke. What, do these people in Washington go around sniffing smokers' secondhand smoke and saying, "God, I don't like the smell"?
 
 [00:41:18] Art Bell:  
 Well, all right. To borrow the name of his book, ma'am, it is Bob Woodward's Agenda. It is the agenda of these folks. That's what it's about. I've got to go.
 
-[00:41:27] Caller 6:  
+[00:41:27] Caller 7 (Bill):  
 See ya.
 
 [00:41:27] Art Bell:  
@@ -521,43 +521,43 @@ The only way they can pass their frantic anti-smoking laws is to say that you're
 
 On the toll-free line, you're on the air.
 
-[00:42:04] Caller 7 (Bill):  
+[00:42:04] Caller 8 (Bill):  
 Hello, Art. Hi. This is Bill calling from Frankfort, Kentucky.
 
 [00:42:08] Art Bell:  
 Well, hi, Bill.
 
-[00:42:10] Caller 7 (Bill):  
+[00:42:10] Caller 8 (Bill):  
 Just got a phone call just a few minutes ago. A friend of mine was watching the news, and he said they found the murder weapon in Chicago.
 
 [00:42:17] Art Bell:  
 Oh, my! Well, that would about do it.
 
-[00:42:20] Caller 7 (Bill):  
+[00:42:20] Caller 8 (Bill):  
 He said it was a military-style shovel.
 
 [00:42:25] Art Bell:  
 You're- are you serious?
 
-[00:42:26] Caller 7 (Bill):  
+[00:42:26] Caller 8 (Bill):  
 Yeah, one of the small fold-up shovels.
 
 [00:42:28] Art Bell:  
 And they found that where in Chicago, Bill?
 
-[00:42:31] Caller 7 (Bill):  
+[00:42:31] Caller 8 (Bill):  
 He said they- he didn't say. He said he was hearing it on the news.
 
 [00:42:35] Art Bell:  
 Wow, wow, that would seem to do it. I mean, they've got this tied in in so many ways. What do you think it's going to do to have O.J. Simpson go on trial for a double murder? It's- and, and to this country, a lot of people have idolized O.J. Simpson, and it's going to be damaging, isn't it?
 
-[00:43:00] Caller 7 (Bill):  
+[00:43:00] Caller 8 (Bill):  
 It sure is. It sure is. I just wanted to call and let you know that, and let you know that we really enjoy your show here. There's a bunch of us that work the third shift, and we listen to you every night.
 
 [00:43:09] Art Bell:  
 I'm sure glad. Thank you.
 
-[00:43:10] Caller 7 (Bill):  
+[00:43:10] Caller 8 (Bill):  
 Ah, thank you.
 
 [00:43:11] Art Bell:  
@@ -574,61 +574,61 @@ Then there's this. Dear Art Bell. Of course, this is a- referring to Korea. Of c
 
 All right, first-time callers, area code 702-727-1222. Wild card line callers, area code 702-727-1295, 1295. And toll-free, it's 1-800-618-8255, 8255. On the wild card line, you're on the air. Good morning.
 
-[00:47:24] Caller 8:  
+[00:47:24] Caller 9:  
 Radio Free America.
 
 [00:47:25] Art Bell:  
 Hello there.
 
-[00:47:26] Caller 8:  
+[00:47:26] Caller 9:  
 Happy birthday, old man.
 
 [00:47:28] Art Bell:  
 Thanks.
 
-[00:47:30] Caller 8:  
+[00:47:30] Caller 9:  
 Well, how you feeling?
 
 [00:47:32] Art Bell:  
 I'm feeling fine.
 
-[00:47:33] Caller 8:  
+[00:47:33] Caller 9:  
 Arthritis hadn't got your hands yet, huh?
 
 [00:47:35] Art Bell:  
 No, no, no. I'm not crippled up yet.
 
-[00:47:39] Caller 8:  
+[00:47:39] Caller 9:  
 Well, the Davidians, I guess, are going to be sentenced tomorrow.
 
 [00:47:42] Art Bell:  
 Yes. Well, they have been. The judge in the case has been flooded with requests for leniency.
 
-[00:47:48] Caller 8:  
+[00:47:48] Caller 9:  
 Right. And Bill Johnston, the guy that was up to this originally, up to his eyeballs, is pressing for the maximum sentence.
 
 [00:47:57] Art Bell:  
 Yes, I know. 30 years. Yeah.
 
-[00:47:59] Caller 8:  
+[00:47:59] Caller 9:  
 40 years.
 
 [00:48:00] Art Bell:  
 Yeah, 30 to 40, depends.
 
-[00:48:01] Caller 8:  
+[00:48:01] Caller 9:  
 So that's looking like where the problem's coming from right now. But would you be interested, Art, if I could get you Ramsey Clark, ex-attorney general, on your show?
 
 [00:48:13] Art Bell:  
 Sure.
 
-[00:48:14] Caller 8:  
+[00:48:14] Caller 9:  
 All right. Just wanted to let you know one other thing. Turns out that, according to Nichols and Harder, the number one cause of death in the state of Arkansas is not cancer, AIDS - it's suicide.
 
 [00:48:29] Art Bell:  
 Suicide?
 
-[00:48:29] Caller 8:  
+[00:48:29] Caller 9:  
 Suicide. Anyway, have a good birthday, Art.
 
 [00:48:34] Art Bell:  
@@ -636,43 +636,43 @@ All right, thank you. I wonder what that's supposed to imply. Suicide. Is that s
 
 On the toll-free line, you're on the air. Hello.
 
-[00:49:17] Caller 9:  
+[00:49:17] Caller 10:  
 Hello.
 
 [00:49:18] Art Bell:  
 Yes, sir.
 
-[00:49:19] Caller 9:  
+[00:49:19] Caller 10:  
 Yeah. How you doing? I wanted to get a follow-up on possibly the Richard Hoagland story. If you can touch upon it, I was hoping that you should have received his video.
 
 [00:49:30] Art Bell:  
 Well, I've received some stuff, but I don't yet have the video, and I think the reason is it probably hasn't been released.
 
-[00:49:39] Caller 9:  
+[00:49:39] Caller 10:  
 Oh. Oh, I see.
 
 [00:49:40] Art Bell:  
 To everybody. There are going to be a hundred people that are going to get it, and I know I'm going to be one of the first.
 
-[00:49:45] Caller 9:  
+[00:49:45] Caller 10:  
 Right. And if I recall, he was saying that you were going to possibly get it this week. And to be honest with you, I don't think I've been able to concentrate on anything but this.
 
 [00:49:58] Art Bell:  
 I do understand.
 
-[00:50:17] Caller 9:  
+[00:50:17] Caller 10:  
 All right. Well, by any chance, would you mention it on the air when you do receive that video?
 
 [00:50:22] Art Bell:  
 Ah, depend on it.
 
-[00:50:23] Caller 9:  
+[00:50:23] Caller 10:  
 Ah, great.
 
 [00:50:24] Art Bell:  
 Depend on it. Of course, I will. Yes.
 
-[00:50:26] Caller 9:  
+[00:50:26] Caller 10:  
 Yeah. Alrighty. Well, listen. Thanks for your time.
 
 [00:50:29] Art Bell:  
@@ -684,73 +684,73 @@ So really, this was the first look at Ms. Jones. She is now going to make the ta
 
 On the first-time caller line, you're on the air. Hello.
 
-[00:51:30] Caller 10 (Carter):  
+[00:51:30] Caller 11 (Carter):  
 Hello, Art.
 
 [00:51:30] Art Bell:  
 Yes, sir.
 
-[00:51:31] Caller 10 (Carter):  
+[00:51:31] Caller 11 (Carter):  
 This is Carter in Phoenix.
 
 [00:51:32] Art Bell:  
 Hello, Carter.
 
-[00:51:33] Caller 10 (Carter):  
+[00:51:33] Caller 11 (Carter):  
 FYI country.
 
 [00:51:34] Art Bell:  
 Yes, indeed.
 
-[00:51:35] Caller 10 (Carter):  
+[00:51:35] Caller 11 (Carter):  
 Happy birthday.
 
 [00:51:36] Art Bell:  
 Thank you.
 
-[00:51:37] Caller 10 (Carter):  
+[00:51:37] Caller 11 (Carter):  
 I'm calling to see if you're aware of our federal government's plans to incorporate somehow the Hong Kong police into the FBI-
 
 [00:51:46] Art Bell:  
 Oh, yes.
 
-[00:51:46] Caller 10 (Carter):  
+[00:51:46] Caller 11 (Carter):  
 The DEA, the INS, etc.
 
 [00:51:48] Art Bell:  
 Yes.
 
-[00:51:49] Caller 10 (Carter):  
+[00:51:49] Caller 11 (Carter):  
 Do you know anything about that?
 
 [00:51:50] Art Bell:  
 Yes. Yes, in the new crime bill, there is one provision which instructs our officials to hire as many, or to report back and tell them how many we have been able to hire from that force.
 
-[00:52:11] Caller 10 (Carter):  
+[00:52:11] Caller 11 (Carter):  
 Why do you suppose that the federal government wants to hire the Hong Kong police?
 
 [00:52:16] Art Bell:  
 Well, I guess it feels it can use the police power, one. Two, it knows that the Hong Kong police are shortly going to need a job since China is soon to take Hong Kong back.
 
-[00:52:31] Caller 10 (Carter):  
+[00:52:31] Caller 11 (Carter):  
 I see.
 
 [00:52:31] Art Bell:  
 Well, that would be my assessment. Either that, or they're going to hire a giant cadre of Hong Kong police, and they're going to take America over with them, one town at a time.
 
-[00:52:46] Caller 10 (Carter):  
+[00:52:46] Caller 11 (Carter):  
 Or have a police force which has no special allegiance to the citizens of this country.
 
 [00:52:50] Art Bell:  
 So, yes, so that, like at Tiananmen Square, they can be called from wherever they are to slaughter Americans.
 
-[00:52:59] Caller 10 (Carter):  
+[00:52:59] Caller 11 (Carter):  
 Well, that's my particular paranoid view, but I was hoping that wasn't your take on it.
 
 [00:53:04] Art Bell:  
 It's as good as anybody else's, sir.
 
-[00:53:06] Caller 10 (Carter):  
+[00:53:06] Caller 11 (Carter):  
 Okay, thank you.
 
 [00:53:07] Art Bell:  
@@ -760,91 +760,91 @@ It depends on how you want to think about it. I don't think I have the dire view
 
 Toll-free line, you're on the air. Hello.
 
-[00:53:44] Caller 11 (Reggie):  
+[00:53:44] Caller 12 (Reggie):  
 Hey, how you doing, Art?
 
 [00:53:45] Art Bell:  
 Okay, sir.
 
-[00:53:47] Caller 11 (Reggie):  
+[00:53:47] Caller 12 (Reggie):  
 Happy birthday.
 
 [00:53:48] Art Bell:  
 Thank you.
 
-[00:53:49] Caller 11 (Reggie):  
+[00:53:49] Caller 12 (Reggie):  
 I'm calling from Kansas City. My name is Reggie.
 
 [00:53:52] Art Bell:  
 Yes, Reggie, would you turn your radio off?
 
-[00:53:55] Caller 11 (Reggie):  
+[00:53:55] Caller 12 (Reggie):  
 Okay.
 
 [00:53:55] Art Bell:  
 Good.
 
-[00:53:56] Caller 11 (Reggie):  
+[00:53:56] Caller 12 (Reggie):  
 All right.
 
 [00:53:57] Art Bell:  
 Excellent. KCMO, right?
 
-[00:53:59] Caller 11 (Reggie):  
+[00:53:59] Caller 12 (Reggie):  
 Uh-huh.
 
 [00:54:00] Art Bell:  
 Excellent.
 
-[00:54:01] Caller 11 (Reggie):  
+[00:54:01] Caller 12 (Reggie):  
 I'd like to talk about politics.
 
 [00:54:03] Art Bell:  
 What'd you think?
 
-[00:54:05] Caller 11 (Reggie):  
+[00:54:05] Caller 12 (Reggie):  
 Well, I from the Army. I spent 13 years in the military, Art, and I was the equal opportunity representative. And what we were taught there was that in order to prove sexual harassment, it had to happen more than once. A one-time incident.
 
 [00:54:23] Art Bell:  
 Well, now wait a minute. It would depend, wouldn't it, on the severity of the incident? In other words, if, as she charged, he pulled his pants down, ran his hand up her leg, mentioned that he knew her boss, all the rest of this - if it would be true, then I wouldn't think that would have to happen more than just the one time to be considered sexual harassment.
 
-[00:54:43] Caller 11 (Reggie):  
+[00:54:43] Caller 12 (Reggie):  
 Well, the thing about that, I'm also in law enforcement here too in the Blue Springs area, and that falls under the realms of sexual assault.
 
 [00:54:51] Art Bell:  
 Ah, actually, I think you're right. It would, wouldn't it?
 
-[00:54:53] Caller 11 (Reggie):  
+[00:54:53] Caller 12 (Reggie):  
 Yeah, it does.
 
 [00:54:57] Art Bell:  
 And I wonder why she's just charging harassment, then. It's a good point.
 
-[00:55:01] Caller 11 (Reggie):  
+[00:55:01] Caller 12 (Reggie):  
 My thing, I think, to just get the publicity because sexual harassment is such a wide publicized charge-
 
 [00:55:09] Art Bell:  
 Almost political crime. Correct. Yeah. Correct. It's true.
 
-[00:55:13] Caller 11 (Reggie):  
+[00:55:13] Caller 12 (Reggie):  
 If you notice the difference between her incident and what happened with Anita Hill and Clarence Thomas, supposedly Clarence Thomas's incidents happened numerous times, which made her charges more valid.
 
 [00:55:27] Art Bell:  
 Well, that's true. That's a good point.
 
-[00:55:30] Caller 11 (Reggie):  
+[00:55:30] Caller 12 (Reggie):  
 And just wanted to bring those points up. And thank you for taking my call.
 
 [00:55:35] Art Bell:  
 Thank you for making-
 
-[00:55:35] Caller 11 (Reggie):  
+[00:55:35] Caller 12 (Reggie):  
 I listen to you all the time. I like your show. I think you have a very unbiased view of things.
 
 [00:55:41] Art Bell:  
 Well, I'm not sure about that, but-
 
-[00:55:43] Caller 11 (Reggie):  
+[00:55:43] Caller 12 (Reggie):  
 Well, I mean, overall, I think you look at things in a-
 
 [00:55:47] Art Bell:  
@@ -854,31 +854,31 @@ However, I do look at everything as it comes along, not necessarily judging it f
 
 On the wild card line, you're on the air. Hello.
 
-[00:56:31] Caller 12 (Bill):  
+[00:56:31] Caller 7 (Bill):  
 Yes, Art. This is Bill from Phoenix. I called you earlier this evening.
 
 [00:56:35] Art Bell:  
 Ah, yes, Bill.
 
-[00:56:35] Caller 12 (Bill):  
+[00:56:35] Caller 7 (Bill):  
 It was a little bit too early then, so I had to wait till now just to wish you a happy birthday.
 
 [00:56:40] Art Bell:  
 Why, thank you.
 
-[00:56:41] Caller 12 (Bill):  
+[00:56:41] Caller 7 (Bill):  
 And many more of them.
 
 [00:56:43] Art Bell:  
 Thank you, my friend.
 
-[00:56:44] Caller 12 (Bill):  
+[00:56:44] Caller 7 (Bill):  
 Many more on the air too.
 
 [00:56:45] Art Bell:  
 Okay.
 
-[00:56:46] Caller 12 (Bill):  
+[00:56:46] Caller 7 (Bill):  
 Okay. Bye-bye.
 
 [00:56:46] Art Bell:  
@@ -1752,133 +1752,133 @@ Thank you. And incidentally, you have a great show, Art, and have a very happy b
 [01:31:18] Art Bell:  
 Ah, thank you. Ah, yes. Ah, yes, it is my birthday. Toll free line, you're on the air. Hello.
 
-[01:31:25] Caller 44:  
+[01:31:25] Caller 21:  
 Hi. Who's this?
 
 [01:31:26] Art Bell:  
 Art Bell. Who were you expecting?
 
-[01:31:27] Caller 44:  
+[01:31:27] Caller 21:  
 Well, I guess I'm listening to the wrong show or the different show because I'm in KOH. Oh, maybe
 
 [01:31:34] Art Bell:  
 it's a delay. It's a six second delay, sir. Okay,
 
-[01:31:36] Caller 44:  
+[01:31:36] Caller 21:  
 I didn't understand what was going on there. I'd like to just—I'm kind of distressed here because of the caller from Kentucky that you had before the break.
 
 [01:31:44] Art Bell:  
 Yes,
 
-[01:31:45] Caller 44:  
+[01:31:45] Caller 21:  
 delivering the news about the murder weapon.
 
 [01:31:49] Art Bell:  
 Yes,
 
-[01:31:50] Caller 44:  
+[01:31:50] Caller 21:  
 I just watched CNN, a local news here in Reno, and then I listened to the ABC update between the break and your and now, and they're not saying anything about anything like that.
 
 [01:32:02] Art Bell:  
 Well, maybe it's not true. I mean, you know, listen, don't believe everything you hear on talk radio. We get reports all the time. People say things sometimes for their own reasons. They're not always true.
 
-[01:32:14] Caller 44:  
+[01:32:14] Caller 21:  
 Oh, okay. Well, I just I just want to let people out there know that any of the news sources that I've been in touch with say that there is no murder weapon that people.
 
 [01:32:22] Art Bell:  
 Yeah, that's right. the The report from the the guy in Kentucky was that he had heard they had found a murder weapon in Chicago, I believe.
 
-[01:32:29] Caller 44:  
+[01:32:29] Caller 21:  
 Right, but they haven't even. They're still pretty quiet about what's going on in Chicago.
 
 [01:32:34] Art Bell:  
 How do you listen? Let me ask you. It sounds like you're distressed at this whole thing. And are you a fan of O.J.'s?
 
-[01:32:43] Caller 44:  
+[01:32:43] Caller 21:  
 Oh yeah, just like everybody else. Yeah, my only one comment on would be that, I mean, just because you're a celebrity, you can crack up too, just like any normal human being. That
 
 [01:32:52] Art Bell:  
 sounds like you're starting to feel like he did it.
 
-[01:32:57] Caller 44:  
+[01:32:57] Caller 21:  
 I'm I'm bent in that way because of the reports about how he had beat her up pretty good the first time.
 
 [01:33:07] Art Bell:  
 Yeah, that that's that's a problem. I agree, and the the evidence does The reported evidence that we know about does seem to be leading in a very convincing direction.
 
-[01:33:17] Caller 44:  
+[01:33:17] Caller 21:  
 A little more distressing news here in Reno. We're in the middle of a massive child search. We lost a three and a half year old girl out of her home.
 
 [01:33:27] Art Bell:  
 Oh, out of her out of out of her home.
 
-[01:33:28] Caller 44:  
+[01:33:28] Caller 21:  
 Her mother went to take a shower and she was gone. When she got back, they decided to to look around for about 24 hours before calling police. Now it's it's been about 36 hours. Three and a half years old. They think she's been kidnapped. So when the when dawn breaks here in Reno, we're me and a bunch of people are going to go out and volunteer and try to find this girl. Hopefully, she hasn't been kidnapped.
 
 [01:33:53] Art Bell:  
 Good good luck. Good luck.
 
-[01:33:55] Caller 44:  
+[01:33:55] Caller 21:  
 Right out of her home again.
 
 [01:33:58] Art Bell:  
 thank you for the call. We'll stay on top of that one.
 
-[01:34:00] Caller 44:  
+[01:34:00] Caller 21:  
 It'll be on national. I think it's they've got somebody from ABC coming in. It’s gonna get—
 
 [01:34:05] Art Bell:  
 I’m sure they will. I’m sure they will.
 
-[01:34:07] Caller 44:  
+[01:34:07] Caller 21:  
 Gonna be a big one … we don’t find her.
 
 [01:34:08] Art Bell:  
 Thank you for the news, sir. There's a there's some breaking news for all of you. That will be a national story. If a three and a half year old has been taken from her home in Reno while her mother was taking a shower. Sick. This is really, really a sick, sick society. Sometimes. This will be a follow up to the the awful case, of course, in California. And I'm sure it will have national coverage. Really sick. Hi, on the wild card line, you're on the air. Hello.
 
-[01:34:50] Caller 45:  
+[01:34:50] Caller 22:  
 Good morning, Art.
 
 [01:34:51] Art Bell:  
 Good morning.
 
-[01:34:52] Caller 45:  
+[01:34:52] Caller 22:  
 This is Boston in San Clemente again.
 
 [01:34:53] Art Bell:  
 Yes, sir.
 
-[01:34:53] Caller 45:  
+[01:34:53] Caller 22:  
 Just to clarify a couple of points and to settle the issue of suicide in Arkansas, this was said as a joke by Larry Nichols on a local talk show program here in Los Angeles about four days ago.
 
 [01:35:09] Art Bell:  
 So it was a joke.
 
-[01:35:11] Caller 45:  
+[01:35:11] Caller 22:  
 Yes, it was. I listened to the broadcast.
 
 [01:35:13] Art Bell:  
 Well, you know, so much of what Mr. Nichols says is, frankly, in about that same category that one is hard pressed to discern Mr. Nichols' jokes from serious allegations,
 
-[01:35:27] Caller 45:  
+[01:35:27] Caller 22:  
 very well put. There have been a number of suspicious suicides in Arkansas, totaling about thirty people. But it definitely was said as a joke on this local program. The other point was the CNN report that no shovel was found in the search in the grassy area behind the hotel.
 
 [01:35:51] Art Bell:  
 Now, CNN is reporting specifically there was no shovel found. In other words, they're trying to knock down what they recognize as a rumor. Or,
 
-[01:36:00] Caller 45:  
+[01:36:00] Caller 22:  
 yes, no. The police were searching with metal detectors in a wooded area behind the hotel.
 
 [01:36:06] Art Bell:  
 Yes, I knew that,
 
-[01:36:07] Caller 45:  
+[01:36:07] Caller 22:  
 but they have found nothing.
 
 [01:36:09] Art Bell:  
 Thank you.
 
-[01:36:10] Caller 45:  
+[01:36:10] Caller 22:  
 You bet, Art. And I sent you a letter tonight, and I wish you a happy birthday.
 
 [01:36:13] Art Bell:  
@@ -1890,481 +1890,481 @@ From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radi
 [01:38:48] Art Bell:  
 Boy, is it ever! Hi, everybody. Good morning. I was just asked during the break about my rabbits. I took a a page right out of my own program and one of my callers, and we went out and spread to repeat the story. Bengay, we spread we spread Bengay on all of the the tubing that is above ground, and during each break, I've been going out and looking for these little foul furry things, and I'll tell you some. I haven't seen one. I haven't seen one. So right now, Bengay seems to be working. Can you imagine getting a mouthful of Bengay? I can only say, I'm sorry that I didn't have the time. You know, because I had to prepare for the show, and now I'm doing the show. To just sit out there and take be very still and wait until these little foul things came up and took a good chunk of that stuff in their mouth. And I'm only sorry that I can't see the expression on their foul whiskered faces. But it appears to be working. It's just that I'm missing the fun. Here's another fax. Tonight's prime time live proved to me how far journalists will go to further their agenda. Questions from Donaldson to Jones, like, "Do you think you're more important than the country?" and "Don't you think what you're doing is harming our country?" are examples of loaded questions. This man wears his biases on his sleeve. Yes, he does. The one statement that seems to detract from Paula Jones' story and has been reported widely in the media of late is a statement from Jones' sister that she she thought Paula was in it for the money. However, recently I found an article in the National Review that pointed out this line was pulled out of context from a much longer interview that left no doubt that the sister believed Paula Jones' story. That is true. On another front, let's remember that Clarence Thomas has never been accused of harassment from another woman, whereas President Clinton has made a name for himself as a first-class womanizer. By the way, I heard from one of my congressional reps that the Hong Kong police are being hired to help combat and infiltrate Asian gangs. Well, that might make sense. On the wild card line, you're on the air. Hello.
 
-[01:41:15] Caller 46 (Doctor Democrat):  
+[01:41:15] Caller 23 (Doctor Democrat):  
 Yeah, Doctor Democrat.
 
 [01:41:16] Art Bell:  
 Well, well.
 
-[01:41:17] Caller 46 (Doctor Democrat):  
+[01:41:17] Caller 23 (Doctor Democrat):  
 Good morning, Art.
 
 [01:41:17] Art Bell:  
 Good morning. Did you see? Did you see that demure little country gal, Paula Jones?
 
-[01:41:22] Caller 46 (Doctor Democrat):  
+[01:41:22] Caller 23 (Doctor Democrat):  
 I certainly did.
 
 [01:41:24] Art Bell:  
 Ah, I knew you wouldn't miss it.
 
-[01:41:26] Caller 46 (Doctor Democrat):  
+[01:41:26] Caller 23 (Doctor Democrat):  
 Well, say most women can tell if another woman is lying.
 
 [01:41:29] Art Bell:  
 Yeah.
 
-[01:41:30] Caller 46 (Doctor Democrat):  
+[01:41:30] Caller 23 (Doctor Democrat):  
 My wife says she's lying.
 
 [01:41:31] Art Bell:  
 Well, I guess that cinches it.
 
-[01:41:33] Caller 46 (Doctor Democrat):  
+[01:41:33] Caller 23 (Doctor Democrat):  
 Yeah, she's lying. That, that, that cinches it. You're right, Art. Now, if we end up having peace in North Korea,
 
 [01:41:40] Art Bell:  
 yes,
 
-[01:41:41] Caller 46 (Doctor Democrat):  
+[01:41:41] Caller 23 (Doctor Democrat):  
 I think Jimmy Carter should get the Nobel Peace Prize.
 
 [01:41:43] Art Bell:  
 The Nobel Peace Prize. In fact, you know, Doc, why wait? I mean, I know that it's not time yet for the Nobel Peace Prize, but hell, let's push the time forward.
 
-[01:41:54] Caller 46 (Doctor Democrat):  
+[01:41:54] Caller 23 (Doctor Democrat):  
 Well, President Clinton will have to finalize it.
 
 [01:41:56] Art Bell:  
 Let's just let's give it to him right now. I mean, why wait?
 
-[01:41:58] Caller 46 (Doctor Democrat):  
+[01:41:58] Caller 23 (Doctor Democrat):  
 Well, because President Clinton will have to finalize it, and we might be able to give him a co-award, award—
 
 [01:42:02] Art Bell:  
 I s—I say let's come up with this slogan: "Peace in our time deserves a price a prize in our time." How about that?
 
-[01:42:10] Caller 46 (Doctor Democrat):  
+[01:42:10] Caller 23 (Doctor Democrat):  
 Right now, the reason they sent Carter over there,
 
 [01:42:13] Art Bell:  
 yes,
 
-[01:42:13] Caller 46 (Doctor Democrat):  
+[01:42:13] Caller 23 (Doctor Democrat):  
 because they couldn't send the Secretary of State.
 
 [01:42:15] Art Bell:  
 Why? Why is that? Because he had to appear at a date to appear on MacNeil/Lehrer.
 
-[01:42:19] Caller 46 (Doctor Democrat):  
+[01:42:19] Caller 23 (Doctor Democrat):  
 No, because it it would give the appearance that we are caving in. Well, so we couldn't do that because North Korea was the one that escalated this situation, and to send Warren Christopher over there right now would just say, "Hey, Clinton is a cow talent." So by sending a private citizen,
 
 [01:42:35] Art Bell:  
 what are we saying? Warren Christopher is above negotiating as a diplomat.
 
-[01:42:40] Caller 46 (Doctor Democrat):  
+[01:42:40] Caller 23 (Doctor Democrat):  
 No, because or
 
 [01:42:41] Art Bell:  
 beneath.
 
-[01:42:42] Caller 46 (Doctor Democrat):  
+[01:42:42] Caller 23 (Doctor Democrat):  
 We have to save face too, Art. I mean, so they did it the right way to break the ice, and that's a very smart strategy by President Clinton, because I believe he called President Carter behind the scenes and set this up.
 
 [01:42:53] Art Bell:  
 Ah, so as I said, Doc, why peace in our time deserves a prize in our time.
 
-[01:42:59] Caller 46 (Doctor Democrat):  
+[01:42:59] Caller 23 (Doctor Democrat):  
 Right now on O.J. Simpson.
 
 [01:43:01] Art Bell:  
 Yes.
 
-[01:43:02] Caller 46 (Doctor Democrat):  
+[01:43:02] Caller 23 (Doctor Democrat):  
 It's too bad California doesn't have the electric chair, because then we could give O.J. the juice. Because I think he's guilty of sin.
 
 [01:43:11] Art Bell:  
 Well, you know, under the old " we're innocent till proven guilty" routine, Doc, why that was a really sick remark.
 
-[01:43:19] Caller 46 (Doctor Democrat):  
+[01:43:19] Caller 23 (Doctor Democrat):  
 Well, there's just too much piling up. I mean, let's face it. I mean, there's blood trails everywhere. I mean, there's witnesses now about his car being parked out in front of the crime scene.
 
 [01:43:28] Art Bell:  
 These are definite problems.
 
-[01:43:30] Caller 46 (Doctor Democrat):  
+[01:43:30] Caller 23 (Doctor Democrat):  
 There's blood in his car.
 
 [01:43:31] Art Bell:  
 That's a problem.
 
-[01:43:32] Caller 46 (Doctor Democrat):  
+[01:43:32] Caller 23 (Doctor Democrat):  
 The police said that the cuts on his hand were probably caused by a knife and not by glass, like he.
 
 [01:43:37] Art Bell:  
 That's a problem.
 
-[01:43:38] Caller 46 (Doctor Democrat):  
+[01:43:38] Caller 23 (Doctor Democrat):  
 Right. I mean, everything. They just got mountains and mountains of evidence, and I understand they're about ready to close the the investigation and make an arrest. So we'll have to wait and see what happens there.
 
 [01:43:50] Art Bell:  
 Yes,
 
-[01:43:51] Caller 46 (Doctor Democrat):  
+[01:43:51] Caller 23 (Doctor Democrat):  
 but anyhow, I think President Clinton is doing an outstanding job. You know, you guys keep criticizing that you know Carter shouldn't have been a Jimmy Carter was the wrong guy to send over to North Korea and everything else. He's doing an outstanding job. You're criticizing the economy.
 
 [01:44:06] Art Bell:  
 No, what what I have said, Doc. Thank you for the call. Is that Warren Christopher would have been the right guy to send over? I don't know where you come up with this losing face business. I really don't. You're you're all wrong anyway, Doc. They, I think that clearly, if you look at this, if we jump on it, we are being duped. Look at what they're doing, folks. They're saying we withdraw from the international regime. We're going to kick out your inspectors, and we're going to disconnect your equipment. Well, that isn't what we're supposed to be negotiating about in the first place. It's a it's a a reactor refueling that took place previously. We want them to explain what they did with the plutonium that we know they have. What do you think they're doing with that plutonium? making cute little piles of plutonium. Well, they're making bombs with that plutonium. That's what they're doing, and what they're doing right now is what they've been doing right along. They're stalling, and this is another very artful stall. They say they're going to take something away. They say, "Gee, if we just keep talking at a high level, we're going to give these things back and let your inspectors stay and the cameras stay." So then, what they achieve out of this is another stall. That's that's what this is. Peace in our time. Yeah, peace in our time. Yes, sure. Let's do that. Let's just bring the Nobel Prize forward and give it to Jimmy Carter now. Why wait? On the toll-free line, you're on the air. Hello.
 
-[01:45:51] Caller 47 (Marilyn):  
+[01:45:51] Caller 24 (Marilyn):  
 Hi. You wanted a woman to call up.
 
 [01:45:53] Art Bell:  
 I'm so glad. Did you see the Paula Jones saga.
 
-[01:45:56] Caller 47 (Marilyn):  
+[01:45:56] Caller 24 (Marilyn):  
 Yes, and this is the Swedish guru-ess, Marilyn in Temecula.
 
 [01:46:02] Art Bell:  
 Temecula, okay.
 
-[01:46:03] Caller 47 (Marilyn):  
+[01:46:03] Caller 24 (Marilyn):  
 I sent you a tape months ago about a guru-ess.
 
 [01:46:06] Art Bell:  
 I think I recall that. Yes.
 
-[01:46:08] Caller 47 (Marilyn):  
+[01:46:08] Caller 24 (Marilyn):  
 Yes, that silly little thing. Well, I wanted to comment on Paula, and it seemed like her answers were down pat. She seemed innocent, but there were a couple times that she was pretty darn smart with her answers. I don't question the idea that the president had something to do with her. I think she does want to clear up her name. However, she has a child, she is married, and she does have to work. She has a future to look forward to, just like everybody else. But
 
 [01:46:43] Art Bell:  
 those are, though. I think those are fair comments. I too bought off on that business. You know, she really did seem to care about her name.
 
-[01:46:50] Caller 47 (Marilyn):  
+[01:46:50] Caller 24 (Marilyn):  
 Yes, definitely.
 
 [01:46:51] Art Bell:  
 But, but is the question? Of course, is she trying to correct her name, by doing all this, because of of some sort of personal guilt? I mean, you've got to ask yourself that.
 
-[01:47:01] Caller 47 (Marilyn):  
+[01:47:01] Caller 24 (Marilyn):  
 I think that's. I think she wants her name cleared, but she will also go down in history. She will go down with all the rest of the errors that the president has made, and this is something that, you know, everyone can say in her family. Well, that was my niece. That was my grandchild that they're talking about, or that was that's my grandma. You know, this is one way somebody who could never be anybody can always be in a book.
 
 [01:47:32] Art Bell:  
 I suppose so.
 
-[01:47:33] Caller 47 (Marilyn):  
+[01:47:33] Caller 24 (Marilyn):  
 And it's kind of a shame. I mean, and one comment on O.J. I think that they're working on the degree of his guilt more than they are trying to find out if he did it or not. Whether he hired someone, whether it was premeditated, all these things. It's pretty much sure, I think, that he had something to do with it. Whether he did it personally or had someone do it, but I think they're working on the degree of guilt.
 
 [01:48:05] Art Bell:  
 All right. The next big question concerning O.J. is the treatment in the press. Is he being tried and convicted in the press, well, I'm not even going to ask that. The answer is yes. The question is, is that right or wrong? I mean, the guy is a public figure, and a lot of people, I'm one of them, would say, "Live by the sword, die by the sword." Right?
 
-[01:48:25] Caller 47 (Marilyn):  
+[01:48:25] Caller 24 (Marilyn):  
 Yes.
 
 [01:48:26] Art Bell:  
 So, is he getting fair treatment?
 
-[01:48:29] Caller 47 (Marilyn):  
+[01:48:29] Caller 24 (Marilyn):  
 I think he's getting above fair treatment because if there was a poor little guy out there that didn't have a dime, who was not in the news, who was not a hero, a sports hero, they wouldn't get the same recognition. He has a lot of money; he can pay these attorneys, and they're—excuse my expression—they're leeches. My my opinion of attorneys are they're no more than used car salesmen.
 
 [01:48:56] Art Bell:  
 Well, I'll tell you what I think. That's my opinion. I understand. I think that if Court TV can get the rights to broadcast this, their ratings will go through the roof.
 
-[01:49:06] Caller 47 (Marilyn):  
+[01:49:06] Caller 24 (Marilyn):  
 Well, you see how they do every everything else that comes out in the news. They just jump on it. The Menendez case, everything.
 
 [01:49:13] Art Bell:  
 Ah, yeah, but this one's going to make the Menendez case.
 
-[01:49:16] Caller 47 (Marilyn):  
+[01:49:16] Caller 24 (Marilyn):  
 Well, I feel really bad. I honestly do because he is a hero, and I have a boy that's twenty years old now, and you know this affects them. You know, they use it today when you see your heroes come down. That's pretty bad.
 
 [01:49:31] Art Bell:  
 That's pretty bad. I agree, ma'am. I've got to go. I appreciate the call. I really do. This is going to be a gigantic story. Oh God, it's a giant story. As you look at them and judge them, for example, as she just suggested, even against the Menendez case, or almost any other case I can think of recently, this is going to be a monster, a monster, and you can only imagine what a trial will be like. Oh, brother. So it's a gigantic story, and I don't even know if the debate is proper. In other words, should it be told the way it is? Oh, I suppose you could complain about some of the police leaks, but it's inevitable. The country wants to know. He's a public figure. Wildcard line, you're on the air.
 
-[01:50:26] Caller 48 (Don):  
+[01:50:26] Caller 25 (Don):  
 Hi, Art.
 
 [01:50:27] Art Bell:  
 Hi.
 
-[01:50:28] Caller 48 (Don):  
+[01:50:28] Caller 25 (Don):  
 This is Don over in Palm Springs.
 
 [01:50:29] Art Bell:  
 Hi, Don.
 
-[01:50:29] Caller 48 (Don):  
+[01:50:29] Caller 25 (Don):  
 KNWZ.
 
 [01:50:30] Art Bell:  
 Yes, sir.
 
-[01:50:31] Caller 48 (Don):  
+[01:50:31] Caller 25 (Don):  
 Hey, you know it's amazing. I just heard Doc, and it's like you know O.J. is convicted in the media on largely something we don't even we don't even know what the evidence really is. Okay, but he's already got O.J. convicted.
 
 [01:50:47] Art Bell:  
 Well, we have only heard the leaks. Right,
 
-[01:50:50] Caller 48 (Don):  
+[01:50:50] Caller 25 (Don):  
 I understand.
 
 [01:50:50] Art Bell:  
 And they may they may be totally wrong.
 
-[01:50:52] Caller 48 (Don):  
+[01:50:52] Caller 25 (Don):  
 Well, they may be, but this is the part that I'm thinking about. It's amazing that there's probably more leaks and circumstantial evidence on our Bill Clinton with a K in the in the White House than there has been on O.J. and Doc.
 
 [01:51:09] Art Bell:  
 No, I actually I don't think that's right. If the leaks have any substance to them, and I suppose they do, then these are very. I mean, this is connecting somebody in a physical manner to a double murder, and there's nobody doing like anything like that for Bill Clinton, no matter what Larry Nichols says.
 
-[01:51:28] Caller 48 (Don):  
+[01:51:28] Caller 25 (Don):  
 Okay, well, let's just remove the fact of murder. What we're talking about is innocent before being proven guilty. All right.
 
 [01:51:35] Art Bell:  
 Right.
 
-[01:51:36] Caller 48 (Don):  
+[01:51:36] Caller 25 (Don):  
 Okay, and O.J. is being accused of something basically before he's ever been charged with it.
 
 [01:51:42] Art Bell:  
 Well, the president, in a way, is being charged with it—not in a criminal way, but in a civil court.
 
-[01:51:50] Caller 48 (Don):  
+[01:51:50] Caller 25 (Don):  
 Okay. All right, but I think I think I was just disgusted with the fact that when it's within Doc's agenda, then the person is of course innocent until proven guilty, right? But then the minute he just decides, well, then it's okay just to
 
 [01:52:06] Art Bell:  
 actually. I think he's fun to listen to.
 
-[01:52:10] Caller 48 (Don):  
+[01:52:10] Caller 25 (Don):  
 Doc.
 
 [01:52:10] Art Bell:  
 Yeah.
 
-[01:52:11] Caller 48 (Don):  
+[01:52:11] Caller 25 (Don):  
 Well, yeah, he's fun to listen to.
 
 [01:52:12] Art Bell:  
 Yeah, and there he was, ready to give Jim Carter the Nobel Prize.
 
-[01:52:16] Caller 48 (Don):  
+[01:52:16] Caller 25 (Don):  
 Yeah. Pretty ridiculous. You know, I saw part of the MacNeil/Lehrer thing tonight.
 
 [01:52:21] Art Bell:  
 Yes. And
 
-[01:52:22] Caller 48 (Don):  
+[01:52:22] Caller 25 (Don):  
 I just, you know, it came to me how ridiculous it is that this is a major crisis, really.
 
 [01:52:29] Art Bell:  
 This is a nuclear crisis.
 
-[01:52:31] Caller 48 (Don):  
+[01:52:31] Caller 25 (Don):  
 Yeah, and I mean, you can't think of anything more major, really. And it just amazed me. All of a sudden, I guess it just didn't dawn on me that our president wouldn't be having direct communications
 
 [01:52:43] Art Bell:  
 through his Secretary of State,
 
-[01:52:45] Caller 48 (Don):  
+[01:52:45] Caller 25 (Don):  
 or even directly. But
 
 [01:52:47] Art Bell:  
 oh no, it's it is amazing. It's amazing, sir. The whole way this is occurring is amazing.
 
-[01:52:53] Caller 48 (Don):  
+[01:52:53] Caller 25 (Don):  
 And he said, "Our point is talked about some guy who's our point man in North Korea."
 
 [01:52:58] Art Bell:  
 Yeah.
 
-[01:52:58] Caller 48 (Don):  
+[01:52:58] Caller 25 (Don):  
 Well, you know, this is ridiculous. They have a point man. They should be doing it themselves.
 
 [01:53:04] Art Bell:  
 I I know.
 
-[01:53:05] Caller 48 (Don):  
+[01:53:05] Caller 25 (Don):  
 This is it's it it should be we should be able to charge them for something with this. This is ridiculous. This is this could be if we lose any American lives, or if any lives are lost because these jerks didn't directly deal with this problem because they sent forth a bunch of. bunch of bureaucrats to deal with this problem, they should they should be hung from the highest
 
 [01:53:33] Art Bell:  
 lamp. Yeah, well, they should call it the it's it's the wind from. No, I'm going to have to think that one over. I'm trying to name his foreign policy, and I had a good one, and now it's gone. Something something about the winds of change, or just the winds. Period. As they seem to blow, so goes our foreign policy.
 
-[01:53:54] Caller 48 (Don):  
+[01:53:54] Caller 25 (Don):  
 Right, it's ridiculous that that this happens. You know, I'm well. My other phone quit ringing. Great, I'm at work.
 
 [01:54:03] Art Bell:  
 I see.
 
-[01:54:04] Caller 48 (Don):  
+[01:54:04] Caller 25 (Don):  
 Well,
 
 [01:54:05] Art Bell:  
 I'm I'm going to have to halt this one as well.
 
-[01:54:07] Caller 48 (Don):  
+[01:54:07] Caller 25 (Don):  
 Okay, I just think it's ridiculous.
 
 [01:54:08] Art Bell:  
 Thanks, sir. Bye. Well, of course it is. Our Secretary of State appears on MacNeil/Lehrer, and basically has to explain why he's not doing any of the talking, while Jimmy Carter's over in North Korea, very nearly declaring peace in our time, and the president's having to act reserved and unsure about it back here. When you stand back and look at this sort of foreign policy debacle, why it is, it is just a little strange, isn't it? Isn't this a major matter in foreign policy, whether or not we shall have a war, whether or not there shall be nuclear proliferation to terrorists? This is not a trivial matter, heavy-duty matter, and our Secretary of State's on MacNeil/Lehrer and Jimmy Carter's over in North Ah, it's funny, but you know, about halfway through your chuckle, you'll start to cry. It's really, it's strange. This administration is strange. Wildcard line, you're on the air. Good morning.
 
-[01:55:17] Caller 49 (Sean):  
+[01:55:17] Caller 26 (Sean):  
 Good morning, Art.
 
 [01:55:18] Art Bell:  
 Yes, sir.
 
-[01:55:19] Caller 49 (Sean):  
+[01:55:19] Caller 26 (Sean):  
 This is Sean callin’ from the Big Sky Country.
 
 [01:55:21] Art Bell:  
 Montana.
 
-[01:55:22] Caller 49 (Sean):  
+[01:55:22] Caller 26 (Sean):  
 Yeah, little present here for you. They just found a second pack of wolves up in Glacier National Park.
 
 [01:55:31] Art Bell:  
 Really?
 
-[01:55:32] Caller 49 (Sean):  
+[01:55:32] Caller 26 (Sean):  
 Yeah. Second, the ones to Dan, but we did lose one up in Alberta. A rancher shot it.
 
 [01:55:38] Art Bell:  
 Oh.
 
-[01:55:40] Caller 49 (Sean):  
+[01:55:40] Caller 26 (Sean):  
 But you should get up here and see this park sometime.
 
 [01:55:43] Art Bell:  
 Well, maybe I'll be bring a a big bag of rabbits with me and.
 
-[01:55:48] Caller 49 (Sean):  
+[01:55:48] Caller 26 (Sean):  
 We got plenty of those.
 
 [01:55:49] Art Bell:  
 Feed the local population.
 
-[01:55:51] Caller 49 (Sean):  
+[01:55:51] Caller 26 (Sean):  
 Yeah, I got mauled by a ground squirrel last year.
 
 [01:55:54] Art Bell:  
 Mauled by ground? Did you really?
 
-[01:55:57] Caller 49 (Sean):  
+[01:55:57] Caller 26 (Sean):  
 Oh, he attacked my new boots.
 
 [01:55:59] Art Bell:  
 A ground squirrel attacked your boots?
 
-[01:56:01] Caller 49 (Sean):  
+[01:56:01] Caller 26 (Sean):  
 Yeah.
 
 [01:56:02] Art Bell:  
 You wouldn't think they would do that. You would think a ground squirrel, looking at something as big as you, would just get the heck out of the way.
 
-[01:56:08] Caller 49 (Sean):  
+[01:56:08] Caller 26 (Sean):  
 Yeah, but I guess we were in his way.
 
 [01:56:12] Art Bell:  
 you must have been disturbing a nest or something.
 
-[01:56:15] Caller 49 (Sean):  
+[01:56:15] Caller 26 (Sean):  
 I don't know. It was by one of the big hotels we have here up on a Lake McDonald, which is about three hundred and eighty-two feet deep.
 
 [01:56:26] Art Bell:  
 I'll tell you this: any ground squirrel that attacked my boot would have the imprint of the bottom of my boot tattooed on his back.
 
-[01:56:33] Caller 49 (Sean):  
+[01:56:33] Caller 26 (Sean):  
 Yeah. Well, you just kick at them, and they eventually take off.
 
 [01:56:37] Art Bell:  
 All right. Thanks for the call.
 
-[01:56:39] Caller 49 (Sean):  
+[01:56:39] Caller 26 (Sean):  
 Happy birthday.
 
 [01:56:39] Art Bell:  
 Yeah. Thank you very much. Birthday. Guess I'm destined to be reminded all day today, huh? It's all right. Who cares? It's just a stupid, stupid little mark that we humans put down to denote the passage of time. Oh God, I'm getting old. On the first-time caller line, you're on the air. Hello.
 
-[01:57:04] Caller 50 (Stephen):  
+[01:57:04] Caller 27 (Stephen):  
 Hi, Art. This is Stephen in Phoenix, Arizona.
 
 [01:57:08] Art Bell:  
 Hi, Stephen. KFYI.
 
-[01:57:10] Caller 50 (Stephen):  
+[01:57:10] Caller 27 (Stephen):  
 Yes.
 
 [01:57:11] Art Bell:  
 Yeah. What's going on?
 
-[01:57:12] Caller 50 (Stephen):  
+[01:57:12] Caller 27 (Stephen):  
 I'm 14, and I've been listening to your program for about a year now, and I find it really fascinating.
 
 [01:57:19] Art Bell:  
 Well, I find it fascinating to do it.
 
-[01:57:22] Caller 50 (Stephen):  
+[01:57:22] Caller 27 (Stephen):  
 Yeah. About that, Paula Jones.
 
 [01:57:26] Art Bell:  
 Did you see her on TV?
 
-[01:57:28] Caller 50 (Stephen):  
+[01:57:28] Caller 27 (Stephen):  
 Ah, no.
 
 [01:57:29] Art Bell:  
 Ah, too bad.
 
-[01:57:31] Caller 50 (Stephen):  
+[01:57:31] Caller 27 (Stephen):  
 Yeah. But I I don't know if President Clinton's guilty or not, 'cause 'cause
 
 [01:57:39] Art Bell:  
 Do you do you think O.J. Simpson's guilty?
 
-[01:57:42] Caller 50 (Stephen):  
+[01:57:42] Caller 27 (Stephen):  
 Yeah, 'cause they have all the evidence stacked up on him.
 
 [01:57:46] Art Bell:  
 Well, I I wonder what you'd be saying if you'd have seen Paula Jones, sweet little country girl Paula Jones.
 
-[01:57:53] Caller 50 (Stephen):  
+[01:57:53] Caller 27 (Stephen):  
 Yeah. Well, I don't like Bill Clinton much
 
 [01:57:57] Art Bell:  
 On a scale of ten, with ten being really liking him, how much do you like him?
 
-[01:58:02] Caller 50 (Stephen):  
+[01:58:02] Caller 27 (Stephen):  
 Minus ten.
 
 [01:58:03] Art Bell:  
 Minus ten. Yeah. Are you going to be voting?
 
-[01:58:10] Caller 50 (Stephen):  
+[01:58:10] Caller 27 (Stephen):  
 Not for four years.
 
 [01:58:13] Art Bell:  
 That's right. So I guess you won't quite be able to make it, huh?
 
-[01:58:16] Caller 50 (Stephen):  
+[01:58:16] Caller 27 (Stephen):  
 No. Well, if he gets reelected, then I'll be able to vote him.
 
 [01:58:19] Art Bell:  
 Are you going to lobby your parents?
 
-[01:58:22] Caller 50 (Stephen):  
+[01:58:22] Caller 27 (Stephen):  
 Yeah, they—they don't like Bill Clinton either.
 
 [01:58:26] Art Bell:  
 So you're a family of people who don't like Bill Clinton.
 
-[01:58:30] Caller 50 (Stephen):  
+[01:58:30] Caller 27 (Stephen):  
 Yeah, they like Perot.
 
 [01:58:34] Art Bell:  
 They do, but you don't.
 
-[01:58:36] Caller 50 (Stephen):  
+[01:58:36] Caller 27 (Stephen):  
 No, I like Perot too. I thought I thought he should have been voted president out of everybody that was running for president.
 
 [01:58:44] Art Bell:  
@@ -2388,79 +2388,79 @@ Here's another. 'Hey, Art, I really hope you got my eclipse photos. They would m
 
 And on the first-time caller line, you're on the air. Hi.
 
-[02:04:03] Caller 21 (John):  
+[02:04:03] Caller 28 (John):  
 Hello, Mr. Bell. Hi. This is John from Phoenix.
 
 [02:04:06] Art Bell:  
 Hi, John.
 
-[02:04:07] Caller 21 (John):  
+[02:04:07] Caller 28 (John):  
 Hi. I was calling about the O.J. Simpson thing.
 
 [02:04:09] Art Bell:  
 Yes.
 
-[02:04:11] Caller 21 (John):  
+[02:04:11] Caller 28 (John):  
 I think the real problem that people aren't asking is not whether the press is trying him. It's obvious that they are. The real question is, why are they doing it? And I think it's the same reason that they spent so much time on the Tonya Harding and the Michael Jackson and anything else that came up, because if they didn't talk about that, they'd have to lower themselves to talking about other newsworthy things like, oh, Vince Foster's death, or Travelgate, or even get in more with Paula Jones.
 
 [02:04:38] Art Bell:  
 O.J. Simpson, in the matter of the allegations or suspicion of a double murder, is big news, sir.
 
-[02:04:46] Caller 21 (John):  
+[02:04:46] Caller 28 (John):  
 Yes, it is big news, but he hasn't even been arrested yet, and I've already seen, I've already seen it on Crossfire, Rivera and CMU.
 
 [02:04:53] Art Bell:  
 Everywhere.
 
-[02:04:54] Caller 21 (John):  
+[02:04:54] Caller 28 (John):  
 Oh, it's all over the place.
 
 [02:04:55] Art Bell:  
 Of course.
 
-[02:04:56] Caller 21 (John):  
+[02:04:56] Caller 28 (John):  
 But the real thing was the Tonya Harding and Nancy Kerrigan thing. That was just absolutely ridiculous. And you see this trend. They don't want to talk about the scandals that are going on in the Clinton administration. If this was a Republican administration, they'd be impeached by now.
 
 [02:05:10] Art Bell:  
 Well, I'm almost glad that there's room in the news for some less than weighty stories. You know, I followed the Harding business very closely. I enjoyed it in a lot of ways. Pretty sick.
 
-[02:05:25] Caller 21 (John):  
+[02:05:25] Caller 28 (John):  
 Well, it was good for about the first week, but after about the second month, it got a little boring.
 
 [02:05:30] Art Bell:  
 Well, yeah, like most things, they do it to death. But you know, some of the- there's room in the news for some things that are not the Koreas.
 
-[02:05:39] Caller 21 (John):  
+[02:05:39] Caller 28 (John):  
 You know,
 
 [02:05:41] Art Bell:  
 I understand your complaint.
 
-[02:05:42] Caller 21 (John):  
+[02:05:42] Caller 28 (John):  
 That's just my opinion, because I mean, I- unfortunately, being a conservative, we have to get most of our information from you or Rush Limbaugh, and automatically, when you talk to somebody about it and you tell them, 'I heard it from Art Bell or heard it on the Rush Limbaugh Show,'
 
 [02:05:55] Art Bell:  
 Right?
 
-[02:05:55] Caller 21 (John):  
+[02:05:55] Caller 28 (John):  
 They throw their arms up in the air. But if the normal press would just spend half their time on it, digging into the mystery around Vince Foster's death or the possible felonies that were committed by Bill Clinton in Travelgate, be- it'd be ridiculous.
 
 [02:06:10] Art Bell:  
 Well, with the special prosecutor looking into all this, it's sort of temporarily silenced it. But trust me.
 
-[02:06:22] Caller 21 (John):  
+[02:06:22] Caller 28 (John):  
 Oh, yeah.
 
 [02:06:23] Art Bell:  
 Trust me. The hearings are coming up, and when they do, believe me, it'll be big news.
 
-[02:06:30] Caller 21 (John):  
+[02:06:30] Caller 28 (John):  
 Well, I hope so because for 12 years we heard about how bad the Republicans were, and I just like to see if they can take it as well as they can dish it out.
 
 [02:06:40] Art Bell:  
 Every yellow dog has his day. I gotta go, sir. Huh? I gotta go.
 
-[02:06:44] Caller 21 (John):  
+[02:06:44] Caller 28 (John):  
 All right.
 
 [02:06:45] Art Bell:  
@@ -2470,43 +2470,43 @@ Listen, there is one other thing I wish to mention. A man called about 45 minute
 
 On the wildcard line, you're on the air. Hello.
 
-[02:08:28] Caller 22 (Dan):  
+[02:08:28] Caller 29 (Dan):  
 Happy birthday, Art.
 
 [02:08:29] Art Bell:  
 Thank you.
 
-[02:08:30] Caller 22 (Dan):  
+[02:08:30] Caller 29 (Dan):  
 I'm gonna get to a better phone here. Yeah, this is Dan from the University District.
 
 [02:08:35] Art Bell:  
 Hi, Dan.
 
-[02:08:36] Caller 22 (Dan):  
+[02:08:36] Caller 29 (Dan):  
 Hi. Richard Hoagland's gonna be up here, I just found out, July 10th, giving his presentation of the pictures of the moon. So I'm gonna go to that.
 
 [02:08:47] Art Bell:  
 Well, he's due to be on Dreamland. Boy, you know what? He's due to be on Dreamland. Let me see. I think it's July 10th. It sure is. July 10th. He's due to be on Dreamland.
 
-[02:08:59] Caller 22 (Dan):  
+[02:08:59] Caller 29 (Dan):  
 Oh, same night.
 
 [02:09:00] Art Bell:  
 Great. Oh, he's gonna be a busy guy, isn't he?
 
-[02:09:03] Caller 22 (Dan):  
+[02:09:03] Caller 29 (Dan):  
 Well, he sure is. Yeah, he'll be at Kane Hall at the university from about 7 to 10, I guess. And-
 
 [02:09:10] Art Bell:  
 All right.
 
-[02:09:14] Caller 22 (Dan):  
+[02:09:14] Caller 29 (Dan):  
 Yeah, yeah, I do. Yeah, I've already heard it. Yeah, but it's a great show.
 
 [02:09:18] Art Bell:  
 I recommend it to everybody. It's very important.
 
-[02:09:21] Caller 22 (Dan):  
+[02:09:21] Caller 29 (Dan):  
 Absolutely, yeah. I can't wait to see those pictures.
 
 Do you know what you're going to do for your birthday yet?
@@ -2514,25 +2514,25 @@ Do you know what you're going to do for your birthday yet?
 [02:09:30] Art Bell:  
 Well, no, I don't. We're going to do something special. I don't know what.
 
-[02:09:34] Caller 22 (Dan):  
+[02:09:34] Caller 29 (Dan):  
 And the other question is, with that stuff you put on your hoses, has it helped yet?
 
 [02:09:40] Art Bell:  
 Yeah, I have been out now every break, every single break, and I turn on my floods, and I have not seen one rabbit. And you know what that means? That means that I've missed the fun because I would have- I'd give, I'd give a substantial sum to be able to just sit out there and watch them come up and bite into the thing and see their little whiskers screw up, see them, maybe hear them screech a few times and hear them run away. I'd give almost anything for that.
 
-[02:10:13] Caller 22 (Dan):  
+[02:10:13] Caller 29 (Dan):  
 Well, too bad a video cam wasn't set up, but that's okay as long as it works. That's the important thing.
 
 [02:10:18] Art Bell:  
 Boy, now you just gave me another idea. The trouble is, I'd need enough light out there.
 
-[02:10:23] Caller 22 (Dan):  
+[02:10:23] Caller 29 (Dan):  
 Oh yeah, and they don't like the light.
 
 [02:10:25] Art Bell:  
 They don't. Yeah, they run when the light comes on. All right. Well, listen. Thank you.
 
-[02:10:29] Caller 22 (Dan):  
+[02:10:29] Caller 29 (Dan):  
 Okay.
 
 [02:10:29] Art Bell:  
@@ -2548,121 +2548,121 @@ On August 7th, a return engagement of Sean Morton, author of The Gulf Breeze Pro
 
 On the toll-free line, you're on the air. Hello.
 
-[02:12:53] Caller 23:  
+[02:12:53] Caller 30:  
 Good morning, Mr. Bell. This is a socialist from Kansas City.
 
 [02:12:55] Art Bell:  
 Well, well, well. What a- It can't be complete night without you.
 
-[02:12:59] Caller 23:  
+[02:12:59] Caller 30:  
 Yeah. I'll say it for Charlie. I don't care about your birthday. I laughed so hard last night when he said he didn't care about your rabbit.
 
 [02:13:12] Art Bell:  
 Well, I don't. That's right. And I think I compared him to a growth on the foot too.
 
-[02:13:18] Caller 23:  
+[02:13:18] Caller 30:  
 That's great radio. You know, you got to have some humor in all this serious-
 
 [02:13:22] Art Bell:  
 Yeah, that's true. You got to laugh every now and then.
 
-[02:13:25] Caller 23:  
+[02:13:25] Caller 30:  
 Hey, this guy that called a while ago that didn't like the news media. God, he's all wet. You know, the newspapers and broadcast media in this whole country is all owned by wealthy individuals.
 
 [02:13:38] Art Bell:  
 Oh, it is not.
 
-[02:13:39] Caller 23:  
+[02:13:39] Caller 30:  
 Oh, it is too.
 
 [02:13:40] Art Bell:  
 Oh, not it is not. And you know, not such a bunch of garbage.
 
-[02:13:44] Caller 23:  
+[02:13:44] Caller 30:  
 These reporters that are dedicated to their profession, they try to be- be partial. I believe they do, but they're influenced by the paycheck. They know who's paying the bills, and they write for them, just like they write for the advertisers. You know, advertisers, a Goodyear or Standard Oil or something. They aren't going to put up with-
 
 [02:14:06] Art Bell:  
 There is, there is rich media in this country. There is moderately rich media, and there's poor media. There's every kind of media you can imagine. We have more freedom of the press. It's a wonderful, wonderful thing we have in this country. It's free.
 
-[02:14:23] Caller 23:  
+[02:14:23] Caller 30:  
 Oh, I think, yeah, I think you're basically right, but to say that the press is biased to the left is really a misnomer. It's biased to the right.
 
 [02:14:34] Art Bell:  
 Did you see? Did you see? Did you see the interview with Sam Donaldson and Paula Jones?
 
-[02:14:40] Caller 23:  
+[02:14:40] Caller 30:  
 No, I didn't.
 
 [02:14:41] Art Bell:  
 Oh, too bad.
 
-[02:14:43] Caller 23:  
+[02:14:43] Caller 30:  
 I didn't miss that.
 
 [02:14:43] Art Bell:  
 I really would have been interested in your objective opinion about where the bias was there.
 
-[02:14:49] Caller 23:  
+[02:14:49] Caller 30:  
 The bias is, where was this gal when it happened? You know, why didn't she go to the police? Why didn't she make a complaint? You know, she sees fame and fortune coming her way. You know, I don't know why. It's just your anti- You know, your real- Your right-wingers are really drugged politics into the gutter. You know, it started with your really horned head.
 
 [02:15:08] Art Bell:  
 Did we?
 
-[02:15:09] Caller 23:  
+[02:15:09] Caller 30:  
 And, well, actually, yes, you have. You know, we've got all these problems facing us, and all these, you know, world and national- Why, you know, we are talking about-
 
 [02:15:20] Art Bell:  
 We probably- You know, sir, we probably hired that gal to go sit on Gary Hart's lap, huh?
 
-[02:15:29] Caller 23:  
+[02:15:29] Caller 30:  
 Sir, you you shouldn't hold a man personally accountable for his personal characteristics. If he's doing a good job, you know, it doesn't matter what I do when I go home, as long as when I'm on the job, I do my best and I give my employee, employee or the-
 
 [02:15:47] Art Bell:  
 So it doesn't matter, a hundred women, a thousand women? Who cares? As long as he's doing a good job.
 
-[02:15:52] Caller 23:  
+[02:15:52] Caller 30:  
 You always hyperbolically- See, that's how you right-wingers always twist the truth, you know. You're on the attack constantly, and you take words and you manipulate them, you know.
 
 [02:16:03] Art Bell:  
 So you think then this poor president has been cast by conservatives into something that he is not?
 
-[02:16:10] Caller 23:  
+[02:16:10] Caller 30:  
 Oh, yes, definitely. I mean, you people are- you're serious about this politics thing. It's a war with you, and you're going for the jugular. You know, it's money. You're fighting for money, you know, and you're going for the jugular. You don't like his agenda, so you're going to attack him. Let's debate his agenda.
 
 [02:16:29] Art Bell:  
 Yeah, but look, there's some jugulars hanging out there so far, it's- the people that have them are in danger of tripping over them. In other words, it's out there to be cut or wounded in some way. Well, yeah,
 
-[02:16:45] Caller 23:  
+[02:16:45] Caller 30:  
 Yeah, you're going for it. Let's talk about his agenda instead of talking about his character. You don't like his agenda, okay? Let's address the agenda. Let's talk about employer mandates for health care. You know, let's- That's so-
 
 [02:16:58] Art Bell:  
 Why? Why? I've been- I've been- Look, sir, sir. I have been taught not to talk about the dead.
 
-[02:17:04] Caller 23:  
+[02:17:04] Caller 30:  
 Not talk about- I'm sorry, didn't hear you.
 
 [02:17:06] Art Bell:  
 Not to talk about the dead.
 
-[02:17:07] Caller 23:  
+[02:17:07] Caller 30:  
 The dead?
 
 [02:17:08] Art Bell:  
 Yeah, the dead. The dead.
 
-[02:17:09] Caller 23:  
+[02:17:09] Caller 30:  
 Oh, the dead.
 
 [02:17:10] Art Bell:  
 The dead. Yeah, the dead.
 
-[02:17:12] Caller 23:  
+[02:17:12] Caller 30:  
 You mean talk bad about him?
 
 [02:17:13] Art Bell:  
 Yeah, you were asking about employer mandates.
 
-[02:17:16] Caller 23:  
+[02:17:16] Caller 30:  
 Oh, you're saying it's dead. Well, does that mean I can talk about Nixon?
 
 [02:17:20] Art Bell:  
@@ -2670,55 +2670,55 @@ Why would you want to do that? Is that the best you can do at the end of the cal
 
 Let me take one more quick call on the wild card line. You're on the air. Hello.
 
-[02:17:58] Caller 24 (Val):  
+[02:17:58] Caller 31 (Val):  
 Hi, Art. This is Val in Albuquerque.
 
 [02:18:00] Art Bell:  
 Hi.
 
-[02:18:00] Caller 24 (Val):  
+[02:18:00] Caller 31 (Val):  
 Got through the first try. I'm so happy because I wanted to answer that guy that just called. Ronald Reagan was a good man who did a good job, and he's responsible for everything bad that's ever happened since the creation of the world,
 
 [02:18:13] Art Bell:  
 Including the potholes in the road.
 
-[02:18:15] Caller 24 (Val):  
+[02:18:15] Caller 31 (Val):  
 Yeah, and, you know, the fact that I get nosebleeds from my allergies, that's all his fault, and so I don't know where this guy gets off, you know, saying that all of a sudden- Well, I mean, I guess I do because the liberals all do it, but all of a sudden, because it's Bill Clinton, and we love liberals, then, you know, we're gonna- all of a sudden now it's just been invented.
 
 [02:18:32] Art Bell:  
 Did you see Paula Jones?
 
-[02:18:34] Caller 24 (Val):  
+[02:18:34] Caller 31 (Val):  
 No, unfortunately I didn't.
 
 [02:18:35] Art Bell:  
 Darn it, darn it, darn it! See, I really would have valued your opinion. I want some female opinions on this.
 
-[02:18:40] Caller 24 (Val):  
+[02:18:40] Caller 31 (Val):  
 Well, I'm sorry about that. I had to work and earn a living.
 
 [02:18:43] Art Bell:  
 Well, look, they're going to be showing that interview. I guarantee they're going to be repeating it. So,
 
-[02:18:47] Caller 24 (Val):  
+[02:18:47] Caller 31 (Val):  
 Oh, yeah.
 
 [02:18:48] Art Bell:  
 See it somewhere for me.
 
-[02:18:50] Caller 24 (Val):  
+[02:18:50] Caller 31 (Val):  
 We have time for a name, real quick, for Clinton's foreign policy?
 
 [02:18:52] Art Bell:  
 Ah, sure, go ahead.
 
-[02:18:54] Caller 24 (Val):  
+[02:18:54] Caller 31 (Val):  
 Well, you remember back in the '70s, there's this horrible comedian called the Unknown Comic who wore a paper bag?
 
 [02:18:58] Art Bell:  
 Do you want to hold on?
 
-[02:18:59] Caller 24 (Val):  
+[02:18:59] Caller 31 (Val):  
 Sure.
 
 [02:19:00] Art Bell:  
@@ -2729,13 +2729,13 @@ Good morning, everybody. I'm Art Bell. It's good to be here.
 
 On the wild card line, you're back on the air. Thanks for holding.
 
-[02:20:36] Caller 24 (Val):  
+[02:20:36] Caller 31 (Val):  
 Oh, sure. Well, let's see. Where were we? I'm about to turn 30, speaking of birthdays, and I tell you that because I'm going to have to admit that I'm one of those people that's just old enough to have come home from school and watched The Gong Show from time to time. And you remember there was a guy called the Unknown Comic?
 
 [02:20:52] Art Bell:  
 I do. A really annoying person.
 
-[02:20:55] Caller 24 (Val):  
+[02:20:55] Caller 31 (Val):  
 Oh, yeah, and he always- he wore a bag until, like, the end of the show. Sometimes he'd let you see what he really looked like.
 
 And so I would like to dub Clinton's foreign policy the Unknown Foreign Policy because it sticks its hand out, it sticks its foot out now and again, but we're not really going to see it until it's too late. We're not really going to know what it really is.
@@ -2743,13 +2743,13 @@ And so I would like to dub Clinton's foreign policy the Unknown Foreign Policy b
 [02:21:14] Art Bell:  
 Well, and then put another way, perhaps, as we look carefully at it, we conclude it is best with a paper bag over its head.
 
-[02:21:21] Caller 24 (Val):  
+[02:21:21] Caller 31 (Val):  
 Oh, absolutely, absolutely.
 
 [02:21:24] Art Bell:  
 All right, thank you very much.
 
-[02:21:25] Caller 24 (Val):  
+[02:21:25] Caller 31 (Val):  
 Sure.
 
 [02:21:26] Art Bell:  
@@ -2757,103 +2757,103 @@ The blowing-in-the-wind foreign policy of Bill Clinton. Jimmy Carter in North Ko
 
 On the wild card line, you're on the air. Hello.
 
-[02:22:03] Caller 25 (Nathan):  
+[02:22:03] Caller 32 (Nathan):  
 Wow, Mr. Bell, this is Nathan.
 
 [02:22:05] Art Bell:  
 Hello, Nathan.
 
-[02:22:06] Caller 25 (Nathan):  
+[02:22:06] Caller 32 (Nathan):  
 Well, it's good to talk to you again.
 
 [02:22:09] Art Bell:  
 Gladly.
 
-[02:22:10] Caller 25 (Nathan):  
+[02:22:10] Caller 32 (Nathan):  
 I didn't get up your ire too much with that last conversation.
 
 [02:22:13] Art Bell:  
 Well, that's all right. Look, we're not here. We're not serving up mush here. This is the real thing, so don't worry about it.
 
-[02:22:20] Caller 25 (Nathan):  
+[02:22:20] Caller 32 (Nathan):  
 Ah, yes, indeed. I'd like to talk about treaties if I could. This sounds completely off the wall, but believe me, I think it fits with something very important.
 
 [02:22:30] Art Bell:  
 Well, it'll fit right in. So go ahead.
 
-[02:22:32] Caller 25 (Nathan):  
+[02:22:32] Caller 32 (Nathan):  
 Okie doke. I would like to discuss the idea- okay, throwing an idea out there- of a different kind of ratification for treaties. Not peace treaties to end wars, but treaties like- I'm not sure if GATT's a treaty or an agreement, but a treaty of that nature. And it would involve ratification by the states.
 
 [02:22:55] Art Bell:  
 Ratification by the states. In other words, you think not enough parties are being heard from here?
 
-[02:23:00] Caller 25 (Nathan):  
+[02:23:00] Caller 32 (Nathan):  
 I think that ratification- Well, again, I don't have a solid, definite view yet, but I'm considering very seriously the notion that just having the Senate to ratify is not- it's not enough to preserve in these kind of treaties sovereignty issues for smaller local communities. Again, I'm not sure if GATT's a treaty or an agreement, but if it's a treaty, oh boy.
 
 [02:23:26] Art Bell:  
 Well, I believe it is a treaty.
 
-[02:23:28] Caller 25 (Nathan):  
+[02:23:28] Caller 32 (Nathan):  
 Wow!
 
 [02:23:29] Art Bell:  
 And I'm not sure about GATT myself yet. There are a few things in GATT that do bother me, so I'm trying to- I'm looking more carefully, and I'm not ready to say yet.
 
-[02:23:40] Caller 25 (Nathan):  
+[02:23:40] Caller 32 (Nathan):  
 Well, there's a lot of things in GATT, quite frankly, that bother me, and if this is a treaty-
 
 [02:23:44] Art Bell:  
 Were you, were you an NAFTA supporter?
 
-[02:23:46] Caller 25 (Nathan):  
+[02:23:46] Caller 32 (Nathan):  
 Heck no, no.
 
 [02:23:48] Art Bell:  
 Well, I was, and I'm hesitating a little at GATT. Well-
 
-[02:23:53] Caller 25 (Nathan):  
+[02:23:53] Caller 32 (Nathan):  
 NAFTA was an agreement.
 
 [02:23:54] Art Bell:  
 That's right.
 
-[02:23:56] Caller 25 (Nathan):  
+[02:23:56] Caller 32 (Nathan):  
 So at least we can get out of it.
 
 [02:23:57] Art Bell:  
 Right.
 
-[02:23:58] Caller 25 (Nathan):  
+[02:23:58] Caller 32 (Nathan):  
 And it just seems to me that- that-
 
 [02:24:02] Art Bell:  
 A- and by the way, I'm not really sure on that.
 
-[02:24:05] Caller 25 (Nathan):  
+[02:24:05] Caller 32 (Nathan):  
 I understand.
 
 [02:24:06] Art Bell:  
 So we'll find out.
 
-[02:24:07] Caller 25 (Nathan):  
+[02:24:07] Caller 32 (Nathan):  
 And I just think that- that the- it seems to me that the sovereignty of the states in these kinds of issues, particularly where this is practically a- this is practically an overhaul of our whole- almost, it almost seems like it's an overhaul of our old system of government.
 
 [02:24:27] Art Bell:  
 Yeah, what you're demanding, what you're demanding, almost amounts to a referendum.
 
-[02:24:32] Caller 25 (Nathan):  
+[02:24:32] Caller 32 (Nathan):  
 Yeah, and that's how that seems to me, Mr. Bell. It seems it wasn't the- it seems like the original reasons why a federal government was created (currency, defense, and treaties like this) are being usurped. And-
 
 [02:24:47] Art Bell:  
 Well, yes, but it's still in the proper arena. In other words, an agreement of this sort would be made by the federal government, and it would be a matter of national economic security.
 
-[02:25:00] Caller 25 (Nathan):  
+[02:25:00] Caller 32 (Nathan):  
 Well, but you see, are you sure that it's the job of simply the federal government to be ratifying something like this? Because I ask people to think about this again. I'm throwing out an idea. I'm not claiming to have the definite answers, but I really think we ought to seriously think about this.
 
 [02:25:18] Art Bell:  
 All right. Well, there-
 
-[02:25:19] Caller 25 (Nathan):  
+[02:25:19] Caller 32 (Nathan):  
 Seems to me-
 
 [02:25:20] Art Bell:  
@@ -2862,127 +2862,127 @@ There's a challenge. Let's see what people say. See you later.
 [02:25:22] Art Bell:  
 On the toll-free line, you're on the air.
 
-[02:25:52] Caller 26:  
+[02:25:52] Caller 33:  
 Well, happy birthday, Art.
 
 [02:25:53] Art Bell:  
 Thank you.
 
-[02:25:55] Caller 26:  
+[02:25:55] Caller 33:  
 I wanted to answer the socialist also. It seems that maybe the Republicans are fighting for money, but the difference is they're fighting for their own money and the right to earn it. The Democrats are fighting for-
 
 [02:26:11] Art Bell:  
 Our money,
 
-[02:26:12] Caller 26:  
+[02:26:12] Caller 33:  
 Other people's money.
 
 [02:26:13] Art Bell:  
 That's exactly right.
 
-[02:26:15] Caller 26:  
+[02:26:15] Caller 33:  
 I did see the interview tonight on- with Sam Donaldson.
 
 [02:26:21] Art Bell:  
 Oh, yes, yes, yes,
 
-[02:26:23] Caller 26:  
+[02:26:23] Caller 33:  
 Yes. And I just wanted to say, as a woman and as a Republican conservative, someone who really would love to see Bill Clinton out of office, I had to say that she was very believable.
 
 [02:26:41] Art Bell:  
 Oh, she was very-
 
-[02:26:42] Caller 26:  
+[02:26:42] Caller 33:  
 Absolutely, Yes.
 
 [02:26:43] Art Bell:  
 Well, your qualifying remark made me think you were about to say just exactly the opposite.
 
-[02:26:49] Caller 26:  
+[02:26:49] Caller 33:  
 Well, I say that because, you know, as a Republican, I want him out of office. But to be fair, even if he was a Republican, I would still have to say the woman was very believable, and for that reason, I qualified it.
 
 [02:27:07] Art Bell:  
 Well, I thought so, too, but I was afraid that I was doing the usual male thing, you know, and being influenced in some way I shouldn't be by a woman who's good at acting or something.
 
-[02:27:18] Caller 26:  
+[02:27:18] Caller 33:  
 Yeah, in fact, I even said to my husband, you know, even if Bill Clinton was our president, I would have to say that I think that she's telling the truth.
 
 [02:27:29] Art Bell:  
 She seemed real, and in a way, Sam Donaldson, I think, did his cause or his agenda a disservice by coming at her the way he did. He gave her added credibility.
 
-[02:27:44] Caller 26:  
+[02:27:44] Caller 33:  
 Yes, I think so, too, and I was really quite pleased that they ran that story back-to-back with the O.J. Simpson story.
 
 [02:27:52] Art Bell:  
 Yes,
 
-[02:27:53] Caller 26:  
+[02:27:53] Caller 33:  
 I think that even helped it more. Truly. Oh, we're in Foley country up here in Spokane, listening on KSBN.
 
 [02:28:02] Art Bell:  
 Yes,
 
-[02:28:02] Caller 26:  
+[02:28:02] Caller 33:  
 And we have a couple of really conservative candidates running against him this year. This is his last year in office, I think. We have an attorney, George Nethercutt, who's running. Also, Duane Alton, who is a local tire store owner, who is the- a sponsor for Rush Limbaugh, running.
 
 [02:28:23] Art Bell:  
 Oh, I see.
 
-[02:28:24] Caller 26:  
+[02:28:24] Caller 33:  
 Yes, and I think that we're just going to have a new candidate win that position this year. I'm really pleased to say.
 
 [02:28:35] Art Bell:  
 You feel like this is the year.
 
-[02:28:37] Caller 26:  
+[02:28:37] Caller 33:  
 This is the year. In fact, I called him up and told him that he should pack his bags. I did. I told him.
 
 [02:28:45] Art Bell:  
 Did you tell him that personally?
 
-[02:28:47] Caller 26:  
+[02:28:47] Caller 33:  
 No, I'm sorry. I can't get to him personally.
 
 [02:28:50] Art Bell:  
 So you get- you told his secretary?
 
-[02:28:52] Caller 26:  
+[02:28:52] Caller 33:  
 Yes.
 
 [02:28:53] Art Bell:  
 And I am curious. What kind of reaction did you get?
 
-[02:28:56] Caller 26:  
+[02:28:56] Caller 33:  
 Well, they're not happy with me anytime I call them, and they know me by name. All I have to do is call up and say-
 
 [02:29:02] Art Bell:  
 Oh, it's her again.
 
-[02:29:03] Caller 26:  
+[02:29:03] Caller 33:  
 Yes. They ask me for my name because I always want a response, and they say, "Never mind. We've got your address. You don't have to give the address."
 
 [02:29:12] Art Bell:  
 All right.
 
-[02:29:12] Caller 26:  
+[02:29:12] Caller 33:  
 By the way, I sent you a letter.
 
 [02:29:14] Art Bell:  
 Yes.
 
-[02:29:14] Caller 26:  
+[02:29:14] Caller 33:  
 And recommended that you not use lead bullets in your Glock. Did you? Do you remember getting that?
 
 [02:29:21] Art Bell:  
 I absolutely do.
 
-[02:29:22] Caller 26:  
+[02:29:22] Caller 33:  
 Oh, good. I'm glad to hear it.
 
 [02:29:24] Art Bell:  
 Thank you. I appreciate it too.
 
-[02:29:25] Caller 26:  
+[02:29:25] Caller 33:  
 Yeah, you're welcome.
 
 [02:29:26] Art Bell:  
@@ -2991,55 +2991,55 @@ Take care. Oh, good. Nice call. How about the rest of you? How do you do when yo
 [02:30:04] Art Bell:  
 On the toll-free line, you're on the air. Hello.
 
-[02:30:07] Caller 27 (Dan):  
+[02:30:07] Caller 34 (Dan):  
 Well, greetings from Denver, Dan, KNUS.
 
 [02:30:11] Art Bell:  
 Yes, sir.
 
-[02:30:12] Caller 27 (Dan):  
+[02:30:12] Caller 34 (Dan):  
 Mr. Bell.
 
 [02:30:12] Art Bell:  
 Yes, welcome.
 
-[02:30:13] Caller 27 (Dan):  
+[02:30:13] Caller 34 (Dan):  
 Birthday, birthday. You see, it doesn't work. You can't take the happy out of it. It doesn't work.
 
 [02:30:20] Art Bell:  
 You have-
 
-[02:30:20] Caller 27 (Dan):  
+[02:30:20] Caller 34 (Dan):  
 To leave happy in it.
 
 [02:30:22] Art Bell:  
 Well, what if it isn't, though? I mean, what if it isn't to the person allegedly celebrating?
 
-[02:30:27] Caller 27 (Dan):  
+[02:30:27] Caller 34 (Dan):  
 Oh, then you say "blank birthday," and the person fills it in. But, you know, Paula Jones, that was very believable. But every time I looked at this- at the TV screen, I saw the tip of an iceberg. And just imagine how many approaches the governor has made, and successfully, and how many women are-
 
 [02:30:52] Art Bell:  
 Well, you know, if that's true, and I've thought about that too, then why are not some more of them coming? Of course, we've got Jennifer, but beyond that, shouldn't we be getting more of them coming forward?
 
-[02:31:03] Caller 27 (Dan):  
+[02:31:03] Caller 34 (Dan):  
 They didn't reject him, and they're laughing at the rest of us. Otherwise, we'd have them lined up, but it was very believable.
 
 [02:31:15] Art Bell:  
 I thought so, too. She did a- It was credible. I mean, it was credible, and as I said, Sam Donaldson made it a little more so by his bulldogish kind of approach.
 
-[02:31:27] Caller 27 (Dan):  
+[02:31:27] Caller 34 (Dan):  
 Absolutely, but of course, the media is extremely competitive, and I'm glad that it is because-
 
 [02:31:33] Art Bell:  
 Oh, me too.
 
-[02:31:34] Caller 27 (Dan):  
+[02:31:34] Caller 34 (Dan):  
 Not controlled.
 
 [02:31:35] Art Bell:  
 No, it is not.
 
-[02:31:36] Caller 27 (Dan):  
+[02:31:36] Caller 34 (Dan):  
 That's right.
 
 [02:31:37] Art Bell:  
@@ -3053,91 +3053,91 @@ No, that's one thing that still basically is intact. I know a lot of you disagre
 
 Toll-free line, you're on the air. Hello.
 
-[02:33:22] Caller 28 (Phil the Apache):  
+[02:33:22] Caller 35 (Phil the Apache):  
 Oh, hello, Art. This is Phil the Apache from Medford, Oregon.
 
 [02:33:26] Art Bell:  
 Yes, well, you're on the air.
 
-[02:33:27] Caller 28 (Phil the Apache):  
+[02:33:27] Caller 35 (Phil the Apache):  
 Oh, did you ever get my tape of the John Philip Sousa marches?
 
 [02:33:31] Art Bell:  
 I just- as a matter of fact, I just unwrapped it. Thank you. I have not yet listened, but it looks very good.
 
-[02:33:38] Caller 28 (Phil the Apache):  
+[02:33:38] Caller 35 (Phil the Apache):  
 Oh, good. I'm going to send you the one on the French Navy band from Toulon.
 
 [02:33:43] Art Bell:  
 Okay.
 
-[02:33:44] Caller 28 (Phil the Apache):  
+[02:33:44] Caller 35 (Phil the Apache):  
 I'm going to make a tape. It's a wonderful tape.
 
 [02:33:46] Art Bell:  
 All right.
 
-[02:33:46] Caller 28 (Phil the Apache):  
+[02:33:46] Caller 35 (Phil the Apache):  
 And I'm going to send you that.
 
 [02:33:47] Art Bell:  
 Well, thank you.
 
-[02:33:49] Caller 28 (Phil the Apache):  
+[02:33:49] Caller 35 (Phil the Apache):  
 Now, I wanted to mention about that gal Paula. She was telling the truth on it. I could- you know, she was very sincere. And I think that-
 
 [02:34:02] Art Bell:  
 Yeah, but have you ever been fooled by a woman?
 
-[02:34:05] Caller 28 (Phil the Apache):  
+[02:34:05] Caller 35 (Phil the Apache):  
 Oh, yeah, oh, yeah.
 
 [02:34:06] Art Bell:  
 Yeah, me too. I mean, I mean, totally misjudge, not see it coming in a million years.
 
-[02:34:13] Caller 28 (Phil the Apache):  
+[02:34:13] Caller 35 (Phil the Apache):  
 Oh, yeah, I- yeah. Well, I was in the paratroopers, you know, and- and, you know, I- well, I won't say.
 
 [02:34:21] Art Bell:  
 Well, look, while some guys are out learning to be soldiers, the gals are staying home learning to manipulate.
 
-[02:34:30] Caller 28 (Phil the Apache):  
+[02:34:30] Caller 35 (Phil the Apache):  
 Oh, yeah, oh, yeah.
 
 [02:34:32] Art Bell:  
 Some of them, some of them.
 
-[02:34:34] Caller 28 (Phil the Apache):  
+[02:34:34] Caller 35 (Phil the Apache):  
 Well, just some of them. That's true.
 
 [02:34:36] Art Bell:  
 So, I'm not sure what to think, but I thought that from what I saw, she looked pretty good. I mean, she looked sincere.
 
-[02:34:46] Caller 28 (Phil the Apache):  
+[02:34:46] Caller 35 (Phil the Apache):  
 Yeah, well, she did. You know, you know, I think the liberals are- She's a- the liberals are real hard on- You know, if she was just the opposite, well, gee, I mean, they, you know, they say, "Oh, she's right on," you know. That's the way they do it.
 
 [02:35:01] Art Bell:  
 I was also impressed that they contacted the gal that worked with her, and that that gal verified, corroborated what Paula said about being handed the note by Ferguson.
 
-[02:35:13] Caller 28 (Phil the Apache):  
+[02:35:13] Caller 35 (Phil the Apache):  
 Right, right. Yeah, that's-
 
 [02:35:15] Art Bell:  
 Kind of impressive.
 
-[02:35:16] Caller 28 (Phil the Apache):  
+[02:35:16] Caller 35 (Phil the Apache):  
 Oh yeah. Well, anyway, Art, I want to wish you a happy birthday. The fabulous Fairlings are going to sing you a happy birthday at the Corbett Club at Grand Plaza every night.
 
 [02:35:25] Art Bell:  
 Oh my!
 
-[02:35:27] Caller 28 (Phil the Apache):  
+[02:35:27] Caller 35 (Phil the Apache):  
 They're going to- We're going to be singing to you.
 
 [02:35:29] Art Bell:  
 All right, my friend. Thank you.
 
-[02:35:30] Caller 28 (Phil the Apache):  
+[02:35:30] Caller 35 (Phil the Apache):  
 So God bless you.
 
 [02:35:31] Art Bell:  
@@ -3145,61 +3145,61 @@ Take care. Yeah, what's a birthday? Just a day that we mark, right? Just a day t
 
 On the wild card line, you're on the air.
 
-[02:35:48] Caller 29:  
+[02:35:48] Caller 36:  
 Good morning, Art. Happy birthday.
 
 [02:35:50] Art Bell:  
 Thank you. Where are you?
 
-[02:35:52] Caller 29:  
+[02:35:52] Caller 36:  
 KPNW.
 
 [02:35:53] Art Bell:  
 Eugene. Eugene. All right, get good and close to your telephone.
 
-[02:35:56] Caller 29:  
+[02:35:56] Caller 36:  
 Okay. Sorry. Is that better?
 
 [02:35:57] Art Bell:  
 That's much better.
 
-[02:35:58] Caller 29:  
+[02:35:58] Caller 36:  
 I hear an echo.
 
 [02:35:59] Art Bell:  
 Oh.
 
-[02:36:00] Caller 29:  
+[02:36:00] Caller 36:  
 Do you?
 
 [02:36:01] Art Bell:  
 Well, talk louder and it'll go away.
 
-[02:36:02] Caller 29:  
+[02:36:02] Caller 36:  
 Okay. I just wanted to make a comment. Or the guy at the Bucko that called in a few minutes ago and said, "Let’s stick to the agenda, not the character."
 
 [02:36:13] Art Bell:  
 Yes.
 
-[02:36:16] Caller 29:  
+[02:36:16] Caller 36:  
 To me, character is very important. Moral character is sending our country down the tube, as far as I'm concerned.
 
 [02:36:24] Art Bell:  
 Well, I think America is in the process of relearning that lesson again right now with Bill Clinton.
 
-[02:36:31] Caller 29:  
+[02:36:31] Caller 36:  
 Well, it really makes me sad. People sit around and wonder why our kids are the way they are, why they don't care. They have no role models anymore.
 
 [02:36:41] Art Bell:  
 That's right.
 
-[02:36:42] Caller 29:  
+[02:36:42] Caller 36:  
 And if our president can't be a role model, then he shouldn't be there, as far as I'm concerned.
 
 [02:36:49] Art Bell:  
 Well, I'm not hung up beyond belief on character, but I think some semblance of it is important. And when it appears to be mostly lacking, entirely lacking, then you've got a real problem. I mean, everything's in a scale. It's just that I think that the character problem with Mr. Clinton is so overwhelming that what you're saying is all true. It's just screwing up everything else. Look at our foreign policy. It's a disaster.
 
-[02:37:21] Caller 29:  
+[02:37:21] Caller 36:  
 I know. I'm scared to death. I have a 23-year-old son, and I don't want him going over there.
 
 [02:37:28] Art Bell:  
@@ -3207,25 +3207,25 @@ I don't blame you, and I can tell you that, in my opinion, what we're getting so
 
 In other words, "We're going to take this away from you." Jimmy comes over. "Well, we're going to give it back to you. But here's what we want." And, you know, it's another opportunity for us to do the wrong thing.
 
-[02:37:53] Caller 29:  
+[02:37:53] Caller 36:  
 I know, and it really- it's just the whole thing frightens me to death. But if this man wants to stick to the agenda, then why is Clinton never in the White House? He's always at some function giving his little speeches. You know, why isn't he taking care of business in the White House instead of running around all over the country?
 
 [02:38:17] Art Bell:  
 Well-
 
-[02:38:18] Caller 29:  
+[02:38:18] Caller 36:  
 I don't understand that.
 
 [02:38:19] Art Bell:  
 We have a president who is still running to be president and will be doing so the entire time he manages to remain in office. He's in a constant campaign mode.
 
-[02:38:28] Caller 29:  
+[02:38:28] Caller 36:  
 That part of him, his character. I mean, I think that's- it's totally bizarre.
 
 [02:38:34] Art Bell:  
 He is the perfect politician. He is a culmination of America driving toward this and finally achieving it in Bill Clinton. He is the ultimate politician. I mean, he is like a direct weather vane.
 
-[02:38:53] Caller 29:  
+[02:38:53] Caller 36:  
 That's a good one.
 
 [02:38:54] Art Bell:  
@@ -3233,67 +3233,67 @@ Yeah, well, that's a true one. Thank you very much for the call. Bye-bye. That's
 
 On the toll-free line, you're on the air.
 
-[02:39:11] Caller 30:  
+[02:39:11] Caller 37:  
 Hi, Art. Just listening on KOPE from Rogue River, Oregon.
 
 [02:39:15] Art Bell:  
 Yes, sir.
 
-[02:39:17] Caller 30:  
+[02:39:17] Caller 37:  
 I wanted to comment on the Paula Jones interview, but first, regarding Clinton's foreign policy.
 
 [02:39:22] Art Bell:  
 Yes.
 
-[02:39:23] Caller 30:  
+[02:39:23] Caller 37:  
 I still think the label I gave you a couple months ago is probably better than any. It was a variation of Teddy Roosevelt's policy.
 
 [02:39:31] Art Bell:  
 Oh, yes.
 
-[02:39:32] Caller 30:  
+[02:39:32] Caller 37:  
 Speak stickly and carry a big soft.
 
 [02:39:34] Art Bell:  
 I-
 
-[02:39:35] Caller 30:  
+[02:39:35] Caller 37:  
 Still think, I think that embodies it as well as any. Regarding the Paula Jones interview, I agree with your characterization of it. I think Sam Donaldson looked pretty much like the Prince of Darkness sitting there in that chair.
 
 [02:39:51] Art Bell:  
 Yes.
 
-[02:39:52] Caller 30:  
+[02:39:52] Caller 37:  
 And do you-
 
 [02:39:53] Art Bell:  
 Think you're more important than the country?
 
-[02:39:55] Caller 30:  
+[02:39:55] Caller 37:  
 More important than the country? Can you imagine someone asking him that as he was zeroing in on Reagan or Bush on Iran-Contra or something? If someone told Sam, "Hey-"
 
 [02:40:06] Art Bell:  
 Well, I, I think in Sam-
 
-[02:40:06] Caller 30:  
+[02:40:06] Caller 37:  
 The president's a busy man.
 
 [02:40:08] Art Bell:  
 I know. I think in Sam's case, he'd probably have to pause and ponder the question carefully, and you never know what you might get for an answer.
 
-[02:40:17] Caller 30:  
+[02:40:17] Caller 37:  
 No, I agree with your analysis. Though she came- she came across well, and to me she made a telling point about this Ferguson trooper.
 
 [02:40:27] Art Bell:  
 Yes.
 
-[02:40:28] Caller 30:  
+[02:40:28] Caller 37:  
 She was saying, "Can you believe? I mean, if in fact I had cooperated with the governor in his suite, do you really think I would have needed afterwards to talk to him on the way downstairs, saying, 'Hey, does the governor have a girlfriend? If not, I'd be-'" Why would she need him at all?
 
 [02:40:47] Art Bell:  
 And so-
 
-[02:40:47] Caller 30:  
+[02:40:47] Caller 37:  
 If she's been cooperative up there in the governor's suite-
 
 [02:40:49] Art Bell:  
@@ -3309,55 +3309,55 @@ Again, the thing I can't tell you about is going to occur August 13, where a lot
 
 Anyway, welcome back to the show, and we've had a caller holding. You're back on the air again.
 
-[02:42:38] Caller 30:  
+[02:42:38] Caller 37:  
 Yes, sorry. I was going to say I thought the interview with Sam Donaldson tonight was characteristic of the tactic that liberals tend to be following now in defending their man, Bill Clinton.
 
 [02:42:51] Art Bell:  
 You mean cruelty?
 
-[02:42:53] Caller 30:  
+[02:42:53] Caller 37:  
 No. What I mean is it seems to be two-prong.
 
 [02:42:55] Art Bell:  
 A browbeating?
 
-[02:42:56] Caller 30:  
+[02:42:56] Caller 37:  
 First, no. First, it's to impugn the motive of the person who is bringing us the latest truth.
 
 [02:43:03] Art Bell:  
 Well, what about the patriotism? Now, you can impugn the patriotism by saying something like, "Well, are you more important than the country?"
 
-[02:43:12] Caller 30:  
+[02:43:12] Caller 37:  
 Or you can ask her, "Are you- what are you going to do with this money that we think you're going to get out of all this?" To imply that there's money behind it, but the object is to impugn the motive of the person. They know his character is indefensible. You know they know it.
 
 [02:43:29] Art Bell:  
 Are you are you are you trying to get Bill Clinton?
 
-[02:43:32] Caller 30:  
+[02:43:32] Caller 37:  
 Exactly. Did you see- well, and then the second tactic is, when that fails, then they say, "Well, it really doesn't matter anyway. Even if these things are true, we have to look at the way he's doing his job."
 
 [02:43:45] Art Bell:  
 Yeah, but she would- look, she was too good. She looked up at him and said, "I didn't even know what a conservative was, Mr. Donaldson." It was good.
 
-[02:43:58] Caller 30:  
+[02:43:58] Caller 37:  
 Did you see Tim Russert's show last weekend?
 
 [02:44:01] Art Bell:  
 I never miss it.
 
-[02:44:02] Caller 30:  
+[02:44:02] Caller 37:  
 Well, they had Bob Woodward on, and did you notice?
 
 [02:44:04] Art Bell:  
 I saw.
 
-[02:44:05] Caller 30:  
+[02:44:05] Caller 37:  
 There was very little delving into the contents of the book. Instead, they wanted to kind of pick around the edges, like, "Why did you let Mike Wallace take a look at some of your notes? And why is this going into the archives without the permission of certain people that you interviewed?" I mean, rather than focus on what it revealed about the man and his administration, it was to pick away at him.
 
 [02:44:32] Art Bell:  
 Yeah, but they didn't get anywhere. I mean, Wallace is hero of the left. What's the left going to say about that? If Wallace said it appears to be good stuff, then what else is there to argue about?
 
-[02:44:43] Caller 30:  
+[02:44:43] Caller 37:  
 Yeah, yeah. Well, that's the essence of my contribution tonight.
 
 [02:44:48] Art Bell:  
@@ -3368,103 +3368,103 @@ Thank you, sir. Bye-bye.
 [02:45:06] Art Bell:  
 No. On the toll-free line, you're on the air. Hello.
 
-[02:45:12] Caller 31:  
+[02:45:12] Caller 38:  
 Well, good morning. Happy wishes for your birthday.
 
 [02:45:14] Art Bell:  
 Thank you.
 
-[02:45:15] Caller 31:  
+[02:45:15] Caller 38:  
 And safety.
 
 [02:45:16] Art Bell:  
 Thank you.
 
-[02:45:17] Caller 31:  
+[02:45:17] Caller 38:  
 Hey, is it true? I've just heard on the last break, 3 o'clock break.
 
 [02:45:22] Art Bell:  
 Yes.
 
-[02:45:23] Caller 31:  
+[02:45:23] Caller 38:  
 That they got the murder weapon at O.J. Simpson?
 
 [02:45:26] Art Bell:  
 Oh, was that on the news at 3 o'clock? What newscast do you listen to, sir?
 
-[02:45:30] Caller 31:  
+[02:45:30] Caller 38:  
 It was coming over the ABC.
 
 [02:45:32] Art Bell:  
 ABC. Yeah. I didn't get a chance to hear it, but it would not surprise me. I had a report earlier that they had found- what did they say it was, and where did they say they found it?
 
-[02:45:42] Caller 31:  
+[02:45:42] Caller 38:  
 Well, all they said, it was his fingerprints on it, and it was some sort of military digging instrument.
 
 [02:45:48] Art Bell:  
 And it was found in Chicago?
 
-[02:45:50] Caller 31:  
+[02:45:50] Caller 38:  
 They didn't say that, and they said it was there. That lady's blood was on it,
 
 [02:45:54] Art Bell:  
 And O.J.
 
-[02:45:54] Caller 31:  
+[02:45:54] Caller 38:  
 Simpson's fingerprints.
 
 [02:45:56] Art Bell:  
 Oh, boy, that- oh, boy.
 
-[02:45:58] Caller 31:  
+[02:45:58] Caller 38:  
 Yeah.
 
 [02:45:59] Art Bell:  
 That would be- that's- that would be the final straw.
 
-[02:46:04] Caller 31:  
+[02:46:04] Caller 38:  
 Yeah, and you know that police detective that went from L.A. to Chicago?
 
 [02:46:08] Art Bell:  
 Yes.
 
-[02:46:10] Caller 31:  
+[02:46:10] Caller 38:  
 Some reason he went there personally, probably to pick it up.
 
 [02:46:17] Art Bell:  
 Maybe. Yeah, absolutely. You know-
 
-[02:46:18] Caller 31:  
+[02:46:18] Caller 38:  
 Because they can do pretty much anything over the phone, but he probably personally wanted to do that. And you know, Art, what I don't like about this whole thing-
 
 [02:46:28] Art Bell:  
 What?
 
-[02:46:30] Caller 31:  
+[02:46:30] Caller 38:  
 Is, you know, if it was me or you, they'd have us in jail. That we wouldn't be walking around the funeral. They would have us in jail, just under suspicion alone.
 
 [02:46:42] Art Bell:  
 I would say the inclination of the police in the case of Simpson would be to, yes, be much more careful.
 
-[02:46:49] Caller 31:  
+[02:46:49] Caller 38:  
 Well, why? Why is that? He's no better than anybody else.
 
 [02:46:55] Art Bell:  
 Ah, not better than, different than. His status, I suppose, demands that they be very careful. And to be honest, the police are usually very careful if you're talking about a serious murder investigation like this. But for you or I, you're right. They might- they probably hold us while they were investigating.
 
-[02:47:21] Caller 31:  
+[02:47:21] Caller 38:  
 Well, you know something else? That lady who was killed, now she must have knew somebody. And I also heard today, it was on Geraldo, her throat was cut so severely, she was almost- had her almost- her head was almost chopped off. Now that tells me that was a strong person.
 
 [02:47:41] Art Bell:  
 Yeah,
 
-[02:47:42] Caller 31:  
+[02:47:42] Caller 38:  
 And that boy put up such a terrific fight.
 
 [02:47:45] Art Bell:  
 That's- that's what they said. Yes, he really did fight.
 
-[02:47:48] Caller 31:  
+[02:47:48] Caller 38:  
 It was another strong person.
 
 And then now I heard about the limousine. The person was supposed to pick up O.J., take him to the airport.
@@ -3472,13 +3472,13 @@ And then now I heard about the limousine. The person was supposed to pick up O.J
 [02:47:57] Art Bell:  
 Yes.
 
-[02:47:58] Caller 31:  
+[02:47:58] Caller 38:  
 He was supposed to be there at 10:30, and he was the limousine driver. And O.J. didn't answer the ring out on the front gate. What? Then he drove away. Then he got called back again, and he said O.J. was sweaty and agitated, and after the murder occurred at that time. So, you know.
 
 [02:48:21] Art Bell:  
 Well, I'll say this. Look, if the police had even half of what the press has said they have, then they already should have arrested him.
 
-[02:48:32] Caller 31:  
+[02:48:32] Caller 38:  
 Well, that's right.
 
 [02:48:33] Art Bell:  
@@ -3490,151 +3490,151 @@ Wow, this will be a gigantic story. This will be one of the stories of the year,
 
 On the toll-free line, you're on the air. Hello.
 
-[02:49:38] Caller 32 (Dan):  
+[02:49:38] Caller 39 (Dan):  
 Art, this is Dan. How are you doing?
 
 [02:49:40] Art Bell:  
 I'm okay, Dan.
 
-[02:49:41] Caller 32 (Dan):  
+[02:49:41] Caller 39 (Dan):  
 I'm calling from KVI, the home of Portcuttum.
 
 [02:49:45] Art Bell:  
 Oh, it sure is.
 
-[02:49:46] Caller 32 (Dan):  
+[02:49:46] Caller 39 (Dan):  
 I've been listening to you all the time because I work as a courier and I- you're on the radio constantly.
 
 [02:49:55] Art Bell:  
 Well, good.
 
-[02:49:56] Caller 32 (Dan):  
+[02:49:56] Caller 39 (Dan):  
 My two points I want to make up are, one, you had about the ethical question about the lawyers,
 
 [02:50:33] Art Bell:  
 Yes.
 
-[02:50:34] Caller 32 (Dan):  
+[02:50:34] Caller 39 (Dan):  
 And whether or not they could be innocent or guilty.
 
 [02:50:39] Art Bell:  
 Well, my question was whether a lawyer who knew his client was guilty, maybe even whose client had admitted, "Yes, I did the deed," how that lawyer could go out and defend that person, trying to get an acquittal.
 
-[02:50:54] Caller 32 (Dan):  
+[02:50:54] Caller 39 (Dan):  
 Well, think of the O.J. Simpson's first lawyer. He quit.
 
 [02:50:59] Art Bell:  
 Yeah, but he quit, gave the reason, and it's a reasonable one. He was his friend,
 
-[02:51:05] Caller 32 (Dan):  
+[02:51:05] Caller 39 (Dan):  
 And-
 
 [02:51:06] Art Bell:  
 And personally involved, and that is a reason to opt out.
 
-[02:51:10] Caller 32 (Dan):  
+[02:51:10] Caller 39 (Dan):  
 Okay. Second point is, you earlier in the week you were mentioning about another- the body count in Arkansas.
 
 [02:51:19] Art Bell:  
 Yes.
 
-[02:51:20] Caller 32 (Dan):  
+[02:51:20] Caller 39 (Dan):  
 And you were also going on the premise of how we can't accuse Clinton of bribery and extortion and murder and et cetera, et cetera.
 
 [02:51:30] Art Bell:  
 Drug dealing. Don't forget that.
 
-[02:51:31] Caller 32 (Dan):  
+[02:51:31] Caller 39 (Dan):  
 Oh, okay. So I have a premise for you. When people write books, fiction,
 
 [02:51:39] Art Bell:  
 Yes.
 
-[02:51:40] Caller 32 (Dan):  
+[02:51:40] Caller 39 (Dan):  
 They normally take some facts, change names, change locations, but just to make the book interesting.
 
 [02:51:50] Art Bell:  
 Yes.
 
-[02:51:52] Caller 32 (Dan):  
+[02:51:52] Caller 39 (Dan):  
 Then people, of course, if the book does well, they go and make a movie out of the book.
 
 [02:51:57] Art Bell:  
 Yes.
 
-[02:51:58] Caller 32 (Dan):  
+[02:51:58] Caller 39 (Dan):  
 So my question how does the movie The Firm and apply it to Clinton's case?
 
 [02:52:07] Art Bell:  
 Well, I don't think so. I think you could take the movie The Firm and draw a closer parallel to the first lady.
 
-[02:52:17] Caller 32 (Dan):  
+[02:52:17] Caller 39 (Dan):  
 Sounds good to me.
 
 [02:52:19] Art Bell:  
 I meant- But in terms of influence and some of the things that went on in the firm, I think these are going to be things that are going to be investigating. The price charged to clients, a lot of the same sorts of things, but I wouldn't go for the murder part.
 
-[02:52:41] Caller 32 (Dan):  
+[02:52:41] Caller 39 (Dan):  
 Okay. Oh, one last thing. I was listening to Mike Reagan's show tonight.
 
 [02:52:46] Art Bell:  
 Yes.
 
-[02:52:47] Caller 32 (Dan):  
+[02:52:47] Caller 39 (Dan):  
 He was away and he had a guest fill-in, a Mr. Ponte.
 
 [02:52:52] Art Bell:  
 Ponte.
 
-[02:52:53] Caller 32 (Dan):  
+[02:52:53] Caller 39 (Dan):  
 And it seems that he had an investigator and he's going to reveal this on his talk show on this weekend. It seems that he has an investigator that Bill Clinton has an illegitimate son.
 
 [02:53:11] Art Bell:  
 No. Really?
 
-[02:53:14] Caller 32 (Dan):  
+[02:53:14] Caller 39 (Dan):  
 Huh.
 
 [02:53:14] Art Bell:  
 Where is the illegitimate son?
 
-[02:53:17] Caller 32 (Dan):  
+[02:53:17] Caller 39 (Dan):  
 In Arkansas.
 
 [02:53:17] Unknown Speaker 1:  
 Arkansas.
 
-[02:53:18] Caller 32 (Dan):  
+[02:53:18] Caller 39 (Dan):  
 It seems that-
 
 [02:53:19] Art Bell:  
 Working at the chicken factory, probably, huh?
 
-[02:53:22] Caller 32 (Dan):  
+[02:53:22] Caller 39 (Dan):  
 It seems that Bill and Hillary have-
 
 [02:53:25] Art Bell:  
 Or is he a state employee?
 
-[02:53:27] Caller 32 (Dan):  
+[02:53:27] Caller 39 (Dan):  
 No.
 
 [02:53:28] Art Bell:  
 No.
 
-[02:53:28] Caller 32 (Dan):  
+[02:53:28] Caller 39 (Dan):  
 He's actually living on welfare.
 
 [02:53:30] Art Bell:  
 On welfare.
 
-[02:53:31] Caller 32 (Dan):  
+[02:53:31] Caller 39 (Dan):  
 And that Bill and Hillary went and paid the mother off $60,000.
 
 [02:53:35] Art Bell:  
 Oh, my God! All right, well, that'll be the next chapter, sir. I've got to run.
 
-[02:53:40] Caller 32 (Dan):  
+[02:53:40] Caller 39 (Dan):  
 Thank you.
 
 [02:53:40] Art Bell:  
@@ -3651,13 +3651,13 @@ In some ways, this is really a sick society today, and this kind of stuff makes 
 
 On our toll-free line, you're on the air.
 
-[02:55:58] Caller 33 (Jim):  
+[02:55:58] Caller 40 (Jim):  
 Yeah, hi, Art. This is Jim from Reno.
 
 [02:56:00] Art Bell:  
 Yes. Oh, hi. What can-
 
-[02:56:01] Caller 33 (Jim):  
+[02:56:01] Caller 40 (Jim):  
 Yeah. What that caller said earlier, that that is true. Supposedly the mother was taking a shower, and when she got out, her three-and-a-half-year-old daughter was missing.
 
 And I guess this happened about, yeah, 36 hours ago, because I work right next door to where they're having the surveillance, I guess, the party to find the child. Because about nine o'clock there was a helicopter outside, and we're all, "What's going on?" We thought at first maybe a convict escaped from somewhere, and it was pretty crazy because this helicopter was about 50 feet from the ground. And-
@@ -3665,7 +3665,7 @@ And I guess this happened about, yeah, 36 hours ago, because I work right next d
 [02:56:33] Art Bell:  
 Is there any indication at all? Did anybody see her? Did anybody see anything?
 
-[02:56:39] Caller 33 (Jim):  
+[02:56:39] Caller 40 (Jim):  
 No, nobody saw anything. She just apparently just vanished. Because I'm right up- I don't know if you're familiar with Reno, but I'm right by the university, and I guess that's where this woman's house is.
 
 And they had just been combing the fields with that helicopter. They stopped about one o'clock, I guess, to call it off for the night, for the night, but I think I'm going to go help in the morning. They have, I guess, 80 officers working on it right now. And-
@@ -3673,25 +3673,25 @@ And they had just been combing the fields with that helicopter. They stopped abo
 [02:57:03] Art Bell:  
 I'll tell you something. There's a lot of people, and I'm one of them, and I'm fed up with this. I've had it.
 
-[02:57:08] Caller 33 (Jim):  
+[02:57:08] Caller 40 (Jim):  
 Oh, yeah, these sickos out there, man. You know, it's unbelievable. I'm really- I'm fed up with it. It's just getting really, really crazy out there.
 
 [02:57:18] Art Bell:  
 Well, when it comes to something like this, frankly, I probably would be really tempted to do something that would land me in jail and take the law into my own hands if I had to.
 
-[02:57:30] Caller 33 (Jim):  
+[02:57:30] Caller 40 (Jim):  
 Yeah, I have a feeling there's going to be a lot of community support rallying around this whole issue because Reno's- it's still small enough that I don't think people are going to stand for this at all.
 
 [02:57:43] Art Bell:  
 Yeah, I don't-
 
-[02:57:44] Caller 33 (Jim):  
+[02:57:44] Caller 40 (Jim):  
 If it turns out somebody went into the house-
 
 [02:57:45] Art Bell:  
 I hope that's right, sir. Thank you.
 
-[02:57:47] Caller 33 (Jim):  
+[02:57:47] Caller 40 (Jim):  
 Sure, thank.
 
 [02:57:48] Art Bell:  
@@ -3701,37 +3701,37 @@ Did you hear that? This kind of thing has got to stop. And this is a legitimate 
 
 On the toll-free line, you're on the air.
 
-[02:58:47] Caller 34:  
+[02:58:47] Caller 41:  
 Good morning, Art.
 
 [02:58:48] Art Bell:  
 Hello. Are you in Reno?
 
-[02:58:50] Caller 34:  
+[02:58:50] Caller 41:  
 No, not quite.
 
 [02:58:51] Art Bell:  
 Well, thank you then for the call. We're holding that line open for Reno, actually, but I appreciate it, sir. I'm doing that now for a very important reason. I feel, I guess, as though I've confirmed the story. But if I can hear any more, I'd like to. On the toll-free line, you're on the air.
 
-[02:59:09] Caller 35 (Mark):  
+[02:59:09] Caller 42 (Mark):  
 Yeah, this is Mark in Reno.
 
 [02:59:10] Art Bell:  
 Hi, Mark.
 
-[02:59:12] Caller 35 (Mark):  
+[02:59:12] Caller 42 (Mark):  
 Hey, you might be jumping to conclusions on this story. They say there's no sign of any wrongdoing here, that the girl just might have wandered off.
 
 [02:59:23] Art Bell:  
 It could be. It could be. Well, that's-
 
-[02:59:25] Caller 35 (Mark):  
+[02:59:25] Caller 42 (Mark):  
 What the news is saying.
 
 [02:59:27] Art Bell:  
 I see. Well, actually, let's hope for that because then she's probably still alive, huh?
 
-[02:59:33] Caller 35 (Mark):  
+[02:59:33] Caller 42 (Mark):  
 Well, it-
 
 [02:59:34] Art Bell:  
@@ -3744,19 +3744,19 @@ And I'm really sick of this kind of story. I just think that Americans have abou
 
 On our toll-free line, you're on the air.
 
-[03:01:30] Caller 36:  
+[03:01:30] Caller 43:  
 Yes, I'm calling from Reno.
 
 [03:01:31] Art Bell:  
 Hi.
 
-[03:01:32] Caller 36:  
+[03:01:32] Caller 43:  
 First, real quick, I just want to say I don't really consider you either a liberal or conservative. I think that you're nicely balanced. I don't want to say middle of the road, but-
 
 [03:01:42] Art Bell:  
 No, I am. I am kind of. No, it's true. I'm kind of middle of the road. I tend to be conservative economically and somewhat politically, but I'm really kind of middle of the road, and I look at everything as it comes along. I try to.
 
-[03:01:53] Caller 36:  
+[03:01:53] Caller 43:  
 Yeah. On this thing that's happening in Reno, I'm really kind of unhappy about it because, as you just said, it's 36 hours now. I listen to the news all the time. I rarely watch TV, but I do listen to news. I usually have the radio on, and usually to the news radio station.
 
 The point being that I did not hear about this particular story. The very first inkling we had about it was about three hours ago, and they said something to the effect of, "Well, there's a new story about a missing child. We'll have more later. We've got somebody working on it on KOH." Okay, I'm here.
@@ -3764,37 +3764,37 @@ The point being that I did not hear about this particular story. The very first 
 [03:02:33] Art Bell:  
 Right.
 
-[03:02:33] Caller 36:  
+[03:02:33] Caller 43:  
 Okay. Then, in the last hour's news, at the top of news, they finally had the story that was going on. Now you're bringing up the case of Polly Klaas, but I don't know if you're familiar with a story we had a couple years ago called Monica DaSilva.
 
 [03:02:53] Art Bell:  
 Yes.
 
-[03:02:54] Caller 36:  
+[03:02:54] Caller 43:  
 Okay. If you remember, Monica DaSilva was a little, what, five-year-old girl who was literally kidnapped from her bedroom, and a body was found a couple weeks later. But they said, "Oh, no, this couldn't be this little girl." And then, almost a year after she disappeared, they said they went back and reexamined the bones and said, "Oh, yeah, this was her after all."
 
 [03:03:17] Art Bell:  
 And-
 
-[03:03:18] Caller 36:  
+[03:03:18] Caller 43:  
 This was a little five-year-old girl who had been taken from her bedroom.
 
 [03:03:22] Art Bell:  
 Well, all I know is what I said, ma'am, that this kind of crime, if it's beginning to be in vogue or something, is going to bring a lot of changes because the average American person is going to do what they have to do. And if these kinds of people are caught, well, I just- I, you know, I guess I better stop.
 
-[03:03:44] Caller 36:  
+[03:03:44] Caller 43:  
 We bought a two-story house, and one of the reasons why is because, yes, in case of a fire, it might be more difficult to get out, but it's a lot harder for some cretin to get up to the second floor and get a child out of their room.
 
 [03:03:59] Art Bell:  
 Sure, I know, but have you ever stopped to think how totally screwed that is, that you've got to consider living in a second-story place so that your child won't get kidnapped out of your own house? I mean, that's really-
 
-[03:04:11] Caller 36:  
+[03:04:11] Caller 43:  
 I consider it horrible that I have to lock my doors.
 
 [03:04:14] Art Bell:  
 Yes, ma'am.
 
-[03:04:15] Caller 36:  
+[03:04:15] Caller 43:  
 I remember growing up in the middle of southern Los Angeles when I was young. We didn't even have a key for the front door. I mean, for years and years and years, I remember we didn't worry about latchkey. We- the door was always open. We didn't even know where the key was.
 
 And nowadays, I go down through there and I'm going, "Whoa! I wouldn't live there." And I know that I always make sure the doors are all locked on my house and we have little safety latches and everything. Of course.
@@ -3808,19 +3808,19 @@ You know, I'll tell you, if something like that happened with my child and I sus
 
 Toll-free line, you're on the air. Hello.
 
-[03:05:56] Caller 37:  
+[03:05:56] Caller 44:  
 Yeah, I know about the story.
 
 [03:05:59] Art Bell:  
 What story?
 
-[03:06:00] Caller 37:  
+[03:06:00] Caller 44:  
 The kidnapped girl. The kidnapper.
 
 [03:06:02] Art Bell:  
 You're calling- you're not calling from Reno, sir.
 
-[03:06:05] Caller 37:  
+[03:06:05] Caller 44:  
 I know, but I know.
 
 [03:06:07] Art Bell:  
@@ -3828,19 +3828,19 @@ All right, but that- okay, bye. I'm taking calls from Reno, and I'm learning wha
 
 And on the toll-free line, you're on the air.
 
-[03:06:27] Caller 38 (Mark):  
+[03:06:27] Caller 45 (Mark):  
 Hi, Art. This is Mark in Reno. I was the guy that broke the news the first time.
 
 [03:06:31] Art Bell:  
 Yes, Mark. And-
 
-[03:06:32] Caller 38 (Mark):  
+[03:06:32] Caller 45 (Mark):  
 I talked- as soon as I saw it hit the 11 o'clock local news. Sir, they gave the police number to call if he had any information. I called the detectives and told them I would volunteer in the morning, and they're taking numbers for what they call a group, you know, combing-
 
 [03:06:52] Art Bell:  
 Through. Sure, to go out and spread out, and yes, I understand. Listen, I really can't let you call back.
 
-[03:06:58] Caller 38 (Mark):  
+[03:06:58] Caller 45 (Mark):  
 Okay, well, I just thought you'd like- the update is that they still have 80 police officers at that site that that gentleman was talking about.
 
 [03:07:05] Art Bell:  
@@ -3850,91 +3850,91 @@ Yup, I'm telling you, if it was me and it was my child and I thought there was f
 
 On the wild card line, you're on the air. Hello. Hello.
 
-[03:08:01] Caller 39:  
+[03:08:01] Caller 46:  
 Mr. Bell.
 
 [03:08:02] Art Bell:  
 Yes, hello.
 
-[03:08:02] Caller 39:  
+[03:08:02] Caller 46:  
 I had a couple of things. I watched that story on Paula, and the thing that fascinated me the most about it was when she brought up the American Spectator story.
 
 [03:08:15] Art Bell:  
 Oh, yes.
 
-[03:08:16] Caller 39:  
+[03:08:16] Caller 46:  
 Was what caused her to have to come forward because it had destroyed most of her credibility.
 
 [03:08:20] Art Bell:  
 Well, yeah, I really thought that that too made sense. In other words, she was depicted as somebody who who had sex with a guy, and so you can imagine if you were Paula and you had said all this to your family and friends, they knew the story, right?
 
-[03:08:37] Caller 39:  
+[03:08:37] Caller 46:  
 Right.
 
 [03:08:37] Art Bell:  
 So had it been just her and completely private, she'd never told anybody, maybe she'd kept her mouth shut. But as it was, it besmirched her reputation.
 
-[03:08:45] Caller 39:  
+[03:08:45] Caller 46:  
 Right. That's- I thought she was really credible.
 
 [03:08:49] Art Bell:  
 Yeah. And-
 
-[03:08:49] Caller 39:  
+[03:08:49] Caller 46:  
 And I had thought that before.
 
 [03:08:51] Art Bell:  
 Mister- Mister-
 
-[03:08:52] Caller 39:  
+[03:08:52] Caller 46:  
 That I'd heard that.
 
 [03:08:53] Art Bell:  
 "Mr. Donaldson, what's a conservative?"
 
-[03:08:56] Caller 39:  
+[03:08:56] Caller 46:  
 I had another question I wanted to ask you about, too, if you might be able to explain to me. We went to the trouble of amending the Constitution so that we could elect our senators rather than have them appointed by state legislators.
 
 [03:09:11] Art Bell:  
 Yes.
 
-[03:09:13] Caller 39:  
+[03:09:13] Caller 46:  
 Why would we give up our right to elect judges?
 
 [03:09:19] Art Bell:  
 Oh, I wouldn't.
 
-[03:09:22] Caller 39:  
+[03:09:22] Caller 46:  
 Now, in almost every state, it's now been set up so that they're appointed.
 
 [03:09:28] Art Bell:  
 Ah, right. Well, wherever possible, I would try and retain the right to have a vote.
 
-[03:09:34] Caller 39:  
+[03:09:34] Caller 46:  
 That's the thing I've been advocating here. That's- which, by the way, I'm in Denver, and KNUS is where I listen to you.
 
 [03:09:40] Art Bell:  
 Oh, yes, sir. Well, anything that makes our judiciary responsive to the will and, in essence, of the community with regard to crime, I think it would be a good thing. And the more you have them appointed and not elected, the less responsive they're liable to be.
 
-[03:10:00] Caller 39:  
+[03:10:00] Caller 46:  
 That's the thing I've been finding, because I know it's almost like we've only got one government branch now, and it's all ran by the judicial system. The rest of them get elected, but they don't seem to be doing much unless a judge approves.
 
 [03:10:15] Art Bell:  
 Well, I'll tell you, in some categories, the judicial system had better get off its duff and start getting some things done, or people are going to be feeling in very revolting mood.
 
-[03:10:31] Caller 39:  
+[03:10:31] Caller 46:  
 Now, did Arizona appoint their lower court judges also, or are they still elected?
 
 [03:10:36] Art Bell:  
 I'm not sure. We'll ask somebody in Arizona. How's that?
 
-[03:10:40] Caller 39:  
+[03:10:40] Caller 46:  
 I was going to say Arizona is one state I hadn't checked on, but-
 
 [03:10:43] Art Bell:  
 Well, all right.
 
-[03:10:44] Caller 39:  
+[03:10:44] Caller 46:  
 I know they had a lot of political problems down there a couple of times, so I'm thinking that they're still elected.
 
 [03:10:48] Art Bell:  
@@ -3942,61 +3942,61 @@ All right, let's find out. Thank you. If there's anybody in Arizona can tell us,
 
 On the toll-free line, you're on the air.
 
-[03:10:56] Caller 40 (Rick):  
+[03:10:56] Caller 47 (Rick):  
 Yes, Art?
 
 [03:10:56] Art Bell:  
 Yes, sir.
 
-[03:10:57] Caller 40 (Rick):  
+[03:10:57] Caller 47 (Rick):  
 This is Rick from Reno area. I want to know if you want some more particulars on that girl.
 
 [03:11:01] Art Bell:  
 Yes, Rick, I do.
 
-[03:11:02] Caller 40 (Rick):  
+[03:11:02] Caller 47 (Rick):  
 Okay, it's Mailin Stafford. She's three and a half years old, Asian female. She looks Spanish. Thirty-three pounds, very thin, brown hair, brown eyes, a gap in the bottom teeth. Excuse me, wearing blue shirt with cartoon characters and pink pajama bottoms.
 
 [03:11:25] Art Bell:  
 Okay. And then the description of her mother being in the shower at the time is accurate?
 
-[03:11:30] Caller 40 (Rick):  
+[03:11:30] Caller 47 (Rick):  
 Yes. So if there's anybody out there listening that, you know, might spot this child-
 
 [03:11:36] Art Bell:  
 Call the police.
 
-[03:11:37] Caller 40 (Rick):  
+[03:11:37] Caller 47 (Rick):  
 Oh, immediately.
 
 [03:11:40] Art Bell:  
 What is the speculation now in Reno, or are they just holding off from any speculation? Do they seem to feel that she wandered off?
 
-[03:11:50] Caller 40 (Rick):  
+[03:11:50] Caller 47 (Rick):  
 As of now, they're still holding off on any determination on if somebody grabbed her or she just walked off.
 
 [03:11:58] Art Bell:  
 Were there any signs at all of entry? Or in other words, you could kind of, it seems to me, look at the scene and determine if there was an adult there, or you might be able to- whether a door was ajar or, you know, anything like that.
 
-[03:12:14] Caller 40 (Rick):  
+[03:12:14] Caller 47 (Rick):  
 Well, as far as I know, they haven't released any information like that, and I'm pretty sure if they had any leads like that to go on, they would be, you know, pursuing them right now.
 
 [03:12:25] Art Bell:  
 I'll bet you a lot of parents are holding their kids close in Reno today.
 
-[03:12:28] Caller 40 (Rick):  
+[03:12:28] Caller 47 (Rick):  
 Yeah, and what's spooky is, as your previous caller said on Monica DaSilva, this sure is a-
 
 [03:12:34] Art Bell:  
 Reminiscent?
 
-[03:12:35] Caller 40 (Rick):  
+[03:12:35] Caller 47 (Rick):  
 Yeah, and it's awful close to the same thing. So it's going to really make people start wondering around here.
 
 [03:12:42] Art Bell:  
 Well, I wish you all luck at daylight in Reno.
 
-[03:12:45] Caller 40 (Rick):  
+[03:12:45] Caller 47 (Rick):  
 Yep, we're going to find her, hopefully one way or another.
 
 [03:12:48] Art Bell:  
@@ -4004,67 +4004,67 @@ Thank you, my friend. Huh. Bye-bye. I sincerely wish you all luck. I hope she's 
 
 Wild card line, you're on the air. Good morning.
 
-[03:13:22] Caller 41 (Tad):  
+[03:13:22] Caller 48 (Tad):  
 Oh, hi.
 
 [03:13:23] Art Bell:  
 Hello, hello.
 
-[03:13:23] Caller 41 (Tad):  
+[03:13:23] Caller 48 (Tad):  
 This is Tad in Seattle.
 
 [03:13:24] Art Bell:  
 Yes, Tad.
 
-[03:13:25] Caller 41 (Tad):  
+[03:13:25] Caller 48 (Tad):  
 And on the last news break, I heard some more about the O.J. Simpson thing.
 
 [03:13:30] Art Bell:  
 Yes.
 
-[03:13:31] Caller 41 (Tad):  
+[03:13:31] Caller 48 (Tad):  
 And I heard something. I wasn't paying close attention until I heard something about the murder weapon being found in Chicago in a field that someone had seen him near.
 
 [03:13:45] Art Bell:  
 Boy.
 
-[03:13:46] Caller 41 (Tad):  
+[03:13:46] Caller 48 (Tad):  
 And-
 
 [03:13:47] Art Bell:  
 Is there any part of this that there wasn't a witness for?
 
-[03:13:51] Caller 41 (Tad):  
+[03:13:51] Caller 48 (Tad):  
 Yeah, you know, and-
 
 [03:13:52] Art Bell:  
 They're beginning every single little step of the way. It's like, blood's here, blood's there, types right. Here we go. Somebody saw the car. Yes, he was there. The dogs were barking at this time. Yes. Oh, boy, it's like they've got this whole thing nailed down if you listen to the press.
 
-[03:14:06] Caller 41 (Tad):  
+[03:14:06] Caller 48 (Tad):  
 Right, and the thing that really gets me is, you know, I'm a big football fan and I'm a fan of O.J. Simpson, and you know, you get the feeling that you know these public personalities. But I'm really starting to think, like, this guy probably did it, and it's hard for me to believe based on the image I've built in my mind.
 
 [03:14:25] Art Bell:  
 Yes, I understand that, and a lot of people just are not accepting it. His persona on television was sort of a gentle giant, you know.
 
-[03:14:33] Caller 41 (Tad):  
+[03:14:33] Caller 48 (Tad):  
 Yeah, and also he doesn't seem like a stupid man at all. He seems very intelligent, and yet you hear about a glove right outside the door.
 
 [03:14:41] Art Bell:  
 Well, if it- if it did occur, let's- for the sake of the conversation, if it did occur, it would have been an absolute crime of passion.
 
-[03:14:48] Caller 41 (Tad):  
+[03:14:48] Caller 48 (Tad):  
 Yeah.
 
 [03:14:49] Art Bell:  
 It would have been maybe a tragic mistake. Maybe he thought he was seeing something that he really wasn't seeing, or maybe he was seeing it. Who knows? Either way, crimes of passion of that sort, I guess, tend to be stupid.
 
-[03:15:03] Caller 41 (Tad):  
+[03:15:03] Caller 48 (Tad):  
 Yeah, I mean, jeez, I mean, with all the evidence, the way it's coming out, you know, it's really, like I say, strange. You know, in the beginning, I was trying to think of- you know, I didn't want to believe it at all that he would do something like that. You know, I was kind of like you. You know, maybe he's being framed, because this is just coming down so, you know, so perfectly to- To corner him. But, you know, if this last piece of information is true, then, jeez, you know, tomorrow might be a big day with this story, too.
 
 [03:15:39] Art Bell:  
 Yeah, it's going to be a big story, not just today, but it's going to be a big story. I mean, imagine the trial.
 
-[03:15:47] Caller 41 (Tad):  
+[03:15:47] Caller 48 (Tad):  
 Yeah.
 
 [03:15:48] Art Bell:  
@@ -4073,19 +4073,19 @@ Imagine-
 [03:15:48] Unknown Speaker 2:  
 It's-
 
-[03:15:49] Caller 41 (Tad):  
+[03:15:49] Caller 48 (Tad):  
 It's- it's incredible. And like the other caller mentioned, you know, the Goldman that was killed was a very fit individual, and, you know, I keep reading that he put up a fierce fight. And I can't imagine too many people, you know, that probably could have killed him other than someone really big and strong like O.J. I mean, because, you know, it was hand to hand. It wasn't like a gun.
 
 [03:16:16] Art Bell:  
 Yeah. Well, I, you know, we've still got to reserve judgment, innocent until proven guilty. But, boy, I'll tell you, it's piling. It's piling up.
 
-[03:16:25] Caller 41 (Tad):  
+[03:16:25] Caller 48 (Tad):  
 Yeah, well, and we- like you've been-
 
 [03:16:28] Art Bell:  
 The only, the only- my only reservation here is, remember, we're hearing all this stuff from the press. Now, it may turn out to be true, but I've been in this business long enough to be cautious, and a lot of it may not be.
 
-[03:16:42] Caller 41 (Tad):  
+[03:16:42] Caller 48 (Tad):  
 Right.
 
 [03:16:43] Art Bell:  
@@ -4097,31 +4097,31 @@ Still, the toll-free line, you're on the air. Hello. Hello there. No, you're not
 
 On the wild card line, you are on the air. Good morning.
 
-[03:17:27] Caller 42 (Charlie):  
+[03:17:27] Caller 49 (Charlie):  
 This is Charlie in California.
 
 [03:17:30] Art Bell:  
 Yes.
 
-[03:17:31] Caller 42 (Charlie):  
+[03:17:31] Caller 49 (Charlie):  
 Speaking of O.J. Simpson, here's- here's the problem that I have in this case. This is not a heat-of-passion homicide. If the evidence is accurate, you're talking about- because I heard on the news just the last hour, you're talking about ski mask found, gloves found. This is a lying-in-wait- a lying-in-wait double homicide.
 
 [03:17:55] Art Bell:  
 That doesn't mean it's not a crime of passion, Charlie. I think you're dead wrong. I think it absolutely- if it is, if it is his crime, then it is going to turn out to be one of passion. I guarantee it.
 
-[03:18:05] Caller 42 (Charlie):  
+[03:18:05] Caller 49 (Charlie):  
 If, if you find your wife in bed with someone, maybe. But if you actually go to a store, get some gloves so no one can, so no one will find your fingerprints. Get the weapon. Get a ski mask. But-
 
 [03:18:18] Art Bell:  
 Charlie, Charlie, Charlie, look. There's no indication- I haven't heard the ski mask business.
 
-[03:18:24] Caller 42 (Charlie):  
+[03:18:24] Caller 49 (Charlie):  
 Well, I did.
 
 [03:18:25] Art Bell:  
 All right. Well, maybe it's true, maybe not. But I- if you were going to plan this out, Charlie, you wouldn't have traces of blood all over the place. You wouldn't have bloody gloves in your residence as evidence, if these reports are true.
 
-[03:18:40] Caller 42 (Charlie):  
+[03:18:40] Caller 49 (Charlie):  
 Well, the criminal might have gotten afraid and so forth and so on. But if he waited outside, that's lying in wait.
 
 But the point being is that under no circumstances will you see them throw special circumstances at O.J. Simpson. The reason being is because O.J. Simpson is a native son of California, and California will not put O.J. Simpson to death under any circumstances. And that's one of the problems that I have with the death penalty, is that there's always that political tinge in it that you really can't get rid of.
@@ -4131,13 +4131,13 @@ California will never put O.J. Simpson to death, even though I consider this to 
 [03:19:27] Art Bell:  
 Charlie, don't you think you really are rushing to judgment here?
 
-[03:19:30] Caller 42 (Charlie):  
+[03:19:30] Caller 49 (Charlie):  
 No, I'm just saying, if the evidence is correct, if he did wait outside with a knife like that, nearly cut someone's head off, killed- murder- viciously murdered two people, and then try to cover it up.
 
 [03:19:43] Art Bell:  
 All I'm saying is that if it was a premeditated crime, Charlie, it was the poorest planned premeditated crime I've ever seen my whole life. There's evidence and witnesses everywhere.
 
-[03:19:54] Caller 42 (Charlie):  
+[03:19:54] Caller 49 (Charlie):  
 Oh, no question about that. But if you get a- if you get- if you get the knife and get the ski mask and get whatever, that's premeditated all day long, and it should- it should carry the death penalty, but it won't because it's political.
 
 Last, let me say, on Jimmy Carter, there's no question. Out of all the former presidents, I believe that Jimmy Carter is the most respected around the world.
@@ -4145,19 +4145,19 @@ Last, let me say, on Jimmy Carter, there's no question. Out of all the former pr
 [03:20:18] Art Bell:  
 And how much- how much respect- how much respect you have for Warren Christopher?
 
-[03:20:23] Caller 42 (Charlie):  
+[03:20:23] Caller 49 (Charlie):  
 Warren Chris- Warren Christopher is a good- is a good man, too. But the point- the point is this. You guys-
 
 [03:20:28] Art Bell:  
 Why is Jimmy Carter having to do his job then?
 
-[03:20:30] Caller 42 (Charlie):  
+[03:20:30] Caller 49 (Charlie):  
 Let me make my point here. You guys- well-
 
 [03:20:32] Art Bell:  
 Now answer that question. Why is Jimmy Carter having to do Christopher's job?
 
-[03:20:35] Caller 42 (Charlie):  
+[03:20:35] Caller 49 (Charlie):  
 Because Jimmy- Jimmy Carter has more rapport with North Korea than- but let me- let me say this. I really- let me say this real fast. Let me say this real fast. I can get it in. I know you- know you- I know you might not let me.
 
 But let me just say that it's amazing you guys can talk about foreign policy being out of control because we're- under Ronald Reagan, if you'll remember, you had a guy named Poindexter and North who ran foreign policy without the president's knowledge, unless Ronald Reagan's a liar, which I assume he's not. And you guys had no problem with that, but why do you have a problem with this?
