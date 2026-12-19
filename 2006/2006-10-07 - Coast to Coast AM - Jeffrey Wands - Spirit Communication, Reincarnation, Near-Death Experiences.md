@@ -32,7 +32,7 @@ Well, all right, it's going to be a fascinating show coming up. Somebody who wro
 Life really is quite a ride, isn't it? An absolute ride. Good morning, good afternoon, good evening, whatever it is, wherever you are, and we cover most of the time zones and most of the situations that might be involved. So I always try and include all the greetings. At any rate, we have an awful lot of lines to answer. A lot of people want to say something or another. So that coming up, open lines, as it were, in a moment. Diana in Jamestown, California says, " Hey, Art, wanted to wish you and your beloved huge congratulations to both! I couldn't help but think about the cycle of life, given the loss of your dearest Ramona and the deeper meaning of you now being an expectant father. With every death, there is a life." Yeah, the cycle of life is really, really something to contemplate, isn't it? Let's do as we said we would do and go to the lines. Wildcard line, you are on the air. Hello.
 
 [00:22:06] Caller 1:  
-Hi, Art. I just wanted to call and congratulate you. And this is a blessing from God. Hi, you have helped so many people, and you've touched so many lives. And you know the way this all happened. There's no coincidences in life, and this was meant to happen. And -
+Hi, Art. I just wanted to call and congratulate you. And this is a blessing from God, honey. You have helped so many people, and you've touched so many lives. And you know the way this all happened. There's no coincidences in life, and this was meant to happen. And -
 
 [00:22:25] Art Bell:  
 Well, I agree. It was meant to happen,
@@ -47,7 +47,7 @@ Thank you.
 God bless you, hon. That's all I can say.
 
 [00:22:33] Art Bell:  
-Thank you very much. Bye bye. Take care. Yeah, the cycle of life. Well, it's true, isn't it? And I've done a lot of thinking about that. So that fast blast and hit me right between the eyes. East of the Rockies, you're on the air. Hi.
+Thank you very much. Bye bye. Take care. Yeah, the cycle of life. Well, it's true, isn't it? And I've done a lot of thinking about that. So that Fast Blast hit me right between the eyes. East of the Rockies, you're on the air. Hi.
 
 [00:22:49] Caller 2:  
 Hi, Art.
