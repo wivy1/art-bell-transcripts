@@ -1865,7 +1865,7 @@ I'm not making this up just to get on TV or to put anyone down. But.
 [02:52:02] Unknown Speaker 2 (recording):  
 You're listening to ABC News.
 
-[02:52:11] KOMO Announcer:  
+[02:52:11] Unknown Speaker 3:  
 1:02 at KOMO AM 1000.
 
 [02:52:13] Linda Kennedy:  

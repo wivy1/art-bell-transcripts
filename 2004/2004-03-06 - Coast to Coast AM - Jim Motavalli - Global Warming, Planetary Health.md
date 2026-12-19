@@ -696,7 +696,7 @@ I would say one good source of it would be the Intergovernmental Panel on Climat
 [01:04:42] Art Bell:  
 Good enough. Hold it right there. We're at the bottom of the hour, and we'll be right back. We're discussing what the climate may do, and what it may do is virtually overnight change.
 
-[01:05:14] Unknown Speaker 1:  
+[01:05:14] Unknown Speaker 1 (recording):  
 Absolutely
 
 [01:05:59] Art Bell:  
@@ -1288,7 +1288,7 @@ And even that is only a very little thing. It's a little thing. It's a start.
 [01:47:14] Art Bell:  
 Well, we we didn't do that. We walked away from Kyoto, and moreover, we're continuing in our in our same ways. Now, that's just the way it is, and it's that way because basically of of politics. Listen, stay where you are. We're at the break point. When we come back, that's where we'll pick up. And no, we're ant- not anti-Bush. I kind of like President Bush, but. But we've got to get underway and get moving on certain things, or else.
 
-[01:47:59] Unknown Speaker 1:  
+[01:47:59] Unknown Speaker 1 (recording):  
 Break
 
 [01:49:19] Ross Mitchell (recording):  
@@ -1552,7 +1552,7 @@ Well, I like to I like to stay optimistic, Art, and see that we're going to evol
 [02:08:59] Art Bell:  
 Indeed. All right. Well, that that's that's way optimistic. No question about it. Stand by. We're at the top of the hour. When we come back, we'll go to the phones. We'll see what all of you have to say. So let's rock.
 
-[02:09:42] Unknown Speaker 2:  
+[02:09:42] Unknown Speaker 2 (recording):  
 Oh, I'm telling you I'm gonna be
 
 [02:11:14] Ross Mitchell (recording):  
