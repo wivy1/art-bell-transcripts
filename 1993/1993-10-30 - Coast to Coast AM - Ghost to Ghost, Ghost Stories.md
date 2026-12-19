@@ -475,10 +475,10 @@ Certainly. Have a good morning.
 All right, that's Salt Lake City with a caution and a well given caution. It was too, I might add, well given caution. You be careful. There are lots of things out there that we don't understand, and I think I think the possibility exists that a Ouija board is just inviting trouble. Line three, you're on the air.
 
 [00:50:27] Caller 8:  
-Hiart, how you doing?
+Hi, Art. How you doing?
 
 [00:50:28] Art Bell:  
-Fine, sir. Welcome to the
+Fine, sir. Welcome to the program.
 
 [00:50:30] Caller 8:  
 Real good show tonight.
@@ -2144,7 +2144,7 @@ All right, let's hear it.
 Here goes. This is just from about ten minutes ago. We'll see how this comes across the network. Here goes.
 
 [02:35:56] Caller 34 (recording):  
-Hold on. I says, Hey, turn on the lights. You know, and he heard the, you know, the way I was saying it, and he turned on the lights, and I had him check the front door and the windows, and there was nobody there. And needless to say, you know, I had like friends stay over.
+Told him, I says, hey, turn on the lights. You know, and he heard the, you know, the way I was saying it, and he turned on the lights, and I had him check the front door and the windows, and there was nobody there. And needless to say, you know, I had like friends stay over.
 
 [02:36:13] Art Bell:  
 I absolutely heard it.

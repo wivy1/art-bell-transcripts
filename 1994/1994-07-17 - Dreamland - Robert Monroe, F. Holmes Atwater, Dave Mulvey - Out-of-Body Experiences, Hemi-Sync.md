@@ -10,7 +10,8 @@ Welcome to Dreamland, a program dedicated to an examination of areas in the huma
 [00:00:45] Art Bell:  
 Good evening, everybody. This should be quite the program. As promised, we will have Robert Monroe of the Monroe Institute here. What an honor that is, Mr. Monroe. Actually, Robert Monroe, just Robert Monroe, coming up next. He'll tell us about the Monroe Institute. Have you ever wondered about travel? Not the type you take on a domestic airline, but the type you might take from your own body. Robert Monroe did. He'll tell you about it coming up. You're listening to Dreamland on the CBC Radio Network. I'm Art Bell.
 
-The Monroe Institute travels from the body. The Monroe Institute was founded by Robert Monroe, a former broadcasting executive who began to undergo spontaneous experiences in 1958 that drastically altered his life. Unpredictably and without willing it, Mr. Monroe found himself leaving his physical body via a second body to explore locales unbounded by conventional concepts of time and space. He has documented these experiences in Journeys Out of the Body, a Doubleday book in 1971, published in eight languages worldwide, and in Far Journeys, Doubleday 1985.
+[00:01:30] Art Bell:  
+Well, good evening, everybody. The Monroe Institute travels from the body. The Monroe Institute was founded by Robert Monroe, a former broadcasting executive who began to undergo spontaneous experiences in 1958 that drastically altered his life. Unpredictably and without willing it, Mr. Monroe found himself leaving his physical body via a second body to explore locales unbounded by conventional concepts of time and space. He has documented these experiences in Journeys Out of the Body, a Doubleday book in 1971, published in eight languages worldwide, and in Far Journeys, Doubleday 1985.
 
 The Monroe Institute had its origins in the research and development division of Interstate Industries Incorporated, which began investigating methods and techniques of accelerated learning in the late 1950s. That investigation led to some remarkable discoveries that dealt with the very nature of human consciousness. As a result, the basis of the research effort was expanded considerably. In 1971, the institute was created to supplement that research effort.
 
@@ -420,7 +421,8 @@ Yes, there are. That's a really good question, and because we want to be practic
 [00:42:27] Art Bell:  
 So in other words, there is help for there's certainly help for individuals. Is it in the area of? Well, I'll tell you what. We're at the bottom of the hour. Let's hold up just a moment. We'll come right back to you. And this, of course, is Dreamland on the CBC Radio Network. Journeys out of the body. We're discussing them, and what practical implications knowledge of these things might have for all of us. We'll be back.
 
-Welcome back. I am Art Bell. We're interviewing Robert Monroe of the Monroe Institute and Company, most recently F. Holmes Atwater, who heads the research division at the Monroe Institute. And back now to the group. Hello there.
+[00:42:58] Art Bell:  
+Everybody, welcome back. I am Art Bell. We're interviewing Robert Monroe of the Monroe Institute and Company, most recently F. Holmes Atwater, who heads the research division at the Monroe Institute. And back now to the group. Hello there.
 
 [00:43:16] Dave Mulvey:  
 Hello.

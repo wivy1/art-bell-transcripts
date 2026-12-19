@@ -1182,7 +1182,7 @@ See, you're right in there with that group, pretty much.
 Yeah, you caught me.
 
 [01:35:30] Art Bell:  
-Most would say no. I am prepared for the other side. Let the Lord take me now, and I know what awaits me. And off we go. I don't want to live in no machine.
+Most would say, "No. I am prepared for the other side. Let the Lord take me now, and I know what awaits me. And off we go. I don't want to live in no machine."
 
 [01:35:42] Charles Seife:  
 I wish I had that certainty. Actually, there's a comfort. There's a comfort knowing what's beyond death, and uncertainty is uncomfortable often. And atheism is often uncomfortable in that sense.

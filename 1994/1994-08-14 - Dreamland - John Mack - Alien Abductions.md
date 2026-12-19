@@ -39,7 +39,7 @@ But they're not necessarily real in the literal physical terms. For example, nob
 So again, it has something to do with reproduction, obviously. All right, so -
 
 [00:07:23] John Mack:  
-That's one thing, but that's not the whole story. Is that, that another very powerful part - and this is - there's a fair amount of controversy about this. Another powerful part has to do with what might be called ecological messages: That a message comes through to the humans that you are - you humans are treating the earth as if you owned it, as, as if it was here just for you to destroy, to exploit, to - as a kind of giant marketplace to be consumed, disposed of, and for the the purpose of this one species that has developed the technology to of agriculture and of city building and of mining and basically the the power to to remove the surface of the earth and its resources and and destroy the Earth as a living system. And over and over and over again the communication comes to us from these beings and and it's powerfully felt by the abductees: "This can't go on." In other words, "This is not yours to do this with."
+That's one thing, but that's not the whole story. Is that, that another very powerful part - and this is - there's a fair amount of controversy about this. Another powerful part has to do with what might be called ecological messages. In other words, that a message comes through to the humans that you are - you humans are treating the earth as if you owned it, as, as if it was here just for you to destroy, to exploit, to - as a kind of giant marketplace to be consumed, disposed of, and for the the purpose of this one species that has developed the technology to of agriculture and of city building and of mining and basically the the power to to remove the surface of the earth and its resources and and destroy the Earth as a living system. And over and over and over again the communication comes to us from these beings and and it's powerfully felt by the abductees: "This can't go on." In other words, "This is not yours to do this with."
 
 [00:08:46] Art Bell:  
 Now, do you get, do you get the sense, Doctor, they are saying this to us as our creators or simply as concerned beings?
@@ -805,7 +805,7 @@ She's still having bad dreams. She calls it bad dream. She's still having visita
 All right. I thank you. What kind of advice do you offer somebody like that, doctor?
 
 [01:16:29] John Mack:  
-Well, don't know his community. What community?
+Well, again, I don't know his community. What community are you in?
 
 [01:16:33] Art Bell:  
 I'm sorry, he's in San Jose. He's gone now, San Jose.
@@ -816,7 +816,7 @@ Well, I mean, again, it depends. I don't know in San Jose who the pediatricians 
 I, I had an experience in Cambridge where I, there was a child psychiatrist I, you know, referred a three-year-old boy to who was having abduction experiences, and you know, I wanted him to be open and to take it seriously, and this, and he examined this little boy and concluded that he was a healthy little boy except for these experiences, but because he had no place in his worldview for such, such a matter, he proceeded to grill the family about other kinds of, you know, trauma, abuse within the family, and it really upset the family. You know, I hope we're getting to the time when we can accept this, even though we don't understand it and it's mysterious and it's not supposed to be. At least accept it for what it is, and not try to continuously, you know, disturb people by trying to make it something else.
 
 [01:17:53] Art Bell:  
-Sure. Force it to be something else. I guess it's our inclination to do that in a way. On the toll-free line, you're on the air with Doctor John Mack. Hi.
+Sure. Force it to be something else. I guess it's our inclination to do that because it frightens us in a way. On the toll-free line, you're on the air with Doctor John Mack. Hi.
 
 [01:18:03] Caller 14 (Jim):  
 Hi, Art. This is Jim in St. Louis.
