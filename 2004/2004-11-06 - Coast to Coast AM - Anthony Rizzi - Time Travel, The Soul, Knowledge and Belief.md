@@ -125,7 +125,7 @@ Are you a representative?
 No, I am not.
 
 [00:27:52] Art Bell:  
-No, you're just a horror fan.
+No, you're not. You're just a horror fan.
 
 [00:27:54] Caller 3:  
 I want to see this happen.
