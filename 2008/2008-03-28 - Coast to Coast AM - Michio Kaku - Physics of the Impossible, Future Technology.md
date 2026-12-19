@@ -1264,7 +1264,10 @@ A good fraction of the hissing sound. Another large fraction comes from Jupiter.
 Well, I've not had that experience, but I understand what you're saying. What I have been able to discern is 50 megahertz, 6-meter amateur band. You do a lot of listening there, Professor, waiting for an opening. You know, an E-skip opening or something. But every now and then, you'll just you'll hear this sudden rise in background levels. I mean, 10 or even 15 dB rise, and then all of a sudden, you'll get the news that there's just been a big solar flare. But you heard it first. We'll be right back.
 
 [01:56:36] Art Bell:  
-Here I am. Good morning, everybody. We're about to open up the lines. So if you have a question for Professor Kaku, that's what we're here for. It's quite a night, and ladies and gentlemen, it's quite a book: Physics of the Impossible. And it's I don't know about to be number 12 on the bestseller list nationally, and it doesn't surprise me. Although Dr. Kaku frequently does. We'll be right back. Professor, I see you have a chapter on extraterrestrials and UFOs.
+Here I am. Good morning, everybody. We're about to open up the lines. So if you have a question for Professor Kaku, that's what we're here for. It's quite a night, and ladies and gentlemen, it's quite a book: Physics of the Impossible. And it's I don't know about to be number 12 on the bestseller list nationally, and it doesn't surprise me. Although Dr. Kaku frequently does. We'll be right back.
+
+[01:57:03] Art Bell:  
+Professor, I see you have a chapter on extraterrestrials and UFOs.
 
 [01:57:08] Michio Kaku:  
 I sure do.

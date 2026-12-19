@@ -193,10 +193,10 @@ Oh well, all right, sir. You send me that email, and good luck with your compute
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:21:24] Art Bell:  
-That kind of music’ll get your blood moving. Good morning, everybody. If your blood isn't moving, just go out and look at the night sky. That's one big full moon. It's just about guaranteed entertainment. We'll get right back here. I wonder if any of you saw the Google map, the satellite map of Magnolia Park, Florida. It showed what looked like a mothership hovering above 39th Street in the town. I mean, it was quite remarkable, and it went around the internet. I know some of you have seen it. Nobody in that area reported anything, but the experts say it could have been perhaps no higher than 20,000 feet, and this thing was gigantic, absolutely gigantic. So, was there something really there? Was there something that the camera saw and the people didn't, or what? Whatever it was, it certainly was weird. West of the Rockies, you're on the air. Hello.
+That kind of music’ll get your blood moving. Good morning, everybody. If your blood isn't moving, just go out and look at the night sky. That's one big full moon. It's just about guaranteed entertainment. We'll get right back here. I wonder if any of you saw the Google map, the satellite map of Magnolia Park, Florida. It showed what looked like a mothership hovering above 39th Street in the town. I mean, it was quite remarkable, and it went around the internet. I know some of you have seen it. Nobody in that area reported anything, but the experts say it could have been perhaps no higher than 20,000 feet, and this thing was gigantic, absolutely gigantic. So, was there something really there? Was there something that the camera saw and the people didn't, or what? Whatever it was, it certainly was weird. West of the Rockies, you're on the air.
 
-[00:22:39] Caller 3 (Marie):  
-Hi, Art.
+[00:22:38] Caller 3 (Marie):  
+Hello. Hi, Art.
 
 [00:22:40] Art Bell:  
 Hi.
