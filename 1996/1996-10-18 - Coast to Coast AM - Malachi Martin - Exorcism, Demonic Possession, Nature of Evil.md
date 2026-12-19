@@ -2092,7 +2092,13 @@ And it seemed as though I was saved, but I've had nothing but bad luck since thi
 Well, if you have dabbled in the Ouija board seriously, and if you have dabbled in any, it's occult. There's no doubt about that. You're dealing with occult forces. Then you may have some attachments to you that you don't like, spiritual attachments in your spirit, and you want to get rid of them.
 
 [03:39:03] Caller 8:  
-Yes, and you want to get a good priest who can get rid of them for you. It's very hard to get rid of them yourself, but a good priest can do that. I am not a. I'm not a Catholic, or
+Yes.
+
+[03:39:03] Malachi Martin:  
+And you want to get a good priest who can get rid of them for you. It's very hard to get rid of them yourself, but a good priest can do that.
+
+[03:39:15] Caller 8:  
+I am not a. I'm not a Catholic, or
 
 [03:39:20] Malachi Martin:  
 That doesn't matter.

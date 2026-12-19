@@ -204,7 +204,7 @@ Oh, I don't know, 20 feet.
 Yeah.
 
 [00:08:04] Art Bell:  
-Whew! So that's close. That's, that's a close encounter, all right. Then the movie, Travis, shows you getting out of the truck. Is that
+Whew! So that's close. That's, that's a close encounter, all right. Then the movie, Travis, shows you getting out of the truck. Is that right?
 
 [00:08:14] Travis Walton:  
 Yeah, I was thinking that this thing was just going to zip off and be gone.

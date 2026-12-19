@@ -204,7 +204,7 @@ You know, it was a time flash. I mean, you were in a time flash. They occur, and
 Yeah. Either way, it scared the heck out of all of us.
 
 [00:19:20] Art Bell:  
-What do you think that means? What do you think that means about death? I mean, you know, because you experienced it, so many others. You were actually part of it for a minute. I mean, it's like either time caught up with you or you went back in time. I have no way of knowing what you know, but you were part of it. So what does that say about the nature of death? That we don't really exactly die. That events never really are done with. That they just keep repeating themselves again and again.
+What do you think that means? What do you think that means about death? I mean, you know, because you experienced it, so have many others. You were actually part of it for a minute. I mean, it's like either time caught up with you or you went back in time. I have no way of knowing what you know, but you were part of it. So what does that say about the nature of death? That we don't really exactly die. That events never really are done with. That they just keep repeating themselves again and again.
 
 [00:19:51] Caller 3:  
 Yeah, that's the only thing I can think of is what the shaman said. Also, we talked to him. Also, he took you know a couple of tomahawks that we found.
@@ -581,7 +581,7 @@ And I'm calling to tell you about an incident that happened when I was a teenage
 Sure.
 
 [00:36:20] Caller 7 (Chris):  
-Up in the mountains, and we got up there that year for her to teach. There was no place for her to rent, but this big old house on a small farm was a big, long horse barn, and this was a very strange house. I guess it had been used as a hotel at one time, and so it had lots and lots of little rooms in it upstairs. And my brother slept downstairs in one room, my mother in another room, and all cats and dogs stayed down there. But I chose to stay on the second floor, in a little room next to a stairway that went up to a catwalk on top of the house square. And I had a window in my tiny bedroom on that side of the house.
+Up in the mountains. And when we got up there that year for her to teach, there was no place for her to rent, but this big old house on a small farm was a big, long horse barn, and this was a very strange house. I guess it had been used as a hotel at one time, and so it had lots and lots of little rooms in it upstairs. And my brother slept downstairs in one room, my mother in another room, and all cats and dogs stayed down there. But I chose to stay on the second floor, in a little room next to a stairway that went up to a catwalk on top of the house square. And I had a window in my tiny bedroom on that side of the house.
 
 And one night it was real bright moonlight, and I took a chance to walk up on the catwalk to see - you know - it was so beautiful out in the valley and around. And then I went back down and stepped into my bedroom and lay down on my bed. The moonlight was shining in real strong through my window underneath it. And
 
@@ -981,7 +981,7 @@ Right. Yeah. Within that home, there were odd things that would happen. Sometime
 Were you a pretty hyperactive teenage girl?
 
 [00:57:00] Caller 12:  
-No, actually, I was very calm.
+Hyperactive? No, actually, I was very calm.
 
 [00:57:03] Art Bell:  
 Well, I mean, inner emotions boiling. Yeah,
@@ -1269,7 +1269,7 @@ It just assures me that she's somewhere on the other side waiting for us. Look, 
 There is no question about it, sir. I thank you for the story, and there is no question about it. How many of those do you have to hear before you begin to conclude that this is real? That this life is not the end. We don't know what lays on the other side. There's no way to know that, but there's something. It's not a complete ending. It's not a great blank. It's not a dead end street. There's something that goes on after this life, and how many of those stories do you have to hear before you begin to understand it is true? East of the Rockies, you're on the air. Hi.
 
 [01:07:26] Caller 15:  
-Hello, Art. Hi. This one is. I've heard all the heard about the ghost tracks all through my life, and I've never been out there. I've heard you know several people that go out there. My daughter and her boyfriend they went out there about oh.
+Hello, Art. Hi. This one is. I've heard all the heard about the ghost tracks all through my life, and I've never been out there. I've heard you know several people that go out there. My daughter and her boyfriend they went out there about, oh, I don't...
 
 [01:07:39] Art Bell:  
 Wait a minute. Where is out there, and what are ghost tracks?
@@ -1792,7 +1792,10 @@ Do you ask? Do you ask about? I understand. Do you ask about Daggett ever?
 Well, now it's funny. I asked her tonight and.
 
 [01:37:54] Art Bell:  
-Well, listen. We're not going to have time. I'm at a break point. That's a hell of a story though, sir, and I appreciate it. Daggett in the chair. No thank you.
+Well, listen. We're not going to have time. I'm at a break point. That's a hell of a story though, sir, and I appreciate it. Daggett in the chair.
+
+[01:38:00] Caller 19 (Ron):  
+No, thank you.
 
 [01:38:14] Art Bell:  
 Back.

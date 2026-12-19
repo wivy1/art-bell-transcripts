@@ -605,7 +605,7 @@ Well, why don't we move on to some on the JFK assassination, Lee Harvey Oswald? 
 Oh, I would indeed.
 
 [00:36:36] David John Oates:  
-And then after that, what I'd like to do is have a look at children, because one of the fascinating things I've discovered is that children are speaking backwards before they do forwards, and language actually begins in reverse before forward language.
+And then after that, what I'd like to do is have a look at children, because one of the fascinating things I've discovered is that children are speaking backwards before they do forwards, and language actually begins in reverse before forward language begins.
 
 [00:36:52] Art Bell:  
 No kidding.
@@ -1604,16 +1604,16 @@ And
 I I was just wondering. I've read it. You did say that you read it.
 
 [01:46:21] Art Bell:  
-No, I didn't. I thought you said you. No, I said that I saw the interview on sixty minutes. Oh,
+No, I didn't.
 
-[01:46:29] Caller 2:  
-Okay. And I beg
+[01:46:22] Caller 2:  
+I thought you said you did.
 
-[01:46:30] Art Bell:  
-Your
+[01:46:24] Art Bell:  
+No, I said that I saw the interview on sixty minutes.
 
-[01:46:30] Caller 2:  
-Pardon. I'm sorry. I I but you did interview. I'm just wondering what sort of man is he? I mean,
+[01:46:28] Caller 2:  
+Oh, okay. And I beg your pardon. I'm sorry. I I but you did interview. I'm just wondering what sort of man is he? I mean,
 
 [01:46:38] Art Bell:  
 That's that's why I did the interview, sir.
@@ -1667,7 +1667,19 @@ But
 You see, the point I was getting at is that if a person has such a character defect, like like this, you know, being a psychopath.
 
 [01:52:38] Art Bell:  
-Well, but reverse, no, no, no, reverse speech. According to everything I just heard in the prior two hours, would reveal that because it comes not from the conscious, but from the subconscious. Okay. So even the the congenital liar has has no no sway over what he says in reverse.
+Well, but reverse...
+
+[01:52:39] Caller 3 (Bennett):  
+No, no, no.
+
+[01:52:40] Art Bell:  
+Reverse speech, according to everything I just heard in the prior two hours, would reveal that because it comes not from the conscious, but from the subconscious.
+
+[01:52:49] Caller 3 (Bennett):  
+Okay.
+
+[01:52:50] Art Bell:  
+So even the the congenital liar has has no no sway over what he says in reverse.
 
 [01:52:58] Caller 3 (Bennett):  
 Okay, I had tried to catch almost all of the program, and I you know I may well have missed a few minutes here than there. Yeah. So I wasn't a hundred percent sure.
