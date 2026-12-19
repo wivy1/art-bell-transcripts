@@ -1683,10 +1683,10 @@ Oh, definitely, definitely, because you've let go of of a lot of the things that
 All of this sounds so nice, but I mean, what about football, beer, and sex?
 
 [01:49:16] Albert Taylor:  
-Well, see, that's that's a judgment call that they don't care about any of that stuff on the other side. Well, you know, I'm a member of the International Association of Near Well,
+Well, see, that's that's a judgment call that they don't care about any of that stuff on the other side. Well, you know, I'm a member of the International Association of Near-Death—
 
 [01:49:24] Art Bell:  
-Then why would they call it heaven?
+Well, then why would they call it heaven?
 
 [01:49:26] Albert Taylor:  
 Well, wait a minute, first. Okay, okay, let me back up. Okay, first of all, this is why I don't believe in hell, and this is may may sound comical, but it's truly it really hits home for me. My aunt, when she was alive, I would say she was the black sheep of the family. She was the one that always ruined weddings. She was the one that always ruined funerals. Even she was the one.

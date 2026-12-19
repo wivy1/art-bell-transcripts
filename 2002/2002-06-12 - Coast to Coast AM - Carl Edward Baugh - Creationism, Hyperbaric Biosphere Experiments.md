@@ -1865,7 +1865,7 @@ I have discovered and directed the excavation of eleven dinosaurs at one site, o
 Right.
 
 [02:43:57] Carl Edward Baugh:  
-When when we get to the rib proportion to the body, if we have enough of the fossil remaining, the rib section containing, of course, the lungs. Rib section is considerably small in relation to that of mammals. Oh. So we know that the lung capacity was quite small. In fact, paleontology admits now in the technical footnotes that dinosaurs did have small
+When when we get to the rib proportion to the body, if we have enough of the fossil remaining, the rib section containing, of course, the lungs. Rib section is considerably small in relation to that of mammals. Oh. So we know that the lung capacity was quite small. In fact, paleontology admits now in the technical footnotes that dinosaurs did have small lungs.
 
 [02:44:22] Caller 15 (Matthew):  
 And pre-flood, you were talking about the oxygen concentration on Earth. Yes. Would that be high enough to actually poison us?
