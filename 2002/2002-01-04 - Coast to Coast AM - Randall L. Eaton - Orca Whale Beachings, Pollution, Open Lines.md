@@ -1192,7 +1192,7 @@ I've been New Mexico.
 New Mexico. Oh, Harry Potter book burning territory.
 
 [01:41:24] Caller 16:  
-Yeah, it is, and I've heard quite a bit about it. I've got me a CC, and I listen to your program often on.
+Yeah, it is, and I've heard quite a bit about it. I've got me a CC, and I listen to your program off and on.
 
 [01:41:31] Art Bell:  
 Mm-hmm. Good radio.
@@ -1285,7 +1285,7 @@ Well, I don't buy that last part. But then again, if you really were MIB, you wo
 Hi. Hi. I'm from Tennessee. My name is Mary. I've called you before.
 
 [01:44:15] Art Bell:  
-Mary.
+Hi, Mary.
 
 [01:44:15] Caller 17 (Mary):  
 Hi, if I was the devil, I think I would work on children and families, trying to split them up and confuse them, and I would also work on segregating the country, or every country.
