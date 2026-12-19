@@ -2399,10 +2399,16 @@ Oh, up around Moriarty.
 Edgewood, actually.
 
 [03:06:28] Caller 19 (Tim):  
-Edgewood. Okay. It's interesting. There's a lot of people starting to find this state. For me, it's a an old family type thing. I go back many generations in New Mexico, and I feel kind of indigenous in a way too.
+Edgewood. Okay. It's interesting. There's a lot of people starting to find this state.
+
+[03:06:33] Robert Ghost Wolf:  
+For me, it's a an old family type thing. I go back many generations in New Mexico, and I feel kind of indigenous in a way too.
 
 [03:06:43] Art Bell:  
-I call it Edge World. I just joke about. That's a good word.
+I call it Edge World. I just joke about.
+
+[03:06:45] Robert Ghost Wolf:  
+That's a good word.
 
 [03:06:46] Caller 19 (Tim):  
 Yeah, it is. It's way up there if you get up on Sandia.
