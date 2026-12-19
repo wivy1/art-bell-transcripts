@@ -393,7 +393,7 @@ What kind of campaigning are you doing up there now? Are you door to door? Are y
 Everything. Everything. What they call retail politics, which is shaking hands and meeting people on the street, talking before groups that invite us to speak, being a participant in some of the candidate forums. We spoke with before the college convention that was 1,500 high school students and college students from across this country, and all the candidates spoke. I was the only candidate that got a standing ovation. I think that especially the younger people are hungry for truth and sincerity, which is what my promise to the American people is. I want to be the candidate I would want representing me, which is someone who doesn't have all the right answers, but when they open their mouth, I know they're telling the truth, and that's what we're lacking in Washington.
 
 [00:46:31] Art Bell:  
-Believe it's possible in the year 2000, the next election coming up, for anybody to be elected who does not lie?
+Doctor, do you believe it's possible in the year 2000, the next election coming up, for anybody to be elected who does not lie?
 
 [00:46:42] Heather Anne Harder:  
 Yes, I think every day it becomes more so, and especially if you add to that the vice presidency as well as the presidency. I think people are sick and tired of the Hollywood spin, the the manipulation, and the games that are played politically. I think people are craving someone who tells the truth, who lives in integrity. You know, I say, and it causes a big laugh because I'm the only candidate that's doing my own research, writing my own words, and actually believing what I say. And without without hesitation, all the media and the audience laugh because they know the game that goes on in the political arena, where you know candidates don't even know what they're saying till they're often open their mouths to repeat the words have been written for them. In fact, Herbert Hoover in 1929 was the last president that wrote his own speeches.
@@ -410,7 +410,7 @@ Point number two. The amount of money necessary to get a debate is really small.
 You know, Stephen, it's my understanding. Forget the presidency for a second. That even down here at the grassroots level, women in America, I believe it is true, only earn seventy-five percent of what men earn for the same jobs, all across the nation, coast to coast. They make make that much less than men.
 
 [00:49:00] Stephen Bassett:  
-Well, certainly that's that. There's a money issue there that any woman could relate to, but more importantly, one of the reasons why, one of the things that will prevent the 21st century from repeating the worst of the 20th century is that the worldview that women hold, which I am free to admit, not not unashamed to admit, is different from men. It is clearly different from men on many levels. That worldview is got to get into the political marketplace way, meaning near fifty percent or more of the major legislatures as well as corporate power. If we do not get their worldview into the game, we are going to repeat the paradigm of the last century, and the price is going to be awful. And the sooner we get this done, the better. So there are actually many levels to Dr. Harder's campaign and its implications to the nation. And the more I look into it, the more impressed I will.
+Well, certainly that's that. There's a money issue there that any woman could relate to, but more importantly, one of the reasons why, one of the things that will prevent the 21st century from repeating the worst of the 20th century is that the worldview that women hold, which I am free to admit, not not unashamed to admit, is different from men. It is clearly different from men on many levels. That worldview is got to get into the political marketplace in a major way, meaning near fifty percent or more of the major legislatures as well as corporate power. If we do not get their worldview into the game, we are going to repeat the paradigm of the last century, and the price is going to be awful. And the sooner we get this done, the better. So there are actually many levels to Dr. Harder's campaign and its implications to the nation. And the more I look into it, the more impressed I will.
 
 [00:49:56] Art Bell:  
 Okay, well, let's ask her about this, Dr. Harder. In what way do you think a woman's worldview differs from that of a man?
@@ -481,7 +481,10 @@ Good morning, Peter. Good morning, Stephen.
 Well, here we are, gentlemen, and it's Disclosure 2000. It was Disclosure 99. That didn't happen, and we're all still waiting. And I guess we want to engender some kind of conversation if we can about what we think and when we think and so forth. Well,
 
 [00:56:08] Stephen Bassett:  
-There's much to talk about. Just to bring your eyes back up to speed again, disclosure is formal acknowledgement of the of the extraterrestrial presence. I had predicted it would happen about a year before the primaries. It didn't, and I believe the reason was the president, who needed to be involved and could have significantly affected the willingness of any certain committee chairs to act, was taken out of the game by scandal and an impeachment, and then the political aspirations of his wife. These were major, unprecedented events that affected everything going on in this town, and they were unforeseen. However, we're still in the game, and a lot is going to happen this year. I'd like to throw the ball, if I may, right to Peter, who I think has got some things going on right now and is considering a pretty interesting strategy. Can you talk about the strategy is.
+There's much to talk about. Just to bring your eyes back up to speed again, disclosure is formal acknowledgement of the of the extraterrestrial presence. I had predicted it would happen about a year before the primaries. It didn't, and I believe the reason was the president, who needed to be involved and could have significantly affected the willingness of any certain committee chairs to act, was taken out of the game by scandal and an impeachment, and then the political aspirations of his wife. These were major, unprecedented events that affected everything going on in this town, and they were unforeseen. However, we're still in the game, and a lot is going to happen this year. I'd like to throw the ball, if I may, right to Peter, who I think has got some things going on right now and is considering a pretty interesting strategy. Can you talk about that?
+
+[00:57:00] Peter Gersten:  
+It depends what the strategy is.
 
 [00:57:02] Peter Gersten:  
 But first of all, I want to thank you, Stephen, for the award you just bestowed on the CAUS website. The extra award that's great, and people can can see that award by going to the CAUS website. And there's a link to Steve's website. And I want to commend you, Stephen, also on the get out the questions that you sent me a fax of, which are the UFO ET related questions with follow ups for the national candidates. I think that's an excellent strategy. I think that each of the websites devoted to the UFO phenomena should have those questions on their websites, and the people should download those questions and take them to the town meetings, to the debates, to the caucuses, wherever they go.
@@ -824,7 +827,7 @@ You're listening to the Twin Cities Talk Station, AM 1500 KSTP.
 First-time callers may reach Art Bell in the Kingdom of Nye at 1-775-727-1222. This is Coast to Coast AM with Art Bell.
 
 [01:30:55] Art Bell:  
-It is indeed. Good morning, everybody. We are doing what we call Disclosure two thousand, and I've got a really, really good fax here that I think is something I'll pose to the group in a moment. And the group is composed presently of Stephen Bassett, Peter Gersten, and Richard C. Hoagland. I'm Art Bell. In a moment, we'll get back to it. All right, the following question comes for the whole group from Joe in Bel Air, and it is as follows, Dear Art, the questions are easily answered by McCain and the other candidates, except for Gore. The answer to " Are you aware?" is no. This is the candidate speaking. No, but if it's true, when I'm elected, I'll make sure that I find out the truth. Since I'm outside the loop, as you are, I could not now say whether there's any truth to, and you get the idea. The result of this answer would be to defuse the question, gain audience sympathy, and allow it to be buried for the indefinite future. Gore, on the other hand, has a bigger problem since he should be aware of what's going on, since from the presidency, of course, who knows whether the president knows anything? How would he find out if the truth keepers don't want him to? Any comments?
+It is indeed. Good morning, everybody. We are doing what we call Disclosure two thousand, and I've got a really, really good fax here that I think is something I'll pose to the group in a moment. And the group is composed presently of Stephen Bassett, Peter Gersten, and Richard C. Hoagland. I'm Art Bell. In a moment, we'll get back to it. All right, the following question comes for the whole group from Joe in Bel Air, and it is as follows, Dear Art, the questions are easily answered by McCain and the other candidates, except for Gore. The answer to " Are you aware?" is no. This is the candidate speaking. No, but if it's true, when I'm elected, I'll make sure that I find out the truth. Since I'm outside the loop, as you are, I could not now say whether there's any truth to, and you get the idea. The result of this answer would be to defuse the question, gain audience sympathy, and allow it to be buried for the indefinite future. Gore, on the other hand, has a bigger problem since he should be aware of what's going on, since he's a heartbeat from the presidency, of course, who knows whether the president knows anything? How would he find out if the truth keepers don't want him to? Any comments?
 
 [01:32:26] Stephen Bassett:  
 Oh yeah, some some of these questions are better for some candidates than for others. But whatever the candidate says, it's on record. It's on camera. It's on tape. And now you have a benchmark from which to work. And take the situation regarding Corso. Person doesn't have to wait to become president to read that book and be able to comment on it. So there are plenty of ways to to put them in positions where they have to make legitimate responses.
@@ -1117,7 +1120,7 @@ Oh,
 Which is actually day before yesterday, the 26th, coming out of a meeting between JPL types and Lockheed Martin types over the weekend,
 
 [01:56:19] Art Bell:  
-What were they meeting about?
+What were they meeting about over the weekend?
 
 [01:56:20] Richard C. Hoagland:  
 Mars Polar Lander. What happened? As you know,
@@ -1293,7 +1296,7 @@ There you are.
 Far away, exactly. But UHF or maybe sunspot and flare activity.
 
 [02:04:27] Art Bell:  
-It's a little more rare, but yes, it does
+It's a little more rare, but yes, it does occur.
 
 [02:04:30] Richard C. Hoagland:  
 Yep. So the idea that UHF goes strictly line of sight to the horizon and that's it-

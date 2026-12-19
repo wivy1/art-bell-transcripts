@@ -370,7 +370,10 @@ I am way on the fringe. So far on the fringe that you're getting booted.
 Oh.
 
 [00:34:06] Art Bell:  
-Oh, thank you. But look here; these lines have meaning. If you don't have a superpower, do not call that number, and you can't sneak your way into it. And that's what he was trying to do. I'm not gonna. I'm not gonna allow it. There are rules. This is one of them. Do not call that number. Area code 575-208-7787. Unless you have a superpower of some kind, I'm going to give it again. If you have a superpower, and only if you have a superpower, would you call area code 575-208-7787? Anybody else, you know, you better do your talking when you get on the line. First time callers, area code 775-285-5800. That means if you have never called the show before, you're eligible to call that line once. So make it good. Area code 775-285-5800. Okay, let's go to I don't know Kirkwood, something or another. Hello there.
+Oh, thank you. But look here; these lines have meaning. If you don't have a superpower, do not call that number, and you can't sneak your way into it. And that's what he was trying to do. I'm not gonna. I'm not gonna allow it. There are rules. This is one of them. Do not call that number. Area code 575-208-7787. Unless you have a superpower of some kind, I'm going to give it again. If you have a superpower, and only if you have a superpower, would you call area code 575-208-7787? Anybody else, you know, you better do your talking when you get on the line. First time callers, area code 775-285-5800. That means if you have never called the show before, you're eligible to call that line once. So make it good. Area code 775-285-5800.
+
+[00:35:17] Art Bell:  
+Okay, let's go to I don't know Kirkwood, something or another. Hello there.
 
 [00:35:24] Caller 8 (Jeff):  
 Hello, this is actually it's Jeff from Ferguson, Missouri.
@@ -754,7 +757,10 @@ Right.
 Small stuff like that.
 
 [00:53:57] Art Bell:  
-No, got it. Good stuff, actually, and off a regular line at that. Not even the special powers line. Precognitive dreams are pretty neat if you can have them again and again. Or would it be neat? You know, most of these things that we say would be cool might not be cool in real life. I don't like the guy with the enhanced hearing. It would be good, but it would also be a horrible burden. Let's go to Skype and Mikhail. Is that correct? Hello on Skype, Mikhail. Michael.
+No, got it. Good stuff, actually, and off a regular line at that. Not even the special powers line. Precognitive dreams are pretty neat if you can have them again and again. Or would it be neat? You know, most of these things that we say would be cool might not be cool in real life. I don't like the guy with the enhanced hearing. It would be good, but it would also be a horrible burden.
+
+[00:54:25] Art Bell:  
+Let's go to Skype and Mikhail. Is that correct? Hello on Skype, Mikhail. Michael.
 
 [00:54:35] Caller 14 (Mikhail):  
 Hello.
@@ -820,7 +826,10 @@ Yes, that's right.
 So that that my point is is as we project in our culture forward into the future, we can see how we will become more involved technologically, and the computers, in fact, will become as evolving along with us. Whatever the endpoint is, there's one thing that will become absolutely critical to an advanced society, and that is energy.
 
 [00:57:17] Art Bell:  
-All right. Well, here's what I'll say, and anybody can come along and add to this or subtract from it if you want. And the wrongness of what I'm about to say. Oh, gee, I have an attachment to my phone. I don't want to say I love. Well, I do kind of love my phone. It's not that kind of love, you know, but it is-it's more than just like. I wonder how many of you would admit that? I use it for everything, virtually everything. So, love is a pretty strong word, but it's pretty close. It gives me almost everything. You hear my wife over there screaming? No, not that. But I, you know, I have a very strong attachment to my phone. How many people would admit that? Do you think? Let's go to our first time caller line. You are on the air. Hello.
+All right. Well, here's what I'll say, and anybody can come along and add to this or subtract from it if you want. And the wrongness of what I'm about to say. Oh, gee, I have an attachment to my phone. I don't want to say I love. Well, I do kind of love my phone. It's not that kind of love, you know, but it is-it's more than just like. I wonder how many of you would admit that? I use it for everything, virtually everything. So, love is a pretty strong word, but it's pretty close. It gives me almost everything. You hear my wife over there screaming? No, not that. But I, you know, I have a very strong attachment to my phone. How many people would admit that, do you think?
+
+[00:58:22] Art Bell:  
+Let's go to our first time caller line. You are on the air. Hello.
 
 [00:58:29] Caller 15:  
 Hi! How are you?
@@ -940,7 +949,10 @@ Pretty cool. Well, listen, cruise carefully in Bloomington.
 Have a great night.
 
 [01:01:38] Art Bell:  
-All right, you too. First time caller. Yeah, if you're listening to a radio station, I've been meaning to say this for a while now. Please give them a plug. We've got a lot of affiliates coming. A lot of affiliates coming online shortly. Big cities. Should I name drop a little? Well, like Phoenix, like L.A. I really can't. Shouldn't say more, but it's going pretty crazy. This is really fun. You know, really fun. Hello there, outside the country somewhere. Artie, you're on the air.
+All right, you too. First time caller. Yeah, if you're listening to a radio station, I've been meaning to say this for a while now. Please give them a plug. We've got a lot of affiliates coming. A lot of affiliates coming online shortly. Big cities. Should I name drop a little? Well, like Phoenix, like L.A. I really can't. Shouldn't say more, but it's going pretty crazy. This is really fun. You know, really fun.
+
+[01:02:13] Art Bell:  
+Hello there, outside the country somewhere. Artie, you're on the air.
 
 [01:02:17] Caller 16 (Artie):  
 Good morning, Art.
@@ -1036,7 +1048,10 @@ Never.
 We've never spoken, sir. But I've certainly, I've listened to you. I love radio, and I love listening to you.
 
 [01:04:33] Art Bell:  
-All right. Well, listen. Thank you so much for the call. I really do. All the way from Scotland. That is so cool. I love the fact that we can just go around the world, even if some of the accents are indiscernible to me. We've done it again. I'm sorry. Skype has stopped working. It says a problem caused program to stop working correctly. Windows will close the program and notify you if a solution is available. Well, what's happened is we're going to go ahead and close the program. I'm very sorry, those of you who were waiting. It'll work. I can reopen the program. What happens is that I don't think that Skype was made for talk show people. In other words, when you get forty or fifty people calling in at one time, it just sort of goes, "Okay, I give up." It's done this on virtually every open lines show that I've done, at some point or another. It just throws up its Skype hands and says, "This is not possible." Closing, and that's that. All right. Hello there. You are on the air from, I believe, Virginia.
+All right. Well, listen. Thank you so much for the call. I really do. All the way from Scotland. That is so cool. I love the fact that we can just go around the world, even if some of the accents are indiscernible to me. We've done it again. I'm sorry. Skype has stopped working. It says a problem caused program to stop working correctly. Windows will close the program and notify you if a solution is available. Well, what's happened is we're going to go ahead and close the program. I'm very sorry, those of you who were waiting. It'll work. I can reopen the program. What happens is that I don't think that Skype was made for talk show people. In other words, when you get forty or fifty people calling in at one time, it just sort of goes, "Okay, I give up." It's done this on virtually every open lines show that I've done, at some point or another. It just throws up its Skype hands and says, "This is not possible." Closing, and that's that.
+
+[01:05:42] Art Bell:  
+All right. Hello there. You are on the air from, I believe, Virginia.
 
 [01:05:47] Caller 17 (Plasmon Polariton):  
 Yes, that's right. My name is Plasmon Polariton, and I've called you before. I'm actually a libertalian.
@@ -1228,7 +1243,10 @@ You got it, buddy. Later. Remember, email your stories to `artbell@knye.com` and
 Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA? Well, you know. To call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:15:54] Art Bell:  
-I absolutely love that. Hey everybody, it's the weekend. It's Friday night, Saturday morning. Don't forget our two drink minimum. God, I didn't mention that at the beginning of the show. We have a special line for anybody who claims to have superpowers. Now, what do I mean by superpowers? Well, it should be self-explanatory. If you can do something that other human beings simply would regard as amazing, then you have a superpower, right? And you would want to call area code 575-208-7787. Once again, area code seven seven. Whoops, area code five seven five. My apologies. 208-7787. If you're a first time caller, have never called the show, it's area code 775-285-5800. And of course, we're available on Skype. North America is MITD51. The rest of the world is MITD55. Going to my superpower line, you are on the air. Hello.
+I absolutely love that. Hey everybody, it's the weekend. It's Friday night, Saturday morning. Don't forget our two drink minimum. God, I didn't mention that at the beginning of the show. We have a special line for anybody who claims to have superpowers. Now, what do I mean by superpowers? Well, it should be self-explanatory. If you can do something that other human beings simply would regard as amazing, then you have a superpower, right? And you would want to call area code 575-208-7787. Once again, area code seven seven. Whoops, area code five seven five. My apologies. 208-7787. If you're a first time caller, have never called the show, it's area code 775-285-5800. And of course, we're available on Skype. North America is MITD51. The rest of the world is MITD55.
+
+[01:16:56] Art Bell:  
+Going to my superpower line, you are on the air. Hello.
 
 [01:17:01] Caller 20 (Chuck):  
 Hi, Rock- Art. My name is Chuck. I'm from Rochester, New York, and I listen on TuneIn. And I've been to Buffalo too. You're right. It's snowy.
@@ -1264,7 +1282,10 @@ Wow!
 But it's amazing. It always works.
 
 [01:18:53] Art Bell:  
-Well, I would say that, thank you, is an extremely handy power, and one that I wish I had myself. I'm going to work on that. But in order for that to work, he said he uses the law of attraction. I would think it would be something else. I mean, you know, produce a sudden tummy ache in somebody who's parked in well the spot you want, and start concentrating on that ahead of time. But he's kinder. He's the law of attraction. So he simply attracts them back to their car. I guess. Let's go outside the country to who knows where, Mario. You're on the air.
+Well, I would say that, thank you, is an extremely handy power, and one that I wish I had myself. I'm going to work on that. But in order for that to work, he said he uses the law of attraction. I would think it would be something else. I mean, you know, produce a sudden tummy ache in somebody who's parked in well the spot you want, and start concentrating on that ahead of time. But he's kinder. He's the law of attraction. So he simply attracts them back to their car. I guess.
+
+[01:19:27] Art Bell:  
+Let's go outside the country to who knows where, Mario. You're on the air.
 
 [01:19:32] Caller 21 (Mario):  
 G'day, how are you going?
@@ -2062,7 +2083,10 @@ Right. So I would think that it's some sort of reflection. I have no, you know, 
 Fair enough. Just thought I'd ask. Hello to BellGab.
 
 [01:55:54] Art Bell:  
-All right. Yes. Hello to BellGab. Let's see. Hello there. You're on the air. On my superpower line.
+All right. Yes. Hello to BellGab.
+
+[01:55:58] Art Bell:  
+Let's see. Hello there. You're on the air. On my superpower line.
 
 [01:56:04] Caller 30 (Rob):  
 Hey, Art. This is Rob somewhere in Texas. How you doing?
@@ -2560,7 +2584,10 @@ I don't. I look. Sometimes you just have to say I don't know. And in this case, 
 Well, I'm curious myself, but I tend to remain as cautiously optimistic as you.
 
 [02:19:08] Art Bell:  
-I have. Thank you. I have always hoped that in my lifetime we would discover alien life. Now, this may be it. It may be that SETI will point the telescopes in that direction, radio telescopes, and they will actually detect something. It may not be a signal per se, but it may be noise. A civilization capable of doing that kind of thing may, even inadvertently, be doing something from a industrial point of view, if I can loosely use that term, that would generate radio noise that could be heard. 1,500 years later. Let's go to our first-time caller line. You're on the air.
+I have. Thank you. I have always hoped that in my lifetime we would discover alien life. Now, this may be it. It may be that SETI will point the telescopes in that direction, radio telescopes, and they will actually detect something. It may not be a signal per se, but it may be noise. A civilization capable of doing that kind of thing may, even inadvertently, be doing something from a industrial point of view, if I can loosely use that term, that would generate radio noise that could be heard. 1,500 years later.
+
+[02:19:50] Art Bell:  
+Let's go to our first-time caller line. You're on the air.
 
 [02:19:56] Caller 37:  
 Oh, how are you doing?
@@ -2614,4 +2641,7 @@ Well, listen, thank you, and you know what, sir, our show is ending, so I'm goin
 Okay, well, good night, everybody, and this is excellent quality broadcasting from Art Bell and Shortwave Radio and the Internet.
 
 [02:22:19] Art Bell:  
-Thank you, brother. All right, I want to thank my crew, and I do have a crew. Telos, my buddy Joe Talbot here. Thank you, Joe. Keith Rowland, my webmaster. Heather Wade, my producer. If you've got a guest you want, it's `producer@artbell.com`. `Producer@artbell.com`. StreamGuys, `LV.net`. `LV.net` people are great. They're about their fiftieth anniversary. Sales, of course, Pete Eberhardt. TuneIn Radio. A lot of you listening on TuneIn Radio, and Amy Martin, our new news gal. Thank you all, and just imagine it's not just me, but it's a whole crew that does this. I'm sorry to leave all the phone lines going, Skype going nuts. We could do hours. From the high desert, the soggy high desert, good night. Everybody have a good weekend. And oh, Mom, good night, everybody.
+Thank you, brother. All right, I want to thank my crew, and I do have a crew. Telos, my buddy Joe Talbot here. Thank you, Joe. Keith Rowland, my webmaster. Heather Wade, my producer. If you've got a guest you want, it's `producer@artbell.com`. `Producer@artbell.com`. StreamGuys, `LV.net`. `LV.net` people are great. They're about their fiftieth anniversary. Sales, of course, Pete Eberhardt. TuneIn Radio. A lot of you listening on TuneIn Radio, and Amy Martin, our new news gal. Thank you all, and just imagine it's not just me, but it's a whole crew that does this. I'm sorry to leave all the phone lines going, Skype going nuts. We could do hours.
+
+[02:23:10] Art Bell:  
+From the high desert, the soggy high desert, good night. Everybody have a good weekend. And oh, Mom, good night, everybody.

@@ -1430,7 +1430,7 @@ I didn't even ask that. He is unable to sleep during nighttime hours at all. I m
 Yeah.
 
 [01:25:21] Art Bell:  
-You list five possibilities of dreams. Paranormal dreams. It says here correspondence between physical conditions such as illness or pregnancy, whatever, and dream content. Two, contact dreams, dreams in which the dead communicate with us. Three, paranormal dreams, precognitive, telepathic, clairvoyant. Four, lucid dreams, being aware that you're dreaming while in a dream. Our key to understanding the full range of consciousness, you say, and then five, past life dreams. Do our dreams show us our past lives? All fertile territory, no doubt, to talk about here on the air. But here it comes. The reason I called, in the first place, was because About a month ago, I think it's about a month ago. You know, times it gets hard. I should have kept a better record. I began to have dreams. Dreams all my life. I know what dreams are, and sometimes they seem really very real. And but they always have involved me, and somewhere in the dream, I was in the dream. However, I began to have this series of dreams, gals, in which it's like. Here's the way I can only describe it with these words: It's like I was dropped right into the life of another person, and I wasn't me. I wasn't observing this like a third person, or like you'd read a third person description in a book or something like that. Gals, that was me. I became a different person. Now, in these dreams, I I know the places. I could go to the places. I know the people's names. I know my name. I know where I went to high school. I know what I did. I know where my locker was. It's a state that, other than a short stint in the air force, I never have set foot in. One dream, for example, in Mississippi, where I grew up. I mean, it's like I'm being dumped into somebody else's reality, And it's it completely is freaking me out. And it's not like any dream I've had in my life. Maybe it's a usual thing for other people, but oh man, not for me.
+You list five possibilities of dreams. Paranormal dreams. It says here correspondence between physical conditions such as illness or pregnancy, whatever, and dream content. Two, contact dreams, dreams in which the dead communicate with us. Three, paranormal dreams, precognitive, telepathic, clairvoyant. Four, lucid dreams, being aware that you're dreaming while in a dream. Our key to understanding the full range of consciousness, you say, and then five, past life dreams. Do our dreams show us our past lives? All fertile territory, no doubt, to talk about here on the air. But here it comes. The reason I called, in the first place, was because About a month ago, I think it's about a month ago. You know, times it gets hard. I should have kept a better record. I began to have dreams. I had dreams all my life. I know what dreams are, and sometimes they seem really very real. And but they always have involved me, and somewhere in the dream, I was in the dream. However, I began to have this series of dreams, gals, in which it's like. Here's the way I can only describe it with these words: It's like I was dropped right into the life of another person, and I wasn't me. I wasn't observing this like a third person, or like you'd read a third person description in a book or something like that. Gals, that was me. I became a different person. Now, in these dreams, I I know the places. I could go to the places. I know the people's names. I know my name. I know where I went to high school. I know what I did. I know where my locker was. It's a state that, other than a short stint in the air force, I never have set foot in. One dream, for example, in Mississippi, where I grew up. I mean, it's like I'm being dumped into somebody else's reality, And it's it completely is freaking me out. And it's not like any dream I've had in my life. Maybe it's a usual thing for other people, but oh man, not for me.
 
 [01:27:59] Katia Romanoff:  
 Is it always the same?
@@ -1568,10 +1568,10 @@ Ah, the sensations. Gee, how can I put this?
 Completely unlike your other dreaming method.
 
 [01:35:05] Art Bell:  
-Yeah, absolutely. Pretty
+Yeah, absolutely.
 
 [01:35:06] Katia Romanoff:  
-Much told us yes.
+You pretty much told us yes.
 
 [01:35:07] Art Bell:  
 Yes, the answer to that is absolutely yes. In other words, I've dreamt all my fifty-four years to this point, and always afterwards, I know that I just had a dream,
@@ -3092,7 +3092,7 @@ Is an out of body experience, or can it be actually traveling the future also, o
 Here's what I would say: that everybody that I have spoken with regarding out of body astral travel, whatever you want to call it, says that there is not linear time. nor space, as we know it in within the dimensions that we now live, so that when you're out of that, seeing the future, seeing time as depicted with this wonderful analogy of the road and what's down the road, would be entirely possible. That's all I can tell you, and that's all I know. And it was not at all like what happened to me. And only a Canadian can be laid back enough to tell a story the way he told it. And so, you know, I pushed back, and there I was in the back, and then I pushed up, and I was up on top, and then I was on the front near the headlights, and you know, sort of matter-of-factly, if you will. Canadians are so laid back about things. Me, I would have totally freaked out, completely freaked out if that happened to me. I never could have described it that way. A, first time caller line, you're on the air.
 
 [03:14:06] Caller 10:  
-Oh, good evening. Make sure my radio off.
+Oh, good evening. Let me turn my radio off.
 
 [03:14:08] Art Bell:  
 Good.

@@ -361,7 +361,7 @@ One other thing to consider, Richard, John Glenn, Senator Glenn, would have had 
 Well, we're going to find out.
 
 [00:25:12] Art Bell:  
-Oh, he would have had script approval. I guarantee if he didn't want to say that, there's no way in hell.
+Oh, he would have had script approval. Well, I guarantee if he didn't want to say that, there's no way in hell.
 
 [00:25:16] Richard C. Hoagland:  
 Oh, no, no, no, no! I totally agree. It may have been say it this way or say it that way, but if he didn't want to do it, they couldn't have made him do it.
@@ -976,7 +976,13 @@ That's very probable, actually. Oh, I see what you're saying. Me?
 Yes. So, if Mars not only had a flourishing biosphere and intelligence producing artifacts, but suppose it had a long, complicated history like Earth, which of course we don't know about yet because we haven't landed, and part of that history had a, you know, paleontological record like the dinosaurs. Except, how would it look on Mars? Remember, Mars is a diminutive planet.
 
 [00:51:58] Art Bell:  
-All right, I might be willing to buy this. It's smaller than. But coming back to the main question, Richard, if Arthur C. Clarke said large life,
+All right, I might be willing to buy this.
+
+[00:52:00] Richard C. Hoagland:  
+It's smaller than-
+
+[00:52:01] Art Bell:  
+But coming back to the main question, Richard, if Arthur C. Clarke said large life,
 
 [00:52:08] Richard C. Hoagland:  
 Yes,
@@ -1129,7 +1135,7 @@ It isn't. On that scenario, I mean, that's basically what I started talking abou
 Yes. Oh yes.
 
 [01:04:21] Richard C. Hoagland:  
-I looked into the camera and said, "We are the Martians." Yes. Based on the twenty-some years I've been at this, God, it seems that long. Gosh, that's my conclusion, that the reason there's a Face on Mars is because we built it in memorialization of us, and that we, you know, when I say we are the Martians, our great, great, great, great, great, great, great, multiply that by however many you want, grandfathers and grandmothers had to come here, because, as you said, it went to hell in a handbasket.
+Where I looked into the camera and said, "We are the Martians"? Yes. Based on the twenty-some years I've been at this, God, it seems that long. Gosh, that's my conclusion, that the reason there's a Face on Mars is because we built it in memorialization of us, and that we, you know, when I say we are the Martians, our great, great, great, great, great, great, great, multiply that by however many you want, grandfathers and grandmothers had to come here, because, as you said, it went to hell in a handbasket.
 
 [01:04:50] Art Bell:  
 Yes.
