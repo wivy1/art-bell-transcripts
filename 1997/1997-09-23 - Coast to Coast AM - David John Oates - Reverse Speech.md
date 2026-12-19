@@ -823,7 +823,7 @@ That's very clear. She says, David, help me, David. I'm convinced. She says, Dav
 [00:54:00] David John Oates:  
 Right, and that's an exceptionally clear reversal. And let's look at the one. This is a kid whose pants is fallen down and broken, and Dad is bringing him a new pair of pants. And we're running it forwards now.
 
-[00:54:17] Father (recording):  
+[00:54:17] Unknown Speaker 1 (recording):  
 Not crying baby. Not that crying. Yeah, you're a very you're a not crying baby. You're a happy baby. You're a baby whose pants are going to stay up.
 
 [00:54:32] David John Oates:  
@@ -853,7 +853,7 @@ Hello. Oh, that makes sense. That'd be a first word.
 [00:55:36] David John Oates:  
 Oh yeah, that is one of the very first words. Well, certainly with this one, I think this was found by one of my students at four months of age, and yeah, and kids are just great in reverse. Here's another one. I don't think I played as well. I've just got so many of them, and I tend to go to my standard sound bites, you know, and I forget some of the incredible portfolios I've got of them. And here's a three-year-old, and there's two children playing together, and one of them notices an inoculation mark on the other child's arm.
 
-[00:56:11] Child (recording):  
+[00:56:11] Unknown Speaker 2 (recording):  
 You have an injection, but what
 
 [00:56:17] David John Oates:  
@@ -2323,7 +2323,7 @@ Oh yeah, that's just a classic reversal. I love that one. Some other classics. W
 [02:29:51] Art Bell:  
 Oh yes.
 
-[02:29:51] Unknown Speaker 1 (recording):  
+[02:29:51] Unknown Speaker 3 (recording):  
 Just a moment, please. Something has happened in the motorcade. Please stand by. Please. Parkland Hospital. There has been a shooting. Parkland Hospital has been advised stand by for a severe gunshot wound.
 
 [02:30:02] David John Oates:  

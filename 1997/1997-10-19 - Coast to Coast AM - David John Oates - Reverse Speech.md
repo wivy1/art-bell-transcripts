@@ -990,7 +990,7 @@ Just barely, but you know, I could just barely hear it forward. So I'm hearing i
 [00:43:16] David John Oates:  
 Okay, well let's go to perhaps one a little bit clearer then. And this is my daughter in the bathtub. She's trying to pick up a cup, and I played you this one before, and she can't pick it up, and she reaches out to me for help, and we'll run this forward now. And back, what she says, David, help me.
 
-[00:43:46] Recorded clip:  
+[00:43:46] Unknown Speaker 1 (recording):  
 David, help me.
 
 [00:43:54] Art Bell:  
@@ -999,7 +999,7 @@ Oh, that's very clear. She says, David, help me. David, I'm convinced. She says,
 [00:44:00] David John Oates:  
 Right, and that's an exceptionally clear reversal. And let's look at the one. This is a kid whose pants is fallen down and broken, and Dad is bringing him a new pair of pants and we're running it forwards now.
 
-[00:44:17] Recorded clip:  
+[00:44:17] Unknown Speaker 2 (recording):  
 Not crying, baby. You are. Not crying. Yeah, you're a very you're a not crying baby. You're a happy baby. Your baby's pants are going to stay up.
 
 [00:44:31] David John Oates:  
@@ -1011,7 +1011,7 @@ Oh, very clear. Oh, very clear. It broke, mommy.
 [00:44:45] David John Oates:  
 Yeah, and let's whip through a couple of other ones. And well, here's one I don't think I played on your program. One of the things I'm finding is that children are speaking in reverse from as early as four months of age, and this is one such example. It's a single word, which is usually you know they're pronouncing single words first and then gradually expand out to two or three words. And we run as reverse, and right at the end you hear this very clear "hello."
 
-[00:45:21] Recorded clip:  
+[00:45:21] Unknown Speaker 3 (recording):  
 Hello hello.
 
 [00:45:28] Art Bell:  
@@ -1020,7 +1020,7 @@ Okay. Ooh, I heard that.
 [00:45:30] David John Oates:  
 And again,
 
-[00:45:32] Recorded clip:  
+[00:45:32] Unknown Speaker 3 (recording):  
 Hello, hello.
 
 [00:45:34] Art Bell:  
@@ -1035,13 +1035,13 @@ He has injection, but what's it do? Might be better.
 [00:46:18] David John Oates:  
 And in reverse, she says, "I hated them."
 
-[00:46:21] Recorded clip:  
+[00:46:21] Unknown Speaker 4 (recording):  
 I hated them.
 
 [00:46:23] David John Oates:  
 And again,
 
-[00:46:24] Recorded clip:  
+[00:46:24] Unknown Speaker 4 (recording):  
 I hated them.
 
 [00:46:25] Art Bell:  
