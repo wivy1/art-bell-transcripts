@@ -1942,37 +1942,37 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 [02:13:11] Art Bell:  
 And a very, very provocative program underway. We're going to talk a little bit about Titan, and then we're going to open the lines for all of you. I thought the microphone on the vehicle headed through the atmosphere was incredible, didn't you, Sir Charles? No. Oh, look at that! Would you look at that? We lost Sir Charles. I thought that he was a little slow to answer a provocative question like that. Let's get him back. I'll tell you, it's probably another satellite or something. Let's see. This happens all the time on talk radio. Why? I don't know, but it does. Let's see. There, that, and you press that button, and then you say, "Sir Charles."
 
-[02:14:12] Voicemail system:  
+[02:14:12] Unknown Speaker 1 (recording):  
 System. Pat Dixon.
 
 [02:14:15] Art Bell:  
 Oh.
 
-[02:14:15] Voicemail system:  
+[02:14:15] Unknown Speaker 1 (recording):  
 Is on the phone.
 
 [02:14:16] Art Bell:  
 Okay, sorry. Now, that doesn't happen all the time. That's rather unusual. Let's try this one more time. See, wonder if we've got some kind of. Hope we didn't lose a satellite. We are having a lot of sunspots right now, folks. And probably just something glitchy in the phone system. Let's try it again.
 
-[02:14:40] Voicemail system:  
+[02:14:40] Unknown Speaker 2 (recording):  
 Your call has been forwarded to an automatic voice message system.
 
 [02:14:43] Art Bell:  
 Oh, that's very bad. That is very bad. Well, we have a backup cell number here, but you sure hate to use those. I'm going to try it one more time, and this is very ominous indeed. Very ominous indeed. So let's try it one more time. What would do this? I reached him at this number originally a couple of hours ago. Now we're getting some kind of weird. This is very bizarre. I'll let you hear for yourself what we get. Here we go.
 
-[02:15:23] Voicemail system:  
+[02:15:23] Unknown Speaker 2 (recording):  
 Your call has been forwarded.
 
 [02:15:24] Art Bell:  
 Oh, I don't believe it. All right, this is what the backup cell number is for, I guess. Let's try that. Adventures in live talk radio. That's how it works, folks. Things just happen. I hope nobody got to him. All right, this will be a backup cell number that we're calling.
 
-[02:15:49] AT&T Wireless:  
+[02:15:49] Unknown Speaker 3 (recording):  
 Welcome to AT&T Wireless Services.
 
 [02:15:51] Art Bell:  
 What now?
 
-[02:15:52] AT&T Wireless:  
+[02:15:52] Unknown Speaker 3 (recording):  
 The subscriber you have called does not answer. Please try your call again later.
 
 [02:15:57] Art Bell:  
@@ -2056,7 +2056,7 @@ It got burned down because he wanted to give free electricity to the earth.
 [02:18:20] Art Bell:  
 All right. Well, thank you very much, and we will ask about Nikola Tesla. But a lot of the technology proposed in what Sir Charles is talking about didn't exist when Nikola Tesla was doing his work. And that's not to say that a lot of Tesla technology may not have application in our future power needs on Earth. It may. We don't know because a lot of Tesla's documents, of course, were taken by the government, and we never heard another word about it. I'm going to try this one more time, this primary number, and this is really weird. If I didn't know better, why I almost could believe one of several conspiracy theories here. Let's try it.
 
-[02:19:00] Voicemail system:  
+[02:19:00] Unknown Speaker 2 (recording):  
 Your call has been forwarded to an automatic voice message.
 
 [02:19:08] Art Bell:  

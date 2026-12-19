@@ -1434,25 +1434,25 @@ Probably not. Probably not. I mean, I don't think I would not think there would 
 [01:39:25] Art Bell:  
 Well, I've had an awful lot of people who claim to be in the psychic business or visionaries or I don't know any number of claims of extraordinary psi-type talent, Ed, and most of them say no, there is some sort of cosmic prohibition against profiting in some way from doing this, and that-that always seemed to be a sort of a big question mark with me. I mean, what the hell? It's just an ability. It's you know, it's neutral, right? It could be used for good or bad, or- What is going on here?
 
-[01:40:03] Sprint recording:  
+[01:40:03] Unknown Speaker 1 (recording):  
 Your call cannot be completed as dialed.
 
 [01:40:04] Art Bell:  
 Oh, for heaven's sake!
 
-[01:40:05] Sprint recording:  
+[01:40:05] Unknown Speaker 2 (recording):  
 Please hold while we connect you to a Sprint representative. To continue in English-
 
 [01:40:08] Art Bell:  
 Really? I'd just love to talk to a Sprint representative.
 
-[01:40:12] Sprint recording:  
+[01:40:12] Unknown Speaker 2 (recording):  
 Please hold while we connect your call.
 
 [01:40:14] Art Bell:  
 Fine. See if I don't.
 
-[01:40:18] Sprint recording:  
+[01:40:18] Unknown Speaker 3 (recording):  
 Hello, and thank you for calling. Unfortunately, our offices are closed at the moment.
 
 [01:40:23] Art Bell:  
