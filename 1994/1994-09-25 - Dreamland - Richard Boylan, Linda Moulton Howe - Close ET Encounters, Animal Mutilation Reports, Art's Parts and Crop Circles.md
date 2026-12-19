@@ -58,10 +58,10 @@ It was like an animal being tortured.
 Yeah, it sounded like that. It was being hurt or or injured or like it was being tortured or something. All right. Yeah.
 
 [00:08:03] Linda Moulton Howe (recording):  
-And now, is it clear? When you say it's being dragged, do you mean that it's floating off the ground or it's being dragged on the ground?
+And now, to get this clear, when you say it's being dragged, do you mean that it's floating off the ground or it's being dragged on the ground?
 
 [00:08:15] Larry Gardea (recording):  
-It was being dragged, not in the air, because the cow was able to touch the ground with its feet, but sideways. The cow was going sideways.
+And it's being, like, just, uh, uh, it wasn't— it was being dragged, not in the air, because the cow was able to touch the ground with its feet, but sideways. The cow was going sideways.
 
 [00:08:29] Linda Moulton Howe (recording):  
 Okay, now when you say sideways, do you mean that its back-
@@ -168,7 +168,7 @@ All right, very briefly because we've got about a minute. Give us a little bit o
 [00:18:32] Richard Boylan:  
 Well, I'm a clinical psychologist and I also do research and some consulting. I've got a master's in education, a master's in social work, and a PhD in psychology. These degrees are from Fordham and UC Berkeley and UC Davis. I've been a former county mental health director. I've been a psychotherapist for 23 years.
 
-My interest in UFOs stems from 1947 as a little tyke, eight years old, when Kenneth Arnold saw his disk over over Mount Rainier, Washington State, and and then the Roswell crash made the papers. Satisfied a little tyke when the papers came out the next day and say it was instead of was a weather balloon.
+My interest in UFOs stems from 1947 as a little tyke, eight years old, when Kenneth Arnold saw his disk over over Mount Rainier, Washington State, and and then the Roswell crash made the papers. I was a disappointed little tyke when the papers came out the next day and say it was instead of was a weather balloon.
 
 [00:19:22] Art Bell:  
 By the way, and we're about at the bottom of the hour. Did you believe the recent "We lied. Here's the real truth. It was a balloon" explanation?
@@ -234,7 +234,7 @@ By the way, Doctor, where does it go from here? Does it now close down because o
 [00:25:04] Richard Boylan:  
 Oh, no, no, no. Let me pursue this. So now we've got two, and and I understand there's a third congressperson going to join this. The GAO, I have gotten- Senator Feinstein was kind enough to send a report from the national- and an international security expert for the the Government Accounting Office saying that he is now getting full cooperation from the agencies involved, and I understand from a usually well-informed source that they've gotten nine feet of documents from a Department of Defense documents cache in the Midwest related to this, and are now poring through those. So there's there's pressure because the truth is going to come out on Roswell.
 
-If anybody still needs to be convinced, the second thing is that I think what is going on here is an extremely sophisticated disinformation psychological warfare project, and here's what I mean by that. If if you were in the shoes of the cover-up folks in in the government on the UFO matter, and if you knew that forces were at work as they are with the GAO and so forth, and all these witnesses to Roswell whose depositions have been taken by this Washington, D.C., law firm and all ready to go the minute congressional hearings- that people are working on having congressional hearings, if you knew that all this excrement was in the pan, so to speak, and it's all going to come tumbling out, then how how do you do damage control?
+If anybody still needs to be convinced, the second thing is that I think what is going on here is an extremely sophisticated disinformation psychological warfare project, and here's what I mean by that. If if you were in the shoes of the cover-up folks in in the government on the UFO matter, and if you knew that forces were at work as they are with the GAO and so forth, and all these witnesses to Roswell whose depositions have been taken by this Washington, D.C., law firm and all ready to go the minute Congress holds hearings, and people are working on having congressional hearings, if you knew that all this excrement was in the fan, so to speak, and it's all going to come tumbling out, then how how do you do damage control?
 
 Well, one of the things you can do is first of all get people used to the idea that the government has been lying to them about UFOs. In this silly dispatch they put out a couple Fridays ago- conditions people by saying, "We lied for the last forty-seven years, but here, here's a better version of what actually happened."
 
@@ -254,7 +254,7 @@ Well, you know, the Gallup polls and other polls have indicated that about half,
 
 So I go around the the country speaking to people, not only at UFO conferences but in shopping malls. You know, as I talk about my my book about- and I'm, I'm hitting a cross section of America. And I want to tell you, people are not grabbing their hearts and falling over with heart attacks when they get some evidence that UFOs are real. They everybody kind of knows.
 
-You may remember, Art, a couple of years ago in The New Yorker, there was this wonderful cartoon that showed this couple in their bedroom, and the man is being hauled off by four extraterrestrials out the door, and his wife, who's really kind of nonchalant about the whole thing, is sitting up in bed, you know, looking at the TV. And and her only question to him as he's being hauled off by the four ETs is, "Do you want me to tape Murphy Brown for you, when you- you can see it when you get back?" You know, in other words, to- to get that cartoon, the American people have to be so used to the the game plan, the the drill of how ET encounters go, that, you know, a group shows up, they take you out of the bedroom, you're gone about an hour, and you come back- that they would get that cartoon as- get the point behind it.
+You may remember, Art, a couple of years ago in The New Yorker, there was this wonderful cartoon that showed this couple in their bedroom, and the man is being hauled off by four extraterrestrials out the door, and his wife, who's really kind of nonchalant about the whole thing, is sitting up in bed, you know, looking at the TV. And and her only question to him as he's being hauled off by the four ETs is, "Do you want me to tape Murphy Brown for you, so you can see it when you get back?" You know, in other words, to- to get that cartoon, the American people have to be so used to the the game plan, the the drill of how ET encounters go, that, you know, a group shows up, they take you out of the bedroom, you're gone about an hour, and you come back- that they would get that cartoon as- get the point behind it.
 
 [00:30:03] Art Bell:  
 Well, you're a psychologist. You're suggesting we are being conditioned.
@@ -292,7 +292,7 @@ Well, you're you're a very bright guy with very impressive credentials, and so m
 [00:32:55] Richard Boylan:  
 Well, to answer that, we have to go to a couple of levels. Using in my research the the traditional approaches of the behavioral and social sciences, which are to gather a number of cases and look for statistical patterns in them that- and the causes for those results. And this is inductive research for the technical-minded among you.
 
-And obviously screening people for psychological normalcy. I've had some hoaxers come in, very few. I've had some people who are psychologically unbalanced come in, very few. I've had a few who, in my opinion, were sent by military intelligence or intelligence agencies, anyway, who were trying to sell me a bundle of goods that was palpably false, disinformation.
+And obviously screening people for psychological normalcy. I've had some hoaxers come in, very few. I've had some people who are psychologically unbalanced come in, very few. I've had a few who, in my opinion, were sent by military intelligence or intelligence agencies, anyway, who were trying to sell me a bill of goods that was palpably false, disinformation.
 
 [00:33:57] Art Bell:  
 Doctor, I'm curious. It would be very, very important for you to weed out the hoaxers right at the very beginning, or at least during the process.
@@ -447,10 +447,10 @@ Yeah.
 Wow. I'm sure that you looked carefully at these two. Yeah. How did you judge their credibility to be?
 
 [00:56:10] Richard Boylan:  
-Excellent. This this fellow is a highly respected international businessman, interestingly enough, has been over to Europe and and particularly Russia and is helping them make the transition to democracy and setting up a a free enterprise as opposed to a communist form of economic structure. Since he has some background in that, has seen his destiny as helping Russia. It's sort of like his mission to bring the world community together. His little contribution and and he feels very distinctly that this is a direct spinoff of his extraterrestrial encounters and the sense of mission that those
+Excellent. This this fellow is a highly respected international businessman, interestingly enough, has been over to Europe and and particularly Russia and is helping them make the transition to democracy and setting up a a free enterprise as opposed to a communist form of economic structure. Since he has some background in that, has seen his destiny as helping Russia. It's sort of like his mission to bring the world community together. His little contribution and and he feels very distinctly that this is a direct spinoff of his extraterrestrial encounters and the sense of mission that most experiencers seem to get.
 
 [00:57:03] Art Bell:  
-That the aliens seem to give, gave in this in the case of both brothers, seem to be almost godlike. That is to say, addressing us as a race, telling us what lies ahead, what troubles there may be, what Earth needs to do. It's very godlike, isn't it?
+Doctor, these messages that the aliens seem to give, gave in this in the case of both brothers, seem to be almost godlike. That is to say, addressing us as a race, telling us what lies ahead, what troubles there may be, what Earth needs to do. It's very godlike, isn't it?
 
 [00:57:21] Richard Boylan:  
 Well, I wouldn't, Art, with all respect, choose the phrase godlike. It is real parapsychological. You know, it it suggests very strongly, and I've talked to a number of experiencers with similar accounts, including people two or three at a time. You know, multiple witness cases, and it's very clear that first of all, the extraterrestrials are telepathic. Number two, that they have some ability at clairvoyance, or perhaps they have some technical devices, maybe even time travel. But one way or the other, can see into the future. However, it's a probable future. Nothing set in concrete. Each of us has choices we make, and each choice we make changes the future in one direction or another.
@@ -475,7 +475,7 @@ Certainly the Maya high culture and of astronomy and numeric sciences, you know,
 Exactly. So your view then of their presence is one of custodial care and watching over the the human race.
 
 [01:01:56] Richard Boylan:  
-Well, not so much custodial. What I'm touched by by the Tresvos in the main. There may be a few renegades here and there, but the vast, vast, vast majority of them are cooperate in a loosely confederated way. Have have approached us with with a great deal of respect for our intelligence, for our our free will, for our right to develop.
+Well, not so much custodial. What I'm touched by by the extraterrestrials in the main. There may be a few renegades here and there, but the vast, vast, vast majority of them who operate in a loosely confederated way. Have have approached us with with a great deal of respect for our intelligence, for our our free will, for our right to develop.
 
 Gradually, in the modern era, we've seen a a program of gradualistic exposure of their presence. In 1947, we started seeing some saucers. In the '50s, there were reports of UFOs landing. People getting extraterrestrials getting out, walking around. In the '60s, we started having extraterrestrial contact with humans. Betty and Barney Hill.
 
@@ -503,7 +503,7 @@ Good evening, Art.
 Well, good evening again. And what I would like to do, if you're up for it, is open the telephone lines. It's not all that frequently these folks get a chance to talk to an expert with your qualifications.
 
 [01:04:18] Richard Boylan:  
-Yeah, that's fine.
+Yeah, that's just fine.
 
 [01:04:20] Art Bell:  
 So let us do that. Let's see what's out there on the toll-free line. You are on the air with Dr. Boylan. Hi. Hello there. Yes. Yes, sir. You're on the air. Where are you calling from?
@@ -569,7 +569,7 @@ Hello.
 Yes, I, I wanted to- had a question for Art Bell.
 
 [01:05:14] Art Bell:  
-Well, I have a guest here, sir. You have a question for my guest?
+Well, I have a guest here, sir. Do you have a question for my guest?
 
 [01:05:19] Caller 2:  
 Well, I just wanted to, if you'd repeat that Friday night thing about the new money and the, and the Federal Reserve.
@@ -898,7 +898,7 @@ I didn't know that.
 [01:38:04] Richard Boylan:  
 To help with the storyline there. Certainly, that the CIA has admitted in recent years that they have plenty of assets within the media and the film industry would certainly be part of that.
 
-As to the announcement, I think that is coming. A, a source, who's a former Air Force intelligence officer within the Aviary, says that the the government is expecting an alien landing in the United States Southwest in the springtime of this coming year, within a few miles of federal public land. And the source claims that world leaders, including U.S. President, will be involved and presumably present for the landing. And that later in the year, there will be a further series of landings that will get publicity, possibly newspaper or even television photographic coverage worldwide. Now, I always have to be a little cautious with this kind of a source because the potential for disinformation is there. And yet, the source has been pretty much on the money in the past. Let's say, for for the sake of argument, that this leak is accurate, that the government is operating from the perception that they don't have any longer than next springtime before it pops out in the open.
+As to the announcement, I think that is upcoming. A, a source, who's a former Air Force intelligence officer within the Aviary, says that the the government is expecting an alien landing in the United States Southwest in the springtime of this coming year, within a few miles of federal public land. And the source claims that world leaders, including U.S. President, will be involved and presumably present for the landing. And that later in the year, there will be a further series of landings that will get publicity, possibly newspaper or even television photographic coverage worldwide. Now, I always have to be a little cautious with this kind of a source because the potential for disinformation is there. And yet, the source has been pretty much on the money in the past. Let's say, for for the sake of argument, that this leak is accurate, that the government is operating from the perception that they don't have any longer than next springtime before it pops out in the open.
 
 [01:39:36] Art Bell:  
 Right.
@@ -917,10 +917,10 @@ Yes, I would expect after November 5, after everybody's won or lost the presiden
 And I do not expect that President Clinton's positioning the National Conference on what we should do in space next, given life on Mars, in November after the election, is any coincidence. Everything that's been done so far has been very well thought through and carefully, meticulously planned. So I think that that may well be one more major shoe dropping leading to the announcement early this coming year.
 
 [01:41:07] Art Bell:  
-We do expect a great spiritual- Attending to the second part of this question, a great spiritual change following first contact?
+Would you expect a great spiritual— attending to the second part of this question, a great spiritual change following first contact?
 
 [01:41:18] Richard Boylan:  
-Yes, but I already see that happening now. I noticed with all the people who attended the Star Knowledge Conference on the reservation in June that there was certainly more of an attending to the the spiritual metaphysical implications of contact with beings from outer space, our own coming to our own fullness of awareness of psychic powers, telepathic unity, our common origin as conscious, intelligent, evolved creatures, our familyhood across space. That all of this sort of spiritual growth and awareness, I see permeating the UFO community more and more as they go around to conferences and talk to people, and I think that what has been true for those who have taken the time to focus on UFO information will turn true for the general public as they too become exposed to UFO reality by the public media treatment of it in the near future.
+Yes, but I already see that happening now. I noticed with all the people who attended the Star Knowledge Conference on the reservation in June that there was certainly more of an attending to the the spiritual and metaphysical implications of contact with beings from outer space, our own coming to our own fullness of awareness of psychic powers, telepathic unity, our common origin as conscious, intelligent, evolved creatures, our familyhood across space. That all of this sort of spiritual growth and awareness, I see permeating the UFO community more and more as they go around to conferences and talk to people, and I think that what has been true for those who have taken the time to focus on UFO information will turn true for the general public as they too become exposed to UFO reality by the public media treatment of it in the near future.
 
 [01:42:24] Art Bell:  
 All right, east of the Rockies, you're on the air with Doctor Boylan. Where are you calling from, please?
@@ -932,10 +932,10 @@ Yeah, sir, I'm calling from Ohio. Listen to WMAN in Mansfield.
 Yes, sir.
 
 [01:42:33] Caller 10:  
-Yeah. Okay. My question. I have a few quick questions for your guest. The first one is: Are the ETs warning of nuclear explosions and Earth shifting on its axis?
+Yeah. Okay. My question. I have two quick questions for your guest. The first one is: Are the ETs warning of nuclear explosions and Earth shifting on its axis?
 
 [01:42:44] Richard Boylan:  
-There a number of experiencers have been shown scenarios, telepathically shown scenarios of the future. In some of these scenarios, nuclear explosions going off have been featured. Now, what is unclear to this researcher, anyway, is whether the ETs are showing them the absolute future. By golly, that's what they're headed for us, or whether they're showing them the probabilistic future. In other words, if you guys don't clean up your act and start treating each other better, that's what's going to happen. It's not terribly clear which of those is the case. As, as far as pole shift, I've not seen that specifically shown experiencers in these future forecasts by the ETs, but certainly major geophysical calamities, shakings, land subsidence. It's not clear whether that might be associated with a pole shift or not. So I can't give you a definitive answer on that second part.
+There a number of experiencers have been shown scenarios, telepathically shown scenarios of the future. In some of these scenarios, nuclear explosions going off have been featured. Now, what is unclear to this researcher, anyway, is whether the ETs are showing them the absolute future. By golly, that's what's ahead for us, or whether they're showing them the probabilistic future. In other words, if you guys don't clean up your act and start treating each other better, that's what's going to happen. It's not terribly clear which of those is the case. As, as far as pole shift, I've not seen that specifically shown experiencers in these future forecasts by the ETs, but certainly major geophysical calamities, shakings, land subsidence. It's not clear whether that might be associated with a pole shift or not. So I can't give you a definitive answer on that second part.
 
 [01:43:47] Caller 10:  
 Okay. What, at what point in time do you think we'll see a widespread alien presence on Earth?
@@ -943,7 +943,7 @@ Okay. What, at what point in time do you think we'll see a widespread alien pres
 [01:43:55] Richard Boylan:  
 Widespread is a relative term. Right now, there's a number of ETs on Earth every day. I estimate that there are 3,000 ET close encounters with humans, you know, personal face-to-face daily, and probably that's a conservative number.
 
-Now, if you're talking about open circulation in public in society, I think we will see first open contact next year, and I think events will evolve from there, depending on a mutually negotiated degree of readiness by Earth's representatives and the ETs as they work out some kind of safe haven for the ETs to to land at and to continue to communicate. And as people get more used to them, I think we'll see a natural evolution of people saying, "Hey, you guys are welcome over in our community, and here's a place where you can feel safe." And you know, it'll spread out.
+Now, if you're talking about open circulation in public and society, I think we will see first open contact next year, and I think events will evolve from there, depending on a mutually negotiated degree of readiness by Earth's representatives and the ETs as they work out some kind of safe haven for the ETs to to land at and to continue to communicate. And as people get more used to them, I think we'll see a natural evolution of people saying, "Hey, you guys are welcome over in our community, and here's a place where you can feel safe." And you know, it'll spread out.
 
 [01:44:54] Art Bell:  
 Sounds a lot like the work of CSETI.
@@ -967,7 +967,7 @@ I'm calling from Edmonton, Alberta.
 Ah, Canada. Good.
 
 [01:45:32] Caller 11:  
-Okay. I get you on com. I have a shortwave and has strong AM reception.
+Okay. I get you on com. I have a shortwave and has a strong AM reception.
 
 [01:45:35] Art Bell:  
 Yes, sir.
@@ -1008,13 +1008,13 @@ I've actually got another one out now.
 Well, three books, and this is old info: extraterrestrial contact and human responses.
 
 [01:48:01] Richard Boylan:  
-Yeah, that's ninety-two out of print now. Superseded by my newest book, Close Extraterrestrial Encounters. This is mainly about my research with ET encounters and and what ETs have done and said with people. The newest book is called Labored Journey to the Stars. That's just out this year and available from me. And if I may, Art, just give a phone number.
+Yeah, that's ninety-two out of print now. Superseded by my newest book, Close Extraterrestrial Encounters. This is mainly about my research with ET encounters and and what the ETs have done and said with people. The newest book is called Labored Journey to the Stars. That's just out this year and available from me. And if I may, Art, just give a phone number.
 
 [01:48:25] Art Bell:  
 You you may.
 
 [01:48:26] Richard Boylan:  
-People want to get either that book or Close Extraterrestrial Encounters, Labored Journey to the Stars, or Close Extraterrestrial Encounters. You can call for an order at area 916-455-0120, and we'll be happy to-
+If people want to get either that book or Close Extraterrestrial Encounters, Labored Journey to the Stars, or Close Extraterrestrial Encounters. You can call for an order at area 916-455-0120, and we'll be happy to-
 
 [01:48:44] Art Bell:  
 Is there any particular hour that people should call?
@@ -1074,7 +1074,7 @@ Another question for the doctor is: If these parts have been released as part of
 Yes. Yes, and that let's form a question from that. That was said to me that these parts could be part of something that came from another time frame or even dimension, our future. What sort of credence do you give to those who discuss the possibility that we are being visited from the future, or, or another dimension?
 
 [01:50:55] Richard Boylan:  
-Yeah. Okay. Well, first of all, it was a part of disinformation. That it's hard to know. Any- anything that's put out in the public is probably already been superseded by black budget research and development. I would probably agree with the caller on that.
+Yeah. Okay. Well, first of all, it was a part of disinformation. That it's hard to know. Any- anything that's put out in the public has probably already been superseded by black budget research and development. I would probably agree with the caller on that.
 
 As for the parts, if they are authentic and if they are off planet in origin, coming from the future from another dimension, people always raise the question about whether the extraterrestrials are merely from other star systems or whether they're from another time, you know, the future or the past, and have time jumped, or whether they are from other dimensions.
 
@@ -1082,7 +1082,7 @@ As for the parts, if they are authentic and if they are off planet in origin, co
 Sure.
 
 [01:51:41] Richard Boylan:  
-My answer tends to be all of the above, at least in a minimal sense. Clearly the ETs have told us repeatedly and shown that they are from other star systems. To get here from other star systems involves exceeding the speed of light, and clearly is transdimensional travel. So, at least in that minimal sense, they are from other dimensions.
+My answer tends to be all of the above, at least in a minimalist sense. Clearly the ETs have told us repeatedly and shown that they are from other star systems. To get here from other star systems involves exceeding the speed of light, and clearly is transdimensional travel. So, at least in that minimalist sense, they are from other dimensions.
 
 Given the fact that time is not a standard across the galaxy, but is contingent on the, the space-time fabric, it's almost guaranteed that the time the ETs are operating from in their home planet and the time we're operating from are not one and the same, and that therefore, almost by definition, they have to be from at least partially in our future past and simultaneity would be very difficult to accomplish.
 

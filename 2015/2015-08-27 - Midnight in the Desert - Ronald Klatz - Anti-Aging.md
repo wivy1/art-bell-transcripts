@@ -13,6 +13,7 @@ I got this from somebody. First of all, Roswells, Art, longtime fan, good to hav
 
 I want to mention one other thing that's really been bugging me every day, every day, every day since we did this. Remember how I said that? What John Lear said to me long ago about going to the darkness instead of the light. He said the light is a trick. Go to the darkness. That's been with me for years. The guy planted that in my brain, and it won't go away. And there was likewise something the other day that was said that just I cannot shake it. Do you remember? He said that a lot of four year olds. We had a doctor on discussing four year olds, and they say things that sometimes blow people away. You know about other lives and that kind of stuff, right? But that's not what got me. What got me was he said four year olds sometimes tell stories about levitating. Now that one really really hit me because I remember about that age, I, I'm sorry, but I remember levitating. I remember being able to float. Now, maybe it is something just psychologically indigenous to a four-year-old. I have no idea, and maybe even fly. I remember, I think flying, but I know for sure. I remember levitating, and somebody said that on a show a few days ago, and it just has stuck with me. Remembering it, I wonder if any of the other rest of you, all of you, got hit the same way. All right, what is coming up in a moment? I want to, as strongly as I can, make a point here. This is not an infomercial. The doctor coming on is not selling anything. Indeed, not. And I think because other shows do that kind of thing, where they're peddling something or whatever, you might think that's what this is going to be, and it's not. He's not selling anything. Doctor Ronald Klatz, who I have interviewed now several times years ago, MD, DO, he coined the term anti-aging medicine. It is in fact recognized. He is in fact recognized as a leading authority in the new clinical science of anti-aging medicine. Since 1981, Dr. Klatz has been integral in the pioneering exploration of new therapies for the treatment and prevention of age-related degenerative diseases. I've got some of those. He is the physician founder and president of the American Academy of Anti-Aging Medicine. In his capacity as A4M president, Dr. Klatz oversees AMA/ACCME-approved continuing medical education programs for more than a hundred thousand physicians, holy moly, and health practitioners and scientists from all over the world. That would be 105 countries worldwide. So coming up in a moment is Doctor Klatz, and he is an amazing guy. So stay right where you are, and we'll talk about well the possibility of many of you not growing much older than you are right now. Does that sound appealing?
 
+[00:07:08] Art Bell:  
 All right, now Doctor Klatz will tell you about his purple and yellow get young pills. Right, Doctor? Just kidding.
 
 [00:07:18] Ronald Klatz:  
@@ -301,7 +302,10 @@ This poor woman, medical doctors in Sichuan, a province in southwest China, rece
 Has a 100,000-year-old three-pronged electrical plug been found embedded in a block of granite? They say the curious stone was unearthed during an excursion in a rural location in North America, far from human settlements, industrial complexes, airports, factories, and electronic or nuclear plants. While it may hurt the credibility of his discovery by electrical engineer John J. Williams in 1998, he refuses to give the exact location of his find for fear that the site might be plundered of other mysterious relics known as the Enigmalith, which is a combination of words enigma and monolith or Petrodox. He says the device presents the undeniable appearance of an electronic component embedded in a naturally formed solid granite stone composed of quartz and feldspar. Due to the secrecy surrounding the find, its $500,000 price tag, and an extraterrestrial theory surrounding the object, many from the scientific community have categorized the Enigmalith as a hoax manufactured solely for the fame and fortune of its owner. Leo Ashcraft for Dark Matter News.
 
 [00:28:10] Art Bell:  
-And what you're going to about to hear, as soon as we begin talking about anti-aging medicine, which really is now, you're going to hear stuff that is not an infomercial. I want to repeat that it's not. We don't do these on this network. At least I don't, and won't ever. This is real. What you're going to hear is real. It's about the state of anti-aging medicine nationally, and he is the right man to be talking about this. So, Dr. Klatz, welcome back.
+And what you're going to about to hear, as soon as we begin talking about anti-aging medicine, which really is now, you're going to hear stuff that is not an infomercial. I want to repeat that it's not. We don't do these on this network. At least I don't, and won't ever. This is real. What you're going to hear is real. It's about the state of anti-aging medicine nationally, and he is the right man to be talking about this.
+
+[00:28:41] Art Bell:  
+So, Dr. Klatz, welcome back.
 
 [00:28:44] Ronald Klatz:  
 Oh well, thank you, Art.
@@ -715,7 +719,10 @@ Okay, all right.
 It's really pretty exciting.
 
 [00:46:58] Art Bell:  
-New listener, she thinks, "Art, you seem off tonight? You're angry." No, no, Holly, I'm not. You are a new listener, and I'm glad to have you. But I'm not at all angry. In fact, I'm in a superb mood. I just I'm not the wuss of a talk show host that you're probably used to listening to, Holly, and I have strong opinions. I have a very dry sense of humor, and you'll eventually get used to me. Doctor Klatz, welcome back.
+New listener, she thinks, "Art, you seem off tonight? You're angry." No, no, Holly, I'm not. You are a new listener, and I'm glad to have you. But I'm not at all angry. In fact, I'm in a superb mood. I just I'm not the wuss of a talk show host that you're probably used to listening to, Holly, and I have strong opinions. I have a very dry sense of humor, and you'll eventually get used to me.
+
+[00:47:22] Art Bell:  
+Doctor Klatz, welcome back.
 
 [00:47:24] Ronald Klatz:  
 Well, thank you, Art. Can I mention our website?
@@ -973,7 +980,10 @@ All right. So even if we could be kept alive through your the other medicines th
 Well, no, they don't cease to exist. They just the end pieces again. They're the end piece of the chromosome, and they get shorter and shorter and shorter. And they and as these and as the telomeres become shorter, they expose certain areas of DNA that lead to age related changes in the body. But they don't disappear entirely.
 
 [01:02:18] Art Bell:  
-All right, hold tight. I think I want to know more about that. I picture this little frayed telomere. A lot of questions, according to what I'm seeing on the Wormhole. So, how do we sound strange if you don't explain it? Right, the Wormhole is. People who are Time Traveler members have two privileges. One, they can go back and listen to old shows anytime they want. And two, they can use the Wormhole, which means you can send me a message as we do the program. So when I refer to it, that's what I'm talking about, Doctor. Welcome back. When we were talking about telomeres, and I was picturing them as these, I don't know, little sticks frayed on the end. No?
+All right, hold tight. I think I want to know more about that. I picture this little frayed telomere. A lot of questions, according to what I'm seeing on the Wormhole. So, how do we sound strange if you don't explain it? Right, the Wormhole is. People who are Time Traveler members have two privileges. One, they can go back and listen to old shows anytime they want. And two, they can use the Wormhole, which means you can send me a message as we do the program. So when I refer to it, that's what I'm talking about.
+
+[01:02:54] Art Bell:  
+Doctor, welcome back. When we were talking about telomeres, and I was picturing them as these, I don't know, little sticks frayed on the end. No?
 
 [01:03:04] Ronald Klatz:  
 More like shoelaces.
@@ -1091,7 +1101,10 @@ A moment caught on video as a ghost is moving a chair across the floor of a haun
 A giant ancient monolith has been discovered off of Sicily's coast, and it may be up to 10,000 years old. A 130-foot stone monolith has been discovered in the sea off of the Italian coast, researchers say is at least 9,500 years old, but carbon dating says it may even be older. The find was made during a high-resolution mapping survey of the seafloor off the coast of Sicily. The stone is in 131 feet of water, at about 37 miles south of the Italian island. The regularly shaped stone is about 39 feet long and is estimated to weigh 15 tons. It has three 24-inch holes, two in its sides and a third one at one end that passes completely through from one side to the other. While the model's original function remains a mystery, while its original function remains a mystery, one guess made by the researchers is that it may have been used as a lighthouse, with the hole in the end holding a torch as a beacon. While the researchers have dated the model's age to approximately 9,500 BP, because at the time the region was inundated by the sea, and due to the dramatic rise in global sea levels that followed the end of the last ice age. But radiocarbon dating results from encrusted seashell deposits on the stone have dated it back to approximately 40,000 BCE. Of course, this could simply mean that the original stone was taken from the sea by the monolith crafters, but this does suggest that its construction could be much older. This find, along with other sites such as in Göbekli Tepe in Turkey, indicate that our ancestors were far more capable technologically than what is commonly accepted by mainstream science. The researchers addressed this in their publication, "The Monolith Found," supporting this technological capability, stating it was made of a single large block, it required a cutting, extraction, transportation, and installation, which undoubtedly reveals important technical skills and great engineering. So that belief that our ancestors lacked the knowledge, skill, and technology to exploit marine resources or make sea crossings is progressively being abandoned. I'm Leo Ashcraft for Dark Matter News.
 
 [01:14:36] Art Bell:  
-If you want to come on the phone, it's area code 952-225-5278. That's 952-225-5278. If you want to come on Skype, go ahead and groan. I'm going to give out the instructions because a lot of people don't know. If you have a smartphone of virtually any description, download Skype. It's free, right? Skype is free. And then when you get it, become familiar with it, and add us to your contacts. Now, how do you do that? Well, it's simple. On Skype, you just hit the little plus sign. You know, like add a contact. And if you're in North America, you put in MITD51. That's as in Midnight in the Desert. MITD51. If you're outside North America, in the rest of the world, and we cover it all, same deal. Just hit the little plus sign. Add MITD55. That's MITD55 five five in the rest of the world, and you can call us for free. And when you're on a smartphone, you'll sound like a million dollars. And by the way, if you're listening on your smartphone, yes, there is a solution. If you're listening, just hit pause on what you're listening to when the phone call goes through. So it all works, and we're going to be using that a lot tomorrow night when we play a game called. Well, you want to know? Go to my Facebook site. It's going to be a lot of fun. All right, back now to Doctor Klatz. A couple of other really important questions I want to get out.
+If you want to come on the phone, it's area code 952-225-5278. That's 952-225-5278. If you want to come on Skype, go ahead and groan. I'm going to give out the instructions because a lot of people don't know. If you have a smartphone of virtually any description, download Skype. It's free, right? Skype is free. And then when you get it, become familiar with it, and add us to your contacts. Now, how do you do that? Well, it's simple. On Skype, you just hit the little plus sign. You know, like add a contact. And if you're in North America, you put in MITD51. That's as in Midnight in the Desert. MITD51. If you're outside North America, in the rest of the world, and we cover it all, same deal. Just hit the little plus sign. Add MITD55. That's MITD55 five five in the rest of the world, and you can call us for free. And when you're on a smartphone, you'll sound like a million dollars. And by the way, if you're listening on your smartphone, yes, there is a solution. If you're listening, just hit pause on what you're listening to when the phone call goes through. So it all works, and we're going to be using that a lot tomorrow night when we play a game called. Well, you want to know? Go to my Facebook site. It's going to be a lot of fun.
+
+[01:16:15] Art Bell:  
+All right, back now to Doctor Klatz. A couple of other really important questions I want to get out.
 
 [01:16:19] Ronald Klatz:  
 Well, let me just finish my answer.
@@ -1466,7 +1479,10 @@ Boy, I bet the tobacco companies wish they could put you on the air.
 I could be like one of those Lucky Strike doctors from the AMA back in the 1950s.
 
 [01:36:38] Art Bell:  
-They actually can't put anybody on the air. Let's go to Utah, I think, and you're on the air. Hi,
+They actually can't put anybody on the air.
+
+[01:36:41] Art Bell:  
+Let's go to Utah, I think, and you're on the air. Hi.
 
 [01:36:47] Ronald Klatz:  
 You know, Art. Harkening back to what we said before, the problem with the U.S. medical industry is not the doctors. I want to make that real clear. It's a lack of competition and lack of availability of new therapies. That it'd be competition with drugs that would drive the drug prices down and would make more medical care available to a larger number. It's a lack of competition, and the competition is held at the state that it is by the FDA, by the state licensing boards, by the entire system. So we need a system wide repair.
@@ -1592,7 +1608,7 @@ Oh, I see. That wasn't a problem. That was cool.
 Well, no, no, I didn't mean problem. I meant to help you.
 
 [01:42:37] Art Bell:  
-Anyway, go ahead, sir. We don't only have so much time.
+Anyway, go ahead, sir. We don't only have so much time. Go ahead.
 
 [01:42:40] Caller 4 (Anthony):  
 Okay. So what I want to ask is, I'm I really get too paranoid, emotional, and way too much on it. I have sarcoidosis.
@@ -1902,7 +1918,10 @@ It's a popular sci-fi plot: Earth sets up colonies on Mars. Mars colonies grow, 
 Someone has spotted a water monster in Fairview, Oregon. A 23-year-old believes an unknown creature is lurking the waters of the Columbia River. Taylor E. Bagley, computer technician at Multnomah County, said on Monday he was fishing from a boat ramp dock at the Chinook Landing Marine Park when he and two other people pointed out the oddity on August 19th. He said it happened around 10 p.m. that evening, saying he first thought it was a log or a sea otter at first, until it began moving. He said it drifted slowly about fifty yards away, and then it began to sway a bit. And there were several sections on the top side submerged. The unidentified animal, he says, had a black and white striped, long fins on the back. While the sighting only lasted about a minute, he said it left him with a creepy feeling and goosebumps. Chinook Landing Marine Park is a 67-acre area mainly dedicated to boating activities. In late July, a Texas woman said she had encountered a similar creature while on a boat on the Sabine River. She said she and her husband were fishing from a boat, and she'd encountered the creature swimming by her side. While the sighting only lasted a few seconds, she was able to spot some of the physical features of the creature: a long, spiky tail, the size of a tree trunk in diameter, had come out of the water. She said it had a single row of spiny, spike things that went along the whole length of the tail. And when she saw it, she immediately thought of an image of a dragon or a dinosaur. Two humps of the tail moving in and out of the water as it slowly went under the water, making very little splash. And then in February, a woman from Hardin County, Texas, had an encounter with a similar creature that her grandparents had reportedly experienced while crossing the Sabine River from Louisiana into Texas. The report also included 20 additional families that were witnesses to this alleged reptilian sighting. The being was described as something that looked like a dragon. The animal had reportedly come out of the water, scaring the horses that were traveling with the families. I'm Leo Ashcraft for Dark Matter News.
 
 [02:01:33] Art Bell:  
-I want to add, Dr. Klatz is not selling anything. You're not listening to an infomercial or any baloney or junk like that. This is just the state of the art, and we actually have branched off into many, many, many different areas. Some of which he can talk about, and some of which wisely he does not talk about. And I don't blame him. I understand the implications. Scott, you're on the air with Dr. Klatz. Yo.
+I want to add, Dr. Klatz is not selling anything. You're not listening to an infomercial or any baloney or junk like that. This is just the state of the art, and we actually have branched off into many, many, many different areas. Some of which he can talk about, and some of which wisely he does not talk about. And I don't blame him. I understand the implications.
+
+[02:01:58] Art Bell:  
+Scott, you're on the air with Dr. Klatz. Yo.
 
 [02:02:01] Caller 8 (Scott):  
 Yeah. Good morning, Art.
@@ -2025,7 +2044,10 @@ Well, I've never found anything that worked until it came to this. I mean, there
 Now, this is a technology that's been underappreciated and has been underutilized for the last 30 years. And the reason why is it's not a pill, and the you know the bias in the pharmaceutical in the FDA and the bias in the medical industry is if it's not a pill, it's it can't be that good for you. And so it's a therapy that's been underutilized, and it's just now become we're beginning to see the incredible benefits of this stuff because it works on a basic level. It actually works on a cellular level to help in repair and detoxification of the tissue.
 
 [02:09:05] Art Bell:  
-Okay, all right, enough of that. Back to the phones and all of you. You're on the air with Doctor Klatz. Hi,
+Okay, all right, enough of that.
+
+[02:09:07] Art Bell:  
+Back to the phones and all of you. You're on the air with Doctor Klatz. Hi.
 
 [02:09:13] Caller 9 (Rebecca):  
 Hi,
@@ -2034,7 +2056,7 @@ Hi,
 Hello.
 
 [02:09:14] Caller 9 (Rebecca):  
-Talking to me?
+Are you talking to me?
 
 [02:09:15] Art Bell:  
 Yes, I am. Turn your radio or device off immediately.
@@ -2199,4 +2221,7 @@ Good night.
 Stay on the line. I want to talk to you about something.
 
 [02:18:31] Art Bell:  
-All right, right, right. I will actually. Private and secret medical advice. Keep an eye on my picture. From the sound of his voice, I might be getting younger and younger and younger, younger, younger.
+All right, right, right. I will actually. Private and secret medical advice.
+
+[02:18:40] Art Bell:  
+Keep an eye on my picture. From the sound of his voice, I might be getting younger and younger and younger, younger, younger.
