@@ -440,7 +440,13 @@ Yeah,
 It just takes long.
 
 [00:25:32] Art Bell:  
-I understand the workload must be incredible. Yeah, of course.
+I understand the workload must be incredible.
+
+[00:25:34] Richard C. Hoagland:  
+It's going to be long term.
+
+[00:25:35] Art Bell:  
+Yeah, of course.
 
 [00:25:35] Richard C. Hoagland:  
 Anyway, so Ron and I were discussing, and he was is dumbfounded by this entire panoply of evidence. The most striking thing to him and to me came out of a conversation that we had literally three nights ago. This was in the interregnum before we were going to come on the last time.
