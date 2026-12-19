@@ -495,7 +495,7 @@ And then right between the paws it's just a you know it's just a hole. All
 Right. Now how do we know they found what's the chamber business? Five chambers under the Sphinx.
 
 [00:59:08] Sean David Morton:  
-Well, as far as far as the chambering goes, supposedly the Japanese did, and information with anyone, so that's why I'm saying supposedly, the Japanese did a series of soundings around the area and did find some chambers underneath there. Now, as far as the drilling goes, they did hit something to the east of the east of the plateau on three separate occasions, and there is something very very hard about I'd say about thirty feet down.
+Well, as far as far as the chambering goes, supposedly the Japanese did, and they're not sharing information with anyone, so that's why I'm saying supposedly, the Japanese did a series of soundings around the area and did find some chambers underneath there. Now, as far as the drilling goes, they did hit something to the east of the east of the plateau on three separate occasions, and there is something very very hard about I'd say about thirty feet down.
 
 [00:59:38] Art Bell:  
 Now the story here is that a diamond headed drill broke.
@@ -851,7 +851,7 @@ And incarnating for this reason is that we have to take these classes. Now, when
 Remember that. All right, Sean, hold on. We're at the bottom of the hour. We're going to find out about Sean's hit rate when we come back and see what he sees for our future. What do cold.
 
 [01:44:43] Art Bell:  
-Florida, with what the White House says, right emphasis there, is a minor injury, believe, and they're not even sure about that. They say though, the the injury is minor. Now, let me give you a small caveat here, and that is that when it comes to the health of presidents, they lie. I'm not saying they're lying, and I'm not saying this is more than a minor injury because I don't know that to be the case at all. Not at all. I just know that they lie. So keep that in the back of your mind as you listen to the reports as they develop over the next several hours. And we'll just kind of keep that in mind. My guest is Sean David Morton. The program is electrifying. There are a lot of specific details and prophecies that are being made. The information has been of a great volume and great interest, and a lot of people want a copy of the program. So please write down the phone number. You can call it 24 hours a day. If it is busy now, you call it later. This applies to any guest I have, or to ordering the newsletter, whatever. It's kind of the utility number. It's 1-800-917-4278. And if you would just please write it down, you will save me great amounts of headache. That's 1-800-917-4278. Back now to Sean David Morton and Sean. We have talked a little bit about Earth changes and there's some whoppers coming. But you don't see the Gordon Michael Scallion cracking up and falling off of California and all the rest of it. What do you see?
+Florida, with what the White House says, right emphasis there, is a minor injury, an ankle injury, they believe, and they're not even sure about that. They say though, the the injury is minor. Now, let me give you a small caveat here, and that is that when it comes to the health of presidents, they lie. I'm not saying they're lying, and I'm not saying this is more than a minor injury because I don't know that to be the case at all. Not at all. I just know that they lie. So keep that in the back of your mind as you listen to the reports as they develop over the next several hours. And we'll just kind of keep that in mind. My guest is Sean David Morton. The program is electrifying. There are a lot of specific details and prophecies that are being made. The information has been of a great volume and great interest, and a lot of people want a copy of the program. So please write down the phone number. You can call it 24 hours a day. If it is busy now, you call it later. This applies to any guest I have, or to ordering the newsletter, whatever. It's kind of the utility number. It's 1-800-917-4278. And if you would just please write it down, you will save me great amounts of headache. That's 1-800-917-4278. Back now to Sean David Morton and Sean. We have talked a little bit about Earth changes and there's some whoppers coming. But you don't see the Gordon Michael Scallion cracking up and falling off of California and all the rest of it. What do you see?
 
 [01:47:14] Sean David Morton:  
 Well, no, I don't see that. Absolutely, no way, no how. What I do see is that I see more has to do with the flooding, the changing of seaports, the the one major area that I that I do see just being pounded over and over and over again, especially later this year, is going to be the Florida area area with some major evacuations in Miami, in Saint Petersburg, all across the lower part of Florida.
@@ -1172,7 +1172,7 @@ Or 98 is really shaping up as a lousy year.
 No, it's going to be a you know it's once again it's the year it's a it's a numerologically it's a nine year it's
 
 [02:39:13] Art Bell:  
-The nine it's the year of initiation. Okay, let me tell you something that I I know is going on right now. I can only talk about parts of what I know, and I'm really sorry about that, but I I have promised some people. Sean, there's trouble on Mir. Four of five oxygen systems are down. The wrong kind of gases are building up. A couple of cosmonauts reportedly nearly lost their lives. They're in a life-threatening situation. The Russians cannot get back up to get them. The word is by the Russians to get a shuttle up there. Is a brewing disaster on Mir that's not being reported. Any thoughts?
+The nine it's the year of initiation. Okay, let me tell you something that I I know is going on right now. I can only talk about parts of what I know, and I'm really sorry about that, but I I have promised some people. Sean, there's trouble on Mir. Four of five oxygen systems are down. The wrong kind of gases are building up. A couple of cosmonauts reportedly nearly lost their lives. They're in a life-threatening situation. The Russians cannot get back up to get them. The word is that NASA has been appealed to by the Russians to get a shuttle up there. Is a brewing disaster on Mir that's not being reported. Any thoughts?
 
 [02:39:56] Sean David Morton:  
 Well, I've heard about the oxygen problems that they've had on the news. I mean, you know, the problem is that Mir, our biggest problem with docking with the Mir is that it's just it's so antiquated. I mean, it's just. I remember talking to the astronauts that docked with the Soyuz.
@@ -1559,7 +1559,7 @@ Hi. Hi, Art. This is John. I'm calling from El Cajon.
 Yes, John.
 
 [03:03:29] Caller 13 (John):  
-Yeah, I was just calling to say that I wondered if Sean knew whether or not that if by having he was saying something earlier about the family coming
+Yeah, I was just calling to say that I wondered if Sean knew whether or not that if by having he was saying something earlier about the family coming closer together or something.
 
 [03:03:45] Art Bell:  
 Yes.

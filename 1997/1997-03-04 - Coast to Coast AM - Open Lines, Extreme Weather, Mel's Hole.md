@@ -3678,7 +3678,7 @@ Yeah. Hi.
 Turn your radio.
 
 [02:40:49] Caller 55:  
-Okay, it's delayed on this radio. We know that. Yeah,
+Okay, it's delayed on this radio. We know that. Yeah, it's freaking me out.
 
 [02:40:52] Art Bell:  
 That's why you have to turn it off.
@@ -5422,10 +5422,10 @@ Didn't Maria do? If you don't like my peaches, you don't shake my tree.
 I think she did.
 
 [03:29:58] Caller 75:  
-I'm surprised you
+I'm surprised you haven't played it.
 
 [03:30:01] Art Bell:  
-Listen. I'm going to give you the honors. You know what they are, right?
+Well, listen. I'm going to give you the honors. You know what they are, right?
 
 [03:30:03] Caller 75:  
 Yes, I do.

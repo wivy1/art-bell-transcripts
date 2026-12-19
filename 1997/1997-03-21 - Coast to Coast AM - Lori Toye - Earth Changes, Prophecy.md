@@ -635,10 +635,10 @@ Of course, my parents were quite concerned. Horrified. Probably thought I had go
 Yes.
 
 [01:04:05] Lori Toye:  
-But my friends overall were very supportive. I I was surrounded by good people who understood what the whole process was about, and and they encouraged me. That was sort of where the strength was coming from, and that was good. That was very good. But it's not an easy job being a No,
+But my friends overall were very supportive. I I was surrounded by good people who understood what the whole process was about, and and they encouraged me. That was sort of where the strength was coming from, and that was good. That was very good. But it's not an easy job being a prophet by any means.
 
 [01:04:31] Art Bell:  
-Because you're not rendering good news necessarily, Lori. Hold on, we'll be right back to you. My guest is Lori Toye. She is a prophet. She'll be right back.
+No, because you're not rendering good news necessarily, Lori. Hold on, we'll be right back to you. My guest is Lori Toye. She is a prophet. She'll be right back.
 
 [01:06:15] Art Bell:  
 Well, good morning everybody. I am Art Bell and Lori Toye is my guest. She is one of our nation's great prophets. And we'll get back to her in a moment.
