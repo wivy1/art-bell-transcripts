@@ -1468,7 +1468,7 @@ True, true, but if if we incrementally start at least to move that direction a l
 I think our next president is going to have to have a comprehensive, real energy policy in place. I think that our next president absolutely cannot escape that fact. Never been on this program before, to the best of my knowledge, and so here you go, a physician, a leading expert on near-death experience, and at that, a physician. So he did a documentary, I think, called "The Day I Died," and it's his first book. And anytime we can get an expert in this area, boy, I'm all for it. After all, those are the big questions, right? Once more, open lines. Anything you want to do is totally fair game. First time caller, line. You're on the air. Top of the morning.
 
 [01:53:00] Caller 12:  
-Morning, Art. Hi. Fabulous to be on the show. I want to thank you very much for taking my call. I have a comment for for a lot of the listeners who are who are doubtful about the about the reasons behind the climate change.
+Morning, Art. Hi. It's fabulous to be on the show. I want to thank you very much for taking my call. I have a comment for for a lot of the listeners who are who are doubtful about the about the reasons behind the climate change.
 
 [01:53:12] Art Bell:  
 All right.
@@ -1642,7 +1642,7 @@ That there's really hell down there.
 Yes.
 
 [02:00:41] Art Bell:  
-Well, I don't know. I'll tell you this: this recording is backed up by a. I'm trying to remember. I believe yes, it was Reuters News. Reuters News carried the story. A good, legitimate news service carried the story, and it was about a hole drilled in Siberia. Now, there are those who say this is contemporary urban legend. And a long time ago, I received what I consider to be an authentic recording. They drilled down miles into the earth. The story on on Reuters said that they they lowered microphones. They were hearing noises. They lowered microphones into this very, very, very deep hole that they created in the ground, and then heard what you're about to hear. And when they did, they-well, you can imagine-they packed up that hole and they took. Actually, I think they just took off running and gave up the project. That's the story, anyway, such as it is. And these are the sounds from hell. Can you imagine lowering a microphone and hearing this? That's the original recording. I that's that's horrible stuff. I mean, it's hard to even imagine. It's easier to say, "Ha, that's an urban legend or something." But that that was forwarded to me by a good source a long time ago. A lot of times when we did this, we'd put up the the Reuters story for you, but will not do that this time. West of the Rockies, you're on the air. Hi,
+Well, I don't know. I'll tell you this: this recording is backed up by a. I'm trying to remember. I believe yes, it was Reuters News. Reuters News carried the story. A good, legitimate news service carried the story, and it was about a hole drilled in Siberia. Now, there are those who say this is contemporary urban legend. And a long time ago, I received what I consider to be an authentic recording. They drilled down miles into the earth. The story on on Reuters said that they they lowered microphones. They were hearing noises. They lowered microphones into this very, very, very deep hole that they created in the ground, and then heard what you're about to hear. And when they did, they-well, you can imagine-they packed up that hole and they took. Actually, I think they just took off running and gave up the project. That's the story, anyway, such as it is. And these are the sounds from hell. Can you imagine lowering a microphone and hearing this? That's the original recording. I that's that's horrible stuff. I mean, it's hard to even imagine. It's easier to say, "Ha, that's an urban legend or something." But that that was forwarded to me by a good source a long time ago. A lot of times when we did this, we'd put up the the Reuters story for you, but we'll not do that this time. West of the Rockies, you're on the air. Hi,
 
 [02:02:47] Caller 15 (Tom):  
 Art.
@@ -1657,7 +1657,7 @@ Hey, this is Tom from Springfield, Oregon.
 Hey, Tom.
 
 [02:02:52] Caller 15 (Tom):  
-I just first of all been listening to you for quite a long time, and really, really enjoy your show. It's awesome.
+I just, first of all, I've been listening to you for quite a long time, and really, really enjoy your show. It's awesome.
 
 [02:03:01] Art Bell:  
 Thank you.

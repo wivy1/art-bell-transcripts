@@ -1073,7 +1073,7 @@ No, no, I'm the only one walking the righteous path. It's terrible to be in it's
 You're the only one running an angry path. You're on a totally angry path.
 
 [01:34:06] J.C.:  
-I have a right. I'm watching my country be destroyed by hippies.
+I have a right to be angry. I'm watching my country be destroyed by hippies.
 
 [01:34:10] Art Bell:  
 You're gonna by hippies. You're gonna have a heart attack, J.C.
@@ -1271,7 +1271,7 @@ Very quick.
 Your friend Dr. Tess Gerritsen and her devil book. I'm going to preach against her when she calls, so she better be ready.
 
 [01:39:22] Art Bell:  
-Bye, bye, J.C. I'm Art Bell, and this is Coast to Coast AM. Lesbian Tupperware parties. Good morning, everybody. Well, that was enough of that, and we'll get back to whatever news you want to talk about very shortly. That man has a lot of pathology at work there. It's a great morning, a great night, a great day, whatever the case may be, wherever you are. It's all of you, all the way to the very end of the program this night. And by the way, of course, I'll be here for the weekend as well. I'm Art Bell. This is Coast to Coast AM. All right, collecting myself. There is actually an article that backs up what I'm saying about invisibility. Strange and unusual as it may seem, you can read it for yourself on `coasttocoastam.com`, they're very close to a technology that they claim actually might make things and people invisible. What would you do if you had the opportunity to be invisible for a day or a week, or, well, I guess nobody would really want a lifetime, as in Memoirs of an Invisible Man. But given even a little short experience at the game, what would you do? All right, let's go. Such a hard choice. Let's go to this wild card line and say, Sage, you are on the air.
+Bye, bye, J.C. I'm Art Bell, and this is Coast to Coast AM. Lesbian Tupperware parties. Good morning, everybody. Well, that was enough of that, and we'll get back to whatever it is you want to talk about very shortly. That man has a lot of pathology at work there. It's a great morning, a great night, a great day, whatever the case may be, wherever you are. It's all of you, all the way to the very end of the program this night. And by the way, of course, I'll be here for the weekend as well. I'm Art Bell. This is Coast to Coast AM. All right, collecting myself. There is actually an article that backs up what I'm saying about invisibility. Strange and unusual as it may seem, you can read it for yourself on `coasttocoastam.com`, they're very close to a technology that they claim actually might make things and people invisible. What would you do if you had the opportunity to be invisible for a day or a week, or, well, I guess nobody would really want a lifetime, as in Memoirs of an Invisible Man. But given even a little short experience at the game, what would you do? All right, let's go. Such a hard choice. Let's go to this wild card line and say, Sage, you are on the air.
 
 [01:41:05] Caller 16 (Sage):  
 Hey, this is Sage calling from Oakland.

@@ -1798,10 +1798,10 @@ Right.
 So you're saying prediction twenty-four is wrong?
 
 [02:00:49] Caller 27 (Mikey):  
-No, I'm not going. I'm not going. That's not my prediction. I just wanted to keep him from pulling down the average of next year's correct predictions.
+No, I'm not going to. I'm not going to. That's not my prediction. I just wanted to keep him from pulling down the average of next year's correct predictions.
 
 [02:00:56] Art Bell:  
-I understand how you're feeling.
+I understand how you feel.
 
 [02:00:58] Caller 27 (Mikey):  
 Mine would be right if I you know if I predicted that.
@@ -2320,7 +2320,7 @@ Hi. You haven't got there yet, but I made a prediction last year. I think it was
 Hold on a sec.
 
 [02:24:09] Caller 34 (Gary):  
-Didn't exactly come true, but it sort of did because if you remember right, Putin and the Chinese premier signed a twenty-year friendship pact.
+It didn't exactly come true, but it sort of did because if you remember right, Putin and the Chinese premier signed a twenty-year friendship pact.
 
 [02:24:17] Art Bell:  
 Well, what I recorded for number seventy was Russian crime mafia joins with the Chinese.
@@ -2617,7 +2617,7 @@ All right. Thank you.
 All right. Bye.
 
 [02:37:12] Art Bell:  
-That is prediction number officially number forty-three. Of course, he has had health problems, as you know. Wonder where he is. I suppose if you consider his health problems on the one hand, and in other words, he should probably be fairly sedentary anyway. They've probably got him hidden away, just reading books or something. He is ten times less visible than normal vice president, and normal vice president is barely visible. First time caller line, you're on the air.
+That is prediction number officially number forty-three. Of course, he has had health problems, as you know. Wonder where he is. I suppose if you consider his health problems on the one hand, and in other words, he should probably be fairly sedentary anyway. They've probably got him hidden away, just reading books or something. He is ten times less visible than the normal vice president, and the normal vice president is barely visible. First time caller line, you're on the air.
 
 [02:37:51] Caller 38 (Blue Moon Rising):  
 Good morning, Art.
@@ -2845,7 +2845,7 @@ And you're sincerely telling me that we already have computers with self-awarene
 Self-awareness.
 
 [02:45:51] Art Bell:  
-Else, you can tell me.
+What else you can tell me?
 
 [02:45:52] Caller 42 (Jeff):  
 No, they're just like everybody else. They wonder where they came from and what's going to happen after they die. They feel the same as we do.

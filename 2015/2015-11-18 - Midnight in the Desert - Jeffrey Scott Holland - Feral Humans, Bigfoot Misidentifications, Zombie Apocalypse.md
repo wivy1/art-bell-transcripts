@@ -878,7 +878,7 @@ Well, you saw one about a week ago. The mouse.
 That was just a mouse, sir. It didn't shift. It did vanish very quickly, but it didn't shift.
 
 [01:11:51] Caller 4:  
-Yeah, it was just in the shape of a mouse, so didn't want to frighten you.
+Yeah, it was just in the shape of a mouse, so it didn't want to frighten you.
 
 [01:11:56] Art Bell:  
 Oh, wait a minute. So you're saying you are a shapeshifter. You were the mouse.
@@ -1219,7 +1219,7 @@ What would cause? If you go to a funeral now, somebody sits up, turns their head
 Wait a minute. Let's back up a little bit. You're telling me you go to a funeral, and the person who is supposedly dead sits up.
 
 [01:33:02] Caller 9:  
-Yeah, sits up, turns the head, and says, "No."
+Yeah, sits up, turns their head, and says, "No."
 
 [01:33:08] Art Bell:  
 You're really screwing with us here, sir.
@@ -2032,7 +2032,7 @@ I've thought the same thing, Art.
 Really? See, it just shows you how far down the road of disconnect we have gone. We're all going to die. Yeah, you take care, my friend.
 
 [02:01:59] Jeffrey Scott Holland:  
-It is only a matter of time, I think, until we hear the zombie defense in court.
+It is only a matter of time, I think, until we hear of the zombie defense in court.
 
 [02:02:05] Art Bell:  
 Yeah, no doubt. No doubt at all. And sure enough, I mean, if somebody were trying to pin me down to take a chunk off my face, why I'd fill them full of holes, no question about it. To the phone we go. Hello, you're on the air. Hello? Yes, hello.
@@ -2427,10 +2427,13 @@ Oh yeah, you betcha we do. You bet. I don't know if you remember me. You and me 
 Now he's talking to ham radio, folks.
 
 [02:24:04] Caller 25:  
-Yeah, I think I was the second one to ever talk to you after you put your loop for 17 meters on your motorhome.
+Yeah. And I think I was the second one to ever talk to you after you put your loop for 17 meters on your motorhome.
 
 [02:24:12] Art Bell:  
-Oh yes, yeah. It makes it very distinguishable. Listen, the show is ending. Do you want to do the honors and say good night, world?
+Oh yes. Yeah, it makes it very distinguishable.
+
+[02:24:14] Art Bell:  
+Listen, the show is ending. Do you want to do the honors and say good night, world?
 
 [02:24:19] Caller 25:  
 Oh, I would love to.
@@ -2442,7 +2445,13 @@ All right, all 25 time zones. Good night, world. That's what you want to say.
 All 25 time zones. Good night, world. And it's great to have the Bell back. Thank you, Art.
 
 [02:24:35] Art Bell:  
-You're welcome. Thank you, and listen, Jeffrey Scott Holland. I think. Thank you.
+You're welcome.
+
+[02:24:36] Caller 25:  
+Thank you.
+
+[02:24:37] Art Bell:  
+And listen, Jeffrey Scott Holland. I think. Thank you.
 
 [02:24:42] Jeffrey Scott Holland:  
 Thank you for the opportunity. It's been even more surreal the second time around than the first.
