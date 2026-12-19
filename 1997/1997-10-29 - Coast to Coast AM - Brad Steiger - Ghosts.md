@@ -695,7 +695,13 @@ But no, that's right. It wouldn't be a correct point of view in your eyes.
 Well, there's only one correct, because there's only one truth. You have many truths, no matter how many people you have, then you have no truth.
 
 [01:41:18] Brad Steiger:  
-Well, from your point of view, you are always right, and you're always going to win. And God bless you. And there is no arguing. There's no arguing with you. There's no discussion with you.
+Well, from your point of view, you are always right, and you're always going to win. And God bless you.
+
+[01:41:24] Art Bell:  
+And there is no arguing.
+
+[01:41:25] Brad Steiger:  
+There's no arguing with you. There's no discussion with you.
 
 [01:41:28] Caller 1 (John):  
 You know, you can argue all you want, but that I never argue. Don't make you.
@@ -1505,7 +1511,13 @@ Good morning, it's Jim calling from Anchorage,
 Anchorage, Alaska.
 
 [02:55:39] Caller 7 (Jim):  
-Yes, sir. It was mentioned reincarnation, and then someone mentioned the Hebrews 9:27 that they only have one time to live. Correct. Yes. And you know something interesting about Hebrews is that it's the only book in the New Testament, at least that I know of, where the author is unknown. And there are five references to Isaiah and John the Baptist, and they're all in harmony with each other. And yet, this one in Hebrews is in harm is out of harmony with the rest, and if you read Hebrews, it's very uninspiring. It was like it was written by, inspired by a man instead of being inspired by God. And there's something else in Hebrews too that kind of endears it to preachers because it mentions you got to give ten percent of what you make to the church. That's right. Yes. Yeah. So I can't believe in reincarnation. I believe John the Baptist was reincarnated from Elias or Elijah.
+Yes, sir. It was mentioned reincarnation, and then someone mentioned the Hebrews 9:27 that they only have one time to live.
+
+[02:55:50] Art Bell:  
+Correct, yes.
+
+[02:55:51] Caller 7 (Jim):  
+And you know something interesting about Hebrews is that it's the only book in the New Testament, at least that I know of, where the author is unknown. And there are five references to Isaiah and John the Baptist, and they're all in harmony with each other. And yet, this one in Hebrews is in harm is out of harmony with the rest, and if you read Hebrews, it's very uninspiring. It was like it was written by, inspired by a man instead of being inspired by God. And there's something else in Hebrews too that kind of endears it to preachers because it mentions you got to give ten percent of what you make to the church. That's right. Yes. Yeah. So I can't believe in reincarnation. I believe John the Baptist was reincarnated from Elias or Elijah.
 
 [02:56:50] Art Bell:  
 Mm-hmm. Mm-hmm.

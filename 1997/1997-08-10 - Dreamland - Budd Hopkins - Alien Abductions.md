@@ -287,7 +287,13 @@ They're going to come forward. They're going to stop.
 Sure, absolutely. And so, witness intimidation is the basic method that the debunkers have used. And that's not just inductions, of course. That's all cases. That's whether it's somebody from the military coming forward about a military experience or cover up information or whatnot, or whether this is a simple sighting report. If you're a police sergeant and you're hoping to make lieutenant, and you've had a low-level sighting, you're not going to come forward with that at all.
 
 [00:41:46] Art Bell:  
-No, I didn't see one of those. All right, Budd, hold tight. We'll get back to you after the top of the hour. You've got a good little break here. I want to take one second out and tell everybody that in a few moments there's a program on TBS You might want to go set your VCR right now. It begins in about two minutes or so. And I suspect pieces and parts or portions of my program are going to be on that. So set a VCR. Stay with Dreamland. Topics on TBS beginning in about two minutes. That's a don't miss it kind of warning. I'm Art Bell from an area near Dreamland. This is Dreamland.
+No, I didn't see one of those. All right, Budd, hold tight. We'll get back to you after the top of the hour.
+
+[00:41:51] Budd Hopkins:  
+You've got a good little break here.
+
+[00:41:53] Art Bell:  
+I want to take one second out and tell everybody that in a few moments there's a program on TBS You might want to go set your VCR right now. It begins in about two minutes or so. And I suspect pieces and parts or portions of my program are going to be on that. So set a VCR. Stay with Dreamland. Topics on TBS beginning in about two minutes. That's a don't miss it kind of warning. I'm Art Bell from an area near Dreamland. This is Dreamland.
 
 [00:43:30] Ross Mitchell (recording):  
 AM fifteen hundred KSTP. From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
@@ -731,7 +737,13 @@ All right, we know sightings are increasing. Mexico has been absolutely incredib
 Yeah, well, I feel that they're increasing too, and it's a hard one to call. Absolutely, for the simple reason that what you hear about is just what you hear about. It doesn't necessarily mean that you hear about everything that's going on in these cases. It's a little harder to conceal a huge crop circle than it is to conceal an abduction, where the abductee may not want to tell anybody or may not know to report it to, etc. But beyond that problem, which is a very large one, it's my feeling that there is a momentum to this, and that there are more abductions, and that they are the UFO occupants are getting even a little more sloppy in their carrying out these abductions. More mistakes are being made.
 
 [01:35:57] Art Bell:  
-You would be surprised. I get calls from people who say, "Boy, I'd like to be abducted." Yeah. What do you say to those folks?
+You would be surprised. I get calls from people who say, "Boy, I'd like to be abducted."
+
+[01:36:01] Budd Hopkins:  
+Yeah.
+
+[01:36:02] Art Bell:  
+What do you say to those folks?
 
 [01:36:07] Budd Hopkins:  
 Well, I could just say that if they talk to somebody who had the experience, they probably wouldn't feel that way. Now, this is an interesting thing. I've had. This is a very subtle point, but I've had people say, " Well, even though I was terrified and I went through the, you know, the mill with these experiences, and I've had some physical aftereffects that were unpleasant, et cetera, still, in some level, my horizons have been expanded. That's unmistakable. I have a new sense of the universe that's very different than that that I had before these experiences, and so forth. So, on some level, it's had positive aspects, which, of course, I think, quite true lot of people, but I have never met a single abductee who, when I asked him, " Would you want your child to go through this?" Ever said yes.

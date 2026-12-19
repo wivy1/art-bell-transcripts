@@ -130,7 +130,13 @@ Ghost AM with Art Bell. International callers may reach Art in the Kingdom of Ny
 Once again, here I am. Good morning, everybody. Ghost stories again tonight. Ghost to Ghost AM in extended overtime. We'll get back to it in a moment. Now, back to our Wild Card Line. You're back on the air again.
 
 [00:35:46] Caller 3:  
-How you doing, Art? All right, I'll just recap it for a little bit. Actually, I was looking for some important papers you know and I was scrummaging around boxes and stuff and I was digging in this one box and I came across a picture of this girl who acted in a movie about Marie Laveau. And you know, you're an affectionate for exotic girls and stuff.
+How you doing, Art?
+
+[00:35:47] Art Bell:  
+All right.
+
+[00:35:48] Caller 3:  
+I'll just recap it for a little bit. Actually, I was looking for some important papers you know and I was scrummaging around boxes and stuff and I was digging in this one box and I came across a picture of this girl who acted in a movie about Marie Laveau. And you know, you're an affectionate for exotic girls and stuff.
 
 [00:36:10] Art Bell:  
 Oh yes,

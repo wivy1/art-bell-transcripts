@@ -168,7 +168,7 @@ This harbinger event.
 I know that much acknowledged, though. Yeah, Ed, is it possible? Is it possible? Even though it seems, I grant you, unlikely given what's already happened, but is how possible is it that it could be wrong?
 
 [00:22:43] Edward A. Dames:  
-I would put probably an 80 to 85 likelihood, based upon my own 21 years of experience in error rates, I'd say there's a maximum of 15% that it would be wrong. Max.
+I would put probably an 80% to 85% likelihood, based upon my own 21 years of experience in error rates, I'd say there's a maximum of 15% that it would be wrong. Max.
 
 [00:22:58] Art Bell:  
 I'm going to cling to that.
@@ -662,7 +662,7 @@ But the plan that this plan that I'm proposing and that I'm working with the Apo
 Yes.
 
 [00:53:15] Jim Bell:  
-Yeah. Okay. Well, they just love to bid a proof of concept project, say for the city of San Diego, that would be that would match the energy profile use of the city, Sandy. You know, some commercial, some industrial.
+Yeah. Okay. Well, they just love to bid a proof of concept project, say for the city of San Diego, that would be that would match the energy profile use of the city of San Diego. You know, some commercial, some industrial.
 
 [00:53:28] Art Bell:  
 Yeah, but who pays for it, Jim?

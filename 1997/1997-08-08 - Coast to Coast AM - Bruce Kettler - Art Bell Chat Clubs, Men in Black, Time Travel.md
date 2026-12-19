@@ -117,7 +117,13 @@ University of Wyoming, huh? I am interested in this crop circle thing. They have
 Hi, Art. It's Vince in Chicago.
 
 [00:16:25] Art Bell:  
-Vince in Chicago. Vince, how am I doing? I'm doing all right, but I'm going to have to ask you to hold on. Can you hold tight? Sure. All right, stand by, Vince. We'll be right back.
+Vince in Chicago. Vince, how am I doing? I'm doing all right, but I'm going to have to ask you to hold on. Can you hold tight?
+
+[00:16:30] Caller 2 (Vince):  
+Sure.
+
+[00:16:30] Art Bell:  
+All right, stand by, Vince. We'll be right back.
 
 [00:19:36] Art Bell:  
 I've had a revelation. Came to me during this last break. Not only will I make this, and I've got my first man in black waiting. Claimed man in black will be the judge of that. So we're going to make that a man in black line, a line for time travelers, or a line for anybody who claims to actually have a time machine. How about that for a combination line? Any man in black, any time travelers, or any person out there claiming to be an actual a possessor of a time machine. I'd really like to talk to somebody with the time machine, I'd make it madman, but I'm afraid his time may be up. If you follow me, I do. So it's going to be an interesting evening.
@@ -1236,7 +1242,13 @@ Yeah. Can I use my chat room handle?
 Well, yeah, sure.
 
 [01:06:18] Caller 7 (Jemai):  
-Yeah, this is Jemai here in Houston. All right. I always want to say hi to everybody in the chat room. One thing, but like, I was wondering if your guest knew anything about what was going to happen in the year 2000 on May the 5th.
+Yeah, this is Jemai here in Houston.
+
+[01:06:21] Art Bell:  
+All right.
+
+[01:06:22] Caller 7 (Jemai):  
+I always want to say hi to everybody in the chat room. One thing, but like, I was wondering if your guest knew anything about what was going to happen in the year 2000 on May the 5th.
 
 [01:06:30] Art Bell:  
 Well, that would be the planetary alignment.
@@ -3350,7 +3362,13 @@ Well, it's a way. It's my way. Thank you.
 Hey, hey, no problem. Your show rules, man. That's the only word for it. It rules.
 
 [02:41:27] Art Bell:  
-Thank you. Take care. All right. Bye bye. It is different, as you may have noticed. I try and do different stuff all the time, and tonight I just felt like I don't know. I just felt like doing something a little lighter. It's been a pretty heavy week, to say the least. West of the Rockies, you're on the air. Hello.
+Thank you. Take care.
+
+[02:41:28] Caller 23:  
+All right.
+
+[02:41:28] Art Bell:  
+Bye bye. It is different, as you may have noticed. I try and do different stuff all the time, and tonight I just felt like I don't know. I just felt like doing something a little lighter. It's been a pretty heavy week, to say the least. West of the Rockies, you're on the air. Hello.
 
 [02:41:48] Caller 24 (Michael):  
 Oh, glad to make it through. This is Michael. I'm calling from downtown Salt Lake City.

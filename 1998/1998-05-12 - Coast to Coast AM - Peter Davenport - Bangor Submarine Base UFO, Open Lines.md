@@ -845,7 +845,7 @@ Yeah.
 All right. Why don't you play this for us?
 
 [01:13:24] Caller 6 (Sandy):  
-Okay. And it sounds really deep. And the first few times I heard it, I had to listen several times before I really realized what he was saying. But I'm going to.
+Okay. And it sounds really deep. And the first few times I heard it, I had to listen several times before I really realized what he was saying. But I'm going to play it.
 
 [01:13:34] Art Bell:  
 Oh, you mean there's a voice?
@@ -920,7 +920,7 @@ No, it really sounds strange. Oh, Sandy.
 Got that clicking noise in the back.
 
 [01:15:21] Art Bell:  
-Oh Sandy, rewind it one last time. There is no question about it. I wish we were together. Do you have any idea of who that is, Sandy?
+Oh Sandy, rewind it one last time. There is no question about it. It says, "I wish we were together." Do you have any idea of who that is, Sandy?
 
 [01:15:31] Caller 6 (Sandy):  
 Absolutely not. But we did find out after you know the house was kind of active, and my daughter went and she had a little friend there in the neighborhood, and her mother said that there was a murder and suicide in that house, and it had happened in there was two bathrooms, and it had happened in one of the bathrooms. Well, I had always never felt alone in that one bathroom. I never used it because I always felt something else there.

@@ -594,7 +594,13 @@ Good morning, everybody. Great to be here. My guest is Albert Taylor. His book, 
 And that's when you have experiences, right?
 
 [01:10:23] Art Bell:  
-Yeah, that's right. That's exactly right. Sometimes it's the other way around. Sometimes the morning sleep will be somewhat disturbed, and I'll have the experiences then. Other times, and more times than not, it's in the afternoon. Right, right. And I have not yet been able to let go. Now there, I can envision two ways that I can let go. One is, you can explain to me how I can do it on my own. Or two, I could have you come and soul nap me.
+Yeah, that's right. That's exactly right. Sometimes it's the other way around. Sometimes the morning sleep will be somewhat disturbed, and I'll have the experiences then. Other times, and more times than not, it's in the afternoon.
+
+[01:10:38] Albert Taylor:  
+Right, right.
+
+[01:10:40] Art Bell:  
+And I have not yet been able to let go. Now there, I can envision two ways that I can let go. One is, you can explain to me how I can do it on my own. Or two, I could have you come and soul nap me.
 
 [01:10:58] Albert Taylor:  
 Yeah, I get so many requests. I think I'm going to create an astro bus. I'm going to pull up and blow the horn.

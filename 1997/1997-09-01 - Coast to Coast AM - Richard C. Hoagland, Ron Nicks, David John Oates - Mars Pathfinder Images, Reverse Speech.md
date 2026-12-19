@@ -86,7 +86,13 @@ Good morning. Hi Art, this is Sarah in Kingston, Washington.
 Hello Sarah. Welcome back.
 
 [00:25:28] Caller 2 (Sarah):  
-Thank I was really fascinated by the media and how they dealt with Diana. I was watching Saturday night, the Sunday morning BBC broadcast, right? And that, as you know, was the first time that this issue of the paparazzi and the media's reflectiveness started. And from then on, everybody picked up on it. And to me, the media basically used it as an excuse to talk about themselves.
+Thank I was really fascinated by the media and how they dealt with Diana. I was watching Saturday night, the Sunday morning BBC broadcast. 
+
+[00:25:42] Art Bell:  
+Right.
+
+[00:25:43] Caller 2 (Sarah):  
+And that, as you know, was the first time that this issue of the paparazzi and the media's reflectiveness started. And from then on, everybody picked up on it. And to me, the media basically used it as an excuse to talk about themselves.
 
 [00:25:59] Art Bell:  
 Well, I'm not sure that would be considered something they would want to do. They did it because the early news was that the paparazzi were to blame. I just couldn't see that could possibly be, and I still, frankly, doubt that is the case. I think they just were a bunch of what they are-right vultures.
@@ -1772,7 +1778,13 @@ All right, go ahead. Okay, well this reversal is a past tense that says released
 Yes.
 
 [02:31:54] David John Oates:  
-Okay, we'll do it one more time. Let me go brain, let me. What brain? I mean, what is she talking about? I have no idea. I have no idea either. Let me play you one more reversal about the brain. This is a word I've never ever heard before on any of the Mars that I've done. So let's run this one
+Okay, we'll do it one more time. Let me go brain, let me. What brain? I mean, what is she talking about?
+
+[02:32:00] Art Bell:  
+I have no idea.
+
+[02:32:01] David John Oates:  
+I have no idea either. Let me play you one more reversal about the brain. This is a word I've never ever heard before on any of the Mars that I've done. So let's run this one
 
 [02:32:19] Donna Shirley (recording):  
 As well. There may be some rocks that are entrained in the airbag, and we may pull them in if they're free. But that doesn't represent a problem for us.
@@ -2172,7 +2184,13 @@ That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-
 Well, once again, yes, I am here. Good morning, everybody. It is great to be here. Ron Nicks and Richard C. Hoagland are my guests, and they will be back in a moment, and we'll have it explained to us what is so special about quartz. I always thought quartz in rock was a fairly common occurrence. So we'll see what we can find out about that in a moment as they come back. Hearing this country reminds me to remind you tomorrow night at the beginning of program hour one, Merle Haggard. That's tomorrow night five. Now back to Ron Nicks and Richard C. Hoagland, gentlemen. Quartz doesn't surprise me. What is unusual about quartz? I thought that was a very common element in rocks.
 
 [03:05:58] Ron Nicks:  
-It is a common element, but it's also what makes up glass, right? And the problem is, and the amount of it they found.
+It is a common element, but it's also what makes up glass. 
+
+[03:06:01] Art Bell:  
+Right.
+
+[03:06:01] Ron Nicks:  
+And the problem is, and the amount of it they found.
 
 [03:06:04] Richard C. Hoagland:  
 Yeah, the problem is the kind of rock that they're assuming has to exist there cannot exist on Mars.

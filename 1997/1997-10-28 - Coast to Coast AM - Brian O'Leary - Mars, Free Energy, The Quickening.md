@@ -815,7 +815,13 @@ Oh, I thought she may have mentioned it to you, and I heard the other morning th
 Okay, would you turn your radio off, please?
 
 [01:09:44] Caller 13:  
-I'm sorry. Is that better? Just off, all the way off. Click. There we go. I unplugged it. It's a clock radio. There you go. And the other morning, you, a gentleman called in, wanting you to do a show on Freemasons.
+I'm sorry. Is that better?
+
+[01:09:46] Art Bell:  
+Just off, all the way off.
+
+[01:09:47] Caller 13:  
+Click. There we go. I unplugged it. It's a clock radio. There you go. And the other morning, you, a gentleman called in, wanting you to do a show on Freemasons.
 
 [01:09:59] Art Bell:  
 Mm-hmm.
@@ -1133,7 +1139,13 @@ Yeah, I know, but he rose. God raised him from the dead. You find that the grave
 Well, I'm not sure that it is. Thank you. I'm not sure that it is. I don't. I don't think that you should draw a conclusion based on the views of a single guest. Now, is there a general movement in that direction? I don't know. Is there a general movement away from God? The belief in God, I don't know. There are those who would say church attendance is up, not down, that we are becoming more spiritual, not less. So I don't have those answers, frankly, but I do certainly agree that the interview that I did with Patsy, or Harlot, as you will, was extremely disturbing. I think that she believed every word she said. In other words, in so far as you can declare somebody to be the genuine article, she was that. And perhaps some of you did not hear the last hour of that program, but one of the most disturbing parts of that interview occurred toward the end, and she had had a five-year-old child, who had been killed by her ex-husband. We didn't learn the manner of the killing, but she alluded to that fact that her five-year-old had been killed by her ex-husband, and Patsy was square with the idea that she's going straight to hell without passing Go. That she is hell-bound, she has embraced Satan, and says she's going to hell. And so I asked her toward the end of the program, but you know, Patsy, what about your five-year-old? Your five-year-old, surely being an innocent and being killed by your ex, is going to heaven, not hell. So you're going to be in hell, and your five-year-old is going to be in heaven. And she said, wrong. Before my five-year-old was killed, I took steps to ensure that my child would go to hell. And I found that to be one of the more disturbing things I've heard a person say in my entire life. First time caller line, you're on the air. Hello.
 
 [01:35:01] Caller 19:  
-Hi, Art. Yes. Wow, it's good to talk to you. I'm glad I got through.
+Hi, Art.
+
+[01:35:02] Art Bell:  
+Yes.
+
+[01:35:03] Caller 19:  
+Wow, it's good to talk to you. I'm glad I got through.
 
 [01:35:05] Art Bell:  
 Glad you did.
@@ -2210,7 +2222,19 @@ Since the Phoenix events.
 Yes. Yes.
 
 [03:03:41] Caller 34 (Steve):  
-I went down there and I, you know, met Richard, and I met Ken Johnston and you know Vance Davis. Oh yes. And we talked some data, talked shop, and had a great time in that stratospheric environment. It was very very rich to be able to go down there and you know talk with these people. Excellent. And I met Keith Rowland. Oh you did. Down there yeah.
+I went down there and I, you know, met Richard, and I met Ken Johnston and you know Vance Davis.
+
+[03:03:48] Art Bell:  
+Oh yes.
+
+[03:03:49] Caller 34 (Steve):  
+And we talked some data, talked shop, and had a great time in that stratospheric environment. It was very very rich to be able to go down there and you know talk with these people.
+
+[03:04:01] Art Bell:  
+Excellent.
+
+[03:04:01] Caller 34 (Steve):  
+And I met Keith Rowland. Oh you did. Down there yeah.
 
 [03:04:05] Art Bell:  
 That's right.

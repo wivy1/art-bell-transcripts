@@ -580,7 +580,13 @@ I'm saying that we, as we presently are living, are all the time made in one way
 But I'm not sure in real life how that boils down to the way you react. Let's go back to the last example we had. Your boss fires you; he's a jerk. You were doing a great job. So, what does Guy Finley do?
 
 [00:53:52] Guy Finley:  
-He wakes up. That what I call waking up means we simply become aware of whatever thoughts and feelings may be going through us at that moment, we become observant of ourselves, and we can recognize in that awareness, Art, what is forming, what's against me. Do you ever go saltwater fishing?
+He wakes up. That what I call waking up means we simply become aware of whatever thoughts and feelings may be going through us at that moment, we become observant of ourselves. 
+
+[00:54:05] Art Bell:  
+Yes.
+
+[00:54:05] Guy Finley:  
+And we can recognize in that awareness, Art, what is forming, what's against me. Do you ever go saltwater fishing?
 
 [00:54:13] Art Bell:  
 I have.
@@ -751,7 +757,13 @@ Did you like that movie?
 Yes.
 
 [01:05:40] Guy Finley:  
-I knew you did. That was a great movie, wasn't it? Yes. Because he at one point he started to leave town because the bullies were too much. Remember that? Yep. And then he realized that he'd have no life if he let them push him around.
+I knew you did. That was a great movie, wasn't it?
+
+[01:05:43] Art Bell:  
+Yes.
+
+[01:05:44] Guy Finley:  
+Because he at one point he started to leave town because the bullies were too much. Remember that? Yep. And then he realized that he'd have no life if he let them push him around.
 
 [01:05:56] Art Bell:  
 That's right.
@@ -861,7 +873,13 @@ I'm ready.
 Here they come. First-time caller line, you're on the air with Guy Finley, good morning.
 
 [01:17:10] Caller 1 (John):  
-Hello, Art. Hello, Guy. How you doing?
+Hello, Art.
+
+[01:17:11] Art Bell:  
+Hello.
+
+[01:17:12] Caller 1 (John):  
+Guy. How you doing?
 
 [01:17:13] Art Bell:  
 Hello. Where are you, sir?
@@ -1191,7 +1209,19 @@ Falls out, doesn't it? Yeah. That's because you are in control of the paper. It'
 Guy, I've had.
 
 [01:35:18] Art Bell:  
-I'm sorry. Caller, hold on, just one second. I want to react to what Guy said. Yes. The crumpling of the paper, Guy. Yes. Metaphorically, let us assume that I am an author.
+I'm sorry. Caller, hold on, just one second. I want to react to what Guy said.
+
+[01:35:22] Guy Finley:  
+Yes.
+
+[01:35:23] Art Bell:  
+The crumpling of the paper, Guy.
+
+[01:35:24] Guy Finley:  
+Yes.
+
+[01:35:25] Art Bell:  
+Metaphorically, let us assume that I am an author.
 
 [01:35:30] Guy Finley:  
 Yes.

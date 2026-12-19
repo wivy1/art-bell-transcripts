@@ -754,7 +754,13 @@ Okay.
 But he did sound good. I agree.
 
 [00:56:42] Caller 7:  
-Okay, and maybe another timeline some night before Christmas. Oh, sure. Okay, and one last thing: what is the alternate states of America. I wondered. It sounds to me like another dimension or another timeline. What do you think?
+Okay, and maybe another timeline some night before Christmas.
+
+[00:56:45] Art Bell:  
+Oh, sure.
+
+[00:56:47] Caller 7:  
+Okay, and one last thing: what is the alternate states of America. I wondered. It sounds to me like another dimension or another timeline. What do you think?
 
 [00:56:56] Art Bell:  
 The alternate states of America. You heard that? Yeah. No, but if there is another timeline and you know a parallel dimensional universe, then it's entirely possible. But I doubt they would call themselves the alternate states of America. They would call themselves the United States of America. But it might be a very different U.S.

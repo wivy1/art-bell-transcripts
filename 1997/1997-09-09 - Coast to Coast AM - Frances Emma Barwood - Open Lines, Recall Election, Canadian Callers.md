@@ -395,7 +395,13 @@ Bye.
 Bye. No. Could that be true? Could that really be true? Now that would blow me away. Anybody else hear that? Somebody filling in for Rush. Di said, "What do you think of when you think of America?" She said, "Pahrump, Nevada." I don't know if I buy that. We'll see. First time caller line, you're on the air. Hi.
 
 [00:39:19] Caller 7 (Bill):  
-Yes, Art. Yes, this is Bill from Cleveland.
+Yes, Art.
+
+[00:39:20] Art Bell:  
+Yes.
+
+[00:39:20] Caller 7 (Bill):  
+This is Bill from Cleveland.
 
 [00:39:22] Art Bell:  
 Hi, Bill.

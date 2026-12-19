@@ -1278,7 +1278,7 @@ Not, you know, one foot in, one foot out.
 Huh. And Ricky Nelson.
 
 [01:49:53] Laurie Jacobson:  
-Oh, this is the most amazing story. I have never told this story before. Nelson bought Errol Flynn's old estate, and when he was separated from his wife, he lived there with his daughter Tracy.
+Oh, this is the most amazing story. I have never told this story before. Ricky Nelson bought Errol Flynn's old estate, and when he was separated from his wife, he lived there with his daughter Tracy.
 
 [01:50:11] Art Bell:  
 Right.
@@ -1296,7 +1296,7 @@ The bedroom door. But other than that, nothing had been touched. Well, she decid
 I didn't. I couldn't stay in anything like that. I absolutely couldn't stay. I'd be gone.
 
 [01:52:15] Laurie Jacobson:  
-Said that when she was younger, none of her girlfriends would spend the night at her house, and she just treated it like a pet. She said the house had a weird energy, and I just looked on it like it was some sort of pet. And after Rick died, she said the energy in the house went from playful to completely malevolent.
+Tracy said that when she was younger, none of her girlfriends would spend the night at her house, and she just treated it like a pet. She said the house had a weird energy, and I just looked on it like it was some sort of pet. And after Rick died, she said the energy in the house went from playful to completely malevolent.
 
 [01:52:38] Art Bell:  
 Malevolent.

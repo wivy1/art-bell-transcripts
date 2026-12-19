@@ -2838,7 +2838,19 @@ James, yes, here's what I think we ought to do since we're coming toward the end
 Yes.
 
 [03:21:47] Art Bell:  
-In the form of your tape, let him examine it. Right. To you, I suggest that you go up onto the web and look at the photographs he's got up there. Right. And then, when you both have reconciled and are prepared to argue what you've both seen, right? Then we get back together again.
+In the form of your tape, let him examine it.
+
+[03:21:49] Richard C. Hoagland:  
+Right.
+
+[03:21:49] Art Bell:  
+To you, I suggest that you go up onto the web and look at the photographs he's got up there.
+
+[03:21:54] Richard C. Hoagland:  
+Right.
+
+[03:21:55] Art Bell:  
+And then, when you both have reconciled and are prepared to argue what you've both seen, right? Then we get back together again.
 
 [03:22:02] James Collier:  
 Right. And what I'd like is Richard and I both to force this into Congress. Either way, both of our material.

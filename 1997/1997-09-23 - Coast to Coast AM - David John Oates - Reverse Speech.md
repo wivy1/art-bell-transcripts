@@ -440,7 +440,13 @@ Okay.
 Which operates a subsidiary in New York called the Council on Foreign Relations.
 
 [00:28:55] David John Oates:  
-Oh, here we go. There you go. Ah, here we go. You obviously meant that because backwards, you say exactly the same thing. Ah, here we go. Ah, here we go. Oh. Ah, here we go. Hear that? Yes, I do. And let's run that forwards and backwards. Ah, here we go. And backwards. Ah, do we go?
+Oh, here we go. There you go. Ah, here we go. You obviously meant that because backwards, you say exactly the same thing. Ah, here we go. Ah, here we go. Oh. Ah, here we go. Hear that?
+
+[00:29:09] Art Bell:  
+Yes, I do.
+
+[00:29:10] David John Oates:  
+And let's run that forwards and backwards. Ah, here we go. And backwards. Ah, do we go?
 
 [00:29:17] Art Bell:  
 There we go. At least I'm congruent.

@@ -446,7 +446,13 @@ I know that, but they dropped that original reason, right?
 It was on hold because I was not running for another term.
 
 [01:06:12] Art Bell:  
-Yeah, and you were going to be gone in three months anyway. Right? Or three months from is it from now?
+Yeah, and you were going to be gone in three months anyway.
+
+[01:06:14] Frances Emma Barwood:  
+Right.
+
+[01:06:14] Art Bell:  
+Or three months from is it from now?
 
 [01:06:17] Frances Emma Barwood:  
 It's my term ends in December.

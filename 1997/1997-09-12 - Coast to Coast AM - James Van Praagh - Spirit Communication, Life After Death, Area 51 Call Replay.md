@@ -224,7 +224,13 @@ But occasionally, along comes somebody who is.
 Correct. That's right. Yes, I am that way, and I. But there are certain. It's very interesting because there are certain skills tight.
 
 [00:19:30] Art Bell:  
-We're at the bottom of the hour, and I've got to break here. All right, we'll be right back. This is Coast to Coast AM.
+We're at the bottom of the hour, and I've got to break here.
+
+[00:19:43] James Van Praagh:  
+All right.
+
+[00:19:44] Art Bell:  
+We'll be right back. This is Coast to Coast AM.
 
 [00:21:20] Art Bell:  
 James Van Praagh, back in a moment.
@@ -3333,7 +3339,13 @@ Really scary.
 All right, thanks very much for the call, and I do understand. I am skeptical of channelers. I am even skeptical of mediums. James Van Praagh is a medium, not a psychic, but a medium. I am told he is the best at what he does, and I am told this by people that I trust and believe in. I have a hard time with it, as I do with channeling. And a lot of people out there say I have not given channeling a fair shake, and my only problem is that, and I'll, you know, I'm trying, but there is such, there's too much room for fraud, just flat out fraud, and I'm not sure how one separates the wheat from the chaff. In the case of James Van Praagh, I did it by listening to many of you and by listening to a lot of people that I have respect for say, look, he's the real thing. You better give him a shot, and so I thought I would. Hi there, west of the Rockies. You're on the air.
 
 [02:40:11] Caller 18:  
-Hi, Art. Let me get the radio. Thank you. First of all, have you ever heard of a scientific journal called the Skeptical Inquirer?
+Hi, Art. Let me get the radio.
+
+[02:40:13] Art Bell:  
+Thank you.
+
+[02:40:17] Caller 18:  
+First of all, have you ever heard of a scientific journal called the Skeptical Inquirer?
 
 [02:40:23] Art Bell:  
 Sure, they write about me all the time.

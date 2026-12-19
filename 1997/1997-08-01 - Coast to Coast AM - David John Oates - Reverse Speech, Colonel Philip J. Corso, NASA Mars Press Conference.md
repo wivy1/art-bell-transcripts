@@ -467,7 +467,13 @@ Okie dokie. There is a mandatory going back, and you've got to give me a couple 
 Yeah. Okay. Well,
 
 [00:36:37] Art Bell:  
-Now these this was when David was very young, early in his reverse speech life, when he had infant when his now children were just infants, you know, right? Babbling baby talk.
+Now these this was when David was very young, early in his reverse speech life, when he had infant when his now children were just infants, you know. 
+
+[00:36:46] David John Oates:  
+Right.
+
+[00:36:47] Art Bell:  
+Babbling baby talk.
 
 [00:36:49] David John Oates:  
 Yeah, and I'm very close to my kids. I know people probably don't know. I've got twin daughters, and they are now ten years old. I've raised them by myself since they were three years of age. So we have a very close bond. Actually, quite fascinating. They're completely opposite from each other. One is tall and skinny and brunette, and the other is short and plump and blonde.

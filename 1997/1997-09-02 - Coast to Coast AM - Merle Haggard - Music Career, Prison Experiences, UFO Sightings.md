@@ -269,7 +269,19 @@ Yes. Yes. Yes. A lot of us have kind of lost that, you know, through the modern 
 There's a theory that they're calling the zero point that we've some time over the last 250 million years, some 40 times, we've wound to a complete stop and had the poles reverse polarity and stand still, as it's spoken in the Bible, as sun stood still, and some people believe it actually occurred about eleven thousand something years ago, and then we started in the other direction.
 
 [00:27:07] Art Bell:  
-That's right. Like a reset button gets pushed. Right. I'm a believer in that. I think that happened. I really believe it happened. And I think it's foolish to imagine that we've just been around once. I think that civilizations probably have come and gone, and that the Earth has been here a long time. But you know, somehow, and I'm you know, I'm really not a an all-fired environmentalist, but I'm also not blind to what's going on. And it's easy to see that we're undergoing. I mean, fish dying by the millions off the coast with this new hard. They're closing waters in Maryland. We can't go swimming because of this new Pfiesteria thing. And the Antarctic has cellular changes, not just cellular, but DNA changes in small animals. And our weather is changing. It's all headed toward an event, and I'm really curious. I wonder what it's going to be.
+That's right. Like a reset button gets pushed.
+
+[00:27:10] Merle Haggard:  
+Right.
+
+[00:27:12] Art Bell:  
+I'm a believer in that.
+
+[00:27:13] Merle Haggard:  
+I think that happened. I really believe it happened.
+
+[00:27:15] Art Bell:  
+And I think it's foolish to imagine that we've just been around once. I think that civilizations probably have come and gone, and that the Earth has been here a long time. But you know, somehow, and I'm you know, I'm really not a an all-fired environmentalist, but I'm also not blind to what's going on. And it's easy to see that we're undergoing. I mean, fish dying by the millions off the coast with this new hard. They're closing waters in Maryland. We can't go swimming because of this new Pfiesteria thing. And the Antarctic has cellular changes, not just cellular, but DNA changes in small animals. And our weather is changing. It's all headed toward an event, and I'm really curious. I wonder what it's going to be.
 
 [00:28:07] Merle Haggard:  
 I think the most valuable thing on Earth very soon is going to be water. I mean, something. You know, like you're talking about that that deal you sell there, the storage, the put away for the rainy day thing.
@@ -1847,7 +1859,19 @@ Hello. Hello. Yeah, this is Brian from Ground Zero once again.
 Phoenix, huh?
 
 [02:43:43] Caller 8 (Brian):  
-Yeah, Phoenix. Okay. Anyways, this is actually kind of like a fantasy land for me. One, being with talking with Merle Haggard, being a musician such as I am, and also talking with you again, Art, being a DJ such as myself here in Phoenix, really awesome thing to do. But I do have one question for Merle. I basically I don't know if you've heard me lately before, Art, but I did write a tune referring towards your book about the quickening, and it'll be done probably September 15. I'll send you a copy, and hopefully you'll like it. Thank you. I hope it's heavy, but you'll like it. But one question for Merle is, what do you think about Art's book, The Quickening El Nino in the Pacific, and possibly this upcoming winter, and all hell's basically going to break loose on the West Coast.
+Yeah, Phoenix.
+
+[02:43:44] Merle Haggard:  
+Okay.
+
+[02:43:45] Caller 8 (Brian):  
+Anyways, this is actually kind of like a fantasy land for me. One, being with talking with Merle Haggard, being a musician such as I am, and also talking with you again, Art, being a DJ such as myself here in Phoenix, really awesome thing to do. But I do have one question for Merle. I basically I don't know if you've heard me lately before, Art, but I did write a tune referring towards your book about the quickening, and it'll be done probably September 15. I'll send you a copy, and hopefully you'll like it.
+
+[02:44:22] Art Bell:  
+Thank you.
+
+[02:44:23] Caller 8 (Brian):  
+I hope it's heavy, but you'll like it. But one question for Merle is, what do you think about Art's book, The Quickening El Nino in the Pacific, and possibly this upcoming winter, and all hell's basically going to break loose on the West Coast.
 
 [02:44:44] Art Bell:  
 All right. Well, yeah, I don't think he's had a chance to read my book yet.

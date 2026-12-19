@@ -3249,7 +3249,13 @@ Well, after I'd been making fidgets for about a year, I had bought four thousand
 Yeah,
 
 [02:54:03] Mr. Fidget:  
-And I went in there with a big old handful of key rings, and we put them down on the table. I said, "Let's see what we can make." And he put together one of those little things, and he called it a skew. P S Q U E is how he spelled it, but I shortened it to S K E W just for people. Skew, yeah, skew. It's a skew. You know, it's always a skew. It's always at different angles. Oh, very good. Yes, right. And it's basically you know that's got to be some sort of a universal law you know because it's all circles you know it's got to be some sort of a process law.
+And I went in there with a big old handful of key rings, and we put them down on the table. I said, "Let's see what we can make." And he put together one of those little things, and he called it a skew. P S Q U E is how he spelled it, but I shortened it to S K E W just for people. Skew, yeah, skew. It's a skew. You know, it's always a skew. It's always at different angles.
+
+[02:54:23] Art Bell:  
+Oh, very good. Yes, right.
+
+[02:54:24] Mr. Fidget:  
+And it's basically you know that's got to be some sort of a universal law you know because it's all circles you know it's got to be some sort of a process law.
 
 [02:54:34] Art Bell:  
 Are there people who think that you're one fidget short of a full fidget set?
@@ -3894,7 +3900,13 @@ Well, you can go into the store there, I guess, and get an ice cream or somethin
 Actually, they're closed.
 
 [03:13:23] Art Bell:  
-They're all they're closed. Ha ha ha ha. They didn't come down and open for this. Well, listen, Markey, thank you, and say hello to all of America and Canada and about half the world. Okay, hello. All right, put Mr. Fidget back on because people want to talk to him. Thanks, Markey.
+They're all they're closed. Ha ha ha ha. They didn't come down and open for this. Well, listen, Markey, thank you, and say hello to all of America and Canada and about half the world.
+
+[03:13:33] Caller 28 (Markey):  
+Okay, hello.
+
+[03:13:36] Art Bell:  
+All right, put Mr. Fidget back on because people want to talk to him. Thanks, Markey.
 
 [03:13:41] Caller 28 (Markey):  
 Okay. Okay, Art Bell.

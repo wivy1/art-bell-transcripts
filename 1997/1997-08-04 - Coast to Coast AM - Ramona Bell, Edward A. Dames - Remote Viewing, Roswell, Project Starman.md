@@ -2507,4 +2507,10 @@ Thank you.
 And Ramona.
 
 [03:11:27] Art Bell:  
-Good night. Good night. All right. Well, we've done it again. Tomorrow night, Bob Guccione, of Penthouse magazine fame, is going to be here. We will ask him about First Amendment issues, as you might imagine. And we're going to also ask him about cancer, because his wife has cancer, and she's well on the way to being free of it, and he thinks he's got the answer. Tomorrow night, Bob Guccione. Good night.
+Good night.
+
+[03:11:28] Ed Dames:  
+Good night.
+
+[03:11:28] Art Bell:  
+All right. Well, we've done it again. Tomorrow night, Bob Guccione, of Penthouse magazine fame, is going to be here. We will ask him about First Amendment issues, as you might imagine. And we're going to also ask him about cancer, because his wife has cancer, and she's well on the way to being free of it, and he thinks he's got the answer. Tomorrow night, Bob Guccione. Good night.
