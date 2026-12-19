@@ -784,2347 +784,2353 @@ Yes.
 It was too bad, you know. They should just put them to death and save us.
 
 [00:53:58] Art Bell:  
-Oh, I see. All right, that was your argument then for the death penalty. I think I finally follow you. East of the Rockies. East of the Rockies. You're on the air. Hello.
-
-[00:54:05] Caller 16 (Charles):  
-Hi, this is Charles from Maine.
+Oh, I see. All right, that was your argument then for the death penalty. I think I finally follow you. East of the Rockies.
 
 [00:54:06] Art Bell:  
-Hello, Charles from Maine.
+Hey, I'm up in a chat room. It's called Chit Chat. That's actually the name of it. Chit Chat. So that's on my website. So if you happen to be on my website checking those those new photographs we've got of crop circles, you might want to take a good, careful look at those and then pop over to the the Chit Chat room. I thought I would try it, and that's where I am presently. One of my own chat rooms. So there you are, Chit Chat. It's called Chit Chat. Come on in. Water's fine. First time caller line. You're on the air. Hi.
 
-[00:54:08] Caller 16 (Charles):  
-How you doing?
-
-[00:54:08] Art Bell:  
-I'm doing.
-
-[00:54:09] Caller 16 (Charles):  
-I may have encountered a psychic the other day or something.
-
-[00:54:14] Art Bell:  
-You may have encountered a psychic.
-
-[00:54:16] Caller 16 (Charles):  
-Yeah. See, I was walking along the street, and I met this girl, and I was talking to her for a few minutes.
-
-[00:54:22] Art Bell:  
-Yeah.
-
-[00:54:23] Caller 16 (Charles):  
-And she said, right out of the blue, she said, "Art Bell is cool," and I said, "Yeah, Art Bell rules." And she said, "No, you don't understand. Art Bell is cool." And I said, "Yeah, like I said, yeah, I know." And she said, "I want you to say Art Bell is cool," and I said, Art Bell is cool, and she said, Okay, who is Art Bell? And I said, Well, Art Bell's more famous than Elvis, and she wouldn't say anything more about it. And I have no idea how she knew I listened to Art Bell or anything. I never met her.
-
-[00:55:08] Art Bell:  
-Well, you know what I'd do if I were you?
-
-[00:55:09] Caller 16 (Charles):  
-What?
-
-[00:55:11] Art Bell:  
-You got a window there, right?
-
-[00:55:12] Caller 16 (Charles):  
-Yes.
-
-[00:55:13] Art Bell:  
-I'd check and be sure that nobody's looking in.
-
-[00:55:18] Caller 16 (Charles):  
-Yeah, it's on the second floor, and I got some shades, but I do have a fan normally in the window.
-
-[00:55:25] Art Bell:  
-Well, it's a very small movement from where you've already been with this young lady to the next stage,
-
-[00:55:34] Caller 16 (Charles):  
-Yeah,
-
-[00:55:35] Art Bell:  
-Which is when she'll start bringing you meals and gifts,
-
-[00:55:38] Caller 16 (Charles):  
-And maybe some absolutely fresh flowers,
-
-[00:55:40] Art Bell:  
-Something like that. That's right. Anything could happen now, and as I said, I would check your window. Hey, I'm up in a chat room. It's called Chit Chat. That's actually the name of it. Chit Chat. So that's on my website. So if you happen to be on my website checking those those new photographs we've got of crop circles, you might want to take a good, careful look at those and then pop over to the the Chit Chat room. I thought I would try it, and that's where I am presently. One of my own chat rooms. So there you are, Chit Chat. It's called Chit Chat. Come on in. Water's fine. First time caller line. You're on the air. Hi.
-
-[00:56:29] Caller 17 (Mark):  
+[00:54:44] Caller 16 (Mark):  
 Well, hello, Art.
 
-[00:56:31] Art Bell:  
+[00:54:46] Art Bell:  
 Hi.
 
-[00:56:32] Caller 17 (Mark):  
+[00:54:47] Caller 16 (Mark):  
 Hi, this is Mark in La Grande, Oregon.
 
-[00:56:34] Art Bell:  
+[00:54:49] Art Bell:  
 Ah, yes, sir.
 
-[00:56:34] Caller 17 (Mark):  
+[00:54:49] Caller 16 (Mark):  
 Yes, did you receive a fax from me this evening?
 
-[00:56:37] Art Bell:  
+[00:54:52] Art Bell:  
 I don't know.
 
-[00:56:38] Caller 17 (Mark):  
+[00:54:53] Caller 16 (Mark):  
 I was about the frogs.
 
-[00:56:40] Art Bell:  
+[00:54:55] Art Bell:  
 Frogs? What about them?
 
-[00:56:42] Caller 17 (Mark):  
+[00:54:57] Caller 16 (Mark):  
 Well, we here in Oregon, they have found frogs with five and eleven legs.
 
-[00:56:47] Art Bell:  
+[00:55:02] Art Bell:  
 Great.
 
-[00:56:48] Caller 17 (Mark):  
+[00:55:03] Caller 16 (Mark):  
 Yeah. Yeah, I sent you the article. It was on. It was in our. Newspaper. Grande Oregon newspaper.
 
-[00:56:58] Art Bell:  
+[00:55:13] Art Bell:  
 Yes.
 
-[00:56:59] Caller 17 (Mark):  
+[00:55:14] Caller 16 (Mark):  
 And they're they're not headed for Paris. They become more common in Oregon ponds.
 
-[00:57:05] Art Bell:  
+[00:55:20] Art Bell:  
 Well,
 
-[00:57:05] Caller 17 (Mark):  
+[00:55:20] Caller 16 (Mark):  
 Associated Press.
 
-[00:57:06] Art Bell:  
+[00:55:21] Art Bell:  
 Unfortunately, it's not just Oregon. It's pretty much the whole country right now.
 
-[00:57:11] Caller 17 (Mark):  
+[00:55:26] Caller 16 (Mark):  
 Yeah, I think this might be a part of the quickening.
 
-[00:57:14] Art Bell:  
+[00:55:29] Art Bell:  
 Well, it's part of our environmental difficulty, there's no question about that. When you begin seeing these kinds of deformities, that's the beginning. When you begin seeing, as they are in the Antarctic now, actual genetic change, why then, then you've got something very serious going on. And we talked a bit about that with Ed Dames the other night. Wildcard line, you're on the air. Hi.
 
-[00:57:44] Caller 18:  
+[00:55:59] Caller 17:  
 I'm Art. Hi. Got through finally. I'm calling because of the thing that you mentioned about the brains of prisoners and how they were different from what
 
-[00:57:56] Art Bell:  
+[00:56:11] Art Bell:  
 I was talking about was the brains of murderers.
 
-[00:58:00] Caller 18:  
+[00:56:15] Caller 17:  
 Right, murderers and serial killers.
 
-[00:58:03] Art Bell:  
+[00:56:18] Art Bell:  
 Yes,
 
-[00:58:03] Caller 18:  
+[00:56:18] Caller 17:  
 and I had just talked to a man yesterday who is the head of Violence Research Foundation, and he was telling me some very interesting information of what they found out. He was familiar with Professor Professor Rain, who was on the show on the twenty was it twenty twenty or Dateline?
 
-[00:58:21] Art Bell:  
+[00:56:36] Art Bell:  
 Dateline, I think.
 
-[00:58:22] Caller 18:  
+[00:56:37] Caller 17:  
 Dateline, and he was also familiar with much more resolution than what the show came out with, and that is that if a child, for example, the formula infant formula is made from soybeans, have high enough of a high dose of magnesium that it can get into the brains of infant children. So between zero and four months if they are given. Getting this infant formula, they can have brain problems, including that one that we are mentioning with the murderers.
 
-[00:58:56] Art Bell:  
+[00:57:11] Art Bell:  
 All right.
 
-[00:58:57] Caller 18:  
+[00:57:12] Caller 17:  
 Also—
 
-[00:58:57] Art Bell:  
+[00:57:12] Art Bell:  
 Do you wanna, do you wanna hold on during the break, which we have to go to right now? We have no choice. Yes, this is a very, very interesting story. Six out of ten murderers show this anomaly. Think of the implications. Well, there is a raging argument going on. Here's another fact about these new crop circles: "Art, although it is a truly beautiful crop circle, is not a star of David. It is more of a pentagram of occult lore." And then this: "Art, I don't know what these people are looking at—but the star below is clearly a star of David. Two interlocking triangles. You were right." Well, I don't know. Maybe it depends on which one that you're looking at. I have no idea. All I do know is that these things are so absolutely astounding, that you've got to get up and see them. Even if you've got to borrow a friend's computer, they're brand new ones. You'll see it in the news area, the beginning of the news area on the website, and they are astounding. And I do not believe that any human being could have done them. They are at www.artbell.com. And you are back on the air again. Hello.
 
-[01:00:10] Caller 18:  
+[00:58:25] Caller 17:  
 Ah, hi. It's again me talking about the prisoners. The Justice Department, by the way, Art, has never done research on the brains of prisoners. Have done a hair analysis, blood and urine analysis to find out what is out of kilter, what is out of sync. It's really amazing. Anyhow, according to Red Hodges of the Violence Research Foundation, who, by the way, would be a very interesting subject to interview on this. He's done a really thorough job on it. He said that these these young people grow up having had the soy based milk. They then have their apparently their brains are more open at these very early stages. They get this excess manganese in there, and they either go into drugs, they go into violence, all sorts of things. Apparently, the neural receptors are more empty, and the serotonin can't leap over there. Well,
 
-[01:01:01] Art Bell:  
+[00:59:16] Art Bell:  
 whatever the case is, would
 
-[01:01:03] Caller 18:  
+[00:59:18] Caller 17:  
 help.
 
-[01:01:03] Art Bell:  
+[00:59:18] Art Bell:  
 Whatever the case is, if we find somebody with definite characteristics that would mean they would be inclined toward violence, specifically murder.
 
-[01:01:13] Caller 18:  
+[00:59:28] Caller 17:  
 Yes.
 
-[01:01:13] Art Bell:  
+[00:59:28] Art Bell:  
 What should we do?
 
-[01:01:14] Caller 18:  
+[00:59:29] Caller 17:  
 Well, I can give you Red Hodges's telephone number. He's in Tustin, California. He'd be happy to be interviewed and would explain it at length.
 
-[01:01:23] Art Bell:  
+[00:59:38] Art Bell:  
 All right. Well, I'll tell you.
 
-[01:01:24] Caller 18:  
+[00:59:39] Caller 17:  
 The way to do it is to chelate out the.
 
-[01:01:26] Art Bell:  
+[00:59:41] Art Bell:  
 All right. I'll tell you what. I'll tell you what. You provide that to me privately, and I don't know that that's proven yet. To chelate that you're able to chelate anything out, but it would be an interesting avenue to explore. In other words, to slowly take all that out, if it's possible. I don't think they know that just yet. East of the Rockies, you're on the air. Hi.
 
-[01:01:49] Caller 19 (Tim):  
+[01:00:04] Caller 18 (Tim):  
 Hello, Art.
 
-[01:01:50] Art Bell:  
+[01:00:05] Art Bell:  
 Hello.
 
-[01:01:50] Caller 19 (Tim):  
+[01:00:05] Caller 18 (Tim):  
 Hi. This is Tim in Orlando.
 
-[01:01:52] Art Bell:  
+[01:00:07] Art Bell:  
 Okay, Tim, extinguish your radio for us.
 
-[01:01:54] Caller 19 (Tim):  
+[01:00:09] Caller 18 (Tim):  
 Just did.
 
-[01:01:55] Art Bell:  
+[01:00:10] Art Bell:  
 Good.
 
-[01:01:55] Caller 19 (Tim):  
+[01:00:10] Caller 18 (Tim):  
 How you doing?
 
-[01:01:56] Art Bell:  
+[01:00:11] Art Bell:  
 Fine.
 
-[01:01:57] Caller 19 (Tim):  
+[01:00:12] Caller 18 (Tim):  
 Have you have you seen Contact yet?
 
-[01:02:00] Art Bell:  
+[01:00:15] Art Bell:  
 No. Embarrassingly, no. I we have a movie theater here in Pahrump that has several screens, but it's not playing on any of them. Which means I've got to drive 120 miles to see it, and so I have not yet done that. And I'm dying to see it, dying to see it. I talked to Leonard Nimoy. I think over the weekend or prior to the weekend, he said he was going Sunday. So tomorrow night he's going to have the advantage. He will have seen it, and I will not have.
 
-[01:02:27] Caller 19 (Tim):  
+[01:00:42] Caller 18 (Tim):  
 Ah, well, believe it or not, and I may have been seeing things, but I don't think it was. There's a crop circle in it.
 
-[01:02:34] Art Bell:  
+[01:00:49] Art Bell:  
 I've heard that from a number of people.
 
-[01:02:37] Caller 19 (Tim):  
+[01:00:52] Caller 18 (Tim):  
 I left an email for you about it.
 
-[01:02:38] Art Bell:  
+[01:00:53] Art Bell:  
 Where? Maybe it was you then. Where?
 
-[01:02:41] Caller 19 (Tim):  
+[01:00:56] Caller 18 (Tim):  
 Well, there's a scene where they have a picture of or a scene of the Japanese version of the machine, the large machine that does the transporting, and there's a jet, jump jet type thing that flies through the picture. And what drew me drew me to it was that I was looking at the exhaust and how the special effects were so so complete that they actually had the distortion of the exhaust on the horizon beyond the jet. And as I followed the exhaust down to about at about four o'clock from the aircraft towards the right corner, this crop circle starts to come out. And I don't recall whether it was two or three circles, but it was this crop circle that I believe I'd seen before.
 
-[01:03:30] Art Bell:  
+[01:01:45] Art Bell:  
 They probably could not resist.
 
-[01:03:32] Caller 19 (Tim):  
+[01:01:47] Caller 18 (Tim):  
 Yeah, I bet you they couldn't.
 
-[01:03:33] Art Bell:  
+[01:01:48] Art Bell:  
 How would you rate the movie on a scale of one to ten? How would you rate it?
 
-[01:03:39] Caller 19 (Tim):  
+[01:01:54] Caller 18 (Tim):  
 I'd have to split the rating from special effects, probably a nine, but it was so full of political correctness and so full of. Oh, I don't know. Yeah, I don't know. I don't. I didn't really appreciate the way that it was portrayed. I think that it was just there was too much propaganda in it.
 
-[01:04:04] Art Bell:  
+[01:02:19] Art Bell:  
 Well,
 
-[01:04:04] Caller 19 (Tim):  
+[01:02:19] Caller 18 (Tim):  
 that's the best I could say.
 
-[01:04:05] Art Bell:  
+[01:02:20] Art Bell:  
 Well, tomorrow night I'm going to have Leonard Nimoy on again. I'll say, and I remember that there was nearly always a a message, not necessarily political, but in latter episodes, I would say it began to be so. In Star Trek, delivered delivered in about the same way. Do you remember that?
 
-[01:04:24] Caller 19 (Tim):  
+[01:02:39] Caller 18 (Tim):  
 Yes, I do.
 
-[01:04:25] Art Bell:  
+[01:02:40] Art Bell:  
 So I'm going to ask tomorrow night Leonard Nimoy about that, and I wonder if they noticed it, knew it, encouraged it, agreed with it, disagreed with it. Many times it was just a moral message of some sort or another. You know what my son wanted to know? He said, “Would you ask Mr. Spock if you could interview Q?”
 
-[01:04:50] Art Bell:  
+[01:03:05] Art Bell:  
 If you could interview Q. So I'll ask him that. West of the Rockies, you're on the air. Hello.
 
-[01:04:54] Caller 20:  
+[01:03:09] Caller 19:  
 How you doing, Art?
 
-[01:04:55] Art Bell:  
+[01:03:10] Art Bell:  
 I'm doing.
 
-[01:04:56] Caller 20:  
+[01:03:11] Caller 19:  
 I found out something interesting looking at the map, and I forgot about things. Do you know about the pictographs that are on the ground above Blythe?
 
-[01:05:07] Art Bell:  
+[01:03:22] Art Bell:  
 No,
 
-[01:05:08] Caller 20:  
+[01:03:23] Caller 19:  
 Blythe, California.
 
-[01:05:08] Art Bell:  
+[01:03:23] Art Bell:  
 Blythe, California.
 
-[01:05:10] Caller 20:  
+[01:03:25] Caller 19:  
 Yeah, I got out a map. I was thinking about that and run a line from Phoenix to Blythe, and these are right above the city of Blythe. And
 
-[01:05:19] Art Bell:  
+[01:03:34] Art Bell:  
 and what do they depict?
 
-[01:05:21] Caller 20:  
+[01:03:36] Caller 19:  
 Well, there's a cougar, there's a spiral, and there's a snake.
 
-[01:05:26] Art Bell:  
+[01:03:41] Art Bell:  
 Mm-hmm.
 
-[01:05:27] Caller 20:  
+[01:03:42] Caller 19:  
 And they're pretty much in line with that 33rd parallel that Hoagland talked about. I just thought it was rather interesting.
 
-[01:05:34] Art Bell:  
+[01:03:49] Art Bell:  
 Who do they imagine put them there?
 
-[01:05:37] Caller 20:  
+[01:03:52] Caller 19:  
 Ah, you'll laugh too. Uh, the Hohokam, they think, did.
 
-[01:05:42] Art Bell:  
+[01:03:57] Art Bell:  
 Really? No, I'm not laughing.
 
-[01:05:44] Caller 20:  
+[01:03:59] Caller 19:  
 So, but yeah, something my I rode by one time, just out my my travels, and saw it, looked at it, thought, oh, this is interesting. And then looking at the map and thought about it.
 
-[01:05:59] Art Bell:  
+[01:04:14] Art Bell:  
 And you drew the line, and you went, aha. Huh. I've got you. All right. Well, thank you. I'll have to take a look at those, given an opportunity. East of the Rockies, you're on the air. Good morning.
 
-[01:06:10] Caller 21:  
+[01:04:25] Caller 20:  
 Good morning, Art. Three quick things, sir.
 
-[01:06:13] Art Bell:  
+[01:04:28] Art Bell:  
 All right.
 
-[01:06:13] Caller 21:  
+[01:04:28] Caller 20:  
 I'm calling you from Rochester, New York.
 
-[01:06:15] Art Bell:  
+[01:04:30] Art Bell:  
 Rochester, yes, sir.
 
-[01:06:16] Caller 21:  
+[01:04:31] Caller 20:  
 The good. You probably know this, but in case you don't, you've switched stations here.
 
-[01:06:20] Art Bell:  
+[01:04:35] Art Bell:  
 Yes, I am aware, and I believe the new station is carrying all five hours.
 
-[01:06:24] Caller 21:  
+[01:04:39] Caller 20:  
 That's right. That's the good news.
 
-[01:06:26] Art Bell:  
+[01:04:41] Art Bell:  
 Huh.
 
-[01:06:26] Caller 21:  
+[01:04:41] Caller 20:  
 Because I always enjoy the first hour of your show, where you know you introduce things and whatnot,
 
-[01:06:31] Art Bell:  
+[01:04:46] Art Bell:  
 set things up, sure.
 
-[01:06:32] Caller 21:  
+[01:04:47] Caller 20:  
 Yeah, on the old station. After when you change time, when we come in the second hour, it was really
 
-[01:06:36] Art Bell:  
+[01:04:51] Art Bell:  
 right.
 
-[01:06:37] Caller 21:  
+[01:04:52] Caller 20:  
 Yeah. So, anyways, two. I have seen Contact twice.
 
-[01:06:41] Art Bell:  
+[01:04:56] Art Bell:  
 Twice now, huh?
 
-[01:06:42] Caller 21:  
+[01:04:57] Caller 20:  
 And that, I guess, speaks for itself. I think it's a great movie. I don't understand these negative reviews it's getting.
 
-[01:06:48] Art Bell:  
+[01:05:03] Art Bell:  
 Where? Everybody I have talked to.
 
-[01:06:52] Caller 21:  
+[01:05:07] Caller 20:  
 All the press.
 
-[01:06:53] Art Bell:  
+[01:05:08] Art Bell:  
 Oh, all the press! What the hell is a press?
 
-[01:06:55] Caller 21:  
+[01:05:10] Caller 20:  
 I know, but you know, you know, you see something and you're moved by it, and it's great and thought provoking and deep and all that, and then you read these reviews that are saying, you know, poppycock and all that, and you're like, where did that come from? How did we see the same movie?
 
-[01:07:08] Art Bell:  
+[01:05:23] Art Bell:  
 Ah, it came from the same place that all of the negative reporting on ufology in general comes from.
 
-[01:07:14] Caller 21:  
+[01:05:29] Caller 20:  
 Well, I guess, but I.
 
-[01:07:16] Art Bell:  
+[01:05:31] Art Bell:  
 It's a little subterranean room below the Denver airport.
 
-[01:07:20] Caller 21:  
+[01:05:35] Caller 20:  
 Yeah. Well, listen. There's been plenty of other. I mean, Close Encounters was well received, and you know, E. T. and other movies. So it's not like you know. I don't know.
 
-[01:07:29] Art Bell:  
+[01:05:44] Art Bell:  
 Yeah, but see, they took a different tact.
 
-[01:07:32] Caller 21:  
+[01:05:47] Caller 20:  
 Right.
 
-[01:07:32] Art Bell:  
+[01:05:47] Art Bell:  
 Close Encounters of the Third Kind. We had a warm, fuzzy little E. T. who was a friend to kids and lived in a closet for a while. The contact is a serious presentation of. Sure. So there's a big difference, and this, of course, they scoff at.
 
-[01:07:48] Caller 21:  
+[01:06:03] Caller 20:  
 Yeah. Well, I didn't think it was propaganda.
 
-[01:07:50] Art Bell:  
+[01:06:05] Art Bell:  
 Uh huh.
 
-[01:07:51] Caller 21:  
+[01:06:06] Caller 20:  
 Last thing, sir, and I'll let you go. No, one more movie thing.
 
-[01:07:54] Art Bell:  
+[01:06:09] Art Bell:  
 Yes.
 
-[01:07:55] Caller 21:  
+[01:06:10] Caller 20:  
 Today, Tuesday, the big day. Go to your local video rental store, because it's out today.
 
-[01:08:02] Art Bell:  
+[01:06:17] Art Bell:  
 What is?
 
-[01:08:03] Caller 21:  
+[01:06:18] Caller 20:  
 Howard Stern's Private Parts in the movie.
 
-[01:08:06] Art Bell:  
+[01:06:21] Art Bell:  
 Ah, I've already seen it.
 
-[01:08:07] Caller 21:  
+[01:06:22] Caller 20:  
 Did you?
 
-[01:08:08] Art Bell:  
+[01:06:23] Art Bell:  
 Yep.
 
-[01:08:08] Caller 21:  
+[01:06:23] Caller 20:  
 What'd you think?
 
-[01:08:10] Art Bell:  
+[01:06:25] Art Bell:  
 I actually thought it was very good.
 
-[01:08:13] Caller 21:  
+[01:06:28] Caller 20:  
 Yeah.
 
-[01:08:13] Art Bell:  
+[01:06:28] Art Bell:  
 You know, it's a it's a funny thing. I think that anybody in radio would appreciate very much that movie because it spent most of its time, frankly, dealing with how he dealt with NBC.
 
-[01:08:25] Caller 21:  
+[01:06:40] Caller 20:  
 Yep.
 
-[01:08:26] Art Bell:  
+[01:06:41] Art Bell:  
 And all the trouble he got into, and I thought it was a riot. I thought it was exceptionally well done. But I can understand the general public.
 
-[01:08:33] Caller 21:  
+[01:06:48] Caller 20:  
 Right.
 
-[01:08:34] Art Bell:  
+[01:06:49] Art Bell:  
 Might not enjoy it as much. A Howard Stern fan or a radio person would really love it.
 
-[01:08:39] Caller 21:  
+[01:06:54] Caller 20:  
 Well, let me ask you this: you know, I'm sure you recognize my voice. You know, I always bring Howard up. Of course. But I will say this, to be fair, though: do you not think the film was somewhat disingenuous in how they presented some things? Like,
 
-[01:08:54] Art Bell:  
+[01:07:09] Art Bell:  
 for example, what?
 
-[01:08:55] Caller 21:  
+[01:07:10] Caller 20:  
 Well, like you know, when he left Washington, it was after that plane crashed into the bridge and the Potomac, and all that. You know the story I'm talking about?
 
-[01:09:04] Art Bell:  
+[01:07:19] Art Bell:  
 No, I mean I understand when he left Washington for New York.
 
-[01:09:08] Caller 21:  
+[01:07:23] Caller 20:  
 All right, but well, see what they don't say in the film is he, I mean, you know, the crash I'm talking about, like ten, fifteen years ago, when that plane crashed into the Potomac.
 
-[01:09:17] Art Bell:  
+[01:07:32] Art Bell:  
 I really don't. But you don't remember that. What is your point?
 
-[01:09:20] Caller 21:  
+[01:07:35] Caller 20:  
 Well, anyways, how on the air Howard Stern called whatever airline had you know whatever airline's plane crashed, called them up on the air and said, " How much is a plane ticket from Florida to the Potomac River?"
 
-[01:09:33] Art Bell:  
+[01:07:48] Art Bell:  
 God, did he really?
 
-[01:09:35] Caller 21:  
+[01:07:50] Caller 20:  
 This was during the time they were still rescuing people out of the river. He was right on the air when that was happening.
 
-[01:09:41] Art Bell:  
+[01:07:56] Art Bell:  
 Well, that's Howard.
 
-[01:09:42] Caller 21:  
+[01:07:57] Caller 20:  
 He got fired for it. Like they don't put that in the movie, and so you know, even though I like him and support him, you know what I mean?
 
-[01:09:48] Art Bell:  
+[01:08:03] Art Bell:  
 That that was not that was not accurate.
 
-[01:09:50] Caller 21:  
+[01:08:05] Caller 20:  
 A little stilted. Anyways, enjoying your show. Looking forward to Leonard Nimoy tomorrow night, sir.
 
-[01:09:54] Art Bell:  
+[01:08:09] Art Bell:  
 All right, take care. No, I didn't know that. Actually, I didn't know that was the real reason that he got fired from Washington. Nevertheless, it was a pretty good movie. I mean, it showed a lot of inside radio goofing around that really does go on. I mean, radio is a very, very strange business. There's no question about it. And when you're doing the kind of stuff that Howard does, it's even stranger because you're constantly at odds with those who employ you, who have very two very distinct feelings about you. One, they love you because of the ratings, because you're a wild man. But two, they hate your guts because you're always getting them in trouble. And these two things tug at management, and management doesn't know what to do, and so they do a lot of silly things. And that's that. That was part of the movie. West of the Rockies, you're on the air. Hi.
 
-[01:10:52] Caller 22 (Judy):  
+[01:09:07] Caller 21 (Judy):  
 Hi, Art. It's Judy in California.
 
-[01:10:54] Art Bell:  
+[01:09:09] Art Bell:  
 Hi there.
 
-[01:10:55] Caller 22 (Judy):  
+[01:09:10] Caller 21 (Judy):  
 How are you?
 
-[01:10:56] Art Bell:  
+[01:09:11] Art Bell:  
 Fine.
 
-[01:10:56] Caller 22 (Judy):  
+[01:09:11] Caller 21 (Judy):  
 I heard that already. I wanted to tell you that you were the very first place I ever surfed to on the net.
 
-[01:11:03] Art Bell:  
+[01:09:18] Art Bell:  
 Really?
 
-[01:11:03] Caller 22 (Judy):  
+[01:09:18] Caller 21 (Judy):  
 Yeah, and I found the cat box.
 
-[01:11:05] Art Bell:  
+[01:09:20] Art Bell:  
 Ah, oh, isn't that a wonderful page?
 
-[01:11:08] Caller 22 (Judy):  
+[01:09:23] Caller 21 (Judy):  
 It is. It's very amusing and entertaining, and I'm really glad that I found it because it was so entertaining. I mean, I was cracking up, and people were like coming over and looking over my shoulder. You know,
 
-[01:11:20] Art Bell:  
+[01:09:35] Art Bell:  
 these are. This is a whole section of our website that has nothing but unusual cat photographs, and believe me when I tell you, some of these are a flat out riot.
 
-[01:11:31] Caller 22 (Judy):  
+[01:09:46] Caller 21 (Judy):  
 Oh yeah, and the little stories that set them up and everything-it's absolutely true.
 
-[01:11:35] Art Bell:  
+[01:09:50] Art Bell:  
 Yep.
 
-[01:11:36] Caller 22 (Judy):  
+[01:09:51] Caller 21 (Judy):  
 I wanted to tell you that I think that you have had particularly outstanding shows recently.
 
-[01:11:41] Art Bell:  
+[01:09:56] Art Bell:  
 They have been, haven't they? Yes. I'm looking forward to a lady I'm going to be interviewing at the top of the hour.
 
-[01:11:49] Caller 22 (Judy):  
+[01:10:04] Caller 21 (Judy):  
 Yes.
 
-[01:11:49] Art Bell:  
+[01:10:04] Art Bell:  
 Claire Sylvia.
 
-[01:11:50] Caller 22 (Judy):  
+[01:10:05] Caller 21 (Judy):  
 Yes.
 
-[01:11:51] Art Bell:  
+[01:10:06] Art Bell:  
 And what do you think about that? Do you think it's possible that when you receive somebody else's organs, you receive some sort of true part of them, genetic memory or memory? I don't even know if it's genetic, but you know, she had a massive transplant, and obviously, a piece of this boy came to her.
 
-[01:12:14] Caller 22 (Judy):  
+[01:10:29] Caller 21 (Judy):  
 Yeah, I find that fascinating too. In fact, I wanted to call in and ask Dannion Brinkley about that subject.
 
-[01:12:26] Art Bell:  
+[01:10:41] Art Bell:  
 Well, you know, you're right. I should have asked him about that myself.
 
-[01:12:30] Caller 22 (Judy):  
+[01:10:45] Caller 21 (Judy):  
 Well, I tried to get through, but I didn't.
 
-[01:12:32] Art Bell:  
+[01:10:47] Art Bell:  
 Anyway, I'm looking very much forward to interviewing her. Thank you, and we'll get to that at the top of the hour, assuming that she's able to get up. It is not a usual hour for her to get up. West of the Rockies, you're on the air. Good morning.
 
-[01:12:47] Caller 23 (Robert):  
+[01:11:02] Caller 22 (Robert):  
 Good morning, Mr. Bell. It’s Robert in San Joaquin Valley.
 
-[01:12:50] Art Bell:  
+[01:11:05] Art Bell:  
 Hi, Robert.
 
-[01:12:50] Caller 23 (Robert):  
+[01:11:05] Caller 22 (Robert):  
 Good morning, sir. You remember last year when you had guests debating whether dogs were more intelligent than cats?
 
-[01:13:01] Art Bell:  
+[01:11:16] Art Bell:  
 Yes.
 
-[01:13:02] Caller 23 (Robert):  
+[01:11:17] Caller 22 (Robert):  
 And the bottom line was that there wasn't enough evidence for cats to win over dogs. Well, I've been reading this new magazine about cats, and in there it explains how they're training cats to be what they call a watch cat, and how they can be trained to turn on lights. How they can protect.
 
-[01:13:28] Art Bell:  
+[01:11:43] Art Bell:  
 I've seen a cat turn on a light, jump up, hit the light switch. No, cats are, I think, smarter than dogs.
 
-[01:13:34] Caller 23 (Robert):  
+[01:11:49] Caller 22 (Robert):  
 I believe so too.
 
-[01:13:35] Art Bell:  
+[01:11:50] Art Bell:  
 No question about it.
 
-[01:13:36] Caller 23 (Robert):  
+[01:11:51] Caller 22 (Robert):  
 And the evidence are pointing to
 
-[01:13:38] Art Bell:  
+[01:11:53] Art Bell:  
 as a matter of fact, cats as watch cats. Cats are so good; they even see things that are not apparent to the human eye.
 
-[01:13:46] Caller 23 (Robert):  
+[01:12:01] Caller 22 (Robert):  
 That's correct.
 
-[01:13:47] Art Bell:  
+[01:12:02] Art Bell:  
 And attack them.
 
-[01:13:49] Caller 23 (Robert):  
+[01:12:04] Caller 22 (Robert):  
 Well,
 
-[01:13:49] Art Bell:  
+[01:12:04] Art Bell:  
 constantly. I mean, haven't you ever seen your cat run across the room and jump on something that wasn't there? Well, just because you couldn't see it doesn't mean it wasn't there.
 
-[01:13:58] Caller 23 (Robert):  
+[01:12:13] Caller 22 (Robert):  
 That's right.
 
-[01:14:00] Art Bell:  
+[01:12:15] Art Bell:  
 And they got it, and they saved you.
 
-[01:14:03] Caller 23 (Robert):  
+[01:12:18] Caller 22 (Robert):  
 Well, I'm just appreciative of the fact that they're publishing a magazine that explains to the novice how intelligent cats are, so they can better understand their own pets. And anyway, I just wanted to mention that fact for those people that are always trying to defend their cats because they love them and they just don't know what to say. And so, anyway, the
 
-[01:14:26] Art Bell:  
+[01:12:41] Art Bell:  
 well, that was that was very nice of you, and I appreciate it. And it's obvious to me, and has been for a long time, that cats are brighter than dogs. Dogs are lovable, happy to see you, and will lick you to death and jump all over you. Cats are far more refined, and they're glad to see you, but they don't have to express it by lapping your face. First time caller line, you're on the air. Hi.
 
-[01:14:50] Caller 24 (Terry):  
+[01:13:05] Caller 23 (Terry):  
 Hi, Art. This is Terry from San Diego, California.
 
-[01:14:53] Art Bell:  
+[01:13:08] Art Bell:  
 Hello, Terry.
 
-[01:14:53] Caller 24 (Terry):  
+[01:13:08] Caller 23 (Terry):  
 Hi. How are you?
 
-[01:14:54] Art Bell:  
+[01:13:09] Art Bell:  
 Fine.
 
-[01:14:55] Caller 24 (Terry):  
+[01:13:10] Caller 23 (Terry):  
 I had a couple things. One thing I wanted to ask you about, and another thing I just had thought of. I know you probably thought of it long ago, but about the UFOs coming over your station in Oregon.
 
-[01:15:06] Art Bell:  
+[01:13:21] Art Bell:  
 Network headquarters.
 
-[01:15:07] Caller 24 (Terry):  
+[01:13:22] Caller 23 (Terry):  
 Yes. Remember the mass telepathic session you held a couple weeks back on your
 
-[01:15:13] Art Bell:  
+[01:13:28] Art Bell:  
 Actually, I've done two of them, but yes.
 
-[01:15:15] Caller 24 (Terry):  
+[01:13:30] Caller 23 (Terry):  
 Oh, okay. I only remember the one, but I wonder if that could have anything to do with it.
 
-[01:15:21] Art Bell:  
+[01:13:36] Art Bell:  
 I would say so.
 
-[01:15:22] Caller 24 (Terry):  
+[01:13:37] Caller 23 (Terry):  
 I would say so too.
 
-[01:15:23] Art Bell:  
+[01:13:38] Art Bell:  
 And I think it would be so cool if we could get one to actually land at my network.
 
-[01:15:29] Caller 24 (Terry):  
+[01:13:44] Caller 23 (Terry):  
 Oh, wouldn't it?
 
-[01:15:30] Art Bell:  
+[01:13:45] Art Bell:  
 Yeah. Something we could work on.
 
-[01:15:32] Caller 24 (Terry):  
+[01:13:47] Caller 23 (Terry):  
 What would you do?
 
-[01:15:34] Art Bell:  
+[01:13:49] Art Bell:  
 Oh well, I actually, you see, we've now done this twice.
 
-[01:15:37] Caller 24 (Terry):  
+[01:13:52] Caller 23 (Terry):  
 Okay.
 
-[01:15:37] Art Bell:  
+[01:13:52] Art Bell:  
 And both times, within two weeks of the first attempt.
 
-[01:15:41] Caller 24 (Terry):  
+[01:13:56] Caller 23 (Terry):  
 Oh right, the first was Phoenix, wasn't it?
 
-[01:15:43] Art Bell:  
+[01:13:58] Art Bell:  
 Phoenix occurred.
 
-[01:15:44] Caller 24 (Terry):  
+[01:13:59] Caller 23 (Terry):  
 That's right.
 
-[01:15:44] Art Bell:  
+[01:13:59] Art Bell:  
 Ah, within days of the second attempt, ah, there was a gigantic sighting in Las Vegas.
 
-[01:15:51] Caller 24 (Terry):  
+[01:14:06] Caller 23 (Terry):  
 Oh.
 
-[01:15:53] Art Bell:  
+[01:14:08] Art Bell:  
 And so I am a little bit concerned about doing a third attempt.
 
-[01:15:57] Caller 24 (Terry):  
+[01:14:12] Caller 23 (Terry):  
 Right. What might happen?
 
-[01:16:00] Art Bell:  
+[01:14:15] Art Bell:  
 What might happen, indeed. And so I, you know, do you think I should do it?
 
-[01:16:05] Caller 24 (Terry):  
+[01:14:20] Caller 23 (Terry):  
 I don't know. I kind of debated whether to take part in your mass telepathic sessions.
 
-[01:16:11] Art Bell:  
+[01:14:26] Art Bell:  
 Oh,
 
-[01:16:11] Caller 24 (Terry):  
+[01:14:26] Caller 23 (Terry):  
 you. I was a little bit. I was excited, but a little bit scared too.
 
-[01:16:14] Art Bell:  
+[01:14:29] Art Bell:  
 Did you? Did you do it?
 
-[01:16:15] Caller 24 (Terry):  
+[01:14:30] Caller 23 (Terry):  
 Yes, I did.
 
-[01:16:17] Art Bell:  
+[01:14:32] Art Bell:  
 Well, you may be responsible for the difficulties of a Phoenix City Council woman, and a big political brouhaha down in Phoenix. Part of that rests on your shoulders. So you see, this is why I'm not exactly sure it would be good to do it again.
 
-[01:16:33] Caller 24 (Terry):  
+[01:14:48] Caller 23 (Terry):  
 Yeah, that's
 
-[01:16:34] Art Bell:  
+[01:14:49] Art Bell:  
 true. Who knows who we might get in trouble?
 
-[01:16:36] Caller 24 (Terry):  
+[01:14:51] Caller 23 (Terry):  
 Yeah, that is true. Never know.
 
-[01:16:39] Art Bell:  
+[01:14:54] Art Bell:  
 Newt Gingrich might lose it for good.
 
-[01:16:42] Caller 24 (Terry):  
+[01:14:57] Caller 23 (Terry):  
 Wouldn't that be a shame? The other thing I had to ask you about was, and I know you just love recalling your old shows, but this was something real important to me, and I fell asleep during it.
 
-[01:16:52] Art Bell:  
+[01:15:07] Art Bell:  
 All right.
 
-[01:16:53] Caller 24 (Terry):  
+[01:15:08] Caller 23 (Terry):  
 Your David Oates one, you had on, and he did the reverse speech of Victor.
 
-[01:16:56] Art Bell:  
+[01:15:11] Art Bell:  
 Yes.
 
-[01:16:58] Caller 24 (Terry):  
+[01:15:13] Caller 23 (Terry):  
 Can you basically just tell me what the outcome on Victor's reverse speech was?
 
-[01:17:01] Art Bell:  
+[01:15:16] Art Bell:  
 Yes. The outcome was that basically was congruent. In other words, Victor, David thought, was telling the truth.
 
-[01:17:12] Caller 24 (Terry):  
+[01:15:27] Caller 23 (Terry):  
 Ah,
 
-[01:17:13] Art Bell:  
+[01:15:28] Art Bell:  
 huh, indeed.
 
-[01:17:14] Caller 24 (Terry):  
+[01:15:29] Caller 23 (Terry):  
 Okay, that was one I was real interested in hearing about, and I fell asleep right before he had it on.
 
-[01:17:19] Art Bell:  
+[01:15:34] Art Bell:  
 Oh, that was a very important show. Shouldn't have missed that.
 
-[01:17:22] Caller 24 (Terry):  
+[01:15:37] Caller 23 (Terry):  
 I know, but you know, sometimes you get so tired, you just your voice just soothes you to sleep.
 
-[01:17:27] Art Bell:  
+[01:15:42] Art Bell:  
 I understand.
 
-[01:17:28] Caller 24 (Terry):  
+[01:15:43] Caller 23 (Terry):  
 Thanks a million, Art. It was great talking to you.
 
-[01:17:30] Art Bell:  
+[01:15:45] Art Bell:  
 Great talking to you. And coming up next is Claire Sylvia. That is, I think, coming up next if we can get her up. Following Claire Sylvia, tomorrow night Leonard Nimoy, or Mr. Spock, as you will, will be here. Thursday night, Friday morning, we're going to have a show about the Men in Black. Finally, Jim Keith is his name. He'll be here at the beginning of the program. So that's what's ahead for this week, plus a couple of things that may occur, that as of yet I cannot reveal, but they may be they may be coming up as surprises. So stand by for all of that coming up next. Claire Sylvia, I'm Art Bell, and this is CBC.
 
-[01:19:11] Art Bell:  
+[01:17:26] Art Bell:  
 My guest in a moment is going to be a lady named Claire Sylvia. Claire is back somewhere near Boston, and there was a 20/20 piece done on Claire who received the heart and lungs of a young boy, and I'm going to kind of let her tell it in her own way, and we're going to explore it. I never did see the piece; I heard it, and as you know, we did a whole program on the subject, or maybe you don't know, but what you're about to hear is absolutely remarkable. So we'll get to that in a moment.
 
-[01:21:10] Art Bell:  
+[01:19:25] Art Bell:  
 Now back Massachusetts, someplace, and Claire Sylvia. Claire, are you there?
 
-[01:21:16] Claire Sylvia:  
+[01:19:31] Claire Sylvia:  
 Yes, I am. Hi, Art.
 
-[01:21:17] Art Bell:  
+[01:19:32] Art Bell:  
 Hi, I hear you just fine. Are you in Boston?
 
-[01:21:22] Claire Sylvia:  
+[01:19:37] Claire Sylvia:  
 I'm south of Boston, going out towards the Cape. I live right, well, actually, overlooking the ocean. It's quite beautiful here. Little town called Hull.
 
-[01:21:31] Art Bell:  
+[01:19:46] Art Bell:  
 Oh, okay. I heard about you, Claire, and it provoked hours of conversation on this talk program, and I assume many others as well. If you can give us a little history, you received a transplant, but there must have been a lot that went before that for you. You began to get ill. How old are you now?
 
-[01:21:51] Claire Sylvia:  
+[01:20:06] Claire Sylvia:  
 I'm—in a few days, I'll be fifty-seven.
 
-[01:21:54] Art Bell:  
+[01:20:09] Art Bell:  
 Fifty-seven, right. When did you begin to get ill?
 
-[01:22:01] Claire Sylvia:  
+[01:20:16] Claire Sylvia:  
 I was diagnosed. Well, my first symptoms were in 1982. I'm a dancer, and I found it difficult suddenly to be dancing as much as I had been. Walking up small inclines, I get short of breath, and this went on and progressed for about a year until I finally went to the doctors and was diagnosed with something called PPH, primary pulmonary hypertension. Which turns out it is that is a rare lung disease, which eventually causes the heart, the right side of the heart, to go into failure.
 
-[01:22:38] Art Bell:  
+[01:20:53] Art Bell:  
 Wow!
 
-[01:22:39] Claire Sylvia:  
+[01:20:54] Claire Sylvia:  
 And the there's no known reason for it to come on, and there's no known cure for it. The only final hope is a heart and lungs transplant.
 
-[01:22:50] Art Bell:  
+[01:21:05] Art Bell:  
 Pulmonary. Say it again. PPH.
 
-[01:22:53] Claire Sylvia:  
+[01:21:08] Claire Sylvia:  
 Primary pulmonary hypertension. Primary because there's no known cause. Now there are people who are getting PPH today because of the drug fen-phen, and some of them become quite ill very rapidly and need to get the transplants. But in my day, you know, this is new. The diet pill, cause of that.
 
-[01:23:18] Art Bell:  
+[01:21:33] Art Bell:  
 Well, you must have had several significant discussions with your doctor, which must have been very difficult. In other words, at some point, your doctor must have said, "This is terminal."
 
-[01:23:32] Claire Sylvia:  
+[01:21:47] Claire Sylvia:  
 No. As a matter of fact, that-that's the irony of it. When I was diagnosed and told that I had this PPH, I believed that it was just a minor condition because he told me I didn't need any heart surgery; I just needed some medication. And I thought, well, it couldn't be that serious.
 
-[01:23:49] Art Bell:  
+[01:22:04] Art Bell:  
 Sure.
 
-[01:23:49] Claire Sylvia:  
+[01:22:04] Claire Sylvia:  
 It wasn't until almost a year later, when I happened to see an article in the Parade magazine on the cover of the Parade magazine of the Globe one Sunday, picture of a woman forty-seven years old who had had the first heart and lungs transplant in the world. She was from Phoenix. Her name was Mary Gohlke, and I thought, my God, she was sitting in a wheelchair, and she had written a book called "I'll Take Tomorrow." And I thought, "That's interesting. I wonder what was wrong with her." I opened and started opened the page that she was written about and started reading, and just about fell off my chair because it said that she had a rare, fatal, progressive disease called primary pulmonary hypertension. And that's how I learned that I had a serious illness, and you know, something wrong with me.
 
-[01:24:39] Art Bell:  
+[01:22:54] Art Bell:  
 So the doctor didn't tell you that?
 
-[01:24:41] Claire Sylvia:  
+[01:22:56] Claire Sylvia:  
 No, no. That when I went back with this information, kind of fronted the doctor, I was told that he didn't want to be an alarmist. That the progression was different with each person, and yes, well, my ace in the hole would, if it came to that, would be the heart and lung transplant.
 
-[01:25:00] Art Bell:  
+[01:23:15] Art Bell:  
 Oh, brother!
 
-[01:25:01] Claire Sylvia:  
+[01:23:16] Claire Sylvia:  
 That's the moment that I took responsibility for myself and began to take charge of things. And
 
-[01:25:08] Art Bell:  
+[01:23:23] Art Bell:  
 Well, you found out about this first in 1982. What year are you now talking about?
 
-[01:25:14] Claire Sylvia:  
+[01:23:29] Claire Sylvia:  
 When I discovered that.
 
-[01:25:16] Art Bell:  
+[01:23:31] Art Bell:  
 Well, when yeah, that's right.
 
-[01:25:18] Claire Sylvia:  
+[01:23:33] Claire Sylvia:  
 Well, it was about eighty, about in 1984.
 
-[01:25:22] Art Bell:  
+[01:23:37] Art Bell:  
 It saw a couple of years later.
 
-[01:25:23] Claire Sylvia:  
+[01:23:38] Claire Sylvia:  
 Yeah, when I got that information, I had already had it for a couple of years, and actually, the prognosis was not good. That from the onset of it, you'd only have two to three years of life.
 
-[01:25:35] Art Bell:  
+[01:23:50] Art Bell:  
 Two to three years.
 
-[01:25:37] Claire Sylvia:  
+[01:23:52] Claire Sylvia:  
 Yes.
 
-[01:25:37] Art Bell:  
+[01:23:52] Art Bell:  
 Boy, you would think it would be absolutely incumbent on any physician to tell you that, so you could plan for your life.
 
-[01:25:44] Claire Sylvia:  
+[01:23:59] Claire Sylvia:  
 But I know that's not what happened, and that's kind of the way it's-it's been all through the course of my illness, and then even about getting the transplant. And the big lesson I learned was really to take charge of one's own life and take responsibility, not leave it in the hands entirely of others.
 
-[01:26:07] Art Bell:  
+[01:24:22] Art Bell:  
 So I take it over the years, then it-it began to get progressively more serious.
 
-[01:26:13] Claire Sylvia:  
+[01:24:28] Claire Sylvia:  
 The disease, yeah, was going. Well, I had a three-year respite because my brother-in-law, who had found, did some research in New York and found a drug for me called Procardia, which is commonly used for hypertension. I finally persuaded the doctors to let me use that, and found that that almost made my life normal for about three years.
 
-[01:26:43] Art Bell:  
+[01:24:58] Art Bell:  
 Slowed it up.
 
-[01:26:44] Claire Sylvia:  
+[01:24:59] Claire Sylvia:  
 Yeah, yeah. I was at the use of that drug, which then gave those three years gave me time to get things in order with my teenage daughter, figuring out what you know what would what we would do in case I didn't make it through her high school years, where she would want to live. I was very honest with her. Brought in her father, my ex husband, and a psycho spiritual healer. We talked about things. I taught her about bank accounts and all kinds of things that she needed to know.
 
-[01:27:19] Art Bell:  
+[01:25:34] Art Bell:  
 Life about life, and
 
-[01:27:21] Claire Sylvia:  
+[01:25:36] Claire Sylvia:  
 I did a lot of psychospiritual healing and a lot of holistic kinds of health.
 
-[01:27:28] Art Bell:  
+[01:25:43] Art Bell:  
 I would do the same thing. If faced with a fatal disease like cancer or anything else, I would try what the doctors had to offer. But then I think I would try any alternative method I could glom onto as well.
 
-[01:27:40] Claire Sylvia:  
+[01:25:55] Claire Sylvia:  
 Uh huh.
 
-[01:27:40] Art Bell:  
+[01:25:55] Art Bell:  
 So I can imagine why you did that.
 
-[01:27:42] Claire Sylvia:  
+[01:25:57] Claire Sylvia:  
 That's what I did, and it was very helpful. I felt that if this was going to be the end part of my life rather than the middle part, I wanted to do it with a sense of equanimity and do it as best I could. And I learned to. I became very spiritual. I did a lot of visualizing, meditation, prayer, readings. That's when I found Elisabeth Kübler-Ross's books, Stephen Levine, Gerald Jampolsky, and I lived in the moment. I lived as best as I could every day that I had.
 
-[01:28:14] Art Bell:  
+[01:26:29] Art Bell:  
 When did all of this then come to a crisis point for you? Where
 
-[01:28:18] Claire Sylvia:  
+[01:26:33] Claire Sylvia:  
 Well, in 1988, I began to go downhill, and I knew that that drug at some point would lose its efficacy, and sure enough, it did. In 88, I started slipping downhill, and I found out about a transplant program at Johns Hopkins in Maryland. And I, in February of 88, I flew there. A friend came with me, and I was evaluated for a transplant, put on a list, and given a beeper. So was my daughter, so that if and when it came through, we would be flown immediately by helicopter to Johns Hopkins for the transplant.
 
-[01:28:57] Art Bell:  
+[01:27:12] Art Bell:  
 All of this, of course, is horrendously expensive. Were they doing this gratis somehow, or?
 
-[01:29:04] Claire Sylvia:  
+[01:27:19] Claire Sylvia:  
 Well, I had good health insurance that covered eighty percent of it, but the other part was covered by the Mass Transplant Fund, which is taxpayer money paid by taxpayer money, and it's an incredible fund. It helps transplant recipients and people getting ready for transplants, as it did for me, and it's one of the very few in the country that has a transplant fund.
 
-[01:29:35] Art Bell:  
+[01:27:50] Art Bell:  
 Okay, so at this point, you're on a list. You get a beeper, and you wait. It's my understanding, and I guess it varies depending on the organs, but only a very relatively small percentage of people make it and get the organs. Many more, I think, die, don't they?
 
-[01:29:55] Claire Sylvia:  
+[01:28:10] Claire Sylvia:  
 Yeah, it's usually a long wait. By this time, the few years that I had, I did a lot of networking, and I found out a lot of a few people who were waiting for these kinds of transplants. And yes, a lot of them didn't make it. There's a big, big shortage of organ donate, no donatives, and is a great need for them in this country.
 
-[01:30:20] Art Bell:  
+[01:28:35] Art Bell:  
 Yes, there is.
 
-[01:30:21] Claire Sylvia:  
+[01:28:36] Claire Sylvia:  
 That's why I urge people to sign their cards, donor cards, and also to tell their family of their wishes. You know, I don't think we mentioned, but this, my whole story, is chronicled in my book called A Change of Heart, and I've written it with William Novak.
 
-[01:30:42] Art Bell:  
+[01:28:57] Art Bell:  
 Yes.
 
-[01:30:42] Claire Sylvia:  
+[01:28:57] Claire Sylvia:  
 The writer to the stars.
 
-[01:30:43] Art Bell:  
+[01:28:58] Art Bell:  
 Right.
 
-[01:30:44] Claire Sylvia:  
+[01:28:59] Claire Sylvia:  
 It was a wonderful collaboration.
 
-[01:30:46] Art Bell:  
+[01:29:01] Art Bell:  
 A Change of Heart, and that's generally available in bookstores, right?
 
-[01:30:49] Claire Sylvia:  
+[01:29:04] Claire Sylvia:  
 It's in all the bookstores. Yes, it's been out since May. I did a book tour of the United States and England and Ireland, and it's on tape also. And William Novak is the one who wrote Iacocca. Magic Johnson, Nancy Reagan story.
 
-[01:31:09] Art Bell:  
+[01:29:24] Art Bell:  
 There are some very, very profound issues raised by your case, and I want to know if I have got it straight. Finally, I guess the beeper went off, the helicopter ride, and you-you got a transplant.
 
-[01:31:23] Claire Sylvia:  
+[01:29:38] Claire Sylvia:  
 No, no, no, actually, that's another incredible thing that happened. That didn't really happen that way. I never got called for the transplant into Johns Hopkins. I had heard that a young surgeon was coming from Stanford, California, to open up a center to do lung transplants in New England at Yale, they were never done in New England before. You always had to go out to Pittsburgh or Stanford or Johns Hopkins. I found out about him, and I got down for an evaluation Memorial Day weekend of 1988. They, I was told, I was yes, I was sick enough. I was one of four candidates at the time, but they hadn't gotten official permission to do the transplants yet. I was told to go home. It might be a long wait, as I knew it could be. It could be a couple of years. When they got official permission, they'd list me officially, and I'd be eventually put on a beeper system. Well, I went home that day. The next day, I was in my home telling my friend what had happened, and the phone rang, and it was the transplant coordinator I had seen the day before, and she said, “Claire, we got official permission to do the transplant 17 hours ago. We listed you last night, and we have a donor for you today.”
 
-[01:32:41] Art Bell:  
+[01:30:56] Art Bell:  
 Wow!
 
-[01:32:41] Claire Sylvia:  
+[01:30:56] Claire Sylvia:  
 “And you have two hours to get back here.”
 
-[01:32:43] Art Bell:  
+[01:30:58] Art Bell:  
 Oh my God!
 
-[01:32:44] Claire Sylvia:  
+[01:30:59] Claire Sylvia:  
 And that's how it happened.
 
-[01:32:46] Art Bell:  
+[01:31:01] Art Bell:  
 Ah, wow! So you, how long, by the way, at that point, how sick were you, and how long did you think that you had to go if you didn't get a transplant?
 
-[01:32:57] Claire Sylvia:  
+[01:31:12] Claire Sylvia:  
 I was very ill. I was using oxygen. I was using wheelchairs. I could barely walk from my bedroom to the bathroom. I was housebound for a year. I didn't have much oxygen in me. I was blue, and yet, I just lived visualizing the day I would be healthy and whole again, and dancing, never knowing it or believing that that would really happen, but visualizing it. And I just kept going. I'm a good actress, and sometimes I faked breathing. I really did.
 
-[01:33:34] Art Bell:  
+[01:31:49] Art Bell:  
 Sometimes you faked breathing.
 
-[01:33:35] Claire Sylvia:  
+[01:31:50] Claire Sylvia:  
 I faked breathing. I just, you know, when I felt I couldn't go any longer, I would just keep on making that effort until something else happened, and sure enough, it did.
 
-[01:33:46] Art Bell:  
+[01:32:01] Art Bell:  
 Well, so you had two hours to get there. How far away was this from you?
 
-[01:33:50] Claire Sylvia:  
+[01:32:05] Claire Sylvia:  
 About three, almost three hours. And you know, we were there in two hours by car. They were going to fly me by helicopter, but it was a hot, humid day, and it was rainy, and they wouldn't have room for my daughter or my friend. And they said, "Well, alert the state police, and if you get someone to drive you down, we'll give you a little more time." Wow! My friend called her husband; he was just about to leave the house, and he was over in minutes. My daughter and I got in the back seat with my oxygen tank and my meditation tape, and we went down Route 90 at 90 miles an hour. And at one point, my daughter tapped me and said, "Ma, look out!" And I saw the most beautiful rainbow come out from behind the clouds. And she and I just looked at each other, and we knew that it was our rainbow connection, and that everything was going to be all right.
 
-[01:34:46] Art Bell:  
+[01:33:01] Art Bell:  
 And so that really put you in a very good mood going into it.
 
-[01:34:52] Claire Sylvia:  
+[01:33:07] Claire Sylvia:  
 Yeah, I felt calm. I felt peaceful. I felt like I had no idea that I'd be feeling this way, but I was at peace. I had done all my work on healing and forgiveness. There was really nothing more to say to any of my friends or family who gather around me, and I felt sad for them in case I didn't make it. But I felt very strongly that I was in God's hands now, and whatever would be, and I was ready to go with it.
 
-[01:35:21] Art Bell:  
+[01:33:36] Art Bell:  
 Did you do a hard nosed calculation of your own odds going into it? What did you think?
 
-[01:35:26] Claire Sylvia:  
+[01:33:41] Claire Sylvia:  
 Oh, I knew that it was fifty-fifty odds whether I would live or die.
 
-[01:35:30] Art Bell:  
+[01:33:45] Art Bell:  
 Fifty-fifty. Is that generally the kind of odds somebody would expect to get in that situation?
 
-[01:35:37] Claire Sylvia:  
+[01:33:52] Claire Sylvia:  
 Well, they-I was told that to bring when I was on the phone with the transplant coordinator. Well, what to bring with me? She said, bring jogging shorts and sneakers and stuff like that. I laughed. She said, no, it's true. We'll get you up on a an exercise bicycle right after the transplant.
 
-[01:35:57] Art Bell:  
+[01:34:12] Art Bell:  
 Really.
 
-[01:35:58] Claire Sylvia:  
+[01:34:13] Claire Sylvia:  
 The difficult part will begin after the transplant. Most generally, they can get you through the transplant in most cases, but it was the days after that was really critical.
 
-[01:36:10] Art Bell:  
+[01:34:25] Art Bell:  
 How long were you on the table?
 
-[01:36:12] Claire Sylvia:  
+[01:34:27] Claire Sylvia:  
 Five and a half hours.
 
-[01:36:14] Art Bell:  
+[01:34:29] Art Bell:  
 Five and one half hours, and so they had to open you up, remove two lungs. They
 
-[01:36:20] Claire Sylvia:  
+[01:34:35] Claire Sylvia:  
 Sawed me in half.
 
-[01:36:21] Art Bell:  
+[01:34:36] Art Bell:  
 What?
 
-[01:36:23] Claire Sylvia:  
+[01:34:38] Claire Sylvia:  
 They sawed with an electric saw, sawed my chest right down the middle.
 
-[01:36:28] Art Bell:  
+[01:34:43] Art Bell:  
 Oh my God!
 
-[01:36:29] Claire Sylvia:  
+[01:34:44] Claire Sylvia:  
 Took out my heart and lungs, put me on a bypass machine. God knows where I was then. And this is all described in my book. The when the transplant coordinator came back, she had gone to procure the organs with a team to Maine, where the organs were coming from. She came back with the organs safely in the little cooler in her hands, and she came into the operating table. She'd seen me just the day before. Well, hours before she had left, we talked, and there she saw for the first time in her life someone she knew laying on the operating table, chest open with an empty cavity in it. She said it was awesome. She couldn't believe it.
 
-[01:37:12] Art Bell:  
+[01:35:27] Art Bell:  
 I've got to ask. During this whole time, five and a half hours, did you dream? Did you have any thoughts at all when you woke up from all of this?
 
-[01:37:24] Claire Sylvia:  
+[01:35:39] Claire Sylvia:  
 No. When I was while I was out, all that was going on, but I was really out. The only recognition I had of the subconscious things going on came out in dreams after, and even years after. It seems like around the anniversary of the transplant each year, I would have a very significant dream. In fact, a couple of years later, the dream was the sound, and it must have been the sound of the saw opening me up because it was a wrenching sound. And I saw in the dream I saw myself all in white, kind of lying horizontal with this white cover over me, and the whole bed and I were shaking. And I was telling someone who was looking at the scene that that was me being shocked back into life. And then I called the transplant coordinator and I said, "Did they use the paddles on me?" And she said, "Yes."
 
-[01:38:23] Art Bell:  
+[01:36:38] Art Bell:  
 Oh, they did.
 
-[01:38:25] Claire Sylvia:  
+[01:36:40] Claire Sylvia:  
 They did. See, I hadn't known until that point.
 
-[01:38:28] Art Bell:  
+[01:36:43] Art Bell:  
 You asked the right question. I mean, you had no heart for a time. You had no lungs. You weren't breathing. You had no heart beating. Where were you?
 
-[01:38:35] Claire Sylvia:  
+[01:36:50] Claire Sylvia:  
 That's it. That's it. I don't know. I had no. That those were the only memories in my dreams were the significant. There was one dream one year of the odor of something that I was smelling that was very strong, and then that was of the hearing of the saw the sound of it. And when I first awakened from the transplant, all I was conscious of were voices, and they were all telling me different things, mostly calling my name. And I was the last thing I heard before I went under that I was told by the doctor, was that the lungs especially are very fragile, and I had to know. He had to tell me that I may not get them, even though they opened me up. They wouldn't take out my heart and lungs until the heart and lungs were there.
 
-[01:39:27] Art Bell:  
+[01:37:42] Art Bell:  
 But that seems a reasonable precaution.
 
-[01:39:29] Claire Sylvia:  
+[01:37:44] Claire Sylvia:  
 Right, but
 
-[01:39:30] Art Bell:  
+[01:37:45] Art Bell:  
 Claire, hold on. We're at the bottom of the hour, and I can tell we're about to get to a very interesting part. So hang tight. You've got several minutes. Relax. My guest is Claire Sylvia, and the interview speaks for itself.
 
-[01:41:19] Art Bell:  
+[01:39:34] Art Bell:  
 Well, Claire said she was a dancer, so I thought this might work well. Good morning, everybody. My guest is Claire Sylvia. She has authored a book, co-authored, I guess, called A Change of Heart and Lungs. And we'll proceed with the interview in a moment.
 
-[01:42:35] Art Bell:  
+[01:40:50] Art Bell:  
 All right, back now to Claire Sylvia. Claire, one quick question: Did they tell you prior to your operation who was the donor?
 
-[01:42:45] Claire Sylvia:  
+[01:41:00] Claire Sylvia:  
 Oh, absolutely not. You're sworn to secrecy on both sides. You're not allowed to know who the donor is, and they're not allowed to know who the organs go to.
 
-[01:42:57] Art Bell:  
+[01:41:12] Art Bell:  
 And the reasoning for that is what?
 
-[01:42:59] Claire Sylvia:  
+[01:41:14] Claire Sylvia:  
 I really don't know. Other than they really don't want to get into it. They feel it's too much of an emotional trip, and it's fraught with too many problems that I think they really not handle. Do they don't want to handle?
 
-[01:43:13] Art Bell:  
+[01:41:28] Art Bell:  
 Okay. Well, I had thought that was the case, and a very ironclad rule.
 
-[01:43:17] Claire Sylvia:  
+[01:41:32] Claire Sylvia:  
 It hasn't, but thank goodness it's been changing, and it's something that I've been an advocate for the change for all these years. And I see that it's not as ironclad anymore. And now there are many donor families who are meeting with the recipients, and if it's done well, with a little bit of time and with a mediator, it's been they've been doing it more and more.
 
-[01:43:40] Art Bell:  
+[01:41:55] Art Bell:  
 I would think it would be a positive thing rather than negative. I mean, here you've got somebody who has given you life, meeting you, and part of them or that their lost one is now living within you. And so I would think it would be positive from all directions. But what do I?
 
-[01:43:56] Claire Sylvia:  
+[01:42:11] Claire Sylvia:  
 Yeah, yeah. In my case, and in most of the others that I've seen, it really is a positive thing. It's mixed with a lot of emotions, and it can bring up some difficulties. I've experienced both sides of it in with my donor family.
 
-[01:44:11] Art Bell:  
+[01:42:26] Art Bell:  
 Anyway, you woke up from, and I will ask you about that. You woke up from the operation. You heard only voices calling your name. No eyesight. Your eyes didn't open. You just began to hear voices.
 
-[01:44:23] Claire Sylvia:  
+[01:42:38] Claire Sylvia:  
 Right, and they the last words that were spoken to me were the very first words that I remembered, and those words from the doctor saying, "You may not get the organs. Anything can happen." When he had said that to me before I went under, I said, "We'll go with it, doc. It's in God's hands now. Do what you have to."
 
-[01:44:44] Art Bell:  
+[01:42:59] Art Bell:  
 Wow.
 
-[01:44:45] Claire Sylvia:  
+[01:43:00] Claire Sylvia:  
 And nobody was telling me because since I was the first one to have it done, in have it done in New England, nobody was thinking to tell me, did I get them or not? They were just calling my name and trying to wake me up, and I had a tube in my throat and my hands tied down, so I couldn't speak. And I motioned with my fingers to write, so they brought me paper and pencil, and I wrote down, “Did I get them?” And then they realized and they said, “Yes, and everything is fine,” and then I slipped out of consciousness again for another day, I think.
 
-[01:45:17] Art Bell:  
+[01:43:32] Art Bell:  
 Wow, the trauma to your body from literally being sawed in half-I would think the body would go into some sort of shutdown, protective type shutdown for a while, and you would just have to sleep.
 
-[01:45:30] Claire Sylvia:  
+[01:43:45] Claire Sylvia:  
 Yeah, well, that's what happens, and in fact, for me, as I describe it in the book, it's-it's like kind of like it takes a while, like ice cubes melting. That you are in a kind of shock, and I think that is a godlike protective thing for you. I mean, because you don't feel many emotions at first, you don't cry or laugh because I think that would be too traumatic to the stitches and the all that's going on and the healing process that takes place, and that doesn't happen for several days after.
 
-[01:46:03] Art Bell:  
+[01:44:18] Art Bell:  
 You must have been amazed, though. Still, for that instant when they told you, "Yes, you got them. It's all done."
 
-[01:46:10] Claire Sylvia:  
+[01:44:25] Claire Sylvia:  
 Oh yeah, that was a big sigh of release and relief, and then I slipped out of consciousness again.
 
-[01:46:16] Art Bell:  
+[01:44:31] Art Bell:  
 So then a day later you woke up.
 
-[01:46:19] Claire Sylvia:  
+[01:44:34] Claire Sylvia:  
 I woke up and I was hooked up to all the machines. By then was all I could remember. The I don't even remember having the respirator in me. The respirator was out, and the first few days I was on a lot of morphine, and I was kind of in that. But I do remember the third day they wheeled that stationary bicycle into my room, and they got me up on it
 
-[01:46:42] Art Bell:  
+[01:44:57] Art Bell:  
 On the third day.
 
-[01:46:43] Claire Sylvia:  
+[01:44:58] Claire Sylvia:  
 On the third day, I walked over to it and got up and rode for 20 minutes, and not maybe not 20 minutes, but a few minutes the first day. But I mean that was incredible because for the years last year of my life, I couldn't even walk to the bicycle, let alone get up and ride on it.
 
-[01:47:04] Art Bell:  
+[01:45:19] Art Bell:  
 Holy smokes! So it must have been very joyful for you. I mean, you were doing things you have not done before. I would imagine your skin color was returning to its norm.
 
-[01:47:15] Claire Sylvia:  
+[01:45:30] Claire Sylvia:  
 Oh, immediately, my nails and my skin was pink again, and not that blue look that I had with a lack of oxygen. And yeah, I was doing quite well, but psychologically, I could not assimilate what happened to me. It was so traumatic, this ripping apart and then putting back together with someone else's organs. I mean, it was a. It's been a very long process. A lot of integrating, needing to go on. A lot of help that I sought and found psychologically. A lot of dealing with my inner world, with the dreams that I've had, the nightmares. It's been years, and at first, even though physically I could do everything, my body was in the old mode. For instance, when I dropped the soap the first time in the shower, before, if I then I couldn't even bend down to pick it up because I would go into such a strong angina attack, it would nearly kill me. And now, the first time I dropped the soap after the transplant, the thought was, "Oh my God, I can't bend down to get that because I just so will happen."
 
-[01:48:24] Art Bell:  
+[01:46:39] Art Bell:  
 Sure.
 
-[01:48:25] Claire Sylvia:  
+[01:46:40] Claire Sylvia:  
 And I had to retrain my whole mind, my thinking, that well, no, you've got to try it. Maybe that won't happen now. And very slowly, I would try it and find that I was okay. It didn't happen, and it was like that with every step of the way. It was like a baby, you know, learning to walk again.
 
-[01:48:44] Art Bell:  
+[01:46:59] Art Bell:  
 Realizing that you had abilities restored that you wouldn't even know about. Yeah, like a baby, I suppose, trying something for the first time again. Wow. Now, the remarkable part of your story is, I don't know. Let's see, two lungs and a heart. That probably represents about a third. And I'm just guessing. I'm not a doctor. I don't know, but it seems like about a third of everything that is in you, major organ wise, at least.
 
-[01:49:15] Claire Sylvia:  
+[01:47:30] Claire Sylvia:  
 Yeah, it's a big mass of tissue.
 
-[01:49:17] Art Bell:  
+[01:47:32] Art Bell:  
 So, you actually then began to have the story goes cravings of a young teenage boy. Is that true?
 
-[01:49:27] Claire Sylvia:  
+[01:47:42] Claire Sylvia:  
 Well, there were various things. The first thing that happened was in the OR room, not the OR, the ICU, the intensive Intensive care. When the people from the press came in, I was the first one to have this done in New England, so it was the front page of the paper. It made the news all over, especially New England. And they asked me, "Now that I had this miracle, what did I want more than anything?" And my reply was, "I'd die for a beer right now." A beer, a beer, and I'm not a beer drinker. And that kind of took me by surprise that I had said it. I was a bit mortified that you know I answered a profound question with such a flip answer.
 
-[01:50:09] Art Bell:  
+[01:48:24] Art Bell:  
 Yeah, in other words, where did that come from?
 
-[01:50:11] Claire Sylvia:  
+[01:48:26] Claire Sylvia:  
 Yeah, exactly. And my thought was, well, maybe my donor was a beer drinker, but I thought, no, that's too radical, and I just let it go. But as time went by, more and more things began to happen like this. I started questioning things that were happening and asking the doctors, "Whose cells are these anyway?" When you gave me such a huge amount of tissue from someone else,
 
-[01:50:35] Art Bell:  
+[01:48:50] Art Bell:  
 Yes,
 
-[01:50:37] Claire Sylvia:  
+[01:48:52] Claire Sylvia:  
 Are they his cells? Do they take over? Do my cells take? Nobody was answering these questions.
 
-[01:50:42] Art Bell:  
+[01:48:57] Art Bell:  
 Well, at that point, did you even know whether it was a male, female, or whatever?
 
-[01:50:47] Claire Sylvia:  
+[01:49:02] Claire Sylvia:  
 I knew what was slipped to me after the surgery was that I had the received the organs of a young man who had been killed, an eighteen-year-old had been killed in a motorcycle crash.
 
-[01:50:57] Art Bell:  
+[01:49:12] Art Bell:  
 I see.
 
-[01:50:58] Claire Sylvia:  
+[01:49:13] Claire Sylvia:  
 So I knew that much, but I didn't know anything else about him.
 
-[01:51:03] Art Bell:  
+[01:49:18] Art Bell:  
 Okay, so you must at this point, you know, wanting beer after that, you must have been begun to and self-examine your own feelings about things, and what did you start to come up with?
 
-[01:51:20] Claire Sylvia:  
+[01:49:35] Claire Sylvia:  
 Well, I did that, especially with the nightmares and the dreams that that began. I did a couple of things. I found a Jungian, a dream analyst, whom I had heard about, whom I began to work with, Robbie Bosnak. We began to working on the nightmares and the dreams, my inner life, and I also began to speak to other transplant recipients to see if anything like this was happening to them. And Robbie Bosnak and I set up a little group, which we studied intensively for a year. It was the beginning of our research program, and in the back of our book, we have a place to write and call into for ongoing research for other people who have any of this kind of phenomenon going on.
 
-[01:52:05] Art Bell:  
+[01:50:20] Art Bell:  
 Well, what did you find?
 
-[01:52:06] Claire Sylvia:  
+[01:50:21] Claire Sylvia:  
 We found that yes, other people were feeling who had the heart and lung transplants that they too were living with the presence of another, and that they were having different kinds of personality traits come through after their transplant, different food cravings that they couldn't account for, like into what they had yeah like before, and we've collected many many anecdotes.
 
-[01:52:31] Art Bell:  
+[01:50:46] Art Bell:  
 Do you think you were dreaming the dreams of another?
 
-[01:52:36] Claire Sylvia:  
+[01:50:51] Claire Sylvia:  
 I think in part I was. I describe a dream in my book about going to another world, and it was my first cross-gender dream where I become a man in the dream, and I'm about to marry a young blonde woman.
 
-[01:52:51] Art Bell:  
+[01:51:06] Art Bell:  
 Wow!
 
-[01:52:52] Claire Sylvia:  
+[01:51:07] Claire Sylvia:  
 And I'm haunted by this blonde woman not only in my dreams but in my waking life. And it wasn't until a year ago when I did research for the book that I found out that Tim, my donor, was in love with a blonde woman that fit that description.
 
-[01:53:07] Art Bell:  
+[01:51:22] Art Bell:  
 Oh my!
 
-[01:53:09] Claire Sylvia:  
+[01:51:24] Claire Sylvia:  
 But the strange part-it gets even stranger-was the way I found my donor family was through a dream six months after the transplant. When I'm in a field with a young man and I know him well, he's my good friend, and his name is Tim L. And I'm about to leave him. I go back to kiss him. We kiss, and I inhale him into me and know that we'll be together forever. When I awakened from the dream, I felt for sure that this must be my donor. Felt like the deepest breath I had ever taken, and it meant that I must have really integrated the heart lungs into me.
 
-[01:53:47] Art Bell:  
+[01:52:02] Art Bell:  
 You dreamed the name.
 
-[01:53:48] Claire Sylvia:  
+[01:52:03] Claire Sylvia:  
 The name was Tim L. I called the transplant coordinator and told her the dream, asked if his name could have been Tim L. There was a moment of silence, and then she said, "No, no, no! Don't try to find out. You can't know this." So I let it go, and it was oh, about another six months. I was led again in another way to finally find the obituary of my donor, and his name was Tim L.
 
-[01:54:11] Art Bell:  
+[01:52:26] Art Bell:  
 Wow!
 
-[01:54:12] Claire Sylvia:  
+[01:52:27] Claire Sylvia:  
 And then it was several months after that that I contacted the family, and they wanted to meet me as much as I wanted to meet them, and we did, and I've been in relationship with them ever since.
 
-[01:54:23] Art Bell:  
+[01:52:38] Art Bell:  
 Then, when you met the family, obviously, you got to learn about Tim's life.
 
-[01:54:28] Claire Sylvia:  
+[01:52:43] Claire Sylvia:  
 Yeah, and that's when they corroborated all these things that were happening. I remember sitting in their living room that day, and we were corroborating the different things and talking about the food preferences and so forth. And they said, " Well, you know, Timmy's favorite food was chicken nuggets, and when he died, they had to pull ’em out of his motorcycle jacket. He had just bought them." When they said that, I said, " Oh my God!" And they said, " What's wrong?" I said, " Well, I never told anyone this, and I just thought of it now. But the first thing I did when they gave me permission to drive myself was I found myself going to a Kentucky Fried Chicken place to get chicken nuggets.
 
-[01:55:06] Art Bell:  
+[01:53:21] Art Bell:  
 Really,
 
-[01:55:06] Claire Sylvia:  
+[01:53:21] Claire Sylvia:  
 Doing something I've never done before.
 
-[01:55:09] Art Bell:  
+[01:53:24] Art Bell:  
 Oh my goodness! All right, Claire. I have this question. Since all of that at the beginning, which occurred, these cravings and all the rest of it occurred very close in after the operation.
 
-[01:55:26] Claire Sylvia:  
+[01:53:41] Claire Sylvia:  
 Huh.
 
-[01:55:26] Art Bell:  
+[01:53:41] Art Bell:  
 Has it begun to fade, or are these things all still with you?
 
-[01:55:34] Claire Sylvia:  
+[01:53:49] Claire Sylvia:  
 No, it has faded. I don't dream as much about him. I don't. I it's there's been a kind of resolution or closure there. I felt strongly that there needed to be resolution for the first few years, especially when I met with a family. And a series of things happened that I describe in my book. There was one very significant thing that I think was the final resolution in which Tim's spirit left me, and that was a few years ago. It was after I had a dream, which I call 22 Bikes. In the dream, I'm revving up 22 motorcycles to have them driven around a town to commemorate something. When I awakened from the dream, I couldn't fathom what that meant. I thought about it for a while, and then I thought, Well, had he lived, he would have been 22. It was right around the anniversary, which he would have been his 22nd birthday.
 
-[01:56:32] Art Bell:  
+[01:54:47] Art Bell:  
 Right.
 
-[01:56:32] Claire Sylvia:  
+[01:54:47] Claire Sylvia:  
 And his passion in life was for riding the motorcycle, and I thought, well, that must mean I've got to ritualize this dream. Called a friend of mine, and who has a motorcycle. He's a dancer friend of mine, and he agreed to meet me one night in Boston. And he drove me. He did. He drove me around on the back of his bike from one dance to another. And as we went, I was really exhilarated riding the bike, and I knew it was for my heart. I felt, I felt the love of that. I was also frightened for the rest of me. But we, as we got from one dance to the other, and the evening progressed, I became more and more sad, and I felt that something was changing, something was happening. It was only in retrospect of that moment that I realized that it was at that time that I was letting go of Tim's spirit, and that he had taken me as far as he could on this journey, and he was free. He that was the letting go.
 
-[01:57:27] Art Bell:  
+[01:55:42] Art Bell:  
 Okay, is your sense, or was your sense, Claire, that his spirit really was with you? In other words, we're all trying. I guess all our lives, it's a question we've been trying to answer: is what is the soul? What is the spirit? Are they separate? Is it one? Is it part of us? And was he really with you, or was it sort of an echo of his life that was with you? What would you say about that?
 
-[01:58:00] Claire Sylvia:  
+[01:56:15] Claire Sylvia:  
 Well, I. It is very hard to describe, but I felt the essence of his being within me. I knew him intimately, like I have known nobody else. I knew that his soul. I knew the best part of him, and I lived with that for a long time until I think that moment until I let it go, so that parts of the old Claire, the way I was like before, combined with this new spirit of what came in of Tim. I came into like a third entity, and then came into my own again. This third new being, when I felt his spirit leave, and. All the time that he and parts of him were with me, the spiritual part, I was not lonely in the same way that I had been before. There was always him, this other presence, with me.
 
-[01:58:57] Art Bell:  
+[01:57:12] Art Bell:  
 Do you think that Tim's spirit, in total, was with you until that moment? In other words, was earthbound until that moment?
 
-[01:59:08] Claire Sylvia:  
+[01:57:23] Claire Sylvia:  
 I believe so, because it changed. It has felt very different since then. It's been for the first time after that that I've been able to get into a relationship, a long-lasting relationship. I'm I've been all about four years now with Jerry, who's my dance partner also, it was not up until that point. I was really not able to get into relationship with a man
 
-[01:59:33] Art Bell:  
+[01:57:48] Art Bell:  
 Because you were already in one.
 
-[01:59:35] Claire Sylvia:  
+[01:57:50] Claire Sylvia:  
 Yeah, and there was a sense of jealousy, and nobody could really get close to me.
 
-[01:59:40] Art Bell:  
+[01:57:55] Art Bell:  
 Wow,
 
-[01:59:41] Claire Sylvia:  
+[01:57:56] Claire Sylvia:  
 And that's all changed. And now I've been in a relationship, and it's been very different.
 
-[01:59:50] Art Bell:  
+[01:58:05] Art Bell:  
 You know, it might give. You were talking about urging people to sign donor cards. It might give somebody pause, and this is something we ought to talk out, I suppose. Pause to think that if they did sign a donor card, and their heart and lungs or other parts of their body went to give somebody else life, that their spirit might be within that person for a period of time and not free to go on. How would you address that?
 
-[02:00:16] Claire Sylvia:  
+[01:58:31] Claire Sylvia:  
 Well, I have a chapter in my book where some scientists are addressing these issues. There's talk about cellular memory.
 
-[02:00:24] Art Bell:  
+[01:58:39] Art Bell:  
 Yes.
 
-[02:00:24] Claire Sylvia:  
+[01:58:39] Claire Sylvia:  
 There's talk about energy fields. It's really very exciting that this is open now for discussion. And there's a woman called Julie Motz who's doing very exciting work. She's working right along in the OR rooms with the surgeons in New York at Columbia Presbyterian Hospital, who are doing these transplants. And when the organs come in from the donors before they are transferred into the recipients' bodies, she does healing, cleansing work with the organs, freeing the trauma from the spirit, from the organs, so that they go in a clean way. I believe this is what my processing through the years that I actually did without knowing that I was doing it. That this was happening to me.
 
-[02:01:11] Art Bell:  
+[01:59:26] Art Bell:  
 All right, Claire, we're at the top of the hour, so relax. And when we come back, if you wouldn't mind taking a few calls.
 
-[02:01:17] Claire Sylvia:  
+[01:59:32] Claire Sylvia:  
 Sure.
 
-[02:01:18] Art Bell:  
+[01:59:33] Art Bell:  
 All right, Claire Sylvia is my guest.
 
-[02:02:45] Art Bell:  
+[02:01:00] Art Bell:  
 My guest is Claire Sylvia. She received the heart and lungs of an 18-year-old boy killed in a motorcycle accident. Following that, she began to assume much of his identity. If you have questions for Claire, it would be a good time to come now. You know the numbers.
 
-[02:06:35] Art Bell:  
+[02:04:50] Art Bell:  
 Back now to Claire Sylvia near Boston. Claire, let me try this question out on you. Do you think that during the time that you felt the presence of this young man Tim, that you were feeling an ongoing spirit or a sort of a cellular memory of what Tim was, of what his life was? Were you feeling an ongoing presence that had some sort of consciousness? I'm really not even sure how to approach this to ask it right, or were you feeling a sort of a replay or a cellular recollection of what Tim was?
 
-[02:07:20] Claire Sylvia:  
+[02:05:35] Claire Sylvia:  
 I think I really don't know, except I can say that it was a combination of all of those things. I believe that there is memory in all of our organs, and my questions about whose cells are they anyway? When you take such a massive amount of tissue as heart and lungs, and you put it from one person from one to another, something's got to come over with it. You've got the DNA, you've got the cellular structure in it. It's a hologram. It's the makeup of the whole person, and that's got to come over. It's like putting one floppy disk from that you've programmed from one machine into another. It comes with, you know, what it was programmed into from the first machine that it was in, and there's just a transference. It just seems like that's what was happening, and then on a spiritual level, I was feeling the other intangible kind of thing, just feeling that presence and knowing somebody else's being was combining with mine within me.
 
-[02:08:31] Art Bell:  
+[02:06:46] Art Bell:  
 So, how would you describe the presence? In other words, would you say of the presence that it almost had a consciousness to it, that it was transferring information to you, or that it?
 
-[02:08:43] Claire Sylvia:  
+[02:06:58] Claire Sylvia:  
 Yeah, in a way, it was because it was like where was this information coming from? It was memory, but it was as if it wasn't my memory; it was his memory.
 
-[02:08:59] Art Bell:  
+[02:07:14] Art Bell:  
 And some of his dreams too, I guess.
 
-[02:09:01] Claire Sylvia:  
+[02:07:16] Claire Sylvia:  
 Dreams that were coming through me. They were becoming my dreams, but they were really of him.
 
-[02:09:08] Art Bell:  
+[02:07:23] Art Bell:  
 All right. Again, your book is Change of Heart. A change of heart. A change of heart.
 
-[02:09:12] Claire Sylvia:  
+[02:07:27] Claire Sylvia:  
 A memoir, co-authored by me, Claire Sylvia, and William Novak.
 
-[02:09:20] Art Bell:  
+[02:07:35] Art Bell:  
 Who is?
 
-[02:09:20] Claire Sylvia:  
+[02:07:35] Claire Sylvia:  
 I hope you read it.
 
-[02:09:21] Art Bell:  
+[02:07:36] Art Bell:  
 Who is William Novak?
 
-[02:09:23] Claire Sylvia:  
+[02:07:38] Claire Sylvia:  
 William Novak wrote Iacocca. He wrote Ollie North, Mayflower Madam, the Nancy Reagan story, Tip O'Neill, Magic Johnson. His fantasy was always to write for a non-celebrity who had a compelling story, who was accessible to him.
 
-[02:09:42] Art Bell:  
+[02:07:57] Art Bell:  
 You've got a compelling story, all right.
 
-[02:09:43] Claire Sylvia:  
+[02:07:58] Claire Sylvia:  
 Yeah, and we live a town apart. So we, when we got together, we started writing almost every day, and it was a wonderful collaboration. We're still we become good friends.
 
-[02:09:54] Art Bell:  
+[02:08:09] Art Bell:  
 When did the operation take place? What date?
 
-[02:09:56] Claire Sylvia:  
+[02:08:11] Claire Sylvia:  
 May 29, 1988.
 
-[02:10:01] Art Bell:  
+[02:08:16] Art Bell:  
 1988\. One would presume or guess '88, '98. It's been almost a decade. How are you doing?
 
-[02:10:13] Claire Sylvia:  
+[02:08:28] Claire Sylvia:  
 Oh, I'm doing very well, thank you. I've been. I've had no rejection in all these years. I've been dancing. I'm doing ballroom dance now, competition.
 
-[02:10:25] Art Bell:  
+[02:08:40] Art Bell:  
 Wow.
 
-[02:10:26] Claire Sylvia:  
+[02:08:41] Claire Sylvia:  
 Performance.
 
-[02:10:26] Art Bell:  
+[02:08:41] Art Bell:  
 Really.
 
-[02:10:27] Claire Sylvia:  
+[02:08:42] Claire Sylvia:  
 I travel all over the world. I conduct dream choreography workshops. I lecture, and now that the book is out, I did this book tour. So I'm very active.
 
-[02:10:39] Art Bell:  
+[02:08:54] Art Bell:  
 That's remarkable. So no rejection problems at all. I take it they probably pumped you full of anti-rejection type drugs.
 
-[02:10:47] Claire Sylvia:  
+[02:09:02] Claire Sylvia:  
 Yes, and I still continue to take them. And eventually, the long-term use of these has an effect on your other organs. In fact, this week I have to deal with a kidney biopsy because my numbers are a little high on the kidney function, and they're concerned. The doctors are that the long-term use of cyclosporin is affecting them.
 
-[02:11:09] Art Bell:  
+[02:09:24] Art Bell:  
 So they keep a they keep very close tabs on you still.
 
-[02:11:13] Claire Sylvia:  
+[02:09:28] Claire Sylvia:  
 Yeah, yeah, you really need to be in close check.
 
-[02:11:15] Art Bell:  
+[02:09:30] Art Bell:  
 But almost at this point, I guess no matter what happens, you've been given the gift of a decade.
 
-[02:11:21] Claire Sylvia:  
+[02:09:36] Claire Sylvia:  
 Absolutely.
 
-[02:11:22] Art Bell:  
+[02:09:37] Art Bell:  
 Wow. All right.
 
-[02:11:23] Claire Sylvia:  
+[02:09:38] Claire Sylvia:  
 Every day has been a gift.
 
-[02:11:26] Art Bell:  
+[02:09:41] Art Bell:  
 East of the Rockies, you're on the air with Claire Sylvia. Hello.
 
-[02:11:29] Caller 25:  
+[02:09:44] Caller 24:  
 Yeah, good morning, Claire. I was curious since you're involved in the donation process, if you feel there should be a possible priority list for the people who go into the system with prior notarized donor cards, as opposed to people who go into this or against organ donations altogether. Then all of a sudden, they're in need of an organ and replaced on the list of everybody else.
 
-[02:11:50] Art Bell:  
+[02:10:05] Art Bell:  
 In other words,
 
-[02:11:51] Caller 25:  
+[02:10:06] Caller 24:  
 List for those people.
 
-[02:11:52] Art Bell:  
+[02:10:07] Art Bell:  
 Okay, where are you, caller?
 
-[02:11:53] Caller 25:  
+[02:10:08] Caller 24:  
 I'm in Albany, New York.
 
-[02:11:54] Art Bell:  
+[02:10:09] Art Bell:  
 All right. In other words, Claire, he's saying the people who have signed organ cards themselves should they, in your view, get some sort of priority for organs should they need them versus somebody who has either never considered it or rejected it?
 
-[02:12:17] Claire Sylvia:  
+[02:10:32] Claire Sylvia:  
 Signed an organ donor card, no. I feel that someone who has-I was just on the Leeza program, which will be airing soon. There was a young woman who donated an organ. She's a living donor. She donated a kidney to her brother who was in need, who would have died if he hadn't gotten it. And then eight months later, she needed a kidney of her own, and they wouldn't list her. Now that she has changed the law, so that now if somebody donates, that they will be high up on the list, and if they are in need, that they will become able to have know, a donor get a donor.
 
-[02:13:01] Art Bell:  
+[02:11:16] Art Bell:  
 Otherwise, Claire, how do they decide who gets priority? And there are, of course, a million stories going around about famous people, or politicians, or people with a lot of pull who go toward the head of the list. True or false?
 
-[02:13:21] Claire Sylvia:  
+[02:11:36] Claire Sylvia:  
 I really don't know. I've heard both sides of it. It's a possibility. I wouldn't say that that really is true because I know that the matchup has to be the blood type, the tissue type, and the size of the organs. And you're high up on the list. The sicker you are, the higher up you are on the list.
 
-[02:13:41] Art Bell:  
+[02:11:56] Art Bell:  
 Okay, so that determines it. What about your status? In other words, your age, your viability for a transplant. In other words, somebody at 75 years old would not seem as viable a candidate.
 
-[02:13:52] Claire Sylvia:  
+[02:12:07] Claire Sylvia:  
 Right. Yeah. That that all factors into it. Also, there is a cutoff age of donating or receiving organs.
 
-[02:14:00] Art Bell:  
+[02:12:15] Art Bell:  
 Okay. West of the Rockies, you're on the air with Claire Sylvia. Good morning.
 
-[02:14:04] Caller 26:  
+[02:12:19] Caller 25:  
 Good morning.
 
-[02:14:05] Art Bell:  
+[02:12:20] Art Bell:  
 Where are you, sir?
 
-[02:14:06] Caller 26:  
+[02:12:21] Caller 25:  
 Langley, British Columbia.
 
-[02:14:08] Art Bell:  
+[02:12:23] Art Bell:  
 Okay.
 
-[02:14:08] Caller 26:  
+[02:12:23] Caller 25:  
 Yeah, Claire, it's really a privilege to talk to you.
 
-[02:14:12] Claire Sylvia:  
+[02:12:27] Claire Sylvia:  
 Thank you.
 
-[02:14:12] Caller 26:  
+[02:12:27] Caller 25:  
 I've been in working in the healing arts for about 20 years, and about 15 years, it just flashed on me that the question, and I'll I want to elaborate in a second, but first of all, the question would be not a question, but organ rejection. One of the reasons that the body would reject the organ would be caused by the different cellular memories of the organ and the person that was receiving it, and that there would be out of resonance with each other. That there would be that conflict in it, and that maybe that's one of the reasons that that families, like you're talking about the brother and sister, that there would be not only a tissue match but also a match going back intergenerational because of the inherited cellular memories.
 
-[02:15:05] Art Bell:  
+[02:13:20] Art Bell:  
 Yes, but Claire's situation would seem to. I mean, how could you have more of a dissimilar situation? She was a lady in her fifties. He was a young fellow, eighteen, that rode motorcycles.
 
-[02:15:18] Caller 26:  
+[02:13:33] Caller 25:  
 She didn't fight it, Art. She didn't, she, she accepted that. Okay.
 
-[02:15:22] Art Bell:  
+[02:13:37] Art Bell:  
 But she didn't—
 
-[02:15:23] Claire Sylvia:  
+[02:13:38] Claire Sylvia:  
 Oh, because I didn't fight it.
 
-[02:15:25] Caller 26:  
+[02:13:40] Caller 25:  
 Well, you didn't. You acknowledged. Yes, I understand his feelings. You embraced it, and maybe you didn't have a choice in it,
 
-[02:15:35] Claire Sylvia:  
+[02:13:50] Claire Sylvia:  
 And that made the difference.
 
-[02:15:36] Caller 26:  
+[02:13:51] Caller 25:  
 I would see. Thing is, if you do body work, it releases the trauma and the memories in the cells,
 
-[02:15:43] Claire Sylvia:  
+[02:13:58] Claire Sylvia:  
 Right?
 
-[02:15:44] Caller 26:  
+[02:13:59] Caller 25:  
 Uh huh. Okay. And what would happen? Like, Art, you've got the experience here. You can maybe help me out. If you have a tape, okay, it's got some old programs on, and you say, "I want to record the Art Bell show," and I take an old tape, but some of the old program, you know, has bled over. So I hear your program, but I hear a little bit of the interference off the old program because it didn't completely erase, and it kind of bleeds over a little. Sure. The question I have, and please, I thank you for holding on, not you know cutting me off before now, but what would happen, Claire? Do you think if the same way that we erased a magnetic tape with kind of like a bolt type eraser, you know, like a alternating frequency, which would you know basically erase the tape, if you would subject the organs to that kind of a electromagnetic field to somehow trying to erase the tape so that the tissue and the organs would become well.
 
-[02:16:46] Art Bell:  
+[02:15:01] Art Bell:  
 If you listen, yeah. If you listen carefully, caller, she said that in fact there was a process, not electromagnetic, not a machine process, but a kind of cleansing that is done of organs to release a spirit. Am I right, Claire?
 
-[02:17:04] Claire Sylvia:  
+[02:15:19] Claire Sylvia:  
 Yes, Julie Motz is doing that in the operating rooms with the surgeons now. That very thing, not the electronic thing that you're talking about, but with healing techniques similar to the work that you do.
 
-[02:17:17] Art Bell:  
+[02:15:32] Art Bell:  
 A spiritual thing.
 
-[02:17:18] Claire Sylvia:  
+[02:15:33] Claire Sylvia:  
 In yeah, in releasing the trauma that that has that the organs have experienced from the moment the impact of death before those releasing that before they are the organs are placed into the recipient.
 
-[02:17:34] Art Bell:  
+[02:15:49] Art Bell:  
 Well, that's another thing. If we talk about the spiritual world for a moment, and you talk to people who've researched ghosts and so forth and so on, frequently spirits that appear to be trapped on Earth are those of people who died tragically and quickly. In effect, not they don't even know they're dead. I imagine this young man had probably a head trauma that killed him.
 
-[02:18:02] Claire Sylvia:  
+[02:16:17] Claire Sylvia:  
 Yes,
 
-[02:18:03] Art Bell:  
+[02:16:18] Art Bell:  
 He probably died instantly.
 
-[02:18:04] Claire Sylvia:  
+[02:16:19] Claire Sylvia:  
 Yes,
 
-[02:18:05] Art Bell:  
+[02:16:20] Art Bell:  
 And so in effect, if we're to believe there is a spirit beyond, and I do, then he perhaps did not even know he was dead. That's right. Yeah. So, I'm not saying that you were haunted, but I'm saying that it is more likely in that sort of case, I would imagine, that there would be more of the spirit left. It must have been. It must have been. Did it scare you at times?
 
-[02:18:35] Claire Sylvia:  
+[02:16:50] Claire Sylvia:  
 It was. It was very frightening times. It was. It was so many things. It was such a roller coaster at the beginning. It was. I was very depressed. I was very confused. It's a whole identity crisis. It's like, who am I now? There was no medical history. That that stopped me in my tracks, walking down the street one day, thinking I had. When I came back home, I had to have my medical records sent from Yale to back up here to Mass General, and then I thought, well, wait a minute, what do I need those records for? I don't have a medical history. I don't have that old hole in my heart. I used to have a murmur in my old heart, and then I thought, well, wait a minute, I don't have that heart anymore.
 
-[02:19:20] Art Bell:  
+[02:17:35] Art Bell:  
 Was there ever a moment, Claire, after the operation, when you thought you had done the wrong thing?
 
-[02:19:26] Claire Sylvia:  
+[02:17:41] Claire Sylvia:  
 No, not a second, not a no, not a regret at all. I wouldn't change one thing, and I talk about that in my book.
 
-[02:19:36] Art Bell:  
+[02:17:51] Art Bell:  
 Okay, first time caller line, you're on the air with Claire Sylvia. Hello.
 
-[02:19:40] Caller 27:  
+[02:17:55] Caller 26:  
 Hello.
 
-[02:19:41] Art Bell:  
+[02:17:56] Art Bell:  
 Yes, sir. Where are you?
 
-[02:19:42] Caller 27:  
+[02:17:57] Caller 26:  
 Yes, I'm in Glide, Oregon.
 
-[02:19:44] Art Bell:  
+[02:17:59] Art Bell:  
 Yes, sir. Here's someone to make a comment about tonight. Go ahead.
 
-[02:19:51] Caller 27:  
+[02:18:06] Caller 26:  
 Well, I'm not sure. Are you recorded tonight, er—
 
-[02:19:53] Art Bell:  
+[02:18:08] Art Bell:  
 No, we're live. You're listening. You're on the air with Claire Sylvia.
 
-[02:19:56] Caller 27:  
+[02:18:11] Caller 26:  
 Okay, great. Well, listen, I just wanted to say about the regeneration of those cells.
 
-[02:20:08] Art Bell:  
+[02:18:23] Art Bell:  
 What?
 
-[02:20:08] Caller 27:  
+[02:18:23] Caller 26:  
 Well, I just don't believe that that it carries on. That it passes from one person to another. I don't believe there's a memory involved there.
 
-[02:20:19] Art Bell:  
+[02:18:34] Art Bell:  
 I see. All right. So, what do you say to somebody like that, Claire? He just flat doesn't believe you.
 
-[02:20:25] Claire Sylvia:  
+[02:18:40] Claire Sylvia:  
 Well, there are many people out there like that, and That's fine. I say this is my story. I'm not trying to prove anything, and this just my story. And this is how I'm telling it as it's happened to me.
 
-[02:20:39] Art Bell:  
+[02:18:54] Art Bell:  
 And you can either believe it or not.
 
-[02:20:40] Claire Sylvia:  
+[02:18:55] Claire Sylvia:  
 Yeah, and I know of others that this has happened to.
 
-[02:20:45] Art Bell:  
+[02:19:00] Art Bell:  
 Huh. East of the Rockies, you're on the air with Claire Sylvia. Hello.
 
-[02:20:49] Caller 28:  
+[02:19:04] Caller 27:  
 Good morning.
 
-[02:20:50] Art Bell:  
+[02:19:05] Art Bell:  
 Good morning, sir. Where are you?
 
-[02:20:51] Caller 28:  
+[02:19:06] Caller 27:  
 In Sebring, Florida.
 
-[02:20:53] Art Bell:  
+[02:19:08] Art Bell:  
 Okay.
 
-[02:20:53] Caller 28:  
+[02:19:08] Caller 27:  
 Claire, welcome. I certainly hope that you do well with your transplant.
 
-[02:20:58] Claire Sylvia:  
+[02:19:13] Claire Sylvia:  
 Thank you.
 
-[02:20:58] Caller 28:  
+[02:19:13] Caller 27:  
 I experienced a kidney transplant 13 months ago.
 
-[02:21:02] Claire Sylvia:  
+[02:19:17] Claire Sylvia:  
 Good for you. Congratulations.
 
-[02:21:04] Caller 28:  
+[02:19:19] Caller 27:  
 And I had some of the same strange results. To be honest with you, my donor was a little bit different. It was my sister-in-law.
 
-[02:21:12] Claire Sylvia:  
+[02:19:27] Claire Sylvia:  
 Uh huh.
 
-[02:21:13] Caller 28:  
+[02:19:28] Caller 27:  
 And I woke up having cravings for bananas and peanut butter, which she dearly loved. So it was, and I always thought that was kind of strange until I heard your story. So evidently, there's something to it. You on cyclosporin or FK now?
 
-[02:21:33] Claire Sylvia:  
+[02:19:48] Claire Sylvia:  
 I was cyclosporin.
 
-[02:21:34] Caller 28:  
+[02:19:49] Caller 27:  
 Okay.
 
-[02:21:35] Claire Sylvia:  
+[02:19:50] Claire Sylvia:  
 Imuran and prednisone.
 
-[02:21:37] Caller 28:  
+[02:19:52] Caller 27:  
 Yeah, they just changed me from Neoral to FK.
 
-[02:21:42] Claire Sylvia:  
+[02:19:57] Claire Sylvia:  
 I may go on to Neoral soon or change because of my kidney problems that I'm having now.
 
-[02:21:48] Caller 28:  
+[02:20:03] Caller 27:  
 Yeah, well, I just I'm having a rejection episode right now, so.
 
-[02:21:52] Claire Sylvia:  
+[02:20:07] Claire Sylvia:  
 Oh, I'm sorry, but they can get you over that very quickly.
 
-[02:21:54] Caller 28:  
+[02:20:09] Caller 27:  
 I think so.
 
-[02:21:55] Claire Sylvia:  
+[02:20:10] Claire Sylvia:  
 Yeah.
 
-[02:21:56] Caller 28:  
+[02:20:11] Caller 27:  
 They said they have a great.
 
-[02:21:57] Claire Sylvia:  
+[02:20:12] Claire Sylvia:  
 Well, you know, in the back of my book, there's the ongoing research, and we'd love to hear. To if you want to write in your story, we're collecting more stories like yours for our research project.
 
-[02:22:10] Art Bell:  
+[02:20:25] Art Bell:  
 That that must be very important, serving as a collection point. Because prior to this, Claire, there really wasn't much of a collection point for stories of people who have gone through this, was there?
 
-[02:22:21] Claire Sylvia:  
+[02:20:36] Claire Sylvia:  
 No, no. There's very little that's been done because we researched it when we started getting into this, and there was very little out there. And the scientific or the doctors are not really interested in recording what's going on with the patients.
 
-[02:22:38] Art Bell:  
+[02:20:53] Art Bell:  
 Really?
 
-[02:22:38] Claire Sylvia:  
+[02:20:53] Claire Sylvia:  
 We're a part of history now. This is the first time that this has been done, and who knows if and how long this will
 
-[02:22:45] Art Bell:  
+[02:21:00] Art Bell:  
 Good question. How the doctors reacted? I take it at certainly at some points you sat down and told the doctors what was going on, and did they just sort of not want to know about it?
 
-[02:22:54] Claire Sylvia:  
+[02:21:09] Claire Sylvia:  
 Oh yeah, they said, oh either you know you need help, you're crazy, it's the drugs, or you're having fantasies. We were all told it.
 
-[02:23:04] Art Bell:  
+[02:21:19] Art Bell:  
 Typical. Stand by, Claire. We'll be right back to you. Typical, huh, folks?
 
-[02:24:52] Art Bell:  
+[02:23:07] Art Bell:  
 Claire Sylvia is a woman in her fifties who received a heart, lung transplant, and immediately apparently had the cravings of a teenage boy. Now this is an absolutely fascinating story. There are so many profound questions attendant to this. Really profound.
 
-[02:25:37] Art Bell:  
+[02:23:52] Art Bell:  
 Once again, here I am. Good morning, everybody. It's great to be here. If you would like to really read about the details of all that has occurred to Claire, she has a book called A Change of Heart, and I suspect you can find it in any bookstore in America. And if not, I'm sure they can order it. Right, Claire?
 
-[02:25:59] Claire Sylvia:  
+[02:24:14] Claire Sylvia:  
 Right. I also wanted to tell you. Do you know that a movie is—a feature film is going to be made?
 
-[02:26:04] Art Bell:  
+[02:24:19] Art Bell:  
 No, I didn't know.
 
-[02:26:05] Claire Sylvia:  
+[02:24:20] Claire Sylvia:  
 Yeah, it's in the works now with Sally Field, who will be starring in it.
 
-[02:26:10] Art Bell:  
+[02:24:25] Art Bell:  
 Wow!
 
-[02:26:10] Claire Sylvia:  
+[02:24:25] Claire Sylvia:  
 Touchstone Films is producing it, a subsidiary of Disney. And I'll be consultant on that. Yeah, that's exciting.
 
-[02:26:19] Art Bell:  
+[02:24:34] Art Bell:  
 That is exciting. The whole thing is exciting. And— Do you wonder where we're going with this kind of science, medical science, are you? I suppose you're a big booster of it. Some people are hesitant, and they think we're beginning to do things that we should not do.
 
-[02:26:44] Claire Sylvia:  
+[02:24:59] Claire Sylvia:  
 I'm wondering that too. I don't know. It's intriguing what's happening. It's exciting, but it's a little scary also. I don't. I have mixed feelings about cloning and use of animals' organs in human beings.
 
-[02:27:02] Art Bell:  
+[02:25:17] Art Bell:  
 I was going to ask about that.
 
-[02:27:03] Claire Sylvia:  
+[02:25:18] Claire Sylvia:  
 Yeah, I don't know if that really is going to work because of my own experience and my own thought on it. I'm very excited about what's happening and the fact that scientists are studying now, the things that I'm talking about, and that the discussion is is is happening now, but some of the other things that are coming along, if they're misused, I think could be potentially dangerous.
 
-[02:27:31] Art Bell:  
+[02:25:46] Art Bell:  
 You know, cloning is an obvious source of organs, but it's kind of a nightmare to contemplate, and we so we have a very uncertain future with all of this. East of the Rockies, you're on the air with Claire Sylvia near Boston. Hi, hello there.
 
-[02:27:46] Caller 29:  
+[02:26:01] Caller 28:  
 Hello.
 
-[02:27:46] Art Bell:  
+[02:26:01] Art Bell:  
 Yes, ma'am. You're on the air. Where are you?
 
-[02:27:48] Caller 29:  
+[02:26:03] Caller 28:  
 I'm in Chicago.
 
-[02:27:49] Art Bell:  
+[02:26:04] Art Bell:  
 Chicago. All right.
 
-[02:27:51] Caller 29:  
+[02:26:06] Caller 28:  
 Yes, Claire, I'm very interested to see what your comment will be on your experience seems to really dovetail what I'm studying in traditional Chinese medicine in regards to the human anatomy. The Chinese believe that the mind and the spirit are associated somewhat with five internal organ networks in the body. And looking up the heart and the lungs, the heart is associated with functions such as sleeping, thinking, memory, consciousness, mental activity, and the lung is associated with what the Chinese call the corporeal soul, which is that part of the soul which is always attached to the body, and after death it goes down into the earth. It doesn't rise upward to any other to a heaven or to some other plane of consciousness. And that the lungs, with the corporeal soul, are associated with our capacity for sensation, for feeling, for hearing, and for sight.
 
-[02:29:26] Claire Sylvia:  
+[02:27:41] Claire Sylvia:  
 Wow! So glad you're telling us this. That's wonderful to know.
 
-[02:29:31] Art Bell:  
+[02:27:46] Art Bell:  
 All right. Well, thank you very much. What range of memory, Claire, do you think that you derived from this young man? Was it a specific range of memory, or certain only certain things, or do you think that you had sort of a combined totality of a memory?
 
-[02:29:55] Claire Sylvia:  
+[02:28:10] Claire Sylvia:  
 It was a combined totality, I would say. It encompassed so many things. I was also feeling his rhythm, living with his heart. We each have an individual heart rhythm. Our beat, the way our heartbeat is different from one person to another. So, is getting used to his whole being became my the rhythm of my life, which was totally different from anything I had ever known before, causing me to do different things. I mean, I talk about the trip I took to France a year after the surgery. I had no idea I was traveling around France, carrying on like a young boy, sitting in train stations with other youth going on hostels.
 
-[02:30:50] Art Bell:  
+[02:29:05] Art Bell:  
 Really?
 
-[02:30:51] Claire Sylvia:  
+[02:29:06] Claire Sylvia:  
 Yeah. And my middle-aged woman's body was fighting, trying to keep up with this youthful energy of my heart that seemed to be propelling me there and throughout this trip, and I was wondering why on earth am I doing this, and yet I couldn't stop. And then it wasn't until I met with a family over a year after that that I found that they were French Canadian.
 
-[02:31:13] Art Bell:  
+[02:29:28] Art Bell:  
 Oh my! Did you find it? Would you describe it as exhilarating or confusing or both?
 
-[02:31:20] Claire Sylvia:  
+[02:29:35] Claire Sylvia:  
 Both. It was like riding on the back of the motorcycle. It was exhilarating for my heart, and it was frightening for the rest of me.
 
-[02:31:28] Art Bell:  
+[02:29:43] Art Bell:  
 Wow! All right, west of the Rockies, you're on the air with Claire Sylvia. Hi.
 
-[02:31:32] Caller 30:  
+[02:29:47] Caller 29:  
 Yes, hello.
 
-[02:31:33] Art Bell:  
+[02:29:48] Art Bell:  
 Hello.
 
-[02:31:34] Caller 30:  
+[02:29:49] Caller 29:  
 I've been listening to your show for about two weeks, and I really like it.
 
-[02:31:37] Art Bell:  
+[02:29:52] Art Bell:  
 Thank you. Where are you?
 
-[02:31:38] Caller 30:  
+[02:29:53] Caller 29:  
 I'm in Las Vegas.
 
-[02:31:39] Art Bell:  
+[02:29:54] Art Bell:  
 Las Vegas. All right.
 
-[02:31:40] Caller 30:  
+[02:29:55] Caller 29:  
 And I had a question for Miss Sylvia. I was wondering what it you know feels like wondering if you're going to get the organ when you're on the list, and that just seems like it'd be too much to even contemplate.
 
-[02:31:54] Art Bell:  
+[02:30:09] Art Bell:  
 Well, with a weak heart already, yeah, I see what you mean. Yeah. That the tension of waiting.
 
-[02:32:00] Claire Sylvia:  
+[02:30:15] Claire Sylvia:  
 It was difficult. It was very difficult, but I took it each day at a time, and lived with a sense of that I wasn't really waiting. That I lived the fullest that I could each day because I never really knew if it was going to come.
 
-[02:32:12] Art Bell:  
+[02:30:27] Art Bell:  
 Yeah. Wildcard line, you're on the air with Claire Sylvia. Good morning.
 
-[02:32:17] Caller 31:  
+[02:30:32] Caller 30:  
 Good morning. How you doing?
 
-[02:32:18] Art Bell:  
+[02:30:33] Art Bell:  
 Fine. Where are you, sir?
 
-[02:32:19] Caller 31:  
+[02:30:34] Caller 30:  
 I'm in Charleston, South Carolina.
 
-[02:32:20] Art Bell:  
+[02:30:35] Art Bell:  
 Okay.
 
-[02:32:21] Caller 31:  
+[02:30:36] Caller 30:  
 Good. Claire, how you doing?
 
-[02:32:23] Claire Sylvia:  
+[02:30:38] Claire Sylvia:  
 Fine, thanks.
 
-[02:32:24] Caller 31:  
+[02:30:39] Caller 30:  
 Well, listen, I'm sitting here waiting on the heart transplant myself.
 
-[02:32:28] Claire Sylvia:  
+[02:30:43] Claire Sylvia:  
 Oh, good luck to you.
 
-[02:32:30] Caller 31:  
+[02:30:45] Caller 30:  
 Well, thank you very much. Down in the medical university down here is going to do it for me, and I just don't know what to expect from it. And you know, I had to disabled, had to quit my job, and that sort of thing. How did you get through all that? You know, everything that you used to do is just Gone. Yeah. How you get through it?
 
-[02:32:52] Claire Sylvia:  
+[02:31:07] Claire Sylvia:  
 Yeah, I know.
 
-[02:32:53] Caller 31:  
+[02:31:08] Caller 30:  
 All my income's gone. Everything's gone. I live off my wife's salary and that sort of thing right now.
 
-[02:32:57] Claire Sylvia:  
+[02:31:12] Claire Sylvia:  
 Right. Yeah. I became very spiritual. I did a lot of prayer. I did a lot of meditation and visualization. I read books like Elisabeth Kübler-Ross, Stephen Levine, Gerald Jampolsky. They were wonderful books that helped me get through that very difficult time, and so
 
-[02:33:20] Art Bell:  
+[02:31:35] Art Bell:  
 Is that. Is that the advice that you would give to somebody like that young man, waiting?
 
-[02:33:24] Claire Sylvia:  
+[02:31:39] Claire Sylvia:  
 Yes, just do the best you can every day. If you can learn to meditate, if you can find a psycho spiritual healer to help you through it, those are the kinds of things that I did.
 
-[02:33:37] Art Bell:  
+[02:31:52] Art Bell:  
 How much of the fact that your organs, the organs you have, were not rejected, do you attribute to the spiritual side of everything?
 
-[02:33:47] Claire Sylvia:  
+[02:32:02] Claire Sylvia:  
 I think a lot. I believe in the mind body effect, and I believe if you think positive thoughts, that these will come back to you, as well as negative thoughts do. So, as much positive energy as you could put into it, that's what I did a lot. I used a lot of the new age literature also, and that helped me through it.
 
-[02:34:15] Art Bell:  
+[02:32:30] Art Bell:  
 All right, so you don't reject that out of hand. A lot of people would say you can't mix fire and water, and new age and traditional religion are like mixing fire and water.
 
-[02:34:25] Claire Sylvia:  
+[02:32:40] Claire Sylvia:  
 I mixed everything. I used whatever I could.
 
-[02:34:28] Art Bell:  
+[02:32:43] Art Bell:  
 Good for you.
 
-[02:34:29] Claire Sylvia:  
+[02:32:44] Claire Sylvia:  
 And I still do.
 
-[02:34:30] Art Bell:  
+[02:32:45] Art Bell:  
 West of the Rockies, you're on the air with Claire Sylvia. Hello.
 
-[02:34:33] Caller 32:  
+[02:32:48] Caller 31:  
 Hello.
 
-[02:34:34] Art Bell:  
+[02:32:49] Art Bell:  
 Turn your radio off, please, and tell us where you're calling from.
 
-[02:34:37] Caller 32:  
+[02:32:52] Caller 31:  
 From California.
 
-[02:34:38] Art Bell:  
+[02:32:53] Art Bell:  
 Okay.
 
-[02:34:40] Caller 32:  
+[02:32:55] Caller 31:  
 Can I have a question for the lady? All right. Actually, more like a comment. Great being, and her survival really just happened that I found out about six months ago that one of my nephews who had gone through a transplant for his pancreas, his kidneys, his liver, he had gone through almost to the verge of losing his toes because of the medication. And I thought, what can she comment on it, or is this because she's having something? I'm sorry, I'm a little bit nervous.
 
-[02:35:23] Art Bell:  
+[02:33:38] Art Bell:  
 Well, okay, she's going through actually a transition. I think we're about to with medicine now, and I guess that is the tough part of it, Claire. The medicine you have to continue to take after the transplant.
 
-[02:35:34] Claire Sylvia:  
+[02:33:49] Claire Sylvia:  
 Yeah, that. Yeah, you do have to continue that
 
-[02:35:37] Art Bell:  
+[02:33:52] Art Bell:  
 Forever.
 
-[02:35:39] Claire Sylvia:  
+[02:33:54] Claire Sylvia:  
 Yes, until they come up with something else, because there is a chance that you could reject at any time.
 
-[02:35:45] Art Bell:  
+[02:34:00] Art Bell:  
 All right. Here's a hard question for you. You, of course, received human organs, but if you were in that same condition, the condition you were in prior to the transplant, and they had offered you the opportunity to have animal organs instead, and the alternative was obvious, what decision do you think you would have made?
 
-[02:36:07] Claire Sylvia:  
+[02:34:22] Claire Sylvia:  
 It's very hard when I'm asked a question like that to answer what if what I would have done, because I didn't know what I was going to do the way it was until the moment the call came in, I made a split second decision at that moment.
 
-[02:36:21] Art Bell:  
+[02:34:36] Art Bell:  
 Oh, in other words, you hadn't fully made up your mind.
 
-[02:36:23] Claire Sylvia:  
+[02:34:38] Claire Sylvia:  
 No, I had. I had lived not knowing what I would really do until that moment, and I really can't say if I would. I would think that probably if that were my only chance of survival, I might just go for it just the way I did. If I knew that it's a possibility of prolonging my life, just the way I did this last time, but I don't know. I never know what I'm going to do, what I'm going to be, what I'm going to say, given a certain situation.
 
-[02:36:58] Art Bell:  
+[02:35:13] Art Bell:  
 That's a fair answer, and I don't know what my answer would be either. First time caller line, you're on the air with Claire Sylvia. Good morning.
 
-[02:37:05] Caller 33 (Terry):  
+[02:35:20] Caller 32 (Terry):  
 Hi, this is Terry, and I'm calling from Grand Junction, Colorado.
 
-[02:37:08] Art Bell:  
+[02:35:23] Art Bell:  
 Yes, sir.
 
-[02:37:09] Caller 33 (Terry):  
+[02:35:24] Caller 32 (Terry):  
 I'm a first-time caller, and I have two quick questions. I was wondering if Claire could share some interesting things other people experienced from their transplants. And has anybody had an animal transplant that somehow they had some kind of animal reactions?
 
-[02:37:24] Art Bell:  
+[02:35:39] Art Bell:  
 All right. First of all, Claire, others that you have now chronicled since you're beginning to collect stories, what have others experienced?
 
-[02:37:32] Claire Sylvia:  
+[02:35:47] Claire Sylvia:  
 Well, there's a man, a friend of mine, who became a friend in our intensive group, who had a heart transplant, and he's convinced that he's received the heart of someone sedentary, like a couch potato. He was very active before. He was a wonderful dancer, and he was an expert in throwing horseshoes. He used to wear a horseshoe ring, and after the transplant, he went back to throwing these horseshoes. And his arm and hand were going the opposite way that they had before. And he used to curse out his heart and say, "You young kid, you got to learn how to play." So he had to relearn and teach his heart how to dance again and how to play horseshoes.
 
-[02:38:13] Art Bell:  
+[02:36:28] Art Bell:  
 So he did all that instead of becoming a couch potato.
 
-[02:38:16] Claire Sylvia:  
+[02:36:31] Claire Sylvia:  
 You're right. Yeah.
 
-[02:38:19] Art Bell:  
+[02:36:34] Art Bell:  
 Are there a lot of stories like that? Is that?
 
-[02:38:21] Claire Sylvia:  
+[02:36:36] Claire Sylvia:  
 Oh yes, yeah, yeah. There were many. Dr. Paul Pearsall. We use one of his stories in our book. He's a scientist. He had a transplant of his own, and he studied the transplant community. He talks about a couple that were in a car having a fight. It was a rainy night. The windshield wipers were, you know, were going quite strongly, and suddenly they couldn't see, and a car came right through the windshield and killed the man instantly. Some time later, after she donated all of her husband's organs, she felt she really wanted to meet the person who had received his heart. And Dr. Pearsall had set this up, and they got together, and she he allowed her to place her hand on his chest so that she could feel her husband's heart beating within this man, and she was able to resolve what she needed to, in terms of that last fight, and telling him that she was sorry and everything was all right.
 
-[02:39:24] Art Bell:  
+[02:37:39] Art Bell:  
 I was afraid you were about to tell me they had a fight.
 
-[02:39:28] Claire Sylvia:  
+[02:37:43] Claire Sylvia:  
 No, she resolved it, and after that, the man who lived with the heart said, " This is the first time since the transplant that I feel a lightness in my heart." And he said, " But I have one question for you. I keep hearing this clicking noise going click." She said that was the windshield wipers, and she was able to resolve. She the other thing she said was, " You know, now thank you for letting me do this. I feel that everything is copacetic." And he said, " You know, I've been using that word since the transplant, and I didn't even know that word. I've never used that before,” and she said, “My husband always used to use that word.”
 
-[02:40:07] Art Bell:  
+[02:38:22] Art Bell:  
 So then, obviously, for these reasons, you're becoming a big advocate of the transplant families and the recipient getting together.
 
-[02:40:15] Claire Sylvia:  
+[02:38:30] Claire Sylvia:  
 Yes, I've always thought that that was a wonderful idea. It is a very healing process. It helps in the grieving process on both sides.
 
-[02:40:23] Art Bell:  
+[02:38:38] Art Bell:  
 Do the doctors explain their objections to that? I mean, why do they say it shouldn't happen?
 
-[02:40:30] Claire Sylvia:  
+[02:38:45] Claire Sylvia:  
 Well, the way it was explained when I did the Phil Donahue show, and they brought on a transplant surgeon, he said there are so many emotional issues that both sides have to deal with without meeting each other that that just makes it more confusing and brings in more emotion. When he said that, the sisters of my heart who were on the program with us strongly disagreed and said, "Well, how would you know?" For us, it was very healing because she brought back something of Timmy to us, and it was it's wonderful to see that something so great can happen from such a tragedy.
 
-[02:41:08] Art Bell:  
+[02:39:23] Art Bell:  
 Have you met with many doctors that understand the spiritual side of it, or even care?
 
-[02:41:16] Claire Sylvia:  
+[02:39:31] Claire Sylvia:  
 A few, not many, but a few. And when I lectured in Mexico, I found that, and that's why I always have loved to go to Mexico. It's like a second home for me. The people are very spiritual there in general.
 
-[02:41:32] Art Bell:  
+[02:39:47] Art Bell:  
 They are. You're right.
 
-[02:41:33] Claire Sylvia:  
+[02:39:48] Claire Sylvia:  
 And the body of doctors, the cardiac, who the people, the doctors who were doing transplants there, were very spiritual, and were asking me life death questions the way we're talking on this program now, not just the medical things that the doctors tend to ask about in this country, and not just statistics.
 
-[02:41:54] Art Bell:  
+[02:40:09] Art Bell:  
 All right. East of the Rockies, you're on the air with Claire Sylvia. Hi.
 
-[02:41:57] Caller 34:  
+[02:40:12] Caller 33:  
 Good evening, Mr. Bell.
 
-[02:41:58] Art Bell:  
+[02:40:13] Art Bell:  
 Good evening. Where are you?
 
-[02:42:00] Caller 34:  
+[02:40:15] Caller 33:  
 Austin, Texas.
 
-[02:42:00] Art Bell:  
+[02:40:15] Art Bell:  
 All right.
 
-[02:42:01] Caller 34:  
+[02:40:16] Caller 33:  
 Your guest, I forget her name. I'm sorry.
 
-[02:42:04] Art Bell:  
+[02:40:19] Art Bell:  
 Claire Sylvia.
 
-[02:42:05] Caller 34:  
+[02:40:20] Caller 33:  
 All right, Miss Sylvia. You said you had many dreams after you had the trans—
 
-[02:42:08] Unknown Speaker 1 (recording):  
+[02:40:23] Unknown Speaker 1 (recording):  
 Call the Wild Card Lines, area 702-727-1295.
 
-[02:42:17] Art Bell:  
+[02:40:32] Art Bell:  
 Actually, uh, in a lot of ways, that's an interesting question because an 18-year-old boy might have been a listener of Howard's. You never know. That's a good one. First-time caller line, you're on the air with Claire Sylvia. Hello.
 
-[02:42:30] Caller 35:  
+[02:40:45] Caller 34:  
 Hi. I noticed you were talking about a psychobody healer. I don't remember the exact term you used, and I found out within the last year that I have a gift for healing through therapeutic touch. I was wondering if you had used that, and if you know what the results were, how often you saw the healer, so on and so forth. Okay.
 
-[02:42:55] Claire Sylvia:  
+[02:41:10] Claire Sylvia:  
 No, I really haven't. While I was ill before the transplant, I worked with a psychospiritual healer, but it was not hands-on.
 
-[02:43:08] Caller 35:  
+[02:41:23] Caller 34:  
 Well, therapeutic touch doesn't actually work with hands-on; it works with the energy field around the body, and it deals in healing a lot of times rather than curing.
 
-[02:43:18] Art Bell:  
+[02:41:33] Art Bell:  
 You know, it would have been a very interesting experiment. Kirlian photography is fascinating, and I wonder if a Kirlian photograph of you prior to the transplant and after the transplant would have revealed something interesting. And I bet it would.
 
-[02:43:34] Claire Sylvia:  
+[02:41:49] Claire Sylvia:  
 Yeah, that's great. I wonder. Yes.
 
-[02:43:36] Art Bell:  
+[02:41:51] Art Bell:  
 East of the Rockies, you're on the air with Claire Sylvia. Hello. Hello. Yes, sir.
 
-[02:43:42] Caller 36 (Bob):  
+[02:41:57] Caller 35 (Bob):  
 Yeah, this is Bob calling from Detroit.
 
-[02:43:44] Art Bell:  
+[02:41:59] Art Bell:  
 Yes, Bob.
 
-[02:43:46] Caller 36 (Bob):  
+[02:42:01] Caller 35 (Bob):  
 Yeah, I just kind of wanted to offer a different slant on the subject.
 
-[02:43:54] Art Bell:  
+[02:42:09] Art Bell:  
 Well, go ahead.
 
-[02:43:55] Caller 36 (Bob):  
+[02:42:10] Caller 35 (Bob):  
 Well, I was thinking, Claire.
 
-[02:43:57] Claire Sylvia:  
+[02:42:12] Claire Sylvia:  
 Yes.
 
-[02:43:58] Caller 36 (Bob):  
+[02:42:13] Caller 35 (Bob):  
 Yeah, I just wanted to say that you're a very strong woman and very handling the matter very well. And I remember you saying that you said you wanted to drink beer, you know, when the press was talking to you, and then you said you took a ride on the motorcycle, right?
 
-[02:44:19] Claire Sylvia:  
+[02:42:34] Claire Sylvia:  
 Right.
 
-[02:44:19] Caller 36 (Bob):  
+[02:42:34] Caller 35 (Bob):  
 To ritualize it.
 
-[02:44:22] Claire Sylvia:  
+[02:42:37] Claire Sylvia:  
 Huh.
 
-[02:44:22] Caller 36 (Bob):  
+[02:42:37] Caller 35 (Bob):  
 And I was thinking maybe this sort of thing could be incorporated into as a therapy for other transplant patients.
 
-[02:44:33] Art Bell:  
+[02:42:48] Art Bell:  
 Absolutely. It's
 
-[02:44:35] Caller 36 (Bob):  
+[02:42:50] Caller 35 (Bob):  
 Like a way of like, you know, acknowledging it and then letting it go, so to speak.
 
-[02:44:40] Claire Sylvia:  
+[02:42:55] Claire Sylvia:  
 Yeah.
 
-[02:44:41] Art Bell:  
+[02:42:56] Art Bell:  
 I wonder. I wonder if, in fact, they did that, Claire. If the success rate, what is the success rate? By the way, now do you know what it is with heart lung transplants?
 
-[02:44:51] Claire Sylvia:  
+[02:43:06] Claire Sylvia:  
 Well, the last statistics I have, which was a few years ago, is that they've done 1,000 heart and lung transplants in the world, and only 50 of us are surviving.
 
-[02:45:00] Art Bell:  
+[02:43:15] Art Bell:  
 Wow.
 
-[02:45:01] Claire Sylvia:  
+[02:43:16] Claire Sylvia:  
 And some of the centers in the U.S. are closing down. They're not doing them at Yale or Johns Hopkins anymore. Not the heart and lungs, because the success rate has been so minimal.
 
-[02:45:13] Art Bell:  
+[02:43:28] Art Bell:  
 Wow, I had no idea that it was that bad, and so they're actually stopping it.
 
-[02:45:18] Claire Sylvia:  
+[02:43:33] Claire Sylvia:  
 Well, they're still doing them in different centers, but the shortage program of the organs is is affecting. It's the cost prohibitive, and now they're able to take the three organs—the two lungs and the heart—and save three people rather than one person with three.
 
-[02:45:40] Art Bell:  
+[02:43:55] Art Bell:  
 Are you convinced that if the doctors would pay more attention to the spiritual side of it, along with the medical side of it, that the success rate would go way up?
 
-[02:45:51] Claire Sylvia:  
+[02:44:06] Claire Sylvia:  
 Well, I think they need to pay more attention to it. Yes, I don't know if the doctors can. I think the tunnel vision is is is necessary for them to do the miracles and the work that they're doing in their field. That the other people with the spiritual and the imagination and what the things we're talking about needs to be addressed. But let that be addressed by different people. Just be open to it, not as closed minded.
 
-[02:46:15] Art Bell:  
+[02:44:30] Art Bell:  
 All right, Claire, we're at the end of an hour. I have one hour of show left, but I have you up in the middle of the night, and I suspect you need to get sleep. So, Claire, thank you.
 
-[02:46:23] Claire Sylvia:  
+[02:44:38] Claire Sylvia:  
 Oh wow! Yeah. Do you think I'd be able to get a copy of this?
 
-[02:46:26] Art Bell:  
+[02:44:41] Art Bell:  
 Of course.
 
-[02:46:27] Claire Sylvia:  
+[02:44:42] Claire Sylvia:  
 Okay.
 
-[02:46:28] Art Bell:  
+[02:44:43] Art Bell:  
 I can arrange it.
 
-[02:46:29] Claire Sylvia:  
+[02:44:44] Claire Sylvia:  
 Okay.
 
-[02:46:30] Art Bell:  
+[02:44:45] Art Bell:  
 In the meantime, everybody should get your book, A Change of Heart, available everywhere.
 
-[02:46:34] Claire Sylvia:  
+[02:44:49] Claire Sylvia:  
 Uh huh. Oh, thank you. It's been a wonderful time talking with you these two hours.
 
-[02:46:41] Art Bell:  
+[02:44:56] Art Bell:  
 I wanted to find out if everything that I had heard about you is true, and it obviously is. You are a remarkable story, Claire. Thank you.
 
-[02:46:48] Claire Sylvia:  
+[02:45:03] Claire Sylvia:  
 Thank you.
 
-[02:46:49] Art Bell:  
+[02:45:04] Art Bell:  
 Take care.
 
-[02:46:50] Claire Sylvia:  
+[02:45:05] Claire Sylvia:  
 Thank.
 
-[02:46:51] Art Bell:  
+[02:45:06] Art Bell:  
 That's Claire Sylvia, folks. Heart and lungs both transplanted, with incredible results.
 
-[02:48:12] Art Bell:  
+[02:46:27] Art Bell:  
 Well, that was a very, very interesting two hours, and I must tell you, it makes me wonder a little bit about the efficacy of the whole idea. I don't know that I've come to any conclusions about it. In fact, in a lot of ways, I'm wondering more now about it than I was before I went into the interview. I mean, here is a lady who obviously has had her life extended by a decade, with no end in sight. But the real questions are not answered, and that is, who are we? What are we? Are we a combination of all of our physical organs? And when that is transferred to somebody else, is that a right thing to do or a wrong thing to do? I don't know. And after that two-hour interview, I still don't know. But it sure was interesting. We'll go into open lines here. Listen, tomorrow night Leonard Nimoy is going to be here, otherwise known to you perhaps as Mr. Spock. And I would like to collect questions from any of you between now and tomorrow. Now there are two ways that you can pose questions. One is by fax, which I will give you now with a three-page limit. Send no more than three pages, or I will never see it because it won't print. Or if you wish to email a question, my email address is `artbell@aol.com`. That's `artbell@aol.com`. And in this way, I'll be able to sift through and collect the very best of the questions for Leonard Nimoy.
 
-[02:50:38] Art Bell:  
+[02:48:53] Art Bell:  
 All right, on my international line, you're on the air. Where are you calling from, please?
 
-[02:50:43] Caller 37 (Betty Story):  
+[02:48:58] Caller 36 (Betty Story):  
 I'm calling from Shenzhen, China.
 
-[02:50:45] Art Bell:  
+[02:49:00] Art Bell:  
 Shenzhen, China.
 
-[02:50:46] Caller 37 (Betty Story):  
+[02:49:01] Caller 36 (Betty Story):  
 Yes, it's just across the border from Hong Kong.
 
-[02:50:49] Art Bell:  
+[02:49:04] Art Bell:  
 Yes, indeed it is. I was there one time, as a matter of fact. Oh, wonderful. What are you doing? What are you doing in the special economic area there?
 
-[02:50:58] Caller 37 (Betty Story):  
+[02:49:13] Caller 36 (Betty Story):  
 I'm going to be teaching English at the Shenzhen University.
 
-[02:51:02] Art Bell:  
+[02:49:17] Art Bell:  
 Wow. That's we have a little bit of a delay, of course, because of the long distance call. But how long have you been there, and what do you think of it?
 
-[02:51:15] Caller 37 (Betty Story):  
+[02:49:30] Caller 36 (Betty Story):  
 I came to Hong Kong on June 25th to see the handover, and was there during all of the ceremonies and so forth. And I've been up in Shenzhen now for a week, and I've just started teaching there.
 
-[02:51:29] Art Bell:  
+[02:49:44] Art Bell:  
 Well, that's wonderful. Let me tell you what my impressions were when I was there. I it was amazing to me to sit and watch the highway and to watch all of the trucks and all of the commerce going back and forth. I was shocked at the amount of commerce going back and forth. Have you also noticed that?
 
-[02:51:50] Caller 37 (Betty Story):  
+[02:50:05] Caller 36 (Betty Story):  
 In fact, I spent most of the afternoon today taping from my hotel window because I overlooked the border check, and I could watch the trucks going up over the hills in the New Territories. Yes. And of course, watching them come back, and they're simply-it's-it's like a train, almost. They're so close to each other, and it's-it's just continual. It never stops.
 
-[02:52:14] Art Bell:  
+[02:50:29] Art Bell:  
 Well, when I came back from China, I was very chastened. I-I-I was almost afraid because I realized what China is going to be, and I think most Americans have no idea, unless they've been over there, what the world is facing as far as China's growth is concerned. Eventually, they will probably lead the world. Would you agree with that?
 
-[02:52:39] Caller 37 (Betty Story):  
+[02:50:54] Caller 36 (Betty Story):  
 Absolutely. In fact, the little town of Shenzhen, which I first started coming to about ten years ago, was simply a railroad station and railroad tracks and a few huts and a few buildings. And before that, it was primarily duck farm. And now it is one of the largest cities, spreading all the way from the river to the west and over to the eastern side. And it's one tall building after another. And there must be right now, I would guess, 20 to 30 high-rise buildings, 100-story buildings that are going up simultaneously. There's cranes on every roof.
 
-[02:53:22] Art Bell:  
+[02:51:37] Art Bell:  
 I know it's absolutely unbelievable, and most Americans just can't imagine it until they see it, and they should see it. Let me ask you this: What are you hearing about the reversion of Hong Kong? How are things going in Hong Kong? Do you have any idea?
 
-[02:53:38] Caller 37 (Betty Story):  
+[02:51:53] Caller 36 (Betty Story):  
 They're having some small some problems. Basically, the handover went very very smoothly. I think all of us, in fact, I think in a way, the press media, the eight thousand press people who were credentialed to come to Hong Kong, were a little disappointed because they thought there was going to be a little bit more to it. And really, in a way, it was kind of ho-hum. A lot of them actually split and went to Cambodia two or three days before the handover because there was so little action and things were going so smoothly. Right now, their biggest problem seems to be in the immigration of the children that have been spawned literally in China that want now to come over and live with their fathers in Hong Kong. According to the Basic Law, which is the law that has been adapted for the new Special Administrative Region, the children are given rights if one of the family members, one of the parents, is from Hong Kong. However, there are so many of them because the fathers have been a little on the promiscuous side here in China, and there's thousands of them, which would really be a very difficult thing for Hong Kong to adapt to very quickly.
 
-[02:54:56] Art Bell:  
+[02:53:11] Art Bell:  
 I'm surprised you went over to just look to observe the handover, and you've ended up in the other special economic zone, going to work to teach English. How did you come to make that decision?
 
-[02:55:11] Caller 37 (Betty Story):  
+[02:53:26] Caller 36 (Betty Story):  
 Art, I'm a travel agent, and I've been coming to Hong Kong with groups three, four times a year for about the last ten years. I'm from Sacramento. If I might put a plug in for my town.
 
-[02:55:23] Art Bell:  
+[02:53:38] Art Bell:  
 Yes, you may.
 
-[02:55:24] Caller 37 (Betty Story):  
+[02:53:39] Caller 36 (Betty Story):  
 And so, a lot of the people who have come here have returned with me, and we go to Bangkok and Singapore and so forth. And I have a very close friend who lives in Shenzhen, and I've been coming over here for the last few years. And since they are now in such a hurry to learn English, because sitting right on the Hong Kong border, this whole entire area of Hong Kong and Shenzhen will be the threshold to China. It will be the threshold into Beijing and to Shanghai and to Guilin. Literally, it's the window of China.
 
-[02:56:02] Art Bell:  
+[02:54:17] Art Bell:  
 Well, when I was there in beginning at the border checkpoint, that you are you say you can overlook that and see it from where you are.
 
-[02:56:11] Caller 37 (Betty Story):  
+[02:54:26] Caller 36 (Betty Story):  
 Well, the truck checkpoint. Now, you came on train the Kowloon-Canton Railway. Then you come in a little bit further to the west. But I'm directly overlooking the truck route on the highway that cuts over the New Territories.
 
-[02:56:30] Art Bell:  
+[02:54:45] Art Bell:  
 Did you come by train or?
 
-[02:56:33] Caller 37 (Betty Story):  
+[02:54:48] Caller 36 (Betty Story):  
 I came.
 
-[02:56:34] Art Bell:  
+[02:54:49] Art Bell:  
 No, I came by train.
 
-[02:56:35] Caller 37 (Betty Story):  
+[02:54:50] Caller 36 (Betty Story):  
 If you came by train, then you would have come in about a mile west of where I'm sitting right now, where the trains come in. I'm talking right now about the eighteen wheelers that are nose to nose and toes to toes going across the New Territories road, and I have direct access to that right now, and I've been taping it almost all afternoon. I was so surprised.
 
-[02:56:59] Art Bell:  
+[02:55:14] Art Bell:  
 I had the feeling when I was in China and I went on further on up that I was being watched all the time, and I wonder if you've had any of that feeling, or maybe you've settled down a little more and you don't feel that. What do you think?
 
-[02:57:14] Caller 37 (Betty Story):  
+[02:55:29] Caller 36 (Betty Story):  
 Well, the only feeling that I have is because I happen to be a redhead, and I'm very light-complexeded, and that is the reason I'm watched by all the people. It gets a matter of curiosity. I feel absolutely no threat as far as government or I don't feel that I'm being watched by any government people or anything of that kind. No, I feel perfectly safe here. I have no problem.
 
-[02:57:39] Art Bell:  
+[02:55:54] Art Bell:  
 You're quite right, and as you go further in, and I presume you have been from time to time, you can go to towns where they have not seen Westerners, and they are so curious. People will literally come rushing out of shops and stores just to stare. Actually,
 
-[02:57:54] Caller 37 (Betty Story):  
+[02:56:09] Caller 36 (Betty Story):  
 Yes. In fact, if you really want start a commotion? What you do is you take your camera out and you open it up and take a cartridge of film out of it. And by the time you have gotten another cartridge back in there, you probably have a dozen people standing around watching every move that you're making. They're tremendously curious about Westerners, about our culture, about our skin color, about our hair color. I've even had people on the street come up and touch my hair. And when I go to the beauty shop, all they do is just stand there and shake their heads because they've never used, they're not used to the fineness of the Western hair.
 
-[02:58:33] Art Bell:  
+[02:56:48] Art Bell:  
 Are you? How long do you plan to stay?
 
-[02:58:35] Caller 37 (Betty Story):  
+[02:56:50] Caller 36 (Betty Story):  
 I'm going to stay probably a month.
 
-[02:58:38] Art Bell:  
+[02:56:53] Art Bell:  
 About a month.
 
-[02:58:38] Caller 37 (Betty Story):  
+[02:56:53] Caller 36 (Betty Story):  
 Uh-huh.
 
-[02:58:39] Art Bell:  
+[02:56:54] Art Bell:  
 That's wonderful. And then it's back.
 
-[02:58:41] Caller 37 (Betty Story):  
+[02:56:56] Caller 36 (Betty Story):  
 I'll be back. I have a chance, possibly, of teaching full time, and I'm taking it under consideration.
 
-[02:58:48] Art Bell:  
+[02:57:03] Art Bell:  
 That would be quite a lifestyle change.
 
-[02:58:50] Caller 37 (Betty Story):  
+[02:57:05] Caller 36 (Betty Story):  
 Yes, it would.
 
-[02:58:51] Art Bell:  
+[02:57:06] Art Bell:  
 Well, I hope you will stay in touch. Listen, I've got a question for you.
 
-[02:58:56] Caller 37 (Betty Story):  
+[02:57:11] Caller 36 (Betty Story):  
 Surely.
 
-[02:58:57] Art Bell:  
+[02:57:12] Art Bell:  
 Do you have a computer, or are you able to get on the internet from that economic zone?
 
-[02:59:03] Caller 37 (Betty Story):  
+[02:57:18] Caller 36 (Betty Story):  
 I will have this friend that I told you who lives here in Shenzhen. That's a very good friend. Is making arrangements today, in fact, to get on to internet. The internet has taken over in China like you cannot believe. Even though it's extremely expensive, because you have to pay for calls and on the telephone and everything that you use through a modem. But even the expense is something that they're all going in for, and the proliferation of computers here is just beyond comprehension.
 
-[02:59:35] Art Bell:  
+[02:57:50] Art Bell:  
 I can believe it because I have something here called iPhone, which allows you not only to talk to somebody, for example in China, but to see them as well. It's a remarkable new technology, and you might want to look into it. I'd be glad to help you out with it if I can. But I'm talking to people in China all the time that way, and I would recommend you look into it. It's called iPhone. IPhone.
 
-[03:00:01] Caller 37 (Betty Story):  
+[02:58:16] Caller 36 (Betty Story):  
 I certainly will.
 
-[03:00:02] Art Bell:  
+[02:58:17] Art Bell:  
 Anyway, listen. Will you call me again?
 
-[03:00:05] Caller 37 (Betty Story):  
+[02:58:20] Caller 36 (Betty Story):  
 Well, I have. I've been trying for about the last two weeks to call you, and I was getting a busy signal all the time, and I'm about ready to go out right now. And I was so surprised to get a hold of you. That was marvelous.
 
-[03:00:15] Art Bell:  
+[02:58:30] Art Bell:  
 Well, it is marvelous. It's presently about 2:24 in the morning here on the west coast of America. What time is it and what day there?
 
-[03:00:23] Caller 37 (Betty Story):  
+[02:58:38] Caller 36 (Betty Story):  
 It is Tuesday and it's 5:21 p.m. and late in the afternoon.
 
-[03:00:31] Art Bell:  
+[02:58:46] Art Bell:  
 All right, call us again, will you please?
 
-[03:00:33] Caller 37 (Betty Story):  
+[02:58:48] Caller 36 (Betty Story):  
 I certainly will. Oh, one more thing. What my name is? My name is Betty Story, and as I said, I'm from Sacramento, and I'd like to say hello to my family. I haven't seen them for so long. I think they've forgotten what I look like.
 
-[03:00:44] Art Bell:  
+[02:58:59] Art Bell:  
 Well, Betty, I let your last name go out, which I normally don't do, but they we are of course aired in Sacramento, and I imagine your family is either hearing you or will hear about it. Thank you.
 
-[03:00:56] Caller 37 (Betty Story):  
+[02:59:11] Caller 36 (Betty Story):  
 Oh, great! Thank you, Art.
 
-[03:00:57] Art Bell:  
+[02:59:12] Art Bell:  
 Take from the special economic zone in China. Well, well, well. How interesting. Hear what she said about the trucks. I'd like to get a copy of that videotape. Actually, I've got my own. It is the most shocking thing you've ever seen in your whole life. The amount of commerce coming across the border is not to be believed until you see it. Anyway, if you are outside the country, someplace or another, we do have a toll-free international line, and the way you utilize it is to call the AT&T operator. Actually, there are two ways. You can get the country code, the AT&T code, the AT&T country code for whatever country you're in. Dial that, or failing that, just get the AT&T operator and have her call 800-893-0903. That's 800-893-0903, and we will pay for the call on this end, even all the way from China.
 
-[03:02:11] Art Bell:  
+[03:00:26] Art Bell:  
 Wildcard. Wildcard line, you're on the air. Hi.
 
-[03:02:12] Caller 38 (Eric):  
+[03:00:27] Caller 37 (Eric):  
 Hi, this is Eric in Las Vegas.
 
-[03:02:14] Art Bell:  
+[03:00:29] Art Bell:  
 Hello, Eric.
 
-[03:02:16] Caller 38 (Eric):  
+[03:00:31] Caller 37 (Eric):  
 Just got your book this weekend, and I've read about half of it so far, and it's great.
 
-[03:02:23] Art Bell:  
+[03:00:38] Art Bell:  
 You're a fast study.
 
-[03:02:27] Caller 38 (Eric):  
+[03:00:42] Caller 37 (Eric):  
 Unusual for me.
 
-[03:02:29] Art Bell:  
+[03:00:44] Art Bell:  
 Well, I'm glad you're enjoying it. It is a good book.
 
-[03:02:32] Caller 38 (Eric):  
+[03:00:47] Caller 37 (Eric):  
 Just a couple things. I was listening. I listen to your show a lot. The night that you had UFOs spotted over in the Medford area.
 
-[03:02:43] Art Bell:  
+[03:00:58] Art Bell:  
 Yes.
 
-[03:02:44] Caller 38 (Eric):  
+[03:00:59] Caller 37 (Eric):  
 Just a thought. When I was just looking at a map while I was listening to you. The first town south of there, I believe, is Phoenix.
 
-[03:02:58] Art Bell:  
+[03:01:13] Art Bell:  
 South of Medford, Oregon. Oh, you mean Phoenix City, Oregon?
 
-[03:03:02] Caller 38 (Eric):  
+[03:01:17] Caller 37 (Eric):  
 Yes.
 
-[03:03:03] Art Bell:  
+[03:01:18] Art Bell:  
 Yes, I'm aware of that.
 
-[03:03:04] Caller 38 (Eric):  
+[03:01:19] Caller 37 (Eric):  
 Oh, okay. I just thought that was interesting. Oh, it is. And in Georgia, did you not have a confirmed sighting there as well, Lagrange, was it?
 
-[03:03:16] Art Bell:  
+[03:01:31] Art Bell:  
 Yes, as a matter of fact. And then I got a message from the Lagrange MUFON guy who said we didn't know anything about it, and he gave me a fax number, and I said I'd be glad to send you all I've got on it, and I tried to, and his fax number was no answer, non-operative during the hours he said it was there. But let me read this to you. "Dear Art, I heard about the Lagrange UFO on your show, but I thought it had been declared to be a hoax. Then I received this week's copy of UFO Roundup, a weekly email publication, and lo and behold, V-shaped UFO appears over Lagrange, Georgia, Last weekend, at the same time, white UFOs were flying over Arizona. Radio station WGST in Georgia reported a UFO being seen over the last few nights over Lagrange. Morning DJ Ian Punnett, is that correct? P-O-N-N-E-T, reportedly interviewed the captain of the Lagrange PD about the incidents. The UFO was seen to hover, quote, for an extended period of time, end quote, on the night of Sunday, July 13, 1997. The object appeared to hover at an altitude of approximately ten thousand feet, or three thousand thirty meters. It was substantial in size and had the same characteristics V-shaped plus lights of the UFOs recently sighted in Phoenix. It was reportedly seen by thousands of people. On June 24th, pilot Jerry T. encountered unusual phenomena while flying over Lagrange. He reported while flying VFR visual flight rules at 5,000 feet in clear air under a perfectly smooth heavy overcast layer at 8,000. I saw what appeared to be five holes in the clouds about five miles east of Lagrange. The holes were perfectly round and approximately 300 yards, nine hundred feet, or two hundred and seventy meters in size. Below each cloud was a residue of cloud that was very thin and transparent. It appeared to me that something punched downward, creating the holes and pushing some of the cloud vapor with it. Jerry ruled out air turbulence, pointing out that turbulence, depending on altitude, would cause the clouds to mix, erasing the hole. These openings remained intact for more than half an hour." So there you are.
 
-[03:06:02] Art Bell:  
+[03:04:17] Art Bell:  
 first time caller line. You're on the air.
 
-[03:06:04] Caller 39 (Deborah):  
+[03:04:19] Caller 38 (Deborah):  
 Hi. Hi, Art. This is Deborah from Prescott, Arizona.
 
-[03:06:07] Art Bell:  
+[03:04:22] Art Bell:  
 Hi, Deborah.
 
-[03:06:08] Caller 39 (Deborah):  
+[03:04:23] Caller 38 (Deborah):  
 Hey, I just started listening to your show a few months ago when I was in and out of the hospital for kidney failure.
 
-[03:06:13] Art Bell:  
+[03:04:28] Art Bell:  
 Oh my!
 
-[03:06:14] Caller 39 (Deborah):  
+[03:04:29] Caller 38 (Deborah):  
 This last guest you had was really great. I'm sorry that didn't get to talk with her.
 
-[03:06:19] Art Bell:  
+[03:04:34] Art Bell:  
 Well, I'm going to be thoughtful for some time on how I feel about the whole thing, you know, even after interviewing her and she's been alive a decade when she would not have been otherwise, there are some pretty profound questions that come from that.
 
-[03:06:34] Caller 39 (Deborah):  
+[03:04:49] Caller 38 (Deborah):  
 Oh no kidding.
 
-[03:06:36] Art Bell:  
+[03:04:51] Art Bell:  
 Get good and close to your phone for us.
 
-[03:06:38] Caller 39 (Deborah):  
+[03:04:53] Caller 38 (Deborah):  
 Oh okay. That's right. You know, had a comment about that and also a question for you about it. The comment is, I am a diabetic that is now on dialysis, and I am hoping to get a double transplant, a pancreas and a kidney.
 
-[03:06:52] Art Bell:  
+[03:05:07] Art Bell:  
 Uh huh.
 
-[03:06:52] Caller 39 (Deborah):  
+[03:05:07] Caller 38 (Deborah):  
 The problem is they consider that an experimental procedure, although it's been around for over ten years, and they won't pay for it.
 
-[03:06:59] Art Bell:  
+[03:05:14] Art Bell:  
 So no insurance, huh?
 
-[03:07:00] Caller 39 (Deborah):  
+[03:05:15] Caller 38 (Deborah):  
 Exactly. They suggested to me that I have about twenty to forty thousand dollars worth of bake sales and yard sales and raise the money on my own. And I was thinking, what you would think about something like that? Since it seemed like it would benefit the medical insurances to go ahead and do the double transplant now, which would save money in the long run, because if I continue to be diabetic, I would just, you know, wear out another kidney. You know, and I'm thinking.
 
-[03:07:28] Art Bell:  
+[03:05:43] Art Bell:  
 That's a good point. Doesn't make quite a lot of sense, and you know, the amount of money that diabetes in general eats up in medical bills must be a tremendous amount.
 
-[03:07:38] Caller 39 (Deborah):  
+[03:05:53] Caller 38 (Deborah):  
 Oh, incredible! You know, it just kind of gnaws away at you bit by bit. You know, this is the first major thing I've had to deal with, but I can look forward to more.
 
-[03:07:48] Art Bell:  
+[03:06:03] Art Bell:  
 Let me ask you the hard question: If you were given an opportunity to have a transplant from an animal as opposed to a human, what would your response be?
 
-[03:07:59] Caller 39 (Deborah):  
+[03:06:14] Caller 38 (Deborah):  
 You know, boy, that would be incredibly difficult because I'm having a hard enough time with a human donor.
 
-[03:08:05] Art Bell:  
+[03:06:20] Art Bell:  
 Uh huh.
 
-[03:08:06] Caller 39 (Deborah):  
+[03:06:21] Caller 38 (Deborah):  
 You know, getting past all that.
 
-[03:08:09] Art Bell:  
+[03:06:24] Art Bell:  
 Yes, but if they said, "Sorry, no human donors available, but we do have this experimental animal transplant organ for you," would you go for it? Do you think?
 
-[03:08:21] Caller 39 (Deborah):  
+[03:06:36] Caller 38 (Deborah):  
 You know, I think it'd have to be really down to the wire. At this point, no, no.
 
-[03:08:25] Art Bell:  
+[03:06:40] Art Bell:  
 But if it were down to the wire,
 
-[03:08:27] Caller 39 (Deborah):  
+[03:06:42] Caller 38 (Deborah):  
 Down to the wire, I think I'd seriously consider it.
 
-[03:08:29] Art Bell:  
+[03:06:44] Art Bell:  
 That's called opting for life. Thank you very much for the call, and I'm going to be thinking about this interview with Claire Sylvia for some time. It really does provoke a lot of very profound questions about what we're doing and whether it's right or not. Anyway, we're going to break here at the bottom of the hour.
 
-[03:11:00] Art Bell:  
+[03:09:15] Art Bell:  
 There are a couple of the most amazing crop circles you've ever seen in your whole life on my website right now. We've got exclusive use of these images from England, special deal with the Crop Circle Connector, and they got us these very quickly. And I'm telling you, if you can make your way to a computer, you've got to see these. And I want you to contemplate as you look at them several things. One, what you think they might mean. Two, whether you consider it even remotely possible that a human being could have done these. And I would like your input. I just got a fax from Ron in Birmingham, Alabama, and Ron is contemplating the Baygen wind-up radio, and he's wondering when they're going to come out with a wind-up fax machine. And that leads to all kinds of questions. What about a wind-up TV? Or a wind-up computer. Or a wind-up light. Ah, they are coming out with that soon. A wind-up flashlight. I probably wasn't supposed to tell you that, but it's coming. And one can imagine wind up. Well, how about a wind up microwave oven? Now that'd be handy out there in the boondocks, wouldn't it? West of the Rockies, you're on the air.
 
-[03:12:30] Caller 40:  
+[03:10:45] Caller 39:  
 Hi, Art.
 
-[03:12:30] Art Bell:  
+[03:10:45] Art Bell:  
 Yes.
 
-[03:12:31] Caller 40:  
+[03:10:46] Caller 39:  
 Oh, we've got a leg here or something. Yeah, I'm happy to reach you. I want to tell you I really enjoyed Dannion Brinkley last night.
 
-[03:12:38] Art Bell:  
+[03:10:53] Art Bell:  
 Ah, thank you.
 
-[03:12:39] Caller 40:  
+[03:10:54] Caller 39:  
 And Claire tonight.
 
-[03:12:40] Art Bell:  
+[03:10:55] Art Bell:  
 Yes, very interesting.
 
-[03:12:41] Caller 40:  
+[03:10:56] Caller 39:  
 Oh, she's a gem, and I can see why she did so well.
 
-[03:12:46] Art Bell:  
+[03:11:01] Art Bell:  
 Yeah, so can I. But I, you know, how about you? In other words, are you satisfied in your own mind that doing that is a good idea?
 
-[03:12:56] Caller 40:  
+[03:11:11] Caller 39:  
 Yes. Yes. Mm-hmm.
 
-[03:12:58] Art Bell:  
+[03:11:13] Art Bell:  
 I'm not sure I am.
 
-[03:12:59] Caller 40:  
+[03:11:14] Caller 39:  
 I believe it is. I wanted to make a comment. You said something to the effect that you felt this was all strictly spiritual.
 
-[03:13:09] Art Bell:  
+[03:11:24] Art Bell:  
 No, not all. I said, you know, she quoted the very sorry statistics, the number of operations and the number of successes. And what I said is, if they were to pay more attention to the spiritual side, that they would have a much higher success rate, and I think that's probably true.
 
-[03:13:28] Caller 40:  
+[03:11:43] Caller 39:  
 Absolutely, and that ties in with the ad that you're doing on your station too. But I'm referencing an earlier comment, a much earlier in the interview, I said that you said something that you attributed to spiritual, but I wanted to bring up electromagnetic energy fields.
 
-[03:13:51] Art Bell:  
+[03:12:06] Art Bell:  
 Yes.
 
-[03:13:51] Caller 40:  
+[03:12:06] Caller 39:  
 That the healers are using. Oh yes. And I think that science has a long way to go yet on really fully understanding that.
 
-[03:14:01] Art Bell:  
+[03:12:16] Art Bell:  
 Well, you're referring, thank you, to the hard sciences. In other words, electromagnetics. That's in the, even though it's not widely understood, it would come under the category of the hard sciences. And I certainly agree with you. We have a long way to go. I also believe that if we are to continue in this mode of transplanting major organs from one person to another. That we begin, we need to begin addressing the spiritual side of it, and I think the outcome would be a lot more positive. But even having said that, I'm still not sure. I'm not sure it's right. I'm just not sure. That's a terrible place to be in to be unsure. On the other hand, I suppose if I were on my deathbed, given the opportunity to have more life, I'd go for it. That's probably an honest answer. I think I would anyway. Now faced with the option of an animal organ, I'm not as sure. And a lot of people who have called are not.
+
+[03:13:28] Art Bell:  
+East of the Rockies. You're on the air. Hello.
+
+[03:13:31] Caller 40 (Charles):  
+Hi, this is Charles from Maine.
+
+[03:13:32] Art Bell:  
+Hello, Charles from Maine.
+
+[03:13:34] Caller 40 (Charles):  
+How you doing?
+
+[03:13:34] Art Bell:  
+I'm doing.
+
+[03:13:35] Caller 40 (Charles):  
+I may have encountered a psychic the other day or something.
+
+[03:13:40] Art Bell:  
+You may have encountered a psychic.
+
+[03:13:42] Caller 40 (Charles):  
+Yeah. See, I was walking along the street, and I met this girl, and I was talking to her for a few minutes.
+
+[03:13:48] Art Bell:  
+Yeah.
+
+[03:13:49] Caller 40 (Charles):  
+And she said, right out of the blue, she said, "Art Bell is cool," and I said, "Yeah, Art Bell rules." And she said, "No, you don't understand. Art Bell is cool." And I said, "Yeah, like I said, yeah, I know." And she said, "I want you to say Art Bell is cool," and I said, Art Bell is cool, and she said, Okay, who is Art Bell? And I said, Well, Art Bell's more famous than Elvis, and she wouldn't say anything more about it. And I have no idea how she knew I listened to Art Bell or anything. I never met her.
+
+[03:14:34] Art Bell:  
+Well, you know what I'd do if I were you?
+
+[03:14:35] Caller 40 (Charles):  
+What?
+
+[03:14:37] Art Bell:  
+You got a window there, right?
+
+[03:14:38] Caller 40 (Charles):  
+Yes.
+
+[03:14:39] Art Bell:  
+I'd check and be sure that nobody's looking in.
+
+[03:14:44] Caller 40 (Charles):  
+Yeah, it's on the second floor, and I got some shades, but I do have a fan normally in the window.
+
+[03:14:51] Art Bell:  
+Well, it's a very small movement from where you've already been with this young lady to the next stage,
+
+[03:15:00] Caller 40 (Charles):  
+Yeah,
+
+[03:15:01] Art Bell:  
+Which is when she'll start bringing you meals and gifts,
+
+[03:15:04] Caller 40 (Charles):  
+And maybe some absolutely fresh flowers,
+
+[03:15:06] Art Bell:  
+Something like that. That's right. Anything could happen now, and as I said, I would check your window.
 
 [03:15:14] Art Bell:  
 West of the Rockies, you're on the air. Hello.
