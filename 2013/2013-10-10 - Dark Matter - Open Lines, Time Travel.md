@@ -1930,7 +1930,7 @@ In your dreams?
 Yes, sir.
 
 [02:23:17] Art Bell:  
-So not in full waking life. You've never tried time traveled in waking life.
+So not in full waking life. You've never time traveled in waking life.
 
 [02:23:23] Caller 40 (Mike):  
 Well, that's a matter of perspection. But you know, like you said in your previous shows, you know, it's like you know who you are in like another person, another life. You know, you could name everything that happened, and you know, I'm just wondering what else you have to say about that. You know, because
@@ -2308,7 +2308,13 @@ Yeah, Gordon Lightfoot, baby. It's all right. That was a good one. I'm with you 
 Right, where'd you go? Oh, oh, what a shame. We lost her. That's the nature of cell phones. I'm sorry to say. You're on the air. This is Dark Matter. Hello.
 
 [02:51:42] Caller 51 (Marianne):  
-Hello. Hi. Hello, Art.
+Hello.
+
+[02:51:44] Art Bell:  
+Hi.
+
+[02:51:45] Caller 51 (Marianne):  
+Hello, Art.
 
 [02:51:46] Art Bell:  
 Hi.
@@ -2380,7 +2386,7 @@ This is Ron, man. Trucking across Tennessee.
 Yes, sir.
 
 [02:54:50] Caller 52 (Ron):  
-I was curious. Do you think you'd ever do another store show on the feral humans?
+I was curious. Do you think you'd ever do another show on the feral humans?
 
 [02:54:57] Art Bell:  
 Oh, sure. That was a fascinating topic.
@@ -2421,8 +2427,11 @@ Yes, I know, but didn't he write some books?
 [02:56:30] Art Bell:  
 Oh yes. Ah yes. Just Google him. Trust me, Google him on. Well, where else? Google, and you'll find lots of information on Father Martin. You're on the air, Dark Matter.
 
-[02:56:41] Caller 54:  
-Hi. Hi. How are you, Art?
+[02:56:41] Art Bell:  
+Hi.
+
+[02:56:42] Caller 54:  
+Hi. How are you, Art?
 
 [02:56:43] Art Bell:  
 Just fine.
