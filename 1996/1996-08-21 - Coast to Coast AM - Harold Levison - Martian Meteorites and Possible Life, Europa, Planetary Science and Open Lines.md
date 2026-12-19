@@ -1846,12 +1846,12 @@ Well, he just answered that if it blew up before it hit the Earth, then it would
 Yeah, would be no, no thanks. Well, thank you very much, and Art, it's great to finally get through to you.
 
 [02:31:13] Art Bell:  
-I'm glad you made it, sir. Thank you very much for the call. And let's see, one more before the bottom of the hour, maybe. West of the Rockies, you're on the air with Dr. Levison. Hi.
+I'm glad you made it, sir. Thank you very much for the call. And let's see, one more before the bottom of the hour, maybe. West of the Rockies, you're on the air with Dr. Levison.
 
 [02:31:22] Caller 14 (Steve):  
-Yeah, this is Steve in Portland.
+Hi. Yeah, this is Steve in Portland.
 
-[02:31:24] Art Bell:  
+[02:31:24] Harold Levison:  
 Hi, Steve.
 
 [02:31:25] Caller 14 (Steve):  

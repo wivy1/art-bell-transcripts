@@ -911,10 +911,10 @@ There's only one problem with all of that, and that is that I have interviewed a
 Oh yes, when it works, it's deadly accurate. Some of the details that came out of the work were very impressive. I don't care, you know, how you alter the numbers or how you reevaluate statistics, information's information. The question is, what's going on? How is it? How is it that human beings can perceive events that are, you know, remote to us in space, from us in space and in time,
 
 [01:37:58] Art Bell:  
-And in time as well? That's right, because
+And in time as well? That's right.
 
 [01:37:59] Barry Taff:  
-It implies that a part of our consciousness basically is linked to every other part of space and time.
+Because it implies that a part of our consciousness basically is linked to every other part of space and time.
 
 [01:38:07] Art Bell:  
 Hear, hear. Now, now, I'm going to yank you in another direction, and that is to UFOs. And your recent book, Aliens Above, Ghosts Below, Explorations of the Unknown, obviously begins to deal. If it talks about aliens, it has to deal in some way with UFOs. We have objects that are traveling through our atmosphere. Plenty of documentation, believe me. Government satellites and more, 25,000 miles an hour, zigzagging through the atmosphere. Totally impossible, at least for us, without turning to pure jelly. So I presume we are not the ones doing it. A ton of evidence that UFOs are really something we don't know what they really are. Something a lot of people are beginning to believe that rather than interstellar travelers, we have on our hands dimensional travelers. It's as good a theory as any other. What do you conclude when you look at UFOs and alien the whole alien phenomena?
