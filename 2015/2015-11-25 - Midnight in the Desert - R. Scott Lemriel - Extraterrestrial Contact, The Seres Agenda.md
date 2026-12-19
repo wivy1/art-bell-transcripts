@@ -1754,7 +1754,7 @@ Well, there have been some removed. There have been some removed.
 Well, and do you know any people that have had those removed that can come to you and tell you what they're like now that they're gone?
 
 [02:13:23] Caller 6 (Scott):  
-Well, do you have any people that have had near-death experiences that come back and tell you where they've been? All. You're giving me is witchcraft.
+Well, do you have any people that have had near-death experiences that come back and tell you where they've been? All you're giving me is witchcraft.
 
 [02:13:33] R. Scott Lemriel:  
 No, I don't dabble in any of that nonsense. That's not where I'm coming from.
@@ -1835,7 +1835,7 @@ I just want to ask you: Do you want to debate this, or do you want me to share w
 No, I want you to show me. Yeah.
 
 [02:15:35] R. Scott Lemriel:  
-Oh, you okay? Then you're not open to finding this out for yourself, for your own experience.
+Oh, you, okay. Then you're not open to finding this out for yourself, for your own experience.
 
 [02:15:41] Caller 6 (Scott):  
 You say you want. I'm not taking your Kool-Aid.
