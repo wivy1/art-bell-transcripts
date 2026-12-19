@@ -663,17 +663,11 @@ All right, listen, you two, hold it, hold it, hold it, hold it. We're out of tim
 [01:06:23] Art Bell:  
 It's going to be an interesting ride this morning. Emmanuel McLittle is my guest, founder, publisher, editor in chief of Destiny Magazine, and that kind of says it. He came from Center Detroit, lives in Oregon now, and has many views that are very controversial, and so it's going to be very interesting. I am holding open my East of the Rockies line, for people in inner city Detroit, it should provide, I think, an interesting contrast. I am not looking for enemies at all, despite what Emmanuel may think of his. I am simply looking for people who would comment from that area which he came.
 
-[01:07:12] Unknown Speaker 4:  
-Take Coast to Coast AM with you anywhere on your mobile phone. coasttocoastam.com can be conveniently accessed on your iPhone and most Android platforms, which means that you are never without your Coast to Coast AM fix. If you're a Coast to Coast Insider subscriber, you can listen to the show live in the middle of the night or previous shows, 24/7. Plus, you can browse all the great photos, videos, and news stories. Keeping up with Coast to Coast AM has never been easier with our Coast Insider service. Looking for the truth? You'll find it on Coast to Coast AM.
-
 [01:07:47] Unknown Speaker 1:  
 I get asked at so many places, "Do you really believe that we're being visited?" It's amazing how many people wonder about that. The visitations have been happening since the beginning of time, haven't they?
 
 [01:08:00] Unknown Speaker 2:  
 It is a very bizarre thing that is taking place. But we're having alien creatures visit this planet. Our government knows about it. They're telling us nothing about it. That is a very serious situation.
-
-[01:08:13] Unknown Speaker 4:  
-Now we take you back to the past on Art Bell, Somewhere in Time.
 
 [01:08:31] Art Bell:  
 Back now to Emmanuel McLittle. Emmanuel, I've got two faxes here. I want to read you. One is sympathetic to you, and one is not. Which one do you want first?
@@ -1053,7 +1047,7 @@ Yes,
 [01:23:24] Art Bell:  
 I am. Okay. I think it's dishonest. In other words, you were getting down to where you were saying.
 
-[01:23:28] Unknown Speaker 5:  
+[01:23:28] Unknown Speaker 4:  
 It's
 
 [01:23:29] Emmanuel McLittle:  
@@ -1080,7 +1074,7 @@ Yes,
 [01:24:07] Caller 4:  
 And you know, marriage in at its best is is work, and I think that's true regardless of of races involved. What what I would like to say is that our marriage has brought a tremendous amount of diversity into my life and to my husband's life, and it has genuinely strengthened our marriage. The work we've had to do around people's personal opinions and you know how we've how we've dealt with that on a on an individual and together, you know, you know, our marriage has worked for going on 13 years now, and and it's strengthened it. And the diversity that he's brought into my life, I am very very thankful for.
 
-[01:25:02] Unknown Speaker 6:  
+[01:25:02] Unknown Speaker 5:  
 Yeah.
 
 [01:25:02] Caller 4:  
@@ -1227,7 +1221,7 @@ We have been living in the time of wise men, wise men would have told us in the 
 [01:35:41] Art Bell:  
 Okay, then the direction,
 
-[01:35:43] Unknown Speaker 7:  
+[01:35:43] Unknown Speaker 6:  
 Okay,
 
 [01:35:44] Emmanuel McLittle:  
@@ -1284,7 +1278,7 @@ Yeah.
 [01:38:50] Caller 5:  
 The issue that really is important here, Art, I think, is how blacks who don't view liberal ideas and racism as the primary determinant of the outcome of their life. Can't overcome that.
 
-[01:39:07] Unknown Speaker 8:  
+[01:39:07] Unknown Speaker 7:  
 Mm-hmm.
 
 [01:39:08] Art Bell:  
@@ -1440,7 +1434,7 @@ Welcome.
 [01:51:59] Caller 7:  
 Thank you. Good evening, Mr. McLittle. I have read your magazine and enjoyed it. Two issues you've brought up, I feel very strongly about. One I agree, and the other, I disagree with you. Okay. First of all, when it comes to liberals, you couldn't be more right. I feel that conservatives use their power and resources to empower big government and big business to continue exploiting people.
 
-[01:52:24] Unknown Speaker 6:  
+[01:52:24] Unknown Speaker 5:  
 Yes.
 
 [01:52:24] Caller 7:  
@@ -1626,7 +1620,7 @@ I see.
 [01:57:58] Caller 9 (Pete):  
 And he, as a labor union leader, is is obviously a socialist. He's the one who tutored me at the age of three and four in algebra and mathematics and phonetics because I was reading the Dick, Jane and Spot stuff. Yeah. Because I was having trouble in school. Yeah. He's the one who told me that American education was woefully inadequate compared with European education. He grew up in Germany.
 
-[01:58:23] Unknown Speaker 9:  
+[01:58:23] Unknown Speaker 8:  
 Yeah.
 
 [01:58:25] Caller 9 (Pete):  
@@ -2480,7 +2474,7 @@ Right. Right.
 [02:50:37] Emmanuel McLittle:  
 Distraction because it's painful in there.
 
-[02:50:41] Unknown Speaker 6:  
+[02:50:41] Unknown Speaker 5:  
 Mm-hmm.
 
 [02:50:42] Emmanuel McLittle:  
