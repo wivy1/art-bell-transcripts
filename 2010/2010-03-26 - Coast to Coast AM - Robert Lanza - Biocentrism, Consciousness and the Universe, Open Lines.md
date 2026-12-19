@@ -25,7 +25,13 @@ I see. All right. Well, I see what you want to talk about. It's your book, of co
 Well, it's actually an out-and-out challenge to our view of the world. We think that life is just an accident of physics, but a long list of experiments actually suggests the opposite. So, amazingly, if you add life to the equation, you can explain some of the biggest puzzles of science. So, for instance, it becomes clear why space and time, and even matter itself, depend on the observer, and it also explains why our universe appears to be fine-tuned for the existence of life. And according to this theory that I'm laying out, consciousness is actually the key to understanding the world.
 
 [00:05:56] Art Bell:  
-All right, slow up a little bit. I'm fascinated by consciousness. It's been my favorite topic for a long time. The world does appear to be fine-tuned for human occupation, right? And there are two great and grand theories about that. One is design, of course, intelligent design, and the other is that it's just that way. It has to be that way because otherwise we simply wouldn't be here. So where do you fall in that?
+All right, slow up a little bit. I'm fascinated by consciousness. It's been my favorite topic for a long time. The world does appear to be fine-tuned for human occupation.
+
+[00:06:07] Robert Lanza:  
+Right.
+
+[00:06:07] Art Bell:  
+And there are two great and grand theories about that. One is design, of course, intelligent design, and the other is that it's just that way. It has to be that way because otherwise we simply wouldn't be here. So where do you fall in that?
 
 [00:06:25] Robert Lanza:  
 Well, I mean, obviously the universe has this long list of traits that makes it appear as though everything was tailor-made for us. So, for instance, if the Big Bang had been one part in a million more powerful, the cosmos would have blown out far too fast for stars and worlds to form. Or if the gravitational force was a hair less, stars wouldn't ignite and this simply wouldn't be a sun, and the result, of course, is no us. And it turns out there's actually over 200 different parameters so exact that it strains reason to think that they're just random. You tweak any of them, and we never existed. So none of these are predicted by any scientific theory, and they all seem to be very carefully chosen to allow for life. And so, obviously, according to biocentrism, you know, with life and consciousness as the key, it's obviously obvious that the universe is simply the logic that would be necessary for the observer.

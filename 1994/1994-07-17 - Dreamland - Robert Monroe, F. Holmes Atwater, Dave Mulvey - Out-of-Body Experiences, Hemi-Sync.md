@@ -647,7 +647,7 @@ Yes, sir. And they do in turn, and there is a. We have a postgraduate study on t
 I do.
 
 [00:58:35] Robert Monroe:  
-Somebody has been wandering around in 23 and gotten out, knowing what to do, and bewildered for maybe a hundred years.
+Somebody has been wandering around in 23 and not knowing what to do, and bewildered for maybe a hundred years.
 
 [00:58:41] Art Bell:  
 Right. Okay. Well, that leads me to this. You discuss the concept of time being a physical, earthly phenomenon.
@@ -993,7 +993,7 @@ And I actually had the experience that I went in 1978 to Mars and found that the
 Hey, that's very good.
 
 [01:20:07] Caller 6:  
-But I haven't to this day, and it seemed like Richard C. Hoagland didn't came up with a very logical explanation of what happened, and he explained it over the air, so it may have just been my imagination. But I have very real experiences with it.
+But I haven't to this day, and it seemed like Richard C. Hoagland came up with a very logical explanation of what happened, and he explained it over the air, so it may have just been my imagination. But I have very real experiences with it.
 
 [01:20:22] Robert Monroe:  
 Very good.
@@ -1098,7 +1098,7 @@ Right. I finally got to came to a planet, and I was coming down to the surface o
 Yeah.
 
 [01:25:22] Caller 8:  
-And this took all about 15 minutes. Oh. But it was I was wide awake when I got back. I was just shaking, and my whole body was shaking.
+And this took all about 15 minutes. Oh. But it was I was wide awake when I got back. I was just shaking, and my whole body was shaking and cold sweat.
 
 [01:25:31] Robert Monroe:  
 I can appreciate that. You see, that's the thing. I went through some very many different phases of that type of thing. That's why being very much too left-brained, perhaps, I in turn have to get these into a form where we say, well, first experience it, and then after that, get your left brain in to analyze it and control it.
@@ -1235,4 +1235,4 @@ Oh, it did get going, didn't it, Mr. Monroe? Thank you.
 My pleasure.
 
 [01:32:45] Art Bell:  
-Take care, Robert Monroe of the Monroe Institute.
+Take care, Robert Monroe of the Monroe Institute. To order copies of this program or any other Dreamland program, area code 503-664-7966. It has been a pleasure. Thank you all, and good night.

@@ -731,7 +731,10 @@ All right. Thank you for the call.
 There's actually a reason to think that that has logic to it, and that is that about the workforce situation, the population is exploding.
 
 [01:35:20] Art Bell:  
-Oh, it is. You're right about that. Seven billion, doctor. Hold on, we're short break. Short break. So many people that want to speak with you. Let's go here, wherever here is. You're on the air. On the phone, you're on the air. It says San Diego, I think, or something like that. Are you there? Going once, going twice. Gone. Las Vegas. You're on the air. Hello.
+Oh, it is. You're right about that. Seven billion, doctor. Hold on, we're short break. Short break.
+
+[01:35:26] Art Bell:  
+Doctor, welcome back. So many people that want to speak with you. Let's go here, wherever here is. You're on the air. On the phone, you're on the air. It says San Diego, I think, or something like that. Are you there? Going once, going twice. Gone. Las Vegas. You're on the air. Hello.
 
 [01:35:52] Caller 3:  
 Welcome from KBET in Las Vegas, Art. I'd like to ask the doctor a question about these insect critters. Are they? What kind of insects? Could he tell us what they might look like? Are they like bees?
