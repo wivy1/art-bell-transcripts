@@ -200,8 +200,11 @@ Maybe he doesn't like your taste in remodeling.
 [00:24:14] Caller 4 (Fred):  
 This I know for a fact. Maybe somebody out there that -
 
-[00:24:18] Art Bell:  
-Hello? Can you hear me?
+[00:24:18] Caller 4 (Fred):  
+Hello?
+
+[00:24:19] Art Bell:  
+Can you hear me?
 
 [00:24:20] Caller 4 (Fred):  
 Yeah, I hear you.
