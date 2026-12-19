@@ -1909,7 +1909,10 @@ Grabbed the laptop, and then went home and found this, huh?
 Yeah, and that's this is what I was saying earlier when I heard this. It just you know after you listen to it, you'll understand. It's just how do you react to that? You know it shouldn't be there, and to have it be as long as it is, and to you know just kind of understand what it's saying or what we think it's saying.
 
 [01:48:08] Art Bell:  
-All right, let's take a listen. Listen very carefully, everybody. God, I. All right. What I hear, and you don't tell us what to hear in this one. You just say drowning voice.
+All right, let's take a listen. Listen very carefully, everybody. God, I.
+
+[01:49:17] Art Bell:  
+All right. What I hear, and you don't tell us what to hear in this one. You just say drowning voice.
 
 [01:49:24] Brendan Cook:  
 Right.
@@ -2334,8 +2337,14 @@ Okay, so no way was just your reaction to seeing him quickly in the mirror. Here
 [02:12:20] Brendan Cook (recording):  
 Is anyone here?
 
-[02:12:44] Brendan Cook (recording):  
-No way. No way. No way.
+[02:12:27] Brendan Cook (recording):  
+No way.
+
+[02:12:35] Brendan Cook (recording):  
+No way.
+
+[02:12:41] Brendan Cook (recording):  
+No way.
 
 [02:12:44] Art Bell:  
 Oh man, that's a good one. I really like that. All right, I would like to allow the audience. Obviously, there are going to be questions about all this. People want to know how to do it themselves, the best equipment, how you've done it, whether. Well, let me ask one question that I know will probably knock a people off a couple people off my screen because this is a such a common question. Do you ever get recordings that are not in English?
