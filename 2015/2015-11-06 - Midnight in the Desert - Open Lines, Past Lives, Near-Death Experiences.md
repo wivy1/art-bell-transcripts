@@ -318,7 +318,10 @@ Dark Matter Network News. This is Amy Martin. The Obama administration has rejec
 Who sings with that much enthusiasm? Boy, is that something, that song.
 
 [00:26:46] Art Bell:  
-Welcome, everybody. It's open lines. Anything goes. Anything you want to talk about is fair game. National number 952-225-5278. The other numbers of interest: Past Lives line at area code 575-208-7787. That's 575-208-7787. I have to have Ross do this. First time callers at area code 775-285-5800. That's 775-285-5800. And the young lady who was on the air with me prior to the break is now back. Where were we?
+Welcome, everybody. It's open lines. Anything goes. Anything you want to talk about is fair game. National number 952-225-5278. The other numbers of interest: Past Lives line at area code 575-208-7787. That's 575-208-7787. I have to have Ross do this. First time callers at area code 775-285-5800. That's 775-285-5800.
+
+[00:27:18] Art Bell:  
+And the young lady who was on the air with me prior to the break is now back. Where were we?
 
 [00:27:25] Caller 4 (Julie):  
 Hi, Art.
@@ -1017,7 +1020,7 @@ Top notch. I had called in and told you the story about the coffin being found i
 Oh, yes.
 
 [00:54:25] Caller 14:  
-But look. Anyway, a couple things. One, when you had Bill Birnes and the other gentleman on the same week,
+But look. Anyway, a couple of things. One, when you had Bill Birnes and the other gentleman on the same week,
 
 [00:54:32] Art Bell:  
 Yes,
@@ -1092,7 +1095,10 @@ Okay,
 So I was convinced.
 
 [00:58:30] Art Bell:  
-Okay, so that that was like the second piece of proof you needed to decide you had indeed been there at a prior time. Yeah. Okay, I get it. I'm not sure how I would handle that either. If you saw something absolutely that you had dreamt about, or that was from a prior life, never had been to that location, geographic location before, ever, ever, ever, and yet there it was. So, do you think this proves reincarnation? It's an interesting question. I've got a lot of people who have put messages. Speaking of, well, Roger, for example: "Aren't past lives bunk?" Hebrews 9:27, 27. It's appointed unto men once to die, but after this, excuse me, after this, the judgment, and that would be the view of many, many people. It offends their religious sensibilities, right? So think about that a little bit. If reincarnation were real, well, it can't be right. Not according to the Bible. We die, but once, then we get judged, it has to be that way. So this kind of talk is from a heretic. On my first-time caller line, you are on the air.
+Okay, so that that was like the second piece of proof you needed to decide you had indeed been there at a prior time. Yeah. Okay, I get it. I'm not sure how I would handle that either. If you saw something absolutely that you had dreamt about, or that was from a prior life, never had been to that location, geographic location before, ever, ever, ever, and yet there it was. So, do you think this proves reincarnation? It's an interesting question. I've got a lot of people who have put messages. Speaking of, well, Roger, for example: "Aren't past lives bunk?" Hebrews 9:27, 27. It's appointed unto men once to die, but after this, excuse me, after this, the judgment, and that would be the view of many, many people. It offends their religious sensibilities, right? So think about that a little bit. If reincarnation were real, well, it can't be right. Not according to the Bible. We die, but once, then we get judged, and it has to be that way. So this kind of talk is from a heretic.
+
+[01:00:10] Art Bell:  
+On my first-time caller line, you are on the air.
 
 [01:00:14] Caller 16 (Rich):  
 Art Bell.
@@ -1203,7 +1209,7 @@ My mom and dad were born in the '20s. They were both in World War II. My dad, fr
 Right?
 
 [01:04:49] Caller 18 (David):  
-Back in 2006, my dad was in his 80s and he was suffering with severe dementia. Was really, really bad, and every once in a while he'd have some lucid moments. It was really tough to communicate with him, but every once in a while, for about five, ten minutes, he'd kind of come back and he'd know who he was and where he was and who you were.
+Back in 2006, my dad was in his 80s and he was suffering with severe dementia. It was really, really bad, and every once in a while he'd have some lucid moments. It was really tough to communicate with him, but every once in a while, for about five, ten minutes, he'd kind of come back and he'd know who he was and where he was and who you were.
 
 [01:05:08] Art Bell:  
 Sure.
@@ -1690,7 +1696,7 @@ Correct.
 Were you the center? In other words, were you you in the dream?
 
 [01:29:49] Caller 24 (Sheila):  
-That's a good question, and it's really significant because that was the first thing that alerted me to the fact that it was a past life. I was the person in the dream. I was inside looking out. When I had the dream, I was walking down a street. I had I was carrying a black smallish cocker spaniel.
+Well, that's a good question, and it's really significant because that was the first thing that alerted me to the fact that it was a past life. I was the person in the dream. I was inside looking out. When I had the dream, I was walking down a street. I had I was carrying a black smallish cocker spaniel.
 
 [01:30:19] Art Bell:  
 Okay.
@@ -1840,7 +1846,10 @@ Mm-hmm.
 Okay. And the other night, I don't know if this was a dream or what, but I got woke up, and Wyatt Earp was standing by my bed.
 
 [01:37:47] Art Bell:  
-Oh well, that's yeah, that's not a prior life experience. That's a ghost. Wyatt Earp would be a ghost. So if Wyatt Earp was standing by your bed, that's ghost. Sorry. I would be more than a little concerned about that. I wonder what would trigger something like that. That-just pure delusion, or it doesn't sound like any sort of prior life experience to me. It sounds like the ghost of Wyatt Earp, right? Let's go to Cynthia on Skype.
+Oh well, that's yeah, that's not a prior life experience. That's a ghost. Wyatt Earp would be a ghost. So if Wyatt Earp was standing by your bed, that's a ghost. Sorry. I would be more than a little concerned about that. I wonder what would trigger something like that. That-just pure delusion, or it doesn't sound like any sort of prior life experience to me. It sounds like the ghost of Wyatt Earp, right?
+
+[01:38:24] Art Bell:  
+Let's go to Cynthia on Skype.
 
 [01:38:27] Caller 26 (Cynthia):  
 Hi.
@@ -1864,7 +1873,7 @@ Well, it's okay as long as it's okay.
 Okay.
 
 [01:38:52] Art Bell:  
-All I can say.
+That's all I can say.
 
 [01:38:54] Caller 26 (Cynthia):  
 Anyway, I did some research on the internet and I found out that this person I was having the flashbacks of was actually had existed and had died two years prior to when I was born.
@@ -2026,7 +2035,7 @@ I'm attentive. What's up, sir?
 Hey, I just wanted to call and share this weird happening that has been occurring to me for about ten years, and I really didn't start realizing it until a couple years ago, like seriously taking it into account. And it's kind of like I'll meet people, just random people out in public, that swear that they've met me before. I don't know if it's like one of these weird occurrences where there's like a doppelganger.
 
 [01:45:47] Art Bell:  
-I suppose there could be somebody like that out there. In other words, you don't get out a lot, but your doppelganger does, so people recognize.
+I suppose there could be somebody like that out there. In other words, you don't get out a lot, but your doppelganger does, so people recognize you.
 
 [01:45:58] Caller 29:  
 Right. I mean, and it's just random people that swear-not that they've just seen me, but that they've met me, and it hasn't been. But for the past couple years, that I've really started taking it into account, and it was really bizarre. Just recently, I mean, this happens probably at least once a month, sometimes up to four to five times a month.
@@ -2068,7 +2077,10 @@ Hello.
 Yeah. Ah, never mind.
 
 [01:47:57] Art Bell:  
-Never mind. Ah, Sean. So that was just sort of a stupid trick. Ah, never mind. Really? That might have been a response to my trick, so I probably deserve that, right? Let's go to. I think Brandon. Hi.
+Never mind. Ah, Sean. So that was just sort of a stupid trick. Ah, never mind. Really? That might have been a response to my trick, so I probably deserve that, right?
+
+[01:48:17] Art Bell:  
+Let's go to. I think Brandon. Hi.
 
 [01:48:23] Caller 31 (Sharon):  
 Hi, Art. It's Sharon. It's nice to talk to you again.
@@ -2461,7 +2473,10 @@ Yeah, you are. Something about a triangle.
 Yeah, you said that the Dresden sphere was shaped as a triangle.
 
 [02:11:42] Art Bell:  
-Okay, no. I'm. Please listen on the air. We can't continue with that. What I said was, there are some scientists. This was a legit story the other day. Not what I did earlier today. There were some are some scientists who believe that if it turns out to be a triangular shape, you know. There's in essence a perfect triangle. That that would be the sign that it's an alien civilization and they wish to communicate. You would not find perfect triangles in nature. That was the sort of the angle of the discussion. So, if it does turn out to be essentially a perfect triangle, that's an alien civilization trying to say hello, trying to say, "Hey, we're out here," and so forth. We'll see. The big dishes are pointed that way. Let's go to Royal Oaks, Michigan. Royal Oak, Michigan, I guess. Hello.
+Okay, no. I'm. Please listen on the air. We can't continue with that. What I said was, there are some scientists. This was a legit story the other day. Not what I did earlier today. There were some are some scientists who believe that if it turns out to be a triangular shape, you know. There's in essence a perfect triangle. That that would be the sign that it's an alien civilization and they wish to communicate. You would not find perfect triangles in nature. That was the sort of the angle of the discussion. So, if it does turn out to be essentially a perfect triangle, that's an alien civilization trying to say hello, trying to say, "Hey, we're out here," and so forth. We'll see. The big dishes are pointed that way.
+
+[02:12:36] Art Bell:  
+Let's go to Royal Oaks, Michigan. Royal Oak, Michigan, I guess. Hello.
 
 [02:12:43] Caller 38:  
 Yes, can you hear me, Art?
@@ -2494,7 +2509,7 @@ I had it was something I'd seen in a dream, or heard in a dream that I'd never h
 And when you checked it out,
 
 [02:15:07] Caller 38:  
-So and when I checked it out, I found on `ancestry.com`, I found I guess it's pronounced Onesile or Onesilé, and I'm not sure what that's all about, but it is in fact it's something I'd only I've only heard for the first time before.
+So and when I checked it out, I found that on `ancestry.com`, I found I guess it's pronounced Onesile or Onesilé, and I'm not sure what that's all about, but it is in fact it's something I'd only I've only heard for the first time before.
 
 [02:15:36] Art Bell:  
 I'm afraid I'm all lost.
@@ -2548,7 +2563,7 @@ I never thought.
 Come on.
 
 [02:17:19] Caller 39 (Joe):  
-And secondly, your guest the other night with regression. I'm a very cynical person, and I'm very skeptical about a lot of things. And of course, I love your radio program because it really puts those antennas up. But that gentleman was so credible and so believable because is that he would admit things that he would simply say, "I don't know," and that's a refreshing thing to hear.
+And secondly, your guest the other night with regression. I'm a very cynical person, and I'm very skeptical about a lot of things. And of course, I love your radio program because it really puts those antennas up. But that gentleman was so credible and so believable because is that he would admit things that he would simply say, "I don't know," and that's such a refreshing thing to hear.
 
 [02:17:47] Art Bell:  
 Yeah, I love that. Actually, I love it when people don't know and actually just say, "I don't know." I love it because too many guests. I'm sorry to say, are in the category of whatever you ask them, if they don't know, they'll make it up.
@@ -2620,7 +2635,7 @@ Well, I would. I'm a big science fiction buff, so I would love it that there was
 No. Well, your physics training should allow for the possibility that somebody is thousands and thousands of light years ahead of us. Which they would be.
 
 [02:22:26] Caller 40:  
-In theory, if they can make something thin enough. I mean, very thin, and but then you'd have the problem of you really wouldn't hold to it if it was structured like, let's say, you wanted to have it where you were on the side that was facing the star.
+In theory, if they can make something thin enough. I mean, very thin, and but then you'd have the problem of you really wouldn't hold to it if it was a structure, like, let's say, you wanted to have it where you were on the side that was facing the star.
 
 [02:22:41] Art Bell:  
 Sir, what do you think would happen if I could take my iPhone 6 back and show it to somebody in 1900?
