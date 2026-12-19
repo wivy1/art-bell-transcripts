@@ -518,7 +518,7 @@ No, I'm sure you've got it up somewhere, right? You mentioned
 Yes. I'm so sorry. It's at our website. The trailer is anyway `afieldfullofsecrets.com`, and there's a trailer. There's some.
 
 [00:58:10] Art Bell:  
-All right, I'm going to play the trailer right now as we speak. I really do want to see this. I can't imagine what a decision to. How far do I have to wait? By the way, through this before I get to it.
+All right, I'm going to play the trailer right now as we speak. I really do want to see this. I can't imagine what a decision to. How far do I have to wait, by the way, through this before I get to it?
 
 [00:58:23] Charles Maxwell:  
 I would say it's about a two and a half minute trailer. Be the last minute.
@@ -593,7 +593,10 @@ Yeah, well, I guess what I'm saying here is, if let me get rid of that. If what 
 I agree, and I think that's what the film is about: is to put is so that we have hit a dead end here. We've gone as far as we could take it, but we do want other people to look at what we've done, to look at other things as well, and say, "Oh, clearly they were wrong. They just needed to do this." We're looking for that. We want to inspire people to pick up the mantle and run with it, you know, and really succeed where we failed. We feel like we're one of these light bulbs, but one of them is going to go up. And in fact, you know, you mentioned these drives that are out there. There's some really interesting work being that's again so simple yet genius related to the universe and what it's actually doing, which is the work of David Lapointe. And again, what we're just looking at is two interacting electric, electromagnetic, or rather one field that's male and female electromagnetic field in a toroidal kind of shape. And this is really exciting because it does confirm kind of what we were onto and what Nassim is trying to do, and it's very elegant and it's simple to understand. You don't need to know how to dismantle a quadratic equation or to even understand relativity to understand that the universe is electric.
 
 [01:04:45] Art Bell:  
-All right, let's take a few calls and see what comes. Benson, I believe it is on Skype. Hello. No, Benson is not there. I said you're on the air. He wasn't. Let's go to Winter Haven, Florida. I believe. Hello.
+All right, let's take a few calls and see what comes. Benson, I believe it is on Skype. Hello. No, Benson is not there. I said you're on the air. He wasn't.
+
+[01:05:00] Art Bell:  
+Let's go to Winter Haven, Florida. I believe. Hello.
 
 [01:05:04] Caller 1 (Tom):  
 Hey, this is Tom from Florida.
@@ -650,7 +653,10 @@ It may. All right, we've got a break here, so we will be back.
 Dark Matter News. I'm Leo Ashcraft. The bubonic plague has been reported for the first time ever in the state of Michigan. The Detroit Free Press and CNN are both reporting that the Michigan Department of Health and Human Services announced Monday that a person in the Wolverine state has been officially diagnosed with the rare but potentially fatal flea-borne disease. That brings the 2012 tally of reported cases of the bubonic plague to 14, double the recent average, but not a record. What makes this particular case so puzzling to health officials is that the majority of the cases reported between 1970 and 2012 have been concentrated in the western and southwest U.S. in New Mexico, Arizona, and Colorado. The fact that this victim is located in Marquette County, along Lake Superior, seems to have presented doctors with an infectious knuckleball. Though diagnosed in Michigan, the patient may have contracted the plague elsewhere. The state agency has noted that he or she recently returned from Colorado in an area that reported plague activity, which could more closely align with the CDC map of reported cases. What would be most troubling about the current case is if it is somehow proven that the patient contracted the plague within the state of Michigan, suggesting that the disease could be making its way across the country. This breaking news follows a recent report that U.S. military labs may have mishandled the bubonic plague. Last Thursday, a Pentagon spokesman said the U.S. Department of Defense is looking into the possibility that they mishandled bubonic plague and equine encephalitis samples at its laboratories. The department has not yet determined whether samples containing plague bacteria and specimens of the deadly virus were shipped out from its labs. The last anomalous case of the bubonic plague in Illinois was lab-associated, as opposed to human-to-human. The bubonic plague is extremely rare, and most of the fear invoked by it is due in part to its connection to the microorganism that caused the horrific Black Death in Europe in the 1300s. Officials are reassuring the public that there is no such cause for alarm. A 54-year-old Spanish man had lost his sternum and part of his rib cage due to cancer. He's become the first human to successfully receive a 3D-printed chest prosthetic. The device is made from lightweight but incredibly strong titanium and designed and manufactured by Melbourne-based medical device company Anatomics. Suffering from a chest wall sarcoma or a type of cancerous tumor that grows around the rib cage, doctors were struggling to come up with the best way to treat or replace the diseased structures, according to Australia's National Science Agency, CSIRO, or the Commonwealth Scientific and Industrial Research Organisation, this part of the chest is notoriously tricky to recreate with prosthetics due to the complex geometry and design required for each patient. Enter the 3D printer. Now, this isn't your typical home 3D printer. This is like the MakerBot's older, more sophisticated cousin. Using high-resolution CT data from the patient and an in-house $1.3 million Arcam printer, the team at Anatomics was able to manufacture an exact fit in a fraction of the time it would have taken using conventional methods and techniques. Industry and Science Minister Ian Macfarlane announced that twelve days after the surgery, the patient was discharged and is recovering well. What do you think? Is the future of medicine now? What would a world of home-based three D printed body parts look like? Is this just the beginning of real life, straight out of comic books? Wolverine, take a look at the titanium three D printed rib cage, and let us know your thoughts at DarkMatterNews dot com. I am Leo Ashcraft, Dark Matter News.
 
 [01:13:17] Art Bell:  
-Incredible stuff, absolutely incredible. Okay, Charles, welcome back. Is there anything before we go back to the phones important in your story that I have missed?
+Incredible stuff, absolutely incredible.
+
+[01:13:20] Art Bell:  
+Okay, Charles, welcome back. Is there anything before we go back to the phones important in your story that I have missed?
 
 [01:13:27] Charles Maxwell:  
 Oh, goodness me! I think that as long as you know we get across the point that we are coming from observational science here, that we're not just you know we're not channeling the Pleiadians or anything. We really are.
@@ -737,7 +743,10 @@ Well, you're cutting out like crazy.
 I'll try. I'm walking around. I'll try to stay in one spot. I was curious to know why, because my theory, up circles, is that I think that they're being created through.
 
 [01:15:44] Art Bell:  
-Okay, well, I'm sorry. We're not going to be. You're going to have to come up with a better way to do this because I cannot make out what you're saying. That's life, I guess. All right, let's go to the phones and whoever comes up next, you're on the air. Hi.
+Okay, well, I'm sorry. We're not going to be. You're going to have to come up with a better way to do this because I cannot make out what you're saying. That's life, I guess.
+
+[01:15:54] Art Bell:  
+All right, let's go to the phones and whoever comes up next, you're on the air. Hi.
 
 [01:16:00] Caller 3 (Scott):  
 Yeah, hi, Art. Hi, Charles. It's Scott in San Diego.
@@ -1132,7 +1141,10 @@ I do agree. I I really do agree that somebody would be so convinced of something
 And I'd kind of like to follow that mindset as it progresses throughout the next week. And who knows if he's right? We may never know. But if he's wrong, I'd kind of like to follow that progress and what what maybe truths he comes to.
 
 [01:38:37] Art Bell:  
-Well, we'll see what he has to say. That's for sure. All right, thank you very much. When you call, folks, people are requesting video. Don't do that. We don't accept video. We don't want to see you. We don't want you to see us. This is radio. We are an audio medium. So by all means, please do not try to bring up video when you call it. On top of that, it kind of interrupts the bandwidth. Steve, you're on the air. Hello.
+Well, we'll see what he has to say. That's for sure. All right, thank you very much. When you call, folks, people are requesting video. Don't do that. We don't accept video. We don't want to see you. We don't want you to see us. This is radio. We are an audio medium. So by all means, please do not try to bring up video when you call it. On top of that, it kind of interrupts the bandwidth.
+
+[01:39:02] Art Bell:  
+Steve, you're on the air. Hello.
 
 [01:39:06] Caller 11 (Steve):  
 Oh, hi, Art.
@@ -1519,7 +1531,10 @@ It does. All right, thank you so very much for the call.
 And thank you.
 
 [02:00:24] Art Bell:  
-I'm going to ponder that for some time, actually. A number of people have posited this theory that we may be living in a simulation, and for all we know, we are. Right? What do we know? Again, if I were doing a new Twilight Zone, That's where I'd be going. Just jog that mouse a little bit. Nikola on Skype. You're on the air.
+I'm going to ponder that for some time, actually. A number of people have posited this theory that we may be living in a simulation, and for all we know, we are. Right? What do we know? Again, if I were doing a new Twilight Zone, That's where I'd be going. Just jog that mouse a little bit.
+
+[02:00:50] Art Bell:  
+Nikola on Skype. You're on the air.
 
 [02:00:54] Caller 16 (Nikola):  
 Hi, Art. This is Nikola. The Nikola that Charles was referring to, actually.

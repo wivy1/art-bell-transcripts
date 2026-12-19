@@ -2501,7 +2501,7 @@ Yeah, it does. I'm thinking about going myself. It's in March 27, 28. Final ques
 Well, I wonder. Well, okay, thank you. Yeah, it makes me wonder about the whole social setup and how you know whether the rich, for example, will be able to insulate themselves in some way, perhaps in some parts of the world, or whether it will get to a point where money doesn't really mean anything, or how far something like this could certainly it would be disruptive to the entire world's economy. I mean, the implications of Europe freezing are pretty severe when you think about it. If you really sit down and give this a little bit of thought. What they're suggesting is probably about to occur here, or already has begun. Would change everything we know about the world. Everything in every one of those towns that you're in, even if you didn't sound like you were in the immediately affected area. International line, you're on the air.
 
 [02:22:06] Caller 33:  
-Yes, sir.
+Yes, Art.
 
 [02:22:07] Art Bell:  
 Hello.
@@ -2882,7 +2882,7 @@ The other thing that had occurred to me is perhaps we need something on the scal
 A modern cryogenic Noah's Ark.
 
 [02:44:49] Caller 40:  
-Wonderful, exactly. Yes. Yes. The other question I had for you, and I must have missed it, where was the Woods Hole announcement made originally? You were talking about mass media response. Was it a journal article or something?
+Wonderful, exactly. Yes. Yes. The other question I had for you, and I must have missed it, where was the Woods Hole announcement made originally? You were talking about mass media response. Was it a journal article of some sort?
 
 [02:45:05] Art Bell:  
 I'm reading to you what I did read. Did you hear me read it? By the way,
@@ -2987,7 +2987,7 @@ And then let the rest of Europe freeze like a giant popsicle.
 I don't see it. Well, I don't think that the United States would allow everybody from the European continent to come over.
 
 [02:50:13] Art Bell:  
-I doubt that too. Although certainly to some degree we would have to open our borders, and you think we'd do it by committee, kind of like in *Big Bang*. Oh, jeez, pretty terrible. Do you? Well, okay, you are the last one to get a shot at this. This is a big bombshell kind of article. Do you think the American media will pick up on this and will see big stories later in the day today? It'll just flash around the world, or do you think it'll be buried like some old newspaper?
+I doubt that too. Although certainly to some degree we would have to open our borders, and you think we'd do it by committee, kind of like in *Big Bang*. Oh, jeez, pretty terrible. Do you? Well, okay, you are the last one to get a shot at this. This is a big bombshell kind of article. Do you think the American media will pick up on this and we'll see big stories later in the day today? It'll just flash around the world, or do you think it'll be buried like some old newspaper?
 
 [02:50:45] Caller 41 (Brennan):  
 I don't think it's going to be released anytime soon.
