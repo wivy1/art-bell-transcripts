@@ -59,7 +59,7 @@ Sure.
 And I know, for instance, I can point out about four different lifetimes I've experienced even up to this time.
 
 [00:06:25] Art Bell:  
-Are you are you talking about lifetimes within this lifetime?
+Are you talking about lifetimes within this lifetime?
 
 [00:06:28] Lori Toye:  
 Yeah, within this lifetime. You know, like I have a lifetime, you know, up to high school. I have a lifetime that was in college.
@@ -111,7 +111,7 @@ Sure.
 And that dream was a point of departure for me.
 
 [00:09:20] Art Bell:  
-Well, what unnerved me, Lori, was looking at this map. We we discussed for just a moment before airtime, the the ancient prophecies business on NBC. You saw that?
+Well, what unnerved me, Lori, was looking at this map. We we discussed for just a moment before airtime, the ancient prophecies business on NBC. You saw that?
 
 [00:09:30] Lori Toye:  
 Yeah, I saw part of it. I didn't see all of it.
@@ -133,7 +133,7 @@ Very detailed, and in fact, later on in 1988, when we worked to compile all the 
 
 And it surprised me too. In fact, at that time, I was living in a small town in northern Idaho. I I worked locally, had a small graphic design and advertising agency. I was well known in the local region, and I didn't want anyone to know what I was doing because this was something they called "quote unquote" kooky and weird.
 
-But it was really funny because it was almost like there was a force supporting this information to be heard, almost like a series of hands like I was walking on, you know, effortlessly leading for this thing. And it had it had its own energy, is what I'm saying. It was just incredible. Doors opened effortlessly.
+But it was really funny because it was almost like there was a force supporting this information to be heard, almost like a series of hands like I was walking on, you know, effortlessly leading for this thing. And it had its own energy, is what I'm saying. It was just incredible. Doors opened effortlessly.
 
 For instance, when I made the commitment for the map to be published, my house it really did it sold in two hours.
 
@@ -155,7 +155,7 @@ But I remember talking to a really good friend before we put the information out
 You were instructed to give this information out, am I correct?
 
 [00:12:31] Lori Toye:  
-Yes, I was instructed, and I was told to send this message to the Earth with love, and that is that is the foundation and the mission that we carry out here at I Am America, is we work to find a way to language this work always with love, removing the fear and showing the mystical journey that is contained in all of these prophecies, and they're very full.
+Yes, I was instructed, and I was told to send this message to the Earth with love, and that is the foundation and the mission that we carry out here at I Am America, is we work to find a way to language this work always with love, removing the fear and showing the mystical journey that is contained in all of these prophecies, and they're very full.
 
 And probably by the end of this night, if the listeners out there will hang with us, they'll feel very well fed.
 
@@ -184,7 +184,7 @@ All right.
 And this is what it means. The first definition is divinely inspired utterance. The second one, utterance under the inspiring influence of religious experience. Three. This is the one that I work with the most. Inspired declaration or revelation of the divine will, including moral teaching by warning, consoling, exhorting, giving an example, a fellowship with God, and the like. Prophecy is based upon a spiritual teaching, and it always has and always will be.
 
 [00:16:09] Art Bell:  
-Is it is it from God, Lori?
+Is it from God, Lori?
 
 [00:16:11] Lori Toye:  
 Of course it's from God. Of course it's from God. But I know many people have a different idea what God is, and I don't feel it's up to me to define that for them. I can only share my own experience.
@@ -216,13 +216,13 @@ But can you give a brief description of it so everybody understands roughly what
 Okay. Yes. And in fact, we have a video too out which would give in detail all the literal explanations of the prophecy. But basically, what you're looking at are major earth changes on the west coast of the United States.
 
 [00:17:48] Lori Toye:  
-What you'll see is a is a visual representation of California shattered and broken to a series of islands.
+What you'll see is a visual representation of California shattered and broken to a series of islands.
 
 [00:17:57] Art Bell:  
 Yes, nothing more than islands.
 
 [00:17:58] Lori Toye:  
-Nothing more than islands in the Pacific Northwest, a peninsula of land going out to Mount Shasta, and again that breaks away into a series of islands in Upper State Nevada and Lower State of Idaho, Southern Idaho. All of Oregon's almost gone. Most of Washington State, a series of islands. With that, oh, I can't remember the names of the the mountains there, but they form a chain of islands.
+Nothing more than islands in the Pacific Northwest, a peninsula of land going out to Mount Shasta, and again that breaks away into a series of islands in Upper State Nevada and Lower State of Idaho, Southern Idaho. All of Oregon's almost gone. Most of Washington State, a series of islands. With that, oh, I can't remember the names of the mountains there, but they form a chain of islands.
 
 And there is well, the Mississippi River, tremendous flooding, and the Great Lakes breaking away and forming in the Midwest and into Texas, a huge river Making the Mississippi and Missouri rivers widening ten times over.
 
@@ -276,7 +276,7 @@ So you say it's good and with love, but that's a lot of dead people, Lori.
 [00:19:58] Lori Toye:  
 Certainly is. I've I came to this place, like I said, two years in my journey and working with the map. I struggled with the ethics of even working with it because I felt like this this is something I'm not sure if I want to do. I have to talk about death and destruction, and and I'm a happy person. I love life. I enjoy life, and I feel it's a blessing. And I struggled with that, and that was the time when I started to understand the work I had been given, and that was to understand and comprehend what prophecy is.
 
-And I I came across a fantastic book, and it was the Aramaic prose of Jesus, and it was all the the translated work from the original Aramaic verses, the Beatitudes and the Lord's Prayer, and that from Jesus.
+And I I came across a fantastic book, and it was the Aramaic prose of Jesus, and it was all the translated work from the original Aramaic verses, the Beatitudes and the Lord's Prayer, and that from Jesus.
 
 And the foreword of this, written by this beautiful author David Kloss, and he talked about how the ancient Hebrew fathers had interpreted prophecies. I thought this is incredible. I've never heard of anyone interpreting prophecies, and of course, prophecy was a big part of their culture and tradition.
 
@@ -289,7 +289,7 @@ And the first time they looked at them, they looked at them literally, which is 
 What will bring these changes? Will it be earthquakes? Will a big meteor hit the Western U.S.? What's going to bring this, Lori?
 
 [00:21:42] Lori Toye:  
-Well, according to the literal work of the prophecy. it is many things. But they said the first, the first thing that we could look for as a sign would be the appearance of a meteor in the sky, and that possibly it would impact. And get this, you'll like this one in the Nevada desert.
+Well, according to the literal work of the prophecy. it is many things. But they said the first thing that we could look for as a sign would be the appearance of a meteor in the sky, and that possibly it would impact. And get this, you'll like this one in the Nevada desert.
 
 [00:22:02] Art Bell:  
 In the Nevada desert, oh great, Lori.
@@ -333,7 +333,7 @@ Let me ask you about something, Lori. In July, there is due to be an impact on J
 Yes, I've heard about that through our network here.
 
 [00:25:28] Art Bell:  
-Uh huh. There will be there will be chunks of a comet as big as three miles across that will impact with Jupiter, and when they do, they will strike each with a force of 250 million hydrogen bombs. That's not a trivial amount of energy release, and there are people talking about the possibility of Jupiter turning into a sun or not surviving the impact or what have you.
+Uh huh. There will be chunks of a comet as big as three miles across that will impact with Jupiter, and when they do, they will strike each with a force of 250 million hydrogen bombs. That's not a trivial amount of energy release, and there are people talking about the possibility of Jupiter turning into a sun or not surviving the impact or what have you.
 
 So something of this cataclysmic size, I suppose, could occur, and I guess that's what's due to occur.
 
@@ -383,10 +383,10 @@ Had past tense. In other words, they announced it after the fact, and though the
 Well, I think there's a lot of things going on that that we, as quote unquote the public at large, never hear, never hear what's happening in terms of what's happening with Earth changes and the potential for these tremendous changes that will literally just alter life on the planet.
 
 [00:28:55] Art Bell:  
-Lori, if there was a meteor headed this way and they knew it, they meaning the government or the authorities, I'm not even I'm not even convinced, frankly, they would tell us.
+Lori, if there was a meteor headed this way and they knew it, they meaning the government or the authorities, I'm not even convinced, frankly, they would tell us.
 
 [00:29:05] Lori Toye:  
-Well, you know that's a pretty tricky answer there. I mean, and how to even deal with with that in terms of the fear, the looting that could occur in that type of situation, you know how how control based a lot of our government is right now.
+Well, you know that's a pretty tricky answer there. I mean, and how to even deal with that in terms of the fear, the looting that could occur in that type of situation, you know how how control based a lot of our government is right now.
 
 [00:29:26] Art Bell:  
 I do.
@@ -398,7 +398,7 @@ You know it would definitely present a scope of problems for them.
 Oh, I'm sure that they would sit in their think tanks back there and conclude much of the Western U S. is going to disappear. To announce now weeks ahead of time that it's going to occur might save some lives, or it might cost more lives in terms of people tromping over each other and anarchy and trying to get out of the way of this thing with the population shifts. They might conclude it would be better to say nothing.
 
 [00:29:56] Lori Toye:  
-Absolutely, absolutely, and and just let it happen and and that's sort of hopeless in a sense. That's hopeless for us people who are who are getting that something is going on, and we feel we feel like we're victims. We wonder, well, what can we do with this type of thing?
+Absolutely, absolutely, and and just let it happen and and that's sort of hopeless in a sense. That's hopeless for us people who are getting that something is going on, and we feel like we're victims. We wonder, well, what can we do with this type of thing?
 
 And and that's part of the process that we feel we really help with here at I Am America is that we feel right now all the choices that we make in living our lives make a difference in the overall scheme of things.
 
@@ -424,13 +424,13 @@ Is that what you were told, or what you have concluded since you were given all 
 [00:31:43] Lori Toye:  
 Both. I have concluded that, and also I have been told that that this is not inevitable.
 
-Our choices every day make a difference. We have a saying: a change of heart can change the world. And I know for most people thinking out there, gosh, you mean like if I start thinking every day good thoughts, we may not get as much rain in in the Mississippi Valley. The point of the matter is that it's very true, and there's studies that document that.
+Our choices every day make a difference. We have a saying: a change of heart can change the world. And I know for most people thinking out there, gosh, you mean like if I start thinking every day good thoughts, we may not get as much rain in the Mississippi Valley. The point of the matter is that it's very true, and there's studies that document that.
 
 [00:32:12] Art Bell:  
 Well, we have affiliates all over Missouri, for example, where the Mississippi is presently rising once again, and you're telling me that if they think good thoughts back there, they can think this water level Mississippi level down.
 
 [00:32:29] Lori Toye:  
-Yes, they can. Yes, they can. In fact, there was a man who did quite an extensive study, and he was linked up with Sun Bear and his work, the Bear Tribe near Spokane, Washington. I can't remember his name, but I do remember the work that he was he was bringing forth, and it was incredible art.
+Yes, they can. Yes, they can. In fact, there was a man who did quite an extensive study, and he was linked up with Sun Bear and his work, the Bear Tribe near Spokane, Washington. I can't remember his name, but I do remember the work that he was bringing forth, and it was incredible art.
 
 What he had done, he had done a study of different areas of the world, noting the weather and noting what was happening in the socio-economic areas? For instance, in this one area where they kept on getting really horrific rain and rainstorms,
 
@@ -526,7 +526,7 @@ And for listeners out there, we'll talk about that later in more detail so you u
 So that is what I-that is where I have arrived after six years of study with this and working with people, mailing maps out, talking on phones, traveling all over the United States with this. I have arrived at this very simple place: our choices will make the difference and determine the outcome. We can circumvent the cataclysm and disaster if we'll just simply love.
 
 [00:38:19] Art Bell:  
-Well, a lot of the audience is going to mix this up with religion, and I'm not sure that they're wrong because religion, most of it, preaches roughly the same thing: love, not hatred. And and so, do you do you view it the same way?
+Well, a lot of the audience is going to mix this up with religion, and I'm not sure that they're wrong because religion, most of it, preaches roughly the same thing: love, not hatred. And and so, do you view it the same way?
 
 [00:38:38] Lori Toye:  
 Well, of course, I view it.
@@ -539,13 +539,13 @@ I truly am, and I'm probably coming at it in a in in working at a blend of philo
 
 It's kind of interesting. I've I've had to work so many different angles with this to reach people with the message, and and one way when we start talking about love, in this it's a whole other place for people to view the planet, and and they're thinking, gosh, I mean, if I just start loving, you know, my neighbor and that kind of stuff, but we can start changing collective consciousness. Well, yes, you certainly can, and I think that this is something that is an evolution.
 
-For instance, now I'm not going to get into Darwin, although we could get into it later, but years and years and years ago, and I'm going to share a little bit of of what what is our what is myth or storytelling, as I understand it from the background that I have, is that mankind was asexual. And mankind was like this primal glob ooze.
+For instance, now I'm not going to get into Darwin, although we could get into it later, but years and years and years ago, and I'm going to share a little bit of what what is our what is myth or storytelling, as I understand it from the background that I have, is that mankind was asexual. And mankind was like this primal glob ooze.
 
 [00:40:04] Art Bell:  
 Mankind was asexual and a primal glob of ooze.
 
 [00:40:09] Lori Toye:  
-And this was during a time, and we're going to call this time Lemuria. And and at that at that particular time, I'm not saying that that the body represented the consciousness because the consciousness was very full. It was in essence divine.
+And this was during a time, and we're going to call this time Lemuria. And and at that particular time, I'm not saying that that the body represented the consciousness because the consciousness was very full. It was in essence divine.
 
 And but the body itself had to devote all of its mind, mind power, mind energy to just the running and the working of the body, so that the body could actually, the heart would beat, the liver would work.
 
@@ -561,7 +561,7 @@ Well, maybe if we thought more about it, we wouldn't eat so many hamburgers.
 [00:41:07] Lori Toye:  
 That that might be a possibility. And there, this development of consciousness led the development of the emotional body, and onward into what, in our time, now known as the time of the mind, or the time of choice.
 
-Now, since we don't have to think about beating our heart or the functioning of our of our lungs and the blood going through our veins,
+Now, since we don't have to think about beating our heart or the functioning of our lungs and the blood going through our veins,
 
 [00:41:34] Art Bell:  
 True,
@@ -579,7 +579,7 @@ Right? Where it was no longer a question of us choosing; it just is.
 It wasn't a focused. It would not be a focused thing. It would just be all omnipresent. Right.
 
 [00:42:14] Lori Toye:  
-Right. Now that is one of the potentials in the prophecies that that is what we could we could become, and and that is something I hold great hope for.
+Right. Now that is one of the potentials in the prophecies that that is what we could become, and and that is something I hold great hope for.
 
 [00:42:27] Art Bell:  
 Well, if you look at current events, Lori, and you look at the present state of this country, where do you find hope that things are turning in the direction you would hope for that would avert this prophecy? Where do you find hope for that, Lori?
@@ -686,13 +686,13 @@ What I have what I've discovered is that Earth changes is nothing new at all. Ea
 Do you have any idea over what period of time these changes will manifest themselves?
 
 [00:51:49] Lori Toye:  
-Well, from the past, they seem to always happen in what is known as a sidereal year, and a sidereal year, in terms of of these prophecies that we're studying, contains twenty five thousand Earth years. Now, believe it or not, the the time of prophecy that we're in right now is just a minor shift.
+Well, from the past, they seem to always happen in what is known as a sidereal year, and a sidereal year, in terms of these prophecies that we're studying, contains twenty five thousand Earth years. Now, believe it or not, the time of prophecy that we're in right now is just a minor shift.
 
 [00:52:13] Art Bell:  
 A minor shift.
 
 [00:52:14] Lori Toye:  
-Minor shift. This is not a major shift. In fact, according to the the ancient prophecies that I have studied, there are times where all the life has been wiped out off of the planet, and that is at the end of a sidereal year.
+Minor shift. This is not a major shift. In fact, according to the ancient prophecies that I have studied, there are times where all the life has been wiped out off of the planet, and that is at the end of a sidereal year.
 
 [00:52:31] Art Bell:  
 Could that be in our future?
@@ -702,7 +702,7 @@ Not, no, not presently. It's not. Of course, it is because everything has a timi
 
 But here's something really interesting to bring this into real layman's terms, so so people can can grasp the scope of what can happen if we get shifting of the poles and that kind of stuff that are all on the I Am America map.
 
-I'm going to read you a little note I pulled here. Scientists have long questioned how Lake Titicaca could have the the remnants of a very ancient city nearby when its elevation couldn't even grow corn. The city was real close near to it. They've got an elevation of about 12,000 feet. Its chemical composition and fauna also resembled an ancient ocean. Research now tells the incredible story. Millions of years ago, before our own moon was caught by the Earth, another moon circled dangerously close, pulling ocean waters towards the equator. So we had another moon, not the moon we have now.
+I'm going to read you a little note I pulled here. Scientists have long questioned how Lake Titicaca could have the remnants of a very ancient city nearby when its elevation couldn't even grow corn. The city was real close near to it. They've got an elevation of about 12,000 feet. Its chemical composition and fauna also resembled an ancient ocean. Research now tells the incredible story. Millions of years ago, before our own moon was caught by the Earth, another moon circled dangerously close, pulling ocean waters towards the equator. So we had another moon, not the moon we have now.
 
 [00:53:33] Art Bell:  
 Uh huh.
@@ -784,7 +784,7 @@ I have one comment, one question. I did not hear the first hour. One comment is 
 All right, that's a good one. Is that part of the equation, Lori?
 
 [00:56:06] Lori Toye:  
-Thermonuclear war. I'm sure it plays a major portion in all of this. And you know, when you're working with prophecies, a lot of times we don't understand what they meant until they actually happen. And I think that in in looking at prophecies, when you get like a prophetic statement, and you're you're analyzing it and you're looking at, oh gosh, what does this mean? Usually, sometimes you have to wait for it to happen before you even understand it that it has happened.
+Thermonuclear war. I'm sure it plays a major portion in all of this. And you know, when you're working with prophecies, a lot of times we don't understand what they meant until they actually happen. And I think that in looking at prophecies, when you get like a prophetic statement, and you're you're analyzing it and you're looking at, oh gosh, what does this mean? Usually, sometimes you have to wait for it to happen before you even understand it that it has happened.
 
 But that is contained in some of the prophecies of our world prophecies. We have a world map coming out this spring.
 
@@ -824,13 +824,13 @@ Gone. Although Mount Rainier is still there, remains as an island. The whole Cas
 All right. So then, a great central swathe of America remains basically intact, but there's trouble along the Mississippi. It would seem.
 
 [00:58:49] Lori Toye:  
-Yes, we see a total widening there of of the Mississippi and Missouri rivers. In fact, in the prophecies, they said that all the Lower Lake Michigan would drain, and so would Lake Erie drain into Upper State Pennsylvania.
+Yes, we see a total widening there of the Mississippi and Missouri rivers. In fact, in the prophecies, they said that all the Lower Lake Michigan would drain, and so would Lake Erie drain into Upper State Pennsylvania.
 
 [00:59:05] Art Bell:  
 Oh.
 
 [00:59:06] Lori Toye:  
-All of the all of the East Coast is very broken up into a series of islands, and also the lower tip of Florida sinks with Miami, Florida, now in the Atlantic Ocean.
+All of the East Coast is very broken up into a series of islands, and also the lower tip of Florida sinks with Miami, Florida, now in the Atlantic Ocean.
 
 [00:59:18] Art Bell:  
 Looks like a little less than perhaps a third of Florida simply is gone.
@@ -919,10 +919,10 @@ All right. Thank you, sir. Yes. What what were what have you been in your past, 
 [01:01:49] Lori Toye:  
 I published a full color tourist oriented magazine. It was what is known as a regional magazine for a little area known as Central Idaho.
 
-And then when I when I decided that the magazine business was not going to work for me because of the tremendous stress and the deadlines, I became a graphic designer and just worked out of my home, but I had clients all throughout the valley that I worked in.
+And then when I decided that the magazine business was not going to work for me because of the tremendous stress and the deadlines, I became a graphic designer and just worked out of my home, but I had clients all throughout the valley that I worked in.
 
 [01:02:21] Art Bell:  
-All right, so then at least you were able to apply your natural talent that you had been using to to create this map.
+All right, so then at least you were able to apply your natural talent that you had been using to create this map.
 
 [01:02:30] Lori Toye:  
 That's right, and it was interesting. It was almost as if there was a grooming happening, but because by the time that I got into the position to produce the I Am America map and then subsequently our two books, I had all the knowledge to do this, and I did it all myself. And people have always been kind of amazed that that is the type of organization we are, but that's just what we do.
@@ -942,7 +942,7 @@ All right. On the wild card line, you're on the air with Lori Toye. Good morning
 Good morning, Mr. Bell.
 
 [01:03:20] Art Bell:  
-Okay, you already called, sir. You're allowed one call on the on the wild card line. You're on the air.
+Okay, you already called, sir. You're allowed one call on the wild card line. You're on the air.
 
 [01:03:26] Caller 5:  
 Hello. Yes, KSMA, Santa Maria.
@@ -961,10 +961,10 @@ What they are, what they represent, are areas on our planet where we would be pr
 
 Now that's the literal, but I want to explain some things that we haven't had a chance to get into yet.
 
-On the human body, there are seven centers known as chakras, and those are places on the body where we take in energy and release energy. And a lot of there's a lot more information out about chakras, and later on, when my husband Len Toye is on the air, he'll talk he'll talk extensively about chakras and what they mean.
+On the human body, there are seven centers known as chakras, and those are places on the body where we take in energy and release energy. And a lot of there's a lot more information out about chakras, and later on, when my husband Len Toye is on the air, he'll talk extensively about chakras and what they mean.
 
 [01:04:37] Lori Toye:  
-But since the planet and we are virtually one, in fact, this is kind of interesting. When NASA sent astronauts up during the the beginning age of exploring space, they would measure their human aura, and that's the electromagnetic field around us at eight hertz. And eight hertz is would be like a measurement of the vibration.
+But since the planet and we are virtually one, in fact, this is kind of interesting. When NASA sent astronauts up during the beginning age of exploring space, they would measure their human aura, and that's the electromagnetic field around us at eight hertz. And eight hertz is would be like a measurement of the vibration.
 
 [01:05:04] Art Bell:  
 Very low frequency.
@@ -1148,13 +1148,13 @@ All right, sir. Thank you, Lori. Do a lot of people experience prophecy? Do you 
 [01:16:14] Lori Toye:  
 Thousands of them do thousands? And in the course of time, I've worked with this for six years, which is really just a small amount of time. We get letters in every day. People talking about the same experiences I've had, either dreams, visions, out-of-body experience, something given to them in meditation, very much as this man shared with us.
 
-This is a very common thing, and I think where we're at now in terms of evolution or science is that we're just starting to tap into the the full potential of what we are, of what we what we carry within us, and and we're always calling it quote unquote psychic, or we're we're always labeling and putting it into that area when when.
+This is a very common thing, and I think where we're at now in terms of evolution or science is that we're just starting to tap into the full potential of what we are, of what we carry within us, and and we're always calling it quote unquote psychic, or we're we're always labeling and putting it into that area when when.
 
 [01:17:05] Art Bell:  
 You think it's a natural function.
 
 [01:17:06] Lori Toye:  
-It's a natural function, and and we limit it by our labels, and and like I said before, I mean this is a natural thing that happens to us, I think just by nature, the fact of of the lifestyles that we're leading right now do everything to shut down the natural part of us that is part of this life giving force. I think that there are many prophets out there, many prophetic.
+It's a natural function, and and we limit it by our labels, and and like I said before, I mean this is a natural thing that happens to us, I think just by nature, the fact of the lifestyles that we're leading right now do everything to shut down the natural part of us that is part of this life giving force. I think that there are many prophets out there, many prophetic.
 
 [01:17:33] Art Bell:  
 All right, well, let us try another one of them here on our toll free line. You're on the air with Lori Toye.
@@ -1175,7 +1175,7 @@ These these prophecies are real catalyzing, and and what they do, what I've noti
 
 But what happens in the process of dealing with fear, and and this has happened for me personally, is that I have moved to a place of learning to deal with fear, and also moved to a point where fear is not that big of a part of my life anymore, and and that's been my experience in working with this type of material.
 
-That's why I want to I laid so much groundwork in the beginning of this interview with the spiritual insights on or changes on on what that that potentially holds for us. This map, in terms of a prophetic teaching, which is a prophecy of change and a prophecy of choice, is is that we are dealing with moving from fear and into love.
+That's why I want to I laid so much groundwork in the beginning of this interview with the spiritual insights on or changes on what that that potentially holds for us. This map, in terms of a prophetic teaching, which is a prophecy of change and a prophecy of choice, is is that we are dealing with moving from fear and into love.
 
 [01:19:24] Art Bell:  
 All right, on our first time caller line, you're on the air with Lori Toye.
@@ -1193,7 +1193,7 @@ At Medford, Oregon.
 All right, go ahead.
 
 [01:19:34] Caller 10:  
-You said you said that man was in charge of his own fate. Hello.
+You said that man was in charge of his own fate. Hello.
 
 [01:19:41] Lori Toye:  
 Yes.
@@ -1239,7 +1239,7 @@ Well, I'm calling from Salt Lake City, Art.
 Aha, the islands of Salt Lake.
 
 [01:22:42] Caller 11:  
-Well, thank you, and I want to thank Lori for what she's doing tonight and spreading her prophecy. And me and Ma's sitting here in bed. We had a bit of a prophecy ourselves, a bit of a vision. And basically, we came up with the with the concept that we we can't handle it no more, and we think that the country is a big country, and it's time the country took responsibility for our kids. We're going on welfare, Art, and we think that it's time the country took responsibility for us and our kids and stood up to its responsibilities.
+Well, thank you, and I want to thank Lori for what she's doing tonight and spreading her prophecy. And me and Ma's sitting here in bed. We had a bit of a prophecy ourselves, a bit of a vision. And basically, we came up with the concept that we we can't handle it no more, and we think that the country is a big country, and it's time the country took responsibility for our kids. We're going on welfare, Art, and we think that it's time the country took responsibility for us and our kids and stood up to its responsibilities.
 
 That's our vision, and furthermore, Art. I was just wondering if maybe you would want to join us on welfare when people stop working because they're so afraid of everything, meteor showers and all. Maybe they won't be able to afford none of them fancy radios no more, huh?
 
@@ -1306,7 +1306,7 @@ I believe that we create our heaven and our hell.
 Okay, Lori, I've got to go.
 
 [01:25:13] Art Bell:  
-All right, thank you, caller. And so there it is again: somebody drawing the line, Lori, and I thought he did it rather well in in the sense that he delineated the differences between the New Age look at things and the traditional religious look at things.
+All right, thank you, caller. And so there it is again: somebody drawing the line, Lori, and I thought he did it rather well in the sense that he delineated the differences between the New Age look at things and the traditional religious look at things.
 
 [01:25:30] Lori Toye:  
 Yeah, and you know there's room for all of us. There's room for all of us. This doesn't have to be about white hats and black hats or blue shirts and red shirts.
@@ -1327,7 +1327,7 @@ Yeah, still here.
 Okay. Do you want to give out your number again for the map?
 
 [01:25:55] Lori Toye:  
-Yes, I would. For for those listening, you can call this evening. Our secretary has graciously donated some time to come in. 602-474-1341.
+Yes, I would. For those listening, you can call this evening. Our secretary has graciously donated some time to come in. 602-474-1341.
 
 And for folks who don't want to do the long distance phone calling, you can always write us. Post Office Box 2511 Payson Arizona 85547.
 
@@ -1400,7 +1400,7 @@ In any event, you mentioned that you believe that the scriptures are divinely in
 All right, very quickly, sir, we're about out of time.
 
 [01:28:09] Caller 14:  
-All right, I just want her to to admit that if scriptures are divinely inspired, then we have to read those scriptures for God's will, and it's not worrying about what happens on this earth. It's our relationship with Him in heaven.
+All right, I just want her to admit that if scriptures are divinely inspired, then we have to read those scriptures for God's will, and it's not worrying about what happens on this earth. It's our relationship with Him in heaven.
 
 [01:28:23] Art Bell:  
 All right, all right, thank you. So in other words, study your Bible, translated, I think is what he just said.
@@ -1425,7 +1425,7 @@ Most of what's left of the Rockies, west of the Rockies, is pretty much gone. Ne
 
 That's the map of prophecy. It's beautiful map, and it sparked my curiosity. So I followed it, and I found Lori down in Arizona.
 
-She's been talking to us about this prophecy, and thus far, to catch you up, since a lot of you will not have heard the the first couple of hours, she has been accused of being a nutcase. That she should see a psychiatrist. That she should read her Bible.
+She's been talking to us about this prophecy, and thus far, to catch you up, since a lot of you will not have heard the first couple of hours, she has been accused of being a nutcase. That she should see a psychiatrist. That she should read her Bible.
 
 In other words, the reaction has been strong, passionate, emotional, and mostly negative.
 
@@ -1440,7 +1440,7 @@ Boy, I'm here, and I, my heart's really with your words, because the last six ye
 Birth Changes.
 
 [01:32:39] Lori Toye:  
-Birth Changes, because it really does birth a whole new consciousness in people, and so I outlined some real simple ideas for people because a lot of times they, when they when they contact the prophecies, they say, well, gosh, what can I do? And people people want to do something, and so these are some ideas I have.
+Birth Changes, because it really does birth a whole new consciousness in people, and so I outlined some real simple ideas for people because a lot of times they, when they contact the prophecies, they say, well, gosh, what can I do? And people people want to do something, and so these are some ideas I have.
 
 Now on survival, a lot of people talk about survival. We say feeling the best and not the worst is the only way we can survive. Are you having fun? Start scheduling the things you like to do into your life. Remember when I talked about collective thought and feeling and how it created the weather in certain areas?
 
@@ -1454,13 +1454,13 @@ So start living with a sense of joy. On moving to a safe place.
 I I by the way, and we'll get to that in a second. I really was fascinated by that that the weather, disasters, rising rivers in the Midwest, violent weather in general is controlled by us.
 
 [01:33:43] Lori Toye:  
-That's right. Collective thought and feeling. that is that is what is known as holographic thinking.
+That's right. Collective thought and feeling. that is what is known as holographic thinking.
 
 There's a fabulous book out, and I won't get too deep into it because I'm not an expert on it. But it's called The Holographic Universe by Michael Talbot, and it talks about how mind creates. He gives instances over and over and over again of thought creating.
 
-What it was basically is that he worked with the nuclear physicist Bohm, and and they came across some very interesting studies in in their laboratory with consciousness and creating.
+What it was basically is that he worked with the nuclear physicist Bohm, and and they came across some very interesting studies in their laboratory with consciousness and creating.
 
-And they set up two microscopes, and they were studying the the movement of subatomic particles. And on one they had a computer eye, and they noticed that there was no motion. Then the other one they always viewed through the human eye, and they noticed that when the human eye went over to the one that was allocated for it, then there was movement.
+And they set up two microscopes, and they were studying the movement of subatomic particles. And on one they had a computer eye, and they noticed that there was no motion. Then the other one they always viewed through the human eye, and they noticed that when the human eye went over to the one that was allocated for it, then there was movement.
 
 [01:34:45] Art Bell:  
 All right. On the toll free line, you're on the air with Lori Toye. Hello. Where are you calling from, please?
@@ -1493,7 +1493,7 @@ Can they be, Lori?
 What is this question again?
 
 [01:35:13] Art Bell:  
-Biblical creation and and evolution. Do you do you see that they can be reconciled or not?
+Biblical creation and and evolution. Do you see that they can be reconciled or not?
 
 [01:35:22] Lori Toye:  
 Oh, absolutely.
@@ -1532,7 +1532,7 @@ Just explain that.
 No, you didn't. You avoided the question and just said the la la la. They go together, but you didn't say how.
 
 [01:36:20] Lori Toye:  
-How they go together? Mm-hmm. I just I just stated it.
+How they go together? Mm-hmm. I just stated it.
 
 [01:36:25] Caller 15 (Jeremiah):  
 No, you didn't.
@@ -1580,7 +1580,7 @@ Yes, I'm calling from KSD, St. Louis. I'm sort of like you are. I think I'm sear
 All right, let's ask that specific question. What are these Golden Age cities, Lori?
 
 [01:38:47] Lori Toye:  
-Okay, I'll be real specific. They are specific outlined areas on the planet. They are 400 miles across and 250 miles In elevation, they are formed on the basis of sacred geometry, and we haven't even spoken about sacred geometry. But they spin in a in a clockwise motion to take energy in, and in a counterclockwise motion to take energy out.
+Okay, I'll be real specific. They are specific outlined areas on the planet. They are 400 miles across and 250 miles In elevation, they are formed on the basis of sacred geometry, and we haven't even spoken about sacred geometry. But they spin in a clockwise motion to take energy in, and in a counterclockwise motion to take energy out.
 
 Now, vortexian energy is a real fascinating energy to be in, and I I haven't I haven't done a complete comprehensive study on it, but I have had experiences of being in several of the different vortices as given in this prophecy. And you really have to go and experience them yourself.
 
@@ -1590,7 +1590,7 @@ But what I've noticed is that the energy is always very very high when you're in
 Yes.
 
 [01:39:48] Lori Toye:  
-When they're in in a vortex. The other thing is that good things happen in these vortexes for people. There's usually a lot of synchronicities. It's almost as if as if all the puzzles of our life are now fitting together in that what they call a mosaic that every tile is laid down and then we can see the whole thing.
+When they're in a vortex. The other thing is that good things happen in these vortexes for people. There's usually a lot of synchronicities. It's almost as if all the puzzles of our life are now fitting together in that what they call a mosaic that every tile is laid down and then we can see the whole thing.
 
 [01:40:11] Art Bell:  
 All right. On the wild card line, you're on the air with Lori Toye. Good evening.
@@ -1637,7 +1637,7 @@ Only good things. what you're talking about is fear.
 I'm not afraid.
 
 [01:41:38] Lori Toye:  
-At the at the basic level.
+At the basic level.
 
 [01:41:40] Caller 17 (Dino):  
 No.
@@ -1706,7 +1706,7 @@ Yeah, because of their belief in the Bible.
 No, because of no, no, no, absolutely not. I find them to be narrow-minded because of their intolerance to consider any other view.
 
 [01:44:35] Caller 18:  
-Oh, okay. And I guess I would be considered narrow-minded. Okay. Because and I do not believe that the New Age movement it can it can be tolerated, but as far as being a truth, I don't believe so, because when you, Lori, Lori, say that we are divine, that is very blasphemous. So thank you very much.
+Oh, okay. And I guess I would be considered narrow-minded. Okay. Because and I do not believe that the New Age movement it can be tolerated, but as far as being a truth, I don't believe so, because when you, Lori, Lori, say that we are divine, that is very blasphemous. So thank you very much.
 
 [01:45:12] Art Bell:  
 Thank you, ma'am. Yeah, that's that's the difference. Again, I said somebody delineated rather well earlier, and that does seem to be the difference, Lori.
@@ -1767,7 +1767,7 @@ and when you look at the prophecies on the map, we've had many of the earthquake
 Now, the next event that we'd look for, if there's a timing and delivery of these prophecies, literally as they happen, would be some sort of earthquake activity in the Pacific Northwest.
 
 [01:48:31] Caller 19:  
-Well, when would you expect that to happen? In other words, for those of us who who are interested in in the accuracy of your prophecies, when do you expect that to happen?
+Well, when would you expect that to happen? In other words, for those of us who who are interested in the accuracy of your prophecies, when do you expect that to happen?
 
 [01:48:43] Art Bell:  
 I think he wants a date.
@@ -1785,11 +1785,11 @@ Okay. I think, in terms of the information that that I have received, that we're
 Oh, this summer. This summer. This summer.
 
 [01:49:04] Lori Toye:  
-But I want I want to talk about something that's very important. Collective consciousness can change those things, and in fact, we've proven that.
+But I want to talk about something that's very important. Collective consciousness can change those things, and in fact, we've proven that.
 
-there was quite an energy going towards California around the first of May of last year, and a lot of people who are doing this kind of work had made predictions that that an earthquake was going to hit and and start everything out in in California, around the Los Angeles area.
+there was quite an energy going towards California around the first of May of last year, and a lot of people who are doing this kind of work had made predictions that that an earthquake was going to hit and and start everything out in California, around the Los Angeles area.
 
-I checked in and discovered that there that there was too an energy that was happening at that time. That yes, there could be some type of cataclysmic earthquake.
+I checked in and discovered that there was too an energy that was happening at that time. That yes, there could be some type of cataclysmic earthquake.
 
 So we gathered about twenty people together and did what is known as an earth healing ceremony. And and it would be more quote unquote religious in nature, but we we drew from
 
@@ -1818,7 +1818,7 @@ Good morning, good morning everybody. My guest is Lori Toye, and we've been more
 Hi Art.
 
 [01:51:45] Art Bell:  
-I have a feeling that a lot of people would do that if they could. I mean, you'd be you'd be there on a on a giant cross at the top of a woodpile, and they'd be lighting the fire.
+I have a feeling that a lot of people would do that if they could. I mean, you'd be there on a giant cross at the top of a woodpile, and they'd be lighting the fire.
 
 [01:51:54] Lori Toye:  
 Oh yeah.
@@ -1845,13 +1845,13 @@ I've got a question for Lori, and I didn't hear the very first part of the show,
 It is a good question, and and let's listen, Lori. What will happen when the polar when we get a polar shift?
 
 [01:52:34] Lori Toye:  
-Yeah, John. That's a that's a great question because that's an important part of the prophecy. In the prophecies, it was stated that there would be three polar shifts and that they would they would occur only a few years apart.
+Yeah, John. That's a great question because that's an important part of the prophecy. In the prophecies, it was stated that there would be three polar shifts and that they would occur only a few years apart.
 
 Excess water at the equator causes an imbalance in the rotation of the planet, and as the rising oceans cover land, this unbalanced weight causes other lands to sink. They say that the proportion of the land to ocean water starts the shifting of these poles, which move at the North Pole in a 90 degree angle, and the final shift shows the northern pole's resting place in the waters near the south end of Baffin Island, and that's in Canada, and it's about 2,600 kilometers north of New York City.
 
 They also said that those shifts of the poles would correlate major earth changes that would happen at the same time.
 
-The first one being the impact of the meteor would be the first shift. The second one would be the the earthquakes in in California, or excuse me, the earthquake in the Pacific Northwest, and that the third one would be a shift in consciousness.
+The first one being the impact of the meteor would be the first shift. The second one would be the earthquakes in California, or excuse me, the earthquake in the Pacific Northwest, and that the third one would be a shift in consciousness.
 
 [01:53:47] Art Bell:  
 All right, two earth changes and a human change, I guess.
@@ -1936,7 +1936,7 @@ Do you work together, or or you just know his work?
 Well, I I think we do work together.
 
 [01:55:57] Caller 22:  
-Okay, because I haven't I haven't received any of his material other than his catalog, and I will be calling for your catalog. But I know that he's doing the same kind of thing.
+Okay, because I haven't received any of his material other than his catalog, and I will be calling for your catalog. But I know that he's doing the same kind of thing.
 
 And also, I wanted to ask you if you are familiar with the work by Doctor Snow, Mass Dreams of the Future.
 
@@ -2018,7 +2018,7 @@ That we are, we are, and what what I'm presenting there is is that is that perha
 I'm going to need to take a break, and then my husband Len will be coming on to give his portion of this interview. But I still wanted to get our phone number out for folks.
 
 [02:00:45] Art Bell:  
-Yeah, sure. For your for your map.
+Yeah, sure. For your map.
 
 [02:00:47] Lori Toye:  
 602-474-1341, and again, post office box 2511, Payson, Arizona, 85547.
@@ -2036,7 +2036,7 @@ Thank you. And turn me over to your husband.
 Okay, I'll be getting him. Just a minute.
 
 [02:01:05] Art Bell:  
-All right. very good. Lori Toye has been my guest. She is the one who received the the dreams, the prophecy that led to the map that they have produced,
+All right. very good. Lori Toye has been my guest. She is the one who received the dreams, the prophecy that led to the map that they have produced,
 
 and now we're going to talk briefly with her husband. I wonder if he's there. Are you there, sir?
 
@@ -2071,7 +2071,7 @@ Very typical, Art. Very typical. What's happening is that people's buttons get p
 Oh yes. Twisted and pulled and tweaked.
 
 [02:01:47] Lenard Toye:  
-And there really is nothing wrong with that at all. That is part of who we are as a as a culture, as a world, and it's not that critical.
+And there really is nothing wrong with that at all. That is part of who we are as a culture, as a world, and it's not that critical.
 
 However, it's the only thing that I would probably reiterate is it would be nice to have the consideration because the reality of it is that every one of us on the planet has our own choices, has our own opinions, has her own beliefs, and we're entitled to those.
 
@@ -2079,7 +2079,7 @@ However, it's the only thing that I would probably reiterate is it would be nice
 Absolutely.
 
 [02:02:19] Lenard Toye:  
-Whether we want to work those in a harmony or not, that's another thing. We, I have noted in the the study of many philosophies and cultures that everyone is of the opinion that their way or their study is the only one.
+Whether we want to work those in a harmony or not, that's another thing. We, I have noted in the study of many philosophies and cultures that everyone is of the opinion that their way or their study is the only one.
 
 [02:02:35] Art Bell:  
 Is the only one. Now, my observation is of what Lori has brought to us in prophecy, what the Bible says, what different religions say. All of it seems to parallel very closely in terms of the events that everybody believes will occur. We just seem to violently disagree about the power behind them.
@@ -2137,13 +2137,13 @@ So then, when she decide when she had this vision and these prophecies, and she 
 [02:06:58] Lenard Toye:  
 Well, we'll we'll go back a little further. We'll go back a little further.
 
-One of the the things that I'm going to fess up to is that I have what many many people would call an affliction, and just as the oh I would say the artists of old would see glowing lights around people.
+One of the things that I'm going to fess up to is that I have what many many people would call an affliction, and just as the oh I would say the artists of old would see glowing lights around people.
 
 [02:07:21] Art Bell:  
 Yes.
 
 [02:07:23] Lenard Toye:  
-I have my entire life had this experience, and it is it is to the point that not only do I see this light, but occasionally I will see the beings that deliver the messages.
+I have my entire life had this experience, and it is to the point that not only do I see this light, but occasionally I will see the beings that deliver the messages.
 
 [02:07:37] Art Bell:  
 Oh. huh.
@@ -2151,7 +2151,7 @@ Oh. huh.
 [02:07:40] Lenard Toye:  
 So I was not surprised in any way, shape, or form by anything Lori would ever share with me.
 
-And so there are there are even times when it's difficult for me to drive the car. I have to stop.
+And so there are even times when it's difficult for me to drive the car. I have to stop.
 
 [02:07:57] Art Bell:  
 Why?
@@ -2163,7 +2163,7 @@ Ah, because there's too much light. It doesn't happen as often as it used to whe
 There's too much light. I don't understand that. What do you mean?
 
 [02:08:10] Lenard Toye:  
-Well, for example, it is referred to in in many of the scriptural texts, including our Christian Bible, which which I have read and which I don't discount in any way, shape, or form. Completely accept that angels exist, that great beings of light exist, that there are there are great teachers. Jesus speaks of seeing Moses and many many other teachers in his visions.
+Well, for example, it is referred to in many of the scriptural texts, including our Christian Bible, which which I have read and which I don't discount in any way, shape, or form. Completely accept that angels exist, that great beings of light exist, that there are great teachers. Jesus speaks of seeing Moses and many many other teachers in his visions.
 
 Well, it's my experience that these types of experiences do in fact happen. They're not necessarily the everyday kind of experience, but they do happen.
 
@@ -2176,7 +2176,7 @@ But but so then you accepted it when she came to you with selling the house that
 Yes, when Lori also said, let's go from from the the what we lived in Washington State in a little town called Asotin, and in five days we were on our way to New Mexico.
 
 [02:09:22] Art Bell:  
-Wow, that's certainly changing your life. Okay, we've got just a few more moments. I guess I would like to to ask you to comment on whether you believe your wife's prophecy is pretty shocking stuff, and of course it's all laid out in the map. Do you accept it? Are you in doubt of it? How do you feel about it?
+Wow, that's certainly changing your life. Okay, we've got just a few more moments. I guess I would like to ask you to comment on whether you believe your wife's prophecy is pretty shocking stuff, and of course it's all laid out in the map. Do you accept it? Are you in doubt of it? How do you feel about it?
 
 [02:09:44] Lenard Toye:  
 Well, first of all, I'd like you to. I'm going to read you the word "belief" out of the dictionary. Okay, it says belief.

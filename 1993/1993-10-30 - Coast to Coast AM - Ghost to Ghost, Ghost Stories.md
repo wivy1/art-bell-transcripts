@@ -124,7 +124,7 @@ It's called denial. Well, unbeknownst to me, the children were experiencing nois
 That would bother me.
 
 [00:24:01] Caller 2:  
-Oh, that that's very unnerving.
+Oh, that's very unnerving.
 
 [00:24:06] Art Bell:  
 Suddenly, be in the shower soaping up and feel the brush of another body next to you.
@@ -1165,7 +1165,7 @@ Sure.
 [01:33:05] Caller 20 (Tom):  
 And I pulled up to a stop, and off to the right was a house, and these this car pulled up along and stopped behind me, and I didn't know what to do.
 
-I was afraid to get out, and somebody came out of this house to a pickup that that was running. I mean, this was the only house in the area. There was nothing else around.
+I was afraid to get out, and somebody came out of this house to a pickup that was running. I mean, this was the only house in the area. There was nothing else around.
 
 [01:33:29] Art Bell:  
 Right.
@@ -1189,7 +1189,7 @@ I found the place. It was totally uninhabited. No windows, no doors. Just a litt
 Yes. And what do you think happened to you?
 
 [01:34:21] Caller 20 (Tom):  
-I mean, I honestly don't know. I honestly feel that that something kept me from being harmed.
+I mean, I honestly don't know. I honestly feel that something kept me from being harmed.
 
 [01:34:32] Art Bell:  
 Something wanted to warn you.

@@ -196,7 +196,7 @@ My claim to fame is the ability to have a very diverse and wide background in vi
 All right. How did you come upon this talent for connecting these things?
 
 [00:15:28] John Zajac:  
-Oh, it's kind of, kind of inborn. Just a keen sense of observation and the recognition that things similar or related indeed happened in other disciplines. That has led me to some reasonable successes as vice president of research and development for some leading corporations. Vice president of research and development for some leading corporations, such as Cutler-Hammer Eaton Corporation, General Signal Corporation, Electrotech, and some others.
+Oh, it's kind of inborn. Just a keen sense of observation and the recognition that things similar or related indeed happened in other disciplines. That has led me to some reasonable successes as vice president of research and development for some leading corporations. Vice president of research and development for some leading corporations, such as Cutler-Hammer Eaton Corporation, General Signal Corporation, Electrotech, and some others.
 
 [00:15:56] Art Bell:  
 Oh, yes.
@@ -212,7 +212,7 @@ Do you, while we're at it, do you have any thoughts? There's been a lot of talk 
 [00:16:48] John Zajac:  
 Actually, the evidence is overwhelming that that's exactly what took place. I was not just throwing some loose terms around.
 
-It actually came about that a very leading scientist - Nobel laureate, actually, from University of Berkeley - Alvarez, has a son. And Alvarez is in many areas of physics, very diverse by himself, now, now passed away. But he was having Thanksgiving dinner with his son, who was an anthropologist. They sat there, his son was saying that in, in different parts of the world, particularly in, in, in Italy, that he could find some very high levels of, of deposits of iridium and other such materials, and that that happened about the time of the extinction of the dinosaurs.
+It actually came about that a very leading scientist - Nobel laureate, actually, from University of Berkeley - Alvarez, has a son. And Alvarez is in many areas of physics, very diverse by himself, now, now passed away. But he was having Thanksgiving dinner with his son, who was an anthropologist. They sat there, his son was saying that in, in different parts of the world, particularly in Italy, that he could find some very high levels of, of deposits of iridium and other such materials, and that that happened about the time of the extinction of the dinosaurs.
 
 And his father says, "Wow! But do you understand that that's not popular on Earth?" He says, "Yeah, I know it's kind of rare, but what can I say? It's a half-inch-thick layer in, in, in Italy."
 
@@ -230,7 +230,7 @@ And it, it turns out to be somewhere in the order of about three-plus miles in d
 
 They also could go backwards and check the frequency of great extinctions, which happens, oh, every 35 million years or so, which leads to a theory that there is a black, dark companion to the Sun, about a thousand times out further than Jupiter, perhaps that makes an elliptical path, and once every tens of millions of years comes in close enough to cause a gravitational tug, if you will, through what we would call our expanded solar system.
 
-And let me mention what that is. I mean, we know there's nine planets, but the solar system is actually considerably bigger than that. It's as far out as our Earth has influence, and there's a whole lot of space junk left over from the beginning of our solar system. There's something called the Oort Belt, if you will. It's a cloud that's sitting out very much further out than Jupiter, cannot be seen from Earth directly, and it contains something the order of 100 billion pieces of rock left over from the beginning of time, with space junk in the, in the size of 1 to 10 miles in diameter.
+And let me mention what that is. I mean, we know there's nine planets, but the solar system is actually considerably bigger than that. It's as far out as our Earth has influence, and there's a whole lot of space junk left over from the beginning of our solar system. There's something called the Oort Belt, if you will. It's a cloud that's sitting out very much further out than Jupiter, cannot be seen from Earth directly, and it contains something the order of 100 billion pieces of rock left over from the beginning of time, with space junk in the size of 1 to 10 miles in diameter.
 
 [00:19:39] Art Bell:  
 Well, that's big junk, John. I'm going to ask that you hold on. We're at the bottom of the hour, so we're going to do that break, and we'll come right back to you. My guest is John Zajac, and he's got quite a story to tell.
@@ -320,7 +320,7 @@ Well, you know, one blast would be enough to do it, but we might not have the lu
 
 You know, here on planet Earth, it's kind of interesting. People have looked at the farm - at the Farmers' Almanac for years and said, "Gee, isn't it funny? They, they have a whole bunch of things which kind of tend to make sense that come true." And one of them is, is that a severe winter always has an early snowfall. But that's not coincidence. That's absolute fact. And the reason why is, is when the first snow, snow falls, the white area reflects 97 percent of the sunlight coming in, guaranteeing the temperatures directly after snowfall to be cooler than they would have been if there wasn't the snowfall, causing additional precipitation in the form of snow, causing additional sunlight to be reflected, therefore causing the winter to be more severe.
 
-In fact, scientists have recently put together reasons why we have colder winters, or some - one of the reasons for having some colder winters, and it's got to do with whether or not the first snowfall takes place on the northern or the southern slopes of the Tibetan Mountains. They say, "Now, wait a minute. That's for sure the other side of the globe. What's going on?" Right. Well, what happens is, is that with the first snowfall, just as we've mentioned, additional sunlight's reflected, causing a, a colder region. Hot and cold cause high and low pressure areas, and as the jet stream smacks into the Tibetan Mountains, it needs to make a choice whether to go over the - you know, go up and around the north or down around the south. However, when it moves around the Tibetan Mountains, it sets up a pattern which tends - I use the word "tends" here carefully - which tends to encourage either northern or southern movement of the jet stream around the rest of the, of the hemisphere. Therefore, the first snowfall in Tibet can very much affect what, what we see in terms of, of our winter, because our weather patterns are very much controlled by the jet stream.
+In fact, scientists have recently put together reasons why we have colder winters, or some - one of the reasons for having some colder winters, and it's got to do with whether or not the first snowfall takes place on the northern or the southern slopes of the Tibetan Mountains. They say, "Now, wait a minute. That's for sure the other side of the globe. What's going on?" Right. Well, what happens is, is that with the first snowfall, just as we've mentioned, additional sunlight's reflected, causing a, a colder region. Hot and cold cause high and low pressure areas, and as the jet stream smacks into the Tibetan Mountains, it needs to make a choice whether to go over the - you know, go up and around the north or down around the south. However, when it moves around the Tibetan Mountains, it sets up a pattern which tends - I use the word "tends" here carefully - which tends to encourage either northern or southern movement of the jet stream around the rest of the hemisphere. Therefore, the first snowfall in Tibet can very much affect what, what we see in terms of, of our winter, because our weather patterns are very much controlled by the jet stream.
 
 In fact, when we look at the weather patterns we've had lately with droughts and, and so forth, we see that it's really because the jet streams are not where they - we typically want to, to find them. Our droughts in California have been caused because the jet stream has been about 400 miles too far north. It's been raining buckets up in Washington, Oregon, but California has been having Mexican weather and has been very, very dry, causing a six-year drought and mandatory water rationing, cutback of, of agriculture and so forth in, in California, the most productive area in the country, by the way, for, for produce. We produce more - more produce is produced in, in California. And by produce, we're talking about fruits and vegetables, not particularly wheat, than any place else in the country. But many of the orchards have been forced to, to literally have their trees die for lack of water and so forth because of our long drought.
 
@@ -338,7 +338,7 @@ It is also, though, something that I've been talking about since this comet goin
 
 But, but what is exciting and interesting to me is how real this is.
 
-In the beginning of your program, it was mentioned that the probability of any individual on Earth being killed by some catastrophic event or by even some natural causes, such as snake bite and bear, bear attack, earthquake. I think she mentioned earthquake, but certainly hurricane and lightning and so forth was, was equal to a trip on an airplane. It actually turns out that although air travel is the safest means of travel, it is more likely that anyone will be killed by an impact of a foreign visitor from deep space, namely an asteroid or a, or a comet, than it, than they will be by flying because most people, the average person, takes more than one trip in his lifetime. That is very, very significant.
+In the beginning of your program, it was mentioned that the probability of any individual on Earth being killed by some catastrophic event or by even some natural causes, such as snake bite and bear, bear attack, earthquake. I think she mentioned earthquake, but certainly hurricane and lightning and so forth was, was equal to a trip on an airplane. It actually turns out that although air travel is the safest means of travel, it is more likely that anyone will be killed by an impact of a foreign visitor from deep space, namely an asteroid or a comet, than it, than they will be by flying because most people, the average person, takes more than one trip in his lifetime. That is very, very significant.
 
 Now, she also mentioned that the - we had this major comet or asteroid fly by the Earth, crossing Earth's path six hours apart from where the Earth would have been, and that happened on March 31, 1989. And indeed, it was close, but it did miss us by something in the order of a half a million miles. It was found only six days after it passed by, because no one was looking for it. It also turns out that 1989 we had two other close encounters, and that's three in one year. I -
 
@@ -360,7 +360,7 @@ Yes.
 [00:34:08] John Zajac:  
 I don't know. How many pieces could fall at a time? Well, even one piece fell, probably hundreds, maybe thousands of pieces would fall. There's no reason to think a piece would fall when there's 100 billion of them out there in different positions, delicately balanced.
 
-Here comes the kicker. In 1989, yes, there were three, but in 1990 there were six. That was exciting enough that the science departments of Yale and Harvard put together a team to that came up with the first analysis that you were more likely to die if this trend if this trend does not go away, sent then-Vice President Dan Quayle to Congress to ask for $125 million, which was appropriated,
+Here comes the kicker. In 1989, yes, there were three, but in 1990 there were six. That was exciting enough that the science departments of Yale and Harvard put together a team to that came up with the first analysis that you were more likely to die if this trend does not go away, sent then-Vice President Dan Quayle to Congress to ask for $125 million, which was appropriated,
 
 [00:34:53] Art Bell:  
 Yes.
@@ -374,7 +374,7 @@ Oh.
 [00:35:21] John Zajac:  
 So as we speak, and the number goes up every day, there are 25,000 pieces of space junk, half mile or larger in diameter, that that cross the Earth's path.
 
-Now those may not be the most damaging ones because they are not coming from deep space. They are remnant of of different things. We'll talk about later probably, but probably the asteroid belt or whatever that cross our path, but have been fairly stable for obviously a long time.
+Now those may not be the most damaging ones because they are not coming from deep space. They are remnant of different things. We'll talk about later probably, but probably the asteroid belt or whatever that cross our path, but have been fairly stable for obviously a long time.
 
 The more concerning are those pieces that will fall out of the Oort belt that we don't have any clue about that may be of any size between 1 and 10 miles in diameter, as just mentioned, and that is much more concerning. And in the scientific community, it is a real concern.
 
@@ -386,9 +386,9 @@ The answer is absolutely not. However, that does not stop science from thinking 
 
 Number one is that - no reason to believe that we will see the thing coming at us long less advanced.
 
-Now, with Shoemaker, we saw this a year and a half in advance because it already made one close pass by Jupiter, and we saw that Jupiter's gravity then, you know, said no, you can't keep going and pulled it back in, and so we saw this happening. And the only question for the last year and a half was picking the date. Interestingly, science did not pick a a set of dates so far apart. They kept picking July 20th and 21st, which - where I thought was very conspicuous, coincided with 25th landing of the first man on the moon. But as we know, it you know we came in here for almost just about a week from last Saturday know Thursday or Friday of this week. That's right. So so it was spread out further than we probably anticipated. We couldn't tell for sure the size of each of the objects because of their distance and so forth. But we we were standing by ready and waiting because we had a year approximately a year and a half notice of the event because of its last close pass, which indeed caused it to break up into fragments.
+Now, with Shoemaker, we saw this a year and a half in advance because it already made one close pass by Jupiter, and we saw that Jupiter's gravity then, you know, said no, you can't keep going and pulled it back in, and so we saw this happening. And the only question for the last year and a half was picking the date. Interestingly, science did not pick a set of dates so far apart. They kept picking July 20th and 21st, which - where I thought was very conspicuous, coincided with 25th landing of the first man on the moon. But as we know, it you know we came in here for almost just about a week from last Saturday know Thursday or Friday of this week. That's right. So so it was spread out further than we probably anticipated. We couldn't tell for sure the size of each of the objects because of their distance and so forth. But we we were standing by ready and waiting because we had a year approximately a year and a half notice of the event because of its last close pass, which indeed caused it to break up into fragments.
 
-The The consideration here, though, is is that if we saw three in '89 and that we continue to see close encounters passing by us. In fact, the closest was 1993. We had a piece of space junk, approximately a mile in diameter, perhaps slightly less, come within half the of the Earth to the Moon.
+The consideration here, though, is is that if we saw three in '89 and that we continue to see close encounters passing by us. In fact, the closest was 1993. We had a piece of space junk, approximately a mile in diameter, perhaps slightly less, come within half the of the Earth to the Moon.
 
 [00:38:17] Art Bell:  
 Oh, boy.
@@ -424,7 +424,7 @@ Wait a minute! Important fact here: Are we paying attention now?
 [00:39:25] John Zajac:  
 I believe we are. I believe we're paying much more attention to the possibility. I think that what has just happened at Jupiter is increasing public awareness and making the public more willing to fund projects that would allow us to see what's going on.
 
-However, do remember this: We didn't see the the Jovian comet until it was close, making a close pass at the at the planet. We only know now that it was going to take place because after we saw it go by and we had our eyes trained on it, if you will, we could project where it was going and what would happen a year and a half in advance.
+However, do remember this: We didn't see the Jovian comet until it was close, making a close pass at the planet. We only know now that it was going to take place because after we saw it go by and we had our eyes trained on it, if you will, we could project where it was going and what would happen a year and a half in advance.
 
 [00:39:59] Art Bell:  
 Right. Okay, John. This - yes, this calls for a little bit of speculation, John. Speculate for me. If they determined that an object was coming, but that we could do nothing about it, in other words, explode things on it as we might, we couldn't change its path, would they tell us?
@@ -438,7 +438,7 @@ Might?
 [00:40:22] John Zajac:  
 Might. Yeah. Might not. Because - not because Washington would make the decision, but rather because scientific community and people looking at looking for comets and asteroids, which by the way almost all of them are found by amateurs.
 
-All of the big telescopes have a you know very busy schedule, and they're all busy looking at at new at new formations in the sky and and distant galaxies and looking for for planets around stars and so forth. They're not looking close by, and they don't have time to just sit there looking for for something they may not find. They have they have a real agenda.
+All of the big telescopes have a you know very busy schedule, and they're all busy looking at at new at new formations in the sky and and distant galaxies and looking for planets around stars and so forth. They're not looking close by, and they don't have time to just sit there looking for something they may not find. They have a real agenda.
 
 [00:41:00] Art Bell:  
 So if they missed one, joke would be on us.
@@ -474,7 +474,7 @@ Well, that dark body probably isn't due for, well, another couple of million yea
 Oh, good.
 
 [00:43:03] John Zajac:  
-However, that may not be the only cause for, for such things to occur. So it's, it's not the black body, figuratively called the Nemesis, that would necessarily cause this. But if anything's out there that far, barely held on to, to our sun's gravity, it too may have changed its path and so forth. So we really don't know. That's the whole mystery here, is that we have barely understood some of what's going on, understanding why it may fall out of balance. If we had a real good handle on when things would fall out and when we'd be in deep, in deep straits, that would make, make things easier. Right now, we're just barely smart enough to understand that these conditions occur and they could fall out of balance quickly.
+However, that may not be the only cause for, for such things to occur. So it's, it's not the black body, figuratively called the Nemesis, that would necessarily cause this. But if anything's out there that far, barely held on to, to our sun's gravity, it too may have changed its path and so forth. So we really don't know. That's the whole mystery here, is that we have barely understood some of what's going on, understanding why it may fall out of balance. If we had a real good handle on when things would fall out and when we'd be in deep straits, that would make, make things easier. Right now, we're just barely smart enough to understand that these conditions occur and they could fall out of balance quickly.
 
 The - what we're talking about is whether or not mankind, with its infinite wisdom and technological abilities, would just simply send up our nukes and blast the thing out of the sky. Well, it's kind of interesting that even just recently on CBS News, and I'm talking just three days ago, they were saying, yes, this is one of the few natural disasters that, that modern science can, can prevent. We can't prevent hurricanes. Not exactly true. We could nuke those too, I know. Predict or stop earthquakes? Something we really should talk about later on. We can't do those type of things. Climatic change, but sure, big rocks flying through space. Yeah, we can blast those puppies out of the sky.
 
@@ -526,7 +526,7 @@ Right now, I want to ask you for the short version, if I can, with regard to the
 [00:47:59] John Zajac:  
 First of all, I don't know who built it, except to say humans probably supplied the horsepower. Okay, that item number one. Okay. Item number two is that to understand what's really taking place here, more important than knowing who built it, who supplied the horsepower, is who, who supplied the design for it. And the design is so phenomenal, so overwhelming, that I will make, I will make a prediction right here and right now that you have never gotten a response on your radio show as strong as the one you're going to get one hour after I start talking about the Great Pyramid. It's happened everywhere we've ever gone because this is a very exciting and different approach.
 
-I can't summarize it to you in, in, in, in fast terms because the Great Pyramid story has a beginning, a middle, and an end, and you need to, you need to know why it's unique, then how science was able to establish its uniqueness, then what it did that nothing on Earth could do, and why, not only could science not build it, but science could not design it. One of the kickers we're going to get to at the end of that comment is if every scientist in the world, just on paper, tried to design the Great Pyramid using all the supercomputers available in the world for any other planet in the entire universe, it could not be done.
+I can't summarize it to you in fast terms because the Great Pyramid story has a beginning, a middle, and an end, and you need to know why it's unique, then how science was able to establish its uniqueness, then what it did that nothing on Earth could do, and why, not only could science not build it, but science could not design it. One of the kickers we're going to get to at the end of that comment is if every scientist in the world, just on paper, tried to design the Great Pyramid using all the supercomputers available in the world for any other planet in the entire universe, it could not be done.
 
 [00:49:18] Art Bell:  
 Could not be done?
@@ -540,7 +540,7 @@ And if we have just a few minutes before the, the bottom of the hour, maybe we s
 That's right.
 
 [00:49:47] John Zajac:  
-And that's really important. And in The Delicate Balance, we again take this wide view and tie seemingly unrelated things together: the economy, the ecology, scientific development, and so forth. And one of the things that happens as we do this, as we look at meteor impacts again, which is covered in detail in the book and so forth, it's not something that just happened because of what's going on on Jupiter. But as we, as we're looking at those things, very often one says, "Gee, haven't I heard this someplace before?" And sometimes we have, and here comes one of these things going to sound really out in left field.
+And that's really important. And in The Delicate Balance, we again take this wide view and tie seemingly unrelated things together: the economy, the ecology, scientific development, and so forth. And one of the things that happens as we do this, as we look at meteor impacts again, which is covered in detail in the book and so forth, it's not something that just happened because of what's going on on Jupiter. But as we're looking at those things, very often one says, "Gee, haven't I heard this someplace before?" And sometimes we have, and here comes one of these things going to sound really out in left field.
 
 But what we examine at the same time is prophecy, and not prophecy from Jeane Dixon, mind you, but rather from, from three. We, I chose purposely to use only three from very different walks of life, and those three are no less than George Washington, the founder of the, of our Constitution in many respects, but certainly the father of our country. Miguel de Nostradamus, probably the most popular secular figure in terms of, of prophecy, a futurist and a world-renowned physician who would have been famous on that court alone had he not also been able to foresee and foretell the future.
 
@@ -554,9 +554,9 @@ And just because, why not? We look at John at Revelation as well, because as a g
 Well, you almost seem to apologize for its consideration. You need not do that.
 
 [00:51:13] John Zajac:  
-Well, I only, I only preface it as I do and give John third billing, so someone wouldn't think that I am, I am trying to be especially religious, and/or to prove the Bible. Neither of those are the case, but rather to say, let's keep an open mind and, and let's make the examination.
+Well, I only preface it as I do and give John third billing, so someone wouldn't think that I am trying to be especially religious, and/or to prove the Bible. Neither of those are the case, but rather to say, let's keep an open mind and, and let's make the examination.
 
-And it's kind of interesting as we approach the close of the, the bottom here of the, of the hour, so that we'll go on to the whole new subject of the Great Pyramid - is to say, if, if what we've just described is these two people being prophets, if they foretold their future, which was now our history, accurately, then maybe we should be paying attention to what they claim our future to be.
+And it's kind of interesting as we approach the close of the, the bottom here of the hour, so that we'll go on to the whole new subject of the Great Pyramid - is to say, if, if what we've just described is these two people being prophets, if they foretold their future, which was now our history, accurately, then maybe we should be paying attention to what they claim our future to be.
 
 And indeed, Miguel de Nostradamus speaks of - and he's misinterpreted very widely - but speaks of great devastation happening on planet Earth because of climatic changes, great drought, and pestilence, probably due to food shortages and so forth as well, when the great comet makes its run, and that was from other quatrains shown to be in the latter part of the, the 20th century, and everyone said, "Ah, Halley's Comet. Halley's Comet. Nostradamus is predicting worldwide drought and famine in 1986."
 
@@ -574,7 +574,7 @@ In terms of safety?
 In terms of a target?
 
 [00:53:35] John Zajac:  
-Well, there are some who would, who would pick that. I personally think that we're going to, we're going to try picking a city of a center of commerce. Would probably have to pick New York, but with child pornography and so forth.
+Well, there are some who would pick that. I personally think that we're going to try picking a city of a center of commerce. Would probably have to pick New York, but with child pornography and so forth.
 
 [00:53:46] Art Bell:  
 I do believe I detect some New York in your accent.
@@ -768,7 +768,7 @@ But coincidences happen.
 Right? Okay.
 
 [01:05:49] John Zajac:  
-An interesting coincidence, while we're talking about the Great Pyramid and its height, is that modern science, using new techniques from, from satellites, have been able to pretty accurately measure the heights of all the, the, the mountains and so forth, and if we take the average land mass of, of Earth, and this is not insignificant to me, but if we take the average land height of, of the Earth, the Himalayas being high and Florida being low, sure, we find that the average height of land on Earth is 554 feet tall, same height as the Great Pyramid. But of course, coincidences do happen.
+An interesting coincidence, while we're talking about the Great Pyramid and its height, is that modern science, using new techniques from, from satellites, have been able to pretty accurately measure the heights of all the mountains and so forth, and if we take the average land mass of, of Earth, and this is not insignificant to me, but if we take the average land height of, of the Earth, the Himalayas being high and Florida being low, sure, we find that the average height of land on Earth is 554 feet tall, same height as the Great Pyramid. But of course, coincidences do happen.
 
 Here, perhaps, is one that's a bit harder to understand. If we took a picture of the globe- when I say picture, I mean if we actually went to the globe or took a, a split picture of the globe, one that does not distort land masses- and we decided to find the longest land parallel, that's to say, a line parallel to the equator that would go through the longest land line, we would find that that line would go through the southern tip of America, the northern tip of Africa and Asia, and right smack dab through the Great Pyramid.
 
@@ -822,13 +822,13 @@ In any case, the, the stone under the casing stones were just fieldstone, and th
 
 By the way, just so we don't lose track of those stones, when the Arabs found the means to topple these stones from the Great Pyramid, they ended up building many of the great mosques of the Middle East and several cities for, for shahs and, and others. Kind of interesting, and maybe we'll get to that later. But I doubt it. But dealing with the stones that were stolen. However, as they topple these down, they would fracture and break some of them, many of them along the way, 20 tons apiece.
 
-But beneath the rubble, there were still some casing stones left, and it's those casing stones, the very bottom row, that are pictured in the book and are shown. And after 4,600 years, you can look at these and see their incredible flatness and straightness at 20 tons apiece. In fact, without computer enhancement, you can't see the separation between the stones. They have just five thousandths of an inch of space between them. Five thousandths - that's roughly about the thickness of a piece of tinfoil, I guess, between them. But the, the space was put there on purpose. The space was put there with a precision of better than two thousandths. Now, five thousandths is the thickness of a, of a hair from my beard. Okay, so we're talking here in, in relative terms. The thickness of a human hair is the space between the stones, but that space was precise within a thousandth or two, and was put there to accommodate a white glue to keep the pyramid from absorbing water.
+But beneath the rubble, there were still some casing stones left, and it's those casing stones, the very bottom row, that are pictured in the book and are shown. And after 4,600 years, you can look at these and see their incredible flatness and straightness at 20 tons apiece. In fact, without computer enhancement, you can't see the separation between the stones. They have just five thousandths of an inch of space between them. Five thousandths - that's roughly about the thickness of a piece of tinfoil, I guess, between them. But the, the space was put there on purpose. The space was put there with a precision of better than two thousandths. Now, five thousandths is the thickness of a hair from my beard. Okay, so we're talking here in, in relative terms. The thickness of a human hair is the space between the stones, but that space was precise within a thousandth or two, and was put there to accommodate a white glue to keep the pyramid from absorbing water.
 
 That glue, 4,600 years old, is basically as strong as the stones it's gluing together. Cracks do start, start at the- in some stones, but stop at the glue. It is still watertight. You know, Elmer's would go nuts for this stuff. I don't know about you. When I was a kid, my soles of my shoes would always fall off. I'd glue them back on. The first puddle, they were off again. Certainly, the shuttle scientists would love to have a glue to keep tiles on their spacecraft.
 
 This stuff, after 4,600 years, has been analyzed. We know what it's made up of. It's oxygen and nitrogen and carbon and a few other things. But we can't quite figure out how these things go together to make this incredible glue to last this great length of time. Yet, in the Great Pyramid, it does.
 
-And all of these stones are placed so precisely. Now, when I say so precisely, again, we're talking one or two thousandths of an inch of their intended spot. They're 20 tons apiece. Just to put this in perspective, when they built the High Aswan Dam in, in, in Egypt, they had to move some of their stone statues. They cut them into pieces, 10 and 20 tons apiece. They could place those with an accuracy of one to two inches of the original nesting place. Now, if you say, "Well, they weren't trying that hard. It didn't matter." That might be true.
+And all of these stones are placed so precisely. Now, when I say so precisely, again, we're talking one or two thousandths of an inch of their intended spot. They're 20 tons apiece. Just to put this in perspective, when they built the High Aswan Dam in Egypt, they had to move some of their stone statues. They cut them into pieces, 10 and 20 tons apiece. They could place those with an accuracy of one to two inches of the original nesting place. Now, if you say, "Well, they weren't trying that hard. It didn't matter." That might be true.
 
 So let's look one step further. The most accurate macro manipulator - that's a fancy word for precision movement of big things - was designed by NASA. Now we're talking. This is modern technology here, right? Well, the biggest item they could move was one and a half tons, not twenty tons. And the greatest precision that they could possibly muster was fifty thousandths of an inch, not one to two thousandths of an inch.
 
@@ -866,7 +866,7 @@ We're going to have to measure those numbers, and there is a small difference fr
 No, I didn't know that.
 
 [01:14:50] John Zajac:  
-Yeah, the U.S. Bureau of Standards will list the the British inch as 25.399978 millimeters, and the American inch is equal to 25.400508 inches. I'm sorry, millimeters. It's not a lot, and it's, it's accurate for the first three or four decimal- three or four significant digits. But in fact, only to the third, it changes. It's only accurate till the third. In fact, it's only accurate for the first two digits. The third digits are already off, but it's not off by a lot.
+Yeah, the U.S. Bureau of Standards will list the British inch as 25.399978 millimeters, and the American inch is equal to 25.400508 inches. I'm sorry, millimeters. It's not a lot, and it's, it's accurate for the first three or four decimal- three or four significant digits. But in fact, only to the third, it changes. It's only accurate till the third. In fact, it's only accurate for the first two digits. The third digits are already off, but it's not off by a lot.
 
 The, the point being is, is that even when you try to copy things precisely, as America did trying to copy the British inch, and we set up a standard for it, the platinum bar held in temperature and humidity and so forth, there are slight errors to it.
 
@@ -874,7 +874,7 @@ The, the point being is, is that even when you try to copy things precisely, as 
 Okay.
 
 [01:15:30] John Zajac:  
-And what I want to state is that what happened is, is that he who broke the great the the code to the Great Pyramid, no less than the greatest scientist that ever lived, recognized that if he used an inch, but not the British inch and not the American inch- it was a slightly different inch, but almost as close to the British inch as the American inch is. Okay, it's off by a thousandth of an inch.
+And what I want to state is that what happened is, is that he who broke the great the code to the Great Pyramid, no less than the greatest scientist that ever lived, recognized that if he used an inch, but not the British inch and not the American inch- it was a slightly different inch, but almost as close to the British inch as the American inch is. Okay, it's off by a thousandth of an inch.
 
 [01:15:54] Art Bell:  
 Okay.
@@ -886,7 +886,7 @@ Okay, which he calls the sacred Jewish inch. Okay, one might call it the sacred 
 Or the ancient inch
 
 [01:16:04] John Zajac:  
-Or the ancient inch. And that that inch is the, the, the significance for breaking the code of the Great Pyramid, and, and it's very important that we talk about, about that, and, and it's also important to know that it's not John Zajac who [unclear: came over with his code], and it's not Joe Schmidlap at 33rd and Third Avenue in in Manhattan. The greatest scientist ever lived is, without real argument, Sir Isaac Newton.
+Or the ancient inch. And that that inch is the significance for breaking the code of the Great Pyramid, and, and it's very important that we talk about, about that, and, and it's also important to know that it's not John Zajac who [unclear: came over with his code], and it's not Joe Schmidlap at 33rd and Third Avenue in Manhattan. The greatest scientist ever lived is, without real argument, Sir Isaac Newton.
 
 [01:16:28] Art Bell:  
 Yes.
@@ -902,7 +902,7 @@ In any case, what is it that Sir Isaac Newton found? Well, if you and I took apa
 Okay.
 
 [01:18:32] John Zajac:  
-And when he did this, he started with some basic things. He started with the the height of the pyramid and the periphery of the pyramid. Well, that's pretty straightforward to do, right?
+And when he did this, he started with some basic things. He started with the height of the pyramid and the periphery of the pyramid. Well, that's pretty straightforward to do, right?
 
 [01:18:42] Art Bell:  
 Sure.
@@ -1059,14 +1059,14 @@ All right, let me stop you here, John. You, you are making the case, are you not
 Absolutely.
 
 [01:33:40] Art Bell:  
-All... All right. If you - if you can - if, if you can mathematically derive the biblical events that you talked about, can you, can you derive any further prophecy or as yet unrevealed prophecy from the same numbers?
+All... All right. If you - if you can - if, if you can mathematically derive the biblical events that you talked about, can you derive any further prophecy or as yet unrevealed prophecy from the same numbers?
 
 [01:34:00] John Zajac:  
-I can't. There is a date further up where the where the Grand Gallery, you know, ends, and that's the year 1914, start of World War I, first global war, invention, if you will, or the culmination of modern technology from a medical standpoint, aviation standpoint, technology really started exploding in the beginning of the the 20th century.
+I can't. There is a date further up where the Grand Gallery, you know, ends, and that's the year 1914, start of World War I, first global war, invention, if you will, or the culmination of modern technology from a medical standpoint, aviation standpoint, technology really started exploding in the beginning of the 20th century.
 
 But no, after that, there are those who will argue that the timeline changes to an inch per month, et cetera, et cetera, looking at making a closer cosmetic look... place. Microscopic look. I don't particularly follow it. Most people making predictions of the future have kind of put the square peg in the round hole in my mind, and usually been proven wrong if the date ever got to pass. So no, I I do not see directly what it's telling us about our future.
 
-It is really, I think, showing some key points, but that the most significant point was that of the the birth and crucifixion of a very significant figure in our history, which most would not argue was the most significant event to happen on planet Earth. You could be Jewish or Muslim or whatever. You don't have to be Christian to say yeah. Belief in Christianity probably affected more the world than anything else.
+It is really, I think, showing some key points, but that the most significant point was that of the birth and crucifixion of a very significant figure in our history, which most would not argue was the most significant event to happen on planet Earth. You could be Jewish or Muslim or whatever. You don't have to be Christian to say yeah. Belief in Christianity probably affected more the world than anything else.
 
 [01:35:14] Art Bell:  
 All right, John. I do want to open the telephone lines, so let me do that. Let everybody ask a few questions. You've had a lot to say, and there's a lot to ask. On the toll-free line, you're on the air with John Zajac. Hello.
@@ -1180,7 +1180,7 @@ I don't think the Sphinx has anything to do with the Great Pyramid per se, excep
 All right, John, we'll leave that one alone. What about the physical construction? What kind of technology could have accomplished that?
 
 [01:40:23] John Zajac:  
-Well, that's a mystery. You know, the Japanese recently just spent a great effort with something like 2,000 workers trying to make a scale pyramid, pyramid with much smaller stones, and they set out to prove that, that they could, they could figure it out by rollers and by slides and by doing other things, and of course they could use measurements such as laser beams. And they basically said, “Complete mystery.” Even the Japanese can't do it. That was their conclusion.
+Well, that's a mystery. You know, the Japanese recently just spent a great effort with something like 2,000 workers trying to make a scale pyramid, pyramid with much smaller stones, and they set out to prove that, that they could figure it out by rollers and by slides and by doing other things, and of course they could use measurements such as laser beams. And they basically said, “Complete mystery.” Even the Japanese can't do it. That was their conclusion.
 
 [01:40:47] Art Bell:  
 So.
@@ -1363,7 +1363,7 @@ There's so much that we couldn't get into in this short period.
 What's your interpretation of it? Do you think that that's speaking of the pyramid?
 
 [01:49:35] John Zajac:  
-It sure sounds exactly like the pyramid. For everyone else's edification, that passage, I could look it up and quote it to you, but basically it says that an altar to the Lord will be built in center of Egypt at its, at its border, which in the first place sounds like a prediction because how could be at the center and at the border? But they were always two Egypts: the Upper Egypt, the Lower Egypt. The different pharaohs wearing different-colored hats, and it said the, the border line between Egypts goes right through the pyramid. What an... what a coincidence! What a coincidence! And of course, Giza pyramid, the, the Great Pyramid is called the Pyramid of Giza, which also means the border, the border of, of the river, I suspect.
+It sure sounds exactly like the pyramid. For everyone else's edification, that passage, I could look it up and quote it to you, but basically it says that an altar to the Lord will be built in center of Egypt at its border, which in the first place sounds like a prediction because how could be at the center and at the border? But they were always two Egypts: the Upper Egypt, the Lower Egypt. The different pharaohs wearing different-colored hats, and it said the, the border line between Egypts goes right through the pyramid. What an... what a coincidence! What a coincidence! And of course, Giza pyramid, the, the Great Pyramid is called the Pyramid of Giza, which also means the border, the border of, of the river, I suspect.
 
 Actually, the word pyramid doesn't... isn't even Egyptian. It's Greek, from the word pyros and mythos, I guess, that basically means center of knowledge and wisdom.
 
@@ -1498,7 +1498,7 @@ Yes, Martin.
 A couple of questions. I'm curious. I don't—I think that it is possible that there could be a combination of extraterrestrial or superior intelligence, other than earthly, and not necessarily the supreme being involved here. Is it not possible?
 
 [01:57:03] John Zajac:  
-Well, only if that, that, that extraterrestrial being had the desire to promote religion and at the same time had the ability to control events thousands of years in advance. And then, then you'd be right. Then my only question is why is he promoting religion and why is he telling the whole world that these events will occur at these particular times? Particularly, the most significant one is the birth and crucifixion of Jesus Christ.
+Well, only if that extraterrestrial being had the desire to promote religion and at the same time had the ability to control events thousands of years in advance. And then, then you'd be right. Then my only question is why is he promoting religion and why is he telling the whole world that these events will occur at these particular times? Particularly, the most significant one is the birth and crucifixion of Jesus Christ.
 
 [01:57:28] Caller 15 (Martin):  
 Well, my real question would be not regarding necessarily religion, but the truth. I mean, that's [unclear], and that's my religion, but religion [unclear] beliefs, so many of them false.
@@ -1557,7 +1557,7 @@ Hi. While we're talking about the asteroids and so forth, how big a piece would 
 [01:59:09] John Zajac:  
 Well, well, good point. I'm not sure how much the hot stuff would come out, but surely in, in sizes that we're talking about, somewhere between two and five miles in diameter, we would probably move the Earth off its course somewhat. We would probably shake it off its axis. We would probably create a wobble.
 
-Aside from the earthquakes and the tidal waves, which would be over 300 feet high and circumvent the, the globe several times. By the way, 300-foot wave would probably climb 1,000-foot mountains without any difficulty. Aside from all of that, you know, it would certainly cause eruptions worldwide and certainly a lot of hot stuff coming out from where the impact was. But it would, it would do other things too, like, like, like, like knock it off its axis, push it off its orbit, like create dust and debris.
+Aside from the earthquakes and the tidal waves, which would be over 300 feet high and circumvent the, the globe several times. By the way, 300-foot wave would probably climb 1,000-foot mountains without any difficulty. Aside from all of that, you know, it would certainly cause eruptions worldwide and certainly a lot of hot stuff coming out from where the impact was. But it would do other things too, like, like, like, like knock it off its axis, push it off its orbit, like create dust and debris.
 
 It, it would be - well, at the very beginning of the program was that, well, something like, you know, a catastrophe. Well, let me tell you, the world's recorded history has never, never, never seen one like this. It can't possibly imagine all the ramification and destruction of what we call planet Earth and our society due to it.
 

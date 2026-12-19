@@ -122,9 +122,9 @@ And in my book, I have collected roughly a hundred prophetic sources that have s
 Who was best?
 
 [00:12:59] John Hogue:  
-Well, that's a that's a difficult question because what makes a man like Nostradamus obscure in his prophecies in his culture is the the intolerance of the time towards making predictions. If Nostradamus had lived as a Hopi elder, where he didn't have to worry about that and could just speak openly in simple language, he might have an easy acceptance of what Edgar Cayce or a Hopi elder has today because in those traditions of prophecy, they they didn't have to hide it. So it's a difficult question to answer.
+Well, that's a that's a difficult question because what makes a man like Nostradamus obscure in his prophecies in his culture is the intolerance of the time towards making predictions. If Nostradamus had lived as a Hopi elder, where he didn't have to worry about that and could just speak openly in simple language, he might have an easy acceptance of what Edgar Cayce or a Hopi elder has today because in those traditions of prophecy, they they didn't have to hide it. So it's a difficult question to answer.
 
-I would say that, of course, Nostradamus would have to be one of them, simply because the two hundred of his over a thousand prophecies that are clear enough to indicate success are so stunning in their accuracy that that they have to be included. And Edgar Cayce for this century is probably one of the most accurate. And surprisingly enough, some of the latter half of the twentieth century's more controversial mystics have actually some very accurate predictions concerning our near future. So, all-
+I would say that, of course, Nostradamus would have to be one of them, simply because the two hundred of his over a thousand prophecies that are clear enough to indicate success are so stunning in their accuracy that they have to be included. And Edgar Cayce for this century is probably one of the most accurate. And surprisingly enough, some of the latter half of the twentieth century's more controversial mystics have actually some very accurate predictions concerning our near future. So, all-
 
 [00:14:15] Art Bell:  
 All right, let me tell you, John. I've been doing this show now for about nine years. Not not in syndication that long, but altogether for about nine years in a row now. And in the last, I'm going to say, eight months, I've been getting a raft of calls, John. People saying, "Boy, do I have a feeling of impending doom, or impending occurrence, or impending something?" People just calling, saying, "Something really big is going to happen." And I wonder if you've noticed that. I wonder if it's just millennium fever. You know, as we approach the beginning of something new or the end of this, whatever. Have you noticed that also? A kind of a widespread feeling of something.
@@ -168,7 +168,7 @@ Well, it's very admirable, but again, I go back to my, I suppose, doomsday scena
 [00:19:03] John Hogue:  
 It is a question I deal with for two decades in my own personal life as well. I mean, I've I've seen about every every angle on doomsday that I think that exists out there in different different cultures. I have also, in the first half of this book, probably, arguably, have written the most terrifying scenarios on Doomsday.
 
-However, I've also, in my work, discovered equal number of prophecies that counterbalance the doomsday, often from the same people, which indicates to me that there is clearly a choice, and that personal responsibility for the future is definitely the the hidden message, the key, and of course, it is very scary, and the change is scary, and-
+However, I've also, in my work, discovered equal number of prophecies that counterbalance the doomsday, often from the same people, which indicates to me that there is clearly a choice, and that personal responsibility for the future is definitely the hidden message, the key, and of course, it is very scary, and the change is scary, and-
 
 [00:20:05] Art Bell:  
 John, I've talked to alien abductees, I've talked to prophets on this program of various sorts, and almost all of them will say the same thing: this is one possible future. It does not have to be this way. Nevertheless, as I said, when I look at trends, I see it headed the wrong way at the moment. What are the- what's the negative side? What's the downside? What sort of end scenarios do you see?
@@ -176,13 +176,13 @@ John, I've talked to alien abductees, I've talked to prophets on this program of
 [00:20:35] John Hogue:  
 Well, the main- now that the dust of the Cold War is off the prophetic crystal ball, and we can review the prophecies of Armageddon a second time. One thing I observe is that the Cold War scenario never had much weight. In fact, it was one of the last warnings before Armageddon that Russia and America become friends before China and with a Middle Eastern consortium of terrorist nations wage perhaps a a war that's not east and west, but the northern nations versus the southern nations, and this war would be waged over ecological stresses and the breakdown of what are called super systems.
 
-That's the sustainability of foods, the sustainability of political structures, of economy. All these things being sorely stressed by having far too many people on the planet, far too much pollution on the planet, and the stress of the way we live our lives. And these are actually the the major factors beyond religious and political stresses that will cause World War III. And the two windows for it are between now and 1999, and if it does not happen, then that even if we have all these wonderful treaties with everybody, and it seems like we really passed into the new millennium of peace, if we don't deal right now in the next ten years with our ecological situations and our sustainability of these super systems, they will break down on us by the 2020s, and you will have the third world war then. So-
+That's the sustainability of foods, the sustainability of political structures, of economy. All these things being sorely stressed by having far too many people on the planet, far too much pollution on the planet, and the stress of the way we live our lives. And these are actually the major factors beyond religious and political stresses that will cause World War III. And the two windows for it are between now and 1999, and if it does not happen, then that even if we have all these wonderful treaties with everybody, and it seems like we really passed into the new millennium of peace, if we don't deal right now in the next ten years with our ecological situations and our sustainability of these super systems, they will break down on us by the 2020s, and you will have the third world war then. So-
 
 [00:22:12] Art Bell:  
 Who do you think would be involved?
 
 [00:22:15] John Hogue:  
-Well, the the scenario will probably depend on how China is introduced into the greater world, and how China deals with that. It's kind of a balance between how the out- how China. I mean, Napoleon was although he's not a prophet in this book. He made some remarkable predictions, and he's the one that that made the prediction about the sleeping giant of China. Watch out when I'm paraphrasing that when that giant awakens, the world will shake. You know, and China will awaken. It is their destiny to become a superpower in the next ten years and fill the void left by Russia. And-
+Well, the scenario will probably depend on how China is introduced into the greater world, and how China deals with that. It's kind of a balance between how the out- how China. I mean, Napoleon was although he's not a prophet in this book. He made some remarkable predictions, and he's the one that made the prediction about the sleeping giant of China. Watch out when I'm paraphrasing that when that giant awakens, the world will shake. You know, and China will awaken. It is their destiny to become a superpower in the next ten years and fill the void left by Russia. And-
 
 [00:22:56] Art Bell:  
 So then it may well depend as China awakens on China's mood when China wakes up.
@@ -244,7 +244,7 @@ And I know in my own situation, I was once when I was finishing this book, sitti
 A lot of the prophets that I've had on this program, John, have talked about incredible earth changes. I've heard things from a massive meteor or asteroid of some sort hitting in southern Nevada, of all places. Thank you very much. To California falling, cracking off, and falling off into the ocean with nothing left but islands on up through Washington. I've seen maps that show that. What do your prophets say about that possibility? Earth changes.
 
 [00:36:41] John Hogue:  
-Well, in my opinion, after studying this, one of the areas that suffers from the most exaggeration in interpretation is probably Earth changes, and I I do feel that we're definitely going to get some massive earthquakes and seismic activity in the next ten years, particularly around the spring of 2000. But I think a lot of those maps, like the Scallion map and others, are are actually quite quite overexaggerated, and I I doubt very much that we will see that kind of a shift of of lands.
+Well, in my opinion, after studying this, one of the areas that suffers from the most exaggeration in interpretation is probably Earth changes, and I I do feel that we're definitely going to get some massive earthquakes and seismic activity in the next ten years, particularly around the spring of 2000. But I think a lot of those maps, like the Scallion map and others, are are actually quite quite overexaggerated, and I I doubt very much that we will see that kind of a shift of lands.
 
 I'll give you an example. One one prediction showed England sinking, southwestern England sinking into the into the Atlantic, seven years before the end of the world. Now, if one loosely attributes that to the year 2000, as many people point to, then it should have sank around 1992-93. What did happen at that time, objectively speaking, is that the south southwestern England experienced its heaviest rains in history.
 
@@ -278,7 +278,7 @@ So, a lot of- a lot of one's common thread in a lot of prophetic experiences is 
 Yes.
 
 [00:39:48] John Hogue:  
-That that takes you out of your normal way of looking at things.
+That takes you out of your normal way of looking at things.
 
 Another way is through mystical practices like meditation or the practice of magic or deep devotional prayer, or the way a Sufi can whirl and whirl on a dime for hours, as the founder of the Whirling Dervishes, Rumi, did for something like 36 hours, and then when he fell down, it is said he became enlightened. He discovered his- his- what would be in Christian terms, his Christ consciousness.
 
@@ -286,7 +286,7 @@ Another way is through mystical practices like meditation or the practice of mag
 I wonder how many prophets through history, John, who have had these visions involuntarily instead of being accepted by society, have ended up in loony bins.
 
 [00:40:31] John Hogue:  
-Oh, many, many, many. It's a- it's a funny similarity. I once had a mystic in India tell me that the the difference on the surface between a madman and an enlightened master is on the surface not doesn't look very different because they both look like they're out of their mind. One he described as falling falling below the mind, and what he said the enlightened person transcends the mind.
+Oh, many, many, many. It's a- it's a funny similarity. I once had a mystic in India tell me that the difference on the surface between a madman and an enlightened master is on the surface not doesn't look very different because they both look like they're out of their mind. One he described as falling falling below the mind, and what he said the enlightened person transcends the mind.
 
 [00:40:59] Art Bell:  
 I got an interesting message on Internet yesterday that I was going to hold for later in the program, but it's appropriate to read it now.
@@ -384,11 +384,11 @@ John Hogue, and we're talking about, no surprise there, prophecy, predictions, s
 For many, many years now, John Hogue has been studying prophets and prophecy and soothsayers, and here he is back once again. And we were discussing quatrain Twenty, I believe.
 
 [01:03:46] John Hogue:  
-This is Quatrain Twenty of Century Nine, and I will read it again quickly and take it line by line. It's basically about the the flight of King Louis the Sixteenth and his family and Queen Marie Antoinette from Paris in an attempt to escape Revolutionary France in 1791. It took place on the night of June 20, 1791. The quatrain is number twenty, and it says, "By night he will come by the forest of Reines." Reines is- they, they posed as a married couple and not as royalty. They took a large coach and they did pass that forest on their way on a on a northern route out of Paris. They disguised themselves as a married couple, and they took a lot of changes in their route because they couldn't find enough horses, the right horses. So they had to change for fresh horses.
+This is Quatrain Twenty of Century Nine, and I will read it again quickly and take it line by line. It's basically about the flight of King Louis the Sixteenth and his family and Queen Marie Antoinette from Paris in an attempt to escape Revolutionary France in 1791. It took place on the night of June 20, 1791. The quatrain is number twenty, and it says, "By night he will come by the forest of Reines." Reines is- they, they posed as a married couple and not as royalty. They took a large coach and they did pass that forest on their way on a on a northern route out of Paris. They disguised themselves as a married couple, and they took a lot of changes in their route because they couldn't find enough horses, the right horses. So they had to change for fresh horses.
 
 So the next line says, "A married couple, devious route." They changed their route from the original plan. Then he says in the next line, "Queen White Stone." Now that is an apt description in three words for Marie Antoinette. Her hair had turned white from the stresses of the revolution. She- the diamond necklace scandal attributed to her was one of the major steps towards a revolution. The White Stone, and she was dressed in white, witnesses say, as this wife disguise.
 
-The other description was given to the king as looking like a Carmelite monk in gray. They wear a gray smock and a gray hat. And in the next line, he says, "A monk king in gray in Varennes." This was reported by witnesses in the town of Varennes, the town where the coach was stopped by the mayor, who was a revolutionary, and the guards then drove the coach back to Paris. The final line talks about the result of this: "Elected Cap causes tempest, fire, and bloody slicing." Now, when you read that just offhand, it looks looks like a lot of gobbledygook, and that's why it's important in in the study of Nostradamus to really know your history and know it intimately, all the little details.
+The other description was given to the king as looking like a Carmelite monk in gray. They wear a gray smock and a gray hat. And in the next line, he says, "A monk king in gray in Varennes." This was reported by witnesses in the town of Varennes, the town where the coach was stopped by the mayor, who was a revolutionary, and the guards then drove the coach back to Paris. The final line talks about the result of this: "Elected Cap causes tempest, fire, and bloody slicing." Now, when you read that just offhand, it looks looks like a lot of gobbledygook, and that's why it's important in the study of Nostradamus to really know your history and know it intimately, all the little details.
 
 [01:06:07] Art Bell:  
 Oh, yes.
@@ -398,7 +398,7 @@ For instance, it is known that when Louis the Sixteenth of the House of Bourbon 
 
 And the, the "causes tempest," the next two words, is a metaphor often used for the French Revolution as the whirlwind or the tempest in Old French. Certainly, it was poetically speaking, because Nostradamus was a poet as well. And also, the whirlwind is a dating that comes up in a lot of these revolutionary French prophecies because of exactly a year to the day before the storming of the Bastille, there was a huge cyclonic storm that hit north northwest France, and there were a lot of cyclones and tornadoes that actually went past Paris and up all the way to Tours, and it was called the whirlwind. You can see it in old French newspapers, which I have of the time.
 
-So, so anyway, the "elected Cap causes tempest, fire, and bloody slicing." Of course, fire- the description of the wars and the revolution- and the bloody slicing, of course, is the guillotine. If we are to attribute this slant of interpretation, which I think is pretty hard not to, after looking at all the other bits of evidence. Now, I mean, this is quite condensed in in a prophecy that is over 300 years old.
+So, so anyway, the "elected Cap causes tempest, fire, and bloody slicing." Of course, fire- the description of the wars and the revolution- and the bloody slicing, of course, is the guillotine. If we are to attribute this slant of interpretation, which I think is pretty hard not to, after looking at all the other bits of evidence. Now, I mean, this is quite condensed in a prophecy that is over 300 years old.
 
 [01:07:59] Art Bell:  
 I had no idea that so much of it was so specific, John. I thought it was more open to interpretation. But as you apply the history that you so carefully checked on, it seems very specific.
@@ -428,7 +428,7 @@ You mean as mystics?
 Modern-day mystics, prophets that you did describe as very accurate.
 
 [01:10:58] John Hogue:  
-Well, Edgar Cayce was one. Count Louis Hamon, who died in 1935, was better known as for his pseudonym Cheiro, the the palmist book writer about palmistry. His books are considered like a Bible of palmistry readers. He was quite a good prophet in the hardest disciplines of dating times and for events and naming outright things. Edgar Cayce, who died in 1945, certainly is one of the greats.
+Well, Edgar Cayce was one. Count Louis Hamon, who died in 1935, was better known as for his pseudonym Cheiro, the palmist book writer about palmistry. His books are considered like a Bible of palmistry readers. He was quite a good prophet in the hardest disciplines of dating times and for events and naming outright things. Edgar Cayce, who died in 1945, certainly is one of the greats.
 
 [01:11:32] Art Bell:  
 So, how about real modern day? Anybody out there right now?
@@ -520,7 +520,7 @@ There was also the same happening for Jupiter on a Santa Monica freeway about a 
 Yes.
 
 [01:17:46] John Hogue:  
-Again, like like the earth changes. One of the other areas where there's a lot of exaggeration is usual- Usually, the collective visions of armies of angels in the sky - it's happened many times before - or angels coming down to to make warnings concerning an event.
+Again, like like the earth changes. One of the other areas where there's a lot of exaggeration is usual- Usually, the collective visions of armies of angels in the sky - it's happened many times before - or angels coming down to make warnings concerning an event.
 
 [01:18:09] Art Bell:  
 We're actually having angel mania across America right now.
@@ -570,7 +570,7 @@ Well, basically, I had had a very- It was back in 1981 on Ash Wednesday in March
 
 Then I was at the door, and I couldn't go any farther. I had this immense feeling of something like you were saying before - big was going to happen, something momentous. Yes. Felt like a little ant that was going to be crushed by something I couldn't even see. And I said to my mother, I said, "Why, why can't I get out of here? What is happening?" And then I just just hovered and waited there at the door, and then something kind of just pushed me out. Got in the car.
 
-Twenty minutes later, I was going through an intersection in Long Beach, and someone ran the red light at 55 miles an hour and hit me in the driver's door of my my little two-door Maverick. And I mean, it was quite an amazing experience to see the force of that collision. I was wearing my seat belt, that's why I'm still here. It was almost like steel and metal, plastic started ripping away from me like garments, like sheets being ripped. It was amazing to see the fluidity of things in that that one shattering moment. And at that moment, I was propelled into a-
+Twenty minutes later, I was going through an intersection in Long Beach, and someone ran the red light at 55 miles an hour and hit me in the driver's door of my my little two-door Maverick. And I mean, it was quite an amazing experience to see the force of that collision. I was wearing my seat belt, that's why I'm still here. It was almost like steel and metal, plastic started ripping away from me like garments, like sheets being ripped. It was amazing to see the fluidity of things in that one shattering moment. And at that moment, I was propelled into a-
 
 All I can explain is a golden void. It was vast, like the sky. It was everything and nothing at the same time. Very paradoxical experience.
 
@@ -620,7 +620,7 @@ Fascinating. All right. Well, I don't want to stop you from your story. Anyway, 
 [01:32:49] John Hogue:  
 Well, there was no time to think about dying because I, I wasn't dead in a way. I was thrown into this state of goldenness, and it's very difficult to explain in dialectics of words what this was, except that it was quite paradoxical that I was everywhere and nowhere at the same time, and that I was not daring, so to speak, as much as I had been daring in my body just the moment before as a person in a body.
 
-And I recall presences there who were very loving and impressing upon me without words, without anything. In fact, it was like pure communication that that I didn't have to go back.
+And I recall presences there who were very loving and impressing upon me without words, without anything. In fact, it was like pure communication that I didn't have to go back.
 
 [01:33:41] Art Bell:  
 Did you? Did you, John? Sorry, I've got to ask these questions. Did you have a consciousness as you have at this moment as you talk with us? Was there a consciousness, or was it something beyond what we know as consciousness?
@@ -717,7 +717,7 @@ But just quickly before I get into that, Nostradamus predicted three antichrists
 Now, my interpretation on this is similar to many others that it is someone from the Middle East or North Africa. But where I vary from other scholars is that I think that the person who Nostradamus calls the Mabus, M B U S, is not a major figure like the first two Antichrists, but someone more like a an Oswald or a Gavrilo Princip who assassinates Franz Ferdinand and triggers World War I. Someone who could be as minor as one of the two hundred members of Abu Nidal terrorist group who has a suitcase full of plutonium or something like that.
 
 [01:42:35] Art Bell:  
-What about the the blue helmets of the UN, John?
+What about the blue helmets of the UN, John?
 
 [01:42:40] John Hogue:  
 Well, blue. I am actually re-examining the all applications of the word blue in Old French. Right now, I'm going through a process where I'm looking at every 34,000-plus words of Nostradamus and taking an exhaustive study of their etymology through the centuries. And so I'm still I'm re-examining all that about the blue helmets.
@@ -750,7 +750,7 @@ You know, the thing is that we always think we're afraid of the unknown, but in 
 Are you prepared to argue history does not repeat itself?
 
 [01:44:48] John Hogue:  
-Well, I think we've reached a point in in our evolution where, for the first time, the human race has to grow up. That means one of the things that we have to stop doing is repeating history, being so predictable. I'm quite essentially. I'm anti-prophetic, and I have a rather strange, eccentric angle of dealing with that.
+Well, I think we've reached a point in our evolution where, for the first time, the human race has to grow up. That means one of the things that we have to stop doing is repeating history, being so predictable. I'm quite essentially. I'm anti-prophetic, and I have a rather strange, eccentric angle of dealing with that.
 
 I learn every nook and cranny about the subject. In a way, my discipline is more of an Eastern form of tantra, where you you know a thing and transcend it rather than repress it. And I think our essentially, what everybody needs to see is how we keep repeating the mistakes of the past, and we call it the future.
 
@@ -793,7 +793,7 @@ However, the way the trend is going, we are too divided right now, too split, to
 I mean, it's going to be a tough time for people in orthodox religions like leaders of orthodox religions like the Pope to hold on to ideas like contraception as being a sin. When the what is screaming all over the world is that too many people blindly being burst into this world without enough resources is a greater sin.
 
 [01:49:36] Art Bell:  
-Well, I I could not agree more, and I am afraid that if we're waiting Rome's change of of heart and mind on this issue, the world is doomed.
+Well, I I could not agree more, and I am afraid that if we're waiting Rome's change of heart and mind on this issue, the world is doomed.
 
 John, here's another one: Iran's recent agreement with Russia will be the hook predicted in Ezekiel 37 and 38, which will bring Gog down into Israel and start the beginning of the last days. That's from Dennis in Missoula, Montana.
 
@@ -920,7 +920,7 @@ Yes, I'll essentially for a long something very significant happening in our tim
 
 The you have one of the most influential religions in the world is Christianity right now, and you know it has the Judeo-Christian ethic is basically our whether a person is actually a Christian or not is is quite dominant in the world of our modern day civilization.
 
-Also, what is quite dominant is a mass idea of of interpreting the Bible a certain way, and one of the dangers in collective interpretation is that you if if you can convince enough people that a certain set of things have to happen before your man, your Messiah comes, then you're almost trying to self-fulfill the destruction of half the world, and that is.
+Also, what is quite dominant is a mass idea of interpreting the Bible a certain way, and one of the dangers in collective interpretation is that you if if you can convince enough people that a certain set of things have to happen before your man, your Messiah comes, then you're almost trying to self-fulfill the destruction of half the world, and that is.
 
 And the question that we must all be alert to and be more observant of is that: Am I creating doomsday, self-fulfilling it, or am I being warned not to?
 
@@ -1016,7 +1016,7 @@ The answer is, he needs to read your book.
 [02:20:52] John Hogue:  
 Well, the answer I would also say is that often people say, "Well, it says in Scripture this and that," and I often interrupt and say, "Oh, you mean Buddhist Scripture?" "No, no, I mean in scripture." And I go, "Oh, yo, you mean the, the Quran?" "No, no." And it's just like what I try to expose in my work is the kind of the blinders that every group have.
 
-I mean, I've I've talked to the Hal Lindseys of of nearly every mainstream religion, and they have, with as much conviction and sincerity, showed me how their prophecies are right and the Christian prophecies are wrong, and vice versa. And so, this this kind of single-pointed fixation of each dogmatic point of view of each religion is something that really has to be examined in the coming years.
+I mean, I've I've talked to the Hal Lindseys of nearly every mainstream religion, and they have, with as much conviction and sincerity, showed me how their prophecies are right and the Christian prophecies are wrong, and vice versa. And so, this this kind of single-pointed fixation of each dogmatic point of view of each religion is something that really has to be examined in the coming years.
 
 [02:21:39] Art Bell:  
 You could hear the edge of almost anger in his voice.
@@ -1042,9 +1042,9 @@ Our guest is John Hogue. He is the world's expert on Nostradamus predictions, pr
 Back now to John Hogue. From Denver, Colorado: Could you please ask Mr. Hogue the following: In your opinion, you stated that there are a quantum of possible futures. Could you elaborate? And then also, would you comment on the statement, "A future already known is past"? That's from Denver, John.
 
 [02:31:46] John Hogue:  
-Yes. Well, that there is. I, I love that quote, actually, because there is some truth to that. We are- I would say we- You always hear about Generation X, the the youngest generation, the baby busters, the boomers, as having no future.
+Yes. Well, that there is. I, I love that quote, actually, because there is some truth to that. We are- I would say we- You always hear about Generation X, the youngest generation, the baby busters, the boomers, as having no future.
 
-Well, frankly, I I've not yet found anybody to support that any generation has had a future. I don't think we've had a future. We've been always repeating the past and calling it the future, because I feel we program our generations to follow the same mindsets that we followed into wars and waves of extreme left or right leaning and what have you. I mean, it's the pattern that is almost all too predictable without any sense of clairvoyance. So that that was the first half. That it isn't the future. I agree. We're repeating the past.
+Well, frankly, I I've not yet found anybody to support that any generation has had a future. I don't think we've had a future. We've been always repeating the past and calling it the future, because I feel we program our generations to follow the same mindsets that we followed into wars and waves of extreme left or right leaning and what have you. I mean, it's the pattern that is almost all too predictable without any sense of clairvoyance. So that was the first half. That it isn't the future. I agree. We're repeating the past.
 
 [02:32:48] Art Bell:  
 And let's see, what was the other part? Oh, yes, the quantum of futures.
@@ -1074,7 +1074,7 @@ I mean, what I try to do in all radio and TV shows is I try to get tapes and tra
 Oh, I was going to ask. I was going to ask, John, are- are some- is some portion of your wall devoted to your own interpretations?
 
 [02:35:36] John Hogue:  
-Oh, it's unavoidable. It's unavoidable if one has a mind that is conditioned in one particular corner of the world to see things in a certain way. There's no doubt that that I will taint it, the the prophecy. The difference that that I propose to your listeners is that my study and practice of meditation probably makes me better able to take a step back from my own prophetic biases and examine them as well as the interpretation.
+Oh, it's unavoidable. It's unavoidable if one has a mind that is conditioned in one particular corner of the world to see things in a certain way. There's no doubt that I will taint it, the prophecy. The difference that I propose to your listeners is that my study and practice of meditation probably makes me better able to take a step back from my own prophetic biases and examine them as well as the interpretation.
 
 [02:36:10] Art Bell:  
 On the toll-free line, you're on the air with John Hogue. Good morning. Where are you calling from, please?
@@ -1090,17 +1090,17 @@ All right. The end of prophecy in '99, John.
 [02:36:41] John Hogue:  
 Yes, that's Quatrain 72, I believe, of Century X, and it's actually 1999 and seven months, so it's July of 1999, and it's pretty horrific warning. Basically, the great king of terror descends from the sky, and they will resurrect the king of the Mongols. I looked at that. The final line is "before and after Mars rules happily," or it can be interpreted "before and after war rules happily."
 
-Problem problem with the key first first first about the great king of the Mongols. Now that that's Genghis Khan, and I wonder, well, well, is this a riddle, or is this literal, or is this poetic, or is this one of his clues to dating the time of when to start looking for this difficult window that ends in 1999?
+Problem problem with the key first first first about the great king of the Mongols. Now that's Genghis Khan, and I wonder, well, well, is this a riddle, or is this literal, or is this poetic, or is this one of his clues to dating the time of when to start looking for this difficult window that ends in 1999?
 
 [02:37:35] Art Bell:  
 Yes,
 
 [02:37:35] John Hogue:  
-I did find out that in the end of the '80s, after Tiananmen Square massacre, the the leaders, the old leaders of China, rehabilitated Genghis Khan in Chinese schoolbooks, put him back in, and made him as a a noble model of all that was good in being a tyrant. So in a way, bringing back to life Genghis Khan does not have to mean that actually a reincarnation of Genghis Khan or a Eastern leader, but simply it's already happened. So 1989 would be the begin one end of the window that ends with the other end in 1999.
+I did find out that in the end of the '80s, after Tiananmen Square massacre, the the leaders, the old leaders of China, rehabilitated Genghis Khan in Chinese schoolbooks, put him back in, and made him as a noble model of all that was good in being a tyrant. So in a way, bringing back to life Genghis Khan does not have to mean that actually a reincarnation of Genghis Khan or a Eastern leader, but simply it's already happened. So 1989 would be the begin one end of the window that ends with the other end in 1999.
 
-Now, about there's a hopeful clue inside this prophecy, and that is the the link is Mars. Now, if you most interpreters of Nostradamus, I would criticize them for not looking at the occult significance of the application of words in his prophecies. The man was a mystic and an occult scientist. You know, Mars is every everything in the occult has two aspects: one negative and one positive.
+Now, about there's a hopeful clue inside this prophecy, and that is the link is Mars. Now, if you most interpreters of Nostradamus, I would criticize them for not looking at the occult significance of the application of words in his prophecies. The man was a mystic and an occult scientist. You know, Mars is every everything in the occult has two aspects: one negative and one positive.
 
-Now, Mars can be quite negative if it's the god of war. That's the lower vibratory potentials of the planet in astrology. In the higher forms, it is Mars, the Magus, the the magician, the one who holds the rod of Hermes, which is the rod of a religious point of view that sees as above, so below, all is divine. It is almost comparable to the tantric point of view in the East that all is divine. So how how can you divide the world into black and whites?
+Now, Mars can be quite negative if it's the god of war. That's the lower vibratory potentials of the planet in astrology. In the higher forms, it is Mars, the Magus, the magician, the one who holds the rod of Hermes, which is the rod of a religious point of view that sees as above, so below, all is divine. It is almost comparable to the tantric point of view in the East that all is divine. So how how can you divide the world into black and whites?
 
 [02:39:18] Art Bell:  
 Yes,
@@ -1113,7 +1113,7 @@ You know, well, and what they didn't do in the show is - which is one of the few
 I will predict for you. Excuse me. I will predict for you that the - that will probably - this doomsday theme of Friday's show will probably be much doomier and gloomier than I would like them to portray. I keep, hopefully, as we do more and more of these shows, they'll run out of dark things to say and and give me a chance to talk about all the alternatives.
 
 [02:40:10] Art Bell:  
-Are you at all familiar, while we've mentioned Mars, with the work of Richard C. Hoagland, with regard to the the new geometry and the face on Mars and the newer revelations and the photographs of the structures on the Moon?
+Are you at all familiar, while we've mentioned Mars, with the work of Richard C. Hoagland, with regard to the new geometry and the face on Mars and the newer revelations and the photographs of the structures on the Moon?
 
 [02:40:27] John Hogue:  
 I think I have his most recent picture book on that, the Martian faces. I remember when that first was seen years and years ago. I, I - we will only know. Hopefully, in our lifetime, we'll find out whether it was just a one of those funny freaks of fate that the Mars probe just had an accident and shut off, or whether it was shut off. Certainly, if those images are proven to be humanoid-made or by intelligent life,
@@ -1150,7 +1150,7 @@ Mr. Hogue, Mr. Hogue, excuse me, was just touching on what I was going to ask ab
 All right, thank you. That's a really good one.
 
 [02:42:56] John Hogue:  
-Well, Vinny, I'm trying right now in my study of the etymology of all the words to look at all the possible angles to the old French word étranger, or which is étranger in in modern French, and see if foreigner, alien, whatever, can be applied in those futuristic terms. At this moment in my study, I would not say that there is something that stands up and screams in my face, saying it's about extraterrestrial events.
+Well, Vinny, I'm trying right now in my study of the etymology of all the words to look at all the possible angles to the old French word étranger, or which is étranger in modern French, and see if foreigner, alien, whatever, can be applied in those futuristic terms. At this moment in my study, I would not say that there is something that stands up and screams in my face, saying it's about extraterrestrial events.
 
 There are, of course, in other traditions of prophecy, a lot of indications of that. And in my next book on the collective prophecy theme, I'm going to deal with that. But in Nostradamus, it's a it's a little little obscure. But we'll see. Maybe when on the third book, when I've done this reexamination of all the usages of words, I might come up with some interpretations in that matter.
 
@@ -1161,7 +1161,7 @@ John, are you familiar with a rather obscure document called the Pope's Predicti
 Well, this is perhaps - is this concerning the Saint Malachy predictions?
 
 [02:44:14] Art Bell:  
-Well, this is a a document that purports to have been from the diary of a pope. I I can't recall just which one. I'm sorry, I've got it here somewhere.
+Well, this is a document that purports to have been from the diary of a pope. I I can't recall just which one. I'm sorry, I've got it here somewhere.
 
 [02:44:25] John Hogue:  
 Oh, I'm aware of it. I'd love to see it.
@@ -1211,7 +1211,7 @@ Oh, hi, this is Pat from Boise, KDI - KIDO territory.
 Boise, Idaho. Yes.
 
 [02:45:58] Caller 8 (Pat):  
-Right. I'm going to bring it down to a more earthly level. What does Nostradamus have to say about the the Ring of Fire and specifically the Cascades? And just saw a program on the Discovery Channel tonight about a lot of new faults discovered under Los Angeles and the Northridge quake, putting a lot of pressure on those faults.
+Right. I'm going to bring it down to a more earthly level. What does Nostradamus have to say about the Ring of Fire and specifically the Cascades? And just saw a program on the Discovery Channel tonight about a lot of new faults discovered under Los Angeles and the Northridge quake, putting a lot of pressure on those faults.
 
 [02:46:22] Art Bell:  
 All right.
@@ -1262,9 +1262,9 @@ Well,
 Thank you. Thank you very much for the call. I suppose anything, any any word or city name in modern day uttered by Nostradamus is going to be a cause for worry.
 
 [02:49:06] John Hogue:  
-Yes, yes, I would say that the the difficulty with Nostradamus is that he has created clearly and consciously a very obscure device, and he's done that to keep the controversy of his prophecies going for centuries. And I would say that it's worked. It's worked, and ultimately, it can be if used rightly.
+Yes, yes, I would say that the difficulty with Nostradamus is that he has created clearly and consciously a very obscure device, and he's done that to keep the controversy of his prophecies going for centuries. And I would say that it's worked. It's worked, and ultimately, it can be if used rightly.
 
-What we're really talking about here is, for the last few hours, is how we affect the future today. And the controversy of of future is, is - you know, without Nostradamus we wouldn't be thinking about it so much in the last few centuries.
+What we're really talking about here is, for the last few hours, is how we affect the future today. And the controversy of future is, is - you know, without Nostradamus we wouldn't be thinking about it so much in the last few centuries.
 
 [02:49:48] Art Bell:  
 On the toll-free line, your turn with John Hogue. Good morning. Where are you, please?
@@ -1347,15 +1347,15 @@ Yes. I'm trying to get a copy of it. I don't hold. I don't think it holds much w
 I just I wondered if.
 
 [03:06:28] John Hogue:  
-I mean, I get I get that question a lot. Did O.J. do it? Well, I I think at least my study of prophecy is focused on on more matters that affect us all personally, like the movements of leaders, of of political and religious changes and earth changes.
+I mean, I get I get that question a lot. Did O.J. do it? Well, I I think at least my study of prophecy is focused on more matters that affect us all personally, like the movements of leaders, of political and religious changes and earth changes.
 
 [03:06:52] Art Bell:  
 Is it is it some somehow bad bad karma to use prophecy for lesser things? Well,
 
 [03:07:02] John Hogue:  
-Well, an example. My I might be able to answer by an example. I mean, there's what often happens to great visionaries of prophets is that they sometimes when they've made truly successful and authentic predictions, there's a temptation for them to get into the gin mill of of spinning out predictions by the dozen for a lot of tabloidal papers. I used to keep for years a log of the New Year's predictions for each year of the National Enquirer, just and then check to see if any of them came true. And I mean, the the sequence of accuracy was just pure chance. If anything happened, seemed very few ever were fulfilled.
+Well, an example. My I might be able to answer by an example. I mean, there's what often happens to great visionaries of prophets is that they sometimes when they've made truly successful and authentic predictions, there's a temptation for them to get into the gin mill of spinning out predictions by the dozen for a lot of tabloidal papers. I used to keep for years a log of the New Year's predictions for each year of the National Enquirer, just and then check to see if any of them came true. And I mean, the sequence of accuracy was just pure chance. If anything happened, seemed very few ever were fulfilled.
 
-And one of the people who I feel is truly authentic, who's kind of fallen for that rut, is Jeane Dixon. And I mean, she definitely authentically predicted many remarkable things. But in in 1988, end of '88, she made a whole bunch of predictions for '89, and almost all of them proved to be dreadfully wrong, except for one that was quite right. She said that the Berlin Wall would be sold as souvenirs.
+And one of the people who I feel is truly authentic, who's kind of fallen for that rut, is Jeane Dixon. And I mean, she definitely authentically predicted many remarkable things. But in 1988, end of '88, she made a whole bunch of predictions for '89, and almost all of them proved to be dreadfully wrong, except for one that was quite right. She said that the Berlin Wall would be sold as souvenirs.
 
 [03:08:17] Art Bell:  
 No, no kidding.
@@ -1369,13 +1369,13 @@ Certainly, my own rules of interpreting Nostradamus, because the trial has becom
 Now one has to wonder if you actually go looking for something like that with the volume of the quatrains, if you're not almost sure to find something.
 
 [03:09:02] John Hogue:  
-Well, this is this is another aspect of my work, which I start with this second book in Nostradamus, is the the fanaticism of interpretation.
+Well, this is this is another aspect of my work, which I start with this second book in Nostradamus, is the fanaticism of interpretation.
 
 [03:09:10] Art Bell:  
 Yes.
 
 [03:09:11] John Hogue:  
-Or disinterpretation. The the blind believers who will just pull out anything. I mean, there are some books out now that are a new low in Nostradamus interpretation. They're making all kinds of wild claims that are just dreadfully wrong, and it's amazing how the claims always come out about a year after publication, so they get some profit from their prophecy before the books are all on receivership shelves because they're just so dreadful.
+Or disinterpretation. The blind believers who will just pull out anything. I mean, there are some books out now that are a new low in Nostradamus interpretation. They're making all kinds of wild claims that are just dreadfully wrong, and it's amazing how the claims always come out about a year after publication, so they get some profit from their prophecy before the books are all on receivership shelves because they're just so dreadful.
 
 But the other side of the coin of fanaticism is the blind debunker, the people who will come into the subject of Nostradamus with their conclusions already made, and then just trying to find bits and pieces here that they can cram up their own conclusions.
 
@@ -1407,21 +1407,21 @@ Oh, yes.
 All right. Well, let's keep moving. I've got four of them. Okay. Two. I once read in an Nostradamus book of the total destruction of New York City, which I believe was called New World City. Do you still see this?
 
 [03:11:07] John Hogue:  
-Well, it's based on the Garden of the World, which has been interpreted since the mid-'40s to be the Garden State, a kind of old law of Nostradamus that you pick something nearby the real event when you really want to talk about New York or the New City. And again, the prophecy dealing with an earthquake or natural disasters hitting the New City could also apply to New York. He also might have described it as the the Hollow Mountains
+Well, it's based on the Garden of the World, which has been interpreted since the mid-'40s to be the Garden State, a kind of old law of Nostradamus that you pick something nearby the real event when you really want to talk about New York or the New City. And again, the prophecy dealing with an earthquake or natural disasters hitting the New City could also apply to New York. He also might have described it as the Hollow Mountains
 
 [03:11:33] Art Bell:  
 Or the Garden State, New Jersey.
 
 [03:11:35] John Hogue:  
-Yeah, and and also the fact that well, the potential the the quatrain numbering of 97 could mean 1997, the window around that time. But New City could also apply. There's there's a the latitude 45 is where this city is supposed to be. And when I look at a good map of the world, there's only one major city even comes close to exactly being under latitude 45, and that's Belgrade in Serbia. And in fact, the the northern new suburb, Novi Beograd, New Belgrade, New City, if you like, is even closer. So I threw out in The New Revelations, the new interpretations, saying, you know, all New York City interpretations aside, maybe it's talking about Belgrade.
+Yeah, and and also the fact that well, the potential the the quatrain numbering of 97 could mean 1997, the window around that time. But New City could also apply. There's there's a the latitude 45 is where this city is supposed to be. And when I look at a good map of the world, there's only one major city even comes close to exactly being under latitude 45, and that's Belgrade in Serbia. And in fact, the northern new suburb, Novi Beograd, New Belgrade, New City, if you like, is even closer. So I threw out in The New Revelations, the new interpretations, saying, you know, all New York City interpretations aside, maybe it's talking about Belgrade.
 
 [03:12:26] Art Bell:  
 Maybe it is. Do you believe that within the next year, this world will turn on its axis, causing massive changes?
 
 [03:12:35] John Hogue:  
-The the period of time, if you look at Edgar Cayce's plotting of it as well as Nostradamus, it would seem that '98, '99 through 2000, 2001. If you look at the pyramid prophecy, Chaldean time cycles, that's your window. Between 2001 and 1998 is your window for this.
+The period of time, if you look at Edgar Cayce's plotting of it as well as Nostradamus, it would seem that '98, '99 through 2000, 2001. If you look at the pyramid prophecy, Chaldean time cycles, that's your window. Between 2001 and 1998 is your window for this.
 
-Now, I feel I wouldn't have said this ten years ago, but I feel more inclined to think that it is a shift in in perspective, in paradigm, rather than a shift in the axis.
+Now, I feel I wouldn't have said this ten years ago, but I feel more inclined to think that it is a shift in perspective, in paradigm, rather than a shift in the axis.
 
 [03:13:09] Art Bell:  
 All right. And finally, this is from LS in Southern California. The last question: If you were me, would you move out of Southern California soon?
@@ -1454,7 +1454,7 @@ John, what's your prediction on this new Republican bill that's circulating that
 All right. Let me translate that very direct political slam, as best he could get it in, into a wider question. John, there is certainly a move toward a much more conservative atmosphere in America. I mean, the changing- the House, the Senate, the whole thing, the whole business is changing, and our direction is changing. What do you make out of this?
 
 [03:14:40] John Hogue:  
-Very simple. We've weathered through the the extreme left of of the Johnson years, and we swung swung. Now we're swinging to to extreme right. What's basically happening is this is a symptom of the collective anger in the world, and people made a very angry collective vote, and the problem with anger is not- I'm not saying I'm for or against it. I'm just simply stating the suchness of anger is that it often, when a gesture is done in anger, it tends to polarize rather than unite.
+Very simple. We've weathered through the extreme left of the Johnson years, and we swung swung. Now we're swinging to extreme right. What's basically happening is this is a symptom of the collective anger in the world, and people made a very angry collective vote, and the problem with anger is not- I'm not saying I'm for or against it. I'm just simply stating the suchness of anger is that it often, when a gesture is done in anger, it tends to polarize rather than unite.
 
 The- the thing that I see is that the there's a very great opportunity for American politicians in the next two years. I think the message, as far as I would look at it as a prophetic scholar, is American people want it to work, so they want people to find consensus and bipartisanship in the general sense. And I, when I felt that I was kind of vindicated by the recent poll, over 62% of people want the government to work. They don't want it to be seen as a pro-Republican right-wing idea. They just want the Congress and the President to work together to make the government work. And-
 
@@ -1488,13 +1488,13 @@ Okay, the Millennium Book of Prophecy. For this book, it is 1-800-331-3761. And 
 And you told me which which of the books is it? The first one that's selling, you said, just like crazy.
 
 [03:17:30] John Hogue:  
-Well, this is actually happening with both books. It's like the the poor printers can't keep up with it. They- as soon as they get into the bookstores, they go. So, if you don't find it in your bookstore, the other thing you do is just just order- have them. They're on the computers.
+Well, this is actually happening with both books. It's like the poor printers can't keep up with it. They- as soon as they get into the bookstores, they go. So, if you don't find it in your bookstore, the other thing you do is just just order- have them. They're on the computers.
 
 [03:17:46] Art Bell:  
 You can go down to B- B. Dalton, or whatever, and or-
 
 [03:17:49] John Hogue:  
-Any any bookstore that has a computer access to to any warehouse of books, and and you can back order them. They're- you know they're rushing as fast as they can to keep them in print, to- in the bookstores, that is. But if you follow the 1-800 number, you're sure to get one on order.
+Any any bookstore that has a computer access to any warehouse of books, and and you can back order them. They're- you know they're rushing as fast as they can to keep them in print, to- in the bookstores, that is. But if you follow the 1-800 number, you're sure to get one on order.
 
 [03:18:10] Art Bell:  
 All right, good. You have not seen the television program you're going to be on this Friday, correct?
@@ -1515,7 +1515,7 @@ Well, it is, yes.
 And the difficulty is that in the last Ancient Prophecies I did, I was filmed for several hours talking about things, and I, like on this show, I-
 
 [03:18:52] Art Bell:  
-And I, I, I'm sure you-
+And I'm sure you-
 
 [03:18:53] John Hogue:  
 Try to do, I, I do the half-empty or half-full device.
@@ -1526,7 +1526,7 @@ Yeah, I'm sure you thought, 'God, I got a lot of really great stuff in.'
 [03:19:00] John Hogue:  
 And mostly because of time constraints and the theme, it was almost all the pessimistic prophecies.
 
-So I want to warn everybody that I think ought to watch it, but don't be too surprised if you only hear mostly all my negative points of view about things. Just understand that everything I say that's negative on that show, I've also countered with a positive alternative, and I am lobbying very hard in Ancient Prophecies four and five that'll come out next year to to have them finally get- exhaust the negative doomsday and look at what I like to call as Bloomsday.
+So I want to warn everybody that I think ought to watch it, but don't be too surprised if you only hear mostly all my negative points of view about things. Just understand that everything I say that's negative on that show, I've also countered with a positive alternative, and I am lobbying very hard in Ancient Prophecies four and five that'll come out next year to have them finally get- exhaust the negative doomsday and look at what I like to call as Bloomsday.
 
 [03:19:32] Art Bell:  
 You understand why they're doing what they're doing, of course.
@@ -1538,7 +1538,7 @@ Oh yeah, the problem with television. I mean, I understand the nature of the bea
 Yes.
 
 [03:19:41] John Hogue:  
-And and but the show is doing very well. It's creating a lot of interest. It's almost becoming a miniseries when it was only supposed to be just a one-time deal. I'm hopeful, and I want to help them as much as I can to to really fill all the dimensions of the prophetic situation of the genre.
+And and but the show is doing very well. It's creating a lot of interest. It's almost becoming a miniseries when it was only supposed to be just a one-time deal. I'm hopeful, and I want to help them as much as I can to really fill all the dimensions of the prophetic situation of the genre.
 
 [03:20:02] Art Bell:  
 Well, maybe they'll make, John, a slow transition, a- dropping a little bit in here and a little bit in there, and they will decide, 'My goodness, this seems to sell too.'
@@ -1598,7 +1598,7 @@ It sure is.
 [03:31:38] John Hogue:  
 And right now we're having quite a leaden sky. With, as Tom Robbins, who's expatriate of the South, who lived up here, says, it's thousands of little water guppies battering themselves against window panes. A lot of rain up here.
 
-But to answer your question, there's a lot of UFO activity up here. I mean, this is the area where the term flying saucer was created. I often joke to my friends that it must be because of of our Space Needle looking like a flying saucer on a stand. You know, like saying, "Welcome, folks." 
+But to answer your question, there's a lot of UFO activity up here. I mean, this is the area where the term flying saucer was created. I often joke to my friends that it must be because of our Space Needle looking like a flying saucer on a stand. You know, like saying, "Welcome, folks." 
 
 But just kidding aside, the doorway to the Pacific Rim is going to be Seattle. I think it's very significant that APEC was held here.
 
@@ -1615,7 +1615,7 @@ You don't anticipate it becoming even closer yet, do you?
 Well, well, yes, well, I- it's ambiguous. It's a little ambiguous. Now, maybe it's ambiguous because I live here. That's my prophetic bias. But I, my feeling is more towards the. If there's seismic activity, it's in relationship to Rainier or one of the big volcanoes up here having an episode, I would be more concerned if I lived in Tacoma.
 
 [03:33:09] Art Bell:  
-I don't suppose you would consider that to be the great final honor, that is to say, a a prophet's final moment going up in his own prophecy.
+I don't suppose you would consider that to be the great final honor, that is to say, a prophet's final moment going up in his own prophecy.
 
 [03:33:21] John Hogue:  
 Well, it would serve me right. It would, it would be the final honor to my prejudice, and would no doubt if that were to happen to me, and would no doubt grant the wish of a number of callers this morning as well. I always feel like I make a million friends and a million enemies in every show.
@@ -1687,7 +1687,7 @@ What does the prophet's role in society play?
 Okay, well that's a little better. I was going to say your questions are very consistent. Why prophecy, John?
 
 [03:35:00] John Hogue:  
-Well, there's two ways to use prophecy: either to obsess on tomorrow and kind of avoid the the ability to respond, the responsibility of today, or to use prophecy like you use science fiction, like you use futurology, or any other speculative look at tomorrow as a reflection of where you're going today.
+Well, there's two ways to use prophecy: either to obsess on tomorrow and kind of avoid the ability to respond, the responsibility of today, or to use prophecy like you use science fiction, like you use futurology, or any other speculative look at tomorrow as a reflection of where you're going today.
 
 [03:35:19] Art Bell:  
 That's a good answer. On the first-time caller line, you're on the air with John Hogue. Hi. Hello there.
@@ -1702,7 +1702,7 @@ Yes, sir. You're on the air.
 I was wondering, what about what Lindsey Williams said the other day about the diseases taking over the inner cities?
 
 [03:35:37] Art Bell:  
-Yes. All right. That that actually is a good road to go down. John, diseases. We had Lindsey Williams on. He was talking about a lot of diseases, and indeed, AIDS, not just AIDS, lots of other diseases. The CDC making predictions of diseases we've never seen before. Penicillin now not so effective against diseases or
+Yes. All right. That actually is a good road to go down. John, diseases. We had Lindsey Williams on. He was talking about a lot of diseases, and indeed, AIDS, not just AIDS, lots of other diseases. The CDC making predictions of diseases we've never seen before. Penicillin now not so effective against diseases or
 
 [03:36:00] John Hogue:  
 Antibiotics?
@@ -1796,7 +1796,7 @@ Well, as, as-
 So did Buddha. So did Muhammad. So did Krishna.
 
 [03:42:10] Caller 17 (Mike):  
-Well, the the devil is a liar, and he takes many forms.
+Well, the devil is a liar, and he takes many forms.
 
 [03:42:14] John Hogue:  
 Well, how convenient!
@@ -1835,7 +1835,7 @@ Yes, I'd like to say accolades to you and your guest, John, for mentioning the s
 Well, I've always believed it. It sounds like John has too, and it sounds like it's center in most prophecy. So-
 
 [03:43:32] Caller 18:  
-I believe that, speaking of civilization, whether we can preserve it or bury it, I believe that the the fulcrum here, the the centerpiece, if you will, that will determine our survival, will be whether or not we can bring the population under control. And I feel that if we can't, perhaps the damage is irreparable already. But on the hope that we can, I would say fine. But the way things are headed now, given the global population count, I do not see too much hope for the 21st century. Personal viewpoint.
+I believe that, speaking of civilization, whether we can preserve it or bury it, I believe that the fulcrum here, the centerpiece, if you will, that will determine our survival, will be whether or not we can bring the population under control. And I feel that if we can't, perhaps the damage is irreparable already. But on the hope that we can, I would say fine. But the way things are headed now, given the global population count, I do not see too much hope for the 21st century. Personal viewpoint.
 
 [03:44:05] Art Bell:  
 Well, I share it. But we've got an eternal optimist here, John Hogue, and you really are an eternal optimist now, aren't you?

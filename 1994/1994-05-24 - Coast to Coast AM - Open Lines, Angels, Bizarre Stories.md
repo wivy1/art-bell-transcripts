@@ -73,7 +73,7 @@ Yeah, I know.
 And then they don't do very much time, so if we give them the death penalty, then it's over.
 
 [00:21:46] Art Bell:  
-Well, I don't think we would ever release them, but I, I too can imagine release the the New York Four or else kind of deal.
+Well, I don't think we would ever release them, but I, I too can imagine release the New York Four or else kind of deal.
 
 [00:21:54] Caller 1:  
 Now, on the national ID card, I would be for that, and I don't consider that the mark of the beast. But if they ever want to put something on my right hand or my forehead, I would draw the line at that. I would say no, and I would take up a gun and shoot the first person that tried.
@@ -456,7 +456,7 @@ I'm afraid there's several radios on.
 Several.
 
 [00:36:21] Caller 5:  
-Several. But anyway, the natural, the natural result of fear. So the question is, is it a hallucination, a fantasy, a hope, et cetera?
+Several. But anyway, the natural result of fear. So the question is, is it a hallucination, a fantasy, a hope, et cetera?
 
 [00:36:32] Art Bell:  
 That's right.
@@ -799,7 +799,7 @@ I see.
 I said I don't do that. That's illegal, and for all I know, it's a federal offense. But and then she says, "Well, I got some stuff I want to sell, some movies." Okay, so I said, "Fine, I'll buy you movies." I got to go. okay? So I said, you know, put them. In other words, to make a long story short, she ripped me off, okay? Now I found out that she's the one for sure with proof that she ripped me off.
 
 [00:59:03] Art Bell:  
-Well, let me let me say this to you: Why would you buy anything from anybody who had first?
+Well, let me say this to you: Why would you buy anything from anybody who had first?
 
 [00:59:10] Caller 9:  
 Oh, she said she was.
@@ -878,7 +878,7 @@ Yes.
 Oh, okay. I wanted to make a comment on one of the cigarettes. Don't worry about the two dollar tax because this is going to be a boon for the black market. They can go to all the Indian reservations and other places and just get them for tax free. So I'm sure they'll deliver some to you.
 
 [01:04:44] Art Bell:  
-Well, maybe, but you know, if they if they do this, I'm sure they're going to have to figure a way to stop the black market from the reservations, aren't they?
+Well, maybe, but you know, if they do this, I'm sure they're going to have to figure a way to stop the black market from the reservations, aren't they?
 
 [01:04:52] Caller 10 (Marie):  
 Yeah, well, they're not doing it so far. But another comment I wanted to make on the one about the military.
@@ -942,7 +942,7 @@ Oh.
 But anyway, what I was going to get at, we seem to have a problem in the U.S. We got too many people on the right like yourself, too many people on the left like myself, who don't want to come to a happy medium, come to the middle. Unfortunately, I voted for Mr. Clinton, and I am a Democrat, and I'm a liberal, and I haven't been real happy with everything he's done so far.
 
 [01:07:13] Art Bell:  
-Are you Are you disappointed?
+Are you disappointed?
 
 [01:07:16] Caller 11:  
 I on a lot of the things he's done, yes. I think he's going to make a disastrous mistake in Haiti.
@@ -1017,7 +1017,7 @@ Yeah, the one caller that talked about de-evolution. Yeah.
 I actually, I was the guy I think who brought it up. Are you? Or in other words, are we devolving? Yeah.
 
 [01:09:59] Caller 12 (Bryce):  
-Yeah, I think we are. I think I think all the major religions, if you study religion at all, teach that you know Hinduism talks about the Kali Yuga. We're in the dark age right now. Christianity talks about you know the end end of the world. You know, as far as the
+Yeah, I think we are. I think all the major religions, if you study religion at all, teach that you know Hinduism talks about the Kali Yuga. We're in the dark age right now. Christianity talks about you know the end end of the world. You know, as far as the
 
 [01:10:19] Art Bell:  
 Yes,
@@ -1053,7 +1053,7 @@ Well, all this talk about, you know, beings from other planets and yes, and all 
 Right.
 
 [01:12:12] Caller 12 (Bryce):  
-See, I think I think that human life is a gift. I think it's a miracle. And all the religions all agree on this one thing that the human being is above the angels and above any spiritual beings, and is equal to God as far as within us there's something that's so equal to God, or remarkable, or a spark of God that is so incredible that I don't I don't I don't believe all that stuff. You know, it's just I I think we've we've been given something and that that is you know fantastic. You know.
+See, I think that human life is a gift. I think it's a miracle. And all the religions all agree on this one thing that the human being is above the angels and above any spiritual beings, and is equal to God as far as within us there's something that's so equal to God, or remarkable, or a spark of God that is so incredible that I don't I don't I don't believe all that stuff. You know, it's just I I think we've we've been given something and that that is you know fantastic. You know.
 
 [01:12:51] Art Bell:  
 Well, I don't necessarily believe it nor disbelieve it. I'm trying to figure out what the real truth is. I appreciate your call, though. I've got to run. Okay, all right. Take care. I'm just I'm trying to figure it all out, and so many of us are. And I don't see how anybody can come to any firm conclusions, one way or the other. I mean, either absolutely yes or absolutely no. How can you do that without absolute proof? I can't. On the wild card line, you're on the air. Hello.
@@ -1140,7 +1140,7 @@ And I hadn't heard anybody comment about it.
 Well, that's because it hasn't happened yet. Yes, we've been aware of the ongoing dialogue and the fact that he was probably going to have to plead guilty to at least one felony and all the rest of it, but it has still not happened.
 
 [01:16:27] Caller 14:  
-Uh huh. Okay. And on Angels, I have a story. I know you're not going to believe, but it is true. About eight months before George Bush went to got out of office, he was visited by an angel, and my pastor had talked about across the pulpit after our church affiliation had their general conference. And the first time George Bush saw the angel, he didn't know who it was, and I guess he just kind of thought he was dreaming. He went back to sleep, and then I don't know how long had passed, but the angel had woke him up again, and he asked him who he was, and he he told him that he had a message from him to him, and that he was an angel and everything, and he told him not to interfere with any plans having to do with Israel going back, you know, just and he immediately got on the phone with our with our superintendent of our church affiliation because at that time he was besides Billy Graham was the second spiritual advisor for George Bush.
+Uh huh. Okay. And on Angels, I have a story. I know you're not going to believe, but it is true. About eight months before George Bush went to got out of office, he was visited by an angel, and my pastor had talked about across the pulpit after our church affiliation had their general conference. And the first time George Bush saw the angel, he didn't know who it was, and I guess he just kind of thought he was dreaming. He went back to sleep, and then I don't know how long had passed, but the angel had woke him up again, and he asked him who he was, and he he told him that he had a message from him to him, and that he was an angel and everything, and he told him not to interfere with any plans having to do with Israel going back, you know, just and he immediately got on the phone with our superintendent of our church affiliation because at that time he was besides Billy Graham was the second spiritual advisor for George Bush.
 
 [01:18:11] Art Bell:  
 Who did George Bush reportedly tell all this to?
@@ -1179,7 +1179,7 @@ Yes, I have.
 Yeah, that is some seriously scary stuff.
 
 [01:19:15] Art Bell:  
-I know it, and so is where our economy is headed. Can you imagine having to shell out $400 billion? In other words, all of our tax money for for the debt.
+I know it, and so is where our economy is headed. Can you imagine having to shell out $400 billion? In other words, all of our tax money for the debt.
 
 [01:19:27] Caller 15:  
 Yeah, I'm going to pick up that Figgie deal. I urge all your listeners to do the same. Something's going to happen soon.
@@ -1362,7 +1362,7 @@ Right alongside yours, I'm sure.
 Yes.
 
 [01:33:36] Caller 17 (Greg):  
-I can enlighten you a little bit on on the lecture he's going to be giving on the moon.
+I can enlighten you a little bit on the lecture he's going to be giving on the moon.
 
 [01:33:43] Art Bell:  
 All right.
@@ -1380,7 +1380,7 @@ Okay. What he was talking about was a crystalline building.
 Right.
 
 [01:33:53] Caller 17 (Greg):  
-That reaches seven miles into the into the sky.
+That reaches seven miles into the sky.
 
 [01:33:58] Art Bell:  
 Right.
@@ -1388,13 +1388,13 @@ Right.
 I believe that he's come up with this based on calculations with regard to reflectivity of some object, rather than a good clear picture of a big old seven mile high crystal building. Is that correct?
 
 [01:34:13] Caller 17 (Greg):  
-Well, no, I I take it more he's got photographic proof. He was stating that anybody with the old NASA photos, the ones that they were releasing all over the place like crazy during the the moon explorations,
+Well, no, I I take it more he's got photographic proof. He was stating that anybody with the old NASA photos, the ones that they were releasing all over the place like crazy during the moon explorations,
 
 [01:34:27] Art Bell:  
 Yes,
 
 [01:34:28] Caller 17 (Greg):  
-With the the Apollos and whatnot,
+With the Apollos and whatnot,
 
 [01:34:31] Art Bell:  
 Yes,
@@ -1406,7 +1406,7 @@ He was saying with a home computer where you can enhance the picture, you would 
 Clementine pictures.
 
 [01:34:43] Caller 17 (Greg):  
-Well, not only that. What really led him to searching for for something on the moon was what he found on Mars. I didn't quite understand the correlation, but this is what he said: the figures that he was using. You know how the distance between a city and a face, I think, it equaled pi.
+Well, not only that. What really led him to searching for something on the moon was what he found on Mars. I didn't quite understand the correlation, but this is what he said: the figures that he was using. You know how the distance between a city and a face, I think, it equaled pi.
 
 [01:34:59] Art Bell:  
 Yes, that's correct. A lot of the what he calls new, he applies a new kind of math to it.
@@ -1478,7 +1478,7 @@ Well, I'm sure there is.
 And I'm thinking that we're not going to do anything about Haiti because that's big money coming into America, and that's a lot of money for a lot of politicians.
 
 [01:37:14] Art Bell:  
-Well, I guess I guess I disagree with you, and if that were the case, then we would not have done anything about Panama, you know, based on the same reasoning.
+Well, I guess I disagree with you, and if that were the case, then we would not have done anything about Panama, you know, based on the same reasoning.
 
 [01:37:24] Caller 18 (Bob):  
 Well, Noriega was into drugs.
@@ -1595,7 +1595,7 @@ Well, put them on a list to be watched again, I don't think it's unreasonable. I
 How can they do that?
 
 [01:42:06] Art Bell:  
-Well, I don't know. By posting somebody there to watch. I don't. I really don't know. I just, you know, from the way the story first came to me and the and the reality of the story, there's about a hundred miles of difference.
+Well, I don't know. By posting somebody there to watch. I don't. I really don't know. I just, you know, from the way the story first came to me and the reality of the story, there's about a hundred miles of difference.
 
 [01:42:16] Caller 20 (Craig):  
 Well, yes, yes.
@@ -1604,7 +1604,7 @@ Well, yes, yes.
 And I said clearly on the air last hour, some of you would not have heard it, that to me that would have been way over the line, way over the line. But this is not.
 
 [01:42:27] Caller 20 (Craig):  
-Well, I agree. You know, that when I first heard the the second follow up fact, I said, "Well, yeah, that sounds reasonable." Now, as I started thinking to myself,
+Well, I agree. You know, that when I first heard the second follow up fact, I said, "Well, yeah, that sounds reasonable." Now, as I started thinking to myself,
 
 [01:42:36] Art Bell:  
 Right, sir, I've got to go. We're out of time. We'll be back.
@@ -1684,19 +1684,19 @@ Yeah. So that that's what I would define a new temper.
 I I'm also no single thing. There are some I suppose not quite liberal but leaning toward liberal aspects to me at times. And economically, I'm quite conservative. I guess even politically, I'm fairly conservative, but but not far right wing by a long shot.
 
 [01:45:43] Caller 21 (Tony):  
-Well, you know, I agreed with what you were saying with regard to Haiti, I mean it's something that this other person would call globalonia. But the fact that we're going to embargo the Dominican Republic, I think, is only going to hasten the the ultimate you know climax of things. I mean, the way that things are probably going to turn out anyway.
+Well, you know, I agreed with what you were saying with regard to Haiti, I mean it's something that this other person would call globalonia. But the fact that we're going to embargo the Dominican Republic, I think, is only going to hasten the ultimate you know climax of things. I mean, the way that things are probably going to turn out anyway.
 
 [01:46:01] Art Bell:  
 Yeah, that's I think that's really stupid. We're going to just ruin another economy that's teetering anyway. If we're going to do this, and we might as well do it. And if we're going to do it, we ought to do it with enough force to do it without getting a lot of people hurt and get it done quickly. Having said that, I'm not in favor of doing it.
 
 [01:46:17] Caller 21 (Tony):  
-Right. Exactly. Exactly. I I am not in favor of it either. But the thing is, is if it's got to be done, then just do it, you know, and get it done and do it right instead of instead of just postponing the inevitable. I mean, but but that's not to say that we should do it. I mean, that's just a different question.
+Right. Exactly. Exactly. I I am not in favor of it either. But the thing is, is if it's got to be done, then just do it, you know, and get it done and do it right instead of just postponing the inevitable. I mean, but but that's not to say that we should do it. I mean, that's just a different question.
 
 [01:46:34] Art Bell:  
 It is.
 
 [01:46:35] Caller 21 (Tony):  
-It is. It is. And and you know, as far as government goes, I think that we need to support our country because it is our country. At the same time, it is our it is our right, if you want to call it a birthright, it may be an inalienable right to criticize it because government is a necessary evil, and we need to limit it. You know, that's our duty as citizens is to limit our government.
+It is. It is. And and you know, as far as government goes, I think that we need to support our country because it is our country. At the same time, it is our right, if you want to call it a birthright, it may be an inalienable right to criticize it because government is a necessary evil, and we need to limit it. You know, that's our duty as citizens is to limit our government.
 
 [01:46:56] Art Bell:  
 I agree. I agree again.
@@ -1726,7 +1726,7 @@ First of all, if you any guy that agrees with everything you say is not a new De
 Ah, in your ear, Charlie.
 
 [01:47:34] Caller 22 (Charlie Liberal):  
-Democrats support the the middle class and social and social involvement of the government. Republicans don't because they're selfish. And if you you know, I mean, obviously this guy's a right winger trying to pretend to be a Democrat.
+Democrats support the middle class and social involvement of the government. Republicans don't because they're selfish. And if you you know, I mean, obviously this guy's a right winger trying to pretend to be a Democrat.
 
 [01:47:46] Art Bell:  
 I'm not I'm not Charlie Charlie I'm not selfish.
@@ -1762,7 +1762,7 @@ But I honestly don't believe that it's gone far enough, which is what the proble
 Well, isn't that like saying the end justifies the means, Charlie?
 
 [01:49:09] Caller 22 (Charlie Liberal):  
-In that situation, yes, these people don't have freedom anyway. You can't go if you're afraid to go outside your house at six o'clock in the in the evening, and you're you're basically a prisoner in your own home. You don't have freedom to begin with.
+In that situation, yes, these people don't have freedom anyway. You can't go if you're afraid to go outside your house at six o'clock in the evening, and you're you're basically a prisoner in your own home. You don't have freedom to begin with.
 
 [01:49:22] Art Bell:  
 Gee, no, Charlie. I'm curious. Why would you say the end justifies the means here? But when you look at something like support of the contras and anti-communist activity, Then all of a sudden, why the end does not justify the means? Because the means, because the means is anti-communist.
@@ -1780,7 +1780,7 @@ I believe that it should be national, to tell you the truth. But again, we proba
 You mean conversations with the guy who sounds just like Bill Clinton?
 
 [01:50:22] Caller 22 (Charlie Liberal):  
-Yeah, right. But any anyway, let me just let me just say that, and it's kind of familiar because you know I I can't recall this, but there was some other extreme lady who came out with some tapes, selling them for twenty bucks. So, but I can't remember her name right now because it was Thomas or Thompson or something. But anyway, she I think she said something very interesting. She said that Bill Clinton would not sexually harass any female, and I have to I think Gennifer Flowers would know that better than anyone. But there is a rumor out that Jennifer.
+Yeah, right. But any anyway, let me just say that, and it's kind of familiar because you know I I can't recall this, but there was some other extreme lady who came out with some tapes, selling them for twenty bucks. So, but I can't remember her name right now because it was Thomas or Thompson or something. But anyway, she I think she said something very interesting. She said that Bill Clinton would not sexually harass any female, and I have to I think Gennifer Flowers would know that better than anyone. But there is a rumor out that Jennifer.
 
 [01:50:53] Art Bell:  
 Oh well, then you mean that you buy into all Jennifer Flowers' story then?
@@ -1828,7 +1828,7 @@ Okay. Well, you already have a copy of it, then. I was going.
 I do. Yes.
 
 [01:52:19] Caller 23:  
-Yeah. You've mentioned a bulletin board system on on your program, but I never seem to catch the phone number.
+Yeah. You've mentioned a bulletin board system on your program, but I never seem to catch the phone number.
 
 [01:52:25] Art Bell:  
 All right. I I will give it to you.
@@ -2060,13 +2060,13 @@ It sounds very interesting. Well, I'll definitely be listening. I never miss Dre
 Good.
 
 [01:58:12] Caller 25 (Ron):  
-And I would like to compliment you. I am a first time caller. You are very patient with your with your people, and it's that's one of your big selling points. I think on your show is your personality. You're one of those kind of guys that nobody couldn't like.
+And I would like to compliment you. I am a first time caller. You are very patient with your people, and it's that's one of your big selling points. I think on your show is your personality. You're one of those kind of guys that nobody couldn't like.
 
 [01:58:26] Art Bell:  
 Well, I hope that's true, but but but believe me, it is not true. Well, you should see really you should see some of the letters I get.
 
 [01:58:34] Caller 25 (Ron):  
-Yeah, I can I can believe it. I guess
+Yeah, I can believe it. I guess
 
 [01:58:36] Art Bell:  
 I I read them and I say to myself nobody could be that bad.
@@ -2084,10 +2084,10 @@ Because I don't agree with absolutely everything you say,
 Right?
 
 [01:59:03] Caller 25 (Ron):  
-But a lot of it. But I wanted to comment on that program on Dateline NBC tonight. I've read a lot of these type of books and listened to a lot of different Laura Lee show and your show and Dreamland et cetera, and heard a lot of different you know discussions on this. It was it was very good. I thought it was well done. Patty Duke was a great host for that. She you know she brought a level of sincerity across. One thing that upsets me though is it seems so unfair. Now doesn't it seem to you a little bit that God is a little bit politically incorrect?
+But a lot of it. But I wanted to comment on that program on Dateline NBC tonight. I've read a lot of these type of books and listened to a lot of different Laura Lee show and your show and Dreamland et cetera, and heard a lot of different you know discussions on this. It was very good. I thought it was well done. Patty Duke was a great host for that. She you know she brought a level of sincerity across. One thing that upsets me though is it seems so unfair. Now doesn't it seem to you a little bit that God is a little bit politically incorrect?
 
 [01:59:30] Art Bell:  
-In in what sense?
+In what sense?
 
 [01:59:31] Caller 25 (Ron):  
 In the sense that you know, all right now here I'm not trying to look I'm not trying to get any self pity here, but I'll tell you a little bit about myself. I had a car accident 18 years ago when I was in high school. It left me paralyzed from the waist down. Right I have since spent my entire life and every every penny I've ever earned searching for a healing. Okay, trying to get my legs back.
@@ -2155,7 +2155,7 @@ All right, I've got to run, but I really appreciate your call. Thank you.
 Thanks for your time, Mark.
 
 [02:01:58] Art Bell:  
-Right, it was a good call, and what to say to that man? I know what a lot of people, religious types, would say. They'd say, " Oh, but you're looking in all the wrong places." That's what they'd say. But you see, I'd be doing just exactly what that man is doing. I'd be fighting to get my legs back, going everywhere, talking to everybody, following whatever story I could up, and doing you know, fighting right to the end. So you may have comment on on what he said. Very interesting. I would follow many of the same roads, despite warnings and pleadings from those who would counsel otherwise.
+Right, it was a good call, and what to say to that man? I know what a lot of people, religious types, would say. They'd say, " Oh, but you're looking in all the wrong places." That's what they'd say. But you see, I'd be doing just exactly what that man is doing. I'd be fighting to get my legs back, going everywhere, talking to everybody, following whatever story I could up, and doing you know, fighting right to the end. So you may have comment on what he said. Very interesting. I would follow many of the same roads, despite warnings and pleadings from those who would counsel otherwise.
 
 On the toll-free line, you're on the air. Hello.
 
@@ -2242,7 +2242,7 @@ And I've experienced many times the same thing. You call an answering service ab
 
 Besides, I like operators. I talk to operators, long distance operators especially. You ever try to engage an operator in conversation? They're not supposed to, but they do. And I have the sense they're thankful for it. That's right. Somebody treating them as a human being. B-E-A-N. Maggie, human being.
 
-And then this: "Dear Mr. Bell, I have a bit of a problem with this thing concerning Denny's restaurants. Is the Denny's Corporation supposed to sit idly by and allow a certain part of our society that wishes to eat their meal and leave without paying for it to do so? I don't think it's unreasonable for them to request that people that appear as though they may belong to this category pay prior to receiving their meal, it'd be a little inconvenient. But if one has no dishonest intentions, why would they mind? After all, is it not a business? It's not a soup kitchen." Greg Smith, Merced, KYOS. Merced. Yes, I understand that too. But something that might start out for that reason quickly is obviously picked up and used for discriminatory purposes. And I don't think you could make the case, Greg, that half a dozen well-dressed, in fact, impeccably dressed, black Secret Service dudes would fall into the class that would have to prepay, or should be insulted by sitting there while others are served again and again and again. So, if it began that way, Greg, I think that it perhaps was did not continue that way and was used by many for the the wrong reasons for prejudice, in other words.
+And then this: "Dear Mr. Bell, I have a bit of a problem with this thing concerning Denny's restaurants. Is the Denny's Corporation supposed to sit idly by and allow a certain part of our society that wishes to eat their meal and leave without paying for it to do so? I don't think it's unreasonable for them to request that people that appear as though they may belong to this category pay prior to receiving their meal, it'd be a little inconvenient. But if one has no dishonest intentions, why would they mind? After all, is it not a business? It's not a soup kitchen." Greg Smith, Merced, KYOS. Merced. Yes, I understand that too. But something that might start out for that reason quickly is obviously picked up and used for discriminatory purposes. And I don't think you could make the case, Greg, that half a dozen well-dressed, in fact, impeccably dressed, black Secret Service dudes would fall into the class that would have to prepay, or should be insulted by sitting there while others are served again and again and again. So, if it began that way, Greg, I think that it perhaps was did not continue that way and was used by many for the wrong reasons for prejudice, in other words.
 
 [02:12:04] Art Bell:  
 So there you have that.
@@ -2365,7 +2365,7 @@ Yeah. Hi. Good morning, Alaska here. K N I.
 Yes, sir.
 
 [02:17:51] Caller 28:  
-Yeah. I wanted to comment on the Denny's, the Denny's thing. First of all, the discrimination. Yes. I think, I think maybe Denny's maybe now will straighten up their act and treat people a little bit more equally. It doesn't matter what color you are. Everybody should be treated the same when you walk in.
+Yeah. I wanted to comment on the Denny's thing. First of all, the discrimination. Yes. I think maybe Denny's maybe now will straighten up their act and treat people a little bit more equally. It doesn't matter what color you are. Everybody should be treated the same when you walk in.
 
 [02:18:07] Art Bell:  
 I think so. Yes. I mean, there there might be some conditions under which you would reach a judgment about somebody based on old raggedy clothes and the street look and all the rest of it. You might ask them to pay first, no matter what their color. But a policy that allows that is too easily twisted into one that discriminates.
@@ -2377,7 +2377,7 @@ That's very true. And if you have that problem, then maybe you should shut your 
 Yeah, basically, I agree with that.
 
 [02:18:37] Caller 28:  
-And also on the Denny's thing, I think that that the only way you really can talk to companies like this is to hit them in the pocket, and because the only thing they really look at is the the bottom line or the the profit, and if you hit them there, then that's that's what they recognize. I wanted to ask you, how does it feel to be a new Democrat?
+And also on the Denny's thing, I think that that the only way you really can talk to companies like this is to hit them in the pocket, and because the only thing they really look at is the bottom line or the profit, and if you hit them there, then that's that's what they recognize. I wanted to ask you, how does it feel to be a new Democrat?
 
 [02:18:59] Art Bell:  
 Well, I I don't concede that our agreement in those areas makes me one. I I rather would like to believe it makes him a conservative.
@@ -2461,7 +2461,7 @@ You had a call from somebody this evening that agreed with you on most everythin
 Yes, that's correct.
 
 [02:22:04] Caller 29 (Leonard):  
-The trouble is, this healthcare thing is it's wanted and it's wishful thinking. They it's what they dream it is, and it isn't what it is at all. It's like a a wolf in sheep's clothing. They see the the sheep's clothing, but they don't see the wolf.
+The trouble is, this healthcare thing is it's wanted and it's wishful thinking. They it's what they dream it is, and it isn't what it is at all. It's like a wolf in sheep's clothing. They see the sheep's clothing, but they don't see the wolf.
 
 [02:22:21] Art Bell:  
 That's right.
@@ -2479,7 +2479,7 @@ Well, it's one you should read. It's a wonderful story about a utopia that came 
 I share that view, basically. That's right.
 
 [02:22:58] Caller 29 (Leonard):  
-This healthcare plan is the the reason for it is the abolition of private property. It's the power to destroy, and the the excuse for it is the healthcare plan. Healthcare would be fine, but the the power to destroy us with this thing is is that there's an attorney that's gone through that healthcare program with fine tooth comb, and you ought to see what he's dug out of it.
+This healthcare plan is the reason for it is the abolition of private property. It's the power to destroy, and the the excuse for it is the healthcare plan. Healthcare would be fine, but the the power to destroy us with this thing is is that there's an attorney that's gone through that healthcare program with fine tooth comb, and you ought to see what he's dug out of it.
 
 [02:23:22] Art Bell:  
 I have.
@@ -2623,7 +2623,7 @@ During the Reagan years, for example.
 Yes, sir.
 
 [02:29:16] Art Bell:  
-Funding increase increased greatly to to help children, contrary to what people have said in the past. I mean, it actually increased. So.
+Funding increase increased greatly to help children, contrary to what people have said in the past. I mean, it actually increased. So.
 
 [02:29:27] Caller 30:  
 May I disagree with that very strongly?
@@ -2728,7 +2728,7 @@ We can't question that aspect of it.
 I I think that arguing about this one scene is not really productive. I think that the overall tape that she she had was devastating. I think that what happened at Waco was devastating, and I'm sorry. There's a great dispute about this one scene because.
 
 [02:33:19] Caller 31:  
-Right. Well, can I can I make a a suggestion for yourself and anybody else out there who is listening that has the tape? Is that I'm sure for you yourself, being in broadcasting as many years as you have, you probably know somebody who works at a TV station or a production facility, and if there's anybody out there who would like to call their local TV stations or whatever and see if they can go down and take a look at it for themselves, that might at least for themselves.
+Right. Well, can I make a suggestion for yourself and anybody else out there who is listening that has the tape? Is that I'm sure for you yourself, being in broadcasting as many years as you have, you probably know somebody who works at a TV station or a production facility, and if there's anybody out there who would like to call their local TV stations or whatever and see if they can go down and take a look at it for themselves, that might at least for themselves.
 
 [02:33:51] Art Bell:  
 I want to see this.
@@ -2775,7 +2775,7 @@ I was with some friends, and we were talking, and I turned to talk to one of my 
 But the only thing I want to relate to you about the about what happened was, is that the word love came up and it came up in the letter L and then there was like it was seemed like a thousand words between that and then the letter O and then the letter V and then the letter E and I was standing up straight with my arms stretched out like in the position of a cross and anyway I was changed after that I was a totally changed person.
 
 [02:36:16] Art Bell:  
-Were you were you high?
+Were you high?
 
 [02:36:18] Caller 32:  
 No, I wasn't high.
@@ -2932,7 +2932,7 @@ Yes. And. I think this is going to be a question of he's going to do the right t
 That's that's probably correct. Yes. Yeah. He's gonna it's going to be a bitter pill though, considering the criticisms he made of George Bush.
 
 [02:42:49] Caller 34 (Stan):  
-Well, that's still in keeping with his with his agenda. I mean, he did that. He criticized George Bush about his Haiti policy.
+Well, that's still in keeping with his agenda. I mean, he did that. He criticized George Bush about his Haiti policy.
 
 [02:42:57] Art Bell:  
 Oh yes.
@@ -2941,7 +2941,7 @@ Oh yes.
 He's developing a whole wonderful Haiti policy here.
 
 [02:43:01] Art Bell:  
-Yeah, they must have a policy. There is there is no retreat too great.
+Yeah, they must have a policy. There is no retreat too great.
 
 [02:43:06] Caller 34 (Stan):  
 All right, I waited for. Take me off the. I need to speak to you off the air. I'll hold until the. Yeah, I'll hold on my dime. It's very important.

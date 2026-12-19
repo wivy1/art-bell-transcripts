@@ -71,10 +71,10 @@ You felt her.
 [00:15:41] Caller 1 (Orisha):  
 And the room that she died in, which I am sitting in right now, was very, very cold always, except that one day my husband went down the hall and he- he's not a believer- and she touched him And he came back to me, and he says, "Somebody touched me." And I said, "It was Nellie. Don't get excited."
 
-And we used to get her mail at this house for about three years and every time that the the mail came for her, we would lay it on the table, and I would say, "Nellie, here's your mail." And I- it was for about five years she was in this house, and then she left. At- I just don't know how to explain it to anyone.
+And we used to get her mail at this house for about three years and every time that the mail came for her, we would lay it on the table, and I would say, "Nellie, here's your mail." And I- it was for about five years she was in this house, and then she left. At- I just don't know how to explain it to anyone.
 
 [00:16:41] Art Bell:  
-Well, you don't have to, ma'am. Thank you very much for the call. She left. In other words, you stopped sensing the presence. No, I understand that. You see, that that really is typical, and usually the areas haunted, if you want to call it haunting, and it really doesn't matter, does it? The areas that are affected by the presence of what seems to be left of that human spirit are frequently the areas that that that person was killed in, died in. It's really hard to understand.
+Well, you don't have to, ma'am. Thank you very much for the call. She left. In other words, you stopped sensing the presence. No, I understand that. You see, that really is typical, and usually the areas haunted, if you want to call it haunting, and it really doesn't matter, does it? The areas that are affected by the presence of what seems to be left of that human spirit are frequently the areas that that person was killed in, died in. It's really hard to understand.
 
 Another aspect of it that I've never understood, one mentioned in a couple of the stories I read you and the one she just told you, is the cooling of a room. I mean, just a downright chill, even to the degree that you can see your breath. It's not unusual to hear that. I don't understand exactly why it would be, but it does seem to trail with these stories.
 
@@ -144,7 +144,7 @@ But was-
 I don't know.
 
 [00:19:47] Art Bell:  
-Maybe, maybe, maybe it had been wandering the the aisles of large discount stores now for months with nobody ever asking a question like that. But I-
+Maybe, maybe, maybe it had been wandering the aisles of large discount stores now for months with nobody ever asking a question like that. But I-
 
 [00:19:59] Caller 2 (Andrea):  
 Oh my God! I remember calling up my friend, and he just didn't believe me, and oh.
@@ -187,7 +187,7 @@ And there was a time period after he died. Mom told the story to me and a lot of
 [00:22:33] Art Bell:  
 No, that makes sense, and it's - I'm sure the one thing that any spirit, thank you, anything, or anybody who has left this earth would want to be able to tell or assure the people who are left, and that is that they're all right, that it is all right, that they're not gone forever. In fact, we're all not gone forever. What I do find interesting is that the apparition appeared in solid form. Not too many of them do, and the one, by the way, actually a couple that appear in our current newsletter are - excuse me - are about to appear in the current newsletter. You've got to get hold of our newsletter. Incidentally, let me plug it while I'm at it.
 
-It's got the ghost photograph in it, and I may read you the the letter that is connected to that ghost photograph. It is very good. A lot of people have had comments on it, the one taken by the stonemason. Thank goodness we managed to get it into the newsletter, and I hounded them to be able to do that, and so it is in there.
+It's got the ghost photograph in it, and I may read you the letter that is connected to that ghost photograph. It is very good. A lot of people have had comments on it, the one taken by the stonemason. Thank goodness we managed to get it into the newsletter, and I hounded them to be able to do that, and so it is in there.
 
 If you'd like to order our newsletter called After Dark, the Art Bell newsletter, you can you can do so by picking up the telephone and calling right now or throughout the weekend. I might add, 1-800-917-4278. Now this is for people with Visa and Master Charge and such. To get the newsletter, it's only $29.95 for a year. It's 1-800-917-4278. On the toll-free line, you're on the air. Good morning.
 
@@ -198,7 +198,7 @@ So, it's Art Bell.
 Yes, it is. Turn your radio off for us, please.
 
 [00:24:15] Caller 4:  
-Okay. I have a story. A long time ago, when I was in my teens, I had a dream that I was walking down a road, and I looked to the left, and there was sheep and cattle and horses grazing, and it was beautiful pasture. And I kept walking on a little further, and there was like a real beautiful old Civil War-type-looking house, you know, that that type of an older house.
+Okay. I have a story. A long time ago, when I was in my teens, I had a dream that I was walking down a road, and I looked to the left, and there was sheep and cattle and horses grazing, and it was beautiful pasture. And I kept walking on a little further, and there was like a real beautiful old Civil War-type-looking house, you know, that type of an older house.
 
 [00:24:44] Art Bell:  
 Sure.
@@ -249,7 +249,7 @@ Right.
 We shut down the vehicle, and it fired right back up. And we never did return to the place, but it seems like that was a very strange situation.
 
 [00:28:18] Art Bell:  
-It was, and possibly, you know, what - what do you think your dream was then? Do you think that it was sort of a a foretelling of what occurred there?
+It was, and possibly, you know, what - what do you think your dream was then? Do you think that it was sort of a foretelling of what occurred there?
 
 [00:28:30] Caller 4:  
 We've analyzed it over the years. I'll speak for my cousin and not bother myself. But my cousin is a very, very, very, very high up in AT&T, and he's a very intelligent man. And we've sat and talked about this. And one proposal we came up with years ago that had something to do with the one thing we could come up with - you know - that the dream happened to me, but everything happened that way. The only thing we could come up with that we could all agree on that the maybe cause of it - it was what's going on in America economically today.
@@ -269,7 +269,7 @@ Okay. When my dad died, my mom started going into just - she just started deteri
 [00:29:44] Art Bell:  
 Thank you very much for the call from, I believe, the St. Louis area.
 
-Well, it does bring up though another topic, and that has to do with the feeling of a presence. Now, that much I can say, I have had. There have been a few times during my life when I have felt distinctly a presence, and I don't recall that it particularly scared me, but I was absolutely aware of it, and I'm sure that it may have happened. Well, I guess I shouldn't say I'm sure, but I would bet that it's happened to many of you. And you just you can feel human beings, much like animals, I believe, have an instinctual sense about them, as you can sense somebody's actual physical presence in a room. I believe that the sensitive among us can can feel the presence of other things and beings nearby. Does that make sense? It always has to me, and I don't think it's anything all that deep. I think it's just a purely instinctual thing that that human beings have and have always had. Some are able to feel it now and use it now. Many are not because of the noise of modern civilization. It tends to blot out these more obscure, but I believe, real feelings.
+Well, it does bring up though another topic, and that has to do with the feeling of a presence. Now, that much I can say, I have had. There have been a few times during my life when I have felt distinctly a presence, and I don't recall that it particularly scared me, but I was absolutely aware of it, and I'm sure that it may have happened. Well, I guess I shouldn't say I'm sure, but I would bet that it's happened to many of you. And you just you can feel human beings, much like animals, I believe, have an instinctual sense about them, as you can sense somebody's actual physical presence in a room. I believe that the sensitive among us can can feel the presence of other things and beings nearby. Does that make sense? It always has to me, and I don't think it's anything all that deep. I think it's just a purely instinctual thing that human beings have and have always had. Some are able to feel it now and use it now. Many are not because of the noise of modern civilization. It tends to blot out these more obscure, but I believe, real feelings.
 
 On the wild card line, you are on the air. Good morning.
 
@@ -432,7 +432,7 @@ A vortex.
 [00:39:24] Caller 7:  
 Yeah. It's like a vortex. You know, certain things come through. You know, it's like it's like a basically it's like a main doorway. You know, a main hallway. You find different things.
 
-Like one time, my mother, you know, like a seeing like a a little man crawling on her arm. She woke up.
+Like one time, my mother, you know, like a seeing like a little man crawling on her arm. She woke up.
 
 [00:39:44] Art Bell:  
 On her arm?
@@ -461,7 +461,7 @@ Yeah, left footprints on her arm.
 [00:40:10] Art Bell:  
 Wow. All right. Thank you very much for the call.
 
-Now, what was that? What would do that? Well, there are those who would suggest this woman was dreaming. She was asleep, and she had such a vivid dream that the power of her mind actually caused those that physical evidence that he just talked about footprints actually on her arm. But sometimes it's a little difficult to separate the the real occurrence from the one in our mind. Maybe there is not a difference. Maybe that which does occur in our mind is in fact real. Does that occur to you? The distinction between that which we dream and that which we experience while awake - it's really, when you examine it, a very, very small distinction.
+Now, what was that? What would do that? Well, there are those who would suggest this woman was dreaming. She was asleep, and she had such a vivid dream that the power of her mind actually caused those that physical evidence that he just talked about footprints actually on her arm. But sometimes it's a little difficult to separate the real occurrence from the one in our mind. Maybe there is not a difference. Maybe that which does occur in our mind is in fact real. Does that occur to you? The distinction between that which we dream and that which we experience while awake - it's really, when you examine it, a very, very small distinction.
 
 This is the Halloween weekend show from Ghost to Ghost A.M.
 
@@ -629,7 +629,7 @@ Well, my normal belief is simply that, you know, I'm sort of based on a rational
 So, in other words, you've always thought lights out- that's it, show's over.
 
 [00:53:56] Caller 10:  
-Well, yeah, in all probability, that that would be my general conviction.
+Well, yeah, in all probability, that would be my general conviction.
 
 [00:54:01] Art Bell:  
 All right, sir. Thank you very much for the call.
@@ -979,7 +979,7 @@ Then I, I found myself making a sign of the cross with my arm. This just big, gi
 And
 
 [01:10:25] Caller 14:  
-I, I, I just thought that whatever it was at that time had left, and then these geese, a quarter of a mile from the house, started squawking their heads off. And I, I thought to myself, well, did they hear Angel barking? Or you know, did they? I, I just kind of imagined that whatever this was flew over them. But that's the story.
+I just thought that whatever it was at that time had left, and then these geese, a quarter of a mile from the house, started squawking their heads off. And I, I thought to myself, well, did they hear Angel barking? Or you know, did they? I, I just kind of imagined that whatever this was flew over them. But that's the story.
 
 [01:10:45] Art Bell:  
 All right, sir, I, I thank you.
@@ -1609,7 +1609,7 @@ Hi, Art. This is Farrell. I'm calling from Columbia, Missouri.
 Yes, sir.
 
 [01:51:50] Caller 23 (Farrell):  
-When I was probably 15, this about your ghost story things, obviously. My parents built a brand-new, brand-new house in southeast Missouri, a town called Dexter, and it was a completely brand-new house, landscaping from the top to bottom. And after the house was built, we proceeded to do the landscaping, and as we were digging in the backyard for rose gardens and flower gardens and things of that nature, we kept digging up all these horseshoes and all these bits of pieces of machinery. My father asked some people in town, you know, exactly if they knew what the history of the area that we lived in was, and we discovered that the the home site that our house was built upon was previously an old farmhouse, circa 1890, 1900, something in that effect.
+When I was probably 15, this about your ghost story things, obviously. My parents built a brand-new, brand-new house in southeast Missouri, a town called Dexter, and it was a completely brand-new house, landscaping from the top to bottom. And after the house was built, we proceeded to do the landscaping, and as we were digging in the backyard for rose gardens and flower gardens and things of that nature, we kept digging up all these horseshoes and all these bits of pieces of machinery. My father asked some people in town, you know, exactly if they knew what the history of the area that we lived in was, and we discovered that the home site that our house was built upon was previously an old farmhouse, circa 1890, 1900, something in that effect.
 
 [01:52:45] Caller 23 (Farrell):  
 So one day we were back there helping my father dig some rose gardens, and I unearthed a piece of a- it actually was the handle of what appeared to be a teacup, and I didn't think much of it, so I threw it over to the side and I kept digging, and and I kept digging up all these different pieces. So eventually, I I discovered that I had a multitude of these pieces, so I put them all together and washed them off, and I virtually had an entire teacup, and I washed them off, glued them together, and it was a very fine piece of porcelain china, had a nice floral pattern, etc. So I took it in the house. I thought, well, this is kind of neat, you know, as kind of an artifact or- so to speak.
@@ -1771,7 +1771,7 @@ You mean the door opens?
 It makes a noise that I cannot get it to make, and the keys turn in the lock. The door itself does not move.
 
 [02:02:49] Art Bell:  
-I see. I couldn't handle that. I don't think I'd handle that well at all. Now, now maybe it is something you get used to, and you're about the second or third person I've talked to this morning who said, "Well, look, it's ongoing, and I'm used to it, and it doesn't bother me now." But I, I, I don't think I could be that way.
+I see. I couldn't handle that. I don't think I'd handle that well at all. Now, now maybe it is something you get used to, and you're about the second or third person I've talked to this morning who said, "Well, look, it's ongoing, and I'm used to it, and it doesn't bother me now." But I don't think I could be that way.
 
 [02:03:04] Caller 25 (Jillian):  
 But you see, she's given me the impression that as long as we don't harm her house, she means no harm to me. And she did protect us from- we had someone try and break in here, as I was trying to come in the front door one night, and she refused to let me get the door open until the people had gotten out of the back.
@@ -2880,7 +2880,7 @@ Good morning. Excuse me. This happened to me, or- when I was in Europe about ten
 
 And one year we were having a dinner. It was nearing the end of the season, the summer season when we were digging there, and we had a dinner, and all the students were there and stuff. And it was kind of a drizzly, semi-foggy night, and it was getting sort of late in the evening, and we were getting ready to go to bed, and my brother and I, because we were pretty young, we were under ten or so, and one of the girls that was a student digger went out on the porch, and she was out there for about five minutes, and she came back in, and I remember because we were just getting ready to go to bed, and she really looked just horribly scared and was like trembling and so forth, and she said that she had seen some kind of weird hippie guy across the road, just at the tree line, going south from again where we were staying, and it kind of freaked everybody out, but you know we thought, ‘Oh, it’s just some weird guy that wandered up from- from Pétange,’ which was maybe like a mile and a half, two miles away down the small mountain. Anyway, we didn't think that much about it, but you know, any still addressed the issue in the town. Later on, we asked, you know, the grocer and stuff. You know, why would someone be up there? And there weren't any people in this town. This was in, like, the early seventies, and kind of a rural area. There, there weren't any people that really would likely fit that kind of description. Because she said it was like this really wild-looking hippie guy that was just standing there staring at her.
 
-And then we heard the story that during World War II, when the Nazis had occupied this area, that there was a guy who had lost his wife in the occupation and had gone crazy and had run off to live in the woods. And he had you know whatever lived roughly and stuff, and he'd become hirsute and so forth. And anyway, he had been hunted down and killed by the Nazis, you know, for whatever reason they didn't want this kind of thing going on or something. And we- no one, at least admittedly, had heard this story before this time, and this you know really scared us. And this guy was called the Red Man of Rhoden, and he was from the the Belgian town that was you know some eight, ten miles away, actually on the other side. But this girl, that- and it freaked us all out, and we were like, ‘Oh God, oh God, oh God,’ you know, my brother and I. Of course, ‘It’s haunted, it’s haunted,’ this- the whole area, and this girl got so freaked out by it that I remember she ended up going home early, and to this day I can just remember just this mood that was after this happened, this mood that was on the dig, and there was only like oh two weeks left in that season, but she went home like that week because it had freaked her out.
+And then we heard the story that during World War II, when the Nazis had occupied this area, that there was a guy who had lost his wife in the occupation and had gone crazy and had run off to live in the woods. And he had you know whatever lived roughly and stuff, and he'd become hirsute and so forth. And anyway, he had been hunted down and killed by the Nazis, you know, for whatever reason they didn't want this kind of thing going on or something. And we- no one, at least admittedly, had heard this story before this time, and this you know really scared us. And this guy was called the Red Man of Rhoden, and he was from the Belgian town that was you know some eight, ten miles away, actually on the other side. But this girl, that- and it freaked us all out, and we were like, ‘Oh God, oh God, oh God,’ you know, my brother and I. Of course, ‘It’s haunted, it’s haunted,’ this- the whole area, and this girl got so freaked out by it that I remember she ended up going home early, and to this day I can just remember just this mood that was after this happened, this mood that was on the dig, and there was only like oh two weeks left in that season, but she went home like that week because it had freaked her out.
 
 [03:11:09] Art Bell:  
 Yeah, well, those are kind of freaky circumstances anyway. I mean, any dig, anything old like that in such an exotic location to have that happen, I could understand it would go to work on your mind.
