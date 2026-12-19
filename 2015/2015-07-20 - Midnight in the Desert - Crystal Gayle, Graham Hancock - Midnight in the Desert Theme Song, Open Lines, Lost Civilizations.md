@@ -4,7 +4,7 @@
 **Guests:** Crystal Gayle, Graham Hancock  
 **Topics:** Midnight in the Desert Theme Song, Open Lines, Lost Civilizations  
 
-[00:00:00] WTWW announcer:  
+[00:00:00] Unknown Speaker 1:  
 That's "Venus," Shocking Blue on WTWW, ladies and gentlemen. The Art Bell Show debuts tonight. Coming up on WTWW. This is radio station WTWW Lebanon, Tennessee, coming to you from the United States of America.
 
 [00:02:47] Art Bell:  
@@ -130,7 +130,7 @@ Yes, they have.
 [00:10:46] Art Bell:  
 Well, again, it is my distinct honor and pleasure to have the show named Midnight in the Desert. I'm in love with that song, and you know if I weren't entangled, I'd be in love with you too-
 
-[00:11:24] Unknown Speaker 1:  
+[00:11:24] Unknown Speaker 2:  
 Oh, we lost them already. I don't know what the problem is. Let me disconnect and reconnect and see if I can get them back. Hold on, folks. Dark Matter Radio Network is experiencing some technical difficulties. Hopefully, we'll have it solved. Just stay tuned.
 
 [00:12:04] Art Bell:  
@@ -357,13 +357,13 @@ The Earth could be headed for a mini ice age, according to researchers. A new st
 
 NASA has released an online tool known as Mars Trek, which aims to provide a Google-like experience so that users can explore the red planet's terrain. The zoomable map provides detailed views of landmarks such as Olympus Mons, the largest known volcano in the solar system, measuring more than 15 miles above its surrounding surface. Other notable features on the map include Valles Marineris, a canyon that runs across one fourth of Mars' surface and measures about 90 miles wide. Across the map, gigantic rift valleys fractured the surface over vast distances. Huge outflow channels tell the stories of floods in Mars' distant past, when water flowed across its surface. Studying these landforms reveals how Mars' environment has gone through tremendous changes over time, and helps us understand how life might have possibly survived there to the present. The tool also provides users with the option of using a 3D view, which rotates the red planet to reveal its north and south poles. This is Dark Matter News.
 
-[00:36:06] Unknown Speaker 2 (recording):  
+[00:36:06] Unknown Speaker 3 (recording):  
 Do you suffer from the heartbreak of brain rot? Feeling bored, sluggish, listless, not had a new idea in days. Using electronic gizmos, not a clue why they work. Now there's help. Ham radio, guaranteed to stimulate your corroding neurons and open a whole new world of excitement. To learn more about ham radio, go to `hello-radio.org`.
 
-[00:36:23] Unknown Speaker 3 (recording):  
+[00:36:23] Unknown Speaker 4 (recording):  
 Side effects of ham radio usage include mental stimulation, desire for education, new career paths, understanding of technology, and cases of addiction have been reported. If you experience any of these symptoms, you're welcome.
 
-[00:36:32] Unknown Speaker 2 (recording):  
+[00:36:32] Unknown Speaker 3 (recording):  
 Ham radio, it's not your granddaddy's radio anymore.
 
 [00:37:06] Leo Ashcraft:  

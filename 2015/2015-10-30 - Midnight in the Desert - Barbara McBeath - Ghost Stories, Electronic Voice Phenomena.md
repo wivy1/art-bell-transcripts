@@ -685,7 +685,7 @@ We this was at a mortician's home that he was having activity, and I've always f
 [00:47:53] Art Bell:  
 Okay. So, I guess first choice would be I don't know if I want to live. Here we go.
 
-[00:48:02] Mortician (recording):  
+[00:48:02] Unknown Speaker 1 (recording):  
 Can you see the waves here? Can you see the lights?
 
 [00:48:16] EVP recording:  
@@ -706,7 +706,7 @@ Or the mind is continuing, and they want to stop. And they're still, as far as t
 [00:48:55] Art Bell:  
 All right. One more time from the other side.
 
-[00:48:58] Mortician (recording):  
+[00:48:58] Unknown Speaker 1 (recording):  
 Can you see the waves here? Can you see the lights?
 
 [00:49:03] EVP recording:  
@@ -1186,7 +1186,7 @@ And he responds and say, he says I've got it because I make backups of all of th
 [01:13:19] Art Bell:  
 Oh my. Okay. Here we go.
 
-[01:13:24] Prison director (recording):  
+[01:13:24] Unknown Speaker 2 (recording):  
 What did you do with it?
 
 [01:13:24] Brendan Cook (recording):  
@@ -1198,7 +1198,7 @@ I have to go now. I'm dead. I have to go now. I'm dead. I have to go now. I'm de
 [01:13:44] Art Bell:  
 Ah, oh, that one is shockingly clear. I'm afraid there may be some people who have a problem with it, but I'm not one of them. I have to go now. I'm dead. One more time. I've got to do this again.
 
-[01:13:58] Prison director (recording):  
+[01:13:58] Unknown Speaker 2 (recording):  
 What did you do with it?
 
 [01:14:00] Brendan Cook (recording):  
@@ -2359,7 +2359,7 @@ And she said - you're going to hear her say, ' This is, yeah, this was the main 
 [02:23:30] Art Bell:  
 Very feisty, really. Well, that's a new one.
 
-[02:23:33] Staff member (recording):  
+[02:23:33] Unknown Speaker 3 (recording):  
 This was, yeah, this was the main guy, Doctor Edward Woodruff, wife.
 
 [02:23:40] EVP recording:  

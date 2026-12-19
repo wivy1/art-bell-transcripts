@@ -1537,7 +1537,7 @@ Well, let's hear a little bit of it.
 [01:46:35] Caller 12 (Masam):  
 Okay.
 
-[01:46:37] Voice attributed to Seth Shostak (recording):  
+[01:46:37] Unknown Speaker 1 (recording):  
 Example of how this might not have happened if the asteroid that wiped out the dinosaurs and about two-thirds of all other land-dwelling life forms 65 million years ago had arrived ten hours earlier.
 
 [01:46:54] Art Bell:  

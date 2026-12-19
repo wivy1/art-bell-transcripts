@@ -710,10 +710,10 @@ Okay. All right. Cut 9.
 [01:06:45] Answering machine (recording):  
 It's four. Wednesday, 8:12 a.m.
 
-[01:06:53] Voice on answering machine (recording):  
+[01:06:53] Unknown Speaker 16 (recording):  
 They're coming home.
 
-[01:06:57] Voice on answering machine (recording):  
+[01:06:57] Unknown Speaker 16 (recording):  
 They're coming home.
 
 [01:07:02] Art Bell:  
@@ -734,10 +734,10 @@ I understand. All right, cut 9. One more time.
 [01:07:47] Answering machine (recording):  
 It's four. Wednesday, 8:12 a.m.
 
-[01:07:58] Voice on answering machine (recording):  
+[01:07:58] Unknown Speaker 16 (recording):  
 They're coming home.
 
-[01:08:03] Voice on answering machine (recording):  
+[01:08:03] Unknown Speaker 16 (recording):  
 They're coming home.
 
 [01:08:04] Art Bell:  
@@ -817,12 +817,12 @@ All right. This one was. This is the last one that we're using that was sent in 
 [01:12:04] Art Bell:  
 Oh, All right, cut 10.
 
-[01:12:08] Unknown Speaker 16 (recording):  
+[01:12:08] Unknown Speaker 17 (recording):  
 Can you hear the sign?
 
 Can you find this ten?
 
-[01:12:15] Unknown Speaker 17 (recording):  
+[01:12:15] Unknown Speaker 18 (recording):  
 Why? Why? Why? Why?
 
 [01:12:18] Art Bell:  
@@ -1045,13 +1045,13 @@ All right. Well, here comes cut 12.
 [01:25:52] Brendan Cook (recording):  
 If there is anybody down here,
 
-[01:25:54] Unknown Speaker 18 (recording):  
+[01:25:54] Unknown Speaker 19 (recording):  
 Why won't you leave?
 
 [01:25:55] Brendan Cook (recording):  
 Please, I ask that you do talk to me. That's why we're all here.
 
-[01:26:02] Unknown Speaker 18 (recording):  
+[01:26:02] Unknown Speaker 19 (recording):  
 Why won't you leave?
 
 Why won't you leave?
@@ -1074,13 +1074,13 @@ It's my basement. Why don't you leave? All right, cut 12, please. One more time.
 [01:27:13] Brendan Cook (recording):  
 If there is anybody down here,
 
-[01:27:14] Unknown Speaker 18 (recording):  
+[01:27:14] Unknown Speaker 19 (recording):  
 Why won't you leave?
 
 [01:27:16] Brendan Cook (recording):  
 Please, I ask that you do talk to me. That's why we're all here.
 
-[01:27:22] Unknown Speaker 18 (recording):  
+[01:27:22] Unknown Speaker 19 (recording):  
 Why won't you leave? Why won't you leave?
 
 [01:27:31] Art Bell:  
@@ -1268,7 +1268,7 @@ Get out. Okay. All right. Number 16, please.
 [01:42:28] Brendan Cook (recording):  
 I'm going to walk down and try and find Brian. So, let me look here. Timestamp is 8:23. So at 8:23, I am now leaving.
 
-[01:42:50] Unknown Speaker 19 (recording):  
+[01:42:50] Unknown Speaker 20 (recording):  
 Get out. Ooh. Get out.
 
 Get out.
@@ -1294,7 +1294,7 @@ Okay, all right, number. Well, wait, before we do it, I'm going to let 16 go one
 [01:44:23] Brendan Cook (recording):  
 I'm going to walk down and try and find Brian. So let me look here. Timestamp is 8:23. So at 8:23, I am now leaving.
 
-[01:44:57] Unknown Speaker 19 (recording):  
+[01:44:57] Unknown Speaker 20 (recording):  
 Get out. Get out. Get out.
 
 [01:45:06] Art Bell:  
@@ -1313,13 +1313,13 @@ Okay, what was that? I know I'm not just magically picking stuff up here. Okay, 
 
 Seriously? I'm shutting this off. I'm great. Hopefully that wasn't worth anything.
 
-[01:48:04] Unknown Speaker 20 (recording):  
+[01:48:04] Unknown Speaker 21 (recording):  
 Hi.
 
 [01:48:06] Brendan Cook (recording):  
 Okay.
 
-[01:48:11] Unknown Speaker 20 (recording):  
+[01:48:11] Unknown Speaker 21 (recording):  
 Hi.
 
 Hi.
@@ -1327,7 +1327,7 @@ Hi.
 [01:48:21] Art Bell:  
 At the end, the voice at the end sounds like a woman's voice, and it sounds like "that was funny" or "that was funky." I can't. I can't quite make it out.
 
-[01:48:32] Unknown Speaker 21:  
+[01:48:32] Unknown Speaker 22:  
 I can't either.
 
 [01:48:37] Art Bell:  
@@ -1370,13 +1370,13 @@ And if I have to walk ten houses down, I'm gonna be upset. Okay. I'm putting thi
 
 I'm great. Hopefully that wasn't worth anything.
 
-[01:51:53] Unknown Speaker 20 (recording):  
+[01:51:53] Unknown Speaker 21 (recording):  
 Hi, hi.
 
 [01:51:54] Brendan Cook (recording):  
 Okay.
 
-[01:51:58] Unknown Speaker 20 (recording):  
+[01:51:58] Unknown Speaker 21 (recording):  
 Hi, hi.
 
 Hi, hi.
@@ -1598,7 +1598,7 @@ All right, thank you very much. And again, I'm hoping some of the audience will 
 [02:13:16] Caller 4 (Keith):  
 Yeah, hi, Art. I've been listening to you for you might know as long as I can remember. These two here are my favorite guests.
 
-[02:13:25] Unknown Speaker 22:  
+[02:13:25] Unknown Speaker 23:  
 Thank you.
 
 [02:13:26] Caller 4 (Keith):  
