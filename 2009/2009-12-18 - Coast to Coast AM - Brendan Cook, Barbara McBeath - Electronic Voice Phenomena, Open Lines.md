@@ -119,7 +119,10 @@ Some of our members have been conducting investigations and looking for ghosts f
 
 Sometimes we find that a ghost is not responsible for what we thought was some sort of ghostly activity. The general public has a misconception about ghosts. Most also have a preconceived notion of how a ghost is supposed to look. Most people are usually wrong about both. As members of GIS, we hope to help anyone who cares to learn and expand their minds in understanding. We also try to help ease the fears toward the ghosts who have chosen to stay and coexist among us.
 
-That's interesting. Chosen to stay. Chosen to stay. Brendan Cook and Barbara McBeath, welcome back to Coast to Coast AM.
+That's interesting. Chosen to stay. Chosen to stay.
+
+[00:27:47] Art Bell:  
+Brendan Cook and Barbara McBeath, welcome back to Coast to Coast AM.
 
 [00:27:53] Barbara McBeath:  
 Hello, Art.
@@ -971,6 +974,7 @@ Mm-hmm.
 [01:19:59] Art Bell:  
 Yeah. Okay. Well, either way, that's terribly troubling. All right, you two, hold tight. We're at another break point. The GIS is here, and these are going to get more and more troubling as the evening progresses. These are recordings from another side out there somewhere from Manila in the Philippines in Southeast Asia. I'm Art Bell. We'll be right back.
 
+[01:20:23] Art Bell:  
 Good morning, or whatever time of day it is, wherever you are. We're doing electronic voice phenomena with the GIS. They've been guests with me for years now. And Ramona, as you know, was Catholic, and she wouldn't listen to these. And interestingly, during the break, I was talking to Airyn, and she's also very Catholic, and she said after about the second or third one, she turned it off. It's troubling. Gave her goosebumps. Didn't want to hear it. Doesn't want to hear it. Thinks that thinks all of this is probably not good, and maybe it isn't. I don't know. I mean, this is the kind of thing that we investigate. It's what we do. But I do. I really do understand that these are very troubling. And again, with what's coming up in this, I don't know, final segment. However, many more we've got, they're even more troubling. So use your own discretion, please. Particularly if there are children around. This kind of thing really can be troubling because it's real. So in a moment, the GIS will be right back.
 
 Once again, Barbara McBeath and Brendan Cook, two members out of five, I guess now of the GIS. Actually, I don't know how many. Or that might have been dated information. Still five members.
@@ -1531,7 +1535,10 @@ I have heard there's actually some German investigation groups that are working 
 Yeah, I know that's a rather sensitive subject. You know, in regards to where they would be doing it at. So, okay, thank you.
 
 [02:06:29] Art Bell:  
-All right, thank you very much. And again, I'm interested if people in the audience would like to comment on what they're hearing. Not specifically what they're hearing, but what do you think you're hearing? In other words, are we hearing some in between place? And how do you feel about what you're hearing? It's troubling. It's concerning. I don't know. It totally freaks me out, and not in a good way. So we'll see what people think if they want to offer it up. Bob in Van Nuys, California, you are on the air with GIS. Hi.
+All right, thank you very much. And again, I'm interested if people in the audience would like to comment on what they're hearing. Not specifically what they're hearing, but what do you think you're hearing? In other words, are we hearing some in between place? And how do you feel about what you're hearing? It's troubling. It's concerning. I don't know. It totally freaks me out, and not in a good way. So we'll see what people think if they want to offer it up.
+
+[02:06:59] Art Bell:  
+Bob in Van Nuys, California, you are on the air with GIS. Hi.
 
 [02:07:04] Caller 2 (Bob):  
 Hi. Could you hear me?
@@ -1696,7 +1703,7 @@ I've felt that many times too. That to them we possibly could seem like ghost ac
 Sure. Maybe that you know that's their new excuse the word matrix, but their new reality, and we're the ghosts. Interesting way to look at it, huh?
 
 [02:17:29] Barbara McBeath:  
-Do you ever see the movie The Others?
+Did you ever see the movie The Others?
 
 [02:17:31] Art Bell:  
 Oh yes. Oh yes.
@@ -1709,6 +1716,7 @@ Indeed. All right. Take a break. We're at the bottom of the hour. Welcome your c
 
 None of us will really know until the time's up, our time. But when you listen to things like you've heard tonight, if you've been with us, it's impossible not to speculate about what we're hearing. Simply and absolutely impossible. More GIS in a moment.
 
+[02:18:20] Art Bell:  
 Once again, Barbara McBeath and Brendan Cook, and they live in Utah. They simply go out and record at various locations the kind of things that you've been hearing this night, and offer them up for your consideration. And that's exactly what it is. It's your consideration. What you think they are, I'm very interested in what you think they are. Dan in La Mesa, California. Welcome.
 
 [02:18:43] Caller 6 (Dan):  
@@ -1805,7 +1813,7 @@ No, because first I tried to convince myself that no, I was half asleep, but I w
 Okay, well, listen, thank you for the call. We just don't have a lot of time left. I appreciate the call, however. Now, what about it? You two, how often is there a manifestation of that kind?
 
 [02:29:15] Brendan Cook:  
-Fairly common.
+It's fairly common.
 
 [02:29:18] Art Bell:  
 Was it?

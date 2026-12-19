@@ -1792,8 +1792,11 @@ Anyhow, the thing is, real quick, a description: the coastline runs from just mo
 [02:32:33] Art Bell:  
 Okay, well, what I'm going to do is after you're giving your description, which I appreciate, sir, is I'm going to let the audience compare what's on Lori's map with what you have just described. Since you have independently had your vision, it is yet another opportunity for people to compare. And again, I say with respect to prophecy, the reason I have come to respect it over the years is not because of any single individual. Although Lori Toye and Gordon Michael Scallion, and for that matter, Dannion Brinkley and others are very, very impressive, it is rather a combination of all of these people. And very carefully looking at the unnerving similarities in their prophecy, and I think that and there are more. There are many more. And now I suppose you could suggest that they're all keying off each other, but I know in many cases that is not has not in fact occurred. So you can choose to ignore it, or you can choose to begin to examine the evidence for yourself. First-time caller line, you're on the air.
 
-[02:33:53] Caller 14 (Jennifer):  
-Hi. Hi, Art. I'm so glad I got through.
+[02:33:53] Art Bell:  
+Hi.
+
+[02:33:54] Caller 14 (Jennifer):  
+Hi, Art. I'm so glad I got through.
 
 [02:33:56] Art Bell:  
 Me too. Where are you?

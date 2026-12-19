@@ -299,11 +299,11 @@ How you doing, Eric?
 [00:32:08] Art Bell:  
 Oh, wait,
 
-[00:32:09] Caller 4 (Eric):  
-Echo.
-
 [00:32:09] Art Bell:  
-Wait a minute. Hold on. I always have to correct that. All right, now it's better. Okay.
+Echo. Wait a minute. Hold on. I always have to correct that. All right, now it's better.
+
+[00:32:13] Caller 4 (Eric):  
+Okay.
 
 [00:32:14] Caller 4 (Eric):  
 I just wanted to comment on the EgyptAir disaster. It's quite interesting how the how the bureaucrats suddenly jumped to the sense of or complained about people who are making comments about you know speculation as to what happened. But
@@ -2040,10 +2040,10 @@ No, not at all. I heard that that guy on the air the other day there, and I'm a 
 By the way, turn turn your radio off, please.
 
 [02:41:27] Caller 14:  
-Oh, I'm sorry about
+Oh, I'm sorry about that.
 
 [02:41:29] Art Bell:  
-That. That's all right. Common mistake.
+That's all right. This is a common mistake.
 
 [02:41:32] Caller 14:  
 Yeah, and listen to your program every day, and and you've

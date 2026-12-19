@@ -2349,7 +2349,7 @@ And the light suddenly turned on. The light switch was off. And so I went down i
 I understand the two-switch deal.
 
 [02:22:54] Caller 19 (Chris):  
-Yeah. Yeah. So the light, the switch physically moved to turn on the light, which was kind of spooky because the switch would have to move up to turn off, turn on the light, and not move down. And I waited for a while, thinking about it, and I went.
+Yeah. Yeah. So the light, the switch physically moved to turn on the light, which was kind of spooky because the switch would have to move up to turn off, turn on the light, and not move down. And I waited for a while, thinking about it, and I went to the market.
 
 [02:23:11] Art Bell:  
 Yeah, even imagining that gravity might be at work, it's not going to go up.

@@ -2065,7 +2065,7 @@ And so I think I'm totally convinced that that really happened. And as you know,
 They sure were,
 
 [02:49:16] Stanton Friedman:  
-And so you know, people get good at keeping secrets. Remember the black budget. There was just recent discussion. Was only $41 billion this past year. I mean, only forty-one.
+And so you know, people get good at keeping secrets. Remember the black budget. There was just recent discussion. Was only $41 billion this past year. I mean, only $41 billion.
 
 [02:49:28] Art Bell:  
 Only forty-one. Yeah, lot of money. Lot of money.
