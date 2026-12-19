@@ -431,7 +431,7 @@ Thump.
 We want to know. So we move the antenna. Well, a half a degree, and then the signal should go away because if you move it a half a degree, it's no longer in the beam.
 
 [00:30:44] Art Bell:  
-Ah, so finally answers my question about beamwidth. It is really rather narrow.
+Ah, so that finally answers my question about beamwidth. It is really rather narrow.
 
 [00:30:50] Seth Shostak:  
 Very narrow. It's as I say, it's like looking at the sky through a cocktail straw. So you don't have to move that very much before you see a different part of the sky.
@@ -1673,10 +1673,10 @@ That seems to happen on a regular basis, and people have speculated that well, t
 Okay, east of the Rockies, you're on the air with Seth and Art. Hi.
 
 [02:01:03] Caller 8 (Richard):  
-Oh, Art, I started listening to you in April '97, and eleven months I finally hooked up with.
+Oh, Art, I started listening to you in April '97, and eleven months I finally hooked up with you.
 
 [02:01:11] Art Bell:  
-Made it in. Where are you?
+You made it in. Where are you?
 
 [02:01:13] Caller 8 (Richard):  
 I'm Richard from Freeport, Illinois.
@@ -1769,7 +1769,7 @@ The talk station.
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:07:07] Art Bell:  
-Yes, indeed, my guest is Dr. Seth Shostak, and he's a scientist at SETI in Mountain View, California. The search for extraterrestrial intelligence is indeed a rare opportunity and very much of an honor for me to speak to him. And now you can speak to him. We've got the lines though they are utterly jammed. If you can get in, we'd love to hear from you, and we'll get right back to him.   If you are fascinated by what you are hearing, intrigued, then go on up to my website right now. Make it on up there. It's `www.artbell.com`. Scroll down the list until you get to the guest area. You will see the name Seth Shostak there. Click on it. Go ahead and click on it, and you will go whizzing over to SETI website, and there you can read about and learn much more about what SETI is doing. It is certainly a fascinating endeavor, and as I said earlier, if I wasn't doing this, I would-that would be my definitely would be my second choice. So you've got a good job, Seth. You said that we just looked back about 95% of lookback time. That means 95% of the way to about fifteen billion years, roughly. Yeah. If we were able to look back past the first or the excuse me, well, I guess the first object, last object that could be seen. What would be there?
+Yes, indeed, my guest is Dr. Seth Shostak, and he's a scientist at SETI in Mountain View, California. The search for extraterrestrial intelligence is indeed a rare opportunity and very much of an honor for me to speak to him. And now you can speak to him. We've got the lines though they are utterly jammed. If you can get in, we'd love to hear from you, and we'll get right back to him.   If you are fascinated by what you are hearing, intrigued, then go on up to my website right now. Make it on up there. It's `www.artbell.com`. Scroll down the list until you get to the guest area. You will see the name Seth Shostak there. Click on it. Go ahead and click on it, and you will go whizzing over to SETI website, and there you can read about and learn much more about what SETI is doing. It is certainly a fascinating endeavor, and as I said earlier, if I wasn't doing this, I would-that would be my definitely would be my second choice. So you've got a good job, Seth. You said that we just looked back about 95% of lookback time. That means 95% of the way to about fifteen billion years, roughly. Yeah. If we were able to look back past the first or the excuse me, well, I guess the first object, which—or you could think of it as the last object that could be seen. What would be there?
 
 [02:09:05] Seth Shostak:  
 Well, we can see farther back than that galaxy that was reported in the news today, yesterday, whenever. We can look back to the glow left over from the Big Bang. You know about that? That was found in the 1960s. And when you're looking at that, you're looking at the universe when it was only 300,000 years old. And given the fact that it's you know on the order of 15 billion years old now, that's a lot more than 95 percent of the way back.

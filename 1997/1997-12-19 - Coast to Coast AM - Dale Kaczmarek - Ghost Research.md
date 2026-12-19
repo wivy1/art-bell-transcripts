@@ -50,10 +50,10 @@ Kind of stuck with me as I began to get a little bit older and tried to find out
 And of course that is going to be the next question: what is there? But I mean, how did you begin? Do you begin it as a hobby? I know now you give tours and that sort of thing. So, in a sense, I guess you're a professional. Is that fair?
 
 [00:22:10] Dale Kaczmarek:  
-Yes. It generally was a hobby at first. It was something I enjoyed doing. I still enjoy doing. But then it became more of a full time vocation, if you will, to actually seek out these locations, talk to people, interview people who have had experiences, and then actually go into the on site
+Yes. It generally was a hobby at first. It was something I enjoyed doing. I still enjoy doing. But then it became more of a full time vocation, if you will, to actually seek out these locations, talk to people, interview people who have had experiences, and then actually go into the on-site investigations.
 
 [00:22:29] Art Bell:  
-Right, Dale, hold on, we'll be right back to you. Bottom of the hour, Coast to Coast AM, just getting started.
+Yeah, the fun part. Right, Dale, hold on, we'll be right back to you. Bottom of the hour, Coast to Coast AM, just getting started.
 
 [00:23:12] Ross Mitchell (recording):  
 To talk with Art Bell on Coast to Coast AM from outside the U.S., first dial your access numbers to the USA, then dial 1-800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
