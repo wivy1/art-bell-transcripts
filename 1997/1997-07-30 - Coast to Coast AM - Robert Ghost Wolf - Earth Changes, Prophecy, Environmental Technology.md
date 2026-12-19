@@ -1523,10 +1523,10 @@ Let it be very clear: for at least seven months, Yasser Arafat and the Palestini
 Minister Benjamin Netanyahu says he's prepared to send troops into Palestinian areas to seize terrorists if Yasser Arafat doesn't do his job. A car bomb killed eight people and wounded 25 in the Algerian capital late Wednesday, bringing the death toll over the past week to 170 civilians. Muslim rebels went on killing raids over the weekend, attacking families and even bombing homes that wouldn't let them in the door. This is USA Radio News.
 
 [03:56:15] Unknown Speaker 2:  
-Ambassador Richard Holbrooke, who brokered the agreement that ended the Bosnian Civil War, will return to the Balkans next week to stress the need for all parties to stick to the accord. USA's John Decker has more.
+Ambassador Richard Holbrooke, who brokered the agreement that ended the Bosnian Civil War, will return to the Balkans next week to stress the need for all parties to stick to the accord. USA's Jon Decker has more.
 
-[03:56:27] Unknown Speaker 14:  
-A State Department announcement said that Richard Holbrooke will be part of an interagency mission led by Robert Gelbard, the administration's point man for the Balkans. The mission will visit Bosnia, Serbia, and Croatia. Holbrooke left government service in February of '96, but the administration has become increasingly anxious about the slow progress of implementing the Dayton Peace Agreement since it was signed in December of '95 in Paris. John Decker, USA Radio News, Washington.
+[03:56:27] Jon Decker:  
+A State Department announcement said that Richard Holbrooke will be part of an interagency mission led by Robert Gelbard, the administration's point man for the Balkans. The mission will visit Bosnia, Serbia, and Croatia. Holbrooke left government service in February of '96, but the administration has become increasingly anxious about the slow progress of implementing the Dayton Peace Agreement since it was signed in December of '95 in Paris. Jon Decker, USA Radio News, Washington.
 
 [03:56:54] Unknown Speaker 2:  
 The White House disclosed yesterday that an Asian tycoon who gave the Democratic Party hundreds of thousands of laundered dollars visited the White House at least ten times from 1994 to 96. Senator Fred Thompson has responded by suspending his policy of cooperating with the White House concerning campaign fundraising. USA News.
