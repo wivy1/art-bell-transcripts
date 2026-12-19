@@ -3059,7 +3059,7 @@ There's a great BBC news article on the glaciers melting. If you want to check y
 [02:54:56] Art Bell:  
 All right, I'll take a look at it. I don't need to though. I know what's happening. The climate is changing, and apparently, even NASA doesn't know why. I'm Art Bell. This is Coast to Coast AM.
 
-[02:55:17] Ross Mitchell:  
+[02:55:17] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:56:05] Art Bell:  

@@ -1190,7 +1190,7 @@ I think the price is something like $24 or $25. I can't check that immediately. 
 [02:02:05] Art Bell:  
 All right, Father Martin, stand by. We'll be right back to you top of the hour. I'm Art Bell. This is Coast to Coast AM.
 
-[02:02:15] Ross Mitchell:  
+[02:02:15] Ross Mitchell (recording):  
 Art Bell in the Kingdom of Nye from east of the Rockies, dial 1-800-825-5033, west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell,
 
 [02:03:35] Art Bell:  

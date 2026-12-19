@@ -937,7 +937,7 @@ I wish they would do it. Every school in the state of Texas or in the United Sta
 [01:54:17] Dorothy McIntyre:  
 You're listening to ABC News.
 
-[01:58:57] Ross Mitchell:  
+[01:58:57] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the Wild Card line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:59:31] Art Bell:  

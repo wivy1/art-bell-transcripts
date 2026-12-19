@@ -1519,7 +1519,7 @@ Well, let me use an analogy that just shows how absolutely absurd the shuttle is
 [02:15:48] Art Bell:  
 All right, both of you hold on. We'll be right back. Best chance for an American to get into space, honestly? Abduction, more likely than. Well, I guess I'm just being cynical. We'll be right back.
 
-[02:17:12] Ross Mitchell:  
+[02:17:12] Ross Mitchell (recording):  
 Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:17:50] Art Bell:  
