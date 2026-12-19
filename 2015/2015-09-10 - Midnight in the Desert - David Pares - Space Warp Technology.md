@@ -453,7 +453,10 @@ Got it, Professor. I'm sorry, I've got a break in. We've got a quick break here.
 Coming to you at the speed of light in the darkness. This is Midnight in the Desert with Art Bell. Now, here's Art.
 
 [00:49:42] Art Bell:  
-Would so I played played this so somebody would I'd remind myself to ask you to please wormhole me the Denver score. Didn't get to see the end. So please welcome back NFL. God, it's great. It's like life begins again. Well, it's not that serious, but pretty serious. My guest is Professor David Pares, and boy, are we ever involved in a fascinating discussion. I'm just going to say this because I'm just going to say it. Who else do we know recently who went through something that was very high voltage and was on the show and got displaced? And I'll drop it right there. Professor, welcome back.
+Would so I played played this so somebody would I'd remind myself to ask you to please wormhole me the Denver score. Didn't get to see the end. So please. Welcome back, NFL. God, it's great. It's like life begins again. Well, it's not that serious, but pretty serious. My guest is Professor David Pares, and boy, are we ever involved in a fascinating discussion. I'm just going to say this because I'm just going to say it. Who else do we know recently who went through something that was very high voltage and was on the show and got displaced? And I'll drop it right there.
+
+[00:50:27] Art Bell:  
+Professor, welcome back.
 
 [00:50:30] David Pares:  
 Thank you.
@@ -945,7 +948,10 @@ Professor, hold on. I'm going to open the phone lines. So, call.
 Remember, when calling Midnight in the Desert, let the phone ring until answered. These calls are unscreened for your listening pleasure. Call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:39:24] Art Bell:  
-Professor David Pares is my guest. He is building a warp drive, and he really is building a warp drive. Incredible stuff. So if you have questions, the public number 952-225-5278, and you know about Skype, MIT D five North America, MITD55 Worldwide. Professor, welcome back. Are you willing to take a few calls and questions?
+Professor David Pares is my guest. He is building a warp drive, and he really is building a warp drive. Incredible stuff. So if you have questions, the public number 952-225-5278, and you know about Skype, MIT D five North America, MITD55 Worldwide.
+
+[01:39:48] Art Bell:  
+Professor, welcome back. Are you willing to take a few calls and questions?
 
 [01:39:53] David Pares:  
 Sure.
@@ -1248,7 +1254,10 @@ Stand by. We're at a break point. There's never going to be enough time in this 
 Want to take a ride? Your conductor Art Bell will punch your ticket when you call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [02:06:49] Art Bell:  
-You're definitely on a ride. Professor David Pares is my guest, and we've definitely been rocking it tonight. No question about it. Professor, welcome back. Actually, how long have you been working on this aspect of this project?
+You're definitely on a ride. Professor David Pares is my guest, and we've definitely been rocking it tonight. No question about it.
+
+[02:06:59] Art Bell:  
+Professor, welcome back. Actually, how long have you been working on this aspect of this project?
 
 [02:07:08] David Pares:  
 Three and a half years.
@@ -1284,7 +1293,10 @@ Yeah, sure.
 As always, the little you know, the little kid, you know, and tagging along, get away, get away. You know, anyway, but that was a banner day of October fifteenth at six fifteen p.m. That's when we had our first positive results. So
 
 [02:09:47] Art Bell:  
-Well, let that be in the history books. William, you're on the air with Professor Pares. Hi.
+Well, let that be in the history books.
+
+[02:09:48] Art Bell:  
+William, you're on the air with Professor Pares. Hi.
 
 [02:09:52] Caller 3 (William):  
 Yes. Hey, Art. Hey, Professor. How you doing?
@@ -1314,7 +1326,10 @@ This is why, if you have looked on our website and to the the Facebook, the the 
 Ah, thank you, excellent show, Art. Thank you.
 
 [02:12:09] Art Bell:  
-Right, thank you, and and take care. Let's go here. I don't know to the phone. Hi, you're on the air.
+Right, thank you, and and take care.
+
+[02:12:12] Art Bell:  
+Let's go here. I don't know. To the phone. Hi, you're on the air.
 
 [02:12:18] Caller 4:  
 Hi, Art. Thank you for taking my call, and a quick shout out to my friends for listening. I wanted to thank the professor for his courage in the face of adversity, and hopefully in the future it's going to serve as inspiration. And I just have two brief questions.
@@ -1362,7 +1377,10 @@ Well,
 I mean, you know, the bottom line here is I don't have a lot. You know, somebody comes and they take this away. There's going to be a lot of people that know that this project was here, and I am not going to be shut down in that sense. I'm not going to be closed down because I'm just going to stand up and say how it is.
 
 [02:17:04] Art Bell:  
-I thought that might be your answer. All right, hello there, you're on the air.
+I thought that might be your answer.
+
+[02:17:07] Art Bell:  
+All right, hello there, you're on the air.
 
 [02:17:10] Caller 5 (Torch):  
 Hey, Art, how you doing, Professor? This is Torch. Have you been? Did you get my email today? I got a few questions.
@@ -1443,7 +1461,10 @@ I would think yes.
 Yeah, and so we have taken actual mechanical stopwatches and have have a control. We have multiple stopwatches and we go into the Faraday cage and position the watch in all different locations. Have the control watch outside. We take photos of it, digital photos, and then we make comparisons afterwards. And there's there's no differentiating, no differential of time. Now, Alcubierre also predicted that within the warp bubble itself, an observer from the ground, their ground clock would be would match identically to the clock within the craft itself. So there is no time distortion with this thing. Now you may find a time differential in the actual line of the compression field itself, where the fabric of space has been warped. You may find a time differential there, but it has no effect onto the overall bubble itself because it then expands out and everything goes back to to normal there. So we we have analyzed that and we don't see any of the discrepancies. And also, Gernon's flight, there wasn't any time discrepancy between the clock towers and his aircraft clock.
 
 [02:22:30] Art Bell:  
-Gotcha. All right. So if they're small or not able to measure it at this point, you're on the air. Hello.
+Gotcha. All right. So if they're small or not able to measure it at this point.
+
+[02:22:35] Art Bell:  
+You're on the air. Hello.
 
 [02:22:38] Caller 7:  
 Hello. Hello. I've got a question for David.
@@ -1476,4 +1497,7 @@ All right, Professor. Thank you. We'll be talking to you actually very soon. Tha
 Okay.
 
 [02:24:58] Art Bell:  
-Good night, my friend, and good luck. All right, tomorrow night, some form of open lines. I'm thinking about it. I'm mulling it over, but it'll be open lines. Tomorrow's Friday, and I just have fun on Fridays. But this, this was a blast. Good night.
+Good night, my friend, and good luck.
+
+[02:25:00] Art Bell:  
+All right, tomorrow night, some form of open lines. I'm thinking about it. I'm mulling it over, but it'll be open lines. Tomorrow's Friday, and I just have fun on Fridays. But this, this was a blast. Good night.
