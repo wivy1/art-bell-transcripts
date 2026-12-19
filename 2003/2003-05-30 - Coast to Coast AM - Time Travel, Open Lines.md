@@ -214,7 +214,7 @@ Hello, Art.
 Hello, yes.
 
 [00:30:44] Caller 2 (Mike):  
-How you doing, Art? This is Mike in Fontana, California.
+How are you doing, Art? This is Mike in Fontana, California.
 
 [00:30:46] Art Bell:  
 Hey, Mike.
@@ -556,7 +556,7 @@ I'll say it's holy mackerel! All right, look, we're coming to the top of the hou
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [00:44:12] Art Bell:  
-Here I am again. All right, now it's open lines. Anything you want to talk about, anything at all, is fair game, with the exception of the time travel line, reserved for those who claim to have traveled in time. And I'm quite serious about that, and I have a low threshold of tolerance for obvious frauds. So if you're going to be fraud, be a good one. That line is area code 775-727-1222. That's 775-727-1222. Is the only purpose for that line, despite what man with a deep voice says, Ross Mitchell. So in a moment, we'll continue with the unknown.
+Here I am again. All right, now it's open lines. Anything you want to talk about, anything at all, is fair game, with the exception of the time travel line, reserved for those who claim to have traveled in time. And I'm quite serious about that, and I have a low threshold of tolerance for obvious frauds. So if you're going to be a fraud, be a good one. That line is area code 775-727-1222. That's 775-727-1222. Is the only purpose for that line, despite what the man with a deep voice says, Ross Mitchell. So in a moment, we'll continue with the unknown.
 
 Once again, into the night. On my time traveler line, you are upon the air. Hello. Hello.
 
@@ -639,7 +639,7 @@ Yes, but I didn't quite understand him. So I was in my able in my ability to und
 Very standard, most to your surprise.
 
 [00:47:41] Caller 6 (Nunnehi):  
-I knew that my path was to walk out into the front yard. I got to the end of the driveway. We have chain link front fence. I live in Sacramento, California, and I put my hand on the chain link fence post, and I saw lines of people, and these were all the people who had ever lived. Lived, yes, everybody was ever lived.
+I knew that my path was to walk out into the front yard. I got to the end of the driveway. We have chain link front fence. I live in Sacramento, California, and I put my hand on the chain link fence post, and I saw lines of people, and these were all the people who had ever lived. Lived, yes, everybody who has ever lived.
 
 [00:48:09] Art Bell:  
 Did they seem happy?
@@ -1172,7 +1172,7 @@ I know, sir, but that's a universe filled with things like planets and suns and 
 Okay, now we're just going just for a second. Now let's assume that it was that way, that it was totally empty, it did start to curve, and when it reached this point of infinite curvature, it started breaking up as foam. This is called multiplying interconnectedness. That's what Albert Einstein called it. And each one of those little points is coming into existence and disappearing randomly, and each one of those points is connected to the other point on this side of the universe and on the other side of the universe. What happens to one point will happen to the other. Now we've got to assume this, but if we do assume it, we can explain how matter came into existence because each of these little points are points of energy. I know we had to, you know, take you know a giant leap of faith there.
 
 [01:20:06] Art Bell:  
-Yeah, well, sir, it's the same giant leap of faith that you have to take regarding the Big Bang. You're just requiring us to take the leap at a different point. That's all. You're sort of pushing forward this theory about empty space being responsible for the creation of matter. But still, when it gets to that instant, you're making us take the giant leap of faith. It's just as hard to take, frankly, with regard to the Big Bang. The whole it came out of something smaller than a quark. Everything that now is that you can see all the stars, all the planets, is just every bit as big of a leap of faith your way as it is the old Big Bang way.
+Yeah, well, sir, it's the same giant leap of faith that you have to take regarding the Big Bang. You're just simply requiring us to take the leap at a different point. That's all. You're sort of pushing forward this theory about empty space being responsible for the creation of matter. But still, when it gets to that instant, you're making us take the giant leap of faith. It's just as hard to take, frankly, with regard to the Big Bang. The whole it came out of something smaller than a quark. Everything that now is that you can see all the stars, all the planets, is just every bit as big of a leap of faith your way as it is the old Big Bang way.
 
 [01:20:48] Art Bell:  
 East of the Rockies, you're on the air. Hello.
@@ -1451,7 +1451,7 @@ So it's an unlikely thing to occur.
 I like the very respectable sound of it. That's the way.
 
 [01:37:48] Art Bell:  
-And if it does occur, then time is one mean mistress indeed. I'll tell you because I just don't like the whole process politics.
+And if it does occur, then time is one mean mistress indeed. I'll tell you because I just don't like the whole process of politics.
 
 [01:37:57] Caller 17 (Joe):  
 I wanted to talk about the Vatican Observatory.
@@ -1649,7 +1649,7 @@ Well, actually, you hold on, all right?
 Okay, yes.
 
 [01:45:10] Art Bell:  
-We'll make time for your story. I wonder if that has to do with time travel. Good morning, everybody. I'm Art Bell from the High Desert. This is Coast to Coast AM.
+We'll make time for your story. Hmm. I wonder if that has to do with time travel. Good morning, everybody. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
 [01:47:13] Ross Mitchell (recording):  
 Premiere Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George here's special guest host Art Bell.
@@ -1799,7 +1799,7 @@ Hello. Hi, this is John in Texas.
 Hey, John.
 
 [01:52:46] Caller 19 (John):  
-Yes, sir. I wonder if you could shed a little light on a, I don't know what you'd call it, anomaly or phenomena. But my wife and I were flipping through the channels a couple of years ago, and we caught the tail end of a story of a man who was bereaved, or whatever you call it. He lost his daughter, and I believe he was in Belgium or the Netherlands. Anyway, the story went that he was able to. He was a filmographer or something like that, and he was. he went through a bunch of footage and frame by frame and found some anomalies. Okay, that's all that I remember hearing from that show. But anyway, we got a new video camera about six months later, and we decided to do this experiment. Hey, let's try this that this man was talking about. See if there's any validity to it. So what we did, we took a regular video camera and filmed directly into a blue screen or the blank screen. Well, it was the blue screen, blue blank screen on the television. And when we directed the video camera, the closer you got to the center, you just started to center the camera and look through the viewfinder. You're recording into the blank screen, and as you focus to the center of the screen, once you get to that point, it creates an incredible vortex effect, and so it just starts to swirl and swirl into. It's almost like you get the effect of it's some kind of infinite loop because if you put your hand in front of it,
+Yes, sir. I wonder if you could shed a little light on a, I don't know what you'd call it, an anomaly or a phenomena. But my wife and I were flipping through the channels a couple of years ago, and we caught the tail end of a story of a man who was bereaved, or whatever you call it. He had lost his daughter, and I believe he was in Belgium or the Netherlands. Anyway, the story went that he was able to. He was a filmographer or something like that, and he was. he went through a bunch of footage and frame by frame and found some anomalies. Okay, that's all that I remember hearing from that show. But anyway, we got a new video camera about six months later, and we decided to do this experiment. Hey, let's try this that this man was talking about. See if there's any validity to it. So what we did, we took a regular video camera and filmed directly into a blue screen or the blank screen. Well, it was the blue screen, blue blank screen on the television. And when we directed the video camera, the closer you got to the center, you just started to center the camera and look through the viewfinder. You're recording into the blank screen, and as you focus to the center of the screen, once you get to that point, it creates an incredible vortex effect, and so it just starts to swirl and swirl into. It's almost like you get the effect of it's some kind of infinite loop because if you put your hand in front of it,
 
 [01:54:22] Art Bell:  
 It's not some kind of infinite loop. It is an infinite loop. You're looking down the hallways of infinity. If you had the resolution to display it, you would in fact see. Probably, you know what you would see is a very good question.
@@ -1967,7 +1967,7 @@ You know that sounds like the beginning of a legal defense to me. It's me, but i
 Exactly, exactly. So Art, when I tell you this, I mean this wholeheartedly.
 
 [02:03:53] Art Bell:  
-You can tell Art Bell this, but you know when you tell the detectives this, you're going to have a
+You can tell Art Bell this, but you know when you tell the detectives this, you're going to have a problem.
 
 [02:03:58] Caller 20 (Dan):  
 I haven't been arrested.
@@ -2339,7 +2339,7 @@ Sure.
 So I mean, how? What better way to prove it to you than to do it first and then talk about it?
 
 [02:20:29] Art Bell:  
-Oh, you're you're listen. You're absolutely right. That's a whale of a story. That's a beaut. That's a real beaut. Maybe that man encountered somebody who had deciphered the nature of time travel, the way to achieve time travel. I really do believe that there is a way to do it. There are ways to travel in time. And again, you've got to think about this a little bit. Even assuming that it's not until we get to Pentium nine thousand that we discover time travel, if there is such thing, such an eventuality, which I believe there will be, then they could easily be here now. And there could be people who, along the way, discover it, and then it sort of blinks out. In terms of a retained technology, it just doesn't get out there. Wildcard line, you're on the air. Hello.
+Oh, you're you're listen. You're absolutely right. That's a whale of a story. That's a beaut. That's a real beaut. Maybe that man encountered somebody who had deciphered the nature of time travel, or the way to achieve time travel. I really do believe that there is a way to do it. There are ways to travel in time. And again, you've got to think about this a little bit. Even assuming that it's not until we get to Pentium nine thousand that we discover time travel, if there is such thing, such an eventuality, which I believe there will be, then they could easily be here now. And there could be people who, along the way, discover it, and then it sort of blinks out. In terms of a retained technology, it just doesn't get out there. Wildcard line, you're on the air. Hello.
 
 [02:21:17] Caller 23 (Vicky):  
 Good morning, Art.
@@ -2672,7 +2672,7 @@ But I had not heard that.
 Any theories? Do you have any theories about it at all? Anything? Any thoughts about what force might have produced that, or why?
 
 [02:36:47] Caller 26 (Kathleen):  
-I think somehow it is a time shift in some way, and of course, since the movies Matrix have come out, kind of makes you wonder. But I just have to wonder if it's not a time shift of some sort, and every now and then I will also dream about something occurring a day or two before it actually occurs.
+I think somehow it is a time shift in some way, and of course, since the movies Matrix have come out, it kind of makes you wonder. But I just have to wonder if it's not a time shift of some sort, and every now and then I will also dream about something occurring a day or two before it actually occurs.
 
 [02:37:09] Caller 26 (Kathleen):  
 So I think that somehow you know maybe we have perception of time.

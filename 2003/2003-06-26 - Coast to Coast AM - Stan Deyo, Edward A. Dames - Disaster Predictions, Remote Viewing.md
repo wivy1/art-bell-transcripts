@@ -29,16 +29,16 @@ Wow, it's the first time I can say that I've talked to a ghost.
 A ghost? Yes, here I am. The reports of my death and all that baloney.
 
 [00:13:45] Stan Deyo:  
-Well, I had the same thing happen to us down in Australia. We got a call one day from the New Zealand police, which is of course across the pond from us. But and they called and wanted to talk to me, and I said, "Well, okay, this is me." And he says, "Well, can you prove that you're alive?" And I said, "Well, I give you my driver's license number here in Australia or something." And somebody had gotten the same kind of thing on the email, and so they called their local police to check up and see if it was true.
+Well, I had the same thing happen to us down in Australia. We got a call one day from the New Zealand police, which is of course across the pond from us a bit. And they called and wanted to talk to me, and I said, "Well, okay, this is me." And he says, "Well, can you prove that you're alive?" And I said, "Well, I give you my driver's license number here in Australia or something." And somebody had gotten the same kind of thing on the email, and so they called their local police to check up and see if it was true.
 
 [00:14:12] Art Bell:  
 That was about like the third or fourth time around for me, Stan. So I'm almost used to it. If you can get used to your death being reported, I'm almost used to it. Let's get to what's happening, Stan. Holly called me, and kind of freaked me out earlier today.
 
 [00:14:26] Stan Deyo:  
-Yeah, it was quite a shock to us too, because we're not in a big city here. We're about 15 miles out of Pueblo, which only has 100,000 people in it. And Holly's been working to finish the new book here that we hope will be out on CD and printed copy in a couple of months. But anyway, she needed to research something at the bookstore down in town, so we went driving down there, and the bookstore has it's one of the bigger chains, and it had a section in meteorology, which is what she was looking for. Was a wind map.
+Yeah, it was quite a shock to us too, because we're not in a big city here. We're about 15 miles out of Pueblo, which only has 100,000 people in it. And Holly's been working to finish the new book here that we hope will be out on CD and printed copy in a couple of months. But anyway, she needed to research something at the bookstore down in town, so we went driving down there, and the bookstore has it's one of the bigger chains, and it had a section in meteorology, which is what she was looking for, was a wind map.
 
 [00:14:56] Art Bell:  
-Told me she was looking for a wind map. Yes, and it strangely, wind maps don't exist anymore, and they've all been pulled from libraries and other. Is that really true?
+She told me she was looking for wind maps, yes, and strangely, wind maps don't exist anymore, and they've all been pulled from libraries and other. Is that really true?
 
 [00:15:08] Stan Deyo:  
 Well, I haven't been able to check all the libraries, but this is what this strange individual told us:
@@ -652,7 +652,7 @@ I know, and they know, and they don't say, well, you know, he's full of baloney,
 Well,
 
 [01:14:03] Art Bell:  
-Instead of looking at the sort of thing they looked at, we're trained to look at, and still, for the most part, look at. You know, I-I've asked him. I said, why don't you look at some of this incredible material that Ed Dames is talking about all the time, and they all say I don't want to do that. I don't want to look at those kind kinds of events. Why do you think?
+Instead of looking at the sort of thing they looked at and were trained to look at, and still, for the most part, look at. You know, I-I've asked him. I said, why don't you look at some of this incredible material that Ed Dames is talking about all the time, and they all say I don't want to do that. I don't want to look at those kind kinds of events. Why do you think?
 
 [01:14:27] Edward A. Dames:  
 Because if they become tainted with those kinds of very controversial things, you can't be a conservative scientist or a technician or a writer, and or a radio announcer and talk about UFOs and talk about the Grays and talk about crop circles and agriglyphs. You cannot do that and maintain your credibility. That's why I don't need to be politically correct, and I am not. And but I get but my life is very interesting. Getting more interesting all the time.
@@ -784,7 +784,7 @@ That's right. So the world still works in much the same way it did before. If yo
 Nothing new under the sun, but there are more people. There are more people. Nothing new, but more people. So the percentages of things good and bad are higher than before.
 
 [01:21:34] Art Bell:  
-Huh. All right.
+Uh-huh. All right.
 
 [01:21:35] Edward A. Dames:  
 There's still as much carnage and barbarism as the time of Vlad the Impaler.
@@ -1372,7 +1372,7 @@ Wait out storms are to wait out storms because if the earth turns, not only do y
 That's right. Yes. Yes.
 
 [02:05:52] Edward A. Dames:  
-So when all that energy is translated into the atmosphere, the winds are going to pick up. Now I've talked to NOAA scientists in Boulder about National Oceanographic and atmospheric administration scientists about this, and I've asked them to do some back-of-the-envelope calculations for me on, let's say, a 12 degree per pole shift. So essentially, you're going to get 300 mile an hour winds picking up and lasting for we can have two weeks and then dying down gradually. That's why people are underground.
+So when all that energy is translated into the atmosphere, the winds are going to pick up. Now I've talked to NOAA scientists in Boulder about National Oceanographic and atmospheric administration scientists about this, and I've asked them to do some back-of-the-envelope calculations for me on, let's say, a 12 degree per pole shift. So essentially, you're going to get 300 mile an hour winds picking up and lasting for a week and a half, two weeks, and then dying down gradually. That's why people are underground.
 
 [02:06:18] Art Bell:  
 Well, that'll take things right down to the ground. If you had a 300 mile an hour wind, they're going to be island wipers. I mean, you know, things that only mainland wipers. Whatever a 300 mile an hour wind tears over, it takes with it. I mean, oh yeah,
@@ -1417,7 +1417,7 @@ That antenna of yours hanging right there is such a big thing.
 I sketched your antenna.
 
 [02:11:43] Art Bell:  
-Well, you know what, Ed? Okay, we'll get into this in a second, but that's not a hard call, Ed, because I'm talking about almost nothing else.
+Well, you know what, Ed? Okay, we'll get into this in a second, but that's not a hard call, Ed, because I've been talking about almost nothing else.
 
 [02:11:52] Edward A. Dames:  
 Yes, you have, but it didn't occur to me that that would be. I was thinking it would be something like your cat or Ramona or something like that. But there it was. I sketched this friggin antenna.
@@ -1690,7 +1690,7 @@ Does the remote viewing that you've done, Ed, lead to the same catastrophic conc
 It's going to go fallow for a while. The garden's going to go fallow for a while. Yeah, that conclusion, and it's not going to be pretty as we go through the transition, *Mad Max* scenarios and things like that. But it will eventually in something that is pretty, and there will be another race here to help us rebuild, which is good.
 
 [02:26:07] Art Bell:  
-I know, but if you talk too much about the bright side on the other end there, wherever in the world that is, then you're going to sound like the New Agers.
+Well, I know, but if you talk too much about the bright side on the other end there, wherever in the world that is, then you're going to sound like the New Agers.
 
 [02:26:14] Edward A. Dames:  
 Hey, they they. Hey, I I resemble that.
@@ -1744,10 +1744,10 @@ No, we have, yeah, very much. So the planet is a garden. That's why there's not 
 We are a garden.
 
 [02:28:25] Edward A. Dames:  
-We are a garden, and souls are being harvested from the garden. and
+We are a garden, and souls are being harvested from the garden. And that's what this place is.
 
 [02:28:32] Art Bell:  
-That's what this place. That's so familiar. Somebody named John Lear told me that so many years ago, and I cringed then, and I cringe now. We're a garden,
+That's so familiar. Somebody named John Lear told me that so many years ago, and I cringed then, and I cringe now. We're a garden,
 
 [02:28:41] Edward A. Dames:  
 Yeah.
@@ -1846,7 +1846,7 @@ I have a question for you, dealing with Planet X. Have you had an opportunity to
 Negative. Negative. Have not.
 
 [02:35:11] Caller 1:  
-All right. I was wondering, he has gone into this in depth and he has presented a great deal of material, very upfront, very honest, and he is not a mouthpiece of the government, he's being very straightforward. I was wondering if there would be any possibility in the future if you would be able to talk with him and if you could give an update further down the road on future details and information.
+All right. I was wondering, since he has gone into this in depth and he has presented a great deal of material, very upfront, very honest, and he is not a mouthpiece of the government, he's being very straightforward. I was wondering if there would be any possibility in the future if you would be able to talk with him and if you could give an update further down the road on future details and information.
 
 [02:35:42] Art Bell:  
 All right, sir. Let me interrupt you. This guest, whoever it was, I'm sorry, I don't know myself. Predict or does say that Planet X is real and so forth and so on. Is that the upshot?
@@ -1929,7 +1929,7 @@ It's like that.
 Yeah, it's that simple, as well as that strange.
 
 [02:38:52] Art Bell:  
-All right, east of the Rockies, you're on the air with Major Dames. Hello there.
+All right, east of the Rockies, you're on the air with Major Ed Dames. Hello there.
 
 [02:38:56] Caller 3 (Connor):  
 Thank you very much, Art.
