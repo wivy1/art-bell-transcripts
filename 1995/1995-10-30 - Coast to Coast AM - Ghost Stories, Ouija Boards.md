@@ -2671,7 +2671,13 @@ Yeah. I just wanted to mention. I don't think anybody's told you, but one of you
 Who?
 
 [02:41:20] Caller 27:  
-Maria Muldaur. Is going to be in Fairbanks. Fairbanks, Alaska.
+Maria Muldaur.
+
+[02:41:22] Art Bell:  
+Is going to be in Fairbanks?
+
+[02:41:23] Caller 27:  
+Fairbanks, Alaska.
 
 [02:41:24] Art Bell:  
 Oh, I hope everybody in Fairbanks says hi. Art said hi to Maria.
