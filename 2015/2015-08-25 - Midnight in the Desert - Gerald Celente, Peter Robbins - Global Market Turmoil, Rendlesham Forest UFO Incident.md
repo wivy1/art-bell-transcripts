@@ -7,7 +7,10 @@
 [00:00:16] Art Bell:  
 From the high desert and the Great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be around the world, each and every time zone covered by this program. Midnight in the Desert. I'm Art Bell. Great to be here again tonight, folks. Two rules for my show: no bad language, no bad language. Don't need it. And only one call per show. Now, I want to start out tonight. Actually, we're going to do a lot tonight, but I'm going to start out by beating the great conspiracy machine out there. Do you remember I said there's something strange going on about September, right? All right, if you're near your computer or your smartphone, do me a favor now, right now, just go to Google and type 9-23-15 into Google. By the way, I will credit my associate producer John and Dr. J actually with this. And this will freak you out. There's no two ways about it. Now, as you may know, CERN is getting ready to do an experiment, possibly on that date, according to some, which could be to create a black hole, or it could be to create a black hole and a wormhole. We're not sure. Either way, most physicists will admit that there is some universal risk to what they might be doing. Not much, maybe, but some universal risk. So by now, you've probably Googled 9-23-15, and you see all the Armageddon, end of world, end of times like articles that are written in there. Now I've got another job for you, and this one may, well, it may freak you out completely. If you have Google Maps or you have Google Earth, I don't care which. Try this: go to Google Maps or to Google Earth, and in the search box, type in 9-23-15. You got that? 9-23-15, either into Google Earth or Google Maps, and I will wait a moment, so that you have an opportunity to be properly freaked out. What's going to come up? It just doesn't seem right. But what's going to come up is going to be, if you're on a map, you're going to see the location of, guess what, CERN in Switzerland. If you go to Google Earth and you put in that date, I mean it shouldn't want dates at all. But anyway, if you put in that date into the search place where you ought to put, you know, longitude and latitude, it's going to come up with a picture of CERN, the CERN labs in Switzerland, and if that's not enough for you, a ham radio friend today told me that right, I guess on the front lawn of the CERN facility, they have a big statue, and that statue is Shiva the Destroyer. What kind of statue is that to have in front of you know in front of CERN Shiva the Destroyer? My goodness. So anyway, you can have a little fun or fear over all of this. It is freaky. There's no two ways about Shiva the Destroyer. So the internet is, as I told you, going absolutely berserk over September, and now tonight, perhaps you see why.
 
-All right. Well, also going berserk and mostly down are the world's stock markets, and it's serious enough that I thought we should have somebody who knows what the hell they're doing in this area on, and that would be Gerald Celente. Gerald is a pioneer trend strategist. Founded the Trends Research Institute in 1980. He is author of the national bestseller *Trends 2000* and *Trend Tracking* (“far better than *Megatrends*”; Warner Books), and publisher of the internationally distributed quarterly *Trends Journal*. For more than three decades, Celente has built his reputation as a fearless teller of the truth. We can use those, right? An accurate forecaster and an analyst whose expertise crosses many arenas, from economics to politics, health, science, and more. Good. We can ask him about Trump. More important, Celente is pure political atheist. Is there such a thing? Unencumbered by political dogma, rigid ideology, or conventional wisdom, Celente, whose motto is "Think for yourself," observes and analyzes the current events, forming future trends, seeing them for what they are, not as what he would like them to be. He'll be with us for this hour, and then we're going to talk to Peter Robbins about the Rendlesham Forest UFO incident. So, everybody, sit tight. Coming up in a moment, Gerald Celente. Ah, great bumper to start this out with. All right. So here is Gerald Celente. Hi, Gerald.
+All right. Well, also going berserk and mostly down are the world's stock markets, and it's serious enough that I thought we should have somebody who knows what the hell they're doing in this area on, and that would be Gerald Celente. Gerald is a pioneer trend strategist. Founded the Trends Research Institute in 1980. He is author of the national bestseller *Trends 2000* and *Trend Tracking* (“far better than *Megatrends*”; Warner Books), and publisher of the internationally distributed quarterly *Trends Journal*. For more than three decades, Celente has built his reputation as a fearless teller of the truth. We can use those, right? An accurate forecaster and an analyst whose expertise crosses many arenas, from economics to politics, health, science, and more. Good. We can ask him about Trump. More important, Celente is pure political atheist. Is there such a thing? Unencumbered by political dogma, rigid ideology, or conventional wisdom, Celente, whose motto is "Think for yourself," observes and analyzes the current events, forming future trends, seeing them for what they are, not as what he would like them to be. He'll be with us for this hour, and then we're going to talk to Peter Robbins about the Rendlesham Forest UFO incident. So, everybody, sit tight. Coming up in a moment, Gerald Celente. Ah, great bumper to start this out with.
+
+[00:06:24] Art Bell:  
+All right. So here is Gerald Celente. Hi, Gerald.
 
 [00:06:28] Gerald Celente:  
 Hello, Art.
@@ -281,7 +284,10 @@ NASA has confirmed that the Earth will experience 15 days of total darkness betw
 A strange wave of sightings of a ray or a beam of light is showing up in recent days in different parts of the world. A Facebook page UFO Only has released some amazing images taken by several eyewitnesses. The phenomenon has been reported in Genoa, Italy, Florida, and Mexico. This beam of light is reminiscent of the beam that is present on some famous pyramids in the world just a few years ago. But website `metabunk.org` thinks there's another explanation: a rolling shutter, which means that the image is recorded one row or column in a portrait orientation at a time, and not simultaneously. Rolling capture is a method of image capture in which a still picture of each frame of a video is captured not by taking a snapshot of the entire scene at a single instant in time, but rather scanning across the scene rapidly, either vertically or horizontally. In other words, not all parts of the image of the scene are recorded at exactly the same instant. Of course, during playback, the entire image of the scene is displayed at once, as if it represents a single instant in time. This produces predictable distortions of fast-moving objects or rapid flashes of light. The advantage of this method is that the image sensor can continue to gather photons during the acquisition process, thus effectively increasing sensitivity. The effect is most noticeable when imaging extreme conditions of motion or the fast flashing of light. Rolling shutter, aliens, or something else? Take a look at the photos yourself and let us know what you think at `darkmatternews.com`. I'm Leo Ashcraft for Dark Matter News.
 
 [00:28:51] Art Bell:  
-Doom and gloom show, huh? How retro. Next, you're going to tell me the world as we know it is going to turn upside down on Y2K. Oh, wait, nothing happened. Well, you know why it didn't happen. This is such a bogus thing. Yeah, it didn't happen, and it's because we warned everybody and they fixed it. If nobody had done anything about Y2K, it would have been a horrible mess, but they fixed it because we screamed bloody murder, and then nothing happens. So then you blame us. And yeah, this is kind of I don't know, warmly reminiscent of doom and gloom of all sorts. Gerald Celente and I really did figure he was going to come on and say, "Oh, everybody, relax, take it easy, take a deep breath. Your 401(k) is fine, no problem." So yeah, it's retro, but it's cool. Gerald, welcome back.
+Doom and gloom show, huh? How retro. Next, you're going to tell me the world as we know it is going to turn upside down on Y2K. Oh, wait, nothing happened. Well, you know why it didn't happen. This is such a bogus thing. Yeah, it didn't happen, and it's because we warned everybody and they fixed it. If nobody had done anything about Y2K, it would have been a horrible mess, but they fixed it because we screamed bloody murder, and then nothing happens. So then you blame us. And yeah, this is kind of I don't know, warmly reminiscent of doom and gloom of all sorts. Gerald Celente. And I really did figure he was going to come on and say, "Oh, everybody, relax, take it easy, take a deep breath. Your 401(k) is fine, no problem." So yeah, it's retro, but it's cool.
+
+[00:29:47] Art Bell:  
+Gerald, welcome back.
 
 [00:29:48] Gerald Celente:  
 No, thank you.
@@ -506,7 +512,10 @@ You know, I don't know. I can't say. You know, but again, I don't give financial
 All right, gotcha. Thank you, buddy. Thank you for being on.
 
 [00:47:55] Art Bell:  
-Peter Robbins is an investigative writer specializing in the subject of UFOs. He has been involved in the field more than 35 years as a writer, researcher, investigator, lecturer, activist, and author. A regular fixture on radio shows in the U.S. and U.K., Peter has appeared as a guest on and been consultant to numerous TV programs and documentaries. Spoken on UFOs related subjects for local, regional, national, and international conferences, public service groups, assorted schools, universities, business libraries, and scientific organizations. Peter is the co-author of the British bestseller *Left at East Gate* (that was a good one): *A Firsthand Account of the Rendlesham Forest UFO Incident, Its Cover-Up and Investigation*, as well as the author of Deliberate Deception: A Case of Disinformation in the UFO Research Community. No! Disinformation in ufology? It can't be. So, Peter Robbins, welcome.
+Peter Robbins is an investigative writer specializing in the subject of UFOs. He has been involved in the field more than 35 years as a writer, researcher, investigator, lecturer, activist, and author. A regular fixture on radio shows in the U.S. and U.K., Peter has appeared as a guest on and been consultant to numerous TV programs and documentaries. Spoken on UFOs related subjects for local, regional, national, and international conferences, public service groups, assorted schools, universities, business libraries, and scientific organizations. Peter is the co-author of the British bestseller *Left at East Gate* (that was a good one): *A Firsthand Account of the Rendlesham Forest UFO Incident, Its Cover-Up and Investigation*, as well as the author of Deliberate Deception: A Case of Disinformation in the UFO Research Community. No! Disinformation in ufology? It can't be.
+
+[00:49:02] Art Bell:  
+So, Peter Robbins, welcome.
 
 [00:49:06] Peter Robbins:  
 Hey, stranger. Long time no speak.
@@ -917,6 +926,9 @@ Go ahead.
 [01:28:36] Art Bell:  
 Sorry about that.
 
+[01:28:38] Peter Robbins:  
+No problem.
+
 [01:28:39] Art Bell:  
 So, all right. So,
 
@@ -1166,13 +1178,19 @@ Well, let's find out.
 Yes, by all means,
 
 [01:44:36] Art Bell:  
-What the listeners think about this and whether they think it's a good idea, whether it's productive, or whether it's just going to harm everything that's already harmed enough, frankly, in this whole area. So what I would like to do is invite you all to call. Maybe it's not hitting you the way it's hitting me, but I think I've described, frankly, how it's hitting me. So, anybody willing to call, willing to discuss this, let's do it. It is controversial. It's here's our number: area code 952-225-5278. I want to know how this is hitting all of you. Again, area 952-225-5278, and of course the Skypes North America at MITD51, and outside of North America, the rest of the world at MITD55. And again, here is Peter Robbins. I'm sorry, Peter, but the way I read it is, I feel used, kind of like you're using me to just sort of blast away here, and I don't, I don't like it.
+What the listeners think about this and whether they think it's a good idea, whether it's productive, or whether it's just going to harm everything that's already harmed enough, frankly, in this whole area. So what I would like to do is invite you all to call. Maybe it's not hitting you the way it's hitting me, but I think I've described, frankly, how it's hitting me. So, anybody willing to call, willing to discuss this, let's do it. It is controversial. It's here's our number: area code 952-225-5278. I want to know how this is hitting all of you. Again, area 952-225-5278, and of course the Skypes North America at MITD51, and outside of North America, the rest of the world at MITD55.
+
+[01:45:37] Art Bell:  
+And again, here is Peter Robbins. I'm sorry, Peter, but the way I read it is, I feel used, kind of like you're using me to just sort of blast away here, and I don't, I don't like it.
 
 [01:45:50] Peter Robbins:  
 I appreciate that, and I'm sorry you feel that way, Art. Look, it's your show, and it's my first time back as a guest. But yeah, all right,
 
 [01:46:00] Art Bell:  
-All right, hold on. I'm going to take some calls. I mean, let's see how the audience feels about it. Amy on Skype, you're on the air.
+All right, hold on. I'm going to take some calls. I mean, let's see how the audience feels about it.
+
+[01:46:04] Art Bell:  
+Amy on Skype, you're on the air.
 
 [01:46:08] Caller 1 (Amy):  
 Hi, Art. Thanks for having me again on the show.
@@ -1235,7 +1253,10 @@ All right, go ahead, answer that question, why don't you, Peter? How could it be
 Well, it's not bigger than the crash that set everything off. What it is is it's thirty-four and a half years old, rather than sixty-eight years old. Almost all of the principals are alive, are there to be questioned, to give testimony. The evidence is multiple. It's not. I think we're comparing apples and oranges here. One is the seminal case in UFO history. The other one is the most active, important one we have to work with today. That has parts of everything that we look for in a UFO investigation. In one case, with credible witnesses, lots of actual scientific and documentary evidence. But you know, I it's not a contest who's bigger.
 
 [01:48:31] Art Bell:  
-Okay, all right, all right. That answers it. Hello there on the phone. You're on the air with Peter Robbins.
+Okay, all right, all right. That answers it.
+
+[01:48:35] Art Bell:  
+Hello there on the phone. You're on the air with Peter Robbins.
 
 [01:48:39] Caller 2 (Tom):  
 Hey, this is Tom from Florida. Yeah, I think it's. I think personally, it's more important to discuss the actual event for people who aren't aware of it as much as others, than to just talk about two different sides arguing about the subject. Because, I mean, it does sound like it's a very significant event. It's very interesting. Personally, I think there's two possibilities. That it, you know, I don't think throwing out the whole time travel aspect is a good idea because it's a very interesting one. And the other one could be maybe it was a secret military test to see how the base would react to an occurrence of that type.
@@ -1330,7 +1351,10 @@ Any device that has a webcam, whether it's a laptop, a tablet, or a smartphone, 
 Toronto Police said the couple reported the incident immediately after they received the pictures on July 23rd, adding that an investigation is ongoing and the computer had been seized for analysis. Dark Matter News needs you. We are going to select a few key people to expand our correspondent network. Send your resume along with a headshot. We need to make sure you're not an alien, so send that headshot to `darkmatternews.com`. I'm Leo Ashcraft for Dark Matter News.
 
 [02:00:52] Art Bell:  
-Not going to love so much what's coming up. I get messages on computer as I do the program, Peter. I'm going to read you one screen of my latest messages right now. Okay, here they come from Chuck. You're right, Art. Your guest is being argumentative. Sounds like a crybaby gives and it gives him a weak defensive tone. Not good. Hope you can stick to the subject for the rest of the show. From Andrew, Art. Glad you feel the same way. Sent a message earlier on here. Then you express the same feelings on the air a few minutes later. I was excited for a classic UFO landing discussion, but what we got used for is his petty fight. Thanks for speaking up. Or from Jocko in New York City, Art. Sounds like this guy's going to cry. What a baby! Totally discredits himself. Let the accused, which isn't him, defend themselves. Or D initial only. Hey Art, I got to say it for old times' sake. This guest bonk! Mary: I hate to be negative, but this guy seems like a whining, pretentious pop. Scott in Andover. Well, I'm enjoying the show tonight. I don't feel a good use of airtime though to discuss nitpicking between Lieutenant Colonel Halt and Mister Robbins. Mark says I think the dispute being aired right now is not necessarily compelling radio, but it is very illustrative of the noise in this field that muddles the waters so badly. How much is disinformation, and how much is ideological headbutting? And finally, Allison-that's where my screen ends at the moment. What I heard was petty, depressing, and unprofessional, or not professional. Let me tell your guest, please tell your guest to air his dirty laundry elsewhere. Most people don't want to hear this kind of thing. Your guest is making the other guy look better, and it kind of probably gets worse from there. What do you think, Peter?
+Not going to love so much what's coming up. I get messages on computer as I do the program, Peter. I'm going to read you one screen of my latest messages right now. Okay, here they come from Chuck. You're right, Art. Your guest is being argumentative. Sounds like a crybaby gives and it gives him a weak defensive tone. Not good. Hope you can stick to the subject for the rest of the show. From Andrew, Art. Glad you feel the same way. Sent a message earlier on here. Then you express the same feelings on the air a few minutes later. I was excited for a classic UFO landing discussion, but what we got used for is his petty fight. Thanks for speaking up. Or from Jocko in New York City, Art. Sounds like this guy's going to cry. What a baby! Totally discredits himself. Let the accused, which isn't him, defend themselves. Or D initial only. Hey Art, I got to say it for old times' sake. This guest bonk! Mary: I hate to be negative, but this guy seems like a whining, pretentious pop. Scott in Andover. Well, I'm enjoying the show tonight. I don't feel a good use of airtime though to discuss nitpicking between Lieutenant Colonel Halt and Mister Robbins. Mark says I think the dispute being aired right now is not necessarily compelling radio, but it is very illustrative of the noise in this field that muddles the waters so badly. How much is disinformation, and how much is ideological headbutting? And finally, Allison (that's where my screen ends at the moment): "What I heard was petty, depressing, and unprofessional, or not professional. Let me tell your guest, please tell your guest to air his dirty laundry elsewhere. Most people don't want to hear this kind of thing. Your guest is making the other guy look better, and it kind of probably gets worse from there."
+
+[02:02:52] Art Bell:  
+What do you think, Peter?
 
 [02:02:53] Peter Robbins:  
 Well, I think I made the wrong decision to take the course that I did on the show, and I'm sorry I've disappointed your listeners.
@@ -1360,7 +1384,10 @@ Well, he should have tested it then, brought his £20, laid it on the line, and 
 It was made very clear to us, Art. And you can check that out with Mr. Halt to the conference organizer.
 
 [02:03:49] Art Bell:  
-I'm not going to argue with any of this because I can't. Twin Cities, you're on the air. Hello.
+I'm not going to argue with any of this because I can't.
+
+[02:03:52] Art Bell:  
+Twin Cities, you're on the air. Hello.
 
 [02:03:56] Caller 4:  
 Hello.
