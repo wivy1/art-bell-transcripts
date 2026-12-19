@@ -1253,7 +1253,7 @@ Let's see if we can hear this. Now that sounded like something else to me. What 
 I believe it says, "Got some candy."
 
 [01:14:49] Art Bell:  
-I'm not sure I hear that. Let me try that one again. Why, there's no question I'm hearing something, but I'm not sure I'm hearing the same thing you are. But this, I guess, it's all some of the ones that are not as clear are somewhat subjective. No question.
+I'm not sure I hear that. Let me try that one again. Why, there's no question I'm hearing something, but I'm not sure I'm hearing the same thing you are. But this, I guess, it's all some of the ones that are not as clear are somewhat subjective. No question about that.
 
 [01:15:08] Barbara McBeath:  
 Right. You know, there are some of the voices people hear different things, but the case is that there is a voice that shouldn't be there.
@@ -2291,7 +2291,7 @@ Number 11.
 Number 11. Let's see. I thought more like Bridge over the River Kwai, but-
 
 [02:03:06] Barbara McBeath:  
-It kind of had a west, like an old west.
+It kind of had a whistle, like an old whistle.
 
 [02:03:08] Caller 6 (Shannon):  
 The last five notes.
