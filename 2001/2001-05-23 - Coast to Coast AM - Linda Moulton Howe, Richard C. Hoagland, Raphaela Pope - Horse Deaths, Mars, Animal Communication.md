@@ -581,7 +581,13 @@ Yes.
 I stick by it.
 
 [00:38:29] Art Bell:  
-You mean 2001? 2001. Well, I mean you were really correct because 2000 itself was kind of anticlimactic. A lot of what people thought would happen didn't happen. However, almost all of it now appears to be happening in 2001. So you were right on the money. Ding, ding, ding, ding. Thanks for the report, Richard. We're out of time. We got to go.
+You mean 2001?
+
+[00:38:30] Richard C. Hoagland:  
+2001.
+
+[00:38:32] Art Bell:  
+Well, I mean you were really correct because 2000 itself was kind of anticlimactic. A lot of what people thought would happen didn't happen. However, almost all of it now appears to be happening in 2001. So you were right on the money. Ding, ding, ding, ding. Thanks for the report, Richard. We're out of time. We got to go.
 
 [00:38:52] Richard C. Hoagland:  
 Take care. Good night, my friend.

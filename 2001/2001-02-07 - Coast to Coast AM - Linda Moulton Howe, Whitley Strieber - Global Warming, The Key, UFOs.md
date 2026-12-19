@@ -1009,7 +1009,10 @@ I will have absolutely. I'll have a picture of it. I can't. I don't have one now
 Can't wait. West of the Rockies, you're on the air with Whitley Strieber and Art Bell.
 
 [01:56:19] Caller 8:  
-Good morning. Good morning. Welcome back, Art. We've been praying for you and your family, and well, obviously, prayers work.
+Good morning. Good morning. Welcome back, Art. We've been praying for you and your family, and...
+
+[01:56:24] Art Bell:  
+Well, obviously, prayers work.
 
 [01:56:25] Art Bell:  
 Yeah, they do.

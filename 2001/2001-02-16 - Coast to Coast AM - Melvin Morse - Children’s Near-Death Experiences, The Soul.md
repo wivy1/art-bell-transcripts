@@ -1336,8 +1336,11 @@ But I, you know, let's face it. I mean, you know, these are just books written t
 [01:41:47] Art Bell:  
 Mm-hmm. All right. I would like to tentatively go to the phones here and see what we get. I think I have a pretty good hint, but I would ask my audience, you folks out there, keep it civil because I'm seeing these comments that are coming in, and I know what they mean. It means there's a bunch of people out there with Bible in their hand right now, and they're thumping on it, and they're dialing, and they're thumping on it, and they're dialing, and when they get in, look out. So we'll just see what we get out there. Wildcard line, you're on the air.
 
+[01:42:23] Art Bell:  
+Hi.
+
 [01:42:24] Caller 1 (Zen Man):  
-Hi. Hi. Good evening, gentlemen. This is the Zen Man from Alaska.
+Hi. Good evening, gentlemen. This is the Zen Man from Alaska.
 
 [01:42:28] Art Bell:  
 The Zen Man from Alaska.
