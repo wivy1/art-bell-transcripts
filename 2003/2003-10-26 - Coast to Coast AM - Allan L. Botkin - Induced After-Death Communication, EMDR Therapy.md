@@ -2033,7 +2033,13 @@ Exactly, and that's all part of the basic research around this kind of stuff, an
 Because when we get to that magic point where these two meet, then we get the resources of science really bearing down on, on trying to. Once they figure they can nail one thing down, then they'll plunge in and we'll get research into all kinds of things that have been sort of blown off by science. Yeah. Okay. East of the Rockies, you're on the air with Dr. Botkin. Hello.
 
 [02:38:37] Caller 14 (Michael):  
-Yes, Dr. Botkin. This is Michael in Norfolk, Virginia. Hi. Let me just take off from what Art just said. Technology meeting the paranormal world.
+Yes, Dr. Botkin. This is Michael in Norfolk, Virginia.
+
+[02:38:40] Allan L. Botkin:  
+Hi.
+
+[02:38:41] Caller 14 (Michael):  
+Let me just take off from what Art just said. Technology meeting the paranormal world.
 
 [02:38:51] Art Bell:  
 Yeah.
