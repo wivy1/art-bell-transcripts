@@ -164,7 +164,7 @@ Right,
 And you have a guy by the name of you know Obama who decides to do Obamacare, which just pumps steroids into the old system.
 
 [00:14:09] Art Bell:  
-Yeah, you know, I can't really even argue with that. I under Obamacare, my insurance has gone up substantially. I mean, really substantial. I've got Medicare. What do I care? My wife and my child, theirs has gone up substantially, and they're healthy as little horses.
+Yeah, you know, I can't really even argue with that. I under Obamacare, my insurance has gone up substantially. I mean, really substantially. I've got Medicare. What do I care? My wife and my child, theirs has gone up substantially, and they're healthy as little horses.
 
 [00:14:26] Ronald Klatz:  
 Well, I won't tell you about my situation. Well, yes, I will. Okay, I'm a physician. I'm healthy, right?
@@ -320,7 +320,7 @@ I don't think I said infinite life extension.
 Well, okay, that's right.
 
 [00:29:17] Ronald Klatz:  
-And twenty years of age.
+Like 120 years of age.
 
 [00:29:19] Art Bell:  
 Right, right, right. Yeah.
@@ -596,7 +596,7 @@ And Lex went on to the ripe old age of almost seventeen.
 Oh, that's really old.
 
 [00:40:36] Ronald Klatz:  
-It's incredibly old. The old, according to the American Kennel Club, the oldest Airedale they had on record was about seventeen a few months.
+It's incredibly old. The old, according to the American Kennel Club, the oldest Airedale they had on record was about seventeen and a few months.
 
 [00:40:45] Art Bell:  
 Well,
@@ -980,7 +980,7 @@ All right. So even if we could be kept alive through your the other medicines th
 Well, no, they don't cease to exist. They just the end pieces again. They're the end piece of the chromosome, and they get shorter and shorter and shorter. And they and as these and as the telomeres become shorter, they expose certain areas of DNA that lead to age related changes in the body. But they don't disappear entirely.
 
 [01:02:18] Art Bell:  
-All right, hold tight. I think I want to know more about that. I picture this little frayed telomere. A lot of questions, according to what I'm seeing on the Wormhole. So, how do we sound strange if you don't explain it? Right, the Wormhole is. People who are Time Traveler members have two privileges. One, they can go back and listen to old shows anytime they want. And two, they can use the Wormhole, which means you can send me a message as we do the program. So when I refer to it, that's what I'm talking about.
+All right, hold tight. I think I want to know more about that. I pictured this little frayed telomere. A lot of questions, according to what I'm seeing on the Wormhole. So, how do we sound strange if you don't explain it? Right, the Wormhole is. People who are Time Traveler members have two privileges. One, they can go back and listen to old shows anytime they want. And two, they can use the Wormhole, which means you can send me a message as we do the program. So when I refer to it, that's what I'm talking about.
 
 [01:02:54] Art Bell:  
 Doctor, welcome back. When we were talking about telomeres, and I was picturing them as these, I don't know, little sticks frayed on the end. No?
@@ -1076,7 +1076,7 @@ Nice way to say it.
 Yeah,
 
 [01:08:37] Ronald Klatz:  
-It's you know, we used to call it as something gone toast, and it really is.
+It's you know, we used to call it as something on toast, and it really is.
 
 [01:08:43] Art Bell:  
 Bottom line here, folks, seems to be if you can afford about four grand a month, beginning when you're how old, doctor?
@@ -1098,7 +1098,7 @@ Dark Matter News. I'm Leo Ashcraft. Well, maybe the mystery of the Black Knight 
 
 A moment caught on video as a ghost is moving a chair across the floor of a haunted house in front of a stunned paranormal investigator, ghost hunters who captured the footage while probing unusual goings on at the property said the sight left them gobsmacked. The spooky footage shows the moment a chair was apparently moved by a ghost across the floor of a haunted house. The investigators said it is strong evidence of the existence of ghostly spirits.
 
-A giant ancient monolith has been discovered off of Sicily's coast, and it may be up to 10,000 years old. A 130-foot stone monolith has been discovered in the sea off of the Italian coast, researchers say is at least 9,500 years old, but carbon dating says it may even be older. The find was made during a high-resolution mapping survey of the seafloor off the coast of Sicily. The stone is in 131 feet of water, at about 37 miles south of the Italian island. The regularly shaped stone is about 39 feet long and is estimated to weigh 15 tons. It has three 24-inch holes, two in its sides and a third one at one end that passes completely through from one side to the other. While the model's original function remains a mystery, while its original function remains a mystery, one guess made by the researchers is that it may have been used as a lighthouse, with the hole in the end holding a torch as a beacon. While the researchers have dated the model's age to approximately 9,500 BP, because at the time the region was inundated by the sea, and due to the dramatic rise in global sea levels that followed the end of the last ice age. But radiocarbon dating results from encrusted seashell deposits on the stone have dated it back to approximately 40,000 BCE. Of course, this could simply mean that the original stone was taken from the sea by the monolith crafters, but this does suggest that its construction could be much older. This find, along with other sites such as in Göbekli Tepe in Turkey, indicate that our ancestors were far more capable technologically than what is commonly accepted by mainstream science. The researchers addressed this in their publication, "The Monolith Found," supporting this technological capability, stating it was made of a single large block, it required a cutting, extraction, transportation, and installation, which undoubtedly reveals important technical skills and great engineering. So that belief that our ancestors lacked the knowledge, skill, and technology to exploit marine resources or make sea crossings is progressively being abandoned. I'm Leo Ashcraft for Dark Matter News.
+A giant ancient monolith has been discovered off of Sicily's coast, and it may be up to 10,000 years old. A 130-foot stone monolith has been discovered in the sea off of the Italian coast, researchers say is at least 9,500 years old, but carbon dating says it may even be older. The find was made during a high-resolution mapping survey of the seafloor off the coast of Sicily. The stone is in 131 feet of water, at about 37 miles south of the Italian island. The regularly shaped stone is about 39 feet long and is estimated to weigh 15 tons. It has three 24-inch holes, two in its sides and a third one at one end that passes completely through from one side to the other. While the monolith's original function remains a mystery, while its original function remains a mystery, one guess made by the researchers is that it may have been used as a lighthouse, with the hole in the end holding a torch as a beacon. While the researchers have dated the monolith's age to approximately 9,500 BP, because at the time the region was inundated by the sea, and due to the dramatic rise in global sea levels that followed the end of the last ice age. But radiocarbon dating results from encrusted seashell deposits on the stone have dated it back to approximately 40,000 BCE. Of course, this could simply mean that the original stone was taken from the sea by the monolith crafters, but this does suggest that its construction could be much older. This find, along with other sites such as in Göbekli Tepe in Turkey, indicate that our ancestors were far more capable technologically than what is commonly accepted by mainstream science. The researchers addressed this in their publication, "The Monolith Found," supporting this technological capability, stating it was made of a single large block, it required a cutting, extraction, transportation, and installation, which undoubtedly reveals important technical skills and great engineering. So that belief that our ancestors lacked the knowledge, skill, and technology to exploit marine resources or make sea crossings is progressively being abandoned. I'm Leo Ashcraft for Dark Matter News.
 
 [01:14:36] Art Bell:  
 If you want to come on the phone, it's area code 952-225-5278. That's 952-225-5278. If you want to come on Skype, go ahead and groan. I'm going to give out the instructions because a lot of people don't know. If you have a smartphone of virtually any description, download Skype. It's free, right? Skype is free. And then when you get it, become familiar with it, and add us to your contacts. Now, how do you do that? Well, it's simple. On Skype, you just hit the little plus sign. You know, like add a contact. And if you're in North America, you put in MITD51. That's as in Midnight in the Desert. MITD51. If you're outside North America, in the rest of the world, and we cover it all, same deal. Just hit the little plus sign. Add MITD55. That's MITD55 five five in the rest of the world, and you can call us for free. And when you're on a smartphone, you'll sound like a million dollars. And by the way, if you're listening on your smartphone, yes, there is a solution. If you're listening, just hit pause on what you're listening to when the phone call goes through. So it all works, and we're going to be using that a lot tomorrow night when we play a game called. Well, you want to know? Go to my Facebook site. It's going to be a lot of fun.
@@ -1939,7 +1939,7 @@ Yes, sir.
 Okay. I've got a question, but I've got a quick comment to the caller before who was having trouble with panic or whatever from smoking pot, if he can find a strain called God's Gift, I think he'll be favorably impressed.
 
 [02:02:22] Art Bell:  
-All right, that said, you have a question.
+All right, that said, do you have a question?
 
 [02:02:25] Caller 8 (Scott):  
 Yes, I do.
@@ -2221,7 +2221,7 @@ Good night.
 Stay on the line. I want to talk to you about something.
 
 [02:18:31] Art Bell:  
-All right, right, right. I will actually. Private and secret medical advice.
+All right, all right, right. I will actually. Private and secret medical advice.
 
 [02:18:40] Art Bell:  
 Keep an eye on my picture. From the sound of his voice, I might be getting younger and younger and younger, younger, younger.
