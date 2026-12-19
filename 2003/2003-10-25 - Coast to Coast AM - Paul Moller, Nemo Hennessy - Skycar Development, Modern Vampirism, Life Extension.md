@@ -1952,7 +1952,7 @@ You know that brings up another subject, and that is, how many things could I as
 Well, in so far as wanting to keep my own personal identity somewhat under control, not too much that's personal. But in terms of the teachings, in terms of what this is about as a religion, as a practice, the goals, the benefits, the means to achieve it, questioning drawbacks that other people might have concerns with, no problem. I mean, I'm here to talk to this audience.
 
 [02:34:24] Art Bell:  
-Yeah, sure.
+Yeah, sure. It's a good idea.
 
 [02:34:24] Nemo Hennessy:  
 Because we believe the very kind of people most likely to consider the temple are listening to us right now.

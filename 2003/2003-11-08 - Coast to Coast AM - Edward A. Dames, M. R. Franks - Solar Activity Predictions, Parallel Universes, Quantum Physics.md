@@ -1748,7 +1748,10 @@ Listen, I would like you to hold on for a second. We're coming up to a break. Al
 Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:31:20] Art Bell:  
-It is. I wonder if all of this, these parallel universes, this ability, all applies to the white bird in a golden cage on a winter's day in the rain. What do you think? Like the cat? Once again, Professor Franks and our caller. Caller, please continue.
+It is. I wonder if all of this, these parallel universes, this ability, all applies to the white bird in a golden cage on a winter's day in the rain. What do you think? Like the cat?
+
+[02:31:41] Art Bell:  
+Once again, Professor Franks and our caller. Caller, please continue.
 
 [02:31:46] Caller 5:  
 Okay. The point I was trying to make is that given our system of probable realities, the static system he was talking about, the vehicle we use to zip through from one reality to another is basically our belief systems, and because our belief systems are acting as a kind of like a power station that's drawing us to our experience, so the your beliefs basically are determining what where what probability you're zipping to, and so if you were wanting to end up in a safe universe, if you're believing in a safe universe, basically the earth you're living in is not going to turn into bacon, you know, based on the sun's reactions or whatever's going on there. But those people that are experiencing all these, looking for these signs that the universe is going to have a catastrophic ending, are grouping together. They're sharing their beliefs. They're talking about it, and they're basically through their belief systems gravitating, zipping through over to that static reality where the earth did come to an end.
