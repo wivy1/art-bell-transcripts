@@ -294,7 +294,7 @@ I think it has a long cycle, and it's getting it has an angry cycle, sort of lik
 Sun has PMS. So again, it would seem. I mean, who are you selling to at this point?
 
 [00:29:57] Edward A. Dames:  
-What I'm doing is, and the reason I looked at next global catastrophes, earthquakes, and things like that, is to be able to har to act as a herald to tell people to get ready and trust your unconsciousness, learn how to use it, trust it, or at least find somebody that knows how to use it and tell you where to go to save yourself and your family, that's all. Or to get out of the way. For instance, you know, predicting an earthquake. Not everybody's going to leave their home next to an, let's say, a volcanic eruption. We've got one scheduled for North Island, New Zealand, but a few people might, and that saves a few lives. But you have to build up a track record first.
+What I'm doing is, and the reason I looked at next global catastrophes, earthquakes, and things like that, is to be able to har to act as a herald to tell people to get ready and trust your own consciousness, learn how to use it, trust it, or at least find somebody that knows how to use it and tell you where to go to save yourself and your family, that's all. Or to get out of the way. For instance, you know, predicting an earthquake. Not everybody's going to leave their home next to an, let's say, a volcanic eruption. We've got one scheduled for North Island, New Zealand, but a few people might, and that saves a few lives. But you have to build up a track record first.
 
 [00:30:39] Art Bell:  
 Kind of like Luke used the Force.
