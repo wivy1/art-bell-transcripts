@@ -842,7 +842,7 @@ At seven o'clock in the morning, yes. But I get up about five o'clock to start a
 Yes. So you've got to get up actually shortly, and I'm going to let you go, Lyn. And thank you, just thanks a million times, buddy. And I will never, ever in my life forget the times we spent together.
 
 [01:18:36] Lyn Whitlake:  
-And I won't either, especially when we started radio together on that bootleg radio station at Amarillo Air Force Base.
+And I won't either, especially when we started radio together. I was on that bootleg radio station at Amarillo Air Force Base.
 
 [01:18:42] Art Bell:  
 Now you listen.

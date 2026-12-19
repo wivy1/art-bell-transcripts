@@ -336,7 +336,7 @@ Okay, Hilda. Well, thank you very much. I wish you the very best. We are all ter
 All right, let's go to the first-time caller line. That would be Tim in Kansas, someplace or another. Hi, Tim.
 
 [00:52:05] Caller 8 (Tim):  
-How we going?
+How's it going?
 
 [00:52:07] Art Bell:  
 It's going fine.
