@@ -1525,4 +1525,5 @@ Take care, Doctor Bruce Goldberg. And indeed it was a pleasure to have him on Dr
 
 On behalf of everybody, and there are many, who make Dreamland possible. I'm Art Bell. Thank you. Good night.
 
+[01:51:31] Dreamland announcer (recording):  
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe, but don't see. Please join us again next week at this time for Dreamland.
