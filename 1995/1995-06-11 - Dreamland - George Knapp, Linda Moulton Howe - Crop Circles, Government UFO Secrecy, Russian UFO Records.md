@@ -12,13 +12,13 @@ Sunday evening, and yes, once again, this is indeed Dreamland. Hi, everybody. I'
 I want to welcome KOMO, Biggie up in Seattle, Washington, now carrying Dreamland full time. One thousand on the dial in Seattle. I want to welcome WKNW in Sault Ste. Marie, Michigan. Welcome to the show. That's - let me see.
 
 [00:01:55] Linda Moulton Howe:  
-Circle about fifty feet in diameter, connected to another smaller circle by a straight line about 12 to 15 feet long. And I'm supposed to be getting those photographs next week from a photographer who went there, and I talked to tonight just very briefly before we went on the air, who told me that the formation is still there, very clear, very clean in this smoggy or this marshy boggy cattail. That was May 26th. On Thursday, June 1, a few days later, in a barley field in the far northeastern corner of Maryland, in a small area, the director of a local community school was puzzled to find three rectangles quite neatly carved in a barley field behind the school. Each rectangle was approximately 17 feet long and about 4 to 5 feet wide. In the same barley field, in approximately a one-third square mile area, there were several other areas of down barley, not like rectangles, as much as they were simply odd shapes with very complex layers of the plant stems.
+Circle about fifty feet in diameter, connected to another smaller circle by a straight line about 12 to 15 feet long. And I'm supposed to be getting those photographs next week from a photographer who went there, and I talked to tonight just very briefly before we went on the air, who told me that the formation is still there, very clear, very clean in this smoggy or this marshy boggy cattail. That was May 26th. On Thursday, June 1, a few days later, in a barley field in the far northeastern corner of Maryland, in a small area, the director of a local community school was puzzled to find three rectangles quite neatly carved in a barley field behind the school. Each rectangle was approximately 17 feet long and about 4 to 5 feet wide. In the same barley field, in approximately a one-third square mile area, there were several other areas of downed barley, not like rectangles, as much as they were simply odd shapes with very complex layers of the plant stems.
 
 I've been there. We've collected plant samples. I was looking at things such as four layers of barley laid down in ninety-degree angles on top of each other in four directions, so that you had one layer to the ground going one direction, and then over that was another layer of barley going at a ninety-degree angle, and above that was another layer of barley going yet another ninety-degree angle, and on top of that, more barley going another. So it almost looked like a plaid, if you can imagine that. And we have seen this kind of complex layering also in the formations in England, and we are trying to find out, of course, what might be able to create these kinds of formations. And as as of today, we are watching these fields in Maryland. We are have already heard just preliminarily that the nodes are quite swollen in the plants collected from those formations with reoriented growth nodes, very similar to what we have found in England. But again, we are not certain of the cause.
 
-Now, one interesting note is May 31st through and that June 3rd, 4th period, there was there were no storms in this particular part of Maryland. There is no known source for the down barley plants as of this date, and we are going to study the plants now for further physical data, and I'll report more when I know them.
+Now, one interesting note is May 31st through and that June 3rd, 4th period, there was there were no storms in this particular part of Maryland. There is no known source for the downed barley plants as of this date, and we are going to study the plants now for further physical data, and I'll report more when I know them.
 
-Now, exactly the same date that the strange barley, we'll call them down plants because they aren't exactly formations as in England, were found in Maryland. On that same day in Sussex, England, northeast of Alfriston, a 250-foot-long formation was found, extremely neatly cut into barley in Sussex. And this was referred to as looking like the Catherine's Wheel, a symbol related to an alleged saint going back to 400 A.D. who was heard on a wheel that had scythes coming out in four positions around it, and the woman apparently, in touching this wheel, she was supposed to have been hurt on this wheel. When she touched the wheel, it broke apart, and later the church declared her as a saint. Well, it's been known as Catherine's Wheel since that period of time, and this formation in Sussex on June 1 looks like a Catherine's Wheel for whatever reasons.
+Now, exactly the same date that the strange barley, we'll call them downed plants because they aren't exactly formations as in England, were found in Maryland. On that same day in Sussex, England, northeast of Alfriston, a 250-foot-long formation was found, extremely neatly cut into barley in Sussex. And this was referred to as looking like the Catherine's Wheel, a symbol related to an alleged saint going back to 400 A.D. who was hurt on a wheel that had scythes coming out in four positions around it, and the woman apparently, in touching this wheel, she was supposed to have been hurt on this wheel. When she touched the wheel, it broke apart, and later the church declared her as a saint. Well, it's been known as Catherine's Wheel since that period of time, and this formation in Sussex on June 1 looks like a Catherine's Wheel for whatever reasons.
 
 Now, the very next night on June 2, Tom and Kerry Blower of Glen England had traveled over to Knap Hill in Wiltshire, spelled exactly like George Knapp's last name, K N A P P. They were camped out on Knap Hill in Wiltshire, looking toward what is now the famous Woodborough Hill, where many of us have watched in the night for any objects in the sky. Most of us have never seen anything, but on June 2, just a few days ago, Tom and Kerry Blower did see something unusual in the sky that reminded them of a white amber object that they videotaped two years ago, and their tape was also included in the Sightings program. Now I'm going to play for you an excerpt of this eyewitness testimony on June 2 from Tom Blower, and then I'll tell you something more. All right.
 
@@ -29,7 +29,7 @@ All right.
 That report now from Linda Moulton Howe.
 
 [00:06:50] Tom Blower (recording):  
-Was a bright, a very bright green light. It was big. You know, like the traffic light, you see. Right. It was that kind of green, very bright, and it's sort of dancing around in the sky. And at one point, there was like several like white bits dropping off it. You know, like it looked like sparks.
+Was a bright, a very bright green light. It was big. You know, like the traffic light, you see. Right. It was that kind of green, very bright, and it's sort of dancing around in the sky. And at one point, it was like several like white bits dropping off it. You know, like it looked like sparks.
 
 [00:07:12] Linda Moulton Howe (recording):  
 White sparks.
@@ -41,7 +41,7 @@ Yeah.
 Coming off of the green color of a spotlight, and how big? And if you put your hand out at an arm's length distance and you compare to the size of this green light, how would you compare it, say, to your fingernail or the end of your finger?
 
 [00:07:28] Tom Blower (recording):  
-Oh, it was like it was of yeah, like a golf ball.
+Oh, it was like the size of, yeah, like a golf ball.
 
 [00:07:34] Linda Moulton Howe (recording):  
 Like a moving golf ball.
@@ -83,7 +83,13 @@ Well, the hill that - the field that's on the opposite side of the road to that.
 Right.
 
 [00:08:13] Tom Blower (recording):  
-Donalton Priory, that's West Field, and then you've got Woodborough behind it. It was over West Field actually.
+Donalton Priory, that's West Field, and then you've got Woodborough Hill behind it.
+
+[00:08:18] Linda Moulton Howe (recording):  
+Right.
+
+[00:08:19] Tom Blower (recording):  
+It was over West Field, actually.
 
 [00:08:22] Linda Moulton Howe (recording):  
 And you saw this for about how long?
@@ -101,7 +107,7 @@ Oh, two minutes, two minutes, two, two or three minutes. What were you doing?
 Quite a while.
 
 [00:08:32] Tom Blower (recording):  
-Yeah. I think it's between about two or three minutes.
+Yeah. I think it was between about two or three minutes.
 
 [00:08:35] Linda Moulton Howe (recording):  
 Okay, and was it moving close to the top of the of the wheat?
@@ -197,7 +203,7 @@ So, Art.
 Yeah.
 
 [00:11:01] Linda Moulton Howe:  
-Inside of very gusty winds and rain, something that several people who have seen the Catherine's Wheel say was remarkably perfect was somehow made in and around approximately the same time that the blowers saw this odd green moving object, not close to where the Catherine Wheel was made, but it's as if we have a lot of different phenomena occurring at the same time, all of which are quite unusual.
+Inside of very gusty winds and rain, something that several people who have seen the Catherine's Wheel say was remarkably perfect was somehow made in and around approximately the same time that the blowers saw this odd green moving object, not close to where the Catherine's Wheel was made, but it's as if we have a lot of different phenomena occurring at the same time, all of which are quite unusual.
 
 And when they tried to get their camera out on June 2, and they had these two or three minutes in which to act, and they have been doing this on a weekend basis now for two years, this is not something new to them. They said they could not believe that their battery, which was new, showed that it was not functioning. They could not get the camera to function, and the entire three minutes was lost. They never got anything on tape, and as they described this, this glowing green light with white sparks coming off of it, it reminded me of that banana yellow cigar shaped object that I and three other people saw in Pensacola, Florida, a year ago, and that I described on Dreamland. That also seemed to have Fourth of July sparkler kind of sparks emitting from it. I do not know what this kind of light is. I do not know what these objects are, but clearly these are phenomena that cannot be described as being normal aviation aircraft in the sky.
 
@@ -211,7 +217,7 @@ Yes, I understand that that has happened. That they were English army helicopter
 The videotape is certainly impressive, Linda. We're very short on time. Give us your address and contact.
 
 [00:13:35] Linda Moulton Howe:  
-All right. I welcome communication on all kinds of subjects to Linda Moulton Howe, Post Office Box 538, and that's Huntingdon Valley, Pennsylvania, spelled H U N T I N G. D is in dog. O N Huntingdon Valley, PA. The ZIP code is 19006, and my fax number is area code 215, 491-9842. For those of you who have asked about my books and videos, you can contact for information. Also, at that address, info number, or check with your local bookstore.
+All right. I welcome communication on all kinds of subjects to Linda Moulton Howe, Post Office Box 538, and that's Huntingdon Valley, Pennsylvania, spelled H U N T I N G. D is in dog. O N Huntingdon Valley, PA. The ZIP code is 19006, and my fax number is area code 215, 491-9842. For those of you who have asked about my books and videos, you can contact for information also at that address and phone number, or check with your local bookstore.
 
 [00:14:22] Art Bell:  
 Since they're in all the big bookstores now,
@@ -252,7 +258,7 @@ I'm - I'm curious, George. Since you've been such a mainline journalist for so m
 Well, there was some trepidation going in, but I think they had enough confidence in me to to know that I would treat it seriously and fairly, and and so they were very supportive. It's my other colleagues in journalism that didn't seem to to care for us covering this. It's interesting. I've been - I've been chastised on an ongoing basis. It's really never stopped by - mainly by the newspapers, but other TV and radio stations here in Las Vegas as well. They just can't seem to stand the fact that someone would take this stuff seriously. So they have a lot of fun at my expense.
 
 [00:17:35] Art Bell:  
-I know. I experience the very same thing since I do a regular weekday show, and I've always let it just sort of run off my back like water off a duck's back. And I I hope you've managed to do the same thing.
+I know. I experienced the very same thing since I do a regular weekday show, and I've always let it just sort of run off my back like water off a duck's back. And I I hope you've managed to do the same thing.
 
 [00:17:48] George Knapp:  
 Oh, of course. And and a lot of it comes with the territory. You're in the public eye, so you can expect to take some shots. The the problem, the thing that bothers me about it is that most of the people taking the shots have never given done a a whit of research into the topic, they haven't even driven down the road to Area 51 to check out what might be going on there. They have no idea of the breadth and depth of information that's available in the field for anyone who wants to take the trouble to look at it.
@@ -290,7 +296,7 @@ Oh my God!
 Which is pretty funny.
 
 [00:20:05] Art Bell:  
-Yeah, that - that's a - that is - that has some humor in it. And usually in twelve or twenty four or forty eight hours, you start to be able to begin begin to see the humor, George. UFOs: The Best Evidence. If you were to try to describe that very thorough report, somebody who had never seen it, and you were to hit the high points, what would you say to him?
+Yeah, that - that's a - that is - that has some humor in it. And usually in twelve or twenty four or forty eight hours, you start to be able to begin begin to see the humor, George. UFOs: The Best Evidence. If you were to try to describe that very thorough report, somebody who had never seen it, and you were to hit the high points, what would you say to them?
 
 [00:20:31] George Knapp:  
 Well, this was back in 1989, which, according to according to my media colleagues, that was the year that I went insane. We produced a ten-part series and then a two-hour documentary for Channel Eight. It it really traced the the development of of ufology. It looked at the major issues in ufology, but the central focus of it and the the part that drew the most attention was the look at Area 51, the allegations by former workers out there that we had had alien technology being tested in the desert, and and the reaction to it was incredible. I mean, not a day goes by even now, five five years later, six years later, when I don't get someone who's just seen a bootlegged copy of the tape call me up to get an update on it.
@@ -370,7 +376,7 @@ Well, I'd have to agree with you, but thus far they've done pretty much what the
 [00:31:40] Art Bell:  
 Yeah, you've got to wonder where they find the stone wall. And I also sometimes wonder, and I wonder if you do, since you're a major investigator in this area, George.
 
-Are we useful idiots for the cover-up? In a way, I wonder about that myself. In other words, we report on these things, and the waters with all the reports of UFOs get so muddied that it's almost like the government doesn't have to do a job. Sometimes I think we sit out here in our own way and do it for them. I try not to do that, and I'm sure that's case with you. But there's a lot of information coming out, and the mere volume of information seems to kind of muddy things up.
+Are we useful idiots for the cover-up? In a way, I wonder about that myself. In other words, we report on these things, and the waters with all the reports of UFOs get so muddied that it's almost like the government doesn't have to do a job. Sometimes I think we sit out here in our own way and do it for them. I try not to do that, and I'm sure that's the case with you. But there's a lot of information coming out, and the mere volume of information seems to kind of muddy things up.
 
 [00:32:22] George Knapp:  
 Exactly. You know, it's almost UFO overload these days. You've got shows like Sightings and Encounters and Unsolved Mysteries. You've got The X-Files. You've got the tabloid shows that do it. You've got a lot of radio shows, yours being the preeminent one that discusses these topics. And it and there's so much going on in the field, you can't possibly keep up with it.
@@ -383,23 +389,13 @@ Or if finally NBC one night comes on and there's a big story about a landing, yo
 [00:33:22] George Knapp:  
 Well, a lot of people have said that over the years, speculated that there's some sort of a government program to condition us all for the alien reality, get us ready for the big announcements, and there were even studies done by the Brookings Institution back in 1960 for NASA that suggested that, you know, if you don't condition the public to deal with something like this, our social institutions would collapse. I've never seen any proof that there is an actual ongoing program. But I'll tell you, if there was one, this is exactly how things would be panning out.
 
-You'd have all this media, different kinds of television shows. You see aliens in commercials almost on a daily basis for all kinds of different products. Aliens selling cars, aliens selling hamburgers.
+You'd have all this media, different kinds of television shows. You'd see aliens in commercials almost on a daily basis for all kinds of different products. Aliens selling cars, aliens selling hamburgers.
 
 [00:34:04] Art Bell:  
 It's true. It's really true. All right, George, relax a few moments. We'll do some news here at the top of the hour and be right back. George Knapp, a journalist in Las Vegas, is our guest this evening, and there's a lot of interesting territory and your calls ahead. You're listening to Dreamland, which must mean it's Sunday. I'm Art Bell. We'll be right back.
 
 [00:34:35] Unknown Speaker 1 (recording):  
 Talk 102.
-
-[00:35:38] Jim Metzner (recording):  
-To clean or not to clean? When it comes to preserving old buildings, that is the question. I'm Jim Metzner, and this is the Pulse of the Planet. We're listening to the sounds of workers scrubbing a century of dirt and grime off of New York City's famous Dakota Apartments. Kate Burns Ottavino is director of preservation for the architectural firm of Ehrenkrantz and Eckstut.
-
-[00:36:08] Kate Burns Ottavino (recording):  
-When deciding whether or not to clean, you begin from just looking at the building overall for: What are the patterns of how the building is dirtying? Is the way the building's dirtying indicative of a larger problem at work on the building, like faulty gutters or you know location to an exhaust pipe from another building?
-
-Then, as you get closer to the surface, you begin to take samples of the dirt itself and the substrate that it's on, whether it's stone or brick, and you take those back to the laboratory and you look at them underneath a microscope to get a sense of what is the interface between the dirt and the substrate itself. At the same time we looked at what kind of natural state would the stone or the stucco be if it were in its original condition.
-
-On the Dakota Apartments, we looked at the components of the dirt itself, which turned out to be gypsum, fly ash, soot, dust, oil, and those results were compared with fresh stone and fresh brick that had not weathered, that had either been in storage or protected from the environment. What we found there was indeed that some areas of the masonry required cleaning and others didn't. But in order to give an overall effect to the building of-
 
 [00:37:27] Art Bell:  
 Interesting to note when that occurs. Network lines all lit up. My fax machine went bananas. Everybody said the subject material is too sensitive. They've cut you off.
@@ -488,7 +484,7 @@ Well, that's in a way sad. Somehow, I like thinking that it's right here next to
 Me too. It's an easy drive down the road.
 
 [00:45:29] Art Bell:  
-Back when Area 2000 was going on, and I was trekking between Las Vegas and Pahrump, I had my own sighting. It's the only one I've ever had my life. My wife had it with me. You may have heard the story, George. It was a large triangular craft that did not fly, but floated above me. I was actually- I was almost home, about a mile from home. Dead quiet, you know, out here in the country in Pahrump. My wife turned around and said, "What the hell is that?" I stopped the car, turned off the ignition. We both got out, and we looked. And coming up from behind us, and it was almost a full moon. Here is this gigantic triangular craft. I'd guess 150 feet from one point of the triangle to the other. Jet black against the moon and the light, the backlighting, a strobing red light in front, two white lights on the back ends of the triangle.
+Back when Area 2000 was going on, and I was trekking between Las Vegas and Pahrump, I had my own sighting. It's the only one I've ever had in my life. My wife had it with me. You may have heard the story, George. It was a large triangular craft that did not fly, but floated above me. I was actually- I was almost home, about a mile from home. Dead quiet, you know, out here in the country in Pahrump. My wife turned around and said, "What the hell is that?" I stopped the car, turned off the ignition. We both got out, and we looked. And coming up from behind us, and it was almost a full moon. Here is this gigantic triangular craft. I'd guess 150 feet from one point of the triangle to the other. Jet black against the moon and the light, the backlighting, a strobing red light in front, two white lights on the back ends of the triangle.
 
 It didn't fly, George. It wasn't flying. Flight takes speed, you know, for aerodynamic lift. This thing floated above us, just silently, about 150 feet. And George, we stood there and we watched it float out across the Pahrump Valley. And you know, the hairs on the back of my neck were standing up. It's the only sighting I've had.
 
@@ -539,7 +535,7 @@ Well, I withhold judgment on the remote viewing and psychic approach to it. You 
 
 I see no indication that the government is going to come clean on it. Perhaps shows like yours and perhaps some of the things that I've done are doing the government's work for it, in essence, informing the public because they can't. I think the government has painted itself into a corner and it really doesn't know how to get out of it.
 
-I've also been told by congressional investigators that when and if this all comes spilling out, that people are going to go to jail because obviously a lot of money has been spent perpetuating the cover-up. Probably a lot of money has been taken from legitimate black budget projects and and put into this stuff. So it's entirely likely that maybe the cover is perpetuated because people are covering their butts.
+I've also been told by congressional investigators that when and if this all comes spilling out, that people are going to go to jail because obviously a lot of money has been spent perpetuating the cover-up. Probably a lot of money has been taken from legitimate black budget projects and and put into this stuff. So it's entirely likely that maybe the cover-up is perpetuated because people are covering their butts.
 
 [00:54:02] Art Bell:  
 All right, one place then it hasn't been working so well - that is, a cover-up - is Mexico. I've had a lot of guests on the sightings in Mexico. George, hundreds of thousands of people have been seeing serious UFOs, and I've got some of the photographs in Mexico. Are you aware of that story?
@@ -691,7 +687,7 @@ It was over our house.
 Over your house.
 
 [01:02:24] Caller 3 (Wilma):  
-And I didn't- I told my son. I said, "I'm not going to call police. What for?" And he's seen a light. He said it was on top of the- I live near Christmas Tree Lane, and he said he's seen a light on top of the cedar trees, and then the light took off.
+And I didn't- I told my son. I said, "I'm not going to call the police. What for?" And he's seen a light. He said it was on top of the- I live near Christmas Tree Lane, and he said he's seen a light on top of the cedar trees, and then the light took off.
 
 [01:02:42] Art Bell:  
 All right. Well, it's a good question, George. How many people who see things like this do you think report them? Percentage-wise, I wonder how many actually get reported to any agency.
@@ -800,7 +796,7 @@ And I had a question for your guest. I was wondering if he could tell me when he
 [01:05:33] George Knapp:  
 I don't think that they'll ever do it. I think the only way that they would do it is if they were forced by some event, an event from whatever the intelligence is that's behind the UFO phenomenon, or or indisputable proof that's that's garnered by people in the private sector. Because as we mentioned, I think they've they've done a lot of sneaky stuff that would get them in a lot of trouble.
 
-I think it's also possible that maybe they have a reason not coming clean with us, maybe maybe there really is some dark side to this. Maybe we really would panic in the streets if the whole truth came out. And it may also be that the government, although they have more information than us, they don't have the complete picture themselves.
+I think it's also possible that maybe they have a reason for not coming clean with us, maybe maybe there really is some dark side to this. Maybe we really would panic in the streets if the whole truth came out. And it may also be that the government, although they have more information than us, they don't have the complete picture themselves.
 
 [01:06:14] Caller 5 (Wendy):  
 It seems to me, especially within the last ten years, like we've almost been in a constant barrage of UFO movies, UFO sightings, reporting. It seems to me like it's almost a desensitizing process. So I was- that was my question.
@@ -825,7 +821,7 @@ I agree completely with that.
 [01:08:06] Art Bell:  
 All right, George. We'll be right back.
 
-George Knapp is my guest again. East of the Rockies line is 1-800- Out of the lines, George, you there?
+George Knapp is my guest. Again, the East of the Rockies line is 1-800- Out of the lines. George, are you there?
 
 [01:08:15] George Knapp:  
 Yep.
