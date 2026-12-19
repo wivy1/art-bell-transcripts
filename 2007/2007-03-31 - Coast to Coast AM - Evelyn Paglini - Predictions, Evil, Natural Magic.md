@@ -40,13 +40,13 @@ Isn't it pretty clear that what we've got is the bee rapture?
 It's kind of like that, isn't it?
 
 [00:13:24] Caller 1 (Scott):  
-Yes, they've just disappeared. Maybe another sign of end times. At least for bees.
+Yes, they've just disappeared. Maybe another sign of end times.
 
 [00:13:30] Art Bell:  
-Actually, if something like this occurred back say in the days of the Roman Empire, I'll bet you they would call it some sort of miracle, some sort of warning, some sort of well, as you put it, sign of the end times. Yes.
+Maybe it is. At least for bees. Actually, if something like this occurred back say in the days of the Roman Empire, I'll bet you they would call it some sort of miracle, some sort of warning, some sort of well, as you put it, sign of the end times.
 
 [00:13:48] Caller 1 (Scott):  
-Well, thanks, Art. I love the show.
+Yes. Well, thanks, Art. I love the show.
 
 [00:13:50] Art Bell:  
 You're very welcome. Thank you. I hadn't thought of it that way. That is to say, as part of the end times. But if you look at what the scientists are saying, I guess it could be. We couldn't possibly be that stupid, right? Wildcard line, you are on the air. Hi there.
@@ -585,7 +585,10 @@ Okay, Evelyn. I, you know, this is scary stuff. It really is. It really is scary
 Huh?
 
 [00:54:47] Art Bell:  
-When we get back, Evelyn. I guess. Think for a moment how you would advise people to be on the lookout for this happening to them. Because as I say, I don't think it's the kind of thing the average person is going to recognize as happening to them at all. And we've all got to be aware. From the high desert and the great American Southwest. I'm Art Bell. My guest is Evelyn Paglini, and we're talking about well, actually, about good and evil, the year of fire by the hand of man. Evelyn Paglini's calling it. She called the hurricane. She called the floods when we had them, and now she's saying, "Here it comes, the year of fire, and it'll be by our hand." We'll be right back. All right, Evelyn, I have a question for you, and that is, if this is going on, if evil is on that much of an increase all around us, should a person, would you advise a person actually get into magic as almost a prophylactic against what is otherwise all around us? Would that help?
+When we get back, Evelyn. I guess. Think for a moment how you would advise people to be on the lookout for this happening to them. Because as I say, I don't think it's the kind of thing the average person is going to recognize as happening to them at all. And we've all got to be aware. From the high desert and the great American Southwest. I'm Art Bell. My guest is Evelyn Paglini, and we're talking about well, actually, about good and evil, the year of fire by the hand of man. Evelyn Paglini's calling it. She called the hurricane. She called the floods when we had them, and now she's saying, "Here it comes, the year of fire, and it'll be by our hand." We'll be right back.
+
+[00:55:38] Art Bell:  
+All right, Evelyn, I have a question for you, and that is, if this is going on, if evil is on that much of an increase all around us, should a person, would you advise a person actually get into magic as almost a prophylactic against what is otherwise all around us? Would that help?
 
 [00:55:56] Evelyn Paglini:  
 Very definitely, yes. Only because you cannot practice magic without touching the divine power within you and the divine power of God.
@@ -1518,7 +1521,7 @@ Yes, let them email you or fax you, and maybe you can give out that information 
 Maybe I don't know that I'm the right person because
 
 [02:12:29] Evelyn Paglini:  
-Well how would other people be able to reach them? They're going to be calling the media. Who's going to be listening?
+Well how would other people be able to reach them? Are they going to be calling the media? Who's going to be listening?
 
 [02:12:36] Art Bell:  
 I don't know. I mean, if I were to go to the authorities and say, "Look, I do this radio talk show about these kinds of topics, and I've had all these calls saying something or another about fires," and

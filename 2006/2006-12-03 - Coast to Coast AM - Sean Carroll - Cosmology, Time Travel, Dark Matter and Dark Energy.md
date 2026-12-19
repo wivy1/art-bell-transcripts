@@ -767,7 +767,10 @@ Very depressing. Very depressing.
 Fade away. Get more red and cold.
 
 [01:40:35] Art Bell:  
-More red and more and colder. All right, Dr. Carroll, hold it right there. Dr. Sean Carroll is my guest. Eventually, the night sky will no longer be star-studded. I'm Art Bell. A very fascinating. Dr. Sean Carroll is my guest, and I think in a moment we'll ask him about the Big Bang. Is that really how it happened? That incomprehensible moment when something smaller than a quark, which I don't think we've still properly identified, became all that is. It seems so totally unreasonable to me, Doctor Carroll. Back in a moment. I guess the current belief about the age of our universe is around 14 billion years, or something like that, and still expanding. It it seems to get revised every now and then as yet another bright, no doubt, quickly rotating object in space is located. They add another billion years or so to how old the universe is, but at the beginning of it all, there was apparently this Big Bang, this moment when something so small that we can't even we can barely think about it became all that is. Doctor, is there any way that? Well, I guess first of all, you do believe in the Big Bang scenario, right?
+More red and more and colder. All right, Dr. Carroll, hold it right there. Dr. Sean Carroll is my guest. Eventually, the night sky will no longer be star-studded. I'm Art Bell. A very fascinating. Dr. Sean Carroll is my guest, and I think in a moment we'll ask him about the Big Bang. Is that really how it happened? That incomprehensible moment when something smaller than a quark, which I don't think we've still properly identified, became all that is. It seems so totally unreasonable to me, Doctor Carroll. Back in a moment.
+
+[01:41:39] Art Bell:  
+I guess the current belief about the age of our universe is around 14 billion years, or something like that, and still expanding. It it seems to get revised every now and then as yet another bright, no doubt, quickly rotating object in space is located. They add another billion years or so to how old the universe is, but at the beginning of it all, there was apparently this Big Bang, this moment when something so small that we can't even we can barely think about it became all that is. Doctor, is there any way that? Well, I guess first of all, you do believe in the Big Bang scenario, right?
 
 [01:42:21] Sean Carroll:  
 I do. Yeah, it's not a big fan.
@@ -1201,4 +1204,4 @@ Yeah, that's a part I'm not going to understand because there should there shoul
 Thank you for having me on the show, Art.
 
 [02:38:46] Art Bell:  
-Thanks, Doctor Carroll. Good night. Good night, ladies and gentlemen. I've got a three-day weekend coming up, meaning I'll be here Friday, Saturday, and Sunday next. Until then, I bid you a wonderful week ahead from Art Bell in Manila. Good night.
+Thanks to you, Doctor Carroll. Good night. Good night, ladies and gentlemen. I've got a three-day weekend coming up, meaning I'll be here Friday, Saturday, and Sunday next. Until then, I bid you a wonderful week ahead from Art Bell in Manila. Good night.
