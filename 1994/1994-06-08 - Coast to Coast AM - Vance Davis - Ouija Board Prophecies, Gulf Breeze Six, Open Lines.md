@@ -307,7 +307,7 @@ No, that's
 We put our hands on the board.
 
 [00:13:05] Art Bell:  
-Exactly what I mean. Yeah. So all right. So you quit for the night, and everybody said to everybody else what we're going to do this again, or we're messing where we oughtn't to be.
+That's exactly what I mean. Yeah. So all right. So you quit for the night, and everybody said to everybody else what we're going to do this again, or we're messing where we oughtn't to be.
 
 [00:13:17] Vance Davis:  
 I think we discussed every aspect of it, and one of the biggest aspects is should we go on or should we not go on. All of us were basically trained to be analysts in our field, and this deemed more analysis and more research.
@@ -685,7 +685,7 @@ We did that. I tell you what, we did that the second session, and we actually we
 Who came to you in the church?
 
 [00:31:18] Vance Davis:  
-It was a it was a priest in in the in a release in in Georgia a preacher there.
+It was a it was a priest in in our release in in Georgia a preacher there.
 
 [00:31:32] Art Bell:  
 All right,
@@ -997,7 +997,7 @@ Unsatisfactory performance.
 Yes, I guess I did AWOL wrong. I don't know. You know that's a little joke. I'm sorry.
 
 [00:46:06] Art Bell:  
-No, not sorry. What were your performance reports like? Your reviews.
+No, no, that's all right. What were your performance reports like? Your reviews.
 
 [00:46:12] Vance Davis:  
 Most of them were about average. I did. I was awarded the Army Achievement Medal, which is one of the highest medals you can receive in peacetime for restructuring what we do out in the field in our job. I just let people know, and there might be military listening. I was a 98 KU one or O five KU one, which is a non-Morse intercept analyst.
@@ -1142,7 +1142,7 @@ Yes. All except for Fort Knox for about eight days. We had our own building in F
 What did you think when you were in prison and there was waiting time, and you were probably sitting there thinking the worst? What did you think was going to happen to you?
 
 [00:50:56] Vance Davis:  
-By the time, well, in Fort Benning. Basically, we were ready to go to prison. The fort wasn't Leavenworth for about thirty years.
+By the time, well, in Fort Benning. Basically, we were ready to go to prison, to Fort Leavenworth, for about thirty years.
 
 [00:51:06] Art Bell:  
 Thirty years.
@@ -1303,7 +1303,7 @@ Have I?
 Yeah,
 
 [00:55:32] Caller 3:  
-No, Art. I wondered. I'm not a big Pat Robertson fan. I did get the readout from the computer board of your Pope Paul the 23rd or Pope John the 23rd's prediction
+No, Art. I wondered. I'm not a big Pat Robertson fan. I did get the readout from the computer board of your Pope Paul XXIII or Pope John XXIII's predictions
 
 [00:55:45] Art Bell:  
 Predictions on the computer. Yes,
@@ -1327,7 +1327,7 @@ No. Well, actually, yes. It is now the ninth. That's right.
 It happened before that.
 
 [00:56:22] Caller 3:  
-And South America is east of Eastern Standard Time. It six and a half hours ago. I don't know. Might have been.
+And South America is east of Eastern Standard Time. Six and a half hours ago, I don't know. It might have been.
 
 [00:56:29] Art Bell:  
 Well, if they were east of Eastern Standard, well, I couldn't. I don't know. It could be. Yeah. It could be. Actually.
@@ -1663,7 +1663,7 @@ They get killed all the time over there. I saw a guy with his throat slit. Korea
 Well, he's certainly
 
 [01:09:49] Vance Davis:  
-They are raised on force.
+They are raised on force. You know what I mean?
 
 [01:09:51] Art Bell:  
 Yeah, yeah. Thank you, Claude. He certainly has underlined the word pansy. I'm afraid for us. Listen, you mentioned predictions not made public. So let's hear a couple of them.
@@ -1832,7 +1832,7 @@ Correct. That's in earth changes and everything else, but that doesn't mean we e
 Well, a kind of martial law. There also the mayor of Washington D.C. called for something very, very much the same. It has not been granted yet, but it is close in many cities. Vance,
 
 [01:15:54] Vance Davis:  
-Yes, very close, and that scares me more than anything. And I'm I don't want to hear, I don't want to be on the radio, Art, to create panic. And I tend to try to stay away from those things, if you know what I mean, because you know that's a lot of negative energy flowing out there.
+Yes, very close, and that scares me more than anything. And I'm I don't want to hear, I don't want to be on the radio, Art, to create panic. And I tend to try to stay away from those things, if you know what I mean, because you know that's a lot of negative energy flowing out there. We don't necessarily need that.
 
 [01:16:09] Art Bell:  
 Listen, Vance. Listen to me. I don't think you have to be even psychic to look at present events and trends and do a prediction based on them.
@@ -2645,7 +2645,7 @@ All right, thank you very much. Maybe it's just sort of this mass feeling that s
 
 I the only thing I've told you is, and you take it for what it's worth. I've had this feeling for some time now that something's a coming. Just feel it. It's not an easily explained feeling. Nor is because it is not specific enough to put into words for you. I don't have those kind of predictions.
 
-Not a prophet. It's just sort of a vague, gnawing feeling. I don't know what it is. And I don't even know if it's right.
+I'm not a prophet. It's just sort of a vague, gnawing feeling. I don't know what it is. And I don't even know if it's right.
 
 And maybe I'm just being affected by all of my guests. I talk to a lot of prophets. I talk to a lot of people with predictions. People who do claim to have psychic power. I talk to a lot of those types, and maybe it's beginning to get to me.
 
@@ -2760,7 +2760,7 @@ And I really concerned about Mr. Clinton and you know how you know things are re
 Yes.
 
 [01:53:42] Caller 19 (Jim):  
-And you know, and no, nobody. It makes it a thing to be avoided if you can't at all. But
+And you know, and no, nobody. It makes it a thing to be avoided if you can at all. But
 
 [01:53:51] Art Bell:  
 Who said that? Rush said that.
@@ -2808,7 +2808,7 @@ Hi. I'm talking.
 Chris, turn your radio off, please.
 
 [01:55:08] Caller 20 (Chris):  
-Oh, I'm sorry. Hang on here. I got to jump up.
+Oh, I'm sorry. Hang on here. I've got to jump up.
 
 [01:55:11] Art Bell:  
 Why is this such a problem, ladies and gentlemen?
@@ -2911,10 +2911,10 @@ Oh, hello.
 Reno, Nevada.
 
 [01:59:51] Art Bell:  
-Ah, Pahrump, Nevada. Glad
+Ah, Pahrump, Nevada. Glad to meet you.
 
 [01:59:54] Caller 21:  
-To. KOH.
+KOH.
 
 [01:59:56] Caller 21:  
 My house. I got a assembly bill here from California.
@@ -2962,7 +2962,7 @@ So, if we're going to start writing tough laws, I guess they can be written on b
 Wild card line, you're on the air.
 
 [02:02:42] Caller 22:  
-Hello, Mister Bell. I got predictions for the 21st of this month.
+Hello, Mister Bell. I got some predictions for the 21st of this month.
 
 [02:02:46] Art Bell:  
 You do?
@@ -3001,7 +3001,7 @@ No, sir. I'm sorry, I really can't. Other than large crystalline structures, tho
 Well, I heard most of the show, but what I wanted to ask you was, he talked about the video, but he also talked about on the radio how to send away and get negatives to blow them up to so you could see the structures themselves.
 
 [02:04:03] Art Bell:  
-That's right. He spent good half hour on telling you how to do.
+That's right. He spent a good half hour on telling you how to do that.
 
 [02:04:06] Caller 23 (Wade):  
 I saw part of that. I heard part of that, but what I'm asking you is. If you get the video or any of those pictures on there, so you can just look at them.
@@ -3031,7 +3031,7 @@ I'm sorry. I don't know. I would presume some of those pictures certainly would 
 Well, you have a great show. Thanks a lot.
 
 [02:04:44] Art Bell:  
-Right now, I don't know. There was literally there was hour after hour after hour of critically important information with numbers and frame numbers and all the rest of it. And so don't be calling asking me to go over all that because I can't possibly do it. I've got the information written down, but it'd take half hour for me to do it, and we just can't do that. We'll be back.
+All right. No, I don't know. There was literally there was hour after hour after hour of critically important information with numbers and frame numbers and all the rest of it. And so don't be calling asking me to go over all that because I can't possibly do it. I've got the information written down, but it'd take half hour for me to do it, and we just can't do that. We'll be back.
 
 [02:06:29] Art Bell:  
 On a very weird morning, I think this is a weird morning. An earthquake, a very serious one, not from an injury or damage point of view, but from its location point of view. 8.1 down deep in the earth, 400 miles, they say. Deep in the earth, below Bolivia, 8.1, shaking the mantle, the center of the earth up. Oh man!
@@ -3217,7 +3217,7 @@ Oh, you're not dead. It's a whole fallacy. People who said I died and came back,
 Nobody's ever near-death experiences.
 
 [02:13:30] Caller 25 (Charlie Liberal):  
-Yeah, but that's not the point. What I'm saying is these people say they died and come back and had some experience. It's not the point. It's not the point. The only it can scientifically, I believe, be done. I believe it will come a time when we will be able to bring people back from the dead.
+Yeah, but that's not the point. What I'm saying is these people who say they died and come back and had some experience. It's not the point. It's not the point. The only it can scientifically, I believe, be done. I believe there will come a time when we will be able to bring people back from the dead.
 
 [02:13:46] Art Bell:  
 Man, this really bothers you, doesn't it? This whole religion thing bothers you, and I think you protest a little too much.
@@ -3241,7 +3241,7 @@ No, the only ones that want to live forever again are the Christians. Amazes me,
 Well, since you don't, I would think since you don't, I would think you'd be particularly interested in prolonging what you've got here. So you mean you wouldn't go for it, huh?
 
 [02:14:37] Caller 25 (Charlie Liberal):  
-No, well, well, I'm interested in the scientific part of it. I do believe that eventually man will be able to bring people back from the dead, but it hasn't happened yet. But it's not going to happen through some religious phenomena. Let me say lastly on Korea. First of all, I think the administration is doing an excellent job in this particular area.
+No, well, well, I'm interested in the scientific part of it, and I do believe that eventually man will be able to bring people back from the dead, but it hasn't happened yet. But it's not going to happen through some religious phenomena. Let me say lastly on Korea. First of all, I think the administration is doing an excellent job in this particular area.
 
 [02:14:59] Art Bell:  
 They are. What do you really like about their policy, Charlie?
@@ -3274,7 +3274,7 @@ There's a very careful line drawn. It's the DMZ. If they come across that, then 
 Wildcard line, you're on the air. Hello.
 
 [02:16:59] Caller 26 (Sean):  
-Hey, Art, this Sean from San Diego again?
+Hey, Art, this is Sean from San Diego again?
 
 [02:17:02] Art Bell:  
 Hello, Sean.
@@ -3334,7 +3334,7 @@ All right.
 Well, you have a great show, and you
 
 [02:19:26] Art Bell:  
-Thank you. And when you get to Colorado, listen for us on KN in Denver, 710, KNUS Denver, in the sovereign state of Colorado, on the toll-free line, you're on the air. Hello.
+Thank you. And when you get to Colorado, listen for us on KNUS in Denver, 710, KNUS Denver, in the sovereign state of Colorado, on the toll-free line, you're on the air. Hello.
 
 [02:19:42] Caller 27:  
 Hi, Art. I wanted to talk. Excuse me.
@@ -3474,7 +3474,7 @@ What is it?
 It's the healthcare card.
 
 [02:24:03] Art Bell:  
-No, I don't think so. Think this one goes beyond the healthcare card. Maybe it even includes the healthcare card. In other words, it is one card for literally everything. Dealing with the federal government, one card.
+No, I don't think so. I think this one goes beyond the healthcare card. Maybe it even includes the healthcare card. In other words, it is one card for literally everything. Dealing with the federal government, one card.
 
 [02:24:23] Caller 29:  
 Have you heard about the that they're talking about putting a chip inside that healthcare card so that they can track you by satellite?
@@ -3722,7 +3722,7 @@ I guess we shouldn't spend a lot of today sleeping, huh? Why sleep away your las
 On the wild card line, you're on the air. Hello. Well, as usual, I have not pushed the right button. I am so sorry. On the first-time caller line, you're on the air. Good morning.
 
 [02:36:15] Caller 31 (Dan):  
-Yeah. Hi. This is Dan from the University District here in KVI Country.
+Yeah. Hi, Art. This is Dan from the University District here in KVI Country.
 
 [02:36:22] Art Bell:  
 Welcome to the program.
@@ -3746,7 +3746,7 @@ I know it's pretty hard to believe,
 And I don't believe it.
 
 [02:37:04] Caller 31 (Dan):  
-And now, George Adamski was saying that there was bases on the moon in his books that he wrote way back in the fifth.
+And now, George Adamski was saying that there was bases on the moon in his books that he wrote way back in the '50s.
 
 [02:37:11] Art Bell:  
 Oh, I know it's been said for a long time, but I mean now we've got somebody who says he's got hard evidence, so I think what he has to say bears some close examination.
@@ -3821,19 +3821,23 @@ Well, he can't, and it's going to be a big, big problem. The answer is he can't,
 I'm wrong about what?
 
 [02:40:36] Art Bell:  
-Yeah, I don't think that you follow any president into war. I think you make a determination about whether you go to war or not, you know, based on our national security or your sense of patriotism or a lot of different whatever reason you're going to muster. But I really don't think that this president, one way or the other, has much to do about it with it.
+Yeah, I don't think that you follow any president into war. I think you make a determination about whether you go to war or not, you know, based on our national security or your sense of patriotism or a lot of different- for whatever reason you're going to muster. But I really don't think that this president, one way or the other, has much to do about it with it.
 
 [02:41:00] Caller 32 (Dominic):  
 I meant that solely as a theoretical comment. So far as he would not lead me per se in war, but he sure as heck can get me there.
 
 [02:41:11] Art Bell:  
-Yeah. All right. Thank you very very much for the call, KDWN, Las Vegas.
+Yeah. All right. Thank you very, very much for the call. KDWN, Las Vegas.
 
- We interviewed one of the men who was one of the six soldiers who were in Germany who went AWOL after playing with or investigating a Ouija board.
+[02:41:17] Art Bell:  
+By the way, for those of you who get the first two hours of the program now, you've got a real treat coming. Because in the first two hours of the program, we interviewed one of the men who was one of the six soldiers who were in Germany who went AWOL after playing with or investigating a Ouija board.
 
-It was a doggoneest story you've ever heard. They were given honorable discharges. 
+It was a doggoneest story you've ever heard. They were given honorable discharges.
 
-On the wild card line. You're on the air.
+And if you want to hear the whole interview laid out, it'll be in the next two hours if they are repeated at whatever station you're listening to.
+
+[02:42:00] Art Bell:  
+On the wild card line, you're on the air.
 
 [02:42:03] Caller 33:  
 Good morning, Mr. Bell.
@@ -3860,7 +3864,7 @@ I just wanted to give you just a real brief rundown of where the June the ninth 
 Where?
 
 [02:42:18] Caller 33:  
-It was Pastor John Hinkle in May 13 of '93. About two o'clock in the morning, was awakened with a vision from God. In his vision, he was give the scripture Isaiah 25:6, in which it said that the veil of evil would be ripped from the earth. And along with that, gave him a couple of little tidbits. And sometime after that, he was on TBN, where they announced this big bang, and it just kind of took off from there.
+It was Pastor John Hinkle in May 13 of '93. About two o'clock in the morning, was awakened with a vision from God, and in his vision, he was give the scripture Isaiah 25:6, in which it said that the veil of evil would be ripped from the earth. And along with that, he gave him a couple of little tidbits. And sometime after that, he was on TBN, where they announced this big bang, and it just kind of took off from there.
 
 [02:42:51] Art Bell:  
 Well, taken off it has because I've had a lot of I finally came on with it this morning. I've had so many letters, so many faxes that it finally added up to a story just because of its wide distribution, if nothing else.
@@ -3922,7 +3926,7 @@ Yeah. She said he might. They report that he was murdered or something.
 Yeah, I didn't quite get it all either.
 
 [02:44:54] Caller 34:  
-Oh well, I kind of hoping maybe he might show up on your show and give another view because we had another show before about dangers of Ouija boards and.
+Oh well, I was kind of hoping maybe he might show up on your show and give another view because we had another show before about dangers of Ouija boards and.
 
 [02:45:04] Art Bell:  
 No, yes.
@@ -3952,7 +3956,7 @@ Well, have you heard of Malachi Martin?
 Malachi Martin, who's that?
 
 [02:45:49] Caller 34:  
-Yeah, he's been on Larry King a few times, but you could be so fortunate to have a exorcist or something like that. Someone has personal experience with things like that. He might give a you know a testimony that you know there are things that beyond our understanding and they're not necessarily good, but
+Yeah, he's been on Larry King a few times, but you could be so fortunate to have an exorcist or something like that. Someone has personal experience with things like that. He might give a you know a testimony that you know there are things that beyond our understanding and they're not necessarily good, but
 
 [02:46:08] Art Bell:  
 There's no question about that. Listen, my friend, I must go.
