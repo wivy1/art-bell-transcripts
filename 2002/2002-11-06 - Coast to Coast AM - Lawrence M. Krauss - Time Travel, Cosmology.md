@@ -668,7 +668,7 @@ And stop again. Every time we wanted to start, go to half the speed of light and
 Stopping is as much trouble as starting. Exactly. Yeah.
 
 [01:02:11] Lawrence M. Krauss:  
-Every time you did that, you would need to find 7,000 times the mass of the spacecraft in fuel, and that's if you had a fusion reactor. Okay, if you used conventional rocket fuel, I did a calculation which even amazed me. To take a single atom and accelerate it using conventional rocket fuel to half the speed of light would require more fuel than there is mass in the entire visible universe. So it's I mean while we like to talk about this, it's really it's not easy because even if we had fusion, you'd have to take 7,000 times the mass of the ship every time you want to start and stop if you powered the ship with fuel on board. And we can talk about that later. One of the ways around this may be not to carry the fuel with you, but be powered from somewhere else. Even if you use matter and antimatter, which are the which give you the most bang for the buck in the universe, when matter, antimatter, anti, antimatter exists in nature, and when a particle of matter encounters a particle of antimatter, the two annihilate, producing pure radiation, and that turns mass into energy with 100% efficiency, and you can never do better than that. Well, even if you did that, the amount of fuel required would be amazing.
+Every time you did that, you would need to find 7,000 times the mass of the spacecraft in fuel, and that's if you had a fusion reactor. Okay, if you used conventional rocket fuel, I did a calculation which even amazed me. To take a single atom and accelerate it using conventional rocket fuel to half the speed of light would require more fuel than there is mass in the entire visible universe. So it's not—I mean, while we like to talk about this, it's really it's not easy because even if we had fusion, you'd have to take 7,000 times the mass of the ship every time you want to start and stop if you powered the ship with fuel on board. And we can talk about that later. One of the ways around this may be not to carry the fuel with you, but be powered from somewhere else. Even if you use matter and antimatter, which are the which give you the most bang for the buck in the universe, when matter, antimatter, anti, antimatter exists in nature, and when a particle of matter encounters a particle of antimatter, the two annihilate, producing pure radiation, and that turns mass into energy with 100% efficiency, and you can never do better than that. Well, even if you did that, the amount of fuel required would be amazing.
 
 [01:03:22] Art Bell:  
 So yeah, but a jet aircraft, for example, operating within the atmosphere takes in air and blows it out real quick, right? That's what a jet does. So why not imagine some sort of craft that takes in dark matter and spits it out real fast?
@@ -860,7 +860,7 @@ And every single prediction we can make on the basis of that idea is in agreemen
 Well,
 
 [01:19:20] Lawrence M. Krauss:  
-I mean, and you could say, well, maybe it's not. And the point is, one of the biggest misconceptions about science is that people think science can prove something to be- It can't. It can only prove something to be false, and it's false if it disagrees with experiments. There could all, even if a theory agrees with every observation you can make, there could always be a new observation down the line that would require you to revise your theory somewhat. It wouldn't make it wrong. Newton's laws are not wrong. They still apply today, just like they were when Newton developed them. But at the extremes of scale and the extremes of speed, we've had to revise them a little bit. Einstein had to revise them at one scale and quantum mechanics at another.
+I mean, and you could say, well, maybe it's not. And the point is, one of the biggest misconceptions about science is that people think science can prove something to be true. It can't. It can only prove something to be false, and it's false if it disagrees with experiments. There could all, even if a theory agrees with every observation you can make, there could always be a new observation down the line that would require you to revise your theory somewhat. It wouldn't make it wrong. Newton's laws are not wrong. They still apply today, just like they were when Newton developed them. But at the extremes of scale and the extremes of speed, we've had to revise them a little bit. Einstein had to revise them at one scale and quantum mechanics at another.
 
 [01:20:00] Art Bell:  
 But let's say that you physicists, theoretical physicists, can get us back to a baseball and to one second after the bang. You know about the temperatures and everything. But then just leaping across that one second, be you know, then you get like the God second, don't you?
@@ -926,7 +926,7 @@ But it could be at very, very earliest instance when all of the mass of the univ
 Well, professor, do you contemplate the probability of a giant nothingness prior to that instant, a giant waiting theater for the paints to be applied?
 
 [01:23:44] Lawrence M. Krauss:  
-Well, actually, I my favorite picture is probably that in fact, well, that our visible universe is really just part of what might be called a multiverse, where there are regions where there are big bangs happening right now, an infinite universe where there are big bangs happening, there are big crunches, the universe is collapsing down to singularities, and in these multiverse, we happen to live in an infinite region, by the way, an infinitely large region, which happened to have a big bang, 12 to 15 billion years ago. But there are other regions of this multiverse that are just now experiencing big bang, and I think that the laws of physics we understand suggest that that's the most likely possibility. But really, right now we're talking about metaphysics.
+Well, actually, I my favorite picture is probably that in fact, well, that our visible universe is really just part of what might be called a multiverse, where there are regions where there are big bangs happening right now, an infinite universe where there are big bangs happening, there are big crunches, the universe is collapsing down to singularities, and in these multiverse, we happen to live in an infinite region, by the way, an infinitely large region, which happened to have a big bang, 12 to 15 billion years ago. But there are other regions of this multiverse that are just now experiencing big bang, and I think that the laws of physics—we understand them—suggest that that's the most likely possibility. But really, right now we're talking about metaphysics.
 
 [01:24:29] Art Bell:  
 Well, while we're okay, while we're on the subject of multiverse, let's consider time travel and that nasty problem with grandma.
@@ -959,7 +959,7 @@ Okay? Yes.
 Before he, you know, did all his things. Well, you go back in a wormhole, you do it, but just when you're about to pull the trigger, you trip. Okay. Yeah. And that you're doomed. That the laws of physics are such that whenever you go back in time, you cannot change the future.
 
 [01:26:23] Art Bell:  
-All right, professor, hold on, hold it right there. We'll be right. You're doomed to just keep repeating it, time after time after time after time. Isn't it something? The world we live in.
+All right, professor, hold on, hold it right there. We'll be right back. You're doomed to just keep repeating it, time after time after time after time. Isn't it something? The world we live in.
 
 [01:28:50] Art Bell:  
 Professor Lawrence M. Krauss is my guest. Very distinguished, lots of credentials, a theoretical physicist, and much more. He's also a professor of astronomy, and so we've got a million miles to travel here. Not enough time to do it. We're going to get right on.
@@ -1121,7 +1121,7 @@ Oh.
 And that's a you know, and you talk about your Geiger counters, the other things. You got to ask the question: Do intelligent civilizations kill themselves off before they ever get to the point of being able to do that? A lot of people think that's quite likely.
 
 [01:40:20] Art Bell:  
-More likely.
+More than likely.
 
 [01:40:21] Lawrence M. Krauss:  
 But maybe they do, and maybe there are intelligent civilizations that have been around for billions of years and are presumably therefore incredibly advanced. But even if they could harness the power of a star,
@@ -1370,7 +1370,7 @@ No, I think what the news stories say is that yesterday someone discovered an ob
 Well, how come mostly amateurs discover all this?
 
 [02:08:01] Lawrence M. Krauss:  
-Well, the nice thing about is it doesn't. Well, it takes patience, but it doesn't take huge telescopes. You don't need the Keck telescope to do this.
+Well, the nice thing about it is it doesn't—well, it takes patience, but it doesn't take huge telescopes. You don't need the Keck telescope to do this.
 
 [02:08:08] Art Bell:  
 Yeah, I know, but by the time you're the size for Frank's telescope, you don't have ten years.
@@ -1382,7 +1382,7 @@ Well, you actually for most of these objects you probably do. If you if but what
 That's pretty - well, those are good odds for us, but cosmically they're pretty bad odds.
 
 [02:09:16] Lawrence M. Krauss:  
-And well, they're pretty bad in the sense that we will definitely be hit in the future. And it's you know there's going to be a lot of things in the future that are going to be challenges for life. And an impact by a comet or an asteroid is certainly one of the long-term potential disasters. There are a lot more if you actually think about. In one of my books, I sort of start thinking about all those things, and it's kind of amazing we're still around with all the different disasters that are going to happen. If we escape that one, and if you're willing to wait, oh, just a mere two billion years, then we're in for a much worse experience because the sun will be 15% hotter, and we will experience a runaway greenhouse effect and look like Venus and have a temperature of a thousand degrees.
+And well, they're pretty bad in the sense that we will definitely be hit in the future. And it's you know there's going to be a lot of things in the future that are going to be challenges for life. And an impact by a comet or an asteroid is certainly one of the long-term potential disasters. There are a lot more if you actually think about it. In one of my books, I sort of start thinking about all those things, and it's kind of amazing we're still around with all the different disasters that are going to happen. If we escape that one, and if you're willing to wait, oh, just a mere two billion years, then we're in for a much worse experience because the sun will be 15% hotter, and we will experience a runaway greenhouse effect and look like Venus and have a temperature of a thousand degrees.
 
 [02:10:00] Art Bell:  
 Oh.
@@ -1802,7 +1802,7 @@ I it's yes I think that's a true statement. We likely will not know, but of cour
 Is it possible, Professor? I've been told that the so-called theory of everything might be I don't know, short as your thumb. Might be some short little equation that will suddenly open all the doors.
 
 [02:49:08] Lawrence M. Krauss:  
-Well, what's remarkable about physics is that when you that eventually you know something that's really what appears to be complicated when you understand it correctly is usually can be understood pretty simply, and so there may be a theory of everything that you know you could put on a T-shirt. Maybe we'll see. I you know, I'm not going to bet on it, but it's a possibility.
+Well, what's remarkable about physics is that when you that eventually you know something that's really what appears to be complicated when you understand it correctly is usually can be understood pretty simply, and so there may be a theory of everything that is—you know, you could put on a T-shirt. Maybe we'll see. I you know, I'm not going to bet on it, but it's a possibility.
 
 [02:49:33] Art Bell:  
 Wildcard line, you're on the air with Professor Krauss. Hello.

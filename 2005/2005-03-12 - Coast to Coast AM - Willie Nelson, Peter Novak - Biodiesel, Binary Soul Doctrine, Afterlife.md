@@ -1687,7 +1687,7 @@ You're talking about the Gospel of Mary, right?
 Mm-hmm.
 
 [02:20:42] Peter Novak:  
-Okay. It's very, very interesting. Yes, the Gospel of Mary does talk about. I think that the passage you're talking about this was a passage. This was a book that was discovered in among the Nag Hammadi scriptures in 1945, and the passage you're talking about, Mary asked Jesus. She says, "Okay, I just saw a vision, Lord." She says, "And when I saw the vision, did I see that vision with my soul or with my spirit?" And he said, "No, you did not see that vision with your soul or with your spirit. You saw that vision with the nous that exists between the soul and the spirit." And that's a very, very important passage in that book because that shows that when that book was written, that not only did it believe in the binary soul doctrine, it believed that you have two parts, but it also believed that there was a unity that was believed to exist between the two parts. That there was a wholeness, there was a completion, there was an actual self that existed, and there was that self. There was that mind. Nous means mind in Greek. That mind, that wholeness, that experience, that vision is what he was seeing.
+Okay. It's very, very interesting. Yes, the Gospel of Mary does talk about. I think that the passage you're talking about this was a passage. This was a book that was discovered in among the Nag Hammadi scriptures in 1945, and the passage you're talking about, Mary asked Jesus. She says, "Okay, I just saw a vision, Lord." She says, "And when I saw the vision, did I see that vision with my soul or with my spirit?" And he said, "No, you did not see that vision with your soul or with your spirit. You saw that vision with the nous, N-O-U-S, that exists between the soul and the spirit." And that's a very, very important passage in that book because that shows that when that book was written, that not only did it believe in the binary soul doctrine, it believed that you have two parts, but it also believed that there was a unity that was believed to exist between the two parts. That there was a wholeness, there was a completion, there was an actual self that existed, and there was that self. There was that mind. Nous means mind in Greek. That mind, that wholeness, that experience, that vision is what he was seeing.
 
 [02:22:06] Art Bell:  
 Well, it also clearly shows that my listeners apparently do understand exactly what you're talking about.
@@ -1807,7 +1807,7 @@ And then Peter, you said that's like the sour grapes situation, and I'm kind of 
 Peter?
 
 [02:26:23] Peter Novak:  
-Well the division where you have the choice between the light and the dark. I don't think you actually have a choice there. The light phase, if you think about the conscious mind as being a light bulb, it is very objective. It looks and sees things around it, but by itself, that light bulb is surrounded by nothing but darkness. So even though that light bulb is illuminating, just showing off, it's shedding off light. It still perceives itself as being in a realm of complete darkness, so I believe that the conscious mind, after death, it actually experiences itself as being in a realm of darkness, even though it is shedding the light. It does not see anything reflecting that light back to itself.
+Well the division where you have the choice between the light and the dark. I don't think you actually have a choice there. The light phase, if you think about the conscious mind as being a light bulb, it is very objective. It looks and sees things around it, but by itself, that light bulb is surrounded by nothing but darkness. So even though that light bulb is illuminating things, it's shedding off light. It still perceives itself as being in a realm of complete darkness, so I believe that the conscious mind, after death, it actually experiences itself as being in a realm of darkness, even though it is shedding the light. It does not see anything reflecting that light back to itself.
 
 [02:27:14] Art Bell:  
 What kind of feedback do you generally get from traditional Christians? You're going to get a lot of them on the phone, and so I'm just curious. I mean, are they?
@@ -1819,7 +1819,7 @@ Well, you know, I get the whole spectrum. There are a lot of I think that really
 So you do get some are receptive to what you're saying.
 
 [02:27:50] Peter Novak:  
-Yes, some are receptive, and some definitely are not. Some are very dyed in the wool. They have been taught what to believe, and I don't think they've ever actually considered things for themselves. They simply accepted what is they were taught by from generations past, and they've not tried to adapt that to any new information, any new data, such as we've seen in the last fifty years or so.
+Yes, some are receptive, and some definitely are not. Some are very dyed in the wool. They have been taught what to believe, and I don't think they've ever actually considered things for themselves. They simply accepted what it is that they were taught by from generations past, and they've not tried to adapt that to any new information, any new data, such as we've seen in the last fifty years or so.
 
 [02:28:22] Art Bell:  
 All right, Peter, what does the binary soul, the whole thing about the two, the division of the soul doctrine, tell us about American politics?
