@@ -2229,9 +2229,6 @@ This is coast to coast AM with Art Bell on the Premiere Radio Network.
 [02:18:35] Art Bell:  
 It certainly is. We're taking calls for David Brin. Very, very interesting program in so many ways. Stimulating. Should make you all think out there, and I'm sure you're doing that, aren't you? So stay right where you are. There's much more ahead.
 
-[02:20:13] Unknown Speaker 7:  
-I know, my child, my daughter, my son. She's just like me. He knows exactly when to leave his girlfriends to beat curfew. He tells his friends he gets to see when he knows he gets an A. She thinks her thighs are too big. He sits in that same pizza place every day after school with the same guys. No, my daughter. His chemistry teacher gets when she's hot. She breaks her neck for every grade she gets. I know he hates me sometimes. She knows kids. He knows punks who take drugs and it scares me to death. But I know she doesn't do them. How do I know? I know because I ask every day. Kids with involved parents are less likely to try drugs. So ask them who, what, where, when. Every day. It's not festering. It's parenting. Questions. They're the anti-drug. Call 1-800-788-2800 for more information. Sponsored by the Office of National Drug Control Policy and the Partnership for a Drug-Free America.
-
 [02:21:49] Art Bell:  
 Once again. David Brin is my guest, and we're going to continue on the telephones with him. There's been plenty of setup here, so if you don't have questions and you're just not thinking, are you? All right, David. Once again, are you ready?
 
@@ -2406,7 +2403,7 @@ Caller, anything else?
 [02:31:50] Caller 5 (Steve):  
 Well, yes. If I may ask one more question, it's regarding the I believe the mummy's name was Harvey. Oh, the
 
-[02:31:58] Unknown Speaker 8:  
+[02:31:58] Unknown Speaker 7:  
 Herbie.
 
 [02:31:59] David Brin:  

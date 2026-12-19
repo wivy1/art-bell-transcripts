@@ -1077,7 +1077,7 @@ Yes.
 So a Type One civilization would have the energy, would have the know-how, the supercomputers to accurately reconstruct not just the inside of the Earth, but weather patterns also. They'd be able to modify the weather, be able to stop hurricanes before they form. They would have a tremendous understanding of the weather patterns and any planetary force they'd be able to control. Now, Type Two has exhausted the power of a planet.
 
 [01:35:26] Art Bell:  
-Before you zero down on a Type Two, how much distance in time, Professor, would there be, say, between a Type One that we're fairly close to, and a Type Two?
+Before you start out on a Type Two, how much distance in time, Professor, would there be, say, between a Type One that we're fairly close to, and a Type Two?
 
 [01:35:38] Michio Kaku:  
 Between Type One and Type Two is about 5,000 years, and you can calculate that number by looking at the rate at which the gross domestic product of nations increases. Energy consumption is very closely tied to gross domestic product, which grows at about 2% a year. And at a rate of 2% a year, we will hit Type One in about 100 years. We'll hit Type Two in roughly 5,000 years, and we'll hit Type Three, which is galactic, at about 100,000 years to maybe a million years, depending upon whether we can perfect warp drive. So this is the progression of civilizations, and you know, like I said, we're about 100 years away from Type One, and every headline I see in the newspaper leads me to believe that we're seeing the birth pangs of Type One, the formation of the European Union is a Type One beginning of a Type One economy, and they form to oppose NAFTA, which is us.

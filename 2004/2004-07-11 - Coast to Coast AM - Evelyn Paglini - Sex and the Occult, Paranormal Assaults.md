@@ -84,10 +84,10 @@ Declared her MIA.
 Yeah, MIA, and so we went down to the Humane Society, and we got a great little kitten, just a wonderful little guy, and brought him home. And three days later, here she is hiding underneath the house across the street. So we found her. We brought her back.
 
 [00:25:38] Art Bell:  
-That's right.
+That's right. That's how it goes.
 
-[00:25:39] Caller 1 (Joy):  
-I told Rose. And my friend who lives in St. Pete had you know sent me a sympathy card already and everything, and I called her and told her I was so excited. You know, Maggie is back. Maggie is back.
+[00:25:40] Caller 1 (Joy):  
+And my friend who lives in St. Pete had you know sent me a sympathy card already and everything, and I called her and told her I was so excited. You know, Maggie is back. Maggie is back.
 
 [00:25:50] Art Bell:  
 You know, non-animal people, hon, they don't understand. You know, they hear stuff like sympathy card and all the rest of that, and they go, "Oh my God, it's just an animal." They but they don't understand. Only they really

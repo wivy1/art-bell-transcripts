@@ -2473,7 +2473,7 @@ Yes, and we are tired of a culture ruled by idiotic youth who don't know what th
 Yeah, but they're younger and stronger and can beat us up.
 
 [01:48:03] Caller 46:  
-Well, that's true. I mean, I know maybe that's why they've always been in charge. But anyway, that used to be us, of course. But I think that it's going to be a major change in our culture, and I think you're already seeing it in terms of a resurgence of some of the standards in music that some of the young people are.
+Well, that's true. I don't know. Maybe that's why they've always been in charge. But anyway, that used to be us, of course. But I think that it's going to be a major change in our culture, and I think you're already seeing it in terms of a resurgence of some of the standards in music that some of the young people are.
 
 [01:48:22] Art Bell:  
 You know, I was just going to say that. Why don't we begin with music and demand that this what they're calling music right now be immediately stopped? And we and anything that comes out has got to have a tune. If it doesn't have a tune, then you could send it to the moon.
@@ -2902,7 +2902,10 @@ All right. Good.
 Okay. She's here right now.
 
 [02:06:43] Art Bell:  
-Yes. He's going to put her on the line, I guess.
+Yes.
+
+[02:06:44] Caller 54:  
+I'm going to put her on the line, I guess.
 
 [02:06:46] Caller 54:  
 Hello, Art.
