@@ -569,7 +569,13 @@ All right. So we're clear. The first clip described is now seen by the second wi
 That's correct. He was watching it while this young the first
 
 [01:17:20] Unknown Speaker 3 (recording):  
-Reporter five minutes ago. I saw what looked like a nuclear explosion in the sky. Oh really? I mean, it lit up the whole neighborhood. More than one flash. Okay. Like three, maybe four. But the size of it, the math of it, was so great that it was
+Reporter five minutes ago. I saw what looked like a nuclear explosion in the sky.
+
+[01:17:28] Peter Davenport (recording):  
+Oh really?
+
+[01:17:28] Unknown Speaker 3 (recording):  
+I mean, it lit up the whole neighborhood. More than one flash. Okay. Like three, maybe four. But the size of it, the math of it, was so great that it was
 
 [01:17:41] Peter Davenport (recording):  
 Yeah
