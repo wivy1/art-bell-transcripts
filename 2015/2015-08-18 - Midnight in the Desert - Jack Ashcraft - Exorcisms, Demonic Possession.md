@@ -5,7 +5,10 @@
 **Topics:** Exorcisms, Demonic Possession  
 
 [00:00:00] Art Bell:  
-I forgot all the thank yous, didn't I? I've got to do those. Thank you, Telos, for the great sound. Joe Talbot, of course, here in Pahrump. What are the odds of that? About a zillion to one. Keith Rowland, my webmaster. Heather Wade, producer. StreamGuys, `lv.net`. Sales is Pete Eberhardt, of course, and TuneIn Radio for all that distribution. You know, it's easy. You get a telephone, an iPad, any kind of pad. Just download, you know, the app, and you're here. You know, search for my name, and you're here. It's that simple. Now, two women have apparently passed the Army's grueling Ranger test, and even tougher and more dangerous jobs may well lie ahead. The military services are poised to allow women to serve in most front line combat jobs. I don't think this is a good idea. I just don't. I don't know why, because I'm old. Officials say the Army and Air Force likely will not seek exceptions, meaning they'll go along with it. Army, Navy, and Air Force going to go. Not so much the Marines though. They're going to seek an exception. I'm not. I'm a little puzzled, actually, why I'm against it. I think that in a combat situation, a military man would want to save a woman, probably ahead of himself. Now, maybe they've somehow bred that out of them. I don't know. All right. There's a little bit of news. Public service announcements have indicated recently that if you see a UFO in England, forget it. Well, don't forget it. I mean, call MUFON. But the traditional people that have been investigating UFOs in Great Britain are giving it up. Actually, forget the RAAF says forget it. Don't even bother to report it to us. Mysterious Universe shares a trio of UFO sightings. This all comes from the `anomalist.com`. You might check them out. These defy conventional descriptions, which is impressive given the fact that UFOs are already defying conventional description in the first place, right? By what they're doing. But when's the last time you spotted a flying, glowing arrow? How about a flying, glowing arrow the size of an eighteen wheeler over Long Island, New York, according to eyewitnesses? Not one, but many who caught it on video, the UFO approached Long Island MacArthur Airport, blinking lights, then stopped in midair, and then, get this, began moving backwards. Now that is not generally something airplanes can do, normally, or ever. And a bit south, I guess they've discovered several sightings of UFOs near a place called Uxmal. I believe it is Uxmal in Mexico. But you know what? There have been so many of them that, like in Close Encounters of the Third Kind, people, visitors, are frequently seen gathering nightly and waiting for the UFOs to show up. One last housekeeping item, and then we're off and away. And that is, I have said on my Facebook page, and now I'm going to say here on the air. We have something called Time Travelers. Time Travelers are people who join us for at the moment five bucks a month. Time Travelers are able to listen to any old show. Any you know tomorrow morning you could be listening to this program. Many of you I'm sure are, and so it gives you the ability to do that to listen to older shows, as we have created them, and now we're beginning to get a little pile of old shows, or a pretty good-sized pile, actually. So you have that privilege, and you also have the ability to go. As a matter of fact, let me bring it up right now. I got busy before the show. We have something called the Wormhole, and that gives you the ability to go to `artbell.com`, type in a question that suddenly appears on my computer, and then I can pass it on to the guest, or not, depending on the quality of your question, frankly. All right, comes now, Father Jack Ashcraft. He was ordained a traditional Byzantine Catholic priest in 2005, and a sedevacantist. That's a sedevacantist, I believe. And as such, he is a very vocal critic of the Vatican, as was Father Martin, exposing the infiltration of the Vatican by forces in contention with Christianity who support globalism. He is an independent author addressing apologetics issues like modern cultural changes, the paranormal phenomena, exorcisms, UFOs, and more. He's been called, in fact, the Malachi Martin of the 21st century. He is one of the leading authorities on cults, the occult, and exorcism. So, coming up in just a moment is going to be a very, very interesting man. All right. Anyway, here he comes, Father Jack Ashcraft. Welcome to Midnight in the Desert.
+I forgot all the thank yous, didn't I? I've got to do those. Thank you, Telos, for the great sound. Joe Talbot, of course, here in Pahrump. What are the odds of that? About a zillion to one. Keith Rowland, my webmaster. Heather Wade, producer. StreamGuys, `lv.net`. Sales is Pete Eberhardt, of course, and TuneIn Radio for all that distribution. You know, it's easy. You get a telephone, an iPad, any kind of pad. Just download, you know, the app, and you're here. You know, search for my name, and you're here. It's that simple. Now, two women have apparently passed the Army's grueling Ranger test, and even tougher and more dangerous jobs may well lie ahead. The military services are poised to allow women to serve in most front line combat jobs. I don't think this is a good idea. I just don't. I don't know why, because I'm old. Officials say the Army and Air Force likely will not seek exceptions, meaning they'll go along with it. Army, Navy, and Air Force going to go. Not so much the Marines though. They're going to seek an exception. I'm not. I'm a little puzzled, actually, why I'm against it. I think that in a combat situation, a military man would want to save a woman, probably ahead of himself. Now, maybe they've somehow bred that out of them. I don't know. All right. There's a little bit of news. Public service announcements have indicated recently that if you see a UFO in England, forget it. Well, don't forget it. I mean, call MUFON. But the traditional people that have been investigating UFOs in Great Britain are giving it up. Actually, forget the RAAF says forget it. Don't even bother to report it to us. Mysterious Universe shares a trio of UFO sightings. This all comes from the `anomalist.com`. You might check them out. These defy conventional descriptions, which is impressive given the fact that UFOs are already defying conventional description in the first place, right? By what they're doing. But when's the last time you spotted a flying, glowing arrow? How about a flying, glowing arrow the size of an eighteen wheeler over Long Island, New York, according to eyewitnesses? Not one, but many who caught it on video, the UFO approached Long Island MacArthur Airport, blinking lights, then stopped in midair, and then, get this, began moving backwards. Now that is not generally something airplanes can do, normally, or ever. And a bit south, I guess they've discovered several sightings of UFOs near a place called Uxmal. I believe it is Uxmal in Mexico. But you know what? There have been so many of them that, like in Close Encounters of the Third Kind, people, visitors, are frequently seen gathering nightly and waiting for the UFOs to show up. One last housekeeping item, and then we're off and away. And that is, I have said on my Facebook page, and now I'm going to say here on the air. We have something called Time Travelers. Time Travelers are people who join us for at the moment five bucks a month. Time Travelers are able to listen to any old show. Any you know tomorrow morning you could be listening to this program. Many of you I'm sure are, and so it gives you the ability to do that to listen to older shows, as we have created them, and now we're beginning to get a little pile of old shows, or a pretty good-sized pile, actually. So you have that privilege, and you also have the ability to go. As a matter of fact, let me bring it up right now. I got busy before the show. We have something called the Wormhole, and that gives you the ability to go to `artbell.com`, type in a question that suddenly appears on my computer, and then I can pass it on to the guest, or not, depending on the quality of your question, frankly. All right, comes now, Father Jack Ashcraft. He was ordained a traditional Byzantine Catholic priest in 2005, and a sedevacantist. That's a sedevacantist, I believe. And as such, he is a very vocal critic of the Vatican, as was Father Martin, exposing the infiltration of the Vatican by forces in contention with Christianity who support globalism. He is an independent author addressing apologetics issues like modern cultural changes, the paranormal phenomena, exorcisms, UFOs, and more. He's been called, in fact, the Malachi Martin of the 21st century. He is one of the leading authorities on cults, the occult, and exorcism. So, coming up in just a moment is going to be a very, very interesting man.
+
+[00:06:06] Art Bell:  
+All right. Anyway, here he comes, Father Jack Ashcraft. Welcome to Midnight in the Desert.
 
 [00:06:12] Jack Ashcraft:  
 It's an honor and a privilege. Thank you.
@@ -265,7 +268,10 @@ I wonder when they write up the final report if they really include the fact tha
 There have been a couple. I do know of a couple. I can't remember the specific psychiatrists' names off the top of my head. I was reading the report the other day. One of the reports is available at my website, and there's also a link there to another website on the right hand side there that will take you to another article by the other psychiatrist. So they're both there for people who are interested in reading them. They're pretty lengthy, very clinical, but they do explain the role of exorcism in psychotherapy, yeah,
 
 [00:31:31] Art Bell:  
-I would think. I would think generally, kind of like again, Close Encounters of the Third Kind with the air controller asking the pilot, "Do you want to report a UFO?" And the pilot thought about it for a moment, said, "No, I don't want to report one of those." It's kind of like that. All right, I've got to get this out, so let me get it out. The other day, I interviewed a leader of the Church of Satan. This woman, articulate, very well spoken, obviously well educated, says that she was some time ago the high priestess of the Church of Satan. She was Anton LaVey's lover. She is the mother of his son, and she presently is the chairmistress of the Council of Nine. Now, when we booked that interview, I thought, "Oh, God! You know, this is going to be some really scary stuff. I mean, we're talking chains rattling, hellfires burning, that sort of thing." The interview turned out to be anything but that, and in fact. I asked. I think the first question I asked it was, "Do you - so you worship Satan?" She said, "No." I paused. I thought about it for a moment. I thought, "Well, now wait a minute. Here you are, head of the church of Satan, and you don't worship Satan?" Well, okay. So that's and what I'm going to do is I'm going to let you hear just a moment of that interview, and then I'll come back and get your impressions of it. This was the most easygoing, attempting to be likable Satanist that you're ever going to hear in your whole life. Well, let me play this, and then we'll talk more.
+I would think. I would think generally, kind of like again, Close Encounters of the Third Kind with the air controller asking the pilot, "Do you want to report a UFO?" And the pilot thought about it for a moment, said, "No, I don't want to report one of those." It's kind of like that. All right, I've got to get this out, so let me get it out. The other day, I interviewed a leader of the Church of Satan. This woman, articulate, very well spoken, obviously well educated, says that she was some time ago the high priestess of the Church of Satan. She was Anton LaVey's lover. She is the mother of his son, and she presently is the chairmistress of the Council of Nine. Now, when we booked that interview, I thought, "Oh, God! You know, this is going to be some really scary stuff. I mean, we're talking chains rattling, hellfires burning, that sort of thing." The interview turned out to be anything but that, and in fact. I asked. I think the first question I asked it was, "Do you - so you worship Satan?" She said, "No." I paused. I thought about it for a moment. I thought, "Well, now wait a minute. Here you are, head of the church of Satan, and you don't worship Satan?" Well, okay. So that's and what I'm going to do is I'm going to let you hear just a moment of that interview, and then I'll come back and get your impressions of it. This was the most easygoing, attempting to be likable Satanist that you're ever going to hear in your whole life.
+
+[00:33:46] Art Bell:  
+Well, let me play this, and then we'll talk more.
 
 [00:33:48] Art Bell (recorded August 13, 2015):  
 But again, I'm going to keep going down this road as far as I can take you. And I will ask: Is it possible to use a person's essence, bodily fluids, whatever essence, in a positive way for them, as well as a negative way for them?
@@ -695,7 +701,10 @@ Right? They've made their deal. Yeah,
 Yeah, they have willed themselves in the position they're in, and without the active role of their will to reverse that, there's nothing that can be done.
 
 [01:20:52] Art Bell:  
-Yeah. So people are always saying they see times coming of, you know, the end days, Armageddon, as it were, and frankly, looking around the world today, and maybe it's just you know my we have short lives, we don't live long, but it does seem that even in my lifetime, I have seen so much. I'm now 70, and I've seen so much of a moral and spiritual decline in the world that it does seem like the end days. Oh, I see. We had the little internet thing come up, so we can't answer that just yet. There he is, Father. Did you - you heard what I said, right?
+Yeah. So people are always saying they see times coming of, you know, the end days, Armageddon, as it were, and frankly, looking around the world today, and maybe it's just you know my we have short lives, we don't live long, but it does seem that even in my lifetime, I have seen so much. I'm now 70, and I've seen so much of a moral and spiritual decline in the world that it does seem like the end days. Oh, I see. We had the little internet thing come up, so we can't answer that just yet.
+
+[01:21:36] Art Bell:  
+There he is, Father. Did you - you heard what I said, right?
 
 [01:21:41] Jack Ashcraft:  
 A part of it.
@@ -725,7 +734,10 @@ Oh, absolutely, yes.
 There's this visceral desperation mixed with a lot of really bad information out there, disinformation, I would say. And you know, people are willing.
 
 [01:23:49] Art Bell:  
-Okay, I think he just went away again. We've got a problem with Skype, and this is kind of abnormally normal because generally with Skype, it just stays connected. That's the way it is. It stays connected. But in this case, Father Ashcraft goes away for a moment. I get a little notice saying, "Well, there's a problem with this call. Hold on while we try to get the call back, and it will reestablish here in a moment." I've never quite seen this occur with Skype before, but the internet, of course, is a great connected network, and things can go wrong all over the place. All right, Father, you're back again. I have no idea what's doing that. I was just talking about the interconnected network that we have, and you know, it just takes one little thing somewhere in that network to go sideways, and there you go. All right. Let's quickly get into while we can. Jump to your- You've had many cases apparently because you talk a lot about exorcism. What would you say was your most frightening case?
+Okay, I think he just went away again. We've got a problem with Skype, and this is kind of abnormally normal because generally with Skype, it just stays connected. That's the way it is. It stays connected. But in this case, Father Ashcraft goes away for a moment. I get a little notice saying, "Well, there's a problem with this call. Hold on while we try to get the call back, and it will reestablish here in a moment." I've never quite seen this occur with Skype before, but the internet, of course, is a great connected network, and things can go wrong all over the place. All right, Father, you're back again. I have no idea what's doing that. I was just talking about the interconnected network that we have, and you know, it just takes one little thing somewhere in that network to go sideways, and there you go.
+
+[01:24:41] Art Bell:  
+All right. Let's quickly get into while we can. Jump to your- You've had many cases apparently because you talk a lot about exorcism. What would you say was your most frightening case?
 
 [01:24:59] Jack Ashcraft:  
 Oh, good question. The most frightening case, I guess, would be not one that - to be demonic at all, but one that was brought to me from a television production, and I won't name what the production was.
@@ -839,7 +851,10 @@ Stuck in the middle.
 Correct. Some others state that ghosts do not appear; that those are purely demonic entities masquerading as the spirits of the dead or our dead relatives in order to mislead us into believing things that are not true. And so you know you have both of those viewpoints of the spiritual realm. You find that when you get into these topics theologically, you know there are all these different schools of thought on this, and one has to simply find what they think fits best.
 
 [01:32:53] Art Bell:  
-All right, Father, hold tight. We will open the line shortly. So if you've got a call, if you've got a question or a statement, all I ask is you be. I want you to be polite. All right, All right, Father Ashcraft. Once again, hopefully his Skype holds up. It's kind of coming and going. I don't know why, but it's a web of a world we live in. And again, I ask you to please just whatever else you do, be polite because I know you've ignited some tempers out there, Father. So away we go. Let's answer a few calls, and I've got other questions as well. Let's start, I guess, with Matthew somewhere or another on Skype. Hi, Matthew.
+All right, Father, hold tight. We will open the line shortly. So if you've got a call, if you've got a question or a statement, all I ask is you be. I want you to be polite. All right, All right, Father Ashcraft. Once again, hopefully his Skype holds up. It's kind of coming and going. I don't know why, but it's a web of a world we live in. And again, I ask you to please just whatever else you do, be polite because I know you've ignited some tempers out there, Father. So away we go. Let's answer a few calls, and I've got other questions as well.
+
+[01:33:32] Art Bell:  
+Let's start, I guess, with Matthew somewhere or another on Skype. Hi, Matthew.
 
 [01:33:37] Caller 1 (Matthew):  
 Hello, Art. This is Matthew, the Sunday school teacher, calling from West Virginia.
@@ -929,7 +944,10 @@ Go ahead.
 Why haven't you, if you've experienced these demonic oppressions, recorded them?
 
 [01:38:03] Art Bell:  
-Well, he probably has. Father, have you recorded or what's the right word? I guess evidenced in some way what you've been through. Okay, we've lost him unfortunately on Skype. Sorry about that. This is a problem that we normally never experience when doing these kinds of shows. I mean, when he is there, this is kind of odd. He's absolutely there, and the audio is absolutely perfect, just like he was in the room. And then suddenly it cuts out, and it automatically reestablish. Here he is.
+Well, he probably has. Father, have you recorded or what's the right word? I guess evidenced in some way what you've been through. Okay, we've lost him unfortunately on Skype. Sorry about that. This is a problem that we normally never experience when doing these kinds of shows. I mean, when he is there, this is kind of odd. He's absolutely there, and the audio is absolutely perfect, just like he was in the room. And then suddenly it cuts out, and it automatically reestablish.
+
+[01:38:47] Art Bell:  
+Here he is.
 
 [01:38:48] Jack Ashcraft:  
 Yeah, I to answer that question.
@@ -953,7 +971,10 @@ Right, Father, you were involved or not involved necessarily, but the film, The 
 I wasn't involved in the case. No, it was a case in the 1970s in Germany, and the movie is loosely based on that case. And it was a German girl by the name of Anneliese Michel, and I did converse back and forth, correspond with Doctor Felici-
 
 [01:40:14] Art Bell:  
-And there he goes again. Very annoying to have Skype do this, and it may be some expert out there on Skype understands what's going on, but I do get a message indicating that his and there it is. It disconnect and it shows you know kind of like your cell phone. You have a bunch of bars, right? Five red bars, and that's exactly what it's showing: five red bars, as though there is no internet on his side. Which sounds like, frankly, a loose cable or something. Father, are you back?
+And there he goes again. Very annoying to have Skype do this, and it may be some expert out there on Skype understands what's going on, but I do get a message indicating that his and there it is. It disconnect and it shows you know kind of like your cell phone. You have a bunch of bars, right? Five red bars, and that's exactly what it's showing: five red bars, as though there is no internet on his side. Which sounds like, frankly, a loose cable or something.
+
+[01:40:47] Art Bell:  
+Father, are you back?
 
 [01:40:49] Jack Ashcraft:  
 Yes, I'm here. I can hear you. The case was a German girl, and I conversed or corresponded with Doctor Felicitas Goodman, who was an anthropologist who studied the case. And unfortunately, it was one of those cases where I tend to agree with the court that the priests were negligent because this young lady did suffer from a form of epilepsy, and they did allow her to stop taking her medication during the exorcism. That was a huge error, but it was one of those rare cases where you have mental illness, or in this case, it's actually a physical illness, epilepsy, attendant to a case of demonic possession. She was possessed, but there was negligence involved there as well.
@@ -1052,7 +1073,10 @@ The Congregation of Mary Immaculate Queen, CMRI, on and on. There are entire sac
 Very interesting. I'm going to have to Google that word sedevacantist. I've never heard of it, but very interesting is all I can say.
 
 [01:46:14] Art Bell:  
-All right, very good. Well, we did explain it at the beginning of the program. You might want to go back. Bedford, Indiana, I think. Hi.
+All right, very good. Well, we did explain it at the beginning of the program. You might want to go back.
+
+[01:46:21] Art Bell:  
+Bedford, Indiana, I think. Hi.
 
 [01:46:25] Caller 5 (Jason Bell):  
 Hey, what's going on, mate?
@@ -1350,10 +1374,13 @@ You're not shortchanging me. Death threats. Death threats. Why, Father? Over wha
 Several. Mainly my opinion about the Vatican.
 
 [02:01:51] Art Bell:  
-Huh. Well, certainly, Father Martin held a very similar opinion, and I guess we can imagine what might have happened to him. So, I do understand. Trust me, I do understand. Kurt on Skype. You're on the air with Father. Hello.
+Huh. Well, certainly, Father Martin held a very similar opinion, and I guess we can imagine what might have happened to him. So, I do understand. Trust me, I do understand.
+
+[02:02:06] Art Bell:  
+Kurt on Skype. You're on the air with Father. Hello.
 
 [02:02:12] Caller 10 (Kurt):  
-My mute button on again.
+Oh, my mute button on again.
 
 [02:02:14] Art Bell:  
 Okay.
@@ -1440,7 +1467,10 @@ Good night. Good night. All right. So he is no Father Malachi. He says he doesn'
 Nope.
 
 [02:05:56] Art Bell:  
-And what you're getting is an honest opinion, whether you like it or not, and I do understand that. Look, we live in a different world these days. I do disagree with you on gays, Father, and that's okay. I have to live with that disagreement, I guess. But you do understand that in this day and age, you're going to take and you're gone, so this isn't fair. I was going to say in this day and age, and I'll say it anyway, you're going to take an awful lot of heat for taking that position. But I also understand that that position is, I guess, backed up by what is written in the Bible. So when you do come back, I think I'm going to ask if everything written in the Bible is to be taken literally. That and so I'm going to ask that. Did you hear my question, Father?
+And what you're getting is an honest opinion, whether you like it or not, and I do understand that. Look, we live in a different world these days. I do disagree with you on gays, Father, and that's okay. I have to live with that disagreement, I guess. But you do understand that in this day and age, you're going to take and you're gone, so this isn't fair. I was going to say in this day and age, and I'll say it anyway, you're going to take an awful lot of heat for taking that position. But I also understand that that position is, I guess, backed up by what is written in the Bible. So when you do come back, I think I'm going to ask if everything written in the Bible is to be taken literally. That and so I'm going to ask that.
+
+[02:06:54] Art Bell:  
+Did you hear my question, Father?
 
 [02:06:56] Jack Ashcraft:  
 No, I'm sorry.
@@ -1584,4 +1614,7 @@ Oh boy, do we need more time, Father? I'm sorry, we're out of time. We are going
 God bless. Good night.
 
 [02:17:19] Art Bell:  
-Good night. Not enough. Not enough time. Absolutely fascinating topics. No question about that. From the high desert and the great American Southwest. Sorry, we don't have more time. And across all the time zones of the world. Good night.
+Good night. Not enough. Not enough time. Absolutely fascinating topics. No question about that.
+
+[02:17:31] Art Bell:  
+From the high desert and the great American Southwest. Sorry, we don't have more time. And across all the time zones of the world. Good night.
