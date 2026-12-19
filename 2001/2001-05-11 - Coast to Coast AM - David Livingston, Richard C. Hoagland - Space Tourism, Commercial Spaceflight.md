@@ -407,7 +407,13 @@ So I called Richard. I tracked him down in New Jersey.
 But I mean, did you propose prior to calling Richard that you do a dissertation on these matters rather than something more standard? And how was that? What did?
 
 [00:46:28] David Livingston:  
-No, not yet. Not yet.
+No, not yet.
+
+[00:46:29] Art Bell:  
+Not yet?
+
+[00:46:29] David Livingston:  
+Not yet.
 
 [00:46:29] Art Bell:  
 You called. Yeah, you called Richard first.
@@ -2423,7 +2429,7 @@ Sure.
 If all those people are telling us the truth, hell, if a tenth of those people are telling us the truth, remember it only takes one white crow to prove all crows aren't black. So if one of those people is telling us the truth of his 400, it means there is a stunning technology hidden in the black intelligence, military, industrial community. That if it was turned loose, if it was democratized, if it was made public, would make it possible for you and me, Art and David, to go visit ISIS in 10 minutes. All right. All right. And that's what can happen with political pressure as well.
 
 [03:17:00] Art Bell:  
-Well, we shall try, Richard. Thank you, Doctor Livingston. Thank you. We'll have you both back again inevitably.
+Well, we shall try. Richard, thank you. Doctor Livingston, thank you. We'll have you both back again inevitably.
 
 [03:17:08] David Livingston:  
 It's been an honor, Art. Thank you.

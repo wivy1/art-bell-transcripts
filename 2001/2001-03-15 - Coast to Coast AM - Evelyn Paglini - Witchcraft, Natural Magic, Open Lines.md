@@ -2696,7 +2696,13 @@ Thank you.
 First-time caller line, you're on the air with Dr. Paglini. Good morning.
 
 [03:04:48] Caller 26 (Wizard):  
-Hello. Hello. Yes. Oh, hi. Sorry about that. Yeah, it's Wizard here from Winnipeg.
+Hello. Hello. Yes.
+
+[03:04:49] Art Bell:  
+Oh, hi.
+
+[03:04:50] Caller 26 (Wizard):  
+Sorry about that. Yeah, it's Wizard here from Winnipeg.
 
 [03:04:52] Art Bell:  
 Yes.

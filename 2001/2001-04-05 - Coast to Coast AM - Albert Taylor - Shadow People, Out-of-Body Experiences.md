@@ -1629,7 +1629,13 @@ All right. But if he's afraid, it's basically you gotta. You have to talk to you
 All right. West of the Rockies, you're on the air with Dr. Albert Taylor. Hi.
 
 [01:39:58] Caller 7 (Pamela):  
-Hello. Hello. Oh, hi.
+Hello.
+
+[01:39:59] Art Bell:  
+Hello.
+
+[01:39:59] Caller 7 (Pamela):  
+Oh, hi.
 
 [01:40:00] Albert Taylor:  
 Hi.

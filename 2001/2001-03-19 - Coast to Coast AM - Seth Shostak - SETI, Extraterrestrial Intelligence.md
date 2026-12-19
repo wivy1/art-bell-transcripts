@@ -2038,10 +2038,16 @@ So I suppose you're clapping since the Iridiums are crashing down to Earth.
 Well, you know, I don't. I hate to rain on anybody's parade, but I got to say that we're not so sorry to see those guys go, frankly. But you know, they didn't succeed, but some other setup will succeed. So yeah, it's getting worse. But on the other hand, as it's getting worse, our you know people come up with clever ways to try and beat that system. Our new telescope, this Allen Telescope Array, and it's called that because Paul Allen gave most of the money to get it underway. It's being designed so that it can kind of filter those things out, and so you know that's the defense. But we improve the defense, and then of course the offense gets worse because they put up more satellites. So it's this constant battle, and I think in the end, the offense will win, and that it'll become very hard to do SETI on the Earth.
 
 [02:10:52] Art Bell:  
-Well, that's when we've got to go to the moon. East of the Rockies, you're on the air with Seth Shostak. Hi.
+Well, that's when we've got to go to the moon. East of the Rockies, you're on the air with Seth Shostak.
 
-[02:10:58] Caller 3:  
-Hello. Hello. This me?
+[02:10:57] Caller 3:  
+Hi.
+
+[02:10:58] Art Bell:  
+Hello.
+
+[02:10:59] Caller 3:  
+Hello. This me?
 
 [02:11:00] Art Bell:  
 It's you.
