@@ -535,7 +535,7 @@ Well, everybody else, but I do think it sounds like the same man as the previous
 [00:45:41] Art Bell:  
 All right, I tell you what, I'm going to do. I'm going to bring up my fast blast. People who are near fast blast, do me a favor, and if you would please, as soon as you hear this, fast blast me what it is you're hearing, and we'll get at least a few, I suppose. And we're not going to tell you what we're hearing, so or what you should be hearing. So here we go. This is number three. Listen carefully.
 
-[00:46:09] Jenny (recording):  
+[00:46:09] Jenny Nielsen (recording):  
 Well, it turned on.
 
 [00:46:11] Brendan Cook (recording):  
@@ -550,7 +550,7 @@ Yeah, that one. It's really tough. Syllabically, it's even hard to make out what
 [00:47:02] Art Bell:  
 Bad test. Bad bad test. All right, cancel that idea for a test on this one. Anyway, we'll do it on one that is. I want to do it on one that's apparently clear. Okay. Okay. So, because I have no idea. We're going to play it again right now. Listen very very carefully, everybody. See if you hear something. I don't. Go ahead.
 
-[00:47:24] Jenny (recording):  
+[00:47:24] Jenny Nielsen (recording):  
 Well, it turned on.
 
 [00:47:26] Brendan Cook (recording):  
@@ -788,7 +788,10 @@ Huh. Why would you expect to get a lot of voices from? I mean, not a lot of peop
 No. Actually, in this theater, it was a place that was pretty in the city it's in was pretty well known to be haunted for some reason or another. It scared a lot of people.
 
 [00:59:24] Art Bell:  
-Okay, and again, that's the reason you go to such locations. All right, we're going to take a break here, and when we come back, we're going to visit a very old, possibly haunted theater in Wilshire, California. I'm Art Bell. Here I am down near the equator, folks. I've got a couple of questions that have come in by fast blast that I think are worth asking. Sherry in Pittsburgh, Pennsylvania, asks: What if the voices on EVPs are not the afterlife in quotes, but an alternate dimension? Maybe when you think or say things in a very heightened emotional state. The energy is so strong, it crosses over or exits indefinitely in a realm of emotional energy. How about that, you two?
+Okay, and again, that's the reason you go to such locations. All right, we're going to take a break here, and when we come back, we're going to visit a very old, possibly haunted theater in Wilshire, California. I'm Art Bell.
+
+[00:59:39] Art Bell:  
+Here I am down near the equator, folks. I've got a couple of questions that have come in by fast blast that I think are worth asking. Sherry in Pittsburgh, Pennsylvania, asks: What if the voices on EVPs are not the afterlife in quotes, but an alternate dimension? Maybe when you think or say things in a very heightened emotional state. The energy is so strong, it crosses over or exits indefinitely in a realm of emotional energy. How about that, you two?
 
 [01:00:15] Brendan Cook:  
 Yeah, we've heard that. We've heard people actually almost state that word for word. And
@@ -1229,7 +1232,10 @@ Okay, this stuff actually scares me a little bit. You know, it's Halloween, but 
 Yes.
 
 [01:31:01] Art Bell:  
-All right. We're going to actually. I've got to. If I don't take these breaks, they get really upset with me. So I'm going to take a break, and then when we come back, it'll be Hutchings Museum. Okay, this is no negative reflection on you all at all. But I was talking to my board operator during the break, and I was saying, you know, this really seems real to me. I can't find any holes in it. It really feels like the real thing, and it does. And my board operator said, "Yep." As you listen, you know these two-they're not good enough actors to pull this off. And I guess that's right. And again, it's no negative anything on you two. It's just that you really aren't good enough actors to be pulling this off. This is there's nothing fake about this. It's real McCoy. I don't know how to say it any better than he said it. So...
+All right. We're going to actually. I've got to. If I don't take these breaks, they get really upset with me. So I'm going to take a break, and then when we come back, it'll be Hutchings Museum.
+
+[01:31:13] Art Bell:  
+Okay, this is no negative reflection on you all at all. But I was talking to my board operator during the break, and I was saying, you know, this really seems real to me. I can't find any holes in it. It really feels like the real thing, and it does. And my board operator said, "Yep." As you listen, you know these two-they're not good enough actors to pull this off. And I guess that's right. And again, it's no negative anything on you two. It's just that you really aren't good enough actors to be pulling this off. This is there's nothing fake about this. It's real McCoy. I don't know how to say it any better than he said it. So...
 
 [01:32:00] Barbara McBeath:  
 That's the best compliment I've ever had.

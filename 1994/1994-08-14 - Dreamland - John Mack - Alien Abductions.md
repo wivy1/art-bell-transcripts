@@ -353,7 +353,7 @@ Have you ever considered the possibility that these creatures are not aliens, bu
 Oh, yes, thank you. And the dimensional question- you mentioned the possibility of other dimensions earlier. What is your thinking on this?
 
 [00:35:38] John Mack:  
-Well, I think that it's a good question. That- there's no reason to believe that, that entities, beings that have the technology to have UFOs that can flick on and off the radar screen, that can go 7,000 miles an hour in one direction, make a sharp right-angle turn, and with- you know, as they've overcome many ideas we have about gravity, and that they can float people through walls, evidently, and there's no reason to believe that they wouldn't be able to to move through time in some way. You know, is that- that's certainly a possibility. So, what was the other part of your question?
+Well, I think that it's a good question. That- there's no reason to believe that, that entities, beings that have the technology to have UFOs that can flick on and off the radar screen, that can go 7,000 miles an hour in one direction, make a sharp right-angle turn, and with no skid. In other words, they've overcome many ideas we have about gravity, and that they can float people through walls, evidently, and there's no reason to believe that they wouldn't be able to to move through time in some way. You know, is that- that's certainly a possibility. So, what was the other part of your question?
 
 [00:36:23] Art Bell:  
 Well, he's gone now, but that, that was the basis of his question. 'Could they be from the future?' I believe he said. Yeah. And I added other dimensions.
@@ -370,12 +370,12 @@ All right. Well, while we're on that subject, I interviewed Mr. Monroe from the 
 The argument against that that Budd Hopkins and others have used is that the people are really gone. In other words, it's not just out-of-body experiences. He puts, it's out-of-the-house experience.
 
 [00:39:16] Art Bell:  
-They're physically gone.
+Yes, they're physically gone.
 
 [00:39:17] John Mack:  
 They're physically gone. But I don't know that it's either-or. Is it - sometimes people will experience themselves floating above their bodies, or that they've entered the ship, but they're not sure the body is left, and there may be gradations in between that there is a separation of consciousness and the body. That, that, that has been the experience of a number of people.
 
-Now, again, all kinds of tricks of consciousness seem to occur in this phenomenon, and it's just - I don't believe, and again, much more research needs to be done. I don't believe it's simply literally that the person is physically removed. I think there's maybe something to be learned from the out-of-body, you know, out-of-body studies, but I don't know more about that.
+Now, again, all kinds of tricks of consciousness seem to occur in this phenomenon, and it's not just - I don't believe, and again, much more research needs to be done. I don't believe it's simply literally that the person is physically removed. I think there's maybe something to be learned from the out-of-body, you know, out-of-body studies, but I don't know more about that.
 
 [00:40:05] Art Bell:  
 All right, on the toll-free line, you're on the air with Dr. Mack. Good evening. Where are you calling from?
@@ -418,10 +418,10 @@ All right, doctor, we're going to pause there. We're at the top of the hour, so 
 Okay.
 
 [00:44:08] Art Bell:  
-All right, Doctor Mack, stay right there. Professor, Harvard professor John Mack is my guest. Fascinating session. Still plenty of time to get in if you would like to. We've got another hour to go. You're listening to a Sunday evening Dreamland on the CBC Radio Network.
+All right, Doctor Mack, stay right there. Professor, Harvard professor John Mack is my guest. Fascinating session. Still plenty of time to get in if you would like to. We've got another hour to go. You're listening to a Sunday evening Dreamland on the CBC Radio Network. I'm Art Bell. We'll be right back.
 
 [00:45:20] Ross Mitchell (recording):  
-With your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:45:49] Art Bell:  
 Now, once again, here I am. My guest is Harvard professor John Mack, and we're talking about human abductions by aliens. And we'll get back to Doctor Mack in just a moment.

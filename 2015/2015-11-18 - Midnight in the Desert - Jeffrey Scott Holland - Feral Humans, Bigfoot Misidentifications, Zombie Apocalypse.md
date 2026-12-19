@@ -467,7 +467,10 @@ And you're inclined to think that it causes the snap that turns a human into vir
 Perhaps not a snap. That was probably ill-advised to say off the bat because it's a very gradual snap. It's a deterioration.
 
 [00:46:49] Art Bell:  
-Well, I'm going to keep an eye on my wife. A deterioration. Okay. Hold it right there. It's from ZZ Top to zombies. Okay. So my guest is Jeffrey Scott Holland. I'm reminded that did you know all serial killers have three names? Have you ever noticed that?
+Well, I'm going to keep an eye on my wife. A deterioration. Okay. Hold it right there.
+
+[00:46:56] Art Bell:  
+It's from ZZ Top to zombies. Okay. So my guest is Jeffrey Scott Holland. I'm reminded that did you know all serial killers have three names? Have you ever noticed that?
 
 [00:47:18] Jeffrey Scott Holland:  
 It's been said,
@@ -1339,7 +1342,10 @@ That is an awfully good point. Yeah, you really are right about that.
 They all have psychiatric drugs.
 
 [01:36:56] Art Bell:  
-All right, we've got to take a break here. Thank you for the call. And once again, here is Jeffrey. Jeffrey. So let me pause, even though the phone lines are sitting there full. Let me pause for a moment and see if there is anything that you want to say that thus far into the interview you have not managed to squeeze in or take a bite of.
+All right, we've got to take a break here. Thank you for the call.
+
+[01:37:01] Art Bell:  
+And once again, here is Jeffrey. Jeffrey. So let me pause, even though the phone lines are sitting there full. Let me pause for a moment and see if there is anything that you want to say that thus far into the interview you have not managed to squeeze in or take a bite of.
 
 [01:37:18] Jeffrey Scott Holland:  
 Well, I do think what that last caller said was very relevant about antidepressants and big pharma drugs being a contributor. It is. It's a huge contributor to what's going on.
