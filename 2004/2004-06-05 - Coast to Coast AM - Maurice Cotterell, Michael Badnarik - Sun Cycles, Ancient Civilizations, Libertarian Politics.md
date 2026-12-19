@@ -847,7 +847,13 @@ I've got you. Okay, fascinating. I would like to begin to take some questions, i
 It is absolutely.
 
 [02:17:55] Art Bell:  
-So let's see what people ask about it. I'm very curious. First-time caller line, you're on the air with Maurice Cotterell. Hello. Hello. Yes.
+So let's see what people ask about it. I'm very curious. First-time caller line, you're on the air with Maurice Cotterell. Hello.
+
+[02:18:02] Maurice Cotterell:  
+Hello.
+
+[02:18:03] Art Bell:  
+Yes.
 
 [02:18:04] Caller 1:  
 How are you tonight?
