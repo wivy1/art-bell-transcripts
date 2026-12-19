@@ -2815,7 +2815,7 @@ That's the main thing I'd like to say.
 [02:36:19] Art Bell:  
 Oh well, you sure said it, and you can take that one to the bank. All right, thank you, and we'll be back in just a moment.
 
-Okay, I'm Art Bell, and I'm with my mom. It's first time I've ever done this, and just as we go back to her, this is the Bigfoot sound, mom, that I wanted you to hear.
+Okay, I'm Art Bell, and I'm with my mom. It's the first time I've ever done this, and just as we go back to her, this is the Bigfoot sound, mom, that I wanted you to hear.
 
 [02:36:40] Unknown Speaker 9:  
 Listen.
@@ -2982,7 +2982,7 @@ I thought you know I I came up with this invention idea that a toilet seat shoul
 They do have ones.
 
 [02:39:47] Art Bell:  
-It's more normal. They do.
+It's more normal. They do?
 
 [02:39:49] Jane Bell:  
 Uh huh.
@@ -2990,7 +2990,7 @@ Uh huh.
 I have a poem that I wrote
 
 [02:39:53] Art Bell:  
-About toilets.
+About toilets?
 
 [02:39:54] Jane Bell:  
 Yes, it's the only poem I've ever written, so I recite it.
