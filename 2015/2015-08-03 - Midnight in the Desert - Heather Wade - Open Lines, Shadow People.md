@@ -2075,129 +2075,135 @@ Well, see, there you are. You both saw it. Now we've got a sighting by two peopl
 Yeah.
 
 [02:09:59] Art Bell:  
-Yeah. Very impressive. Thank you very much. And I submit to you that that really counts. When two people see it, my word for it. You don't have to take my word for it, even though I guarantee you what I told you was the absolute truth. But if two people see it or more, that has some pretty serious meaning in my mind. Kimberly, with a bunch of zeros. I can't read the number, but Kimberly, you're on the air. Hi. Hello, Kimberly. Ah, I guess she bailed. She was probably somewhere outside the country. No idea where. But Kimberly, you would have been on the air. All right. Not a lot of time, so let's go to Larry. You are on the air. Hello.
+Yeah. Very impressive. Thank you very much. And I submit to you that that really counts. When two people see it, my word for it. You don't have to take my word for it, even though I guarantee you what I told you was the absolute truth. But if two people see it or more, that has some pretty serious meaning in my mind. Kimberly, with a bunch of zeros. I can't read the number, but Kimberly, you're on the air.
 
-[02:10:48] Caller 26 (Larry):  
+[02:10:25] Caller 26 (Kimberly):  
+Hi.
+
+[02:10:28] Art Bell:  
+Hello, Kimberly. Ah, I guess she bailed. She was probably somewhere outside the country. No idea where. But Kimberly, you would have been on the air. All right. Not a lot of time, so let's go to Larry. You are on the air. Hello.
+
+[02:10:48] Caller 27 (Larry):  
 Me?
 
 [02:10:49] Art Bell:  
 You?
 
-[02:10:50] Caller 26 (Larry):  
+[02:10:50] Caller 27 (Larry):  
 Holy crow!
 
 [02:10:52] Art Bell:  
 Yeah. Extinguish your device.
 
-[02:10:54] Caller 26 (Larry):  
+[02:10:54] Caller 27 (Larry):  
 There we go.
 
 [02:10:55] Art Bell:  
 There you go.
 
-[02:10:56] Caller 26 (Larry):  
+[02:10:56] Caller 27 (Larry):  
 Hey, I talked to you. My God, it had to be. I don't know. Way back when you first started, and I wanted to talk to you. And you put me on. I'm getting nervous.
 
 [02:11:08] Art Bell:  
 Probably back when you were young, huh?
 
-[02:11:10] Caller 26 (Larry):  
+[02:11:10] Caller 27 (Larry):  
 Well, yeah. We were both young.
 
 [02:11:12] Art Bell:  
 All right.
 
-[02:11:15] Caller 26 (Larry):  
+[02:11:15] Caller 27 (Larry):  
 But you I got put on hold and then we lost contact. I never got a chance to get back to you. I'm so glad you're back on the air.
 
 [02:11:25] Art Bell:  
 Well, here you are.
 
-[02:11:27] Caller 26 (Larry):  
+[02:11:27] Caller 27 (Larry):  
 Anyway, I was always wondering if you and I had met in nominally boat docks way back when, because I was on that you know.
 
 [02:11:40] Art Bell:  
 He's talking about Okinawa.
 
-[02:11:42] Caller 26 (Larry):  
+[02:11:42] Caller 27 (Larry):  
 I'm sorry.
 
 [02:11:43] Art Bell:  
 I said you're talking about Okinawa. A lot of people don't know that.
 
-[02:11:46] Caller 26 (Larry):  
+[02:11:46] Caller 27 (Larry):  
 Yeah, yeah. Where the you know the GIs weren't allowed to go there, but I did. We did. My me and my buddies.
 
 [02:11:56] Art Bell:  
 Well, it was pretty cool. I was at first military there, of course, but I turned around and went back to Okinawa as a civilian, and I lived in Naha, so I was all over the place there. You can bet on it.
 
-[02:12:10] Caller 26 (Larry):  
+[02:12:10] Caller 27 (Larry):  
 Right, I was stationed at Naha.
 
 [02:12:12] Art Bell:  
 Well, there you are.
 
-[02:12:13] Caller 26 (Larry):  
+[02:12:13] Caller 27 (Larry):  
 And this would have been like 1967.
 
 [02:12:15] Art Bell:  
 Sounds about right.
 
-[02:12:17] Caller 26 (Larry):  
+[02:12:17] Caller 27 (Larry):  
 Oh my God, we got to talking about tasers and lasers and all this stuff and.
 
 [02:12:23] Art Bell:  
 Sounds like me.
 
-[02:12:25] Caller 26 (Larry):  
+[02:12:25] Caller 27 (Larry):  
 Way back when, and I always wondered if it was you that, you know, years later I hear you on the air, and geez, I wonder if that was that fellow.
 
 [02:12:33] Art Bell:  
 Yeah, sounds like me, all right.
 
-[02:12:36] Caller 26 (Larry):  
+[02:12:36] Caller 27 (Larry):  
 Oh my.
 
 [02:12:37] Art Bell:  
 All right, my friend. I listen. I'm short on time. I gotta go. I've got to look for somebody overseas very quickly. Hello. Hello. Ito, Hi.
 
-[02:12:47] Caller 27 (Carlin):  
+[02:12:47] Caller 28 (Carlin):  
 Hello?
 
 [02:12:48] Art Bell:  
 Hello?
 
-[02:12:50] Caller 27 (Carlin):  
+[02:12:50] Caller 28 (Carlin):  
 Oh, is this me?
 
 [02:12:50] Art Bell:  
 It's you. Ido, where are you? Yes, where are you calling from?
 
-[02:12:56] Caller 27 (Carlin):  
+[02:12:56] Caller 28 (Carlin):  
 Ireland.
 
 [02:12:57] Art Bell:  
 Ireland. Excellent.
 
-[02:12:59] Caller 27 (Carlin):  
+[02:12:59] Caller 28 (Carlin):  
 Yes. Is that Art Bell?
 
 [02:13:01] Art Bell:  
 Yes, this is Art Bell.
 
-[02:13:03] Caller 27 (Carlin):  
+[02:13:03] Caller 28 (Carlin):  
 But Art Bell, I'm delighted to speak to you. I'm honored. Hello.
 
 [02:13:07] Art Bell:  
 I'm honored to speak with you. However, listen to me. We're coming up on a break, and I have to take these breaks. I have absolutely no choice. So,
 
-[02:13:15] Caller 27 (Carlin):  
+[02:13:15] Caller 28 (Carlin):  
 I understand.
 
 [02:13:16] Art Bell:  
 Can you hold on through the break?
 
-[02:13:20] Caller 27 (Carlin):  
+[02:13:20] Caller 28 (Carlin):  
 I think so. Yeah, yeah, no problem.
 
 [02:13:21] Art Bell:  
@@ -2216,127 +2222,127 @@ While midnight sweeps across America, you've found an oasis for the mind. To cal
 [02:19:17] Art Bell:  
 Some of you feel I gave the guy with the son on Mars short shrift. Maybe he can call back. How about that? We'll bend the rule for that. Maybe I should have listened a little more. It just-I don't know. It caught me as unlikely, but one never knows. This is Midnight in the Desert, and one with this really never knows. Back now to-is it? Help me pronounce your name. Is it Ido or Ido? Hello?
 
-[02:19:53] Caller 27 (Carlin):  
+[02:19:53] Caller 28 (Carlin):  
 Hello.
 
 [02:19:53] Art Bell:  
 Yes, hi.
 
-[02:19:55] Caller 27 (Carlin):  
+[02:19:55] Caller 28 (Carlin):  
 I'm here. My name is Carlin. I'm from Ireland.
 
 [02:19:58] Art Bell:  
 Oh, Carlin, your Skype says Ido.
 
-[02:20:02] Caller 27 (Carlin):  
+[02:20:02] Caller 28 (Carlin):  
 Oh, I do not know. Yes, sorry, yeah, it's a silly name. I do not know because
 
 [02:20:07] Art Bell:  
 It doesn't really say that. So it says Ido space N O T K N O W. I get it now. I do not know.
 
-[02:20:15] Caller 27 (Carlin):  
+[02:20:15] Caller 28 (Carlin):  
 You get it now. Yeah, yeah, yeah. I do not know. Basically, how are you, man? Great show.
 
 [02:20:21] Art Bell:  
 Thank you.
 
-[02:20:21] Caller 27 (Carlin):  
+[02:20:21] Caller 28 (Carlin):  
 I missed most of it today, but usually I get your show from somewhere on TuneIn. You know.
 
 [02:20:28] Art Bell:  
 Well, now we have these archives.
 
-[02:20:30] Caller 27 (Carlin):  
+[02:20:30] Caller 28 (Carlin):  
 I've never seen before.
 
 [02:20:31] Art Bell:  
 We have archives, and you can go back and listen to old shows. Pretty cool.
 
-[02:20:35] Caller 27 (Carlin):  
+[02:20:35] Caller 28 (Carlin):  
 Cool. I'd love to hear this again because I really didn't think I'd get through.
 
 [02:20:39] Art Bell:  
 Okay, if you go to `artbell.com`, that's my name. A R T B E L L dot com. You can sign up there, and right now it's five bucks, and then you get grandfathered in at five bucks. It's really cool.
 
-[02:20:53] Caller 27 (Carlin):  
+[02:20:53] Caller 28 (Carlin):  
 Cool. That no, that sounds good to me because no, I want to support your show. It's awesome that you're back.
 
 [02:20:58] Art Bell:  
 Thank you. Thank you.
 
-[02:21:00] Caller 27 (Carlin):  
+[02:21:00] Caller 28 (Carlin):  
 Thank you. Am I on air like right now?
 
 [02:21:02] Art Bell:  
 Oh, like right now, yes.
 
-[02:21:04] Caller 27 (Carlin):  
+[02:21:04] Caller 28 (Carlin):  
 Oh, I nearly cursed actually. Sorry. Usually we don't. We don't. You probably don't have much time with me, so no. Just thank you very much for taking my call. It's awesome. I'm glad to get through. I'd like to suggest a few things. If that's cool, no.
 
 [02:21:21] Art Bell:  
 Go ahead.
 
-[02:21:23] Caller 27 (Carlin):  
+[02:21:23] Caller 28 (Carlin):  
 Have you ever heard of this mythical island off the coast of Ireland that was on maps up until 1872?
 
 [02:21:31] Art Bell:  
 What's the name of it?
 
-[02:21:34] Caller 27 (Carlin):  
+[02:21:34] Caller 28 (Carlin):  
 Hy-Brasil, it's called.
 
 [02:21:35] Art Bell:  
 Brazil? No. Wait a minute. Maybe I have.
 
-[02:21:38] Caller 27 (Carlin):  
+[02:21:38] Caller 28 (Carlin):  
 You may be able to find an expert on that. You know.
 
 [02:21:41] Art Bell:  
 What's the deal?
 
-[02:21:43] Caller 27 (Carlin):  
+[02:21:43] Caller 28 (Carlin):  
 Basically, it was a tiny little. It's a mythical island, you know, Irish myth sort of thing.
 
 [02:21:48] Art Bell:  
 Sure.
 
-[02:21:48] Caller 27 (Carlin):  
+[02:21:48] Caller 28 (Carlin):  
 And it vanished in the fog, you know, that sort of. It was only seen once every year or so.
 
 [02:21:56] Art Bell:  
 Yes.
 
-[02:21:57] Caller 27 (Carlin):  
+[02:21:57] Caller 28 (Carlin):  
 And I just thought it was a very cool subject. You might be able to get somebody on it.
 
 [02:22:01] Art Bell:  
 I would. I'd love to. You're in a better place to you know get that person for me than I am.
 
-[02:22:07] Caller 27 (Carlin):  
+[02:22:07] Caller 28 (Carlin):  
 It sounds good. Yeah. I can't really get much information on it, but I'll send you links if I find something. You know.
 
 [02:22:11] Art Bell:  
 Would you please?
 
-[02:22:13] Caller 27 (Carlin):  
+[02:22:13] Caller 28 (Carlin):  
 Yeah, of course. And we have An Dobhar-chú as well as a lake creature as well. I'm interested in. I'd like to hear somebody who knows stuff about that for a link.
 
 [02:22:23] Art Bell:  
 Oh, we've heard about your creatures.
 
-[02:22:26] Caller 27 (Carlin):  
+[02:22:26] Caller 28 (Carlin):  
 Yeah.
 
 [02:22:26] Art Bell:  
 So I would love to hear more about that.
 
-[02:22:28] Caller 27 (Carlin):  
+[02:22:28] Caller 28 (Carlin):  
 We send you those.
 
 [02:22:29] Art Bell:  
 All right, buddy. Thank you very much for the call, all the way from Ireland.
 
-[02:22:33] Caller 27 (Carlin):  
+[02:22:33] Caller 28 (Carlin):  
 Thank you for taking my call.
 
 [02:22:35] Art Bell:  
@@ -2444,247 +2450,247 @@ Okay. Thank you very much.
 [02:26:07] Art Bell:  
 Right. Thank you, Frank, and take care. See this? This is why you do open lines. This is exactly why you do open lines. You just never ever know what you're going to run into. You just don't know. Ithaca, New York. Hello.
 
-[02:26:26] Caller 28:  
+[02:26:26] Caller 29:  
 Hello, Art. How are you doing?
 
 [02:26:28] Art Bell:  
 Very well, thank you.
 
-[02:26:30] Caller 28:  
+[02:26:30] Caller 29:  
 I am very grateful to you not only for all the time you've been on the air, but some special peak moments of it. And one of those is when you talked about a crop formation that has come down now to be known as the Arecibo reply.
 
 [02:26:45] Art Bell:  
 No, the Arecibo. I remember the Arecibo reply well.
 
-[02:26:50] Caller 28:  
+[02:26:50] Caller 29:  
 Yes. Well, I was so inspired by that to do a science project, and I actually had called Lisa at the time because I wanted to be on Coast, not about that, but about some research I'd done with genetics about the genetics of altruism.
 
 [02:27:07] Art Bell:  
 Yes.
 
-[02:27:07] Caller 28:  
+[02:27:07] Caller 29:  
 But I told her that I could have a field day analyzing those agroglyphs in the computer.
 
 [02:27:14] Art Bell:  
 How do you analyze them? I mean, what kind of what do you put them through to analyze them? I'm curious.
 
-[02:27:22] Caller 28:  
+[02:27:22] Caller 29:  
 Well, okay. What is if you have two rectangles on the ground on very flat land?
 
 [02:27:27] Art Bell:  
 Yes.
 
-[02:27:28] Caller 28:  
+[02:27:28] Caller 29:  
 And if you remember the alien face and the Arecibo reply,
 
 [02:27:31] Art Bell:  
 Sure,
 
-[02:27:32] Caller 28:  
+[02:27:32] Caller 29:  
 Were rectangles, but they were not parallel to each other. No side of one rectangle was parallel to any side of the other.
 
 [02:27:39] Art Bell:  
 Yes.
 
-[02:27:39] Caller 28:  
+[02:27:39] Caller 29:  
 And when you have that, there's enough information in a perspective picture of the scene to reconstruct a perfect map of the scene as it would look looking straight down on it, and if the pictures were a hoax, that map would reveal the radar dish as an oval instead of a circle, and the parking lot a third non-parallel rectangle in the scene.
 
 [02:28:05] Art Bell:  
 You know that actually makes sense. In other words, we rarely, almost never, see a directly looking down photograph, do we?
 
-[02:28:14] Caller 28:  
+[02:28:14] Caller 29:  
 Yes, but if you the thing is, if you reconstruct the straight looking down photograph,
 
 [02:28:18] Art Bell:  
 I get it. Yeah, yeah, yeah, yeah. I get it.
 
-[02:28:20] Caller 28:  
+[02:28:20] Caller 29:  
 If it were a hoax, the radar dish would come out oval on the map, and the parking lot would come out not as a rectangle.
 
 [02:28:28] Art Bell:  
 Right.
 
-[02:28:28] Caller 28:  
+[02:28:28] Caller 29:  
 Now I told Nancy Talbott, a crop circle expert, about this research project I did, and she got very angry. She said, "My great friends in England were there. They walked around in it. How could you dare to do research to demonstrate that it might not have really existed and might have just been a fancy drawing?" And I said, "But science doesn't work that way." And the thing she didn't give me time to say was that there are certain autistic savants who, when they look at such a photograph, can generate the map in their head and just draw it.
 
 [02:29:02] Art Bell:  
 Totally good.
 
-[02:29:03] Caller 28:  
+[02:29:03] Caller 29:  
 All I really did was write a computer program to emulate an autistic savant and create the map from the photograph.
 
 [02:29:10] Art Bell:  
-Listen, I would love to see the results of some of what you've done. Could you get them to me?
+Listen, I would love to see, I would love to see the results of some of what you've done. Could you get them to me?
 
-[02:29:16] Caller 28:  
+[02:29:16] Caller 29:  
 Well, I sent you an email at artbell at artbell dot com with the four versions of the manuscript I wrote for After Dark. Unfortunately, Lisa lost interest in it. She first she said, "I won't have you on about it."
 
 [02:29:30] Art Bell:  
 No, no, no, no, no. What I'm asking for is actual renderings of what you came up with. If viewed,
 
-[02:29:37] Caller 28:  
+[02:29:37] Caller 29:  
 There are schematic drawings. I'm blind and I can't do much good artwork, but I have what's a computer generated pictures of the maps. And what's interesting is at first the maps came out as if it had been hoaxes, but I found out what happened is that the photos weren't hoaxes at all. The scene was very real. What happened was people had doctored some of the pictures to make the details in the formation show up in perspective. And they took the pictures off of the picture, as it were, turned them into rectangles, put in the details, and then tried to put them back in perspective again. And they didn't put them back exactly where they had taken them from, and that ruined those pictures. Of course,
 
 [02:30:27] Art Bell:  
 Yes.
 
-[02:30:28] Caller 28:  
+[02:30:28] Caller 29:  
 One picture where they didn't do any doctoring at all. The radar.
 
 [02:30:33] Art Bell:  
 Okay. Well, can you get me one example, even?
 
-[02:30:37] Caller 28:  
+[02:30:37] Caller 29:  
 Well, it's in the email I sent you. If you can give me a subject header you want me to use so you can find it, I'll send it again.
 
 [02:30:45] Art Bell:  
 Crop formation phone call.
 
-[02:30:53] Caller 28:  
+[02:30:53] Caller 29:  
 Okay, all right. I would love to be on Midnight in the Desert to be interviewed about this project because I put a lot of time and energy into it.
 
 [02:31:00] Art Bell:  
 I can understand, and that might happen. Thank you very, very much for the call. And what he is saying makes so much sense. It's almost like Contact. You remember Contact when they were trying to figure out how it all fit together, and it turned out to be a three-dimensional thing, and you had to put it together. And until you put it together, it made no sense at all. Makes sense? Okay, so many things ringing here. Let's try for Dale on Skype. Hello, Dale, are you there?
 
-[02:31:39] Caller 29 (Dale):  
+[02:31:39] Caller 30 (Dale):  
 Hey,
 
 [02:31:39] Art Bell:  
 Hey, Dale,
 
-[02:31:40] Caller 29 (Dale):  
+[02:31:40] Caller 30 (Dale):  
 How are you doing, Art?
 
 [02:31:41] Art Bell:  
 Very well.
 
-[02:31:44] Caller 29 (Dale):  
+[02:31:44] Caller 30 (Dale):  
 Wow, this is awesome. I, the first time I remember talking to you, I had been listening to you for a couple of years, and it was in 1994. And the story of the Trumbull, UFO, Trumbull, Ohio UFO, came on,
 
 [02:31:59] Art Bell:  
 Sure, sure,
 
-[02:31:59] Caller 29 (Dale):  
+[02:31:59] Caller 30 (Dale):  
 And that captivated me. It was like two or three hours of this amazing story. But I wanted to talk about you. You were talking about shadow creatures earlier, and it got me to thinking. I'm an electrical engineer. And I'm wondering what substance they're made out of, or do they only manifest as something in the electromagnetic spectrum? And then I'm wondering how could we interact with them.
 
 [02:32:25] Art Bell:  
 I want all the same answers, buddy. I want all the same answers. I can tell you that I could see about halfway through it. In other words, stuff in the background behind it was about half as visible as it should have been with the amount of light in the room. Follow me?
 
-[02:32:45] Caller 29 (Dale):  
+[02:32:45] Caller 30 (Dale):  
 Yeah, yeah, like a 50% gray filter, right?
 
 [02:32:47] Art Bell:  
 That's right. Thank you.
 
-[02:32:49] Caller 29 (Dale):  
+[02:32:49] Caller 30 (Dale):  
 Yeah, so I wonder, you know, like people who see these, maybe they might want to keep a flash unit with them and see if you could get their attention, light them up with a flash unit, see what kind of reaction they get. I'm wondering about microwave, sound bursts, laser, or a taser. I mean, if we want to be unfriendly, we have a lot of options we can explore.
 
 [02:33:15] Art Bell:  
 I don't really want to be unfriendly, but I also don't want to be a victim.
 
-[02:33:23] Caller 29 (Dale):  
+[02:33:23] Caller 30 (Dale):  
 Right, exactly. If they're pests, you know, it seems like we have a better mouse trap we could try. But if we want to be friendly with them, what kind of things might they want? Music, pretty pictures, or
 
 [02:33:37] Art Bell:  
 Whatever it is, I'd be glad to hand it over.
 
-[02:33:39] Caller 29 (Dale):  
+[02:33:39] Caller 30 (Dale):  
 That was my thought.
 
 [02:33:40] Art Bell:  
 Thank you very much. As I said, whatever it is, I'd be more than happy to hand it over to not have to see them again. Thank you. Let's see. Kirkfield, Ontario, is that correct?
 
-[02:33:54] Caller 30 (Terry):  
+[02:33:54] Caller 31 (Terry):  
 That's correct, Art.
 
 [02:33:55] Art Bell:  
 Hey.
 
-[02:33:56] Caller 30 (Terry):  
+[02:33:56] Caller 31 (Terry):  
 Terry, I'm listening on CFRB 1010.
 
 [02:33:59] Art Bell:  
 Yes, sir.
 
-[02:34:01] Caller 30 (Terry):  
+[02:34:01] Caller 31 (Terry):  
 And or I don't actually need it, but they also do short wave CFRX 6.070 megahertz.
 
 [02:34:08] Art Bell:  
 I was hearing that. People have been telling me that they actually have their own short wave station and we're carried on that.
 
-[02:34:15] Caller 30 (Terry):  
+[02:34:15] Caller 31 (Terry):  
 I haven't had a need to seek it out.
 
 [02:34:19] Art Bell:  
 Okay.
 
-[02:34:19] Caller 30 (Terry):  
+[02:34:19] Caller 31 (Terry):  
 My understanding is that it would be a simulcast.
 
 [02:34:21] Art Bell:  
 Yeah. Wow. That's pretty exciting. We're all over short wave. It's so appropriate. I love radio.
 
-[02:34:30] Caller 30 (Terry):  
+[02:34:30] Caller 31 (Terry):  
 Yeah, yeah, it's wonderful, and amateur radio is a great hobby too. I wish I could afford it. But I wanted to ask a question.
 
 [02:34:37] Art Bell:  
 You can afford ham radio. Find somebody with a secondhand rig for sale. There's tons of them out there. You'll find something. Get on the air. Do it. Get your license.
 
-[02:34:48] Caller 30 (Terry):  
+[02:34:48] Caller 31 (Terry):  
 It'd be great.
 
 [02:34:49] Art Bell:  
 Anyway, go ahead.
 
-[02:34:50] Caller 30 (Terry):  
+[02:34:50] Caller 31 (Terry):  
 Okay. I'm hearing very familiar theme music. I'm hearing a very familiar voiceover guy. And down the street, they're carrying on best of Art Bell show on Saturday nights. I'm really, I'm very confused about who's on speaking terms with whom.
 
 [02:35:11] Art Bell:  
 Yeah, I'm confused too. So join the club.
 
-[02:35:16] Caller 30 (Terry):  
+[02:35:16] Caller 31 (Terry):  
 Okay. I didn't realize. Okay, so it's pretty complicated. In other words,
 
 [02:35:21] Art Bell:  
 Complicated beyond even my understanding. Yes.
 
-[02:35:24] Caller 30 (Terry):  
+[02:35:24] Caller 31 (Terry):  
 Okay, that's really all I wanted to ask.
 
 [02:35:29] Art Bell:  
 Well, I wish I had an answer for you, my friend. I really wish I had an answer. Thank you very much for the call and take care. You know, if they want to continue to play those and in effect advertise the fact that Art Bell is still here, all you gotta do is well twist the dial, fire up the phone, fire up the iPad, fire up the computer. We're everywhere. Oh my! Let's try. I think we've got somebody on Skype. Hello? No, I think that was a hanger-on. Let's try here. Skype. Ken. Hello, Ken.
 
-[02:36:13] Caller 31 (Ken):  
+[02:36:13] Caller 32 (Ken):  
 Hi.
 
 [02:36:14] Art Bell:  
 Hi, Ken. Turn your device down, please.
 
-[02:36:17] Caller 31 (Ken):  
+[02:36:17] Caller 32 (Ken):  
 Okay. I'm getting to it.
 
 [02:36:19] Art Bell:  
 Okay. We're waiting. Down, volume down.
 
-[02:36:24] Caller 31 (Ken):  
+[02:36:24] Caller 32 (Ken):  
 Yeah, I'm there now.
 
 [02:36:25] Art Bell:  
 Okay. Good. You're on the air.
 
-[02:36:28] Caller 31 (Ken):  
+[02:36:28] Caller 32 (Ken):  
 Oh, great! It's so good to talk to you, Art. It's been quite a while since I talked to you. But how would you like to take a ride about 55 years back?
 
 [02:36:36] Art Bell:  
 I would love that.
 
-[02:36:38] Caller 31 (Ken):  
+[02:36:38] Caller 32 (Ken):  
 I was 10 years old, and of course, as any little kid at night, I always stared at the closet door, and one night
 
 [02:36:47] Art Bell:  
 Very quickly because the darn show is ending.
 
-[02:36:50] Caller 31 (Ken):  
+[02:36:50] Caller 32 (Ken):  
 I saw something at the head of my bed that was about three and a half feet tall, right? And it looked something like the picture that's in the center of the Aztec calendar, with big ears, and it freaked me out. So I hid under the covers, and that was the last time I saw it. But ever since then, about a year after that, I experienced night dream flights.
 
 [02:37:14] Art Bell:  
