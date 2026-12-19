@@ -1245,10 +1245,10 @@ Right.
 I mean, they're predicted to exist. We haven't measured them yet, but there are a whole bunch of people who are spending their days trying to detect gravity waves, you know, I do get quite a number of emails from people who think we should be looking for gravity waves. But gravity waves don't seem to me to be a very good way to communicate because it's hard to make a gravity wave. You have to sort of shake something really big, like a planet or a star. That's harder than building a transmitter. And the second thing is, it's very hard to detect them. You need big, sensitive instruments. And third, they only go at the speed of light. They're no faster than radio waves. So I'm not quite sure what the attraction of gravity is. But you're right. Maybe there's something all around us and we just don't know.
 
 [02:20:49] Art Bell:  
-Well, there are theoretical physicists who believe there are multi dimensions, and gravity might be one thing that would bridge the dimensions. All right. Sorry, Dark Matter. You're on the air with Seth. Hi.
+Well, there are theoretical physicists who believe there are multi dimensions, and gravity might be one thing that would bridge the dimensions. All right. I'm sorry. Dark Matter. You're on the air with Seth.
 
-[02:21:04] Caller 4:  
-Hey Seth, don't worry. Art. My question is the first part of your comments tonight. Basically, we were saying that any civilization was light years away because we can theoretically only approach the speed of light. Well, suppose they went at physics from just a slightly different angle and it blew light speed out of the water. I mean, they could be here in next week.
+[02:21:03] Caller 4:  
+Hi. Hey Seth, don't worry. Art. My question is the first part of your comments tonight. Basically, we were saying that any civilization was light years away because we can theoretically only approach the speed of light. Well, suppose they went at physics from just a slightly different angle and it blew light speed out of the water. I mean, they could be here in next week.
 
 [02:21:34] Seth Shostak:  
 Yeah. Well, that's pretty much what the previous guy was saying. That there could be physics we don't know. That's really important in this whole question of you know getting in touch with cosmic neighbors, and if there's some way to either communicate faster than the speed of light or to travel faster than the speed of light, obviously that changes the game. But you know, people concoct physics experiments all the time to test Einstein's relativity, which says speed of you know the speed limit is the speed of light, and that's it. And he comes up a winner every time. So at this point,
@@ -1686,10 +1686,10 @@ So it could either be very small or very big. We yeah at this point.
 Yeah, probably it's not very small because the fact that it's so luminous already means that it's not a tiny comet.
 
 [03:02:42] Art Bell:  
-Okay, Dark Matter. You're on the air.
+Okay, Dark Matter. You're on the air. Hi.
 
 [03:02:45] Caller 12 (Carl):  
-Hi. Hi. This is Carl from Wisconsin. Hey, something occurred to me that, like you say, we've been sending signals into space for 60 years at least, so we can't just play dead now. What if somewhere somebody gets one of these signals, decides to come visit us, and let's say they have a way of traveling faster than light, so they show up sometime soon, and they're benevolent-they're not looking for trouble, but they bring with them viruses from their planet. Maybe to them is just no more serious than the common cold, but since we have no immunity to it, it can really do some serious things here.
+Hi. This is Carl from Wisconsin. Hey, something occurred to me that, like you say, we've been sending signals into space for 60 years at least, so we can't just play dead now. What if somewhere somebody gets one of these signals, decides to come visit us, and let's say they have a way of traveling faster than light, so they show up sometime soon, and they're benevolent-they're not looking for trouble, but they bring with them viruses from their planet. Maybe to them is just no more serious than the common cold, but since we have no immunity to it, it can really do some serious things here.
 
 [03:03:30] Art Bell:  
 I'm worried about the common cold. So you've got a good point. That's right. He's right, Seth. What if they bring an alien virus that is easily transmissible by humans? It does jump like that, after all, and that could be the very end of us. In fact, something could even come on, come in on a asteroid or a comet or whatever, enter the atmosphere, crack open, and away we go. Right?
@@ -1830,7 +1830,13 @@ Yes.
 You know, all right, I would begin to say, you know, that's very unusual. That's very strange. So, you know, I'm sure that there are some experiences where I would scratch my head and say, you know, maybe this is it. Never had any like that, but you know, sort of hypothetical. But I don't know.
 
 [03:12:39] Art Bell:  
-You know what? I bet if you did, I bet if you did, you'd keep your mouth shut. No, that's what I think. No, really, really?
+You know what? I bet if you did, I bet if you did, you'd keep your mouth shut.
+
+[03:12:45] Seth Shostak:  
+No.
+
+[03:12:45] Art Bell:  
+That's what I think. No, really, really?
 
 [03:12:48] Seth Shostak:  
 No, no, I could get on your show in the next two weeks.
@@ -1917,10 +1923,10 @@ It does. It does.
 They just
 
 [03:19:29] Seth Shostak:  
-Smoke signals, by the way, are hard to find.
+Smoke signals, by the way, are hard to find. Also slow.
 
-[03:19:32] Art Bell:  
-Also slow. Yes, I'm sure they are. Dark Matter. You're on the air.
+[03:19:33] Art Bell:  
+Yes, I'm sure they are. Dark Matter. You're on the air.
 
 [03:19:37] Caller 16 (Margot):  
 Hi, this is Margot. I'm calling from Los Angeles, and my question has to do, well, I guess, with something that another caller was talking about-time travel-and you know, a lot of people actually think that aliens are on Earth, but I just I have a problem with that because, as far as I understand it, we can't actually travel faster than the speed of light. So my question is: Is there anything in the works, you know, that could actually show that you can travel past the speed of light? You know, I've heard about wormholes, but I don't even think that with wormholes you can actually travel past the speed of light. So, I mean, is there anything actually out there that can even show that aliens can get to Earth by spaceship?
