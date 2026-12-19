@@ -1487,7 +1487,19 @@ The other one, yes.
 That's incredible. Okay, wildcard line. You're on the air with Donna Good Higbee. Hello.
 
 [02:18:13] Caller 7 (Paul):  
-Hello. Hi. Hi, I'm Paul. Hi, Donna. All right. Anthropologically, I was thinking about how the idea of matter and not being able to be seen, like possibly. Like Bigfoot, for example, can sort of disappear into the cloud. I think he's an other-dimensional being. Our matter and spiritual, in their part, in their evolution. You know what I'm saying? As you know, there's no voice. If you're talking visual language, you know that's how I perceive it. People being able to, this you know, disappear whatever you want to call, like say, for instance, all we know is our own language. Like you're not going to eat that, are you? Or are you going to eat that? I mean, you can get any response you want because that's what we know. But visually, in a realm of people who are only used to voice, visually, you can conduct anything you want. I would think, you know, whether it's yourself or how you want them to perceive you know.
+Hello.
+
+[02:18:14] Art Bell:  
+Hi.
+
+[02:18:14] Caller 7 (Paul):  
+Hi, I'm Paul. Hi, Donna. All right. Anthropologically, I was thinking about how the idea of matter and not being able to be seen, like possibly.
+
+[02:18:31] Art Bell:  
+Toll-free, 1-800-618-8255.
+
+[02:18:36] Caller 7 (Paul):  
+Like Bigfoot, for example, can sort of disappear into the cloud. I think he's an other-dimensional being. Our matter and spiritual, in their part, in their evolution. You know what I'm saying? As you know, there's no voice. If you're talking visual language, you know that's how I perceive it. People being able to, this you know, disappear whatever you want to call, like say, for instance, all we know is our own language. Like you're not going to eat that, are you? Or are you going to eat that? I mean, you can get any response you want because that's what we know. But visually, in a realm of people who are only used to voice, visually, you can conduct anything you want. I would think, you know, whether it's yourself or how you want them to perceive you know.
 
 [02:19:24] Art Bell:  
 Well, are they? Do you think, Donna, they're tied together? Those who are able to be unseen, virtually invisible, and those who are able to project an image into another's mind. There's got to be a connection there somewhere, huh?

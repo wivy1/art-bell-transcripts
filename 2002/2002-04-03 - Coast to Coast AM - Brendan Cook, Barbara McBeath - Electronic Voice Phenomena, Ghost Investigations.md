@@ -2213,7 +2213,13 @@ How's everybody doing tonight?
 Okay, sir.
 
 [02:42:47] Caller 9 (Matt):  
-This is Matt from Southern California, Upland. Yes, sir. I had two suggestions for the guests tonight. One was being holes, like try recording in holes, because of that one you've got with like was probably the most crazy thing I've ever heard, with like what sounds like hell almost the Siberian one or whatever. Oh. Yes. And the other one would be like my a friend of mine lives in a house. It used to be like a hospital back like from the way way old days. I forgot the exact date, but and it's proven haunted. Like we've seen some crazy or like had some crazy experiences in there. Just been oh man, it's weird. But I'm thinking like just because of the hospital, many people have died in there and stuff. You know. It'd be really interesting.
+This is Matt from Southern California, Upland.
+
+[02:42:50] Art Bell:  
+Yes, sir.
+
+[02:42:51] Caller 9 (Matt):  
+I had two suggestions for the guests tonight. One was being holes, like try recording in holes, because of that one you've got with like was probably the most crazy thing I've ever heard, with like what sounds like hell almost the Siberian one or whatever. Oh. Yes. And the other one would be like my a friend of mine lives in a house. It used to be like a hospital back like from the way way old days. I forgot the exact date, but and it's proven haunted. Like we've seen some crazy or like had some crazy experiences in there. Just been oh man, it's weird. But I'm thinking like just because of the hospital, many people have died in there and stuff. You know. It'd be really interesting.
 
 [02:43:32] Barbara McBeath:  
 Right now, we are actually working on securing an investigation in a hospital.
