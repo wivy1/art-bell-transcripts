@@ -1325,949 +1325,949 @@ Don't ask me why I put this man on the air. I listen. I appreciate your call. Th
 This is, I think, the day before the last announcement, I'm about to end the autograph. I have two books. One is called The Art of Talk. It's a brand new book, and it is an autobiography. It's about my life, pictures of my parents and pictures me when I was a baby, some of them rather embarrassing, but mostly it's about talk radio, my life in talk radio, and it has been revised. It's a beautiful book, and it's about to go into the bookstores nationwide. And as you know, I have another book called The Quickening, and it was a New York Times bestseller list. Both of these books, for about the next day, in other words, I'm about to say the end. I kind of look at how many books I have to sign, and I'm making a decision. And probably tomorrow night, I'm going to announce the end.
 
 [02:00:25] Art Bell:  
-On my international line, you are on the air. Hello. Hello.
-
-[02:00:30] Caller 7:  
-Yes. Yes. Yes. Yes. Yes. I was calling about the photo that you said to take a look at.
-
-[02:00:36] Art Bell:  
-Ah, or the photographs.
-
-[02:00:38] Caller 7:  
-Yes. All right. Fine.
-
-[02:00:42] Art Bell:  
-What do you think?
-
-[02:00:44] Caller 7:  
-Ah. I deal in graphic arts. That's my business, and I looked at it closely.
-
-[02:00:49] Art Bell:  
-Yes, you went right down to the pixel level. I'm sure.
-
-[02:00:52] Caller 7:  
-Yeah, and it appears to be two feet, two pictures of feet have been laid in over the mass of the whatever the body is.
-
-[02:01:04] Art Bell:  
-Well, what is the body?
-
-[02:01:07] Caller 7:  
-Well, I would say just by looking at it, coloration and all, that it's possibly a prop. There was a head to it that looks like it's been removed or brushed out, cut out, because there's a very, very just the way the line is near the top of the head.
-
-[02:01:26] Art Bell:  
-Let me warn you about something, or I guess discuss something with you. I've put up over the years now. I've learned. I've put up a gazillion pictures, you know, different pictures of different things. Some of these photographs, certainly not this one, but some I have known to be absolutely legitimate photographs. Some of them, some of the photographs I've taken myself, my own 35 millimeter camera, and then scanned with my own HP scanner, high quality, good high quality scanner. And no matter what I put up, I get photo experts calling and saying, "I looked at line 47, pixel 36, and I can see by the shading here that this is a fake photograph."
-
-[02:02:13] Caller 7:  
-Yeah,
-
-[02:02:14] Art Bell:  
-You see, you know what I'm saying?
-
-[02:02:16] Caller 7:  
-I didn't look at it that that precisely. I just looked at it quickly.
-
-[02:02:20] Art Bell:  
-Yeah.
-
-[02:02:20] Caller 7:  
-And it seems very very visible. You know, I'm sure you could sit down and analyze it closer, but it's kind of sloppy. It's to that point.
-
-[02:02:34] Art Bell:  
-I see. I didn't see that. I can't see the sloppy part of it. Maybe you're right.
-
-[02:02:39] Caller 7:  
-It's just the way they've smudged the pixels around where they lay the feet end.
-
-[02:02:42] Art Bell:  
-Yeah. See.
-
-[02:02:43] Caller 7:  
-That's and the coloration on the feet. The feet look real. Yeah, they do. The legs are a different color. And it's just
-
-[02:02:52] Art Bell:  
-All right. Let's say for a second that you didn't believe that it was a fake picture. Let's say that you let's say you thought it was genuine. What would you say we were looking at?
-
-[02:03:04] Caller 7:  
-Well, it's like a amorphous mass, really. When I first looked at it, just from your thumbnail,
-
-[02:03:18] Art Bell:  
-Yeah,
-
-[02:03:18] Caller 7:  
-You could tell that it was a foot that didn't lay right.
-
-[02:03:25] Art Bell:  
-That's right, yeah.
-
-[02:03:25] Caller 7:  
-And then when you click on the larger mass, you know, it just came up the coloration and all looks too Hollywood to me like a prop.
-
-[02:03:35] Art Bell:  
-I understand,
-
-[02:03:36] Caller 7:  
-And that's just my first, you know, just first observation.
-
-[02:03:39] Art Bell:  
-I understand.
-
-[02:03:40] Caller 7:  
-There's also an interesting. It seems that there's a something on the wall there, a splash mark, not really graffiti. On I see, yeah, see the same color values as the.
-
-[02:03:52] Art Bell:  
-I know. I thought that this was some body or something that had fallen from a great height, but there would be blood.
-
-[02:04:03] Caller 7:  
-Yeah. No.
-
-[02:04:03] Art Bell:  
-Anything that would produce that kind of a, whatever it is you want to call the condition of that thing, would produce blood all over the place. So.
-
-[02:04:16] Caller 7:  
-Yeah. Yeah. No, I didn't think that it had been compressed by gravity or anything in that manner, but that's why it looks the way it does.
-
-[02:04:27] Art Bell:  
-All right. I look. I appreciate the call. Thank you. There is no photograph under any conditions, even a legitimate photograph, that you can put up without people claiming it's a fake. And in some cases they're correct, in other cases they are not correct. Pete, you get down to the pixel level, and you begin to see all kinds of things. So, I'm telling you, this is a bizarre. This is really, really a bizarre photograph. So, if you can get to a computer, take a look. You know, we'll leave it up there. I'm sure for the next 24 hours or more. It's pretty gross. It's impossible, but it's there. It is. Wildcard line, you're on the air. Hi.
-
-[02:05:17] Caller 8:  
-Oh hi, I'm calling from New Orleans.
-
-[02:05:19] Art Bell:  
-New Orleans, yes. Oh boy, do we have an echo. Hold on a sec. Let me see if I can get rid of the echo. There, I think that's better. How's New Orleans?
-
-[02:05:26] Caller 8:  
-Hot.
-
-[02:05:26] Art Bell:  
-Yeah, hot.
-
-[02:05:27] Caller 8:  
-Doesn't cool off at night either. But I wanted to say that the gentleman that was on before from Nigeria.
-
-[02:05:35] Art Bell:  
-Yes.
-
-[02:05:36] Caller 8:  
-He was a little vague on some things. When he said that there was a delegation from Israel, he didn't even give names or who or what. And I don't.
-
-[02:05:50] Art Bell:  
-Well, if he had given me names, I wouldn't have known them anyway.
-
-[02:05:53] Caller 8:  
-Well, I mean, he could have said it was like the government or some rabbis or some Christians.
-
-[02:05:59] Art Bell:  
-I would assume that it was a religious group.
-
-[02:06:01] Caller 8:  
-Because as if it was anybody in the Jewish part of Israel, they wouldn't have really bothered to go on because what he claims is nothing that Jews would have any interest in.
-
-[02:06:14] Art Bell:  
-Well, here's what I was looking for during the interview. I asked him, "Do you have got anything to sell?" Remember, I asked him that.
-
-[02:06:23] Caller 8:  
-Uh-huh. And I took that he was trying to wait for you to give him the go ahead.
-
-[02:06:26] Art Bell:  
-I did.
-
-[02:06:27] Caller 8:  
-Not really.
-
-[02:06:28] Art Bell:  
-Yeah, I did. I seemed more. How much more of a go ahead do you need? Then do you have anything to sell?
-
-[02:06:36] Caller 8:  
-It sounded more like a question, but the thing is, is that you know when people say that.
-
-[02:06:41] Art Bell:  
-Now let me put it to you this way: He knew that the hour was wrapping. He knew he was going to be off, and so if he'd have had anything to sell, he'd have whipped out an 800 number.
-
-[02:06:53] Caller 8:  
-Not necessarily, but as far as like the Jewish Messiah, it has nothing to do with end times, and it has nothing to do with God coming in human form. So that's for a Jewish person that that wouldn't spark any lightning bolts. Christians view that as you know the Messiah is God, and the Messiah has to do with end times. But the Messiah's function was to restore Israel to the Jewish people, and the Jews expect the Messiah to come when there's no need for the Messiah.
-
-[02:07:26] Art Bell:  
-All right, I appreciate your comments. I have no way of knowing, and you're welcome to believe whatever you wish to believe. I have not made up my own mind. This is Coast to Coast AM.
-
-[02:09:41] Art Bell:  
-Ooh, people get so angry. You should read some of the faxes I have here. Present them with something that challenges whether it's baloney or not what they believe, and I'm telling you, they go totally, absolutely crackers bananas. That's it.
-
-[02:10:04] Art Bell:  
-By absolute popular request: this coming Friday night, Saturday morning, there will be a big full moon hanging above us. We will do, by popular request, the Area 51 government agent line. And I want to tell you this ahead of time, so that if anybody out there who is presently employed by the government, at Area 51 or otherwise, wishes to spill their guts anonymously, we do offer that opportunity. That's going to be the night. So let me repeat that: this coming Friday night, Saturday morning, it's going to be the Area 51 government agent line. And I've been holding off on that for a long time, waiting for the appropriate moment, and I have deemed this Friday night, Saturday morning, to be that moment. Thought I'd let you know. West of the Rockies, you're on the air. Hi.
-
-[02:11:15] Caller 9:  
-Hi.
-
-[02:11:16] Art Bell:  
-Hello.
-
-[02:11:17] Caller 9:  
-Art.
-
-[02:11:18] Art Bell:  
-Yes.
-
-[02:11:19] Caller 9:  
-Hi. Just want to say, love your show.
-
-[02:11:21] Art Bell:  
-Thank you.
-
-[02:11:22] Caller 9:  
-And I also wanted to comment on the something your gentleman speaker, your last speaker, was on from Nigeria.
-
-[02:11:34] Art Bell:  
-Yes.
-
-[02:11:35] Caller 9:  
-Okay. I wanted to say when I was stationed in Germany back in the ’80s, the Stars and Stripes ran an article on something very similar to what he was saying. Except this was a black Madonna.
-
-[02:11:49] Art Bell:  
-Really.
-
-[02:11:50] Caller 9:  
-Yes, and they found this picture, and it's supposed to be in Turkey under lock and key, and she was encased in a frame of precious stones, gold and rubies, and they thought that she was the mother of Christ.
-
-[02:12:06] Art Bell:  
-Well, I'll tell you this: the odds of the Western Christian world embracing God as a black man in Africa right now are about one. Well, actually, probably you've got better odds of hitting that big Powerball thing.
-
-[02:12:21] Caller 9:  
-That's absolutely right. But this, the picture that they were talking about, is ages old. And I guess because the status of black people, because she was in a frame of all these precious metals, is why it's under lock and key. And that's not the first time I've heard something like that, and it will be interesting. I'll keep an eye out for it.
-
-[02:12:43] Art Bell:  
-What happened to you?
-
-[02:12:45] Caller 9:  
-Oh, I'm here.
-
-[02:12:46] Art Bell:  
-I heard it.
-
-[02:12:48] Caller 9:  
-Well, I'm on the cordless, and sometimes it does that.
-
-[02:12:51] Art Bell:  
-Oh, I see. You hit it by mistake. All right.
-
-[02:12:52] Caller 9:  
-Well, anyway, keep up the good work. Enjoy your show.
-
-[02:12:54] Art Bell:  
-Thank you very much. I mean, people are just not prepared mentally to accept that. I know that. But even knowing that, there was something about him. There was something about him that made me want to go ahead and put him on the air, anyway. That's strange. I would normally really reject something like that very quickly, but there was something about this man that, and I, I can't even put my, you know, I can't put my finger on it. East of the Rockies, you're on the air. Good morning.
-
-[02:13:32] Caller 10:  
-How you doing, Art?
-
-[02:13:32] Art Bell:  
-All right. Where are you?
-
-[02:13:34] Caller 10:  
-I'm calling from Omaha.
-
-[02:13:35] Art Bell:  
-Omaha, yes, sir.
-
-[02:13:37] Caller 10:  
-This may complete your thing that you have going on here. You had the guest on.
-
-[02:13:41] Art Bell:  
-Yes.
-
-[02:13:41] Caller 10:  
-From Nigeria, you had Richard C. Hoagland.
-
-[02:13:44] Art Bell:  
-Yes.
-
-[02:13:46] Caller 10:  
-Every Saturday at seven o'clock on Cox Cable Channel 22 in Omaha.
-
-[02:13:52] Art Bell:  
-Yes.
-
-[02:13:52] Caller 10:  
-And there's a program called the Brotherhood of the Cross and Star.
-
-[02:13:56] Art Bell:  
-That's what you know. What I got another fax like that, and I had a lady, and I don't know what happened to her, but she said what I was hearing was the Brotherhood of the Cross and Star. Is that is that correct?
-
-[02:14:08] Caller 10:  
-There's a program, right? That's a group here in Omaha. I guess they're a denomination or followers of, and it's Olumba Olumba Obu.
-
-[02:14:15] Art Bell:  
-Now I'm sorry. I'm sure I slurred it.
-
-[02:14:17] Caller 10:  
-No, it's Olumba twice.
-
-[02:14:19] Art Bell:  
-Olumba Olumba Obu.
-
-[02:14:21] Caller 10:  
-Right.
-
-[02:14:23] Art Bell:  
-Okay.
-
-[02:14:23] Caller 10:  
-Now, here's what I can possibly do. You send me a three-dollar priority stamp. I can tape it this Saturday, and send it to you.
-
-[02:14:34] Art Bell:  
-You mean the the program?
-
-[02:14:36] Caller 10:  
-Right.
-
-[02:14:39] Art Bell:  
-Ah,
-
-[02:14:41] Caller 10:  
-or you can contact Cox Communication, Cox Cable here in Omaha.
-
-[02:14:45] Art Bell:  
-It's a it's a cable thing.
-
-[02:14:47] Caller 10:  
-And they will put you in touch with the information and service network.
-
-[02:14:50] Art Bell:  
-Okay. What look? You've seen it, and I haven't. What is your impression? What is your take on this? You've been watching it, what, for weeks or months or years?
-
-[02:15:00] Caller 10:  
-It's been on for at least three years here.
-
-[02:15:02] Art Bell:  
-Three years,
-
-[02:15:03] Caller 10:  
-at least three years.
-
-[02:15:04] Art Bell:  
-Well, I've never heard of it.
-
-[02:15:05] Caller 10:  
-And they do have a picture of him while they're usually have a picture of him when they're doing the program. And sometimes it's you can tell that the men are Nigerians. They could be citizens or maybe Nigerian nationals.
-
-[02:15:19] Art Bell:  
-Right.
-
-[02:15:20] Caller 10:  
-Then sometimes they have other people of other races.
-
-[02:15:22] Art Bell:  
-Okay. Does this does it strike you as something serious to be paid attention to?
-
-[02:15:28] Caller 10:  
-Well, going by the program that I've been watching and listening tonight, I would say that there must be a man over there in that village, and they say he has never left that village. He's never been out of that village.
-
-[02:15:41] Art Bell:  
-Ah, fascinating. I, I, I don't. You know, I don't even. As I said earlier, I don't even know why I put him on the air. I mean, I, I would. I, I get. You wouldn't believe the number of people who claim to be messiahs or no messiahs or so on and so on. But there was something about this man.
-
-[02:15:59] Caller 10:  
-Well, I didn't hear the whole hour. I heard most of the hour. Right. Not until you. I said. I said this sounds familiar, and it's not until you actually said when you asked him what is his name. Right. That's that same cable program. I heard you. And I said, if you get in touch with Cox Cable, Cox Communications in Omaha, Nebraska, they'll put you in touch with what they call the Information and Service Network. It's a minority-run channel.
-
-[02:16:21] Art Bell:  
-I hear you
-
-[02:16:21] Caller 10:  
-on Cox Cable, and it's been going every Saturday. They were they were on at Thursday nights at first, but basically they've been on every Saturday, and they've been doing this for the last about three years, an hour a week.
-
-[02:16:35] Art Bell:  
-There is something to this, then,
-
-[02:16:36] Caller 10:  
-right? And they, I mean, they talk about him the whole the whole hour. So yes, there is something to this.
-
-[02:16:43] Art Bell:  
-All right, well, if God turns out to be a black man in a tribe in southern Nigeria, it's going to upset a lot of people. I'll tell you right now.
-
-[02:16:56] Caller 10:  
-Well, like I said, you send me a three dollar priority stamp, I will tape it this Saturday and send it to you.
-
-[02:17:03] Art Bell:  
-Well, I can probably do it that way. Well, look, I'll contact the cable company.
-
-[02:17:07] Caller 10:  
-Okay, it's Cox Cable, Cox Communications.
-
-[02:17:09] Art Bell:  
-Oh, I know Cox. All right.
-
-[02:17:10] Caller 10:  
-All right.
-
-[02:17:11] Art Bell:  
-Thank you.
-
-[02:17:12] Caller 10:  
-Okay.
-
-[02:17:12] Art Bell:  
-Take care. Well, how about that? So it's not exactly off the wall. There's more to it than. On the international line, you're on the air. Good morning.
-
-[02:17:28] Caller 11 (Ross):  
-It's Ross from down under. How are you?
-
-[02:17:30] Art Bell:  
-Well, hi, my friend.
-
-[02:17:32] Caller 11 (Ross):  
-Well, we've got a little bit of an update for the Giardia germ that has been in the Sydney water supply.
-
-[02:17:39] Art Bell:  
-How many? Can you tell me how many people got sick from that? Do you know?
-
-[02:17:43] Caller 11 (Ross):  
-Oh, they-they're not actually saying, but they're saying that the rumor mill is thousands.
-
-[02:17:49] Art Bell:  
-Thousands.
-
-[02:17:50] Caller 11 (Ross):  
-Yes, thousands. And apparently, after all the great investigations, the government is now advising the media and the people, is that the Sydney water supply people have, have had outbreaks before, but they haven't told anyone.
-
-[02:18:05] Art Bell:  
-Really?
-
-[02:18:06] Caller 11 (Ross):  
-Yes, and it's starting to dissipate now. And they're saying some water to some suburbs is clean, but no one's trusting them. They're boiling their water and they're buying water filters. Like no, nobody's business. And there are also great discussions about fluoride, chlorine, and all sorts of things. And it appears that these people of Sydney no longer trust their water supply.
-
-[02:18:30] Art Bell:  
-Well, a funny thing happens when you get lied to. That's right. You tend to stop trusting people.
-
-[02:18:37] Caller 11 (Ross):  
-Yes. Now, incidentally, last night there were huge fireball went over the water regions of Sydney. Last night, it'd be interesting to note if all the all the bacteria no longer is a problem.
-
-[02:18:51] Art Bell:  
-A huge fireball?
-
-[02:18:54] Caller 11 (Ross):  
-Yes, thousands of people reported last night seeing a huge fireball. Some people thought it was going to hit them. That's how close they thought it was. And the strange thing about it is, everyone out has been out looking for meteorite impact sites today, and they can't find them.
-
-[02:19:09] Art Bell:  
-I wonder why we never hear about these things in the U.S. I mean, if a giant fireball that big that everybody talked about there made no news here whatsoever.
-
-[02:19:20] Caller 11 (Ross):  
-Well, it's been on our news here in Australia, but not yours.
-
-[02:19:26] Art Bell:  
-Well, boy, I sure I'm glad you're there and not here. We need you there reporting this stuff to us.
-
-[02:19:32] Caller 11 (Ross):  
-Well, that's what everyone's saying, and now, well, it looks like that the lure to stay here is stronger than the lure to go to the to America.
-
-[02:19:39] Art Bell:  
-All right. Well, keep reporting. Keep us up to date.
-
-[02:19:42] Caller 11 (Ross):  
-Yes, sir.
-
-[02:19:43] Art Bell:  
-Thank you, my friend from Australia. You know, let me give out my international number. I never do that. You can call us. In fact, we would be thrilled if you would call us from any part of the world. We have a toll free line. That means it doesn't cost you any money to call us. And I'm about to tell you how to do it. So get a piece of paper, will you? And write this down. I don't care where you are in the world. You can call this program toll free. Toll free, just like he did from Australia. Here's how you do it: you call your local operator, and you ask for the AT&T operator. The AT&T operator, and then you ask her to call 800-893-0903. It's the easiest way to do it. I mean, you can do it with country codes, but it's more complicated. So call the AT&T operator and tell her you want to call America toll-free, and the number is 800-893-0903. On my, On my international line, you're on the air.
-
-[02:21:08] Caller 12 (Alex):  
-Hi. Hi. My name is Alex. I'm from Ottawa, Ontario, Canada.
-
-[02:21:11] Art Bell:  
-Hello, Alex.
-
-[02:21:12] Caller 12 (Alex):  
-Listening to you on CFRA.
-
-[02:21:14] Art Bell:  
-Yes, sir.
-
-[02:21:15] Caller 12 (Alex):  
-All right. Is there some commenting on the Messiah thing?
-
-[02:21:19] Art Bell:  
-Yes.
-
-[02:21:19] Caller 12 (Alex):  
-We're talking about. Have you ever heard of the Lance of Longinus?
-
-[02:21:23] Art Bell:  
-No.
-
-[02:21:24] Caller 12 (Alex):  
-Spear of Destiny?
-
-[02:21:27] Art Bell:  
-No, no.
-
-[02:21:28] Caller 12 (Alex):  
-Okay, these were supposed weapons that a soldier named by the name of Longinus pierced Christ with. They're being held now in Germany, someplace. There's actually a.
-
-[02:21:39] Art Bell:  
-Did you have your radio on?
-
-[02:21:41] Caller 12 (Alex):  
-No.
-
-[02:21:41] Art Bell:  
-No. No. I'm hearing something.
-
-[02:21:44] Caller 12 (Alex):  
-Ah, it's cordless one.
-
-[02:21:46] Art Bell:  
-No, no, I'm hearing something in the background.
-
-[02:21:47] Caller 12 (Alex):  
-Oh, it's TV.
-
-[02:21:48] Art Bell:  
-TV?
-
-[02:21:49] Caller 12 (Alex):  
-Yeah.
-
-[02:21:50] Art Bell:  
-You're calling a radio show with your TV on. What's the matter with you?
-
-[02:21:54] Caller 12 (Alex):  
-I don't know. I've never actually called before. Man, first time caller. I see. Oh,
-
-[02:21:59] Art Bell:  
-Okay.
-
-[02:22:00] Caller 12 (Alex):  
-All right.
-
-[02:22:00] Art Bell:  
-Anyway, so you're saying
-
-[02:22:04] Caller 12 (Alex):  
-That there's a spear that pierced the side of Christ, apparently, and it's being in Germany. Apparently, was found in World War II, and when Napoleon also had it and stuff.
-
-[02:22:17] Art Bell:  
-Well, look, anything you know, anything is possible. And it's funny that the one thing that you scoff at and ignore might turn out to be the real thing.
-
-[02:22:30] Caller 12 (Alex):  
-That's true.
-
-[02:22:32] Art Bell:  
-I guess that's my attitude. And other than that, I don't know what to say.
-
-[02:22:35] Caller 12 (Alex):  
-All right. But anyways, if they really want to find out, and they keep talking about cloning and everything. They're apparently claiming to clone the Shroud of Turin at one point.
-
-[02:22:48] Art Bell:  
-Well, they're trying to get DNA from the Shroud of Turin. Thank you. To yeah, to clone Jesus. They're going to make that attempt, I guess. But I thought human cloning was banned. What would be interesting to me would not be so much the cloning, although naturally that'd be interesting. But an examination of the DNA, if they actually recover DNA from the shroud, would there be a difference, albeit a subtle difference in the DNA of Christ from human beings, and if there was, could a DNA manipulation be made? I'm getting in very deep territory here. To create in the embryonic stage, I don't even want to finish the sentence. You follow what I'm saying, don't you?
-
-[02:23:59] Art Bell:  
-West of the Rockies, you're on the air. Hi. Going once, going twice, gone. East of the Rockies, you're on the air. Good morning.
-
-[02:24:07] Caller 13:  
-Good morning, Art.
-
-[02:24:08] Art Bell:  
-Hi.
-
-[02:24:09] Caller 13:  
-Calling from Tuscaloosa, Alabama.
-
-[02:24:11] Art Bell:  
-Yes, sir.
-
-[02:24:12] Caller 13:  
-And I was curious. This fellow talking about the Christ from Nigeria is he any relation to like Benjamin Creme and the Maitreya?
-
-[02:24:23] Art Bell:  
-No, not as far as I know. Maitreya is supposedly in Great Britain, and has nothing to do at all with Nigeria. So,
-
-[02:24:34] Caller 13:  
-Have you ever looked into the Share International website?
-
-[02:24:37] Art Bell:  
-No.
-
-[02:24:38] Caller 13:  
-Okay, because it says something about the Maitreya being seen all in Africa.
-
-[02:24:42] Art Bell:  
-Really?
-
-[02:24:43] Caller 13:  
-Yeah, I'm talking about the crosses even being seen in window panes and signs of Mary.
-
-[02:24:50] Art Bell:  
-You know, you can't really rule anything out. That's my feeling. You listen to people and you make judgments, but you can't rule anything out because when he does come, if he is here, he could be there as easily as he could be here or in Israel or anywhere else. Right?
-
-[02:25:12] Caller 13:  
-Yes, sir.
-
-[02:25:14] Art Bell:  
-So I don't know. It just struck me.
-
-[02:25:17] Caller 13:  
-It's very interesting, especially here in the last several years. And you even got a fellow calling you every once in a while, claiming to be the six fingered Messiah.
-
-[02:25:26] Art Bell:  
-I do.
-
-[02:25:28] Caller 13:  
-What is his deal with August 8th?
-
-[02:25:30] Art Bell:  
-I don't know. We'll find out. I guess it's coming up fast. Today's the fourth, so we'll see.
-
-[02:25:37] Caller 13:  
-I'll be looking in the east then.
-
-[02:25:38] Art Bell:  
-All right, thanks. I just got this message. I have no way of verifying it. Could it be true? "Art, my wife works for, I guess, a TV station here in Seattle as a producer. I won't give the call letters. She said they just got word that it just rained in Texas." Could that really be true? Anybody out there want to try and confirm that for me? Where in Texas? Texas is like a country unto itself. Did it really rain in Texas? And if so, where? Because of course we are trying our experiment part two. This time in Texas, trying to get it to rain in Texas. I did that a couple hours ago. Could it really be true? That really would blow me away. Because as far as I knew, there was nothing but a great big high over Texas, and nothing but the heat wave is going to continue. kind of weather forecasting. So, anybody out there want to confirm that one? This is Coast to Coast AM. I'm Art Bell.
-
-[02:26:45] Bumper music (recording):  
-Down the line.
-
-[02:26:52] Art Bell:  
-This is such a pretty song.
-
-[02:27:21] Art Bell:  
-Well, anyway, good morning, everybody. I've got a fax here from Angola. Says, "Art, your toll-free number does not work from Angola. I've tried and tried and tried with no success." Well, maybe it's true. There may be some places where it does not work. I can't guarantee the entire world, but that's what AT&T told us. Now, I know there are some countries that don't participate. On my international line, you're on the air. Good morning.
-
-[02:27:51] Caller 14 (Phyllis):  
-Hello.
-
-[02:27:52] Art Bell:  
-Hello.
-
-[02:27:53] Caller 14 (Phyllis):  
-Am I on the air?
-
-[02:27:54] Art Bell:  
-You're on the air.
-
-[02:27:54] Caller 14 (Phyllis):  
-Oh, I'm so surprised. I'm calling from Montreal, Canada. My name is Phyllis.
-
-[02:27:58] Art Bell:  
-Hi, Phyllis.
-
-[02:27:59] Caller 14 (Phyllis):  
-Hi.
-
-[02:28:00] Art Bell:  
-Do they do they let you call talk show like this and speak English?
-
-[02:28:04] Caller 14 (Phyllis):  
-You know the story, I guess.
-
-[02:28:07] Art Bell:  
-Yeah, I do.
-
-[02:28:08] Caller 14 (Phyllis):  
-I insist upon my rights. The reason I'm calling is I just want to give you a little slant on this person in Africa who's claiming to be God.
-
-[02:28:23] Art Bell:  
-Yeah.
-
-[02:28:24] Caller 14 (Phyllis):  
-Sure. Pardon.
-
-[02:28:25] Art Bell:  
-Is it okay? Okay.
-
-[02:28:26] Caller 14 (Phyllis):  
-As I'm, as you know, there will always be people who will claim that they're messiahs and they're gods, and I'm sure you're wise to them. Why you would think this person's any different? That's you know that's your opinion.
-
-[02:28:41] Art Bell:  
-I didn't say I did. I just said that the man intrigued me enough so that I put him on the air.
-
-[02:28:48] Caller 14 (Phyllis):  
-Yeah, it's interesting, but I just I fetched my Bible and I checked a couple of things. The man spoke about the Edomites in Malachi 1:1 to 5. It says God hated Esau and condemned his descendants who were the Edomites. I won't elaborate on that. Anybody can check that.
-
-[02:29:08] Art Bell:  
-Okay.
-
-[02:29:08] Caller 14 (Phyllis):  
-And in Matthew 24, it talks a lot about the signs of the second coming of the Lord, and it tells us that when He comes, it will be as if lightning has come from. He comes from the east, but it will be seen even in the west. It will be seen everywhere at the same time. At the same time, the Son of Man will appear in the sky, and all the nations of the earth will mourn. They will see him all at the same time, coming in clouds from the sky. He's not going to be sitting around in a little jungle village.
-
-[02:29:37] Art Bell:  
-Now wait a minute. He did say that. He said that when it happens, it will happen to everybody at once. Did you hear that?
-
-[02:29:44] Caller 14 (Phyllis):  
-I didn't hear that part.
-
-[02:29:45] Art Bell:  
-Yeah, he did. He said that.
-
-[02:29:46] Caller 14 (Phyllis):  
-I believe it when I see it, my friend.
-
-[02:29:48] Art Bell:  
-Well, look, I'm with you. I'm with you all the way.
-
-[02:29:51] Caller 14 (Phyllis):  
-I just thought, you know, a lot of people listen who are not well acquainted with their Bible, and it's important that innocent people not be misled. And I know that your show is extremely interesting and so reliable in so many things. I respect the kind of guests you have and what they have to say, but there are a lot of people who listen who really don't have
-
-[02:30:12] Art Bell:  
-Well. I don't look. I don't guarantee anything. Even guests that seem to come here with PhDs and all kinds of credentials, I don't guarantee them either.
-
-[02:30:21] Caller 14 (Phyllis):  
-Yeah. Okay.
-
-[02:30:22] Art Bell:  
-I just allow different kind of stuff on the air, and I let people make their own judgments.
-
-[02:30:27] Caller 14 (Phyllis):  
-It's endlessly interesting, and I, you know, you keep me up nights. And I mean, it's not every guy who can do that.
-
-[02:30:31] Art Bell:  
-I appreciate it. Thank you.
-
-[02:30:33] Caller 14 (Phyllis):  
-Okay. Thanks a lot.
-
-[02:30:34] Art Bell:  
-You take care, Montreal, Canada. Again, the international line is 800-893-0903. From anywhere in the world, it'll be free. If you can get through now, I can't guarantee it works in every country in the world. We are listened to, of course, worldwide on the internet, and so I can't I can't guarantee it. But we would love to hear from you, no matter where you are. So give it a try, and we'll find out what countries work and what countries don't work. But the best way to do it is to get the AT&T operator on the line. You can do that, and then give her that number: 800-893-0903. Here is: I read this to the earlier audience, and it is ever so true. It's from the Associated Press. It's entitled "Lawyers Stage Mock Titanic Trial." And Johnnie Cochran was part of the group that did this. And the dateline is Toronto, and it says, "If the Titanic went down today, what a gargantuan lawsuit there would be! Women and children first, indeed. That alone could trigger wrongful death suits based on a sex discrimination claim." It's true, isn't it? Lawyers at the American Bar Association's annual meeting showed off their legal skills Monday, with a day-long trial of a fictional lawsuit over the Great Ship's 1912 sinking after it struck an iceberg. "If you design or build a boat, it must be able to stay afloat," said Johnnie Cochran, who won the O.J. Simpson acquittal on murder charges. Let's hear that again. If you design or build a boat, it must be able to stay afloat. Boy, this guy rhymes his way to legal victory after victory, doesn't he? But Stephen G. Morrison of Columbia, South Carolina, representing Shipbuilder Harland and Wolff, insisted the ship was a state-of-the-art masterpiece of its time. The culprit, he said, was the ship's owner and operator, White Star Line, which drove that dream right into an iceberg. So there you have it. But surely there would be these kinds of lawsuits, wouldn't there? The men would sue. If there was such a disaster today, and the crew tried to get the women and children off first, can you imagine in this modern day what it would be like? East of the Rockies, you're on the air. Hi.
-
-[02:33:21] Caller 16 (Lee):  
-Good morning, Art. This Lee from Central Texas. How you doing this morning?
-
-[02:33:24] Art Bell:  
-I'm doing all right. It's not raining there, is it?
-
-[02:33:26] Caller 16 (Lee):  
-Nope.
-
-[02:33:27] Art Bell:  
-Okay.
-
-[02:33:28] Caller 16 (Lee):  
-I wish it was. It's raining. They said north of Dallas and in the, uh—
-
-[02:33:33] Art Bell:  
-It is?
-
-[02:33:34] Caller 16 (Lee):  
-Panhandle area.
-
-[02:33:35] Art Bell:  
-Is it really?
-
-[02:33:36] Caller 16 (Lee):  
-Yeah. So we'll see. Maybe if we try a little harder, we can get some down here around Austin.
-
-[02:33:43] Art Bell:  
-All right. We'll see what we can do.
-
-[02:33:45] Caller 16 (Lee):  
-Appreciate it, Art.
-
-[02:33:46] Art Bell:  
-Thank you, sir.
-
-[02:33:47] Caller 16 (Lee):  
-Have a good m—
-
-[02:33:47] Art Bell:  
-Bye. But if it's raining near Dallas, no kidding. Yeah, we are trying experiment the grand experiment part two, and what I'm asking the audience to do is to simply concentrate. I know it sounds real new agey and all that. but meditate, concentrate, just a simple concentration on the state of Texas, and the forming of clouds, and the gathering of moisture, and rain. And let us see if we can actually cause it to rain. You might try and concentrate on the Dallas area, and you might face Texas just symbolically, face Texas, and actually go into a period of concentration, and see if we can cause it to rain in Texas. It worked in Florida. Why not try it in Texas? So over the next 24 hours, I'm asking as many millions of you as are willing to participate to try and create rain in Texas. West of the Rockies, you're on the air.
-
-[02:35:02] Caller 17 (Britton):  
-Hi, this is Britton in California.
-
-[02:35:04] Art Bell:  
-Hi.
-
-[02:35:04] Caller 17 (Britton):  
-Hi, I just need to know what station you're on in Las Vegas.
-
-[02:35:09] Art Bell:  
-Ah, 105.1 KVBC.
-
-[02:35:14] Caller 17 (Britton):  
-That's FM.
-
-[02:35:15] Art Bell:  
-FM.
-
-[02:35:15] Caller 17 (Britton):  
-Awesome. Thanks. Love your show.
-
-[02:35:17] Art Bell:  
-Ah, thank you. Take care.
-
-[02:35:18] Caller 17 (Britton):  
-Okay.
-
-[02:35:19] Art Bell:  
-Bye. Right. Where, by the way, I think in the important demographic 25–54 and above, we are number one. As a matter of fact, I should tomorrow night. I'll try and bring another one. Is Nashville came in today, earlier today. We're number one across the board at WWTN in Nashville, and it's been a while since I've updated you, so I will get the surveys and tell you how they've come out. I have no problem with that. I've done that since I've been on the air. Just to kind of inform the audience, number one in LA, number one in Chicago, number one in New York City, a number one in San Diego, 25–54. We beat KGO, number one in San Francisco, and blah blah blah. I've got the rest of them. I've got a whole stack of them in the other room. So wherever you are, thank you all. First time caller line, you're on the air. Hi.
-
-[02:36:21] Caller 18 (Barry):  
-Hey, Art.
-
-[02:36:21] Art Bell:  
-Hey there.
-
-[02:36:22] Caller 18 (Barry):  
-Barry in, uh, Texas.
-
-[02:36:24] Art Bell:  
-Yes.
-
-[02:36:27] Caller 18 (Barry):  
-Um ... got a little rain, uh, west of Houston today.
-
-[02:36:31] Art Bell:  
-Really?
-
-[02:36:31] Caller 18 (Barry):  
-Roughed up a little bit.
-
-[02:36:32] Art Bell:  
-Really?
-
-[02:36:33] Caller 18 (Barry):  
-Yeah. Hey, you had a guy called in about the Spear of Destiny.
-
-[02:36:38] Art Bell:  
-Ah, yes.
-
-[02:36:41] Caller 18 (Barry):  
-That's pretty good book. You need to check it out. He describes a process called thinning.
-
-[02:36:47] Art Bell:  
-Thinning?
-
-[02:36:48] Caller 18 (Barry):  
-Yeah, in which it's a like a pest control in which you burned, say, rats. If you wanted to get rid of rats.
-
-[02:37:00] Art Bell:  
-Yeah.
-
-[02:37:01] Caller 18 (Barry):  
-And then you mixed it with water, and then you sprayed it around your house, and it got rid of them.
-
-[02:37:05] Art Bell:  
-Yeah.
-
-[02:37:05] Caller 18 (Barry):  
-And what he's theorizing is, is that Hitler was burning the Jews to mix with water and spray around the countryside.
-
-[02:37:15] Art Bell:  
-That's sick.
-
-[02:37:16] Caller 18 (Barry):  
-Well, it's just a theory.
-
-[02:37:19] Art Bell:  
-Yeah, it's pretty sick theory, though.
-
-[02:37:22] Caller 18 (Barry):  
-Okay, bumper music.
-
-[02:37:23] Art Bell:  
-Yeah.
-
-[02:37:25] Caller 18 (Barry):  
-Back in Black album from AC/DC. Hells Bells.
-
-[02:37:31] Art Bell:  
-I'll check it out. Hells Bells. Yeah, pretty sick. Well, you know, if God is on Earth right now and He's looking down and He's listening and He's watching, He's probably not real happy. Is he? So the best we could hope for right now is that he's not paying attention.
-
-[02:37:57] Art Bell:  
-East of the Rockies. You're on the air.
-
-[02:37:59] Caller 19 (Kyle):  
-Morning, Art.
-
-[02:38:00] Art Bell:  
-Good morning.
-
-[02:38:01] Caller 19 (Kyle):  
-This is Kyle calling from Fort Worth, listening on 570 KLIF.
-
-[02:38:05] Art Bell:  
-Yes, sir.
-
-[02:38:06] Caller 19 (Kyle):  
-Okay, I was just wondering, that person that called about that spear that supposedly pierced Jesus.
-
-[02:38:11] Art Bell:  
-Yes.
-
-[02:38:12] Caller 19 (Kyle):  
-Well, supposedly it's in the basement of a castle in Nuremberg, Germany. And also, I was wondering, one of the possibilities, if any, of you ever going prime time.
-
-[02:38:23] Art Bell:  
-Ah, this is prime time for me.
-
-[02:38:25] Caller 19 (Kyle):  
-It is.
-
-[02:38:25] Art Bell:  
-Yeah, I love this time. I wouldn't look. You couldn't drag me to the daytime.
-
-[02:38:31] Caller 19 (Kyle):  
-You couldn't.
-
-[02:38:31] Art Bell:  
-Nope.
-
-[02:38:33] Caller 19 (Kyle):  
-All right, I work rotating shifts as a police officer, and I would love to catch you during the day sometime.
-
-[02:38:37] Art Bell:  
-The people look. People during the day would not understand me, they wouldn't understand this show. They wouldn't understand what we do.
-
-[02:38:47] Caller 19 (Kyle):  
-Alright, I believe people love to hear you twenty-four-seven. If you could ever manage.
-
-[02:38:52] Art Bell:  
-Well, I thank you for the vote of confidence. That's very nice, but again, I it's my view that this program belongs precisely where it is, in the night time, and I don't want to change that.
-
-[02:39:06] Art Bell:  
 On my international line, you're on the air. Hi.
 
-[02:39:08] Caller 20 (Eric):  
+[02:00:27] Caller 7 (Eric):  
 Well, hi, Art. This is Eric. I'm calling from Winnipeg, Manitoba, in Canada.
 
-[02:39:13] Art Bell:  
+[02:00:32] Art Bell:  
 Yes.
 
-[02:39:14] Caller 20 (Eric):  
+[02:00:33] Caller 7 (Eric):  
 And I just wanted to comment. I was trying to get on earlier to warn you about how Nigeria is fraught with.
 
-[02:39:23] Art Bell:  
+[02:00:42] Art Bell:  
 Oh, everybody knows there's all kinds of fraud over there. But you know something?
 
-[02:39:28] Caller 20 (Eric):  
+[02:00:47] Caller 7 (Eric):  
 Yeah.
 
-[02:39:28] Art Bell:  
+[02:00:47] Art Bell:  
 From such an area, don't imagine that such a thing could not occur.
 
-[02:39:33] Caller 20 (Eric):  
+[02:00:52] Caller 7 (Eric):  
 Well, I mean, I have no way of really knowing, but sounds like the fellow has some kind of messiah complex, perhaps, or something.
 
-[02:39:40] Art Bell:  
+[02:00:59] Art Bell:  
 No, he's not. Well, you mean the fellow in Nigeria,
 
-[02:39:44] Caller 20 (Eric):  
+[02:01:03] Caller 7 (Eric):  
 Right?
 
-[02:39:45] Art Bell:  
+[02:01:04] Art Bell:  
 I see. Could be.
 
-[02:39:47] Caller 20 (Eric):  
+[02:01:06] Caller 7 (Eric):  
 Just a thought, and I was glad to hear that Richard, as usual, came through and called in. I would love to be able to ask Richard some questions about some of the things that he commented about. Was it the Mars Global Surveyor?
 
-[02:40:00] Art Bell:  
+[02:01:19] Art Bell:  
 Yes.
 
-[02:40:00] Caller 20 (Eric):  
+[02:01:19] Caller 7 (Eric):  
 He mentioned something about the camera, its range of sensitivity and so on, and I wanted to ask some questions about that. Unfortunately,
 
-[02:40:08] Art Bell:  
+[02:01:27] Art Bell:  
 Well, we will have that's fine. We'll have Richard on, as I said earlier, doing a full show soon, so you can ask then. Okay.
 
-[02:40:17] Caller 20 (Eric):  
+[02:01:36] Caller 7 (Eric):  
 All right. Thanks.
 
-[02:40:18] Art Bell:  
+[02:01:37] Art Bell:  
 Thank you, and take care.
+
+[02:01:43] Art Bell:  
+East of the Rockies. You're on the air.
+
+[02:01:45] Caller 8 (Kyle):  
+Morning, Art.
+
+[02:01:46] Art Bell:  
+Good morning.
+
+[02:01:47] Caller 8 (Kyle):  
+This is Kyle calling from Fort Worth, listening on 570 KLIF.
+
+[02:01:51] Art Bell:  
+Yes, sir.
+
+[02:01:52] Caller 8 (Kyle):  
+Okay, I was just wondering, that person that called about that spear that supposedly pierced Jesus.
+
+[02:01:57] Art Bell:  
+Yes.
+
+[02:01:58] Caller 8 (Kyle):  
+Well, supposedly it's in the basement of a castle in Nuremberg, Germany. And also, I was wondering, one of the possibilities, if any, of you ever going prime time.
+
+[02:02:09] Art Bell:  
+Ah, this is prime time for me.
+
+[02:02:11] Caller 8 (Kyle):  
+It is.
+
+[02:02:11] Art Bell:  
+Yeah, I love this time. I wouldn't look. You couldn't drag me to the daytime.
+
+[02:02:17] Caller 8 (Kyle):  
+You couldn't.
+
+[02:02:17] Art Bell:  
+Nope.
+
+[02:02:19] Caller 8 (Kyle):  
+All right, I work rotating shifts as a police officer, and I would love to catch you during the day sometime.
+
+[02:02:23] Art Bell:  
+The people look. People during the day would not understand me, they wouldn't understand this show. They wouldn't understand what we do.
+
+[02:02:33] Caller 8 (Kyle):  
+Alright, I believe people love to hear you twenty-four-seven. If you could ever manage.
+
+[02:02:38] Art Bell:  
+Well, I thank you for the vote of confidence. That's very nice, but again, I it's my view that this program belongs precisely where it is, in the night time, and I don't want to change that.
+
+[02:02:52] Art Bell:  
+On my international line, you are on the air. Hello. Hello.
+
+[02:02:57] Caller 9:  
+Yes. Yes. Yes. Yes. Yes. I was calling about the photo that you said to take a look at.
+
+[02:03:03] Art Bell:  
+Ah, or the photographs.
+
+[02:03:05] Caller 9:  
+Yes. All right. Fine.
+
+[02:03:09] Art Bell:  
+What do you think?
+
+[02:03:11] Caller 9:  
+Ah. I deal in graphic arts. That's my business, and I looked at it closely.
+
+[02:03:16] Art Bell:  
+Yes, you went right down to the pixel level. I'm sure.
+
+[02:03:19] Caller 9:  
+Yeah, and it appears to be two feet, two pictures of feet have been laid in over the mass of the whatever the body is.
+
+[02:03:31] Art Bell:  
+Well, what is the body?
+
+[02:03:34] Caller 9:  
+Well, I would say just by looking at it, coloration and all, that it's possibly a prop. There was a head to it that looks like it's been removed or brushed out, cut out, because there's a very, very just the way the line is near the top of the head.
+
+[02:03:53] Art Bell:  
+Let me warn you about something, or I guess discuss something with you. I've put up over the years now. I've learned. I've put up a gazillion pictures, you know, different pictures of different things. Some of these photographs, certainly not this one, but some I have known to be absolutely legitimate photographs. Some of them, some of the photographs I've taken myself, my own 35 millimeter camera, and then scanned with my own HP scanner, high quality, good high quality scanner. And no matter what I put up, I get photo experts calling and saying, "I looked at line 47, pixel 36, and I can see by the shading here that this is a fake photograph."
+
+[02:04:40] Caller 9:  
+Yeah,
+
+[02:04:41] Art Bell:  
+You see, you know what I'm saying?
+
+[02:04:43] Caller 9:  
+I didn't look at it that that precisely. I just looked at it quickly.
+
+[02:04:47] Art Bell:  
+Yeah.
+
+[02:04:47] Caller 9:  
+And it seems very very visible. You know, I'm sure you could sit down and analyze it closer, but it's kind of sloppy. It's to that point.
+
+[02:05:01] Art Bell:  
+I see. I didn't see that. I can't see the sloppy part of it. Maybe you're right.
+
+[02:05:06] Caller 9:  
+It's just the way they've smudged the pixels around where they lay the feet end.
+
+[02:05:09] Art Bell:  
+Yeah. See.
+
+[02:05:10] Caller 9:  
+That's and the coloration on the feet. The feet look real. Yeah, they do. The legs are a different color. And it's just
+
+[02:05:19] Art Bell:  
+All right. Let's say for a second that you didn't believe that it was a fake picture. Let's say that you let's say you thought it was genuine. What would you say we were looking at?
+
+[02:05:31] Caller 9:  
+Well, it's like a amorphous mass, really. When I first looked at it, just from your thumbnail,
+
+[02:05:45] Art Bell:  
+Yeah,
+
+[02:05:45] Caller 9:  
+You could tell that it was a foot that didn't lay right.
+
+[02:05:52] Art Bell:  
+That's right, yeah.
+
+[02:05:52] Caller 9:  
+And then when you click on the larger mass, you know, it just came up the coloration and all looks too Hollywood to me like a prop.
+
+[02:06:02] Art Bell:  
+I understand,
+
+[02:06:03] Caller 9:  
+And that's just my first, you know, just first observation.
+
+[02:06:06] Art Bell:  
+I understand.
+
+[02:06:07] Caller 9:  
+There's also an interesting. It seems that there's a something on the wall there, a splash mark, not really graffiti. On I see, yeah, see the same color values as the.
+
+[02:06:19] Art Bell:  
+I know. I thought that this was some body or something that had fallen from a great height, but there would be blood.
+
+[02:06:30] Caller 9:  
+Yeah. No.
+
+[02:06:30] Art Bell:  
+Anything that would produce that kind of a, whatever it is you want to call the condition of that thing, would produce blood all over the place. So.
+
+[02:06:43] Caller 9:  
+Yeah. Yeah. No, I didn't think that it had been compressed by gravity or anything in that manner, but that's why it looks the way it does.
+
+[02:06:54] Art Bell:  
+All right. I look. I appreciate the call. Thank you. There is no photograph under any conditions, even a legitimate photograph, that you can put up without people claiming it's a fake. And in some cases they're correct, in other cases they are not correct. Pete, you get down to the pixel level, and you begin to see all kinds of things. So, I'm telling you, this is a bizarre. This is really, really a bizarre photograph. So, if you can get to a computer, take a look. You know, we'll leave it up there. I'm sure for the next 24 hours or more. It's pretty gross. It's impossible, but it's there. It is. Wildcard line, you're on the air. Hi.
+
+[02:07:44] Caller 10:  
+Oh hi, I'm calling from New Orleans.
+
+[02:07:46] Art Bell:  
+New Orleans, yes. Oh boy, do we have an echo. Hold on a sec. Let me see if I can get rid of the echo. There, I think that's better. How's New Orleans?
+
+[02:07:53] Caller 10:  
+Hot.
+
+[02:07:53] Art Bell:  
+Yeah, hot.
+
+[02:07:54] Caller 10:  
+Doesn't cool off at night either. But I wanted to say that the gentleman that was on before from Nigeria.
+
+[02:08:02] Art Bell:  
+Yes.
+
+[02:08:03] Caller 10:  
+He was a little vague on some things. When he said that there was a delegation from Israel, he didn't even give names or who or what. And I don't.
+
+[02:08:17] Art Bell:  
+Well, if he had given me names, I wouldn't have known them anyway.
+
+[02:08:20] Caller 10:  
+Well, I mean, he could have said it was like the government or some rabbis or some Christians.
+
+[02:08:26] Art Bell:  
+I would assume that it was a religious group.
+
+[02:08:28] Caller 10:  
+Because as if it was anybody in the Jewish part of Israel, they wouldn't have really bothered to go on because what he claims is nothing that Jews would have any interest in.
+
+[02:08:41] Art Bell:  
+Well, here's what I was looking for during the interview. I asked him, "Do you have got anything to sell?" Remember, I asked him that.
+
+[02:08:50] Caller 10:  
+Uh-huh. And I took that he was trying to wait for you to give him the go ahead.
+
+[02:08:53] Art Bell:  
+I did.
+
+[02:08:54] Caller 10:  
+Not really.
+
+[02:08:55] Art Bell:  
+Yeah, I did. I seemed more. How much more of a go ahead do you need? Then do you have anything to sell?
+
+[02:09:03] Caller 10:  
+It sounded more like a question, but the thing is, is that you know when people say that.
+
+[02:09:08] Art Bell:  
+Now let me put it to you this way: He knew that the hour was wrapping. He knew he was going to be off, and so if he'd have had anything to sell, he'd have whipped out an 800 number.
+
+[02:09:20] Caller 10:  
+Not necessarily, but as far as like the Jewish Messiah, it has nothing to do with end times, and it has nothing to do with God coming in human form. So that's for a Jewish person that that wouldn't spark any lightning bolts. Christians view that as you know the Messiah is God, and the Messiah has to do with end times. But the Messiah's function was to restore Israel to the Jewish people, and the Jews expect the Messiah to come when there's no need for the Messiah.
+
+[02:09:53] Art Bell:  
+All right, I appreciate your comments. I have no way of knowing, and you're welcome to believe whatever you wish to believe. I have not made up my own mind. This is Coast to Coast AM.
+
+[02:12:08] Art Bell:  
+Ooh, people get so angry. You should read some of the faxes I have here. Present them with something that challenges whether it's baloney or not what they believe, and I'm telling you, they go totally, absolutely crackers bananas. That's it.
+
+[02:12:31] Art Bell:  
+By absolute popular request: this coming Friday night, Saturday morning, there will be a big full moon hanging above us. We will do, by popular request, the Area 51 government agent line. And I want to tell you this ahead of time, so that if anybody out there who is presently employed by the government, at Area 51 or otherwise, wishes to spill their guts anonymously, we do offer that opportunity. That's going to be the night. So let me repeat that: this coming Friday night, Saturday morning, it's going to be the Area 51 government agent line. And I've been holding off on that for a long time, waiting for the appropriate moment, and I have deemed this Friday night, Saturday morning, to be that moment. Thought I'd let you know. West of the Rockies, you're on the air. Hi.
+
+[02:13:42] Caller 11:  
+Hi.
+
+[02:13:43] Art Bell:  
+Hello.
+
+[02:13:44] Caller 11:  
+Art.
+
+[02:13:45] Art Bell:  
+Yes.
+
+[02:13:46] Caller 11:  
+Hi. Just want to say, love your show.
+
+[02:13:48] Art Bell:  
+Thank you.
+
+[02:13:49] Caller 11:  
+And I also wanted to comment on the something your gentleman speaker, your last speaker, was on from Nigeria.
+
+[02:14:01] Art Bell:  
+Yes.
+
+[02:14:02] Caller 11:  
+Okay. I wanted to say when I was stationed in Germany back in the ’80s, the Stars and Stripes ran an article on something very similar to what he was saying. Except this was a black Madonna.
+
+[02:14:16] Art Bell:  
+Really.
+
+[02:14:17] Caller 11:  
+Yes, and they found this picture, and it's supposed to be in Turkey under lock and key, and she was encased in a frame of precious stones, gold and rubies, and they thought that she was the mother of Christ.
+
+[02:14:33] Art Bell:  
+Well, I'll tell you this: the odds of the Western Christian world embracing God as a black man in Africa right now are about one. Well, actually, probably you've got better odds of hitting that big Powerball thing.
+
+[02:14:48] Caller 11:  
+That's absolutely right. But this, the picture that they were talking about, is ages old. And I guess because the status of black people, because she was in a frame of all these precious metals, is why it's under lock and key. And that's not the first time I've heard something like that, and it will be interesting. I'll keep an eye out for it.
+
+[02:15:10] Art Bell:  
+What happened to you?
+
+[02:15:12] Caller 11:  
+Oh, I'm here.
+
+[02:15:13] Art Bell:  
+I heard it.
+
+[02:15:15] Caller 11:  
+Well, I'm on the cordless, and sometimes it does that.
+
+[02:15:18] Art Bell:  
+Oh, I see. You hit it by mistake. All right.
+
+[02:15:19] Caller 11:  
+Well, anyway, keep up the good work. Enjoy your show.
+
+[02:15:21] Art Bell:  
+Thank you very much. I mean, people are just not prepared mentally to accept that. I know that. But even knowing that, there was something about him. There was something about him that made me want to go ahead and put him on the air, anyway. That's strange. I would normally really reject something like that very quickly, but there was something about this man that, and I, I can't even put my, you know, I can't put my finger on it. East of the Rockies, you're on the air. Good morning.
+
+[02:15:59] Caller 12:  
+How you doing, Art?
+
+[02:15:59] Art Bell:  
+All right. Where are you?
+
+[02:16:01] Caller 12:  
+I'm calling from Omaha.
+
+[02:16:02] Art Bell:  
+Omaha, yes, sir.
+
+[02:16:04] Caller 12:  
+This may complete your thing that you have going on here. You had the guest on.
+
+[02:16:08] Art Bell:  
+Yes.
+
+[02:16:08] Caller 12:  
+From Nigeria, you had Richard C. Hoagland.
+
+[02:16:11] Art Bell:  
+Yes.
+
+[02:16:13] Caller 12:  
+Every Saturday at seven o'clock on Cox Cable Channel 22 in Omaha.
+
+[02:16:19] Art Bell:  
+Yes.
+
+[02:16:19] Caller 12:  
+And there's a program called the Brotherhood of the Cross and Star.
+
+[02:16:23] Art Bell:  
+That's what you know. What I got another fax like that, and I had a lady, and I don't know what happened to her, but she said what I was hearing was the Brotherhood of the Cross and Star. Is that is that correct?
+
+[02:16:35] Caller 12:  
+There's a program, right? That's a group here in Omaha. I guess they're a denomination or followers of, and it's Olumba Olumba Obu.
+
+[02:16:42] Art Bell:  
+Now I'm sorry. I'm sure I slurred it.
+
+[02:16:44] Caller 12:  
+No, it's Olumba twice.
+
+[02:16:46] Art Bell:  
+Olumba Olumba Obu.
+
+[02:16:48] Caller 12:  
+Right.
+
+[02:16:50] Art Bell:  
+Okay.
+
+[02:16:50] Caller 12:  
+Now, here's what I can possibly do. You send me a three-dollar priority stamp. I can tape it this Saturday, and send it to you.
+
+[02:17:01] Art Bell:  
+You mean the the program?
+
+[02:17:03] Caller 12:  
+Right.
+
+[02:17:06] Art Bell:  
+Ah,
+
+[02:17:08] Caller 12:  
+or you can contact Cox Communication, Cox Cable here in Omaha.
+
+[02:17:12] Art Bell:  
+It's a it's a cable thing.
+
+[02:17:14] Caller 12:  
+And they will put you in touch with the information and service network.
+
+[02:17:17] Art Bell:  
+Okay. What look? You've seen it, and I haven't. What is your impression? What is your take on this? You've been watching it, what, for weeks or months or years?
+
+[02:17:27] Caller 12:  
+It's been on for at least three years here.
+
+[02:17:29] Art Bell:  
+Three years,
+
+[02:17:30] Caller 12:  
+at least three years.
+
+[02:17:31] Art Bell:  
+Well, I've never heard of it.
+
+[02:17:32] Caller 12:  
+And they do have a picture of him while they're usually have a picture of him when they're doing the program. And sometimes it's you can tell that the men are Nigerians. They could be citizens or maybe Nigerian nationals.
+
+[02:17:46] Art Bell:  
+Right.
+
+[02:17:47] Caller 12:  
+Then sometimes they have other people of other races.
+
+[02:17:49] Art Bell:  
+Okay. Does this does it strike you as something serious to be paid attention to?
+
+[02:17:55] Caller 12:  
+Well, going by the program that I've been watching and listening tonight, I would say that there must be a man over there in that village, and they say he has never left that village. He's never been out of that village.
+
+[02:18:08] Art Bell:  
+Ah, fascinating. I, I, I don't. You know, I don't even. As I said earlier, I don't even know why I put him on the air. I mean, I, I would. I, I get. You wouldn't believe the number of people who claim to be messiahs or no messiahs or so on and so on. But there was something about this man.
+
+[02:18:26] Caller 12:  
+Well, I didn't hear the whole hour. I heard most of the hour. Right. Not until you. I said. I said this sounds familiar, and it's not until you actually said when you asked him what is his name. Right. That's that same cable program. I heard you. And I said, if you get in touch with Cox Cable, Cox Communications in Omaha, Nebraska, they'll put you in touch with what they call the Information and Service Network. It's a minority-run channel.
+
+[02:18:48] Art Bell:  
+I hear you
+
+[02:18:48] Caller 12:  
+on Cox Cable, and it's been going every Saturday. They were they were on at Thursday nights at first, but basically they've been on every Saturday, and they've been doing this for the last about three years, an hour a week.
+
+[02:19:02] Art Bell:  
+There is something to this, then,
+
+[02:19:03] Caller 12:  
+right? And they, I mean, they talk about him the whole the whole hour. So yes, there is something to this.
+
+[02:19:10] Art Bell:  
+All right, well, if God turns out to be a black man in a tribe in southern Nigeria, it's going to upset a lot of people. I'll tell you right now.
+
+[02:19:23] Caller 12:  
+Well, like I said, you send me a three dollar priority stamp, I will tape it this Saturday and send it to you.
+
+[02:19:30] Art Bell:  
+Well, I can probably do it that way. Well, look, I'll contact the cable company.
+
+[02:19:34] Caller 12:  
+Okay, it's Cox Cable, Cox Communications.
+
+[02:19:36] Art Bell:  
+Oh, I know Cox. All right.
+
+[02:19:37] Caller 12:  
+All right.
+
+[02:19:38] Art Bell:  
+Thank you.
+
+[02:19:39] Caller 12:  
+Okay.
+
+[02:19:39] Art Bell:  
+Take care. Well, how about that? So it's not exactly off the wall. There's more to it than. On the international line, you're on the air. Good morning.
+
+[02:19:55] Caller 13 (Ross):  
+It's Ross from down under. How are you?
+
+[02:19:57] Art Bell:  
+Well, hi, my friend.
+
+[02:19:59] Caller 13 (Ross):  
+Well, we've got a little bit of an update for the Giardia germ that has been in the Sydney water supply.
+
+[02:20:06] Art Bell:  
+How many? Can you tell me how many people got sick from that? Do you know?
+
+[02:20:10] Caller 13 (Ross):  
+Oh, they-they're not actually saying, but they're saying that the rumor mill is thousands.
+
+[02:20:16] Art Bell:  
+Thousands.
+
+[02:20:17] Caller 13 (Ross):  
+Yes, thousands. And apparently, after all the great investigations, the government is now advising the media and the people, is that the Sydney water supply people have, have had outbreaks before, but they haven't told anyone.
+
+[02:20:32] Art Bell:  
+Really?
+
+[02:20:33] Caller 13 (Ross):  
+Yes, and it's starting to dissipate now. And they're saying some water to some suburbs is clean, but no one's trusting them. They're boiling their water and they're buying water filters. Like no, nobody's business. And there are also great discussions about fluoride, chlorine, and all sorts of things. And it appears that these people of Sydney no longer trust their water supply.
+
+[02:20:57] Art Bell:  
+Well, a funny thing happens when you get lied to. That's right. You tend to stop trusting people.
+
+[02:21:04] Caller 13 (Ross):  
+Yes. Now, incidentally, last night there were huge fireball went over the water regions of Sydney. Last night, it'd be interesting to note if all the all the bacteria no longer is a problem.
+
+[02:21:18] Art Bell:  
+A huge fireball?
+
+[02:21:21] Caller 13 (Ross):  
+Yes, thousands of people reported last night seeing a huge fireball. Some people thought it was going to hit them. That's how close they thought it was. And the strange thing about it is, everyone out has been out looking for meteorite impact sites today, and they can't find them.
+
+[02:21:36] Art Bell:  
+I wonder why we never hear about these things in the U.S. I mean, if a giant fireball that big that everybody talked about there made no news here whatsoever.
+
+[02:21:47] Caller 13 (Ross):  
+Well, it's been on our news here in Australia, but not yours.
+
+[02:21:53] Art Bell:  
+Well, boy, I sure I'm glad you're there and not here. We need you there reporting this stuff to us.
+
+[02:21:59] Caller 13 (Ross):  
+Well, that's what everyone's saying, and now, well, it looks like that the lure to stay here is stronger than the lure to go to the to America.
+
+[02:22:06] Art Bell:  
+All right. Well, keep reporting. Keep us up to date.
+
+[02:22:09] Caller 13 (Ross):  
+Yes, sir.
+
+[02:22:10] Art Bell:  
+Thank you, my friend from Australia. You know, let me give out my international number. I never do that. You can call us. In fact, we would be thrilled if you would call us from any part of the world. We have a toll free line. That means it doesn't cost you any money to call us. And I'm about to tell you how to do it. So get a piece of paper, will you? And write this down. I don't care where you are in the world. You can call this program toll free. Toll free, just like he did from Australia. Here's how you do it: you call your local operator, and you ask for the AT&T operator. The AT&T operator, and then you ask her to call 800-893-0903. It's the easiest way to do it. I mean, you can do it with country codes, but it's more complicated. So call the AT&T operator and tell her you want to call America toll-free, and the number is 800-893-0903. On my, On my international line, you're on the air.
+
+[02:23:35] Caller 14 (Alex):  
+Hi. Hi. My name is Alex. I'm from Ottawa, Ontario, Canada.
+
+[02:23:38] Art Bell:  
+Hello, Alex.
+
+[02:23:39] Caller 14 (Alex):  
+Listening to you on CFRA.
+
+[02:23:41] Art Bell:  
+Yes, sir.
+
+[02:23:42] Caller 14 (Alex):  
+All right. Is there some commenting on the Messiah thing?
+
+[02:23:46] Art Bell:  
+Yes.
+
+[02:23:46] Caller 14 (Alex):  
+We're talking about. Have you ever heard of the Lance of Longinus?
+
+[02:23:50] Art Bell:  
+No.
+
+[02:23:51] Caller 14 (Alex):  
+Spear of Destiny?
+
+[02:23:54] Art Bell:  
+No, no.
+
+[02:23:55] Caller 14 (Alex):  
+Okay, these were supposed weapons that a soldier named by the name of Longinus pierced Christ with. They're being held now in Germany, someplace. There's actually a.
+
+[02:24:06] Art Bell:  
+Did you have your radio on?
+
+[02:24:08] Caller 14 (Alex):  
+No.
+
+[02:24:08] Art Bell:  
+No. No. I'm hearing something.
+
+[02:24:11] Caller 14 (Alex):  
+Ah, it's cordless one.
+
+[02:24:13] Art Bell:  
+No, no, I'm hearing something in the background.
+
+[02:24:14] Caller 14 (Alex):  
+Oh, it's TV.
+
+[02:24:15] Art Bell:  
+TV?
+
+[02:24:16] Caller 14 (Alex):  
+Yeah.
+
+[02:24:17] Art Bell:  
+You're calling a radio show with your TV on. What's the matter with you?
+
+[02:24:21] Caller 14 (Alex):  
+I don't know. I've never actually called before. Man, first time caller. I see. Oh,
+
+[02:24:26] Art Bell:  
+Okay.
+
+[02:24:27] Caller 14 (Alex):  
+All right.
+
+[02:24:27] Art Bell:  
+Anyway, so you're saying
+
+[02:24:31] Caller 14 (Alex):  
+That there's a spear that pierced the side of Christ, apparently, and it's being in Germany. Apparently, was found in World War II, and when Napoleon also had it and stuff.
+
+[02:24:44] Art Bell:  
+Well, look, anything you know, anything is possible. And it's funny that the one thing that you scoff at and ignore might turn out to be the real thing.
+
+[02:24:57] Caller 14 (Alex):  
+That's true.
+
+[02:24:59] Art Bell:  
+I guess that's my attitude. And other than that, I don't know what to say.
+
+[02:25:02] Caller 14 (Alex):  
+All right. But anyways, if they really want to find out, and they keep talking about cloning and everything. They're apparently claiming to clone the Shroud of Turin at one point.
+
+[02:25:15] Art Bell:  
+Well, they're trying to get DNA from the Shroud of Turin. Thank you. To yeah, to clone Jesus. They're going to make that attempt, I guess. But I thought human cloning was banned. What would be interesting to me would not be so much the cloning, although naturally that'd be interesting. But an examination of the DNA, if they actually recover DNA from the shroud, would there be a difference, albeit a subtle difference in the DNA of Christ from human beings, and if there was, could a DNA manipulation be made? I'm getting in very deep territory here. To create in the embryonic stage, I don't even want to finish the sentence. You follow what I'm saying, don't you?
+
+[02:26:26] Art Bell:  
+West of the Rockies, you're on the air. Hi. Going once, going twice, gone. East of the Rockies, you're on the air. Good morning.
+
+[02:26:34] Caller 16:  
+Good morning, Art.
+
+[02:26:35] Art Bell:  
+Hi.
+
+[02:26:36] Caller 16:  
+Calling from Tuscaloosa, Alabama.
+
+[02:26:38] Art Bell:  
+Yes, sir.
+
+[02:26:39] Caller 16:  
+And I was curious. This fellow talking about the Christ from Nigeria is he any relation to like Benjamin Creme and the Maitreya?
+
+[02:26:50] Art Bell:  
+No, not as far as I know. Maitreya is supposedly in Great Britain, and has nothing to do at all with Nigeria. So,
+
+[02:27:01] Caller 16:  
+Have you ever looked into the Share International website?
+
+[02:27:04] Art Bell:  
+No.
+
+[02:27:05] Caller 16:  
+Okay, because it says something about the Maitreya being seen all in Africa.
+
+[02:27:09] Art Bell:  
+Really?
+
+[02:27:10] Caller 16:  
+Yeah, I'm talking about the crosses even being seen in window panes and signs of Mary.
+
+[02:27:17] Art Bell:  
+You know, you can't really rule anything out. That's my feeling. You listen to people and you make judgments, but you can't rule anything out because when he does come, if he is here, he could be there as easily as he could be here or in Israel or anywhere else. Right?
+
+[02:27:39] Caller 16:  
+Yes, sir.
+
+[02:27:41] Art Bell:  
+So I don't know. It just struck me.
+
+[02:27:44] Caller 16:  
+It's very interesting, especially here in the last several years. And you even got a fellow calling you every once in a while, claiming to be the six fingered Messiah.
+
+[02:27:53] Art Bell:  
+I do.
+
+[02:27:55] Caller 16:  
+What is his deal with August 8th?
+
+[02:27:57] Art Bell:  
+I don't know. We'll find out. I guess it's coming up fast. Today's the fourth, so we'll see.
+
+[02:28:04] Caller 16:  
+I'll be looking in the east then.
+
+[02:28:05] Art Bell:  
+All right, thanks. I just got this message. I have no way of verifying it. Could it be true? "Art, my wife works for, I guess, a TV station here in Seattle as a producer. I won't give the call letters. She said they just got word that it just rained in Texas." Could that really be true? Anybody out there want to try and confirm that for me? Where in Texas? Texas is like a country unto itself. Did it really rain in Texas? And if so, where? Because of course we are trying our experiment part two. This time in Texas, trying to get it to rain in Texas. I did that a couple hours ago. Could it really be true? That really would blow me away. Because as far as I knew, there was nothing but a great big high over Texas, and nothing but the heat wave is going to continue. kind of weather forecasting. So, anybody out there want to confirm that one? This is Coast to Coast AM. I'm Art Bell.
+
+[02:29:12] Bumper music (recording):  
+Down the line.
+
+[02:29:19] Art Bell:  
+This is such a pretty song.
+
+[02:29:48] Art Bell:  
+Well, anyway, good morning, everybody. I've got a fax here from Angola. Says, "Art, your toll-free number does not work from Angola. I've tried and tried and tried with no success." Well, maybe it's true. There may be some places where it does not work. I can't guarantee the entire world, but that's what AT&T told us. Now, I know there are some countries that don't participate. On my international line, you're on the air. Good morning.
+
+[02:30:18] Caller 17 (Phyllis):  
+Hello.
+
+[02:30:19] Art Bell:  
+Hello.
+
+[02:30:20] Caller 17 (Phyllis):  
+Am I on the air?
+
+[02:30:21] Art Bell:  
+You're on the air.
+
+[02:30:21] Caller 17 (Phyllis):  
+Oh, I'm so surprised. I'm calling from Montreal, Canada. My name is Phyllis.
+
+[02:30:25] Art Bell:  
+Hi, Phyllis.
+
+[02:30:26] Caller 17 (Phyllis):  
+Hi.
+
+[02:30:27] Art Bell:  
+Do they do they let you call talk show like this and speak English?
+
+[02:30:31] Caller 17 (Phyllis):  
+You know the story, I guess.
+
+[02:30:34] Art Bell:  
+Yeah, I do.
+
+[02:30:35] Caller 17 (Phyllis):  
+I insist upon my rights. The reason I'm calling is I just want to give you a little slant on this person in Africa who's claiming to be God.
+
+[02:30:50] Art Bell:  
+Yeah.
+
+[02:30:51] Caller 17 (Phyllis):  
+Sure. Pardon.
+
+[02:30:52] Art Bell:  
+Is it okay? Okay.
+
+[02:30:53] Caller 17 (Phyllis):  
+As I'm, as you know, there will always be people who will claim that they're messiahs and they're gods, and I'm sure you're wise to them. Why you would think this person's any different? That's you know that's your opinion.
+
+[02:31:08] Art Bell:  
+I didn't say I did. I just said that the man intrigued me enough so that I put him on the air.
+
+[02:31:15] Caller 17 (Phyllis):  
+Yeah, it's interesting, but I just I fetched my Bible and I checked a couple of things. The man spoke about the Edomites in Malachi 1:1 to 5. It says God hated Esau and condemned his descendants who were the Edomites. I won't elaborate on that. Anybody can check that.
+
+[02:31:35] Art Bell:  
+Okay.
+
+[02:31:35] Caller 17 (Phyllis):  
+And in Matthew 24, it talks a lot about the signs of the second coming of the Lord, and it tells us that when He comes, it will be as if lightning has come from. He comes from the east, but it will be seen even in the west. It will be seen everywhere at the same time. At the same time, the Son of Man will appear in the sky, and all the nations of the earth will mourn. They will see him all at the same time, coming in clouds from the sky. He's not going to be sitting around in a little jungle village.
+
+[02:32:04] Art Bell:  
+Now wait a minute. He did say that. He said that when it happens, it will happen to everybody at once. Did you hear that?
+
+[02:32:11] Caller 17 (Phyllis):  
+I didn't hear that part.
+
+[02:32:12] Art Bell:  
+Yeah, he did. He said that.
+
+[02:32:13] Caller 17 (Phyllis):  
+I believe it when I see it, my friend.
+
+[02:32:15] Art Bell:  
+Well, look, I'm with you. I'm with you all the way.
+
+[02:32:18] Caller 17 (Phyllis):  
+I just thought, you know, a lot of people listen who are not well acquainted with their Bible, and it's important that innocent people not be misled. And I know that your show is extremely interesting and so reliable in so many things. I respect the kind of guests you have and what they have to say, but there are a lot of people who listen who really don't have
+
+[02:32:39] Art Bell:  
+Well. I don't look. I don't guarantee anything. Even guests that seem to come here with PhDs and all kinds of credentials, I don't guarantee them either.
+
+[02:32:48] Caller 17 (Phyllis):  
+Yeah. Okay.
+
+[02:32:49] Art Bell:  
+I just allow different kind of stuff on the air, and I let people make their own judgments.
+
+[02:32:54] Caller 17 (Phyllis):  
+It's endlessly interesting, and I, you know, you keep me up nights. And I mean, it's not every guy who can do that.
+
+[02:32:58] Art Bell:  
+I appreciate it. Thank you.
+
+[02:33:00] Caller 17 (Phyllis):  
+Okay. Thanks a lot.
+
+[02:33:01] Art Bell:  
+You take care, Montreal, Canada. Again, the international line is 800-893-0903. From anywhere in the world, it'll be free. If you can get through now, I can't guarantee it works in every country in the world. We are listened to, of course, worldwide on the internet, and so I can't I can't guarantee it. But we would love to hear from you, no matter where you are. So give it a try, and we'll find out what countries work and what countries don't work. But the best way to do it is to get the AT&T operator on the line. You can do that, and then give her that number: 800-893-0903. Here is: I read this to the earlier audience, and it is ever so true. It's from the Associated Press. It's entitled "Lawyers Stage Mock Titanic Trial." And Johnnie Cochran was part of the group that did this. And the dateline is Toronto, and it says, "If the Titanic went down today, what a gargantuan lawsuit there would be! Women and children first, indeed. That alone could trigger wrongful death suits based on a sex discrimination claim." It's true, isn't it? Lawyers at the American Bar Association's annual meeting showed off their legal skills Monday, with a day-long trial of a fictional lawsuit over the Great Ship's 1912 sinking after it struck an iceberg. "If you design or build a boat, it must be able to stay afloat," said Johnnie Cochran, who won the O.J. Simpson acquittal on murder charges. Let's hear that again. If you design or build a boat, it must be able to stay afloat. Boy, this guy rhymes his way to legal victory after victory, doesn't he? But Stephen G. Morrison of Columbia, South Carolina, representing Shipbuilder Harland and Wolff, insisted the ship was a state-of-the-art masterpiece of its time. The culprit, he said, was the ship's owner and operator, White Star Line, which drove that dream right into an iceberg. So there you have it. But surely there would be these kinds of lawsuits, wouldn't there? The men would sue. If there was such a disaster today, and the crew tried to get the women and children off first, can you imagine in this modern day what it would be like? East of the Rockies, you're on the air. Hi.
+
+[02:35:48] Caller 18 (Lee):  
+Good morning, Art. This Lee from Central Texas. How you doing this morning?
+
+[02:35:51] Art Bell:  
+I'm doing all right. It's not raining there, is it?
+
+[02:35:53] Caller 18 (Lee):  
+Nope.
+
+[02:35:54] Art Bell:  
+Okay.
+
+[02:35:55] Caller 18 (Lee):  
+I wish it was. It's raining. They said north of Dallas and in the, uh—
+
+[02:36:00] Art Bell:  
+It is?
+
+[02:36:01] Caller 18 (Lee):  
+Panhandle area.
+
+[02:36:02] Art Bell:  
+Is it really?
+
+[02:36:03] Caller 18 (Lee):  
+Yeah. So we'll see. Maybe if we try a little harder, we can get some down here around Austin.
+
+[02:36:10] Art Bell:  
+All right. We'll see what we can do.
+
+[02:36:12] Caller 18 (Lee):  
+Appreciate it, Art.
+
+[02:36:13] Art Bell:  
+Thank you, sir.
+
+[02:36:14] Caller 18 (Lee):  
+Have a good m—
+
+[02:36:14] Art Bell:  
+Bye. But if it's raining near Dallas, no kidding. Yeah, we are trying experiment the grand experiment part two, and what I'm asking the audience to do is to simply concentrate. I know it sounds real new agey and all that. but meditate, concentrate, just a simple concentration on the state of Texas, and the forming of clouds, and the gathering of moisture, and rain. And let us see if we can actually cause it to rain. You might try and concentrate on the Dallas area, and you might face Texas just symbolically, face Texas, and actually go into a period of concentration, and see if we can cause it to rain in Texas. It worked in Florida. Why not try it in Texas? So over the next 24 hours, I'm asking as many millions of you as are willing to participate to try and create rain in Texas. West of the Rockies, you're on the air.
+
+[02:37:29] Caller 19 (Britton):  
+Hi, this is Britton in California.
+
+[02:37:31] Art Bell:  
+Hi.
+
+[02:37:31] Caller 19 (Britton):  
+Hi, I just need to know what station you're on in Las Vegas.
+
+[02:37:36] Art Bell:  
+Ah, 105.1 KVBC.
+
+[02:37:41] Caller 19 (Britton):  
+That's FM.
+
+[02:37:42] Art Bell:  
+FM.
+
+[02:37:42] Caller 19 (Britton):  
+Awesome. Thanks. Love your show.
+
+[02:37:44] Art Bell:  
+Ah, thank you. Take care.
+
+[02:37:45] Caller 19 (Britton):  
+Okay.
+
+[02:37:46] Art Bell:  
+Bye. Right. Where, by the way, I think in the important demographic 25–54 and above, we are number one. As a matter of fact, I should tomorrow night. I'll try and bring another one. Is Nashville came in today, earlier today. We're number one across the board at WWTN in Nashville, and it's been a while since I've updated you, so I will get the surveys and tell you how they've come out. I have no problem with that. I've done that since I've been on the air. Just to kind of inform the audience, number one in LA, number one in Chicago, number one in New York City, a number one in San Diego, 25–54. We beat KGO, number one in San Francisco, and blah blah blah. I've got the rest of them. I've got a whole stack of them in the other room. So wherever you are, thank you all. First time caller line, you're on the air. Hi.
+
+[02:38:48] Caller 20 (Barry):  
+Hey, Art.
+
+[02:38:48] Art Bell:  
+Hey there.
+
+[02:38:49] Caller 20 (Barry):  
+Barry in, uh, Texas.
+
+[02:38:51] Art Bell:  
+Yes.
+
+[02:38:54] Caller 20 (Barry):  
+Um ... got a little rain, uh, west of Houston today.
+
+[02:38:58] Art Bell:  
+Really?
+
+[02:38:58] Caller 20 (Barry):  
+Roughed up a little bit.
+
+[02:38:59] Art Bell:  
+Really?
+
+[02:39:00] Caller 20 (Barry):  
+Yeah. Hey, you had a guy called in about the Spear of Destiny.
+
+[02:39:05] Art Bell:  
+Ah, yes.
+
+[02:39:08] Caller 20 (Barry):  
+That's pretty good book. You need to check it out. He describes a process called thinning.
+
+[02:39:14] Art Bell:  
+Thinning?
+
+[02:39:15] Caller 20 (Barry):  
+Yeah, in which it's a like a pest control in which you burned, say, rats. If you wanted to get rid of rats.
+
+[02:39:27] Art Bell:  
+Yeah.
+
+[02:39:28] Caller 20 (Barry):  
+And then you mixed it with water, and then you sprayed it around your house, and it got rid of them.
+
+[02:39:32] Art Bell:  
+Yeah.
+
+[02:39:32] Caller 20 (Barry):  
+And what he's theorizing is, is that Hitler was burning the Jews to mix with water and spray around the countryside.
+
+[02:39:42] Art Bell:  
+That's sick.
+
+[02:39:43] Caller 20 (Barry):  
+Well, it's just a theory.
+
+[02:39:46] Art Bell:  
+Yeah, it's pretty sick theory, though.
+
+[02:39:49] Caller 20 (Barry):  
+Okay, bumper music.
+
+[02:39:50] Art Bell:  
+Yeah.
+
+[02:39:52] Caller 20 (Barry):  
+Back in Black album from AC/DC. Hells Bells.
+
+[02:39:58] Art Bell:  
+I'll check it out. Hells Bells. Yeah, pretty sick. Well, you know, if God is on Earth right now and He's looking down and He's listening and He's watching, He's probably not real happy. Is he? So the best we could hope for right now is that he's not paying attention.
 
 [02:40:24] Caller 21 (Bill):  
 Yes. Art Bell?
