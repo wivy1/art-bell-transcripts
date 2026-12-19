@@ -1610,7 +1610,7 @@ Sure. I can't say that I know anything about entities necessarily affecting the 
 Oh, really?
 
 [02:09:40] Joshua P. Warren:  
-A ghostly experience.
+To a ghostly experience.
 
 [02:09:41] Art Bell:  
 Oh, really? Like what?
@@ -1622,7 +1622,7 @@ Well, particularly when you have cold, dry conditions, and going back to static 
 So, well, I live in a place where we have, you know, here in the desert, where of course now it's cold, and it's always very dry here, and we have so much static electricity that anybody who plays with electronics is constantly killing things with it. So that's how much we have. So you would expect then this desert area to be quite haunted.
 
 [02:10:19] Joshua P. Warren:  
-That's true. If it's not simply haunted, then at least the spirits which are there should have a better ability to manifest.
+That's true. If it's not simply haunted, then at least the spirits which are there should have a better ability to manifest themselves.
 
 [02:10:27] Art Bell:  
 To manifest, yes.
