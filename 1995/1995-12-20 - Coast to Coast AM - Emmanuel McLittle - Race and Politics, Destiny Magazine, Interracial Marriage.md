@@ -397,12 +397,6 @@ Years. Emmanuel, Emmanuel, I've got to interrupt. We're at the top of the hour. 
 [00:44:38] Art Bell:  
 Well, I'll tell you what, it's going to be an interesting one this morning. My guest is Emmanuel McLittle. He is the founder, publisher, editor-in-chief of Destiny Magazine. He grew up in Detroit's inner city, young, angry black kid. Suddenly, the somehow the light bulb went on. He went and got an education. Went out west and now publishes a magazine with some very interesting points of view. And we'll be right back to him.
 
-[00:45:22] Unknown Speaker 1:  
-Let's talk a little bit about the shadow government. Do you believe it's there?
-
-[00:45:26] Unknown Speaker 3:  
-Yeah, we've heard that term, you know, for so many years, and I thought it was this group in the Netherlands that sit behind smoked windows and make decisions like you know giant players of chess. But it isn't. We don't have the government anymore. What we have is a loose coalition of bureaucracies, but we have no representation in that government. So when I look at the Constitution, I see it as a really inspired and eternal document that has been sidestepped in almost every legal way possible. So the process itself has been intentionally manipulated to facilitate a certain style of government, and it's taken a while to set up. But I think it's set up now, and it's working just the way they like it. We need a systemic change in order to let the republic be representative of the people again.
-
 [00:46:39] Art Bell:  
 All right, back now to Emmanuel McLittle. Emmanuel, and oh, I want to specify. I'm going to restrict my East of the Rockies line. McLittle's birthplace, Inner City Detroit, and we're about to take calls here. So Inner City Detroit only. The number is 1-800-825-5033. This will be very interesting. All the other lines, as usual, but Inner City Detroit only on the East of the Rockies line at 1-800-825-5033. Now Emmanuel McLittle, he doesn't want a country where there are mixed marriages. He's against them. Blacks should not marry whites. Whites not blacks, and so forth. He says he doesn't want reparations for blacks. Now I'm beginning to hear a few similarities with what he's saying and what Louis Farrakhan says. Louis Farrakhan is many things, but he is an intellectual. He is interesting to listen to, and I'd love to interview him. So in some ways, it's not like I'm interviewing Farrakhan here, but I do want to ask. Farrakhan says, if black people were given reparations, Emmanuel, in the form of money, that money would soon and quickly disappear non-productively. What Farrakhan wants is, in a way, what I'm going to ask you whether you want, and that is, he wants land, land in America. He wants a place where black people in America can be by themselves. How do you react to that?
 
@@ -1047,7 +1041,7 @@ Yes,
 [01:23:24] Art Bell:  
 I am. Okay. I think it's dishonest. In other words, you were getting down to where you were saying.
 
-[01:23:28] Unknown Speaker 4:  
+[01:23:28] Unknown Speaker 3:  
 It's
 
 [01:23:29] Emmanuel McLittle:  
@@ -1074,7 +1068,7 @@ Yes,
 [01:24:07] Caller 4:  
 And you know, marriage in at its best is is work, and I think that's true regardless of of races involved. What what I would like to say is that our marriage has brought a tremendous amount of diversity into my life and to my husband's life, and it has genuinely strengthened our marriage. The work we've had to do around people's personal opinions and you know how we've how we've dealt with that on a on an individual and together, you know, you know, our marriage has worked for going on 13 years now, and and it's strengthened it. And the diversity that he's brought into my life, I am very very thankful for.
 
-[01:25:02] Unknown Speaker 5:  
+[01:25:02] Unknown Speaker 4:  
 Yeah.
 
 [01:25:02] Caller 4:  
@@ -1221,7 +1215,7 @@ We have been living in the time of wise men, wise men would have told us in the 
 [01:35:41] Art Bell:  
 Okay, then the direction,
 
-[01:35:43] Unknown Speaker 6:  
+[01:35:43] Unknown Speaker 5:  
 Okay,
 
 [01:35:44] Emmanuel McLittle:  
@@ -1278,7 +1272,7 @@ Yeah.
 [01:38:50] Caller 5:  
 The issue that really is important here, Art, I think, is how blacks who don't view liberal ideas and racism as the primary determinant of the outcome of their life can overcome that.
 
-[01:39:07] Unknown Speaker 7:  
+[01:39:07] Unknown Speaker 6:  
 Mm-hmm.
 
 [01:39:08] Art Bell:  
@@ -1434,7 +1428,7 @@ Welcome.
 [01:51:59] Caller 7:  
 Thank you. Good evening, Mr. McLittle. I have read your magazine and enjoyed it. Two issues you've brought up, I feel very strongly about. One I agree, and the other, I disagree with you. Okay. First of all, when it comes to liberals, you couldn't be more right. I feel that conservatives use their power and resources to empower big government and big business to continue exploiting people.
 
-[01:52:24] Unknown Speaker 5:  
+[01:52:24] Unknown Speaker 4:  
 Yes.
 
 [01:52:24] Caller 7:  
@@ -1620,7 +1614,7 @@ I see.
 [01:57:58] Caller 9 (Pete):  
 And he, as a labor union leader, is is obviously a socialist. He's the one who tutored me at the age of three and four in algebra and mathematics and phonetics because I was reading the Dick, Jane and Spot stuff. Yeah. Because I was having trouble in school. Yeah. He's the one who told me that American education was woefully inadequate compared with European education. He grew up in Germany.
 
-[01:58:23] Unknown Speaker 8:  
+[01:58:23] Unknown Speaker 7:  
 Yeah.
 
 [01:58:25] Caller 9 (Pete):  
@@ -1787,12 +1781,6 @@ Well, in that case, stay tuned. There is more fun ahead. My guest, my guest is E
 
 [02:12:07] Art Bell:  
 And this is not the home of your normal talk radio.
-
-[02:12:57] Art Bell:  
-Let's talk a little bit about the shadow government. Do you believe it's there?
-
-[02:13:00] Unknown Speaker 3:  
-Yeah, we've heard that term, you know, for so many years, and I thought it was this group in the Netherlands that sit behind smoked windows and make decisions like you know, giant players of chess. But it isn't. We don't have the government anymore. What we have is a loose coalition of bureaucracies, but we have no representation in that government. So when I look at the Constitution, I see it as a really inspired and eternal document that has been sidestepped in almost every legal way possible, so the process itself has been intentionally manipulated to facilitate a certain style of government, and it's taken a while to set up, but I think it's set up now, and it's working just the way they like it. We need a systemic change in order to let the republic be representative of the people again.
 
 [02:14:13] Art Bell:  
 My guest, of course, is Emmanuel McLittle. He is the founder, publisher, and editor in chief of Destiny Magazine. We'll tell you at the end of the hour here once again how to get a copy of that if you would like it. We'll give out the eight hundred numbers, so get a pencil ready. Right now, he's back on the air with Charlie. Both of you are back on the air again.
@@ -2474,7 +2462,7 @@ Right. Right.
 [02:50:37] Emmanuel McLittle:  
 Distraction because it's painful in there.
 
-[02:50:41] Unknown Speaker 5:  
+[02:50:41] Unknown Speaker 4:  
 Mm-hmm.
 
 [02:50:42] Emmanuel McLittle:  

@@ -308,10 +308,10 @@ That's right.
 And negative would have a negative mass.
 
 [00:29:02] Michio Kaku:  
-That's right. Instead of creating a depression, instead of an actor, a fat actor making a big depression in this soft trampoline net, this actor would actually create a small mountain,
+That's right. Instead of creating a depression, instead of an actor, a fat actor making a big depression in this soft trampoline net, this actor would actually create a small mountain, a small little peak.
 
-[00:29:15] Art Bell:  
-Got you. What is negative matter?
+[00:29:16] Art Bell:  
+I've got you. What is negative matter?
 
 [00:29:20] Michio Kaku:  
 Okay, first of all, we've never seen negative matter. Okay, we've looked for it. We physicists have looked very hard for negative matter. We've never seen it, but it would fall up. It would not fall down.

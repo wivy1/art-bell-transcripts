@@ -1614,7 +1614,7 @@ I hope this young man is aware that when he says that move, that he rules in the
 Oh, I know.
 
 [01:14:42] Caller 15 (Mel):  
-Okay. All right. I wanted to hang them. Let's make room for somebody else. Okay.
+Okay. All right. One other thing, and then let's make room for somebody else. Okay?
 
 [01:14:47] Art Bell:  
 Okay.
