@@ -10,6 +10,9 @@ From the high desert and the great American Southwest, I bid you all good evenin
 [00:09:00] KE7BBX (recording):  
 This is KE7BBX slash AE, Tumwater, Washington, testing. This is KE7BBX, Tumwater, Washington, testing. Five, four, three, two, one.
 
+[00:09:20] KE7BBX (recording):  
+Five, four, three, two, one.
+
 [00:09:26] Art Bell:  
 You see, that's not possible, folks. That's simply what you're hearing is not possible. And one might imagine, okay, well, somebody's kidding around with somebody, right? And you know, it's a big hoo-ha. Somebody's out there retransmitting his voice, but that is not the case. This occurred to a friend of mine down in Arizona, and it seems to occur for a period of time, you know, a week, a few days, a week, two weeks, and then the phenomena is just gone. It's occurred to me twice in my career, and here, listen. Here it comes again. Only this time, there were some precautions taken to make sure that nobody was, you know, fooling around. So listen very carefully.
 
@@ -29,7 +32,7 @@ Yeah, it should follow me up. In other words, if I move up the band and then dep
 Yeah, you should be able to sweep up the dial. You know, not very far, but far enough. Should just follow you up there. Should be an exact mirror image of what you do.
 
 [00:10:55] KE7BBX (recording):  
-Okay, let me try it. Hello, testing one two three four five five four three two one. I'm going to do a count. Okay, one one thousand, two one thousand, three one thousand, four one followed me up. That's mighty weird. I'd sure like to witness it.
+Okay, let me try it. Hello, testing one two three four five five four three two one. I'm going to do a count. Okay, one one thousand, two one thousand, three one thousand, four one thousand. That followed me up. That's mighty weird. I'd sure like to witness it.
 
 [00:11:22] Art Bell:  
 So now just one more example, and this one is way over the top. What you're about to hear is a 24 second return. I repeat, a 24 second return. If you do the math, that's about three million miles of travel. Impossible.
@@ -422,7 +425,7 @@ Yes, it was. Thank you. No, not really. It was our first strike policy turned on
 Get it in writing with the After Dark newsletter. Subscribe by calling 1-888-727-5505.
 
 [00:43:37] KE7BBX (recording):  
-AE, Tumwater, Washington, testing. This is KE7BBX, Tumwater, Washington, testing. Five, four, three, two, one.
+This is KE7BBX slash AE, Tumwater, Washington, testing. This is KE7BBX, Tumwater, Washington, testing. Five, four, three, two, one.
 
 [00:43:55] Ross Mitchell (recording):  
 To talk with Art Bell. Call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
