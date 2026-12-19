@@ -139,11 +139,6 @@ Yes.
 [00:18:08] Art Bell:  
 So that that was at least a partial victory, and although I personally think we're going to end up having to deal with Saddam Hussein yet again, and I'm afraid it might occur after we get a lot of our troops committed someplace, he'll take that opportunity in moment. At any rate, we've got to take a break here, but when we come back, I would like to talk to you about the big question, the one that always sort of separates the conservatives from the libertarians, and that is the libertarian position on drugs. So I want to get that one past us, and we shall do that when we return. Stay right there, Harry Browne. Candidate, actually would like to be the candidate for the Libertarian Party is probably the most likely one. Back in a moment, we will talk about Libertarian principles as well. Stay right there.
 
-[00:19:00] Ross Mitchell:  
-You're listening to Art Bell, Somewhere in Time, on Premiere Radio Networks. Tonight's an encore presentation of Coast to Coast AM from November 30th, 1995.
-
-You're listening to Art Bell, Somewhere in Time, tonight featuring a replay of Coast to Coast AM from November 30th, 1995.
-
 [00:20:48] Art Bell:  
 Probably take calls next hour. Right now, Harry Browne's libertarian self is mine, and I've got a number of questions. We'll get to them in just a moment. Now, once again, Harry Browne, and Harry, as they say on one of the CNN shows, the big question, the one thing, you know, I've got a lot of libertarian bones in my body, and I share a lot of what you believe, but then it gets to drugs, and that's where generally conservatives and libertarians part ways. I think, and I'm going to give you my position. Then I'm going to let you tear it apart if you wish. That marijuana should not be classed with the other drugs. Marijuana is arguably not good for you, but arguably no worse and perhaps less harmful than alcohol. So we do harm when we lump it in with the harder, more addictive drugs: cocaine, crack, heroin, etc., speed, all the rest of those horrible things that really do addict people terribly. So I would like to separate marijuana by decriminalizing and then having a real war on drugs, not the fake war we've got going on right now, where so much of our resources are devoted to eradication of marijuana. So that's where I am, and I would bet that you would go further down that road. And in fact, your literature here says you would release all non-violent drug offenders from prison. So elaborate.
 
@@ -465,14 +460,8 @@ Well, how would you like to deal with a company that sold you an annuity and sen
 [00:59:58] Art Bell:  
 Oh, oh, something is happening our connection, Harry. Well, there you have it, ladies and gentlemen. You heard it. Fortunately, it occurred right at a break point. We're at the bottom of the hour. I think that maybe the guys in the suits at the phone company just pulled the plug on us. Sounds pretty conspiratorial, huh? God, why did we break up the phone company? All right, well we'll get we'll get Harry Browne back on the air here in just a moment, and we'll continue. It is the half hour mark. It never fails. This time, fortunately, you got to hear it happen. You heard the break up and then the final disconnect. Can't even hold a line from one end of the country to the other. Oh, Ma Bell!
 
-[01:00:49] Ross Mitchell:  
-You're listening to Art Bell, Somewhere in Time, on Premiere Radio Networks. Tonight, an encore presentation of Coast to Coast AM from November 30th, 1995.
-
 [01:01:47] Unknown Speaker 1:  
 Oh.
-
-[01:02:21] Ross Mitchell:  
-You're listening to Art Bell, Somewhere in Time, on Premiere Radio Networks. Tonight, an encore presentation of Coast to Coast AM from November 30th, 1995.
 
 [01:02:29] Art Bell:  
 Here I am. Well, actually, that was kind of cool. It was possible on our end to actually hear the deterioration in the phone line and hear the disconnect tones begin to plague us in the last few moments. Then finally, a crackling, distorted end as we lost Harry Browne. But we have him back, and he will be back in just a moment. Ah, the phone company. Now we are going to Bosnia. I don't want to. Harry Browne doesn't want to, most of you don't want to. Bill Clinton wants to, Bob Dole wants to. We don't, but we're going to go. It's obvious. In fact, really, there are they've already got troops on the ground, preparing the way for many more. The real news, if you're going to get it out of Bosnia, is not going to come from the American press. I guarantee that. I guarantee it. As a matter of fact, we had to wait till earlier today to finally get a poll, and the president's position, by the way, on Bosnia is deteriorating since the speech. ABC reported that last night. But the real news is going to come from Europe. It's going to come from the BBC, it's going to come from Radio Australia, it's going to come from all around the world. And if you want the real news, you've got to have short wave. Okay, Harry Browne. Hopefully you're there.
@@ -873,12 +862,6 @@ Well, it's not perfect. It's not utopian, but utopia is not an option. And and w
 [01:41:32] Art Bell:  
 All right, Harry, hold it right there. You are listening to the Libertarian Way, and it is fascinating, isn't it? Harry Browne, contender, a main contender, I guess I would say, for the nomination for the Libertarian drive to the White House. I'm Art Bell. There will be more. Stay right where you are.
 
-[01:41:52] Ross Mitchell:  
-You're listening to Art Bell, Somewhere in Time, on Premiere Radio Networks. Tonight, an encore presentation of Coast to Coast AM from November 30th, 1995.
-
-[01:43:14] Ross Mitchell:  
-Premiere Radio Networks presents Art Bell, Somewhere in Time. Tonight's program originally aired November 30th, 1995.
-
 [01:43:22] Art Bell:  
 One more time, here I am, along with Harry Browne, who would be Libertarian candidate for president, may well be. So, if you've been curious about libertarianism, its beliefs, Harry's beliefs, and that's an interesting question: whether there's any delta between his core beliefs and that of the Libertarian Party itself. And we'll ask that question in just a moment. I'm Art Bell, and this, of course, is Coast to Coast AM. All right, let's try a couple of quick questions, Harry. If you do differ anywhere at all with the general Libertarian Party platform, are there any areas you could tell us there's a delta between?
 
@@ -1140,14 +1123,8 @@ Take care. Good night.
 [02:03:29] Harry Browne:  
 Good night.
 
-[02:03:30] Ross Mitchell:  
-You're listening to Art Bell, Somewhere in Time, tonight featuring a replay of Coast to Coast AM from November 30th, 1995.
-
 [02:04:12] Unknown Speaker 2:  
 Oh.
-
-[02:04:57] Ross Mitchell:  
-You're listening to Art Bell, Somewhere in Time, on Premiere Radio Networks. Tonight, an encore presentation of Coast to Coast AM from November 30th, 1995.
 
 [02:05:06] Art Bell:  
 Here comes Open Line Talk Radio for the remainder of the program. Good morning, everybody. I'm Art Bell. You wanted a peek at libertarianism, and you got a really good look over the last three hours. That was mainline libertarianism, purity. Briefly, a look at the news, and you talk about anything you want to. Pacific Northwest is inundated, wet weather. Understates it. Floods have torn up a lot of the state of Washington. It's moving south now. The rivers are out of their banks up there. It's pretty awful, actually. Northern Oregon now getting hit as the whole thing begins to move south. Sandbags and levees, the order of the day. Sixteen counties now declared disaster areas. Great weather, huh, folks?
