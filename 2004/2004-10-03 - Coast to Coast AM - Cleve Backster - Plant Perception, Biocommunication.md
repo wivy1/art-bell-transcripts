@@ -166,7 +166,7 @@ All right, I'll take that as your reaction, and indeed, that is a legitimate rea
 [00:21:20] Ross Mitchell (recording):  
 The official website of Coast to Coast AM is `www.coasttocoastam.com`. Log on now.
 
-[00:22:29] Art Bell:  
+[00:22:50] Art Bell:  
 All right, everybody, listen carefully. Our numbers on the weekend are a little different, so if you want to get through, we're going into open lines. Here they are:
 
 [00:22:58] Ross Mitchell (recording):  

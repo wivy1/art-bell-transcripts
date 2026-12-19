@@ -133,7 +133,7 @@ Yeah, it was my wife. It was my wife's anniversary on the 28th, and we went to t
 Well, I'm glad you enjoyed it. You know, they're saying in the news it's on its way a one.
 
 [00:16:30] Caller 2 (Stephen):  
-I won't say anything about it because I heard.
+I'm not going to tell you anything about it because I heard.
 
 [00:16:32] Art Bell:  
 No, no, don't say anything about it. But they're saying it's on the way to a $100 million weekend. That's pretty big.

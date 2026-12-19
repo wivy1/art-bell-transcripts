@@ -1661,7 +1661,7 @@ Ah, no, thank you. Oh no! All right, prediction number thirty-seven is
 Prediction.
 
 [02:05:04] Caller 37 (Harlan):  
-Oh, different one.
+Oh, would you like a different one?
 
 [02:05:05] Art Bell:  
 No, no, I'll take that one. Only one prediction per per person, and I didn't even like that one. Going to blow out my light bulbs.
