@@ -819,7 +819,13 @@ Sir Art. Sir
 Art.
 
 [01:24:51] Art Bell:  
-Sir Art. Sir Art. Michael, we had Michael- Gordon-Michael Scallion on. Yeah. And some of the predictions were shocking and dire.
+Sir Art. Sir Art. Michael, we had Michael- Gordon-Michael Scallion on.
+
+[01:24:56] Michael Lindemann:  
+Yeah.
+
+[01:24:57] Art Bell:  
+And some of the predictions were shocking and dire.
 
 [01:25:01] Michael Lindemann:  
 Yes.

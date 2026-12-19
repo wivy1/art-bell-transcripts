@@ -773,7 +773,7 @@ Yes, definitely. I think when you have a case where a perfectly normal person su
 Yes.
 
 [01:12:58] Robert Bruce:  
-And she went and saw her son, and she walked out of there, and she said, "That is not my son. My son does not have a green face and red eyes. Thank you very much." But a couple of days later, or the next day, that man reverted to normal and was left to face the consequences of what had happened. And now I'm out of talking. We'll get you out of that one.
+And she went and saw her son, and she walked out of there, and she said, "That is not my son. My son does not have a green face and red eyes. Thank you very much." But a couple of days later, or the next day, that man reverted to normal and was left to face the consequences of what had happened. And no amount of talking will get you out of that one.
 
 [01:13:19] Art Bell:  
 I take it in Australia you do not have the death penalty, do you? No. No.
@@ -1235,7 +1235,7 @@ Yes, it's a little special effect there, where he's like moving through this mov
 Well, what do you mean? What do you mean by a reality?
 
 [02:04:53] Robert Bruce:  
-Well, it causes a subjective fluid environment. You end. It causes fluctuations, and they're affected by the subconscious mind. Your dream mind could be active at that time. There's minds of other people dreaming around that area as well, which can affect it. Any little thing could trigger an association in you, which will cause a little mental thought to arise, which can cause little problems, and once you get a problem occurs and you start losing track of reality, like if you look to where your front door is and you find there's nothing there, it's just a wall, and your front door is now at the other end of the room, that causes a subconscious problem, which causes your subconscious mind to start creating things to make up for the discrepancies. And anyway, reality fluctuations occur a lot. To do a fair test, you would have to have a projector in a large room, very large room, like a warehouse, and have a barrier up there that he couldn't see across, and have him move around the barrier and check the readouts on the instruments or the card, whatever they got set up for him to see.
+Well, it causes a subjective fluid environment you're in. It causes fluctuations, and they're affected by the subconscious mind. Your dream mind could be active at that time. There's minds of other people dreaming around that area as well, which can affect it. Any little thing could trigger an association in you, which will cause a little mental thought to arise, which can cause little problems, and once you get a problem occurs and you start losing track of reality, like if you look to where your front door is and you find there's nothing there, it's just a wall, and your front door is now at the other end of the room, that causes a subconscious problem, which causes your subconscious mind to start creating things to make up for the discrepancies. And anyway, reality fluctuations occur a lot. To do a fair test, you would have to have a projector in a large room, very large room, like a warehouse, and have a barrier up there that he couldn't see across, and have him move around the barrier and check the readouts on the instruments or the card, whatever they got set up for him to see.
 
 [02:05:58] Art Bell:  
 Are you willing? Are you willing do exactly that kind of test?

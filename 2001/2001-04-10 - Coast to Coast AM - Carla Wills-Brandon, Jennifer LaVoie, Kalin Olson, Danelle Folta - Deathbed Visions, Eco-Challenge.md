@@ -507,10 +507,10 @@ Is there anything that you girls can think of that you could have done different
 Absolutely. Well, how about bringing a derailleur?
 
 [00:31:38] Kalin Olson:  
-Yeah, I mean as far as equipment goes, what can you do? You know, we yeah,
+Yeah, I mean as far as equipment goes, what can you do? You know, we-
 
 [00:31:43] Jennifer LaVoie:  
-You never know. I mean, you know, there are things that I watched the show like three times and I've seen things that definitely if we do the Eco-Challenge, definitely quicker at the PCs. We... a couple of the PCs we spent like two hours, and we wasted a lot of time. Mark's right. You know, people rookies that spend two to three hours. You're talking at the end of the race they've added on like two days.
+But yeah, you never know. I mean, you know, there are things that I watched the show like three times and I've seen things that definitely if we do the Eco-Challenge, definitely quicker at the PCs. We... a couple of the PCs we spent like two hours, and we wasted a lot of time. Mark's right. You know, people rookies that spend two to three hours. You're talking at the end of the race they've added on like two days.
 
 [00:32:07] Art Bell:  
 Sure.
@@ -1189,10 +1189,10 @@ That's not uncommon.
 I can meet you here, story for story.
 
 [01:31:38] Carla Wills-Brandon:  
-You can meet me? Oh, good. Yeah,
+You can meet me? Oh, good.
 
 [01:31:39] Art Bell:  
-I can. I had a call from a young lady who said that her mother passed. I believe it was her mother, and just prior to passing, she was of course on the side of the bed, and she reached down and she gave. She was hugging her mother, and at that moment, her mother died, and she was actually above her hugging her because her mother, of course, was lying down, and at the moment of death, she felt something move through her.
+Yeah, I can. I had a call from a young lady who said that her mother passed. I believe it was her mother, and just prior to passing, she was of course on the side of the bed, and she reached down and she gave. She was hugging her mother, and at that moment, her mother died, and she was actually above her hugging her because her mother, of course, was lying down, and at the moment of death, she felt something move through her.
 
 [01:32:15] Carla Wills-Brandon:  
 Very common.

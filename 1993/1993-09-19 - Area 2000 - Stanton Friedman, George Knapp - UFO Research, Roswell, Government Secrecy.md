@@ -983,7 +983,7 @@ Okay, send a self-addressed stamped envelope for free information to Stan Friedm
 All right, we've got it. Good. Let's keep moving. Line three. Good evening. You're on the air with Stanton Friedman.
 
 [01:34:26] Caller 7:  
-Good evening. I had a couple of questions concerning previous topics on the show: one UFO question, one physics. I'd like to ask your opinion of the Pope diary story and of Albie.
+Good evening. I had a couple of questions concerning previous topics on the show: one UFO question, one physics. I'd like to ask your opinion of the Pope diary story and of Al Bielek.
 
 [01:34:43] Unknown Speaker 3:  
 I'm glad.
@@ -992,7 +992,7 @@ I'm glad.
 Oh, I'm glad you asked about that. Let's start with the.
 
 [01:34:47] Caller 7:  
-I sent, I faxed to you, Dan, the Pope's predictions for 2000.
+I sent, I faxed to you, Stan, the Pope's predictions for 2000.
 
 [01:34:55] Stanton Friedman:  
 Yeah, I read the story with interest, obviously, because if it's a legitimate story, it's very important. It's pretty dynamic stuff, to say the least, as you know.

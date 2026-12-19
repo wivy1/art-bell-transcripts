@@ -625,7 +625,7 @@ Yeah, and my hypothesis is that possibly some of these things are from our own f
 Yes,
 
 [00:57:38] Marc Davenport:  
-Happen to you? Would you cease to exist? Well, we're not really sure if, according to quantum physics, there are parallel universes, so it could be that you only cease to exist in that one particular universe that you did that action.
+What would happen to you? Would you cease to exist? Well, we're not really sure if, according to quantum physics, there are parallel universes, so it could be that you only cease to exist in that one particular universe that you did that action.
 
 But we don't really know what paradoxes could happen, and so if people do develop the ability to travel through time, and some some people claim that we already have done that, then there's going to have to be some sort of control. There'll have to be some sort of call it a cosmic police force, if you will, that will have to go back and fix the things that people mess up.
 

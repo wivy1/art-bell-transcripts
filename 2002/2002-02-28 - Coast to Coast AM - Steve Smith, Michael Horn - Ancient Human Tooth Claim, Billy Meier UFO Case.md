@@ -608,10 +608,16 @@ I was getting a little headache. I've got phones on.
 I was going to say I hope you don't get one too. You're closer, but you know since you played that, people might say, "Well, what's the big deal?" Just sounds like somebody. Let me take something out of the book for you because people can read this from And Yet They Fly themselves. But let me just
 
 [01:05:12] Art Bell:  
-Now that's the name of the book. You keep flying by it. It's called And Yet They Fly.
+Now that's the name of the book. You keep flying by it.
+
+[01:05:15] Michael Horn:  
+I fly by it.
+
+[01:05:15] Art Bell:  
+It's called And Yet They Fly.
 
 [01:05:17] Michael Horn:  
-And Yet They Fly. All right. That's where my website is called. All right, they can find it. All right. But here's a little bit about it. It was discovered the sounds were a mixture of 32 simultaneous frequencies, 24 of them within the audible range, eight of them outside of it. Now Steve Ambrose said that there were number the sound recordings have a number of surprising characteristics. How can they be produced? He wasn't speaking of how the carriers can duplicate something of the kind, but how it was possible to get these things on a spectrum sound analyzer and on the oscillograph.
+And Yet They Fly. All right. That's where my website is called, too. All right, they can find it. All right. But here's a little bit about it. It was discovered the sounds were a mixture of 32 simultaneous frequencies, 24 of them within the audible range, eight of them outside of it. Now Steve Ambrose said that there were number the sound recordings have a number of surprising characteristics. How can they be produced? He wasn't speaking of how the carriers can duplicate something of the kind, but how it was possible to get these things on a spectrum sound analyzer and on the oscillograph.
 
 [01:05:49] Art Bell:  
 Right.
