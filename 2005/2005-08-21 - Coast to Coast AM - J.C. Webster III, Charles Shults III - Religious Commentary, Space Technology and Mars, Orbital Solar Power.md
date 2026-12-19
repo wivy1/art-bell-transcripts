@@ -87,7 +87,7 @@ Is Edna Pringle your biblical mate?
 My biblical? No, she is not my mate. How dare you?
 
 [00:12:41] Art Bell:  
-Well, you didn't explain then in what relationship to is Edna Pringle?
+Well, you didn't explain then. In what relationship to you is Edna Pringle?
 
 [00:12:46] J.C. Webster III:  
 A servant, a woman in her place who knows where her place is, and that is at the feet of the man who is bringing down the new revelation. She is at the feet of the general for God's war on pornography.
@@ -264,13 +264,13 @@ You have created an intellectual tower of Babel with your radio program. I want 
 No.
 
 [00:17:11] J.C. Webster III:  
-That name ring a bell to you?
+Does that name ring a bell to you?
 
 [00:17:13] Art Bell:  
 It does not.
 
 [00:17:13] J.C. Webster III:  
-Of course it wouldn't, because he was the voice of American Americanism for years. He held the line against the Soviet Union. He was the greatest radio man ever. And you are on sacred ground, which is talk radio. This is the realm of the conservatives. We have been using talk radio to take back America from the hippie degenerate no goods that have corrupted and degenerated our society over time.
+Of course it wouldn't, because he was the voice of American Americanism for years. He held the line against the Soviet Union. He was the greatest, the greatest radio man ever. And you are on sacred ground, which is talk radio. This is the realm of the conservatives. We have been using talk radio to take back America from the hippie degenerate no goods that have corrupted and degenerated our society over time.
 
 [00:17:36] Art Bell:  
 Then you actually consider yourself to be a right wing talk show host.
@@ -2999,7 +2999,7 @@ Yes, sir.
 And just to let you know that Sir Charles, China's already bought into the oil sands up here now. They bought into one of the future mines north of the existing lines, so they're already investing their money.
 
 [02:24:04] Art Bell:  
-Did you? Were you aware of that, Charles?
+Did you? Were you aware of that, Sir Charles?
 
 [02:24:07] Charles Shults III:  
 No, I wasn't.

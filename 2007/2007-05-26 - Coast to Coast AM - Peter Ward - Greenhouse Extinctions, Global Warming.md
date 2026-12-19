@@ -389,7 +389,7 @@ Hello. Oh, who's this?
 Who do you think it is?
 
 [00:32:42] Caller 9 (John):  
-Oh, hey, hey, this is John in Colorado.
+Oh, hey, Art. Hey, this is John in Colorado.
 
 [00:32:45] Art Bell:  
 Yes, John.
