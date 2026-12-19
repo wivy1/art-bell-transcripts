@@ -1437,7 +1437,7 @@ I did. Too many children.
 Yeah. Oh, it gets worse.
 
 [01:48:02] Art Bell:  
-I'm sure it does. All right, this next one should be, I think, pretty interesting. There's nothing said before. This is it. Just what it says is, I haven't heard these. It says baby laughing.
+I'm sure it does. All right, this next one should be, I think, pretty interesting. There's nothing said before. This is, it just said, what it says is, I haven't heard these. It says baby laughing.
 
 [01:48:18] Jimmy Chunga:  
 Yeah. This was again. It's also in a cemetery. You'll hear wind blowing. This was the. This is one of those situations that we were referencing earlier, where occasionally we'll put a digital recorder down somewhere and then leave the scene. And what we did was we set a digital recorder down on a the grave of a baby. It's a baby grave. There's a little you know marble lamb kind of carved on top of the grave. Yeah, yeah, yeah. You get the idea. Yeah. So we set the digital recorder down and walked away. You'll hear wind blowing. Now there was some arguing within the GIS, Barbara, Brendan, myself, because some of us say that the baby is laughing, others of us say the baby is crying. It is it's really subjective, and you know I'm interested to see what you think about this.
@@ -1821,7 +1821,7 @@ I did. I mean, I forced everybody to leave. I mean-
 Yeah, I didn't. I didn't want to go. I, you know, I thought we, we, you know, Brendan and I had a little discussion. I thought we could handle it, and you know, he was absolutely insistent that we not stay. So
 
 [02:06:35] Art Bell:  
-Barbara, Barbara had a much more optimistic a view of all of this. She tried to sort of temper everything, even when some of the worst things were said,
+Barbara, Barbara had a much more, much more optimistic view of all of this. She tried to sort of temper everything, even when some of the worst things were said,
 
 [02:06:50] Brendan Cook:  
 She did.
@@ -2151,7 +2151,7 @@ Yes.
 I mean, I would have stayed just simply out of spite.
 
 [02:28:05] Jimmy Chunga:  
-But see, that's Brendan. Where Brendan says, "that's interesting." That's the same time when Chunga fills his pants. You know, and that's the beauty of having different members in a group like this.
+But see, that's Brendan. Where Brendan says, "Hmm, that's interesting." That's the same time when Chunga fills his pants. You know, and that's the beauty of having different members in a group like this.
 
 [02:28:14] Art Bell:  
 I understand.
@@ -2262,10 +2262,10 @@ He's pleading. It's not the same thing being run over and over again. He's plead
 Got you. All right, here it comes. Oh yeah. Oh yeah. That was very clearly a change, a big change in inflection. And you're right; it was increasingly pleading.
 
 [02:32:38] Brendan Cook:  
-Right. I mean, he just says it over and over and over, and that's why we said, you know,
+Right. I mean, he just says it over and over and over, and that's why we said, you know, this isn't looped. We didn't.
 
-[02:32:45] Jimmy Chunga:  
-This isn't looped. We didn't. And I want everybody to take a moment and lock that voice into their memory, that little kid's voice, because that leads us into the next EVP. Now, the two EVPs were not recorded together, and I don't know if you're prepared to run that, Art, but I just want everybody to remember that little voice there.
+[02:32:48] Jimmy Chunga:  
+And I want everybody to take a moment and lock that voice into their memory, that little kid's voice, because that leads us into the next EVP. Now, the two EVPs were not recorded together, and I don't know if you're prepared to run that, Art, but I just want everybody to remember that little voice there.
 
 [02:33:07] Art Bell:  
 All right, remember that little voice there. I need to take a break. More ways than one. I had a cigarette. I was still smoking. I light up about now. This is Dark Matter, exclusively on Sirius XM Radio.
@@ -2788,7 +2788,7 @@ I've been scratched three times on my side, on my ribs.
 Yeah, it's we have had things, and again, this is my rationalization of all this, trying to figure out how things could have happened where I'm physically having things thrown at me, and you know, Jimmy just said the exact same thing that I had something hit me in the head, and I said it was a bat. When I
 
 [03:11:19] Jimmy Chunga:  
-Have it on camera, it's a light bulb being thrown at him.
+When I have it on camera, it is a light bulb being thrown at him.
 
 [03:11:24] Brendan Cook:  
 But yeah, I rationalize it as it was a bat that hit me.

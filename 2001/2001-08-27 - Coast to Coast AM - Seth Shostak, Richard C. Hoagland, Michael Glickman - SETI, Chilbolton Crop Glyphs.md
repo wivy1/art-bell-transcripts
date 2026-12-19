@@ -630,7 +630,10 @@ My point was, it's a very important facility. It's a government facility, and yo
 [00:36:05] Art Bell:  
 Okay, well maybe they saw this glyph and they all ran and it's unmanned now. Gentlemen, hold on. We're at the top of the hour and we'll be right back. We'll do another thirty minutes. Too important to leave this quickly.
 
-Seth Shostak from SETI and Richard C. Hoagland, one-time NASA advisor, are my guests. We're discussing the answer to the transmission question mark. I'm Art Bell. I don't know if it was Richard or if it was Seth that said, as we left the final segment, "Let us proceed scientifically." I agree with that. Let us proceed scientifically, although with the caveat that it's from our point of view. Morton from Minneapolis, Minnesota, writes to me on the computer. If Seth understands how aliens think, perhaps he can explain to us how women think.
+Seth Shostak from SETI and Richard C. Hoagland, one-time NASA advisor, are my guests. We're discussing the answer to the transmission question mark. I'm Art Bell.
+
+[00:36:38] Art Bell:  
+I don't know if it was Richard or if it was Seth that said, as we left the final segment, "Let us proceed scientifically." I agree with that. Let us proceed scientifically, although with the caveat that it's from our point of view. Morton from Minneapolis, Minnesota, writes to me on the computer. If Seth understands how aliens think, perhaps he can explain to us how women think.
 
 [00:37:04] Seth Shostak:  
 Don't ask too much.

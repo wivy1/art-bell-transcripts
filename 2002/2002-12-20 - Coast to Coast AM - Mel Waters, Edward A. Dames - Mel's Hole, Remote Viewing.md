@@ -5,7 +5,10 @@
 **Topics:** Mel's Hole, Remote Viewing  
 
 [00:00:30] Art Bell:  
-From the high desert of the Great American Southwest. Good evening. It's a Friday night, Saturday morning. The moon out there is full. The night still and cold, and it's going to be a very interesting program. And so I suggest you strap in, turn up the radio and get ready. In the next hour comes Major Ed Dames, affectionately known as Doctor Doom, not so affectionately by others. In the first hour, coming up in a moment, a surprise visit from Mel Waters. That would be Mel of Mel's Hole fame. A lot of people said he was dead. Recently, I've had some communication from people thought he was dead. Well, he's not dead. He's here tonight, and he's going to fill you in on a you know kind of what's happened since. Coming right up. Here from an undisclosed location, unless he wishes to disclose it, is Mel Waters. Mel, welcome to the program.
+From the high desert of the Great American Southwest. Good evening. It's a Friday night, Saturday morning. The moon out there is full. The night still and cold, and it's going to be a very interesting program. And so I suggest you strap in, turn up the radio and get ready. In the next hour comes Major Ed Dames, affectionately known as Doctor Doom, not so affectionately by others. In the first hour, coming up in a moment, a surprise visit from Mel Waters. That would be Mel of Mel's Hole fame. A lot of people said he was dead. Recently, I've had some communication from people thought he was dead. Well, he's not dead. He's here tonight, and he's going to fill you in on a you know kind of what's happened since. Coming right up.
+
+[00:01:26] Art Bell:  
+Here from an undisclosed location, unless he wishes to disclose it, is Mel Waters. Mel, welcome to the program.
 
 [00:01:33] Mel Waters:  
 Well, hello there, Art.
