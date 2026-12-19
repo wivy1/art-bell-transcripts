@@ -98,7 +98,7 @@ That's important. Yes, it is. Assuming people know this.
 Yes, it is.
 
 [00:14:04] Stan Tenen:  
-No, let me use an example that I think the majority of people listening will be familiar with. This is not from Jewish tradition, but it's based on Jewish tradition and it's Christian teaching. The idea is that the Torah, if I can use in this context, is not a fish of prophecy. It's a fishing pole of prophecy. It's not that they wrote down explicit prophecies. People mistake this. It's not a book like Nostradamus that's telling us explicitly what's going to happen on a particular date in the future. That's a fish. Instead, my theory is that the text is woven as a kind of exercise that a person can do when they read the text, and that that leads them to a state of consciousness that can enable them possibly, if they're a sage, if they're appropriately saintly, that can lead them to a state of prophecy possibly. Now, I don't even know if such a thing really can happen, but there's a big difference between a list of prophecies that are a bunch of fish piled up, and a method by which appropriately educated and caring and saintly people could achieve the level of knowledge of some of the sages and prophets of Judaism and later Christianity.
+No, let me use an example that I think the majority of people listening will be familiar with. This is not from Jewish tradition, but it's based on Jewish tradition and it's Christian teaching. The idea is that the Torah, if I can use it in this context, is not a fish of prophecy. It's a fishing pole of prophecy. It's not that they wrote down explicit prophecies. People mistake this. It's not a book like Nostradamus that's telling us explicitly what's going to happen on a particular date in the future. That's a fish. Instead, my theory is that the text is woven as a kind of exercise that a person can do when they read the text, and that that leads them to a state of consciousness that can enable them possibly, if they're a sage, if they're appropriately saintly, that can lead them to a state of prophecy possibly. Now, I don't even know if such a thing really can happen, but there's a big difference between a list of prophecies that are a bunch of fish piled up, and a method by which appropriately educated and caring and saintly people could achieve the level of knowledge of some of the sages and prophets of Judaism and later Christianity.
 
 [00:15:20] Art Bell:  
 All right, cut it short. If I can recall properly, in the last program there was an aha moment, which came in the second hour, in which you talked about geometric patterns, which would enable a person to, in effect, and I'm going to be simplistic here, but enter an altered state. And for example, with respect to Genesis, literally experience creation.
@@ -1328,7 +1328,7 @@ And I was wondering, how is there a number or something where I can get your wor
 Well, yeah, I was hoping that Art would give me an opportunity to give out information on how people can get in touch with us.
 
 [02:39:48] Art Bell:  
-All right, go right. Yes, do it now.
+All right, go right through that. Yes, do it now.
 
 [02:39:51] Stan Tenen:  
 Okay. Well, best and easiest way is if you can get up on the internet. We have a website. It's the normal prefixes, and then www. Meru, M-E-R-U, Mary Edward Raygun Upside. Dot org, O-R-G. We're a nonprofit, so we get an org designation.

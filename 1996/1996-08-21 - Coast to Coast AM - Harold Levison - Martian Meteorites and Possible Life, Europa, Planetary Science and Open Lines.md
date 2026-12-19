@@ -1759,7 +1759,7 @@ Great show, Art.
 Okay, thank you very much for the call.
 
 [02:26:18] Harold Levison:  
-Other coherent answer.
+I think that was a coherent answer.
 
 [02:26:20] Art Bell:  
 Yeah, it was. There's also a lot of recent evidence finally confirming the fact that planets are common things about sun about suns rather than uncommon. Is that so?

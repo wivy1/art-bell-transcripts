@@ -261,7 +261,7 @@ I took photos of a painted skull I had and put it on a Bell grave and sent it to
 On a Bell grave?
 
 [00:32:47] Caller 4 (Dean):  
-Yeah, I found a Bell grave marker with Bell on it. Anyway, it's just an idea I had to send off to you. I guess-
+Yeah, I found a Bell grave marker with Bell on it. Anyway, it's just an idea I had to send off to you. I guess you didn't get it.
 
 [00:32:55] Art Bell:  
 Something to cheer me up. I guess.
