@@ -1353,6 +1353,12 @@ All right, we'll get to that. Stay right where you are. Rest. We'll be right bac
 [01:16:15] Ross Mitchell (recording):  
 This is the CBC Radio Network.
 
+[01:16:28] Art Bell:  
+That guy's going to find you.
+
+[01:16:30] David John Oates:  
+Welcome to the world of reverse speech.
+
 [01:16:32] Art Bell:  
 All right, now let's plow some new territory.
 

@@ -110,7 +110,7 @@ This is NASA data. This is NASA's own data.
 Well, I'm asking Ken here.
 
 [00:15:57] Ken Johnston:  
-Oh yeah. These were actually, like Richard said, were the copies of the photographs that had been taken on Mars, and I think they'd been computer enhanced by Carlotta and the team.
+Oh yeah. These were actually, like Richard said, were the copies of the photographs that had been taken on Mars, and I think they'd been computer enhanced by Carlotto and the team.
 
 [00:16:06] Art Bell:  
 Well, there was nothing hoax.
@@ -387,7 +387,7 @@ Well, Ken, unbeknownst to me, and me unbeknownst to him, were kind of colleagues
 Well, it's been referred to that we were called consultant pilots, test pilots for National Aeronautics Work for Grumman.
 
 [00:45:57] Richard C. Hoagland:  
-And he accumulated something like three thousand hours. One of the neat things was I finally got a chance to see some of his old pictures of him in the spacesuits and in the simulators and in the zero gravity aircraft and hanging upside down in the wires testing the MMU, which was the man maneuvering unit. I got to see a Ken Johnston that's a little different than the Ken that I know now. All of it was going on when he was doing his thing with the space program and with Apollo and NASA, and I was doing my thing with Walter Cronkite and CBS. and what when we came together literally was 30 years after all this had gone down. Ken and I did not meet until about a year ago. In fact, it would be a year ago, this past March, when he came to a presentation I had done at the Seattle Center in in Seattle, and of course that's where he works now at Boeing, which is Seattle, and basically wanted to have me sign a book.
+And he accumulated something like three thousand hours. One of the neat things was I finally got a chance to see some of his old pictures of him in the spacesuits and in the simulators and in the zero gravity aircraft and hanging upside down in the wires testing the MMU, which was the man maneuvering unit. I got to see a Ken Johnston that's a little different than the Ken that I know now. All of it was going on when he was doing his thing with the space program and with Apollo and NASA, and I was doing my thing with Walter Cronkite and CBS. and where we came together literally was 30 years after all this had gone down. Ken and I did not meet until about a year ago. In fact, it would be a year ago, this past March, when he came to a presentation I had done at the Seattle Center in in Seattle, and of course that's where he works now at Boeing, which is Seattle, and basically wanted to have me sign a book.
 
 And Ken, you can pick it up if you would.
 
@@ -403,13 +403,13 @@ All right, you headed the data and photo control department for a period of time
 Well, I it's interesting. Back in those days, when when NASA would complete a mission, they would have a lot of extra copies of pictures made and make them available to the rank and file people working out at the Johnson Space Center.
 
 [00:48:47] Ken Johnston:  
-Huh. In my capacity, I would have to have four complete sets of all the pictures, orbital pictures as well as lunar surface pictures. And needless, at one point in time, I was told to destroy all of them, just give them, and just keep one set and what they would keep as a master set. And I just couldn't see doing that.
+Huh. In my capacity, I would have to have four complete sets of all the pictures, orbital pictures as well as lunar surface pictures. And needless to say, at one point in time, I was told to destroy all of them, just give them, and just keep one set and what they would keep as a master set. And I just couldn't see doing that.
 
 [00:49:07] Art Bell:  
 Why would they? Excuse me, Ken. Why would they tell you to destroy them?
 
 [00:49:11] Ken Johnston:  
-Well, it didn't seem totally well. It did seem kind of strange at the time. I wouldn't done what I did. That had followed about a month or two after a particular situation had come up where I had been out to show the 60 millimeters frequent camera film of of the Apollo 14 mission,
+Well, it didn't seem totally well. It did seem kind of strange to me at the time. I wouldn't done what I did. That had followed about a month or two after a particular situation had come up where I had been out to show the 60 millimeters frequent camera film of of the Apollo 14 mission,
 
 [00:49:31] Art Bell:  
 Right?
@@ -427,7 +427,7 @@ Let me interrupt for a second. Yeah. Before I went with Cronkite, before I becam
 Legacy. That's unbelievable.
 
 [00:52:39] Ken Johnston:  
-I was I was dumbfounded. I was stunned. We were looking at many moments there half a black film set that were taken like you know the would then second generation made copies made directly off the original. And but I did want to take one complete set. I told my manager Bud Laskala of Brown & Root-Northrop that I think you think they'd mind if I were to give donate a set of these to my alma mater Oklahoma City University.
+I was I was dumbfounded. I was stunned. We were looking at many moments there half a black film set that were taken like you know the would then second generation made copies made directly off the original. And but I did wind up taking one complete set. I told my manager Bud Laskala of Brown & Root-Northrop that I think you think they'd mind if I were to give donate a set of these to my alma mater Oklahoma City University.
 
 [00:53:05] Art Bell:  
 Ken, can I ask you to get right into that phone and speak up for us?
@@ -657,7 +657,7 @@ Well, I'm not saying they don't exist. I'm saying that you don't predicate an en
 All right, hold it right there, and we'll be right back to you. We're going to take a break here at the top of the hour. My guests are Richard C. Hoagland in Manhattan and Ken Johnston in the Seattle area. I'm Art Bell, and this is the CBC Radio Network.
 
 [01:17:00] Richard C. Hoagland:  
-That that matter of the third, I asked him to basically put down in a succinct form, four-page paper, why this incredible coincidence of Apollo Eleven landing in homage to Osiris and Isis could not and can never have been simply a happy coincidence, an accident, which he did, with great references and great detail. What we then went on to find, and what we laid out at the Cape last Sunday night, was, you know, example after example after example, going from the original Apollo Eight circumlunar mission in December of 1968, the so-called Christmas mission, where I first joined Cronkite, to Apollo Ten, which was the precursor mission, the one that given us some of this remarkable photography over the Sino-Soviet, we've talked about on your show many many times, sure, and I showed it at Ohio State, through Apollo Eleven, of course, Apollo 12, the landing south of the crater Copernicus. Apollo 13, which was launched at 13:13, and whose accident took place on the 13th, which was code named Aquarius and Odyssey. That was the the call signs for the spacecraft, and whose patch signified a flying horse or three flying horses, Pegasus. Which, if you know your mythology, is really a code for Horus, the four Horus, the four sons of Horus, which of course are connected. Horus was the son of Osiris and Isis, i.e. Orion, and when Apollo 13 was originally designed to go to the moon, Horus, i.e. Pegasus, was located precisely on the lunar horizon of its projected landing site at the time it was supposed to land before the accident. And then Apollo 14, which had Leo precisely on the horizon, which of course is the Sphinx in Egypt at the base of the pyramid, and then Apollo 15, and 16, and 17, Apollo 16, for instance, whose lunar module was called Orion. Did you know that, Art?
+That that matter of the third, I asked him to basically put down in a succinct form, four-page paper, why this incredible coincidence of Apollo Eleven landing in homage to Osiris and Isis could not and can never have been simply a happy coincidence, an accident, which he did, with great references and great detail. What we then went on to find, and what we laid out at the Cape last Sunday night, was, you know, example after example after example, going from the original Apollo Eight circumlunar mission in December of 1968, the so-called Christmas mission, where I first joined Cronkite, to Apollo Ten, which was the precursor mission, the one that given us some of this remarkable photography over Sinus Medii that we've talked about on your show many many times, sure, and I showed it at Ohio State, through Apollo Eleven, of course, Apollo 12, the landing south of the crater Copernicus. Apollo 13, which was launched at 13:13, and whose accident took place on the 13th, which was code named Aquarius and Odyssey. That was the the call signs for the spacecraft, and whose patch signified a flying horse or three flying horses, Pegasus. Which, if you know your mythology, is really a code for Horus, the four Horus, the four sons of Horus, which of course are connected. Horus was the son of Osiris and Isis, i.e. Orion, and when Apollo 13 was originally designed to go to the moon, Horus, i.e. Pegasus, was located precisely on the lunar horizon of its projected landing site at the time it was supposed to land before the accident. And then Apollo 14, which had Leo precisely on the horizon, which of course is the Sphinx in Egypt at the base of the pyramid, and then Apollo 15, and 16, and 17, Apollo 16, for instance, whose lunar module was called Orion. Did you know that, Art?
 
 [01:19:23] Richard C. Hoagland:  
 Ah,
@@ -696,7 +696,7 @@ Aha.
 And it looks as if, and that's what Ken provided as provided and will do across the break, the evidence that some of the people involved in planning this incredible Apollo a tableau and not telling us seem to be in fact members of the brotherhood of masons.
 
 [01:25:37] Art Bell:  
-The masons. All right, hold it right there, gentlemen. Also, if anybody saw the CNN piece that aired about twelve o five central time on Richard C. Hoagland, I would appreciate it. Facts outlining exactly what they said. My fax number is seven o two seven two seven eight four nine nine. We'll be right back with the brotherhood.
+The masons. All right, hold it right there, gentlemen. Also, if anybody saw the CNN piece that aired about twelve o five central time on Richard C. Hoagland, I would appreciate a fax outlining exactly what they said. My fax number is seven o two seven two seven eight four nine nine. We'll be right back with the brotherhood.
 
 [01:26:03] Richard C. Hoagland:  
 We have made a stunning major political breakthrough. Is that we now can discuss things that are not interpretive. They don't require a scientific discipline. they don't require the ability to see structures on the moon or on Mars.
@@ -776,7 +776,7 @@ Isn't this interesting? It is interesting. Listen, Richard, we're near the top o
 You've got any wrap-up thoughts, Ken?
 
 [01:34:33] Ken Johnston:  
-Well, only to say is that I said in the beginning that the Masons have always worked to enlighten mankind and to hang on to information. And as Richard was pointing out, that we really convinced believe that that Kennedy's plan was to get this information, either some of it from the moon and certainly eventually what we're going to see around the Giza Plateau, and it would be made public. Now we think they got thwarted. Although I'm now able to believe that I think we've taken it back over again. Then the good guys are in charge again. Let's hope so.
+Well, only to say is that I said in the beginning that the Masons have always worked to enlighten mankind and to hang on to information. And as Richard was pointing out, that we really convinced believe that that Kennedy's plan was to get this information, either some of it from the moon and certainly eventually what we're going to see around the Giza Plateau, and it would be made public. Now we think they got thwarted. Although I'm now of the belief that I think we've taken it back over again. Then the good guys are in charge again. Let's hope so.
 
 [01:35:05] Art Bell:  
 All right, let's hope so. Ken, thank you, my friend, and get some sleep.
@@ -1078,7 +1078,7 @@ No.
 Okay.
 
 [01:53:42] Richard C. Hoagland:  
-Because most masons don't know we've already figured out.
+Because most masons don't know what we've already figured out.
 
 [01:53:46] Art Bell:  
 Okay.
@@ -1099,7 +1099,7 @@ Durham, North Carolina.
 Durham, California.
 
 [01:54:02] Art Bell:  
-Oh, California. I'm sorry. What? The Rockies? I don't know that. All right, go ahead.
+Oh, California. I'm sorry. West of the Rockies. I don't know that. All right, go ahead.
 
 [01:54:05] Caller 6 (Evelyn):  
 Okay. Well, I I had two two points to make. The first one was I I haven't gone to church lately because I'm bothered by the doctrine of the churches. But I used to be pretty fundamental, go three times a week and all. But you know, there's a verse in John that says, "Other sheep have I which are not of this flock." That very well could mean aliens. My other point was everyone keeps talking about evolution and the seven-day theory. But but in Peter we read that to the Lord a thousand years. All

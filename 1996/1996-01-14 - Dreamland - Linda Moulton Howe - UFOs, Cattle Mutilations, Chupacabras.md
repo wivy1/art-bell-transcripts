@@ -5,7 +5,7 @@
 **Topics:** UFOs, Cattle Mutilations, Chupacabras  
 
 [00:00:00] Linda Moulton Howe:  
-Who are you? Know Professor Marsden feels strongly that it still is. I think Professor Steel in Australia does, and to some extent, it hardly matters because it's going to be coming in a year and passing through this part of the solar system anyway, and then it's going to be gone for a long time. But in terms of orbital calculations, they have a-they're still debating it all. So that's the most I know up to date.
+Who argue no. Professor Marsden feels strongly that it still is. I think Professor Steel in Australia does, and to some extent, it hardly matters because it's going to be coming in a year and passing through this part of the solar system anyway, and then it's going to be gone for a long time. But in terms of orbital calculations, they have a-they're still debating it all. So that's the most I know up to date.
 
 [00:00:33] Art Bell:  
 Well, what bothers me is I think the earlier facts are hit it on the head. They come with what they say is a firm figure, and then that changes significantly, and they say this is the new firm figure.
@@ -38,7 +38,7 @@ Interesting question.
 Yeah, that is a very good question, and the only thing that really comes to mind are throughout the centuries there have been these constant reports of things like the strange all-black dogs or all-black cats that people have seen either seemingly disappear in thin air or have been associated where there have been a lot of strange animal deaths. These mysterious animals, are they something from another dimension? Are they associated with the UFO phenomenon? There seems to be some eyewitness links on the Bigfoot, for example, that the Bigfoot creature has been seen actually right next to silver discs with blonde-haired humanoids. There are several accounts like that, seemingly linking the Bigfoot to this UFO phenomenon in a very physical way. And the Bigfoot has also been very commonly described in the 1970s, especially in pastures and in fields where mutilated animals were found. It doesn't mean that somebody saw a Bigfoot mutilate animals. It means there's been an association, and in some of the abduction literature, people caught up in the abduction syndrome have said that they have the impression that the Bigfoot primate-type of creature that disappears in flashes of light is some kind of a biological android, like a robot, but certainly all biological that is doing work on this planet for something else of an advanced intelligence.
 
 [00:03:23] Art Bell:  
-Well, I hope you will follow up on the Bigfoot samples, and the reason I say that, Linda, is because a lot of times we get these very exciting reports about a sample or a photograph that is undeniable or some or another, and then then you never hear anything else about it. It drives me crazy.
+Well, I hope you will follow up on the Bigfoot samples, and the reason I say that, Linda, is because a lot of times we get these very exciting reports about a sample or a photograph that is undeniable or something or another, and then then you never hear anything else about it. It drives me crazy.
 
 [00:03:40] Linda Moulton Howe:  
 Right. It's hard to keep up with everything.
@@ -110,7 +110,7 @@ He's he's an associate of yours, right?
 Yes.
 
 [00:09:14] Caller 3 (Dan):  
-Yeah, I was talking to him this morning, and I wanted to ask you a question because you didn't really give me an answer. I wanted to know if do you think Howard Stern's *Miss America* book should be translated into Spanish or would it lose its cultural impact? I'm sort of a linguist.
+Yeah, I was talking to him this morning, and I wanted to ask you a question because you didn't want to give me an answer. I wanted to know if do you think Howard Stern's *Miss America* book should be translated into Spanish or would it lose its cultural impact? I'm sort of a linguist.
 
 [00:09:27] Art Bell:  
 Oh no, I think Chinese, sir. Thank you. First-time caller line, you're on the air with Linda Moulton Howe.

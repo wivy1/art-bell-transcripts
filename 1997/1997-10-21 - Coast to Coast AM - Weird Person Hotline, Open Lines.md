@@ -3376,7 +3376,13 @@ Well, it's very unusual. Most of the time, when they do that kind of a test, the
 Well, it depends. Now, some sometimes it is an automated deal, and it just runs when it is told to run.
 
 [02:43:17] Caller 29 (Dan):  
-I see. Okay. I was going to ask you while you were in the pyramid, did you have any unusual sensations or expanded consciousness while you were inside? Yes. Would you mind that?
+I see. Okay. I was going to ask you while you were in the pyramid, did you have any unusual sensations or expanded consciousness while you were inside?
+
+[02:43:28] Art Bell:  
+Yes.
+
+[02:43:30] Caller 29 (Dan):  
+Would you mind that?
 
 [02:43:33] Art Bell:  
 No, I will. Sure, I'll talk to you about it. All right. Please listen on the air there near our nation's capital. Yes, the answer is yes. And it occurred when I laid in the sarcophagus. There is actually a photograph of me laying in there. And let's see. How do I describe to you what I felt? I spoke words when I was lying in the sarcophagus, and there was a resonance that I did not just hear, but I felt in every part of my being. I'm going to describe this the best way I can. I guess I've been waiting for somebody to ask that question. In every bone, in every fiber of my being, I felt a resonance occurring as I simply spoke. I heard the resonance, but more than hearing it, I felt it. Now I don't know if this properly describes it, and I really, I just can't put the right words together to exactly describe to you what I felt, a deep, all-consuming resonance that I could feel in every fiber of my being, and that's the only way I can think of to describe it. And I have never in my life felt anything like that before. Now, it didn't lead to any out-of-body anything. However, given, for example, an entire night to go up there in the dark with nobody else present, and to be able to lie in that sarcophagus, I can imagine that much more would occur. So I've done the best I can. That's what I felt. It didn't take me to any strange place. I didn't have an out-of-body experience or anything like that. But I did absolutely feel a resonance that was everywhere. And that's insufficient. I'm sorry, I can't do better than that. But that's the best answer I can give. First time caller line, you're on the air. Hi.
