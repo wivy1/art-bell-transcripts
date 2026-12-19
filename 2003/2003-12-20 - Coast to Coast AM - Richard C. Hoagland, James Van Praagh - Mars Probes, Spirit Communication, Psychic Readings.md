@@ -2504,7 +2504,13 @@ Art, did you say east?
 Ah, yes.
 
 [02:36:12] Caller 9 (Marnie):  
-Hi, James. Hi. Good to have you back. Thank you. Good to hear from you, James. My name is Marnie, and I'm calling from Kansas. And this is such a private thing. I've never really talked about this to anyone, but I've had three very important dreams in my life. I'm 49 years old.
+Hi, James. Hi. Good to have you back.
+
+[02:36:14] Art Bell:  
+Thank you.
+
+[02:36:15] Caller 9 (Marnie):  
+Good to hear from you, James. My name is Marnie, and I'm calling from Kansas. And this is such a private thing. I've never really talked about this to anyone, but I've had three very important dreams in my life. I'm 49 years old.
 
 [02:36:33] Art Bell:  
 Marnie, you're going to have to really speak up for us.
