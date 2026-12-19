@@ -393,7 +393,7 @@ And
 John Wayne invited him, recommended him as the actor. And I don't know whether James Arness had done any acting to that point, but that was close to the beginning of his very very successful acting.
 
 [00:25:51] Art Bell:  
-Well, for those who didn't see the thing, that's exactly what they had. They had this big ring in the ice, and they began to dig down. And I don't want to ruin the movie for anybody who hasn't seen it, but that was a big ring in the ice, and you could see the scientists all standing around, and it went from there. Okay, Peter, a lot to get in. What else? What else have you in your basket?
+Well, for those who didn't see the thing, that's exactly what they had. They had this big ring in the ice, and they began to dig down. And I don't want to ruin the movie for anybody who hasn't seen it, but that was a big ring in the ice, and you could see the scientists all standing around it, and it went from there. Okay, Peter, a lot to get in. What else? What else have you in your basket?
 
 [00:26:12] Peter Davenport:  
 Well, what I would like to do, I see our time is running out here very quickly.
@@ -618,7 +618,7 @@ Well, I could start with accidents that aren't really accidents that have been h
 Sure.
 
 [00:43:57] Kathleen A. Keating:  
-And I guess because people need to know, and certainly because of Father's death, it's time to let some of the details out of what is going to happen on the next level. And what I mean by that is this is the time some of those facts should be released, specifics that we're going to experience, and why we can't escape what's coming.
+And I guess because people need to know, and certainly because of Father's death, it's time to let some of the details out of what is going to happen on the next level. And what I mean by that is this is the time that some of those facts should be released, specifics that we're going to experience, and why we can't escape what's coming.
 
 [00:44:24] Art Bell:  
 Do you think, really thinking about this before you go into any detail, do you really think this is wise to do?
@@ -1416,7 +1416,7 @@ They are trying to force the Holy Father out, either through retirement because 
 Yeah.
 
 [01:26:08] Kathleen A. Keating:  
-But the man is so strong underneath. He is fighting the undercurrent in Rome. But what's going that he knows he has to go into exile. He knows the prophecy has to be fulfilled, but he is trying to give everybody a little longer to get to thinking about God a little more. I don't know if it's ever going to happen. Father Martin really had his doubts about whether the world was going to turn back to God in time.
+But the man is so strong underneath. He is fighting the undercurrent in Rome. But what's going to happen is that he knows he has to go into exile. He knows the prophecy has to be fulfilled, but he is trying to give everybody a little longer to get to thinking about God a little more. I don't know if it's ever going to happen. Father Martin really had his doubts about whether the world was going to turn back to God in time.
 
 [01:26:39] Art Bell:  
 For the Pope, how would this happen? I mean, how could this happen? It's almost unimaginable. The entire structure.

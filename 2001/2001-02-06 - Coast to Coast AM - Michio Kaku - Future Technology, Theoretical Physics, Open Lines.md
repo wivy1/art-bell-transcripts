@@ -404,7 +404,7 @@ I have, I have high-speed internet from satellite, two-way from satellite, huh. 
 Right, right.
 
 [00:31:48] Art Bell:  
-So, well, yeah, thank you very much for the call. That's right. I that that was a nervous time for me. I had this big box in the other room, you know, and it's high-speed internet, two-way from the satellite, done through the dish company, and I was really hot to get it on. It's really a lot of fun. They're still working the bugs out of it, but it does work. You get high-speed internet, both transmitted up to and transmitted back from the satellite-that's the big difference. We've always had a sort of a one-way deal before, but now you can actually transmit up to a satellite. I'm doing that. They're ironing the bugs out of it, but it's pretty cool. On the international line, you're on the air. Where did I get rid of this echo? Now you're on the air. Hello there.
+So, well, yeah, thank you very much for the call. That's right. I that that was a nervous time for me. I had this big box in the other room, you know, and it's high-speed internet, two-way from the satellite, done through the dish company, and I was really hot to get it on. It's really a lot of fun. They're still working the bugs out of it, but it does work. You get high-speed internet, both transmitted up to and transmitted back from the satellite-that's the big difference. We've always had a sort of a one-way deal before, but now you can actually transmit up to a satellite. And I'm doing that now. They're ironing the bugs out of it, but it's pretty cool. On the international line, you're on the air. Where did I get rid of this echo? Now you're on the air. Hello there.
 
 [00:32:33] Caller 6:  
 Hi, Art. Hello. Greetings from down under.
@@ -650,7 +650,7 @@ Thank you. Before we even begin, there is something new or old or something diff
 That's right. I have a new website set up by my friend Michael Phillips. It's `www.mkaku.org`. That's M-K-A-K-U dot org. So it's a new website. It's revised every few months, and I think it's a fantastic website designed by my friend Michael Phillips. It's M-K-A-K-U dot org.
 
 [00:46:21] Art Bell:  
-All right, wonderful. My webmaster is putting up a link then as we speak. All right. Well, gosh, where even to begin, Doctor? What makes somebody like yourself even want to be a physicist? I mean, if you go back, a lot of parents will probably want to hear this. If you go back to your early life, what was it that sent you in the direction that you went?
+All right, wonderful. My webmaster is putting up a link then as we speak. All right. Well, gosh, where are you even to begin, Doctor? What makes somebody like yourself even want to be a physicist? I mean, if you go back, a lot of parents will probably want to hear this. If you go back to your early life, what was it that sent you in the direction that you went?
 
 [00:46:44] Michio Kaku:  
 Well, you know, I think when a kid is about 10, 11, 12, before they hit 13, that's when they're ripe to really have their eyes open to the wonders of physics and cosmology and science. By the time they hit 13, 14, puberty kicks in. The hormones kick in, right?
@@ -1769,7 +1769,7 @@ Well, science simply observes, and it's up to the people and politicians to do s
 Oh, that's exactly what she was saying. Scientists may be the canaries, but sometimes they also might be the dynamite in the hole.
 
 [02:23:40] Michio Kaku:  
-Ah, yeah, possibly. However, we as citizens now, we as citizens have to take responsibility of doing something about it, of translating these warnings into legislation. And unfortunately, that's not happening. The politicians just want to get elected every two years. They see their paycheck. They see who votes for them, and unfortunately, people will consider voting for a politician that takes care of their sewer system before a politician that takes care of the breakup of the North Pole and the South Pole. So I think that the narrowness is going to take many many years, but we don't have that many more years left.
+Ah, yeah, possibly. However, we as citizens now, we as citizens have to take the responsibility of doing something about it, of translating these warnings into legislation. And unfortunately, that's not happening. The politicians just want to get elected every two years. They see their paycheck. They see who votes for them, and unfortunately, people will consider voting for a politician that takes care of their sewer system before a politician that takes care of the breakup of the North Pole and the South Pole. So I think that the narrowness is going to take many many years, but we don't have that many more years left.
 
 [02:24:19] Art Bell:  
 Well, we don't deal so much with things on a global scale, do we? In other words, we have the UN, but it's not particularly effective, nor does it direct politically where the monies are spent and what's done. So there's nothing really being done on a global scale, is there yet?

@@ -59,7 +59,7 @@ All right, we've got a link on our site right by Richard C. Hoagland's name. You
 Who mourns for Apollo?
 
 [00:04:52] Art Bell:  
-And it's point by point.
+And it's a point by point.
 
 [00:04:53] Richard C. Hoagland:  
 A point by point. We missed a couple things, like the crosshatches on the photographs. We didn't get in, but we, Mike Bara and I, were working you know the last several days, knowing this was coming. We wanted to get something very substantive up, and we're going to do a series of articles in the next few days.
@@ -548,7 +548,7 @@ Well, this is again incredibly controversial, and I've seen studies where they a
 Yes,
 
 [00:26:14] Richard C. Hoagland:  
-There was another astronaut who died of cancer, and I just remember when I went to get a cup of coffee during the break, and that was Alan Shepard. So you've got twelve guys actually go down to the lunar surface. Two of those guys, you know, of the eighteen that went into lunar orbit.
+There was another astronaut who died of cancer, and I just remember when I went to get a cup of coffee during the break, and that was Alan Shepard. So you've got twelve guys that actually go down to the lunar surface. Two of those guys, you know, of the eighteen that went into lunar orbit.
 
 [00:26:29] Art Bell:  
 But Richard, the show- I hear you, I hear you. But the show made exactly the opposite point, saying that there were no overt problems at all.
@@ -2035,7 +2035,7 @@ David. David. In South Dakota.
 Okay.
 
 [02:16:48] Caller 3 (David):  
-I was wondering, within the parameters of the device, where you're finding trouble on the low end of digression. Have y'all tried any pulse alternative to try to stabilize? And I'm wondering if within the usage of the device, at some point in future, would be I mean maybe this is theoretical, I don't know, but would be any type of a device being able to put it one location and one or the other to use in the transportation.
+I was wondering, within the parameters of the device, where you're finding trouble on the low end of digression. Have y'all tried any pulse alternative to try to stabilize? And I'm wondering if within the usage of the device, at some point in the future, would it be, I mean maybe this is theoretical, I don't know, but would be any type of a device being able to put it one location and one or the other to use in the transportation.
 
 [02:17:18] Art Bell:  
 Okay, well let's that's enough. Let's hold it right there. A pulse to stabilize. Does that make any sense?

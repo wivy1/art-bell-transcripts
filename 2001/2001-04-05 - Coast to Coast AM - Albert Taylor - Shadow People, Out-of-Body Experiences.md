@@ -333,7 +333,7 @@ I'd fly away.
 Oh, absolutely out of here. Yes, so that had to be part of what you were thinking about in a way.
 
 [00:22:47] Albert Taylor:  
-Definitely, definitely. I didn't know. I mean, I can tell you this. First thing I did jump to the conclusion I first jumped to was that it was negative. Was not a positive thing. Was something that was a bad thing. And then growing up in Catholicism, a lot of people would say if it's not of God, it's of the devil. So I had all of these things in my head to try to decipher and figure out what was happening, and none of them were positive. So of course, it frightened me terribly.
+Definitely, definitely. I didn't know. I mean, I can tell you this. First thing I did jump to the conclusion I first jumped to was that it was negative. It was not a positive thing. Was something that was a bad thing. And then growing up in Catholicism, a lot of people would say if it's not of God, it's of the devil. So I had all of these things in my head to try to decipher and figure out what was happening, and none of them were positive. So of course, it frightened me terribly.
 
 [00:23:20] Art Bell:  
 You have hence and since learned not only to deal with the fear that comes with that moment of being paralyzed, but going beyond it, which is a real key, and then actually leaving your body. Right.
@@ -1824,7 +1824,7 @@ All right.
 I just wanted you to know that this line is working fine from here.
 
 [01:48:19] Art Bell:  
-From England, yeah, it seems to be working from England, but we're having real hard time with it from a lot of other places because I keep getting these emails from Scandinavia, a lot of Asia. People can't get through, and so we're trying to figure out how they can get through.
+From England, yeah, it seems to be working from England, but we're having a real hard time with it from a lot of other places because I keep getting these emails from Scandinavia, a lot of Asia. People can't get through, and so we're trying to figure out how they can get through.
 
 [01:48:34] Caller 9:  
 I see. Well, I do have a question for your guest.
@@ -2133,7 +2133,7 @@ I've got a couple of questions that I wanted to ask, and I'm going to try to spe
 Mm-hmm.
 
 [02:02:01] Caller 13 (Kelly):  
-And they actually will sometimes mention to me first, or I'll mention to them, you know, a specific place that we remember being in, and often it seems like we've actually traveled rather than having it been some kind of like a mental experience or dream experience, and so that's kind of like when I first started realizing that there was some sort of somewhat physical reality to what was happening, rather than it being like all in my mind.
+And they actually will sometimes mention to me first, or I'll mention to them, you know, a specific place that we remember being in, and often it seems like we've actually traveled rather than having it there in some kind of like a mental experience or dream experience, and so that's kind of like when I first started realizing that there was some sort of somewhat physical reality to what was happening, rather than it being like all in my mind.
 
 [02:02:28] Albert Taylor:  
 So you have the experience, and then after you come back, you see the personal and the physical, and they can remember the experience also.
