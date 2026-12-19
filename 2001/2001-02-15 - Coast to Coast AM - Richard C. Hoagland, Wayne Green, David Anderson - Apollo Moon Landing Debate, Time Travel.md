@@ -2272,7 +2272,13 @@ We still don't understand why everything happens there. All right, it does.
 East of the Rockies, you're on the air with Dr. David Anderson. Hello.
 
 [02:32:50] Caller 7:  
-Yeah. Good morning. Good morning. I have done a lot of research on the internet, and I think I may have an understanding of how gravity works. And I wonder if this may have some relation to an understanding time, my understanding basically assumes that the fabric of space and time, the ether, does exist. That the force of this ether or zero point energy is stretching the fabric of space and time equally in all directions, except when it is in the presence of matter. This is so because matter attracts the zero point energy in towards itself, sustaining itself. And in this manner, the fabric of space and time is significantly distorted around a massive object. In a massive body system like the Earth and Moon, there is less zero point energy pressure in between them. Basically, I believe that gravity is a large scale Casimir effect. If this is so, Dr. Anderson, I would like to know what you think about this explanation of gravity, and if you think that this flow rate of time, or that the flow rate of time, could be related to zero point energy.
+Yeah. Good morning.
+
+[02:32:50] Art Bell:  
+Good morning.
+
+[02:32:51] Caller 7:  
+I have done a lot of research on the internet, and I think I may have an understanding of how gravity works. And I wonder if this may have some relation to an understanding time, my understanding basically assumes that the fabric of space and time, the ether, does exist. That the force of this ether or zero point energy is stretching the fabric of space and time equally in all directions, except when it is in the presence of matter. This is so because matter attracts the zero point energy in towards itself, sustaining itself. And in this manner, the fabric of space and time is significantly distorted around a massive object. In a massive body system like the Earth and Moon, there is less zero point energy pressure in between them. Basically, I believe that gravity is a large scale Casimir effect. If this is so, Dr. Anderson, I would like to know what you think about this explanation of gravity, and if you think that this flow rate of time, or that the flow rate of time, could be related to zero point energy.
 
 [02:33:45] David Anderson:  
 Okay. There's probably three responses in there. The first one does a mass in space distort space and time. Absolutely yes. I mean, that's I accept that. That's that would be part of classical physics. Absolutely yes. Does the second half of that with regards to zero point energy? I mean, obviously, I'm a little bit familiar with some of it, but I am not I'm not an expert on Nikola Tesla's work in that area or other people's work in that area. It's even sad because I'm sitting here on Long Island where many of Tesla's facilities were, but I'm not familiar with that. There are many similarities with regards to the mass distorting space and time around a mass in space, absolutely yes, I agree with the other ones. I'm probably not qualified to answer.
@@ -2290,7 +2296,13 @@ Well, actually, it's you know it's a good question. But remember, we're talking 
 Yeah, Art. Yeah. Can I throw in a philosophical comment here? Yeah, I think it's appropriate. In thinking about the idea of parallel universes and time travel and a lot of the other stuff you see on your show, it makes me wonder if we and all of the created universe is nothing but a complicated and intricate computer program slash hologram that exists inside the mind of God.
 
 [02:36:32] Art Bell:  
-Oh, let's just use the word matrix and everything. Matrix. All right. Like that word. All right. Thank you very much. I don't know. Maybe we'll all find out shockingly one day. West of the Rockies, You're on the air with Dr. David Anderson. Hello.
+Oh, let's just use the word matrix in there.
+
+[02:36:34] Caller 7:  
+Matrix.
+
+[02:36:35] Art Bell:  
+All right. I like that word. All right. Thank you very much. I don't know. Maybe we'll all find out shockingly one day. West of the Rockies, You're on the air with Dr. David Anderson. Hello.
 
 [02:36:46] Caller 8:  
 Hello.
