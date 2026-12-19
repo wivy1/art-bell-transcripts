@@ -701,7 +701,13 @@ Yes, you. Yes, you have.
 Fabulous. I'm a fairly new listener to your program, and welcome. You know, better late than never, late bloomer. But this program that Doctor-I heard the majority of Doctor Steven Greer's program, and you know, I agree. I mean, this is far too important to ignore. And you know, we're at a point in history, a pivotal point, I believe. You know, the classic, you know, crux of crisis and opportunity with technology.
 
 [01:31:51] Art Bell:  
-Then you heard Rhiannon, who worked-you know, she works for a Congressperson.
+Then you heard Rhiannon, who worked with the project.
+
+[01:31:54] Caller 2:  
+I heard Rhiannon.
+
+[01:31:55] Art Bell:  
+You know, she works for a Congressperson.
 
 [01:31:56] Caller 2:  
 Exactly, and

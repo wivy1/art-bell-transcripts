@@ -1313,7 +1313,7 @@ Absolutely.
 Okay, well then here they come. Wildcard line, Bill in Long Island, New York. You're on with Seth.
 
 [01:58:45] Caller 10 (Bill):  
-Oh yes, sir. You seem to ignore some very credible people have spoken out, such as the Apollo 14 astronaut Edgar Mitchell, who was quoted in the St. Petersburg Times, which is published in Florida. He said that there were a few insiders who know the truth and are studying the bodies that have been discovered. He also said that there was a cabal of insiders. They stop briefing presidents about extraterrestrials after President Kennedy, and we had Gordon Cooper who went before the UN and mentioned about the hazards that were presented to ships from UFOs coming out of the sea. In the book "Above Top Secret," right on the cover of that book, there's from a marine pilot who.
+Oh yes, sir. You seem to ignore some very credible people who have spoken out, such as the Apollo 14 astronaut Edgar Mitchell, who was quoted in the St. Petersburg Times, which is published in Florida. He said that there were a few insiders who know the truth and are studying the bodies that have been discovered. He also said that there was a cabal of insiders. They stop briefing presidents about extraterrestrials after President Kennedy, and we had Gordon Cooper who went before the UN and mentioned about the hazards that were presented to ships from UFOs coming out of the sea. In the book "Above Top Secret," right on the cover of that book, there's from a marine pilot who.
 
 [01:59:35] Art Bell:  
 All right. Well, you've already given us a lot. Pause there, and some of the astronauts have made some interesting statements, Seth. It's true.
@@ -1520,7 +1520,13 @@ So far, they say no. That any communication attempts have always failed, but nev
 Yeah. Well, you could maybe have faster than light communication if you had the time to set up a network. You see, if you ran the wires, if as it were, and you can't do that faster than the speed of light. But if you take that time to set up a communication network in the galaxy, then maybe you could have instantaneous communication.
 
 [02:16:23] Art Bell:  
-Maybe instantaneously, we've got to take a break. I'm Art Bell. This is Coast to Coast AM. Spooky action at a distance, any distance faster than the speed of light. Well, if that's what quantum is, then eventually it seems to me, and I'm just a lone human being who knows a little bit about radio, but I don't see how particle A can turn and have particle B turn at any distance faster than the speed of light without something saying turn. But I guess that's why it's spooky. I'll be right back. Just a curious question: If Seth, if we had something the size of Arecibo on the far side of the moon, shielded from all of this noise and mess, how much more of an opportunity would we have to possibly detect a signal?
+Maybe instantaneously, we've got to take a break. I'm Art Bell. This is Coast to Coast AM.
+
+[02:16:30] Art Bell:  
+Spooky action at a distance, any distance faster than the speed of light. Well, if that's what quantum is, then eventually it seems to me, and I'm just a lone human being who knows a little bit about radio, but I don't see how particle A can turn and have particle B turn at any distance faster than the speed of light without something saying turn. But I guess that's why it's spooky. I'll be right back.
+
+[02:17:02] Art Bell:  
+Just a curious question: If Seth, if we had something the size of Arecibo on the far side of the moon, shielded from all of this noise and mess, how much more of an opportunity would we have to possibly detect a signal?
 
 [02:17:17] Seth Shostak:  
 Well, I whole well whole parts of the radio dial would open up to you. Parts of the radio dial that are essentially impenetrable from Earth simply because of the interference. I mean, it's just like you know suddenly the whole radio spectrum is available for you to look at, and that includes those frequencies at the low end of the dial that we've not really been able to look at because of all the interference here on Earth. So, you know, to say, well, would that be what's required in order to find ET? I don't know, but it certainly would improve the search immeasurably. So, it would also allow you to speed things up because the interference really slows you down. You have to keep checking signals that come in. You know, is this really what you're looking for? Is it just more interference? And you know, so that that really slows you down.

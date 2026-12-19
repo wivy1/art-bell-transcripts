@@ -2125,7 +2125,7 @@ Okay, east of the Rockies, you're on the air with Albert Taylor. Good morning.
 Yes. Good morning, Albert. Good morning, Art.
 
 [02:02:57] Albert Taylor:  
-Morning.
+Good morning.
 
 [02:02:58] Art Bell:  
 Hi.

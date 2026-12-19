@@ -1323,7 +1323,7 @@ Okay, as a radio man, as electronics whiz, you understand that any electronic de
 Okay. I'm not quite clear on what you're saying.
 
 [01:16:09] Jan Newcombe Hodges:  
-Okay, then you need audio. You're going to need power supply. You're going to need all the various components that led up to a television.
+Okay, you're going to need audio. You're going to need power supply. You're going to need all the various components that led up to a television.
 
 [01:16:17] Art Bell:  
 Yes.

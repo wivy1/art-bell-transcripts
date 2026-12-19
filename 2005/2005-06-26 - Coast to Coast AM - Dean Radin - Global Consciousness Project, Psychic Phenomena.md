@@ -1277,7 +1277,7 @@ There are certain ways you can look and see directly into the fovea, but it's ve
 When you say holistic, you mean the connected aspect of everything.
 
 [01:23:42] Dean Radin:  
-Mm-hmm. Yeah, everything is connected. It sounds a little bit like a tautology, you know, arguments that involved that seem to be empty, like an empty argument because everything is everything, and yet that does seem to be what quantum mechanics, at least one interpretation of it, a number of theoretical physicists are beginning to propose the idea that everything really is connected to everything else.
+Mm-hmm. Yeah, everything is connected. It sounds a little bit like a tautology, you know, arguments that involved that seem to be empty. It's like an empty argument because everything is everything, and yet that does seem to be what quantum mechanics, at least one interpretation of it, a number of theoretical physicists are beginning to propose the idea that everything really is connected to everything else.
 
 [01:24:15] Art Bell:  
 It clearly seems to be the field that remote viewers work in. Have you looked carefully at remote viewing, skeptically at remote viewing, and what conclusions have you come to?
