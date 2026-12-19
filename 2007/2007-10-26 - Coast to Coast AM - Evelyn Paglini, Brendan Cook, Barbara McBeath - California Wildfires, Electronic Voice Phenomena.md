@@ -1343,7 +1343,13 @@ Yeah, eighteen
 Forty. It was part of the Deer Lodge, Montana was part of the Oregon Trail.
 
 [01:23:41] Art Bell:  
-All right, one more time. This is a really good one. And again, what you're going to hear is, "Help! I'm in here." That's the EVP. And then Barry says, "Anybody in here?" So he says that after the EVP. Listen carefully. So the answer before the question: How often does that occur?
+All right, one more time. This is a really good one. And again, what you're going to hear is, "Help! I'm in here." That's the EVP. And then Barry says, "Anybody in here?" So he says that after the EVP. Listen carefully.
+
+[01:24:04] Barry (recording):  
+Anybody in here?
+
+[01:24:13] Art Bell:  
+So the answer before the question: How often does that occur?
 
 [01:24:19] Brendan Cook:  
 Yeah, it's happened a few times. It's kind of odd. We've had people. Well, are they, you know, telepathic? Can they read your mind? And you know, I certainly couldn't answer that. But it has happened before. I would say, oh, four or five times.
