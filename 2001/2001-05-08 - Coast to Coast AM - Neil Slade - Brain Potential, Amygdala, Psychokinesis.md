@@ -2435,13 +2435,19 @@ Thank you very much.
 Probably the best yet, actually.
 
 [03:20:19] Neil Slade:  
-I'm happy to hear that. It's been a lot of fun.
+I'm happy to hear that.
 
 [03:20:22] Art Bell:  
-Thank you, thank you, and we will do it again.
+It's been a lot of fun. Thank you, thank you, and we will do it again.
 
 [03:20:24] Neil Slade:  
-All right, Art. Good night, my friend.
+All right, Art.
 
 [03:20:26] Art Bell:  
-Bye bye, bye bye. All right, that's Neil Slade, and now you know more about you than you did before. If you were listening, listen for the press in Washington D.C. Remember tomorrow morning, Doctor Stephen Greer, the National Press Club, nine o'clock in the morning. That's this morning, actually, at nine o'clock. Doctor Stephen Greer with some pretty impressive people. Fourth highest person at one point in the FAA, pilots, scientists, all saying some pretty incredible things, and what I would say to news editors across the country, but particularly in Washington D.C. is, you've got one hell of a story waiting for you at the press club. Be there. For now, I'm Art Bell from the High Desert. Tata.
+Good night, my friend.
+
+[03:20:26] Neil Slade:  
+Bye bye.
+
+[03:20:27] Art Bell:  
+Bye bye. All right, that's Neil Slade, and now you know more about you than you did before. If you were listening, listen for the press in Washington D.C. Remember tomorrow morning, Doctor Stephen Greer, the National Press Club, nine o'clock in the morning. That's this morning, actually, at nine o'clock. Doctor Stephen Greer with some pretty impressive people. Fourth highest person at one point in the FAA, pilots, scientists, all saying some pretty incredible things, and what I would say to news editors across the country, but particularly in Washington D.C. is, you've got one hell of a story waiting for you at the press club. Be there. For now, I'm Art Bell from the High Desert. Tata.
