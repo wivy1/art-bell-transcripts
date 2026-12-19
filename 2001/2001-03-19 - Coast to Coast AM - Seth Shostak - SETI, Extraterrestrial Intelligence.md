@@ -2490,7 +2490,13 @@ Yeah, but-
 Well, actually, isn't it true that in a sense you might miss if there were visitors really close, even within the atmosphere, you might miss them.
 
 [02:31:40] Seth Shostak:  
-Oh yeah, no, no, you probably would miss them. Oh, we definitely would miss them. I mean, we wouldn't miss them with this... We would definitely miss them with this kind of experiment. The kind of experiment we do wouldn't find anybody that nearby. I mean, if you know, it's sort of like anybody with an optical one of these big optical telescopes, like they have on the mountains there in Hawaii. You know, there might be a comet could come in and land on the side of the mountain. They would never see it necessarily.
+Oh yeah, no, no.
+
+[02:31:41] Art Bell:  
+You probably would miss them.
+
+[02:31:42] Seth Shostak:  
+Oh, we definitely would miss them. I mean, we wouldn't miss them with this... We would definitely miss them with this kind of experiment. The kind of experiment we do wouldn't find anybody that nearby. I mean, if you know, it's sort of like anybody with an optical one of these big optical telescopes, like they have on the mountains there in Hawaii. You know, there might be a comet could come in and land on the side of the mountain. They would never see it necessarily.
 
 [02:32:04] Art Bell:  
 Well, even if you look at your own home telescope, I've got a telescope here. You don't go out and look for meteors with a telescope.
