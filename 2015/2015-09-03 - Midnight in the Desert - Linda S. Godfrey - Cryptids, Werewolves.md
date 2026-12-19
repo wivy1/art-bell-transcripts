@@ -281,7 +281,7 @@ Right.
 So it's sort of all explaining the same thing.
 
 [00:40:09] Linda S. Godfrey:  
-That's how it seems to me. You know, it to me it seems a difference in terminology. And what they've said me is that they, these creatures, and they're usually speaking to me about the dog man and the wolf man, have been here longer than people, and they know how to get between the worlds. They have their own reasons for being here, and you'll find variations. You know, some believe they're evil, some believe they're benign, some believe that if you see one, it means someone's going to die. So there are different interpretations that way. But when it comes to the actual nature, in most cases, and I've talked to some pretty interesting people. I know one person who told me this was a woman who is not only has a doctorate in anthropology, but is also an elder in the Ho-Chunk tribe here in Wisconsin, which is notoriously closed-mouthed about revealing these sorts of things. But it's just so parallel to this idea of different dimensions that I think it's almost impossible not to make that comparison.
+That's how it seems to me. You know, it to me it seems a difference in terminology. And what they've said to me is that they, these creatures, and they're usually speaking to me about the dog man and the wolf man, have been here longer than people, and they know how to get between the worlds. They have their own reasons for being here, and you'll find variations. You know, some believe they're evil, some believe they're benign, some believe that if you see one, it means someone's going to die. So there are different interpretations that way. But when it comes to the actual nature, in most cases, and I've talked to some pretty interesting people. I know one person who told me this was a woman who is not only has a doctorate in anthropology, but is also an elder in the Ho-Chunk tribe here in Wisconsin, which is notoriously closed-mouthed about revealing these sorts of things. But it's just so parallel to this idea of different dimensions that I think it's almost impossible not to make that comparison.
 
 [00:41:14] Art Bell:  
 And so that is, if you had to make a guess, that's your best guess.
@@ -650,10 +650,10 @@ Very cool. Wow.
 Yeah, cool. I guess unless you happen to meet it. Let's go to some questions. Let's go to some questions.
 
 [01:17:57] Art Bell:  
-Ty on Skype. You're on the air with with Linda. Hi.
+Ty on Skype. You're on the air with with Linda.
 
-[01:18:03] Caller 1 (Ty):  
-Can you hear me?
+[01:18:01] Caller 1 (Ty):  
+Hi. Can you hear me?
 
 [01:18:04] Art Bell:  
 I do.
@@ -842,7 +842,7 @@ All right, hold on, Linda. What would you ask?
 Well, I would say that it's very common that when people spot a dog man, and they're looking at it from and it's moving quickly. Their first impression will often be that it's somebody with a hoodie or with a gray fur jacket or something like that on until they can get a better look at it.
 
 [01:31:00] Caller 4 (Abby):  
-That's exactly what it looked like, and it was really terrifying. It was running very fast, very fast. You know, like that's why I thought they couldn't even a person because…
+That's exactly what it looked like, and it was really terrifying. It was running very fast, very fast. You know, like that's why I thought that couldn't have been a person because…
 
 [01:31:11] Linda S. Godfrey:  
 That's something else that I hear. Yep, they for some reason I've got a whole chapter on this in my new book. There are a certain number of them that seem to be very attracted to cars. They'll run straight into them. They'll run alongside them. They'll run right behind them, and it's very unlike normal animals, other than like farm dogs, you know, that chase a car. But it seems like there's some other agenda, and it just terrifies people. And don't worry, you're not the only person. I've never had anybody really say that they just stopped when it was in the.
@@ -881,7 +881,7 @@ No blood, no hair. I checked for blood because I was afraid that I'd hurt somebo
 Obviously,
 
 [01:34:01] Caller 4 (Abby):  
-No blood at all. And the dent, there's a. You can see the dent. It's on the driver's side of the car because that's where it smacked into me. And you can definitely see the dent, but it wasn't a. Wasn't as big as I thought it was going to be. It was, you know, just as light. Well, it's a. It's a good indentation. You can see it, but it wasn't like serious damage to the car or anything. But you can see where it went.
+No blood at all. And the dent, there's a. You can see the dent. It's on the driver's side of the car because that's where it smacked into me. And you can definitely see the dent, but it wasn't a. Wasn't as big as I thought it was going to be. It was, you know, just a slight- well, it's a. It's a good indentation. You can see it, but it wasn't like serious damage to the car or anything. But you can see where it went.
 
 [01:34:27] Linda S. Godfrey:  
 I have had people send me a package of hair. I just have. I have a package of hair sitting right and a few feet away from me that I just haven't been able to get it identified anywhere. But it was taken off the bumper. It was taken off the bumper of a similar incident.
@@ -899,7 +899,10 @@ Hello, Kuzer from Arizona.
 Yes, sir.
 
 [01:35:02] Caller 5:  
-Okay, first time caller ever. Thank you.
+Okay, first time caller ever.
+
+[01:35:04] Art Bell:  
+Thank you.
 
 [01:35:05] Caller 5:  
 I was going to ask Linda, and I give her courage for speaking about this subject because not many people are upright, and people will think you're crazy. Oh, in Mexico these creatures are known as naguales, the dogmen. And the the last three months, I've been getting the oral stories from the family about their encounters with a naguales, whether it's my aunt or an uncle. How familiar are you with the Carlos Castaneda's works?
@@ -917,7 +920,7 @@ No, that one doesn't ring a bell. It's interesting.
 Are there legends in Spanish about humans that can become creatures?
 
 [01:36:39] Caller 5:  
-Oh yes, it's a it's something that's like like she said the tribes don't talk about it because it'll come to you. A lot of it is sorcery, they say, but a lot, like I said, I've had a lot of families. I've been interviewing family members about it. Some don't want to talk about it, or they'll tell me it, but they don't want to do it on camera. But I have had some stories on camera. Then telling about it in Spanish, and it goes pre prehistoric times.
+Oh yes, it's a it's something that's like like she said the tribes don't talk about it because it'll come to you. A lot of it is sorcery, they say, but a lot, like I said, I've had a lot of families. I've been interviewing family members about it. Some don't want to talk about it, or they'll tell me it, but they don't want to do it on camera. But I have had some stories on camera telling me about it in Spanish, and it goes pre prehistoric times.
 
 [01:37:10] Linda S. Godfrey:  
 So yeah, it's very very widespread. I know another. I think Central American name. I can't remember exactly which country, but it's known as the lobizón is another is another term, and it's quite widespread. All right, all over North and South America.
@@ -1250,7 +1253,7 @@ Thank you, my friend. All right, well there you have it, the Jersey Devil. I hav
 The Jersey Devil is-it's actually a really famous cryptid, although it's very hard to pin down exactly what it looks like, and it's kind of confusing because it's supposed to have started with this old legend dating back to 1735, where a woman had one too many children and cursed it, and it turned out to be a demon that ate family and ran into the woods. That's one version. There are different versions, and then it surfaced again, not until almost 200 years later, in 1909, went into Haddon Heights and 30 different New Jersey communities, and in Haddon Heights, all the passengers on a city trolley saw the creature at the same time. Policemen saw it. The fire departments were shooting it with water hoses, and it was said to look kind of like a kangaroo with wings, and it would fly up onto houses and leave footprints shaped like horses' hooves. So it was this really, really weird thing, and not so much doing destruction as well. Pets and farm animals would go missing. Basically, was what happened, and then it sort of went away again. Supposedly, it still shows up now and then. I know people from the area who study it at great depth, and they say there are still some sightings of it. But I don't know if the gentleman also wanted me to address the cat-like creatures because that is something that's much lesser known, but does happen, and I talked about that in the Real Wolfman book. I started getting reports, especially out of California, out of something that I call the Doberman lynx, because it seems to be, and especially seen around the canyons around L.A. for some reason, where it looks kind of like part bipedal lion combined with with these high ear tufts and some of the facial features that remind people more of like a Doberman, which is really strange, and I'm not sure what to make of it. I don't know if it's just some strange special dog breed that has cropped up there, but then you go into the southern states, and there's a very widespread legend of something called the wampus cat, which is something like again a mountain lion walking upright that has a blood-chilling yowl and and screams, and again goes back to a very ancient legend that may or may not be connected with modern day things.
 
 [02:03:23] Art Bell:  
-The only cat I ever saw, Linda, I drove for ten years between here and Las Vegas. One night coming down the mountain on the Vegas side, this thing walked across the street. It was a mountain lion, I'm sure of it, pretty sure of it. It was gigantic, and I'm telling you, Linda, it covered both lanes. You know, it was only two lane, one lane going each direction, and I slammed the I was doing seventy.
+The only cat I ever saw, Linda, I drove for ten years between here and Las Vegas. One night coming down the mountain on the Vegas side, this thing walked across the street. It was a mountain lion, I'm sure of it, pretty sure of it. It was gigantic, and I'm telling you, Linda, it covered both lanes. You know, it was only two lane, one lane going each direction, and I slammed the brakes. I was doing seventy.
 
 [02:03:49] Linda S. Godfrey:  
 Wow!
