@@ -116,7 +116,7 @@ Well, the other question you ask is, well, why are they doing why are they doing
 It's there in cattle mutilations.
 
 [00:18:48] David M. Jacobs:  
-It's there in cattle mutilations. It's and if that's related to the abduction phenomenon, then it's all part of the same package in some way that we don't understand. But the fact is, though, that that for abductees, this is a constant. And what I found in which is in The Threat is is the fact that that the hybridization program is far more complex and far more important than we had ever ever thought. In other words, when Budd Hopkins first discovered this back in 19- well, which he wrote up in his book Intruders, we were just astonished. I remember him calling me up maybe in 1983 or so and telling me that he'd had this case where this woman was presented with this odd little baby and the baby looked weird, sort of a cross between an alien and a human and I couldn't believe what I was hearing. It was just I've never anything like it.
+It's there in cattle mutilations. It's and if that's related to the abduction phenomenon, then it's all part of the same package in some way that we don't understand. But the fact is, though, that that for abductees, this is a constant. And what I found in which is in The Threat is is the fact that that the hybridization program is far more complex and far more important than we had ever ever thought. In other words, when Budd Hopkins first discovered this back in 19- well, which he wrote up in his book Intruders, we were just astonished. I remember him calling me up maybe in 1983 or so and telling me that he'd had this case where this woman was presented with this odd little baby and the baby looked weird, sort of a cross between an alien and a human and I couldn't believe what I was hearing. It was just I've never heard anything like it.
 
 [00:19:48] Art Bell:  
 Oh, I remember that. I remember that case as a matter of fact.
@@ -446,7 +446,7 @@ Right. That's. I think that's what this means. Now, once again, I'm extrapolatin
 Got it. So, what do we know about that? In other words, what do we think we know about their social?
 
 [00:55:04] David M. Jacobs:  
-Right. Well, we see hierarchy on board these objects. There are order givers and order takers. From what I can gather, the ones that are in charge are what people sometimes call insect like ones or insectoids or whatever.
+Right. Well, we see a hierarchy on board these objects. There are order givers and order takers. From what I can gather, the ones that are in charge are what people sometimes call insect like ones or insectoids or whatever.
 
 [00:55:23] Art Bell:  
 Oh, great!
@@ -647,7 +647,7 @@ You know, it's this is such a difficult area. Number one, I think that there's t
 You're saying it might be too late.
 
 [01:15:33] David M. Jacobs:  
-Well, the problem here is that it's already advanced through the generations of the 20th century, and we don't know who 99 of abductees are. So we really don't know where the front lines are, so to speak. And the other thing is, is that you're dealing with a technologically advanced civilization, and that that is necessarily technologically advanced if they can get here from there. And it's not just that it's technologically advanced. And the key problem here, I think, is that it is neurologically advanced. That is, they can control us, and we cannot control them. And these it's sort of a triple whammy in a sense. And there's so I don't think there's a whole heck of a lot we can do about it. But the problem here is, is that the scientific community just has such has an aversion to this, and so we haven't had a whole lot of people putting their heads together to try to figure out if there is something that can.
+Well, the problem here is that it's already advanced through the generations of the 20th century, and we don't know who 99% of abductees are. So we really don't know where the front lines are, so to speak. And the other thing is, is that you're dealing with a technologically advanced civilization, and that that is necessarily technologically advanced if they can get here from there. And it's not just that it's technologically advanced. And the key problem here, I think, is that it is neurologically advanced. That is, they can control us, and we cannot control them. And these it's sort of a triple whammy in a sense. And there's so I don't think there's a whole heck of a lot we can do about it. But the problem here is, is that the scientific community just has such has an aversion to this, and so we haven't had a whole lot of people putting their heads together to try to figure out if there is something that can be done.
 
 [01:16:32] Art Bell:  
 You know, Professor, what you're saying tonight has a lot potentially in common with Zecharia Sitchin, doesn't it?
@@ -1853,7 +1853,7 @@ Well, thank you. I think I have also, like the previous caller, I've had four di
 You have.
 
 [02:35:36] Caller 12 (Mark):  
-Yeah. And what I have found over the years, I became aware of this about 30 years ago. They let I don't know why they wanted me to be conscious through a lot of this. I have found that what they're here to do, yes, we are becoming part of a hive, and there's no military solution. Forget that. We are being brought into something much larger. But here's the thing, I have been able to establish a rapport with all four different types. There's a reptilian, insectoid, gray, and human species that are involved in this. What they're here to learn is the process of love. If you can show them love, it takes them off their track. It stops the program. Now the thing about it is, you start with humor. All the species understand humor. Start with humor, move from humor to friendship, from friendship to love, and you'll be brought into something much larger than you can imagine.
+Yeah. And what I have found over the years, I became aware of this about 30 years ago. They let me, I don't know why they wanted me to be conscious through a lot of this. I have found that what they're here to do, yes, we are becoming part of a hive, and there's no military solution. Forget that. We are being brought into something much larger. But here's the thing, I have been able to establish a rapport with all four different types. There's a reptilian, insectoid, gray, and human species that are involved in this. What they're here to learn is the process of love. If you can show them love, it takes them off their track. It stops the program. Now the thing about it is, you start with humor. All the species understand humor. Start with humor, move from humor to friendship, from friendship to love, and you'll be brought into something much larger than you can imagine.
 
 [02:36:24] Art Bell:  
 How do you know they're not just going along with you, so that they're reacting in a way that makes you feel comfortable?
