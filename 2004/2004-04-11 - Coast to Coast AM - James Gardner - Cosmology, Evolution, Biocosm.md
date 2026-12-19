@@ -1387,7 +1387,7 @@ It is.
 [01:51:57] Art Bell:  
 Yes. Okay. Let's see what the audience has to say. First-time caller line, you're on the air with James Gardner. Hi.
 
-[01:52:04] Caller 13 (Brian):  
+[01:52:04] Ross Mitchell (recording):  
 Do the wild thing at 775-727-1295.
 
 [01:52:09] Art Bell:  
