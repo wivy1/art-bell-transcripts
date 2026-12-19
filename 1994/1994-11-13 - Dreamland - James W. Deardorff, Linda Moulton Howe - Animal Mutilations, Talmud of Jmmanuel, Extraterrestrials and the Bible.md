@@ -60,7 +60,7 @@ But the closest I can come to describing what I saw, it was something like that.
 And the size of it, as big as a very large aircraft? Meaning, like a 747?
 
 [00:08:26] Mike Harris (recording):  
-Oh yeah, yeah. Two or three hundred feet in diameter. Maybe not quite that big, maybe 150 feet, something like that, because it was- it was so low, right over the trees. So I'm sitting at the kitchen table, right next to the door, looking out at the trees, but right over the trees. And I tell you, I got scared for a second. I thought- I thought it was like a shadow, and something was going to crash on something. So I ran outside, but I know I'm running all this low altitude military stuff. So the helicopter was way off to the side. I could hear it, but I never did see it. That was below the tree line. But definitely went over. Definitely went over. Yeah, we saw it.
+Oh yeah, yeah. Two or three hundred feet in diameter. Maybe not quite that big, maybe 150 feet, something like that, because it was- it was so low, right over the trees. So I'm sitting at the kitchen table, right next to the door, looking out at the trees, but right over the trees. And I tell you, I got scared for a second. I thought- I thought it was like a shadow, and something was going to crash on something. So I ran outside, but I knew they were running all this low altitude military stuff. So the helicopter was way off to the side. I could hear it, but I never did see it. That was below the tree line. But definitely went over. Definitely went over. Yeah, we saw it.
 
 [00:09:03] Linda Moulton Howe (recording):  
 Okay, now when you looked out the window and you said it was- you had fear and it was like a shadow going over, do you mean that it cast a shadow on the ground and that's why you knew there was something there even if you couldn't see it?
@@ -123,10 +123,10 @@ Did they seem to be in an offensive or defensive position in or around this blue
 The helicopters were like escorting both sides of it. The helicopters were definitely escorting. That's- well, they were- well, put this way. They were parallel course, parallel speed.
 
 [00:11:38] Linda Moulton Howe:  
-Which raises an even more interesting question, Art. If that object may have been something maybe off planet, why were helicopters escorting it? And if it wasn't off planet, was that an example that we already are in our own atmosphere working with camouflaged technologies that may or may not-
+Which raises an even more interesting question, Art. If that object may have been something maybe off planet, why were helicopters escorting it? And if it wasn't off planet, was that an example that we already are in our own atmosphere working with camouflaged technologies that may or may not have to do with deflecting photons or holography? All issues that have come up through the abduction literature that we—
 
-[00:12:00] Art Bell:  
-You, Linda, what an absolutely fascinating report. Now, the way I understood it was a large section of dark blue moving against a blue sky.
+[00:12:07] Art Bell:  
+Well, I'll tell you, Linda, what an absolutely fascinating report. Now, the way I understood it was a large section of dark blue moving against a blue sky.
 
 [00:12:17] Linda Moulton Howe:  
 Right.
@@ -476,7 +476,7 @@ Yeah. You've had, I think, aspects of that on your- from your shows before.
 Absolutely.
 
 [00:37:19] James W. Deardorff:  
-So it won't come as any surprise to your listeners, but-
+So it wouldn't come as any surprise to your listeners, but-
 
 [00:37:25] Art Bell:  
 No, but it's going to come as a surprise to many that that was actually taught in depth. I mean, what did he teach about it? Can you give us any idea?
@@ -898,7 +898,7 @@ Oregon.
 Oregon. Okay. What is your question?
 
 [01:06:57] Caller 4:  
-I have five points: Joseph of Arimathea and Glastonbury, and karma is in conflict with the teachings of Christ, and I can say why. And density scrolls and the life force easily the physical.
+I have five points: Joseph of Arimathea and Glastonbury, and karma is in conflict with the teachings of Christ, and I can say why. And Dead Sea Scrolls and the life force easily the physical.
 
 [01:07:16] James W. Deardorff:  
 Okay. Well, I've caught at least three of those five. The Talmud of Jmmanuel indicates that Joseph of Arimathea was the key figure in recognizing that he wasn't dead at the crucifixion, and therefore getting permission to take him off the cross and take him to his own tomb, and then rushing to get some help from actually a couple of fellow friends he knew from India that were in that Jerusalem area. They were the most skilled, being Hindus, in the use of herbs and such. And so Joseph of Arimathea enters in there, but we don't hear anything more about him after entombment period. And so if he went on to Glastonbury or wherever, the Talmud of Jmmanuel has nothing to say about that.
@@ -1309,13 +1309,13 @@ I'm, of course, not related to any of these people. I've vaguely heard of Benjam
 Lord Merit. I think it's Meritrea. I might be pronouncing it incorrectly.
 
 [01:34:20] James W. Deardorff:  
-I was thinking of the Buddhist Bodhisattva Maitreya, who's supposed to have his second coming, and there's some connections there, perhaps that get back to India. Jesus in India. Oh
+I was thinking of the Buddhist Bodhisattva Maitreya, who's supposed to have his second coming, and there's some connections there, perhaps that get back to India. Jesus in India.
 
 [01:34:31] Caller 12:  
-Yeah, you're familiar with L. Ron Hubbard and the Dianetic theory.
+Are you familiar with L. Ron Hubbard and the Dianetic theory that—
 
 [01:34:34] James W. Deardorff:  
-That I've looked into it a little bit. I do think he had a few little things that he was correct on. Reincarnation being one of them, but I wouldn't go along with much of the rest.
+I've looked into it a little bit. I do think he had a few little things that he was correct on. Reincarnation being one of them, but I wouldn't go along with much of the rest.
 
 [01:34:43] Art Bell:  
 All right. So no direct connection there, anyway.
@@ -1599,7 +1599,7 @@ It wasn't Jesus or Jmmanuel rolling the stone away.
 All right. On the toll-free line, you're on the air. Would have been with Professor Deardorff. On the wild card line, you're on the air. Good evening.
 
 [01:55:42] Caller 22:  
-Good evening, Art Professor. My wife was telecalled. She's written several books. One about Saint Paul. One about Saint Luke. And we're on the Mary book when she died. And she also did one on Judas. But we are familiar with it. Jesus was educated in Egypt, of course. Joseph of Arimathea, her uncle, and also took him to India and Persia. And in India, they were going to assassinate him because he was also being friendly with the lower caste. And the Romans were going to assassinate him. But have you heard that also that there was some talk that he was also in North America because the Indians talked to them there about a white prophet or something way back.
+Good evening, Art Professor. My wife was Taylor Caldwell. She's written several books. One about Saint Paul. One about Saint Luke. And we're on the Mary book when she died. And she also did one on Judas. But we are familiar with it. Jesus was educated in Egypt, of course. Joseph of Arimathea, her uncle, and also took him to India and Persia. And in India, they were going to assassinate him because he was also being friendly with the lower caste. And the Romans were going to assassinate him. But have you heard that also that there was some talk that he was also in North America because the Indians talked to them there about a white prophet or something way back.
 
 [01:56:24] James W. Deardorff:  
 Again, we had another caller had about the same question about the North America part, and nothing that Talmud of Jmmanuel or my own knowledge connects with that. Actually, Talmud of Jmmanuel doesn't say he was in Egypt either, except for that brief flight when he was just an infant with Mary and Joseph.
