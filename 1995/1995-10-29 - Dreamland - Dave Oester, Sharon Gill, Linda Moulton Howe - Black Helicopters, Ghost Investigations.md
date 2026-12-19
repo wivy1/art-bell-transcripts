@@ -20,85 +20,85 @@ Well, since my report last Sunday, I have received communications from two diffe
 
 One eyewitness account is from Phil Leroy, a large equipment operator who lives in Red Bluff, California, which is about 100 miles west of Susanville. Three nights after the two mutilated cows were found in Susanville, Mr. Leroy was out walking his dogs around midnight. The dog suddenly had a peculiar reaction to something that Mr. Leroy could not see.
 
-[00:01:49] Phil Leroy:  
+[00:01:49] Phil Leroy (recording):  
 And all of a sudden, both of them, the hair stands up on the back of their neck, and they start growling and just barking under their breath, a little under their breath. You know, they're not barking out loud. Well, I'm trying to figure out what the heck's going on because I'm - I thought maybe there was some coyotes out here because we've got a coyote pack around the creek area. So I'm sitting there, and I can see something over, I don't know, 500, 600 yards from where I'm at, and it's dark night. In other words, there's no full moon or anything. It's just the ambient light in the area, and I could see something moving up and down a little bit over there.
 
-[00:02:34] Linda Moulton Howe:  
+[00:02:34] Linda Moulton Howe (recording):  
 Meaning like a light?
 
-[00:02:35] Phil Leroy:  
+[00:02:35] Phil Leroy (recording):  
 No, there was no light. This was just a dark spot moving up and down.
 
-[00:02:39] Linda Moulton Howe:  
+[00:02:39] Linda Moulton Howe (recording):  
 A dark spot meaning it was darker than the night sky?
 
-[00:02:42] Phil Leroy:  
+[00:02:42] Phil Leroy (recording):  
 Right. And I go, “What?” You know, so my eyes are getting more accustomed to the being outside, and I could see that it was what looked to be a helicopter. Anyhow, the two, I say the three of them all told. Two of them split off. One hung over here in the area that I first saw them. They flew. The two of them flew off. They took off to. They split off the pod or the, the group of three. The group of three. They split off and they came across the field between my house and another house, which is about 600 feet between them. There's power lines that run down from it. They just cleared the power lines. Now, this is what is the weird part. They passed over me. They were less than 250 feet away, I would say, or approximate. Let's say approximately 250 feet away. Two helicopters, large helicopters, didn't make a sound other than and kicked up a gust of air. And my dogs went nuts.
 
-[00:04:09] Linda Moulton Howe:  
+[00:04:09] Linda Moulton Howe (recording):  
 What did the dogs do?
 
-[00:04:10] Phil Leroy:  
+[00:04:10] Phil Leroy (recording):  
 They just growled and - and when the helicopters got right overhead, they spooked and ran back to the house.
 
-[00:04:19] Linda Moulton Howe:  
+[00:04:19] Linda Moulton Howe (recording):  
 Have you ever seen your dogs do that to anything in the air before?
 
-[00:04:23] Phil Leroy:  
+[00:04:23] Phil Leroy (recording):  
 No.
 
-[00:04:26] Linda Moulton Howe:  
+[00:04:26] Linda Moulton Howe (recording):  
 And your - what was your own gut reaction to this?
 
-[00:04:30] Phil Leroy:  
+[00:04:30] Phil Leroy (recording):  
 Something weird. Something ain't right here. Because I know enough about helicopters, I know that any helicopter operated in this airspace has a 500-foot ceiling limit.
 
-[00:04:47] Linda Moulton Howe:  
+[00:04:47] Linda Moulton Howe (recording):  
 And how low were these?
 
-[00:04:47] Phil Leroy:  
+[00:04:47] Phil Leroy (recording):  
 50 feet off the deck.
 
-[00:04:52] Linda Moulton Howe:  
+[00:04:52] Linda Moulton Howe (recording):  
 So they were 50 feet high and only 250 feet out from you, and you still could hear nothing but a whisper.
 
-[00:05:00] Phil Leroy:  
+[00:05:00] Phil Leroy (recording):  
 Nothing but a whisper. There were no lights. There were no beacons. There was no marking. On - federal law says they have to have safety beacons. Have to have a port, starboard lights, and a safety strobe.
 
-[00:05:19] Linda Moulton Howe:  
+[00:05:19] Linda Moulton Howe (recording):  
 He said nothing.
 
-[00:05:20] Phil Leroy:  
+[00:05:20] Phil Leroy (recording):  
 He's had nothing.
 
-[00:05:23] Linda Moulton Howe:  
+[00:05:23] Linda Moulton Howe (recording):  
 Was the shape of this particular helicopter recognizable to you in any way?
 
-[00:05:28] Phil Leroy:  
+[00:05:28] Phil Leroy (recording):  
 No. In fact, I've got a book right here that I've been going over. It's a aircraft identification book.
 
-[00:05:39] Linda Moulton Howe:  
+[00:05:39] Linda Moulton Howe (recording):  
 Mm-hmm.
 
-[00:05:40] Phil Leroy:  
+[00:05:40] Phil Leroy (recording):  
 And it has every known air vehicle in it. I know that they weren't Cobras. I know they weren't Apaches. I know they weren't Helvacs, which is a Russian. A
 
-[00:05:53] Linda Moulton Howe:  
+[00:05:53] Linda Moulton Howe (recording):  
 Helvac.
 
-[00:05:56] Phil Leroy:  
+[00:05:56] Phil Leroy (recording):  
 Yeah, I've been going over these silhouettes here, trying to figure out, you know, if any of them were even close, or not.
 
-[00:06:07] Linda Moulton Howe:  
+[00:06:07] Linda Moulton Howe (recording):  
 As these passed by you, did you notice anything change as they went past you? And did you watch them until they disappeared, or what happened?
 
-[00:06:19] Phil Leroy:  
+[00:06:19] Phil Leroy (recording):  
 They went past. They went over, over my head. They went south for about 150, 200 yards. Stopped in midair, went to a hover position, a hover, hover pattern, and hovered there for approximately 45 seconds. And then they both, both birds nose down, nose down, and took off south at a high rate of speed. At the same time, I turned and looked back toward the mound, and the other one was moving in the same direction.
 
-[00:06:56] Linda Moulton Howe:  
+[00:06:56] Linda Moulton Howe (recording):  
 And where they hovered, do you know what's there?
 
-[00:06:59] Phil Leroy:  
+[00:06:59] Phil Leroy (recording):  
 Cattle. There's only a few head down in that pasture. Definitely cattle. Where they were hovering over here behind us, behind me, there's another cattle ranch over there. I don't know if he's got any of his cattle down yet, or where they're located at. But the area that they were first spotted in is they run cattle out there on pasture.
 
 [00:07:31] Linda Moulton Howe:  

@@ -1778,24 +1778,30 @@ What should a family do? What should an individual person do about this? How can
 Well, I touched lightly on it earlier to another question. You know, what are we going to do? My my first suggestion is that one pick up every book, every piece of information, anything that one finds you know either piques their interest or is is important to them. I would read everything. Certainly, if this gentleman that the previous caller mentioned, I'm not familiar with the works, but I'd say read this individual: Zecharia Sitchin, Robert Bauval, Graham Hancock, Colin Andrews. Go to Australia, read some of their researchers. And so my my initial reaction is, don't accept anybody. Ask about everything, because point of fact, I believe that the elders of of the world, whether they be white, black, red, or yellow, whatever the culture, society, I think the elders all have but pieces of the puzzle. I think you need to look at all of the pieces and see what kind of picture it makes, as opposed to just one culture, one society, one tribal domain. And so I'd say accept nothing, challenge everything. And I think once you examine everything that's out there, your internal truth will react to what is appropriate to you. So, probably become aware and challenge everything.
 
 [02:30:07] Art Bell:  
-Robert, while I'm thinking about it, the number where people can get some of your materials, please. Thank you. Yeah, it's a
+Robert, while I'm thinking about it, the number where people can get some of your materials, please.
 
-[02:30:15] Robert Morning Sky:  
-New number for some listeners who have known about it in the past. Our new number is area code six zero two four zero four eight zero five zero.
+[02:30:14] Robert Morning Sky:  
+Thank you. Yeah, it's a new number for some listeners who have known about it in the past. Our new number is area code six zero two four zero four eight zero five zero.
 
 [02:30:26] Art Bell:  
 Okay.
 
-Is that is that staff during the day or what? It is
+Is that is that staffed during the day or what?
 
 [02:30:29] Robert Morning Sky:  
-Staff during the day. There is a message machine during the evening. There is an automatic switch. One can go back and forth from either a phone call to a fax. So it's a combination number. We we got the latest
+It is staffed during the day. There is a message machine during the evening. There is an automatic switch. One can go back and forth from either a phone call to a fax. So it's a combination number. We we got the latest equipment we could.
 
-[02:30:40] Art Bell:  
-Equipment. We could. All right. Area code six zero two Four zero four, eight zero five zero. Right, right. That's correct, sir. Thank you. Right, good. East of the Rockies, you're on the air with Robert Morning Sky. Hello.
+[02:30:41] Art Bell:  
+All right. Area code six zero two four zero four, eight zero five zero. Right?
+
+[02:30:49] Robert Morning Sky:  
+Right. That's correct, sir. Thank you.
+
+[02:30:50] Art Bell:  
+Right, good. East of the Rockies, you're on the air with Robert Morning Sky. Hello.
 
 [02:30:56] Caller 36 (Susie):  
-Good morning, Norris. Good morning.
+Good morning, Art. Good morning.
 
 [02:30:57] Caller 36 (Susie):  
 This is Susie from Jacksonville, North Carolina.
