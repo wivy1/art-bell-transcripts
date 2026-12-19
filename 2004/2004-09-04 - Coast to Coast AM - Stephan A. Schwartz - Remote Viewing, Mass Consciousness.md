@@ -2339,7 +2339,7 @@ No, they're into making money. Slot machines produce a fixed amount. They tweak 
 There are laws, though. I mean, the gaming commission keeps them on their toes, and
 
 [02:39:01] Stephan A. Schwartz:  
-They-they like the laws. They make more money. You know, it's like the same thing happened to Las Vegas. Is that's happening in Russia now? The guys who may have started out bogus, they-they figured out that it was easier and cheaper and more profitable to be straight.
+That's right. They-they like the laws. They make more money. You know, it's like the same thing happened to Las Vegas. Is that's happening in Russia now? The guys who may have started out bogus, they-they figured out that it was easier and cheaper and more profitable to be straight.
 
 [02:39:18] Art Bell:  
 Yeah, yeah,
@@ -2468,10 +2468,10 @@ Doesn't surprise me.
 And much better than the CEOs who do below chance, whose businesses lose money. And you, the correlation is so strong that you can look at the balance sheet and predict how the guy is going to do or the woman's going to do.
 
 [02:46:23] Art Bell:  
-That's why they pay them all the big bucks up front because they've got a track record. They've done it again and again and again
+That's why they pay them all the big bucks up front because they've got a track record. They've done it again and again and again and again.
 
 [02:46:30] Stephan A. Schwartz:  
-Exactly right. That is a form of remote viewing. So, when you talk about remote viewing, you mean the protocol that is a particular way of doing interviews and doing judging. That's what remote viewing originally meant. It was a protocol.
+That's exactly right. That is a form of remote viewing. So, when you talk about remote viewing, you mean the protocol that is a particular way of doing interviews and doing judging. That's what remote viewing originally meant. It was a protocol.
 
 [02:46:45] Art Bell:  
 Would you say
@@ -2504,7 +2504,10 @@ It's beating out of them, huh?
 It's beating out of them. It is because you don't want people thinking. You don't want thinking that way. So it is possible to suppress the ability. The ability itself is spread through the population, about like any other.
 
 [02:48:55] Art Bell:  
-I mean, in a sense, the military does that to you. It teaches you to accept orders without question, without any thought process applied whatsoever. Very quickly, wildcard line, you're on the air with Stephan Schwartz. Got a quick question. Hello. Going once, twice. That was two quickies to the Rockies. You're on the air with Stephan Schwartz.
+I mean, in a sense, the military does that to you. It teaches you to accept orders without question, without any thought process applied whatsoever. Very quickly, wildcard line, you're on the air with Stephan Schwartz. Got a quick question. Hello. Going once, twice. That was too quick.
+
+[02:49:16] Art Bell:  
+East of the Rockies, you're on the air with Stephan Schwartz.
 
 [02:49:20] Caller 21 (Stan):  
 Hello.

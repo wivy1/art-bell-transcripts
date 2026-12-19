@@ -1379,7 +1379,7 @@ Absolutely, and I and quite frankly, I would not let anyone. I think that you ne
 All right. Wildcard line, you're on the air with Dr. Green. Good morning. Where are you, please?
 
 [02:19:51] Caller 6 (John):  
-I'm in Seattle. John.
+I'm in Seattle. This is John.
 
 [02:19:53] Art Bell:  
 Hi, John.
@@ -1793,10 +1793,10 @@ Right
 Now, have you? Is that common? People, for example, will have at least a couple of seconds of notice of impending absolute death, like a big Mack truck headed straight at you, or who knows what it might be-a tornado about to sweep you up, whatever. Is that a protective measure of our spiritual selves?
 
 [02:45:13] J. Timothy Green:  
-Well, the most the people who I have spoken to over the years usually do not observe how they leave their bodies. So this person apparently observed that they left their body before the tree came down. That's a little bit uncommon to be that observant at that, you know, during the course of a accident like that.
+Well, the most the people who I have spoken to over the years usually do not observe how they leave their bodies. So this person apparently observed that they left their body before the tree came down on them. That's a little bit uncommon to be that observant at that, you know, during the course of a accident like that.
 
 [02:45:38] Art Bell:  
-However, rather practical when you think.
+However, rather practical when you think about it.
 
 [02:45:40] J. Timothy Green:  
 Yeah.

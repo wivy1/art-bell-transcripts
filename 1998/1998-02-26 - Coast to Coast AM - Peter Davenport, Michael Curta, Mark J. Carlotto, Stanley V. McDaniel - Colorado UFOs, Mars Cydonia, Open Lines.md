@@ -86,7 +86,7 @@ The only remaining thing is to get to the bottom of what's going on.
 That's a pretty strong statement, Peter.
 
 [00:10:47] Peter Davenport:  
-It is a strong statement, Art, and it's based on a lot of other people who've been saying the same thing about these fireballs for a long time. There are a number of characteristics that we look for up here at the National UFO Reporting Center when we get a fireball report that help us establish whether it's just a prosaic meteor. And let me say parenthetically, Art, that I'm fully aware that the Earth is hit by about ten to the twelfth meteors every day of the week. That's a lot of meteors.
+It is a strong statement, Art, and it's based on a lot of other people who've been saying the same thing about these fireballs for a long time. There are a number of characteristics that we look for up here at the National UFO Reporting Center when we get a fireball report that help us establish whether it's just a prosaic meteor. And let me say parenthetically, Art, that I'm fully aware that the Earth is hit by about ten to the twelfth meteors every day, every day of the week. That's a lot of meteors.
 
 [00:11:24] Art Bell:  
 Yeah.
@@ -104,7 +104,7 @@ Is there enough time? Let me play just about twenty or thirty seconds of what wa
 That's all right.
 
 [00:12:05] Peter Davenport:  
-About twenty or thirty seconds is what I think we'll play.
+About twenty or thirty seconds is what I think we'll play here.
 
 [00:12:08] Art Bell:  
 That's fine. Go ahead.
