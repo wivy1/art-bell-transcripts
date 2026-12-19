@@ -2485,7 +2485,7 @@ Well, you're sure you're not related, right?
 I'm sure, and I find myself to be very spiritual as far as in the way of peace and love. So-
 
 [03:21:49] Art Bell:  
-That's- you know, that's exactly the kind of thing the Antichrist would say.
+That's- you know, that's exactly the kind of thing the Antichrist would say, you see.
 
 [03:21:52] Caller 15:  
 Oh, you think so?

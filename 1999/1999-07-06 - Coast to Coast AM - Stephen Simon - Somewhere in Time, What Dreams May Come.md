@@ -421,10 +421,10 @@ And everything that you do in it is your own creation. And we knew that we had t
 Very controversial.
 
 [00:39:42] Stephen Simon:  
-Very controversial, and we can talk about that.
+Very controversial, and we can talk about that more.
 
 [00:39:44] Art Bell:  
-I want to talk about that. I want to talk about the reference to God too. This singular reference. My guest is Stephen Simon. You know Stephen Simon. You may not know that you know Stephen Simon, but you do. And if you've been listening, surely by now, you're quite well acquainted with Stephen Simon. If not, keep listening. We've got lots to talk about. I'm Art Bell from the High Desert. This is Coast to Coast AM.
+I do want to talk about that. I want to talk about the reference to God too. This singular reference. My guest is Stephen Simon. You know Stephen Simon. You may not know that you know Stephen Simon, but you do. And if you've been listening, surely by now, you're quite well acquainted with Stephen Simon. If not, keep listening. We've got lots to talk about. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
 [00:41:09] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -1150,7 +1150,7 @@ We all thought it was Somewhere in Time. I saw Somewhere in Time when I was eigh
 Wow, oh my goodness!
 
 [01:36:27] Caller 5 (Bill):  
-It was- my dad pretty much forced me to watch the first five minutes of it, and then I was completely glued to it when he sees that penny, and my heart just sank, and it continues to sink. And I was just recently married, and we went to Maui, and for our honeymoon, and we were at a video store in Maui, and this girl comes in and asks the guy at the front desk if they have this movie called Somewhere in Time, and the idiot says, "I've never heard that movie before," and I almost slapped him right there. But I helped her find it, and she ended up renting it before the end of the night. The question I wanted to ask you, first of all, was it your decision not to further develop the relationship between the parents and the children prior to the afterlife scenes where Robin Williams is reflected back on conversations with his son and with his daughter?
+It was- my dad pretty much forced me to watch the first five minutes of it, and then I was completely glued to it when he sees that penny, and my heart just sank, and it continues to sink. And I was just recently married, and we went to Maui, and for our honeymoon, and we were at a video store in Maui, and this girl comes in and asks the guy at the front desk if they have this movie called Somewhere in Time, and the idiot says, "No, no, I've never heard of that movie before," and I almost slapped him right there. But I helped her find it, and she ended up renting it before the end of the night. The question I wanted to ask you, first of all, was it your decision not to further develop the relationship between the parents and the children prior to the afterlife scenes where Robin Williams is reflected back on conversations with his son and with his daughter?
 
 [01:37:15] Stephen Simon:  
 Well, again, none of those things are ever one person's decision. That's a joint, you know, effort on behalf of the producers, the director, and the writer, and the financing entity, and the actors. You know, it's a very hard thing to say one thing. That was something that we talked about a great deal, and we really decided not to do more of it, simply for the sense of the pacing of the film. And originally, the film started off the way it was originally written. The film actually started off with the car accident, and that the entire all of the relationships with the children and with his wife were done in flashback and kind of in a very disjointed way to give the audience the sense that the main character had, which is jumping around in time. We found it was very confusing for the audience, and so we actually re-edited the film to make it much more linear. And we did have a lot of conversations about should we do more with the family, and ultimately for reasons of pacing, and for reasons of the mystery of the film, we decided not to. But there was a lot of conversation as to whether or not maybe we should have.
@@ -1879,7 +1879,7 @@ It really needs nurturing, and there's not a lot of it going on.
 I don't know if this is the most appropriate way to ask you this, but I mean, I could have just called the Directors Guild and gotten your information through them. But-
 
 [02:29:30] Stephen Simon:  
-Probably the best way to do it, too, by the way.
+This is probably the best way to do it, too, by the way.
 
 [02:29:33] Caller 14 (Gabriel):  
 Okay.

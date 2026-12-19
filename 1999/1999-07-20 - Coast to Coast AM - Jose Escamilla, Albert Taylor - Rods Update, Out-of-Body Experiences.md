@@ -1159,7 +1159,7 @@ It validated my experiences and gave me courage to explore it even more.
 I completely understand where you're coming from there. I had a similar experience. I found the books myself as a young lad. It's almost 30 years ago now, and it definitely does change your entire outlook on life.
 
 [01:37:32] Albert Taylor:  
-Definitely, and I love the contrast. Robert approached this phenomenon very scientifically. Did an admirable job, and the Monroe Institute is still carrying on his research.
+Definitely, and I love the contrast. Robert approached this phenomenon very scientifically. Did an admirable job, and the Monroe Institute is still carrying on his research at this point.
 
 [01:37:45] Art Bell:  
 Yes, let's take a second out and talk about the Monroe approach versus what you do. Monroe did approach this from a more scientific point of view with Hemi-Sync and all the rest of it.
@@ -1594,9 +1594,9 @@ Of course.
 And they said there was nothing wrong. And what was strange then was when I was in the examining room, the room filled up with these little tiny sparkles and I could see them in the air, and it didn't seem like anybody else could see them. And I had an assurance that everything was going to be all right, and ever since then I've had several different things happen. Like in my sleep, I fly like Superman and go up and over buildings and things like this. And-
 
 [01:57:16] Albert Taylor:  
-Fantastic.
+Fantastic. Fantastic.
 
-[01:57:17] Art Bell:  
+[01:57:19] Art Bell:  
 Now I've done that. But my God, that Albert, that really brings a question to mind.
 
 [01:57:25] Albert Taylor:  

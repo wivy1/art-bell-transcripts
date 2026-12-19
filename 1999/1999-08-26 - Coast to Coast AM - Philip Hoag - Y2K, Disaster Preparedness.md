@@ -72,7 +72,7 @@ Budget cuts, of course.
 Now I can see that occurring at a local preparedness level, certainly.
 
 [00:06:41] Philip Hoag:  
-All right. I don't know. I think that interesting subject. Again, I don't profess to be a crystal ball reader, but I think that we can look at what's going on around us. We can look at the trends of history and politics in this country, and we can kind of project into the future and get a relative feeling as to what potentially we could be having to deal with.
+All right. I don't know. I think that Y2K is an interesting subject. Again, I don't profess to be a crystal ball reader, but I think that we can look at what's going on around us. We can look at the trends of history and politics in this country, and we can kind of project into the future and get a relative feeling as to what potentially we could be having to deal with.
 
 [00:07:11] Art Bell:  
 Well, and I know that you know a lot about bunkers and shelters and that sort of thing. And there's more than just a little bit of rumor out there right now, Philip, about Y2K bunkers. Now they quickly changed that to control center, but the news stories first came out as bunkers in Los Angeles, in Washington, D.C., in major urban areas, and they called them bunkers. I thought that was a little bit interesting. Not to say that is- anything is going to happen, but why would they be spending millions of dollars on these underground, whatever you want to call them, if nothing is ahead?
