@@ -1825,6 +1825,9 @@ Hi there.
 [02:11:07] Caller 17 (Jim):  
 Sylvia, I've seen you many times on Montel. I was wondering about the Y2K, year 2000, are we faced with anything detrimental?
 
+[02:11:20] Sylvia Browne:  
+No.
+
 [02:11:20] Art Bell:  
 Well, that too we covered.
 

@@ -1275,7 +1275,7 @@ Yes, we're on the air.
 [02:27:28] Caller 2 (Rick Maisel):  
 Oh great!
 
-[02:27:28] Art Bell:  
+[02:27:28] Russell Targ:  
 Sure.
 
 [02:27:29] Caller 2 (Rick Maisel):  
@@ -1572,7 +1572,7 @@ So then, a meditator would likely remain sane, while the possibility of somebody
 [02:53:34] Caller 4 (Jessica):  
 Oh, hello.
 
-[02:53:35] Art Bell:  
+[02:53:35] Russell Targ:  
 Hello.
 
 [02:53:36] Caller 4 (Jessica):  

@@ -1675,10 +1675,10 @@ Yes, obviously you're aware of the nature of identifying somebody who is in a po
 [02:16:39] Art Bell:  
 There you are. First-time caller line. You're on the air with John Nolan. Hi.
 
-[02:16:45] Caller 2 (Jim):  
+[02:16:44] Art Bell:  
 Hello.
 
-[02:16:45] Art Bell:  
+[02:16:45] Caller 2 (Jim):  
 Hello.
 
 [02:16:46] Caller 2 (Jim):  

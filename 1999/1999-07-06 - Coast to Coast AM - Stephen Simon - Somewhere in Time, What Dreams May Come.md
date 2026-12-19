@@ -1293,7 +1293,7 @@ And you missed me.
 [01:48:20] Caller 7 (Mark Diorio):  
 Very good. Well, I'm on Undernet. We're a little weirder over there on Undernet.
 
-[01:48:25] Art Bell:  
+[01:48:25] Stephen Simon:  
 No question.
 
 [01:48:25] Caller 7 (Mark Diorio):  
@@ -1357,7 +1357,13 @@ You've got to be prepared for a good portion of lifetime of rejection because th
 Yeah, that's the case. And we, there's a wonderful saying in the movie business too that as a producer you can get very rich, but you can't make a living. And it's true, you know, if you hit something big, you know, you can make a lot of money, but what people don't understand is that you know we work along with everybody else. We have you know financial problems along with everybody else. When we work, we make an enormous amount of money. That's true, but we spend a lot of time, as you say, getting rejected, having people tell us no. And you really have to love what you do to keep going.
 
 [01:55:50] Art Bell:  
-It's the only way. All right, Wildcard Line, you're on the air with Stephen Simon. Hi.
+It's the only way.
+
+[01:55:51] Stephen Simon:  
+All right.
+
+[01:55:51] Art Bell:  
+Wildcard Line, you're on the air with Stephen Simon. Hi.
 
 [01:55:55] Caller 8 (Henry):  
 Hello.
@@ -1666,7 +1672,13 @@ I'm out of Chicago.
 Okay, you need to get a little closer to base. Your phone is humming like crazy.
 
 [02:18:28] Caller 12:  
-You know, I might have my computer on. It might be doing it. Okay. But I'm a talented comedian and writer from Chicago. I've written for the Chicago Tribune, and I know Stephen that you couldn't possibly take ideas from us to you because you'd be overwhelmed by the responses with the listeners to our show, but as an honor to our show, I was wondering if I could give you my email address and if you would let me run a comedy idea for a movie I had past you by contacting me.
+You know, I might have my computer on. It might be doing it.
+
+[02:18:30] Art Bell:  
+Okay.
+
+[02:18:31] Caller 12:  
+But I'm a talented comedian and writer from Chicago. I've written for the Chicago Tribune, and I know Stephen that you couldn't possibly take ideas from us to you because you'd be overwhelmed by the responses with the listeners to our show, but as an honor to our show, I was wondering if I could give you my email address and if you would let me run a comedy idea for a movie I had past you by contacting me.
 
 [02:19:01] Stephen Simon:  
 Well, that's up, Art. How do you feel about that?

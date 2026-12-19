@@ -2209,10 +2209,10 @@ It's interesting. I just got an email from Dr. Greer today.
 Okay. Well, Steven and I have been working on this problem very quietly for a year.
 
 [02:11:39] Art Bell:  
-Oh yeah, yeah.
+Oh, really?
 
 [02:11:40] Richard C. Hoagland:  
-And I'm not telling tales out of school because I'm not going to reveal sources, but I will categorically tell you that Steven has talked to people in the Pentagon who have confirmed over the last year that something is coming, and they don't think there's a damn thing they can do about it. Now you need to get Steven on the record to press him as to who is holding.
+Oh yeah, yeah. And I'm not telling tales out of school because I'm not going to reveal sources, but I will categorically tell you that Steven has talked to people in the Pentagon who have confirmed over the last year that something is coming, and they don't think there's a damn thing they can do about it. Now you need to get Steven on the record to press him as to who is holding.
 
 [02:12:00] Art Bell:  
 Did he know you were going to say this?
@@ -2462,6 +2462,9 @@ But your caller, and I don't mean to cast aspersions, and you know people can th
 
 [02:21:45] Art Bell:  
 I do know, sir, and I appreciate your observation, and I appreciate your comments.
+
+[02:21:52] Art Bell:  
+Thank you.
 
 [02:21:53] Richard C. Hoagland:  
 I feel for Mister Albright. He is in an impossible situation,
