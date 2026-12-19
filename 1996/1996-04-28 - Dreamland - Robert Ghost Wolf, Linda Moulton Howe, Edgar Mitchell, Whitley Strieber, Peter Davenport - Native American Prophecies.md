@@ -200,7 +200,7 @@ Here we go.
 All right,
 
 [00:20:57] Unknown Speaker 1 (recording):  
-Traveling from Boston to Gilman from. it's a three-hour drive. And what happened was, I was driving, I got pretty close to my destination, and I was on a very desolate road. It's Route Number One Thirty Five, right? Heading northeast on this route, and next to a sign, Mount Misery Road. I remember seeing that. I had noticed some lights in the sky, and I had pulled my car over to the side of the road. And at that point, I think what happened was my rear window defogger came on, and it made like a buzzing noise or something that kind of startled me. I didn't know what it was, and I it's never made that noise before. And I had shut that off and looked up and noticed these lights. And I had gotten out of the car, and about maybe two three hundred feet above me was a huge object. It was, I mean, really big. I can't give you like an estimate on how big it was, but I've flown on big giant planes like seven forty seven. I would say it was maybe twice the size of that, and it was shaped like a boomerang, and it had lights all along the bottom of the. I guess you would call them wings. The boomerang thing itself, whatever the frame of the object was, and on the very bottom of it there was a round bubble like window. I was very scared. I'll tell you, I I didn't know what to do or what what to make of it, and it didn't do anything. It just sat there over the road, and there was nobody around. It was so desolate out there, and the next thing you know, it just shot straight off up in the air, and.
+I was traveling from Boston to Gilman, Vermont, and it's a three-hour drive. And what happened was, I was driving, I got pretty close to my destination, and I was on a very desolate road. It's Route Number One Thirty Five, right? Heading northeast on this route, and next to a sign, Mount Misery Road. I remember seeing that. I had noticed some lights in the sky, and I had pulled my car over to the side of the road. And at that point, I think what happened was my rear window defogger came on, and it made like a buzzing noise or something that kind of startled me. I didn't know what it was, and I it's never made that noise before. And I had shut that off and looked up and noticed these lights. And I had gotten out of the car, and about maybe two three hundred feet above me was a huge object. It was, I mean, really big. I can't give you like an estimate on how big it was, but I've flown on big giant planes like seven forty seven. I would say it was maybe twice the size of that, and it was shaped like a boomerang, and it had lights all along the bottom of the. I guess you would call them wings. The boomerang thing itself, whatever the frame of the object was, and on the very bottom of it there was a round bubble like window. I was very scared. I'll tell you, I I didn't know what to do or what what to make of it, and it didn't do anything. It just sat there over the road, and there was nobody around. It was so desolate out there, and the next thing you know, it just shot straight off up in the air, and.
 
 [00:22:25] Art Bell:  
 All right, Peter.
@@ -691,19 +691,19 @@ Correct.
 [01:12:18] Art Bell:  
 All right, west of the Rockies, you're on the air with Robert Ghost Wolf.
 
-[01:12:21] Caller 4:  
+[01:12:21] Caller 4 (Patrick):  
 Hi. Hi.
 
 [01:12:22] Art Bell:  
 Where are you, sir?
 
-[01:12:23] Caller 4:  
+[01:12:23] Caller 4 (Patrick):  
 I'm in Port Orchard, Washington.
 
 [01:12:24] Art Bell:  
 All right.
 
-[01:12:25] Caller 5 (Patrick):  
+[01:12:25] Caller 4 (Patrick):  
 This is Patrick, and Art, I actually called you last week, and I'll try to make it quick because I know that you don't have much time for each caller. But I wanted to talk to Ghost Wolf. I actually am the guy who called and went to the Amazon and with the Hopi medicine man about a year and a half ago, and we went down there and did some work with plants with the Peruvian shaman deep in the jungle. And once many of the things that Ghost Wolf has been talking about tonight, under the use with the work of the plants, if you if you connect everything and the earth and being created by the creator in total balance and harmony for every illness, emotional, physical, mental, there is a plant cure. And they found ways. They live in the fourth world constantly, finding ways to use the plants to heal these different kind of problems. And one thing I'll offer to people with the closing of or the coming of what's what's happening is that one thing to keep in mind is that everything that has been created by the Creator was created in the essence of love, not out of fear. The
 
 [01:13:35] Art Bell:  
@@ -772,40 +772,40 @@ Skinwalkers-beings who, entities who get a little twisted out with medicine-and 
 [01:22:59] Art Bell:  
 They are happening. I mean, it really is true. People sit out there probably shaking their heads, but these reports are numerous and apparently very, very real. I mean, we've got a lot of physical evidence now. There's something here that was not here before. West of the Rockies, you're on the air with Robert Ghost Wolf.
 
-[01:23:16] Caller 6:  
+[01:23:16] Caller 5:  
 Hello. Hear the radio.
 
-[01:23:17] Caller 6:  
+[01:23:17] Caller 5:  
 Bexar County’s in Texas.
 
 [01:23:19] Art Bell:  
 Is it?
 
-[01:23:20] Caller 6:  
+[01:23:20] Caller 5:  
 B e x a r San Antonio area.
 
 [01:23:22] Art Bell:  
 San Antonio area, huh?
 
-[01:23:23] Caller 6:  
+[01:23:23] Caller 5:  
 Yeah, I used I grew up there.
 
 [01:23:25] Art Bell:  
 All right, I appreciate that.
 
-[01:23:26] Caller 6:  
+[01:23:26] Caller 5:  
 I'm in Fairbanks, KFAR.
 
 [01:23:27] Art Bell:  
 Fairbanks, Alaska, way out there.
 
-[01:23:29] Caller 6:  
+[01:23:29] Caller 5:  
 Yes, sir.
 
 [01:23:30] Art Bell:  
 Good place to hear this. Long way from Texas.
 
-[01:23:33] Caller 6:  
+[01:23:33] Caller 5:  
 Oh yeah, I I'm fascinated with the subject. And what do you think of the effect of the moon and how it relates to the Earth? I mean, it's sacred.
 
 [01:23:43] Art Bell:  
@@ -883,37 +883,37 @@ Is the fulfillment of a promise is the fulfillment of a promise of the calf woma
 [01:29:47] Art Bell:  
 Yes, I do. East of the Rockies, you're on the air with Robert Ghost Wolf. Good evening.
 
-[01:29:51] Caller 7:  
+[01:29:51] Caller 6:  
 Yeah, good evening. Thank you. I did have a question. I'm going back to his discussion of the shift. I guess what he says is 2003.
 
 [01:29:58] Art Bell:  
 Yes, where are you, please?
 
-[01:30:00] Caller 7:  
+[01:30:00] Caller 6:  
 Oh, I'm calling from right near Pahá Sápa, the Black Hills of South Dakota.
 
 [01:30:03] Art Bell:  
 All right.
 
-[01:30:04] Caller 7:  
+[01:30:04] Caller 6:  
 I came out here for obvious reasons. I'm questioning. He said to go into a house or Hogan, whatever, and watch. Now, as I understand it, there are supposed to be high winds up to 300 miles an hour.
 
 [01:30:18] Robert Ghost Wolf:  
 Maybe more than that.
 
-[01:30:18] Caller 7:  
+[01:30:18] Caller 6:  
 Okay, then, in other words, going into a house itself would not do any good. You would need to be underground, basically, to be safe somewhere.
 
 [01:30:26] Robert Ghost Wolf:  
 Go into a sacred cave.
 
-[01:30:28] Caller 7:  
+[01:30:28] Caller 6:  
 Okay.
 
 [01:30:28] Robert Ghost Wolf:  
 Stay within the trees.
 
-[01:30:30] Caller 7:  
+[01:30:30] Caller 6:  
 That's what I thought.
 
 [01:30:31] Robert Ghost Wolf:  
@@ -924,25 +924,25 @@ Okay. And when you go inside these these places, the thing is not to watch. The 
 
 Do not watch. Closest thing that you can relate it to is in Indiana Jones when they opened up the crypt, and he said, " Don't look."
 
-[01:31:16] Caller 7:  
+[01:31:16] Caller 6:  
 Yeah.
 
 [01:31:16] Robert Ghost Wolf:  
 Don't look because it won't make sense. You you grandfathers had a lot of dreams of people disappearing, turning into smoke. The Hopi talk about the day when the sun will come that will be brighter than our sun, and it'll be so bright that it'll block out the sun, this light will not stop, and people will start to go mad because there will be no nighttime left, and and the people who no longer are connected to the spirit will turn into smoke and just go into the air.
 
-[01:31:41] Caller 7:  
+[01:31:41] Caller 6:  
 One more question for you: Do you know if there are any? If there's any way, if there are any people out here, I'm just outside of Rapid City itself, where I can learn the old traditional, more traditional ways, the old style. I already have. I'm already on the way, but I need to learn. You know how to live off the land and not survivalist type of thing. But you know, like you're talking about how to heal. You know, you can heal yourself. Try to get
 
 [01:32:06] Robert Ghost Wolf:  
 Close to Arvol Looking Horse and his people.
 
-[01:32:08] Caller 7:  
+[01:32:08] Caller 6:  
 Right. I'm sorry.
 
 [01:32:09] Robert Ghost Wolf:  
 Arvol Looking Horse.
 
-[01:32:11] Caller 7:  
+[01:32:11] Caller 6:  
 Or okay, thank you. I appreciate that.
 
 [01:32:13] Art Bell:  
@@ -984,37 +984,37 @@ Yeah.
 [01:34:27] Art Bell:  
 Well, occasionally there is a bright word east of the Rockies, you're on the air with Robert Ghost Wolf. Where are you calling from, please? Hello,
 
-[01:34:33] Caller 8 (Mark):  
+[01:34:33] Caller 7 (Mark):  
 Art. This is Mark from Collinsville, Illinois.
 
 [01:34:36] Art Bell:  
 Hi, Mark.
 
-[01:34:37] Caller 8 (Mark):  
+[01:34:37] Caller 7 (Mark):  
 I want to turn my radio down here.
 
 [01:34:38] Art Bell:  
 Turn it off all the way. Turn it off.
 
-[01:34:40] Caller 8 (Mark):  
+[01:34:40] Caller 7 (Mark):  
 Okay, Robert. Yeah. You mentioned my my remote control here. Okay, there we go. Robert, you mentioned that the Hopi elders believe that the summit height Yucutaki is their Blue Star Kachina. Now, is there now there is another Hopi Apache Native American, a Robert Morning Sky, who believes that Hale-Bopp could possibly be the Blue Star.
 
 [01:35:07] Robert Ghost Wolf:  
 You're talking about the Red Kachina. I'm talking about the Blue Star. I know that it is what they to as the Blue Kachina.
 
-[01:35:16] Caller 8 (Mark):  
+[01:35:16] Caller 7 (Mark):  
 Do you know a Robert Morning Sky?
 
 [01:35:18] Robert Ghost Wolf:  
 I know of Robert Morning Sky. Yes.
 
-[01:35:22] Caller 8 (Mark):  
+[01:35:22] Caller 7 (Mark):  
 Do you know his work or?
 
 [01:35:24] Robert Ghost Wolf:  
 No, I'm not that familiar with his work.
 
-[01:35:26] Caller 8 (Mark):  
+[01:35:26] Caller 7 (Mark):  
 Okay, I'd like to also mention that the the Blue Star Kachinas also appear in pairs. And would it be safe to say that while Hayu Katakii was buzzing through the Dippers, Hill Bob could be seen in Sagittarius.
 
 [01:35:40] Robert Ghost Wolf:  
@@ -1032,13 +1032,13 @@ Yes, I do.
 [01:35:53] Art Bell:  
 Well, that rushes things right along. You're on the air with Robert Ghost Wolf.
 
-[01:36:00] Caller 9 (Dave):  
+[01:36:00] Caller 8 (Dave):  
 Hello. Yeah, Robert, this is Dave in Poulsbo. I was going to ask you a question about the the Hopi dancing star. Is that the one that we're talking about, where we're getting the the four different stars at once?
 
 [01:36:13] Robert Ghost Wolf:  
 No, that's not the one we're talking about.
 
-[01:36:15] Caller 9 (Dave):  
+[01:36:15] Caller 8 (Dave):  
 Okay, what is the dancing star?
 
 [01:36:17] Robert Ghost Wolf:  
@@ -1074,25 +1074,25 @@ It haunts me to hear my own words come back at me. I'm just an observer. I'm not
 [01:37:57] Art Bell:  
 You're on the air with Robert Ghost Wolf. Hello. Hello. Going once. Going twice. Gone. East of the Rockies. You're on the air with Robert Ghost Wolf.
 
-[01:38:06] Caller 10:  
+[01:38:06] Caller 9:  
 Hello. Hi. I have. Well, I could ask you questions all night long, but I know. So anyway, I will give you my questions, and then I'll get off the
 
 [01:38:15] Art Bell:  
 Right.
 
-[01:38:16] Caller 10:  
+[01:38:16] Caller 9:  
 Okay. Number one is maybe you've already talked about some of these, but I haven't been able to listen to my radio all the time. So number one is on these reported alien abductions where there are exams and tests. Are these good or bad guys? Two. Oh, I'm also reading by candlelight because my power's out.
 
 [01:38:40] Art Bell:  
 Where are you?
 
-[01:38:42] Caller 10:  
+[01:38:42] Caller 9:  
 Cahokia, Illinois.
 
 [01:38:44] Art Bell:  
 All right. Would you turn your radio off for us?
 
-[01:38:46] Caller 10:  
+[01:38:46] Caller 9:  
 Oh, I'm sorry. Just a second.
 
 [01:38:48] Art Bell:  
@@ -1101,13 +1101,13 @@ It's all right. That's important to do, everybody. Robert, you might answer very
 [01:38:57] Robert Ghost Wolf:  
 They're both.
 
-[01:38:58] Caller 10:  
+[01:38:58] Caller 9:  
 They're both.
 
 [01:38:58] Robert Ghost Wolf:  
 They're both.
 
-[01:38:59] Caller 10:  
+[01:38:59] Caller 9:  
 How do we know the difference? I don't. I wouldn't think a good guy would perform exams. And
 
 [01:39:05] Art Bell:  
@@ -1116,13 +1116,13 @@ All right, he just answered your question.
 [01:39:06] Robert Ghost Wolf:  
 You usually have a choice if it was if it was good.
 
-[01:39:12] Caller 10:  
+[01:39:12] Caller 9:  
 Okay. Okay. Gotcha. Number two. Where is that now? Okay. Is it is it we the people on this planet that are causing a lot of this quickening to happen?
 
 [01:39:28] Robert Ghost Wolf:  
 We the people are causing it by our our refusal to let down our attitudes. We're causing it by our refusal to acknowledge our connection with the earth, with the mother, with each other. We're causing a situation situation that basically can it cannot exist anymore. We're causing our own ending.
 
-[01:39:52] Caller 10:  
+[01:39:52] Caller 9:  
 Okay, okay. Number three, what do you have to say about the Giza Pyramid?
 
 [01:40:01] Art Bell:  
@@ -1152,13 +1152,13 @@ Yes, he has. He's been here for well over well over a hundred thousand years.
 [01:41:52] Art Bell:  
 West of the Rockies, you're on the air with Robert Ghost Wolf. Hello.
 
-[01:41:55] Caller 11 (Rafael):  
+[01:41:55] Caller 10 (Rafael):  
 Hi, this is Rafael from Bakersfield.
 
 [01:41:57] Art Bell:  
 Yes, sir.
 
-[01:41:58] Caller 11 (Rafael):  
+[01:41:58] Caller 10 (Rafael):  
 Yeah, apparition of the Virgin Mary in Fatima. Some people may believe that they are UFOs too, right? Now there were some writings that were given, and they say the Vatican talked about what's going to happen in the Earth. And now they say that the Vatican decided that those writings we weren't we weren't prepared for them, so they hide them. Do you know anything about that? The same also with with Easter Island. They found some tablets with all writings, and they say that we weren't prepared to to listen to them, and they hide them. Do you know anything about that?
 
 [01:42:34] Robert Ghost Wolf:  
@@ -1173,13 +1173,13 @@ We would be shocked if we knew all that not only Rome knew, but what our governm
 [01:43:32] Art Bell:  
 All right, east of the Rockies, you're on the air with Robert Ghost Wolf. Hello, yes,
 
-[01:43:36] Caller 12 (Mark):  
+[01:43:36] Caller 11 (Mark):  
 Art Bell, Mark and Maddy, Louisiana.
 
 [01:43:38] Art Bell:  
 How you doing? Maddy, Louisiana, yes, sir.
 
-[01:43:39] Caller 12 (Mark):  
+[01:43:39] Caller 11 (Mark):  
 Okay, look, sorry, let me ask this question. It's a two-part question, and then I'll hang up and let Robert answer for me. If there are higher dimensions, or what I like to term them as higher levels of existence, are there also lower dimensions or lower levels of existence? Talk about you know physical existence, not spiritual. I understand.
 
 And secondly, these other these other we'll recall dimensions, but these other levels of existence in those other dimensions or those other level of existence are they are there three dimensional worlds?
@@ -1214,13 +1214,13 @@ Some of them are, yes. Anything lower than a fourth dimensional world is a three
 [01:45:11] Art Bell:  
 All right. East of the Rockies, you're on the air with Robert Ghost Wolf. Hello. Hi,
 
-[01:45:16] Caller 13 (Charles):  
+[01:45:16] Caller 12 (Charles):  
 Art Charles from St. Louis.
 
 [01:45:17] Art Bell:  
 Hi, Charles.
 
-[01:45:18] Caller 13 (Charles):  
+[01:45:18] Caller 12 (Charles):  
 Hi. The first question is, I would like to know what day will Robert be in St. Louis, and do he know anything about the Omac, the Omac tribe in Central America?
 
 [01:45:32] Art Bell:  
@@ -1238,49 +1238,49 @@ I'm going to be in St. Louis between May 16th and May 19th. There's a phone numb
 [01:46:15] Art Bell:  
 Indeed. West of the Rockies, you're on the air with Robert Ghost Wolf. Hello. Hello. Going once, going. Hello.
 
-[01:46:23] Caller 14:  
+[01:46:23] Caller 13:  
 The star cell.
 
 [01:46:23] Art Bell:  
 I can barely hear you, sir.
 
-[01:46:25] Caller 14:  
+[01:46:25] Caller 13:  
 Is this the star cell?
 
 [01:46:26] Art Bell:  
 Yes, it is. Okay.
 
-[01:46:29] Caller 14:  
+[01:46:29] Caller 13:  
 I'll call back later.
 
 [01:46:31] Art Bell:  
 Not while we're here. First time, first time caller line. You're on the air with Robert Ghost Wolf.
 
-[01:46:36] Caller 15:  
+[01:46:36] Caller 14:  
 Hello. Hello.
 
 [01:46:36] Art Bell:  
 Yes. Hi. Where are you?
 
-[01:46:37] Caller 15:  
+[01:46:37] Caller 14:  
 I'm in Walnut Creek, California.
 
 [01:46:39] Art Bell:  
 Walnut Creek. All right.
 
-[01:46:41] Caller 15:  
+[01:46:41] Caller 14:  
 Can I go ahead?
 
 [01:46:42] Art Bell:  
 I hope so.
 
-[01:46:43] Caller 15:  
+[01:46:43] Caller 14:  
 Okay. I have two questions. my first question is, as far as the beings that are the negative beings, my question is, I've heard that our DNA, we originally had something like I don't know something the helixes were, we had more than we do now or something like that. I don't know if it about that. something like they had altered our DNA so where our consciousness is now at a lower level. know
 
 [01:47:15] Robert Ghost Wolf:  
 Yeah they did alter your DNA. The extraterrestrials have altered your DNA. They also caused the split between the hemispheres of the brain, which is why we can't work with the whole entirety of the brain. Which is why we use meditation, and we've been given the gift the breath to help put those hemispheres together, so we can see things through the dimensional level. So so we can see things through our spirit eye, which is our our third eye. This all has to do with with the body. It's real. It's not it's not a metaphor. you you you have within you the the strains of twenty two different beings within your DNA, but right now you're probably most people are probably using less than eight.
 
-[01:47:56] Caller 15:  
+[01:47:56] Caller 14:  
 Okay, all right. and my second question was also I've heard of the Pleiadians, which are another star group, and their involvement. I guess. I mean, let's see. I've read a book by Barbara Marciniak, or I've heard of the book, and there's a lot of information from them as far as the end times and whatnot. And but I guess there there's no involvement with them and us except for just their information. Is that true? Or
 
 [01:48:23] Robert Ghost Wolf:  
@@ -1289,8 +1289,11 @@ Well, there's been a lot of involvement with the Pleiadians. It was the Pleiadia
 [01:48:58] Art Bell:  
 All right. East of the Rockies, you're on the air with Robert Ghost Wolf.
 
-[01:49:02] Caller 16:  
-Hello. Hi. Hi. Yeah, I would like to talk about like what his beliefs, like what the crucifixion of Christ and like towards Christianity in the Bible.
+[01:49:01] Art Bell:  
+Hello.
+
+[01:49:02] Caller 15:  
+Hi. Hi. Yeah, I would like to talk about like what his beliefs, like what the crucifixion of Christ and like towards Christianity in the Bible.
 
 [01:49:09] Art Bell:  
 All right. How does Christianity, Robert, mix in with everything else?
@@ -1301,25 +1304,25 @@ Everything's a truth, Art. Everything's a truth. I just wish that they hadn't el
 [01:49:55] Art Bell:  
 Maybe time for one more first time caller line. You're on the air with Robert Ghost Wolf. Hello, hello,
 
-[01:50:00] Caller 17:  
+[01:50:00] Caller 16:  
 Hello.
 
 [01:50:02] Robert Ghost Wolf:  
 Hi.
 
-[01:50:04] Caller 17:  
+[01:50:04] Caller 16:  
 Is this the Art Bell show?
 
 [01:50:05] Art Bell:  
 Yes. Where are you?
 
-[01:50:06] Caller 17:  
+[01:50:06] Caller 16:  
 I am in Canyon Country, California.
 
 [01:50:09] Art Bell:  
 All right. Go right ahead. We've only got a minute.
 
-[01:50:11] Caller 17:  
+[01:50:11] Caller 16:  
 Okay. I just wanted to say, that do you know about the pyramids that they give off a culminar frequency to power the Giza pyramid, and that that is actually a counterbalance for this planet? And as the spiritual energy or the spiral of energy, it is coming, which is the second coming of Christ. Do you know anything about that? The consciousness is basically what he is.
 
 [01:50:39] Robert Ghost Wolf:  

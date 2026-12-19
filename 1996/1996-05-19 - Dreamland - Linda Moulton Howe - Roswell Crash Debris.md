@@ -142,7 +142,7 @@ It would, it would burn through that and hit the inside as well.
 [00:19:02] Linda Moulton Howe (recording):  
 Right, like an M&M, like a coated M&M candy.
 
-[00:19:06] Unknown Speaker 1 (recording):  
+[00:19:06] Charlie Maak (recording):  
 Yeah, yeah.
 
 [00:19:07] Linda Moulton Howe (recording):  
@@ -151,13 +151,13 @@ And aluminum might be the outside, and something on the inside, whatever is coat
 [00:19:18] Charlie Maak (recording):  
 That's exactly right.
 
-[00:19:20] Unknown Speaker 2 (recording):  
+[00:19:20] Charlie Maak (recording):  
 Yeah, yeah.
 
 [00:19:23] Linda Moulton Howe (recording):  
 And that's what it has to get on the inside to cut through a whole piece. Right. But if it gets to you from all of your experience, that there would be five punchouts that were scrap material from alloy production that would each weigh exactly 150 milligrams.
 
-[00:19:46] Unknown Speaker 3 (recording):  
+[00:19:46] Charlie Maak (recording):  
 The
 
 [00:19:50] Charlie Maak (recording):  
@@ -166,7 +166,7 @@ The means by which it was punched, the tooling would have to be in order to hold
 [00:20:08] Linda Moulton Howe (recording):  
 So it is not normal for scrap aluminum punch-out material that's thrown away to end up looking identical, being exactly the same size and weighing exactly the same.
 
-[00:20:25] Unknown Speaker 4 (recording):  
+[00:20:25] Charlie Maak (recording):  
 Right.
 
 [00:20:27] Linda Moulton Howe:  
