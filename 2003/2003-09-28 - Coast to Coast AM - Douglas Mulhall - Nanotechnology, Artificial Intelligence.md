@@ -221,7 +221,10 @@ Hello, Patrick.
 I've got a comment about last night's show. Okay. And the overwhelming sentiment was that there were no good guys out there in space. It was just the grays against us.
 
 [00:34:44] Art Bell:  
-Oh no no no no no no no no no no no not true. The certainly, David feels that at least the odds are fifty-fifty with regard to you know whether there are friends or our enemies. He's not saying that he's definitely right. He's simply saying, look, everybody out there has been saying the other warm, friendly, fuzzy little guys are going to save our butts. Well, you know, don't depend on that. Is what he's saying.
+Oh no no no no no no no no no no no not true. The certainly, David feels that at least the odds are fifty-fifty with regard to you know whether there are friends or our enemies. He's not saying that he's definitely right. He's simply saying, look, everybody out there has been saying they're warm, friendly, fuzzy little guys are going to save our butts. Well, you know, "don't depend on that" is what he's saying.
+
+[00:35:14] Caller 4 (Patrick):  
+I see.
 
 [00:35:15] Caller 4 (Patrick):  
 Well, I've also run across some information that may or may not be true. Maybe okay. If you're an abductee, you can try this out, I guess. I read the story about a guy who was out in his lawn and he saw his wife being beamed up to a ship or something, and he yelled out, "Stop or my God will crush your ship." And and they looked at him confused and said, "Well, okay." We then they dropped her. I guess they don't understand what God is or don't understand that whole thing. So I guess if you're a religious person or not, you can try it out. It didn't work.
