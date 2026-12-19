@@ -1456,10 +1456,10 @@ I'm in Gig Harbor.
 Gig Harbor, Washington. All right.
 
 [01:47:02] Caller 15:  
-Yeah,
+Yeah, KBI.
 
 [01:47:03] Art Bell:  
-KBI. Yes, go right ahead.
+Yes, go right ahead.
 
 [01:47:04] Caller 15:  
 A very weird time loss, and I think the whole town experienced the same thing, Art.

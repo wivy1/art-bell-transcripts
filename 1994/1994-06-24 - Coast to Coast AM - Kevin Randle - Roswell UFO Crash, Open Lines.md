@@ -912,13 +912,13 @@ Okay.
 [01:06:24] Art Bell:  
 All right, Wild card line, you're on the air with Kevin Randle. Hello.
 
-[01:06:27] Caller 9:  
-Hi, Art. This is [unclear: Adino] in SeaTac.
+[01:06:27] Caller 9 (Dino):  
+Hi, Art. This is Dino in SeaTac.
 
 [01:06:30] Art Bell:  
 SeaTac, Washington. Yes.
 
-[01:06:31] Caller 9:  
+[01:06:31] Caller 9 (Dino):  
 That's right. Kevin, I wanted to ask you, any idea where the remains of the crash would be kept now at this present time? And also, I would assume that if the government had recovered bodies, that they would also have them still. Do you have any idea where that would be?
 
 [01:06:55] Kevin Randle:  
@@ -1136,13 +1136,16 @@ I certainly am.
 All right, good. On the wild card line, you're on the air with Kevin Randle. Hello.
 
 [01:17:38] Caller 14:  
-Good morning, Art. Good morning, Kevin. Good -
+Good morning, Art. Good morning, Kevin.
 
 [01:17:40] Kevin Randle:  
-Morning.
+Good morning.
 
 [01:17:41] Caller 14:  
-Kevin. I have a question about the movie that I saw quite a few years ago called - it was either Hangar 18 or Hangar 19. Hangar 18.
+Kevin. I have a question about the movie that I saw quite a few years ago called - it was either Hangar 18 or Hangar 19.
+
+[01:17:48] Kevin Randle:  
+Hangar 18.
 
 [01:17:49] Art Bell:  
 Oh, yes.
