@@ -638,7 +638,7 @@ Well,
 Maybe
 
 [00:45:51] Richard C. Hoagland:  
-Mine. I've been told it's yours.
+Mine. I don't know whether it's yours.
 
 [00:45:54] Richard C. Hoagland:  
 Anyway.

@@ -327,7 +327,13 @@ Consequently, well, they're not really tame, but we get an awful lot of reports 
 There was also Ray, wasn't there a recent? I can't remember. Was it Hard Copy or one of those shows? They were doing a Hollywood shoot. Yes. And they were inside the car, and they filmed this creature which walked across. You know what we saw on the screen. They were shooting through the car window. Uh huh. Are you familiar with that? Yeah,
 
 [00:35:09] Ray Crowe:  
-It's very familiar. As a matter of fact, we've studied that tape very closely. We had the original, quite a bit of different imagine, but the point is, is if you look at it real close, it almost seems like it's baggy in the legs. The feet are white. Our impression is that it's wearing tennis shoes. No, we don't think too much of that film. It might very well be real, but I don't think so. As a matter of fact, to tell the truth, the news media isn't really very discriminating. They're pretty sensationalistic, actually. So, if something is reported on the newspaper or the TV or something like that to your listeners, you know, I'd take take very seriously the possibility of being
+It's very familiar. As a matter of fact, we've studied that tape very closely. We had the original, quite a bit of different language than what they had on TV, on Hard Copy.
+
+[00:35:16] Art Bell:  
+I can imagine.
+
+[00:35:18] Ray Crowe:  
+But the point is, is if you look at it real close, it almost seems like it's baggy in the legs. The feet are white. Our impression is that it's wearing tennis shoes. No, we don't think too much of that film. It might very well be real, but I don't think so. As a matter of fact, to tell the truth, the news media isn't really very discriminating. They're pretty sensationalistic, actually. So, if something is reported on the newspaper or the TV or something like that to your listeners, you know, I'd take take very seriously the possibility of being
 
 [00:35:54] Art Bell:  
 Hoaxed. All right, let me extend that now. There is a fellow named Cliff Crook. Yes.

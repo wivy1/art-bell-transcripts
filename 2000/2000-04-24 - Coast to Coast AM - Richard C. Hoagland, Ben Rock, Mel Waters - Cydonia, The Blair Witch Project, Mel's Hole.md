@@ -587,7 +587,7 @@ You get that eerie sense, and then your brain puts together that it is the moon.
 Yeah, sure. That's happened to everybody.
 
 [00:25:32] Mel Waters:  
-You get, but that feeling is like the you get you got that feeling a lot around the hole there. Oh, that's you. You felt that feeling. It was that kind of feeling that you would have. You get that sense that you were constantly surprised by the moon during the day or during the night. Didn't matter if the moon was in, the moon was out. Didn't matter. That was the sensation, and I finally was able to nail it down. It occurred to me, and I said, "That's the same feeling I used to get." You know, when I was at my property, it was that strange feeling.
+You get, but that feeling is like the you get you got that feeling a lot around the hole there. Oh, that's you. You felt that feeling. It was that kind of feeling that you would have. You get that sense that you were constantly surprised by the moon during the day or during the night. It didn't matter if the moon was in, the moon was out. It didn't matter. That was the sensation, and I finally was able to nail it down. It occurred to me, and I said, "That's the same feeling I used to get." You know, when I was at my property, it was that strange feeling.
 
 [00:26:06] Art Bell:  
 Well, you said there was one other thing too that happened with that hole that was unusual. Besides the story about the dog,
@@ -1106,7 +1106,7 @@ When I woke up there, you know, I had nothing on me. Had no identification. Had 
 Yeah.
 
 [00:46:29] Mel Waters:  
-As in my clothes, I oriented myself down there. I looked around. I noticed there was pain in my arm. I rolled up my sleeve. It looked like looking at my elbow now here. Looked like, what would you say? An IV was taped to my skin.
+As in my clothes, I oriented myself down there. I looked around. I noticed there was pain in my arm. I rolled up my sleeve. It looked like looking at my elbow now here. It looked like, what would you say? An IV was taped to my skin.
 
 [00:46:49] Art Bell:  
 Yeah.
@@ -1310,7 +1310,7 @@ Number three, there was some paving of roads, and these were all things that wer
 Gotcha.
 
 [00:53:02] Mel Waters:  
-And so basically, I had lost all rights to the property out there. Period. The sad thing about it was I was giving my former wife because we kind of had an agreement there that if I were to profit from the property, I would, you know, take care of her. We had, you know, we, you know, we didn't have enough there to keep a marriage going, but certainly didn't have anything against her. I was giving her $25,000 a month.
+And so basically, I had lost all rights to the property out there. Period. The sad thing about it was I was giving my former wife because we kind of had an agreement there that if I were to profit from the property, I would, you know, take care of her. We had, you know, we didn't, you know, we didn't have enough there to keep a marriage going, but certainly didn't have anything against her. I was giving her $25,000 a month.
 
 [00:53:28] Art Bell:  
 Oh, it's pretty generous.

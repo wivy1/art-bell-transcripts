@@ -467,7 +467,7 @@ Yes.
 And it just went to the bottom of the mountain, and it went straight down at the bottom.
 
 [00:35:26] Art Bell:  
-Well, it's very likely that you saw a falling bolide or something of that sort, or something with pods and seeds. And if you'd remained in that camping spot, something eventually would have crawled over that hill you spoke about, and all we would have found would been some toenail clippings. Wildcard line, you're on the air.
+Well, it's very likely that you saw a falling bolide or something of that sort, or something with pods and seeds. And if you'd remained in that camping spot, something eventually would have crawled over that hill you spoke about, and all we would have found would have been some toenail clippings. Wildcard line, you're on the air.
 
 [00:35:52] Caller 9:  
 Yeah, Art. Yeah. I wanted to talk to you about the energy problem.
@@ -2639,13 +2639,13 @@ No, no. I think I hit your back.
 I couldn't remember it. Now I know why, because it wasn't me.
 
 [02:35:54] Caller 20:  
-Right. I'm. I've been probably listening for a few years, and this is probably the first time I ever called, only because when he mentioned that, my brother had mentioned to me something. I'm very scientific person, metallurgist from Wright State University, and I'm pretty tactile, pretty scientific. I have to see it, touch it, feel it.
+Right. I'm. I've been probably listening for a few years, and this is probably the first time I ever called, only because when he mentioned that, my brother had mentioned to me something. I'm a very scientific person, a metallurgist from Wright State University, and I'm pretty tactile, pretty scientific. I have to see it, touch it, feel it.
 
 [02:36:19] Art Bell:  
 That's me too.
 
 [02:36:19] Caller 20:  
-And my brother had mentioned that there's a campground not too far from Dayton. I think it's southeast. I'm not sure. It's called Fort Ancient. It's or Camp Kern actually, and it's near an old Indian burial because that's where the Miamisburg Indians, the Miami, the Miamis, the Bur, the got the mound builders are all in that area. But the reason I wanted to call is because he had mentioned that he had seen something late into the night, very similar about that, and I realized that you've got Wright-Pat Air Force Base right there, Project Blue Book, all the things from the '70s, and that's where a lot of experimental airplanes are probably being used. I used to work on the base as a citizen, so I never would be able to get into any of those, you know, neat little areas. But I wouldn't doubt it if it was something military, especially with Wright-Pat Air Force Base just being right there near Dayton, Ohio.
+And my brother had mentioned that there's a campground not too far from Dayton. I think it's southeast. I'm not sure. It's called Fort Ancient. It's or Camp Kern actually, and it's near an old Indian burial because that's where the Miamisburg Indians, the Miami, the Miamis, the Bur, the got the mound builders are all in that area. But the only reason I wanted to call is because he had mentioned that he had seen something late into the night, very similar about that, and I realized that you've got Wright-Pat Air Force Base right there, Project Blue Book, all the things from the '70s, and that's where a lot of experimental airplanes are probably being used. I used to work on the base as a citizen, so I never would be able to get into any of those, you know, neat little areas. But I wouldn't doubt it if it was something military, especially with Wright-Pat Air Force Base just being right there near Dayton, Ohio.
 
 [02:37:17] Art Bell:  
 Yeah, but a wagon wheel.

@@ -224,7 +224,7 @@ Yes, you do, and you can look forward to that. You think about that all tonight,
 Thank you.
 
 [00:17:00] Art Bell:  
-Linda, now back in the middle of the horrendous storm, and it is a bad one now, smashing the Northeast. Dreamland. We'll be right back with Native American Robert Morning Sky. Should be an interesting
+Linda, now back in the middle of the horrendous storm, and it is a bad one now, smashing the Northeast. Dreamland. We'll be right back with Native American Robert Morning Sky. Should be an interesting evening. Stay right there.
 
 [00:17:45] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
@@ -1026,7 +1026,7 @@ The glyphs, yes.
 Well, you know what's really strange about that is that Jung believed that UFOs were manifested from man's belief in them, and it's almost as if the I-beam would be like the structure of the female creative creativeness of the universe, and the Warrior Woman would be the would be the collective unconscious. What does Robert think of that?
 
 [01:38:49] Robert Morning Sky:  
-I'm not quite sure I understand understand the the thrust of what you are saying. I can only suggest again that the decipherment that we are community, I I do not know actually what its contents are. I am suggesting a translation, which is much more innocuous. It's much more simple. It simply was addressing what a warrior woman might say: "I am ready. I am prepared." That kind of thing. You may very well be correct. The problem that I have is that the videos and the slides I have seen do not show a complete beam. It does not give us the context. It only gives us a couple of small pieces.
+I'm not quite sure I understand understand the the thrust of what you are saying. I can only suggest again that the decipherment that we are offering to the research community, I I do not know actually what its contents are. I am suggesting a translation, which is much more innocuous. It's much more simple. It simply was addressing what a warrior woman might say: "I am ready. I am prepared." That kind of thing. You may very well be correct. The problem that I have is that the videos and the slides I have seen do not show a complete beam. It does not give us the context. It only gives us a couple of small pieces.
 
 [01:39:34] Caller 12 (Gregory):  
 Well, it would be sort of like like the bone or like the noggle, I guess what what shamanism would say would be a part of the noggle.

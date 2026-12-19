@@ -791,7 +791,7 @@ Well, I'd... by that time, I'd spent 10 years as an installing dealer of these s
 Sure.
 
 [00:52:22] Richard Perez:  
-Which was a generator, and you know, it would run for a TV, light bulb, 600-watt load on a six or seven thousand watt generator, predictable results, incredibly high power bills, propane bills, gas bills, diesel bills-you know, whatever you're fueling it with.
+Which was a generator, and you know, it would run for a TV, light bulb, 600-watt load on a 6,000- or 7,000-watt generator, predictable results, incredibly high power bills, propane bills, gas bills, diesel bills-you know, whatever you're fueling it with.
 
 [00:52:38] Art Bell:  
 Sure.
@@ -1873,7 +1873,7 @@ Well, in a townhouse, it's going to be very difficult for you to get off the gri
 I do, but it's common areas considered.
 
 [02:04:21] Richard Perez:  
-Okay, you know, I'm amazed that a lot of homeowners associations in subdivisions and townhouses and whatnot have all these prohibitions against putting things like solar on your roof.
+Okay, you know, I'm amazed that a lot of homeowners associations and subdivisions and townhouses and whatnot have all these prohibitions against putting things like solar on your roof.
 
 [02:04:32] Art Bell:  
 Right.
@@ -2080,7 +2080,7 @@ Yeah,
 Closing the beach. Yep, the economy's ruined. Yep, bad scenario. So they're spending all these millions to get it fixed, and the problem is still going to exist. So it's a mess out here, and I am in the process of actually. I'm an electrician.
 
 [02:20:57] Art Bell:  
-Well, look, here's the bottom line. It is, it's harmful to the. We didn't even really get into this, but to burn coal and oil, to generate power, is ultimately harmful to the ecology. It's harmful to our environment, and you know that's like a whole separate argument. But in order to get you interested in beginning to change something, I don't even think we need to talk about the environment. It's something that- it's so serious; it's not even funny. But it's not going to get people's attention. It's not going to get them to change. I just know it. I know how people are. Saving half on your power bill, that will get you to change. For that, you will change, and I understand that. I'm not in any way criticizing you because I understand how people are. So rather than approach it from an ecological point of view, although this caller is certainly absolutely correct, I don't think that's the way to sell people on beginning to really save and getting off the grid and all the rest of it. I just don't think it's a way, but he's absolutely correct. I mean, you know, we're fouling our nest, folks. Wildcard line, you're on the air.
+Well, look, here's the bottom line. It is, it's harmful to the. We didn't even really get into this, but to burn coal and oil, to generate power, is ultimately harmful to the ecology. It's harmful to our environment, and you know that's like a whole separate argument. But in order to get you interested in beginning to change something, I don't even think we need to talk about the environment. It's something that- it's so serious; it's not even funny. But it's not going to get people's attention. It's not going to get them to change. I just know it. I know how people are. Saving half on your power bill, that will get you to change. For that, you will change, and I understand that. I'm not in any way criticizing you because I understand how people are. So rather than approach it from an ecological point of view, although this caller is certainly absolutely correct, I don't think that's the way to sell people on beginning to really save and getting off the grid and all the rest of it. I just don't think it's the way, but he's absolutely correct. I mean, you know, we're fouling our nest, folks. Wildcard line, you're on the air.
 
 [02:22:18] Caller 15:  
 Hey, all right, I made it through.

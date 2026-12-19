@@ -397,7 +397,7 @@ Well, it was years later under regressive hypnosis. We thought that was it, and 
 Bob, did you recollect roughly the way she has just explained it?
 
 [00:54:18] Bob Luca:  
-Oh yes, exactly, exactly. I just thought it was a very strange incident until until undergoing regressive hypnosis. But the thing is, this is this was the particular incident that made me open my eyes to the spiritual aspect of the whole phenomenon, because I saw I did see Betty change into where the color just drained out, or into being what I saw white and another form of a human being, but having no no distinct features, you can see almost through her as the others that were on the other side of the craft with her.
+Oh yes, exactly, exactly. I just thought it was a very strange incident until until undergoing regressive hypnosis. But the thing is, this is this was the particular incident that made me open my eyes to the spiritual aspect of the whole phenomenon, because I saw I did see Betty change into where the color just drained out of her and she became what I saw white and another form of a human being, but having no no distinct features, you can see almost through her as the others that were on the other side of the craft with her.
 
 [00:54:51] Art Bell:  
 All right, Bob and Betty, hold it right there. We'll be back to you both after the break here at the bottom of the hour. Betty Andreasson Luca and her husband Bob back in a moment from the High Desert. You're listening to Dreamland. I'm Art Bell. 

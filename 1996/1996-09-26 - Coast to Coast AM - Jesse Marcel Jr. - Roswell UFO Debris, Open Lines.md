@@ -2447,13 +2447,19 @@ Man, still, you had that strange automated telephone thing. Did you figure out w
 Well, I'm working on the the idea of an alarm system right now, but no, it's not settled yet.
 
 [02:08:03] Caller 23:  
-No problem. Well, I heard the sound yesterday, on, and if it's the same one, you can find out. Unfortunately, I don't have the telephone number here for you, but I'm sure I can get it to you. U.S. Naval Observatory you, I think, two pitches and a tone.
+No problem. Well, I heard the sound yesterday, on, and if it's the same one, you can find out. Unfortunately, I don't have the telephone number here for you, but I'm sure I can get it to you. U.S. Naval Observatory has a time telephone number to call.
+
+[02:08:17] Art Bell:  
+Right.
+
+[02:08:17] Caller 23:  
+And it gives you, I think, two pitches and a tone.
 
 [02:08:21] Art Bell:  
-Right, and it's
+Right.
 
 [02:08:22] Caller 23:  
-Not looking for anything back. They're just voice mail. Real quick, takes about seven seconds.
+And it's not looking for anything back. They're just voice mail. Real quick, takes about seven seconds.
 
 [02:08:25] Art Bell:  
 Well, this thing was looking for an answer of some kind. And

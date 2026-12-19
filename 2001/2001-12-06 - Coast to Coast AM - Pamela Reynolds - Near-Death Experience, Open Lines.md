@@ -1835,7 +1835,7 @@ Oh man, did I crash? I'll tell you what. It shocked me, Pam.
 Crash landing.
 
 [01:29:49] Art Bell:  
-I crash landed, and I was when I came to. When I was came back, I woke up my wife and I said, "Oh my God, you wouldn't believe what just happened." And I was telling her about it, and that's not a good thing to wake up your wife like. But I, you know, I couldn't stop talking about it. I was so excited. It was so amazing what happened to me. It was like I took a shot like the fastest elevator up you've ever.
+I crash landed, and I was when I came to. When I was came back, I woke up my wife and I said, "Oh my God, you wouldn't believe what just happened." And I was telling her about it, and that's not a good thing to wake up your wife like that. But I, you know, I couldn't stop talking about it. I was so excited. It was so amazing what happened to me. It was like I took a shot like the fastest elevator up you've ever.
 
 [01:30:12] Pamela Reynolds:  
 Mm-hmm.
@@ -2642,7 +2642,7 @@ Yeah, that's what I'm talking about.
 Oh yeah, I've been there.
 
 [02:08:23] Caller 11 (Joanne):  
-And I have found three people, so that's why I ask. And I don't know if you have anyone who is alive that you could ask that question of. If when you were a child, perhaps that might have happened to you. But I know three people who have had either aneurysms or one was cancer, in which they did live through it. But they had all the thing in common that they had had the wind knocked out of them, which means they set a negative thought up in their mind, which said, "I'm going to die if I do not get my breath back." And those literal words were like an energy that was set up there. That's what I'm postulating. I'm going to die if I don't get my breath back, and then it takes many years before it manifests. With these people, it took around you know twenty some odd years before it manifested. And so anyway, that was the question. And then I had a so you know it'd be really interesting if you could find from a sister, a brother, or anyone else that was living if they know if that ever happened to you. Right. And the other comment I had was on where you went when you went out of your body. I've done some research on that too. I'm actually writing a book called Breaking Age Barriers, subtitle In Search of the Fountain of Youth.
+And I have found three people, so that's why I ask. And I don't know if you have anyone who is alive that you could ask that question of. If when you were a child, perhaps that might have happened to you. But I know three people who have had either aneurysms or one was cancer, in which they did live through it. But they had all the thing in common that they had had the wind knocked out of them, which means they set a negative thought up in their mind, which said, "I'm going to die if I do not get my breath back." And those literal words were like an energy that was set up there. That's what I'm postulating. I'm going to die if I don't get my breath back, and then it takes many years before it manifests. With these people, it took around you know twenty some odd years before it manifested. And so anyway, that was the question. And then I had a so you know it'd be really interesting if you could find from a sister, or brother, or anyone else that was living if they know if that ever happened to you. Right. And the other comment I had was on where you went when you went out of your body. I've done some research on that too. I'm actually writing a book called Breaking Age Barriers, subtitle In Search of the Fountain of Youth.
 
 [02:09:43] Art Bell:  
 Plug, plug. All right. Where do you think she went?
@@ -2738,7 +2738,7 @@ And some of this information, then, as time goes on, is becoming more clear to y
 Exactly, exactly. It seems to pop up as I need it.
 
 [02:13:30] Caller 12 (Adam):  
-That's yeah. That was my other question: was how clear is it? It's like when you have a dream when you're awake. Immediately, you have this very vivid you know image of what the dream was. And then as it goes, you sort of lose it. I guess this is the opposite.
+That's yeah. That was my other question: was how clear is it? It's like when you have a dream, when you awake, immediately, you have this very vivid you know image of what the dream was. And then as it goes, you sort of lose it. I guess this is the opposite.
 
 [02:13:42] Pamela Reynolds:  
 Exactly.
