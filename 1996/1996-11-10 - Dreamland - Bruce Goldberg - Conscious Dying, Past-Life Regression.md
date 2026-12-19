@@ -1100,13 +1100,19 @@ I mean, was that like several months ago?
 No, I would say about a month ago. All right,
 
 [01:06:00] Bruce Goldberg:  
-When that happened, this is what I was discussing earlier. I don't know if you heard the beginning. No, I didn't. When your bereavement or grief really, basically for the most part, stops, your the souls of your parents enter the white light, and they will now be going on to what we call the soul plane to reincarnate. Right. So if you're concerned about them being a troubled spirit because they they died, let's say, reasonably, traumatically in a car accident, their souls are now at peace now. Right. No, that's why I'm
+When that happened, this is what I was discussing earlier. I don't know if you heard the beginning of the show.
+
+[01:06:03] Caller 4 (Maria):  
+No, I didn't.
+
+[01:06:04] Bruce Goldberg:  
+When your bereavement or grief really, basically for the most part, stops, your the souls of your parents enter the white light, and they will now be going on to what we call the soul plane to reincarnate. Right. So if you're concerned about them being a troubled spirit because they they died, let's say, reasonably, traumatically in a car accident, their souls are now at peace now. Right.
 
 [01:06:22] Caller 4 (Maria):  
-Comfortable with that. Pardon
+No, that's why I'm comfortable with that.
 
 [01:06:24] Bruce Goldberg:  
-Me.
+Pardon me?
 
 [01:06:24] Caller 4 (Maria):  
 I'm comfortable with that thought. I know they're at peace.

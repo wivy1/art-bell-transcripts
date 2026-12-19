@@ -1117,7 +1117,13 @@ Well, for me, it was a bolt of lightning.
 Right. Well, that's what killed you, I guess. Right.
 
 [01:50:11] Dannion Brinkley:  
-Yeah. For see, for me, it was a bolt of lightning, what that bolt of lightning did brought me to do hospice work.
+Yeah. For see, for me, it was a bolt of lightning, what that bolt of lightning did -
+
+[01:50:14] Caller 3 (Sean):  
+I tell you, sir, there is a hell.
+
+[01:50:15] Dannion Brinkley:  
+It brought me to do hospice work.
 
 [01:50:17] Caller 3 (Sean):  
 There really is a hell.
