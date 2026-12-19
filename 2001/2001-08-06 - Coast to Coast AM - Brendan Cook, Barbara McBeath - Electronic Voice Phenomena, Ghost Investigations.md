@@ -2374,8 +2374,11 @@ KHVH, yes, of course.
 [02:23:31] Caller 13 (Christopher):  
 And Art, I just want to say, first of all, I'm glad you're back, and I hope your back is good because I've been there. I've had those back problems, and they're not fun.
 
+[02:23:40] Brendan Cook:  
+All right.
+
 [02:23:40] Art Bell:  
-All right, thank you.
+Thank you.
 
 [02:23:41] Caller 13 (Christopher):  
 So, and now what I'd like to say to Brendan, I seem to recall at one point or another somebody was using a television set to try to communicate with the other side. Do you know anything about that? And have you ever considered using that?
@@ -2449,8 +2452,11 @@ Right.
 [02:27:51] Barbara McBeath:  
 Yes.
 
-[02:27:51] Brendan Cook:  
-Yes. We have actually within the last few months realized that before a lot of EVPs we will get a pop or a bang or some kind of weird snap sound. Yeah, that's a precursor to the voice.
+[02:27:51] Art Bell:  
+Yes.
+
+[02:27:52] Brendan Cook:  
+We have actually within the last few months realized that before a lot of EVPs we will get a pop or a bang or some kind of weird snap sound. Yeah, that's a precursor to the voice.
 
 [02:28:05] Art Bell:  
 Huh.
