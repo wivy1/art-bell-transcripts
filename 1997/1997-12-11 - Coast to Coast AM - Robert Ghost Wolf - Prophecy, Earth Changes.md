@@ -1127,10 +1127,19 @@ All right.
 You know, I think that we that the holes are causing it's like you have a biosphere and inside the biosphere everything's working along like a little motor and it's all working in harmony and all of a sudden you start to put holes in it and what happens is it no longer has a point of reference and then what you have is chaos, which is what we're experiencing now.
 
 [02:16:27] Art Bell:  
-Indeed, boy, we sure do have just now I was able to gain access to my own website, so people might gingerly try it at `www.artbell.com`. One phone call at a time. It just came up. Yeah, that's it. East of the Rockies, you're on the air with Robert Ghost Wolf. Hi.
+Indeed. Boy, we sure do have chaos. Interestingly, just now I was able to gain access to my own website, so people might gingerly try it at `www.artbell.com`.
+
+[02:16:40] Robert Ghost Wolf:  
+One phone call at a time.
+
+[02:16:42] Art Bell:  
+It just came up. Yeah, that's it. East of the Rockies, you're on the air with Robert Ghost Wolf. Hi.
 
 [02:16:48] Caller 3 (Steve):  
-Hi, hi, Robert. Hello.
+Hi, hi, Robert.
+
+[02:16:49] Robert Ghost Wolf:  
+Hello.
 
 [02:16:51] Art Bell:  
 Where are you, sir?
