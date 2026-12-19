@@ -984,8 +984,8 @@ Well, when you look at at Florida, Gulf Breeze is up in the in the curve as as y
 [01:05:51] Art Bell:  
 Maybe there's something just generally weird about Florida and the water adjacent to it. Who knows? East of the Rockies, you're on the air with Captain Bill Miller. Hi.
 
-[01:06:01] Caller 7 (Dave):  
-I'm Dave, St. Petersburg, Florida.
+[01:06:00] Caller 7 (Dave):  
+Hi, Art. I'm Dave, St. Petersburg, Florida.
 
 [01:06:04] Art Bell:  
 Yes, you've got us all.

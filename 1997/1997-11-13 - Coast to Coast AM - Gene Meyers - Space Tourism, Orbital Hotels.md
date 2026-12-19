@@ -656,10 +656,10 @@ Well, if they would have been able to launch that thing into orbit, or even do t
 Yes,
 
 [01:17:58] Gene Meyers:  
-Before they sent it off, that could have saved him a fortune, or recovery and
+Before they sent it off, that could have saved him a fortune.
 
-[01:18:03] Art Bell:  
-Repair,
+[01:18:01] Art Bell:  
+Or recovery and repair.
 
 [01:18:04] Gene Meyers:  
 Or take a hundred, you know, scientists from JPL and put them on board one of these stations and fire the whole thing out to Mars with a complete laboratory in orbit, and you know, let them have their landers go down, retrieve stuff, and bring it up to the station rather than the kind of piddling way that you know they're going at it now. What they're doing is, you know, it's a it's an incredible feat these newer missions that they're launching. But you know, guys like Hoagland, how much you think he'd be willing to pay to get on that first flight to Mars, or even the one going around, you know, around the Moon?

@@ -1488,10 +1488,10 @@ Oahu, the big one.
 Yeah.
 
 [02:09:45] Art Bell:  
-No, the main one, not the. The main one.
+No, the main one, not the big one.
 
-[02:09:47] Caller 1 (Cat):  
-Yeah. I actually moved here from Humboldt County.
+[02:09:46] Caller 1 (Cat):  
+The main one, yeah. I actually moved here from Humboldt County.
 
 [02:09:50] Art Bell:  
 Well.
@@ -1686,7 +1686,7 @@ The little boy looking through the window.
 Oh, it's Three Men.
 
 [02:21:32] Art Bell:  
-Oh, Three Men and a Baby. Yeah. Now that's real. That's real. Somehow, I forget the story or how it happened, but one frame, one frame in that movie really is there, and you can find that frame of that child looking out the window. You can find that. There's no question about it. You can actually find it in the movie. You can go rent the movie if you have very good VCR, and you go frame by frame, you can find that. I. It'll give you the chills, but I'm not sure you want to, but you can. West of the Rockies. You're on the air with Laurie Jacobson. Hello.
+Oh, Three Men and a Baby. Yeah. Now that's real. That's real. Somehow, I forget the story or how it happened, but one frame, one frame in that movie really is there, and you can find that frame of that child looking out the window. You can find that. There's no question about it. You can actually find it in the movie. You can go rent the movie if you have a very good VCR, and you can go frame by frame, you can find that. I. It'll give you the chills, but I'm not sure you want to, but you can. West of the Rockies. You're on the air with Laurie Jacobson. Hello.
 
 [02:22:13] Caller 4:  
 Good evening, Art and Laurie.

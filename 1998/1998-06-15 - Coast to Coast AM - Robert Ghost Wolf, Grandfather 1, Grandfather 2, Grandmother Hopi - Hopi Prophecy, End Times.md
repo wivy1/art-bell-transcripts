@@ -938,7 +938,7 @@ I want to. I really, really, really want to get back.
 Okay, because there's someone up here. I think you got to talk to, pertain to this issue. I was just wondering what the position of Grandfather was with the Hopi people, and I'd like to comment after that, if I could.
 
 [02:28:43] Robert Ghost Wolf:  
-I don't understand the position.
+I don't understand the question.
 
 [02:28:44] Caller 7 (Pat):  
 The position. He probably had a role, or what did he do? Was he a shaman, or just a craftsman, a farmer? It's very important to the.
