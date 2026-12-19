@@ -1241,7 +1241,7 @@ Issued that famous line at the end: "Wanna take a ride?" You remember that? Yeah
 I'll certainly pass that on. Yeah. I'd say that would really tickle him.
 
 [02:47:14] Art Bell:  
-You might tickle him. I don't know. You never know. But he, you know, in all the contacts I've had with Bob, I've always had that sort of lingering feeling. Well, anyway, listen. What's NIDS going to be doing from here forward? Where is the research headed?
+Well, it might tickle him. I don't know. You never know. But he, you know, in all the contacts I've had with Bob, I've always had that sort of lingering feeling. Well, anyway, listen. What's NIDS going to be doing from here forward? Where is the research headed?
 
 [02:47:31] Colm Kelleher:  
 Well, you know, mostly we're going to be accelerating what we've been doing already, looking for patterns, and I don't know if you've had anybody on your show in the past talking about local sidereal time.

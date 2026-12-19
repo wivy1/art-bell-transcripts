@@ -3097,7 +3097,7 @@ Yeah.
 Good God. Anyway, Vic. I mean, I can. I can.
 
 [02:03:47] Caller 70 (Vic):  
-My story is.
+The rest of my story is—
 
 [02:03:48] Art Bell:  
 I can submit it to a jury right now, Vic.
@@ -3382,7 +3382,7 @@ I know. The Darwin Awards never lie.
 Yeah, well, this particular one. That's why you know I wanted to use it so much because everyone thinks it's true, but it's not. Arizona Department of Public Safety even has a web page.
 
 [02:09:06] Art Bell:  
-I'm sorry I spoiled it for you, but we've spread the information that it is in fact a fallacy. I'm sad.
+I'm sorry I spoiled it for you, but we've spread the information that it is in fact a fallacy. I'm sad about that.
 
 [02:09:16] Caller 75 (Uther):  
 And I will email you the web page.
@@ -4996,10 +4996,10 @@ Oh, hi, hi. Hold on. Okay, real quick. Oh shoot, I've got two radios on. Don't y
 You have your room set up like a harem room.
 
 [03:12:15] Caller 99:  
-Yeah, sort of. You know, with some drapes coming off the light and lots of.
+Yeah, sort of. You know, with some drapes coming off the light and lots of things.
 
 [03:12:19] Art Bell:  
-Why? Why do you set your?
+Why? Why do you set your room?
 
 [03:12:20] Caller 99:  
 Because I like to pretend I'm a harem girl. It's a long story. That's for another call. Okay. Okay. Well, I have a question for you.

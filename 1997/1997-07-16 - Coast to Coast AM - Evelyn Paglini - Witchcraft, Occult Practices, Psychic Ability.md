@@ -2023,7 +2023,7 @@ I had told him that we needed the night that it happened. I told him that we nee
 Yes.
 
 [03:06:09] Caller 21:  
-He went home. He called me where I was. Asked me when I'd be home. I told him in I came home 45 minutes later, and I found him hanging from our staircase.
+He went home. He called me where I was. Asked me when I'd be home. I told him, "In a little while." I came home 45 minutes later, and I found him hanging from our staircase.
 
 [03:06:26] Art Bell:  
 Oh my God.
@@ -2113,7 +2113,7 @@ That's true, but it basically.
 You're going to find that there has been religion. Now we're not talking evil. See, you're equating witchcraft with evil.
 
 [03:10:54] Caller 22:  
-I don't think you're evil. I'm an atheist, and I don't think you're.
+I don't think you're evil. I'm an atheist, and I don't think you're evil.
 
 [03:10:58] Evelyn Paglini:  
 No, I'm saying most people out there will equate witchcraft with evil, and that's a shame.
