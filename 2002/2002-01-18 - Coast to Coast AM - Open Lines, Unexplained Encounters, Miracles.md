@@ -1966,7 +1966,7 @@ Yeah. Okay. You take care.
 All right. Take care. All the way from Korea. I wonder if that could be done. If you could actually monitor the fast blasts as I do, some pretty strange stuff comes over there. I'll tell you. Some pretty strange stuff. That's one of those things where I'm not sure it would be good for the public to have access. It's like the U.S. government, right? But it might be fun. It is pretty wild. I mean, it's like one of those things where anything goes, and I get everything fast blasted. You just would not believe. Maybe you would. First time caller line, you're on the air. Hello.
 
 [02:11:23] Caller 36 (AJ):  
-Hello. Hello. Hi, this AJ from Indianapolis.
+Hello. Hello. Hi, this is AJ from Indianapolis.
 
 [02:11:27] Art Bell:  
 Yes, AJ.
@@ -2542,7 +2542,13 @@ Yes.
 Nothing. Well, there's no other animal here.
 
 [02:46:01] Art Bell:  
-Yep, I've got it. Well, look, if as we speculated last night, cats and other animals have individual personalities, individual emotions, individual self awareness, then why not a soul? And if a cat can have a soul, then a cat can be a ghost. You see, it's really as easy as that. If A, B, C, and D are true, then in all likelihood, E probably is as well. And so that's probably what it was. Ghost of a cat. Ghost of the Rockies. You're on the air. Hello. Hello.
+Yep, I've got it. Well, look, if as we speculated last night, cats and other animals have individual personalities, individual emotions, individual self awareness, then why not a soul? And if a cat can have a soul, then a cat can be a ghost. You see, it's really as easy as that. If A, B, C, and D are true, then in all likelihood, E probably is as well. And so that's probably what it was. Ghost of a cat. West of the Rockies, you're on the air.
+
+[02:46:44] Caller 45:  
+Hello.
+
+[02:46:46] Art Bell:  
+Hello.
 
 [02:46:47] Caller 45:  
 Hello.
