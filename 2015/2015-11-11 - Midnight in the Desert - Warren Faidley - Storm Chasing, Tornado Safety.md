@@ -608,7 +608,10 @@ Wow. All right. Thank you very, very much for the call. That's pretty cool. So h
 Yes, sir, you there?
 
 [01:27:07] Art Bell:  
-No, Stephen, it's still not working, buddy. You're going to have to go back and give it a try. Like I said, go to the Echo server, please. If you can hear my voice and get it straightened out, it'll work eventually. Trust me. Summerfield, Illinois. Hi.
+No, Stephen, it's still not working, buddy. You're going to have to go back and give it a try. Like I said, go to the Echo server, please. If you can hear my voice and get it straightened out, it'll work eventually. Trust me. Summerfield, Illinois.
+
+[01:27:24] Caller 3:  
+Hi.
 
 [01:27:25] Caller 3:  
 Hey Art.

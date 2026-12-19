@@ -905,7 +905,13 @@ All right, all right. You're on the air with Charles Maxwell. Hello.
 Hello.
 
 [01:25:37] Art Bell:  
-Hi. Hi. Go ahead, sir.
+Hi.
+
+[01:25:38] Caller 7:  
+Hi.
+
+[01:25:40] Art Bell:  
+Go ahead, sir.
 
 [01:25:43] Caller 7:  
 Oh, this is. Alright, Bill. My gosh, I can't believe it.
