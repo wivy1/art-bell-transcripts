@@ -1414,7 +1414,7 @@ Yeah, but you're kind of broken up.
 Hopefully it fixes itself. I was calling about my most recent lucid dream,
 
 [01:39:56] Art Bell:  
-Mitch. It's not going to fix itself. So I don't know what kind of mic you're on, but you need to change that. And absolutely, Mitch, change that profile picture. It's just not something people would answer. Let's go to the phones. Sorry about that, Mitch. But you were just sort of here and gone on the phone line. You're on the air.
+Mitch. It's not going to fix itself. So I don't know what kind of mic you're on, but you need to change that. And absolutely, Mitch, change that profile picture. It's just not something people would answer. Let's go to the phones. Sorry about that, Mitch, but you were just sort of here and gone. On the phone line, you're on the air.
 
 [01:40:17] Caller 9:  
 Hi, I got a couple quick questions. First, I haven't had any night, a single nightmare in years, and I was wondering what if there's maybe anything that causes that, or if there's anything I'm doing that?
