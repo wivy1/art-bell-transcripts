@@ -13,7 +13,10 @@ NASA has made an announcement, a big one too, or maybe not so big, really. I gue
 
 Now tonight, this is going to be a very, very interesting program. My guest is Gregory Paxson, and I think it's a show about reincarnation. It almost has to be. It's a show about past life regression. Gregory began his practice in past life regression in Chicago of 1977. Over the last 38 years, he has conducted over 13,000 past life regressions with 3,500 clients. His goal has been reducing pain, confusion, and raising the quality of life of his clients. In other words, he helps people. The past life regressions, guided with care for clarity and objectivity, have yielded a substantial, as you can imagine, body of research. This many, right? Greg holds the conviction that our human nature is naturally able to retrieve skills, ability, and wisdom from past lives. Now, this is going to be particularly interesting because I don't see how you can talk about regression into a past life without talking about reincarnation, which is something that has fascinated me for a long time. So, coming up in a moment, Gregory Paxson, past life regressions, and I say reincarnation.
 
-Just one more tiny item, and that is this, Bruce. I won't put your last name on the air. Sent me an email, and he said, "Solution to setting our clocks back and forth an hour in the spring and the fall. Art, I think we should petition the government to push the clocks ahead next spring, but only half an hour, and then leave the darn things alone, to effectively stop this ridiculous ritual of moving the clocks ahead or back an hour each spring and fall." Right, Bruce? I could not be more with you. I've done lectures on this every year. It was last weekend, the weekend of horror with clocks. It's insane that we keep doing this. We can't really go to the half hour. That'd be hard for a lot of things, broadcast and just everything. It'd be hard. Everything would have to start on the half hour, I think. But if we would just go, I'd be satisfied with it either way. I think permanent daylight savings would be in order, and it should be done soon. Maybe if we get the right president in office, he will stop this insanity, this annual insanity. And having said that, didn't get to make my usual gigantic rant against it. That I do. Let's bring on Gregory Paxson. Hello there, my friend.
+Just one more tiny item, and that is this, Bruce. I won't put your last name on the air. Sent me an email, and he said, "Solution to setting our clocks back and forth an hour in the spring and the fall. Art, I think we should petition the government to push the clocks ahead next spring, but only half an hour, and then leave the darn things alone, to effectively stop this ridiculous ritual of moving the clocks ahead or back an hour each spring and fall." Right, Bruce? I could not be more with you. I've done lectures on this every year. It was last weekend, the weekend of horror with clocks. It's insane that we keep doing this. We can't really go to the half hour. That'd be hard for a lot of things, broadcast and just everything. It'd be hard. Everything would have to start on the half hour, I think. But if we would just go, I'd be satisfied with it either way. I think permanent daylight savings would be in order, and it should be done soon. Maybe if we get the right president in office, he will stop this insanity, this annual insanity. And having said that, didn't get to make my usual gigantic rant against it. That I do.
+
+[00:10:22] Art Bell:  
+Let's bring on Gregory Paxson. Hello there, my friend.
 
 [00:10:27] Gregory Paxson:  
 Howdy, Art.
@@ -647,6 +650,7 @@ Well, it smacks of well that, or you know, psychological is sort of a present ti
 [00:45:54] Art Bell:  
 All right, we're at a break, so I want to pick up on karma when we get back. It's a really good, good, good, good subject. I have a little bit of a different definition.
 
+[00:46:02] Art Bell:  
 So, an amazing guy with a real, very serious wealth of knowledge about, well, past lives and, of course, reincarnation. And we're talking with him, and the word karma came up. Now, to me, karma has always meant, you know, you screw somebody over, you do wrong to somebody, and it's going to come back and bite you right in the butt. Something's going to happen to you. Simple explanation of karma. More complicated. Somebody did it in a past life of yours, and it's biting you in the butt. So that's kind of how I think of karma. Is that right or wrong?
 
 [00:46:47] Gregory Paxson:  
@@ -1537,7 +1541,10 @@ I'm very glad to hear there are places where senses of humor are important or us
 Praise the Lord. Yes, indeed. We could use a lot more of that right around here.
 
 [01:35:24] Art Bell:  
-Uh huh. We sure could. Okay. We're coming up on a break, but here's-I'll let you think about it during the break, which is only two minutes. But obviously, if you get somebody into a prior life, and you happen to jump them back to just before they die, I have heard that people are able to actually describe their deaths. Now, I've done a lot of shows about NDEs and people who have researched near-death experiences, you know the story that they all tell about the light and the long tunnel and all the rest of that. So when we get back, my guest is an amazing guy, Gregory Paxson, and he has done tens of thousands of past life regressions. And so, sure, I want to ask him.
+Uh huh. We sure could. Okay. We're coming up on a break, but here's-I'll let you think about it during the break, which is only two minutes. But obviously, if you get somebody into a prior life, and you happen to jump them back to just before they die, I have heard that people are able to actually describe their deaths. Now, I've done a lot of shows about NDEs and people who have researched near-death experiences, you know the story that they all tell about the light and the long tunnel and all the rest of that. So when we get back-
+
+[01:36:14] Art Bell:  
+My guest is an amazing guy, Gregory Paxson, and he has done tens of thousands of past life regressions. And so, sure, I want to ask him.
 
 You know, mixed in all of this is the process coming for all of us, and that's death, right? Again and again, you keep coming around. Well, if that's true, then surely Gregory has run into a description of people at the moment of their death, which could be, you know, the reason for the trouble in the current life. Who knows? But people have described, I'm sure, to you, Gregory, death. Have they not?
 
@@ -1545,7 +1552,7 @@ You know, mixed in all of this is the process coming for all of us, and that's d
 I make a point of it in the regression.
 
 [01:37:01] Art Bell:  
-You do.
+You do?
 
 [01:37:02] Gregory Paxson:  
 I do. When we do a regression, the completion of the regression is going to the last day of your life.

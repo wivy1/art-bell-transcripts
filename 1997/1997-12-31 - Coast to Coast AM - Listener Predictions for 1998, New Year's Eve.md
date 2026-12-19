@@ -316,7 +316,7 @@ She says that. Pretty brassy for Doctor Laura.
 Yeah, about pretty. Does she get kind of rude sometimes? But I like her. Met her?
 
 [00:26:28] Art Bell:  
-No, she's as a matter of. Leslie, have I met her? No, I have not ever met her.
+No, she's as a matter of. Let's see, have I met her? No, I have not ever met her.
 
 [00:26:32] Caller 4:  
 I want to meet her. She is so funny. Except she looked like a space alien.
@@ -421,13 +421,13 @@ All right.
 The way things are going, I should predict the year of the virus. But I think there's going to be another UFO cult.
 
 [00:30:18] Art Bell:  
-Another UFO? What cult?
+Another UFO what?
 
-[00:30:21] Caller 6:  
-In April,
+[00:30:19] Caller 6:  
+Cult in April that—
 
 [00:30:22] Art Bell:  
-That, as a matter of fact, there already is one.
+As a matter of fact, there already is one.
 
 [00:30:25] Caller 6:  
 Really?
