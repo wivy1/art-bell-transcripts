@@ -437,7 +437,7 @@ Well, no, I think it was a job well done. I think the events as depicted in 1947
 Were you were you all consulted about the movie?
 
 [00:24:47] Jesse Marcel Jr.:  
-Oh, you know, I guess they had I talked with Paul David's some of the people with this, and they you know kind of shot the breeze about this. Yeah,
+Oh, you know, I guess they had I talked with Paul Davids, some of the people with this, and they you know kind of shot the breeze about this. Yeah,
 
 [00:24:58] Art Bell:  
 Sure. If your father had kept any debris, a piece to something, a little souvenir, do you think you would have found out about it?
