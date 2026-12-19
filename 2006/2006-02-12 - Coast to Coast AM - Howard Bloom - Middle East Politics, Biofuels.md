@@ -630,7 +630,7 @@ And he said to me, "Art, look all around you. Look at everything you want to loo
 Right?
 
 [00:47:30] Art Bell:  
-"It means there has to be intelligent design behind it all." To which I responded, "Well, Father, that would be our perception, even if it's not creation but evolution. It certainly would be our perception because, sure enough, we wouldn't be here unless everything was perfect."
+"It means there has to be intelligent design behind it all." To which I responded... To which I responded, "Well, Father, that would be our perception, even if it's not creation but evolution. It certainly would be our perception because, sure enough, we wouldn't be here unless everything was perfect."
 
 [00:47:55] Howard Bloom:  
 Right? Now here's the difficulty, and this is a big one, and this is why the Lucifer Principle, my first book, is called The Lucifer Principle. Things are not perfect. You and I have both, and I hate to get into personal things, but you and I have both been through things so hideous,
