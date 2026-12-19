@@ -1348,7 +1348,7 @@ I know, but you know, it's hard to imagine, even over five.
 Well, I think I can imagine it. Caller, imagine for a second that it's not instant, because it probably won't be. We'll get some interim something. We'll get hydrogen fuel cells, and then another technology will come along. Hopefully,
 
 [02:23:33] Stephan A. Schwartz:  
-It's going to take time. It's an aggregate process. It's that's not where. Consider how old are you, Mask? How old you are?
+It's going to take time. It's an aggregate process. It's that's not where. Consider, how old are you? May I ask how old you are?
 
 [02:23:44] Caller 2 (John):  
 Thirty-eight.
