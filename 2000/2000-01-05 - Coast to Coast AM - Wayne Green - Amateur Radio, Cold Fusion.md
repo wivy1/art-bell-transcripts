@@ -1415,7 +1415,7 @@ Been hoping to have a chance to talk to you and to Wayne, so I'm glad I got thro
 Well,
 
 [01:48:19] Caller 7 (Jeff):  
-thank you. And I'm an avid computer user. My wife and I spend about 70 hours a month on Minespring, which we had before Art started plugging that and put in a plug for the CC radio. I bought her one for Christmas, and we can get you on five different stations.
+thank you. And I'm an avid computer user. My wife and I spend about 70 hours a month on MindSpring, which we had before Art started plugging that and put in a plug for the CCRadio. I bought her one for Christmas, and we can get you on five different stations.
 
 [01:48:35] Art Bell:  
 Oh, that's a hot radio.
