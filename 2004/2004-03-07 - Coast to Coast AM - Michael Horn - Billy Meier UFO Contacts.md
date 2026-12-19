@@ -1568,7 +1568,7 @@ Okay. Well, he didn't have it right, did he?
 I don't know. It was late.
 
 [02:13:55] Art Bell:  
-All right. I've got. I've got the.
+I'll get it. All right. I've got. I've got the.
 
 [02:13:57] Michael Horn:  
 And you'll see. I think there's some cute photos there, but you'll notice that none of them are next to. Well, look. Let people decide for themselves.

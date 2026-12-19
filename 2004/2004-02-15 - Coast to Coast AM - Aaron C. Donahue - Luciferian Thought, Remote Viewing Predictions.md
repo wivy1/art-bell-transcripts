@@ -2212,10 +2212,10 @@ There's a book by Arthur C. Clarke.
 Oh yeah.
 
 [02:47:42] Caller 19:  
-Called Childhood's End. Yeah,
+Called Childhood's End. Have you heard of it?
 
 [02:47:44] Aaron C. Donahue:  
-Yeah. Oh yes. Yeah.
+Yeah. Yeah. Oh yes. Yeah.
 
 [02:47:45] Caller 19:  
 Okay. Because it it a lot of what you say sounds. A lot like it.

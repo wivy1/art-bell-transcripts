@@ -21,7 +21,13 @@ Morgan, you understand when I get a you know an email like this? Well, I just, I
 No, this is a vampire lifestyle that we live. We do actually talk the talk and walk the walk.
 
 [00:04:51] Art Bell:  
-You do. This is a real thing, then, not just serve. I mean, there are people who claim they're psychic vampires. No, no, you're not that.
+You do. This is a real thing, then, not just serve. I mean, there are people who claim they're psychic vampires.
+
+[00:04:56] Morgan:  
+No, no.
+
+[00:04:57] Art Bell:  
+You're not that.
 
 [00:04:58] Morgan:  
 No, we, we have a coven in the state of Kentucky.

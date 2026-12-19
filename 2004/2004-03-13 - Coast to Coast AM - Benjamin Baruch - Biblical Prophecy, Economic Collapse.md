@@ -35,7 +35,13 @@ Dimensions, all right.
 Yeah, sure. I've always wondered. I've heard like higher beings or higher dimensions, like fourth dimension, five dimension, and I've always wondered: has there ever been any research into like two dimension?
 
 [00:16:05] Art Bell:  
-Two dimensions, well, two dimensions is like you see on TV. In other words, in two dimensions, there is no depth. Right. Right. The third dimension adds the depth.
+Two dimensions, well, two dimensions is like you see on TV. In other words, in two dimensions, there is no depth.
+
+[00:16:13] Caller 1:  
+Right.
+
+[00:16:13] Art Bell:  
+Right. The third dimension adds the depth.
 
 [00:16:17] Caller 1:  
 I was just wondering.

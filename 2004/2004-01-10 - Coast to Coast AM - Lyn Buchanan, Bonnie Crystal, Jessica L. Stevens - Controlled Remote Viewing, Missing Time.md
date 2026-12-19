@@ -1355,7 +1355,13 @@ Or did you intentionally destroy those computers?
 No, I didn't.
 
 [01:34:19] Art Bell:  
-So it's not totally controllable. No, mostly controllable.
+So it's not totally controllable.
+
+[01:34:21] Lyn Buchanan:  
+No.
+
+[01:34:21] Art Bell:  
+Mostly controllable.
 
 [01:34:22] Lyn Buchanan:  
 In growing up, my life was quite a bit like Charlie Brown's, and I was trying to impress the cute little redhead girl one day, and come to find out, her father, the Pentecostal minister, was interested in what I was doing and met me the next day as I was going home from school. Asked me to show him what was what I had shown his daughter, and when I did, he and three of his deacons who were with me just had me down on the sidewalk screaming for the Satan to come out of me.

@@ -307,7 +307,13 @@ Yeah, yeah, I know. If you listen to what's coming up in the next hour, I think 
 I'll be listening all night. It's an occupational hazard.
 
 [00:38:09] Art Bell:  
-Huh? You heard that? All right, thanks. Later, later. East of the Rockies, you're on the air. Hi.
+Huh? You heard that?
+
+[00:38:10] Caller 6 (Mike):  
+All right, thanks.
+
+[00:38:12] Art Bell:  
+Later, later. East of the Rockies, you're on the air. Hi.
 
 [00:38:15] Caller 7:  
 Good morning, Art.

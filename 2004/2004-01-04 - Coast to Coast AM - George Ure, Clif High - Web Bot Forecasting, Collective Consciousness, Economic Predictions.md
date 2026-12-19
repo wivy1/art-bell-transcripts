@@ -2303,7 +2303,13 @@ Oh yeah, yeah, gold's been great.
 And and what I mean, how else have you done?
 
 [02:37:57] George Ure:  
-Well, specifically when when we had the entities pointing to the U.S. dollar becoming irrelevant and and in other words, the Federal Reserve note becoming more or less irrelevant at the end of two thousand three, I tried going short in a massive way with put options on various indexes, and and what we expected would happen, the fall of the dollar, again right on schedule. But guess what? The market went up.
+Well, specifically when when we had the entities pointing to the U.S. dollar becoming irrelevant and and in other words, the Federal Reserve note becoming more or less irrelevant at the end of two thousand three, I tried going short in a massive way with put options on various indexes, and and what we expected would happen, the fall of the dollar, again right on schedule.
+
+[02:38:27] Art Bell:  
+But guess what?
+
+[02:38:28] George Ure:  
+The market went up.
 
 [02:38:29] Art Bell:  
 Yes, but but why not just go ahead and bet on the falling dollar? I mean that that's something you had down. Why not? Well,

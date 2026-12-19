@@ -464,7 +464,7 @@ So, you don't think we're going back to the moon, and you don't think anybody el
 No, it's secret. It has to be kept. Part of it, you know, if you were the government and you knew the secret and you knew the experiment, and part of the experiment is not knowing that it's an experiment. That's why this X-Conference that's coming up is so ridiculous.
 
 [00:48:26] Art Bell:  
-X-Conference?
+Exactly. X-Conference?
 
 [00:48:28] John Lear:  
 Yeah.
@@ -1436,7 +1436,13 @@ Yeah, I'm very well aware of the story. So what?
 I mean, you know, why don't they print something nice about you and your family?
 
 [01:59:46] Art Bell:  
-I don't know because they're the press. Why do you think? That's what they do. No, John, you know, if somebody were to come on the air and tell a story about tablets magically being burned in stone, about oceans being parted as the hands were raised into the air, about the earth being created in six days and resting on days. You know, if these stories were told, they wouldn't sound any wilder, any more over the top than what you've been telling us about what could be our creation. No, they wouldn't. They would be just as unbelievable and hard to grasp as everything that you've been maybe in a contemporary sense, what you've been saying is in a way more logical and easy to grasp than the story as it came from the Bible. So, if you hear me chuckle, it's not laughing at anything John is saying. It's probably more sort of a nervous chuckle myself when I realize that this could is easily be, as anything else. West of the Rockies, you're on the air with John Lear and Art Bell. Hi.
+I don't know because they're the press. Why do you think? That's what they do. No, John, you know, if somebody were to come on the air and tell a story about tablets magically being burned in stone, about oceans being parted as the hands were raised into the air, about the earth being created in six days and resting on days. You know, if these stories were told, they wouldn't sound any wilder, any more over the top than what you've been telling us about what could be our creation.
+
+[02:00:32] John Lear:  
+No, they wouldn't.
+
+[02:00:34] Art Bell:  
+They would be just as unbelievable and hard to grasp as everything that you've been maybe in a contemporary sense, what you've been saying is in a way more logical and easy to grasp than the story as it came from the Bible. So, if you hear me chuckle, it's not laughing at anything John is saying. It's probably more sort of a nervous chuckle myself when I realize that this could is easily be, as anything else. West of the Rockies, you're on the air with John Lear and Art Bell. Hi.
 
 [02:01:04] Caller 4 (Ken):  
 Yes, Ken here in Bryan.
@@ -1979,7 +1985,7 @@ Except the moon. East of the Rockies, you're on the air with John Lear. Hi.
 Hi, Art. Hi, Mr. Lear. How are you? Hello.
 
 [02:40:46] Art Bell:  
-I think he's fine. Go ahead.
+All right. I think he's fine. Go ahead.
 
 [02:40:48] Caller 13 (Lee):  
 Okay. I couldn't hear him. This is Lee. I'm calling from Pennsylvania. I'm listening on WDEL.
