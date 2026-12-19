@@ -469,16 +469,16 @@ And this lady, you know for certain, didn't speak a word of English.
 Didn't speak a word of English. She couldn't even say hello because before we started the regression, we were discussing how do you say hello in English and in Chinese. She couldn't speak any English. The translator verified that she had never been really exposed to it. She had never studied it. She was trained in Western medicine in China, so she was a very left-brain academic.
 
 [00:57:13] Art Bell:  
-You know, it's like there's only two possibilities, Doctor Weiss. You remember Doctor Mack was ambushed. You know, you remember that, right? Yes.
+You know, it's like there's only two possibilities, Doctor Weiss. You remember Doctor Mack was ambushed. You know, you remember that, right?
 
 [00:57:21] Brian L. Weiss:  
-Oh, yes.
+Yes. Oh, yes.
 
 [00:57:22] Art Bell:  
-So there's only two possibilities here: either you were ambushed, or everything you're telling us adds up to absolute reincarnation. I mean, a past life, period. Well,
+So there's only two possibilities here: either you were ambushed, or everything you're telling us adds up to absolute reincarnation. I mean, a past life, period.
 
 [00:57:33] Brian L. Weiss:  
-That's the type of thing, and I see hundreds and hundreds of these kinds of validation cases. By the way, the interpreter, when I pointed out that I understood English, he nearly fainted.
+Well, that's the type of thing, and I see hundreds and hundreds of these kinds of validation cases. By the way, the interpreter, when I pointed out that I understood English, he nearly fainted.
 
 [00:57:43] Art Bell:  
 Was not acting. sure. I mean, but how much trouble when you get something that serious, doctor? How thoroughly sure are you that you're not being stung?
