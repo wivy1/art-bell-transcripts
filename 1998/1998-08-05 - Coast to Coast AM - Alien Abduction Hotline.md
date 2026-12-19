@@ -1248,7 +1248,7 @@ Richard Butler, the head of the UN's weapons team, has described this as being t
 [01:42:31] Dorothy McIntyre:  
 Butler plans to brief the UN Security Council today. Residents of Marion, Indiana, saw the worst flooding in decades Wednesday when the Mississinewa River spilled over its banks, forcing an evacuation.
 
-[01:42:42] Unknown Speaker 5:  
+[01:42:42] Williams (recording):  
 Only thing we can do is try to Beat it and hope it doesn't rain anymore. But look like it is.
 
 [01:42:48] Dorothy McIntyre:  
@@ -1266,7 +1266,7 @@ For individual investors, it's not market timing; it's time in the market. The l
 [01:43:41] Dorothy McIntyre:  
 Farrell was on ABC's Nightline. You're listening to ABC News.
 
-[01:43:45] Unknown Speaker 6 (recording):  
+[01:43:45] Unknown Speaker 5 (recording):  
 More traffic, more often. Reports every six minutes. More on KOMO News Talk 1000.
 
 [01:43:54] Eric Kirschner:  
@@ -1281,7 +1281,7 @@ The boys were taken to Harborview Medical Center for observation and are reporte
 [01:44:58] George Lynn:  
 Ray Ford was fishing in a lake when his boat overturned, throwing him into the water. Investigators say he got caught on the anchor, which pulled him overboard and caused him to drown. Some of Ford's colleagues say they'll remember him as a guy who always got the job done.
 
-[01:45:12] Unknown Speaker 7:  
+[01:45:12] Unknown Speaker 6:  
 If he needed something, he would do it. And hard worker and actually excellent firefighter. Ray was the first one usually into a house.
 
 [01:45:20] George Lynn:  
@@ -2064,7 +2064,7 @@ Security at the federal courthouse here in Washington, where Monica Lewinsky wil
 [02:41:17] Dorothy McIntyre:  
 Hall of Fame broadcaster Jack Brickhouse has died in Chicago. The longtime voice of the Chicago Cubs was 82. He had undergone surgery for a malignant brain tumor in March. And Todor Zhivkov, Bulgaria's former longtime communist dictator and the last surviving Soviet bloc Stalinist leader, has died. He was 86. Zhivkov had suffered from various health problems for several months. It's raining again in Marion, Indiana, but so far no additional evacuations have been ordered. Yesterday, heavy rain and a broken levee prompted the evacuation of 20 homes. Today marks the 53rd anniversary of the bombing of Hiroshima, Japan, the world's first atomic bombing. Thousands of people gathered there to remember the dead and renew their commitment to peace. You're listening to ABC News.
 
-[02:42:01] Unknown Speaker 8 (recording):  
+[02:42:01] Unknown Speaker 7 (recording):  
 News in the morning, stimulating talk all day on KOMO News Talk 1000.
 
 [02:42:08] Eric Kirschner:  
@@ -2076,13 +2076,13 @@ This was not your garden variety bank robbery by any stretch. Certainly, it's pu
 [02:43:03] Eric Kirschner:  
 KeyBank spokesman Chris Arnold says the burglars were able to override the bank's alarm system and no one was there when the heist finally was discovered. Was Monday morning. This customer may have lost everything he kept in one safe deposit box.
 
-[02:43:14] Unknown Speaker 9:  
+[02:43:14] Unknown Speaker 8:  
 It's pretty shocking. To say the truth, because that's the reason you put stuff in a safety deposit to keep from you know losing it.
 
 [02:43:23] Eric Kirschner:  
 Unless bank customers bought their own policies, the items taken in the burglary were not insured. Some leaders of Washington state's Indian tribes were in the nation's capital yesterday, explaining to federal regulators why they need slot machines at tribal casinos. The flap is over an order by the government for the Shoalwater Indian Tribe to remove several hundred of the gambling devices from its casino near the coastal town of Tokeland. Joseph McCruthers of the Toar Colville Tribe says the slots bring in much needed revenue.
 
-[02:43:48] Unknown Speaker 10 (recording):  
+[02:43:48] Joseph (recording):  
 Been a big boost for our tribe. It's about 75% to 80% of our revenues right now is our machine gaming.
 
 [02:43:55] Eric Kirschner:  
