@@ -2138,18 +2138,21 @@ I would definitely say bring in the lounge chairs and anything loose out there t
 See, that's the danger of what happened to us. They give us these big wind forecasts a lot, and it never happens. And people get complacent. They think, Oh yeah, right. And then all of a sudden, it exceeds the forecast, and nobody was ready. There was some of that went on in our area today. Warren, hold on. We'll go to the phones when we get back. How about that? Okay. All right. Done deal. We will be right back.
 
 [02:51:49] Art Bell:  
-Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. You can believe that in the April issue of After Dark. Subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505. Or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505. No matter what time you catch Coast to Coast AM with Art Bell, it's always midnight in the desert. Wildcard line, you're on the air, huh?
+Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. You can believe that in the April issue of After Dark. Subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505. Or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505. No matter what time you catch Coast to Coast AM with Art Bell, it's always midnight in the desert.
 
-[02:52:57] Caller 17 (Anne):  
+[02:52:54] Art Bell (recording):  
+Wildcard line, you're on the air, huh?
+
+[02:52:57] Caller 17 (Anne) (recording):  
 Hello, Art. This is Anne. I want to compliment you on the beautiful song that Crystal Gayle has written and dedicated to you.
 
-[02:53:04] Art Bell:  
+[02:53:04] Art Bell (recording):  
 Oh, it's dynamite!
 
-[02:53:05] Caller 17 (Anne):  
+[02:53:05] Caller 17 (Anne) (recording):  
 It's wonderful, Art. We love your show. I live here in an old farmhouse, and at night time, during the quiet hours, I turn on my radio and light my candles, fasten my seatbelt, and prepare to take a ride.
 
-[02:53:18] Art Bell:  
+[02:53:18] Art Bell (recording):  
 Well, you're going for a ride. Thank you very much, hon. Here she is. This is Crystal Gayle, and yes, she sang this one for me, and I guess all of you, all about the program.
 
 [02:54:00] Jason Walker:  

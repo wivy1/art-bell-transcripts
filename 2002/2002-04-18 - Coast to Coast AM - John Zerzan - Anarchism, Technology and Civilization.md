@@ -1058,18 +1058,21 @@ Okay, but doesn't that have to be part of real freedom and real anarchy, the abi
 Oh, sure, there's sure that should be a choice, but in a healthy, it seems to me, in a healthy kind of social world, you wouldn't have that kind of, you wouldn't have all that much of it. I'm not saying it should be ruled out. Otherwise, you'd have a totalitarian system where everybody would be forced to be sociable. That's not what I mean. But I mean, I think there are these forces that are pushing in that direction, and it's not an individual choice. Just like technology isn't an individual choice. I remember 10 or 20 years ago when the ads used to say, well, you know, it's just, it's up to you. It's your free choice. But of course, it isn't. I mean, now in the schools, everywhere else, you don't have a choice. It's all you're wired into it, or else you're out in the at the curb somewhere. You know.
 
 [01:50:58] Art Bell:  
-Well, there is certainly some truth in that. Hold on. Any child raised now and educated in America who is not computer literate has a very small chance of success in life, in work, in life generally. That's an absolute truth. Can't argue with that. You can argue with it, but it's just a fact of life. And I guess John is arguing with it. We'll continue with John Zerzan. He's an anarchist, and we'll learn more about all of this as the night goes on. I'm sure. I'm Art Bell, and this is Coast to Coast AM. So much technology to get this show- Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505, or log on `artbell.com`. Hit the library link to the secure server to order. Call now 1-888-727-5505. No matter what time you catch Coast to Coast AM with Art Bell, it's always midnight in the desert. Wildcard line, you are on the air.
+Well, there is certainly some truth in that. Hold on. Any child raised now and educated in America who is not computer literate has a very small chance of success in life, in work, in life generally. That's an absolute truth. Can't argue with that. You can argue with it, but it's just a fact of life. And I guess John is arguing with it. We'll continue with John Zerzan. He's an anarchist, and we'll learn more about all of this as the night goes on. I'm sure. I'm Art Bell, and this is Coast to Coast AM. So much technology to get this show- Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505, or log on `artbell.com`. Hit the library link to the secure server to order. Call now 1-888-727-5505. No matter what time you catch Coast to Coast AM with Art Bell, it's always midnight in the desert.
 
-[01:52:57] Caller 7 (Ann):  
+[01:52:54] Art Bell (recording):  
+Wildcard line, you are on the air.
+
+[01:52:57] Caller 7 (Ann) (recording):  
 Hi, hello Art. This is Ann. I want to compliment you on the beautiful song that Crystal Gayle has written and dedicated to you.
 
-[01:53:04] Art Bell:  
+[01:53:04] Art Bell (recording):  
 Oh, isn't it dynamite?
 
-[01:53:05] Caller 7 (Ann):  
+[01:53:05] Caller 7 (Ann) (recording):  
 It's wonderful, Art. We love your show. I live here in an old farmhouse, and at nighttime, during the quiet hours, I turn on my radio and light my candles and fasten my seatbelt and prepare to take a ride.
 
-[01:53:18] Art Bell:  
+[01:53:18] Art Bell (recording):  
 Well, you're going for a ride. Thank you very much, hon. Here she is. This is Crystal Gayle, and yes, she sang this one for me, and I guess all of you. All about the program.
 
 [01:54:00] Jason Walker:  
