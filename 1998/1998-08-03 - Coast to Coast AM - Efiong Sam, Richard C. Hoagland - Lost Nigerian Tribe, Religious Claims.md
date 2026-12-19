@@ -1979,724 +1979,730 @@ All right. But anyways, if they really want to find out, and they keep talking a
 Well, they're trying to get DNA from the Shroud of Turin. Thank you. To yeah, to clone Jesus. They're going to make that attempt, I guess. But I thought human cloning was banned. What would be interesting to me would not be so much the cloning, although naturally that'd be interesting. But an examination of the DNA, if they actually recover DNA from the shroud, would there be a difference, albeit a subtle difference in the DNA of Christ from human beings, and if there was, could a DNA manipulation be made? I'm getting in very deep territory here. To create in the embryonic stage, I don't even want to finish the sentence. You follow what I'm saying, don't you?
 
 [02:26:26] Art Bell:  
-West of the Rockies, you're on the air. Hi. Going once, going twice, gone. East of the Rockies, you're on the air. Good morning.
+West of the Rockies, you're on the air. Hi. Going once, going twice, gone.
 
-[02:26:34] Caller 16:  
-Good morning, Art.
+[02:26:34] Art Bell:  
+I just got this message. I have no way of verifying it. Could it be true? "Art, my wife works for, I guess, a TV station here in Seattle as a producer. I won't give the call letters. She said they just got word that it just rained in Texas." Could that really be true? Anybody out there want to try and confirm that for me? Where in Texas? Texas is like a country unto itself. Did it really rain in Texas? And if so, where? Because of course we are trying our experiment part two. This time in Texas, trying to get it to rain in Texas. I did that a couple hours ago. Could it really be true? That really would blow me away. Because as far as I knew, there was nothing but a great big high over Texas, and nothing but the heat wave is going to continue. kind of weather forecasting. So, anybody out there want to confirm that one? This is Coast to Coast AM. I'm Art Bell.
 
-[02:26:35] Art Bell:  
-Hi.
-
-[02:26:36] Caller 16:  
-Calling from Tuscaloosa, Alabama.
-
-[02:26:38] Art Bell:  
-Yes, sir.
-
-[02:26:39] Caller 16:  
-And I was curious. This fellow talking about the Christ from Nigeria is he any relation to like Benjamin Creme and the Maitreya?
-
-[02:26:50] Art Bell:  
-No, not as far as I know. Maitreya is supposedly in Great Britain, and has nothing to do at all with Nigeria. So,
-
-[02:27:01] Caller 16:  
-Have you ever looked into the Share International website?
-
-[02:27:04] Art Bell:  
-No.
-
-[02:27:05] Caller 16:  
-Okay, because it says something about the Maitreya being seen all in Africa.
-
-[02:27:09] Art Bell:  
-Really?
-
-[02:27:10] Caller 16:  
-Yeah, I'm talking about the crosses even being seen in window panes and signs of Mary.
-
-[02:27:17] Art Bell:  
-You know, you can't really rule anything out. That's my feeling. You listen to people and you make judgments, but you can't rule anything out because when he does come, if he is here, he could be there as easily as he could be here or in Israel or anywhere else. Right?
-
-[02:27:39] Caller 16:  
-Yes, sir.
-
-[02:27:41] Art Bell:  
-So I don't know. It just struck me.
-
-[02:27:44] Caller 16:  
-It's very interesting, especially here in the last several years. And you even got a fellow calling you every once in a while, claiming to be the six fingered Messiah.
-
-[02:27:53] Art Bell:  
-I do.
-
-[02:27:55] Caller 16:  
-What is his deal with August 8th?
-
-[02:27:57] Art Bell:  
-I don't know. We'll find out. I guess it's coming up fast. Today's the fourth, so we'll see.
-
-[02:28:04] Caller 16:  
-I'll be looking in the east then.
-
-[02:28:05] Art Bell:  
-All right, thanks. I just got this message. I have no way of verifying it. Could it be true? "Art, my wife works for, I guess, a TV station here in Seattle as a producer. I won't give the call letters. She said they just got word that it just rained in Texas." Could that really be true? Anybody out there want to try and confirm that for me? Where in Texas? Texas is like a country unto itself. Did it really rain in Texas? And if so, where? Because of course we are trying our experiment part two. This time in Texas, trying to get it to rain in Texas. I did that a couple hours ago. Could it really be true? That really would blow me away. Because as far as I knew, there was nothing but a great big high over Texas, and nothing but the heat wave is going to continue. kind of weather forecasting. So, anybody out there want to confirm that one? This is Coast to Coast AM. I'm Art Bell.
-
-[02:29:12] Bumper music (recording):  
+[02:27:41] Bumper music (recording):  
 Down the line.
 
-[02:29:19] Art Bell:  
+[02:27:48] Art Bell:  
 This is such a pretty song.
 
-[02:29:48] Art Bell:  
+[02:28:17] Art Bell:  
 Well, anyway, good morning, everybody. I've got a fax here from Angola. Says, "Art, your toll-free number does not work from Angola. I've tried and tried and tried with no success." Well, maybe it's true. There may be some places where it does not work. I can't guarantee the entire world, but that's what AT&T told us. Now, I know there are some countries that don't participate. On my international line, you're on the air. Good morning.
 
-[02:30:18] Caller 17 (Phyllis):  
+[02:28:47] Caller 16 (Phyllis):  
 Hello.
 
-[02:30:19] Art Bell:  
+[02:28:48] Art Bell:  
 Hello.
 
-[02:30:20] Caller 17 (Phyllis):  
+[02:28:49] Caller 16 (Phyllis):  
 Am I on the air?
 
-[02:30:21] Art Bell:  
+[02:28:50] Art Bell:  
 You're on the air.
 
-[02:30:21] Caller 17 (Phyllis):  
+[02:28:50] Caller 16 (Phyllis):  
 Oh, I'm so surprised. I'm calling from Montreal, Canada. My name is Phyllis.
 
-[02:30:25] Art Bell:  
+[02:28:54] Art Bell:  
 Hi, Phyllis.
 
-[02:30:26] Caller 17 (Phyllis):  
+[02:28:55] Caller 16 (Phyllis):  
 Hi.
 
-[02:30:27] Art Bell:  
+[02:28:56] Art Bell:  
 Do they do they let you call talk show like this and speak English?
 
-[02:30:31] Caller 17 (Phyllis):  
+[02:29:00] Caller 16 (Phyllis):  
 You know the story, I guess.
 
-[02:30:34] Art Bell:  
+[02:29:03] Art Bell:  
 Yeah, I do.
 
-[02:30:35] Caller 17 (Phyllis):  
+[02:29:04] Caller 16 (Phyllis):  
 I insist upon my rights. The reason I'm calling is I just want to give you a little slant on this person in Africa who's claiming to be God.
 
-[02:30:50] Art Bell:  
+[02:29:19] Art Bell:  
 Yeah.
 
-[02:30:51] Caller 17 (Phyllis):  
+[02:29:20] Caller 16 (Phyllis):  
 Sure. Pardon.
 
-[02:30:52] Art Bell:  
+[02:29:21] Art Bell:  
 Is it okay? Okay.
 
-[02:30:53] Caller 17 (Phyllis):  
+[02:29:22] Caller 16 (Phyllis):  
 As I'm, as you know, there will always be people who will claim that they're messiahs and they're gods, and I'm sure you're wise to them. Why you would think this person's any different? That's you know that's your opinion.
 
-[02:31:08] Art Bell:  
+[02:29:37] Art Bell:  
 I didn't say I did. I just said that the man intrigued me enough so that I put him on the air.
 
-[02:31:15] Caller 17 (Phyllis):  
+[02:29:44] Caller 16 (Phyllis):  
 Yeah, it's interesting, but I just I fetched my Bible and I checked a couple of things. The man spoke about the Edomites in Malachi 1:1 to 5. It says God hated Esau and condemned his descendants who were the Edomites. I won't elaborate on that. Anybody can check that.
 
-[02:31:35] Art Bell:  
+[02:30:04] Art Bell:  
 Okay.
 
-[02:31:35] Caller 17 (Phyllis):  
+[02:30:04] Caller 16 (Phyllis):  
 And in Matthew 24, it talks a lot about the signs of the second coming of the Lord, and it tells us that when He comes, it will be as if lightning has come from. He comes from the east, but it will be seen even in the west. It will be seen everywhere at the same time. At the same time, the Son of Man will appear in the sky, and all the nations of the earth will mourn. They will see him all at the same time, coming in clouds from the sky. He's not going to be sitting around in a little jungle village.
 
-[02:32:04] Art Bell:  
+[02:30:33] Art Bell:  
 Now wait a minute. He did say that. He said that when it happens, it will happen to everybody at once. Did you hear that?
 
-[02:32:11] Caller 17 (Phyllis):  
+[02:30:40] Caller 16 (Phyllis):  
 I didn't hear that part.
 
-[02:32:12] Art Bell:  
+[02:30:41] Art Bell:  
 Yeah, he did. He said that.
 
-[02:32:13] Caller 17 (Phyllis):  
+[02:30:42] Caller 16 (Phyllis):  
 I believe it when I see it, my friend.
 
-[02:32:15] Art Bell:  
+[02:30:44] Art Bell:  
 Well, look, I'm with you. I'm with you all the way.
 
-[02:32:18] Caller 17 (Phyllis):  
+[02:30:47] Caller 16 (Phyllis):  
 I just thought, you know, a lot of people listen who are not well acquainted with their Bible, and it's important that innocent people not be misled. And I know that your show is extremely interesting and so reliable in so many things. I respect the kind of guests you have and what they have to say, but there are a lot of people who listen who really don't have
 
-[02:32:39] Art Bell:  
+[02:31:08] Art Bell:  
 Well. I don't look. I don't guarantee anything. Even guests that seem to come here with PhDs and all kinds of credentials, I don't guarantee them either.
 
-[02:32:48] Caller 17 (Phyllis):  
+[02:31:17] Caller 16 (Phyllis):  
 Yeah. Okay.
 
-[02:32:49] Art Bell:  
+[02:31:18] Art Bell:  
 I just allow different kind of stuff on the air, and I let people make their own judgments.
 
-[02:32:54] Caller 17 (Phyllis):  
+[02:31:23] Caller 16 (Phyllis):  
 It's endlessly interesting, and I, you know, you keep me up nights. And I mean, it's not every guy who can do that.
 
-[02:32:58] Art Bell:  
+[02:31:27] Art Bell:  
 I appreciate it. Thank you.
 
-[02:33:00] Caller 17 (Phyllis):  
+[02:31:29] Caller 16 (Phyllis):  
 Okay. Thanks a lot.
 
-[02:33:01] Art Bell:  
+[02:31:30] Art Bell:  
 You take care, Montreal, Canada. Again, the international line is 800-893-0903. From anywhere in the world, it'll be free. If you can get through now, I can't guarantee it works in every country in the world. We are listened to, of course, worldwide on the internet, and so I can't I can't guarantee it. But we would love to hear from you, no matter where you are. So give it a try, and we'll find out what countries work and what countries don't work. But the best way to do it is to get the AT&T operator on the line. You can do that, and then give her that number: 800-893-0903. Here is: I read this to the earlier audience, and it is ever so true. It's from the Associated Press. It's entitled "Lawyers Stage Mock Titanic Trial." And Johnnie Cochran was part of the group that did this. And the dateline is Toronto, and it says, "If the Titanic went down today, what a gargantuan lawsuit there would be! Women and children first, indeed. That alone could trigger wrongful death suits based on a sex discrimination claim." It's true, isn't it? Lawyers at the American Bar Association's annual meeting showed off their legal skills Monday, with a day-long trial of a fictional lawsuit over the Great Ship's 1912 sinking after it struck an iceberg. "If you design or build a boat, it must be able to stay afloat," said Johnnie Cochran, who won the O.J. Simpson acquittal on murder charges. Let's hear that again. If you design or build a boat, it must be able to stay afloat. Boy, this guy rhymes his way to legal victory after victory, doesn't he? But Stephen G. Morrison of Columbia, South Carolina, representing Shipbuilder Harland and Wolff, insisted the ship was a state-of-the-art masterpiece of its time. The culprit, he said, was the ship's owner and operator, White Star Line, which drove that dream right into an iceberg. So there you have it. But surely there would be these kinds of lawsuits, wouldn't there? The men would sue. If there was such a disaster today, and the crew tried to get the women and children off first, can you imagine in this modern day what it would be like? East of the Rockies, you're on the air. Hi.
 
-[02:35:48] Caller 18 (Lee):  
+[02:34:17] Caller 17 (Lee):  
 Good morning, Art. This Lee from Central Texas. How you doing this morning?
 
-[02:35:51] Art Bell:  
+[02:34:20] Art Bell:  
 I'm doing all right. It's not raining there, is it?
 
-[02:35:53] Caller 18 (Lee):  
+[02:34:22] Caller 17 (Lee):  
 Nope.
 
-[02:35:54] Art Bell:  
+[02:34:23] Art Bell:  
 Okay.
 
-[02:35:55] Caller 18 (Lee):  
+[02:34:24] Caller 17 (Lee):  
 I wish it was. It's raining. They said north of Dallas and in the, uh—
 
-[02:36:00] Art Bell:  
+[02:34:29] Art Bell:  
 It is?
 
-[02:36:01] Caller 18 (Lee):  
+[02:34:30] Caller 17 (Lee):  
 Panhandle area.
 
-[02:36:02] Art Bell:  
+[02:34:31] Art Bell:  
 Is it really?
 
-[02:36:03] Caller 18 (Lee):  
+[02:34:32] Caller 17 (Lee):  
 Yeah. So we'll see. Maybe if we try a little harder, we can get some down here around Austin.
 
-[02:36:10] Art Bell:  
+[02:34:39] Art Bell:  
 All right. We'll see what we can do.
 
-[02:36:12] Caller 18 (Lee):  
+[02:34:41] Caller 17 (Lee):  
 Appreciate it, Art.
 
-[02:36:13] Art Bell:  
+[02:34:42] Art Bell:  
 Thank you, sir.
 
-[02:36:14] Caller 18 (Lee):  
+[02:34:43] Caller 17 (Lee):  
 Have a good m—
 
-[02:36:14] Art Bell:  
+[02:34:43] Art Bell:  
 Bye. But if it's raining near Dallas, no kidding. Yeah, we are trying experiment the grand experiment part two, and what I'm asking the audience to do is to simply concentrate. I know it sounds real new agey and all that. but meditate, concentrate, just a simple concentration on the state of Texas, and the forming of clouds, and the gathering of moisture, and rain. And let us see if we can actually cause it to rain. You might try and concentrate on the Dallas area, and you might face Texas just symbolically, face Texas, and actually go into a period of concentration, and see if we can cause it to rain in Texas. It worked in Florida. Why not try it in Texas? So over the next 24 hours, I'm asking as many millions of you as are willing to participate to try and create rain in Texas. West of the Rockies, you're on the air.
 
-[02:37:29] Caller 19 (Britton):  
+[02:35:58] Caller 18 (Britton):  
 Hi, this is Britton in California.
 
-[02:37:31] Art Bell:  
+[02:36:00] Art Bell:  
 Hi.
 
-[02:37:31] Caller 19 (Britton):  
+[02:36:00] Caller 18 (Britton):  
 Hi, I just need to know what station you're on in Las Vegas.
 
-[02:37:36] Art Bell:  
+[02:36:05] Art Bell:  
 Ah, 105.1 KVBC.
 
-[02:37:41] Caller 19 (Britton):  
+[02:36:10] Caller 18 (Britton):  
 That's FM.
 
-[02:37:42] Art Bell:  
+[02:36:11] Art Bell:  
 FM.
 
-[02:37:42] Caller 19 (Britton):  
+[02:36:11] Caller 18 (Britton):  
 Awesome. Thanks. Love your show.
 
-[02:37:44] Art Bell:  
+[02:36:13] Art Bell:  
 Ah, thank you. Take care.
 
-[02:37:45] Caller 19 (Britton):  
+[02:36:14] Caller 18 (Britton):  
 Okay.
 
-[02:37:46] Art Bell:  
+[02:36:15] Art Bell:  
 Bye. Right. Where, by the way, I think in the important demographic 25–54 and above, we are number one. As a matter of fact, I should tomorrow night. I'll try and bring another one. Is Nashville came in today, earlier today. We're number one across the board at WWTN in Nashville, and it's been a while since I've updated you, so I will get the surveys and tell you how they've come out. I have no problem with that. I've done that since I've been on the air. Just to kind of inform the audience, number one in LA, number one in Chicago, number one in New York City, a number one in San Diego, 25–54. We beat KGO, number one in San Francisco, and blah blah blah. I've got the rest of them. I've got a whole stack of them in the other room. So wherever you are, thank you all. First time caller line, you're on the air. Hi.
 
-[02:38:48] Caller 20 (Barry):  
+[02:37:17] Caller 19 (Barry):  
 Hey, Art.
 
-[02:38:48] Art Bell:  
+[02:37:17] Art Bell:  
 Hey there.
 
-[02:38:49] Caller 20 (Barry):  
+[02:37:18] Caller 19 (Barry):  
 Barry in, uh, Texas.
 
-[02:38:51] Art Bell:  
+[02:37:20] Art Bell:  
 Yes.
 
-[02:38:54] Caller 20 (Barry):  
+[02:37:23] Caller 19 (Barry):  
 Um ... got a little rain, uh, west of Houston today.
 
-[02:38:58] Art Bell:  
+[02:37:27] Art Bell:  
 Really?
 
-[02:38:58] Caller 20 (Barry):  
+[02:37:27] Caller 19 (Barry):  
 Roughed up a little bit.
 
-[02:38:59] Art Bell:  
+[02:37:28] Art Bell:  
 Really?
 
-[02:39:00] Caller 20 (Barry):  
+[02:37:29] Caller 19 (Barry):  
 Yeah. Hey, you had a guy called in about the Spear of Destiny.
 
-[02:39:05] Art Bell:  
+[02:37:34] Art Bell:  
 Ah, yes.
 
-[02:39:08] Caller 20 (Barry):  
+[02:37:37] Caller 19 (Barry):  
 That's pretty good book. You need to check it out. He describes a process called thinning.
 
-[02:39:14] Art Bell:  
+[02:37:43] Art Bell:  
 Thinning?
 
-[02:39:15] Caller 20 (Barry):  
+[02:37:44] Caller 19 (Barry):  
 Yeah, in which it's a like a pest control in which you burned, say, rats. If you wanted to get rid of rats.
 
-[02:39:27] Art Bell:  
+[02:37:56] Art Bell:  
 Yeah.
 
-[02:39:28] Caller 20 (Barry):  
+[02:37:57] Caller 19 (Barry):  
 And then you mixed it with water, and then you sprayed it around your house, and it got rid of them.
 
-[02:39:32] Art Bell:  
+[02:38:01] Art Bell:  
 Yeah.
 
-[02:39:32] Caller 20 (Barry):  
+[02:38:01] Caller 19 (Barry):  
 And what he's theorizing is, is that Hitler was burning the Jews to mix with water and spray around the countryside.
 
-[02:39:42] Art Bell:  
+[02:38:11] Art Bell:  
 That's sick.
 
-[02:39:43] Caller 20 (Barry):  
+[02:38:12] Caller 19 (Barry):  
 Well, it's just a theory.
 
-[02:39:46] Art Bell:  
+[02:38:15] Art Bell:  
 Yeah, it's pretty sick theory, though.
 
-[02:39:49] Caller 20 (Barry):  
+[02:38:18] Caller 19 (Barry):  
 Okay, bumper music.
 
-[02:39:50] Art Bell:  
+[02:38:19] Art Bell:  
 Yeah.
 
-[02:39:52] Caller 20 (Barry):  
+[02:38:21] Caller 19 (Barry):  
 Back in Black album from AC/DC. Hells Bells.
 
-[02:39:58] Art Bell:  
+[02:38:27] Art Bell:  
 I'll check it out. Hells Bells. Yeah, pretty sick. Well, you know, if God is on Earth right now and He's looking down and He's listening and He's watching, He's probably not real happy. Is he? So the best we could hope for right now is that he's not paying attention.
 
-[02:40:24] Caller 21 (Bill):  
+[02:38:53] Caller 20 (Bill):  
 Yes. Art Bell?
 
-[02:40:25] Art Bell:  
+[02:38:54] Art Bell:  
 Yes.
 
-[02:40:26] Caller 21 (Bill):  
+[02:38:55] Caller 20 (Bill):  
 It's Bill from KFYI 910 in Phoenix.
 
-[02:40:29] Art Bell:  
+[02:38:58] Art Bell:  
 All right, Bill, extinguish thy radio, please.
 
-[02:40:32] Caller 21 (Bill):  
+[02:39:01] Caller 20 (Bill):  
 Yes, sir.
 
-[02:40:33] Art Bell:  
+[02:39:02] Art Bell:  
 Thank you.
 
-[02:40:33] Caller 21 (Bill):  
+[02:39:02] Caller 20 (Bill):  
 Got it.
 
-[02:40:34] Art Bell:  
+[02:39:03] Art Bell:  
 Good. Go ahead.
 
-[02:40:37] Caller 21 (Bill):  
+[02:39:06] Caller 20 (Bill):  
 Okay. What I was wanting to talk about was a couple things. One last week, he had a real interesting show about the time line.
 
-[02:40:43] Art Bell:  
+[02:39:12] Art Bell:  
 Oh yes.
 
-[02:40:45] Caller 21 (Bill):  
+[02:39:14] Caller 20 (Bill):  
 Yeah, and I think the guy that called you from the three thousand and from twenty thirty-eight, I believe.
 
-[02:40:49] Art Bell:  
+[02:39:18] Art Bell:  
 Yeah. Twenty sixty three is the one I recall.
 
-[02:40:55] Caller 21 (Bill):  
+[02:39:24] Caller 20 (Bill):  
 One of the university students.
 
-[02:40:57] Art Bell:  
+[02:39:26] Art Bell:  
 Yes.
 
-[02:40:58] Caller 21 (Bill):  
+[02:39:27] Caller 20 (Bill):  
 They ought to be authors. Write books because I think their dialect and their speech put them right in today's time. I believe he mentioned one guy that had written a book for you, not for you personally, but he wrote a book and said he just released it recently, and that put him in today's time for him to release it recently for us to read. And a guy in the three thousand. If you look back over the last two hundred years of the English language, how much has changed? How much do you think it would change in a thousand years?
 
-[02:41:36] Art Bell:  
+[02:40:05] Art Bell:  
 I don't know.
 
-[02:41:37] Caller 21 (Bill):  
+[02:40:06] Caller 20 (Bill):  
 Quite a bit, I believe.
 
-[02:41:39] Art Bell:  
+[02:40:08] Art Bell:  
 Well, it may well be that anybody who would be sent back here on a mission.
 
-[02:41:44] Caller 21 (Bill):  
+[02:40:13] Caller 20 (Bill):  
 But they weren't sent back. They were calling on the phone. That's what they said.
 
-[02:41:47] Art Bell:  
+[02:40:16] Art Bell:  
 In some cases, that's true, but in other cases, they were here from another time.
 
-[02:41:54] Caller 21 (Bill):  
+[02:40:23] Caller 20 (Bill):  
 No, they didn't say they were here.
 
-[02:41:56] Art Bell:  
+[02:40:25] Art Bell:  
 Oh, yes, they did.
 
-[02:41:57] Caller 21 (Bill):  
+[02:40:26] Caller 20 (Bill):  
 No, they said
 
-[02:41:58] Art Bell:  
+[02:40:27] Art Bell:  
 two of them. Two of no, excuse me, sir. Two of them. Two of them said they were calling from the future.
 
-[02:42:05] Caller 21 (Bill):  
+[02:40:34] Caller 20 (Bill):  
 Right, and those are the two I'm talking about.
 
-[02:42:07] Art Bell:  
+[02:40:36] Art Bell:  
 Okay.
 
-[02:42:08] Caller 21 (Bill):  
+[02:40:37] Caller 20 (Bill):  
 Okay, I'm not talking about any others.
 
-[02:42:10] Art Bell:  
+[02:40:39] Art Bell:  
 I the others said they were here from another time.
 
-[02:42:13] Caller 21 (Bill):  
+[02:40:42] Caller 20 (Bill):  
 Right, but I'm not talking about them. I'm just.
 
-[02:42:15] Art Bell:  
+[02:40:44] Art Bell:  
 Okay, you're talking about those two, and you say the dialect would change.
 
-[02:42:19] Caller 21 (Bill):  
+[02:40:48] Caller 20 (Bill):  
 Right, the one that was from the three thousand put him in the Midwest. His speech and dialect and everything put him in the Midwest. At this time that we're living in now, I believe in a thousand years that the English language itself would have changed so much that you could hardly understand it.
 
-[02:42:35] Art Bell:  
+[02:41:04] Art Bell:  
 Think so?
 
-[02:42:36] Caller 21 (Bill):  
+[02:41:05] Caller 20 (Bill):  
 Yeah, through the technology and stuff, there'd be different words for different phrases, different meanings that from the different organizations in the world and stuff. And Clinton's going to be our last president. I don't think it's going to happen.
 
-[02:42:53] Art Bell:  
+[02:41:22] Art Bell:  
 You don't think it's going to happen?
 
-[02:42:55] Caller 21 (Bill):  
+[02:41:24] Caller 20 (Bill):  
 Not Clinton being our last president, no.
 
-[02:42:57] Art Bell:  
+[02:41:26] Art Bell:  
 No, do you think do you think Al Gore might be our last president?
 
-[02:43:00] Caller 21 (Bill):  
+[02:41:29] Caller 20 (Bill):  
 No, I do not believe Al Gore is going to be our last president. I don't believe that we're going to be in the dark ages in the next two thousand years.
 
-[02:43:06] Art Bell:  
+[02:41:35] Art Bell:  
 In the next two thousand years?
 
-[02:43:08] Caller 21 (Bill):  
+[02:41:37] Caller 20 (Bill):  
 Right, or even the next millennium. I don't think we're going to be in the dark ages.
 
-[02:43:11] Art Bell:  
+[02:41:40] Art Bell:  
 Well, now, now, see, now, see, you're doing what you just complained about. You're, you're, you're making.
 
-[02:43:18] Caller 21 (Bill):  
+[02:41:47] Caller 20 (Bill):  
 I am not professing to be in time.
 
-[02:43:19] Art Bell:  
+[02:41:48] Art Bell:  
 I know, but you are making predictions based on what? What did you say? The next two thousand years?
 
-[02:43:26] Caller 21 (Bill):  
+[02:41:55] Caller 20 (Bill):  
 Well, next, let's just go with the next hundred years.
 
-[02:43:29] Art Bell:  
+[02:41:58] Art Bell:  
 You just went with the next two thousand.
 
-[02:43:33] Caller 21 (Bill):  
+[02:42:02] Caller 20 (Bill):  
 Well, I'd mentioned two thousand years. That'd been accidental. Okay, but let's just go with the next hundred years. Let's work on that. What I was talking about the thousand years was the language being changed.
 
-[02:43:45] Art Bell:  
+[02:42:14] Art Bell:  
 I understand. In itself, I know, but I mean, the minute you finished that criticism, which I accept,
 
-[02:43:50] Caller 21 (Bill):  
+[02:42:19] Caller 20 (Bill):  
 okay,
 
-[02:43:51] Art Bell:  
+[02:42:20] Art Bell:  
 you turned around and made your own prediction for the next two thousand years.
 
-[02:43:54] Caller 21 (Bill):  
+[02:42:23] Caller 20 (Bill):  
 Yeah, we would not be in the dark ages. What I said.
 
-[02:43:56] Art Bell:  
+[02:42:25] Art Bell:  
 That's what you said. Yeah,
 
-[02:43:57] Caller 21 (Bill):  
+[02:42:26] Caller 20 (Bill):  
 that's correct, and I do not believe it.
 
-[02:43:59] Art Bell:  
+[02:42:28] Art Bell:  
 Based on what? And
 
-[02:44:00] Caller 21 (Bill):  
+[02:42:29] Caller 20 (Bill):  
 what? And I was going to present.
 
-[02:44:01] Art Bell:  
+[02:42:30] Art Bell:  
 Well, a minute. Based on based on what?
 
-[02:44:04] Caller 21 (Bill):  
+[02:42:33] Caller 20 (Bill):  
 I was going to prefix it, that come back even to the next thousand years and the next thousand years that we're going to have, that we wouldn't be in the dark ages.
 
-[02:44:11] Art Bell:  
+[02:42:40] Art Bell:  
 All right. Thank you. Thank you. All right. Thank you. Enlightened. All right. Well, look, anything could happen, but on the one hand, you criticize those who talk about coming from the future, a couple of thousand years. Actually, not even that far. Twenty sixty three is what I recall. And you're making your own projections based on nothing that I heard for the next two thousand years. West of the Rockies, you're on the air.
 
-[02:44:40] Caller 23 (Mark):  
+[02:43:09] Caller 21 (Mark):  
 Hello, Art.
 
-[02:44:41] Art Bell:  
+[02:43:10] Art Bell:  
 Hello.
 
-[02:44:41] Caller 23 (Mark):  
+[02:43:10] Caller 21 (Mark):  
 This is Mark from Lake Oswego, Oregon.
 
-[02:44:43] Art Bell:  
+[02:43:12] Art Bell:  
 Yes, Mark.
 
-[02:44:44] Caller 23 (Mark):  
+[02:43:13] Caller 21 (Mark):  
 I took a look at the picture on the internet.
 
-[02:44:46] Art Bell:  
+[02:43:15] Art Bell:  
 Oh,
 
-[02:44:47] Caller 23 (Mark):  
+[02:43:16] Caller 21 (Mark):  
 weird thing,
 
-[02:44:48] Art Bell:  
+[02:43:17] Art Bell:  
 yeah.
 
-[02:44:49] Caller 23 (Mark):  
+[02:43:18] Caller 21 (Mark):  
 My sister and I were looking it over, and we thought it was like the marshmallow thing from Ghostbusters. It fell off a building.
 
-[02:44:57] Art Bell:  
+[02:43:26] Art Bell:  
 Whatever it is, it's pretty awful.
 
-[02:45:01] Caller 23 (Mark):  
+[02:43:30] Caller 21 (Mark):  
 Yeah, and I heard about them trying to clone Jesus.
 
-[02:45:06] Art Bell:  
+[02:43:35] Art Bell:  
 Yes.
 
-[02:45:08] Caller 23 (Mark):  
+[02:43:37] Caller 21 (Mark):  
 Well, I think that'd be kind of a stupid idea, because how would you know that Jesus would have the same personality?
 
-[02:45:17] Art Bell:  
+[02:43:46] Art Bell:  
 Well, you don't. But what if Jesus had a genetic structure that was a little bit different than the average human.
 
-[02:45:27] Caller 23 (Mark):  
+[02:43:56] Caller 21 (Mark):  
 Yeah, I wouldn't like say no to testing on the DNA, but as to clone him,
 
-[02:45:32] Art Bell:  
+[02:44:01] Art Bell:  
 maybe, maybe here's something for you to think about. All right, maybe science and genetics would be the thing that would clone what was supposed to be Jesus, but surprise, surprise! Guess what we'd get instead? Somebody with the same powers of Jesus, except he'd be called the Antichrist.
 
-[02:46:05] Art Bell:  
+[02:44:34] Art Bell:  
 Other words, maybe we usher in the Antichrist. That's worth thinking about. So is this whole show.
 
-[02:47:33] Art Bell:  
+[02:46:02] Art Bell:  
 Good morning, everybody. Listen carefully to the words, because I think somehow they fit what's going on today, just right. Listen.
 
-[02:47:59] Art Bell:  
+[02:46:28] Art Bell:  
 Good morning. It's great to be here. It's great to be alive in such a strange time, isn't it? Wonder where it's all going and when.
 
-[02:48:34] Art Bell:  
+[02:47:03] Art Bell:  
 East of the Rockies, you're on the air. Good morning.
 
-[02:48:38] Caller 25 (Harold):  
+[02:47:07] Caller 23 (Harold):  
 Good morning, ah.
 
-[02:48:39] Art Bell:  
+[02:47:08] Art Bell:  
 Hello.
 
-[02:48:40] Caller 25 (Harold):  
+[02:47:09] Caller 23 (Harold):  
 Hello. I'm calling you on way to Portland, Maine.
 
-[02:48:42] Art Bell:  
+[02:47:11] Art Bell:  
 Portland, Maine, yes, sir.
 
-[02:48:44] Caller 25 (Harold):  
+[02:47:13] Caller 23 (Harold):  
 My name is Harold. I have an interesting question to ask you. I don't know how you would answer this.
 
-[02:48:50] Art Bell:  
+[02:47:19] Art Bell:  
 Neither do I.
 
-[02:48:51] Caller 25 (Harold):  
+[02:47:20] Caller 23 (Harold):  
 Ah, here we go. It's a deep philosophical question. I hear it. Every once in a while, you talk about religion, creation, and all that.
 
-[02:48:58] Art Bell:  
+[02:47:27] Art Bell:  
 Sure.
 
-[02:48:59] Caller 25 (Harold):  
+[02:47:28] Caller 23 (Harold):  
 All right. Here it is. I know who created me. My parents, two people that love each other very much. Who or what created God?
 
-[02:49:13] Art Bell:  
+[02:47:42] Art Bell:  
 Ah, that's a deep. That's a heavy question, isn't it?
 
-[02:49:16] Caller 25 (Harold):  
+[02:47:45] Caller 23 (Harold):  
 Yeah. I'd like to hear you ask Father Malachi Martin that question. I'm telling you, I'd like to see what he would have for an answer.
 
-[02:49:27] Art Bell:  
+[02:47:56] Art Bell:  
 Well, let's see what the audience has for an answer.
 
-[02:49:29] Caller 25 (Harold):  
+[02:47:58] Caller 23 (Harold):  
 Yeah. Another thing. I, excuse me. I, my father used to work for Curric. He was a sexton, and that's a glorified word for janitor.
 
-[02:49:41] Art Bell:  
+[02:48:10] Art Bell:  
 Yeah.
 
-[02:49:41] Caller 25 (Harold):  
+[02:48:10] Caller 23 (Harold):  
 So, anyways, I used to have some very interesting discussions with this priest, and I asked that question.
 
-[02:49:50] Art Bell:  
+[02:48:19] Art Bell:  
 What did they say?
 
-[02:49:52] Caller 25 (Harold):  
+[02:48:21] Caller 23 (Harold):  
 They were shocked. I got thrown out of his office.
 
-[02:49:57] Art Bell:  
+[02:48:26] Art Bell:  
 Really?
 
-[02:49:57] Caller 25 (Harold):  
+[02:48:26] Caller 23 (Harold):  
 Mm-hmm.
 
-[02:49:58] Art Bell:  
+[02:48:27] Art Bell:  
 You know that's the truth. I asked. Thank you. I asked some questions like that myself when I was when I used to go to church Sunday school, and that finally got me tossed out too. That one day they finally asked my mom not to bring me back anymore. Questions like that-they don't like questions like that. Who created God? Now he said, "My mom and my dad created me." Well, yeah, in a sense, they reproduced, and that is an act of creation in a sense of the word. But I think that I think I don't know how to answer the question myself. Who created God? One answer might be that God was not created; that God has always been here and always will be here, and we are limited by our perception of time. In other words, something we look at time in a linear fashion. One thing happens prior to another, and another thing happens after whatever is happening right now. We have a linear sense of time. If you have no sense of time, or if in fact there is no time, or if in fact time is our invention, then there never was an original creation, because there would be no time reference for it. That was pretty cool answer. That's the best one I could think of at the moment. West of the Rockies, you're on the air.
 
-[02:51:54] Caller 26 (Steve):  
+[02:50:23] Caller 25 (Steve):  
 Good morning, Art. This is Steve in Rancho Bernardo, California.
 
-[02:51:57] Art Bell:  
+[02:50:26] Art Bell:  
 Hi, Steve.
 
-[02:51:58] Caller 26 (Steve):  
+[02:50:27] Caller 25 (Steve):  
 So you want to know the future, huh?
 
-[02:52:01] Art Bell:  
+[02:50:30] Art Bell:  
 Well, I don't know if I do or not.
 
-[02:52:04] Caller 26 (Steve):  
+[02:50:33] Caller 25 (Steve):  
 Well, you-you've been leading up to my call, and here it is. I know what's going to happen, and you could too. I'm a student of the Bible, servant of the Lord, and a student of His Word.
 
-[02:52:24] Art Bell:  
+[02:50:53] Art Bell:  
 Uh-huh.
 
-[02:52:24] Caller 26 (Steve):  
+[02:50:53] Caller 25 (Steve):  
 And I've been receiving some revelations.
 
-[02:52:29] Art Bell:  
+[02:50:58] Art Bell:  
 How?
 
-[02:52:29] Caller 26 (Steve):  
+[02:50:58] Caller 25 (Steve):  
 When God showed Himself to me, I made a commitment to Him.
 
-[02:52:32] Art Bell:  
+[02:51:01] Art Bell:  
 How?
 
-[02:52:34] Caller 26 (Steve):  
+[02:51:03] Caller 25 (Steve):  
 Well,
 
-[02:52:34] Art Bell:  
+[02:51:03] Art Bell:  
 How have you been receiving the revelations?
 
-[02:52:37] Caller 26 (Steve):  
+[02:51:06] Caller 25 (Steve):  
 Directly from the Scriptures. I get messages, you know, just synchronicity and things like that, like Richard was talking about, that help guide me as well. But the truth is in the scriptures. It was all written down in the beginning, and it's all going to be fulfilled as it was written.
 
-[02:52:57] Art Bell:  
+[02:51:26] Art Bell:  
 How do you know it's all accurate?
 
-[02:53:00] Caller 26 (Steve):  
+[02:51:29] Caller 25 (Steve):  
 Because I have I've been able to I've been given some of the keys. I've been able to read some of the things that most people miss, and I know they're true because.
 
-[02:53:11] Art Bell:  
+[02:51:40] Art Bell:  
 Why do you assume most people miss them? Why do you assume that other?
 
-[02:53:14] Caller 26 (Steve):  
+[02:51:43] Caller 25 (Steve):  
 Because I listen to what they say, and I read what they've written, and I know that what I have to say is going to be new to as many people, although it as I say it was written long ago. What's going to happen is God's going to reveal some of the things that He has deliberately withheld from man. He's going to show them what He's just shown me, and I can show you how to do it. I can show you the keys to read the scriptures. The blessings of Israel are the model. It has within it every thing you need to unlock several mysteries that you will and you will know.
 
-[02:54:06] Art Bell:  
+[02:52:35] Art Bell:  
 Well, since you know all these things, why don't you save me the trouble and tell me what's going to happen?
 
-[02:54:10] Caller 26 (Steve):  
+[02:52:39] Caller 25 (Steve):  
 Well, as I said, God will reveal the mysteries to people. People will be able to see with their own eyes, writing the scriptures.
 
-[02:54:20] Art Bell:  
+[02:52:49] Art Bell:  
 All right, I appreciate the word, read the Bible. I mean, what you're really telling me is read the Bible. The conversation started out, I will tell you what's going to happen, and that there have been things revealed to me that others have not seen, reading the same words. That is the essence of what you said, and then you refuse to tell me what those things were. That is not satisfactory. I understand that you think you know. It's too bad you wouldn't share. Wildcard line, you're on the air.
 
-[02:54:56] Caller 27:  
+[02:53:25] Caller 26:  
 Hi, Art. I can make things very easy for everybody right off the bat.
 
-[02:55:01] Art Bell:  
+[02:53:30] Art Bell:  
 You too, huh?
 
-[02:55:02] Caller 27:  
+[02:53:31] Caller 26:  
 Oh yeah, and that is the following: there are no messiahs. There never ever have been, and there never ever are going to be.
 
-[02:55:11] Art Bell:  
+[02:53:40] Art Bell:  
 You an atheist?
 
-[02:55:13] Caller 27:  
+[02:53:42] Caller 26:  
 I'm kind of a pagan. I was going to say that if God had a color, it has to be green.
 
-[02:55:18] Art Bell:  
+[02:53:47] Art Bell:  
 Why green?
 
-[02:55:19] Caller 27:  
+[02:53:48] Caller 26:  
 That's the. I'm tempted to say money to be flip, but on the other hand, it's like the color of the rainforests and the ancient redwoods here in Northern California. As far as you know, if you were God, would you want to come back to a place that did not have flush toilets or air conditioning. I, you know, we have to consider other things here too, and that is that ancient Egypt.
 
-[02:55:54] Art Bell:  
+[02:54:23] Art Bell:  
 Now wait a minute, wait a minute. If you were God, would you want to come back to a place without air conditioning and flush toilets?
 
-[02:56:02] Caller 27:  
+[02:54:31] Caller 26:  
 That's right. I mean, would you show up in some place?
 
-[02:56:06] Art Bell:  
+[02:54:35] Art Bell:  
 When Jesus walked on Earth, there was no air conditioning, nor were there flush toilets, to the best of my knowledge.
 
-[02:56:14] Caller 27:  
+[02:54:43] Caller 26:  
 That's right. That's because we hadn't invented them by then. So
 
-[02:56:16] Art Bell:  
+[02:54:45] Art Bell:  
 Then, why would it be a necessary precursor to his return this time? That's silly.
 
-[02:56:24] Caller 27:  
+[02:54:53] Caller 26:  
 Well, I'm just saying that would be a concern of mine if I were God, and I would just think that, well, if somebody else were God, they would naturally have the same inclinations toward, you know, modern, comfortable, convenient.
 
-[02:56:35] Art Bell:  
+[02:55:04] Art Bell:  
 Now, these would be considerations for me to go somewhere, flush toilets, and air conditioning.
 
-[02:56:41] Caller 27:  
+[02:55:10] Caller 26:  
 Thank you.
 
-[02:56:41] Art Bell:  
+[02:55:10] Art Bell:  
 I don't think for God.
 
-[02:56:42] Caller 27:  
+[02:55:11] Caller 26:  
 Now, about ancient Egypt. Ancient Egypt. Did you see any mummies when you were in Egypt?
 
-[02:56:48] Art Bell:  
+[02:55:17] Art Bell:  
 No.
 
-[02:56:49] Caller 27:  
+[02:55:18] Caller 26:  
 Oh, I'm sorry about that, because without a doubt, every one of them would have been white people. For some reason, the only black people that were in ancient Egypt were the Nubian slaves that are talked about by Herodotus and.
 
-[02:57:04] Art Bell:  
+[02:55:33] Art Bell:  
 Well, I see. Okay, I fully see where we're going here, and I'm not going there with you. Sorry. Don't you doubt for a second that God could appear in any form? If you think that God's coming back as a blond-haired, blue-eyed, white guy, God could come back in any form. And I don't know what makes you think that He's going to come to where there's air conditioning and all the convenience of life, including satellite TV or whatever else you might consider to be convenient. In fact, if there's anything that can be revealed from a casual reading of the Bible, it's that He's more likely to show up among the downtrodden than He is the air conditioned.
+
+[02:56:20] Art Bell:  
+East of the Rockies, you're on the air. Good morning.
+
+[02:56:22] Caller 27:  
+Good morning, Art.
+
+[02:56:23] Art Bell:  
+Hi.
+
+[02:56:24] Caller 27:  
+Calling from Tuscaloosa, Alabama.
+
+[02:56:26] Art Bell:  
+Yes, sir.
+
+[02:56:27] Caller 27:  
+And I was curious. This fellow talking about the Christ from Nigeria is he any relation to like Benjamin Creme and the Maitreya?
+
+[02:56:38] Art Bell:  
+No, not as far as I know. Maitreya is supposedly in Great Britain, and has nothing to do at all with Nigeria. So,
+
+[02:56:49] Caller 27:  
+Have you ever looked into the Share International website?
+
+[02:56:52] Art Bell:  
+No.
+
+[02:56:53] Caller 27:  
+Okay, because it says something about the Maitreya being seen all in Africa.
+
+[02:56:57] Art Bell:  
+Really?
+
+[02:56:58] Caller 27:  
+Yeah, I'm talking about the crosses even being seen in window panes and signs of Mary.
+
+[02:57:05] Art Bell:  
+You know, you can't really rule anything out. That's my feeling. You listen to people and you make judgments, but you can't rule anything out because when he does come, if he is here, he could be there as easily as he could be here or in Israel or anywhere else. Right?
+
+[02:57:27] Caller 27:  
+Yes, sir.
+
+[02:57:29] Art Bell:  
+So I don't know. It just struck me.
+
+[02:57:32] Caller 27:  
+It's very interesting, especially here in the last several years. And you even got a fellow calling you every once in a while, claiming to be the six fingered Messiah.
+
+[02:57:41] Art Bell:  
+I do.
+
+[02:57:43] Caller 27:  
+What is his deal with August 8th?
+
+[02:57:45] Art Bell:  
+I don't know. We'll find out. I guess it's coming up fast. Today's the fourth, so we'll see.
+
+[02:57:52] Caller 27:  
+I'll be looking in the east then.
+
+[02:57:53] Art Bell:  
+All right, thanks.
 
 [02:57:56] Art Bell:  
 West of the Rockies, you're on the air. Hi.
