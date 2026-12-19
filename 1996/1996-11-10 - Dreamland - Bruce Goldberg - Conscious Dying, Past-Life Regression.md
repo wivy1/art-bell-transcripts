@@ -213,10 +213,10 @@ Well, when you say internal, I'm a, I'm a, you may call yourself a control freak
 Oh yes,
 
 [00:16:04] Bruce Goldberg:  
-And has been for several years, and that's produced by the adrenal cortex. It's actually the sexual hormone that was discovered back in the 50s, but now we know that it builds up the immune system and therefore slows down the what we call the proverbial diseases of aging. Everything from heart disease to arthritis to various allergy responses to cancer too, and susceptibility to those and and any of the immune system issues. And this is one of the other advantages. So between all those factors, including removing the fear of death, by the way, which is of course the bottom line of my therapy. Between all that, I think that this is something that has the time has come. The Easterns have always eliminated, or shall we say, limited the technique to their high elitist, if you will, people who you know live in temples and meditate ten hours a day. What I'm doing, as I do with all my work, is taking it to the streets, so to speak, and bringing it so that the average person can do this and and and actually benefit by this and make this a part of. All
+And has been for several years, and that's produced by the adrenal cortex. It's actually the sexual hormone that was discovered back in the 50s, but now we know that it builds up the immune system and therefore slows down the what we call the proverbial diseases of aging. Everything from heart disease to arthritis to various allergy responses to cancer too, and susceptibility to those and and any of the immune system issues. And this is one of the other advantages. So between all those factors, including removing the fear of death, by the way, which is of course the bottom line of my therapy. Between all that, I think that this is something that has the time has come. The Easterns have always eliminated, or shall we say, limited the technique to their high elitist, if you will, people who you know live in temples and meditate ten hours a day. What I'm doing, as I do with all my work, is taking it to the streets, so to speak, and bringing it so that the average person can do this and and and actually benefit by this and make this a part of the process.
 
 [00:16:57] Art Bell:  
-Right. Well, I want to come back to my question.
+All right. Well, I want to come back to my question.
 
 [00:16:59] Bruce Goldberg:  
 Right.
@@ -1277,10 +1277,10 @@ You know, the first thing that comes to my mind, and that is that, did you check
 I didn't, sir. But again, the OBEs seem to pass into that direction occasionally, about thirty-five percent. Well, okay.
 
 [01:13:43] Bruce Goldberg:  
-I I think most. You're describing something. Again, that would be one thing I would like to eliminate to make sure there wasn't any either electronic disturbance or even a UFO sighting. But let's say there wasn't. Let's say this was all your own experience of an OBE. I think most of your discomfort that you're describing was really due to the lack of knowledge of what that was. The fear of the unknown, not so much that some entity was trying to pull your body apart or to do some psychic dismemberment, which people sometimes think out of body experiences are. They're not. I think it's just simply a matter of like a little child will be afraid of the dark if he sees a monster movie. the
+I I think most. You're describing something. Again, that would be one thing I would like to eliminate to make sure there wasn't any either electronic disturbance or even a UFO sighting. But let's say there wasn't. Let's say this was all your own experience of an OBE. I think most of your discomfort that you're describing was really due to the lack of knowledge of what that was. The fear of the unknown, not so much that some entity was trying to pull your body apart or to do some psychic dismemberment, which people sometimes think out of body experiences are. They're not. I think it's just simply a matter of like a little child will be afraid of the dark if he sees a monster movie. You see, the fear of the unknown.
 
-[01:14:15] Art Bell:  
-Unknown. Let's talk a little bit about UFOs. You mentioned them earlier in the program. You seem to scoff a little bit at them, and now you mentioned them as if, well, maybe that's an explanation.
+[01:14:16] Art Bell:  
+Let's talk a little bit about UFOs. You mentioned them earlier in the program. You seem to scoff a little bit at them, and now you mentioned them as if, well, maybe that's an explanation.
 
 [01:14:27] Bruce Goldberg:  
 Oh, if you got the impression, we we've done past interviews. If you got the impression that I scoff at UFOs, do not. I have I have done seventy five UFO abduction as far as the regressions are concerned, and I am on the list of I believe in UFOs, and you can put that in your Guinness Book of Records. Oh, absolutely. What What I'm saying is that what I said was that the UFO ice as I was referring to was I went to a UFO West convention a couple of years ago, and they were talking about July of 1997 is when we're taken over by whatever, and I just have a problem with that. That's what I was referring to. Not not the. You

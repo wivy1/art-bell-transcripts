@@ -663,7 +663,7 @@ Well geophysically, and that's going to happen anyway. And I don't, I don't try 
 Well, that's the question. In other words, did you see? Oh yeah. Let's forget earthquakes. Did you see earth changes?
 
 [01:07:43] Dannion Brinkley:  
-Oh, tremendous earth changes. Okay. And when people, when I hear people aren't tell me that they're being punished, and why is God doing this to us, and the earth changes, do you realize that this is one little small planet in a solar system, and in that solar system, the Hubble telescope has just discovered another universe right next to this one, and then a universe slightly to the north of this one. Each one of them contains roughly four billion planets and 150 What the Earth is doing is it is in its growth cycle, like we in our in our physical spiritual cycles. What it's doing is it's working in conjunction with eight billion other planets to keep alignment, to keep evolving the way the universe has set forth for us to spiritually do to evolve.
+Oh, tremendous earth changes. Okay. And when people, when I hear people aren't tell me that they're being punished, and why is God doing this to us, and the earth changes, do you realize that this is one little small planet in a solar system, and in that solar system, the Hubble telescope has just discovered another universe right next to this one, and then a universe slightly to the north of this one. Each one of them contains roughly four billion planets and 150,000 stars. What the Earth is doing is it is in its growth cycle, like we in our in our physical spiritual cycles. What it's doing is it's working in conjunction with eight billion other planets to keep alignment, to keep evolving the way the universe has set forth for us to spiritually do to evolve.
 
 [01:08:33] Art Bell:  
 The American Native has had a long held belief that Earth is almost a living entity. Oh,
@@ -932,7 +932,7 @@ No, I hear you.
 Went into doing some other kind of stuff.
 
 [01:29:20] Art Bell:  
-You've easily topped me now. That now, did you see a tape of it? What they were going to show? Did you?
+You've easily topped me now. That now, did you see a tape of it? What they were going to show? Did you see the title?
 
 [01:29:26] Dannion Brinkley:  
 I read the transcript.
@@ -1036,7 +1036,7 @@ No kidding.
 Yeah, no kidding. They. I mean, how dare they?
 
 [01:38:43] Dannion Brinkley:  
-That's what you know what art. That's what I like about you and your listeners, and that's what I like because we. It's these are my kind of people. I am in the world as I look at it to try to strengthen the of the final days. Because guess who they're talking about? They're talking about our moms and our dads. They're talking about our aunts and uncles and their brothers and sisters. And for me, because I know what it's like to die, what it's like to face death, I know what it's like to see the other side. I know what it's like to come back. So I have brothers and sisters I've never met, but in the same place I am. And since I'm not afraid of it, and and I do this every day, I'm around people every day. So I am really good and knowledgeable about all the tricks that they use, what they're trying to do, and how they're trying to do it to control us. And once they can control that with with psychological natures of fear-based patterned psychology.
+That's what you know what art. That's what I like about you and your listeners, and that's what I like because we. It's these are my kind of people. I am in the world as I look at it to try to strengthen the of the final days. Because guess who they're talking about? They're talking about our moms and our dads. They're talking about our aunts and uncles and their brothers and sisters. And for me, because I know what it's like to die, I know what it's like to face death, I know what it's like to see the other side. I know what it's like to come back. So I have brothers and sisters I've never met, but in the same place I am. And since I'm not afraid of it, and and I do this every day, I'm around people every day. So I am really good and knowledgeable about all the tricks that they use, what they're trying to do, and how they're trying to do it to control us. And once they can control that with with psychological natures of fear-based patterned psychology.
 
 [01:39:36] Art Bell:  
 All right, hold it right there, Dannion. Was achieved through the basics: medical care, access to medical care, food. shelter. If they control those things, they control you. Man, what a night! Dannion Brinkley, just back from Peru by hours, is my guest, and he'll be right back.
@@ -1048,7 +1048,7 @@ From the Kingdom of Nye, you're hearing Dreamland with Art Bell. Early in the pr
 This is the CBC Radio Network.
 
 [01:40:40] Art Bell:  
-If we haven't called as much as we should have, I'll try and correct some of that this afternoon. So much from Dannion Brinkley that stopped cold. Still has me stopped cold. All right, back now to Dannion. A lot of you say, I'm sure you realize, and I found this out these way. A lot of the things you're saying will make a lot of people really angry.
+If we haven't called as much as we should have, I'll try and correct some of that this afternoon. So much from Dannion Brinkley that stopped cold. Still has me stopped cold. All right, back now to Dannion. A lot of the things you say, I'm sure you realize, and I found this out these way. A lot of the things you're saying will make a lot of people really angry.
 
 [01:41:02] Dannion Brinkley:  
 Good. That means they'll get off their butts and do something.
@@ -1146,7 +1146,7 @@ Well, I believe that it'll move so fast once that people, if they can't stop alt
 All right, well, they can say what they want of you, Dannion, but I'll tell you anybody who's done as much hospice work as you have done, sat by the dying, that many of them, I would be comfortable with your motivations before I would be many others. Believe me, Dannion.
 
 [01:45:59] Dannion Brinkley:  
-And I do it, but you see, Art, it's what I do best, and I have recruited more hospice volunteers than anybody ever. And all I mean, there's more people who go and do hospice work every day because of my workshops and seminars, and I get letters from all over the world. They call them Dannionites because I teach people. I I don't try to compete with hospice. I said, look, go do hospice programs, and then I'll teach you teach you to get around. Because that where we are, here's baby boomers that just came off the mountain and have. We different scenes in my books are where I have seen beings of light come to take someone. I haven't seen people saying "Mother's here," and I look at the end of the bed, and it doesn't look like mother to me. But I can see the difference in the light that it came away. If a person wants to be able to know there's a life after death and find the security in it, then hospice work is it. I think the greatest sin is all this crap that doctors do in religions and institutions to keep us fear-based, keeps us from closure. I see events.
+And I do it, but you see, Art, it's what I do best, and I have recruited more hospice volunteers than anybody ever. And all I mean, there's more people who go and do hospice work every day because of my workshops and seminars, and I get letters from all over the world. They call them Dannionites because I teach people. I I don't try to compete with hospice. I said, look, go do hospice programs, and then I'll teach you teach you to get around. Because that where we are, here's baby boomers that just came off the mountain and have. We different scenes in my books are where I have seen beings of light come to take someone. I haven't seen people saying "Mother's here," and I look at the end of the bed, and it doesn't look like mother to me. But I can see the difference in the light that it came away. If a person wants to be able to know there's a life after death and find the security in it, then hospice work is it. I think the greatest sin is all this crap that doctors do in religions and institutions to keep us fear-based, keeps us from closure. I see events in the history of the world.
 
 [01:47:03] Art Bell:  
 Well, that's what I meant when I said they would say to you, you should be putting the fear of God into them.

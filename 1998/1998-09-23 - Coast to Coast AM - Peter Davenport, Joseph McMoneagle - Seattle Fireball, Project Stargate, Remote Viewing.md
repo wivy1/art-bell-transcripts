@@ -535,7 +535,7 @@ Well, actually, in that simple phrase that you just said, there's probably about
 Go ahead and say 'em.
 
 [00:48:27] Joseph McMoneagle:  
-Okay. One of the difficulties about remote viewing the future, or one of the glitches in remote viewing the future, can best be demonstrated by example. Suppose, as an example, that we were living in the year 1850, and we actually remote viewed a pump laser in operation in Silicon Valley in 1975, you could have a perfect, 100% correct remote viewing of that event, but you wouldn't understand it. In other words, the conceptualization or the concepts that drive pump lasers don't exist yet. So going out into the future, just a few years in some cases, depending on the target, can present us with, you know, unsolvable problems in terms of determining what it is we're seeing. Having said that, when you remote view the future, if you see an event A as an example and you record that, the fact that A doesn't happen just simply means that you were wrong. In other words, you can have all the conjecture you like about whether or not our actions between that remote viewing and the event actually occurring somehow changed that event, but that's all hypothetical. In reality, we can only state what we experience, and that is we did not experience A, so it in fact was a bad remote viewing, or incorrect remote viewing. You see?
+Okay. One of the difficulties about remote viewing the future, or one of the glitches in remote viewing the future, can best be demonstrated by example. Suppose, as an example, that we were living in the year 1850, and we actually remote viewed a pump laser in operation in Silicon Valley in 1975, you could have a perfect, 100% correct remote viewing of that event, but you wouldn't understand it. In other words, the conceptualization or the concepts that drive pump lasers don't exist yet. So going out into the future, just a few years in some cases, depending on the target, can present us with, you know, unsolvable problems in terms of determining what it is we're seeing. Having said that, when you remote view the future, if you see an event A as an example and you record that, the fact that A doesn't happen just simply means that you were wrong. In other words, you can have all the conjecture you like about whether or not our actions between that remote viewing and the event actually occurring somehow changed that event, but that's all hypothetical. In reality, we can only state what we experience, and that is we did not experience A, so it in fact was a bad remote viewing, or an incorrect remote viewing. You see?
 
 [00:49:55] Art Bell:  
 I do see. It's my understanding from having talked to other remote viewers that very large events are more easily viewed. For example, if your target was a certain individual, if they were about to die in a car crash or be hit by an 18-wheeler - something very, very eventful and traumatic, if not fatal - that would stand out and be more easily remote viewed than lesser events.
@@ -1126,7 +1126,7 @@ What actually happened is I started feeling badly. I ordered a before-dinner dri
 Right.
 
 [01:41:22] Joseph McMoneagle:  
-And took a few steps and started feeling very badly, and excused myself from the restaurant so I wouldn't be ill in front of anyone. And when I hit the door, I collapsed on the sidewalk and went into convulsions. I swallowed my tongue, and of course you can't breathe when that happens, and so I ceased breathing after about I guess five to six minutes. My heart stopped, and I was delivered to the local hospital in Germany DOA.
+And I took a few steps and started feeling very badly, and excused myself from the restaurant so I wouldn't be ill in front of anyone. And when I hit the door, I collapsed on the sidewalk and went into convulsions. I swallowed my tongue, and of course you can't breathe when that happens, and so I ceased breathing after about I guess five to six minutes. My heart stopped, and I was delivered to the local hospital in Germany DOA.
 
 [01:41:53] Art Bell:  
 DOA.
@@ -1684,7 +1684,7 @@ Yeah. And it was about a year ago, maybe a little longer now. On the front page 
 Wow!
 
 [02:29:17] Joseph McMoneagle:  
-And I can't help but think if some - just one person had been open to remote viewing in 1983, they could have said, well, if this is correct, then you can look at the topographical map and see where that lake would have had to have been. You know, hypothesized where the edges of that lake would have had to have been to do that, and you could have gone there and discovered that. You know, 17 years earlier, whatever that wasn't done because no one had an open mind.
+And I can't help but think if some - just one person had been open to remote viewing in 1983, they could have said, well, if this is correct, then you can look at the topographical map and see where that lake would have had to have been. You know, hypothesized where the edges of that lake would have had to have been to do that, and you could have gone there and discovered that. You know, 17 years earlier or whatever. But that wasn't done because no one had an open mind.
 
 [02:29:47] Art Bell:  
 I have an article here, which came from the Electronic Telegraph, entitled "Remote Views: CIA Signed Up Psychics as Spooks," and they're talking about Dr. Puthoff.

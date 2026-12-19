@@ -636,7 +636,7 @@ That was going to be my question.
 Absolutely possible. No question about that. Time and time again, Art, we have near-death experiencers that come back and say they had knowledge of the experience taken away that it wasn't for them to know here, and I'm sure that a significant proportion of people that die that don't remember an event actually did have an experience, and the memory was taken away.
 
 [00:32:24] Tricia McGill:  
-I think, Art, sometimes it's really, and this is going to sound really funky, but I don't believe it's really meant for some people to know about the NDE because they could not ever adjust back to normal life. They are of the temperament that it would be very difficult for them. They would be full of rage and resentment if they had to come back. It might actually be a negative thing in their life instead of a positive. So those memories were taken away.
+I think, Art, sometimes it's really, and this is going to sound really funky, but I don't believe it's really meant for us to, some people to know about the NDE because they could not ever adjust back to normal life. They are of the temperament that it would be very difficult for them. They would be full of rage and resentment if they had to come back. It might actually be a negative thing in their life instead of a positive. So those memories were taken away.
 
 [00:32:50] Art Bell:  
 All right, you two hold it right there because we're at the top of the hour. We'll be right back. Doctor Jeff Long and Tricia McGill, and joining us from I think somewhere in Arizona is a young lady named Karen. Who would like to introduce Karen?
@@ -1635,7 +1635,7 @@ And but having that belief as an atheist, not believing in any sort of God, was 
 Understood.
 
 [01:29:13] Karen:  
-And it was in heaven, you know, they can learn or book-read, whatever you want to call it. You know, they can look at a situation or a lesson and understand it, but they don't really get this full comprehension unless they experience it. And so that's why we choose to come to Earth, and then we take on these various personalities and beliefs and everything, so that we can get a full comprehension of what, you know, what this feeling or what this action is like.
+And it was basically spirits in heaven, you know, they can learn or book-read, whatever you want to call it. You know, they can look at a situation or a lesson and understand it, but they don't really get this full comprehension unless they experience it. And so that's why we choose to come to Earth, and then we take on these various personalities and beliefs and everything, so that we can get a full comprehension of what, you know, what this feeling or what this action is like.
 
 [01:29:51] Art Bell:  
 Understand.

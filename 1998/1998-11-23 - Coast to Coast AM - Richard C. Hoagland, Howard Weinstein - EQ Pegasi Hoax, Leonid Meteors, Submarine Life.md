@@ -644,7 +644,7 @@ I see. Well, I guess it wasn't. You know, I did. I just didn't know what exactly
 No, there is no big problem. I'm sure he'll get it out eventually. But I would venture to say it'll be months.
 
 [00:35:05] Caller 3 (Joe):  
-Okay. One other thing, I'd just like to let everybody know I did order the BayGen radio.
+Mm-hmm. Okay. One other thing, I'd just like to let everybody know I did order the BayGen radio.
 
 [00:35:11] Art Bell:  
 Oh yes.
