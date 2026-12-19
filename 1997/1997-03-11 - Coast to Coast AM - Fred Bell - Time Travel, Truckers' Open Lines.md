@@ -1518,10 +1518,10 @@ I have to believe it's the same family.
 Well, no, you don't. I have never, even though I've joked about it, I, as far as I know, I am no relation whatsoever to Alexander, so that would rule it out, because he says he is. Right.
 
 [01:32:56] Caller 7:  
-Well, I think family trees are extremely large, and I think you're in there indirectly, if I
+Well, I think family trees are extremely large, and I think you're in there indirectly, if not directly.
 
 [01:33:00] Art Bell:  
-Mean, all right. In the in the cosmic sense, we're all related, right?
+Well, I mean, all right. In the in the cosmic sense, we're all related, right?
 
 [01:33:05] Caller 7:  
 I saw somebody recently who was
@@ -2518,7 +2518,7 @@ I do too.
 That's an interesting animal. All right. Well, it's nice talking to you.
 
 [02:16:30] Art Bell:  
-You. Thank you very much. I would be a bird, I do believe. I'm going to prove something to you. And what I told told that caller, there are a lot of truckers' networks out there right now, so-called truckers' networks, and they somehow think they cater to truckers. You know, they play some country and western music, and I guess they talk about traffic jams. I don't know what the truckers' networks do, frankly. But for a long time, I've known that we have gazillions of truckers listening. So I'm going to ask why I do this. I don't know, but I want to prove a point. So for the next 30 minutes, I want everybody out there to hang up, stop calling on all lines. Stop calling. That means on the first time caller line, the wild card line, the international line, the east of the Rockies line, the west of the Rockies line, hang up.
+Good talking to you. Thank you very much. I would be a bird, I do believe. I'm going to prove something to you. And what I told told that caller, there are a lot of truckers' networks out there right now, so-called truckers' networks, and they somehow think they cater to truckers. You know, they play some country and western music, and I guess they talk about traffic jams. I don't know what the truckers' networks do, frankly. But for a long time, I've known that we have gazillions of truckers listening. So I'm going to ask why I do this. I don't know, but I want to prove a point. So for the next 30 minutes, I want everybody out there to hang up, stop calling on all lines. Stop calling. That means on the first time caller line, the wild card line, the international line, the east of the Rockies line, the west of the Rockies line, hang up.
 
 [02:17:30] Art Bell:  
 Okay, and I want to open all my lines for truckers only, for truckers. I want to prove a point. You should see I get hundreds, thousands of letters and email from truckers, and there is no question about it. And what I would like is the view of truckers. In other words, do you guys sit out there and listen to the truckers network because you're a trucker, or do you listen to this program because of the subject material?

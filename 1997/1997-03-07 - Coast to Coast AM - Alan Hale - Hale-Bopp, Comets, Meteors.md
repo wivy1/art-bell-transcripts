@@ -661,7 +661,7 @@ I've been to Australia several times. It's a lovely place, and I look for any ex
 Well, that's a good one. All right. What is the best viewing time for us, and does it vary in the U.S. from where we are in the Southwest, say, to the Northeast corridor or Florida? Does it vary at all?
 
 [00:50:29] Alan Hale:  
-Not really. It's because the comet's basically visible in the same location from anywhere on the Earth. Just as the Earth turns, obviously, you know, the hours are different depending on where you're located, whether North America, Europe, whoever. Right now, the comet, as you know, is a morning object. Although it is far enough north now that it is starting to become visible in the evening sky during dusk, but very, very low in the northwest. I have not seen it myself, that, but because I don't, I've got mountains in that direction. I can't. I don't have a good horizon in that direction.
+Not really. It's because the comet's basically visible in the same location from anywhere on the Earth. Just as the Earth turns, obviously, you know, the hours are different depending on where you're located, whether North America or Europe or wherever. Right now, the comet, as you know, is a morning object. Although it is far enough north now that it is starting to become visible in the evening sky during dusk, but very, very low in the northwest. I have not seen it myself, that, but because I don't, I've got mountains in that direction. I can't. I don't have a good horizon in that direction.
 
 [00:51:01] Art Bell:  
 Right. By when would you say it will be a good evening object?
@@ -1342,7 +1342,7 @@ One eight hundred three eight zero seven three two three. That's off the top of 
 Oh boy, it better be correct.
 
 [01:35:32] Alan Hale:  
-Well, I can go double check.
+Well, I can go double-check real quick.
 
 [01:35:34] Art Bell:  
 At the bottom of the hour break here, you better check.
@@ -1678,7 +1678,7 @@ And we're getting a really nice view of this comet up here.
 Like it's about an inch long in the sky to the naked eye. Would Would the the view that far north, doctor, be any different?
 
 [01:53:26] Alan Hale:  
-It would be higher in the sky, and from that latitude, I believe it may be circumpolar now. May not set. May stay above the horizon all night. My My caller might be able to tell me that.
+It would be higher in the sky, and from that latitude, I believe it may be circumpolar. Now, it may not set. It may stay above the horizon all night. My My caller might be able to tell me that.
 
 [01:53:37] Art Bell:  
 Can you see it all night long?

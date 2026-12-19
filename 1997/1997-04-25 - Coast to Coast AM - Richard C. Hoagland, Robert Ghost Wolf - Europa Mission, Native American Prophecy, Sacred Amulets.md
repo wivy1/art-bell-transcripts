@@ -491,7 +491,7 @@ Only a politician could be thinking that way and thinking he can get away with i
 Not a true scientist.
 
 [00:49:32] Richard C. Hoagland:  
-This was not a decision by any rational scientist. This is a political decision, and it may, in fact, even be coming from beyond NASA. In fact, it is most likely. Is
+This was not a decision by any rational scientist. This is a political decision, and it may, in fact, even be coming from beyond NASA. In fact, it is most likely coming from beyond NASA. Is
 
 [00:49:42] Art Bell:  
 Richard? Is there any way that we can, for example, get the minutes of the committee meeting that looked at these proposals?
@@ -1682,7 +1682,7 @@ I think that happens with most people who have viewed them that they have a fami
 West of the Rockies, you're on the air with Robert Ghost Wolf. Where are you, please?
 
 [03:35:44] Caller 8 (Mark):  
-I'm in Monterey, California.
+I'm in Monterey, California. My name is Mark.
 
 [03:35:45] Art Bell:  
 Monterey. Hi, Mark.
@@ -1822,7 +1822,22 @@ Or they came from somewhere else.
 They could have come from someplace else. They could have been imported from another dimension. That's not hocas pocas. I've seen that happen. Relating to your caves. What would cause that kind of patina is that there is that kind of patina on the petroglyphs, which also reflect to the amulets. It's almost a half inch thick, and it radiates out from a central point. And it is like glass. It is literally like like the patina on on fine pottery. And what would cause something like that in a cave? There's only literally one thing that could cause that. That would be tremendous heat in excess of 2,000 degrees. So what you're talking about is possible.
 
 [03:45:34] Art Bell:  
-Oh, I think we just lost the connection. Obviously, actually that time you heard it happen. There you go. Hear that? That's what it turned out to. So we lost the connection to Robert Ghost Wolf, and you heard it deteriorate before your very ears. These things occur sometimes more frequently than not. That you could actually hear that connection literally rip open. So we will re-establish communication. Now that was one weird disconnection. Let me tell you, Robert, I don't know if you could hear it on that. end. Tell me what it sounded like on your end. It sounded like the lines melted. Yeah, it did. It sounded like they melted. Just are we getting close to home? I don't know, but that's the weirdest one to date. It did. It sort of melted. Your voice went into total distortion, and then a fast busy signal came on. It was really weird, really, really weird. All right, east of the Rockies, you're on the air with Robert Ghost Wolf. Hello.
+Oh, I think we just lost the connection. Obviously, actually that time you heard it happen. There you go. Hear that? That's what it turned out to. So we lost the connection to Robert Ghost Wolf, and you heard it deteriorate before your very ears. These things occur sometimes more frequently than not. That you could actually hear that connection literally rip open. So we will re-establish communication.
+
+[03:47:08] Art Bell:  
+Now that was one weird disconnection. Let me tell you, Robert, I don't know if you could hear it on that end. Tell me what it sounded like on your end.
+
+[03:47:16] Robert Ghost Wolf:  
+It just sounded like the lines melted.
+
+[03:47:19] Art Bell:  
+Yeah, it did. It sounded like they melted just a little bit.
+
+[03:47:21] Robert Ghost Wolf:  
+Are we getting close to home?
+
+[03:47:24] Art Bell:  
+I don't know, but that's the weirdest one to date. It did. It sort of melted. Your voice went into total distortion, and then a fast busy signal came on. It was really weird, really, really weird. All right, east of the Rockies, you're on the air with Robert Ghost Wolf. Hello.
 
 [03:47:40] Caller 12 (Tom):  
 Good morning, Art. Good morning, Robert. This is Tom in Duluth, Minnesota.

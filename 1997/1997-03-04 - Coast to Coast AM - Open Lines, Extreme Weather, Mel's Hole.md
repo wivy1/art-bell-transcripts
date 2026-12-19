@@ -1143,7 +1143,13 @@ I agree with you, and I will ask Alan Hale about that, and I hope you will call 
 I hope so, sir.
 
 [00:54:41] Art Bell:  
-All right, thank you. The caller is correct. That there are many who believe that Hale-Bopp was found on plates dating way back. Now that doesn't mean it was discovered. It means that after the recent discovery of Hale-Bopp, I believe they then went back and looked at old plates and found it. First time caller line, you're on the air. Hello, Ron.
+All right, thank you. The caller is correct. That there are many who believe that Hale-Bopp was found on plates dating way back. Now that doesn't mean it was discovered. It means that after the recent discovery of Hale-Bopp, I believe they then went back and looked at old plates and found it. First time caller line, you're on the air.
+
+[00:55:06] Caller 17 (Ron):  
+Yeah, this is Ron in Bremerton, Washington.
+
+[00:55:08] Art Bell:  
+Hello, Ron.
 
 [00:55:09] Caller 17 (Ron):  
 I wanted to tell you about. I think it was in July of 1995. I was awake in our apartment. My wife was in front of me. The TV was on, and the next moment, all of a sudden, I'm not sure if it's out of body or what. I found myself standing in the driveway of my father's house, California.
@@ -1952,10 +1958,10 @@ Because he he works he has a government job.
 I see, but well then you as his mother might be getting him in trouble.
 
 [01:42:40] Caller 30:  
-Not necessarily. But I'll make you a copy of this book and send
+Not necessarily. But I'll make you a copy of this book and send it to you.
 
 [01:42:46] Art Bell:  
-All means, please do, and we'll get it up. You know, you know us. We'll make it public.
+By all means, please do, and we'll get it up. You know, you know us. We'll make it public.
 
 [01:42:52] Caller 30:  
 Okay. All
@@ -4985,7 +4991,19 @@ I know, and it's never quite the same, is it?
 Yeah.
 
 [03:18:00] Art Bell:  
-All right, Dan. Thanks. Okay. See you later. West of the Rockies, you're on the air. Hi.
+All right, Dan.
+
+[03:18:00] Caller 70 (Dan):  
+See you later.
+
+[03:18:01] Art Bell:  
+Thanks.
+
+[03:18:01] Caller 70 (Dan):  
+Okay.
+
+[03:18:02] Art Bell:  
+See you later. West of the Rockies, you're on the air. Hi.
 
 [03:18:06] Caller 71 (Ron):  
 Hello.

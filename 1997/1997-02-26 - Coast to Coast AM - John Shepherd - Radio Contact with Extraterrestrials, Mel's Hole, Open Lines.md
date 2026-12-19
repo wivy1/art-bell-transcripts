@@ -2794,7 +2794,7 @@ You bet.
 And I want to tell you that you have turned me into a regular insomniac.
 
 [03:16:49] Art Bell:  
-Well, I never know what to say about that.
+Well, I never know what to say about that. I don't know.
 
 [03:16:51] Caller 37:  
 What happened to the 11 o'clock hour where you started?
@@ -3061,9 +3061,9 @@ Oh, really?
 A donation. You get to spend a night in the uplink room. That's how it goes.
 
 [03:23:40] Caller 39:  
-Yeah. Well, we'll have to talk later then if we have to do it like the White House.
+Yeah. Well, we'll have to talk later then if we have to do it like the White House. You've got to close doors.
 
-[03:23:43] Art Bell:  
+[03:23:45] Art Bell:  
 Yes. Send a representative with a briefcase.
 
 [03:23:49] Caller 39:  

@@ -16,6 +16,7 @@ I think my wife made a crack. We, I went into the other room during the break an
 [00:24:13] Art Bell:  
 It was a strange day here, kind of a hazy shade of winter out there, hazy shade of dust, actually. You know, there was a-I don't know how many of you watch reality TV or what they call reality TV. The Great Race two is on now, and we've enjoyed the Great Race. It's kind of fun for some reason or another. My wife is really nuts about it, and and I like it too. It's very good actually. And the Great Race this time, we just realized, began down the street from our house. Now, yes, amazing race, yeah, the great race, the amazing, the great amazing, amazing race. Anyway, the Amazing Race literally began down the street from us. Last night we turned on the TV, and there was The Amazing Race 2, first episode. It began in Pahrump, Nevada. Wow, wow! Then they show where it is. It's just literally down the street from us in this dry lake bed, where there is virtually nothing. I mean, when I say dry lake bed, we're talking surface of the moon. I threatened to go down there and take photographs because it looks just like surface of the moon. And if I took the right photographs, I would say you could not discern it from the surface of the moon. That's where they began the show. It came that showed them racing up the street in these gigantic RVs, and I remembered, I remembered coming home one day, so about a month ago, two months ago, I don't know, and I said, "Oh my God, look at that dust cloud! There's no wind. What's that gigantic dust cloud down there?" And what it was was helicopters landing, and all these RVs taking off for Las Vegas on the first leg of their amazing race. They raced right by us. It was pretty cool. So anybody who saw the first episode of the Amazing Race, by the way, is repeated. If you missed it, I don't know who carries it. One of the cable channels carries it. I'm sure my wife will tell me. It it begins right here in Pahrump, Nevada, right down the street. Right by the house. God, it's incredible.
 
+[00:26:28] Art Bell:  
 First time caller line. You're on the air. Good morning.
 
 [00:26:30] Caller 1 (Michelle):  
@@ -2043,7 +2044,7 @@ Hello.
 Yes, sir.
 
 [02:45:34] Caller 14:  
-Yes, I'd like to explore a little bit further what you were talking about before you went to the break. About what if we go through this for the next three hundred thousand years and nothing.
+Yes, I'd like to explore a little bit further what you were talking about before you went to the break. About what if we go through this for the next three hundred thousand years and nothing happens.
 
 [02:45:46] Art Bell:  
 And nothing. All right. Well, I I can even expand on that. Actually, he's right. It's a good question. Wally in Duluth, Minnesota says, "Remember, we were saying, well, you know, hundred years goes by, nothing. The possibility that we're all alone." He says, "Wally says, depressing? Not. It would prove how important each human being really is, unlike what evolutionists teach." And so, can you understand, Dr. Shostak, that creationists and people of a religious bent would find that very comforting, actually?
