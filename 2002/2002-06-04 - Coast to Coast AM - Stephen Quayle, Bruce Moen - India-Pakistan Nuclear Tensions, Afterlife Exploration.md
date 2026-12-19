@@ -320,7 +320,7 @@ Yes.
 But but it ain't easy. Yeah, it ain't easy. I can't think of any better way to put it. It ain't easy, and I and I certainly couldn't practice it with regard to what those people did. I just gave you a very extreme example. I know, and I really put you in a corner there. But that-that is, I mean, ultimately, when you say unconditional, you provoke that kind of a question, right?
 
 [00:36:59] Bruce Moen:  
-You do, yes, you do.
+Yes, you do. Yes, you do.
 
 [00:37:01] Art Bell:  
 So, can you? Are you there?
@@ -479,7 +479,10 @@ It'd be interesting to find out how he knows that this occurred to that woman th
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:47:20] Art Bell:  
-Good morning, everybody. Bruce Moen is my guest. We're discussing the afterlife, and he's proven to himself that it's real. And before the program is over, perhaps he can prove it to all of us. Robert in Keizer, Oregon, along with a lot of other people, saying that the signal on KEX in Portland is popping in and out, and I'm getting a lot of reports like that. So if it'll help the people in Portland, that's the only place we're getting those reports from right now. So they're probably having a localized problem in the Portland area at KEX. That'll help them knowing that it's not widespread. They can begin looking locally. To me, it's always amazing the signal gets anywhere at all. If you start here in little Pahrump, Nevada, and you go up to a geosynchronous satellite, 22,500 miles up, then you go back down again, 22,500 miles to Oregon, then you go back up 22,500 miles to another satellite, and then you go back down 22,500 miles to a ground station in New Jersey. Then you go back up 22,500 miles to a C-band satellite. Then you go down 22,500 miles to the various radio stations that then have a lot of electronic equipment that reproduce my signal. So you know it's amazing enough that it gets from here to there to you at all, ever, much less most of the time. so stuff happens. Bruce Moen will be right back. Once again, Bruce Moen. Bruce, you described a woman hit by a bus who got up. I mean, killed instantly, got up and resumed a conversation she was having on the sidewalk. That's an example of a person who is stuck. Now, first of all, I guess number one, I would ask you how how could you know how could you know that's true, or how how why do you believe that is a true story?
+Good morning, everybody. Bruce Moen is my guest. We're discussing the afterlife, and he's proven to himself that it's real. And before the program is over, perhaps he can prove it to all of us. Robert in Keizer, Oregon, along with a lot of other people, saying that the signal on KEX in Portland is popping in and out, and I'm getting a lot of reports like that. So if it'll help the people in Portland, that's the only place we're getting those reports from right now. So they're probably having a localized problem in the Portland area at KEX. That'll help them knowing that it's not widespread. They can begin looking locally. To me, it's always amazing the signal gets anywhere at all. If you start here in little Pahrump, Nevada, and you go up to a geosynchronous satellite, 22,500 miles up, then you go back down again, 22,500 miles to Oregon, then you go back up 22,500 miles to another satellite, and then you go back down 22,500 miles to a ground station in New Jersey. Then you go back up 22,500 miles to a C-band satellite. Then you go down 22,500 miles to the various radio stations that then have a lot of electronic equipment that reproduce my signal. So you know it's amazing enough that it gets from here to there to you at all, ever, much less most of the time. so stuff happens. Bruce Moen will be right back.
+
+[00:48:51] Art Bell:  
+Once again, Bruce Moen. Bruce, you described a woman hit by a bus who got up. I mean, killed instantly, got up and resumed a conversation she was having on the sidewalk. That's an example of a person who is stuck. Now, first of all, I guess number one, I would ask you how how could you know how could you know that's true, or how how why do you believe that is a true story?
 
 [00:49:16] Bruce Moen:  
 Well, to really know whether or not it's true, the person who made contact with that deceased woman would have had to have gathered some information from her that could be verified by someone who knew the deceased woman. And in that particular case, this was the experience of someone in my workshop.
@@ -1568,10 +1571,13 @@ All right, I want you to hold it right there, and I have to take a break. I have
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:06:14] Art Bell:  
-It certainly is. Good morning, Bruce Moen is my guest, and we've got a young lady on the line who has followed, actually been to his seminars and done as he has suggested can be done. And in in terms of talking to the dead, she has done it. She has done a retrieval. We don't quite have all of the details yet, but it sounds to me like she's suggesting to us that absolutely works. We'll get the rest of the story in a moment. All right. Once again, back to my guest Bruce Moen and this young lady. And young lady, if you would please, you say you went back, and so by all means, please continue.
+It certainly is. Good morning, Bruce Moen is my guest, and we've got a young lady on the line who has followed, actually been to his seminars and done as he has suggested can be done. And in in terms of talking to the dead, she has done it. She has done a retrieval. We don't quite have all of the details yet, but it sounds to me like she's suggesting to us that absolutely works. We'll get the rest of the story in a moment.
+
+[02:06:44] Art Bell:  
+All right. Once again, back to my guest Bruce Moen and this young lady. And young lady, if you would please, you say you went back, and so by all means, please continue.
 
 [02:06:56] Caller 1 (Jenny):  
-Yeah. Art, I went back, and the very next day, as a matter of fact, and I was a little bit apprehensive about sitting down with my grandfather again at his beach and sharing with him my beliefs about the fact that we live, we can live many times in the physical. He doesn't need to be in this isolation anymore, and I'd been reluctant simply because I'd only known my grandfather to be non-religious. He refused to go to church. Right. We never talked about any religious beliefs at all. I went ahead and shared this information with him, and he began. He just listened a great deal, and finally he stood up and he was staring out at the lake. And I didn't quite know what to do next, so I was just standing there, and he turned around and said something that completely changed my life. He said to me, "You know something, Jenny? The Masons believed in reincarnation too."
+Yeah. Art, I went back, and the very next day, as a matter of fact, and I was a little bit apprehensive about sitting down with my grandfather again at his beach and sharing with him my beliefs about the fact that we live, we can live many times in the physical. He doesn't need to be in this isolation anymore, and I'd been reluctant simply because I'd only known my grandfather to be non-religious. He refused to go to church. Right. We never talked about any religious beliefs at all. But I went ahead and shared this information with him, and he began. He just listened a great deal, and finally he stood up and he was staring out at the lake. And I didn't quite know what to do next, so I was just standing there, and he turned around and said something that completely changed my life. He said to me, "You know something, Jenny? The Masons believed in reincarnation too."
 
 [02:07:58] Caller 1 (Jenny):  
 Well, two things there, Art. What is this about Masons? I did not know. Was he saying he had been a Mason? And number two, the Masons believe in reincarnation, and he'd even been open to that.
@@ -1610,7 +1616,7 @@ Thank you, Art.
 Right, that was just chance. That wasn't set up or anything else. That's amazing. So there's somebody who did it, Bruce. Bruce, I understand that you would like to have people attend your seminars, but have you told us enough in the program tonight so that people can try this with some hope of success based on what you've told us?
 
 [02:10:24] Bruce Moen:  
-Well, Art, there there is quite a bit more to it. Jenny just described, she she hadn't been to the seminar when she attempted this, and she got her verification right away, which is which is very good. But there are more things to know. Things like our beliefs can can affect how we perceive over there and what we perceive over there. There are a number of certainly in a two-day seminar. There's more than just a little bit of imagination. There are a number of concepts and ideas that that I've come to understand through the years of doing this, including things like beliefs, including things like the nature of the way we perceive in non-physical reality, can cause us to can cause a lot of inaccuracy to creep in in what we're doing. So, I would say yes, people could certainly use that method and and make contact
+Well, Art, there there is quite a bit more to it. Certainly, as Jenny just described, she she hadn't been to the seminar when she attempted this, and she got her verification right away, which is which is very good. But there are more things to know. Things like our beliefs can can affect how we perceive over there and what we perceive over there. There are a number of certainly in a two-day seminar. There's more than just a little bit of imagination. There are a number of concepts and ideas that that I've come to understand through the years of doing this, including things like beliefs, including things like the nature of the way we perceive in non-physical reality, can cause us to can cause a lot of inaccuracy to creep in in what we're doing. So, I would say yes, people could certainly use that method and and make contact
 
 [02:11:29] Art Bell:  
 And go explore
@@ -1727,13 +1733,16 @@ Predisposed, yeah.
 Yes.
 
 [02:19:38] Art Bell:  
-Okay. West of the Rockies, you are on the air with Bruce Moen. Hi.
+Okay. West of the Rockies, you are on the air with Bruce Moen.
+
+[02:19:42] Caller 4:  
+Hi.
 
 [02:19:44] Caller 4:  
-I'm in Tucson,
+I'm in Tucson, Arizona.
 
 [02:19:46] Art Bell:  
-Arizona. Tucson. I'm sorry about that. Missed first part. Go ahead, sir.
+Tucson. I'm sorry about that. Missed first part. Go ahead, sir.
 
 [02:19:48] Caller 4:  
 That's fine. I was wondering, Bruce, do you ever get people? I mean, excuse me. Are you able to reach people on the other side, relatives of people that are on the phone with you?

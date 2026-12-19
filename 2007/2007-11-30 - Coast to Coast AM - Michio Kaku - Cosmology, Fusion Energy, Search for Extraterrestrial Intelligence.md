@@ -956,7 +956,7 @@ We used to always say that these are just exercises in futility. Now that you kn
 So, how do you imagine? Well, first of all, I guess I should ask: Do you really know what the protocols are? And if you do, are you unable to discuss them?
 
 [01:42:13] Michio Kaku:  
-Well, the several versions of protocols exist. Okay, and I've seen versions of some, and they're all laughable. Okay, in the sense that no one takes them seriously. And
+Well, no. Several versions of protocols exist. Okay, and I've seen versions of some, and they're all laughable. Okay, in the sense that no one takes them seriously. And
 
 [01:42:28] Art Bell:  
 Well, for the sake of this discussion, which you seem to be taking seriously, based on the advances, then they better take the protocol seriously, huh?

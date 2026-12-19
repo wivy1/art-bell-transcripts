@@ -445,7 +445,10 @@ Ah, don't you love her face? Don't you want to be her daddy? This song goes out 
 
 Bonnie Crystal is a 21st century explorer and technologist. As an explorer, she carries her unique viewpoint and quest for adventure to the far reaches of the globe. She brings back amazing tales of the unknown, wonderful images of her expeditions into the underground world of caves. While seeking to unlock the mysteries below ground, she is discovering deep caves and venturing into places inside the earth where no human has gone before. Sounds like Star Trek, and in a way it is, isn't it? For below ground, where no human has gone before, walked ever. As a technologist, her inventions have touched our lives. She continues to create new technology to benefit present and future generations. Listen to this, Bonnie is the co-founder and chief technology officer of Telegen Corporation, the Silicon Valley company known for its new flat panel television monitor called High Gain Emissive Displays or HGED, we'll tell you about that. It's going to revolutionize everything.
 
-Miss Crystal is a prolific inventor. Her invention VNR or Video Noise Reduction, listen now, shrunk the size of satellite dishes back in the 1980s, making satellite TV a household word. She's the one who got the dishes down. She was instrumental in the field of medical imaging using magnetism by designing higher resolution MRI machines, used everywhere now. I know about MRI. Bonnie's most recent invention is for broadcasting digital television. That's known as Telisar Separate Video Program. Bonnie is an advocate of personal communications. She's a licensed ham radio operator with the call sign of KQ6XA. That's KQ6XA. Her station can be heard late at night all over North America on our 3830 group. That's 3.3. Excuse me, 3.830. She's also the author of a bestseller book, The World of CB Radio. Really? With over 3.8 million copies sold, it is a humorous and informative look at the history and use of Citizens Band radio in America. Oh, we'll talk about that. As a cave scientist, Bonnie Crystal has been involved in over a decade of cave exploration, cave mapping projects, leading the use of electronic technology for the advancement of cave science. She wrote the standard for through-the-rock cave radio communication using low frequencies and was the cave technology columnist for America's caving magazine. She is an amazing woman, and she's coming up in a moment. First, I would like to welcome Bonnie officially to the program. Officially welcome to the program, Bonnie.
+Miss Crystal is a prolific inventor. Her invention VNR or Video Noise Reduction, listen now, shrunk the size of satellite dishes back in the 1980s, making satellite TV a household word. She's the one who got the dishes down. She was instrumental in the field of medical imaging using magnetism by designing higher resolution MRI machines, used everywhere now. I know about MRI. Bonnie's most recent invention is for broadcasting digital television. That's known as Telisar Separate Video Program. Bonnie is an advocate of personal communications. She's a licensed ham radio operator with the call sign of KQ6XA. That's KQ6XA. Her station can be heard late at night all over North America on our 3830 group. That's 3.3. Excuse me, 3.830. She's also the author of a bestseller book, The World of CB Radio. Really? With over 3.8 million copies sold, it is a humorous and informative look at the history and use of Citizens Band radio in America. Oh, we'll talk about that. As a cave scientist, Bonnie Crystal has been involved in over a decade of cave exploration, cave mapping projects, leading the use of electronic technology for the advancement of cave science. She wrote the standard for through-the-rock cave radio communication using low frequencies and was the cave technology columnist for America's caving magazine. She is an amazing woman, and she's coming up in a moment.
+
+[00:47:02] Art Bell:  
+First, I would like to welcome Bonnie officially to the program. Officially welcome to the program, Bonnie.
 
 [00:47:08] Bonnie Crystal:  
 Well, thank you, Art. It's nice to be here with you.
@@ -527,7 +530,7 @@ Yeah. Bonnie, we're going to get to caves in the underground in a few moments be
 It was the most popular book ever about Citizens Band radio.
 
 [00:55:50] Art Bell:  
-Wasn't really.
+Was it really?
 
 [00:55:51] Bonnie Crystal:  
 And you know, it just I was there during the real
@@ -640,7 +643,7 @@ Bonnie Crystal, an incredible woman, is my guest and a very good friend. Now lis
 All right. Now we're going back to Bonnie Crystal, and she's got extensive experience underground, the world's deepest caves. In fact, she was in Peru the last time we had her on. We actually talked to I talked to her from Peru, and then I talked to her by ham radio when she was in Peru, and since she was able to hear me very well, I remember that, Bonnie.
 
 [01:06:28] Bonnie Crystal:  
-That was a lot of fun talking you from base camp. We actually named our base camp Gringo Bamba.
+That was a lot of fun talking to you from base camp. We actually named our base camp Gringo Bamba.
 
 [01:06:34] Art Bell:  
 Gringo Bamba.
@@ -933,6 +936,7 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 [01:24:49] Art Bell:  
 It certainly is. My guest is my friend Bonnie Crystal. Her vocation is what you've been hearing about with this high definition flat screen technology that Telegen Corporation is developing, which she is a part of. But her avocation is caving, going down into the deepest holes in the world, the deepest caves in the entire world. I mean that's freaky stuff, and we're going to talk about that coming up after one more flat panel question from Chicago. We'll be right back.
 
+[01:25:28] Art Bell:  
 Going back now to Bonnie Crystal, and by the way, when we're done with the show tonight, maybe I can prevail upon Bonnie to jump on 3830, our favorite frequency. We move around a little bit because of this odd thing coming out of the Far East. We had to talk about it a little bit. This odd noise coming out of the Far East, but 3830, we'll try 3830 at about 2 a.m. Bonnie, can you get on for a brief period after we're done here?
 
 [01:25:54] Bonnie Crystal:  
@@ -1865,7 +1869,10 @@ Bonnie, hold on. We're going to take calls. I should have done it this afternoon
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:26:02] Art Bell:  
-Indeed it is. Bonnie Crystal is my guest, and I want to remind everybody, shortwave listeners and hams, we'll be on 3830 or thereabouts when we get off the air here for at least a brief time. Bonnie's a ham. KQ6XA. As I am, I'm sure you're aware. W6OBB. So that's where we'll be. In the meantime, we've got Bonnie Crystal and lots of people who want to ask her questions. So stay right there. Well, all right. Once again, here is Bonnie Crystal, and I've been so fascinated. I know I've hogged it. So, Bonnie, I want to take some calls, if that's all right.
+Indeed it is. Bonnie Crystal is my guest, and I want to remind everybody, shortwave listeners and hams, we'll be on 3830 or thereabouts when we get off the air here for at least a brief time. Bonnie's a ham. KQ6XA. As I am, I'm sure you're aware. W6OBB. So that's where we'll be. In the meantime, we've got Bonnie Crystal and lots of people who want to ask her questions. So stay right there.
+
+[02:26:30] Art Bell:  
+Well, all right. Once again, here is Bonnie Crystal, and I've been so fascinated. I know I've hogged it. So, Bonnie, I want to take some calls, if that's all right.
 
 [02:26:38] Bonnie Crystal:  
 Sure. Let's talk to all those great listeners.
@@ -2063,7 +2070,10 @@ In fact, it's part of the Carlsbad Caverns National Park, where you can go yours
 Well, I'll probably never get to see it. I developed a- We entered the airlock on Blanchard Springs Caves in Arkansas, and I froze.
 
 [02:35:29] Art Bell:  
-All right, there you heard it. We just lost every single telephone line here. Did you hear that noise? It just about blew my ears off. So, I should like to know, telephone company, what the hell are you doing out there? Well, once again, of course, we've lost Bonnie. So let me try and get Bonnie back on first. I'm terribly sorry about this. There's nothing I can do about it. The phone company, all of a sudden, just for whatever reason, dumps everything. See if we can get Bonnie back. Gotta be first. That's three. You know, that's Bonnie. That's three times in one show.
+All right, there you heard it. We just lost every single telephone line here. Did you hear that noise? It just about blew my ears off. So, I should like to know, telephone company, what the hell are you doing out there? Well, once again, of course, we've lost Bonnie. So let me try and get Bonnie back on first. I'm terribly sorry about this. There's nothing I can do about it. The phone company, all of a sudden, just for whatever reason, dumps everything. See if we can get Bonnie back. Gotta be first.
+
+[02:36:08] Art Bell:  
+That's three. You know, that's Bonnie. That's three times in one show.
 
 [02:36:12] Bonnie Crystal:  
 Three times a charm.

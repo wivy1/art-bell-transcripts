@@ -122,7 +122,7 @@ I don't have any actual statistics, but I would think not much more than several
 Okay, I've been watching the. I've got a map here which shows where the sun is relative to McMurdo, and you know it doesn't look like it's moving to me. I'm used to seeing the sun move. You know the gray area and then the darkness from the light move, and it's not moving. I'm pretty sure my computer's working just fine, so it must be that it moves a little bit, throwing you into light for part of the day and then into darkness. What? How does that work?
 
 [00:09:34] Mike:  
-Right. The time scale of light and darkness down here is very different. When I got here, I mentioned that it was just after the first sunrise, so there was only a few minutes of direct sunlight and a few hours of twilight. Back in August, by October we were into 24 hours of sunlight, just all day, all night sunlight, all the time. And in February we had our first sunset. So now we've been the days have been getting shorter. So from 24 hours of daylight on February 23rd, we are now to 12 hours of light, 12 hours of dark.
+Right. The time scale of light and darkness down here is very different. When I got here, I mentioned that it was just after the first sunrise, so there was only a few minutes of direct sunlight and a few hours of twilight. Back in August, by October we were up to 24 hours of sunlight, just all day, all night sunlight, all the time. And in February we had our first sunset. So now we've been the days have been getting shorter. So from 24 hours of daylight on February 23rd, we are now to 12 hours of light, 12 hours of dark.
 
 [00:10:11] Art Bell:  
 Well, here's another question for you. There was a lady who had a medical problem, I believe, there last year, and they were saying that for part of the year they really cannot get to you. In other words, no matter what happens, you guys are closed off from the rest of the world. Period. Is that true?
@@ -146,7 +146,7 @@ You use your smarts and you stay safe till then, because you know things can hap
 Then your life support systems have got to be really good ones, and I'm sure very redundant. What kind of buildings are you in?
 
 [00:11:33] Mike:  
-We're actually in buildings that remind me of a military base, or you know, I was born and raised in Pennsylvania, and it looks to me often like a kind of a Pennsylvania mining town. Just very very plain buildings, very functional. It was largely built in the 50s by the U.S. Navy. It was originally a U.S. Naval station, so it's that government look. Got some Quonset huts, some dormitory-looking buildings.
+We're actually in buildings that remind me of a military base, or you know, I was born and raised in Pennsylvania, and it looks to me often like a kind of a Pennsylvania mining town. Just very very plain buildings, very functional. It was largely built in the 50s by the U.S. Navy. It was originally a U.S. Naval station, so it's that government look. It's got some Quonset huts, some dormitory-looking buildings.
 
 [00:12:04] Art Bell:  
 Do they retain the heat pretty well?
@@ -155,7 +155,7 @@ Do they retain the heat pretty well?
 Yes, everything's really well insulated.
 
 [00:12:10] Art Bell:  
-Would imagine. All right, let's get to the “how come you’re not crazy” part. I mean, going down there to a place where you can't come back. There is no plane. There is no train. There is nothing. You're just plain there, as you say, until August. Why would a person choose to do that, Mike?
+I would imagine. All right, let's get to the “how come you’re not crazy” part. I mean, going down there to a place where you can't come back. There is no plane. There is no train. There is nothing. You're just plain there, as you say, until August. Why would a person choose to do that, Mike?
 
 [00:12:32] Mike:  
 Well, I think everybody has his own reasons. But what I've noticed of the folks that I've met down here, most places I've lived, I've been kind of the oddball. You know, the one that likes to see everything and do everything. And what you find down here is all of those people from all over show up here because it's just one of those very special places. It's one of the most beautiful places you could ever imagine. It's very, very rare to get a chance to come to a place like this, and we're all very honored at the fact that we were chosen in our various fields to be a part of the U.S. Antarctic Program.
@@ -305,7 +305,7 @@ All right.
 Listen. Are there? What's the life like down there? In other words, are there penguins, for example?
 
 [00:24:00] Mike:  
-The penguins have left. Unfortunately, I didn't get to see them very much.
+Well, the penguins have left. Unfortunately, I didn't get to see them very much.
 
 [00:24:05] Art Bell:  
 Well, I don't blame them. Where do they go?
@@ -353,7 +353,7 @@ They've actually gone farther. The 300 foot is just the ice shelf. That's the fr
 Three miles thick.
 
 [00:27:49] Mike:  
-Many people aren't aware that the elevation at the surface at the South Pole, where the South Pole Station is over ten thousand feet, and that's you know elevation because they're sitting on ten thousand feet worth of ice, basically.
+Many people aren't aware that the elevation at the surface at the South Pole, where the South Pole Station is, is over ten thousand feet, and that's you know elevation because they're sitting on ten thousand feet worth of ice, basically.
 
 [00:28:04] Art Bell:  
 You must be one of the favorite guys. Being the chef there would make you, I think, sort of a favorite guy of everybody, wouldn't it?
@@ -413,7 +413,7 @@ Absolutely. The only station quite near to us is Scott Base, the New Zealand Ant
 So there's a little bit of socializing that goes on.
 
 [00:33:17] Mike:  
-Yeah, and it's another way to, I imagine, for them with only nine of them seeing fresh faces is even more important than it is over here. So it's nice, you know, one night a week, someone invites some Americans over to come say hi.
+Yes. It's another way to, I imagine, for them with only nine of them seeing fresh faces is even more important than it is over here. So it's nice, you know, one night a week, someone invites some Americans over to come say hi.
 
 [00:33:34] Art Bell:  
 As a matter of curiosity, are you married, Mike?
@@ -431,7 +431,7 @@ Well, I think Mom's face pretty much went blank. I think my family is somewhat u
 Well, how does one go about getting a job down there? I mean, is it like you pick up the newspaper and near Mount Shasta and it says, "Job opening, rare opportunity, come south."
 
 [00:35:02] Mike:  
-Well, actually, no. Although in the Denver area, it was advertised a little more heavily in the newspapers. We, the civilians here, actually everybody here now is civilian. They work for a government contractor who advertised in the Denver area. I just happened to have a friend who had a landlord who was one of the electricians down here. And as soon as I heard the word Antarctica, I immediately started asking questions and found out what to do. And it took me about a year and a half. It's a pretty rigorous application process, and if you make it through the normal job interview type things and the resume screening and the reference checks, then it begins a you know a physical screening. You have to be physically fit to endure the conditions here. So it's a pretty prolonged process. But about a year and a half later, I was on my way.
+Well, actually, no. Although in the Denver area, it was advertised a little more heavily in the newspapers. We, the civilians here, actually everybody here now is civilian. They work for a government contractor who advertised in the Denver area. I just happened to have a friend who had a landlord who was one of the electricians down here. And as soon as I heard the word Antarctica, I immediately started asking questions and found out what to do. And it took me about a year and a half. It's a pretty rigorous application process, and if you make it through the normal job interview type things and the resume screening and the reference checks, then it begins a you know a physical screening. You've got to be physically fit to endure the conditions here. So it's a pretty prolonged process. But about a year and a half later, I was on my way.
 
 [00:35:58] Art Bell:  
 What are the accommodations like? For example, as chef, do you have your own room? Do you share a room with somebody, or is it like a barracks?
@@ -479,7 +479,7 @@ Sure, or just lost. If the visibility is that poor, and there are times when you
 When you look out your window, other than being able to see the water, is everything white?
 
 [00:38:50] Mike:  
-It's starting to get that way again. Of course, the buildings are various shades of gray and brown and olive drab. The water can be kind of a grayish blue to a silvery color. The best times, though, are sunsets, and as I mentioned earlier, the things happen a little more elongated here. Those you know four month long days and those four month long nights, but this time of year when the sun is coming up and going down, we get to a point in the year where a sunset will last for four or five hours.
+It's starting to get that way again. Of course, the buildings are various shades of gray and brown and olive drab. The water can be kind of a grayish blue to a silvery color. The best times, though, are sunsets, and as I mentioned earlier, the things happen a little more elongated here. Those you know four month long days and those four month long nights, but this time of year when the sun is coming up and going down, we get to a point in the year where the sunset will last for four or five hours.
 
 [00:39:27] Art Bell:  
 That's why my screen is moving so slowly here.
@@ -1193,7 +1193,7 @@ Oh yeah, especially in your country, is like China is sweeping China right now, 
 What happens to those who have not received the word? Now they might live and work and love and die, without ever having the Christian word at all. I lived on the island of Okinawa, and they weren't Christians at all. They believed in, they worshipped their ancestors. That was their religion.
 
 [01:36:22] John Milor:  
-Well, one thing you can be sure of is that God is a God of mercy, and the Bible also says that planted within the heart of every human being is a certain knowledge about God. And you know, I let me just tell you this one quick story. There was a story about a missionary who had been traveling, and he was on some remote island, and he was just wandering through the jungle there, looking for the nearest village, and saw this man praying in English, as some rock out there in the middle of nowhere, and so he started talking to the guy. It turns out the guy didn't know how to speak in English. He was speaking in tongues as he was praying, and that this guy was leaving his village to pray to a one God that he knew was a true God, and it wasn't anything to do with any of the people in his village. And this was a village where there was no gospel. So, in summary, I would say that for people that do not know God or do not have any knowledge of God will send somebody because He's a merciful God.
+Well, one thing you can be sure of is that God is a God of mercy, and the Bible also says that planted within the heart of every human being is a certain knowledge about God. And you know, I let me just tell you this one quick story. There was a story about a missionary who had been traveling, and he was on some remote island, and he was just wandering through the jungle there, looking for the nearest village, and saw this man praying in English, as some rock out there in the middle of nowhere, and so he started talking to the guy. It turns out the guy didn't know how to speak in English. He was speaking in tongues as he was praying, and that this guy was leaving his village to pray to a one God that he knew was a true God, and it wasn't anything to do with any of the people in his village. And this was a village where there was no gospel. So, in summary, I would say that for people that do not know God or do not have any knowledge of God, God will send somebody because He's a merciful God.
 
 [01:37:25] Art Bell:  
 Will send somebody.
@@ -1205,7 +1205,7 @@ Yes, He will send somebody. He will rise up a prophet, as it says in Scripture.
 All right. Hold on, John. Stay right there. We're at the bottom of the hour. John Milor is here, and he says they are here, and in fact, the book he wrote is called Aliens in the Bible. You might want to check it out. It's kind of unusual.
 
 [01:39:21] Art Bell:  
-You ever listen to the words of this song, "Girl, you got me thirsty for another cup of wine"? You know what he means, right? Well, isn't that what got us into trouble in the first place? Some girl with an apple. I think that was it. We're going to talk about the net and artificial intelligence, but I want to talk with John for a second about monsters, John, like Bigfoot. You've heard Bigfoot, right? We're not quite ready to open the phone lines yet, but that will occur shortly. John Milor is my guest. He'll be right back.
+You ever listen to the words of this song, "Girl, you got me thirsty for another cup of wine"? You know what he means, right? Well, isn't that what got us into trouble in the first place? Some girl with an apple. I think that was it. We're going to talk about the net and artificial intelligence, but I want to talk with John for a second about monsters, monsters, John, like Bigfoot. You've heard of Bigfoot, right? We're not quite ready to open the phone lines yet, but that will occur shortly. John Milor is my guest. He'll be right back.
 
 [01:40:08] Art Bell:  
 BuyItNow.com. Interesting. A lot of people I know. You know what they're doing? They're going into audio/video stores. They're finding exactly what they want because they can see it and play with it, and then they're going out of the store and going home and ordering on the net. And actually, that makes a whole lot of sense, financial and otherwise. But things are going that way.
@@ -1385,7 +1385,7 @@ Yeah.
 Yeah. I mean, there's a lot of destruction done in the name of.
 
 [01:53:05] John Milor:  
-That's true, and I think that's because humanity is involved. As long as you're going to have people, you're going to have mistakes. You're going to have things that just are not gone right, and it's a learning experience, especially for like a missionary that's in a situation like that. Man, I really have a heart for a person like that because that's a tough job. I mean, you see these people, and your heart cries out for them, and you want them to know that God actually came to Earth as a human being, and showed Himself to humanity as a being who loves us, and who's reaching out to us. And yet, you know, how do you do that without, you know, disrupting everything that's part of their life? Be a very very difficult task.
+That's true, and I think that's because humanity is involved. As long as you're going to have people, you're going to have mistakes. You're going to have things that just are not going right, and it's a learning experience, especially for like a missionary that's in a situation like that. Man, I really have a heart for a person like that because that's a tough job. I mean, you see these people, and your heart cries out for them, and you want them to know that God actually came to Earth as a human being, and showed Himself to humanity as a being who loves us, and who's reaching out to us. And yet, you know, how do you do that without, you know, disrupting everything that's part of their life? It would be a very very difficult task.
 
 [01:53:55] Art Bell:  
 John, what's you know what astral projection is, right?
@@ -1439,7 +1439,7 @@ This is where astrology comes from, and the fact that they attributed beings to 
 Yeah, at the higher levels, there are people who claim today they can do that.
 
 [01:56:58] John Milor:  
-Mm-hmm. And see, it's coming back. That ancient knowledge is coming back. And when you look in scripture, you see all kinds of information about sorcery and magic, which I think, incidentally, all comes from astral projection. Astral projection like a key, it unlocks that ability within
+Mm-hmm. And see, it's coming back. That ancient knowledge is coming back. And when you look in scripture, you see all kinds of information about sorcery and magic, which I think, incidentally, all comes from astral projection. Astral projection is like a key, it unlocks that ability within
 
 [01:57:13] Art Bell:  
 Really?
@@ -2102,7 +2102,7 @@ Self awareness.
 Self awareness. That's right.
 
 [02:35:53] John Milor:  
-Yes, I have a chapter devoted artificial intelligence, and when you read in Revelation 13:11-18, you find this beast, this being, whatever it is, evil, demands of humanity to create another being that is a sentient life form. So you're talking about a living being that is alive, that is man-made. To me, that is artificial intelligence. And what does this being do as soon as it as soon as it is in place? It establishes world dominating power, establishes a global economic system, something that I think the internet is geared right up for, and then there's a mark that it establishes like a global tracking system. Yeah. In order to integrate people into this
+Yes, I have a chapter devoted to artificial intelligence, and when you read in Revelation 13:11-18, you find this beast, this being, whatever it is, evil, demands of humanity to create another being that is a sentient life form. So you're talking about a living being that is alive, that is man-made. To me, that is artificial intelligence. And what does this being do as soon as it as soon as it is in place? It establishes world dominating power, establishes a global economic system, something that I think the internet is geared right up for, and then there's a mark that it establishes like a global tracking system. Yeah. In order to integrate people into this
 
 [02:36:49] Art Bell:  
 Coming up on that now, you know.
@@ -2132,7 +2132,7 @@ Okay. God bless you. I'll be praying for you.
 Yeah, I need it. Thank you. Good night.
 
 [02:39:42] Art Bell:  
-This pretty seductive stuff. If you listen closely. See here, we're about to go into open lines. Anything you want to talk about? Big iceberg breaking off down there. Maybe the changing weather. Some of the news of the day. Canceled the thing down in Phoenix, and the cows are falling like dominoes in Oregon, but we don't know a whole lot about that. Anyway, it's good to have you here. We're going to be here throughout the next hour with anything you want to talk about. I'm Art Bell, and this, of course, is Coast to Coast AM, where we take unscreened calls-a rather dangerous thing to do, frankly-but we do it. We just pick up the next line that's ringing and proceed. It's-you never exactly tell what you're going to get. A lot of times, you get more than you bargained for. Let's see. Have I got this set up right? I think I do. In a moment, open lines coming up. There once were two rednecks named Bubba and Earl. Bubba and Earl were driving down the road, drinking a couple of bottles of Bud. The passenger, Bubba, said, "Looky there, up ahead, Earl. It's the police. They've got a roadblock. We're gonna get busted for drinking these here beers." Bubba said, "Don't worry." Earl said, "We'll just pull over, finish drinking these here beers, peel off the labels, stick them on our foreheads, and throw the bottles under the seat." "What for?" said Bubba. "Just let me do the talking." "Okay," said Earl. Well, they finished their beers, threw the empty bottles under the seat, and each put the label on their forehead. When they reached the police roadblock, the sheriff said, "You boys been drinking?" "No, sir," said Earl. "We're on the patch." First time caller line, you're on the air. Hello.
+This is pretty seductive stuff. If you listen closely. See here, we're about to go into open lines. Anything you want to talk about? Big iceberg breaking off down there. Maybe the changing weather. Some of the news of the day. Canceled the thing down in Phoenix, and the cows are falling like dominoes in Oregon, but we don't know a whole lot about that. Anyway, it's good to have you here. We're going to be here throughout the next hour with anything you want to talk about. I'm Art Bell, and this, of course, is Coast to Coast AM, where we take unscreened calls-a rather dangerous thing to do, frankly-but we do it. We just pick up the next line that's ringing and proceed. It's-you never exactly tell what you're going to get. A lot of times, you get more than you bargained for. Let's see. Have I got this set up right? I think I do. In a moment, open lines coming up. There once were two rednecks named Bubba and Earl. Bubba and Earl were driving down the road, drinking a couple of bottles of Bud. The passenger, Bubba, said, "Looky there, up ahead, Earl. It's the police. They've got a roadblock. We're gonna get busted for drinking these here beers." Bubba said, "Don't worry." Earl said, "We'll just pull over, finish drinking these here beers, peel off the labels, stick them on our foreheads, and throw the bottles under the seat." "What for?" said Bubba. "Just let me do the talking." "Okay," said Earl. Well, they finished their beers, threw the empty bottles under the seat, and each put the label on their forehead. When they reached the police roadblock, the sheriff said, "You boys been drinking?" "No, sir," said Earl. "We're on the patch." First time caller line, you're on the air. Hello.
 
 [02:42:31] Caller 7:  
 Really?
@@ -2174,7 +2174,7 @@ Okay. Well, that's fine. That too.
 Okay.
 
 [02:42:56] Art Bell:  
-Shouldn't be watching TV and listening to the radio at the same time anyway.
+You shouldn't be watching TV and listening to the radio at the same time anyway.
 
 [02:42:59] Caller 7:  
 No, I'm not.
@@ -2198,10 +2198,10 @@ I see. All right. So anyway, surely you had a reason for calling.
 This really is you. Pardon me. I sound like those people that call in. Come on.
 
 [02:43:23] Art Bell:  
-You are one of those people that call in. Well,
+You are one of those people that call in.
 
 [02:43:25] Caller 7:  
-I tell you were going to be my solution to sleeplessness. I turned in on the news one night and I said, "Well, this is real boring. This is great. All of this is commercials almost." And then
+Well, I tell you, you were going to be my solution to sleeplessness. I turned in on the news one night and I thought, "Well, this is real boring. This is great. All of this is commercials almost." And then
 
 [02:43:37] Art Bell:  
 Some people say that about me too.
@@ -2243,7 +2243,7 @@ I'm sure it is. I just couldn't believe it. I thought, you know, this man's not 
 I felt like a whole new person. Not much of what was in me anyway. Enough of you. I anything else of great substance?
 
 [02:45:00] Caller 7:  
-No, I just wanted to tell you that here I was trying to go to sleep, but now I can't go to sleep at night for wanting to listen to you.
+No, I just wanted to tell you that here I was trying to go to sleep by you. Now I can't go to sleep at night for wanting to listen to you.
 
 [02:45:06] Art Bell:  
 Ah, that's nice. Thank you, dear.
@@ -2252,7 +2252,7 @@ Ah, that's nice. Thank you, dear.
 You're welcome.
 
 [02:45:08] Art Bell:  
-Bye. See you later. That's one of these sad experiences of my life that I don't care to repeat. And he gave us a whole. But we have it stored in a bottle. You have stored in a bottle. This cayenne stuff is so strong that you dare not even get a little bit of it on your hand or nose or God help you, your eye or anything like that. I mean, this is dangerous stuff. Really dangerous stuff. And when you do use it in chili. You use like a lot of chili and about a half a teaspoon of this stuff, and even then, you're risking internal Armageddon. The Wildcard line, you're on the air. Hello.
+Bye-bye. See you later. That's one of the sadder experiences of my life that I don't care to repeat. And he gave us a whole. But we have it stored in a bottle. You have stored in a bottle. This cayenne stuff is so strong that you dare not even get a little bit of it on your hand or nose or God help you, your eye or anything like that. I mean, this is dangerous stuff. Really dangerous stuff. And when you do use it in chili. You use like a lot of chili and about a half a teaspoon of this stuff, and even then, you're risking internal Armageddon. The Wildcard line, you're on the air. Hello.
 
 [02:45:52] Caller 8:  
 Hey, Art.
@@ -2261,7 +2261,7 @@ Hey, Art.
 Hello.
 
 [02:45:55] Caller 8:  
-What you should do when you come back from the dead, or give us a message that you're given back from the dead, is turn people's radios off.
+What you should do when you come back from the dead, or give us a message that you're giving back from the dead, is turn people's radios off.
 
 [02:46:04] Art Bell:  
 If I come back from the dead, nobody's going to have to turn their radio off. I will smite their radios before they have a chance.
@@ -2435,13 +2435,13 @@ Okay. Well, in the fourth chapter of Malachi in the Old Testament, it tells that
 Okay.
 
 [02:53:06] Caller 10 (Charlene):  
-If you turn over to Matthew, the seventeenth chapter, and I believe it's the four. Let me list what these.
+If you turn over to Matthew, the seventeenth chapter, and I believe it's the fourth. Let me flip these.
 
 [02:53:13] Art Bell:  
 No, I don't allow a lot of Bible quoting here.
 
 [02:53:16] Caller 10 (Charlene):  
-Anyway, well, what I was going to tell you, he Jesus tells the disciples that Elijah's return. Now, I wanted to put it out to your guests or to you, if there's no such thing as reincarnation in his religion, how does that work?
+Anyway, well, what I was going to tell you, he Jesus tells the disciples that Elijah's returned. Now, I wanted to put it out to your guests or to you, if there's no such thing as reincarnation in his religion, how does that work?
 
 [02:53:31] Art Bell:  
 How did he get back? How did he get back? Yeah, that would have been an excellent question. Thank you very much. I don't have the slightest idea. I imagine he would have said that would not be reincarnation. That would be a direct act of God who can eventually resurrect all the dead. But I shouldn't try and answer for him. East of the Rockies, you're on the air.
@@ -2708,7 +2708,7 @@ Okay, it's Revelation chapter nine, verses one through eleven. John sees a star 
 Yes.
 
 [03:03:54] Caller 13:  
-Opens up the abyss. Out of the abyss come locusts. Now the locusts have five characteristics: they have teeth of a lion, hair like a woman, scales on their chest, a scorpion sting, and the face of a man, body of a horse. That's our timeline right there. Teeth of a lion-that's Leo. Hair like a woman-that's Virgo. Scales on their chest-that's Libra. Scorpion tail is obviously Scorpio, and body of a horse, face of a man, is Sagittarius. So we've got five consecutive months, they're beginning on July 23rd and ending on December 21st. So there's that timeline. Now the word star is capitalized in some Bible. That's because it's personified, and the locusts have a king over them, and his name in Hebrew is Abaddon, translated into Greek is Apollyon, and finally into English Apollo. That is what I struggled with for the longest time. Why was a Greek god mentioned in the Bible? It just didn't make sense. And then lo and behold, one night you had on an astronomer who was talking about Earth-crossing asteroids.
+Opens up the abyss. Out of the abyss come locusts. Now the locusts have five characteristics: they have teeth of a lion, hair like a woman, scales on their chest, a scorpion sting, and the face of a man, body of a horse. That's our timeline right there. Teeth of a lion-that's Leo. Hair like a woman-that's Virgo. Scales on their chest-that's Libra. Scorpion tail is obviously Scorpio, and body of a horse, face of a man, is Sagittarius. So we've got five consecutive months, there, beginning on July 23rd and ending on December 21st. So there's a timeline. Now the word star is capitalized in some Bible. That's because it's personified, and the locusts have a king over them, and his name in Hebrew is Abaddon, translated into Greek is Apollyon, and finally into English Apollo. That is what I struggled with for the longest time. Why was a Greek god mentioned in the Bible? It just didn't make sense. And then lo and behold, one night you had on an astronomer who was talking about Earth-crossing asteroids.
 
 [03:05:08] Art Bell:  
 That's right.
@@ -2726,7 +2726,7 @@ Yeah.
 Uh huh. You've got a timeline in terms of months, but what about year?
 
 [03:05:30] Caller 13:  
-Well, see, if Nostradamus was right, if the years are changed, yes, and we're further ahead in time, right?
+Well, see, if Nostradamus was right, if the years are changed, then we're further ahead in time, right?
 
 [03:05:39] Art Bell:  
 Yes.
@@ -2960,7 +2960,7 @@ Yeah, unfortunately, fairly soon.
 He, you know, he does his best. It's not.
 
 [03:15:00] Art Bell:  
-You got to give it to the guy, boy. He's really hanging in there. He really is so frail, and yet he still makes trips.
+You've got to give it to the guy, boy. He's really hanging in there. He really is so frail, and yet he still makes trips.
 
 [03:15:07] Caller 16:  
 And he listens to God with all his heart.
