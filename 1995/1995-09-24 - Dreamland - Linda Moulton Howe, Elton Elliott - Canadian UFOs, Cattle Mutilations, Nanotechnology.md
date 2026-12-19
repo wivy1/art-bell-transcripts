@@ -8,7 +8,7 @@
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
 
 [00:00:27] Art Bell:  
-It is, and I'm Art Bell. Hi, everybody. It is Sunday once again, and here we are, as scheduled. I would like to acknowledge an award given in Phoenix for the best radio talk show. This is it, Dreamland. It's a great honor, thank you. It's in the paper down there. It was in the paper, and it's great honor. And I'm sure KFYI is honored to be carrying it, have it so awarded. Thank you. As a matter of fact, adding to the Dreamland affiliates this week, WSPC AM in Albemarle, North Carolina. Hello there, in North Carolina, WFNT AM in Flint, Michigan. Now there is a good place to be, Flint, Michigan. Glad to have you on board. W or make that a K, KYLR AM in Huntsville, Texas. Welcome to the network and KSYG in Little Rock, Arkansas. Good to have you on board. Rounding out the number of affiliates now carrying Dreamland to a nice, tasty, even 150. So you can tell the rate at which it is growing, along with the other syndicated show, now at 217 affiliates. It's going going nuts out there, folks. As usual, Linda Moulton Howe, considered to be the world's expert on crop circles and animal mutilations, will be back into her field. I understand with a report this evening, and then off into the world of Nanodreams, the story of nanotechnology, with Elton Elliott. Elton has done a very great deal of work, has written a number of books, and I think you're going to find it absolutely fascinating. I know I do. So, nanotechnology in your immediate future, but first, of course, Linda Moulton Howe. Let me begin though by taking care of this. It is a pleasure, and it's kind of right down the alley of Dreamland in a lot of ways, because it sounds high tech, it sounds unbelievable, but it is true. GMX magnetic water conditioning works. I'm telling you, it works. I use it here. Welcome to the program, Linda.
+It is, and I'm Art Bell. Hi, everybody. It is Sunday once again, and here we are, as scheduled. I would like to acknowledge an award given in Phoenix for the best radio talk show. This is it, Dreamland. It's a great honor, thank you. It's in the paper down there. It was in the paper, and it's a great honor. And I'm sure KFYI is honored to be carrying it, have it so awarded. Thank you. As a matter of fact, adding to the Dreamland affiliates this week, WSPC AM in Albemarle, North Carolina. Hello there, in North Carolina, WFNT AM in Flint, Michigan. Now there is a good place to be, Flint, Michigan. Glad to have you on board. W or make that a K, KYLR AM in Huntsville, Texas. Welcome to the network and KSYG in Little Rock, Arkansas. Good to have you on board. Rounding out the number of affiliates now carrying Dreamland to a nice, tasty, even 150. So you can tell the rate at which it is growing, along with the other syndicated show, now at 217 affiliates. It's going going nuts out there, folks. As usual, Linda Moulton Howe, considered to be the world's expert on crop circles and animal mutilations, will be back into her field. I understand with a report this evening, and then off into the world of Nanodreams, the story of nanotechnology, with Elton Elliott. Elton has done a very great deal of work, has written a number of books, and I think you're going to find it absolutely fascinating. I know I do. So, nanotechnology in your immediate future, but first, of course, Linda Moulton Howe. Let me begin though by taking care of this. It is a pleasure, and it's kind of right down the alley of Dreamland in a lot of ways, because it sounds high tech, it sounds unbelievable, but it is true. GMX magnetic water conditioning works. I'm telling you, it works. I use it here. Welcome to the program, Linda.
 
 [00:03:08] Linda Moulton Howe:  
 Well, hi, Art, and welcome to more new stations. I'm glad to hear Dreamland is expanding, and glad to hear the accolade in Arizona.
@@ -26,7 +26,7 @@ And the paranormal, too-the whole huge complex UFO phenomena, which now is featu
 Before, and I know you're going to head away from this topic quickly because you've got something else. But before we leave the subject of the autopsy, we were talking, and I think we had to share this with the audience. I've had various faxes saying, "Well, you know, this didn't look right" or " That didn't look right." But Linda, so far, and I have a big information base, and so do you. Not one person has shot a big hole into the alien autopsy film as seen thus far. Not one big hole.
 
 [00:04:30] Linda Moulton Howe:  
-Right, and since I interviewed London music video producer Ray Santilli for Dreamland last week about the alleged Socorro, New Mexico UFO crash and retrieval of humanoid bodies, both dead and alive, on a date of June 3rd, 1947, completely different from the July 1947 Roswell crash, I've received off-the-record communications from three people who say the autopsy film is real. One communicator said that in his work for the government, that he had read classified government documents about both Corona, New Mexico, and a completely different flying saucer crash. Flying saucer being the term used in the 40s, between Socorro and Magdalena, which is where the cameraman associated with the Ray Santilli film says he photographed both three live aliens and a dead one and a silver disc. This contact said that he has actually seen film from the Corona, New Mexico crash site on the Mac Brazel ranch and emphasized that the non-human beings there were quite different than the Socorro humanoids. He said the Corona crash site beings had very large heads with eyes like a cat or reptile, meaning vertical slit pupils, and that the hands had four long fingers, not six fingers as the humanoids have in the Socorro autopsies. More circumstantial information piles up to support reports that there have been several different UFO crash sites and retrievals since the 1940s.
+Right, and since I interviewed London music video producer Ray Santilli for Dreamland last week about the alleged Socorro, New Mexico UFO crash and retrieval of humanoid bodies, both dead and alive, on a date of June 3rd, 1947, completely different from the July 1947 Roswell crash, I've received off-the-record communications from three people who say the autopsy film is real. One communicator said that in his work for the government, that he had read classified government documents about both Corona, New Mexico, and a completely different flying saucer crash. Flying saucer being the term used in the 40s, located between Socorro and Magdalena, which is where the cameraman associated with the Ray Santilli film says he photographed both three live aliens and a dead one and a silver disc. This contact said that he has actually seen film from the Corona, New Mexico crash site on the Mac Brazel ranch and emphasized that the non-human beings there were quite different than the Socorro humanoids. He said the Corona crash site beings had very large heads with eyes like a cat or reptile, meaning vertical slit pupils, and that the hands had four long fingers, not six fingers as the humanoids have in the Socorro autopsy. So each week, more circumstantial information piles up to support reports that there have been several different UFO crash sites and retrievals since the 1940s.
 
 [00:06:10] Art Bell:  
 Well, maybe it's breaking it all open.
@@ -44,7 +44,7 @@ I walked out there and checked my cows and got to the end of the corral, and the
 What did you see?
 
 [00:07:33] Unknown Speaker 1 (recording):  
-It was about a quarter of mile away. It was kind of greenish, looked like in a saucer shape, and it was. It looked like it was sitting maybe about two feet off the ground. It wasn't really embedded into the into the grass and debris down there. It was just kind of maybe lifted up about three feet off the ground, something that. And I just stared at it, and of course the hair in the back of neck kind of stands up, and it gives you a funny feeling. And I had a flashlight. I never even lit the flashlight because I thought, well, I didn't want to be seen. I just wanted to watch. And then I made some kind of a remark like, "What in the hell do you bastards want?" or something like that from me, eh? You know, I said, real loud, eh? And I just watched it, and there was I seen two figures, two little figures come around on each side of it, like you know, from the glare from it from the machine, you could see these two figures in front. It was, you know, it was dark, eh? What
+It was about a quarter of a mile away. It was kind of greenish, looked like in a saucer shape, and it was. It looked like it was sitting maybe about two feet off the ground. It wasn't really embedded into the into the grass and debris down there. It was just kind of maybe lifted up about three feet off the ground, something like that. And I just stared at it, and of course the hair in the back of your neck kind of stands up, and it gives you a funny feeling. And I had a flashlight. I never even lit the flashlight because I thought, well, I didn't want to be seen. I just wanted to watch. And then I made some kind of a remark like, "What in the hell do you bastards want?" or something like that from me, eh? You know, I said, real loud, eh? And I just watched it, and there was I seen two figures, two little figures come around on each side of it, like you know, from the glare from it from the machine, you could see these two figures in front. It was, you know, like, it was dark, eh? What
 
 [00:08:37] Linda Moulton Howe (recording):  
 Did they look like?
@@ -65,10 +65,10 @@ Mhm.
 And then I then the thing just lifted up, kind of went into light, like changed into a light color, like you know, kind of an orangish yellow color.
 
 [00:09:36] Linda Moulton Howe (recording):  
-So went from green to orangish yellow.
+So it went from green to orangish yellow?
 
 [00:09:38] Unknown Speaker 1 (recording):  
-Yep. And it just hovered above the trees there and just more or less fit in like a not like a star, but you know, like it was. You could tell it was different. It was just above the tree line, and I walked to the house here, and I woke up the family and said, "Look, you guys, see that light over there?" I said it was just on the ground over there. I said it was green. I said, "No, it's very yellow." And we watched it for a few minutes, and finally started to move a little bit. We went to bed.
+Yep. And it just hovered above the trees there and just more or less fit in like a not like a star, but you know, like it was. You could tell it was different. It was just above the tree line, and I walked to the house here, and I woke up the family and said, "Look, you guys, see that light over there?" I said it was just on the ground over there. I said it was green. I said, "No, it's very yellow." And we watched it for a few minutes, and finally it started to move a little bit. We went to bed.
 
 [00:10:08] Linda Moulton Howe (recording):  
 After that, did you have any animal mutilations that spring?
@@ -116,7 +116,7 @@ Yes.
 And on the head, what was taken from the cow, the mother cow?
 
 [00:11:15] Unknown Speaker 1 (recording):  
-The jaw, like all the meat back on the jaw and the back end of her.
+Oh, the tongue and the jaw, like all the meat back on the jaw and the back end of her.
 
 [00:11:21] Linda Moulton Howe (recording):  
 How long have you been ranching and farming in this same farm area?
@@ -170,7 +170,7 @@ What's the difference?
 Yeah, from your point of view.
 
 [00:12:52] Unknown Speaker 1 (recording):  
-Oh, there's there's no doubt. My mind, like a predator, will pull. These are real nice. These are cut so nice, carved away with a knife. For instance, like even after a few days, the hooves, the hooves on the cows, you know, they'll pull right off like they've been, you know, like just the same as if there's any horns on them. Mine never had no horns now, but two years ago I had one with horns. You could grab that horn and pull it right off, and all you had left was just the meaty part of the horn inside.
+Oh, there's there's no doubt in my mind, like a predator, will pull. These are real nice. These are cut so nice and carved away with a knife. For instance, like even after a few days, the hooves, the hooves on the cows, you know, they'll pull right off like they've been, you know, like just the same as if there's any horns on them. Mine never had no horns now, but two years ago I had one with horns. You could grab that horn and pull it right off, and all you had left was just the meaty part of the horn inside.
 
 [00:13:27] Linda Moulton Howe (recording):  
 Right.
@@ -197,13 +197,13 @@ And Art, this this farmer he doesn't want to have his name known.
 I don't blame him a bit.
 
 [00:14:27] Linda Moulton Howe:  
-Yeah, and I talked with so many in the same situation, but he said to me, you know, maybe by at least sharing what's happened to me, that some other farmers will feel like that they can also come forward, and maybe if we all started talking about what's happening, we might be able to change things. At least I'm hoping that by being able to share these reports like this from this Canadian farmer, that we can help other people feel more confident about reporting such things as animal mutilations or unusual deaths and possible associations with light.
+Yeah, and I've talked with so many in the same situation, but he said to me, you know, maybe by at least sharing what's happened to me, that some other farmers will feel like that they can also come forward, and maybe if we all started talking about what's happening, we might be able to change things. At least I'm hoping that by being able to share these reports like this from this Canadian farmer, that we can help other people feel more confident about reporting such things as animal mutilations or unusual deaths and possible associations with light.
 
 [00:15:06] Art Bell:  
 Well, I can just see sitting down with an insurance adjuster explaining about the disc and the little reptilian half-human beings or whatever he saw. No, thank you. That's not going to work. So you're right. It's the only hope.
 
 [00:15:20] Linda Moulton Howe:  
-Yeah, and if anyone in Montana, North Dakota, the Great Lakes, or other areas along the U.S.-Canadian border, who hear Dreamland, have had any similar incidents occur on their ranches or farms, or know anyone who has, I would really appreciate them contacting me, if possible, by mail at Post Office Box 538 in Huntingdon Valley, Pennsylvania, and the zip code is 19006. Again, that's post office box 538 in Huntingdon Valley, Pennsylvania, zip code 19006. And for information about books and videos, now I have a toll-free 800 number, and that is 800-707-9993. Again, that's 800-707-9993 for information about books and videos.
+Yeah, and if anyone in Montana, North Dakota, the Great Lakes, or other areas along the U.S.-Canadian border, who hear Dreamland, have had any similar incidents occur on their ranches or farms, or know anyone who has, I would really appreciate them contacting me, if possible, by mail at Post Office Box 538 in Huntingdon Valley, Pennsylvania, and the zip code is 19006. Again, that's post office box 538 in Huntingdon Valley, Pennsylvania, zip code 19006. And Art, for information about books and videos, now I have a toll-free 800 number, and that is 800-707-9993. Again, that's 800-707-9993 for information about books and videos.
 
 [00:16:26] Art Bell:  
 All right, one more number, then we've got to go. Do you want to give out your fax number?
@@ -365,13 +365,16 @@ Yeah, no, I have nothing of that sort. What I have is what I described, sir. I h
 Oh. Uh huh.
 
 [00:26:23] Art Bell:  
-Yes, indeed. All right. Thank you very much for the call. And again, because this is so fresh and so immediate, I want to take a second out to tell you, as soon as I'm off the air, and I'm about to be off the air, I'm going to quickly arrange to send these photographs to the bulletin board and John Meyer, and he is going to get them up there immediately for you. My guess is this process will take about 30 minutes. The phone number for our bulletin board, and you can begin calling about 30 minutes from now, is seven zero two seven two seven one seven zero nine. If you have a computer now, if you would like to subscribe to our newsletter or get a copy of the incredible, incredible Bob Shell interview, you can call right now 1-800-917-4278. One of as you say from bulk to get something smaller and functional, a machine. Nanotechnology starts at the bottom at the molecular level and builds up and builds up. Kind of like as it's sort of like nature.
+Yes, indeed. All right. Thank you very much for the call. And again, because this is so fresh and so immediate, I want to take a second out to tell you, as soon as I'm off the air, and I'm about to be off the air, I'm going to quickly arrange to send these photographs to the bulletin board and John Meyer, and he is going to get them up there immediately for you. My guess is this process will take about 30 minutes. The phone number for our bulletin board, and you can begin calling about 30 minutes from now, is seven zero two seven two seven one seven zero nine. If you have a computer now, if you would like to subscribe to our newsletter or get a copy of the incredible, incredible Bob Shell interview, you can call right now 1-800-917-4278.
+
+[00:27:26] Art Bell:  
+One of, as you say, from bulk to get something smaller and functional, a machine. Nanotechnology starts at the bottom at the molecular level and builds up and builds up. Kind of like as it's sort of like nature.
 
 [00:27:40] Elton Elliott:  
 Exactly. Exactly. Nanotechnology may not be. We may not do it exactly the way that nature does it. But we know that we know that molecular technology, which is really what this is, another term for it, molecular nanotechnology. We know that it works because nature already does it. That's that's a key factor, and that's one of the things that a lot of people miss when they when they first hear about this technology. So therefore, once you get accustomed to the notion of of shall we say operating from a program, for instance, you can for instance you could take and let's let's talk about let's talk about a house. All right. Our houses today are are remarkably inefficient. I mean, they're nice caves. They protect us from the elements, but at tremendous cost. How about the notion of smart bricks? Okay, the notion of the notion of bricks pre-programmed, for instance, to in the summertime in the coolness of the evening to let the cool air in to open their pores, in the middle of the day when it's hot to close their pores. Wow. Period.
 
 [00:28:49] Art Bell:  
-Wow, that's in. In other words, all right. Let me try to understand.
+Wow, that's incredible. In other words, well, all right. Let me try to understand.
 
 [00:28:55] Elton Elliott:  
 And I'll give credit to Dr. Arlan Andrews at Sandia National Laboratories who came up with that notion.
@@ -431,7 +434,10 @@ Right. But nanotechnology might put us in a constant, constant state of repair. 
 Exactly. This will, this it will put us in a constant state of repair, and this will change us. This is one of the key things about about nanotechnology that a lot of people that a lot of people don't have the guts to talk about, and I'm going to talk about it tonight. All right. That is that nanotechnology will change human beings.
 
 [00:33:41] Art Bell:  
-All right. On that note, hold on. We'll come right back to you if you have not been hooked yet, then you are not hookable and should go away and listen to a music program someplace. Elton T. Elliott, back in a moment. Now let's see if I've got this right. If we're lucky, we'll have nanotechnology in thirty or forty years. If we're unlucky, we'll have it in ten years. Now, Elton,
+All right. On that note, hold on. We'll come right back to you if you have not been hooked yet, then you are not hookable and should go away and listen to a music program someplace. Elton T. Elliott, back in a moment.
+
+[00:33:52] Art Bell:  
+Now let's see if I've got this right. If we're lucky, we'll have nanotechnology in thirty or forty years. If we're unlucky, we'll have it in ten years. Now, Elton,
 
 [00:34:03] Elton Elliott:  
 Yes,
@@ -458,7 +464,7 @@ And to a certain extent, until recently, in the scientific community, it it rece
 Well, except that, of course, we have no way of knowing what's going on in secret underground labs and all this.
 
 [00:36:18] Elton Elliott:  
-That's true. That's true. We we can't say certain things. We do know that there were. I mean, I know, for instance, the scientists at Boeing were considering stuff like this back in the early 1980s, which they called cellular automata. I know that I know that that the Japanese right now are spending 200 million dollars a year on nanometer scale types of scientific efforts, and in the case of Germany in Europe, I've heard that it's around 100 million dollars a year. Outside of Tokyo in Japan, there's a 40-foot, 40-story tall building that that is devoted to nothing but nanotech research. So I know foreign governments are doing it and doing it almost in a crash program. And as for the United States, it looks like in this case, I think we're behind the behind the curve.
+That's true. That's true. We we can say certain things. We do know that there were. I mean, I know, for instance, the scientists at Boeing were considering stuff like this back in the early 1980s, which they called cellular automata. I know that I know that that the Japanese right now are spending 200 million dollars a year on nanometer scale types of scientific efforts, and in the case of Germany in Europe, I've heard that it's around 100 million dollars a year. Outside of Tokyo in Japan, there's a 40-foot, 40-story tall building that that is devoted to nothing but nanotech research. So I know foreign governments are doing it and doing it almost in a crash program. And as for the United States, it looks like in this case, I think we're behind the behind the curve.
 
 [00:37:20] Art Bell:  
 The nano curve,
@@ -497,13 +503,16 @@ Oh, great!
 On computers.
 
 [00:38:55] Art Bell:  
-Figures, figures. Instead of modeling a cure for cancer or the way cancer cells replicate, we've got a model. We get a computer that fast, and we're modeling nuclear explosions. And that makes my point perfectly. We're at the top of the hour. Elton, sit back, relax. You've got about five or six minutes or so, and we'll be right back to you. You're listening to Dreamland from the High Desert. God, this is fast moving. We'll be right back.
+Figures, figures. Instead of modeling a cure for cancer or the way cancer cells replicate, we've got a model. We get a computer that fast, and we're modeling nuclear explosions. And that makes my point perfectly. We're at the top of the hour. Elton, sit back, relax. You've got about five or six minutes or so, and we'll be right back to you. You're listening to Dreamland from the High Desert. God, this is fascinating. We'll be right back.
 
 [00:39:44] Unknown Speaker 2:  
 Moulton
 
 [00:40:29] Art Bell:  
-And it is very substantial, and by the way, it's got a lot of photographs that relate to this program. Photographs, for example, from Linda Moulton Howe of crop circles, complex crop circles, that sort of thing. It's the reason I mention it. I cover Dreamland. It's actually biographical, autobiographical, I guess. It's the story of my life. I think you'll find it funny, sad, but worth reading. You know, it's all of those things, and it is as my life has been. But a lot of it does deal with Dreamland material. So if you want a first edition, please send twenty-eight ninety-five. That includes shipping and handling to Paper Chase Press. Paper like you write on. Chase like Bronco did. Press like what is doing my book right now. The address is 8175 South Virginia Street. 8175 South Virginia Street, number 850. That's 850. D is in dog. Reno, Nevada. Zip code 89511. Now, here is a new sponsor, L'Aprina. You got aches and pains. A lot of people can't take aspirin, so listen to me. Now there is a new way to take aspirin without any side effects. It is new technology. You spray it on. You heard me. It's that easy and it works. It actually penetrates the skin right down to where the pain really is. No more waiting for pain relievers to kick in. No more settling for second best just because you can't handle aspirin. Remember the name, L'Aprina. That's L'Aprina. You're going to be hearing a lot about L'Aprina. Headaches, neckaches, sports injuries, low back discomfort, arthritis, rheumatism, bursitis, the whole, the whole range of itches and hurts. This is spray-on aspirin. So if you want fast-acting topical pain relief, just order L'Aprina. L'Aprina. Can you remember that? By calling 1-800-308-4565, it's $19.95. Goes a long way, and the number again is 1-800-308-4565. And by the way, call and ask the folks at Health Naturally. They'll tell you how you can get L'Aprina at a savings. Call 1-800-308-4565. Now, is that unique stuff or what? Back now to our guest, Elton Elliott. Elton, is there a T in the middle of your name?
+And it is very substantial, and by the way, it's got a lot of photographs that relate to this program. Photographs, for example, from Linda Moulton Howe of crop circles, complex crop circles, that sort of thing. It's the reason I mention it. I cover Dreamland. It's actually biographical, autobiographical, I guess. It's the story of my life. I think you'll find it funny, sad, but worth reading. You know, it's all of those things, and it is as my life has been. But a lot of it does deal with Dreamland material. So if you want a first edition, please send twenty-eight ninety-five. That includes shipping and handling to Paper Chase Press. Paper like you write on. Chase like Bronco did. Press like what is doing my book right now. The address is 8175 South Virginia Street. 8175 South Virginia Street, number 850. That's 850. D is in dog. Reno, Nevada. Zip code 89511. Now, here is a new sponsor, L'Aprina. You got aches and pains. A lot of people can't take aspirin, so listen to me. Now there is a new way to take aspirin without any side effects. It is new technology. You spray it on. You heard me. It's that easy and it works. It actually penetrates the skin right down to where the pain really is. No more waiting for pain relievers to kick in. No more settling for second best just because you can't handle aspirin. Remember the name, L'Aprina. That's L'Aprina. You're going to be hearing a lot about L'Aprina. Headaches, neckaches, sports injuries, low back discomfort, arthritis, rheumatism, bursitis, the whole, the whole range of itches and hurts. This is spray-on aspirin. So if you want fast-acting topical pain relief, just order L'Aprina. L'Aprina. Can you remember that? By calling 1-800-308-4565, it's $19.95. Goes a long way, and the number again is 1-800-308-4565. And by the way, call and ask the folks at Health Naturally. They'll tell you how you can get L'Aprina at a savings. Call 1-800-308-4565. Now, is that unique stuff or what?
+
+[00:43:17] Art Bell:  
+Back now to our guest, Elton Elliott. Elton, is there a T in the middle of your name?
 
 [00:43:23] Elton Elliott:  
 Yes, there is.
@@ -689,7 +698,10 @@ Well, the entire definition of productivity is would likely change, wouldn't it?
 Absolutely, absolutely. And by productivity, I mean I mean things which would be creative designs, new designs of nanotech itself, other types of other types of creativity. I think creativity is is going to last. I'm I think that the technology this is going to give us in terms of spaceflight, which isn't something we've talked about much tonight.
 
 [00:53:32] Art Bell:  
-No, and let's get to that in just one second. I I do want to welcome again because I think they join in the third hour. KSYG in Little Rock, Arkansas. If you're just catching us, this is the third of three hours, and to get the whole show, you'd want to give your station there in Little Rock a call. Just one joining Little Rock, joining 150 other affiliates. This is Dreamland. It is a program dedicated to discussions about things that, as I say in my little piece at the beginning of the program, are not so easily or neatly put in a box. And nanotechnology definitely is in that category. So all I can tell you is, let your mind rest, listen carefully, and open up and receive what we're sending because this is very important stuff. You don't have to put up with it. What am I talking about? Hard, foul water. That's right. Hard water gets into everything, fouls it up. You know what I mean? The white, scaly stuff. The
+No, and let's get to that in just one second. I I do want to welcome again because I think they joined in the third hour. KSYG in Little Rock, Arkansas. If you're just catching us, this is the third of three hours, and to get the whole show, you'd want to give your station there in Little Rock a call. Just one joining Little Rock, joining 150 other affiliates. This is Dreamland. It is a program dedicated to discussions about things that, as I say in my little piece at the beginning of the program, are not so easily or neatly put in a box. And nanotechnology definitely is in that category. So all I can tell you is, let your mind rest, listen carefully, and open up and receive what we're sending because this is very important stuff.
+
+[00:54:22] Art Bell:  
+You don't have to put up with it. What am I talking about? Hard, foul water. That's right. Hard water gets into everything, fouls it up. You know what I mean? The white, scaly stuff. The
 
 [00:54:32] Caller 6:  
 Statement. Our society, the way we see it, is so dysfunctional as it is. We're overwhelmed with information. Now comes nanoscience. I mean, we challenge in creation, and I have a feeling we're going to lose six time now, Elliott. I'm going to throw you something. You may reject it or catch it. For over 40 years now, upstartees and various key people have taken space rides with we call UFOs. It has been reported from many sources, that's global wide, that the hull of the spacecraft totally become transparent, totally invisible. Now, remember the smart bricks with the sunset. Yes, looks like ET is already working with nanoscience.
@@ -713,7 +725,7 @@ So, Elton, you said earlier, and maybe some late audience joined. Do you really 
 Absolutely, absolutely, absolutely. The last generation of the last generation of human. The way I put it was the last generation that will be recognizably human.
 
 [00:57:45] Art Bell:  
-Of the Rockies, you're on the air with Elton Elliott. Hello.
+East of the Rockies, you're on the air with Elton Elliott. Hello.
 
 [00:57:48] Caller 7:  
 Good evening, Art. I've just about given up getting any sleep on Sunday night.
@@ -785,7 +797,7 @@ Hi, Owen.
 It seems to me that if this technology is really for real, then we'll have enormous population increase. Am I right? Am I thinking there? All right. Oh, and sorry. And if I am, then don't you think that throughout history good and evil has kind of evened out? And if we have sudden population increases, don't you think that we would have many cataclysmic events?
 
 [01:01:26] Elton Elliott:  
-No, no, absolutely not. Because that's along the notions that life is limited to the Earth, and it's manifestly manifestly not. I mean, if if not life, certainly at least living space. I think you could I think you could very easily foresee human beings going. I mean, as soon as nanotechnology develops, various human beings that want to go elsewhere in the universe, whether you know for the same reason that the pilgrims and others went to America, you could have people. I mean, you could see an entire sphere globe of of humanity spreading outward into the galaxy.
+No, no, absolutely not. Because that's along the notions that life is limited to the Earth, and it's manifestly manifestly not. I mean, if if not life, certainly at least living space. I think you could I think you could very easily foresee human beings going. I mean, as soon as nanotechnology develops, various human beings that want to go elsewhere in the universe, whether you know for the same reason that the pilgrims and others went to America, you could have people. I mean, you could see an entire sphere or globe of of humanity spreading outward into the galaxy.
 
 [01:02:01] Art Bell:  
 Could it be a great jump from the smart brick to the smart spaceship? The spaceship created from seawater?
@@ -806,7 +818,7 @@ The the future version of the self sealing tire.
 Absolutely, absolutely.
 
 [01:03:20] Art Bell:  
-Yeah, sure. Elton, hold on. We'll be right back to you. It's bottom of the hour break. Remember to order a copy of this or any other Dreamland program. Boy, I'll bet you'd like a copy of this one, wouldn't you? Call 1-800-917-4278 newsletter. Also at that number 1-800-917-4278. We'll be right back. changing.
+Yeah, sure. Elton, hold on. We'll be right back to you. It's bottom of the hour break. Remember to order a copy of this or any other Dreamland program. Boy, I'll bet you'd like a copy of this one, wouldn't you? Call 1-800-917-4278 newsletter. Also at that number 1-800-917-4278. We'll be right back. Don't go changing.
 
 [01:03:55] Unknown Speaker 3 (recording):  
 You're right where you should be. Talk 102.
@@ -877,7 +889,7 @@ Hi, this is Jim calling from Portland, Oregon.
 Yes, Jim.
 
 [01:06:37] Caller 9 (Jim):  
-I like to say this man that nanotechnologies are much ado about nothing.
+I'd like to say this, man, is that nanotechnology is a much ado about nothing.
 
 [01:06:43] Art Bell:  
 Well, I guess that's just a a little nano humor, right? You know,
@@ -889,10 +901,10 @@ For instance, well, for instance, in the biotechnology field, before that, nanot
 Comments, Elton.
 
 [01:07:02] Elton Elliott:  
-Well, once again, I once again, I think that I think that in terms of how in terms of how understanding how the cell operates, I think we're I think we're a lot further along. Obviously, if if what you're saying is correct, and it's you know much ado about very little, then then fine. No, I mean fine. It that that that doesn't particularly bother me. In in some ways, in some ways, it would be relief. It
+Well, once again, I once again, I think that I think that in terms of how in terms of how understanding how the cell operates, I think we're I think we're a lot further along. Obviously, if if what you're saying is correct, and it's you know much ado about very little, then then fine. No, I mean fine. It that that that doesn't particularly bother me. In in some ways, in some ways, it would be a relief. It would be comforting.
 
-[01:07:29] Art Bell:  
-Would be comforting. I agree. Oh yeah. And I utterly, utterly disagree with the last caller. He's wrong. I think he's wishing in hope and he's not looking at reality. I
+[01:07:30] Art Bell:  
+I agree. Oh yeah. And I utterly, utterly disagree with the last caller. He's wrong. I think he's wishing and hoping. He's not looking at reality. I
 
 [01:07:39] Elton Elliott:  
 I think that's absolutely the case. That that's why those of us who that have watched this field and we've seen everything that's that's leading toward this. And one of the things we're talking about is taking a scanning tunneling microscope, which is what IBM used to spell out atomically their name in that experiment they did a couple years ago. And they spelled it out with 35 individual xenon atoms. And they use a scanning tunneling microscope. Well, since they've, I mean, there's there's talk about putting, you know, about essentially miniaturizing STMs, putting a whole bunch of them on a.
@@ -913,7 +925,7 @@ Okay, and miniaturizing STMs, putting a whole bunch of them on a chip. Now, if y
 On the wildcard line, you're on the air with Elton Elliott. Hi.
 
 [01:08:58] Caller 10 (Pete):  
-Hi, Ding Dongs, Mr. Bell. This is Pete in Portland. Hello, Elliott.
+Hi. Ding-dong. It's Mr. Bell. It's Pete in Portland. Hello, Elliott.
 
 [01:09:01] Elton Elliott:  
 Hello.
@@ -1009,7 +1021,10 @@ Elton. Thank you.
 Thank you.
 
 [01:14:19] Art Bell:  
-Take care. That's Elton Elliott. Why, if man had been meant had meant fly, he'd been given wings. You all know that out there, don't you? From the high desert, that is about it. If you would like a copy of this very important program today, you need. Nevertheless, would you would you explain that term, the goo,
+Take care. That's Elton Elliott. Why, if man had been meant had meant fly, he'd been given wings. You all know that out there, don't you? From the high desert, that is about it. If you would like a copy of this very important program today, you need-
+
+[01:14:38] Art Bell:  
+Nevertheless, would you would you explain that term, the goo?
 
 [01:14:41] Elton Elliott:  
 The gray goo? Yeah, it's the notion that you create a that a machine accidentally runs amok and it it essentially takes oh let's say all carbon based life forms, strips them down to their essential atoms and just turns out goo.
@@ -1081,16 +1096,19 @@ There wouldn't be money.
 You might you might have something along the lines of a British thermal unit, which would still have some meaning. I mean, there would be medium. There would be a medium of exchange. You could you could do that, but it would be but it but it couldn't be based upon anything hard like gold or silver.
 
 [01:18:48] Art Bell:  
-All right, hold it right there. We'll be right back to you. You don't have to put up with it. What am I talking about? Hard, foul water. That's right. Hard water gets into everything, fouls it up. You know what I mean? The white scaly stuff that sticks to about everything, including even your hair, your skin, caked your showerhead, gets in your pipes, clogs your water heater until you're paying about three hundred dollars more a year just to heat the water. Well, there is an answer. Magnetic water conditioning by GMX. I've been telling you about Joan in Boulder, Colorado. Well, how about Sam and Kelly in Las Vegas? They're also using GMX to unfoul their home. They write, quote, "Everything Art Bell said about GMX magnetic water conditioner came true in our house. Our glasses are clearer, our shower walls cleaner. We're using less soap. We're very happy with our investment in GMX." End quote. Thanks, Sam. Thanks, Kelly. Most of you know I've got it here in my home. It magnetically conditions the water so it will not foul up your home, hair, or car. The cost six hundred dollars for the average house, and it comes with a ninety day money back guarantee. Call right now 1-800-4060-GMX. Ordering is easy. Becoming one of the many satisfied GMX customers is a snap. Call toll free 1-800-4060-GMX. That's 1-800-4060-GMX. The exact opposite of nano in this case is absolutely fresh flowers, because their shipment is humongous, gigantic. Nothing nano about it. If you want to absolutely blow away a female in your life, and it doesn't matter any female, they all react the same way. Oh, there's an occasional abnormal female who will say, "I hate flowers." I've had one in all the years. Otherwise, they love them. There is no better deal in America than the deal you get when you deal straight with the flower farm. You pay thirty nine dollars and ninety five cents. That's all. That includes delivery by FedEx next day during the week. Get a little handwritten card from you, signed by you, and some flower preservative. Nothing nano about it. You want the best deal in America on flowers? Call them now. 1-800-562-6438. That's 1-800-562-6438. Elton, a little while ago, I said bummer, and maybe I ought to be saying thank God. I wonder which it really is that I may just miss this. I wonder if it is going to turn into a nano dream or a nano nightmare. I mean, those are good. It
+All right, hold it right there. We'll be right back to you. You don't have to put up with it. What am I talking about? Hard, foul water. That's right. Hard water gets into everything, fouls it up. You know what I mean? The white scaly stuff that sticks to about everything, including even your hair, your skin, caked your showerhead, gets in your pipes, clogs your water heater until you're paying about three hundred dollars more a year just to heat the water. Well, there is an answer. Magnetic water conditioning by GMX. I've been telling you about Joan in Boulder, Colorado. Well, how about Sam and Kelly in Las Vegas? They're also using GMX to unfoul their home. They write, quote, "Everything Art Bell said about GMX magnetic water conditioner came true in our house. Our glasses are clearer, our shower walls cleaner. We're using less soap. We're very happy with our investment in GMX." End quote. Thanks, Sam. Thanks, Kelly. Most of you know I've got it here in my home. It magnetically conditions the water so it will not foul up your home, hair, or car. The cost six hundred dollars for the average house, and it comes with a ninety day money back guarantee. Call right now 1-800-4060-GMX. Ordering is easy. Becoming one of the many satisfied GMX customers is a snap. Call toll free 1-800-4060-GMX. That's 1-800-4060-GMX. The exact opposite of nano in this case is absolutely fresh flowers, because their shipment is humongous, gigantic. Nothing nano about it. If you want to absolutely blow away a female in your life, and it doesn't matter any female, they all react the same way. Oh, there's an occasional abnormal female who will say, "I hate flowers." I've had one in all the years. Otherwise, they love them. There is no better deal in America than the deal you get when you deal straight with the flower farm. You pay thirty nine dollars and ninety five cents. That's all. That includes delivery by FedEx next day during the week. Get a little handwritten card from you, signed by you, and some flower preservative. Nothing nano about it. You want the best deal in America on flowers? Call them now. 1-800-562-6438. That's 1-800-562-6438.
+
+[01:21:28] Art Bell:  
+Elton, a little while ago, I said bummer, and maybe I ought to be saying thank God. I wonder which it really is that I may just miss this. I wonder if it is going to turn into a nano dream or a nano nightmare. I mean, those are good.
 
 [01:21:47] Elton Elliott:  
-Is. It is up to. It is up to us to to make the difference. It is up to us by by making by making the public aware of this by by insisting that research be done openly, by insisting that that secrecy be a thing of the past. Anything that is going to change our behavior. I mean, anything that's going to change. Excuse me. Anything that's going to change ourselves as much as nanotechnology will. We're going to have to change our behavior to adapt to it.
+It is. It is up to. It is up to us to to make the difference. It is up to us by by making by making the public aware of this by by insisting that research be done openly, by insisting that that secrecy be a thing of the past. Anything that is going to change our behavior. I mean, anything that's going to change. Excuse me. Anything that's going to change ourselves as much as nanotechnology will. We're going to have to change our behavior to adapt to it.
 
 [01:22:19] Art Bell:  
 Elton, there's about as much chance of that as there is of the authorities inviting Art Bell to go visit Area 51 and S4.
 
 [01:22:26] Elton Elliott:  
-Well, that's probably absolutely true. And of course that that opens up a whole other can of worms, but I and and that involves the social ramifications. I mean, if for for instance one of the big arguments that's been made, the reason why the government may be covering up things in you know various various sundry places, dealing with what your guest at the top of your show talked about.
+Well, that's probably absolutely true. And of course that that opens up a whole other can of worms, but I and and that involves the social ramifications. I mean, if for for instance one of the big arguments that's been made, the reason why the government may be covering up things in, you know, various and sundry places, dealing with what your guest at the top of your show talked about.
 
 [01:22:53] Art Bell:  
 Yes,
@@ -1141,7 +1159,7 @@ All right, that's a good hook. The human mind coming up next with Elton Elliott.
 Hot talk, Talk 102.
 
 [01:24:51] Unknown Speaker 4:  
-Here's the Talk 102 forecast for Central Illinois. Clear and cooler tonight with a low near 50 degrees. Increasing cloudiness tomorrow and a high around 75. And Tuesday's outlook: occasional showers and thunderstorms likely with a high near 65 degrees. At seven seven twenty seven, it's 66 degrees. Keep listening. Dreamland continues on Talk 102.
+Here's the Talk 102 forecast for Central Illinois. Clear and cooler tonight with a low near 50 degrees. Increasing cloudiness tomorrow and a high around 75. And Tuesday's outlook: occasional showers and thunderstorms likely with a high near 65 degrees. At 7:27, it's 66 degrees. Keep listening. Dreamland continues on Talk 102.
 
 [01:26:09] Unknown Speaker 5 (recording):  
 If you enjoy Dreamland's weekly news segments by Linda Moulton Howe, which features updates about mysterious phenomena. Then you might want to know more about her books and documentaries. Linda Moulton Howe is an Emmy award-winning television producer, writer, and researcher of Earth mysteries linked to non-human intelligences. Her books and videos provide scientific data and firsthand eyewitnesses. Linda Moulton Howe's two books, "An Alien Harvest" and " Glimpses of Other Realities," are acclaimed for their quality, depth, photographs, and drawings. If you are interested in learning more about the mysterious animal mutilations, crop circles, UFO sightings, the human abduction syndrome, and government knowledge about these worldwide phenomena, you will enjoy these books and videos available directly from LMH Productions. You can dial one eight hundred seven zero seven ninety nine ninety three to order. That's 1-800-707-9993.
@@ -1246,7 +1264,7 @@ Absolutely.
 All right. Boy, this is just a mind-boggling technology and I'm sitting here almost wishing that it wasn't. Anyway, here we go. West of the Rockies, you're on the air with Elton Elliott. Good evening.
 
 [01:34:40] Caller 12:  
-Yeah, this reminds me of a couple things that in my past. One is be careful what you ask for. The second reminded me of King Midas and the Golden Touch when he hugged his daughter.
+Yeah, this reminds me of a couple things that in my past. One is be careful what you ask for. The second one reminded me of King Midas and the Golden Touch when he hugged his daughter.
 
 [01:34:50] Unknown Speaker 6:  
 Mm-hmm.
