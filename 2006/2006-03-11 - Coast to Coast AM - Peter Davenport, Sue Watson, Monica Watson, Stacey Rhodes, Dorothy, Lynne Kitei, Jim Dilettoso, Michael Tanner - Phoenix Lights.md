@@ -353,10 +353,10 @@ Yes, sir.
 You were talking about DVDs a couple of weeks ago. I think HD and that kind of thing.
 
 [00:32:56] Art Bell:  
-Oh.
+Oh, Blu-ray.
 
 [00:32:56] Caller 7 (Mark):  
-Blue. I tried to call you. How about this? I'm looking at a technician holding what appears to be a DVD in his hand. I can almost see through it. It looks butterscotch in color.
+And I tried to call you. How about this? I'm looking at a technician holding what appears to be a DVD in his hand. I can almost see through it. It looks butterscotch in color.
 
 [00:33:08] Art Bell:  
 Yeah.
@@ -506,7 +506,7 @@ Oh no, I'm I just oh.
 Wait a minute! I hear another one in the background. Oh no, you turned up your radio.
 
 [00:38:07] Caller 9 (Wade):  
-Oh, my radio's on. I gotta turn that down. There, they were helping me talk about things, and it's real nice to finally get a hold of you, sir. How are you, and I?
+Oh, my radio's on. I gotta turn that down. There, they were helping me talk about things, and it's real nice to finally get a hold of you, sir. How are you tonight?
 
 [00:38:19] Art Bell:  
 I'm fine. Turn your radio off.
