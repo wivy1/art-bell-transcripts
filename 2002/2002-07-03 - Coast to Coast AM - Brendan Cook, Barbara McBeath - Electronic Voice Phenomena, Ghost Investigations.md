@@ -1907,7 +1907,13 @@ You're in a, you know, come on, bunch of graves, and does it ever really freak y
 We're actually more scared of the living. We're afraid in some of the places that we go, which are quite run down and abandoned, that there might be a transient or somebody that might attack us.
 
 [01:57:03] Caller 10 (Greg):  
-Yeah. Okay. That makes sense. Yeah. So another question, and it kind of relates to what the previous caller was. I listened to Art on a 1932 Philco radio that I rebuilt. Oh, it's a beauty! I love this thing.
+Yeah.
+
+[01:57:04] Art Bell:  
+Okay.
+
+[01:57:06] Caller 10 (Greg):  
+That makes sense. Yeah. So another question, and it kind of relates to what the previous caller was. I listened to Art on a 1932 Philco radio that I rebuilt. Oh, it's a beauty! I love this thing.
 
 [01:57:20] Art Bell:  
 Good for you.
