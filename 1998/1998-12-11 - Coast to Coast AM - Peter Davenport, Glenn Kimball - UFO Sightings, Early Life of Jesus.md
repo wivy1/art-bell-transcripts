@@ -278,13 +278,13 @@ Oh, Kirkland. What did you see, please?
 [00:27:09] Unknown Speaker 3 (recording):  
 Well, turned into my street and gone through a stop sign, and my house is about five houses on the left. And I look up and I see this. At first, I thought it was an airplane, huge, and in between the two huge headlights, a big red light. It's the same size as the headlights.
 
-[00:27:30] Peter Davenport:  
+[00:27:30] Peter Davenport (recording):  
 Uh huh.
 
 [00:27:30] Unknown Speaker 3 (recording):  
 And all of a sudden, I realized that it wasn't moving.
 
-[00:27:34] Peter Davenport:  
+[00:27:34] Peter Davenport (recording):  
 Uh huh.
 
 [00:27:34] Unknown Speaker 3 (recording):  
@@ -296,7 +296,7 @@ Was there any sound?
 [00:28:14] Unknown Speaker 3 (recording):  
 No.
 
-[00:28:15] Peter Davenport:  
+[00:28:15] Peter Davenport (recording):  
 Okay.
 
 [00:28:16] Unknown Speaker 3 (recording):  
@@ -308,7 +308,7 @@ See it besides yourself? Do you know?
 [00:28:31] Unknown Speaker 3 (recording):  
 I was alone in the car, so I don't know.
 
-[00:28:34] Peter Davenport:  
+[00:28:34] Peter Davenport (recording):  
 Yeah.
 
 [00:28:34] Unknown Speaker 3 (recording):  
@@ -326,7 +326,7 @@ Uh huh. And how long did you witness it from start to finish, do you estimate?
 [00:28:44] Unknown Speaker 3 (recording):  
 Oh gosh, maybe oh half a minute, maybe.
 
-[00:28:49] Peter Davenport:  
+[00:28:49] Peter Davenport (recording):  
 Uh huh.
 
 [00:28:50] Unknown Speaker 3 (recording):  
@@ -404,13 +404,13 @@ Could you see anything between the three golden lights? Three golden lights and 
 [00:33:02] Unknown Speaker 4 (recording):  
 It was dark.
 
-[00:33:03] Peter Davenport:  
+[00:33:03] Peter Davenport (recording):  
 Yeah.
 
 [00:33:04] Unknown Speaker 4 (recording):  
 It was dark. I mean, you couldn't see -
 
-[00:33:05] Peter Davenport:  
+[00:33:05] Peter Davenport (recording):  
 Yeah.
 
 [00:33:06] Unknown Speaker 4 (recording):  
