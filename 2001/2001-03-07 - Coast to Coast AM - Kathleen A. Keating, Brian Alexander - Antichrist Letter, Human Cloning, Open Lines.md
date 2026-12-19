@@ -335,9 +335,12 @@ It's a lottery.
 Yes, it is. Anyway, you called for a reason.
 
 [00:33:04] Caller 4 (Dan):  
-Yeah, yes, I just discovered your show a few days ago. I've been glued to it ever since. It's starting to interfere with my work now. But it interferes with my sleep patterns.
+Yeah, yes, I just discovered your show a few days ago. I've been glued to it ever since. It's starting to interfere with my work now.
 
-[00:33:15] Art Bell:  
+[00:33:13] Art Bell:  
+But it interferes with my sleep patterns.
+
+[00:33:15] Caller 4 (Dan):  
 I can see that.
 
 [00:33:16] Caller 4 (Dan):  
