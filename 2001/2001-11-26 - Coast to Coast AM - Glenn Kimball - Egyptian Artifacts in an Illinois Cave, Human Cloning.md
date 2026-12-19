@@ -4,7 +4,7 @@
 **Guest:** Glenn Kimball  
 **Topics:** Egyptian Artifacts in an Illinois Cave, Human Cloning  
 
-[00:00:01] WLS Announcer:  
+[00:00:01] Tom Bubert:  
 Next news at 12:30, or when news happens. I'm Tom Bubert, News Talk 89 WLS, connected with your world. WLS.
 
 [00:00:34] Art Bell:  

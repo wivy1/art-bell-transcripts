@@ -4,7 +4,7 @@
 **Guest:** Edward A. Dames  
 **Topics:** Remote Viewing, Chandra Levy, False Prophet  
 
-[00:00:07] Station Announcer:  
+[00:00:07] Unknown Speaker 1 (recording):  
 KDWN, Las Vegas.
 
 [00:00:25] Art Bell:  

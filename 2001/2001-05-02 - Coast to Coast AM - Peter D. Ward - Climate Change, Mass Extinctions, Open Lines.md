@@ -1762,7 +1762,7 @@ Yep, I think as certainly we're seeing this ice disappearing rather rapidly, and
 [02:31:32] Art Bell:  
 Wow! All right, hold on, Professor. My, my, my, my, my. Where have we've been hearing about the Antarctic lately, haven't we? All kinds of strange things. That the NSA has had a presence down there for years. Son of a gun! What do you think they're doing?
 
-[02:33:21] Network Announcer (recording):  
+[02:33:21] Ross Mitchell (recording):  
 Wanna take a ride? … on the Premiere Radio Networks.
 
 [02:33:58] Art Bell:  

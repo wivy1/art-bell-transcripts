@@ -2584,7 +2584,7 @@ Yeah.
 [03:00:54] Caller 17:  
 He said shortly after failing college, he still had the business look, clean-cut look, and he got a preference of practice through his niece.
 
-[03:01:09] Network Announcer (recording):  
+[03:01:09] Ross Mitchell (recording):  
 West of the Rockies, call toll-free 1-800-618-8255.
 
 [03:01:15] Caller 17:  

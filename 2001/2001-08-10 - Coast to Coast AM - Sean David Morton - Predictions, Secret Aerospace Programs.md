@@ -4,7 +4,7 @@
 **Guest:** Sean David Morton  
 **Topics:** Predictions, Secret Aerospace Programs  
 
-[00:00:02] Station Announcer:  
+[00:00:02] Unknown Speaker 1 (recording):  
 KDWN Las Vegas.
 
 [00:00:17] Art Bell:  

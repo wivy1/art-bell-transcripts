@@ -4,7 +4,7 @@
 **Guest:** Richard Glen Boire  
 **Topics:** Cognitive Liberty, Drug Prohibition  
 
-[00:00:00] Coast to Coast AM opening announcement (recording):  
+[00:00:00] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:00:04] Art Bell:  

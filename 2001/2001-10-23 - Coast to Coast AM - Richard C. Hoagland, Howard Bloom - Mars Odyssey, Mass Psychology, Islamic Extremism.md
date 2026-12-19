@@ -310,7 +310,7 @@ Do not know. With Goldin gone, it could be a new day, as I said a while ago, and
 [00:23:15] Art Bell:  
 All right, stay right there. Remain optimistic through the break, and we will continue. From the High Desert, I'm Art Bell. This is Coast to Coast AM.
 
-[00:23:44] KCMO Announcer:  
+[00:23:44] Brian Kaplan:  
 Your forecast for this afternoon: a mix of sun and clouds, high of 59, and for Wednesday night, clear, low of 35. Right now, it's 65 degrees right here at the studios of Talk Radio 710 KCMO. I'm Brian Kaplan. Kansas City talks with Hickman and Doyle coming up this morning at five on Talk Radio 710 KCMO.
 
 [00:24:44] Ross Mitchell:  

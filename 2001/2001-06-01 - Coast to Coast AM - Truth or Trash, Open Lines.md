@@ -3807,7 +3807,7 @@ In my own mind, I am positively sure that this happened. And of course, everybod
 [02:30:01] Art Bell:  
 I believe you, and I'll tell you why I believe you. My my cat. I had a cat named Yaesu. Named him after a radio company. Actually, you know, I'm a ham. Yaesu was the king of cats. I mean, Yaesu was a black cat, and he was a monster—probably 22 plus pounds—and he was shot. And boy, if anything could bring you to kill another human being, anyway, he was shot, and I had no idea who shot him. He made his way home, and I held him, and he purred and died in my arms, just like that. And that's something I'll never forget. And if it's happened to you, you'll never forget it. He just, you know, he was comfortable. I guess he knew he was dying, and he just passed away in my arms. Oh, cry and cry. Anyway, Yaesu, I felt, I knew that Yaesu was present with me on a number of occasions after that. There was no question about it. I knew it. Was I manufacturing that in my mind? No, I don't think so, because it came at times that I wasn't concentrating, I wasn't thinking, I wasn't meditating. It just happened, and that's a true story. I'm Art Bell, and this is Coast to Coast … to Coast to Coast AM.
 
-[02:33:16] Announcer (recording):  
+[02:33:16] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:33:20] Art Bell:  
