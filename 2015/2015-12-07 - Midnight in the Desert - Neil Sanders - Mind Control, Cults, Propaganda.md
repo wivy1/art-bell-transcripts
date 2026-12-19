@@ -424,10 +424,16 @@ No, no, no. What I mean is, you'll have a bit of a blowout, like when something 
 I'm sure there were long lines, if that's what you're asking. Long lines.
 
 [00:43:28] Neil Sanders:  
-I beg pardon?
+I beg your pardon?
 
 [00:43:29] Art Bell:  
-Long lines. You know what I mean. Long lines. Well, it's in front of the pot shops in Colorado.
+Long lines.
+
+[00:43:31] Neil Sanders:  
+What do you mean, long lines?
+
+[00:43:33] Art Bell:  
+You know what I mean. Long lines. Well, it's in front of the pot shops in Colorado.
 
 [00:43:35] Neil Sanders:  
 Oh yeah, yeah, absolutely, yeah, yeah. That's what I mean. So yes, of course you're going to get you're going to see some sort of chaotic scenario, but that I don't know is that justifies despotism.
@@ -1451,4 +1457,4 @@ All right, buddy. It's been a pleasure, and we'll do it again.
 It's been an absolute pleasure for me too. Thank you very much.
 
 [02:25:31] Art Bell:  
-Thank you very much. Good night, Neil Sanders, all the way from Great Britain. Thank you all for participating, and we will be back tomorrow night with another guest, not yet announced. You're listening to Midnight in the Desert. I'm Art Bell.
+Thank you very much. Good night. Neil Sanders, all the way from Great Britain. Thank you all for participating, and we will be back tomorrow night with another guest, not yet announced. You're listening to Midnight in the Desert. I'm Art Bell.
