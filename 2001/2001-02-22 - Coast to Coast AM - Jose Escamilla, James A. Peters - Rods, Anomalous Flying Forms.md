@@ -2210,7 +2210,13 @@ Yeah, peripheral. So.
 All right. Well, I'm going to hope that some of the people that we're going to bring on the phones here to ask questions have seen some of these stills and the video tonight on the website. I'm going to just hope that so that we can get comments from people who have just sort of run into this tonight, and I want to get their impression. So let's go to the phones. Okay. First-time caller line. You're on the air with the Rod Guys.
 
 [02:21:43] Caller 6:  
-Hi, Rod Guys. How are you? Great. Hi. Hey, I heard you mention these rods, and you said you had these ancient paintings and these caves in Argentina, I believe it was. The rock paintings, rock carvings,
+Hi, Rod Guys. How are you?
+
+[02:21:45] Jose Escamilla:  
+Great.
+
+[02:21:46] Caller 6:  
+Hi. Hey, I heard you mention these rods, and you said you had these ancient paintings and these caves in Argentina, I believe it was. The rock paintings, rock carvings,
 
 [02:21:55] James A. Peters:  
 They were petroglyphs.
