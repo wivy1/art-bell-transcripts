@@ -1654,31 +1654,31 @@ Well, well, I'm a member myself, so.
 [01:33:53] Art Bell:  
 Oh, all right. I don't think we're allowed to love each other. All right, all right, brother. All right, brother. I gotta go. Okay. See you later. That was metaphoric, you twit. First time caller line. You're on the air. Hello.
 
-[01:34:07] Caller 27:  
+[01:34:07] Caller 27 (Carl):  
 Yeah. Hi. Or how you doing?
 
 [01:34:08] Art Bell:  
 I'm okay.
 
-[01:34:10] Caller 27:  
+[01:34:10] Caller 27 (Carl):  
 Yeah. This is Carl. I'm calling from Kodiak, Alaska.
 
 [01:34:13] Art Bell:  
 Oh, Kodiak Island, Alaska. All right. Well, welcome.
 
-[01:34:18] Caller 27:  
+[01:34:18] Caller 27 (Carl):  
 Yeah. Oh, thanks. I just wanted to say, you know, you can see that comet. It wasn't snowing tonight, but last Friday night I was out, and it was pretty clear. And boy, just really stuck out like a sore thumb.
 
 [01:34:29] Art Bell:  
 What I have heard is that in Alaska, you can see it at that latitude, traversing nearly the entire sky at night. Is that right?
 
-[01:34:39] Caller 27:  
+[01:34:39] Caller 27 (Carl):  
 Oh yeah, that's true. Yeah, real low on the horizon, but you can see it going the whole way across. So, that's real nice. What I wanted to say, heard a comment a little while ago about what our the nation's what what's our goals, what's our national agenda, and there was a Richard Nixon in his last book, Beyond Peace. He kind of talked about that. You know, we've fought all the wars, are to fight now. We've established peace now. What's our mission beyond peace? And he kind of alluded the fact that we need to work on our nation within and make it a shining example to the rest of the world.
 
 [01:35:19] Art Bell:  
 Well, I'm not sure we're done with wars. As a matter of fact, that's what we need-is another good war. Who do you think it would be reasonable to go to declare war against?
 
-[01:35:31] Caller 27:  
+[01:35:31] Caller 27 (Carl):  
 Well, I mean, let's come up with a good thing, but you know, probably the hottest area in the world, by no least, with you know, Israel and Palestine and all that. So
 
 [01:35:41] Art Bell:  
