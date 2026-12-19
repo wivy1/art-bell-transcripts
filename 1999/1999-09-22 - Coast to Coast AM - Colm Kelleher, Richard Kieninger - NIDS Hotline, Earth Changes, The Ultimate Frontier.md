@@ -2035,7 +2035,7 @@ It would be great, but you know that's the way.
 Possible?
 
 [02:50:09] Art Bell:  
-Well, that's the way CNN began. Remember, in the beginning, CNN was really different. But as the years went by, CNN began to get closer to ABC and CBS and NBC, until, well, recently, it's pretty hard to tell the difference between them. So I, you know, things always start out well. Listen, I got a rock on here.
+Well, that's the way CNN began. Remember, in the beginning, CNN was really different. But as the years went by, CNN began to get closer to ABC and CBS and NBC, until, well, recently, it's pretty hard to tell the difference between them. So I, you know, things always start out well. Listen, I got to rock on here.
 
 [02:50:30] Caller 14 (Deb):  
 Understood and God bless you.
@@ -2044,7 +2044,7 @@ Understood and God bless you.
 Well, thank you for the call.
 
 [02:50:33] Caller 14 (Deb):  
-Thank.
+Thank you.
 
 [02:50:34] Art Bell:  
 Take care. Good idea, actually.
@@ -2377,16 +2377,16 @@ That's all right. I'm glad things are doing well, and I'm back in Phoenix. Actua
 Well, I imagine he's sort of shaking his head, yes. Right now, about now.
 
 [03:07:27] Caller 21 (Steve):  
-Because I'm on the internet now, so I'm really having fun. I haven't got streaming video or audio because they've got WebTV,
+Because I'm on the internet now, so I'm really having fun. I haven't got streaming video or audio because I've got WebTV,
 
 [03:07:37] Art Bell:  
 Right?
 
 [03:07:37] Caller 21 (Steve):  
-But we're waiting for it. They're going to be giving it to us, so I can get all.
+But we're waiting for it. They're going to be giving it to us, so I can get all that.
 
 [03:07:40] Art Bell:  
-That's what I've heard. Yeah, those modifications are coming to WebTVs.
+That's what I've heard. Yeah, those modifications are coming to WebTV soon.
 
 [03:07:44] Caller 21 (Steve):  
 Yes, sure they are. Well, I just wanted to call and say hi. I'm still listening and keep up the good work, Art.

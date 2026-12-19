@@ -1894,43 +1894,43 @@ Well, you know, I mean, you know, I figure, you know, if he can, you know, cause
 [02:16:40] Art Bell:  
 All right, thank you very much. Richard thus far has not made that claim, and if he's here on Earth, he might be on Mars as well, but well said. I don't see anything burning up in here yet. So, east of the Rockies, you're on the air. Hello.
 
-[02:17:04] Caller 20:  
+[02:17:04] Caller 20 (321):  
 Hey, Art. This is 321 in Peoria, going north. 321. Yeah, it's good enough for you, right?
 
 [02:17:11] Art Bell:  
 Kind of an unusual handle.
 
-[02:17:12] Caller 20:  
+[02:17:12] Caller 20 (321):  
 Yeah. Okay. Three things. Let me get them all in, please.
 
 [02:17:15] Art Bell:  
 Three, huh?
 
-[02:17:16] Caller 20:  
+[02:17:16] Caller 20 (321):  
 Yeah. All right. First of all, Jesus did not have a political philosophy. You know anything?
 
 [02:17:21] Art Bell:  
 Well, I know, but we're imagining if he were here today, what it would be by contemporary standards.
 
-[02:17:26] Caller 20:  
+[02:17:26] Caller 20 (321):  
 I think he'd know the right way, which would be libertarianism. So, you know, that's my vote. All right. All right. After that, Blavatsky and the Theosophical Society.
 
 [02:17:37] Art Bell:  
 Yes.
 
-[02:17:37] Caller 20:  
+[02:17:37] Caller 20 (321):  
 You need to research that, and then from there, I'd actually go on to Aleister Crowley and Thelema. Okay, the third thing, I forgot.
 
 [02:17:50] Art Bell:  
 Well, that's because that's what happens when you snap your fingers.
 
-[02:17:56] Caller 20:  
+[02:17:56] Caller 20 (321):  
 Yeah.
 
 [02:17:56] Art Bell:  
 You forget.
 
-[02:17:57] Caller 20:  
+[02:17:57] Caller 20 (321):  
 All right. Well, I'll catch you next time.
 
 [02:17:59] Art Bell:  
