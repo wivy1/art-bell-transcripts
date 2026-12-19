@@ -65,7 +65,7 @@ We'll see in a moment.
 There's no light in this room.
 
 [00:25:29] David (radio drama recording):  
-Stay right here, Elaine. Where's the light?
+You wait here, Elaine. Where's the light?
 
 [00:25:32] Elaine (radio drama recording):  
 Over to your left. David, what's wrong? Why didn't you leave the light on?
@@ -104,7 +104,7 @@ You see, Elaine, nothing's wrong, nothing at all.
 Are you satisfied that there's no one else here but us?
 
 [00:26:54] Elaine (radio drama recording):  
-Yes. Oh, I'm sorry. I just thought that I leave the overhead lights on.
+Yes. Oh, I'm sorry. I just thought that I- Leave the overhead lights on!
 
 [00:26:58] David (radio drama recording):  
 I'm sorry. I thought.
