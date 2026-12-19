@@ -1262,7 +1262,7 @@ Excuse me.
 Do you believe Lori in heaven or do you believe in hell? And by the way, can I quickly?
 
 [01:24:10] Lori Toye:  
-I believe—
+I believe in creating our own reality.
 
 [01:24:11] Art Bell:  
 No, wait a minute, sir. Take the answer to your question, please. Okay. All right. What is it, Lori?

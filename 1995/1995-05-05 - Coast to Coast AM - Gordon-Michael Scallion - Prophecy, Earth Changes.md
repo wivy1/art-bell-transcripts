@@ -104,7 +104,7 @@ I should also say there was no pain. I had absolutely no no pain, no pain or no 
 So obviously, the people there would have thought this guy's having a stroke, probably, or a heart attack, possibly, or something. And so, I mean, what happened? You stood there on the podium and you couldn't make a sound. And what happened?
 
 [00:06:23] Gordon-Michael Scallion:  
-The person I was making the presentation to couldn't deal with it. He had recently gone through a problem in his family with a stroke. Relative had a stroke, and that relative was exhibiting some of the same symptoms. So he immediately said, "You know, let me call, let me call the hospital, let me call the ambulance." You know, and sure, I was making him more nervous because I was, I was going into some kind of a mental shock, not a physical one. I just couldn't understand it.
+The person I was making the presentation to couldn't deal with it. He had recently gone through a problem in his family with a stroke. Relative had a stroke, and that relative was exhibiting some of the same symptoms. So he immediately said, "You know, let me call, let me call the hospital, let me call the ambulance." You know, and sure, I was making him more nervous because I was, I was going into some kind of a mental shock, not necessarily a physical one. I just couldn't understand it.
 
 So, it got to the point after like a few minutes where he did pick up the phone and he called. He made a call to the emergency rescue, and I told him, you know, I ended up writing a note back and just try to calm him down. And anyways, I ended up at the at the hospital.
 

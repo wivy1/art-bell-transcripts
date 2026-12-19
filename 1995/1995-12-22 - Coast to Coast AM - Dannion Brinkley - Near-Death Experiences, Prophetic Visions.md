@@ -847,7 +847,13 @@ All right, all right. Well, we'll all have to find out then.
 Melanie does that. I don't. All right. You know, I want to. I'm going there because of a group of people who are really interested in uplifting consciousness. I think that Las Vegas is a place that has a really high spiritual group of people in it. But when I was there, I went there for a show, and I never looked at it from any other point except to go in and do what I was doing and leave. But I went talking about the near death experience, and I realized that a lot of people who go to Las Vegas, the closest they get to spirituality is Lady Luck, and I lived through part of that in the early days, which is like *At Peace in the Light*, but in the early days, how I would use the perceptive capability that I gained out of this to do things like that, like I would be able to call blackjack, and I would bet on horses. I could deal with things that was alive, that were alive, or I couldn't do roulette or numbers, but I could do living things. I could tell win or what was going to win, or call bowling games and pins and what would be left, and people would bet on it.
 
 [01:39:26] Art Bell:  
-All right, look, I'm going to make you do it. Your two books, Saved by the Light, and your new book, At Peace in the Light. These I take it. What are they? By their book, Harper Collins. Harper Collins. Hardcover. Yeah. Well, I've got the hardback version of the new book. At any rate, they are available widely. people can go get them in just about any bookstore, right?
+All right, look, I'm going to make you do it. Your two books, Saved by the Light, and your new book, At Peace in the Light. These I take it. What are they? By their book, HarperCollins?
+
+[01:39:37] Dannion Brinkley:  
+HarperCollins. Hardcover.
+
+[01:39:39] Art Bell:  
+Yeah. Well, I've got the hardback version of the new book. At any rate, they are available widely. people can go get them in just about any bookstore, right?
 
 [01:39:48] Dannion Brinkley:  
 Yeah. Yep.
@@ -859,7 +865,10 @@ All right. That's good. That's good.
 Thank you very much, Art. Thank everybody for listening. Thanks for going and buying my book.
 
 [01:39:57] Art Bell:  
-All right, west of the Rockies, you're on the air with Dannion Brinkley. Hello.
+All right, west of the Rockies, you're on the air with Dannion Brinkley.
+
+[01:40:00] Dannion Brinkley:  
+Hello.
 
 [01:40:01] Caller 3 (Barbara):  
 Hi, Art. This is Barbara in Oregon.

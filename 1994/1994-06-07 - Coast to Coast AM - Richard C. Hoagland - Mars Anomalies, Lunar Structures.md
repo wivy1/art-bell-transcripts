@@ -1073,7 +1073,7 @@ ABC, CBS?
 Yes, yes, yes.
 
 [01:01:00] Art Bell:  
-So forth. Have you spoken to?
+So forth. Have you spoken to anybody?
 
 [01:01:04] Richard C. Hoagland:  
 Remember, the moon is not going away.
@@ -1391,7 +1391,7 @@ Oh my gosh!
 And we are seeing fragments suspended in midair on the photographs.
 
 [01:17:39] Art Bell:  
-Fragments suspended.
+Fragments suspended in air.
 
 [01:17:41] Richard C. Hoagland:  
 Geometric fragments of glass reflecting in the sun, with shadows and 3D structure and the associated rebar, the matrix, the dark, probably titanium iron matrix that held them together. The kind of have you ever seen close up photos of the Biosphere 2 in Arizona.
