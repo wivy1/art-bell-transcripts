@@ -715,7 +715,7 @@ He looked me straight in the eye, and he said, "How did you find that out?"
 Oh, you're kidding!
 
 [01:18:56] Caller 11:  
-No, you're kidding! No, I am not kidding.
+No, you're kidding! No, I am not kidding. I'm a little nervous.
 
 [01:18:59] Art Bell:  
 What kind of minister? What kind of minister?

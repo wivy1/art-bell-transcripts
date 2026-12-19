@@ -2851,7 +2851,7 @@ Yeah, it was like a ghost cat. It sounds crazy, but
 No, not crazy. Look, cats. Anybody who owns one, a cat or a dog, knows that they have individual personalities, and probably every bit as liable to come back as a ghost as a human.
 
 [03:06:48] Caller 28 (Mike):  
-Yes. Have one more quick story.
+Yes. Can I have one more quick story?
 
 [03:06:50] Art Bell:  
 Sure.

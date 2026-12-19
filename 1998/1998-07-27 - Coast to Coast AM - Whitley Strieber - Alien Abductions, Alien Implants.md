@@ -2982,7 +2982,13 @@ Yeah, but we're moving into the age of Aquarius, which is like openness, eccentr
 Well, I guess we'll have to see.
 
 [03:25:24] Caller 23 (Wayne):  
-Yeah, but the age of moving to the age of Aquarius, it's the polar opposite of the age of Leo, and then the age of Leo is supposed to be the age of the Atlantean age. Yeah.
+Yeah, but the age of moving to the age of Aquarius, it's the polar opposite of the age of Leo.
+
+[03:25:33] Whitley Strieber:  
+Yes, it is.
+
+[03:25:34] Caller 23 (Wayne):  
+And then the age of Leo is supposed to be the age of the Atlantean age. Yeah.
 
 [03:25:40] Whitley Strieber:  
 It was the age in which the age of Leo is the time when there was a period of tremendous chaos on the Earth. Yeah. There was. I mean, this is a geologic fact. It's not really in dispute that there were extinctions of large creatures all over the planet. This is when the mastodons and so forth and mammoths all disappeared, and people like Graham Hancock and Rand and Rose Flem-Ath, who wrote the book When the Sky Fell, believe that the crust of the Earth actually shifted on the subsurface and drew areas of the planet that had been temperate up under the cold air of the Arctic and Antarctic, and thrust other areas that had been cold into warmer climates, causing all of the ice to melt, which caused all of the floods that we have these distant racial memories of in the stories of Noah and the

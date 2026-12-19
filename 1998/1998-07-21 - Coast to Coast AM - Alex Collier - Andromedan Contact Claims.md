@@ -679,7 +679,7 @@ Yes, sir.
 So that's classic missing time.
 
 [00:57:48] Alex Collier:  
-Sir, it is.
+Yes, sir, it is.
 
 [00:57:48] Art Bell:  
 Now you said that in no way is this an abduction, but that sounds like an abduction. In other words, you were not exactly a volunteer at that point.
@@ -985,7 +985,7 @@ Last one I.
 So they didn't bring you up right, actually through your life into the moment.
 
 [01:21:56] Alex Collier:  
-That's why they didn't.
+No, sir, they didn't.
 
 [01:21:58] Art Bell:  
 How many? Do you have any idea roughly how many years were spanned in showing you all of this? What happened to your soul during this whole time?
