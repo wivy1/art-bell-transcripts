@@ -134,7 +134,7 @@ Won't that be good?
 Yeah, that's tremendous.
 
 [00:11:28] Kraig Kitchin:  
-That one of the great things that we've discovered in the last several months with your schedule and working around it is that there are some very very fascinating hosts that bring a different perspective. And if we can bring that on Saturday with one individual and on Sunday with another individual, the idea that there might be seven nights of exploration on topics. I mean, just even listening to you on Friday night talk about another glacier coming off of the Ross Shelf,
+That one of the great things that we've discovered in the last several months with your schedule and working around it is that there are some very very fascinating hosts that bring a different perspective. And if we can bring that on Saturday with one individual and on Sunday with another individual, the idea that there might be seven nights of exploration on the topics. I mean, just even listening to you on Friday night talk about another glacier coming off of the Ross Shelf,
 
 [00:11:56] Art Bell:  
 Unbelievable. Yes.
@@ -254,7 +254,7 @@ Absolutely.
 And Laura, a big phenomena in America.
 
 [00:20:29] Kraig Kitchin:  
-Absolutely. Known probably as the host of the fastest growing radio program in the history of the radio industry by the virtue of her listeners and rapid ascent. What people don't know is that she worked for more than twenty years in local radio in Los Angeles to hone her craft and the day that she went national, Art, is probably the day that she developed a mentality of being very resolute about her thoughts and opinions so that she could go on and take the next call without taking the next couple minutes to think back. Did I just give the right advice or the wrong advice?
+Absolutely. Known probably as the host of the fastest growing radio program in the history of the radio industry by the virtue of her listeners and rapid ascent. What people don't know is that she worked for more than twenty years in local radio in Los Angeles to hone her craft and the day that she went national, Art, is probably the day that she developed a mentality of being very resolute about her thoughts and opinions so that she could go on and take the next call without taking the next couple of minutes to think back. Did I just give the right advice or the wrong advice?
 
 [00:21:09] Art Bell:  
 A lot of people, I think, Kraig, suspect that or think that when they first hear people nationally, that is where they began. But of course, that couldn't be further from the truth. Rush was in Sacramento radio and a lot of other radio long before he became national. Laura was. I spent about twenty plus twenty years in radio before I began to be syndicated. So, it you know, a lot of people just they think it began with the first day of syndication when it came on their radio station.
@@ -1286,7 +1286,7 @@ The two were connected then.
 Right.
 
 [01:38:38] Brad Steiger:  
-Yeah, and again, we know that angelic beings are with us. They may assume the appearance of a loved one to be reassuring or for you to identify. Can be not be dogmatic, but generally speaking, as we understand it, angels are a creation apart from us, and we don't become angels when we die. But we can assume the role of a guide for a temporary time, or our image can be used by angelic beings to facilitate communication with those who are left behind.
+Yeah, and again, we know that angelic beings are with us. They may assume the appearance of a loved one to be reassuring or for you to identify. One cannot be dogmatic, but generally speaking, as we understand it, angels are a creation apart from us, and we don't become angels when we die. But we can assume the role of a guide for a temporary time, or our image can be used by angelic beings to facilitate communication with those who are left behind.
 
 [01:39:28] Art Bell:  
 So her action in getting rid of the music boxes may have been premature or inappropriate,
@@ -1328,7 +1328,7 @@ And because this is a subject that some friends and I have kicked around for sev
 Okay,
 
 [01:40:32] Caller 6:  
-And I'd like to present a little speculation to you and hear your take on it.
+And I'd like to present a little speculation to you and let you hear your take on it.
 
 [01:40:39] Brad Steiger:  
 Please do.
@@ -1343,7 +1343,7 @@ Right.
 But if you have an accident with someone, and you get out and you talk and you exchange and you have an interchange with them with some emotional context, then that person is differentiated from the other the mass of people. Okay. It is not therefore necessary that although we count six billion people on the face of the earth today, it is not really necessary that all six billion of those people be actually soul beings such as you and I. Let's say that if you and I are having an exchange, let's say you came to my house and we sat down over drinks and we discussed something and laughed and joked about it, we would know that you and I are both soul beings because we're having an exchange. However, if you go to the Department of Motor Vehicles and have your license renewed, the person behind that counter may be pleasant, but they might as well be a well-programmed automaton because there's no soul-level exchange taking place. And as a result, it's perhaps possible that there really aren't any more than perhaps as little as maybe tens of thousands of real souls on the face of the earth, and the rest of this is all here for our edification.
 
 [01:42:50] Art Bell:  
-I am sure that some DMV people I've encountered seem somewhat soulless, but I think that's going a little far.
+I am sure that some DMV people I've encountered have seemed somewhat soulless, but I think that's going a little far.
 
 [01:42:56] Caller 6:  
 Well, it's just a speculation. Well, no, it's not. It's not necessary for there to be six billion souls. So, and when he talked about-
@@ -1643,7 +1643,7 @@ And so she told me the story, but she didn't want to come on the air to tell you
 You're her proxy then.
 
 [01:55:59] Caller 8:  
-Yeah. She was in high school, and she was rehearsing for. Well, first off, she was in Carlisle, Pennsylvania, and her grandfather was in Pittsburgh, Pennsylvania, and it was a few months after he had died, she was practicing for a play they were doing. The play was Godspell, and it was being performed at a church. Anyway, she saw her grandfather on three separate occasions: twice during rehearsals, and then the third time for the actual show. Her grandfather had said before he had died that he was looking forward to coming and seeing her perform the you know be in this show because he they had known you know months ahead that that they were going to be putting on this show. Anyway, the first time she saw him, I'm not exactly sure where she saw him at, but it was in the church, and they exchanged words. And basically, all she told me was that the words that he gave her was that he couldn't stay very long, and this was going to be a short visit. And then they, oh, and each time that she saw him, he was accompanied by someone else.
+Yeah. She was in high school, and she was rehearsing for. Well, first off, she was in Carlisle, Pennsylvania, and her grandfather was in Pittsburgh, Pennsylvania, and it was a few months after he had died, she was practicing for a play they were doing. The play was Godspell, and it was being performed at a church. Anyway, she saw her grandfather on three separate occasions: twice during rehearsals, and then the third time for the actual show. Now, her grandfather had said before he had died that he was looking forward to coming and seeing her perform the you know be in this show because he they had known you know months ahead that that they were going to be putting on this show. Anyway, the first time she saw him, I'm not exactly sure where she saw him at, but it was in the church, and they exchanged words. And basically, all she told me was that the words that he gave her was that he couldn't stay very long, and this was going to be a short visit. And then they, oh, and each time that she saw him, he was accompanied by someone else.
 
 [01:57:16] Brad Steiger:  
 That she knew.
@@ -1808,7 +1808,7 @@ Brad Steiger, with this author of Shadow World, available on `amazon.com` and so
 Thank you.
 
 [02:08:49] Art Bell:  
-Doing something a little different tonight, letting you tell Brad stories. It's kind of the other way around, and just getting comment from Brad. It is different.
+Doing something a little different tonight, letting you tell Brad stories. It's kind of the other way around, and just getting a comment from Brad. It is different.
 
 [02:08:57] Brad Steiger:  
 I was reminded when the lady from Canada was saying about the mean ghost that played tricks on people,
@@ -1847,7 +1847,7 @@ This is Glenn, and I'm calling from Austin, Texas, on KJFK 98.9 FM.
 That's the one.
 
 [02:10:23] Caller 10 (Glenn):  
-That's it. I just wanted to say I read somewhere about these streetlights that they some cities will put them to where they go off occasionally individually, and it saves like so many thousands of dollars. But anyway, I thought I'd throw that in. And also wanted to ask Art that song, "The Ghost and the Wishing Well."
+That's it. I just wanted to say I read somewhere about these streetlights that they some cities will put them to where they go off occasionally individually, and it saves like so many thousands of dollars. But anyway, I thought I'd throw that in. And I also wanted to ask Art that song, "The Ghost and the Wishing Well."
 
 [02:10:43] Art Bell:  
 Yes.
@@ -1994,7 +1994,7 @@ So anyway, I had an experience several years ago. It was in '94, and I don't kno
 Right.
 
 [02:23:25] Caller 12 (Jennifer):  
-And we went into the house. His house is actually, when you enter the house, this is in Chicago. His house was his apartment. When you enter the house, you walk straight into the kitchen, and then from the kitchen, you're straight into the little one-bedroom part of the-not one-bedroom, but studio part of the apartment. But it was very long, and there was one window by his where his couch was and the chair. I think it was just maybe two chairs. Then the wall goes with no windows all the way to the other end. I mean, it must be about seven feet and then at the very end of that, there was that's where his bed was. There was no window. There was only one window in the entire apartment.
+And we went into the house. His house is actually, when you enter the house, this is in Chicago. His house was his apartment. When you enter the house, you walk straight into the kitchen, and then from the kitchen, you're straight into the little one-bedroom part of the-not one-bedroom, but studio part of the apartment. But it was very long, and there was one window by his where his couch was and the chair. I think it was just maybe two chairs. Then the wall goes with no windows all the way to the other end. I mean, it must be about seven feet and then at the very end of that, there was that's where his bed was, but there was no window. There was only one window in the entire apartment.
 
 [02:24:07] Art Bell:  
 Okay, we don't have a lot of time now.
@@ -2006,7 +2006,7 @@ Yeah, excuse me. Okay, so anyway, we were having sex at one point, and I was on 
 Oh, my God!
 
 [02:24:43] Caller 12 (Jennifer):  
-Yeah, and I looked all the way around me, and it was doing the same thing. But I couldn't; it didn't hurt. And so, he was flipped out. He didn't say a word, but he was like, he couldn't really catch his breath. And then he just told me, "I think we better stop." But all I know is, I sat there for a minute. I thought about it, and I was like, it didn't hurt. I didn't feel anything.
+Yeah, and I looked all the way around me, and it was doing the same thing. But I couldn't; it didn't hurt. And so, he was flipped out. He didn't say a word, but he was like, he couldn't really catch his breath. And then he just told me, "I think we better stop." But all I know is, I sat there for a minute and I thought about it, and I was like, it didn't hurt. I didn't feel anything.
 
 [02:25:02] Art Bell:  
 How old were you?
@@ -2582,7 +2582,7 @@ Yeah, yeah, really, I know, in a joking kind of way, so we went over there and w
 Yeah.
 
 [03:00:15] Caller 19 (Robert):  
-And I said, "No, no, not really. This is my first time here." And she says, "Oh, she goes, what? What did you put on?" And I told her some of the groups I put on. She goes, "Oh, I like those groups." And we started just talking there, you know, at the jukebox. And my friend, I look over at my friend; he's like laughing at me, like, "Yeah, you know, there he goes."
+And I said, "No, no, not really. This is my first time here." And she says, "Oh, she goes, what? What did you put on?" And I told her some of the groups I put on. She goes, "Oh, I like those groups." And we started just talking there, you know, at the jukebox. And my friend, I look over at my friend, and he's like laughing at me, like, "Yeah, you know, there he goes."
 
 [03:00:33] Art Bell:  
 She didn't say anything like, "Come a little closer. You're so strong. The night is."

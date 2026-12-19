@@ -144,7 +144,7 @@ Well, it's the ultimate, and and when the DoD, for instance, you know, gets in b
 That's right.
 
 [00:10:53] Richard C. Hoagland:  
-So this is de rigueur. This is par for the course. Nothing of this yet would be unusual, except for De Palma's wiggling out at the last minute, which really doesn't make any sense. Because if you've got your reputation on the line, and you know, doing a campaign for a film was a little bit like doing a campaign for president.
+So this is de rigueur. This is par for the course. Nothing of this yet would be unusual, except for De Palma's wigging out at the last minute, which really doesn't make any sense. Because if you've got your reputation on the line, and you know, doing a campaign for a film was a little bit like doing a campaign for president.
 
 [00:11:13] Art Bell:  
 $120 million is on the line.
@@ -171,7 +171,7 @@ Oh yeah, I mean I'm sure we're putting dollars in the box office already. I'm su
 Well, I emphatically want to urge people to on Friday and across the weekend go see this film because it turns out that this is like a magical mystery tour of the monuments of Mars, and what we're going to probably think of between you and me is some kind of prize for the person who calls in, you know, in the next few days, having seen the film and spots all of the hyperdimensional Cydonia monuments of Mars, Enterprise, Hoagland, clinky-dinkies. All right, and I'm apparently buried in this.
 
 [00:12:28] Art Bell:  
-There's going to be a ton of that. I mean, that will be a contest. But here comes the clincher, folks. This is the clincher. Now, I've seen the trailer that's running for Mission to Mars, and in the trailer that I have seen, they show a face, and the face could be more said to be more closely resembling an alien gray than the face that is we all know, at Cydonia.
+There's going to be a ton of that. I mean, that will be a contest. But here comes the clincher, folks. This is a clincher. Now, I've seen the trailer that's running for Mission to Mars, and in the trailer that I have seen, they show a face, and the face could be more said to be more closely resembling an alien gray than the face that is we all know, at Cydonia.
 
 [00:12:53] Richard C. Hoagland:  
 Yeah, this was first revealed during the Super Bowl, during halftime, and it looks like a kind of a stylized alien gray. Yeah. We have it up on our website. You can link to it through Art Bell's site.
@@ -298,7 +298,7 @@ Well, good morning, everybody. Richard C. Hoagland is here. We're talking about 
 All right, now let's think about this. If this trailer is as stated, what might this mean to me? It might mean the following: Touchstone slash Disney is screwing with us all for promotional purposes, and myself and Richard, in particular. It could mean that. It could mean Mr. De Palma is screwing with NASA, which of course would mean that he would have burned his bridges forever with NASA, something you wouldn't think he would do. And that's all I can think it would mean. I mean, either there's some giant promotional brouhaha doing with this second trailer, and it's really aimed at stirring up controversy, which it sure is doing, or and and and ticking off Richard myself, or De Palma has ticked off, really ticked off NASA, and I've not heard any comment from NASA yet, but you just know if it's a real face at Cydonia, either in the trailer or the movie, they're going to be really really pissed. What what have I missed here, Richard?
 
 [00:22:19] Richard C. Hoagland:  
-Even more so because remember that line in the film says it sets up the conspiracy for 25 years. The government absolutely has kept you in the dark, and then it says on March 10th the conspiracy will be exposed.
+Even more so because remember, the line in the film says it sets up the conspiracy for 25 years. The government absolutely has kept you in the dark, and then it says on March 10th the conspiracy will be exposed.
 
 [00:22:31] Art Bell:  
 Yeah, huh?
@@ -460,7 +460,7 @@ On the train.
 Yeah.
 
 [00:27:41] Richard C. Hoagland:  
-And you know we're coming up to the year, and then a different film premiered, courtesy of this genius, Stanley Kubrick, in Los Angeles, than the few critics who'd seen it in New York saw. So it has been done before. Now we've got this interview with De Palma in print, which I'm going to hopefully get hold of tomorrow, which was done months ago, where he talked about filming two endings. Kind of a little bit like Lady and the Tiger, doesn't it?
+And you know we're coming up to the year, and then a different film premiered, courtesy of this genius, Stanley Kubrick, in Los Angeles, than the few critics who'd seen it in New York saw. So it has been done before. Now we've got this interview with De Palma in print, which I'm going to hopefully get a hold of tomorrow, which was done months ago, where he talked about filming two endings. Kind of a little bit like Lady and the Tiger, doesn't it?
 
 [00:28:06] Art Bell:  
 Yeah.
@@ -523,7 +523,7 @@ Heart attack.
 This is kind of interesting. Life is totally unpredictable. Totally.
 
 [00:32:08] Art Bell:  
-Well, I wonder, Richard, if you'd kicked the bucket then, whether at the end of this movie it would have said for Richard.
+Well, I wonder, Richard, if you'd kicked the bucket then, whether at the end of this movie it would have said for Richard. Sorry.
 
 [00:32:14] Richard C. Hoagland:  
 I think I'd rather stick around and write the ending myself.
@@ -595,7 +595,7 @@ I don't know. The whole thing is really intriguing, which is probably exactly wh
 Well, you know, if ever the comment was appropriate, it's certainly now. Stay tuned.
 
 [00:35:46] Art Bell:  
-Stay tuned. Right, Richard. One last quick question, and it's got to be quick. We got those rotten stinking pictures of the face on Mars that in no way resembled the pictures, the original Viking photos. Since then, we've had a zillion really good pictures of Mars taken,
+Stay tuned. Right, Richard. One last quick question, and it's got to be quick. We got those rotten stinking pictures of the face on Mars that in no way resembled the pictures of the original Viking photos. Since then, we've had a zillion really good pictures of Mars taken,
 
 [00:36:06] Richard C. Hoagland:  
 Stunning,
