@@ -1363,7 +1363,7 @@ Now, what's that going to do to ham radio?
 Well, it certainly is going to provide an alternate for youngsters. But again, there the youngsters are not learning about technology; they're just using it as a toy. And with amateur radio, we have the ability to learn, use that as a means for learning about digital communications and the things that are important in the next century.
 
 [01:28:10] Art Bell:  
-In other words, you're pitting something a learning process, even a painful learning process, particularly when they include the code. And technical.
+In other words, you're pitting something a learning process, even a painful learning process, particularly when they include the code. And technology is a lot of different things.
 
 [01:28:20] Wayne Green:  
 I've been trying to get rid of the code for gener-, you know, for a couple generations now.

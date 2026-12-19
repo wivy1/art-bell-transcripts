@@ -1012,7 +1012,7 @@ All right, so let's hear it. Go ahead, Rosalie.
 No, no, no. I mean, there, you know, there are ways to deal with women. I think, you know, as I said, I had many women attorneys who didn't stay and couldn't work for me. But I think you've got to analyze who your female employer is. Know what you want. No, I mean, you know, let's not laugh about it. There are ways to deal with a woman employer, not necessarily, perhaps through flirtation, but you know something. There are ways. There are ways to be a woman, and possibly be tougher with that employer. You know, when I use my sexuality to manipulate business from a man, I'm gearing that towards that man because I know sex is very prevalent on his mind. There obviously are women employers who aren't interested in my sexuality.
 
 [01:38:46] Art Bell:  
-Yes, but the question, Rosalie, the question might be, what if there was a woman interested in you in that same way,
+Yes, but they are interested in the money. The question, Rosalie, the question might be, what if there was a woman interested in you in that same way,
 
 [01:38:55] Caller 9 (Donna):  
 And she was not, but she was attractive.

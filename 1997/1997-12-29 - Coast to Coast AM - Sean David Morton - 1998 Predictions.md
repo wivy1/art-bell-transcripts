@@ -2381,7 +2381,10 @@ Happy New Year to you, though. How does this frequency change as it's happening,
 Gosh, an awfully good question, actually. The only thing that I can think that it affects is, jeez, you know, tell you the truth, not being a technical expert really in those fields, I couldn't tell you, other than the fact that they would affect the they would infect the computer systems that that directly control the flows. That's about all I can think of. Other than that, because it's a self-contained power system, any of these power systems that are generating a like a 60-cycle frequency have to be somehow grounded. That's a great question. I should. It is. I really don't have an answer.
 
 [03:10:55] Art Bell:  
-Have to ponder around that one a little bit. All right, east of the Rockies, you're on the air with Sean David Morton. Hello.
+Have to ponder around that one a little bit. All right, east of the Rockies, you're on the air with Sean David Morton.
+
+[03:10:59] Caller 24 (Fagina):  
+Hello?
 
 [03:11:00] Caller 24 (Fagina):  
 Hi, Art. This is Fagina in Milwaukee.
