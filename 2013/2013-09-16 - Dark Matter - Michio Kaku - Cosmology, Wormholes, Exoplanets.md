@@ -329,7 +329,7 @@ Well, so far, so good. You know, so far we haven't had a major disaster with reg
 Right.
 
 [01:01:39] Michio Kaku:  
-So we definitely could have another disaster with fracking, but so far, so good.
+So we definitely could have another disaster with fracking, but so far, so far, so good.
 
 [01:01:46] Art Bell:  
 Okay, we haven't even talked about the stuff you came on the air to talk about yet. So let's do that.
@@ -992,7 +992,13 @@ Well, see, a mouse was taught, for example, to tap a button when was given water
 Hey, a little while ago we were talking about recording dreams. Now we're talking about something far more worrisome, and that is the injection of ideas or thoughts into, for example, a human being.
 
 [02:08:44] Michio Kaku:  
-Right. However, eventually it may make possible a brain net that, as some people think, that the next evolutionary step for the internet, which will take a few decades, is the brain net, whereby we exchange more than just digital and text messages. We actually exchange emotions, thoughts, memories, feelings, and that a brain net is probably possible. Initial steps have already been made in different laboratories, and so a brain net may be the ultimate way in which we exchange information. So the memory of your winning some prize maybe may be sent to all your people on your mailing list. So it won't be a text message; it will be a memory message-a memory message-a brain net, basically.
+Right. However, eventually it may make possible a brain net that, as some people think, that the next evolutionary step for the internet, which will take a few decades, is the brain net, whereby we exchange more than just digital and text messages. We actually exchange emotions, thoughts, memories, feelings, and that a brain net is probably possible. Initial steps have already been made in different laboratories, and so a brain net may be the ultimate way in which we exchange information. So the memory of your winning some prize maybe may be sent to all your people on your mailing list. So it won't be a text message; it will be a memory message.
+
+[02:09:27] Art Bell:  
+A memory message.
+
+[02:09:29] Michio Kaku:  
+A brain net, basically.
 
 [02:09:30] Art Bell:  
 But think of the horrid possibilities for that.
@@ -1460,10 +1466,16 @@ It's XM, baby, and we're very serious. To call Art Bell, please manipulate your 
 I love that one. It's XM, baby, and we're really serious. Dark Matter. This is Dark Matter, and I'm Art Bell. Anything you want to talk about is fair game. I've still got a group of folks that are on hold that were at least screened for a question for the professor, and I'm going to take those calls before I move into the ones that are just ringing, reminding you that it will do that. Ring for 20 times and then disconnect you. Not my fault. That's phone company stuff. The number is 1-855-REAL-UFO, 732-5836. And with that in mind, here we go. Anything's fair game. You're on the air. Good evening or morning or whatever,
 
 [02:53:45] Caller 8:  
-Mister Arthur William Bell III. It is so great to have you back on the air, sir. And I would like to say that W6OBB coming in loud and clear tonight.
+Mister Arthur William Bell III. It is so great to have you back on the air, sir. And I would like to say that W6OBB is coming in loud and clear tonight.
 
 [02:54:00] Art Bell:  
-Oh, good. Oh, good. You scared me. You know the way people are coming at me. They're very enthusiastic, and for about three seconds, you almost sound like JC, and I'm going, oh. Well, anyway, listen. Where are you calling from?
+Oh, good.
+
+[02:54:01] Caller 8:  
+Oh, good.
+
+[02:54:02] Art Bell:  
+You scared me. You know the way people are coming at me. They're very enthusiastic, and for about three seconds, you almost sound like JC, and I'm going, oh. Well, anyway, listen. Where are you calling from?
 
 [02:54:18] Caller 8:  
 High desert of Southern California.
