@@ -2706,7 +2706,13 @@ Well, it is carried by or was carried, I should say, by a number of bookstores a
 All right, excellent. First time caller line. You're on the air with Benjamin Baruch.
 
 [02:44:02] Caller 21 (Gwen):  
-Hello. Hi. Hi. This is Gwen. I'm calling from South Carolina.
+Hello.
+
+[02:44:02] Art Bell:  
+Hi.
+
+[02:44:03] Caller 21 (Gwen):  
+Hi. This is Gwen. I'm calling from South Carolina.
 
 [02:44:07] Art Bell:  
 Hello, Gwen.
