@@ -464,7 +464,7 @@ It's a long ride, but it's not that long if you can go at or better than the spe
 Well, going better than the speed of light is still unproven. Being able to go at the speed of light is not quite allowed either. If you can go close to the speed of light, then it takes you a little over 10 years to get here. That's a long time, but beyond that, they might not know we're here. I mean, how are they going to know we're here? So, but here's the other thing: we have had false alarms, and so have other SETI experiments. I mean, there was the Wow signal, right? The Wow signal. Everybody talks about the Wow signal. 1977, Ohio State University. These guys find a signal. The astronomer comes in morning. He looks at the computer printout. He sees this big spike. I get emails about the Wow signal every week, and he writes Wow next to it. This is the triumph of branding over product, because there were hundreds of other signals, but they didn't have this nifty name. But did anybody from the government descend on the Ohio State astronomers and say we're going to shut you guys down? Not that I know about. These guys are still walking around. They never said anything about guys in black or any other color. So.
 
 [00:59:47] Art Bell:  
-Well, all right, but still, I maintain that if the American people were told that we have now received a signal, first of all, everybody would go back right away and watch Contact. I'm sure, but after that, there would be a lot of gnashing of teeth and worse. I mean, even when comets appear, people do strange things, right? We know that. So, if we actually knew there was intelligent life contacting us, my, my, my, it would be a big deal. And I just think that if our government, so there's no protocol. You would contact me before you contacted anybody in government. Is that right?
+Well, all right, but still, I maintain that if the American people were told that we have now received a signal, first of all, everybody would go back right away and watch Contact. I'm sure, but after that, there would be a lot of gnashing of teeth and worse. I mean, even when comets appear, people do strange things. That's right. We know that. So, if we actually knew there was intelligent life contacting us, my, my, my, it would be a big deal. And I just think that if our government, so there's no protocol. You would contact me before you contacted anybody in government. Is that right?
 
 [01:00:36] Seth Shostak:  
 Well, I don't know about that. I can tell you what the protocol... Oh, well, I don't know that you're specifically named in any of these documents, all right? But I can tell you what the documents say because a committee that I chaired for 10 years is kind of responsible for those documents.
@@ -602,13 +602,19 @@ Okay, then let me try this. Let's say the government found it. Do you have any c
 Well, they probably wouldn't tell us. The only reason they have. I mean, if they have the equipment to find it, they probably don't need us, right? If they have better instruments than we do, why are they going to tell us? I mean, I don't know whether they tell us, but maybe what you're really asking is, do I have confidence that they would tell the public? Would they tell anybody, or would they just keep it quiet? And the answer to that is, I don't know the answer to that. I mean, I don't know if they felt that the military brass figured, you know, we've got to figure out whether this is a danger or not, then they might say, well, there's no point in getting everybody alarmed yet. Mind you, at a light year, you know, it's that's still pretty far away. Buffered.
 
 [01:14:54] Art Bell:  
-That means how far you can go at the speed of light in a year, right? So if they're going half the speed of light, that would be two years.
+That means how far you can go at the speed of light in a year, right?
+
+[01:15:00] Seth Shostak:  
+Right.
+
+[01:15:02] Art Bell:  
+So if they're going half the speed of light, that would be two years.
 
 [01:15:07] Seth Shostak:  
 Yep.
 
 [01:15:09] Art Bell:  
-So that's not that long. If you've got something sending a signal headed our way two years out, I don't think that. I really don't think they would tell us about that. I think they would prepare militarily. I think they do a lot of things, but I don't think they tell us. Now I could be wrong, but people, I mean, this is a big deal, Seth. A lot of people would be challenged with their religion. A lot of people would think it's end times. They could be right, and so forth and so on. In other words, gigantic changes. So you know that's the reason that I've always hassled you about this because it's such a it would be such a monster announcement that I don't know. Maybe I'm wrong. Maybe everybody would know. Maybe you'd call and say, "Hey, Art, guess what?"
+So that's not that long. If you've got something sending a signal headed our way two years out, I don't think that. I really don't think they would tell us about that. I think they would prepare militarily. I think they'd do a lot of things, but I don't think they'd tell us. Now I could be wrong, but people, I mean, this is a big deal, Seth. A lot of people would be challenged with their religion. A lot of people would think it's end times. They could be right, and so forth and so on. In other words, gigantic changes. So you know that's the reason that I've always hassled you about this because it's such a it would be such a monster announcement that I don't know. Maybe I'm wrong. Maybe everybody would know. Maybe you'd call and say, "Hey, Art, guess what?"
 
 [01:15:59] Seth Shostak:  
 Yeah, well, I think so, but hey, I mean, maybe you'll prove me wrong. But this is a different case. If you're talking about something that's clearly artificial and that's physically coming our way, as opposed to a signal, a signal isn't going to hurt anybody. The signal per se doesn't hurt anybody. And again, they don't know that we picked up their signal, right? Nobody has to fear from tuning in the Art Bell Show. I mean, Dark Matter.
@@ -623,10 +629,10 @@ Well,
 Yeah, there was kind of a lilt to your voice there.
 
 [01:17:09] Seth Shostak:  
-Well, I'm just trying to think that "we are your makers, and we're coming to visit you." Like you know.
+Well, I'm just trying to think that "we are your makers, and we're coming to visit you." I mean, it's like, you know.
 
 [01:17:16] Art Bell:  
-I'm sorry, very simple. I know the big part of it is "we are your makers." That's the big part of the signal. Well, that would be very disturbing.
+I'm sorry, it was simple. I know the big part of it is "we are your makers." That's the big part of the signal. Well, that would be very disturbing.
 
 [01:17:25] Seth Shostak:  
 Okay, the idea that our makers might be deep in space. I mean, that's not crazy. I mean, there are theories. There's this theory of panspermia that's been in the news recently. In fact, because there's the claim by some academics in the UK in England who say that they sent a balloon up into the stratosphere here recently and they collected stuff up there and they found all this you know bacterial stuff that's biology up there and they say it's coming from space and consequently we're being rained on all the time by life from space, and maybe that's what seeded the life on Earth. This is this goes beyond the idea that we might be Martians because Mars may have seeded us, but you know that we might be being seeded from a planet 50 light years away, as you say. That's possible, but all you have to do is walk on down to the local natural history museum and look at all the skeletons in there-not just the dinosaurs, but you know, look at everything, and you'll find that gee, you know, our skeleton looks a lot like the skeleton of the primates that we came from, which looks a lot like the skeleton from the ground sloths or whatever that they came from. And right there's this continuity that goes back as far as you want to go. It goes all the way back at least 3.5 billion years, maybe four. So, if they are our makers, these guys are pretty long in the tooth because they would have had to have seeded the Earth with essentially bacteria, you know, four billion years ago, and that's okay by me. I mean, I don't have any problem with that if they did it. And that's okay. Maybe there's a lot of life out there because these guys are act you know actively planting it.
@@ -1356,7 +1362,7 @@ You're listening to Dark Matter with Art Bell. For you to really matter, please 
 Those are the numbers. Seth Shostak is the man. He is the head astronomer for SETI, and here I've got a couple of wormhole questions that I think are pretty good. This one comes from Donna, and Donna asks, "How much of the sky has SETI already searched, and how long will it take to search the rest?"
 
 [02:31:05] Seth Shostak:  
-Yeah, well, I think Donna's hit on the reason we haven't found a signal, at least a reason for not having found a signal, maybe not the reason, but we've only looked carefully, and when I say carefully, that means with a high sensitivity and over a wide range of radio frequencies at a few thousand nearby star systems, and most of them are nearby. So you know, a few thousand, say 5,000, maybe 5,000 star systems out of maybe several hundred billion star systems in our galaxy is obviously a very small percentage. Yeah.
+Yeah, well, I think Donna's hit on the reason we haven't found a signal, or at least a reason for not having found a signal, maybe not the reason, but we've only looked carefully, and when I say carefully, that means with a high sensitivity and over a wide range of radio frequencies at a few thousand nearby star systems, and most of them are nearby. So you know, a few thousand, say 5,000, maybe 5,000 star systems out of maybe several hundred billion star systems in our galaxy is obviously a very small percentage. Yeah.
 
 [02:31:40] Art Bell:  
 Okay. She also asked how much of the Allen Array has been completed and when will it be finished?
@@ -1536,7 +1542,7 @@ Arecibo, that's good.
 I once saw. Let's shift gears a little bit back to flying things in the universe. I saw an article in Scientific American some years back, and somebody hypothesized, "What if a red dwarf entered our solar system and impacted our sun?" Any thoughts? Your guys are tracking these objects. Is there anything out there moving that might have sparked this thought?
 
 [02:49:09] Seth Shostak:  
-Well, there are a lot of red dwarfs out there. Nine out of ten stars are red dwarfs. These are just you know runty little stars, maybe half the mass of the sun, but there are a lot of them. You know, it's the same for stars as it is for animals. There are a lot more small ones than big ones, and the stars are all moving around. So there's nothing to say that well, you know, the sun is going to get hit by a red dwarf. I mean, it could happen, but let me just tell you that this is yet one more thing that you probably shouldn't spend too many nights worrying about because you can work it out. How many times has one star slammed into another one here in the Milky Way since the Milky Way was born about 13 billion years ago? And the answer is very few, maybe zero, but certainly not a whole lot. The chances that we'll get hit by another star that's just one of those things that it's like you know the chances that a piano is going to fall on you in Kansas isn't likely to happen.
+Well, there are a lot of red dwarfs out there. Nine out of ten stars are red dwarfs. These are just you know runty little stars, maybe half the mass of the sun, but there are a lot of them. You know, it's the same for stars as it is for animals. There are a lot more small ones than big ones, and the stars are all moving around. So there's nothing to say that well, you know, the sun is going to get hit by a red dwarf. I mean, it could happen, but let me just tell you that this is yet one more thing that you probably shouldn't spend too many nights worrying about because you can work it out. How many times has one star slammed into another one here in the Milky Way since the Milky Way was born about 13 billion years ago? And the answer is very few, maybe zero, but certainly not a whole lot. The chances that we'll get hit by another star that's just one of those things that it's like you know the chances that a piano is going to fall on you in Kansas. It isn't likely to happen.
 
 [02:50:06] Caller 9:  
 It was so far out there, and even had an illustration of what you would see when it happens eight minutes later.
@@ -1653,7 +1659,10 @@ All right, that sounds good to me. I'll check it out. I'll check it out.
 I thank you. I appreciate that. And you're on the air with Seth Shostak on Dark Matter. Hi,
 
 [02:59:38] Caller 11:  
-Roswells, Art. Seth, I have a quick comment and a question for you. You know, I believe as I look up into the night sky, I think it's hard for us to comprehend just how big the universe is, and so that led me to believe that you know if we're here, then there's probably a good chance that they are there, but we just may not have found each other yet. My question is: Comet ISON is coming around here in the next few months. I understand. November.
+Roswells, Art. Seth, I have a quick comment and a question for you. You know, I believe as I look up into the night sky, I think it's hard for us to comprehend just how big the universe is, and so that led me to believe that you know if we're here, then there's probably a good chance that they are there, but we just may not have found each other yet. My question is: Comet ISON is coming around here in the next few months, I understand.
+
+[03:00:10] Art Bell:  
+November.
 
 [03:00:11] Seth Shostak:  
 Yes. Yes.
@@ -1661,8 +1670,11 @@ Yes. Yes.
 [03:00:12] Caller 11:  
 I'm in Arkansas, and in the night sky, when should I be able to spot it, and what direction should I look in? Thank you very much, sir.
 
-[03:00:24] Art Bell:  
-Thank you, thank you.
+[03:00:24] Caller 11:  
+Thank you, Art.
+
+[03:00:25] Seth Shostak:  
+Thank you.
 
 [03:00:26] Seth Shostak:  
 Yeah, that's a good question. You might actually I'm going to give you an answer here, but you might want to consider, for example, going to one of the websites. Well, for example, Astronomy Magazine or Sky and Telescope Magazine, because they're going to have a lot about where to look for Comet ISON. In fact, it's going to. It still requires a telescope right now. It's not bright enough to see without a small telescope. If you're an amateur astronomer, you can find it. But you know, in a month from now, you should be able to see it without the telescope. Certainly with a pair of binoculars, but even with your naked eye, I think that depends. But probably, and you should get up early, you know, before dawn, look for Mars in the sky. That'll be fairly bright, and it's pretty close to Mars, so that's your guidepost to finding ISON.
@@ -1725,7 +1737,7 @@ You know, could you be bringing some sort of pathogen back here, so you know the
 Yes, I'm going to have some experts on that, and we're going to talk about it because I think that's what'll get us more than anything else. The little things. You're on the air with Seth on Dark Matter. Hello.
 
 [03:06:44] Caller 13:  
-Hi, Art. Roswell. Hi Seth, how you doing? It's a great program, and thanks for taking my call. I had a question for you, Seth. You know, given the size of the universe and the galaxies and other planets outside of our solar system, what are your thoughts on the theory that some or all UFO sightings are actually humans from the future using time travel to check on or intervene with the present?
+Hi, Art. Roswell. Hi, Seth. How are you doing? It's a great program, and thanks for taking my call. I had a question for you, Seth. You know, given the size of the universe and the galaxies and all the planets outside of our solar system, what are your thoughts on the theory that some or all UFO sightings are actually humans from the future using time travel to check on or intervene with the present?
 
 [03:07:15] Art Bell:  
 I bet Seth was just about to comment on that very thing, Seth.
@@ -1860,7 +1872,7 @@ Yes.
 Okay, so that's the pinnacle of our civilization. Now, I submit to you that on a cosmological scale, the light speed is known to be the slowest, and I do mean universally, fundamentally, the slowest method of communication. So why wouldn't a civilization simply throw the towel in and say, "Look, we know this is not going to work. We're just going to wait until we figure out how to get between these great distances, and then we'll communicate."
 
 [03:13:47] Seth Shostak:  
-Well, if they knew that they were going to develop that, maybe they would make that decision. But you know, you what if you could go back to 1492 and talk to Chris Columbus there in Spain and say, "You know, Chris, it's possible to cross the Atlantic in six hours in an uncomfortable seat, eating peanuts off your lap. So forget these wooden ships." I mean, is he going to sit around and wait for that? He might, but I doubt it. I think you'd just say, look, maybe the wooden ship's good enough.
+Well, if they knew that they were going to develop that, maybe they would make that decision. But you know, you what if you could go back to 1492 and talk to Chris Columbus there in Spain and say, "You know, Chris, it's possible to cross the Atlantic in six hours in an uncomfortable seat, eating peanuts off your lap. So forget these wooden ships." I mean, is he going to sit around and wait for that? He might, but I doubt it. I think he'd just say, look, maybe the wooden ship's good enough.
 
 [03:14:18] Art Bell:  
 I think it's a great argument, but Seth, I think you're trying to go to the moon on a tricycle. I think you've got all the effort and gumption, and you really want to make it there, but the technology and the science is just not there. It's too vast. I don't care if you're using 21 centimeter radio or lasers. It's just it's a needle in the haystack. No one's going to use it. They're going to wait until they have a technology that can actually be done.
@@ -1899,7 +1911,7 @@ Through a hell of a lot of theoretical physics.
 Yeah. Well, I mean, you just nailed the problem there. See, people talk about hyperdimensional physics and they talk about this, that, and the other, and interdimensional physics, and well, all this stuff. Those are nifty words, and they show that you've mastered Latin in high school. But the point is that if it's all physics we don't know, then you can't build any equipment. You can't do the experiment. That's the problem.
 
 [03:16:33] Caller 15:  
-It's frustrating stuff. It's just it's you've got to be frustrated on your end.
+It's frustrating, Seth. You've got to be frustrated on your end.
 
 [03:16:37] Seth Shostak:  
 I'm not particularly frustrated, but I hear what you're saying. You're saying that look, this is all primitive. It may be, but you know what? They invented the wheel a few tens of thousands of years ago. Maybe it wasn't even a few tens. Maybe it was less than ten. They invented the wheel 5,000 to 8,000 years ago. Whatever it was, I it's antiquated technology. But I use the wheel every day. It's still the best we can do. And you know, it may be that electromagnetic radiation, although it's getting a bad rap tonight, a lot of people don't seem to like it. It may be the best there is. I mean, there's no guarantee that there's anything better.
@@ -1908,7 +1920,7 @@ I'm not particularly frustrated, but I hear what you're saying. You're saying th
 Yeah, I just think we're using smoke signals anyway. Great show tonight, guys. Thanks so much.
 
 [03:17:14] Art Bell:  
-Thank you very much. I could have just turned the rest of the show right over to that caller. You'll get to take a break here. The last break, actually, boy, time does fly, doesn't it? From the high desert where the winds are blowing in the night. This is Dark Matter. I'm Art Bell, and oh, they are blowing out there, screaming across the desert.
+Thank you very much. I could have just turned the rest of the show right over to that caller. You've got to take a break here. The last break, actually, boy, time does fly, doesn't it? From the high desert where the winds are blowing in the night. This is Dark Matter. I'm Art Bell, and oh, they are blowing out there, screaming across the desert.
 
 [03:18:57] Ross Mitchell (recording):  
 It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
