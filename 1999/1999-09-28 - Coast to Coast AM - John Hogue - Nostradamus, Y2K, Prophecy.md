@@ -1752,25 +1752,25 @@ Yeah, yeah, like one of these storms that they're expecting in the next forty ye
 [02:41:26] Art Bell:  
 All right, back to the phones. West of the Rockies, you're on the air with John Hogue. Hello.
 
-[02:41:31] Caller 11 (Carl):  
+[02:41:31] Caller 11 (Y2Carl):  
 Oh, this is Y2Carl in Seattle, and I'm just realizing that my voice is traveling 44,000 miles to talk to a guy that's about eight blocks away.
 
 [02:41:40] Art Bell:  
 That's exactly correct. Yes.
 
-[02:41:42] Caller 11 (Carl):  
+[02:41:42] Caller 11 (Y2Carl):  
 So, I mean, really, I live on Capitol Hill too. Well, I got three things here, and I'll just spit them out and let you guys respond to them, and I'll try to be brief. And number one is I have a hard time with prophecies, and actually, John touched on it earlier. People are always going on about the Book of Revelations. I always thought that if you read it in the context of its time, the Book of Revelations is a veiled thing about Nero and his persecutions of the Christians. And I have a problem of people using the Bible as a thing of prediction because it's a book in translation. And unless these people who are coming up with this stuff know their Aramaic, Greek, and Hebrew really well, and I have the same problem with Nostradamus in that he says a French speaker in the 16th century. The second thing I have is, and it has to deal with new art and it has to deal with thought experiments, you know. And I was thinking about that because you're always talking about you don't want to do thought experiments, but yet in a way with your program you do. And oftentimes I refer to your program as being sort of doomsday du jour.
 
 [02:42:45] Art Bell:  
 Oh, absolutely.
 
-[02:42:45] Caller 11 (Carl):  
+[02:42:45] Caller 11 (Y2Carl):  
 Or doomsday du noir, actually. And I understand your fascination, but I was just thinking about that because, like, for instance, today in the New York Times they said that actually this year we're way below average on earthquakes. They had a chart and the science.
 
 [02:43:00] Art Bell:  
 Boy, you sure couldn't. Well,
 
-[02:43:01] Caller 11 (Carl):  
+[02:43:01] Caller 11 (Y2Carl):  
 Maybe they had a chart and the science. Maybe and the highest one was in 1943 of recent times, but there was a high one in seven. Actually, in seventy, the most destructive year was because there was about 200,000 people died. And then my third one just has to do with bumper music. How come you don't ever play any Al Green or Dinah Washington? It's just like, I mean, I grew up in Kansas listening to soul music.
 
 [02:43:22] Art Bell:  
@@ -1779,13 +1779,13 @@ What a completely trivial complaint. I like your other one better. Now, look, th
 [02:43:39] John Hogue:  
 And they started right after the dating in Nostradamus. You have, you know, yeah, a few weeks after you have Turkey, you have Greece, you have Taiwan.
 
-[02:43:47] Caller 11 (Carl):  
+[02:43:47] Caller 11 (Y2Carl):  
 Yeah, but that's just is a cluster, you know. That's just a statistical thing. I mean, it's like you know, Art's wife getting, you know, this thing four times in a row. Well, I'll tell you the odds. You know, if you want to win at gambling, open a casino.
 
 [02:44:00] John Hogue:  
 Well, well, you know we house wins. Well, you know what we gotta do, Carl, is because you know we'll have to see. We are if this window that starts, especially supposed to start even to get more intense next month in October. If this is the right interpretation of Nostradamus's narrative, which I read a few hours back, if it is, then all these allusions to the spring are about the coming spring and we'll see if this interpretation is correct. Well, I wonder about that. I hope it isn't, frankly.
 
-[02:44:33] Caller 11 (Carl):  
+[02:44:33] Caller 11 (Y2Carl):  
 But I wonder about that because one of the things I'm interested in is sort of like the study of miracles, especially in the 20th century. And I guess I just call myself an agnostic. Actually, I call myself a cynic in the classical sense. If you think of Diogenes, right? But I think that belief is really. I mean, if you look at particle physics, if like the attention of sentient beings on a physical event will alter that physical event, then I worry about doomsday thing in that we may be calling. I mean, we're maybe marching on Frankenstein's castle to kill a monster we're creating.
 
 [02:45:07] John Hogue:  
@@ -1794,13 +1794,13 @@ Well, I love that you bring this up because this is why I hope that people will 
 [02:45:45] Art Bell:  
 I don't deny it. I wonder about it myself, caller. So you know I do. I've talked about it a lot.
 
-[02:45:50] Caller 11 (Carl):  
+[02:45:50] Caller 11 (Y2Carl):  
 By the way, that thing about sex in a button, I always thought it would be like masturbation because I thought sex is something that happens between two people when it's really good, and I can't see that ever going away. And that thing about the monkeys and the cocaine the only way to get those monkeys to take it.
 
 [02:46:06] Art Bell:  
 But sir, wait a minute. If you had if you'd been alive in the year one thousand, could you have imagined television?
 
-[02:46:11] Caller 11 (Carl):  
+[02:46:11] Caller 11 (Y2Carl):  
 No, but no, not a chance. Yeah, I was wondering if there's any Nostradamus predictions about the internet.
 
 [02:46:18] Art Bell:  
