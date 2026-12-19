@@ -2082,7 +2082,13 @@ It counts. It doesn't mean it's going to happen.
 Well, you never know.
 
 [01:35:23] Art Bell:  
-No, you never know about anything in this world. I appreciate your prediction, but it doesn't-it doesn't look that way. Three shows per month. Okay, got it. And recorded as number 103. Wildcard line, you're on the air. Good morning.
+No, you never know about anything in this world. I appreciate your prediction, but it doesn't-it doesn't look that way. Three shows per month.
+
+[01:35:35] Caller 39 (Warren):  
+Okay.
+
+[01:35:37] Art Bell:  
+Got it. And recorded as number 103. Wildcard line, you're on the air. Good morning.
 
 [01:35:44] Caller 40 (Jim):  
 Hi, Art.
@@ -3508,7 +3514,13 @@ You do.
 Yes. But I think the Democrats want revenge for Clinton.
 
 [02:27:34] Art Bell:  
-Uh huh. Okay. Well, that told me everything I wanted to know. Thank you. It's not being recorded. That amounts to a wish. That amounts to a simple political judgment, and nothing that came to you as a psychic revelation, which is what we're looking for. First-time caller, you're on the air. Hello.
+Uh huh.
+
+[02:27:34] Caller 67 (Brian):  
+Okay.
+
+[02:27:35] Art Bell:  
+Well, that told me everything I wanted to know. Thank you. It's not being recorded. That amounts to a wish. That amounts to a simple political judgment, and nothing that came to you as a psychic revelation, which is what we're looking for. First-time caller, you're on the air. Hello.
 
 [02:27:55] Caller 68:  
 Hey, how's it going, Art?

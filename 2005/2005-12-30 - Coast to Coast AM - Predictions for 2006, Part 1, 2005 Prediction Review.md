@@ -439,7 +439,13 @@ Do you get the feeling that every year brings more of the quickening? Every year
 I sure do.
 
 [00:32:04] Art Bell:  
-So do I. All right, all right, got it down. Number 9. Thank you. All right. All right, take care. And again, if you're just tuning in, we're doing predictions, your predictions for the year 2006. We're numbering them, we record them, and then they get stored in the Bell family vault for the year, and then dragged out to be reviewed and clapped or booed as we review them. First-time caller line, you're on the air. Hello.
+So do I. All right, all right, got it down. Number 9. Thank you.
+
+[00:32:08] Caller 9 (Robbie):  
+All right.
+
+[00:32:09] Art Bell:  
+All right, take care. And again, if you're just tuning in, we're doing predictions, your predictions for the year 2006. We're numbering them, we record them, and then they get stored in the Bell family vault for the year, and then dragged out to be reviewed and clapped or booed as we review them. First-time caller line, you're on the air. Hello.
 
 [00:32:32] Caller 10:  
 Hello, Art.
@@ -817,7 +823,13 @@ Yes.
 And it seems like earthquakes have been following the Pacific Ocean Rift up through Asia, and now some volcanoes have been erupting in North America or becoming active in North America, and just following the trend on down, I believe that California's due.
 
 [00:47:20] Art Bell:  
-Okay, so yours is more scientifically based than psychically based. Right. All right. Got it. Number 16. Thank you very much. An 8.0 earthquake or better for perhaps the San Andreas in California. And of course, we all know the big one is possible at any time. So could be number 16. Wildcard line, you're on the air. Hello.
+Okay, so yours is more scientifically based than psychically based.
+
+[00:47:24] Caller 16 (Andy):  
+Right.
+
+[00:47:25] Art Bell:  
+All right. Got it. Number 16. Thank you very much. An 8.0 earthquake or better for perhaps the San Andreas in California. And of course, we all know the big one is possible at any time. So could be number 16. Wildcard line, you're on the air. Hello.
 
 [00:47:45] Caller 17 (Bob):  
 Hello.
@@ -1147,7 +1159,13 @@ Okay. And that'll be in your area?
 Yeah, it'll be in the Lake Tahoe.
 
 [01:01:22] Art Bell:  
-Lake Tahoe. Okay. Okay, Katie. It's officially recorded as number 22. Thank you.
+Lake Tahoe.
+
+[01:01:24] Caller 22 (Katie):  
+Okay.
+
+[01:01:24] Art Bell:  
+Okay, Katie. It's officially recorded as number 22. Thank you.
 
 [01:01:29] Caller 22 (Katie):  
 Thank you.
@@ -1849,7 +1867,13 @@ It's very cold.
 Oh yes, he's up in Hampshire, and they're facing snow. They had a police warning not to go out on the road, and all sorts of things.
 
 [01:24:27] Art Bell:  
-Yes, indeed. All right, my friend. Thanks for the call, all the way from Australia. Thank you. And if everybody will listen carefully for the international number, we give it out, and you can reach us from any part of the world to register your prediction for 2006. Well, obviously, I can think two things are coming forward thus far this year: the alien business, the possibility of a crashed alien craft, and certainly the weather is on everybody's mind. And I'm afraid to suggest that what Whitley and myself wrote in The Coming Global Superstorm is absolutely coming true. Not the final chapter yet, perhaps, but I would say we're pretty deep into the book. Check it out. First-time caller line, you're on the air. Hi.
+Yes, indeed. All right, my friend. Thanks for the call, all the way from Australia.
+
+[01:24:32] Caller 35 (Ted):  
+Thank you.
+
+[01:24:32] Art Bell:  
+And if everybody will listen carefully for the international number, we give it out, and you can reach us from any part of the world to register your prediction for 2006. Well, obviously, I can think two things are coming forward thus far this year: the alien business, the possibility of a crashed alien craft, and certainly the weather is on everybody's mind. And I'm afraid to suggest that what Whitley and myself wrote in The Coming Global Superstorm is absolutely coming true. Not the final chapter yet, perhaps, but I would say we're pretty deep into the book. Check it out. First-time caller line, you're on the air. Hi.
 
 [01:25:20] Caller 36 (Adam):  
 Hi.

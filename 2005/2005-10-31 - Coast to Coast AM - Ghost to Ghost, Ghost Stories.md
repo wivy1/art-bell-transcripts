@@ -1420,7 +1420,13 @@ Yeah, those old days. So white noise had come on through the little television. 
 That's right.
 
 [01:22:42] Caller 16 (Murray):  
-And my friend Peter was just noticed out of corner of his eye, you could see images running in the snow, and it looked like you know a feed from another station. And it was odd. It was very odd. And five minutes of this or something, and then it just passed. It was. And we turned the TV off, listening to a record, right? And this is where all reality ended, and I had the weirdest experience of my life. We're just sitting there in his living room at my cousin's house, and then we just hear a large groan come out of the kitchen.
+And my friend Peter was just noticed out of corner of his eye, you could see images running in the snow, and it looked like you know a feed from another station. And it was odd. It was very odd. And five minutes of this or something, and then it just passed. It was. And we turned the TV off, listening to a record.
+
+[01:23:06] Art Bell:  
+Right.
+
+[01:23:09] Caller 16 (Murray):  
+And this is where all reality ended, and I had the weirdest experience of my life. We're just sitting there in his living room at my cousin's house, and then we just hear a large groan come out of the kitchen.
 
 [01:23:21] Art Bell:  
 A groan.

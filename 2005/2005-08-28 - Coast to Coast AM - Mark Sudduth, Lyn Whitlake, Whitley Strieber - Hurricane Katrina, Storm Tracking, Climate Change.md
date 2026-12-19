@@ -2377,7 +2377,7 @@ This question has been addressed on your program by more than one of your esteem
 [03:13:45] Art Bell:  
 All right. Well, thank you very much. That's kind of what we're doing right now is we're discussing it on so an panel way, but with all of you, it's your turn on the lines. We're here in the fifth hour, and we're just sort of moving along, watching, praying, and Katrina is happening. From the High Desert, I'm Art Bell.
 
-[03:15:50] Announcer (recording):  
+[03:15:50] Ross Mitchell (recording):  
 Coast to coast, and worldwide on the Internet, this is Coast to Coast AM with Art Bell.
 
 [03:15:57] Art Bell:  

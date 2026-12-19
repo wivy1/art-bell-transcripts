@@ -521,7 +521,13 @@ Yes.
 What made you decide to do that?
 
 [00:59:21] Brendan Cook:  
-Well, they these two women they emailed us oh about a month and a half, two months ago. Yes. And the email was just it was so frantic. I could just tell that these people. I mean, they had an actual problem that they didn't know what was going on and they were worried about it.
+Well, they these two women they emailed us oh about a month and a half, two months ago.
+
+[00:59:28] Art Bell:  
+Yes.
+
+[00:59:29] Brendan Cook:  
+And the email was just it was so frantic. I could just tell that these people. I mean, they had an actual problem that they didn't know what was going on and they were worried about it.
 
 [00:59:41] Art Bell:  
 Oh.
@@ -1304,7 +1310,13 @@ That's what we believe. Yes.
 Who do you think she was talking to?
 
 [01:40:49] Brendan Cook:  
-Or you know that this one is so hard because that that child does not sound like the other child's voice in that house. Right. You know, I really like we said before. This is this house was so, so different from things we've experienced in the past, and the things that were going on there, and the physical manifestations. All that was so different. I don't know. I really don't. I mean, it's it was just such an odd place.
+Or you know that this one is so hard because that that child does not sound like the other child's voice in that house.
+
+[01:40:59] Art Bell:  
+Right.
+
+[01:41:00] Brendan Cook:  
+You know, I really like we said before. This is this house was so, so different from things we've experienced in the past, and the things that were going on there, and the physical manifestations. All that was so different. I don't know. I really don't. I mean, it's it was just such an odd place.
 
 [01:41:20] Art Bell:  
 From all these years of EVPs that you've been doing, so many of them, children, what have you learned? There must be, if somebody were to ask you which I'm doing, what have you learned? How do you respond? What have you learned about the nature of the other side? What have you learned about what we can expect? How many of us are going to end up in this mid area that we can't seem to define very well? What have you learned?
