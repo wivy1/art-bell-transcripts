@@ -171,7 +171,10 @@ Well, you know, he had turned me down on several attempts to get him to be on th
 [00:18:17] Art Bell:  
 All right, hold it, hold it right there. We're already at the bottom. Okay, so stay right there. We'll be right back. Chris Carter at the X-Files. Chris Carter is my guest. I'm Art Bell from the High Desert. You watch the skies tonight. This is Coast to Coast AM.
 
-[00:18:47] Art Bell:  
+[00:18:41] Unknown Speaker 1 (recording):  
+Chicago's radio leader for the new millennium. News Talk 89 WLS.
+
+[00:18:51] Art Bell:  
 All right, I'm going to try and fit in a few questions for Chris Carter. If you have any, we'll try and get them in. Time is short, but I'll do what I can. Chris, once again, you were about to tell a story about Lance when all this was beginning and the proposition was put to him.
 
 [00:19:08] Chris Carter:  
