@@ -2135,7 +2135,7 @@ A little bit longer. Coming from a couple of galaxies away, we would all be inte
 Well, we use what now. I'm sure we've advanced as you have advanced, but we use electromagnetic craft.
 
 [02:13:58] Art Bell:  
-I had a feeling that was going to be your answer. All right. Well, thank you very, very much. And his message seemed to be have to do with animals. Very interesting. All right. Well, the alien and or immortal line remains open at area code 702-727-1222. And here we go again. You're on the air. Hello.
+I had a feeling that was going to be your answer. All right. Well, thank you very, very much. And his message seemed to be have to do with animals. Very interesting. Thank you very much. All right. Well, the alien and or immortal line remains open at area code 702-727-1222. And here we go again. You're on the air. Hello.
 
 [02:14:21] Caller 17:  
 Hi.

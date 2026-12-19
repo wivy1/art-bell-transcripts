@@ -811,7 +811,7 @@ Oh, I'm in Bellingham.
 Bellingham, Washington. All right.
 
 [01:55:56] Caller 6:  
-Yes. Harry. Yes. I'm really thrilled to talk to you, and I missed the beginning of the show, so maybe Art already asked this question, but I'm a transsexual, and other than that, though, I'm very, very conservative. But I'm really upset with the Republican and lesbian and bisexual and transgendered position. What were the Libertarian Party on these issues?
+Yes. Harry. Yes. I'm really thrilled to talk to you, and I missed the beginning of the show, so maybe Art already asked this question, but I'm a transsexual, and other than that, though, I'm very, very conservative. But I'm really upset with the Republican Party's anti-gay and lesbian and bisexual and transgendered position. Where's the Libertarian Party on these issues?
 
 [01:56:24] Art Bell:  
 You're right. We did in a way cover it, but go ahead, Harry.
