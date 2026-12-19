@@ -79,10 +79,10 @@ Oh, all right. Well, they just detected an explosion on the sun. The BBC reports
 Whoa!
 
 [00:32:02] Art Bell:  
-That's what I said too. Whoa!
+That's what I said too.
 
-[00:32:05] Caller 1 (Torin):  
-This I didn't know, but I was, you know, thinking with the mass consciousness. I know it works. It's part of my religion, and, you know, we-
+[00:32:04] Caller 1 (Torin):  
+Whoa! This I didn't know, but I was, you know, thinking with the mass consciousness. I know it works. It's part of my religion, and, you know, we-
 
 [00:32:13] Art Bell:  
 Yes, it does. It does work, sir. Thank you. But again, again, when you're wishing somebody to be well, it's unmistakably good and a fairly straightforward process. Or even when you're trying to bring rain, although I'm not sure about that one. But when you're trying to, when you're really trying to tamper with the basic forces of consciousness and nature and time and timelines and what's going to occur, you know the biggie in this dimension. I don't know. So I'm not rejecting the idea. It's just I have not fully bought into the idea yet. But be advised, I am thinking about it. Here's something that WABC in New York made up that I thought was really, really cute. Check this out.

@@ -299,7 +299,7 @@ Because they're different people, and she just flagged you know again 8 of the 1
 Okay, and my next question for you, Mike, would be the UFO community. In other words, when you came out with these findings, how did the UFO community react to it? Was there a lot of anger? Were people lashing out at you, or what happened?
 
 [01:00:36] Michael Heiser:  
-Well, it was mixed as you might expect. I unveiled this at a conference in Roswell, and Rich Dolan and I talked afterwards, and Rich was really enthusiastic about it. I mean, he more or less said this is the kind of thing that we need to be doing, and you know, I expect that from Rich. I think Rich is a serious researcher, and have a high regard for his commitment to doing real research. My biggest disappointment was actually Stan Friedman, because he didn't want to really hear anything about it. He, I think he somehow got my novel, you know, which is has a lot of you know, there's a lot of religious angle to it, and the whole UFO question, confused with this report because he just sort of went off on it, and I was a religious fundamentalist or something like that. It's like Stan, you it validates this other work you did. I think you might want to actually read the document. You know, not get it confused with the novel. So it was mixed. You know, but that wasn't a surprise, and that's okay. I just wanted.
+Well, it was mixed as you might expect. I unveiled this at a conference in Roswell, and Rich Dolan and I talked afterwards, and Rich was really enthusiastic about it. I mean, he more or less said this is the kind of thing that we need to be doing, and you know, I expect that from Rich. I think Rich is a serious researcher, and have a high regard for his commitment to doing real research. My biggest disappointment was actually Stan Friedman, because he didn't want to really hear anything about it. He, I think he somehow got my novel, you know, which is has a lot of you know, there's a lot of religious angle to it, and the whole UFO question, confused with this report because he just sort of went off on it, and I was a religious fundamentalist or something like that. It's like Stan, you it validates this other work you did. I think you might want to actually read the document. You know, not get it confused with the novel. So it was mixed. You know, but that wasn't a surprise, and that's okay. I just wanted to-
 
 [01:01:44] Art Bell:  
 Is it unfair, Mike, to suggest, as Stanton seemed to, that your religious background influenced you in some way? I mean, I think it's a fair question.
@@ -395,7 +395,7 @@ I don't know, Linda. Apparently heard you heard you. Linda apparently heard you 
 If
 
 [01:18:57] Michael Heiser:  
-I got one of these today, let's use this. Here's a good teaching point here. This is what Mike will do. Okay. I got an email from somebody that sent me a picture of an object, and says, "What do you think of this object that I discovered?" And you know, starts telling me what it is. Okay, and it's ancient alien stuff. My first question is always, okay, I need to know where it was provenanced. In other words, where was it discovered? I need to know that it was not a disturbed site. Can you direct me to the publication to the archaeological publication, I have access to lots of databases as a faculty member. I can get to a lot of things that other people can't. Can you give me the the archaeologist's name or the art? I mean, I'll I'll find it if you give me the information, and I'll go read it, and I'll maybe I'll post it on a blog if you like. I mean, I'll ask them. 99% of the time, I don't get anything back. What I want is I want real data. If you give me a carbon date for something, my first question will be, where who dated it? Show me the report. All this stuff gets published. You know, this is not you know secrecy. That it, there are millions and millions and millions of pages put out in the social sciences, archaeology, anthropology-every blasted year. Okay, I can get that stuff. I want to go read it so that I know, you know, sort of where to start. You know, what, who did this? You know, who discovered it? I'll email those people and say, "Hey, Professor So-and-so, I read your article on this and that, and I have a question." I'll do stuff like that. I don't think that's unreasonable. I really don't.
+I got one of these today, let's use this. Here's a good teaching point here. This is what Mike will do. Okay. I got an email from somebody that sent me a picture of an object, and says, "What do you think of this object that I discovered?" And you know, it starts telling me what it is. Okay, and it's ancient alien stuff. My first question is always, okay, I need to know where it was provenanced. In other words, where was it discovered? I need to know that it was not a disturbed site. Can you direct me to the publication to the archaeological publication, I have access to lots of databases as a faculty member. I can get to a lot of things that other people can't. Can you give me the the archaeologist's name or the art? I mean, I'll I'll find it if you give me the information, and I'll go read it, and I'll maybe I'll post it on a blog if you like. I mean, I'll ask them. 99% of the time, I don't get anything back. What I want is I want real data. If you give me a carbon date for something, my first question will be, where who dated it? Show me the report. All this stuff gets published. You know, this is not you know secrecy. That it, there are millions and millions and millions of pages put out in the social sciences, archaeology, anthropology-every blasted year. Okay, I can get that stuff. I want to go read it so that I know, you know, sort of where to start. You know, what, who did this? You know, who discovered it? I'll email those people and say, "Hey, Professor So-and-so, I read your article on this and that, and I have a question." I'll do stuff like that. I don't think that's unreasonable. I really don't.
 
 [01:20:40] Art Bell:  
 No, it's not unreasonable. But again, when people look at you, they-they
@@ -461,7 +461,7 @@ I think that any creator would have to be a creator like is described in the Bib
 Okay. Do you think that the process of evolution is ongoing, as in still?
 
 [01:29:49] Michael Heiser:  
-Yeah, I don't see if we accept the idea of evolution, I don't think that there would be any way to coherently demonstrate that it's all stopped. I don't. I don't know how you demonstrate that. I don't see any reason to conclude that.
+Yeah, I don't see if we accept the idea of evolution, I don't think that there would be any way to coherently demonstrate that it's all stopped. I don't. I don't know how you'd demonstrate that. I don't see any reason to conclude that.
 
 [01:30:04] Art Bell:  
 Where do you think we're going, Mike, with quantum physics? It is a real mystery, spooky action at a distance, or whatever it was that Einstein said about it. It is pretty weird stuff to try and wrap your mind around. What do you think?
@@ -635,7 +635,7 @@ Right. Well, I would want to know. I mean, I'd have questions.
 You'd want proof.
 
 [01:58:32] Michael Heiser:  
-Well, I would want proof, but in that in that scenario, I'd also want to know why. I mean, why? I know you're telling me that I had to be at a certain maturity level. I get that part, but I'd want to know things about. Well, why was I up for adoption? You know, you know. What about my biological parent? I would want to know what the history is behind that a little bit. So, I think my own reflex, given the first scenario with the extraterrestrial question, is, I think it'd be very natural to have you know questions that relate to validation. I think, as human beings, that's a normal reflex with us. I don't see any reason to suppress it or or to hide it at that point.
+Well, I would want proof, but in that in that scenario, I'd also want to know why. I mean, why? You know, I know you're telling me that I had to be at a certain maturity level. I get that part, but I'd want to know things about. Well, why was I up for adoption? You know, you know. What about my biological parent? I would want to know what the history is behind that a little bit. So, I think my own reflex, given the first scenario with the extraterrestrial question, is, I think it'd be very natural to have you know questions that relate to validation. I think, as human beings, that's a normal reflex with us. I don't see any reason to suppress it or or to hide it at that point.
 
 [01:59:16] Art Bell:  
 All right, hold it right there. We've got a break. What I want to do is open the phone lines. Okay, 1-855-REAL-UFO. That's 855-REAL-UFO for Michael Heiser. Should be a very very interesting discussion.
@@ -668,7 +668,7 @@ Well, I didn't say that the Bible is literal. A couple times during the conversa
 Okay, so the being could be God, or it could be an alien, or some other.
 
 [02:03:42] Michael Heiser:  
-Well, in terms of an alien, I mean, if again, we I think we have to be on the same page here. I I kind of think we are. I define alien as an extraterrestrial life form that is the product of evolution, and so that's quite different than God. So there's a disconnect there. You'd have to I'd have to hear what you thought about that.
+Well, in terms of an alien, I mean, if again, we I think we have to be on the same page here. I I kind of think we are. I define the alien as an extraterrestrial life form that is the product of evolution, and so that's quite different than God. So there's a disconnect there. You'd have to I'd have to hear what you thought about that.
 
 [02:04:05] Caller 1:  
 Okay, because in terms of other civilizations or God or Adam and Eve, I mean, I look at the Bible and it depends. You take some passages as literal, some as metaphoric, and again, you went back to the author, the writers of the Bible. How can you prove that what they've written in the Bible itself is literal or metaphoric, or you know what's what. What do you think about that?
@@ -1489,10 +1489,10 @@ Hey Roswell's Art. Thanks for having me on. Just a quick question, Doctor. I was
 Yeah, are you referring to young Earth creationists, like recent Earth?
 
 [03:25:50] Caller 17:  
-Yeah, yeah.
+Yeah.
 
 [03:25:51] Michael Heiser:  
-I would be in the old Earth camp. Although I have to say I'm not offended by the idea because yeah, if God created everything immediate, who am I to say He couldn't do that? But I think we need to take you know science seriously, and I think a lot of it points to old Earth. And I know there's arguments on both sides, but I would be more predisposed to be in the old Earth camp.
+Yeah, I would be in the old Earth camp. Although I have to say I'm not offended by the idea because yeah, if God created everything immediate, who am I to say He couldn't do that? But I think we need to take you know science seriously, and I think a lot of it points to old Earth. And I know there's arguments on both sides, but I would be more predisposed to be in the old Earth camp.
 
 [03:26:15] Art Bell:  
 Okay, we're wrapping it up. We're out of time, Mike. I want to thank you for being here. It's been very stimulating, and at times confusing, but all in all, a wonderful appearance. And I'm sure we'll have you back again. And your website again is

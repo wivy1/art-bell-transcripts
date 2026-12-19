@@ -889,10 +889,10 @@ I'll tell you this. I think the two people who made the predictions about artifa
 Hello. This is John from Los Angeles.
 
 [00:46:06] Art Bell:  
-Hello, John, L.A. Huh? L.A.
+Hello, John, L.A. Huh?
 
-[00:46:09] Caller 11 (John):  
-My compliments to your unique radio show and your illustrious career, Mr. Bell.
+[00:46:08] Caller 11 (John):  
+L.A. My compliments to your unique radio show and your illustrious career, Mr. Bell.
 
 [00:46:14] Art Bell:  
 Thank you. And speak up right into that phone. You're going to have to yell at us.
