@@ -1607,7 +1607,13 @@ That are very similar to everybody else. Some of the times they wear head coveri
 That's correct.
 
 [02:19:13] Eric Brende:  
-But even in the more liberal groups, sometimes they don't. So you were with the Old Orders. I was with a group that was with the Old Order, whether it was Mennonite, Amish, or Hutterite. I don't want to say because I don't want to give too many clues to their identity. That's why I nickname Minimites, because the one characteristic they really have is that they minimize the use of technology.
+But even in the more liberal groups, sometimes they don't.
+
+[02:19:17] Caller 1 (Alan):  
+So you were with the Old Orders?
+
+[02:19:19] Eric Brende:  
+I was with a group that was with the Old Order, whether it was Mennonite, Amish, or Hutterite. I don't want to say because I don't want to give too many clues to their identity. That's why I nickname Minimites, because the one characteristic they really have is that they minimize the use of technology.
 
 [02:19:40] Art Bell:  
 So, all right. So we're past that caller. Anything else?

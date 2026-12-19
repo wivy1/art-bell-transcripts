@@ -272,16 +272,16 @@ Only because people have asked me so much, and I was trying to figure out what's
 Do you think most families in America are dysfunctional?
 
 [00:17:49] Ellen Muth:  
-Dysfunctional? Oh, absolutely. I think I'm ashamed to say that, but it seems as though everyone I know has some kind of dysfunctional family, you know, obstacles that are, you know, basically things that you think you may be able to fix, but you really can't because once your parents get set, you know, they're set in their ways. And like my dad is 64 years old, there's no way I'm going to change him. And if we want to be dysfunctional, the best way it is. And I honestly believe, from all the people I've met with all my traveling and everything, everyone has a dysfunctional family.
+Dysfunctional? Oh, absolutely. I think I'm ashamed to say that, but it seems as though everyone I know has some kind of dysfunctional family, you know, obstacles that are, you know, basically things that you think you may be able to fix, but you really can't because once your parents get set, you know, they're set in their ways. And like my dad is 64 years old, there's no way I'm going to change him. And if we want to be dysfunctional, then that's the way it is. And I honestly believe, from all the people I've met with all my traveling and everything, everyone has a dysfunctional family.
 
 [00:18:32] Art Bell:  
-Your mom in the show is so dysfunctional. She is the most generally unhappy woman that I've
+Your mom in the show is so dysfunctional. She is the most generally unhappy woman-
 
 [00:18:38] Ellen Muth:  
-Ever seen in my whole life.
+I was just about to say that, yeah.
 
 [00:18:40] Art Bell:  
-I was just about to say that, yeah. That I've ever seen in my whole life. I wonder if in the program you will somehow come to reconcile with her, or there's, you know, they keep your family and your sister and your mom in the show, so it hints that somewhere down the line there's going to be a more interaction between you and your former family.
+That I've ever seen in my whole life. I wonder if in the program you will somehow come to reconcile with her, or there's, you know, they keep your family and your sister and your mom in the show, so it hints that somewhere down the line there's going to be a more interaction between you and your former family.
 
 [00:18:57] Ellen Muth:  
 Right, and you know, one of the things I've heard from the majority of my fans, you know, in mail, you know, like through the mail or in person, is that they love the family dynamics, you know, with Joy and Reggie, Reggie being my sister, and it's very true. It's kind of heartwarming, but at the same time, it's very dark and depressing. But it's just it's a good contrast, you know, because it kind of evens itself out, and I mean I would love to be able to reconcile with my mother at one point, but right now, she's so you know believing that I'm just some psycho girl who keeps coming to her house and stalking them. So I couldn't really tell you right now as to whether or not they will or will not.
