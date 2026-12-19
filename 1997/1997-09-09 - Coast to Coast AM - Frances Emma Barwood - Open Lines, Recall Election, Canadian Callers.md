@@ -923,7 +923,13 @@ You convey it to the people, she wanted that.
 All right. Well, I don't know. I don't know. How do I know that's really from Diana? Yeah, I'm sorry. I have a real problem with these kinds of things because how do I know it's really from Diana? Yeah, I read it. Kind of like the Houdini thing. He said he'd be back. Remember, and he gave code so that they would know if it was really him. As far as I know, nobody's cracked that code yet. And so, a message from Diana without a code. I don't know. West of the Rockies. You're on the air. Hello.
 
 [01:13:17] Caller 13:  
-Hello. Hello. Who's this?
+Hello.
+
+[01:13:17] Art Bell:  
+Hello.
+
+[01:13:18] Caller 13:  
+Who's this?
 
 [01:13:20] Art Bell:  
 Who are you calling?
@@ -941,7 +947,10 @@ There you go.
 No, there you go.
 
 [01:13:28] Caller 13:  
-Well, this is great to be talking with you. I just want to say that I'm a first-time caller calling from Canada. I was actually going to. I was trying to wait for your Canadian hour. That's right.
+Well, this is great to be talking with you. I just want to say that I'm a first-time caller calling from Canada. I was actually going to. I was trying to wait for your Canadian hour.
+
+[01:13:43] Art Bell:  
+That's right.
 
 [01:13:44] Art Bell:  
 Where are you in Canada?

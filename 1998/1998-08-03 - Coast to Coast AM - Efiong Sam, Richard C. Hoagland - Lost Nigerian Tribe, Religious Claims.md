@@ -2738,7 +2738,13 @@ You are, huh? Where are you calling from?
 I'm from Bloomie. I'm from Minnesota, and I'm 12 years old.
 
 [03:01:57] Art Bell:  
-12 years old? Yeah. In Minnesota, let's see. In Minnesota, it's got to be like after four o'clock in the morning.
+12 years old?
+
+[03:01:58] Caller 29 (Felicia):  
+Yeah.
+
+[03:01:59] Art Bell:  
+In Minnesota, let's see. In Minnesota, it's got to be like after four o'clock in the morning.
 
 [03:02:07] Caller 29 (Felicia):  
 I know. It is four o'clock in the morning.
