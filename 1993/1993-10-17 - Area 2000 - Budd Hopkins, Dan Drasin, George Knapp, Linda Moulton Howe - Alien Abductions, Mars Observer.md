@@ -72,10 +72,10 @@ Wow, that really does earn a wow. Do you have a copy of it, George?
 I do.
 
 [00:09:12] Art Bell:  
-You do.
+You do?
 
 [00:09:12] George Knapp:  
-Do, and it'll blow you away.
+I do, and it'll blow you away.
 
 [00:09:16] Art Bell:  
 I would like to see that, George.
@@ -145,7 +145,7 @@ That is the astronomers' point of view today in Boulder at this large planetary 
 How big? Do you have any idea how large these objects are?
 
 [00:14:18] Linda Moulton Howe:  
-No, the only description that I have heard is a comet-like body that is preceding a series of 17 or 19 asteroid-like, which would be rocky bodies. Each one would be directed into the gaseous planet of Jupiter. Whether anything like this has happened before, they don't know. Maybe no one knows for sure. But at least in terms of the scientists meeting here today, there is no reason they are interested. They were trying to monitor what happens. They are from just the conversation this afternoon, though. They're not expecting there to be any impact on the Earth, and they said that with some strength.
+No, the only description that I have heard is a comet-like body that is preceding a series of 17 or 19 asteroid-like, which would be rocky bodies. Each one would be directed into the gaseous planet of Jupiter. Whether anything like this has happened before, they don't know. Maybe no one knows for sure. But at least in terms of the scientists meeting here today, they're interested. They will try to monitor what happens. They are from just the conversation this afternoon, though. They're not expecting there to be any impact on the Earth, and they said that with some strength.
 
 [00:15:00] Art Bell:  
 George talked about a strong sense of foreboding that seems either to be connected to that or separate from it. But he's getting it. He said from just about everybody. Are you getting that same sense, Linda?
@@ -334,7 +334,7 @@ Right.
 But we got all turned around, and you got the wrong day, and then we got the wrong time. And but here you are, back in New York.
 
 [00:32:30] Budd Hopkins:  
-Yeah.
+I'm here. Yeah.
 
 [00:32:30] Art Bell:  
 All right. You've been able to listen to quite a bit this evening. Any reaction to what you've heard so far?
@@ -409,7 +409,7 @@ In other words, people are put down in the wrong place, or with the wrong clothe
 But the alien haste, I think, signals something in a strange way, it signals that they're working too hard, too fast. I guess some kind of deadline would be the deduction we could make, and those all may be wrong deductions.
 
 [00:40:39] Art Bell:  
-All right, here's a question for you, Budd. During these abductions, have there ever been cases where the person abducted is with several other people that they're able to then describe to you, or is it a person always singly abducted without another human being ever being?
+All right, here's a question for you, Budd. During these abductions, have there ever been cases where the person abducted is with several other people that they're able to then describe to you, or is it a person always singly abducted without another human being ever being there?
 
 [00:40:58] Budd Hopkins:  
 No, in many, many cases, people are abducted in groups. I have two cases where there's seven people abducted simultaneously, all remembering the same story. John Carpenter just gave a lecture at the conference I spoke at in Houston yesterday.
@@ -680,7 +680,7 @@ Yes, I became a walk-in when I was 17 years old. And I've unfortunately have a d
 Well, we certainly are working to hope that the government can change its policy about ridiculing people who have had UFO experiences. The official government policy comes down in its practical implications to one very simple idea: anyone who says they've had abduction experiences or sightings, for that matter, are either lying, desperately mistaken, or somehow psychologically deluded, and this is of course a terrible thing.
 
 [01:03:07] Art Bell:  
-And I thank you for your comments, sir. Thank you very much. Okay, I'm not sure, but even if I let's say I were a business person or somebody with pretty good career underway, and I had an abduction experience, frankly, but I don't know that I'd relate it to anybody.
+And I thank you for your comments, sir. Thank you very much. Okay, I'm not sure, but even if I let's say I were a business person or somebody with pretty good career underway, and I had an abduction experience, frankly, Budd, I don't know that I'd relate it to anybody.
 
 [01:03:25] Budd Hopkins:  
 Well, I advise people I work with abductees not to go public because there are hidden risks.
@@ -1406,7 +1406,7 @@ Huh. All right. Thank you very much for relating that. Very much. Sorry we didn'
 Yep.
 
 [01:46:55] Art Bell:  
-It has been again wonderful, and I'm sure we'll connect again. But, I will try and get your address out one more time here. It's IF, I-F, Box 30233, New York, New York 10011. And Budd, anything in particular that you want to hear about?
+It has been again wonderful, and I'm sure we'll connect again, Budd. I will try and get your address out one more time here. It's IF, I-F, Box 30233, New York, New York 10011. And Budd, anything in particular that you want to hear about?
 
 [01:47:14] Budd Hopkins:  
 Well, again, if people feel that they may have had this sort of experience, abduction experiences, and it's causing them a little anxiety and trouble, they would like to get some information about whether or not they should explore it and how to go about it. Those are the people I'd like to hear from.

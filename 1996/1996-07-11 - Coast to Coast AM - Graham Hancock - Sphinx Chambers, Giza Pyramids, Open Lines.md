@@ -1387,283 +1387,286 @@ Yeah.
 Well, I think the the intent of the machine was far more serious, but well, but you know, I mean, if you need hair, fine. Any port in a storm, you know. Any port in a storm. Look, all right. Thank you. I, you know, a lot of people worry about their hair, and I wonder why that is. Says he, who still has a full head at fifty-one. I'm lucky. So I guess if I was losing it, I would certainly feel a different way. And you know, I it's funny. I talk to my wife, and of course myself. I have a mustache, and it's graying out now. I'm beginning to get gray hairs in it. Yes, indeed. And then I listen to my lovely wife, who has very long hair, very long hair. And every now and then she will say, "Look, a gray hair," and she used to pluck them from her head. And I finally talked her out of it. And I said, "Look, let it occur naturally. It'll be beautiful, and it will." I, I have this. She doesn't wear makeup. My wife never wears makeup. All natural, and I feel the same way about hair. I think it's rather beautiful. There's nothing so horrible about the aging process. It simply is a sign of transition. Nothing to fear. In fact, it holds its own natural beauty. Now, I don't know if that communicates anything to you. Maybe it sounds like, as hype meister Gerhart now banned forevermore from this show, would say " psycho babble," but it is indeed the way I feel.
 
 [02:22:48] Art Bell:  
-First time caller line, you're on the air. Hi. Hello there. Going once, going twice. Okay. Are you there? Yeah. Go. Hi, you know this is. All right. Well, I don't know what that was, but I'm not listening. East of the Rockies, you're on the air.
+West of the Rockies, you're on the air. Hi.
 
-[02:23:05] Caller 22 (Kansas Corn-servative):  
-Hello, Art Bell.
-
-[02:23:06] Art Bell:  
-Hi.
-
-[02:23:07] Caller 22 (Kansas Corn-servative):  
-This is the Kansas Corn-servative.
-
-[02:23:09] Art Bell:  
-Yes, sir.
-
-[02:23:10] Caller 22 (Kansas Corn-servative):  
-Hey, I just listened to what you said about your wife getting gray hair.
-
-[02:23:13] Art Bell:  
-Yeah.
-
-[02:23:15] Caller 22 (Kansas Corn-servative):  
-She doesn't have to. I started turning white when I was 23.
-
-[02:23:18] Art Bell:  
-Yep.
-
-[02:23:19] Caller 22 (Kansas Corn-servative):  
-And now I'm getting it back to its natural color, but I'm not dyeing it.
-
-[02:23:22] Art Bell:  
-How are you doing it?
-
-[02:23:23] Caller 22 (Kansas Corn-servative):  
-It's a copper shortage.
-
-[02:23:25] Art Bell:  
-Ah, in other words, minerals.
-
-[02:23:27] Caller 22 (Kansas Corn-servative):  
-You get it. I'm taking colloidal minerals that contain copper, and I'm beginning to grow dark hair again.
-
-[02:23:34] Art Bell:  
-Are you also taking colloidal silver?
-
-[02:23:38] Caller 22 (Kansas Corn-servative):  
-Oh yes,
-
-[02:23:38] Art Bell:  
-Yes, yes. I've heard a lot of good things, but again, you know, take all the silver and copper you want. The time is going to come when your hair is going to get gray. I mean, the aging process is a degenerative process. It's not necessarily the end of everything. It's just eventually going to be the end of you, and it's not necessarily a horrible thing. It's just a natural thing. I mean, we grow older. That is the way.
-
-[02:24:04] Caller 22 (Kansas Corn-servative):  
-Well, you know, death is just nature's way of telling you to slow down. That's—that's not what I called for. I wanted to get in while Graham was there,
-
-[02:24:12] Art Bell:  
-but you didn't.
-
-[02:24:13] Caller 22 (Kansas Corn-servative):  
-I know.
-
-[02:24:14] Art Bell:  
-So look,
-
-[02:24:14] Caller 22 (Kansas Corn-servative):  
-naturally lucky.
-
-[02:24:15] Art Bell:  
-Do you want to hold on during the break?
-
-[02:24:17] Caller 22 (Kansas Corn-servative):  
-Yeah.
-
-[02:24:18] Art Bell:  
-All right, hold on during the break then. Break it is at the bottom of the hour. You're listening to CBC.
-
-[02:25:34] Art Bell:  
-It's not the Egyptian desert, but we sure are here in the southwestern desert. A good place to be, and guess what, folks? It's been raining here. Ah, the news is not necessarily good. The hurricane Bertha, maintaining winds of about 80 miles an hour, and it's big, and it is going to make landfall probably, probably in the next six hours or so, according to CNN, and probably in the Carolina, South Carolina is what they expect. We'll see. It's just not predictable. The other news breaking at this hour is there has been another explosion on a public bus in Moscow this morning. The second one in two days. This time, one dead, 27 injured. It's probably Chechens doing it. Moscow is not a safe place at the moment, but it's a big place, and like every place else, subject to terrorism. I nevertheless continue to maintain that I shall go to Moscow next month with my family. I want to see it, and for those of you who inevitably continue to write to me, and I'm getting a lot of faxes saying " Don't do it, don't go." Look, life is short, and you do what you do. You do what you want to do, and what I want to do is go and see it. So there's risk in everything. When you cross the street, there is risk in living. There is risk in living near fault lines and tornado country and hurricane country. There is risk in all of it. East of the Rockies, you're back on the air again. Hi.
-
-[02:27:24] Caller 22 (Kansas Corn-servative):  
-Yes, I am. Hey, I was just thinking what you were saying there. Is there any chance if I'd send you the money, you could take out one of these million-dollar travel policies and name me as your beneficiary while you're gone over there, just in case?
-
-[02:27:35] Art Bell:  
-No.
-
-[02:27:36] Caller 22 (Kansas Corn-servative):  
-Well,
-
-[02:27:36] Art Bell:  
-but I mean you can send me the money if you want. But
-
-[02:27:41] Caller 22 (Kansas Corn-servative):  
-Hey, what I originally called in for while Graham was there, I know we don't quote the Bible on, uh, your show, but we can paraphrase it.
-
-[02:27:48] Art Bell:  
-You can talk about it. Yes, you can.
-
-[02:27:49] Caller 22 (Kansas Corn-servative):  
-There's a passage, I believe it's in Isaiah, that's rather interesting. It says, depending upon what translation you read, says there is a a pillar and a monument, or some of the others say an altar, to God Almighty in the center of and at the border of Egypt. Now, most people assume they're talking about a pillar on one border and a monument over in the center someplace. But interestingly enough, there's upper and lower Egypt, and the Great Pyramid of Giza sits right at the boundary between upper and lower Egypt. it also sits smack dab in the middle of both of them. So I think they're talking about one thing.
-
-[02:28:36] Art Bell:  
-One of the things that struck me during that whole interview was his belief in reincarnation, followed by his statement with regard to the way he feels about the Sphinx and the the whole Giza area of the pyramids, that it is in effect an alarm clock for mankind, that we are meant to be at about this time to to learn the knowledge that is within, but that when we do, it will reveal to us that we've been doing it all the wrong way.
-
-[02:29:15] Caller 22 (Kansas Corn-servative):  
-Wouldn't wouldn't surprise me a bit.
-
-[02:29:17] Art Bell:  
-Yeah, it wouldn't surprise me a bit either. And not to glorify the guy who sat in that little cabin and blew people up who are involved in technology.
-
-[02:29:27] Caller 22 (Kansas Corn-servative):  
-That's quite a cabin.
-
-[02:29:30] Art Bell:  
-Yeah, quite a cabin. All right, thank you very much for the call, sir, and have a good morning. I'm still thinking very very hard about all of that. This was really an interesting program.
-
-[02:29:40] Art Bell:  
-First-time caller line, you're on the air. Hi.
-
-[02:29:43] Caller 23:  
-Oh, hi. Hi, Mr. Bell. My name is Sixma, and I'm from Berkeley, California. I just was really fascinated by your program with Mr. Graham Hancock.
-
-[02:29:54] Art Bell:  
-Yes.
-
-[02:29:55] Caller 23:  
-And I was just-did he talk about the Dogon?
-
-[02:29:58] Art Bell:  
-Not to my knowledge.
-
-[02:29:59] Caller 23:  
-Okay. Do you know who the Dogon are?
-
-[02:30:01] Art Bell:  
-Not to no.
-
-[02:30:02] Caller 23:  
-Oh, okay. They're a tribe of—in west—in the West African nation of Mali, and they have like profound information about the star systems. Like they knew about the double star system of Sirius, like the little tiny dwarf star and the main, the big, the big, the big Sirius star. They knew about that long before it was discovered.
-
-[02:30:21] Art Bell:  
-Yes.
-
-[02:30:22] Caller 23:  
-And I just thought, like maybe they might have insight into like ancient Egyptian like rites and stuff like that. I don't know if you if you had you know any kind of like ideas about that, but I guess you don't.
-
-[02:30:33] Art Bell:  
-No, I'm sorry, I don't. I—Graham Hancock, I am not. I hear a cat in the background.
-
-[02:30:39] Caller 23:  
-Oh yeah, he's my my two cats.
-
-[02:30:41] Art Bell:  
-Your two cats. Hey, do you hear that story I read about the cat a little while ago?
-
-[02:30:45] Caller 23:  
-Yeah, I'm I'm really happy that they were able to save the cat.
-
-[02:30:48] Art Bell:  
-Now that's an amazing thing. That to me is absolutely amazing.
-
-[02:30:52] Caller 23:  
-Yeah, I know. I'm telling you, cats are a lot smarter than people think.
-
-[02:30:57] Art Bell:  
-Even though Graham said it wasn't true, I really love that line that I had earlier. I don't know if you heard it, but it said, "The ancient Egyptians worshipped cats as gods. Cats, cats have never forgotten this."
-
-[02:31:11] Caller 23:  
-Oh yeah, I believe it. Hey,
-
-[02:31:14] Art Bell:  
-listen. I rarely do this, but do me a favor.
-
-[02:31:18] Caller 23:  
-Sure.
-
-[02:31:18] Art Bell:  
-Turn your radio up.
-
-[02:31:20] Caller 23:  
-Turn my radio up?
-
-[02:31:21] Art Bell:  
-Yep.
-
-[02:31:22] Caller 23:  
-Okay. Can you hold on?
-
-[02:31:22] Art Bell:  
-Yeah, I can hold.
-
-[02:31:24] Caller 23:  
-Okay, hold on.
-
-[02:31:24] Art Bell:  
-I'll wait. It's my eternal cat experiment. I love this. I want her to. We'll hear it beginning to echo here in a moment. Six seconds in the past. Talk radio is always six seconds in past. Protect the career of—
-
-[02:31:41] Caller 23:  
-Hello?
-
-[02:31:41] Art Bell:  
-Hello there.
-
-[02:31:42] Caller 23:  
-Hi. Okay. Loud enough?
-
-[02:31:44] Art Bell:  
-Is it is it up?
-
-[02:31:45] Caller 23:  
-Yeah.
-
-[02:31:46] Art Bell:  
-All right, hold on. I'm going to do something here. What I want to do is I want you to note your cat's reaction. Are you ready?
-
-[02:31:52] Caller 23:  
-Okay.
-
-[02:31:52] Art Bell:  
-Okay, here we go. All right, now it's going to be about six seconds, and then it's going to air. I want to see what they do. Here we go.
-
-[02:32:02] Caller 23:  
-We're just sitting here.
-
-[02:32:04] Art Bell:  
-Yeah.
-
-[02:32:07] Caller 23:  
-Oh, that's so funny. Now my older cat just like turned her head, but she's like not really fazed.
-
-[02:32:15] Art Bell:  
-Some cats, some cats, it it doesn't faze them a bit. Other cats absolutely go berserk. I'm convinced that is the cat, the sound that every cat knows of a cat having its tail stepped on.
-
-[02:32:27] Caller 23:  
-Oh yeah, yeah, that's what she sounds like when you. Well, I not try not to, but like whenever that accident does happen.
-
-[02:32:34] Art Bell:  
-Yeah, right on that. All right, listen. Thank you, dear.
-
-[02:32:38] Caller 23:  
-Okay, you're welcome. I appreciate talking to you.
-
-[02:32:40] Art Bell:  
-You too. That's Berserkly. By the way, I guess I've got to tell you something this morning. Robert Morning Sky, the Native American who has been my guest, was the victim of a hit and run driver. Robert Morning Sky has issued a statement to the world through the internet and elsewhere that he will no longer appear publicly. Robert Morning Sky is said to have received the final Hopi prophecies. I received a—he's in hiding now, in fear of his life. I received a communication from directly from Mr. Morning Sky yesterday. He's willing to appear on my program. Maybe, tonight. And I thought I would let you all know. I'll be talking to him later today, and I may or may not make such arrangements. It's not a done deal. But under the circumstances, I'm tempted to take advantage of it. Just thought you ought to know. West of the Rockies, you're on the air. Hi.
-
-[02:34:02] Caller 24:  
+[02:22:51] Caller 22:  
 Hello, Art.
 
-[02:34:03] Art Bell:  
+[02:22:52] Art Bell:  
 Yes, sir.
 
-[02:34:04] Caller 24:  
+[02:22:53] Caller 22:  
 I would just like for you to tell some of your skeptics that if they will take the time to go out and buy Hancock's stories, *The Sign and the Seal*, I know, and also *Fingerprints of the Gods*, it will change their way of thinking about certain things.
 
-[02:34:24] Art Bell:  
+[02:23:13] Art Bell:  
 Look, I, sir, sir, sir, I don't mind skeptics. I, I like intelligent conversation, intelligent discourse, even intelligent dissent. It's all fine, and we can sit here and fight intellectually about things, but I know who you're referring to, and I've had it with that guy. I'm not putting up with that kind of stuff anymore. Skeptics, fine. Idiots, not.
 
-[02:34:50] Caller 24:  
+[02:23:39] Caller 22:  
 He's a pain in the neck. I'll tell you, I did listen to him. That's the first time I've ever heard him tonight. I listen to you every now and then, and I had never heard of Graham Hancock until I listened to your program. It's been about three weeks ago, and I went right out and got the got the books, and I did. I haven't got the Secret of the Sphinx yet, but I intend to get it.
 
-[02:35:09] Art Bell:  
+[02:23:58] Art Bell:  
 *The Message of the Sphinx*, actually. It's actually called *The Message of the Sphinx*.
 
-[02:35:14] Caller 24:  
+[02:24:03] Caller 22:  
 The message of the Sphinx. That's right.
 
-[02:35:16] Art Bell:  
+[02:24:05] Art Bell:  
 Where Where are you, by the way?
 
-[02:35:17] Caller 24:  
+[02:24:06] Caller 22:  
 I'm in the Freeland, Washington. That's you know that's in the San Juan Islands on Whidbey Island.
 
-[02:35:23] Art Bell:  
+[02:24:12] Art Bell:  
 Oh yes, way out there. Well, you know what Mr. Hancock had to say may have been many things, but one thing it sure as hell wasn't was psycho babble.
 
-[02:35:31] Caller 24:  
+[02:24:20] Caller 22:  
 Yeah.
 
-[02:35:31] Art Bell:  
+[02:24:20] Art Bell:  
 I appreciate your call. Thank you very much.
+
+[02:24:22] Art Bell:  
+First time caller line, you're on the air. Hi. Hello there. Going once, going twice. Okay. Are you there? Yeah. Go. Hi, you know this is. All right. Well, I don't know what that was, but I'm not listening. East of the Rockies, you're on the air.
+
+[02:24:39] Caller 23 (Kansas Corn-servative):  
+Hello, Art Bell.
+
+[02:24:40] Art Bell:  
+Hi.
+
+[02:24:41] Caller 23 (Kansas Corn-servative):  
+This is the Kansas Corn-servative.
+
+[02:24:43] Art Bell:  
+Yes, sir.
+
+[02:24:44] Caller 23 (Kansas Corn-servative):  
+Hey, I just listened to what you said about your wife getting gray hair.
+
+[02:24:47] Art Bell:  
+Yeah.
+
+[02:24:49] Caller 23 (Kansas Corn-servative):  
+She doesn't have to. I started turning white when I was 23.
+
+[02:24:52] Art Bell:  
+Yep.
+
+[02:24:53] Caller 23 (Kansas Corn-servative):  
+And now I'm getting it back to its natural color, but I'm not dyeing it.
+
+[02:24:56] Art Bell:  
+How are you doing it?
+
+[02:24:57] Caller 23 (Kansas Corn-servative):  
+It's a copper shortage.
+
+[02:24:59] Art Bell:  
+Ah, in other words, minerals.
+
+[02:25:01] Caller 23 (Kansas Corn-servative):  
+You get it. I'm taking colloidal minerals that contain copper, and I'm beginning to grow dark hair again.
+
+[02:25:08] Art Bell:  
+Are you also taking colloidal silver?
+
+[02:25:12] Caller 23 (Kansas Corn-servative):  
+Oh yes,
+
+[02:25:12] Art Bell:  
+Yes, yes. I've heard a lot of good things, but again, you know, take all the silver and copper you want. The time is going to come when your hair is going to get gray. I mean, the aging process is a degenerative process. It's not necessarily the end of everything. It's just eventually going to be the end of you, and it's not necessarily a horrible thing. It's just a natural thing. I mean, we grow older. That is the way.
+
+[02:25:38] Caller 23 (Kansas Corn-servative):  
+Well, you know, death is just nature's way of telling you to slow down. That's—that's not what I called for. I wanted to get in while Graham was there,
+
+[02:25:46] Art Bell:  
+but you didn't.
+
+[02:25:47] Caller 23 (Kansas Corn-servative):  
+I know.
+
+[02:25:48] Art Bell:  
+So look,
+
+[02:25:48] Caller 23 (Kansas Corn-servative):  
+naturally lucky.
+
+[02:25:49] Art Bell:  
+Do you want to hold on during the break?
+
+[02:25:51] Caller 23 (Kansas Corn-servative):  
+Yeah.
+
+[02:25:52] Art Bell:  
+All right, hold on during the break then. Break it is at the bottom of the hour. You're listening to CBC.
+
+[02:27:08] Art Bell:  
+It's not the Egyptian desert, but we sure are here in the southwestern desert. A good place to be, and guess what, folks? It's been raining here. Ah, the news is not necessarily good. The hurricane Bertha, maintaining winds of about 80 miles an hour, and it's big, and it is going to make landfall probably, probably in the next six hours or so, according to CNN, and probably in the Carolina, South Carolina is what they expect. We'll see. It's just not predictable. The other news breaking at this hour is there has been another explosion on a public bus in Moscow this morning. The second one in two days. This time, one dead, 27 injured. It's probably Chechens doing it. Moscow is not a safe place at the moment, but it's a big place, and like every place else, subject to terrorism. I nevertheless continue to maintain that I shall go to Moscow next month with my family. I want to see it, and for those of you who inevitably continue to write to me, and I'm getting a lot of faxes saying " Don't do it, don't go." Look, life is short, and you do what you do. You do what you want to do, and what I want to do is go and see it. So there's risk in everything. When you cross the street, there is risk in living. There is risk in living near fault lines and tornado country and hurricane country. There is risk in all of it. East of the Rockies, you're back on the air again. Hi.
+
+[02:28:58] Caller 23 (Kansas Corn-servative):  
+Yes, I am. Hey, I was just thinking what you were saying there. Is there any chance if I'd send you the money, you could take out one of these million-dollar travel policies and name me as your beneficiary while you're gone over there, just in case?
+
+[02:29:09] Art Bell:  
+No.
+
+[02:29:10] Caller 23 (Kansas Corn-servative):  
+Well,
+
+[02:29:10] Art Bell:  
+but I mean you can send me the money if you want. But
+
+[02:29:15] Caller 23 (Kansas Corn-servative):  
+Hey, what I originally called in for while Graham was there, I know we don't quote the Bible on, uh, your show, but we can paraphrase it.
+
+[02:29:22] Art Bell:  
+You can talk about it. Yes, you can.
+
+[02:29:23] Caller 23 (Kansas Corn-servative):  
+There's a passage, I believe it's in Isaiah, that's rather interesting. It says, depending upon what translation you read, says there is a a pillar and a monument, or some of the others say an altar, to God Almighty in the center of and at the border of Egypt. Now, most people assume they're talking about a pillar on one border and a monument over in the center someplace. But interestingly enough, there's upper and lower Egypt, and the Great Pyramid of Giza sits right at the boundary between upper and lower Egypt. it also sits smack dab in the middle of both of them. So I think they're talking about one thing.
+
+[02:30:10] Art Bell:  
+One of the things that struck me during that whole interview was his belief in reincarnation, followed by his statement with regard to the way he feels about the Sphinx and the the whole Giza area of the pyramids, that it is in effect an alarm clock for mankind, that we are meant to be at about this time to to learn the knowledge that is within, but that when we do, it will reveal to us that we've been doing it all the wrong way.
+
+[02:30:49] Caller 23 (Kansas Corn-servative):  
+Wouldn't wouldn't surprise me a bit.
+
+[02:30:51] Art Bell:  
+Yeah, it wouldn't surprise me a bit either. And not to glorify the guy who sat in that little cabin and blew people up who are involved in technology.
+
+[02:31:01] Caller 23 (Kansas Corn-servative):  
+That's quite a cabin.
+
+[02:31:04] Art Bell:  
+Yeah, quite a cabin. All right, thank you very much for the call, sir, and have a good morning. I'm still thinking very very hard about all of that. This was really an interesting program.
+
+[02:31:14] Art Bell:  
+First-time caller line, you're on the air. Hi.
+
+[02:31:17] Caller 24:  
+Oh, hi. Hi, Mr. Bell. My name is Sixma, and I'm from Berkeley, California. I just was really fascinated by your program with Mr. Graham Hancock.
+
+[02:31:28] Art Bell:  
+Yes.
+
+[02:31:29] Caller 24:  
+And I was just-did he talk about the Dogon?
+
+[02:31:32] Art Bell:  
+Not to my knowledge.
+
+[02:31:33] Caller 24:  
+Okay. Do you know who the Dogon are?
+
+[02:31:35] Art Bell:  
+Not to no.
+
+[02:31:36] Caller 24:  
+Oh, okay. They're a tribe of—in west—in the West African nation of Mali, and they have like profound information about the star systems. Like they knew about the double star system of Sirius, like the little tiny dwarf star and the main, the big, the big, the big Sirius star. They knew about that long before it was discovered.
+
+[02:31:55] Art Bell:  
+Yes.
+
+[02:31:56] Caller 24:  
+And I just thought, like maybe they might have insight into like ancient Egyptian like rites and stuff like that. I don't know if you if you had you know any kind of like ideas about that, but I guess you don't.
+
+[02:32:07] Art Bell:  
+No, I'm sorry, I don't. I—Graham Hancock, I am not. I hear a cat in the background.
+
+[02:32:13] Caller 24:  
+Oh yeah, he's my my two cats.
+
+[02:32:15] Art Bell:  
+Your two cats. Hey, do you hear that story I read about the cat a little while ago?
+
+[02:32:19] Caller 24:  
+Yeah, I'm I'm really happy that they were able to save the cat.
+
+[02:32:22] Art Bell:  
+Now that's an amazing thing. That to me is absolutely amazing.
+
+[02:32:26] Caller 24:  
+Yeah, I know. I'm telling you, cats are a lot smarter than people think.
+
+[02:32:31] Art Bell:  
+Even though Graham said it wasn't true, I really love that line that I had earlier. I don't know if you heard it, but it said, "The ancient Egyptians worshipped cats as gods. Cats, cats have never forgotten this."
+
+[02:32:45] Caller 24:  
+Oh yeah, I believe it. Hey,
+
+[02:32:48] Art Bell:  
+listen. I rarely do this, but do me a favor.
+
+[02:32:52] Caller 24:  
+Sure.
+
+[02:32:52] Art Bell:  
+Turn your radio up.
+
+[02:32:54] Caller 24:  
+Turn my radio up?
+
+[02:32:55] Art Bell:  
+Yep.
+
+[02:32:56] Caller 24:  
+Okay. Can you hold on?
+
+[02:32:56] Art Bell:  
+Yeah, I can hold.
+
+[02:32:58] Caller 24:  
+Okay, hold on.
+
+[02:32:58] Art Bell:  
+I'll wait. It's my eternal cat experiment. I love this. I want her to. We'll hear it beginning to echo here in a moment. Six seconds in the past. Talk radio is always six seconds in past. Protect the career of—
+
+[02:33:15] Caller 24:  
+Hello?
+
+[02:33:15] Art Bell:  
+Hello there.
+
+[02:33:16] Caller 24:  
+Hi. Okay. Loud enough?
+
+[02:33:18] Art Bell:  
+Is it is it up?
+
+[02:33:19] Caller 24:  
+Yeah.
+
+[02:33:20] Art Bell:  
+All right, hold on. I'm going to do something here. What I want to do is I want you to note your cat's reaction. Are you ready?
+
+[02:33:26] Caller 24:  
+Okay.
+
+[02:33:26] Art Bell:  
+Okay, here we go. All right, now it's going to be about six seconds, and then it's going to air. I want to see what they do. Here we go.
+
+[02:33:36] Caller 24:  
+We're just sitting here.
+
+[02:33:38] Art Bell:  
+Yeah.
+
+[02:33:41] Caller 24:  
+Oh, that's so funny. Now my older cat just like turned her head, but she's like not really fazed.
+
+[02:33:49] Art Bell:  
+Some cats, some cats, it it doesn't faze them a bit. Other cats absolutely go berserk. I'm convinced that is the cat, the sound that every cat knows of a cat having its tail stepped on.
+
+[02:34:01] Caller 24:  
+Oh yeah, yeah, that's what she sounds like when you. Well, I not try not to, but like whenever that accident does happen.
+
+[02:34:08] Art Bell:  
+Yeah, right on that. All right, listen. Thank you, dear.
+
+[02:34:12] Caller 24:  
+Okay, you're welcome. I appreciate talking to you.
+
+[02:34:14] Art Bell:  
+You too. That's Berserkly. By the way, I guess I've got to tell you something this morning. Robert Morning Sky, the Native American who has been my guest, was the victim of a hit and run driver. Robert Morning Sky has issued a statement to the world through the internet and elsewhere that he will no longer appear publicly. Robert Morning Sky is said to have received the final Hopi prophecies. I received a—he's in hiding now, in fear of his life. I received a communication from directly from Mr. Morning Sky yesterday. He's willing to appear on my program. Maybe, tonight. And I thought I would let you all know. I'll be talking to him later today, and I may or may not make such arrangements. It's not a done deal. But under the circumstances, I'm tempted to take advantage of it. Just thought you ought to know.
 
 [02:35:36] Art Bell:  
 Wildcard line, you're on the air. Top of the morning.
