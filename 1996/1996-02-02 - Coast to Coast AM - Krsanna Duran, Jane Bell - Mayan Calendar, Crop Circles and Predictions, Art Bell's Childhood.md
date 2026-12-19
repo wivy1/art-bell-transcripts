@@ -84,7 +84,7 @@ And it dealt with the Mayan calendar, and it on the the premise that the Mayan c
 All right. Why is it based on fifty-two? In other words, what science is behind that?
 
 [00:17:58] Krsanna Duran:  
-Okay. Well, this is what the whole key to the to the whole subject is. Okay. The Mayan calendar basically has a sacred calendar and a civil calendar. The sacred calendar is a two hundred and sixty-day calendar, and the civil calendar is a three hundred and sixty-day calendar, and the Maya depicted these two calendars like two cogs that were running together, simultaneously, parallel running, and then they synchronized with the same dates every 52 years. So, so if you take if you if you take your 52 as your base number, which it is, then a 52-day cycle is one 365th of a 52-year cycle. So a 52 days is the equivalent of one year in the 52-year cycle. So the calendar is based on the number 52, and there's been a lot of discussions. There's been a lot of debates. Why, why this number fifty-two? What's so important about this number fifty-two?
+Okay. Well, this is what the whole key to the to the whole subject is. Okay. The Mayan calendar basically, it has a sacred calendar and a civil calendar. The sacred calendar is a two hundred and sixty-day calendar, and the civil calendar is a three hundred and sixty-day calendar, and the Maya depicted these two calendars like two cogs that were running together, simultaneously, parallel running, and then they synchronized with the same dates every 52 years. So, so if you take if you if you take your 52 as your base number, which it is, then a 52-day cycle is one 365th of a 52-year cycle. So a 52 days is the equivalent of one year in the 52-year cycle. So the calendar is based on the number 52, and there's been a lot of discussions. There's been a lot of debates. Why, why this number fifty-two? What's so important about this number fifty-two?
 
 [00:19:13] Art Bell:  
 Well, I would like to tell you that I now understand, but I don't. So-
@@ -228,7 +228,7 @@ Okay, so I did some numbers, and I I noticed that the day that those comets bega
 All of this is numerology, isn't it, really?
 
 [00:25:21] Krsanna Duran:  
-No, it's not. We're talking. What we're talking about is a synergic factor of whole systems. That's what 52 really is. But to get you to the point where you see why it is, I have to take you through the sequences and the law of synergy of whole systems is a a principle that Buckminster Fuller used, and the principle is simply that synergy is a factor in whole systems that behaves differently than any of the single parts. So, like using a car as an example of a whole system, you you have it takes a carburetor, it takes batteries, it takes a lot of different individual parts to run that car. Correct. But when it's running, the whole system
+No, it's not. We're talking. What we're talking about is a synergetic factor of whole systems. That's what 52 really is. But to get you to the point where you see why it is, I have to take you through the sequences and the law of synergy of whole systems is a a principle that Buckminster Fuller used, and the principle is simply that synergy is a factor in whole systems that behaves differently than any of the single parts. So, like using a car as an example of a whole system, you you have it takes a carburetor, it takes batteries, it takes a lot of different individual parts to run that car. Correct. But when it's running, the whole system
 
 [00:26:09] Art Bell:  
 Assumes
@@ -396,7 +396,7 @@ And what's so amazing is that they showed up on the date of the eclipse of July 
 So you regard this then, Krsanna, as validation of the accuracy, as you believe it to be, of the Mayan calendar, right?
 
 [00:33:38] Krsanna Duran:  
-Well, there's a little more to it. Yes, I do. And and by the way, the Mayan calendar, in terms of accuracy, predicted eclipses over thousands of years within thirty-three seconds of accuracy. That is an accurate calendar. Well,
+Well, there's a little more to it. Yes, I do. And and by the way, the Mayan calendar, in terms of its accuracy, predicted eclipses over thousands of years within thirty-three seconds of accuracy. That is an accurate calendar. Well,
 
 [00:33:54] Art Bell:  
 That's another good mark of accuracy. Yes. All right. Now, I guess in in the interest of time, Krsanna, I want to know what lies ahead for us. I think you've pretty well established the Mayan calendar seems to be on the mark. Instead of talking about what it has done in the past, I would like to know what the Mayan calendar tells us about the future.
@@ -414,7 +414,7 @@ It just stops. And, and Argüelles said, "Well, why? Why is it stopping?" And he
 All right, Krsanna, you said it yourself. Zecharia Sitchin has written a book called *When Time Began*. Is that when time ends?
 
 [00:35:07] Krsanna Duran:  
-No, it is. It is when we in a cycle of time. Because see, the whole thing is that the Mayan calendar is a cyclic calendar. It correlates huge astronomical cycles, and and in in when the calendar started in in three one one three, all the and you get like seven major numbers. It's really a very complex calendar, but they all read zero zero, zero, zero, zero, zero.
+No, it is. It is when we end a cycle of time. Because see, the whole thing is that the Mayan calendar is a cyclic calendar. It correlates huge astronomical cycles, and and in in when the calendar started in in three one one three, all the and you get like seven major numbers. It's really a very complex calendar, but they all read zero zero, zero, zero, zero, zero.
 
 [00:35:36] Art Bell:  
 The beginning.
@@ -462,7 +462,7 @@ Then your 52-day, 52nd day is May 25th.
 May 25th, right? That's right.
 
 [00:37:24] Krsanna Duran:  
-Okay, and then you still the full cycle was 65 day cycles, but you still have another 13 days. But those 13 days are the heavy ones because the energy, the cycle's been building for 52 days. Then it starts peaking out on the 52nd. On the 52nd, and so I can tell you to look at that window.
+Okay, and then you still the full cycle is a 65-day cycle, so you still have another 13 days. But those 13 days are the heavy ones because the energy, the cycle's been building for 52 days. Then it starts peaking out on the 52nd. On the 52nd, and so I can tell you to look at that window.
 
 [00:37:45] Art Bell:  
 Look at it for what?
@@ -477,7 +477,7 @@ Are you suggesting we were colonized, in effect, by these people?
 Right, and that's what the whole premise of of of.
 
 [00:39:00] Art Bell:  
-Well, now you're in trouble. People are going to say, "What do you mean we were colonized by these people?" The Bible says God created Earth in few days.
+Well, now you're in trouble. People are going to say, "What do you mean we were colonized by these people?" The Bible says God created Earth in a few days.
 
 [00:39:08] Krsanna Duran:  
 Well,
@@ -927,7 +927,7 @@ And
 That's an address that people can reasonably get to and write down. Okay. And so if there's a link to your page, then I think you'll get a lot more people on it because that's an awfully long internet address.
 
 [01:06:21] Krsanna Duran:  
-Yeah, we can get it. We can get a link put in, but I I want to say that my whole goal in this, in what I in what I've done in my research, is to take it out of the area of specialist and put it into the hands of ordinary people who can use it every day.
+Yeah, we can get it. We can get a link put in, but I I want to say that my whole goal in this, in what I in what I've done in my research, is to take it out of the area of specialists and put it into the hands of ordinary people who can use it every day.
 
 [01:06:38] Art Bell:  
 Sure.
@@ -957,7 +957,7 @@ Yeah. Tomorrow we'll do it.
 Okay. Good. So there you go. And now, how hard are the times ahead going to be?
 
 [01:07:30] Krsanna Duran:  
-Very very hard. And I tell you why. Because we have. Well, we're in. Are we're in an. Even if we were not having these cyclic changes, we would be in for some very rough times. Because of the environmental damage that we've caused, and I don't want to go into a crusade about the environmental damage, but it's there.
+Very very hard. And I'll tell you why. Because we have. Well, we're in. Are we're in an. Even if we were not having these cyclic changes, we would be in for some very rough times. Because of the environmental damage that we've caused, and I don't want to go into a crusade about the environmental damage, but it's there.
 
 [01:07:49] Art Bell:  
 Well, don't be afraid to say what you feel. When you say environmental damage, what have we done?
@@ -999,7 +999,7 @@ Yes.
 And so, Gordon, yourself, others predicting all of this in the short term. Now, the Mayan calendar. Did you say 2012? 2012
 
 [01:09:24] Krsanna Duran:  
-At in the winter solstice, which is in December, in the end of December.
+At in the winter solstice, which is in December, at the end of December.
 
 [01:09:28] Art Bell:  
 All right.
@@ -1056,7 +1056,7 @@ Exactly.
 And I see it all around me. I really do. I hear it all around me. The headlines are full of it all around all of us, and so I believe it to be true. Wildcard line, you're on the air with Krsanna Duran. Hi.
 
 [01:12:16] Caller 2:  
-Yes. Yeah, I got a question here, and it's something that I found. I don't in the in the Bible, and I'm really wondering about it. If she knows anything about it.
+Yes. Yeah, I've got a question here, and it's something that I found. I don't in the in the Bible, and I'm really wondering about it. If she knows anything about it.
 
 [01:12:27] Art Bell:  
 All right. Where are you, sir?
@@ -1107,7 +1107,7 @@ Oh yes.
 And and they'll find that there'll be less violence in in their sphere of activity, you know where the med where the people are meditating. So humans really do really do influence their environment, but the environment influences them, and it's not an either-or kind of deal. It's like it should be, we should be cooperating. You know, we understand that we're not the beginning and end of anything.
 
 [01:15:20] Art Bell:  
-In other words, relax and enjoy it because it's going to occur. Krsanna, stay right where you are. We'll be right back to-
+In other words, relax and enjoy it because it's going to occur. Krsanna, stay right where you are. We'll be right back to you.
 
 Back now to Krsanna and Krsanna, are you there?
 
@@ -1238,13 +1238,13 @@ Well, I I kind of had a personal experience, and I really don't want to comment 
 All right, well that's fine, sir. We appreciate it. Without your comment, though, it's hard to respond. First time caller line, you're on the air. Hi.
 
 [01:19:08] Caller 5:  
-Steve Biltman, and look, that's
+Thank you, Bill.
 
 [01:19:10] Art Bell:  
-Not. I don't know what that is. West of the Rockies, you're on the air with Krsanna Duran. Hello. Hello there, going once, going twice, going three times, east of the Rockies. You're on the air with Krsanna Duran.
+And look, that's not good. I don't know what that is. West of the Rockies, you're on the air with Krsanna Duran. Hello. Hello there, going once, going twice, going three times, east of the Rockies. You're on the air with Krsanna Duran.
 
 [01:19:23] Caller 6 (Jeff):  
-Ah yes, it's Jeff from Arkansas.
+Ah yes, this is Jeff from Arkansas.
 
 [01:19:25] Art Bell:  
 Hello, Jeff. How's Arkansas?
@@ -1855,7 +1855,7 @@ My middle son, or? Huh? I think he's like a ghostly figure. I don't know.
 All right. I think you're both on medication. Wildcard line. You're on the air with Ma Bell. Hello. Hello there.
 
 [02:07:05] Caller 15:  
-Oh, hello, Ma Bell. Hi. Hi. You sound like such a sweetheart. I just want to say hi, and I really love your son's show. And I think it must have been really amazing growing up with him, or having him growing up with you.
+Oh, hello, Ma Bell. Hi. Hi. You sound like such a sweetheart. I just want to say hi, and I really love your son's show. And I think it must have been really amazing growing up with him, or have him growing up with you.
 
 [02:07:19] Jane Bell:  
 It certainly was. It was quite an experience.
@@ -1891,16 +1891,16 @@ I just wanted to say that I think your son is delightful, and I'm sure he gets i
 Well, that's very sweet of you.
 
 [02:08:14] Caller 16 (Tim):  
-My questions. First of all, do you get to listen to your son in New York
+My question. First of all, do you get to listen to your son in New York?
 
 [02:08:20] Jane Bell:  
-Every single night? I have a Chihuahua, and I was recently widowed, so the Chihuahua is now my companion, and we listen to him all night. Share a snack in the middle of the night, but if I can't listen to him, then I turn on my Reel-Talk, which tapes the rest of the show.
+Every single night. I have a Chihuahua, and I was recently widowed, so the Chihuahua is now my companion, and we listen to him all night. Share a snack in the middle of the night, but if I can't listen to him, then I turn on my Reel-Talk, which tapes the rest of the show.
 
 [02:08:43] Caller 16 (Tim):  
 Oh, I see. Terrific. Well, that's great. I'm glad to hear that.
 
 [02:08:47] Art Bell:  
-Get to plug in for my sponsor.
+Get the plug in for my sponsor.
 
 [02:08:49] Caller 16 (Tim):  
 That's great too.
@@ -1960,7 +1960,7 @@ Does Art have any brothers and sisters?
 Oh, good question. Yes, he has two sisters. One in Oakland, California, and one in West Hartford, Connecticut. And he was a terrible tease with them when they were growing up.
 
 [02:10:13] Art Bell:  
-Well, there were pains in the neck. They were growing up.
+Well, there were pains in the neck when they were growing up.
 
 [02:10:17] Jane Bell:  
 Well, they have a good relationship now that they're all adults.
@@ -2101,7 +2101,7 @@ Dee.
 Dee. Dee. Hi, Dee. No, I'm not planning on going on the trip, but I think they're going to have a wonderful time, and I do think Trey is planning to take his son with him, which is going to be a first and a wonderful experience for a young man.
 
 [02:13:17] Art Bell:  
-Actually, she she went on the cruise that that I'm about to go on. It was some time ago, didn't you? Roughly that cruise, you've been over that area.
+Actually, she she went on the cruise that that I'm about to go on. It was some time ago, didn't you? Roughly that cruise, you've been over in that area.
 
 [02:13:26] Jane Bell:  
 Yes. Yes.
@@ -2164,7 +2164,7 @@ I have heard that it's a possibility that Long Island might not be there sometim
 Okay. Are you planning to stay there, or are you planning to maybe move back and be closer to Trey?
 
 [02:15:14] Jane Bell:  
-Well, of course that would be wonderful, but my home is on Long Island, and my roots are sort of there. I think almost anywhere you live in this country, there, you know, there are scary
+Well, of course that would be wonderful, but my home is on Long Island, and my roots are sort of there. I think almost anywhere you live in this country, there, you know, there are scary things.
 
 [02:15:29] Art Bell:  
 Things to worry about.
@@ -2396,7 +2396,7 @@ I'm going to put on shorts and a tank top. Two questions for you if I could.
 Sure.
 
 [02:22:33] Caller 26:  
-Art, as you probably are well aware, obviously has very very interesting taste in music, and I'm wondering if you listen to a lot of music, and if so, what kind you like. Yeah. Also, I was curious when Art was a teenager, was he at all, oh, popular with the ladies?
+Art, as you probably are well aware, obviously has very very interesting taste in music, and I'm wondering if you listen to a lot of music, and if so, what kind do you like? And also, I was curious when Art was a teenager, was he at all, oh, popular with the ladies?
 
 [02:22:51] Art Bell:  
 All right, both good questions. Music first.
@@ -2408,7 +2408,7 @@ Okay. So far as music is concerned, I managed to wheedle a copy of Cusco away fr
 So there you are. So she's enjoying, I guess, the music, some of the bumper music. What kind of music do you like otherwise?
 
 [02:23:23] Jane Bell:  
-I like a lot of different kinds, like musical shows and some classical music, kind of the potpourri.
+I like a lot of different kinds, like musical shows and some classical music, kind of a potpourri.
 
 [02:23:32] Art Bell:  
 You like musicals, you know, like Broadway music.
@@ -2420,7 +2420,7 @@ Sure,
 I hate them. All right, and when I was a teenager, he asked about the ladies.
 
 [02:23:42] Jane Bell:  
-He was always very popular with the girls. I won't say that he always. When he was younger, he didn't pay attention to them. But about the time he became a Boy Scout, I think it was about the time he- maybe it was the uniform.
+He was always very popular with the girls. I won't say that he always. When he was younger, he didn't pay any attention to them. But about the time he became a Boy Scout, I think it was about the time he- maybe it was the uniform.
 
 [02:23:56] Art Bell:  
 It was, it was Kathy Jarrett, actually.
@@ -2552,7 +2552,7 @@ So, there you are. When did I begin to show signs of being conservative? Well, m
 Are you the Charlie from the book?
 
 [02:27:51] Art Bell:  
-No, he's he's gone. Yeah, he is the Charlie from the book, right? I'm checking my knuckles now, and there's no blood there, so they can't have been dragging too much. West of the Rockies are on the air with Ma Bell. Hello.
+No, he's he's gone. Yeah, he is the Charlie from the book, right? I'm checking my knuckles now, and there's no blood there, so they can't have been dragging too much. West of the Rockies, you're on the air with Ma Bell. Hello.
 
 [02:28:01] Caller 29:  
 Yes, well, hello, Mama.
@@ -2582,7 +2582,7 @@ Thank you so much.
 We love you. Bye-bye.
 
 [02:28:35] Art Bell:  
-Take care. My mom was a Marine. A Marine, one of the first Marine drill instructors. Now let's ask a little bit about that because people are going to be curious about that. Really were one of the first, weren't you? What made what in the world possessed you? I mean, I I remember my time at Lackland Air Force Base, right? And I remember my drill instructor, meanest sob that I ever ran across in my life. Were you mean like that? Yeah. You know, to the ladies that you were training.
+Take care. My mom was a Marine. A Marine, one of the first Marine drill instructors. Now let's ask a little bit about that because people are going to be curious about that. You really were one of the first, weren't you? What made what in the world possessed you? I mean, I I remember my time at Lackland Air Force Base, right? And I remember my drill instructor, meanest sob that I ever ran across in my life. Were you mean like that? Yeah. You know, to the ladies that you were training.
 
 [02:29:06] Jane Bell:  
 No, not really. I think the reason I became a drill instructor was because I I had had a lot. I taught dancing when I was younger, and I loved the cadence of it and
@@ -2615,7 +2615,7 @@ And he shouldn't turn his back, right?
 Ah, definitely. First time caller line, you're on the air with Ma Bell.
 
 [02:30:31] Caller 30:  
-Hello. Yeah, Ma Bell. How you doing?
+Hello. Yeah, Ma Bell. How are you doing?
 
 [02:30:34] Jane Bell:  
 Fine, fine.
@@ -2633,7 +2633,7 @@ And I was just curious. With all the traveling that Art does, I'm surprised that
 Well, he lived a gypsy life for a long time. He he was going from one radio job to another, climbing the ladder to where he is right now, and I always lived on the East Coast in a climate that he detests. So our paths just didn't cross. I was busy and he was busy and.
 
 [02:31:15] Art Bell:  
-It is true. I she's right. I led a very gypsy-like existence. It is the nature of those who are in radio, and I she's right. I detest the Northeast. As a matter of fact, since she's been out here, you know, went up to 60 today and the sun was shining, and I said, you know, why don't you sell that place back there and move out here? And she's still clinging to Long Island, where the snow is probably piling up to about hip deep by now.
+It is true. I she's right. I led a very gypsy-like existence. It is the nature of those who are in radio, and I she's right. I detest the Northeast. As a matter of fact, since she's been out here, you know, it went up to 60 today and the sun was shining, and I said, you know, why don't you sell that place back there and move out here? And she's still clinging to Long Island, where the snow is probably piling up to about hip deep by now.
 
 [02:31:41] Jane Bell:  
 And where the real estate market is so limp that I couldn't sell my house if I wanted to.
@@ -2666,7 +2666,7 @@ This is remarkable technology.
 Oh, fascinating!
 
 [02:32:47] Art Bell:  
-Going to have to remember not to pick my nose or scratch. First time caller line. You're on the air with Ma Bell. Hi.
+I'm going to have to remember not to pick my nose or scratch. First time caller line. You're on the air with Ma Bell. Hi.
 
 [02:32:55] Caller 33 (Bob):  
 Hi. How you doing there, Art?
@@ -2827,7 +2827,7 @@ That's the main thing I'd like to say.
 [02:36:19] Art Bell:  
 Oh well, you sure said it, and you can take that one to the bank. All right, thank you, and we'll be back in just a moment.
 
-Okay, I'm Art Bell, and I'm with my mom. It's the first time I've ever done this, and just as we go back to her, this is the Bigfoot sound, mom, that I wanted you to hear.
+Okay, I'm Art Bell, and I'm with my mom. That's the first time I've ever done this, and just as we go back to her, this is the Bigfoot sound, mom, that I wanted you to hear.
 
 [02:36:40] Unknown Speaker 9:  
 Listen.
@@ -2836,7 +2836,7 @@ Listen.
 Wouldn't want to meet that in Long Island, would you?
 
 [02:36:54] Jane Bell:  
-No, I wouldn't want to meet it anywhere. But I was just wondering how many people who are just drifting off to sleep listening to that thing came,
+No, I wouldn't want to meet it anywhere. But I was just wondering how many people who were just drifting off to sleep listening to that thing came,
 
 [02:37:02] Art Bell:  
 Yeah, we know all the tricks here. East, east of the Rockies. You're on the air with Ma Bell. Hi.
@@ -2901,7 +2901,7 @@ How nice of you.
 Kind of you.
 
 [02:38:08] Caller 36 (Jeff):  
-Sorry, I haven't been able to call you much lately, Art. I'll try to get more regular.
+Sorry, I haven't been able to call you much lately, Art, but I'll try to get more regular.
 
 [02:38:11] Art Bell:  
 All right, I appreciate your call. Thank you very much. Wildcard line, you're on the air with Ma Bell. Hi.
@@ -2952,10 +2952,10 @@ Yeah, this is Steve in Portland.
 Hi, Steve.
 
 [02:38:58] Caller 38 (Steve):  
-Very nice to talk to the Queen Mother of the Kingdom of Nye. Oh,
+Very nice to talk to the Queen Mother of the Kingdom of Nye.
 
 [02:39:02] Jane Bell:  
-Ma. Thank you.
+Oh, my. Thank you.
 
 [02:39:05] Caller 38 (Steve):  
 And I want to ask a question about Art's real early life.
@@ -3062,7 +3062,7 @@ It is a little bizarre at times and strange and dry.
 Dry.
 
 [02:41:26] Art Bell:  
-Yeah, yeah, dry. And some people don't get it. And a lot of things I say, people take, pretend to take, I notice, very literally, even though I'm utterly kidding. They take it literally until they get to know me well enough. Well, look, she's going to stay, folks, for another hour. Oh, aren't we? You're going to stay for another hour,
+Yeah, yeah, dry. And some people don't get it. And a lot of things I say, people take, pretend to take, I notice, very literally, even though I'm utterly kidding. They take it literally until they get to know me well enough. Well, look, she's going to stay, folks, for another hour. Oh, aren't we? We're going to stay for another hour,
 
 [02:41:45] Jane Bell:  
 Huh? Are you
@@ -3140,7 +3140,7 @@ Yeah, so I want to say hello to your mom.
 Hi.
 
 [02:45:31] Caller 41:  
-How are you? My mom'll be 92 next month. I'm going down to Georgia check her out.
+How are you? My mom'll be 92 next month. I'm going down to Georgia to check her out.
 
 [02:45:36] Jane Bell:  
 Wonderful. And
@@ -3497,10 +3497,10 @@ Actually, I don't care. It means they used to mean broad-ass Marine, right?
 You said it. I didn't.
 
 [02:54:05] Art Bell:  
-That's right. Almost three twenty in the morning. I thought it was
+That's right. Well, it's 3:20 in the morning.
 
 [02:54:08] Jane Bell:  
-Kind of endearing. Actually.
+I thought it was kind of endearing, actually.
 
 [02:54:10] Art Bell:  
 Did you really?
@@ -3509,13 +3509,13 @@ Did you really?
 Yes.
 
 [02:54:11] Art Bell:  
-You weren't insulted.
+You weren't insulted?
 
 [02:54:12] Jane Bell:  
-Yeah.
+No.
 
 [02:54:14] Art Bell:  
-Well, these days. I know these to say such thing like that, you would be in court suing for a million dollars and winning. Wildcard line, you're on the air with Art and Mom. Hello there. Nope, west of the Rockies. You're on the air with Art and Mom. Hello.
+Well, these days. I know these to say such a thing like that, you would be in court suing for a million dollars and winning. Wildcard line, you're on the air with Art and Mom. Hello there. Nope, west of the Rockies. You're on the air with Art and Mom. Hello.
 
 [02:54:31] Caller 46:  
 Hello, Art. How you doing?
@@ -3764,7 +3764,7 @@ All right, let's start with the book when you when you read it, and it is a very
 I think if it weren't frank, it would be dull reading. And I think the fact that it's so truthful and so well described his life and so forth and makes it very interesting reading. I enjoyed reading it very much. I read it in one sitting, of course.
 
 [03:00:38] Art Bell:  
-All right. Let's see. And then I forget a second question. He had a good one too. Remember what he asked? Let's see. The book, and doggone it, What was it? He asked.
+All right. Let's see. And then I forget a second question. He had a good one too. Do you remember what he asked? Let's see. The book, and doggone it, What was it? He asked.
 
 [03:00:49] Jane Bell:  
 Oh, if we could only get him back.
@@ -3809,7 +3809,7 @@ Thank you. You're a doll.
 I like her little story, but I got one for her. You know, I've been thinking about President Clinton. I think of him as a shepherd, and Hillary is a crook on our staff. Too bad. Oh, I'm sorry.
 
 [03:01:52] Art Bell:  
-All right, we appreciate-
+All right, we appreciate it.
 
 [03:01:53] Caller 50 (Fritz):  
 I like people with a sense of humor, and you got it.
@@ -3929,7 +3929,7 @@ Well, it happens. We forgot a guy's question for a few minutes.
 Right.
 
 [03:07:32] Art Bell:  
-All right. Thank you very much for the call, sir. It sometimes, unless you write them down, you forget them. Wildcard line, you're on the air with Ma Bell.
+All right. Thank you very much for the call, sir. It's sometimes, unless you write them down, you forget them. Wildcard line, you're on the air with Ma Bell.
 
 [03:07:40] Caller 52:  
 Hi. Hi. Two questions. First, your heritage. What is it going back? Great, great, great grandparents. What country they came from, et cetera.
@@ -4040,7 +4040,7 @@ I mean, well, like I'm sure you would say, just consider the source.
 I yeah, that's exactly the way I feel. But
 
 [03:10:40] Caller 53 (Sky):  
-I mean, for him to really want to poke at mother-son relations, he ought to look at his hero, Clinton, and you know, the past of his mother. But aside from that, I just wanted to say, you know, hello to your mom. Is a pleasure, and just you know, chime in on that note, and much happiness and peace to you.
+I mean, for him to really want to poke at mother-son relations, he ought to look at his hero, Clinton, and you know, the past of his mother. But aside from that, I just wanted to say, you know, hello to your mom. It was a pleasure, and just you know, chime in on that note, and much happiness and peace to you.
 
 [03:10:58] Art Bell:  
 Thank you, thank you, Sky, and we'll make it down there for Mardi Gras someday. First-time caller line, you're on the air with Ma Bell. Hi.
@@ -4154,7 +4154,7 @@ Hi Pete.
 Hi Pete.
 
 [03:14:55] Caller 56 (Pete):  
-I just wanted to thank you for you know having Art Bell, so we can all enjoy them too.
+I just wanted to thank you for you know having Art Bell, so we can all enjoy him too.
 
 [03:15:00] Jane Bell:  
 Well, that's very nice of you.
@@ -4445,7 +4445,7 @@ Yes, I just wanted to say it was a great pleasure of listening to to Ma Bell and
 Thank you.
 
 [03:22:49] Caller 61 (Gloria):  
-I love to hear the closeness that you two have towards one another.
+I'd love to hear the closeness that you two have towards one another.
 
 [03:22:55] Art Bell:  
 Well, it is good to have that after all this time, and it's been a long time. Believe me, I'm sorry. You said where? Where are you?

@@ -634,7 +634,7 @@ Makes sense to me because I wouldn't be there myself. All right, here we go. Lis
 Thank you.
 
 [00:57:55] Unknown Speaker 2 (recording):  
-Hi, buddy. Hi, buddy. Hi, buddy.
+Bye-bye. Bye-bye. Bye-bye.
 
 [00:58:03] Art Bell:  
 Oh, there it is. Now I'm going to let you hear this again. It is really quite clear. It does. You can hear the thank you, and then you can quite hear clearly hear the bye bye, and it does sound like a child's voice. Listen again.
@@ -643,7 +643,7 @@ Oh, there it is. Now I'm going to let you hear this again. It is really quite cl
 Thank you.
 
 [00:58:17] Unknown Speaker 2 (recording):  
-Hi, buddy. Hi, buddy. Hi, buddy.
+Bye-bye. Bye-bye. Bye-bye.
 
 [00:58:25] Art Bell:  
 That one's a little clear, guys. Oh, sorry, guys and gals. That one's a little clear for my taste, and that does sound like a child.
@@ -696,7 +696,10 @@ You got it. Hold it, guys. We're at the bottom of the hour. We'll be right back.
 [01:01:15] Jenny (recording):  
 Thank you.
 
-[01:01:15] Art Bell:  
+[01:01:16] Unknown Speaker 2 (recording):  
+Bye-bye. Bye-bye. Bye-bye. Bye-bye.
+
+[01:01:22] Art Bell:  
 That's a definite bye bye, and that's a definite child's voice saying it. There were no children anywhere around. Children. All right, we'll take a break here at the bottom of the hour. My guests are Brendan Cook and Barbara McBeath from the Ghost Investigators Society. What they do, especially in the middle of the night when it's dark, is slightly terrifying but irresistibly fascinating. From the High Desert, I'm Art Bell.
 
 [01:04:27] Art Bell:  
@@ -1479,11 +1482,23 @@ Really. Mm-hmm. All right. We'll pick up on that in a second. Let's hear this.
 [01:54:02] Jenny (recording):  
 The window's open.
 
+[01:54:03] Unknown Speaker 5 (recording):  
+Get out.
+
+[01:54:06] Unknown Speaker 5 (recording):  
+Get out.
+
 [01:54:10] Art Bell:  
 Yeah, that's clear. All right, and it did come over. Let's listen one more time. That voice definitely said "get out."
 
-[01:54:16] Jenny (recording):  
+[01:54:16] Unknown Speaker 5 (recording):  
+Get out.
+
+[01:54:17] Jenny (recording):  
 The window's open.
+
+[01:54:19] Unknown Speaker 5 (recording):  
+Get out.
 
 [01:54:22] Art Bell:  
 Now, when a voice tells you something like that, what do you do? Well, of course, I guess you don't discover it until later, do you?
