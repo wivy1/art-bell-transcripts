@@ -1212,7 +1212,13 @@ Yeah, did you ever see the old movie China Syndrome with Jane Fonda? I think it 
 Oh, where the big meltdown.
 
 [01:23:09] Art Bell:  
-Jane Fonda. Yeah, the big meltdown. Remember that? Yeah. Well, there were visitors up in the gallery when the dials started going crazy and they began to have their problem,
+Jane Fonda. Yeah, the big meltdown. Remember that?
+
+[01:23:11] Seth Shostak:  
+Yeah.
+
+[01:23:12] Art Bell:  
+Well, there were visitors up in the gallery when the dials started going crazy and they began to have their problem,
 
 [01:23:17] Seth Shostak:  
 Yes.
@@ -1404,7 +1410,13 @@ The Arrival, yeah.
 Chuckie Sheen. Yeah, exactly. So that's why you know I think that there's just no way to hide this. It's not something you can hide. There's no way of stopping you know evidence of this any more than there's some way of stopping evidence of the existence of Jupiter's moons. All you need to do is build a little instrument, and you can prove that to yourself, no matter where you are. And so I think it's going to be out there. Now, you know, I don't doubt that the government is going to take a lot of interest in this because mainly they won't know whether it's important or not.
 
 [01:34:06] Art Bell:  
-Oh, they would know. No, no, no, Seth, they would know it is important. Go back to the Brookings study. I know that you know about that, right? Yeah. Which suggests that it would upset all kinds of people to such a degree that it might be better not to tell them at all. I mean that's what would support the kind of secrecy that I'm talking about.
+Oh, they would know. No, no, no, Seth, they would know it is important. Go back to the Brookings study. I know that you know about that, right?
+
+[01:34:15] Seth Shostak:  
+Yeah.
+
+[01:34:16] Art Bell:  
+Which suggests that it would upset all kinds of people to such a degree that it might be better not to tell them at all. I mean that's what would support the kind of secrecy that I'm talking about.
 
 [01:34:26] Seth Shostak:  
 Yeah, well, there's that, that people couldn't handle the news, but- and that's maybe a legitimate point. I mean, maybe knowing that we're not alone and there's another civilization out there would be so disruptive that it would just be bad news. I mean, it's the kind of news that people don't need to hear.
@@ -2059,7 +2071,13 @@ Oh, well, he says that we're on the cusp of becoming a Type One civilization, bu
 Don't agree.
 
 [02:13:29] Art Bell:  
-Really? No. Oh, all right. Caller, thank you, and we'll pick this up on the other side of the break.
+Really?
+
+[02:13:29] Seth Shostak:  
+No.
+
+[02:13:30] Art Bell:  
+Oh, all right. Caller, thank you, and we'll pick this up on the other side of the break.
 
 Really? That's interesting. I almost find it impossible not to agree. Element 92 is here, and someone's going to use it. Pretty soon, I think. I'm Art Bell.
 
