@@ -878,7 +878,7 @@ And everyone's true.
 And everyone's true. How would they get the book?
 
 [01:10:48] Unknown Speaker 3:  
-They can call one eight hundred weird ninety four.
+They can call 1-800-WEIRD-94.
 
 [01:10:53] Art Bell:  
 1-800-WEIRD-94. That's pretty good number.
