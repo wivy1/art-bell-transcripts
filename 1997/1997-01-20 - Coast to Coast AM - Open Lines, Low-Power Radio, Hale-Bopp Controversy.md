@@ -522,7 +522,7 @@ Yeah.
 Well, that's what I'm saying. Then, if you go back somewhere and can't get back, should we then conclude that it worked?
 
 [00:38:20] Caller 7:  
-Well, that's the thing that I what I plan on doing is, you know, I'm I've always believed that it's impossible with the theories with Albert Einstein's unified field theory and all the other experiments that have happened out there. But my biggest curiosity is why isn't he selling it for more money? Why don't more people have this thing? And whenever I do buy this thing and try to do it, I'm going to have a video camera and some of my friends out there who come with me to see if any.
+Well, that's the thing that I what I plan on doing is, you know, I'm I've always believed that it's impossible with the theories with Albert Einstein's unified field theory and all the other experiments that have happened out there. But my biggest curiosity is why isn't he selling it for more money? Why don't more people have this thing? And whenever I do buy this thing and try to do it, I'm going to have a video camera and some of my friends out there who come with me to see if anything-
 
 [00:38:48] Art Bell:  
 So in other words, if you disappear, there would be a videotape of you going poof.
