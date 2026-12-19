@@ -2445,786 +2445,849 @@ Well, that's a nice statement. Does it relax you? Gee, I didn't know there were 
 
 On the wild card line, you're on the air. Hello.
 
-[02:21:52] Caller 29:  
-Yes. Hi, Art. How are you? Art, a couple of things. Always enjoy your program. I'm calling you from Seattle, but listening, D1KGO. A couple of comments.
+[02:21:52] Caller 29 (Leonard):  
+Good morning, Art Bell.
+
+[02:21:53] Art Bell:  
+Good morning.
+
+[02:21:54] Caller 29 (Leonard):  
+This is Leonard.
+
+[02:21:55] Art Bell:  
+Leonard, Leonard, late Leonard.
+
+[02:21:57] Caller 29 (Leonard):  
+You had a call from somebody this evening that agreed with you on most everything else except health care.
 
 [02:22:03] Art Bell:  
-No, no, no.
+Yes, that's correct.
 
-[02:22:05] Caller 29:  
-Pardon?
+[02:22:04] Caller 29 (Leonard):  
+The trouble is, this healthcare thing is it's wanted and it's wishful thinking. They it's what they dream it is, and it isn't what it is at all. It's like a a wolf in sheep's clothing. They see the the sheep's clothing, but they don't see the wolf.
 
-[02:22:06] Art Bell:  
-No, you're not listening to me on KGO.
+[02:22:21] Art Bell:  
+That's right.
 
-[02:22:08] Caller 29:  
-I certainly am. In fact, I'm also listening. You on one of those nice little television portable?
+[02:22:21] Caller 29 (Leonard):  
+When I was a boy, I read a book called "Looking Backward" by Edward Bellamy. Did you ever read that book?
 
-[02:22:14] Art Bell:  
-Well, that that's great, but we're not on KGO.
+[02:22:27] Art Bell:  
+No.
 
-[02:22:17] Caller 29:  
-I thought that's what he said.
+[02:22:28] Caller 29 (Leonard):  
+Well, it's one you should read. It's a wonderful story about a utopia that came about by everybody reverting to socialism and everybody worked together in socialism, and they had a utopia on Earth. It was a beautiful story, but the only thing wrong with it is it doesn't take into account the human nature, the fallen nature of man. And if we were angels, we could have a utopia on Earth, but we are not angels, and and that's the result.
 
-[02:22:18] Art Bell:  
-But well, no, that's that's where brother Ray serves.
+[02:22:55] Art Bell:  
+I share that view, basically. That's right.
 
-[02:22:21] Caller 29:  
-Okay. Well, anyway, I wanted to talk about the liberal and conservative, and I, with a great amount of sophistication, kind of put the conservative in the socially irresponsible category.
+[02:22:58] Caller 29 (Leonard):  
+This healthcare plan is the the reason for it is the abolition of private property. It's the power to destroy, and the the excuse for it is the healthcare plan. Healthcare would be fine, but the the power to destroy us with this thing is is that there's an attorney that's gone through that healthcare program with fine tooth comb, and you ought to see what he's dug out of it.
 
-[02:22:39] Art Bell:  
-Oh no.
+[02:23:22] Art Bell:  
+I have.
 
-[02:22:40] Caller 29:  
-Yeah, I really do, and I'm.
+[02:23:23] Caller 29 (Leonard):  
+You know about that five thousand dollar penalty?
 
-[02:22:43] Art Bell:  
-Oh.
-
-[02:22:43] Caller 29:  
-In fact, I even had some things I liked, Mister Nixon, and had some things that were recently went up in the political collection of the Smithsonian that I created for him several years ago, but that's my honest opinion there. Not anything.
-
-[02:22:57] Art Bell:  
-Wait, wait a minute, wait a minute.
-
-[02:22:58] Caller 29:  
+[02:23:26] Art Bell:  
 Yes.
 
-[02:22:59] Art Bell:  
+[02:23:27] Caller 29 (Leonard):  
+And that's what's going to kill us.
+
+[02:23:28] Art Bell:  
+Well, you're referring to the president's plan. The president's plan is not going to be the one that we're going to get. I don't know what we're going to get just yet, Leonard. But it's not going to be the president's plan as submitted. That's clear.
+
+[02:23:41] Caller 29 (Leonard):  
+Well, what we're going to get is they're going to have an add-on plan that'll just keep adding on and adding on and adding on, and Washington will have the whole thing.
+
+[02:23:48] Art Bell:  
+I I agree, and that's why I said, of course, I'm not for it. But I actually might be for the single payer plan more than I would be for some version of the president's plan. I think it would be a disaster. Thank you very much for the call. That's a good call, Leonard. One of the best call calls you've ever made, actually.
+
+[02:24:06] Art Bell:  
+On the toll-free line, you're on the air. Hello.
+
+[02:24:10] Caller 30:  
+Yes. Hi, Art. How are you? Art, a couple of things. Always enjoy your program. I'm calling you from Seattle, but listening, D1KGO. A couple of comments.
+
+[02:24:21] Art Bell:  
+No, no, no.
+
+[02:24:23] Caller 30:  
+Pardon?
+
+[02:24:24] Art Bell:  
+No, you're not listening to me on KGO.
+
+[02:24:26] Caller 30:  
+I certainly am. In fact, I'm also listening. You on one of those nice little television portable?
+
+[02:24:32] Art Bell:  
+Well, that that's great, but we're not on KGO.
+
+[02:24:35] Caller 30:  
+I thought that's what he said.
+
+[02:24:36] Art Bell:  
+But well, no, that's that's where brother Ray serves.
+
+[02:24:39] Caller 30:  
+Okay. Well, anyway, I wanted to talk about the liberal and conservative, and I, with a great amount of sophistication, kind of put the conservative in the socially irresponsible category.
+
+[02:24:57] Art Bell:  
+Oh no.
+
+[02:24:58] Caller 30:  
+Yeah, I really do, and I'm.
+
+[02:25:01] Art Bell:  
+Oh.
+
+[02:25:01] Caller 30:  
+In fact, I even had some things I liked, Mister Nixon, and had some things that were recently went up in the political collection of the Smithsonian that I created for him several years ago, but that's my honest opinion there. Not anything.
+
+[02:25:15] Art Bell:  
+Wait, wait a minute, wait a minute.
+
+[02:25:16] Caller 30:  
+Yes.
+
+[02:25:17] Art Bell:  
 I have a break here at the bottom of the hour, and I cannot resist exploring this social irresponsibility further. So I will hold you over. Can I do that?
 
-[02:23:07] Caller 29:  
+[02:25:25] Caller 30:  
 By all means, sir.
 
-[02:23:08] Art Bell:  
+[02:25:26] Art Bell:  
 All right, stay right there. We will be back.
 
-[02:23:37] Ross Mitchell (recording):  
+[02:25:55] Ross Mitchell (recording):  
 From the Kingdom of Nye, This is Coast to Coast AM with Art Bell on the CBC Radio Network. Now, once again, here's Art.
 
-[02:23:46] Art Bell:  
+[02:26:04] Art Bell:  
 Once again, here I am, and Also, once again, here is the caller who was just about to provide us with evidence of the social irresponsibility of conservatives when we got to the bottom of the hour. And so here you are, back on the air again, sir. And that evidence.
 
-[02:24:04] Caller 29:  
+[02:26:22] Caller 30:  
 Well, I've lived all over this planet. I've worked in the same industry that you're in with a great amount of intensity, and I've known and had the pleasure of several presidents. I'm a son of a physician. I'm 60 years old. I've lived under socialized medicine.
 
 When I said socially irresponsible, Art, I mean I am a firm believer that of government, of the people, by the people, and for the people. I believe that that's the basic premise of the United States of America, which I love very dearly. And I'm, in fact, I'm something of a flag waver. I've been endorsed for my defense of the American flag.
 
-[02:24:54] Art Bell:  
+[02:27:12] Art Bell:  
 All right. Well, let's even throw in motherhood and apple pie and done with it? And now let's let's see what you mean by socially irresponsible.
 
-[02:25:00] Caller 29:  
+[02:27:18] Caller 30:  
 Well, yes. I'm calling you from Seattle. Now I've switched over in my little radio that I got from your your company back there. That little port of Portavision or whatever it's called.
 
-[02:25:11] Art Bell:  
+[02:27:29] Art Bell:  
 C. Crane.
 
-[02:25:12] Caller 29:  
+[02:27:30] Caller 30:  
 Five seven one one five seven. Okay, KFI
 
-[02:25:16] Art Bell:  
+[02:27:34] Art Bell:  
 Now. KVI. Okay, KVI.
 
-[02:25:18] Caller 29:  
+[02:27:36] Caller 30:  
 Okay.
 
-[02:25:18] Art Bell:  
+[02:27:36] Art Bell:  
 Big important difference.
 
-[02:25:20] Caller 29:  
+[02:27:38] Caller 30:  
 Let's talk about children. You know, I was walking down the street here in Seattle, which is one of the finest cities in the United States of America.
 
-[02:25:29] Art Bell:  
+[02:27:47] Art Bell:  
 Yes.
 
-[02:25:29] Caller 29:  
+[02:27:47] Caller 30:  
 And I saw deprived children. And here in Seattle, we have a tendency, I think, so more so than most communities in the United States of America, to take care of the disadvantaged, but we are losing our touch in the United States of serving the needs of our people, children.
 
 When I my children were when I was in the United States Air Force, Armed Forces Radio and Television Service back in the fifties in Europe, I was living in England. I was certainly covered, you know, by the health plan that we had in the military. But as an alien, we were also covered by the British health service. And Art, it opened up my eyes. It was a delight to have the milkman deliver Cordial Royal milk and things that we just don't do in the United States of America.
 
 I've lived in Germany. I've lived in Sweden. I've worked, you know, for all of the.
 
-[02:26:37] Art Bell:  
+[02:28:55] Art Bell:  
 All right, we already went over this. I still don't quite understand how it is you're suggesting conservatives are, as you suggest, they are.
 
-[02:26:46] Caller 29:  
+[02:29:04] Caller 30:  
 All right, let me give you real good ones.
 
-[02:26:48] Art Bell:  
+[02:29:06] Art Bell:  
 I mean, for example, well, no, before you give me a good one, you've given me a lot here. Let me give you one thing to chew on.
 
-[02:26:54] Caller 29:  
+[02:29:12] Caller 30:  
 Yes, sir.
 
-[02:26:54] Art Bell:  
+[02:29:12] Art Bell:  
 During the Reagan years, for example.
 
-[02:26:57] Caller 29:  
+[02:29:15] Caller 30:  
 Yes, sir.
 
-[02:26:58] Art Bell:  
+[02:29:16] Art Bell:  
 Funding increase increased greatly to to help children, contrary to what people have said in the past. I mean, it actually increased. So.
 
-[02:27:09] Caller 29:  
+[02:29:27] Caller 30:  
 May I disagree with that very strongly?
 
-[02:27:11] Art Bell:  
+[02:29:29] Art Bell:  
 We may, you may, yes.
 
-[02:27:13] Caller 29:  
+[02:29:31] Caller 30:  
 Yes, sir. Now, when Mister Reagan, let me start with him when he was elected elected the governor of California. One of the first things that that gentleman did that affected my children,
 
-[02:27:25] Art Bell:  
+[02:29:43] Art Bell:  
 Yes,
 
-[02:27:26] Caller 29:  
+[02:29:44] Caller 30:  
 That affected anybody's children, he cut funds for children in schools.
 
-[02:27:32] Art Bell:  
+[02:29:50] Art Bell:  
 You're talking about the lunch.
 
-[02:27:33] Caller 29:  
+[02:29:51] Caller 30:  
 In the garden art, if you take a pencil away from a youngster or cut their funding, that hurts our nation. Let me give you another one.
 
-[02:27:43] Art Bell:  
+[02:30:01] Art Bell:  
 Well, all right. There's not going to be time. Thank you very much for the call. But in fact, during the Reagan years, general funding that was available for children increased, did not decrease. As did, by the way, most of our social spending. Does that surprise you to hear? Go back and actually check into it. Check into the totality of the record, not just one specific school lunch thing or anything else. Check into the totality of the record regarding spending for our children during those years. Wildcard line, you're on the air. Hello.
 
-[02:28:16] Caller 30:  
+[02:30:34] Caller 31:  
 Good evening, Art.
 
-[02:28:17] Art Bell:  
+[02:30:35] Art Bell:  
 Good evening,
 
-[02:28:18] Caller 30:  
+[02:30:36] Caller 31:  
 Albuquerque.
 
-[02:28:18] Art Bell:  
+[02:30:36] Art Bell:  
 Yes, sir.
 
-[02:28:20] Caller 30:  
+[02:30:38] Caller 31:  
 I had a comment on Linda Thompson and her tape and some of the things that people have been mentioning, including your caller here a little while ago about some of the technical things aspects of it, especially the part of where the track vehicle backs out of the building and there's a supposed flame there, which has also been called a reflection or a vidicon tube camera flare,
 
-[02:28:44] Art Bell:  
+[02:31:02] Art Bell:  
 Or a piece of drywall wall board hanging from it. Yes.
 
-[02:28:49] Caller 30:  
+[02:31:07] Caller 31:  
 Right. Well, I have access to an ADO 2000. I don't know if you know what that is. It's a digital video effects unit.
 
-[02:28:57] Art Bell:  
+[02:31:15] Art Bell:  
 Yes.
 
-[02:28:57] Caller 30:  
+[02:31:15] Caller 31:  
 And I expanded it in there, and it's exactly what Linda says it is. It's fire, and you can see smoke. You can see the flame.
 
-[02:29:05] Art Bell:  
+[02:31:23] Art Bell:  
 Well, it may well be fire, but what we're being told is that if you view the rest of the film, Linda cuts it at that point. She cuts it, and there's about a 40-minute jump, I'm told, to the next scene, which is of the building enveloped in fire. Now, if you continue with the tank backing out, I'm told by a lot of people who seem to know that you would see the the wallboard on there. Indeed, it was burning. So that's that's different than a flame throwing tank.
 
-[02:29:35] Caller 30:  
+[02:31:53] Caller 31:  
 Well, I'm not necessarily say it's a flame throwing tank.
 
-[02:29:37] Art Bell:  
+[02:31:55] Art Bell:  
 Oh well, but that that is that that was the charge.
 
-[02:29:40] Caller 30:  
+[02:31:58] Caller 31:  
 Well, I'm seeing that there is fire there.
 
-[02:29:42] Art Bell:  
+[02:32:00] Art Bell:  
 Yes.
 
-[02:29:43] Caller 30:  
+[02:32:01] Caller 31:  
 There is smoke there.
 
-[02:29:44] Art Bell:  
+[02:32:02] Art Bell:  
 Yes.
 
-[02:29:44] Caller 30:  
+[02:32:02] Caller 31:  
 And as you look at it,
 
-[02:29:46] Art Bell:  
+[02:32:04] Art Bell:  
 You don't. That sir is not in dispute.
 
-[02:29:48] Caller 30:  
+[02:32:06] Caller 31:  
 Well, the thing is, is that when you expand it and look at it, you don't see anything stuck there.
 
-[02:29:53] Art Bell:  
+[02:32:11] Art Bell:  
 Well, that's because you don't have enough of the film to keep watching.
 
-[02:29:57] Caller 30:  
+[02:32:15] Caller 31:  
 Well, I would think that you would still see something there because you can see the flame kind of curl under the tank at that point.
 
-[02:30:04] Art Bell:  
+[02:32:22] Art Bell:  
 Yeah. Not not necessarily, sir. If that wallboard was on fire, then you would see the fire. It would appear as fire, and it did appear as fire.
 
-[02:30:13] Caller 30:  
+[02:32:31] Caller 31:  
 Well, I know, but there's enough of the video there that, as I watched it, you can you can watch the the flame kind of curl back underneath the tank, and you don't see anything else burning at that point. It kind it kind of dissipates at that point, and and that's just before she does cut away from it. And now I'm not saying anything about her editing or anything like that because I can't you know without having seen all the footage that was available for her to be utilizing for that.
 
-[02:30:42] Art Bell:  
+[02:33:00] Art Bell:  
 Of course,
 
-[02:30:42] Caller 30:  
+[02:33:00] Caller 31:  
 We can't question that aspect of it.
 
-[02:30:45] Art Bell:  
+[02:33:03] Art Bell:  
 I I think that arguing about this one scene is not really productive. I think that the overall tape that she she had was devastating. I think that what happened at Waco was devastating, and I'm sorry. There's a great dispute about this one scene because.
 
-[02:31:01] Caller 30:  
+[02:33:19] Caller 31:  
 Right. Well, can I can I make a a suggestion for yourself and anybody else out there who is listening that has the tape? Is that I'm sure for you yourself, being in broadcasting as many years as you have, you probably know somebody who works at a TV station or a production facility, and if there's anybody out there who would like to call their local TV stations or whatever and see if they can go down and take a look at it for themselves, that might at least for themselves.
 
-[02:31:33] Art Bell:  
+[02:33:51] Art Bell:  
 I want to see this.
 
-[02:31:34] Caller 30:  
+[02:33:52] Caller 31:  
 Give them an idea of what's there.
 
-[02:31:35] Art Bell:  
+[02:33:53] Art Bell:  
 All right, sir. Thank you. I want to see the rest of the tape. That's what I want to see. I want to get a copy of the rest of the tape, and so if it exists, and if the wallboard is clearly hanging on the tank as it pulls back, I want a copy of that, and then I will comment. On the first-time caller line, you're on the air. Hello.
 
-[02:31:55] Caller 31:  
+[02:34:13] Caller 32:  
 Yes, sir. I'm calling from Washington.
 
-[02:31:59] Art Bell:  
+[02:34:17] Art Bell:  
 Yes, sir.
 
-[02:31:59] Caller 31:  
+[02:34:17] Caller 32:  
 Mount Rainier, Washington, and I was calling to say in regards to angels, and I am actually an angel. I believe I am, and
 
-[02:32:12] Art Bell:  
+[02:34:30] Art Bell:  
 Why do you? Wait a minute! Wait a minute! Wait a minute! Why do you believe? I can't let that go by. Why do you believe you're an angel?
 
-[02:32:19] Caller 31:  
+[02:34:37] Caller 32:  
 Well, okay, let's put it as what you would say a holy spirit.
 
-[02:32:23] Art Bell:  
+[02:34:41] Art Bell:  
 Why do you think? Why do you think you're a holy spirit?
 
-[02:32:26] Caller 31:  
+[02:34:44] Caller 32:  
 Well, because I believe I am. I've had too many experiences in my life to prove that I am.
 
-[02:32:32] Art Bell:  
+[02:34:50] Art Bell:  
 Like what?
 
-[02:32:33] Caller 31:  
+[02:34:51] Caller 32:  
 Like death. Death. I've had a death experience before, and during my death experience, I experienced the word. I mean, this is this. I wasn't religious until this happened, and it's not really religion. It's fact. I was. I know I dropped dead, and I heard my mind, my spirit, or whatever it was, take off at a speed of sound that was unbelievable. I I experienced the word the like thousands of words at one time, like reading the encyclopedia.
 
-[02:33:16] Art Bell:  
+[02:35:34] Art Bell:  
 How did you, sir? Sir, how did you die?
 
-[02:33:20] Caller 31:  
+[02:35:38] Caller 32:  
 I was with some friends, and we were talking, and I turned to talk to one of my friends, and the next thing I knew, I was out. I was blacked out.
 
 But what? Only thing I want to relate to you about the about what happened was, is that the word love came up and it came up in letter L and then there was like it was seemed like a thousand words between that and then the letter O and then the letter V and then the letter E and I was standing up straight with my arms stretched out like in the position of a cross and anyway I was changed after that I was a totally changed person.
 
-[02:33:58] Art Bell:  
+[02:36:16] Art Bell:  
 Were you were you high?
 
-[02:34:00] Caller 31:  
+[02:36:18] Caller 32:  
 No, I wasn't high.
 
-[02:34:01] Art Bell:  
+[02:36:19] Art Bell:  
 Were you drunk?
 
-[02:34:02] Caller 31:  
+[02:36:20] Caller 32:  
 No, I wasn't drunk.
 
-[02:34:03] Art Bell:  
+[02:36:21] Art Bell:  
 Were you impaired in any way?
 
-[02:34:05] Caller 31:  
+[02:36:23] Caller 32:  
 No, I wasn't. This was an absolute natural experience. I was I was high I was high on the fact that I was a very kind of a punk. I would I would I would spit on a retarded person. I would I would I would be the worst person you could ever imagine behind another my friend's back.
 
-[02:34:25] Art Bell:  
+[02:36:43] Art Bell:  
 That's pretty bad. You would spit on a retired person.
 
-[02:34:28] Caller 31:  
+[02:36:46] Caller 32:  
 Retarded.
 
-[02:34:29] Art Bell:  
+[02:36:47] Art Bell:  
 Oh, that's even worse.
 
-[02:34:31] Caller 31:  
+[02:36:49] Caller 32:  
 Yeah, but anyway, what I'm saying is that now that you see Jesus and Mary and God aren't the only ones who have Holy Spirits. We all have Holy Spirits. I'm sure I've heard the speed of thought of what of what that of what that word was conducted to me, and and I had no control over it. It wasn't human power that brought me back to life. But anyway, you're gonna
 
-[02:34:55] Art Bell:  
+[02:37:13] Art Bell:  
 Who who wait a minute who verified you died?
 
-[02:35:00] Caller 31:  
+[02:37:18] Caller 32:  
 Myself and a few of my friends just said that I was flopping around on the floor like in convulsions, and I would say it was death because at that point I I stopped all human thought.
 
-[02:35:12] Art Bell:  
+[02:37:30] Art Bell:  
 All right, sir. All right. Well, I've really got to run along, but I I'm beginning to see some holes in this story. You see a few holes there. Flopping around on the floor. There was no doctor in attendance. I'm not saying people don't flop after they're dead, but for the most part they don't. The most part they're dead. So it it may it may have been that you did not clinically expire. It may be that in your own mind you died. And I'm not fully disputing your story. I'm just saying that as it went on there, I began to see a few holes developing. On the wild card line, you're on the air. Hello.
 
-[02:35:57] Caller 32 (Dave):  
+[02:38:15] Caller 33 (Dave):  
 Hello.
 
-[02:35:58] Art Bell:  
+[02:38:16] Art Bell:  
 Hello.
 
-[02:35:59] Caller 32 (Dave):  
+[02:38:17] Caller 33 (Dave):  
 Hi, this is Dave from Kodiak, Alaska.
 
-[02:36:01] Art Bell:  
+[02:38:19] Art Bell:  
 Kodiak, Alaska. Hi, Dave.
 
-[02:36:03] Caller 32 (Dave):  
+[02:38:21] Caller 33 (Dave):  
 Yeah. Hi. I tore open the Revelation seals in 1989, and I'd like to tell you where they are. They're in the San Bernardino Main Branch Library, San Bernardino, California. They're in the Old Testament in art and the New Testament in art.
 
-[02:36:22] Art Bell:  
+[02:38:40] Art Bell:  
 And wait a minute. You tore. Well, you tore. You're saying you tore open the the seals. All seven seals? All seven of them?
 
-[02:36:29] Caller 32 (Dave):  
+[02:38:47] Caller 33 (Dave):  
 Yes, I took.
 
-[02:36:30] Art Bell:  
+[02:38:48] Art Bell:  
 Yes.
 
-[02:36:31] Caller 32 (Dave):  
+[02:38:49] Caller 33 (Dave):  
 And and my right index finger.
 
-[02:36:34] Art Bell:  
+[02:38:52] Art Bell:  
 Yes, and you. Where did you find them?
 
-[02:36:38] Caller 32 (Dave):  
+[02:38:56] Caller 33 (Dave):  
 They're at the San Bernardino Main Branch Library.
 
-[02:36:40] Art Bell:  
+[02:38:58] Art Bell:  
 You mean you actually?
 
-[02:36:41] Caller 32 (Dave):  
+[02:38:59] Caller 33 (Dave):  
 In art.
 
-[02:36:42] Art Bell:  
+[02:39:00] Art Bell:  
 You actually found them there.
 
-[02:36:44] Caller 32 (Dave):  
+[02:39:02] Caller 33 (Dave):  
 Yes, the Holy Spirit guided me to the seals, and Psalm eighty nine nineteen was nineteen eighty nine. The event happened.
 
-[02:36:54] Art Bell:  
+[02:39:12] Art Bell:  
 And you and and then and then you left them there.
 
-[02:36:58] Caller 32 (Dave):  
+[02:39:16] Caller 33 (Dave):  
 Well, they're yeah, they're there, and you can tell which pages were sealed because the tears will fit together like puzzle pieces.
 
-[02:37:09] Art Bell:  
+[02:39:27] Art Bell:  
 Mmm.
 
-[02:37:11] Caller 32 (Dave):  
+[02:39:29] Caller 33 (Dave):  
 Yeah, they're there.
 
-[02:37:11] Art Bell:  
+[02:39:29] Art Bell:  
 You're not. I bet you're trying to cause trouble for that library.
 
-[02:37:17] Caller 32 (Dave):  
+[02:39:35] Caller 33 (Dave):  
 No, I'm not. No. Why was the thing that was going on with Waco?
 
-[02:37:22] Art Bell:  
+[02:39:40] Art Bell:  
 Why? Wait a minute. Hold it. Hold it. Hold it. Why would you call? Why would you call and tell me something like this?
 
-[02:37:29] Caller 32 (Dave):  
+[02:39:47] Caller 33 (Dave):  
 To let you know that the Word of God is active and it's happening, and the seals are mentioned in Revelation chapter five, and within one of the seals that I tore open, it says, " After a long course history of misunderstanding and stagnant bog holes in religion, the truth of truths and the mystery of mysteries is revealed," and I found there's something about a hidden birth.
 
 I went through the light numerology of the scriptures, and just so happens it fits my birthday, which is three fifteen, nineteen fifty nine. I tore open the seals when I was thirty years old, and I've been considering it since nineteen eighty nine. It fits.
 
-[02:38:21] Art Bell:  
+[02:40:39] Art Bell:  
 All right, sir. I appreciate your call. I don't know how to react to that.
 
 Kodiak Island, Alaska. Why would he call and say that? Intriguing. Absolutely intriguing, and this is why I'm in talk radio. This really has to be one of the most unusual businesses that anybody could be in. I swear to you, I've heard of it. I, you know, every time I think I've heard it all, I quickly realize I have not. So I don't know how to take what we just heard. You make your own analysis, but I'll tell you what's on Kodiak Island. I could tell on the wild card line. You're on the air.
 
-[02:39:11] Caller 33 (Stan):  
+[02:41:29] Caller 34 (Stan):  
 Good morning, Art. This is Stan in San Diego, and for that gentleman that liked so much listening to you on Hot Talk KOGO.
 
-[02:39:18] Art Bell:  
+[02:41:36] Art Bell:  
 Yes. I that was a strange call, wasn't it?
 
-[02:39:23] Caller 33 (Stan):  
+[02:41:41] Caller 34 (Stan):  
 That one, Art. You're getting a veritable plethora of strange.
 
-[02:39:28] Art Bell:  
+[02:41:46] Art Bell:  
 I really am. It's a full moon, you know.
 
-[02:39:30] Caller 33 (Stan):  
+[02:41:48] Caller 34 (Stan):  
 I was going to say, is it still full from last night?
 
-[02:39:33] Art Bell:  
+[02:41:51] Art Bell:  
 It is, but that doesn't diminish the fascinating aspect of a lot of the calls.
 
-[02:39:37] Caller 33 (Stan):  
+[02:41:55] Caller 34 (Stan):  
 No, absolutely not. You didn't even ask for aliens to call in or anything like that.
 
-[02:39:40] Art Bell:  
+[02:41:58] Art Bell:  
 No, I didn't even open an alien line. No, I'm getting people who have been. Well, I don't want to say touched, but people who perhaps have been touched by the hand of God or or somebody else.
 
-[02:39:53] Caller 33 (Stan):  
+[02:42:11] Caller 34 (Stan):  
 Or touched, yeah, touched by someone, or as they used to say, touched.
 
-[02:39:57] Art Bell:  
+[02:42:15] Art Bell:  
 Touched, yeah, touched.
 
-[02:39:58] Caller 33 (Stan):  
+[02:42:16] Caller 34 (Stan):  
 Well, I called about you. You proposed a question at the top of your program. I don't know if it has been addressed or not about our president extending most favored nation status to China.
 
-[02:40:10] Art Bell:  
+[02:42:28] Art Bell:  
 Yes.
 
-[02:40:11] Caller 33 (Stan):  
+[02:42:29] Caller 34 (Stan):  
 Yes. And. I think this is going to be a question of he's going to do the right thing for wrong reasons.
 
-[02:40:20] Art Bell:  
+[02:42:38] Art Bell:  
 That's that's probably correct. Yes. Yeah. He's gonna it's going to be a bitter pill though, considering the criticisms he made of George Bush.
 
-[02:40:31] Caller 33 (Stan):  
+[02:42:49] Caller 34 (Stan):  
 Well, that's still in keeping with his with his agenda. I mean, he did that. He criticized George Bush about his Haiti policy.
 
-[02:40:39] Art Bell:  
+[02:42:57] Art Bell:  
 Oh yes.
 
-[02:40:40] Caller 33 (Stan):  
+[02:42:58] Caller 34 (Stan):  
 He's developing a whole wonderful Haiti policy here.
 
-[02:40:43] Art Bell:  
+[02:43:01] Art Bell:  
 Yeah, they must have a policy. There is there is no retreat too great.
 
-[02:40:48] Caller 33 (Stan):  
+[02:43:06] Caller 34 (Stan):  
 All right, I waited for. Take me off the. I need to speak to you off the air. I'll hold until the. Yeah, I'll hold on my dime. It's very important.
 
-[02:40:54] Art Bell:  
+[02:43:12] Art Bell:  
 It is, huh?
 
-[02:40:55] Caller 33 (Stan):  
+[02:43:13] Caller 34 (Stan):  
 Yes, very very important. On your behalf, I'll wait till the break.
 
-[02:40:58] Art Bell:  
+[02:43:16] Art Bell:  
 All right, I'll put you on hold. Stand by, and let's see. Can I create a break? Why? Yes, I can. I can actually create a break right now. So let me do that and take care of business and get that line clear. We'll be right back.
 
-[02:41:15] Art Bell:  
+[02:43:33] Art Bell:  
 On the toll-free line, you're on the air. Hello.
 
-[02:41:20] Caller 34 (Night Panther):  
+[02:43:38] Caller 35 (Night Panther):  
 Yes, Art Bell.
 
-[02:41:21] Art Bell:  
+[02:43:39] Art Bell:  
 Yes.
 
-[02:41:22] Caller 34 (Night Panther):  
+[02:43:40] Caller 35 (Night Panther):  
 I'm glad I got a hold of you because half the town of Yakima is waiting for me to talk to you.
 
-[02:41:27] Art Bell:  
+[02:43:45] Art Bell:  
 They are?
 
-[02:41:27] Caller 34 (Night Panther):  
+[02:43:45] Caller 35 (Night Panther):  
 Yes.
 
-[02:41:28] Art Bell:  
+[02:43:46] Art Bell:  
 Okay.
 
-[02:41:29] Caller 34 (Night Panther):  
+[02:43:47] Caller 35 (Night Panther):  
 Everybody who has a CB radio, sir.
 
-[02:41:31] Art Bell:  
+[02:43:49] Art Bell:  
 I see. What is your handle on CB?
 
-[02:41:34] Caller 34 (Night Panther):  
+[02:43:52] Caller 35 (Night Panther):  
 Night Panther.
 
-[02:41:35] Art Bell:  
+[02:43:53] Art Bell:  
 Night Panther.
 
-[02:41:36] Caller 34 (Night Panther):  
+[02:43:54] Caller 35 (Night Panther):  
 Yes, sir.
 
-[02:41:37] Art Bell:  
+[02:43:55] Art Bell:  
 All right. And what is it that you're going to say, Night Panther?
 
-[02:41:41] Caller 34 (Night Panther):  
+[02:43:59] Caller 35 (Night Panther):  
 Well, I have two questions for you and one short topic because I know you have a lot to do. First question is: Did you ever get your furry critter?
 
-[02:41:49] Art Bell:  
+[02:44:07] Art Bell:  
 No.
 
-[02:41:51] Caller 34 (Night Panther):  
+[02:44:09] Caller 35 (Night Panther):  
 Oh dear.
 
-[02:41:51] Art Bell:  
+[02:44:09] Art Bell:  
 No, I've got the most vicious of poisons under there though, and that's my latest idea.
 
-[02:41:57] Caller 34 (Night Panther):  
+[02:44:15] Caller 35 (Night Panther):  
 Well, I hope you get it. It must have really big teeth.
 
-[02:42:01] Art Bell:  
+[02:44:19] Art Bell:  
 It does, and every day I check to see if my little poison piles have been nibbled at, and they haven't yet. I don't know what the hell's the matter with... Anyway, go ahead.
 
-[02:42:10] Caller 34 (Night Panther):  
+[02:44:28] Caller 35 (Night Panther):  
 Oh well, my second question is: Have you ever gotten yourself with that zapper yet? Because it seems to me like you're about ready to get yourself one of these days.
 
-[02:42:18] Art Bell:  
+[02:44:36] Art Bell:  
 Well, no, I have not yet, because that would be the end of the program for that morning, wouldn't it?
 
-[02:42:24] Caller 34 (Night Panther):  
+[02:44:42] Caller 35 (Night Panther):  
 Oh, yeah, I think so. So, I'm...
 
-[02:42:26] Art Bell:  
+[02:44:44] Art Bell:  
 So...
 
-[02:42:26] Caller 34 (Night Panther):  
+[02:44:44] Caller 35 (Night Panther):  
 I'm...
 
-[02:42:26] Art Bell:  
+[02:44:44] Art Bell:  
 I am very careful where I put it with respect to my microphone and the cord leading to the microphone that has the headphones around my head. I mean, that'd be it, wouldn't it?
 
-[02:42:35] Caller 34 (Night Panther):  
+[02:44:53] Caller 35 (Night Panther):  
 Ouch! Very painful.
 
-[02:42:36] Art Bell:  
+[02:44:54] Art Bell:  
 Yes.
 
-[02:42:37] Caller 34 (Night Panther):  
+[02:44:55] Caller 35 (Night Panther):  
 I know how that goes. My topic is that apparently here in Yakima, there are a lot of people who do not like Linda Thompson. I'm sorry, but they don't. I've gotten like one person who agrees with her, and a bunch of others who will, apparently, as I understand it, keep their weapons no matter what she does. They don't like what she's probably going to do, and...
 
-[02:43:07] Art Bell:  
+[02:45:25] Art Bell:  
 Well, count me in that.
 
-[02:43:09] Caller 34 (Night Panther):  
+[02:45:27] Caller 35 (Night Panther):  
 I agree with them.
 
-[02:43:10] Art Bell:  
+[02:45:28] Art Bell:  
 Count me in that group too. I don't like it either, and I think it's a big, oh, great big mistake. And...
 
-[02:43:16] Caller 34 (Night Panther):  
+[02:45:34] Caller 35 (Night Panther):  
 Yeah, yeah, I didn't hear the big blowup she did, and I understood you stalled and pondered that, and when I found out about it, I sort of just sat there for a minute and thought it...
 
-[02:43:34] Art Bell:  
+[02:45:52] Art Bell:  
 Was the same. I would say, since you didn't hear it, when she said that, I would say my reaction was one of shock and disagreement, and I told her so right away.
 
-[02:43:46] Caller 34 (Night Panther):  
+[02:46:04] Caller 35 (Night Panther):  
 I thought that maybe that might have been the case because I'll tell you this: wherever she's heading to, she's not going to make it. They'll probably arrest her if she tries.
 
-[02:43:58] Art Bell:  
+[02:46:16] Art Bell:  
 Well, that'd be a guess, but all right, I've got to run there.
 
-[02:44:01] Caller 34 (Night Panther):  
+[02:46:19] Caller 35 (Night Panther):  
 Okay.
 
-[02:44:01] Art Bell:  
+[02:46:19] Art Bell:  
 All right, that'd be a guess, but you know, there's a lot to think about, and I'm not sure how I would react if I were the government. On the one hand, to arrest her or somebody who would propose the thing she proposed would be to martyr her, wouldn't it? And so you'd have to be very... In other words, that is almost a political consideration. On the other hand, you also can't let it go through. Not an easy choice. Life is full of non-easy choices.
 
-[02:45:06] Art Bell:  
+[02:47:24] Art Bell:  
 Good morning. Welcome back to the best talk radio in the nighttime. I'm Art Bell. I want you to hear this story, and I'll do my best with it. This is also from Reuters and was just relayed to me. Thank you very much, whoever did this. I don't see an ID on it. Here, here's the story. Doctor says flesh-eating bug hides in slime capsule. This is a Reuters news story. Today, Oslo. A flesh-destroying infection which has killed six people in Britain, and claimed several lives in Norway in recent years, seems to use a slime capsule to evade the body's natural defenses, according to a Norwegian doctor. We don't know why this bacterium grew in waves, it said.
 
-[02:46:05] Art Bell:  
+[02:48:23] Art Bell:  
 Let's see. One characteristic is a slime capsule that apparently protects it from the body's defenses. He told Reuters, Norway has used antibiotics and surgery in the battle against what they're calling necrotizing fasciitis. That's the way I read it. Necrotizing fasciitis, a condition in which people's fat and flesh is literally dissolved. It is caused by a form of the streptococcus bacterium, a usually harmless organism which lives in the throats of about ten percent of the people. He said the bacteria had struck in Scandinavia in 1988, and again in the 1990s. Had no numbers of those killed.
 
-[02:46:58] Art Bell:  
+[02:49:16] Art Bell:  
 Vidar Lehmann, a professor of infectious diseases at Haukeland Hospital in Bergen, said three people from necrotizing fasciitis at his hospital in the past three years died, I guess they meant to say. He told Norway's independent TV2 that doctors fought the bacteria with treatment including antibiotics and also with the extra of surgery if it's shown the tissue has started to be ruined. In the late stages of necrotizing fasciitis, the infection can eat through fat and muscle at a rate of, and it's hard to read, some inches or centimeters per hour, and can kill within a day. Wow.
 
 So there it is. I am not comforted by the fact that they say this has been around for a while. I hadn't heard of it, and I'll bet most of you hadn't heard of it. On the wild card line, you're on the air. Good morning.
 
-[02:47:59] Caller 35 (Doctor New Democrat):  
+[02:50:17] Caller 36 (Doctor New Democrat):  
 Yeah, this is Doctor New Democrat.
 
-[02:48:01] Art Bell:  
+[02:50:19] Art Bell:  
 Yes, yes. So you claim?
 
-[02:48:03] Caller 35 (Doctor New Democrat):  
+[02:50:21] Caller 36 (Doctor New Democrat):  
 Well, you know, just because I support Clinton doesn't mean I'm a liberal. It just means I support Clinton by reason of default, because the Republicans don't have any credible alternative to our problem.
 
-[02:48:14] Art Bell:  
+[02:50:32] Art Bell:  
 Well, frankly, having heard many of your arguments, I thought you were going to claim some sort of insanity. You support him by virtue of insanity. Some of the arguments are crazy, Doc.
 
-[02:48:26] Caller 35 (Doctor New Democrat):  
+[02:50:44] Caller 36 (Doctor New Democrat):  
 Hey, just because I believe in universal health care, if that makes me a liberal, then I'm proud to be a liberal. But that's the only issue I might be liberal on. You know my positions on crime. I'm for the death penalty for kids, and my position on welfare is workfare. You got to work for your money. Now that's conservative.
 
-[02:48:46] Art Bell:  
+[02:51:04] Art Bell:  
 It is. It is. It is conservative, Doc. And the president talks about it all the time, but that's all he does is talk.
 
-[02:48:54] Caller 35 (Doctor New Democrat):  
+[02:51:12] Caller 36 (Doctor New Democrat):  
 Well, at least he's getting some things done. See, the Republicans have a big problem. The Republicans are shooting themselves in the foot. That's what the Democrats used to do, and the Democrats still do that once in a while. The Republicans can't unite or agree on any solution to any problem. And that includes welfare, crime.
 
-[02:49:11] Art Bell:  
+[02:51:29] Art Bell:  
 Well, I don't know what gives you any idea that the Democrats have anything like or anything even close to agreement on the mandated aspects of the health care program, Doc. I mean, they are—they're ripping each other apart up there. So I don't know what you're talking about.
 
-[02:49:26] Caller 35 (Doctor New Democrat):  
+[02:51:44] Caller 36 (Doctor New Democrat):  
 They're a lot closer on health care than the Republicans are.
 
-[02:49:28] Art Bell:  
+[02:51:46] Art Bell:  
 Oh, they are not.
 
-[02:49:29] Caller 35 (Doctor New Democrat):  
+[02:51:47] Caller 36 (Doctor New Democrat):  
 I mean, the far right don't even believe it's a right to have health care.
 
-[02:49:33] Art Bell:  
+[02:51:51] Art Bell:  
 Well, I know that's right. I don't think it's an absolute right to have health care. I agree with that. It is not.
 
-[02:49:39] Caller 35 (Doctor New Democrat):  
+[02:51:57] Caller 36 (Doctor New Democrat):  
 So, in other words, if a person doesn't have the money to see a doctor or go to a hospital, you would let them die?
 
-[02:49:44] Art Bell:  
+[02:52:02] Art Bell:  
 No, Doc, that's not what happens. We have county hospitals, and they're taken care of, and you know it.
 
-[02:49:50] Caller 35 (Doctor New Democrat):  
+[02:52:08] Caller 36 (Doctor New Democrat):  
 No, no, they're not.
 
-[02:49:50] Art Bell:  
+[02:52:08] Art Bell:  
 Oh, yes, they are.
 
-[02:49:52] Caller 35 (Doctor New Democrat):  
+[02:52:10] Caller 36 (Doctor New Democrat):  
 No, they're not because there's waiting lists. The doctors aren't as qualified as the private sector.
 
-[02:49:57] Art Bell:  
+[02:52:15] Art Bell:  
 You know what? You know what you don't have a right to, Doc? You don't have the right to the best money can buy. That's what you don't have the right to.
 
-[02:50:04] Caller 35 (Doctor New Democrat):  
+[02:52:22] Caller 36 (Doctor New Democrat):  
 No, but you should have access to a good doctor when you need one.
 
-[02:50:07] Art Bell:  
+[02:52:25] Art Bell:  
 Yeah, but...
 
-[02:50:08] Caller 35 (Doctor New Democrat):  
+[02:52:26] Caller 36 (Doctor New Democrat):  
 Poor people are dying like flies. We talked about it before because what happens is if you don't have the money or if you don't have a private insurance plan, you might get a problem and you'll let that problem go too long. And then by the time you do get to a county hospital about two months later on the waiting list, your problem's turned into terminal.
 
-[02:50:25] Art Bell:  
+[02:52:43] Art Bell:  
 Well, when you go to the county hospital, that is your choice.
 
-[02:50:29] Caller 35 (Doctor New Democrat):  
+[02:52:47] Caller 36 (Doctor New Democrat):  
 Right. And how in the world could anybody believe in the conservatives when conservatives believe in torture? They believe it's okay to torture Americans overseas.
 
-[02:50:37] Art Bell:  
+[02:52:55] Art Bell:  
 Oh, you mean over in... Oh, Singapore.
 
-[02:50:41] Caller 35 (Doctor New Democrat):  
+[02:52:59] Caller 36 (Doctor New Democrat):  
 Yeah, they say that's just tough luck. I mean, what kind of compassion and humanity is that?
 
-[02:50:46] Art Bell:  
+[02:53:04] Art Bell:  
 Well, I guess it is somebody who understands that other countries have other laws, and when you go to them, you had damn well better be ready to live by them, or you shouldn't step foot on the land.
 
-[02:50:58] Caller 35 (Doctor New Democrat):  
+[02:53:16] Caller 36 (Doctor New Democrat):  
 That's correct, but it doesn't mean you have to condone it. You should condemn it, even though it's their law.
 
-[02:51:03] Art Bell:  
+[02:53:21] Art Bell:  
 No, I don't condemn it.
 
-[02:51:04] Caller 35 (Doctor New Democrat):  
+[02:53:22] Caller 36 (Doctor New Democrat):  
 But by agreeing with it, you're condoning it.
 
-[02:51:06] Art Bell:  
+[02:53:24] Art Bell:  
 I agree with it, and I...
 
-[02:51:08] Caller 35 (Doctor New Democrat):  
+[02:53:26] Caller 36 (Doctor New Democrat):  
 You agree with torture?
 
-[02:51:09] Art Bell:  
+[02:53:27] Art Bell:  
 I agree. I disagree that it is torture.
 
-[02:51:13] Caller 35 (Doctor New Democrat):  
+[02:53:31] Caller 36 (Doctor New Democrat):  
 Well, you mean the removing of somebody's skin off their butt is not torture? It's cutting somebody wide open.
 
-[02:51:19] Art Bell:  
+[02:53:37] Art Bell:  
 You know what it is, Doc? It's painful.
 
-[02:51:21] Caller 35 (Doctor New Democrat):  
+[02:53:39] Caller 36 (Doctor New Democrat):  
 Well, sure, it is. Torture is painful.
 
-[02:51:22] Art Bell:  
+[02:53:40] Art Bell:  
 Lots of things in life are painful. No, torture is generally... The generally accepted definition of torture is something that's done to extract information that somebody otherwise would not want to give.
 
-[02:51:35] Caller 35 (Doctor New Democrat):  
+[02:53:53] Caller 36 (Doctor New Democrat):  
 That's not the only reason. That's not the only definition of torture. You better look it up. There's many definitions of torture.
 
-[02:51:40] Art Bell:  
+[02:53:58] Art Bell:  
 I have looked it up.
 
-[02:51:41] Caller 35 (Doctor New Democrat):  
+[02:53:59] Caller 36 (Doctor New Democrat):  
 But anyhow...
 
-[02:51:42] Art Bell:  
+[02:54:00] Art Bell:  
 And I don't even use the word. It's incorrect. The word shouldn't be used. It is... The word you're looking for, Doc, is punishment.
 
-[02:51:49] Caller 35 (Doctor New Democrat):  
+[02:54:07] Caller 36 (Doctor New Democrat):  
 Well, it's punishment. It's torture. Punishment is what it is. We're both right. Now, anyhow, what's the Republicans doing with all these $19.95 tapes? Gennifer Flowers is coming out with a $19.95 tape, just like Linda Thompson and Jerry Falwell and Nichols and everybody else. I think we should have an investigation.
 
-[02:52:05] Art Bell:  
+[02:54:23] Art Bell:  
 Well, I think that we need to decide, and I want to ask you about this anyway, Doc. Do you... Which one of the girlfriends do you believe?
 
-[02:52:12] Caller 35 (Doctor New Democrat):  
+[02:54:30] Caller 36 (Doctor New Democrat):  
 Girlfriends?
 
-[02:52:13] Art Bell:  
+[02:54:31] Art Bell:  
 Yeah.
 
-[02:52:14] Caller 35 (Doctor New Democrat):  
+[02:54:32] Caller 36 (Doctor New Democrat):  
 I believe Gennifer Flowers.
 
-[02:52:15] Art Bell:  
+[02:54:33] Art Bell:  
 You believe her?
 
-[02:52:16] Caller 35 (Doctor New Democrat):  
+[02:54:34] Caller 36 (Doctor New Democrat):  
 Yeah, she said that Paula Jones is lying, that Bill Clinton would never pull his pants down like that, he has more class.
 
-[02:52:22] Art Bell:  
+[02:54:40] Art Bell:  
 Do you think Gennifer Flowers was lying when she told about the affair with Bill Clinton?
 
-[02:52:26] Caller 35 (Doctor New Democrat):  
+[02:54:44] Caller 36 (Doctor New Democrat):  
 No, I think she had an eleven-year affair with Bill Clinton, and I'm kind of proud of him.
 
-[02:52:30] Art Bell:  
+[02:54:48] Art Bell:  
 You are?
 
-[02:52:31] Caller 35 (Doctor New Democrat):  
+[02:54:49] Caller 36 (Doctor New Democrat):  
 It shows he's a real stud.
 
-[02:52:33] Art Bell:  
+[02:54:51] Art Bell:  
 Yeah. God. Goodbye. Oh. "I'm proud of him. It shows he's a real stud." Oh, I tell you, this guy is a case. He's an absolute case. I don't know what I'm going to do with him. He's a new Democrat, I guess, and so I am not, and I am, in a sense, comforted by that. I suppose.
 
-[02:53:02] Caller 36 (Al):  
+[02:55:20] Caller 37 (Al):  
 Hi, Art. This is Al in Albuquerque on KQEO.
 
-[02:53:04] Art Bell:  
+[02:55:22] Art Bell:  
 Well, good morning.
 
-[02:53:05] Caller 36 (Al):  
+[02:55:23] Caller 37 (Al):  
 Good morning. You're having a very interesting show tonight.
 
-[02:53:07] Art Bell:  
+[02:55:25] Art Bell:  
 Yes, indeed. Good morning.
 
-[02:53:08] Caller 36 (Al):  
+[02:55:26] Caller 37 (Al):  
 I haven't been able to hear all of it, but I'm doing something tonight I promised myself I wasn't ever going to do again. I don't like to call and talk to you about religious subjects because I know it's real controversial. But I really feel like I have to answer to some of these people that have called tonight.
 
-[02:53:20] Art Bell:  
+[02:55:38] Art Bell:  
 Oh, it's okay.
 
-[02:53:21] Caller 36 (Al):  
+[02:55:39] Caller 37 (Al):  
 Okay, well, I promise I won't preach. I just want to make two quick points. First of all, anyone who has read the Bible knows that the seven seals are only going to be broken by Jesus Christ at the end of the world when his second coming. So, whoever led this man to think he believes that he opened the seven seals, it was not a Holy Spirit.
 
-[02:53:39] Art Bell:  
+[02:55:57] Art Bell:  
 Well, it was nevertheless a freaky call.
 
-[02:53:41] Caller 36 (Al):  
+[02:55:59] Caller 37 (Al):  
 Yeah, it sure was, and that's actually what prompted me because I feel like this man is in some trouble if he's taking advice from that kind of spirits. The second thing is, people don't become angels, and I know that one of the things that you talked about at the beginning of the show, when I was listening, was that little girl in that show who had been visited periodically by what she thought were angels.
 
-[02:54:01] Art Bell:  
+[02:56:19] Art Bell:  
 That's right, and if you remember at the end, her mom, her mom identified for the little girl a name, the aunt or the grandmother, I forget. And the little girl said, "Well, how did you know?"
 
-[02:54:12] Caller 36 (Al):  
+[02:56:30] Caller 37 (Al):  
 Yeah, and I can't explain that entirely, but I do know that people do not become angels. The angelic beings were all created before the beginning of the world, and...
 
-[02:54:22] Art Bell:  
+[02:56:40] Art Bell:  
 I know that is conventional wisdom.
 
-[02:54:24] Caller 36 (Al):  
+[02:56:42] Caller 37 (Al):  
 Well, that's what I believe, and well, what I'm worried about is that the devil and his demons are fallen angels, and they can certainly make themselves to appear to be angelic. And I just am concerned about...
 
-[02:54:38] Art Bell:  
+[02:56:56] Art Bell:  
 Well, that's it. So, what is a mother to do?
 
-[02:54:41] Caller 36 (Al):  
+[02:56:59] Caller 37 (Al):  
 Well, get real scared, I guess. I mean, it's good that her daughter died peacefully, but I would just really like to caution anyone who believes that they've seen angels that they recognize as people that they've known in their past, that they may not be, they may not be being contacted by angelic beings. They may be having contact with something that's a lot more dark than that. I mean, being former angels, fallen angels, the demonic beings can appear to be angels. They can appear to be very beautiful and very wonderful.
 
-[02:55:10] Art Bell:  
+[02:57:28] Art Bell:  
 Well, that's what I mean. So, how's a mother to know? Maybe that little girl, according to what you're saying, was hauled straight to hell.
 
-[02:55:15] Caller 36 (Al):  
+[02:57:33] Caller 37 (Al):  
 Well, unfortunately, I'm afraid that may be what happened. I can't judge that, you know. But I just really, I just felt I had to answer to that to some of the people that are calling and cautioning people that if you feel like you've become an angel or if you feel that you've seen an angel that is someone you used to know, then you probably have not been contacted by angels, and you need to be real careful. And if you're a Christian or any other religion, you do an awful lot of praying because you may be dealing with some really dangerous things.
 
-[02:55:42] Art Bell:  
+[02:58:00] Art Bell:  
 All right. Well, thank you very much for the call, and that's very upsetting in a lot of ways because it actually reminds me of what John Lear said one time that really bugged me. I mean, everybody knows that when you're near death, what American doesn't know? You go to the light. You walk toward the light, right? John Lear told me it's a trick. You're supposed to go toward the darkness. Going toward the light is a trick. Well, that really upset me. That's a little like having an angel come to visit you. We're talking harp music here, semi-materialized, telling you wonderful things or good things or saving your life, and this lady telling you, no, could be the devil. Might not be an angel at all. Might be the devil taking you straight to hell. So what, after all, is a mother to do? I ask. How do we know the good ones from the bad ones? Troubling, huh? It goes to the light or the darkness?
 
 I mean, after all, when you die, it's not supposed to be a crapshoot of routes that you take, is it? Somehow, I can't believe it boils down to that—that you could be tricked to going straight to hell without passing go. It's an upsetting concept. If you were good enough, you're supposed to go up, and if you were bad, bad, bad, you go down and you roast. That's the way I remember it. But now it's all turned around, so you don't know which way to go.
@@ -3233,10 +3296,10 @@ No, life at the end, at the very end, is not supposed to be a crapshoot. The cha
 
 But there's a lot in this world I'm not real comfortable with. We're going to pause here at the bottom of the hour. You're listening to the best, sometimes confusing, but the best live all-night talk radio. I'm Art Bell.
 
-[02:58:53] Art Bell:  
+[03:01:11] Art Bell:  
 A search for truth, and I think I've got a fax here that serves that cause, or at least directs us toward it. And I want you to hear this. It's from a man in Glendale, Arizona. Dear Art, a pair of leads for you. Re: some of the Linda Thompson questions raised on your program tonight. First, from the 10 February ’94 Arizona Republic article, Linda Thompson's Waco: The Big Lie: Viewer Discretion Advised, by William P. Cheshire. Yes, I read that on the air, by the way.
 
-[02:59:27] Art Bell:  
+[03:01:45] Art Bell:  
 Mike McNulty, who chairs the California Organization for Public Safety, has obtained the complete CBS News footage of the flamethrower incident, only a portion of which appears in Linda Thompson's Waco: The Big Lie. I've examined the CBS footage carefully, both in motion and in freeze frame. It's exactly the same film from which Linda Thompson extracted a small segment. For an instant, the few seconds shown on the Thompson tape, the camera catches what appears to be flame issuing from the tank turret, but as the tank continues to back out of the building, what at first seemed to be flame turns out to be nothing more sinister than a fragment of brightly colored wallboard caught on the front of the turret.
 
 U.S. Army maintenance personnel who were present in Waco viewed the Thompson tape, says the Justice Department's massive report, but could offer no explanation for the appearance of any fire. McNulty's organization has done good work, while the Justice Department's investigators were merely mystified by the Thompson film. McNulty's crew dug out the original network footage and ran down the error.
@@ -3251,197 +3314,140 @@ One might also imagine she did not have the rest of the tape, or that's where th
 
 By the way, he concludes the fax by saying, "I hope this info is of help to you. Keep your head down, but don't bend over."
 
-[03:02:52] Art Bell:  
+[03:05:10] Art Bell:  
 On the toll-free line, you're on the air. Hello.
 
-[03:02:55] Caller 37:  
+[03:05:13] Caller 38:  
 Yeah, hi. I'm calling from Eugene, Oregon, home of the Great Timber Fiasco.
 
-[03:02:58] Art Bell:  
+[03:05:16] Art Bell:  
 And KPNW.
 
-[03:03:00] Caller 37:  
+[03:05:18] Caller 38:  
 Right, and I have a solution to our timber woes.
 
-[03:03:03] Art Bell:  
+[03:05:21] Art Bell:  
 Okay.
 
-[03:03:03] Caller 37:  
+[03:05:21] Caller 38:  
 We have a law that bans clear-cutting all over the nation, with a few reasonable exceptions.
 
-[03:03:09] Art Bell:  
+[03:05:27] Art Bell:  
 Yes.
 
-[03:03:09] Caller 37:  
+[03:05:27] Caller 38:  
 And in return for that, we ban lawsuits by environmentalists against the timber industry and allow select cutting everywhere except parkland. Now, select cutting is good for the environment. It's good for the forest because we don't have forest fires anymore because we fight them. And you build up a lot of old trees, dying trees, rubbish you have to clear out.
 
-[03:03:32] Art Bell:  
+[03:05:50] Art Bell:  
 Yes, but what you're calling for is reasonable in the face of an environmentalist movement that is not being reasonable at all.
 
-[03:03:39] Caller 37:  
+[03:05:57] Caller 38:  
 I know. Well, I'm trying to be a voice of reason.
 
-[03:03:41] Art Bell:  
+[03:05:59] Art Bell:  
 Well, you are.
 
-[03:03:43] Caller 37:  
+[03:06:01] Caller 38:  
 Go ahead.
 
-[03:03:43] Art Bell:  
+[03:06:01] Art Bell:  
 I just said you are. It's just that what you might offer is a way to get the environmentalists to be reasonable. How do we do that?
 
-[03:03:51] Caller 37:  
+[03:06:09] Caller 38:  
 Well, I guess they have to understand the science of it. And the spotted owls can live very well in second growth because what spotted owls need is a tree to live in. They'll have that and mice, and there is more food for birds and mice than most animals in a selectively cut forest than there is in an old-growth forest because there's little patches of light, little patches of grass, little patches of flowers and berries and so forth.
 
-[03:04:13] Art Bell:  
+[03:06:31] Art Bell:  
 I just realized that's what I need. I need a spotted owl. I just throw them under my house, and the problem is gone.
 
-[03:04:19] Caller 37:  
+[03:06:37] Caller 38:  
 The other solution I have is we're cutting down 100-year-old trees to make toilet paper. We can grow low THC hemp on farmland and use that to make cardboard boxes and toilet paper and low-quality paper products. We don't need to cut down these big trees just to wipe a behind.
 
-[03:04:38] Art Bell:  
+[03:06:56] Art Bell:  
 Well, first, you need a government with a reasonable policy about hemp.
 
-[03:04:42] Caller 37:  
+[03:07:00] Caller 38:  
 Well, low THC hemp, you'd have to smoke a bale of it to get high. I don't think anyone's going to go through that.
 
-[03:04:47] Art Bell:  
+[03:07:05] Art Bell:  
 I understand, but it's not going to be grown until the entire government thing on hemp is changed, and I'm a firm believer that it should be.
 
-[03:04:56] Caller 37:  
+[03:07:14] Caller 38:  
 Thank you. Thank you.
 
-[03:05:00] Art Bell:  
+[03:07:18] Art Bell:  
 Thank you. There was an article in the Wall Street Journal, about a year ago, that suggested that hemp, if fully exploited in the economy, would raise about $500 billion a year. $500 billion a year in revenues. The industry would create that sort of revenue. That's a lot of money, and I really think that we should change our attitude about it. On the toll-free line, you're on the air. Hello.
 
-[03:05:29] Caller 38:  
+[03:07:47] Caller 39:  
 Good morning, Art.
 
-[03:05:29] Art Bell:  
+[03:07:47] Art Bell:  
 Good morning.
 
-[03:05:34] Caller 38:  
+[03:07:52] Caller 39:  
 You're talking about angels and stuff like that. I got an echo.
 
-[03:05:37] Art Bell:  
+[03:07:55] Art Bell:  
 Well, that's because there's probably an echo. You're very weak. Where are you calling from?
 
-[03:05:42] Caller 38:  
+[03:08:00] Caller 39:  
 I'm calling from northern Arizona.
 
-[03:05:45] Art Bell:  
+[03:08:03] Art Bell:  
 Okay, well that's better. I'm hearing you okay now. Angels. Yes, a little bit. What do you want to say?
 
-[03:05:55] Caller 38:  
+[03:08:13] Caller 39:  
 I want to tell you about an experience I had. I believe I died at one time, and in my mind, I believe it happened.
 
-[03:06:06] Art Bell:  
+[03:08:24] Art Bell:  
 You sound like the other caller I had. Did you? Was there any? Was there a doctor there? I mean, were you pronounced dead, or is this an experience you had all by your lonesome?
 
-[03:06:17] Caller 38:  
+[03:08:35] Caller 39:  
 No, it's not an experience I had all by my lonesome. I was... It was on Halloween.
 
-[03:06:24] Art Bell:  
+[03:08:42] Art Bell:  
 Halloween.
 
-[03:06:24] Caller 38:  
+[03:08:42] Caller 39:  
 I took my kids out, walking around and picking up their candy and stuff,
 
-[03:06:30] Art Bell:  
+[03:08:48] Art Bell:  
 Right?
 
-[03:06:30] Caller 38:  
+[03:08:48] Caller 39:  
 And went back to the house, and there was quite a few people there, a lot of family members and stuff. And I just broke out in a cold sweat. Somebody said, "Do you feel all right?" And I said, "No, I don't." I went to sit down, and I just felt lousy. I mean, I felt bad. I never felt that bad in my life.
 
-[03:06:57] Art Bell:  
+[03:09:15] Art Bell:  
 I understand.
 
-[03:06:58] Caller 38:  
+[03:09:16] Caller 39:  
 And I just... I vomited.
 
-[03:07:04] Art Bell:  
+[03:09:22] Art Bell:  
 I understand.
 
-[03:07:05] Caller 38:  
+[03:09:23] Caller 39:  
 And I went into a blackout, I guess, and I went on a trip, and I was visually—I couldn't see my body. I didn't know I was a body, but visually, I was going down a road in a foggy, misty, cold area, and I seen a farmhouse, an old, dilapidated farmhouse, and it looked just like some haunted, spooky place. And I said, "Jesus Christ is my savior," and I came out of it like that. But when I came out of it, I was soaking wet and freezing to death. And about five years later, I was working as pest control applicator.
 
-[03:08:00] Art Bell:  
+[03:10:18] Art Bell:  
 Yes,
 
-[03:08:00] Caller 38:  
+[03:10:18] Caller 39:  
 And I was spraying somebody's house, and I seen that exact farmhouse in a painting on a wall. And after that, I got a belief in me that there was an afterlife, and there is a Jesus Christ.
 
-[03:08:18] Art Bell:  
+[03:10:36] Art Bell:  
 And what do you think that house represented?
 
-[03:08:21] Caller 38:  
+[03:10:39] Caller 39:  
 It looked like the wrong way to go to me.
 
-[03:08:27] Art Bell:  
+[03:10:45] Art Bell:  
 So, in other words, twice. All right, sir. Listen on the air. That's a bizarre story. I appreciate you telling it. That's really a strange story. There, you see, folks. There are people who tell stories regarding near-death experiences that don't necessarily end up, you know, being the goody-goody place, heaven, and all the rest of that sort of thing. There's a lot of other stuff, in other words, going on out there. And we just heard one of those stories. And I do appreciate your telling it. How did the rest of you take that? That was very odd. This has been a morning filled with some really fascinating stories.
 
-[03:09:20] Art Bell:  
+[03:11:31] Art Bell:  
 On the wild card line, you're on the air. Hello.
 
-[03:09:23] Caller 39 (Leonard):  
-Good morning, Art Bell.
-
-[03:09:24] Art Bell:  
-Good morning.
-
-[03:09:25] Caller 39 (Leonard):  
-This is Leonard.
-
-[03:09:26] Art Bell:  
-Leonard, Leonard, late Leonard.
-
-[03:09:28] Caller 39 (Leonard):  
-You had a call from somebody this evening that agreed with you on most everything else except health care.
-
-[03:09:34] Art Bell:  
-Yes, that's correct.
-
-[03:09:35] Caller 39 (Leonard):  
-The trouble is, this healthcare thing is it's wanted and it's wishful thinking. They it's what they dream it is, and it isn't what it is at all. It's like a a wolf in sheep's clothing. They see the the sheep's clothing, but they don't see the wolf.
-
-[03:09:52] Art Bell:  
-That's right.
-
-[03:09:52] Caller 39 (Leonard):  
-When I was a boy, I read a book called "Looking Backward" by Edward Bellamy. Did you ever read that book?
-
-[03:09:58] Art Bell:  
-No.
-
-[03:09:59] Caller 39 (Leonard):  
-Well, it's one you should read. It's a wonderful story about a utopia that came about by everybody reverting to socialism and everybody worked together in socialism, and they had a utopia on Earth. It was a beautiful story, but the only thing wrong with it is it doesn't take into account the human nature, the fallen nature of man. And if we were angels, we could have a utopia on Earth, but we are not angels, and and that's the result.
-
-[03:10:26] Art Bell:  
-I share that view, basically. That's right.
-
-[03:10:29] Caller 39 (Leonard):  
-This healthcare plan is the the reason for it is the abolition of private property. It's the power to destroy, and the the excuse for it is the healthcare plan. Healthcare would be fine, but the the power to destroy us with this thing is is that there's an attorney that's gone through that healthcare program with fine tooth comb, and you ought to see what he's dug out of it.
-
-[03:10:53] Art Bell:  
-I have.
-
-[03:10:54] Caller 39 (Leonard):  
-You know about that five thousand dollar penalty?
-
-[03:10:57] Art Bell:  
-Yes.
-
-[03:10:58] Caller 39 (Leonard):  
-And that's what's going to kill us.
-
-[03:10:59] Art Bell:  
-Well, you're referring to the president's plan. The president's plan is not going to be the one that we're going to get. I don't know what we're going to get just yet, Leonard. But it's not going to be the president's plan as submitted. That's clear.
-
-[03:11:12] Caller 39 (Leonard):  
-Well, what we're going to get is they're going to have an add-on plan that'll just keep adding on and adding on and adding on, and Washington will have the whole thing.
-
-[03:11:19] Art Bell:  
-I I agree, and that's why I said, of course, I'm not for it. But I actually might be for the single payer plan more than I would be for some version of the president's plan. I think it would be a disaster. Thank you very much for the call. That's a good call, Leonard. One of the best call calls you've ever made, actually. On the first-time caller line, you're on the air. Hello.
+[03:11:36] Art Bell:  
+On the first-time caller line, you're on the air. Hello.
 
 [03:11:40] Caller 40 (Bob):  
 Hey, Art. This is Bob in Seattle, Washington.
