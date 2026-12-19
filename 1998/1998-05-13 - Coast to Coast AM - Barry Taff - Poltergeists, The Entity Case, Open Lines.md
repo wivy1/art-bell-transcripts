@@ -1583,13 +1583,13 @@ Yes.
 Chapter fourteen. I mean, that's incredible that you would begin to make that connection. And in what way do you feel there is one? What have you seen in the world of psi that seems to be a connection to UFOs?
 
 [02:39:50] Barry Taff:  
-Example. One of our most unusual cases from almost 20 years ago, out in Sutherland, and woman was seeing what she thought were apparitions, objects moving about the house on their own. You know, typical ports as we call them. Right. Things disappearing and reappearing. Right. Strange pounding, banging noises. Right. And I said, when did it begin? She goes, Well, I was walking in the canyon when I take a little stroll, I saw a big glowing dish, like a disc. And from there on it proceeded where these like humanoid apparitions were, you know, harassing her. And the end result was she disappeared. We don't know where she went. Her kids couldn't find her. We couldn't find her. But nothing. There was no evidence of foul play. Nothing was taken.
+Example. One of our most unusual cases from almost 20 years ago, out in Sunland, and woman was seeing what she thought were apparitions, objects moving about the house on their own. You know, typical apports as we call them. Right. Things disappearing and reappearing. Right. Strange pounding, banging noises. Right. And I said, when did it begin? She goes, Well, I was walking in the canyon when I take a little stroll, I saw a big glowing dish, like a disc. And from there on it proceeded where these like humanoid apparitions were, you know, harassing her. And the end result was she disappeared. We don't know where she went. Her kids couldn't find her. We couldn't find her. But nothing. There was no evidence of foul play. Nothing was taken.
 
 [02:40:35] Art Bell:  
 Wow.
 
 [02:40:35] Barry Taff:  
-No breaking. No money gone. Her car was there. Clothes were there. You know, it's things like that. And an executive at a local television station had a poltergeist outbreak. You know, we didn't experience it, but we interviewed the people. We felt it was a good case. And many months later, he was taking a vacation up north in California. They saw what they thought was a meteor right about to hit the ground. They followed it, and they saw a UFO landing, and they were abducted. But it began with a poltergeist.
+No break-in. No money gone. Her car was there. Clothes were there. You know, it's things like that. And an executive at a local television station had a poltergeist outbreak. You know, we didn't experience it, but we interviewed the people. We felt it was a good case. And many months later, he was taking a vacation up north in California. They saw what they thought was a meteor right about to hit the ground. They followed it, and they saw a UFO landing, and they were abducted. But it began with a poltergeist.
 
 [02:41:06] Art Bell:  
 It began with a poltergeist. Yeah.

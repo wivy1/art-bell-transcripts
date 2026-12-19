@@ -569,16 +569,16 @@ Wow, it's very significant. So, you established that there was such a person. Wo
 Oh yes.
 
 [01:11:43] Joseph McMoneagle:  
-I this is Joe. I I would support what Lyn just said. I I have had the experience of, if you could call Jesus a target. Yeah. I have had the experience of of doing some information in that regard, and likewise, I have also had the experience with the other great prophets as well, Muhammad, Buddha, some of the other great religious leaders, and there's a great deal of similarity in most of them, and a great deal of similarity in the original, the original constructs that they delivered. I do find that over history, however, my information has shown that mankind has altered considerably some of those
+I this is Joe. I I would support what Lyn just said. I I have had the experience of, if you could call Jesus a target. Yeah. I have had the experience of of doing some information in that regard, and likewise, I have also had the experience with the other great prophets as well, Muhammad, Buddha, some of the other great religious leaders, and there's a great deal of similarity in most of them, and a great deal of similarity in the original, the original constructs that they delivered. I do find that over history, however, my information has shown that mankind has altered considerably some of those messages.
 
 [01:12:32] Art Bell:  
-Messages. Do you see all of the ones that you mentioned as being from the same creative source?
+Do you see all of the ones that you mentioned as being from the same creative source?
 
 [01:12:38] Joseph McMoneagle:  
-Absolutely. This is Joe. I I would say absolutely. There, if you could refer to refer to this being as being as an energy. You would have to say it all comes from the same source, the same as man comes from the same
+Absolutely. This is Joe. I I would say absolutely. There, if you could refer to refer to this being as being as an energy. You would have to say it all comes from the same source, the same as man comes from the same source.
 
 [01:12:54] Lyn Buchanan:  
-Source. This is Lyn. People quite often ask me if, in in doing the remote viewing, I have changed my, you know, have become disenchanted with religion. And my answer is always no. If anything, I have become more religious and more dedicated to the spiritual side. My views have changed against the church, about the church.
+This is Lyn. People quite often ask me if, in in doing the remote viewing, I have changed my, you know, have become disenchanted with religion. And my answer is always no. If anything, I have become more religious and more dedicated to the spiritual side. My views have changed against the church, about the church.
 
 [01:13:23] Art Bell:  
 I understand.
@@ -590,7 +590,7 @@ But you know, the organized church.
 But if anything, you you you would also you have become more spiritual.
 
 [01:13:31] Joseph McMoneagle:  
-Absolutely. This this is general. I would have to underscore what Len said and agree with him a hundred percent.
+Absolutely. This this is Joe. I would have to underscore what Lyn said and agree with him a hundred percent.
 
 [01:13:37] Art Bell:  
 Paul,
@@ -779,10 +779,10 @@ A gathering of Eagles from Project Stargate, the military's remote viewing proje
 All right, back now to my guests, and I will ask for the sake of the radio audience once again that they all identify themselves by their first name at least as they speak; otherwise, it is confusing. Lyn Buchanan, Joe McMoneagle, and Paul Smith all once again back, gentlemen. Before we get started, I would like to ask you: my webmaster is listening. We've got a link right now to the homepage for controlled remote viewing. If you would like any other links up, say so now and we'll get them up right away.
 
 [01:32:19] Joseph McMoneagle:  
-Yes, this is this is Joe. The cognitive sciences lab link is `www.jsassoc.com/com/~csl/index.html`. Okay, I got it.
+Yes, this is this is Joe. The cognitive sciences lab link is `www.jsasoc.com/~csl/index.html`.
 
-[01:32:45] Art Bell:  
-So I assume my webmaster did. It'll be up within minutes. Any others?
+[01:32:43] Art Bell:  
+Okay, I got it. So I assume my webmaster did. It'll be up within minutes. Any others?
 
 [01:32:53] Lyn Buchanan:  
 You there are two. We're opening up a new portion of the webpage for the controlled remote viewing. Is the one that you have paradigm dash sis?
