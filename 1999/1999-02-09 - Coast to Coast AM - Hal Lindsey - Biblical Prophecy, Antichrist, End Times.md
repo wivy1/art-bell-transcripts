@@ -2363,10 +2363,10 @@ Right. Well, I believe though that the destiny of the one who has received the g
 Okay, okay, good. I'm going to bear that in mind. Wildcard line, you're on the air with Hal Lindsey. Hi.
 
 [02:31:34] Caller 13:  
-Hello. Hello.
+Hello.
 
 [02:31:35] Art Bell:  
-Where are you?
+Hello. Where are you?
 
 [02:31:36] Caller 13:  
 I'm in South Carolina.

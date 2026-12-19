@@ -1417,7 +1417,13 @@ Uh, no, actually—
 You didn’t? All right. Well, that hour will replay, and you'll get a second opportunity to hear it. I appreciate the call, but I am not discussing that any further. I've said all I'm going to say about it. West of the Rockies, you're on the air. Hello.
 
 [01:39:57] Caller 10 (Bill):  
-Hi, Art. Hello. This is Bill in Laguna Hills, California.
+Hi, Art.
+
+[01:39:58] Art Bell:  
+Hello.
+
+[01:39:58] Caller 10 (Bill):  
+This is Bill in Laguna Hills, California.
 
 [01:40:01] Art Bell:  
 Yes, sir.
