@@ -260,7 +260,10 @@ Yeah. Take care. Thought you might want to hear that. Pretty good call, sir. Goo
 Good morning, all. For most of you, I should stop saying that. Evening for some, and early evening at that for others, and afternoon for a few. So I don't know. We cover a lot of territory. Good day. Maybe I should say good day. Good day, like the Australians. Russia says it's going to go to Mars. Russia has overcome all major obstacles to manned interplanetary flight and should be ready to send humans to Mars in the second decade of this century, according to the head of a once-secret space science institute, this is in the London Times, by the way. Just so you know, fifteen years of trial and error aboard the Mir space station have given Russia unmatched experience in choosing, training, feeding, supporting crews of space flights lasting a year or more, according to Anatoly Grigoriev. It also has yielded vital information on keeping crew members sane, 280 million miles away. Even American experts believe that the Russians have a lead in dealing with extended periods of weightlessness and the psychological problems of orbiting rather than flying away from Earth. "Our engineers believe we can do this by 2020, and from a medical point of view, there are no big hurdles left to hinder such a mission." Isn't this amazing? Professor, the professor said that he startled- rather startled the space science world earlier this month with a prediction that Russia would dispatch a crew to Mars as early as 2016. The forecast raised eyebrows not only because Mir, and with it the core of Moscow's manned space exploration program, had plunged into the South Pacific a few days earlier, but also because, with a projected GDP for 2001 of $331 billion, that's gross domestic product, right? That's $54 billion less than the Netherlands. Russia is ill-equipped to finance an expedition that NASA estimates could cost $400 billion. $400 billion, and in a whole year, Russia only has $331 billion. Their entire gross domestic product. So, how could they possibly do it? And yet they're saying that they're going to do it. That he can do it. That Russia can do it, and apparently wants to do it. And they're talking about Mir-2 as well. Isn't this a mystery? Mir-2. Remember, we caught that that night. Remember that when I- what- caught what the cosmonaut said, "Mir-2," and I said, "What?" Well, sure enough, Mir-2 they're talking about, and they're talking about it. Maybe they'd have to have Mir-2, if they were going to Mars. So maybe they're really serious about going to Mars. I hope we consider it a race and get off our butts.
 
 [00:27:01] Art Bell:  
-Oh, listen! Don't miss it. Don't miss it. If there's any way you can catch it by computer after it's run, live as it runs tomorrow night. We're doing the first ever radio program done by myself, anyway, with the late Father Malachi Martin on the subject of exorcism. I'm booking a show later in. Actually, I think in May. No, yes, in May on exorcism with somebody else. However, Bob Larson, as a matter of fact. But I think you'll find that tomorrow night's show will probably kind of scare you to death. Father Malachi Martin was the exorcist, and a remarkable man. I think most of you know about him. Those that don't are going to have an opportunity to find out tomorrow night, Saturday night, Sunday morning. The original, the first Father Malachi Martin program that we did on exorcisms. You don't want to miss it. Believe me. Wildcard line, you're on the air. Good morning.
+Oh, listen! Don't miss it. Don't miss it. If there's any way you can catch it by computer after it's run, live as it runs tomorrow night. We're doing the first ever radio program done by myself, anyway, with the late Father Malachi Martin on the subject of exorcism. I'm booking a show later in. Actually, I think in May. No, yes, in May on exorcism with somebody else. However, Bob Larson, as a matter of fact. But I think you'll find that tomorrow night's show will probably kind of scare you to death. Father Malachi Martin was the exorcist, and a remarkable man. I think most of you know about him. Those that don't are going to have an opportunity to find out tomorrow night, Saturday night, Sunday morning. The original, the first Father Malachi Martin program that we did on exorcisms. You don't want to miss it. Believe me.
+
+[00:28:08] Art Bell:  
+Wildcard line, you're on the air. Good morning.
 
 [00:28:11] Caller 1:  
 Good morning, sir.
@@ -320,10 +323,13 @@ Why do you say, sir, so much? I did. I did that after I got out of the air force
 Well, it's funny you say that because I've done quite a few talk shows, and it's interesting the reaction I get. A lot of people. Some people don't like it because it makes them feel old. Some people like it because they like the fact that it shows respect. But it's what my parents taught me. In fact, and it's just something I've always been instilled with.
 
 [00:31:04] Art Bell:  
-Well, good for your parents. All right, thank you very much for the call. That was very nice. Thank you. Not too many people do that anymore, do they? When you first come out of the military service, you're saying that a whole lot to everybody, and it takes you quite a while to realize that you're out, and that life has changed. And believe me, life in the military and life out of the military are entirely different things. It's like, boom! Your life got utterly 180 degrees turned around. It's really that different. East of the Rockies, you're on the air. Hi.
+Well, good for your parents. All right, thank you very much for the call. That was very nice. Thank you. Not too many people do that anymore, do they? When you first come out of the military service, you're saying that a whole lot to everybody, and it takes you quite a while to realize that you're out, and that life has changed. And believe me, life in the military and life out of the military are entirely different things. It's like, boom! Your life got utterly 180 degrees turned around. It's really that different.
 
-[00:31:40] Caller 2 (Kathy):  
-Hello, Art. How you doing? I'm Kathy from Woodbridge.
+[00:31:38] Art Bell:  
+East of the Rockies, you're on the air.
+
+[00:31:39] Caller 2 (Kathy):  
+Hi. Hello, Art. How you doing? I'm Kathy from Woodbridge.
 
 [00:31:43] Art Bell:  
 Kathy from Woodbridge.
@@ -464,7 +470,10 @@ Yes, the- oh, that's the Su-37.
 I'd love to ride in that.
 
 [00:37:07] Art Bell:  
-Not me. Not on my best day. No way. I don't know if you've seen that video, but nobody would ever have imagined that a jet could do such things. Now, listen to me. A very serious thing is coming up here in about eight minutes. Actually, after the news at the top of the hour, a really serious thing. If ever I wanted you to just stop what you were doing and devote the appropriate amount of time to listen to what's coming up, it's tonight. Sarah's NDE is unlike anything you've ever heard in your life. I sat here at first thinking, ah, just a story, and I've heard many stories over the years, as you know on this program, and I yeah, just a story. But as it unwound, and as you learned about this young lady, and as you heard the detail she provided, which was astounding, of what happened to her, your mouth, your jaw will fall open. So all I can say is, call up your friends, tell them, tune in the Art Bell Show in this coming hour. It's an amazing thing you're going to hear. East of the Rockies, you're on the air. Good morning.
+Not me. Not on my best day. No way. I don't know if you've seen that video, but nobody would ever have imagined that a jet could do such things. Now, listen to me. A very serious thing is coming up here in about eight minutes. Actually, after the news at the top of the hour, a really serious thing. If ever I wanted you to just stop what you were doing and devote the appropriate amount of time to listen to what's coming up, it's tonight. Sarah's NDE is unlike anything you've ever heard in your life. I sat here at first thinking, ah, just a story, and I've heard many stories over the years, as you know on this program, and I yeah, just a story. But as it unwound, and as you learned about this young lady, and as you heard the detail she provided, which was astounding, of what happened to her, your mouth, your jaw will fall open. So all I can say is, call up your friends, tell them, tune in the Art Bell Show in this coming hour. It's an amazing thing you're going to hear.
+
+[00:38:29] Art Bell:  
+East of the Rockies, you're on the air. Good morning.
 
 [00:38:31] Caller 4 (Kevin):  
 Good morning, Art.
@@ -2045,7 +2054,10 @@ Bless your heart. Thank you, and take care.
 Okay, bye-bye.
 
 [02:02:00] Art Bell:  
-All right. What do you think about that? Huh? Proclaim. She couldn't even draw stick people, and yet proclaimed to be a great art, great work, incredible work beyond her ability, and it came from five days of dreams. And she drove- she drew a drive system and an alien craft. Now that's got to be worth a look, don't you think? So she- if she can get those reduced and get them to me, I will get them to you. West of the Rockies, you're on the air. Good morning. Hello.
+All right. What do you think about that? Huh? Proclaim. She couldn't even draw stick people, and yet proclaimed to be a great art, great work, incredible work beyond her ability, and it came from five days of dreams. And she drove- she drew a drive system and an alien craft. Now that's got to be worth a look, don't you think? So she- if she can get those reduced and get them to me, I will get them to you.
+
+[02:02:42] Art Bell:  
+West of the Rockies, you're on the air. Good morning. Hello.
 
 [02:02:46] Caller 10:  
 Hi.
