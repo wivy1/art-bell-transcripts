@@ -451,6 +451,7 @@ Dr. Baugh is also director of the Creation Evidence Museum. He began his excavat
 
 Dr. Baugh is the author of three books: Why Do Men Believe Evolution Against All Odds? Against All Odds: Dinosaur Scientific Evidence That Man and Dinosaurs Walked Together, and Panorama of Creation and the host of a weekly television program Creation in the 21st Century on Trinity Broadcasting Network. So this is going to be a very, very, very, very interesting program if you will simply remain seated. Ah, you could stand.
 
+[00:47:46] Art Bell:  
 Well, well, well, Doctor Baugh, welcome back to the program.
 
 [00:47:49] Carl Edward Baugh:  
@@ -1375,8 +1376,11 @@ Well, again, I really have not looked at the evidence. Perhaps if I have, if I c
 [02:00:24] Art Bell:  
 All right, all right. I want to let a few people in here because I promised. First-time caller line, you're on the air with Dr. Baugh.
 
+[02:00:30] Art Bell:  
+Hello.
+
 [02:00:31] Caller 9:  
-Hello. Hello.
+Hello?
 
 [02:00:31] Art Bell:  
 Hello.
@@ -1725,7 +1729,13 @@ Oh, he a few years ago was a staunch evolutionist, as I had been some decades ag
 All right, let's see. East of the Rockies, you're on the air with Doctor Baugh. Hello.
 
 [02:39:03] Caller 13:  
-Hi. Hi. Me?
+Hi.
+
+[02:39:03] Art Bell:  
+Hi.
+
+[02:39:04] Caller 13:  
+Me?
 
 [02:39:04] Art Bell:  
 Yes, you.
@@ -1844,7 +1854,7 @@ Hey, Matthew.
 I first, I'd like to preface this question for Doctor Baugh saying I really like what you do on your show, Mister Bell and Doctor Baugh's show on TBN. I love that. I think that's some great stuff.
 
 [02:43:16] Carl Edward Baugh:  
-Got about five million viewers each week worldwide on that program.
+You've got about five million viewers each week worldwide on that program.
 
 [02:43:22] Caller 15 (Matthew):  
 Much to Mister Bell's chagrin, I I am and do believe in creation and and what you're doing. But I have a couple questions.
