@@ -4,9 +4,10 @@
 **Guest:** Robert Morning Sky  
 **Topics:** Terra Papers, Hopi Prophecy  
 
-[00:00:00] Art Bell:  
+[00:00:00] Art Bell (recording):  
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
 
+[00:00:41] Art Bell:  
 On a Sunday evening, it certainly is. Good evening, everybody. I'm Art Bell, and it's good to be back from the holidays, Dreamland-wise, back into live programs once again.
 
 Let me tell you what's ahead on this evening. Linda Howe, of course, with her update from Philadelphia. Linda Howe, our award-winning investigative journalist, looking into crop circles, animal mutilations. Not a project begun for that purpose, but one that sort of became that as she was drawn to it with the material she found very interesting. And now I like it, and she hates it when I say she's the world's expert on these things, but I think she is in the sense she knows more about them than anybody else.
@@ -331,7 +332,7 @@ Robert Morning
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First time callers, area code 702-727-1222. 702-727-1222. Or the Wildcard line at area code 702-727-1295. Seven two seven one two nine five. In the seven zero two area code. Now again, here's Art Bell.
 
 [00:39:41] Art Bell:  
-My guest is Robert Morning Sky, Native American Hopi and Apache, I believe, and I'll confirm that moment. And we're talking of many things, as I said we would. We were talking of the Blue Kachina Star. You said, "Yes, indeed, it might be Hale-Bopp," and you said it portends the arrival of another.
+My guest is Robert Morning Sky, Native American Hopi and Apache, I believe, and I'll confirm that in a moment. And we're talking of many things, as I said we would. We were talking of the Blue Kachina Star. You said, "Yes, indeed, it might be Hale-Bopp," and you said it portends the arrival of another.
 
 [00:40:03] Robert Morning Sky:  
 Yes, sir.
