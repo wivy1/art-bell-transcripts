@@ -89,10 +89,10 @@ Do you think it's going to affect the gravity here on Earth?
 Oh, is it going to affect gravity here on Earth? Is the question. I'm bailing out of that one. I don't know what's going on with that guy's phone, but bad news. Do I think it will affect the gravity on Earth? No, I don't. There are people who think that the alignment of planets will produce some sort of resonance that will do something. But who knows? I mean, the gravity? No, I wouldn't think specifically. Oh, I know what it is. There are some with the theory that the motion of planets about the sun produces a certain something or another, and when the planets all line up, there is this additional effect of motion, but no, the gravity of the various planets with distance is so little that there should not be an effect. West of the Rockies, you're on the air. Hello.
 
 [00:26:29] Caller 2:  
-Hi, Art.
+Hi, Art. How are you?
 
 [00:26:30] Art Bell:  
-How are you? Okay.
+Okay.
 
 [00:26:31] Caller 2:  
 Happy new millennium.
@@ -3488,7 +3488,13 @@ I see. Well, hold on. You live too close to somebody, is what I would say.
 Hold on a second.
 
 [03:17:48] Art Bell:  
-All right. God, another house. Is your running there? That better? Yeah, that's better. So anyway, he was saying it's cooling down.
+All right. God, another house. Is your running there?
+
+[03:17:51] Caller 32:  
+That better?
+
+[03:17:53] Art Bell:  
+Yeah, that's better. So anyway, he was saying it's cooling down.
 
 [03:17:56] Caller 32:  
 Yeah,

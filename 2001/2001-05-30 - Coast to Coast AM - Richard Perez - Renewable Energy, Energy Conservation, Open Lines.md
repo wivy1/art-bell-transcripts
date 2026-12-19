@@ -2446,7 +2446,13 @@ Really?
 Oh, yeah. I was Trey all my early life. To my parents, I'm still Trey.
 
 [02:41:47] Caller 19 (Trey):  
-Really? Yes. God, it was a horrible name to grow up with. I wanted to change it. I really did for a long time. I wasn't happy.
+Really?
+
+[02:41:48] Art Bell:  
+Yes.
+
+[02:41:49] Caller 19 (Trey):  
+God, it was a horrible name to grow up with. I wanted to change it. I really did for a long time. I wasn't happy.
 
 [02:41:55] Art Bell:  
 Well, it was my nickname. It wasn't. Really? Yeah. I take it that you're tagged with this like permanently.

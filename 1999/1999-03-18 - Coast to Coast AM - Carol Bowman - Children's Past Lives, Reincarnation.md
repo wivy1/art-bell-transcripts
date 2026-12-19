@@ -1729,7 +1729,7 @@ Yeah. So it all comes together.
 [02:38:07] Art Bell:  
 It sure does. West of the Rockies, you're on the air with Carol Bowman and Art Bell. Hi.
 
-[02:38:12] Caller 8 (Cece):  
+[02:38:12] Carol Bowman:  
 Hello.
 
 [02:38:13] Art Bell:  
