@@ -2216,7 +2216,13 @@ No, and really, if you think about it, a hospital is would be the prime place to
 I know that's the one thing the hospitals, when they're alive, don't want you to think about at all. First time caller line, you're on the air with the GIS. Hi.
 
 [02:44:34] Caller 10 (Lawrence):  
-Hello. Hello. Yes, Art. This is the first time that I ever called you. My name's Lawrence, and I live in Haines City, Florida.
+Hello.
+
+[02:44:35] Art Bell:  
+Hello.
+
+[02:44:35] Caller 10 (Lawrence):  
+Yes, Art. This is the first time that I ever called you. My name's Lawrence, and I live in Haines City, Florida.
 
 [02:44:41] Art Bell:  
 Yes, Lawrence.
