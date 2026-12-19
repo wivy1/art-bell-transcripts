@@ -41,13 +41,13 @@ Yeah, Eco-Challenge really is. It's kind of like an expedition with all the prob
 I've got a lot of questions about that, but earlier today on our own newscast here, I heard that in a survey today in America, more people knew because of Survivor where the Marquesas Islands were than knew where Afghanistan, for example, was. I mean, that's amazing, Mark. That's amazing. That number one Americans don't know half of them or a tenth of them couldn't even tell where America was on a map, but you've at least done something to educate the public about some geography, isn't that amazing?
 
 [00:06:09] Mark Burnett:  
-It is, and isn't. I mean, let's face it. We've got 20 million people minimum per week watching Survivor. You know, one of the greatest characters in Survivor is the location. I knew that from the beginning, and so in choosing a location, I'm introducing these minimally 20 million people a week to somewhere exotic and fresh to them, almost a vicarious travel experience. And if you watch it for three months straight, you're bound to get a clue of where it is. Because these days, of course, the internet is a great extension of the television experience, and you go on the internet and find out more. And one of the things you find out is here's a map of the world, and where on earth is this thing? So that's what. What's not so surprising, and yeah, let's face it. I mean, America is such a powerful, giant country. Many Americans don't feel the need to find out what's outside of American shores.
+It is, and it isn't. I mean, let's face it. We've got 20 million people minimum per week watching Survivor. You know, one of the greatest characters in Survivor is the location. I knew that from the beginning, and so in choosing a location, I'm introducing these minimally 20 million people a week to somewhere exotic and fresh to them, almost a vicarious travel experience. And if you watch it for three months straight, you're bound to get a clue of where it is. Because these days, of course, the internet is a great extension of the television experience, and you go on the internet and find out more. And one of the things you find out is here's a map of the world, and where on earth is this thing? So that's what. What's not so surprising, and yeah, let's face it. I mean, America is such a powerful, giant country. Many Americans don't feel the need to find out what's outside of American shores.
 
 [00:07:06] Art Bell:  
 That is perhaps sadly true. But anyway, at least you're showing them some small part of it that they understand, or even are motivated to go out and get a globe and say, "Gee, where is that? Oh, look, it's there." So, good. The first Survivor that you did, I think a lot of Americans think, or at least I think, that you know the characters like Rudy Boesch, Richard, Susan, boy, some of those amazingly strong characters in that first Survivor just really I thought made that show. And so, what's happened since in the latest Survivor, it doesn't seem like the characters come across quite as dominant a way as those first amazing characters came through.
 
 [00:08:00] Mark Burnett:  
-Well, that's I'm sure very normal. I mean, it was something that never been done before. That kind of television had never ever been seen before. And in fact, if you look at the ratings for what was a summer series, which is where technically, the or traditionally, the network air reruns because they don't know what to put on.
+Well, that's I'm sure very normal. I mean, it was something that had never been done before. That kind of television had never ever been seen before. And in fact, if you look at the ratings for what was a summer series, which is where technically, the or traditionally, the network air reruns because they don't know what to put on.
 
 [00:08:21] Art Bell:  
 That's right.
@@ -131,7 +131,7 @@ And when the mountain became too steep, I changed the elevation of the mountain 
 Very funny. And do you at times, be honest, feel a little like that character?
 
 [00:14:28] Mark Burnett:  
-A little sometimes. No, I can understand that. But the funny thing is, I don't need to be. People really are that interesting in and of their own right. And if you put enough of a goal ahead of them, give them a group dynamic to overcome, such as the Eco-Challenge, they will have a meltdown. And it's so much more believable when rational, logical people have that meltdown, have that social interaction, and argue, cry, laugh. Much more believable. Putting truly crazy people in the situation would be unbelievable, and you wouldn't buy it. It would seem like overacting. Remember, no one here is acting. But if you tried to cast for that behavior, it would seem fake.
+A little sometimes. No, I can understand that. But the funny thing is, I don't need to be. People really are that interesting in and of their own right. And if you put enough of a goal ahead of them, give them a group dynamic to overcome, such as the Eco-Challenge, they will have a meltdown. And it's so much more believable when rational, logical people have that meltdown, have that social interaction, and argue, cry, laugh. It's much more believable. Putting truly crazy people in the situation would be unbelievable, and you wouldn't buy it. It would seem like overacting. Remember, no one here is acting. But if you tried to cast for that behavior, it would seem fake.
 
 [00:15:17] Art Bell:  
 Well, I you know I notice that whether it's Survivor and the interview on CBS the next day, which is not really the next day, or whether it's Eco-Challenge and the people who, you know, they leave like saying never again. But everybody, the Survivor people, everybody, given a chance, almost every single one of them, save one lately, I suppose, has said, "Oh my God, yes, I do it in a second. I do it again," and they do. They keep coming back to do it again and again, don't they?
@@ -305,7 +305,7 @@ Yeah, and for example, you should know as far as accommodations. In most cases, 
 Only with good food.
 
 [00:28:29] Mark Burnett:  
-Yeah, that's the only difference. So, and other times we've been lucky enough to have beach cabins to live in, which has been very, very nice with flushing toilets. But most of the time, it's porta potties, showers manufactured, you know, shower bowls which are manufactured from just water that heats up in solar and tents.
+Yeah, that's the only difference is food. And other times we've been lucky enough to have beach cabins to live in, which has been very, very nice with flushing toilets. But most of the time, it's porta potties, showers manufactured, you know, shower bowls which are manufactured from just water that heats up in solar and tents.
 
 [00:28:49] Art Bell:  
 Well, do you and Jeff have an opportunity to go over video from the past days or the past day or whatever? Do you have an opportunity to do that to review what's going on and what you're likely to put on the air?
@@ -353,7 +353,7 @@ Don't show graphic violence or grossness. It's unnecessary. People can join the 
 Absolutely, I agree. There was going to be. There was rumour of, and several newspaper articles about possibility of a Survivor Mir back when the Mir, the space station, was still up. We heard that you were in negotiations or negotiating with the Russians about perhaps getting somebody up on Mir, the winner of a Survivor Mir. Is that true?
 
 [00:31:54] Mark Burnett:  
-Yeah, totally true. I did have the rights for that, and of course the Russians had to deorbit the Mir space station, which therefore, one of the first times ever in a contract that I've been involved in, force majeure or act of God comes into play because the very item that you've contracted for no longer exists. The orbit breaks up in the atmosphere and falls into the ocean, but I've not stopped pursuing it, and I am still in negotiations now for rights to use Soyuz rockets and go to the International Space Station. Still working on it,
+Yeah, totally true. I did have the rights for that, and of course the Russians had to deorbit the Mir space station, which therefore, one of the first times ever in a contract that I've been involved in, force majeure or act of God comes into play because the very item that you've contracted for no longer exists. The orbit breaks up in the atmosphere and falls into the ocean, but I've not stopped pursuing it, and I am still in negotiations now for rights to use Soyuz rockets and go to the International Space Station, so I'm still working on it.
 
 [00:32:26] Art Bell:  
 Really?
@@ -383,7 +383,7 @@ It's a totally difficult experience in both cases, and in fact, in Eco-Challenge
 I'll bet.
 
 [00:34:01] Mark Burnett:  
-Which means they're just so immersed in nature and the triumph of the spirit and this incredible expedition, they've forgotten about the modern world. You know, there's no newspapers, TV, anything to distract you. You just deal with nature in the raw, and coming back to the modern world or our own is modern, but our own world is difficult on the senses.
+Which means they're just so immersed in nature and the triumph of the spirit and this incredible expedition, they've forgotten about the modern world. You know, there's no newspapers, TV, anything to distract you. You're just dealing with nature in the raw, and coming back to the modern world or our own is modern, but our own world is difficult on the senses.
 
 [00:34:25] Art Bell:  
 In either one of the two programs, Mark, have you developed any really favorite contestants or favorite teams that you just sort of you're rooting for personally?
@@ -541,7 +541,7 @@ That's a pretty significant chunk of the world's population in a pretty short pe
 It's the most of. It's probably the single biggest thing that's happened to the planet in some ways since I've been alive. Maybe long before that. I mean, just in the formation of the internet is staggering, isn't it, in its implication and size?
 
 [00:50:58] Howard Rheingold:  
-Well, if you think about it was not too many years ago. Let's say ten years ago, this was really just a few enthusiasts. A few, meaning maybe 100,000. Now we've got what about 10% of the human race are potentially all connected to each other.
+Well, if you think about it, it was not too many years ago. Let's say ten years ago, this was really just a few enthusiasts. A few, meaning maybe 100,000. Now we've got what about 10% of the human race are potentially all connected to each other.
 
 [00:51:18] Art Bell:  
 Yes, and a lot of them actually have become addicted to it.
@@ -884,8 +884,11 @@ Well, I think it's a. I think another way of putting it is if the internet is co
 [01:22:04] Art Bell:  
 It's their monster.
 
-[01:22:05] Howard Rheingold:  
-There's no question about it. Neither of them really made the PC as we know it. Nineteen-year-old dropout from Harvard, Bill Gates. You know, a nineteen-year-old dropout from Reed College, Steve Jobs. Those guys, they made the PC. It was the users who changed the technology, who created new ways to use the technology. It really wasn't the traditional vendors. With the internet, we saw the same thing. It was, yes, created by the Defense Department. Yes, it rode on the originally on the network created by AT&T. But you could not create the World Wide Web by going out and telling a major corporation or eight major corporations to do it. You need millions of people creating websites and linking them together. Collective action.
+[01:22:05] Art Bell:  
+There's no question about it.
+
+[01:22:06] Howard Rheingold:  
+Neither of them really made the PC as we know it. Nineteen-year-old dropout from Harvard, Bill Gates. You know, a nineteen-year-old dropout from Reed College, Steve Jobs. Those guys, they made the PC. It was the users who changed the technology, who created new ways to use the technology. It really wasn't the traditional vendors. With the internet, we saw the same thing. It was, yes, created by the Defense Department. Yes, it rode on the originally on the network created by AT&T. But you could not create the World Wide Web by going out and telling a major corporation or eight major corporations to do it. You need millions of people creating websites and linking them together. Collective action.
 
 [01:22:54] Art Bell:  
 Yes, but is it not possibly the monster that they created that will end up eating them alive?
@@ -1077,7 +1080,7 @@ A physicist in Switzerland thought it would be a good idea if you could link int
 Yes, I know.
 
 [01:36:44] Howard Rheingold:  
-There was in California where I live. There was one website not too long ago. Was it the Stanford Linear Accelerator? It spread through the web. People downloaded the software, created websites. They downloaded browsers. That's how it happens. So here we have a technology that is kind of self-improving. If there is somebody somewhere, some kid in Brazil, some physicist in Switzerland, some 19-year-old Harvard dropout in Redmond, Washington, comes up with some new scheme, they can broadcast it, and the whole technology upgrades itself.
+There was in California where I live. There was one website not too long ago. It was at the Stanford Linear Accelerator. It spread through the web. People downloaded the software, created websites. They downloaded browsers. That's how it happens. So here we have a technology that is kind of self-improving. If there is somebody somewhere, some kid in Brazil, some physicist in Switzerland, some 19-year-old Harvard dropout in Redmond, Washington, comes up with some new scheme, they can broadcast it, and the whole technology upgrades itself.
 
 [01:37:23] Art Bell:  
 And up until the recent act, perhaps you know, with regard to terrorism and our privacy and all the rest of it, nobody could stop it. Well, now they're making some moves here, right? I think this is worthy of a fair amount of discussion. This invasion of privacy. This, I mean, where is the Fourth Amendment, Howard? In all of this,
@@ -1182,7 +1185,7 @@ Oh, hold the prune story, Howard. We'll be right back. Bottom of the hour. I'm A
 Where are you going to go when you've gone too far? Maybe we've already gone too far with what we're doing. Anybody out there think about that? We're so dependent on the wires and now the very air around us and the information that flows. Do we tap into it and be part of it, or sign off on the Fourth Amendment and say, "No, I'll take, give me that latest PDA."
 
 [01:52:04] Art Bell:  
-Tomorrow night, Gordon-Michael Scallion, subject possession. Oh, that's a different one for Gordon-Michael Scallion. We're going to be talking about possession with GMS tomorrow night, and then Friday night, the man, the archaeologist who went and dug the ground at Roswell. Don't forget to watch that. The Sci Fi Channel is going to have that program on Friday night. Check your directory and all that, your TV guide, whatever. They dug at Roswell and they came up with a whole bunch of stuff. Is what the rumor is. And Friday night, all goes well. I'll have the archaeologist who did that dig here. At the moment, Howard Rheingold is my guest. We're talking about smart mobs, computers, the internet, the whole world we live in today. And we're in the middle of a story about barcodes and prunes.
+Tomorrow night, Gordon-Michael Scallion, subject possession. Oh, that's a different one for Gordon-Michael Scallion. We're going to be talking about possession with GMS tomorrow night, and then Friday night, the man, the archaeologist who went and dug the ground at Roswell. Don't forget to watch that. The Sci Fi Channel is going to have that program on Friday night. Check your directory and all that, your TV guide, whatever. They dug at Roswell and they came up with a whole bunch of stuff. Is what the rumor is. And Friday night, if all goes well, I'll have the archaeologist who did that dig here. At the moment, Howard Rheingold is my guest. We're talking about smart mobs, computers, the internet, the whole world we live in today. And we're in the middle of a story about barcodes and prunes.
 
 [01:52:51] Howard Rheingold:  
 Yeah, my friend had this pocket PC, little cheap barcode scanner, a little code that connected the information that you get when you scan something to Google, the search engine. So I literally scanned the first object I found in this kitchen. It was a box of prunes. The name of the vendor came back. Called the Sun-Diamond Growers Cooperative. Never heard of them. I Googled that name.
@@ -1776,7 +1779,7 @@ I want to keep raging through these telephone calls if we can, but there is one 
 Well, it's a better thing for some people and not a better thing for others, and it makes things possible for good people and makes things possible for bad.
 
 [02:36:42] Art Bell:  
-Yeah, but before you really launch any further, what I'm talking about here is cell phones. Now, that's right down your alley. I mean, it's wireless city. But I've got to be honest with you, Howard. From my point of view, when I get somebody calling on a cell phone, Howard, it sucks. It really sucks. I mean, half the time they call, and you know, it's like I know a cell phone call is coming because you pick up the phone, and the first thing you hear is, and they're gone, and you wonder now, wonder who that was calling me on a cell phone. And then when they finally do get through, Howard, you got to listen to this, and despite commercials that say, "Can you hear me now? Can you hear me now? Can you hear me now?" Fact of matter is, half the time you can't hear them because it's such a lousy connection, and when I get them here on the air, they sound like, well, the cell phones. That is not the people. Sound like crap, Howard. Just sound awful. And to me, in some ways, a cell phone may be a step forward, but it's also a big step in reverse. They sound lousy.
+Yeah, but before you really launch any further, what I'm talking about here is cell phones. Now, that's right down your alley. I mean, it's wireless city. But I've got to be honest with you, Howard. From my point of view, when I get somebody calling on a cell phone, Howard, it sucks. It really sucks. I mean, half the time they call, and you know, it's like I know a cell phone call is coming because you pick up the phone, and the first thing you hear is, and they're gone, and you wonder now, wonder who that was calling me on a cell phone. And then when they finally do get through, Howard, you got to listen to this, and despite commercials that say, "Can you hear me now? Can you hear me now? Can you hear me now?" Fact of the matter is, half the time you can't hear them because it's such a lousy connection, and when I get them here on the air, they sound like, well, the cell phones. That is not the people. Sound like crap, Howard. Just sound awful. And to me, in some ways, a cell phone may be a step forward, but it's also a big step in reverse. They sound lousy.
 
 [02:37:46] Howard Rheingold:  
 Yeah, they do. I think cell phone technology is pretty primitive. Well, you notice that I say mobile devices and mobile phones because I think cellular technology, in which you've got these cell towers every few miles that take your signal from your device. This is a transitional technology. I think we're going to see we are already seeing new wireless technologies emerge that are going to make it not only possible to have clearer and less expensive phone calls, transmit data at higher speeds, but it may be possible to do away with the network entirely, in which the devices will simply route messages from one to another without going to some kind of central switch. This, of course, scares the telephone operators tremendously. We're seeing a conflict between the new radio technologies and the old ways of regulating spectrum. The FCC is really facing a war between new technologies and old business models. And if you watch some of the news about the FCC and the radio spectrum,

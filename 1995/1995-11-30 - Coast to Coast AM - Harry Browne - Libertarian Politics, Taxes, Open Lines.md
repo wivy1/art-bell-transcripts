@@ -455,7 +455,7 @@ And there's been all kinds of shenanigans with 401k money, and the government ha
 Well, how would you like to deal with a company that sold you an annuity and sent you a letter that said your money has been put in your own account that is going to be set away for your future, and then you found out that the moment that the company got its hands on your money, it turned around and gave it to somebody else? Which is exactly what the federal government does. If all the stories about the private sector were true, they couldn't be worse than what we're putting up with with Social Security.
 
 [00:59:58] Art Bell:  
-Oh, oh, something is happening our connection, Harry. Well, there you have it, ladies and gentlemen. You heard it. Fortunately, it occurred right at a break point. We're at the bottom of the hour. I think that maybe the guys in the suits at the phone company just pulled the plug on us. Sounds pretty conspiratorial, huh? God, why did we break up the phone company? All right, well we'll get we'll get Harry Browne back on the air here in just a moment, and we'll continue. It is the half hour mark. It never fails. This time, fortunately, you got to hear it happen. You heard the break up and then the final disconnect. Can't even hold a line from one end of the country to the other. Oh, Ma Bell!
+Uh-oh, uh-oh. Something is happening to our connection, Harry. Well, there you have it, ladies and gentlemen. You heard it. Fortunately, it occurred right at a break point. We're at the bottom of the hour. I think that maybe the guys in the suits at the phone company just pulled the plug on us. Sounds pretty conspiratorial, huh? God, why did we break up the phone company? All right, well we'll get we'll get Harry Browne back on the air here in just a moment, and we'll continue. It is the half hour mark. It never fails. This time, fortunately, you got to hear it happen. You heard the break up and then the final disconnect. Can't even hold a line from one end of the country to the other. Oh, Ma Bell!
 
 [01:01:47] Unknown Speaker 1:  
 Oh.
@@ -512,10 +512,10 @@ It was the free market that took the blame for it. When in fact it was governmen
 Scandal. Was indeed. All right, one more and then back to the phones. Somebody who says, "Wow, I've just discovered I'm a dyed-in-the-wool libertarian." So far, I haven't disagreed with one thing. But here's a question: Our government possesses, I believe, and I think it's true, many secrets. The program I do, Mr. Browne, is a very eclectic kind of program. We might talk about UFOs every now and then. In fact, on television, it's almost like we're being prepped to receive some sort of information that the government may have been holding for years. It's not such a far-out concept when one listens to Hazel O'Leary saying, "Yes, we gave plutonium to children," and that kind of thing. The JFK assassination: a lot of secrets in the government over many years. If you were to get to the White House, what would you do with those?
 
 [01:08:09] Harry Browne:  
-I would open up all the doors, all the closets, all the trunks. There is no reason for our government to have any secrets at all, and I would do everything in my power to make all of that information available. Probably most all of it is harmless, but there probably are a number of things that will be turn out to be very scandalous. You cannot give so much power to people without expecting it to be abused, and so I'm sure that there are a lot of crimes that have taken place that have been buried. And if there is any evidence of it, we'll bring them forward. I don't plan to conduct a vendetta against former government officials, but I think that there is no reason for there to be any secrecy in government because government is not there to operate in secrecy. Government is there to do certain specific things that are open and above board. So let's limit it to that, and then we don't need any of these other things. I I appreciate what the person said when he said he hasn't found anything to disagree with so far. I'm sure that a lot of people listening to this have found things that they agree with me on, and then run into something and say, "Well, gee, I never thought about that before," and I'm not so sure I agree with that. And I understand that. I am giving you an awful lot to swallow at one time. But remember this: when when you stop and think, well, I'm not so sure I agree with him on the war on drugs or on some other thing, ask yourself how much do you agree with the Republicans and the direction that they're going in? How much do you agree with the Democrats? If you only agree with me on 80 of what I'm saying, then we're probably far more in agreement than you are with any other politician to
+I would open up all the doors, all the closets, all the trunks. There is no reason for our government to have any secrets at all, and I would do everything in my power to make all of that information available. Probably most all of it is harmless, but there probably are a number of things that will be turn out to be very scandalous. You cannot give so much power to people without expecting it to be abused, and so I'm sure that there are a lot of crimes that have taken place that have been buried. And if there is any evidence of it, we'll bring them forward. I don't plan to conduct a vendetta against former government officials, but I think that there is no reason for there to be any secrecy in government because government is not there to operate in secrecy. Government is there to do certain specific things that are open and above board. So let's limit it to that, and then we don't need any of these other things. I I appreciate what the person said when he said he hasn't found anything to disagree with so far. I'm sure that a lot of people listening to this have found things that they agree with me on, and then run into something and say, "Well, gee, I never thought about that before," and I'm not so sure I agree with that. And I understand that. I am giving you an awful lot to swallow at one time. But remember this: when when you stop and think, well, I'm not so sure I agree with him on the war on drugs or on some other thing, ask yourself how much do you agree with the Republicans and the direction that they're going in? How much do you agree with the Democrats? If you only agree with me on 80% of what I'm saying, then we're probably far more in agreement than you are with any other politician today.
 
 [01:09:38] Art Bell:  
-Say. Good point. East of the Rockies, you're on the air with Harry Browne. Where are you calling from, please?
+Good point. East of the Rockies, you're on the air with Harry Browne. Where are you calling from, please?
 
 [01:09:43] Caller 2:  
 Toledo,
@@ -593,13 +593,13 @@ Eugene, Oregon.
 All right.
 
 [01:15:43] Caller 3 (Tom):  
-This is Tom, and I was one. I had two quick questions for Mr. Browne. The first one has to do with his predecessor, Mr. Maru from Alaska in 1992. He made the libertarian.
+This is Tom, and I was one. I had two quick questions for Mr. Browne. The first one has to do with his predecessor, Mr. Marrou from Alaska in 1992. He made the libertarian.
 
 [01:16:00] Harry Browne:  
-He was a libertarian candidate in
+He was a libertarian candidate in 1992.
 
 [01:16:02] Caller 3 (Tom):  
-1992\. Yeah, what I was wondering was his his thinking about the FDA was to fold it up and return power to private citizens and doctors. And I was wondering whether your your ideas would mess with that.
+Yeah, what I was wondering was his his thinking about the FDA was to fold it up and return power to private citizens and doctors. And I was wondering whether your your ideas would mesh with that.
 
 [01:16:19] Harry Browne:  
 Oh, I would definitely get rid of the FDA because of the enormous cost in human lives that occurs every year by the drugs that the FDA holds off the market. We have numerous sources available to us that we can choose ourselves who we want to be our regulators. But when the federal government does it, everybody is forced to abide by the one regulator, the FDA. We can rely on our doctors. Our doctors can rely on all kinds of sources like insurance companies, magazines, laboratories, investigators, scientists. All kinds of people are going to be offering advice as to to which drugs are safe and which aren't. And if there's ever a problem with drugs, what's going to happen is that nobody will be able to sell a drug then unless it can guarantee the safety and back it up by an insurance policy or something else. So we have nothing to fear from the free market. The free market will do everything possible to make things safe for us. We have everything in the world to fear from the FDA.
@@ -632,13 +632,13 @@ Majority
 Possessed by the U.S. government. If you were, I'm not a tree hugger, but if you were to take all this land away and sell it off, maybe pay off our debt, do whatever you're going to do with it. Arguably, the the miners would begin their strip mining. The people would take down the old growth, all of it stripped away. What about environmental concerns? Do you have any?
 
 [01:19:51] Harry Browne:  
-Yes, of course. The the problem with the environment is that so much of the degradation is taking place on government land. The timber rights, the problems exist when you lease out timberland that is owned by the government. Then the people who are cutting the land, cutting the the trees down, have no interest in the future of that land because they don't own it. The strip mining almost always takes place on government property that's being leased to the miners because the miners have no interest in the future of that land. If it were privately owned, then they would care not only about what they get out of it this year, but what the land is going to be worth next year and five years from now and ten years. Well,
+Yes, of course. The the problem with the environment is that so much of the degradation is taking place on government land. The timber rights, the problems exist when you lease out timberland that is owned by the government. Then the people who are cutting the land, cutting the the trees down, have no interest in the future of that land because they don't own it. The strip mining almost always takes place on government property that's being leased to the miners because the miners have no interest in the future of that land. If it were privately owned, then they would care not only about what they get out of it this year, but what the land is going to be worth next year and five years from now and ten years from now. Well,
 
 [01:20:29] Art Bell:  
 I wish I believed that were true, but if you're a miner in an individual situation, you're going to strip and run, and you're going to run to the next area. Now you're saying suddenly the human being is going to form some great a greater consciousness, and they're going to say, "Well, I can't do this. I'll ruin the land, and I won't be able to come back here and and cut down trees later."
 
 [01:20:51] Harry Browne:  
-Well, I'm not talking about an emotional or psychological attachment. I'm talking about a profit-making attachment, a financial attachment that property has value if it isn't despoiled and when they are finished with it, if they have handled it properly, it can be sold and used for other purposes. But if they ruin it, then they lose a great deal of the value that they could have in the land the first place. And when they buy the land, they have to pay for that land based on what the value could be in the future. And if they despoil that value, then they're going to lose money on it when they try to sell it. the The simple question is, which has more litter per square feet, your front lawn or your local park?
+Well, I'm not talking about an emotional or psychological attachment. I'm talking about a profit-making attachment, a financial attachment that property has value if it isn't despoiled and when they are finished with it, if they have handled it properly, it can be sold and used for other purposes. But if they ruin it, then they lose a great deal of the value that they could have in the land in the first place. And when they buy the land, they have to pay for that land based on what the value could be in the future. And if they despoil that value, then they're going to lose money on it when they try to sell it. the The simple question is, which has more litter per square feet, your front lawn or your local park?
 
 [01:21:30] Art Bell:  
 Hmm.
@@ -689,7 +689,7 @@ Mm-hmm.
 And something like that, I can't really say. I wouldn't know. All I can tell you is, elect me president, and I'll see to to it that your money does not have any secret things inside of it. I don't know what else to say. All right.
 
 [01:25:36] Art Bell:  
-Here is kind of an interesting fax from Bill in Seattle. "Perhaps as your guest waxes so eloquently on the virtues of private enterprise, you could ask him for me how much reign he thinks industry should have. Many of the rags over business were brought about because of horrible working conditions. Does your guest favor bringing back the days of 2¢ an hour wages and fifteen-hour days for twelve-year-olds in sweatshops?"
+Here is kind of an interesting fax from Bill in Seattle. "Perhaps as your guest waxes so eloquently on the virtues of private enterprise, you could ask him for me how much rein he thinks industry should have. Many of the regs over business were brought about because of horrible working conditions. Does your guest favor bringing back the days of 2¢ an hour wages and fifteen-hour days for twelve-year-olds in sweatshops?"
 
 [01:26:03] Harry Browne:  
 We all need regulation in some form or another. The question is, should the government do it and force it upon us and tell us that this is going to be your regulator, whether you like it or not, or should we each be able to choose whom we want to regulate us and to decide which products are safe, which are safe enough for us to use, and which we should stay away from? And I favor the latter route because any time you force everybody to abide by one particular way, then this becomes a political football. And then Jesse Helms and Teddy Kennedy and Robert Dole and Robert Byrd and all of these other wise people in Washington sit down and they figure out what's good for you, and that just doesn't work. It hasn't worked. It never worked. It never will work. But in the areas where we make choices for ourselves, we rely on magazines, we rely on books, we we rely on advisors that we hire, we rely on our insurance companies to tell us which cars are safer than others by the the prices that they charge us for the insurance on the different types of cars and so on, we we have a multitude of choices available to us. Now, are we going to throw that away and have the government force one choice on us? Most of the regulations did not come about in the first place because of terrible conditions, as much as they did because the people who were already in business saw those regulations as an opportunity to keep upstarts out of their business. That's the way the railroad regulation started, which was the first regulation that we had in this country in the late 19th century, and it went from there to the oil industry and the other big industries where the some companies wanted to keep new companies out of the markets, and it's always been thus. That's why we have licensing laws and other things.
@@ -746,7 +746,7 @@ Oh, definitely. And a lot of those people are more libertarian than they are ref
 Indeed,
 
 [01:32:54] Harry Browne:  
-Ross Perot is a reformer. He's saying, " You let me have my hands on Washington, and I'll make it run right. And I'm saying the engine doesn't run. We got to get rid of it. And a lot of the people who who followed him felt that he, even though he was not libertarian, was a lot better than Bill Clinton or George Bush were in 1992. And I really have to hand it to him, getting 19 percent of the vote when he had absolutely no chance of winning in the voters' eyes was a Herculean achievement. And I take my hat off to him. And he broke the game wide open, and this has made it a lot more possible for me to be elected in 1996.
+Ross Perot is a reformer. He's saying, " You let me have my hands on Washington, and I'll make it run right. And I'm saying the engine doesn't run. We've got to get rid of it. And a lot of the people who who followed him felt that he, even though he was not libertarian, was a lot better than Bill Clinton or George Bush were in 1992. And I really have to hand it to him, getting 19 percent of the vote when he had absolutely no chance of winning in the voters' eyes was a Herculean achievement. And I take my hat off to him. And he broke the game wide open, and this has made it a lot more possible for me to be elected in 1996.
 
 [01:33:32] Art Bell:  
 Well, Harry, he wanted to get under the hood and tinker, and you want to rip the hood off,
@@ -788,7 +788,7 @@ Yep.
 Well, they don't really pay it; they pass it on, like any other business.
 
 [01:34:24] Harry Browne:  
-Oh, but in there, but what they take home, they have to pay tax on, and they would just assume get rid of that.
+Oh, but in there, but what they take home, they have to pay tax on, and they would just as soon get rid of that.
 
 [01:34:29] Caller 4:  
 Well, again, they don't pay it; they pass it on. It's hidden in the price of their service, just like anything you buy in America. It's getting to the point where if you can't eat it, it's not made here. And the idea of most people, if they really understood the income tax and how it works and how it's passed on, and how it ends up hidden in the prices of any given product or service, you'd find that if the income tax were eliminated, the prices of products that were made in America would fall fifty to sixty
@@ -818,7 +818,7 @@ By selling off these assets and using it to pay down the debt. If if the assets 
 Harry, remember those millionaires, billionaires that left the country, renounced their citizenship, and took their money with them. Do you have sympathy with them?
 
 [01:37:22] Harry Browne:  
-I don't necessarily have sympathy with them, but I don't think that they should suffer any punitive tax. What I would like to see is that they be relieved of the income tax, and Charlie. But I also want to see everybody who stays here relieved of the income tax.
+I don't necessarily have sympathy with them, but I don't think that they should suffer any punitive tax. What I would like to see is that they be relieved of the income tax entirely, but I also want to see everybody who stays here relieved of the income tax.
 
 [01:37:36] Art Bell:  
 Okay, wildcard line. You're on the air with Harry Browne. Good morning.
@@ -899,13 +899,13 @@ Well, I'm tampering with the basic forces of politics. I'm trying to restore the
 Good, good line, good line, Harry. West of the Rockies, you're on the air with Harry Browne. Hello.
 
 [01:46:20] Caller 6 (Sean):  
-Ah, yes, this is Sean in Sacramento.
+Hi, yes, this is Sean in Sacramento.
 
 [01:46:22] Art Bell:  
 Hi, Sean.
 
 [01:46:23] Caller 6 (Sean):  
-Quick questions. As far as selling off government assets, would foreign investors be allowed to buy some of that stuff?
+Quick question. As far as selling off government assets, would foreign investors be allowed to buy some of that stuff?
 
 [01:46:32] Harry Browne:  
 Yes, because we would want to get the highest value possible. And before, when we talked about the western lands and and the environment and so on, I think it's important to realize who would you rather have taking care of Yellowstone Park: the Wilderness Society or some federal bureaucrat who's based in Washington D.C. And if foreigners can do a better job of taking care of this property, then I'm all for it. But whoever is going to pay the highest for it is going to have to take care of it well in order to protect his investment.
@@ -929,10 +929,10 @@ Okay, you remove the magnet, but the magnet is still there, Harry. You've got an
 But for people who are willing to work.
 
 [01:49:03] Art Bell:  
-For people who are willing to work, yes. So
+For people who are willing to work, yes. So-
 
 [01:49:05] Harry Browne:  
-No more gravy train.
+Because there's no more gravy train.
 
 [01:49:06] Art Bell:  
 So then, would you have unrestricted immigration?
@@ -943,20 +943,20 @@ The only people, yes, because the only people who would come in would be people 
 [01:49:15] Art Bell:  
 All right, all right, good answer. East of the Rockies, you're on the air with Harry Browne. Good morning. Where are you, please?
 
-[01:49:22] Caller 7:  
+[01:49:22] Caller 7 (Jeremiah):  
 I'm in Evans, Colorado.
 
 [01:49:23] Art Bell:  
-All right, here am
+All right.
 
-[01:49:24] Caller 7:  
-I.
+[01:49:24] Caller 7 (Jeremiah):  
+Jeremiah.
 
 [01:49:24] Art Bell:  
-All right,
+All right.
 
-[01:49:25] Caller 7:  
-I got a question for you, Mr. Browne. It has to do with the abortion issue exactly. What is your stance? Hasn't been addressed so far.
+[01:49:25] Caller 7 (Jeremiah):  
+I've got a question for you, Mr. Browne. It has to do with the abortion issue. Exactly what is your stance? It hasn't been addressed so far.
 
 [01:49:32] Art Bell:  
 All right. So let it be. It's a big one, abortion, and I suspect I know your answer. But go ahead and give it.
@@ -1037,7 +1037,7 @@ Hi, Art. Thanks for having Harry on the on the program. And
 Sure,
 
 [01:56:32] Caller 9:  
-I admire your dedication. I hope you'll be back to talk this again, Harry. Everything sounds good to me. It looks like you your party is giving more freedom than this New World Order crowd is going to even think of. But I do have a problem with this. I think there should be some control of drugs because of the vulnerability, the curiosity, the peer pressure of children and young people. They can't be trusted to not delve into drugs because they're immature. They don't know what they're getting into. I think there should be some control in that respect.
+I admire your dedication. I hope you'll be back to talk to us again, Harry. Everything sounds good to me. It looks like you your party is giving more freedom than this New World Order crowd is going to even think of. But I do have a problem with this. I think there should be some control of drugs because of the vulnerability, the curiosity, the peer pressure of children and young people. They can't be trusted to not delve into drugs because they're immature. They don't know what they're getting into. I think there should be some control in that respect.
 
 [01:57:04] Harry Browne:  
 Well, you're absolutely right that that curiosity exists, and that's why they get involved in drugs today. With the control that exists, the control has not stopped that, and it has not prevented teenagers and others from acting on that curiosity when they want it. The government is incapable of stopping the drug trade. That's the first thing we have to recognize. So one of the options is no. One of the options is not that there will be no drugs in America. There are going to be drugs in America. The question is, do we want them in the hands of criminals and the subject of gang warfare and drive-by shootings and and the enormous crime rate that we have today, or do we want it handled peacefully by companies that are legitimate companies, like the drugstore on the corner, and other people who who do not go around shooting their competitors. But there is no option that says there will be no drugs in America. There will be drugs in America.
@@ -1948,7 +1948,7 @@ Against the the vote in the in the in the last primary here.
 Well, if it was football, I could understand it, but it's not, right?
 
 [02:56:18] Caller 23 (Howard):  
-It's not, and it's getting even crazier now. Ken Berry Seattle Seahawks is demanding now that they want a new stadium, and not only that, they want a parking garage.
+It's not, and it's getting even crazier now. Ken Behring of the Seattle Seahawks is demanding now that they want a new stadium, and not only that, they want a parking garage.
 
 [02:56:29] Art Bell:  
 Well, the Seahawks deserve it.
@@ -2041,7 +2041,7 @@ Like it dips down and comes back up. But that is that is sir sir that is an opti
 Thank you very much, Art. You just made me feel a lot better.
 
 [03:00:48] Art Bell:  
-All right. Have a good morning. If you sit there and stare at Venus, really does appear to be moving. There is no question about it. Venus is reported frequently as a a UFO, and and your eyes do that. It is an optical conclusion. Wildcard line, you're on the air. Hi.
+All right. Have a good morning. If you sit there and stare at Venus, it really does appear to be moving. There is no question about it. Venus is reported frequently as a a UFO, and and your eyes do that. It is an optical conclusion. Wildcard line, you're on the air. Hi.
 
 [03:01:12] Caller 26:  
 Hi, Art. This is Apple Valley. Long time no caller.
@@ -2119,7 +2119,7 @@ Same folks.
 Yeah.
 
 [03:03:20] Art Bell:  
-Mm-hmm. The mess. and on the bypasser.
+Mm-hmm. The mess. And on the bypass, sir.
 
 [03:03:26] Caller 26:  
 Well, at second second go round.
@@ -2131,7 +2131,7 @@ I was going to say it beats the alternative.
 Yes, it certainly does. It certainly does. I think I've lost half a step, but there are maybe half and half. Well, keep your chin up. I still got a half left, so.
 
 [03:03:39] Art Bell:  
-I I can hear it's there. Right. Thanks for the call. Okay. Take care. That is a voice that has not called many years. We'll be right back.
+I I can hear it's there. Right. Thanks for the call. Okay. Take care. That is a voice that has not called in many years. We'll be right back.
 
 [03:03:55] Art Bell:  
 First time caller line, you're on the air.
@@ -2143,7 +2143,7 @@ Good morning, Art. KEX, Portland. What a pleasure to get through.
 Yes, sir. Boy, I haven't heard your voice in a while.
 
 [03:04:03] Caller 27:  
-Well, I sure hear yours every night, and you're as always just a beacon in the night. Two quick comments. I think so highly of Mister Browne. I read his second book, and it helped me financially many years ago. And I just, I'm with him right up to this point of the drugs, and I just, I have to back off because I have some background in it, and people who who feel the way he does, and I know libertarians up here, and I'm associated with some. They're very well-meaning, but it's a form of idealism, and it's just not realistic. But in any of that, it was a very fine show you had with him. My my main comment for calling is about Bob Dole. You know, I am going to vote for Pat Buchanan in the primary, and I was going to vote for Bob Dole in the general. Art, but I tell you, I called you just before the. Well, when Bush and Clinton were running, and I told you that I didn't know that if I I could vote for President Bush again, I I don't think I pulled the handle for him. And I don't I don't know about Dole. I got the same feeling tonight when I heard Bob Dole say what he did about supporting Clinton on Bosnia. It really it really I felt I felt betrayed.
+Well, I sure hear yours every night, and you're as always just a beacon in the night. Two quick comments. I think so highly of Mister Browne. I read his second book, and it helped me financially many years ago. And I just, I'm with him right up to this point of the drugs, and I just, I have to back off because I have some background in it, and people who who feel the way he does, and I know libertarians up here, and I'm associated with some. They're very well-meaning, but it's a form of idealism, and it's just not realistic. But in any event, it was a very fine show you had with him. My my main comment for calling is about Bob Dole. You know, I am going to vote for Pat Buchanan in the primary, and I was going to vote for Bob Dole in the general. Art, but I tell you, I called you just before the. Well, when Bush and Clinton were running, and I told you that I didn't know that if I I could vote for President Bush again, I I don't think I'd pull the handle for him. And I don't I don't know about Dole. I got the same feeling tonight when I heard Bob Dole say what he did about supporting Clinton on Bosnia. It really it really I felt I felt betrayed.
 
 [03:05:25] Art Bell:  
 I know, I feel the same.
@@ -2209,7 +2209,7 @@ Now, listen. I understand you're listening to Hudet, right?
 That is correct.
 
 [03:08:14] Art Bell:  
-Hudet. I understand they had trouble with the show last night, and I take it they've got it back straight tonight.
+Who Dat. I understand they had trouble with the show last night, and I take it they've got it back straight tonight.
 
 [03:08:21] Caller 28 (Robert):  
 Oh yeah.
@@ -2224,7 +2224,7 @@ I believe it must be because you put a lot of things in there I didn't think you
 Right.
 
 [03:08:46] Caller 28 (Robert):  
-And you really did put your heart and soul into it. We give you that.
+And you really did put your heart and soul into it. I do give you that.
 
 [03:08:48] Art Bell:  
 Thank you.
