@@ -247,10 +247,10 @@ Right.
 So I thought that sounds awfully suspicious, especially when it's called Gravity. But I was not aware of any connection, and the movie was going to be made by Warner Brothers. Now, in 2008, Warner Brothers acquired New Line Productions, so they acquired the rights to my book. But at this point, I still didn't. I thought it was all coincidental. It was you know parallel production. This happens.
 
 [00:24:13] Art Bell:  
-Well, no, wait, wait, back up. New Line bought the rights to your book,
+Well, no, wait, wait, back up. New Line bought the rights to your book?
 
 [00:24:19] Tess Gerritsen:  
-Right? And then Warner Brothers bought New Line.
+Right. And then Warner Brothers bought New Line.
 
 [00:24:23] Art Bell:  
 Okay, hold on. We're at a break point. I want to understand all this very clearly.
@@ -818,7 +818,7 @@ Yes,
 Because of a book that I had written earlier that dealt with exactly this topic, and some of the communications I got from that were even stranger.
 
 [00:59:23] Art Bell:  
-Mephisto Club.
+Mephisto Club?
 
 [00:59:25] Tess Gerritsen:  
 Yes.

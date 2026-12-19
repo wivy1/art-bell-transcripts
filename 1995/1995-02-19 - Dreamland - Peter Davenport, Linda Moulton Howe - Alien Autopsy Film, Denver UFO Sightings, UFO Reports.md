@@ -733,6 +733,7 @@ Now again, here I am, and I want to remind everybody we have an east and west of
 
 In a moment, Peter Davenport is back, and this is a fax for him to consider. "Art, I'm spellbound by your program each Sunday evening. I look forward to each show. I have never seen a UFO, but I would like to very much. Ask your guest where I might quote, 'hang out,' end quote, hang out to increase my chances. I live in Northern California. T.C. in Sacramento." There is somebody who wants to see a UFO, and in a moment we'll ask Peter whether he should be careful what he wishes for.
 
+[00:53:07] Art Bell:  
 Now back to Peter Davenport. Peter, you heard the fax I just read. Somebody in Sacramento who would like to connect with UFO. I'm sure you get a lot of that. What do you tell people?
 
 [00:53:17] Peter Davenport:  
@@ -999,7 +1000,10 @@ Didn't you just call a little while ago?
 Well, you hung up.
 
 [01:09:28] Art Bell:  
-I did, and it's one call per show is the rule. West of the Rockies, you're on the air with Peter Davenport. Hi.
+I did, and it's one call per show is the rule.
+
+[01:09:31] Art Bell:  
+West of the Rockies, you're on the air with Peter Davenport. Hi.
 
 [01:09:34] Caller 12:  
 Hello, Peter, and to Rick, who's listening in in Seattle. Good evening. I'm just wondering what is wrong with the concept of state secrets when it comes to Air Force technology and future design? Why do we have to report everything as a UFO if we know that they're Air Force stuff? I mean, this-
