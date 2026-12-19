@@ -677,7 +677,7 @@ Yes.
 All right, let's rock. Here we go.
 
 [01:07:08] Brendan Cook (recording):  
-Still had that plugged in there for a second.
+Thought I still had that plugged in there for a second.
 
 [01:07:12] Art Bell:  
 Wow. Man, that's a good one. Christian tore her clothes. I clearly hear that. Now I wonder if anybody in the audience hears something different. That seems extremely clear to me. Extremely clear. One of the clearest EVPs I think I've heard in a long time.
@@ -698,7 +698,7 @@ Yes.
 Got it. All right. I want to do that last one again. It is. It is so clear. It says, "Christian tore her clothes." Now listen carefully.
 
 [01:08:17] Brendan Cook (recording):  
-Still had that plugged in there for a second.
+Thought I still had that plugged in there for a second.
 
 [01:08:20] Art Bell:  
 Wow. All right. So, other than the possibility, and this sounds brutal to say, and I, I'm going to say it anyway, just see what happens. But other than the possibility that the two of you, if not the five of you, have faked something. Ah, that's very harsh. But other than that possibility, I think what you have on, we have on our hands is absolute proof of something on the other side. Now, I'm sure people have accused you of faking things. I mean, the human mind reaches out and demands an explanation for something. I mean, after all, something this incredible requires incredible proof, and you're delivering this incredible proof.
