@@ -244,7 +244,7 @@ Thank you.
 [00:42:32] Art Bell:  
 Hot stuff. Good night, my friend.
 
-[00:42:34] Steven Greer:  
+[00:42:34] Steven M. Greer:  
 Good night.
 
 [00:42:36] Art Bell:  
@@ -443,7 +443,7 @@ According to some scientists that I've talked to, exploding nuclear devices send
 I can imagine that might be so. Yes, that some energy might be dispersed from such an explosion at wavelengths we don't even yet measure nor know about. So sure, yeah. And plus I think they would be watching. So it makes sense the crash might occur and lots of activity would occur around Roswell, where the first bomber came from, and where the whole thing went up. So, so you know, yeah, that's made sense to me. But that's sort of just, you know, it makes sense. That's still well short of any kind of proof, isn't it?
 
 [01:01:04] William Louis McDonald:  
-It's well short of any kind of proof. But the Roswell case remains the only case in the history of UFO research whereby a preponderance of the evidence I could grab up, Stan Friedman, Kevin Randle, and everybody else I trust, and make a presentation to a jury in a federal court and win a civil case by a preponderance of the evidence.
+It's well short of any kind of proof. But the Roswell case remains the only case in the history of UFO research whereby a preponderance of the evidence I could grab up, Stanton Friedman, Kevin Randle, and everybody else I trust, and make a presentation to a jury in a federal court and win a civil case by a preponderance of the evidence.
 
 [01:01:28] Art Bell:  
 That's pretty strong.
@@ -479,7 +479,7 @@ I just feel sorry for Colonel Weaver. Don't you?
 Well, yes.
 
 [01:03:00] William Louis McDonald:  
-Feel sorry for Colonel Weaver, because he's put in the same position that Jesse Marcel's dad was put in. Yep. He had to be the good soldier. He had to take the fall for the sake of the story, for the sake of duty. And Colonel Weaver is a good soldier. Let's not short him on that. He's a good soldier.
+I feel sorry for Colonel Weaver, because he's put in the same position that Jesse Marcel's dad was put in. Yep. He had to be the good soldier. He had to take the fall for the sake of the story, for the sake of duty. And Colonel Weaver is a good soldier. Let's not short him on that. He's a good soldier.
 
 [01:03:21] Art Bell:  
 Well, you see, national security then, even now, carries a lot of weight. And if people tell you that you have to keep your mouth shut for the sake of national security, why kneel down and show them this, you know, hunk of aluminum foil or whatever? Then, and you know, you can talk about it and say, I'd say, ah, baloney. I'm telling them the truth. Well, no, you're a military guy and you do what you're ordered to do, and besides, it seems like the right thing to do. All right, Bill, hold on for a minute. We're at the bottom of the hour, right?
@@ -1355,7 +1355,7 @@ So live specimens are important. Well, that's a good thing for us, I guess. I me
 What insane individual, Art, would wipe out all cattle on planet Earth? What insane individual would wipe out all sheep?
 
 [02:23:45] Art Bell:  
-Yeah, but you see, you're not going to put me in a happy position by saying that. You still put me in the category of cattle or sheep, and there's lots of implications to go along with that. I mean, that's even though I may live, just at somebody because somebody's interested in something I've got, not because they particularly like me.
+Yeah, but you see, you're not going to put me in a happy position by saying that. You still put me in the category of cattle or sheep, and there's lots of implications to go along with that. I mean, that's even though I may live, it's just because somebody's interested in something I've got, not because they particularly like me.
 
 [02:24:06] William Louis McDonald:  
 Every species has a predator, aren't even us.
@@ -1715,7 +1715,7 @@ Okay. First of all, I want to thank Stephanie for helping us out this week. Than
 Oh, I know.
 
 [02:49:07] William Louis McDonald:  
-Want to thank Lex for helping me get the artwork configured the way I wanted it on the website. We've got to thank Mark Williams at `thehostpros.com` who carries our website even during the times when we've been flat busted broke. He's never tried to limit my bandwidth, and I just got to let people know how cool he is as a host. It's called the Host Pros. My website is `alienufoart.com`, and we love and thank all the people that are coming to it. My wife is going to be bowled over tomorrow morning when she wakes up and sees all the orders that she has to process for Christmas. I'm going to be standing in line in the post office probably every day between now and Christmas Eve, thanks to you people.
+I want to thank Lex for helping me get the artwork configured the way I wanted it on the website. We've got to thank Mark Williams at `thehostpros.com` who carries our website even during the times when we've been flat busted broke. He's never tried to limit my bandwidth, and I just got to let people know how cool he is as a host. It's called the Host Pros. My website is `alienufoart.com`, and we love and thank all the people that are coming to it. My wife is going to be bowled over tomorrow morning when she wakes up and sees all the orders that she has to process for Christmas. I'm going to be standing in line in the post office probably every day between now and Christmas Eve, thanks to you people.
 
 [02:49:50] Art Bell:  
 And your book is Oasis Earth.

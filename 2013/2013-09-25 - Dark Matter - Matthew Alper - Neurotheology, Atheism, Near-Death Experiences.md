@@ -1534,7 +1534,7 @@ Coming to you from geosynchronous orbit at the speed of light. This is Dark Matt
 Well, you certainly have lit up the lines; they're blazing, and so we're going to get right back to it. Matthew Alper is my guest. His book is one that you're going to want to check out if you're not afraid to be challenged. Then I would say The God Part of the Brain is for you, Matthew. Where is your book available now?
 
 [02:30:27] Matthew Alper:  
-Any Barnes & Noble. Not that counts for around the world. Going into Russian this week, actually.
+Any Barnes & Noble, and that counts for around the world. Going into Russian this week, actually.
 
 [02:30:34] Art Bell:  
 Really?
@@ -1558,7 +1558,7 @@ Oh yeah. Well, thanks for taking my call.
 You're very welcome.
 
 [02:31:21] Caller 4:  
-Hi. Yeah, I got a question. Was it my? Did I hear right when I heard that no hypothetical near-death experience would cause Matthew to believe in a higher power.
+Hi. Yeah, I got a question. Was it my- Did I hear right when I heard that no hypothetical near-death experience would cause Matthew to believe in a higher power?
 
 [02:31:36] Art Bell:  
 Certainly is what he said. Yes.
@@ -1773,7 +1773,7 @@ Right.
 There was no book written on this subject, and it took about 10 years to sink in. I was this book started spreading, and scientists started talking, and academics started talking, and people were using my book to teach in their colleges. And it took about 10 years, but 10 years after you had me on, all of a sudden the cover of Newsweek is "Man the Spiritual Animal." The cover of Time magazine: "Are We Wired for God?" There are now 150 books on this subject. You can go to Columbia University in New York and be a neurotheology major. So even as ironic as it might be, as much as you might protest my theory, you helped give birth to a new science.
 
 [02:43:30] Art Bell:  
-Oh, I am. I meant to, buddy. I meant to. Just letting you know that. I think you're maybe more interesting now than you were then. I believed you. You were a good guest to have on then, and I believe it all the more now. So you know that's why you're here because I mean what you've got to say carries weight. You're on the air with Matthew Alper.
+Oh, I am. I meant to, buddy. I meant to. Just letting you know that. I think you're maybe more interesting now than you were then. I believed you were a good guest to have on then, and I believe it all the more now. So you know that's why you're here because I mean what you've got to say carries weight. You're on the air with Matthew Alper.
 
 [02:43:51] Caller 7:  
 Hey, Matt.
