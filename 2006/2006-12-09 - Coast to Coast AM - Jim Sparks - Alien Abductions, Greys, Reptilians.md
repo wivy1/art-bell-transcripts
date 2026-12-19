@@ -871,7 +871,10 @@ They did those tests. All right, listen. I still want to know about the ships.
 Yeah, that's what's going to lead to that.
 
 [01:58:36] Art Bell:  
-All right, good. We're we're coming up on a break, so just hold tight right there, Jim. Jim Sparks is my guest, and clearly, the very best abductee interview we've ever done. And we're only through part of it. Good evening, everybody. As the sheets of typhoon rains sweep their way across Manila, with the center of the typhoon to the south of us, it's going to be up around 315 kilometers per hour. I'm Art Bell. Good morning. Good evening. Good afternoon. Whatever it is, Jim Sparks is my guest. Years and years of being abducted. He's not one of those who doesn't remember. He remembers ninety percent better of what happened to him. He's got the details. We'll query him about a little extra time if I can get it from Jim. I'm now notifying the network. We may run a little overtime on this interview, so we'll see how it goes. Jim Sparks, my guest, back in a moment. Jim Sparks, welcome back to the program, Jim. If I need another hour from you, can you give it to me?
+All right, good. We're we're coming up on a break, so just hold tight right there, Jim. Jim Sparks is my guest, and clearly, the very best abductee interview we've ever done. And we're only through part of it. Good evening, everybody. As the sheets of typhoon rains sweep their way across Manila, with the center of the typhoon to the south of us, it's going to be up around 315 kilometers per hour. I'm Art Bell. Good morning. Good evening. Good afternoon. Whatever it is, Jim Sparks is my guest. Years and years of being abducted. He's not one of those who doesn't remember. He remembers ninety percent better of what happened to him. He's got the details. We'll query him about a little extra time if I can get it from Jim. I'm now notifying the network. We may run a little overtime on this interview, so we'll see how it goes. Jim Sparks, my guest, back in a moment.
+
+[02:00:04] Art Bell:  
+Jim Sparks, welcome back to the program, Jim. If I need another hour from you, can you give it to me?
 
 [02:00:11] Jim Sparks:  
 Well, I have to work in the morning, but for you and your show, sure.
@@ -1053,7 +1056,7 @@ Is Doug willing to back up your story?
 Sure. I haven't. When was last time I talked to Doug? I guess it was about five, six weeks ago. Oh, he's a neat guy. He started this thing where this filter that you can, this water thing that it doesn't even require electricity. He took it over there when that tsunami hit, where you can put. I mean, it works. The military is trying to get them to make small ones for like going to these things. I run into these people because of this phenomena where it purifies 30 gallons of water. You can put it in a cesspool and it'll purify 30 gallons of water an hour. Wow. It's solar powered, or you can plug it in. And and they they flew and he has he has an airplane and they flew it over there where that where all that trouble was, like fifty of these things, and
 
 [02:28:32] Art Bell:  
-Close to me actually. So, so Doug, Doug will back up what you say. I mean, this is so incredible. The whole thing is so incredible to find somebody that was actually on the craft with you. My God!
+Close to me actually. So, so Doug, Doug will back up what you say. I mean, this is so incredible. The whole thing is so incredible to find somebody that was actually on the craft with you. My God! It's cool, isn't it?
 
 [02:28:46] Jim Sparks:  
 And and and so, but I let this thing flower. So I was I was being really tight lipped about it because I didn't want to say I know who you are. Blah blah blah blah blah. I mean, these are the things I just learned over the years, like dealing with these guys and dealing when I say them and and all these things that unfolded. And I would watch and I would listen. I would see. And he he was there to film something kind of tied in or not really related to the UFO phenomenon. And if you ever want to talk to him, sometimes I'd rather him put it in his words.
