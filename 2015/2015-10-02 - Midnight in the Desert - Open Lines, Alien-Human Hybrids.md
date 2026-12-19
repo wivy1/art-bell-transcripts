@@ -1560,7 +1560,13 @@ Absolutely, was a great guy. He and I had a lot of fun together. So yeah. I'm so
 We're through.
 
 [01:21:00] Art Bell:  
-Krista. Hi. Hello there.
+Krista.
+
+[01:21:02] Caller 21 (Stan and Krista):  
+Hi.
+
+[01:21:03] Art Bell:  
+Hello there.
 
 [01:21:05] Caller 21 (Stan and Krista):  
 Hi. This is Stan and Krista from Esperance, Washington.

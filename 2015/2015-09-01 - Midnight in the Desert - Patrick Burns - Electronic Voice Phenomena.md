@@ -1796,7 +1796,13 @@ I gotta go, Abby. I gotta go.
 Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA. Well, you know. To call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:58:14] Art Bell:  
-I really, really do like that one. Hi everybody. My guest is a ghost hunter, Patrick Burns, and he's been playing EVPs for us. And some people love them, some people don't like them, some people believe them, some people give us nervous giggles. It just, you know, I guess it depends on who you are and who is this. You're on the air with Patrick. Hello. Oh wait.
+I really, really do like that one. Hi everybody. My guest is a ghost hunter, Patrick Burns, and he's been playing EVPs for us. And some people love them, some people don't like them, some people believe them, some people give us nervous giggles. It just, you know, I guess it depends on who you are and who is this. You're on the air with Patrick.
+
+[01:58:39] Caller 4 (Tom):  
+Hello.
+
+[01:58:40] Art Bell:  
+Oh wait.
 
 [01:58:41] Caller 4 (Tom):  
 Tom from Florida.
@@ -1850,10 +1856,10 @@ Okay, Art, that will have to be. That's a topic for another show, for another ti
 Sure, no question about it. Mark, you're on the air. Hi, hello, Mark.
 
 [02:01:01] Caller 5 (Mark):  
-Skype. Yes. Skype. Yeah.
+Skype. Yes. Skype.
 
 [02:01:02] Art Bell:  
-Hey, Mark.
+Yeah. Hey, Mark.
 
 [02:01:03] Caller 5 (Mark):  
 Oh, oh, hey. My first Skype call. I've never had this happen. Welcome back, Art.

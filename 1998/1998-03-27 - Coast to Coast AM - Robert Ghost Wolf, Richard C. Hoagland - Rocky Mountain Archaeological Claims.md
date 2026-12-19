@@ -1717,7 +1717,10 @@ Sure.
 All right, hold on. I'm Art Bell. The photographs are there at `www.artbell.com`. Scroll down to Robert Ghost Wolf's name and take a look. We'll be right back.
 
 [02:48:21] Unknown Speaker 2 (recording):  
-Broadcasting to 20 states and five Canadian provinces with 50,000 watts of Twin Cities radio. You're listening to AM 1500 KSTP, St. Paul, Minneapolis. Through the magic of live radio, I'm Art Bell, live coast-to-coast on AM 1500 KSTP.
+Broadcasting to 20 states and five Canadian provinces with 50,000 watts of Twin Cities radio. You're listening to AM 1500 KSTP, St. Paul, Minneapolis.
+
+[02:48:43] Art Bell (recording):  
+Through the magic of live radio, I'm Art Bell, live coast-to-coast on AM 1500 KSTP.
 
 [02:49:25] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first, dial your access number to the U.S.A. Then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
