@@ -794,197 +794,6 @@ Robert, stand by. We're breaking here at the top of the hour. Robert Morning Sky
 [01:40:30] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
-[01:40:54] Art Bell:  
-It absolutely is, and I want to repeat this announcement. It's a really a big one. We have a new image of the Hale-Bopp comet, and I want to thank Paul again in Houston for getting it to me. Thank you, Paul. The image was obtained, so that you know, from Kitt Peak using a Steward Observatory 90-inch telescope, a Loral 2K times 2K CCD was exposed for 30 seconds while the telescope tracked Hale-Bopp. It is a very serious image, and we want to give credit properly to Dave Harvey and Steward Observatory.
-
-This image is now on our bulletin board, and you can get to it by calling area code 702 if you have a computer. Now, 702 727 1709, 702 727 1709. two seven one seven zero nine. If you have a computer, it's called Comet One dot GIF. Now, if you don't have a computer, it is I I can tell you because I sent it personally by computer to the publisher, who will have it in the next newsletter. Along, I might add, with with the image of the crystal skull Max, and a photograph of my studio, the one from which I'm transmitting at this very moment. You can get the newsletter. It's $29.95 a year. And how you could possibly wait any longer, I don't know. Every month it gets bigger and better, and we're going to keep putting this kind of information into it. The number to order the newsletter right now, and you just please keep trying. 1-800-917-4278. 1-800-917-4278. It's called the Art Bell After Dark Newsletter, and I think that would be certainly an appropriate title for it. Well, all right. Let me again mention to you UFO facts. Now, if you listen to this kind of material, and I know you do. Denny.
-
-[01:43:21] Denny Sargent:  
-I bet he would. Actually, he's he's a very nice man.
-
-[01:43:24] Art Bell:  
-Yes, he is.
-
-[01:43:26] Denny Sargent:  
-So I just want to mention one other thing. There's. It's got 300 photos in it.
-
-[01:43:31] Art Bell:  
-Yes.
-
-[01:43:31] Denny Sargent:  
-And it's it took us forever to put this thing together. 12 countries and and a lot of film, and I think that people might enjoy looking at it. And if anybody has some strange ritual facts or ideas or anything that could help me in my quest for sort of a a universal field theory of of ritualism and mythology, they can send it care of Llewellyn. I answer all my letters, and I'd love to hear from people who are also involved in these kinds of things.
-
-[01:44:02] Art Bell:  
-All right, and so they would send it in care of the publisher.
-
-[01:44:05] Denny Sargent:  
-Correct.
-
-[01:44:06] Art Bell:  
-All right, off we go to a land you mentioned, someplace in Louisiana. Hello there.
-
-[01:44:11] Unknown Speaker 4:  
-Oh,
-
-[01:44:12] Art Bell:  
-You're on the air. Where are you calling from, actually?
-
-[01:44:14] Caller 9:  
-Oh, I'm calling from Chalmette, Louisiana.
-
-[01:44:16] Art Bell:  
-All right,
-
-[01:44:17] Caller 9:  
-It's about two, two or three miles outside of New Orleans.
-
-[01:44:19] Art Bell:  
-Yes, sir.
-
-[01:44:20] Caller 9:  
-Okay. All right. I just first of all let me say I really enjoy your program.
-
-[01:44:24] Art Bell:  
-Thank you.
-
-[01:44:24] Caller 9:  
-And listen to you every Sunday night. Well, which which station would pick you up in Laurel, Mississippi? Do you know offhand?
-
-[01:44:31] Art Bell:  
-I I don't even know where that is in Mississippi.
-
-[01:44:34] Caller 9:  
-Oh, okay.
-
-[01:44:35] Art Bell:  
-I I have stations there, but I you know.
-
-[01:44:37] Caller 9:  
-You do?
-
-[01:44:38] Art Bell:  
-Yeah, I sure do, but but I'm not familiar with exactly where where that is. Is it anywhere near? Well, I I can't go through the list.
-
-[01:44:48] Caller 9:  
-Okay, that's okay.
-
-[01:44:48] Art Bell:  
-You'll hear us.
-
-[01:44:49] Caller 9:  
-That's okay because I you know I just wanted to let my son know because he wanted to tune in too.
-
-[01:44:53] Art Bell:  
-I see.
-
-[01:44:54] Caller 9:  
-Okay. Thank you very much.
-
-[01:44:55] Art Bell:  
-All right, sir. Thank you. I guess no specific question.
-
-[01:44:58] Denny Sargent:  
-Hey, your your voice is heard everywhere. If that's not magic, I don't know what it is.
-
-[01:45:03] Art Bell:  
-Kind of magic, actually.
-
-[01:45:04] Denny Sargent:  
-It is. It's magic. A hundred years ago, they would have they would have said it was unbelievable magic.
-
-[01:45:09] Art Bell:  
-They'd have burned me with you.
-
-[01:45:11] Denny Sargent:  
-Probably.
-
-[01:45:12] Art Bell:  
-Uh-huh.
-
-[01:45:12] Denny Sargent:  
-I suspect we're kindred souls.
-
-[01:45:14] Art Bell:  
-Probably. First time caller line. You're on the air with Denny Sargent. Hi.
-
-[01:45:18] Caller 10 (Diane):  
-Hi. My name is Diane. I'm calling from Moraga, California.
-
-[01:45:22] Art Bell:  
-Okay, Diane.
-
-[01:45:23] Caller 10 (Diane):  
-And my question is, Mr. Sargent, do you have any books or resources that you would recommend in addition to your own on the subject?
-
-[01:45:31] Denny Sargent:  
-Absolutely. I am by no means the greatest author in the world. I as I said in the beginning of of my book, I stand on the shoulders of giants. I would recommend Eliade, who's written numerous books on mythology, I'm going to give you some authors. I would recommend Carl Jung, especially his real basic book that's for everybody called "Man and His Symbols."
-
-[01:45:55] Caller 10 (Diane):  
-Oh yes.
-
-[01:45:56] Denny Sargent:  
-Yeah, I'm sure you.
-
-[01:45:57] Caller 10 (Diane):  
-That was wonderful.
-
-[01:45:58] Denny Sargent:  
-Exactly, and and I recommend, of course, blah blah blah. I'm losing my mind now. Joseph Campbell and his video series is fabulous.
-
-[01:46:09] Caller 10 (Diane):  
-Okay.
-
-[01:46:10] Denny Sargent:  
-And any of his works are are fantastic.
-
-[01:46:13] Caller 10 (Diane):  
-Okay.
-
-[01:46:14] Denny Sargent:  
-There's some other people like Erich Neumann, who people are not too familiar with. He wrote a book called "The Great Mother," which is a survey of goddesses throughout history, which is fantastic. And and this is a new, this is a relatively new field. It's kind of a mixing of psychology and anthropology and history, and I'm trying to take it a step further into the field of ritual. It's relatively hard. I mean, Global Ritualism is my attempt, but it's not a particularly scholarly work. It's really for for just average people. Most of it was off the top of my head, just from from years and years of reading and research and traveling. There's not a lot of, for example, there's not a lot of footnotes, historical footnotes in my book.
-
-[01:46:57] Art Bell:  
-All right, ma'am, there you go.
-
-[01:46:58] Caller 10 (Diane):  
-All right, thank you very much.
-
-[01:46:59] Art Bell:  
-Thank you.
-
-[01:47:00] Denny Sargent:  
-Oh, good luck.
-
-[01:47:01] Art Bell:  
-Now, let's talk for a second. Do you know, for some reason, Denny, I have a lot of witches that listen to me, and I don't mean just on this program. You would imagine that, but on my other as well. And I'm constantly getting faxes from them now. Is not witchcraft full of every sort of ritualism? It's rich in ritualism, is it not? I've
-
-[01:47:26] Denny Sargent:  
-I've met num a number of witches. I've been to a number of pagan and witchcraft circles in America and pagan circles in all different countries around the world. And what witchcraft is is in spirit, it's a continuation of of pre-Christian European paganism. Historically, there's not a lot of actual stuff that has been continually practiced. Most of it, what it is now, is a a kind of revival of of the faith of European paganism.
-
-But what you're what you're finding is that a lot of witches and quote unquote New Age people and a lot of people who are listening to your show, what they're doing is what I call eclectic ritualism. The whole second part of my book is called eclecticizing or eclectic ritual, and and this is a movement that that I'm seeing, and I think witches personify that. Wicca or witchcraft personifies that really well. But I'm seeing it all through the spectrums of New Age, of Jungianism, of every kind of group that is looking for a kind of global vision of what of what is going on out there.
-
-I I kind of coined the term eclectic ritualism, which is people you know people sampling Tibetan Buddhism, people going like yourself to Thai temples and getting some kind of of feeling or experience. People going to Hopi ceremonies. People having some some Hopi sage in their house and and using that ritual. Maybe having Tibetan prayer flags, using those. Maybe carrying a cross that their mother gave them. This is eclectic ritualism, and this I think, to be honest with you, is the great unspoken movement that's sweeping through America right now. And I kind of put a label on it in Global Ritualism. I kind of addressed it, and I don't I don't really claim to be unique, but I guess I have a lot of friends and a lot of contacts in many different levels. I know witches. I know I know many many different kinds of Christians. I know a lot of New Age people. I know a lot of psychics. I know a lot of academics. I know a lot of psychologists, and they're all really doing the same kinds of things. I know that's what. And the yoga classes are being held at my Lutheran church.
-
-[01:49:38] Art Bell:  
-As I said, that's what's bothering me more than anything else, Denny, is that so many of these people are seeing and saying so many similar things that individually you can dismiss them, collectively you do so at your own peril. East of the Rockies, you're on the air with Denny Sargent. Hi. Hi. Turn your radio off. That's number one. Always turn your radio off. Tell us where you're calling from. Well, now he must have gone to turn his radio off.
-
-[01:50:04] Denny Sargent:  
-Well, just as a quick note, do you know what I think the greatest religious movement is right now?
-
-[01:50:09] Art Bell:  
-What?
-
-[01:50:09] Denny Sargent:  
-The World Wide Web. I do because religion means the root of religion is the Greek word relegios, which means to relink.
-
-[01:50:19] Art Bell:  
-All right. Having said that, and not wanting to expand on it, caller, are you there? Hello, caller. Hello. Yes.
-
-Yes, you're on the air, sir.
-
-[01:50:29] Caller 11 (Mike):  
-Okay. Hi, this is Mike, Detroit Lake, Minnesota.
-
 [01:50:37] Jim Metzner:  
 Scientists may one day be able to permanently reverse the effects of arthritis by altering a patient's DNA. I'm Jim Metzner, and this is the Pulse of the Planet. We're listening to the sounds of a sonicator, a device that breaks apart cells with high-frequency sound in order to study their DNA.
 
@@ -1000,7 +809,7 @@ What DNA does is encodes for certain proteins that have specific biological effe
 [01:52:09] Jim Metzner:  
 Professor Robbins's technique would raise the level of these proteins in arthritic joints by inserting DNA that continuously produces the proteins, thus eliminating the need for drug therapy. Pulse of the Planet is presented by DuPont to recognize the role of research and technology in our daily lives,
 
-[01:52:35] Unknown Speaker 5:  
+[01:52:35] Unknown Speaker 4:  
 Mike and Diane were living the American dream, enjoying family life until unexpectedly Diane died. Since she had paid Social Security, her children now get monthly benefits. While nothing can replace their mother, Social Security can help replace her income. To find out more about how Social Security is helping three million kids pursue their dreams, call one eight hundred seven seven two one two one three. Ask for the booklet Basic Facts about Social Security for the times that count. Count on Social Security.
 
 [01:53:09] Robert Morning Sky:  
@@ -1021,25 +830,25 @@ Hello. Good afternoon.
 [01:54:30] Art Bell:  
 Good evening, Mister Bob.
 
-[01:54:31] Caller 12:  
+[01:54:31] Caller 9:  
 Good evening, sir.
 
 [01:54:31] Art Bell:  
 Where are you?
 
-[01:54:32] Caller 12:  
+[01:54:32] Caller 9:  
 Excuse me.
 
 [01:54:33] Art Bell:  
 Where are you?
 
-[01:54:34] Caller 12:  
+[01:54:34] Caller 9:  
 Fort Smith, Arkansas.
 
 [01:54:35] Art Bell:  
 All right.
 
-[01:54:35] Caller 12:  
+[01:54:35] Caller 9:  
 Ah, I'd like to ask your guest if he made the comment that the creator of the universe is female because of the white buffalo that was born and it's born female, correct?
 
 [01:54:51] Robert Morning Sky:  
@@ -1048,7 +857,7 @@ Ah, no, not exactly. What I what I said was that in the Hopi way, the creator of
 [01:55:14] Art Bell:  
 Does that help you, caller?
 
-[01:55:15] Caller 12:  
+[01:55:15] Caller 9:  
 No. Well, my point was going to be made this, but if you're again familiar with Jeremiah chapter forty-four, verse fifteen to twenty-seven.
 
 [01:55:26] Robert Morning Sky:  
@@ -1059,61 +868,61 @@ No. And I'm afraid I can't give you an opportunity for him to become familiar at
 
 Hi. Where are you, sir?
 
-[01:55:40] Caller 13:  
+[01:55:40] Caller 10:  
 East of the Rockies.
 
 [01:55:41] Art Bell:  
 Where?
 
-[01:55:43] Caller 13:  
+[01:55:43] Caller 10:  
 Boston.
 
 [01:55:45] Art Bell:  
 You're Boston. Well, you're on our West of the Rockies line, so thanks for the shot. First time caller line. You're on the air with Robert Morning Sky.
 
-[01:55:53] Caller 14:  
+[01:55:53] Caller 11:  
 Hello. How are you?
 
 [01:55:54] Art Bell:  
 Fine.
 
-[01:55:55] Caller 14:  
+[01:55:55] Caller 11:  
 Yeah.
 
 [01:55:55] Art Bell:  
 Turn your radio off, sir.
 
-[01:55:57] Caller 14:  
+[01:55:57] Caller 11:  
 Okay.
 
 [01:55:57] Art Bell:  
 And please also tell.
 
-[01:56:00] Caller 14:  
+[01:56:00] Caller 11:  
 Yes, I'm calling from Memphis, Tennessee.
 
 [01:56:01] Art Bell:  
 All right.
 
-[01:56:02] Caller 14:  
+[01:56:02] Caller 11:  
 First time caller.
 
 [01:56:03] Art Bell:  
 Yes, sir.
 
-[01:56:04] Caller 14:  
+[01:56:04] Caller 11:  
 Yes. First of all, I think Robert and his grandfather both are right on the money.
 
 [01:56:10] Robert Morning Sky:  
 Thank you.
 
-[01:56:10] Caller 14:  
+[01:56:10] Caller 11:  
 And I have to ask you though, have there been any, let's say, a meeting of the minds, so to speak, between the medicine man and that being?
 
 [01:56:25] Robert Morning Sky:  
 I'm not sure what you mean by meeting of the minds.
 
-[01:56:28] Caller 14:  
+[01:56:28] Caller 11:  
 Or that being that was on the in the Hopi Nation, did he talk or communicate with the medicine man?
 
 [01:56:37] Robert Morning Sky:  
@@ -1122,19 +931,19 @@ Yeah. Well, I don't want to imply that all medicine men, but a handful, and lite
 [01:56:46] Art Bell:  
 Wow, that that is indeed remarkable. All right, a lot of people trying to get hold of you, so we'll just keep moving. East of the Rockies, you're on the air with Robert Morning Sky. Where are you, please?
 
-[01:56:56] Caller 15:  
+[01:56:56] Caller 12:  
 Madison, Wisconsin.
 
 [01:56:57] Art Bell:  
 Yes, sir.
 
-[01:56:58] Caller 15:  
+[01:56:58] Caller 12:  
 Thank you very much for having him on, Art.
 
 [01:57:00] Art Bell:  
 Sure,
 
-[01:57:01] Caller 15:  
+[01:57:01] Caller 12:  
 Robert, you know, we in the Western tradition have been raised with pretty much pitiful preparedness for the upcoming events. I mean, the meek shall inherit the earth is about all we've got to rest on. And I'm wondering, number one, do Hopis believe in reincarnation? And if so, what do Hopis believe they should be doing to prepare for this? Versus what can the rest of us do to get ready for this? Besides maybe go and live in the woods and try to be self-sufficient.
 
 [01:57:35] Robert Morning Sky:  
@@ -1144,7 +953,7 @@ The difficulty with with that concept is that the Hopi do not generally believe 
 
 The simplest explanation of Hopi transmigration, that the changing of planes of existence, simply says that if you are a chief on this earthly plane, that in going through the door to the next existence, that you will be a chief in that plane. So, in that regard, yes, what you do here does dictate what you will do there. Whether you will be punished or elevated in essence depends on your wisdom, as opposed to an outside agency judging. I'm sorry. And the second part of the question was, what does... I'm sorry. What was it?
 
-[01:59:14] Caller 15:  
+[01:59:14] Caller 12:  
 It has to do with what we can do to prepare. For example, I wonder whether all the Hopi will be gathering at the Third Mesa, and where are all of us lousy white folks supposed to go?
 
 [01:59:26] Robert Morning Sky:  
@@ -1165,19 +974,19 @@ And perhaps at some point, the only way that we can understand peace or wisdom o
 [02:04:30] Art Bell:  
 Well, the taste is certainly strong in my mouth. Hold on, just one moment, Robert Morning Sky. We are honored to have him as a guest, a Native American of the Hopi Nation. We'll take more calls in a moment. Many…
 
-[02:04:46] Unknown Speaker 6:  
+[02:04:46] Unknown Speaker 5:  
 Here's the Talk 102 forecast for Central Illinois. Partly…
 
 [02:04:50] Art Bell:  
 Amendment. I wish I didn't have to hear all this baloney, but I hope you get something out of this program, and I'm glad you called.
 
-[02:04:58] Caller 16:  
+[02:04:58] Caller 13:  
 Can I ask you one more thing?
 
 [02:04:59] Art Bell:  
 Yeah, sure.
 
-[02:05:00] Caller 16:  
+[02:05:00] Caller 13:  
 It's this idea of what is time. Couldn't it simply be described as a form of knowing?
 
 [02:05:08] Art Bell:  
@@ -1189,13 +998,13 @@ Yes, definitely. I think that time is a layer of consciousness. It's a degree of
 [02:05:28] Art Bell:  
 A good, good answer. First time caller line. You're on the air with Dr. Snow. Hi.
 
-[02:05:33] Caller 17 (Terry):  
+[02:05:33] Caller 14 (Terry):  
 Hi, Art. This is Terry from Monterey, California.
 
 [02:05:35] Art Bell:  
 Monterey, beautiful place. Yes.
 
-[02:05:37] Caller 17 (Terry):  
+[02:05:37] Caller 14 (Terry):  
 Very much so, Doctor. When one has what one would call déjà vu, those moments where you think I have seen this before, or even moments where you can consciously remember seeing something that you know is going to happen and then it does shortly in your life, is that a part of future progression?
 
 [02:06:01] Dr. Snow:  
@@ -1203,17 +1012,17 @@ Yes, it is. Or the déjà vu often is a, in a sense, a past experience coming ba
 
 The kind of precognition, which is the second form, frequently comes when your mind, which at its different levels of consciousness can go outside of linear time, shoots forward to present to you an event or or a feeling, an emotion, or sometimes even a face of an individual that will be an important player in your learning process in your life.
 
-[02:06:38] Caller 17 (Terry):  
+[02:06:38] Caller 14 (Terry):  
 Okay, so is there...
 
 [02:06:38] Dr. Snow:  
 And if you see them that way.
 
-[02:06:40] Caller 17 (Terry):  
+[02:06:40] Caller 14 (Terry):  
 So then we we generally should look upon that as as something that we should think about. I think…
 
 [02:06:45] Dr. Snow:  
 I think it's something that you ought to take into consideration. I wouldn't change everything just because you had such an experience, because sometimes the mind plays tricks on us. But I do feel that, yes, in general, it is certainly a warning, something to look into, and then say, “How, how is this fitting into my life, and what can I do to make it better?”
 
-[02:07:04] Caller 17 (Terry):  
+[02:07:04] Caller 14 (Terry):  
 Okay.
