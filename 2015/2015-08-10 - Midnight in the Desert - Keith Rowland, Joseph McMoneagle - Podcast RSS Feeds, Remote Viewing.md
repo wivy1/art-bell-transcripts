@@ -146,10 +146,10 @@ Even on a regular computer, iTunes supports this. You can just go into your iTun
 All right. Well, we had hundreds of people begging for this, so here it is. And we have somebody we should thank publicly. I think on the air, and that is, Keith?
 
 [00:11:12] Keith Rowland:  
-Mr. Sam. Bosel,
+Mr. Sam Bosell.
 
 [00:11:14] Art Bell:  
-Sam Bosel from BellGab.
+Sam Bosell from BellGab.
 
 [00:11:15] Keith Rowland:  
 Yep, he started this as his own little personal project, and we got wind of it, and we hooked up, and decided to make it official, and so we got him to move his stuff over to our servers, and we spent the weekend working out all little details so that we could launch this thing today.
