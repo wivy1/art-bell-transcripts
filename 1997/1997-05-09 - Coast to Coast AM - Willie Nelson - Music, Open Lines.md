@@ -2073,10 +2073,10 @@ Yeah, this is Gary from Richland, Washington.
 Yes, sir.
 
 [01:43:17] Caller 19 (Gary):  
-And Mr. Nelson, I think you're the one of the coolest guys to ever walk the face of the earth, and I mean it sincerely. Even if you don't like Willie Nelson, you you know dang well you're the coolest guy. I was just wondering, though. what are some of the newer singer songwriters today that you respect or listen to, and and also I want to know want to know a I one of my guys I like a lot who has a lot respect to you is Steve Earl and if you could say a few words about him.
+And Mr. Nelson, I think you're the one of the coolest guys to ever walk the face of the earth, and I mean it sincerely. Even if you don't like Willie Nelson, you you know dang well you're the coolest guy. I was just wondering, though. what are some of the newer singer songwriters today that you respect or listen to, and and also I want to know want to know a I one of my guys I like a lot who has a lot of respect for you is Steve Earle and if you could say a few words about him.
 
 [01:43:47] Willie Nelson:  
-Well, first of all, yeah, Steve Earl is is is a great writer and he's one of those younger guys that I would you know say him and Rodney Crowell and of course to me Kristoffson is still a young guy so but but the real young guys I really don't know who they are. I don't know who's writing these songs these days.
+Well, first of all, yeah, Steve Earle is is is a great writer and he's one of those younger guys that I would you know say him and Rodney Crowell and of course to me Kristoffson is still a young guy so but but the real young guys I really don't know who they are. I don't know who's writing these songs these days.
 
 [01:44:10] Caller 19 (Gary):  
 Well, I saw you guys do that on Austin City Limits with Billy Joe Shaver and Kimmy Rhodes, and she was kind of new to me, and I really liked her a lot.
@@ -2328,7 +2328,7 @@ Yeah, I'm. Well, I am calm.
 No, you're not. You're never calm.
 
 [01:53:02] Caller 23 (J.C.):  
-Well, it's I. Are you trying to say that I have a problem? No, I don't. I have a problem with the fact that you bring on subversives onto your program. We're trying to say that the government
+Well, yes, I am. Are you trying to say that I have a problem? No, I don't. I have a problem with the fact that you bring on subversives onto your program. We're trying to say that the government
 
 [01:53:13] Art Bell:  
 Subversives. Subversives. All right, JC. Enough for now.
