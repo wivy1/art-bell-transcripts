@@ -2795,7 +2795,7 @@ Yes.
 We don't get Philadelphia here in Omaha.
 
 [02:38:01] Art Bell:  
-Finally. Yeah. All right. Thank you. Thanks. Take care. Of course you don't. West of the Rockies, you're on the air. Hi.
+Finally. Yeah. All right. Thank you. Thanks. Take care. Of course you don't.
 
 [02:38:07] Art Bell:  
 First time caller line, you're on the air. Hi.
@@ -2883,6 +2883,9 @@ Yeah, and it doesn't matter what your other issues are. You know, whether it's g
 
 [02:40:58] Art Bell:  
 You got it. Thank you very much for your call. Even up there in Canada, I think people worldwide are beginning to realize this. And it may be that it takes somebody who comes from a fairly conservative background to, to say it and to be heard, because a lot of the organizations, unfortunately, that have you know sprung up to try and ring alarm bells with regard to the environment are not heard, because they're regarded in a very dismissive manner. Let me put it that way.
+
+[02:41:33] Art Bell:  
+West of the Rockies, you're on the air. Hi.
 
 [02:41:36] Caller 52 (Damon):  
 Hello. Hello. Hi, this is Damon from San Diego.
