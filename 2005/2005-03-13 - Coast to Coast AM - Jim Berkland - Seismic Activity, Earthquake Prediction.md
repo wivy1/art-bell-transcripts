@@ -1270,7 +1270,7 @@ I have noticed. When I went to that meeting, as I mentioned, Dr. Vladimir Keilis
 Really?
 
 [01:36:00] Jim Berkland:  
-So I realized that's the status of science. Oh, by the way, a lot of this may change because, at long last, there is a book being written about what I've been doing, and it's by author Cal Orey, who's written a lot about animals, and has written short stories and items about, oh, animals and quakes, and often included me and cats' world, dogs' world, women's world. But this is a full-fledged book, and it's going to come out in December, and we will be distributing it at a table at the American Geophysical Union.
+So I realized that's the status of science. Oh, by the way, a lot of this may change because, at long last, there is a book being written about what I've been doing, and it's by author Cal Orey, who's written a lot about animals, and has written short stories and items about, oh, animals and quakes, and often included me in Cat's World, Dog's World, Women's World. But this is a full-fledged book, and it's going to come out in December, and we will be distributing it at a table at the American Geophysical Union.
 
 [01:36:33] Art Bell:  
 I wonder how that'll be accepted.
@@ -2341,7 +2341,7 @@ Hi.
 Hi, Jim. I wanted to salute your credibility, rather than take any away from it. Okay, and I'll give a cross-disciplinary example. You and I go back about the same time in birth, and this is Rich from Lawrence, Kansas. But back when the Earth was cooling, why I worked as a grad student and actually lived there as part of my pay at Northwestern University Dearborn Observatory.
 
 [02:46:58] Art Bell:  
-I thought you were saying you were here when the Earth was cooling. I was wondering.
+No, I thought you were saying you were here when the Earth was cooling. I was wondering.
 
 [02:47:03] Caller 22 (Rich):  
 No.

@@ -93,7 +93,7 @@ Well, I think she, you know, she seems like a really interesting person, and I t
 Oh yeah.
 
 [00:25:34] Caller 1:  
-And the fact that she's verbalizing that she's looking for a place to live-you know-every time some old guy has you know sailed out and maybe gone around the world, I've read interviews or you know heard them, and they never say why they did it, you know, and but she would be really interesting, I think, to touch base with along the way, and I would you know I have great sympathy with her of looking for a place to live.
+And the fact that she's verbalizing that she's looking for a place to live-you know-every time some old guy has you know sailed out and maybe gone around the world, I've read interviews or you know heard them, and they never say why they did it, you know, and but she would be really interesting, I think, to touch base with along the way, and I would, you know, I'm in great sympathy with her of looking for a place to live.
 
 [00:26:05] Art Bell:  
 What a thing to do! And there are some incredible places out across the Pacific, just virtually almost untouched, and I envy that kind of those kind of cojones.
@@ -351,7 +351,7 @@ Yeah. I heard from an old man a long time ago that he told me that the Earth mig
 Yes.
 
 [00:35:26] Caller 5 (German):  
-And they imprison our ancestors here. But we're in a sector of the galaxy where we can't hear any contact from the other civilizations.
+And they imprison our ancestors here. But we're in a sector of the galaxy where we can't hear any contact from the other civilizations out there.
 
 [00:35:36] Art Bell:  
 Maybe we're not allowed contacts there. Maybe we're in the hole, the galactic equivalent of the hole. And you know, when prisoners are really bad, they get thrown in the hole, right? Where it's dark and they barely get anything to eat. And maybe we're cosmically in the hole, prisoners that we are. First-time caller line, you're on the air. Hello. Hello. Hello.
