@@ -182,7 +182,13 @@ All right. First of all, I'm going to sit here and watch as I speak to you. Your
 Those video or TV shows and videotape.
 
 [00:10:36] Art Bell:  
-Okay. Sure. This shows objects, solid objects of all kinds, just suddenly taking off from the floor and from shelves. It shows a plastic bottle squeezing in all by itself. It shows my God, object after object, just taking off from the floor. Now.
+Okay.
+
+[00:10:37] John Hutchison:  
+Sure.
+
+[00:10:38] Art Bell:  
+This shows objects, solid objects of all kinds, just suddenly taking off from the floor and from shelves. It shows a plastic bottle squeezing in all by itself. It shows my God, object after object, just taking off from the floor. Now.
 
 [00:10:59] John Hutchison:  
 Mm-hmm.
@@ -421,7 +427,7 @@ Three feet movement. I said, "Gee, this is dangerous because the wires are comin
 Yeah, John, you only sort of know what you're doing, huh? In other words, you you you know you've learned how to fine tune frequencies and produce effects, but you're not you're not totally sure, are you? What what this is all about?
 
 [00:23:21] John Hutchison:  
-Many things I'm not sure. It's always an exploration, and that's what makes you know life so interesting. It's this ongoing exploration. I haven't got all the answers.
+Many things I'm not sure. It's always an exploration, and that's what makes, you know, life so interesting, is this ongoing exploration. I haven't got all the answers.
 
 [00:23:30] Art Bell:  
 So then, apparently, in Canada, they know you very well. You did what now in Vancouver?
@@ -580,7 +586,7 @@ As a matter, as a matter of fact, on one of the videos, it says in block letters
 Yeah, some of these were on the Learning Channel and Fox TV. I
 
 [00:32:04] Art Bell:  
-TLC. I see it as things fly off the table. That was a glass of something that just flew off the table with a cup in or with a spoon in it.
+TLC. I see it as things fly off the table. That was a glass of something that just flew off the table with a cup in it or with a spoon in it.
 
 [00:32:14] John Hutchison:  
 Spoon in it.
@@ -831,7 +837,7 @@ Died, or
 Well, we don't know. He rented a gigantic warehouse. He had been. he had been arrested for stealing some power company transformers, and he was using them in reverse to create very large amounts of voltage. And then he was he was using that to fire some gigantic electromagnets, and was creating a field. And you know he noticed with a small scale model that he put a little screw, I believe it was, through the field, and the screw literally disappeared. And so then he wanted to make a large model, and he was determined to walk into this field. And we've never heard from him since. Now,
 
 [00:47:13] John Hutchison:  
-Did any chance art he ever experiment with money, like shrinking money?
+Did, by any chance, Art, he ever experiment with money, like shrinking money?
 
 [00:47:18] Art Bell:  
 Shrinking money?
@@ -849,7 +855,7 @@ No, no, not the stock market. You mean
 Physically shrinking money?
 
 [00:47:29] John Hutchison:  
-Physically shrinking money to one third its size, and I saw this at the Denver conference in 1994, was with Brian O'Leary and the whole crew there. Hal Puthoff when we're giving our lecture? Brian
+Physically shrinking money to one third its size, and I saw this at the Denver conference in 1994, when it was with Brian O'Leary and the whole crew there. Hal Puthoff when we're giving our lecture? Brian
 
 [00:47:41] Art Bell:  
 O'Leary, yes,
@@ -939,7 +945,7 @@ He wasn't even looking in the target zone. Yeah, that's how some people react. O
 Yeah, let's talk a little bit about some of the still photographs. For those, here's a chunk of metal that is completely distorted by the levitation process. It's a big piece of metal, and then it is indeed it's fractured. Actually, it broke. It looks like it almost broke in half.
 
 [00:52:53] John Hutchison:  
-The energy from that has been calculated by scientists, analyzed by Max Planck Institute, Fraunhofer, and many German labs to come from within the material outward, causing that kind of fracturing.
+The energy from that has been calculated by scientists, analyzed by Max Planck Institute, Fraunhofer, and many of the German labs to come from within the material outward, causing that kind of fracturing.
 
 [00:53:06] Art Bell:  
 Actually, it looks like the fracturing occurred from inside, coming out the way it's the way the material is pushed away.
@@ -1282,7 +1288,7 @@ I took the $300 a week, and I was curious in what these people were going to do,
 Right. What, assuming that they had the financial means and it sounded like they did in Europe, why not rebuild or duplicate the machinery in Europe? Heck was sending it over there. Why not try and duplicate it over there?
 
 [01:10:16] John Hutchison:  
-That's a good point you brought up. We felt it would be at that point an easy move. Other circumstances happened, however, in Europe at that time. Was over there for two years. Now in one of those years, the German groups were working with the lawyers to get the lab over there, and all other stuff is going on. And actually, they sent representatives from Switzerland over there to talk to these people to release the goods. So by that time, things shifted, and I got kind of burned out on all of this stuff. Because
+That's a good point you brought up. We felt it would be at that point an easy move. Other circumstances happened, however, in Europe at that time. It was over there for two years. Now in one of those years, the German groups were working with the lawyers to get the lab over there, and all other stuff is going on. And actually, they sent representatives from Switzerland over there to talk to these people to release the goods. So by that time, things shifted, and I got kind of burned out on all of this stuff. Because
 
 [01:10:49] Art Bell:  
 Yeah, it sounds like you went through a lot, all right. Oh
@@ -1323,14 +1329,17 @@ Yeah,
 [01:11:52] Art Bell:  
 But you can see just rows and rows and rows and rows and rows of what looks like military surplus gear.
 
+[01:12:01] Art Bell:  
+Oh, I love it!
+
 [01:12:01] John Hutchison:  
-Oh, I love it! I went on the buying spree when I got my inheritance. I went to, I think about $20,000 of stuff from Fair Radio Sales in Ohio.
+I went on the buying spree when I got my inheritance. I went to, I think about $20,000 of stuff from Fair Radio Sales in Ohio.
 
 [01:12:11] Art Bell:  
 Ah, so you had a little financial help to do all this.
 
 [01:12:15] John Hutchison:  
-Well, people keep throwing me chunks of money once in a while. Had Japanese people throwing me bits of money, England, Germany. They keep me just floating. After I returned from Germany.
+Well, people keep throwing me chunks of money once in a while. I had Japanese people throwing me bits of money, England, Germany. They keep me just floating. After I returned from Germany.
 
 [01:12:32] Art Bell:  
 Well, I sure would like to know if your field would affect a timepiece and what kind of effects it would have on biological organisms. You never tried cats, dogs, or mice, or.
@@ -1339,7 +1348,13 @@ Well, I sure would like to know if your field would affect a timepiece and what 
 No, goes against my religion, that kind of stuff.
 
 [01:12:47] Art Bell:  
-Uh huh. All right. Listen, what I would like to do is in the next hour coming up - by now, I think enough people have seen your videos so that we can take some good, intelligent questions for you from the audience. How would that be?
+Uh huh.
+
+[01:12:47] John Hutchison:  
+All right.
+
+[01:12:48] Art Bell:  
+Listen, what I would like to do is in the next hour coming up - by now, I think enough people have seen your videos so that we can take some good, intelligent questions for you from the audience. How would that be?
 
 [01:13:04] John Hutchison:  
 Sounds like fun to me.

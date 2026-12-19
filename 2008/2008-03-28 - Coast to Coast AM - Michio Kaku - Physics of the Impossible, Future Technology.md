@@ -481,7 +481,7 @@ Number 12 now?
 Yeah, that's right. It'll come out officially next week, but our publisher got the word in advance.
 
 [00:41:09] Art Bell:  
-Wow. I bet they're jumping up and down.
+Wow.
 
 [00:41:10] Michio Kaku:  
 Number 12 on the New York Times bestseller list, and I'd like to thank you and all your listeners for supporting my work.

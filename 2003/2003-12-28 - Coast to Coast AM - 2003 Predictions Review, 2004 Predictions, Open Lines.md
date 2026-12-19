@@ -172,7 +172,7 @@ You do?
 Yes, I do.
 
 [00:12:45] Art Bell:  
-All right. Well, you'll never get to work for one of the wire services, but fine.
+All right. Well, you'll never get to working for one of the wire services, but fine.
 
 [00:12:50] Caller 3 (Dave):  
 I hear it in your voice, man. I think sometime during the year-I don't know how it's going to come about-but I think you, Mister Bell, you're going to come back full time on the air. I don't know if how it's going to be, but I-I hear it in your voice, and I know. I feel it that you're going to be somehow, some way, come back full time.
@@ -226,7 +226,7 @@ All right, thank you.
 Have a good year.
 
 [00:14:56] Art Bell:  
-Later. Well, it's not going to happen. It's not going to happen for a whole lot of reasons. One, George is doing a great job where he is. Number two, really, if you had the opportunity to work two days and then get five off, would you take that deal? Number three, I am trying to do other things in my life. You've got to remember, I did this program, and yes, it's my life. But I did it for more years than you know, most of you, probably nigh on 15 years doing the All Night Show. 15 years. You think about that, 15 years, and then a long career before that. So, no, I have no intention whatsoever, whatsoever, of coming back full time, I like it exactly the way it is, and my wife likes it by the way exactly the way it is, and we wouldn't change that unless George doesn't come back from the fifties or wherever he's going. West of the Rockies, you're on the air. Hello.
+Later. Well, it's not going to happen. It's not going to happen for a whole lot of reasons. One, George is doing a great job where he is. Number two, really, if you have the opportunity to work two days and then get five off, would you take that deal? Number three, I am trying to do other things in my life. You've got to remember, I did this program, and yes, it's my life. But I did it for more years than you know, most of you, probably nigh on 15 years doing the All Night Show. 15 years. You think about that, 15 years, and then a long career before that. So, no, I have no intention whatsoever, whatsoever, of coming back full time, I like it exactly the way it is, and my wife likes it by the way exactly the way it is, and we wouldn't change that unless George doesn't come back from the fifties or wherever he's going. West of the Rockies, you're on the air. Hello.
 
 [00:16:02] Caller 4 (Jamie):  
 Good evening, Art.
@@ -880,7 +880,7 @@ I've got it. The British do it with their craft. All right, sir. Thank you very 
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:54] Art Bell:  
-I predict that this song, which I'm so enamored with, will be used on future episodes soon to begin of that incredible program on Showtime called Dead Like Me. If you haven't watched that, when it comes back on, do it. It's really a cool program. They've used this song on two to three episodes of it, actually. And while I'm not given to wanting to be on TV at all, I would be honored to have my soul snatched by George. I really would. That's a very cool show. Check it out. It's on Showtime. I think it's starting up again in January or something. It's called Dead Like Me. We'll be right back. I'll tell you this. I think the two people who made the predictions about artifacts on Mars being discovered, whether it's us or the British or whoever, are dead on the money. Whether it'll be the year 2004 or not, I don't know. But I do think those predictions will ultimately be dead on the money. First-time caller line, you are on the air. Hello.
+I predict that this song, which I'm so enamored with, will be used on future episodes soon to begin of that incredible program on Showtime called Dead Like Me. If you haven't watched that, when it comes back on, do it. It's really a cool program. They've used this song on two or three episodes of it, actually. And while I'm not given to wanting to be on TV at all, I would be honored to have my soul snatched by George. I really would. That's a very cool show. Check it out. It's on Showtime. I think it's starting up again in January or something. It's called Dead Like Me. We'll be right back. I'll tell you this. I think the two people who made the predictions about artifacts on Mars being discovered, whether it's us or the British or whoever, are dead on the money. Whether it'll be the year 2004 or not, I don't know. But I do think those predictions will ultimately be dead on the money. First-time caller line, you are on the air. Hello.
 
 [00:46:04] Caller 11 (John):  
 Hello. This is John from Los Angeles.
@@ -2452,7 +2452,7 @@ Oh, Louis from Baltimore.
 Louis from Baltimore.
 
 [02:00:16] Art Bell:  
-Okay, you're on a cell phone, and this one isn't so good. So you're going to have to yell at it so we can hear you.
+Okay, you're on a cell phone, and this one isn't so good. So you're going to have to yell at us so we can hear you.
 
 [02:00:21] Caller 34 (Louis):  
 Okay. What's my prediction?

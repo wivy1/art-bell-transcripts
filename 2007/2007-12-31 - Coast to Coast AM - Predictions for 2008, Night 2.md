@@ -1520,7 +1520,7 @@ About 40 minutes.
 Yeah. So you didn't hear about the landing?
 
 [01:20:54] Caller 32 (Sean):  
-Oh, jeez. I thought they would have landed.
+Oh, jeez. I thought they were.
 
 [01:20:56] Art Bell:  
 You didn't. You didn't hear about the landing? Are you serious?
