@@ -522,7 +522,7 @@ All right. Well, that is as much heresy as we can fit into this hour, Jim. Oh. S
 Well, I told you this was going to be a bit controversial. This should be an interesting program. Professor Jim Deardorff is my guest, and we'll get back with him in just a moment.
 
 [00:40:35] James W. Deardorff:  
-Was listed in the Gospel of Matthew that Jesus had, and then they traveled around quite a lot. Jmmanuel gradually teaching more and more. The farther I guess they got away from the Palestinian area, the more confident he could be that his identity wouldn't be found out.
+It was listed in the Gospel of Matthew that Jesus had, and then they traveled around quite a lot. Jmmanuel gradually teaching more and more. The farther I guess they got away from the Palestinian area, the more confident he could be that his identity wouldn't be found out.
 
 Traveling through Anatolia, which is the area of Turkey nowadays, and then back eventually towards India, Kashmir. So going across on the Silk Road, they call it, during those days takes about two years just to go one way from there to India. So then he lived out a very long life there in India.
 
@@ -610,7 +610,7 @@ Yes, uh-huh.
 [00:47:30] James W. Deardorff:  
 And then the prophet without a country- without honor in his own country. Well, it's always been a little bit strange to some scholars why just mentions that he went to his own country and taught. The Talmud of Jmmanuel says he went to Nazareth and taught, and this is what every scholar has inferred- inferred must have been meant there because they know that's where he is said to have grown up, his own hometown.
 
-So, just a few verses past there, there's another spot beginning in chapter 14 in Matthew where it mentions that at that time Herod the Tetrarch heard about the fame of Jesus and and then proceeds on with the story of the beheading of John the Baptist. Well, in the Talmud of Jmmanuel, it's a little bit different, saying that at the time that Emmanuel dwelled in Nazareth, this is when that happened. The time he visited Nazareth, visited Nazareth, and by leaving that one word Nazareth out there in Gospel Matthew, it's always been a puzzle to scholars, whether this whole episode is a flashback or not, because it says it occurred at that time, but there wouldn't have been time for this to have occurred if you go over the chronology of the story and the way it's situated there.
+So, just a few verses past there, there's another spot beginning in chapter 14 in Matthew where it mentions that at that time Herod the Tetrarch heard about the fame of Jesus and and then proceeds on with the story of the beheading of John the Baptist. Well, in the Talmud of Jmmanuel, it's a little bit different, saying that at the time that Emmanuel dwelled in Nazareth, this is when that happened. The time he visited Nazareth, visited Nazareth, and by leaving that one word Nazareth out there in Gospel Matthew, it's always been a puzzle to Gospel scholars whether this whole episode is a flashback or not, because it says it occurred at that time, but there wouldn't have been time for this to have occurred if you go over the chronology of the story and the way it's situated there.
 
 And in retrospect, now with the Talmud of Jmmanuel explanation here, we can see that they surmise that the word Nazareth was taken out by the man, the scribe who compiled the Gospel of Matthew, because that was to punish Nazareth for not having believed in Jesus' works there that he did, not not having the faith and not permitting him to show his mighty works there, and so this was quite a serious thing to the early church to have an instance when Jesus couldn't perform his healings and miracles, and so to punish Nazareth for doing that to him, when he came this far in the story he just left out the word Nazareth and just replaced it with instance, saying it was in his own country. So this is a very minor thing. Most scholars haven't even known about it. When it was first noted, as far as I can tell, it was by a scholar in 1989, long after the Talmud of Jmmanuel had come out, and so it's nothing that a hoaxer could have thought up by himself unless he was really a clever, original scholar himself.
 
@@ -1067,13 +1067,13 @@ And you'll find other verses right before it and afterwards, it emphasizes prett
 All right.
 
 [01:21:17] James W. Deardorff:  
-If his name hadn't been Emmanuel, he hardly would have stumbled upon that.
+If his name hadn't been Emmanuel, he hardly would have stumbled upon that as well.
 
 [01:21:20] Art Bell:  
 So the answer is yes. Is it purported to have actually been penned by Christ?
 
 [01:21:26] James W. Deardorff:  
-Was it telling Emmanuel himself?
+The Talmud of Jmmanuel itself?
 
 [01:21:28] Art Bell:  
 Yes.

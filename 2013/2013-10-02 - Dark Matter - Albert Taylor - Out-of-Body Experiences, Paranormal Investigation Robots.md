@@ -764,10 +764,10 @@ Hello, Art. Hello. Can you hear me?
 Oh, just fine.
 
 [02:15:40] Caller 2 (Bill):  
-Yeah, Art. This is Bill in the High Desert in Southern California, and I have a question for Doctor Taylor, Taylor, please.
+Yeah, Art. This is Bill in the High Desert in Southern California, and I have a question for Doctor Taylor, Taylor, please. Hi.
 
 [02:15:46] Albert Taylor:  
-Hi, hi, Bill. Go ahead.
+Hi, Bill. Go ahead.
 
 [02:15:48] Caller 2 (Bill):  
 Yes, Doctor Taylor. I think I talked to you in the past when you're on our show before. And I have a question about a statement you made. You talked about negative, or you talked about ions giving you a cold feeling in one of your tests. And the thing is, negative ion generators are quite popular as air purifiers. They purify the air down to point something microns, and I have them in every room in my house. But I don't get any cold feeling out of them. Are they just negative ions, or do the? I don't think ions are positive. Are they?
