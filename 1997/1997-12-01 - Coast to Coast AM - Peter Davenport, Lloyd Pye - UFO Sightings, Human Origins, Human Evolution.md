@@ -1778,10 +1778,10 @@ All right, where are you?
 I am in Dallas, Texas.
 
 [03:07:27] Art Bell:  
-Three strong points from Dallas.
+Three strong points from Dallas. All right, fire away.
 
 [03:07:30] Caller 20:  
-Number one, we'll start a couple years ago. Try four, four, four and a half million years. You said there's no way we could have originated from molten lava, Mr. Pye. Is that correct?
+Okay. Number one, we'll start a couple years ago. Try four, four, four and a half million years. You said there's no way we could have originated from molten lava, Mr. Pye. Is that correct?
 
 [03:07:48] Lloyd Pye:  
 Well, yes. I would say that it's almost virtually impossible that we would have originated from molten lava. Yes, I think that's a safe statement to say.
@@ -1832,7 +1832,10 @@ All right, Lloyd. Hold it right there. We're at the bottom of the hour stretch. 
 Art Bell is talking to first-time callers at area code 702-727-1222. That's area code 702-727-1222. This is Coast to Coast AM with Art Bell from the Kingdom of Nye. Now again, here's Art.
 
 [03:14:52] Art Bell:  
-Once again, here I am. Good morning, everybody. It is a wonderful world, isn't it? What a wonderful world. Once again, here is Lloyd Pye. Lloyd, yes. All right, here we go. First time caller line. You are on the air now with Lloyd Pye. Good morning.
+Once again, here I am. Good morning, everybody. It is a wonderful world, isn't it? What a wonderful world. Once again, here is Lloyd Pye. Lloyd, yes.
+
+[03:17:02] Art Bell:  
+All right, here we go. First time caller line. You are on the air now with Lloyd Pye. Good morning.
 
 [03:17:08] Caller 22 (Larry):  
 Oh, it's a pleasure.

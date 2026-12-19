@@ -706,13 +706,19 @@ Caller.
 Yes, sir.
 
 [01:39:38] Caller 4 (Gregory):  
-Gregory, from
+Gregory, from Detroit.
 
 [01:39:40] Art Bell:  
-Detroit. Detroit, yes, sir.
+Detroit, yes, sir.
 
 [01:39:41] Caller 4 (Gregory):  
-Yes, Harry. Good morning. Good morning. I saw you on C-SPAN at the convention, and I was very impressed. Thank you. And I want to make a few statements here. Art.
+Yes, Harry. Good morning.
+
+[01:39:44] Harry Browne:  
+Good morning.
+
+[01:39:45] Caller 4 (Gregory):  
+I saw you on C-SPAN at the convention, and I was very impressed. Thank you. And I want to make a few statements here. Art.
 
 [01:39:54] Art Bell:  
 Yes, sir.

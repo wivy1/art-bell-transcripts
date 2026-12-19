@@ -875,7 +875,10 @@ So you believe we have eternal souls?
 Yes.
 
 [01:02:45] Art Bell:  
-All right, now maybe we're getting somewhere. Hold on, Debbie. All right. Once again, back to Debbie, and we were talking immortal souls. Seems to me. And then I was thinking immortal souls and final destination. And once you begin talking about an immortal soul, well,
+All right, now maybe we're getting somewhere. Hold on, Debbie.
+
+[01:03:56] Art Bell:  
+All right. Once again, back to Debbie, and we were talking immortal souls. Seems to me. And then I was thinking immortal souls and final destination. And once you begin talking about an immortal soul, well,
 
 [01:04:14] Debbie Anderson:  
 Yes.
@@ -1420,7 +1423,10 @@ I read a book called Hypnosis a long time ago that separates the conscious from 
 Huh. And we're not actually physical beings; we're actually ghosts to other dimensions. So the question is, what does she believe that really everything, including religion and witchcraft, is self hypnosis?
 
 [01:33:34] Art Bell:  
-All right, we'll have to accept that, and we'll tackle it when we get back. We're at a break. This is Midnight in the Desert. You don't know a witch named Linda, do you, Debbie?
+All right, we'll have to accept that, and we'll tackle it when we get back. We're at a break. This is Midnight in the Desert.
+
+[01:33:41] Art Bell:  
+You don't know a witch named Linda, do you, Debbie?
 
 [01:33:44] Debbie Anderson:  
 No, I don't. But I'm intrigued.
@@ -1618,7 +1624,10 @@ I will pray for you.
 We thank you. I would never turn down prayer.
 
 [01:43:26] Art Bell:  
-I'll pray for you too, Matthew, and for obvious reasons, she is the real thing. Debbie Anderson is, you know, I really don't know how to say this in the way it should be said, but she is a very highly placed witch, and I know that's-I know that's the wrong way to say it. You are way up at the top of the coven. You are conservative. You are old school, and if annoyed, probably dangerous.
+I'll pray for you too, Matthew.
+
+[01:43:29] Art Bell:  
+And for obvious reasons, she is the real thing. Debbie Anderson is, you know, I really don't know how to say this in the way it should be said, but she is a very highly placed witch, and I know that's-I know that's the wrong way to say it. You are way up at the top of the coven. You are conservative. You are old school, and if annoyed, probably dangerous.
 
 [01:44:05] Debbie Anderson:  
 Quite possibly, I try to keep it under control.

@@ -1193,7 +1193,7 @@ Sure.
 All right, fine. I would like to talk about this a little bit. Fascinating topic. We'll be right back. This is Coast to Coast AM.
 
 [01:39:57] Art Bell:  
-Me, Art Bell, and you can hear my show, Coast to Coast. Join me as we explore the world and the universe around us, from the terrestrial to the extraterrestrial. Coast to Coast is the only show you don't want to miss. Delve into some intriguing subjects with me, Art Bell. Dreamland is an area in Nevada. Dreamland is also a radio show which comes from Nevada. I know because I'm our guest host of Dreamland, the radio show, not the place. On Dreamland, we talk about strange, unusual things. Some might even call them weird. Join me right here for Dreamland.
+It's me, Art Bell, and you can hear my show, Coast to Coast. Join me as we explore the world and the universe around us, from the terrestrial to the extraterrestrial. Coast to Coast is the only show you don't want to miss. Delve into some intriguing subjects with me, Art Bell. Dreamland is an area in Nevada. Dreamland is also a radio show which comes from Nevada. I know because I'm our guest host of Dreamland, the radio show, not the place. On Dreamland, we talk about strange, unusual things. Some might even call them weird. Join me right here for Dreamland.
 
 [01:41:14] Ross Mitchell (recording):  
 Art Bell is taking your calls in the Kingdom of Nye, from east of the Rockies at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222. That's 702-727-1222. This is Coast to Coast AM with Art Bell. Now here again is Art.
@@ -1856,7 +1856,7 @@ I finally got through. You cannot hold back the righteous might of the new revel
 I don't worship the devil.
 
 [02:44:24] Caller 31 (JC):  
-Yeah, well, at least she has the tenacity of honesty to come forward and tell me her faith is the enemy of the Lord. At least she can do that, and I claim to be a remote viewer or a Native American.
+Yeah, well, at least she has the tenacity of honesty to come forward and tell me her faith is the enemy of the Lord. At least she can do that and not claim to be a remote viewer or a Native American.
 
 [02:44:35] Art Bell:  
 She now wait a minute now. She claimed to worship the devil, not me.

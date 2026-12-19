@@ -1114,7 +1114,7 @@ No, this is a 1964, just plain old off and on knob.
 Sure, I remember those old 19-inch black and.
 
 [02:13:29] Caller 12 (Martha):  
-And whenever I unplugged it from the wall, that one thing was still playing, and it scared me so bad. I just bundled up my kids and went to my mother's house.
+And whenever I unplugged it from the wall, that one thing was still playing, and it scared me so bad. I just bundled up my kids and went to my mother's house in the middle of the night.
 
 [02:13:38] Art Bell:  
 Well, good for you. That is one of the most rational decisions I've heard this night yet.

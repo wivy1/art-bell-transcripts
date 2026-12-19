@@ -328,7 +328,7 @@ No, it's not. You don't communicate very much because laws of privacy govern eve
 Okay, well that's really where my question goes now. Apparently, the allegation is this woman had these personalities inserted into her through hypnosis. How do you delineate? How do you know that some of the people that you have not performed exorcisms on are not people who have been victims of this induced MPD?
 
 [00:17:08] Malachi Martin:  
-It's one of the things we have been alerted to from the mid-'70s out because we. So we came across very accurate information about the programmers that do exist that did exist then and do exist today, and we form criteria, principles by which to judge that. And it's a simple matter, but it can be done. And more than once, I have dismissed people who applied for exorcism, saying, "No, no, no, there's no exorcism here at all." Who is your psychiatrist? Or who is your psychologist? Or who is your whatever, your guru, your channeler, whatever it was.
+It's one of the things we have been alerted to from the mid-'70s out because we. So we came across very accurate information about the programmers that do exist that did exist then and do exist today, and we form criteria, principles by which to judge that. And it's not a simple matter, but it can be done. And more than once, I have dismissed people who applied for exorcism, saying, "No, no, no, there's no exorcism here at all." Who is your psychiatrist? Or who is your psychologist? Or who is your whatever, your guru, your channeler, whatever it was.
 
 [00:17:57] Art Bell:  
 One would presume that usually prior coming to somebody like yourself, people would have been to a psychiatrist or two or three.
@@ -1456,7 +1456,7 @@ Hi, Bruce.
 My question was along the lines of what you were just talking about-the last moments, Father Martin's last appearance on the program. He talked about, or Art brought up the lights in Phoenix, and Father said that if that in fact was the case, something awesome and most fearful would be happening. And the time frame I interpreted from that was somewhere out to spring of '98. And I wonder if he could specifically elaborate on the time frame. If he can't, feel any details.
 
 [01:32:10] Malachi Martin:  
-Well, Bruce, actually, I don't. The moment we leave winter and start into spring, I don't feel happy at all about it.
+Well, Bruce, actually, I don't feel happy at all about '98. The moment we leave winter and start into spring, I don't feel happy at all about it.
 
 [01:32:24] Art Bell:  
 Can you?

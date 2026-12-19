@@ -127,7 +127,10 @@ That's what we want-the very best story you've got. And it sounds like that's wh
 Ghost AM with Art Bell. International callers may reach Art in the Kingdom of Nye by first dialing their access number to the USA, then 800-893-0903, 800-893-0903, and you may fax Art by calling area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. Now again, here is Art Bell.
 
 [00:30:05] Art Bell:  
-Once again, here I am. Good morning, everybody. Ghost stories again tonight. Ghost to Ghost AM in extended overtime. We'll get back to it in a moment. Now, back to our Wild Card Line. You're back on the air again.
+Once again, here I am. Good morning, everybody. Ghost stories again tonight. Ghost to Ghost AM in extended overtime. We'll get back to it in a moment.
+
+[00:35:43] Art Bell:  
+Now, back to our Wild Card Line. You're back on the air again.
 
 [00:35:46] Caller 3:  
 How you doing, Art?
@@ -1540,7 +1543,7 @@ Well, I came down here for a wedding. My name is Bill, and I live in Salt Lake C
 Ah, normally.
 
 [02:39:41] Caller 18 (Bill):  
-Normally. But I have been traveling to the Far East
+Normally. But I have been traveling to the Far East for quite some time.
 
 [02:39:44] Art Bell:  
 Taiwan is a beautiful place, that's for sure.
@@ -2818,10 +2821,10 @@ Sure.
 Well, let's call myself John. I'm afraid that the story might be too recognizable to a few of.
 
 [04:42:36] Art Bell:  
-Okay, John. Okay. I want everybody now to listen very carefully, so we can identify John by his voice. Go-
+Okay, John. Okay. I want everybody now to listen very carefully, so we can identify John by his voice. Go ahead, John. Go ahead, John.
 
 [04:42:45] Caller 36 (John):  
-I'm going to explain a little bit of motivation for some of my actions, lest I draw immediate criticism from you. Okay. Okay. It involves a friend of mine and I in college. This is about five or six years ago, and a haunted auditorium. Now we were both people who, a couple of years before this, had been complete unbelievers in all sorts of different phenomena. He was completely agnostic, and I wasn't sure what I was. But we had all found neat, tidy ways to explain all this away, and then we had befriended this third guy who was involved in the darker side of spiritual happenings and such. And we had problems that we had a hard time getting rid of, and we were both very interested in different religious traditions, but it was just in a sort of academic way. But we found ourselves sort of making a sort of hodgepodge of different religions and traditions, trying to deal with this new situation we were in, and found them to work. And so this is sort of the stage we were in. It was curious, but you know we were trying to find answers to things and such, and started questioning why are we here? What does the spiritual world have to do with us? What are our obligations and such? And there was this auditorium on campus of the college, and it had been a fort during the Civil War, and there had been several major battles on that hill, and there had been different stories about that auditorium, and some of them sounded possibly credible, some of them not so credible, and some had happened to friends of ours. And so one night we well we often walked around the campus on night just at night just talking and that sort of thing, and we would sit up on the hill near the auditorium, kind of a gave it kind of nice view of the city. So we decided to go in one night. It's supposed to be locked. It doesn't work very well. I think they've secured it better since then. And
+Okay. I'm going to explain a little bit of motivation for some of my actions, lest I draw immediate criticism from you. Okay. Okay. It involves a friend of mine and I in college. This is about five or six years ago, and a haunted auditorium. Now we were both people who, a couple of years before this, had been complete unbelievers in all sorts of different phenomena. He was completely agnostic, and I wasn't sure what I was. But we had all found neat, tidy ways to explain all this away, and then we had befriended this third guy who was involved in the darker side of spiritual happenings and such. And we had problems that we had a hard time getting rid of, and we were both very interested in different religious traditions, but it was just in a sort of academic way. But we found ourselves sort of making a sort of hodgepodge of different religions and traditions, trying to deal with this new situation we were in, and found them to work. And so this is sort of the stage we were in. It was curious, but you know we were trying to find answers to things and such, and started questioning why are we here? What does the spiritual world have to do with us? What are our obligations and such? And there was this auditorium on campus of the college, and it had been a fort during the Civil War, and there had been several major battles on that hill, and there had been different stories about that auditorium, and some of them sounded possibly credible, some of them not so credible, and some had happened to friends of ours. And so one night we well we often walked around the campus on night just at night just talking and that sort of thing, and we would sit up on the hill near the auditorium, kind of a gave it kind of nice view of the city. So we decided to go in one night. It's supposed to be locked. It doesn't work very well. I think they've secured it better since then. And
 
 [04:44:53] Art Bell:  
 I take it you were going in to test all this.

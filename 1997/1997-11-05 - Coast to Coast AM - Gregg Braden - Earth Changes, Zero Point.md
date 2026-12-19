@@ -748,7 +748,13 @@ As we go back into these texts, Art, it's very very clear as they state to us th
 I have seen some recent scientific reports about changes in the sun. What's happening? What have you heard? All of this is very recent news.
 
 [01:08:47] Gregg Braden:  
-Very well, researchers. I again, I met with a group of researchers in northern Colorado about three and a half months ago, and it was a closed conference, so there were no audiences, and for that reason, the researchers were not risking tenured professorships, reputations, and researchers for since, to my knowledge, since '93 and '94 have been watching the sun very closely. We sent the Ulysses spacecraft to the sun in, I believe, it was late or mid '94. By the end of '94, it was at the south pole. By mid '95, it was at the equator, and by the end of '95, early '96, it was at the north pole of the sun. The first thing that the Ulysses began telling us was that the magnetics of the sun have changed tremendously. That the magnetic difference between the north pole, the south pole, and the equator were pretty much non-existent, and that the magnetic fields of the Sun were declining very quickly.
+Very well, researchers. I again, I met with a group of researchers in northern Colorado about three and a half months ago, and it was a closed conference, so there were no audiences, and for that reason, the researchers were not risking tenured professorships,
+
+[01:09:02] Art Bell:  
+I hear you.
+
+[01:09:03] Gregg Braden:  
+reputations, and researchers for since, to my knowledge, since '93 and '94 have been watching the sun very closely. We sent the Ulysses spacecraft to the sun in, I believe, it was late or mid '94. By the end of '94, it was at the south pole. By mid '95, it was at the equator, and by the end of '95, early '96, it was at the north pole of the sun. The first thing that the Ulysses began telling us was that the magnetics of the sun have changed tremendously. That the magnetic difference between the north pole, the south pole, and the equator were pretty much non-existent, and that the magnetic fields of the Sun were declining very quickly.
 
 [01:09:53] Art Bell:  
 Really.

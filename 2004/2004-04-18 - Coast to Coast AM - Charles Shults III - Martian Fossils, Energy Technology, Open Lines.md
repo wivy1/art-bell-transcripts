@@ -1388,7 +1388,7 @@ Well, I appreciate that.
 Okay, you're very welcome. Yeah, I do. I think that the myth that's been built around all of these organizations that are secret, because of the very nature of humans, to attribute more to you know cool secrets than they ought to. The legend grows. West of the Rockies, you're on the air. Hi.
 
 [01:59:37] Caller 4:  
-Here.
+Hey, Art.
 
 [01:59:38] Art Bell:  
 Hey.

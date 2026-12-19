@@ -1715,7 +1715,7 @@ Thank you very much for the call. That's a boy. That's a strange one.
 Really is.
 
 [03:26:48] Art Bell:  
-Yeah. And it's an interesting question. If they can put things in, I suppose they could sure take things out. And specifically, the things until we get the results. West of the Rockies, you're on the air with Whitley Strieber and Art. Well, good morning.
+Yeah. And it's an interesting question. If they can put things in, I suppose they could sure take things out. And specifically, the things she's missing. Well, I'll wait until we get the results. West of the Rockies, you're on the air with Whitley Strieber and Art. Well, good morning.
 
 [03:27:07] Caller 4:  
 Oh, good morning, gentlemen. I'm calling from Fresno, California.
@@ -1742,7 +1742,7 @@ And also, have you gentlemen had experiences, or do you have anything on videota
 Well, I don't know about that specifically, but we have reams and reams and reams of videotape of anomalous flying objects.
 
 [03:28:28] Whitley Strieber:  
-There is some videotape seen yet. That's just been made in Scotland, of an of objects that are like whirling groups of lights. But I don't think there's any. There are video. All there's also plenty of video of objects that are pulsating, but nothing of anything emitting a shower of sparks that I am aware of.
+There is some videotape that I have not seen yet. That's just been made in Scotland, of an of objects that are like whirling groups of lights. But I don't think there's any. There are video. All there's also plenty of video of objects that are pulsating, but nothing of anything emitting a shower of sparks that I am aware of.
 
 [03:28:50] Art Bell:  
 Whitley, did you think really hard before deciding to release this Pure Balance tape?

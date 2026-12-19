@@ -1683,7 +1683,19 @@ Oh my goodness.
 Got it off. What is this? Five controls to get it off, or what?
 
 [02:03:39] Caller 20:  
-Hello. Yes. Hi, Bell. Yes. Merry Christmas and a happy new year.
+Hello.
+
+[02:03:39] Art Bell:  
+Yes.
+
+[02:03:40] Caller 20:  
+Hi, Bell.
+
+[02:03:41] Art Bell:  
+Yes.
+
+[02:03:41] Caller 20:  
+Merry Christmas and a happy new year.
 
 [02:03:44] Art Bell:  
 Thank you.
