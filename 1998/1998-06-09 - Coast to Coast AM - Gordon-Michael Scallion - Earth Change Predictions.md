@@ -397,7 +397,10 @@ You bet. Sure.
 You push them together, and one way it attracts, one way repels, and so it's the same kind of a philosophy. It flips. Now, when that happens in the past, we know the last one was about twelve thousand years ago, during the time period of the mythical sinking of Atlantis, according to Plato's work. Now, so here it is: it's the 12,000-year period since the last one that we know. What I, what my visions have shown, is that the center core of the Earth is a very intense plasma. It is, and it is containing an incredible magnetic envelope. So it's like a bubble in the center of the Earth that has this plasma. And then, as you move up from the boundaries, you have magma of different levels, different intensity. Now, this, if you upset the center of the Earth, at the center core of the Earth, it gets.
 
 [00:57:45] Art Bell:  
-Here at the bottom of the hour. Hold that, and we'll come right back to that point. Oh, me too. Gordon, you were talking about plasma and magma within the Earth, and apparently you believe that this is affected in cycle by the sun. Is that roughly correct?
+Gordon, we're here at the bottom of the hour. Hold that, and we'll come right back to that point. Oh, me too.
+
+[00:58:03] Art Bell:  
+Gordon, you were talking about plasma and magma within the Earth, and apparently you believe that this is affected in cycle by the sun. Is that roughly correct?
 
 [00:58:15] Gordon-Michael Scallion:  
 That is correct. I believe the just as the Earth has its seasons, and we also go through various changes throughout the millennium, the sun does too. The sun has its seasons, and it has its cycles. And those cycles, at certain points in their passage, certain years, millennium, become pronounced. It's kind of like a pendulum. The way I like to explain it is that you can imagine like a grandfather's clock. If you can imagine that the grandfather's clock, that long pendulum, is the sun or the earth, and it swings up to its farthest point, and then momentum will bring it back and swings to the opposite direction.

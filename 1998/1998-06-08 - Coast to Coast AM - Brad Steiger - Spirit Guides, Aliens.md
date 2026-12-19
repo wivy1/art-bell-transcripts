@@ -1504,10 +1504,10 @@ All right, listen. That sounds like an interesting story, but we're at the botto
 Okay, thank you.
 
 [02:15:46] Art Bell:  
-And we'll take this up after the bottom of the hour break, which is now rapidly approaching. From the high desert, where summer has still not yet arrived, such a weird weather year. This is Coast to Coast
+And we'll take this up after the bottom of the hour break, which is now rapidly approaching. From the high desert, where summer has still not yet arrived, such a weird weather year. This is Coast to Coast AM.
 
 [02:16:29] Ross Mitchell (recording):  
-Talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:17:37] Art Bell:  
 Okay, back to Brad Steiger, and this is the stretch run. It goes so quickly. Another twenty minutes, and we're out of here, Brad. Unbelievable. I know it always happens that way. Unbelievable. Even though when I'm on a network, I have to watch the clock very carefully. When we're on the air, just it just goes. Yeah, yeah. It's amazing to me. First time caller line. You're on the air with Brad Steiger and Art Bell.

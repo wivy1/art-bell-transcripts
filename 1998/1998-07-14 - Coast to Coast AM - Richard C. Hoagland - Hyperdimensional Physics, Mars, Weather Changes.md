@@ -831,6 +831,7 @@ It went very quiet. Well, that's kind of that's a whole other show, all right. T
 [01:00:31] Art Bell:  
 All right. Now, in behalf of those in the Grassy Knoll, I'm going to stop you because we're at the top of the hour. So they win. Hold on, Richard. When we get back, I'm going to press Richard because I want to know if we developed this physics, and you can read about it. Richard has a paper that is worth the reading, and we want scientific feedback on it on his website, available through mine at `www.artbell.com`. If we could, then how would we apply it to changing what seems to be occurring?
 
+[01:01:24] Art Bell:  
 Back now to Richard C. Hoagland, and Richard, I've got a fax I want to read, but first I want to re-ask my question one more time. If we have mastered the energy available to us by hyperdimensional physics, how could we apply it practically to change what appears to lie ahead?
 
 [01:01:44] Richard C. Hoagland:  

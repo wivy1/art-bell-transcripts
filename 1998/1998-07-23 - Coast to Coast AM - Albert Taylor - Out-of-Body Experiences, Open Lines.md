@@ -1226,10 +1226,10 @@ Yeah, that's right. Maybe you were trying too hard.
 That may very well be too.
 
 [01:36:40] Art Bell:  
-Because when I had mine, I wasn't even. Oh my God, we're having lightning! Albert, hold on! We're at the bottom of the hour. Wild times tonight. I'm telling you, it's quite a show going on here in Nevada, Southern Nevada. I'm Art Bell, and this is Coast to Coast
+Because when I had mine, I wasn't even. Oh my God, we're having lightning! Albert, hold on! We're at the bottom of the hour. Wild times tonight. I'm telling you, it's quite a show going on here in Nevada, Southern Nevada. I'm Art Bell, and this is Coast to Coast AM.
 
 [01:37:36] Ross Mitchell (recording):  
-Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222. Now, here again is Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222. 702-727-1222. Now, here again is Art.
 
 [01:37:49] Art Bell:  
 Good morning, everybody from the high desert, where we've collected over a half inch of rain in the last thirty minutes. It's pretty wild out there. All right, back now to Albert Taylor. Albert, there are going to be a gazillion people out there who are going to want to talk to you or ask you a question who cannot communicate with you because they can't get through on the phone. So, is there an email address?

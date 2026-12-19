@@ -497,7 +497,10 @@ Now, there you are in 2035. Do you imagine or know that events could unfold in a
 Going to power of the people that you have assembled in your great country that's been around longer than any empire? I mean, well, it hasn't at when I'm talking to you, but I believe it hits its fluorescent. It's 500 years fluorescent, and then, well, I know it's a very cherished thing, and the society of the people is what's powerful about your country, and the power of the people is what you have very strongly, and that is strong enough to overcome any kind of oppression in my view.
 
 [00:47:20] Art Bell:  
-All right, all right. I appreciate the call. Thank you from the year 2035, Jameson. Gosh, I wonder if that is what it's going to be like. If President Clinton is going to be the last elected president, if the Congress will ascend to kind of a figurehead position, and we would live virtually in today what we would certainly consider to be a police state. One likely future. All right, we'll be right back. Well, I can see now. I need a motorized mount for my outside super cam, my night vision cam, because the sky changes. So that means I've got to go out just about every break and refocus on a good part of the sky. Live and learn. We experiment with new technology. All right, on my time traveler line, you're on the air. Good morning.
+All right, all right. I appreciate the call. Thank you from the year 2035, Jameson. Gosh, I wonder if that is what it's going to be like. If President Clinton is going to be the last elected president, if the Congress will ascend to kind of a figurehead position, and we would live virtually in today what we would certainly consider to be a police state. One likely future. All right, we'll be right back.
+
+[00:48:00] Art Bell:  
+Well, I can see now. I need a motorized mount for my outside super cam, my night vision cam, because the sky changes. So that means I've got to go out just about every break and refocus on a good part of the sky. Live and learn. We experiment with new technology. All right, on my time traveler line, you're on the air. Good morning.
 
 [00:48:30] Caller 7 (Nightcloud):  
 Good morning, Mr. Bell.
