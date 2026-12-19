@@ -1816,7 +1816,7 @@ Right. And the truth is, you know, we some scientists said they were surprised t
 Oh, that's quite right. That they expected this great complexity that they appeared to be disappointed.
 
 [02:40:43] Morgan Spence:  
-Exactly, but that's only because we dream and fantasise that we're much more complicated than we are. Exactly, because that's our experience of ourselves. I'm sure the worm would be surprised to know that we have more complex genes than they do, because they probably seem much more advanced to themselves than we do, if assuming they have a consciousness. And of course, we decided long ago that something needs to have some sort of brain in order to have consciousness. I don't know that's true. Perhaps that there are other aspects of beings and even plants that that don't have brains, but clearly they do have central nervous systems. I mean, that's how they're able. How a Venus flytrap is able to.
+Exactly, but that's only because we dream and fantasise that we're much more complicated than we are. Exactly, because that's our experience of ourselves. I'm sure the worm would be surprised to know that we have more complex genes than they do, because they probably seem much more advanced to themselves than we do, if assuming they have a consciousness. And of course, we decided long ago that something needs to have some sort of brain in order to have consciousness. I don't know that that's true. Perhaps that there are other aspects of beings and even plants that that don't have brains, but clearly they do have central nervous systems. I mean, that's how they're able. How a Venus flytrap is able to.
 
 [02:41:24] Art Bell:  
 Oh, I'm sure you've heard about the Secret Life of Plants.

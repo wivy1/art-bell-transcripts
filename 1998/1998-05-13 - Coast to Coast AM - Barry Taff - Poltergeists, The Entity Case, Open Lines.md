@@ -398,7 +398,7 @@ It's actually it's captured by the sun. The gravitational pull of the sun, I bel
 No, but it was actually captured in our orbit on a close flyby coming by Earth was captured in the Sun's orbit. They feel that
 
 [00:40:52] Art Bell:  
-Okay. Here's what's wrong with that theory. They know that perhaps half a billion years ago there was a giant flood on Mars, right? They've got the flood plains, the rest of it, right? So if Mars had been out orbiting the universe and away from the Sun, it could not have had the atmosphere that they say it had. It could not have the water that they say it had, so forth and so on. So say to that.
+Okay. Here's what's wrong with that theory. They know that perhaps half a billion years ago there was a giant flood on Mars, right? They've got the flood plains, the rest of it, right? So if Mars had been out orbiting the universe and away from the Sun, it could not have had the atmosphere that they say it had. It could not have the water that they say it had, and so forth and so on. So what do you say to that?
 
 [00:41:28] Caller 6 (Daryl):  
 Oh, never really, never considered really that. I just what they made sort of sense is you know we used to have 360-day calendar, and up till about somewhere around 700 BC, all the cultures all over the world changed to the 365 day and a quarter, and they feel that that's you know not only studying they use the Bible, the Torah, all the Incas and stuff like that.

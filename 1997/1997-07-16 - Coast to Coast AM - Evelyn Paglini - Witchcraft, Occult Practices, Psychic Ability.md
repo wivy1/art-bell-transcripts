@@ -698,7 +698,7 @@ They could not let go.
 How do you, if you go into a house where there is something like this going on, a home or a place, whatever? How do you get the spirit to let go?
 
 [01:18:31] Evelyn Paglini:  
-What you do is first establish contact, and you can do that in many ways. You can also do it in a séance. Once you have established contact with the individual, you try to find out just exactly why they are there, why they are trapped. Is it something left undone? Is it something that they wish to take care of?
+What you do is first establish contact, and you can do that in many ways. You can also do it in a séance. Once you have established contact with the individual, you try to find out just exactly why they are there, why they are trapped. Is it something left undone? Is it something that they wish to take care of? Isn't there something that they want to give?
 
 [01:18:55] Art Bell:  
 Isn't there terrible danger though in a séance? In other words, if for the layman,

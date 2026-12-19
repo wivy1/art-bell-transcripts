@@ -14,6 +14,7 @@ The story of the ice circles is on the website right now, along with the photogr
 
 Coming up in a moment, Mysteries of the Sacred Universe is the book. That sounds pretty good, huh? Mysteries of the Sacred Universe. Dr. Thompson is going to be my guest. I think Dr. Richard L. Thompson, in fact, is a mathematician who received his PhD in probability theory and statistical mechanics from Cornell University in 1974. He has written over 25 academic papers, scripts for several video productions and several books on science and philosophy, including Vedic Cosmography and Astronomy, Alien Identities, Mechanistic and Nonmechanistic Science. With Michael Cremo, Forbidden Archeology, he was co-author, and The Hidden History of the Human Race. He also has a number of published works in the field of mathematical biology. But in a moment, for the most part, we're going to talk about Mysteries of the Sacred Universe. Coming up next.
 
+[00:03:43] Art Bell:  
 All right, Dr. Thompson, welcome to the program.
 
 [00:03:45] Richard L. Thompson:  
@@ -924,8 +925,10 @@ Okay.
 [01:23:26] Art Bell:  
 All right, stay right there.
 
+[01:23:44] Art Bell:  
 Boy, how would you like to be the king's science advisor? You're called before the king. He says, Look, I want this automatic door opener, and I want it next week. Or off with the head. So they made it.
 
+[01:25:02] Art Bell:  
 I've been thinking. There is one other way that an entire culture could be destroyed, and we've got a really recent example of it. Think for a second. Do you know what it is?
 
 [01:25:36] Ross Mitchell (recording):  
@@ -1887,7 +1890,16 @@ This is Coast to Coast AM and we'll be right back with more open lines. Don't to
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:29:15] Art Bell:  
-Some young lady heard this song and it's driving her absolutely bananas. And she would keep sending me emails saying, "What is it? What is it? What is it? Jenny was sweet. What is it? Name of that song. Have to have it." I understand that happens. It's called "Driver's Seat." Good morning, everybody. I'm Art Bell, and this is Coast to Coast AM. Back in a flash. Back we go to open lines. Anything you want to talk about? Fair game. Wildcard line. You are on the air. Hey there. Hey there.
+Some young lady heard this song and it's driving her absolutely bananas. And she would keep sending me emails saying, "What is it? What is it? What is it? Jenny was sweet. What is it? Name of that song. Have to have it." I understand that happens. It's called "Driver's Seat." Good morning, everybody. I'm Art Bell, and this is Coast to Coast AM. Back in a flash.
+
+[02:29:37] Art Bell:  
+Back we go to open lines. Anything you want to talk about? Fair game. Wildcard line. You are on the air.
+
+[02:29:44] Caller 12 (LD):  
+Hey there.
+
+[02:29:45] Art Bell:  
+Hey there.
 
 [02:29:46] Caller 12 (LD):  
 This is LD in Omaha with KFAB 1110, the Superstation, 50,000 watts coming at you.

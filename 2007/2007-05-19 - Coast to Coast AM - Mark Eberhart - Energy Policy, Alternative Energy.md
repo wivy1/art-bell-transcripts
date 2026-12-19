@@ -1067,7 +1067,10 @@ If I heard you correctly, did I?
 Yeah, that's correct. And
 
 [01:19:14] Art Bell:  
-All right, all right, hold it right there. We're at the top of the hour. We'll be right back. Dr. Mark Eberhart is my guest. We're talking about energy. What are our options from this point in time in America with what we're using and the rest of the world is using? What are our options? More of it in a moment. All right, Dr. Eberhart, welcome back. Our president, not long ago, was talking about converting all our internal combustion engines to hydrogen to move to a hydrogen economy. What has happened with that? Is the idea good, bad, or is it what is it?
+All right, all right, hold it right there. We're at the top of the hour. We'll be right back. Dr. Mark Eberhart is my guest. We're talking about energy. What are our options from this point in time in America with what we're using and the rest of the world is using? What are our options? More of it in a moment.
+
+[01:19:36] Art Bell:  
+All right, Dr. Eberhart, welcome back. Our president, not long ago, was talking about converting all our internal combustion engines to hydrogen to move to a hydrogen economy. What has happened with that? Is the idea good, bad, or is it what is it?
 
 [01:19:57] Mark Eberhart:  
 Well, it's interesting because if you look at his proposal, he gave that in the State of the Union address. The idea is, of course, when you burn hydrogen, you don't get greenhouse gases; you just get water vapor, which is very nice. The problem is, you hydrogen doesn't exist in its unburned form; its burned form is water. So, what you have to do is isolate the hydrogen, and the question is, where does the energy come from to do that? The hydrogen, and if you look at his proposal, well, that was going to come from burning fossil fuels. So, we're going to burn fossil fuels to make hydrogen, to burn hydrogen to get water. Not a way to get energy independent, certainly, and probably not even a way to save energy. So, hydrogen has some promise, but it's something that the technological hurdles there are big ones. That wouldn't be where I would be putting my immediate money. My that's not where I would be doing immediately to become energy independent.

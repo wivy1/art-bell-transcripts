@@ -455,6 +455,7 @@ All right, very good, ladies and gentlemen. This is going to be- it's going to b
 
 My guest is Catherine Austin Fitts, and to be sure, she was an insider. We're talking about the economic meltdown that we're all experiencing right now. We're all in this together, I guess. Mark from Greenville, South Carolina, wants to know what in the- with reference to Madoff, what she means by institutional, and I do too, and we'll ask that. But that's almost scary to ask. Everybody is sort of making as though it's Madoff, and maybe another little guy with you know a computer printing out reports, and somehow they made off with $50 billion. It can't be that simple, and I think we all know it. But on the other hand, I really, Mark, can't ask unless I tell her not to name names. Could there really be institutional assistance for what happened? This alleged $50 billion ripoff. Now we'll try to ask that question in a moment.
 
+[01:01:03] Art Bell:  
 Well, all right, Catherine. I think we have the Brink's truck rounding the corner to your driveway or something.
 
 [01:01:08] Catherine Austin Fitts:  
