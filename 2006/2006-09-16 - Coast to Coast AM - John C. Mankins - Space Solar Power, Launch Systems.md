@@ -125,7 +125,7 @@ She had a her fingertip was spinning?
 No, no. Actually, no. It felt like a pinwheel spinning in my belly with her fingertip touching my fingertip.
 
 [00:32:14] Art Bell:  
-You just don't think it was her nicotine-stained finger.
+You just don't think it was her nicotine-stained finger?
 
 [00:32:17] Caller 2:  
 No, this was. And a few days later, a black movement came out of me, and I felt energized.
