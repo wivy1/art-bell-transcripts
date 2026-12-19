@@ -1260,1502 +1260,1502 @@ Well, you're a courageous lady. I wish you well. And listen, Frances, the minute
 Okay.
 
 [01:21:40] Art Bell:  
-All right. Take care, Frances. That's Councilwoman Frances Barwood from Phoenix, where one of the most incredible displays of light. or a craft, depending on how you want to look at it, manifested itself over a major population area, Phoenix, in March. And I want to repeat the contact information for Frances Barwood. She is a councilwoman for the city of Phoenix, who dared to open her mouth to just suggest that somebody really ought to investigate whatever this massive thing hanging over a valley with two million people, two million people was, and she's catching hell for it from the cartoonists, the newspaper people, to the mayor, to other council people. Though she said not too much with that regard, other council people, and you know how that goes. So, if you are one of the ones in Phoenix who saw these lights, if you are somebody in Phoenix who would like to support her with regard to at least a request for an investigation of what the hell this was, she says she's going to the Air Force now through a Arizona senator. Then contact Frances Barwood. All right. In a moment, on to other things, and we'll just have open lines for the remainder of the night. Tomorrow night, Terence McKenna, a person many of you have been requesting, is going to be on the show. He'll be coming to us from the Big Island of Hawaii. All right, a quick look at what's going on in Denver. Prosecutors wrapped up their case against Timothy McVeigh, and it looks to me to be a very impressive case indeed. On Wednesday afternoon, the prosecution presented a total of 137 witnesses in 18 days in the Oklahoma bombing trial. Now, this is a case built on circumstantial evidence, but you can build a case in that manner, and it does appear to be overwhelming circumstantial evidence. The defense, of course, is going to go to work very hard, or as hard as they can, on that, in suggesting, arguing, it is only circumstantial evidence. And here we are talking about the death penalty, and without fingerprints, without really hard evidence, you are about to dispense a man's life. And I wonder how that jury is going to struggle with that question, don't you? President Clinton criticized the fashion industry Wednesday. Fashion industry, get this, for allegedly projecting a positive image of heroin use. At a White House conference on drug abuse, President said that those who make and market clothes should not try to glamorize addiction. The president said heroin is fast becoming the drug of choice, and part of this, he said, has to do with the images that are finding their way to our young people. Some call it the heroin chick approach to marketing, in which models strike poses that make them appear stylishly strung out on drugs. You know, I've got to wonder about that a little. How, in God's name, is a person stylishly strung out on drugs? I don't see that when I see models on the runway, and you know, CNN does a lot of fashion shows and yes, the women seem emaciated to me, but I do not translate in my mind that emaciated model look. And you know what I'm talking about to heroin use. Do you? U.S. lawmakers are pressuring the Air Force to grant the first woman B-52 bomber pilot an honorable discharge rather than court-martial her on charges, including adultery. Several Congresswomen at the Washington news conference called on the Air Force to drop the charges against Flinn. The Air Force is weighing Lieutenant Kelly Flinn's demand that she receive an honorable discharge upon her resignation. Air Force has delayed Flinn's court-martial, while Air Force Secretary Sheila Widnall considers the resignation request. Now, yesterday morning, I made at the end of the program an error, and not a lot of you would have heard it, but I will repeat it. I said when I was in the Air Force, and I was an airman in the Air Force, there were very strict laws regarding fraternization. In other words, somebody of enlisted rank was not to be dating or bedding somebody of officer rank. And toward the end of the show, a man from Idaho, Bob, called and said, "Hey Art, what were your parents?" He said, "Were they both commissioned?" And I, I responded. There were just a few seconds left. I said, "Yes," and then I immediately thought, "Oh my God, no, they weren't." Now, my parents were indeed separated by that barrier. Now I'm not sure in 1944 or 45 if the same non-fraternization rules existed, but I realized I made a mistake. My mother was a drill instructor at Camp Lejeune, which is where I was born in North Carolina, and my dad was an officer, both of them in the Marine Corps. So it occurred to me that in in my formation there must have been some fraternization, or prior to my formulation there must have been some fraternization, and so I was entirely wrong about that. What I don't know though is what the UCMJ suggested with regard to fraternization at that time. So you know I've got to ask my mom about that. If I'd had time today, I would have called. With regard to the Kelly Flinn case, the Lieutenant Flinn case. I originally thought that, frankly, that Lieutenant Flinn deserved better treatment. That, and and I know this is true. Look, I know it's true. Sixty Minutes even did a little segment on it, and they asked the right question, and that was, come on, you know damn well a lot of B-52 pilots have been messing about with married women, have been called on it, and that the whole thing has been swept under the rug, good old boys network kind of deal, right? Sure, that's true. I believe it. I know it. And when that was the only story, and Lieutenant Flinn was saying she had been lied to. She had been lied to, and that this man had told her that he was separated. At that point, I thought that she should then be treated, and they were making a big case out of this and just persecuting a woman in a way they would never persecute a man, or rarely, unless there was something else going on. However, now her ex-lover, I presume, ex, has been talking, and as has his wife, or is it ex-wife? I really don't know. But both of them have been saying, in essence, that Lieutenant Flinn lied, and that she came over to their house and had dinner, and all that kind of thing. So now, if Lieutenant Flinn told a series of lies with regard to this, then you've got a different situation. And if if that really is the case, then perhaps a court martial should proceed. So I have mixed feelings as I find out more about this case. And I wanted to tell you that even with regard to my own parents, I've got to sit down and think about it because I don't know. I had to call my mom really and ask her what the UCMJ said at that time about fraternization. Am am I in fact the product of fraternization? I probably am. I mean, surely I am. The only question is what the UCMJ said about it at that time. Here's the fax on the subject, dear Art, and the rest of the intelligent portion of the American population. Doesn't it worry anyone, even a little bit, that First Lieutenant Kelly Flinn, a single woman, is charged with adultery instead of alienation of affection, while the married man involved in the same sordid affair is looked upon as completely innocent? Hasn't anyone figured out something is wrong with this little slice of juicy news? Worse yet, this self same innocent married man and his wife strongly oppose giving Lieutenant Flinn an honorable discharge. Are people involved in this kind of thing considered innocent merely by virtue of expressing outrage and indignity. Who's screwing who here? Why isn't this guy's wife upset at him? Lieutenant Flinn isn't married, but all eyes have been diverted from anyone else. Why? Rich in Texarkana, Texas, and I I do agree, Rich. The way this story has developed smacks of what the press has been doing lately, and I'm saddened by it. Whether it's our friend Mr. Rosenthal back in the Washington AP bureau, or any other major reporter, it seems to me that once the press gloms onto a story, woman B-52 pilot, adultery, then woe is anybody who gets in the way of this angle of the story that the press wants to tell. And I'm tiring of it. I really am tiring of it. I know that we live in a supposed free society, but if our supposed responsible press is unwilling to report the facts, and they're going to stick to their story the way they want to tell it, no matter what, then the meaning of free press becomes diluted. Severely diluted to the point where news and editorial comment are mixed to a no longer discernible point. Are you all following me now? I've had two recent examples of that on my own, and I really see that same sort of thing going on here and now. It's kind of a sad thing, isn't it? And here's this: Art. While I must agree, your subject of the Phoenix UFO sightings certainly makes interesting conversation for your audience. Isn't this just doing a verbal dance around the real concerns lurking in the shadows of this issue, the questions and concerns emerging seem to mask a rapidly spreading fear that our great American government can no longer be trusted about anything. In view of this obvious situation, our questions and concerns amount to little more than whimpering in the scary dark. Perhaps it would be far more American, nay, far more human, to simply take charge of our government and demand en masse an explanation, tax revolt, whatever it takes, before we all collapse in confused cowardice. That is from Lahaina in Maui, Hawaii. West of the Rockies, you're on the air.
+All right. Take care, Frances. That's Councilwoman Frances Barwood from Phoenix, where one of the most incredible displays of light. or a craft, depending on how you want to look at it, manifested itself over a major population area, Phoenix, in March. And I want to repeat the contact information for Frances Barwood. She is a councilwoman for the city of Phoenix, who dared to open her mouth to just suggest that somebody really ought to investigate whatever this massive thing hanging over a valley with two million people, two million people was, and she's catching hell for it from the cartoonists, the newspaper people, to the mayor, to other council people. Though she said not too much with that regard, other council people, and you know how that goes. So, if you are one of the ones in Phoenix who saw these lights, if you are somebody in Phoenix who would like to support her with regard to at least a request for an investigation of what the hell this was, she says she's going to the Air Force now through a Arizona senator. Then contact Frances Barwood. All right. In a moment, on to other things, and we'll just have open lines for the remainder of the night. Tomorrow night, Terence McKenna, a person many of you have been requesting, is going to be on the show. He'll be coming to us from the Big Island of Hawaii. All right, a quick look at what's going on in Denver. Prosecutors wrapped up their case against Timothy McVeigh, and it looks to me to be a very impressive case indeed. On Wednesday afternoon, the prosecution presented a total of 137 witnesses in 18 days in the Oklahoma bombing trial. Now, this is a case built on circumstantial evidence, but you can build a case in that manner, and it does appear to be overwhelming circumstantial evidence. The defense, of course, is going to go to work very hard, or as hard as they can, on that, in suggesting, arguing, it is only circumstantial evidence. And here we are talking about the death penalty, and without fingerprints, without really hard evidence, you are about to dispense a man's life. And I wonder how that jury is going to struggle with that question, don't you? President Clinton criticized the fashion industry Wednesday. Fashion industry, get this, for allegedly projecting a positive image of heroin use. At a White House conference on drug abuse, President said that those who make and market clothes should not try to glamorize addiction. The president said heroin is fast becoming the drug of choice, and part of this, he said, has to do with the images that are finding their way to our young people. Some call it the heroin chick approach to marketing, in which models strike poses that make them appear stylishly strung out on drugs. You know, I've got to wonder about that a little. How, in God's name, is a person stylishly strung out on drugs? I don't see that when I see models on the runway, and you know, CNN does a lot of fashion shows and yes, the women seem emaciated to me, but I do not translate in my mind that emaciated model look. And you know what I'm talking about to heroin use. Do you? U.S. lawmakers are pressuring the Air Force to grant the first woman B-52 bomber pilot an honorable discharge rather than court-martial her on charges, including adultery. Several Congresswomen at the Washington news conference called on the Air Force to drop the charges against Flinn. The Air Force is weighing Lieutenant Kelly Flinn's demand that she receive an honorable discharge upon her resignation. Air Force has delayed Flinn's court-martial, while Air Force Secretary Sheila Widnall considers the resignation request. Now, yesterday morning, I made at the end of the program an error, and not a lot of you would have heard it, but I will repeat it. I said when I was in the Air Force, and I was an airman in the Air Force, there were very strict laws regarding fraternization. In other words, somebody of enlisted rank was not to be dating or bedding somebody of officer rank. And toward the end of the show, a man from Idaho, Bob, called and said, "Hey Art, what were your parents?" He said, "Were they both commissioned?" And I, I responded. There were just a few seconds left. I said, "Yes," and then I immediately thought, "Oh my God, no, they weren't." Now, my parents were indeed separated by that barrier. Now I'm not sure in 1944 or 45 if the same non-fraternization rules existed, but I realized I made a mistake. My mother was a drill instructor at Camp Lejeune, which is where I was born in North Carolina, and my dad was an officer, both of them in the Marine Corps. So it occurred to me that in in my formation there must have been some fraternization, or prior to my formulation there must have been some fraternization, and so I was entirely wrong about that. What I don't know though is what the UCMJ suggested with regard to fraternization at that time. So you know I've got to ask my mom about that. If I'd had time today, I would have called. With regard to the Kelly Flinn case, the Lieutenant Flinn case. I originally thought that, frankly, that Lieutenant Flinn deserved better treatment. That, and and I know this is true. Look, I know it's true. Sixty Minutes even did a little segment on it, and they asked the right question, and that was, come on, you know damn well a lot of B-52 pilots have been messing about with married women, have been called on it, and that the whole thing has been swept under the rug, good old boys network kind of deal, right? Sure, that's true. I believe it. I know it. And when that was the only story, and Lieutenant Flinn was saying she had been lied to. She had been lied to, and that this man had told her that he was separated. At that point, I thought that she should then be treated, and they were making a big case out of this and just persecuting a woman in a way they would never persecute a man, or rarely, unless there was something else going on. However, now her ex-lover, I presume, ex, has been talking, and as has his wife, or is it ex-wife? I really don't know. But both of them have been saying, in essence, that Lieutenant Flinn lied, and that she came over to their house and had dinner, and all that kind of thing. So now, if Lieutenant Flinn told a series of lies with regard to this, then you've got a different situation. And if if that really is the case, then perhaps a court martial should proceed. So I have mixed feelings as I find out more about this case. And I wanted to tell you that even with regard to my own parents, I've got to sit down and think about it because I don't know. I had to call my mom really and ask her what the UCMJ said at that time about fraternization. Am am I in fact the product of fraternization? I probably am. I mean, surely I am. The only question is what the UCMJ said about it at that time. Here's the fax on the subject, dear Art, and the rest of the intelligent portion of the American population. Doesn't it worry anyone, even a little bit, that First Lieutenant Kelly Flinn, a single woman, is charged with adultery instead of alienation of affection, while the married man involved in the same sordid affair is looked upon as completely innocent? Hasn't anyone figured out something is wrong with this little slice of juicy news? Worse yet, this self same innocent married man and his wife strongly oppose giving Lieutenant Flinn an honorable discharge. Are people involved in this kind of thing considered innocent merely by virtue of expressing outrage and indignity. Who's screwing who here? Why isn't this guy's wife upset at him? Lieutenant Flinn isn't married, but all eyes have been diverted from anyone else. Why? Rich in Texarkana, Texas, and I I do agree, Rich. The way this story has developed smacks of what the press has been doing lately, and I'm saddened by it. Whether it's our friend Mr. Rosenthal back in the Washington AP bureau, or any other major reporter, it seems to me that once the press gloms onto a story, woman B-52 pilot, adultery, then woe is anybody who gets in the way of this angle of the story that the press wants to tell. And I'm tiring of it. I really am tiring of it. I know that we live in a supposed free society, but if our supposed responsible press is unwilling to report the facts, and they're going to stick to their story the way they want to tell it, no matter what, then the meaning of free press becomes diluted. Severely diluted to the point where news and editorial comment are mixed to a no longer discernible point. Are you all following me now? I've had two recent examples of that on my own, and I really see that same sort of thing going on here and now. It's kind of a sad thing, isn't it? And here's this: Art. While I must agree, your subject of the Phoenix UFO sightings certainly makes interesting conversation for your audience. Isn't this just doing a verbal dance around the real concerns lurking in the shadows of this issue, the questions and concerns emerging seem to mask a rapidly spreading fear that our great American government can no longer be trusted about anything. In view of this obvious situation, our questions and concerns amount to little more than whimpering in the scary dark. Perhaps it would be far more American, nay, far more human, to simply take charge of our government and demand en masse an explanation, tax revolt, whatever it takes, before we all collapse in confused cowardice. That is from Lahaina in Maui, Hawaii.
 
-[01:35:22] Caller 10:  
-And as a ex vet myself, I don't understand how people can take the view that it's because she's a lieutenant colonel and a pilot and a female that's what they're going for. She knew.
+[01:35:22] Art Bell:  
+West of the Rockies, you're on the air. Hi.
+
+[01:35:25] Caller 10 (Patrick):  
+Hi, this is Patrick in Boise, Idaho, listening on KIDO.
+
+[01:35:26] Art Bell:  
+Hi, Patrick.
+
+[01:35:27] Caller 10 (Patrick):  
+All right, I had two things. first one's really quick. I just want to vouch for you. I've listened to the show for quite a while now, and you do always answer your own phones.
 
 [01:35:36] Art Bell:  
+Oh yeah, I do.
+
+[01:35:38] Caller 10 (Patrick):  
+Even on nights when you're screening calls.
+
+[01:35:40] Art Bell:  
+That's right. I screen when I have a guest so that I know it's relevant. But on when it's open lines, I don't even screen.
+
+[01:35:47] Caller 10 (Patrick):  
+Yeah, I know that. And second of all, about the first two hours last night. I'm an avid horror and science fiction film buff, and just this is another thing that leads me to believe that we're just one step closer to Tuesday being a Soylent Green day. You know.
+
+[01:36:00] Art Bell:  
+Yeah. that was a hard program. That was a hard program. It was a hard program to even decide to do. and I, I, I just. I hope a lot of people ordered it and pass it around. Something's got to be done about that.
+
+[01:36:18] Caller 10 (Patrick):  
+Yeah, and just out of curiosity, you're familiar with that, right? Soylent Green.
+
+[01:36:22] Art Bell:  
+Oh, of course.
+
+[01:36:23] Caller 10 (Patrick):  
+And do you think the way things are going currently that we would ever reach that point? Do you think it's possible?
+
+[01:36:31] Art Bell:  
+If food production on Earth, because of climatic change or ozone UV radiation increase or whatever other reason one can imagine, would suddenly be reduced, I think a lot of horrible things would happen that are better not contemplated.
+
+[01:36:50] Caller 10 (Patrick):  
+Yeah, that's true. I always consider that probably the most horrifying film I've ever seen because it's so possible.
+
+[01:36:57] Art Bell:  
+Yeah, a lot of things are possible, and I used to think that. I guess I used to be very naive, and I'm over that pretty much now. Yeah.
+
+[01:37:07] Caller 10 (Patrick):  
+All right. Thanks a lot.
+
+[01:37:08] Art Bell:  
+Thank you very much for the call. Take care. East of the Rockies, you're on the air. Hi.
+
+[01:37:13] Caller 11:  
+And as a ex vet myself, I don't understand how people can take the view that it's because she's a lieutenant colonel and a pilot and a female that's what they're going for. She knew.
+
+[01:37:27] Art Bell:  
 She is a first lieutenant.
 
-[01:35:38] Caller 10:  
+[01:37:29] Caller 11:  
 A first lieutenant.
 
-[01:35:38] Art Bell:  
+[01:37:29] Art Bell:  
 Yes.
 
-[01:35:39] Caller 10:  
+[01:37:30] Caller 11:  
 She is. She being a.
 
-[01:35:43] Art Bell:  
+[01:37:34] Art Bell:  
 All right. Second. Second instruction is turn your radio off, please.
 
-[01:35:46] Caller 10:  
+[01:37:37] Caller 11:  
 Okay. Her being a officer, she took an oath to obey the orders above her and to obey the uniform code of military justice.
 
-[01:35:57] Art Bell:  
+[01:37:48] Art Bell:  
 Correct.
 
-[01:35:57] Caller 10:  
+[01:37:48] Caller 11:  
 And she broke that oath.
 
-[01:35:59] Art Bell:  
+[01:37:50] Art Bell:  
 Correct.
 
-[01:35:59] Caller 10:  
+[01:37:50] Caller 11:  
 That is the point. It's not the adultery. It's not anything else. She took a oath and she broke it, and that should be the bottom line.
 
-[01:36:08] Art Bell:  
+[01:37:59] Art Bell:  
 All right, but bottom lines are rarely black and or white. And and you know here's a truth for you to think about. Okay, a lot of male B-52 pilots, F-16 pilots, F-14 pilots, F-15 pilots, they've been out. Look, these are jocks, you know. They do. They're very special people, and a lot of them will bed down anything that moves and wears a skirt. And there have been a lot of, I'm telling you the truth here, whether you want to hear it or not. There have been a lot of instances in which they've been called on screwing around, because they're hot dogs. That's just what they are, in the air and on the ground. And frankly, a lot of it has been allowed to slide. So, you know, if that if that's if that's all that was going on, then I don't think she's getting equal treatment.
 
-[01:37:08] Caller 10:  
+[01:38:59] Caller 11:  
 She's not getting equal treatment if that's been going on. But but well, I've understood it.
 
-[01:37:12] Art Bell:  
+[01:39:03] Art Bell:  
 Then trust me. Trust me. Trust me, sir.
 
-[01:37:17] Caller 10:  
+[01:39:08] Caller 11:  
 Command knew about what was going on and gave her an order to cease and desist.
 
-[01:37:21] Art Bell:  
+[01:39:12] Art Bell:  
 That's right.
 
-[01:37:21] Caller 10:  
+[01:39:12] Caller 11:  
 She broke that order.
 
-[01:37:23] Art Bell:  
+[01:39:14] Art Bell:  
 That that is that is correct. And did you see the 60 minutes segment on that?
 
-[01:37:28] Caller 10:  
+[01:39:19] Caller 11:  
 Yes, I did.
 
-[01:37:29] Art Bell:  
+[01:39:20] Art Bell:  
 In other words, the guy was living in her house.
 
-[01:37:33] Caller 10:  
+[01:39:24] Caller 11:  
 True.
 
-[01:37:34] Art Bell:  
+[01:39:25] Art Bell:  
 All right, and so she all she wanted to do, and in breaking that order, all she she had to figure out a way to go back and say. It's over. You got to move out, and that's all she did. As far as I know.
 
-[01:37:50] Caller 10:  
+[01:39:41] Caller 11:  
 The only thing I see is if if this was a lower ranking individual, an enlisted man, that. Who was just an airman or was another posting? I don't think you would have gotten the news media that it did because she is a female pilot, and I think there's a problem with that.
 
-[01:38:12] Art Bell:  
+[01:40:03] Art Bell:  
 I I agree with you, and that is not equal treatment. Thank you. On the other side of the coin, if she repeatedly lied to the investigators, then you've got something else. So I have very mixed emotions about this. In fact, I'll tell you my own story about it. I suppose I will. I've got no reason not to. When I lived in Japan, I lived in Japan for a decade. Part of that part of that time, actually on Okinawa, it was then not Japan. I lived off base with a Japanese girl, and I was brought before my captain and told that I had to stop doing that. I had to stop cohabitating, which is what they they called it then. And I did not stop. And I must tell you that this practice, though it was not a military member, obviously it was a Japanese national, Okinawan national at the time. This is, I mean, it's so common in the military service as to be hardly worth discussing, and it's generally handled among men. And I am a little bit suspicious that Lieutenant Flinn is a different case because she is a woman. And yet I temper that with the late news I have that she lied. If she specifically lied to investigators, then maybe a court martial is appropriate. I, I, I just don't know. It's a tough case. It's really a tough case, and I think just about everybody out there is kind of suspicious that it involves a woman. So anyway, there you are. I wonder what you think. I'm sure you've got a view. Everybody seems to be talking about it. What do you think the Air Force is going to do? Proceed with court martial, or simply allow her to leave quietly with an honorable discharge?
 
-[01:42:04] Art Bell:  
+[01:43:55] Art Bell:  
 Boy, I'm flying around here like crazy this morning. Art, Frances, referring to the councilwoman in Arizona, Frances is asking the Air Force the wrong question. She should ask the Air Force to quote release the results of their investigation. End quote. You can bet the occurrences over Arizona did not go unnoticed by them. That's Bill in Fairfield, California, and Bill. You know what? I agree with you. If the Air Force did not investigate this, a major, major, major item craft, whatever it is, in the skies over Phoenix. Then it seems to me they're derelict in their duty. If they are not there to protect our skies and the sovereignty of our airspace, then what are they good for? And I say that as an ex-member of the Air Force. So, yah, you know what? Maybe she should submit a Freedom of Information request regarding the incident at Phoenix. Maybe that's another way to go. I'm getting really sick of all of this. I mean, a little straight talk would sure be nice regarding all of this, wouldn't it? Anyway, we'll get back to your phone calls in just a moment. From Cherry in Milpitas, California, some straight thinking, I guess. Two possible scenarios are: with regard to Phoenix, one, these craft belong to a foreign government. They are not ours. We are powerless against them. Every now and then, they fly around just to tweak the noses of government officials here who are forced into a frenzy of denial. This just might explain a few crazy things that government people are doing these days, but would not explain much about local officials or two, the craft really are extraterrestrial, and all those officials who are nonchalant about it are all themselves aliens or humans who have been cloned or otherwise co-opted by the aliens. Huh. Well, I would go for number one, except that I wouldn't imagine it to be a foreign government. I would imagine it to be my own. The puzzle for me is why our own government would choose to fly something in its secret arsenal over a major metropolitan area to million people, and that's a lot of people to look up and see something of this magnitude, I mean that's a lot of people. All right, listen. Tomorrow night, Terence McKenna is going to be here, and a lot of people have been waiting for Terence. We're going to be talking about time, the nature of time, and a lot of very interesting things. And then Friday night, Saturday morning, we are going to interview Victor, and follow it with an interview by with Sean David Morton. And Sean has been instrumental in seeing to it that we got a world exclusive photograph on the website right now, the second photograph of the alleged interrogation at Area 51 of an alien being. In this photograph, you will see, though his face has been erased, presumably to protect the innocent. A doctor probing the mouth of this alien. It's a bizarre picture. It cannot be seen anywhere else right now. It's on my website. Take a look before you hear this interview with Victor. Victor is the guy who took the video. Victor is going to be using a voice changer to protect his own identity, and he'll be here at midnight Pacific time. So be here. And in the meantime, take a look at that photograph. You'll find it at `www.artbell.com`. `www.artbell.com`. East of the Rockies, you're on the air. Good morning.
 
-[01:46:25] Caller 11:  
+[01:48:16] Caller 12:  
 Good morning, Mr. Bell.
 
-[01:46:27] Art Bell:  
+[01:48:18] Art Bell:  
 Hi.
 
-[01:46:28] Caller 11:  
+[01:48:19] Caller 12:  
 I would like to relay a brief story and lighten up the conversation about the female pilot.
 
-[01:46:36] Art Bell:  
+[01:48:27] Art Bell:  
 All right.
 
-[01:46:36] Caller 11:  
+[01:48:27] Caller 12:  
 In the B-52.
 
-[01:46:38] Art Bell:  
+[01:48:29] Art Bell:  
 All right.
 
-[01:46:38] Caller 11:  
+[01:48:29] Caller 12:  
 You know that jet airplane broke formation with them bombs on it and crashed into the Colorado mountains.
 
-[01:46:47] Art Bell:  
+[01:48:38] Art Bell:  
 Yes.
 
-[01:46:48] Caller 11:  
+[01:48:39] Caller 12:  
 Right before Timothy McVeigh went on trial. What if?
 
-[01:46:53] Art Bell:  
+[01:48:44] Art Bell:  
 Actually, it was during the trial, but yes.
 
-[01:46:55] Caller 11:  
+[01:48:46] Caller 12:  
 But what if they had bombed the courthouse there in Denver?
 
-[01:46:59] Art Bell:  
+[01:48:50] Art Bell:  
 Well, what if they hadn't? I mean, you said you were going to lighten all this up, bombing.
 
-[01:47:02] Caller 11:  
+[01:48:53] Caller 12:  
 Yeah. Well.
 
-[01:47:03] Art Bell:  
+[01:48:54] Art Bell:  
 Where's the light? Where's the light part?
 
-[01:47:04] Caller 11:  
+[01:48:55] Caller 12:  
 Okay, let me tell you the light part real quick. My husband, at age 17, a senior in high school, in 1939, prior to World War II, he joined the Texas National Guard. And right after he went into the guard, the stable sergeant sent word out to the grounds for any young men that wanted to sign up to become a pilot. And my husband was tickled to death. He thought he was going to get to be trained to be a pilot and fly an airplane.
 
-[01:47:38] Art Bell:  
+[01:49:29] Art Bell:  
 Yes.
 
-[01:47:39] Caller 11:  
+[01:49:30] Caller 12:  
 But when he got down to the stables, it was they handed him all the pitchfork and told him to separate the manure from the hay, pile the manure here, pile the hay there. And that's how my husband became a pilot.
 
-[01:47:53] Art Bell:  
+[01:49:44] Art Bell:  
 A pilot.
 
-[01:47:54] Caller 11:  
+[01:49:45] Caller 12:  
 A pilot.
 
-[01:47:55] Art Bell:  
+[01:49:46] Art Bell:  
 Is that what that was? There a specific career field?
 
-[01:47:58] Caller 11:  
+[01:49:49] Caller 12:  
 Well, say prior to World War II, my husband in high school was in the ROTC program. Well, nationwide, everybody in the ROTC, the young men were encouraged, you know, to take it serious, get their training, and go into the military, you know, and fight, you know, help our country when the war that was coming on. This was prior to it.
 
-[01:48:22] Art Bell:  
+[01:50:13] Art Bell:  
 I understand. All right, thank you very much. I that is a little lighter, and frequently in the U.S. military, when you volunteer, which is why people in the military are roundly told not to volunteer for things, they find themselves enshrouded in something they did not expect nor do not want. That's fairly common in the military as well. You've got to be a very special kind of person to be in the military in the first place. It's not for everybody. West of the Rockies, you're on the air. Hello.
 
-[01:48:58] Caller 12 (Scott):  
+[01:50:49] Caller 13 (Scott):  
 Hey, how you doing, Art?
 
-[01:48:58] Art Bell:  
+[01:50:49] Art Bell:  
 I'm doing.
 
-[01:49:00] Caller 12 (Scott):  
+[01:50:51] Caller 13 (Scott):  
 Yeah, my name's Scott, and I'm over here in Lovell, Wyoming.
 
-[01:49:04] Art Bell:  
+[01:50:55] Art Bell:  
 Yes, sir.
 
-[01:49:05] Caller 12 (Scott):  
+[01:50:56] Caller 13 (Scott):  
 I was in the Air Force for six years.
 
-[01:49:07] Art Bell:  
+[01:50:58] Art Bell:  
 Okay.
 
-[01:49:08] Caller 12 (Scott):  
+[01:50:59] Caller 13 (Scott):  
 And I was at a SAC base, B-52 base.
 
-[01:49:10] Art Bell:  
+[01:51:01] Art Bell:  
 Right.
 
-[01:49:10] Caller 12 (Scott):  
+[01:51:01] Caller 13 (Scott):  
 In Shreveport.
 
-[01:49:11] Art Bell:  
+[01:51:02] Art Bell:  
 Right.
 
-[01:49:12] Caller 12 (Scott):  
+[01:51:03] Caller 13 (Scott):  
 And man, you know, you really had to. You looked up to these people, the the bomber alert crews when they were on alert.
 
-[01:49:18] Art Bell:  
+[01:51:09] Art Bell:  
 Sure.
 
-[01:49:19] Caller 12 (Scott):  
+[01:51:10] Caller 13 (Scott):  
 I mean, they travel around in packs everywhere they go. You know, they're wearing the gascots and everything. she was offered an Article 15?
 
-[01:49:28] Art Bell:  
+[01:51:19] Art Bell:  
 I'm not. I'm not aware. I'm not aware of that.
 
-[01:49:33] Caller 12 (Scott):  
+[01:51:24] Caller 13 (Scott):  
 Okay.
 
-[01:49:33] Art Bell:  
+[01:51:24] Art Bell:  
 I'm not aware of that. That would be a lesser disciplinary measure in which rank could be taken.
 
-[01:49:40] Caller 12 (Scott):  
+[01:51:31] Caller 13 (Scott):  
 Yeah. If anybody else has heard of that, you know, this thing has just been bugging me to death. I couldn't sleep tonight. I was I was in the Air Force, and and I when I came back from overseas, I made a reference to a new female that had just come in the Air Force, and I said the word " babe." I said, "Hey, babe, shut the trunk." You know, she was walking off to the post because she didn't shut the trunk, and I couldn't drive the car off. Well, yeah. Just that little that little escapade there cost me 150 dollars to spend it. Bust. They took my weapon away from me for six months, and took my driver's license away from me, and I didn't get all that reinstated till a month before I got out of service.
 
-[01:50:20] Art Bell:  
+[01:52:11] Art Bell:  
 You know. Well, I look. Let me tell you something. I I have serious questions about women in the military, period. And I have asked these questions before, and I get a lot of argument about it. And I and I know they now comprise a significant percentage of our military and are very necessary to what we do. But in combat situations, I don't know that I'm. Have any of you seen a movie? It's currently making the pay-per-view rounds, and I'm sitting here trying to think of the the name of it right now. It's a very good movie. It'll occur to me shortly, about the Gulf War and about a captain who flew a helicopter. And actually, it portrayed her. Well, I, you know, I don't want to tell you the plot of the movie. But it's worth seeing in view of what is going on right now. I highly recommend it, and I will go and get the name of the movie, or somebody will fax it to me. A very very good movie, by the way. West of the Rockies. You're on the air. Hello.
 
-[01:51:33] Caller 13:  
+[01:53:24] Caller 14:  
 Yes, that would be Courage Under Fire.
 
-[01:51:35] Art Bell:  
+[01:53:26] Art Bell:  
 Thank you, thank you, thank you. I just saw it about a week and a half ago, and my God, that was a good movie.
 
-[01:51:42] Caller 13:  
+[01:53:33] Caller 14:  
 Yeah, it's kind of timely. You don't hear much about women pilots, right? Just on the subject of the emaciated models, I don't mean to to nitpick. I apologize, but it's heroin chic, not chick.
 
-[01:51:59] Art Bell:  
+[01:53:50] Art Bell:  
 Yeah, thank you. I always screw that up. Heroin chic. All right. Well, it's not though, in my eyes. In other words, before heroin became chic, models still looked the same way to me. They always look looked emaciated to me.
 
-[01:52:14] Caller 13:  
+[01:54:05] Caller 14:  
 True, but it's really unfortunate that they would they would actually.
 
-[01:52:18] Art Bell:  
+[01:54:09] Art Bell:  
 Actually, when you think about it, heroin chic kind of works.
 
-[01:52:21] Caller 13:  
+[01:54:12] Caller 14:  
 That's what they are.
 
-[01:52:23] Art Bell:  
+[01:54:14] Art Bell:  
 Other words, models have always sought to reduce themselves by any means.
 
 By any means, frequently tossing their cookies or whatever else it takes.
 
-[01:52:38] Caller 13:  
+[01:54:29] Caller 14:  
 Right, and they're also on the cutting edge. So whether it's a good fat or a bad, they tend to be on the forefront of it.
 
-[01:52:46] Art Bell:  
+[01:54:37] Art Bell:  
 Yeah, but I don't think it has all that much to do with heroin. That's that's my.
 
-[01:52:51] Caller 13:  
+[01:54:42] Caller 14:  
 Oh no, no, it doesn't.
 
-[01:52:52] Art Bell:  
+[01:54:43] Art Bell:  
 It has to do with looking thin for the camera.
 
-[01:52:54] Caller 13:  
+[01:54:45] Caller 14:  
 Right, right. But I'm just saying there are you know casualties of war, so to speak, being in New York and in the fast lane. That's all I meant. But about Phoenix, I just wanted to say that that that really is pretty amazing to have such a large amount of people see something like that, and you don't hear it in the main news media.
 
-[01:53:15] Art Bell:  
+[01:55:06] Art Bell:  
 Well, or even look. I mean, here we've got one of nine council people. Phoenix is a big city. Being on the city council is a non-trivial matter. There are only nine people below the mayor, and and she's saying, excuse me, but couldn't we have an investigation? And and they're laughing at her, chuckling at her, writing cartoons about her, and slamming her around. Why?
 
-[01:53:42] Caller 13:  
+[01:55:33] Caller 14:  
 How much more credibility can you get? You would think that it was like Lyndon LaRouche or something.
 
-[01:53:47] Art Bell:  
+[01:55:38] Art Bell:  
 Yeah, exactly.
 
-[01:53:48] Caller 13:  
+[01:55:39] Caller 14:  
 Well, nice talking to you, Art. Take care, sir. Carry on.
 
-[01:53:53] Art Bell:  
+[01:55:44] Art Bell:  
 All right, heroin chicks, yeah, heroin chicks. I've always screwed that up, but actually, in this case, it works, doesn't it? And I, I just don't make the connection the president is making. I have always looked at models coming down the ramp and said to myself, "What's the matter with these people? Why don't they put a little bit of meat on their bones?" And this was years before heroin became chic. And I'm not even sure it is now. Since when did it become so? First time caller line, you're on the air.
 
-[01:54:28] Caller 14:  
+[01:56:19] Caller 15:  
 Hi, Arthur. It's been a long time.
 
-[01:54:31] Art Bell:  
+[01:56:22] Art Bell:  
 How you doing?
 
-[01:54:32] Caller 14:  
+[01:56:23] Caller 15:  
 I'm all right. Frances and I clashed last year over the museum issue. Hi, Frances.
 
-[01:54:38] Art Bell:  
+[01:56:29] Art Bell:  
 Ah, she's not on, sir.
 
-[01:54:40] Caller 14:  
+[01:56:31] Caller 15:  
 Oh, she's gone.
 
-[01:54:40] Art Bell:  
+[01:56:31] Art Bell:  
 No, she's gone.
 
-[01:54:41] Caller 14:  
+[01:56:32] Caller 15:  
 Right. Okay. Well, listen.
 
-[01:54:42] Art Bell:  
+[01:56:33] Art Bell:  
 Now let's you and I clash because I happen to agree with Frances. In other words, here you had a piece of art, and I'll put that in quotes, that was that came and was done at taxpayer expense,
 
-[01:54:57] Caller 14:  
+[01:56:48] Caller 15:  
 Right?
 
-[01:54:57] Art Bell:  
+[01:56:48] Art Bell:  
 And all the
 
-[01:54:58] Caller 14:  
+[01:56:49] Caller 15:  
 Works were.
 
-[01:54:59] Art Bell:  
+[01:56:50] Art Bell:  
 And stood in a public building.
 
-[01:55:01] Caller 14:  
+[01:56:52] Caller 15:  
 Mm-hmm.
 
-[01:55:02] Art Bell:  
+[01:56:53] Art Bell:  
 Now, every year at Christmas, when we've got some sort of display in front of a public building, the ACLU or somebody else comes along and files endless bitches until it is removed from public property.
 
-[01:55:18] Caller 14:  
+[01:57:09] Caller 15:  
 Okay.
 
-[01:55:18] Art Bell:  
+[01:57:09] Art Bell:  
 Okay. So if you can do that based on the fact that it's public property, not private, then then why does the same argument not apply to the flag?
 
-[01:55:29] Caller 14:  
+[01:57:20] Caller 15:  
 I don't necessarily agree with either argument. I just don't believe in censorship. Well, I do. I do think this. If you're going to wipe out that one exhibit which offends because it's taxpayer funded, then you'll have to close down the entire exhibit.
 
-[01:55:42] Art Bell:  
+[01:57:33] Art Bell:  
 So, in other words, you don't support people who want nativity scenes removed from public property at Christmas.
 
-[01:55:48] Caller 14:  
+[01:57:39] Caller 15:  
 Isn't there something better they can concentrate on? Aren't there?
 
-[01:55:52] Art Bell:  
+[01:57:43] Art Bell:  
 See, but you really do, don't you? So you really do have a kind of a conflict here, don't you?
 
-[01:55:58] Caller 14:  
+[01:57:49] Caller 15:  
 Well, no, I don't think so. Do you want me to explain myself better?
 
-[01:56:01] Art Bell:  
+[01:57:52] Art Bell:  
 Absolutely.
 
-[01:56:02] Caller 14:  
+[01:57:53] Caller 15:  
 Clearer?
 
-[01:56:02] Art Bell:  
+[01:57:53] Art Bell:  
 Absolutely.
 
-[01:56:03] Caller 14:  
+[01:57:54] Caller 15:  
 Okay, I agree with her insofar as she's saying it's taxpayer funded and therefore if it offends a great majority of the taxpayers, then it should not appear. But then again,
 
-[01:56:14] Art Bell:  
+[01:58:05] Art Bell:  
 No, no, even there, you've got the NEA, and they fund a lot of stuff that people object to. So
 
-[01:56:19] Caller 14:  
+[01:58:10] Caller 15:  
 Right,
 
-[01:56:20] Art Bell:  
+[01:58:11] Art Bell:  
 I can live with that. But but wait, now it's in a public building.
 
-[01:56:24] Caller 14:  
+[01:58:15] Caller 15:  
 Right.
 
-[01:56:25] Art Bell:  
+[01:58:16] Art Bell:  
 Now that that that's a different piece of territory in my mind.
 
-[01:56:28] Caller 14:  
+[01:58:19] Caller 15:  
 It's the Museum of Fine Arts.
 
-[01:56:31] Art Bell:  
+[01:58:22] Art Bell:  
 Public building.
 
-[01:56:31] Caller 14:  
+[01:58:22] Caller 15:  
 The only one we have.
 
-[01:56:32] Art Bell:  
+[01:58:23] Art Bell:  
 Yeah, but taxpayers supported public building.
 
-[01:56:35] Caller 14:  
+[01:58:26] Caller 15:  
 Okay, well then they should take the entire exhibit out, not just that one which seems to offend Frances, but maybe all of them because maybe all of them would offend some people. Let's not have any exhibits in there. Let's just have an empty room, and that'll be the exhibit: nihilism in the '90s, empty room.
 
-[01:56:54] Art Bell:  
+[01:58:45] Art Bell:  
 Well, okay, so then I, I take you back then to Christmas, a cross on a mountain, a nativity scene on public property.
 
-[01:57:06] Caller 14:  
+[01:58:57] Caller 15:  
 Right.
 
-[01:57:07] Art Bell:  
+[01:58:58] Art Bell:  
 And I, I know that to remain consistent, you're probably going to tell me that it ought to be allowed on public property, but I'll bet you you've been one of the ones arguing it ought to be removed if, if you're absolutely honest.
 
-[01:57:19] Caller 14:  
+[01:59:10] Caller 15:  
 No, I'd be honest with you, Art. You know, sometimes I just look at things like that and I say, you know, it's kind of pretty. I don't have to necessarily read into it as a religious symbol. It's just a series of lights. And speaking of a series of lights,
 
-[01:57:34] Art Bell:  
+[01:59:25] Art Bell:  
 Good segue.
 
-[01:57:34] Caller 14:  
+[01:59:25] Caller 15:  
 I got to get in on that before I leave you, buddy.
 
-[01:57:37] Art Bell:  
+[01:59:28] Art Bell:  
 Yeah, sure.
 
-[01:57:38] Caller 14:  
+[01:59:29] Caller 15:  
 Because I am from Mesa, and I didn't, I didn't see the actual happening, but I saw the video on my news station.
 
-[01:57:47] Art Bell:  
+[01:59:38] Art Bell:  
 Right,
 
-[01:57:48] Caller 14:  
+[01:59:39] Caller 15:  
 And it was shot with a zoom lens. The camera was pretty far away. It still looked enormous.
 
-[01:57:55] Art Bell:  
+[01:59:46] Art Bell:  
 Yeah.
 
-[01:57:55] Caller 14:  
+[01:59:46] Caller 15:  
 So I can imagine whoever house it went over, it must have been absolutely spine tingling.
 
-[01:58:01] Art Bell:  
+[01:59:52] Art Bell:  
 Well, I heard from person after person as I knew I would. Now, as much as you may disagree with Frances with regard to the flag display, how do you feel about her basic ridicule for simply requesting an investigation so we can know what that was that hung over the city? How do you feel about that?
 
-[01:58:21] Caller 14:  
+[02:00:12] Caller 15:  
 It's kind of interesting, isn't it?
 
-[01:58:23] Art Bell:  
+[02:00:14] Art Bell:  
 Right.
 
-[01:58:23] Caller 14:  
+[02:00:14] Caller 15:  
 This is why I love your show. In this case, she is rather anti-censorship,
 
-[01:58:28] Art Bell:  
+[02:00:19] Art Bell:  
 Right?
 
-[01:58:29] Caller 14:  
+[02:00:20] Caller 15:  
 Because people are trying to censor her,
 
-[01:58:31] Art Bell:  
+[02:00:22] Art Bell:  
 Right?
 
-[01:58:31] Caller 14:  
+[02:00:22] Caller 15:  
 I watch the live council meetings here in Phoenix.
 
-[01:58:34] Art Bell:  
+[02:00:25] Art Bell:  
 Right.
 
-[01:58:35] Caller 14:  
+[02:00:26] Caller 15:  
 It's like it's like a not so well directed episode of One Flew Over the Cuckoo's Nest. These people are brain dead from the. It's just it's really frustrating. It's laughable.
 
-[01:58:46] Art Bell:  
+[02:00:37] Art Bell:  
 Well, you've seen Frances, I take it, then live on TV,
 
-[01:58:48] Caller 14:  
+[02:00:39] Caller 15:  
 And the numerous other people, and at least this woman has a sense of humor, and at least she doesn't nod off at the meetings and has to be woken, you know, kicked under the table. It's really incredible, Art. I mean, I I love this area and everything, but hey, you know, I saw a show, and this would interest you as well the other night about the space shuttle.
 
-[01:59:08] Art Bell:  
+[02:00:59] Art Bell:  
 Ah, yes.
 
-[01:59:08] Caller 14:  
+[02:00:59] Caller 15:  
 And they showed footage along with simulated footage, and I was not aware that we have built a machine that can leave the Earth's atmosphere. And I had no idea that upon re-entering the Earth's atmosphere, that is not unlike going a trip through hell.
 
-[01:59:27] Art Bell:  
+[02:01:18] Art Bell:  
 That's right.
 
-[01:59:28] Caller 14:  
+[02:01:19] Caller 15:  
 It's just unbelievable that, and we have invented this craft. It goes twenty thousand miles an hour through hell.
 
-[01:59:35] Art Bell:  
+[02:01:26] Art Bell:  
 Yes.
 
-[01:59:36] Caller 14:  
+[02:01:27] Caller 15:  
 And it gets there. It gets through.
 
-[01:59:38] Art Bell:  
+[02:01:29] Art Bell:  
 Yes.
 
-[01:59:39] Caller 14:  
+[02:01:30] Caller 15:  
 And it lands back on Earth.
 
-[01:59:41] Art Bell:  
+[02:01:32] Art Bell:  
 That's correct.
 
-[01:59:42] Caller 14:  
+[02:01:33] Caller 15:  
 If we can build something like that, why couldn't we build a thing a mile long with six lights? I don't see the big hoopla.
 
-[01:59:50] Art Bell:  
+[02:01:41] Art Bell:  
 Well, it's hard to believe that it's an alien. The hoopla comes because the Air Force says we don't investigate those sorts of things. Now, of course,
 
-[02:00:00] Caller 14:  
+[02:01:51] Caller 15:  
 Wouldn't you say?
 
-[02:00:01] Art Bell:  
+[02:01:52] Art Bell:  
 With
 
-[02:00:02] Caller 14:  
+[02:01:53] Caller 15:  
 The exception of very few people in government.
 
-[02:00:04] Art Bell:  
+[02:01:55] Art Bell:  
 Sir, I would say that if the Air Force is not concerned about security over our major population centers, then somebody needs to sit down and write them a new job description.
 
-[02:00:16] Caller 14:  
+[02:02:07] Caller 15:  
 Here's a weird take on it for you.
 
-[02:00:17] Art Bell:  
+[02:02:08] Art Bell:  
 I mean, it's like it's like should should we be watching Russian submarines off our coast? If the Navy doesn't want to do that, then they too should have a new job description. Look, I got to break away.
 
-[02:00:30] Caller 14:  
+[02:02:21] Caller 15:  
 I love you, baby.
 
-[02:00:31] Art Bell:  
+[02:02:22] Art Bell:  
 Thank you. Take care. All right. That'll be a hundred dollar fine. I love you, baby. We'll be right back.
 
-[02:01:32] Unknown Speaker 1:  
+[02:03:23] Unknown Speaker 1:  
 Now, here again, Art Bell.
 
-[02:01:36] Art Bell:  
+[02:03:27] Art Bell:  
 Well, once again I do seem to be here. “Hi, Art. There was no UCMJ in 1944. It came after or during the Korean War. Women then were not in the armed forces in the sense they are now. They were auxiliaries. There were probably fraternization rules, though. Keep up the good work. Steve, 12:10 a.m. in Philadelphia.” Well, my mom was a drill instructor, so she was, in fact, in the armed services in a very real way. I mean, she was a DI at Camp Lejeune, where I was born. That's a that's a serious, you know. She was one of the first women Marines. Serious women Marines. In fact, you can see a photograph of her on my website. And. I never did like DIs. Mom, fans, of course. I love you, but DIs were never my favorite thing in all the world. I remember San Antonio. DIs were mean as hell. Mine, particularly. Who was he mean? So she was very seriously in the military. Make no mistake about that. My mom was not a secretary to somebody or an aide or something or another. She was a drill instructor, one of the first women Marines, real women Marines, in the Corps. And my dad was an officer. There's no question about that either. Fought on Guadalcanal and so forth and so on. So you know, I've got to consider the remark I made last night. I was wrong. Toward the end of the program, somebody said, "Well, were both your parents commissioned?" And I said, not thinking, "Yes." And of course, that's not true. So, so I don't know. I don't know what the rules were then. I just don't know. I wasn't born yet, and so I'm relying on some of you out there. And here's something from Joseph. Let's see. “I was in the Navy during World War II. The rules then were, in quotes, ‘An officer could date either enlisted or commissioned officer, but not both.’” Well, that muddies the water a little bit. That's interesting. That is interesting, isn't it? And here's.
 
-[02:04:51] Art Bell:  
+[02:06:42] Art Bell:  
 And this from Alabama: “Art. I do not believe that we can blame the press for focusing on Lieutenant Flinn and the charge of adultery while leaving the man innocent under the UCMJ, which is the system of law she is subject to. Adultery is defined and is a punishable crime. The man in question, although married to an enlisted woman, is a civilian, so he is subject to civilian law. And I don't know if adultery is a crime under North Dakota law. I know it is in some states.” Well, look, I don't blame the press for focusing on Lieutenant Flinn because that is, in fact, the story. The story, but there is apparently now more to the story, and the focus is clearly remaining on her. And perhaps it should not. Perhaps we should know the whole story. I don't know. I have I have such mixed feelings about it because now I'm beginning to get signs and signals that she lied. And if she lied to investigators once they opened this investigation, then that is a problem that is perhaps even deeper than the adultery business. Do you follow me? Even deeper. It really is. If she lied to investigators, then they may have reason to proceed with a court martial. In my opinion, in its original context, I thought she was getting persecuted mainly because, frankly, she is a woman. East of the Rockies, you're on the air. Hi.
 
-[02:06:42] Caller 15 (John):  
+[02:08:33] Caller 16 (John):  
 Hi, Art. This is John. I'm calling from Racine.
 
-[02:06:44] Art Bell:  
+[02:08:35] Art Bell:  
 Hi, John.
 
-[02:06:45] Caller 15 (John):  
+[02:08:36] Caller 16 (John):  
 Hi. I'm calling about the Lieutenant Flinn.
 
-[02:06:47] Art Bell:  
+[02:08:38] Art Bell:  
 Yes, sir.
 
-[02:06:48] Caller 15 (John):  
+[02:08:39] Caller 16 (John):  
 Thing. I just think that she's totally getting screwed over with the whole thing here.
 
-[02:06:54] Art Bell:  
+[02:08:45] Art Bell:  
 Yeah.
 
-[02:06:55] Caller 15 (John):  
+[02:08:46] Caller 16 (John):  
 I you know.
 
-[02:06:56] Art Bell:  
+[02:08:47] Art Bell:  
 Well, the only caveat that I put in that is that if she consistently lied to investigators, then she's got a problem that goes beyond adultery. If it was just adultery, and you remember when she originally said, you know, “I was lied to. Yeah, sure, I was with the guy, but he he said he was separated,” blah blah blah, and that was the truth, then sure. Then she ought to be treated like one of the guys, and I know damn well how the guys are treated because I am one, and I was in the Air Force, and I was even kind of in that situation-not quite that, but you know, one like it.
 
-[02:07:36] Caller 15 (John):  
+[02:09:27] Caller 16 (John):  
 Right. I was in the Navy for six years, and I've seen the same thing.
 
-[02:07:39] Art Bell:  
+[02:09:30] Art Bell:  
 Yeah. So it gets handled, right?
 
-[02:07:41] Caller 15 (John):  
+[02:09:32] Caller 16 (John):  
 Right.
 
-[02:07:41] Art Bell:  
+[02:09:32] Art Bell:  
 Well, so if it was just adultery, I understand, and I would be screeching in her behalf. But it, you know, there's more showing up now.
 
-[02:07:48] Caller 15 (John):  
+[02:09:39] Caller 16 (John):  
 Well, even if she lied about the affair, I mean, that's still they're charging her for adultery. They're not charging her for lying.
 
-[02:07:56] Art Bell:  
+[02:09:47] Art Bell:  
 Well,
 
-[02:07:57] Caller 15 (John):  
+[02:09:48] Caller 16 (John):  
 otherwise they could charge her for, you know, lying to an officer.
 
-[02:08:01] Art Bell:  
+[02:09:52] Art Bell:  
 Ah, well, but from what I'm hearing, they may be able to do that.
 
-[02:08:07] Caller 15 (John):  
+[02:09:58] Caller 16 (John):  
 Right. Well, what if they take what if they take her? let her resign? Then will they still charge her, or they're still going to go through the court martial? Or you think?
 
-[02:08:19] Art Bell:  
+[02:10:10] Art Bell:  
 Well, I don't know whether they're going to compound the charges if they go after her only on the adultery charge. Conduct unbecoming, perhaps. Then I probably would agree with you, but you know, it's sounding to me like there's more to the story, so I'm not really so sure of my original opinion.
 
-[02:08:43] Caller 15 (John):  
+[02:10:34] Caller 16 (John):  
 Right, and did you know in the USA Today there was also a second female officer that's facing charges in the Air Force who was a classmate of Lieutenant Flinn?
 
-[02:08:52] Art Bell:  
+[02:10:43] Art Bell:  
 Really?
 
-[02:08:53] Caller 15 (John):  
+[02:10:44] Caller 16 (John):  
 Yes, it was out by the Associated Press.
 
-[02:08:58] Art Bell:  
+[02:10:49] Art Bell:  
 What are the charges?
 
-[02:09:00] Caller 15 (John):  
+[02:10:51] Caller 16 (John):  
 She's got five charges against her. Hers was absent without leave, willfully disobeying a superior officer.
 
-[02:09:07] Art Bell:  
+[02:10:58] Art Bell:  
 Those are serious charges.
 
-[02:09:09] Caller 15 (John):  
+[02:11:00] Caller 16 (John):  
 Willful dereliction of duty.
 
-[02:09:11] Art Bell:  
+[02:11:02] Art Bell:  
 Oh, that's real serious.
 
-[02:09:12] Caller 15 (John):  
+[02:11:03] Caller 16 (John):  
 Making false official statements.
 
-[02:09:14] Art Bell:  
+[02:11:05] Art Bell:  
 Yeah.
 
-[02:09:14] Caller 15 (John):  
+[02:11:05] Caller 16 (John):  
 And conduct unbecoming an officer.
 
-[02:09:16] Art Bell:  
+[02:11:07] Art Bell:  
 Oh, that'll that'll get you bad conduct.
 
-[02:09:19] Caller 15 (John):  
+[02:11:10] Caller 16 (John):  
 And she also says that she has a child from a lieutenant. Actually, it's a major, major in the in the Air Force, who has her baby, and she's not being charged with adultery.
 
-[02:09:34] Art Bell:  
+[02:11:25] Art Bell:  
 I appreciate the call, sir. Thank you. Well, there you're talking about an officer and an officer, but those other charges that you detailed are very serious, and that'll probably, well, you know, something like that could earn you time in Leavenworth or something, you know, if if you were convicted. I don't know. I have had reservations about women in the military, bearing in mind my own mom was. I've had reservations about women in the active military, and how hypocritical I'm sure you would say, in view of the fact that my own mom was a Marine. But I do have reservations. I knew this was coming. I talked about this two years ago, three years ago. West of the Rockies, you're on the air. Good morning.
 
-[02:10:29] Caller 16 (Greg):  
+[02:12:20] Caller 17 (Greg):  
 Hey, Art, this is Greg in San Mateo, California.
 
-[02:10:31] Art Bell:  
+[02:12:22] Art Bell:  
 Hi there.
 
-[02:10:33] Caller 16 (Greg):  
+[02:12:24] Caller 17 (Greg):  
 Hey, right before I got out of the Air Force, they had mentioned something about officers being able to fraternize with enlisted as long as they were not in your chain of command.
 
-[02:10:48] Art Bell:  
+[02:12:39] Art Bell:  
 I think I've heard that too. That that the fraternization business pertained only to the direct chain of command. I'm not really sure.
 
-[02:10:59] Caller 16 (Greg):  
+[02:12:50] Caller 17 (Greg):  
 Yeah, that's the last I heard. One other thing I was going to mention was women in the Air Force always had kind of a preferential treatment. Got promoted quicker than men usually.
 
-[02:11:12] Art Bell:  
+[02:13:03] Art Bell:  
 Yeah.
 
-[02:11:13] Caller 16 (Greg):  
+[02:13:04] Caller 17 (Greg):  
 And they also
 
-[02:11:16] Art Bell:  
+[02:13:07] Art Bell:  
 except except in certain MOSs like Kelly Flinn's, for example, there are not a lot of B fifty two pilots that have been promoted over men women.
 
-[02:11:29] Caller 16 (Greg):  
+[02:13:20] Caller 17 (Greg):  
 True, but you know also not only did they get promoted a lot faster, they also got taken down a lot faster.
 
-[02:11:36] Art Bell:  
+[02:13:27] Art Bell:  
 Yeah.
 
-[02:11:36] Caller 16 (Greg):  
+[02:13:27] Caller 17 (Greg):  
 They were more in the spotlight.
 
-[02:11:39] Art Bell:  
+[02:13:30] Art Bell:  
 Well, that's a point worth pondering. If you were in charge of determining how to proceed with the Flinn case in the Air Force now, what would you do, knowing what you knew?
 
-[02:11:52] Caller 16 (Greg):  
+[02:13:43] Caller 17 (Greg):  
 Let her go and be done with it.
 
-[02:11:54] Art Bell:  
+[02:13:45] Art Bell:  
 Yeah. Yeah, I appreciate the call, sir. Thank you. Let her go and be done with it. In other words, let her have an honorable discharge and let her go, and maybe she can work for one of the airlines or something like that. These things, and this is what the Air Force is going to look at, and the other services are going to continue to manifest themselves as long as we have a great mixture of men and women in the armed services, because people are people, civilian life or military, and maybe even a little more so with military, particularly with pilots. Pilots are a different breed, altogether a different breed. Remember the brouhaha in Las Vegas? I mean, these guys have enough adrenaline and male hormones pumping in their bodies to sink a ship, and I would expect, to some degree, the same is true of women who are in that kind of a career field. Pilots, they're a different breed. So I don't know. I don't have any absolute pronouncements on this case. If there wasn't more to it than just adultery, and there does appear to be more to it now, if, for example, she has told a series of lies to the investigators, then there's a there's a problem that goes beyond adultery. First-time caller line, you're on the air. Hi. Hi. Hello.
 
-[02:13:36] Caller 17:  
+[02:15:27] Caller 19:  
 Hello, Art.
 
-[02:13:37] Art Bell:  
+[02:15:28] Art Bell:  
 That's me.
 
-[02:13:38] Caller 17:  
+[02:15:29] Caller 19:  
 Yes, I just want to say something about the heroin chic thing.
 
-[02:13:42] Art Bell:  
+[02:15:33] Art Bell:  
 Yes.
 
-[02:13:42] Caller 17:  
+[02:15:33] Caller 19:  
 Okay, what the deal is with that?
 
-[02:13:45] Art Bell:  
+[02:15:36] Art Bell:  
 The heroin chicks.
 
-[02:13:47] Caller 17:  
+[02:15:38] Caller 19:  
 Yeah, the heroin
 
-[02:13:48] Art Bell:  
+[02:15:39] Art Bell:  
 chicks.
 
-[02:13:49] Caller 17:  
+[02:15:40] Caller 19:  
 Well, it's guys too.
 
-[02:13:51] Art Bell:  
+[02:15:42] Art Bell:  
 Yeah, I know.
 
-[02:13:52] Caller 17:  
+[02:15:43] Caller 19:  
 The photographers would take the models and dress them up in the clothing, and they would make them up, you know, with smudges under their eyes and that mussed up hair, set them on the floor, lean them against the wall, so they look like they're stoned out.
 
-[02:14:08] Art Bell:  
+[02:15:59] Art Bell:  
 Does that strike you as an attractive way to sell a product?
 
-[02:14:13] Caller 17:  
+[02:16:04] Caller 19:  
 No,
 
-[02:14:14] Art Bell:  
+[02:16:05] Art Bell:  
 doesn't me either. How many people do you think are attracted by the vision you just described? You know, sort of the stoned out junkie laying on the floor and whatever.
 
-[02:14:26] Caller 17:  
+[02:16:17] Caller 19:  
 Well, the thing is, young people, I think, are. I know when I was young.
 
-[02:14:31] Art Bell:  
+[02:16:22] Art Bell:  
 I find I find that unimaginable. I mean,
 
-[02:14:34] Caller 17:  
+[02:16:25] Caller 19:  
 but it's the problem is that's what that's what it is, man. And it led me down a bad road because I thought that kind of stuff was cool, and man, I became an addict because I thought that kind of stuff was cool. And I have dealt with that for years because I thought that kind of thing was
 
-[02:14:57] Art Bell:  
+[02:16:48] Art Bell:  
 cool,
 
-[02:14:58] Caller 17:  
+[02:16:49] Caller 19:  
 but
 
-[02:14:59] Art Bell:  
+[02:16:50] Art Bell:  
 How, how old are you now?
 
-[02:15:01] Caller 17:  
+[02:16:52] Caller 19:  
 I'm forty-one.
 
-[02:15:02] Art Bell:  
+[02:16:53] Art Bell:  
 Forty-one.
 
-[02:15:03] Caller 17:  
+[02:16:54] Caller 19:  
 Mm-hmm.
 
-[02:15:03] Art Bell:  
+[02:16:54] Art Bell:  
 Um, yeah, but you're old enough that when you were younger, it wasn't cool. I mean, heroin, my God. When I was a child, a little older than you are, when I was a child, heroin, was about the worst thing anybody could imagine. Being a heroin addict—
 
-[02:15:22] Caller 17:  
+[02:17:13] Caller 19:  
 Yeah.
 
-[02:15:22] Art Bell:  
+[02:17:13] Art Bell:  
 It was, it was the bottom of the line all the way around.
 
-[02:15:25] Caller 17:  
+[02:17:16] Caller 19:  
 Yeah.
 
-[02:15:25] Art Bell:  
+[02:17:16] Art Bell:  
 nothing chic about it. So I'm sorry that occurred to you, but I just and I guess maybe maybe I'm showing my age. I don't know. I can't imagine that that sells. How does somebody with tracks up their arm, emaciated, sitting down in a corner, droopy eyes, at the edge of death, literally, depending on the next dosage level, how does that appeal in terms of selling clothing? I, I, I just I don't buy it. Wild card line, you're on the air. Hi.
 
-[02:16:16] Caller 19 (Ellen):  
+[02:18:07] Caller 20 (Ellen):  
 Hi. I'm calling from Birmingham. My name is Ellen.
 
-[02:16:19] Art Bell:  
+[02:18:10] Art Bell:  
 Hi, Ellen.
 
-[02:16:21] Caller 19 (Ellen):  
+[02:18:12] Caller 20 (Ellen):  
 And I was going to tell you I was watching headline news earlier today.
 
-[02:16:25] Art Bell:  
+[02:18:16] Art Bell:  
 Right.
 
-[02:16:25] Caller 19 (Ellen):  
+[02:18:16] Caller 20 (Ellen):  
 Actually, earlier tonight, and they showed a clip on the Arizona sightings, and it was a short clip. But they said that the government said it was a weather balloon.
 
-[02:16:36] Art Bell:  
+[02:18:27] Art Bell:  
 So,
 
-[02:16:37] Caller 19 (Ellen):  
+[02:18:28] Caller 20 (Ellen):  
 right?
 
-[02:16:38] Art Bell:  
+[02:18:29] Art Bell:  
 No, no, no, no. This is you've got them mixed up. There is another incident that began in or near Albuquerque, and the balloon has been seen widely. That's in the last day or two. The incident that the city councilwoman was talking about was in March.
 
-[02:16:58] Caller 19 (Ellen):  
+[02:18:49] Caller 20 (Ellen):  
 Okay, because I clued in late. So
 
-[02:17:00] Art Bell:  
+[02:18:51] Art Bell:  
 yeah, yeah.
 
-[02:17:01] Caller 19 (Ellen):  
+[02:18:52] Caller 20 (Ellen):  
 Okay, but I was going to say they were just they warned people because on they said it would be occurring again this weekend. So
 
-[02:17:08] Art Bell:  
+[02:18:59] Art Bell:  
 Exactly right.
 
-[02:17:09] Caller 19 (Ellen):  
+[02:19:00] Caller 20 (Ellen):  
 Keep people from being alarmed.
 
-[02:17:09] Art Bell:  
+[02:19:00] Art Bell:  
 Exactly right. There, there is a weather balloon. Thank you. Which could be a cover story for we're going to fly this sucker again. You know, and I know that sounds a little paranoid, but when you get a completely insufficient explanation for one story, I think that basically government officials should not be surprised when the American public does not believe them with regard to story number two or number ten. To eventually doubt after being lied to many times, or dismissed, or worse yet, made mockery of when you ask legitimate questions, causes a person to eventually appear that way, a little paranoid. East of the Rockies, you're on the air. Good morning.
 
-[02:18:01] Caller 20 (Mike):  
+[02:19:52] Caller 21 (Mike):  
 Good morning.
 
-[02:18:02] Art Bell:  
+[02:19:53] Art Bell:  
 Yes, sir. Where are you?
 
-[02:18:03] Caller 20 (Mike):  
+[02:19:54] Caller 21 (Mike):  
 This is Mike from Minneapolis.
 
-[02:18:05] Art Bell:  
+[02:19:56] Art Bell:  
 Hi, hi, Mike.
 
-[02:18:05] Caller 20 (Mike):  
+[02:19:56] Caller 21 (Mike):  
 I wanted to. This is a topic that I listened to the guy from Australia a couple days ago, Mr. Deyo.
 
-[02:18:11] Art Bell:  
+[02:20:02] Art Bell:  
 Stan Deyo, yes.
 
-[02:18:13] Caller 20 (Mike):  
+[02:20:04] Caller 21 (Mike):  
 And I was just noticing that, and within one month, the province of Hong Kong will be turned over to the communist Chinese.
 
-[02:18:20] Art Bell:  
+[02:20:11] Art Bell:  
 In July.
 
-[02:18:21] Caller 20 (Mike):  
+[02:20:12] Caller 21 (Mike):  
 Yeah. Now, the last time a British colony was turned over to the Chinese was was Shanghai.
 
-[02:18:27] Art Bell:  
+[02:20:18] Art Bell:  
 Yes.
 
-[02:18:28] Caller 20 (Mike):  
+[02:20:19] Caller 21 (Mike):  
 In 1949, which they completely liquidated. Now, with the Japanese banks and the British banks' investments in Hong Kong.
 
-[02:18:39] Art Bell:  
+[02:20:30] Art Bell:  
 Yes.
 
-[02:18:39] Caller 20 (Mike):  
+[02:20:30] Caller 21 (Mike):  
 Should Hong Kong become liquidated at this point in time, as fragile as the world economy is, we'd lose maybe twenty trillion dollars in value.
 
-[02:18:50] Art Bell:  
+[02:20:41] Art Bell:  
 Well, we would be hurt. The Japanese might be hurt. The world economy, to some degree, might be hurt. The Chinese economy would be decimated. So I think what they're going to do is probably bring it on very slowly. Trying to keep the economic end of it viable, because frankly, sir, they need the money.
 
-[02:19:12] Caller 20 (Mike):  
+[02:21:03] Caller 21 (Mike):  
 If you look at what Chinese or the Chinese government have done in the past, they might be looking at that port as more of a military port rather than as a commerce port.
 
-[02:19:20] Art Bell:  
+[02:21:11] Art Bell:  
 Well, it is certainly true, but it's not the only port the Chinese have. Thank you very much for the call, and we'll comment more on this after the break.
 
-[02:20:24] Art Bell:  
+[02:22:15] Art Bell:  
 certainly is, and I want to be very careful that the public is not fooled. There is a CNN story now running about an identified flying object. In other words, it is a balloon, folks, or at least that's what they're saying. Released from Albuquerque, seen widely in the Albuquerque area now. I think in the Arizona area as well. What we covered earlier with the council lady from Phoenix has nothing to do with that balloon. This was an occurrence in March, totally separate. Do not confuse the issues, the incidents. Back to the lines we go. East of the Rockies, you're on the air. Good morning.
 
-[02:21:08] Caller 21:  
+[02:22:59] Caller 23:  
 Good morning, sir. How are you today?
 
-[02:21:10] Art Bell:  
+[02:23:01] Art Bell:  
 Quite well, thank you.
 
-[02:21:11] Caller 21:  
+[02:23:02] Caller 23:  
 Well, I'm glad to talk to you. I don't I didn't hear anybody mention that I gave you the winner on that last horse race there.
 
-[02:21:18] Art Bell:  
+[02:23:09] Art Bell:  
 Oh, that's you. Oh, you sure did.
 
-[02:21:20] Caller 21:  
+[02:23:11] Caller 23:  
 That's me. Matter of fact, I picked the exacta.
 
-[02:21:25] Art Bell:  
+[02:23:16] Art Bell:  
 You know, I'm beginning to get a lot of email messages about you.
 
-[02:21:29] Caller 21:  
+[02:23:20] Caller 23:  
 Oh yeah, what are they saying?
 
-[02:21:31] Art Bell:  
+[02:23:22] Art Bell:  
 They say a lot of things about you, sir. Some people think that you're a psychic. Some people think that that you've got an inside track. Some people think that we should employ you.
 
-[02:21:50] Caller 21:  
+[02:23:41] Caller 23:  
 Well, hey, I'm not cheap. You got—you got deep pockets. Did you, did you bet that C-note like you said you were gonna?
 
-[02:22:00] Art Bell:  
+[02:23:51] Art Bell:  
 No.
 
-[02:22:00] Caller 21:  
+[02:23:51] Caller 23:  
 Nope.
 
-[02:22:01] Art Bell:  
+[02:23:52] Art Bell:  
 Nope.
 
-[02:22:02] Caller 21:  
+[02:23:53] Caller 23:  
 Didn't think so. Well, that's right. I'm getting WebTV thanks to Silver Charm.
 
-[02:22:07] Art Bell:  
+[02:23:58] Art Bell:  
 Are you now?
 
-[02:22:09] Caller 21:  
+[02:24:00] Caller 23:  
 Yes, I—like I said, I picked the—
 
-[02:22:10] Art Bell:  
+[02:24:01] Art Bell:  
 Let me tell you a little secret. We are soon going to be advertising WebTV.
 
-[02:22:15] Caller 21:  
+[02:24:06] Caller 23:  
 All right. Maybe I'll wait and get it through you guys.
 
-[02:22:18] Art Bell:  
+[02:24:09] Art Bell:  
 Well, why don't you wait and hear the deal? Because it's going to be a good one.
 
-[02:22:21] Caller 21:  
+[02:24:12] Caller 23:  
 Okay. Also, I wanted to bring up the fact. I think you might have got a little gun shy last week with that Rosenthal guy, because you were planning last week to have another telephone call to the aliens.
 
-[02:22:36] Art Bell:  
+[02:24:27] Art Bell:  
 If you. Oh no no no! I'm not gun shy at all. Hell no.
 
-[02:22:40] Caller 21:  
+[02:24:31] Caller 23:  
 Well, you didn't do it. You said you were going to do it. No,
 
-[02:22:41] Art Bell:  
+[02:24:32] Art Bell:  
 I know. I said that, and I. I said I put it off, and it has nothing to do with Rosenthal. I could give a damn less about Rosenthal. I'll do what I want when I want. Rosenthal had nothing to do with it. However, the need to take up airtime on the Rosenthal matter loaded me up with you'll recall Richard C. Hoagland and a lot of other things that were going on. So I just didn't get around to it, but I will.
 
-[02:23:07] Caller 21:  
+[02:24:58] Caller 23:  
 Well, let me give you the Belmont, then.
 
-[02:23:10] Art Bell:  
+[02:25:01] Art Bell:  
 You're going to give us the Belmont. And
 
-[02:23:11] Caller 21:  
+[02:25:02] Caller 23:  
 you're going to bet on this one now, right?
 
-[02:23:12] Art Bell:  
+[02:25:03] Art Bell:  
 What kind of odds are we talking about here?
 
-[02:23:14] Caller 21:  
+[02:25:05] Caller 23:  
 I don't know, but you're going to take you're going to take Silver Charm again.
 
-[02:23:17] Art Bell:  
+[02:25:08] Art Bell:  
 You're going to win in the Belmont.
 
-[02:23:19] Caller 21:  
+[02:25:10] Caller 23:  
 Did you see that race?
 
-[02:23:20] Art Bell:  
+[02:25:11] Art Bell:  
 Ah, no, I didn't.
 
-[02:23:21] Caller 21:  
+[02:25:12] Caller 23:  
 Oh, that that horse has got a heart of gold.
 
-[02:23:24] Art Bell:  
+[02:25:15] Art Bell:  
 Really?
 
-[02:23:24] Caller 21:  
+[02:25:15] Caller 23:  
 He's got. He does not like to lose.
 
-[02:23:26] Art Bell:  
+[02:25:17] Art Bell:  
 Ah, when is the Belmont?
 
-[02:23:28] Caller 21:  
+[02:25:19] Caller 23:  
 I think it's next Saturday.
 
-[02:23:29] Art Bell:  
+[02:25:20] Art Bell:  
 Next Saturday, Silver Charm, huh? By now, the odds are pretty pretty slim, I imagine.
 
-[02:23:35] Caller 21:  
+[02:25:26] Caller 23:  
 Well, right, but like I like I did last time, I picked the first three horses and I got them right in order, and I won.
 
-[02:23:40] Art Bell:  
+[02:25:31] Art Bell:  
 Yeah, I know.
 
-[02:23:41] Caller 21:  
+[02:25:32] Caller 23:  
 Well, it was like a twenty-dollar bet, you know.
 
-[02:23:43] Art Bell:  
+[02:25:34] Art Bell:  
 I know. We are all starting to wonder about you, sir.
 
-[02:23:46] Caller 21:  
+[02:25:37] Caller 23:  
 Well, you should be wondering about me.
 
-[02:23:49] Art Bell:  
+[02:25:40] Art Bell:  
 I am, I am.
 
-[02:23:49] Caller 21:  
+[02:25:40] Caller 23:  
 I am listening to you every night, and I know what goes on over there.
 
-[02:24:02] Art Bell:  
+[02:25:53] Art Bell:  
 Not only no, but hell no. I'm not like that. Haven't you all learned that about me yet? I did say that we were going to try a second experiment to try and call down UFOs. Almost everybody you talk to on the subject is inclined to believe that they communicate telepathically, and if that is the case, if that is the case, there is very good reason to imagine that a mass telepathic attempt to contact them and have them show themselves would be successful. In fact, within two weeks of the last attempt, it was in Phoenix. So yeah, we're going to try it again. Of course, we're going to try it again. Am I scared away from that because of Rosenthal? Hell no. Hell no. Rosenthal, the the editorial Associated Press writer Benson, the cartoonist. Do you really believe these people scare me? No. Do you really think I could do my job if I had to adjust what I do based on what the people in the press or even my colleagues in talk radio said? Again, not only no, but hell no. I will continue to do exactly what I do, which is spontaneous, and you know sometimes. When I say I'm going to do something, and we get very crowded, I don't do it, but I'll get to it. Don't you worry; it's not a dead issue. We're going to be back on that one soon.
 
-[02:25:41] Art Bell:  
+[02:27:32] Art Bell:  
 West of the Rockies, you're on the air. Hi.
 
-[02:25:44] Caller 23 (Patrick):  
-Hi, this is Patrick in Boise, Idaho, listening on KIDO.
+[02:27:34] Caller 24:  
+Good morning, Art. This is Maribyrnong, California.
 
-[02:25:45] Art Bell:  
-Hi, Patrick.
-
-[02:25:46] Caller 23 (Patrick):  
-All right, I had two things. first one's really quick. I just want to vouch for you. I've listened to the show for quite a while now, and you do always answer your own phones.
-
-[02:25:55] Art Bell:  
-Oh yeah, I do.
-
-[02:25:57] Caller 23 (Patrick):  
-Even on nights when you're screening calls.
-
-[02:25:59] Art Bell:  
-That's right. I screen when I have a guest so that I know it's relevant. But on when it's open lines, I don't even screen.
-
-[02:26:06] Caller 23 (Patrick):  
-Yeah, I know that. And second of all, about the first two hours last night. I'm an avid horror and science fiction film buff, and just this is another thing that leads me to believe that we're just one step closer to Tuesday being a Soylent Green day. You know.
-
-[02:26:19] Art Bell:  
-Yeah. that was a hard program. That was a hard program. It was a hard program to even decide to do. and I, I, I just. I hope a lot of people ordered it and pass it around. Something's got to be done about that.
-
-[02:26:37] Caller 23 (Patrick):  
-Yeah, and just out of curiosity, you're familiar with that, right? Soylent Green.
-
-[02:26:41] Art Bell:  
-Oh, of course.
-
-[02:26:42] Caller 23 (Patrick):  
-And do you think the way things are going currently that we would ever reach that point? Do you think it's possible?
-
-[02:26:50] Art Bell:  
-If food production on Earth, because of climatic change or ozone UV radiation increase or whatever other reason one can imagine, would suddenly be reduced, I think a lot of horrible things would happen that are better not contemplated.
-
-[02:27:09] Caller 23 (Patrick):  
-Yeah, that's true. I always consider that probably the most horrifying film I've ever seen because it's so possible.
-
-[02:27:16] Art Bell:  
-Yeah, a lot of things are possible, and I used to think that. I guess I used to be very naive, and I'm over that pretty much now. Yeah.
-
-[02:27:26] Caller 23 (Patrick):  
-All right. Thanks a lot.
-
-[02:27:27] Art Bell:  
-Thank you very much for the call. Take care. East of the Rockies, you're on the air. Hi.
-
-[02:27:32] Caller 24 (Don):  
-Hello, Art.
-
-[02:27:33] Art Bell:  
+[02:27:38] Art Bell:  
 Yes, sir.
 
-[02:27:33] Caller 24 (Don):  
+[02:27:39] Caller 24:  
+Um, I don't know how much you are discussing First Lieutenant Kelly Flinn case or not.
+
+[02:27:44] Art Bell:  
+Quite a bit this morning, actually.
+
+[02:27:46] Caller 24:  
+Okay, are you fully aware of all— all the charges?
+
+[02:27:49] Art Bell:  
+Well, I know the main one, the one in the press is adultery, of course.
+
+[02:27:53] Caller 24:  
+Yeah, well.
+
+[02:27:54] Art Bell:  
+There's some indication she lied to investigators. That that would bring a charge, or could bring a charge.
+
+[02:28:00] Caller 24:  
+Yeah, I'm just getting a little bit tired here of all the media coverage that she's ending up getting, and how they're managing through her attorney to go ahead and get all the free publicity for the upcoming book and movie to be made. But more importantly, I think everybody's missing a number of issues. Number one, we have we have military justice versus civilian justice.
+
+[02:28:23] Art Bell:  
+We also have disobeying an order. That's a you know you cannot disobey a direct order.
+
+[02:28:27] Caller 24:  
+And well, what's very interesting about this is that prior to this one, she had she had another affair with an enlisted male.
+
+[02:28:36] Art Bell:  
+Okay, Well, I don't know about that one.
+
+[02:28:38] Caller 24:  
+Prior to this, and then she went ahead and had this adultery case where she's carrying on with the husband of an enlisted officer that's working at her base.
+
+[02:28:52] Art Bell:  
+An enlisted airman, you mean? Not officer.
+
+[02:28:56] Caller 24:  
+Yes, correct. And then they counseled, they counseled her, and advised her, and then ordered her to go ahead and stop this adultery.
+
+[02:29:09] Art Bell:  
+Well, actually, they ordered her not to come within a hundred, hundred feet or yards or something of the guy.
+
+[02:29:16] Caller 24:  
+Right. But
+
+[02:29:17] Art Bell:  
+you know, there there was a problem.
+
+[02:29:18] Caller 24:  
+And she goes ahead and picks him up and drives him over to her house.
+
+[02:29:20] Art Bell:  
+Well, there was. Well, wait a minute. Now there was a problem. I understand at the time he was living in her house, so she, on 60 Minutes anyway, said, "I thought about this. I love the guy." You know, I'm willing to believe that much. "And I, I, I was unwilling to let it end that way. You know, send somebody over and tell him to get out." She said, "I had to go and face the guy and tell him he had to leave."
+
+[02:29:43] Caller 24:  
+Okay. Well, from a point of military, from a military point of view, let's put it this way: you're giving somebody an order and they disobey it. On top of it, they go ahead and lie. And this person, person in command of nuclear weapons.
+
+[02:29:58] Art Bell:  
+That's not totally accurate. she could not arm and release nuclear weapons on her own. She flies an airplane that carries nuclear weapons, sir.
+
+[02:30:08] Caller 24:  
+Right.
+
+[02:30:08] Art Bell:  
+For those weapons to be activated requires a code, requires concurrence of another officer. It requires a lot of things beyond her saying, " Let's just go bomb a city somewhere." She can't do that on her own.
+
+[02:30:21] Caller 24:  
+Well, in the event, another issue.
+
+[02:30:22] Art Bell:  
+That that that that doesn't lessen the tremendous responsibility she has. It it is tremendous. There's no question about it.
+
+[02:30:30] Caller 24:  
+Right, but taking this one step further, then let's say that she does end up going and getting off on an honorable discharge at taxpayer expense.
+
+[02:30:39] Art Bell:  
+Yeah.
+
+[02:30:40] Caller 24:  
+What do you do with the other 67 people just last year that were also court-martialed for the same offenses? Some of which were women.
+
+[02:30:48] Art Bell:  
+In most cases, adultery was pursued as a charge along with other significant charges. In other words, it's pretty rare, frankly, that adultery, ah, is the sole charge pursued. Usually, there's an aggravating, serious circumstance to cause them to, you know, go after somebody like that. And frankly, I was in the Air Force, and there's a hell of a lot of adultery that goes on.
+
+[02:31:18] Caller 24:  
+Well, more so now when you go ahead and have a million and a half people, and I don't know how many of what the ratio is of women to male.
+
+[02:31:23] Art Bell:  
+Yeah, that that that that that does not does not condone adultery, but I'm telling you, there's a lot of it going on. So, if there's not more to it, and here there does seem like there is more to it.
+
+[02:31:34] Caller 24:  
+Well, my my my point basically is that we're talking about somebody goes ahead and lies and disobeys orders. That's in the military.
+
+[02:31:42] Art Bell:  
+That's a very separate problem, and you're absolutely correct, my friend. Thank you. By the way, I want to get some calls from Sacramento. We'll be right back.
+
+[02:33:39] Art Bell:  
+I'll tell you, I really like this song. I really like this song, but I guess you can tell, huh? West of the Rockies, you are on the air. Hello.
+
+[02:33:49] Caller 25 (Kathy):  
+Good morning, Lone Wolf.
+
+[02:33:51] Art Bell:  
+How you doing?
+
+[02:33:52] Caller 25 (Kathy):  
+Good morning. This is Kathy in Boise. Hi, Art.
+
+[02:33:55] Art Bell:  
+Hi.
+
+[02:33:56] Caller 25 (Kathy):  
+I missed your show last night. The first couple hours, I have a question and a couple comments. Can you tell me who your guest was and and you know where does she come from? Where does she get her information?
+
+[02:34:07] Art Bell:  
+She well, she's in Eastern Canada, and she acquired her own information through investigation. And I take it you know generally what the subject was.
+
+[02:34:21] Caller 25 (Kathy):  
+I caught an article a few days ago in a weekly paper here about you know cannibalism, and so I thought maybe that's what you basically were talking about.
+
+[02:34:30] Art Bell:  
+It was called her book is called Food Pets Die For. Rendering. Rendering, and basically it it suggests that that pets are used as pet food.
+
+[02:34:48] Caller 25 (Kathy):  
+Yeah.
+
+[02:34:49] Art Bell:  
+It doesn't suggest it. It charges it, and I think proves it. And so that's what it was about.
+
+[02:34:55] Caller 25 (Kathy):  
+You know, I don't have a pet, but if I did, I'd do the same thing I did with my son. I'd make my own baby food for that pet.
+
+[02:35:01] Art Bell:  
+Oh, would you?
+
+[02:35:02] Caller 25 (Kathy):  
+Because I don't.
+
+[02:35:02] Art Bell:  
+Yeah,
+
+[02:35:03] Caller 25 (Kathy):  
+You don't trust. You know, there's very little to trust in these days. Anyway, enough of that. I have a request. I know you're gonna call the aliens soon. Do you think maybe you can open up your alien talk line before and see what the aliens want to hear?
+
+[02:36:02] Art Bell:  
+It's been a while, hasn't it?
+
+[02:36:05] Caller 25 (Kathy):  
+It is. It's a lot of fun. I love your show, Art.
+
+[02:36:08] Art Bell:  
+Thank you. Thanks. Take care. Yeah, sure. We're going to do that again soon too. I do that every now and then. I open up lines. Oh, oh, oh, oh, oh! That reminds me. You know what? Somebody sent me a fax a little while ago who said and said that Sacramento Television ran a piece about me. Now, indeed, two very nice gentlemen from Sacramento Television were here about a week ago, and were in studio, and they interviewed me. They took a lot of video of me doing the program, and they interviewed my wife, and I have no idea, no idea what my wife said. And I got a fax earlier tonight saying, you know, I saw you and your wife on Sacramento TV tonight, Art, and really enjoyed it. But I, I, I had no warning the piece was going to run when it did, and I don't know what it was. So would would you please for a moment cooperate with me and try and let me get a call from Sacramento on one of two lines? I want to talk to somebody who saw the piece and can tell me about it. Would anybody in Sacramento be willing to do that? Let me open two separate lines. No, make it three for Sacramento, and everybody else, hold off for a minute. I would like to know exactly what they had on the air. I would really like to know. You know, it's funny. You do these things, and then you you hear they run, and you you don't know what they did. Would everybody else hold off for just a couple of minutes till I get a call from Sacramento and somebody can tell me exactly what it is they ran? If you happen to catch it in Sacramento, again toll free 1-800-618-8255. West of the Rockies. Oops, you would have been on the air. I see you dumped out when you realized you weren't in Sacramento. Wild card line, you're on the air. Hi.
+
+[02:38:36] Caller 26:  
+Hi. The only thing I know about the Sacramento thing is my sister took a teddy bear, she threw the thing at me, hit me in the head, and said, "You listen to this guy," and I said, "Yes, I've been telling you about him for over a year," and that's what she did, and I don't understand it. What's wrong with that? So I'm interested to know what ran myself.
+
+[02:38:56] Art Bell:  
+Well, then that makes that makes at least two of us, and you know the TV crew was here for some period of time, and
+
+[02:39:04] Caller 26:  
+What what did you say to make my sister throw a a teddy bear?
+
+[02:39:09] Art Bell:  
+Ah, just usual stuff. People throw stuff at me all the time, sir.
+
+[02:39:13] Caller 26:  
+But I listen to you, and I'm honored to listen to you.
+
+[02:39:15] Art Bell:  
+All right. Thank you very much. Take care. West of the Rockies, you are on the air. Good morning. Hello.
+
+[02:39:28] Caller 27 (J.C.):  
+Yes, I want to say that you should not be on television spreading your horrible corruption.
+
+[02:39:33] Art Bell:  
+Oh, well. Look, first of all, I know who you are, and you know that I know who you are. Turn your radio off.
+
+[02:39:39] Caller 27 (J.C.):  
+Oh, wait. All right, hold on.
+
+[02:39:41] Art Bell:  
+Even you, even you, have got to turn off your radio. Those are the those are the rules. And well,
+
+[02:39:47] Caller 27 (J.C.):  
+Quit bossing me around and let me get my word in edgewise.
+
+[02:39:50] Art Bell:  
+All right, let me hear what you can do, edgy wise.
+
+[02:39:54] Caller 27 (J.C.):  
+Well, first of all, I just want to say this whole thing about pet foods. It's so what? I mean, it's just meat, and if you're going to throw it in there in the stew, they're just dumb animals anyway. They, especially those evil, filthy cats, they would be cannibalizing humans if they could get their tiger paws on this. If you ever see what happens in the wild, especially with that berserker tiger that killed that trainer in front of all those people, you know that they're filthy, vicious, devil animals, and you-you, they're perfect for you and your show. But as far as I'm concerned, they-they could melt them all down, and I don't really care.
+
+[02:40:26] Art Bell:  
+Did you say evil, filthy cats?
+
+[02:40:29] Caller 27 (J.C.):  
+That's true. That's true.
+
+[02:40:31] Art Bell:  
+That's the most disgusting thing I've heard from you yet. I mean, this really tops it all.
+
+[02:40:36] Caller 27 (J.C.):  
+Well, of course they're your familiars. They're-they're used in witchcraft, and what they do is they go out and they enthrall people.
+
+[02:40:42] Art Bell:  
+Oh, so now you're saying that cats are evil? Is that right?
+
+[02:40:45] Caller 27 (J.C.):  
+Inherently, that's correct.
+
+[02:40:48] Unknown Speaker 2:  
+Hello.
+
+[02:40:48] Art Bell:  
+Meow.
+
+[02:40:50] Caller 27 (J.C.):  
+All right, now listen. And another thing is about this adultery-that horrible hussy slut going around defaming our military should be should not get out of this should not be able to wiggle out of this her little ways you know she should be tried the way a man is tried and punished like a man if she wants to play like a man if she can't take it then then she should she should be you know it's just another sign of how they're infiltrating and demoralizing our American military.
+
+[02:41:20] Art Bell:  
+Well, what do you say about a man who gets away with it?
+
+[02:41:23] Caller 27 (J.C.):  
+What's that?
+
+[02:41:25] Art Bell:  
+I said, what do you say about a man who gets away with it?
+
+[02:41:28] Caller 27 (J.C.):  
+Gets away with what?
+
+[02:41:29] Art Bell:  
+Gets away with adultery and the the good old boys club.
+
+[02:41:32] Caller 27 (J.C.):  
+This is burning hell. This is how this is how the whole New World Order. What this is all about is breaking down our military with with immoral, evil people.
+
+[02:41:41] Art Bell:  
+Not least, you're consistent there.
+
+[02:41:42] Caller 27 (J.C.):  
+Well, she she.
+
+[02:41:44] Art Bell:  
+I finally found something I can give you points for. But if you don't like cats, I don't know about you at all.
+
+[02:41:48] Caller 27 (J.C.):  
+Well, I don't like them. They're filthy animals. You know what? Whenever they come around my yard, I shoot my air gun at them, and I've hit a couple.
+
+[02:41:56] Art Bell:  
+You shoot cats?
+
+[02:41:58] Caller 27 (J.C.):  
+They go squawling out of there at a million miles an hour. It's the funniest thing I've ever seen in my life.
+
+[02:42:03] Art Bell:  
+Praise the Lord and pass the pellets, huh? Well,
+
+[02:42:05] Caller 27 (J.C.):  
+When they're the devil's when they're the devil's animals, it's okay to eviscerate and destroy them. The devil's animals. And in yours, you you you and your your guests have just been more subversive, and you're getting you're getting way you're getting crazier than I've even thought that you could be.
+
+[02:42:22] Art Bell:  
+You really do love me, don't you?
+
+[02:42:24] Caller 27 (J.C.):  
+Well, as far as all your deals of diseases being made up by the government and and and roosted upon the the population. That's just such that that's such idiotic. You you
+
+[02:42:36] Art Bell:  
+Embrace every word I say. You hang on every phrase, don't you?
+
+[02:42:41] Caller 27 (J.C.):  
+Take away our guns so they can send us in like just like it happened in Tiananmen Square, and they can roll over us with the tanks and just destroy us. And you're just helping facilitate that.
+
+[02:42:50] Art Bell:  
+Anybody who shoots cats with a pellet gun ought to have the gun taken away.
+
+[02:42:54] Caller 27 (J.C.):  
+No, you see, you're the one who's who's behind the the the defamation of our politicians by saying that they're corrupt and crooked and evil. How can you say that about them?
+
+[02:43:04] Art Bell:  
+They are. I know.
+
+[02:43:06] Caller 27 (J.C.):  
+Our government is a beautiful thing, and people like you and Tim McVeigh who want to tear down our government should just should just you should not be on the airways.
+
+[02:43:13] Art Bell:  
+Now you're putting me in the same class as Timothy McVeigh. J C. I'm curious. if I were to tell you to walk off a pier, would you do it?
+
+[02:43:17] Caller 27 (J.C.):  
+You have murdered before thirty-nine people out chasing a comet. I'd say that's a pretty high body count.
+
+[02:43:24] Art Bell:  
+I murdered them?
+
+[02:43:26] Caller 27 (J.C.):  
+That's right.
+
+[02:43:27] Art Bell:  
+I murdered those people?
+
+[02:43:28] Caller 27 (J.C.):  
+Yes, you did.
+
+[02:43:29] Art Bell:  
+Oh, really?
+
+[02:43:30] Caller 27 (J.C.):  
+Well, as far as I'm concerned, you might as well have been there and pulled the trigger on each one of them.
+
+[02:43:35] Art Bell:  
+Is that so, J.C.?
+
+[02:43:41] Caller 27 (J.C.):  
+I would not because I do not take commands from Satan.
+
+[02:43:45] Art Bell:  
+Uh huh. Walk off a pier, J C.
+
+[02:43:48] Caller 27 (J.C.):  
+I don't think so.
+
+[02:43:49] Art Bell:  
+Go on, take a long walk off a very short pier, J C.
+
+[02:43:53] Caller 27 (J.C.):  
+Your your your worship of Satan is so apparent here, using his voice.
+
+[02:43:57] Art Bell:  
+I love you, J C. Mom, Satan, and and I love your voice. I love everything.
+
+[02:44:05] Caller 27 (J.C.):  
+As far as I'm concerned, the city councilwoman should not be looking into UFOs. She should be trying to balance the budget instead of playing around with spaceships.
+
+[02:44:13] Art Bell:  
+You're cool.
+
+[02:44:14] Caller 27 (J.C.):  
+You know what? You've seen too much Star Trek.
+
+[02:44:16] Art Bell:  
+You're my kind of guy.
+
+[02:44:18] Caller 27 (J.C.):  
+You've seen way too much Star Trek, and you're probably smoking reefer, and you're just you're out of your mind with all this craziness, and you're just really going over the edge. Over the edge. You just can't seem to contain yourself anymore.
+
+[02:44:32] Art Bell:  
+Can't. I can't. I'm uncontained, JC. Well,
+
+[02:44:33] Caller 27 (J.C.):  
+I just want to know why you won't talk straight conversation with me.
+
+[02:44:37] Art Bell:  
+Because you don't do it.
+
+[02:44:38] Caller 27 (J.C.):  
+Yes, I do. I'm bringing forth the new revelation from the Lord, is anointed onto my forehead through my voice into the airways. I'm trying to save a nation, and you're just trying to tear it down.
+
+[02:44:50] Art Bell:  
+All right, JC, that's it for tonight. It was lovely hearing from you once again. Good night. That's JC. Oh, now there is a revelation. Speaking of revelations, he shoots cats with pellet guns. Praise the Lord and pass the pellets. East of the Rockies, you're on the air. Hello.
+
+[02:45:12] Caller 28 (Don):  
+Hello, Art.
+
+[02:45:13] Art Bell:  
+Yes, sir.
+
+[02:45:13] Caller 28 (Don):  
 This is Don in Nashville.
 
-[02:27:35] Art Bell:  
+[02:45:15] Art Bell:  
 Hi, Don.
 
-[02:27:36] Caller 24 (Don):  
+[02:45:16] Caller 28 (Don):  
 Enjoyed hearing you on the air Tuesday night with John Ziegler.
 
-[02:27:40] Art Bell:  
+[02:45:20] Art Bell:  
 That was fun.
 
-[02:27:41] Caller 24 (Don):  
+[02:45:21] Caller 28 (Don):  
 I think you held your own very well.
 
-[02:27:43] Art Bell:  
+[02:45:23] Art Bell:  
 I thought I thought John was going to try and get me because I, you know, I had that fax.
 
-[02:27:47] Caller 24 (Don):  
+[02:45:27] Caller 28 (Don):  
 Yes,
 
-[02:27:47] Art Bell:  
+[02:45:27] Art Bell:  
 but it was entirely reasonable and a lot of fun.
 
-[02:27:51] Caller 24 (Don):  
+[02:45:31] Caller 28 (Don):  
 Well, John's John's a pretty good guy, but he he he gets a little carried away sometimes in some of his shows. I was the one that called in and mentioned that article that appeared in the Nashville paper Sunday about talk radio.
 
-[02:28:05] Art Bell:  
+[02:45:45] Art Bell:  
 Oh, you know, I really, really wanted to get a copy of that.
 
-[02:28:08] Caller 24 (Don):  
+[02:45:48] Caller 28 (Don):  
 Well, I'll tell you what I'll do, Art. I'll get a a copy. Matter of fact, this entire section, and I'll wrap it up and send it to you.
 
-[02:28:15] Art Bell:  
+[02:45:55] Art Bell:  
 Oh, bless your heart. Tell everybody basically what this appeared in your Nashville paper, huh?
 
-[02:28:20] Caller 24 (Don):  
+[02:46:00] Caller 28 (Don):  
 Right.
 
 In other words, in one of the sections, it's the title is " Talk Radio Tuning Out," and it says a razor wire political genre seems to be losing its edge. And actually, Art, this was written by a Ronald D. Elving, and this came from Congressional Quarterly.
 
-[02:28:42] Art Bell:  
+[02:46:22] Art Bell:  
 Oh no, kidding!
 
-[02:28:44] Caller 24 (Don):  
+[02:46:24] Caller 28 (Don):  
 So basically, the gist of the article is that it says that most politically oriented talk radio seems to be losing some of its following.
 
-[02:28:54] Art Bell:  
+[02:46:34] Art Bell:  
 Audience share.
 
-[02:28:55] Caller 24 (Don):  
+[02:46:35] Caller 28 (Don):  
 Right, and I wondered if you appreciated the reference to you in the article.
 
-[02:29:01] Art Bell:  
+[02:46:41] Art Bell:  
 What exactly did they say?
 
-[02:29:03] Caller 24 (Don):  
+[02:46:43] Caller 28 (Don):  
 Okay, well I'll go down to one of the paragraphs. It says, "Such microphone titans as Rush Limbaugh, Don Imus, and Larry King continue to flourish, but the buzz these days is more likely to be about Dr. Laura's advice on sexual responsibility or Art Bell, a lone wolf broadcasting from the desert outside Las Vegas."
 
-[02:29:30] Art Bell:  
+[02:47:10] Art Bell:  
 That's very nice, and it's very it's very correct. It's the buzz inside of talk radio right now as well. There is a new there's a magazine inside the business called Talkers, and I got my new issue of it. I think day before yesterday, and plastered right across the front is “Talk Radio and Politics.” What future do they have together? And everybody inside talk radio is all of a sudden talking about it. I've known about this for a couple of years now.
 
-[02:30:01] Caller 24 (Don):  
+[02:47:41] Caller 28 (Don):  
 Well, this is something I've heard you mention numerous times.
 
-[02:30:04] Art Bell:  
+[02:47:44] Art Bell:  
 A zillion times, right? A million times. And and the answer is, politics is part of life, but it's only part of life. It's not all of life. And when you look at talk radio, pretty much, it's treated as though it's the only thing there is in life. You know, by most of the talk show hosts. Right. And I I simply figured out that was no longer true a couple of years ago and stopped doing it.
 
-[02:30:29] Caller 24 (Don):  
+[02:48:09] Caller 28 (Don):  
 Do you ever do any shortwave listening, Art?
 
-[02:30:33] Art Bell:  
+[02:48:13] Art Bell:  
 I'm a ham.
 
-[02:30:34] Caller 24 (Don):  
+[02:48:14] Caller 28 (Don):  
 Well, right, but I mean, do you like just as a as a list radio listener flip across the shortwave?
 
-[02:30:41] Art Bell:  
+[02:48:21] Art Bell:  
 Every, every day.
 
-[02:30:42] Caller 24 (Don):  
+[02:48:22] Caller 28 (Don):  
 Oh, okay. Well, you know, I've just recently started doing a little bit of that, and it's almost like a subculture.
 
-[02:30:50] Art Bell:  
+[02:48:30] Art Bell:  
 Right.
 
-[02:30:50] Caller 24 (Don):  
+[02:48:30] Caller 28 (Don):  
 All of these militia programs on the air.
 
-[02:30:54] Art Bell:  
+[02:48:34] Art Bell:  
 That's correct.
 
-[02:30:55] Caller 24 (Don):  
+[02:48:35] Caller 28 (Don):  
 And it's really, you know, not not that I subscribe to any of that, but it's it's really very interesting because that it's like that gives a person with their own ears a chance to hear a lot of the behind the scenes goings on.
 
-[02:31:10] Art Bell:  
+[02:48:50] Art Bell:  
 Right. No, you are precisely correct. It is like a subculture, and a lot of it, frankly, is baloney. There's a lot of there's some germs of truth that are in there, but a lot of it's alarmist baloney as well. So it's a great mixture, and it's got its place, and its place is on shortwave. Right.
 
-[02:31:34] Caller 24 (Don):  
+[02:49:14] Caller 28 (Don):  
 One final question: Have you ever seen a motion picture entitled "The Final Countdown"?
 
-[02:31:39] Art Bell:  
+[02:49:19] Art Bell:  
 Of course,
 
-[02:31:40] Caller 24 (Don):  
+[02:49:20] Caller 28 (Don):  
 you have.
 
-[02:31:40] Art Bell:  
+[02:49:20] Art Bell:  
 I have it on tape.
 
-[02:31:41] Caller 24 (Don):  
+[02:49:21] Caller 28 (Don):  
 Well, just as you were coming on the air, which was one o'clock our time this morning, one of the local TV stations was showing this, and I had you on the radio, and I had to turn you down for a little. I had never seen this movie, and I was fascinated by it. And of course, this is not the first movie ever made about time travel, but I noticed it was made back in 1980, and a very, very well-made motion picture: Kirk Douglas, Martin Sheen, Charles Durning, some major characters, and really, really well made. And I'm sure you remember the premise,
 
-[02:32:17] Art Bell:  
+[02:49:57] Art Bell:  
 of course. And I will have Terence McKenna on tomorrow night. We're going to be talking about the nature of time. You don't want to miss that one. Okay. All right.
 
-[02:32:25] Caller 24 (Don):  
+[02:50:05] Caller 28 (Don):  
 Enjoy the show, Art.
 
-[02:32:26] Art Bell:  
+[02:50:06] Art Bell:  
 Right, and I'll look forward to getting that article. Thank you.
 
-[02:32:28] Caller 24 (Don):  
+[02:50:08] Caller 28 (Don):  
 I'll send it out to you.
 
-[02:32:29] Art Bell:  
-Take care. There is no great mystery to this. A couple of years ago, I just did a sort of an internal audit and review of what I was interested in, and I thought, God, you know, the only thing all these people are talking about is politics up and down the dial, politics, politics until you're ready to throw up? And I thought, why not try something different? It's not an accurate reflection of life. If talk radio is going to be really interesting for the people to listen to, it's got to be some sort of reflection of real life. And frankly, right now, what they're doing in Washington D.C. is hardly even relevant to everyday life. Hardly even relevant to everyday life. So to sit here and concoct a discussion about a budget that ain't real, politicians that are crooked. And I don't use that term lightly, crooked. politicians who have been fined in the manner in which they will pay that fine, or any of other myriad of things that they talk about, simply not relevant. And if talk radio persists in, I was actually invited to be the keynote speaker at a convention. I, you know, I don't do that kind of thing, so I turned it down, politely turned it down. A big talk radio convention. But had I gone, I'd have been in terrible trouble because I would have lectured them on this subject. Literally lectured them. They're making a mistake. And for all those who want to take shots at me for doing something a little different, fine. Who cares? Take your shots. Be my guest. I've got a good thick skin. It's had a chance to develop over many many years. I don't care. And people take shots at me every single day. But given an opportunity to lecture people in my own field, or to talk to people in my own field. I would have explained this to them, and I know they would not have wanted to hear it. So I thought about it and thought better of it and decided not to. It's just, I mean, think yourself, folks. Other than a few really devoted political junkies, how many people? How many hours every day do you spend talking about politics with your wife, your children, the people you work with, whatever? How many hours? Oh, I bet you can count it in minutes, or maybe not at all. So there's lots of other things in life that are interesting, and whatever they are, we do them when they come up spontaneously.
-
-[02:35:20] Art Bell:  
-West of the Rockies, you're on the air. Hi.
-
-[02:35:22] Caller 25:  
-Good morning, Art. This is Maribyrnong, California.
-
-[02:35:26] Art Bell:  
-Yes, sir.
-
-[02:35:27] Caller 25:  
-Um, I don't know how much you are discussing First Lieutenant Kelly Flinn case or not.
-
-[02:35:32] Art Bell:  
-Quite a bit this morning, actually.
-
-[02:35:34] Caller 25:  
-Okay, are you fully aware of all— all the charges?
-
-[02:35:37] Art Bell:  
-Well, I know the main one, the one in the press is adultery, of course.
-
-[02:35:41] Caller 25:  
-Yeah, well.
-
-[02:35:42] Art Bell:  
-There's some indication she lied to investigators. That that would bring a charge, or could bring a charge.
-
-[02:35:48] Caller 25:  
-Yeah, I'm just getting a little bit tired here of all the media coverage that she's ending up getting, and how they're managing through her attorney to go ahead and get all the free publicity for the upcoming book and movie to be made. But more importantly, I think everybody's missing a number of issues. Number one, we have we have military justice versus civilian justice.
-
-[02:36:11] Art Bell:  
-We also have disobeying an order. That's a you know you cannot disobey a direct order.
-
-[02:36:15] Caller 25:  
-And well, what's very interesting about this is that prior to this one, she had she had another affair with an enlisted male.
-
-[02:36:24] Art Bell:  
-Okay, Well, I don't know about that one.
-
-[02:36:26] Caller 25:  
-Prior to this, and then she went ahead and had this adultery case where she's carrying on with the husband of an enlisted officer that's working at her base.
-
-[02:36:40] Art Bell:  
-An enlisted airman, you mean? Not officer.
-
-[02:36:44] Caller 25:  
-Yes, correct. And then they counseled, they counseled her, and advised her, and then ordered her to go ahead and stop this adultery.
-
-[02:36:57] Art Bell:  
-Well, actually, they ordered her not to come within a hundred, hundred feet or yards or something of the guy.
-
-[02:37:04] Caller 25:  
-Right. But
-
-[02:37:05] Art Bell:  
-you know, there there was a problem.
-
-[02:37:06] Caller 25:  
-And she goes ahead and picks him up and drives him over to her house.
-
-[02:37:08] Art Bell:  
-Well, there was. Well, wait a minute. Now there was a problem. I understand at the time he was living in her house, so she, on 60 Minutes anyway, said, "I thought about this. I love the guy." You know, I'm willing to believe that much. "And I, I, I was unwilling to let it end that way. You know, send somebody over and tell him to get out." She said, "I had to go and face the guy and tell him he had to leave."
-
-[02:37:31] Caller 25:  
-Okay. Well, from a point of military, from a military point of view, let's put it this way: you're giving somebody an order and they disobey it. On top of it, they go ahead and lie. And this person, person in command of nuclear weapons.
-
-[02:37:46] Art Bell:  
-That's not totally accurate. she could not arm and release nuclear weapons on her own. She flies an airplane that carries nuclear weapons, sir.
-
-[02:37:56] Caller 25:  
-Right.
-
-[02:37:56] Art Bell:  
-For those weapons to be activated requires a code, requires concurrence of another officer. It requires a lot of things beyond her saying, " Let's just go bomb a city somewhere." She can't do that on her own.
-
-[02:38:09] Caller 25:  
-Well, in the event, another issue.
-
-[02:38:10] Art Bell:  
-That that that that doesn't lessen the tremendous responsibility she has. It it is tremendous. There's no question about it.
-
-[02:38:18] Caller 25:  
-Right, but taking this one step further, then let's say that she does end up going and getting off on an honorable discharge at taxpayer expense.
-
-[02:38:27] Art Bell:  
-Yeah.
-
-[02:38:28] Caller 25:  
-What do you do with the other 67 people just last year that were also court-martialed for the same offenses? Some of which were women.
-
-[02:38:36] Art Bell:  
-In most cases, adultery was pursued as a charge along with other significant charges. In other words, it's pretty rare, frankly, that adultery, ah, is the sole charge pursued. Usually, there's an aggravating, serious circumstance to cause them to, you know, go after somebody like that. And frankly, I was in the Air Force, and there's a hell of a lot of adultery that goes on.
-
-[02:39:06] Caller 25:  
-Well, more so now when you go ahead and have a million and a half people, and I don't know how many of what the ratio is of women to male.
-
-[02:39:11] Art Bell:  
-Yeah, that that that that that does not does not condone adultery, but I'm telling you, there's a lot of it going on. So, if there's not more to it, and here there does seem like there is more to it.
-
-[02:39:22] Caller 25:  
-Well, my my my point basically is that we're talking about somebody goes ahead and lies and disobeys orders. That's in the military.
-
-[02:39:30] Art Bell:  
-That's a very separate problem, and you're absolutely correct, my friend. Thank you. By the way, I want to get some calls from Sacramento. We'll be right back.
-
-[02:41:27] Art Bell:  
-I'll tell you, I really like this song. I really like this song, but I guess you can tell, huh? West of the Rockies, you are on the air. Hello.
-
-[02:41:37] Caller 26 (Kathy):  
-Good morning, Lone Wolf.
-
-[02:41:39] Art Bell:  
-How you doing?
-
-[02:41:40] Caller 26 (Kathy):  
-Good morning. This is Kathy in Boise. Hi, Art.
-
-[02:41:43] Art Bell:  
-Hi.
-
-[02:41:44] Caller 26 (Kathy):  
-I missed your show last night. The first couple hours, I have a question and a couple comments. Can you tell me who your guest was and and you know where does she come from? Where does she get her information?
-
-[02:41:55] Art Bell:  
-She well, she's in Eastern Canada, and she acquired her own information through investigation. And I take it you know generally what the subject was.
-
-[02:42:09] Caller 26 (Kathy):  
-I caught an article a few days ago in a weekly paper here about you know cannibalism, and so I thought maybe that's what you basically were talking about.
-
-[02:42:18] Art Bell:  
-It was called her book is called Food Pets Die For. Rendering. Rendering, and basically it it suggests that that pets are used as pet food.
-
-[02:42:36] Caller 26 (Kathy):  
-Yeah.
-
-[02:42:37] Art Bell:  
-It doesn't suggest it. It charges it, and I think proves it. And so that's what it was about.
-
-[02:42:43] Caller 26 (Kathy):  
-You know, I don't have a pet, but if I did, I'd do the same thing I did with my son. I'd make my own baby food for that pet.
-
-[02:42:49] Art Bell:  
-Oh, would you?
-
-[02:42:50] Caller 26 (Kathy):  
-Because I don't.
-
-[02:42:50] Art Bell:  
-Yeah,
-
-[02:42:51] Caller 26 (Kathy):  
-You don't trust. You know, there's very little to trust in these days. Anyway, enough of that. I have a request. I know you're gonna call the aliens soon. Do you think maybe you can open up your alien talk line before and see what the aliens want to hear?
-
-[02:43:50] Art Bell:  
-It's been a while, hasn't it?
-
-[02:43:53] Caller 26 (Kathy):  
-It is. It's a lot of fun. I love your show, Art.
-
-[02:43:56] Art Bell:  
-Thank you. Thanks. Take care. Yeah, sure. We're going to do that again soon too. I do that every now and then. I open up lines. Oh, oh, oh, oh, oh! That reminds me. You know what? Somebody sent me a fax a little while ago who said and said that Sacramento Television ran a piece about me. Now, indeed, two very nice gentlemen from Sacramento Television were here about a week ago, and were in studio, and they interviewed me. They took a lot of video of me doing the program, and they interviewed my wife, and I have no idea, no idea what my wife said. And I got a fax earlier tonight saying, you know, I saw you and your wife on Sacramento TV tonight, Art, and really enjoyed it. But I, I, I had no warning the piece was going to run when it did, and I don't know what it was. So would would you please for a moment cooperate with me and try and let me get a call from Sacramento on one of two lines? I want to talk to somebody who saw the piece and can tell me about it. Would anybody in Sacramento be willing to do that? Let me open two separate lines. No, make it three for Sacramento, and everybody else, hold off for a minute. I would like to know exactly what they had on the air. I would really like to know. You know, it's funny. You do these things, and then you you hear they run, and you you don't know what they did. Would everybody else hold off for just a couple of minutes till I get a call from Sacramento and somebody can tell me exactly what it is they ran? If you happen to catch it in Sacramento, again toll free 1-800-618-8255. West of the Rockies. Oops, you would have been on the air. I see you dumped out when you realized you weren't in Sacramento. Wild card line, you're on the air. Hi.
-
-[02:46:24] Caller 27:  
-Hi. The only thing I know about the Sacramento thing is my sister took a teddy bear, she threw the thing at me, hit me in the head, and said, "You listen to this guy," and I said, "Yes, I've been telling you about him for over a year," and that's what she did, and I don't understand it. What's wrong with that? So I'm interested to know what ran myself.
-
-[02:46:44] Art Bell:  
-Well, then that makes that makes at least two of us, and you know the TV crew was here for some period of time, and
-
-[02:46:52] Caller 27:  
-What what did you say to make my sister throw a a teddy bear?
-
-[02:46:57] Art Bell:  
-Ah, just usual stuff. People throw stuff at me all the time, sir.
-
-[02:47:01] Caller 27:  
-But I listen to you, and I'm honored to listen to you.
-
-[02:47:03] Art Bell:  
-All right. Thank you very much. Take care. West of the Rockies, you are on the air. Good morning. Hello.
-
-[02:47:16] Caller 28 (J.C.):  
-Yes, I want to say that you should not be on television spreading your horrible corruption.
-
-[02:47:21] Art Bell:  
-Oh, well. Look, first of all, I know who you are, and you know that I know who you are. Turn your radio off.
-
-[02:47:27] Caller 28 (J.C.):  
-Oh, wait. All right, hold on.
-
-[02:47:29] Art Bell:  
-Even you, even you, have got to turn off your radio. Those are the those are the rules. And well,
-
-[02:47:35] Caller 28 (J.C.):  
-Quit bossing me around and let me get my word in edgewise.
-
-[02:47:38] Art Bell:  
-All right, let me hear what you can do, edgy wise.
-
-[02:47:42] Caller 28 (J.C.):  
-Well, first of all, I just want to say this whole thing about pet foods. It's so what? I mean, it's just meat, and if you're going to throw it in there in the stew, they're just dumb animals anyway. They, especially those evil, filthy cats, they would be cannibalizing humans if they could get their tiger paws on this. If you ever see what happens in the wild, especially with that berserker tiger that killed that trainer in front of all those people, you know that they're filthy, vicious, devil animals, and you-you, they're perfect for you and your show. But as far as I'm concerned, they-they could melt them all down, and I don't really care.
-
-[02:48:14] Art Bell:  
-Did you say evil, filthy cats?
-
-[02:48:17] Caller 28 (J.C.):  
-That's true. That's true.
-
-[02:48:19] Art Bell:  
-That's the most disgusting thing I've heard from you yet. I mean, this really tops it all.
-
-[02:48:24] Caller 28 (J.C.):  
-Well, of course they're your familiars. They're-they're used in witchcraft, and what they do is they go out and they enthrall people.
-
-[02:48:30] Art Bell:  
-Oh, so now you're saying that cats are evil? Is that right?
-
-[02:48:33] Caller 28 (J.C.):  
-Inherently, that's correct.
-
-[02:48:36] Unknown Speaker 2:  
-Hello.
-
-[02:48:36] Art Bell:  
-Meow.
-
-[02:48:38] Caller 28 (J.C.):  
-All right, now listen. And another thing is about this adultery-that horrible hussy slut going around defaming our military should be should not get out of this should not be able to wiggle out of this her little ways you know she should be tried the way a man is tried and punished like a man if she wants to play like a man if she can't take it then then she should she should be you know it's just another sign of how they're infiltrating and demoralizing our American military.
-
-[02:49:08] Art Bell:  
-Well, what do you say about a man who gets away with it?
-
-[02:49:11] Caller 28 (J.C.):  
-What's that?
-
-[02:49:13] Art Bell:  
-I said, what do you say about a man who gets away with it?
-
-[02:49:16] Caller 28 (J.C.):  
-Gets away with what?
-
-[02:49:17] Art Bell:  
-Gets away with adultery and the the good old boys club.
-
-[02:49:20] Caller 28 (J.C.):  
-This is burning hell. This is how this is how the whole New World Order. What this is all about is breaking down our military with with immoral, evil people.
-
-[02:49:29] Art Bell:  
-Not least, you're consistent there.
-
-[02:49:30] Caller 28 (J.C.):  
-Well, she she.
-
-[02:49:32] Art Bell:  
-I finally found something I can give you points for. But if you don't like cats, I don't know about you at all.
-
-[02:49:36] Caller 28 (J.C.):  
-Well, I don't like them. They're filthy animals. You know what? Whenever they come around my yard, I shoot my air gun at them, and I've hit a couple.
-
-[02:49:44] Art Bell:  
-You shoot cats?
-
-[02:49:46] Caller 28 (J.C.):  
-They go squawling out of there at a million miles an hour. It's the funniest thing I've ever seen in my life.
-
-[02:49:51] Art Bell:  
-Praise the Lord and pass the pellets, huh? Well,
-
-[02:49:53] Caller 28 (J.C.):  
-When they're the devil's when they're the devil's animals, it's okay to eviscerate and destroy them. The devil's animals. And in yours, you you you and your your guests have just been more subversive, and you're getting you're getting way you're getting crazier than I've even thought that you could be.
-
-[02:50:10] Art Bell:  
-You really do love me, don't you?
-
-[02:50:12] Caller 28 (J.C.):  
-Well, as far as all your deals of diseases being made up by the government and and and roosted upon the the population. That's just such that that's such idiotic. You you
-
-[02:50:24] Art Bell:  
-Embrace every word I say. You hang on every phrase, don't you?
-
-[02:50:29] Caller 28 (J.C.):  
-Take away our guns so they can send us in like just like it happened in Tiananmen Square, and they can roll over us with the tanks and just destroy us. And you're just helping facilitate that.
-
-[02:50:38] Art Bell:  
-Anybody who shoots cats with a pellet gun ought to have the gun taken away.
-
-[02:50:42] Caller 28 (J.C.):  
-No, you see, you're the one who's who's behind the the the defamation of our politicians by saying that they're corrupt and crooked and evil. How can you say that about them?
-
-[02:50:52] Art Bell:  
-They are. I know.
-
-[02:50:54] Caller 28 (J.C.):  
-Our government is a beautiful thing, and people like you and Tim McVeigh who want to tear down our government should just should just you should not be on the airways.
-
-[02:51:01] Art Bell:  
-Now you're putting me in the same class as Timothy McVeigh. J C. I'm curious. if I were to tell you to walk off a pier, would you do it?
-
-[02:51:05] Caller 28 (J.C.):  
-You have murdered before thirty-nine people out chasing a comet. I'd say that's a pretty high body count.
-
-[02:51:12] Art Bell:  
-I murdered them?
-
-[02:51:14] Caller 28 (J.C.):  
-That's right.
-
-[02:51:15] Art Bell:  
-I murdered those people?
-
-[02:51:16] Caller 28 (J.C.):  
-Yes, you did.
-
-[02:51:17] Art Bell:  
-Oh, really?
-
-[02:51:18] Caller 28 (J.C.):  
-Well, as far as I'm concerned, you might as well have been there and pulled the trigger on each one of them.
-
-[02:51:23] Art Bell:  
-Is that so, J.C.?
-
-[02:51:29] Caller 28 (J.C.):  
-I would not because I do not take commands from Satan.
-
-[02:51:33] Art Bell:  
-Uh huh. Walk off a pier, J C.
-
-[02:51:36] Caller 28 (J.C.):  
-I don't think so.
-
-[02:51:37] Art Bell:  
-Go on, take a long walk off a very short pier, J C.
-
-[02:51:41] Caller 28 (J.C.):  
-Your your your worship of Satan is so apparent here, using his voice.
-
-[02:51:45] Art Bell:  
-I love you, J C. Mom, Satan, and and I love your voice. I love everything.
-
-[02:51:53] Caller 28 (J.C.):  
-As far as I'm concerned, the city councilwoman should not be looking into UFOs. She should be trying to balance the budget instead of playing around with spaceships.
-
-[02:52:01] Art Bell:  
-You're cool.
-
-[02:52:02] Caller 28 (J.C.):  
-You know what? You've seen too much Star Trek.
-
-[02:52:04] Art Bell:  
-You're my kind of guy.
-
-[02:52:06] Caller 28 (J.C.):  
-You've seen way too much Star Trek, and you're probably smoking reefer, and you're just you're out of your mind with all this craziness, and you're just really going over the edge. Over the edge. You just can't seem to contain yourself anymore.
-
-[02:52:20] Art Bell:  
-Can't. I can't. I'm uncontained, JC. Well,
-
-[02:52:21] Caller 28 (J.C.):  
-I just want to know why you won't talk straight conversation with me.
-
-[02:52:25] Art Bell:  
-Because you don't do it.
-
-[02:52:26] Caller 28 (J.C.):  
-Yes, I do. I'm bringing forth the new revelation from the Lord, is anointed onto my forehead through my voice into the airways. I'm trying to save a nation, and you're just trying to tear it down.
-
-[02:52:38] Art Bell:  
-All right, JC, that's it for tonight. It was lovely hearing from you once again. Good night. That's JC. Oh, now there is a revelation. Speaking of revelations, he shoots cats with pellet guns. Praise the Lord and pass the pellets. East of the Rockies, you're on the air. Hello.
+[02:50:09] Art Bell:  
+Take care. There is no great mystery to this. A couple of years ago, I just did a sort of an internal audit and review of what I was interested in, and I thought, God, you know, the only thing all these people are talking about is politics up and down the dial, politics, politics until you're ready to throw up? And I thought, why not try something different? It's not an accurate reflection of life. If talk radio is going to be really interesting for the people to listen to, it's got to be some sort of reflection of real life. And frankly, right now, what they're doing in Washington D.C. is hardly even relevant to everyday life. Hardly even relevant to everyday life. So to sit here and concoct a discussion about a budget that ain't real, politicians that are crooked. And I don't use that term lightly, crooked. politicians who have been fined in the manner in which they will pay that fine, or any of other myriad of things that they talk about, simply not relevant. And if talk radio persists in, I was actually invited to be the keynote speaker at a convention. I, you know, I don't do that kind of thing, so I turned it down, politely turned it down. A big talk radio convention. But had I gone, I'd have been in terrible trouble because I would have lectured them on this subject. Literally lectured them. They're making a mistake. And for all those who want to take shots at me for doing something a little different, fine. Who cares? Take your shots. Be my guest. I've got a good thick skin. It's had a chance to develop over many many years. I don't care. And people take shots at me every single day. But given an opportunity to lecture people in my own field, or to talk to people in my own field. I would have explained this to them, and I know they would not have wanted to hear it. So I thought about it and thought better of it and decided not to. It's just, I mean, think yourself, folks. Other than a few really devoted political junkies, how many people? How many hours every day do you spend talking about politics with your wife, your children, the people you work with, whatever? How many hours? Oh, I bet you can count it in minutes, or maybe not at all. So there's lots of other things in life that are interesting, and whatever they are, we do them when they come up spontaneously. East of the Rockies, you're on the air. Hello.
 
 [02:53:00] Caller 29 (Maria):  
 Hello.
