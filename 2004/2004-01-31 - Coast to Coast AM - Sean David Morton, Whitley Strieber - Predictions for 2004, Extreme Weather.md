@@ -1075,7 +1075,10 @@ All right, hold it right there, Sean. A lot of people will have great doubt that
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:48:58] Art Bell:  
-It sure is. Sean David Morton is here, and we've got a lot of ground to cover. Stay right there. Once again, Sean David Morton, and so much going on, Sean. All right, in the middle of all this, a lot of people who listen to this program are very, very interested in the UFO phenomena. A lot of people feel the Earth changes may even be involved. You know, I had somebody send me a really interesting email the other day. Suggested that all the complex crop circles that have appeared in Great Britain, those that are not hoaxes, are perhaps predictors of what's about to happen there, weatherwise.
+It sure is. Sean David Morton is here, and we've got a lot of ground to cover. Stay right there.
+
+[01:49:08] Art Bell:  
+Once again, Sean David Morton, and so much going on, Sean. All right, in the middle of all this, a lot of people who listen to this program are very, very interested in the UFO phenomena. A lot of people feel the Earth changes may even be involved. You know, I had somebody send me a really interesting email the other day. Suggested that all the complex crop circles that have appeared in Great Britain, those that are not hoaxes, are perhaps predictors of what's about to happen there, weatherwise.
 
 [01:49:48] Sean David Morton:  
 Interesting theory. I know that there are certain people that are decoding the circles, claiming to base it on geometrical designs that they are in fact a language, if you will, a musical language. I think it's. I think you're going to have a wave of crop circle phenomenon coming up this year that is going to be unprecedented.
@@ -1452,7 +1455,10 @@ Gotcha. All right, stay there.
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:31:43] Art Bell:  
-And Sean David Morton, and we'll do our best to race through as many calls with fast questions, hint for those of you on the line, and then fast answers if we can do it from Sean. Get through as much material as possible. Stay right there. Okay, Sean, Lonnie of Mill Valley, California. Fast blast question, and it's a good one. You told us that President Bush will win in a landslide, but you did not tell us who the Democrats will have as a candidate, and Lonnie would like to know.
+And Sean David Morton, and we'll do our best to race through as many calls with fast questions, hint for those of you on the line, and then fast answers if we can do it from Sean. Get through as much material as possible. Stay right there.
+
+[02:32:04] Art Bell:  
+Okay, Sean, Lonnie of Mill Valley, California. Fast blast question, and it's a good one. You told us that President Bush will win in a landslide, but you did not tell us who the Democrats will have as a candidate, and Lonnie would like to know.
 
 [02:32:23] Sean David Morton:  
 I well, I mean, the obvious wisdom is it's going to be Kerry. Looking at the astrological charts of all the candidates, Wesley Clark has the best astrological chart.
