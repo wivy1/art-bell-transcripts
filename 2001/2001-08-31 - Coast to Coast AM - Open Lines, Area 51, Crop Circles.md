@@ -139,7 +139,7 @@ Oh, listen, I believe that. What do you mean collars?
 That's the collar that goes around the nuclear weapon that causes it to explode. Well, we had a lot of problems with lights, strange lights, strange noises. I was an electrical tech, and I never got to go out there at night except for one time with. He was a scientist. I really can't give any names, but we went out, and there was a standard glow that he said he saw around certain structures. And I said, "Well, what is that?"
 
 [00:24:07] Art Bell:  
-Wait, wait, wait, wait, wait, wait. Do you mean buildings? You mean the buildings out there around buildings that were near Nellis?
+Wait, wait, wait, wait, wait, wait. Do you mean buildings? Do you mean the buildings out there around buildings that were near Nellis?
 
 [00:24:14] Caller 3:  
 It's on the base.
@@ -196,7 +196,7 @@ He says, "No, no." I said, "He said, didn't you know about it?" I said, "No, all
 Well, as you well know, sir, Nellis is support for Area 51 here.
 
 [00:25:29] Caller 3:  
-No, well, I'm really not up on this UFO thing. Matter of fact, this is only the second time I've ever heard you on the radio, and I just thought, well, that'd be interesting for your viewers, or maybe somebody has some connections on it. Now let's get find out a little bit more about it.
+No, well, I'm really not up on this UFO thing. As a matter of fact, this is only the second time I've ever heard you on the radio, and I just thought, well, that'd be interesting for your viewers, or maybe somebody has some connections on it. Now let's get find out a little bit more about it.
 
 [00:25:43] Art Bell:  
 Glowing buildings, great. All right, sir, I appreciate the call. Thank you very much.
@@ -712,7 +712,7 @@ Oh, from Dr. Greer, yes, fantastic. If I were to guess, you know, I'd guess Arms
 Oh yeah, that's what that was my first guess too. My question about it was: Is did he or do you know of any sort of timeline as far as when this might be revealed in regards to last night's guest, and also in regards to when these glyphs that were over in England might be explained a little deeper.
 
 [00:51:48] Art Bell:  
-Well, all right, one at a time. No, as far as the astronaut speaking timeline, I have no idea. I did ask, and the answer was never, unless the astronaut decides to speak of the matter. And that was Dr. Greer. That's what he said. That's where we had our microphone trouble. Pretty odd, right at the bottom of the hour, and then we picked it up again live just before the top of the hour. If you heard that interruption, so that's the answer to your first question. I don't know about second. West of the Rockies, you're on the air. Hello. Hello.
+Well, all right, one at a time. No, as far as the astronaut speaking timeline, I have no idea. I did ask, and the answer was never, unless the astronaut decides to speak of the matter. And that was Dr. Greer. That's what he said. That's where we had our microphone trouble. Pretty odd, right at the bottom of the hour, and then we picked it up again live just before the top of the hour. If you heard that interruption, so that's the answer to your first question. I don't know about your second. West of the Rockies, you're on the air. Hello. Hello.
 
 [00:52:30] Caller 12 (Mitch):  
 This is Mitch.
@@ -1480,7 +1480,7 @@ Yes. Yes.
 As part of an abduction?
 
 [01:21:01] Caller 21 (Rose):  
-Yes, yes. And the thing that scared me was there were humans working with them. And the one of the humans that I saw there, and I had called an investigator. I'm not going to mention names because I, when I got, I saw the guy. I heard his name, and then, but I never heard the guy. But then I go on the internet and I see this guy on the internet and his name.
+Yes, yes. And the thing that scared me was there were humans working with them. And the one of the humans that I saw there, and I had called an investigator. I'm not going to mention names because I, when I got, I saw the guy. I heard his name, and then, but I never heard of the guy. But then I go on the internet and I see this guy on the internet and his name.
 
 [01:21:31] Art Bell:  
 You found this person on the internet?
