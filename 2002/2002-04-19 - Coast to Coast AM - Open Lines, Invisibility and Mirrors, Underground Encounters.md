@@ -3645,10 +3645,10 @@ Oh, yeah. I'm told that you you cannot take them off the island if you do bad, v
 Yeah, I actually had a friend bring me one once, and.
 
 [03:40:56] Art Bell:  
-What kind of friend is
+What kind of friend is that?
 
 [03:40:57] Caller 35:  
-That? He thought he was going to bring me back a tiki idol, but that's not my story actually. But he brought me this rock.
+He thought he was going to bring me back a tiki idol, but that's not my story actually. But he brought me this rock.
 
 [03:41:05] Art Bell:  
 Okay, go ahead then.
