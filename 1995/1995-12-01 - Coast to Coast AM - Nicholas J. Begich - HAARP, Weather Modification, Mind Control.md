@@ -5,16 +5,16 @@
 **Topics:** HAARP, Weather Modification, Mind Control
 
 [00:00:15] Art Bell:  
-From the High Desert and the Great American Southwest. Guess what, everybody? It's Friday night, Saturday morning, and it's going to be a very eclectic kind of show this morning, the kind so many of you seem to enjoy. It will be repeated Sunday night, Monday morning. So if you don't get it all tonight, you'll get a chance to get it then. So it's going to get a lot of exposure, and well, it should. My guest coming up is Dr. Nick Begich, an author, an investigator, a man who has written a book called Angels Don't Play This HAARP, and he's sure not talking about one with strings. He's talking about the HAARP Project in Alaska, and he's going to be up shortly. I have a urgent message for you from Stan Deyo in Australia, courtesy of thank goodness for it the internet, and it just arrived here, and we'll get to that in a moment. A little more business.
+From the High Desert in the Great American Southwest. Guess what, everybody? It's Friday night, Saturday morning, and it's going to be a very eclectic kind of show this morning, the kind so many of you seem to enjoy. It will be repeated Sunday night, Monday morning. So if you don't get it all tonight, you'll get a chance to get it then. So it's going to get a lot of exposure, and well, it should. My guest coming up is Dr. Nick Begich, an author, an investigator, a man who has written a book called Angels Don't Play This HAARP, and he's sure not talking about one of the strings. He's talking about the HAARP Project in Alaska, and he's going to be up shortly. I have an urgent message for you from Stan Deyo in Australia, courtesy of thank goodness for it the internet, and it just arrived here, and we'll get to that in a moment. A little more business.
 
 The following just arrived from Australia. I'm going to read it to you. I don't want to scare you. Simply accept it for what it is from Stan Deyo down under. "Art, I'm hesitant to announce the following, but I feel I must in light of the unofficial reports of magnetic field anomalies in California two days ago. The official report which I sent you says no anomalies occurred, yet I continue to get pilots' reports, etc., saying it did occur." Four. That's very interesting. "For four days I have been watching three tremendous thermal changes grow in size off the coasts of Nicaragua, the Guatemala-Mexican border, and Baja California up to San Francisco. I've not yet posted these on my webpage because I wasn't sure what to say yet. Florida, the Bahamas, Chile, Argentina, Northern Australia, Southern Coast Australia, Adelaide, North Island, New Zealand, Romania, Bulgaria, Turkey, Japan, and Kamchatka Peninsula should all be on alert for action as well. Still trying to assess the changes here. Storms may be confusing the mantle's thermal effects along the East U.S. coast. For those who have access to my webpage, use my homepage to go to the OTIS thermal change page of the U.S. Navy. Download the recent thermal anomaly imagery and look at the red and dark blue areas. These are where the next actions may be. I'm not sure of this call, but I think we have a problem here. Regards, Stan Deyo." So thank you, Stan. And there it is, for what it's worth. And that follows on the heels of a show we did about a magnetic anomaly. Here, it's really odd stuff. In a moment, Dr. Begich from Alaska. We'll go all the way up to Alaska to Dr. Begich, and we're going to be talking about HAARP, and a lot of it relates to what we've been talking about, possibly what Stan Deyo just talked about, the unusual weather anomalies that have been occurring, and of course, the Project HAARP itself. So coming up in a moment. All right, we're almost there. I need to get the rest of this out to you though.
 
 The president in Belfast was asked by a 13-year-old boy named Ryan about the Roswell crash. Our president is right in Belfast, our president said that, as far as I know, an alien spacecraft did not crash in Roswell in 1947. And if it did, the president wants to know about it. So there you are. A reference to Roswell while the president is in Belfast. And the following came to me earlier today from Richard Hoagland. Dear Art, I hate to say, I told you so. No, he doesn't. He's in quotes here. I told you so. Now, why do you suppose, says Richard, that Clinton would bring up Roswell right after Dayton and in Belfast? thoughts? Question mark. Signed, Dick Hoagland. Well, Dick, I don't know. You did tell us. That's what I would say. As background for Dr. Begich coming up here in a moment, we had a show in which we had these incredible reports rolling in about magnetic anomalies. Some coming from people in very technical positions. We've had confirmation. There's been a change in the airport at Portland because of a magnetic change. And just this little tidbit to add to it all. Art, here is another tidbit. He calls it, in reference to the magnetic change, on local news here in San Diego, Channel 8, they ran a small clip on turtles that cannot seem to find their way to breeding grounds, and they're dying at sea. Scientists say it has something to do with water temperature. The water is warmer than normal off the New Jersey coast. This water change alone could have a meaning, but also the navigation system of turtles could be off because of magnetic deviation. Could it be? Check it out. So we continue to get these strange, strange reports of magnetic deviation. Could it have anything to do with HAARP?
 
-Dr. Nick Begich, who is the eldest son of the late United States Congressman from Alaska, Nick Begich Sr. and political activist Peggy Begich, is known in Alaska for his own activities. He is a past president of the Alaska Federation of Teachers and the Anchorage Council of Education. He's been pursuing independent research in sciences, politics for most of his adult life. He received his doctorate in traditional medicine from the Open International University for Complementary Medicines in November of 1994. He wrote the first major story on the HAARP project, published in October of 1994 in Nexus. You ought to know that magazine if you're into this sort of thing, an international magazine based in Australia. One mentioned you'll recall by Stan Deyo. His research files on the project and related technologies include more than 400 documents spanning 80 years of technological developments. He co-authored the book with Jeane Manning, entitled Angels Don't Play This HAARP: Advances in Tesla Technology. So let's go to Alaska and talk to Dr. Begich. Dr. Begich.
+Dr. Nick Begich, who is the eldest son of the late United States Congressman from Alaska, Nick Begich Sr. and political activist Peggy Begich, is known in Alaska for his own activities. He is a past president of the Alaska Federation of Teachers and the Anchorage Council of Education. He's been pursuing independent research in the sciences and politics for most of his adult life. He received his doctorate in traditional medicine from the Open International University for Complementary Medicines in November of 1994. He wrote the first major story on the HAARP project, published in October of 1994 in Nexus. You ought to know that magazine if you're into this sort of thing, an international magazine based in Australia. One mentioned you'll recall by Stan Deyo. His research files on the project and related technologies include more than 400 documents spanning 80 years of technological developments. He co-authored the book with Jeane Manning, entitled Angels Don't Play This HAARP: Advances in Tesla Technology. So let's go to Alaska and talk to Dr. Begich. Dr. Begich.
 
 [00:12:06] Nicholas J. Begich:  
-Hello. How are you Stephen?
+Hello. How are you this evening?
 
 [00:12:08] Art Bell:  
 Ah, very well. Thank you. Thank you for being patient through all that. I take it that you may know of Stan Deyo in one way or another.
@@ -101,13 +101,13 @@ All right, I want you to hold it right there. I've got a million questions. We'r
 You're back on the air, Doctor.
 
 [00:21:37] Nicholas J. Begich:  
-Okay, I'm going to try and keep it non-technical, so those technophiles out there don't be offended. But I want to make sure everyone really understands what we're talking.
+Okay, I'm going to try and keep it non-technical, so those technophiles out there don't be offended. But I want to make sure everyone really understands what we're talking about.
 
 [00:21:45] Art Bell:  
-Here's what will help them understand, Doctor. Let's explain about the spectrum. Where does the spectrum begin? In other words, beginning with audio, you know, the sound of our voice, and going up. Okay,
+Here's what will help them understand, Doctor. Let's explain about the spectrum. Where does the spectrum begin? In other words, beginning with audio, you know, the sound of our voice, and going up.
 
 [00:21:59] Nicholas J. Begich:  
-Let me get a quick reference out. Well, in other words, okay.
+Okay, let me get a quick reference out. Well, in other words, okay.
 
 [00:22:05] Art Bell:  
 Well, I can help. I can help. Our voice is one part of the spectrum. There are frequencies lower than even that. But you you think about it this way: our voice is one spectrum. Where sound ends, radio begins. In other words, at the one hertz, radio begins and it goes all the way up and then into the short wave, the broadcast band, the AM broadcast band, then short wave, what's called short wave. Then it goes up into the microwave region, and then eventually it goes into light. And that is the spectrum. Now, the area that you're talking about, HAARP, you're saying is dealing with frequencies between one and thirty hertz. That's very low.
@@ -289,9 +289,9 @@ You know that I've heard the same speculation, and and it's possible. It would t
 Yes, sir.
 
 [00:42:50] Nicholas J. Begich:  
-There's been four, or actually three, magnetic shifts in the last say eighty thousand years. You know, at one point the the magnetic north was sitting somewhere in the Yukon about eighty thousand years ago. Right.
+There's been four, or actually three, magnetic shifts in the last say eighty thousand years. You know, at one point the the magnetic north was sitting somewhere in the Yukon about eighty thousand years ago.
 
-Shifted out to just off the coast of Norway, and then 50,000 years ago it shifted to the Hudson Bay area, and then 15,000 years ago, approximately, it shifted to its current location. How what all caused that is, you know, subject to some speculation. Okay, I was
+It shifted out to just off the coast of Norway, and then 50,000 years ago it shifted to the Hudson Bay area, and then 15,000 years ago, approximately, it shifted to its current location. How what all caused that is, you know, subject to some speculation. Okay, I was
 
 [00:43:19] Art Bell:  
 Going to ask you: Does that mean, Doctor, in your opinion, best guess that magma is moving under the Earth, or does it mean an iron core? Latest theory is somehow shifting, or what do you think might be going on to shift the magnetic poles? How can it happen?
@@ -303,7 +303,13 @@ It could be both of those factors, combination of those factors, as well as ther
 Yes, correct.
 
 [00:44:04] Nicholas J. Begich:  
-And it's increasing. I mean, when you look historically back the last twenty, thirty years, you can see a real clear curve on that graph. No matter what you're charting, you're right. Getting worse and worse and worse. Now the question is: Here we are in Alaska with a with with up to one gigawatt on phase one, a billion watts, four point seven billion watts on phase two, and a desired level according to government documents that we obtained to put this book together. They want to get up to one hundred billion watts. My God! The question is: where's the straw on that camel's back?
+And it's increasing. I mean, when you look historically back the last twenty, thirty years, you can see a real clear curve on that graph. No matter what you're charting.
+
+[00:44:13] Art Bell:  
+You're right.
+
+[00:44:14] Nicholas J. Begich:  
+It's getting worse and worse and worse. Now the question is: Here we are in Alaska with a with with up to one gigawatt on phase one, a billion watts, four point seven billion watts on phase two, and a desired level according to government documents that we obtained to put this book together. They want to get up to one hundred billion watts. My God! The question is: where's the straw on that camel's back?
 
 [00:44:38] Art Bell:  
 I want the average person out there, doctor, needs to understand how much power that is. Now, the strongest AM radio station that I transmit on legally in the U.S. is the big ones, you know, like KOMO, and there could be a whole list of them. Are fifty thousand watts? And you just said at the top of the project, they're going to be talking about a hundred billion watts.
@@ -470,7 +476,7 @@ Oh, do I remember that power outage?
 Okay, well that was the same day they activated HAARP in its first test phase.
 
 [01:06:03] Art Bell:  
-I've got news for you. It was more than eight states. Okay. They reported it in the press. I think is eight states, but I did an all night show on it. The damnedest show I ever did. It was like the show on magnetism the other night. We got these really weird reports. I suddenly the power went out here, and simultaneously it went out across. I would say almost the western third of the entire U.S. and Alaska. and I think that's exactly what you're talking about.
+I've got news for you. It was more than eight states. Okay. They reported it in the press, I think, as eight states, but I did an all night show on it. It's the damnedest show I ever did. It was like the show on magnetism the other night. We got these really weird reports. I suddenly the power went out here, and simultaneously it went out across. I would say almost the western third of the entire U.S. and Alaska. and I think that's exactly what you're talking about.
 
 [01:06:36] Nicholas J. Begich:  
 Well, it could have very well have been HAARP. I mean, it certainly is. You know, it's there, and what happens when you energize? It's following magnetic lines of force. So, you know, could it have been? Maybe so. It's pretty coincidental for all that to happen. But intermittently since then, they've run these various tests. Currently, what's planned for the winter is this Earth-penetrating tomography, and it's kind of hung up in the national budget. They have 15 million budgeted for next year for testing that application. And kind of here's an interesting side note: when they went to the Congress to get the funding for this project,
@@ -518,7 +524,7 @@ It's going to get funded, Doctor.
 Yeah, I think at some point it's going to. But people need to be aware of it, and people need to start focusing on what our government is doing because this is just one more reflection of a government that's gone out of control, and it's being run by a bureaucracy that exists from administration to administration, from political group to political group. It doesn't matter whether it's Republicans, Democrats, Independents, because the underlying government is in fact the bureaucracy that stays for 20 and 30 years at a time. They don't go away with administrations. They work these projects from start to finish over decades of time, not tied to election cycles. But people need to realize that, and people need to be conscious of it, and start looking for those political leaders that are going to jump in the game and get a and get a handle on some of these kind of projects.
 
 [01:10:25] Art Bell:  
-Well, one wonders if they can even jump that high, Doctor. Here is a question, Keith in Wisconsin of ULI P. Does the HAARP project relate to the ELF project here in northern Wisconsin?
+Well, one wonders if they can even jump that high, Doctor. Here is a question, Keith in Wisconsin of WLIP. Does the HAARP project relate to the ELF project here in northern Wisconsin?
 
 [01:10:39] Nicholas J. Begich:  
 Yes, in this sense is. I read a press report recently where the one of the local congressmen from there, senators, was suggesting that maybe they should defund that project. And then people go, well, geez, then what are we going to use? Well, what we're going to use is HAARP because HAARP is a much more versatile technology. Instead of having the antennas stretched out miles and miles along the ground or under the ground, they can now have a modulated ionosphere and create this huge antenna in the sky, if you will, artificially using this using this pulsed energy and these ionospheric mirrors. So, is it tied to it in the sense that it's a better technology from a military standpoint? It replaces what is currently existing in Wisconsin.
@@ -600,7 +606,7 @@ Exactly.
 And so you know, would it you know would it show up in that way? And I think the answer is yes. And going back to the geophysicists that we cite in our text, and we used a lot of advisors. I mean, we used atmospheric physicists, physicists, biochemists, physiologists, radio engineers. Lots of folks proofed our work before we went to the presses to make sure that we were sound on the science. And all of those things are possible because the concept for people to keep in mind is that very small input can create very large output once a system is already approaching a threshold. And anyone who can see can't can't deny that the Earth planet as a planetary body is reaching those thresholds, both in weather pattern anomalies, earthquake activities. We even show research where tidal activity has shifted from in terms of the North Sea over a 30-year study showing that actual tides and actual wave heights have progressively and steadily increased in the North Sea. And we show the research, quoting New York Times, Washington Post, and other major media, quoting you know scientific studies showing how that has been tracked and tracked over a long period of time.
 
 [01:26:30] Art Bell:  
-Doctor, I'm also tracking another number of other anomalies that might be related. One of them is the Antarctic, where a large chunk of ice, and I mean large, is beginning to crack.
+Doctor, I'm also tracking a number of other anomalies that might be related. One of them is the Antarctic, where a large chunk of ice, and I mean large, is beginning to crack.
 
 [01:26:44] Nicholas J. Begich:  
 Right, and that'll split that'll split that ice shield in half, and when that half slides into the ocean, they're speculating ocean height rises of up to 300 feet.
@@ -686,7 +692,7 @@ Memphis, Tennessee. All right.
 You bet. Hi, Doctor. Hi. How are you? I was thinking about all the different scenarios you set up here, and I actually had two questions. it seems possible with this technology that you'd be able to focus an energy beam onto like an aircraft, a ship, or even a submarine, and create the sort of force field. And that force field would be able to conceal a craft. And if that's possible, we can maneuver just about anywhere in the world undetected. Does this hypothesis concur with the HAARP project experiments?
 
 [01:34:22] Nicholas J. Begich:  
-You know, I never. That's the first time that anyone's ever raised that.
+You know, I never—this is the first time that anyone's ever raised that.
 
 So, to react to it, I I can't. But you know, it it seems that certainly there must be someone out there that that could react to that better than I. I just I just don't know. You know, one and it kind of leads me to the next point is, you know, a lot of the stuff that we were able to accumulate on this has been from people listening to us or reading something that we've written and sending something our direction. And we've been able to build since we published the book a pretty substantial file that will lead to something probably down the road as far as republishing because we are getting a lot of information. That application, I'll look for things as time goes on. I'm a fairly good researcher, and having having heard it, I'll keep my eyes. Well,
 
@@ -766,10 +772,10 @@ It is. In addition, when they go to this hundred billion watt mode, and you're t
 Exactly. And that 100 billion watt, again, I want to emphasize, that was the desired level in Technical Memorandum 195 by the government. The absolute required level is is up to 10 billion watts, which is where they're where they're where they're headed with this project. All right.
 
 [01:42:58] Art Bell:  
-Everybody needs to know this is not science fiction. Some of it is speculation about effect, but they are really doing this. This project is now built and beginning to operate. East of the Rockies, you're on the air with Dr. Nick Begich. Is
+Everybody needs to know this is not science fiction. Some of it is speculation about effect, but they are really doing this. This project is now built and beginning to operate. East of the Rockies, you're on the air with Dr. Nick Begich.
 
 [01:43:11] Caller 3:  
-This technology similar at all to pulse modulated RF Payne field generator?
+Hi. Is this technology similar at all to pulse modulated RF Payne field generator?
 
 [01:43:18] Art Bell:  
 All right. Before we answer that, where are you?
@@ -856,10 +862,10 @@ We we had no idea what was going on. And then later, we tried re-engaging the au
 All right, thank you. Now that's pretty serious stuff.
 
 [01:46:49] Nicholas J. Begich:  
-That's exactly the kind of thing that we're talking about. This is this is serious business. You're talking about technologies that you know that are that are they're not so difficult to understand when you when you think about how do you translate it out? And that was really our role when we wrote wrote our book was to translate complex science into into easy to understand terms, yet leaving the science intact, so you can read it at any level and understand it. And it is an important book. And again, if I can give that number for folks to guess that, I sure would like
+That's exactly the kind of thing that we're talking about. This is this is serious business. You're talking about technologies that you know that are that are they're not so difficult to understand when you when you think about how do you translate it out? And that was really our role when we wrote wrote our book was to translate complex science into into easy to understand terms, yet leaving the science intact, so you can read it at any level and understand it. And it is an important book. And again, if I can give that number for folks to get that, I sure would like to.
 
 [01:47:22] Art Bell:  
-To. Yeah, you can't. Of course you can. No, we're not done. No, you're not done. We can't leave it here. East of the Rockies. If you've got a quick question for Dr. Nick Begich, you're on the air. Where are you calling from, please?
+Yeah, you can. Of course you can. No, we're not done. No, you're not done. We can't leave it here. East of the Rockies. If you've got a quick question for Dr. Nick Begich, you're on the air. Where are you calling from, please?
 
 [01:48:14] Caller 5 (Dave):  
 This is Dave in Illinois.
@@ -1023,10 +1029,10 @@ Okay.
 But if you zero in on that resonance and you are pulsing energy at the same frequency, then you're disturbing the Earth itself. In other words, you can create this small input again, large output. If they hit that window frequency, that's at the right pulsation of already naturally occurring frequencies, they can create a very large output. And that's where when we were talking earlier, could it create a pole shift? Could it create some kind of a magnetic shift or some kind of other, you know, potential disaster? I think the answer is yes. If it's at the right frequency, right energy level, that resonance effect is extremely powerful. Now, going back to the question about Zhirinovsky and what he was saying, I believe this is exactly the class of weapons and weapons similar to this that he was speaking about. And I think the scalar technologies, which is a whole other area that that you know we could spend four hours on on that as well. And it's an area that, from my perspective, I just don't have enough. It would take me another year of research to come back and talk four hours and feel like I could be halfway intelligent about it. But the fact is, that's a whole new area, and there's a lot of things going on in that area. I believe that our government, Soviet government, and other developed governments have those kinds of technologies, but the HAARP system itself generating scalar waves is kind of the wrong word. But scalers is certainly one of the capabilities. When you think of them creating standing waves using two of these, you know, creating those scalar scalar Effects.
 
 [02:05:30] Art Bell:  
-All right, you had a second part of the question.
+All right, you got a second part of the question?
 
 [02:05:32] Caller 8:  
-Oh, that I was just going to tell them. Get a chance, watch a science fiction movie called The Quiet Earth. It's not exactly dealing with this, but it's kind of
+Oh, that I was just going to tell them, if you get a chance, watch a science fiction movie called The Quiet Earth. It's not exactly dealing with this, but it's kind of
 
 [02:05:41] Art Bell:  
 Same idea. All right, thank you, thank you very much for the call. East of the Rockies, you're on the air with Doctor Nick Begich. Hello.
@@ -1215,9 +1221,9 @@ All right, doctor. Hold on just a moment. We'll be right back to you. My guest i
 All right, trying to squeeze squeeze squeeze in as much as we can here, Doctor. from Madison, Wisconsin, you're on the air with Doctor Nick Begich. Hi.
 
 [02:20:26] Caller 15:  
-Thanks to you, Art, for getting this out on the air. Like getting the lottery to get through.
+Thanks to you, Art, for getting this out on the air. It's like getting a lottery to get through.
 
-[02:20:31] Unknown Speaker 1:  
+[02:20:31] Art Bell:  
 Yeah.
 
 [02:20:32] Caller 15:  
@@ -1231,7 +1237,7 @@ What you have here is a much more advanced technology. I mean, it's like compari
 
 It just has the capabilities, you know, are just are just incredible.
 
-And it's you know going back to what they originally built in Wisconsin, it was predominantly a communication device that did have a number of these side effects. But I don't believe at that point in the game that they were really looking so much for that as as maybe just playing with it, trying to see where the perimeters were. But this, I believe, was deliberately designed to create all of these effects that over the last 30 and 40 years they've been building towards. The only thing they were lacking were these last few patents that gave them the capacity to focus that energy and deliver it to the ionosphere, so they could create a global effect. And you know what this speaks to is is a document that we found, and it was the last one of the last documents we found, which was a put together by the United States military, and it's called the Revolution in Military Military Affairs and Conflict Short of War. And it was put out by the U.S. Army War College. And what it discusses is that the in order to introduce these kinds of new technologies, it will require a revolution in the way people view things, and what specifically that means is is that in order to introduce technologies that have these kinds of effects, they have to change the way the American people look at the world. And what they specifically say in that document is that without changing the way Americans look at the world and look at their freedoms, these kinds of new technologies will be resisted. And so in this document that the government put together, it's a 36-page document, well resourced. We provide it as one of our sort of resource materials to book buyers, and it's sort of referenced in the back. But it it really lays out what their intention is, and their intention is to introduce these new weapons by first changing the way the public will view them by creating an environment.
+And it's you know going back to what they originally built in Wisconsin, it was predominantly a communication device that did have a number of these side effects. But I don't believe at that point in the game that they were really looking so much for that as as maybe just playing with it, trying to see where the perimeters were. But this, I believe, was deliberately designed to create all of these effects that over the last 30 and 40 years they've been building towards. The only thing they were lacking were these last few patents that gave them the capacity to focus that energy and deliver it to the ionosphere, so they could create a global effect. And you know what this speaks to is is a document that we found, and it was the last one of the last documents we found, which was a put together by the United States military, and it's called the Revolution in Military Military Affairs and Conflict Short of War. And it was put out by the U.S. Army War College. And what it discusses is that the in order to introduce these kinds of new technologies, it will require a revolution in the way people view things, and what specifically that means is is that in order to introduce technologies that have these kinds of effects, they have to change the way the American people look at the world. And what they specifically say in that document is that without changing the way Americans look at the world and look at their freedoms, these kinds of new technologies will be resisted. And so in this document that the government put together, it's a 36-page document, well resourced. We provide it as one of our sort of resource materials to book buyers, and it's sort of referenced in the back. But it it really lays out what their intention is, and their intention is to introduce these new weapons by first changing the way the public will view them by creating an environment where we will accept them.
 
 [02:23:13] Art Bell:  
 All right, we're we're all Right.
@@ -1302,7 +1308,7 @@ Thank you very much.
 From the High Desert, good night. And we've got one more hour to go, so we will, in most areas, be right back. To get a copy of this program, please take the number down: 1-800-917-4278. Stay right there.
 
 [02:27:53] Art Bell:  
-Well, that was quite literally a mind blower, wasn't it, Doctor Nick Begich from Alaska? Angels Don't Play This HAARP. What an interview! And I'm just getting fax after fax after fax after fax and I know it's going to mean trouble for me. All weekend I'm going to be answering email. Please take down the number if you want a copy of the program. By the way, you know what they do now? They eliminate all the commercials when you get a tape, and they they do a wonderful editing job. You get beautiful cassette versions of the program minus the commercials and news and all the rest of it, and you just get the hard info. And this last four hours was packed with an awful lot of information about something brand new. HAARP. And again, I've got an alert which I may get back in this hour from Stan Daleo, who we will get on probably next week sometime to try and explain this very worrisome alert that he has sent to us regarding what he sees. Other than that, in the news to discuss Bosnia, of course. Here it comes. There is nothing that's going to stop Bosnia. It's on the way. International AIDS Day made the news once again. A lot of other news we could talk about, but it's it's going to be just open line. So, folks, it's all yours. The time that remains is all yours. East of the Rockies, you're on the air. Good morning.
+Well, that was quite literally a mind blower, wasn't it, Doctor Nick Begich from Alaska? Angels Don't Play This HAARP. What an interview! And I'm just getting fax after fax after fax after fax and I know it's going to mean trouble for me. All weekend I'm going to be answering email. Please take down the number if you want a copy of the program. By the way, you know what they do now? They eliminate all the commercials when you get a tape, and they they do a wonderful editing job. You get beautiful cassette versions of the program minus the commercials and news and all the rest of it, and you just get the hard info. And this last four hours was packed with an awful lot of information about something brand new. HAARP. And again, I've got an alert which I may get back in this hour from Stan Deyo, who we will get on probably next week sometime to try and explain this very worrisome alert that he has sent to us regarding what he sees. Other than that, in the news to discuss Bosnia, of course. Here it comes. There is nothing that's going to stop Bosnia. It's on the way. International AIDS Day made the news once again. A lot of other news we could talk about, but it's it's going to be just open line. So, folks, it's all yours. The time that remains is all yours. East of the Rockies, you're on the air. Good morning.
 
 [02:29:28] Caller 17:  
 Hi, Art. I'm glad you enjoyed Nick Begich because I faxed you about him.
