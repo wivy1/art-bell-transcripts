@@ -922,10 +922,10 @@ Mr. Bell.
 Mr. Caller.
 
 [00:50:04] Caller 18:  
-I don't really. I guess you'd call it a prediction. I'm one of the millions of truck driver fans you have out here, and I just want to say thank.
+I don't really. I guess you'd call it a prediction. I'm one of the millions of truck driver fans you have out here, and I just want to say thanks.
 
 [00:50:13] Art Bell:  
-Ah, you're very welcome. Glad to have you along. So, is it a prediction?
+Oh, you're very welcome. Glad to have you along. So, is it a prediction?
 
 [00:50:18] Caller 18:  
 I guess you'd call it, and it's about you.
@@ -1120,7 +1120,7 @@ Seriously, well, ever so often something happens where it just makes everybody, 
 One thing clear in the predictions thus far, they seem to be-you seem to be leaning toward the possibility of an alien craft crashing in the United States, somewhere in the U.S., due to some sort of magnetic anomaly or some other reason. But a alien craft crashing, and it's catching the attention of a lot of listeners. So that's kind of interesting. We'll see if it becomes more of a trend. Again, looking at a few from 2005. Number sixteen was it? There'll be a six and a half earthquake, six point five, west of Los Angeles in August, and I think that's bonk. Correct me if I'm wrong. Seventeen, more stem cell research of the private type. Ding, ding, ding, ding. Well, that sure is going on. Tony Blair, number eighteen. Tony Blair withdraws troops from Iraq. I think. I think that might be a ding. I'm not sure, so I'll tentatively ding it, and I could be wrong. Number nineteen, a major earthquake in California in the desert, bonk. As far as I know, number twenty, a computer breakthrough of the sort that would allow much, much faster computers. That's a definite bonk. In fact, I'd like to note that I think in 2005 there have been not the kind of speed increases and increases in computer efficiency, memory, storage, that sort of thing. Well, in storage we had a pretty big increase, but generally not the kind of increase in computer technology that we've experienced in previous years. Seems to be slowing up a little bit. Number twenty-one, that Mount St. Helens would erupt, and that would be a ding. It wasn't a major eruption, but it did erupt, didn't it? Ding, ding, ding. Number twenty-two that a nuclear plant in Cleveland goes up, thankfully that's bonk. Number twenty-three Bigfoot discovered. Now this is going to be controversial. There were a couple of very big Bigfoot stories, but I think they turned out negatively, so I'm going to bonk it. Number twenty-four Iraq elections. Ding ding ding. They certainly did have them. Number twenty-five a comet dust becomes bad news. In other words, we get some dust back from a comet. Something bad happens. Bonk. Thankfully. Number twenty-six a semi tractor blows up. Well, certainly that is a big ding. There were several semi tractors that blew up in quite a spectacular fashion. Number twenty-seven aliens are proven not to be real, bonk, and number twenty-eight a cruise ship blows up. Now, a cruise ship didn't blow up. A cruise ship was attacked, and suffered from pirates, right? But I don't think any of them blew up that I'm aware of. So I'm going to give it a little ding and a big bonk. If that makes any sense at all. In other words, understanding that something occurred, something major occurred to a cruise ship, deserves some merit. All right, back to predictions for the coming year. First time caller line, you're on the air. Hi.
 
 [00:59:58] Caller 22 (Katie):  
-Hello. I like to make predictions.
+Hello. I like to make a prediction.
 
 [01:00:01] Art Bell:  
 You would, huh? What is your name?

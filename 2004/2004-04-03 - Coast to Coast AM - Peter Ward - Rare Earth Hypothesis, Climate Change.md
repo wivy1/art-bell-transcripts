@@ -606,7 +606,7 @@ And when we lose predictability of agriculture, we are back to ten thousand year
 All right. Having said that, imagine this ten-year flip, and so what do you see happening in the United States? Let us begin here at home.
 
 [01:08:08] Peter Ward:  
-Well, this is we were discussing that. Interestingly enough, I have the TV on too, and CNN has just reported that the president's science advisor denies that the science policy of the White House is driven by a conservative agenda, including studies of climate change. So, it is the perfect storm because I think people are now just waking up to the fact that we do have a big problem with climate change.
+Well, just as we were discussing that, interestingly enough, I have the TV on too, and CNN has just reported that the president's science advisor denies that the science policy of the White House is driven by a conservative agenda, including studies of climate change. So, it is the perfect storm because I think people are now just waking up to the fact that we do have a big problem with climate change.
 
 [01:08:32] Art Bell:  
 I wonder if this comes from the same people who told us that there were weapons of mass destruction in Iran.

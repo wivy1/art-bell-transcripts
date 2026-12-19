@@ -1018,7 +1018,10 @@ Does the police generally, rarely, at the end of a case when it's successfully s
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295.
 
 [00:58:21] Art Bell:  
-Good morning, everybody. I'm Art Bell. Beverly Jaegers is here. She's a sensitive, and she is the real McCoy. And I wanted to take the first part of the program tonight to give you some idea of how much of the real McCoy she really is, and now I've got some questions for her that relate, I guess, to the periphery of what she does, but very, very important questions to me, and I know as well to many of you. So she doesn't know what's coming, by the way. She has no idea. We'll get to that in a moment. Once again, Beverly Jaegers, and hi, Bev.
+Good morning, everybody. I'm Art Bell. Beverly Jaegers is here. She's a sensitive, and she is the real McCoy. And I wanted to take the first part of the program tonight to give you some idea of how much of the real McCoy she really is, and now I've got some questions for her that relate, I guess, to the periphery of what she does, but very, very important questions to me, and I know as well to many of you. So she doesn't know what's coming, by the way. She has no idea. We'll get to that in a moment.
+
+[00:59:02] Art Bell:  
+Once again, Beverly Jaegers, and hi, Bev.
 
 [00:59:05] Beverly Jaegers:  
 Hi.
@@ -1333,7 +1336,10 @@ I understand fully. They'd be suspicious, even. Yes. Beverly, hold on. We're at 
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:18:34] Art Bell:  
-And the Real McCoy. Beverly Jaegers is here. She is an intuitive, a sensitive, or if you must, I suppose, a psychic. But she doesn't like that. Those are just words, and they describe an ability that she has, everybody has, and that includes you. So, what we're going to do is open the phone lines here in a moment and let you ask her whatever you want. One exception: we are not doing readings. In other words, this is not the psychic hotline you're tuned into tonight. So, no individual readings, but any questions you have of the nature that I've been asking, or about doing this or doing what she does, whether it's you doing it or others doing it, that kind of question, all of those are absolutely welcome. Like that spot. All right, we're going back now to Beverly Jaegers. In a moment, we're going to open the lines for you to ask her questions. Coming right up. That is, if you're up for it, Beverly.
+And the Real McCoy. Beverly Jaegers is here. She is an intuitive, a sensitive, or if you must, I suppose, a psychic. But she doesn't like that. Those are just words, and they describe an ability that she has, everybody has, and that includes you. So, what we're going to do is open the phone lines here in a moment and let you ask her whatever you want. One exception: we are not doing readings. In other words, this is not the psychic hotline you're tuned into tonight. So, no individual readings, but any questions you have of the nature that I've been asking, or about doing this or doing what she does, whether it's you doing it or others doing it, that kind of question, all of those are absolutely welcome. Like that spot.
+
+[01:19:42] Art Bell:  
+All right, we're going back now to Beverly Jaegers. In a moment, we're going to open the lines for you to ask her questions. Coming right up. That is, if you're up for it, Beverly.
 
 [01:19:53] Beverly Jaegers:  
 Well, you ask wonderful questions, hon.
@@ -2637,7 +2643,10 @@ As the old saying goes, don't touch that dial.
 Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255 East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. And the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Ghost to Ghost AM with Art Bell from the Kingdom of Nye.
 
 [02:19:00] Art Bell:  
-You might tell your friends tonight, Ghost to Ghost AM. I call it. It's nothing but ghost stories all night long, all night long tonight. And it was by request. Somebody requested last week we do it. I thought, sure, why not? It's been a while. About time to do it again. It's a very interesting show to hear for a variety of reasons, and the chief in my mind being that if there is something that comes after this life, this is one of the the definite areas of proof that is before us, if we listen, and if you listen tonight, you will come away convinced that we are more than our physical selves, because the evidence is really quite strong. All right, final segment coming up. Here we go. First, Tom, caller line, you're on the air. Hello.
+You might tell your friends tonight, Ghost to Ghost AM. I call it. It's nothing but ghost stories all night long, all night long tonight. And it was by request. Somebody requested last week we do it. I thought, sure, why not? It's been a while. About time to do it again. It's a very interesting show to hear for a variety of reasons, and the chief in my mind being that if there is something that comes after this life, this is one of the the definite areas of proof that is before us, if we listen, and if you listen tonight, you will come away convinced that we are more than our physical selves, because the evidence is really quite strong. All right, final segment coming up.
+
+[02:20:00] Art Bell:  
+Here we go. First-time caller line, you're on the air. Hello.
 
 [02:20:04] Caller 15 (Mike):  
 Hello, Art.

@@ -1650,7 +1650,7 @@ Yes, yes. He stated that they're going to be excavating next to the Great Pyrami
 No, no, no, no. It's inside the pyramid. Actually, an expedition inside the pyramid.
 
 [02:43:37] Caller 6:  
-What expedition?
+Oh, an expedition?
 
 [02:43:38] Sean David Morton:  
 Yeah, an expedition where they are going to excavate a tunnel, a shaft that they found inside the pyramid, adjacent to the queen's chamber in the Great Pyramid of Giza. And they and Hawass now claims that they are going to be searching in 2005 for what they believe will be the tomb of Pharaoh Khufu, who supposedly built the pyramid, or Cheops as he was called in the Greek, and that they think that now his burial chamber might be actually somewhere inside the Great Pyramid.
