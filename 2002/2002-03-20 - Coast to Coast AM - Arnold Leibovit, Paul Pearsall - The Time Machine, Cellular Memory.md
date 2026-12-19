@@ -65,7 +65,7 @@ Well, and the influence that movies have on America.
 Right, exactly, and it. One one fellow, the publisher of Starlog magazine, Kerry O'Quinn, wrote a beautiful, touching article after George Pal passed away, calling his effect on films, filmmakers, and audiences a ripple effect. Where he he made the analogy of how Pal influenced not just filmmakers but writers, Ray Bradbury, Robert Bloch, Robert Heinlein, Harlan Ellison. Talked about how Pal influenced the industry, the science of the industry, like astronauts, Gene Roddenberry, and all of these different effects, just the ripple effect. So he really was the father of the science fiction movie.
 
 [00:09:51] Art Bell:  
-But to remake this, to remake something as classic as this, some decision. I should tell you, I had an unsolicited call last night during an open line session where somebody said I just got back from seeing the Time Machine. So I asked him, "What do you think?" He said, "Oh, totally excellent." He said, "I said, did it? As you know, I haven't seen it yet. Did it? You know, sort of go true to form of the original movie?" He said, "Yes, but with much better special effects." And so he just really gave it a total thumbs up last night.
+But to remake this, to remake something as classic as this, some decision made. I should tell you, I had an unsolicited call last night during an open line session where somebody said I just got back from seeing the Time Machine. So I asked him, "What do you think?" He said, "Oh, totally excellent." He said, "I said, did it? As you know, I haven't seen it yet. Did it? You know, sort of go true to form of the original movie?" He said, "Yes, but with much better special effects." And so he just really gave it a total thumbs up last night.
 
 [00:10:23] Arnold Leibovit:  
 Well, that's wonderful. It was a tough decision, Art. I actually didn't want to remake the movie? In the very beginning, we had talked about. I talked to Mrs. Pal about this at length. We were, we were. I was very, very aware of the love that the people have for the original movie, and and it really is a classic. Certainly, there's elements today that are flawed when you look at it, but it had a charm and and an innocence in that day, which was quite extraordinary. And Mrs. Pal and I basically said, you know, maybe we shouldn't redo it. She was concerned about revenue that she might lose because she's in her, you know, she was in her 80s at that time. Now she's in her 90s.
@@ -566,7 +566,10 @@ Thank you. I hope to talk to you again.
 You will. Take care. All right. Arnold Leibovit, executive producer of Warner Brothers and DreamWorks' The Time Machine. Coming up, Dr. Paul Pearsall. We'll talk about organs that have been transplanted and memories that appear to be going with them. It's a remarkable topic. So, don't touch that dial.
 
 [00:44:47] Art Bell:  
-By the way, Phaedra was a very ill-fated Greek goddess. Just thought you might want to know that fact. Coming up in a moment, we've talked about it a few times on this program, and we've heard a couple of stories about people who have had organ transplants, and then suddenly, somehow, have begun to acquire the traits, even the memories, of the donor. They're incredible stories. That's where we're going tonight. But Dr. Paul Pearsall is a licensed clinical neuro-I'm going to have to get through the psychoneuroimmunologist, clinical professor at the University of Hawaii, member of the board of the State of Hawaii Consortium for Integrative Healthcare, and senior research advisor of the Human Energy Systems Lab at the University of Arizona. He is the, or rather, on the clinical advisory board of the cultural healing program at a hill center that I'd rather not try and pronounce on the island of Oahu. He is president and CEO of Ho’ala Hou, which I just slaughtered, a nonprofit research institute studying the application of ancient Hawaiian principles to modern living, working, loving, and health. He is a frequent consultant to national and international media, including CNN, Dateline, 20/20, and the BBC. Boy, do I depend on the BBC for a lot of stuff I can't get here. Dr. Pearsall graduated as distinguished scholar from the University of Michigan. Did postgraduate training at the Harvard and Albert Einstein Schools of Medicine. Wow. Designed and served as chief of the award-winning psychiatric clinic at Sinai Hospital, was director of behavioral medicine at Beaumont Hospital, professor of clinical psychiatry and neurosciences at the Wayne State University School of Medicine, has authored over 300 professional journal articles and 14 bestselling books, all of which have been translated into several languages. His current book, just released, is titled "Miracle in Maui," a description of His Own Miracle Cure from stage 4 cancer. That's almost goodbye time, folks. And the combination, the modern science and ancient Hawaiian principles underlying miracles. So, in a moment, Doctor Paul Pearsall, stay right there. Okay, Doctor Pearsall, welcome to the program.
+By the way, Phaedra was a very ill-fated Greek goddess. Just thought you might want to know that fact. Coming up in a moment, we've talked about it a few times on this program, and we've heard a couple of stories about people who have had organ transplants, and then suddenly, somehow, have begun to acquire the traits, even the memories, of the donor. They're incredible stories. That's where we're going tonight. But Dr. Paul Pearsall is a licensed clinical neuro-I'm going to have to get through the psychoneuroimmunologist, clinical professor at the University of Hawaii, member of the board of the State of Hawaii Consortium for Integrative Healthcare, and senior research advisor of the Human Energy Systems Lab at the University of Arizona. He is the, or rather, on the clinical advisory board of the cultural healing program at a hill center that I'd rather not try and pronounce on the island of Oahu. He is president and CEO of Ho’ala Hou, which I just slaughtered, a nonprofit research institute studying the application of ancient Hawaiian principles to modern living, working, loving, and health. He is a frequent consultant to national and international media, including CNN, Dateline, 20/20, and the BBC. Boy, do I depend on the BBC for a lot of stuff I can't get here. Dr. Pearsall graduated as distinguished scholar from the University of Michigan. Did postgraduate training at the Harvard and Albert Einstein Schools of Medicine. Wow. Designed and served as chief of the award-winning psychiatric clinic at Sinai Hospital, was director of behavioral medicine at Beaumont Hospital, professor of clinical psychiatry and neurosciences at the Wayne State University School of Medicine, has authored over 300 professional journal articles and 14 bestselling books, all of which have been translated into several languages. His current book, just released, is titled "Miracle in Maui," a description of His Own Miracle Cure from stage 4 cancer. That's almost goodbye time, folks. And the combination, the modern science and ancient Hawaiian principles underlying miracles. So, in a moment, Doctor Paul Pearsall, stay right there.
+
+[00:47:24] Art Bell:  
+Okay, Doctor Pearsall, welcome to the program.
 
 [00:47:26] Paul Pearsall:  
 Aloha, thanks for having me.
@@ -587,7 +590,7 @@ On the main island.
 Yep. All right. Ah, you are going to talk about something that is just absolutely it just rivets me. Ah, because there's just appears to be so much that we don't understand about ourselves, and it you know to the average person, Doctor, it seems utterly impossible that any sort of memory or any sort of anything could transfer in one of our lower organs, our heart, our liver, our lungs - something like that - is just you know it's nice to have, but it's not the brain, or at least we we didn't think that it was the brain, or that it was any could possibly be. I mean, it's science fiction almost to imagine there could be transference of any kind of memory with the transference of just an organ. But but do you believe that to be true?
 
 [00:48:33] Paul Pearsall:  
-Well, I you have so many really excellent scientists on your show, and I don't think it really matters what I believe. I think what really matters is what does the data show us.
+Well, I know you have so many really excellent scientists on your show, and I don't think it really matters what I believe. I think what really matters is what does the data show us.
 
 [00:48:42] Art Bell:  
 Huh.
@@ -761,7 +764,7 @@ That's right. That's why I'm so appreciative to have the time to share this beca
 And I'm going to tell you something. As somebody who does a nightly talk show, I'm a little disappointed in some ways in the American media because what I'm finding, and of course I deal with stories, you know, that are out on the edge of every field. Right. I'm finding that I'm getting more interesting current data from the BBC than I am from American major outlets of a similar size. I mean, it's not even a close call. They're all over a lot of stories, and it just I'm kind of sorry I have to go to the BBC to get these things. I wish I could be getting them from CBS and NBC. And
 
 [01:00:24] Paul Pearsall:  
-For you, right? They were the first ones to pick this up. There you are. To Oxford to present it. There you are. Over there for four years.
+Well, you're right. They were the first ones to pick this up. There you are. To Oxford to present it. There you are. Over there for four years.
 
 [01:00:29] Art Bell:  
 Yeah.
@@ -773,7 +776,7 @@ There you are, the first mainland show to cover this topic in any detail with me
 You're kidding.
 
 [01:00:36] Paul Pearsall:  
-The first one when they had this book come out. You know how authors push for to get on shows and they want a PR. My concern is to get this data out. And Gary Schwartz and I published this article more than two years ago, and now just now some of the media is picking this up.
+The first one when they had this book come out. You know how authors push for it, to get on shows and they want a PR. My concern is to get this data out. And Gary Schwartz and I published this article more than two years ago, and now just now some of the media is picking this up.
 
 [01:00:52] Art Bell:  
 But I mean, this is the great America. This is the place that everybody comes when they're really sick. You know, as a last ditch effort, they fly if they can afford it. They fly to America and they go to the very best. And and so how can this be?
@@ -794,7 +797,7 @@ I'm hoping for that, by the way.
 Me too.
 
 [01:02:08] Paul Pearsall:  
-Yeah, I said, I know when they diagnosed me with stage 4 cancer. I never smoked. I don't swear. I think I'm a nice guy. I do everything to aloha and caring, and I thought, and they misdiagnosed my cancer miserably. So I think what happened in medicine, and certainly it offers many miracles and modern things to do, but it tends not to be a blended medicine that looks into the things that you and I will examine tonight.
+Yeah, I said, I know when they diagnosed me with stage 4 cancer. I never smoked. I don't swear. I think I'm a nice guy. I do everything to show aloha and caring, and I thought, and they misdiagnosed my cancer miserably. So I think what happened in medicine, and certainly it offers many miracles and modern things to do, but it tends not to be a blended medicine that looks into the things that you and I will examine tonight.
 
 [01:02:35] Art Bell:  
 I I do I I guess I do want to ask you about being diagnosed with the stage four cancer and for being who you are, being a doctor yourself. Hold on, doctor, we're at the bottom of the hour. You can only you know it's hard to imagine how a doctor who would fully understand the implications of a diagnosis of stage four cancer would take the news. Probably not very well. I or perhaps I should broaden it and say that most doctors would not accept that news very well at all. Perhaps not even as well as the average person. I don't know. We'll ask. Anyway, Doctor Paul Pearsall is my guest, and we are going to be telling you some fascinating stories. And by the end of the night, you'll believe something you did not believe before. I'm Art Bell. This is Coast to Coast AM.
@@ -1567,7 +1570,7 @@ And you'll feel the hearts fall into sync. They will start to come into sync. Wh
 So much we have to learn. So much we don't know. And I just, you know, a lot of people are going to. Some people will react angrily to this. You know, I can see that in some of what I'm reading here. Some react angrily. They don't want to believe this, and I, I guess I, I do understand why they don't want to believe it. It just, it's, it's too shocking to everything they've believed all their lives,
 
 [02:01:34] Paul Pearsall:  
-Because the brain is telling them that. I'm not being facetious when I say the brain is concerned with self. It thinks I'm going to protect me. This can't be true. This is impossible. This how could this happen? I know you've had Dr. Larry Dossey on your show, and he wrote a brilliant article called "The Right Man Syndrome." He talked about the right men who constantly extend the research goalposts, who won't open their mind and hearts to these such things as non-locality. For heaven's sakes, our Bell's theorem that says that two things once attached are attached forever across time and space, which is quantum physics fact, blows some people's minds. That's a very hard to accept. Yet we know that that's good quantum physics. So even Einstein couldn't accept quantum physics. So we have to start really thinking differently. It's been the purpose of your show for years.
+Because the brain is telling them that. I'm not being facetious when I say the brain is concerned with self. It thinks I'm going to protect me. This can't be true. This is impossible. This how could this happen? I know you've had Dr. Larry Dossey on your show, and he wrote a brilliant article called "The Right Man Syndrome." He talked about the right men who constantly extend the research goalposts, who won't open their mind and hearts to these such things as non-locality. For heaven's sakes, our Bell's theorem that says that two things once attached are attached forever across time and space, which is quantum physics fact, blows some people's minds. That's a very hard concept to accept. Yet we know that that's good quantum physics. So even Einstein couldn't accept quantum physics. So we have to start really thinking differently. It's been the purpose of your show for years.
 
 [02:02:28] Art Bell:  
 Then how? What about some cutting edge research that's going on now? The kind of stuff where they're going to either grow hearts that will work in humans or grow human organs like hearts in pigs.
@@ -1618,7 +1621,7 @@ Really?
 Absolutely. So we're saying that's why we want to study this. But our answer to this is, please understand what we're saying. We're talking about transplant, but we're also saying that the heart is a miraculous organ. We are already exchanging our consciousness with one another all the time. That heart consciousness. You can't tell me, Art, that even over the phone, thousand miles away, when you're talking to a guest, that you don't have some kind of sense of the energy. If I can use that word.
 
 [02:07:08] Art Bell:  
-Oh no, I do. I do. Hold it right there. We'll be right back. Doctor Paul Pearsall is my guest. Ah, this is remarkable. I'm Art Bell. Good morning.
+Oh no, I do. I do. I'll hold it right there. We'll be right back. Doctor Paul Pearsall is my guest. Ah, this is remarkable. I'm Art Bell. Good morning.
 
 [02:09:28] Art Bell:  
 You probably never heard anything like this, which is a good thing. I'm Art Bell, and Dr. Paul Pearsall will be right back. Once again, Dr. Paul Pearsall, Doctor, I'm getting a lot of questions on the computer screen that sort of follow where we were going with, you know, the discussion of consciousness, which for many people will automatically flow into the word soul, and so a lot of people are asking questions like, what if by using another person's organ, the soul of that other person essentially remains until the death of the recipient? Has this ever been discussed? It's touchy ground, I know.
@@ -1771,7 +1774,7 @@ That's true.
 Think of it.
 
 [02:16:20] Art Bell:  
-What it is?
+That's what it is.
 
 [02:16:21] Paul Pearsall:  
 We bypassed it. We lost it for a while. One of the things I learned is how stupid a researcher can be. Is our patients with donors, recipients - excuse me - would say to me, "Please, when they know I'm open to this kind of talk, not to the other doctors. I'm always the weird one. They'll tell this to. Please, doctor, let me say a very long goodbye to my heart and thank it for what it did." We have to understand that heart will beat sometimes for minutes and longer outside the body.
@@ -2315,7 +2318,13 @@ That's the way to do it.
 When I was a teenager, I read the teachings of an Indian spiritual teacher who said that whenever people say " I" from all over the world say " I" referring to themselves, they point to the same spot, two digits to the right of the center of the chest, between the two breasts. So I've observed this for about 25 years now, and 100% of the time, when people have said " I" without thinking and instinctively, they have always pointed to the same spot. And so, I was just wondering if Dr. Pearsall has ever observed to see, in terms of the seat of consciousness, where people with their finger actually point to automatically, even young children from all over the world when they say " I."
 
 [02:46:09] Paul Pearsall:  
-We we tested even Art on that earlier in the show, and he did that. And it worked. And it absolutely works. And and it's funny. Not only that, when we when we tell somebody a very funny joke and it's really they'll touch there, point there. If it's a shock or a sad thing, you've seen that. Oh my goodness. Oh my gosh.
+We we tested even Art on that earlier in the show, and he did that.
+
+[02:46:12] Art Bell:  
+And it worked.
+
+[02:46:13] Paul Pearsall:  
+And it absolutely works. And and it's funny. Not only that, when we when we tell somebody a very funny joke and it's really they'll touch there, point there. If it's a shock or a sad thing, you've seen that. Oh my goodness. Oh my gosh.
 
 [02:46:26] Art Bell:  
 Yes.
