@@ -2984,10 +2984,10 @@ Yeah, I worked for Cable Plus. That's established out here. Its home office is i
 My education consists of high school and a couple of years of college.
 
 [03:07:23] Caller 50 (Ken):  
-Oh, so you went to like a junior college and received a
+Oh, so you went to like a junior college and received a A?
 
 [03:07:26] Art Bell:  
-A. University of Maryland.
+University of Maryland.
 
 [03:07:27] Caller 50 (Ken):  
 Oh, really? I was always curious about that. Okay, Art. Well, you have a good morning.
@@ -3001,11 +3001,8 @@ Good morning. Hello. I'm calling from KENI up here in Anchorage,
 [03:07:47] Art Bell:  
 Anchorage, Alaska,
 
-[03:07:49] Caller 51:  
-Land of
-
 [03:07:49] Art Bell:  
-The midnight sun.
+Land of the midnight sun.
 
 [03:07:51] Caller 51:  
 Right, and it's still still rather light outside here. Not quite like Fairbanks, where you'll be going, but.
@@ -3014,7 +3011,13 @@ Right, and it's still still rather light outside here. Not quite like Fairbanks,
 Ah, well, let's see. What time is it up there now?
 
 [03:08:02] Caller 51:  
-Right now it's 2:40. 2:40 in the morning, and sun just kind of gets gets real low, you know, and goes up goes beyond the horizon, but the light effect still here.
+Right now it's 2:40.
+
+[03:08:04] Art Bell:  
+2:40 in the morning.
+
+[03:08:05] Caller 51:  
+And sun just kind of gets gets real low, you know, and goes up goes beyond the horizon, but the light effect still here.
 
 [03:08:13] Art Bell:  
 I wonder. Hey,

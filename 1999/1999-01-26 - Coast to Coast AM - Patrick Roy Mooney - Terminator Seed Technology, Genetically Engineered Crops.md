@@ -2553,7 +2553,7 @@ Play it- Hold on, hold on, hold on. I understand. Hold on, we'll be right back.
 [03:04:44] Art Bell:  
 All right, this guy's name is Frodo. Frodo lives 202 feet in the air in a tree. I mean, this is the story I'm getting. Now, I bet you Frodo is not awake at this hour, and probably doesn't have his cell phone on, but I am going to. I'm gonna. I think I'm going to try and call Frodo and see what we get. I hope I don't wake somebody up in the middle of the night or something.
 
-[03:05:09] Unknown Speaker 3:  
+[03:05:09] Unknown Speaker 3 (recording):  
 The defense of Fall Creek continues. Please leave a detailed message for Frodo, any of the trolls or Ewoks, or for the ancient old growth trees here at Fall Creek. Peace.
 
 [03:05:20] Art Bell:  

@@ -1128,11 +1128,14 @@ I don't blame you a bit.
 [01:52:59] Caller 13:  
 Got to watch out for the turtles too this time of year.
 
-[01:53:02] Art Bell:  
-Well,
-
 [01:53:02] Caller 13:  
-Coming ashore. No, no. What turtle? You mean big monster turtles or something? No, the ones laying their eggs.
+Well, coming ashore.
+
+[01:53:03] Art Bell:  
+No, no. What turtle? You mean big monster turtles or something?
+
+[01:53:07] Caller 13:  
+No, the ones laying their eggs.
 
 [01:53:09] Art Bell:  
 Oh, I see.

@@ -2505,10 +2505,10 @@ Well, I thought that I had a caller who called it. Yeah,
 I was listening to that.
 
 [02:19:38] Art Bell:  
-Did you put any money on Editor's? No,
+Did you put any money on Editor's?
 
 [02:19:41] Caller 27:  
-But I was trying to get through to to Art Bell's OTB that same night that he was on, and let him know that I heard him say that I was in horse racing for a few years, and so that caught my ear. I think that was pretty interesting.
+No, but I was trying to get through to to Art Bell's OTB that same night that he was on, and let him know that I heard him say that I was in horse racing for a few years, and so that caught my ear. I think that was pretty interesting.
 
 [02:19:54] Art Bell:  
 Oh yes, indeed.
