@@ -365,7 +365,7 @@ Well, they may have.
 You're suggesting. Yeah, you seem to be suggesting invisibility in this dimension, and the ground shakes and the twigs break and they make footprints, but there's nothing to see.
 
 [00:30:14] Rob Riggs:  
-But they may also be able to do. I mean, that may be like an intermediary, you see, between being in this space-time frame and going to another one, because what they may be dealing with is elements of perception and ambient energy fields involved with perception that we're basically ignorant of. And this is something our you know our neuroscientists are just beginning to understand about how parts of the brain work in terms of how we organize the perception of an external objective reality, and the you know the temporal lobe and so on. This is what Dr. Persinger has done, some you know admirable work in terms of how the temporal lobes work in regard to organizing our perception of external reality. And his theory is that something interferes with that process, and usually he postulates that it's these unusual energies. You know, like I say, and Swan says that the first thing that will happen is there will be a sense of an unusually strong energy field in an area before the wild man shows up.
+But they may also be able to do. I mean, that may be like an intermediary, you see, between being in this space-time frame and going to another one, because what they may be dealing with is elements of perception and ambient energy fields involved with perception that we're basically ignorant of. And this is something our you know our neuroscientists are just beginning to understand about how parts of the brain work in terms of how we organize the perception, the perception of an external objective reality, and the you know the temporal lobe and so on. This is what Dr. Persinger has done, some you know admirable work in terms of how the temporal lobes work in regard to organizing our perception of external reality. And his theory is that something interferes with that process, and usually he postulates that it's these unusual energies. You know, like I say, and Swan says that the first thing that will happen is there will be a sense of an unusually strong energy field in an area before the wild man shows up.
 
 [00:31:31] Art Bell:  
 We see in a certain spectrum.
@@ -1229,7 +1229,7 @@ Uh-huh.
 Yes.
 
 [01:19:15] Rob Riggs:  
-I told her so. I mean, we got them right here. We got them in Texas.
+I told her, I said, we've got them right here. We got them in Texas.
 
 [01:19:21] Art Bell:  
 I think it would be a very profitable area of investigation for her.
@@ -1888,7 +1888,7 @@ Yeah,
 I've never heard of Bigfoot doing that.
 
 [01:53:39] Art Bell:  
-Right. Yeah. Or is there not any stones down in Big Thicket?
+Of course, there are not any stones down in Big Thicket.
 
 [01:53:42] Rob Riggs:  
 I know. It's all swamp.
@@ -1993,7 +1993,7 @@ I'm in Beaumont, Texas.
 All right.
 
 [01:58:10] Caller 9:  
-Mr. Bell, Mr. Riggs, it's a pleasure to meet y'all. It's been I've listened to you all the time, and I just want to let y'all know that I was at Bragg Road tonight. Thanks. Great. I actually listened to the broadcast.
+Mr. Bell, Mr. Riggs, it's a pleasure to meet y'all. It's been I've listened to you all the time, and I just want to let y'all know that I was at Bragg Road tonight. In fact, I actually listened to the broadcast.
 
 [01:58:23] Art Bell:  
 You were at Bragg Road tonight?

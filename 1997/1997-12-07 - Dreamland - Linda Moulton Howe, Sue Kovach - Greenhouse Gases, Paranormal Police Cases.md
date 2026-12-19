@@ -176,7 +176,7 @@ Right. At that time of night, too, generally things are slow.
 That's it.
 
 [00:24:02] Sue Kovach:  
-Around, they're looking, they're looking, they're looking, and sure, they're going to see a lot.
+They're around, they're looking, they're looking, they're looking, and sure, they're going to see a lot.
 
 [00:24:07] Art Bell:  
 So, what, for example, in that area, UFOs, have you found, or is in the book, with regard to what police have seen?
@@ -677,7 +677,7 @@ Right. That that would have been as of April 15th of '97. All missing people tha
 101,000 people. Long.
 
 [00:57:16] Sue Kovach:  
-Good.
+Gone.
 
 [00:57:17] Art Bell:  
 That's astounding.

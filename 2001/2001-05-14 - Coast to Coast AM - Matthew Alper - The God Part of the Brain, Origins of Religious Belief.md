@@ -792,7 +792,7 @@ Yeah, but aren't a lot of these impulses- let's take the 10 loaves of bread.
 Uh huh.
 
 [01:30:55] Art Bell:  
-Aren't they much more basic than frontal lobe considerations? In other words, the reptilian portion of our brain is what considers the ten loaves of bread. Is it not?
+Aren't they much more basic than frontal lobe considerations? In other words, our reptilian portion of- the reptilian portion of our brain is what considers the ten loaves of bread. Is it not?
 
 [01:31:09] Matthew Alper:  
 Well, in times of normal fight or flight stance, we're not in recession. There's a balance of community of population growth where we usually keep a pace where there's the right number of loaves for the right number of people.
@@ -951,7 +951,7 @@ I'm sorry. Is this any better?
 Much better. Thank you.
 
 [01:51:31] Caller 5 (Margaret):  
-Okay. Number one, as an atheist, Art, I really have to object to your apparent contention that without the fear of hell, we'd all turn into raging sociopaths. I'm not just because I'm an atheist.
+Okay. Number one, as an atheist, Art, I really have to object to your apparent contention that without the fear of hell, we'd all turn into raging sociopaths. I'm not a sociopath just because I'm an atheist.
 
 [01:51:46] Art Bell:  
 I simply referred, ma'am Margaret, to the Brookings report, which did a study on the impact socially of alien presence, and what it would do to society. Well, that's nothing compared to what we're talking about tonight, in my opinion.

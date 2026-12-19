@@ -810,7 +810,10 @@ That's a good thing to hope for.
 Well, we love you, Art.
 
 [00:50:47] Art Bell:  
-Take care. That's a good thing to hope for. East of the Rockies, you're on the air. Hello.
+Take care. That's a good thing to hope for. East of the Rockies, you're on the air.
+
+[00:50:52] Caller 9 (Stephen):  
+Hello.
 
 [00:50:53] Caller 9 (Stephen):  
 Art, this is Stephen in Richmond, Virginia. How you doing tonight?

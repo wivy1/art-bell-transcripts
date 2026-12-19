@@ -77,10 +77,10 @@ Yes, I can imagine, like when doves cry, only you could see it. So, whatever it 
 Exactly, and it wasn't a violent argument, but you know, maybe to a being like me, any argument would have been. And it propelled me into the body, and that experience shut down, but it wasn't forgotten. And we'll go forward some years to when I was living in Washington State near Mount Rainier. This would have been around 1960.
 
 [00:22:44] Art Bell:  
-Okay. Okay, that
+Okay.
 
 [00:22:45] R. Scott Lemriel:  
-Far back at a time when you know extraterrestrial craft were being seen all over the planet, especially around that mountain. I think there was a Piper Cub pilot there that saw them and photographed some in a group or a squadron. He coined the phrase "flying saucer."
+Okay, that far back at a time when you know extraterrestrial craft were being seen all over the planet, especially around that mountain. I think there was a Piper Cub pilot there that saw them and photographed some in a group or a squadron. He coined the phrase "flying saucer."
 
 [00:22:57] Art Bell:  
 I actually remember those sightings. Yes,
@@ -356,7 +356,7 @@ Oh, I'm not saying there wasn't an Adam or an Eve. I'm not getting into that con
 So it might have been Adam and Eve's seire,
 
 [00:39:48] R. Scott Lemriel:  
-Correct? I mean, we're getting back into the real origins.
+Correct. I mean, we're getting back into the real origins of the Earth.
 
 [00:39:51] Art Bell:  
 Yeah. In other words, what you're telling me is that the seeding of humanity here on Earth was done by these Seres, yes?
@@ -521,7 +521,7 @@ By that you mean a world government?
 Yes, with the establishment of the National Security Act in this country under Truman. That's where it began. Because if you think about it, if you create, not really legally, because the proper voting majority never voted on this stuff, if you create a system that only a few privileged people are allowed to know what's going on in that system, then that throws a third balance of power, the Supreme Court, completely into the toilet. It's not there because they're not allowed to look into any of that stuff. That's then. So he knew about extraterrestrial contacts, and then it was passed on to Eisenhower, which I know you know about this. What a lot of people don't know is that Eisenhower met with two races, two types of beings. The first one he met with were benevolent human, and they offered to change this world. They don't force their will on people. They offered to give us the technology, spacefaring technology, and let us play among the stars. But they had one requirement, and this is true: nuclear weapons, radioactive isotopes are illegal outside of this planet. No one in their right mind would ever use or create anything if it got out of its lead container would kill everybody. That's not the power source they use. That's not how they get around.
 
 [00:54:11] Art Bell:  
-That's good to know. Good to know.
+That's good to know, I think. Good to know.
 
 [00:54:13] R. Scott Lemriel:  
 They do not use radioactive machinery to get around.
@@ -740,7 +740,7 @@ No. Get into that one, we'll be here all night. No,
 Well, we'll be here until tomorrow anyway.
 
 [01:09:05] R. Scott Lemriel:  
-Oh yeah, yeah. No, I'm on to get to this stuff because this is stuff that you and all the listeners on this radio show on this planet once knew. That's a big statement. It means that they don't really know what they're supposed to know right now.
+Oh yeah, yeah. No, I wanted to get to this stuff because this is stuff that you and all the listeners on this radio show on this planet once knew. That's a big statement. It means that they don't really know what they're supposed to know right now.
 
 [01:09:21] Art Bell:  
 Well, I've got to tell you the truth. As I listen to what you're saying, I don't feel like I once knew it. I do. Here's what I do feel. I do feel that there is something grand that we don't know. Something about our own beginnings that we have drastically wrong. That we don't understand. So you know, I've got to allow that what you're saying could well be because I do have that general feeling that something really big is missing from our knowledge.
@@ -1552,8 +1552,11 @@ Okay.
 [02:02:33] Caller 5:  
 Thank you.
 
-[02:02:34] Art Bell:  
-For setting themselves up. Okay. All right. Thank you, ma'am.
+[02:02:34] R. Scott Lemriel:  
+For setting themselves up.
+
+[02:02:36] Art Bell:  
+Okay. All right. Thank you, ma'am.
 
 [02:02:38] R. Scott Lemriel:  
 All right. They won't set themselves up that way.
@@ -1913,13 +1916,13 @@ You guys are expecting me to have a spaceship land in front of you while we're t
 That would be fantastic. Telling us to go out and like hunt in the dawn. I mean, honestly, with your intruder problem, what you need is a good security system, maybe a couple security guards. You know, maybe some old retired military personnel like myself. That's what I've done. You don't need some weird third dimensional or fourth dimensional creature who may or may not exist. I am willing.
 
 [02:19:17] Art Bell:  
-I am willing, sir. I'm willing. Stuff,
+I am willing, sir.
 
 [02:19:19] Caller 8 (Steve):  
-But
+I'm willing to accept stuff, but nothing like he's talking about.
 
-[02:19:19] Art Bell:  
-Nothing like he's talking about. Listen to me for a second. I am willing to accept the fantastic. That's what this show is all about: examining the possibility of the fantastic, and I'm willing to accept it. I just want some kind of proof, something that says, "Hey, look, this is real."
+[02:19:21] Art Bell:  
+Listen to me for a second. I am willing to accept the fantastic. That's what this show is all about: examining the possibility of the fantastic, and I'm willing to accept it. I just want some kind of proof, something that says, "Hey, look, this is real."
 
 [02:19:39] R. Scott Lemriel:  
 If you begin to send out the HU under your own efforts, of your own will, you'll get that proof. There isn't any other way I know.

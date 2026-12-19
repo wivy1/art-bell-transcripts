@@ -631,13 +631,19 @@ Dr. Mack is not a blind to the possibility that these creatures, whatever they a
 Certainly, if they had been interacting with our species for a long, long time, they would know very well the materials on this, on this plane, our Earth.
 
 [00:47:56] Art Bell:  
-Sure, they would.
+Sure, they would use them.
 
 [00:47:56] Karla Turner:  
 Wherever they come from, if they came from another planet, if they came from another dimension, if they came from a dimension parallel to ours on this planet, those are all possibilities because we don't have any answers. And they certainly behave as if they dimensional hop. In a sense, they manipulate dimension. They, they manipulate time. There's no doubt about that. And their physical activities, as we've observed them, show they've manipulate spatially.
 
 [00:48:19] Art Bell:  
-All right. In your book, Taken, you go into eight separate cases. Right. Apparently, all women.
+All right. In your book, Taken, you go into eight separate cases.
+
+[00:48:24] Karla Turner:  
+Right.
+
+[00:48:25] Art Bell:  
+Apparently, all women.
 
 [00:48:26] Karla Turner:  
 Yeah. This, this time around, I focused on eight different women's cases. I thought it gave- one of the points of doing this project was to give an adequate sampling of in-depth reports so that correlations and comparisons could be made. And I thought it was one more factor that was part of the correlation process that these cases all happen to be women.
@@ -1094,10 +1100,10 @@ Redding, California.
 Okay.
 
 [01:18:02] Caller 5:  
-Doctor Turner, yes, I have had an experience, like when your husband said that he was driving in the car, and with his parents or something, with his
+Doctor Turner, yes, I have had an experience, like when your husband said that he was driving in the car, and with his parents or something?
 
 [01:18:12] Karla Turner:  
-Father.
+With his father.
 
 [01:18:13] Caller 5:  
 Yeah, and I, I don't know how to describe it, but I've had a really similar experience, right down to the scar on the back of my leg. Mm. And I was wondering, aside from insatiable curiosity, is there more, like altruistic reason you can give me for pursuing something like this, and what I should do?
@@ -1354,9 +1360,12 @@ Exactly. Fear incapacitates your ability to react rationally.
 It does. It's true. On the toll-free line, you're on the air with Doctor Turner. Good evening. No, you're not. On the wild card line, you're on the air with Doctor Turner.
 
 [01:32:30] Caller 11 (Radio Free America):  
-Hi. Radio Free America.
+Hi.
 
-[01:32:32] Art Bell:  
+[01:32:31] Art Bell:  
+Radio Free America.
+
+[01:32:32] Caller 11 (Radio Free America):  
 Yes.
 
 [01:32:33] Caller 11 (Radio Free America):  
