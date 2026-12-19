@@ -428,7 +428,7 @@ Well, and there's another thing to consider as well. I'm sure that their website
 Oh, I'm sure.
 
 [00:40:35] Charles Shults III:  
-You know, some time to sort through all that material.
+You know, it would take some time to sort through all that material.
 
 [00:40:38] Art Bell:  
 Right, but you've had the advantage of talking to some people on the inside, and you would think they would have tried to have taken it further.

@@ -203,7 +203,7 @@ Air Forces. Air Forces wasn't really it. Yeah, and and and as a bit of trivia, w
 I think. Now, why did they do that? Do you have any idea, Kevin? Why?
 
 [00:14:55] Kevin Randle:  
-Sure. What happened is is in the history, the of course the was part of the Army, part of the Army Air Corps, but it grew into such a powerful and important organization that, in at the end of the war, you had the Army broken into two separate units: the ground forces and the air forces. And so you had, for example, in 1947, you had Dwight Eisenhower as the Chief of Staff of the Army, but under him were two high-ranking officers: one commanding the Army Ground Forces, one commanding Carl Spaatz, I believe it was, commanding the Army Air Forces.
+Sure. What happened is is in the history, the - of course, the Air Force was part of the Army, part of the Army Air Corps, but it grew into such a powerful and important organization that, in at the end of the war, you had the Army broken into two separate units: the ground forces and the air forces. And so you had, for example, in 1947, you had Dwight Eisenhower as the Chief of Staff of the Army, but under him were two high-ranking officers: one commanding the Army Ground Forces, one commanding Carl Spaatz, I believe it was, commanding the Army Air Forces.
 
 [00:15:32] Art Bell:  
 All right, both of you hold on a moment. We're at the bottom of the hour. Kevin Randle, who wrote the history of UFO crashes, and René Barnett from Strange Universe are my guests.
@@ -449,7 +449,7 @@ It started off with the UFO Casebook in 1989, and then UFO Crash at Roswell, whi
 All right, I've got a copy of Roswell, the movie. How accurate was it?
 
 [00:40:19] Kevin Randle:  
-What the director said to me was, " Hey, it's a movie. They weren't making a documentary. They were making a film. If they could remain faithful they did so, but they invented a interesting framework for the film. Jesse Marcel, the air intelligence officer, trying to piece together this story, which of course didn't happen in real life, but it was a way of bringing that information to the to the forefront. So they they attempted to remain faithful to the film. And if you look quickly, you can actually see me in that film.
+What the director said to me was, " Hey, it's a movie. They weren't making a documentary. They were making a film. If they could remain faithful to the truth, they did so, but they invented a interesting framework for the film. Jesse Marcel, the air intelligence officer, trying to piece together this story, which of course didn't happen in real life, but it was a way of bringing that information to the to the forefront. So they they attempted to remain faithful to the film. And if you look quickly, you can actually see me in that film.
 
 [00:40:54] Art Bell:  
 Oh, you're in there.

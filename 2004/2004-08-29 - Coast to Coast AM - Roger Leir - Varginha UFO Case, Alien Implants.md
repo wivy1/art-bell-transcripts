@@ -368,7 +368,7 @@ Yeah, in the- Is this Art Bell?
 Yes.
 
 [00:39:56] Caller 8:  
-Oh wow. Okay, the delay confused me. Wow, it's
+Oh wow. Okay, the delay confused me. Wow, it's a little bit more.
 
 [00:39:58] Art Bell:  
 That's why you're supposed to turn your radio off.
