@@ -266,7 +266,7 @@ Pittsburgh, Pennsylvania.
 Excellent.
 
 [00:33:29] Caller 2:  
-I have a question, and I wanted to make a prediction after that.
+I have a question, and I wanted to make a prediction after that, if I may.
 
 [00:33:34] Art Bell:  
 Oh, okay. You may.
