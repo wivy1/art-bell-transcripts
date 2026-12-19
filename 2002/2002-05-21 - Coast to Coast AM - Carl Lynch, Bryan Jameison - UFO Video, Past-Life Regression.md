@@ -1907,7 +1907,7 @@ They don't. I haven't found any evidence of animals reincarnating as human. But 
 Yeah, and they seem to do the same exact things, have the same little traits, and they never knewed each other. It's just like when we've got a stray cat, another one stray cat, but it stared at the same spot where the fish tank was. It was no longer there, and there's no reason for the cat to sit there all the time staring at one spot.
 
 [02:03:32] Bryan Jameison:  
-No animals. From what I've seen, animals do reincarnate, but they don't come back as human.
+No, animals, from what I've seen, animals do reincarnate, but they don't come back as human.
 
 [02:03:37] Art Bell:  
 Okay, great. That's remarkable. All right, thank you very much for the story about just staring at the same spot. That's incredible. I, you know, I'm my wife and I are cat people. We have four cats, and we are of the view that they, well, that's a whole nother show. But I, anyway, I just think that's true that these animals do come back and they do find you the way soulmates find each other. Somehow,
