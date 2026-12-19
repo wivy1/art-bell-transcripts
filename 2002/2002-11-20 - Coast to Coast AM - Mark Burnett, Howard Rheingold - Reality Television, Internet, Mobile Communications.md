@@ -2022,7 +2022,7 @@ Yes.
 I was wondering if you guys could respond to this question. Do you think that the computer might be here for a spiritual purpose? And what I mean by this is, I believe humans most likely do have a latent in our DNA the ability to have telepathic and telekinetic abilities. However, in order to prepare us to be able to handle this huge responsibility, I think the computer age may be here as a mechanism for training the human race to be able to handle this. I mean, you don't handle you don't hand a four-year-old a loaded .45.
 
 [02:50:34] Art Bell:  
-No. Well, you know there may be a spiritual aspect to what's going to end up being. This is getting pretty far out, but believe me, Howard, I've had plenty of guests on this subject. The integration of man with machine, specifically the integration of man with computers and man then with the internet. In other words, directly instead of punching buttons with your finger and intellectual direct connection between the human brain and a machine, Howard.
+No. Well, you know there may be a spiritual aspect to what's going to end up being. This is getting pretty far out, but believe me, Howard, I've had plenty of guests on this subject. The integration of man with machine, specifically the integration of man with computers and man then with the internet. In other words, directly, instead of punching buttons with your finger, an intellectual direct connection between the human brain and a machine, Howard?
 
 [02:51:07] Howard Rheingold:  
 Yep. Well, you know, an awful lot of religious people in the world believe in scripture, in the written word.
