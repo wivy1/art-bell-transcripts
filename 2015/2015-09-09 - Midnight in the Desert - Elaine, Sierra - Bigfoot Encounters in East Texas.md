@@ -383,7 +383,7 @@ I'm curious. Was it was it general knowledge in your little area that these crea
 Very few people talk about it, Art.
 
 [00:35:54] Art Bell:  
-Mm-hmm. Here's somebody who, John, who says, "I'm from East Texas." It also has been known as the Boggy Creek Monster too. I heard these noises growing up. So East Texas, Elaine, seems to be a real hotspot for Bigfoot reports and creature reports of the kind that you're talking about. Were you aware of that?
+Mm-hmm. Here's somebody who, John, who says, "I'm from East Texas. It also has been known as the Boggy Creek Monster too. I heard these noises growing up." So East Texas, Elaine, seems to be a real hotspot for Bigfoot reports and creature reports of the kind that you're talking about. Were you aware of that?
 
 [00:36:24] Elaine:  
 Well, I was after I saw the first one that big brown one.
@@ -1175,7 +1175,7 @@ I mean, we yeah, we. I mean, we don't know anything about these beings or creatu
 All right. Well, let me ask you this: you've been listening to her now, what for an hour and a half, something like that, a couple hours. You know, is it something you're buying into, or do you think she's got some reason to be hoaxing this, or what do you feel?
 
 [01:35:08] Caller 8 (Tom):  
-No, I absolutely believe her. I think she sounds extremely convincing. She she definitely believes what she's talking about, you know, whatever it is she's experiencing. I don't know if she knows for sure, you know, the definite if it's a bigfoot or not. I mean, it sounds like it could be, but I'm I definitely believe that she believes that this is happening. And be honest with you, out of all the bigfoot things I've heard on these shows, she sounds more convincing than some of the professionals that come on.
+No, I absolutely believe her. I think she sounds extremely convincing. She she definitely believes what she's talking about, you know, whatever it is she's experiencing. I don't know if she knows for sure, you know, the definite if it's a bigfoot or not. I mean, it sounds like it could be, but I'm I definitely believe that she believes that this is happening. And to be honest with you, out of all the bigfoot things I've heard on these shows, she sounds more convincing than some of the professionals that come on.
 
 [01:35:41] Art Bell:  
 I've got to agree with you. I really have got to agree with you. I've heard a lot of pros on. This lady is so down to earth. you know, I've I've looked for holes in the story, and if you want to consider the shirt that the thing was wearing, a hole, I guess that would be one.
@@ -1406,7 +1406,7 @@ Awesome. I was just going to say that in she's in East Texas. My mother has some
 Yeah, it's not far.
 
 [01:51:21] Caller 13:  
-Right, and then you know I had a neighbor. I'm in Oklahoma, and I'm in eastern southeastern Oklahoma. We have a a friend of ours before she passed away. She was in her 70s, and she lived in the Wichita Mountains, and she said that she used to see him all the time, and it just I about fell out of the chair when you said a ham sandwich because this lady told us all the time she'd leave him about half a dozen ham sandwiches on a plate, and she'd get the next morning and there'd be a plate on her porch with a rock on it or a shard of glass or some kind of gift, and she just put it in her flower garden and pretty soon she had a whole flower garden full of
+Right, and then you know I had a neighbor. I'm in Oklahoma, and I'm in eastern southeastern Oklahoma. We have a a friend of ours before she passed away. She was in her 70s, and she lived in the Wichita Mountains, and she said that she used to see him all the time, and it just I about fell out of the chair when you said a ham sandwich because this lady told us all the time she'd leave him about half a dozen ham sandwiches on a plate, and she'd get up the next morning and there'd be a plate on her porch with a rock on it or a shard of glass or some kind of gift, and she just put it in her flower garden and pretty soon she had a whole flower garden full of
 
 [01:52:01] Art Bell:  
 Wow.
@@ -1868,10 +1868,10 @@ Sure. Well, you've heard her story. I take it you believe what she says.
 Wholeheartedly. And and you know when she said that she heard them quack. Mhm. I've never heard that before. I have recordings of them quacking, making a quacking sound. I record almost every single night. Yeah. And and you were talking about your recordings and stuff. And you know, if you're ever interested, I can tell you how to get through those recordings in record time. because every night, in fact, I'm recording right now. We record every night here and get some amazing sounds and some their chatter and the talking and and just you know different knocks. I mean, you didn't mention any knocking. Did they knock for you?
 
 [02:25:26] Elaine:  
-Yeah, I do the tree. They used to answer back, but I don't do that anymore. But I used to knock on wood with them. And
+Yeah, I do the tree. They used to answer back, but I don't do that anymore. But I used to knock on wood with them.
 
 [02:25:34] Caller 22:  
-You talk you talk about whistles and stuff. Do they mimic things? That's what I think about the quacks and so forth. So do you hear them mimicking other things?
+And you talk, you talk about whistles and stuff. Do they mimic things? That's what I think about the quacks and so forth. So do you hear them mimicking other things?
 
 [02:25:44] Elaine:  
 Yeah. You do all kinds. They do the coyote thing down here a lot.
