@@ -1065,7 +1065,7 @@ And we saw a what we thought was a meteor heading north to south, and it seemed 
 [01:01:12] Art Bell:  
 All right, well that's kind of a long shot, but look, I appreciate the report, sir. And Joyce, hold on. We'll be right back. We're going to discuss a little more about some of the UFO work that Joyce does in conjunction with Beyond Boundaries. This is CBC.
 
-[01:01:42] TRN/CBC network ID (recording):  
+[01:01:42] Ross Mitchell (recording):  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:01:53] Art Bell (recording):  
@@ -1842,7 +1842,7 @@ Okay, great. So I'll stay tuned.
 [01:42:15] Art Bell:  
 All right, stay tuned. All right. Well, I've learned not to scoff at that which I hear of this sort. People in Arizona, what do you know about this? Is there any truth to it? Should we expect to see these people, this crew, this disappeared crew, drop from the skies like a mid-'50s automobile? Maybe a decade from now. What the hell's going on out there, anyway? Anybody in Arizona know what this man was talking about? I've certainly heard of some sabotage being committed against rail lines and trains, but nothing about entire crews disappearing. What is going on out there? From the high desert, right in the middle of high weirdness, this is CBC.
 
-[01:43:15] TRN/CBC network ID (recording):  
+[01:43:15] Ross Mitchell (recording):  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:44:03] Ross Mitchell (recording):  
@@ -2825,7 +2825,7 @@ Well, I look. I don't. All right, thank you. I don't know for sure that the gove
 [02:24:34] Art Bell:  
 I am. We'll be right back.
 
-[02:24:46] TRN/CBC network ID (recording):  
+[02:24:46] Ross Mitchell (recording):  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [02:25:31] Ross Mitchell (recording):  
@@ -3583,7 +3583,7 @@ For the fun of it? Not for the fun of it, but I don't. You know, I'm not sure wh
 [03:02:24] Art Bell:  
 All right, I know, I know. All right. Well, the last I heard with regard to Flight 800 is, once again, they're holding all three options open. Mechanical problems, a missile, blah blah blah. All options are being held open, according to the FBI. The story keeps changing. Well, we're going to break here. We'll be right back. You're listening to the CBC Radio Network. I'm Art Bell.
 
-[03:03:16] TRN/CBC network ID (recording):  
+[03:03:16] Ross Mitchell (recording):  
 TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [03:03:54] Ross Mitchell (recording):  

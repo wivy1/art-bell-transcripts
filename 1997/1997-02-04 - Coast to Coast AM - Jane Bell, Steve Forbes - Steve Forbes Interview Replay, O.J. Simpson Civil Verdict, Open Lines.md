@@ -196,7 +196,7 @@ Thank you.
 [00:20:01] Art Bell:  
 When we come back, repeat of a late yesterday morning interview with Steve Forbes. We'll be right back.
 
-[00:20:17] TRN/CBC network ID (recording):  
+[00:20:17] Ross Mitchell (recording):  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [00:20:27] Art Bell:  
@@ -2495,7 +2495,7 @@ Love to.
 [01:49:54] Art Bell:  
 All right. That's it. We're going to break here at the bottom of the hour, and we'll be right back. From the High Desert, you're listening to the American CBC Radio Network. For the remainder of the show, open lines. Anything you want to talk about? So buckle in and look out.
 
-[01:50:22] TRN/CBC network ID (recording):  
+[01:50:22] Ross Mitchell (recording):  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:50:46] Ross Mitchell (recording):  
@@ -3644,7 +3644,7 @@ Oh, no problem.
 [02:30:32] Art Bell:  
 All right, stay where you are and we'll come back to you after the break. 1950s vintage automobiles falling from the sky, not your everyday occurrence. We'll be right back.
 
-[02:30:52] TRN/CBC network ID (recording):  
+[02:30:52] Ross Mitchell (recording):  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [02:31:24] Ross Mitchell (recording):  
@@ -4835,7 +4835,7 @@ In other words, I'm hedging my bet. Hold on, we'll come back to you after the br
 [03:11:58] Unknown Speaker 3 (recording):  
 This is CBC.
 
-[03:12:12] TRN/CBC network ID (recording):  
+[03:12:12] Ross Mitchell (recording):  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [03:13:03] Ross Mitchell (recording):  
