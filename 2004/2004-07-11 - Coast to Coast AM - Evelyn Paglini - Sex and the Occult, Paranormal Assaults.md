@@ -30,7 +30,13 @@ All right, now y'all listen very carefully because we have slightly different nu
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:38] Art Bell:  
-It is, and of course, you and the you part of the component are coming up directly. Those are the ways through the door. Holy mackerel! I just took a sip of some coffee at about five thousand degrees, and I think the roof of my mouth just caved in. Ah well, first time caller line, you are on the air. Hello. Hello. Hello.
+It is, and of course, you and the you part of the component are coming up directly. Those are the ways through the door. Holy mackerel! I just took a sip of some coffee at about five thousand degrees, and I think the roof of my mouth just caved in. Ah well, first time caller line, you are on the air. Hello.
+
+[00:24:13] Caller 1 (Joy):  
+Hello.
+
+[00:24:14] Art Bell:  
+Hello.
 
 [00:24:14] Caller 1 (Joy):  
 This is Joy.
@@ -2343,7 +2349,13 @@ Thank you.
 Don't ever let them shut you down, and we love you from Alaska.
 
 [02:40:45] Art Bell:  
-Take care. We're just doing as many as we can. Wildcard line, you're on the air with Dr. Evelyn Paglini. Hello. Hello.
+Take care. We're just doing as many as we can. Wildcard line, you're on the air with Dr. Evelyn Paglini.
+
+[02:40:52] Caller 17 (Christina):  
+Hello.
+
+[02:40:52] Art Bell:  
+Hello.
 
 [02:40:53] Caller 17 (Christina):  
 Hi. This is Christina from Albuquerque, New Mexico.
@@ -2352,7 +2364,7 @@ Hi. This is Christina from Albuquerque, New Mexico.
 Hello, Christina.
 
 [02:40:57] Caller 17 (Christina):  
-Hi. I'm scared, and I was married, and I've been divorced from this person since 1989. However, he vowed to always interfere with my financial, romantic, emotional, all parts of my life, and I have to say a little bit more. I was a twin, but my mother didn't want children, and she successfully aborted my twin, but not me. And I've been able to do out of body since I was twelve or fifteen months old because she was kind of cruel to me, and I just would stare off into space, and then I'd be above her, and me, and it all looked ridiculous. However, this person that I was married to vowed to fight me for the rest, and I don't participate in the fight, but sometimes he's in my dreams, and I can't say that it's necessarily sexual. It's about power, about owning.
+Hi. I'm scared, and I was married before, and I've been divorced from this person since 1989. However, he vowed to always interfere with my financial, romantic, emotional, all parts of my life, and I have to say a little bit more. I was a twin, but my mother didn't want children, and she successfully aborted my twin, but not me. And I've been able to do out of body since I was twelve or fifteen months old because she was kind of cruel to me, and I just would stare off into space, and then I'd be above her, and me, and it all looked ridiculous. However, this person that I was married to vowed to fight me for the rest, and I don't participate in the fight, but sometimes he's in my dreams, and I can't say that it's necessarily sexual. It's about power, about owning.
 
 [02:42:10] Art Bell:  
 Yeah, no, I think I've got the picture. Can she fight this, Evelyn?
