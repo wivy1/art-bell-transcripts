@@ -876,6 +876,9 @@ And he did. He sent it back to Congress. I was wondering if they were killing pr
 [01:01:44] Art Bell:  
 Mm-hmm. Uh, well, it's a very good question. It's a ver—very, very good question.
 
+[01:01:51] Art Bell:  
+First-time caller line, you're on the air. Hello. Goodbye. East of the Rockies, you're on the air. Good morning.
+
 [01:02:01] Caller 12 (Virginia):  
 Hi, this is Virginia.
 

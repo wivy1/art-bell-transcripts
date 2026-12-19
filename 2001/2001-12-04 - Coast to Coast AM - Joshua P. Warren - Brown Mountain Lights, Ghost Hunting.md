@@ -1355,7 +1355,7 @@ Yeah, that's right.
 There you go. How old are you now?
 
 [01:48:53] Joshua P. Warren:  
-25\.
+I'm 25.
 
 [01:48:54] Art Bell:  
 25\.
@@ -1745,7 +1745,10 @@ Yes. And they've done a lot of infrared research. They have a ranch that they pu
 800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the Wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:19:18] Art Bell:  
-It is indeed the proud Premiere Networks. Hi everybody, we're talking about things paranormal with somebody who investigates exactly that, Joshua P. Warren. I'm Art Bell, and if you'll stay right there, we'll continue with your call. Once again, Joshua P. Warren. Joshua, welcome back. Lots of folks want to talk to you on the first-time caller line. You're on the air with Joshua Warren. Hi.
+It is indeed the proud Premiere Networks. Hi everybody, we're talking about things paranormal with somebody who investigates exactly that, Joshua P. Warren. I'm Art Bell, and if you'll stay right there, we'll continue with your call.
+
+[02:19:35] Art Bell:  
+Once again, Joshua P. Warren. Joshua, welcome back. Lots of folks want to talk to you on the first-time caller line. You're on the air with Joshua Warren. Hi.
 
 [02:19:46] Caller 10 (Eric):  
 Yes. Hello.
