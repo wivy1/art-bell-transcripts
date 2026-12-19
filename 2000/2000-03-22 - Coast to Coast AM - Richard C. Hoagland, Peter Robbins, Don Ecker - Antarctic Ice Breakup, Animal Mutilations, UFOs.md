@@ -191,7 +191,7 @@ Well, who's to say this is not environmental monitoring?
 I'm not saying it cannot be. I'm saying that there are two models on the table: the environmental monitoring, and then this. And the fact is that if you're going to do environmental monitoring, why would you leave the carcasses in all strange places, up to and including right outside the fence at NORAD? In one case.
 
 [00:13:49] Art Bell:  
-I know. I don't. I don't have the answer for that. Hold on, Richard. We'll be right back from the High Desert. This is Coast to Coast AM. A lot of news popping out there, and ice cracking.
+I know. I don't. I don't have the answer for that. Now, hold on, Richard. We'll be right back from the High Desert. This is Coast to Coast AM. A lot of news popping out there, and ice cracking.
 
 [00:14:03] KSTP Announcer (recording):  
 You're listening to the Twin Cities Talk Station, AM 1500 KSTP.
@@ -437,7 +437,7 @@ Oh, that was wonderful.
 Yeah, that was some great story too.
 
 [00:23:37] Richard C. Hoagland:  
-And harkens back several hundred years between 1650 and 17 something or other when for about 70 years the solar wind and the corona appeared to disappear. Now this was, of course, before we had measurements of spacecraft.
+And it harkens back several hundred years between 1650 and 17 something or other when for about 70 years the solar wind and the corona appeared to disappear. Now this was, of course, before we had measurements of spacecraft.
 
 [00:23:52] Art Bell:  
 Right.
@@ -541,7 +541,7 @@ I hate to say it, but I don't agree, and I'll tell you why. We've known about Cy
 Well, yes, as a debate.
 
 [00:32:20] Richard C. Hoagland:  
-Yeah, but as a debate, only because NASA has not played fair. If you look at the McDaniel report, look at all the lying and cheating and stealing that NASA has done under various guises to Congress and to members of the media, and changing the subject and claiming there were photographs that existed that disconfirmed it, and the stuff that Sagan did and Parade magazine.
+Yeah, but as a debate, only because NASA has not played fair. If you look at the McDaniel report, look at all the lying and cheating and stealing that NASA has done under various guises to Congress and to members of the media, and changing the subject and claiming there were photographs that existed that disconfirmed it, and the stuff that Sagan did in Parade magazine.
 
 [00:32:37] Art Bell:  
 Yeah, a lot of suspicion.
