@@ -6,22 +6,22 @@
 [00:00:29] Art Bell:  
 From the high desert and the great American Southwest, I bid you all good evening, good morning, as the case may be across all these many, many time zones. It's good to be here from the Hawaiian and Tahitian island chains eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, and worldwide on the internet. This is Coast to Coast AM live overnight talk radio because your radio station cares enough to have it on. Instead of recycled, repetitive, old, relentless repeats, except when they're mine. Hi, everybody. Really is good to be here. I've got a programming note slash alert for you tomorrow night at this time. Here's one that a lot of you have been waiting for: Fingerprints of the Gods, Message of the Sphinx. Graham Hancock here. on his American tour from Britain, with us tomorrow night at the beginning of the program, first hour, you're not going to want to miss Graham Hancock. Kind of thought of as today's Indiana Jones. He's really something, so you're not going to want to miss that. He's on his American tour now. He'll tell you all about it. I promised him in June, and in June it shall be. Okay, well, yes, it is my birthday. Another one. Nothing to panic about. Just another birthday. Happy birthday, Art. The Antichrist. Yes, the proof is in. I now know through detailed scientific calculations that you are truly the Antichrist. You are 51 years old. Five plus one equals six. Your birthday is on the 17th. Seven minus one equals six. Your birth month, the sixth month of the year, and this, of course, 1996. So, any way you look at it, the numbers add up to six six six, even six six six six. As Tennessee Ernie Ford sang so many years ago. Yes, I do remember this song, but I'm still not as old as you. I take 16 calls. What do you get? Another day older and deeper in debt. Saint Peter, don't you call me, ' cause I can't go. I owe my soul to the devil below. Okay, so I took a little artistic license. Anyway, have a truly happy birthday, Art, and remember, life gets mighty precious when there's less of it to waste. Till the comet do us part, Steve in Portland, and from my network, this.
 
-[00:03:21] Unknown Speaker 1:  
+[00:03:21] Unknown Speaker 1 (recording):  
 Hey, Art, everybody here at the network. Got together and they want to wish you a happy birthday. And of course, you're only at the big five-one right now. I don't know whether I should say that, but welcome to the club. Welcome. He's oldest.
 
-[00:03:34] Unknown Speaker 2:  
+[00:03:34] Unknown Speaker 2 (recording):  
 Yeah.
 
-[00:03:35] Unknown Speaker 3:  
+[00:03:35] Unknown Speaker 3 (recording):  
 Really. Yeah. Okay.
 
-[00:03:37] Unknown Speaker 4:  
+[00:03:37] Unknown Speaker 4 (recording):  
 Here
 
-[00:03:41] Unknown Speaker 5:  
+[00:03:41] Unknown Speaker 5 (recording):  
 We go. Here we go.
 
-[00:03:42] Unknown Speaker 6:  
+[00:03:42] Unknown Speaker 6 (recording):  
 Happy birthday to you, happy birthday to you, happy birthday dear Art, happy birthday to you.
 
 [00:04:02] Art Bell:  

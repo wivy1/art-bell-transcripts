@@ -502,10 +502,10 @@ I'm almost sure that's what I heard. It was so short.
 They would have to be out of their minds.
 
 [00:33:40] Caller 8:  
-I know, I know, and that's why my prediction is the year of the
+I know, I know, and that's why my prediction is the year of the virus.
 
 [00:33:45] Art Bell:  
-Oh gee, why? Oh, you're taking the last guy's prediction. The year- it's a good one too.
+Oh gee, why not? Oh, you're taking the last guy's prediction. The year- it's a good one too.
 
 [00:33:49] Caller 8:  
 He said that.

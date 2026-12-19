@@ -1479,7 +1479,7 @@ So I'm standing there at work, and this song that I hadn't heard for like 15 yea
 Yeah.
 
 [01:51:55] Caller 13 (Sue):  
-I can no longer. Yeah, like I said, I can no longer see my work. Everything was the room I was in. The smell.
+I could no longer. Yeah, like I said, I could no longer see my work. Everything was the room I was in. The smell.
 
 [01:52:01] Art Bell:  
 It was all. It was all gone.
