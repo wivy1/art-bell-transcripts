@@ -63,10 +63,10 @@ Yeah, but they weren't hovering over high emission Volkswagen factories. They we
 But still, we can extrapolate that as a message, because it. But there's still so many other things that could be that that the message just fits into one of many. For the messages of today, generally speaking, the messages that people have I've read about, you know, that they're personal messages to the person that deals with the problems of the earth, ecology and climate and things like that, all sort of current stuff. And that's it's not a concept in the UFO abduction phenomenon. It's just it's nonsensical. You have to understand that the abduction phenomenon begins in infancy and goes with great frequency all the way into old age. It stops somewhere in old age. We're not sure when, but so people have hundreds and hundreds, and I know that sounds crazy, hundreds of abduction events. Almost all abductees have that number of abduction events, and the concept of the message just is not there. It's the setup is not for a message. The people are not special to be able to carry forth a message. Now you do get people who say they have messages. A lot of these people, I'm not going to name any names, but let's just say I'm extremely dubious of their accounts.
 
 [00:15:52] Art Bell:  
-Okay, I'm going to back up a little bit and actually ask you. I think if you believe that these people who claim they were abducted, in at least some cases, actually were.
+Okay, I'm going to back up a little bit and actually ask you, I think, if you believe that these people who claim they were abducted, in at least some cases, actually were.
 
 [00:16:08] David Jacobs:  
-Oh, people who claim they were abducted actually were.
+Oh, people who claim they were abducted actually were?
 
 [00:16:10] Art Bell:  
 Yes, yes.
@@ -141,7 +141,7 @@ Inaccurate, but even under hypnosis, you're saying it's notoriously-
 No. This is just conscious memory.
 
 [00:23:03] Art Bell:  
-Oh, I see, I see. Okay, okay. And under hypnosis, how would you qualify the percentage of accuracy related to you?
+Oh, I see, I see. Okay, okay. And under hypnosis, how would you qualify the percentage of accuracy relayed to you?
 
 [00:23:12] David Jacobs:  
 The first session, I'd say 60% accurate, 40% not so accurate. Second session, 70-30. Third session, maybe 80-20. By the time you get to the fourth session, you're in the 90th and above percentile. As people get used to it, because the questioning that I use anyway is just straight, chronological, and logical.
@@ -224,7 +224,7 @@ Well, I'm going to go for number two. That's my answer. The thing is, is that ba
 So
 
 [00:35:43] David Jacobs:  
-They have the older adults by that time themselves, obviously. But they don't describe them as like being a 70-year-old hybrid.
+They have to be older adults by that time themselves, obviously. But they don't describe them as like being a 70-year-old hybrid.
 
 [00:35:53] Art Bell:  
 Right.
@@ -254,13 +254,13 @@ Correct.
 And yet, this would appear to be a message.
 
 [00:37:35] David Jacobs:  
-Well, it's not a message telling us to do anything or that something about the Earth. That's where most messages are these days. Or giving them the chemical analysis, how to do a chemical analysis of some bizarre something or other, or physical or astronomical. This is just soon we're all going to be together, you know. And a lot of abductees have reported this, but you can't really take it as a message. It's just something that is said. And but we never knew what soon meant. Well, in the book that I just published a couple of weeks ago, "Walking Among Us," I think that the change that we're in the change now, and it started in when I first-I don't know when it started-but I first started hearing accounts starting in 19- in 2003 that I had never heard before. Now, I have done-I've looked at 1,150 different incidents with people,
+Well, it's not a message telling us to do anything or that there's something about the Earth. That's where most messages are these days. Or giving them the chemical analysis, how to do a chemical analysis of some bizarre something or other, or physical or astronomical. This is just soon we're all going to be together, you know. And a lot of abductees have reported this, but you can't really take it as a message. It's just something that is said. And but we never knew what soon meant. Well, in the book that I just published a couple of weeks ago, "Walking Among Us," I think that the change that we're in the change now, and it started in when I first-I don't know when it started-but I first started hearing accounts starting in 19- in 2003 that I had never heard before. Now, I have done-I've looked at 1,150 different incidents with people,
 
 [00:38:42] Art Bell:  
 Right.
 
 [00:38:43] David Jacobs:  
-And most of them are pretty much the same. In fact, I sit on a chair, and there's a day couch, a day bed, in my office here in my home office, and I will ask these questions, and what's happening next, and what do they do next? And they're talking to me, and talking to me, and talking to me. And I'm listening, and I'm listening really, really hard. And I'm really hard. I mean, I'm really listening hard.
+And most of them are pretty much the same. In fact, I sit on a chair, and there's a little day couch or day bed off my office here in my home office, and I will ask these questions, and what's happening next, and what do they do next? And they're talking to me, and talking to me, and talking to me. And I'm listening, and I'm listening really, really hard. And I'm really hard. I mean, I'm really listening hard.
 
 [00:39:13] Art Bell:  
 Sure.
@@ -284,7 +284,7 @@ I don't know, unknown name and an unknown number, and I'm going to pull this thi
 And? That was?
 
 [00:40:32] David Jacobs:  
-That's unusual. And what it was was a guy who I had talked with. I had four sessions with him. I think it was, and name was Bernard, and he told me that he had just remembered that he had a friend, and this was a really good friend of his named Eric, and Eric was it was a great friend of his. It was his best friend, and you know he just never remembered him before. But yeah, Eric, yeah, and he didn't know what Eric's last name was, and he didn't know where Eric was from, or whether he was married, or whether he worked, or anything like that. But he'd known Eric, and Eric was really a good friend of his, and so, which of course makes no sense whatsoever. It's senseless. You can't have your best friend and no, not know his last name,
+That's unusual. And what it was was a guy who I had talked with. I had four sessions with him, I think it was. His name was Bernard, and he told me that he had just remembered that he had a friend, and this was a really good friend of his named Eric, and Eric was it was a great friend of his. It was his best friend, and you know he just never remembered him before. But yeah, Eric, yeah, and he didn't know what Eric's last name was, and he didn't know where Eric was from, or whether he was married, or whether he worked, or anything like that. But he'd known Eric, and Eric was really a good friend of his, and so, which of course makes no sense whatsoever. It's senseless. You can't have your best friend and no, not know his last name,
 
 [00:41:26] Art Bell:  
 Right.
@@ -367,7 +367,7 @@ And they just couldn't care less.
 [00:47:07] Art Bell:  
 Hold on, Professor. Hold on. We've got a break.
 
-All right. What we're hearing tonight is astounding from Professor Jacobs, Professor David Jacobs, and is just-it's scary, it's astounding, and it's scary. I mean, what have we got here? What are we talking about? We're talking about if you listen very carefully, we're talking about a master race, of people who look just like us, who are fully aware. He calls them hubrids. Fully aware, they have the ability to control others' minds. So we not only have a master race, but we have an invasion, and that's what it is, Professor. Again, my word-it's an invasion.
+All right. What we're hearing tonight is astounding from Professor Jacobs, Professor David Jacobs, and is just-it's just scary, it's astounding, and it's scary. I mean, what have we got here? What are we talking about? We're talking about if you listen very carefully, we're talking about a master race, of people who look just like us, who are fully aware. He calls them hubrids. Fully aware, they have the ability to control others' minds. So we not only have a master race, but we have an invasion, and that's what it is, Professor. Again, my word-it's an invasion.
 
 [00:47:55] David Jacobs:  
 Well, I use the word takeover. I use the word invasion. I guess I use those words in the book as well. You know, the book's title is "Walking Among Us," and I explain in the book that when people ask me some years back, "Do you think they're walking among us?" That was my favorite question to answer. I love that question because I got to say absolutely not. There's not that's ridiculous. Nobody's walking among us. That's just not happening. And I felt good then because I could say no. You know what I mean? And I was sane and all that. Then after a while, I realized it was my least favorite question. I began to hate that question because I had to say well I had to beat around the bush. Well, maybe it's possible. You know, anything can happen. And now I just say yes.
@@ -462,7 +462,7 @@ It was for nothing, right? That brings me to another point. Time. How old are th
 Okay, well I'm going to try to back up and try to, for example, have you? Do you have any proof, or have you seen hubrids control the thoughts of others?
 
 [01:00:11] David Jacobs:  
-Oh yes, yeah. No, I have accounts of that. Yeah, I have simple accounts of that in the book. For example, now I want to say something crazy. Everything else I said wasn't crazy. Now I'm going to say something crazy.
+Oh yes, yeah. No, I have accounts of that. Yeah, I have simple accounts of that in the book. For example, now I'm going to say something crazy. Everything else I said wasn't crazy. Now I'm going to say something crazy.
 
 [01:00:27] Art Bell:  
 Okay.
@@ -664,7 +664,7 @@ At a press conference on August 27th, scientists confirmed that the famous Shigi
 I've been doing talk radio now for decades, right? Radio for all my life, and in all my life, and in all those decades, I don't think that I have ever heard anything like what I am hearing tonight from Professor David Jacobs. Boiled down to this, it seems to be the many, many abductions that he has studied over the years, and it is many, 1,150, over 1,150, involve sperm and eggs. I'm sort of summing up here, so that you all are with me. I hope, and that what's being produced, one way or the other, with this is what he calls hubrids, hybrid humans, hubrids. He calls them. This would be a race of people who look just like us, indistinguishable from a normal human. In fact, normal to the point of almost being odd. In other words, no outstanding features that would mark them, or let us recognize them in any way. So, the close-in norm, right? The normal human. They're capable of mind control. This is all being done by a race of aliens that are insectoid. What it amounts to, according to the professor, is an invasion of Earth. This is an invasion of Earth, and it's underway. It's apparently well underway. So, professor, do you have any indication of when this aspect of it, the hubrids, began?
 
 [01:21:00] David Jacobs:  
-Well, like I said, I started hearing about it in 2003. It's almost impossible for me to have heard about it first, as you know, just after it happened. It probably happened. It started happening some years beforehand, and I didn't realize it. But the people who I had been working with weren't talking about it, and then suddenly you know a bunch of them started talking about it. So I knew that it had reached here in southeastern Pennsylvania or Pennsylvania area. But it had to have been beforehand, and it had to have been in other places as well. And so we don't really know that because, once again, we get all our information from abductees, and they don't know that either.
+Well, like I said, I started hearing about it in 2003. It's almost impossible for me to have heard about it first, as you know, just after it happened. It probably happened. It started happening some years beforehand, and I didn't realize it. But the people who I had been working with weren't talking about it, and then suddenly you know a bunch of them started talking about it. So I knew that it had reached here in southeastern Pennsylvania or Pennsylvania area. But it had to have been beforehand, and it had to have been in other places as well. And so we don't really know that because, once again, I guess we get all our information from abductees, and they don't know that either.
 
 [01:21:50] Art Bell:  
 Right.
@@ -685,7 +685,7 @@ They'd be okay.
 Yeah, he's just a weird guy. That's all.
 
 [01:22:19] Art Bell:  
-So all these people would appear abnormally normal, if you put it that way,
+So all these people would appear abnormally normal, if you can put it that way.
 
 [01:22:24] David Jacobs:  
 So to speak. Yeah.
@@ -859,7 +859,7 @@ Hey, Art.
 Hey.
 
 [01:41:38] Caller 2 (Chaz):  
-Hey, guys. How you doing?
+Hey, guys. How are you doing?
 
 [01:41:39] Art Bell:  
 Well,
@@ -871,7 +871,7 @@ I have a question.
 Yes.
 
 [01:41:42] Caller 2 (Chaz):  
-If there's really, we have no way of knowing whether we can defend ourselves against them. What were the medical conditions of the people that are actually being abducted? Did any of them have any type of diseases or you know ill health or anything like that? Were they all just pretty fit?
+If there's really, we have no way of knowing whether we can defend ourselves against them. What were the medical conditions of the people that are actually being abducted? Did any of them have any type of diseases or you know ill health or anything like that? Or were they all just pretty fit?
 
 [01:42:00] Art Bell:  
 That's a pretty good question, actually.
@@ -895,13 +895,13 @@ Thank you, sir. Thank you, guys.
 You're welcome. Okay. I sure wish there was. This is horrible. Absolutely horrible. That's all I can say.
 
 [01:43:49] David Jacobs:  
-Fairly disastrous. I, you know, once again, I would have preferred to just be snoozing next to the abductee while they're saying the same thing over and over and over again. But that's just not what happened. I mean, I didn't cause this to happen, as some people would think. They don't tell me what I want them to tell me. You know what I mean?
+It's fairly disastrous. I, you know, once again, I would have preferred to just be snoozing next to the abductee while they're saying the same thing over and over and over again. But that's just not what happened. I mean, I didn't cause this to happen, as some people would think. They don't tell me what I want them to tell me. You know what I mean?
 
 [01:44:12] Art Bell:  
 And I would think that this would all be the last thing you'd want to hear.
 
 [01:44:17] David Jacobs:  
-It is the last thing I want to hear. I didn't sign up for this. I signed up for back in 1965, '66 when I started looking at UFOs. I thought this was contact between two species who would meet together on the White House lawn and exchange presents and gifts and cure cancer and all that sort of stuff. That was sort of the sense I had because they were so unbelievably advanced to be able to get here in the first place. And but when I started, you know, when I was introduced to Budd Hopkins back in 1982, and then I started to understand that there really was something to this abduction phenomenon, and he introduced me to abductees, and of course I read his books, and I realized that this was a much more complicated situation than I thought, and I couldn't for the life of me figure out why they would have babies and all that. And then when I started doing my research based on you know my ideas from Budd, it just sort of led in this trajectory that Budd was having. But then the trajectory began to shift into these other things while maintaining the original stuff there. But it just the more I looked into it, the wider it got, and the more I learned about it. And then I and then people began to tell me starting in 2003 about these hubrids, and then I was off to the races, so to speak.
+It is the last thing I'd want to hear. I didn't sign up for this. I signed up for back in 1965, '66 when I started looking at UFOs. I thought this was contact between two species who would meet together on the White House lawn and exchange presents and gifts and cure cancer and all that sort of stuff. That was sort of the sense I had because they were so unbelievably advanced to be able to get here in the first place. And but when I started, you know, when I was introduced to Budd Hopkins back in 1982, and then I started to understand that there really was something to this abduction phenomenon, and he introduced me to abductees, and of course I read his books, and I realized that this was a much more complicated situation than I thought, and I couldn't for the life of me figure out why they would have babies and all that. And then when I started doing my research based on you know my ideas from Budd, it just sort of led in this trajectory that Budd was having. But then the trajectory began to shift into these other things while maintaining the original stuff there. But it just the more I looked into it, the wider it got, and the more I learned about it. And then I and then people began to tell me starting in 2003 about these hubrids, and then I was off to the races, so to speak.
 
 [01:45:41] Art Bell:  
 This is off the charts scary. Karen from Toronto asks, "Ask the professor to explain the mechanics of hybrid human mind control. Does he have any taped recordings or documentation of what he claims the abductees have told him?"
@@ -990,7 +990,7 @@ Okay, I just thought you know the real evil we must deal right now is globalist 
 Well, unless we've got this going on, it sounds a lot worse to me.
 
 [01:53:39] David Jacobs:  
-Yeah, yeah, it's. I don't know which is worse right now, but because the program I think is still a young program, but it'll get old pretty soon. But I can't see you know people said well this is just evolution. This is
+Yeah, yeah, it's. I don't know which is worse right now, but because the program I think is still a young program, but it'll get old pretty soon. But I can't see you know people have said well this is just evolution. This is
 
 [01:54:02] Art Bell:  
 No. It's not just- Evolution is a natural process. So
@@ -1210,7 +1210,7 @@ Oh yeah, no, they develop at the same rate as humans do. But and I, in terms of 
 Yeah, I've heard that.
 
 [02:12:06] David Jacobs:  
-Yeah, they tell me they were coming in, and I threw a pillow at them. I saw them coming in. I saw they were inside the house. I threw a pillow at them, and then they got out of there, and I stopped the abduction. And they tell me things like that. What they're saying is they were abducted. This happened. That happened. This happened. That happened. That happened. This on, on, and on. They came back to their bedrooms. Let's just say, or their car, or their backyard, or whatever it is. And they sort of came to. They got back into their normal memory a little too soon, and the aliens were still there, so they picked up something and threw them, and they aborted the abduction. They weren't abducted. See what I mean? They came to a little too soon. They came out of the trance or whatever the heck they were in on board the object, so that they you know to be controlled. And that's what happens. No one has ever stopped an abduction by themselves. I have one other case when a person was about to be abducted, and the phone rang, and she was startled enough to answer the phone. Interrupted. It interrupted. That's the only case out of 1,150 that I've ever seen where there might have been might have had an abduction aborted maybe.
+Yeah, they tell me they were coming in, and I threw a pillow at them. I saw them coming in. I saw they were inside the house. I threw a pillow at them, and then they got out of there, and I stopped the abduction. And they tell me things like that. What they're saying is they were abducted. This happened. That happened. This happened. That happened. That happened. This on, on, and on. They came back to their bedrooms. Let's just say, or their car, or their backyard, or whatever it is. And they sort of came to. They got back into their normal memory a little too soon, and the aliens were still there, so they picked up something and threw them, and they aborted the abduction. They weren't abducted. See what I mean? They came to a little too soon. They came out of the trance or whatever the heck they were in on board the object, so that they you know to be controlled. And that's what happens. No one has ever stopped an abduction by themselves. I have one other case when a person was about to be abducted, and the phone rang, and she was startled enough to answer the phone. Interrupted. It interrupted. That's the only case out of 1,150 that I've ever seen where there might, might have been, might have had an abduction aborted maybe.
 
 [02:13:34] Art Bell:  
 Johnny?
@@ -1291,7 +1291,7 @@ Okay.
 Talking about the procreation, going back to how you're saying that these aliens procreated. That harkens back to the Middle Ages, about the 17th century, when the witch burnings and the huntings. Reverend Montague Summers and the Malleus Maleficarum stated that demons would come first as a woman to seduce a human male, and the semen would be used to not only fertilize for the demon, but then the leftover would she would transform into an incubus, and therefore would seduce a woman again, and each time there would be DNA from the demons mixed in with the humans and passed on, and so it sounds so similar that maybe they've been doing this since the 17th century. Could that be possible?
 
 [02:19:44] David Jacobs:  
-Probably not, and the reason is because we would probably know about it in some way in people's diaries, in stories written, in other ways that we would be able to keep track of it. But in fact, now there's a huge flaw in what I'm saying because in the 1920s we know it was happening in the 1920s and the 1930s, and nobody said anything. So that may be wrong, but at the same time, we have been able to trace it back to the last quarter of the 19th century, and after that, we completely lose sight of it, and we also lose sight of airships. For example, in 1896 and 1897, there was a mystery airship wave, which was very strange indeed. A lot of people think it was folklore, but it didn't seem like folklore. Then in 1909, there were airship waves in the New England area. Then there was really not much that we could that people reported. That's the critical events until World War Two, and then there was the Foo Fighters in World War Two, and right after World War Two,
+Probably not, and the reason is because we would probably know about it in some way in people's diaries, in stories written, in other ways that we would be able to keep track of it. But in fact, now there's a huge flaw in what I'm saying because in the 1920s we know it was happening in the 1920s and the 1930s, and nobody said anything. So that may be wrong, but at the same time, we have been able to trace it back to the last quarter of the 19th century, and after that, we completely lose sight of it, and we also lose sight of airships. For example, in 1896 and 1897, there was a mystery airship wave, which was very strange indeed. A lot of people think it was folklore, but it didn't seem like folklore. Then in 1909, there were airship waves in the New England area. Then there was really not much that we could, that people reported, that people reported, that's a critical event, until World War Two, and then there was the Foo Fighters in World War Two, and right after World War Two,
 
 [02:21:03] Caller 9 (Joe):  
 Yes, you weren't-
@@ -1312,7 +1312,7 @@ And it doesn't scare you?
 You know, I'm not going to live my life like that. I'm a cancer survivor, man. I am.
 
 [02:22:18] Art Bell:  
-No, you got to live your life. I'm with you there.
+No, you've got to live your life. I'm with you there.
 
 [02:22:19] Caller 9 (Joe):  
 I'm living my life, but I'm not going to. I'm not going to be scared of that until I am face to face.
