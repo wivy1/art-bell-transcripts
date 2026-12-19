@@ -146,7 +146,7 @@ Even on a regular computer, iTunes supports this. You can just go into your iTun
 All right. Well, we had hundreds of people begging for this, so here it is. And we have somebody we should thank publicly. I think on the air, and that is, Keith?
 
 [00:11:12] Keith Rowland:  
-Mr. Sam Bosell.
+Mr. Sam. Sam Bosell.
 
 [00:11:14] Art Bell:  
 Sam Bosell from BellGab.
@@ -164,10 +164,10 @@ I'm sorry.
 Working your butts off, really.
 
 [00:11:37] Keith Rowland:  
-Well, it was a long day, that's for sure.
+Well, it was a long day.
 
 [00:11:40] Art Bell:  
-All right, so that's how you do it for Apple. That's how you do it for Android, and once you've done it, let me tell you, folks, you'll be happy as a clam. Keith, It was wonderful having you on the air. We almost never hear you on the air, so it's great having you.
+That's for sure. All right, so that's how you do it for Apple. That's how you do it for Android, and once you've done it, let me tell you, folks, you'll be happy as a clam. Keith, It was wonderful having you on the air. We almost never hear you on the air, so it's great having you.
 
 [00:11:54] Keith Rowland:  
 I'll go crawl back behind the desk.
@@ -1030,7 +1030,7 @@ No.
 They're really big. They've got a lot of people there, and when you look at pictures, for example, of the big Chinese cities, the smog is so thick that you can't do photography.
 
 [01:30:09] Joseph McMoneagle:  
-And I yeah, and I think they understand their own problem, and they're in fact trying to address many of those problems. But as long as it takes a second place to controlling their population and what their population believes, then they will never be able to get a leg up on it. I don't think it's just beyond their ken. They're more tuned to maintaining the power structure and control of the population than they are anything else. And in a sense, this sort of helps them.
+And I yeah, and I think they understand their own problem, and they're in fact trying to address many of those problems. But as long as it takes a second place to controlling their population and what their population believes, then they will never be able to get a leg up on it, I don't think. It's just beyond their ken. They're more tuned to maintaining the power structure and control of the population than they are anything else. And in a sense, this sort of helps them.
 
 [01:30:47] Art Bell:  
 All right, here's one for you, Joe. If you view American cities inundated with water, and there is this sudden shift, and everybody gets really scared, and we stop doing what we're doing, can you then go back and remote view that same thing and see if we had an effect? In other words, can it be stopped?
