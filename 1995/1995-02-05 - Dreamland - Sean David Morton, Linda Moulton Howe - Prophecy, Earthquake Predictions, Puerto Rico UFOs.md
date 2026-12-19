@@ -1185,7 +1185,7 @@ Yes, exactly. The whole planet all coming together, but yes, things are very muc
 All right, wildcard line. You're on the air with Sean David Morton. Hi.
 
 [01:39:38] Caller 11 (Carolyn):  
-Hi, my name is Carolyn. I'm calling from Seattle.
+Hello. Hi, my name is Carolyn. I'm calling from Seattle.
 
 [01:39:41] Art Bell:  
 Yes, Carolyn.

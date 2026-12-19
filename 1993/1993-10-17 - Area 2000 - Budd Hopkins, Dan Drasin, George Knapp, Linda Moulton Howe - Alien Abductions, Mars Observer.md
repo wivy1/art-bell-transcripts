@@ -575,7 +575,7 @@ Good. We'll get phone calls here in a moment.
 And how long are we going to go?
 
 [00:56:28] Art Bell:  
-Oh, we've got about 53 minutes or so.
+Oh, we've got about 53 minutes or so to go.
 
 [00:56:32] Budd Hopkins:  
 Well, I couldn't remember. I thought it was a one-hour show, but I couldn't remember.
