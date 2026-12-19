@@ -1588,475 +1588,475 @@ Love the show.
 [01:54:45] Art Bell:  
 Thank you, my friend. I bet he's right. Did anybody happen to see the clip on CNN last night of the police chase? My God, at speeds of up to 150 miles an hour, and this guy was in a black car of some kind, and he passed one of the trucks like that guy you just heard was driving, and then there was another one up ahead, and something put this guy into a skid, and he went sideways, and plowed into the back of this other probably doing 100 miles an hour, and the car was totally demolished. But incredibly, incredibly, this guy was thrown out of the car and came away with a few scratches and bruises. You could actually see his body thrown from the car. It was the most amazing piece of video. I bet a lot of you got to see it. East of the Rockies, you're on the air. Hello.
 
-[01:55:41] Caller 17 (Mike):  
-Hi, this is Mike in Leesburg, Florida. I'm just about 30 miles north, and I heard the new station.
-
-[01:55:46] Art Bell:  
-Oh, you did.
-
-[01:55:47] Caller 17 (Mike):  
-I got it on two stations now.
-
-[01:55:50] Art Bell:  
-You have it there in Leesburg.
-
-[01:55:52] Caller 17 (Mike):  
-Yes, at WQBQ 1410. And. And the new one, which I believe is what 1050.
-
-[01:55:58] Art Bell:  
-WWNZ 740.
-
-[01:56:00] Caller 17 (Mike):  
-740\. Well, then I've got three.
-
-[01:56:02] Art Bell:  
-Well, that's cool.
-
-[01:56:06] Caller 17 (Mike):  
-I don't know if anybody called this in, but this is also this is in just outside of Orlando, but in Orange County, which is the same county that Orlando is in. I think we have a goat sucker over here.
-
-[01:56:19] Art Bell:  
-The chupacabra.
-
-[01:56:20] Caller 17 (Mike):  
-Yes. Yes.
-
-[01:56:21] Art Bell:  
-The chupacabra.
-
-[01:56:22] Caller 17 (Mike):  
-It was in the paper two days ago.
-
-[01:56:25] Art Bell:  
-You're kidding?
-
-[01:56:26] Caller 17 (Mike):  
-In no, not at all. In Ocoee, Florida, there were three horses mauled, one killed.
-
-[01:56:35] Art Bell:  
-Uh-huh.
-
-[01:56:36] Caller 17 (Mike):  
-They're trying to say it was either a bear or a cougar, and they can't figure out what it was.
-
-[01:56:46] Art Bell:  
-Well, that's what they. That's what they always say.
-
-[01:56:49] Caller 17 (Mike):  
-Exactly, but they can't. They said that none of the things that had happened match up with either one. Well, it came up. One of them was
-
-[01:56:59] Art Bell:  
-Look. Were there any marks on the necks of the animals?
-
-[01:57:02] Caller 17 (Mike):  
-Exactly. That's what I was about to say.
-
-[01:57:04] Art Bell:  
-Oh, that's bad. Very bad.
-
-[01:57:05] Caller 17 (Mike):  
-Very bad. About a four-inch deep wound.
-
-[01:57:09] Art Bell:  
-Oh my God!
-
-[01:57:10] Caller 17 (Mike):  
-On the neck of one, from the front underneath, and then the other two are expected to survive. Were attacked on the from the neck to the belly.
-
-[01:57:23] Art Bell:  
-Wow! Wow! I say again.
-
-[01:57:26] Caller 17 (Mike):  
-So, and then I've been very tempted to call the Game and Fish Commission and let them know about your show.
-
-[01:57:32] Art Bell:  
-There is one other very important question: Was there blood missing?
-
-[01:57:36] Caller 17 (Mike):  
-They were pretty much drained.
-
-[01:57:38] Art Bell:  
-Drained of blood. We're talking chupacabra here.
-
-[01:57:41] Caller 17 (Mike):  
-Well, the two that are going to live didn't. They apparently didn't get all the blood. Got spooked first.
-
-[01:57:47] Art Bell:  
-That's disgusting, sir. But I really appreciate the report. Thank you.
-
-[01:58:27] Art Bell:  
-You guys keep dumping that that toxic waste. Just keep putting it in the rivers.
-
-[01:58:45] Art Bell:  
-So funny if you meet up on one of these things in the middle of the night. Chupacabras in Florida. East of the Rockies, you're on the air. Good morning.
-
-[01:58:55] Caller 18 (Jim):  
+[01:55:41] Caller 16 (Jim):  
 This is Jim, I'll let you know I'm in Tampa, but I can hear you on seven forty.
 
-[01:59:00] Art Bell:  
+[01:55:46] Art Bell:  
 You're in Tampa, but you can hear me on seven forty.
 
-[01:59:03] Caller 18 (Jim):  
+[01:55:49] Caller 16 (Jim):  
 Yeah, I do listen to the regular five seventy
 
-[01:59:06] Art Bell:  
+[01:55:52] Art Bell:  
 on in Tampa. So, in other words, just to call in, you turned over to seven forty.
 
-[01:59:10] Caller 18 (Jim):  
+[01:55:56] Caller 16 (Jim):  
 Actually, I got a question about that. The new station.
 
-[01:59:13] Art Bell:  
+[01:55:59] Art Bell:  
 All right. Because
 
-[01:59:14] Caller 18 (Jim):  
+[01:56:00] Caller 16 (Jim):  
 we have one thing I found here.
 
-[01:59:16] Art Bell:  
+[01:56:02] Art Bell:  
 What?
 
-[01:59:16] Caller 18 (Jim):  
+[01:56:02] Caller 16 (Jim):  
 Except on the Saturday night rebroadcast.
 
-[01:59:18] Art Bell:  
+[01:56:04] Art Bell:  
 Yes.
 
-[01:59:19] Caller 18 (Jim):  
+[01:56:05] Caller 16 (Jim):  
 Is seven forty going to be running in the last hour of your show? Because here they don't, except on the rebroadcast on Saturday.
 
-[01:59:28] Art Bell:  
+[01:56:14] Art Bell:  
 You know, I don't know. They're going to carry it seven days a week, and it looks like two to five, which means probably it's about to go off here in ten minutes.
 
-[01:59:40] Caller 18 (Jim):  
+[01:56:26] Caller 16 (Jim):  
 Okay, because I was hoping you know if we could pick it up because I like always miss your last hour.
 
-[01:59:46] Art Bell:  
+[01:56:32] Art Bell:  
 Well,
 
-[01:59:47] Caller 18 (Jim):  
+[01:56:33] Caller 16 (Jim):  
 except that one repeat.
 
-[01:59:47] Art Bell:  
+[01:56:33] Art Bell:  
 Well, but there there is something that's happening beginning June sixteenth. You know what we're going to do?
 
-[01:59:55] Caller 18 (Jim):  
+[01:56:41] Caller 16 (Jim):  
 I heard you say you were going to be starting an hour early. Does that mean you end an hour early also?
 
-[01:59:59] Art Bell:  
+[01:56:45] Art Bell:  
 that's right.
 
-[02:00:00] Caller 18 (Jim):  
+[01:56:46] Caller 16 (Jim):  
 Okay, that part I didn't know.
 
-[02:00:02] Art Bell:  
+[01:56:48] Art Bell:  
 So, so then think about that.
 
-[02:00:04] Caller 18 (Jim):  
+[01:56:50] Caller 16 (Jim):  
 Good. Then I can because one thing I've hated is when you've had some of your guests on
 
-[02:00:09] Art Bell:  
+[01:56:55] Art Bell:  
 and you missed the last hour. I know, I hear you, but more importantly, it might back up an hour. I'm not saying they're going to do it, but in other words, instead of beginning to carry it at two, which is when we begin it here, they could begin to carry it at one instead. See what I'm saying?
 
-[02:00:24] Caller 18 (Jim):  
+[01:57:10] Caller 16 (Jim):  
 Yeah. Hopefully, we do. Otherwise, I have to start tuning around for DXing on—
 
-[02:00:28] Art Bell:  
+[01:57:14] Art Bell:  
 Well, give them a call, and I always say this to people: ask nicely.
 
-[02:00:32] Caller 18 (Jim):  
+[01:57:18] Caller 16 (Jim):  
 Oh, of course.
 
-[02:00:33] Art Bell:  
+[01:57:19] Art Bell:  
 And you know, you get more sugar with or flies with sugar than whatever it is. Be nice.
 
-[02:00:40] Caller 18 (Jim):  
+[01:57:26] Caller 16 (Jim):  
 Yeah. Back in the beginning of April, I went up to New York City and hated it for a week. I couldn't hear you, but I did go. They have a place there where you can rent the internet.
 
-[02:00:52] Art Bell:  
+[01:57:38] Art Bell:  
 Really?
 
-[02:00:52] Caller 18 (Jim):  
+[01:57:38] Caller 16 (Jim):  
 Yeah, it's a it's place called XS.
 
-[02:00:55] Art Bell:  
+[01:57:41] Art Bell:  
 So you went to a place to rent the internet to listen.
 
-[02:00:58] Caller 18 (Jim):  
+[01:57:44] Caller 16 (Jim):  
 Yeah. They have video games and virtuality games and everything right on Times Square.
 
-[02:01:04] Art Bell:  
+[01:57:50] Art Bell:  
 Really?
 
-[02:01:04] Caller 18 (Jim):  
+[01:57:50] Caller 16 (Jim):  
 And you pay. I think it was six dollars for a half hour, and I needless to say, I had to do it because I don't have a computer or web TV and haven't had the money to do it.
 
-[02:01:13] Art Bell:  
+[01:57:59] Art Bell:  
 Oh, that's.
 
-[02:01:13] Caller 18 (Jim):  
+[01:57:59] Caller 16 (Jim):  
 So I had to get on and see what you know.
 
-[02:01:16] Art Bell:  
+[01:58:02] Art Bell:  
 See what was going on.
 
-[02:01:17] Caller 18 (Jim):  
+[01:58:03] Caller 16 (Jim):  
 Yeah, yeah. Okay, went through all of it. I saw your picture. Different than I thought, of course. That's usually how it is.
 
-[02:01:24] Art Bell:  
+[01:58:10] Art Bell:  
 That's always how it is. You know, people with radio form a mental image of what the person looks like. Now I will slowly cure that with this TV system that we've got hooked up now. So just wait till you see that.
 
-[02:01:38] Caller 18 (Jim):  
+[01:58:24] Caller 16 (Jim):  
 Oh yeah, I'm hoping. I'm trying to save some money up so I can get a computer because there's more than just the web that I want to get on.
 
-[02:01:44] Art Bell:  
+[01:58:30] Art Bell:  
 Oh, there's it's a whole world. It's a whole world. All right, my friend. Thank you.
 
-[02:01:49] Caller 18 (Jim):  
+[01:58:35] Caller 16 (Jim):  
 You're welcome.
 
-[02:01:49] Art Bell:  
+[01:58:35] Art Bell:  
 Take care. And one of these days soon we're going to be in New York. We are talking with New York City stations, and you know I can't say any more than that. But we are talking with New York City stations. It is the last large market for us to crack, and it's beginning to crumble.
 
-[02:02:09] Art Bell:  
+[01:58:55] Art Bell:  
 East of the Rockies, you're on the air. Hello.
 
-[02:02:12] Caller 16 (Tim):  
+[01:58:58] Caller 17 (Tim):  
 Hello, Art.
 
-[02:02:12] Art Bell:  
+[01:58:58] Art Bell:  
 Hi. Where are you?
 
-[02:02:13] Caller 16 (Tim):  
+[01:58:59] Caller 17 (Tim):  
 This is Tim in Orlando.
 
-[02:02:14] Art Bell:  
+[01:59:00] Art Bell:  
 Tim in Orlando.
 
-[02:02:15] Caller 16 (Tim):  
+[01:59:01] Caller 17 (Tim):  
 Yeah, sent you the fax.
 
-[02:02:17] Art Bell:  
+[01:59:03] Art Bell:  
 Oh, thank you very much. I appreciate that. So you're hearing us loud and clear. I'd take it.
 
-[02:02:22] Caller 16 (Tim):  
+[01:59:08] Caller 17 (Tim):  
 Absolutely, sounds great. It's a lot better than listen to the skip, like everybody's been saying.
 
-[02:02:28] Art Bell:  
+[01:59:14] Art Bell:  
 How do you feature that the people of Orlando will accept the weirdness that we do at night.
 
-[02:02:34] Caller 16 (Tim):  
+[01:59:20] Caller 17 (Tim):  
 Well, we accept Mickey Mouse pretty good. I guess we could take you for sure.
 
-[02:02:40] Art Bell:  
+[01:59:26] Art Bell:  
 Actually, it's strange that you should mention Mickey Mouse in this program in the same breath.
 
-[02:02:48] Caller 16 (Tim):  
+[01:59:34] Caller 17 (Tim):  
 Yeah, we like the rodent down here pretty well.
 
-[02:02:50] Art Bell:  
+[01:59:36] Art Bell:  
 Well, we are actually on a lot of Mickey's stations now. As you must know, Disney has purchased a whole bunch of radio, and we're on a lot of them.
 
-[02:03:00] Caller 16 (Tim):  
+[01:59:46] Caller 17 (Tim):  
 That's right, ABC, isn't it?
 
-[02:03:02] Art Bell:  
+[01:59:48] Art Bell:  
 Yep.
 
-[02:03:02] Caller 16 (Tim):  
+[01:59:48] Caller 17 (Tim):  
 Hey, great!
 
-[02:03:03] Art Bell:  
+[01:59:49] Art Bell:  
 ABC, you've got it.
 
-[02:03:04] Caller 16 (Tim):  
+[01:59:50] Caller 17 (Tim):  
 Listen, I got something to ask you about, and that is that the guy mentioned about Ocoee, Florida, and the chupacabra earlier.
 
-[02:03:10] Art Bell:  
+[01:59:56] Art Bell:  
 Oh
 
-[02:03:10] Caller 16 (Tim):  
+[01:59:56] Caller 17 (Tim):  
 Yeah. Another odd thing about Ocoee, Florida, is that there's a guy over there that has a copy of a picture that's on your web page. That was that's supposedly from Roswell of a UFO and a chopper chasing it.
 
-[02:03:24] Art Bell:  
+[02:00:10] Art Bell:  
 Oh, I've got that photograph up on the website now. It is an absolutely astounding photograph.
 
-[02:03:31] Caller 16 (Tim):  
+[02:00:17] Caller 17 (Tim):  
 Right, but this guy says, and I've seen the original picture. He's got it over at his shop. The original picture, and it's from England.
 
-[02:03:39] Art Bell:  
+[02:00:25] Art Bell:  
 Well, if anybody can get me, if he can have a copy made, huh, and send it to me, I would love the scan and get it up on the web.
 
-[02:03:48] Caller 16 (Tim):  
+[02:00:34] Caller 17 (Tim):  
 Okay, well, it's exactly the same thing what you have on the web. I mean, it's exactly the
 
-[02:03:52] Art Bell:  
+[02:00:38] Art Bell:  
 Same. Is it as it is? Is it yes? But you the implication was it was a Mike shot. It's a very clear shot. Is it as clear or is it even better?
 
-[02:04:01] Caller 16 (Tim):  
+[02:00:47] Caller 17 (Tim):  
 I mean, it looks exactly the same, except that his is a photo, you know, a printed photo.
 
-[02:04:06] Art Bell:  
+[02:00:52] Art Bell:  
 Maybe it's a generation or so earlier. If so, I'd love to have a copy.
 
-[02:04:10] Caller 16 (Tim):  
+[02:00:56] Caller 17 (Tim):  
 Okay, well, it looks exactly like the one on your website, except that the pine trees don't look like Roswell pine trees. They're from Eglin Air Force Base up in the Panhandle.
 
-[02:04:18] Art Bell:  
+[02:01:04] Art Bell:  
 I would really like to see that.
 
-[02:04:20] Caller 16 (Tim):  
+[02:01:06] Caller 17 (Tim):  
 Okay, we'll see what I can do about it.
 
-[02:04:21] Art Bell:  
+[02:01:07] Art Bell:  
 All right, my friend, thank you.
 
-[02:04:22] Caller 16 (Tim):  
+[02:01:08] Caller 17 (Tim):  
 Good talking to you.
 
-[02:04:23] Art Bell:  
+[02:01:09] Art Bell:  
 Take care. Ooh, that sounds like a similar shot, but if the foliage is different, then obviously, taken at a different place. Wow, first time caller line. You're on the air. Good morning. East of the Rockies, you're on the air. Good morning.
 
-[02:04:38] Caller 19:  
+[02:01:24] Caller 18:  
 Oh yeah, hi. I am here at Fort Walton, and I pick you up on two stations.
 
-[02:04:44] Art Bell:  
+[02:01:30] Art Bell:  
 Fort Walton Beach.
 
-[02:04:46] Caller 19:  
+[02:01:32] Caller 18:  
 Fort Walton Beach, yeah, but also Eglin Air Force Base.
 
-[02:04:49] Art Bell:  
+[02:01:35] Art Bell:  
 Oh, there was guy just talking about you.
 
-[02:04:51] Caller 19:  
+[02:01:37] Caller 18:  
 That's right. I know. I was just hearing it. That's why I wanted to mention. We have the largest Air Force Base in the world. You know, the reservation and everything. And Fort Walton is nine miles south.
 
-[02:05:04] Art Bell:  
+[02:01:50] Art Bell:  
 Nine miles south. So you must be hearing us very well, indeed.
 
-[02:05:07] Caller 19:  
+[02:01:53] Caller 18:  
 Well, I'm picking you up very, very loudly on WOAI
 
-[02:05:15] Art Bell:  
+[02:02:01] Art Bell:  
 San Antonio, Texas. Oh man, they are. That is such a big signal.
 
-[02:05:20] Caller 19:  
+[02:02:06] Caller 18:  
 Yeah, but I wanted to tell that that guy from who was listening on seven forty.
 
-[02:05:24] Art Bell:  
+[02:02:10] Art Bell:  
 Yes.
 
-[02:05:25] Caller 19:  
+[02:02:11] Caller 18:  
 Over wherever he's listening, turn over to twelve hundred because we're getting a really.
 
-[02:05:31] Art Bell:  
+[02:02:17] Art Bell:  
 Well, he yeah, but he doesn't need to. You don't understand. He's sitting right in the middle of a fifty-thousand-watter in Orlando listening. He doesn't.
 
-[02:05:37] Caller 19:  
+[02:02:23] Caller 18:  
 No, no, I mean the fellow for Walton earlier.
 
-[02:05:40] Art Bell:  
+[02:02:26] Art Bell:  
 Oh, I saw
 
-[02:05:42] Caller 19:  
+[02:02:28] Caller 18:  
 that called earlier.
 
-[02:05:43] Art Bell:  
+[02:02:29] Art Bell:  
 So you're saying he can
 
-[02:05:44] Caller 19:  
+[02:02:30] Caller 18:  
 seven forty.
 
-[02:05:45] Art Bell:  
+[02:02:31] Art Bell:  
 He can try that. Yeah. You know where else you might hear it? Eight ninety WLS in Chicago.
 
-[02:05:53] Caller 19:  
+[02:02:39] Caller 18:  
 Chicago, yeah.
 
-[02:05:54] Art Bell:  
+[02:02:40] Art Bell:  
 So you might hear it there. In fact, actually, what you can do is kind of play around, tune across the dial, and see where you can really hear it.
 
-[02:05:59] Caller 19:  
+[02:02:45] Caller 18:  
 Exactly. It's just that those two stations right now are the strongest, but twelve hundred is the. I mean, it's aces.
 
-[02:06:05] Art Bell:  
+[02:02:51] Art Bell:  
 It's the one, huh?
 
-[02:06:07] Caller 19:  
+[02:02:53] Caller 18:  
 Yeah, it's really good.
 
-[02:06:08] Art Bell:  
+[02:02:54] Art Bell:  
 All right.
 
-[02:06:08] Caller 19:  
+[02:02:54] Caller 18:  
 The we got we got so many black helicopters around here.
 
-[02:06:12] Art Bell:  
+[02:02:58] Art Bell:  
 All right. On that note, I've got to go. We got to go. All right.
 
-[02:06:14] Caller 19:  
+[02:03:00] Caller 18:  
 Okay.
 
-[02:06:15] Art Bell:  
+[02:03:01] Art Bell:  
 Thank you, and we will be back. This is CBC.
 
-[02:07:50] Art Bell:  
+[02:04:36] Art Bell:  
 Welcome to the program, those of you who join at this hour. Anything is possible tonight, anything at all. Who knows? But then again, that's kind of the way I like it. This may explain a lot. WWNZ 740 Orlando is the sister station of WHNZ AM 570 in Tampa. Aha, 740, 570. Boy, they do sound similar. No wonder there's so much confusion. Okay, thank you very much. That clears that up for me. They do have similar, very similar call signs. Wildcard line, you're on the air. Good morning.
 
-[02:08:30] Caller 20 (Walter):  
+[02:05:16] Caller 19 (Walter):  
 Good morning, Art.
 
-[02:08:31] Art Bell:  
+[02:05:17] Art Bell:  
 Hi.
 
-[02:08:32] Caller 20 (Walter):  
+[02:05:18] Caller 19 (Walter):  
 Yeah, my name is Walter from Mount Rainier, Washington.
 
-[02:08:34] Art Bell:  
+[02:05:20] Art Bell:  
 Yes, Walter.
 
-[02:08:35] Caller 20 (Walter):  
+[02:05:21] Caller 19 (Walter):  
 Yeah, I was calling to say this might sound-I don't know if you call it a witch or not-but I seriously believe I channel the Holy Spirit.
 
-[02:08:45] Art Bell:  
+[02:05:31] Art Bell:  
 Well, no, that's not witchcraft.
 
-[02:08:47] Caller 20 (Walter):  
+[02:05:33] Caller 19 (Walter):  
 Ah, okay.
 
-[02:08:48] Art Bell:  
+[02:05:34] Art Bell:  
 Channeling the Holy Spirit. First of all, the Holy Spirit-I wouldn't think would be channeled. The Holy Spirit, if it wanted to be heard, wouldn't need to be channeled.
 
-[02:08:58] Caller 20 (Walter):  
+[02:05:44] Caller 19 (Walter):  
 Yeah, but that's the thing we can all do it.
 
-[02:09:01] Art Bell:  
+[02:05:47] Art Bell:  
 Secondly, I don't buy this channeling thing.
 
-[02:09:05] Caller 20 (Walter):  
+[02:05:51] Caller 19 (Walter):  
 Okay, well, you don't think that that other people like-is the Pope supposed to be able to do that?
 
-[02:09:12] Art Bell:  
+[02:05:58] Art Bell:  
 I don't think he calls it channeling.
 
-[02:09:14] Caller 20 (Walter):  
+[02:06:00] Caller 19 (Walter):  
 Well, it amounts to the same thing, though, right? What you hear me say is actually a product of the Holy Spirit. No matter what I say.
 
-[02:09:21] Art Bell:  
+[02:06:07] Art Bell:  
 Well, in the sense that we're all connected like that, y'all.
 
-[02:09:25] Caller 20 (Walter):  
+[02:06:11] Caller 19 (Walter):  
 Okay. Well, one other thing I'd like to ask about. All right. If I've posed this question to the talk shows up here. If we were say the spaceships did land here and gave us real super conveniences, free energy, and this and that. Well, we'd all be free. We'd all have free energy. We could grow our own food. But still, I've asked people, how would we divvy up the land on this planet? I mean, if they gave us all this and told us, you guys are foolish not to be self-sufficient. Each one of you now, everything's free. Here you go. This will end your crime and your famine and all this. I mean, if they, what would be? We could do that right now with our government, you know. But all over the world, just the, it's a terrible joke. But I wonder, you know, what would happen when they did land here and gave us that? We wouldn't divide the land up anyway, would we?
 
-[02:10:16] Art Bell:  
+[02:07:02] Art Bell:  
 It is indeed a very good, good question, and I don't have the answer. But I sure would invite anybody in the audience to answer it. How about that?
 
-[02:10:27] Caller 20 (Walter):  
+[02:07:13] Caller 19 (Walter):  
 Okay, yeah. One other thing, Art. If you believe in this about the Holy Spirit deal, if you want to hear some noise, or if your listeners hear any noises, or their animals start acting funny, this is for everybody. I believe that the Holy Spirit can do that. So see if anybody hears any noises, including you.
 
-[02:10:44] Art Bell:  
+[02:07:30] Art Bell:  
 All right. Okay. All right. Thank you very much. Here's somebody, Art. I am both watching you and listening to you on my Macintosh from the floor of my darkened kitchen. I recognize the significance of what you're doing tonight, and I've set up my sleeping bag to watch and listen for as long as I can stay awake here in Marin County. Really? I have a full mailbox on AOL right now. Yeah, I bet I do. Sorry about that, folks. I'll try and get it cleared out. There are hundreds of messages in there. What I did was ask for a response to our cam, and it just went absolutely. Response was much larger than I thought it was going to be, and so I don't know how the hell I'm going to get through it. I don't know. Anyway, I've been trying. Every time I hold up a copy of my book, I'm doing it again here. Everybody rushes over to get a look at it, and it freezes. So I've been holding it up a couple of times. I've been getting a lot of messages saying, "Well, it's freezing." Every time you say that, everybody runs over there and it freezes. You know, when so many people are jumping on the server at once. What you can do is go to `www.artbell.com`, which is my website, and you'll see the live cam, live studio cam thing there, and you punch that up, and you'll see a photograph of me probably doing something. Hopefully, nothing terrible.
 
 If you would like to order an autographed copy of the Quickening, they're going fast. The second printing, I'm advised by my publisher, is going like crazy, and so if you want a copy, you should try and get through. The autographed copies are only going to be for a little while longer. It's kind of good in a way that I get a break between printings, because that's a lot of signing. You know, that's a lot of signing. So if you want an autographed copy, I'm trying to provide them, but that day is going to end. East of the Rockies, you're on the air. Hello.
+
+[02:10:16] Caller 20 (Mike):  
+Hi, this is Mike in Leesburg, Florida. I'm just about 30 miles north, and I heard the new station.
+
+[02:10:21] Art Bell:  
+Oh, you did.
+
+[02:10:22] Caller 20 (Mike):  
+I got it on two stations now.
+
+[02:10:25] Art Bell:  
+You have it there in Leesburg.
+
+[02:10:27] Caller 20 (Mike):  
+Yes, at WQBQ 1410. And. And the new one, which I believe is what 1050.
+
+[02:10:33] Art Bell:  
+WWNZ 740.
+
+[02:10:35] Caller 20 (Mike):  
+740\. Well, then I've got three.
+
+[02:10:37] Art Bell:  
+Well, that's cool.
+
+[02:10:41] Caller 20 (Mike):  
+I don't know if anybody called this in, but this is also this is in just outside of Orlando, but in Orange County, which is the same county that Orlando is in. I think we have a goat sucker over here.
+
+[02:10:54] Art Bell:  
+The chupacabra.
+
+[02:10:55] Caller 20 (Mike):  
+Yes. Yes.
+
+[02:10:56] Art Bell:  
+The chupacabra.
+
+[02:10:57] Caller 20 (Mike):  
+It was in the paper two days ago.
+
+[02:11:00] Art Bell:  
+You're kidding?
+
+[02:11:01] Caller 20 (Mike):  
+In no, not at all. In Ocoee, Florida, there were three horses mauled, one killed.
+
+[02:11:10] Art Bell:  
+Uh-huh.
+
+[02:11:11] Caller 20 (Mike):  
+They're trying to say it was either a bear or a cougar, and they can't figure out what it was.
+
+[02:11:21] Art Bell:  
+Well, that's what they. That's what they always say.
+
+[02:11:24] Caller 20 (Mike):  
+Exactly, but they can't. They said that none of the things that had happened match up with either one. Well, it came up. One of them was
+
+[02:11:34] Art Bell:  
+Look. Were there any marks on the necks of the animals?
+
+[02:11:37] Caller 20 (Mike):  
+Exactly. That's what I was about to say.
+
+[02:11:39] Art Bell:  
+Oh, that's bad. Very bad.
+
+[02:11:40] Caller 20 (Mike):  
+Very bad. About a four-inch deep wound.
+
+[02:11:44] Art Bell:  
+Oh my God!
+
+[02:11:45] Caller 20 (Mike):  
+On the neck of one, from the front underneath, and then the other two are expected to survive. Were attacked on the from the neck to the belly.
+
+[02:11:58] Art Bell:  
+Wow! Wow! I say again.
+
+[02:12:01] Caller 20 (Mike):  
+So, and then I've been very tempted to call the Game and Fish Commission and let them know about your show.
+
+[02:12:07] Art Bell:  
+There is one other very important question: Was there blood missing?
+
+[02:12:11] Caller 20 (Mike):  
+They were pretty much drained.
+
+[02:12:13] Art Bell:  
+Drained of blood. We're talking chupacabra here.
+
+[02:12:16] Caller 20 (Mike):  
+Well, the two that are going to live didn't. They apparently didn't get all the blood. Got spooked first.
+
+[02:12:22] Art Bell:  
+That's disgusting, sir. But I really appreciate the report. Thank you.
+
+[02:13:02] Art Bell:  
+You guys keep dumping that that toxic waste. Just keep putting it in the rivers.
+
+[02:13:20] Art Bell:  
+So funny if you meet up on one of these things in the middle of the night. Chupacabras in Florida. East of the Rockies, you're on the air. Good morning.
 
 [02:13:30] Caller 21 (Kane):  
 Hi, I'm Kane from Minneapolis. Yes, sir. You've been looking for a witch.
