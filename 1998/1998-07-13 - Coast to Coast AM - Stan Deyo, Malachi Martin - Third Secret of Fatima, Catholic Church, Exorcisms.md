@@ -1704,7 +1704,13 @@ Ah, yes.
 That's the difficulty. That's the only difficulty I have.
 
 [02:31:05] Art Bell:  
-And it's a big one. West of the Rockies, you're on the air with Father Malachi Martin. Hi. Hi. Hi. Where are you?
+And it's a big one. West of the Rockies, you're on the air with Father Malachi Martin. Hi.
+
+[02:31:11] Caller 13 (Lenore):  
+Hi.
+
+[02:31:12] Art Bell:  
+Hi. Where are you?
 
 [02:31:13] Caller 13 (Lenore):  
 I'm Lenore in San Diego.

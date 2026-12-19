@@ -1322,7 +1322,13 @@ Mm-hmm.
 But that was left there in 1947. It was not meant to be discovered to the 23rd century, and because it was a danger and it needed to be protected and kept until the time it was meant to be used. There's been a lot of Pleiadian activity at that base, and what better place to locate the Pleiadian technology needed to send somebody like me into the future to keep checking up on things being done today. Every little thing you do today makes the future a little different, and it causes variations. And when you have a plan, or in this case a new plan, and you want the future to turn out a certain way, then you have to keep changing little things. And then when you change things unintentionally, you want to go up and check, and then come back and redo it if it that turns out in the way that you don't want.
 
 [01:38:55] Art Bell:  
-All right, east of the Rockies, you're on the air with Steve, the time traveler. Hello. Hello.
+All right, east of the Rockies, you're on the air with Steve, the time traveler.
+
+[01:39:01] Caller 13:  
+Hello.
+
+[01:39:02] Art Bell:  
+Hello.
 
 [01:39:03] Caller 13:  
 Art Bell.
@@ -3151,103 +3157,103 @@ I can. I can understand traveling back in time, but I mean, I just don't get tra
 [03:04:55] Art Bell:  
 Well, apparently, okay, I'll try and answer that for you as best I can. The future may not be a fixed thing. We don't fully understand the nature of time, do we? We really don't. We don't know if it's linear and fixed, or whether it's nonlinear and malleable and changeable, we don't know. At least I don't know. And so, that's about the best I can do. Is is in the end, I guess, to tell you, I'm sorry, I don't know. I have theories about it. It could be either one. On my time traveler line, you're on the air.
 
-[03:05:37] Caller 33:  
+[03:05:37] Caller 33 (USA 37 million):  
 Hi, Art Bell.
 
 [03:05:38] Art Bell:  
 Yes.
 
-[03:05:39] Caller 33:  
+[03:05:39] Caller 33 (USA 37 million):  
 This is USA 37 million. How are you?
 
 [03:05:42] Art Bell:  
 Ah, all right.
 
-[03:05:44] Caller 33:  
+[03:05:44] Caller 33 (USA 37 million):  
 Okay. Incidentally, we don't use names anymore after the Y2K problem that you guys had back in 2 BO. We went to a whole new system. Everyone is known by your country, U.S. Of course, being mine, and your number that was issued to you after the Y2K computer shutdown.
 
 [03:06:03] Art Bell:  
 So that's when we get our number.
 
-[03:06:05] Caller 33:  
+[03:06:05] Caller 33 (USA 37 million):  
 Uh-huh. And that happened in that started happening because you guys. Now I'm with you right now in 2 BO or excuse me, you guys call it 1998 because you don't know that it's BO, which stands for before O.
 
 [03:06:21] Art Bell:  
 Before O.
 
-[03:06:23] Caller 33:  
+[03:06:23] Caller 33 (USA 37 million):  
 Mhm. Which was the coming of the another son of God. In fact, there were 2,000 years between Adam and Abraham, 2,000 years between Abraham and Christ, and 2,000 years between Christ and O.
 
 [03:06:37] Art Bell:  
 O.
 
-[03:06:38] Caller 33:  
+[03:06:38] Caller 33 (USA 37 million):  
 Mhm. O came here in December of 2000, and he shocked the doctors because the very first day he was crawling. Two days later he was walking, and within a week he was talking.
 
 [03:06:51] Art Bell:  
 Wow!
 
-[03:06:51] Caller 33:  
+[03:06:51] Caller 33 (USA 37 million):  
 At six months he started to do all the miracles and perform miracles, and he sent a new instructional booklet, which is similar to your Bible. B-I-B-L-E stands for Basic Instructions Before Leaving Earth, and you have to adhere to all of those things that are taught there in order to go on to the next phase of life.
 
 [03:07:13] Art Bell:  
 Bible stands for Basic Instructions Before Leaving Earth.
 
-[03:07:18] Caller 33:  
+[03:07:18] Caller 33 (USA 37 million):  
 Yes.
 
 [03:07:19] Art Bell:  
 Wow.
 
-[03:07:20] Caller 33:  
+[03:07:20] Caller 33 (USA 37 million):  
 That's what we later ended up learning. That's where that came from. So you have your number, and after you learn to follow and adhere to all the instructions, then you can go on to the next phase of life, which is in another Milky Way, another galaxy. Others will stay here until they learn that.
 
 [03:07:41] Art Bell:  
 Can you tell us or give us any sense of how many are able to leave and how many are left behind, percentage-wise?
 
-[03:07:49] Caller 33:  
+[03:07:49] Caller 33 (USA 37 million):  
 Very small percentages leave at first. It's about it's done in groups of about 144,000.
 
 [03:07:57] Art Bell:  
 Boy, you sure do have down some specifics.
 
-[03:08:02] Caller 33:  
+[03:08:02] Caller 33 (USA 37 million):  
 And I came back. In fact, I came back four days from now, and I heard that you were doing this show tonight, so I just came back here tonight, four days. I was actually at Monday, and I just came back here for this because you were doing this Thursday morning thing here.
 
 [03:08:17] Art Bell:  
 You would have known, of course.
 
-[03:08:19] Caller 33:  
+[03:08:19] Caller 33 (USA 37 million):  
 Yes, in fact, I can even give you something that you can find out before your next program. All right. Excusing that, what not your next program because your next program is Thursday night, Friday morning.
 
 [03:08:29] Art Bell:  
 Right.
 
-[03:08:30] Caller 33:  
+[03:08:30] Caller 33 (USA 37 million):  
 I can. The Seahawks will beat the Cowboys on the opening preseason game Friday.
 
 [03:08:36] Art Bell:  
 Really?
 
-[03:08:36] Caller 33:  
+[03:08:36] Caller 33 (USA 37 million):  
 Uh-huh. And that'll be a big surprise to everyone.
 
 [03:08:41] Art Bell:  
 Well, I don't know. The Cowboys were kind of faltering, so I don't know if it would be that big of a surprise.
 
-[03:08:48] Caller 33:  
+[03:08:48] Caller 33 (USA 37 million):  
 Well, there are four winners in the Powerball, and one of them is going to give nearly 90 percent of his portion of it to charity.
 
 [03:08:55] Art Bell:  
 No kidding. Now that is very specific. Anything else?
 
-[03:09:02] Caller 33:  
+[03:09:02] Caller 33 (USA 37 million):  
 Well, just look for those things, and next time you do this, I may come back.
 
 [03:09:06] Art Bell:  
 I certainly hope so. We will know you by
 
-[03:09:10] Caller 33:  
+[03:09:10] Caller 33 (USA 37 million):  
 USA 37 million.
 
 [03:09:11] Art Bell:  
