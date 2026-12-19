@@ -321,7 +321,13 @@ Smacked the mirror, busted the mirror off. You know, there were there were actua
 Oh, incredible!
 
 [00:14:47] Mike Rogers:  
-And you know, crashed down on its shocks real hard, and. All right, yeah, it was it was a real crazy panicked flight.
+And you know, crashed down on its shocks real hard, and.
+
+[00:14:50] Art Bell:  
+All right.
+
+[00:14:51] Mike Rogers:  
+Yeah, it was it was a real crazy panicked flight.
 
 [00:14:57] Art Bell:  
 How far down the road going? I guess, still going down the mountain, right? How far down the mountain did you get? How much further away from the scene did you get before you started talking about stopping and going back?
@@ -376,10 +382,10 @@ Oh my! Well, now see, they missed that one in the movie too, really.
 Huh?
 
 [00:20:09] Art Bell:  
-So you're saying the craft, and you were how far from it? Still a quarter?
+So you're saying the craft, and you were how far from it? Still a quarter? Quarter of a-
 
 [00:20:13] Mike Rogers:  
-Quarter of a mile away.
+Mile away.
 
 [00:20:14] Art Bell:  
 Quarter of a mile away, and you saw it lift up and streak away at this point?
@@ -508,10 +514,10 @@ Yeah. Okay.
 And.
 
 [00:30:45] Art Bell:  
-And Lieutenant Frank Waters also composite exactly. See, there
+And Lieutenant Frank Waters also composite exactly.
 
 [00:30:49] Mike Rogers:  
-Were a lot more law authorities all altogether involved, and to get all those people and their real names and their, you know, there was composite characters.
+See, there were a lot more law authorities all altogether involved, and to get all those people and their real names and their, you know, there was composite characters.
 
 [00:30:58] Art Bell:  
 I've got you.
@@ -1561,13 +1567,13 @@ Yes, certainly.
 [01:33:02] Art Bell:  
 How about you, Mike? Have you grown curious about the whole UFO business? Would you run or would you investigate?
 
-[01:33:13] Travis Walton:  
+[01:33:13] Mike Rogers:  
 I've had problems deciding which I would do. Actually, I probably wouldn't wouldn't attempt to do what Travis did get that close. But as far as my overall feeling of this entire phenomena is, right after this happened and for a few months afterwards, I felt that it was part of something larger taking place. That you know this was just a piece of something on the way to something bigger. And over the years, nothing ever happened to to unravel the whole thing. And now, almost 20 years later, there seems to be a prevailing understanding of the whole thing, but really nothing in the way of a real answer. There's an awful lot of questions. And
 
 [01:34:00] Art Bell:  
 Has it driven either one of you to begin to get into the whole UFO thing and investigate and do read, you know, get pick up books and read people and that sort of thing?
 
-[01:34:09] Travis Walton:  
+[01:34:09] Mike Rogers:  
 Since the movie, I've gotten into into it where I didn't before, and I think Travis kind of the same way, reading more and understanding a little more about the entire subject. But that's something that occurred more or less as a result of the movie and an increased amount of interviews and whatnot. But. Would
 
 [01:34:31] Art Bell:  
@@ -1658,7 +1664,13 @@ You know, and and a lot of people here in the town, you know, over the years, it
 Well, I imagine it would, particularly with the latest lie detector tests.
 
 [01:39:24] Travis Walton:  
-Yeah, the movie did a lot for it too, and it's partly a personal thing. You know, a lot of people that I meet, very often remark that you know they they're skeptical, but after meeting me, it it changes them. I mean, all of the actors in the in the movie, you know, said the same sorts of things.
+Yeah.
+
+[01:39:24] Mike Rogers:  
+The movie did a lot for it too.
+
+[01:39:26] Travis Walton:  
+And it's partly a personal thing. You know, a lot of people that I meet, very often remark that you know they they're skeptical, but after meeting me, it it changes them. I mean, all of the actors in the in the movie, you know, said the same sorts of things.
 
 [01:39:42] Art Bell:  
 Well, it seems to me as though the real story, as you two have told it tonight, is to me a lot more convincing and a lot less trying to throw doubt in the mind of the audience than the movie. I mean, they threw doubt at several places with the the tabloid newspaper that never happened. All the rest of it. When you when you guys sat down and you watched that movie for the first time, how would you describe your feelings after seeing it? Were you were you amused, upset, angry?
@@ -2313,7 +2325,13 @@ Yeah. Yeah. Travis has has a direct mailing for that. Why don't you go ahead and
 Okay. How much is the book, by the way?
 
 [02:29:06] Travis Walton:  
-The book is $24.95. $24.95, and then $5 shipping and handling.
+The book is $24.95.
+
+[02:29:07] Art Bell:  
+$24.95.
+
+[02:29:08] Travis Walton:  
+And then $5 shipping and handling.
 
 [02:29:10] Art Bell:  
 To Travis Walton, Post Office Box one zero seven two, Snowflake, Arizona. That's a neat name. Zip code 85937. Boy, absolutely excellent. All right, now let us pick up. There you are, scooting down a corridor, going by one open room that you didn't even bother, and I wouldn't either, to stop and look. And you keep going.
@@ -3125,7 +3143,13 @@ Oh, you have reason to believe there may be sort of a a magic day when somebody 
 Well, we've uncovered some leads, and people are uncovering bits of pieces of evidence all the time.
 
 [03:24:46] Mike Rogers:  
-Yeah, as time goes by, it seems like every couple of months go by, somebody uncovers some some new piece of information, something new that shines a whole new light on things and gets closer to some of the answers we've all been looking for for so many years. I personally think it goes far beyond that. I think that that we're being over the years here, we've been prepared. We're being prepared, and I don't know how long it'll take until whoever's doing whatever they're doing considers us prepared enough. But I got the strong feeling we're being prepared for something.
+Yeah, as time goes by, it seems like every couple of months go by, somebody uncovers some some new piece of information, something new that shines a whole new light on things and gets closer to some of the answers we've all been looking for for so many years. I personally think it goes far beyond that. I think that that we're being over the years here, we've been prepared.
+
+[03:25:06] Travis Walton:  
+We're being prepared.
+
+[03:25:07] Mike Rogers:  
+And I don't know how long it'll take until whoever's doing whatever they're doing considers us prepared enough. But I got the strong feeling we're being prepared for something.
 
 [03:25:16] Art Bell:  
 All right, guys. One more time, if you want a signed, an autographed copy of the book, which is quite an offer, and it won't last, give the address one more time.
