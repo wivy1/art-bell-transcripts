@@ -626,7 +626,7 @@ Rocks don't do that, and the surrounding things aren't glowing like the face is,
 And if they are, how big a chance do you really think there is we will get the quote, smoking gun, end quote?
 
 [00:30:58] Richard C. Hoagland:  
-Because Neukum, the BBC said he'd received a ton of email from all over the world.
+Because Neukum, to the BBC, said he'd received a ton of email from all over the world.
 
 [00:31:03] Art Bell:  
 Yes.
@@ -1751,7 +1751,7 @@ Oh, you're a Gemini.
 Yes, sir. Okay,
 
 [01:52:32] James Van Praagh:  
-Okay. So you're a Gemini, ruled by Mercury, same way. Okay. So both communicators, but let me analyze this a little bit, because I hate there are some things that are put out there now, and I hate looking at it. Says psychic medium. Well, that's an oxymoron because every medium is a psychic. Yeah. But let me say something. Because people say, well, what's the difference in a psychic and a medium? The thing is, every single person is born with a sixth sense. It's just part of who we are. We're aware of the five senses, but there is a sixth sense. There is a psychic or intuition. We all are born with a soul, and the language of the soul, the essence of the soul, the nature of the soul is intuition. That's just part of us. So that is a part of every single person. We're born with that. Yes, some people are more aware than others. Some people are more sensitive and psychic, if you want to call it that, than others. So they're able to perceive things and see things and know things before they happen.
+Okay. So you're a Gemini, ruled by Mercury, same way. Okay. So both communicators, but let me analyze this a little bit, because I hate there are some things that are put out there now, and I hate looking at it. Says psychic medium. Well, that's an oxymoron because every medium is a psychic. Yeah. But let me say something. Because people say, well, what's the difference in a psychic and a medium? The thing is, every single person is born with a sixth sense. It's just part of who we are. We're aware of the five senses, but there is a sixth sense. There is a psychic or intuition. We all are born with a soul, and the language of the soul, the essence of the soul, the nature of the soul is intuition. That's just part of us. So that is a part of every single person. We're born with that. Yes, some people are more aware of it than others. Some people are more sensitive and psychic, if you want to call it that, than others. So they're able to perceive things and see things and know things before they happen.
 
 [01:53:26] Art Bell:  
 I would think that by this time in the program, all the people who go that's a bunch of baloney they've already turned it off. So you're exactly you're now speaking to I don't know. I think more than not a fairly attuned group of people who are willing to open their minds and look at this square on, and so assume that you're talking to that group because you probably are. So
@@ -1793,7 +1793,7 @@ Easy. It is easy.
 Let's hear it.
 
 [01:56:07] James Van Praagh:  
-It's now people like get frustrated. I'm sorry. They need to number one silence the mind. They got to get away from the craziness of the physical mind and get away from the fear and, "Oh God, I'm not going to hear anything. Oh God, it's not going to work. It's not going to work." Get away from the judgment, because when in the judgment, you can't be open to it. Okay, the easiest way, Art, is before they go to sleep at night to put into the consciousness or the subconsciousness, put out there, "I want to communicate with my mother. I want to communicate with my father." And just- that's all they're going to say- and fall asleep that way. Keep a piece of paper next to the bed with a pen, and I guarantee you within a week or two weeks or even a month- just keep on doing it, don't put a time on it, though- you will get something. You will definitely get something. I think, as I said earlier on the show also, they're always giving us signals. They're always giving us signs. We're just not aware of
+It's now people like get frustrated. I'm sorry. They need to number one silence the mind. They got to get away from the craziness of the physical mind and get away from the fear and, "Oh God, I'm not going to hear anything. Oh God, it's not going to work. It's not going to work." Get away from the judgment, because when you're in the judgment, you can't be open to it. Okay, the easiest way, Art, is before they go to sleep at night to put into the consciousness or the subconsciousness, put out there, "I want to communicate with my mother. I want to communicate with my father." And just- that's all they're going to say- and fall asleep that way. Keep a piece of paper next to the bed with a pen, and I guarantee you within a week or two weeks or even a month- just keep on doing it, don't put a time on it, though- you will get something. You will definitely get something. I think, as I said earlier on the show also, they're always giving us signals. They're always giving us signs. We're just not aware of them.
 
 [01:56:55] Art Bell:  
 Well, then the big question becomes- and I, and by the way, I think you're right. In fact, when I was urging people to make their predictions for 2004, I said the same thing early on in the program tonight. I said we're going to be doing that on the 28th and the 31st yearly event. What I want you to do is really put some effort into it this time. Quiet your mind, let it go as blank as possible, and then I made a silly little joke.
@@ -2015,7 +2015,7 @@ Yeah. Yeah. Consciousness realm. Mm-hmm. Expansion of the consciousness.
 Do people like yourselves ever get together with people like, for example, remote viewers? It would seem there would be a valuable exchange of ideas and concepts in doing so.
 
 [02:05:52] James Van Praagh:  
-You know, part of the idea of myself and my motivation behind doing my own daily talk show, which I did for a year was to bring together practitioners of all different types and disciplines. It was unfortunate that Hollywood didn't see it that way. I was lucky enough, fortunate on my show, to have remote viewers, and I was fortunate to have some other people on, like Ghostbusters and so forth, and reincarnation specialists. I think would be very valuable to do that sort of thing.
+You know, part of the idea of myself and my motivation behind doing my own daily talk show, which I did for a year was to bring together practitioners of all different types and disciplines. It was unfortunate that Hollywood didn't see it that way. I was lucky enough, fortunate on my show, to have remote viewers, and I was fortunate to have some other people on, like Ghostbusters and so forth, and reincarnation specialists. I think it would be very valuable to do that sort of thing.
 
 [02:06:21] Art Bell:  
 During the period that you did that show, was there any one person or anything that happened during the you know the whole show that really hit you hard and remains with you today?
@@ -2045,7 +2045,7 @@ Thank you, Art.
 All right. Do you think, as Simon and Garfunkel sang there, that God keeps His eye on all of us? Do you think He watches?
 
 [02:11:33] James Van Praagh:  
-I don't believe in a God that is a person. Throwing our human traits onto that.
+I don't believe in a God that is a person. We're throwing our human traits onto that.
 
 [02:11:40] Art Bell:  
 Okay. All right. That's worthy of pursuit. How do you think of God?
@@ -2282,7 +2282,7 @@ That's a good one.
 Yeah, and James, I've tested it last year for the first time. Like they sang Silent Night to me, and then I asked for my sister's favorite Ave Maria. She's gone, and I've tested it many times. Could you just comment on where I'm at that these things happen to me?
 
 [02:20:12] James Van Praagh:  
-Well, you know, I could say this. I can say that, and I don't know because I'm not you. But I can tell you that there are some people who, before they go to sleep, fall into, if you call it, a light state, a trance state, if you will, and that they're partly in the body, partly out of the body, and that they, if you want to call it, part of the etheric, they're in the etheric world, but they're also still pretty much aware of the consciousness of the physical, which you are because you hear the music. In other words, you can be in two, almost like melding two dimensions, if you will. So you might be very aware of the etheric world where the music is playing, and also the physical. Happens a lot at the time of death. When there's a right before someone passes over, many times they'll hear voices. They get louder. Someone talking to them louder and louder, or they'll hear music. Or a lot of reports of that.
+Well, you know, I could say this. I can say that, and I don't know because I'm not you. But I can tell you that there are some people who, before they go to sleep, fall into, if you call it, a light state, a trance state, if you will, and that they're partly in the body, partly out of the body, and that they, if you want to call it, part of the etheric, they're in the etheric world, but they're also still pretty much aware of the consciousness of the physical, which you are because you hear the music. In other words, you can be in two. It's almost like melding two dimensions, if you will. So you might be very aware of the etheric world where the music is playing, and also the physical. Happens a lot at the time of death. When there's a right before someone passes over, many times they'll hear voices. They get louder. Someone talking to them louder and louder, or they'll hear music. Or a lot of reports of that.
 
 [02:20:55] Art Bell:  
 A lot of reports. I mean, from nurses and doctors and

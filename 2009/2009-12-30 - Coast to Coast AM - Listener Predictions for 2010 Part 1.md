@@ -671,10 +671,16 @@ Okay,
 Laurie. What was it?
 
 [00:53:17] Caller 14 (Laurie):  
-I saw. I dreamt of a huge tidal wave, like a tsunami, right? Coming over the entire West Coast.
+I saw. I dreamt of a huge tidal wave, like a tsunami.
 
-[00:53:29] Art Bell:  
-Wow. Okay, the entire West Coast, huh?
+[00:53:24] Art Bell:  
+Right?
+
+[00:53:25] Caller 14 (Laurie):  
+Coming over the entire West Coast. Wow.
+
+[00:53:31] Art Bell:  
+Okay, the entire West Coast, huh?
 
 [00:53:35] Caller 14 (Laurie):  
 Yes, from California up to Vancouver, and I think it's because we are living on the Ring of Fire.
@@ -1068,7 +1074,13 @@ So a Hall of Records found in the Grand Canyon.
 Yeah, and I keep visualizing. It's hard to explain because it's not like a video. You know, you see things. It just, I just can't explain it. I just, it's either in a cave, or I think they're doing some repair further up the Grand Canyon. You know, up the northern part.
 
 [01:15:36] Art Bell:  
-No, you're doing very well. It's an extremely interesting prediction. So thank you very much, and it would be recorded is recorded as number 21. Wow! Hall of Records. We are getting some rather different sort of predictions this year, and I'm very much enjoying that. So thank you. Let's go to- let's see, where are we going? Let's go to the wild card line again. We have a bunch of those, so you're on the air.
+No, you're doing very well. It's an extremely interesting prediction. So thank you very much, and it would be recorded is recorded as number 21.
+
+[01:15:47] Caller 22 (Steve):  
+Wow!
+
+[01:15:48] Art Bell:  
+Hall of Records. We are getting some rather different sort of predictions this year, and I'm very much enjoying that. So thank you. Let's go to- let's see, where are we going? Let's go to the wild card line again. We have a bunch of those, so you're on the air.
 
 [01:16:06] Caller 23:  
 I'm on the air now.

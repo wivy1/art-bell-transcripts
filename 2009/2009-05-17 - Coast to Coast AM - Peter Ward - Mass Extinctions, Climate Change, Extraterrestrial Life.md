@@ -583,7 +583,13 @@ Well, of course, that is a great danger because we've got the Ross Ice Shelf the
 Yeah.
 
 [01:26:20] Art Bell:  
-Then the sea level rise really does begin in earnest, and that's yeah, yeah, that's scary stuff. Absolutely. And if you were on an island, as I am now, would you be concerned, or is it still far enough in the future that you'd shrug it off?
+Then the sea level rise really does begin in earnest, and that's yeah, yeah, that's scary stuff.
+
+[01:26:29] Peter Ward:  
+Absolutely.
+
+[01:26:30] Art Bell:  
+And if you were on an island, as I am now, would you be concerned, or is it still far enough in the future that you'd shrug it off?
 
 [01:26:40] Peter Ward:  
 Yeah, it's not in our lifetimes. I've been to the Philippines. I've very much enjoyed it. I've been to Manila. I've been to Negros, Dumaguete City, and it's as you know, it's a high island. There's plenty of high levels there. It's not like Nauru or the Bahamas for heaven's sake. The Bahamas are just like low sand hills. So the volcanic islands, the high islands, are fine, but near the ends of our lives, I hope to live to 200 years in age, and I hope you do too. But near the ends of our lives, we will start seeing this acceleration of sea level, and it will be scary and spectacular.

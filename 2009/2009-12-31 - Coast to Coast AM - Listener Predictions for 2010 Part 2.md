@@ -1356,7 +1356,13 @@ What do you think? What do you think a one-world dollar would look like?
 Might even be just information.
 
 [01:35:41] Art Bell:  
-Yeah, it could be. That's fascinating. All right, thank you, thank you very much. The- for the first time, I think in all the years that we've been doing these predictions, I would give the audience to this point an A, and I mean, going back to school, we're talking serious A here. It's been a fascinating session from Manila, the Philippine Islands, 7,107 islands. Here, I'm Art Bell, and this is Coast to Coast AM. Here I am. Good morning, everybody. It is a new year across the main continent, racing toward Hawaii at the moment. Sitting in my lap is none other than Miss Asia Bell, and trying to get her to say anything is tough. But we're going to give it a try. Can you say "I love you"? Can you say "I love you"? Oh, eat your nose. Better say "I love you" then.
+Yeah, it could be. That's fascinating. All right.
+
+[01:35:44] Caller 31:  
+Thank you.
+
+[01:35:45] Art Bell:  
+Thank you very much. The- for the first time, I think in all the years that we've been doing these predictions, I would give the audience to this point an A, and I mean, going back to school, we're talking serious A here. It's been a fascinating session from Manila, the Philippine Islands, 7,107 islands. Here, I'm Art Bell, and this is Coast to Coast AM. Here I am. Good morning, everybody. It is a new year across the main continent, racing toward Hawaii at the moment. Sitting in my lap is none other than Miss Asia Bell, and trying to get her to say anything is tough. But we're going to give it a try. Can you say "I love you"? Can you say "I love you"? Oh, eat your nose. Better say "I love you" then.
 
 [01:36:42] Asia Bell:  
 I love you.
@@ -2184,7 +2190,13 @@ Oh yeah, I was thinking about that as well this evening, and how that's going fo
 Yeah, if JC finds inner peace, I would say that the world has changed.
 
 [02:23:30] Caller 51:  
-Yeah, exactly. All right, that's my prediction.
+Yeah, exactly.
+
+[02:23:33] Art Bell:  
+All right.
+
+[02:23:34] Caller 51:  
+That's my prediction.
 
 [02:23:35] Art Bell:  
 Okay, number 105. Thank you very much, and that would be the miracle we were talking about. On the international line. You're on the air. Where are you?
