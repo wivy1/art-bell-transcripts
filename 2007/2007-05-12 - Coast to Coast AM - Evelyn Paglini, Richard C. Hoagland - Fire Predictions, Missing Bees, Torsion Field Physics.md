@@ -1725,7 +1725,7 @@ Hello, Art and Richard. When you were discussing frequency changes, in addition 
 Okay, that's a very good question.
 
 [02:26:35] Richard C. Hoagland:  
-An exquisite question, Art. You've got one hell of an audience. You know, it's always been that the best questions come from this audience. The answer is I don't know. Based on past work the Russians have done, there is some influence between electromagnetic waves and torsion waves. Okay, there's not a lot because they're produced by two radically different processes. One can imagine a scenario where, for instance, I'll give you one scenario. I mean, she really is onto something here, because one of the things the Russians found is if you resonate plasmas, if you make plasmas jiggle, in unison, you get torsion wave generation. So the thing is, HAARP is a big heater of the ionosphere, right?
+That's an exquisite question. Art, you've got one hell of an audience. You know, it's always been that the best questions come from this audience. The answer is I don't know. Based on past work the Russians have done, there is some influence between electromagnetic waves and torsion waves. Okay, there's not a lot because they're produced by two radically different processes. One can imagine a scenario where, for instance, I'll give you one scenario. I mean, she really is onto something here, because one of the things the Russians found is if you resonate plasmas, if you make plasmas jiggle, in unison, you get torsion wave generation. So the thing is, HAARP is a big heater of the ionosphere, right?
 
 [02:27:21] Art Bell:  
 Yes.
