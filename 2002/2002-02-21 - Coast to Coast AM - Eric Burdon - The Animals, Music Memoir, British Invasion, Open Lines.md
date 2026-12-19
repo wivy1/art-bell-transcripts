@@ -1910,7 +1910,10 @@ He's just there all the time.
 Amazing. Well, I'd ask him tonight if he would help me get online to speak with you. So I want to say, sing on, brother, play on, drummer.
 
 [02:22:41] Art Bell:  
-All right. Thank you very much. Thank you.
+All right. Thank you very much.
+
+[02:22:43] Caller 14 (Brian):  
+Thank you.
 
 [02:22:43] Eric Burdon:  
 Thank you.
@@ -1925,7 +1928,13 @@ It is such a pleasure to speak with both of you. What a show, Mr. Burdon.
 Thank you.
 
 [02:22:52] Caller 15:  
-Thank you so much. You guys, I have a question for Mr. Burdon. You are real an inspiration to. I can just feel all. I guess my generation, our generation, whatever you want to say, is just. I don't know. I can feel it tonight. It's just such a special guest. You know, Art, you have there, and I know. Golly, well anyway, I had a question for Mr. Burdon. There,
+Thank you so much. You guys, I have a question for Mr. Burdon. You are real an inspiration to. I can just feel all. I guess my generation, our generation, whatever you want to say, is just. I don't know. I can feel it tonight. It's just such a special guest. You know, Art, you have there, and...
+
+[02:23:13] Eric Burdon:  
+I know.
+
+[02:23:14] Caller 15:  
+Golly, well anyway, I had a question for Mr. Burdon. There,
 
 [02:23:20] Art Bell:  
 Go ahead.
@@ -2252,7 +2261,13 @@ Hello. Yeah, you got me here, Petaluma.
 I do.
 
 [02:38:45] Caller 19 (Mike):  
-All right, Mike here. Hey, Eric. It's been a long time. I helped you get on the stage there in Doheny. Remember, you came in just about didn't make it there. I like the band. Doheny. It was about a year ago.
+All right, Mike here. Hey, Eric. It's been a long time. I helped you get on the stage there in Doheny. Remember, you came in just about didn't make it there. I like the band.
+
+[02:38:54] Eric Burdon:  
+Doheny?
+
+[02:38:56] Caller 19 (Mike):  
+It was about a year ago.
 
 [02:38:57] Eric Burdon:  
 Oh yeah.

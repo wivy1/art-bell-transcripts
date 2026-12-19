@@ -1127,10 +1127,16 @@ They did that, you know.
 They did that. If the signal were sent across the galaxy towards the other edge of the galaxy, on the far diameter of the galaxy, right, and a telescope the same size as Arecibo were pointed at us and listening, it would hear our signal. So, in principle, we can broadcast clear across the galaxy. But who would know to look at us? And the travel time for that signal is about 100,000 years.
 
 [01:11:53] Art Bell:  
-And the transmission time, incidentally, was extremely short in the test they did. And there was some interesting controversy after the test, and there still is that controversy going on now. Some scientists suggest it might not be such a bright idea to advertise our presence.
+And the transmission time, incidentally, was extremely short in the test they did. And there was some interesting controversy after the test, and there still is that controversy going on now. Some scientists suggest it might not be such a bright idea...
+
+[01:12:11] William R. Alschuler:  
+To advertise our presence.
+
+[01:12:12] Art Bell:  
+To advertise our presence.
 
 [01:12:14] William R. Alschuler:  
-To advertise our presence, right? That's true. Though I think there is now consensus in the community that that most concerned with this that we all hew to a protocol which has actually been spelled out that says if we get real signals from someplace else,
+right? That's true. Though I think there is now consensus in the community that that most concerned with this that we all hew to a protocol which has actually been spelled out that says if we get real signals from someplace else,
 
 [01:12:28] Art Bell:  
 Yes,
@@ -1854,7 +1860,13 @@ I am in Ellensburg, Washington.
 Okay.
 
 [02:12:03] Caller 14:  
-And my first question is, what can you tell Art's audience about SETI@home, the screen saving program that measures, I think it's radio waves. Right. The second question is, have you read the book The Sparrow by Mary Doria Russell?
+And my first question is, what can you tell Art's audience about SETI@home, the screen saving program that measures, I think it's radio waves?
+
+[02:12:14] William R. Alschuler:  
+Right.
+
+[02:12:15] Caller 14:  
+The second question is, have you read the book The Sparrow by Mary Doria Russell?
 
 [02:12:21] William R. Alschuler:  
 No.
