@@ -281,7 +281,7 @@ Nevada, Nevada, Shane.
 Also, thank you for such a momentous decision to retire for your family.
 
 [00:37:17] Art Bell:  
-You're very welcome. It is it is something that that I'm kind of happy to do now. It's a happy decision this time, and as you know, in the past, it's I've led a pretty wild life. There's no two ways about it. I have led an incredible life, and you know, at times like this, when you're getting ready to retire, when you're retiring, you you you spend time in reflection. And I've been anything but a perfect person, that's for sure. But but what a life! What an incredible up and down, actually ride it has been. It really has been a ride. West of the Rockies, you're on the air.
+You're very welcome. It is something that I'm kind of happy to do now. It's a happy decision this time, and as you know, in the past, I've led a pretty wild life. There's no two ways about it. I have led an incredible life, and you know, at times like this, when you're getting ready to retire, when you're retiring, you spend time in reflection. And I've been anything but a perfect person, that's for sure. But what a life! What an incredible up-and-down, actually, ride it has been. It really has been a ride. West of the Rockies, you're on the air.
 
 [00:38:06] Caller 10 (Kayla):  
 Yes, my name's Kayla.
