@@ -882,7 +882,7 @@ I get a lot of faxes, particularly after we do a show, of very dedicated, seriou
 Well, of course. Okay. Why do you two think the Brookings Institution concluded that it would be basically a social disaster if ET, if contact was made, if it was imminent, if it was
 
 [01:42:51] Michael Heiser (recording):  
-40 years ago.
+It was 40 years ago.
 
 [01:42:52] Art Bell (recording):  
 So what?
@@ -939,10 +939,16 @@ I would agree with that, by the way.
 You know, those are the people who are dogmatic and fundamentalist.
 
 [01:45:37] Art Bell (recording):  
-That was another finding of the Brookings report, was it not? Didn't it say that the group most threatened would be the scientists?
+That was another finding of the Brookings report, was it not?
 
-[01:45:44] Richard C. Hoagland (recording):  
-Yes, yes, sir. Well, I feel, and Mike and I put this together because it's time to again test the model.
+[01:45:41] Richard C. Hoagland (recording):  
+Didn't it say that the group most threatened would be the scientists?
+
+[01:45:44] Art Bell (recording):  
+Yes, yes, sir.
+
+[01:45:45] Richard C. Hoagland (recording):  
+Well, I feel, and Mike and I put this together because it's time to again test the model.
 
 [01:45:52] Art Bell (recording):  
 Well, Mike ought to know something about this. The way people are when they write something, they put their careers on the line. Scientists do that; they write papers, publish or perish, right? They write papers saying it's this way, and if it's some other way, they're in deep doo doo, right?
