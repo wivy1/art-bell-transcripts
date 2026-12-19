@@ -67,7 +67,7 @@ Yeah, I was between four and five years old.
 Right. Okay.
 
 [00:06:52] Michael Rugg:  
-And so the sighting happened because I strayed away from the camping. My parents and I were camped on a beach on the Eel River up in Northern California. Now we were there because my dad once had a sawmill up in that area, and so he knew the best fishing holes and swimming holes. And even though our family had moved to the East Bay and down in the Bay Area, we would still go up to the Eel River to fish and hunt driftwood. So it was one of those trips, and they were making breakfast on the camp stove, and I went wandering off by myself. I should have announced to them, of course, I was leaving, but I didn't. And I was following a trail that kind of hugged the river edge, but the road was blocked by brush and so forth. There was brush on both sides of the path. I pushed my way through the brush, stepped out onto an open sandbar, and then I just you know kind of was scanning the horizon, looking around to see what I could see. And as I turned back towards the forest, I realized that somebody else had stepped off the path, probably ten yards ahead of me, and was standing there looking at me. And this fellow was extremely tall. I remember noting that, thinking if you stacked my mom and dad up, they would not measure up to this man. And he was covered in long reddish brown hair, and I had a very good look at him. It was about 5:36 in the morning, and the sun was up. There was no brush between us. There he was, and as I was making eye contact for a couple of seconds, I hear my mother screaming, "Mikey, where are you?" So, being a good son, I dropped everything and I ran back to the campsite, notified my mom that I was all right, and then said, "Why don't you guys come and see the big hairy man?"
+And so the sighting happened because I strayed away from the camping. My parents and I were camped on a beach on the Eel River up in Northern California. Now we were there because my dad once had a sawmill up in that area, and so he knew the best fishing holes and swimming holes. And even though our family had moved to the East Bay and down in the Bay Area, we would still go up to the Eel River to fish and hunt driftwood. So it was one of those trips, and they were making breakfast on the camp stove, and I went wandering off by myself. I should have announced to them, of course, I was leaving, but I didn't. And I was following a trail that kind of hugged the river edge, but the road was blocked by brush and so forth. There was brush on both sides of the path. I pushed myself- my way through the brush, stepped out onto an open sandbar, and then I just you know kind of was scanning the horizon, looking around to see what I could see. And as I turned back towards the forest, I realized that somebody else had stepped off the path, probably ten yards ahead of me, and was standing there looking at me. And this fellow was extremely tall. I remember noting that, thinking if you stacked my mom and dad up, they would not measure up to this man. And he was covered in long reddish brown hair, and I had a very good look at him. It was about 5:36 in the morning, and the sun was up. There was no brush between us. There he was, and as I was making eye contact for a couple of seconds, I hear my mother screaming, "Mikey, where are you?" So, being a good son, I dropped everything and I ran back to the campsite, notified my mom that I was all right, and then said, "Why don't you guys come and see the big hairy man?"
 
 [00:08:49] Art Bell:  
 Does your mom recall this?
@@ -127,7 +127,7 @@ You do hear that thrown around a lot, especially by skeptics. And my question is
 Well, there's a big Bigfoot Northwest University you could have credential there, right?
 
 [00:12:51] Michael Rugg:  
-That would have been good if I had known about that. Yeah. So, and then I started, of course, purchasing any Bigfoot toy or article that came out. And then you know, in 1961, there was a book written by Ivan Sanderson called "Abominable Snowmen: Legend Come to Life," and that was right the time that I was starting high school. So during my scholarly years in both high school and college, I attempted to make this a major study. Every chance I got to bring it up and to make it a part of the curriculum that I was undergoing, I would do so. But I got a lot of flack back from the professors.
+That would have been good if I had known about that. Yeah. So, and then I started, of course, purchasing any Bigfoot toy or article that came out. And then you know, in 1961, there was a book written by Ivan Sanderson called "Abominable Snowmen: Legend Come to Life," and that was right at the time that I was starting high school. So during my scholarly years in both high school and college, I attempted to make this a major study. Every chance I got to bring it up and to make it a part of the curriculum that I was undergoing, I would do so. But I got a lot of flack back from the professors.
 
 [00:13:33] Art Bell:  
 Oh, I bet you have. In your view, is the Abominable Snowman and Bigfoot the same thing?
@@ -151,7 +151,7 @@ Mm-hmm. Well, they certainly are both mystery primates. Animals that are seen by
 I mean, if a Bigfoot was snowed on and in the ice, he'd probably be fairly white.
 
 [00:17:07] Michael Rugg:  
-Yeah, and then there's of course there are some individuals that are born white, know, have pink eyes and so forth. I suppose be one of those, but I think that what the Yeti or the Abominable Snowman is is an ape that lives in high altitude mountains below the snow line. Most apes and other primates do not live in the snow. There's only one monkey I know that does, and the rest pretty much stay out of the snow. And so, I think it's an ape that has developed the ability to cross mountain passes through the snow by walking upright. And I picture a Yeti as putting his hands up as soon as he gets in the snow, walking upright until he's to the next valley on the other side of the ridge, and then as soon as he enters the forest again, he gets back down on all fours. And the reason for that is because the footprints, the archetypal footprint of the Abominable Snowman, has a big toe that sticks off to the side of the foot, accompanied by another semi-large toe, and then three normal-looking toes, kind of three side by side. Whereas Sasquatch tracks look more like giant flat-footed human tracks.
+Yeah, and then there's of course there are some individuals that are born white, you know, have pink eyes and so forth. I suppose be one of those, but I think that what the Yeti or the Abominable Snowman is is an ape that lives in high altitude mountains below the snow line. Most apes and other primates do not live in the snow. There's only one monkey I know that does, and the rest pretty much stay out of the snow. And so, I think it's an ape that has developed the ability to cross mountain passes through the snow by walking upright. And I picture a Yeti as putting his hands up as soon as he gets in the snow, walking upright until he's to the next valley on the other side of the ridge, and then as soon as he enters the forest again, he gets back down on all fours. And the reason for that is because the footprints, the archetypal footprint of the Abominable Snowman, has a big toe that sticks off to the side of the foot, accompanied by another semi-large toe, and then three normal-looking toes, kind of three side by side. Whereas Sasquatch tracks look more like giant flat-footed human tracks.
 
 [00:18:32] Art Bell:  
 All right. How about this? You said that at times he's on two feet and then back on all fours.
@@ -280,7 +280,7 @@ Shout out to Leo Ashcraft for that newscast. Absolutely incredible.
 Take a ride from the high desert and the Great American Southwest. This is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:31:46] Art Bell:  
-Yeah, I'm going to set this up even better because if you think about Mike Rugg, the curator of the Bigfoot Discovery Museum of the mountains there in Santa Cruz, and you think about his position, then this question gets a lot, lot, lot harder. If you think about Mike Rugg again, who owns a museum, the question I'm posing, and Mike, you can picture him now. He just maybe went out for a smoke, or maybe he's quit. I don't know. But he's out outside the museum when it's closed and late. He's got a 30.06 with him, at least. And oh my God, it couldn't be 50 yards away. Got to be like 10 feet tall, covered in brown fur. Meanest looking thing you ever saw. Now he can either raise that .06, that .06, or he can cradle it and try to talk to Bigfoot and communicate with it like a civilized person. But then on the other hand, you got to think. Well, Mike owns the biggest museum of its sort, probably in the world. And if he had a stuffed Bigfoot in the museum, they'd be coming from miles round. Actually, there'd be Japanese tourists traipsing through your museum at whatever the charge is to traipse currently. So there, you got them in your sights, Mike. What would you do? Truth be told,
+Yeah, I'm going to set this up even better because if you think about Mike, Mike Rugg, the curator of the Bigfoot Discovery Museum of the mountains there in Santa Cruz, and you think about his position, then this question gets a lot, lot, lot harder. If you think about Mike Rugg again, who owns a museum, the question I'm posing, and Mike, you can picture him now. He just maybe went out for a smoke, or maybe he's quit. I don't know. But he's out outside the museum when it's closed and late. He's got a 30.06 with him, at least. And oh my God, it couldn't be 50 yards away. Got to be like 10 feet tall, covered in brown fur. Meanest looking thing you ever saw. Now he can either raise that .06, that .06, or he can cradle it and try to talk to Bigfoot and communicate with it like a civilized person. But then on the other hand, you got to think. Well, Mike owns the biggest museum of its sort, probably in the world. And if he had a stuffed Bigfoot in the museum, they'd be coming from miles round. Actually, there'd be Japanese tourists traipsing through your museum at whatever the charge is to traipse currently. So there, you got them in your sights, Mike. What would you do? Truth be told,
 
 [00:33:31] Michael Rugg:  
 Well, I would have to go along with what Gimlin did, and Gimlin held the rifle and watched as Patterson did the filming. Now he told me if that thing had gone after Roger, I could have taken an eye out with one shot. I was that good, and that's what I would have done. But it didn't go after Roger, so we agreed not to shoot unless we were in danger, and that's the way I would handle it. And I would, when we go out and hunt Bigfoot, you know, go out in the woods and try and
@@ -823,7 +823,7 @@ Sure.
 A rumor that there had been by Patterson's wife, I guess, or at least knowledge of it-a deathbed confession by somebody-that the Sasquatch in that film was actually his wife in a gorilla costume.
 
 [01:04:40] Michael Rugg:  
-Yeah, this is an urban myth that I have to work with almost every week in the museum. I have to tell people about this because the way the news media handled it, a man named Ray Wallace died around the beginning of the current century. He died, and his family went into his stuff, the boxes in the basement,
+Yeah, this is an urban myth that I have to work with almost every week in the museum. I have to tell people about this because of the way the news media handled it, a man named Ray Wallace died around the beginning of the current century. He died, and his family went into his stuff, the boxes in the basement,
 
 [01:05:02] Art Bell:  
 Right?
@@ -856,7 +856,7 @@ So typical.
 His family.
 
 [01:06:50] Art Bell:  
-Yeah. So typical. The media does this kind of stuff any time it comes to the paranormal. Any way they can figure out to crush it, they do it.
+Yeah. So typical. And the media does this kind of stuff any time it comes to the paranormal. Any way they can figure out to crush it, they do it.
 
 [01:06:57] Michael Rugg:  
 Oh my God! Yes. They've been battling this for years now.
@@ -883,7 +883,7 @@ Yeah. Well, of course, you can never be 100% sure, but being now 70 years old, h
 Sure.
 
 [01:09:13] Michael Rugg:  
-Always back to Bigfoot reading and whatever. And then the last 10 years now, all I have been doing is Bigfoot. So I think about this when I go to bed. I'm still thinking about it when I get up in the morning. I go to my computer. I check in and see what everybody else is doing. Then we have people come in here from 11 to 6 all day long. They come in here and they want an education. They want to know facts, and they come in here wanting to share experiences. Quite often those people come in and they won't even talk to me until everybody leaves. Then they'll come over and I've been wanting to talk to you about this, but I was afraid I couldn't do it with other people around. And then they'll spill their guts, some kind of outrageous story that would make most people just, you know, roll their eyes and invoke woo.
+Always back to Bigfoot reading and whatever. And then the last 10 years now, all I have been doing is Bigfoot. So I think about this when I go to bed. I'm still thinking about it when I get up in the morning. I go to my computer. I check in and see what everybody else is doing. Then we have people come in here from 11 to 6 all day long. They come in here and they want an education. They want to know facts, and they come in here wanting to share experiences. Quite often those people come in and they won't even talk to me until everybody leaves. Then they'll come in and say, "I've been wanting to talk to you about this, but I was afraid I couldn't do it with other people around." And then they'll spill their guts, some kind of outrageous story that would make most people just, you know, roll their eyes and invoke woo.
 
 [01:09:56] Art Bell:  
 Right. So.
@@ -1696,7 +1696,7 @@ No, no, no, no.
 As a bucket list.
 
 [02:02:55] Michael Rugg:  
-That definitely was a faux pas. There wasn't.
+That definitely was a faux pas there, wasn't it?
 
 [02:03:00] Art Bell:  
 So anyway, it's on your bucket list.
