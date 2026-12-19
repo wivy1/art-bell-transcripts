@@ -583,7 +583,7 @@ Well, my current belief is- now, civilization is a- it's a difficult question. I
 Now let's think about 2 billion years. Now fundamentalist Christians, many believe that we have been here for 6,000 years.
 
 [00:56:16] Michael Cremo:  
-Belief many of them have. That's correct.
+That's a belief many of them have. That's correct.
 
 [00:56:17] Art Bell:  
 Yes, 6,000 years only. Very short time indeed. And now, traditional archaeology would say what?
@@ -1546,7 +1546,7 @@ Amazing.
 But I think it's healthy.
 
 [02:08:20] Art Bell:  
-Well, so where do you think you are in this battle now? Honestly, are you actually gaining ground? Can you affirmatively state that, or still batting your head up against the wall?
+Well, so where do you think you are in this battle now? Honestly, are you actually gaining ground? Can you affirmatively state that, or are you still batting your head up against the wall?
 
 [02:08:34] Michael Cremo:  
 Well, there's a few positive signs. Of course, I mean I'm not going to exaggerate my successes. I mean there is an orthodoxy out there. It still is pretty firmly in control.
@@ -2029,7 +2029,7 @@ Now, just from a couple of standpoints, and of course he's operating mainly on t
 Correct.
 
 [02:47:12] Michael Cremo:  
-Now I'm operating- there are two reasons why I would differ with him on the details there. The first is, I'm operating more on the Vedic text, the Sanskrit text from India. And those histories talk about a human presence going back much further than 400,000 years. You know, they talk about a human presence going back hundreds of millions of years. So, just from that standpoint, well, I'd probably be inclined to differ with his account. But also, when I did this eight years of research into the history of archaeology, I did turn up these hundreds of cases in the scientific literature which are not very well known. They're certainly not in the current textbooks. They're very elusive reports, very difficult to get. They're in many different languages, Italian, French, Spanish, and out-of-print journals, out-of-print books. But when I got all that material together, I saw that over the past 150 years, you know, archaeologists have reported huge amounts of evidence, you know, showing that human beings, like ourselves, have been present for hundreds of millions of years. So for those two reasons, I guess I'm- I wouldn't be inclined to accept the details of his proposal.
+Now I'm operating- there are two reasons why I would differ with him on the details there. The first is, you know, I'm operating more on the Vedic text, the Sanskrit text from India. And those histories talk about a human presence going back much further than 400,000 years. You know, they talk about a human presence going back hundreds of millions of years. So, just from that standpoint, well, I'd probably be inclined to differ with his account. But also, when I did this eight years of research into the history of archaeology, I did turn up these hundreds of cases in the scientific literature which are not very well known. They're certainly not in the current textbooks. They're very elusive reports, very difficult to get. They're in many different languages, Italian, French, Spanish, and out-of-print journals, out-of-print books. But when I got all that material together, I saw that over the past 150 years, you know, archaeologists have reported huge amounts of evidence, you know, showing that human beings, like ourselves, have been present for hundreds of millions of years. So for those two reasons, I guess I'm- I wouldn't be inclined to accept the details of his proposal.
 
 Although I do accept, like him, that human beings have been around in a civilized form for longer than scientists now say. I do also accept the fact that there have been extraterrestrial interventions in the process of the origin of life on this planet, and I do accept the fact that there are- I think, as he would also admit, that there are higher dimensions to the universe that you do have. You know, that there is something more than just the ordinary matter that we can see. So, on some principles, I think we would have some things in common, but on some of the details and some of the major points, we'd have differences.
 

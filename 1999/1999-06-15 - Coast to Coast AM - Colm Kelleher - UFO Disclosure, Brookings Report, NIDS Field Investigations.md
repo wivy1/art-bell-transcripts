@@ -380,7 +380,7 @@ A very, very big difference.
 It is. It is. Why do you- any thoughts on why?
 
 [00:27:41] Colm Kelleher:  
-I think it's the male-into-battle kind of thing. They would be fully prepared to handle it, and it actually is consistent right down the categories. For example, 11% of males would be seriously shaken, and 21% of females would be seriously shaken. That's a very statistically significant difference too. 2% of males would be extremely distraught, and 7% of females would be extremely distraught. So overall, the women would be more seriously shaken and more distraught, and less fully prepared to handle it. We think that's a very significant.
+I think it's the male macho rush into battle kind of thing. They would be fully prepared to handle it, and it actually is consistent right down the categories. For example, 11% of males would be seriously shaken, and 21% of females would be seriously shaken. That's a very statistically significant difference too. 2% of males would be extremely distraught, and 7% of females would be extremely distraught. So overall, the women would be more seriously shaken and more distraught, and less fully prepared to handle it. We think that's a very significant.
 
 [00:28:23] Art Bell:  
 It is a very significant. You're right. It's very significant and kind of a sad commentary on in a sense, in other words, if it's because they're macho and you know who cares? Those little guys, we'll squash them like bugs.

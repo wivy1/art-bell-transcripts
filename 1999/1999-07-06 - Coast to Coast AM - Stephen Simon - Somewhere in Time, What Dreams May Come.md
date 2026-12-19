@@ -460,7 +460,7 @@ And the conversations about every single word in that film were very, very in-de
 Yeah, "It's not going to be your way. You're all mistaken. You're all wet. In fact, unless you convert to our way, you're doomed to a fiery hell." I think you're right. Can only be everybody's own concept of what heaven or hell would be.
 
 [00:45:51] Stephen Simon:  
-But we didn't want to exclude God because we felt that that would be inappropriate as well. And so what we really wanted to do was talk about this afterlife as not being heaven because truly it was not heaven. It was his creation of what his life would be like with his wife, and a lot there was a lot of controversy, and again about talking about your own reality. I've had people come up to me. I had actually this happen to me at a birthday party and say to me, "Gee, I loved your movie, but the thing that really disappointed me in this spiritual movie is that you had all those Judeo-Christian version- visions of hell." And then literally three minutes later, I had somebody come up to me and say, "God, the thing I love most about your movie is that you had no Judeo-Christian hell." So everybody sees their own film, but hell was not hell. Hell was not a universal hell.
+But we didn't want to exclude God because we felt that that would be inappropriate as well. And so what we really wanted to do was talk about this afterlife as not being heaven because truly it was not heaven. It was his creation of what his life would be like with his wife, and a lot there was a lot of controversy, and again about talking about your own reality. I've had people come up to me. I had actually this happen to me at a birthday party and say to me, "Gee, I loved your movie, but the thing that really disappointed me in this spiritual movie is that you had all those Judeo-Christian version- visions of hell." And then literally three minutes later, I had somebody come up to me and say, "God, the thing I love most about your movie is that you had no Judeo-Christian visions of hell." So everybody sees their own film, but hell was not hell. Hell was not a universal hell.
 
 [00:46:42] Art Bell:  
 Hell, actually, in your movie, was the opposite of where Robin was.
@@ -874,7 +874,7 @@ I'm Eric Percy, calling from Knoxville, Tennessee. But it was I saw What Dreams 
 Oh, good. Yes, I appreciate that.
 
 [01:23:53] Caller 2 (Eric Percy):  
-Yes, but the main reason why I'm calling is I'm 15. I plan to be a movie director, and I'm always reading all these how-to-make-movie books and books on movie history and about some of my favorite movies and such. And I was wondering if you could give me any guidelines or where to get started or what kind of jobs to go to to help me out.
+Yes, but the main reason why I'm calling is I'm 15. I plan to be a movie director, and I'm always reading all these how-to-make-movie books and books on movie history and about some of my favorite movies and such. And I was wondering if you could give me any guidelines or where to get started or what kind of jobs to go to to help me out or something.
 
 [01:24:15] Art Bell:  
 Well, there you go. What do you say to a 15-year-old who wants to be in your business?
@@ -907,7 +907,7 @@ There are already early indications that stars are born on the internet. Look at
 Yes, that's right.
 
 [01:27:35] Art Bell:  
-Matt Drudge.
+Look at Matt Drudge.
 
 [01:27:36] Stephen Simon:  
 That's right.
@@ -1507,7 +1507,7 @@ All right.
 Okay, my comment is I did have a near-death experience, and I was on the edge of hell. And believe me, if there is no bright, shiny light to look at, I've been there, done that, and hope to never, ever see that again. And-
 
 [02:04:43] Art Bell:  
-Well, you are one of the few people who would ever admit that. I've met in my lifetime very few, ma'am, and you're one of them. And so you're saying you saw hell, the edge of hell.
+Well, you are one of the few people who would ever admit that. I've met in my lifetime very few, ma'am, and you're one of them. And so you said, you're saying you saw hell, the edge of hell.
 
 [02:04:54] Caller 9 (Shauna):  
 Oh yes, I was there. I was there. It was a very horrible experience. And believe me, I've completely changed my life around, so I will never see that again.
