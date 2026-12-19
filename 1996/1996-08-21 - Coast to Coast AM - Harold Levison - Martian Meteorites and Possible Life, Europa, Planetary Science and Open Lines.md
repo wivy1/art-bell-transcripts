@@ -717,7 +717,7 @@ It will be imaged again. If that image comes back and tends to confirm it with e
 [01:06:33] Art Bell:  
 Once again, I am here, and so is Dr. Harold F. Levison, and he's here commenting on the Martian meteorite found that broke in the news here a couple of weeks ago. Boy, what a news story, huh?
 
-[01:06:57] Unknown Speaker 2:  
+[01:06:57] Unknown Speaker 1:  
 Say.
 
 [01:07:50] Art Bell:  
@@ -1899,7 +1899,7 @@ Doctor. Thank you, and hold on a moment. We'll be right back to you.
 [02:34:23] Art Bell:  
 Well, if this kind of stuff doesn't fascinate you, you better check yourself for a pulse. Doctor Harold Levison is my guest from Boulder, Colorado, and he's staying up really late. We'll get back to him in just a moment.
 
-[02:34:46] Unknown Speaker 5:  
+[02:34:46] Unknown Speaker 2:  
 Wait.
 
 [02:35:04] Art Bell:  
@@ -2466,7 +2466,7 @@ I will do.
 [03:21:11] Art Bell:  
 All right. Take care. Richard Hoagland is an incredible individual whose information has been way, way ahead of its time, and it's going to be kind of a triumphant return for him at the end of this week. And I'm glad to see him getting. And I will certainly give him all the credit that he deserves for the work he has done. Say what you will about him, and many people say many things, but a lot of what he said is proving out to be fact that cannot be ignored.
 
-[03:21:50] Recorded announcement:  
+[03:21:50] Unknown Speaker 3 (recording):  
 Call toll free 1-800-618-8255.
 
 [03:21:54] Art Bell:  

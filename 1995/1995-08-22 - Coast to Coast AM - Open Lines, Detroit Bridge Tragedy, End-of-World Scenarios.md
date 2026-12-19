@@ -2330,13 +2330,13 @@ Yeah, I think that when it came down to it, and you knew you only had a map for 
 [02:31:39] Art Bell:  
 He says, "Then Hale-Bopp." The the emphasis makes such a difference. All right, we'll be right back.
 
-[02:32:07] Unknown Speaker 3:  
+[02:32:07] Unknown Speaker 2:  
 No,
 
-[02:32:38] Unknown Speaker 4:  
+[02:32:38] Unknown Speaker 3:  
 No, no. I know, I know, I know, I know, I know, I want you,
 
-[02:33:47] Network Announcer (recording):  
+[02:33:47] Unknown Speaker 4 (recording):  
 Radio Network.
 
 [02:33:48] Art Bell:  

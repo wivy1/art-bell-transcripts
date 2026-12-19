@@ -411,7 +411,7 @@ But I will tell you one thing on this, Art. Jay Barbree from NBC News is a frien
 [00:42:11] Art Bell:  
 All right, Martin, hold on. We'll do our news break here at the top of the hour and be right back. The man knows how to tell a story, doesn't he? Martin Caidin, "Ghosts in the Air." More coming up.
 
-[00:42:29] WTAZ BQ View promo (recording):  
+[00:42:29] Unknown Speaker 3 (recording):  
 Attention, BQ fans. BQ has moved. Well, sort of anyway. You'll still be able to hear her from two to four afternoons here on Talk 102. But her show is actually on from 11 to 1. Confused? Anyway, if you want to call BQ, use your number from 11 to 1 and listen from two to four. The number is eight hundred five ten talk. So dial from eleven to one and listen from two to four at a regular time. It's the all new BQ View, sort of, on Central Illinois Talk Radio, Talk 102.
 
 [00:42:58] Bob Hirshon (recording):  
@@ -441,7 +441,7 @@ How could people here think that he is so wonderful and a savior when he is a ty
 [00:45:30] Jan Johnson:  
 Castro tonight took his pitch for lifting the economic embargo on Cuba to a church in Harlem. He says Washington acts as though there is still a cold war. I'm Jan Johnson.
 
-[00:46:02] Unknown Speaker 3:  
+[00:46:02] Unknown Speaker 4:  
 One oh six.
 
 [00:46:32] Ross Mitchell (recording):  
@@ -1298,7 +1298,7 @@ So that's a hell of a lot of territory.
 [01:52:24] Art Bell:  
 It is. All right, Martin. Hold on. We'll be right back to you. Anybody wanting to fax in a question, it's area code seven zero two seven two seven eight four nine nine eighty four ninety nine. I'm Art Bell, my guest Martin Caidin. If it's got anything to do with aircraft, and odd and unusual occurrences, he's your man. This is Dreamland.
 
-[01:52:58] TRN/CBC network ID (recording):  
+[01:52:58] Ross Mitchell (recording):  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:58:38] Art Bell:  

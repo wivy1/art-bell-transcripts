@@ -714,7 +714,7 @@ Next week on Dreamland, Doctor James Lewis, author of the new *Encyclopedia of A
 
 Don't forget our bulletin board number, area code seven zero two seven two seven one seven zero nine. Twenty four hours a day.
 
-[01:19:57] WTAZ station ID (recording):  
+[01:19:57] Unknown Speaker 4 (recording):  
 Talk is cheap, so get your money's worth. We're Talk 102.
 
 [Bumper music]
@@ -839,7 +839,7 @@ Back in the late fifties, down around Carthage, Joplin, Missouri, they had some 
 [01:33:04] Greg Long:  
 Yeah, I'm familiar with that study. The Marfa lights in Texas. People have been looking at those as well, and and are looking at the idea that headlights are actually being observed at some distance and being distorted through haze or or simply distance and are are being resolved with the human eye as balls of light. So there are some explanations for these things.
 
-[01:33:26] Unknown Speaker 4:  
+[01:33:26] Unknown Speaker 5:  
 That might not explain everything. Excuse me.
 
 [01:33:28] Greg Long:  
@@ -944,7 +944,7 @@ Divine. Divine, real for me. Real, you mean?
 [01:43:26] Greg Long:  
 Well, you
 
-[01:43:27] Unknown Speaker 5:  
+[01:43:27] Unknown Speaker 6:  
 Mean
 
 [01:43:27] Art Bell:  

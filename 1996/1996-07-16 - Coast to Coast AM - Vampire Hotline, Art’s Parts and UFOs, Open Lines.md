@@ -2364,7 +2364,7 @@ Michael.
 [02:23:04] Art Bell:  
 The Deep South. Are you a vamp?
 
-[02:23:07] Announcer (recording):  
+[02:23:07] Unknown Speaker 2 (recording):  
 Call the wild card lines, area 702-727-1295.
 
 [02:23:11] Art Bell:  
@@ -2577,7 +2577,7 @@ I just wanted to call and tell you I think your program is one of the greatest. 
 [02:34:32] Art Bell:  
 Well, if if anything will keep a security guard awake all night long, it'd be something like this. Oh, it's
 
-[02:34:38] Unknown Speaker 2:  
+[02:34:38] Unknown Speaker 3:  
 It's funny.
 
 [02:34:39] Caller 35 (Ray):  
@@ -3429,10 +3429,10 @@ By the way, that's one. One. One thing you should do is concentrate on the topic
 [03:12:29] Art Bell:  
 I have.
 
-[03:12:29] Unknown Speaker 3:  
+[03:12:29] Unknown Speaker 4:  
 And
 
-[03:12:30] Unknown Speaker 4:  
+[03:12:30] Unknown Speaker 5:  
 And
 
 [03:12:30] Art Bell:  
