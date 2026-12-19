@@ -1670,1030 +1670,1033 @@ But but I just wanted to make that.
 [01:43:19] Art Bell:  
 All right, thank you. You made it. Yeah, we, we want Tom Foley as temporary president, do we? On the toll-free line, you're on the air. Good morning.
 
-[01:43:28] Art Bell:  
+[01:43:28] Caller 29 (Bill):  
+Good morning, Art. It’s Bill in Seattle.
+
+[01:43:29] Art Bell:  
+Hi, Bill.
+
+[01:43:30] Caller 29 (Bill):  
+Where we returned Representative Jim McDermott to Congress with better than a four-to-one margin, almost a four-to-one margin.
+
+[01:43:36] Art Bell:  
+How about that?
+
+[01:43:37] Caller 29 (Bill):  
+So at least we know that there will be some good people in there working for working for America, as opposed to this horrid, horrid thing that seems to be out there, where people are concerned mainly about themselves and to heck with anybody that doesn't have what they have. And let's see. Also, I want to say probably the biggest favor. Now, I say this in all seriousness, tongue not anywhere. The biggest favor that the Republican Party could do President Clinton right now would be to push the agenda of the far, far right. Oh, I know. In Congress,
+
+[01:44:12] Art Bell:  
+I know, and and I absolutely don't want that done. There are lots of things in the middle that we can push, like a capital gains tax cut - reduction, rather - and a middle-class tax cut and maybe the line-item veto, and gee, I could think of a number of things that are considered in the center that we could do that he would probably want to veto that would be bad news for him to veto.
+
+[01:44:41] Caller 29 (Bill):  
+Well, sure. Let me tell you though, I don't think he would veto a capital gains tax cut.
+
+[01:44:46] Art Bell:  
+Well, good.
+
+[01:44:46] Caller 29 (Bill):  
+I don't think that he would. I know, in fact, that he would not veto a line item veto if that came out of the Congress.
+
+[01:44:53] Art Bell:  
+Well, good.
+
+[01:44:53] Caller 29 (Bill):  
+But do you think a Republican Congress would be willing to give a Democratic president a line item veto?
+
+[01:44:59] Art Bell:  
+Why? Yes. I mean, what do we look like, Democrats?
+
+[01:45:02] Caller 29 (Bill):  
+Well, I, I, I don't know. I mean, there are certainly several ideological differences between the two parties.
+
+[01:45:08] Art Bell:  
+Well, I, there sure are, and I think that the the ideological purity of the Republicans is makes it makes the Democrats look silly. I mean, they just thrive on hypocrisy.
+
+[01:45:20] Caller 29 (Bill):  
+Well,
+
+[01:45:20] Art Bell:  
+And and so I think that the Republicans have an opportunity to demonstrate they really mean what they say, unlike the Democrats.
+
+[01:45:26] Caller 29 (Bill):  
+Really, well, it'll be interesting then to see how far they push term limits.
+
+[01:45:30] Art Bell:  
+Now that they're in there, that's right. I I said the same thing not an hour ago.
+
+[01:45:33] Caller 29 (Bill):  
+And and oh, and and something else too. I really do hope, and and all this all this partisan bickering is kind of fun actually, but I really do hope, and in all sincerity, that they can get together and work things out, and and because that's what's best for the country. It's not it's not a question of us versus you. Ha ha ha ha ha.
+
+I think that they're the Republicans are hurting the country if they bring up Whitewater if they try to crucify.
+
+[01:45:56] Art Bell:  
+Oh wait, now wait a minute. Now, well, yes. I mean, if there is nothing to Whitewater and it's just a political crucifixion, you're absolutely correct. But what if there is something to it? I mean, we certainly don't know from the sham of an investigation they they had into Whitewater here recently.
+
+[01:46:11] Caller 29 (Bill):  
+Well, if they can if they can come up with a way that it has affected his presidency and affected the way that he's governed the country,
+
+[01:46:16] Art Bell:  
+Well, no, no, no, no. Wait a minute. Wait a minute. Wait a minute now. If he broke the law, he broke the law.
+
+[01:46:23] Caller 29 (Bill):  
+Okay, but he did not subvert the Constitution. He did not have an abuse of power while in office. And if it can be shown that he did either one of those two things, then I'm in agreement with you. I don't think that they'll be able to. I think though that what they need to do is quit this partisan bickering. Quit the stuff that Newt Gingrich is saying that they're counterculture McGovernicks, which I don't think Bob Dole could have been too happy with him saying.
+
+[01:46:44] Art Bell:  
+One thing to remember, sir.
+
+[01:46:46] Caller 29 (Bill):  
+Yes.
+
+[01:46:46] Art Bell:  
+If Vince Foster had had a gun, he might be alive today.
+
+[01:46:49] Caller 29 (Bill):  
+Well, he did have a gun, sir, and that's why he's dead. He he put it to his own head.
+
+[01:46:53] Art Bell:  
+Uh huh. Well, we'll maybe we'll find out. Thank you very much for the call.
+
+[01:46:59] Art Bell:  
 All right. It would be mean and cruel to pick up a line right now because we're coming up on a break here at the bottom of the hour.
 
 So we are discussing a lot of very serious stuff this morning. Prop 187, where it's going, what it means. We're discussing the president, where he thinks he's going, and I say thinks he's going, what he wants to do, whether he is going to cooperate and conciliate or whether he's going to himself be a sponsor of gridlock for the next two lame, very lame duck years, and of course the incredible occurrence on Tuesday, the bloodless revolution.
 
-[01:45:11] Art Bell:  
+[01:48:42] Art Bell:  
 It is, and it's good to be here this morning after my bout with the dentist yesterday. Nice as she is, man, she had to take she took four shots at me to give me numb. She gave me one, and we tried it. She brought the drill on. I said, She gave me another one. We tried it. We brought the drill. I said, oh no. A third shot, yet still nothing. And finally, a fourth shot. Got it. But do you know what it's like getting four shots in the gum? You don't want to know if you don't. Anyway, I am here. Figured might as well suffer on the air as off. Suffering is suffering, so here I am.
 
 And it's good to be here. And to the telephone lines once again on the toll-free line, you're on the air. Hello.
 
-[01:45:58] Caller 29 (the Representative Republic):  
+[01:49:29] Caller 30 (the Representative Republic):  
 This is the Representative Republic from Leavenworth, Kansas.
 
-[01:46:01] Art Bell:  
+[01:49:32] Art Bell:  
 Yes, sir.
 
-[01:46:01] Caller 29 (the Representative Republic):  
+[01:49:32] Caller 30 (the Representative Republic):  
 And it is the best talk show of all time.
 
-[01:46:04] Art Bell:  
+[01:49:35] Art Bell:  
 Ah, that's kind of you.
 
-[01:46:06] Caller 29 (the Representative Republic):  
+[01:49:37] Caller 30 (the Representative Republic):  
 This has got to be the best. I I appreciate being able to talk with Mister Bell. But Mister Bell, I made a prediction. Do you remember the prediction that I made?
 
-[01:46:15] Art Bell:  
+[01:49:46] Art Bell:  
 Not exactly.
 
-[01:46:17] Caller 29 (the Representative Republic):  
+[01:49:48] Caller 30 (the Representative Republic):  
 Well, I said before the election that we would win forty-four seats in the House, and I said we'd take seven or better, seven or better in the Senate.
 
-[01:46:26] Art Bell:  
+[01:49:57] Art Bell:  
 Well, we won more seats than that in the House, of course.
 
-[01:46:28] Caller 29 (the Representative Republic):  
+[01:49:59] Caller 30 (the Representative Republic):  
 Oh yes, we we over. We did so good that, like I told Doc, I'm telling Doc Democrat, read it and weep. But we took over. We did it, and I'll tell you what. I think the American people finally got awake, and the reason why they woke up because of Mr. Clinton. I have him to thank for that.
 
-[01:46:46] Art Bell:  
+[01:50:17] Art Bell:  
 It really is true.
 
-[01:46:47] Caller 29 (the Representative Republic):  
+[01:50:18] Caller 30 (the Representative Republic):  
 It is an absolute, honest, God truth. But we had to have a president like this in order to get the people out there awake and saying, "Hey, enough is enough."
 
-[01:46:56] Art Bell:  
+[01:50:27] Art Bell:  
 Well, it worked.
 
-[01:46:57] Caller 29 (the Representative Republic):  
+[01:50:28] Caller 30 (the Representative Republic):  
 It absolutely worked. I am so elated; it's unbelievable.
 
-[01:47:01] Art Bell:  
+[01:50:32] Art Bell:  
 The question is where we go from here. You see, it may of necessity mean gridlock. The president looks as though he's going to proceed with his agenda, even though he said, even though he said, I understand the message that's been sent to me. Obviously, he doesn't.
 
-[01:47:18] Caller 29 (the Representative Republic):  
+[01:50:49] Caller 30 (the Representative Republic):  
 I tried to get through Tuesday night. I know that Doc got through, and I was amazed at the way he presented himself. But he had to humble himself because, after all, it's about time the pendulum swung the other way.
 
-[01:47:32] Art Bell:  
+[01:51:03] Art Bell:  
 I did not hear any humble pie eating there at all.
 
-[01:47:37] Caller 29 (the Representative Republic):  
+[01:51:08] Caller 30 (the Representative Republic):  
 Well, you you know what I'm saying. You you got to understand one thing. One thing for sure, the Republicans are going to do a number. And what I'm looking forward to is the is the Watergate hearings. And I know that D'Amato is going to do something about that.
 
-[01:47:50] Art Bell:  
+[01:51:21] Art Bell:  
 Well, sir, the Watergate hearings occurred back in the Nixon administration.
 
-[01:47:55] Caller 29 (the Representative Republic):  
+[01:51:26] Caller 30 (the Representative Republic):  
 Well, not Watergate. I'm talking about White Watergate.
 
-[01:47:57] Art Bell:  
+[01:51:28] Art Bell:  
 Oh, that. There you go.
 
-[01:47:58] Caller 29 (the Representative Republic):  
+[01:51:29] Caller 30 (the Representative Republic):  
 There you go. Well, it's just that I'm so excited that it's just unbelievable. I cannot believe that we just won as big as we did.
 
-[01:48:05] Art Bell:  
+[01:51:36] Art Bell:  
 Well, we did. Thank you. Contain yourself, though. What we have won does entail a big responsibility.
 
 In other words, we've got to come through, and that may be difficult to do if we get an obstinate veto wielding president. If that's what we have on our hands, it's going to be very difficult to come through, and he can endeavor to do to Congress what essentially was just done to him. I don't think it's going to work, but I think he may try, and that is to stop things by vetoing them, giving the appearance of gridlock, and then blaming Congress. May be hard for him to do, but I believe he may try.
 
 If his intent is to proceed with his agenda, he's going to try, and don't underestimate this man. Though down, he may not be out, even though it looks like he's out, even though it looks like he's a duck swimming in circles. He's he's come back from the dead before. He has a propensity for doing that, and so I'm not taking anything for granted. Nor should you. On the toll free line, you're on the air. Hi,
 
-[01:49:15] Caller 30:  
+[01:52:46] Caller 31:  
 Mr. Bell.
 
-[01:49:16] Art Bell:  
+[01:52:47] Art Bell:  
 Where are you calling from?
 
-[01:49:17] Caller 30:  
+[01:52:48] Caller 31:  
 From Arkansas.
 
-[01:49:18] Art Bell:  
+[01:52:49] Art Bell:  
 Arkansas. Okay.
 
-[01:49:19] Caller 30:  
+[01:52:50] Caller 31:  
 I heard Mr. Clinton say that he's going to do everything in his power to continue on like he's been going.
 
-[01:49:27] Art Bell:  
+[01:52:58] Art Bell:  
 That's correct.
 
-[01:49:28] Caller 30:  
+[01:52:59] Caller 31:  
 Now, I wonder if you heard this. I heard Rush Limbaugh talking about this the other day. On your on your $20 bills, nineteen and ninety one sequence, there is down in the lower right hand corner a little international code. It's between the layers, and he said that that they took one apart, yeah, and found that if you go on a plane with money, and you've got one of those bills in your pocket, they can they can run you through the scanner and find out exactly how much money you're taking out of the country. Had you heard that?
 
-[01:50:07] Art Bell:  
+[01:53:38] Art Bell:  
 No, but I I have heard there's a new currency about to dawn, and I wouldn't be surprised, but that they might have that ability with this new currency. We don't know what the makeup of it is yet.
 
-[01:50:22] Caller 30:  
+[01:53:53] Caller 31:  
 Well, that's the currency that we now have.
 
-[01:50:24] Art Bell:  
+[01:53:55] Art Bell:  
 Yeah, I I don't I don't.
 
-[01:50:26] Caller 30:  
+[01:53:57] Caller 31:  
 Well, if you've got one, just look at it and see. It's a little it's a little international code down in the lower right hand corner.
 
-[01:50:32] Art Bell:  
+[01:54:03] Art Bell:  
 Well, I'll save up and take a look. Sorry, I had not heard that. From Arkansas, I got a pretty neat letter from Arkansas yesterday, and I meant to bring that out here. I think I've got it in the other room. I'll go and fetch it here in the next break. But it is a pretty neat letter from somebody in Arkansas who was has just was absolutely amazed that nobody ever bothered to ask him or anybody else seemingly in Arkansas about Bill Clinton before we took him on nationally. You're on the air, coast to coast AM with Art Bell. Where are you calling from, please?
 
-[01:51:52] Caller 31 (Richard):  
+[01:55:23] Caller 32 (Richard):  
 Hi, this is Richard from Portland.
 
-[01:51:54] Art Bell:  
+[01:55:25] Art Bell:  
 Hello, Richard. Yes, sir.
 
-[01:51:56] Caller 31 (Richard):  
+[01:55:27] Caller 32 (Richard):  
 The lady was talking about from Arkansas was talking about that we're able to catch money when you go through the airport.
 
-[01:52:07] Art Bell:  
+[01:55:38] Art Bell:  
 Yes.
 
-[01:52:08] Caller 31 (Richard):  
+[01:55:39] Caller 32 (Richard):  
 Huh. Okay, that and there's a report called the Laffey Report. Comes out once a month. He's been on this theme for quite a while. Anyway, the the new bills are all coated with magnetic ink, like the checks are.
 
-[01:52:28] Art Bell:  
+[01:55:59] Art Bell:  
 Really? Have you seen the new bills? I I've never been able to talk to anybody who's seen them.
 
-[01:52:32] Caller 31 (Richard):  
+[01:56:03] Caller 32 (Richard):  
 No, he mentions them in his report that he he's seen them. He's gone to the Federal Reserve Bank and got some copies, and they've run them through the reading machines like the they do for bank checks or magnetic readers.
 
-[01:52:51] Art Bell:  
+[01:56:22] Art Bell:  
 Yes. Huh.
 
-[01:52:52] Caller 31 (Richard):  
+[01:56:23] Caller 32 (Richard):  
 And
 
-[01:52:52] Art Bell:  
+[01:56:23] Art Bell:  
 Well, we are having you know a very large problem with forgery of hundred dollar bills. This is a story they've been keeping kind of under wraps.
 
 It's leaked out a couple of times, but in the Bekaa Valley of Lebanon, southern Lebanon, they are, and perhaps in Iran as well, it's thought, knocking out high quality forgeries of hundred dollar bills. So we're going to have to do something.
 
-[01:53:18] Caller 31 (Richard):  
+[01:56:49] Caller 32 (Richard):  
 Yeah, that's that's what he mentions too. But then he he and Ron Paul, Ron Paul is another you know former congressman from Texas who just puts out a a report too, and he's been on that team for a long time. When he was in Congress, he was on the committee that had to do with the banking committee about the money, and there were well plans for new money.
 
-[01:53:43] Art Bell:  
+[01:57:14] Art Bell:  
 Yes, well there are plans for new money. Thank you.
 
 The new money is going to be in two forms, the way I understand it. One bill that you would use inside the country, and another bill that you would use outside the country. And when you travel outside the country, you would be required to exchange your money. And there may be red money and blue money. The blue money would be used outside, the red money inside. I don't know if all of that is true. I just know that that's what they're talking about, and I've got it on pretty good word that that's what it's going to be. On the toll-free line, you're on the air. Good morning.
 
-[01:54:23] Caller 32 (Dennis):  
+[01:57:54] Caller 33 (Dennis):  
 Good morning, Art. Dennis from Raleigh, W.E.E.B.
 
-[01:54:26] Art Bell:  
+[01:57:57] Art Bell:  
 Raleigh, North Carolina. Hi, Dennis. Yes, sir.
 
-[01:54:27] Caller 32 (Dennis):  
+[01:57:58] Caller 33 (Dennis):  
 I think even though the president may wield his veto pen, I think there are probably enough frightened Democratic congressmen who saw the massacre that occurred the other night. They're going to think twice before they hit the campaign trail again and saying and vote for me because I oppose these stupid Republicans.
 
-[01:54:51] Art Bell:  
+[01:58:22] Art Bell:  
 Yeah, well,
 
-[01:54:52] Caller 32 (Dennis):  
+[01:58:23] Caller 33 (Dennis):  
 That's right. I mean, in some in some districts, that still it'll still sell. You know, some of the urban districts and so forth about well, they're cutting away all our good federal programs and so on. But I think I think it'll put a I think this past election put a real scare a lot of a lot of Democratic congressmen. The Senate has the majority. I mean, they. the Republicans have majorities in both houses, and I think if it takes a an override, I think, I suspect the Republicans may have the the frightened votes on the Democratic side to do it.
 
-[01:55:27] Art Bell:  
+[01:58:58] Art Bell:  
 Well, it could be, but you know, traditionally vetoes very hard to override, and he could make it very difficult. Now, the one thing we do have, of course, are the committee ships. We have the head. We're going to head these committees. For example, your Jesse Helms there is going to head foreign relations, and foreign relations. And I I very much doubt that Jesse would be in the category of a friend, a person friendly to the UN, the one world order.
 
-[01:55:57] Caller 32 (Dennis):  
+[01:59:28] Caller 33 (Dennis):  
 That's right, right, right. I think what what may see happening is sort of a like a two two front war. You'll have the frontal assault with the Contract with America, but you'll also have the aerial attack of the various committees dragging, you know, Helms's Foreign Relations Committee and D’Amato’s Banking Committee, and and the President. I mean, he's going to be isolated.
 
-[01:56:25] Art Bell:  
+[01:59:56] Art Bell:  
 It is going to be a very difficult two years.
 
-[01:56:27] Caller 32 (Dennis):  
+[01:59:58] Caller 33 (Dennis):  
 It's going to be real tough for for Clinton, and he's he's really going to be so busy trying to.
 
-[01:56:33] Art Bell:  
+[02:00:04] Art Bell:  
 Well, maybe so, but you know, we have got to ask ourselves: What if we get him? What if one of those committees finds something that will finally cause him to resign ahead of impeachment or something like that? Then then we've got Al Gore,
 
-[01:56:46] Caller 32 (Dennis):  
+[02:00:17] Caller 33 (Dennis):  
 Temporarily.
 
-[01:56:47] Art Bell:  
+[02:00:18] Art Bell:  
 Well, temporarily, you never know. Look, Al Gore can come at it in a whole new way. He can try and sell the same old stuff in a whole new way, and could temporarily capture the the American people long enough to get elected.
 
-[01:57:01] Caller 32 (Dennis):  
+[02:00:32] Caller 33 (Dennis):  
 Perhaps,
 
-[01:57:02] Art Bell:  
+[02:00:33] Art Bell:  
 Perhaps.
 
-[01:57:03] Caller 32 (Dennis):  
+[02:00:34] Caller 33 (Dennis):  
 But I think if the Republican contract with America, if it succeeds, at least a good part of it, people will see the Republicans really mean what they say. They promise this, and they're delivering, or at least
 
-[01:57:15] Art Bell:  
+[02:00:46] Art Bell:  
 They're trying to deliver.
 
-[01:57:16] Caller 32 (Dennis):  
+[02:00:47] Caller 33 (Dennis):  
 They're trying to deliver. At least if they can show that the Republicans voted consistently in favor of these things, and it was the Democrats that deadlocked Democrats who were pulling back on term limits and pulling back on a balanced budget.
 
-[01:57:29] Art Bell:  
+[02:01:00] Art Bell:  
 Well, they don't want maybe the answer is maybe. Thank you very much for the call. The answer is a big maybe, and I'll tell you why. Because everybody thought it would be that way for the for the Republicans. In other words, the Republicans were able to do that to the president. Let's face it; over the last couple of years, they have stonewalled a bunch of his programs. Now, the president is constantly charged. It's been gridlocked for the sake of gridlock.
 
 Now, that argument aside for a second, it did work. What the Republicans did did work, and the American people have ended up, rightfully or wrongfully, blaming it on the president. Right. So he may be able to do the same thing: stop gridlock, veto, whatever it is, whatever the Republicans might bring up, and successfully say, " Well, look now, they haven't done a damn thing."
 
-[01:58:44] Art Bell:  
+[02:02:15] Art Bell:  
 On
 
-[01:58:51] Art Bell:  
+[02:02:22] Art Bell:  
 The toll-free line, you're on the air. Hi,
 
-[01:58:53] Caller 33 (Steve):  
+[02:02:24] Caller 34 (Steve):  
 Hi. This is Steve. I'm in San Antonio. This is WOAI.
 
-[01:58:56] Art Bell:  
+[02:02:27] Art Bell:  
 Yes, Steve. How you doing?
 
-[01:58:58] Caller 33 (Steve):  
+[02:02:29] Caller 34 (Steve):  
 Doing fine. Look, I got an idea.
 
-[01:58:59] Art Bell:  
+[02:02:30] Art Bell:  
 All right.
 
-[01:59:00] Caller 33 (Steve):  
+[02:02:31] Caller 34 (Steve):  
 All right. Now I don't know. I don't know how other people are going to feel like that. Maybe somebody can get an idea. We can get rid. We can get rid of this entire administration on January fourth, and we can have Newt Gingrich as president of the United States.
 
-[01:59:14] Art Bell:  
+[02:02:45] Art Bell:  
 What do we do?
 
-[01:59:15] Caller 33 (Steve):  
+[02:02:46] Caller 34 (Steve):  
 Or we?
 
-[01:59:16] Art Bell:  
+[02:02:47] Art Bell:  
 No. You know. You know what that guy was doing. I'm going to tell you what he was doing, so that you know. I blew him off the air. He was talking about assassination. You're a fool, sir. You're a damn fool. I don't know what's the matter with you, but that's no way to get rid of a president. And then he was talking about the vice president as well.
 
 You sir are a damn fool, and you don't understand what this country is about. You don't understand what just happened on Tuesday, and what you're going to get, sir, is is the end of America as you know it. Is that maybe that's what you want? Well, I'm not putting that kind of thing on the air. I'm not putting you on there. Don't call me anymore. You call somebody else's program. Not here. Not with that kind of crap. On the first-time caller line, you're on the air.
 
-[02:00:19] Caller 34:  
+[02:03:50] Caller 35:  
 Yes. Good morning, Art.
 
-[02:00:20] Art Bell:  
+[02:03:51] Art Bell:  
 Ah, good morning to you.
 
-[02:00:22] Caller 34:  
+[02:03:53] Caller 35:  
 Ah, about asking Clinton to resign. I don't think we should. After all, if he has any wind under his sails now, it'd have to be from the Republicans, wouldn't it? And that's a good way to test the Republicans. And I wouldn't want Gore. And I really didn't. Gingrich didn't he throw forty votes towards the crime bill when it passed?
 
-[02:00:47] Art Bell:  
+[02:04:18] Art Bell:  
 Yes, and for that, for that, I shall not easily or soon forgive him. But he is going to be the new Speaker of the House.
 
-[02:00:55] Caller 34:  
+[02:04:26] Caller 35:  
 I know, but I wouldn't want him as president. I don't. I think he's wasting his time as far as running for president in ’96. There's too many people. Remember, you know, and it wasn't the Republicans that threw Mike Synar out in Oklahoma. It was the Democrats.
 
-[02:01:12] Art Bell:  
+[02:04:43] Art Bell:  
 Well, look, it's everybody that's been angry at the Democrats, even the Democrats. That's right.
 
-[02:01:17] Caller 34:  
+[02:04:48] Caller 35:  
 That's what I'm saying. The Democrats are just as angry as the Republicans. Republicans didn't do what happened Tuesday by themselves.
 
-[02:01:25] Art Bell:  
+[02:04:56] Art Bell:  
 Well, yeah, but there is one thing, though. You're absolutely correct. They did not. But, ma'am, the people swept out of office were Democrats, not not Republicans.
 
-[02:01:36] Caller 34:  
+[02:05:07] Caller 35:  
 Now, I know Mike Synar was a Democrat too, and the Democrats were the ones that threw him out. He was thrown out in the primary, and everybody threw McCurdy out. I'm a Republican. Don't don't get me wrong.
 
-[02:01:49] Art Bell:  
+[02:05:20] Art Bell:  
 See what you're documenting for me is absolutely correct. The country, the entire country, not just Republicans, but the whole country, has moved to the right.
 
-[02:01:59] Caller 34:  
+[02:05:30] Caller 35:  
 That's right. That they're angry and they're not going to put up any more of this. And I, I don't care if Clinton vetoes everything comes to him. I just think they didn't do anything else in Washington. They need to undo a bunch of things.
 
-[02:02:15] Art Bell:  
+[02:05:46] Art Bell:  
 Well, yes, but you see, that's what the Republicans may indeed do. So don't hope for vetoes because what they send him will be a lot of undoing legislation, less government, not more, less tax, not more, that sort of thing, ma'am.
 
-[02:02:28] Caller 34:  
+[02:05:59] Caller 35:  
 I hope so.
 
-[02:02:28] Art Bell:  
+[02:05:59] Art Bell:  
 Yeah.
 
-[02:02:29] Caller 34:  
+[02:06:00] Caller 35:  
 And I, I really don't know. I hope they get term limits because I'd like to see all of those, such as Kennedy, Henry González, or even Dole, Gingrich, all of them. I'd like to see them all go because there's a lot of young,
 
-[02:02:49] Art Bell:  
+[02:06:20] Art Bell:  
 Young blood.
 
-[02:02:50] Caller 34:  
+[02:06:21] Caller 35:  
 You bet, and they're good. And I've watched them, Democrat and Republican.
 
-[02:02:56] Art Bell:  
+[02:06:27] Art Bell:  
 All right. Well, thank you very much. I think that term limits are in our future. In a way, you could say that Tuesday argues against term limits because look what was done. Everybody thought, well, we can't toss them out, but by God, we did, didn't we? I think, nevertheless, term limits that the Republicans now are locked into term limits. It's kind of a it's kind of a hard place to be because now you've got a majority in Congress, and we'll just have to see if the people who showed all that conviction with regard to term limits continue to show that conviction now that they have the majority. It'd be interesting. First-time caller line, you're on the air.
 
-[02:03:43] Caller 35 (Pat):  
+[02:07:14] Caller 36 (Pat):  
 Hi, I. This is Pat from Boise, Idaho.
 
-[02:03:45] Art Bell:  
+[02:07:16] Art Bell:  
 Oh, good morning, Pat.
 
-[02:03:47] Caller 35 (Pat):  
+[02:07:18] Caller 36 (Pat):  
 How are you?
 
-[02:03:48] Art Bell:  
+[02:07:19] Art Bell:  
 Fine. That'd be KIDO in Boise.
 
-[02:03:50] Caller 35 (Pat):  
+[02:07:21] Caller 36 (Pat):  
 You betcha. Just have a little thing to run up the pole and see if anybody salutes it. I'm a real cynic when it comes to politics and politicians, and I. I tend to think that sometimes we trade one set of thieves for another set of thieves, and I just heard something tonight that I hadn't realized before.
 
 One of the big porkers in Washington is Byrd from West Virginia.
 
-[02:04:21] Art Bell:  
+[02:07:52] Art Bell:  
 Oh, he's about the biggest, actually.
 
-[02:04:22] Caller 35 (Pat):  
+[02:07:53] Caller 36 (Pat):  
 Yes, and he. Another one is the guy from Pennsylvania, and I can't remember his name, who built the big fancy railroad museum.
 
-[02:04:32] Art Bell:  
+[02:08:03] Art Bell:  
 Now that doesn't come to mind.
 
-[02:04:33] Caller 35 (Pat):  
+[02:08:04] Caller 36 (Pat):  
 Well, he built. He used government money, millions and millions and millions of dollars, to build a railroad museum in Wilkes-Barre or Scranton, somewhere in the coal country in Pennsylvania. Yep. Byrd was the head of the Appropriations Committee. He has now gotten kicked out, and guess who's replacing him?
 
-[02:04:57] Art Bell:  
+[02:08:28] Art Bell:  
 Who's replacing?
 
-[02:04:58] Caller 35 (Pat):  
+[02:08:29] Caller 36 (Pat):  
 The other porker, the guy from Pennsylvania.
 
-[02:04:59] Art Bell:  
+[02:08:30] Art Bell:  
 Yeah, well.
 
-[02:05:00] Caller 35 (Pat):  
+[02:08:31] Caller 36 (Pat):  
 So.
 
-[02:05:01] Art Bell:  
+[02:08:32] Art Bell:  
 Yeah, there's going to be some.
 
-[02:05:02] Caller 35 (Pat):  
+[02:08:33] Caller 36 (Pat):  
 Everybody's got to keep an eye out for for this guy because it'll he he will probably do the same thing that Byrd has done.
 
-[02:05:09] Art Bell:  
+[02:08:40] Art Bell:  
 Probably. Ah, good point, man. All right, thank you very much for the call. Good point. Of course, you've got to watch, but still, there's a very great deal of hope because remember, the Democrats have had the power now in the House for about forty years. Forty years, so there's bound to be a good change. Yes, of course. Given enough time, the Republicans would eventually fall into the exact same trap that the Democrats have been in. But finally, we've made our move, and there is a change-a big change in the wind. So have hope. On the toll-free line, you're on the air. Good morning.
 
-[02:05:49] Caller 36 (Larry):  
+[02:09:20] Caller 37 (Larry):  
 Hello, Art. Yes. That's Larry from Omaha.
 
-[02:05:51] Art Bell:  
+[02:09:22] Art Bell:  
 Hi, Larry. Hi there. How's Omaha, Nebraska?
 
-[02:05:54] Caller 36 (Larry):  
+[02:09:25] Caller 37 (Larry):  
 Yeah. I tell you what. No matter how the election went.
 
-[02:05:57] Art Bell:  
+[02:09:28] Art Bell:  
 Yes.
 
-[02:05:58] Caller 36 (Larry):  
+[02:09:29] Caller 37 (Larry):  
 I'm still doing what I always have been doing-stocking up food and ammo. Oh. ' Cause I tell you what-I still think we might be in trouble yet.
 
-[02:06:06] Art Bell:  
+[02:09:37] Art Bell:  
 Well, look-stocking up on food, ammo, guns, radios, emergency supplies, medical kits, all the rest of it-that's a good idea, no matter who's in and who's out.
 
-[02:06:18] Caller 36 (Larry):  
+[02:09:49] Caller 37 (Larry):  
 That-that's it. I mean, I-I tell you what, though-I was tickled. I'm tickled to death with what happened. I-I think the best news I got the other day was was when Mr. Foley
 
-[02:06:30] Art Bell:  
+[02:10:01] Art Bell:  
 Yep
 
-[02:06:30] Caller 36 (Larry):  
+[02:10:01] Caller 37 (Larry):  
 Came out said you're up done.
 
-[02:06:32] Art Bell:  
+[02:10:03] Art Bell:  
 That's it. Absolutely great news. Thank you very much. You notice when it's going your way, you can stay up and enjoy the election returns. If your guy or your people are losing, you just go to bed, kind of bored. We'll be back.
 
-[02:07:36] Art Bell:  
+[02:11:07] Art Bell:  
 Well, I’ll tell you what, Mr. Tobacco Company Hearings Waxman has got his candle burning from both ends. He's really upset. The tobacco company CEOs no longer will be called down for further grillings. Waxman's out, and so are the tobacco hearings. Ah, ah, ah. Good morning, Art. Since you've gone through all the work of putting out a newsletter, why don't you extend that idea to include a calendar? I think they'd sell like hotcakes. You could have a picture of yourself in your studio doing the show, possibly with a cat sitting in your lap. Then a picture of the rabbits. How about a picture of Area 51? Oh yeah, that'd be good. Say a picture of you and your wife in Alaska in February. Maybe a picture of Peru. How about a picture of all the people that own and run the network? I'm sure you could think of a lot of other pictures to fill the 12 months. Why don't you ask your callers what they think of the idea? Make great gifts too. Jim at KSMA in Santa Maria. I don't know, Jim. Sounds a little homey. But we do have a fantastic newsletter, and I've got it. I'll soon be giving you the date, but the date is coming up for the cutoff of the mailing of the first edition of this incredible newsletter called After Dark, the Art Bell Newsletter, and it's hot stuff. I've got a copy of it right here, and you can have a copy of it too if you order quickly. You must get this done. I'm telling you, the number to call to order the newsletter. It's only $29.95 for a full year. The inaugural edition, the collector's version, is about to come out. I'm telling you, get it done. Order now. Here's how. You can call right now. 1-800-917-4278. That's 1-800-917-4278. Visa and MasterCard at that number only. And if you want, you can send a check or money order, whatever, to Chancellor Broadcasting or the Art Bell Newsletter, 744 East Pine, 744 East Pine, like pine tree. Central Point, Oregon. Central Point, Oregon, and the zip code is 97502, 97502. Get it done now, because or else you're going to miss the inaugural edition. Art, now that the Republicans have taken the House and Senate, they had better make sure they produce. I noted Newt Gingrich was on the bandwagon, and several other Republicans were throwing stones at the Democratic Party. I would remind them of this quote: " Walk softly and carry a big stick." Now we have the stick; we should be sure to walk softly. If the Republican Party continues its verbal assaults on Clinton and other Democrats, they'll raise their ire, cause them to become defensive, and use every available avenue to shut down their success. Remember, we have a majority. We did not take over the whole Congress. Well, that is worth remembering because the Democrats have had the power for a long time, and it did not help them all that much. So we've got to be very careful how we navigate. I'm not so worried about the assaults on Clinton and the Democrats. I'm concerned about getting something done. If it is either voted down, in other words, we can't get our majority to stick together. That's one thing to worry about, and the other, of course, is veto. And we've got to be very careful. They can do to us what was done to them. On the wild card line, you're on the air. Hi,
 
-[02:11:39] Caller 37 (Pat):  
+[02:15:10] Caller 38 (Pat):  
 hi. This is Pat from Independence, Missouri.
 
-[02:11:42] Art Bell:  
+[02:15:13] Art Bell:  
 Hi, Pat.
 
-[02:11:43] Caller 37 (Pat):  
+[02:15:14] Caller 38 (Pat):  
 Hi. While we're discussing politicians, I grew up right next door here to Bob Dole. I mean, right next state. You know, across the line.
 
-[02:11:52] Art Bell:  
+[02:15:23] Art Bell:  
 Right.
 
-[02:11:54] Caller 37 (Pat):  
+[02:15:25] Caller 38 (Pat):  
 He is the one who, without a quorum, at midnight, passed the Brady Bill. I don't want people to forget that.
 
-[02:12:02] Art Bell:  
+[02:15:33] Art Bell:  
 I'll never forget it.
 
-[02:12:03] Caller 37 (Pat):  
+[02:15:34] Caller 38 (Pat):  
 And he's also the he's also the person that told us that he that before the election that if enough people called in that he would put GATT off until the new people were seated.
 
-[02:12:24] Art Bell:  
+[02:15:55] Art Bell:  
 That's right. Well, look, there is a tidal wave of opinion about to head Mr. Dole's way on GATT, and he's got to move to the right, ma'am. Bob Dole wants to run for president, and he's going to have to move to the right. And I think we should try and help him do exactly that.
 
-[02:12:42] Caller 37 (Pat):  
+[02:16:13] Caller 38 (Pat):  
 Well, I'm I voted Democrat all my life, but this time I voted straight Republican. But things had better change, or it will be the last time I ever will.
 
-[02:12:53] Art Bell:  
+[02:16:24] Art Bell:  
 Well, I'm sure a lot of people feel the same way, and I agree. The Republicans now have got to come through, and that's what I've been sitting here thinking about. The best way to get that accomplished, because he's going to try to veto.
 
-[02:13:03] Caller 37 (Pat):  
+[02:16:34] Caller 38 (Pat):  
 I know. Who will?
 
-[02:13:07] Art Bell:  
+[02:16:38] Art Bell:  
 The man, the man who can veto, ma'am, President Clinton.
 
-[02:13:11] Caller 37 (Pat):  
+[02:16:42] Caller 38 (Pat):  
 Yeah, yeah, but Bob Dole also promised that he was going to wait until the next session, and he is now saying he's not going to because I've called his office.
 
-[02:13:20] Art Bell:  
+[02:16:51] Art Bell:  
 I'll tell you something else. Mr. Gingrich has privately assured the Clinton administration he will vote for GATT as well. So we've got our work cut out for us.
 
-[02:13:28] Caller 37 (Pat):  
+[02:16:59] Caller 38 (Pat):  
 We sure have.
 
-[02:13:30] Art Bell:  
+[02:17:01] Art Bell:  
 Okay. Thank you very much for the call. Sure, we've got our work cut out for us. First time caller line, you're on the air.
 
-[02:13:37] Caller 38:  
+[02:17:08] Caller 39:  
 Hi, Mr. Bell.
 
-[02:13:39] Art Bell:  
+[02:17:10] Art Bell:  
 That's me.
 
-[02:13:40] Caller 38:  
+[02:17:11] Caller 39:  
 I'm calling from Queen Creek. First time caller.
 
-[02:13:44] Art Bell:  
+[02:17:15] Art Bell:  
 From where?
 
-[02:13:45] Caller 38:  
+[02:17:16] Caller 39:  
 Queen Creek, Arizona.
 
-[02:13:46] Art Bell:  
+[02:17:17] Art Bell:  
 Okay.
 
-[02:13:47] Caller 38:  
+[02:17:18] Caller 39:  
 Everybody knows where that is.
 
-[02:13:48] Art Bell:  
+[02:17:19] Art Bell:  
 Right.
 
-[02:13:49] Caller 38:  
+[02:17:20] Caller 39:  
 I have a kind of a scenario here. Been listening to your show for some time. I just heard on the news the Mexican president-elect denounced Proposition 187 as racist.
 
-[02:14:03] Art Bell:  
+[02:17:34] Art Bell:  
 I'm sure he did, yes.
 
-[02:14:04] Caller 38:  
+[02:17:35] Caller 39:  
 and another, I guess, a Mexican-American spokesman said they would fight in the streets and in the courts. I understand Mrs. Clinton's in getting an interview with the BBC tomorrow, so she's out of the country. The president's going to the Orient. Been listening to your program with Mr. McAlvany,
 
-[02:14:29] Art Bell:  
+[02:18:00] Art Bell:  
 Don McAlvany.
 
-[02:14:30] Caller 38:  
+[02:18:01] Caller 39:  
 Yes, sir. When they were, and he was talking about the executive orders and the UN troops in this country.
 
-[02:14:35] Art Bell:  
+[02:18:06] Art Bell:  
 That's right.
 
-[02:14:36] Caller 38:  
+[02:18:07] Caller 39:  
 Then you have Proposition 187, which is creating a lot of hostility among the races.
 
-[02:14:44] Art Bell:  
+[02:18:15] Art Bell:  
 Yes.
 
-[02:14:45] Caller 38:  
+[02:18:16] Caller 39:  
 Possible riots in California.
 
-[02:14:48] Art Bell:  
+[02:18:19] Art Bell:  
 Yes.
 
-[02:14:49] Caller 38:  
+[02:18:20] Caller 39:  
 Then Bill comes back to the United States, declares martial law. What do you think of that kind of type of scenario?
 
-[02:14:57] Art Bell:  
+[02:18:28] Art Bell:  
 I don't know. I guess if there's rioting going on, we would need martial law. What do you think of that?
 
-[02:15:03] Caller 38:  
+[02:18:34] Caller 39:  
 Well, I think then that would be, you know, he's a one New World Order man, and we're having all these UN troops in this country. This would be a great opportunity.
 
-[02:15:12] Art Bell:  
+[02:18:43] Art Bell:  
 Oh my God! The UN taking over? You mean?
 
-[02:15:15] Caller 38:  
+[02:18:46] Caller 39:  
 Yeah.
 
-[02:15:15] Art Bell:  
+[02:18:46] Art Bell:  
 Oh no!
 
-[02:15:17] Caller 38:  
+[02:18:48] Caller 39:  
 Well, you know, the social unrest and everything, and he's obviously a socialist, and like I said, he's counselled foreign relations, bilateralist. He's been pushing for the socialist programs.
 
-[02:15:28] Art Bell:  
+[02:18:59] Art Bell:  
 So you think he'd come back and declare the constitution suspended, and UN troops, blue helmets on every every street corner.
 
-[02:15:39] Caller 38:  
+[02:19:10] Caller 39:  
 Well,
 
-[02:15:39] Art Bell:  
+[02:19:10] Art Bell:  
 and oh god, that sounds awful.
 
-[02:15:41] Caller 38:  
+[02:19:12] Caller 39:  
 I think if this if this really became a real severe problem, you know, L.A. riots magnified a thousand fold, sure.
 
-[02:15:51] Art Bell:  
+[02:19:22] Art Bell:  
 Well, I'll tell you what, sir. If the L.A. riots were magnified a thousand fold, the government damn well better call for martial law, and I would be in support of it. I would be in support of it. I don't share these what I consider to be, frankly, kind of kooky fears about the United Nations. The United Nations is ridiculous. The United Nations can't control little third world countries. The United Nations-I do not fear the United Nations. You want to fear social unrest? You've got something really to fear there. There may be social unrest. There could be trouble with Mexico. There could be riots in our streets. And if there are, it is indeed the government's job to reinstall law and order. And if that's going to take martial law, then so be it. And if these people want to riot because of 187, then so be it. I hope we crack down with both feet. You know what I mean, sir. Wildcard line, you're on the air.
 
-[02:17:01] Caller 39 (Jason):  
+[02:20:32] Caller 40 (Jason):  
 Hello, Mr. Bell. This is Jason, KVI country.
 
-[02:17:03] Art Bell:  
+[02:20:34] Art Bell:  
 Hello, Jason.
 
-[02:17:04] Caller 39 (Jason):  
+[02:20:35] Caller 40 (Jason):  
 Oh, you were dreading going to the dentist the other day, huh? I had to go to the urologist on Monday. That's even worse.
 
-[02:17:10] Art Bell:  
+[02:20:41] Art Bell:  
 Well, I don't want to hear about it.
 
-[02:17:13] Caller 39 (Jason):  
+[02:20:44] Caller 40 (Jason):  
 Anyways, what I want to say is I voted all-I voted Republican pretty much all the way down the line, except for a couple judges.
 
-[02:17:19] Art Bell:  
+[02:20:50] Art Bell:  
 Yes.
 
-[02:17:19] Caller 39 (Jason):  
+[02:20:50] Caller 40 (Jason):  
 And I'm-I'm really happy with everything that you know with the way the elections went. But I heard Rush say something today and Bob Dornan say something today that that's kind of making me uncomfortable.
 
-[02:17:28] Art Bell:  
+[02:20:59] Art Bell:  
 What's that?
 
-[02:17:29] Caller 39 (Jason):  
+[02:21:00] Caller 40 (Jason):  
 They're talking about abortion, and they're saying that everyone elected, or 40, or I think 44, anyway, many of the people that were elected were all pro-lifers. And well,
 
-[02:17:39] Art Bell:  
+[02:21:10] Art Bell:  
 won't make any difference. Look, number one, there is a Supreme Court ruling with regard to abortion.
 
-[02:17:45] Caller 39 (Jason):  
+[02:21:16] Caller 40 (Jason):  
 Right.
 
-[02:17:46] Art Bell:  
+[02:21:17] Art Bell:  
 Number two, the president is still the president, and he would veto any anti-abortion legislation that came his way without question.
 
-[02:17:54] Caller 39 (Jason):  
+[02:21:25] Caller 40 (Jason):  
 Well, what what scares me are things like reinstating the gag rule, and maybe you
 
-[02:17:58] Art Bell:  
+[02:21:29] Art Bell:  
 could get. That that's a different story.
 
-[02:18:00] Caller 39 (Jason):  
+[02:21:31] Caller 40 (Jason):  
 Right. And it's just the idea of if we did get a Republican president in ’96, that they would start to head that direction because that's what what Dornan was hinting at today. And from well,
 
-[02:18:13] Art Bell:  
+[02:21:44] Art Bell:  
 look, if we get a Republican president, then you're darn right, we may head in that direction.
 
-[02:18:18] Caller 39 (Jason):  
+[02:21:49] Caller 40 (Jason):  
 Well, see, that's what the reason I disagree with that is because I don't believe that's the mandate. At least that's not the mandate that I sent with the people I elected to go to Washington to represent me.
 
-[02:18:28] Art Bell:  
+[02:21:59] Art Bell:  
 Well, I know that there are going to be a number of people—thank you—who are worried about that. Who are worried about abortion, prayer in school, things that would be considered to be at the center of the far right's agenda. And I think that it would be a mistake if the push is too hard to the far right. That then the Republicans would be. In danger of making the same exact mistake that occurred to the Democrats. See, they were pulled to the left. President Clinton was pulled to the left, or voluntarily walked, and that was just rejected by the voters, by by the American people. Rejected, I might add, soundly. So, if the Republicans would do that, they would be simply making the same mistake the Democrats just made. On the wild card line, you're on the air. Hi.
 
-[02:19:26] Caller 40 (Wade):  
+[02:22:57] Caller 41 (Wade):  
 Hello, Art. This is Wade in Anchorage, Alaska.
 
-[02:19:28] Art Bell:  
+[02:22:59] Art Bell:  
 Hello, Wade. How's Anchorage?
 
-[02:19:30] Caller 40 (Wade):  
+[02:23:01] Caller 41 (Wade):  
 Hey, we're getting dumped on with a lot of snow up here.
 
-[02:19:32] Art Bell:  
+[02:23:03] Art Bell:  
 Are you really? How much is on the ground?
 
-[02:19:34] Caller 40 (Wade):  
+[02:23:05] Caller 41 (Wade):  
 About a foot and a half right now.
 
-[02:19:35] Art Bell:  
+[02:23:06] Art Bell:  
 A foot and a half.
 
-[02:19:37] Caller 40 (Wade):  
+[02:23:08] Caller 41 (Wade):  
 That's just about the last 24 hours.
 
-[02:19:39] Art Bell:  
+[02:23:10] Art Bell:  
 Hehehehe. I can't wait.
 
-[02:19:42] Caller 40 (Wade):  
+[02:23:13] Caller 41 (Wade):  
 Yeah, heard you're coming up to Fairbanks.
 
-[02:19:44] Art Bell:  
+[02:23:15] Art Bell:  
 It looks that way.
 
-[02:19:45] Caller 40 (Wade):  
+[02:23:16] Caller 41 (Wade):  
 All right. Anyway, I wanted to make a couple of comments on what happened Tuesday there.
 
-[02:19:49] Art Bell:  
+[02:23:20] Art Bell:  
 Yes.
 
-[02:19:50] Caller 40 (Wade):  
+[02:23:21] Caller 41 (Wade):  
 Yeah, I think that what happened really kind of proved that the soul of America, if you will, I guess, is still intact. Yeah.
 
-[02:20:01] Art Bell:  
+[02:23:32] Art Bell:  
 It was kind of a it was kind of a soul revival.
 
-[02:20:05] Caller 40 (Wade):  
+[02:23:36] Caller 41 (Wade):  
 Yeah, I think it's been pretty fractured in the last ten or twenty years.
 
-[02:20:08] Art Bell:  
+[02:23:39] Art Bell:  
 No question about it.
 
-[02:20:10] Caller 40 (Wade):  
+[02:23:41] Caller 41 (Wade):  
 But I think it should really send a message to Clinton that the people have kind of got a taste of what they can accomplish.
 
-[02:20:18] Art Bell:  
+[02:23:49] Art Bell:  
 Well, I think it did send that message, but I don't think it's been received.
 
-[02:20:24] Caller 40 (Wade):  
+[02:23:55] Caller 41 (Wade):  
 Right. Well, everybody's heard. Anybody that's had their ear to the ground has kind of heard the fact that people are talking about revolution and this and that and the other. And not that I condone that, but I think it's something that he should pay attention to.
 
-[02:20:41] Art Bell:  
+[02:24:12] Art Bell:  
 Well, I think it's something that just happened. I mean, that that was a revolution, American style.
 
-[02:20:47] Caller 40 (Wade):  
+[02:24:18] Caller 41 (Wade):  
 Right.
 
-[02:20:48] Art Bell:  
+[02:24:19] Art Bell:  
 You know, we have this constitution, this representative republic. Well, we just did our thing, and it it it it you almost could not have asked for a better result.
 
-[02:20:57] Caller 40 (Wade):  
+[02:24:28] Caller 41 (Wade):  
 Right. Uh, one—
 
-[02:20:59] Unknown Speaker 2:  
+[02:24:30] Unknown Speaker 2:  
 Call toll free, 1-800-618-8255.
 
-[02:21:03] Art Bell:  
+[02:24:34] Art Bell:  
 No, not exactly, but I'll sure find out for you.
 
-[02:21:08] Caller 40 (Wade):  
+[02:24:39] Caller 41 (Wade):  
 Okay. Thanks.
 
-[02:21:09] Art Bell:  
+[02:24:40] Art Bell:  
 Later. Thank you. And have a good morning.
 
-[02:21:16] Art Bell:  
+[02:24:47] Art Bell:  
 On the wildcard line, you're on the air. Good morning.
 
-[02:21:19] Caller 41 (Bob):  
+[02:24:50] Caller 42 (Bob):  
 Hello, Mr. Bell. Thanks for taking my call. I'm Bob from Cathedral City.
 
-[02:21:22] Art Bell:  
+[02:24:53] Art Bell:  
 Cathedral City. Where's that, Bob?
 
-[02:21:24] Caller 41 (Bob):  
+[02:24:55] Caller 42 (Bob):  
 Lower Desert, next to Palm Springs.
 
-[02:21:26] Art Bell:  
+[02:24:57] Art Bell:  
 Oh, okay.
 
-[02:21:27] Caller 41 (Bob):  
+[02:24:58] Caller 42 (Bob):  
 And I got an idea about Bill Clinton resigning.
 
-[02:21:30] Art Bell:  
+[02:25:01] Art Bell:  
 Oh.
 
-[02:21:31] Caller 41 (Bob):  
+[02:25:02] Caller 42 (Bob):  
 And then Al Gore would resign.
 
-[02:21:34] Art Bell:  
+[02:25:05] Art Bell:  
 Why?
 
-[02:21:35] Caller 41 (Bob):  
+[02:25:06] Caller 42 (Bob):  
 Well, then after this would all take place. Well, then Newt Gingrich would be…
 
-[02:21:39] Art Bell:  
+[02:25:10] Art Bell:  
 Why would Al Gore resign?
 
-[02:21:41] Caller 41 (Bob):  
+[02:25:12] Caller 42 (Bob):  
 Well, so Newt Gingrich could step in as president then.
 
-[02:21:43] Art Bell:  
+[02:25:14] Art Bell:  
 But why would he do that? If you were Al Gore, you wouldn't resign so Newt Gingrich could become president, sir.
 
-[02:21:48] Caller 41 (Bob):  
+[02:25:19] Caller 42 (Bob):  
 Well, he wants to make all of the Roger aliens happy out there in the world.
 
-[02:21:54] Art Bell:  
+[02:25:25] Art Bell:  
 The what?
 
-[02:21:55] Caller 41 (Bob):  
+[02:25:26] Caller 42 (Bob):  
 All all of the Roger aliens.
 
-[02:21:57] Art Bell:  
+[02:25:28] Art Bell:  
 What are those?
 
-[02:21:58] Caller 41 (Bob):  
+[02:25:29] Caller 42 (Bob):  
 Well, you know the, the people, the followers, and, and the-oh, the people that are kind of backed by Roger Ailes. I just like to call them aliens. Roger aliens.
 
-[02:22:08] Art Bell:  
+[02:25:39] Art Bell:  
 I see.
 
-[02:22:09] Caller 41 (Bob):  
+[02:25:40] Caller 42 (Bob):  
 But I think it'd be a fantastic idea, and then all-then, then the conservatives, conservatives could have, well, they could have their whole way there, and then Clinton and-
 
-[02:22:20] Art Bell:  
+[02:25:51] Art Bell:  
 Well, I admit it's a dream.
 
-[02:22:22] Caller 41 (Bob):  
+[02:25:53] Caller 42 (Bob):  
 Well, you know, it could, it could happen.
 
-[02:22:23] Art Bell:  
+[02:25:54] Art Bell:  
 It's a good dream. I-you know, no, it, it couldn't happen and wouldn't happen, but it's a good dream.
 
-[02:22:29] Caller 41 (Bob):  
+[02:26:00] Caller 42 (Bob):  
 You don't think Al Gore would resign if Bill Clinton did?
 
-[02:22:32] Art Bell:  
+[02:26:03] Art Bell:  
 No. If you were the vice president, the president resigned, would you resign so somebody from the other party could take over? Hell, no.
 
-[02:22:37] Caller 41 (Bob):  
+[02:26:08] Caller 42 (Bob):  
 In a minute.
 
-[02:22:38] Art Bell:  
+[02:26:09] Art Bell:  
 No, you wouldn't.
 
-[02:22:39] Caller 41 (Bob):  
+[02:26:10] Caller 42 (Bob):  
 In a minute, let them do it. Let them have their way. Sure. I mean, why not? It's going to be just a total stalemate anyway, so why not do it that way? My talk show, you know, history goes back to old the hungry eye, and I've been listening to talk radio for ages and ages, and it took me what two and a half hours to get in tonight. A long time, and I don't know. Are you still running a reading a lot of faxes?
 
-[02:23:09] Art Bell:  
+[02:26:40] Art Bell:  
 Yeah,
 
-[02:23:10] Caller 41 (Bob):  
+[02:26:41] Caller 42 (Bob):  
 yeah. I don't have a fax machine, and that kind of puts people at a disadvantage that don't have a fax machine.
 
-[02:23:15] Art Bell:  
+[02:26:46] Art Bell:  
 Well, I don't know what to say about that.
 
-[02:23:18] Caller 41 (Bob):  
+[02:26:49] Caller 42 (Bob):  
 Yeah, I can't. I can't afford to go and buy one. You know,
 
-[02:23:20] Art Bell:  
+[02:26:51] Art Bell:  
 read them as they come in, and or you can do what you just didn't call.
 
-[02:23:26] Caller 41 (Bob):  
+[02:26:57] Caller 42 (Bob):  
 But you don't think that's a good idea to make all these aliens happy out there?
 
-[02:23:29] Art Bell:  
+[02:27:00] Art Bell:  
 Oh, I think it's a great dream.
 
-[02:23:32] Caller 41 (Bob):  
+[02:27:03] Caller 42 (Bob):  
 Well, do you think Roger Ailes would like that?
 
-[02:23:33] Art Bell:  
+[02:27:04] Art Bell:  
 I would imagine that anybody, any any Republican would would think that would be great. However, it's Dreamsville. Thank you very much for the call. And I realize that you have your tongue so far into the cheek, into your cheek, that you're in danger of choking to death, there, sir. Don't try and swallow like that. Damage yourself. That's a good dream, but I realize how facetiously you were presenting it. No, it's not going to happen. Not going to happen. Not in this lifetime, anyway. Not in this dimension.
 
-[02:24:13] Art Bell:  
+[02:27:44] Art Bell:  
 Toll free line, you're on the air.
 
-[02:24:14] Caller 42:  
+[02:27:45] Caller 43:  
 Good morning.
 
-[02:24:15] Art Bell:  
+[02:27:46] Art Bell:  
 Good morning.
 
-[02:24:16] Caller 42:  
+[02:27:47] Caller 43:  
 Oh yeah, I agree with you all the way on that 187.
 
-[02:24:20] Art Bell:  
+[02:27:51] Art Bell:  
 Yes.
-
-[02:24:21] Caller 42:  
-Yeah, if they want a riot, come on.
-
-[02:24:24] Art Bell:  
-Yeah, come on. Go ahead.
-
-[02:24:25] Caller 42:  
-You know who,
-
-[02:24:25] Art Bell:  
-right? I, I mean, let's maybe we can take care of it. You know, we'll get so many of them into custody, and then they can be deported.
-
-[02:24:32] Caller 42:  
-Yeah, you know who these people think they are, and you know, I was watching this oh, from California, the protest.
-
-[02:24:40] Art Bell:  
-Yes,
-
-[02:24:41] Caller 42:  
-on television.
-
-[02:24:42] Art Bell:  
-Let me tell you something. If they do riot, they have absolutely sealed their fate. Every bit of violence they demonstrate over this issue is just going to put more people on the side of 187 and against their cause.
-
-[02:24:55] Caller 42:  
-Well, I agree. I think the demonstrations are showing that also right now.
-
-[02:25:01] Art Bell:  
-Yeah,
-
-[02:25:01] Caller 42:  
-in California, I saw this one illegal stand up there, and he said, "Better get used to it. We're here to stay." Well, I like to tell the illegals, you better get used to it. One eighty-seven's here to stay, and the other states are going to start all suit. Here,
-
-[02:25:19] Art Bell:  
-here. Well, it shouldn't have to happen, sir. One eighty-seven will be tested in the courts, and it will eventually force the federal government to do what they should be doing. We don't need individual states trying to enforce their own border areas, trying to enforce their own. You see, immigration and law and the border-that's the job of the federal government. And what we want to do is force them to do their job.
-
-[02:25:41] Caller 42:  
-Absolutely, and I think they're in for a very big surprise. I really believe that.
-
-[02:25:49] Art Bell:  
-So do I, sir. Thank you. I agree with you. Well, okay, we're just about down here at the bottom of the hour here. You know, that was obviously that was obviously Democrat, very frustrated, very angry, and I think that's the way it's coming out. They're just going to get angry, and they're going to get facetious and bitter, and we're going to be hearing a lot of that. This election on Tuesday really just knocked the the stuffing right out of a lot of them, and I guess we should be compassionate about that.
-
-[02:27:25] Art Bell:  
-Well, it absolutely is. If you'd like to send a fax, by the way, you can do so at area code 702-727-8499. Let me give you that again. I don't give it out very frequently. It's my fax number, area code 702-727-8499. On the toll free line, you're on the air. Hi.
-
-[02:27:50] Caller 43:  
-Hello, Art.
-
-[02:27:50] Art Bell:  
-Hello.
 
 [02:27:52] Caller 43:  
-Yeah, I'm calling from Seattle.
+Yeah, if they want a riot, come on.
 
-[02:27:53] Art Bell:  
-Yes, sir.
+[02:27:55] Art Bell:  
+Yeah, come on. Go ahead.
 
-[02:27:54] Caller 43:  
-And I just wanted to clarify the callers had mentioned about these ten dollars, twenty dollars bills.
+[02:27:56] Caller 43:  
+You know who,
 
-[02:28:00] Art Bell:  
-Yes.
+[02:27:56] Art Bell:  
+right? I, I mean, let's maybe we can take care of it. You know, we'll get so many of them into custody, and then they can be deported.
 
-[02:28:01] Caller 43:  
-Huh. Well, I'd heard about this before, but it also was brought up on the Rush Limbaugh show a couple weeks ago, where one of some, either Jack Kemp or Bill Bennett, one of those, showed him these bills and actually cut the bill apart. Ever since nineteen, I think it's nineteen ninety one, they
+[02:28:03] Caller 43:  
+Yeah, you know who these people think they are, and you know, I was watching this oh, from California, the protest.
 
-[02:28:20] Art Bell:  
-well, they've got a metal thread in them.
+[02:28:11] Art Bell:  
+Yes,
 
-[02:28:22] Caller 43:  
-Yeah, that's that's what she was, and he claimed on his show that the that Kemp or whatever had told him that they that the to go into the airport that that it could actually tell you how much these threads will actually tell how much money that you have in your pocket.
+[02:28:12] Caller 43:  
+on television.
 
-[02:28:40] Art Bell:  
-How embarrassing!
+[02:28:13] Art Bell:  
+Let me tell you something. If they do riot, they have absolutely sealed their fate. Every bit of violence they demonstrate over this issue is just going to put more people on the side of 187 and against their cause.
 
-[02:28:41] Caller 43:  
-Yeah. So anyway, that's all I had.
+[02:28:26] Caller 43:  
+Well, I agree. I think the demonstrations are showing that also right now.
 
-[02:28:44] Art Bell:  
-All right. Thank you very much for the call. I have never seen a demonstration of this technology that anybody can read how much money you've got in your pocket. Can they read the coins? Maybe by the density of the metal, they can even tell your pocket changer. On the first-time caller line, you're on the air.
-
-[02:29:06] Caller 44 (Rita):  
-Good morning, Art. This is Rita from Kenosha, Wisconsin.
-
-[02:29:09] Art Bell:  
-Hi, Rita.
-
-[02:29:10] Caller 44 (Rita):  
-How are you?
-
-[02:29:11] Art Bell:  
-Just fine.
-
-[02:29:12] Caller 44 (Rita):  
-I am just so delighted. Our gun ban was defeated.
-
-[02:29:15] Art Bell:  
-I know. Went down in flames. Can you tell us what the percentages were?
-
-[02:29:21] Caller 44 (Rita):  
-Let's see. Quite a bit. Overwhelming.
-
-[02:29:25] Art Bell:  
-Overwhelmingly.
-
-[02:29:26] Caller 44 (Rita):  
-Yes.
-
-[02:29:26] Art Bell:  
-Like two to one.
-
-[02:29:27] Caller 44 (Rita):  
-Yes. I'm just so delighted. And I, of course, we were delighted. We also have Neumann, our congressman. And this is, as I said, a Democratic place. And we even got Neumann in.
-
-[02:29:45] Art Bell:  
-No, wait a minute. Wait, wait, wait, wait a minute, Rita.
-
-[02:29:47] Caller 44 (Rita):  
-Yes.
-
-[02:29:48] Art Bell:  
-I live in a Democratic place too. you mean it's a Democrat place,
-
-[02:29:54] Caller 44 (Rita):  
-right?
-
-[02:29:54] Art Bell:  
+[02:28:32] Art Bell:  
 Yeah,
 
-[02:29:56] Caller 44 (Rita):  
-but I think that I think they're finally realizing that I think we had a lot of Republicans to start with, but they were in the closet and they never admitted it. But I think it really showed at this election that there are a lot more out here than we think there are.
+[02:28:32] Caller 43:  
+in California, I saw this one illegal stand up there, and he said, "Better get used to it. We're here to stay." Well, I like to tell the illegals, you better get used to it. One eighty-seven's here to stay, and the other states are going to start all suit. Here,
 
-[02:30:15] Art Bell:  
-Well, I'm sure that's true, Rita, and there are a lot of people who call themselves Democrats who look at the Clinton administration and gun control and that sort of thing and say, " Well, that's I'm a Democrat, but that's not my stuff."
+[02:28:50] Art Bell:  
+here. Well, it shouldn't have to happen, sir. One eighty-seven will be tested in the courts, and it will eventually force the federal government to do what they should be doing. We don't need individual states trying to enforce their own border areas, trying to enforce their own. You see, immigration and law and the border-that's the job of the federal government. And what we want to do is force them to do their job.
 
-[02:30:28] Caller 44 (Rita):  
-That's right. You hit it.
+[02:29:12] Caller 43:  
+Absolutely, and I think they're in for a very big surprise. I really believe that.
 
-[02:30:29] Art Bell:  
-Sure.
+[02:29:20] Art Bell:  
+So do I, sir. Thank you. I agree with you. Well, okay, we're just about down here at the bottom of the hour here. You know, that was obviously that was obviously Democrat, very frustrated, very angry, and I think that's the way it's coming out. They're just going to get angry, and they're going to get facetious and bitter, and we're going to be hearing a lot of that. This election on Tuesday really just knocked the the stuffing right out of a lot of them, and I guess we should be compassionate about that.
 
-[02:30:30] Caller 44 (Rita):  
-But as I said, with the money too. Also, I had heard about this long time ago. It is a detector, and I do have a friend that works at the airport. I don't know the technology. I mean, I'm not that bright with it, but it can tell how much money you're carrying out of the country. And gee, that would be really embarrassing because I don't carry very much. I live to mouth to mouth when I travel.
+[02:30:56] Art Bell:  
+Well, it absolutely is. If you'd like to send a fax, by the way, you can do so at area code 702-727-8499. Let me give you that again. I don't give it out very frequently. It's my fax number, area code 702-727-8499. On the toll free line, you're on the air. Hi.
 
-[02:30:54] Art Bell:  
-Yeah, I was thinking the same-
+[02:31:21] Caller 44:  
+Hello, Art.
 
-[02:30:55] Caller 44 (Rita):  
-couldn't you just imagine this girl at the airport saying, " You know, how are you going to live out there with such little money?"
+[02:31:21] Art Bell:  
+Hello.
 
-[02:31:01] Art Bell:  
-Yeah.
+[02:31:23] Caller 44:  
+Yeah, I'm calling from Seattle.
 
-[02:31:02] Caller 44 (Rita):  
-Thank you very much for the show, and I think that you're doing just a marvelous job.
+[02:31:24] Art Bell:  
+Yes, sir.
 
-[02:31:08] Art Bell:  
-Thank you, Rita. Take care. I don't really know if that's true, that they can detect how much money you're carrying. Maybe they can, but again, I've never seen that technology demonstrated. And my understanding of the threads that are in there is not that it will enable them to discover how much money you're carrying, but it was an anti-counterfeiting measure. Maybe there is more to that technology, or maybe the new money will even go beyond that. Who knows?
+[02:31:25] Caller 44:  
+And I just wanted to clarify the callers had mentioned about these ten dollars, twenty dollars bills.
 
-[02:31:40] Caller 45 (Bill):  
-Good morning, Art. It’s Bill in Seattle.
-
-[02:31:41] Art Bell:  
-Hi, Bill.
-
-[02:31:42] Caller 45 (Bill):  
-Where we returned Representative Jim McDermott to Congress with better than a four-to-one margin, almost a four-to-one margin.
-
-[02:31:48] Art Bell:  
-How about that?
-
-[02:31:49] Caller 45 (Bill):  
-So at least we know that there will be some good people in there working for working for America, as opposed to this horrid, horrid thing that seems to be out there, where people are concerned mainly about themselves and to heck with anybody that doesn't have what they have. And let's see. Also, I want to say probably the biggest favor. Now, I say this in all seriousness, tongue not anywhere. The biggest favor that the Republican Party could do President Clinton right now would be to push the agenda of the far, far right. Oh, I know. In Congress,
-
-[02:32:24] Art Bell:  
-I know, and and I absolutely don't want that done. There are lots of things in the middle that we can push, like a capital gains tax cut - reduction, rather - and a middle-class tax cut and maybe the line-item veto, and gee, I could think of a number of things that are considered in the center that we could do that he would probably want to veto that would be bad news for him to veto.
-
-[02:32:53] Caller 45 (Bill):  
-Well, sure. Let me tell you though, I don't think he would veto a capital gains tax cut.
-
-[02:32:58] Art Bell:  
-Well, good.
-
-[02:32:58] Caller 45 (Bill):  
-I don't think that he would. I know, in fact, that he would not veto a line item veto if that came out of the Congress.
-
-[02:33:05] Art Bell:  
-Well, good.
-
-[02:33:05] Caller 45 (Bill):  
-But do you think a Republican Congress would be willing to give a Democratic president a line item veto?
-
-[02:33:11] Art Bell:  
-Why? Yes. I mean, what do we look like, Democrats?
-
-[02:33:14] Caller 45 (Bill):  
-Well, I, I, I don't know. I mean, there are certainly several ideological differences between the two parties.
-
-[02:33:20] Art Bell:  
-Well, I, there sure are, and I think that the the ideological purity of the Republicans is makes it makes the Democrats look silly. I mean, they just thrive on hypocrisy.
-
-[02:33:32] Caller 45 (Bill):  
-Well,
-
-[02:33:32] Art Bell:  
-And and so I think that the Republicans have an opportunity to demonstrate they really mean what they say, unlike the Democrats.
-
-[02:33:38] Caller 45 (Bill):  
-Really, well, it'll be interesting then to see how far they push term limits.
-
-[02:33:42] Art Bell:  
-Now that they're in there, that's right. I I said the same thing not an hour ago.
-
-[02:33:45] Caller 45 (Bill):  
-And and oh, and and something else too. I really do hope, and and all this all this partisan bickering is kind of fun actually, but I really do hope, and in all sincerity, that they can get together and work things out, and and because that's what's best for the country. It's not it's not a question of us versus you. Ha ha ha ha ha.
-
-I think that they're the Republicans are hurting the country if they bring up Whitewater if they try to crucify.
-
-[02:34:08] Art Bell:  
-Oh wait, now wait a minute. Now, well, yes. I mean, if there is nothing to Whitewater and it's just a political crucifixion, you're absolutely correct. But what if there is something to it? I mean, we certainly don't know from the sham of an investigation they they had into Whitewater here recently.
-
-[02:34:23] Caller 45 (Bill):  
-Well, if they can if they can come up with a way that it has affected his presidency and affected the way that he's governed the country,
-
-[02:34:28] Art Bell:  
-Well, no, no, no, no. Wait a minute. Wait a minute. Wait a minute now. If he broke the law, he broke the law.
-
-[02:34:35] Caller 45 (Bill):  
-Okay, but he did not subvert the Constitution. He did not have an abuse of power while in office. And if it can be shown that he did either one of those two things, then I'm in agreement with you. I don't think that they'll be able to. I think though that what they need to do is quit this partisan bickering. Quit the stuff that Newt Gingrich is saying that they're counterculture McGovernicks, which I don't think Bob Dole could have been too happy with him saying.
-
-[02:34:56] Art Bell:  
-One thing to remember, sir.
-
-[02:34:58] Caller 45 (Bill):  
+[02:31:31] Art Bell:  
 Yes.
 
-[02:34:58] Art Bell:  
-If Vince Foster had had a gun, he might be alive today.
+[02:31:32] Caller 44:  
+Huh. Well, I'd heard about this before, but it also was brought up on the Rush Limbaugh show a couple weeks ago, where one of some, either Jack Kemp or Bill Bennett, one of those, showed him these bills and actually cut the bill apart. Ever since nineteen, I think it's nineteen ninety one, they
 
-[02:35:01] Caller 45 (Bill):  
-Well, he did have a gun, sir, and that's why he's dead. He he put it to his own head.
+[02:31:51] Art Bell:  
+well, they've got a metal thread in them.
 
-[02:35:05] Art Bell:  
-Uh huh. Well, we'll maybe we'll find out. Thank you very much for the call. Wildcard line, you're on the air. Hi. Hello there. Going once, going twice, going three times. Wildcard line three, you're on the air. Good morning.
+[02:31:53] Caller 44:  
+Yeah, that's that's what she was, and he claimed on his show that the that Kemp or whatever had told him that they that the to go into the airport that that it could actually tell you how much these threads will actually tell how much money that you have in your pocket.
+
+[02:32:11] Art Bell:  
+How embarrassing!
+
+[02:32:12] Caller 44:  
+Yeah. So anyway, that's all I had.
+
+[02:32:15] Art Bell:  
+All right. Thank you very much for the call. I have never seen a demonstration of this technology that anybody can read how much money you've got in your pocket. Can they read the coins? Maybe by the density of the metal, they can even tell your pocket changer. On the first-time caller line, you're on the air.
+
+[02:32:37] Caller 45 (Rita):  
+Good morning, Art. This is Rita from Kenosha, Wisconsin.
+
+[02:32:40] Art Bell:  
+Hi, Rita.
+
+[02:32:41] Caller 45 (Rita):  
+How are you?
+
+[02:32:42] Art Bell:  
+Just fine.
+
+[02:32:43] Caller 45 (Rita):  
+I am just so delighted. Our gun ban was defeated.
+
+[02:32:46] Art Bell:  
+I know. Went down in flames. Can you tell us what the percentages were?
+
+[02:32:52] Caller 45 (Rita):  
+Let's see. Quite a bit. Overwhelming.
+
+[02:32:56] Art Bell:  
+Overwhelmingly.
+
+[02:32:57] Caller 45 (Rita):  
+Yes.
+
+[02:32:57] Art Bell:  
+Like two to one.
+
+[02:32:58] Caller 45 (Rita):  
+Yes. I'm just so delighted. And I, of course, we were delighted. We also have Neumann, our congressman. And this is, as I said, a Democratic place. And we even got Neumann in.
+
+[02:33:16] Art Bell:  
+No, wait a minute. Wait, wait, wait, wait a minute, Rita.
+
+[02:33:18] Caller 45 (Rita):  
+Yes.
+
+[02:33:19] Art Bell:  
+I live in a Democratic place too. you mean it's a Democrat place,
+
+[02:33:25] Caller 45 (Rita):  
+right?
+
+[02:33:25] Art Bell:  
+Yeah,
+
+[02:33:27] Caller 45 (Rita):  
+but I think that I think they're finally realizing that I think we had a lot of Republicans to start with, but they were in the closet and they never admitted it. But I think it really showed at this election that there are a lot more out here than we think there are.
+
+[02:33:46] Art Bell:  
+Well, I'm sure that's true, Rita, and there are a lot of people who call themselves Democrats who look at the Clinton administration and gun control and that sort of thing and say, " Well, that's I'm a Democrat, but that's not my stuff."
+
+[02:33:59] Caller 45 (Rita):  
+That's right. You hit it.
+
+[02:34:00] Art Bell:  
+Sure.
+
+[02:34:01] Caller 45 (Rita):  
+But as I said, with the money too. Also, I had heard about this long time ago. It is a detector, and I do have a friend that works at the airport. I don't know the technology. I mean, I'm not that bright with it, but it can tell how much money you're carrying out of the country. And gee, that would be really embarrassing because I don't carry very much. I live to mouth to mouth when I travel.
+
+[02:34:25] Art Bell:  
+Yeah, I was thinking the same-
+
+[02:34:26] Caller 45 (Rita):  
+couldn't you just imagine this girl at the airport saying, " You know, how are you going to live out there with such little money?"
+
+[02:34:32] Art Bell:  
+Yeah.
+
+[02:34:33] Caller 45 (Rita):  
+Thank you very much for the show, and I think that you're doing just a marvelous job.
+
+[02:34:39] Art Bell:  
+Thank you, Rita. Take care. I don't really know if that's true, that they can detect how much money you're carrying. Maybe they can, but again, I've never seen that technology demonstrated. And my understanding of the threads that are in there is not that it will enable them to discover how much money you're carrying, but it was an anti-counterfeiting measure. Maybe there is more to that technology, or maybe the new money will even go beyond that. Who knows?
+
+[02:35:10] Art Bell:  
+Wildcard line, you're on the air. Hi. Hello there. Going once, going twice, going three times. Wildcard line three, you're on the air. Good morning.
 
 [02:35:20] Caller 46 (Errol):  
 Hi, Art.
