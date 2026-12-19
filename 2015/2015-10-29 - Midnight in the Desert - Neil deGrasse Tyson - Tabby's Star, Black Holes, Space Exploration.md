@@ -11,7 +11,7 @@ The success or failure of the Syrian peace talks this week-fat chance-is tied to
 
 China has now made the decision to abolish the one-child policy. Now this may have to do with their lack of growth recently. Not lack of growth, the slowing of growth. So I guess if you can have two children, you have more productivity. Question mark. Yep, feed a lot more people certainly. I wonder if they did it because of growth. Okay, so George Bush emerged from the third Republican debate in crisis. Supporters struggling to understand why they should keep giving him money. Trump, of course, said he was one of the winners. And one other item tonight: XDS. We feed XDS. It's a satellite service, and they tell me that there may be a brief interruption at some point in the show, in which case they'll just put up a backup show for about two or three minutes, whatever happens. So if that happens to you, stations blame AT&T. I know I blame them for mostly everything else. One last item: there was a 767 aircraft, another one in as many months that caught on fire on the runway. It was not a pretty sight. Everybody got out, but there were about 15 injured. Some of those were actually pretty serious. So here we go again: engine fires. All right, stay right where you are. Coming up in a moment, Neil deGrasse Tyson will honor the show with his presence, I'm Art Bell, from the middle of the desert, just adjacent to Area 51. You hear that, Neil? This is Midnight in the Desert.
 
-[00:05:26] Ross Mitchell:  
+[00:05:26] Ross Mitchell (recording):  
 Take a walk on the wild side of midnight. From the Kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:06:13] Art Bell:  
@@ -215,7 +215,7 @@ All the other secondary means.
 [00:26:27] Art Bell:  
 Hold on for a sec. We're at a break point. It's the long one. Enjoy it. We'll be back. Doctor Neil deGrasse Tyson is my guest.
 
-[00:27:12] Ross Mitchell:  
+[00:27:12] Ross Mitchell (recording):  
 Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA. Well, you know, to call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:27:26] Art Bell:  
@@ -451,7 +451,7 @@ You couldn't justify it.
 [00:46:51] Art Bell:  
 You're absolutely- This is what I want to talk about when you when we get back. Not only as it relates to the Hadron Collider or the collider that could have been in Texas, but I want to talk about the space program. I am so sad about our space program. We'll be right back. This is Midnight in the Desert.
 
-[00:47:14] Ross Mitchell:  
+[00:47:14] Ross Mitchell (recording):  
 The clock strikes twelve, and Midnight in the Desert is pounding packets your way on the Dark Matter Digital Network. To call the show, please direct your finger digits to dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:47:45] Art Bell:  
@@ -671,7 +671,7 @@ As long as nobody's surviving, all bets are off.
 [01:16:17] Art Bell:  
 All right. Good. Hold it right there. Good long break, seven minutes, and we'll be back. My guest, I am honored to have with me, Dr. Neil deGrasse Tyson. You're listening to Midnight in the Desert.
 
-[01:16:36] Ross Mitchell:  
+[01:16:36] Ross Mitchell (recording):  
 To initiate a dialogue sequence with Art Bell, please coordinate your phalanges and call 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:17:13] Art Bell:  
@@ -791,7 +791,7 @@ You put the nail on the head there because having led is not a guarantee that yo
 [01:36:23] Art Bell:  
 You bet. Hold on, doctor. All right, everybody. Doctor Neil deGrasse Tyson is here, and I'm about to open the phone lines. National number 952-225-5278. Skype, of course. We'll do the little shortened talk in a moment. We'll be right back.
 
-[01:37:09] Ross Mitchell:  
+[01:37:09] Ross Mitchell (recording):  
 To initiate a dialogue sequence with Art Bell, please coordinate your phalanges and call 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:37:20] Art Bell:  
@@ -1081,7 +1081,7 @@ But we're not there yet.
 [02:05:03] Art Bell:  
 All right, Doctor, hold on. We have one last segment. Sit tight. All right, it's the long break, and try to be there if you can when we get back. That was so strange. I could hear him somewhere in time. Right? I'm Art Bell. This is Midnight in the Desert.
 
-[02:05:29] Ross Mitchell:  
+[02:05:29] Ross Mitchell (recording):  
 What's said in the dark stays in the dark. Call Midnight in the Desert at 1-952-CALL-ART. That's 1-952-225-5278.
 
 [02:06:01] Art Bell:  
