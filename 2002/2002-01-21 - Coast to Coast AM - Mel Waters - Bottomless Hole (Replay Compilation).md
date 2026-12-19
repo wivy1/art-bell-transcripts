@@ -1081,7 +1081,7 @@ Oh yes, of course. By the time it's down 4,000 feet in the ground, the temperatu
 [00:36:53] Art Bell:  
 If the a hundred, well, the monofilament and the lead would certainly survive a hundred degrees just fine. You're probably right. That is interesting, Mel. I say that we got to put a person down there, a volunteer,
 
-[00:37:09] Caller 11 (Conrad):  
+[00:37:09] Mel Waters:  
 Not a cat.
 
 [00:37:10] Art Bell:  
@@ -1121,7 +1121,7 @@ Straight down, yeah, nine and a half feet, go straight. Nine and a half feet is 
 Yeah, you can just you know lean right over there and get it going straight down, you know. And as far as anything I can see, you know, visually, you know, with a you know halogens and flashlights,
 
 [00:39:14] Art Bell:  
-The light just what fades away into blackness.
+The light just, what, fades away into blackness?
 
 [00:39:18] Mel Waters:  
 Yeah, you've got nothing after a while, you know. I mean, you can see as far as the beam will go, and that's it.
