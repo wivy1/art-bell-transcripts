@@ -452,7 +452,7 @@ Yeah. But this is my reality.
 All right. Well, and I honor your reality. What am I going to say? I don't know what the rods are. I can't go out on that kind of limb. I don't know that they're spiritual. I don't know that they're healing things. I don't know that they're some sort of. They're not some sort of other-dimensional insect. They're not a terrestrial insect. There's proof of that up there. See, that's another thing about rods. He's got a lot of people say, "Okay, fine. It was an insect. Your camera operating at the speed and aperture setting, and so on and so on. It was an insect." Well, they've got proof up there that it's not an insect. They show an insect, and then a rod, and then an insect, and a bird, and then a rod. In moving video, go take a look for yourself. I'm telling you, this is very, very convincing stuff. On the international line, you're on the air. Hello.
 
 [00:38:03] Caller 4:  
-Yes. Hello. How you doing?
+Yes. Hello. How are you doing?
 
 [00:38:04] Art Bell:  
 I'm okay, sir. Where are you?
@@ -1574,7 +1574,13 @@ Well, it was kind of funny. It was- Jose came up from New Mexico before he had m
 Uh huh.
 
 [01:41:09] James A. Peters:  
-And I wasn't able to attend that night because my daughter had a school function, and Galen Sharp, one of our section directors, bought the tape that Jose had at the time, which was on the Midway UFO sightings. And at the very end of the tape, he had a few clips of rods because it was kind of new, and he kind of stuck it on the end. And so Galen said, "Hey, tell me what you think of this." And so he puts the tape in the VCR. He fast-forwards all the UFO stuff to the very end, and he goes, "What do you think of this?" And of course, you know, my reaction is what a lot of people do at first is you know you think insect or bug or something, but there was still something a little different about it. And it was- well, when Jose moved up, he attended one of our state meetings, and I found out that he not only moved to Colorado, but he moved to the same city that I lived in Lakewood, and was only about ten minutes away. So now it's irresistible. Yeah, I mean, with an opportunity like that, and it made it easy to be able to spend a lot of time and devote to it. So started out sitting down with Jose a couple nights a week on average, and usually for a couple hours at a time. And he was showing me a lot of the original footage that a lot of people, you know, there's just so much footage that it's hard to call it all out.
+And I wasn't able to attend that night because my daughter had a school function, and Galen Sharp, one of our section directors, bought the tape that Jose had at the time, which was on the Midway UFO sightings. And at the very end of the tape, he had a few clips of rods because it was kind of new, and he kind of stuck it on the end. And so Galen said, "Hey, tell me what you think of this." And so he puts the tape in the VCR. He fast-forwards all the UFO stuff to the very end, and he goes, "What do you think of this?" And of course, you know, my reaction is what a lot of people do at first is you know you think insect or bug or something, but there was still something a little different about it. And it was- well, when Jose moved up, he attended one of our state meetings, and I found out that he not only moved to Colorado, but he moved to the same city that I lived in Lakewood, and was only about ten minutes away.
+
+[01:42:00] Art Bell:  
+So now it's irresistible.
+
+[01:42:01] James A. Peters:  
+Yeah, I mean, with an opportunity like that, and it made it easy to be able to spend a lot of time and devote to it. So started out sitting down with Jose a couple nights a week on average, and usually for a couple hours at a time. And he was showing me a lot of the original footage that a lot of people, you know, there's just so much footage that it's hard to call it all out.
 
 [01:42:25] Art Bell:  
 Yeah, in the beginning, the footage was fascinating. It was interesting, but it was not conclusive.
@@ -2309,13 +2315,16 @@ Yeah, I haven't seen that I can think of off the top of my head. We have seen ro
 Yes,
 
 [02:26:45] James A. Peters:  
-But those have been basically of the same size and stature. But you know, you could be exhibiting a playing activity as a youth or training of some way. The mind just goes and goes where you could talk about it, but rods of various sizes are pretty common. We had thought earlier that rods could might have been very big, but there's just physical limitations that kind of bring it down to a certain size.
+But those have been basically of the same size and stature. But you know, you could be exhibiting a playing activity as a youth or training of some way. The mind just goes and goes where you could talk about it, but rods of various sizes are pretty common. We had thought earlier that rods could might have been very big, but there's just physical limitations of that to kind of bring it down to a certain size.
 
 [02:27:09] Art Bell:  
 Well, four feet is pretty big.
 
 [02:27:11] James A. Peters:  
-Four feet is huge. I mean, that's to me that's you're reaching at the very limits of credibility there. You know, when you start talking about something that big, that fast, and moving it, but again, that might be one thing about the cave is that it's such a remote environment. Until just very recently, only the local natives. I mean, it was wasn't discovered until the early 60s by scientists, and so it's left undisturbed. And maybe that's one place where the larger rods are allowed to like you grow big fish in certain areas.
+Four feet is huge. I mean, that's to me that's you're reaching at the very limits of credibility there. You know, when you start talking about something that big, that fast, and moving it, but again, that might be one thing about the cave is that it's such a remote environment. Until just very recently, only the local natives. I mean, it was wasn't discovered until the early 60s by scientists, and so it's left undisturbed. And maybe that's one place where the larger rods are allowed to.
+
+[02:27:39] Art Bell:  
+Like you grow big fish in certain areas.
 
 [02:27:41] Art Bell:  
 All right,

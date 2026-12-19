@@ -52,7 +52,13 @@ Yeah, well, listen to it on the CC. Well, it's mostly good for AM anyway, though
 So well, you can put up an FM antenna and attach it to the back of CCRadio. Take a look.
 
 [00:24:59] Caller 1 (Buddy):  
-Yeah, I do, but I'm sitting here in an apartment, so I don't get very good. Anyway, welcome to the show. Yes, well, I wanted to make a suggestion for a show you might have. I know you were planning to have one a couple of Fridays ago, but it was taken up or something. But before you went on your hiatus, you were suggested that maybe one night you might do a show on movies. Callers in, just calling about movies.
+Yeah, I do, but I'm sitting here in an apartment, so I don't get very good.
+
+[00:25:03] Art Bell:  
+Anyway, welcome to the show.
+
+[00:25:04] Caller 1 (Buddy):  
+Yes, well, I wanted to make a suggestion for a show you might have. I know you were planning to have one a couple of Fridays ago, but it was taken up or something. But before you went on your hiatus, you were suggested that maybe one night you might do a show on movies. Callers in, just calling about movies.
 
 [00:25:22] Art Bell:  
 Oh, yeah, that's a good topic.
@@ -337,7 +343,7 @@ Yeah, well, he was. He had his legs run over by a tank in World War I, and did s
 But I mean, what I mean is, you went all the way to New Zealand on news that he was ill or not?
 
 [00:35:10] Caller 5 (Jason):  
-Yes, we.
+Yes, we did.
 
 [00:35:11] Art Bell:  
 Yes, you did. Okay, I thought so. All right, so you got there and what?
@@ -1208,7 +1214,7 @@ All right.
 Best you can.
 
 [01:53:02] James Oberg:  
-You know, Doctor Nuth is a very kind man there, and he's assigned your letters. You said so yourself. He's the guy that gave the flat earth people to, and he would send polite letters to people and talk to him, and they sent you to him too.
+You know, Doctor Nuth is a very kind man there, and he's assigned your letters. You said so yourself. He's the guy that gave the flat earth people to, and he would send polite letters to people and talk to them, and they sent you to him too.
 
 [01:53:15] David B. Sereda:  
 Joe Nuth confirmed with me that the black and white cameras on the shuttle look into the near ultraviolet spectrum. And I actually found from Department of Defense. I was a defense contractor myself, so I know how to research on defense. The company that makes the sensor that allows the shuttle camera, the black and white camera, to see into the near ultraviolet and the infrared spectrum, as well as the visible. They sometimes retrofit black and white cameras to see infrared. Sometimes into the near ultraviolet, and the sensors allow them not to see into X rays and gamma rays, but are sensitive to X rays and gamma ray energy with special sensors.
@@ -1370,7 +1376,7 @@ What does it have to do with the Brookings report?
 I don't believe personally.
 
 [01:59:34] James Oberg:  
-I never heard the Brookings report.
+I've never heard of the Brookings report.
 
 [01:59:35] David B. Sereda:  
 Well, we won't go there if you haven't heard of it.
@@ -1915,7 +1921,7 @@ There's a lot of bunk out there that needs debunking.
 Well, you're the man.
 
 [02:37:48] Art Bell:  
-But is that what you're actively seeking to do, James? Under any circumstances, or do you actually have an open mind?
+But you're the man. Is that what you're actively seeking to do, James? Under any circumstances, or do you actually have an open mind?
 
 [02:37:57] James Oberg:  
 If you look at the stuff I've written and that international essay contest I won back in '79 on science of ufology, you can see where I say quite clearly that if there's a signal out there to be detected, people need to be a lot more stringent about their judgment of evidence, so that they can create a persuasive case, and that right now the UFO field is drowning in bunk, and couldn't tell a real genuine UFO if it showed up and zapped them.

@@ -947,7 +947,7 @@ Can you do that?
 Let's do it. I want to introduce Arthur Clarke.
 
 [01:43:02] Art Bell:  
-All right, we'll do that.
+All right, all right. We'll do that, then.
 
 [01:43:03] Richard C. Hoagland:  
 Then Buzz Aldrin.
@@ -1502,7 +1502,13 @@ Now, one of the things that we're doing on this show, and it's possible because 
 All right. Well, I just got a message from Jeff in Wichita, Kansas. He said our PAX TV is channel 181 on Dish Network. I've got that. No sweat. I'll be seeing it.
 
 [02:30:08] Richard C. Hoagland:  
-Now here is my surprise. They flew Ron Nicks from out from Las Vegas yesterday to Albuquerque to be here at Enterprise to do the show from here. Ron was taping most of the morning, and I did the rest of the day and into the evening. Ron and Gene have not talked to each other for what, maybe a couple of three years. When you came to Pasadena for that meeting, we all had. Yeah, yes, so. And Ron has written a very important paper on the internet, posted at Enterprise, absolutely refuting the NASA claim that these glass tunnels are just sand dunes. So what I'd like to do is to bring him on and let him say a few words of greeting.
+Now here is my surprise. They flew Ron Nicks from out from Las Vegas yesterday to Albuquerque to be here at Enterprise to do the show from here. Ron was taping most of the morning, and I did the rest of the day and into the evening. Ron and Gene have not talked to each other for what, maybe a couple of three years. When you came to Pasadena for that meeting we all had?
+
+[02:30:32] Eugene Mallove:  
+Yeah, I guess so.
+
+[02:30:33] Richard C. Hoagland:  
+And Ron has written a very important paper on the internet, posted at Enterprise, absolutely refuting the NASA claim that these glass tunnels are just sand dunes. So what I'd like to do is to bring him on and let him say a few words of greeting.
 
 [02:30:49] Art Bell:  
 By all means.

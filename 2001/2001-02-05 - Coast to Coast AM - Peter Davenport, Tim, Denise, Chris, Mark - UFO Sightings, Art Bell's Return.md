@@ -371,10 +371,10 @@ He was in 83 or 84. He was 19 years of age in 1936, and a remarkable guy. Worked
 Yes,
 
 [00:57:00] Peter Davenport:  
-And that's what they saw. Of course, we'd like to talk to Mr. Peterson if there's anybody out there who had a father or an uncle or grandfather up in Eklutna, Alaska, back in 1936, whose name is Peterson.
+And that's what they saw. Of course, we'd like to talk to Mr. Peterson if there's anybody out there who had a father or an uncle or grandfather up in Eklutna, Alaska, back in 1936, whose name is Peterson. There may well be.
 
 [00:57:14] Art Bell:  
-There may well be. Of course, we're heard there, and so you know, maybe. That, you know, somebody that age would have totally no reason to concoct a story. My information says that right now, Peter, there is a UFO sighting every three seconds somewhere in the world.
+Of course, we're heard there, and so you know, maybe. That, you know, somebody that age would have totally no reason to concoct a story. My information says that right now, Peter, there is a UFO sighting every three seconds somewhere in the world.
 
 [00:57:36] Peter Davenport:  
 Yeah, I'm not surprised by that. My position is based on six and a half years of collecting data, almost every day of the week. We must have UFOs in American airspace virtually every day of the week, and we'll be talking about what the government is doing with regard to this issue and what they, in my opinion, ought to be doing later in the program. But that's the type of report that we are getting almost routinely now. One of the interesting things in this audio clip is that he turned to his friend Peterson and says, "Oh, we better protect ourselves because it's going to crash." He didn't say, "Oh, we ought to protect ourselves because it's going to scoop us up or abduct us." Any of the modern terminology of ufology, because in 1936, virtually nobody, I presume, was talking about UFOs; that not even the term had been invented.
@@ -389,7 +389,7 @@ I bet they did too, Art.
 So, you know that's been going on for a long time. But I think all of this is completely, absolutely, undeniable, and that's just sort of an older case. I mean, somebody diving in a snowbank, and as you point out, you know, that's what you would think then that something was going to crash and hurt you, and you'd protect yourself from it. You wouldn't think in today's modern society with all the information flow we have. This show, notwithstanding, yeah, you'd think I'm going to be abducted or it's from somewhere else. Well, that's just as like likely. But back then, that's what you'd say.
 
 [00:59:08] Peter Davenport:  
-Yeah, exactly. And he said the lights were blue or green; they weren't yellow. Of course, most vehicles had a six-volt electrical system back then, so the headlights weren't very bright. They were more yellow than white, I presume. And this was an extraordinarily bizarre thing. He said it looked like a flat iron from the back end, very similar to the case that you and I talked about, covered, did a program on last January with Officer Ed Barton and Craig Stevens, Western Illinois. Remarkable case, but this is an interesting one, and I am terribly grateful to Mr. Berg for having come forward with that story.
+Yeah, exactly. And he said the lights were blue or green; they weren't yellow. Of course, most vehicles had a six-volt electrical system back then, so the headlights weren't very bright. They were more yellow than white, I presume. And this was an extraordinarily bizarre thing. He said it looked like a flat iron from the back end, very similar to the case that you and I talked about, covered, did a program on last January with Officer Ed Barton and Craig Stevens in Western Illinois. A remarkable case, but this is an interesting one, and I am terribly grateful to Mr. Berg for having come forward with that story.
 
 [00:59:46] Art Bell:  
 You know what? You're right. Those descriptions are very similar, aren't they?
@@ -746,10 +746,10 @@ From the High Desert, that's me. Good morning, everybody. Of course, Peter Daven
 There is absolutely no question in my mind. I know exactly what I saw. It's the only way that I could honestly describe it is having knowledge. I mean, people believe in things. I know what I saw. I don't know what it was, but I know it wasn't from here. It's you know nothing I've ever seen before.
 
 [01:26:58] Denise:  
-Correct. And the thing is that unless you've seen something like this, I didn't ask to see this thing. It sort of just popped into my vision, and the first thing I said was, "What the bleep is that?" to myself because I tend to talk to myself when you're delivering pizzas. You tend to do that, but it's it was it couldn't have been anything else. It was hovering over 75, and that is the thing. And it moved like nothing I had ever seen. And the thing was that I thought maybe I was going nuts until I met Tim, and he says, "And it's still here," and then I got scared. I mean, that was scary because
+Correct. And the thing is that unless you've seen something like this, I didn't ask to see this thing. It sort of just popped into my vision, and the first thing I said was, "What the bleep is that?" to myself because I tend to talk to myself when you're delivering pizzas. You tend to do that, but it's it was it couldn't have been anything else. It was hovering over 75, and that is the thing. And it moved like nothing I had ever seen. And the thing was that I thought maybe I was going nuts until I met Tim, and he says, "And it's still here," and then I got scared.
 
 [01:27:45] Art Bell:  
-That, and of course, your pizzas were getting cold.
+I mean, that was scary because that, and of course, your pizzas were getting cold.
 
 [01:27:47] Denise:  
 Oh well, that's my half, a third of my livelihood.
@@ -1282,7 +1282,7 @@ Yeah, because Rob and his dad were back at camp, and right there near camp, I gu
 Oh, yeah!
 
 [02:12:47] Mark:  
-Not long after we called, couple hours after we called and talked to them.
+Not long after we called, a couple of hours after we called and talked to them.
 
 [02:12:51] Peter Davenport:  
 Okay, so it wasn't even that long. The Air Force about two hours. And how did they know to get to your exact camp?
@@ -1629,7 +1629,7 @@ Yeah, let me go to Sydney, Australia. Do we have two minutes?
 Sure.
 
 [02:41:31] Peter Davenport:  
-Let me share with our audience tonight the first really serious, really intriguing report that we got in the year 2001. Comes from about 50 miles north of Sydney, Australia. A physicist down there saw a satellite stop and rendezvous with another one. Let me just go to it. Here we are. This is Brisbane on the second of January, year 2001. Here we are.
+Let me share with our audience tonight the first really serious, really intriguing report that we got in the year 2001. It comes from about 50 miles north of Sydney, Australia. A physicist down there saw a satellite stop and rendezvous with another one. Let me just go to it. Here we are. This is Brisbane on the second of January, year 2001. Here we are.
 
 [02:41:55] Australian physicist (recording):  
 January the second at about 21:20. Perfectly clear conditions, full night sky. This is about 50 miles north of Sydney. Well, now I'm quite familiar with sky watching and so on, and I saw what I first thought was a simply a satellite. You know, you often see satellites moving overhead, or perhaps a space station.

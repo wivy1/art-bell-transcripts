@@ -130,7 +130,7 @@ Yeah, well, if you use Whitley's World or `strieber.com`, you still get oh, you
 Get redirected.
 
 [00:18:45] Whitley Strieber:  
-You get redirects, but it's basically it's called `unknowncountry.com`, and it is very much of a news-oriented website, and really I think it's great. I'm very happy with it. The webmaster, Louis Steiner, correct that has done a great job.
+You get redirects, but it's basically it's called `unknowncountry.com`, and it is very much of a news-oriented website, and it's really, I think it's great. I'm very happy with it. The webmaster, Louis Steiner, correct that has done a great job.
 
 [00:19:02] Art Bell:  
 Good. So, when do you think any testing results will be available on this wonderful little discovery?
@@ -139,7 +139,7 @@ Good. So, when do you think any testing results will be available on this wonder
 Relatively soon, within a few weeks, and I will call you, let you know. We can talk about it when they come out.
 
 [00:19:17] Art Bell:  
-You know what? You're not the only one to have suggested this vegetative light thing to me. I've heard it, and I can't put my finger where. I mean, you just told me about it hours ago, and I kind of freaked out a bit, but I've heard it before, and so I think there's something to it. And just one more little thing to worry about, I suppose, vegetables. All right, stay right where you are, Whitley, and we'll be right back to you. We'll talk about the key and a whole lot more than New York UFO. I think Whitley can tell me a little bit about it. I saw this thing. There's a link to it right now up on my website under the tonight's guest thing, where you see Whitley's name. Look there, and you'll see a link to this site where I hope you can see this New York UFO. It comes out from behind a building. It is it's a most remarkable shot, one of the most remarkable pieces of footage that I've ever seen in my whole life, and then it takes off like a bat out of hell. How this could have been missed in New York, I have no idea. From the high desert, I'm Art Bell. This is Coast to Coast AM.
+You know what? You're not the only one to have suggested this vegetative light thing to me. I've heard it, and I can't put my finger where. I mean, you just told me about it hours ago, and I kind of freaked out a little bit, but I've heard it before, and so I think there's something to it. And just one more little thing to worry about, I suppose, vegetables. All right, stay right where you are, Whitley, and we'll be right back to you. We'll talk about the key and a whole lot more than New York UFO. I think Whitley can tell me a little bit about it. I saw this thing. There's a link to it right now up on my website under the tonight's guest thing, where you see Whitley's name. Look there, and you'll see a link to this site where I hope you can see this New York UFO. It comes out from behind a building. It is it's a most remarkable shot, one of the most remarkable pieces of footage that I've ever seen in my whole life, and then it takes off like a bat out of hell. How this could have been missed in New York, I have no idea. From the high desert, I'm Art Bell. This is Coast to Coast AM.
 
 [00:20:30] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye on the wildcard line at 1-775-727-1295. That's 1-775-727-1295. This is Coast to Coast AM, with Art Bell on the Premiere Radio Network.
@@ -781,7 +781,7 @@ Good morning, brothers.
 Good morning.
 
 [01:34:12] Caller 3:  
-Morning, Whitley. I've got a question. Have you ever had different experiences? I mean, I know the story with the gentleman is fascinating, but have you ever had things speak to you? Um, well I guess what I'm trying to say is like listen to the songs or watch the movies or just go into that day to day life where things just jump out at you. Like, pay attention to me, listen to me. Is that happen to either of you guys?
+Morning, Whitley. I've got a question. Have you ever had different experiences? I mean, I know the story with the gentleman is fascinating, but have you ever had things speak to you? Um, well I guess what I'm trying to say is like listen to the songs or watch the movies or just go into that day to day life where things just jump out at you. Like, pay attention to me, listen to me. Has that happened to either of you guys?
 
 [01:34:44] Whitley Strieber:  
 I mean, sort of a song that seems to have enormous meaning.
@@ -880,7 +880,7 @@ But not true of all angels, as they say, right?
 Not true at all. And also, the way we would see angels, because if angel an angel was pure and good, the angel's very presence would make you see yourself as you really were, and that might be real hard. It might not be all that much fun to be around an angel. It might take a lot of surrender. It might be hard.
 
 [01:42:40] Art Bell:  
-Yeah, gonna on us. For example, me. Gabe is my guy. I'm kind of partial to Gabe, but many of you know that. I'm Art Bell. From the high desert, this is Coast to Coast AM. Yo Gabe!
+Yeah, it might be. And some of the angels might be hard on us. For example, me. Gabe is my guy. I'm kind of partial to Gabe, but many of you know that. I'm Art Bell. From the high desert, this is Coast to Coast AM. Yo Gabe!
 
 [01:44:07] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. Wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
@@ -1039,7 +1039,7 @@ It's just that he sort of demythologizes it and brings it into a kind of a natur
 First-time caller line, you have reached the air with Whitley Strieber and Art Bell.
 
 [01:58:54] Caller 9:  
-Well, this is an utter pleasure, Art. I'm sure I'm glad to get to talk to you.
+Well, this is an utter pleasure, Art. I sure am glad to get to talk to you.
 
 [01:58:58] Art Bell:  
 You're on a cell phone calling from where?
@@ -1093,7 +1093,7 @@ The reason anyone should read this, no matter what their… what direction they'
 All right, what's coming up Sunday on Dreamland?
 
 [02:02:44] Whitley Strieber:  
-Sunday on Dreamland, two things. Russell Targ, one of the oh, he's great. Oh, fabulous! One of the founders, one of the originators of remote viewing. And then later we're going to have a guy who's made a recording of a voice that is so strange, it's been extensively analyzed, there's no hoax. He doesn't know whether it was a Bigfoot or what it was, but we're going to listen to that, he's going to tell us all he knows about it, and it's an incredible story, so it's going to be a lot of fun.
+Sunday on Dreamland, two things. Russell Targ, one of the oh, he's great. Oh, fabulous! One of the founders, one of the originators of remote viewing. And then later we're going to have a guy who made a recording of a voice that is so strange, it's been extensively analyzed, there's no hoax. He doesn't know whether it was a Bigfoot or what it was, but we're going to listen to that, he's going to tell us all he knows about it, and it's an incredible story, so it's going to be a lot of fun.
 
 [02:03:23] Art Bell:  
 Alright, listen, thanks for being here, brother.
