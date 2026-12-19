@@ -1496,7 +1496,7 @@ Yes, you do.
 So for as long as we've been doing video and television, there have been rods?
 
 [01:37:48] Jose Escamilla:  
-I've seen, yeah. You know, recent you know films that have come out have rods in them. We've got one flying right over Mel Gibson, for example. And this was shot back in, guess what, was it '95, '96 when he was in Scotland doing Braveheart. There's a rod that flies right over him. So, you know, and there's other movies too that.
+I've seen, yeah. You know, recent you know films that have come out have rods in them. We've got one flying right over Mel Gibson, for example. And this was shot back in, guess what, was it '95, '96 when he was in Scotland doing Braveheart. There's a rod that flies right over him. So, you know, and there's other movies too that other people...
 
 [01:38:07] Art Bell:  
 But still, that's fairly recent, though contemporary. Yeah. I mean, could you go back to the thirties or the forties and look at some motion pictures or whatever, and find rods. Then I'm trying to determine are they relatively new or have they always been here?

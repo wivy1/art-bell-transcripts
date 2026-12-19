@@ -1652,7 +1652,7 @@ Not at the very instant. They actually put people who were dying up there.
 You know, is that referenced on your website? I would love to read that.
 
 [01:59:09] Art Bell:  
-It will be. I'll get it up there for you. I've had it up there. Oh, I don't know, a couple of years ago. I couldn't believe it. But I
+It will be. I'll get it up there for you. I've had it up there. Oh, I don't know, a couple of years ago. Oh, gosh. I couldn't believe it, but I did.
 
 [01:59:16] Melvin Morse:  
 Because I've heard of that, but I've never actually seen the study or known that that was a real study.
@@ -1700,7 +1700,13 @@ I agree. The caller pointed out the study, and I just had to say it. In fact, wa
 Well, I'm gonna read it.
 
 [02:00:44] Art Bell:  
-I'll get Keith. Will find it. It's buried somewhere in the archives. Yeah, east of the Rockies. You're on the air with Dr. Melvin Morse. Hi. Hello. Going once.
+I'll get Keith. Will find it. It's buried somewhere in the archives.
+
+[02:00:47] Melvin Morse:  
+Thank you.
+
+[02:00:48] Art Bell:  
+Yeah, east of the Rockies. You're on the air with Dr. Melvin Morse. Hi. Hello. Going once.
 
 [02:00:54] Caller 3 (Shane):  
 Hello.

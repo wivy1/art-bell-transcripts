@@ -2534,7 +2534,7 @@ Yeah,
 And I think it's a very I'm fascinated.
 
 [03:16:06] Caller 10 (Ed):  
-You know, you mentioned also heaven and hell, and I was thinking, hell might be, and it kind of relates to karma. Hell might be having to observe myself.
+You know, you mentioned also heaven and hell, and I was thinking, hell might be, and it kind of relates to karma. Hell might be having to observe myself. It might be a dominant part.
 
 [03:16:19] Art Bell:  
 It might. It might be actually somebody sent. Thank you, a message, a Fast Blast message about hell and said, you know, if there was open communications with our Sprint 25 cents a minute or whatever to the other side. Who would want to hear about all the negatives of hell?

@@ -84,7 +84,7 @@ Yeah.
 And you fit in that category. You're definitely really outgoing. And you were telling me though that there were there was a contestant in that final bit of time with you that was even more outgoing.
 
 [00:10:04] Brittany Petros:  
-Yeah, I was actually really tame. I mean, those of us that were picked to go in the house, we were not the most exciting people of the. They narrowed it down to 64 to go to LA for those final auditions. I mean, and there was one girl who was flashing people, and she didn't have underwear on. And there was-
+Yeah, I was actually really tame. I mean, those of us that were picked to go in the house, we were not the most exciting people of the. They narrowed it down to 64 to go to LA for those final auditions. I mean, and there was one girl who was flashing people, and she didn't have underwear on. And there was people who were...
 
 [00:10:22] Art Bell:  
 She was flashing people without underwear.
@@ -606,7 +606,7 @@ Oh my God!
 I have toxins.
 
 [00:36:01] Brittany Petros:  
-You don't have to not have that good of a memory.
+You don't have to not have that good of a memory. Embarrassing me.
 
 [00:36:04] Art Bell:  
 I have a really good memory.
