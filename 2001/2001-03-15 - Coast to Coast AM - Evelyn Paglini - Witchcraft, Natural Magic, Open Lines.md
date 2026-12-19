@@ -2471,7 +2471,13 @@ Because I know. I mean, literally, the cat. But you know, you wake up in the mor
 Well, yeah, but they do that, so it doesn't. The answer is it's not true. Your next question.
 
 [02:54:45] Caller 24:  
-Okay, my next question is, you have. I understand the repertoire. It's Wiccan and whatever. I've done candle magic and done other things. I understand there is something to that, and I understand that as well. But my question is, what about the people that like Sylvia Browne that's out there that are that? Of course, just like you, you're legit. What about her? Do you have any comment on, like, if you were going to try to perform, you know, magic on her or do whatever? I mean, is this somebody? You know, do you know who Sylvia Browne is? Yes, you respect her?
+Okay, my next question is, you have. I understand the repertoire. It's Wiccan and whatever. I've done candle magic and done other things. I understand there is something to that, and I understand that as well. But my question is, what about the people that like Sylvia Browne that's out there that are that? Of course, just like you, you're legit. What about her? Do you have any comment on, like, if you were going to try to perform, you know, magic on her or do whatever? I mean, is this somebody? You know, do you know who Sylvia Browne is?
+
+[02:55:19] Evelyn Paglini:  
+Yes.
+
+[02:55:20] Caller 24:  
+You respect her?
 
 [02:55:21] Evelyn Paglini:  
 Yes, I do.
