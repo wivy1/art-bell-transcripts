@@ -803,7 +803,13 @@ It's always persona surface issues, psychiatry. That's why I left mainstream psy
 Oh, you were in it.
 
 [01:22:16] Katia Romanoff:  
-Yeah, so I was studying mainstream psychology, and then I got into Jungian dream analysis. Which you know, Carl Jung was a very spiritual individual, and he pulled away from the Freudian sex, sex. All dreams are repressed sex. All religion is repressed sex. All sex is repressed religion. And he pulled away from that, and it's a.
+Yeah, so I was studying mainstream psychology, and then I got into Jungian dream analysis. Which you know, Carl Jung was a very spiritual individual, and he pulled away from the Freudian sex, sex. All dreams are repressed sex.
+
+[01:22:31] Art Bell:  
+Well, we haven't talked about that.
+
+[01:22:32] Katia Romanoff:  
+All religion is repressed sex. All sex is repressed religion. And he pulled away from that, and it's a.
 
 [01:22:41] Art Bell:  
 Doesn't it depend on your age? Now, that description of sex and everything relating to sex probably applied to me, 18 through 25 years of age, maybe 30. I could see that possibly being true. I spent a lot of my day thinking about sex, more than I probably should admit. But then, as I got older, I began to think of other things as well.

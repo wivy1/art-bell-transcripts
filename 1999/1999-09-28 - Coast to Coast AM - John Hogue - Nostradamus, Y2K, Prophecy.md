@@ -1108,7 +1108,7 @@ Now you say now, no, no, no, no. It's horrible. But if you needed the liver and 
 You know, it is. As I was trying to say, there are things that horrify me today and horrify you, and other people in prophecy are often the things that people in the future bless. As I was saying about Nostradamus, he called the over the advent of peasants taking over the world and deposing kings. The people at his time were horrified about that, including him. But we call it democracy.
 
 [01:42:00] Art Bell:  
-Not true.
+That's true.
 
 [01:42:01] John Hogue:  
 We see the blessing of it. As me, as a 20th century man with my 20th century conditioning, I have to own up that I have a hard time with that. But in my 30 years of studying prophecy, I've constantly had to encounter my limitations in seeing things that will come that are so alien to my understandings, to my sense of morality. It happened in the past to prophets. It's happening to prophet interpreters today. It's imagine. I mean, we could look at many a number of themes that would be horrifying to us in the distant future, that people might bless, like the end of sexuality, the yeah, something like that, the end of love, the end of many things. In fact, the end of 1000 for 2000. I have a section called the hard to swallow future, where we just list a lot of collective themes.
@@ -1693,7 +1693,7 @@ I understand that.
 Not perhaps as serious sounding as you, but some of them quite serious. So, how are we to know?
 
 [02:30:07] Caller 10:  
-Unless and until you come and visit me, and I show you reams, literally reams of information, and ancient bricks from Atlantis, because Atlantis is buried here in Atoka, Oklahoma, and other signs that I have here and research that I've done, and explain my birth, my six fingers,
+Unless and until you come and visit me, and I show you reams, literally reams of information, and ancient bricks from Atlantis, because Atlantis is buried here in Atoka, Oklahoma, and other signs that I have here and research that I've done, and explain my birth, my six fingers, and so on and so forth.
 
 [02:30:34] Art Bell:  
 You have six fingers?

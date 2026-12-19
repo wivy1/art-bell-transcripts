@@ -1065,7 +1065,7 @@ Well, that that means the whole solar system is essentially arrayed against us, 
 But their case here was that the gravity, or the effect from one planetary body to the next, is so infinitesimal that even with this alignment occurring, there's no scientific basis for predicting anything dire.
 
 [01:46:30] Richard Kieninger:  
-Well, remember a book called The Jupiter Effect?
+Well, do you remember a book called The Jupiter Effect?
 
 [01:46:33] Art Bell:  
 Actually, I do. Now that you mention it, what was that?

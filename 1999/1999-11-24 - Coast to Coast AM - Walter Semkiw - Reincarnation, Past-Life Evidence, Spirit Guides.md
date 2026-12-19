@@ -932,10 +932,10 @@ That she had found. I said, "Please get me a picture of this guy."
 So, in other words, you're really talking about soulmates here.
 
 [01:22:56] Walter Semkiw:  
-Well, it's karmic bonds. You know, we, you know, I don't think you have one single soulmate. People who feel like soulmates are simply people that you have strong karmic ties to that you've had many lifetimes before with. But what I was trying to say is, the the new husband in this lifetime looks just like the first husband in the last lifetime?
+Well, it's karmic bonds. You know, we, you know, I don't think you have one single soulmate. People who feel like soulmates are simply people that you have strong karmic ties to that you've had many lifetimes before with. But what I was trying to say is, the the new husband in this lifetime looks just like the first husband in the last lifetime.
 
 [01:23:20] Art Bell:  
-Don't you?
+Got you.
 
 [01:23:21] Walter Semkiw:  
 And so it's like all these interconnections that you know it's too much to be coincidence.
@@ -1989,7 +1989,7 @@ Maybe you had a cat before.
 I may well have been a cat.
 
 [02:39:47] Caller 13 (Robert):  
-See, you know, I canceled out the guy who was on the doctor. I can't remember his name, but he had birds. Maybe he was a bird. That's
+You like cats a lot? The guy who was on, the doctor, I can't remember his name, but he had birds. Maybe he was a bird. That's
 
 [02:39:54] Art Bell:  
 Doctor Semkiw. All right. Yeah. Thank you very much.
@@ -2273,7 +2273,7 @@ But I have a question for you.
 Sure,
 
 [02:50:37] Caller 19 (Dave):  
-Come on with me. Actually, first of all, I think we need a TG two to wise up and turn the radios off when they call you. That's just common sense. Getting kind of old after a while. You think TG would know by now? Listen to your show.
+A couple of them, actually. First of all, I think we need a TG two to wise up and turn the radios off when they call you. That's just common sense. Getting kind of old after a while. You think TG would know by now? Listen to your show.
 
 [02:50:46] Art Bell:  
 No, I never learned. I mean, it's a common thing. I I get down on people for it because it makes them sound confused. So I try to impress on them why it's important to have the radio down. But after all, you don't know that I'm going to answer the phone. I don't screen calls, so boom, you're just on the air and you're shocked, and so it doesn't occur to you. It's a human thing.

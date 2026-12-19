@@ -745,10 +745,10 @@ How did I find that out exactly?
 Oh man!
 
 [01:19:19] Caller 11:  
-Yeah, basically, it really shook me up pretty much last year, and I was hoping to talk to the minister that was regularly there, and he wasn't there, and
+Yeah, basically, it really shook me up pretty much last year, and I was hoping to talk to the minister that was regularly there, and he wasn't there, and—
 
 [01:19:30] Art Bell:  
-So there was because I was about to ask you to get hold of this minister and have him call me.
+Oh, too bad, because I was about to ask you to get hold of this minister and have him call me.
 
 [01:19:34] Caller 11:  
 I can do that.
@@ -901,7 +901,7 @@ And now that when every big solar cycle heats the core, now we are in a process.
 Oh, I don't disagree with you at all. I think that you're exactly right. That the sun is a gigantic part of the process.
 
 [01:24:53] Caller 12:  
-Right, absolutely. But it does not. The heat that we feel does not drive the weather systems. The same thing drives the weather. When the when a flare hits the upper atmosphere, it ionizes it, heats it, sets up a thermal climb. Thermal climb stabilizes the atmosphere. That's what causes your ozone holes. As the atmosphere in the higher atmosphere stabilizes, then your heavier atoms, such as oxygen, begin to precipitate out. The longer the cycle goes on, the more oxygen depletes out, and the lighter gases replace it. As the longer this goes on, the denser or the higher the atmosphere expands out into space, that makes your pressure gradients greater. Your high pressures can build higher into the atmosphere, sets up your trade winds.
+Right, absolutely. But it does not. The heat that we feel does not drive the weather systems. The same thing drives the weather. When the when a flare hits the upper atmosphere, it ionizes it, heats it, sets up a thermocline. Thermocline stabilizes the atmosphere. That's what causes your ozone holes. As the atmosphere in the higher atmosphere stabilizes, then your heavier atoms, such as oxygen, begin to precipitate out. The longer the cycle goes on, the more oxygen depletes out, and the lighter gases replace it. As the longer this goes on, the denser or the higher the atmosphere expands out into space, that makes your pressure gradients greater. Your high pressures can build higher into the atmosphere, sets up your trade winds.
 
 [01:25:40] Art Bell:  
 All right. All right. Here's one for you then. Sure. Answer this. If what you say is true, then why, in previous solar maxima have we not had the same obvious climate change we're having now?
@@ -1428,7 +1428,7 @@ Yes, you do.
 He's really one-
 
 [01:52:24] Caller 17 (Lynn):  
-Who went to see him here in Deadwood at Red Rocks.
+I'm the one who went to see him here in Denver up at Red Rocks.
 
 [01:52:28] Art Bell:  
 Oh yes, I
