@@ -1391,10 +1391,10 @@ It and I think the thing that makes a difference is
 Now I experience it for the most part briefly. Yeah, Neil, when you take me through it, and you take everybody through it, it really works. I really feel it, but it doesn't last for me. It's like a little tickle does you, and then unless you do it, you can repeatedly do it. But it's not a lasting. It's not like the switch stays forward for 24 hours.
 
 [01:22:43] Neil Slade:  
-Yes, absolutely. It's you know there's a big wide variance in the responses that people come that I've come to observe. Some people they're sort of like on the cusp of a big change, and if you just tell them where to focus their concentration, it's like the straw that breaks the camel. That's right.
+Yes, absolutely. It's you know there's a big wide variance in the responses that people come that I've come to observe. Some people they're sort of like on the cusp of a big change, and if you just tell them where to focus their concentration, it's like the straw that breaks the camel.
 
 [01:23:01] Art Bell:  
-Yes.
+That's right. Yes.
 
 [01:23:02] Neil Slade:  
 Other people, well, you know, they're in a different place. They may either be very comfortable where they're at, so relatively speaking, there's not that big of a change to make between being, say, as this girl was, very upset, right, and finding that place, just the relief of that may have made a huge difference to her emotional state. Whereas, you know, if you're comfortable and things are going pretty good, and you click, you know, the changes are going to be more subtle and they're going to be accumulative. So you can't expect a very wide variation. Another thing also, when you start to deal with brain self control, is that there's many subconscious and unconscious elements at work. And I, for example, when I first started working at the Brain Lab, it took me a long period of time to discover and remove the unconscious blockages, the traumat, the repressed traumatic memories that were blocking this energy from going forward. This one young girl, for example, may have had very few blockages on an unconscious level, and so for her, when she focused the energy on the specific points of the brain, she was able to just kind of fully flow into it.
@@ -2258,7 +2258,7 @@ Oh, but you know, Neil,
 Not to the degree.
 
 [02:37:10] Art Bell:  
-You know, I have seen animals mesmerized by music in the way. I mean, after all, we are to some degree mesmerized ourselves by
+You know, I have seen animals mesmerized by music in the way. I mean, after all, we are to some degree mesmerized ourselves by...
 
 [02:37:22] Neil Slade:  
 Turning on their little frontal lobes.
