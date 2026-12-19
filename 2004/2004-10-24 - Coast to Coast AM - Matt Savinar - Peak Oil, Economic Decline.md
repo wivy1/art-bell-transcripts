@@ -494,7 +494,7 @@ Are you a witch?
 Oh gosh, no.
 
 [00:42:01] Art Bell:  
-No, no. No, I know any.
+No, no. Do you know any?
 
 [00:42:05] Caller 8 (Jennifer):  
 No. No. I could say you know what a teacher I used to teach with might have been one because if she was no.
@@ -512,7 +512,19 @@ Well, anyway, it's a sad state of affairs when in a wonderful country like ours 
 I know. It's just it's terrible. It takes away from the fun of everything. I mean, they sell all sorts of Halloween costumes at stores and I mean I guys dress up as women. Are women going to get upset because you know some college guy dressed up as an ugly girl? I mean.
 
 [00:42:41] Art Bell:  
-I bet that's next. Probably. Everything else certainly is. All right. Well, listen. Thank you very, very much for the call. Thank you. I'm sorry. The town you grew up in is doing what it's doing.
+I bet that's next.
+
+[00:42:43] Caller 8 (Jennifer):  
+Probably.
+
+[00:42:44] Art Bell:  
+Everything else certainly is. All right. Well, listen. Thank you very, very much for the call.
+
+[00:42:48] Caller 8 (Jennifer):  
+Thank you.
+
+[00:42:49] Art Bell:  
+I'm sorry. The town you grew up in is doing what it's doing.
 
 [00:42:52] Caller 8 (Jennifer):  
 Well, and you know it's a really nice town. It really is.

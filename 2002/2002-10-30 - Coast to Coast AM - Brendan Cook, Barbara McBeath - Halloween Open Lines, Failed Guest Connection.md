@@ -23,67 +23,67 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 [00:20:15] Art Bell:  
 Well, you may have noticed a sort of a stutter start there, and I'm going to tell you what's going on. And I am not a happy camper about this. But I had all of my lines lit with people ready to go on the air with a comment about one thing or another, you know. And once again, all my phones cut off. They all just went like that suddenly. And this is something that occurred back when I was having phone lines dump on me all the time. It broke up one of my shows, and it might be doing it again. So I'm going to try and line all this up. Anyway, we're about to take phone calls. I think, I think, if whatever it is in the electronic world out there will allow me to do it. So, with that in mind, as I continue to shuffle some equipment around here, we'll be right back on the phones. Maybe.
 
-[00:21:21] Caller 1:  
+[00:21:21] Caller 1 (Teresa) (recording):  
 A customer came in. I work strictly nights at a gas station, and you get me through my night shifts. I said, thank God for you. Thank you for your station. And I was mentioning to him about an episode I had here in the station. He said to me, "Call Art Bell." I said, "To be honest with you, I said, 'Who the hell's Art Bell?'"
 
-[00:21:36] Art Bell:  
+[00:21:36] Art Bell (recording):  
 I am.
 
-[00:21:37] Caller 1:  
+[00:21:37] Caller 1 (Teresa) (recording):  
 And he said, "An awesome guy on the radio. You've got to hear him." I turned you on once, and I've been addicted ever since.
 
-[00:21:43] Art Bell:  
+[00:21:43] Art Bell (recording):  
 Let's hear the episode.
 
-[00:21:45] Caller 1:  
+[00:21:45] Caller 1 (Teresa) (recording):  
 Okay. What happened to me was a fellow came into the gas station. He couldn't pump his gas. I had to instruct him, make a long story short, go out and show him how to do it.
 
-[00:21:54] Art Bell:  
+[00:21:54] Art Bell (recording):  
 You had to show him how to pump gas.
 
-[00:21:55] Caller 1:  
+[00:21:55] Caller 1 (Teresa) (recording):  
 Pardon me.
 
-[00:21:56] Art Bell:  
+[00:21:56] Art Bell (recording):  
 How old was this somebody?
 
-[00:21:58] Caller 1:  
+[00:21:58] Caller 1 (Teresa) (recording):  
 This gentleman was about - what he looked like, he was about forty years of age.
 
-[00:22:02] Art Bell:  
+[00:22:02] Art Bell (recording):  
 Forty years of age, and you had to go show him how to pump gas.
 
-[00:22:04] Caller 1:  
+[00:22:04] Caller 1 (Teresa) (recording):  
 I had to show him how to do it. Obviously, first I went on the intercom, told him how to do it: lift the red lever, push the button, blah blah blah. He did not know how to do it. I had to go out. I was getting frustrated. It's like, haven't you ever pumped gas before? He said, "No, no big deal." So he pumped his gas. Came into the gas station. He took out, and you got to understand something here. I've got this all on tape. Okay.
 
-[00:22:25] Art Bell:  
+[00:22:25] Art Bell (recording):  
 Okay. Proceed.
 
-[00:22:26] Caller 1:  
+[00:22:26] Caller 1 (Teresa) (recording):  
 Pardon me.
 
-[00:22:27] Art Bell:  
+[00:22:27] Art Bell (recording):  
 Proceed. He took out what?
 
-[00:22:28] Caller 1:  
+[00:22:28] Caller 1 (Teresa) (recording):  
 Okay. He took out his wallet, all right, to pay for his gas. In his wallet was a whole bunch of old 1857 money, bills, coins, Canadian old 1857 money. And I said to him, "Where did you get all this money?" He says, "I earn it. This is what I earn my money." And I says to him, "Okay, well, it's not this time and date." I says, "But you have to pay me $20 in your gas, up to date." So he did that. No big deal. He gave me a $20 bill, paid for his gas.
 
-[00:22:59] Art Bell:  
+[00:22:59] Art Bell (recording):  
 How was he dressed?
 
-[00:23:01] Caller 1:  
+[00:23:01] Caller 1 (Teresa) (recording):  
 He was dressed.
 
-[00:23:04] Art Bell:  
+[00:23:04] Art Bell (recording):  
 Was it contemporary?
 
-[00:23:05] Caller 1:  
+[00:23:05] Caller 1 (Teresa) (recording):  
 Yeah, just very kind of scruffy, to be honest with you. And I was really fascinated with this money. He had a whole bunch of it. He had it in his pockets and his back, and I even said to him, "You should be having this in a bank safe. You should be carrying this around." And when I saw him, saw the money, I thought to myself, you know, like this is weird, of course. And I said, "Where are you from?" He says, "Well, you know." He says, "I wanted to show you something." So I stood back because he was starting to freak me out at this time. This is like at quarter after twelve at night, so I'm here all by myself.
 
-[00:23:39] Art Bell:  
+[00:23:39] Art Bell (recording):  
 Yes.
 
-[00:23:39] Caller 1:  
+[00:23:39] Caller 1 (Teresa) (recording):  
 And he stood there and he put two pens. He said, "You have two pens." I said, "Yeah, I do." Right here. Put them on the counter, and he says, "This might shock you a little bit, but-"
 
 [00:24:05] Art Bell:  

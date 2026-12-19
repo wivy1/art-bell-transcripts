@@ -534,7 +534,7 @@ Well, the planet's going to go on.
 Oh yes. Well, from our perspective.
 
 [01:00:29] Peter Ward:  
-I just think the last great years of civilization as we know it. I think we are we as a species. I don't think we are can be eradicated unless we have a really large asteroid coming in. But I was finally heartened to see that the military establishment, the United States is for the first time taking sudden global climate change seriously as a military threat, and of course it is.
+I just think the last great years of civilization as we know it. I think we are we as a species. I don't think we are to be eradicated unless we have a really large asteroid coming in. But I was finally heartened to see that the military establishment, the United States is for the first time taking sudden global climate change seriously as a military threat, and of course it is.
 
 [01:00:52] Art Bell:  
 Well, they have to.
