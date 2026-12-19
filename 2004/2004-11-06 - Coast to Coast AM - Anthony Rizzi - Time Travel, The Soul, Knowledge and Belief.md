@@ -1676,7 +1676,7 @@ Wildcard line, you're on the air with Professor Rizzi. Hi.
 Yes, this is Mark. I'm calling from- I'm just outside of Shreveport, Louisiana. But I got two questions for him. The first question is, I know that the molecular motion of objects when they approach the velocity of light slow and come to a near stop. The question I have is this: is the is it proportionate to the Doppler shift, or is it independent of that? In other words, if an object say is moving at close to the velocity of light but has no radial velocity, I know I would think that he would know what I mean by that. Does the molecular motion still come to a stop? And I was wondering, is the proportionality of it? Say, for instance, excuse me, I'm a little bit nervous here. Is the proportionality of it? Say, for instance, if an object is traveling at two-thirds the velocity of light, would it slow down to one-third and its mass increase three times? Is it kind of like that?
 
 [02:19:30] Anthony Rizzi:  
-Let me answer the first one. Can I answer the first one and then tell me the second one again?
+Let me tell you the first one. Can I answer the first one and then tell me the second one again?
 
 [02:19:36] Caller 12 (Mark):  
 The second-

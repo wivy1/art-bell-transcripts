@@ -263,7 +263,10 @@ Man, I'll tell you what, these drums do rock, don't they? Really awesome. The nu
 Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:40] Art Bell:  
-Albeit a mite mangled, those are the numbers. Good morning, everybody. It's open lines from now until the top of the hour, and then we're going to explore the world - the very deep world, actually - of biofeedback. Don't touch that dial. Well, all right. To the lines we go, and first-time caller line, let us begin there. You are on the air. Hello.
+Albeit a mite mangled, those are the numbers. Good morning, everybody. It's open lines from now until the top of the hour, and then we're going to explore the world - the very deep world, actually - of biofeedback. Don't touch that dial.
+
+[00:24:12] Art Bell:  
+Well, all right. To the lines we go, and first-time caller line, let us begin there. You are on the air. Hello.
 
 [00:24:19] Caller 5 (Ron):  
 Hello, Art. This is Ron from San Diego.
