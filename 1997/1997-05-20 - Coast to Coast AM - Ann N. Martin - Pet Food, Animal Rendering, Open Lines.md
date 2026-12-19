@@ -164,7 +164,7 @@ Mm-hmm.
 How how how do they?
 
 [00:11:53] Ann N. Martin:  
-Well, according to the minister of agriculture in Quebec, he was very open with his comments. He advised me that cats and dogs are rendered with their fur on, with their tags, if they have flea collars on, the bags, the plastic bags that they're sent to the rendering plant in from vet clinics and so on, they're rendered.
+Well, according to the minister of agriculture in Quebec, he was very open with his comments. He advised me that cats and dogs are rendered with their fur on, with their tags, if they have flea collars on, the bags, the plastic bags that they're sent to the rendering plant in from vet clinics and so on, they're rendered. Everything goes in.
 
 [00:12:17] Art Bell:  
 Oh God!
@@ -199,7 +199,7 @@ The body bags, and the drugs they were killed with. Yes. And this is a kind of t
 Worldwide, as far as I can see.
 
 [00:14:09] Art Bell:  
-World
+Worldwide.
 
 [00:14:09] Ann N. Martin:  
 Worse in some countries than others.
@@ -259,7 +259,7 @@ That's what I would assume.
 Right, exactly. That's what all people assume. That's what I assumed.
 
 [00:17:23] Art Bell:  
-I wouldn't think they would give it a burial. That would be expensive.
+Oh, I wouldn't think they would give it a burial. That would be expensive.
 
 [00:17:26] Ann N. Martin:  
 Exactly. Exactly.
@@ -286,7 +286,7 @@ Even the vets the vets were shocked when when this information came to light.
 So what happens, Ann? Does some obscure little truck pull up behind the veterinary clinics and collect up all the dead animals or the animal shelters or whatever and collect them all up and?
 
 [00:18:18] Ann N. Martin:  
-Dead stock removal companies. That's and that is done in a and it is as you say done virtually in the middle of the night. The truck picks them up and hauls them off, and there again, people, the vets assume they're being incinerated. But there's money to be made in this too.
+Dead stock removal companies. That's and that is done in a lot, and it is, as you say, done virtually in the middle of the night. The truck picks them up and hauls them off, and there again, people, the vets assume they're being incinerated. But there's money to be made in this too.
 
 [00:18:42] Art Bell:  
 I'm sure there is, Ann.
@@ -721,7 +721,7 @@ There are some veterinarians that have incinerators on their premises.
 Yes, but not
 
 [00:50:50] Caller 1 (Ruel):  
-Not. But if they don't have an incinerator on that premise, you can almost guarantee they're going to be rendering. I mean, it's just simple, you know. And it's not that they're doing it clandestine. If you've ever been by a renderer? It stinks.
+Not. But if they don't have an incinerator on that premise, you can almost guarantee they're going to be rendered. I mean, it's just simply, you know. And it's not that they're doing it clandestine. If you've ever been by a renderer? It stinks.
 
 [00:51:04] Art Bell:  
 Does it bother you, sir, that we are feeding dogs and cats to dogs and cats?
@@ -766,7 +766,7 @@ Miss Martin, I agree.
 Turn your radio off, please.
 
 [00:52:54] Caller 2:  
-I do not have radio on.
+I do not have a radio on.
 
 [00:52:56] Art Bell:  
 Okay, go ahead.
@@ -784,7 +784,7 @@ No.
 And and that is not true?
 
 [00:53:20] Ann N. Martin:  
-That is not true. Not the dogs and cats.
+That is not true. No, that is not the dogs and cats.
 
 [00:53:23] Art Bell:  
 Not the dogs and cats. You know that caller?
@@ -988,7 +988,7 @@ Right?
 Oh, yeah. But see, that wasn't our choice, though.
 
 [01:00:12] Art Bell:  
-I know. I'm nobody's blaming you, sir.
+I know. No, nobody's blaming you, sir.
 
 [01:00:14] Caller 4:  
 No, that wasn't the renderers. We we were just trying to discourage that process because the pet food companies got wind of it after a while. They they they wouldn't accept our product, so we had to discontinue taking the the dogs and the cats.
@@ -1075,7 +1075,7 @@ You can't. You can't. There there is no way. I don't know. I don't know. All rig
 Okay. West of the Rockies, you're on the air with Ann Martin. Hello. Hello.
 
 [01:08:05] Caller 6 (Melissa):  
-This is Melissa. I'm calling from Vista, California.
+Hello. Hi, this is Melissa. I'm calling from Vista, California.
 
 [01:08:08] Art Bell:  
 All right, Melissa. Get good and close to your phone.
@@ -1275,7 +1275,7 @@ Oh yes.
 Yeah, and I hadn't called you in quite a while because I didn't want to take up your time, ma'am. I am curious as to know whether or not you have checked with any schools that are very well known who train dogs, and after they have to retire them, whether or not you found out where they might be going. Because this really, this really makes me sick.
 
 [01:15:50] Ann N. Martin:  
-Imagine it would be the same place.
+I imagine it would be the same place.
 
 [01:15:52] Art Bell:  
 All right, ma'am. Pause for a moment. the The answer is, she said she imagines the same place.
@@ -1320,7 +1320,7 @@ Art, I've been listening to you constantly. I don't get any sleep anymore for th
 Yes.
 
 [01:16:35] Caller 10 (Sherry):  
-I have two cats, but I'm going to send you photographs of my cats. I think you're going to love them. I have friends who live out where you are. Because of my one male cat, Thrasher,
+I have two cats, Art. I'm going to send you photographs of my cats. I think you're going to love them. I have friends who live out where you are. Because of my one male cat, Thrasher,
 
 [01:16:49] Art Bell (recording):  
 Do the wild thing. It's 702-727-1295.
@@ -1389,7 +1389,7 @@ Okay.
 When you went to them with this book, what did they say?
 
 [01:20:21] Ann N. Martin:  
-Well, let's put it this way: a very good friend of mine, who has a number of books published, was very enthusiastic about this book, and they are his publishers. Dr. Michael Fox, he's vice president, Humane Society of the U.S., and he has written a foreword to the book. And they were they were very pleased.
+Well, let's put it this way: a very good friend of mine, who has a number of books published, was very enthusiastic about this book, and they are his publishers. Dr. Michael Fox, he's vice president of the Humane Society of the U.S., and he has written a foreword to the book. And they were they were very pleased.
 
 [01:20:43] Art Bell:  
 They weren't afraid of it.
@@ -1497,7 +1497,7 @@ Yeah.
 You have to bear with me. I'm sorry to sound, you know, Nick.
 
 [01:39:47] Art Bell:  
-No, no. Look, it's quite all right. You can you can't imagine thought process I went through before I decided to put this on the air.
+No, no. Look, it's quite all right. You can you can't imagine the thought process I went through before I decided to put this on the air.
 
 [01:39:57] Caller 11 (Tina):  
 Yeah.
@@ -1506,13 +1506,13 @@ Yeah.
 I thought very hard about it because we're bumping heads here with an apparent rather dark multi-billion-dollar industry, and we're exposing knowledge that the American people simply never had.
 
 [01:40:12] Caller 11 (Tina):  
-I just never had a clue. I have a cat. Her name is Weasel, and I do everything I can to take good care of her, and I'm spending whatever it takes, you know, to make sure that she stays healthy. And I just thank God that I listened to your show tonight. You know, I was just I just wanted to call in to find out more about it. You know,
+I just never had a clue. I have a cat. Her name is Weasel, and I do everything I can to take good care of her, and I'll spend whatever it takes, you know, to make sure that she stays healthy. And I just thank God that I listened to your show tonight. You know, I was just I just wanted to call in to find out more about it. You know,
 
 [01:40:28] Art Bell:  
 I'm glad you did. And while I'm at it, dear, thank you. I I want to. It was a two-hour program. Okay, I'm going to make this program available right now. That's what I'm going to do. It's a two-hour program that we just did. If you want it, call beginning now. I would imagine that'd be the best thing you could do right now. Is get the program, share it with your friends, share it with media in your town. get the program. It's all a very painfully detailed in the program, and I I think I really think that's our best shot. So get that program, and as I said, share it with friends, people you you care about. If you feel about animals the way I do, actually, if you feel about the human race the way I do, you will do exactly that because that's information you will never get as far as I know anywhere else, unless the press gets off their dead butt.
 
 [01:43:31] Art Bell:  
-Once again, here I am. Good morning, everybody. It's good to be here, despite some the subject material that we've been dealing with, all right. I think this may look two things about Ann Martin and the two hours we did. Number one, please call and get those two hours shipped off to you, because I don't think you're going to get this information anywhere else. Period. Item two, she gave an email address. Keith Rowan, my webmaster, now has Ann's email address up on my website. So if you didn't get it, if you're used to going to my website, if you have a computer, web TV, whatever, Go up to my website, and you'll be able to send her email merely by you know clicking on her name. I thought I would read this to you and see if this resonates with you. Art, first, sure, there will be people calling in and saying, " Oh, what's the big deal? Cats eat rats, don't they? And what could be worse than feeding them rats? Well, the answer is this: It's something that we all know is wrong, and it comes from deep within us and has no speakable expression. We just know within ourselves that it is wrong to feed a cat to a cat or a dog to a dog. To allow ourselves to be reasoned out of what our deepest knowledge and instinct tells us, is to be robbed of our individual faculties to the point we could eventually be convinced it's okay to eat each other. Using virtually the same arguments that were used to make us accept the horrendous rendering process described by Ann. We have to hold fast to our instincts and senses. Regina in Seattle. And I could not have said it better, Regina. There are those who will certainly come forward and say, " Well, what's wrong with doing it?" Well, in your heart, in your mind, in your most basic instinctual feelings as a human being, you know damn well it's wrong, and so do I. That's the answer to it. West of the Rockies, you're on the air. Hello.
+Once again, here I am. Good morning, everybody. It's good to be here, despite some of the subject material that we've been dealing with, all right. I think this may look two things about Ann Martin and the two hours we did. Number one, please call and get those two hours shipped off to you, because I don't think you're going to get this information anywhere else. Period. Item two, she gave an email address. Keith Rowan, my webmaster, now has Ann's email address up on my website. So if you didn't get it, if you're used to going to my website, if you have a computer, web TV, whatever, Go up to my website, and you'll be able to send her email merely by you know clicking on her name. I thought I would read this to you and see if this resonates with you. Art, first, sure, there will be people calling in and saying, " Oh, what's the big deal? Cats eat rats, don't they? And what could be worse than feeding them rats? Well, the answer is this: It's something that we all know is wrong, and it comes from deep within us and has no speakable expression. We just know within ourselves that it is wrong to feed a cat to a cat or a dog to a dog. To allow ourselves to be reasoned out of what our deepest knowledge and instinct tells us, is to be robbed of our individual faculties to the point we could eventually be convinced it's okay to eat each other. Using virtually the same arguments that were used to make us accept the horrendous rendering process described by Ann. We have to hold fast to our instincts and senses. Regina in Seattle. And I could not have said it better, Regina. There are those who will certainly come forward and say, " Well, what's wrong with doing it?" Well, in your heart, in your mind, in your most basic instinctual feelings as a human being, you know damn well it's wrong, and so do I. That's the answer to it. West of the Rockies, you're on the air. Hello.
 
 [01:46:08] Caller 12 (Tootie):  
 Hi, Art. This is Tootie in Northern California.
@@ -1521,7 +1521,7 @@ Hi, Art. This is Tootie in Northern California.
 How are you doing?
 
 [01:46:12] Caller 12 (Tootie):  
-Pretty good, actually. I think that I am the person who has the dubious distinction now of being the first person to have mentioned the subject to you on the air.
+Pretty good, actually. I think that I am the person who has the dubious distinction now of being the first person to have mentioned this subject to you on the air.
 
 [01:46:21] Art Bell:  
 Oh, you're the one who got it started.
@@ -1647,7 +1647,7 @@ Yeah, as a matter of fact, he's coming to my house on Saturday.
 Well, as a matter of fact, then why don't you have him contact me?
 
 [01:51:46] Caller 14 (Don):  
-Yeah, but I have a the the reason that I'm phoning is that I got a serious problem now. CSETI, Doctor Greer contacted him and had David Adair testify in front of Congress. There were twelve people testifying. Strom Thurmond was holding the meeting. He's head in national security.
+Yeah, but I have a the the reason that I'm phoning is that I got a serious problem now. CSETI, Doctor Greer contacted him and had David Adair testify in front of Congress. There were twelve people testifying. Strom Thurmond was holding a meeting. He's head of national security.
 
 [01:52:08] Art Bell:  
 Yes.
@@ -1668,16 +1668,16 @@ First of all, I thought it worked the other way around. Generally, the press int
 Yeah, after they had the meeting.
 
 [01:52:41] Art Bell:  
-So you're saying that David Adair was not allowed to talk to the press? Is what you mean to say?
+So you're saying that David Adair was not allowed to talk to the press, is what you need to say?
 
 [01:52:45] Caller 14 (Don):  
 That's exactly what I'm saying.
 
 [01:52:46] Art Bell:  
-All right. Well, you have David Adair contact me, and we will go from there. I'm a little skeptical about the Fusion Rocket at 17 business, but I'll listen to anything. East of the Rock, easier on the air.
+All right. Well, you have David Adair contact me, and we will go from there. I'm a little skeptical about the Fusion Rocket at 17 business, but I'll listen to anything. East of the Rockies, you're on the air.
 
 [01:53:01] Caller 15:  
-Oh, Art.
+Hello, Art.
 
 [01:53:01] Art Bell:  
 Hi.
@@ -1918,7 +1918,7 @@ Morning.
 Yes, sir. Where are you?
 
 [02:08:24] Caller 19:  
-In Washington metropolitan area.
+I'm in Washington metropolitan area.
 
 [02:08:26] Art Bell:  
 The Washington D.C.
@@ -2041,7 +2041,7 @@ I've heard of that. Yes,
 He was doing an interview on your affiliate in San Francisco here actually, and I'd heard him on other interviews, NPR Radio and PBS MacNeil/Lehrer Hour even
 
 [02:14:23] Art Bell:  
-And that'd be KSFO San Francisco. Yeah,
+And that'd be KSFO in San Francisco. Yeah,
 
 [02:14:26] Caller 21 (Joe):  
 But it wasn't until the KSFO interview that they actually brought up the pet food thing, and I was floored by it. And sure enough, actually, when I was doing some research on bovine growth hormone, came across a website of Ben and Jerry's ice cream, which led me to that one. I think you mentioned about the pet food, also. Verified that way.
@@ -2152,10 +2152,10 @@ Well, I can understand that.
 As we eat a cow, I can understand that. But that's again one species eating another. It's not cannibalism.
 
 [02:21:02] Caller 23 (Dave):  
-I don't have a problem with that. You know, if your culture says you're going to going to eat a dog or a cat, then that's your culture, and that's what's going to have to be done. But you know, I don't have a problem with that unless they come regular practice, eating dogs to dogs-
+I don't have a problem with that. You know, if your culture says you're going to going to eat a dog or a cat, then that's your culture, and that's what's going to have to be done. But you know, I don't have a problem with that unless they come after my pets.
 
 [02:21:18] Art Bell:  
-Bad idea. I know it in my heart, my mind-it's a bad idea.
+But as a regular practice, eating dogs to dogs—bad idea. I know it in my heart and my mind, it's a bad idea.
 
 [02:21:22] Caller 23 (Dave):  
 And as for partial birth abortion, I cannot conceive of any condition that a woman could go under that having most of that baby born already. I mean, if she sneezes, the rest of him's going to be out, and it's going to be over with. There's not going to be a problem anymore.

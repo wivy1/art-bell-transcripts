@@ -2425,25 +2425,28 @@ I agree, and I don't care what people think of me. Even having achieved some deg
 
 West of the Rockies, you're on the air.
 
-[02:53:07] Caller 35 (Bonnie):  
-Hi. Hi, Art Desboni, Foster City, California. How are you doing tonight?
+[02:53:07] Art Bell:  
+Hi.
+
+[02:53:08] Caller 35 (Bonnie):  
+Hi. Art, this is Bonnie, Foster City, California. How are you doing tonight?
 
 [02:53:12] Art Bell:  
 Fine.
 
-[02:53:13] Caller 35:  
+[02:53:13] Caller 35 (Bonnie):  
 You've missed the whole point of this bathroom issue.
 
 [02:53:15] Art Bell:  
 I suppose I have.
 
-[02:53:16] Caller 35:  
+[02:53:16] Caller 35 (Bonnie):  
 I can't believe I'm discussing this on nationwide radio. Anyway, the biggest problem: most of your event facilities have a separate area with sinks and mirrors where the women do their gabbing. The big problem is you have only an average of from three to six stalls in each bathroom.
 
 [02:53:31] Art Bell:  
 Yeah, but still, it doesn't matter because if the primping and mirroring part has to be a part of it, then then when they are there gabbing, they are backing everything up, so to speak, and the ones in the stalls can't very well come out to the mirrors and gab until the gabbers move on.
 
-[02:53:49] Caller 35:  
+[02:53:49] Caller 35 (Bonnie):  
 That actually that actually doesn't stop the stall line at all. If you think of it just numerically, say three minutes, you got four stalls. You can only put 88 women through there in the course of an hour. Now, how many men can use the men's room in the course of an hour? I've never been in one.
 
 [02:54:05] Art Bell:  
