@@ -332,10 +332,10 @@ After the nuclear test ban treaty was voted down,
 Yes,
 
 [00:21:55] Richard C. Hoagland:  
-Clinton held a press conference. I guess a day or two following, and we can get, of course, the C-SPAN view or the C-SPAN repeat. That's the beauty of C-SPAN, right? Which I tape. I mean, I kind of archive these things because you never know when something relevant to the things we're looking at will kind of slip in or pop up or whatever. The most extraordinary thing happened. This president has held how many press conferences? He has held press conferences with heads of state from all around the world. He has, you know, held them by himself. He has held forth in the Rose Garden. He is the master of the extemporaneous remark. He is, you know, at times he outreigns Reagan in terms of being able to handle himself on his feet. Even the most difficult, awkward, embarrassing questions, somehow this guy, you know, he is the Teflon president.
+Clinton held a press conference. I guess a day or two following, and we can get, of course, the C-SPAN view or the C-SPAN repeat. That's the beauty of C-SPAN, right? Which I tape. I mean, I kind of archive these things because you never know when something relevant to the things we're looking at will kind of slip in or pop up or whatever. The most extraordinary thing happened. This president has held, I don't know how many press conferences. He has held press conferences with heads of state from all around the world. He has, you know, held them by himself. He has held forth in the Rose Garden. He is the master of the extemporaneous remark. He is, you know, at times he out-Reagans Reagan in terms of being able to handle himself on his feet. Even the most difficult, awkward, embarrassing questions, somehow this guy, you know, he is the Teflon president.
 
 [00:22:41] Art Bell:  
-Yeah, he fields them, and also he really begins selling all when he's tired.
+Yeah, he fields them, and also he really begins telling all when he's tired.
 
 [00:22:48] Richard C. Hoagland:  
 Yes, about the end of this press conference, where he was obviously, you know, aiming at the Republicans right between the eyes for what had been done to the treaty.

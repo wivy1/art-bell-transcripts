@@ -1643,7 +1643,7 @@ I have not. I have not. Have to tell you, but that doesn't mean it doesn't happe
 Yeah. Okay. Wildcard line, you're on the air with Seth and Art. Hi.
 
 [01:58:31] Caller 7 (Tom):  
-Good morning, Art. Good morning, Seth. This is Tom from the Streamer.
+Good morning, Art. Good morning, Seth. This is Tom from Streamwood.
 
 [01:58:34] Art Bell:  
 Oh, and I. Hi, Tom.

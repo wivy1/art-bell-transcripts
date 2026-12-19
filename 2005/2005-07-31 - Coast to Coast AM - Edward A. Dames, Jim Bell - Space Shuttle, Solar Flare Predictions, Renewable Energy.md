@@ -1955,7 +1955,10 @@ And you're doing this completely on a non-profit basis, huh?
 Yeah, well, you know, I did. I did print up 6,000 copies of the book, but and I'm giving out most of those for free too.
 
 [01:53:53] Art Bell:  
-I don't know what he thought. He may have thought that everybody went to sleep. I think he actually thought he put everybody to sleep. We'll be right back and find out. That actually was pretty funny. I had to call Jim back, and I think he thought. I really think he thought that you put everybody to sleep or something. Is that what you thought, Jim?
+I don't know what he thought. He may have thought that everybody went to sleep. I think he actually thought he put everybody to sleep. We'll be right back and find out.
+
+[01:54:19] Art Bell:  
+That actually was pretty funny. I had to call Jim back, and I think he thought. I really think he thought that you put everybody to sleep or something. Is that what you thought, Jim?
 
 [01:54:28] Jim Bell:  
 No, I just there was just silence on the phone for a long time. I was kind of I thought the show was over, and I was you know hoping you would come back on so I could thank you. But then
