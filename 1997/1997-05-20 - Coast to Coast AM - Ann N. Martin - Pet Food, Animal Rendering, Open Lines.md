@@ -2110,7 +2110,13 @@ Well, apparently, thank you. Some people do know about it. Very, very few people
 West of the Rockies, you're on the air. Hello.
 
 [02:19:58] Caller 23 (Dave):  
-Hi, Art. Hello. I'm Dave from Phoenix.
+Hi, Art.
+
+[02:19:59] Art Bell:  
+Hello.
+
+[02:20:00] Caller 23 (Dave):  
+I'm Dave from Phoenix.
 
 [02:20:01] Art Bell:  
 Hi, Dave.
