@@ -2864,7 +2864,7 @@ Well, this movie was far from a documentary, and you won't find that there.
 All right. But what we will find is the real truth in your book, by the same name, name Fire in the Sky. And once again, we will tell people how to get it in a moment.
 
 [03:07:29] Ross Mitchell:  
-Is coast to coast AM on the premier radio networks.
+Is Coast to Coast AM on the Premiere Radio Networks.
 
 [03:08:26] Unknown Speaker 1:  
 Best of Coast to Coast AM with Art Bell, from 1995 and 1996, it's the best of the Arizona abduction case, as told by Art's guests Travis Walton and Mike Rogers. Look for Art Bell to return live to Coast to Coast AM this Monday night, July 2nd. And now enjoy this vintage broadcast of Coast to Coast AM with Art Bell.
