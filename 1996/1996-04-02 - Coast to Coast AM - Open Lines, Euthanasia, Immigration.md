@@ -1221,9 +1221,6 @@ Ah, modern America, strange place, huh, folks? Strange time to be alive.
 [01:22:40] Music:  
 Don't say that you love me.
 
-[01:23:30] Ross Mitchell:  
-You're listening to Art Bell somewhere in time on Premiere Radio Networks. Tonight, an encore presentation of Coast to Coast AM from April 2nd, 1996.
-
 [01:23:40] Art Bell:  
 It absolutely is, and again, the only number not given there is our brand new international number from anywhere in the world. Anywhere in the world, you can dial your AT and T USA direct access number, then our international line, which is 800-893-0903, and for you it will be toll free. We pay from anywhere in the world. It is the first truly international toll free line ever in existence, and we've got it. So there you've got it. That's how to do it. Call the AT&T USA direct access number then 800-893-0903.
 
