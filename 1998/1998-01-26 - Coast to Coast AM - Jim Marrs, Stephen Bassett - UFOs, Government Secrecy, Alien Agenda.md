@@ -794,7 +794,7 @@ Unidentified. Yeah, I'm like you. The thing that intrigues me most is the fact t
 Yeah. Does Mister Marrs foresee contact by an alien faction with average people that would counter the government contact that is in place now? Any hints of this?
 
 [01:41:07] Jim Marrs:  
-Oh well, I think that seems to be somewhat obvious just on the face that there is a look at the crop circles. That is obviously now, of course. First off, yes, there are some hoaxed crop circles, but they are very obvious to detect because if two old boys and a string and a board go out and stomp down a circle in the ground, you've got broken crop. You know, you've got crushed leaves and you've got broken stems. In the true crop circles, the crop is laid over at a 90-degree angle, often intertwined, sometimes braided, and laid on layers that go in opposite directions, and yet the crop is not dead. It continues to grow, but in a horizontal position, and will never grow upright again.
+Oh well, I think that seems to be somewhat obvious just on the face of it. I think that there is a- look at the crop circles. That is obviously now, of course. First off, yes, there are some hoaxed crop circles, but they are very obvious to detect because if two old boys and a string and a board go out and stomp down a circle in the ground, you've got broken crop. You know, you've got crushed leaves and you've got broken stems. In the true crop circles, the crop is laid over at a 90-degree angle, often intertwined, sometimes braided, and laid on layers that go in opposite directions, and yet the crop is not dead. It continues to grow, but in a horizontal position, and will never grow upright again.
 
 [01:41:57] Art Bell:  
 With molecular change in the crop.
@@ -1337,16 +1337,28 @@ Thinking of Congressman Schiff, of course. Oh yeah, Shari Adamiak, Steven Greer,
 Strange stuff. It's spooky deal. Let me add a thought to you here, Art. You know we were talking about how that you mentioned the Brookings report, which of course you know predicted that if there if it was announced that there was contact or that there was another advanced intelligent species that that our society would just fall into anarchy and chaos. That's right. That's what they fear. Here's an idle thought. What if it's the exact reverse? You know when disaster strikes communities when there's a tornado or hurricane know, the best side of human nature comes out, and they band together and they start working with each other and they start working towards common purposes and goals. Correct. What if that's what they really fear, and that's why they want to keep it secret? They're afraid that we might realize that there's other stuff going on. Maybe we forget our petty differences and start working together and figuring out what's really going on.
 
 [02:31:56] Art Bell:  
-You know, Ronald Reagan said that a number of times. If there was a common enemy, yeah, he sure did. Wildcard line, you're on the air with Jim Marrs.
+You know, Ronald Reagan said that a number of times. If there was a common enemy, yeah, he sure did. Wildcard line, you're on the air with Jim Marrs. Hi.
 
 [02:32:06] Caller 22:  
-Hi. Hello, Art. How are you? Howdy. I want to report that, like Art, I but it was way back in October of 1980 in Central Georgia, and I almost did not see this thing. And out of the corner of my eye, and then I thought it was like a piece of trash. It had been raining and misty, and it was like less than 100 feet from the ground, absolutely silent. And then maybe a few hundred yards later, it just made a maneuver. It just tilted up, straight up, and like spin on a dime. And I saw it lit up at that point in a triangular shape.
+Hello, Art. How are you?
+
+[02:32:08] Art Bell:  
+Howdy.
+
+[02:32:10] Caller 22:  
+I want to report that, like Art, I saw a triangular craft, but it was way back in October of 1980 in Central Georgia, and I almost did not see this thing. And out of the corner of my eye, and then I thought it was like a piece of trash. It had been raining and misty, and it was like less than 100 feet from the ground, absolutely silent. And then maybe a few hundred yards later, it just made a maneuver. It just tilted up, straight up, and like spin on a dime. And I saw it lit up at that point in a triangular shape.
 
 [02:32:50] Art Bell:  
 And how big was this thing?
 
 [02:32:52] Caller 22:  
-This thing was I would say 150 feet across. Mm-hmm. And very much like what I saw, but I've heard Art describe his, and they seem to go and just go over and just keep going. But this thing tilted up, you know. And I've heard the description of lighter than air, but I've never seen a lighter-than-air craft. You know, just it was more like anti gravity.
+This thing was I would say 150 feet across. Mm-hmm.
+
+[02:32:59] Art Bell:  
+And very much like what I saw.
+
+[02:33:00] Caller 22:  
+But I've heard Art describe his, and they seem to go and just go over and just keep going. But this thing tilted up, you know. And I've heard the description of lighter than air, but I've never seen a lighter-than-air craft. You know, just it was more like anti gravity.
 
 [02:33:19] Jim Marrs:  
 And this was about 1980, right? Art, when did you see yours?
