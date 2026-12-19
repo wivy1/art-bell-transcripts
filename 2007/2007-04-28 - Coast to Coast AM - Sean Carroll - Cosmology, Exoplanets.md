@@ -363,7 +363,13 @@ Well, does he have any of them working?
 Yes, he has all small models in his shop up north in Mendocino, and he gives lessons every Saturday and Sunday to the children that show up.
 
 [00:36:02] Art Bell:  
-Well, I hate to be the doubting Thomas, but it ought to be all over the news. Anything that actually runs on free energy-that ought to be big news. I don't care how old he is.
+Well, I hate to be the doubting Thomas, but it ought to be all over the news. Anything that actually runs on free energy-that ought to be big news.
+
+[00:36:12] Caller 7:  
+Well, he's 92.
+
+[00:36:13] Art Bell:  
+I don't care how old he is.
 
 [00:36:14] Caller 7:  
 It's hard to get out, you know.
@@ -1231,7 +1237,13 @@ Doctor. In working backwards, is it not possible then to roughly determine a poi
 Well, we know when exactly our information gives out. So we know that the universe is about 14 billion years after the Big Bang, and we know what it was doing one second after the Big Bang, but we don't know what it was doing half a second after the Big Bang or a tenth of a second, etc. So in terms of time, there's a moment when we have our earliest information about, and it seems to fit the theory.
 
 [02:18:03] Art Bell:  
-Okay, well, it's seem more of an origin, though. I mean, if you move everything backwards, after all, everything is expanding outward. If you collapse it seems to me that you should be able to come up with some sort of point of origin. Anyway, we'll tackle this when we get back from the break. Dr. Sean Carroll is our guest, and of course, you're listening to Coast to Coast AM. Point of origin. Now, I'm certainly not in Dr. Carroll's league, but it seems to me that if we're expanding at an ever increasing rate, that a computer could-I don't know-it seems like it could take various points of information, measure the expansion and then work backward, and actually come up with a point of origin. So we'll pick up on that in just a moment. If you could just say that a little faster. All right, doctor, welcome back. Now, what about that? If we can measure the expansion, even measure the increase in the rate of the expansion, it seems to me we could task a computer with looking at these various bodies and work backwards and come up with something like a point of origin.
+Okay, well, it's seem more of an origin, though. I mean, if you move everything backwards, after all, everything is expanding outward. If you collapse it seems to me that you should be able to come up with some sort of point of origin. Anyway, we'll tackle this when we get back from the break. Dr. Sean Carroll is our guest, and of course, you're listening to Coast to Coast AM.
+
+[02:18:25] Art Bell:  
+Point of origin. Now, I'm certainly not in Dr. Carroll's league, but it seems to me that if we're expanding at an ever increasing rate, that a computer could-I don't know-it seems like it could take various points of information, measure the expansion and then work backward, and actually come up with a point of origin. So we'll pick up on that in just a moment. If you could just say that a little faster.
+
+[02:18:57] Art Bell:  
+All right, doctor, welcome back. Now, what about that? If we can measure the expansion, even measure the increase in the rate of the expansion, it seems to me we could task a computer with looking at these various bodies and work backwards and come up with something like a point of origin.
 
 [02:19:17] Sean Carroll:  
 Well, it doesn't really quite work that way, as far as we understand, because there isn't any such thing as the point of origin. It's not that we don't know where it was. It's just that the expansion of the universe is something that happens everywhere in exactly the same way. So it's true that here on Earth we see different galaxies moving away from us in all directions of the sky. But if you were on one of those other galaxies, you would also see all the galaxies moving away from you in all directions of the sky in exactly the same way. So the universe seems to us on large scales to be completely uniform. And when we say that the universe is expanding, we really just mean that the distance between every galaxy and every other galaxy is getting bigger. And that's not a statement about moving away from some point in space.
