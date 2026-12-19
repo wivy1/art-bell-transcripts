@@ -1547,7 +1547,19 @@ Yes.
 Yes, we do.
 
 [02:42:38] Caller 8 (Walter):  
-The secret is the seven chords of ancient scriptures. You know what a chord is? Yes. A tone. A I know you can do a chord on a piano. Yeah, right. That I was told that's the secret to the pyramid. The seven chords of the ancient scriptures, and that that would that would be the answer to your problem.
+The secret is the seven chords of ancient scriptures. You know what a chord is?
+
+[02:42:44] Art Bell:  
+Yes.
+
+[02:42:44] Caller 8 (Walter):  
+A tone. A -
+
+[02:42:47] Art Bell:  
+I know you can do a chord on a piano.
+
+[02:42:49] Caller 8 (Walter):  
+Yeah, right. That I was told that's the secret to the pyramid. The seven chords of the ancient scriptures, and that that would that would be the answer to your problem.
 
 [02:43:01] Art Bell:  
 Well, that would be off into the category of the acoustic expert, and I wouldn't be able to answer that. You know anything about that, Boris?
@@ -1676,10 +1688,16 @@ Hi. Grateful Deadhead fan here, and tonight I saw a video of Ken Kesey, Merry Pr
 I don't know. Zach's work is very compelling. I don't know what's behind that door. I'm the film documentarian. I'm trying to keep clear of agendas and out of the line of fire politically here, and I'm going to try and get it open and say, okay, guys, what do you think it is? I'm steadfastly neutral here, but I think that Zach may be right. That may be what's back there.
 
 [02:52:40] Caller 11 (Josh):  
-Yeah, I mean, whatever that is. I said my suggestion would maybe take a couple good musicians with you, or some really open-minded healer type people who are holders of quartz crystals, or even amethyst crystals, or many of the minerals that are on this earth. Because I mean, who knows what's really down there or up there? Maybe that other caller said there's another dimension. You know, that could very well be. It could be a transportation.
+Yeah, I mean, whatever that is. I said my suggestion would maybe take a couple good musicians with you, or some really open-minded healer type people who are holders of quartz crystals, or even amethyst crystals, or many of the minerals that are on this earth. Because I mean, who knows what's really down there or up there? Maybe that other caller said there's another dimension. You know, that could very well be.
+
+[02:53:04] Art Bell:  
+It could be a transportation.
 
 [02:53:05] Boris Said:  
-I think that last the last question we answered, Art, before the end of the hour. The lady said something about people being at the right vibratory people being in tune, in harmony with the Earth. If you go back to what Tom Danley was talking about, maybe that's what you did in the pyramid. Was you got yourself into the right sort of harmonic relationship to the Earth, and then you went in the tunnel. And maybe it's maybe whether Zahi Hawass lies in the box, or I lie in the box, or Art Bell lies in the box, or John Anthony West. We all get the same kind of a buzz, and in we go. It's just that simple.
+I think that last the last question we answered, Art, before the end of the hour. The lady said something about people being at the right vibratory people being in tune, in harmony with the Earth. If you go back to what Tom Danley was talking about, maybe that's what you did in the pyramid. Was you got yourself into the right sort of harmonic relationship to the Earth, and then you went in the tunnel. And maybe it's maybe whether Zahi Hawass lies in the box, or I lie in the box, or Art Bell lies in the box, or John Anthony West. We all get the same kind of a buzz, and in we go.
+
+[02:53:42] Art Bell:  
+It's just that simple.
 
 [02:53:43] Art Bell:  
 It could be that simple.

@@ -1247,7 +1247,13 @@ Animals do that?
 Oh yes, definitely.
 
 [01:18:23] Art Bell:  
-Any particular animals more than others? Yes. Really.
+Any particular animals more than others?
+
+[01:18:25] Ginny Porter:  
+Yes.
+
+[01:18:25] Art Bell:  
+Really?
 
 [01:18:26] Ginny Porter:  
 Cats are very, very known for doing that.

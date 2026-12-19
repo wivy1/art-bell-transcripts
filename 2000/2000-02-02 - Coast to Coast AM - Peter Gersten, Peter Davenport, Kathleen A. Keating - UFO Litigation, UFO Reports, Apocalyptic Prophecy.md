@@ -2588,7 +2588,10 @@ All right. Well, then let's keep them coming. First time caller line. You're on 
 Hello. Hi. This is Julia from Tennessee.
 
 [02:34:44] Art Bell:  
-Yes, Julia.
+Yes.
+
+[02:34:44] Kathleen A. Keating:  
+Hi, Julia.
 
 [02:34:45] Caller 9 (Julia):  
 And I understood you, Kathleen, to say that you think that extraterrestrials are evil.
