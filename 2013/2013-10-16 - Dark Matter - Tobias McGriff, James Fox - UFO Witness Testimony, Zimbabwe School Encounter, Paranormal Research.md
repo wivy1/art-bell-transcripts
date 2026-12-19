@@ -1115,7 +1115,7 @@ Yeah, I've looked it up on the internet before. It's supposedly a alien. They wr
 I've never heard of that one. Have you, James?
 
 [02:45:40] James Fox:  
-No, and it's funny because a lot of times the explanation, the denial, or the explanation given by the Air Force of the military is more hard to believe than the potential event itself. A shaved monkey got hit by a truck. I mean, really? Is that the best excuse they can come up with? About bluish test dummies falling out of the sky for impact. I mean, come on. Right. Yeah.
+No, and it's funny because a lot of times the explanation, the denial, or the explanation given by the Air Force of the military is more hard to believe than the potential event itself. A shaved monkey got hit by a truck. I mean, really? Is that the best excuse they can come up with? How about bluish test dummies falling out of the sky for impact? I mean, come on. Right. Yeah.
 
 [02:46:04] Art Bell:  
 Indeed. Do you remember the Air Force release, the official release about Roswell after all this happened? You remember that where they-
