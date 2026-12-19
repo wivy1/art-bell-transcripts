@@ -446,7 +446,7 @@ Oh, sure. All I'm doing is just running the tape straight backwards. There's no 
 I think it may be online already. I'm not sure if people will go up to `www.artbell.com` and scroll right down to David John Oates' name and click on it. If that new site is up, you will immediately be taken there by electronic wizardry at the speed of light.
 
 [00:32:37] David John Oates:  
-That link will take you to the brand new site, which Keith Rowland has spent many hours of work working on. This we're actually right down to the wire on it. The old site's still up at `reversespeech.com`. We couldn't get the changed over, but you can get to the new site by linking to it from your page.
+That link will take you to the brand new site, which Keith Rowland has spent many hours of work working on. This we're actually right down to the wire on it. The old site's still up at `reversespeech.com`. We couldn't get it changed over, but you can get to the new site by linking to it from your page.
 
 [00:32:55] Art Bell:  
 All right, there you are.
@@ -1133,7 +1133,7 @@ Oh, well we have a few more to go yet. Do you want me to just rush through them,
 I'll pick out the highlights of what you've got on Harlot.
 
 [01:23:16] David John Oates:  
-Okay, all right. Well, just we'll skip some of these. The rest of them are on the website, and the Keith Rowlands, they've got the new site up. You still can't get it from my old address, ReverseSpeech.
+Okay, all right. Well, just we'll skip some of these. The rest of them are on the website, and the Keith Rowland, they've got the new site up. You still can't get it from my old address, `reversespeech.com`.
 
 [01:23:27] Art Bell:  
 It's all right. I have already checked, David. And if people will go to my website right now, `www.artbell.com`, scroll down to the guest area and click on your name, they will be taken immediately to the new website. It's a beaut. Everything Keith Rowland does is a beaut.
