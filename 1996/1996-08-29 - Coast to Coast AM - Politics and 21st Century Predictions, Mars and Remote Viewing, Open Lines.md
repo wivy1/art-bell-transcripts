@@ -562,7 +562,13 @@ To turn it off? Yes. I'm not talking to him now, though, right?
 Ah, who's him?
 
 [00:52:49] Caller 14:  
-Art Bell. Are we going to turn off the radio? Yeah. Hang on a second.
+Art Bell.
+
+[00:52:50] Art Bell:  
+Are we going to turn off the radio?
+
+[00:52:51] Caller 14:  
+Yeah. Hang on a second.
 
 [00:52:52] Art Bell:  
 I'm hanging. Gotta get that radio off. See, they don't-they don't believe they're talking to me until they apparently hear it on the radio. Well, this radio must have been some ways away. We will wait until hell freezes over if we have to.
@@ -601,7 +607,13 @@ Of course.
 Are you?
 
 [00:54:31] Art Bell:  
-Of course, are you really? Yeah, of course. I mean, if you know, I work for a network, and if along the line in the network somebody screws up, and all of a sudden we go off the air, of course I'm subject to the.
+Of course.
+
+[00:54:32] Caller 14:  
+Are you really?
+
+[00:54:33] Art Bell:  
+Yeah, of course. I mean, if you know, I work for a network, and if along the line in the network somebody screws up, and all of a sudden we go off the air, of course I'm subject to the.
 
 [00:54:47] Caller 14:  
 No, Well, I'm talking pretty much the same kind of situation. You're not responsible for your for your employees' personal

@@ -898,7 +898,10 @@ Now this is like asking for a political spot survey. I mean, at the moment, whic
 Numerically, as far as human beings are concerned, Satan is winning.
 
 [01:09:44] Art Bell:  
-Really. All right. Thank you, Leonard. So the devil is winning. What do you think the score is, folks. Is it halftime, or is it past halftime? Is it like thirty-one to three in the third quarter, the devil, or have we not yet reached halftime? If there is a battle, as Leonard suggests, there is. What do you think the score is right now? We'll be right back. West of the Rockies, you're on the air. Hello.
+Really. All right. Thank you, Leonard. So the devil is winning. What do you think the score is, folks. Is it halftime, or is it past halftime? Is it like thirty-one to three in the third quarter, the devil, or have we not yet reached halftime? If there is a battle, as Leonard suggests, there is. What do you think the score is right now? We'll be right back.
+
+[01:10:37] Art Bell:  
+West of the Rockies, you're on the air. Hello.
 
 [01:10:40] Caller 14 (Eric):  
 Hello, Eric from Bellingham, Washington.
@@ -1736,7 +1739,10 @@ The lost continent of Mu.
 Well, there's some very interesting things up there that shouldn't be, and I'm surprised that more people don't know about it.
 
 [01:54:24] Art Bell:  
-Well, all right, sir. There are things all over the world that should not be. I mean, look, the program the other night, I thought pointed out some awfully important things. How in the world could there be dinosaurs in the Antarctic? And when they open them up, they find well-preserved tropic flowers that these dinosaurs ate. How can that be? If the Antarctic has always been the Antarctic, there shouldn't have been dinosaurs there in the first place. Number one, and number two, they certainly could not have been eating flowers because flowers can't grow in that kind of ice. So there are a lot of challenges to traditional science out there. A lot of challenges, and a lot of things that are not properly explained. I mean, there's just simply no question about that. All right, look, we're going to break for a very quick moment here, and we'll be right back. What I'm doing tonight is trying to discuss all kinds of things without discussing politics. We'll get back to it. It's, but it's. I'll tell you, it's like I've had it right up to here with politics. I'm not particularly embracing anybody in the field right now. I consider the primaries the other day just a big reshuffle, and it's just sort of a. It's kind of a weak field in a lot of ways, and I. So I've had it up to here. Now I'll get interested again, I suppose, if the results in Georgia Reshuffle it in some new way, but you know you know that feeling where you've had it right up to here. We'll be right back. Wildcard line, you're on the air. Hello, Charlie.
+Well, all right, sir. There are things all over the world that should not be. I mean, look, the program the other night, I thought pointed out some awfully important things. How in the world could there be dinosaurs in the Antarctic? And when they open them up, they find well-preserved tropic flowers that these dinosaurs ate. How can that be? If the Antarctic has always been the Antarctic, there shouldn't have been dinosaurs there in the first place. Number one, and number two, they certainly could not have been eating flowers because flowers can't grow in that kind of ice. So there are a lot of challenges to traditional science out there. A lot of challenges, and a lot of things that are not properly explained. I mean, there's just simply no question about that. All right, look, we're going to break for a very quick moment here, and we'll be right back. What I'm doing tonight is trying to discuss all kinds of things without discussing politics. We'll get back to it. It's, but it's. I'll tell you, it's like I've had it right up to here with politics. I'm not particularly embracing anybody in the field right now. I consider the primaries the other day just a big reshuffle, and it's just sort of a. It's kind of a weak field in a lot of ways, and I. So I've had it up to here. Now I'll get interested again, I suppose, if the results in Georgia Reshuffle it in some new way, but you know you know that feeling where you've had it right up to here. We'll be right back.
+
+[01:56:28] Art Bell:  
+Wildcard line, you're on the air. Hello, Charlie.
 
 [01:56:31] Caller 25 (Charlie):  
 Hey. Part of the so-called crisis, I think Bill Clinton is going to do the right thing. Personally, I think he'll he'll go along his same lines and not take your advice, which he hasn't since he's been in office. Actually,
@@ -2581,57 +2587,66 @@ Right.
 So I just thought that was very interesting. That you know that that there's maybe another explanation that maybe the Earth isn't as old as we think. And your guest on Dreamland kind of alluded to maybe our dating system, our dating techniques are not as accurate as we think.
 
 [02:32:35] Art Bell:  
-Well, you could easily be correct. We just don't know. There seems to be an awful lot of evidence, though. I don't see how you can ignore, for example, the limestone layers that were lifted, showing human and dinosaur footprints together. I still think if they measured the human's footprints, they would have found that he was in fact running, probably just a nip or so ahead of the Tyrannosaurus rex. We'll be right back. Ah, the last hour cometh. The last live hour, live all night talk radio, because this radio station cares enough to have it on instead of the others that repeat endlessly. We are here, actually here right now, flesh and blood. Have somebody named Jim on video, and I brought my 17-pound cat in, showed him to Jim here a few minutes ago. "Aloha, Art. Did you ever stop to think that the cursed envelope you received yesterday contained the curse of immortality?" That's Dean from Hawaii, the islands, where they know about these things. And the person who sent me this envelope curse should really, really be wary, because my wife is from the islands, and my wife, well, I, I hate. While I might be a 99th degree Mason, what arrived in that envelope is going to go powering its way back to the sender with a lightning bolt delivered by my wife, who knows how to deliver these kinds of things. "Dear Art, there have been a number of occurrences where young children have died of old age." This is really an interesting fact, and this person is correct. "There have been a number of occurrences where young children have died of old age. There is a genetic foul up in their genes, causing them to age rapidly." That's absolutely correct. "This same genetic anomaly could probably mutate in the opposite direction and cause longevity, if not immortality. Signed, Jim." Jim, you're exactly right. It is the argument that I have been making right along. We know that the aging process is keyed genetically, and as you point out, the aging children are evidence of that fact. And as I have tried to point out, there seems to be an exception to nearly any rule anybody talks about on the face of the globe. There are exceptions here and there. So why not in this area? It's entirely possible. Entirely possible. East of the Rockies, you're on the air. Hi. Hello. Goodbye. First time caller line. You're on the air. Hi.
+Well, you could easily be correct. We just don't know. There seems to be an awful lot of evidence, though. I don't see how you can ignore, for example, the limestone layers that were lifted, showing human and dinosaur footprints together. I still think if they measured the human's footprints, they would have found that he was in fact running, probably just a nip or so ahead of the Tyrannosaurus rex. We'll be right back. Ah, the last hour cometh. The last live hour, live all night talk radio, because this radio station cares enough to have it on instead of the others that repeat endlessly. We are here, actually here right now, flesh and blood. Have somebody named Jim on video, and I brought my 17-pound cat in, showed him to Jim here a few minutes ago. "Aloha, Art. Did you ever stop to think that the cursed envelope you received yesterday contained the curse of immortality?" That's Dean from Hawaii, the islands, where they know about these things. And the person who sent me this envelope curse should really, really be wary, because my wife is from the islands, and my wife, well, I, I hate. While I might be a 99th degree Mason, what arrived in that envelope is going to go powering its way back to the sender with a lightning bolt delivered by my wife, who knows how to deliver these kinds of things. "Dear Art, there have been a number of occurrences where young children have died of old age." This is really an interesting fact, and this person is correct. "There have been a number of occurrences where young children have died of old age. There is a genetic foul up in their genes, causing them to age rapidly." That's absolutely correct. "This same genetic anomaly could probably mutate in the opposite direction and cause longevity, if not immortality. Signed, Jim." Jim, you're exactly right. It is the argument that I have been making right along. We know that the aging process is keyed genetically, and as you point out, the aging children are evidence of that fact. And as I have tried to point out, there seems to be an exception to nearly any rule anybody talks about on the face of the globe. There are exceptions here and there. So why not in this area? It's entirely possible. Entirely possible.
 
-[02:35:30] Caller 37 (Jay):  
+[02:35:22] Art Bell:  
+East of the Rockies, you're on the air. Hi.
+
+[02:35:25] Caller 37:  
+Hello.
+
+[02:35:26] Art Bell:  
+Goodbye. First time caller line. You're on the air. Hi.
+
+[02:35:30] Caller 38 (Jay):  
 Hi, my name is Jay, and I'm down here in Baton Rouge, Louisiana.
 
 [02:35:34] Art Bell:  
 Well, good. Welcome to the program.
 
-[02:35:36] Caller 37 (Jay):  
+[02:35:36] Caller 38 (Jay):  
 I've been trying to reach you for a while there. You know, there's been an earthquake up there near the North Pole on the 28th.
 
 [02:35:48] Art Bell:  
 Yesterday.
 
-[02:35:49] Caller 37 (Jay):  
+[02:35:49] Caller 38 (Jay):  
 Ah, yeah, there was one yesterday up at the near the North Pole.
 
 [02:35:53] Art Bell:  
 Now I did not know that. No, I got no report on that, sir.
 
-[02:35:57] Caller 37 (Jay):  
+[02:35:57] Caller 38 (Jay):  
 I got the coordinates wrote down here somewhere.
 
 [02:36:00] Art Bell:  
 How big of an earthquake?
 
-[02:36:00] Caller 37 (Jay):  
+[02:36:00] Caller 38 (Jay):  
 It was a 6.3, and I didn't quite get the location. I got it from a little hotline number I called, and it was near the center near 1.7 North and 125.9 East.
 
 [02:36:22] Art Bell:  
 That is totally bizarre.
 
-[02:36:25] Caller 37 (Jay):  
+[02:36:25] Caller 38 (Jay):  
 And it was a pretty strong quake for the North Pole, and I don't know.
 
 [02:36:30] Ross Mitchell (recording):  
 Call us toll free at 1-800-618-8255.
 
-[02:36:33] Caller 37 (Jay):  
+[02:36:33] Caller 38 (Jay):  
 Something pretty big there.
 
 [02:36:37] Art Bell:  
 The word you wanted to use there was shoot.
 
-[02:36:40] Caller 37 (Jay):  
+[02:36:40] Caller 38 (Jay):  
 Yeah, just a whole bunch. Sorry about that. I tell you what.
 
 [02:36:43] Art Bell:  
 All right, I heard it. I took it out. Thank you.
 
-[02:36:46] Caller 37 (Jay):  
+[02:36:46] Caller 38 (Jay):  
 Escalian, Escalian would. If you get a hold of him, I'd like to know if he has any more predictions about maybe perhaps central Louisiana, around Louisiana, and the New Madrid fault line?
 
 [02:36:58] Art Bell:  
@@ -2639,217 +2654,217 @@ All right, sir. I'll see what I can do for you. Now, see, I hadn't heard that. T
 
 That's a serious fax. There are people very seriously involved in this and who very seriously believe or claim to be immortal. Quite a number of them. It's an amazing topic. I don't know where it came from. I don't know how it got on the show, but here we are once again west of the Rocky. First-time callers, area 702-727-1222. I had to take it out, Dan. Let's start all over again, fresh. Your first name is Dan, without your last name, and where are you calling from?
 
-[02:39:45] Caller 38 (Dan):  
+[02:39:45] Caller 39 (Dan):  
 Tacoma, Washington.
 
 [02:39:46] Art Bell:  
 All right.
 
-[02:39:47] Caller 38 (Dan):  
+[02:39:47] Caller 39 (Dan):  
 Yeah, your program is pretty good. I've been listening to you for a couple of years now, and this is my night off, so I decided I'd call you.
 
 [02:39:54] Art Bell:  
 Ah,
 
-[02:39:56] Caller 38 (Dan):  
+[02:39:56] Caller 39 (Dan):  
 Great, huh? I think all these immortals are kooks.
 
 [02:39:59] Art Bell:  
 Maybe.
 
-[02:40:00] Caller 38 (Dan):  
+[02:40:00] Caller 39 (Dan):  
 Yeah, well.
 
 [02:40:01] Art Bell:  
 That's probably what they want you to think.
 
-[02:40:03] Caller 38 (Dan):  
+[02:40:03] Caller 39 (Dan):  
 I think they'd reveal themselves if they really were.
 
 [02:40:09] Art Bell:  
 No, they wouldn't.
 
-[02:40:10] Caller 38 (Dan):  
+[02:40:10] Caller 39 (Dan):  
 Yeah. Oh well. As far as this presidential stuff, I know you don't want to hear it, but I really want Buchanan to win. I know he's a little radical, but I think we need something a little on the radical side to get the country back on an even keel. What do you think?
 
 [02:40:26] Art Bell:  
 Well, I have areas of it of disagreement with Pat.
 
-[02:40:31] Caller 38 (Dan):  
+[02:40:31] Caller 39 (Dan):  
 Yeah. Well, sort of. Why? But you know, I think maybe try to get it back in the center. I think it's a little too far left right now, but anyway,
 
 [02:40:41] Art Bell:  
 I'm I I've got to be honest. I I'm not really behind any of the candidates to speak of. I'm not really happy with the present field at all, and I wish there would be somebody else.
 
-[02:40:52] Caller 38 (Dan):  
+[02:40:52] Caller 39 (Dan):  
 Yeah, like Harry Brown, maybe.
 
 [02:40:55] Art Bell:  
 No, I have more disagreements with Harry than I do Pat. Oh my! No, I'm not a radical, sir. I on the other hand, I went for Ross Perot because of the same reason that you're going for Pat. I thought Ross would go to the White House and shake them all up, and it'd be a good thing.
 
-[02:41:15] Caller 38 (Dan):  
+[02:41:15] Caller 39 (Dan):  
 Yeah.
 
 [02:41:15] Art Bell:  
 But I'm not. Somehow, for me, thank you very much. As a Ross Perot supporter at at one time, I don't translate that support to Pat Buchanan. I don't know why, because Buchanan was supposed to pick up a lot of support from Perot people, and I was at one time a Perot person. God, I thrashed it out. That that killed me. That election killed me in more ways than one. I thought about that every night for the longest time and agonized over how I was going to vote. And I'm sure it'll come to that again. But you know, there's a lot of time between now and election day, and I don't know about you, but I can't stand the possibility of being able to talk about nothing else between now and election day. And I'm not going to let it happen. It's like tonight. It's like I had it right up to here with politics, and all of a sudden I needed a break. And I made again tomorrow night. Maybe even the next night. I don't know. Well, the next night I'll be off. West of the Rockies, you're on the air. Hello.
 
-[02:42:27] Caller 39 (Reggie):  
+[02:42:27] Caller 40 (Reggie):  
 Ah, good morning, Art. Good morning to you. This is Reggie. I'm calling from the San Francisco Bay Area.
 
 [02:42:33] Art Bell:  
 Yes, sir.
 
-[02:42:37] Caller 39 (Reggie):  
+[02:42:37] Caller 40 (Reggie):  
 I got in a phone call during the last ten minutes of the last program that Doctor Begich was on.
 
 [02:42:45] Art Bell:  
 Yes.
 
-[02:42:46] Caller 39 (Reggie):  
+[02:42:46] Caller 40 (Reggie):  
 And after the program was over, I went ahead and started reading a book that I started reading just a few hours before that.
 
 [02:42:57] Art Bell:  
 What book is that, sir?
 
-[02:42:58] Caller 39 (Reggie):  
+[02:42:58] Caller 40 (Reggie):  
 It's called Time, Space, and the Mind.
 
 [02:43:02] Art Bell:  
 Okay.
 
-[02:43:03] Caller 39 (Reggie):  
+[02:43:03] Caller 40 (Reggie):  
 And the reason I ask is right before, I believe that sometime during that particular program, Doctor Begich mentioned that he wanted to go into the application of lasers and acupuncture points.
 
 [02:43:16] Art Bell:  
 Yes.
 
-[02:43:17] Caller 39 (Reggie):  
+[02:43:17] Caller 40 (Reggie):  
 Okay. This book is written by Doctor Irving Oyle.
 
 [02:43:21] Art Bell:  
 Yes.
 
-[02:43:22] Caller 39 (Reggie):  
+[02:43:22] Caller 40 (Reggie):  
 Would you by chance be mentioned on page 123?
 
 [02:43:27] Art Bell:  
 Would I be mentioned?
 
-[02:43:28] Caller 39 (Reggie):  
+[02:43:28] Caller 40 (Reggie):  
 Correct.
 
 [02:43:29] Art Bell:  
 Why? What does he mention?
 
-[02:43:31] Caller 39 (Reggie):  
+[02:43:31] Caller 40 (Reggie):  
 It has a very short conversation, if I can quote.
 
 [02:43:35] Art Bell:  
 Go ahead.
 
-[02:43:35] Caller 39 (Reggie):  
+[02:43:35] Caller 40 (Reggie):  
 It says, "Hi." This is quoting from the book. The telephone interrupts my reverie. Hi, it says. My name is Art. The voice says it belongs to a journalist reporter. It does a nightly radio show. We reach the entire Western United States. He read Mrs. Fix's article in the Chronicle. I'd like to talk to you about it on the air. Since I don't feel like much like driving to San Francisco for a broadcast, which runs from 8 p.m. to midnight, and it goes on, but it does sound like you.
 
 [02:44:11] Art Bell:  
 It does, huh?
 
-[02:44:12] Caller 39 (Reggie):  
+[02:44:12] Caller 40 (Reggie):  
 Yes, it does.
 
 [02:44:13] Art Bell:  
 But I never broadcast from eight to midnight.
 
-[02:44:15] Caller 39 (Reggie):  
+[02:44:15] Caller 40 (Reggie):  
 Uh huh. Well, this was written. Let me check. I believe in 1976 or thereabouts. Copyright 1976 by Celestial Arts.
 
 [02:44:27] Art Bell:  
 Well, let me think about that. I don't think it's me. You're right. It certainly sounds like me. Now let's see. Could I have? I'm going to have to think about the dates a little bit. Heard in the Bay Area then, possibly. 76. It could have been. It could have been. I'm going to have to do some reminiscing about dates. I'm really lousy on dates. But it is. It is just barely possible, actually. East of the Rockies, you're on the air. Hi.
 
-[02:45:01] Caller 40 (Wally):  
+[02:45:01] Caller 41 (Wally):  
 Yeah. Good morning, Art. This is Wally from WODT. Who Dat? New Orleans.
 
 [02:45:07] Art Bell:  
 Ah, New Orleans. Yes, sir.
 
-[02:45:07] Caller 40 (Wally):  
+[02:45:07] Caller 41 (Wally):  
 Yes, sir. I just want to ask you a question. Twice you referred to, well, matter of fact, several times you referred to yourself as a mason, ninety-ninth degree, sir. Ninety-ninth degree, right? So you are a traveling man. Let me ask you this. Also, you said something about you were into this Illuminati.
 
 [02:45:27] Art Bell:  
 Oh yes.
 
-[02:45:27] Caller 40 (Wally):  
+[02:45:27] Caller 41 (Wally):  
 Could you explain to me what that is? I'm not familiar with that.
 
 [02:45:30] Art Bell:  
 No, I can't.
 
-[02:45:31] Caller 40 (Wally):  
+[02:45:31] Caller 41 (Wally):  
 You can't? Okay.
 
 [02:45:33] Art Bell:  
 Well, I appreciate it. Something that secret, you know. You want to see me turned into dust? No,
 
-[02:45:42] Caller 40 (Wally):  
+[02:45:42] Caller 41 (Wally):  
 We already had Ash Wednesday last week.
 
 [02:45:44] Art Bell:  
 That's right. You did.
 
-[02:45:45] Caller 40 (Wally):  
+[02:45:45] Caller 41 (Wally):  
 We sure did.
 
 [02:45:46] Art Bell:  
 So you need me here on the radio? You don't need me as dust.
 
-[02:45:48] Caller 40 (Wally):  
+[02:45:48] Caller 41 (Wally):  
 Yeah, you're right about that.
 
 [02:45:49] Art Bell:  
 All right, there you are. Nor can I explain my CIA involvement. Nor can I explain my Council on Foreign Relations involvement, or any of the rest of it, for obvious reasons. You all know that I'm right about that. You know what would happen if I talked about it. West of the Rockies, you're on the air. Hello.
 
-[02:46:12] Caller 41:  
+[02:46:12] Caller 42:  
 Yes, Mister Bell, calling from South Dakota. Hi, you this morning.
 
 [02:46:14] Art Bell:  
 I'm very well. Welcome. Where in South Dakota, Pratel, would you be?
 
-[02:46:18] Caller 41:  
+[02:46:18] Caller 42:  
 Beautiful downtown Black Hills. Black Hills. Yeah, you know Mount Rushmore and all the national shrine and all that.
 
 [02:46:23] Art Bell:  
 Oh yes, indeed, and place of recent voting for Bob Dole. Unfortunately.
 
-[02:46:29] Caller 41:  
+[02:46:29] Caller 42:  
 At any rate, did you get a good answer on the boys that flew down in the Cuban got shot down and the legalities of their flight plan?
 
 [02:46:37] Art Bell:  
 Well, I think I know. They filed a flight plan for elsewhere, and then flew down to below the twenty-fourth parallel, but still apparently outside of the twelve-mile claimed limit of Cuba, right?
 
-[02:46:52] Caller 41:  
+[02:46:52] Caller 42:  
 That's correct. But as I understand, it was a warning area. Now look, that's not really legitimate. Warning area is one thing. Yes, but it's not.
 
 [02:47:03] Art Bell:  
 It's not a shootdown area.
 
-[02:47:04] Caller 41:  
+[02:47:04] Caller 42:  
 Oh no, no. But what I was going to say was, if they took a flight plan from point A to point A and round robin into the warning area,
 
 [02:47:11] Art Bell:  
 Yeah,
 
-[02:47:11] Caller 41:  
+[02:47:11] Caller 42:  
 As long as they have the controlling facility's approval, that's okay. Now, if they went from point A to point B, I'm sure
 
 [02:47:17] Art Bell:  
 They didn't, sir.
 
-[02:47:18] Caller 41:  
+[02:47:18] Caller 42:  
 Oh, they didn't. Well, if they went from point A to point B with a VFR flight plan,
 
 [02:47:22] Art Bell:  
 Yeah,
 
-[02:47:23] Caller 41:  
+[02:47:23] Caller 42:  
 They could go through there, but they shouldn't have their hands slapped.
 
 Because a warning area is used; it's either hot or cold. And if the governing facility, which is the United States, which more than likely it was,
@@ -2857,37 +2872,37 @@ Because a warning area is used; it's either hot or cold. And if the governing fa
 [02:47:34] Art Bell:  
 Yeah,
 
-[02:47:35] Caller 41:  
+[02:47:35] Caller 42:  
 And if it was cold, and they went through there,
 
 [02:47:37] Art Bell:  
 Yeah,
 
-[02:47:37] Caller 41:  
+[02:47:37] Caller 42:  
 VFR, they shouldn't have any problem.
 
 [02:47:40] Art Bell:  
 Well,
 
-[02:47:41] Caller 41:  
+[02:47:41] Caller 42:  
 I think they're going back Saturday. Whatever technicalities you want to talk about, yeah, well, they're going back Saturday.
 
 [02:47:48] Art Bell:  
 So the question is, what do we do? I mean, are we going to send up some planes and protect them, or are we going to allow them to be shot down, or are we going to keep them on the ground? What do we do?
 
-[02:47:58] Caller 41:  
+[02:47:58] Caller 42:  
 Yeah, they they have every right to fly as anyone else, and knowing that the Navy has quite a few vessels down there coming out of Gitmo.
 
 [02:48:05] Art Bell:  
 Yep.
 
-[02:48:05] Caller 41:  
+[02:48:05] Caller 42:  
 It. Well, the big question is. and it's going to be a tough decision in Washington. Are you either protect them, or you let them fly and get shot down? I'll tell you, if they get shot down and the U.S. does nothing, Mr. Clinton will not be able to be elected dog catcher in Florida. That's no joke. Well, Bill Bozo shouldn't have been elected in the first place. Well, look, it's no easy decision. That's true. I'm not. I'm not real happy with this president either. But that's a tough
 
 [02:48:35] Art Bell:  
 Decision, and I think he's got to put planes in the air.
 
-[02:48:39] Caller 41:  
+[02:48:39] Caller 42:  
 I I agree. And you know what? And as far as let me tell you, if the MiGs come out to play, and we shoot a couple of them down, the man you referred to as Bozo, his stock is going to go up about 20%.
 
 [02:48:52] Art Bell:  
@@ -2896,7 +2911,7 @@ Yes, unfortunately.
 [02:48:55] Art Bell:  
 Have a good morning.
 
-[02:48:56] Caller 41:  
+[02:48:56] Caller 42:  
 You too, sir. Bye.
 
 [02:48:59] Art Bell:  
@@ -2905,61 +2920,61 @@ I mean, that's just the truth. That's the way things work, and you all know it.
 [02:49:22] Art Bell:  
 West of the Rockies, you're on the air. Hello.
 
-[02:49:24] Caller 42 (Ann):  
+[02:49:24] Caller 43 (Ann):  
 Oh, hi, Art. This is Ann from Eugene, Oregon.
 
 [02:49:27] Art Bell:  
 Hello, Ann.
 
-[02:49:28] Caller 42 (Ann):  
+[02:49:28] Caller 43 (Ann):  
 How you doing?
 
 [02:49:29] Art Bell:  
 Okay.
 
-[02:49:30] Caller 42 (Ann):  
+[02:49:30] Caller 43 (Ann):  
 Good. Gee, I'm glad I got to catch you. I lost you last night.
 
 [02:49:34] Art Bell:  
 You lost me?
 
-[02:49:35] Caller 42 (Ann):  
+[02:49:35] Caller 43 (Ann):  
 Yeah. KPNW got a transformer knocked over by a or a line anyway, knocked over by our snowstorm.
 
 [02:49:46] Art Bell:  
 Oh, yes.
 
-[02:49:47] Caller 42 (Ann):  
+[02:49:47] Caller 43 (Ann):  
 So we lost you.
 
 [02:49:49] Art Bell:  
 Well, I'm glad they got it repaired.
 
-[02:49:51] Caller 42 (Ann):  
+[02:49:51] Caller 43 (Ann):  
 Oh, me too. I couldn't couldn't have two nights without listening to you.
 
 [02:49:58] Art Bell:  
 Very kind. Thank you.
 
-[02:49:58] Caller 42 (Ann):  
+[02:49:58] Caller 43 (Ann):  
 Oh, so good to have you on our our on coast to coast here Eugene. That's wonderful. We've had some strange weather here,
 
 [02:50:08] Art Bell:  
 Ma'am. There has been strange weather here. It was snowing. There's been strange weather everywhere.
 
-[02:50:15] Caller 42 (Ann):  
+[02:50:15] Caller 43 (Ann):  
 Yeah, you even got some, didn't you?
 
 [02:50:17] Art Bell:  
 Oh, absolutely. No one's
 
-[02:50:19] Caller 42 (Ann):  
+[02:50:19] Caller 43 (Ann):  
 Ever eaten.
 
 [02:50:19] Art Bell:  
 Oh, look, it's a weird year, and it's leading up to something. Look, I've got a break. Do you want to hold on?
 
-[02:50:25] Caller 42 (Ann):  
+[02:50:25] Caller 43 (Ann):  
 Oh, sure.
 
 [02:50:25] Art Bell:  
@@ -2968,49 +2983,49 @@ All right, sure. It's getting strange out there, and I'll bet you this coming hu
 [02:51:26] Art Bell:  
 This is from Mexico. "Hello, Mr. Bell, Raúl from Tijuana. You've got a great show. I know why NASA lost their satellite. It's because someone forgot to tie down the cable to the rail on the shuttle. Kind of like losing a kite. That's why NASA says they don't know what could have happened. If I'm wrong, maybe some alien was playing target practice with the cable. Did you know there have been some small quakes near Ensenada in Mexicali? Remember the thermal vents? Something is going on." Yes, Raúl. Raúl, I know. I know. There is something going on. Something is coming north, Raúl. On up through Mexico. It's coming this way. Something big, and something shaky. You don't have to be Gordon Michael Scallion to read the map and watch the march. West of the Rockies, you're back on the air again. Thank you for waiting.
 
-[02:52:33] Caller 42 (Ann):  
+[02:52:33] Caller 43 (Ann):  
 Oh, thank you for letting me stay on.
 
 [02:52:35] Art Bell:  
 You bet.
 
-[02:52:36] Caller 42 (Ann):  
+[02:52:36] Caller 43 (Ann):  
 I watched the broadcast tonight of the prophecy thing.
 
 [02:52:44] Art Bell:  
 Oh yes, I have it on tape. I'm going to watch it later.
 
-[02:52:47] Caller 42 (Ann):  
+[02:52:47] Caller 43 (Ann):  
 Good. It's pretty good. I missed the first part of it because I had it on the wrong station or on the wrong channel. Of course, naturally, if there's something I want to watch, I've always got it. Of course.
 
 [02:52:58] Art Bell:  
 Well, they usually hold the best for last, so I doubt you miss much.
 
-[02:53:01] Caller 42 (Ann):  
+[02:53:01] Caller 43 (Ann):  
 I was glad to see Scallion on it. That was great. I was wondering what he looked like. Was nice.
 
 [02:53:07] Art Bell:  
 Does he look like you imagine him to be?
 
-[02:53:10] Caller 42 (Ann):  
+[02:53:10] Caller 43 (Ann):  
 Basically, yeah. Pretty basically.
 
 [02:53:13] Art Bell:  
 Does he have a pretty cool prophet look to him?
 
-[02:53:16] Caller 42 (Ann):  
+[02:53:16] Caller 43 (Ann):  
 Looks like a pretty ordinary man to me. What do I know?
 
 [02:53:21] Art Bell:  
 Well, I think the outside is not what counts for a prophet. It seems so.
 
-[02:53:26] Caller 42 (Ann):  
+[02:53:26] Caller 43 (Ann):  
 It's what what's inside. There was a, excuse me. There was a a mammoth found years back. I remember, and it had still had flowers in its mouth.
 
 [02:53:41] Art Bell:  
 That's right.
 
-[02:53:42] Caller 42 (Ann):  
+[02:53:42] Caller 43 (Ann):  
 Along, you know, so it's not. What they just found recently isn't any surprise, you know. I've been reading this kind of stuff for years.
 
 [02:53:53] Art Bell:  
@@ -3018,103 +3033,103 @@ Yes, and of course, once-thank you very much-the desert was covered with water. 
 
 Here's somebody who says that I should be using "Won't Get Fooled Again" by The Who. And they're probably right. If somebody wants to send me "Won't Get Fooled Again" by The Who, I'll use it. The other ones that I would like to have, the other pieces of bumper music, "In the Year 2525" by Zager and Evans. I'd like to have that one. And there are a couple of others, but "Won't Get Fooled Again" be really good for the year of politics. Think of the words, and I'll get on my knees and pray we don't get fooled again. Meet the new boss, same as the old boss, Jim in L.A. Even made all that rhyme. That's true. It is true, isn't it? That would that would work. That'd work very well. Somebody send me a copy of "Won't Get Fooled Again" by The Who, which was a great tune anyway, and I'll use it. What else would be good? The year 25, 25. five. That'd be great, Zager and Evans. Gotta remember, I've got a long rock and roll history behind me, and so a lot of these things appeal to me, and a lot of them make sense too. Wildcard line, you're on the air. Hello.
 
-[02:55:35] Caller 43 (Dave):  
+[02:55:35] Caller 44 (Dave):  
 Art, bus driver Dave up here in Seattle.
 
 [02:55:37] Art Bell:  
 Hello there. What's going on?
 
-[02:55:39] Caller 43 (Dave):  
+[02:55:39] Caller 44 (Dave):  
 Oh, not a whole lot. I was listening to all this conspiracy stuff on Masonry here tonight, and I've been a Mason for twenty five years.
 
 [02:55:48] Art Bell:  
 Bet you're not ninety nine degree though.
 
-[02:55:50] Caller 43 (Dave):  
+[02:55:50] Caller 44 (Dave):  
 No, just thirty seconds. And look at me, Art. Is people won't stop to think our founding fathers that wrote up the Constitution. Most of them were Masons.
 
 [02:56:01] Art Bell:  
 That's right.
 
-[02:56:02] Caller 43 (Dave):  
+[02:56:02] Caller 44 (Dave):  
 And the ones that the Boston Tea Party-they officially closed the meeting 20 years ago because they couldn't get back to their lodge in time to close the meeting. And people don't stop to think: Shriners are Masons. They have children's burn hospitals. The Scottish Rite, your 4th through 32nd degree Masons, they sponsor speech clinics for kids who.
 
 [02:56:31] Art Bell:  
 They're absolutely correct. I mean, they do. Thank you very much, Mr. Driver, Dave. They do all kinds of good things. But you see, you cannot tell the people who think that the Masons have a very secret sub-agenda that is covered up by the apparent good works that they do, and so I have given up trying. I don't fight that fight anymore. If you want to think that there's a great conspiracy involving the Masons, then fine. Go right ahead. Nothing I say is going to change your mind anyway. People used to call me up all the time and tell me that I'm a CIA agent. So I said, "What the hell?" and I gave up arguing against it. I just tell me I am. Kind of stops them cold. I mean, what are they going to say? Really, they usually say, "Really, are you?" And they buy it. It's just like the guy who called earlier. You're really a 99 degree Mason. Well, yes, I am. Wow. Well, tell me about it. Well, I can't. Of course, you know I can't. They, they always sort of go, yeah, of course, I do understand. Thank you, and they go away, happy, in their belief. So who am I to argue otherwise? East of the Rockies, you're on the air. Hello.
 
-[02:57:52] Caller 44:  
+[02:57:52] Caller 45:  
 Yeah, that was west of the Rockies, right?
 
 [02:57:55] Art Bell:  
 No, east.
 
-[02:57:56] Caller 44:  
+[02:57:56] Caller 45:  
 Oh man, I'm in the middle of Nevada.
 
 [02:57:58] Art Bell:  
 Well, you're calling way the wrong number.
 
-[02:58:00] Caller 44:  
+[02:58:00] Caller 45:  
 Oh.
 
 [02:58:01] Art Bell:  
 Listen on the air, and I'll give you the number. If you're west of the Rockies, your number is 1-800-825-503... Oh, whoops. See now you've got me doing it. If you're west of the Rockies, it's 1-800-618-8255. east of the Rockies, is 1-800-825-5033. First time caller line, you're on the air.
 
-[02:58:28] Caller 45 (Rich):  
+[02:58:28] Caller 46 (Rich):  
 Hi, Art. This is Rich from San Jose.
 
 [02:58:30] Art Bell:  
 How you doing?
 
-[02:58:30] Caller 45 (Rich):  
+[02:58:30] Caller 46 (Rich):  
 Hi. I just thought there was an article in my paper today that I thought you'd be really interested in.
 
 [02:58:34] Art Bell:  
 Okay.
 
-[02:58:35] Caller 45 (Rich):  
+[02:58:35] Caller 46 (Rich):  
 It's a small article, but the title says "Pig Epidemic Strikes in Remote Indonesia."
 
 [02:58:40] Art Bell:  
 Pig epidemic.
 
-[02:58:42] Caller 45 (Rich):  
+[02:58:42] Caller 46 (Rich):  
 Yeah, it says a respiratory disease maybe that may be spread by pigs has killed 177 people in a remote region of New Guinea.
 
 [02:58:49] Art Bell:  
 You're kidding.
 
-[02:58:51] Caller 45 (Rich):  
+[02:58:51] Caller 46 (Rich):  
 Yeah, and it's just funny because you're talking about you know the pig parts, and here's one of those little stories.
 
 [02:58:56] Art Bell:  
 You mean my eulogy here?
 
-[02:58:57] Caller 45 (Rich):  
+[02:58:57] Caller 46 (Rich):  
 Yeah, that came up, and the National Health Department denies it's an epidemic. They claim the deaths have took place over three years, but the chief of the county says they've happened in the past two months. So,
 
 [02:59:11] Art Bell:  
 Well, that's a lot of people to die. I mean, unless it was a pig stampede or something.
 
-[02:59:15] Caller 45 (Rich):  
+[02:59:15] Caller 46 (Rich):  
 Yeah, so it's a little, I guess, little misinformation. And I just saw the article and was like, I'm sure you must be interested in this.
 
 [02:59:21] Art Bell:  
 I am interested in it. A pig respiratory ailment that has apparently been transferred and killed. How many again? A hundred and.
 
-[02:59:29] Caller 45 (Rich):  
+[02:59:29] Caller 46 (Rich):  
 Hundred and seventy-seven. That's a lot of people. Yeah, they say it causes difficulty in breathing, followed by coughing up blood and then death.
 
 [02:59:37] Art Bell:  
 Great.
 
-[02:59:38] Caller 45 (Rich):  
+[02:59:38] Caller 46 (Rich):  
 Yeah. So I just, just little thing I thought you'd like to know about.
 
 [02:59:42] Art Bell:  
 All right. Well, I I'll sleep tighter now, sir. Thank you very much.
 
-[02:59:45] Caller 45 (Rich):  
+[02:59:45] Caller 46 (Rich):  
 Just don't get any of those, you know, pig parts, you know, going to you.
 
 [02:59:48] Art Bell:  
@@ -3125,199 +3140,199 @@ There are a lot more viruses and things that are going on right now, and it keep
 [03:00:47] Art Bell:  
 West of the Rockies, you're on the air.
 
-[03:00:50] Caller 46 (Michael):  
+[03:00:50] Caller 47 (Michael):  
 Well, I gotta tell you, how you doing, Art?
 
 [03:00:52] Art Bell:  
 I'm doing quite well.
 
-[03:00:53] Caller 46 (Michael):  
+[03:00:53] Caller 47 (Michael):  
 Where is the justice in this world? I've been trying since one thirty, and some guy gets in and has the wrong number.
 
 [03:00:59] Art Bell:  
 Yeah. You've been trying since one thirty.
 
-[03:01:03] Caller 46 (Michael):  
+[03:01:03] Caller 47 (Michael):  
 Mountain time.
 
 [03:01:05] Art Bell:  
 Mountain time. All right.
 
-[03:01:07] Caller 46 (Michael):  
+[03:01:07] Caller 47 (Michael):  
 I took a break at four o'clock.
 
 [03:01:08] Art Bell:  
 I see.
 
-[03:01:09] Caller 46 (Michael):  
+[03:01:09] Caller 47 (Michael):  
 Okay, three questions. I think I'm doing a research paper on the effects of talk. Oh, by the way, this is Michael. I'm calling from Nuttall Hall at Snow College in a little place called Ephraim, Utah. I was listening to you on KOB and switched over to KVEG when they.
 
 [03:01:29] Art Bell:  
 Yeah, I guess New Mexico comes really crashing into Utah, doesn't it?
 
-[03:01:36] Caller 46 (Michael):  
+[03:01:36] Caller 47 (Michael):  
 Oh man, I get it. You know, except when it when it's not fading out, it sounds like a local station here at night.
 
 [03:01:42] Art Bell:  
 Anyway, if you have three questions, we should.
 
-[03:01:45] Caller 46 (Michael):  
+[03:01:45] Caller 47 (Michael):  
 Okay, on my research paper, I'm doing it on talk radio and the effects of talk radio on Americans' lives and kind of how it saved AM radio. I was wondering if there's any sites on the on the email or internet. Like, I don't know if there's anything on your web page or anything that.
 
 [03:02:03] Art Bell:  
 Nothing that specifically addresses that, but it is a very interesting topic, and I would like to get a copy of your paper when you're done. Talk radio has indeed saved AM radio. There is no question about it. But if talk radio, and this is my little philosophy about it, if talk radio wants to remain on top,
 
-[03:02:22] Caller 46 (Michael):  
+[03:02:22] Caller 47 (Michael):  
 Yeah,
 
 [03:02:23] Art Bell:  
 It is going to have to diversify, and everybody is going to have to stop marching down the same trail that Rush Limbaugh has gone. And if they don't do that, it's not going to be on top very much longer.
 
-[03:02:38] Caller 46 (Michael):  
+[03:02:38] Caller 47 (Michael):  
 Well, you'd be the one to do it.
 
 [03:02:40] Art Bell:  
 Well, that's my philosophy, anyway. So there you are.
 
-[03:02:43] Caller 46 (Michael):  
+[03:02:43] Caller 47 (Michael):  
 Yeah. Okay. That's one. Another question.
 
 [03:02:47] Art Bell:  
 Yes. This would be two.
 
-[03:02:48] Caller 46 (Michael):  
+[03:02:48] Caller 47 (Michael):  
 Yes. On your book, the audio version.
 
 [03:02:52] Art Bell:  
 Yes, sir.
 
-[03:02:53] Caller 46 (Michael):  
+[03:02:53] Caller 47 (Michael):  
 I heard you mention a long time ago that it had to be abridged.
 
 [03:02:57] Art Bell:  
 Oh yes. Well, actually, it's abridged from the full version of the book, but it's still four and a half hours long. And there's a lot of things that I put into the audio book that I didn't put into the regular book simply because I got off on tangents.
 
-[03:03:13] Caller 46 (Michael):  
+[03:03:13] Caller 47 (Michael):  
 Oh, so you didn't just sit and read it?
 
 [03:03:15] Art Bell:  
 No. Oh hell no! How could I do that?
 
-[03:03:17] Caller 46 (Michael):  
+[03:03:17] Caller 47 (Michael):  
 Okay, I'm just wondering because I'm totally blind and I just was wondering.
 
 [03:03:21] Art Bell:  
 I mean, I did a lot of that. Don't get me wrong. But then I kind of branched out too. It was inevitable.
 
-[03:03:29] Caller 46 (Michael):  
+[03:03:29] Caller 47 (Michael):  
 So I so I may want somebody to read me the regular book also.
 
 [03:03:34] Art Bell:  
 Well, I would say you'll get things in the audio book that the people with the real book didn't get at all. In other words, audio clips that I used and different stuff that couldn't obviously could not be put into a book.
 
-[03:03:48] Caller 46 (Michael):  
+[03:03:48] Caller 47 (Michael):  
 Right.
 
 [03:03:49] Art Bell:  
 So both are worth it independently, actually.
 
-[03:03:52] Caller 46 (Michael):  
+[03:03:52] Caller 47 (Michael):  
 Great. Okay. And lastly, do you have any order that you answer your lines? Because I'm sure they're all just constantly ringing. Yeah.
 
 [03:04:01] Art Bell:  
 They are.
 
-[03:04:02] Caller 46 (Michael):  
+[03:04:02] Caller 47 (Michael):  
 And just kind of do them at random.
 
 [03:04:05] Art Bell:  
 Well, actually, what we try to do is answer the one that has been ringing the longest.
 
-[03:04:12] Caller 46 (Michael):  
+[03:04:12] Caller 47 (Michael):  
 Oh, okay. That's that's interesting.
 
 [03:04:14] Art Bell:  
 I tried to figure out the fair way to do it, and they cycle, you know, and after you've been ringing for a while, as you well know, you get cut off.
 
-[03:04:23] Caller 46 (Michael):  
+[03:04:23] Caller 47 (Michael):  
 Right. In fact, earlier tonight you answered. You know, I've been trying just here on the west of the Rockies line, and you answered. I think just as I was cut off because you're like west of the Rockies. Hello. Hello.
 
 [03:04:33] Art Bell:  
 I know.
 
-[03:04:34] Caller 46 (Michael):  
+[03:04:34] Caller 47 (Michael):  
 I'm like I was there.
 
 [03:04:35] Art Bell:  
 I know. I know. I've got to answer. Thank you. That is correct. It happens a lot, and it happens because we're doing unscreened calls. So a lot of times, just as that unfortunate moment comes when you get cut off, I go to the line, and nobody's there. It's risk you run, but it's no big deal. Wildcard line, you're on the air. Hi.
 
-[03:04:59] Caller 47 (Central Scrutinizer):  
+[03:04:59] Caller 48 (Central Scrutinizer):  
 Hello, Art, Central Scrutinizer, Anchorage, Alaska.
 
 [03:05:01] Art Bell:  
 Yes, sir.
 
-[03:05:02] Caller 47 (Central Scrutinizer):  
+[03:05:02] Caller 48 (Central Scrutinizer):  
 I I talked to you earlier, or well, I wrote a message for earlier. Seeing you on Vidian-that's a great concept and great idea. Everyone should have one in every home.
 
 [03:05:10] Art Bell:  
 Tell everybody. I mean, Vidian, you're right. I saw. I remember you called on Vidian, and you saw me. It's amazing, isn't it?
 
-[03:05:16] Caller 47 (Central Scrutinizer):  
+[03:05:16] Caller 48 (Central Scrutinizer):  
 Yeah, and well, the first time it was it was after four, and you wrote you had to go to breakfast, and I seen your cat in the background on your shoulder.
 
 [03:05:25] Art Bell:  
 Yeah, my cat's right on my shoulder. It's pretty weird.
 
-[03:05:28] Caller 47 (Central Scrutinizer):  
+[03:05:28] Caller 48 (Central Scrutinizer):  
 Yeah, it's pretty neat. But you know, I wanted to talk about you know this race thing. I'm I'm 26 years old, and I'm watching this presidential thing myself because I'm looking at the president that's going to lead us into the year 2000.
 
 [03:05:41] Art Bell:  
 And
 
-[03:05:41] Caller 47 (Central Scrutinizer):  
+[03:05:41] Caller 48 (Central Scrutinizer):  
 You know, if you want to get into quickening and stuff like that, I you know we're talking about the guy who's going to lead us into Nostradamus times. Oh yes. People look at all these type of you know things like the Bible and all these predictions. And if you look at what he predicted, we're coming close to that.
 
 [03:05:56] Art Bell:  
 We are certainly. And if you consider that we really are moving into the area of Nostradamus' predictions for the final brouhaha, then you know who might really be perfect to lead us there.
 
-[03:06:10] Caller 47 (Central Scrutinizer):  
+[03:06:10] Caller 48 (Central Scrutinizer):  
 Buchanan.
 
 [03:06:12] Art Bell:  
 No. No, Buchanan always tells the truth. You know, even if you don't like it or don't agree with it, the guy levels with you.
 
-[03:06:20] Caller 47 (Central Scrutinizer):  
+[03:06:20] Caller 48 (Central Scrutinizer):  
 Well, I don't like.
 
 [03:06:21] Art Bell:  
 The guy, the guy you'd really want to lead you into the end times would be Bill Clinton.
 
-[03:06:25] Caller 47 (Central Scrutinizer):  
+[03:06:25] Caller 48 (Central Scrutinizer):  
 Oh.
 
 [03:06:25] Art Bell:  
 Because he'd be telling you everything's cool, everything's all right.
 
-[03:06:29] Caller 47 (Central Scrutinizer):  
+[03:06:29] Caller 48 (Central Scrutinizer):  
 Right.
 
 [03:06:30] Art Bell:  
 Don't worry about it.
 
-[03:06:32] Caller 47 (Central Scrutinizer):  
+[03:06:32] Caller 48 (Central Scrutinizer):  
 Oh, that guy scares me.
 
 [03:06:33] Art Bell:  
 I feel your pain. Yeah, see the comment up there. I feel your pain. He'd usher it right in.
 
-[03:06:39] Caller 47 (Central Scrutinizer):  
+[03:06:39] Caller 48 (Central Scrutinizer):  
 Yeah. Well, you know, I like Buchanan's ideas with, you know, with with getting a hold on some of the, you know, like slapping tariffs down. I don't like the ideas of ending all trade, but I like the ideas of more stricter tariffs towards like Japan. I like the ideas.
 
 [03:06:56] Art Bell:  
 But he takes it, yes, sir. But he takes it too far.
 
-[03:07:00] Caller 47 (Central Scrutinizer):  
+[03:07:00] Caller 48 (Central Scrutinizer):  
 Right.
 
 [03:07:01] Art Bell:  
@@ -3326,121 +3341,121 @@ He takes it too far. I've really got to run. I'm terribly sorry, but he takes it
 [03:08:12] Art Bell:  
 East of the Rockies, you're on the air.
 
-[03:08:14] Caller 48 (Buck):  
+[03:08:14] Caller 49 (Buck):  
 Hi, Art. This is Buck down in W O D T country.
 
 [03:08:17] Art Bell:  
 Down in New Orleans, yes, sir.
 
-[03:08:20] Caller 48 (Buck):  
+[03:08:20] Caller 49 (Buck):  
 Art.
 
 [03:08:21] Art Bell:  
 Yes.
 
-[03:08:21] Caller 48 (Buck):  
+[03:08:21] Caller 49 (Buck):  
 This guy Wiley had me kind of puzzled here. Is Illuminati's are they devil worshippers?
 
 [03:08:28] Art Bell:  
 Sometimes.
 
-[03:08:29] Caller 48 (Buck):  
+[03:08:29] Caller 49 (Buck):  
 Sometimes. Okay, Art. Thanks. Can I say one more thing?
 
 [03:08:32] Art Bell:  
 Sure.
 
-[03:08:34] Caller 48 (Buck):  
+[03:08:34] Caller 49 (Buck):  
 Good night, America.
 
 [03:08:37] Art Bell:  
 Okay, well, you know, Illuminati's like everybody else-they put the pants on one leg at a time, as is the case with 99th degree Masons and CIA guys and. whole bunch-just people. West of the Rockies, you're on the air. Hello.
 
-[03:08:58] Caller 49 (Sig):  
+[03:08:58] Caller 50 (Sig):  
 Hello, Mister Bell. How are you doing?
 
 [03:08:59] Art Bell:  
 Okay.
 
-[03:09:00] Caller 49 (Sig):  
+[03:09:00] Caller 50 (Sig):  
 This is Sig in Seattle.
 
 [03:09:01] Art Bell:  
 Yes, Sig in Seattle.
 
-[03:09:02] Caller 49 (Sig):  
+[03:09:02] Caller 50 (Sig):  
 I'm wearing a 33 degree Mason ring on my chain on my neck that was my grandfather's.
 
 [03:09:09] Art Bell:  
 Uh huh.
 
-[03:09:10] Caller 49 (Sig):  
+[03:09:10] Caller 50 (Sig):  
 And my question is, I don't know if you're joking or not. There isn't really a 99th degree, is there?
 
 [03:09:16] Art Bell:  
 Of course there is.
 
-[03:09:17] Caller 49 (Sig):  
+[03:09:17] Caller 50 (Sig):  
 Are you joking? Aren't you?
 
 [03:09:19] Art Bell:  
 Why do you think that?
 
-[03:09:21] Caller 49 (Sig):  
+[03:09:21] Caller 50 (Sig):  
 I don't know. My dad, my dad always
 
 [03:09:22] Art Bell:  
 As a as a 33 degree Mason, 33rd degree Mason. Your dad? Well, of course he's not around to be able to tell you anymore. Right. But he would have had knowledge, not specific knowledge, but a kind of a general knowledge about those of us who are in these categories.
 
-[03:09:43] Caller 49 (Sig):  
+[03:09:43] Caller 50 (Sig):  
 The the upper echelon.
 
 [03:09:45] Art Bell:  
 Yes.
 
-[03:09:45] Caller 49 (Sig):  
+[03:09:45] Caller 50 (Sig):  
 Okay, sir. Thank you very much.
 
 [03:09:49] Art Bell:  
 That's it.
 
-[03:09:50] Caller 49 (Sig):  
+[03:09:50] Caller 50 (Sig):  
 That's it. I'm still confused.
 
 [03:09:53] Art Bell:  
 Well. That's. That's. We depend on that. Confusion. Without that factor, without confusion. We wouldn't be able to do the things we do as 99th degree Masons. First time caller line. You're on the air.
 
-[03:10:10] Caller 50:  
+[03:10:10] Caller 51:  
 Well, hi. Is this Art Bell?
 
 [03:10:12] Art Bell:  
 It is Art Bell. But you know what?
 
-[03:10:14] Caller 50:  
+[03:10:14] Caller 51:  
 What?
 
 [03:10:14] Art Bell:  
 The program's ending. Where are you?
 
-[03:10:16] Caller 50:  
+[03:10:16] Caller 51:  
 I'm in Nashville, Tennessee.
 
 [03:10:18] Art Bell:  
 All the way in Nashville, Tennessee.
 
-[03:10:20] Caller 50:  
+[03:10:20] Caller 51:  
 Yes.
 
 [03:10:20] Art Bell:  
 Well, you and WTN in Nashville, the mighty WTN, are going to get the honors tonight. Do you know what that is?
 
-[03:10:27] Caller 50:  
+[03:10:27] Caller 51:  
 Yes, I do.
 
 [03:10:29] Art Bell:  
 Boy, what a nice southern accent you have! All right, lay it on them.
 
-[03:10:33] Caller 50:  
+[03:10:33] Caller 51:  
 Okay. Good night, America.
 
 [03:10:35] Art Bell:  
