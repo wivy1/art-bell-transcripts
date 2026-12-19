@@ -484,19 +484,19 @@ Well, that's the type of thing, and I see hundreds and hundreds of these kinds o
 Was not acting. sure. I mean, but how much trouble when you get something that serious, doctor? How thoroughly sure are you that you're not being stung?
 
 [00:57:56] Brian L. Weiss:  
-Well, one can never be 100% sure. But in that case, and again, it helps to. I've been a psychiatrist for the past 30 years. Sure. Really observe human behavior, and I have come across all kinds of people, as you have, and I look at them clinically. She was not acting. She couldn't speak English when it ended, and I know that. And the interpreter was not acting. He nearly fainted. This was real, and these kinds of things happen rarely. Xenoglossy, that's called. But the other things, the concentration camp numbers, these kinds of validation cases - they're not so rare. Usually, the critics, the skeptics, have never done their homework. I remember debating once Carl Sagan, the astronomer.
+Well, one can never be 100% sure. But in that case, and again, it helps to. I've been a psychiatrist for the past 30 years. Sure. Really observe human behavior, and I have come across all kinds of people, as you have, and I look at them clinically. She was not acting. She couldn't speak English when it ended, and I know that. And the interpreter was not acting. He nearly fainted. This was real, and these kinds of things happen rarely. Xenoglossy, that's called. But the other things, the concentration camp numbers, these kinds of validation cases - they're not so rare. Usually the critics, though, the skeptics, have never done their homework. I remember debating once Carl Sagan, the astronomer.
 
 [00:58:43] Art Bell:  
 Oh yes.
 
 [00:58:43] Brian L. Weiss:  
-And we were talking about what you and I are talking about now, and he was saying it can't be and blah, blah. He was a member of the skeptic society, and
+And we were talking about what you and I are talking about now, and he was saying, “Oh, it can't be,” and blah, blah. He was a member of the skeptic society, and
 
 [00:58:53] Art Bell:  
 Although toward the end of his life he began to sort of change.
 
 [00:58:57] Brian L. Weiss:  
-Yes, yes, he did, and he, of course, a very bright person. He had not prepared. He hadn't read any of my books or other books. He hadn't experienced this. He hadn't done this, and he came with these very intellectual arguments. But when I pointed out that he hadn't really done his homework, he hadn't prepared, hadn't tried it. He hadn't really read about it. He was not being a scientist. Being a scientist means keeping an open mind so that you can learn new things. You can evaluate data as it comes in in a dispassionate way. And then he apologized, much to his credit.
+Yes, yes, he did, and he, of course, a very bright person. He had not prepared. He hadn't read any of my books or other books. He hadn't experienced this. He hadn't done this, and he came with these very intellectual arguments. But when I pointed out that he hadn't really done his homework, he hadn't prepared, he hadn't tried it. He hadn't really read about it. He was not being a scientist. Being a scientist means keeping an open mind so that you can learn new things. You can evaluate data as it comes in in a dispassionate way. And then he apologized, much to his credit.
 
 [00:59:31] Art Bell:  
 Did he really?
@@ -752,7 +752,7 @@ Yeah, and I ask this to my patients when they're in the deep state. I've been as
 Well, there are now six billion of us, and growing, growing, growing. So what answers do you get?
 
 [01:14:57] Brian L. Weiss:  
-The most common answer, Art, is that is so egocentric and so human-like to think of ourselves as the only people in the only place that there's so many dimensions in other places where souls or consciousness exists. This is just one little.
+The most common answer, Art, is that it's so egocentric and so human-like to think of ourselves as the only people in the only place that there's so many dimensions and other places where souls or consciousness exists. This is just one little.
 
 [01:15:13] Art Bell:  
 Oh, of course that's the answer. So in other words, the non-locality is the answer.
@@ -827,7 +827,7 @@ Yes,
 And many other examples in the New Testament of Jesus talking about reincarnation. Now I'm not talking about what the church did 600 years later.
 
 [01:21:04] Art Bell:  
-Oh, by the way, would you would you point that out to everybody with regard to the belief in reincarnation? What the church did in fact do?
+Oh, by the way, would you would you point that out to everybody with regard to the belief in reincarnation and what the church did in fact do?
 
 [01:21:11] Brian L. Weiss:  
 Yes, the belief in reincarnation was there for several centuries after Jesus, and Jesus believed in reincarnation. That's very clear from reading the New Testament. He talks about it in seven or eight different places. But beginning with Constantine in the fourth century and ending at the Council of Nicaea in the sixth century, references to reincarnation were deleted for political reasons. The Romans thought, as they began to embrace Christianity as the state religion, that without the whip of Judgment Day, people wouldn't listen. They wouldn't obey. The Romans were into control. That's fine. That's politics, but they took it out, and this was 600 years after Jesus. But as I said, the original writers, the original followers and apostles, and Jesus himself, they seem to all have believed in reincarnation, and that was also an Essene belief 2,000 years ago.
@@ -1013,7 +1013,10 @@ Yeah,
 Many people go. You know, a thousand years into.
 
 [01:37:12] Art Bell:  
-Okay. Well, that's several thousand years. Yeah.
+Okay. Well, that's…
+
+[01:37:13] Brian L. Weiss:  
+Several thousand years, yeah.
 
 [01:37:14] Brian L. Weiss:  
 Well, I know. Doctor, I don't know Dr. Goldberg that well. I've met him a few times. He's a dentist.
@@ -1073,7 +1076,7 @@ But that's a hopeful thought. Now, what we're really talking about here? Well, i
 It is. I heard you say that before, and I was chuckling because it's very true. You can listen to the CD, for example, or go to a therapist. You could time travel in your head, on your couch, and you're sitting there, and you can really go back or forward. I think it's a, I call it regression archaeology.
 
 [01:40:41] Art Bell:  
-Okay, can I ask the following? If I were to do this, and I were to go back to a past life, doctor, could I would I have the option of immersing myself in that life, feeling it, seeing it, being it as close to what I now see as reality in front of me with my broadcast equipment and all the rest of it? Could I see it that clearly, literally living it, or would I see it as passionately in a detached way?
+Okay, can I ask the following? If I were to do this, and I were to go back to a past life, doctor, could I would I have the option of immersing myself in that life, feeling it, seeing it, being it as close to what I now see as reality in front of me with my broadcast equipment and all the rest of it? Could I see it that clearly, literally living it, or would I see it dispassionately, in a detached way?
 
 [01:41:15] Brian L. Weiss:  
 Well, people have both experiences, and it's hard to predict before the person has the experience what kind of experience they'll have. Some people experience it visually and with great detail and emotion.
@@ -1205,8 +1208,12 @@ Ah ha ha! When the higher-up said no, no, no, destruction of credibility here. T
 She wanted to air it because she felt it was so real, and she believes in this, and it was so intense and so emotional, she did not agree that it would take away from her credibility.
 
 [01:47:26] Art Bell:  
-Well, I'm not sure that she's correct. She may not be. She may not be.
+Well, I'm not sure that she's correct. She may not be.
 
+[01:47:30] Brian L. Weiss:  
+She may not be.
+
+[01:47:31] Art Bell:  
 That's amazing. That is just amazing, and has that very fact prevented you? Do you believe from taking this to the national networks at that level since?
 
 [01:47:44] Brian L. Weiss:  
@@ -1228,10 +1235,10 @@ Some law professor from Pepperdine University. I don't remember his name.
 Okay.
 
 [01:48:41] Brian L. Weiss:  
-And this was happening in Los Angeles, and the first thing he said was.
+And this was happening in Los Angeles, and the first thing he said was…
 
 [01:48:45] Art Bell:  
-Tell you, hold it, hold it, rats! Great hang 'em up point, doctor. We're at the bottom of the hour. We'll find out what the skeptic said in a moment. I'm Art Bell from the High Desert. This is Coast to Coast AM.
+I tell you, hold it, hold it, rats! Great hang 'em up point, doctor. We're at the bottom of the hour. We'll find out what the skeptic said in a moment. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
 [01:51:04] Art Bell:  
 My guest is Dr. Brian Weiss, a heavyweight, very heavyweight, big heavyweight in his field. We're talking about reincarnation.
@@ -1306,7 +1313,7 @@ Yes, this is a very good question too. I find, and again, I'm just talking about
 Sure. Sure.
 
 [01:55:57] Brian L. Weiss:  
-I do find that people change sex, they change race, they change religions, because we have to learn from all sides. The surest way to come back in a certain group of people is to hate those people, to be prejudiced.
+I do find that people change sex, they change race, they change religions, because we have to learn from all sides. The surest way to come back in a certain group of people is to hate those people, to be prejudiced against them.
 
 [01:56:11] Art Bell:  
 Oh, really?
@@ -2030,8 +2037,11 @@ Wow!
 [02:52:39] Art Bell:  
 Just whoosh like that. What a pleasure. Let's not wait another decade.
 
-[02:52:43] Brian L. Weiss:  
-No. No. Thank you so much for the opportunity.
+[02:52:43] Art Bell:  
+No.
+
+[02:52:45] Brian L. Weiss:  
+No. Thank you so much for the opportunity.
 
 [02:52:47] Art Bell:  
 Thank you. I'm sure you're going to have many, many orders of your book with the CD.
