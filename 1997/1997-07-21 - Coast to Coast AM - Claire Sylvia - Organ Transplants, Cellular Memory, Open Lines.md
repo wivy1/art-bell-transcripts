@@ -2503,7 +2503,7 @@ From California.
 Okay.
 
 [02:32:55] Caller 31:  
-Can I have a question for the lady? All right. Actually, more like a comment. Great being, and her survival really just happened that I found out about six months ago that one of my nephews who had gone through a transplant for his pancreas, his kidneys, his liver, he had gone through almost to the verge of losing his toes because of the medication. And I thought, what can she comment on it, or is this because she's having something? I'm sorry, I'm a little bit nervous.
+Can I have a question for the lady? All right. Actually, more like a comment. I was really impressed of her great being and her survival, really. It just happened that I found out about six months ago that one of my nephews who had gone through a transplant for his pancreas, his kidneys, his liver, he had gone through almost to the verge of losing his toes because of the medication. And I thought, what can she comment on it, or is this because she's having something? I'm sorry, I'm a little bit nervous.
 
 [02:33:38] Art Bell:  
 Well, okay, she's going through actually a transition. I think we're about to with medicine now, and I guess that is the tough part of it, Claire. The medicine you have to continue to take after the transplant.

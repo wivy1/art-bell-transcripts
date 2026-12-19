@@ -631,7 +631,7 @@ Had Pat Buchanan and Norman Lear on.
 I see.
 
 [00:53:40] Caller 11 (Bill):  
-And it was a an interesting
+And it was a, an interesting exchange.
 
 [00:53:44] Art Bell:  
 Well, now you see, Pat Buchanan. I would imagine would be able to do a better job on Hollywood than Bob Dole did yesterday. So I bet it was.

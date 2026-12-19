@@ -170,7 +170,7 @@ My name is Amelia. I'm from Akron, Ohio.
 Akron, okay.
 
 [00:13:28] Caller 2 (Amelia):  
-Mm-hmm. And wanted to see if I can try to get you on, and I did.
+Mm-hmm. And I just wanted to see if I can try to get you on, and I did.
 
 [00:13:35] Art Bell:  
 Yeah, but now that you've got me, what are you going to say?
@@ -422,7 +422,7 @@ No. Look, my attitude about money, and it's not millions. My attitude about mone
 And I think that that is exactly why you appreciate what she has done and appreciate her so much. And you are certainly somebody that is about the least likely to be changed by whatever success comes your way. This is what we want. We want you want to be able to have a nation where people can be very successful and remain still independent and remain true to values and not be corrupted. It's possible. It doesn't have to be the other way around.
 
 [00:29:07] Art Bell:  
-To some degree, I'm going to give this to you really straight, Steve. I already gave you my attitude about money, but the other side of the coin is, if you have enough of it, don't give a damn. I mean, it's not like somebody can squeeze you financially and point you in the direction they want. You know, screw them. You've already got enough money, so to hell with them. You do what you want to do.
+To some degree, I'm going to give this to you really straight, Steve. I already gave you my attitude about money, but the other side of the coin is, if you have enough of it, then you don't give a damn. I mean, it's not like somebody can squeeze you financially and point you in the direction they want. You know, screw them. You've already got enough money, so to hell with them. You do what you want to do.
 
 [00:29:34] Stephen Bassett:  
 It's true. There's a certain truth to that. But remember, you're a man who is quite comfortable and quite contented living in Pahrump out there in a pretty modest situation.

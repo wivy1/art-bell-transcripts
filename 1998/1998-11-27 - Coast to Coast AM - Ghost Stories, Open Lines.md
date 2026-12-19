@@ -109,7 +109,7 @@ Excellent. My wife's mother had died back in February, actually on February 13th
 Sure.
 
 [00:15:14] Caller 2 (Greg):  
-Just a normal home, nothing strange, very comfortable there, no problems whatsoever.
+It was just a normal home, nothing strange, very comfortable there, no problems whatsoever.
 
 [00:15:19] Art Bell:  
 You would just be visiting her and stay the night.
@@ -295,7 +295,7 @@ Her appearance was not as foreboding as this particular situation, and I started
 That's exactly where I was about to go. We've got to wrap this up, but that's exactly where I was going. Is there a close line to this, or is that essentially it? Did you get out of there, or what?
 
 [00:27:21] Caller 2 (Greg):  
-Well, at that point, those things were starting to happen at the end of the summer. There were stumping noises on the wall. Many occasions at the noon hour, almost on certain days, frequently the phone would ring. There would never be anybody there. And the one thing that I would like to say, Art, is probably of some interest to you. I often wonder at this point if the intrusion, taking that nothing but an appearance by my mother-in-law in the last few recent days to my wife has appeared, and there hasn't been anything since we moved to our new home.
+Well, at that point, those things were starting to happen at the end of the summer. There were stumping noises on the wall. Many occasions at the noon hour, almost on certain days, frequently the phone would ring. There would never be anybody there. And the one thing that I would like to say, Art, and this is probably of some interest to you. I often wonder at this point if the intrusion, taking that nothing but an appearance by my mother-in-law in the last few recent days to my wife has appeared, and there hasn't been anything since we moved to our new home.
 
 [00:28:01] Art Bell:  
 Well, all right. Listen, thank you so very much. There are two things here. One, it's pretty well known, and I can't explain why. Maybe you can. Maybe one of you can. Why a spirit, apparently trapped on Earth, or one that has not yet moved on, remains essentially in the same place, the same house, same geography, the same place. Why? Why? And the second thing that I would draw from that is, he said it himself. Do you think it might be true that once something has come through, or is visible on both sides, depending on how you want to look at it, that in essence a portal has opened, allowing not just the spirit of his mother-in-law, but more to come through? That's worth some thought. On our international line, you are on the air. Good morning to you.
@@ -2305,7 +2305,7 @@ You could actually - going back, You could actually see the switch going on and 
 Yes, my friend was the stage manager, and she was there doing the house lights, and she wasn't even touching them. The light switch was going on and off and on and off by itself.
 
 [02:27:40] Art Bell:  
-Be enough for me right there.
+It would be enough for me right there.
 
 [02:27:42] Caller 22 (Heidi):  
 Uh huh. It was pretty scary. And the pounding on the top part, the catwalk on the top above the house lights, was pounding like footsteps running across.
@@ -2815,7 +2815,7 @@ I'm a little nervous.
 Ah, that's all right. Relax.
 
 [03:05:04] Caller 28 (Mike):  
-About 14 months ago, me and my wife and my dog and my kid moved to a house. It's built in the '40s, and I showed my stepfather the basement, and I was standing about six feet away from him, and he was standing on the stairs, and I seen this apparition of a man walking behind him, going towards the back door. Now I didn't think anything of it at the time, but you know, half hour later I thought about it. What was that? And then I came home and went to the store one night. It was like two o'clock in the morning.
+About 14 months ago, me and my wife and my dog and my kid moved to a house. It's built in the '40s, and I showed my stepfather the basement, and I was standing about six feet away from him, and he was standing on the stairs, and I seen this apparition of a man walking behind him, going towards the back door. Now I didn't think anything of it at the time, but you know, half hour later I thought about it and said, "What was that?" And then I came home and went to the store one night. It was like two o'clock in the morning.
 
 [03:05:37] Art Bell:  
 Right.

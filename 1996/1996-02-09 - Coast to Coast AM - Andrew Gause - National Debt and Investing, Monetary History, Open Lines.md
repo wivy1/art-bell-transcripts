@@ -1997,11 +1997,8 @@ No, I don't want to try it because I'll get it wrong. Okay, that's fine. As long
 [02:08:18] Caller 23 (Steve):  
 That's fine.
 
-[02:08:18] Art Bell:  
-Another
-
-[02:08:19] Caller 23 (Steve):  
-Thing, I agree with you about Shannen Doherty.
+[02:08:18] Caller 23 (Steve):  
+Another thing, I agree with you about Shannen Doherty.
 
 [02:08:23] Art Bell:  
 No.

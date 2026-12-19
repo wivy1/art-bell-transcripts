@@ -733,7 +733,7 @@ And on another topic, I wanted to plug Dr. Goldberg. I don't know if you remembe
 Of course I've had Dr. Bruce Goldberg on many times.
 
 [01:14:42] Caller 12 (Midiana):  
-Yeah, well, I ordered some of his tapes that you know that I was interested in, and you know, people may not be interested in the subject, but one of them happened to be blank, the one I was interested in, and I called him the next day and left a message, and he was really sweet. He called me right back, and he sent me a replacement, and even sent me something extra. So just in these days of people not doing anything for anyone, right? I just I thought he's a great guy, and it's a great subject.
+Yeah, well, I ordered some of his tapes that you know that I was interested in, and you know, people may not be interested in the subject, but one of them happened to be blank, the one I was interested in, and I called him the next day and left a message, and he was really sweet. He called me right back, and he sent me a replacement, and even sent me something extra. So just in these days of people not doing anything for anyone, right? I just, I thought it would be a good idea. He's a great guy, and it's a great subject.
 
 [01:15:06] Art Bell:  
 Thank you, dear. Dr. Bruce Goldberg lectures and works in the field of past and future lives. I'm particularly intrigued at the concept of future lives, obviously reincarnation or a form of reincarnation, or just the way he happens to believe things are. And they have indeed progressed people into future lives. Pretty freaky, huh?
