@@ -1037,7 +1037,7 @@ My name is Diane.
 Okay, Diane, where are you?
 
 [01:11:53] Caller 23 (Diane):  
-I'm in Montcalm, Michigan.
+I'm in Mount Clemens, Michigan.
 
 [01:11:56] Art Bell:  
 Michigan. Okay, cold up there, is it?
@@ -1912,7 +1912,7 @@ Well, I think that it might be something as interesting as if you go back to the
 All right. Can we call HAL?
 
 [02:08:09] Caller 43 (Chuck):  
-That interesting.
+It might be that interesting.
 
 [02:08:10] Art Bell:  
 Okay, number 97, duly recorded.
@@ -2089,7 +2089,7 @@ Yeah, you think it's going to be a mellow year?
 Not mellow, but you know, in the years past, there's just been some phenomenal things in medical research and the DNA things and just incredible, you know, because there's so many smart minds here in America, and gratefully there's a budget to keep those guys, you know, doing what they should be doing or what they're good at. Sadly enough, there's going to be a great many deaths. You know, I mean, I wonder what the body count really was in Iran and Iraq and all that kind of stuff.
 
 [02:19:14] Art Bell:  
-And I'll tell you, I respect your prediction. No big changes. We never get a prediction like that, so yours is the first, and that'll be 102. No big changes. Wouldn't that be something? A year with well, essentially nothing gigantic happening. I could handle that. How about the rest of you? So that's kind of an unusual prediction in itself.
+And I'll tell you, I respect your prediction. No big changes. We never get a prediction like that, so yours is the first, and that would be 102. No big changes. Wouldn't that be something? A year with well, essentially nothing gigantic happening. I could handle that. How about the rest of you? So that's kind of an unusual prediction in itself.
 
 [02:19:37] Art Bell:  
 Wildcard line, you're on the air. Good morning.

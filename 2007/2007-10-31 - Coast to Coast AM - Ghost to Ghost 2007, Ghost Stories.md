@@ -1501,10 +1501,10 @@ I wonder. I wonder if there's a certain period of time after you die when you do
 Good morning.
 
 [02:11:51] Art Bell:  
-Hi. Turn your radio off,
+Hi. Turn your radio off, please.
 
 [02:11:53] Caller 33 (Kat):  
-Please. Oh, I got my finger on the radio.
+Oh, I got my finger on the radio.
 
 [02:11:55] Art Bell:  
 There you go.
@@ -1608,11 +1608,8 @@ Yeah. Hey, we must have hung up on the phone, or something happened. I called ea
 [02:20:37] Art Bell:  
 Okay.
 
-[02:20:38] Caller 32:  
-Well,
-
-[02:20:40] Art Bell:  
-Did we not get the end of the story, or what?
+[02:20:38] Art Bell:  
+Well, did we not get the end of the story, or what?
 
 [02:20:43] Caller 32:  
 Yeah, I wanted to tell you the end of the story. Well, well, the beginning of the story was that my brother and I were my uncle passed away, and we had to fly down to Indiana. And my uncle showed up in our bedroom. We heard him walking on our floor.

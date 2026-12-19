@@ -124,10 +124,10 @@ I really did.
 Well, the next time you see one, if you ever do, try and grab the little guy.
 
 [00:21:29] Caller 1:  
-I'll do that. All right,
+I'll do that.
 
 [00:21:29] Art Bell:  
-All right. Thank you very much. Somebody can fill me in on that, I'm sure. But I believe there is benefit to catching an elf, as long as he doesn't bite you. From the High Desert, this is CBC.
+All right, all right. Thank you very much. Somebody can fill me in on that, I'm sure. But I believe there is benefit to catching an elf, as long as he doesn't bite you. From the High Desert, this is CBC.
 
 [00:22:28] Ross Mitchell (recording):  
 Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.

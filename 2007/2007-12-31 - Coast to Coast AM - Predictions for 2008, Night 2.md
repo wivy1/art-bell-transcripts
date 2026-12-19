@@ -1656,7 +1656,7 @@ Well, I can't let you call back. You predicted a new market. You said it would m
 Richer.
 
 [01:26:57] Art Bell:  
-And I richer. Okay, I can't let you continue. I'm sorry. One call per customer. When it's over, it's over. So that's it. If you call again, I will erase your prediction. Wildcard line, you're on the air.
+Richer. Okay, I can't let you continue. I'm sorry. One call per customer. When it's over, it's over. So that's it. If you call again, I will erase your prediction. Wildcard line, you're on the air.
 
 [01:27:12] Caller 34:  
 Hello, Art.
