@@ -82,7 +82,13 @@ This gentleman was about. What he looked like, he was about forty years of age.
 Forty years of age, and you had to go show him how to pump gas.
 
 [00:25:53] Caller 1 (Teresa):  
-I had to show him how to do it. Obviously. First, I went on the intercom, told him how to do it, lift the red lever, push the button, blah blah blah. He did not know how to do it. I had to go out. I was getting frustrated. It's like, haven't you ever pumped gas before? He said, no, no big deal. So he pumped his gas. Came into the gas station. He took out, and you got to understand something here. I've got this all on tape. Okay. Proceed. me.
+I had to show him how to do it. Obviously. First, I went on the intercom, told him how to do it, lift the red lever, push the button, blah blah blah. He did not know how to do it. I had to go out. I was getting frustrated. It's like, haven't you ever pumped gas before? He said, no, no big deal. So he pumped his gas. Came into the gas station. He took out, and you got to understand something here. I've got this all on tape. Okay?
+
+[00:26:14] Art Bell:  
+Okay. Proceed.
+
+[00:26:15] Caller 1 (Teresa):  
+Pardon me?
 
 [00:26:15] Art Bell:  
 Proceed. He took out what?
