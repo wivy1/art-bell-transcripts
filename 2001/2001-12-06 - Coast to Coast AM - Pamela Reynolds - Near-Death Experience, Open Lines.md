@@ -551,7 +551,13 @@ Thank you, Art.
 Take care. First time caller line, you're on the air. Hello.
 
 [00:38:15] Caller 9 (Russell):  
-Hi, Art. Hello. Hi, my name is Russell. I live in Jamul.
+Hi, Art.
+
+[00:38:15] Art Bell:  
+Hello.
+
+[00:38:16] Caller 9 (Russell):  
+Hi, my name is Russell. I live in Jamul.
 
 [00:38:18] Art Bell:  
 Jamul.
