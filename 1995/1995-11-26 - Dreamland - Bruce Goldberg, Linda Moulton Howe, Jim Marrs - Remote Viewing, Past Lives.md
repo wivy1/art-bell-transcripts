@@ -1322,7 +1322,13 @@ The number is what everybody's going to remember. Okay. It's 1-800-KARMA-4-U, ri
 All right, East of the Rockies. You're on the air with Doctor Goldberg. Where are you calling from, please? Huh? Huh? Where are you calling sir? Wichita.
 
 [01:47:15] Caller 12:  
-Wichita. All right, turn your radio off. Yes.
+Wichita.
+
+[01:47:17] Art Bell:  
+All right, turn your radio off.
+
+[01:47:18] Caller 12:  
+Yes.
 
 [01:47:19] Art Bell:  
 All right, go ahead.
