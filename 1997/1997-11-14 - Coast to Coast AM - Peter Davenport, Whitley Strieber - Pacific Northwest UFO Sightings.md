@@ -37,7 +37,7 @@ Oh, more. Yeah, probably that or a little more. But some of the descriptions, su
 No, it doesn't make sense.
 
 [00:06:37] Whitley Strieber:  
-Doesn't make sense at all. If the reports are accurate, then you know we do have definitely got something unusual here, and if they're not accurate, I mean, if people were confused, well, that's very understandable. But
+It doesn't make sense at all. And if the reports are accurate, then you know we do have definitely got something unusual here, and if they're not accurate, I mean, if people were confused, well, that's very understandable. But
 
 [00:06:49] Art Bell:  
 All right.

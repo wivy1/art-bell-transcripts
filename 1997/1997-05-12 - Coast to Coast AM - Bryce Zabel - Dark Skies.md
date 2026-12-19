@@ -101,7 +101,7 @@ Yeah, I don't think you need a newspaper headline to tell you what's happening. 
 Get together.
 
 [00:11:14] Bryce Zabel:  
-Absolutely, in mass action in a way that gets people's attention.
+Absolutely. And to act in mass action in a way that gets people's attention.
 
 [00:11:20] Art Bell:  
 What have you got going on the internet? How can people help out? What can they do?

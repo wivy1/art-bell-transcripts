@@ -883,7 +883,7 @@ In fact, I can't. A lot of my friends on the water have said, "Boy, we can't wai
 Well, Steve, wait till the Coast Guard deals with you.
 
 [00:59:47] Art Bell:  
-Yeah.
+Yeah, I don't know.
 
 [00:59:48] Caller 4:  
 Well, well, I'm looking forward to your book. Then.
@@ -934,7 +934,7 @@ Sharp guy. He's a good researcher too, and it's fun when when you discover thing
 Boy, I had never, never heard that, and that is in the log of the Spirit of St. Louis. Anyway, another item, very quick fax, Captain. Maybe these people who spontaneously combust have actually died, and their souls have gone to hell. The the intense heat of hell, if you believe it, would explain how a human body, which is seventy percent water, could be consumed so quickly. And I think I'll just leave that one alone, and we'll go to the wild card line. You're on the air with Captain Bill Miller. Hi.
 
 [01:04:22] Caller 6 (Tony):  
-Hi, Art. How you doing? This is Tony, Las Vegas.
+Hi, Art. How you doing? This is Tony in Las Vegas.
 
 [01:04:24] Art Bell:  
 Hello, Tony.

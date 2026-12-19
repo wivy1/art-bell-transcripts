@@ -1789,7 +1789,7 @@ Isn't that a great discovery that you discovered out there?
 Subjective question. Yes, it is.
 
 [01:56:52] Alan Hale:  
-Well, it's I certainly consider it great from my own personal perspective. On the great grand scheme of things, perhaps not, but it's certainly one that's getting a lot of attention right now, and I am very glad of that.
+It is. Well, it's I certainly consider it great from my own personal perspective. On the great grand scheme of things, perhaps not, but it's certainly one that's getting a lot of attention right now, and I am very glad of that.
 
 [01:57:04] Caller 7:  
 Well, I was able to observe it yesterday morning, just before sunrise. It was in the eastern southern part of the sky.

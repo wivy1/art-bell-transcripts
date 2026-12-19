@@ -1728,7 +1728,7 @@ A mother nova.
 A mother nova, right? And the atoms of your body that you see right in front of you were forged in the heat of this supernova. It takes about a trillion degrees to forge the atoms of your body. The sun has temperatures only in the millions of degrees, so the sun is off by quite a bit. The sun simply is not hot enough to make the atoms of your body.
 
 [03:05:58] Art Bell:  
-Ask you a hard question. Do you find in Genesis and generally in the Bible more contradictions, or do you find more in common with what you believe as a physicist?
+Let me ask you a hard question. Do you find in Genesis and generally in the Bible more contradictions, or do you find more in common with what you believe as a physicist?
 
 [03:06:12] Michio Kaku:  
 Well, I think there are certain parts of the Bible that resonate with science. You know, Einstein once talked about the God of order, right? When most people talk about the Bible, they talk about the God of intervention. You know, the God that answers prayers, the God that parts the waters, the God of Isaac and Jacob and Abraham and Moses.
@@ -1749,7 +1749,7 @@ Ah yes, where they tried to look at numbers that repeat in the Bible.
 Yes, that's right, and the and everybody seems to be agreeing that they have in fact found this code. Now, Stan Tenen believes that this code translates to geometric patterns and shapes that actually allow one, when one is in a state of meditation with regard to these geometric shapes, to experience what Genesis really is, to experience creation itself. Just a theory, unlike the one I believe the Bible Code book seems to predict Kennedy killed, or you know, various occurrences, sort of a Cayce-like prediction series throughout the Bible. Stan Tenen, on the other hand, seems to feel that these codes are here to produce geometric patterns, very much like as you suggest when you look at your hand. I'm just not doing justice to it, but you might want to look into what his work is.
 
 [03:09:25] Michio Kaku:  
-Yeah, when the New York Times reviewed my book, they put my book Hyperspace on the cover. By the way, it was the lead book that they reviewed. They ended the article by looking at Jewish mysticism, and they mentioned that in the Kabbalists, the number ten is supposed to be the sign of creation, and it's ten dimensions that have riveted the attention of the world's physicists for the last ten years. We've just been fascinated at the of the mathematical beauty that you get. The equations can only exist in ten and twenty-six dimensions. And then it was pointed out to me by somebody who emailed me that if you take the letters of Yahweh, Jehovah,
+Yeah, when the New York Times reviewed my book, they put my book Hyperspace on the cover. By the way, it was the lead book that they reviewed. They ended the article by looking at Jewish mysticism, and they mentioned that in the Kabbalah, the Kabbalists, the number ten is supposed to be the sign of creation, and it's ten dimensions that have riveted the attention of the world's physicists for the last ten years. We've just been fascinated at the of the mathematical beauty that you get. The equations can only exist in ten and twenty-six dimensions. And then it was pointed out to me by somebody who emailed me that if you take the letters of Yahweh, Jehovah,
 
 [03:10:07] Art Bell:  
 That's it,

@@ -1208,7 +1208,7 @@ I could. Yes, I The thing that I've gotten I haven't even paid very much attenti
 All right, I would very much like to see some photographs.
 
 [01:43:54] Caller 8 (Carolyn):  
-Yes,
+Yes, I'll just-
 
 [01:43:55] Art Bell:  
 Send them to me. All right.
