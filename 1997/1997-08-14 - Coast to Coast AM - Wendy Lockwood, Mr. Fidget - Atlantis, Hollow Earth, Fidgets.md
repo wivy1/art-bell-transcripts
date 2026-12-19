@@ -1791,7 +1791,19 @@ It's more than strange. No, it's not a repeat. You know, you're sitting here tal
 Yes.
 
 [01:48:26] Art Bell:  
-All right. Hand. Thank you very much. Okay. And I appreciate that. Hands on back. Keep up your good work. Okay. We need you. Thank you. We go. All right.
+All right. Hand. Thank you very much. Okay. And I appreciate that. Hands on back.
+
+[01:48:30] Caller 12:  
+Keep up your good work. Okay. We need you.
+
+[01:48:32] Art Bell:  
+Thank you.
+
+[01:48:32] Mr. Fidget:  
+We go.
+
+[01:48:33] Art Bell:  
+All right.
 
 [01:48:34] Mr. Fidget:  
 Sorry about that, Art. Although I mean, everybody deserves their fair voice, you know.

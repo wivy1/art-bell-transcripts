@@ -1111,10 +1111,10 @@ Really?
 Yeah. So we're on we're in the same time as you are right now.
 
 [01:12:41] Art Bell:  
-However, when we change time here, what is about another week? We'll change times. We'll leave you guys behind, huh? Yeah, yeah.
+However, when we change time here, what is about another week? We'll change times. We'll leave you guys behind, huh?
 
 [01:12:52] Caller 11:  
-Have you seen the October issue of Discover magazine?
+Yeah, yeah. Have you seen the October issue of Discover magazine?
 
 [01:12:58] Art Bell:  
 Oh no, I don't think I have. No, I just got back to the country, so I haven't seen it.
