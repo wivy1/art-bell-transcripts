@@ -847,10 +847,16 @@ Or underwater, and they're primarily nocturnal. Oh, and I'm sure that this didn'
 Could ever? Could is this like is this radiation wave? How many times does it hit the Earth? How many times does it hit the Earth? Yeah, has it hit? Maybe it hasn't hit the Earth yet.
 
 [00:41:18] Art Bell:  
-No, he meant the the dinosaur extinction that you talked about. Oh, that was it's to
+No, he meant the the dinosaur extinction that you talked about.
 
-[00:41:24] Caller 10 (John):  
-Our knowledge, it's only happened that one time. Oh, okay. And I have a second question about Mars, at least seventy million years ago.
+[00:41:22] Lee Shargel:  
+Oh, that was, it's to our knowledge, it's only happened that one time.
+
+[00:41:27] Caller 10 (John):  
+Oh, okay. And I have a second question about Mars.
+
+[00:41:30] Lee Shargel:  
+That was approximately 70 million years ago.
 
 [00:41:32] Art Bell:  
 All right, your second question is

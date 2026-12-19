@@ -770,7 +770,7 @@ And and the first the first point is that the object is is spheroid, so it it's 
 Is there a way from the light that it is emitting to determine that it is artificial and not a star? In other words, is there any difference between the light being emitted by this object and that of a star?
 
 [01:11:55] Prudence Calabrese:  
-Now I am not sure what what exactly the light type is being emitted from this object. I don't have that information, but the fact that this object is moving with the comet would indicate that it's not a star because they they just don't move around like that.
+No, I am not sure what what exactly the light type is being emitted from this object. I don't have that information, but the fact that this object is moving with the comet would indicate that it's not a star because they they just don't move around like that.
 
 [01:12:13] Art Bell:  
 It also is not moving precisely with the comet, is it?
@@ -809,7 +809,7 @@ Relation to the Earth, and at that at that point, you know, Hale-Bopp is still s
 Exactly. That that we wouldn't we we would be able to see it visually, but but it wouldn't have that kind of effect on Earth. Now, we don't know if this object is going to disappear. it it sometimes is seen, sometimes it isn't seen. We we don't know if it's going to change its course all of a sudden and go somewhere else, or if it's going to come closer. and we we don't understand the complete nature of this object. It could be something that that breaks apart into multiple pieces as well. There are just so many unknowns that it it is just impossible to predict what this thing is going to do.
 
 [01:14:32] Art Bell:  
-All right, you are also a trained remote viewer, scientific scientific background. You're a trained remote viewer. Are you comfortable that this object has benign intentions?
+All right, you are also a trained remote viewer. Aside from your scientific background, you're a trained remote viewer. Are you comfortable that this object has benign intentions?
 
 [01:14:45] Prudence Calabrese:  
 Absolutely. Every session that has come in now. Now, I myself have not done one of the Hale-Bopp sessions, but every session that has come in has had a benign type of intelligence controlling it, and it seems to be that the purpose behind the the beings operating this object, their purpose is to wake up Earth in some way and to get open contact going. There have been a lot of other predictions, you know, that that that this type of activity would happen close to the end of the century.

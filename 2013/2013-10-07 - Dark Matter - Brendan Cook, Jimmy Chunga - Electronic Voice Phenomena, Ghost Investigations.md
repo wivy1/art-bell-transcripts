@@ -2159,11 +2159,17 @@ I understand.
 [02:28:16] Brendan Cook (recording):  
 I'm gonna walk down try and find Brian. So let me look here. Timestamp is 8:23. So at 8:23, I am now leaving.
 
-[02:28:37] Unknown Speaker 16 (recording):  
+[02:28:33] Unknown Speaker 16 (recording):  
 Get out.
 
-[02:29:01] Art Bell:  
-Get out. Get out. That's horribly clear.
+[02:28:51] Unknown Speaker 16 (recording):  
+Get out.
+
+[02:28:55] Unknown Speaker 16 (recording):  
+Get out.
+
+[02:28:59] Art Bell:  
+That's horribly clear.
 
 [02:29:04] Brendan Cook:  
 Yeah,
@@ -2919,13 +2925,13 @@ Hi. Would that be me?
 It would.
 
 [03:15:59] Caller 11:  
-Oh, great. Yeah, I just wanted to ask the guys while they were doing recording to these if they've ever felt a presence. The reason why I ask is just occasionally, sometimes I feel a presence around me, and it's kind of like a really eerie feeling. And I've been in places where I know people have passed away before, and one time it was like I was at work and I'm outside. It was like in the middle of the night, and I had this very eerie feeling, and felt like I had a finger run down my back. But oh yeah, it was a presence.
+Oh, great. Yeah, I just wanted to ask the guys while they were doing recording to these if they've ever felt a presence. The reason why I ask is just occasionally, sometimes I feel a presence around me, and it's kind of like a really eerie feeling. And I've been in places where I know people have passed away before, and one time it was like I was at work and I'm outside, and it was like in the middle of the night, and I had this very eerie feeling, and felt like I had a finger run down my back. But oh yeah, it was a presence.
 
 [03:16:41] Brendan Cook:  
 Well, and here's the thing, like that's the difference I think between Chunga and I is I am the last person that will feel something. I have felt something twice, and that's pretty much it. I have had something pretty much scratch slash slap me, and then the boy episode that we played tonight. Other than that, I don't feel anything. Something could beat me on the head, and I would not feel a thing. Whereas
 
 [03:17:19] Jimmy Chunga:  
-I can pick up you know we had a bit of a problem with me about a year ago where I'm at the point now where I can pick up entities that are trying to pose as something else when they're lying or being deceptive and that doesn't necessarily mean they're demonic but you know we ran across a male older entity that was trying to pretend like it was a little girl on EVP and I called it out and all hell broke loose got really really bad and you know so it really varies upon the person and their own individual willingness to accept what they're feeling and sensing
+I can pick up you know we had a bit of a problem with me about a year ago where I'm at the point now where I can pick up entities that are trying to pose as something else when they're lying or being deceptive and that doesn't necessarily mean they're demonic but you know we ran across a male older entity that was trying to pretend like it was a little girl on EVP and I called it out and all hell broke loose. It got really, really bad. And, you know, so it really varies upon the person and their own individual willingness to accept what they're feeling and sensing
 
 [03:17:58] Art Bell:  
 Dark Matter, your turn with GIS. Hi.
