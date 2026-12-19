@@ -1412,7 +1412,13 @@ Art, I am close to your age.
 Are you really?
 
 [01:41:38] Evelyn Paglini:  
-Yes, I am. I've been around a long time.
+Yes, I am.
+
+[01:41:39] Art Bell:  
+I'm 55.
+
+[01:41:40] Evelyn Paglini:  
+I've been around a long time.
 
 [01:41:41] Art Bell:  
 I'm 50- I'm 55. So you're pretty close, huh?

@@ -641,10 +641,7 @@ That god.
 Right. I would say that most scientists I know would ascribe to the first god, the god of order, cosmic harmony. That universe is so gorgeous.
 
 [01:10:31] Art Bell:  
-There goes-
-
-[01:10:31] Michio Kaku:  
-Your seat.
+There goes your seat.
 
 [01:10:32] Art Bell:  
 There goes your seat. So, so even though you would have answered differently, you'd have lost the seat too.

@@ -1685,7 +1685,7 @@ Complex.
 I see. I see. I see. Yeah, that could be. So what you're really, but the the all important point is you're saying reincarnation was once viewed as real as any part of the Bible. Oh
 
 [01:46:18] Katia Romanoff:  
-Yes, all all great religions, the the major religions on the planet, believe in reincarnation or transmigration of souls. Transmigrators. Kabbalah and Jewish mysticism teaches reincarnation, as well as early Christianity, and of course Hinduism and Buddhism. Very strong tenets there.
+Yes, all all great religions, the the major religions on the planet, believe in reincarnation or transmigration of souls. Transmigration. The Hasidic Jews, the Kabbalah and Jewish mysticism teaches reincarnation, as well as early Christianity, and of course Hinduism and Buddhism. Very strong tenets there.
 
 [01:46:41] Art Bell:  
 Okay.
@@ -2912,7 +2912,7 @@ Exactly. I do the old Canadian thing. I put the old toque over my head. I concen
 Yes.
 
 [03:06:57] Caller 9 (Wolfe):  
-And the road and everything. And I go, okay, I'm all set. And then he says, okay, yourself into it." So I pushed. I pushed in. Push forward. It's not working, right? Obviously. So I go, " Okay, well, I'll try pushing back." So next thing you know, what? Pow! I'm out of my body. I'm in the back of the bed of the truck. I go. Okay. All right.
+And the road and everything. And I go, okay, I'm all set. And then he says, "Okay, just push yourself into it." So I pushed. I pushed in. Push forward. It's not working, right? Obviously. So I go, " Okay, well, I'll try pushing back." So next thing you know, what? Pow! I'm out of my body. I'm in the back of the bed of the truck. I go. Okay. All right.
 
 [03:07:25] Art Bell:  
 I wouldn't go. Okay. All right. I'd go. Yeah.

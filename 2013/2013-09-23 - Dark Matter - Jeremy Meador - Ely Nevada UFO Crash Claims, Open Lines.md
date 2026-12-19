@@ -944,7 +944,7 @@ Nobody's drawn anything. Nobody. Every time I usually ask if I could have them d
 Yeah, I do understand that people are very reluctant to talk about this kind of thing, and for probably pretty good reason. But gosh, it just begs to have more investigation. I guess you haven't you've been doggedly pursuing it, right?
 
 [01:38:08] Jeremy Meador:  
-Oh yeah, I pretty much eat, sleep, and breathe eating for the most part. Yes. Who else am I going to say? I found the story to be really interesting. I'm kind of surprised that nobody else has really found anything. Found anything like nearly what I found? I don't know. I don't know exactly. No, I don't know if very many people haven't tried to find it, or if they just looked for that one specific time frame in August or what the deal is.
+Oh yeah, I pretty much eat, sleep, and breathe eating for the most part. Yes. What else am I going to say? I found the story to be really interesting. I'm kind of surprised that nobody else has really found anything. Found anything like nearly what I found? I don't know. I don't know exactly. No, I don't know if very many people haven't tried to find it, or if they just looked for that one specific time frame in August or what the deal is.
 
 [01:38:40] Art Bell:  
 One, you said in August.
@@ -1244,7 +1244,10 @@ Wow.
 It's just we see all kinds of strange stuff out here at night, working the water, and we've tried to videotape it, and we can never get it to show up on the tape.
 
 [02:00:27] Art Bell:  
-Well, I'll say this, and I've had two experiences. Both I think I've described to you at various times, and in both cases, I did not have a camera with me. In both cases, I was so shocked And so transfixed, you know where I was, that I never would have thought of it. Never, never, never. It would be great to say, you know, I had a camera right there in the back seat. Could have grabbed it. Could have taken a picture. Could have had the proof. Wished I'd had the proof, but didn't. So, I do understand. Dark matter, you're on the air.
+Well, I'll say this, and I've had two experiences. Both I think I've described to you at various times, and in both cases, I did not have a camera with me. In both cases, I was so shocked And so transfixed, you know where I was, that I never would have thought of it. Never, never, never. It would be great to say, you know, I had a camera right there in the back seat. Could have grabbed it. Could have taken a picture. Could have had the proof. Wished I'd had the proof, but didn't. So, I do understand.
+
+[02:01:08] Art Bell:  
+Dark Matter, you're on the air.
 
 [02:01:11] Caller 3:  
 Art, is this you?
@@ -1511,7 +1514,7 @@ Yeah. Hey, Art. How you doing?
 Okay, sir.
 
 [02:22:13] Caller 8:  
-I got a quick story. I was in California, and I was basically babysitting my mom's apartment. She had taken a week vacation to Las Vegas, and I was laying on the couch watching TV. And she had a big mirror on a mantel above the fireplace. And I had the sliding glass door shut. You know there was no wind, and the mirror like flew off about three or four feet, and it shattered with the mirror facing up, and it scared the heck out of me. And I called my mom in Vegas, and I said, "Hey, you know the mirror just fell off," and she had gotten woken up, you know, basically at the same time hearing footsteps walking across, you know, by her bed, you know. So it was a weird, you know, thing at the same time because I called her 30 seconds after the mirror had crashed, you know, and I figure you know if there was any wind the mirror would have just went straight down off the bottom.
+I got a quick story. I was in California, and I was basically babysitting my mom's apartment. She had taken a week vacation to Las Vegas, and I was laying on the couch watching TV. And she had a big mirror on a mantel above the fireplace. And I had the sliding glass door shut. You know there was no wind, and the mirror like flew off about three or four feet, and it shattered. And it shattered with the mirror facing up, and it scared the heck out of me. And I called my mom in Vegas, and I said, "Hey, you know the mirror just fell off," and she had gotten woken up, you know, basically at the same time hearing footsteps walking across, you know, by her bed, you know. So it was a weird, you know, thing at the same time because I called her 30 seconds after the mirror had crashed, you know, and I figure you know if there was any wind the mirror would have just went straight down off the bottom.
 
 [02:23:18] Art Bell:  
 So what? Yeah, okay. So what do you think it was?

@@ -262,7 +262,7 @@ It's on sheaves. One side of it is in fluid, and the other side of it would be o
 All right, but that's all right, but that's a force pushing up, and so in other words, you're not really defying gravity in any manner.
 
 [00:25:06] Caller 4:  
-Oh no, this is actually something that I've talked to physicists about, and they don't see why none of them has wanted to work on it, but they don't see why it wouldn't work.
+No, no, this is actually something that I've talked to physicists about, and they don't see why—none of them has wanted to work on it, but they don't see why it wouldn't work.
 
 [00:25:16] Art Bell:  
 Well, I don't see why it wouldn't work either. The question is, what are you proving when you've done it? You're not proving that you've come up with something that will defy gravity, actually.
