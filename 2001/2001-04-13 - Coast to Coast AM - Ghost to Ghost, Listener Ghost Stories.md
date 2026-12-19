@@ -514,7 +514,7 @@ Okay, thank you.
 Thank you very much. Take care. No, not made up. Unfortunately, these things are real. I just, I wish that we understood more about them. And try as we might, it seems nearly impossible to achieve that. Once again, you might take a glance at my webcam photo tonight when you get a chance. It was my in-the-mood photo. Now, well, let's see what lurks upon the wildcard line. You're on the air. Hi.
 
 [00:36:30] Caller 8:  
-Hi. How you doing?
+Hi. How are you doing?
 
 [00:36:33] Art Bell:  
 I'm doing okay. Extinguish your radio.
@@ -688,7 +688,7 @@ Before it slammed shut. I mean, we were terrified at that point,
 And so you made a dash for the other side.
 
 [00:48:03] Caller 9 (Andrew):  
-Made a dash for the other side. We got out and entered into a different part of the courthouse, circled back around to where we'd started, and it was open as if it had never happened.
+We made a dash for the other side. We got out and entered into a different part of the courthouse, circled back around to where we'd started, and it was open as if it had never happened.
 
 [00:48:14] Art Bell:  
 So let me guess- you went back in.
@@ -838,7 +838,13 @@ Cheers, Art.
 Cheers. How you doing?
 
 [01:00:02] Caller 12 (JD):  
-I'm doing okay. I'm calling you from San Diego, listening to you on KOGO. Gonna be the one. Yeah, Padres won tonight. Go Padres! But yeah, I'm JD, and I talked to you one time before. I think I'm the guy with. I'm really into the Somewhere in Time thing too, trying to bring it to stage. But before I get into the ghost story-
+I'm doing okay. I'm calling you from San Diego, listening to you on KOGO.
+
+[01:00:07] Art Bell:  
+Better be the one.
+
+[01:00:08] Caller 12 (JD):  
+Yeah, Padres won tonight. Go Padres! But yeah, I'm JD, and I talked to you one time before. I think I'm the guy with. I'm really into the Somewhere in Time thing too, trying to bring it to stage. But before I get into the ghost story-
 
 [01:00:27] Art Bell:  
 Now, you've got to go right to the ghost story.
@@ -1582,7 +1588,7 @@ My name is Jim. I'm calling from Florida.
 Yes, Jim.
 
 [01:45:03] Caller 23 (Jim):  
-I'm listening to you on the Sky.
+And I'm listening to you on the Sky.
 
 [01:45:05] Art Bell:  
 On the Sky?
@@ -2170,7 +2176,7 @@ Huh. Well, it's just kind of funny. You know, we're talking about construction d
 Well, yeah, sure. It's pretty specific. If it says "clock" and then the clock is physically turned, huh. That'd be enough. That'd be more than enough for me, especially after all that spelling.
 
 [02:11:54] Caller 29:  
-Well, scared the hell out of me, dude.
+Well, it scared the hell out of me, dude.
 
 [02:11:56] Art Bell:  
 I hear you. All right, thank you. Take care. East of the Rockies, you're on the air. Good morning.

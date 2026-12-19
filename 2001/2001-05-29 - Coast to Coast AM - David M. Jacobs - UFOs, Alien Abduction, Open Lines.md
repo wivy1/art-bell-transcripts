@@ -134,7 +134,7 @@ I think that they are there. However,
 All right, all right, hold that thought.
 
 [00:20:02] David M. Jacobs:  
-Wavering on that.
+I'm wavering on that.
 
 [00:20:03] Art Bell:  
 All right, hold. I understand. Hold that thought. It's a living thing we're talking about. It's Coast to Coast AM.
@@ -719,7 +719,7 @@ Well, what I did was I followed the evidence and I speculated more in The Threat
 How old are you now?
 
 [01:23:23] David M. Jacobs:  
-Well, I'm reaching the ripe old age of 59. 59 in August. I'm 58 right now.
+Well, I'm reaching the ripe old age of 59. 59 in August. I'm 58 right now, but I'll be 59 in August.
 
 [01:23:30] Art Bell:  
 Okay. I'm about to be 56. And what I've noted is, and maybe this is true of you, as you get older, you're less inclined to serve stuff up softly. You're more inclined to want to tell the brutal truth and care less about it.
@@ -929,7 +929,7 @@ Right. I've had a few of them.
 All right. All right. But if you've had those, and then you have a lot who don't seem to care, or who apparently were not instructed to keep silent? What does that suggest about the phenomenon itself?
 
 [01:43:35] David M. Jacobs:  
-Well, I think that once again, that most people can go ahead and just describe whatever's happening to them, and these beings don't particularly care. The bottom line for them is as long as it does not interfere with the program. For them, continuing the program is the bottom line.
+Well, I think that once again, that most people can go ahead and just describe whatever's happening to them, and these beings don't particularly care. The bottom line for them is as long as it does not interfere with the program. For them, continuing the program is the bottom line. That's where the line is drawn.
 
 [01:43:52] Art Bell:  
 Well, that would figure. That would figure. Of course. Very quickly, west of the Rockies, you're on the air with Doctor Jacobs. Hello.

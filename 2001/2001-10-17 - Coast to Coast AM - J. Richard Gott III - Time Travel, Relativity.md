@@ -341,7 +341,7 @@ Well, like every other story that we have not had time to pay attention to, it's
 An embarrassing brawl. They didn't know how to cover up.
 
 [00:31:58] Art Bell:  
-And if anybody in Antarctica would wish to send me an email, they listen to the program down there, and correct me. Why go right ahead? Until then, that's what I'm going to believe with the evidence I've seen has occurred.
+And if anybody in the Antarctic would wish to send me an email, they listen to the program down there, and correct me. Why go right ahead? Until then, that's what I'm going to believe with the evidence I've seen has occurred.
 
 [00:32:12] Caller 6:  
 Okay, that sounds plausible.
@@ -797,7 +797,7 @@ Well, the possibilities. We have a large range of possibilities. I think the int
 You are evading my question.
 
 [00:57:19] J. Richard Gott III:  
-Well, okay, I'm getting to.
+Well, okay, I'm getting to it.
 
 [00:57:23] Art Bell:  
 What do you think the world would look like? Would there still be human beings? I if I'm listening to you correctly between the lines, I don't think you think there would be human beings there, do you?
@@ -1613,7 +1613,7 @@ San Francisco, yes, sir.
 All right, I've got to say for all the callers, maybe they won't repeat it, but talking to you, sir, is like the sun coming up tomorrow morning. It is so good to hear you.
 
 [02:01:27] Art Bell:  
-That's very kind. Thank you. You have a question for the professor, or something?
+That's very kind. Thank you. Do you have a question for the professor, or something?
 
 [02:01:31] Caller 10 (Tom):  
 I do, Professor Gott. This is a very, very, very intelligent audience that you're speaking to, sir. And with all due respect, I have got to say that after two hours, I have not yet been able to determine-it's my own problem-whether you believe that a time machine device that is created today on the 17th of October, 2001, can bring us into the or not.
@@ -1969,7 +1969,7 @@ Yes, I'm calling from Midland, Texas. I'm Jeff, listening to 550 KCRS.
 Okay.
 
 [02:27:58] Caller 15 (Jeff):  
-Question for your guest. I do some reading about physics and especially quantum physics, and some like and like some of the things that he's talking about tonight. I understand some of it, and some of it I just can't get my brain around it.
+A question for your guest. I do some reading about physics and especially quantum physics, and some like and like some of the things that he's talking about tonight. I understand some of it, and some of it I just can't get my brain around it.
 
 [02:28:14] Art Bell:  
 Like what?
@@ -2086,7 +2086,7 @@ Time travel could be used to test this theory as I pointed out.
 There you are, west of the Rockies. You're on the air with Professor Gott. Hi.
 
 [02:34:14] Caller 17:  
-Hello, Professor. Hello. How you guys doing?
+Hello, Professor. Hello. How are you guys doing?
 
 [02:34:16] Art Bell:  
 Fine, sir.
@@ -2134,7 +2134,7 @@ What?
 That was your brethren that said that in the past.
 
 [02:38:10] J. Richard Gott III:  
-Oh, scientists! Yeah, we're scientists. Can be wrong in the past, but Leonardo was smart enough to know that if birds could fly, then in principle, so could we. The laws of physics did not stop a bird from flying, so you could imagine a flying machine. So, like I said, we see particles that are going fast enough to allow time travel to the future. Right today, professor, and so we could do it too.
+Oh, scientists! Yeah, we're scientists. Can be wrong in the past, but Leonardo da Vinci was smart enough to know that if birds could fly, then in principle, so could we. The laws of physics did not stop a bird from flying, so you could imagine a flying machine. So, like I said, we see particles that are going fast enough to allow time travel to the future. Right today, professor, and so we could do it too.
 
 [02:38:37] Art Bell:  
 We're out of time.

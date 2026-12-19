@@ -765,7 +765,13 @@ Well, first of all, I think there's a difference between all of a sudden and a s
 Well, I used the word "miracle." That was for you.
 
 [01:26:35] Matthew Alper:  
-Right. If it should so happen that you know tomorrow everybody felt this way, it'd be like having the rug pulled out from under them suddenly and mysteriously, and they'd go into a panic. And it would be like you were talking about, you know, with the War of the Worlds scenario when Orson Welles played H. G. Wells to everybody and said, "Look, the aliens are here." *Mad Max*, or Mad- we'd have total disarray. Well, *Mad Max*, that's- that's a different scenario.
+Right. If it should so happen that you know tomorrow everybody felt this way, it'd be like having the rug pulled out from under them suddenly and mysteriously, and they'd go into a panic. And it would be like you were talking about, you know, with the War of the Worlds scenario when Orson Welles played H. G. Wells to everybody and said, "Look, the aliens are here."
+
+[01:26:54] Art Bell:  
+*Mad Max*.
+
+[01:26:56] Matthew Alper:  
+Or Mad- we'd have total disarray. Well, *Mad Max*, that's- that's a different scenario.
 
 [01:27:01] Art Bell:  
 Not all that different. In other words, if there was no afterlife consequence, if there was no consequence to misbehavior, no no consequence to stealing the big ripoff, all the rest of it, and it was sudden, then you would have the Mad Max scenario. Really?

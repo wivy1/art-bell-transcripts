@@ -484,7 +484,7 @@ This happened about 15 years ago. This has bothered me ever since I went on this
 Right.
 
 [00:24:15] Caller 5:  
-And she walked me to the center, and sure enough, here sound like somebody hitting the floor with a sledgehammer, hitting the floor.
+And she walked me to the center, and sure enough, it sounded like somebody hitting the floor with a sledgehammer, hitting the floor.
 
 [00:24:25] Art Bell:  
 Yes, and she lived on the bottom floor.
@@ -796,7 +796,7 @@ Okay. That night, I live on the East Coast, and I went to bed very late. Your sh
 Yes, it is.
 
 [00:41:34] Caller 9 (Melanie):  
-And I went to bed between 4:30 and 5 o'clock that night or that morning, and I was very tired. I immediately went to bed, and I was my consciousness was alerted. There were there's a term there something you call shadow people on your website. I've never heard that term before, but I call I've always called them angels. I've had this to me before, and what you call shadow people were running across my bed into my bathroom, which was lit up. It wasn't bright.
+And I went to bed between 4:30 and 5 o'clock that night or that morning, and I was very tired. I immediately went to bed, and I was my consciousness was alerted. There were there's a term there something you call shadow people on your website. I've never heard that term before, but I call I've always called them angels. I've had this happen to me before, and what you call shadow people were running across my bed into my bathroom, which was lit up. It wasn't bright.
 
 [00:42:09] Art Bell:  
 Why would you presume they're angels if they're dark? Now, shadow people, as represented on my website, are of varying forms, but they're all dark. Were these things that you saw dark?
@@ -1762,7 +1762,7 @@ And he was too young to work, and they, at the time, were living in this place i
 Headless men.
 
 [01:29:12] Caller 18 (Scott):  
-Two headless men dressed in black probably like undertakers, is the picture I have in my mind.
+Two headless men dressed in black suits, probably like undertakers, is the picture I have in my mind.
 
 [01:29:18] Art Bell:  
 Yeah,
@@ -2062,7 +2062,7 @@ I have no idea, but I mean, I guess...
 Have you considered the possibility that you were abducted?
 
 [01:47:00] Caller 22 (Mike):  
-Yeah, I thought. You know, I thought you might say that because my wife and I have listened to you for a few years.
+Can I tell you? You know, I thought you might say that because my wife and I have listened to you for a few years.
 
 [01:47:06] Art Bell:  
 Yes, then you know how I think.
@@ -2479,7 +2479,7 @@ I'll bet that'll be there forever, imprinted on your brain. Breathe well. I'll t
 Thanks, Art.
 
 [02:06:32] Art Bell:  
-Yikes! Icicles in his hair. Treated for hypothermia. I don't know. What do you think happened to him? What do you think that was? You think could cause those kinds of physical manifestations? Probably nothing good. Wildcard line, you're on the air. Hello.
+Yikes! Icicles in his hair. Treated for hypothermia. I don't know. What do you think happened to him? What do you think that was? What do you think could cause those kinds of physical manifestations? Probably nothing good. Wildcard line, you're on the air. Hello.
 
 [02:06:56] Caller 28 (Austin):  
 Boy, I heard that story gave me hypothermia.
