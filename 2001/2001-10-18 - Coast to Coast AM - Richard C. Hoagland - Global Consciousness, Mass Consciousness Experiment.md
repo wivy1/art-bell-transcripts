@@ -175,10 +175,16 @@ Well, I know the- look, I know the trend underway right now is unmistakable. It 
 Hello. This is Max. I'm calling from Globe, Arizona, but I'm listening from KKOB in Albuquerque.
 
 [00:40:29] Art Bell:  
-Albuquerque.
+Albuquerque. Yes, sir.
 
 [00:40:29] Caller 3 (Max):  
-Yes, sir. My C. Crane, yes, sir. I'm sorry to say, Art, but your show was just dropped here in Globe.
+My C. Crane.
+
+[00:40:30] Art Bell:  
+Yes, sir.
+
+[00:40:31] Caller 3 (Max):  
+I'm sorry to say, Art, but your show was just dropped here in Globe.
 
 [00:40:37] Art Bell:  
 Well, what happened was that, of course, they're in the market. It was- they're in the Phoenix market, sir, as you know.
@@ -1475,10 +1481,16 @@ And suddenly, and it would be dramatically as well, and it would be gigantic new
 Hi, of course I do. Well, several things.
 
 [02:21:24] Art Bell:  
-No, no, no, no, no. What? No, no, not yet. Hold your comments until after the top of the pregnant
+No, no, no, no, no.
+
+[02:21:26] Richard C. Hoagland:  
+What?
+
+[02:21:27] Art Bell:  
+No, no, not yet. Hold your comments until after the top of the-
 
 [02:21:31] Richard C. Hoagland:  
-Pause.
+Pregnant pause.
 
 [02:21:31] Art Bell:  
 The pregnant pause. The irresistible hook. Richard, hold it right there. We'll be right back. We are America. There is no problem we can't go around or solve. Listen to the words. It kind of tells a story. It's a good attitude to have about what's going on. This is Coast to Coast here.

@@ -334,7 +334,13 @@ Prediction.
 Yes, sir. You're in a truck, right?
 
 [00:38:36] Caller 5:  
-Yes, sir, I am. Okay. And my prediction is that Barry Sanders is going to come out of retirement and win the Super Bowl for the Lions.
+Yes, sir, I am.
+
+[00:38:38] Art Bell:  
+Okay.
+
+[00:38:38] Caller 5:  
+And my prediction is that Barry Sanders is going to come out of retirement and win the Super Bowl for the Lions.
 
 [00:38:45] Art Bell:  
 Really?
@@ -1162,7 +1168,13 @@ Okay, we'll do a fun one because I'm so tired of hearing of all this dire stuff.
 Pretty rough stuff, huh?
 
 [01:21:06] Caller 18 (Diane):  
-Oh, oh, you know, everybody says something's going to happen, but they can't tell you why they know. I think Ellen DeGeneres is going to, and this is a fun one, is going to do a lot of fill-in work for David Letterman, and soon she will take over the Tonight Show. Really, David Letterman. I think what her performance. Oh, and thank you for that response. I think her performance. I think maybe there are already people who are saying this woman should have a talk show, and it should go big time, and it should go overnight. And she will be the next one.
+Oh, oh, you know, everybody says something's going to happen, but they can't tell you why they know. I think Ellen DeGeneres is going to, and this is a fun one, is going to do a lot of fill-in work for David Letterman, and soon she will take over the Tonight Show.
+
+[01:21:27] Art Bell:  
+Really?
+
+[01:21:27] Caller 18 (Diane):  
+David Letterman. I think what her performance. Oh, and thank you for that response. I think her performance. I think maybe there are already people who are saying this woman should have a talk show, and it should go big time, and it should go overnight. And she will be the next one.
 
 [01:21:42] Art Bell:  
 Really?

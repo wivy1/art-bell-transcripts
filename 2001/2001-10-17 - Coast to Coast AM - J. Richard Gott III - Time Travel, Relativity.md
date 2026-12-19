@@ -2152,4 +2152,10 @@ Professor, we've got to go. Well, we'll have you back. We only have just begun.
 Thank you for having me.
 
 [02:38:52] Art Bell:  
-Thank you, my friend. Good night. Okay. Well, we are out of time. RCH is here tomorrow night. We'll be talking about Princeton again from the high desert-
+Thank you, my friend. Good night.
+
+[02:38:53] J. Richard Gott III:  
+Okay.
+
+[02:38:56] Art Bell:  
+Well, we are out of time. RCH is here tomorrow night. We'll be talking about Princeton again from the high desert-

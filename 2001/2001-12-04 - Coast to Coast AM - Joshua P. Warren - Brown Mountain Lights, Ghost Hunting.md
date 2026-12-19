@@ -1595,7 +1595,19 @@ Yes, but a battlefield. Even though I understand it would be very likely a haunt
 Right.
 
 [02:08:08] Art Bell:  
-Of dying. Right. And but in those buildings, I believe that the majority of the people were being told, "Don't worry, the building is safe," and all the rest of it. And then all of a sudden, kaboom! They were dead instantly. And so it would be even more psychically shocking, I suppose, as you ended up on the other end. Okay, wildcard line, you're on the air with Joshua Warren. Hi. Hello. Hello. Yes, hello, dear. You're on the air. Where are you?
+Of dying. Right. And but in those buildings, I believe that the majority of the people were being told, "Don't worry, the building is safe," and all the rest of it. And then all of a sudden, kaboom! They were dead instantly. And so it would be even more psychically shocking, I suppose, as you ended up on the other end. Okay, wildcard line, you're on the air with Joshua Warren.
+
+[02:08:33] Caller 8:  
+Hi.
+
+[02:08:35] Art Bell:  
+Hello.
+
+[02:08:36] Caller 8:  
+Hello.
+
+[02:08:36] Art Bell:  
+Yes, hello, dear. You're on the air. Where are you?
 
 [02:08:39] Caller 8:  
 Baltimore, Maryland.

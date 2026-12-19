@@ -394,7 +394,13 @@ Anyway, looking forward, Ed Dames.
 Oh yes, Monday. Have a good night. Thank you so much. I so thoroughly agree with that. It was profound. I've never heard a story with as much. And by the way, her doctor, I understand, would like to be on the air. And oh my, would I like to have him here? Her brain surgeon like to be on the air, and I'd love to have him. He's done, you know. He pioneered these operations, and there have been about a hundred since. But I too, I too. It was so solid. It was so credible. It was so impossible to shoot holes in that I think it is strong evidence of the other side of physical existence after death. Excuse me, conscious physical existence, conscious existence. Although she said there was a physical aspect to it after death. I mean, no question about it. Was that good? West of the Rockies, you're on the air.
 
 [00:32:13] Caller 5:  
-Hi. Hi, Art. Hello. I'm calling, and I have an entity attack story.
+Hi. Hi, Art.
+
+[00:32:13] Art Bell:  
+Hello.
+
+[00:32:14] Caller 5:  
+I'm calling, and I have an entity attack story.
 
 [00:32:18] Art Bell:  
 Oh, oh, well, even though you're not on my entity attack line,
@@ -2407,7 +2413,13 @@ All right, sir,
 And they don't just come on. I mean, they come on and or go off, so it's not one way or the other.
 
 [02:01:18] Art Bell:  
-I've got it. Okay, all right. Thank you very much. No, it is more common than you would imagine. It really does happen. On my entity attack line, you're on the air. Hello.
+I've got it.
+
+[02:01:19] Caller 22:  
+Okay.
+
+[02:01:19] Art Bell:  
+All right. Thank you very much. No, it is more common than you would imagine. It really does happen. On my entity attack line, you're on the air. Hello.
 
 [02:01:29] Caller 23:  
 Good morning, Art. How are you?

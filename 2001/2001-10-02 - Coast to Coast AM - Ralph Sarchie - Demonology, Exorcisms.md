@@ -1294,7 +1294,13 @@ Oh yeah.
 Very protective of him, and that time when he was flipped really began the slide downward healthwise for Father Martin, I would say, wouldn't you?
 
 [01:43:33] Ralph Sarchie:  
-Yeah, yeah. Well, he was up there in years, you know, in age. He was, yes. And there's only so much that a man can take, knowing that he was involved for so many years with exorcisms and investigating the demonic. That will take a toll on you. There is no doubt about it. And the way I see it, he was in the field a little bit too long. But it was because of his faith and his love for God that he was able to last as long as he did.
+Yeah, yeah. Well, he was up there in years, you know, in age.
+
+[01:43:38] Art Bell:  
+He was, yes.
+
+[01:43:39] Ralph Sarchie:  
+And there's only so much that a man can take, knowing that he was involved for so many years with exorcisms and investigating the demonic. That will take a toll on you. There is no doubt about it. And the way I see it, he was in the field a little bit too long. But it was because of his faith and his love for God that he was able to last as long as he did.
 
 [01:44:09] Art Bell:  
 Yes, he would not quit.

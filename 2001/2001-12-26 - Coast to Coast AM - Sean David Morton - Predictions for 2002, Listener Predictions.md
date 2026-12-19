@@ -847,7 +847,13 @@ Yeah, yeah. We did, and it's off of hundred
 Playing what?
 
 [01:00:02] Sean David Morton:  
-Playing roulette specifically. What we do is that we actually used a and this was this kind of this is from way back in the starting back in the 70s and in the 80s we went up to Reno. This is gosh when was this? I was actually dating Elizabeth Targ, who was Russell Targ's daughter at the time. Oh yes, and who's now Doctor Elizabeth Targ, and she's a very very talented psychiatrist who's working on who's actually putting together statistical data of prayer and how prayer actually has helped and aids patients and you know various.
+Playing roulette specifically. What we do is that we actually used a and this was this kind of this is from way back in the starting back in the 70s and in the 80s we went up to Reno. This is gosh when was this? I was actually dating Elizabeth Targ, who was Russell Targ's daughter at the time.
+
+[01:00:20] Art Bell:  
+Oh, yes.
+
+[01:00:21] Sean David Morton:  
+And who's now Doctor Elizabeth Targ, and she's a very very talented psychiatrist who's working on who's actually putting together statistical data of prayer and how prayer actually has helped and aids patients and you know various.
 
 [01:00:35] Art Bell:  
 Oh, I'm looking into that really hard right now.
@@ -1601,7 +1607,13 @@ Now there is a great question, Sean. I did a repeat show actually with Graham Ha
 Oh yes,
 
 [02:11:21] Art Bell:  
-And we were, of course, you know, discussing what might be awaiting under the Sphinx. Right. And that's something we haven't touched on in a very long time. What can you tell them about that? When might those secrets be revealed, and what might they be?
+And we were, of course, you know, discussing what might be awaiting under the Sphinx.
+
+[02:11:27] Sean David Morton:  
+Right.
+
+[02:11:27] Art Bell:  
+And that's something we haven't touched on in a very long time. What can you tell them about that? When might those secrets be revealed, and what might they be?
 
 [02:11:36] Sean David Morton:  
 I can tell you what they are, but as far as when they're revealed, but

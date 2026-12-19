@@ -1350,7 +1350,13 @@ At least a hundred times.
 At least a hundred times. All right, same deal on this one. You want to say where it was recorded?
 
 [01:41:25] Brendan Cook:  
-Yeah, this was actually recorded in that same mental hospital as the voice before the last one. All right. And you're going to hear in this clip Barbara say, "We invite you to come and be with us and talk to us," and then you're going to hear a deep man's voice.
+Yeah, this was actually recorded in that same mental hospital as the voice before the last one.
+
+[01:41:30] Art Bell:  
+All right.
+
+[01:41:31] Brendan Cook:  
+And you're going to hear in this clip Barbara say, "We invite you to come and be with us and talk to us," and then you're going to hear a deep man's voice.
 
 [01:41:38] Art Bell:  
 And it's the audience's job to decide what the deeps, a deep man's voice, is saying. Here we go.
@@ -1893,7 +1899,13 @@ And you know, honestly, I think that's one of the clearest child's voices that I
 Yes.
 
 [02:19:45] Brendan Cook:  
-You know, the night I re or not recorded that, but found that on the tape, I phoned Barbara and told her that I had heard that. Yes. And you know, I almost felt guilty because I was excited about hearing this clear voice, but yet it made me feel so bad that this child felt so alone and just sounded like he was so alone.
+You know, the night I re or not recorded that, but found that on the tape, I phoned Barbara and told her that I had heard that.
+
+[02:19:53] Art Bell:  
+Yes.
+
+[02:19:54] Brendan Cook:  
+And you know, I almost felt guilty because I was excited about hearing this clear voice, but yet it made me feel so bad that this child felt so alone and just sounded like he was so alone.
 
 [02:20:05] Art Bell:  
 Yeah, this is the part that's almost too hard for me. The children are over there, wherever there is and whatever it is, and they're alone, and sometimes they're scared, and they're frightened, and they think it's dark, and that just-it just doesn't sound like the expectation that I have of what the other side would be like, especially for a child.

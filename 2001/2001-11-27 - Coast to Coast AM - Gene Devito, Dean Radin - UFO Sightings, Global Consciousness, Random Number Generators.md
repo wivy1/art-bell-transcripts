@@ -248,7 +248,13 @@ You what? I saw the lights at eight about eight o'clock. My husband has been see
 Do they approximate what this gentleman is captured?
 
 [00:23:54] Caller 1 (Carla):  
-Oh, exactly. Really? And we're new to this area, and we're from Montana. And I said, Oh, look, honey, there's those lights we used to see in Montana all the time. I don't know what they are, but we did see them.
+Oh, exactly.
+
+[00:23:55] Art Bell:  
+Really?
+
+[00:23:56] Caller 1 (Carla):  
+And we're new to this area, and we're from Montana. And I said, Oh, look, honey, there's those lights we used to see in Montana all the time. I don't know what they are, but we did see them.
 
 [00:24:07] Art Bell:  
 Well, they're clearly no sort of conventional aircraft.
@@ -2009,7 +2015,13 @@ Yes. So at any level. So what we're talking about is really at apparently at all
 Oh, hello, am I on?
 
 [02:33:55] Art Bell:  
-Yes, you are. Oh, thank you. Where are you?
+Yes, you are.
+
+[02:33:56] Caller 11:  
+Oh, thank you.
+
+[02:33:57] Art Bell:  
+Where are you?
 
 [02:33:57] Caller 11:  
 I'm calling from just outside Toronto, Mississauga. Okay. Okay. I'm wondering if you've heard this theory before. I read about this a long time ago. Time-Life Books put out a series of like you know books on the supernatural. You have two particles that are like they're the twin particles, similar to like binary stars. Now they're separated, but they're still joined through a link through like fourth dimensional space, like subspace. Now if one particle happens to be in the vicinity of, say, a plane crash. All right, the signal of this plane crash travels, you know, a long subspace to the other particle, which happens to be picked up by someone's brain, like the magnetic field of their brain, say to the temporal lobe or whatever. So this person is now viewing from a distance, viewing the plane crash. Does this theory sound familiar to you? Does it make sense to you?
@@ -2042,7 +2054,13 @@ Okay.
 And so, yes, I understand that the notion of telepathy and the EPR experiment is compelling because it's kind of like telepathy, but I don't think that's an explanation for what we're seeing here.
 
 [02:36:07] Caller 11:  
-Okay. Can I just say one more thing before I go? Yes. Okay. On the other idea, the group prayer power, or whatever it's called.
+Okay. Can I just say one more thing before I go?
+
+[02:36:09] Art Bell:  
+Yes.
+
+[02:36:09] Caller 11:  
+Okay. On the other idea, the group prayer power, or whatever it's called.
 
 [02:36:14] Art Bell:  
 Yes.

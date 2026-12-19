@@ -335,7 +335,13 @@ That's unbelievable. I mean, you would think the churches would be funding the h
 Yes. Why is it, as he points out, that there could be anything about near-death experiences that would give any church any problem whatsoever, and yet-
 
 [00:38:20] Art Bell:  
-I don't know. Let's ask the audience. Anybody out there have comments? I'd like an answer to that one myself. Yes. Listen, one addition to all of this, Linda. I'm reading here. It's an article about the same report. In this one, it says medical explanations cannot account for near-death experiences, according to the results of the biggest prospective study to date. Patients who were resuscitated after clinical death, however, patients who reported an NDE were more likely to die soon afterwards.
+I don't know. Let's ask the audience. Anybody out there have comments? I'd like an answer to that one myself.
+
+[00:38:24] Linda Moulton Howe:  
+Yes.
+
+[00:38:25] Art Bell:  
+Listen, one addition to all of this, Linda. I'm reading here. It's an article about the same report. In this one, it says medical explanations cannot account for near-death experiences, according to the results of the biggest prospective study to date. Patients who were resuscitated after clinical death, however, patients who reported an NDE were more likely to die soon afterwards.
 
 [00:38:53] Linda Moulton Howe:  
 Yes, this was one of the more remarkable and not understood aspects, because it's a very big, complicated-
@@ -871,7 +877,13 @@ I have no idea what you're talking about. There was no nuclear detonation at the
 Well, if you project that line outward into space, you hit two great-
 
 [01:16:43] Art Bell:  
-Well, they didn't say projected out into space. Okay. Well, now come on now and let's stick with me here. They didn't say that. They said at the Arctic Circle, not on stars in a line with. That's a bonk.
+Well, they didn't say projected out into space.
+
+[01:16:46] Caller 6:  
+Okay.
+
+[01:16:47] Art Bell:  
+Well, now come on now and let's stick with me here. They didn't say that. They said at the Arctic Circle, not on stars in a line with. That's a bonk.
 
 [01:16:59] Caller 6:  
 Okay.
@@ -1741,7 +1753,13 @@ You're kidding.
 Both my sisters live in Buffalo.
 
 [01:50:36] Art Bell:  
-No, I'm no. I mean, about 98%. Absolutely. No, that would be a first. If you're really serious, I'll call her back. And we'll find out.
+No, I'm no. I mean, about 98%.
+
+[01:50:40] Caller 18 (Mark):  
+Absolutely.
+
+[01:50:41] Art Bell:  
+No, that would be a first. If you're really serious, I'll call her back. And we'll find out.
 
 [01:50:49] Caller 18 (Mark):  
 Could you do that?
@@ -1855,7 +1873,13 @@ Okay, let's say for the sake of argument that that happens, and SETI gets a sudd
 Well, I don't think the military would have too much to say about it because it would be too overwhelming for them even to try to contain it.
 
 [01:53:26] Art Bell:  
-So you think the world would immediately become aware, right? And what do you think the implications of that would be?
+So you think the world would immediately become aware?
+
+[01:53:29] Caller 18 (Mark):  
+Right.
+
+[01:53:31] Art Bell:  
+And what do you think the implications of that would be?
 
 [01:53:33] Caller 18 (Mark):  
 I don't know. I don't know if this is a-

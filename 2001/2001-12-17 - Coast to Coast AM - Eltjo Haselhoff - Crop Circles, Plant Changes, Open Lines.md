@@ -1370,7 +1370,13 @@ Well, then I may get a message from him, and if I do, I'll pass on the informati
 Thank you.
 
 [02:35:44] Art Bell:  
-All right, first-time caller line. You're on the air with Professor Haselhoff, way over there in the Netherlands. Hello. Hello. Hi. Where are you, sir?
+All right, first-time caller line. You're on the air with Professor Haselhoff, way over there in the Netherlands. Hello.
+
+[02:35:51] Caller 11:  
+Hello.
+
+[02:35:52] Art Bell:  
+Hi. Where are you, sir?
 
 [02:35:54] Caller 11:  
 Sunnyvale, California.

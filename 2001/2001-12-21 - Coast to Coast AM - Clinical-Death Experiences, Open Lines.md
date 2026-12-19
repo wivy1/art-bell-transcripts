@@ -1402,7 +1402,13 @@ Yes. And she was on what I assume was cardiopulmonary bypass with low blood pres
 Well, they said completely drained. Actually, completely drained. It was the only way, apparently, to get the, you know, the bulge of the aneurysm to recede. So they said they actually took all the blood out. I mean, this is not, yeah, it's amazing, right? So that means there was nothing pumping any oxygen whatsoever to the brain. Zero oxygen.
 
 [02:17:07] Caller 15:  
-Okay, then you've got to get that doctor on there because she wouldn't even have any oxygen for basal metabolism of the neural cells. There wouldn't be any neurotransmitters going.
+Okay, then you've got to get that doctor on there because she wouldn't even have any oxygen for basal metabolism of the neural cells.
+
+[02:17:16] Art Bell:  
+Thank you.
+
+[02:17:16] Caller 15:  
+There wouldn't be any neurotransmitters going.
 
 [02:17:18] Art Bell:  
 Thank you.
@@ -2195,8 +2201,17 @@ That's that song. It just always seems
 [03:34:24] Art Bell:  
 Oh, Sears has good ads. Good morning, everybody. It's been a very unusual program. Not frequently do you hear what you're hearing tonight? Very, very unusual, actually. On the clinically dead line, you're on the air.
 
+[03:34:39] Art Bell:  
+Hello.
+
 [03:34:39] Caller 25 (Barbara):  
-Hello. Hello, Art. Hi. My name is Barbara, and I'm calling because I wanted to let you know that I was dead, and I'm agnostic.
+Hello, Art.
+
+[03:34:40] Art Bell:  
+Hi.
+
+[03:34:41] Caller 25 (Barbara):  
+My name is Barbara, and I'm calling because I wanted to let you know that I was dead, and I'm agnostic.
 
 [03:34:52] Art Bell:  
 You're agnostic.
@@ -2370,7 +2385,13 @@ Yeah, I was in coma for 33 days.
 Wow!
 
 [03:42:48] Caller 26 (Jeff):  
-And I guess on my way through the window of the car, I ripped my stomach open, and I have this big old scar about a foot and a half long on my belly. And anyway, so they thought I had pneumonia because it was like the sixth of December, so they give me a tracheotomy. That's why my voice sounds so deranged. And anyway, they took me back to the hospital there in Vernal, Utah. They patched me up and then flew me to Salt Lake City, Utah, on my flight. And there I was in the hospital bed, and all of a sudden on January 9th started to regain my consciousness, and it was like I was had three people in the room, myself and two other people, two other me's,
+And I guess on my way through the window of the car, I ripped my stomach open, and I have this big old scar about a foot and a half long on my belly. And anyway, so they thought I had pneumonia because it was like the sixth of December, so they give me a tracheotomy. That's why my voice sounds so deranged. And anyway, they took me back to the hospital there in Vernal, Utah. They patched me up and then flew me to Salt Lake City, Utah, on my flight. And there I was in the hospital bed, and all of a sudden on January 9th started to regain my consciousness, and it was like I was had three people in the room, myself and two other people.
+
+[03:43:39] Art Bell:  
+Right.
+
+[03:43:40] Caller 26 (Jeff):  
+Two other me's,
 
 [03:43:41] Art Bell:  
 Or two other yous.

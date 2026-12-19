@@ -1925,7 +1925,13 @@ Good morning.
 Turn your radio off, please.
 
 [01:48:03] Caller 18 (Nancy):  
-Oh, I'm sorry. I didn't realize I was on. This is Nancy in Hawaii. Yes. And Art, I'd like to tell you why you like music. Is because they had an article in the paper this week that says shows a place in your brain that it changes and it's really good for you.
+Oh, I'm sorry. I didn't realize I was on. This is Nancy in Hawaii.
+
+[01:48:07] Art Bell:  
+Yes.
+
+[01:48:08] Caller 18 (Nancy):  
+And Art, I'd like to tell you why you like music. Is because they had an article in the paper this week that says shows a place in your brain that it changes and it's really good for you.
 
 [01:48:16] Art Bell:  
 Oh, I have no doubt about it.
@@ -2729,7 +2735,13 @@ Well, that you will see the antipope rising out of the Vatican, and he will be t
 Okay, then I guess that was just a reference to the beast or the power of the beast.
 
 [02:21:25] Art Bell:  
-Well, all right. Thank you. All right, thank you. And Dan in Denver, you're right. I'm a goof. It was 13 days, not 17 days. 13 days of the Cuban Missile Crisis that I just happened to recently see. 17 stuck in my head. East of the Rockies, you're on the air with Kathleen Keating. Hello. Hello. Yes, hello.
+Well, all right. Thank you. All right, thank you. And Dan in Denver, you're right. I'm a goof. It was 13 days, not 17 days. 13 days of the Cuban Missile Crisis that I just happened to recently see. 17 stuck in my head. East of the Rockies, you're on the air with Kathleen Keating. Hello.
+
+[02:21:41] Caller 34:  
+Hello.
+
+[02:21:41] Art Bell:  
+Yes, hello.
 
 [02:21:43] Caller 34:  
 Okay, I want to know how did they she come up with this or they come up with this computer program that does this deciphering of the word of the Bible.
