@@ -236,13 +236,13 @@ Actually, there's no other way somebody would say yes, Senator.
 Well, actually, the one of the my original dimension I'm from, you are a senator of Arizona.
 
 [00:10:25] Art Bell:  
-Well, I'll be damned. Of Alverezona.
+Well, I'll be damned. Of Arizona?
 
 [00:10:28] Caller 2 (Robert):  
-Yes, basically. Senator Art Bell, Arizona
+Yes, basically.
 
 [00:10:30] Art Bell:  
-Senator Art, oh boy, that has a ring to it.
+Senator Art Bell. Arizona Senator Art Bell. Oh, boy, that has a ring to it.
 
 [00:10:34] Caller 2 (Robert):  
 Yes, it yes, it does. Definitely does. Basically, what happened in my dimension, the South won the Civil War. The South.
@@ -290,7 +290,7 @@ It's all of Canada.
 All all right. I've really wanted Canada for a long time, and and so and so.
 
 [00:12:34] Caller 2 (Robert):  
-Art, if you ever come over, if ever meet you, I'll have to take you to where I live. And
+Art, if you ever come over, if I ever meet you, I'll have to take you to where I live. And
 
 [00:12:40] Art Bell:  
 Can you do that? Is that possible?
@@ -347,7 +347,7 @@ We're very curious about Europa in this dimension, thinking it might have some f
 Well, this is. I don't know quite how to explain it. This dimension, this dimension's probably it's fairly dangerous to go to. The
 
 [00:15:40] Art Bell:  
-One we're in. What you're doing, but
+The one we're in. You're talking about the one—
 
 [00:15:42] Caller 2 (Robert):  
 Yes, yes, the the one that we're in currently, Senator. Yes.
@@ -371,7 +371,7 @@ And I don't much have respect for a lot of them either.
 Okay. Well, then I apologize.
 
 [00:15:56] Art Bell:  
-So, in fact, it worries me to even think that I might be one and another.
+So, in fact, it worries me to even think that I might be one or another.
 
 [00:16:00] Caller 2 (Robert):  
 Okay.
@@ -458,7 +458,13 @@ Just a little longer?
 Probably maybe ten more minutes. I really don't. I it's conspiracy. Conspiracy. I really don't like this.
 
 [00:19:29] Art Bell:  
-All right, all right, all right, all right. Give me ten minutes. I'll be happy with that. Stand by, in this dimension. I'm Art Bell, and this is Coast to Coast AM. Don't touch that dial. Can you imagine another time? Maybe another dimension, another world, another way things worked out in time. Really, really interesting stuff. Anyway, we're going to get back to our dimensional traveler in a moment. Thank you for waiting, caller. Is there a big? I mean, isn't dimensional travel a a type of time travel?
+All right, all right, all right, all right. Give me ten minutes. I'll be happy with that. Stand by, in this dimension. I'm Art Bell, and this is Coast to Coast AM. Don't touch that dial.
+
+[00:19:42] Art Bell:  
+You know, at the top of the hour, we have a Ph.D.-type professor coming on to talk about time travel. Real-time travel is such a romantic notion for me. How about you?
+
+[00:19:59] Art Bell:  
+Can you imagine? Another time? Maybe another dimension, another world, another way things worked out in time. Really, really interesting stuff. Anyway, we're going to get back to our dimensional traveler in a moment. Thank you for waiting, caller. Is there a big? I mean, isn't dimensional travel a a type of time travel?
 
 [00:20:30] Caller 2 (Robert):  
 Not as far as our scientists can tell, no, not really. What happens is, I guess there are time is same. When I go back to my dimension, it's the same time as it is here.
@@ -542,7 +548,10 @@ Do you have gasoline at all?
 Yeah. Do you?
 
 [00:23:16] Caller 3 (Larry):  
-Hello.
+What?
+
+[00:23:16] Art Bell:  
+Hello?
 
 [00:23:17] Art Bell:  
 We we lost him. We lost him. He's gone. He's gone. We lost him. Out of gas. Well, he said he only had ten minutes, and I guess that's true.
