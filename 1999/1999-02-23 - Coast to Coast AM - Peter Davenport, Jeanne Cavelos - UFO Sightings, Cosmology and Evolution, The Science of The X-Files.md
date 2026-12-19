@@ -9,7 +9,7 @@ From the High Desert and the Great American Southwest, I bid you all good evenin
 
 Man found guilty in racial killing. The white supremacist convicted of murder, the horrid dragging murder has- is now convicted. We'll have to wait and see what they are going to do to him. It could be capital punishment. It could never be rough enough. And you know the temptation is always to say he ought to be- They ought to drag him the way he did his victim. But then society would be doing what it at least doesn't do. And I always thought the taking of a life was sufficient and proper, not torture. Tempting as it is to want to suggest. Serbs agreed in principle Tuesday to give self-limited rule to ethnic Albanians in Kosovo, but the two sides did fail after 17 days of intense negotiations to conclude a deal for ending their year-long conflict. Now, I guess NATO's plans to bomb are on target. I wonder if we were ever serious about that. When I say on target, I mean not on target. If you follow me, they have threatened and deadlines and threatened and deadlines and done nothing. Mayor Richard M. Daley reelected Tuesday in Chicago. What would Chicago be without a Daley? And so life goes on as usual in Chicago. In a moment, there have- I'll tell you there have been things streaking across our skies, triangular things, balls of fire, in the last 24 hours, even over populated Los Angeles, oh, they had a real winner, and we'll tell you all about that coming up in a moment. In the next hour, Jeanne Cavelos is here, and she is absolutely incredible. It's going to be a good night.
 
-[00:07:20] KFAB Station ID:  
+[00:07:20] Unknown Speaker 1 (recording):  
 News Radio 1110 KFAB.
 
 [00:07:32] Art Bell:  
@@ -252,7 +252,7 @@ Take care. That, folks, is Peter Davenport from the National UFO Reporting Cente
 [00:29:16] Art Bell:  
 Many times, if you don't hear it here, you're not going to hear it anywhere. Or, if you hear it here, prepare yourself because in about a month or two, you'll hear it in the mainstream media, and I've got one of those for you in a moment. Anybody wonder what would happen if the power goes out? Well, in a moment, I'll tell you what's happening right now because the power is out and has been in Buenos Aires, Argentina, and things are not going well. There are a bunch of enterprising people out there, my listeners. Here's one fellow. His name is Rob. He's a ham. All right, Rob. He has a simple Y2K plan, and it is the following, he says, stock up on toilet paper. It's cheap, and three months into a disaster, I will own the world. And then there was one more little lawyer joke somebody sent along today. Before I get to serious stuff, Art, I've been listening to your show for about a year now, and I think your humor is pretty good. Dry. Yeah, it is dry. This involves laboratory testing. Four arguments in favor of using lawyers instead of rats for laboratory testing: one, there would be no public outcry; two, there are more lawyers than rats; three, you wouldn't worry about lab technicians becoming emotionally attached to the test subjects, and four, there are things that lawyers will do to each other that you can't get rats to do.
 
-[00:34:12] Unknown Speaker 1:  
+[00:34:12] Unknown Speaker 5:  
 News Radio 1110, 1110, KFAB.
 
 [00:34:23] Art Bell:  
@@ -260,7 +260,7 @@ All right, I've got a lot on Y2K tonight. But you ever wonder what would happen 
 
 On Friday, this is from Will in Denton, Texas. I guess it's Texas. On Friday, Art, I phoned the 1-800-I-GOT-FLU number, and a man answered. He said, " Thank you for calling." He said, " Thank you for calling 1-800-I-GOT-FLU." What is your zip code? Asked he. So I gave it, and he said, " Thank you." We're no longer taking the survey, and hung up on me. Just hung up. So I called back, and I said, " You don't hang up on me like that again." Thank you very much. I want to talk to a supervisor right now. So the supervisor comes on, and I say, " Look, I want to know what it is and why you're gathering this zip code information for what?" He said, " I can't tell you that." I said, " Why not?" He said, " It's confidential." I said, " Is it the military?" He said, " Our information on that is confidential," and hung up. That made me very angry and suspicious. And now the recording says, " The research has ended," and so I thought I'd check this guy's act out. And so I'm going to call it right now. Let's see what we get. See if I can put this on the air. I think I can.
 
-[00:38:04] Unknown Speaker 5 (recording):  
+[00:38:04] Unknown Speaker 6 (recording):  
 Hello, and thank you for calling toll free the National Influenza Treatment Call Center at 1-800-I-GOT-FLU. That's 1-800-446-8358. We appreciate your interest in this study, but the call center is no longer screening patients for enrollment. Thank you again, and we appreciate your call. Have a very pleasant day.
 
 [00:38:32] Art Bell:  
@@ -493,7 +493,7 @@ It's true. All right, thank you very much. People begin to get testy. They lose 
 [01:00:57] Art Bell:  
 You're about to meet a really neat lady. If you didn't hear her on Dreamland, and many of you would not have, she's Jeanne Cavelos. Now, who's Jeanne Cavelos? She began her professional life as, get this, an astrophysicist and mathematician. Taught astronomy at Michigan State University and Cornell University. Worked in the astronaut training division at NASA's Johnson Space Center. She's a dedicated fan of the X-Files, Star Wars, and I guess actually science fiction, no doubt in general, and she can tell you how a lot of science, real science, applies to what you see in those programs. Of course, she can just tell you a whole lot about real science as well. She's really something, and she's coming up next.
 
-[01:06:38] KFAB Station ID:  
+[01:06:38] Unknown Speaker 1 (recording):  
 News Radio 1110 KFAB.
 
 [01:06:49] Art Bell:  
@@ -697,13 +697,13 @@ Not at all, not at all. Let me first address your first point. Now that I think 
 [01:22:38] Art Bell:  
 Oh no, no! I'll tell you what. We're at a break point at the bottom of the hour, so yes, go ahead. Please consider my point. Because right around '47, things well they begin to heat up technologically. But that's only a little ripple in what must have been prior intervention into our evolution. And I'm not saying that we had intervention in '47, but I'm saying we might have. This is Coast to Coast AM.
 
-[01:23:39] Unknown Speaker 1:  
+[01:23:39] Unknown Speaker 5:  
 News Radio 1110 KFAB on air, online, on demand, `KFAB.com`.
 
 [01:29:13] Art Bell:  
 If they are out there, I say they, and if they have been out there for a long time, and if they have been watching us, imagine they're watching. Prior to 1947-48, they watch a bunch of ants down here walk around, bashing each other's head in, having world wars, doing all kinds of nasty things. World War II had just ended. It was brutal. They probably observed all that and said they're not ready. But then all of a sudden there was a bright flash. There was a mushroom cloud. There was radiation. We discovered element 92. Now, if you were them, what would you have done at that point? Just a sort of a question. And then, of course, there was Roswell. Shortly after that bright flash, there was Roswell. The 509th Bomb Group headquarters-the very place from which the first bombs that were ever dropped came. 509th at Roswell. And then, of course, there was that thing at Roswell. Then, all of a sudden, there was the transistor and all that has come since. We'll talk more in a moment.
 
-[01:33:34] KFAB Station ID:  
+[01:33:34] Unknown Speaker 1 (recording):  
 News Radio 1110 KFAB.
 
 [01:33:45] Art Bell:  
@@ -901,13 +901,13 @@ Well, I think I mean they are intelligent, and I think we don't really have a go
 [01:49:38] Art Bell:  
 But as we become human beings more intelligent, we seem to grow closer to extinguishing ourselves. Whether you want to consider it from an environmental point of view, or whether you want to look at the probability of the unleashing of some sort of horrible virus that would take us out as human beings, take us off the planet, wouldn't end the world, but you know we wouldn't be on it anymore. Or of course, atomic weapons. And despite the fact that a lot of people say Cold War is over and we don't have to worry anymore, the fact of the matter is we still aim at them and they still aim at us and it could still occur. We're talking now about exchanging representatives so that when Y2K day comes, we don't blow ourselves to smithereens. So there you have it. We'll pick up on this one when we get back. Top of the hour from the High Desert. I'm Art Bell. My guest, Jeanne Cavelos, who wrote a book called "The Science of the X-Files." We'll tell you more about that.
 
-[01:59:36] Unknown Speaker 1:  
+[01:59:36] Unknown Speaker 5:  
 News Radio 1110 KFAB on air, online, on demand.
 
 [02:00:52] Art Bell:  
 Jeanne Cavelos, who is my guest, began her life, her science life as an astrophysicist and mathematician. Taught astronomy at Michigan State and Cornell, and worked in the astronaut training division at NASA's Johnson Space Center. That's what she's done. She's authored a book called The Science of the X-Files, and she's working on a new book. We'll ask her about that as well. And we're going to get phones pretty quickly, so hang loose. I'm sure you've got questions for somebody of this caliber. I sure do.
 
-[02:06:14] KFAB Station ID:  
+[02:06:14] Unknown Speaker 1 (recording):  
 News Radio 1110 KFAB.
 
 [02:06:26] Art Bell:  
@@ -1078,7 +1078,7 @@ Oh, gee, a change in the climate. Now, let's think about that one. We've got a b
 [02:28:53] Art Bell:  
 Jeanne Cavelos is here. We're about to go to the phones, so stand by for that. We're going to ask once again about punctuated something or another when we get back, and then it's to the phones.
 
-[02:32:20] KFAB Station ID:  
+[02:32:20] Unknown Speaker 1 (recording):  
 News Radio 1110 KFAB.
 
 [02:32:32] Art Bell:  
@@ -1297,7 +1297,7 @@ No, no, no.
 [02:50:41] Art Bell:  
 All right, then straighten me out after the break. That comes next.
 
-[02:59:31] Unknown Speaker 1:  
+[02:59:31] Unknown Speaker 5:  
 News Radio 1110 KFAB. KFAB on air, online, on demand, `KFAB.com`.
 
 [03:00:43] Art Bell:  
@@ -1306,7 +1306,7 @@ Twelve Monkeys.
 [03:01:10] Art Bell:  
 That's actually our only hope. Good morning, everybody. Jeanne Cavelos is here, and she's going to do the final hour. That'll make it a four-hour program.
 
-[03:04:37] KFAB Station ID:  
+[03:04:37] Unknown Speaker 1 (recording):  
 News Radio 1110 KFAB.
 
 [03:04:44] Art Bell:  
@@ -1488,13 +1488,13 @@ Well, you know, that always bothered me because Einstein said, "Oh, everything's
 [03:22:48] Art Bell:  
 Wow! Hold it right there. We'll be right back.
 
-[03:23:22] KFAB Station ID:  
+[03:23:22] Unknown Speaker 1 (recording):  
 Newsradio 1110 KFAB.
 
 [03:28:48] Art Bell:  
 Jeanne Cavelos is here, and we're talking about science, and we're talking about astronomy, the science of the X-Files, the science of actually a lot of what you see in the movies and television. So we'll do more of that in a moment. Stay right where you are.
 
-[03:31:24] KFAB Station ID:  
+[03:31:24] Unknown Speaker 1 (recording):  
 News Radio 1110 KFAB.
 
 [03:31:37] Art Bell:  

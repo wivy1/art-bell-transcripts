@@ -210,7 +210,7 @@ Could we grow a person in a cow?
 [00:19:42] Ronald Klatz:  
 Maybe. Maybe there were- There- One of the problems with Dolly was they had to try like 250 times in order to get an egg to work. In those, we were using a very technically difficult method.
 
-[00:19:55] KJFK announcer:  
+[00:19:55] Unknown Speaker 1 (recording):  
 KJFK, Lampasas, Killeen, Austin, 98.9 FM. We are the First Amendment at its best.
 
 [00:19:58] Ronald Klatz:  

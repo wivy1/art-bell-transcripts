@@ -678,7 +678,7 @@ Thanks again, and hopefully we'll talk soon.
 [00:43:54] Art Bell:  
 Take care. I haven't told anybody how to get The Quickening in a long time. I'll try and get the number and actually get it on the air. It is true. Everything he said about the book and about what's occurring is true. I'm Art Bell, and this is Coast to Coast AM.
 
-[00:46:08] KOMO news intro:  
+[00:46:08] Unknown Speaker 2 (recording):  
 The top stories now from KOMO News Talk 1000, KOMO Seattle's news, traffic, and weather station, and the home of Dr. Laura.
 
 [00:46:26] Joe Vaughn:  
@@ -690,7 +690,7 @@ I think that their attitude will be we're going to focus on the problems of the 
 [00:47:14] Joe Vaughn:  
 An independent counsel, Kenneth Starr, says the Paula Jones ruling will have no effect on his investigation, which he says will continue. A woman and her 13-week-old infant son were killed yesterday when a tornado ripped through their rural home near Coatesville, north of Richmond, in Virginia. A spokesman for the Hanover County Sheriff's Department says a number of homes were damaged.
 
-[00:47:34] Unknown Speaker 2:  
+[00:47:34] Unknown Speaker 3:  
 For the few families that were displaced, Red Cross was able to provide shelter and homes, or others stayed with neighbors next door.
 
 [00:47:40] Joe Vaughn:  
@@ -705,19 +705,19 @@ Kos is fifty-two. Four of his victims testified they were molested more than thi
 [00:48:35] Eric Kirschner:  
 KOMO News Time 1:02. Good morning. I'm Eric Kirschner with this hour's top local stories. Reaction coming in following a federal judge's decision in Little Rock, Arkansas, dismissing Paula Jones' sexual harassment case against the president. The judge said her decision was because Clinton's alleged behavior with Jones in a Little Rock motel room did not constitute harassment, but just boorish and offensive behavior. These passersby in downtown Seattle had this to say concerning the decision:
 
-[00:48:59] Unknown Speaker 3:  
+[00:48:59] Unknown Speaker 4:  
 Even if it's true, I think that they should just leave it alone. So he's out, giving the whole country a bad name.
 
 [00:49:04] Eric Kirschner:  
 This woman wondered if Clinton is the only president who has made questionable decisions in their personal lives.
 
-[00:49:09] Unknown Speaker 4:  
+[00:49:09] Unknown Speaker 5:  
 I'm sure if we knew the truth about all the presidents, it would be quite a story.
 
 [00:49:14] Eric Kirschner:  
 Jones's attorney says the decision will be appealed. Jones herself is reportedly deeply saddened at the ruling. Clinton, on the other hand, was elated at the news. The Seattle City Council is questioning the effectiveness of new fire chief James Sewell, who's being accused of not considering the safety of firefighters as his top priority, the matter concerns the computerized mapping of over a thousand buildings in the city that are considered high risk for fire. The mapping program began following the Pang warehouse blaze that killed four firefighters in 1995. To date, only 400 of the 1,052 high risk buildings have been mapped. And fire department captain Bruce Amel says Chief Sewell and the city are not taking safety issues seriously.
 
-[00:49:52] Unknown Speaker 5:  
+[00:49:52] Unknown Speaker 6:  
 It's more of a burden than a priority at this point. So you're just not satisfied by what you heard. Well, I don't think we're being honest with ourselves.
 
 [00:49:59] Eric Kirschner:  
@@ -1158,7 +1158,7 @@ Thank you.
 [01:13:58] Art Bell:  
 See you later. Too weird.
 
-[01:14:15] KOMO news intro:  
+[01:14:15] Unknown Speaker 2 (recording):  
 Now from KOMO News Talk One Thousand KOMO, Seattle's news, traffic, and weather station, and the home of Dr. Laura.
 
 [01:14:41] Eric Kirschner:  
@@ -1176,13 +1176,13 @@ We do morning and evening checks on these trains on all the tires. We do periodi
 [01:15:50] Eric Kirschner:  
 Thousands of U.S. West customers throughout the state will no longer have to dial as many numbers when using directory assistance.
 
-[01:15:56] Unknown Speaker 6:  
+[01:15:56] Unknown Speaker 7:  
 This is Kilani. What city?
 
 [01:15:58] George Lynn:  
 Washington and Oregon are the last two states in the country to use the three-digit system for directory assistance. The new number replaces an eleven-digit number consisting of 1, the area code, and 555-1212. And the change comes as a big inconvenience to some people in the Seattle area who are getting used to new area codes.
 
-[01:16:16] Unknown Speaker 7:  
+[01:16:16] Unknown Speaker 8:  
 It's like we have to have four two five two five three three six zero four one one. I mean, they have to give us a directory. We have to click on our phone for every little area that we have to call. Now 411. That's kind of hard.
 
 [01:16:27] George Lynn:  
@@ -1593,7 +1593,7 @@ Yeah. Well, nuclear war stories aren't funny either. Glowing stories are not fun
 [01:41:30] Art Bell:  
 So, you're absolutely right. So, I thank you very much. I take these stories, and there have been a lot of nuclear war stories. As a matter of fact, I collect them. One of the best ones ever made was The Bedford Incident with Sidney Poitier. Anybody else see that one out there? Oh boy, was that a good movie! You ever get a chance to see it? You know, on one of the channels that shows older movies, you don't want to miss that. It's in black and white, and boy, is it worth seeing. It's called The Bedford Incident, the Sidney Poitier. Well, all right. Listen, I'm not sure if it's true, but you want to monitor UPN and Fox tomorrow night, eight nine o'clock in that area. It looks like there's some heavy stuff that's going to happen. If they show that Mexican footage, it'll be heavy, all right. This is Coast to Coast AM. I'm Art Bell.
 
-[01:44:33] KOMO news intro:  
+[01:44:33] Unknown Speaker 2 (recording):  
 Top stories now from KOMO, News Talk One Thousand KOMO, Seattle's news, traffic, and weather station, and the home of Dr. Laura.
 
 [01:44:55] Joe Vaughn:  
@@ -1620,13 +1620,13 @@ You're listening to ABC News. KOMO News Talk 1000, Seattle's news, traffic, and 
 [01:47:00] Eric Kirschner:  
 KOMO News Time 2:02. Good morning. I'm Eric Kirschner with this hour's top local stories. Puget Sound area residents have mixed feelings concerning a federal judge's decision yesterday to throw out that sexual harassment case brought on by Paula Jones. The judge said Clinton's alleged actions with Jones in an Arkansas hotel room did not constitute sexual harassment. On the streets of Seattle, we got this reaction:
 
-[01:47:22] Unknown Speaker 8:  
+[01:47:22] Unknown Speaker 9:  
 I don't think it's right because there's too many people that have allegations against him for it to be dropped.
 
 [01:47:27] Eric Kirschner:  
 But this man said, regardless of his party affiliation, he supports the president.
 
-[01:47:30] Unknown Speaker 9:  
+[01:47:30] Unknown Speaker 10:  
 I'm a Republican, but he's doing a good job, and you know, it says I believe that Dow Jones wrote it in there, the Paula Jones. The first reaction from the president, as was said, was he thought it was an April Fool's joke.
 
 [01:47:44] Eric Kirschner:  

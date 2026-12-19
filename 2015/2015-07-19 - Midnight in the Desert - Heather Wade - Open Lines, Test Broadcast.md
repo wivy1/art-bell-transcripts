@@ -4,7 +4,7 @@
 **Guest:** Heather Wade  
 **Topics:** Open Lines, Test Broadcast  
 
-[00:00:03] WBCQ station ID:  
+[00:00:03] Unknown Speaker 1:  
 This is the world-famous WBCQ, Monticello, Maine, USA.
 
 [00:00:47] Art Bell:  
@@ -27,10 +27,10 @@ But there's a really cool trick. If you've got a smartphone, now of course I ref
 [00:15:18] Art Bell:  
 All right, now listen to me very carefully. I'm getting a lot of phone calls. People saying, "All right, I want to hear you like you're on a radio." Well, well, okay. The CC Wi-Fi radio is the answer for you. It's an internet radio that makes it more pleasant, much simpler to listen to Midnight in the Desert with the CC Wi-Fi radio from C. Crane. You can listen to Midnight in the Desert without having to use a computer, smartphone, or tablet. All you need is a Wi-Fi internet connection. That's it. Wi-Fi is just like a regular radio. It's got a remote control, 99 presets, memories, a clock with an alarm, great high quality speaker, you know the whole boomerang. It doesn't require a computer. Uses your broadband internet to connect to thousands of radio shows. Set up is quick and easy. Call them, get one on the way. C. Crane Company, 1-800-522-8863. The C. Crane Company, 1-800-522-8863. Please call them in the morning.
 
-[00:16:16] Unknown Speaker 1:  
+[00:16:16] Unknown Speaker 2:  
 Monster! Help me! It's coming!
 
-[00:16:22] Unknown Speaker 2:  
+[00:16:22] Unknown Speaker 3:  
 Blackman and the Circle, 1959, Russian Mountains, nine dead students, the greatest unsolved mystery. And now through your contribution on `Kickstarter.com`, the truth will be revealed in The Circle, a paranormal thriller from award-winning director, based on true events. Go to `Kickstarter.com` and search The Circle and donate today. Your contribution will expose the truth about nine brutal student deaths in the Dyatlov Pass. Again, go to `Kickstarter.com`, search The Circle, make history. Jump into The Circle.
 
 [00:18:07] Ross Mitchell:  
@@ -306,7 +306,7 @@ In the early hours after the tsunami, it was ham radio that was on the air, savi
 [00:33:54] Leo Ashcraft:  
 Researchers have discovered the world's oldest fossilized sperm. According to the new study, the cells date back some 50 million years. The sperm fragments were found and trapped in the wall of the fossilized worm cocoon in Antarctica. Sperm cells are rarely found in fossil record as they tend to be short lived and have delicate structures that don't fossilize well. The research team from Sweden, Italy, and Argentina used a scanning electron microscope to look at the specimen's surface, which revealed the presence of the sperm cell fragments from a 50 million year old Clitellata. Researchers suggest that the sperm fragments are similar to that of a group of leech-like worms found on the shells of modern crayfish in the northern hemisphere, where they feed on dead organic matter. Further studies on the cocoon could reveal a great deal of information, which has been overlooked by paleontologists who tend to focus on relatively hard structures like bones and shells. For Dark Matter News, I'm Leo Ashcraft.
 
-[00:35:22] Unknown Speaker 3:  
+[00:35:22] Unknown Speaker 4:  
 Do you find it aggravating to wait for your slow flow gravity filter to produce water? Does your system run so slow that it takes an hour or more to get less than a gallon of water? Slow flow gravity water filters often utilize inferior technology that requires four elements to produce less than a gallon of filtered water per hour. Moreover, these elements don't eliminate a broad spectrum of difficult to remove contaminants such as viruses. We have good news for you. You can upgrade your slow flow system with the power of Black Berkey purification elements. That's because they are interchangeable with most slow flow systems, and they purify water up to eight times faster. Remarkably, you could replace four of the slow flow elements with a single Black Berkey purification element and double the speed of your system. Upgrade today to Black Berkey purification elements-the fastest and most powerful gravity elements available. Call New Millennium at 888-803-4438 and ask about our specials. That's toll free 888-803-4438.
 
 [00:38:18] Ross Mitchell:  
@@ -885,13 +885,13 @@ I'm sure there'll be many, many hits, many more than losses.
 [00:57:31] Art Bell:  
 So I hope you're right. All right, buddy. Thank you so very much, and take care. What in the world happens to the time? Anyway, you're listening to Midnight in the Desert Test show night, and that's all we're doing is testing. I'm Art Bell.
 
-[00:59:18] Unknown Speaker 1:  
+[00:59:18] Unknown Speaker 2:  
 Help me! It's coming!
 
-[00:59:22] Unknown Speaker 2:  
+[00:59:22] Unknown Speaker 3:  
 The Circle. 1959. Russian Mountains. Nine dead students. The greatest unsolved mystery. And now, for your contribution on Kickstarter dot com, the truth will be revealed in The Circle. A paranormal thriller from an award-winning director based on true events. Go to Kickstarter dot com, search The Circle, and donate today. Your contribution will expose the truth about nine brutal student deaths in the Dyatlov Pass. Again, go to Kickstarter dot com, search The Circle, make history, jump into The Circle.
 
-[01:00:13] WBCQ station ID:  
+[01:00:13] Unknown Speaker 1:  
 WBCQ, Monticello, Maine, USA.
 
 [01:01:44] Ross Mitchell:  
@@ -1320,7 +1320,7 @@ Good night.
 [01:19:07] Art Bell:  
 All right. So we will be back shortly with more of whatever it is we're doing. It's sort of a test show, and we want to know how we sound. We want to know what you want us to talk about on the program, and so forth. I'm Art Bell. Midnight in the Desert underway. Finally.
 
-[01:21:22] Unknown Speaker 3:  
+[01:21:22] Unknown Speaker 4:  
 Do you find it aggravating to wait for your slow flow gravity filter to produce water? Does your system run so slow that it takes an hour or more to get less than a gallon of water? Slow flow gravity water filters often utilize inferior technology that requires four elements to produce less than a gallon of filtered water per hour. Moreover, these elements don't eliminate a broad spectrum of difficult to remove contaminant such as viruses. We have good news for you. You can upgrade your slow flow system with the power of Black Berkey purification elements. That's because they are interchangeable with most slow flow systems, and they purify water up to eight times faster. Remarkably, you could replace four of the slow flow elements with a single Black Berkey purification element and double the speed of your system. Upgrade today. The Black Berkey purification elements, the fastest and most powerful gravity elements available. Call New Millennium at 888-803-4438 and ask about our specials. That's toll free 888-803-4438.
 
 [01:23:25] Ross Mitchell:  
@@ -1494,13 +1494,13 @@ In the early hours after the tsunamis, ham radio was on the air, saving lives. W
 [01:34:19] Leo Ashcraft:  
 The world's first full head transplant could take place as soon as 2017 if the controversial plans by Italian neuroscientist Dr. Sergio Canavero come to pass. Wheelchair bound Valery Spiridonov, who has the muscle wasting Werdnig-Hoffmann disease, has volunteered to have his head transplanted onto a healthy body in a day long operation. The proposed surgery is highly controversial, and its feasibility has been questioned by experts. But Dr. Canavero's plans also raise complex philosophical and ethical issues. A natural question is whether a living person with Spiridonov's head and someone else's body would be the same person as Spiridonov. If what matters to Spiridonov is mental continuity as well as having a healthy body, then it will not be possible to determine whether the surgery is successful in these terms until after the event. The impact of head transplants on our mental lives remains unknown. For Dark Matter News, I'm Leo Ashcraft.
 
-[01:35:48] Unknown Speaker 3:  
+[01:35:48] Unknown Speaker 4:  
 Do you find it aggravating to wait for your slow flow gravity filter to produce water? Does your system run so slow that it takes an hour or more to get less than a gallon of water? Slow flow gravity water filters often utilize inferior technology that requires four elements to produce less than a gallon of filtered water per hour. Moreover, these elements don't eliminate a broad spectrum of difficult to remove contaminants such as viruses. We have good news for you. You can upgrade your slow flow system with the power of Black Berkey purification elements. That's because they are interchangeable with most slow flow systems, and they purify water up to eight times faster. Remarkably, you could replace four of the slow flow elements with a single Black Berkey purification element and double the speed of your system. Upgrade today to Black Berkey purification elements, the fastest and most powerful gravity elements available. Call New Millennium at 888-803-4438 and ask about our specials. That's toll free 888-803-4438.
 
-[01:37:14] Unknown Speaker 1:  
+[01:37:14] Unknown Speaker 2:  
 Monster, help me! It's coming!
 
-[01:37:22] Unknown Speaker 2:  
+[01:37:22] Unknown Speaker 3:  
 The Circle. 1959. Russian mountains. Nine dead students. The greatest unsolved mystery, and now through your contribution on Kickstarter dot com, the truth will be revealed in The Circle. A paranormal thriller from an award-winning director based on true events. Go to Kickstarter dot com and search The Circle and donate today. Your contribution will expose the truth about nine brutal student deaths at the Dyatlov Pass. Again, go to Kickstarter dot com, search The Circle, make history. Jump into The Circle.
 
 [01:38:50] Ross Mitchell:  
@@ -1842,7 +1842,7 @@ You too, man. Bye bye.
 [01:58:03] Caller 15:  
 Bye bye.
 
-[01:59:39] Unknown Speaker 3:  
+[01:59:39] Unknown Speaker 4:  
 Did you know that you can bring Berkey purification power anywhere with a Sport Berkey filtration bottle? It's ideal for sporting games, camping, and boating. The Sport Berkey bottle is small enough to store in a glove box, so it's the ideal backup for unexpected emergencies like blackouts, floods, or earthquakes. It's simply the best personal water filtration system available. So effective, it filters raw, untreated water from lakes, rivers, and streams. Unlike other sport models, this sport features proprietary filter formulation. Removes cysts, parasites, harmful bacteria, and chemicals like herbicides and pesticides. It even reduces pharmaceutical drugs and heavy metals. This lightweight, rugged twenty-two ounce filter.
 
 [02:02:12] Ross Mitchell:  
@@ -2262,10 +2262,10 @@ Okay, because I wanted to start off by saying, you know, Mr. Bell, how dare you?
 [02:22:26] Art Bell:  
 Well, if we can keep things. Internet-wise. But that's where we're having trouble. Thank you very, very much for the call away from Japan. And we're going to take a break here and a very deep breath. I'm Art Bell. This is Midnight in the Desert.
 
-[02:23:14] Dark Matter Radio Network promo:  
+[02:23:14] Unknown Speaker 5 (recording):  
 Attention, Dark Matter Radio listeners! Did you know that when you're on the road with limited data or Wi-Fi, you can still listen to every minute of the Dark Matter Radio network by calling 605-562-4444. No smartphone app or internet is needed. Saves your data plan and no extra cost if you have unlimited minutes. Dial six zero five five six two double four double four to listen to the Dark Matter Radio Network on any phone, any time, anywhere.
 
-[02:24:16] Unknown Speaker 4:  
+[02:24:16] Unknown Speaker 6:  
 Imagine no longer being tied down to your computer, but having the freedom to take live talk radio with you anywhere you go. Talkstream Live introduces our first ever iPhone application. The talk shows you follow now follow you and your iPhone is now the fastest and easiest way to stay connected to the best talk radio on the internet. Talkstream Live transforms the way you listen to radio. Listen to live talk shows twenty four hours a day, seven days a week.
 
 [02:26:19] Ross Mitchell:  
@@ -2334,8 +2334,8 @@ Yeah, yeah, yeah, yeah. Nine-land ham. Just.
 [02:29:05] Art Bell:  
 Oh, this is bad. This is bad. Redacted. It sounds like we lost that call. Like we lost Redacted. All right. Yep, we've lost Redacted. So, what are we gonna do? What I think we should do is end the show for the evening, and because obviously we're just sort of in and out, in and out, in and out. So, we're gonna end the show. It's a test show, and so we're gonna end the show for the night. And let me see. Let me do that. It's the only right thing to do. Nobody can hear anybody. It's just sort of a big mess out there. I'm sorry it's working out this way, folks, but that's why we did a test show to see what would happen. So we'll end it here. Thank you all so very much. See you, I think, I hope, tomorrow evening for Midnight in the Desert. I'm Art Bell. Have a good night.
 
-[02:31:52] Unknown Speaker 1:  
+[02:31:52] Unknown Speaker 2:  
 Help me! It's coming!
 
-[02:31:56] Unknown Speaker 2:  
+[02:31:56] Unknown Speaker 3:  
 The Circle. 1959. Russian mountains. Nine dead students. The greatest unsolved mystery. And now, through your contribution on `Kickstarter.com`, the truth will be revealed in The Circle, a paranormal thriller from an award-winning director, based on true events. Go to `Kickstarter.com` and search The Circle and donate today. Your contribution will expose the truth about nine brutal student deaths at the Dyatlov Pass. Again, go to `Kickstarter.com`, search The Circle, make history. Jump into The Circle.
