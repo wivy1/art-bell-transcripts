@@ -1891,7 +1891,13 @@ I know. It's all swamp.
 Yeah, that's true. Yeah. There are where I'm talking about, and I wish I could say more, but it's under investigation. Wildcard line, you're on the air with Rob Riggs. Hi.
 
 [01:53:54] Caller 8:  
-Hi. Hello. How are you, Eric? Excuse me.
+Hi.
+
+[01:53:55] Art Bell:  
+Hello.
+
+[01:53:55] Caller 8:  
+How are you, Eric? Excuse me.
 
 [01:53:57] Art Bell:  
 Where are you, sir?
