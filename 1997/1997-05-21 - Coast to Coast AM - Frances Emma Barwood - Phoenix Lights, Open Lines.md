@@ -890,10 +890,10 @@ It's such an easy, cheap shot to make. I take them all the time, but I I think, 
 Well, I don't read the polls, so I guess I'm kind of guilty of that myself.
 
 [01:05:22] Art Bell:  
-Well, they should, because it may be that a lot of people in Phoenix and around the country simply don't agree with that kind of chuckle dismissal. That's what I call it. First time caller line, you are on the air with Frances Barwood.
+Well, they should, because it may be that a lot of people in Phoenix and around the country simply don't agree with that kind of chuckle dismissal. That's what I call it. First time caller line, you are on the air with Frances Barwood. Hi.
 
 [01:05:37] Caller 4 (Kurt):  
-Hi. Hi, how you doing?
+Hi, how you doing?
 
 [01:05:38] Art Bell:  
 All right, where are you, sir?

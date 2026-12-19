@@ -1292,7 +1292,13 @@ No, that is a hoax. They had a transmitter put out there, which is weird because
 Okay. Well, I don't know what that has to do with the price of tea, but interesting. Wildcard line, you're on the air with John McKinnon. Hello.
 
 [01:20:38] Caller 18:  
-Hello there, Art. Yes. Hello there. I'm sorry to backtrack with you, but a few days ago you were talking about.
+Hello there, Art.
+
+[01:20:39] Art Bell:  
+Yes.
+
+[01:20:40] Caller 18:  
+Hello there. I'm sorry to backtrack with you, but a few days ago you were talking about.
 
 [01:20:43] Art Bell:  
 Actually, you can't, sir. Does this relate to my guest?
@@ -2616,7 +2622,13 @@ All right, everybody, call KLIF. Thank you, dear. Bye.
 Back to the lines, east of the Rockies. You're on the air. Hi.
 
 [02:26:37] Caller 39 (Carl):  
-Hey, Art. Hello. Morning. How are you today?
+Hey, Art.
+
+[02:26:38] Art Bell:  
+Hello.
+
+[02:26:38] Caller 39 (Carl):  
+Morning. How are you today?
 
 [02:26:39] Art Bell:  
 I'm fine.
