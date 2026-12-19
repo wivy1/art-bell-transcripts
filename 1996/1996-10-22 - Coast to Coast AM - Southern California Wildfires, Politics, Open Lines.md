@@ -3657,7 +3657,10 @@ It is really an adventure, and I I think that we might see a wave of more of thi
 All right, look, I got to run. We're at the news here. All righty, you take care, my friend.
 
 [02:39:08] Art Bell:  
-Welcome to the program, those of you who join at this hour. Anything is possible tonight, anything at all. Who knows? But then again, that's kind of the way I like it. All right. Since I tell you folks everything, and I try to, I'm going to tell you something now because there's about to be a change on the air. Since before I went on the air this evening, my wife has been having a severe asthma attack, and it is particularly severe right now. So I'm sorry, but at this point, I'm going to bail out, folks, and I'm going to go help her. She's having a difficult time breathing. So, if you're listening up there at the network, on my mark, please roll the tape. That's it, folks. Mark. See you tomorrow. No, Richard Nixon.
+Welcome to the program, those of you who join at this hour. Anything is possible tonight, anything at all. Who knows? But then again, that's kind of the way I like it. All right. Since I tell you folks everything, and I try to, I'm going to tell you something now because there's about to be a change on the air. Since before I went on the air this evening, my wife has been having a severe asthma attack, and it is particularly severe right now. So I'm sorry, but at this point, I'm going to bail out, folks, and I'm going to go help her. She's having a difficult time breathing. So, if you're listening up there at the network, on my mark, please roll the tape. That's it, folks. Mark. See you tomorrow.
+
+[02:40:25] Unknown Speaker 5 (recording):  
+No, Richard Nixon.
 
 [02:40:26] Charlie (recording):  
 No, no. What I'm saying is that on a morality level, the American people have decided that Bill Clinton is no angel, but he's no Richard Nixon. He's probably someplace in between, which is correct. Which is absolutely correct.
@@ -3959,13 +3962,13 @@ Yeah, but they've called a halt to all handguns. It kind of shocked me when I he
 [02:51:29] Art Bell (recording):  
 All right, I appreciate the call. Thank you. They called a halt. You mean they banned all handguns? Got to turn them in, huh? We are working on a project that will have this program delivered to all of the British Isles for two hours every night. In turn, our network is going to carry two hours of the British Talk Radio at another time segment during the day, and so it's kind of a like a student exchange, except with broadcasting, so eventually we're going to be on the air in all of Britain, and that'll be something, won't it? That would be nice. Anybody in England right now? Let me give out my my number, if you wouldn't mind my international number. If you're in England, if you're in Britain, and you're listening to us right now, how about a call? I would absolutely love it. Anybody in Britain, call us now. And the way you do it, toll free, it won't cost you a penny. Is get hold of the AT&T operator there, or get the AT&T USA direct country code, and then call 800-893-0903. Somebody ought to be listening on the internet in Britain. Call us, 800-893-0903. Let me give that one more time. Get hold of the AT&T operator, and tell her you want to call 800-893-0903, in the good old USA, and it will be toll free. It will not cost you a penny from anywhere in the world. So they're going to ban all handguns, are they? In jolly old, this is Premier Networks.
 
-[02:54:11] Art Bell:  
+[02:54:11] Art Bell (recording):  
 A little reverence for this.
 
-[02:54:52] Art Bell:  
+[02:54:52] Art Bell (recording):  
 Don't say it. Don't sing it. That's it. You're under arrest. Spread ’em.
 
-[02:55:06] Art Bell:  
+[02:55:06] Art Bell (recording):  
 Tell me. Do you feel like we’re at the end of an era?
 
 [02:55:55] Art Bell (recording):  

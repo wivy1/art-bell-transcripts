@@ -165,7 +165,7 @@ I have been told that it's a bell-shaped helicopter. The front of it, the front 
 A bell-shaped helicopter? How would you explain a bell-shaped helicopter?
 
 [00:07:25] Gail Staehlin (recording):  
-Oh, that's why the people up- the people up there say it is. Two people told me that, that it was a bell shape.
+Well, that's what the people up- the people up there say it is. A few people told me that, that it was a bell shape.
 
 [00:07:35] Linda Moulton Howe (recording):  
 Do they actually hear the sound of the helicopter associated with it?
@@ -194,7 +194,7 @@ This was back in May when we went out in May.
 [00:08:48] Linda Moulton Howe:  
 Okay. So, all right, that gives you a kind of overview of some of the activity that has been happening as recently as this weekend in northern New Mexico. That orange basketball description was probably one of the most common reports in the '70s when there were so many mutilations throughout the United States and Canada and other parts of the world. And I think it's also especially interesting that now we've had two this week, one right after the other, both males.
 
-And the July 24th mutilation, I talked with Dr. Altshuler about. That was about three weeks ago, and he said that he has been able to examine the tissue from that one, and again he is finding what appears to be the suggestion of high heat. So we are going to try to keep at up the case files from a pathology and a veterinarian point of view on these animals. That is at least separating them from normal disease and predator.
+And the July 24th mutilation, I talked with Dr. Altshuler about. That was about three weeks ago, and he said that he has been able to examine the tissue from that one, and again he is finding what appears to be the suggestion of high heat. So we are going to try to keep at least building up the case files from a pathology and a veterinarian point of view on these animals. That is at least separating them from normal disease and predator.
 
 [00:09:57] Art Bell:  
 Sure. Wow. What a story. All right, Linda. As usual, I want to be sure to get your address out to everybody because I know a lot of people in the audience try and want to communicate with you.
@@ -304,7 +304,7 @@ Strictly, just what my therapist had taught me, and I had only been to him twice
 All right, Doctor Turner, hold on just a moment. We'll come right back to you. We're at the bottom of the hour. This is Dreamland on the CBC Radio Network. I'm Art Bell, and it sounds like there's a lot more of this story and her follow-up research to hear. Stay right there.
 
 [00:20:22] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-129- 727-1295 in the 702 area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:21:06] Art Bell:  
 Now again, here I am. My guest is Dr. Karla Turner here from rural Arkansas. She's published, is the author of Into the Fringe and Taken: Inside the Alien-Human Abduction Agenda. And we're talking to her about how all this began, which was an experience by her husband. Dr. Turner, you still there? Good.
@@ -505,7 +505,7 @@ It's not.
 Are you there?
 
 [00:36:08] Karla Turner:  
-Yes, that's your name.
+Yes, I sure am.
 
 [00:36:10] Art Bell:  
 Good. All right. So perhaps we are some sort of transitional generation, and we're all slowly becoming aware of this. That would also, by the way, be validated by the interest in programs like this one. And it is, it is amazing how much interest there is.
@@ -1040,7 +1040,7 @@ In what sense, are?
 I guess in there- in- in the way you're describing what you think their intentions toward us may be. It's-
 
 [01:15:13] Karla Turner:  
-You're uncomfortable in that it doesn't fit what you know. Are it's uncomfortable because it would imply something you wouldn't like. I don't understand. That's what I was.
+You're uncomfortable in that it doesn't fit what you know, or it's uncomfortable because it would imply something you wouldn't like. I don't understand. That's what I was.
 
 [01:15:21] Art Bell:  
 Yeah, I guess it would imply something that I wouldn't like. That I- that I'm just not comfortable with. That we are to them perhaps as cows are to us.
@@ -1048,7 +1048,7 @@ Yeah, I guess it would imply something that I wouldn't like. That I- that I'm ju
 [01:15:32] Karla Turner:  
 I'm not comfortable with it either. But reality is going to be what it is, whether we're comfortable or not. That's what we're trying to figure out.
 
-And then getting past the point of being uncomfortable or afraid or angry and all the other emotions abductees go through and people who come who understand this is true, whether they've had it happen to them or not, that they're aware of. You've got to get past that to the next stage. That stage one. Stage two is now. What do we do?
+And then getting past the point of being uncomfortable or afraid or angry and all the other emotions abductees go through and people who come to understand this is true, whether they've had it happen to them or not, that they're aware of. You've got to get past that to the next stage. That stage one. Stage two is now. What do we do?
 
 [01:15:56] Art Bell:  
 Okay, I'll bite. I like that. What do we do?
@@ -1074,7 +1074,7 @@ All right, I wouldn't think it would be our technology. What do you think, Dr. T
 [01:17:00] Karla Turner:  
 No, I certainly don't. I think, for instance, what I see is an individual responses to the phenomenon.
 
-I see people waking up to some of the illusions while they're still in the experience, but they're not doing it through technology. This is a one-at-a-time thing that I'm seeing happen, and yet it has an effect, a ripple effect through society's thinking and perceptions and and acceptances. I don't think it's because our technology is perceiving things, but it has shown us at least that we're able through other ways than the primitive five senses we know to make perceptions.
+I see people waking up to some of the illusions while they're still in the experience, but they're not doing it through technology. This is a one-at-a-time thing that I'm seeing happen, and yet it has an effect, a ripple effect through society's thinking and perceptions and and acceptances. I don't think it's because our technology has perceived new things, but it has shown us at least that we're able through other ways than the primitive five senses we know to make perceptions.
 
 Now, if we suddenly develop the the for instance, the visual ability to see the ultraviolet and the infrared spectrum with our own eyes,
 
@@ -1144,7 +1144,14 @@ You really don't have a choice. That's what I was telling her. If it, if it reac
 [01:20:53] Art Bell:  
 All right, Doctor Turner, stand by. We'll come back to you. Break time. You're listening to Dreamland, kind of a disturbing one on the CBC Radio Network.
 
-Doctor Turner, hi. All right, a lot of people want to talk to you, Doctor Turner. So I guess we'd better stay with the telephones.
+[01:21:04] Art Bell:  
+Doctor Turner? Hi.
+
+[01:21:06] Karla Turner:  
+Hi.
+
+[01:21:06] Art Bell:  
+All right, a lot of people want to talk to you, Doctor Turner. So I guess we'd better stay with the telephones.
 
 [01:21:12] Karla Turner:  
 That's fine.
@@ -1159,7 +1166,13 @@ Yes, this is Dee from Seattle.
 Hi, Dee.
 
 [01:21:21] Caller 6 (Dee):  
-I was wanted to make a comment in regards to some experiences that I have had, and I have only remember them as dreams, but I know that they fit in too well with some other categories. Right. As far as the little gray men, I do agree with you that they are slaves. In my experiences that I have had with them, but the people that rule over them are almost military.
+I was wanted to make a comment in regards to some experiences that I have had, and I have only remembered them as dreams, but I know that they fit in too well with some other categories.
+
+[01:21:35] Karla Turner:  
+Right.
+
+[01:21:36] Caller 6 (Dee):  
+As far as the little gray men, I do agree with you that they are slaves. In my experiences that I have had with them, but the people that rule over them are almost military.
 
 [01:21:49] Karla Turner:  
 Yeah, there seems to be a lot of getting getting down to business with their procedures.
@@ -1633,7 +1646,7 @@ I had an off the wall question. Has the guest ever looked into whether the abduc
 It is a good question. What about that, doctor?
 
 [01:53:18] Karla Turner:  
-It doesn't seem to really matter. Seems to be pretty much a cross section, the way most of the general population runs. People with health problems, people who areordinately healthy, people who develop health problems afterwards, people who are cured of health problems afterwards. People with handicaps, people with mental disabilities. It doesn't seem to matter.
+It doesn't seem to really matter. Seems to be pretty much a cross section, the way most of the general population runs. People with health problems, people who are inordinately healthy, people who develop health problems afterwards, people who are cured of health problems afterwards. People with handicaps, people with mental disabilities. It doesn't seem to matter.
 
 [01:53:39] Art Bell:  
 Have there been records of cures after abductions?

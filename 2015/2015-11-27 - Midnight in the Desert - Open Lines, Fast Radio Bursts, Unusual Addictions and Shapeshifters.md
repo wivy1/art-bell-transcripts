@@ -2351,7 +2351,13 @@ Hey, I didn't expect that. I got to get my down. Hang on. Watch that. All right.
 Run all that by me again.
 
 [01:55:18] Caller 27 (Bill):  
-I have. Let me see. Okay, we're good. Now, when you had that second on that guy,
+I have. Let me see.
+
+[01:55:24] Art Bell:  
+Okay, we're good.
+
+[01:55:26] Caller 27 (Bill):  
+Now, when you had that second on that guy,
 
 [01:55:30] Art Bell:  
 Bill. You're kind of breaking up on us here, buddy.
