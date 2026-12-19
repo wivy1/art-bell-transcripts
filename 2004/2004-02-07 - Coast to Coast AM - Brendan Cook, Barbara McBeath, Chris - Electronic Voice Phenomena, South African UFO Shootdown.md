@@ -1214,7 +1214,7 @@ All right. On this one, Brendan and the gentleman of the house were standing the
 Oh yes.
 
 [01:11:54] Barbara McBeath:  
-And all of a sudden, it just like it just went. It died. Died. You know, for no reason. And Brendan, you'll hear Brendan say that was weird. And the man says, Yeah. And then Brendan says that it would have just gone out suddenly. You didn't touch it, right? And the guy says, And Brendan goes, Huh? And it sounds like a child say, "Lori pet the echoplasm." And it's not ectoplasm. It's echoplasm.
+And all of a sudden, it just like it just went. It died. Died. You know, for no reason. And Brendan, you'll hear Brendan say that was weird. And the man says, Yeah. And then Brendan says that it would have just gone out suddenly. You didn't touch it, right? And the guy says, "Uh-uh." And Brendan goes, Huh? And it sounds like a child say, "Lori pet the echoplasm." And it's not ectoplasm. It's echoplasm.
 
 [01:12:21] Art Bell:  
 Lori pet the echoplasm. All right. Let's see if we hear that.
@@ -1226,7 +1226,13 @@ That was weird.
 Yeah.
 
 [01:12:27] Brendan Cook (recording):  
-It would have just gone out suddenly. You didn't touch it, right? Huh.
+It would have just gone out suddenly. You didn't touch it, right?
+
+[01:12:27] Unknown Speaker 1 (recording):  
+Uh-uh.
+
+[01:12:27] Brendan Cook (recording):  
+Huh.
 
 [01:12:27] EVP Recording:  
 Lori pet the echoplasm. Ooh. Lori pet the echoplasm. Lori pet.
@@ -1265,7 +1271,7 @@ Yeah.
 That would have just gone out suddenly. You didn't touch it, right?
 
 [01:13:25] Unknown Speaker 1 (recording):  
-Uh huh.
+Uh-uh.
 
 [01:13:25] Brendan Cook (recording):  
 Huh.
