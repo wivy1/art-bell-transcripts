@@ -1717,7 +1717,7 @@ We don't. I think a lot of this has to do with the games that people choose to p
 I do not.
 
 [01:53:21] Hank Wesselman:  
-It's a very interesting book. He, de Ropp, was a biochemist who carried out research in the fields of cancer and the biochemistry of the brain.
+It's a very interesting book. De Ropp was a biochemist who carried out research in the fields of cancer and the biochemistry of the brain.
 
 [01:53:28] Art Bell:  
 Yes.
@@ -1744,7 +1744,7 @@ If the survival of the fittest is real, I mean, if that if if that is still oper
 Well, I think that all of us play all of them. I you know I don't think that we tend to specialize until we discover who and what we are.
 
 [01:54:38] Art Bell:  
-Well, it's another way of asking. Do you think we will make an evolutionary leap and suddenly be all warm and relatively, relatively fuzzy, or will we blow ourselves to smithereens? Right now, if you look around the world, it's looking like a lot, like the smithereens one there.
+Well, it's another way of asking. Do you think we will make an evolutionary leap and suddenly be all warm and relatively, relatively fuzzy, or will we blow ourselves to smithereens? Right now, if you look around the world, it's looking an awful lot like the smithereens one there.
 
 [01:54:56] Hank Wesselman:  
 The smithereens scenario is definitely on the horizon, and it's getting a lot closer. And I think a lot of people are freaked out about it. I certainly am.
@@ -1813,7 +1813,7 @@ That's it.
 Now, so so the the problem is we gotta still have this military established. We have to. We have to.
 
 [01:58:04] Hank Wesselman:  
-Well, right now we do, but as you're pointing out, there's a kind of criminal element infusing most of these object games because they harm both the players as well as the society of which the players are a part. Now, what what gives me hope for the future are these meta games. We look at the meta games for a minute. You know, they're higher higher in that they're played for intangibles and they tend to be more subtle. Yet, even these games tend to express both a positive and a negative polarity. You know, people who play the art game, for example, are ideally searching for some kind of inner awareness that can be defined and expressed as beauty. And yet, as you know and I know, you know there are many artists who have no inner awareness at all, and they can only be proficient at imitating those who do have it. And others may become known for producing something that lacks beauty entirely, but is acceptable by virtue of being new or startling. The science game. I play the science game, and the science game ideally is involved with the search for knowledge and meaning. But you know, I look at my colleagues, and I have to say that there are a lot of them who are little more than technicians with advanced degrees, who, like many who play the art game, are primarily interested in status and fame, and of course, as all who play the science game discover sooner or later, projects that are truly original tend to be excluded by the array of committees that stand between the scientist and their funding and so forth.
+Well, right now we do, but as you're pointing out, there's a kind of criminal element infusing most of these object games because they harm both the players as well as the society of which the players are a part. Now, what what gives me hope for the future are these meta games. We look at the meta games for a minute. You know, they're higher higher in that they're played for intangibles and they tend to be more subtle. Yet, even these games tend to express both a positive and a negative polarity. You know, people who play the art game, for example, are ideally searching for some kind of inner awareness that can be defined and expressed as beauty. And yet, as you know and I know, you know there are many artists who have no inner awareness at all, and they can only be proficient at imitating those who do have it. And others may become known for producing something that lacks beauty entirely, but is acceptable by virtue of being new or startling. The science game. I play the science game, and the science game ideally is involved with the search for knowledge and meaning. But you know, I look at my colleagues, and I have to say that there are a lot of them who are little more than technicians with advanced degrees, who, like many who play the art game, are primarily interested in status and fame, and of course, as all who play the science game discover sooner or later, projects that are truly original tend to be excluded by the array of committees that stand between the scientists and their funding and so forth.
 
 [01:59:25] Art Bell:  
 Well, Oppenheimer played the science game.
@@ -1822,7 +1822,7 @@ Well, Oppenheimer played the science game.
 Yeah. Right. The religion game. All right, the religion game is under siege right now because it's being exposed for what it is.
 
 [01:59:37] Art Bell:  
-Well, but see, the religious, the religion game, seems to be part of the. Well, just listen to this, and we'll come back and talk about the religion game.
+Well, but see, the religious, the religion game, seems to be part of the. Well, just listen to this, and we'll come back and talk about it. The religion game.
 
 [01:59:58] Art Bell:  
 See, the religion game seems to be part of the war game. Because everybody who goes to war, they hold up their god and as justification for going out to bashing the other guy's skull. Right?
@@ -2016,11 +2016,8 @@ Let's go back and rephrase that. I just zap that out for the ultra sensitive out
 [02:10:58] Hank Wesselman:  
 Right.
 
-[02:10:59] Art Bell:  
-Well,
-
 [02:11:00] Hank Wesselman:  
-I'm getting worked up. Period.
+Well, I'm getting worked up here.
 
 [02:11:01] Art Bell:  
 I understand. Very enthusiastic. Just rephrase it so everybody hears it properly. Just say damn.
@@ -2136,7 +2133,7 @@ That might be an interesting question when we get back, Doctor. Hold on, Doctor 
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:20:12] Art Bell:  
-So in a sense, you see the Matrix is real. The concept is fascinating, and the probability is that it's real, and that may mean that, in essence, those of us who play some certain games only ever see the Matrix, never see anything else. That would probably amount to about half of us, and the other half, well, they probably think it's pure rubbish. I guess all I could say in my life is, I have had occasional fast, uninvited glimpses of the grid-very short, very brief, very unexpected-and and that's all. But then I usually I can understand that there may be some out there who literally can exist almost entirely. That that certainly would be something to imagine entirely outside of this matrix and within the grid. There probably are people like that. I'm certainly not one of them. Professor Hank Wesselman is almost one of them here, but you know, you get grounded enough to sit here and talk to us, right?
+So in a sense, you see the Matrix is real. The concept is fascinating, and the probability is that it's real, and that may mean that, in essence, those of us who play some certain games only ever see the Matrix, never see anything else. That would probably amount to about half of us, and the other half, well, they probably think it's pure rubbish. I guess all I could say in my life is, I have had occasional fast, uninvited glimpses of the grid-very short, very brief, very unexpected-and and that's all. But then, you see, I can understand that there may be some out there who literally can exist almost entirely. That that certainly would be something to imagine entirely outside of this matrix and within the grid. There probably are people like that. I'm certainly not one of them. Professor Hank Wesselman is almost one of them here, but you know, you get grounded enough to sit here and talk to us, right?
 
 [02:21:42] Hank Wesselman:  
 Right. You know, the grid is very important because it takes us into the third level. The grid exists between the physical world and the third level, which is the spirit world.
