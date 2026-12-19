@@ -156,7 +156,7 @@ Scientology, though, in that sense, is new, in that we're talking about the prec
 All right, I'm familiar with some forms of Buddhism, and there is a fairly radical sect of Buddhism that's come into America now, known as, I believe, Nichiren Shoshu Soka Gakkai. You familiar with that?
 
 [00:17:39] Heber Jentzsch:  
-I've heard of Soka Gakkai and Nichiren Shoshu. I'm not terribly familiar with with their teachings, but when you say radical,
+I've heard of Soka Gakkai and Nichiren Shoshu. I'm not terribly familiar with their teachings, but when you say radical,
 
 [00:17:48] Art Bell:  
 Radical from a Buddhist, mainline Buddhist perspective, and so I'm sure you're sensitive to that word, radical. Do people regard you as radical? As a matter of fact, how do the traditional religions in America respond. Do they regard Scientology as a threat, an evil, or how do they regard it?
@@ -216,7 +216,7 @@ What there's an article written by in the Nation by Alexander Cockburn, May nint
 
 And of course, it was horrible. I just came back from Europe two days ago, and people over there are appalled. Such a thing happened. They, in fact, they are terrified about such a thing. And I was interested. The commentary comes down to this: at a place called East Grinstead, there's a St. Swithun's Church, and as you walk around the yard. I just saw this last week. There are three tombstones, and in Latin, it is the it is the ashes of the last three witches which were buried in 1567 or 1557, burned at the stake in England. And it says they were of the other faith.
 
-So my point, simply being that the hysteria being generated here in America has really a two sided sort of sort of seems to be two sided at least. But the point is, we have plurality of religion over here. You know, there's only one church in in England. It's the Anglican Church. Other churches are registered as religious charitable organizations. That's kind of fascinating. There's just that one church over here. We have a plurality. There are a lot of different churches. That's how the Constitution was set up.
+So my point, simply being that the hysteria being generated here in America has really a two sided sort of sort of seems to be two sided at least. But the point is, we have plurality of religion over here. You know, there's only one church in England. It's the Anglican Church. Other churches are registered as religious charitable organizations. That's kind of fascinating. There's just that one church over here. We have a plurality. There are a lot of different churches. That's how the Constitution was set up.
 
 And I just want to make a point that religions do have a right to exist in America. They may be different, and they may have different philosophies, different religions. But that is America, and that's what's made America strong. And I think the respect for each other's religions is extremely important, and it's something that should be developed rather than something which should be played against each other.
 
@@ -836,7 +836,7 @@ Here's the, here's the strange thing. In California, here in Los Angeles, the sc
 
 And I think that, I mean, this is insane. I think that it's time for some morality to go back in the schools. We've turned it over to psychiatrists. They're a disaster. And I think the fact that it's time for people to have some morals. But again, you can't enforce it.
 
-And Mr. Hubbard wrote, by the way, a non-religious moral code which has basic principles of morals. And and by the way, that's had millions of copies of that around the world, translated in a lot of different languages. It's really become, I think, one of the most popular works of of his writings.
+And Mr. Hubbard wrote, by the way, a non-religious moral code which has basic principles of morals. And and by the way, that's had millions of copies of that around the world, translated in a lot of different languages. It's really become, I think, one of the most popular works of his writings.
 
 [01:19:32] Art Bell:  
 All right, Reverend, let's keep moving. Not a lot of time, but a lot of calls on the toll free line. You're on the air with Reverend Jentzsch. Where are you calling from, please? Hello there. Going once, going twice, three times gone. And on the first time caller line, you're on the air. Hello.
@@ -896,7 +896,7 @@ In Scientology, we believe that man can be enlightened. We talk about a state of
 
 That would be equivalent to what Gautama Buddha was talking about, the state of Bodhi, where one is aware of himself as a spiritual being. He's aware of his environment. He has a great deal more health. He has a great deal more intention. He has greater ability to achieve his goals and so forth. And again, he realizes his spiritual nature.
 
-So, yes, in Scientology, that concept of clear, and in in Dianetics, is the first time that concept came up. It is definitely a part of it.
+So, yes, in Scientology, that concept of clear, and in Dianetics, is the first time that concept came up. It is definitely a part of it.
 
 In terms of concept of evolution, No, I don't know that you know evolution is is such a thing. There isn't really, I got to say, the scientific evidence to show it because all those little missing links and a number of a number of mathematical capabilities to have such a thing happen, I think, is pretty pretty far out.
 
@@ -939,7 +939,7 @@ Reverend Jentzsch. Thank you.
 My pleasure.
 
 [01:27:21] Art Bell:  
-Take care, sir. The Reverend Jentzsch, who is the the president of the Church of Scientology. Open Talk Radio, just ahead. This is CBC.
+Take care, sir. The Reverend Jentzsch, who is the president of the Church of Scientology. Open Talk Radio, just ahead. This is CBC.
 
 [01:27:57] Ross Mitchell (recording):  
 The Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
@@ -1587,7 +1587,7 @@ Oh, that floored me! It really did. This guy, this guy really sickens me.
 These guys are digging a hole, and you're right. Eventually, something legitimate is going to come out, and everybody's going to say, "Yeah, right." It's like the rest of the stuff.
 
 [02:06:24] Art Bell:  
-That's it. I mean, this stuff is just too fantastic. And people, what happens to people is they get a a kind of a scandal overload, and so then, what is it going to be if something serious comes along, but it'll seem rather mundane?
+That's it. I mean, this stuff is just too fantastic. And people, what happens to people is they get a kind of a scandal overload, and so then, what is it going to be if something serious comes along, but it'll seem rather mundane?
 
 [02:06:40] Caller 23:  
 Exactly.
@@ -2231,7 +2231,7 @@ However, and that kind of stumped me a little bit. I had the chance to think of 
 Absolutely.
 
 [02:34:40] Caller 31 (Kevin):  
-Okay, so really, in essence, you and I are both paying for the generation, the the older generation that are that are on it now.
+Okay, so really, in essence, you and I are both paying for the generation, the older generation that are that are on it now.
 
 [02:34:50] Art Bell:  
 That is correct. Yes.
@@ -2999,7 +2999,7 @@ Well, look, I tell you all, swallow all this with a drop of skepticism. It may b
 
 Do you believe what the government's saying about this?
 
-Little clusters of this disease-it's always been around. They've had this before. It's no big deal. The old eating human flesh, whatever it is, no big deal. Be calm. Be safe. Our government will take care of us. Boy, on the the toll-free line, you're on the air. Good morning. Hello. Going once. Going twice. Three times. On the wild card line, you are on the air. Good morning.
+Little clusters of this disease-it's always been around. They've had this before. It's no big deal. The old eating human flesh, whatever it is, no big deal. Be calm. Be safe. Our government will take care of us. Boy, on the toll-free line, you're on the air. Good morning. Hello. Going once. Going twice. Three times. On the wild card line, you are on the air. Good morning.
 
 [03:01:40] Caller 39 (Bronx Prophet):  
 Good morning, Art. How you doing?
@@ -3239,7 +3239,7 @@ Yes.
 Into Seattle, and I'm afraid I have not heard a thing about it. Can you please brief?
 
 [03:09:36] Art Bell:  
-Well, I cannot give you a lot of news about it. I can tell you, you, you, you're familiar with what they've said about the disease in in Europe.
+Well, I cannot give you a lot of news about it. I can tell you, you're familiar with what they've said about the disease in in Europe.
 
 [03:09:45] Caller 41:  
 No, I'm sorry.

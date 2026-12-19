@@ -37,7 +37,7 @@ I'm close enough.
 You're right.
 
 [00:04:42] Art Bell:  
-All right, Kevin. First of all, glad to have you on the the program. And I have long had a great amount of curiosity about Roswell. I'm curious about yours. How did you come to be interested in Roswell?
+All right, Kevin. First of all, glad to have you on the program. And I have long had a great amount of curiosity about Roswell. I'm curious about yours. How did you come to be interested in Roswell?
 
 [00:04:58] Kevin Randle:  
 I think I have to blame my partner Don Schmitt for that. He's the director of special investigations for the J. Allen Hynek Center for UFO Studies. And in the late '80s, the center determined there was a lot of work still to be done on Roswell. Witnesses that needed to be interviewed, people needed to be found.
@@ -46,7 +46,7 @@ I think I have to blame my partner Don Schmitt for that. He's the director of sp
 Right.
 
 [00:05:14] Kevin Randle:  
-And he wanted to bring someone on board who had a military background. I had spent four years in the Army as a helicopter pilot, and then twelve years in the Air Force, both in active duty and the active reserve as an intelligence officer. And he thought that the military background would help me understand the mindset of of the people we would be interviewing.
+And he wanted to bring someone on board who had a military background. I had spent four years in the Army as a helicopter pilot, and then twelve years in the Air Force, both in active duty and the active reserve as an intelligence officer. And he thought that the military background would help me understand the mindset of the people we would be interviewing.
 
 So in 1989, we began our search to find out what happened at Roswell, thinking that we would go into into the town, spend three or four days there, find the prosaic answer, and then blow out of town with an answer, and everybody would be happy. Just didn't work that way.
 
@@ -104,7 +104,7 @@ So some of the records exist, some of them don't exist. But curiously, in 1947, 
 Okay. Again, let me stop you, Kevin. The 509, the 509th Bomb Group, did what? Were they responsible, allegedly, for transporting what was left of the wreck, or did they investigate down there? What did they do?
 
 [00:10:20] Kevin Randle:  
-Basically, yes, they were responsible for the discovery of of the wreckage. They cordoned off the area. They cleaned up the wreckage. They transported a lot of the wreckage out.
+Basically, yes, they were responsible for the discovery of the wreckage. They cordoned off the area. They cleaned up the wreckage. They transported a lot of the wreckage out.
 
 The 509 Bomb Group, interestingly, is the same organization that was created to drop the atomic bombs on Japan. So we're dealing with highly trained individuals, hand-picked individuals in 1947. This is the only atomic strike force in the world at the time. So they're very specific people.
 
@@ -152,9 +152,9 @@ All aliens.
 Presumably described roughly how?
 
 [00:13:00] Kevin Randle:  
-Four and a half to five and a half feet tall, very slender individuals. The head slightly larger than a head would be on a human of of a similar size. The eyes slightly larger, not the black orbs we talk about from the abduction phenomenon, but eyes that are slightly larger than human eyes. Heads that are hairless but covered with a slight peach fuzz or a fuzz-like matting. The arms are very skinny. The bones are thin. They're described as bird-like.
+Four and a half to five and a half feet tall, very slender individuals. The head slightly larger than a head would be on a human of a similar size. The eyes slightly larger, not the black orbs we talk about from the abduction phenomenon, but eyes that are slightly larger than human eyes. Heads that are hairless but covered with a slight peach fuzz or a fuzz-like matting. The arms are very skinny. The bones are thin. They're described as bird-like.
 
-Now the interesting thing is, some of the skeptical community said, well, what you've got there are people who saw primates or rhesus monkeys garbed in flying suits in test flights, and the the men at Roswell were so caught up in the hysteria of the flying disc phenomena, they didn't recognize these apes for what they were.
+Now the interesting thing is, some of the skeptical community said, well, what you've got there are people who saw primates or rhesus monkeys garbed in flying suits in test flights, and the men at Roswell were so caught up in the hysteria of the flying disc phenomena, they didn't recognize these apes for what they were.
 
 And our answer is, if you take a look at the chimpanzee, the head is not larger; it's smaller. The eyes are not larger; they're smaller. They have big ears. They have lots of hair. That's not what was seen at Roswell. The people were very specific in what they saw.
 
@@ -180,7 +180,7 @@ I think that Carl Sagan's overstating his case. What we're conducting at Roswell
 For example, we can prove what ufologists have said for years: the United States government had a secret project to investigate UFOs that was not Project Blue Book. If you go back and look at the regulations, Air Force Regulation 200-2, dated August of 1954, tells me as a former Air Force intelligence officer, if I get a UFO report from a flight crew, I don't send it to Project Blue Book. I send it to the 4602nd Air Intelligence Service Squadron at Fort Belvoir, Virginia, and they determine whether or not it goes on to Blue Book. And a lot of times, for reasons we don't know, they didn't go on to Project Blue Book. So we can prove the government had the secret project. We have documentation to prove quite a bit of what we say.
 
 [00:17:27] Art Bell:  
-All right. Have they still got that today, Kevin? In other words, that, that, that, that secret parallel investigation, is that still going on today? Do you know?
+All right. Have they still got that today, Kevin? In other words, that secret parallel investigation, is that still going on today? Do you know?
 
 [00:17:37] Kevin Randle:  
 Blue Book. Blue Book was, was dropped in 1969.
@@ -243,7 +243,7 @@ Because meteorites are not picked up on radar, and B, if we track this thing bas
 Oh, they definitely don't do that, right?
 
 [00:21:00] Kevin Randle:  
-And see, what's, what's interesting is they say the, the, the case from Nevada is dated using the Greenwich Mean Time,
+And see, what's, what's interesting is they say the case from Nevada is dated using the Greenwich Mean Time,
 
 [00:21:08] Art Bell:  
 Local time. Do we have any craft on the ground, bodies, evidence, physical evidence of that?
@@ -368,7 +368,7 @@ As, as a result of all your investigation, are you absolutely convinced, or just
 [00:32:04] Kevin Randle:  
 There is no doubt in my mind that Roswell was extraterrestrial, and it's based on talking to the eyewitnesses. It's based on trying to find an alternative explanation that just does not fit all the facts. When we bring all the facts into play, there is no other explanation other than extraterrestrial.
 
-And I think we need to convince the journalistic community and the scientific community that this is an area that deserves further attention. It's not the realm of the the weirdo or the nutcase, but it's something that clearly happened, and we've got the eyewitness testimony to prove it. Now we must move on to finding better documentation for it.
+And I think we need to convince the journalistic community and the scientific community that this is an area that deserves further attention. It's not the realm of the weirdo or the nutcase, but it's something that clearly happened, and we've got the eyewitness testimony to prove it. Now we must move on to finding better documentation for it.
 
 [00:32:43] Art Bell:  
 All right, fine. So we've we've established all this. The government probably knows about it, probably is covering it up, and here we sit like like a person with a can of some of the fine tuna that I sell, turning it over and over without a can opener, trying to figure out how to get it open. So, how do we get the can open?
@@ -376,7 +376,7 @@ All right, fine. So we've we've established all this. The government probably kn
 [00:33:02] Kevin Randle:  
 Well, as I said, one of the ways we get it open is is to convince the media to look into it and start pressing it. If we cannot convince the media, we'll never be able to create the pressure for Congress to act. If if we can blow it off by saying, "Well, you know, it's just it's just a bunch of kooks, and we don't have to worry about it," or "I'm too sophisticated to believe in this stuff," we're never going to get anywhere.
 
-But if we can convince people that the level of research is high enough and the documentation is good enough, then we can apply that pressure to the proper individuals in Congress. And and Congressman Schiff and the GAO investigation is certainly a step in the right direction. The the work being done by Senator Jeff Bingaman and other senators to find out what's going on with Moon Dust is a step in the right direction.
+But if we can convince people that the level of research is high enough and the documentation is good enough, then we can apply that pressure to the proper individuals in Congress. And and Congressman Schiff and the GAO investigation is certainly a step in the right direction. The work being done by Senator Jeff Bingaman and other senators to find out what's going on with Moon Dust is a step in the right direction.
 
 [00:33:42] Art Bell:  
 All right. What about what about Hazel O'Leary, who has released all this information in the administration about past atomic experiments, plutonium injections, and all the rest of the horrible stuff? They've released that. So then, why not this?
@@ -467,7 +467,7 @@ You obviously have done a lot of research. It's a pretty good-sized book you've 
 [00:40:48] Kevin Randle:  
 It kind of depends on their persuasion and what they're looking for. But what we've tried to do is put together a case that's not necessarily a scientific case, but more of the kind of case you would present going into a court of law.
 
-We're in a search for the proper evidence for the scientific community. I don't think we've come up with the evidence the scientific community can take into the laboratory and analyze. But we found the kind of evidence that endorses this sort of of an investigation. So that's kind of where we are.
+We're in a search for the proper evidence for the scientific community. I don't think we've come up with the evidence the scientific community can take into the laboratory and analyze. But we found the kind of evidence that endorses this sort of an investigation. So that's kind of where we are.
 
 We've had, we've had colleagues, scien- colleagues with a scientific bent take a look at the information. They have suggested ways that we could have improved the work. One of the complaints was the footnotes didn't contain enough data about the- how the interviews were conducted and whether or not they were on audio or videotape. And almost all the interviews we conducted are on either, either or- audio or videotape. So it's not just necessarily you have to take our interpretation of what somebody said to us in a private conversation.
 
@@ -654,7 +654,7 @@ I think that there is some good credibility to the abduction phenomenon. I also 
 
 But I did it - I looked at one of the abduction cases from 1973. I looked at it in 1976. And the thing that's always bothered me about this is a number of people from the same family abducted, and the oldest daughter said that she thought the abduction took place at one o'clock in the morning, but the mother told me that they had filed a police report because they, they thought there was somebody messing with the house, some kind of an intruder, although I hesitate to use that term. And I went and found the police report. The police report had been filed at 12:40 a.m.
 
-Well, there's no way that the, the, the youngest daughter could be abducted at one o'clock in the morning if they, they were conscious enough to make a police report at 12:40, but then I discovered the youngest daughter was, was nearsighted, and the clock that she saw - the hands were almost the same size. So if you didn't get a look at the clock, five minutes after twelve sounds an awful - looks an awful lot like one o'clock in the morning, and that's the kind of a detail that somebody inventing a story isn't going to make up.
+Well, there's no way that the youngest daughter could be abducted at one o'clock in the morning if they, they were conscious enough to make a police report at 12:40, but then I discovered the youngest daughter was, was nearsighted, and the clock that she saw - the hands were almost the same size. So if you didn't get a look at the clock, five minutes after twelve sounds an awful - looks an awful lot like one o'clock in the morning, and that's the kind of a detail that somebody inventing a story isn't going to make up.
 
 So something clearly happened to this family, and I don't know what it is, and it seems to fit into the abduction phenomenon. So there are some interesting cases. I don't think it's nearly as prevalent as we're led to believe, but I think there is something to the phenomenon.
 
@@ -946,7 +946,7 @@ I have a question or a comment. First of all, great show. I listen to you every 
 Thank you.
 
 [01:08:41] Caller 10:  
-On this whole thing about abduction, what I don't understand, and I and I kind of fail to to believe, is that if the government had a deal made with these aliens to kind of look the other way for an abduction, why would they go through abducting and keeping it as a hot topic? When would they be able to find volunteers to have them study or learn?
+On this whole thing about abduction, what I don't understand, and I and I kind of fail to believe, is that if the government had a deal made with these aliens to kind of look the other way for an abduction, why would they go through abducting and keeping it as a hot topic? When would they be able to find volunteers to have them study or learn?
 
 [01:09:05] Art Bell:  
 Well, would, would you volunteer?
@@ -976,13 +976,13 @@ Oh, sure. It wouldn't be any different than some of the physicals that we go thr
 Well,
 
 [01:09:23] Caller 10:  
-And I think that the exchange of knowledge. It would seem that if they had volunteers, there would be less reports of abductions, and then you got the movies, you've got the reports that keeps the whole issue of of aliens in the news. Uh huh. You'd want to keep it secret, I would think.
+And I think that the exchange of knowledge. It would seem that if they had volunteers, there would be less reports of abductions, and then you got the movies, you've got the reports that keeps the whole issue of aliens in the news. Uh huh. You'd want to keep it secret, I would think.
 
 [01:09:37] Art Bell:  
 Well, what would your what do you what? All right, all right. What do you think, Kevin?
 
 [01:09:41] Kevin Randle:  
-I - the problem is we we're forced to speculate what an alien mind would be thinking, and we we just don't have a basis for for that kind of a speculation.
+I - the problem is we we're forced to speculate what an alien mind would be thinking, and we we just don't have a basis for that kind of a speculation.
 
 And I'm not sure that there is any kind of agreement between our government and the aliens to allow the abductions to go on. It may be something they've just decided to do, but I don't think it's nearly as widespread as we're being led to believe. I think it's a much more limited phenomenon than than is being reported.
 
@@ -1017,15 +1017,15 @@ Oh, no kidding.
 No kidding. And like I said, it scared me to death. And later in life, when I figured out what it was, you know, and then I've become a believer. But, but I'm not kidding you one bit.
 
 [01:11:03] Art Bell:  
-All right. Well, I thank you. I, I, you know, that worries me a little bit, Kevin. Why would anybody become a believer based on the fact that they saw a flash in the sky and it coincides with the the rest at at Roswell without seeing what happened at Roswell to become a believer on the basis of a flash?
+All right. Well, I thank you. I, I, you know, that worries me a little bit, Kevin. Why would anybody become a believer based on the fact that they saw a flash in the sky and it coincides with the rest at Roswell without seeing what happened at Roswell to become a believer on the basis of a flash?
 
 [01:11:22] Kevin Randle:  
-Well, my question would be, how does he relate it to the the crash at Roswell? If he if he was four or five years old, how does he know it was was related to that?
+Well, my question would be, how does he relate it to the crash at Roswell? If he if he was four or five years old, how does he know it was was related to that?
 
 The best evidence we had is that there was no flash. There was a streak of light that was seen, but the people who saw it were all in the Roswell area, and it was a very wasn't very high in the atmosphere when it happened. Otherwise, we would have had reports like that from all over the Southwest, and we could write that off as some kind of a meteoric phenomenon or an astronomical phenomenon. So, the fact he's in Phoenix, and I just don't see how that would relate to Roswell at all.
 
 [01:12:01] Art Bell:  
-Well, I'm worried that he would make that leap of of faith, I guess.
+Well, I'm worried that he would make that leap of faith, I guess.
 
 [01:12:06] Kevin Randle:  
 Yeah, I agree. I agree.
@@ -1054,7 +1054,7 @@ There is, however, a good question buried in that humor, and it is, Kevin, with 
 [01:12:54] Kevin Randle:  
 We have some very good photographic evidence. There was a picture taken in McMinnville, Oregon, for example, in 1950 that's very good. Or the Rex Heflin pictures from California in 1966. There were some good video footage just taken, coincidentally, in Roswell, in I think it was late March of this year, that they've shown on television a number of times that that is very provocative.
 
-But I think the difference is when we're talking about a UFO, it's very close to the ground. It's not seen over a wide wide area, so that the opportunities to to film it or photograph it are somewhat limited. And I know of cases where people are just in awe of what they're seeing with a camera hanging around their necks, and they never think to use them.
+But I think the difference is when we're talking about a UFO, it's very close to the ground. It's not seen over a wide wide area, so that the opportunities to film it or photograph it are somewhat limited. And I know of cases where people are just in awe of what they're seeing with a camera hanging around their necks, and they never think to use them.
 
 [01:13:36] Art Bell:  
 I'm afraid -
@@ -1154,7 +1154,7 @@ Oh, yes.
 Hangar 18. That was a fascinating movie, and wasn't that supposed to involve Roswell?
 
 [01:17:55] Kevin Randle:  
-It was. My understanding is when they started to do the the movie, they originally had an idea to do a documentary in the same vein as The Search for Noah's Ark, but they couldn't find the people who would go on the record for them. So then they decided to write a movie and made it up from that point. So I guess you could say it's very very loosely based on the Roswell crash, but it's basically a work of fiction.
+It was. My understanding is when they started to do the movie, they originally had an idea to do a documentary in the same vein as The Search for Noah's Ark, but they couldn't find the people who would go on the record for them. So then they decided to write a movie and made it up from that point. So I guess you could say it's very very loosely based on the Roswell crash, but it's basically a work of fiction.
 
 [01:18:19] Caller 14:  
 Well, okay, because they actually showed it going down somewhere in Arizona.
@@ -1291,7 +1291,7 @@ Operation Paperclip. All right, wild card line 2. You're on the air with Kevin R
 Good morning, Art. This is Rick, a Rolls Cab Driver out of Portland, and I I wanted to ask your guest if he had a take on the incident that Richard Hoagland brought up, referring to a firefight in the sky up against something over the skies of Los Angeles in 1942.
 
 [01:23:28] Kevin Randle:  
-The only thing I know is what the the conventional wisdom is that it was supposedly written off as war nerves and hysteria, and there was nothing really being shot at by the people. They thought there was something there. That's the only thing I know about it. I haven't heard that Richard Hoagland has any any evidence or any theories that go beyond that.
+The only thing I know is what the conventional wisdom is that it was supposedly written off as war nerves and hysteria, and there was nothing really being shot at by the people. They thought there was something there. That's the only thing I know about it. I haven't heard that Richard Hoagland has any any evidence or any theories that go beyond that.
 
 [01:23:48] Art Bell:  
 You know, but you know, when you have mass sightings and you write it off as war jitters, that's like talking about swamp gas.
@@ -1321,7 +1321,7 @@ And I had occasion about a week ago to see some incredible videos. I guess they'
 Yes.
 
 [01:24:36] Caller 18:  
-That went across the whole part of the continent that followed the the solar eclipse.
+That went across the whole part of the continent that followed the solar eclipse.
 
 [01:24:43] Art Bell:  
 As a matter of fact, I've heard the same rumors. Thank you, ma'am, that there are a lot of pictures that have come from Mexico. Do you know anything about that, Kevin?
@@ -1405,7 +1405,7 @@ Now, the evidence. Are you ready for even more changes? Remember the bloody ski 
 
 The pre-trial hearing, in other words, the prosecution of O.J. is now going to go forward, but I don't know where it's going to go. Where's the meat? Where's the evidence? There'll be a pre-trial hearing on Thursday. Can he possibly get a fair trial? I'm beginning to wonder if, in fact, he can. You know, in, in a lot of cases, they say, well, it's going to be hard, but oh, we'll get a jury. And they got one for Rodney King. Maybe they're going to get one for O.J. But I, I just don't see how this man can get a fair trial anywhere in the Western Hemisphere. And I'm not even so sure we could change the venue to Europe and get a fair trial. Do you think he actually might beat the charge? Might beat it? On Thursday, in this pre-trial hearing, they will decide whether or not there is enough evidence to even bring him to trial. And I guess I've got to ask, where indeed is the evidence? Remember the groundskeeper? There is another one. Kaelin, I think his name is. Kato Kaelin. He's going to testify for O.J., not against O.J. So what's going to happen on Thursday? Well, I'll tell you, the prosecution had better have it, its evidence together, or that judge could set O.J. free. Might have to set him free. Without a DNA test against Simpson, do they have any case at all? I'm beginning to wonder. And so, what began at the, the beginning of the week as what seemed like overwhelming evidence against O.J., we end the week with anything but overwhelming evidence. In fact, a question in my mind about whether even they even have enough evidence to bound him over, hold him over for trial.
 
-And have you heard the latest? Now, O.J.'s very capable attorney is aided by none other than Alan Dershowitz and Melvin Belli. That's right, Melvin Belli, actively involved. Boy, what a character he is, Melvin. Something else, very effective. So is Dershowitz. It's, it's almost the equivalent of a, of the hand of the creator coming down on O.J.'s legal defense team side or something. It's unbelievable the, the, the power of the attorneys on his side, and I'm frankly beginning to wonder where they are with this case. So that's where the O.J. Simpson story sits this morning, and it is nothing other than incredible. So if you have comments, they're welcome, of course.
+And have you heard the latest? Now, O.J.'s very capable attorney is aided by none other than Alan Dershowitz and Melvin Belli. That's right, Melvin Belli, actively involved. Boy, what a character he is, Melvin. Something else, very effective. So is Dershowitz. It's, it's almost the equivalent of a, of the hand of the creator coming down on O.J.'s legal defense team side or something. It's unbelievable the power of the attorneys on his side, and I'm frankly beginning to wonder where they are with this case. So that's where the O.J. Simpson story sits this morning, and it is nothing other than incredible. So if you have comments, they're welcome, of course.
 
 Then the economy. Brace yourself. There is more severe trouble for the dollar on the world currency markets. Big trouble yesterday, folks. It's beginning to cause a domino effect that is knocking down dominoes on Wall Street. It may require yet another interest rate hike. Wall Street doesn't like that idea one bit. And the Dow fell 62 points yesterday. 140 points since Monday. Not good. The dollar is falling against other currencies, despite the best efforts of the central banks of the world. They've been intervening, buying dollars. It has not helped. The dollar has continued to plunge near the 100-yen mark, for example, right now. Not good. So my question, despite Greenspan's statement the other day about the relative health of the U.S. economy, I know there are a lot of you out there that watch all of this very carefully, and I would ask you this morning: Where are we going? What have we got here? How serious is this? When you have a currency fall unchecked by even central bank intervention, you've got something fairly serious going on. So where do you all think this is going? Another interest rate hike, Wall Street crash, currency devaluation. What's going on here?
 
@@ -1929,7 +1929,7 @@ So we're talking about individual. We're talking about we're talking about sixty
 Right, that's for the tickets.
 
 [02:16:30] Art Bell:  
-Oh man! All right, thank you. Oh, I'd really pay sixty dollars to go to a baseball game. Oh, I'd just fork that right out, and so your tax would really help, sir. So the price of attendance at at live sporting events is already up out of sight, and he wants to add on a tax to that. Pretty soon they're going to build stadiums, and they will not come. On the toll free line, you're on the air. Hello.
+Oh man! All right, thank you. Oh, I'd really pay sixty dollars to go to a baseball game. Oh, I'd just fork that right out, and so your tax would really help, sir. So the price of attendance at live sporting events is already up out of sight, and he wants to add on a tax to that. Pretty soon they're going to build stadiums, and they will not come. On the toll free line, you're on the air. Hello.
 
 [02:17:04] Caller 27:  
 Ah yes, let me get my radio down, please.
@@ -2037,7 +2037,7 @@ I have to respond to Charlie and Doc Democrat.
 Yes.
 
 [02:21:12] Caller 29 (Val):  
-I think the people that are brainwashed are the liberals who buy everything that the media has to tell them, everything their everything their president says. What I want to answer to is the charges about the the so called religious right because Charlie accused the Christians and the religious people of trying to take over the Republican Party. Well, he didn't say the Republican, but you know, of taking over a political party. We couldn't do that if we didn't have the numbers. I mean, one person, one vote is what what they fought for in South Africa. People died for that. People died for that here too.
+I think the people that are brainwashed are the liberals who buy everything that the media has to tell them, everything their everything their president says. What I want to answer to is the charges about the so called religious right because Charlie accused the Christians and the religious people of trying to take over the Republican Party. Well, he didn't say the Republican, but you know, of taking over a political party. We couldn't do that if we didn't have the numbers. I mean, one person, one vote is what what they fought for in South Africa. People died for that. People died for that here too.
 
 [02:21:41] Art Bell:  
 The religious right has every right to try and take over the Republican Party, and if it can do so, then it can have it.
@@ -2121,7 +2121,7 @@ Plus, I had a question for you. First, I like to set him straight on a few thing
 Well, I'll tell you, more than anything else, it's due to low interest rates.
 
 [02:26:30] Caller 30 (Jeff):  
-Based on short—we, we, we refinanced our loan on short-term low interest, but the interest it keeps going up. We're gonna have to refinance that soon. And
+Based on short—we refinanced our loan on short-term low interest, but the interest it keeps going up. We're gonna have to refinance that soon. And
 
 [02:26:37] Art Bell:  
 they are about to have to raise interest rates again to head off the falling dollar. And whether even that can head it off or not, I think is questionable. The market has been in real trouble. I wouldn't be too noisy about great success economically. We're slowing down noticeably right now.
@@ -2685,7 +2685,7 @@ But we have to find the middle ground. Otherwise, what we end up with is civil w
 No, no, sir. But we have a system that's designed to have this adversarial relationship, for example, between the press and, and government, or various forms of government or branches of government. And without that, we've got much more danger to our future than if we were to all somehow talked into pulling on the same train.
 
 [02:53:59] Caller 37 (Jim):  
-I I absolutely agree with you. I mean that's the the press as watchdog, which they're roundly criticized for whenever as being you know negative reporting and so on and so forth.
+I I absolutely agree with you. I mean that's the press as watchdog, which they're roundly criticized for whenever as being you know negative reporting and so on and so forth.
 
 Rush has his right, but he should not present as fact and truth that which isn't. And that's where we get down to. There's a big difference between a commentator and a journalist. He likes to take on journalists all the time. If I was a journalist, I would - well, the point is, Rush, you're not a journalist, and you don't govern your show by what is supposed to be the standards of journalism.
 
@@ -2745,7 +2745,7 @@ This is the first time I ever listened to your show, your program.
 Well -
 
 [02:57:03] Caller 38 (Christine):  
-I use - I, I, I watched a program on TV tonight about the alien thing. I wanted to say that I had an uncle who worked for the Project Blue Book.
+I use - I watched a program on TV tonight about the alien thing. I wanted to say that I had an uncle who worked for the Project Blue Book.
 
 [02:57:18] Art Bell:  
 Oh.
@@ -2923,7 +2923,7 @@ And generally, if a B-52 comes down in any sort of populated area, anybody gener
 [03:02:11] Caller 40 (Nathan):  
 Oh, well, well, it's good that they lived then, that that the people on the ground did. Well, anyways, once again, it's very, very- that's very, very too bad. And the people there have my condolences on that. Anyways, let me move on. I, of course, consider myself a liberal, or or at least have in the past, and I'm upset about this idea that I'm somehow out to take away people's guns or to take you off the air. I'm a fascist. Or- this to me is, is not fair discourse. For you know, there was a fax that was on earlier where a fellow said that how often conservatism is equated with fascism. Well, I'd like to- I actually agree with them, and I'd like to say that how often even my views are equated as being communism.
 
-As a matter of fact, just yesterday on local radio, some woman thought I was a communist and she called in, oh, I'm a communist, and that somehow discredited everything I'm saying. When I'm actually, actually, I, I'm not. I believe in, in, in liberty and republic. So I think that this kind of discourse can go both ways, and
+As a matter of fact, just yesterday on local radio, some woman thought I was a communist and she called in, oh, I'm a communist, and that somehow discredited everything I'm saying. When I'm actually, actually, I, I'm not. I believe in liberty and republic. So I think that this kind of discourse can go both ways, and
 
 [03:03:25] Art Bell:  
 You're absolutely right.
@@ -3002,7 +3002,7 @@ Yeah, I'm aware of that.
 That's right, and if it goes through, then his crime, his crime bill is not going to go through, Jose.
 
 [03:07:49] Caller 41 (Jose):  
-I I hope not. And can I- just thought of something. Can you imagine the, the, the fit he must have with Stephanopoulos like he normally has over this?
+I I hope not. And can I- just thought of something. Can you imagine the fit he must have with Stephanopoulos like he normally has over this?
 
 [03:07:59] Art Bell:  
 Yes. Yeah.

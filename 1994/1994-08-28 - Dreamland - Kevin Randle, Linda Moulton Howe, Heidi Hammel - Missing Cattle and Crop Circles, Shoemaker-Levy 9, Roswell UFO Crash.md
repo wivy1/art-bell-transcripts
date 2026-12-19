@@ -396,7 +396,7 @@ Now, with the discovery of the 4602nd, at that point it would have been the 1127
 So nobody knew that that group was at Wright Pat.
 
 [00:33:04] Kevin Randle:  
-The group was not at Wright Pat. They were at Fort Belvoir, Virginia, in the Washington, D.C., area. They came into Wright-Patterson. He provided them with a Wright-Patterson Air Force airplane. He said they would come in in civilian clothes on commercial airliners and then go out investigate the UFOs. So if you had a smart, smart-aleck reporter who tried to trace these guys back, he could trace them back to Wright-Patterson, home of Project Blue Book, and everybody's happy.
+The group was not at Wright Pat. They were at Fort Belvoir, Virginia, in the Washington, D.C., area. They came into Wright-Patterson. He provided them with a Wright-Patterson Air Force airplane. He said they would come in civilian clothes on commercial airliners and then go out investigate the UFOs. So if you had a smart, smart-aleck reporter who tried to trace these guys back, he could trace them back to Wright-Patterson, home of Project Blue Book, and everybody's happy.
 
 [00:33:27] Art Bell:  
 And that's where it would stop. All right, hold on just a moment, Kevin Randle. We'll be right back to you. Yep. All right. Let us do a little of the original stuff and tell everybody because there may be some out there who don't know. Back in 1947, what were the sequence of events roughly? What happened?
@@ -430,7 +430,7 @@ There's no question. Edwin Easley, the provost marshal, told me one of the reaso
 Wow.
 
 [00:36:19] Kevin Randle:  
-I had at one time in in my discussions with Easley, I told him that I knew General Thomas DuBose, and I said, “Do you know General DuBose?” And he said, “Yes.” And I said, “If I had General DuBose call you and say it was okay to talk, would would you feel more comfortable then?” And he said, “No.” I didn't realize that what I needed to get was the president to call this guy, and tell him it was okay to talk about it. I couldn't find a general officer high-ranking enough.
+I had at one time in my discussions with Easley, I told him that I knew General Thomas DuBose, and I said, “Do you know General DuBose?” And he said, “Yes.” And I said, “If I had General DuBose call you and say it was okay to talk, would would you feel more comfortable then?” And he said, “No.” I didn't realize that what I needed to get was the president to call this guy, and tell him it was okay to talk about it. I couldn't find a general officer high-ranking enough.
 
 [00:36:45] Art Bell:  
 All right. What about the other end of the scale? In the movie Roswell, it showed literally platoon after platoon of regular grunt-type GIs out there picking up debris like so many cigarette butts that you got to pick up around that I remember picking up around the barracks. And they were doing that, crawling on their hands and knees. And there was a ton of debris. Shouldn't there be a lot of low-ranking people who participated in that debris pickup that you could find and interview?
@@ -692,13 +692,13 @@ You can't you can't prosecute somebody for inventing a tale of a flying saucer i
 I see.
 
 [00:53:44] Kevin Randle:  
-And and I think it's sort of the same thing with with Don Schmitt and me. We are now very visible on that, and if there was any kind of a move against us to suppress the information, then that would be a tacit admission that we were going down the right path. Their best move at the at the moment, is just to leave us alone. 
+And and I think it's sort of the same thing with Don Schmitt and me. We are now very visible on that, and if there was any kind of a move against us to suppress the information, then that would be a tacit admission that we were going down the right path. Their best move at the at the moment, is just to leave us alone. 
 
 There was a movie out a number of years ago where the reporter discovered a real live vampire, and he told told the vampire, "I'm going to tell the world you exist." And the vampire said to him, "Go ahead, nobody will believe you anyway." And I think that's kind of where we are in the UFO phenomenon. The government's attitude is, "Well, go ahead, nobody will believe you anyway." But eventually, we will. 
 
 Eventually, eventually, we will convince people because what what's happening now, and it's kind of what I predicted in the UFO Casebook, is we've moved into the libraries and the archives, and we're beginning to find the documentation to support what we've said. 
 
-For example, we've always maintained there was a secret UFO investigation, not part of Project Blue Book. We can now prove that. In fact, Air Force Regulation 200-2, published in August of 1953, says if you read that as an intelligence officer and and you become involved in a UFO sighting in some fashion, a flight crew reports it to you, whatever. Your obligation is to report it to 4602nd Air Intelligence Service Squad in Fort Belvoir, Virginia. You don't send it to Project Blue Book at Wright-Patterson Air Force Base. And so what this does is demonstrate that there was another investigation going on. There apparently was coordination between Blue Book and the other investigation. But clearly, the important cases were going somewhere else. We can now demonstrate that Project Moon Dust, which we can now demonstrate was a real government project, was involved in UFOs. It was also involved in in the retrieval of of returning space debris of Soviet origin or something of that nature. Clearly, it had another more more mundane mission.
+For example, we've always maintained there was a secret UFO investigation, not part of Project Blue Book. We can now prove that. In fact, Air Force Regulation 200-2, published in August of 1953, says if you read that as an intelligence officer and and you become involved in a UFO sighting in some fashion, a flight crew reports it to you, whatever. Your obligation is to report it to 4602nd Air Intelligence Service Squad in Fort Belvoir, Virginia. You don't send it to Project Blue Book at Wright-Patterson Air Force Base. And so what this does is demonstrate that there was another investigation going on. There apparently was coordination between Blue Book and the other investigation. But clearly, the important cases were going somewhere else. We can now demonstrate that Project Moon Dust, which we can now demonstrate was a real government project, was involved in UFOs. It was also involved in the retrieval of returning space debris of Soviet origin or something of that nature. Clearly, it had another more more mundane mission.
 
 [00:55:37] Art Bell:  
 Can you tell it- can you tell us what that was? What that project was? Moon Dust. You keep talking about it. What did they do?
@@ -718,7 +718,7 @@ So, what I'm saying is, we we now have the documentation on our side. It's no lo
 What do you think movies like Roswell and books like your book will eventually produce?
 
 [00:57:27] Kevin Randle:  
-Well, what we're hoping is is the movie, because they followed as closely as they possibly could (keeping in mind it is a movie) the the situation, it it opens that door to a lot of people who had never heard of Roswell. What is Roswell? Well, the movie tells you pretty much what it is. It doesn't tell you how detailed the information is. 
+Well, what we're hoping is is the movie, because they followed as closely as they possibly could (keeping in mind it is a movie) the situation, it it opens that door to a lot of people who had never heard of Roswell. What is Roswell? Well, the movie tells you pretty much what it is. It doesn't tell you how detailed the information is. 
 
 Our book, because we were very careful in listing the sources, footnoting everything, giving a bibliography that has more than two hundred items in it, the list of organizations that participated in the investigation, provided us with information. All that information is detailed in the book, so that when someone comes into this new, they realize the level of investigation is not Don Schmitt and Kevin Randle, sensationalists, decided that they were going to blow Roswell up into something.
 
@@ -816,7 +816,7 @@ Is any of that debris available today?
 [01:03:45] Kevin Randle:  
 None of it is in private hands that we've been able to locate. Now we've heard stories from people. Robert Smith, for example, said he knew a sergeant that had a small piece that he had stuck in a pocket. And we've tried to trace that guy down and had no luck finding him. 
 
-There is metallic debris available. It came from the Ubatuba sighting from September of 1957, and that is currently held in California. And a lot of work has been done on that. The Center for UFO Studies, for example, in their latest, I think it's the latest issue of the Journal of UFO Studies, details the the work done on the Ubatuba sample over the last couple of decades and the conclusions are drawn in very scientific terms about all the various testing done on it, and that the conclusions drawn, for example, by the Condon Committee, that they they showed that the metal samples were not completely pure, just do not make sense in good scientific terms. So it's something that people people ought to take a look at. So there is some metallic debris held in private hands that has been tested and suggests that it was something not available on Earth. 
+There is metallic debris available. It came from the Ubatuba sighting from September of 1957, and that is currently held in California. And a lot of work has been done on that. The Center for UFO Studies, for example, in their latest, I think it's the latest issue of the Journal of UFO Studies, details the work done on the Ubatuba sample over the last couple of decades and the conclusions are drawn in very scientific terms about all the various testing done on it, and that the conclusions drawn, for example, by the Condon Committee, that they they showed that the metal samples were not completely pure, just do not make sense in good scientific terms. So it's something that people people ought to take a look at. So there is some metallic debris held in private hands that has been tested and suggests that it was something not available on Earth. 
 
 And then, of course, there's all sorts of other types of physical evidence, landing trace cases where the craft interacts with the environment, photo cases, radar cases, where there's some kind of indirect evidence provided.
 
@@ -876,9 +876,9 @@ Race?
 [01:07:54] Kevin Randle:  
 Right. Not necessarily face to face, but through radio astronomy, and they determined it would be disastrous for our society. We believe that the reason it was originally classified was they didn't know what they were dealing with. There's a line in the Roswell movie that I absolutely love, where they're sitting around talking about this, and one of the generals said, "Well, the people would think that we're not in control of the skies," and the Secretary of Defense says, "And they'd be right," and so that may be part of it as well. 
 
-But we also understand that when they were attempting to to hide things, the government, the military, the government representatives went in and threatened people. Frankie Rowe, who was twelve at the time, was told that if she ever talked about what she'd seen, she'd be taken out in the desert and she wouldn't come home. Glenn Dennis, the Roswell mortician, was told they would be picking his bones out of the sand. The Chaves County Sheriff was told that not only would he be killed, but the entire family would be eliminated. So there was a large number of civil rights violations that were involved in this as well. 
+But we also understand that when they were attempting to hide things, the government, the military, the government representatives went in and threatened people. Frankie Rowe, who was twelve at the time, was told that if she ever talked about what she'd seen, she'd be taken out in the desert and she wouldn't come home. Glenn Dennis, the Roswell mortician, was told they would be picking his bones out of the sand. The Chaves County Sheriff was told that not only would he be killed, but the entire family would be eliminated. So there was a large number of civil rights violations that were involved in this as well. 
 
-And I just read a couple of interesting things that Ken Jeffries sent to me that dealt with the the hiding of the fact that there may have been living American POWs left behind in Vietnam and Laos when the war ended in the early '70s, and and that was one of the questions that that came up. Why do they continue to hide this stuff? And Hodding Carter III, in an article that he did, said it it makes no sense to continue to classify stuff when when the Soviet Union has collapsed, that the Cold War has ended, and yet we continue to classify stuff and hold things that classified that clearly have no relevance in the world today.
+And I just read a couple of interesting things that Ken Jeffries sent to me that dealt with the hiding of the fact that there may have been living American POWs left behind in Vietnam and Laos when the war ended in the early '70s, and and that was one of the questions that that came up. Why do they continue to hide this stuff? And Hodding Carter III, in an article that he did, said it it makes no sense to continue to classify stuff when when the Soviet Union has collapsed, that the Cold War has ended, and yet we continue to classify stuff and hold things that classified that clearly have no relevance in the world today.
 
 [01:09:30] Art Bell:  
 Why do you think we're doing that? Do you think it's just nobody makes a decision?
@@ -912,7 +912,7 @@ My belief is that it it there's a 95 percent probability that what was found at 
 Oh yes.
 
 [01:11:40] Kevin Randle:  
-But but comes from outside. But I think the the most logical explanation based on the evidence that we have is as extraterrestrial, meaning interstellar, as opposed to interdimensional or something else.
+But but comes from outside. But I think the most logical explanation based on the evidence that we have is as extraterrestrial, meaning interstellar, as opposed to interdimensional or something else.
 
 [01:11:53] Art Bell:  
 All right. Very good. Let's keep moving. There are a lot of people talking about this interdimensional business now, and it seems, frankly, as likely as it does that they, you know, come from someplace else, to me. On the wild card line, you're on the air with Kevin Randle. Hi.
@@ -1151,7 +1151,7 @@ But the idea that McKenzie wasn't, in fact, a radar operator is something that o
 All right, good. McKenzie said the military was monitoring strange objects on radar just prior to the crash, and he was ordered to watch the radar at all times. He said that even he had to rig a set of mirrors to watch the radar screen when he went to the bathroom. Seems to me like it would be really hard to see any detail on the radar screen from a distance through mirrors.
 
 [01:26:43] Kevin Randle:  
-Again, that's my fault. When, when McKenzie told me the story, what popped into my mind was the system of mirrors that was used in the movie Real Genius when they were trying to get the laser to bounce outside the the house.
+Again, that's my fault. When, when McKenzie told me the story, what popped into my mind was the system of mirrors that was used in the movie Real Genius when they were trying to get the laser to bounce outside the house.
 
 [01:26:53] Art Bell:  
 Right.
@@ -1159,7 +1159,7 @@ Right.
 [01:26:54] Kevin Randle:  
 What he said was, and he, and he, and he's made this clear to me since then many, many times.
 
-What he said was there was one mirror they put up because there was a warning light if something happened in the radar room that the, the, the operator or somebody flipped the switch and there a warning light would go on to show which screen was active and what was going on and the mirror was set up so that they could see that warning light in case it came on. All right, so that was, that was a mistake that I made and shouldn't be blamed.
+What he said was there was one mirror they put up because there was a warning light if something happened in the radar room that the operator or somebody flipped the switch and there a warning light would go on to show which screen was active and what was going on and the mirror was set up so that they could see that warning light in case it came on. All right, so that was, that was a mistake that I made and shouldn't be blamed.
 
 [01:27:21] Art Bell:  
 All right, very good of you to admit it. This is from John in Portland. And finally, if the crash and cleanup have been going on for two days before the press release, if they wanted to keep it secret, why would they make the whole thing even more visible by issuing a press release that they had captured a flying disc?
@@ -1221,7 +1221,7 @@ But he related that there was some activity of various groups going down in smal
 All right, all right. Well, there are many of those, Kevin. What do you know about this tunnel business? There have been stories for years now about underground tunnels. Anything to it?
 
 [01:31:58] Kevin Randle:  
-Well, that and the, the, the hidden bases, I guess, is all part of that.
+Well, that and the hidden bases, I guess, is all part of that.
 
 [01:32:03] Art Bell:  
 Right.
@@ -1270,7 +1270,7 @@ I can go the same direction. I was an Army helicopter pilot. I don't know anybod
 
 But but one of the one of the theories that have been postulated was what crashed at Roswell was really a flying wing because the flying wing form has a very small radar cross section, and that was the big secret at Roswell. Not that it was a flying wing, but because it was it it it detracted from radar. But I think our stealth technology kind of eliminates part of that problem.
 
-And the materials at Roswell, we describe them as metal, but they may not have had the same reflective capability of of real metals. But but again, Mackenzie and others said that they had watched this object for a number of days on radar. So we've got some problems that we simply just don't have information on. So we have to speculate in various arenas.
+And the materials at Roswell, we describe them as metal, but they may not have had the same reflective capability of real metals. But but again, Mackenzie and others said that they had watched this object for a number of days on radar. So we've got some problems that we simply just don't have information on. So we have to speculate in various arenas.
 
 [01:34:49] Art Bell:  
 All right, and this comes from Dan. I like this kind of question from Phoenix. Art, it is inconceivable to me that as large as the crash site was, that every piece of wreckage was recovered, no matter how many people police the area. I'm sure something was missed. Most likely, some things were buried and likely still are. How about going out there with bulldozers, digging up the place? I realize nearly 50 years have passed, but I'm sure it would be well worth the effort if the evidence is found.
@@ -1278,7 +1278,7 @@ All right, and this comes from Dan. I like this kind of question from Phoenix. A
 [01:35:22] Kevin Randle:  
 Well, first of all, we've already sort of done that. Clearly, stuff was missed because Bill Brazel found little bits and pieces of debris for the next couple of years, and and had a cigar box full of them that the military finally came and took away from him after after he mentioned that he had them.
 
-We performed what would be the first scientific expedition to the the debris field in 1989. We sunk more than 200 holes based on an archaeological grid system, searching for any kind of material. We dug up the yucca plants that looked like they were 40 years old to see if there was anything trapped in the root system. We looked at the sinkholes. We looked in the caves. We looked all over. We found nothing. Doesn't mean there's nothing there. No, you have to go look. We have attempted to do that, and we'd like to get back and do it again.
+We performed what would be the first scientific expedition to the debris field in 1989. We sunk more than 200 holes based on an archaeological grid system, searching for any kind of material. We dug up the yucca plants that looked like they were 40 years old to see if there was anything trapped in the root system. We looked at the sinkholes. We looked in the caves. We looked all over. We found nothing. Doesn't mean there's nothing there. No, you have to go look. We have attempted to do that, and we'd like to get back and do it again.
 
 The one thing we have to remember is this is a working ranch. We had to dodge the cattle and the sheep that were on the ranch because it's a working ranch, and there's only certain times of the year we get access to the property to do so.
 
@@ -1286,7 +1286,7 @@ The one thing we have to remember is this is a working ranch. We had to dodge th
 What is the attitude of the present property owner?
 
 [01:36:28] Kevin Randle:  
-The the property owner has been very cooperative, but the the one problem we ran into is some kid trespassed on his property, not related to this at all. Trespassed on the property, was riding his horse, fell off, it broke his arm, and then sued the property owner.
+The property owner has been very cooperative, but the one problem we ran into is some kid trespassed on his property, not related to this at all. Trespassed on the property, was riding his horse, fell off, it broke his arm, and then sued the property owner.
 
 [01:36:43] Art Bell:  
 Oh.
@@ -1487,7 +1487,7 @@ Part one is we don't know that the entire world governments are covering it up. 
 Well, I think Kevin, his question is more general, not just with respect to Roswell, but the whole UFO phenomenon. If it were real, how how could all of these governments worldwide be covering it up?
 
 [01:48:43] Kevin Randle:  
-And then the answer is the Belgians, of course, were were just out with the sightings there in the early early part of this decade, talking about it. They may not be in possession of all the data our government is in possession of, and a lot of the governments, the French government, takes a much more serious look at at the UFO phenomenon.
+And then the answer is the Belgians, of course, were were just out with the sightings there in the early early part of this decade, talking about it. They may not be in possession of all the data our government is in possession of, and a lot of the governments, the French government, takes a much more serious look at the UFO phenomenon.
 
 [01:49:04] Art Bell:  
 By the way, while we're on the subject, there was an Associated Press report in the last week or two, Kevin, that the Chinese government called for an investigation into the whole UFO phenomenon. Had you heard anything about that?
@@ -1629,7 +1629,7 @@ I found another witness named Leo Spear, who was an MP at Roswell in July of 194
 Wow.
 
 [01:56:09] Kevin Randle:  
-What he did was he was not involved in in guarding the site, but he remembered his friends who were, and they'd come back in the barracks talking about this flying saucer that they had guarded, and he thought it was just a bunch of BS until he read about it in the newspaper. What Leo Spear has done is show the military involvement prior to July 8 through through his testimony. So that that is a a find that we find significant as well.
+What he did was he was not involved in guarding the site, but he remembered his friends who were, and they'd come back in the barracks talking about this flying saucer that they had guarded, and he thought it was just a bunch of BS until he read about it in the newspaper. What Leo Spear has done is show the military involvement prior to July 8 through through his testimony. So that that is a find that we find significant as well.
 
 [01:56:35] Art Bell:  
 How's that caller?
@@ -1659,7 +1659,7 @@ And I have a piece of information for you and a question.
 All right.
 
 [01:56:53] Caller 25 (Kim):  
-The information is on Dateline NBC on Tuesday. The Clementine people were on. Yes. And they've seen ice formations in in a crater on the Moon.
+The information is on Dateline NBC on Tuesday. The Clementine people were on. Yes. And they've seen ice formations in a crater on the Moon.
 
 [01:57:07] Art Bell:  
 They have seen what? Ice
@@ -1716,7 +1716,7 @@ A number of years.
 Number of years after the event, the one that survived.
 
 [01:57:59] Art Bell:  
-So again, the the motion picture may have the demise of the alien may have been a little early.
+So again, the motion picture may have the demise of the alien may have been a little early.
 
 [01:58:05] Kevin Randle:  
 May have been a little bit early, but it but it it it it did did die within a couple of years of the event. But as I say, that's very speculative information at this point. We do not have good solid basis for it.

@@ -118,7 +118,7 @@ Never. When I first got into what they call ufology, and I think it's a dumb nam
 
 And then that was like 1985, and now in September of 1994, I believe that the government was correct to cover it up. And as short as three or four years ago, I still thought they were planning to gradually release the information so that the public would, you know, not panic but accept this. And now I don't think they ever had any intention of doing that, and I don't think they have today. And as odd as it may sound, I kind of go along with it. I believe that the- really, the public does not have a need to know. They don't- certainly don't have a right to know. There's so many aspects to this thing that would that would really disrupt public life, as we know it, that that I don't think they had any intention of doing it.
 
-The only reason that they would maybe be forced to do it is if there was a crash or a landing that absolutely could possibly not be denied, and they have facilities and teams in place to to prevent things like that ever happening. There have been saucers that have crashed very, very near to cities, and it's been completely covered up. They have teams that that go out, and it's their business to be sure that the that the public never finds out. And if this includes relocating personnel or even terminating personnel that have seen this unauthorized, either accidental or or on purpose, they go to that extent.
+The only reason that they would maybe be forced to do it is if there was a crash or a landing that absolutely could possibly not be denied, and they have facilities and teams in place to prevent things like that ever happening. There have been saucers that have crashed very, very near to cities, and it's been completely covered up. They have teams that that go out, and it's their business to be sure that the that the public never finds out. And if this includes relocating personnel or even terminating personnel that have seen this unauthorized, either accidental or or on purpose, they go to that extent.
 
 [00:15:03] Art Bell:  
 Well, I do know this. There have been crashes here near us, John. I'm to the west of you, and you know what I'm near.
@@ -689,7 +689,7 @@ All right, back now to John Lear. John,
 Yeah.
 
 [01:04:33] Art Bell:  
-All right, we're we're getting up toward the modern day here, but first let us look at 1987, and particularly the Gulf Breeze sightings because that's still going on, John. It's still going on. We're getting photographs. There have been recent photographs. One, which is a very [unclear] picture. A lot of people are following up on that right now, and the same gentleman at at Gulf Breeze continually seeing these craft. What is your assessment of what happened at Gulf Breeze?
+All right, we're we're getting up toward the modern day here, but first let us look at 1987, and particularly the Gulf Breeze sightings because that's still going on, John. It's still going on. We're getting photographs. There have been recent photographs. One, which is a very [unclear] picture. A lot of people are following up on that right now, and the same gentleman at Gulf Breeze continually seeing these craft. What is your assessment of what happened at Gulf Breeze?
 
 [01:05:07] John Lear:  
 Well, I first heard about it in 1987 when the Channel Four, I believe it was down there, put out the documentary, and it had Ed Walters' film that he took out the back door of this craft, hovering behind the tree line there, just over the tree line, and it was tremendously interesting.
@@ -736,7 +736,7 @@ That was the hypothesis that I wrote in December of 1987 when I felt really stro
 So by '87, you were deep into it.
 
 [01:08:27] John Lear:  
-Deep into it, and that's when I gave the lectures at at the Spring Valley Library, and that's when usually I think they had seating capacity for 300, and they'd never had a speaker that drew over say 40 or 50, maybe 60 people, and they had 700 people show up every time I came to speak.
+Deep into it, and that's when I gave the lectures at the Spring Valley Library, and that's when usually I think they had seating capacity for 300, and they'd never had a speaker that drew over say 40 or 50, maybe 60 people, and they had 700 people show up every time I came to speak.
 
 [01:08:48] Art Bell:  
 Wow!
@@ -788,7 +788,7 @@ What was Bob's job?
 [01:12:29] John Lear:  
 Bob's job at S-4 was to a scientist. He was to back engineer one of the extraterrestrial vehicles. In other words, his job was to back engineer the propulsion of the saucer. The saucer, find out how it worked, and find out if we could duplicate it.
 
-But he said there was only about twenty people, maybe fifteen or twenty people working up there, and they didn't really have the resources or the equipment to do a proper job. And one of the reasons he went public was his disagreement of how the project was being handled. He felt that it should be more spread around, that people with with the actual talent, more people with actual talent, should be allowed to participate in this project.
+But he said there was only about twenty people, maybe fifteen or twenty people working up there, and they didn't really have the resources or the equipment to do a proper job. And one of the reasons he went public was his disagreement of how the project was being handled. He felt that it should be more spread around, that people with the actual talent, more people with actual talent, should be allowed to participate in this project.
 
 [01:13:16] Art Bell:  
 So it was very compartmentalized.
@@ -884,7 +884,7 @@ As you know, Art, I steer clear, totally clear of any religious aspects of this 
 So it really does, I know. And so I thought thought I'd just go and get it out of the way with that question.
 
 [01:20:04] John Lear:  
-But the answer is yes. What the the overriding reason is religion. And before we go to the phones, if that's what we're going to do,
+But the answer is yes. What the overriding reason is religion. And before we go to the phones, if that's what we're going to do,
 
 [01:20:14] Art Bell:  
 Right after the top of the hour, John.
@@ -972,7 +972,7 @@ Hey, have you heard this story about the mysterious ocean noise, the thumping or
 Yeah.
 
 [01:23:34] Art Bell:  
-They say they think it's man-made, and they're sending down divers, and they say it might be a a ship, you know, even thousands of miles away. These things do travel underwater, but on the other hand, it might be something else.
+They say they think it's man-made, and they're sending down divers, and they say it might be a ship, you know, even thousands of miles away. These things do travel underwater, but on the other hand, it might be something else.
 
 [01:23:47] John Lear:  
 Well, yeah, that's. I don't have any opinion on that.
@@ -1051,7 +1051,7 @@ Art, great show. Question. Sounds like if the U.S. has some of this technology, 
 All right. What about it, John?
 
 [01:31:32] John Lear:  
-Well, it certainly can, and this may be the result of of the the breakdown of the Soviet Union. Maybe we told them what we got and which direction we want them to go in. I don't know that for a fact, but it's possible that happened. Our technology base is about thirty years of where everyone thinks it is. When you look at the space shuttle and all the the satellites and the neat stuff we got going, our technology base is thirty years ahead of that.
+Well, it certainly can, and this may be the result of the breakdown of the Soviet Union. Maybe we told them what we got and which direction we want them to go in. I don't know that for a fact, but it's possible that happened. Our technology base is about thirty years of where everyone thinks it is. When you look at the space shuttle and all the satellites and the neat stuff we got going, our technology base is thirty years ahead of that.
 
 [01:31:59] Art Bell:  
 Thirty years ahead of that.
@@ -1107,7 +1107,7 @@ It was, it was established in 1948 or '49, and it was brought to a halt in 1969 
 They're not a threat.
 
 [01:33:46] John Lear:  
-They're not a threat, but Project-actually, the, the, the actual project was called Grudge. The research of different sightings and yes, that still goes on. Project Grudge is an active project.
+They're not a threat, but Project-actually, the actual project was called Grudge. The research of different sightings and yes, that still goes on. Project Grudge is an active project.
 
 [01:34:02] Art Bell:  
 That's an interesting conclusion to not rule out their existence, but state they have no-they are not a threat to national security. Doesn't make sense to me. If they exist, they certainly would be a potential threat.
@@ -1229,7 +1229,7 @@ I'm calling to ask Mr. Lear about the three different kinds of aliens. I get a s
 Well, there may be a lot more than that, John. How many are there?
 
 [01:40:42] John Lear:  
-Well, opinion, and this is only my opinion. There's about 70 types that are visiting Earth at one time or another, with various agendas. Some of them don't have anything to do with what's going on here. They're just coming down to take a look. But they're all different types, and some of them, that if you had a chance to look at it, you would actually die of fright because they are so alien to to what we are used to.
+Well, opinion, and this is only my opinion. There's about 70 types that are visiting Earth at one time or another, with various agendas. Some of them don't have anything to do with what's going on here. They're just coming down to take a look. But they're all different types, and some of them, that if you had a chance to look at it, you would actually die of fright because they are so alien to what we are used to.
 
 [01:41:14] Art Bell:  
 How's that, caller?
@@ -1238,7 +1238,7 @@ How's that, caller?
 That that sounds good.
 
 [01:41:17] Art Bell:  
-All right, thanks. You would die of fright. Are they able to appear to us in in a form different than that which would cause us to die of fright?
+All right, thanks. You would die of fright. Are they able to appear to us in a form different than that which would cause us to die of fright?
 
 [01:41:28] John Lear:  
 Apparently, some of them can do that. But according to some of the abduction stories, they hide themselves. You you can't get a look. You can see their their shape, but you can't see their face. And that's prevalent. If you've read John Mack's book, that's prevalent throughout all the abductions. That they cannot see the face.
@@ -1488,7 +1488,7 @@ I bet it has. I wondered, are you familiar with the writings of René Guénon or
 No. What's, what's that?
 
 [01:53:06] Caller 10 (Bryce):  
-Religious writings concerning metaphysical how about stuff like the Tibetan Book of the Dead? You said you go you go toward the dark light instead of the the light. Are you familiar with? Have you read that?
+Religious writings concerning metaphysical how about stuff like the Tibetan Book of the Dead? You said you go you go toward the dark light instead of the light. Are you familiar with? Have you read that?
 
 [01:53:24] John Lear:  
 No, but that's that's an interesting thing - a dark light. I haven't heard that before.
@@ -1753,7 +1753,7 @@ Yeah, they. I'd like to say something about the Bible, one of the most important
 In addition, probably less than five percent of all that Jesus and his original followers taught is found in the Bible. Many of these changes and deletions to the New Testament were made by special church councils. The editing process began as early as 325 A.D. during the First Council of Nicaea and continued well into the 12th century. For example, the Second Synod Church Council of Constantinople in 553 A.D. deleted from the Bible Jesus's references to reincarnation and the concept.
 
 [02:07:39] Caller 16:  
-Yeah, I just wanted to be sure that I got that on that about the the bright light, not the dark light.
+Yeah, I just wanted to be sure that I got that on that about the bright light, not the dark light.
 
 [02:07:46] Art Bell:  
 All right, thanks, John. Why, why, why the dark light?
@@ -1765,7 +1765,7 @@ Why going there?
 Yeah.
 
 [02:07:54] John Lear:  
-Well, because according to Whitley, if you go to the the bright light, they you have made a conscious choice of which direction to go, and supposedly, according to him, at that point, if you go to the white light, the the grays, whoever's in charge of this thing can decide what to do with you. Now they can either send you back into another body, or they can put you in the black box.
+Well, because according to Whitley, if you go to the bright light, they you have made a conscious choice of which direction to go, and supposedly, according to him, at that point, if you go to the white light, the grays, whoever's in charge of this thing can decide what to do with you. Now they can either send you back into another body, or they can put you in the black box.
 
 Now, the reason that I wouldn't choose the white light is I don't want to spend what Whitley says is anywhere from twelve to forty thousand years in the black box. He was in there and he said it's a very frightening experience. Now I don't mind being by myself. I could probably spend a couple years by myself, but I'm not sure whether I could spend forty thousand years. Whereas if you go towards the dark, you come right back into a terrestrial body and you can continue on with whatever body you got into.
 
@@ -1863,7 +1863,7 @@ Really?
 Oh yeah.
 
 [02:12:04] Art Bell:  
-Do you give much credence to the the dimensional theories, John?
+Do you give much credence to the dimensional theories, John?
 
 [02:12:11] John Lear:  
 Well, I didn't used to, but there seems to be a body of evidence now that that there is a some kind of extradimensional creatures appearing here and there.
@@ -1998,7 +1998,7 @@ Yeah. Well, you know, my opinion is, is it's not that they're- they came here lo
 So they have an intense interest in following their handiwork.
 
 [02:19:02] John Lear:  
-Yeah, their handiwork being the breeding of the human race over 200,000 years, in which they made 65 separate corrections to make us what we are today, which which they refer to as containers. You know, I doubt if the the experiment is over. I think that you know it's continuing on.
+Yeah, their handiwork being the breeding of the human race over 200,000 years, in which they made 65 separate corrections to make us what we are today, which which they refer to as containers. You know, I doubt if the experiment is over. I think that you know it's continuing on.
 
 Each of these separate corrections, they have to you know when they bring in the new model, they have to recall the old model, and they do that with you know mass plagues, floods, gyroscopic precessions of the Earth, which I might mention.
 
@@ -2273,7 +2273,7 @@ Certainly, certainly reinforced by Steven Spielberg and his Close Encounters.
 Yeah, it is true, John. A few quick ones for you by fax from Alaska. A quick question for John. A paraphrase: The sheep know the voice of their master. Will we know?
 
 [02:29:23] John Lear:  
-I don't know enough about- I know that's a quote, but I just can't put it together in time to to give a decent-
+I don't know enough about- I know that's a quote, but I just can't put it together in time to give a decent-
 
 [02:29:30] Art Bell:  
 Well, I I can I can wonder though, or I can, I guess, try and help him out here. The sheep, us, know the voice of their master. Will we know when that voice comes that it is that they are our master? I guess is the question.
@@ -2535,7 +2535,7 @@ Supposedly every galaxy has its own black hole, and as far as wormholes, I don't
 Well, it has to do with the space-time continuum, and I listen to Thorne. Of course, Thorne's an old, an old, an old buddy of mine, and at first it's inconceivable. If you look at the space-time continuum, it is a viable concept. Yeah,
 
 [02:41:19] John Lear:  
-I think that what what he's trying to do is figure out how they can get from place to place without violating the the speed of light. And and they and because they don't have access to the real information of how it works, they invent stuff like wormholes.
+I think that what what he's trying to do is figure out how they can get from place to place without violating the speed of light. And and they and because they don't have access to the real information of how it works, they invent stuff like wormholes.
 
 But the way it works is called the instantaneous propagation of gravity. Science doesn't know it yet, but gravity is instantaneous, and there's two forms of it, A and B. And basically, to travel hundreds of times faster than the speed of light, what you do is generate a very powerful beam of gravity and pull space towards you.
 
@@ -2551,7 +2551,7 @@ Correct. You are pulling space towards you and coalescing or uniting with space 
 I think I know the concept of a black hole. What's the difference between a black hole and a wormhole, John?
 
 [02:42:34] John Lear:  
-Well, a black hole is just a very intense, a collapsed star which is not letting any light. It is so dense that it doesn't let light go through it. Wormhole is a completely different thing. Wormhole is what they're speculating is how to get from point A to point B very fast without violating the the principle of the speed of light.
+Well, a black hole is just a very intense, a collapsed star which is not letting any light. It is so dense that it doesn't let light go through it. Wormhole is a completely different thing. Wormhole is what they're speculating is how to get from point A to point B very fast without violating the principle of the speed of light.
 
 [02:42:59] Art Bell:  
 Do you believe it can be violated? And I don't mean by the method you just described, but I mean in actual speed travel.
@@ -2589,7 +2589,7 @@ But the the mind has to, the mind that was given to us and the spirituality that
 That's right. You get to do what you want. You get to make your life and have fun and do whatever you want.
 
 [02:44:15] Caller 32 (Susan):  
-Right. Can Can you tell me if there's in in the other dimensions of what you're talking about in the the seventy or so groups, do they show any sign of their own spirituality? I'm not talking about religion here at all, but of a of a separate spirituality or more intense spirituality or just different or.
+Right. Can Can you tell me if there's in in the other dimensions of what you're talking about in the seventy or so groups, do they show any sign of their own spirituality? I'm not talking about religion here at all, but of a of a separate spirituality or more intense spirituality or just different or.
 
 [02:44:41] John Lear:  
 No, I don't have an answer to that.
@@ -2637,7 +2637,7 @@ Well, we're speculating for the soul. It wasn't it wasn't described in the docum
 Well, it's the, I guess it's a good one, and I hope I hope we do contain souls.
 
 [02:46:00] John Lear:  
-You can never destroy the soul. It goes on forever and ever and ever. And some people are able to recall past experiences, but most people are not. You're not supposed to be able to to recall, but in fact the soul goes on forever.
+You can never destroy the soul. It goes on forever and ever and ever. And some people are able to recall past experiences, but most people are not. You're not supposed to be able to recall, but in fact the soul goes on forever.
 
 [02:46:14] Art Bell:  
 All right. On that note, vessels, all of you, containers. We are going to have to pause for mortal news at the top of the hour. We'll be back with John Lear and more from the CBC Radio Network.
@@ -3105,7 +3105,7 @@ Of what?
 The Masons.
 
 [03:05:59] John Lear:  
-I. I, I, I know, but what is it? Oh, the Masonic Lodge. Oh, the. No, but I can tell you that I have certainly been accused of that. Okay.
+I. I know, but what is it? Oh, the Masonic Lodge. Oh, the. No, but I can tell you that I have certainly been accused of that. Okay.
 
 [03:06:09] Art Bell:  
 How about the CIA, John? Let's cover them all. KGB. NSA. No.
@@ -3137,7 +3137,7 @@ But is that really possible, or or do you think maybe that was more like a refle
 Certainly possible. A very good friend of mine, one morning, was-
 
 [03:07:24] Art Bell:  
-John. We'll we'll have to hold the the rest of this, I guess. So stay right where you are. We'll be right back to you. You're listening to the CBC Radio Network.
+John. We'll we'll have to hold the rest of this, I guess. So stay right where you are. We'll be right back to you. You're listening to the CBC Radio Network.
 
 [03:07:33] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255. 1-800-618-TALK. First time callers seven zero two zero two seven two seven one two two two, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
@@ -3218,7 +3218,7 @@ I'm Bob from KEX, Portland, Oregon.
 Yes, good, Bob.
 
 [03:12:03] Caller 43 (Bob):  
-I got a couple questions for for John. One is: Is he familiar with Bill Meier, Billy Meier, over in Switzerland? Right. Yeah. Sure. Well, he talks in some of his contact papers about the Pleiadians being the oldest group of visitors on the Earth, and they're actually from the same ancestors as we are. The question I have is: They also believe in reincarnation, and and they don't really believe in religion as such, but more as as creation. And they believe in the good and man and whatnot. The question I have is, they don't like us dealing with the Grays because they seem to think that they are a negative life force.
+I got a couple questions for John. One is: Is he familiar with Bill Meier, Billy Meier, over in Switzerland? Right. Yeah. Sure. Well, he talks in some of his contact papers about the Pleiadians being the oldest group of visitors on the Earth, and they're actually from the same ancestors as we are. The question I have is: They also believe in reincarnation, and and they don't really believe in religion as such, but more as as creation. And they believe in the good and man and whatnot. The question I have is, they don't like us dealing with the Grays because they seem to think that they are a negative life force.
 
 [03:12:53] John Lear:  
 Yeah, I heard that.
@@ -3514,7 +3514,7 @@ I, I guess you could call me one of them fat, dumb, and lazy Americans because I
 All right. Well, we did earlier, but we will again, John.
 
 [03:25:27] John Lear:  
-MJ-12 was the the government secret, uh, uh, reduced, uh, uh, body that was put together by President Truman in 1947 to review and decide what to do about the alien threat, if any.
+MJ-12 was the government secret, uh, uh, reduced, uh, uh, body that was put together by President Truman in 1947 to review and decide what to do about the alien threat, if any.
 
 It was given teeth by President Eisenhower when he got in, and regretted by President Eisenhower when he got out. He said, "Beware the military-industrial complex."
 

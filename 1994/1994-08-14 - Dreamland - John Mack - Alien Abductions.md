@@ -19,7 +19,7 @@ Doctor Mack, what about - we were talking about the way people are affected by t
 [00:02:19] John Mack:  
 Well, sometimes at first, like there was one man that was raised as a fundamentalist Christian, and initially he thought that these were demons, and the people in his community said that they were demons, and then he realized that they were something else. He wasn't quite sure what, but that it was some kind of actual beings or some kind of actual experience that was occurring in his life, and that he had a relationship with these creatures, and that this was something different than his religious training. A lot of times, when people are not familiar with the abduction syndrome, religious people will say, "Well, this, this is the work of the devil. That, that God would never appear in such strange form of humanoid beings, and they, they get labeled as embodiment of demons."
 
-But people, there's no particular pattern of religious background associated with this, or reaction that's associated with different kinds of religious experience. Which is one of the reasons, by the way, why the the phenomenon seems to me to be so, uh, reveal-, so real, and so robust, because it, it is- it kind of, um, takes precedence over people's religious experience. In other words, it's not an expression of some kind of religious background. It has its own shape and form, which cuts across all religious backgrounds.
+But people, there's no particular pattern of religious background associated with this, or reaction that's associated with different kinds of religious experience. Which is one of the reasons, by the way, why the phenomenon seems to me to be so, uh, reveal-, so real, and so robust, because it, it is- it kind of, um, takes precedence over people's religious experience. In other words, it's not an expression of some kind of religious background. It has its own shape and form, which cuts across all religious backgrounds.
 
 [00:04:02] Art Bell:  
 Is there any indication with all of your research about what these beings want, or what the focus of their attention is during these abductions?
@@ -39,7 +39,7 @@ But they're not necessarily real in the literal physical terms. For example, nob
 So again, it has something to do with reproduction, obviously. All right, so -
 
 [00:07:23] John Mack:  
-That's one thing, but that's not the whole story. Is that, that another very powerful part - and this is - there's a fair amount of controversy about this. Another powerful part has to do with what might be called ecological messages. In other words, that a message comes through to the humans that you are - you humans are treating the earth as if you owned it, as, as if it was here just for you to destroy, to exploit, to - as a kind of giant marketplace to be consumed, disposed of, and for the the purpose of this one species that has developed the technology to of agriculture and of city building and of mining and basically the the power to to remove the surface of the earth and its resources and and destroy the Earth as a living system. And over and over and over again the communication comes to us from these beings and and it's powerfully felt by the abductees: "This can't go on." In other words, "This is not yours to do this with."
+That's one thing, but that's not the whole story. Is that, that another very powerful part - and this is - there's a fair amount of controversy about this. Another powerful part has to do with what might be called ecological messages. In other words, that a message comes through to the humans that you are - you humans are treating the earth as if you owned it, as, as if it was here just for you to destroy, to exploit, to - as a kind of giant marketplace to be consumed, disposed of, and for the purpose of this one species that has developed the technology to of agriculture and of city building and of mining and basically the the power to to remove the surface of the earth and its resources and and destroy the Earth as a living system. And over and over and over again the communication comes to us from these beings and and it's powerfully felt by the abductees: "This can't go on." In other words, "This is not yours to do this with."
 
 [00:08:46] Art Bell:  
 Now, do you get, do you get the sense, Doctor, they are saying this to us as our creators or simply as concerned beings?
@@ -59,7 +59,7 @@ Yeah, I've seen about eight or ten children now who have this syndrome, two of t
 Sure is. They don't have one yet. Well, that's remarkable, and I would, I would guess it would take a very sensitive adult or parent to discern what's happened to this child versus just the usual, "You had a bad dream, dear."
 
 [00:12:23] John Mack:  
-Yeah, but if the child over and over again points to the sky and says, "I went up there last night, and, you know, they, they, they took me up, and, and the house went away, you know," and they say that very clearly and vividly, it, it, it doesn't sound like a nightmare.
+Yeah, but if the child over and over again points to the sky and says, "I went up there last night, and, you know, they, they, they took me up, and, and the house went away, you know," and they say that very clearly and vividly, it doesn't sound like a nightmare.
 
 [00:12:46] Art Bell:  
 No, it doesn't. Although I still think most parents would say, "Well, you just had a bad dream, dear."
@@ -89,7 +89,7 @@ In other words, the UFO may be observed in the community by, when the abductee h
 Together.
 
 [00:17:09] John Mack:  
-Together, if you're going to account for this, just to single out some sort of psychological aspect of the person misses much of of the phenomenon. So, and my critics tend to do that. In other words, they say, "Well, I'm just sort of gullible about believing these people." Well, it's not a matter of believing them. It's a matter of, of the fact that the, the most, the most economical explanation of, of what the person is reporting is that they're telling the truth. And even if the truth isn't supposed to be, the fact that something can't exist doesn't keep it from happening.
+Together, if you're going to account for this, just to single out some sort of psychological aspect of the person misses much of the phenomenon. So, and my critics tend to do that. In other words, they say, "Well, I'm just sort of gullible about believing these people." Well, it's not a matter of believing them. It's a matter of, of the fact that the, the most, the most economical explanation of, of what the person is reporting is that they're telling the truth. And even if the truth isn't supposed to be, the fact that something can't exist doesn't keep it from happening.
 
 [00:17:49] Art Bell:  
 Indeed. Speaking of that, and keeping it from happening, I would think that one thing they would desperately want is to prevent it from occurring again, if it scared them or they found it disagreeable, which I assume most do. Is there a way? Is there any way at all to prevent it?
@@ -97,7 +97,7 @@ Indeed. Speaking of that, and keeping it from happening, I would think that one 
 [00:18:04] John Mack:  
 Well, Ann Druffel and Doctor Hazel Brandman and North Carolina people have tried to develop ways of doing that. I, my people, have not been too successful with that.
 
-And, and, and also, you know, one of the most curious things about this - and here again, this is a controversial area within the UFO abduction researchers or, you know, investigators, so we say, themselves - is that the phenomenon, in my experience, changes over time. In other words, that the, as the person goes deep into their experience and acknowledges the reality of it and demands, as in some cases, a more reciprocal, more equal relationship with the alien beings, the, the, the experience changes. It becomes more reciprocal. There is an exchange of information.
+And also, you know, one of the most curious things about this - and here again, this is a controversial area within the UFO abduction researchers or, you know, investigators, so we say, themselves - is that the phenomenon, in my experience, changes over time. In other words, that the, as the person goes deep into their experience and acknowledges the reality of it and demands, as in some cases, a more reciprocal, more equal relationship with the alien beings, the experience changes. It becomes more reciprocal. There is an exchange of information.
 
 People are often work alongside the aliens. They feel they're part of some evolutionary process in which this life is being planned for a future after human beings have destroyed the Earth as, as a living system. In other words, this is part... They feel they're part of some larger cosmic evolutionary process, and they themselves undergo some kind of, of spiritual change, and they may participate in this hybrid program much more willingly, and it becomes less of a traumatic kind of experience, hard as that may be to believe.
 
@@ -221,7 +221,7 @@ All right.
 [00:25:59] John Mack:  
 A lot of people have tried to do that. The question is, you know, why, why don't we have more audio tapes and videotapes? And people try to do that, and, and, you know, it's- they, they will report some buzzing sound or beeping sound, and then you listen to the audio tape, and you never- I'm never quite convinced it's, you know, that, that clear.
 
-And videotapes. There's one case that Budd Hopkins reports where they had a videotape running all night, and you see people- there's no videotape of the actual abduction, but you see somehow the the videotape gets turned off, and you see the people before the abduction, and you see them in a somewhat different relationship or coming back after the abduction, but you never see anything in between.
+And videotapes. There's one case that Budd Hopkins reports where they had a videotape running all night, and you see people- there's no videotape of the actual abduction, but you see somehow the videotape gets turned off, and you see the people before the abduction, and you see them in a somewhat different relationship or coming back after the abduction, but you never see anything in between.
 
 And one of the properties that this phenomenon has, the energy properties, all kinds of tricks with electronic media. I mean, it would be- it would be- if they did not- they, whatever this 'they' is, did not want to be discovered, they would have no problem in incapacitating a video camera. I mean, that would be child play.
 
@@ -252,7 +252,7 @@ And when he was nine years old, a huge UFO, you know, illuminated the car that h
 
 And in the hypnosis session, he was actually taken up into the craft and and given all kinds of information about the future and what he was supposed to do and this kind of- it was nothing traumatic about it at all. No, as he was open, receptive, he had that kind of consciousness.
 
-Whereas I think people that are that are more closed in themselves, more restricted in their minds, more wanting to maintain control of everything around them, are more likely to have a traumatic experience. It seems to be that there's some relationship between the the evolution or state of consciousness of the abductee and the nature of the experience.
+Whereas I think people that are that are more closed in themselves, more restricted in their minds, more wanting to maintain control of everything around them, are more likely to have a traumatic experience. It seems to be that there's some relationship between the evolution or state of consciousness of the abductee and the nature of the experience.
 
 [00:29:43] Caller 3 (Forest Crawford):  
 So it may be their paradigm could be causing their difference in reaction to the experiences.
@@ -266,7 +266,7 @@ All right, all right. Thank you very much. Doctor, can- have you made any determ
 [00:30:28] John Mack:  
 To me, about five kinds. But there are people that have more information about that than than I than I do. Jim Harder, for instance, in the Berkeley area, he knows you know many more types than I do. He's been studying this for twenty years.
 
-Linda knows- has described- Linda Moulton Howe has described all kinds. I, I've- my, mine have been restricted to the, what the the little grays, the more taller luminous beings, the sort of reptilian-looking ones. Sometimes praying mantis-like creatures are seen, and then various sort of more human-looking ones that work alongside the the other beings on the ships. But I, I mean, I, I'm not an alien demographer.
+Linda knows- has described- Linda Moulton Howe has described all kinds. I, I've- my, mine have been restricted to the, what the the little grays, the more taller luminous beings, the sort of reptilian-looking ones. Sometimes praying mantis-like creatures are seen, and then various sort of more human-looking ones that work alongside the other beings on the ships. But I, I mean, I, I'm not an alien demographer.
 
 [00:31:15] Art Bell:  
 I understand. On the toll-free line, you're on the air with Dr. Mack. Hello, where are you calling from, please?
@@ -295,7 +295,7 @@ There are people that have had very disrupted, unhappy lives from- or from worki
 All right, so it's very diverse. What about a mix between male and female? Is there any anything noticeable there?
 
 [00:32:32] John Mack:  
-Well, it depends. Thomas Bullard found more men in his survey. Other people have found more women. It seems fairly equal. I think that that men may have somewhat more trouble reporting their experiences because there's a a little bit more shame connected with it.
+Well, it depends. Thomas Bullard found more men in his survey. Other people have found more women. It seems fairly equal. I think that that men may have somewhat more trouble reporting their experiences because there's a little bit more shame connected with it.
 
 [00:32:57] Art Bell:  
 Barrier, kind of a barrier.
@@ -329,7 +329,7 @@ When he told the story consciously, which again relates to the question about hy
 The diversity in the stories is in itself revealing, isn't it?
 
 [00:34:53] John Mack:  
-Yeah, and it tends to to counter the notion that hypnosis is distorting, because the the conscious ego did more distorting in that situation than hypnosis.
+Yeah, and it tends to counter the notion that hypnosis is distorting, because the conscious ego did more distorting in that situation than hypnosis.
 
 [00:35:02] Art Bell:  
 Exactly. All right, on the toll-free line, you're on the air with Dr. Mack. Good evening. No, I guess you're not. On the first-time caller line, you're on the air with Dr. Mack. Hello.
@@ -353,7 +353,7 @@ Have you ever considered the possibility that these creatures are not aliens, bu
 Oh, yes, thank you. And the dimensional question- you mentioned the possibility of other dimensions earlier. What is your thinking on this?
 
 [00:35:38] John Mack:  
-Well, I think that it's a good question. That- there's no reason to believe that, that entities, beings that have the technology to have UFOs that can flick on and off the radar screen, that can go 7,000 miles an hour in one direction, make a sharp right-angle turn, and with no skid. In other words, they've overcome many ideas we have about gravity, and that they can float people through walls, evidently, and there's no reason to believe that they wouldn't be able to to move through time in some way. You know, is that- that's certainly a possibility. So, what was the other part of your question?
+Well, I think that it's a good question. That- there's no reason to believe that, that entities, beings that have the technology to have UFOs that can flick on and off the radar screen, that can go 7,000 miles an hour in one direction, make a sharp right-angle turn, and with no skid. In other words, they've overcome many ideas we have about gravity, and that they can float people through walls, evidently, and there's no reason to believe that they wouldn't be able to move through time in some way. You know, is that- that's certainly a possibility. So, what was the other part of your question?
 
 [00:36:23] Art Bell:  
 Well, he's gone now, but that, that was the basis of his question. 'Could they be from the future?' I believe he said. Yeah. And I added other dimensions.
@@ -361,7 +361,7 @@ Well, he's gone now, but that, that was the basis of his question. 'Could they b
 [00:36:32] John Mack:  
 Yeah, the other dimension. That was your question. Yeah, I mean, this whole dimension thing is, is - I mean, increasingly physicists are talking. You know, we talk about string theory and talk about you know. There's a physicist, Ron Bryan, who sees in subatomic particles that you can't account for all of them within the physics, the subatomic physics that we have in the four-dimensional universe that we need additional dimensions and that there, Fred Alan Wolf has the guy named [unclear: Penanski] who's who's written a book about other dimensions that these beings could come from. That was originally Jacques Vallée's idea that that they exist in a parallel universe that they pass into our universe so that they again that would tend to go against trying to you know locate that they're from this or that planet or this or that star in, in our - in one or another galaxy. May be that, that they exist in some dimension that we don't even understand.
 
-Abductees will often say, by the way, during their experiences, as they would call their experiences, this is not occurring in spacetime as as I know it, and it's hard for them. They become, they find that very difficult to put into words. But the the message is consistent that this is not happening in our spacetime universe to them. That, that one woman put it, all time dimensions collapse into one, one time or something like that. In other words, that we don't have language for it, but that, that there, that the altered state alters the sense as they would call the experience, alters the sense of space and time. And I think that's a much underappreciated fact. Those - we're, we're too ready to try to see this thing literally as occurring in our physical universe, rather than expanding our notions of reality to other other dimensions, other other possible universes that that are not simply our physical four-dimensional.
+Abductees will often say, by the way, during their experiences, as they would call their experiences, this is not occurring in spacetime as as I know it, and it's hard for them. They become, they find that very difficult to put into words. But the message is consistent that this is not happening in our spacetime universe to them. That, that one woman put it, all time dimensions collapse into one, one time or something like that. In other words, that we don't have language for it, but that, that there, that the altered state alters the sense as they would call the experience, alters the sense of space and time. And I think that's a much underappreciated fact. Those - we're, we're too ready to try to see this thing literally as occurring in our physical universe, rather than expanding our notions of reality to other other dimensions, other other possible universes that that are not simply our physical four-dimensional.
 
 [00:38:34] Art Bell:  
 All right. Well, while we're on that subject, I interviewed Mr. Monroe from the Monroe Institute a few weeks ago, and he talks a great deal about out-of-body travel, which is clearly some sort of altered state. And I wonder if it has any relationship to either the altered states that we've been examining tonight, or whether the process, the out-of-body process, also has some relationship to what we're discussing.
@@ -373,7 +373,7 @@ The argument against that that Budd Hopkins and others have used is that the peo
 Yes, they're physically gone.
 
 [00:39:17] John Mack:  
-They're physically gone. But I don't know that it's either-or. Is it - sometimes people will experience themselves floating above their bodies, or that they've entered the ship, but they're not sure the body is left, and there may be gradations in between that there is a separation of consciousness and the body. That, that, that has been the experience of a number of people.
+They're physically gone. But I don't know that it's either-or. Is it - sometimes people will experience themselves floating above their bodies, or that they've entered the ship, but they're not sure the body is left, and there may be gradations in between that there is a separation of consciousness and the body. That has been the experience of a number of people.
 
 Now, again, all kinds of tricks of consciousness seem to occur in this phenomenon, and it's not just - I don't believe, and again, much more research needs to be done. I don't believe it's simply literally that the person is physically removed. I think there's maybe something to be learned from the out-of-body, you know, out-of-body studies, but I don't know more about that.
 
@@ -396,7 +396,7 @@ Yeah.
 Good. I remember reading a long time ago, and I've been trying to find it. Carl Jung kind of prophesied that there'd be a big surge of flying saucer sightings and and contactees and such, and he, he attributed more to spiritual beings than he did to aliens.
 
 [00:40:37] John Mack:  
-Yeah, he wrote a - this was before the abduction syndrome had been identified, but he, he, he wrote about flying saucers and saw them as as what he called psychoid phenomenon. So it was something which exists in the psycho-spiritual realm, but shows up in the physical realm and is perceived by by people. So it breaks down the barrier between the the spiritual, the the psychological, and the physical. It's the crossover phenomenon, and I think there's a lot to that.
+Yeah, he wrote a - this was before the abduction syndrome had been identified, but he wrote about flying saucers and saw them as as what he called psychoid phenomenon. So it was something which exists in the psycho-spiritual realm, but shows up in the physical realm and is perceived by by people. So it breaks down the barrier between the spiritual, the psychological, and the physical. It's the crossover phenomenon, and I think there's a lot to that.
 
 I think one of the one of the most extraordinary aspects of this, and I think one of the things that's kind of gotten going back to my critics, [unclear: forgotten] people so mad is that there's kind of a we've created a kind of sacred barrier between the you know spiritual domain and the physical domain, as if they should never meet. You know, it's kind of like separation of church and state. And in fact, I've even been accused of breaking down the distinction of church and state and opening the doors to fascism by by my saying that this is both spiritual and physical at the in the at the same time. In other words, that this does that it crosses that sacred barrier. Something that should be in the unseen realm should be in the spiritual realm should be mythic, should be beings that are part of the imagination, or that we would study in departments of anthropology. But that it shows up in this hard-edged way in our physical world - that's a, that's a, that's a crime against humanity from the standpoint of the Western worldview.
 
@@ -406,10 +406,10 @@ Do you think you're beginning to cross that barrier, Doctor, because of hard evi
 [00:42:28] John Mack:  
 I think, I think that we simply don't have another way to think about it. In other words, that that you're dealing with something that does show up in the physical world. I mean, we do have physical evidence. It's not as good as the critics would like, but then, you know, I want to say something about that. The critics keep demanding, you know, good physical evidence, but you know, I've had people admit that they just didn't - wouldn't matter what physical evidence we had, they just wouldn't believe it because it can't be. In other words, that if a piece of a UFO were found in a field by a teenage boy, they'd examine the teenage boy, find him psychotic and unreliable, and destroy the pedigree.
 
-They actually did find, you know, in in a crop formation in Germany, a plate that was dug up in the crop formation, which had all the same symbols on it that the crop formation itself had.
+They actually did find, you know, in a crop formation in Germany, a plate that was dug up in the crop formation, which had all the same symbols on it that the crop formation itself had.
 
 [00:43:15] John Mack:  
-And this, this plate has been studied, analyzed, found to have metals in it that that are peculiar and haven't been found anyplace else. And that has not gotten the publicity that that you would think that it had because it is the smoking gun. It is the physical artifact that they're all asking for. So what they do in that case is just not pay that much attention to it. I mean that's that would be the the exact thing that they're asking for. The critics ask for, but you know, if we're not ready for it, it's like the, you know, meteorites, and in the, the scientists who discovered meteorites in in Europe repressed the evidence for thirty-nine years because he thought he would be ridiculed if he said that objects could fall from the sky.
+And this, this plate has been studied, analyzed, found to have metals in it that that are peculiar and haven't been found anyplace else. And that has not gotten the publicity that that you would think that it had because it is the smoking gun. It is the physical artifact that they're all asking for. So what they do in that case is just not pay that much attention to it. I mean that's that would be the exact thing that they're asking for. The critics ask for, but you know, if we're not ready for it, it's like the, you know, meteorites, and in the, the scientists who discovered meteorites in Europe repressed the evidence for thirty-nine years because he thought he would be ridiculed if he said that objects could fall from the sky.
 
 [00:43:59] Art Bell:  
 All right, doctor, we're going to pause there. We're at the top of the hour, so rest for about six or seven minutes. When we come back, we're going to tell people how to get your book. All right?
@@ -434,10 +434,10 @@ Back now to Harvard professor John Mack. Professor Mack, what is the title of yo
 It's called Abduction: Human Encounters with Aliens. It's pretty straightforward.
 
 [00:46:44] Art Bell:  
-Abduction: Human Encounters with Aliens. And where I take it, it is a a compilation of a lot of the research.
+Abduction: Human Encounters with Aliens. And where I take it, it is a compilation of a lot of the research.
 
 [00:46:54] John Mack:  
-Yeah, the first two chapters are overviews of the the phenomenon as I and others have have described it, both historically and and in terms of the actual what an actual abduction experience is is like. And then there are thirteen cases that I've seen that illustrate various aspects, the, of the phenomenon. The cases tend to get more complex and deeper into the meaning of the phenomenon as as one goes through the book.
+Yeah, the first two chapters are overviews of the phenomenon as I and others have have described it, both historically and and in terms of the actual what an actual abduction experience is is like. And then there are thirteen cases that I've seen that illustrate various aspects, the, of the phenomenon. The cases tend to get more complex and deeper into the meaning of the phenomenon as as one goes through the book.
 
 And the last chapter is kind of a blue-sky look at what the whole thing might mean, what its implications are for psychology, for the human future, for ecology, for our spiritual development, that kind of thing. Which is not, not factual necessarily, but derived from the cases themselves.
 
@@ -481,7 +481,7 @@ Well, thank you. I mean, it's not as if there isn't an awful lot of what that-ac
 Well, the unknown is always threatening, always a little frightening.
 
 [00:49:47] John Mack:  
-But but what makes this more unknown than anything else? I mean, we we've never really understood life itself, or why we're here, or what what death is like, or what happens beyond the the Earth. I mean, it seems to me that if if we're connected with other intelligences in the universe, that isn't any more frightening than being totally isolated on a in a dead universe, which is what you know, with nothing but energy and matter, you know. I mean that it seems to me that there would be it would be a subject of fascination. You know, I just wonder why there is such a, you know, a terrific-
+But but what makes this more unknown than anything else? I mean, we we've never really understood life itself, or why we're here, or what what death is like, or what happens beyond the Earth. I mean, it seems to me that if if we're connected with other intelligences in the universe, that isn't any more frightening than being totally isolated on a in a dead universe, which is what you know, with nothing but energy and matter, you know. I mean that it seems to me that there would be it would be a subject of fascination. You know, I just wonder why there is such a, you know, a terrific-
 
 [00:50:28] Art Bell:  
 Well, what kind of answers do you come up with? Is it is it is it religious-based? Is it some some other part of our social structure? Where?
@@ -617,7 +617,7 @@ Yep.
 Is that pretty common with people who've been abducted?
 
 [00:58:27] John Mack:  
-Well, this sleep paralysis-paralysis is associated often with with a syndrome called narcolepsy, where the person is-body is paralyzed, or they suddenly fall asleep unexpectedly. They can't stay awake, and you know, in in certain instances, these individuals do have some aspects that look like sleep paralysis, that they're that they wake up and they they can't move. But there's a whole set of other phenomena that go along with that.
+Well, this sleep paralysis-paralysis is associated often with a syndrome called narcolepsy, where the person is-body is paralyzed, or they suddenly fall asleep unexpectedly. They can't stay awake, and you know, in certain instances, these individuals do have some aspects that look like sleep paralysis, that they're that they wake up and they they can't move. But there's a whole set of other phenomena that go along with that.
 
 In other words, that in this in these situations, you have these little beings with the dark eyes around the bed that are consistently described. The person is-experiences being floated down the hall, through the wall, up into the sky. Procedures in the UFO and these stories quite consistently told. And I talked with a doctor Ansch in the St. Louis area, who's an expert of sleep paralysis. And I I spoke with him about this, and I have spoke with other experts who actually study sleep paralysis. And they say that it doesn't contain all the dimensions that are found in the abduction syndrome. So it's one. Often we find that you know that that somebody will will take one aspect of this whole syndrome and say, well, maybe that's what it's about. You know, for example, that UFOs are sort of a womb-like, so maybe this is a recollection of a birth experience or something of that kind. Was it take one aspect and then make a whole theory out of it?
 
@@ -648,7 +648,7 @@ All right. The single most weird. The weirdest, the weirdest aspect or strangest
 [01:00:37] John Mack:  
 Well, I think it's the capacity of these beings, whatever they are, to create all kinds of confusing theatrical elements. And as people describe on the ship, suddenly a part of the ship will turn into a theater or a forest, or they'll find themselves walking down long corridors.
 
-And that, that there's some, that there, there are the, the capacity of the, of this intelligence, whatever it is, to, to manufacture experiences for people, which we cannot tell whether they in what dimension they are, what reality they are. And there's the inside of a ship can turn into something much larger, much smaller. It's the the degree to which this seems to be able to play with space, time, physical reality that that I find extraordinary.
+And that, that there's some, that there, there are the, the capacity of the, of this intelligence, whatever it is, to, to manufacture experiences for people, which we cannot tell whether they in what dimension they are, what reality they are. And there's the inside of a ship can turn into something much larger, much smaller. It's the degree to which this seems to be able to play with space, time, physical reality that that I find extraordinary.
 
 [01:01:41] Art Bell:  
 Doctor Mack, this may be off-topic, or there may be a relationship. A lot of people doing research into near-death experiences. A lot of testimony from physicians saying, "Well, look, this whole story about going down a long, dark corridor toward a point of light and all the rest of it is easily explainable. As the brain dies, the synapses start dying from the outside toward the center, and therefore the light is toward the center." And they try to explain in that manner.
@@ -661,7 +661,7 @@ Well,
 [01:02:35] John Mack:  
 I think it would be hard to... I mean, Michael Sabom, who's a cardiologist who studied the near-death experiences, has several cases where people who were otherwise in a coma have actually been able to have their consciousness floated above the operating table, reported what the surgeons were wearing, reported what was on the instruments in the anesthesia instruments in the in the OR, or they could even see what was going on down the corridor with relatives of theirs.
 
-I mean, it's the near-death experience has a whole lot of elements to it which are difficult to explain purely in terms of the phenomenon of the dying brain, and I, I mean the the consistency with which people report complex, extremely powerful, vivid encounters with light and with relatives and with beings down this tunnel, which they experience as altogether in a reality. I don't know. I mean, it doesn't... Just, why would the dying brain necessarily throw off that kind of experience? We don't know. We don't have much other evidence of a dying brain creating that kind of complex and and replicable experience. So I don't know. I mean, I...
+I mean, it's the near-death experience has a whole lot of elements to it which are difficult to explain purely in terms of the phenomenon of the dying brain, and I, I mean the consistency with which people report complex, extremely powerful, vivid encounters with light and with relatives and with beings down this tunnel, which they experience as altogether in a reality. I don't know. I mean, it doesn't... Just, why would the dying brain necessarily throw off that kind of experience? We don't know. We don't have much other evidence of a dying brain creating that kind of complex and and replicable experience. So I don't know. I mean, I...
 
 [01:04:06] Art Bell:  
 I guess I'm reaching out looking for some commonality in these varying described altered states. I wonder if there is any commonality in them.
@@ -748,7 +748,7 @@ I take it you don't think that these aliens are are dangerous to us, that that t
 [01:10:43] John Mack:  
 No, I don't know. I mean, I... you know, one of the difficulties for us human beings is we we tend to be rather species-centered, you know, in a kind of egotistical way. We were talking about that earlier, and as I... I think it might be that they are from our point of view, neither benign nor malignant. That it may be that we are in some way so radically out of balance with nature that that this involves, as one of the authorities put it, some of cosmic correction, which we find unpleasant and which is inconsiderate from the human point of view.
 
-But when you consider the fact that human beings are the cause of the elimination of countless living species every day that we live and breathe, I mean, eliminate completely other species. The fact that we would be in some ways inconvenienced by by another force that's that's involved in some sort of cosmic correction is hardly, you know, of a great moment compared to the destruction that that we bring on the earth in in any given day. You know, as well as to other...
+But when you consider the fact that human beings are the cause of the elimination of countless living species every day that we live and breathe, I mean, eliminate completely other species. The fact that we would be in some ways inconvenienced by by another force that's that's involved in some sort of cosmic correction is hardly, you know, of a great moment compared to the destruction that that we bring on the earth in any given day. You know, as well as to other...
 
 [01:12:00] Art Bell:  
 Doctor, it brings on this question: Would it be your view that our industrial society has gone the wrong route in development? In other words, in developing ourselves the way we have industrially, have we done it the wrong way?
@@ -756,7 +756,7 @@ Doctor, it brings on this question: Would it be your view that our industrial so
 [01:12:21] John Mack:  
 Well, I mean, I don't, you know, I don't. It's a little hard for me to get into this sort of kind of pious quarterbacking kind of role. I, I mean, but when you think about it, there is something a little bit bizarre about... If you step back, and I think one of the things that studying this phenomenon has allowed me to do is to kind of step back and look at ourselves a little more objectively, and the idea that one species should appropriate to itself the entire Earth and divide it up into sections and call those countries and lands and claim that we own it. I mean, that's, you know, native peoples haven't been quite as territorial as we are, but it's, it is rather strange that this species should, should treat this Earth that way.
 
-I mean, and you can say, well, it's natural because we've had the ability to do it, but it, it evidently is, whatever, whatever is the right and the wrong of it. It's, it, it is creating some kind of a ripple which is extending beyond the Earth, and that's, again, the way I was, was raised, that would be very hard thing to, to believe that, that anything that we did to the Earth could have an effect beyond the Earth and bring forth some kind of of reaction. But that seems to be what's going on. In other words, it seems that this, these beings or these species or whatever it is, the various alien beings are coming to the Earth in response to the... That's what they say. I mean, it's what they communicate telepathically in response to the fact that, that we seem to have taken it upon ourselves to destroy the Earth itself.
+I mean, and you can say, well, it's natural because we've had the ability to do it, but it, it evidently is, whatever, whatever is the right and the wrong of it. It's, it, it is creating some kind of a ripple which is extending beyond the Earth, and that's, again, the way I was, was raised, that would be very hard thing to, to believe that, that anything that we did to the Earth could have an effect beyond the Earth and bring forth some kind of reaction. But that seems to be what's going on. In other words, it seems that this, these beings or these species or whatever it is, the various alien beings are coming to the Earth in response to the... That's what they say. I mean, it's what they communicate telepathically in response to the fact that, that we seem to have taken it upon ourselves to destroy the Earth itself.
 
 [01:14:03] Art Bell:  
 All right, on our wildcard line, you're on the air with Doctor Mack. Where are you calling from, please?
@@ -783,7 +783,7 @@ Yeah, I heard that. I saw that.
 I was just wanting your feelings on that, and I wanted to see if you can give some advice to parents that are going through this.
 
 [01:14:34] John Mack:  
-Well, first of all, yeah, I mean, I was very moved by the by the tape. He showed that at a conference, actually, and then I, I saw it privately with with him. Yeah, I mean, I saw the reaction of the child when that that image appeared. I mean, she really became very upset when the, when the alien picture...
+Well, first of all, yeah, I mean, I was very moved by the by the tape. He showed that at a conference, actually, and then I, I saw it privately with him. Yeah, I mean, I saw the reaction of the child when that that image appeared. I mean, she really became very upset when the, when the alien picture...
 
 For the audience that doesn't know what he's referring to, Budd Hopkins, as an artist, has developed ten cards which have pictures of typical things that kids would know. You know, a boy, a girl, a fireman, a witch, a skeleton, a Batman, a Ninja Turtle, etc. And an alien. And it's very dramatic when you show kids these pictures. They recognize them and go along merrily. And then when you show them the, the abductee children, you show them the alien card, and they recoil, and suddenly they express intense emotion, become very distressed, want to cling to their parents, and point and say, "That's the one." In other words, that's the one that takes them up into the ship. And when you see that, you you have a lot of trouble attributing this to the imagination.
 
@@ -827,7 +827,7 @@ Yes, Jim.
 [01:18:06] Caller 14 (Jim):  
 Doctor Mack, I had a couple questions for you regarding... I believe it was last year, '93. There was an idea put forth by Richard C. Hoagland, a series of meetings, a summit, if you will, of people doing real research who had amassed lots of information, data, good stuff, numbers.
 
-You came on 48 Hours a while back and talked about other dimensions, whereas he has earned the Angstrom Medal for his work in the physics of other dimensionality, and he has raised the charge that repeatedly, consistently, you have, starting with the... I guess, was in late in '93... you have decided to shun, to turn away and deny any of the, any of the, the, the information that they have amassed. You had stated categorically at one meeting to the other researchers, "We will never really know, and there will never be any hard evidence." It's also, I think, I understand that you were given a grant of $100,000 as well as John Greer by the same person, and it seems to me it sounds as though you seem that somebody is playing politics here. And a short time thereafter, you were politicking against these summit meetings of people with to doing hard research.
+You came on 48 Hours a while back and talked about other dimensions, whereas he has earned the Angstrom Medal for his work in the physics of other dimensionality, and he has raised the charge that repeatedly, consistently, you have, starting with the... I guess, was in late in '93... you have decided to shun, to turn away and deny any of the, any of the information that they have amassed. You had stated categorically at one meeting to the other researchers, "We will never really know, and there will never be any hard evidence." It's also, I think, I understand that you were given a grant of $100,000 as well as John Greer by the same person, and it seems to me it sounds as though you seem that somebody is playing politics here. And a short time thereafter, you were politicking against these summit meetings of people with to doing hard research.
 
 [01:19:29] Art Bell:  
 All right.
@@ -847,7 +847,7 @@ Now, for that to be acceptable, the pedigree of the object has to be impeccable.
 
 I mean, I think that this thing is, it's going to move not just with the physical evidence, because there's a great deal of resistance to accepting the whole phenomenon, but also to the, to the state of consciousness of the culture, as the... there's the willingness of the culture to acknowledge that something's going on.
 
-I mean, the crop formations is a good example. I mean, some of them are extraordinarily subtle and interesting, and complex, and, and involve this strange laying down of the, of the wheat in, in, in very regular patterns, with the wheat stalks burned and swollen at exactly the same place, all of them. I mean, and yet in spite of these, they can be complex symbols which have fractal-like formations in them and, and extraordinary beauty. And yet the British public, for instance, where the most complex ones have been found, is told constantly that, that this is a hoax and it's not real. And, and yet the evidence seems from people like Colin Andrews and George Wingfield that, that the evidence is overwhelming that there's some mysterious intelligence at work here, but we're not ready to accept it. So I think that this field will progress as much through our openness to accepting it, the shift in our consciousness around such phenomena, as it will in terms of the physical evidence. They'll go together.
+I mean, the crop formations is a good example. I mean, some of them are extraordinarily subtle and interesting, and complex, and, and involve this strange laying down of the, of the wheat in very regular patterns, with the wheat stalks burned and swollen at exactly the same place, all of them. I mean, and yet in spite of these, they can be complex symbols which have fractal-like formations in them and, and extraordinary beauty. And yet the British public, for instance, where the most complex ones have been found, is told constantly that, that this is a hoax and it's not real. And, and yet the evidence seems from people like Colin Andrews and George Wingfield that, that the evidence is overwhelming that there's some mysterious intelligence at work here, but we're not ready to accept it. So I think that this field will progress as much through our openness to accepting it, the shift in our consciousness around such phenomena, as it will in terms of the physical evidence. They'll go together.
 
 [01:22:56] Art Bell:  
 All right. And then, then there is this. For a second, working with the theory there may be a parallel universe, that is, another place in space and time occupied by beings who are actually on our same physical Earth but just in a different place or time or dimension, would not be a surprise, would there, that any physical recovered object would have properties similar to those on this Earth, because, in fact, it came from this Earth.
@@ -861,7 +861,7 @@ I mean, it. I mean, the whole thing is very elusive. It's very complex. It is my
 Tell me something. If you could do it all over again and not take this road and not begin investigating these things, would you? Would you? Would you avoid the road?
 
 [01:24:38] John Mack:  
-No, I wouldn't. I mean, I think it's the most interesting story going on on the planet right now, and I guess I often wonder why more people don't jump in. I suppose it's because it is so elusive, and it, it doesn't, you know, doesn't conform to the requirements of of the physical sciences in a way that satisfies people. It cuts across disciplines, and, and yet, I mean, if we are, in fact, being reached by some other kind of intelligence, I mean, what could be more more interesting than that?
+No, I wouldn't. I mean, I think it's the most interesting story going on on the planet right now, and I guess I often wonder why more people don't jump in. I suppose it's because it is so elusive, and it, it doesn't, you know, doesn't conform to the requirements of the physical sciences in a way that satisfies people. It cuts across disciplines, and, and yet, I mean, if we are, in fact, being reached by some other kind of intelligence, I mean, what could be more more interesting than that?
 
 [01:25:12] Art Bell:  
 What could indeed? Doctor, we're out of time. Tell us one more time the name of your book, and generally where we can get it.

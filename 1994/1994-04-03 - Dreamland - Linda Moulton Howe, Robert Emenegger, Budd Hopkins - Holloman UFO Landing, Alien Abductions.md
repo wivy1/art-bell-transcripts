@@ -134,7 +134,7 @@ This is the very first time that Bob Emenegger has described the beings in any d
 All right, this is this is fascinating, Linda, but I'm a little bit lost. Exactly where and when did this occur?
 
 [00:09:48] Linda Moulton Howe:  
-This was May 1971 in a portion of Holloman Air Force Base. Three discs. This is the part. Apparently, you could not hear easily. Came down at the at this particular airbase. They were met by a party of us. There were three beings. One of those is the Alfonso Lorenzo name that he was referencing, who was in some scientific capacity there, who was saying that his impression of these beings was that they were scientists, and he was describing that in this meeting of of these beings that, for all intents and purposes, seem to be like the so-called old ancient Sumerian gods, at least in what we have in replicas of stone statues.
+This was May 1971 in a portion of Holloman Air Force Base. Three discs. This is the part. Apparently, you could not hear easily. Came down at the at this particular airbase. They were met by a party of us. There were three beings. One of those is the Alfonso Lorenzo name that he was referencing, who was in some scientific capacity there, who was saying that his impression of these beings was that they were scientists, and he was describing that in this meeting of these beings that, for all intents and purposes, seem to be like the so-called old ancient Sumerian gods, at least in what we have in replicas of stone statues.
 
 They and their craft was transported for reasons that he said had something to do with a repair, but he was not sure if that was a cover story and there was some other reason. But that this was put on some kind of a truck covered with a tent and transported to a building at the end of a street that was called Mars Avenue. This happened in May of 1971, according to Emenegger.
 
@@ -326,15 +326,15 @@ Absolutely, Budd. I don't think there's any doubt about it. And I believe that t
 But the point is that the public is extremely interested in this because I think there is a subtle awareness in this country that this has never gone away. That the subject just the evidence is there, and that there's an effort on the part of the government and other people to keep this quiet. And people just want more and more to hear about it.
 
 [00:26:32] Art Bell:  
-All right, I'd like to understand, Budd, what you can tell us about your own success. In other words, you are regarded so well regarded throughout the mainstream media, and why is that compared to others who are ridiculed, frankly, and laughed at at times? Why?
+All right, I'd like to understand, Budd, what you can tell us about your own success. In other words, you are regarded so well regarded throughout the mainstream media, and why is that compared to others who are ridiculed, frankly, and laughed at times? Why?
 
 [00:26:47] Budd Hopkins:  
-Well, I don't think maybe you should ask the press to answer that question instead of instead of me. I can just tell you what I try to do, and that is I try to never make any assertions beyond those that I feel the evidence can really support in a very clear-cut way. I tend to sit on aspects of the phenomenon which are more outre, more peculiar, which I cannot really support so well by clear-cut evidence. A lot of people want to go with the the most most dramatic story they can find, which of course then makes it sound as if, even though they may be very sincere and actually have some evidence for it, but it make it makes them sound a little bit more like the supermarket dreadfuls those little papers than you know serious individuals.
+Well, I don't think maybe you should ask the press to answer that question instead of instead of me. I can just tell you what I try to do, and that is I try to never make any assertions beyond those that I feel the evidence can really support in a very clear-cut way. I tend to sit on aspects of the phenomenon which are more outre, more peculiar, which I cannot really support so well by clear-cut evidence. A lot of people want to go with the most most dramatic story they can find, which of course then makes it sound as if, even though they may be very sincere and actually have some evidence for it, but it make it makes them sound a little bit more like the supermarket dreadfuls those little papers than you know serious individuals.
 
 And I think that I can say I haven't really had to retract anything that I've written the years, simply because I've been very careful, and I think that that carefulness comes out because in people's response, and they feel that well, here's somebody who doesn't sound wild and crazy, and does marshal his evidence, and perhaps he should be attended to or listened to. I think that's perhaps I hope that's the reason why I have received more attention on some of these subjects from mainstream people.
 
 [00:28:12] Art Bell:  
-All right, what about people like Phil Klass? Phil Klass, I'm going to have on the program in in debate in a few weeks. How has Phil treated you? Evenly, along with everybody else, Budd.
+All right, what about people like Phil Klass? Phil Klass, I'm going to have on the program in debate in a few weeks. How has Phil treated you? Evenly, along with everybody else, Budd.
 
 [00:28:24] Budd Hopkins:  
 Oh, the man has lied. As a matter of fact, I you see when we talk about and Philip Klass. It would be as if you were having a program on on politics. And supposing I were Senator Senator Lautenberg, say, and for balance you've got Lyndon LaRouche.
@@ -343,7 +343,7 @@ Oh, the man has lied. As a matter of fact, I you see when we talk about and Phil
 No, I understand. I'm going to have him on with Stanton Friedman, though, and Stanton can hold his own.
 
 [00:28:52] Budd Hopkins:  
-Well, he can hold his own. That you know, years ago, Mordecai said that he defined a liberal as a masochist who will buy and read everything a bigot publishes. And I've always thought of of Philip Klass as essentially a bigot. There's no sense of his having an open mind on any of these issues.
+Well, he can hold his own. That you know, years ago, Mordecai said that he defined a liberal as a masochist who will buy and read everything a bigot publishes. And I've always thought of Philip Klass as essentially a bigot. There's no sense of his having an open mind on any of these issues.
 
 And just to show you what's the typical situation. Why I can say these very harsh things, and I don't say harsh things about many people. But as an example, he wrote a book attacking me at great length and attacking a number of abductees: Charles Hickson, Betty Hill, Kathy Davis. You know, many, many different people attacking the entire phenomenon, and had never interviewed or spoken to a single solitary person that he wrote the book about.
 
@@ -351,7 +351,7 @@ And just to show you what's the typical situation. Why I can say these very hars
 All right, let's look at motivation for a moment. There are those who say he works for the government; he's part of the disinformation campaign. Or do you think it's just a personal thing with him?
 
 [00:29:53] Budd Hopkins:  
-Well, I don't. I don't really know. I shouldn't even say. If he's working for the government, the government's not getting its money's worth. Let's put it that way. I don't know what his what his problem is. I think he adores the publicity. But at any rate, I just like to make one point very clear. This is an example of the way he operates. He started attacking abductees, and he doesn't he doesn't do this in in any kind of even attempted a gentle way of saying well maybe these people are misguided or something. He implies everyone is a liar and a crook, and this is his basic. Recently in the Times, he said he was quoted as saying these these people aren't crazy, meaning there isn't a mental problem. They're just little nobodies. This is the only way they can get on the Oprah Winfrey Show, which I think is of course a wonderful piece of self description on his part.
+Well, I don't. I don't really know. I shouldn't even say. If he's working for the government, the government's not getting its money's worth. Let's put it that way. I don't know what his what his problem is. I think he adores the publicity. But at any rate, I just like to make one point very clear. This is an example of the way he operates. He started attacking abductees, and he doesn't he doesn't do this in any kind of even attempted a gentle way of saying well maybe these people are misguided or something. He implies everyone is a liar and a crook, and this is his basic. Recently in the Times, he said he was quoted as saying these these people aren't crazy, meaning there isn't a mental problem. They're just little nobodies. This is the only way they can get on the Oprah Winfrey Show, which I think is of course a wonderful piece of self description on his part.
 
 [00:30:45] Art Bell:  
 I'll ask him about that.
@@ -377,7 +377,7 @@ Well, he was of course, immediate thing was to counterattack and say, well, you 
 Yeah, that's fine. My next question would be a really broad one, Budd. What is it in your view, which is and has been for years now been seen in our skies? What what are all these things? How many of them would you say are legitimate possible extraterrestrial visitors of some sort?
 
 [00:33:28] Budd Hopkins:  
-Right. Well, the the first point is as to what they are. I mean, obviously, none of us know what they are in any kind of absolute way. We know what they aren't. Yeah, the word alien defines something in terms of what it isn't. You know, when I'm in Mexico City, I'm an alien. It doesn't say about me. The basic point is they're not from Nebraska or wherever. I mean, they are an alien phenomenon. Therefore, what we can say about their origin and their nature is always speculative.
+Right. Well, the first point is as to what they are. I mean, obviously, none of us know what they are in any kind of absolute way. We know what they aren't. Yeah, the word alien defines something in terms of what it isn't. You know, when I'm in Mexico City, I'm an alien. It doesn't say about me. The basic point is they're not from Nebraska or wherever. I mean, they are an alien phenomenon. Therefore, what we can say about their origin and their nature is always speculative.
 
 And I always quote to show the impossibility of getting at it correctly. Scott Rogo once made the remark that he didn't. I think he must have regretted it. He was a good man and died far too young. But he did make this little slip, and he said he didn't believe that UFO occupants were extraterrestrial because they were not doing what extraterrestrials would do. Oh, and and how does he know? Well, that's just the problem. Yeah.
 
@@ -435,7 +435,7 @@ In the meantime, and of course, in all of that time, there is absolutely no sign
 All right. So then, maybe they're closer to actually just monitoring what we're doing.
 
 [00:38:30] Budd Hopkins:  
-Well, they seem to be monitoring it, but they seem to be taking material from us and taking from us with as little disruption as possible. It would seem, as little deliberate disruption. The involuntary disruptions, the side effects of what they're doing, are truly horrendous. I don't think they understand the the terror and the confusion, the self doubt, and the the family disorders and dysfunctions and so on that follow in the wake of what they've been doing over these years, but I don't see that those are intended results.
+Well, they seem to be monitoring it, but they seem to be taking material from us and taking from us with as little disruption as possible. It would seem, as little deliberate disruption. The involuntary disruptions, the side effects of what they're doing, are truly horrendous. I don't think they understand the the terror and the confusion, the self doubt, and the family disorders and dysfunctions and so on that follow in the wake of what they've been doing over these years, but I don't see that those are intended results.
 
 So they are taking from us our genetic material and our DNA, our particular genetic makeup, because it seems, and this is the the basic theme of my book, Intruders.
 
@@ -527,7 +527,7 @@ Now, just to give you a quick example, if your if these experiences have happene
 Right.
 
 [00:48:10] Budd Hopkins:  
-What happens, of course, is a terrible kind of split develops between the child and his or her sense of trust of adults. And if the adults begin to feel maybe something like this really is happening, they begin to feel a tremendous sense of of impotence, of helplessness in in protecting your own families. And much of this can remain unspoken, and it does not help anybody in your day to day existence. Whether you're talking about your first grade teacher or your friends at school, you're afraid to let them know that your these strange things are happening to you. Which you think, Am I crazy? Is this me? Or what? What is this?
+What happens, of course, is a terrible kind of split develops between the child and his or her sense of trust of adults. And if the adults begin to feel maybe something like this really is happening, they begin to feel a tremendous sense of impotence, of helplessness in protecting your own families. And much of this can remain unspoken, and it does not help anybody in your day to day existence. Whether you're talking about your first grade teacher or your friends at school, you're afraid to let them know that your these strange things are happening to you. Which you think, Am I crazy? Is this me? Or what? What is this?
 
 [00:48:47] Art Bell:  
 Sure.
@@ -644,7 +644,7 @@ All right, all right, Mr. Bell. Guess I
 [00:57:35] Budd Hopkins:  
 Would doubt that very seriously. I'm not a scientist, and but I would doubt very seriously if we have anything that remotely approaches the speed of light.
 
-I think that there are undoubtedly aircraft under you know in the planning stages, advanced aircraft of one sort or another, and also there is evidence that has come up actually in in Nevada and so forth that would suggest that perhaps there's been some reverse engineering of crashed UFOs, which would suggest attempts to try to get something to work. But the idea that we've got anything that can go near the speed of light that if somebody had that NASA would be out of business and somebody would be making zillions of dollars at it and so on.
+I think that there are undoubtedly aircraft under you know in the planning stages, advanced aircraft of one sort or another, and also there is evidence that has come up actually in Nevada and so forth that would suggest that perhaps there's been some reverse engineering of crashed UFOs, which would suggest attempts to try to get something to work. But the idea that we've got anything that can go near the speed of light that if somebody had that NASA would be out of business and somebody would be making zillions of dollars at it and so on.
 
 [00:58:21] Art Bell:  
 What about modes of travel, Budd? I've heard a lot of people talk about the bending of time and space and a leap across that bend. Have you heard a lot about that?
@@ -697,7 +697,7 @@ Well,
 Oh,
 
 [01:00:36] Budd Hopkins:  
-The the idea of time traveling, of course, has been brought up many many times as a theory, and I don't see that really changes anything.
+The idea of time traveling, of course, has been brought up many many times as a theory, and I don't see that really changes anything.
 
 [01:00:49] Caller 4:  
 Frankly, I'm really taking a chance on even talking about.
@@ -721,7 +721,7 @@ They're from right here.
 That's why we see ships, as you call them, materialize and dematerialize because they're simply going in and out of time.
 
 [01:01:35] Budd Hopkins:  
-The issues, the descriptions, of course, here of time traveling. I mean, it fits one of the modes of of explanation of the UFO phenomenon that we've had for a long, long time, along with you know ideas of interdimensionality and so forth. So what you're saying is, as a theory, it's been around a long time.
+The issues, the descriptions, of course, here of time traveling. I mean, it fits one of the modes of explanation of the UFO phenomenon that we've had for a long, long time, along with you know ideas of interdimensionality and so forth. So what you're saying is, as a theory, it's been around a long time.
 
 The news would be if you can say officially that this is some kind of government. I mean, that the Lawrence Livermore Laboratories is working on something.
 
@@ -747,13 +747,13 @@ No paradox if there's non-interference.
 All right, good enough. All right, I've got to run, caller.
 
 [01:02:35] Budd Hopkins:  
-Well, there is, of course, an amazing amount of interference. Lives are being interfered with daily. Suicides have resulted in this. In other words, the the interference is extraordinary. So it isn't a question of of let's say deliberate interference in the sense that governments are being changed or altered or something, but lives are being altered on a vast scale. I don't feel it is possible to say there's been no interference.
+Well, there is, of course, an amazing amount of interference. Lives are being interfered with daily. Suicides have resulted in this. In other words, the interference is extraordinary. So it isn't a question of let's say deliberate interference in the sense that governments are being changed or altered or something, but lives are being altered on a vast scale. I don't feel it is possible to say there's been no interference.
 
 [01:03:03] Art Bell:  
 Budd, that was a remarkable call. Would you like that person to contact you privately?
 
 [01:03:08] Budd Hopkins:  
-Well, I would like to hear more. Yes, absolutely. And he could that address could be given. I would like to talk to him about it. As I say, the the theory has been around for a long, long time. The question is whether or not there's some kind of official statement coming from you know from from a research scientist.
+Well, I would like to hear more. Yes, absolutely. And he could that address could be given. I would like to talk to him about it. As I say, the theory has been around for a long, long time. The question is whether or not there's some kind of official statement coming from you know from from a research scientist.
 
 [01:03:28] Art Bell:  
 Absolutely.
@@ -823,7 +823,7 @@ All right. Thank you. We're way short on time. It's almost mythology.
 [01:05:25] Budd Hopkins:  
 Essentially, I just hesitate to ever speculate on ancient astronaut issues. There's so much going on. I've had two two people call me not too long ago in the past month. Two people call me after they had been returned from an abduction that had that had ended within about a minute or two from their phone call to me.
 
-And to worry about the Sumerians at this point in my life seems a long way away. I'll leave that to the the historians.
+And to worry about the Sumerians at this point in my life seems a long way away. I'll leave that to the historians.
 
 [01:05:52] Art Bell:  
 All right, Budd. We're at the bottom of the hour.
@@ -913,7 +913,7 @@ Yes, well, that's a hard question for me to answer because I'm not as familiar w
 All right, let's go away from Al Bielek though, and let me ask you about the Philadelphia Experiment. Did something, in your view, but happen?
 
 [01:09:42] Budd Hopkins:  
-My general sense is that no, It did not happen in the way it was originally reported. Now, of course, Mr. Moore, who wrote the book about the Philadelphia Experiment with with Berlitz, I believe, together, has since felt that the evidence is not really compelling that such an event took place. That was a long time ago, and obviously, every single one of these issues, such as that that amazing event, the disappearance and reconstitution of a ship, and so forth. If something like that were feasible, I think we would have used this in one way or another, militarily or commercially, whatnot.
+My general sense is that no, It did not happen in the way it was originally reported. Now, of course, Mr. Moore, who wrote the book about the Philadelphia Experiment with Berlitz, I believe, together, has since felt that the evidence is not really compelling that such an event took place. That was a long time ago, and obviously, every single one of these issues, such as that that amazing event, the disappearance and reconstitution of a ship, and so forth. If something like that were feasible, I think we would have used this in one way or another, militarily or commercially, whatnot.
 
 One of the problems, of course, with all of these ideas of which verge on conspiracy theory about super duper government all military gear or material that could have military usage, is that people forget we went through war and the Gulf War recently, and of course we had no real special equipment in that war that gave us the ending we would have liked to have had. If we had had some really incredible equipment, I think right now, as I've always said, Saddam Hussein would be sitting in a jail cell right now next to Noriega, and we would still have Bush as president. We would still have the head of the CIA as the head of CIA. The Joint Chiefs of Staff would still be in place, and so on. None of that happened.
 
@@ -1047,7 +1047,7 @@ Uh huh.
 And have you ever had anybody do a study to see how many people with religious last names, you know, are being tracked? And like,
 
 [01:17:54] Budd Hopkins:  
-I, I honestly, Mister Simon, I don't think there's any reason to think that any particular person is being singled out for this because of their religious beliefs, their last name, or anything of that sort. I mean, this is a worldwide phenomenon. We're getting this in areas where there are no Christians to speak of. For instance, these things are occurring in China and the Orient, in the backwaters of Africa and South America and so forth, with with people with very, very definitely non-Christian beliefs. This is not something that is limited to people with with a particular religious background. I think that's a coincidence in your case, sir.
+I, I honestly, Mister Simon, I don't think there's any reason to think that any particular person is being singled out for this because of their religious beliefs, their last name, or anything of that sort. I mean, this is a worldwide phenomenon. We're getting this in areas where there are no Christians to speak of. For instance, these things are occurring in China and the Orient, in the backwaters of Africa and South America and so forth, with people with very, very definitely non-Christian beliefs. This is not something that is limited to people with a particular religious background. I think that's a coincidence in your case, sir.
 
 But it's what you describe, though, certainly seems like something that should be looked into. So again, if you'd like to write, I can put you in touch with somebody perhaps near you.
 
@@ -1143,13 +1143,13 @@ Would you recommend somebody like that, Budd, investigate further, contact someb
 [01:22:21] Budd Hopkins:  
 Well, I certainly would. The mother has worked with a psychologist in the area. Who's very very helpful. Has done a very good job, and since I know Tim, there is there are various people in the area, including another pediatrician and others who who could be helpful.
 
-We do have quite a a group. This is generally in the San Francisco area. We have some very good people out there. So he Tim has got some some support, which is very helpful to him.
+We do have quite a group. This is generally in the San Francisco area. We have some very good people out there. So he Tim has got some some support, which is very helpful to him.
 
 [01:22:53] Art Bell:  
 And but is there any geographic area that is visited more frequently, apparently, or is it just simply completely random?
 
 [01:23:02] Budd Hopkins:  
-It's very very hard to tell because obviously what you hear about is only what the press or or letter writers or whatever are willing to to present. And of course, if if it's a very conservative community where this is frowned upon, you're not going to get people talking about it as openly.
+It's very very hard to tell because obviously what you hear about is only what the press or or letter writers or whatever are willing to present. And of course, if if it's a very conservative community where this is frowned upon, you're not going to get people talking about it as openly.
 
 For instance, in New York City, I have people reporting these experiences who are, let's say, white middle-class people, etc. I have quite a few African-American background people and Hispanics, but very few Orientals. And it isn't that I think this isn't happening to Oriental people, but I think that in such numbers, I think that there's a reticence, perhaps as a societal norm, in that particular group to talk about this sort of thing.
 
@@ -1157,7 +1157,7 @@ For instance, in New York City, I have people reporting these experiences who ar
 Some sort of cultural bias.
 
 [01:23:53] Budd Hopkins:  
-Exactly. So if you go to, for instance, a Bible Belt town in the South, there might be a lot going on, but it might be attributed to to demons, or it might be something that people feel hesitant to talk about. It and so you simply would think, well, we have a big blank in this area; we're not getting any reports, and yet that might not be the case.
+Exactly. So if you go to, for instance, a Bible Belt town in the South, there might be a lot going on, but it might be attributed to demons, or it might be something that people feel hesitant to talk about. It and so you simply would think, well, we have a big blank in this area; we're not getting any reports, and yet that might not be the case.
 
 [01:24:12] Art Bell:  
 No, that's a good point. On the wild card line, you're on the air with Budd Hopkins. Good evening.
@@ -1171,7 +1171,7 @@ All right, or or Budd, the other way around.
 [01:24:39] Budd Hopkins:  
 Well, that's see, that's a very interesting point, and I'm glad you brought that up because this has been the explanation du jour of many groups of skeptics on the subject. That the essential point is, people they believe are being sexually abused and are somehow blanking out that memory and substituting for it a fantasy where they bring in aliens, which is an issue they can handle better than the fact that it was old Uncle Sid or Aunt Martha or whatever whoever who did the abusing. And of course, if that were the case, we would expect to find amongst abductees a very low level of people reporting sexual abuse.
 
-And in fact, from the work that was done by Dr. Kenneth Ring and other people with abductees, we get just as high a percentage of abductees reporting sexual abuse by normal humans in the the bad old way, as we get with people who have not had abductions. So there's no sense that then these people are, as a group, are substituting abduction experiences. What's since they're remembering the child abuse too.
+And in fact, from the work that was done by Dr. Kenneth Ring and other people with abductees, we get just as high a percentage of abductees reporting sexual abuse by normal humans in the bad old way, as we get with people who have not had abductions. So there's no sense that then these people are, as a group, are substituting abduction experiences. What's since they're remembering the child abuse too.
 
 What's more, and I'll give you a very quick and very sad story. I have a number of cases like this. In this case, told me by the mother, her little boy, and this is rather graphic, and I'm sorry about this, but her little boy at the age of I think he was five or four. She was divorced. He was having the husband had visiting rights, and the little boy would stay with him on the weekends, and the mother said, who was a registered nurse, she found her little boy in his bedroom with a screwdriver, which he was trying to insert in his rectum.
 
@@ -1199,7 +1199,7 @@ But I can assure you that just even the questioning from what she remembered con
 Nevertheless, but it isn't really a defense you'd use anyway, is it? It wasn't me. It was the grays.
 
 [01:28:38] Budd Hopkins:  
-No, that it wouldn't hold any water. And I, and I really do feel now. See, there may be some cases. I would not ever say that there aren't any cases where what the gentleman suggested might not have happened, where somebody could have invented some sort of story. Lord knows the the mind is very fertile when it comes to trying to cover up trauma and rationalize.
+No, that it wouldn't hold any water. And I, and I really do feel now. See, there may be some cases. I would not ever say that there aren't any cases where what the gentleman suggested might not have happened, where somebody could have invented some sort of story. Lord knows the mind is very fertile when it comes to trying to cover up trauma and rationalize.
 
 [01:28:58] Art Bell:  
 It is. It reaches out and tries to explain. But we're at the top of the hour, so relax for about five minutes. We'll do one more hour.
@@ -1211,7 +1211,7 @@ Okay.
 Budd Hopkins is my guest. Fascinating night. We'll be back with more in about five.
 
 [01:29:17] Caller 11:  
-A lot of the abduction accounts talk about implants, and it's like in the nose, nasal area. My question is, why don't we see these devices? And it would seem to me that if someone felt they had an implant in their nasal area, that they'd go and get some type of scan, like an MRI or a PET scan. Right. It seemed like it'd be really easy to to detect something like that with the technology that we have today.
+A lot of the abduction accounts talk about implants, and it's like in the nose, nasal area. My question is, why don't we see these devices? And it would seem to me that if someone felt they had an implant in their nasal area, that they'd go and get some type of scan, like an MRI or a PET scan. Right. It seemed like it'd be really easy to detect something like that with the technology that we have today.
 
 [01:29:48] Art Bell:  
 All right. Well, that is a good question.
@@ -1360,7 +1360,7 @@ Now that means that that camera had stopped. Whether this was, but it was shut o
 But here you have an impossibility. There was no way that the film could have stopped and started this way without somebody doing it or some interruption to the power supply. All right. Otherwise, she would have filmed herself getting in bed.
 
 [01:41:41] Art Bell:  
-All right. I've got one other question in in this area, and I'll get to it as soon as we come back. Take a brief break. Budd Hopkins is my guest, and we'll be right back. The hard one to test is right. All right. On the toll free line, you're on the air with Budd Hopkins. Good evening.
+All right. I've got one other question in this area, and I'll get to it as soon as we come back. Take a brief break. Budd Hopkins is my guest, and we'll be right back. The hard one to test is right. All right. On the toll free line, you're on the air with Budd Hopkins. Good evening.
 
 [01:41:54] Caller 14:  
 Hello. I'm pleased to finally get through.
@@ -1526,7 +1526,7 @@ But you send me a letter and with your name, address, and maybe I can give you a
 All right, good. Thanks very much. Please do that, caller. And Budd, there are a lot of plane crashes-not a lot, but a significant number-and of course, car crashes. And I guess I want to ask: Could some of them be the result of some sort of time loss and improper recovery?
 
 [01:50:33] Budd Hopkins:  
-Well, things like that could happen. You know, I obviously the the aftereffects of these experiences are are unfortunate enough just psychologically that I hate to suggest even more possible problems to people, but things have happened.
+Well, things like that could happen. You know, I obviously the aftereffects of these experiences are are unfortunate enough just psychologically that I hate to suggest even more possible problems to people, but things have happened.
 
 I did look into an automobile accident once that seems to actually a couple of that seem to have had causes related to this, where it would it would seem nothing was done deliberately, but in one case it seems the car was stopped and the people were switched off or taken, and then the car was started up before the people were fully conscious and an accident occurred.
 
@@ -1584,7 +1584,7 @@ You did okay. Well, I
 Wrote to Stan Friedman too.
 
 [01:52:26] Budd Hopkins:  
-Yeah, well, I'll have to look into it in in my files. I—would you ever send me a postcard with your name and address and explain it so I can then look up your letter? No. Okay.
+Yeah, well, I'll have to look into it in my files. I—would you ever send me a postcard with your name and address and explain it so I can then look up your letter? No. Okay.
 
 [01:52:36] Art Bell:  
 All right. Do that, caller. Send him.

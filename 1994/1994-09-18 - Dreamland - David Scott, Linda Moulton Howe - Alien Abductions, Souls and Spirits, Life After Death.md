@@ -139,7 +139,7 @@ That's, that's, that's quite an introduction. I'm glad you sent that to me. I wa
 Oh, yes, there's most certainly a life after this existence here on Earth. Most certainly.
 
 [00:18:01] Art Bell:  
-Well, I know that you concur with others that I have interviewed that the life after this one will occur in, in, in spiritual planes. Is that correct?
+Well, I know that you concur with others that I have interviewed that the life after this one will occur in spiritual planes. Is that correct?
 
 [00:18:16] David Scott:  
 Yes, it is correct. See, what happens, Art, is that we come to this Earth to learn as much as we can, pretty much to understand how to live by faith, how to create, how to use our thought, and everything like that. Depending on what we do in this life will determine the quality of life that we have after we leave this life.
@@ -237,7 +237,7 @@ And the book I just mentioned, Wanderer in the Spirit Lands, he describes having
 Fire.
 
 [00:28:26] David Scott:  
-Huh. Not- this isn't the the traditional lake of fire and brimstone. He's referring to- it's a barrier where ones from higher realms can pass through to it, but those on the other side of it can't pass beyond that barrier.
+Huh. Not- this isn't the traditional lake of fire and brimstone. He's referring to- it's a barrier where ones from higher realms can pass through to it, but those on the other side of it can't pass beyond that barrier.
 
 [00:28:40] Art Bell:  
 All right. Where do spirits fit into this? And by that I mean spirits. For example, I've got some photographs, David, of what I believe to be ghosts.
@@ -290,7 +290,7 @@ David, let me ask you about the nature of the soul, since it is apparently the t
 Yes.
 
 [00:31:50] Art Bell:  
-Yes, it is. There were some very early studies that I just can't shake from my mind, David, regarding people who died and were actually measured with regard to weight, and actually were measured to have had their weight change at the at the very moment of of death. Right? And there was no other explanation anybody could give other than you know that it was the soul.
+Yes, it is. There were some very early studies that I just can't shake from my mind, David, regarding people who died and were actually measured with regard to weight, and actually were measured to have had their weight change at the at the very moment of death. Right? And there was no other explanation anybody could give other than you know that it was the soul.
 
 [00:32:20] David Scott:  
 Yes, the spirit. Yeah, people have. It's essential to understand that spirit is matter. It's a refined form of matter, but matter nonetheless.
@@ -997,7 +997,7 @@ Well, I wanted to be heard of Subud because we found Subud in England and brough
 Okay, apparently the
 
 [01:19:47] Caller 8 (Bob):  
-Way of of letting people experience the union with with life force or spirit.
+Way of letting people experience the union with life force or spirit.
 
 [01:19:55] Art Bell:  
 All right. Well, I guess we both don't know what you mean. Sorry, Bob. On the toll-free line, you're on the air with David Scott. Hi.
@@ -1904,7 +1904,7 @@ And then the gender thing-that is so silly, because God is a spirit, and what in
 I quite agree, and so the casual use of the phrase "father" or "mother" or whatever is- what is the difference? Yeah, what difference does it make?
 
 [02:11:18] Caller 27:  
-I'm a creator, or I understand some of the the Orthodox Jews refer to the Master of the Universe. I like that.
+I'm a creator, or I understand some of the Orthodox Jews refer to the Master of the Universe. I like that.
 
 [02:11:28] David Scott:  
 Or the Great I Am.
