@@ -241,7 +241,7 @@ Hit the ocean.
 Yes, sir.
 
 [00:21:01] Patrick Quirk:  
-And they said that if you take a glass of water and put ice cubes in it, and watch the ice melt, as the ice melts, the water level doesn't go up. But that is predicated on the assumption that the ice is already in the water. These ice packs are not in the water yet. All over the world, there are earthquakes, floods, strange diseases, and food shortages.
+And they said that if you take a glass of water and put ice cubes in it, and watch the ice melt, as the ice melts, the water level doesn't go up. But that is predicated on the assumption that the ice is already in the water. These ice packs are not in the water yet. There are, all over the world, there are earthquakes, floods, strange diseases, and food shortages.
 
 [00:21:23] Art Bell:  
 All of that is going on.

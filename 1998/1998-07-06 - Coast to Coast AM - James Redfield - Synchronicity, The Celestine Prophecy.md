@@ -902,7 +902,7 @@ Yeah, I can tell you try to remain very positive. So let me ask you this: Do you
 Well, sure. I mean, I think we all do. You know, it's. I would not suggest that we've turned the corner yet. I think it's still a challenge. I still when I talk about it, I say you know whether we do turn the corner may depend on one or two people that are undecided right now. And so there's a certain urgency I think about this, especially with what we know about the earth activity that's happening.
 
 [01:34:23] Art Bell:  
-Do you have any opinions about how much urgency there
+Do you have any opinions about how much urgency there is?
 
 [01:34:30] James Redfield:  
 You know, I think there's a lot, you know, and it comes from every direction. It's you know, it's not so much about whether we're going to lose Miami and San Francisco and the West Coast right away. I don't know that that's imminent, but we're losing kids out in the inner city every day, you know, and we're losing species all over the globe every day, and the ozone layer just gets thinner and thinner every day. I know, and that you know, there's a there's an urgency to act on that, you know, and I think it's pushing at government, pushing at corporations, and again, only individuals can do that, you know, every, you know. Right now, there's a million people probably out there listening who has this, who has an urge inside them that says, you know, within their field or within something they know about, you know, this little voice is going. Somebody ought to do something about that.
@@ -1765,11 +1765,8 @@ Ah, no. We're not on short wave yet. It's something we've always contemplated, b
 [02:33:42] Caller 18:  
 Because in Germany, they charge you like a lot of money for within the city costs because that's where my husband will be stationed.
 
-[02:33:49] Art Bell:  
-Well, I don't think
-
-[02:33:50] Caller 18:  
-AFN is going to play.
+[02:33:49] Caller 18:  
+Well, I don't think AFN is going to play on that.
 
 [02:33:51] Art Bell:  
 Well, let me give you a little hint, all right? And here it is. Even in Germany, you can get an access number for AOL.

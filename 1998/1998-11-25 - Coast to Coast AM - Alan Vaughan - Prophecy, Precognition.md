@@ -943,7 +943,7 @@ Yes,
 Segments, and you try to predict where the random computer chip will, which letter it will select. And the closer you get to the target, the higher your score in points. And this kind of weighted feedback, I call it, enables the majority of people to discipline and train their abilities. In other words, they learn to recognize that kind of gut feeling that comes when they're right.
 
 [01:15:13] Art Bell:  
-Here we enter a rather interesting area. There's work going on at Princeton and an offshoot of work at Princeton, and I've got a piece of software here. Matter of fact, it's called Shape Tech. Are you familiar with that at all?
+Here we enter a rather interesting area. There's work going on at Princeton and an offshoot of work at Princeton, and I've got a piece of software here. As a matter of fact, it's called Shape Tech. Are you familiar with that at all?
 
 [01:15:28] Alan Vaughan:  
 I've heard of it. I haven't seen it.
@@ -961,7 +961,7 @@ Well,
 Here and this has been true, you know, for the last 50 years of parapsychology. They use targets. You're either right or you're wrong.
 
 [01:15:52] Art Bell:  
-Yes, but here's the $64 million question: Are we predicting, in fact, what the computer will select, or are we affecting what the computer?
+Yes, but here's the $64 million question: Are we predicting, in fact, what the computer will select, or are we affecting what the computer will select?
 
 [01:16:05] Alan Vaughan:  
 I think we do both. In fact, I think by the very fact of predicting, in a sense, you can say that of direct observation with your consciousness, you change it. And so, when we predict things in our lives, for instance, we tend to make it happen. We fulfill our own prophecies, and it goes beyond just our own life. But you know that that very question has intrigued me for many years, and I believe it's a unitary process. And there are a number of other parapsychologists who do as well.

@@ -731,7 +731,7 @@ That's correct.
 How near-term?
 
 [01:05:58] Paul W. Dixon:  
-Well, this would be. Can easily access this on your internet, you can then look at the website for Fermilab, and then there's another website for CERN, capital C E R N, all capitals, and you can see then that they are telling us on these websites that the energies now employed are one trillionth of a second energies after the Big Bang, the explosion at the origin of the universe. So I would say that we're already clearly pushing a kind of limit, and we should stand back and take a look at it before we just proceed unwittingly over the edge, as it were.
+Well, this would be ... Again, if you can easily access this on your internet, you can then look at the website for Fermilab, and then there's another website for CERN, capital C E R N, all capitals, and you can see then that they are telling us on these websites that the energies now employed are one trillionth of a second energies after the Big Bang, the explosion at the origin of the universe. So I would say that we're already clearly pushing a kind of limit, and we should stand back and take a look at it before we just proceed unwittingly over the edge, as it were.
 
 [01:06:44] Art Bell:  
 How likely do you consider it to be that Type Zero civilizations, which I guess we are-that's what Professor Kaku suggests we are-what are the odds as we reach this precipice that you're talking about, that we deal with it wisely versus plunging ahead and creating the end?
@@ -1268,7 +1268,7 @@ They were then criticized in the scientific literature for holding it back by 10
 Okay. Well, when I said debate, I was considering getting somebody from Fermilab in view of the fact that they seem to be pressing ahead, and getting them on there at some point with you.
 
 [01:58:58] Paul W. Dixon:  
-Well, I'd like to debate this with Doctor John Peoples. I have a great deal of respect for him. He's now the director of Fermilab, so he would be my choice. Okay. Very serious man, and I think he understands the dimensional physics that I'm talking about.
+Well, I'd like to debate this with Doctor John Peoples. I have a great deal of respect for him. He's now the director of Fermilab, so he would be my choice. Okay. Very serious man, and I think he understands the kinds of dimensional physics that I'm talking about.
 
 [01:59:18] Art Bell:  
 All right, I will indeed make an attempt to get Dr. John Peoples get hold of him and see if he would be interested in doing exactly that.

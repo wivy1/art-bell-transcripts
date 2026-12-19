@@ -725,7 +725,7 @@ I'm simply saying that he tried it. It's an astonishing, extraordinary book, and
 That's an incredible story.
 
 [01:17:17] Brad Steiger:  
-Yeah, and I mentioned it in my "One with the Light." I have a chapter.
+Yeah, and I mentioned it in my "One with the Light." I have a chapter on it.
 
 [01:17:22] Art Bell:  
 And his experience?
