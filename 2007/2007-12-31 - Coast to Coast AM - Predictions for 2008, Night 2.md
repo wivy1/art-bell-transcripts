@@ -1610,7 +1610,13 @@ I do too, but when the dollar drops off like it has right now, China's got to ca
 All right, it's prediction number 88, and I certainly hope it's wrong. Prediction number 88. Wouldn't it be awful to see the end of the heyday of our great country? But as I said yesterday, if you think about it, if you think about the nations and regions that have ruled the world virtually for periods of time, the Romans, even the English, and how long they managed to do it, and what a very short time we've been at it. In other words, the world has been ours pretty much since the end of World War II. Would be one way of looking at it, and certainly we've been the only superpower as such since the end of the Cold War, and one would think those would mark victory points, points of real serious victory that would allow us to carry on as the world's leader for a very long time. But in fact, it's been a very short time, and things aren't looking so good at the moment, are they? First-time caller line, you're on the air.
 
 [01:26:35] Caller 16 (Dan):  
-Yeah. Hi. Hi. This is Dan in Oxford, Iowa.
+Yeah. Hi.
+
+[01:26:36] Art Bell:  
+Hi.
+
+[01:26:36] Caller 16 (Dan):  
+This is Dan in Oxford, Iowa.
 
 [01:26:39] Art Bell:  
 Yes, Dan.
@@ -1961,7 +1967,13 @@ Right. That still wouldn't tell you that there's life. It might tell you life is
 Yeah, you got a point. You're absolutely right. But I mean, it would be the first shred of evidence, and I think it's going to happen soon.
 
 [01:43:25] Art Bell:  
-Well, you're on to something with SETI. You know, they're really embarking on a big new project here, and they're going to be able to look at what they've not been able to look at previously many, many times greater. So we'll see. Cross fingers, knock on pressed wood. Thank you very much. It's prediction number 96. Thank you, sir. Okay, take care. I don't know that I would make it my prediction. I would make it my wish. If we were doing wishes tonight, I would certainly wish that we would absolutely confirm life elsewhere. Think how big a story it would be. Would it be, which would be a bigger story, folks, if we confirmed life elsewhere outside our solar system, or if we confirmed that there is no life anywhere outside this beautiful blue-green planet that we have, which of those would be the bigger story if confirmed? That you actually have to give it a little thought. West of the Rockies, you're on the air. Hi.
+Well, you're on to something with SETI. You know, they're really embarking on a big new project here, and they're going to be able to look at what they've not been able to look at previously many, many times greater. So we'll see. Cross fingers, knock on pressed wood. Thank you very much. It's prediction number 96.
+
+[01:43:46] Caller 41 (Jerry):  
+Thank you, sir.
+
+[01:43:46] Art Bell:  
+Okay, take care. I don't know that I would make it my prediction. I would make it my wish. If we were doing wishes tonight, I would certainly wish that we would absolutely confirm life elsewhere. Think how big a story it would be. Would it be, which would be a bigger story, folks, if we confirmed life elsewhere outside our solar system, or if we confirmed that there is no life anywhere outside this beautiful blue-green planet that we have, which of those would be the bigger story if confirmed? That you actually have to give it a little thought. West of the Rockies, you're on the air. Hi.
 
 [01:44:35] Caller 42:  
 Oh my goodness, Art! It's good to talk to you again.
@@ -3007,7 +3019,13 @@ Very interesting. So a U.S. possession decides that's it, declares independence,
 I don't know what we would do about it, but it like I said, it seemed to be in the Pacific.
 
 [02:30:42] Art Bell:  
-Okay, good enough. I appreciate it. Number 114 is hereby recorded. Thank you. Take care and have a good year ahead. Happy New Year, everybody! Wildcard line, you're on the air.
+Okay, good enough. I appreciate it. Number 114 is hereby recorded.
+
+[02:30:48] Caller 64 (Mark):  
+Thank you.
+
+[02:30:49] Art Bell:  
+Take care and have a good year ahead. Happy New Year, everybody! Wildcard line, you're on the air.
 
 [02:30:54] Caller 65 (Stephen):  
 Good morning, Art.

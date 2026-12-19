@@ -970,7 +970,13 @@ Seventy-six.
 Been a year. My memory doesn't go back that far.
 
 [00:57:48] Art Bell:  
-Let's see. All right, I'm looking. And I don't. I remember it though. Yeah. Okay. So for this year,
+Let's see. All right, I'm looking. And I don't. I remember it though.
+
+[00:57:56] Caller 18 (Jim):  
+Yeah.
+
+[00:57:57] Art Bell:  
+Okay. So for this year,
 
 [00:58:00] Caller 18 (Jim):  
 For this year, I'm predicting that either Dr. Michio Kaku or one of his ilk is going to come on the Coast to Coast show as a guest and explain scientifically why the Aztec calendar ends in the year 2012 and dispel any myths about it being Armageddon.
@@ -1602,7 +1608,13 @@ The yes, I recall. Okay, what about it?
 Yeah, well, he offered for you to go see it. I was wondering if you ever got to go see it.
 
 [01:34:08] Art Bell:  
-I never did. No, I never did.
+I never did.
+
+[01:34:09] Caller 31 (Kurt):  
+No.
+
+[01:34:10] Art Bell:  
+I never did.
 
 [01:34:11] Caller 31 (Kurt):  
 Wow, that was a really interesting show.

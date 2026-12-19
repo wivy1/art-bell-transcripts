@@ -421,7 +421,13 @@ Second night, the cook he came out next morning. He was mad because everything, 
 Usually, archaeologists or anybody else are prohibited from digging in areas of that kind, aren't they?
 
 [00:35:30] Caller 8 (Bill):  
-It depends on what they're going to do. If they're going to put a freeway through, or if they're digging like a pipeline, you know, they got to remove the remains, or they try to reroute it. Right. That kind of thing. Well, where we were at, it was going right through the center of the valley, and they couldn't reroute the area. Got it for fiber optics.
+It depends on what they're going to do. If they're going to put a freeway through, or if they're digging like a pipeline, you know, they got to remove the remains, or they try to reroute it.
+
+[00:35:39] Art Bell:  
+Right.
+
+[00:35:40] Caller 8 (Bill):  
+That kind of thing. Well, where we were at, it was going right through the center of the valley, and they couldn't reroute the area. Got it for fiber optics.
 
 [00:35:50] Art Bell:  
 Okay, so how did it resolve?
@@ -538,7 +544,13 @@ Okay.
 Okay. My mother and dad bought me a doll. The last one they ever bought me was the size of a three-year-old child. One night, many years later, I had the doll sitting, standing up in the corner of the bedroom. I was reading a book, and all of a sudden, out of my peripheral vision, I saw something move. Yes. And it startled me, of course, and I looked up and I looked toward the doll, and the doll raised its arm and put it down.
 
 [00:44:18] Art Bell:  
-Oh, brother! Now, now, in this modern day, let me just stop you for a moment. I've seen the ads for them today. They sell dolls that are, you know, like a three year old size, a two or three year old size, and infant size. Right. And they do move, and they do say things. They even memorize the name you give them.
+Oh, brother! Now, now, in this modern day, let me just stop you for a moment. I've seen the ads for them today. They sell dolls that are, you know, like a three year old size, a two or three year old size, and infant size.
+
+[00:44:31] Caller 10 (Judy):  
+Right.
+
+[00:44:31] Art Bell:  
+And they do move, and they do say things. They even memorize the name you give them.
 
 [00:44:37] Caller 10 (Judy):  
 Right, but this is a this was I'm 58 years old.

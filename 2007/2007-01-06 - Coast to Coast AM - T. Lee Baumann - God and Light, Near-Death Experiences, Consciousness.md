@@ -556,7 +556,13 @@ Exactly, and that's where the confusion comes in.
 And yeah, it is confusing because it takes so long for light to get from point A to point B, we can measure that, right? But
 
 [00:57:49] T. Lee Baumann:  
-But see, the trick is that it's only you're talking about human measurement of light. Yes. You have to realize that we are confined to four dimensions, and we we live with time. We cannot escape time, and for us to try to talk about an entity like a photon or even any of the electromagnetic spectrum, these frequencies, these waves, don't they are not restricted by time, and and that's where the difficulty comes in because we cannot imagine something existing without time, and that's what happened with the double slit experiment. If you realize that these light waves were traveling around the experiment, with without regard to time, suddenly that makes sense. But
+But see, the trick is that it's only you're talking about human measurement of light.
+
+[00:57:56] Art Bell:  
+Yes.
+
+[00:57:56] T. Lee Baumann:  
+You have to realize that we are confined to four dimensions, and we we live with time. We cannot escape time, and for us to try to talk about an entity like a photon or even any of the electromagnetic spectrum, these frequencies, these waves, don't they are not restricted by time, and and that's where the difficulty comes in because we cannot imagine something existing without time, and that's what happened with the double slit experiment. If you realize that these light waves were traveling around the experiment, with without regard to time, suddenly that makes sense. But
 
 [00:58:42] Art Bell:  
 Is that you're telling me that's what the experiment proved that it traveled in this experiment without regard to time?
@@ -1218,7 +1224,13 @@ It's an interesting point. All right, Doctor, hold it right there. Doctor Lee Ba
 Doctor, you seem to associate light with the creator. Adam in Andover, Minnesota, sends the following by computer. It's been shown that light travels through the path of least time, not least resistance. What if light were to bend around black holes because it would be much faster than traveling through one?
 
 [02:18:40] T. Lee Baumann:  
-Very interesting question. The concept of least time, I remember hearing about in a Richard Feynman lecture, so I know that is certainly a valid and proven concept for the travel of light through space. So I have have no problem with that at all. I'm not sure I totally understand the relationship between it traveling around it as opposed to traveling through it, because the it would be my understanding that the light that is actually impacting directly with the black hole would would be absorbed by the black hole, and the only light that is being bent around it are those light waves that are traveling out beyond the perimeter and then are bent toward in that direction again, so that we were even able to visualize it. So I'm not sure if I've answered that question. Okay, but that's my understanding.
+Very interesting question. The concept of least time, I remember hearing about in a Richard Feynman lecture, so I know that is certainly a valid and proven concept for the travel of light through space. So I have have no problem with that at all. I'm not sure I totally understand the relationship between it traveling around it as opposed to traveling through it, because the it would be my understanding that the light that is actually impacting directly with the black hole would would be absorbed by the black hole, and the only light that is being bent around it are those light waves that are traveling out beyond the perimeter and then are bent toward in that direction again, so that we were even able to visualize it. So I'm not sure if I've answered that question.
+
+[02:19:41] Art Bell:  
+Okay.
+
+[02:19:42] T. Lee Baumann:  
+But that's my understanding.
 
 [02:19:43] Art Bell:  
 All right. West of the Rockies, autumn in New Mexico. You're on with Doctor Baumann.

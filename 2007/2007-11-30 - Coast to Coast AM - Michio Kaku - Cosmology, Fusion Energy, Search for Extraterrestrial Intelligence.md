@@ -224,7 +224,13 @@ Thank you.
 Proceed. You're on the air.
 
 [00:32:51] Caller 5 (Wade):  
-Oh, sorry. All right. I'm sorry. This is a fantastic show. Michio Kaku is is
+Oh, sorry.
+
+[00:32:53] Art Bell:  
+All right.
+
+[00:32:54] Caller 5 (Wade):  
+I'm sorry. This is a fantastic show. Michio Kaku is is
 
 [00:33:00] Art Bell:  
 The best?

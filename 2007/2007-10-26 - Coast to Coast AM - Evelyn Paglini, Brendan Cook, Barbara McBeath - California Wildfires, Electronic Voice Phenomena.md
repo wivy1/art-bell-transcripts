@@ -1948,7 +1948,13 @@ It sounds like some somebody struggling in water.
 Yeah, I'm sure when you two found that, you must have totally freaked.
 
 [01:52:20] Brendan Cook:  
-Oh God, when I, you know, and here's the thing: the way I found this was, as I said, we weren't in the building at the time, and when I listened to all these, I listen on the laptop using Adobe Audition. So obviously, I can see kind of the wave graph of everything. Sure. And I got to the spot where I knew we were gone. I knew nobody was in there, but yet I'm seeing a graph that shows people talking. So I went right through it or right to it, and the first thing I heard was the water. And at that point, I was like, "This is something is just weird here." So I backed up about 40 seconds and heard this.
+Oh God, when I, you know, and here's the thing: the way I found this was, as I said, we weren't in the building at the time, and when I listened to all these, I listen on the laptop using Adobe Audition. So obviously, I can see kind of the wave graph of everything.
+
+[01:52:38] Art Bell:  
+Sure.
+
+[01:52:38] Brendan Cook:  
+And I got to the spot where I knew we were gone. I knew nobody was in there, but yet I'm seeing a graph that shows people talking. So I went right through it or right to it, and the first thing I heard was the water. And at that point, I was like, "This is something is just weird here." So I backed up about 40 seconds and heard this.
 
 [01:52:59] Art Bell:  
 Well, I'm telling you again, especially using Adobe Audition. If you take the low end rumble out of that, you're going to end up with something quite clear. I think.
@@ -2427,7 +2433,13 @@ It's rare. I mean,
 I think out of all the recordings we've got, I can think offhand about three.
 
 [02:16:45] Art Bell:  
-About three. Well, I guess it would be unusual, but I guess I'm glad to hear that they are over there. All right, you two, stand by. We're going to come back and do one segment of nothing but questions from the audience. So, if something here has piqued your interest or you thought you heard something a little different, indeed. So this is Art Bell in tonight for George, who's taking a well-earned day off. Brendan Cook, Barbara McBeath, the GIS are my guests. What you heard for the last several hours were the voices, I believe. Well, for the most part, anyway, save the last several from the other side. And in a moment, if you have a question for these two, we're up for it. Stay right where you are. Ghost to Ghost is coming up very quickly. I want to remind everybody: this year we're going to do unscreened ghost stories. That's right, unscreened. In addition to that, if you wish to send in a ghost story, I will read some good ones on the air. Just simply email me `artbell@mindspring.com` or `artbell@aol.com`. And if you two are ready, we're going to go to more questions. Okay. Here we go, Corey in Stockton, California. Your turn with the GIS.
+About three. Well, I guess it would be unusual, but I guess I'm glad to hear that they are over there. All right, you two, stand by. We're going to come back and do one segment of nothing but questions from the audience. So, if something here has piqued your interest or you thought you heard something a little different, indeed. So this is Art Bell in tonight for George, who's taking a well-earned day off. Brendan Cook, Barbara McBeath, the GIS are my guests. What you heard for the last several hours were the voices, I believe. Well, for the most part, anyway, save the last several from the other side. And in a moment, if you have a question for these two, we're up for it. Stay right where you are. Ghost to Ghost is coming up very quickly. I want to remind everybody: this year we're going to do unscreened ghost stories. That's right, unscreened. In addition to that, if you wish to send in a ghost story, I will read some good ones on the air. Just simply email me `artbell@mindspring.com` or `artbell@aol.com`. And if you two are ready, we're going to go to more questions.
+
+[02:17:59] Barbara McBeath:  
+Okay.
+
+[02:18:00] Art Bell:  
+Here we go, Corey in Stockton, California. Your turn with the GIS.
 
 [02:18:04] Caller 11 (Corey):  
 Hey Art. Yeah, I just first of all wanted to say that I was driving home from work and I started listening to your program and hearing the tortured screams in the prison. I have not had the heebie-jeebies in like that in the last couple of years since I saw a definite figure at a place where I worked.
@@ -2619,7 +2631,13 @@ Yeah, they're pulling me into the 21st century, whether I like it or not.
 Ryan in Salt Lake City, Utah, up near the GIS, you're on the air.
 
 [02:25:46] Caller 15 (Ryan):  
-Hi, Art. Hi. Hey, how you doing? I just had a question for Brendan and Barbara. I was wondering, in your guys' research, if you had ever run across recordings where, you know, the spirit or entity you were talking to seemed like they were, you know, overtly talkative, like they really wanted to, you know, communicate a lot. You know, besides just you know, kind of saying little bits and pieces here and there.
+Hi, Art.
+
+[02:25:46] Art Bell:  
+Hi.
+
+[02:25:47] Caller 15 (Ryan):  
+Hey, how you doing? I just had a question for Brendan and Barbara. I was wondering, in your guys' research, if you had ever run across recordings where, you know, the spirit or entity you were talking to seemed like they were, you know, overtly talkative, like they really wanted to, you know, communicate a lot. You know, besides just you know, kind of saying little bits and pieces here and there.
 
 [02:26:20] Barbara McBeath:  
 As far as the EVP goes, we have not, but we have been at locations along with getting EVP. There's been a lot of ghost activity that has been experienced that that we have experienced at the same time.
