@@ -131,7 +131,7 @@ And I watched that thing, and sure enough, it was moving. It reached. It moved t
 Sure.
 
 [00:17:11] John Shepherd:  
-Well, here's what makes it even stranger for me, and again, helped to tell some more, was I knew this lady who babysatted for a neighbor right next to me, and I used to talk with her about just all kinds of stuff, just anything, you know, stuff that kids talk about or younger people.
+Well, here's what makes it even stranger for me, and again, I'll tell you some more, was I knew this lady who babysatted for a neighbor right next to me, and I used to talk with her about just all kinds of stuff, just anything, you know, stuff that kids talk about or younger people.
 
 [00:17:29] Art Bell:  
 Sure.
@@ -1019,7 +1019,7 @@ Hello.
 Hi. Is this Art Bell?
 
 [01:39:47] Art Bell:  
-Yes. Turn your radio off, please. Okay. Why do I have this problem? Now he turned it up. Thank you.
+Yes. Turn your radio off, please. Okay. Why do I have this problem? Now he turned it off. Thank you.
 
 [01:39:58] Caller 7:  
 Art Bell?
