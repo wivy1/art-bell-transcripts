@@ -181,7 +181,7 @@ I hear it in your voice, man. I think sometime during the year-I don't know how 
 Well, I will write down any prediction that you want, but I'm telling you right now, I am extremely happy doing what I'm doing, and try and imagine yourself if you had the opportunity to have five days off and work two days? Would you do that?
 
 [00:13:32] Caller 3 (Dave):  
-Yeah, I would. But you know, I being it's a job that you like so much, and I think it's engrave your knowledge every day. It's something you like so much. You know a lot about it.
+Yeah, I would. But you know, I being it's a job that you like so much, and I think it's, it's engraved your knowledge every day. It's something you like so much. You know a lot about it.
 
 [00:13:48] Art Bell:  
 I don't like it, sir. It's my life.
@@ -685,7 +685,7 @@ Even if it's the dinkiest bar on Bourbon Street, you'll find everyone heading to
 That's a city I've got to make, and I have been to most, but not that one. Anyway, so what's up? You want to make a prediction?
 
 [00:33:45] Caller 8 (James):  
-Yes, sir, and I-I was going to do what you suggested with a blanking my mind, and I think I just had a couple of things sent to me where I didn't even have to do that.
+Yes, sir, and I-I was going to do what you suggested with a blank in my mind, and I think I just had a couple of things sent to me where I didn't even have to do that.
 
 [00:33:56] Art Bell:  
 That will do. That's fine.
@@ -727,7 +727,7 @@ Yes, sir.
 All right. All right. So your prediction then?
 
 [00:35:38] Caller 8 (James):  
-Yes, something will happen. It will not be something so great that the mainstream, the daytime news, gets a hold of it. But it will be something that will point a finger or direction towards Coast to Coast, to where Coast to Coast will be mentioned more in the mainstream. It will. It's something I never heard of until I started listening to you, and that first time on MSNBC is the first time I actually even heard it talked about in a passive way. And I do believe that something will happen to where something maybe that happens on your program, something that somebody mentions,
+Yes, something will happen. It will not be something so great that the mainstream, the daytime news, gets a hold of it. But it will be something that will point a finger or a direction towards the Coast to Coast, to where Coast to Coast will be mentioned more in the mainstream. It will. It's something I never heard of until I started listening to you, and that first time on MSNBC is the first time I actually even heard it talked about in a passive way. And I do believe that something will happen to where something maybe that happens on your program, something that somebody mentions,
 
 [00:36:15] Art Bell:  
 Got it.
@@ -997,7 +997,7 @@ Happy New Year. This is Francis from Brooklyn calling.
 Brooklyn.
 
 [00:50:55] Caller 13 (Francis):  
-Yes, and it's beautiful weather. I'm only sorry we didn't have this weather in October, November. But my prediction for the year involves the economy, and it involves a change with regard to our international balance of payments and our currency. I believe we're going to see a dual currency system adopted after June 1 in the United States.
+Yes, and it's beautiful weather. I'm only sorry we didn't have this weather in October or November. But my prediction for the year involves the economy, and it involves a change with regard to our international balance of payments and our currency. I believe we're going to see a dual currency system adopted after June 1 in the United States.
 
 [00:51:18] Art Bell:  
 Really?
@@ -2329,7 +2329,7 @@ Something like you know, like a lot of people have died, like in the Chicago are
 Yep.
 
 [01:54:59] Caller 32 (Will):  
-I think because a lot of the fires and stuff, you know, is really exposed a lot of areas, and maybe you know, it's letting a lot of the pollution that we've already having here is going to expand a lot more.
+I think because a lot of the fires and stuff, you know, is really exposed a lot of areas, and maybe you know, it's letting a lot of the pollution that we've already have in here is going to expand a lot more.
 
 [01:55:10] Art Bell:  
 Well, the fires were inevitably followed by the deadly mudslides we just had. That was could be called back when we saw the fires happening, and was called by a lot of reporters. They said, "Oh boy, the mudslides!" And boy, were they right? Of course. Yeah. But you think that the whole west coast is going to get slammed with really high, deadly high temperatures.
@@ -2377,7 +2377,7 @@ Yes, I'm quite fine.
 Okay.
 
 [01:56:45] Caller 33:  
-Really glad to get through and talk to you.
+I'm really glad to get through and talk to you.
 
 [01:56:46] Art Bell:  
 Well, glad to have you. Even if you are on a cell phone, right?
@@ -3052,7 +3052,7 @@ And believe me, did we ever rock here? Oh my! It was a very bad quake.
 Well, yeah, that's my prediction, and I really do see it happening. I think it's almost time for the San Andreas to go. And it's going to be a big ride.
 
 [02:28:20] Art Bell:  
-Yeah. I okay. Thank you very much. Thanks, all. All the way from Mexico, and it's hard to keep the cell service down there, but he kept it from Tijuana. This is quite a set of predictions we're getting this night. First time caller line, you're on the air. Hi.
+Yeah. I okay. Thank you very much. Thanks a lot. All the way from Mexico, and it's hard to keep the cell service down there, but he kept it from Tijuana. This is quite a set of predictions we're getting this night. First time caller line, you're on the air. Hi.
 
 [02:28:38] Caller 43 (Chris):  
 Hello, Art.
@@ -3097,10 +3097,10 @@ I know it. That's why it says it's a strange idea, but I don't understand if you
 How did this come to you anyway?
 
 [02:30:09] Caller 43 (Chris):  
-I don't know. Just came to me.
+I don't know. It just came to me.
 
 [02:30:11] Art Bell:  
-Well, I'll tell you why. That's a big one.
+Well, I'll tell you what. That's a big one.
 
 [02:30:13] Caller 43 (Chris):  
 When I found that tungsten is actually heavier than gold and very cheap, it just seems like it'd be pretty possible.

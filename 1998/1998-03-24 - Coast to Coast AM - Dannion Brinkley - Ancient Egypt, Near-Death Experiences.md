@@ -431,7 +431,19 @@ Hey Art, could I get a couple out that before we start taking questions?
 Let them fly.
 
 [00:39:59] Dannion Brinkley:  
-Okay, number one, there's still 36 of you out there who didn't get your books. You know that still worries me, Art. I out of those thousands and thousands and thousands and thousands of books, there's still 36 people out there that didn't get their books. So if you didn't, please write me at you know you have post office box 1919, Aiken, South Carolina. I think you put that up for me before. I did. And if someone is interested in Compassion in Action, which is the foundation that a group of us started
+Okay, number one, there's still 36 of you out there who didn't get your books. You know that still worries me, Art. I out of those thousands and thousands and thousands and thousands of books, there's still 36 people out there that didn't get their books. So if you didn't, please write me at you know you have post office box 1919, Aiken, South Carolina. I think you put that up for me before.
+
+[00:40:23] Art Bell:  
+I did.
+
+[00:40:24] Dannion Brinkley:  
+And if someone is interested in Compassion in Action, which is the foundation that a group of us started
+
+[00:41:07] Art Bell:  
+All right. To the phones we go. East of the Rockies, you're on the air with Dannion Brinkley. Good morning.
+
+[00:41:13] Caller 1 (Dave):  
+Good morning, Art.
 
 [00:41:14] Art Bell:  
 Where are you, sir?

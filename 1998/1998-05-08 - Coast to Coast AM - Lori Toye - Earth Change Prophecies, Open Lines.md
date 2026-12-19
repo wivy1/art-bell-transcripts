@@ -239,7 +239,7 @@ Yes.
 It could be a lot of things, and I guess I'm sorry to take the negative side of things, but you know I wrote a book called The Quickening, which really parallels or talks about what I believe to be coming, and I think it is as clear as clear can be economically, politically, socially, environmentally, oh boy, you name it. In every single category, we're moving rapidly towards something. I am not a prophet, and so I have never said what that something is because, frankly, I don't know.
 
 [00:19:43] Lori Toye:  
-Well, and many other people too are voicing this, Art. I know you know just around town here in little Payson, many people talk about you know that they do sense that something's going on.
+Well, and many other people too are voicing this, Art. I know you know just around town here in little old Payson, many people talk about you know that they do sense that something's going on.
 
 [00:19:56] Art Bell:  
 Yes.
@@ -296,7 +296,7 @@ That's a story of how I got your map, actually, way back when.
 Yeah, you know, I think it was 1994 in April when I did your show the first time.
 
 [00:29:01] Art Bell:  
-Right, right. As a matter of fact, I, after considering and looking very carefully and comparing, I said, "Well, there's got to be something to this." I'm afraid, and then I picked up the phone and began to try to get hold of you, and that was first tentative program we did. I think you were scared to death to do it.
+Right, right. As a matter of fact, I, after considering and looking very carefully and comparing, I said, "Well, there's got to be something to this." I'm afraid, and then I picked up the phone and began to try to get hold of you, and that was the first tentative program we did. I think you were scared to death to do it.
 
 [00:29:22] Lori Toye:  
 Yeah, it was that was my first introduction to radio interviews.
@@ -323,7 +323,7 @@ That far east. That far east. The biggest change in the center part of the Unite
 Body of water.
 
 [00:30:57] Lori Toye:  
-Yes, the East Coast is very broken up, and New York is underwater. Washington D.C. is underwater, and the tip of Florida is also underwater. So some pretty significant changes.
+Yes, the East Coast is very broken up, and New York is underwater. Washington D.C. is underwater, and the tip of Florida is also underwater. So there's some pretty significant changes.
 
 [00:31:14] Art Bell:  
 What about Miami? Say, how much of the tip of Florida?
@@ -383,7 +383,7 @@ Safe geophysically or safe spiritually? There, it's kind of a question there bec
 Protected.
 
 [00:36:49] Lori Toye:  
-Yes, protected, safe areas. And as I understand it, they call these Golden City vortices. And what they are, as I understand it, in the same way that we have an energy system that exists on our human physical body, Mother Earth has an energy system. And these vortex areas are part of the energy system of Mother Earth. And during the times it changes, these five areas will be somewhat safe during the most catastrophic changes.
+Yes, protected, safe areas. And as I understand it, they call these Golden City vortices. And what they are, as I understand it, in the same way that we have an energy system that exists on our human physical body, Mother Earth has an energy system. And these vortex areas are part of the energy system of Mother Earth. And during the times of changes, these five areas will be somewhat safe during the most catastrophic changes.
 
 [00:37:28] Art Bell:  
 What rough areas are they?
@@ -407,7 +407,13 @@ Well, so far, so good. Very interesting. I try to, you know, catalog as many dif
 Now, my area, Southern Nevada. In fact, generally Nevada altogether, according to about every prophet I have ever talked to, is completely dead meat. I mean, we are absolutely white, and I believe that many think there will be a strike from a meteor or a large astronomical body of some sort that will strike in Southern Nevada. Is that so?
 
 [00:39:33] Lori Toye:  
-Yes, that was part of the prophecies of the I Am America map. It's interesting because it is an asteroid meteor that does hit the planet that sort of escalates the worst part of these changes, and I think as we talked before in our last interview, you're at ground zero. So it is prophesied that that it would impact someplace in the Nevada desert.
+Yes, that was part of the prophecies of the I Am America map. It's interesting because it is an asteroid meteor that does hit the planet that sort of escalates the worst part of these changes, and I think as we talked before in our last interview, you're at ground zero.
+
+[00:39:55] Art Bell:  
+I am at ground zero.
+
+[00:39:56] Lori Toye:  
+So it is prophesied that that it would impact someplace in the Nevada desert.
 
 [00:40:01] Art Bell:  
 Mm-hmm. Probably Pahrump.
@@ -509,7 +515,7 @@ Well, we have a new release, which is the six-map scenario. It shows the progres
 Yes.
 
 [00:45:43] Lori Toye:  
-And we an 800 service for that.
+And we have an 800 service for that.
 
 [00:45:46] Art Bell:  
 All right, I'll tell you what, Lori. Hold that until we get back from the bottom of the hour, and I thank you very much. And I will simply instruct everybody to go and get a pencil and a paper. And we are going to open up the lines for Lori as well when we get back. But right now, go get a pencil and a paper. This is a map. I assure you, you're going to want to see. And when you see it will impress you as it did me, and cause me to follow up and find Lori Toye. I sought her out and got her on the air. So listen and listen carefully. I'm Art Bell, and this is Coast to Coast AM, which one day soon may be out at sea. We'll be right back.
@@ -590,7 +596,7 @@ Well, then this person is full of it. So in other words, you don't need to buy t
 No, no. People buy the map because they like to have one. They want to have one in their own possession.
 
 [00:54:27] Art Bell:  
-You're darn right. It's one of the most beautiful things I've ever seen, and that's. I mean, it's just magnetic when you see it. That's that part is absolutely true, and that's what caused me to seek you out in the first place. But I'm really glad that you answered that question. I wasn't sure how you were going to do it.
+You're darn right. It's one of the most beautiful things I've ever seen, and that's it. I mean, it's just magnetic when you see it. That's that part is absolutely true, and that's what caused me to seek you out in the first place. But I'm really glad that you answered that question. I wasn't sure how you were going to do it.
 
 [00:54:43] Lori Toye:  
 Well, we always we see ourselves as a service organization, and so we really try to keep as much information out there for people as possible. In fact, I've never raised the price on the I'm America map. It's always stayed the same price as when it came out in 1989.
@@ -677,7 +683,7 @@ Okay.
 East of the Rockies, you're on the air with Lori Toye. Good morning.
 
 [01:04:16] Caller 1:  
-Morning, sir.
+Morning, Art.
 
 [01:04:17] Art Bell:  
 Well, where you're going to have to speak up good and loud into your phone, sir. Where are you?
@@ -866,7 +872,7 @@ Oh, I agree with that a hundred percent. But I'm saying is that if people really
 And another thing I'd like to add is that I feel that the spiritual teachings and the prophecies are very important in how to teach us how to cope and to deal with the changes. And that's why when we're in the times of changes, they're very important.
 
 [01:23:20] Caller 3:  
-Yeah, I had a vision with a master teacher, and I have five angels that guide me constantly because I'm teaching in a junior college. I have workshops and speak and write internationally, and that's the kind of information I'm trying to disseminate: is that spiritual principles are absolutely necessary for the millennium that's coming. That we need to live and deal with the times to come. Yeah, and that the reason things are getting so chaotic at this point is we're coming to a crisis where people are going to have to say, "You have to choose. You can't sit on the fence if you're going to be wanting to improve the situation. You have to say, ' Yes, I choose to there are higher forces, or choose to accept it and go with it, and have trust and hope, and know that it's going to work out for the best. So it has.
+Yeah, I had a vision with a master teacher, and I have five angels that guide me constantly because I'm teaching in a junior college. I have workshops and speak and write internationally, and that's the kind of information I'm trying to disseminate: is that spiritual principles are absolutely necessary for the millennium that's coming. That we need to live and deal with the times to come. Yeah, and that the reason things are getting so chaotic at this point is we're coming to a crisis where people are going to have to say, "You have to choose. You can't sit on the fence if you're going to be wanting to improve the situation. You have to say, ' Yes, I choose to deny that there are higher forces, or choose to accept it and go with it, and have trust and hope, and know that it's going to work out for the best. So it has.
 
 [01:24:11] Lori Toye:  
 I can't agree with you more. All right.
@@ -938,7 +944,7 @@ Don't want to believe it. I mean, who wants to believe that two thirds of the wo
 Well.
 
 [01:27:06] Caller 4:  
-And I believe her, Kelly. I know you believe in God. I don't. I don't. I know you don't have a particular religion. I'm Catholic, and Mary has been prophesying this for the last two or three years. It's in all her prophecies, all her apparitions. I. She's been saying, "Get ready. You have no idea what's coming."
+And I believe her totally. I know you believe in God. I don't. I don't. I know you don't have a particular religion. I'm Catholic, and Mary has been prophesying this for the last two or three years. It's in all her prophecies, all her apparitions. I. She's been saying, "Get ready. You have no idea what's coming."
 
 [01:27:28] Art Bell:  
 Well, you know, of course, of the existence of the third secret of
@@ -1196,10 +1202,10 @@ Well, anyway, my question is, I seen a documentary on TV. It was on the Learning
 Boy, I haven't heard anything about that, but I do know in the prophecies that they said that we would see an activation of the Ring of Fire. But I didn't ever know the Ring of Fire went to Georgia.
 
 [01:46:42] Caller 6 (Alfred):  
-Well, this isn't in Georgia. This is in the Arctic.
+Well, this isn't in Georgia. This is in the Antarctic.
 
 [01:46:44] Lori Toye:  
-Oh, in the Arctic.
+Oh, in the Antarctic?
 
 [01:46:46] Caller 6 (Alfred):  
 Yes.
@@ -1319,7 +1325,7 @@ Yes.
 Do you remember much about the first visitation or dream per se? As when you were you know, when you were visited, what happened? I mean, did do you remember much about it? Like as far as what besides what they were wearing, how bright it was, what it looked like.
 
 [01:50:51] Lori Toye:  
-One thing that I do remember was a sense of sort of floating, and doing this thing almost as if I was above it. That was one thing that I do remember as an impression of it, and I also remember them showing me quite a few details. Because of the time I was living in Idaho, they showed me first the details along what is the Columbia River. I'm sure you're not familiar with that, but people living that area are. And then it sort of zoomed, zoomed out, and then showed me the overall map.
+One thing that I do remember was a sense of sort of floating, and viewing this thing almost as if I was above it. That was one thing that I do remember as an impression of it, and I also remember them showing me quite a few details. Because of the time I was living in Idaho, they showed me first the details along what is the Columbia River. I'm sure you're not familiar with that, but people living that area are. And then it sort of zoomed, zoomed out, and then showed me the overall map.
 
 [01:51:28] Caller 8 (James):  
 I'm sorry, Lori. I meant the actual personages.
@@ -1409,7 +1415,7 @@ All right, Lori. Hold on. We'll be right back. This is Coast to Coast AM. Coast 
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:57:23] Art Bell:  
-You are listening to prophecy this morning. If prophecy angers you or unduly disturbs you, you're going to want to tune out. This program, from time to time, does deal with prophecy, and I am convinced not by any singular prophet, but rather by an unmistakable, undeniable for anybody who will look, similarity between what the prophets say and what I believe to be coming, that it is so. You may not be so convinced. In fact, you may be angered by it. If so, then you're better off not listening. And in some ways, it won't make any difference anyway.            At last, the truth, the whole truth, and nothing but the truth about UFOs. Available now on a high-powered video documentary titled UFOs: 50 Years of Denial. This prize-winning work untangles the history of government contradictions and denials. You'll hear from Apollo 14 astronaut Ed Mitchell and the Pentagon's foreign technology chief, plus testimony from those who concede they were hired to purposely mislead the public. I think I've met some of those people. UFOs: 50 Years of Denial was declared the best UFO documentary of 1997. Ed Mitchell calls it most compelling. I call that an understatement. It's an absolute must-see, and you can get it for only $19.95 plus $4.95 shipping and handling. Just call Quick Fox Productions at 1-888-434-4UFO. That's toll free 1-888-434-4836. Order your copy of UFOs: Fifty Years of Denial right now. Call 1-888-434-4UFO. Look for them, by the way, on my website under Radio Sponsors. If you're not pleased, you get your money back. But believe me, you're gonna love it. Well, all right. From Bruce, an obvious question. Bruce is in Columbus, Ohio, and he asks Lori, why do you think you were chosen to receive these visions out of millions of people in the world, billions, actually, you?
+You are listening to prophecy this morning. If prophecy angers you or unduly disturbs you, you're going to want to tune out. This program, from time to time, does deal with prophecy, and I am convinced not by any singular prophet, but rather by an unmistakable, undeniable for anybody who will look, similarity between what the prophets say and what I believe to be coming, that it is so. You may not be so convinced. In fact, you may be angered by it. If so, then you're better off not listening. And in some ways, it won't make any difference anyway.            At last, the truth, the whole truth, and nothing but the truth about UFOs. Available now on a high-powered video documentary titled UFOs: 50 Years of Denial. This prize-winning work untangles the history of government contradictions and denials. You'll hear from Apollo 14 astronaut Ed Mitchell and the Pentagon's foreign technology chief, plus testimony from those who concede they were hired to purposely mislead the public. I think I've met some of those people. UFOs: 50 Years of Denial was declared the best UFO documentary of 1997. Ed Mitchell calls it most compelling. I call that an understatement. It's an absolute must-see, and you can get it for only $19.95 plus $4.95 shipping and handling. Just call Quick Fox Productions at 1-888-434-4UFO. That's toll free 1-888-434-4836. Order your copy of UFOs: Fifty Years of Denial right now. Call 1-888-434-4UFO. Look for them, by the way, on my website under Radio Sponsors. If you're not pleased, you get your money back. But believe me, you're gonna love it. Well, all right. From Bruce, an obvious question. Bruce is in Columbus, Ohio, and he asks Lori, why do you think you were chosen to receive these visions out of millions of people in the world, billions, actually, why you?
 
 [02:01:31] Lori Toye:  
 I don't think that I was the only one. First, and the second thing is, I don't believe in a chosen person. I believe that a person chooses, and I chose to do something with the information.
@@ -1583,7 +1589,7 @@ Oh yes, and I feel you know preparation again is at many many different levels.
 Yes.
 
 [02:10:49] Lori Toye:  
-Spiritual preparedness as well as physical preparedness, and I think if you feel the need to physically prepared, you should do it.
+Spiritual preparedness as well as physical preparedness, and I think if you feel the need to physically prepare, you should do it.
 
 [02:10:56] Art Bell:  
 To me, it's just common sense. West of the Rockies, you're on the air with Lori Toye.
