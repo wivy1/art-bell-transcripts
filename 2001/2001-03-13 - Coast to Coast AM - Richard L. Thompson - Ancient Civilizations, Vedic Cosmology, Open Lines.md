@@ -1472,6 +1472,7 @@ And as we came by the desert of the sea, that you know it's been raining a lot h
 
 I took some photographs, as a matter of fact. So maybe I'll be able to show you. We're going to get those photographs developed in the next couple of days, and I'm not exactly sure what I was able to capture. It was pretty dark out there, and I set the camera up on top of the car. I was just- we were both totally awestruck with the desert in this condition, and so maybe we got some photographs. If we did, I'll get them up on the website for you. It's an amazing sight to see, but a camera lens just cannot capture all that the eye can. It never will be able to, at least not in our lifetimes, I suppose. So maybe a little bit of it, you'll get a hint of a little bit of it if I get these pictures back and they work out, we'll see. Desert of the sea, to be sure.
 
+[02:11:21] Art Bell:  
 West of the Rockies, you're on the air. Good morning.
 
 [02:11:23] Caller 6:  
