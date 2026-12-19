@@ -215,7 +215,13 @@ Oh, the chip. The chip. The chip.
 Absolutely, I definitely have opinions about this.
 
 [00:32:46] Art Bell:  
-Okay. We've got a hum on these lines, but we'll proceed. Okay. Okay. So what do you think about this chip? I mean, you heard a pretty accurate, straightforward description of it here.
+Okay. We've got a hum on these lines, but we'll proceed.
+
+[00:32:50] Caller 4:  
+Okay.
+
+[00:32:51] Art Bell:  
+Okay. So what do you think about this chip? I mean, you heard a pretty accurate, straightforward description of it here.
 
 [00:32:56] Caller 4:  
 I did, and I think a lot of the people that are coming out talking about the chip, saying that it's the mark of the beast and stuff like that, are just delusional. You can't stop the advancement of society. I don't think the chip is necessarily a good thing, but at the same token, I mean, let's not get all biblical on it. I think that's a little ridiculous.
@@ -1775,7 +1781,7 @@ Hi, Art. Hi, Dr. Krauss.
 Hi.
 
 [02:46:31] Caller 10:  
-Hi. I have a question about another one of Einstein's theories. It's called frame dragging. That has to do that. Frank Tipler, who I think was a mathematician.
+Hi. I have a question about another one of Einstein's theories. It's called frame dragging. That has to do with that Frank Tipler, who I think was a mathematician.
 
 [02:46:44] Lawrence M. Krauss:  
 Yeah, mathematical physicist.
