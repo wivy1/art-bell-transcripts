@@ -839,7 +839,10 @@ Now that's from what I see of my now. These spider spiderwebs might mean somethi
 [00:58:32] Art Bell:  
 They might, but I'll take that, Mickey. We're at a break point. I gotta go. Thank you very much for the prediction. It is number 72. World Wide Web gone. Here I am, other side of the world, folks, and the sun is high in the sky, and it's a beautiful day here in Manila. And I know where you are. It's about 98 percent. 98 percent of you are experiencing nighttime. All right, the predictions we're getting for 2010, I think, are the best that we've ever received for any year. I'm serious about that. They're absolutely intriguing.
 
-Reviewing some more of the 2009 predictions. Let me go through a few more here. Number 77: the assault ban or the assault weapon ban renewed. Now, I don't think there have been any changes in that area. There's been talk about it, but no changes that I'm aware of. I'm going to bonk that. If I'm wrong, let me know. 78. Let's see. The Mannings meet in the Super Bowl. I believe that's a bonk, but again, I haven't been paying attention. Let me know. 79: a shift in consciousness. Well, I'm going to bonk that because there really hasn't been. Number 80: the Dome of the Rock in Jerusalem destroyed. We get that one almost every year. That's a bonk. Number 81: U.S. citizens start to grow food. Well, for me to ding that, it would have to be a really major shift, and I don't think that's occurred. So that's a bonk. I'm being a little rough here. Number 82: Housing problem eases in 2009. Well, ding, ding, ding, ding. Certainly that is true. I've seen a lot of reports of you know housing starts being way up and all the rest of it. So tentative ding. Now a ding. 83: The Ark of the Covenant found. No, hasn't been. Number 84: Obama haters set up Obama. Let me think about that. Obama haters set up Obama. Well, there was a big brouhaha over the birth certificate, but I don't know that that was a setup. I'm not sure what to do with this. I'm going to bonk that. I don't. I don't think that was. I don't think that really happened. 85. Black Panthers regain power, and I think that's a bonk as well. Again, if I'm wrong, I mean seriously wrong about any of these, feel free to fast blast me and let me know, and I'll certainly consider it. Okay, there you have it. We'll review some more in a while. In the meantime, we're going to go back to the absolutely fascinating predictions that you're making for 2010 in just a moment. Number 72 was a lady who interpreted her dream about spider webs and so forth to be the demise of the entire World Wide Web. That was number 72, and now on to number 73. This would be, let's see, east of the Rockies, I believe. You're on the air.
+Reviewing some more of the 2009 predictions. Let me go through a few more here. Number 77: the assault ban or the assault weapon ban renewed. Now, I don't think there have been any changes in that area. There's been talk about it, but no changes that I'm aware of. I'm going to bonk that. If I'm wrong, let me know. 78. Let's see. The Mannings meet in the Super Bowl. I believe that's a bonk, but again, I haven't been paying attention. Let me know. 79: a shift in consciousness. Well, I'm going to bonk that because there really hasn't been. Number 80: the Dome of the Rock in Jerusalem destroyed. We get that one almost every year. That's a bonk. Number 81: U.S. citizens start to grow food. Well, for me to ding that, it would have to be a really major shift, and I don't think that's occurred. So that's a bonk. I'm being a little rough here. Number 82: Housing problem eases in 2009. Well, ding, ding, ding, ding. Certainly that is true. I've seen a lot of reports of you know housing starts being way up and all the rest of it. So tentative ding. Now a ding. 83: The Ark of the Covenant found. No, hasn't been. Number 84: Obama haters set up Obama. Let me think about that. Obama haters set up Obama. Well, there was a big brouhaha over the birth certificate, but I don't know that that was a setup. I'm not sure what to do with this. I'm going to bonk that. I don't. I don't think that was. I don't think that really happened. 85. Black Panthers regain power, and I think that's a bonk as well. Again, if I'm wrong, I mean seriously wrong about any of these, feel free to fast blast me and let me know, and I'll certainly consider it. Okay, there you have it. We'll review some more in a while. In the meantime, we're going to go back to the absolutely fascinating predictions that you're making for 2010 in just a moment.
+
+[01:01:34] Art Bell:  
+Number 72 was a lady who interpreted her dream about spider webs and so forth to be the demise of the entire World Wide Web. That was number 72, and now on to number 73. This would be, let's see, east of the Rockies, I believe. You're on the air.
 
 [01:01:55] Caller 18 (Janice):  
 Oh, the second week of May, y'all. Good evening. This is Janice, and I am from Upstate New York, maybe 50 miles south of Syracuse.
@@ -851,13 +854,13 @@ Hi, Janice.
 And my prediction is there's going to be a couple big medical breakthroughs this year. One is going to be a cure for MS, and the other one is going to be through the Johns Hopkins Center in Washington, I think it is, and it's going to be a vision-either glaucoma or macular degeneration. There's going to be a cure for one of those.
 
 [01:02:37] Art Bell:  
-Wow. Okay. MS and a vision cure.
+Wow. Okay. MS and a vision cure for me.
 
 [01:02:42] Caller 18 (Janice):  
 Yeah.
 
 [01:02:42] Art Bell:  
-For- okay, I guess both are entirely possible. I know they're doing a lot of serious research in both, so it certainly could be. You join the ranks of those with fascinating predictions. Thank you very much.
+Okay, I guess both are entirely possible. I know they're doing a lot of serious research in both, so it certainly could be. You join the ranks of those with fascinating predictions. Thank you very much.
 
 [01:02:56] Caller 18 (Janice):  
 All right. Thank you. Good evening.
@@ -950,7 +953,7 @@ And first, I wanted to thank you for changing my life. I mean, that seems so pre
 Wow.
 
 [01:06:02] Caller 20 (Carl):  
-I've been getting a feeling about freshwater wars, and I think somewhere very soon down the road, that when we talk about oil and resources, that people will go and bring up arms for it will be fresh water.
+And I've been getting a feeling about freshwater wars, and I think somewhere very soon down the road, that when we talk about oil and resources, that people will go and bring up arms for it will be fresh water.
 
 [01:06:23] Art Bell:  
 Well, at some point, that's I guess it's inevitable, but that's a scary thought. Can you imagine fighting wars over water? Ah, I guess you can. Obviously, you're making a prediction. All right, your prediction is number 75, and I hope it doesn't come true.
@@ -1111,9 +1114,13 @@ All over drugs. I just I feel that that's what's going to happen. I feel that I'
 [01:16:33] Art Bell:  
 Okay. All right. No, I get it. That's number 80, and I get it. But I don't know that I agree. Now, of course, the drug situation along the border is one thing, and that may well escalate. However, following the economic downturn, I don't know whether you're aware of this or not, but a lot of people who had been crossing the border into the United States, you know, searching for work and money, actually began going the other way. The economic downturn caused an awful lot of people to return to Mexico and other South American countries. Those were here. Those who were here illegally. I wonder what happens when somebody goes the other way. In other words, when they've been in the U.S. illegally for you know some substantial period of time, and then they go back to Mexico. Well, probably not much, because my recollection of the Mexican border going in is that they just sort of wave in, like you know, welcome to Mexico. Going the other way is a little more difficult. Well, from Manila in the Philippines, Southeast Asia. I'm Art Bell. We'll be right back.
 
-Here I am, and I would like to wish a happy new year to Mackay, very good friend of Airyn's in and married to Ben in Salem, Oregon, and to Sharon, her sister in Arkansas. So happy New Year! See, I break the rule, I guess, because I'm running the show, so I can break the rule. Anyway, Happy New Year! We're doing predictions for 2010. They are, without question, the most interesting predictions we've had in any year since we've been doing this. Absolutely fascinating, and it's going to be a it's going to be an awful lot of fun to review them next year and see how well you did.
+[01:17:46] Art Bell:  
+Here I am, and I would like to wish a happy new year to Mackay, very good friend of Airyn's in and married to Ben in Salem, Oregon, and to Sharon, her sister in Arkansas. So happy New Year! See, I can break the rule, I guess, because I'm running the show, so I can break the rule. Anyway, Happy New Year! We're doing predictions for 2010. They are, without question, the most interesting predictions we've had in any year since we've been doing this. Absolutely fascinating, and it's going to be a it's going to be an awful lot of fun to review them next year and see how well you did.
 
-I guess I'll take a look at a few more of the predictions made last year for 2009. Number 86 would be California does not sink into the ocean. Fairly safe prediction. Ding ding ding ding. Let's see, number 87. Media admits peak oil is for real. Well, what to do with this one? Media admits peak oil is for real. There's still great argument about it, but I think there is general media agreement that it's real. I'm going to ding that. Be generous. I'll ding it. Let's see, 88. Wet in the desert. It was a particularly wet year in the desert, according to my friends. So I'm going to be generous and ding that one too. Number 89. A massive earthquake in Yellowstone. Thank God that gets predicted, you know, every year. That's a bonk. Number 90. Junk DNA is revealed not to be junk. Well, that's a bonk, but you know what? I think eventually that's going to be true. They're going to find that junk DNA is not junk at all, but has a function as yet not discovered. And then number 91, alcohol as fuel this year. Certainly, that's a ding. And incidentally, here in the Philippines, I would say that about eighty percent of the taxi cabs are now running on liquid propane. It's interesting because you can tell immediately when you get into a taxi here that is not running on gas because the engines run rougher. Now. There may be a way to make them run as well on liquid propane. I have no idea, but they don't, as a general rule. But they get you from here to there, and it is an alternative fuel, so it's being used very widely here in the Philippines. Most of the taxicabs, easily eighty ninety percent, are running on liquid propane. Thought you'd be interested in that. As I mentioned, the green movement really is moving around the world. Certainly has arrived here. More predictions for the year 2010 in a moment. Well, all right, couple of hours to go, and then this list gets sealed in the Bell family vault for another year. Let us continue with predictions for the year 2010 with a first-time caller from I don't know where are you?
+I guess I'll take a look at a few more of the predictions made last year for 2009. Number 86 would be California does not sink into the ocean. Fairly safe prediction. Ding ding ding ding. Let's see, number 87. Media admits peak oil is for real. Well, what to do with this one? Media admits peak oil is for real. There's still great argument about it, but I think there is general media agreement that it's real. I'm going to ding that. Be generous. I'll ding it. Let's see, 88. Wet in the desert. It was a particularly wet year in the desert, according to my friends. So I'm going to be generous and ding that one too. Number 89. A massive earthquake in Yellowstone. Thank God that gets predicted, you know, every year. That's a bonk. Number 90. Junk DNA is revealed not to be junk. Well, that's a bonk, but you know what? I think eventually that's going to be true. They're going to find that junk DNA is not junk at all, but has a function as yet not discovered. And then number 91, alcohol as fuel this year. Certainly, that's a ding. And incidentally, here in the Philippines, I would say that about eighty percent of the taxi cabs are now running on liquid propane. It's interesting because you can tell immediately when you get into a taxi here that is not running on gas because the engines run rougher. Now. There may be a way to make them run as well on liquid propane. I have no idea, but they don't, as a general rule. But they get you from here to there, and it is an alternative fuel, so it's being used very widely here in the Philippines. Most of the taxicabs, easily eighty ninety percent, are running on liquid propane. Thought you'd be interested in that. As I mentioned, the green movement really is moving around the world. Certainly has arrived here. More predictions for the year 2010 in a moment.
+
+[01:20:47] Art Bell:  
+Well, all right, couple of hours to go, and then this list gets sealed in the Bell family vault for another year. Let us continue with predictions for the year 2010 with a first-time caller from I don't know where are you?
 
 [01:21:05] Caller 26 (Derek):  
 Hello, Art.
@@ -1185,7 +1192,7 @@ Really?
 Yes.
 
 [01:23:29] Art Bell:  
-What? What? How did you get that? I mean, where does that come from?
+What? What? How do you get that? I mean, where does that come from?
 
 [01:23:34] Caller 27 (Tawny):  
 The number of earthquakes around the lake, and when we've been up there many times, if you just stop and look around, it really looks like the crater of a volcano.
@@ -1317,10 +1324,10 @@ No kidding. Listen, say hello to Graham for me. I need to do another program wit
 Yeah, he's- his new book, Supernatural. I worked with him about 15 years ago when he came to Dallas and he was being videotaped for the eclectic viewpoint. When his Fingerprints of the Gods book came out, he and his wife, Santha, sat in my office before they were videotaped. And really sweet man, and very, very brave man too.
 
 [01:33:00] Art Bell:  
-Right. Your prediction of some sort of gas being released is 85. Okay.
+All right. Your prediction of some sort of gas being released is 85.
 
 [01:33:06] Caller 30 (Blair):  
-So from the oceans, the gas comes up from the fissures in the earth of the ozone and replenishes the earth.
+Okay. So from the oceans, the gas comes up from the fissures in the earth of the ozone and replenishes the earth.
 
 [01:33:13] Art Bell:  
 All right, got it. Thank you. I hope you're right, but I fear that any gas release from the ocean would be instead methane, which, depending upon your point of view with regard to global warming, could be an absolute disaster-a sudden methane release from the ocean. You may recall, and I don't remember where it was. I think it might have been in Africa. There was a release from a lake of methane that killed an entire village. You know, everybody was asleep. The methane was suddenly released, and then everybody was suddenly dead. Okay, to the first-time caller line. Yet again, you're on the air. Hello.
@@ -1365,7 +1372,10 @@ Yeah, it could be. That's fascinating. All right.
 Thank you.
 
 [01:35:45] Art Bell:  
-Thank you very much. The- for the first time, I think in all the years that we've been doing these predictions, I would give the audience to this point an A, and I mean, going back to school, we're talking serious A here. It's been a fascinating session from Manila, the Philippine Islands, 7,107 islands. Here, I'm Art Bell, and this is Coast to Coast AM. Here I am. Good morning, everybody. It is a new year across the main continent, racing toward Hawaii at the moment. Sitting in my lap is none other than Miss Asia Bell, and trying to get her to say anything is tough. But we're going to give it a try. Can you say "I love you"? Can you say "I love you"? Oh, eat your nose. Better say "I love you" then.
+Thank you very much. The- for the first time, I think in all the years that we've been doing these predictions, I would give the audience to this point an A, and I mean, going back to school, we're talking serious A here. It's been a fascinating session from Manila, the Philippine Islands, 7,107 islands here. I'm Art Bell, and this is Coast to Coast AM.
+
+[01:36:14] Art Bell:  
+Here I am. Good morning, everybody. It is a new year across the main continent, racing toward Hawaii at the moment. Sitting in my lap is none other than Miss Asia Bell, and trying to get her to say anything is tough. But we're going to give it a try. Can you say "I love you"? Can you say "I love you"? Oh, eat your nose. Better say "I love you" then.
 
 [01:36:42] Asia Bell:  
 I love you.
@@ -1586,49 +1596,49 @@ Right, right. Let me see. How about the just like any cut or wound, I believe th
 [01:48:49] Art Bell:  
 That one I'll put down. All right, thank you very much. Number 90, the economy gets better. That's entirely possible. You know, again, this big crash we had. It seems to me that there were very few options. If they had let the dominoes continue to fall, it seems to me we would have been in a very serious-not you know, economic recession, but a very serious depression-and the numbers of people who would be out of work right now would be in the 20 percentile, 25%, 30%. I mean, it would be horrible. So they almost had to do what they did, but the consequences of that are yet to be realized. Now, it is possible, I suppose, the economy will continue to improve, and for the sake of all, I hope that's true. First-time caller line, you're on the air.
 
-[01:49:51] Caller 36 (Craig):  
+[01:49:51] Caller 36 (Fred):  
 Hello.
 
 [01:49:52] Art Bell:  
 Hello.
 
-[01:49:54] Caller 36 (Craig):  
+[01:49:54] Caller 36 (Fred):  
 Hi, Art.
 
 [01:49:55] Art Bell:  
 Yes.
 
-[01:49:57] Caller 36 (Craig):  
-Yeah, this is Craig from Rochester. I have the prediction.
+[01:49:57] Caller 36 (Fred):  
+Yeah, this is Fred from Rochester. I have a prediction.
 
 [01:50:01] Art Bell:  
 Okay.
 
-[01:50:02] Caller 36 (Craig):  
-It's kind of a sad one. My prediction is that the United States is going to cease to exist.
+[01:50:02] Caller 36 (Fred):  
+This is kind of a sad one. My prediction is that the United States is going to cease to exist.
 
 [01:50:12] Art Bell:  
 Oh my God.
 
-[01:50:14] Caller 36 (Craig):  
+[01:50:14] Caller 36 (Fred):  
 There is going to be a preemptive nuclear strike by China and Russia working together. Unfortunately, Obama will fail to retaliate. So whatever remaining forces we have are going to be forced to surrender. And what the deal is is it's actually because in reality he turns out to be a sleeper agent for China.
 
 [01:50:53] Art Bell:  
 But the- if China did that, they would be destroying their best customer.
 
-[01:51:00] Caller 36 (Craig):  
+[01:51:00] Caller 36 (Fred):  
 Yes, but they've already worked it out with Russia, and they're going to split what remains of the rest of the world between the two of them, and what they're going to use low yield nuclear weapons so that they don't have to worry about too much of the fallout.
 
 [01:51:25] Art Bell:  
 Okay, so you're talking about World War Three.
 
-[01:51:29] Caller 36 (Craig):  
+[01:51:29] Caller 36 (Fred):  
 Well, it won't actually be a World War Three because it's going to be more or less almost prearranged. Obama will fail to retaliate because
 
 [01:51:42] Art Bell:  
 Prearranged or not, sir, like a marriage, you know. If the United States was attacked by nuclear devices from Russia and China, I guarantee that's World War Three.
 
-[01:51:56] Caller 36 (Craig):  
+[01:51:56] Caller 36 (Fred):  
 Yeah, but if we don't retaliate, it's not going to be much of a war. Just not take out the major political centers. Obama will stay intact.
 
 [01:52:11] Art Bell:  
@@ -1701,7 +1711,7 @@ Well, the part I don't hope is the part that the device. The part I hope is that
 Well, there are many people, as you know, and many shows that have done pieces on these containers and what they're actually able to check and what they're not able to check. Hopefully, our nest people are good enough to find that sort of thing before anything nasty happens. So, certainly, it's entirely possible, and I hope you're right and it's found.
 
 [01:59:10] Caller 38:  
-Thanks. Do you have a great holiday?
+Thanks. You have a great holiday.
 
 [01:59:12] Art Bell:  
 You too, sir. Number 92. That one is also within the definite realm of probability. This would be west of the Rockies, and you would be on the air. Hello.
@@ -1764,7 +1774,7 @@ That's an interesting statement. Well, wait.
 If the universe is round, I think they will eventually connect.
 
 [02:00:34] Art Bell:  
-Oh, you're right. You're right. You're right. Light, even light itself would not curve, but it would if it went all the way around. Okay, I'm with you, but I don't know how they would prove it.
+No, you're right. You're right. You're right. Light, even light itself would not curve, but it would if it went all the way around. Okay, I'm with you, but I don't know how they would prove it.
 
 [02:00:48] Caller 39 (John):  
 One of the greatest discoveries.
@@ -1773,7 +1783,7 @@ One of the greatest discoveries.
 Okay, thank you very much. That's number 93. The trouble is, it would take so long, at the speed of light, to determine that we're not going to find out about that in 2010, are we? But the universe might be discovered to be round. Who knows? Fascinating. First-time caller line. You're on the air. Good morning.
 
 [02:01:13] Caller 40 (Rocky):  
-Good morning, Art. How you doing?
+Good morning, Art. How are you doing?
 
 [02:01:14] Art Bell:  
 Very well, sir. Thank you.
@@ -1986,7 +1996,7 @@ It would absolutely open that door. Of course, yes, yes, of course. And a reason
 Here I am. All right. I am told that Heath Ledger indeed won an Oscar. So number 96 is converted from a bonk to a ding, ding, ding. That helps a little bit. All right. We're in the home stretch of doing predictions for 2010. Now solidly in place across most of America, and we'll continue with prediction number 100. I wanted to get my email address in. I'm trying to answer my emails. I'm doing the very best I can. If you'd like to fire me an email, I'm Art Bell, A R T B E L L at mindspring. M I N D S P R I N G mindspring dot com. `artbell@mindspring.com`. Be right back.
 
 [02:14:46] Art Bell:  
-Now, while I cannot record it, I can't help but repeat it. Hank in Ontario, up in Canada, says Al Gore becomes head of the Church of Climatology. I couldn't help it. You can fast blast me as we go on, if you wish. It's simply `coasttocoastam.com`, and then search out the fast blast opportunity. All right, back to predictions, home stretch. Let's go to a wild card line. Say good morning. You're on the air.
+Now, while I cannot record it, I can't help but repeat it. Hank in Ontario, up in Canada, says Al Gore becomes head of the Church of Climatology. I couldn't help that. You can fast blast me as we go on, if you wish. It's simply `coasttocoastam.com`, and then search out the fast blast opportunity. All right, back to predictions, home stretch. Let's go to a wild card line. Say good morning. You're on the air.
 
 [02:15:21] Caller 47:  
 Oh, hey Art.
@@ -2055,13 +2065,13 @@ I have really been enjoying the show.
 Well, thank you.
 
 [02:17:39] Caller 48 (Jack):  
-And oh, you know, I've got to compliment you also on your bumper music. It's just enough to kind of tickle that nostalgia in me.
+And I'd like to compliment you also on your bumper music. It's just enough to kind of tickle that nostalgia in me.
 
 [02:17:48] Art Bell:  
 Good.
 
 [02:17:49] Caller 48 (Jack):  
-Love it. So here, I'm really going to shock you guys here, but I predicted the future. There will be no really big changes. It'll be pretty much the same old, same old. I don't believe there's going to be an apocalypse. There may be a crisis here and there, you know, pretty much like putting out fires and whatnot.
+Love it. So here, I'm really going to shock you guys here, but I predict that the future - there will be no really big changes. It'll be pretty much the same old, same old. I don't believe there's going to be an apocalypse. There may be a crisis here and there, you know, pretty much like putting out fires and whatnot.
 
 [02:18:11] Art Bell:  
 No, no big changes is a good prediction.
