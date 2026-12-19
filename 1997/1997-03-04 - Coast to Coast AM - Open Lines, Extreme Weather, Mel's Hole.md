@@ -2204,10 +2204,10 @@ Are you dialing a one first?
 Yes, I yes, sir. well, that's not what I called about. may I have your fax number?
 
 [01:53:09] Art Bell:  
-Sure. It's area code 707. Uh-oh. Go
+Sure. It's area code 707.
 
 [01:53:14] Caller 34 (Ben):  
-Ahead.
+Uh-oh. Go ahead.
 
 [01:53:15] Art Bell:  
 I'm just kidding. Area code seven seven o two, seven two seven, eight four nine nine.
