@@ -203,7 +203,13 @@ You know a bit about aircraft.
 Yes.
 
 [00:14:10] Mike:  
-The seasonal ice right here by McMurdo. I mentioned that Ross Ice Shelf itself, the permanent ice, is just about two miles down the road, and that's where it's 300 feet thick. And that part doesn't really melt away seasonally. But where we're at is traditionally the point where the water comes to, which is why all of the early explorers chose this spot to embark. The seasonal ice will get to be about six to eight feet thick, I'm told. And believe it or not, they this past summer landed a fully loaded C-5 on that ice.
+The seasonal ice right here by McMurdo. I mentioned that Ross Ice Shelf itself, the permanent ice, is just about two miles down the road.
+
+[00:14:19] Art Bell:  
+Two miles.
+
+[00:14:20] Mike:  
+And that's where it's 300 feet thick. And that part doesn't really melt away seasonally. But where we're at is traditionally the point where the water comes to, which is why all of the early explorers chose this spot to embark. The seasonal ice will get to be about six to eight feet thick, I'm told. And believe it or not, they this past summer landed a fully loaded C-5 on that ice.
 
 [00:14:47] Art Bell:  
 Oh my goodness! Six feet, six feet of ice. How far out does the ice freeze from the shore eventually, or in the dead of winter? How far out does it go?
@@ -2315,7 +2321,7 @@ Yes.
 And he was talking about internet progression.
 
 [02:49:33] Art Bell:  
-That's correct.
+That's correct, yes.
 
 [02:49:34] Caller 9 (Mike):  
 And I thought, you know, with all this internet stuff, the radio wave is really going to become a defunct thing.
@@ -2336,7 +2342,7 @@ So I mean, it seems to me that it's almost an impossible task to find something 
 Maybe eventually they will decide to announce themselves on the internet. Had you thought of that? Wouldn't that be an effective thing to do?
 
 [02:50:27] Caller 9 (Mike):  
-Oh, it'd be kind of hard to. It'd be effective as hell, but it'd be kind of hard to trust something like that. Unlike an old visual, you know, landing on top of the White House. Now that's going to impress some.
+Oh, it'd be kind of hard to. It'd be effective as hell, but it'd be kind of hard to trust something like that. Unlike, you know, visual, you know, landing on top of the White House. Now that's going to impress some.
 
 [02:50:40] Art Bell:  
 Probably be something like `www.we'rehere.com`. Or I suppose it would have to be .org.

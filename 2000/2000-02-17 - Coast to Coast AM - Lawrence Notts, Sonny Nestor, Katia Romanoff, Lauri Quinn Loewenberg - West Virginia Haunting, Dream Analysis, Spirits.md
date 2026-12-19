@@ -278,7 +278,7 @@ Well, we we had taken 98 summer to ride bikes on Sundays, and I had recently wen
 Right.
 
 [00:11:07] Sonny Nestor:  
-So I I left the house, and a couple days later I went. What the heck did I do with that hat? And I left it down there for now that might be a mundane thing for some at all. You just bought a hat, you've left it there. But it, but something drew me to the house that evening. I don't know why. Left the hat. So the following Saturday, I called, and his mother answered the phone, and I said, I asked her about this thing. She said, Well, something really did happen that Sunday night, really terrible. And I said, Well, I need my hat. I said, You had ever had any experiences about this? His mother, Orpha, and she had, and she said it went into her legs and done some other things with the grandchildren and everything. And so I got kind of nervous, and I went down to the preacher down here and had a couple crosses anointed and carried them in my carried one in my pocket and left one on top of the bed just to be safe. I maybe that's overly safe, but you know if you if you believe in one spirit, you got to believe in good and bad.
+So I I left the house, and a couple days later I went. What the heck did I do with that hat? And I left it down there for now that might be a mundane thing for some at all. You just bought a hat, you've left it there. But it, but something drew me to the house that evening. I don't know why. I left the hat. So the following Saturday, I called, and his mother answered the phone, and I said, I asked her about this thing. She said, Well, something really did happen that Sunday night, really terrible. And I said, Well, I need my hat. I said, You had ever had any experiences about this? His mother, Orpha, and she had, and she said it went into her legs and done some other things with the grandchildren and everything. And so I got kind of nervous, and I went down to the preacher down here and had a couple crosses anointed and carried them in my carried one in my pocket and left one on top of the bed just to be safe. I maybe that's overly safe, but you know if you if you believe in one spirit, you got to believe in good and bad.
 
 [00:12:03] Art Bell:  
 You do what you believe.
@@ -938,7 +938,7 @@ Correct.
 How much land do you own there?
 
 [00:50:59] Lawrence Notts:  
-Part my house, plot to own about eight acres, but I own about seventy-five up on my home place that I inherited, and that's where the graveyard is.
+What my house plot's on, about eight acres, but I own about seventy-five up on my home place that I inherited, and that's where the graveyard is.
 
 [00:51:08] Art Bell:  
 And that's where the graveyard is, and that's where the timber was cut, right?
@@ -950,7 +950,7 @@ Yeah, I I'm pretty sure that they had something to do with it, and and I was out
 Slapped you?
 
 [00:51:27] Lawrence Notts:  
-And I said, "Hey, is this got anything to do with my goose problem?" Slapped me again, and I was looking down there where the graveyard was at, and the timber cutters cut a lot of trees into it.
+And I said, "Hey, has this got anything to do with my ghost problem?" Slapped me again, and I was looking down there where the graveyard was at, and the timber cutters cut a lot of trees into it.
 
 [00:51:39] Unknown Speaker 1:  
 Huh.

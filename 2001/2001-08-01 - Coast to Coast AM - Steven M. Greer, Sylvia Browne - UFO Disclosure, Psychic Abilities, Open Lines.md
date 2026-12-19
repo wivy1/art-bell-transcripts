@@ -5,7 +5,7 @@
 **Topics:** UFO Disclosure, Psychic Abilities, Open Lines
 
 [00:00:31] Art Bell:  
-From the High Desert and the Great American Southwest. Did you? Good evening, good morning, good afternoon, wherever you may be across this great land of ours and well beyond. I'm Art Bell, back with my back, sort of, and I'll tell you all about that as time goes on. We've got a lot of business to take care of, so let's get it on. KMZC FM in Winfield, Texas, 94.3 on the FM dial. Welcome, that's KMZC in Winfield, Texas. Good to have you aboard. KOKP in Perry, Oklahoma, 1220 on. Make that 1020 on the dial. 1020 in Perry, Oklahoma, and KRLN in Canon City, Colorado, 1400 on the dial. Welcome to the program as well. That's three more as we head so rapidly now. We're that far away from 500 affiliates, a mark I've been wanting to achieve for a long, long time. All right, tonight we have business. The campaign for disclosure man, Dr. Steven Greer, is here and will be with us shortly, and he'll update us on what's been going on. And that's a lot. He had the press conference. You recall the National Press Club in Washington D.C. We'll follow that in the next hour by a couple of hours of Sylvia Browne, and then we'll do some open lines and I'll tell you everything that's going on. In the meantime, here I sit with an ice pack on my back, and we'll see how it goes tonight. Hopefully, okay. It's been quite an odyssey. At any rate, coming up in a moment, Dr. Steven Greer.
+From the High Desert and the Great American Southwest, I bid you good evening, good morning, good afternoon, wherever you may be across this great land of ours and well beyond. I'm Art Bell, back with my back, sort of, and I'll tell you all about that as time goes on. We've got a lot of business to take care of, so let's get it on. KMZC FM in Winfield, Texas, 94.3 on the FM dial. Welcome, that's KMZC in Winfield, Texas. Good to have you aboard. KOKP in Perry, Oklahoma, 1220 on. Make that 1020 on the dial. 1020 in Perry, Oklahoma, and KRLN in Canon City, Colorado, 1400 on the dial. Welcome to the program as well. That's three more as we head so rapidly now. We're that far away from 500 affiliates, a mark I've been wanting to achieve for a long, long time. All right, tonight we have business. The campaign for disclosure man, Dr. Steven Greer, is here and will be with us shortly, and he'll update us on what's been going on. And that's a lot. He had the press conference. You recall the National Press Club in Washington D.C. We'll follow that in the next hour by a couple of hours of Sylvia Browne, and then we'll do some open lines and I'll tell you everything that's going on. In the meantime, here I sit with an ice pack on my back, and we'll see how it goes tonight. Hopefully, okay. It's been quite an odyssey. At any rate, coming up in a moment, Dr. Steven Greer.
 
 [00:02:33] Art Bell:  
 Well, all right, it's been a while in more ways than one, huh, folks? Here comes the master, the leader of the Disclosure Project. He is Dr. Steven Greer. Dr. Greer, welcome to the program.
@@ -785,7 +785,7 @@ Oh, certainly. We go round and round. We are reincarnated. You know, when people
 That's right.
 
 [01:14:27] Sylvia Browne:  
-You really believe it, and it hurts people, I mean, it helps people, but it hurts them. Like I said, if I swear to God to you, or if you were helped by a purple spotted giraffe, and I could get a hold of one, I'd bring it in. I don't care what it is, as long as it helps you.
+You really believe it, and it hurts people, I mean, it helps people, but it hurts them. Like I said, I swear to God to you, Art, if you were helped by a purple spotted giraffe, and I could get a hold of one, I'd bring it in. I don't care what it is, as long as it helps you.
 
 [01:14:47] Art Bell:  
 Is it possible? I mean, take my situation for example. As you know, I've been off with a bad back. Here I am back. My back continues to be bad. It's not well, and I don't want to fool people into thinking that. And the doctors say it's not going to get better. So I'm faced with an interesting situation here. I'm avoiding surgery like the plague until I can't walk. I'm not going to get surgery. I'm just not going to get it.
@@ -1171,10 +1171,10 @@ No, because I think I was written into your chart. See, like I said, whether
 So you were supposed to be there at that time.
 
 [01:45:51] Sylvia Browne:  
-Absolutely, whether I was like I said, Sylvia Glutz or Bill Smith,
+Absolutely, whether I was like I said, Sophie Glutz or Bill Smith,
 
 [01:45:54] Art Bell:  
-Which means he was not. It was not his car that came up at all, really.
+Which means he was not. It was not his card that came up at all, really.
 
 [01:46:00] Sylvia Browne:  
 Right. Now, could he have had free will choice and said, "The hell with her, I'm going to get on the plane"? Of course he could have. And he was furious that he thought he was superstitious that he didn't do it. But he said, and I never will forget, on my answering machine was just these few words, Sylvia, thank you for my life. That was all he said, and that was enough for me.
@@ -1797,7 +1797,7 @@ Right. There's even something in there in that book about for you, Art, too. I n
 There's a lot to think about, sir. I've got to run. We're at the bottom of the hour. Thank you very much. Goodbye. Goodbye. Goodbye, goodbye, goodbye. Every now and then we get an echo. I don't know where that comes from. I'm Art Bell. This is Coast to Coast AM.
 
 [02:32:51] Art Bell:  
-Morning, everybody. Some people are saying on Fast Blast that they thought Sylvia said I was hit by a cart, C-A-R-T, not a car. Maybe. But if you're hit by a cart, doesn't that mean we were first trampled by a horse? Either way, huh? Either way. Okay. We'll get right back to all this. Open lines. Anything you want to talk about directly ahead.
+Morning, everybody. Some people are saying on Fast Blast that they thought Sylvia said I was hit by a cart, C-A-R-T, not a car. Maybe. But if you're hit by a cart, doesn't that mean you were first trampled by a horse? Either way, huh? Either way. Okay. We'll get right back to all this. Open lines. Anything you want to talk about directly ahead.
 
 [02:33:45] Art Bell:  
 By the way, anybody out there notice we got rid of the? I got rid of the garbage cans. The heck with them. We'll crash in and crash out instead. A wildcard line. You're on the air. Hello.

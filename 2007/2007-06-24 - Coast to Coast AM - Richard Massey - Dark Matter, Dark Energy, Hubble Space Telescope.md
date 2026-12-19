@@ -233,7 +233,7 @@ Yes,
 I have and a suggestion. I wish you would bring it up with him about Perendev model perpetual motion generators based on electromagnetic repulsion.
 
 [00:32:55] Art Bell:  
-Okay, I'll bring it up. But as far as I know, there has not been scientifically demonstrated anywhere ever. Perpetual motion.
+Okay, I'll bring it up. But as far as I know, there has not been scientifically demonstrated anywhere ever perpetual motion.
 
 [00:33:04] Caller 4:  
 Yeah, but that's just what they call it. That's just what they label it. It's not exactly perpetual, but it kind of you know kind of acts as a good prime mover.
