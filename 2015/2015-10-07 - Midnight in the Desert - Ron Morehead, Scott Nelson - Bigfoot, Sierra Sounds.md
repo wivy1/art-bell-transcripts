@@ -15,7 +15,7 @@ Over the pulsating beat at an exclusive nightclub, the armed smuggler made his p
 
 It's been 50 years since we humans first realized that whales use sound to communicate, right? They also use sonar to hunt, navigate, to see effectively. That's how they see in the world. So, what if what we call whale songs are actually sonic holograms? Wonders Chris Savia, who advises those attempting whale interspecies communication to think like a whale. Now, how do you think like a whale, or how do you think like a Bigfoot? All right, in just a moment, we are going to bring forth a couple of experts on Bigfoot. How would that be? One of them, I guess, is a Bigfoot researcher. Would that be a good way to put it? I think it would. And the other is an interpreter of Bigfoot sounds, or put another way, Bigfoot language. And before the night is over, I suspect you're going to actually hear Bigfoot. So if that tantalizes you, then I suggest you stay right where you are. We'll break here and then bring forth our experts, all three of them. I'm Art Bell and this is Midnight in the Desert. I love this song. Absolutely love girl harmony, in fact, girls too. Gonna be good tonight, guys.
 
-[00:08:19] Ross Mitchell:  
+[00:08:19] Ross Mitchell (recording):  
 Take a walk on the wild side of midnight. From the kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:08:34] Art Bell:  
@@ -265,7 +265,7 @@ A recently discovered human ancestor may have used primitive tools and walked mu
 
 A report by the National Science Foundation has found that scientists in Antarctica really like to party. The audit warned of unpredictable behavior from scientists consuming massive amounts of alcohol. According to the report, intoxication led to fights, indecent exposure and employees arriving to work under the influence. 75% of disciplinary incidents reported were related to misuse of substances. While McMurdo Base has three bars and alcohol may be purchased at the Amundsen-Scott South Pole Station, it is illegal to partake in spirits during working hours. The new report may lead to mandatory breathalyzer tests for employees in the near future. This has been Amy Martin with Dark Matter Network News.
 
-[00:32:11] Ross Mitchell:  
+[00:32:11] Ross Mitchell (recording):  
 In that darkest time between dusk and dawn, from the high desert, it's Art Bell's Midnight in the Desert. Now, here's Art.
 
 [00:32:19] Art Bell:  
@@ -1311,7 +1311,7 @@ Right there, just seen him go right through there.
 [01:43:54] Art Bell:  
 All right, so now here's what we're gonna do, folks. We have two experts with us, one an investigator, the other a linguist, a crypto linguist at that, and a lot of experience with Bigfoot between them. So, if you have questions about what you've heard, oh, by all means, I'm going to open up the lines. We're headed shortly into a break, but I'm going to open up the lines. Our public number is you would dial a one and then area code 952-225-5278. Again, area code 952-225-5278. Now, if you have Skype on your iPhone 6, your Android, whatever it is, if you don't have Skype, download it. When you get it, just go to the add a contact part, and if you're in North America, meaning America or Canada, you would enter MITD51. That's MITD, as in Midnight in the Desert. MITD51. Then we'll be on your contact list. If you're outside the U.S. and Canada, it's MITD55. So with all of that information down, knowing we're ready to take calls, I invite you to pick up the phone and ask whatever you would like. But these are the clearest, wildest Bigfoot sounds I've ever heard in my life. We're going to replay that number one. That was awesome. I'm Art Bell and this is Midnight.
 
-[01:47:22] Ross Mitchell:  
+[01:47:22] Ross Mitchell (recording):  
 The clock strikes twelve, and Midnight in the Desert is pounding packets your way on the Dark Matter Digital Network. To call the show, please direct your finger digits to dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:47:38] Art Bell:  
@@ -1813,7 +1813,7 @@ What's Florida man up to this week? Apparently, a Libertarian Senate candidate f
 
 Wildlife may have made a big comeback at the Chernobyl exclusion site in the Ukraine. Elk, deer and wild boar within the Belarusian part of the exclusion zone have been found to be biologically similar to wildlife in four other uncontaminated nature reserves in nearby regions. Wolf numbers are now seven times higher in the zone than in other comparable areas. The wildlife are thought to be thriving from the absence of agriculture, forestry and hunting. The area is still deemed unsafe for human habitation. The vaguely blue-black Halloween Whopper by Burger King is reportedly turning excrement green. While the fast food chain won't reveal potential ingredient culprits, the Washington Post speculates that it is most likely caused by a combination of dyes in the bun. Have a strange story or a news tip? Email `amy@artbell.com`. This has been Amy Martin with Dark Matter Network News.
 
-[02:19:35] Ross Mitchell:  
+[02:19:35] Ross Mitchell (recording):  
 To initiate a dialogue sequence with Art Bell, please coordinate your phalanges and call 1-952-225-5278. That's 1-952-CALL-ART.
 
 [02:19:45] Art Bell:  
