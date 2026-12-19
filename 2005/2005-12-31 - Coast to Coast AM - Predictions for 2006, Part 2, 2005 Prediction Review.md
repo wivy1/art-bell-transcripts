@@ -158,7 +158,13 @@ And uses what impulse?
 It uses electrical impulse, and its electrical impulses come from the Earth. It's natural, and you don't need any moving parts. But that's how the spaceships work.
 
 [00:11:43] Art Bell:  
-Got it. All right. So NASA essentially locks on to what he feels ETs are using some kind of electrical impulse drive. Got it down number 69. And west of the Rockies, you're on the air. Hello. Hello. Going once.
+Got it. All right. So NASA essentially locks on to what he feels ETs are using some kind of electrical impulse drive. Got it down number 69. And west of the Rockies, you're on the air.
+
+[00:11:58] Caller 4 (Catherine):  
+Hello.
+
+[00:12:00] Art Bell:  
+Hello. Going once.
 
 [00:12:03] Caller 4 (Catherine):  
 Hello.
@@ -644,7 +650,13 @@ Do you really? Yeah. Right. Well, then dream on, brother.
 Okay.
 
 [00:28:24] Art Bell:  
-Okay. Thank you. See, that's exactly what I don't want. There's a perfect demonstration of what I don't want, and I'm not recording it. You know, you could tell right away. I mean, there's a certain glee in his voice. You could hear the glee in his voice as he delivered that. I mean, you knew damn well it wasn't something that some incredible something that really came to him in a vision. He sat back and cooked that baby up before he called. International line, you're on the air. Hello. Hello. Going once.
+Okay. Thank you. See, that's exactly what I don't want. There's a perfect demonstration of what I don't want, and I'm not recording it. You know, you could tell right away. I mean, there's a certain glee in his voice. You could hear the glee in his voice as he delivered that. I mean, you knew damn well it wasn't something that some incredible something that really came to him in a vision. He sat back and cooked that baby up before he called. International line, you're on the air.
+
+[00:28:58] Caller 12 (Randall):  
+Hello.
+
+[00:28:59] Art Bell:  
+Hello. Going once.
 
 [00:29:02] Caller 12 (Randall):  
 Hello.
@@ -722,7 +734,13 @@ Then you, dear lady, are an example of exactly the right way to do it.
 Oh, okay.
 
 [00:33:19] Art Bell:  
-Right. See, now we've had examples of both. Thank you very, very much, number 78. That's exactly how you do it. I mean, something comes to you. You don't just, you know, just pull something out of thin air just so you can get on the radio. But we're really we want what we want here is a very unusually high hit rate of well, very different sorts of things, and we're getting those kind of predictions this year. So I'm very pleased. Wildcard line, you're on the air. Hi. Hello. Yes. Hello.
+Right. See, now we've had examples of both. Thank you very, very much, number 78. That's exactly how you do it. I mean, something comes to you. You don't just, you know, just pull something out of thin air just so you can get on the radio. But we're really we want what we want here is a very unusually high hit rate of well, very different sorts of things, and we're getting those kind of predictions this year. So I'm very pleased. Wildcard line, you're on the air. Hi.
+
+[00:33:53] Caller 14 (George):  
+Hello.
+
+[00:33:53] Art Bell:  
+Yes. Hello.
 
 [00:33:55] Caller 14 (George):  
 Hello.
@@ -1560,7 +1578,13 @@ I hope you're wrong.
 It's only happened twice in my life, and you know this is the second time. So
 
 [01:10:01] Art Bell:  
-Got you. Thank you. Thank you. Thank you very much. That's starting to scare me a little. That all of a sudden did get put together in my head. All the people who have been making these predictions about bird flu and so forth, and or widespread disease, and then the sudden importance of Atlanta. I guess that hit me all at once. Wildcard line, you're on the air. Hi. Hello. Hello.
+Got you. Thank you. Thank you. Thank you very much. That's starting to scare me a little. That all of a sudden did get put together in my head. All the people who have been making these predictions about bird flu and so forth, and or widespread disease, and then the sudden importance of Atlanta. I guess that hit me all at once. Wildcard line, you're on the air. Hi.
+
+[01:10:27] Caller 28 (Anthony):  
+Hello.
+
+[01:10:27] Art Bell:  
+Hello.
 
 [01:10:28] Caller 28 (Anthony):  
 Oh, you talking to me?
