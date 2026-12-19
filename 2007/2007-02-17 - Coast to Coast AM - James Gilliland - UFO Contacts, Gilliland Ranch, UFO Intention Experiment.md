@@ -1207,9 +1207,12 @@ Yes.
 If you speak an extraterrestrial language, say something.
 
 [02:05:34] Caller 10 (Solomon):  
-All right, I will, and I want your listeners to concentrate on this because every time I do it, everybody sees something different. But I'll proceed.
+All right, I will, and I want your listeners to concentrate on this because every time I do it, everybody sees something different. But I'll do it.
 
-[02:05:44] Art Bell:  
+[02:05:43] Art Bell:  
+Proceed.
+
+[02:05:44] Caller 10 (Solomon):  
 Proceed.
 
 [02:05:45] Caller 10 (Solomon):  

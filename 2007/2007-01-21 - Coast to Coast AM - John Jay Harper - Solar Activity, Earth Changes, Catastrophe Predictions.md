@@ -648,7 +648,7 @@ Okay,
 But I, without any shadow of a doubt, and I would like to believe that we could prepare sufficient numbers of people so that that would not come to pass. But John, that's not the way the world works. And if you have something, and there's truly a cataclysm going on, well, gee, with Katrina we saw it, and with other disasters we've seen it. It quickly all goes wrong, John. And they try and take from those who have. Those who do not have will come to take what you have. And you say you're not-you know-you would share half of what you've got, right? You said that, but how many? How many times?
 
 [01:31:46] John Jay Harper:  
-Yeah, what you have to do, Art, I think, is-you know-you have to find areas that are so isolated at the moment that may seem even undesirable to a lot of people. I'm talking about-you know-having a perimeter of-you know-almost like you do with Death Valley. I mean, that's just-you know-that's just a natural buffer. That's what I'm talking about. Not talking about perimeter fences. I'm talking about a natural landscape that would be so rustic and so rugged. And if you put yourself in the middle of it, and you could sustain yourself, you know, that would be, in my opinion, the ideal situation where you're living in an environment that you love anyway, and you're doing more. You might say what the Native American community does on reservations today in remote parts of this country, in the you know, in the Southwest, for example, or in the Northwest.
+Yeah, what you have to do, Art, I think, is-you know-you have to find areas that are so isolated at the moment that may seem even undesirable to a lot of people. I'm talking about-you know-having a perimeter of-you know-almost like you do with Death Valley. I mean, that's just-you know-that's just a natural buffer. That's what I'm talking about. I'm not talking about perimeter fences. I'm talking about a natural landscape that would be so rustic and so rugged. And if you put yourself in the middle of it, and you could sustain yourself, you know, that would be, in my opinion, the ideal situation where you're living in an environment that you love anyway, and you're doing more. You might say what the Native American community does on reservations today in remote parts of this country, in the you know, in the Southwest, for example, or in the Northwest.
 
 [01:32:32] Art Bell:  
 I'm talking about a clear field of fire, John.
@@ -872,7 +872,7 @@ And so that would be, you know, like in Wisconsin, where this lady is from, and 
 All right, east of the Rockies. Hi there, John. I think it is in Illinois. You're on with John Jay Harper.
 
 [02:03:14] Caller 9 (John):  
-Calling from Springfield, Illinois. Hey, Art. Hey, John.
+I'm calling from Springfield, Illinois. Hey, Art. Hey, John.
 
 [02:03:17] John Jay Harper:  
 Hey, John.

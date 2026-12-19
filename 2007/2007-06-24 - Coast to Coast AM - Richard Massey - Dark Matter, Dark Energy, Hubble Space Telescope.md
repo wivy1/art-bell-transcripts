@@ -431,7 +431,13 @@ Really,
 And then yeah, this all really strikes me as you know there are places of the universe that you know you think it's a long way to drive across America, and you know there's empty tracts of land where there's nothing to see for a long way. Driving across the universe is a heck of a long way, and there's these patches of land that would take millions, well billions of years to drive across at the speed of light, and there's absolutely nothing in them at all.
 
 [00:47:34] Art Bell:  
-Well, then, okay, then how should we think of dark matter? Should we think of it as kind of, you know, a fog which you'd be very familiar with in Great Britain that sort of comes and goes? In other words, patches of dark matter. If it were visible, do you think we would see patches of dark matter?
+Well, then,
+
+[00:47:35] Richard Massey:  
+Absolutely nothing.
+
+[00:47:35] Art Bell:  
+Okay, then how should we think of dark matter? Should we think of it as kind of, you know, a fog which you'd be very familiar with in Great Britain that sort of comes and goes? In other words, patches of dark matter. If it were visible, do you think we would see patches of dark matter?
 
 [00:47:57] Richard Massey:  
 Yeah. How did you know? Actually, outside the window,
