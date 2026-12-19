@@ -902,7 +902,7 @@ I was the training officer for a while, as well as the trainer.
 Because Ed Dames also says he had that in, you know, that was in his too.
 
 [01:04:18] Lyn Buchanan:  
-Yeah, when he came into the unit, you know, he claims he was my trainer. I had been training and was the training officer and the trainer when he came into the unit. In line for a promotion to major, but he needed to work in a major's slot. Well, training officer is a major's slot, and so I very gladly gave up that slot to him.
+Yeah, when he came into the unit, you know, he claims he was my trainer. I had been training and was the training officer and the trainer when he came into the unit. He was in line for a promotion to major, but he needed to work in a major's slot. Well, training officer is a major's slot, and so I very gladly gave up that slot to him.
 
 [01:04:43] Art Bell:  
 Oh, oh, I see.

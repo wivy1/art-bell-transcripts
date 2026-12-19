@@ -219,7 +219,7 @@ Yeah.
 Not fault.
 
 [00:30:53] Caller 4:  
-Yeah. And I think it's going to happen, but the thing is, people just got to keep their heads, you know, and get out as quick as they can so they don't lose everything. But not for people to panic, which that could happen.
+Yeah. And I think it's going to happen, but the thing is, people just got to keep their heads, you know, and get out as quick as they can so they don't lose everything. But not for people to panic. I wish that could happen.
 
 [00:31:06] Art Bell:  
 Well, I- Yeah, I don't know. The president, when the market falls precipitously, our president always gets on the air and says, "The economy is sound," and he's always been right so far. However, there are a number of areas in which our economy now is basically teetering. The dollar isn't doing so well, and economies, and the best economies, and the biggest economies in the world, are no longer here in the U.S. So, you know, things are changing, and it all bears watching. West of the Rockies, you're on the air. Hi.
