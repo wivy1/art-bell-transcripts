@@ -1641,7 +1641,13 @@ Thank you.
 I got a question about turning the energy that can be derived from the atmosphere to hydrolyze water and make the hydrogen that we need for fueling our machine.
 
 [02:25:25] Art Bell:  
-That's a pretty good question. In other words, hydrogen is has requires power to have it made, right? Right. And so he's talking about using the kind of energy you're talking about, James, to power that process.
+That's a pretty good question. In other words, hydrogen is has requires power to have it made, right?
+
+[02:25:33] Caller 8 (Dave):  
+Right.
+
+[02:25:34] Art Bell:  
+And so he's talking about using the kind of energy you're talking about, James, to power that process.
 
 [02:25:40] James McCanney:  
 To separate water. Yes. Yeah. Of course, every time you use another process, there's an inefficiency there.

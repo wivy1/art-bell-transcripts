@@ -1895,7 +1895,13 @@ Of replicants.
 Of replicants. Replicants are are far above the level of the government or the shadow government.
 
 [02:13:47] Art Bell:  
-Wow, that's really up there above the shadow government. Yeah. Well, there's always somebody whose boss has a boss. You always got a boss, somebody a little bit higher, right?
+Wow, that's really up there above the shadow government.
+
+[02:13:50] Robert D. Miles:  
+Yeah.
+
+[02:13:53] Art Bell:  
+Well, there's always somebody whose boss has a boss. You always got a boss, somebody a little bit higher, right?
 
 [02:13:58] Robert D. Miles:  
 Yeah, that's right.

@@ -59,7 +59,13 @@ I just would have guessed. I don't know. Maybe the clothing, what you can see of
 Right, right.
 
 [00:18:28] Art Bell:  
-The apparition, by the way, for those of you who cannot see the page, is incredible. It's caught in a window, and it's about half. No, it's about three quarters here, and about one quarter somewhere else. Right. I guess that's the right way to put it. At any rate, continue, please, Blake.
+The apparition, by the way, for those of you who cannot see the page, is incredible. It's caught in a window, and it's about half. No, it's about three quarters here, and about one quarter somewhere else.
+
+[00:18:42] Blake Wylie:  
+Right.
+
+[00:18:43] Art Bell:  
+I guess that's the right way to put it. At any rate, continue, please, Blake.
 
 [00:18:47] Blake Wylie:  
 Yes. Well, she says that they walk out of the woods, walk around in their backyard for a few minutes. They can stand there, as this one apparently is doing, and then eventually just walk back into the woods and disappear. Behind her house, there are a couple of houses across a field behind her house, and there's just basically woods back there.

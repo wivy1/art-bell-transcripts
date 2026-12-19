@@ -299,7 +299,13 @@ Yes.
 Chaos.
 
 [00:27:20] Art Bell:  
-Yes. Okay. Yes. You say growing public awareness and acceptance of UFO and crop circle phenomena are a threat to governments at large. The likely concern may have been that a contact event would be socially destabilizing and lead to global panic and strife as citizens place greater credibility in the extraterrestrial messages than those of their own governments.
+Yes. Okay.
+
+[00:27:20] Marshall Masters:  
+Yes.
+
+[00:27:21] Art Bell:  
+You say growing public awareness and acceptance of UFO and crop circle phenomena are a threat to governments at large. The likely concern may have been that a contact event would be socially destabilizing and lead to global panic and strife as citizens place greater credibility in the extraterrestrial messages than those of their own governments.
 
 [00:27:43] Marshall Masters:  
 Yes. And then you are also going to have the people who just do not handle the news all that well.
@@ -1582,7 +1588,13 @@ Generally, you think women? Expose themselves so much. Women? Oh, I've got it. A
 A little bit more.
 
 [01:40:51] Art Bell:  
-Boy, I don't know. I don't know. You know, I've seen the way they dress over there. Then I've seen the way they dress here. Right. And that alone might be worth fighting a war over. Well, anyway, listen. I appreciate your call and your concern, but I got to go. Thank you very much. I guess I have nothing more to say about that. First time caller line, you're on the air. Hello.
+Boy, I don't know. I don't know. You know, I've seen the way they dress over there. Then I've seen the way they dress here. Right. And that alone might be worth fighting a war over. Well, anyway, listen. I appreciate your call and your concern, but I got to go. Thank you very much.
+
+[01:41:07] Caller 17 (Mary):  
+I don't know.
+
+[01:41:12] Art Bell:  
+I guess I have nothing more to say about that. First time caller line, you're on the air. Hello.
 
 [01:41:16] Caller 18:  
 Oh, oh, is this Art Bell?
