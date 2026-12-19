@@ -668,7 +668,7 @@ And I've been- I'm telling you, Art. Since you initially mentioned the random nu
 Actually, sir, I did. Of course, because of the 9/11 spike or Wow signal, whatever you want to call it, that did cause me to get back into it. But I've been messing with this for years now. I've had this PEAR program that I've been using for years, so I've been interested in this for a long, long time.
 
 [00:31:38] Caller 10 (Mike):  
-Is that PEAR software something that available?
+Is that PEAR software something that's available on the network?
 
 [00:31:40] Art Bell:  
 No, sadly, it was free. They were actually giving it away as part of a mass experiment at one point, but that has now ended, and it's no longer available on the net.
