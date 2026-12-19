@@ -215,7 +215,7 @@ It's fun and it stops traffic. So every time I take it out, I get some visitatio
 [00:20:46] Art Bell:  
 Yeah, sure does. All right. Well, thank you very much. I've got a couple of little electric carts, and they go right into the bins under the RV, and then we ride those round wherever we might be, and they too get stares. People go, "Wow, what's that?"
 
-[00:21:06] Ross Mitchell:  
+[00:21:06] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell.
 
 [00:21:09] Art Bell:  
@@ -601,7 +601,7 @@ Right. Just to tie it into the field, I would just like to propose that your lis
 [00:39:15] Art Bell:  
 All right, I've got it. Well, you can't - look, It's entirely possible. You know, who knows what happens when you fling an idea out over a radio program like this, where you're reaching millions and millions of people, even if you're not trying to suggest an experiment and try not trying to suggest thought en masse in any certain pattern. The mere suggestion of considering the item itself may be sufficient to affect it. These are all things that I'm considering, and that's just virtually what that man was saying. That perhaps the mere introduction of the fact that our, the idea that our magnetosphere was getting clobbered, affected what immediately changed about it. I don't know. This whole consciousness thing has got me by the throat, and it's squeezing. Good morning, William A. Tiller, coming up after the break from the High Desert, in the middle of the darkness. This is Coast to Coast AM.
 
-[00:40:31] Ross Mitchell:  
+[00:40:31] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:40:39] Art Bell:  
@@ -1339,7 +1339,7 @@ Well, it should be, but the establishment doesn't want to hear about this stuff.
 [01:18:54] Art Bell:  
 Why not? Well, we'll get to that when we get back. I do need to understand that when you have experiments that you can replicate, indicating that consciousness and intent perhaps can move mountains. You've got a tiger by the tail.
 
-[01:19:18] Ross Mitchell:  
+[01:19:18] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:19:25] Art Bell:  
@@ -1849,7 +1849,7 @@ Oh yes, absolutely. I didn't. I should have thought of it, but I didn't think of
 [01:57:18] Art Bell:  
 Well, when we get back, I'd like the audience an opportunity to ask questions. It will be interesting to see how many of them were able to stay with you enough to understand the incredible import of the information that you've dispensed tonight. Hold on, Professor. When we get back, that's exactly what we'll do. So those of you who have managed to stay on board through a couple tough times there, as we got into some minutia of the physics behind this, those of you who understand the import of all this, well, no doubt you'll have questions, and this professor definitely has the answers. I'm Art Bell.
 
-[01:58:04] Ross Mitchell:  
+[01:58:04] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:58:12] Art Bell:  

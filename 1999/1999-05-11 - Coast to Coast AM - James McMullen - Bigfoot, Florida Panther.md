@@ -1546,7 +1546,7 @@ Which ones are they? I'm trying to remember what I-
 Well, there's a picture of you in the center. There's a duck in the picture in the center. It looks like a duck.
 
 [01:51:56] James McMullen:  
-Oh yeah, I see. I got-
+Oh yeah, I see. I got you.
 
 [01:51:58] Art Bell:  
 There's a panther in the upper left-hand corner and the bottom right-hand corner.
