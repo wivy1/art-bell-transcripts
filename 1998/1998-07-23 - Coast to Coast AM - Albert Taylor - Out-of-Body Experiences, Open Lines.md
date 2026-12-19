@@ -836,7 +836,10 @@ Okay, excuse me a second. We are having we have a severe lightning and thunderst
 Sounds like a plan.
 
 [01:09:56] Art Bell:  
-All right, stay right there.        All right, we are going to we're going to try to stay on the air here. We have a very very very severe lightning storm directly above us, and we're taking hits very close to the house. And of course, as you know, I'm in radio, and I have towers high in the air, and it's probably inviting the lightning down. It's like saying, "Here you go, here's the place, fire away." And it's been doing that, and we've been getting strikes extremely close. But I guess we are still on the air. I think we're still on the air. My goodness, life is interesting. Albert, are you there?
+All right, stay right there.
+
+[01:11:17] Art Bell:  
+All right, we are going to we're going to try to stay on the air here. We have a very very very severe lightning storm directly above us, and we're taking hits very close to the house. And of course, as you know, I'm in radio, and I have towers high in the air, and it's probably inviting the lightning down. It's like saying, "Here you go, here's the place, fire away." And it's been doing that, and we've been getting strikes extremely close. But I guess we are still on the air. I think we're still on the air. My goodness, life is interesting. Albert, are you there?
 
 [01:11:59] Albert Taylor:  
 Yes, I am.

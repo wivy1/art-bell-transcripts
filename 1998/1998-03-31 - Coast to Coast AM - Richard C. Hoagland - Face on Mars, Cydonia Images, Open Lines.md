@@ -1334,7 +1334,7 @@ All right, let's do that, and then we'll get to the audience. We'll be right bac
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now, here again is Art
 
 [02:25:36] Art Bell:  
-Indicting NASA. Wow. We'll get back to Richard in a moment. Hopefully, your calls shortly. Go. You've got nothing to lose but the pain. Well, all right. Back now to Richard C. Hoagland in New Mexico, and by the way, I can hear in my headphones. I get this little tiny buzz when it rains. It's the rain has begun here in the desert, which already is turning lush and green as it ought not be. Richard, the rain in Spain
+Indicting NASA. Wow. We'll get back to Richard in a moment. Hopefully, your calls shortly. Well, all right. Back now to Richard C. Hoagland in New Mexico, and by the way, I can hear in my headphones. I get this little tiny buzz when it rains. It's the rain has begun here in the desert, which already is turning lush and green as it ought not be. Richard, the rain in Spain
 
 [02:26:06] Richard C. Hoagland:  
 Falls mainly on the satellite antenna.
