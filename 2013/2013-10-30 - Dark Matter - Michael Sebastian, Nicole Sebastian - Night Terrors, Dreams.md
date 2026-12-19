@@ -1463,10 +1463,10 @@ Okay, thank you very much. Thank you for calling. I've got a theory about this, 
 Yeah, and that's I would agree. I think you're right on the money, and I think it's interfering with the EMFs that come off of the computer and TV and cell phones, low radio frequency, actually interfere with the electromagnetic fields surrounding the body. You can call it our auric field, but it's a you know we can measure it. It's a field, and with the breakdown of that, or the interference of that, we are starting to pick up more radically on the other energies that exist all around us, all the time. We're like fish in a sea, and we don't realize that there's other entities or beings or vibrations or frequencies in there with us. Now we're starting to pick up on it because of our exposure to some of the technology that we previously never had.
 
 [02:36:30] Art Bell:  
-There you go. Let's go to Tammy in Missouri. Hi, Tammy.
+There you go. Let's go to Tammy in Missouri. Hi, Tammy. Hi, Tammy.
 
 [02:36:36] Caller 8 (Tammy):  
-Hi, Tammy. How are you tonight, Art?
+How are you tonight, Art?
 
 [02:36:39] Art Bell:  
 Fine.
