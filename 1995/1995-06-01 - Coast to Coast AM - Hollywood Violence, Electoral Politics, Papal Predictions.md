@@ -710,146 +710,206 @@ If he can't make decisions now, what good will he do if he is elected? Which I d
 [00:59:36] Art Bell:  
 Well, frankly, thank you. I don't really like either possibility, and I'm hoping for something else. You're on the air.
 
-[00:59:45] Art Bell:  
-Let me see if I can get this now. Dear Art, shame on you for implying all or even most women would react nicely to a fur coat. The man gave me anything with fur on it, I'd feel like retching all night long. Oh no, it's worse. She said, " I, I, it's not retching. I would feel like reacting All night, like Lorena Bobbitt. Oh, that's terrible. Then she says, " Welcome back." Signs that, Liberal Sue in Illinois. P.S. You're right about Bob Dole. Well, just let me remember that, Sue. You know, I I think most women, not, and I I stick with that. Most women, I think, would very much enjoy a fur coat, Sue. But certainly after what you've said, far be it from me to give you anything with even a little hair on it. I mean, I just I'd brush it all off, whatever it is I ever gave you, Sue. That's a liberal name, Sue. I'm waiting for to call in.
+[00:59:45] Caller 13 (Eric):  
+Yeah, hi Art. This is Eric in Bellingham.
 
-[01:02:02] Art Bell:  
-Good morning, everybody. Good to be here. I'm Art Bell, and we're raging through the nighttime with five hours of unscreened, unpredictable, spontaneous talk radio. West of the Rockies, you're next. Good morning. You're on the air.
+[00:59:47] Art Bell:  
+Hello, Eric.
 
-[01:02:17] Caller 13:  
-Hello, Art.
+[00:59:48] Caller 13 (Eric):  
+How's it going?
 
-[01:02:18] Art Bell:  
-Hello.
+[00:59:48] Art Bell:  
+Fine.
 
-[01:02:19] Caller 13:  
-How are you?
+[00:59:50] Caller 13 (Eric):  
+I was watching a thing with Newt Gingrich. I think I believe he was on. I don't think it was Nightline. It was on one of the major networks. So it was while you were out of town.
 
-[01:02:20] Art Bell:  
-I'm fine.
-
-[01:02:21] Caller 13:  
-Well, I just had a couple of questions for you. Well, actually, one thing. The guy who's calling about the satellite delay,
-
-[01:02:26] Art Bell:  
+[00:59:59] Art Bell:  
 Yes.
 
-[01:02:27] Caller 13:  
+[00:59:59] Caller 13 (Eric):  
+While you're on vacation.
+
+[01:00:00] Art Bell:  
+Right.
+
+[01:00:01] Caller 13 (Eric):  
+And he was asked straight out if he planned on running for president, and he had said no, that he plans on sticking, staying as speaker,
+
+[01:00:11] Art Bell:  
+Right.
+
+[01:00:12] Caller 13 (Eric):  
+Focusing on his accomplishments as speaker.
+
+[01:00:14] Art Bell:  
+I know.
+
+[01:00:15] Caller 13 (Eric):  
+Oh, okay.
+
+[01:00:16] Art Bell:  
+Well, I know. I know he said that.
+
+[01:00:18] Caller 13 (Eric):  
+Okay. Yeah. That I. You know, I wasn't too sure people were clear on that, but man, I tell you, that would be a good race. I had a opportunity to watch him speak on C-SPAN in a he was speaking in front of a bunch of realtors, which would anybody else would have been a boring type thing to watch, but man, I was just captured by what he had to say.
+
+[01:00:41] Art Bell:  
+Look, the guy has an intellect.
+
+[01:00:42] Caller 13 (Eric):  
+He is
+
+[01:00:43] Art Bell:  
+Absolutely no deny. Love the guy or hate his guts, you've got to admit he's an intellect.
+
+[01:00:47] Caller 13 (Eric):  
+Yeah, he's he's brilliant. And when this thing was over with, I couldn't believe that I wanted to hear more. You know, and he's talking about you know the economy and raising or lowering interest rates for you know houses and whatnot. But he he was able to go on about some of the other political aspects. I aspects. I thought it was quite fascinating, actually.
+
+[01:01:07] Art Bell:  
+Well, I'm sure it was, and he certainly is, sir. And I hope, you know, I've got my fingers crossed. He has said no Shermanesque-like statements, and that always leaves the door open. In the last couple days, he's he's made some statements indicating he might be beginning to think about it again. Well, he should.
+
+[01:01:25] Art Bell:  
+Let me see if I can get this now. Dear Art, shame on you for implying all or even most women would react nicely to a fur coat. The man gave me anything with fur on it, I'd feel like retching all night long. Oh no, it's worse. She said, " I, I, it's not retching. I would feel like reacting All night, like Lorena Bobbitt. Oh, that's terrible. Then she says, " Welcome back." Signs that, Liberal Sue in Illinois. P.S. You're right about Bob Dole. Well, just let me remember that, Sue. You know, I I think most women, not, and I I stick with that. Most women, I think, would very much enjoy a fur coat, Sue. But certainly after what you've said, far be it from me to give you anything with even a little hair on it. I mean, I just I'd brush it all off, whatever it is I ever gave you, Sue. That's a liberal name, Sue. I'm waiting for to call in.
+
+[01:03:42] Art Bell:  
+Good morning, everybody. Good to be here. I'm Art Bell, and we're raging through the nighttime with five hours of unscreened, unpredictable, spontaneous talk radio. West of the Rockies, you're next. Good morning. You're on the air.
+
+[01:03:57] Caller 14:  
+Hello, Art.
+
+[01:03:58] Art Bell:  
+Hello.
+
+[01:03:59] Caller 14:  
+How are you?
+
+[01:04:00] Art Bell:  
+I'm fine.
+
+[01:04:01] Caller 14:  
+Well, I just had a couple of questions for you. Well, actually, one thing. The guy who's calling about the satellite delay,
+
+[01:04:06] Art Bell:  
+Yes.
+
+[01:04:07] Caller 14:  
 Basically, that would be a result of the signal having to travel farther, wouldn't it? 23,000 miles up and back. I mean, that's a lot further than any landline would have to go.
 
-[01:02:39] Art Bell:  
+[01:04:19] Art Bell:  
 Well, it is, but they also get those delays with landline as well. Sure. And a lot of times it'll produce very annoying echo, and they've got a lot of equipment to combat that. So I'm really not sure. I know that sometimes we get great connections from Alaska. Sometimes we get very poor connections with a great deal of delay. Where where are you?
 
-[01:03:01] Caller 13:  
+[01:04:41] Caller 14:  
 Actually, I'm in Santa Barbara.
 
-[01:03:02] Art Bell:  
+[01:04:42] Art Bell:  
 Santa Barbara. Well, see, there's no delay at all.
 
-[01:03:04] Caller 13:  
+[01:04:44] Caller 14:  
 No problem. Hey, last night I heard a woman call, and she said she found recently a brother in North Carolina that was given up to adoption, et cetera, et cetera, and she asked what frequency he could hear on, and then she had another question, and you said you'd come back at the top of the hour or after the news and answer it. I'm not sure I ever heard that, and I forgot what her question was, but I remembered.
 
-[01:03:25] Art Bell:  
+[01:05:05] Art Bell:  
 It was were the psychic hairs on the back of my neck standing up.
 
-[01:03:29] Caller 13:  
+[01:05:09] Caller 14:  
 Earthquakes.
 
-[01:03:29] Art Bell:  
+[01:05:09] Art Bell:  
 Mm-hmm.
 
-[01:03:30] Caller 13:  
+[01:05:10] Caller 14:  
 Okay, well, basically, what I was calling about was that I consider myself pretty much a typical Republican, a mix of your moderate to conservative, and maybe some surprisingly, I don't know, you could probe me and find maybe some liberal type leanings, but basically a middle of the road Republican, and I agree with you that Bob Dole. I don't. Basically, I don't think he he would end up being a viable candidate because I don't think we should fool ourselves. The real trick here.
 
-[01:04:01] Art Bell:  
+[01:05:41] Art Bell:  
 Well, so what's going on? Here I am with that view, and you with that view. You've just described yourself about the way I describe myself, and yet all the polls show Bob Dole. I mean, is so far out in front. It's not even funny. So we are not typical.
 
-[01:04:18] Caller 13:  
+[01:05:58] Caller 14:  
 Well, if I can use the sports analogy, baseball. You you start off kind of at one angle, and you end up going to the right, and you come all the way around. You end up coming to home. It ends up being the middle. Now, baseball, or I mean, basketball and football, they end up switching sides at the half, so you can't really use that. So let's say the Republicans end up going to, you know, lead off, and they to end up towards first base. So I guess that means Democrats run the bases backwards, as far as I'm concerned. But what I'm saying is that it's everything's geared towards the people that vote.
 
-[01:04:50] Art Bell:  
+[01:06:30] Art Bell:  
 I hate baseball. You shouldn't use baseball analogies.
 
-[01:04:54] Caller 13:  
+[01:06:34] Caller 14:  
 Well, it's the only thing that seems to be fitting for me, but I'm disenchanted with it myself. But let me just get back to the what I'm trying to say is that not very many people vote, frankly, and it's it seems to me a bit of a game in that there's the posturing. You start off on one degree and you come around towards the middle. Even some astute politicians such as Truman and Nixon recognized the fact that you start off leaning, say Nixon would be towards the right a bit, and then you end up coming towards the middle to win it.
 
-[01:05:22] Art Bell:  
+[01:07:02] Art Bell:  
 Yeah.
 
-[01:05:23] Caller 13:  
+[01:07:03] Caller 14:  
 Now I just see where where Dole is positioning himself too early, way too far right, to where that leaves a lot of room for Clinton to slide over in the middle and easily win the thing.
 
-[01:05:34] Art Bell:  
+[01:07:14] Art Bell:  
 Well, that's a very good point. Thank you. What what you have to do generally is, as you're headed toward the convention and the nomination, you do have to go either very far right or very far left, because those are generally the delegates and the people who attend the conventions. They're very, very much at the extreme. And then after that, when you get into the real campaign, you got to pull yourself back to the center.
 
 So that is right. It's just that somehow, somehow, what Bob Dole did yesterday seemed. God, I hate doing this. Insincere. Now that's a very rough word, and it may well be that Bob Dole does feel somewhat this way, but it seemed like a purely political blast with one particular intent that was to attract the religious right as much as possible from Pat Buchanan, who, by the way, I think is the genuine article. I don't even like saying that. I mean, Bob Dole is a genuine article in the sense that he is a a good man with a lot of distinguished service to the United States and a great war record and a hell of an individual and a very brave person and he's all of that. I just don't think that he's the right man to run against Bill Clinton. And to me, that's important, because as I sit here contemplating the possibility of another four years of Bill Clinton, the psychic hairs and the political hairs, and even the hair hairs, all stand up on the back of my neck. On the first-time caller line, you are on the air.
 
-[01:07:17] Caller 14 (Cindy):  
+[01:08:57] Caller 15 (Cindy):  
 Yes, Art. I wanted to ask a couple questions, and I'll take my answer off the air.
 
-[01:07:22] Art Bell:  
+[01:09:02] Art Bell:  
 Okay.
 
-[01:07:22] Caller 14 (Cindy):  
+[01:09:02] Caller 15 (Cindy):  
 I'm calling from San Francisco. My name is Cindy. I'm listening on KSFO.
 
-[01:07:26] Art Bell:  
+[01:09:06] Art Bell:  
 Oh, the big one up there. Yes, Cindy.
 
-[01:07:28] Caller 14 (Cindy):  
+[01:09:08] Caller 15 (Cindy):  
 Yeah, I wanted to know when's the next time you're going to have Mr. Scallion on, and in your opinion, do you think that the scenario, the latest one he predicted, has began since the earthquake in Russia happened?
 
-[01:07:43] Art Bell:  
+[01:09:23] Art Bell:  
 All right, thank you. Let's see. Next time I'm going to have Mr. Scallion on. Well, I don't know. We just we did a gigantic show with him, as you know, not long ago, four hours, four hours. It's the longest interview ever given to anybody by Gordon Scallion. So we'll wait a little while. I mean, Gordon will come back on if I ask him to.
 
 And now that may be influenced by what happens with this cycle. Now, the earthquake in Russia, about 30 miles from the Japanese coast, may well be, and according to Gordon Scallion, may well be the beginning of the cycle of the larger quakes. If it is, and if I see this cycle progress as we all fear that it might, then let me put it to you this way: before the cycle gets past South America, I will have Gordon Michael Scallion back on. Depend on it. So I'm watching the present cycle very carefully, and we will see. How's that for an answer? Best I can do. East of the Rockies, you're on the air.
 
-[01:08:56] Caller 15 (Craig):  
+[01:10:36] Caller 16 (Craig):  
 Hi, Art. This is Craig in Memphis, listening on WMC.
 
-[01:08:59] Art Bell:  
+[01:10:39] Art Bell:  
 Hi, Craig. Hey,
 
-[01:09:00] Caller 15 (Craig):  
+[01:10:40] Caller 16 (Craig):  
 I heard that Bob Dole mentioned the movie True Romance.
 
-[01:09:03] Art Bell:  
+[01:10:43] Art Bell:  
 He did. I've not yet seen it.
 
-[01:09:05] Caller 15 (Craig):  
+[01:10:45] Caller 16 (Craig):  
 I've seen it, and it was great. It really didn't have that much sex in it, I bet it was. It was very violent, like all the Tarantino's movies. But I tell you what would I think would be interesting and probably won't happen. You know, Bridges of Madison County is going to be a smash.
 
-[01:09:24] Art Bell:  
+[01:11:04] Art Bell:  
 That's what they say.
 
-[01:09:25] Caller 15 (Craig):  
+[01:11:05] Caller 16 (Craig):  
 Well, and what does it deal with? You know, it deals with a woman having an affair.
 
-[01:09:31] Art Bell:  
+[01:11:11] Art Bell:  
 Well, say I didn't know that. I'm sorry. I don't know much about it.
 
-[01:09:34] Caller 15 (Craig):  
+[01:11:14] Caller 16 (Craig):  
 Well, I mean, well, that's just what I've heard, but I haven't read it myself. But it, you know, as far as morality and all, you won't hear anybody attacking that. I don't think, and it's, you know, very popular.
 
-[01:09:47] Art Bell:  
+[01:11:27] Art Bell:  
 Well, I I think the the ones he picked were easy targets. I think that I'm sorry, but I think that it was just a sort of a political thing for Bob Dole to do, and because I think that it makes me less interested in Bob Dole. I mean, there's a lot of really important issues right now that Bob Dole could have used his present forum to pound on. I mean, really important stuff. Bosnia comes to mind. Leadership in a situation like Bosnia comes to mind. There are just all kinds of things: the welfare state, the fact that Clinton really hasn't done anything, health care, all kinds of issues. Bob Dole could have used the forum to pound on, but he took an easy shot and he did it for an apparent. To me, it was very transparent.
 
-[01:10:36] Caller 15 (Craig):  
+[01:12:16] Caller 16 (Craig):  
 There's one other thing I wanted to mention. Back when Perot was running for president, I pretty much liked a lot of what he was saying, and I was glad to hear someone you know first start talking about deficit spending,
 
-[01:10:48] Art Bell:  
+[01:12:28] Art Bell:  
 Right.
 
-[01:10:49] Caller 15 (Craig):  
+[01:12:29] Caller 16 (Craig):  
 Which you know it was a brand new topic. But the thing that got me disenchanted with him was there was some kind of neighborhood that had a real bad drug problem somewhere in Texas, and his he said you know just give me a couple weeks and I'll solve it, and San Ali would you know just block it off and go door to door. And
 
-[01:11:09] Art Bell:  
+[01:12:49] Art Bell:  
 I remember that.
 
-[01:11:10] Caller 15 (Craig):  
+[01:12:50] Caller 16 (Craig):  
 And that is when I was like, no way. I mean, everything else about him, you know, even though he was kind of quirky and crazy, I liked it. But then the thought of someone just you know of police state in this one little place, but you know things like that can just keep happening, and that's when I was. That's when he lost me.
 
-[01:11:28] Art Bell:  
+[01:13:08] Art Bell:  
 I appreciate your call, sir. Thank you. Yeah, I remember that. I remember that statement. As a matter of fact, I liked Ross Perot for the most part. Ross Perot is kind of crazy. Ross Perot is a bomb thrower. Ross Perot is a man who will say exactly what's on his mind. Ross Perot is somebody who would have shaken up Washington in a way it's never been shaken up before, and it would have done a lot more good for Washington than Bill Clinton's done in the years he's been there.
 
 I voted for Ross Perot. I agonized about that. I mean, I got so angry at Ross Perot when he dropped out, I could almost not go on the air. I was red faced, and then the campaign went on and on and on. I'm looking at George Bush and I'm looking at Bill Clinton. I'm going, I just can't do it. Got to sleep at night, and so I went for Ross Perot. And I can see a scenario building this time when I would go for a third party candidate. Maybe. It depends on who the Republican nominee is. If it's Bob Dole, I may have a problem. Yeah, we'll see.
@@ -858,123 +918,123 @@ I tell you, Newt Gingrich and Bill Clinton. Now there you'd have an election. Th
 
 First time caller line, you're on the air.
 
-[01:13:09] Caller 16:  
+[01:14:49] Caller 17:  
 Yeah, hi, Art. Let me turn my radio off here real quick.
 
-[01:13:12] Art Bell:  
+[01:14:52] Art Bell:  
 Thank you.
 
-[01:13:13] Caller 16:  
+[01:14:53] Caller 17:  
 I I really enjoy your show. It gives me a lot to think about during the daytime. And something I was thinking about: Have you seen the movie The Lion King?
 
-[01:13:24] Art Bell:  
+[01:15:04] Art Bell:  
 No, but I would like to.
 
-[01:13:26] Caller 16:  
+[01:15:06] Caller 17:  
 Yeah, it's a good movie. It's a good family movie. Disney always had a little dark side in their pictures. Anyway, my eight-year-old boy, he was noticing that when the bad lion, his name is Scar, took over the kingdom.
 
-[01:13:41] Art Bell:  
+[01:15:21] Art Bell:  
 Yeah.
 
-[01:13:41] Caller 16:  
+[01:15:21] Caller 17:  
 The kingdom it went to crap. It just everything died. There was no water. And he he told me that he thought it was similar to the way Bill Clinton was running America.
 
-[01:13:53] Art Bell:  
+[01:15:33] Art Bell:  
 But like the bad Lion King, huh?
 
-[01:13:56] Caller 16:  
+[01:15:36] Caller 17:  
 Right. Yeah.
 
 And he was he was real attentive about that. And he also said that Bill Clinton's like yesterday's newspaper. What he says today doesn't matter tomorrow.
 
-[01:14:07] Art Bell:  
+[01:15:47] Art Bell:  
 Well, that's true. Thank you very much for the call. I agree with that. Look at his statements of the last few days. It's kind of like, well, we're not going to put ground troops in Bosnia. Then, well, maybe under these conditions, we will put ground troops in Bosnia. Then the next day, no, we're not going to put ground troops in Bosnia. We'd get a lot of, we'd spill a lot of blood. Now it's all in the space of count them one, two, three days. I have given up. I really, really have given up listening to Bill Clinton. I just simply don't believe anything he's got to say anymore. It's all contingent on what the reaction is. Apparently, he just does not make decisions that he sticks with, or that he really see. I guess what I want, and it's the same complaint I have with Bob Dole. I want somebody who really believes what he's saying. I think that's what attracted me to Perot. Wild a man as he was, the guy believed what he was saying. A lot of what he said was very good too. He had the strength of his convictions. That's what I liked about Ronald Reagan. The strength of his convictions. Who have we seen lately like that? I even have complaints about Gingrich, but he's pretty good. I have complaints about. I'll tell you another man with the strength of his convictions is Pat Buchanan. There's no question about it. I like Buchanan. I just don't think he's going to be able to do it. But if he begins to catch fire, and I would do whatever I could to do- could do to help, I'd be in there plugging away for Pat Buchanan. In the meantime, I'll say it again, Gingrich, Clinton, there you've got a real election.
 
 West of the Rockies, you're on the air. Hi.
 
-[01:16:03] Caller 17:  
+[01:17:43] Caller 18:  
 I just fucked up. I beg your pardon. Art. Yeah, I'm sorry. I was playing with the phone, and I thought you were part of it. Hey, and yeah, when you visit over into China, do they have all the controversies like they do here with their government, or because they're communist, they're just quiet about it?
 
-[01:16:21] Art Bell:  
+[01:18:01] Art Bell:  
 Well, they their attitude about dissent is a little different than ours. Yeah. They shoot people.
 
-[01:16:30] Caller 17:  
+[01:18:10] Caller 18:  
 Well, that's not.
 
-[01:16:32] Art Bell:  
+[01:18:12] Art Bell:  
 Don't don't laugh. No, I believe that. I mean, a few cracks about the leadership there, and you can be body points.
 
-[01:16:38] Caller 17:  
+[01:18:18] Caller 18:  
 Yeah. Yeah, I was just curious over that, you know, because we here in America having our freedom of free speech and all, with all the controversy over this new coming elections of the presidents and all that. I was just curious to hear what you'd recently found out over there.
 
-[01:16:54] Art Bell:  
+[01:18:34] Art Bell:  
 Well, that's it, sir. Yes, thank you. Before you can say 7.62, your liver's in somebody else. On the wild card line, you're on the air.
 
-[01:17:04] Caller 18:  
+[01:18:44] Caller 19:  
 Yeah, Art, how you doing?
 
-[01:17:05] Art Bell:  
+[01:18:45] Art Bell:  
 Doing fine, sir.
 
-[01:17:06] Caller 18:  
+[01:18:46] Caller 19:  
 Welcome back.
 
-[01:17:07] Art Bell:  
+[01:18:47] Art Bell:  
 Thank you.
 
-[01:17:07] Caller 18:  
+[01:18:47] Caller 19:  
 I wanted to tell you how much I appreciated. Well, I think it was the just plain gentleman you had from the middle of nowhere in Oregon.
 
-[01:17:18] Art Bell:  
+[01:18:58] Art Bell:  
 Oh, he calls himself Rate Radio's regular guy.
 
-[01:17:22] Caller 18:  
+[01:19:02] Caller 19:  
 Yeah, there you are. Yeah, he he had a guy talking on there a while back about the Philadelphia experiment.
 
-[01:17:28] Art Bell:  
+[01:19:08] Art Bell:  
 No, that was me.
 
-[01:17:29] Caller 18:  
+[01:19:09] Caller 19:  
 Well, yeah, that's right. That was you. That's right. That's right. That's right. I'm sorry. All right. Excuse me. I I find those very very fascinating. Just real quick. I've been hearing a lot about Bosnia tonight on CBS News or I think it was NBC News. They were talking about how the president was changing his mind again and that there might not be any ground troops committed. However, there are some 2,000 troops in Germany now preparing and so on and so forth.
 
-[01:17:57] Art Bell:  
+[01:19:37] Art Bell:  
 Live fire exercises. Yeah, they're getting ready to go in. Sure.
 
-[01:18:00] Caller 18:  
+[01:19:40] Caller 19:  
 Well, my son is a in in one of those units in Germany. He told me last October that he was going to be going to Macedonia. He called me in April and said May 16th was the day they were going to Macedonia. I said, "Where are you going to be?" He says, "We're going to be about a hundred yards from the Bosnian border, on an outpost overlooking this whole thing." And I said, "You mean to tell me you're going to be out there where the bullets are flying?" He says, "Well, when his advance troops went in to set up the outposts, the Bosnians went into a heightened state of alert because they thought the United States was going to invade."
 
-[01:18:34] Art Bell:  
+[01:20:14] Art Bell:  
 Yeah, your son is what's known as a tripwire.
 
-[01:18:37] Caller 18:  
+[01:20:17] Caller 19:  
 Yeah, well, the thing is, they say there's only 500 of them, but actually they sent the whole battalion. There's about 1,500 of them down there.
 
-[01:18:43] Art Bell:  
+[01:20:23] Art Bell:  
 Well, maybe it's a tripwire. In other words, if they come across the border, that's it. Then we are involved. Then we are at war. And frankly, if they begin to cross borders, then I think there will be very little choice anyway.
 
-[01:18:56] Caller 18:  
+[01:20:36] Caller 19:  
 Yeah. Well, the thing I told him was, I said, well, you know, make sure you shoot back. He said, well, he said the UN commander is a Swede, from what I understand, and hates Americans, and he wasn't going to give them that authority until after he saw them go out and practice for a couple of weeks and decided that they could have the authority on a limited basis to defend themselves if and when necessary. And I thought, well, son, you know, I'm not real happy that that's what's going on, but if that's the case, make sure you, you know, when you shoot, make sure you shoot to kill to defend yourself because they're not going to stop. So anyway, I don't know how many American people know that, but I tried to get to. Well, I'm glad
 
-[01:19:33] Art Bell:  
+[01:21:13] Art Bell:  
 I'm glad you said it, and I I would just the advice I would give my son is to hell with Mr. Swede. If somebody shoots at you, shoot back and shoot to kill.
 
-[01:19:41] Caller 18:  
+[01:21:21] Caller 19:  
 That's it. Well, I told them. I said, you know, they're going to probably be wearing body armor. Shoot to the head and run like hell. But anyway, I tried
 
-[01:19:48] Art Bell:  
+[01:21:28] Art Bell:  
 To sort of a sort of a modified Gordon Liddy thing. Well,
 
-[01:19:51] Caller 18:  
+[01:21:31] Caller 19:  
 I told them. I said, look, you know, I've tried to let CBS know. I tried to tell NBC. Nobody's interested. That we've already got troops just right on the verge of going in. And I thought, well, I wish somebody would say it, but nobody has. So, but anyway, thank you for the opportunity. Keep up the good work.
 
-[01:20:07] Art Bell:  
+[01:21:47] Art Bell:  
 Thank you, sir. They're they're really not on the verge of going in. The troops in Macedonia are there as a tripwire, and what that means is that if the Serbs come rushing across the border, anybody comes rushing across the border, and Macedonia begins to be involved, then we're saying that's our line in the sand. We will then truly be involved, and by the way, I would back that idea.
 
 We just cannot let the Serbs run wild, and begin to do a Hitler on Europe. So, you know that that part of what we're doing, I think, is is appropriate. We don't want another Germany, do we? But we don't have one yet, and that's not what's going on. And so, I'm not ready for the big fight. But apparently, a lot of people back in Washington are.
 
 We're going to be reading the Pope's predictions to the year 2000 in the next hour.
 
-[01:22:25] Art Bell:  
+[01:24:05] Art Bell:  
 This is kind of a Bob Dole goes Hollywood night. That's unfair. Bob Dole hits Hollywood night is more like it. Campaign '96 underway is more like it. CBS calls it sex, drugs, rock and Dole. Rock and Dole. He attacked Hollywood, their movies, their producers, their values, the record industry as well. He sees it as graphic and gratuitous violence. He said the entertainment industry is debasing the culture. That's us with indecent movies and deviant music. He said, quote, a line has been crossed, not just of taste but of human dignity and decency when Hollywood's dream factories turn out nightmares of depravity. End quote. He cited Natural Born Killers for its violence, True Romance for its sexually explicit scenes, and blasted Time Warner, 2 Live Crew, that kind of thing. To Time Warner, he said, "Quote, I would ask the executives of Time Warner a question: Must you debase our nation and threaten our children for the sake of corporate profits?" End quote.
 
 So, the only question I have for you, you know, Bob Dole. Oh, incidentally, news this hour was that Time Warner was a contributor to Bob Dole's campaign. My my question is whether you think Bob Dole is sincere, or whether the little white houses that can be seen in the pupil of his eyes, whenever he gets a good close up to the camera, are pulsating. In other words, has he just taken a political shot? And I'm sorry, but that's what I believe. And I'll say it again and again: Bob Dole is a good, honorable person. He's a good man. He's a politician, and he's, you know, in his career, he's not been known to take shots at Hollywood before. And so I think this is just, you know, it's the campaign, and I think it's an attempt to co-opt some of the religious right vote that otherwise, no doubt, would go for Pat Buchanan, who, frankly, though I don't think he has a great chance at the office, is the genuine article. I mean, if the religious right really wants to cast a vote for somebody who really means what he says (I know that sounds harsh), then I think Pat Buchanan would be your guy, not Bob Dole. I see what Bob Dole's trying to do, and I'm not buying it.
@@ -1025,10 +1085,10 @@ There it is, ladies and gentlemen. That is the Pope's predictions to the year 20
 
 Oh, incidentally, these are in a text form, and you can get a copy of these by calling our bulletin board service, which is open 24 hours a day with many photographs and these predictions.
 
-[01:40:42] Unknown Speaker 4:  
+[01:42:22] Unknown Speaker 4:  
 Ah.
 
-[01:41:38] Art Bell:  
+[01:43:18] Art Bell:  
 Good morning, everybody. I'm Art Bell, and let me finish up by again saying the Pope's predictions for the year 2000, along with about over well now over 30 or 35 photographs, are in our bulletin board. And I would like to urge any of you who would like to get any of those photographs to do it this morning, because I have now received the balance of the photographs from the the trip to the Orient, which for me included Hong Kong, Canton, China, up into Communist China, Bangkok in Thailand, and Tokyo in Japan, and I took photographs everywhere. And of course, I took your standard basic temple photographs and river photographs and all the beautiful stuff you normally. But to me, and I might add, with my wife's blessing, I there are some very beautiful women in all of those locations, even up in Communist China. And so I sought out several beautiful women from each country, and I took their photograph. And I've got some of those photographs. I think they are as much of a. You see, I love women, and they're as much a part of anybody's culture as temples and all the rest of it. Women are serious animals, and I've got some I've got some real beauties, and I do have some beautiful photographs of well all kinds of things that I had to do with the trip. And we're going to be I think I'm going to be posting those probably no guarantee but probably tomorrow. So if you're going to get into the bulletin board, you ought to do it now because once I post those, it's going to go nuts and nobody's going to be able to get in.
 
 I've got a lot of other things we're going to do too. By the way, we're going to put Bob Crane's I'm going to put Bob Crane's lineup photographs of his lineup in that bulletin board. I'm going to put pictures of Dexter Yards flowers in there. In fact, I may do that tomorrow. We're just going to put all kinds of things, and there'll be a chronology of the whole China trip in there, photographically.
@@ -1037,91 +1097,91 @@ Now, for those of you that don't have computers, we're going to be publishing a 
 
 From Bryn Marie in San Fran. Personally, I'm afraid I cannot take Robert Dole's rant against the entertainment industry too seriously until he mentions Arnold Schwarzenegger by name. I mean, if there's anybody in the entertainment biz who's guilty of making movies that are chock full of gratuitous violence, it's Arnold. But tell me, how likely will that be? Arnold is a Republican. As soon as Dole is sincere enough to wag his finger at everybody who promulgates violence in the industry, and not just not just rap stars, then I'll give him some serious consideration.
 
-[01:44:50] Art Bell:  
+[01:46:30] Art Bell:  
 East of the Rockies, you are on the air. Good morning.
 
-[01:44:54] Caller 19 (Poindexter):  
+[01:46:34] Caller 20 (Poindexter):  
 Hello.
 
-[01:44:55] Art Bell:  
+[01:46:35] Art Bell:  
 Hello.
 
-[01:44:57] Caller 19 (Poindexter):  
+[01:46:37] Caller 20 (Poindexter):  
 Ah.
 
-[01:44:59] Art Bell:  
+[01:46:39] Art Bell:  
 All right. Now, do you know why you're stumbling and you don't know what to say? It's because you have your radio on. Do the wild thing. It's 702-727-1295. No, no, no, no, no, no, no, no. We're not allowed to use last names on the air,
 
-[01:45:15] Caller 19 (Poindexter):  
+[01:46:55] Caller 20 (Poindexter):  
 Oh.
 
-[01:45:15] Art Bell:  
+[01:46:55] Art Bell:  
 So I had to just eliminate your last name. Your name is Poindexter.
 
-[01:45:19] Caller 19 (Poindexter):  
+[01:46:59] Caller 20 (Poindexter):  
 Yeah.
 
-[01:45:20] Art Bell:  
+[01:47:00] Art Bell:  
 That's an interesting name. What do they call you for short?
 
-[01:45:24] Caller 19 (Poindexter):  
+[01:47:04] Caller 20 (Poindexter):  
 Nothing. That's it.
 
-[01:45:25] Art Bell:  
+[01:47:05] Art Bell:  
 Poindexter.
 
-[01:45:26] Caller 19 (Poindexter):  
+[01:47:06] Caller 20 (Poindexter):  
 Yeah.
 
-[01:45:27] Art Bell:  
+[01:47:07] Art Bell:  
 Okay, Poindexter, let it rip.
 
-[01:45:28] Caller 19 (Poindexter):  
+[01:47:08] Caller 20 (Poindexter):  
 All right. I just want to say that Patty Duke needs to beat up Sylvia Slagel Myers twenty-five times with the with the apricot that she mashed on that scooter. That just you know what I'm talking about.
 
-[01:45:40] Art Bell:  
+[01:47:20] Art Bell:  
 I don't. I don't have the slightest idea, Poindexter, but I appreciate the attempt. Wildcard line, you're on the air. Hi.
 
-[01:45:47] Caller 20:  
+[01:47:27] Caller 21:  
 Yeah. Ah, this is Pavlo. Long time no zig hindle. Damn this kid, nerd.
 
-[01:45:52] Art Bell:  
+[01:47:32] Art Bell:  
 I can tell it's not Pavlo's. I'd know Pavlo's voice instantly.
 
-[01:45:56] Caller 20:  
+[01:47:36] Caller 21:  
 Okay. Hey, I guess Clinton's really serious about gearing up for the '96 election. He's making more cuts at the White House, and he got rid of the convertible at the White House. He never did like a draft.
 
-[01:46:08] Art Bell:  
+[01:47:48] Art Bell:  
 He got rid of who?
 
-[01:46:12] Caller 20:  
+[01:47:52] Caller 21:  
 The the convertible at the White House. You know the
 
-[01:46:15] Art Bell:  
+[01:47:55] Art Bell:  
 Convertible.
 
-[01:46:15] Caller 20:  
+[01:47:55] Caller 21:  
 Yeah. And because he never did like a draft.
 
-[01:46:19] Art Bell:  
+[01:47:59] Art Bell:  
 Oh. Sorry. I guess I should laugh there, but somehow it didn't hit the point.
 
-[01:46:26] Caller 20:  
+[01:48:06] Caller 21:  
 Anyway, did you hear the the O.J. trial when I think it was Cochran was talking to Simpson?
 
-[01:46:36] Art Bell:  
+[01:48:16] Art Bell:  
 Is this another joke?
 
-[01:46:37] Caller 20:  
+[01:48:17] Caller 21:  
 You can't stand him, huh?
 
-[01:46:42] Art Bell:  
+[01:48:22] Art Bell:  
 Well, I mean, no offense, but if they're good,
 
-[01:46:46] Caller 20:  
+[01:48:26] Caller 21:  
 Well, okay. Anyway, the Cochran told them there's good news and bad news. The bad news, they they found O.J.'s blood everywhere, you know, in the at the murder scene, in his car, in his home. And O.J. said, "Well, what's the good news?" And he says, "Well, your cholesterol's down."
 
-[01:47:04] Art Bell:  
+[01:48:44] Art Bell:  
 Okay. Keep your day job.
 
 I, you know, there is actually some pretty the one really serious piece of of news come out the last couple of days. I thought was, and the prosecution is going to have to figure out a way to deal with this. But of all the blood samples taken, the blood sample on the fence-you remember the one that was taken late out on the fence-and the blood sample taken from the sock, you remember the sock, right? These are the ones that the defense contends were set-ups, you know, planted. The DNA people, the blood people, were forced to admit that there was much, much more DNA in those two samples, human DNA, than there were in any of the other samples taken. Not only those in the dirt, but those in the concrete, and so forth and so on. Much more human DNA, indicating that they might have been fresher.
@@ -1132,144 +1192,144 @@ Now there was some testimony attempting to say, "Well, dirt you know the common 
 
 West of the Rockies, you're on the air.
 
-[01:49:09] Caller 21 (Josh):  
+[01:50:49] Caller 22 (Josh):  
 I'm just Josh. Oh, Josh in Portland. I'm 14.
 
-[01:49:12] Art Bell:  
+[01:50:52] Art Bell:  
 Hi, Josh.
 
-[01:49:13] Caller 21 (Josh):  
+[01:50:53] Caller 22 (Josh):  
 And it's my first call.
 
-[01:49:15] Art Bell:  
+[01:50:55] Art Bell:  
 Well, welcome.
 
-[01:49:16] Caller 21 (Josh):  
+[01:50:56] Caller 22 (Josh):  
 Yeah, my first listener, KEX.
 
-[01:49:17] Art Bell:  
+[01:50:57] Art Bell:  
 Yes, sir.
 
-[01:49:18] Caller 21 (Josh):  
+[01:50:58] Caller 22 (Josh):  
 And I just wanted to know what station I could get from Quitman, Mississippi, because I'm out visiting my dad for the summer. Right now.
 
-[01:49:27] Art Bell:  
+[01:51:07] Art Bell:  
 Oh, where where are you going in Mississippi?
 
-[01:49:29] Caller 21 (Josh):  
+[01:51:09] Caller 22 (Josh):  
 I live in Mississippi in Quitman right now, but I'm visiting my dad in Portland right now.
 
-[01:49:34] Art Bell:  
+[01:51:14] Art Bell:  
 Well, let's see, Mississippi, Mississippi. We're not a lot of areas in Mississippi. We are, in Greenville, Mississippi. Is that anywhere close?
 
-[01:49:47] Caller 21 (Josh):  
+[01:51:27] Caller 22 (Josh):  
 That's pretty close.
 
-[01:49:48] Art Bell:  
+[01:51:28] Art Bell:  
 Oh yeah. Okay, then try WGVM 1260 on the dial in Greenville, Mississippi. Throughout the rest of the state, WOAI in San Antonio is heard very well. So you'll get us one way or the other. There 1200 on the dial. So listen between twelve and thirteen, you'll find us somewhere.
 
-[01:50:07] Caller 21 (Josh):  
+[01:51:47] Caller 22 (Josh):  
 Okay.
 
-[01:50:08] Art Bell:  
+[01:51:48] Art Bell:  
 Okay.
 
-[01:50:09] Caller 21 (Josh):  
+[01:51:49] Caller 22 (Josh):  
 Okay. And I just want to make a note of Poindexter. He needs to just get a life or something. Because he's geek or something. Well, I gotta go right now.
 
-[01:50:19] Art Bell:  
+[01:51:59] Art Bell:  
 I gotta go too.
 
-[01:50:20] Caller 21 (Josh):  
+[01:52:00] Caller 22 (Josh):  
 Okay.
 
-[01:50:20] Art Bell:  
+[01:52:00] Art Bell:  
 See you later.
 
-[01:50:21] Caller 21 (Josh):  
+[01:52:01] Caller 22 (Josh):  
 Okay, bye.
 
-[01:50:21] Art Bell:  
+[01:52:01] Art Bell:  
 Somehow I have a feeling you know Poindexter. On the first time caller line, you're on the air. Hello.
 
-[01:50:28] Caller 22 (John):  
+[01:52:08] Caller 23 (John):  
 Hi, Art. How you doing?
 
-[01:50:29] Art Bell:  
+[01:52:09] Art Bell:  
 I'm doing okay. Turn the radio off, please.
 
-[01:50:31] Caller 22 (John):  
+[01:52:11] Caller 23 (John):  
 You got it. This is John calling from San Diego, KOGO land.
 
-[01:50:35] Art Bell:  
+[01:52:15] Art Bell:  
 Yes, sir.
 
-[01:50:35] Caller 22 (John):  
+[01:52:15] Caller 23 (John):  
 And I just wanted to thank you for being the talk show host that you are. You're like the voice of reasonableness in the wilderness.
 
-[01:50:43] Art Bell:  
+[01:52:23] Art Bell:  
 I don't know. I hope.
 
-[01:50:44] Caller 22 (John):  
+[01:52:24] Caller 23 (John):  
 We both know it's a strange world out there, and it's nice to see somebody who's willing to examine that with a jaundiced eye. I guess I can say
 
-[01:50:51] Art Bell:  
+[01:52:31] Art Bell:  
 Jaundiced. Yeah.
 
-[01:50:54] Caller 22 (John):  
+[01:52:34] Caller 23 (John):  
 As well as informed. The main reason I called was I was calling in reference to the gentleman whose son was in the army in Macedonia.
 
-[01:51:01] Art Bell:  
+[01:52:41] Art Bell:  
 Yes. Uh huh.
 
-[01:51:01] Caller 22 (John):  
+[01:52:41] Caller 23 (John):  
 I was kind of concerned. I'm an Air Force veteran now, ten years, and my major point was with the security measures that go on in troop movements and stuff. I was surprised that his son had the freedom to, I guess, transfer that information to his father. I appreciate his father's stand on everything and such, but you know, the lives of his son's compatriots or fellow soldiers could be on the line because of information like that. How do you feel about that?
 
-[01:51:36] Art Bell:  
+[01:53:16] Art Bell:  
 Well, I think that the military monitors mail from sensitive areas, and if the military didn't want it known, they would have blacked it out.
 
-[01:51:48] Caller 22 (John):  
+[01:53:28] Caller 23 (John):  
 Okay, and that was it.
 
-[01:51:50] Art Bell:  
+[01:53:30] Art Bell:  
 All right, sir.
 
-[01:51:50] Caller 22 (John):  
+[01:53:30] Caller 23 (John):  
 Have a good night.
 
-[01:51:51] Art Bell:  
+[01:53:31] Art Bell:  
 You too, and thank you very much for the call and the kind words. Wildcard line, you're on the air.
 
-[01:51:56] Caller 23 (Dan):  
+[01:53:36] Caller 24 (Dan):  
 Hi, this is Dan from San Diego.
 
-[01:51:58] Art Bell:  
+[01:53:38] Art Bell:  
 Yes.
 
-[01:51:59] Caller 23 (Dan):  
+[01:53:39] Caller 24 (Dan):  
 Yes. About the entertainment industry, I kind of think that the far right uses the entertainment industry the way the left uses gun control. It's kind of like one of those superfluous issues that's only used there to push hot buttons.
 
-[01:52:16] Art Bell:  
+[01:53:56] Art Bell:  
 Well, then, then my only question would be: then, if that's true, how come the far right makes absolutely no progress against the entertainment industry, and and the left gets guns banned?
 
-[01:52:26] Caller 23 (Dan):  
+[01:54:06] Caller 24 (Dan):  
 Because the media, the media is really biased, and the thing is, when the far right talks, they're just talking; they don't try and push legislation. The far left pushes a lot of legislation, and it, you know, which really gets to me. I don't, you know, I don't take it too seriously when the left talks about entertainment industries. Now, if they tried to censor, that would really get to me. You know, and you know what I'm saying?
 
-[01:52:54] Art Bell:  
+[01:54:34] Art Bell:  
 Well, look, let's examine for a second. I really didn't think Bob Dole was very sincere. I thought he was just being political. Oh. But let's take his statement at face value for a second. If what he said is true, then to simply state it and note it, and if it really has the effect he says it's having, then what other answer, what other course of action, other than some sort of censorship?
 
-[01:53:20] Caller 23 (Dan):  
+[01:55:00] Caller 24 (Dan):  
 That's why they give R ratings, so people who can't discern between art and reality don't get in. I mean, if you look at the entertainment industry, I've got Entertainment Weekly in front of me. The most popular TV shows are movies. Our- Home Improvement, Friends, and the top movies are like have basically been Forrest Gump, The Lion King.
 
 So I mean, it seems to me that the most violent movies don't make as much money as the less violent movies, you know. And the ones that are real violent are rated R. So you, I just saw Die Hard just recently, and they weren't letting kids under eight - under 18 in. They were telling them to you know leave the line.
 
-[01:54:07] Art Bell:  
+[01:55:47] Art Bell:  
 Yeah.
 
-[01:54:08] Caller 23 (Dan):  
+[01:55:48] Caller 24 (Dan):  
 So so I so I think that's totally superfluous because that's why they make ratings
 
-[01:54:13] Art Bell:  
+[01:55:53] Art Bell:  
 Sir. Appreciate your call. I tend, with one exception, to be very much against any sort of censorship. And I'll say this one last time: I have considered and am a supporter of the idea. You know, we can all scream about how parents ought to be responsible, and of course they should. They should decide what their children see. But we are in a nation, like it or not, you can't dispute it, of a lot of latchkey kids, kids who come home at two or two thirty in the afternoon, three o'clock, and the first thing that goes on is the television. Mom, Dad, aren't there? TV goes on.
 
 Children are not adults. Child brains are not adult brains. I'm able to watch Natural Born Killers or anything else and put it in perspective and not want to go out and grab a gun and kill a bunch of people because I saw a movie. An adult mind is able to discern. I mean, there are exceptions, but they're few and very far between. A child's mind is a very different thing. It's in its formative stages. It's still absorbing, and it does not have enough life reference many times to understand what it's seeing is not reality.
@@ -1280,579 +1340,522 @@ I don't feel the same way about movies. They're rated. Parents need to make deci
 
 On the toll-free line, you're on the air. Hello.
 
-[01:56:31] Caller 24:  
+[01:58:11] Caller 25:  
 What I wanted to say is I went to a psychic fair in Portland. It was a couple of years ago. Actually, it was right in the middle of the Bush-Clinton election.
 
-[01:56:39] Art Bell:  
+[01:58:19] Art Bell:  
 Yes.
 
-[01:56:39] Caller 24:  
+[01:58:19] Caller 25:  
 And what they were saying, they were kind of evenly split on who was going to win. It was a toss-up at that point. One, the thing that I just jumped out at me yesterday, and I don't know why I remember this. One of the women said that Clinton would win, but it would be irrelevant because it would be-he would be the last democratically elected president that we would have. She didn't elaborate too much. I'm guessing some sort of martial law situation after that. What I was wondering is the next time you had a futurist on, if you could ask him to comment.
 
-[01:57:07] Art Bell:  
+[01:58:47] Art Bell:  
 Oh, I'd be glad to. I I have them on whenever I I get a good one to have on. Good, sure.
 
-[01:57:13] Caller 24:  
+[01:58:53] Caller 25:  
 And I know it's a kind of a general thing, but I don't know why that jumped out at me. So, and also the previous caller said something about a letter from a gentleman in Mat station, Macedonia. What was that? If you could just give me a brief thing.
 
-[01:57:28] Art Bell:  
+[01:59:08] Art Bell:  
 Well, that that'd be rough. I'd rather let the man call back and do it himself on on another night. It's one call per night. It was a letter from his son in Macedonia, and I don't want to misquote it, so I'll I'll just leave that one alone for now. I'm sure he'll call back. Wildcard line, you're on the air.
 
-[01:57:44] Caller 25 (Jeff):  
+[01:59:24] Caller 26 (Jeff):  
 Let me turn off my radio, Art.
 
-[01:57:45] Art Bell:  
+[01:59:25] Art Bell:  
 Oh, do that right away. Yes.
 
-[01:57:48] Caller 25 (Jeff):  
+[01:59:28] Caller 26 (Jeff):  
 Okay. This is Jeff from Rockland, and I called and talked to you last night.
 
-[01:57:52] Art Bell:  
+[01:59:32] Art Bell:  
 Yes.
 
-[01:57:53] Caller 25 (Jeff):  
+[01:59:33] Caller 26 (Jeff):  
 When describing what I had seen, I didn't have a chance to tell you that what I saw was about maybe 40 to 60 yards above me, and also made no discernible sound.
 
-[01:58:05] Art Bell:  
+[01:59:45] Art Bell:  
 Okay.
 
-[01:58:06] Caller 25 (Jeff):  
+[01:59:46] Caller 26 (Jeff):  
 And so I-
 
-[01:58:07] Art Bell:  
+[01:59:47] Art Bell:  
 You're you're the man who saw the triangle.
 
-[01:58:09] Caller 25 (Jeff):  
+[01:59:49] Caller 26 (Jeff):  
 Yeah, and I could be somewhat mixed up on the lights. I went to work tonight and talked to my buddy. We both saw the same thing, and I drew a picture of it right after we saw it. And it was so close to us that as it passed, you could hear the wind going through it, but not much of anything else. That's how close it was. It was just over the pine tree line.
 
-[01:58:30] Art Bell:  
+[02:00:10] Art Bell:  
 Even more gently. Huh? Just sort of very gently, sort of a breeze sound, not a motor sound.
 
-[01:58:38] Caller 25 (Jeff):  
+[02:00:18] Caller 26 (Jeff):  
 Right, very slow, and it went by so slow we wondered how something so big could support itself. And we weren't thinking UFO because it didn't look like anything we knew of a UFO.
 
-[01:58:49] Art Bell:  
+[02:00:29] Art Bell:  
 Sure.
 
-[01:58:49] Caller 25 (Jeff):  
+[02:00:29] Caller 26 (Jeff):  
 So we thought it was some kind of new high-tech bomber or something.
 
-[01:58:54] Art Bell:  
+[02:00:34] Art Bell:  
 Well, there, you know, you've got to bear in mind that is possible. I mean, we've we've got things that we're working on that I'm sure we don't know about. That's why they call it Dreamland right next to me over here. We'll be right back.
 
-[02:00:03] Art Bell:  
+[02:01:43] Art Bell:  
 Here I am. The predictions you read are overwhelming. Hallelujah! My people have predicted the same, and that there will remain a battle between the dark horse and the red horse. Now that the latter part of the diary leaves me with some reservation, specifically regarding the issue of peace, I question the polarity between Arcturus and the Pleiades. I also question that we, the children of this planet, are ready to join other worlds until we learn to live as one world. With the American philosophy of life, as opposed to the Chinese acceptance of the masses and its inherent feudal system, we have yet to find a way toward peaceful coexistence. You are right. It is the quickening. I too feel the watchers and their arrival. Days ahead are going to be interesting. Ramon, Lone Eagle. East of the Rockies, you're on the air. Hi. Hello. Huh?
 
-[02:00:58] Caller 26:  
+[02:02:38] Caller 27:  
 Yes. Is this Art?
 
-[02:00:59] Art Bell:  
+[02:02:39] Art Bell:  
 Yes, it is. Turn your radio off.
 
-[02:01:02] Caller 26:  
+[02:02:42] Caller 27:  
 Okay, I got my radio down. Say, I was wondering. You kept mentioning something about June 5th.
 
-[02:01:10] Art Bell:  
+[02:02:50] Art Bell:  
 Yes, June fifth.
 
-[02:01:12] Caller 26:  
+[02:02:52] Caller 27:  
 Yeah. What's supposed to happen that day?
 
-[02:01:18] Art Bell:  
+[02:02:58] Art Bell:  
 McDonald's will have sold over three billion hamburgers on that day. I don't, sir. I just read the whole thing. I I can't go through it again.
 
-[02:01:26] Caller 26:  
+[02:03:06] Caller 27:  
 Oh, okay.
 
-[02:01:27] Art Bell:  
+[02:03:07] Art Bell:  
 Didn't you hear me read it?
 
-[02:01:29] Caller 26:  
+[02:03:09] Caller 27:  
 No, I just I just caught the end. I just turned the program on.
 
-[02:01:34] Art Bell:  
+[02:03:14] Art Bell:  
 I see. It's inevitable. Where are you calling from?
 
-[02:01:37] Caller 26:  
+[02:03:17] Caller 27:  
 Houston.
 
-[02:01:37] Art Bell:  
+[02:03:17] Art Bell:  
 Houston. Well, there will be, according to the Pope's diary, beings that will come down to Earth on June fifth.
 
-[02:01:45] Caller 26:  
+[02:03:25] Caller 27:  
 Oh, okay. That that's what you're talking about.
 
-[02:01:48] Art Bell:  
+[02:03:28] Art Bell:  
 Yep.
 
-[02:01:49] Caller 26:  
+[02:03:29] Caller 27:  
 Okay. How? I heard I heard you talking about that earlier in the week. You got that on your computer line? You say?
 
-[02:01:56] Art Bell:  
+[02:03:36] Art Bell:  
 Yes, we do. Yeah, so if you want to download it, you can do that if you have a computer. It's just a text file. It takes about two seconds flat to download at 14.4 something like that. Okay. Okay.
 
-[02:02:08] Caller 26:  
+[02:03:48] Caller 27:  
 That sounds good. Say, what do you think about say that that T. rex theory?
 
-[02:02:14] Art Bell:  
+[02:03:54] Art Bell:  
 Oh, isn't that something that T. rex is apparently more than a theory? Well, I guess it's still a theory, but they redid in New York all the T. rexes so that they're now walking on four feet instead of standing on two without the tail dragging on the ground, and T. rex stood about seven feet tall.
 
-[02:02:31] Caller 26:  
+[02:04:11] Caller 27:  
 It really put a you know the Jurassic Park. They're supposed to be making part two. If they come out with that, you know the new design, you know.
 
-[02:02:44] Art Bell:  
+[02:04:24] Art Bell:  
 I really loved Jurassic Park. I thought it was great.
 
-[02:02:47] Caller 26:  
+[02:04:27] Caller 27:  
 Yeah, it was a good movie. Well, I appreciate it, and you have a good night.
 
-[02:02:54] Art Bell:  
+[02:04:34] Art Bell:  
 Thank you, sir. From Houston, west of the Rockies, you're on the air. Good morning.
 
-[02:03:00] Caller 27:  
+[02:04:40] Caller 28:  
 Hi. It certainly is a pleasure to talk to you once and for all. First of all, I must say, I like to lighten the subject a little.
 
-[02:03:08] Art Bell:  
+[02:04:48] Art Bell:  
 Oh, that's fine. Where are you?
 
-[02:03:10] Caller 27:  
+[02:04:50] Caller 28:  
 I'm calling from beautiful Del Mar, California, right now.
 
-[02:03:12] Art Bell:  
+[02:04:52] Art Bell:  
 Del Mar, yes, sir.
 
-[02:03:14] Caller 27:  
+[02:04:54] Caller 28:  
 And I'm actually rapidly approaching graduation from the University of California, San Diego on June 18th.
 
-[02:03:22] Art Bell:  
+[02:05:02] Art Bell:  
 Oh, congratulations!
 
-[02:03:23] Caller 27:  
+[02:05:03] Caller 28:  
 Well, thank you very much. And I was just sitting around with a bunch of my friends tonight, and we're sort of pondering our futures. And in your great wisdom, I was wondering if you had any words of advice for us as we go on to the future and approach our postgraduate careers and lifetime in general.
 
-[02:03:40] Art Bell:  
+[02:05:20] Art Bell:  
 No,
 
-[02:03:41] Caller 27:  
+[02:05:21] Caller 28:  
 no advice at all.
 
-[02:03:43] Art Bell:  
+[02:05:23] Art Bell:  
 No, no, it never works for people to give advice. They do it all the time-commencement speakers and all the rest of it. I mean, just go out there and have fun.
 
-[02:03:51] Caller 27:  
+[02:05:31] Caller 28:  
 Okay.
 
-[02:03:51] Art Bell:  
+[02:05:31] Art Bell:  
 I mean, you know, figure out what you want to do and do that. Don't make the seeking of money your main goal unless that's fun for you. Generally, just go out and try to make money doing what's fun.
 
-[02:04:04] Caller 27:  
+[02:05:44] Caller 28:  
 Okay. And second of all, may I say hello to my friend Sam Harris, who evidently thinks you're some sort of alarmist and don't believe in the. He talked to you last week and about how we are reaching a point where DNA studies are going to be somehow inconsequential in our lifetimes and approaching the barrier to where we have superseded human knowledge and we're getting too far in this area. And so anyway, I just want to say that you know.
 
-[02:04:35] Art Bell:  
+[02:06:15] Art Bell:  
 I know. Excuse me. I never said that.
 
-[02:04:37] Caller 27:  
+[02:06:17] Caller 28:  
 Oh, okay. Well, you know, I'm just wasted, so just thought I'd point that out to you. And good luck to you. I appreciate listening to your show. I think it's a great show, and keep up the good work.
 
-[02:04:47] Art Bell:  
+[02:06:27] Art Bell:  
 All right. Well, go have fun. Celebrating, I guess, huh? That is, it is an interesting moment when you graduate and all of a sudden school's over, and boom! There's the real world. Yeah, that's my only advice for life. You know, go have fun. It's very short. Life is very short, and I guess the best thing to advise is go do what you want to do. Go do what you will enjoy doing, and if you make money at the same time, that's great. If not, then engaging in something just to make money that you don't like is a waste of a real short life. Wildcard line, you're on the air. Hi,
 
-[02:05:29] Caller 28 (Charles):  
+[02:07:09] Caller 29 (Charles):  
 Charlie.
 
-[02:05:29] Art Bell:  
+[02:07:09] Art Bell:  
 Speaking of a waste of a life, yes. Hi, Charles.
 
-[02:05:33] Caller 28 (Charles):  
+[02:07:13] Caller 29 (Charles):  
 Must say, you have some mental geniuses calling in today. I'm highly impressed.
 
-[02:05:37] Art Bell:  
+[02:07:17] Art Bell:  
 Well, if it's a parade, you're right in line. Go ahead. I'm
 
-[02:05:39] Caller 28 (Charles):  
+[02:07:19] Caller 29 (Charles):  
 just kidding. Anyway. Yeah, I have to, I have to say, maybe I'm a regionalist. What would you call people who are prejudiced against people from the South? I don't know what it is.
 
-[02:05:52] Art Bell:  
+[02:07:32] Art Bell:  
 Bigots, mostly bigots.
 
-[02:05:54] Caller 28 (Charles):  
+[02:07:34] Caller 29 (Charles):  
 No, no, that. You are
 
-[02:05:56] Art Bell:  
+[02:07:36] Art Bell:  
 you're prejudiced now. I believe
 
-[02:05:57] Caller 28 (Charles):  
+[02:07:37] Caller 29 (Charles):  
 maybe realist is.
 
-[02:05:58] Art Bell:  
+[02:07:38] Art Bell:  
 You're you're you're prejudiced against people from the South, as I recall. You don't like people from Alaska, and I forget what you said about Hawaiians, but it was not good.
 
-[02:06:05] Caller 28 (Charles):  
+[02:07:45] Caller 29 (Charles):  
 I just I can't listen to people from the South for very long. I don't know what it is. Anyway, let me just say on on Bob Dole. Ah
 
-[02:06:15] Art Bell:  
+[02:07:55] Art Bell:  
 yes.
 
-[02:06:15] Caller 28 (Charles):  
+[02:07:55] Caller 29 (Charles):  
 I think he's your average Republican, and Republicans are basically shallow people. What they do is they change their politi, they put their finger in the wind, they look at what's blowing politically, and they go that way. You got Pete Wilson over here in California doing the same damn thing.
 
-[02:06:30] Art Bell:  
+[02:08:10] Art Bell:  
 Oh come on, Bill Clinton's got Bill Clinton. Look, Bill Clinton's got his finger higher into the air than they thought T. rex stood. I mean, who are you talking?
 
-[02:06:39] Caller 28 (Charles):  
+[02:08:19] Caller 29 (Charles):  
 Boloney, but Bill Clinton says what he feels, what he thinks,
 
-[02:06:43] Art Bell:  
+[02:08:23] Art Bell:  
 and that's why which changes day to day.
 
-[02:06:45] Caller 28 (Charles):  
+[02:08:25] Caller 29 (Charles):  
 You're out of your mind.
 
-[02:06:46] Art Bell:  
+[02:08:26] Art Bell:  
 Yeah, right.
 
-[02:06:47] Caller 28 (Charles):  
+[02:08:27] Caller 29 (Charles):  
 Yeah, I think, but I think that's why I think that's why the Republicans basically are they're going to lose this this year because they don't they don't they don't stand for anything.
 
-[02:06:55] Art Bell:  
+[02:08:35] Art Bell:  
 They could lose. They could lose. It's going to depend on who they nominate. Tell me truthfully, Charles, would you like to see a Clinton Gingrich campaign?
 
-[02:07:05] Caller 28 (Charles):  
+[02:08:45] Caller 29 (Charles):  
 A Clinton Gingrich?
 
-[02:07:06] Art Bell:  
+[02:08:46] Art Bell:  
 Yeah.
 
-[02:07:07] Caller 28 (Charles):  
+[02:08:47] Caller 29 (Charles):  
 No, Gingrich. The difference is that Gingrich has no Gingrich sells himself. I mean, basically is a prostitute for the communications, you know. So it doesn't doesn't do anything for doesn't do anything for me at all. Anyway, as far as this jerk, this Pope guy, whoever the whoever you're reading about here, you know, I really get sick.
 
-[02:07:28] Art Bell:  
+[02:09:08] Art Bell:  
 Oh, you shouldn't call the Pope a jerk. Well,
 
-[02:07:31] Caller 28 (Charles):  
+[02:09:11] Caller 29 (Charles):  
 first of all, this guy's not the Pope, right? He's a preacher. But these people who who are seeking, I think the guy obviously has a marijuana problem or something.
 
-[02:07:39] Art Bell:  
+[02:09:19] Art Bell:  
 You mean the person who wrote this? Well, it's purported to be Pope John Pope John
 
-[02:07:44] Caller 28 (Charles):  
+[02:09:24] Caller 29 (Charles):  
 Twenty Third, right? Let me tell you something. You have people spending millions of dollars. I have an uncle who spends like three hundred dollars a month to some psychic or something trying to try to tell him the future.
 
-[02:07:55] Art Bell:  
+[02:09:35] Art Bell:  
 Yeah.
 
-[02:07:55] Caller 28 (Charles):  
+[02:09:35] Caller 29 (Charles):  
 People, the future is going to come, but we, but you know, nobody knows what it's going to be, and the best thing to do is just live it and don't listen to these jerks out here saying, " Oh, the future is going to be so terrible and all this crap." Or there's some guys from Mars are going to come down and rescue us all. I don't, don't get into that. That would be my advice because these people, you're wasting your time, you're wasting your money, and just live your life. But these guys, these don't, don't listen to these people. What if they
 
-[02:08:26] Art Bell:  
+[02:10:06] Art Bell:  
 just curious? So what? What if they did land? What? What would you say?
 
-[02:08:31] Caller 28 (Charles):  
+[02:10:11] Caller 29 (Charles):  
 If they did land,
 
-[02:08:32] Art Bell:  
+[02:10:12] Art Bell:  
 yeah,
 
-[02:08:33] Caller 28 (Charles):  
+[02:10:13] Caller 29 (Charles):  
 I'd say I'd probably had too much, too much Luigi juice or something like that. They're not. They are not going to land. Don't worry about that. Worry about living your life.
 
-[02:08:44] Art Bell:  
+[02:10:24] Art Bell:  
 All right. Well, I'm with you there, and I think both can be considered and enjoyed at the same time. That is, say, living your life and imagining that somebody and might be out there. There might be another intelligence as to whether they would land or not. If they're truly intelligent, their assessment at the moment would probably be not to land. East of the Rockies, you're on the air. Hi,
 
-[02:09:05] Caller 29 (Paul):  
+[02:10:45] Caller 30 (Paul):  
 Mr. Bell.
 
-[02:09:06] Art Bell:  
+[02:10:46] Art Bell:  
 Yeah, it's me.
 
-[02:09:07] Caller 29 (Paul):  
+[02:10:47] Caller 30 (Paul):  
 Yeah, I don't believe it. I got through.
 
-[02:09:09] Art Bell:  
+[02:10:49] Art Bell:  
 You did. Where are you?
 
-[02:09:10] Caller 29 (Paul):  
+[02:10:50] Caller 30 (Paul):  
 Fort Wayne, Indiana. This is Paul.
 
-[02:09:12] Art Bell:  
+[02:10:52] Art Bell:  
 Fort Wayne. All right.
 
-[02:09:14] Caller 29 (Paul):  
+[02:10:54] Caller 30 (Paul):  
 Yes, sir. Wanted to fill you in on a couple of things that young man tried to fill you in on last night.
 
-[02:09:21] Art Bell:  
+[02:11:01] Art Bell:  
 Ah, yes.
 
-[02:09:23] Caller 29 (Paul):  
+[02:11:03] Caller 30 (Paul):  
 He mentioned the Earth's axis revolving.
 
-[02:09:28] Art Bell:  
+[02:11:08] Art Bell:  
 Oh, the wobble fact. Yes,
 
-[02:09:31] Caller 29 (Paul):  
+[02:11:11] Caller 30 (Paul):  
 that's called axial precession.
 
-[02:09:34] Art Bell:  
+[02:11:14] Art Bell:  
 Yes.
 
-[02:09:35] Caller 29 (Paul):  
+[02:11:15] Caller 30 (Paul):  
 Are you familiar with it?
 
-[02:09:37] Art Bell:  
+[02:11:17] Art Bell:  
 No, I mean, unless we're talking about we're talking about a wobble, right?
 
-[02:09:41] Caller 29 (Paul):  
+[02:11:21] Caller 30 (Paul):  
 Well, do you realize that the Earth has two axes?
 
-[02:09:45] Art Bell:  
+[02:11:25] Art Bell:  
 Yes.
 
-[02:09:45] Caller 29 (Paul):  
+[02:11:25] Caller 30 (Paul):  
 It has the true axis and the magnetic axis.
 
-[02:09:49] Art Bell:  
+[02:11:29] Art Bell:  
 Yes. Delineating delineating the difference between north and true north.
 
-[02:09:54] Caller 29 (Paul):  
+[02:11:34] Caller 30 (Paul):  
 Exactly.
 
-[02:09:55] Art Bell:  
+[02:11:35] Art Bell:  
 Yes. Yes.
 
-[02:09:57] Caller 29 (Paul):  
+[02:11:37] Caller 30 (Paul):  
 The magnetic axis revolves about the true axis in a wide circle, and it has a period of twenty-six thousand years.
 
-[02:10:10] Art Bell:  
+[02:11:50] Art Bell:  
 Okay.
 
-[02:10:10] Caller 29 (Paul):  
+[02:11:50] Caller 30 (Paul):  
 Okay. Also, the boy mentioned that the we experience a polarity reversal.
 
-[02:10:22] Art Bell:  
+[02:12:02] Art Bell:  
 Yeah.
 
-[02:10:23] Caller 29 (Paul):  
+[02:12:03] Caller 30 (Paul):  
 Okay, and that too evidently is on a period of about twenty-six thousand years or so. I'm led to understand.
 
-[02:10:30] Art Bell:  
+[02:12:10] Art Bell:  
 Okay.
 
-[02:10:33] Caller 29 (Paul):  
+[02:12:13] Caller 30 (Paul):  
 A third thing that's on the same period is our circuit around the Milky Way. You realize it's it's in constant motion, also.
 
-[02:10:45] Art Bell:  
+[02:12:25] Art Bell:  
 All right.
 
-[02:10:46] Caller 29 (Paul):  
+[02:12:26] Caller 30 (Paul):  
 Okay.
 
-[02:10:47] Art Bell:  
+[02:12:27] Art Bell:  
 Where where are we headed with all this?
 
-[02:10:49] Caller 29 (Paul):  
+[02:12:29] Caller 30 (Paul):  
 Just general knowledge, and I don't know. Maybe it's got something to do with your quickening idea. I don't. I really don't know.
 
-[02:10:58] Art Bell:  
+[02:12:38] Art Bell:  
 The wobble.
 
-[02:10:58] Caller 29 (Paul):  
+[02:12:38] Caller 30 (Paul):  
 All of it. The as we as we cut our circuit around the Milky Way.
 
-[02:11:07] Art Bell:  
+[02:12:47] Art Bell:  
 I think if the wobble has any identifiable effect, it's had one on my previous caller.
 
-[02:11:13] Caller 29 (Paul):  
+[02:12:53] Caller 30 (Paul):  
 Really, I've been on the phone. I haven't been listening.
 
-[02:11:17] Art Bell:  
+[02:12:57] Art Bell:  
 You may not have heard him. Yeah.
 
-[02:11:18] Caller 29 (Paul):  
+[02:12:58] Caller 30 (Paul):  
 I didn't hear it. No, sir.
 
-[02:11:21] Art Bell:  
+[02:13:01] Art Bell:  
 Uh huh. All right. Well, listen. I've really got to run. I appreciate the education and think I would just probably call it the wobble, the wobble effect. I mean, you can tell when those who have been affected by the wobble call. It's clear. On the
 
-[02:11:38] Caller 30 (Joe):  
+[02:13:18] Caller 31 (Joe):  
 Hi, this is Joe in San Francisco.
 
-[02:11:39] Art Bell:  
+[02:13:19] Art Bell:  
 Hi, Joe.
 
-[02:11:40] Caller 30 (Joe):  
+[02:13:20] Caller 31 (Joe):  
 I'm the Newt fan out here.
 
-[02:11:42] Art Bell:  
+[02:13:22] Art Bell:  
 Oh, you are. All right. Okay.
 
-[02:11:44] Caller 30 (Joe):  
+[02:13:24] Caller 31 (Joe):  
 I think Newt's going to run. I'm almost sure of it now.
 
-[02:11:46] Art Bell:  
+[02:13:26] Art Bell:  
 You know, I would think that a Newt Gingrich fan in San Francisco would be in danger of being lynched at the very least.
 
-[02:11:53] Caller 30 (Joe):  
+[02:13:33] Caller 31 (Joe):  
 Well, yes, you you might say that.
 
-[02:11:55] Art Bell:  
+[02:13:35] Art Bell:  
 I mean, would you, for example, go down the street shouting "Newt, Newt, I love Newt"?
 
-[02:12:01] Caller 30 (Joe):  
+[02:13:41] Caller 31 (Joe):  
 No, but I've had you know conversations in public and haven't gotten killed yet. But it's
 
-[02:12:06] Art Bell:  
+[02:13:46] Art Bell:  
 Hopeful.
 
-[02:12:07] Caller 30 (Joe):  
+[02:13:47] Caller 31 (Joe):  
 Yeah, I think. Well, I really think he's going to run. I thought it there was no way, but the more I think about it, I think he wants to be the president throughout the you know the turn of the century.
 
-[02:12:17] Art Bell:  
+[02:13:57] Art Bell:  
 I'll tell you something. they indeed, he's made a couple of statements in the last couple of days that seem to begin to open the door.
 
-[02:12:27] Caller 30 (Joe):  
+[02:14:07] Caller 31 (Joe):  
 Well, you know, he didn't. He didn't say no. Whereas before, he said he decided to call it off a few months ago.
 
-[02:12:32] Art Bell:  
+[02:14:12] Art Bell:  
 Right.
 
-[02:12:33] Caller 30 (Joe):  
+[02:14:13] Caller 31 (Joe):  
 But then on Meet the Press, he said, "Well, I don't know. I'm not going to rule it out."
 
-[02:12:37] Art Bell:  
+[02:14:17] Art Bell:  
 That's
 
-[02:12:38] Caller 30 (Joe):  
+[02:14:18] Caller 31 (Joe):  
 Right. Then, oh, now I know it. I think the wheels are in motion because he went off with Rush and William Bennett down, and they had a powwow, and he talked, and Rush talked about it, and said that, "Oh, I think there's a 51 percent chance he's going to run."
 
-[02:12:54] Art Bell:  
+[02:14:34] Art Bell:  
 Well, I think it would be the single most exciting political race of our lifetimes.
 
-[02:12:59] Caller 30 (Joe):  
+[02:14:39] Caller 31 (Joe):  
 Absolutely.
 
-[02:13:00] Art Bell:  
+[02:14:40] Art Bell:  
 I, I would. I can't think of anything that would be more fun. Anybody more equipped to come at Clinton, and Clinton would come back hard. I mean, they're both good campaigners. It would be something.
 
-[02:13:11] Caller 30 (Joe):  
+[02:14:51] Caller 31 (Joe):  
 Yes, and I think the Republicans-they're very excited. I mean, a lot of Republicans now. I hear them saying that. Well, you know, they're he's doing good as Speaker. He shouldn't leave the speakership. You know, he should stay there. He's doing great.
 
-[02:13:24] Art Bell:  
+[02:15:04] Art Bell:  
 Yeah, there is that. But you know, he's he's kind of at a zenith. I mean, a lot of the legislation that he, through his leadership, did get through. That's right. Without argument, is going to get bogged down in the Senate now. Before their sort of disappointment shifted back to him on that, he should grab the moment. The moment is just right, and go and go for it.
 
-[02:13:45] Caller 30 (Joe):  
+[02:15:25] Caller 31 (Joe):  
 I think so too, Art.
 
-[02:13:46] Art Bell:  
+[02:15:26] Art Bell:  
 I ought to be on his his camp. I could. I think I could advise him. Thanks a million for the call, sir.
 
 I mean, he's just the right person, with the right personality and the right intellect, at the right time, for the right race against the right opponent. Bill Clinton. He it would be it'd be incredible, incredible. Well, dream race. We'll see. Maybe he'll run.
 
 First-time caller line. You're on the air. Hi.
 
-[02:14:17] Art Bell:  
+[02:15:57] Art Bell:  
 hello, going once, going twice. Hello. Yes. Oh, very good. There you are,
 
-[02:14:26] Caller 31:  
+[02:16:06] Caller 32:  
 Mr. Bell.
 
-[02:14:26] Art Bell:  
+[02:16:06] Art Bell:  
 That's me. Where are you calling from?
 
-[02:14:28] Caller 31:  
+[02:16:08] Caller 32:  
 Kansas City.
 
-[02:14:29] Art Bell:  
+[02:16:09] Art Bell:  
 All right. Turn your radio off.
 
-[02:14:32] Caller 31:  
+[02:16:12] Caller 32:  
 Okay.
 
-[02:14:32] Art Bell:  
+[02:16:12] Art Bell:  
 Reach over there and turn that sucker off.
 
-[02:14:35] Caller 31:  
+[02:16:15] Caller 32:  
 How are you doing?
 
-[02:14:36] Art Bell:  
+[02:16:16] Art Bell:  
 Reasonably well, I would say.
 
-[02:14:40] Caller 31:  
+[02:16:20] Caller 32:  
 I have a question for you, Mr. Bell.
 
-[02:14:43] Art Bell:  
+[02:16:23] Art Bell:  
 Okay.
 
-[02:14:44] Caller 31:  
+[02:16:24] Caller 32:  
 Today I was driving along on the highway, and my car started going to clink, clink, clink, clink, clink, clink.
 
-[02:14:55] Art Bell:  
+[02:16:35] Art Bell:  
 Young,
 
-[02:14:56] Caller 31:  
+[02:16:36] Caller 32:  
 and I don't know what's going on.
 
-[02:15:00] Art Bell:  
+[02:16:40] Art Bell:  
 He hung up. Clink, clink, clink, clink, clink. Well, that would be a rod or a piston, or I have no idea. I don't know very much about cars, sir. But I would say, judging from the overall tone of your call, that if you do a lot of driving like that, you'll also be going to the clink, clink, clink, clink, clink.
 
-[02:15:33] Caller 32 (Eric):  
-Yeah, hi Art. This is Eric in Bellingham.
-
-[02:15:35] Art Bell:  
-Hello, Eric.
-
-[02:15:36] Caller 32 (Eric):  
-How's it going?
-
-[02:15:36] Art Bell:  
-Fine.
-
-[02:15:38] Caller 32 (Eric):  
-I was watching a thing with Newt Gingrich. I think I believe he was on. I don't think it was Nightline. It was on one of the major networks. So it was while you were out of town.
-
-[02:15:47] Art Bell:  
-Yes.
-
-[02:15:47] Caller 32 (Eric):  
-While you're on vacation.
-
-[02:15:48] Art Bell:  
-Right.
-
-[02:15:49] Caller 32 (Eric):  
-And he was asked straight out if he planned on running for president, and he had said no, that he plans on sticking, staying as speaker,
-
-[02:15:59] Art Bell:  
-Right.
-
-[02:16:00] Caller 32 (Eric):  
-Focusing on his accomplishments as speaker.
-
-[02:16:02] Art Bell:  
-I know.
-
-[02:16:03] Caller 32 (Eric):  
-Oh, okay.
-
-[02:16:04] Art Bell:  
-Well, I know. I know he said that.
-
-[02:16:06] Caller 32 (Eric):  
-Okay. Yeah. That I. You know, I wasn't too sure people were clear on that, but man, I tell you, that would be a good race. I had a opportunity to watch him speak on C-SPAN in a he was speaking in front of a bunch of realtors, which would anybody else would have been a boring type thing to watch, but man, I was just captured by what he had to say.
-
-[02:16:29] Art Bell:  
-Look, the guy has an intellect.
-
-[02:16:30] Caller 32 (Eric):  
-He is
-
-[02:16:31] Art Bell:  
-Absolutely no deny. Love the guy or hate his guts, you've got to admit he's an intellect.
-
-[02:16:35] Caller 32 (Eric):  
-Yeah, he's he's brilliant. And when this thing was over with, I couldn't believe that I wanted to hear more. You know, and he's talking about you know the economy and raising or lowering interest rates for you know houses and whatnot. But he he was able to go on about some of the other political aspects. I aspects. I thought it was quite fascinating, actually.
-
-[02:16:55] Art Bell:  
-Well, I'm sure it was, and he certainly is, sir. And I hope, you know, I've got my fingers crossed. He has said no Shermanesque-like statements, and that always leaves the door open. In the last couple days, he's he's made some statements indicating he might be beginning to think about it again. Well, he should. “Attention, Art. Read Bob Dole's comments. Pure gratuitous politics.” Ha ha ha ha. That's Carol in L.A. Now that's not bad, Carol. Pure gratuitous politics. You know, it really does. It does not. It doesn't do my heart good to be even suggesting this about Bob Dole, but it's true. And so, I guess I can't really say anything else. Pure gratuitous politics. That's very good, Carol. Somebody needs to mention that to Bob. Gratuitous politics. Pure gratuitous politics. You're listening to the CBC Radio Network.
+[02:17:13] Art Bell:  
+“Attention, Art. Read Bob Dole's comments. Pure gratuitous politics.” Ha ha ha ha. That's Carol in L.A. Now that's not bad, Carol. Pure gratuitous politics. You know, it really does. It does not. It doesn't do my heart good to be even suggesting this about Bob Dole, but it's true. And so, I guess I can't really say anything else. Pure gratuitous politics. That's very good, Carol. Somebody needs to mention that to Bob. Gratuitous politics. Pure gratuitous politics. You're listening to the CBC Radio Network.
 
 [02:18:43] Art Bell:  
 Well, good morning, everybody, and welcome back. We're talking a lot about Bob Dole. Bob Dole, who would jump to be elected. You see the little white houses in there, shimmering. Sounds
