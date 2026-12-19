@@ -95,7 +95,7 @@ Huh. Yes, sir.
 You don't have an address for them?
 
 [00:18:29] Art Bell:  
-I'm not. I often- You just grab it on Google. It'll be right there.
+I'm not. I often- You can just grab it on Google. It'll be right there.
 
 [00:18:34] Caller 1:  
 Okay.
