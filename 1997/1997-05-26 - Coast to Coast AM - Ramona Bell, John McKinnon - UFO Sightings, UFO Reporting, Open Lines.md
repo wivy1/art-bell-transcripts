@@ -827,7 +827,7 @@ Ratings were outrageous. They were outrageous. They were outdoing local networks
 Okay, so there it was going like crazy, but the board of directors going crazy, and they canned you, but they didn't just.
 
 [00:57:43] John McKinnon:  
-They didn't just can me. I had just got done doing a public service thing for the YMCA, and it's the middle of the day, and they had walked in and handed me a two note that said, "You, as of May 7, your contract is terminated." They didn't give me any reasons. Now this raised quite a ruckus in the press. It made the front page of the Green Bay Press-Gazette. It made the front page of the Door County Advocate. Both, I just got to say that these they're fair papers, and they were thinking, well, you know, this guy was getting some kind of press before this, and I was, and we were. This channel was doing very well in getting great press, really all over the Midwest before this happened.
+They didn't just can me. I had just got done doing a public service thing for the YMCA, and it's the middle of the day, and they had walked in and handed me a two-sentence note that said, "You, as of May 7, your contract is terminated." They didn't give me any reasons. Now this raised quite a ruckus in the press. It made the front page of the Green Bay Press-Gazette. It made the front page of the Door County Advocate. Both, I just got to say that these they're fair papers, and they were thinking, well, you know, this guy was getting some kind of press before this, and I was, and we were. This channel was doing very well in getting great press, really all over the Midwest before this happened.
 
 [00:58:33] Art Bell:  
 So somebody handed this handed it to you, and I'm sure you must have said, "Why?"
