@@ -56,7 +56,7 @@ But the the rest of the city council, you know, I would say that they're all, yo
 What what got you, Frances, to the city council? What got you in politics and motivated to begin doing things and become involved?
 
 [00:08:52] Frances Emma Barwood:  
-I kind of backed into it. Way back in 1980, oh five or six, I was on a transportation subcommittee because of a road that was coming through with a freeway, and I found out after I had bought a house that the freeway was going to take a couple of feet of my front yard, and nobody would give me an answer.
+I kind of backed into it. Way back in 1985 or ’86, I was on a transportation subcommittee because of a road that was coming through with a freeway, and I found out after I had bought a house that the freeway was going to take a couple of feet of my front yard, and nobody would give me an answer.
 
 [00:09:15] Art Bell:  
 Oh,
@@ -89,7 +89,7 @@ Now, is it reciprocal? In other words, when you ask questions, either across of 
 That's a difficult question.
 
 [00:11:02] Art Bell:  
-You know, feel free not to answer anyone that I ask you.
+You know, feel free not to answer any one that I ask you.
 
 [00:11:06] Frances Emma Barwood:  
 I'll end up probably with a little figure with stick pins in it tomorrow. But I, I sometimes get the runaround, and and you know I realize that you know people have their jobs to do and they try to do them as best they can and sometimes that means maybe not saying everything because if the public knew everything they'd be maybe upset with some things. I feel that if everything is out there, nothing can come back and bite you.
@@ -116,7 +116,7 @@ Some of them do because it appeared in what they kind of call our tabloid type p
 Sure.
 
 [00:13:49] Frances Emma Barwood:  
-And there was an article that this reporter did, Tony Ortega, and you know he he found out about this letter because I was so furious I told someone who told someone who told him and then he called me, and they did quite a good article on it. And the title of it was " I've Been Had." And some of the people who are leading this opposition got that article and called me and they said, you know, well we felt you know that it wasn't you, but you know, are you sure you didn't know about that? And I said there would be no way that I could know about it.
+And there was an article that this reporter did, Tony Ortega, and you know he he found out about this letter because I was so furious I told someone who told someone who told him and then he called me, and they did quite a good article on it. And the title of it was " I've Been Had." And some of the people who are leading this opposition got that article and they called me and they said, you know, well we felt you know that it wasn't you, but you know, are you sure you didn't know about that? And I said there would be no way that I could know about it.
 
 [00:14:22] Art Bell:  
 And
@@ -134,7 +134,7 @@ No, and it was unanimous. It was just against me.
 Well, wait a minute now. Wait a minute now. I that I don't understand. Or is it just because it affected the area you represent?
 
 [00:14:49] Frances Emma Barwood:  
-That is correct. In our village core, right, uh, right north of me.
+That is correct. It's in our village core, right, uh, right north of me.
 
 [00:14:52] Art Bell:  
 Yeah, I see. I see. Well, so you've already got some pretty tough fights you're fighting.
@@ -200,19 +200,19 @@ And that's kind of where I'm at, and that's what gets me in some trouble too.
 Yeah, I understand. So anyway, what day in March was it that all of this began to manifest itself over the Phoenix skies, Arizona? Really?
 
 [00:17:55] Frances Emma Barwood:  
-First of all, let me tell you that I did not see it, and I'm so upset with myself because I was in a meeting, but apparently it was it was on March 13th. It was a Thursday, and apparently was somewhere between 8:30 and 9:30. And I saw it when I got home. I I got home about 20 minutes to 10, and at the 10 o'clock news, they had it on all of the news channels with with the videos.
+First of all, let me tell you that I did not see it, and I'm so upset with myself because I was in a meeting, but apparently it was it was on March 13th. It was a Thursday, and apparently it was somewhere between 8:30 and 9:30. And I saw it when I got home. I I got home about 20 minutes to 10, and at the 10 o'clock news, they had it on all of the news channels with with the videos.
 
 [00:18:19] Art Bell:  
 With video, right?
 
 [00:18:20] Frances Emma Barwood:  
-And you know, I looked and I go, whoa, you know, incredible. I didn't realize at the time to compare it to what was on the ground under it to you know realize how big it was. But that came later. I had assumed at the time that there was an investigation going on because it was on all these news channels, and so I thought, gee, I wish I would have seen it. And that was that. It wasn't until two weeks ago, from yesterday, that I was on my way to policy session at 2:30 in the afternoon, and we have like chambers across the street from city hall.
+And you know, I looked at it and I go, whoa, you know, incredible. I didn't realize at the time to compare it to what was on the ground under it to you know realize how big it was. But that came later. I had assumed at the time that there was an investigation going on because it was on all these news channels, and so I thought, gee, I wish I would have seen it. And that was that. It wasn't until two weeks ago, from yesterday, that I was on my way to policy session at 2:30 in the afternoon, and we have like chambers across the street from city hall.
 
 [00:18:59] Art Bell:  
 Sure.
 
 [00:18:59] Frances Emma Barwood:  
-And as I was walking over there with another council member, member, this TV crew from Extra, jumped out and said, "Excuse me, but how come nobody from the city will talk to us?" And I said, "What are you talking about?" And he said, "Well, nobody will talk to us. What do you want to know?" And she said, "Well, you know, there was the lights that were over Phoenix on March 13th, and everyone we've talked to said they don't want to talk about it. They're not investigating, and then and not investigating, and they're not interested." I said, well, I thought it was being investigated. And she said, no, it wasn't. And I said, well, I'll ask. So I went into policy session, and that's our only televised session. And I, you know, sat down, and we get a little blip in the beginning of the session that we're allowed to ask any question on anything.
+And as I was walking over there with another council member, member, this TV crew from Extra, jumped out and said, "Excuse me, but how come nobody from the city will talk to us?" And I said, "What are you talking about?" And he said, "Well, nobody will talk to us." And I said, "What do you want to know?" And she said, "Well, you know, there were the lights that were over Phoenix on March 13th, and everyone we've talked to said they don't want to talk about it. They're not investigating, and then and not investigating, and they're not interested." I said, well, I thought it was being investigated. And she said, no, it wasn't. And I said, well, I'll ask. So I went into policy session, and that's our only televised session. And I, you know, sat down, and we get a little blip in the beginning of the session that we're allowed to ask any question on anything.
 
 [00:19:50] Art Bell:  
 All right, I want to hear exactly what you asked, but we're at the bottom of the hour, so hang tight, and we'll be back to you. Absolutely fascinating. Councilwoman Frances Barwood from Phoenix is my guest. We'll be right back.
@@ -419,7 +419,7 @@ Well, yeah. How do they know?
 Exactly. What does represent a threat to national security? I mean, I thought the whole idea of the air force was to control, maintain control of our airspace. Now maybe I'm missing something here, and what I may be missing is that this craft or this whatever it was might have been ours.
 
 [00:32:45] Frances Emma Barwood:  
-It could have been. From all that, when the article appeared in the paper a week ago Saturday, I wasn't even up yet when I started getting phone calls, and people started calling me from all over state, to the north, all the way from Prescott and Prescott Valley, and to the west and to the east, and it went from Kingman to Mesa, all the way down to Gila Bend.
+It could have been. From all that, when the article appeared in the paper a week ago Saturday, I wasn't even up yet when I started getting phone calls, and people started calling me from all over the state, to the north, all the way from Prescott and Prescott Valley, and to the west and to the east, and it went from Kingman to Mesa, all the way down to Gila Bend.
 
 [00:33:15] Art Bell:  
 Listen, I want to tell you, I had gazillions of faxes and emails and phone calls, and in this article it says, quoting, "But the report from the city of Phoenix says staff says there were fewer than five contacts to the police department, and so with reporting or even asking about the mysterious lights, five calls, Frances."
@@ -530,7 +530,7 @@ Right, and I mean they.
 We're talking about the actual controllers here.
 
 [00:43:37] Frances Emma Barwood:  
-The guys, I mean, they were on Extra, and I was really surprised because I did not know that they had interviewed them. So it was like, wow, you know. But they were people who lived down past the airport. One man in particular, he said he was he was going to go to bed. It was eight thirty. Went to turn off the TV, and he looked out his window and he saw what he thought was a big jumbo jet going to crash.
+The guys, I mean, they were on Extra, and I was really surprised because I did not know that they had interviewed them. So it was like, wow, you know. But there were people who lived down past the airport. One man in particular, he said he was he was going to go to bed. It was eight thirty. Went to turn off the TV, and he looked out his window and he saw what he thought was a big jumbo jet going to crash.
 
 [00:44:03] Art Bell:  
 Huh.
@@ -596,7 +596,7 @@ Yeah, I was at a Clovernook Putt-Putt with my little two-year-old son when we sa
 And what did you see?
 
 [00:46:53] Caller 1:  
-We saw huge light, huge light. It wasn't just me. Probably about sixty other people were there. Saw it. Everybody just looked up.
+We saw huge lights, huge lights. It wasn't just me. Probably about sixty other people over there saw it. I just looked up.
 
 [00:47:02] Art Bell:  
 Sixty other people?
@@ -611,16 +611,16 @@ Uh huh. So in other words, you were outside.
 Yeah.
 
 [00:47:10] Art Bell:  
-Obviously, you would see such thing.
+Obviously, you would see such things.
 
 [00:47:11] Caller 1:  
-No, yeah.
+Oh, yeah.
 
 [00:47:12] Art Bell:  
 And how big would you say it was?
 
 [00:47:14] Caller 1:  
-It was quite away from us, but if I had to guess. put it this way: it scared the heck out of us.
+It was quite a ways from us, but if I had to guess. put it this way: it scared the heck out of us.
 
 [00:47:22] Art Bell:  
 Actually, guess at two things: how high in the sky did it seem? If you had to guess about that,
@@ -857,7 +857,7 @@ Uh huh. But I don't.
 They seem to be asleep that night.
 
 [01:00:04] Art Bell:  
-And they don't investigate any of those things either.
+And they don't want to investigate any of those things either.
 
 [01:00:07] Caller 3 (Scott):  
 There was another really strange thing that I thought that happened in my neck of the woods here, and that was about a half an hour after the thing floated by, just an enormous amount of helicopter activity up up here. They were flying north from my house and seemed to be landing someplace, and one flew right over my house and almost stopped.
@@ -869,10 +869,10 @@ Military sir, military or civilian?
 I have no idea. By that time it was about nine o'clock at night, and all I could see were lights.
 
 [01:00:34] Art Bell:  
-Well, listen, you two should contact Frances Barwood.
+Well, listen, you too should contact Frances Barwood.
 
 [01:00:37] Caller 3 (Scott):  
-Oh, I definitely will. I've held off long enough. Okay, kids.
+Oh, I definitely will. I've held off long enough. Thank you.
 
 [01:00:43] Art Bell:  
 All right, thank you very much, caller. Frances, hold on, we'll be right back. Frances Barwood, a Phoenix City Councilwoman who dared to speak up about what's going on in her skies is my guest for the moment. If you're in Phoenix, please give us a call. I'm Art Bell.
@@ -1104,10 +1104,10 @@ Hi, John.
 Hey. Yeah, we saw some crazy stuff. We saw the same thing. It was pretty crazy, man.
 
 [01:14:12] Art Bell:  
-Well, this is amazing. We've already heard from more than at least five people. How many of you saw it?
+Well, this is amazing. We've already heard from more than five, at least five people. How many of you saw it?
 
 [01:14:20] Caller 7 (John):  
-It was me and four of my friends, and we were we were having this keg party out of my friend Rob's house, and he said, "Look, dude, said look up at the sky." And he looked up there, and it was just it's like one of the most it it it it kind of looked at first like a formation of some planes.
+It was me and four of my friends, and we were we were having this keg party out of my friend Rob's house, and he said, "Look, dude, said look up at the sky." And if you looked up there, and it was just it's like one of the most it it it it kind of looked at first like a formation of some planes.
 
 [01:14:40] Art Bell:  
 So people have said,
@@ -1149,7 +1149,7 @@ Hello.
 Hi, where are you?
 
 [01:15:49] Caller 8:  
-New Orleans, Hello, Miss Barwood. Hello, Mister Bell.
+New Orleans, Louisiana. Hello, Miss Barwood. Hello, Mister Bell.
 
 [01:15:53] Art Bell:  
 Hi there.
@@ -1437,7 +1437,7 @@ Yeah. Well.
 Where's the light? Where's the light part?
 
 [01:48:55] Caller 12:  
-Okay, let me tell you the light part real quick. My husband, at age 17, a senior in high school, in 1939, prior to World War II, he joined the Texas National Guard. And right after he went into the guard, the stable sergeant sent word out to the grounds for any young men that wanted to sign up to become a pilot. And my husband was tickled to death. He thought he was going to get to be trained to be a pilot and fly an airplane.
+Okay, let me tell you the light part real quick. My husband, at the age of 17, a senior in high school, in 1939, prior to World War II, he joined the Texas National Guard. And right after he went into the guard, the stable sergeant sent word out to the grounds for any young men that wanted to sign up to become a pilot. And my husband was tickled to death. He thought he was going to get to be trained to be a pilot and fly an airplane.
 
 [01:49:29] Art Bell:  
 Yes.
@@ -1536,7 +1536,7 @@ Actually, when you think about it, heroin chic kind of works.
 That's what they are.
 
 [01:54:14] Art Bell:  
-Other words, models have always sought to reduce themselves by any means.
+In other words, models have always sought to reduce themselves by any means.
 
 By any means, frequently tossing their cookies or whatever else it takes.
 
@@ -1667,7 +1667,7 @@ It's the Museum of Fine Arts.
 Public building.
 
 [01:58:22] Caller 15:  
-The only one we have.
+It's the only one we have.
 
 [01:58:23] Art Bell:  
 Yeah, but taxpayers supported public building.
@@ -1715,13 +1715,7 @@ So I can imagine whoever house it went over, it must have been absolutely spine 
 Well, I heard from person after person as I knew I would. Now, as much as you may disagree with Frances with regard to the flag display, how do you feel about her basic ridicule for simply requesting an investigation so we can know what that was that hung over the city? How do you feel about that?
 
 [02:00:12] Caller 15:  
-It's kind of interesting, isn't it?
-
-[02:00:14] Art Bell:  
-Right.
-
-[02:00:14] Caller 15:  
-This is why I love your show. In this case, she is rather anti-censorship,
+It's kind of interesting, isn't it, Art? This is why I love your show. In this case, she is rather anti-censorship,
 
 [02:00:19] Art Bell:  
 Right?
@@ -1751,7 +1745,7 @@ And the numerous other people, and at least this woman has a sense of humor, and
 Ah, yes.
 
 [02:00:59] Caller 15:  
-And they showed footage along with simulated footage, and I was not aware that we have built a machine that can leave the Earth's atmosphere. And I had no idea that upon re-entering the Earth's atmosphere, that is not unlike going a trip through hell.
+And they showed actual footage along with simulated footage, and I was not aware that we have built a machine that can leave the Earth's atmosphere. And I had no idea that upon re-entering the Earth's atmosphere, that is not unlike going a trip through hell.
 
 [02:01:18] Art Bell:  
 That's right.
@@ -2456,7 +2450,7 @@ Even you, even you, have got to turn off your radio. Those are the those are the
 Quit bossing me around and let me get my word in edgewise.
 
 [02:39:50] Art Bell:  
-All right, let me hear what you can do, edgy wise.
+All right, let me hear what you can do edgewise.
 
 [02:39:54] Caller 27 (J.C.):  
 Well, first of all, I just want to say this whole thing about pet foods. It's so what? I mean, it's just meat, and if you're going to throw it in there in the stew, they're just dumb animals anyway. They, especially those evil, filthy cats, they would be cannibalizing humans if they could get their tiger paws on this. If you ever see what happens in the wild, especially with that berserker tiger that killed that trainer in front of all those people, you know that they're filthy, vicious, devil animals, and you-you, they're perfect for you and your show. But as far as I'm concerned, they-they could melt them all down, and I don't really care.
@@ -2660,7 +2654,7 @@ Yes,
 but it was entirely reasonable and a lot of fun.
 
 [02:45:31] Caller 28 (Don):  
-Well, John's John's a pretty good guy, but he he he gets a little carried away sometimes in some of his shows. I was the one that called in and mentioned that article that appeared in the Nashville paper Sunday about talk radio.
+Well, John's John's a pretty good guy, but he he he gets a little carried away sometimes with some of his shows. I was the one that called in and mentioned that article that appeared in the Nashville paper Sunday about talk radio.
 
 [02:45:45] Art Bell:  
 Oh, you know, I really, really wanted to get a copy of that.
@@ -2830,7 +2824,7 @@ Yes, I had mostly cocker spaniels.
 Oh, those kind of little ones.
 
 [02:53:43] Caller 29 (Maria):  
-Yes, I had the most beautiful one in the whole world. She was red and white, and she was gorgeous. Had twenty champions in her pedigree, but she's buried in Saint Petersburg in the Happy Hunting Grounds.
+Yes, I had the most beautiful one in the whole world. She was red and white, and she was gorgeous. She had twenty champions in her pedigree, but she's buried in Saint Petersburg in the Happy Hunting Grounds.
 
 [02:53:57] Art Bell:  
 Uh huh.
@@ -2860,7 +2854,7 @@ I couldn't stand him. Oh, but anyway.
 And he's out there shooting cats.
 
 [02:54:52] Caller 29 (Maria):  
-Yes. Well, this little kitten I haven't seen it yet, but it's a gray tiger, and has white feet, and it has its own kitty door to come in and out. And the minister told me the other day that they had been feeding him inside the church, but they had to quit doing that because the coon comes in his little kitty door and eats his food. So now the church is kind of out in the country. So now they're feeding him outside too.
+Yes. Well, this little kitten I haven't seen it yet, but it's a gray tiger, and has white feet, and it has its own kitty door to come in and out. And the minister told me the other day that they had been feeding him inside the church, but they had to quit doing that because the coons come in his little kitty door and eat his food. So now the church is kind of out in the country. So now they're feeding him outside too.
 
 [02:55:29] Art Bell:  
 Well, that's wonderful.
@@ -2872,7 +2866,7 @@ But anyway, oh, his his name is Ezekiel.
 Well, J.C. put a pellet through him without thinking about it.
 
 [02:55:39] Caller 29 (Maria):  
-Yeah, he'd have a flat chance of doing that around me.
+Yeah, he'd have a fat chance of doing that around me.
 
 [02:55:41] Art Bell:  
 Thanks for the call.
@@ -2905,7 +2899,7 @@ Oh, no kidding.
 No. So if you want it, you can give me an address or something, and I can send it to you.
 
 [02:56:10] Art Bell:  
-I will absolutely supply you with an address. In the meantime, though, I'm curious. What sort of? I'll tell you what. I've got a break coming up, and you're on a toll-free line, so I'm going to hold you over. Okay. And what I want you to do is try and remember most of the details about it. In particular, what my wife said, because I have absolutely no idea, and the angle they took on the piece. And when we come back, we'll see what that was all about. Yeah, there was a whole very nice TV crew here, as a matter of fact, from Sacramento. May run, I'm told, in other areas of the West. But I started getting facts and saying, "Hey, saw you on TV," and I had no idea it was going to run that quickly. Ah well, the electronic age, huh, folks?
+I will absolutely supply you with an address. In the meantime, though, I'm curious. What sort of? I'll tell you what. I've got a break coming up, and you're on a toll-free line, so I'm going to hold you over. Okay. And what I want you to do is try and remember most of the details about it. In particular, what my wife said, because I have absolutely no idea, and the angle they took on the piece. And when we come back, we'll see what that was all about. Yeah, there was a whole very nice TV crew here, as a matter of fact, from Sacramento. They run, I'm told, in other areas of the West. But I started getting facts and saying, "Hey, saw you on TV," and I had no idea it was going to run that quickly. Ah well, the electronic age, huh, folks?
 
 [02:58:46] Art Bell:  
 Well, I've just got a word. There's been a couple of earthquakes. The Vanuatu Islands. a 6.4, 6.1 in southern India. That might be very serious. That word just in, and we'll have to see how it develops. So a couple of pretty big earthquakes, again coinciding with a very full moon up there, as you know. All right, back now to Sacramento. Thank you for hanging in there, sir.
@@ -3055,7 +3049,7 @@ I'm about to hit it.
 This is good.
 
 [03:07:50] Caller 32 (Morris):  
-Yeah, clicked on before. Yeah, I keep trying to get through, and I never expected to get through. And I heard you, and boom! All of a sudden, oh, I got to turn my radio off.
+Yeah, I clicked on before. Yeah, I keep trying to get through, and I never expected to get through. And I heard you, and boom! All of a sudden, oh, I got to turn my radio off.
 
 [03:07:57] Art Bell:  
 There you go.
@@ -3109,7 +3103,7 @@ Holy cow!
 It was hovering over a major U.S. city. Phoenix is a major U.S. city by any measure, and and this poor city council lady, all she did was go to the city council and ask that there be some sort of investigation, and you know the usual has happened to her.
 
 [03:09:02] Caller 32 (Morris):  
-Right. Huh. So now, see that that that amazes me because if as many people supposedly has seen has seen this, excuse me, and has a proof.
+Right. Huh. So now, see that that that amazes me because if as many people supposedly has seen has seen this, excuse me, and have the proof—
 
 [03:09:13] Art Bell:  
 Mm-hmm. Oh yeah, it's been on.
@@ -3118,7 +3112,7 @@ Mm-hmm. Oh yeah, it's been on.
 Why is this so much of a supposed denial, we'll say.
 
 [03:09:20] Art Bell:  
-I'm not sure it's exactly a denial because they can't deny what's captured on film. What they're saying is, city is saying we don't have the facilities to investigate that. We don't investigate that kind of thing. We can't do it. They're saying the air force ought to do it. The air force is saying we don't investigate that kind of thing. And I'm sitting here thinking, well, if the city fathers of a city that size don't care that something that big is hovering over them, that nobody knows what it is, then what good are they? And if the air force, who is supposed to be protecting our skies and our national security, isn't concerned about something that big hovering over major U.S. cities airspace, then what? Then what good are they?
+I'm not sure it's exactly a denial because they can't deny what's captured on film. What they're saying is, the city is saying we don't have the facilities to investigate that. We don't investigate that kind of thing. We can't do it. They're saying the air force ought to do it. The air force is saying we don't investigate that kind of thing. And I'm sitting here thinking, well, if the city fathers of a city that size don't care that something that big is hovering over them, that nobody knows what it is, then what good are they? And if the air force, who is supposed to be protecting our skies and our national security, isn't concerned about something that big hovering over major U.S. cities airspace, then what? Then what good are they?
 
 [03:10:06] Caller 32 (Morris):  
 Well, that depends on what you consider national. Oh, I'm sorry. By the way, I'm calling from Seattle.
@@ -3240,7 +3234,7 @@ I don't believe it. Well,
 I was really surprised, and and that's the first thing I wanted to tell you.
 
 [03:14:59] Art Bell:  
-No, it was a hoot.
+Well, it was a hoot.
 
 [03:15:01] Caller 33:  
 It was wonderful. I couldn't believe it, and I was wondering if other people had animal experiences that night.
@@ -3267,7 +3261,7 @@ Mhm.
 And I just darn well know that I am in some form of communication. He note I can noticeably see him relax, his ears come forward, his muscles relax. I just know it. I mean, I just know it. People will think I'm crazy, and I don't care.
 
 [03:15:59] Caller 33:  
-Oh, I I agree 100 percent with you. The thing I wanted to to be on a more serious note, Art, I haven't been able to listen to you all the time because I, I honestly can't stay awake all night. Has anybody been calling or saying anything about the aura of the planet? I, you know how we have auras and and all plant life has auras.
+Oh, I I agree 100 percent with you. The other thing I wanted to to be on a more serious note, Art, I haven't been able to listen to you all the time because I, I honestly can't stay awake all night. Has anybody been calling or saying anything about the aura of the planet? I, you know how we have auras and and all plant life has auras.
 
 [03:16:27] Art Bell:  
 Right.

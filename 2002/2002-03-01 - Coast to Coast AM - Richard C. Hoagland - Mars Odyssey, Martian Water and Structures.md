@@ -827,10 +827,10 @@ Right.
 That there was a absolute canonical prediction of our paper, that the Mars that we were going to find from this mission from our
 
 [01:12:12] Art Bell:  
-I recall you're saying that was
+I recall you're saying that, yes.
 
 [01:12:14] Richard C. Hoagland:  
-Not the Mars that NASA or any of the mainstream guys thought they were dealing.
+Was not the Mars that NASA or any of the mainstream guys thought they were dealing with.
 
 [01:12:18] Art Bell:  
 Everybody knows you said that.
@@ -956,7 +956,13 @@ As outlined by Dr. Boynton this afternoon. And this is stunning.
 Okay, where, Richard, in these bulges, then, where does that mean the water probably is underground?
 
 [01:15:39] Richard C. Hoagland:  
-It's underground. It's underground. Now, if you go all the way to the left, all right, scroll all the way to the left.
+It's underground.
+
+[01:15:39] Art Bell:  
+It's underground.
+
+[01:15:40] Richard C. Hoagland:  
+Now, if you go all the way to the left, all right, scroll all the way to the left.
 
 [01:15:43] Art Bell:  
 Yes.
@@ -1028,7 +1034,7 @@ Really bad things happen to the place you're standing on.
 Oh yeah.
 
 [01:19:22] Richard C. Hoagland:  
-So the catastrophe, the southern zone of intense cratering and all that, which the mainstream guys at NASA keep claiming is old, old, old. You know, as old as the solar system. Ah, it's young. It could be as young as 65 million years ago.
+So the catastrophe, the southern zone of intense cratering and all that, which the mainstream guys at NASA keep claiming is old, old, old. You know, as old as the solar system. Uh-uh, it's young. It could be as young as 65 million years ago.
 
 [01:19:40] Art Bell:  
 Dinosaur age.
@@ -1205,10 +1211,10 @@ Sorry, if evolution is an absolute, that it has to occur given certain condition
 Yeah, half a billion years, exactly the same amount of time as here. Now, in the paper, we go through the ways that we know they had about that much time, and obviously tonight we can't do this on the air, but it's there if you want to read the paper is available in our latest post, which by the way Mike put a really cute title. He decided to call our post tonight "When We're Right, We're Right."
 
 [01:36:59] Art Bell:  
-Yeah, well that's fine. You're right.
+Yeah, well that's fine.
 
 [01:37:01] Richard C. Hoagland:  
-Which is the link at the bottom, website article.
+You're right. Which is the link at the bottom, website article.
 
 [01:37:03] Art Bell:  
 All right. Given these new discoveries, Richard, where would you send your first mission to Mars? Would it be to the Face Cydonia region, or would it be to one of these regions?
@@ -1226,7 +1232,7 @@ No, not at all.
 You'd go to Cydonia.
 
 [01:37:25] Richard C. Hoagland:  
-I would go for the civilization, the technology, and work backward. Because remember, the most interesting guys in the neighborhood are folks who can talk to.
+I would go for the civilization, the technology, and work backward. Because remember, the most interesting guys in the neighborhood are folks you can talk to.
 
 [01:37:34] Art Bell:  
 Why wouldn't civilization have developed in the areas where water was more frequent?
@@ -1244,7 +1250,7 @@ All right. And Cydonia is along the shoreline of an ancient ocean.
 Okay.
 
 [01:37:48] Richard C. Hoagland:  
-All right. We've known that for many many years. The key thing that this data today does is it makes it inescapable that the tidal model is real. If you can't get that distribution of water, are any other way? You know why?
+All right. We've known that for many many years. The key thing that this data today does is it makes it inescapable that the tidal model is real. You can't get that distribution of water, Art, any other way. You know why?
 
 [01:38:03] Art Bell:  
 Why?
@@ -1370,7 +1376,10 @@ It looks like an ancient Anasazi ruin, actually, boys and girls.
 Actually, it does. How big is what we're seeing? Can you give me a scale?
 
 [01:41:31] Richard C. Hoagland:  
-Each of these- Oh, I'm sorry. Image is sixty-five miles by-
+Each of these-
+
+[01:41:33] Art Bell:  
+Oh, I'm sorry. Image is sixty-five miles by-
 
 [01:41:35] Art Bell:  
 Sixty-five by twenty. Okay.
@@ -2141,7 +2150,7 @@ Segregation also was the law of the land, and we broke free of that set of chain
 Well, if you're right, then I'm right that it's still as alive today as it was then,
 
 [02:19:31] Richard C. Hoagland:  
-And as a body politic, remember now we're seven for seven. I like the tetrahedral numbers part of this. Everybody who called in, who could get in tonight, look at this data, see what we see.
+And as a body politic, remember now we're seven for seven. I like the tetrahedral numbers part of this. Everybody who called in, who could get in tonight looked at this data, see what we see.
 
 [02:19:43] Art Bell:  
 I'm not done.
@@ -2245,8 +2254,11 @@ Yeah,
 [02:22:46] Richard C. Hoagland:  
 And an agency we're paying $15 billion of our money doesn't see what's there. There's something rotten in not Denmark but right here at home. We've got to change it.
 
-[02:22:55] Art Bell:  
-We have to change this, Richard. I think you've done very well tonight. Thank you so much.
+[02:22:55] Richard C. Hoagland:  
+We have to change this.
+
+[02:22:57] Art Bell:  
+Richard, I think you've done very well tonight. Thank you so much.
 
 [02:23:00] Richard C. Hoagland:  
 Thank you, my friend, and you'll get a script.
@@ -2261,7 +2273,7 @@ Okay.
 Bye.
 
 [02:23:07] Richard C. Hoagland:  
-Good night,
+Good night, Art.
 
 [02:23:07] Art Bell:  
 All right. Open lines straight ahead.
@@ -2462,7 +2474,7 @@ I do agree, I really do agree. The governments are absolutely inextricably tied 
 Exactly, exactly, and it would lead to utter chaos, and without the ability to, you know, for the governments to control, either through fear of religion or laws or penalties or whatever, you know, they do.
 
 [02:43:01] Art Bell:  
-Well, religion itself is a kind of control, isn't it? It's been called flippantly the opiate for the masses, lots of other things, but it's a kind of control, right?
+Well, religion itself is a kind of control, isn't it? It's been called flippantly the opiate for the masses, and lots of other things, but it's a kind of control, right?
 
 [02:43:10] Caller 13:  
 I personally, I believe that religion was, you know, if you look back to ancient times, it was religion was, even to the Mayas,
@@ -2825,7 +2837,7 @@ Well, well, could be. I never thought about that, but it could be. The Atlantean
 Well, I've always thought that was kind of a Jules Verneian approach.
 
 [03:14:22] Art Bell:  
-Yeah. Good as any. Appreciate it, sir. Thank you. Sure, as good as any. What the heck? Long as we're speculating, none of us really know anything for sure. There sure are a lot of questions these days, aren't there? About who we are, where we came from, what came before, whether everything we were taught in school and Sunday school and all that is true or not. There's an awful lot up in the air tonight. West of the Rockies, you're on the air. Hi.
+Yeah. Good as any. Appreciate it, sir. Thank you. Sure, as good as any. What the heck? As long as we're speculating, none of us really know anything for sure. There sure are a lot of questions these days, aren't there? About who we are, where we came from, what came before, whether everything we were taught in school and Sunday school and all that is true or not. There's an awful lot up in the air tonight. West of the Rockies, you're on the air. Hi.
 
 [03:14:51] Caller 19:  
 Hi.
@@ -3131,7 +3143,7 @@ Yes.
 I'm afraid that maybe, just maybe, NASA, if it's involved with this shadow government that you talk about, the only way this thing may come out, if the alternative is worse, let me explain. If the alternative somehow meant that we're getting close to, if we are, a world war three nuclear war, and the only way to maybe forestall a nuclear world war three, which is what I fear we're leading to now in the Middle East, is by bringing out what's going on in Cydonia, bring public about Mars in the hope to bring in the world together. Maybe that is the last resort NASA will do it. I hope it doesn't come to that.
 
 [03:36:35] Art Bell:  
-Well, Richard has been saying, Bill, thank you for a long time, that we do have a shadow NASA, right? So now we know we have a shadow government. We might have a shadow NASA. Maybe they get the job done. Shadow government. God, I can't believe it. I just can't believe it. Wonder what the motto of the shadow government would be. There's a whole another contest. You could have a motto contest. In what we believe. East of the Rockies, you're on the air. Hello.
+Well, Richard has been saying, Bill, thank you for a long time, that we do have a shadow NASA, right? So now we know we have a shadow government. We might have a shadow NASA. Maybe they get the job done. Shadow government. God, I can't believe it. I just can't believe it. I wonder what the motto of the shadow government would be. There's a whole another contest. You could have a motto contest. In what we believe. East of the Rockies, you're on the air. Hello.
 
 [03:37:10] Caller 24 (Richard):  
 Hello.
