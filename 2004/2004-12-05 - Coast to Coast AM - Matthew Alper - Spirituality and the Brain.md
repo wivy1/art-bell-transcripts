@@ -1296,7 +1296,7 @@ Yeah, I've got you. Does it produce a lasting, apparently a lasting effect? In o
 Well, then you get into like visual imprinting, you know. So if whatever image, you know, again, if you switched babies at birth, again, to do let's say a practical joke on that mother,
 
 [01:42:33] Art Bell:  
-You wouldn't do that.
+You wouldn't do that, would you?
 
 [01:42:34] Matthew Alper:  
 Well, I wouldn't do it, but hypothetically, you take someone else's child, and then maybe a week later say, oh, we were just kidding with you. This is your real child.
@@ -2132,7 +2132,7 @@ Yeah, when someone hurts you it does incite a certain amount of anger and rage.
 Look, somebody kills your life mate, and we're talking about.
 
 [02:41:39] Matthew Alper:  
-Absolutely, and I haven't for myself even resolved the problem of the death penalty. That were up to me, I'm not sure whether I would, you know, encourage it or not. But I think ultimately, it's probably something I wouldn't, just because we want to encourage a merciful society, and I don't believe that acts of vengeance really serve any purpose in the end, other than a primitive whim, and it just fuels our own rage. I think that if we are more understanding.
+Absolutely, and I haven't for myself even resolved the problem of the death penalty. If it were up to me, I'm not sure whether I would, you know, encourage it or not. But I think ultimately, it's probably something I wouldn't, just because we want to encourage a merciful society, and I don't believe that acts of vengeance really serve any purpose in the end, other than a primitive whim, and it just fuels our own rage. I think that if we are more understanding.
 
 [02:42:09] Art Bell:  
 Now, if you look, this comes rolling off your lips easily at a moment when your mom or your dad or the closest loved one to you hasn't been murdered in cold blood. Then you'd be singing a different tune.

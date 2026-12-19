@@ -806,6 +806,9 @@ I would really like to know what J.C.'s problem is with Art.
 [00:29:30] Art Bell:  
 Yeah. Well, he's had a problem with me for years and years and years.
 
+[00:29:33] J.C. Webster III:  
+He's the devil's mouthpiece.
+
 [00:29:34] Caller 4 (Jason):  
 I don't think he is.
 

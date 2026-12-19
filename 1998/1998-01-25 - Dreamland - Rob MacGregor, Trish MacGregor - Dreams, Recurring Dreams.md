@@ -347,7 +347,13 @@ Right. For me, I have these flying dreams where I'm running and I'm taking large
 Lucky you! I can recall having flown like Superman, taking about three giant hops and leaping into the air. Yeah, I've done that. All right, first-time caller line. You're on the air with the MacGregors. Hello.
 
 [00:23:46] Caller 6:  
-Hi. How you doing? Okay. All right. I got a dream. Let me turn my radio down. I keep having this recurring dream.
+Hi. How you doing?
+
+[00:23:47] Art Bell:  
+Okay.
+
+[00:23:48] Caller 6:  
+All right. I got a dream. Let me turn my radio down. I keep having this recurring dream.
 
 [00:23:52] Art Bell:  
 Where are you?

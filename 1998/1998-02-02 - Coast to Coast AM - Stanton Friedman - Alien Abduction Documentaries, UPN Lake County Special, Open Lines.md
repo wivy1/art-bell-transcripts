@@ -299,7 +299,13 @@ Okay. Well, that's about all I want to know.
 All right. Thank you very much. Did Tom Clancy buy a sports team? Did he buy the Vikings or something? I understand Tom Clancy. Now that's somebody I've been trying to interview for a while. Might have purchased a sports team. Wow. True or false? West of the Rockies, you're on the air. Hi.
 
 [00:29:31] Caller 7:  
-Hi, Art. How are you? Okay. Long time no speak. Anyhow, I'm calling you from Honolulu. I've called you before. Yes. And you wouldn't believe what they were talking about this morning. I had to let you know they're talking about an idea of having daylight savings time over here
+Hi, Art. How are you?
+
+[00:29:33] Art Bell:  
+Okay.
+
+[00:29:34] Caller 7:  
+Long time no speak. Anyhow, I'm calling you from Honolulu. I've called you before. Yes. And you wouldn't believe what they were talking about this morning. I had to let you know they're talking about an idea of having daylight savings time over here
 
 [00:29:49] Art Bell:  
 In Hawaii?
@@ -359,7 +365,13 @@ In Winnsboro, Iowa.
 Turn your radio on.
 
 [00:32:05] Caller 8 (Dale):  
-Am I on the air? Yes, you are. Thank you. Do you know if Dark Skies, the TV show, is going to be coming on anytime soon?
+Am I on the air?
+
+[00:32:06] Art Bell:  
+Yes, you are.
+
+[00:32:07] Caller 8 (Dale):  
+Thank you. Do you know if Dark Skies, the TV show, is going to be coming on anytime soon?
 
 [00:32:13] Art Bell:  
 No, it has been canceled. Don't know if another network's gonna. No, by now I would say the odds are nobody is going to pick it up. It's dead meat. Did you ever watch it? I was on it.
@@ -1721,7 +1733,31 @@ Well, I tend to go along with that. The internet it bothers me something because
 Well, if somebody's willing to pick up a phone, they probably thought harder about it. East of the Rockies, you're on the air with Stanton Friedman. Good morning.
 
 [02:54:43] Caller 23 (Phil):  
-Good morning, guys. It's Phil from Chicago. Yes, I was just calling. I had to say I knew that you had nothing to do with that. Immediately, you could tell that it was all out of context. The UPN stuff. Yeah, the UPN stuff. Well, I appreciate that. That was ridiculous. By the way, did you notice when they were supposedly dissecting the cow that the beam was going up and down, but the hand was going right to left? No, I didn't notice. That was the first thing that I saw with the red laser.
+Good morning, guys. It's Phil from Chicago.
+
+[02:54:45] Art Bell:  
+Yes.
+
+[02:54:45] Caller 23 (Phil):  
+I was just calling. I had to say I knew that you had nothing to do with that. Immediately, you could tell that it was all out of context.
+
+[02:54:54] Stanton Friedman:  
+The UPN stuff.
+
+[02:54:55] Caller 23 (Phil):  
+Yeah, the UPN stuff.
+
+[02:54:56] Stanton Friedman:  
+Well, I appreciate that.
+
+[02:54:58] Caller 23 (Phil):  
+That was ridiculous. By the way, did you notice when they were supposedly dissecting the cow that the beam was going up and down, but the hand was going right to left?
+
+[02:55:11] Stanton Friedman:  
+No, I didn't notice.
+
+[02:55:13] Caller 23 (Phil):  
+That was the first thing that I saw with the red laser.
 
 [02:55:16] Stanton Friedman:  
 You're right.
@@ -1733,7 +1769,13 @@ Yeah, remember the red laser? If you look at the hand, the hand's going from sid
 Well, sort of cheap special effects.
 
 [02:55:25] Caller 23 (Phil):  
-Yeah. Well, do you remember when they tried this originally a couple years back? Seen that on the internet. I don't remember it. I saw it for the commercials. I knew that it was fake immediately because it was the exact same thing, just different camera angles and different people.
+Yeah. Well, do you remember when they tried this originally a couple years back?
+
+[02:55:29] Stanton Friedman:  
+Seen that on the internet. I don't remember it.
+
+[02:55:32] Caller 23 (Phil):  
+I saw it for the commercials. I knew that it was fake immediately because it was the exact same thing, just different camera angles and different people.
 
 [02:55:41] Art Bell:  
 Probably the outtakes, huh? All right, thank you, my friend, and take care. West of the Rockies, you're on the air with Stanton Friedman.
@@ -2030,10 +2072,10 @@ Yeah, I was accused of that today, as a matter of fact. Yes, in an email. It is 
 Linda Montano has done a lot of the same kind of work.
 
 [03:20:52] Stanton Friedman:  
-Yeah, and she knows that there are frauds out there,
+Yeah, and she knows that there are frauds out there, doesn't she?
 
 [03:20:56] Art Bell:  
-Doesn't she? Yes. Yes, and she's identified many of them. She generally is hesitant to do it publicly, but in cases where people have claimed degrees, claimed educational backgrounds that don't exist, she has identified them.
+Yes. Yes, and she's identified many of them. She generally is hesitant to do it publicly, but in cases where people have claimed degrees, claimed educational backgrounds that don't exist, she has identified them.
 
 [03:21:12] Stanton Friedman:  
 Well, it seems to me that I have a responsibility if I'm going to be a professional person going on shows like yours. That if I'm going to stand behind somebody, I better have a basis for doing it. And you know, I don't know why other people don't call universities and don't check on credentials. It's too much trouble, I guess. But I have to know whether I'm answering people asking me about Lazar, for example. He's supposed to be a nuclear physicist. I'm a nuclear physicist. What do I think about him? Well, I have to do some checking first, you know. Otherwise, I'd say he's in my gray basket. I don't know, and go on from there. Well, I did do the checking. He doesn't check out. And you've seen all this fuss about Michael Wolf. Well, I did a lot of checking. I spent a lot of time and money. So when somebody tells me, "Oh, he's okay," I say, "Where's the evidence?" If a guy says he's a doctor, he should have a doctor's license.

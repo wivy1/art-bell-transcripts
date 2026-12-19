@@ -265,7 +265,7 @@ Yes.
 The only difference is that the armature on the skunk man is a little shorter, and the fur is a little shorter, but they're basically almost damn near the same creature.
 
 [00:30:42] Art Bell:  
-Well, right. I've seen photographs, and they are very, very similar. A Skunk ape seems to have a kind of a differently structured face, but you know, it's like they're first cousins or something.
+Well, you're right. I've seen photographs, and they are very, very similar. A Skunk ape seems to have a kind of a differently structured face, but you know, it's like they're first cousins or something.
 
 [00:30:58] Caller 5 (Jeff):  
 Exactly, but the scientists that I have spoken with you and the doctors I've spoken to have reason to believe that this is probably the next closest evolution to what man is today. And as you know, we were at that stage of the Neanderthal man as we've progressed and moved forward. But they have reason to believe that Sasquatch and the Skunk ape man are damn near our living beings we know for ourselves today.

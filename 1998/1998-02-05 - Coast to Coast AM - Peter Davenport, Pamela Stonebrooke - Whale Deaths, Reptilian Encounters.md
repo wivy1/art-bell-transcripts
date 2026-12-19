@@ -2369,10 +2369,10 @@ And you know, they really wanted to be on your show, and I understand that you n
 10 foot pole. All right, Pamela, hold on. On that note, we'll go to the bottom of the hour. This is Coast to Coast AM. I'm Art Bell. Pamela is my guest. If you have a question, that's what the telephone's for. From the High Desert, this is Coast to Coast AM.
 
 [02:17:38] Art Bell:  
-Pamela is my guest right now. Good morning, everybody. It's great to be here, and we're sort of letting it all hang out tonight. We'll hold on to Pamela for another 25 minutes or so and see what information we can glean, additional information about the secret love life of Pamela. Let's see where to go. East of the Rockies. You're on the air. Hello, Pamela.
+Pamela is my guest right now. Good morning, everybody. It's great to be here, and we're sort of letting it all hang out tonight. We'll hold on to Pamela for another 25 minutes or so and see what information we can glean, additional information about the secret love life of Pamela. Let's see where to go. East of the Rockies. You're on the air.
 
 [02:18:11] Caller 8 (Mike):  
-Yeah. This is Mike from Atlanta. How are you doing?
+Hello, Pamela. Yeah. This is Mike from Atlanta. How are you doing?
 
 [02:18:13] Pamela Stonebrooke:  
 Hi, Mike. How are you?
@@ -2699,10 +2699,10 @@ Okay, well you can rest assured that's not Pamela. She doesn't have dark hair.
 No, bleached blonde.
 
 [02:29:29] Art Bell:  
-Yep, East of the Rockies. You're on the air with Pamela. Hi.
+Yep, East of the Rockies. You're on the air with Pamela.
 
 [02:29:32] Caller 8 (Mike):  
-Hey Art, I was cut off a second ago.
+Hi. Hey Art, I was cut off a second ago.
 
 [02:29:35] Art Bell:  
 Well, I don't know. It depends on what you were saying.

@@ -725,10 +725,10 @@ Oh, great!
 Jams it in, and it breaks the bones. It hurts so bad. I mean, I was screaming.
 
 [00:53:26] Art Bell:  
-It broke your nasal-
+It broke your nasal bones?
 
 [00:53:27] Derrel Sims:  
-Broke the nasal passage, the little bones inside there, and it felt like it went up behind the eye. And the next thing I noticed after all this is over is I'm back in bed.
+It broke the nasal passage, the little bones inside there, and it felt like it went up behind the eye. And the next thing I noticed after all this is over is I'm back in bed.
 
 [00:53:41] Art Bell:  
 Behind the eye, through the nose, enough so you can-
