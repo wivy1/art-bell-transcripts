@@ -910,10 +910,10 @@ Suppose something lands that's more intel, a higher intelligence, and it does no
 Well, I'm not convinced yet that we're headed to the galaxy.
 
 [01:32:24] Edward A. Dames:  
-If we ever make it, it's not one that's going to be
+If we ever make it, it's not one that's going to be possible.
 
 [01:32:26] Art Bell:  
-Possible. It's not a guaranteed ride at all.
+It's not a guaranteed ride at all.
 
 [01:32:28] Edward A. Dames:  
 No,
