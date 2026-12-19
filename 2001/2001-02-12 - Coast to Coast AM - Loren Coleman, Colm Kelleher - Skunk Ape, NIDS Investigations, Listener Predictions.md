@@ -1679,7 +1679,7 @@ Yeah. Hi, Art.
 Hi.
 
 [03:09:20] Caller 6 (Reba):  
-This is Reba calling from Caldwell.
+This is Reba calling from Colville.
 
 [03:09:22] Art Bell:  
 Hello, Reba.
@@ -1691,10 +1691,10 @@ And I'm calling because my prediction is something that I've seen for the last s
 Wow. Anything that would be in the Seattle area and would affect the entire West. Well, I don't know how much of Seattle would be left.
 
 [03:09:53] Caller 6 (Reba):  
-I don't know either, but it's very alarming, and that's why I moved all the way to Caldwell.
+I don't know either, but it's very alarming, and that's why I moved all the way to Colville.
 
 [03:09:58] Art Bell:  
-Caldwell, huh?
+Colville, huh?
 
 [03:09:59] Caller 6 (Reba):  
 Yep.
