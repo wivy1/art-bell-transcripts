@@ -38,7 +38,7 @@ Yeah.
 All right. Well, tell me what you know. Your dad is alive and well, right?
 
 [00:11:11] Steve Smith:  
-He was born in '26. Just had a birthday, I believe he's getting up there now.
+He was born in '26. He just had a birthday, I believe he's getting up there now.
 
 [00:11:19] Art Bell:  
 Uh-huh. And so, what did your dad tell you about this? What do you know about it? I know we've got a written account in his own handwriting. I we got this up so quickly toward the top of the show or toward the beginning of the show that even I haven't had a chance to read.
@@ -266,10 +266,13 @@ I'll do it.
 You were a real trooper to do all this scanning and get it up just before airtime.
 
 [00:24:56] Steve Smith:  
-Yeah, you called. I had just finished the last scan when you called the first time. So incredible timing.
+Yeah, you called. I had just finished the last scan when you called the first time.
+
+[00:25:02] Art Bell:  
+Incredible luck.
 
 [00:25:03] Art Bell:  
-It's really good timing. Steve, thank you, and please for me, thank your brother Randy.
+It was really good timing. Steve, thank you, and please for me, thank your brother Randy.
 
 [00:25:09] Steve Smith:  
 I'll do it. Thanks for having me.
@@ -392,7 +395,7 @@ Oh, the tooth. You heard that, yeah?
 I heard that. Yes. And it's fascinating. He's got an, and now there's speculation about it. He's got an artifact in his hand, but we have to find out more. You suggested DNA testing. He said I can't do carbon dating because it only goes back so far, and from every indication, this goes back tens of millions of years, maybe a hundred million years, which violates everything we know, right?
 
 [00:43:08] Art Bell:  
-Certainly does.
+It certainly does.
 
 [00:43:09] Michael Horn:  
 All right. Now, what if we could get a picture of the true origins and history of humanity on this planet, and we found out that it went back at least 28 million years? That would be rather remarkable.
@@ -518,7 +521,10 @@ And still ongoing.
 Here's one that you know Meier.
 
 [00:55:11] Art Bell:  
-All right, hold that thought for a moment. When we get back, we are going to explore the Meier case because it is intensely interesting, and as you just heard, the experts have said they don't have a clue how what he did could have been done. We have a recording, a very high quality recording, lasting in excess of three minutes, of a Pleiadian beamship, and you may be one of the first ones to hear that anywhere in the world coming up tonight. I'm Art Bell. We're discussing with Michael Horn the ongoing Billy Meier contact case in Switzerland. Why a Swiss farmer for contact with the human race? And information that will boggle your mind. You're going to be hearing about that. But we've got a recording of a beamship coming up. I suggest you ready your tape recorders out there. If you'd like a copy of this, coming up shortly. Right. Once again, back to Michael Horn. Michael, I want to set up this recording to play for the audience here in a second. So, anything else you know about it? Somewhere between '75 and '78, it was recorded.
+All right, hold that thought for a moment. When we get back, we are going to explore the Meier case because it is intensely interesting, and as you just heard, the experts have said they don't have a clue how what he did could have been done. We have a recording, a very high quality recording, lasting in excess of three minutes, of a Pleiadian beamship, and you may be one of the first ones to hear that anywhere in the world coming up tonight. I'm Art Bell. We're discussing with Michael Horn the ongoing Billy Meier contact case in Switzerland. Why a Swiss farmer for contact with the human race? And information that will boggle your mind. You're going to be hearing about that. But we've got a recording of a beamship coming up. I suggest you ready your tape recorders out there. If you'd like a copy of this, coming up shortly.
+
+[00:56:15] Art Bell:  
+All right. Once again, back to Michael Horn. Michael, I want to set up this recording to play for the audience here in a second. So, anything else you know about it? Somewhere between '75 and '78, it was recorded.
 
 [00:56:28] Michael Horn:  
 Let me see if I can recall exactly when that was done. I believe that could have been 1980, but there'll be information. Yeah, it's that was like July of 1980.
@@ -605,7 +611,7 @@ I can tell you what it was. It was hovering above him, and actually his wife was
 I was getting a little headache. I've got phones on.
 
 [01:04:59] Michael Horn:  
-I was going to say I hope you don't get one too. You're closer, but you know since you played that, people might say, "Well, what's the big deal?" Just sounds like somebody. Let me take something out of the book for you because people can read this from And Yet They Fly themselves. But let me just
+I was going to say I hope you don't get one too. You're closer, but you know since you played that, people might say, "Well, what's the big deal?" It just sounds like somebody... Let me take something out of the book for you because people can read this from And Yet They Fly themselves. But let me just
 
 [01:05:12] Art Bell:  
 Now that's the name of the book. You keep flying by it.
@@ -695,10 +701,10 @@ And so it's just he's not a perfect person, and the people that visit him aren't
 Has Billy himself actually asked them why me?
 
 [01:11:01] Michael Horn:  
-Yes, and it was that he on a spiritual level has agreed to have this mission be part of his life in this lifetime. He's simply qualified and capable for this. It's just like you have a qualification and a quality that makes you superior at your job that you've chosen to do. This is your mission. You have a radio show. Someone else's mission is being an airline pilot or a cook or what? Or an or a NASA employee or somebody who works at the White House. And I just, you know,
+Yes, and it was that he on a spiritual level has agreed to have this mission be part of his life in this lifetime. He's simply qualified and capable for this. It's just like you have a qualification and a quality that makes you superior at your job that you've chosen to do. This is your mission. You have a radio show. Someone else's mission is being an airline pilot or a cook or what? Or an or a NASA employee or somebody who works at the White House.
 
 [01:11:33] Art Bell:  
-Why choose this Swiss farmer?
+And I just, you know, it's... Why choose this Swiss farmer?
 
 [01:11:37] Michael Horn:  
 And the real answer would be, well, why not? Because and my answer, you know, I was once asked this in Hawaii when I was giving a lecture. Somebody said, well, the same thing, you know, why not? I said because they chose him. You're hearing about it. Had they chosen, had they contacted other people, would you hear about it if the scientists, the government people?
@@ -734,7 +740,10 @@ All right, hold tight right there. We're at the top of the hour, and we'll be ri
 From the high desert, this is Coast to Coast AM. My guest is Michael Horn, and we're talking about a Swiss farmer who continues to have contact. I'm Art Bell. If I were you, I'd stay right in that seat. If you've ever wondered what the Billy Meier story is all about, if you've never seen the really good photographs, if you've never heard a beamship, then we've got the show for you tonight. I'm Art Bell. Once again, here is Michael Horn, and we're talking about the Plejarens.
 
 [01:16:25] Michael Horn:  
-Plejarens. Plejarens. Yeah. Yeah. Okay. So. Pleijer. What's in the name? But the point is, Pleiadians, whatever they're extraterrestrials,
+Plejarens. Plejarens. Yeah. Yeah.
+
+[01:16:27] Art Bell:  
+Okay. So. Pleijer. What's in the name? But the point is, Pleiadians, whatever, they're extraterrestrials,
 
 [01:16:34] Art Bell:  
 And they're in contact and have been for a long, long time now with this Swiss farmer.
@@ -773,7 +782,7 @@ All right, all right, all right. Yes, yes. Let's review some of the Meier or Ple
 Let me do that. And let me just say, I got an email from the publisher. They said the email the site apparently are you reach a lot of people.
 
 [01:19:55] Art Bell:  
-I know what we do the website, sir.
+I know what we do to websites, sir.
 
 [01:19:57] Michael Horn:  
 Well, if folks will just be patient with us, if they can't get through to us tonight, you know they'll be able to order the book online, whatever they want. But be patient because your reach is a bit farther than their technological.
@@ -878,7 +887,13 @@ Yeah. So I've got to. I'm still looking, but you know, it's kind of like I once 
 How do we get to it?
 
 [01:28:56] Michael Horn:  
-Well, you can if you go to and yet they fly. There's links to the Billy Meier site, or you've well, pardon me, you've already put up Billy Meier dot com. Yes, link there. There is a forum, an international discussion forum. Oh my gosh, they will be well. In other words, you can go through the links that which has not been translated yet. Oh, there's over twenty thousand pages in German that haven't been translated.
+Well, you can if you go to and yet they fly. There's links to the Billy Meier site, or you've well, pardon me, you've already put up Billy Meier dot com. Yes, link there. There is a forum, an international discussion forum. Oh my gosh, they will be well. In other words, you can go through the links.
+
+[01:29:17] Art Bell:  
+That which has not been translated yet?
+
+[01:29:19] Michael Horn:  
+Oh, there's over twenty thousand pages in German that haven't been translated.
 
 [01:29:22] Art Bell:  
 How are we eventually going to get all this? Because who is working on it?
@@ -988,7 +1003,13 @@ Okay. So he wanted to verify that they had seen these things. They had in their 
 Okay. All that's very impressive. Is there any other terrestrial way that Mr. Meier could have known all of this?
 
 [01:37:53] Michael Horn:  
-No, because first of all, we still don't know that Jupiter has seventeen moons. Right. We've come to sixteen. Maybe it's pronounced. Is it pronounced Io? Io's one moon. Yeah. Okay. And he also talked about Europa as being an icy moon. These things apparently we did not discover until subsequent to that. I believe that it was in 1980 that we discovered. Star and Sky magazine mentioned the discovery of the 16th moon, and of course, this Meier had already published this.
+No, because first of all, we still don't know that Jupiter has seventeen moons. Right. We've come to sixteen. Maybe it's pronounced. Is it pronounced Io?
+
+[01:38:04] Art Bell:  
+Io's one moon, yes.
+
+[01:38:05] Michael Horn:  
+Okay. And he also talked about Europa as being an icy moon. These things apparently we did not discover until subsequent to that. I believe that it was in 1980 that we discovered. Star and Sky magazine mentioned the discovery of the 16th moon, and of course, this Meier had already published this.
 
 [01:38:26] Art Bell:  
 And the storms and so forth.
@@ -1362,10 +1383,10 @@ Well, they continue on about this war because they're quite specific about conse
 That would be us, folks.
 
 [02:07:00] Michael Horn:  
-That would be us. That would be us. And I think you know, if we, I'm not, I don't want to sensationalize this. I'm a reporter. This is what's in there. We can argue with
+That would be us. That would be us. And I think you know, if we, I'm not, I don't want to sensationalize this. I'm a reporter. This is what's in there. We can argue with...
 
 [02:07:08] Art Bell:  
-That's fine. You just tell me what's in there.
+No, that's fine. You just tell me what's in there.
 
 [02:07:10] Michael Horn:  
 Here's the rest of it. It will be another 11 years of poverty, starvation, nuclear radiation, crippling mutations. People who would even survive this would be contaminated and burned. There would be skin diseases, and you know what? From biological warfare, it would be human freaks would be coming out of this. It would be a horror, and we can stop that. Now they are. I'll move it right to a couple points. There is another warning sign, and if this occurs, it is virtually irrevocable. Then we have gone too far.
@@ -1540,8 +1561,11 @@ Truly. So people can get it from your site, or they can probably go to Amazon, o
 [02:29:02] Michael Horn:  
 They'll probably get it quicker from the publishers because they're sitting there with boxes of them and they want to ship them out.
 
-[02:29:06] Art Bell:  
-I guess that's the truth of the matter. Amazing book and a lot of really well detailed, high quality images in the book too. They didn't spare. They didn't skimp. Yeah, they really didn't skimp. I mean, a lot of books you can never get anywhere close to these kind of color images.
+[02:29:06] Michael Horn:  
+I guess that's the truth of the matter.
+
+[02:29:08] Art Bell:  
+Amazing book and a lot of really well detailed, high quality images in the book too. They didn't spare. They didn't skimp. Yeah, they really didn't skimp. I mean, a lot of books you can never get anywhere close to these kind of color images.
 
 [02:29:23] Michael Horn:  
 One last thing you should know: on Meier's website, they have a video that was done in 1981. If anybody doubts that Meier is taking pictures of real spaceships, this will do it for him. So I just say they can get there through `andyettheyfly.com`. Come on down, we're dealing here. I don't know. It's two in the morning on the West Coast, and you've been gracious to host my conversation with you.
