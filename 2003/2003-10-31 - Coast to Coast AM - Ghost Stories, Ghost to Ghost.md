@@ -1123,7 +1123,7 @@ It's in the other room.
 Yes, you shouldn't have a radio on. It's very confusing. But go ahead. You woke up.
 
 [01:08:33] Caller 10 (Elizabeth):  
-Yeah. Well, I just woke up. I had a most awful, horrible, sick feeling in the pit of my stomach, and I had such a blinding pain. I mean, a very hot, burning pain in the back of my head. And I've had migraines before, and this was not like any migraine, and it lasted for several minutes. And I just knew that something was wrong. That something awful was happening, but I didn't know what. And then, about three hours later, I got the news that my brother had been shot.
+Yeah. Well, I just woke up. I had a most god-awful, horrible, sick feeling in the pit of my stomach, and I had such a blinding pain. I mean, a very hot, burning pain in the back of my head. And I've had migraines before, and this was not like any migraine, and it lasted for several minutes. And I just knew that something was wrong. That something awful was happening, but I didn't know what. And then, about three hours later, I got the news that my brother had been shot.
 
 [01:09:08] Art Bell:  
 So, so that was it. You knew, in other words, you knew.
@@ -1345,7 +1345,7 @@ Yeah, and he was still you know telling funny jokes and pulling pranks and grabb
 Oh yes.
 
 [01:18:03] Caller 12 (Brad):  
-And she had planned a trip to go overseas with her new husband, and they planned a trip to go to Israel. And you know, things were up in the air. You know, obviously, they don't know exactly what's going to happen. And in that situation, the prognosis wasn't good. And my mom told my sister, you know, it would be best if he went. He would want you to, you know, keep your plans and go ahead and go.
+And she had planned a trip to go overseas with her new husband, and they planned a trip to go to Israel. And you know, things were up in the air. You know, obviously, they don't know exactly what's going to happen. And in that situation, the prognosis wasn't good. And my mom told my sister, you know, it would be best if you went. He would want you to, you know, keep your plans and go ahead and go.
 
 [01:18:24] Art Bell:  
 Yes.
@@ -2890,7 +2890,7 @@ Yes.
 The creepiest thing, though, I think that ever happened, and I'm not sure if this was a ghost or a poltergeist or exactly what this was. But when I was about 12 years old, I was doing my laundry like I normally do downstairs in the basement, sitting there folding towels. Our house was fairly old; it was built in the '20s, not horribly old, but enough that we have to have a jury-rigged clip lamp over the washing machine.
 
 [02:47:35] Art Bell:  
-Oh yes, those little lamps that have little clips on them. You just clip on something. Yeah, okay.
+Oh yes, those little lamps that have little clips on them, and you just clip them on something. Yeah, okay.
 
 [02:47:40] Caller 29 (Robin):  
 Yeah, you clip them up.
@@ -3535,7 +3535,7 @@ And needless to say, I did not walk into that house. Nineteen or otherwise, I tu
 Now there is a rational reaction.
 
 [03:20:55] Caller 34 (Stephanie):  
-And I have never been a distance runner in my life. I've never been a sprinter. Ran five miles that night.
+And I have never been a distance runner in my life. I've never been a sprinter. I ran five miles that night.
 
 [03:21:01] Art Bell:  
 Covered a lot of territory real quick.

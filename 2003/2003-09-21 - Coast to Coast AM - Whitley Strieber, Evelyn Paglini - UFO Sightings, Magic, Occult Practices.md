@@ -602,7 +602,7 @@ Yeah.
 You know, I am not the kind of a witch. Never have been. Where I say the only thing I practice is white magic. No, I do not. I am a spiritual warrior. I fight negative energy. I fight evil. I fight the servants of evil, and where I find them, I attack.
 
 [00:53:21] Art Bell:  
-Servants of evil. Are there many of those, Evelyn? Servants.
+Servants of evil. Are there many of those, Evelyn? Servants of evil?
 
 [00:53:27] Evelyn Paglini:  
 You have no idea. There are countless, hundreds upon hundreds of thousands. Yes.
@@ -2064,7 +2064,7 @@ No, see, my my home is very positive. But
 [02:20:41] Evelyn Paglini:  
 All right, then it's only you.
 
-I would do a cleansing and protection on you, and that one on the environment. If you were having things that were happening within the home, then I would have suggested that you first do a cleansing and protection of your environment, followed by a cleansing and protection of yourself. If you will go to my website, Take a look at psychic self-defense.
+I would do a cleansing and protection on you, and not one on the environment. If you were having things that were happening within the home, then I would have suggested that you first do a cleansing and protection of your environment, followed by a cleansing and protection of yourself. If you will go to my website, Take a look at psychic self-defense.
 
 [02:21:02] Caller 5 (Tammy):  
 Okay.
@@ -2424,7 +2424,7 @@ Oh yes.
 All right. then, drop then drop down to your levels and put yourself back there, sir. And tap into that energy and that essence, and once again you will have the awakening. The talent resides within you, not within the space.
 
 [02:40:00] Caller 10:  
-Right. I'm a Reiki master, and I've been I've gotten away from that. You're familiar with Reiki?
+Right. I'm a Reiki master, and I've been I've gotten away from that. Are you familiar with Reiki?
 
 [02:40:06] Evelyn Paglini:  
 Yes, I am.
@@ -2602,7 +2602,7 @@ After the poor lonely J Lo, are you? That was a joke, sir. Sorry.
 No, I'm serious. I was wondering, like like a celebrity or something.
 
 [02:46:31] Evelyn Paglini:  
-You don't have to go after a celebrity. You you go after not a person in particular, but the person that has the general attributes that you desire, sir.
+No, you don't have to go after a celebrity. You you go after not a person in particular, but the person that has the general attributes that you desire, sir.
 
 [02:46:39] Art Bell:  
 You know, there's a pretty interesting question, though. A lot of people would go after celebrities just because, I don't know, because they're exposed to them, because they see them, because they develop crushes on them, or for whatever reason, you know, out of sight, out of mind. But suddenly, inside, on TV and in movie and the big screen and all of that, I would think celebrities would be the target of an awful lot of these attraction type things, aren't they?

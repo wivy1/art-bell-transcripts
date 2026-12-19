@@ -1712,7 +1712,7 @@ And they read it to me, and it sounded more like me than me.
 You know, I've always been terribly suspicious of this kind of thing. It's like when people go into trances. I mean, automatic writing for you? Well, you know, I could go into a trance and write stuff down for you too. I don't know. I'm suspicious of it. It's like
 
 [01:49:28] Caller 18 (Steve):  
-Well, that you no more suspicious than I was. Believe me, I thought I was getting hooked into some kind of weirdo group.
+Well, you're no more suspicious than I was. Believe me, I thought I was getting hooked into some kind of weirdo group.
 
 [01:49:34] Art Bell:  
 Well, yeah.
@@ -1835,7 +1835,7 @@ Oh, that was going to be my next question.
 Yes, and I've held it now. I've had that for several. Well, it's been about a couple years now. Time is flying, but I still have that on my hard drive.
 
 [01:55:57] Art Bell:  
-Well, you're standing the hair on the back of my neck up just fine right now because that's exactly what I think. I really, honest God, I think that we're living in this oscillation, this this, and when you did what you did, I think there's every possibility that you tapped in at some point along these swirling hallways that we both know are there, you tapped into something, and if you grabbed something from it, then I'd really like to see it. If you've really got a photograph,
+Well, you're standing the hair on the back of my neck up just fine right now because that's exactly what I think. I really, honest to God, I think that we're living in this oscillation, this this, and when you did what you did, I think there's every possibility that you tapped in at some point along these swirling hallways that we both know are there, you tapped into something, and if you grabbed something from it, then I'd really like to see it. If you've really got a photograph,
 
 [01:56:23] Caller 19 (John):  
 Oh, I do.
@@ -2576,7 +2576,7 @@ And as my body got closer to my essence, things were speeding up and becoming al
 Yeah, yeah.
 
 [02:32:37] Caller 25 (Phil):  
-And as my body merged with my essence, there was a tremendous flash. And up to that time, I hadn't had any pain or any sensation. And when my body merged with my essence, it hurt. That's the best way I can describe.
+And as my body merged with my essence, there was a tremendous flash. And up to that time, I hadn't had any pain or any sensation. And when my body merged with my essence, it hurt. That's the best way I can describe it.
 
 [02:32:53] Art Bell:  
 Well, that's absolutely incredible. Thank you very much. That's that is an amazing story, and it's kind of in the right context, frankly. A lightning hit is an unimaginable amount of voltage and electromagnetic energy just coursing through your body. So the effects that it could produce probably would include one in that category. Very, very, very interesting.
