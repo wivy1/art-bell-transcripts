@@ -1818,10 +1818,16 @@ Yes.
 Welcome back.
 
 [03:11:05] Art Bell:  
-Thank you,
+Thank you.
 
 [03:11:06] Caller 8:  
-Whitley. Hello. Yes, we're here. Blue doctors.
+Whitley. Hello?
+
+[03:11:09] Whitley Strieber:  
+Yes, we're here.
+
+[03:11:11] Caller 8:  
+Blue doctors.
 
 [03:11:15] Art Bell:  
 What's that?
