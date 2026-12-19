@@ -22,11 +22,8 @@ Excellent. We've got good connections with you both. I think the best way to do 
 [00:00:49] Mike Rogers:  
 Well, it came about in November of 1975. I had a crew of men working up there on the high rim, the Mogollon Rim, running directly through Arizona. And what we were doing was TSI contracting from the Forest Service timber stand improvement work that followed up the logging contracts. And I had six guys working for me that day. Travis Walton was one of them. We worked almost until dark. We actually worked until after sunset.
 
-[00:01:20] Art Bell:  
-And
-
-[00:01:21] Mike Rogers:  
-I had a crew cab truck, which we all rode to work in. And four of the guys who smoked, of course, jumped in the back and lit up, and because they couldn't smoke during the day. and Travis was in the front seat on the passenger side. Kid named Ken Peterson was in the middle, and I was driving the truck. And we headed out of there, and we hadn't gone too very far.
+[00:01:20] Mike Rogers:  
+And I had a crew cab truck, which we all rode to work in. And four of the guys who smoked, of course, jumped in the back and lit up, and because they couldn't smoke during the day. and Travis was in the front seat on the passenger side. Kid named Ken Peterson was in the middle, and I was driving the truck. And we headed out of there, and we hadn't gone too very far.
 
 [00:01:46] Art Bell:  
 What kind of altitude were you at?
@@ -1403,7 +1400,13 @@ Oh, you have reason to believe there may be sort of a a magic day when somebody 
 Well, we've uncovered some leads, and people are uncovering bits, pieces of evidence all the time.
 
 [01:35:27] Mike Rogers:  
-Yeah, as time goes by, it seems like every couple of months go by, somebody uncovers some some new piece of information, something new that shines a whole new light on things and gets closer to some of the answers we've all been looking for for so many years. I personally think it goes far beyond that. I think that that we're being over the years here we've been prepared. We're being prepared, and I don't know how long it'll take until whoever's doing whatever they're doing considers us prepared enough. But I got the strong feeling we're being prepared for something.
+Yeah, as time goes by, it seems like every couple of months go by, somebody uncovers some some new piece of information, something new that shines a whole new light on things and gets closer to some of the answers we've all been looking for for so many years. I personally think it goes far beyond that. I think that that we're being over the years here we've been prepared.
+
+[01:35:47] Travis Walton:  
+We're being prepared.
+
+[01:35:48] Mike Rogers:  
+And I don't know how long it'll take until whoever's doing whatever they're doing considers us prepared enough. But I got the strong feeling we're being prepared for something.
 
 [01:35:57] Art Bell:  
 All right, guys. One more time, if you want a signed, an autographed copy of the book, which is quite an offer, and it won't last, give the address one more time.
