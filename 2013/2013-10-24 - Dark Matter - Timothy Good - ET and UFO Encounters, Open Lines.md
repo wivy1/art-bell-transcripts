@@ -404,7 +404,13 @@ It is. I know the Vatican has a number of telescopes, Timothy.
 Yes, out in Arizona, I think.
 
 [01:01:46] Art Bell:  
-For one, yes. Yeah, yeah. And I think it's a reasonable question to ask what the Vatican's expectation is that drove them to build such a large telescope.
+For one, yes.
+
+[01:01:47] Timothy Good:  
+Yeah, yeah.
+
+[01:01:48] Art Bell:  
+And I think it's a reasonable question to ask what the Vatican's expectation is that drove them to build such a large telescope.
 
 [01:02:01] Timothy Good:  
 Well,

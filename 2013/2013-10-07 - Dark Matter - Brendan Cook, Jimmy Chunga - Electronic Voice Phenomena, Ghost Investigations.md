@@ -1379,7 +1379,7 @@ No cemetery in the middle of the night. Well, it's not even the cemetery in the 
 [01:47:17] Art Bell:  
 I'd want that too. All right, here it comes.
 
-[01:47:21] Jenny (recording):  
+[01:47:21] Jenny Nielsen (recording):  
 Did you just pull down the blanket?
 
 [01:47:23] Barbara McBeath (recording):  
@@ -1388,7 +1388,7 @@ No.
 [01:47:24] Unknown Speaker 11 (recording):  
 I did.
 
-[01:47:25] Jenny (recording):  
+[01:47:25] Jenny Nielsen (recording):  
 Did you feel like a tug?
 
 [01:47:30] Barbara McBeath (recording):  
@@ -1406,7 +1406,7 @@ Right.
 [01:47:38] Art Bell:  
 A child, a child pulled down the blanket once more.
 
-[01:47:42] Jenny (recording):  
+[01:47:42] Jenny Nielsen (recording):  
 Did you just pull down the blanket?
 
 [01:47:44] Barbara McBeath (recording):  
@@ -1415,7 +1415,7 @@ No.
 [01:47:45] Unknown Speaker 11 (recording):  
 I did.
 
-[01:47:47] Jenny (recording):  
+[01:47:47] Jenny Nielsen (recording):  
 Did you feel like a tug?
 
 [01:47:48] Barbara McBeath (recording):  
@@ -1544,19 +1544,19 @@ Yeah, the neighbor. They actually recognized that this was their neighbor's voic
 [01:55:03] Art Bell:  
 All right, we're listening for “they’re coming home”. Here it comes.
 
-[01:55:06] Answering machine (recording):  
+[01:55:06] Unknown Speaker 12 (recording):  
 It's four.
 
-[01:55:10] Unknown Speaker 12 (recording):  
+[01:55:10] Unknown Speaker 13 (recording):  
 They're coming home.
 
-[01:55:12] Answering machine (recording):  
+[01:55:12] Unknown Speaker 12 (recording):  
 Wednesday, 8:12 a.m.
 
-[01:55:18] Unknown Speaker 12 (recording):  
+[01:55:18] Unknown Speaker 13 (recording):  
 They're coming home.
 
-[01:55:22] Unknown Speaker 12 (recording):  
+[01:55:22] Unknown Speaker 13 (recording):  
 They're coming home.
 
 [01:55:24] Art Bell:  
@@ -1577,22 +1577,22 @@ Yeah,
 [01:55:43] Art Bell:  
 No way. No how. No, one more time. Here you go.
 
-[01:55:48] Answering machine (recording):  
+[01:55:48] Unknown Speaker 12 (recording):  
 Four.
 
-[01:55:49] Unknown Speaker 12 (recording):  
+[01:55:49] Unknown Speaker 13 (recording):  
 They're coming home.
 
-[01:55:53] Answering machine (recording):  
+[01:55:53] Unknown Speaker 12 (recording):  
 Wednesday, 8:12 a.m.
 
-[01:55:57] Unknown Speaker 12 (recording):  
+[01:55:57] Unknown Speaker 13 (recording):  
 They're coming home.
 
-[01:56:02] Unknown Speaker 12 (recording):  
+[01:56:02] Unknown Speaker 13 (recording):  
 They're coming home.
 
-[01:56:05] Unknown Speaker 13:  
+[01:56:05] Unknown Speaker 14:  
 Hey,
 
 [01:56:07] Art Bell:  
@@ -2000,7 +2000,7 @@ Did you scratch that lady? Why would you do that?
 [02:15:04] Art Bell:  
 Well, that's bad intentions all the way. Yeah,
 
-[02:15:08] Unknown Speaker 14:  
+[02:15:08] Unknown Speaker 15:  
 Yeah.
 
 [02:15:10] Art Bell:  
@@ -2120,7 +2120,7 @@ All right, here it comes.
 [02:26:46] Brendan Cook (recording):  
 I'm going to walk down and try and find Brian. So let me look here. Timestamp is 8:23. So at 8:23, I am now leaving.
 
-[02:27:05] Unknown Speaker 15 (recording):  
+[02:27:05] Unknown Speaker 16 (recording):  
 Get out! Get out! Get out!
 
 [02:27:27] Art Bell:  
@@ -2150,7 +2150,7 @@ I understand.
 [02:28:16] Brendan Cook (recording):  
 I'm gonna walk down try and find Brian. So let me look here. Timestamp is 8:23. So at 8:23, I am now leaving.
 
-[02:28:37] Unknown Speaker 15 (recording):  
+[02:28:37] Unknown Speaker 16 (recording):  
 Get out.
 
 [02:29:01] Art Bell:  
@@ -2216,7 +2216,7 @@ Yes.
 [02:30:28] Brendan Cook:  
 And pretty much left the building at this point, and you know, you go back on audio a day later and look at the spectrogram, you know, to see.
 
-[02:30:41] Unknown Speaker 14:  
+[02:30:41] Unknown Speaker 15:  
 Sure.
 
 [02:30:41] Brendan Cook:  
@@ -2348,7 +2348,7 @@ All right, number nineteen.
 [02:43:06] Brendan Cook (recording):  
 Oh, that can't be good.
 
-[02:43:08] Unknown Speaker 16 (recording):  
+[02:43:08] Unknown Speaker 17 (recording):  
 He broke my neck. He broke my neck. He broke my neck.
 
 [02:43:16] Art Bell:  

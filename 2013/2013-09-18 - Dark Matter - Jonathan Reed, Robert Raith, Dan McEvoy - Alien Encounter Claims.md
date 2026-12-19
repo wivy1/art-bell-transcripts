@@ -1273,7 +1273,13 @@ Well, later on, not this moment, but later on, I had actually taken a video came
 All right, I might be able to. I might be able to play it. Let me see. Let me see if I can do that. That sound?
 
 [01:49:46] Jonathan Reed:  
-That's it. That's it. And it was so intense, it was so powerful that it felt like it was pushing against your chest, pushing you away from this, like it was some kind of defensive move. And at that moment, I think I've got a bigger problem. This thing is alive or half alive, and it's going to kill me for attacking it. And I literally ran in the house, and I left the door open. I didn't care. I hoped it would run away, and I just ran in the house and slammed the door and called Gary and said, "We got a bigger problem-a really big problem." And of course, he didn't believe me.
+That's it. That's it. And it was so intense, it was so powerful that it felt like it was pushing against your chest, pushing you away from this, like it was some kind of defensive move. And at that moment, I think I've got a bigger problem. This thing is alive or half alive, and it's going to kill me for attacking it. And I literally ran in the house, and I left the door open. I didn't care. I hoped it would run away, and I just ran in the house and slammed the door and called Gary and said, "We got a bigger problem."
+
+[01:50:26] Art Bell:  
+A really big problem.
+
+[01:50:27] Jonathan Reed:  
+And of course, he didn't believe me.
 
 [01:50:30] Art Bell:  
 Oh, really?

@@ -4,13 +4,13 @@
 **Guest:** Loyd Auerbach  
 **Topics:** Parapsychology, Psychic Research  
 
-[00:01:34] Ross Mitchell:  
+[00:01:34] Ross Mitchell (recording):  
 From the high desert and the great American Southwest exclusively on Sirius XM Radio. This is Dark Matter with your host Art Bell.
 
 [00:01:45] Art Bell:  
 Extra-
 
-[00:01:46] Ross Mitchell:  
+[00:01:46] Ross Mitchell (recording):  
 Now here's Art.
 
 [00:01:47] Art Bell:  
@@ -126,7 +126,7 @@ Oh wow, it's very early there.
 [00:16:50] Art Bell:  
 It's also very wrong, my friend. Absolutely wrong. It would have to be 12:16. Going like the wind, my friend. Not even a very good accent, frankly. As they go, so coming up in a moment is Loyd Auerbach. He should be an extremely interesting guest, and you, with your accent, ought to be ashamed of yourself. I'm Art Bell, this is Dark Matter.
 
-[00:18:44] Ross Mitchell:  
+[00:18:44] Ross Mitchell (recording):  
 Take a quantum leap by becoming entangled with Art Bell's Dark Matter by causing your finger digits to dial 855-REAL-UFO. That's 855-732-5836.
 
 [00:19:24] Art Bell:  
@@ -408,7 +408,7 @@ Yeah, they are. You know, the Western culture, Western materialist science, empi
 [00:42:06] Art Bell:  
 Fascinating. All right, professor, hold it right there. We're going to take a break. You can relax for about five, and we'll be right back. This is Dark Matter. I'm Art Bell with Loyd Auerbach.
 
-[00:43:52] Ross Mitchell:  
+[00:43:52] Ross Mitchell (recording):  
 The collective awaits your input. Come to us before we are forced to come to you by quickly calling 855-REAL-UFO. That's 855-732-5836.
 
 [00:44:02] Art Bell:  
@@ -678,7 +678,7 @@ Probably not. Yeah, not so much a frog or a goat. Yeah.
 [01:06:00] Art Bell:  
 Oh Lord, this is really, really, really fascinating. All right, Professor, stay right where you are. Another break this hour. This really is fascinating. A psychic slap. Dark Matter in the nighttime from the high desert. I'm Art Bell.
 
-[01:08:40] Ross Mitchell:  
+[01:08:40] Ross Mitchell (recording):  
 104, a truly prime number in the Sirius XM universe for intelligent Dark Matter conversation. Dial when the spirit moves. 855-REAL-UFO. That's 855-732-5836.
 
 [01:08:51] Art Bell:  
@@ -1116,7 +1116,7 @@ Nina, N I N A, Kulagina, or Kulagina, K U L A, G I N A.
 [01:36:53] Art Bell:  
 Okay, all right. We're going to break here, Keith. If you're able to find anything on the web, on YouTube or something, with something moving, I would love to see that. Absolutely love to see it. This is Dark Matter.
 
-[01:38:47] Ross Mitchell:  
+[01:38:47] Ross Mitchell (recording):  
 The Prime Directive disallows Dark Matter contact with emerging AM World lifeforms. However, as an extraterrestrial client, you are cleared to call 855-REAL-UFO. That's 855-732-5836.
 
 [01:38:59] Art Bell:  
@@ -1350,7 +1350,7 @@ Yeah, I'm with you on that. That's one of the things that's always puzzled me ab
 [02:01:14] Art Bell:  
 Well, the whole concept is, you know, on the table as good as anybody else's, in my opinion. Listen, hold tight, Professor. Good stuff. Professor Auerbach is my guest, Loyd Auerbach, and we'll continue this evening, and we'll get to the phones pretty soon. So, if you have questions, we'll be there for you. And if you don't have questions, well, I've got to wonder about you a little bit.
 
-[02:03:40] Ross Mitchell:  
+[02:03:40] Ross Mitchell (recording):  
 Transport your thoughts to Art or his guest by pointing your browsing device to `artbell.com` and jump into the wormhole if you dare.
 
 [02:03:51] Art Bell:  
@@ -1622,7 +1622,7 @@ Sure, absolutely.
 [02:26:24] Art Bell:  
 All right, and I hope those would be good calls. So, folks, please be polite and try and ask. I don't know on the spot questions. Certainly, you've got a very wide field to choose from in terms of what you can ask. So, we're going to clear the lines right now and open them again. It's an easy number, a very easy number. 855-REAL-UFO. Or if you want the numbers, 855-732-5836. Professor Loyd Auerbach is my guest. What a show, huh? I'm Art Bell.
 
-[02:29:56] Ross Mitchell:  
+[02:29:56] Ross Mitchell (recording):  
 If you have a serious Dark Matter to share, be not in fear as you dial 855-REAL-UFO, that's 855-732-5836.
 
 [02:30:04] Art Bell:  
@@ -1982,7 +1982,7 @@ Right. Right.
 [02:56:43] Art Bell:  
 All right, hold it right there, professor. We're going to take a break. Whew, and I can use it too. I'm Art Bell. This is Dark Matter.
 
-[02:58:42] Ross Mitchell:  
+[02:58:42] Ross Mitchell (recording):  
 Please motivate your container to turn to Dark Matter. No, it's not a trick. Just call 855-REAL-UFO. That's 855-732-5836.
 
 [02:58:53] Art Bell:  
@@ -2186,7 +2186,7 @@ Well, you know, I'm sure that it's possible that some people do. We know that pe
 [03:16:28] Art Bell:  
 Okay. All right. Hold it there. We've got a break. We've got to do. We're coming toward the end of it, actually, but we've still got room for calls.
 
-[03:18:22] Ross Mitchell:  
+[03:18:22] Ross Mitchell (recording):  
 The SiriusXM master switch has been thrown. Skynet is active. Call now before a city you care about disappears behind the Terminator. Save them now by calling 855-REAL-UFO. That's 855-732-5836.
 
 [03:18:37] Art Bell:  

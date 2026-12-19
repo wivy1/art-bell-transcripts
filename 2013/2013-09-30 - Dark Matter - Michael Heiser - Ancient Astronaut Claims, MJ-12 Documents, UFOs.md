@@ -220,7 +220,7 @@ Yeah.
 [00:44:00] Art Bell:  
 Michael Heiser is my guest. So stay right where you are because it's going to be quite a night, ladies and gentlemen.
 
-[00:46:18] Ross Mitchell:  
+[00:46:18] Ross Mitchell (recording):  
 From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-
 
 [00:46:27] Art Bell:  
@@ -1190,7 +1190,13 @@ Yeah. To use a biblical phrase, we are reaping what we have sown.
 Apparently, you're on the air with Mike Heiser. Hello.
 
 [02:57:20] Caller 11 (Josh):  
-Hi, Art. Hi. I have a question for Doctor Heiser.
+Hi, Art.
+
+[02:57:21] Art Bell:  
+Hi.
+
+[02:57:23] Caller 11 (Josh):  
+I have a question for Doctor Heiser.
 
 [02:57:25] Art Bell:  
 Mm-hmm.

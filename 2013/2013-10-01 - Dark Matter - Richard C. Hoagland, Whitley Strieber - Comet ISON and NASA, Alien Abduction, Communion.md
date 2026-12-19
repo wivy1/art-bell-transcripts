@@ -511,7 +511,7 @@ But it'll be a useful discussion. Maybe sometime you can have him and me on toge
 [00:43:49] Art Bell:  
 All right, Richard, hold it right there. Hold it. We've got to take a break. And so take a break, we shall. Richard C. Hoagland this hour, and then Whitley Strieber coming right up.
 
-[00:45:45] Ross Mitchell:  
+[00:45:45] Ross Mitchell (recording):  
 From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [00:45:57] Art Bell:  
@@ -2034,10 +2034,16 @@ But it could have happened. I mean, he-he was Oltundi was we. And I spent some t
 Oh, okay. Yeah,
 
 [03:23:55] Whitley Strieber:  
-Because it didn't happen to.
+Because it didn't happen to. I'm sorry.
 
-[03:23:58] Art Bell:  
-I'm sorry. You know, it's getting-it's getting a little confusing these days. We're mixing what we call reality TV in with actual documentaries and pseudo documentaries, and what's real and what's not real. Right, it's getting a little hard to discern.
+[03:23:59] Art Bell:  
+You know, it's getting-it's getting a little confusing these days. We're mixing what we call reality TV in with actual documentaries and pseudo documentaries, and what's real and what's not real.
+
+[03:24:12] Whitley Strieber:  
+Right.
+
+[03:24:13] Art Bell:  
+It's getting a little hard to discern.
 
 [03:24:15] Whitley Strieber:  
 It is getting, and I would have I wasn't too in favor of it of of what the way he went about it, but you know, it's I guess when what was it Blair Witch Project and then Paranormal Activity came out.

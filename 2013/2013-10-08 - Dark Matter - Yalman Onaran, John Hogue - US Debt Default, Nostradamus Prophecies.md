@@ -4,7 +4,7 @@
 **Guests:** Yalman Onaran, John Hogue  
 **Topics:** US Debt Default, Nostradamus Prophecies  
 
-[00:00:00] Ross Mitchell:  
+[00:00:00] Ross Mitchell (recording):  
 From the high desert and the great American Southwest, exclusively on SiriusXM Radio. This is Dark Matter with your host Art Bell. Now here's Art.
 
 [00:00:01] Art Bell:  
@@ -994,7 +994,13 @@ Well, basically predictions about earth changes. You know, like Edgar Cayce has 
 Okay, it is a common question, and prophecy does describe a lot about that. I know that in the prophecies of the Mormons, it's one of the reasons why Utah was chosen as a safe place. It would have been very interesting if Mitt Romney had won, because we would be talking a lot about these fascinating prophecies that that Joseph Smith created before he died or assassinated and martyred. That sound very similar to the breakdown of the government, and that basically the people in Utah take his prophecies very seriously in the Mormon Church, and they are preparing what they feel is a safe haven for for their view of the world being sustained after the chaos. Oh, this is
 
 [02:29:51] Art Bell:  
-I know where there's a safe haven, John. Yes, it is beyond the city of the gaudy lights. It is the hump city, hump, rump, Pahrump.
+I know where there's a safe haven, John.
+
+[02:29:54] John Hogue:  
+Yes.
+
+[02:29:55] Art Bell:  
+It is beyond the city of the gaudy lights. It is the hump city, hump, rump, Pahrump.
 
 [02:30:04] John Hogue:  
 Our excellence is the rump. Ted Nostradamus in 1655.

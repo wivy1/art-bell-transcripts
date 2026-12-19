@@ -997,7 +997,7 @@ Is that not reasoning? I mean, I don't think we can. Why? I don't think we can w
 No, no, no, no, no, no. Here's an off the wall question, and I had it happen once, so I'd love the answer to it if you think you might even know. This lady has a cat who, despite the presence of two cat boxes, poops right outside the box instead of inside the box. Have you ever heard of that?
 
 [01:58:06] Amelia Kinkade:  
-Oh sure, and there's a very practical solution to this. I have an igloo, so she has to climb up some stairs and into a plastic igloo, so that she can't hang her little tookus over the side. Sometimes it's just because they say, "Well, I'm standing in the sand," and they don't quite realize now. If there's a wall there, they don't have any choice. Everything is going to stay inside the box.
+Oh sure, and I'll tell you, there's a very practical solution to this. I have an igloo, so she has to climb up some stairs and into a plastic igloo, so that she can't hang her little tookus over the side. Sometimes it's just because they say, "Well, I'm standing in the sand," and they don't quite realize now. If there's a wall there, they don't have any choice. Everything is going to stay inside the box.
 
 [01:58:37] Art Bell:  
 So something they have to climb through to get into the box.

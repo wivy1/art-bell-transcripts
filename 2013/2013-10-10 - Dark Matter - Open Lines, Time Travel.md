@@ -3,7 +3,7 @@
 **Host:** Art Bell  
 **Topics:** Open Lines, Time Travel  
 
-[00:00:00] Ross Mitchell:  
+[00:00:00] Ross Mitchell (recording):  
 Here's Art.
 
 [00:00:00] Art Bell:  
@@ -1437,7 +1437,13 @@ Well, yeah. You guys had a forum up with the post post name. Oh, I see. Yeah, Ke
 All right, now we're off to the races here. When you say timeline changes, explain it to me.
 
 [01:42:00] Caller 30 (Florida Jim):  
-Okay, I'm driving down the road, and on what I knew was an empty lot the day before is a brand new, functioning, fully stocked Walgreens grocery store or pharmacy. Wow. Then I'm driving down another road. I had this extreme déjà vu feeling. Couldn't understand what it was. It wasn't like I had been there. It was more like something's out of place. A few hours later, I drive back up the same road. Another empty lot had turned into a furniture store. And all these odd little things kept happening. At first, I didn't want to say anything about it, but I was a little scared. I was going to wake up, and my wife and son were not going to be around. Nobody was going to remember them, and all this kind of stuff.
+Okay, I'm driving down the road, and on what I knew was an empty lot the day before is a brand new, functioning, fully stocked Walgreens grocery store or pharmacy.
+
+[01:42:14] Art Bell:  
+Wow.
+
+[01:42:16] Caller 30 (Florida Jim):  
+Then I'm driving down another road. I had this extreme déjà vu feeling. Couldn't understand what it was. It wasn't like I had been there. It was more like something's out of place. A few hours later, I drive back up the same road. Another empty lot had turned into a furniture store. And all these odd little things kept happening. At first, I didn't want to say anything about it, but I was a little scared. I was going to wake up, and my wife and son were not going to be around. Nobody was going to remember them, and all this kind of stuff.
 
 [01:42:48] Art Bell:  
 I hear you.

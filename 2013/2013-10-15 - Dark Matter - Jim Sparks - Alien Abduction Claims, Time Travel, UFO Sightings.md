@@ -18,7 +18,7 @@ Speaking of shows, by the way, tomorrow night we are going to have on Tobias McG
 
 Oh, and then there's one last thing, and just one last thing. I, God, I, it's been a hard day for me. I mean, on top of this Tobias thing, it was not one thing; it's another, right? I received an email. Somebody's told me that, you know, how George always mentions my name at the end of the show, right? He didn't do it last night. God, it rocked my world, and I just I didn't know what to think. Dropping my name. Anyway, if he doesn't immediately restore the ritual naming of me at the end of that show, I'm going to begin thanking George at the end of each one of my shows for making Dark Matter absolutely. What's the right word? Necessary. Ah, this is Dark Matter, ladies and gentlemen. In the nighttime, Jim Sparks will be coming. Oh no, wait a moment. Wait just a moment. I've got an idea. It's this isn't appropriate. It's a wonderful song, actually. You know that's the number one song in the entire world. In every survey, ever done by anybody, it's number one. And I'm going to play it all the way through one night. I really am. Now this is better. Raging through the nighttime with Jim Sparks all the way from Australia. This is Dark Matter.
 
-[00:16:23] Ross Mitchell:  
+[00:16:23] Ross Mitchell (recording):  
 Your thoughts take a quantum leap straight to the input sensor of Dark Matter's conscious minds by dialing 855-REAL-UFO. That's 855-732-5836.
 
 [00:16:34] Art Bell:  
@@ -182,7 +182,7 @@ Well, actually, it's the technology. Picture, it's a soft technology that's used
 [00:40:39] Art Bell:  
 All right. I'll tell you what. I'll tell you what. Hold on, Jim. Hold on. Hold on. We're going to do a real quick break. So hold it right where you are. We'll get this taken care of. And it sounds like we're sort of moving into a different chapter. So we'll pick up on all this in a moment. This is Dark Matter raging, and I mean raging in the nighttime. I'm Art Bell.
 
-[00:42:54] Ross Mitchell:  
+[00:42:54] Ross Mitchell (recording):  
 The SiriusXM master switch has been thrown. Skynet is active. Call now before a city you care about disappears behind the Terminator. Save them now by calling 855-REAL-UFO. That's 855-732-5836.
 
 [00:43:09] Art Bell:  
@@ -458,7 +458,7 @@ Yeah. Yeah. You know, I wrote this again. If they, a lot of these things are muc
 [01:31:01] Art Bell:  
 All right, Jim, hold on. Well, we're going to take a break, and during the break, we're going to try a reconnection to you and see if we can get rid of some of this digital mess that we've got. So that's what we're going to do right now. He's all the way down in Australia. It makes it a little difficult when the audio is breaking up, but I'm sort of hanging in there. This is one whale of a story. You're listening to Dark Matter in the nighttime, raging forward.
 
-[01:33:09] Ross Mitchell:  
+[01:33:09] Ross Mitchell (recording):  
 It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:33:23] Art Bell:  
@@ -596,7 +596,7 @@ Well, I think that had a lot to do with it. You know, now that you know the abdu
 [01:59:48] Art Bell:  
 All right, hold on, Jim, hold on. We're going to do this break. It's very difficult doing this with such a great delay between here and Australia. And yes, thanks for the suggestion. We already talked about Skype. His internet is not so good, so we decided not to try it. But keep trying with Jim, we will. Anybody out there remember any of this? Any of you? I bet there are
 
-[02:02:11] Ross Mitchell:  
+[02:02:11] Ross Mitchell (recording):  
 If you have a serious Dark Matter to share, be not in fear as you dial 855-REAL-UFO. That's 855-732-5836.
 
 [02:02:20] Art Bell:  
@@ -734,7 +734,7 @@ And I'm standing behind her, and I'm watching this. And to myself, I'm going, "O
 [02:25:12] Art Bell:  
 All right, hold tight. Hold tight. We're going to take a break, Jim. Jim Sparks is my guest, all the way from Australia, opposite side of the dimming globe, the smokier globe. This is Dark Matter. I'm Art Bell.
 
-[02:27:22] Ross Mitchell:  
+[02:27:22] Ross Mitchell (recording):  
 The Prime Directive disallows Dark Matter contact with emerging AM world lifeforms. However, as an extraterrestrial client, you are cleared to call 855-REAL-UFO. That's 855-732-5836.
 
 [02:27:35] Art Bell:  
@@ -844,7 +844,7 @@ So yeah, and you know that's the way I have to go forward with it. And so yeah, 
 [02:46:36] Art Bell:  
 Okay, all right. Hold on, Jim. What I want to do here is I want to open the phone lines. This is not going to be easy. I want the audience to be able to ask questions, but because of the nature of the connection that we've got to Australia, it's not going to be easy. So I'm going to take a little bit of an early break here. And boy, that's a weird noise, isn't it? So if you want to call, lines are now open. We're going to open them all and begin to take questions for Jim Sparks. I'm Art Bell.
 
-[02:49:36] Ross Mitchell:  
+[02:49:36] Ross Mitchell (recording):  
 104, a truly prime number in the SiriusXM universe for intelligent Dark Matter conversation. Dial when the spirit moves. 855-REAL-UFO. That's 855-732-5836.
 
 [02:49:50] Art Bell:  
@@ -1198,7 +1198,7 @@ And so, I mean, I know of you know when you're at a conference that he was you k
 [03:18:11] Art Bell:  
 Well, yeah, the details of the actual abduction itself and the ship are pretty. I guess the word might be gruesome. It was pretty gross, kind of. All right, hold tight, Jim. We'll be back. We're going to break here. 855-REAL-UFO. This is Dark Matter.
 
-[03:20:35] Ross Mitchell:  
+[03:20:35] Ross Mitchell (recording):  
 The collective awaits your input. Come to us before we are forced to come to you by quickly calling 855-REAL-UFO. That's 855-732-5836.
 
 [03:20:46] Art Bell:  

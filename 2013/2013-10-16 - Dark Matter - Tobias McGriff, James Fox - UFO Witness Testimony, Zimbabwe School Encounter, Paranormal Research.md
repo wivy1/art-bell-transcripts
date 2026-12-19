@@ -18,7 +18,7 @@ Somebody sent me a graphic earlier, and it's a well done graphic, and it's tongu
 
 The U.S. Geological Survey has recorded seven small earthquakes. This was Tuesday, southwest of Lake Shasta. That's potentially ungood. The earliest at just before 3 a.m. Tuesday, about three miles west of Lake Boulevard in Shasta Lake, or about six and a half miles west of Interstate 5. That's an area you want to keep a close eye on. And then there was this. Picked it up from `theanomalist.com`. Due to an increase in UFO reports over Peru, the government in Peru is relaunching an office it first established back in 2001, but which was inactive recently under the name of the Office of Anomalous Aerial Phenomena Research. Peru was obviously taking the whole issue very seriously, as is the Air Force, Navy, and Army. Even the police are all participating in the effort. It's a step forward in the region and the world, "providing a timely and adequate response to Peru's urgent public need" (I'm quoting here) "regarding the unidentified flying object phenomenon." What other government do we wish would get on with something like that? But we have a government that kicks cans. That's what our government does. It kicks cans. All right, we're going to break here, and McGriff cometh, and more, actually, it's going to be a fascinating night, and I'll update you. In actually, McGriff himself will update you in a moment on that coincidental scheduling conflict.
 
-[00:16:22] Ross Mitchell:  
+[00:16:22] Ross Mitchell (recording):  
 Let your thoughts take a quantum leap straight to the input sensor of Dark Matter's conscious minds by dialing 855-REAL-UFO. That's 855-732-5836.
 
 [00:16:33] Art Bell:  
@@ -587,7 +587,7 @@ So I put these documents inside the suitcase, underneath all my stuff. Flew back
 [01:36:51] Art Bell:  
 All right, you know this. Hold it right there, guys. Hold it right there. We're going to take a break and think about this while we're gone. What could be so incredible that it would be worth killing for? I mean, killing an investigator, just say somebody like John Mack. About what, huh? What information could there be to be worth somebody's life? I'm Art Bell. This is Dark Matter.
 
-[01:38:14] Ross Mitchell:  
+[01:38:14] Ross Mitchell (recording):  
 Let your thoughts take a quantum leap straight to the input sensor of Dark Matter's conscious minds by dialing 855-REAL-UFO. That's 855-732-5836.
 
 [01:39:49] Art Bell:  
@@ -743,7 +743,7 @@ Yeah, so they did that with the symbol. Then the other thing they asked him to d
 [02:01:33] Art Bell:  
 All right, I would like those. I would like those descriptions. We've got to take a break here, gentlemen. So hold on, please. And when we get back, I want to hear those descriptions. The Socorro beings. The C. Crane Company has had an awful lot of calls on how to record and archive my show, the one you're hearing now. The CC Witness Plus is a really small, pocket-sized MP3 digital recorder and player that will allow you to record your favorite radio program. Hoping it's this. All you have to do is plug in any headphone jack of your smartphone, tablet, computer, satellite receiver, and press record. Then you have your own on-demand show. Now, of course, you know that we've got the reset thing set now for four hours. So that means you can start your computer, hook up the CC Witness, and four hours later, you've got an on-demand copy of my show. The CC Witness comes with a two gigabyte memory chip on board, actually, and you can get more storage. You can use four gigabytes in a SD card if you want to. This way, you can take the recordings with you anywhere, listen anytime. Don't have to be stuck at a computer downloading or accessing archived shows, it comes with 20 timers. It's a piece of cake to program. I mean, really easy. It has an AM/FM radio and microphone built in, small stereo speakers, and there's no need for you ever to miss another favorite show again, whether it's mine or anybody else's. The CC Witness Plus is the answer. Order one now. $149.95. Good things are not cheap. $149.95. C. Crane Company 800-522-8863. As with all their products, you can pick up the phone right now and you can order. So here's that number again: 1-800-522-8863 or `ccrane.com`. The CC Witness. I'm Art Bell, and this is Dark Matter raging in the night.
 
-[02:05:51] Ross Mitchell:  
+[02:05:51] Ross Mitchell (recording):  
 If you have a serious Dark Matter to share, be not in fear as you dial 855-REAL-UFO. That's 855-732-5836.
 
 [02:05:59] Art Bell:  
@@ -946,7 +946,7 @@ So the three girls that I interviewed, and here's the funny part, guys, is that 
 [02:31:44] Art Bell:  
 All right, gentlemen, I'm going to have to ask you to hold tight. And what I want to do is open the lines, open the phone lines. You're welcome to call in and ask either one and or both of these gentlemen any question you would like after hearing all of this. Certainly, you've heard a lot of profound things tonight. I don't know what your impressions are, but I certainly would like to hear them. And I would imagine you do have questions. So if you want to be part of Dark Matter, our phone number is an easy one. It's 855-REAL-UFO. That's 855-REAL-UFO. That's equates to 855-732-5836. So love to have you call and be part of this program tonight. I don't see how you can ignore a great deal of, or even a large part of what you've heard tonight. Very very serious stuff. Worth taking a life over? Oh yeah.
 
-[02:34:29] Ross Mitchell:  
+[02:34:29] Ross Mitchell (recording):  
 Let your thoughts take a quantum leap straight to the input sensor of Dark Matter's conscious minds by dialing 855-REAL-UFO. That's 855-732-5836.
 
 [02:34:59] Art Bell:  
@@ -1339,7 +1339,7 @@ I don't think it would go over well. I mean, you know, I'm I love living in the 
 [02:58:01] Art Bell:  
 Well, there you go. It's not just the South either. I don't mean to just suggest it's the South. It's the whole Christian culture. Listen, hold tight, everybody, and we'll be right back from the high desert and the great American Southwest. This is Dark Matter raging in the night.
 
-[02:59:14] Ross Mitchell:  
+[02:59:14] Ross Mitchell (recording):  
 Let your thoughts take a quantum leap straight to the input sensor of Dark Matter's conscious minds by dialing 855-REAL-UFO. That's 855-732-5836.
 
 [02:59:51] Art Bell:  
@@ -1578,7 +1578,7 @@ Hi Art, thank you. I'd like to ask your guests this question, please. What do th
 [03:17:18] Art Bell:  
 All right, I think that is a superb question. I'm going to have to ask that everybody hold tight, caller. Thank you very much. It is such a good question. The opposing theory is Dr. Greer, who thinks they're good guys, tries to encourage them down with flashlights and all kinds of blinky things, and have a conversation with them. Then we have Dr. Jacobs, who doesn't think they're nice guys at all, and will do us great harm. Either one or both are possible.
 
-[03:18:44] Ross Mitchell:  
+[03:18:44] Ross Mitchell (recording):  
 The Prime Directive disallows Dark Matter contact with emerging AM world lifeforms. However, as an extraterrestrial client, you are cleared to call 855-REAL-UFO. That's 855-732-5836.
 
 [03:19:16] Art Bell:  

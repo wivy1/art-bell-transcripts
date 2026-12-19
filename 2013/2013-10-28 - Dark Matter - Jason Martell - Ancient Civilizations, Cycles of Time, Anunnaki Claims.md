@@ -4,13 +4,13 @@
 **Guest:** Jason Martell  
 **Topics:** Ancient Civilizations, Cycles of Time, Anunnaki Claims  
 
-[00:00:00] Ross Mitchell:  
+[00:00:00] Ross Mitchell (recording):  
 Wanna take a ride? From the high desert and the great American Southwest, exclusively on Sirius XM Radio. This is Dark Matter with your host Art Bell.
 
 [00:00:11] Art Bell:  
 Extra-
 
-[00:00:12] Ross Mitchell:  
+[00:00:12] Ross Mitchell (recording):  
 Here's Art.
 
 [00:00:13] Art Bell:  

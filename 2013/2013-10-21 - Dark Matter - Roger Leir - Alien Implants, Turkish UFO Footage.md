@@ -224,7 +224,7 @@ Yeah, absolutely. He's you know one of the people on the face of this planet tha
 [00:40:47] Art Bell:  
 All right. When we get back, we're going to turn to specifics. Dr. Roger Leir, hang in there, and we'll be right back from the high desert and the great American Southwest. This is Dark Matter raging in the nighttime, exclusively on Sirius XM.
 
-[00:42:44] Ross Mitchell:  
+[00:42:44] Ross Mitchell (recording):  
 It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [00:42:58] Art Bell:  
@@ -430,7 +430,7 @@ Yeah, he's plugging away, and he's, you know, fortunately, been able to raise th
 [01:07:21] Art Bell:  
 Okay, when you know what, let's take our break here and pick up on the other side. I want to talk a little bit about that time thing, the possibility that it was movement in time, again and again and again.
 
-[01:10:09] Ross Mitchell:  
+[01:10:09] Ross Mitchell (recording):  
 Please motivate your container to turn to Dark Matter. No, it's not a trick. Just call 855-REAL-UFO. That's 855-732-5836.
 
 [01:10:18] Art Bell:  
@@ -622,7 +622,7 @@ I think there's a lot of examples. Now, if you want to look at the world picture
 [01:34:09] Art Bell:  
 All right, doctor, hold it right there. We're going to take a break. It's going to be about. It's the longer one. It lasts about five minutes or so. So, just relax. Let me tell you about the Senta Ally portable speaker. This is an amazing device. Really amazing. Attention, drivers! If you're listening to my show on your smartphone or your tablet, because you don't have a satellite receiver in your vehicle, then you totally need the Senta Ally Bluetooth speaker. This thing is amazing-about nine inches, kind of oval, with speakers in it. Really good speakers, small but good. When I say it's, I don't know, 100 times better than the speaker in your little iPhone, that'll give you an idea, maybe. It connects by Bluetooth to whatever you've got. I mean, Bluetooth will connect to anything, right? So you pair it, and away you go. If you've got a lot of music, as an example on your iPhone. Suddenly it's coming out of the Senta Ally and sounding like a full orchestra. It's got batteries that get this will last for up to ten hours and it's rechargeable. It's one of the best speakers for the human voice. So if you pair it up to your phone and then you're playing Dark Matter, it's going to sound really good. To order the Senta Ally portable speaker for what a price too $69.95. And again, it will pair to anything Bluetooth anything. Call C. Crane right now. They have operators standing by. 800-522-8863. C. Crane Company and the Senta Ally Speaker. What a deal! Also available at `amazon.com`, and you can see it at `ccrane.com`. I'm Art Bell. This is Dark Matter.
 
-[01:38:18] Ross Mitchell:  
+[01:38:18] Ross Mitchell (recording):  
 The Sirius XM master switch has been thrown. Skynet is active. Call now before a city you care about disappears behind the Terminator. Save them now by calling 855-REAL-UFO. That's 855-732-5836.
 
 [01:38:33] Art Bell:  
@@ -892,7 +892,7 @@ The security of the country.
 [02:01:45] Art Bell:  
 Well, then I'm just going to go on TV. I'm going to get a prime spot, and I'm going to tell the American people everything, and we'll be right back.
 
-[02:03:59] Ross Mitchell:  
+[02:03:59] Ross Mitchell (recording):  
 104, a truly prime number in the Sirius XM universe for intelligent Dark Matter conversation. Dial when the spirit moves. 855-REAL-UFO. That's 855-732-5836.
 
 [02:05:04] Art Bell:  
@@ -1072,7 +1072,7 @@ So you have to. I'm sure you do know because of the Philippines, but I've had tr
 [02:27:15] Art Bell:  
 Ryan, thank you so very much, and thank you for your work. And Roger, we'll be back in a moment. So, we're the first to be breaking this, the translated stuff, all of it, it's up on the website, and there's a lot to go through. So, if you want to know whether or not they're really here, this would be a case you can investigate until your eyes blur, and you'll get real information. This is Dark Matter.
 
-[02:29:57] Ross Mitchell:  
+[02:29:57] Ross Mitchell (recording):  
 Coming to you from geosynchronous orbit at the speed of light. This is Dark Matter with Art Bell. To call Art, please light up the lines at 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:30:11] Art Bell:  
@@ -1232,7 +1232,7 @@ Well, I think you're right in regards to what we know. The thing that's differen
 [02:53:53] Art Bell:  
 Okay, all right, hold it right there. We'll be right back. Going to take a break, Doctor Roger Leir. Certainly a legend, Doctor Leir is our guest tonight. Subject: Alien implants. Raging in the night. This is Dark Matter.
 
-[02:56:35] Ross Mitchell:  
+[02:56:35] Ross Mitchell (recording):  
 It's XM baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:56:49] Art Bell:  
@@ -1520,7 +1520,7 @@ Yes, I think that's exactly the situation that's going on. They're producing a d
 [03:19:19] Art Bell:  
 Yeah. All right. Thank you very much, caller. We are right up against break. Got lots of people now calling on Skype. How about that, Doctor Roger Leir, a legend in this time is my guest. He's a surgeon, a doctor, a surgeon removes implants. It's quite a calling. We'll be right back.
 
-[03:20:59] Ross Mitchell:  
+[03:20:59] Ross Mitchell (recording):  
 104, a truly prime number in the SiriusXM universe for intelligent Dark Matter conversation. Dial when the spirit moves. 855-REAL-UFO. That's 855-732-5836.
 
 [03:21:11] Art Bell:  

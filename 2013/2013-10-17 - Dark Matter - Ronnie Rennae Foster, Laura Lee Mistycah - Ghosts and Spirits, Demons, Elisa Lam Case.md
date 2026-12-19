@@ -135,7 +135,7 @@ Absolutely.
 [00:17:16] Art Bell:  
 Keith is something else. He really, he's the best at what he does. I guarantee. Look, girls, I want to thank you for your integrity. I'm serious about that. I want to thank you for your integrity. I guess it was Tom that called you, but you know, I just I don't understand it. There are such strange things going on. Actually, even before I started the show, and then after the show, they were moving guests around just before the night before our guests and stuff like that. And I even spoke to Richard C. Hoagland recently, and you know, he hasn't heard from that other show since Richard has been here on Dark Matter. Not even a word. Not even a hello. And I don't get it. At any rate, I want to thank you very very much for your integrity. And I do want to note that even though I guess it was Tommy you mentioned that called you, George has publicly said that he controls who gets on and who doesn't get on his show as far as guests are concerned. So hold tight, gals, and we'll be right back. I'm Art Bell, raging in the night with Dark Matter.
 
-[00:21:02] Ross Mitchell:  
+[00:21:02] Ross Mitchell (recording):  
 Let your thoughts take a quantum leap straight to the input sensor of Dark Matter's conscious minds by dialing 855-REAL-UFO. That's 855-732-5836.
 
 [00:21:14] Art Bell:  
@@ -438,7 +438,7 @@ No, we won't let that happen to you, Art.
 [00:41:26] Art Bell:  
 All right, ladies, hold tight right there, please. Gonna take a break. Ronnie and Laura are the Ghostbuster gals, and if you haven't seen this video yet, go to `artbell.com`. And if you dare, I repeat, if you dare, watch the whole thing and tell me it doesn't creep you out.
 
-[00:43:31] Ross Mitchell:  
+[00:43:31] Ross Mitchell (recording):  
 The Sirius XM master switch has been thrown. Skynet is active. Call now before a city you care about disappears behind the Terminator. Save them now by calling 855-REAL-UFO. That's 855-732-5836.
 
 [00:43:46] Art Bell:  
@@ -700,7 +700,7 @@ Okay, that'll be great. Yeah, we're fine.
 [01:05:55] Art Bell:  
 All right, all right, gals, hold on. We're at another break point here from the high desert and the great American Southwest, this is Dark Matter again, raging in the nighttime. I'm Art Bell.
 
-[01:07:27] Ross Mitchell:  
+[01:07:27] Ross Mitchell (recording):  
 It's XM baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:08:21] Art Bell:  
@@ -1072,7 +1072,7 @@ So if you think it, you can create it, and you can also uncreate it. But God, we
 [01:35:06] Art Bell:  
 All right, hold it right there, gals. We're going to take a break, and they are doing that work. I spoke with Dannion earlier. I'm Art Bell.
 
-[01:37:27] Ross Mitchell:  
+[01:37:27] Ross Mitchell (recording):  
 Transport your thoughts to Art for his guests by pointing your browsing device to `artbell.com` and jump into the wormhole if you dare.
 
 [01:37:37] Art Bell:  
@@ -1393,7 +1393,7 @@ I will know who it is, and I will come to your rescue.
 [01:58:36] Art Bell:  
 No, do me a big favor, will you? Don't help him. Don't help him. All right, we're going to take a break here. Ghostbuster gals on Dark Matter. I'm Art Bell.
 
-[02:00:45] Ross Mitchell:  
+[02:00:45] Ross Mitchell (recording):  
 The Prime Directive disallows Dark Matter contact with emerging AM World lifeforms. However, as an extraterrestrial client, you are cleared to call 855-REAL-UFO. That's 855-732-5836.
 
 [02:00:59] Art Bell:  
@@ -1816,7 +1816,7 @@ I would have said something, but we're on the radio. I'm not going to say it.
 [02:25:26] Art Bell:  
 No, don't say it. I know what it would be. I know say it. Don't say it. All right, we're gonna break here. This is Dark Matter in the middle of the night from the high desert and the great American Southwest. I'm Art Bell.
 
-[02:27:37] Ross Mitchell:  
+[02:27:37] Ross Mitchell (recording):  
 The collective awaits your input. Come to us before we are forced to come to you by quickly calling 855-REAL-UFO. That's 855-732-5836.
 
 [02:27:48] Art Bell:  
@@ -2203,7 +2203,7 @@ Well, we're not taking it on. We don't want to disappear.
 [02:52:39] Art Bell:  
 I hear you. I don't want to be the disappeared either. All right, girls, hold tight. We'll be right back from the High Desert, Great American Southwest, Dark Matter, raging in the nighttime.
 
-[02:54:54] Ross Mitchell:  
+[02:54:54] Ross Mitchell (recording):  
 Coming to you from geosynchronous orbit at the speed of light. This is Dark Matter with Art Bell. To call Art, please light up the lines at 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:55:09] Art Bell:  
@@ -2550,7 +2550,7 @@ So they went. You know, I stopped. You know, broke eye contact. Went to my broth
 [03:21:11] Art Bell:  
 All right, I'm sorry. We're going to have to stop the story right there. We're just out of time. We've got to take a break because we're coming to the end of everything. But you know, if I saw Jesus, I would. I don't think I'd say I'd call him that and it and stuff like that. If I really knew that this was a classic, I've seen him before in the pictures. Jesus, and he was beckoning. I wouldn't throw a cup at him for sure. We'll be back.
 
-[03:23:07] Ross Mitchell:  
+[03:23:07] Ross Mitchell (recording):  
 Take a quantum leap by becoming entangled with Art Bell's Dark Matter by causing your finger digits to dial 855-REAL-UFO. That's 855-732-5836.
 
 [03:23:18] Art Bell:  

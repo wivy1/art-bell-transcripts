@@ -1349,7 +1349,7 @@ Yeah, he was doing an experiment when I met him, in which he found well, he iden
 [02:28:34] Art Bell:  
 Okay. Well, there sure are a lot of abduction stories around. Hold tight, Seth. We'll be right back. If you have a question for Seth, 855-REAL-UFO is the. From the high desert and the great American Southwest, this is Dark Matter.
 
-[02:30:31] Ross Mitchell:  
+[02:30:31] Ross Mitchell (recording):  
 You're listening to Dark Matter with Art Bell. For you to really matter, please dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:30:42] Art Bell:  

@@ -679,7 +679,7 @@ But So, anyways, I guess they put it on a giant flatbed truck and they drove it 
 [01:09:56] Art Bell:  
 That that would be a logical yeah. That certainly would be a logical place to take it. All right, hold tight. My guest is Jeremy Meador, and he's got an awful lot of information about a crash that didn't happen. Except, of course, it sounds like it really did.
 
-[01:11:53] Ross Mitchell:  
+[01:11:53] Ross Mitchell (recording):  
 From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:12:04] Art Bell:  
