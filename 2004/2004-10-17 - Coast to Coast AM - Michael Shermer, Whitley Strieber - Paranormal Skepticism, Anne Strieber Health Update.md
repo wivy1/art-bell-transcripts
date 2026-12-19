@@ -233,7 +233,7 @@ Good night.
 Very good luck. Yes. Stay very active. Wildcard line, you're on the air. Hello.
 
 [00:26:42] Caller 5 (Bill):  
-Art, how you doing tonight?
+All right, how are you doing tonight?
 
 [00:26:44] Art Bell:  
 Quite well, thank you.

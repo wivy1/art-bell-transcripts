@@ -2150,7 +2150,7 @@ Awesome show.
 Me as well. Yes, sir.
 
 [02:43:59] Caller 23 (Walt):  
-Yeah. All right, Mr. Zimmerman. Question for you: What do you think of the significance of a rover mission like we sent to Mars to send one to Titan? What do you think we'd find? Going to be worth it?
+Yeah. All right, Mr. Zimmerman. Question for you: What do you think of the significance of a rover mission like we sent to Mars to send one to Titan? What do you think we'd find? You think it'd be worth it?
 
 [02:44:10] Robert Zimmerman:  
 You know, the truth of the matter is that no one really knows. It's very far away.

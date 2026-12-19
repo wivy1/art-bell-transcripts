@@ -276,7 +276,7 @@ You know, like I was telling Steve today, courage is not the absence of fear. Co
 Yes. All right. So that when they got back there,
 
 [00:25:12] Travis Walton:  
-Kenny was saying the scariest thing to him because they saw the craft leaving. Scariest thing to him, he thought would be what my charred body was going to look like laying there.
+Kenny was saying the scariest thing to him because they see, they saw the craft leaving. Scariest thing to him, he thought would be what my charred body was going to look like laying there.
 
 [00:25:22] Art Bell:  
 You say they saw it leave?
@@ -905,7 +905,10 @@ Yes.
 And you got quite a bit of backlash over that. Well, you have been vindicated through the Freedom of Information Act. After Klass passed away, his FBI file revealed some very interesting stuff that I wish you had been able to get Philip Klass to take a polygraph test because I think he would have flunked it in regards to his covert disinformationist role.
 
 [01:30:39] Art Bell:  
-Well, I don't think anybody in the audience is surprised that that kind of thing is going on. All right, let's see who we've got. Richard somewhere out in the world. You're on with Travis. Hi.
+Well, I don't think anybody in the audience is surprised that that kind of thing is going on.
+
+[01:30:43] Art Bell:  
+All right, let's see who we've got. Richard somewhere out in the world. You're on with Travis. Hi.
 
 [01:30:51] Caller 2 (Richard):  
 Good morning, Art. It's Richard from Northern Ireland.
@@ -965,7 +968,10 @@ Okay, well, that would be a big no for me. What about you, Travis? Any rings?
 I've heard of such reports, but I haven't seen such a thing myself.
 
 [01:34:33] Art Bell:  
-I'm sure everybody comes to you now with every story. I mean, they do with me. It's, you know, once they know that you're open to that kind of thing, they really come to you a lot. So let's go to, I don't know, Yorkton. Is that correct, Saskatchewan, perhaps?
+I'm sure everybody comes to you now with every story. I mean, they do with me. It's, you know, once they know that you're open to that kind of thing, they really come to you a lot.
+
+[01:34:45] Art Bell:  
+So let's go to, I don't know, Yorkton. Is that correct, Saskatchewan, perhaps?
 
 [01:34:51] Caller 4:  
 Yep. Yes, absolutely correct. Again, there, Art.
@@ -1097,13 +1103,13 @@ I didn't want to say anything about the health effects because I couldn't docume
 Wow.
 
 [01:42:29] Travis Walton:  
-And so.
+And so that's unusual.
 
 [01:42:30] Art Bell:  
 Wow.
 
 [01:42:31] Travis Walton:  
-Unusual. That's unusual.
+That's unusual.
 
 [01:42:32] Art Bell:  
 It's extremely unusual. Are you kidding? 39 years.
@@ -1223,7 +1229,10 @@ I do, and I do understand what it's like to deal with celebrity, and you have to
 Yeah, it's fortunate I live in a very out of the way place, and you know, I'm a little bit harder to reach. But when I go out, I try to be gracious with people. I understand their interest and do my best because that's my mission is to educate people. And
 
 [01:49:22] Art Bell:  
-Well, on their behalf, thank you for that. On Skype, Jacob, you are on the air. Hi.
+Well, on their behalf, thank you for that.
+
+[01:49:24] Art Bell:  
+On Skype, Jacob, you are on the air. Hi.
 
 [01:49:28] Caller 8 (Jacob):  
 Good evening.
@@ -1253,7 +1262,10 @@ When thinking now of this entire incident, are there things not that I need to k
 Yeah, but you know, like I say, I just try to stick to what I can document and leave it at that. You know, because it's important to you know show people that there's a reality here, and I don't want to put anything out there that can be questioned, even though it's as real as any of it. If I can't prove it, I'm not going to talk about it.
 
 [01:51:03] Art Bell:  
-I so understand that. Hello there, wherever you are, you're on the air. Turn your device off or down, please.
+I so understand that.
+
+[01:51:06] Art Bell:  
+Hello there, wherever you are, you're on the air. Turn your device off or down, please.
 
 [01:51:12] Caller 9 (Grizz):  
 How are you doing, Art? It's Grizz on TuneIn Chat. I want to say hi to everybody on TuneIn.
@@ -1283,7 +1295,10 @@ You said stale and humid. So obviously, it's not like you felt air. Obviously, y
 Yeah, very humid, and I was consistent. I was breathing hard time, and I just felt like I could not get enough air. So I think that either that blast of energy damaged my lungs, or maybe even the neurological part of my brain responsible for breathing, or that atmosphere in there was just not right for humans. Maybe some of both.
 
 [01:52:51] Art Bell:  
-Yeah, maybe they got as close as they could get. Chris, hello on Skype. You're on the air.
+Yeah, maybe they got as close as they could get.
+
+[01:52:54] Art Bell:  
+Chris, hello on Skype. You're on the air.
 
 [01:52:57] Caller 10 (Chris):  
 Hi, how are you doing?
@@ -1316,7 +1331,7 @@ Interesting.
 I understand some people do remember, but I didn't.
 
 [01:54:45] Art Bell:  
-Got you, Flagstaff, Arizona. Your turn. Hello.
+Gotcha. Flagstaff, Arizona. Your turn. Hello.
 
 [01:54:49] Caller 11 (Zach):  
 Hi, thanks.
@@ -1696,7 +1711,10 @@ It's true.
 For those who have never seen it and don't want to believe, no amount of proof will ever be enough.
 
 [02:27:23] Art Bell:  
-That's right. That's exactly right. Okay, we've got somebody calling named A A on Skype. A A, hello.
+That's right. That's exactly right.
+
+[02:27:26] Art Bell:  
+Okay, we've got somebody calling named A A on Skype. A A, hello.
 
 [02:27:31] Caller 19:  
 Hi, Art.
