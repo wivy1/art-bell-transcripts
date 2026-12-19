@@ -997,10 +997,10 @@ Not at all.
 No,
 
 [01:59:56] Caller 9 (Derek):  
-That's why we're unique. No.
+That's why we're unique.
 
 [01:59:58] Art Bell:  
-Oh, so God. God is unique. Excuse me, God is unique only to human beings in planet Earth?
+No. Oh, so God. God is unique. Excuse me, God is unique only to human beings in planet Earth?
 
 [02:00:05] Caller 9 (Derek):  
 Not, no. Let me. That is not what I'm saying. What I'm saying is God's everywhere. He's omnipresent and omniscient, omnipotent. But
