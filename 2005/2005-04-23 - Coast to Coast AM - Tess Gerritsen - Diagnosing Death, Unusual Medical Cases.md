@@ -2255,7 +2255,7 @@ Miracles.
 About 30 seconds, caller.
 
 [02:31:33] Caller 12:  
-Okay, okay, we're not expecting miracles, but you got to do what you can. They opened him up. They said, "There's nothing we can do." They put a toe tag, body bag, sent into the morgue. So he's now at about an hour and a half, two hours, maybe three already since there's been any sign of life. Three hours later, he woke up in the body bag, and they took him back. Took out about 15 or 20 feet of intestine, and he lost down from 185 to about 70 pounds.
+Okay, okay, we've got to expect miracles, but you got to do what you can. They opened him up. They said, "There's nothing we can do." They put a toe tag, body bag, sent into the morgue. So he's now at about an hour and a half, two hours, maybe three already since there's been any sign of life. Three hours later, he woke up in the body bag, and they took him back. Took out about 15 or 20 feet of intestine, and he lost down from 185 to about 70 pounds.
 
 [02:31:59] Art Bell:  
 But the point is, he was alive.

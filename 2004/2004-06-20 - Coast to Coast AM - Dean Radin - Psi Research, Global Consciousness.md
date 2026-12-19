@@ -290,7 +290,7 @@ Over here,
 Yeah.
 
 [00:27:15] Caller 2 (Russ):  
-And I'm all, yeah, I'm over here. So the guy comes over. I was under that truck. I says, and then I shot out. And so then this police officer pulls over, and he's got this big tank hat on, you know, southern cop, and he goes, "License and registration." So the
+And I'm all, yeah, I'm over here. So the guy comes over. I was under that truck. I says, and then I shot out. And so then this police—I was under that truck. I says, and then I shot out. And so then this police officer pulls over, and he's got this big tank hat on, you know, southern cop, and he goes, "License and registration." So the
 
 [00:27:41] Art Bell:  
 He said that to you or to the trucker?
@@ -1263,9 +1263,15 @@ Back when I was probably some degree recklessly experimenting with this newfound
 Yes. In August of 2000, I launched a website called GotPsi.com, in which we have a suite of psi games, little games that people can take to see if they might be psychic.
 
 [01:29:17] Art Bell:  
-All right, again, that's GotPsi. That's G O T P S I, right? Right. It's a it's a takeoff on the got milk campaign. Got psi. GotPsi.
+All right, again, that's GotPsi. That's G O T P S I, right? Right.
 
-[01:29:26] Dean Radin:  
+[01:29:22] Dean Radin:  
+It's a, it's a takeoff on the Got Milk campaign.
+
+[01:29:25] Art Bell:  
+Got psi. GotPsi.
+
+[01:29:27] Dean Radin:  
 This is hosted by the Boundary Institute, which I co-founded in 2000.
 
 [01:29:31] Art Bell:  
