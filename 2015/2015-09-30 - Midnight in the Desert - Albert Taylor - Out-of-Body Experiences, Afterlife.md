@@ -164,7 +164,7 @@ But the truth is, it works. Now I'm not claiming that I have personally done it 
 Oh, definitely. You can go anywhere. You can focus your consciousness on, and that's a task in itself because you have to stay focused. There's so much going on, and not everybody's going to be at that super conscious level to be able to do that. Some people are going to be in various lower levels, like dream states, semi-conscious states, semi-lucid states. So if you can focus your consciousness, and you can go there. Most people think that you can focus on the same things that you would experience that you want to do in everyday life, like you want to go to the Bahamas or something like that. But that's not how it works because when you get into that other state, which almost is like a hypnotic super conscious state, you're only going to be able to focus on what's passionate to you.
 
 [00:17:50] Art Bell:  
-Can we go back to walls for just a moment? Preston said something that I would like you to deal with, and I thought it was just kind of cool. He said that depending on what you're walking through, you can feel a little something as you go through. The more dense an object is, not hard to walk through any wall, but the more dense an object, feel a little something as you go through that density. Is that true?
+Can we go back to walls for just a moment? Preston said something that I would like you to deal with, and I thought it was just kind of cool. He said that depending on what you're walking through, you can feel a little something as you go through. The more dense an object is, not hard to walk through any wall, but the more dense an object, you feel a little something as you go through that density. Is that true?
 
 [00:18:20] Albert Taylor:  
 Oh, that you know, it's I've been doing this for a while now, and you know, I've heard a lot of people share their experiences, and I can always tell when someone really knows what it feels like by details that you don't hear about, and that's one of them. I talk I've talked about it periodically, but I don't talk about it that much.
@@ -594,7 +594,7 @@ Yeah.
 I find the genetic link, very interesting.
 
 [00:58:33] Albert Taylor:  
-I you know I've been all over the place, and I wondered that too. That's because I'm a researcher. I was wondering, okay, is it in my family? Like I said in the beginning, I thought it was a psychosis or a neurological problem. But what I've found, having been lucky enough to go all over the world talking to people about this, is it doesn't matter what you are, it doesn't matter what you believe. People of all walks of life have these kind of experiences. And what's really cool is I do this experiment when I talk to people. Let's say I have a hundred people in the room. One of the things is I start doing is I start mentioning the different aspects of the separation process. I say, if you've ever experienced this and after going to bed at night, raise your hand and keep your hand up. And by the time I touch on the paralysis, the vibration, hearing your name being called, because that's one of them, and flying dreams, and all these other things, about 70% of the audience out of a hundred are still have their hands up. So that's globally about 70% of people are having these. They can remember having these experiences. They just haven't pieced all the puzzles together to figure out. Yes, this has to do. This is something has to do with having an out of body experience.
+I you know I've been all over the place, and I wondered that too. That's because I'm a researcher. I was wondering, okay, is it in my family? Like I said in the beginning, I thought it was a psychosis or a neurological problem. But what I've found, having been lucky enough to go all over the world talking to people about this, is it doesn't matter what you are, it doesn't matter what you believe. People of all walks of life have these kind of experiences. And what's really cool is I do this experiment when I talk to people. Let's say I have a hundred people in the room. One of the things is I start doing is I start mentioning the different aspects of the separation process. I say, if you've ever experienced this and after going to bed at night, raise your hand and keep your hand up. And by the time I touch on the paralysis, the vibration, hearing your name being called, because that's one of them, and flying dreams, and all these other things, about 70% of the audience out of a hundred are still have their hands up. So that's globally about 70% of people are having these. They can remember having these experiences. They just haven't pieced all the puzzles together to figure out. Yes, this has to do. This is something that has to do with having an out of body experience.
 
 [00:59:50] Art Bell:  
 Oh, this is why I believe it. So many people know about it, or have done it, or wish they could do it. That I believe it. I've been told enough. I absolutely believe it now. Couple of questions: Is there something that remains tethered to your body? I mean, there are stories of a silver cord, that kind of thing. What do you know?
@@ -711,7 +711,7 @@ Oh well,
 In the beginning.
 
 [01:06:35] Art Bell:  
-Yeah. If you start in the beginning, if you start seeing dead relatives, buddy, that's NDE territory to me.
+Yeah. If you start- if you start seeing dead relatives, buddy, that's NDE territory to me.
 
 [01:06:42] Albert Taylor:  
 Yeah, but they don't. That's the thing that that we think that we go get go through a tunnel and we get locked away and we stay there. That's not really how it works.
@@ -810,7 +810,7 @@ Well, I may run at the last minute, but I can tell you this: I've been on some p
 Yes,
 
 [01:13:35] Albert Taylor:  
-And I was the one standing there with literally my a couple members of my team ran out of the location that we were in fear, screaming, and I stayed there filming. I'm just curious about this these type of things, and I want to know. So you know, there's a lot of people are curious. People want to go to Mars, and they don't care if they come back because they want to know what it feels like.
+And I was the one standing there with literally my a couple members of my team ran out of the location that we were in fear, screaming, and I stayed there filming. I'm just curious about this these type of things, and I want to know. So you know, there's a lot of people who are curious. People want to go to Mars, and they don't care if they come back because they want to know what it feels like.
 
 [01:13:57] Art Bell:  
 Would you do that, by the way? One way ticket to Mars?
@@ -1108,7 +1108,7 @@ You know, I've heard children talk about their near death experience, and they t
 I bet. All right, let us try Chicago. I think you're on the air.
 
 [01:47:42] Caller 5:  
-That's it, Chicago. Hey, Art.
+That's right, Chicago. Hey, Art.
 
 [01:47:44] Art Bell:  
 Hey.
@@ -1138,7 +1138,7 @@ Anything related to military,
 Right. Got it.
 
 [01:50:22] Caller 5:  
-Yeah, so I just thought I'd, you know, get that out there. And what really got me was that it's just like it stayed with me till pretty much, maybe till about three, four, five o'clock the next day, where I finally, you know, I got over. I said, okay, okay, I had this dream, but here we got Doctor Taylor talking about this type of stuff tonight, and I just thought I'd call in. And
+Yeah, so I just thought I'd, you know, get that out there. And what really got me was that it's just like it stayed with me till pretty much, maybe till about three, four, five o'clock the next day, where I finally, you know, I got over it. I said, okay, okay, I had this dream, but here we got Doctor Taylor talking about this type of stuff tonight, and I just thought I'd call in. And
 
 [01:50:46] Art Bell:  
 Well, I'm glad you did. But what he's talking about is way beyond a dream, or even a restarted dream. It is very unusual to be able to restart a dream, but OBEs are a big step beyond either one of those.
@@ -1367,7 +1367,7 @@ But now, if it existed on a permanent state or basis, I should encounter it peri
 Yes.
 
 [02:13:28] Albert Taylor:  
-That's how I see it. It's like a wild animal. It may not see me all the time when I go into the forest, but I should encounter it periodically. Well, I only encountered it in the beginning when I was fearful, when I was at the lower aspects of the astral plane and things like that. But after developing, doing it many, many times, and then developing a certain amount of confidence, and they cease to happen. So if it happened now, I would say, hey, even though you develop confidence, you could still have these bad experiences, but they haven't. So that leads me to believe that all the fear that I originally had and the fear of the unknown, because I had a lot of it. I was a chicken man. I like to call myself an astral chicken. I was scared, but I only had negative experiences when I began the whole, initiated the whole thing through a position of fear.
+That's how I see it. It's like a wild animal. It may not see me all the time when I go into the forest, but I should encounter it periodically. Well, I only encountered it in the beginning when I was fearful, when I was at the lower aspects of the astral plane and things like that. But after developing, doing it many, many times, and then developing a certain amount of confidence, they ceased to happen. So if it happened now, I would say, hey, even though you develop confidence, you could still have these bad experiences, but they haven't. So that leads me to believe that all the fear that I originally had and the fear of the unknown, because I had a lot of it. I was a chicken man. I like to call myself an astral chicken. I was scared, but I only had negative experiences when I began the whole, initiated the whole thing through a position of fear.
 
 [02:14:23] Art Bell:  
 This from a guy. This is from a guy who would hold the camera until Bigfoot made soup out of him.
