@@ -410,7 +410,10 @@ Yeah.
 I mean, they opened like a manhole or something.
 
 [00:18:53] Caller 1:  
-I don't know. It was like a hole in the street, and then they peeled the road back, and then that's when they realized, like, oh my god, this hole goes down forever.
+I don't know. It was like a hole in the street, and then they peeled the road back, and then that's when they realized, like...
+
+[00:18:58] Art Bell:  
+Oh, my God, this hole goes down forever.
 
 [00:19:01] Caller 1:  
 Yeah, and they dropped a brick down it, and you can hear the brick bounce off the walls, but you just never hear it end.
@@ -701,7 +704,13 @@ What is happening to Doctor Anderson? Have you gotten involved with his family?
 No, listen. No, well, we're trying. We have tried to get it. We had numbers. We had websites. We had, and I'm telling you, man, just.
 
 [00:27:54] Caller 6 (Joe):  
-Well, the reason that I ask is maybe you can have this professor on, this guy from Italy who built this other time machine. Because if this thing works, maybe the Air Force or Area 51, which I hope you do more programs on, knows about this and they're doing some work down there. Maybe we can get a picture of Doctor Anderson or Madman or what happened to them. Now, my question is on KNYE. Can you tell us more about your radio station? Because I spoke with Will. I speak with him occasionally, and he says they have failures over their computers. Do you have failures? I mean, you record all your shows. Do you put them on analog or digital?
+Well, the reason that I ask is maybe you can have this professor on, this guy from Italy who built this other time machine. Because if this thing works, maybe the Air Force or Area 51, which I hope you do more programs on, knows about this and they're doing some work down there.
+
+[00:28:08] Art Bell:  
+Maybe we can get a picture of Doctor Anderson or Madman.
+
+[00:28:11] Caller 6 (Joe):  
+Or what happened to them. Now, my question is on KNYE. Can you tell us more about your radio station? Because I spoke with Will. I speak with him occasionally, and he says they have failures over their computers. Do you have failures? I mean, you record all your shows. Do you put them on analog or digital?
 
 [00:28:24] Art Bell:  
 We do not have failures. No, no.
@@ -851,7 +860,7 @@ I want to give you something.
 Turn your radio off, please.
 
 [00:33:37] Caller 9:  
-Okay, hang on there.
+Okay, hang on a minute.
 
 [00:33:38] Art Bell:  
 Okay. Always, folks, have it next to you so that you can turn it off the minute you get on the air, or you will confuse yourself. Yes.
@@ -1108,10 +1117,10 @@ So yeah, we also have the same monsoons you do, and they just don't come up here
 Yeah, and I mean that's all over the country. You can talk to people that will that have been in one area long enough to notice changes. Some of them very subtle changes in wildlife, the number of animals or amphibians in a certain area. All these things, you know, collectively they do signal that something is changing.
 
 [00:53:49] Art Bell:  
-Something major is in the middle of a change. That's right, and so you really kind of work at the macro level. In other words, you look for a major event of some sort, and you make your way to it for photographic, photographic and journalistic reasons. So your material appears, I guess, all over the place, huh?
+Something major is in the middle of a change. That's right, and so you really kind of work at the macro level. In other words, you look for a major event of some sort, and you make your way to it for photographic, photographic and journalistic reasons. So your material appears, I guess, all over the place, huh? All over the world.
 
 [00:54:09] Warren Faidley:  
-All over the world. I've been published in probably almost every news magazine, certainly here in the United States, and even in foreign countries. And it's amazing some of the things weather photos are used for. I've seen them used for everything from puzzles to on cigarette lighters, billboards, you name it. There's when you think about it, if you consciously think about it, pick up a magazine in your house right now, you'll probably find a stock type weather photo.
+I've been published in probably almost every news magazine, certainly here in the United States, and even in foreign countries. And it's amazing some of the things weather photos are used for. I've seen them used for everything from puzzles to on cigarette lighters, billboards, you name it. There's when you think about it, if you consciously think about it, pick up a magazine in your house right now, you'll probably find a stock type weather photo.
 
 [00:54:36] Art Bell:  
 So, you know, that's really true. I really hadn't thought a lot about that. So there's really a pretty good market for what you do.

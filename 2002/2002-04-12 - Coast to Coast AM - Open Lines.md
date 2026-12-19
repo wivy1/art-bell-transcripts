@@ -644,7 +644,7 @@ Yes.
 They need to quit defiling the holy city. If they don't, well, God doesn't want to destroy the temple again, but He will destroy it in order to raise it again.
 
 [00:40:36] Art Bell:  
-So then, your implant actually is delivering, in a sense, messages straight from God, actually, right? I mean, that is what.
+So then, your implant actually is delivering, in a sense, messages straight from God, actually, right? I mean, that is what you're saying.
 
 [00:40:45] Caller 6:  
 Oh, it just makes sense, doesn't it?
@@ -2045,7 +2045,7 @@ Yeah, you know, it's the Great Seal of America. You know, the pyramid on the dol
 With the eyeball, right?
 
 [01:36:30] Caller 16 (John):  
-And then a lot of different people started visiting me, like really, really unusual people, come in and just kind of fill me in on strange things that I never see again.
+And then a lot of different people started visiting me, like really, really unusual people, come in and just kind of fill me in on strange things, and I never see them again.
 
 [01:36:39] Art Bell:  
 Well, these are the risks you take when you wear a pyramid hat for how many years?

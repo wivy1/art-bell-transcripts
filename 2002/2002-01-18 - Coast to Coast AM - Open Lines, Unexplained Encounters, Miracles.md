@@ -73,7 +73,7 @@ Good morning, Art.
 Good morning, sir.
 
 [00:30:32] Caller 2 (Marcus):  
-This Marcus from Kansas City area.
+This is Marcus from Kansas City area.
 
 [00:30:34] Art Bell:  
 KCMO country. Yes, sir. Yes.
@@ -562,7 +562,7 @@ God for a day, yes,
 I would all the mysteries to be solved, all the answers that plague mankind to be answered finally.
 
 [00:56:33] Art Bell:  
-I wonder if that would
+I wonder if that would be...
 
 [00:56:34] Caller 11 (Barb):  
 All the truths to be known.
@@ -1822,10 +1822,10 @@ Are there a lot of you know memos running around Enron right now about what's go
 In fact, the volume of email, the amount of actual work to do has plummeted.
 
 [02:05:07] Art Bell:  
-I'll
+Oh, I bet.
 
 [02:05:09] Caller 33 (Dennis):  
-Have that. I play more games of ping pong than I do actual work.
+I play more games of ping pong than I do actual work.
 
 [02:05:13] Art Bell:  
 Maybe that's what happened to Enron. I mean,
@@ -2470,10 +2470,16 @@ She did.
 She had some good food and she falls she's kind of a narcoleptic pig here if I can get her to- Her name's Hannah. Hannah the pig, Texas pig that's relocated to California. Come on, baby. Can you hear it all, baby? She's trying to- she's trying to eat the phone, actually. Okay, can- okay, well, she says- sometimes she says- she only says one thing. One time she said, I thought she said, "19.5," and we were going to call her Hoagland, but she- you know, but she- come on, baby, come on- but she says one thing, and if I can- hopefully. This is so embarrassing. I've heard everyone tonight try to get their animals to talk.
 
 [02:40:22] Art Bell:  
-And naturally your pig won't. Now, hold on. Now, do you really think that I believe your pig says 19.5? No.
+And naturally your pig won't.
+
+[02:40:24] Caller 42 (Jerry):  
+No, hold on, hold on.
+
+[02:40:25] Art Bell:  
+Now, do you really think that I believe your pig says 19.5?
 
 [02:40:28] Caller 42 (Jerry):  
-No, no, that- can you hear- can you- it? Can you hear? Can you get? Can you hear that?
+No, no, no, that- can you hear- can you- it? Can you hear? Can you get? Can you hear that?
 
 [02:40:35] Art Bell:  
 That's a pig. Yeah. Can you hear it? That's a pig. Hear it again.
