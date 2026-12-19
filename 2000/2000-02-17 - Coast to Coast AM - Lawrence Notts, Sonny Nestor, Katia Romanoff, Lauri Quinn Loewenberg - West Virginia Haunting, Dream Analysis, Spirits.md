@@ -521,7 +521,7 @@ Well, it was.
 Or your bed collectively?
 
 [00:25:46] Lawrence Notts:  
-Well, main main thing it was doing her was causing her pain in different parts of her body. When even when I wasn't in the room or something, or even if I was in the room, she'd say, "Ouch! Quit pinching me!" I said, "I ain't pinching you." She said, "Surely something got a hold of me." And a few rounds of that, she she went to another territory. She said she might come back to see me someday during daylight hours, but she wasn't going to let the sun set on her here again.
+Well, main main thing it was doing to her was causing her pain in different parts of her body. When even when I wasn't in the room or something, or even if I was in the room, she'd say, "Ouch! Quit pinching me!" I said, "I ain't pinching you." She said, "Surely something got a hold of me." And a few rounds of that, she she went to another territory. She said she might come back to see me someday during daylight hours, but she wasn't going to let the sun set on her here again.
 
 [00:26:22] Art Bell:  
 Not in the darkness.
@@ -641,7 +641,7 @@ Yeah, and the same thing come around the bed and started shaking the left side o
 Good heavens, to Betsy! So, the compass would indicate to you the direction the entity was moving, and there was so much static electricity. You're calling it just your hair pulled, just like the compass indicated.
 
 [00:33:23] Lawrence Notts:  
-Yeah, yeah, and it has tremendous power. The one night there was something come in there. A guy, anyway, a guy told me he had ghost problem. He had a dog, but couple of dogs would chase him until they got him out of the house, and he got along all right. So I got one of his bought one of his dogs and put that in there, and it actually would chase the entities around through the house when they come to the bed in there to mess with it.
+Yeah, yeah, and it has tremendous power. The one night there was something come in there. A guy, anyway, a guy told me he had a ghost problem. He had a dog, but a couple of dogs would chase him until they got him out of the house, and he got along all right. So I got one of his bought one of his dogs and put that in there, and it actually would chase the entities around through the house when they come to the bed in there to mess with it.
 
 [00:33:53] Art Bell:  
 Really, really, really.
@@ -776,7 +776,7 @@ So that happens too.
 Yeah, and it's you can't see it, but if it wants you to know it's there, it will start harassing you. But up to you, recognize it or.
 
 [00:45:43] Art Bell:  
-So with the exception of couple of days, or every now and then, this has been happening to you every night for three years.
+So with the exception of a couple of days, or every now and then, this has been happening to you every night for three years.
 
 [00:45:52] Lawrence Notts:  
 Correct.
