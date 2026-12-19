@@ -512,7 +512,10 @@ Yeah, 12 right now.
 People, more people.
 
 [00:47:17] Charles Proser:  
-More, not only more people, but more people wanting to have our lifestyle, which is rampant around the world right now.
+More, not only more people, but more people wanting to have our lifestyle.
+
+[00:47:22] Art Bell:  
+Which is rampant around the world right now.
 
 [00:47:25] Art Bell:  
 Right. China may be leading the world in a race toward trying to get what we have.

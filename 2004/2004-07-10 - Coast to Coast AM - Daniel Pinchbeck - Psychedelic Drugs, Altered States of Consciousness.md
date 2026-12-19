@@ -1834,6 +1834,12 @@ Okay.
 [02:47:47] Art Bell:  
 Well, for one thing, we don't allow the use of names on the air.
 
+[02:47:51] Caller 14:  
+Sorry about that. Anyway—
+
+[02:47:53] Art Bell:  
+Well, for one thing, we don't allow the use of names on the air.
+
 [02:47:57] Caller 14:  
 Sorry about that. Anyway, my reference was y'all were talking about the Grays earlier.
 

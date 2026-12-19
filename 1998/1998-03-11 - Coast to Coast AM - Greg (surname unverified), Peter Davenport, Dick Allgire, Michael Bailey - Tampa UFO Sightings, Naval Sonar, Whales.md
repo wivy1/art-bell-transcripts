@@ -599,7 +599,7 @@ What?
 We got reports of the same thing occurring as late as 2:30 a.m. on Sunday night, and in point of fact, we got calls during Dreamland. We got a couple of young women who were driving down out of the mountains who saw a huge blue-green light come down, but there were still reports of events taking place at 2:30 in the morning.
 
 [00:58:30] Art Bell:  
-Spend a couple of more minutes on that because it's important. So stay there. I'll come back to you after the break.
+Peter, we need to spend a couple of more minutes on that because it's important. So stay there. I'll come back to you after the break.
 
 [00:58:36] Peter Davenport:  
 Very well.

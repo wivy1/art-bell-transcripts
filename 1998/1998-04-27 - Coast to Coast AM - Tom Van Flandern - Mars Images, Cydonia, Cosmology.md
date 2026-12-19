@@ -226,7 +226,7 @@ Well, is there any way, Doctor, that you can imagine that with what we now know 
 There are going to be people who will argue that way, but I think that if one uses the rules of scientific method, the answer is compelling. That one has to actually set aside some of those rules in order to maintain an argument that we haven't already obtained compelling evidence for some artificiality at Cydonia. But the rest of the story is if we don't get those additional photos in the next few months, the periapsis, the point of closest approach to Mars of the orbit, is precessing around the planet, and a higher and higher altitude, and pretty soon the passes will be at such a high altitude we won't be able to have enough resolution. Moreover, the sun angle is getting worse, and the shadows longer and everything darker. So that by late in the summer it will no longer be possible to get good images in Cydonia, and then they're going to resume the aerobraking during which time they can't take photographs, and then they'll begin the mapping mission, which lasts two years until the spacecraft exhausts all its fuel. And during that time we would only get additional photographs by lucky circumstance.
 
 [00:39:40] Art Bell:  
-So in other words, basically it's the next few months, or possibly
+So in other words, basically it's the next few months, or possibly not at all.
 
 [00:39:46] Tom Van Flandern:  
 Possibly not at all, and the next two missions to Mars already scheduled will have no cameras on board. So, for as far ahead as we can see, the next few months are our opportunity. Then, or perhaps not again, we may not answer this question in our lifetimes if we miss this chance.

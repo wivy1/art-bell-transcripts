@@ -869,7 +869,13 @@ Yes, just a bit more, just a bit more, and apparently the public is, let us say,
 Oh, wouldn't that be great?
 
 [01:14:11] Stanton Friedman:  
-Hey, you want to be? You can moderate. We'll let They don't have guts enough, frankly, and I'll challenge them right here and now. Let's stop the lies, gentlemen. I mean, I'm lied about, and I resent it very much. And I resent it more than the UPN kind of thing. We've had loads of those. And you know, if they had said at the beginning of the show that the four experts were interviewed without their having seen the video, that's the focus of this show, or some words, you know, a disclaimer of some sort. But I don't like being misused. I'm not handsome, but apparently my face is well known in ufology.
+Hey, you want to be? You can moderate. We'll let you moderate.
+
+[01:14:15] Art Bell:  
+Would love to.
+
+[01:14:16] Stanton Friedman:  
+They don't have guts enough, frankly, and I'll challenge them right here and now. Let's stop the lies, gentlemen. I mean, I'm lied about, and I resent it very much. And I resent it more than the UPN kind of thing. We've had loads of those. And you know, if they had said at the beginning of the show that the four experts were interviewed without their having seen the video, that's the focus of this show, or some words, you know, a disclaimer of some sort. But I don't like being misused. I'm not handsome, but apparently my face is well known in ufology.
 
 [01:14:53] Art Bell:  
 It absolutely is, and you were certainly misused. There's no question about that. And I, in your place, would be very angry. I take it you've been getting lots of heat about it all.
@@ -1010,7 +1016,10 @@ All right, Stanton, hold on. We're at the top of the hour. We're going to break 
 From the Kingdom of Nye, this is Coast to Coast AM. Please call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222. Telephone 727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:28:19] Art Bell:  
-My guest is a real nuclear physicist. Back. Stan, we were talking about Roswell and what was real about Roswell. Have you read the Philip J. Corso book?
+My guest is a real nuclear physicist.
+
+[01:29:36] Art Bell:  
+Back. Stan, we were talking about Roswell and what was real about Roswell. Have you read the Philip J. Corso book?
 
 [01:29:45] Stanton Friedman:  
 Yes, I have. Of course, I've met the Corso and Bill Birnes. A fairly negative response. I mean, first as a physicist, I'm offended by no references, most of anything, some inconsistencies from place to place. Second, the checking I've done hasn't given me a lot of faith in things. For example, on a radio program, not yours, I asked Colonel Corso. I said, "How is it that you know the exact date, July sixth, when you saw that body at Fort Belvedere?" You know, well, I know when I was transferred to Fort Riley. Well, that was March or April. That doesn't. Members of the control group, the Majestic Twelve group. Well, we had about a dozen boards connected with the National Security Council at that time. Well, this wasn't a group that met, you know, Thursdays for lunch. I think he got it from my book, or Birnes did. When he was in Italy, according Italian researchers, they told me this in Brazil. It's been a busy year. He spent I don't know ten days over there. He told them that he. If you look at his military record, no room in there. He was mixed up with missile battalions. I checked with Sandia, both the military and the lab side. Ain't listed there. You know, my buddy Wilbert Smith, the Canadian. Wilbert died of a brain tumor in the early '60s. Wilbert was at the Department of Transport. He wasn't in the military. How could that be? In other words, and there were a number of other claims being you know what's the basis. Also, the whole book is predicated basically that on the notion that Corso wound up saving the world single-handedly. It almost says that in the last. But until after he got involved, which was 1961, and frankly, what happened between one, the people who were members of that control group weren't do nothing type people. They were exactly the opposite. So I accept the basic notion, and I talk about it in my book, Top Secret/MAJIC, that what he says that you would sort of slip it into industry. Right. It's a simple thing to do. You give some people new things to work with. Let them think it's a Russian stuff. That part I don't object to, but the absence of any activity from '47 to '61 also. He claims he was head of the foreign technology group of the army under General Trudeau. I've got a roster from the army archives of all the people under Trudeau. It's I don't know four pages long. There were only two people in the foreign technology group. He was the junior officer. The senior officer unfortunately just died within the last several months. Never had a chance to talk to him. He was ill and in the hospital and so forth. But he was. There were two people in the group, and he was the junior officer. So it seemed he ended his role in whatever he did, and so I'm still-it's in my gray basket at best. A lot of deception. I think it was an exploitation book. That's about the best I can say. Right.
@@ -1853,7 +1862,7 @@ Okay, thanks.
 Take care. This really is getting serious, Stan. There is something changing with regard to our climate. I don't think there's any question about it anymore.
 
 [02:57:30] Stanton Friedman:  
-Yeah, the jet stream is in a different place, and you know what we talk about is hundred-year events, you know, or five hundred-year floods or whatever. Right. The ice storm back here and New York and so forth. The maple trees, everybody lost their maple trees. You know where they tap them for maple syrup, right? We were talking thousands of trees, and six inches of ice enough to knock down to over what do you call just metal strips and building a big tower, and the lines go across. Loads of them, because it was so much ice. We're talking six inches.
+Yeah, the jet stream is in a different place, and you know what we talk about is hundred-year events, you know, or five hundred-year floods or whatever. Right. The ice storm back here in Quebec and in Maine and New York and so forth. The maple trees, everybody lost their maple trees. You know where they tap them for maple syrup, right? We were talking thousands of trees, and six inches of ice enough to knock down to over what do you call just metal strips and building a big tower, and the lines go across. Loads of them, because it was so much ice. We're talking six inches.
 
 [02:58:13] Art Bell:  
 Well, I had, and had is the proper way to put it. An affiliate in Quebec, their tower iced up and came down on top of itself, and we're now on a different affiliate temporarily in Quebec. So the damage was just stupendous, things are really changing. It's frightening. Wildcard line, you're on the air with Stanton Friedman.
@@ -1940,7 +1949,10 @@ Stan, hold on. We're at the bottom of the hour. We'll be right back. This is the
 If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Kingdom of Nye.
 
 [03:07:36] Art Bell:  
-It is Stanton Friedman is my guest. We'll get back to him in a moment. All right, back now to Stanton Friedman. Stretch run, Stan. Listen,
+It is Stanton Friedman is my guest. We'll get back to him in a moment.
+
+[03:10:02] Art Bell:  
+All right, back now to Stanton Friedman. Stretch run, Stan. Listen,
 
 [03:10:06] Stanton Friedman:  
 Yeah, because I gotta go in less than half an hour.
