@@ -1543,8 +1543,11 @@ Yes, I will.
 [02:55:22] Art Bell:  
 All right. Thank you very much. And I guess well, we'll do it again in about ten minutes and give out your address. So anybody who doesn't yet get a pencil and a paper, and we'll do that. Wildcard line, you're on the air with Brad Steiger. Good morning.
 
-[02:55:35] Caller 7 (Jim):  
-Good morning, it's Jim calling from Anchorage,
+[02:55:35] Brad Steiger:  
+Good morning.
+
+[02:55:36] Caller 7 (Jim):  
+It's Jim calling from Anchorage,
 
 [02:55:37] Art Bell:  
 Anchorage, Alaska.
@@ -1556,19 +1559,31 @@ Yes, sir. It was mentioned reincarnation, and then someone mentioned the Hebrews
 Correct, yes.
 
 [02:55:51] Caller 7 (Jim):  
-And you know something interesting about Hebrews is that it's the only book in the New Testament, at least that I know of, where the author is unknown. And there are five references to Isaiah and John the Baptist, and they're all in harmony with each other. And yet, this one in Hebrews is in harm is out of harmony with the rest, and if you read Hebrews, it's very uninspiring. It was like it was written by, inspired by a man instead of being inspired by God. And there's something else in Hebrews too that kind of endears it to preachers because it mentions you got to give ten percent of what you make to the church. That's right. Yes. Yeah. So I can't believe in reincarnation. I believe John the Baptist was reincarnated from Elias or Elijah.
+And you know something interesting about Hebrews is that it's the only book in the New Testament, at least that I know of, where the author is unknown. And there are five references to Isaiah and John the Baptist, and they're all in harmony with each other. And yet, this one in Hebrews is in harm is out of harmony with the rest, and if you read Hebrews, it's very uninspiring. It was like it was written by, inspired by a man instead of being inspired by God. And there's something else in Hebrews too that kind of endears it to preachers because it mentions you got to give ten percent of what you make to the church.
+
+[02:56:36] Art Bell:  
+That's right.
+
+[02:56:37] Caller 7 (Jim):  
+Yes. Yeah. So I can't believe in reincarnation. I believe John the Baptist was reincarnated from Elias or Elijah.
 
 [02:56:50] Art Bell:  
-Mm-hmm. Mm-hmm.
+Mm-hmm. Mm-hmm. All right.
 
 [02:56:52] Brad Steiger:  
-All right. Well, those are interesting observations. Thank you. Those, you're a thinking, thoughtful person. You have a good night.
+Well, those are interesting observations. Thank you. Those, you're a thinking, thoughtful person. You have a good night.
 
 [02:56:58] Art Bell:  
 All right. Take care. And thank you very much for the call. I think the Bible is a wonderful work. I have doubt that it is the precise, precisely translated word for word. I think that there is interpretation of man involved in it, and I don't know about all the translations. And so I don't, you know, people who believe it literally. I'm like you, Brad. I would never argue with them, nor would I attempt to disrupt their faith in any way. But from my own point of view, I don't take it necessarily completely literally.
 
 [02:57:35] Brad Steiger:  
-Marvelous passages of inspiration and guidance that are eternal. Yes. But as spiritually inspired that they can speak to us as individuals.
+Marvelous passages of inspiration and guidance that are eternal.
+
+[02:57:40] Art Bell:  
+Yes.
+
+[02:57:41] Brad Steiger:  
+But as spiritually inspired that they can speak to us as individuals.
 
 [02:57:52] Art Bell:  
 Indeed, first time caller line, you're on the air with Brad Steiger. Good morning.
