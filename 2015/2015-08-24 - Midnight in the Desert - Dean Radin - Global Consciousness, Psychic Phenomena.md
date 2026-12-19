@@ -1020,7 +1020,7 @@ For pressing the button, and it is a statistically significant effect. It's not 
 Have you actually observed that- this done?
 
 [01:21:19] Dean Radin:  
-Well, I know about the experiments that are done, but not. I haven't seen people who are exceptionally good at it, or maybe I have, but they wiped my memory.
+Well, I know about the experiments that are done, but not. I haven't seen people who are exceptionally good at it, or maybe I have, but they wipe my memory.
 
 [01:21:30] Art Bell:  
 Yes, perhaps. But you do think it is? It is within the world of possible.
@@ -1323,7 +1323,10 @@ Wow!
 She was reacting to something unusual, and once she learned what the event was, her blood pressure returned to normal. So again, multiply that out by lots and lots of people, and it does suggest that somehow people can feel when something is about to unfold.
 
 [01:46:53] Art Bell:  
-Well, I had my own event. One really- All right. Back to our guest, Doctor Dean Radin. Hi, Doctor. Really good stuff tonight, and really some deep thinking that has to be done. And you must do that every day. I mean, this is what do you do on your days? Does the weekend come and do you stop thinking about all of this and sort of lock it out and go to a different world, or is it with you full time?
+Well, I had my own event. One really-
+
+[01:46:56] Art Bell:  
+All right. Back to our guest, Doctor Dean Radin. Hi, Doctor. Really good stuff tonight, and really some deep thinking that has to be done. And you must do that every day. I mean, this is what do you do on your days? Does the weekend come and do you stop thinking about all of this and sort of lock it out and go to a different world, or is it with you full time?
 
 [01:47:22] Dean Radin:  
 No, I consider that I'm very fortunate to be able to do this kind of research, and so I work on it all the time. I mean, it's not work for me; it's fun. So,
@@ -1583,7 +1586,7 @@ In the information age, we question everything, making the return of the legenda
 Thank you.
 
 [02:05:53] Caller 10 (Billy):  
-Yes, sir. First, I'd like to introduce someone who is also involved in the same study. He's Tom Campbell. He's one of the original researchers for the Monroe Institute, and he has a book out called "The Big TOE: Theory of Everything." And he's basically giving a scientific angle on everything that's being discussed tonight. The point is holographic theory of consciousness. It makes neural functioning secondary. Consciousness is primary. Material is secondary. Science says that consciousness is an epiphenomenon of neural physical physiology. But the reverse is true. Neural activity is an effect of the organized consciousness already projecting limitations that we call the material neural world. So I would like to hear the feedback, and I'll take that off the air. Thank you very much, sir.
+Yes, sir. First, I'd like to introduce someone who is also involved in this same study. He's Tom Campbell. He's one of the original researchers for the Monroe Institute, and he has a book out called "The Big TOE: Theory of Everything." And he's basically giving a scientific angle on everything that's being discussed tonight. The point is holographic theory of consciousness. It makes neural functioning secondary. Consciousness is primary. Material is secondary. Science says that consciousness is an epiphenomenon of neural physical physiology. But the reverse is true. Neural activity is an effect of the organized consciousness already projecting limitations that we call the material neural world. So I would like to hear the feedback, and I'll take that off the air. Thank you very much, sir.
 
 [02:06:43] Art Bell:  
 All right, here it comes.
@@ -1694,7 +1697,7 @@ Art, I heard the boing.
 Good.
 
 [02:13:18] Caller 13:  
-Art, this is my 20th year. Just as a side note, listening to you and guys, so powerful. This is probably one of my favorite shows of all time that you've done, Art, because so many people are hearing about all these different little practices and things they might do for meditation, so forth, that are just going to be experiencing just very powerful things in their own life. So all I can say to them is hold on tight and try to keep your wits about you. Because I guess my point of my call was that I had extremely powerful experiences starting in 1994 when it just sort of was unleashed as what I call the classic beginner's mind.
+Art, this is my 20th year. Just as a side note, listening to you and guys, so powerful. It's probably one of my favorite shows of all time that you've done, Art, because so many people are hearing about all these different little practices and things they might do for meditation, so forth, that are just going to be experiencing just very powerful things in their own life. So all I can say to them is hold on tight and try to keep your wits about you. Because I guess my point of my call was that I had extremely powerful experiences starting in 1994 when it just sort of was unleashed as what I call the classic beginner's mind.
 
 [02:13:51] Art Bell:  
 Right.
