@@ -3496,10 +3496,16 @@ So you would what? You would drive it out here and show it to me?
 Right now, I got it on the stationary engine. I'm building a generator right now, so I can run it stationary. You should be welcome to fly in here, and I'll pick you up at the airport.
 
 [02:48:28] Art Bell:  
-Now I've got to go to Texas. Well, let me think about it. Send me some information on it. You never know. I might do it. Yeah, it'd make a good show.
+Now I've got to go to Texas. Well, let me think about it. Send me some information on it. You never know. I might do it.
 
-[02:48:42] Caller 30:  
-Ah, it would make a cool show. It's about. There's at least. I've got plans for at least seven different ones.
+[02:48:39] Caller 30:  
+Yeah, it'd make a good show.
+
+[02:48:42] Art Bell:  
+Ah, it would make a cool show.
+
+[02:48:43] Caller 30:  
+It's about. There's at least. I've got plans for at least seven different ones.
 
 [02:48:49] Art Bell:  
 All right. All right. I appreciate the call, sir. Thank you.
