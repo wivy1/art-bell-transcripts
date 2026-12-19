@@ -718,7 +718,7 @@ China's Vice President Hu is variously described as a reformer, a technocrat, a 
 [00:58:47] Jason Walker:  
 More losses on Wall Street Monday. The Dow was down 91 points. Nasdaq fell nearly seven. Jason Walker with news on the USA Radio Network.
 
-[00:58:57] Art Bell:  
+[00:58:57] Art Bell (recording):  
 Call right now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu. The secure server where you can order the one and only After Dark newsletter. Call right now toll free 1-888-727-55-
 
 [01:00:44] Ross Mitchell (recording):  
@@ -1006,7 +1006,7 @@ President Bush endorses a plan that guarantees comprehensive insurance for menta
 [01:58:31] Jason Walker:  
 You might want to reconsider if you are scheduled to have an ulcer surgically removed. Researchers now say they've discovered the surgery dramatically increases a person's chances of later developing cancer of the pancreas. Another down day on Wall Street Monday. The Dow lost 91 points, and the tech side, the Nasdaq was off seven. Jason Walker with news on the USA Radio Network.
 
-[01:59:00] Art Bell:  
+[01:59:00] Art Bell (recording):  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505, or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505.
 
 [02:01:01] Ross Mitchell (recording):  
@@ -1426,7 +1426,7 @@ It's not uncommon after prostate surgery to have a blood clot, which is what we 
 [02:58:32] Jason Walker:  
 Two people have died in separate incidents at Walt Disney World in Florida in the last few days. One victim, a visitor, who drowned in the Seven Seas Lagoon. The other, a park employee. Officials say he committed suicide. On Wall Street Monday, the Dow lost another 91 points. The Nasdaq was down seven. Jason Walker with news on the USA Radio Network.
 
-[02:59:02] Art Bell:  
+[02:59:02] Art Bell (recording):  
 Call right now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu, the secure server where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-55-
 
 [03:00:39] Ross Mitchell (recording):  
@@ -1981,5 +1981,5 @@ Good night.
 [03:50:55] Art Bell:  
 All right, that's it for now, folks. That was Hal Lindsey, an amazing man, no matter where you are in the spectrum, and I'm pretty far out of the strictly religious spectrum, way far out probably. I cannot ignore, nor will I ignore on this program, the possibility that people like Hal Lindsey are absolutely right. When you look at the signs and you listen to the news on a daily basis, it's all coming down just the way it was written. Something you've got to objectively observe and consider, as I am from the high deserts. I'm Art Bell. Good night. Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get two free issues, fourteen for the price of twelve. The number to subscribe is 1-888-727-5505. Or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505.
 
-[03:59:01] Art Bell:  
+[03:59:01] Art Bell (recording):  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get two free issues, fourteen for the price of twelve. The number to subscribe is 1-888-727-5505, or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505.

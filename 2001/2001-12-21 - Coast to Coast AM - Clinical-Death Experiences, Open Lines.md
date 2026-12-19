@@ -357,7 +357,7 @@ Yes, I'll be very brief. I had hallucination that I was driving down a long stre
 [00:50:20] Art Bell:  
 Yeah, I can see why you would. Listen, I'm sorry to have to cut you short, but there you are, looking at himself. That story again and
 
-[00:51:44] Art Bell:  
+[00:51:44] Art Bell (recording):  
 The After Dark newsletter has been reporting subjects that we talk about right here on the show, and just like the show, After Dark has been evolving and changing and keeping folks guessing. You never know what you're going to get next, but it's always a lot of fun. Give yourself a treat and subscribe. Just log on to my website `artbell.com`. Go to the library link on the left. You'll find the After Dark link in the menu there. Click and you can subscribe on the secure server, or call any time of the day or night toll free 1-888-727-5505. That's 1-888-727-5505 for only $39.95. You'll receive this four-color magazine every month for a year. Subscribe right now and you'll get two free issues, 14 for the price of 12. Subscribe online at `artbell.com` or call right now, 1-888-727-5505. That's 1-888-727-5505.
 
 [00:55:58] Pete Combs:  
@@ -1131,7 +1131,7 @@ You guys.
 [01:52:56] Art Bell:  
 Stay there, and we'll bring you back after the news.
 
-[01:53:44] Art Bell:  
+[01:53:44] Art Bell (recording):  
 After Dark newsletter has been reporting subjects that we talk about right here on the show, and just like the show, After Dark has been evolving and changing and keeping folks guessing. You never know what you're going to get next, but it's always a lot of fun. Give yourself a treat and subscribe. Just log onto my website `artbell.com`. Go to the library link on the left. You'll find the After Dark link in the menu there. Click and you can subscribe on the secure server. Or call any time of the day or night, toll free 1-888-727-5505. That's 1-888-727-5505 for only $39.95. You'll receive this four-color magazine every month for a year. Subscribe right now and you'll get two free issues, 14 for the price of 12. Subscribe online at `artbell.com` or call right now 1-888-727-5505. That's 1-888-727-5505.
 
 [01:55:44] Pete Combs:  

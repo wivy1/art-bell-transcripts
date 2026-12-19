@@ -238,7 +238,7 @@ Okay, Art.
 [00:22:15] Art Bell:  
 Take care. From right here, that it was that bad. You had to actually stop the car. I mean, once you can no longer see your hood, you can't see whether anybody's behind you, in front of you, coming toward you, or for that matter, you can't see. Can't even see if you got a shoulder on which to drive off on. So when you get to true zero visibility, the only thing you can really do is to come to a slow stop and hope to God that people behind you are doing the same thing, because otherwise you're going to run into something. So there's very little choice when you actually get to complete zero visibility. There's doggone little choice. You do what you have to do, and that's kind of come to a crawl right on the road and pray. Now it was a kind of day around here where that's what you did for most of the day. You pray. I'm Art Bell, and this is Coast to Coast AM. This raging at you from the high desert, which has been raging with wind today. Incredible.
 
-[00:27:01] Art Bell:  
+[00:27:01] Art Bell (recording):  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505, or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505.
 
 [00:29:04] Ross Mitchell (recording):  
@@ -1018,7 +1018,7 @@ In a letter, the House Ethics Committee told Traficant he risks action by the fu
 [00:58:39] Jason Walker:  
 Investigators looking now at flight data recorder from the Air China plane that crashed in South Korea. More than 115 people died. Wall Street Monday down. Industrials lost 97 points. The Nasdaq was down too. Jason Walker with news on the USA Radio Network.
 
-[00:59:01] Art Bell:  
+[00:59:01] Art Bell (recording):  
 Call right now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver Airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu, the secure server where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-550-
 
 [01:00:43] Ross Mitchell (recording):  
@@ -1234,7 +1234,7 @@ Actually had that, and I remember it to this day. And of course, at twelve years
 [01:23:18] Art Bell:  
 Listen. Hold on, we're at the bottom of the hour. This is all about storm chasing. Warren Faidley is my guest. I'm Art Bell.
 
-[01:26:52] Art Bell:  
+[01:26:52] Art Bell (recording):  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505 or log on `artbell.com`. Hit the library link to the secure server to order. Call now 1-888-727-5505.
 
 [01:28:49] Ross Mitchell (recording):  
@@ -1528,7 +1528,7 @@ Very important. They save a lot of lives, and they unfortunately never get credi
 [01:51:00] Art Bell:  
 All right, I'll hold it right there. Warren Faidley is my guest. He gets to take a little bit of a break right now at the top of the hour. We're talking about storms, and we had a real whiz banger in the desert here today. The desert picked up and moved. I'm telling you, it was awesome. From the high desert, in the middle of the night. I'm Art Bell.
 
-[01:51:44] Art Bell:  
+[01:51:44] Art Bell (recording):  
 Now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu. The secure server, where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-5505.
 
 [01:54:00] Jason Walker:  
@@ -1819,7 +1819,7 @@ I really do. You know I don't enjoy the death and destruction.
 [02:23:03] Art Bell:  
 Hold on, we're at the bottom of the hour. I was just wondering, what does a full time photojournalist do on a really nice day? This is Coast, and we'll be right back.
 
-[02:27:01] Art Bell:  
+[02:27:01] Art Bell (recording):  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505, or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505.
 
 [02:28:58] Ross Mitchell (recording):  
@@ -2179,7 +2179,7 @@ Senator Robert Byrd has been blocking the House-passed border security bill sinc
 [02:58:42] Jason Walker:  
 On Wall Street Monday, Dow Industrials lost another 97 points for the day in active trading. On the tech side, the Nasdaq was down two and a half points. Jason Walker with news on the USA Radio Network.
 
-[02:58:58] Art Bell:  
+[02:58:58] Art Bell (recording):  
 Call right now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu, the secure server, where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-55-
 
 [03:00:44] Ross Mitchell (recording):  
@@ -2518,7 +2518,7 @@ They won't let you through. Now, of course, you know I spent many years as a jou
 [03:23:13] Art Bell:  
 All right, listen, both of you hold on. I'm gonna hold you over, caller, and just stand by. I'll bring you back with Warren, and we are going to continue to take calls for Warren Faidley. Fascinating topic. The weather always is. Boy, it was wild here today from the High Desert. I'm Art Bell, and this is Coast to Coast AM.
 
-[03:26:43] Art Bell:  
+[03:26:43] Art Bell (recording):  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505 or log on to `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505.
 
 [03:28:58] Ross Mitchell (recording):  
@@ -2914,8 +2914,8 @@ Thanks, Art.
 [03:51:28] Art Bell:  
 All right, that's it for tonight from the windblown high desert, everybody, and I really mean windblown. Good night.
 
-[03:51:51] Art Bell:  
+[03:51:51] Art Bell (recording):  
 Now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get fourteen issues for the price of twelve. That's two free, free. The number again 1-888-727-5505 or subscribe online at `ArtBell.com`. Just hit the yellow library link on the left menu. The secure server where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-5505.
 
-[03:58:59] Art Bell:  
+[03:58:59] Art Bell (recording):  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505. For just $39.95, you get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505, or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505.
