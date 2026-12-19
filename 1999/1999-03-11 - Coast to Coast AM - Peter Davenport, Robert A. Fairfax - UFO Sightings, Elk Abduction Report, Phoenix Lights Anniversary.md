@@ -979,7 +979,7 @@ Yeah.
 Okay.
 
 [01:11:53] Unknown Speaker 2 (recording):  
-And then later when we saw it, it was going south. It like turned.
+And then later when we saw it, it was going south. It like turned, I guess.
 
 [01:11:58] Peter Davenport (recording):  
 Okay.

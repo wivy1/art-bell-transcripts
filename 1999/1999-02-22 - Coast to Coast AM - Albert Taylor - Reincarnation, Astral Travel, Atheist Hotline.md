@@ -1003,7 +1003,7 @@ Your family from Tennessee.
 Oh yes.
 
 [00:52:55] Art Bell:  
-Oh, we have a couple of brothers and sisters, and mom and dad at least, huh?
+Oh, yes. Well, you have a couple of brothers and sisters, and mom and dad at least, huh?
 
 [00:53:00] Caller 1:  
 Yeah. Aunts, uncles, the whole nine yards.

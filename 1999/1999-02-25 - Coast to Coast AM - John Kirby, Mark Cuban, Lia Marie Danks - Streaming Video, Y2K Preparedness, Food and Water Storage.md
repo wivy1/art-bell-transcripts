@@ -871,7 +871,7 @@ Yeah, it probably would. Probably would. In other words, you're not going to hav
 Whereas when you buy jelly, I'm only now talking about what I know. You buy jelly if you don't keep it in the refrigerator after you've opened it.
 
 [00:55:19] Lia Marie Danks:  
-Oh, after you've opened it's another thing.
+Oh, after you've opened it, it's another thing.
 
 [00:55:21] Art Bell:  
 Gets moldy.
@@ -1246,7 +1246,7 @@ I knew you were going to ask that.
 Well, look, I can't not.
 
 [01:09:44] Lia Marie Danks:  
-No, know. I don't even have the answer for myself. It's a big unanswered question in everybody's head, and this is the biggest fear. One of the things I am suggesting is, if there's any way that you can possibly afford it, and God knows beans and rice are cheap, stock up enough for one more family, just in case. Because if somebody comes to your door with hungry kids, what are you going to do?
+No, I know. I don't even have the answer for myself. It's a big unanswered question in everybody's head, and this is the biggest fear. One of the things I am suggesting is, if there's any way that you can possibly afford it, and God knows beans and rice are cheap, stock up enough for one more family, just in case. Because if somebody comes to your door with hungry kids, what are you going to do?
 
 [01:10:08] Art Bell:  
 That's right.
@@ -2154,7 +2154,7 @@ Oh, where are you located?
 I'm in California. Centrally located.
 
 [01:50:43] Art Bell:  
-All right, all right. Actually, it's a very good question, Lia. Do you think it could get to the point where there would be rotating outages? In other words, to supply?
+All right, all right. Actually, it's a very good question, Lia. Do you think it could get to the point where there would be rotating outages? In other words, to supply the grid?
 
 [01:50:51] Lia Marie Danks:  
 Yeah, I do. In fact, I think that's the most likely scenario. It just makes sense. They're going to have to have brownouts here and there, and lowered supplies be able to supply the whole grid if parts of it go down. I mean, there's no other way that I can see it'll function.
@@ -3018,10 +3018,10 @@ Caller.
 Yeah, it's interesting. They're worried about it. They mentioned something about that legislation there, but they're so worried about it. The state of Alaska just now, approved $18.5 million to fix all of the Y2K problems in Alaska, and they're just now getting started on it. I thought you'd be interested in hearing that, Art.
 
 [02:34:40] Art Bell:  
-Well, that's nice that they did that, and I don't.
+Well, that's nice that they did that, and I don't know.
 
 [02:34:43] Lia Marie Danks:  
-Five years too late.
+It's five years too late.
 
 [02:34:44] Caller 16 (Keith):  
 Absolutely.

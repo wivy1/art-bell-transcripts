@@ -1497,7 +1497,7 @@ Really?
 Yeah.
 
 [02:17:57] Art Bell:  
-Caller, thank you. Sylvia, A person I have frequently interviewed is Father Malachi Martin.
+Caller, thank you. Sylvia, A person I have frequently interviewed is Father Malachi Martin. Know who he is?
 
 [02:18:05] Sylvia Browne:  
 Oh yeah, Hostage to the Devil.

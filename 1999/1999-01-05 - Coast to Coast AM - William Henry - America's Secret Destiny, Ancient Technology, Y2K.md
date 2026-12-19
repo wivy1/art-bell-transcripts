@@ -399,7 +399,7 @@ Well, I've never heard that theory till she expressed it, and that she thinks it
 You mean it's bug talk?
 
 [00:33:09] Caller 5:  
-Bug talk, you got it.
+Bug talk. You got it. It's bug talking.
 
 [00:33:11] Art Bell:  
 Bug talk.
@@ -2061,7 +2061,7 @@ In July,
 Probably, possibly, yeah, July, and they will be constructing another holy city, another a new Holy Land, a new city of peace. Peace, by their definition, by the way, has nothing to do with it. It's not the absence of conflict between warring factions like the skirmish in the Middle East between the families there. Peace, by their definition, is the unity of heaven and earth. What they're attempting to do in creating peace is to link the Earth with these other higher beings that are talked of by Sitchin, by Dr. Kaku, by so many others. That perhaps this is the time, finally, when Earth is going to get plugged in.
 
 [02:27:14] Art Bell:  
-And you believe that all of this will culminate in July of '99, or very likely in July of '99, and this great ascension, this great joining.
+And you believe that all of this will culminate in July of '99, or very likely in July of '99, and this great ascension, this great joining will begin.
 
 [02:27:22] William Henry:  
 It'll begin then. Yeah, it's a process that goes from now until probably sometime around 2012 at least, and then beyond. The Mayans get into this picture where they have their say in terms of the.

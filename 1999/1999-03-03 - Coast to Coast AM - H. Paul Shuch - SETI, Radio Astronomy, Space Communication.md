@@ -973,7 +973,7 @@ We believe that the hydrogen radiation line might be your marker frequency, your
 Gotcha.
 
 [01:39:10] H. Paul Shuch:  
-And the reason we think this is that any civilization that's emerging, that's evolving radio astronomy, will discover that one first. That was the first one that we discovered. It's a loud, easy-to-receive radiation line. The hydrogen line is a good place for radio astronomers to look when they're studying natural astrophysical phenomena.
+And the reason we think this is that any civilization that's emerging, that's evolving radio astronomy, will discover that one first. That was the first one that we discovered. It's a loud, easily to receive, easy-to-receive radiation line. The hydrogen line is a good place for radio astronomers to look when they're studying natural astrophysical phenomena.
 
 [01:39:31] Art Bell:  
 What does it sound like?
@@ -2923,7 +2923,7 @@ And let's see. I was going to also ask about the SETI@home project.
 Oh, I'm glad you asked, H. B. There is another SETI program going on right now that's very appealing to people who don't have the radio interest or expertise, and don't want to put up dishes and don't have microwave receivers, but who do have computers. Our friends at the University of California at Berkeley and the University of Washington are in the middle of a project that will make Arecibo radio telescope raw data available on the web. The idea is you download their software, you download a chunk of Arecibo data, and then you become part of a distributed computing network. Your computer, during its idle cycles, can sift through the Arecibo noise looking for coherent patterns. It's got some limitations. It's still under development. They're still having some problems with the software. I know this because I'm one of their beta testers. But it is coming together, and you can find information on the SETI@home project on the SETI League website. Just go to the alphabetical index and click on SETI@home.
 
 [03:30:34] Caller 22 (H.B.):  
-Right. Well, that's the main reason I mentioned is I want to make sure that other people knew about it because
+Right. Well, that's the main reason I mentioned it is that I want to make sure that other people knew about it because
 
 [03:30:38] H. Paul Shuch:  
 I'm really glad you brought it up, H.B.
