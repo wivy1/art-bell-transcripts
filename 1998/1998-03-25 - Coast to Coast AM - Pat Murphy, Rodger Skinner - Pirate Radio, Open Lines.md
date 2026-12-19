@@ -374,6 +374,7 @@ Good night.
 
 All right, we're going to go back to Open Lines here. If you want to talk about pirate radio, fine. If you want to talk about something else, that's fine too. But I've wanted to do this broadcast now for a long, long time. And now we'll see how much trouble it gets me in. Good morning, everybody from the high desert, where the rain has finally ended for this day, damn El Niño. We'll be right back.
 
+[00:21:13] Art Bell:  
 All right, here we go. Open lines. Anything you want to talk about? Want to continue with this? Fine. Want to do something else? Fine. Here we go. First time caller line. You're on the air. Hello.
 
 [00:21:22] Caller 2 (Gene):  
@@ -2699,6 +2700,7 @@ That would be a Class Two. Now that would be a secondary service, as I proposed 
 [02:13:17] Art Bell:  
 All right, hold it right there, and we'll pick up at that point. We've got a break. I'm Art Bell. We're talking about pirate radio. This is Coast to Coast AM, and we're going to bring on the pirates as the morning progresses. I've got them lined up here on the phone, waiting to talk. We'll be right back.
 
+[02:13:58] Art Bell:  
 All right, back now. First to Pat Murphy. Pat, I want to find out how long you can hang with us. I know you do a morning show.
 
 [02:14:05] Pat Murphy:  
