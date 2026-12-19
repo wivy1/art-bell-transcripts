@@ -1486,7 +1486,13 @@ There is a knowing. I'll give you that. Very quickly before the bottom of the ho
 Hello.
 
 [01:21:13] Art Bell:  
-Yes, yes.
+Yes.
+
+[01:21:13] Neil Slade:  
+Hello?
+
+[01:21:13] Art Bell:  
+Yes.
 
 [01:21:14] Caller 3 (Todd):  
 Oh hi.

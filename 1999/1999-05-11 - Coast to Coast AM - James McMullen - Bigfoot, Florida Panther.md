@@ -1522,7 +1522,13 @@ No Bigfoot.
 So he left,
 
 [01:51:00] Art Bell:  
-And I'm wondering again the implication of intelligence. He may have been just a step or two ahead of you in the intuitive category and found you before you found him, or them.
+And I'm wondering again the implication of intelligence. He may have been just a step or two ahead of you in the intuitive category and found you before you found him.
+
+[01:51:12] James McMullen:  
+That's exactly what he said.
+
+[01:51:12] Art Bell:  
+Or them.
 
 [01:51:13] James McMullen:  
 Or he - yeah, or they might have picked up my scent, you know. And this place is no good anymore. We have to move on because now somebody found us.

@@ -1782,7 +1782,7 @@ All right. Wildcard line. You're on the air with Stewart Best and Art Bell. Good
 [02:38:40] Caller 5 (Dave):  
 Amen to that last statement. This is Dave calling from San Jose. The last time Father Malachi Martin was on the show, he was discussing the last, the third secret of Fatima. Excuse me. And I called in and I asked him, "You know, Father, if I read Revelations 12 through 14, would I be close?" And he said, "Well, yes, you would, because Sister Lucia, who is one of the last living people on the earth that knows the secret, said that's really what it was about." Now, when I went back, I emailed him the next day, and this was before his illness. And I had- I got an email back from the people who represent him. They said it's not necessarily Revelations 12 through 14. He misstated it. It was really Revelations 8 through 12 that he was talking about in the third secret of Fatima, and this ties into Comet Lee because when you read Revelations 8 through 12, it starts off on, obviously, Revelation 8 with this event happening, which is the comet coming through. Does your- is he familiar with this?
 
-[02:39:55] Art Bell:  
+[02:39:55] Stewart Best:  
 Yes.
 
 [02:39:56] Stewart Best:  
