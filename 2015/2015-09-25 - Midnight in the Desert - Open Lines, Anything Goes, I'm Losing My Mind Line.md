@@ -170,7 +170,16 @@ All right, all right. Tiger Lily, thank you, and you, everybody on BellGab.
 Thanks, love you, Art. Bye.
 
 [00:15:57] Art Bell:  
-Take care, hon. Bye. Vestal, anyway. Hello there. You're on the air, on the phone. Yes.
+Take care, hon.
+
+[00:15:58] Caller 3 (Tiger Lily):  
+Bye.
+
+[00:16:01] Art Bell:  
+Vestal, anyway. Hello there. You're on the air, on the phone.
+
+[00:16:06] Caller 4:  
+Yes.
 
 [00:16:07] Caller 4:  
 How are you doing, Art?
