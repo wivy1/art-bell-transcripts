@@ -1018,7 +1018,13 @@ Sure, I mean, think about being able to create a communication device that doesn
 Exactly, actual speed of light.
 
 [01:29:49] Loyd Auerbach:  
-Yeah, speed of light. It's more than it's beyond the speed of light because
+Yeah.
+
+[01:29:50] Art Bell:  
+Speed of light.
+
+[01:29:51] Loyd Auerbach:  
+It's more than it's beyond the speed of light because
 
 [01:29:53] Art Bell:  
 Right.
@@ -1066,7 +1072,7 @@ They, it's not like you're suddenly. First of all, you're not smarter because yo
 You're here,
 
 [01:32:28] Loyd Auerbach:  
-And so it truly is mind over matter. And that's something that's got to get through the you know the minds of the ghosts to begin with. We have had cases where there was significant object movement and very deliberate too. I had a case. It's not that active these days. A place called the Banta Inn out in Tracy, California, where when I got involved in the mid '80s, it was still very active. The bartender owner had died in the late '60s, and he was apparently handling as a ghost. People had seen him, and he was fairly active on a physical level in terms of moving things, and he moved things for us for TV cameras, which was kind of fun. He liked to play with the customers quite a bit, which was also a lot of fun. In fact, the first time was there, we're shooting an interview with Hard Copy. If you remember that old TV show,
+And so it truly is mind over matter. And that's something that's got to get through the you know the minds of the ghosts to begin with. We have had cases where there was significant object movement and very deliberate too. I had a case. It's not that active these days. A place called the Banta Inn out in Tracy, California, where when I got involved in the mid '80s, it was still very active. The bartender owner had died in the late '60s, and he was apparently hanging around as a ghost. People had seen him, and he was fairly active on a physical level in terms of moving things, and he moved things for us for TV cameras, which was kind of fun. He liked to play with the customers quite a bit, which was also a lot of fun. In fact, the first time I was there, I was shooting an interview with Hard Copy. If you remember that old TV show,
 
 [01:33:15] Art Bell:  
 Of course.
@@ -1162,7 +1168,7 @@ You know, if you have really high quality, higher percentage cacao chocolate-it'
 Oh yes. Oh. And more importantly,
 
 [01:45:44] Loyd Auerbach:  
-Yes, was going to say that Dean Radin, a number of years, a few years ago, Dean Radin wrote *Entangled Minds*, and he did a study looking at whether chocolate with intention planted in it. This is a form of a psychokinesis experiment, but intentional chocolate. Whether that would be mood more mood enhancing and energizing than other chocolate? So they did a study, a double blind study, with four samples of chocolates from the same lot of chocolate produced by a chocolate maker in Hawaii with Hawaiian grown cacao. And one of the there was a control group, so there was one sub sample that went had nothing happen to it. One sample had Buddhist monks praying over it for six hours and putting an intention into it. They kept saying this chocolate will be more mood-enhancing and will be more energizing. They had a Mongolian shaman who did a ceremony to put the same intention into his sample of chocolate. They had an intention circuit. Bill Goff here in the Bay Area claims to have a device that can record intention, and they had a Buddhist monk praying into the intention circuit, and then they put the chocolate in an isolation, a Faraday cage, with the intention circuit for an hour, and then this was all distributed to. This was a pilot study, so it wasn't a huge group of people, but it was distributed to different people who did not know what sample they were getting. And those poor people had to have a half an ounce of chocolate at 10 o'clock in the morning and a half an ounce of chocolate at 3 o'clock in the afternoon, and they had to fill out a mood survey before and after each sample that they had, and when Dean got the data back, he did not know which group was which. Three of the groups were 67% higher in mood enhancement than one of the groups, and the one group that was low was the control group.
+I was going to say that Dean Radin, a number of years, a few years ago, Dean Radin wrote *Entangled Minds*, and he did a study looking at whether chocolate with intention planted in it. This is a form of a psychokinesis experiment, but intentional chocolate. Whether that would be mood more mood enhancing and energizing than other chocolate? So they did a study, a double blind study, with four samples of chocolates from the same lot of chocolate produced by a chocolate maker in Hawaii with Hawaiian grown cacao. And one of the there was a control group, so there was one sub sample that went had nothing happen to it. One sample had Buddhist monks praying over it for six hours and putting an intention into it. They kept saying this chocolate will be more mood-enhancing and will be more energizing. They had a Mongolian shaman who did a ceremony to put the same intention into his sample of chocolate. They had an intention circuit. Bill Goff here in the Bay Area claims to have a device that can record intention, and they had a Buddhist monk praying into the intention circuit, and then they put the chocolate in an isolation, a Faraday cage, with the intention circuit for an hour, and then this was all distributed to. This was a pilot study, so it wasn't a huge group of people, but it was distributed to different people who did not know what sample they were getting. And those poor people had to have a half an ounce of chocolate at 10 o'clock in the morning and a half an ounce of chocolate at 3 o'clock in the afternoon, and they had to fill out a mood survey before and after each sample that they had, and when Dean got the data back, he did not know which group was which. Three of the groups were 67% higher in mood enhancement than one of the groups, and the one group that was low was the control group.
 
 [01:47:30] Art Bell:  
 Well, I can tell you, just talking about chocolate makes me want it. In other words, as I listen to you discuss oh, dark chocolate, my mind went to work on that. I'm thinking, boy, would that be good right now?
@@ -1360,13 +1366,13 @@ Transport your thoughts to Art or his guest by pointing your browsing device to 
 If you dare, indeed. Just got some kind of disturbing news on the wormhole. There's been a 7.1 earthquake, or perhaps 7.5, in the southern Philippines. That's where my wife's family is. Four dead reported so far, but that's pretty serious. 7.5 in Bohol, I understand. So certainly, that's not good news. Professor, welcome back to the program.
 
 [02:04:23] Loyd Auerbach:  
-Sure, sorry to hear about.
+Sure, sorry to hear about that.
 
 [02:04:24] Art Bell:  
 Yes, do you think that there are psychics that can predict that kind of thing, you know, large earth events like earthquakes, tsunamis, that sort of thing?
 
 [02:04:37] Loyd Auerbach:  
-Yeah, you know, not to the precision that we would like. I think they certainly have been able to predict events in certain areas, but to the timing and the precision that's necessary to really make any difference has not actually happened yet. At least, not that I've heard of.
+Yeah, you know, not to the precision that we would like. I think they certainly have been able to predict events in certain areas, but to the timing, the timing and the precision that's necessary to really make any difference has not actually happened yet. At least, not that I've heard of.
 
 [02:04:58] Art Bell:  
 I see.
@@ -1593,10 +1599,10 @@ How hard is it being in academia and dealing with this sort of thing? How hard i
 It's very hard, and you know, frankly, I have a degree in parapsychology. Back when in the '80s, there was a degree program, master's program in parapsychology at John F. Kennedy University. I could not go to most universities and teach with that degree because they would say, "Well, that doesn't count." Because it's, and I've had people tell me that parapsychology is not a real field, so that doesn't count.
 
 [02:24:14] Art Bell:  
-Wow. Why are we behind? Why were the Russians so much more involved and may still be in these fields of research than we are here in the U.S.
+Wow. Why are we behind? Why were the Russians so much more involved and may still be in these fields of research than we are here in the U.S.? That's a cultural thing.
 
 [02:24:27] Loyd Auerbach:  
-That's a cultural thing. Yeah, it's a cultural thing, and even the sciences have a slight cultural difference over there. Yeah, you know, we and the Chinese especially have a big cultural difference in how they approach things, and that's you know, it's partly a philosophical background. It's the history of the country and the religions that are there, and they have a very different approach to things instead of the Western empirical model that came out of very strict 19th century Victorian England.
+Yeah, it's a cultural thing, and even the sciences have a slight cultural difference over there. Yeah, you know, we and the Chinese especially have a big cultural difference in how they approach things, and that's you know, it's partly a philosophical background. It's the history of the country and the religions that are there, and they have a very different approach to things instead of the Western empirical model that came out of very strict 19th century Victorian England.
 
 [02:24:56] Art Bell:  
 We still are pretty Victorian here in a lot of ways, aren't we?
@@ -1701,7 +1707,7 @@ All right, but focusing refocusing on something you said earlier, you know we di
 No, I you know you can become a better psychic. It's just that you may hit a wall into how well you can do at some certain task.
 
 [02:37:26] Art Bell:  
-Okay, so there is a way to get better. Yeah, mean, just recognizing that you have that ability is, I guess, the big jump, huh?
+Okay, so there is a way to get better. I mean, just recognizing that you have that ability is, I guess, the big jump, huh?
 
 [02:37:34] Loyd Auerbach:  
 It's the big jump, and then figuring out what you're good at is the next step.
@@ -1788,7 +1794,7 @@ Hi. Well, first I have to tell you I've been many Roswells to you.
 Thank you.
 
 [02:41:22] Caller 5 (Hal):  
-I've been listening to you since the '90s. I went through the Millennium Crisis with you. I'm sitting.
+I've been listening to you since the '90s. I went through the Millennium Crisis with you. I'm sitting here.
 
 [02:41:30] Art Bell:  
 All right now. Now let me stop you for a second. Once somebody says Roswells or many Roswells or even mega Roswells, you probably ought to stop there because that says it all. Please proceed.
@@ -1971,7 +1977,10 @@ All right. If you have a third question, drop it now.
 You've been most generous. Third question: Is there any evidence of any psychic connection with beings that are non-human, either animals or of other planets?
 
 [02:54:36] Art Bell:  
-Oh, well, definitely animals.
+Oh.
+
+[02:54:37] Loyd Auerbach:  
+Well, definitely animals.
 
 [02:54:38] Loyd Auerbach:  
 Yeah, I mean, people have definitely had real encounters with their ghosts, ghosts of their deceased pets and such. And there's, you know, I have to take every pet psychic or animal psychic with a grain of salt because I mean, I don't believe that my animals are thinking in complete sentences, frankly. But there definitely is there's literature that goes back actually the late 1900s, late actually 19th century with animal ghosts and animal encounters and such. And there's also those incidences of animals trailing people who have moved their owners who were accidentally left them behind or on purpose left them behind across the country and being able to show up 3,000 miles later at the new house with no and the family flew there, you know, so there's nothing that could have followed in that way. So there's some form of psychic trailing you might say that's going on with that. You know, we don't know what to do about when people say that they're in communication with extraterrestrials because we can't prove it one way or the other. There's no way for us to do anything with that.
@@ -2181,7 +2190,7 @@ Hey, how are you doing, Mega Roswells there, Art? And
 Thank you.
 
 [03:13:54] Caller 11 (Bob):  
-A couple of Area 51s are for hallelujahs there. Anyhow, I've got a couple of stories here. One would be I was at a truck stop one time. Oh, back in the late '90s, and young waitress there come up to me, and all of a sudden, I get this image of a man wearing glasses, dressed in a soldier's uniform, and it just so happens I questioned the girl if her dad had passed away, and sure enough, and I reminded her of him because I wore glasses, and the soldier was wearing glasses and had mentioned to me that he wanted her to take and he said the pet name for her younger sister back home, and back home for them was in Arkansas. Do you forget the name? But anyhow, I thought that was kind of unique. I've never had that experience before, and the younger sister actually did work there, and she came over and stood maybe twenty feet away, scared to death with her mouth wide open. So I just kind of thought that was awesome to experience, and also I've had a experience with like when people die, I get the locks in my house switching around, lights turning on and off, and within three days there's an announcement of death, like in my family type of thing, right? So just kind of wondering what would experience that with me, like for the spirits to come and let you know or warn me of a you know death, oncoming death.
+A couple of Area 51s are for hallelujahs there. Anyhow, I've got a couple of stories here. One would be I was at a truck stop one time. Oh, back in the late '90s, and young waitress there come up to me, and all of a sudden, I get this image of a man wearing glasses, dressed in a soldier's uniform, and it just so happens I questioned the girl if her dad had passed away, and sure enough, and I reminded her of him because I wore glasses, and the soldier was wearing glasses and had mentioned to me that he wanted her to take and he said the pet name for her younger sister back home, and back home for them was in Arkansas. Do you forget the name? But anyhow, I thought that was kind of unique. I've never had that experience before, and the younger sister actually did work there, and she came over and stood maybe twenty feet away, scared to death with her mouth wide open. So I just kind of thought that was awesome to experience, and also I've had a experience with like when people die, I get the locks in my house switching around, lights turning on and off, and within three days there's an announcement of death, like in my family type of thing, right? So just kind of wondering what experience that would be, like for the spirits to come and let me know or warn me of a you know death, oncoming death.
 
 [03:15:32] Loyd Auerbach:  
 Well, you know that actually could be you. It actually could be your unconscious coming aware of some upcoming death in the family and causing those things to actually happen to kind of alert you consciously that this is happening.
@@ -2292,7 +2301,10 @@ Hi.
 Great program tonight, guys.
 
 [03:25:23] Art Bell:  
-Thank you. Thank you.
+Thank you.
+
+[03:25:23] Loyd Auerbach:  
+Thank you.
 
 [03:25:24] Caller 14 (Mike):  
 Wanted to talk to Loyd about the importance of grieving and people who don't, and how it can end up destroying their life.

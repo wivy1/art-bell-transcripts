@@ -243,7 +243,7 @@ Well, we live in the country. We're pretty basic here at the house, and we alway
 Well, then you're going to do fine. Me, I'm doomed. I'm telling you, I've got satellite gear. I've got weather satellite gear. I've got everything you can imagine, you know, toys that you could want to have if you're into electronics, and every one of them are no doubt threatened. It would be the end of life as I know it.
 
 [00:37:11] Caller 3 (Kurt):  
-Well, the one thing I could hardly stand would be now I wouldn't be able to watch the real time video of you doing your thing there at the station at the house. I wouldn't be able to see that. I guess without pedaling the generator a little bit or turning the crank, as you say.
+Well, the one thing I couldn't hardly stand would be now I wouldn't be able to watch the real time video of you doing your thing there at the station at the house. I wouldn't be able to see that. I guess without pedaling the generator a little bit or turning the crank, as you say.
 
 [00:37:27] Art Bell:  
 Well, boy, I tell you, I've got some interesting news for you. The listen to me. Okay. Listen to me. The video that you're watching, that will in fact end. I'm led to understood at midnight on December 31st. In other words, two days from now, it's all over. So we'll
@@ -462,7 +462,7 @@ There is no question about it. We owe him our gratitude for that. Can be doggone
 Well, what was it specifically that caused him to say you were lower than regurgitated filth of vultures? Now that's pretty bad.
 
 [00:55:04] Jack Anderson:  
-That's pretty bad, and I think that I think it was getting into his garbage. When Nixon came under fire, he said his counsel. You remember his name, Art?
+That's pretty bad, and I think that I think it was getting into his garbage. When Nixon came under fire, he sent his counsel. You remember his name, Art?
 
 [00:55:23] Art Bell:  
 But are you talking about Magruder?
@@ -1560,7 +1560,7 @@ I hadn't really thought about it. Somebody handsome.
 Your picture's in the book, so
 
 [02:09:54] Jack Anderson:  
-I don't want. Yeah, I want. I don't want think that I'm as ugly as I am. I've gotten the Alfred Hitchcock profile. I would like to be remembered as a little more slim and a little more handsome than I am today. And I'm going to insist upon a lead character that
+I don't want. Yeah, I want. I don't want people to think that I'm as ugly as I am. I've gotten the Alfred Hitchcock profile. I would like to be remembered as a little more slim and a little more handsome than I am today. And I'm going to insist upon a lead character that
 
 [02:10:27] Art Bell:  
 Portrays that.

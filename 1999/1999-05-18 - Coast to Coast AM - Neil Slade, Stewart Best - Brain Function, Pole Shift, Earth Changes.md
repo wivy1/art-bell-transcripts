@@ -361,7 +361,7 @@ So you know, as you get into your pets, we know that our pets have emotions and 
 That's right.
 
 [00:25:03] Neil Slade:  
-Okay. But the humans and primates go even much further beyond that, and they add another big part of the brain called the primate brain, and then the frontal lobes. Now, if everyone is listening, if they were just to take their hand, you- just as I'm explaining this, just take your hand and hold on your forehead.
+Okay. But the humans and primates go even much further beyond that, and they add another big part of the brain called the primate brain, and then the frontal lobes. Now, if everyone is listening, if they were just to take their hand, you can—just as I'm explaining this, just take your hand and hold on your forehead.
 
 [00:25:24] Art Bell:  
 Okay. On both sides?
