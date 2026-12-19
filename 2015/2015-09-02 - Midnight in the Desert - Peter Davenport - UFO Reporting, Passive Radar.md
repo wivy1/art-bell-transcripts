@@ -209,10 +209,16 @@ Yeah, it's true.
 They might think they would risk being labeled kooks or something like that. And later in the program, I'm building up my courage. Later in the program, when we start talking about passive radar and my proposal to detect UFOs directly.
 
 [00:33:02] Art Bell:  
-Remember, you talking about that years ago.
+I remember you talking about that years ago.
 
 [00:33:05] Peter Davenport:  
-Years ago, twenty and a half years ago. I came up with the idea in January, late January of 1995. I've written articles about it. I've been to. I've approached four billionaires.
+Years ago.
+
+[00:33:06] Art Bell:  
+Passive radar.
+
+[00:33:07] Peter Davenport:  
+Twenty and a half years ago. I came up with the idea in January, late January of 1995. I've written articles about it. I've been to. I've approached four billionaires.
 
 [00:33:19] Art Bell:  
 Okay, let me stop you. Radar folks sends out a signal, and that signal hits something and bounces back, and we go, oh, that's a plane or that's something, whatever. It that's the way it works. It sends out a signal, bounces back from the metal on the craft, and we see it on a screen. So, Peter, explain When you say passive radar, how can that possibly be?
@@ -977,7 +983,7 @@ Oh, you're actually doing it.
 Oh yeah, yeah.
 
 [02:05:59] Art Bell:  
-All right. Listen, I'm totally buy into what you say, caller. Thank you very, very much for the call. Get a hold of Peter. Proceed, Peter. Obviously, this man knew what he was talking about.
+All right. Listen, I'm totally buying into what you say, caller. Thank you very, very much for the call. Get a hold of Peter. Proceed, Peter. Obviously, this man knew what he was talking about.
 
 [02:06:11] Peter Davenport:  
 Yeah, he sure does. I'll talk to him tomorrow. I'll share with you, Art, what I learned from him. But what I've proposed vis-a-vis passive radar is now understood around the world. I proposed it 20 years ago when it was a bit of a novelty and people didn't understand what passive radar is. All I'm doing is thinking clearly, Art, and proposing that we could use an existing technology to solve the UFO phenomenon. And in fact, part of the reason I think the government is lying to the American people is because what is known as the U.S. Naval Space Surveillance System, otherwise known as the Fence. We've all heard about the do what we used to call the Dew Line or now the BMEWS Line, which protects our northern border. But few people have asked what protects our southern border, and that was the U.S. Navy Space Surveillance System. They were assigned that duty, and they had a passive radar system that stretched from San Diego to Fort Stewart, Georgia. And every time a satellite passed over United States territory, that system would detect it, or a bolt, or an astronaut's glove, or a helmet, or anything. And if they were detecting all of that, I ask rhetorically, is there any reason that they would not be detecting other anomalous targets?
