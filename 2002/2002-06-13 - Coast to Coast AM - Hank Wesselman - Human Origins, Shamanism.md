@@ -2331,7 +2331,13 @@ Hi. Hi. This is Peggy in Kansas City.
 Yes,
 
 [02:33:46] Caller 10 (Peggy):  
-I am so excited to get on. I can't tell you, but I had a question for the professor. Okay, I believe in a lot of things, but why can't somebody get into the mind of Osama bin Laden or somebody to tell where they're going or what they're going to do, so we can prevent stuff like this? Everybody claims that they can do that. I mean, oh, tell the future, tell this, that, and the other. But why doesn't somebody tell that kind of future?
+I am so excited to get on. I can't tell you, but I had a question for the professor.
+
+[02:33:52] Hank Wesselman:  
+Okay.
+
+[02:33:53] Caller 10 (Peggy):  
+I believe in a lot of things, but why can't somebody get into the mind of Osama bin Laden or somebody to tell where they're going or what they're going to do, so we can prevent stuff like this? Everybody claims that they can do that. I mean, oh, tell the future, tell this, that, and the other. But why doesn't somebody tell that kind of future?
 
 [02:34:22] Art Bell:  
 All right, it's in a way, it's a very interesting question, and you know, after nine eleven, everybody screamed bloody murder. Why didn't the psychics call it? Why didn't those who can see in ways that they say others cannot see? Why didn't they call it? Why didn't they know? Why wasn't there some warning from that segment?

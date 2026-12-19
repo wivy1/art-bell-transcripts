@@ -1913,7 +1913,10 @@ I'll send you an extra large.
 Okay, thank you. That's very nice of you. And yes, indeed, I do have a Arecibo T-shirt on right now. Seth sent that. Now, what I'd like to do for the two of you is to kind of expose you to the public right now and see where that that takes us. You're obviously pretty good friends, and you have more points of agreement than you do disagreement. There's no question about it. I think you'd probably work well together. You both think that?
 
 [02:07:43] H. Paul Shuch:  
-Yeah, I believe so. Yes. Yeah, I agree.
+Yeah, I believe so. Yes.
+
+[02:07:45] Stanton Friedman:  
+Yeah, I agree.
 
 [02:07:46] Art Bell:  
 All right. Now this phone system may get a little rebellious when I try to bring somebody else on, so let's see what happens. First time caller line, you're on the air with Stanton Friedman and Dr. Paul Shuch. Hello.
