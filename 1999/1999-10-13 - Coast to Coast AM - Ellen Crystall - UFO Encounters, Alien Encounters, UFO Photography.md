@@ -2448,7 +2448,7 @@ She wants to know what a Starchild is.
 I'd like to see. You can tell her in a second. I can tell you one more thing about Trenton, New Jersey.
 
 [03:08:08] Art Bell:  
-You sound like you're from New Jersey, and you didn't say New Orleans the way they.
+You sound like you're from New Jersey, and you didn't say New Orleans the way they did.
 
 [03:08:12] Caller 8 (Al):  
 No, sir. I'm going to raise New Orleans. We talk real fast down here.

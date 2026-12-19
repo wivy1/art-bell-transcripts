@@ -800,7 +800,7 @@ All right.
 And we went in February on that under those circumstances. What I did not know was that Schor's permit had been canceled.
 
 [01:20:15] Art Bell:  
-Still, at that point, didn't know.
+You still at that point didn't know that?
 
 [01:20:16] Boris Said:  
 I didn't know that. That was before we went down in the well. This occurred a week before we went over when we made our famous descent into the well and discovered the sarcophagus.

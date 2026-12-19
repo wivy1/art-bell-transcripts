@@ -1118,7 +1118,7 @@ A delusional attorney from New York, a criminal defense attorney from New York w
 There you are. Well,
 
 [01:08:01] Peter Gersten:  
-Make a great sitcom.
+That would make a great sitcom.
 
 [01:08:02] Art Bell:  
 It would make actually a great trial because they would be required to prove something they're never going to be able to prove.
@@ -1232,7 +1232,7 @@ Whether it was the autopsy, whether it was the interview, I said, give me a brea
 Well, it is. As a matter of fact, you mentioned the alien autopsy. Are you aware that Fox, which originally presented that as fact or fiction, and trying to sell it commercially as fact, now is going to do a show shortly exposing all hoaxes and including their own presentation of the alien autopsy as a hoax?
 
 [01:14:57] Peter Gersten:  
-So much for integrity. I guess it's almost like impeaching your own witness on trial. With the witness on stand, you cross-examine him and prove that he lied.
+So much for integrity. I guess it's almost like impeaching your own witness on trial. Put the witness on the stand. You cross-examine him and prove that he lied.
 
 [01:15:07] Art Bell:  
 Yeah, yeah, yeah.
