@@ -1184,16 +1184,16 @@ Had. He promised me that that would be a temporary situation. He promised me to 
 But still, he didn't give you the downside risk. He didn't tell you anything at all about.
 
 [01:00:36] Pamela Reynolds:  
-Yes, he did. You know, when we go into the hospital for a tonsillectomy, one of the things that is only released for him is death.
+Yes, he did. You know, when we go into the hospital for a tonsillectomy, one of the things that is on your release form is death.
 
 [01:00:44] Art Bell:  
 Is the possibility of death.
 
 [01:00:45] Pamela Reynolds:  
-Certainly. All right.
+Certainly.
 
 [01:00:46] Art Bell:  
-Yeah, I want to follow up on this. Hold on. We're at the bottom of the hour already. My guest is a remarkable woman, Pamela Reynolds, and she didn't get near death. She died. I'm Art Bell. We've got quite a story to hear.
+All right, yeah, I want to follow up on this. Hold on. We're at the bottom of the hour already. My guest is a remarkable woman, Pamela Reynolds, and she didn't get near death. She died. I'm Art Bell. We've got quite a story to hear.
 
 [01:02:58] Art Bell:  
 And we've got Pam Reynolds who died. There's no other way to put this. If your brain waves have stopped, the measurement most neurologists use for death, you're gone. Heart stopped, blood out of your body. That's it. You're dead. For a period of time, body temperature lowered down to, as Rush would say, way down below room temperature. What a procedure! And we've got her right here tonight. More coming up. Once again, from Atlanta, Georgia. Here is Pam Reynolds, Pam. Welcome back.
@@ -1289,7 +1289,7 @@ Mm-hmm.
 Well, then this is the big question. Then what?
 
 [01:06:32] Pamela Reynolds:  
-Well, my first recollection this very odd. I heard a pitch, and I pitched it natural D as a musician with perfect pitch. It was natural D, and the sound of it sort of reminded me of being in a dentist's office of a drill,
+Well, my first recollection, this is very odd. I heard a pitch, and I pitched it at natural D as a musician with perfect pitch. It was natural D, and the sound of it sort of reminded me of being in a dentist's office of a drill,
 
 [01:06:47] Art Bell:  
 Oh,
@@ -2303,10 +2303,10 @@ Precisely.
 There is so much about our brains that we don't even begin to understand.
 
 [01:52:19] Pamela Reynolds:  
-Exactly. And the research center over at Barrow Institute. I mean, these people are into all of that, and they're cutting edge. They are right on the cutting edge of everything that's going
+Exactly. And the research center over at Barrow Institute. I mean, these people are into all of that, and they're cutting edge. They are right on the cutting edge of everything that's going on.
 
 [01:52:30] Art Bell:  
-The big barrier, Pam. The big barrier, and what I cannot understand, rationalize in any scientific way known to mankind, or in my own mind, is that look. Once, I mean, your heart can stop; a little oxygen still to the brain, fine. But when they take out all your blood, your heart stops, and then your brain wave totally goes flat line.
+But the big barrier, Pam. The big barrier, and what I cannot understand, rationalize in any scientific way known to mankind, or in my own mind, is that look. Once, I mean, your heart can stop; a little oxygen still to the brain, fine. But when they take out all your blood, your heart stops, and then your brain wave totally goes flat line.
 
 [01:52:53] Pamela Reynolds:  
 Right.
@@ -3398,10 +3398,10 @@ That's pretty comforting. This whole thing, this entire program, has been really
 Yes, sir. We would love to do that.
 
 [02:45:43] Art Bell:  
-All right. Well, it's been most incredible interview of its type that I've ever done, Pam. And
+All right. Well, it's been the most incredible interview of its type that I've ever done, Pam.
 
 [02:45:49] Pamela Reynolds:  
-It's been nothing but a pleasure for us as well, Art. Thanks so much for having us.
+And it's been nothing but a pleasure for us as well, Art. Thanks so much for having us.
 
 [02:45:53] Art Bell:  
 Thank you, and good night.
