@@ -53,7 +53,7 @@ That's it.
 Good for an Android, I'd say. All right. Well, anyway, welcome.
 
 [00:21:17] Caller 1 (Mike):  
-Oh, anyways, I was going to mention I was trying to be a time traveler and I was having trouble getting it to with the PayPal to link up my card. I don't know what I'm doing wrong, but I heard another caller say the same thing, so I'm not sure if it's something.
+Oh, anyways, I was going to mention I was trying to be a time traveler and I was having trouble getting it with the PayPal to link up my card. I don't know what I'm doing wrong, but I heard another caller say the same thing, so I'm not sure if it's something.
 
 [00:21:35] Art Bell:  
 All right. So some people have trouble with PayPal. I don't know what it is, but usually it can be fixed by using a different email address. Okay. Also, I would try that, and if that doesn't work, I don't know what to tell you. There are instructions. If you go to `ArtBell.com`, there are instructions of what to do if you have a problem. You know, it's like one in a thousand. It does happen. I'm sorry. Okay. Being a time traveler is awesome.
@@ -2714,7 +2714,7 @@ Dig it up, scan it, send it to me.
 Oh, I will.
 
 [02:18:53] Art Bell:  
-You know we deal in that sort thing.
+You know we deal in that sort of thing.
 
 [02:18:57] Caller 34 (Adriana):  
 Yeah, I'll have to find it. But the thing about the skeleton face is that his teeth weren't like normal human teeth. I mean, they were. They look like it. They were just much larger, like much, much larger. When I was fifteen, again,
@@ -2753,7 +2753,7 @@ Twenty-two.
 Twenty-two. Just the right age. Well, yeah, I know. I mean, usually if it's a movie and it's a good-looking young twenty-two-year-old girl. She's about to be torn to shreds, pieces.
 
 [02:21:08] Caller 34 (Adriana):  
-Oh, well, actually, join that paranormal group.
+Oh, well, I actually joined that paranormal group.
 
 [02:21:15] Art Bell:  
 A jello on the floor.
@@ -2798,7 +2798,7 @@ I see. Well, we in the movies, that's what they always hope. But then, at the en
 Well, thanks. I feel good now.
 
 [02:22:44] Art Bell:  
-I did what I could to help and sleep well.
+I did what I could to help. And sleep well.
 
 [02:22:50] Caller 34 (Adriana):  
 Thanks, Art.
