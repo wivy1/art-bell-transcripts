@@ -262,7 +262,10 @@ I see. So let's see, another thirty or forty years, easily as yours, maybe even 
 Well, no, actually, I have kidney disease now. About 19% kidney function. So,
 
 [00:17:19] Art Bell:  
-Okay, another ten, maybe twenty years, and then, well, okay. Listen, I wish there was a way you could, you know, when you meet your, what would be the right word? I, you know, normally you would say maker, but I guess your business partner. That'd be more like it. All right. Well, thanks for the call. I appreciate it. Very honest and very straightforward. There you have it. He cut his deal. I told you there'd be people. I told you. So the deal line. If you made a deal with the devil, it's area code 575-208-7787. Let's go here on the phone and say hello there. Hello?
+Okay, another ten, maybe twenty years, and then, well, okay. Listen, I wish there was a way you could, you know, when you meet your, what would be the right word? I, you know, normally you would say maker, but I guess your business partner. That'd be more like it. All right. Well, thanks for the call. I appreciate it. Very honest and very straightforward. There you have it. He cut his deal. I told you there'd be people. I told you. So the deal line. If you made a deal with the devil, it's area code 575-208-7787.
+
+[00:18:03] Art Bell:  
+Let's go here on the phone and say hello there. Hello?
 
 [00:18:08] Caller 4 (Mike):  
 Hey, Art.
@@ -610,7 +613,10 @@ All right, brother.
 Appreciate your time, and that you're back on the radio. We appreciate it.
 
 [00:32:34] Art Bell:  
-Thank you so much. And well, whoever it was couldn't hold. We had yet another. I made a deal with the devil caller, and these are serious. You know, really serious. As I mentioned at the beginning of the program, it doesn't mean that you have to meet with a horned one. It doesn't mean that you have to actually sign a paper. It doesn't work that way at all. In fact, it's much more of a subtle thing, as you've been hearing from these callers. In your own mind, you can do it. You can say, "Look, I'm, I want this. I want all these women. I want all this money." Whatever it is, you're going to make the deal for, and you can seal that deal in your own mind. And trust me when I say it is irrevocable. So, if you've made a deal for women, you might as well, you know, go all out, as it were. I don't know about that last caller. Too many TV shows. Hello there. You're on the air.
+Thank you so much. And well, whoever it was couldn't hold. We had yet another. I made a deal with the devil caller, and these are serious. You know, really serious. As I mentioned at the beginning of the program, it doesn't mean that you have to meet with a horned one. It doesn't mean that you have to actually sign a paper. It doesn't work that way at all. In fact, it's much more of a subtle thing, as you've been hearing from these callers. In your own mind, you can do it. You can say, "Look, I'm, I want this. I want all these women. I want all this money." Whatever it is, you're going to make the deal for, and you can seal that deal in your own mind. And trust me when I say it is irrevocable. So, if you've made a deal for women, you might as well, you know, go all out, as it were. I don't know about that last caller. Too many TV shows.
+
+[00:33:36] Art Bell:  
+Hello there. You're on the air.
 
 [00:33:39] Caller 7 (Tom):  
 Hey, hi. This is Tom from Florida, and it's many Roswells, and it's a great honor to speak with you.
@@ -712,7 +718,10 @@ Thank you.
 And a couple of days ago, you had.
 
 [00:38:27] Art Bell:  
-Wait a minute! Wait a minute! Wait a minute! Have you? Hold on! Hold on! Hold on! Hold on! Hold on! Hold on! I'm not going to let you go on. You're going to listen to me. Have you made? Have you made a deal with the devil? No. I'm leaving the line. If they won't pause to talk, he was trying to get a story in, but it obviously wasn't the deal that I'm looking for. On Skype, I've got Matt. Hello, Matt.
+Wait a minute! Wait a minute! Wait a minute! Have you? Hold on! Hold on! Hold on! Hold on! Hold on! Hold on! I'm not going to let you go on. You're going to listen to me. Have you made? Have you made a deal with the devil? No. I'm leaving the line. If they won't pause to talk, he was trying to get a story in, but it obviously wasn't the deal that I'm looking for.
+
+[00:38:52] Art Bell:  
+On Skype, I've got Matt. Hello, Matt.
 
 [00:38:55] Caller 9 (Matt):  
 Oh, Art, uber Roswells from New Orleans.
@@ -754,7 +763,10 @@ Yes? I have plans. Yes, but you know, I can't tell you when. But yes, he's comin
 Well, sure. Great to have you back on Art, and thanks for taking my call.
 
 [00:40:35] Art Bell:  
-Right, thank you for making it. And again, if you have made a deal with the devil, then and while I appreciate your well wishes and everything, this is only if you made a deal with the devil. Otherwise, do not call this number. I mean, who knows? Think of it this way: the devil might be out there right now, and if he is, and he knows you call that is trying to call that line, he might assume you're a candidate for a deal, trying to put you off a little bit. So, if you made a deal with the devil, it's area code 575-208-7787 special number 575-208-7787, but only if you made a deal with the devil. That's all. All right, let's go to I don't know. Let's go up here and say hi. You're on the air.
+Right, thank you for making it. And again, if you have made a deal with the devil, then and while I appreciate your well wishes and everything, this is only if you made a deal with the devil. Otherwise, do not call this number. I mean, who knows? Think of it this way: the devil might be out there right now, and if he is, and he knows you call that is trying to call that line, he might assume you're a candidate for a deal, trying to put you off a little bit. So, if you made a deal with the devil, it's area code 575-208-7787 special number 575-208-7787, but only if you made a deal with the devil. That's all.
+
+[00:41:27] Art Bell:  
+All right, let's go to I don't know. Let's go up here and say hi. You're on the air.
 
 [00:41:34] Caller 10:  
 Hey Art, good to talk to you, buddy.
@@ -823,7 +835,7 @@ You know, disregarding the factor of two pi. So the tones that you played for hi
 Right,
 
 [00:43:47] Caller 10:  
-Is a high-pitched tone. Now he also, you also played a NASA measured tone of our sun.
+It was a high-pitched tone. Now he also, you also played a NASA measured tone of our sun.
 
 [00:43:53] Art Bell:  
 Yes,
@@ -1183,7 +1195,10 @@ Oh no, irrevocable. No, no, no, no, no, no, no, no, no. You can't, you can't. At
 Well, I'm not going to do it.
 
 [00:55:47] Art Bell:  
-Oh, you don't think so, huh? All right, fine. Well, thank you for the call, and good luck. Why would somebody call me with a name like Joe Stalin? Joe, hello. You're on the air on Skype. Is your name really Joe Stalin?
+Oh, you don't think so, huh? All right, fine. Well, thank you for the call, and good luck.
+
+[00:55:57] Art Bell:  
+Why would somebody call me with a name like Joe Stalin? Joe, hello. You're on the air on Skype. Is your name really Joe Stalin?
 
 [00:56:10] Caller 15 (Jared):  
 Is this me?
@@ -1210,7 +1225,7 @@ This is such a pleasure to speak to you. It sounds like, oh my goodness, I've be
 I'll tell you. Let me tell you how good the audio is. I can hear a dog barking way in the distance.
 
 [00:56:38] Caller 15 (Jared):  
-Yeah, and I keep telling that dog to be quiet. It keeps me up at night.
+Yeah, and I... I keep telling that dog to be quiet. It keeps me up at night.
 
 [00:56:46] Art Bell:  
 No, it really doesn't. You can make a deal.
@@ -1967,7 +1982,7 @@ Hi, Matthew.
 Yeah. Well, you know, I've been trying to call your, you know, devil line, but that seems to be completely filled up.
 
 [01:21:49] Art Bell:  
-Well, now, now, now, wait a minute, Matthew. Where are you?
+Well, no, no, no. Wait a minute, Matthew. Where are you?
 
 [01:21:53] Caller 22 (Matthew):  
 Where am I?
@@ -1979,7 +1994,10 @@ Yes,
 I am from a small little town, Kingsbury, California.
 
 [01:22:00] Art Bell:  
-Oh, Matthew, Matthew, you're on my international line, so I'm going to have to ask you to call. I'm sorry, Matthew. Really, I am. I have to enforce that. If I don't enforce it, everybody breaks that rule. So you're going to have to use the 51 line, 55 MITD 55. Is you know, it's for people outside the country, right? In the rest of the world, and it's not easy for them to get through, especially through the rush of people calling from North America, so that's why we set it up. And I, if I don't enforce it, then they won't be able to get through. It's just that simple. But I appreciate the sentiment. I do. Mike, hello there. You're on the air. Wait a minute, Matthew. Mike?
+Oh, Matthew, Matthew, you're on my international line, so I'm going to have to ask you to call. I'm sorry, Matthew. Really, I am. I have to enforce that. If I don't enforce it, everybody breaks that rule. So you're going to have to use the 51 line, 55 MITD 55. Is you know, it's for people outside the country, right? In the rest of the world, and it's not easy for them to get through, especially through the rush of people calling from North America, so that's why we set it up. And I, if I don't enforce it, then they won't be able to get through. It's just that simple. But I appreciate the sentiment. I do.
+
+[01:22:43] Art Bell:  
+Mike, hello there. You're on the air. Wait a minute, Matthew. Mike?
 
 [01:22:48] Caller 23 (Mike):  
 Yes, sir. How am I sounding?
@@ -2159,7 +2177,10 @@ No. I mean, I'd like to. Don't believe me. I'd like to, but this is for people w
 Okay, I'll call on the other line.
 
 [01:30:31] Art Bell:  
-I thought perhaps so. Okay, well, all right. Now I've done something. Maybe I'm going to have to have some of you help me out. I think I may have put myself up on Periscope. So I may or may not be on Periscope now. Here's a deal. You've got to be attached to my Twitter account, and I am ArtBell51. Let me repeat that on Twitter. I am ArtBell51. And if you are attached, then when I go up on Periscope, as I might be right now, hello, hello, hello. I didn't even have a chance during the break to get it pointed correctly, so I don't know if anybody can see me. Somebody on Periscope or on who's on Periscope right now, please go to the wormhole and let me know if I am on or not. If not, I'll try and fix it in the next break. And if I am on, then welcome to watching the back of my head. It must be absolutely fascinating. Let's go to our "I made a deal with the devil" line, hello. Are you there?
+I thought perhaps so. Okay, well, all right. Now I've done something. Maybe I'm going to have to have some of you help me out. I think I may have put myself up on Periscope. So I may or may not be on Periscope now. Here's a deal. You've got to be attached to my Twitter account, and I am ArtBell51. Let me repeat that on Twitter. I am ArtBell51. And if you are attached, then when I go up on Periscope, as I might be right now, hello, hello, hello. I didn't even have a chance during the break to get it pointed correctly, so I don't know if anybody can see me. Somebody on Periscope or on who's on Periscope right now, please go to the wormhole and let me know if I am on or not. If not, I'll try and fix it in the next break. And if I am on, then welcome to watching the back of my head. It must be absolutely fascinating.
+
+[01:31:27] Art Bell:  
+Let's go to our "I made a deal with the devil" line, hello. Are you there?
 
 [01:31:36] Caller 26:  
 Hello.
@@ -2339,7 +2360,7 @@ Thank you.
 You're a visionary.
 
 [01:37:04] Art Bell:  
-No, no, I'm not a visionary. I'm not a.
+No, no, I'm not a visionary. I'm not a visionary.
 
 [01:37:06] Caller 27 (Phil):  
 Yeah, you are, my friend. It's so interesting that people mention Union Plaza and also Parasite Radio because I listened to you from the '90s and I remember seeing.
