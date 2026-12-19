@@ -1459,10 +1459,10 @@ And I had three things.
 All right. Turn turn your radio off. That's number one.
 
 [01:39:18] Caller 26:  
-Okay.
+Okay. Turn it down. Is that okay?
 
 [01:39:19] Art Bell:  
-Turn it down. Is that okay? No, all the way off, please. Okay, that's good.
+No, all the way off, please. Okay, that's good.
 
 [01:39:23] Caller 26:  
 First of all, this Chupacabra thing. I was just curious to know. I was after after we after I get off the line here, I was wondering if you can go in depth more because I don't know anything about it. It's pawning my interest and it's pretty interesting. The second thing, the Freemen thing, maturity level. To know that there's people actually actually out there thinking this way is beyond me. And the gun control thing.
@@ -1843,10 +1843,10 @@ No reports of cats yet.
 Well, I was wondering because I have seventeen.
 
 [01:59:56] Art Bell:  
-You have seventeen cats? Yes,
+You have seventeen cats?
 
 [01:59:58] Caller 33 (Jay):  
-Unfortunately.
+Yes, unfortunately.
 
 [01:59:59] Art Bell:  
 Have you lost your mind? I have three cats, and and these guys eat and eliminate at a rate that I I simply couldn't in my mind project to seventeen. I mean, how do you handle that?

@@ -180,10 +180,10 @@ Huh?
 What is your friend name?
 
 [00:31:56] Caller 2 (Kumi):  
-Name? Name. Ah,
+Name? Name. Ah, his name?
 
 [00:31:59] Art Bell:  
-His name? Yes.
+Yes.
 
 [00:32:00] Caller 2 (Kumi):  
 Ah, he’s - he’s name is Dave.
