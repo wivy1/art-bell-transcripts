@@ -50,7 +50,7 @@ Do you do you remember offhand who saw it first?
 Well, you know, it's hard to determine because we were all looking in the same direction and and thing, and I, you know, everybody was kind of like talking and really, you know, a lot of animated conversation right after work, and one by one, everybody kind of fell silent before anybody really said anything.
 
 [00:02:56] Mike Rogers:  
-I think Allen Dalis was the first one that mentioned something and brought our attention to it. Several of the guys were seeing it. He was the first one that spoke, I believe.
+I think Allen Dalis was the first one that mentioned something and brought our attention to it. I know several of the guys were seeing it. He was the first one that spoke, I believe.
 
 [00:03:04] Art Bell:  
 Typically, what the blank is that?
@@ -134,7 +134,7 @@ Well, it was a really strange kind of a sound. You know, the closer I got to it,
 You you were close enough to it that you should have been able to see. I really shouldn't say that. Oh, was it just a light glow, or could you perceive substance of a craft?
 
 [00:06:16] Travis Walton:  
-I could. You know, I it was not so. It was not like this blinding light that you couldn't look into. I could see the the surface of the object. I could see that it was giving off light. But you know how you can look at a light bulb and you can still see the surface of it. It wasn't even that bright as far as looking directly into it. It didn't it didn't hurt my eyes to look at it, and I could see the the surface of it was was very shiny and very very smooth, and you know there was there was no mistaking this for some glowing ball of gas. This was not what I was looking at, and you know, all of us saw the same thing, and we, you know, we described the the same object. But when it when it moved like that, I I was really scared, and you know, I jumped for cover. Right, right when that happened, I got down behind a log that was sticking up there, and those guys were still yelling at me to get away from there. And you know, tension was really building. I was I was pretty scared, and I I made up my mind to make a run for it. And when I when I raised up, I just felt this this shock go through my body, just kind of a like a tingling sort of a feeling.
+I could. You know, I it was not so. It was not like this blinding light that you couldn't look into. I could see the the surface of the object. I could see that it was giving off light. But you know how you can look at a light bulb and you can still see the surface of it. It wasn't even that bright as far as looking directly into it. It didn't it didn't hurt my eyes to look at it, and I could see the the surface of it was was very shiny and very very smooth, and you know there was there was no mistaking this for some glowing ball of gas. This was not what I was looking at, and you know, all of us saw the same thing, and we, you know, we described the the same object. But when it when it moved like that, I I was really scared, and you know, I jumped for cover. Right, right when that happened, I got down behind a log that was sticking up there, and those guys were still yelling at me to get away from there. And you know, tension was really building. I was I was pretty scared, and I I made up my mind to make a run for it. And when I when I raised up, I just felt this this shock go through my body. It was just kind of a like a tingling sort of a feeling.
 
 [00:07:24] Art Bell:  
 Well, everybody's had electrical shocks, or yeah, it was kind of like that, was it?
@@ -1220,7 +1220,7 @@ Yeah, all of the above. I have no memory of being fed or given fluid, but I was 
 Wow. All right, Art. The last time Travis was on your show, you questioned him about any visits or encounters he might have had with government officials or some other authorities after the abduction. He seemed reluctant to answer, saying something like it was quote nothing that he'd want to discuss at that time. Any changes on that front?
 
 [01:24:38] Travis Walton:  
-Well, as a matter of fact, I have decided to come out with some of that, and I give as many details as I'm free to in the book, and some surprising discoveries there.
+Well, as a matter of fact, I have decided to come out with some of that, and I give as many details as I'm free to in the book, and come with some surprising discoveries there.
 
 [01:24:50] Art Bell:  
 So you were talked to?

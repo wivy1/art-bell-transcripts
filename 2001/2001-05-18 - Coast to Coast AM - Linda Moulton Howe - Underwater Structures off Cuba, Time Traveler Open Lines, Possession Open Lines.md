@@ -353,7 +353,10 @@ I hear you. Thank you.
 Thank you.
 
 [00:55:16] Art Bell:  
-Yeah, take care. Yeah, she's right. But can you imagine? It's awful enough when Christmas begins. I go, oh. I manage to get in the spirit of it maybe a few days before the real thing arrives, but the commercial commercialism-not that I'm exempt from that, since I'm sure I feed it to you-I'm a perpetrator of it, and maybe that actually maybe that accounts for why it affects me so heavily. But I know it affects all of you too, and you go, "Ah, she's here, it comes." But it's like one of those things you have to do in life. Imagine if it narrowed down to where that's all there was-nothing but Christmases and lead-ups to it. First-time caller, the retailers would like that, I guess. First-time caller line. Actually, my unusual phenomenal line. You're on the air.
+Yeah, take care. Yeah, she's right. But can you imagine? It's awful enough when Christmas begins. I go, oh. I manage to get in the spirit of it maybe a few days before the real thing arrives, but the commercial commercialism-not that I'm exempt from that, since I'm sure I feed it to you-I'm a perpetrator of it, and maybe that actually maybe that accounts for why it affects me so heavily. But I know it affects all of you too, and you go, "Ah, she's here, it comes." But it's like one of those things you have to do in life. Imagine if it narrowed down to where that's all there was-nothing but Christmases and lead-ups to it.
+
+[00:55:58] Art Bell:  
+First-time caller line. The retailers would like that, I guess. First-time caller line, actually my unusual phenomena line. You're on the air.
 
 [00:56:05] Caller 3 (Chuck):  
 How you doing, Art?

@@ -1525,7 +1525,7 @@ Scared of being involved in it?
 Scared? Yeah, from a career point of view.
 
 [01:31:50] Bob Shell:  
-Yeah, I was, and I still have some reservations, but I'm too far into it now to pull out. And it's something that's personally very interesting. I'm excited by the possibilities, and especially excited by the possibilities if it does turn out to be the real thing.
+Yeah, I was, and I still have some reservations, but I'm too far into it now to pull out. And it's something that's personally very interesting to me. I'm excited by the possibilities, and especially excited by the possibilities if it does turn out to be the real thing.
 
 [01:32:08] Art Bell:  
 It is. It is a frightening thing to, from a career point of view, for anybody to pursue.
@@ -2238,7 +2238,7 @@ Yeah, and so I'm going to go down and get the briefing, and they will talk to me
 Roy, I've got to go, but I want to thank you, and we will pray for you.
 
 [02:16:45] Caller 17 (Roy):  
-Thank you so much. I did work all the time.
+Thank you so much. I did. It works all the time.
 
 [02:16:47] Art Bell:  
 Take care.
