@@ -536,8 +536,11 @@ Okay, and that website is?
 [02:16:28] Art Bell:  
 All right, very good. To the wild card line. Good morning. You're on the air with Doctor Anderson.
 
+[02:16:33] David Lewis Anderson:  
+Yes.
+
 [02:16:34] Caller 5 (Bill):  
-Yes. Hi, Doctor Anderson. Hi. This is Bill in West Hartford, Connecticut. Doctor, I know physics. I'm an amateur astronomer, and you mentioned that people relating time travel and time to people as information, or what I would say as intelligent energy. And as we know from physics, energy cannot be created or destroyed. Question number one. I have two questions together. Question number one. Does that mean that once the body dies, our mind-I would call it the mind instead of the soul-because I am an atheist myself-the mind continues on. But also, since it cannot be created, we don't need a god of any kind to create us. We existed always in the past and will exist always in the future. That's my theory. Question number two: If we went back to the time of Christ, would we see that Jesus Christ never really existed? Because there's only data, so-called data about Christ, is in biblical references where people automatically believed in him, and it was written hundreds of years, 200 years after he supposedly was born. So there really was no Jesus Christ to begin with. There was no crucifixion.
+Hi, Doctor Anderson. Hi. This is Bill in West Hartford, Connecticut. Doctor, I know physics. I'm an amateur astronomer, and you mentioned that people relating time travel and time to people as information, information, or what I would say as intelligent energy. And as we know from physics, energy cannot be created or destroyed. Question number one. I have two questions together. Question number one. Does that mean that once the body dies, our mind-I would call it the mind instead of the soul-because I am an atheist myself-the mind continues on. But also, since it cannot be created, we don't need a god of any kind to create us. We existed always in the past and will exist always in the future. That's my theory. Question number two: If we went back to the time of Christ, would we see that Jesus Christ never really existed? Because there's only data, so-called data about Christ, is in biblical references where people automatically believed in him, and it was written hundreds of years, 200 years after he supposedly was born. So there really was no Jesus Christ to begin with. There was no crucifixion.
 
 [02:17:39] Art Bell:  
 Only your dying may tell. I don't know, doctor.
