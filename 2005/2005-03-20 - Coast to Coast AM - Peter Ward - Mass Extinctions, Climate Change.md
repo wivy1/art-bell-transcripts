@@ -2260,11 +2260,8 @@ They do, but volcanoes again-the heat flow from the Earth is pretty constant ove
 [02:30:23] Art Bell:  
 All right, hold it right there. Peter Ward is my guest. Fascinating stuff. I'm sure you have questions, judging from the way the phones are ringing. You obviously do. From the High Desert, in the nighttime where we do all our business, this is Coast to Coast AM. I'm Art Bell.
 
-[02:31:04] Unknown Speaker 4:  
-Well,
-
 [02:32:49] Art Bell:  
-That was by request, and as much as I could get in there, I've been begged to do that. I always play little pieces. There, you've got it.
+Well, that was by request, and as much as I could get in there, I've been begged to do that. I always play little pieces. There, you've got it.
 
 [02:34:37] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -2476,7 +2473,7 @@ Oh yes, and the reason we're not being hit is because of Jupiter. And one of the
 [02:48:02] Art Bell:  
 People may remember the how many objects hit Jupiter just not very long ago. It was what, 13 or something?
 
-[02:48:12] Unknown Speaker 5:  
+[02:48:12] Unknown Speaker 4:  
 Yeah,
 
 [02:48:12] Art Bell:  
