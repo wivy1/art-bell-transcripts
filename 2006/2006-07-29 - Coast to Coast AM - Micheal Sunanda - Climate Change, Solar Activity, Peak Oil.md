@@ -1062,7 +1062,13 @@ It's a Catholic apparition site. The Virgin Mary appeared there from 1961 to 196
 I see. Okay, so you know this is going to occur. We certainly will watch for it and see if it does occur. I've read a great deal about these miracles, and of course Fatima as well. And believe me, I don't dismiss them at all. In fact, actually, I can't go so far as to say I have faith that they are real. I'll say I hope they are real. East of the Rockies, you're on the air. Hello.
 
 [02:14:35] Caller 20 (Michael):  
-Good afternoon, Art. Hi. You're coming in pristine, as if you're still in the high desert from the Kingdom of Nye.
+Good afternoon, Art.
+
+[02:14:36] Art Bell:  
+Hi.
+
+[02:14:37] Caller 20 (Michael):  
+You're coming in pristine, as if you're still in the high desert from the Kingdom of Nye.
 
 [02:14:43] Art Bell:  
 It's a pleasure. Isn't technology absolutely amazing?

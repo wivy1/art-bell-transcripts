@@ -63,7 +63,7 @@ Well, all right, anything goes. Open lines are just about to happen. Y'all polit
 Anyway, enough, enough, enough. Whatever you want to talk about, pick on any of these things, and I'm glad to engage you. It's open lines, and one more time, the numbers have changed. The national number and all those-they're the same. So, but the Skype stuff has changed. North America, MITD51, MITD51. You really sound good on Skype too. In the rest of the other world, it's MITD55. That's MITD55 worldwide. And if you're not supposed to be on that line, I will eject you, like a protester at a Trump rally. So, let's go to the phone. Start here and say, "Good luck to us. You're on the air."
 
 [00:24:42] Caller 1:  
-Hey Art. Hey. Great Friday night. Great you so much. Thank you. I'd like to say really quickly that if Donald Trump is elected, I hope that he can do good. And that's all I can say. As far as no fear, here's what I do. If I had no fear, I would use nano carbon fibers, modern materials like lightweight plastic, and a PVC cylinder full of helium to turn myself into a drone. To actually, before this planet is gone, people can turn on their TVs and see humans flap their wings and fly.
+Hey Art. Hey. Great Friday night. Great Friday night. Thank you so much. Thank you. I'd like to say really quickly that if Donald Trump is elected, I hope that he can do good. And that's all I can say. As far as no fear, here's what I do. If I had no fear, I would use nano carbon fibers, modern materials like lightweight plastic, and a PVC cylinder full of helium to turn myself into a drone. To actually, before this planet is gone, people can turn on their TVs and see humans flap their wings and fly.
 
 [00:25:14] Art Bell:  
 What are you? Okay. What are you calling me on, sir?

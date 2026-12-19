@@ -366,7 +366,13 @@ No, no, no.
 All right. So you go along with the traditional explanation of kabang?
 
 [00:49:59] Neal Adams:  
-Oh no, no, no. I think that's probably wrong. I go along with a much more realistic, excuse me, and logical point way of explaining it, and I'll be glad to explain it for you.
+Oh, no.
+
+[00:50:00] Art Bell:  
+No, no.
+
+[00:50:01] Neal Adams:  
+I think that's probably wrong. I go along with a much more realistic, excuse me, and logical point way of explaining it, and I'll be glad to explain it for you.
 
 [00:50:15] Art Bell:  
 Please do.

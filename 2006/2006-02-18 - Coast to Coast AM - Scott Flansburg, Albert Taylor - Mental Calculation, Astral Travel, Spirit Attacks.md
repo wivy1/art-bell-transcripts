@@ -1123,7 +1123,13 @@ How common is it? I mean, I saw a story earlier on CNN today where they said the
 Yeah, I saw that too.
 
 [01:16:49] Art Bell:  
-Oh, did you? Yeah. I mean, so look, it's apparently everywhere,
+Oh, did you?
+
+[01:16:50] Albert Taylor:  
+Yeah.
+
+[01:16:50] Art Bell:  
+I mean, so look, it's apparently everywhere,
 
 [01:16:54] Albert Taylor:  
 Really. It is. It is a part of human existence, not just the physical existence. But the thing is, is that it's there's a lot more to why there is a sexual drive in sex on the astral plane than just procreation. Because as far as I know, I haven't seen any astral babies flying around or anything like that.

@@ -1135,7 +1135,13 @@ I, you know, I've got five. In fact, they're ramming their little heads against 
 Isn't there some way you can you can kind of cat-proof things in the control room to where you can interact with them.
 
 [01:35:18] Art Bell:  
-I don't mean to laugh, but if you've ever seen the wires that trans, that they're going back and forth. Even if something goes wrong, even I have a very difficult time tracing it out, and it's not documented. It's been built up over many years with changes here and changes there. So the answer to your question is no, no, no way, Jose.
+I don't mean to laugh, but if you've ever seen the wires that trans, that they're going back and forth. Even if something goes wrong, even I have a very difficult time tracing it out, and it's not documented. It's been built up over many years with changes here and changes there. So the answer to your question is...
+
+[01:35:41] Caller 6 (Lewis):  
+No.
+
+[01:35:41] Art Bell:  
+No, no way, Jose.
 
 [01:35:43] Caller 6 (Lewis):  
 Okay.

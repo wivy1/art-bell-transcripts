@@ -1389,7 +1389,13 @@ Again, they're all in the public domain.
 No kidding.
 
 [01:26:39] Nick Pope:  
-They're fairly widely available, and the genuine tape recording. I think sometimes you know I've seen documentaries on this case, and in America, this case is sometimes known as the Bentwaters case. Yes, that's the name of one of the two military establishments. This tape recording is played, but I think sometimes people don't stress enough. This is not a reconstruction. This this is actually the real thing that was recorded on that night way back in 1980. And he talks about the craft coming their way.
+They're fairly widely available, and the genuine tape recording. I think sometimes you know I've seen documentaries on this case, and in America, this case is sometimes known as the Bentwaters case.
+
+[01:26:54] Art Bell:  
+Yes.
+
+[01:26:54] Nick Pope:  
+That's the name of one of the two military establishments. This tape recording is played, but I think sometimes people don't stress enough. This is not a reconstruction. This this is actually the real thing that was recorded on that night way back in 1980. And he talks about the craft coming their way.
 
 [01:27:15] Art Bell:  
 How long is the recording?

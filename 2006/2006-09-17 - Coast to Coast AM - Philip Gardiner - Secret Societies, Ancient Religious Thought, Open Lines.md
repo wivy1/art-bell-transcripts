@@ -940,7 +940,13 @@ All right. Good night, Philip.
 Bye-bye.
 
 [01:39:18] Art Bell:  
-Very best to you as well. All right. We're going to take the time with the balance of the program this night, I think, and go to open lines. How about that, folks? So that means anything you want to talk about at all, anything that pops into your mind that you think the rest of the world - and it literally is the rest of the world - listening would be interested in. We're open for it. Open lines are always fun. I absolutely enjoy them because you never know what you're going to get. From Manila in the Philippines, 7,107 islands strong. I'm Art Bell, and this is Coast to Coast AM. Hey, everybody! It's open lines. Anything goes. Anything you want to talk about is fair game. That's been the basis of this program actually since it really began. We used to do almost all open lines. I don't know how many of you are listeners and can remember that long ago, but it was actually built on open lines, and guests at that time were a rarity. So that's exactly what we're going to do right now. So if you have something that you think the rest of the world - and it virtually is just about that - the rest of the world would be interested in, here we are. All right, open lines it is. Let's rock. Wildcard line. You are on the air. Hello.
+Very best to you as well.
+
+[01:39:19] Philip Gardiner:  
+All right.
+
+[01:39:19] Art Bell:  
+We're going to take the time with the balance of the program this night, I think, and go to open lines. How about that, folks? So that means anything you want to talk about at all, anything that pops into your mind that you think the rest of the world - and it literally is the rest of the world - listening would be interested in. We're open for it. Open lines are always fun. I absolutely enjoy them because you never know what you're going to get. From Manila in the Philippines, 7,107 islands strong. I'm Art Bell, and this is Coast to Coast AM. Hey, everybody! It's open lines. Anything goes. Anything you want to talk about is fair game. That's been the basis of this program actually since it really began. We used to do almost all open lines. I don't know how many of you are listeners and can remember that long ago, but it was actually built on open lines, and guests at that time were a rarity. So that's exactly what we're going to do right now. So if you have something that you think the rest of the world - and it virtually is just about that - the rest of the world would be interested in, here we are. All right, open lines it is. Let's rock. Wildcard line. You are on the air. Hello.
 
 [01:40:54] Caller 9 (George):  
 Hi, I'm just George from Fostoria, Ohio.

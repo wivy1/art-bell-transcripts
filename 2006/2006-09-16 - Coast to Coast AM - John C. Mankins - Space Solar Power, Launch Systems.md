@@ -602,7 +602,13 @@ But just forgive me one second. But probably, it's problematic to think about it
 Would you say the International Space Station is a good model?
 
 [01:26:22] John C. Mankins:  
-It's a it's like I said it's a stupendous engineering project. Yes. But it has taken such a long time, and it was so hard to put the international agreements into place, and there's just it's been very very hard because of a lot of the political factors. All the major countries all built their own habitat module, their pressurized module. In a business case, like for example the Boeing 777, you end up with one company making the tail section. You don't end up with five companies making tail sections.
+It's a it's like I said it's a stupendous engineering project.
+
+[01:26:25] Art Bell:  
+Yes.
+
+[01:26:26] John C. Mankins:  
+But it has taken such a long time, and it was so hard to put the international agreements into place, and there's just it's been very very hard because of a lot of the political factors. All the major countries all built their own habitat module, their pressurized module. In a business case, like for example the Boeing 777, you end up with one company making the tail section. You don't end up with five companies making tail sections.
 
 [01:26:54] Art Bell:  
 That's right.
