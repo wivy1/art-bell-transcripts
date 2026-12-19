@@ -259,14 +259,11 @@ By all means.
 [00:30:47] Caller 5:  
 I've got your P.O. box, and I'm going to do it.
 
-[00:30:49] Art Bell:  
-Thank you, Art all right
-
-[00:30:50] Caller 5:  
-Bell.
+[00:30:49] Caller 5:  
+Thank you, Art Bell.
 
 [00:30:50] Art Bell:  
-I'll look forward to it. Take care. Thank you. West of the Rockies, you're on the air. Hi. Hello, hello. Going once, twice, three times. Go on. East of the Rockies, you're on the air. Good morning. Eddie. Do the wild thing. It's 702-727-1295. First of all, we can't take your last name. Oh. Sorry about that. First names only, and tell us where you're calling from. Salt Lake City. Salt Lake City. Okay.
+All right. I'll look forward to it. Take care. Thank you. West of the Rockies, you're on the air. Hi. Hello, hello. Going once, twice, three times. Go on. East of the Rockies, you're on the air. Good morning. Eddie. Do the wild thing. It's 702-727-1295. First of all, we can't take your last name. Oh. Sorry about that. First names only, and tell us where you're calling from. Salt Lake City. Salt Lake City. Okay.
 
 [00:31:19] Caller 6:  
 Yeah. I was wondering, got anything back about your?

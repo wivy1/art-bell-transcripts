@@ -2283,5 +2283,5 @@ Good night, America, and God bless.
 [03:13:05] Art Bell:  
 And indeed, from the high desert, good night,
 
-[03:13:08] Caller 29 (Christie):  
+[03:13:08] Art Bell:  
 America.
