@@ -1512,7 +1512,13 @@ Negative.
 Thank you very much. Can you imagine that, folks? I'm afraid that I can. We have the ability to tamper with the human genome. We may not exactly claim we can yet, but well, we can. And so I think it's being done. And whether something like that man just described exists or not, I do believe in underground areas, in black budget facilities, somewhere or another, we're doing it, and that scares me. West of the Rockies, you're on the air. Hi.
 
 [01:44:00] Caller 18:  
-Hello. Hello. Is this Art?
+Hello.
+
+[01:44:00] Art Bell:  
+Hello.
+
+[01:44:02] Caller 18:  
+Is this Art?
 
 [01:44:03] Art Bell:  
 Yes, it is.
@@ -1866,7 +1872,13 @@ Yes, and there's been this very old question about the Great Pyramid, and why sc
 Well, it may. I, you know, the best theory I've heard for how the Great Pyramid was constructed is that the top areas were built. I've been to the Great Pyramids. I've been to all the pyramids, every single one of them, and there is a possibility that the lower sections were the large blocks, which you know you can see as you go there, and the top sections were actually poured. Think about it. Wildcard line, you're on the air. Hello.
 
 [02:05:09] Caller 28 (Rachel):  
-Hello. Hi. Hi.
+Hello.
+
+[02:05:10] Art Bell:  
+Hi.
+
+[02:05:11] Caller 28 (Rachel):  
+Hi.
 
 [02:05:13] Art Bell:  
 Turn your radio off, please.
