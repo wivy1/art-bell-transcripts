@@ -385,7 +385,13 @@ Pardon me.
 He became religious as a result.
 
 [00:32:12] Caller 6 (Cat Lady):  
-Absolutely, it completely changed his life because he said that wherever he went, he went to this place, and he said the grass was greener than any green he'd ever seen. The sky was bluer than any blue he'd ever seen. In the far distance, he saw something. I think he mentioned like a tree. He walked toward it. He saw a pair of sandals. He looked up, and he was facing Jesus, who told him that he had work for him to do. He came back on the table when they had him all covered up with a white sheet. to to make the story short, the X-rays showed that there was nothing any longer wrong with his heart. He was completely healed, and he convinced the doctor that you know the story that he had been telling was true. So the people in the different little towns around here, Riverbank, Oakdale, and all these little towns, began to have him come to tell what happened to him, and his fame spread all through California. And pretty soon, he was going all around the world. He has since left. He was here for 17 years longer. He did not die of a heart attack or anything. He just he was boarding a plane to come back to home here in Modesto, and they said he was dead before he even hit the ground. Of what? A number of years ago.
+Absolutely, it completely changed his life because he said that wherever he went, he went to this place, and he said the grass was greener than any green he'd ever seen. The sky was bluer than any blue he'd ever seen. In the far distance, he saw something. I think he mentioned like a tree. He walked toward it. He saw a pair of sandals. He looked up, and he was facing Jesus, who told him that he had work for him to do. He came back on the table when they had him all covered up with a white sheet. to to make the story short, the X-rays showed that there was nothing any longer wrong with his heart. He was completely healed, and he convinced the doctor that you know the story that he had been telling was true. So the people in the different little towns around here, Riverbank, Oakdale, and all these little towns, began to have him come to tell what happened to him, and his fame spread all through California. And pretty soon, he was going all around the world. He has since left. He was here for 17 years longer. He did not die of a heart attack or anything. He just he was boarding a plane to come back to home here in Modesto, and they said he was dead before he even hit the ground.
+
+[00:33:31] Art Bell:  
+Of what?
+
+[00:33:32] Caller 6 (Cat Lady):  
+A number of years ago.
 
 [00:33:34] Art Bell:  
 Of what?

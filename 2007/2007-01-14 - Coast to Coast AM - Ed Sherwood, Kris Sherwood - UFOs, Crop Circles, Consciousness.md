@@ -1471,7 +1471,13 @@ But but inch of ice going on. Thanks Art.
 You're very welcome and take care. It's weird weather. I don't care what anybody says. We are having profoundly disturbing weather around the country, and part of it is here. Wildcard line, you're on the air, Drew.
 
 [02:27:20] Caller 23 (Drew):  
-Hi Art. Hi, glad you're back. Thank you. I was wondering if you've ever heard about this. I think our junk DNA is remnants of our own that have been unplugged by the Anunnaki to better control us. Now there's a scientific theory out there called the Cataclysmic Continental Drift Theory, which replaces the Pangaea theory, and that 250 million years ago we were hit by a large planet, and it mutate the you know split in half. Earth is a ancient Sumerian for the cleaved one, and we were split in half, and the core material, radioactive core material, mutated us and and changed our DNA, and you know our DNA is is healing, I think, and the junk DNA is actually foundations for potential other helixes, like a third or fourth or fifth strain of helixes.
+Hi, Art.
+
+[02:27:21] Art Bell:  
+Hi.
+
+[02:27:22] Caller 23 (Drew):  
+Glad you're back. Thank you. I was wondering if you've ever heard about this. I think our junk DNA is remnants of our own that have been unplugged by the Anunnaki to better control us. Now there's a scientific theory out there called the Cataclysmic Continental Drift Theory, which replaces the Pangaea theory, and that 250 million years ago we were hit by a large planet, and it mutate the you know split in half. Earth is a ancient Sumerian for the cleaved one, and we were split in half, and the core material, radioactive core material, mutated us and and changed our DNA, and you know our DNA is is healing, I think, and the junk DNA is actually foundations for potential other helixes, like a third or fourth or fifth strain of helixes.
 
 [02:28:17] Art Bell:  
 Well, that's as good a theory as any. Or you could have a theory that so called junk DNA is DNA that is yet to come into use. In other words, as we evolve, that DNA may switch on and give us abilities we don't now have.

@@ -1373,8 +1373,8 @@ You could equate that with consciousness. I think, but but that seems be a diffe
 [02:32:26] Art Bell:  
 It does, but but but the implication still to me is that there has to be some sort there has to be some kind of communication.
 
-[02:32:34] Caller 7 (Matt):  
-Yes,
+[02:32:34] Art Bell:  
+Yes.
 
 [02:32:35] Art Bell:  
 And and that's through a medium we don't understand, but apparently faster than light.

@@ -388,7 +388,13 @@ Maybe the one special guy in your audience. We should find him.
 It could be one special person. It could be the fact that millions really did do it. I don't know. I don't know. But again, consciousness and the experiments they're doing with consciousness fits right into this information superhighway you're talking about.
 
 [01:15:17] Charles Seife:  
-Absolutely. I think. Yeah. I mean, the puzzle of consciousness is one of the things that brain researchers are working on. They really can't even define consciousness very well. And all the problems that I mean, part we saw very graphically when people were arguing over Terri Schiavo, defining whether or not she was truly conscious and whether there was a person in there, caused political problems. And fundamentally, our brains are information processors.
+Absolutely. I think.
+
+[01:15:18] Art Bell:  
+Yeah.
+
+[01:15:19] Charles Seife:  
+I mean, the puzzle of consciousness is one of the things that brain researchers are working on. They really can't even define consciousness very well. And all the problems that I mean, part we saw very graphically when people were arguing over Terri Schiavo, defining whether or not she was truly conscious and whether there was a person in there, caused political problems. And fundamentally, our brains are information processors.
 
 [01:15:52] Art Bell:  
 And how would you, if you were forced to try and define consciousness, Charles? How would you do so?

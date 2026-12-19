@@ -273,7 +273,13 @@ Hi, Art. I want to tell a story about some alien tourists that.
 All right, turn your radio off, please. That is number one.
 
 [00:29:22] Caller 8:  
-Okay, it's off. Okay. Okay, in '98, I was working in my shop on some airplane parts I was building, and I had this terrible, terrible feeling of being watched. And I happen to notice that my cats were staring at something I couldn't see by the door. So I took a chance and I said, "I know you guys are here. Talk to me." So in the back of my mind, I hears this voice that says, "Why do you make these things?" I says, "It pleases me and it makes me happy." And while they were mulling on that, I says, "Tell me how your invisible machines work." And they said there are many ways. I said, "Show me." So I flew out of my body towards one of these gray aliens that were in my garage, and I got smaller and smaller, atomically small, and I passed through the atoms of his biosuit, and I arrived in an area where I saw millions and millions of orbiting atoms around cup, millions and millions of electrons orbiting around copper atoms. And full size, this would have been a plate of metal underneath the suit. And excuse me, my cat is sitting on my script.
+Okay, it's off.
+
+[00:29:24] Art Bell:  
+Okay.
+
+[00:29:25] Caller 8:  
+Okay, in '98, I was working in my shop on some airplane parts I was building, and I had this terrible, terrible feeling of being watched. And I happen to notice that my cats were staring at something I couldn't see by the door. So I took a chance and I said, "I know you guys are here. Talk to me." So in the back of my mind, I hears this voice that says, "Why do you make these things?" I says, "It pleases me and it makes me happy." And while they were mulling on that, I says, "Tell me how your invisible machines work." And they said there are many ways. I said, "Show me." So I flew out of my body towards one of these gray aliens that were in my garage, and I got smaller and smaller, atomically small, and I passed through the atoms of his biosuit, and I arrived in an area where I saw millions and millions of orbiting atoms around cup, millions and millions of electrons orbiting around copper atoms. And full size, this would have been a plate of metal underneath the suit. And excuse me, my cat is sitting on my script.
 
 [00:30:50] Art Bell:  
 Why do you have a script?
@@ -1598,7 +1604,13 @@ There was an intense glow underneath the water, and I have to finish by saying t
 All right, listen. I'm going to have to hold it. I'm going to have to hold it right there. We're out of time. We're coming up at a break point, but this is exactly the kind of thing I was talking about. Thousands of Americans have experienced something like this man did. That was particularly interesting. Water stories are particularly interesting. We'll be right back from the high desert, actually. And what we're trying to do now is put together an hour of people who have actually had contact with other beings. I sincerely mean that. Now, if the rest of you would kindly extinguish your phones, sit back, listen, and enjoy the program, I really would like to talk to those of you who have had actual contact, been abducted, or had contact with beings from elsewhere, now that could mean, I suppose, another dimension. It could mean from actual craft. There's no way to really pin all of this down, except to say that thousands, perhaps millions, of Americans have had some kind of experience. And as I explained earlier, some can articulately present it, some not quite as well. But the fact that so many have had this experience means something. It either means they are here, they really are here, or there is some great mass psychological something going on out there, and that's what I'm trying to get to the bottom of. We'll be right back. Dale in Missoula, Montana, is fast blasting me. The following: Hello, Art. This was just on Fox News. They reported strange lights in the skies over Chicago and over the southeast. They called it UFOs. Dale. Now, if anybody else saw that report and can confirm for me, I would certainly appreciate it. First time caller line, you're on the air.
 
 [02:00:18] Caller 24:  
-Oh, hello. Hi. Oh, who am I talking to?
+Oh, hello.
+
+[02:00:19] Art Bell:  
+Hi.
+
+[02:00:20] Caller 24:  
+Oh, who am I talking to?
 
 [02:00:22] Art Bell:  
 I'm Art Bell.
