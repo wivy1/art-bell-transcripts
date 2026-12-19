@@ -1252,13 +1252,13 @@ I would like to remind the audience that there are two excellent ways to get hol
 Absolutely.
 
 [02:03:48] Art Bell:  
-Well, the lions certainly are. So let's jump on it.
+Well, the lines certainly are. So let's jump on it.
 
 [02:03:51] Howard Bloom:  
-I want to tell you something. Can I tell you something before we take the first lion?
+I want to tell you something. Can I tell you something before we take the first line?
 
 [02:03:56] Art Bell:  
-East of the Rockies, lion. Can you hold on a sec?
+East of the Rockies, line. Can you hold on a sec?
 
 [02:03:59] Caller 9 (Gary):  
 Well, sure, Art.

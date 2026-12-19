@@ -547,7 +547,10 @@ But that's not like a rubber band.
 Well, sorry, because it doesn't pull in resistance, but it is like rubber band, and that it gets stronger and stronger. Rubber band, probably you're right, is not a good analogy.
 
 [01:04:43] Art Bell:  
-It takes more force to pull it apart, that's for sure. But what I'm saying is, there's not. I just can't imagine. That's my problem. I can't imagine.
+It takes more force to pull it apart, that's for sure. But what I'm saying is, there's not. I just can't imagine. That's my problem.
+
+[01:04:53] Janna Levin:  
+I can't imagine.
 
 [01:04:55] Janna Levin:  
 It works like this. Usually, if I have a certain amount of energy in a box, and I expand the box, usually you dilute the amount of energy you feel, and so the expansion gets a little weaker. And dark energy is a form of energy where when you expand the box, you actually feel more energy. In some sense, you're seeing more of it in the cosmos, and as you expand more, you feel more and more energy, and that causes the universe to expand faster and faster. And the only thing we know of that acts like that is something called a cosmological constant. We can invent different models that mimic this behavior, but the primary sort of field or form that does that is cosmological constant. And ironically, it was introduced by Einstein when he first heard that the universe was expanding as a prediction of his own theory. It was something he introduced to try to alter his theory so that it would predict a static universe, and it wasn't quite successful because the universe wanted, in the presence of this thing he invented, the cosmological constant. It wanted to expand faster and faster and faster. It wanted to accelerate. So Einstein dismissed this term, said it was his greatest blunder when he discovered that the universe was in fact expanding, according to Hubble's observations. And yet today, because it seems as though it's impossible for Einstein to make a mistake, it seems that the universe is in fact acting under the force or the influence of a term like this, a cosmological constant, some constant energy presence that drives the universe to expand faster and faster and faster.
@@ -850,10 +853,10 @@ Well, that's what I mean. I mean, there is a natural mortal fear of death, and p
 Yeah, I'd be very suspicious if that was possible because of the reasons that we discussed, which is that that is such a complex task. You can almost mathematically prove it's beyond the complexity of human beings to actually implement like that. But this is different than saying complexity could evolve under series of forces. But could one mind sit there and write a code that's as complex as you would need to do what you're describing, and I think that that is almost, you could say, mathematically highly, highly unlikely. But as a philosophical question, you know, I think you have to take the whole picture. Would it be torture to be conscious for you know thousands of years? Is it something that can be handled by just a neural network without it kind of, you know, finding the weight of that too enormous? I don't know.
 
 [01:50:44] Art Bell:  
-It might be. I'm not sure. Now, I'm supplied with information before the show, and some of it is just amazing to me. I mean, your academic credentials are impeccable, and it says here you didn't graduate from high school. Now, let's go back and examine that a little bit. What happened to how in the world did you climb into the world that you're now in and not graduate from high school? How did that happen?
+It might be. I'm not sure. Now, I'm supplied with information before the show, and some of it is just amazing to me. I mean, your academic credentials are impeccable, and it says here you didn't graduate from high school. Now, let's go back and examine that a little bit. What happened to how in the world did you climb into the world that you're now in and not graduate from high school?
 
 [01:51:11] Janna Levin:  
-They're going to revoke my degree. Someone's going to listen to the show and revoke my degree.
+How did that happen? They're going to revoke my degree. Someone's going to listen to the show and revoke my degree.
 
 [01:51:15] Art Bell:  
 I doubt that.

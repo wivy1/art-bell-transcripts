@@ -412,7 +412,10 @@ I agree, and it not only has it have no computers shown self awareness. No compu
 Yeah, and you've got to wonder what the world is going to be like when somebody wins.
 
 [01:18:43] Charles Seife:  
-Absolutely, it's it'll be scary.
+Absolutely, it's...
+
+[01:18:44] Art Bell:  
+It'll be scary.
 
 [01:18:47] Art Bell:  
 Stay right where you are, Charles, and all the rest of you as well. Charles Seife is my guest from the high desert in the middle of the night, where we do our best work. This is Coast to Coast AM. I think what we're talking about tonight is at the very core of what propels this program. All of these things that we discuss, whether it's ghosts or whether it's remote viewers or psychics, mediums, whatever you want to call them, people who are able to tap into an apparent line of information the rest of us are unable to get or get only sporadically and not predictably. I think that what we're discussing tonight, with regard to information, Charles Seife, goes directly to the core of everything that is discussed on Coast to Coast AM. We'll be right back.
@@ -722,7 +725,10 @@ I worry, in some ways, about science. I think I worry about how humans use scien
 Well, we also we have this little problem of storage. In other words, I live very close to a place called Yucca Mountain. They have these plans to put this stuff in there that's going to have to be guarded, and we're going to have to be the guardians of for hundreds of thousands of years. Now, we don't have a record of doing anything for hundreds of thousands of years.
 
 [01:55:00] Charles Seife:  
-That's absolutely right. I mean, we humans are lucky if we can see twenty years ahead of time, and for Yucca Mountain, the plans are just to vitrify things, to put them in glass, and to hope for the best for hundreds of thousands of years. Yes, it's a scary prospect. It may be that in the future, if we get a fusion plant, that we won't have those nuclear wastes on hundreds of thousands of years, but a couple of decades instead. It's still a problem, but a fusion plant would help, but it would be manageable.
+That's absolutely right. I mean, we humans are lucky if we can see twenty years ahead of time, and for Yucca Mountain, the plans are just to vitrify things, to put them in glass, and to hope for the best for hundreds of thousands of years. Yes, it's a scary prospect. It may be that in the future, if we get a fusion plant, that we won't have those nuclear wastes on hundreds of thousands of years, but a couple of decades instead. It's still a problem, but a fusion plant would help, but...
+
+[01:55:33] Art Bell:  
+It would be manageable.
 
 [01:55:34] Art Bell:  
 Yes, but if we continue with nuclear power in the same direction we're going right now, I have concerns.

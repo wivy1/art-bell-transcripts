@@ -2427,7 +2427,7 @@ And nobody ended up in the middle of the cement in your basement or something.
 No, nothing of whereof.
 
 [02:22:41] Art Bell:  
-East of the Rockies, you're on the air with John Hutchison. Hello. Number one, I can't take your name on the air. Number two, your audio is so distorted, I could never understand a word. Number one, I can't take your name on the air. Number two, your audio is so distorted, I could never understand a word you'd say. I have no idea what you were on there, but it was not a good phone. West of the Rockies, let's try you. You're on the air with John Hutchison. Hello.
+East of the Rockies, you're on the air with John Hutchison. Hello. Number one, I can't take your name on the air. Number two, your audio is so distorted, I could never understand a word you'd say. Number one, I can't take your name on the air. Number two, your audio is so distorted, I could never understand a word you'd say. I have no idea what you were on there, but it was not a good phone. West of the Rockies, let's try you. You're on the air with John Hutchison. Hello.
 
 [02:23:03] Caller 3:  
 Hello there. I was wondering if you've ever incorporated color into your equations.
