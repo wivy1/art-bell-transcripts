@@ -666,7 +666,7 @@ And it would preach the message with total accuracy. Now now supposedly a demon 
 It was preaching. It was reading the Bible as though it preached, right?
 
 [01:09:06] Neal Sibley:  
-With total accuracy, and it was praising the Lord, and acknowledging Jesus Christ. Now this thing ain't supposed to do that.
+Right. With total accuracy, and it was praising the Lord, and acknowledging Jesus Christ. Now this thing ain't supposed to do that.
 
 [01:09:13] Art Bell:  
 That's right.

@@ -1630,7 +1630,13 @@ Ah, yes, Tesla
 Had these theories. He was by far in advance of Einstein. The first time the Americans tried, this was the Philadelphia experiment. Tesla had backed out by that point.
 
 [01:59:02] Art Bell:  
-Well, well, now the Philadelphia experiment was not an experiment about time travel. No, it was an attempt to make a U.S. ship invisible. That's right. Now the effects, however, may in fact involve time travel. No question about that. But
+Well, well, now the Philadelphia experiment was not an experiment about time travel.
+
+[01:59:09] Caller 15 (Robert):  
+No.
+
+[01:59:10] Art Bell:  
+It was an attempt to make a U.S. ship invisible. That's right. Now the effects, however, may in fact involve time travel. No question about that. But
 
 [01:59:22] Caller 15 (Robert):  
 Everything was based on the work of Tesla. You're talking about frequency and laser light, where the speeds have to. What you are talking about is energy that is required. That is phenomenal because the speed, the speed that you have to go at light is incredible. Light has to reach startling speeds and frequencies.

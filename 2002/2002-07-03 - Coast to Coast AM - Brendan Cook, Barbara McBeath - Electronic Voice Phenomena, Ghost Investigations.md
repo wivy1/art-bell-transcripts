@@ -1504,6 +1504,9 @@ This was recorded by Roger. This is also in the warden's house at the Laramie Te
 [01:36:29] Art Bell:  
 Hit him in the hide.
 
+[01:36:30] Barbara McBeath:  
+Hit him in the hide.
+
 [01:36:31] Art Bell:  
 All right, here it comes.
 
@@ -1991,7 +1994,7 @@ Now, what would really quench this for me is if you went to a foreign country li
 Now that's it's really interesting that you bring that up. I was just sent an article today by a man named Joseph Buhlman about a researcher in Italy that has been doing some wonderful EVP research, and all of his voices are in Italian. And as we've mentioned, we've been to cemeteries where there's quite a mixed population from people or of people from other countries, and have recorded German and Spanish and things like that.
 
 [01:59:11] Barbara McBeath:  
-And some are not sure what the language is, but we know it's not English.
+And some are not sure what the language is, but we know it's not English. Right.
 
 [01:59:15] Caller 11 (Eric):  
 And one last point. I wonder if it has to do with the researchers. Like if they're if they speak English, if the voices will manifest as English, or if maybe you send someone out who speaks Spanish or another language, if maybe they will hear somehow on the tape magically, I don't know, it'll appear in a different language.

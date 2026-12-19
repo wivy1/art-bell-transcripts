@@ -704,7 +704,13 @@ You don't sound like it.
 Yeah, Michael Lindemann, ZetaTalk actually started in his online chat group in America Online early 1995. His statement was, "It is cogent and consistent." There's 1,300 pages out there right now that have been written at separate times in responses to questions, interactions since 1995, and there's a consistency that I actually forget what I've written frequently. You know.
 
 [01:01:13] Art Bell:  
-All right. Well, let's talk because there is so much that you have written. So many questions to answer. You say that they gave you information about life on other worlds, and that's something we all want to know about. We look at the night sky, stars everywhere, planets going around, life almost. I mean, look at Mars. We just found out about the water, volcanism beneath Mars, and you've got life. And even as bad as Mars is right now, and we'll talk more about Mars. But I mean, life on other worlds-is it? What did they say about it? Is it common? Is there a lot of life? What?
+All right. Well, let's talk because there is so much that you have written. So many questions to answer. You say that they gave you information about life on other worlds, and that's something we all want to know about. We look at the night sky, stars everywhere, planets going around.
+
+[01:01:28] Nancy Lieder:  
+Yeah.
+
+[01:01:29] Art Bell:  
+Life almost. I mean, look at Mars. We just found out about the water, volcanism beneath Mars, and you've got life. And even as bad as Mars is right now, and we'll talk more about Mars. But I mean, life on other worlds-is it? What did they say about it? Is it common? Is there a lot of life? What?
 
 [01:01:47] Nancy Lieder:  
 Yes, yes, it's actually much more common than we think, because a lot of different worlds that we wouldn't even think could sustain life. And but mainly, it's because the universe is immense. And I've been introduced to various different life forms in what they call the life form orientation. But only those life forms that could were carbon based, basically, that would not be poisoned by coming for a visit. So there's life forms that they can't visit either, the Zetas, so we started out with a hominoid lineup, and they were pretty weird, you know. One of them looked like a horned toad. It was it's sort of like almost like a turtle's shell all over the body. And then we moved to different life forms. Most planets are water planets, the majority, so they end up being something like an octopus or a fish or a jellyfish or whatever. Then after that, you have some land-based. Most land-based planets evolve reptilians. In fact, we had on our planet Earth an intelligent reptile back in the days of the dinosaur, not the biggies, but a smaller version, and they're frequently reused worlds are life-bearing worlds. Very few are insect forms. I met one was one of my most difficult experiences because it looked like a giant cockroach, as big as me, standing up.

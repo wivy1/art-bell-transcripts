@@ -2322,7 +2322,19 @@ No.
 It was a big, big boat, and it it just you know like a hundred foot wave came along and. Yeah, sure.
 
 [02:15:02] Caller 31:  
-The reason, a main comment I wanted to make was actually I think would be good for Earth if nine out of ten people died. Good for Earth. Good. Good for Earth. We have such a screwed up society and backward society right now that it's almost irreparable. Irreparable. Yes. Not only that, but no sense even trying to repair it. You've got too many hard entrenched factions, whether it be Christian or Muslim or whatever.
+The reason, a main comment I wanted to make was actually I think would be good for Earth if nine out of ten people died.
+
+[02:15:08] Art Bell:  
+Good for Earth?
+
+[02:15:09] Caller 31:  
+Good.
+
+[02:15:10] Art Bell:  
+Good for Earth.
+
+[02:15:11] Caller 31:  
+We have such a screwed up society and backward society right now that it's almost irreparable. Irreparable. Yes. Not only that, but no sense even trying to repair it. You've got too many hard entrenched factions, whether it be Christian or Muslim or whatever.
 
 [02:15:30] Art Bell:  
 Yeah.

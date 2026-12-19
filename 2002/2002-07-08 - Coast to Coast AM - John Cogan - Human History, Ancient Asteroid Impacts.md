@@ -1759,7 +1759,13 @@ Well, given that and the size of the incoming object, you would think a good thu
 That's why I asked about sinking, and and possibly even what was called Atlantis.
 
 [02:23:48] Caller 14:  
-That's right. Sure. Absolutely. Well, is there any deflection downward in the Mid-Atlantic Ridge as you follow it north to south? Does that subside In relation to it, that would be something I'm very curious about. Mid-Atlantic Ridge is kind of like a spine of the Earth, much like the Rockies down through the Andes.
+That's right.
+
+[02:23:49] Art Bell:  
+Sure.
+
+[02:23:50] Caller 14:  
+Absolutely. Well, is there any deflection downward in the Mid-Atlantic Ridge as you follow it north to south? Does that subside In relation to it, that would be something I'm very curious about. Mid-Atlantic Ridge is kind of like a spine of the Earth, much like the Rockies down through the Andes.
 
 [02:24:14] Art Bell:  
 It is kind of like that.
@@ -2029,7 +2035,13 @@ Or a shadow person?
 No, no, this is a friend of mine. He was a pagan, but.
 
 [02:43:54] Art Bell:  
-All right, thank you. I appreciate the call, and I don't know what to tell you. We'll listen. Ottawa, is it true? First time caller line. You're on the air. Hello.
+All right.
+
+[02:43:56] Caller 19:  
+Thank you.
+
+[02:43:56] Art Bell:  
+I appreciate the call, and I don't know what to tell you. We'll listen. Ottawa, is it true? First time caller line. You're on the air. Hello.
 
 [02:44:03] Caller 20 (Brad):  
 Yeah. Hello, Brad from Omaha.

@@ -944,7 +944,7 @@ Wow. And you're telling me that at 3,000 rpm, yes, there would be an equality or
 Yes.
 
 [00:47:15] Art Bell:  
-Can you tell me a little bit about what you think at 3,000 RPM? The rough effects would be. I mean, would you go straight up? Would you begin floating? In what way would you? I understand that you could come off the ground. How fast would you go up? Extremely high, if you wanted to. Would it make any difference? Could you move forward? How could you navigate? How do you imagine you might navigate?
+Wow. Can you tell me a little bit about what you think at 3,000 RPM? The rough effects would be. I mean, would you go straight up? Would you begin floating? In what way would you? I understand that you could come off the ground. How fast would you go up? Extremely high, if you wanted to. Would it make any difference? Could you move forward? How could you navigate? How do you imagine you might navigate?
 
 [00:47:47] James Cox:  
 Basically, in a practical application, the thing is pulsating in force. The thrust is not continuous. The thrust actually only lasts for about sixty degrees of rotation. Okay, and actually I have two rotors that are opposed to one another. Each one produces sixty degrees, so the combined duration of thrust is one hundred and twenty degrees, or about one third of a cycle.
@@ -1319,7 +1319,13 @@ Well, actually, this system here actually built this system full up, and it weig
 Oh, really?
 
 [01:06:45] James Cox:  
-Yeah. That's 25 pounds. It's one engine though. It's one engine, so you don't have the redundancy. But hopefully that engine has a lot of reliability.
+Yeah. That's 25 pounds. It's one engine though. It's one engine.
+
+[01:06:48] Art Bell:  
+Oh, I see.
+
+[01:06:49] James Cox:  
+So you don't have the redundancy. But hopefully that engine has a lot of reliability.
 
 [01:06:54] Art Bell:  
 Would you be willing, if it came to it, to take a flight with one engine? You know, after you'd done some tethered stuff.
