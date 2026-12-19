@@ -317,7 +317,7 @@ All right. Track 1 is- it was recorded in an old historic railroad station here 
 Oh.
 
 [00:25:08] Brendan Cook:  
-And we've gotten some really great voices out of the station. This one, however, was recorded by GIS member Barry, and it was in the upstairs. It's been it's an art gallery now, and we'd recorded a voice earlier that said the name Michelle. Now he recorded this voice that says the name Michael.
+And we've gotten some really great voices out of the station. This one, however, was recorded by GIS member Barry, and it was in the upstairs. It's been it's an art gallery now, and we've recorded a voice earlier that said the name Michelle. Now he recorded this voice that says the name Michael.
 
 [00:25:30] Art Bell:  
 Michael, Michael, huh? All right, let me play that. Let's see what we've got here.
@@ -1652,7 +1652,7 @@ Well, and see, we've thought because it's on a fault line, and maybe there's som
 Yeah, who knows is right. All right, number 24.
 
 [01:33:16] Barbara McBeath:  
-This one was quite interesting. I had been in the cemetery, and I was reading an old military headstone that had all the information about the troop. The guy had died in World War II.
+This one was quite interesting. I had been in the cemetery, and I was reading an old military headstone. It had all the information about the troop. The guy had died in World War II.
 
 [01:33:32] Art Bell:  
 Yes.

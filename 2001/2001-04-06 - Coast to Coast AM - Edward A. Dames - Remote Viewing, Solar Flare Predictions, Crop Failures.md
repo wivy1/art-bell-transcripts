@@ -1925,7 +1925,7 @@ I have some thoughts. It isn't something that I worked on specifically, but I ha
 Oh yes.
 
 [02:29:43] Edward A. Dames:  
-And he reminds me, Michael Crichton reminds me in a way of Arthur C. Clarke. These are people who are very structured writers who also plug are plugged into their own unconscious. You know, I've trained a lot of screenplay writers and Hollywood types in entertainment business, and some of the best artists, the ones that plug in to their unconscious, where it just flows, they're in the zone, they don't think about what they're writing, painting, sculpting.
+And he reminds me, Michael Crichton reminds me in a way of Arthur C. Clarke. These are people who are very structured writers who also plug are plugged into their own unconscious. You know, I've trained a lot of screenplay writers and Hollywood types in entertainment business, and some of the best artists are the ones that plug in to their unconscious, where it just flows, they're in the zone, they don't think about what they're writing, painting, sculpting.
 
 [02:30:13] Art Bell:  
 That's right.
@@ -2072,7 +2072,7 @@ All right. Wildcard line, you're on the air with Major Ed Dames. Hello.
 Hello. Good morning, and good morning. And you know, you're absolutely right. I remember four years ago when you first came on the show, and on the web pages and everything else, people were ripping you, and they were unbelievable amount of detractors. But the point is, from what I hear from you, it's always solidly down the middle of the line. You're just telling us what needs to be told, and people obviously they're emotional one way or the other from whatever way they're going. All I'm telling you is I'm a fan, and believe me, I don't get any money either by saying that off of your products. But the point is, on your website lately, I see you have a new web page listed, and you have down below on the first page a thing called I think the Word. If you click on that link, it's all scripture. Was that intended for some purpose?
 
 [02:39:39] Edward A. Dames:  
-That's my personal web page. I can put anything I want on it. There's only one link there. It's the words of Jesus of Nazareth, his own words translated into about 50 languages. That's the only link I have. It's just a personal thing. I'm not ashamed of publishing the words of Jesus of Nazareth.
+That's my personal web page. I can put anything I want on it, and there's only one link there. It's the words of Jesus of Nazareth, his own words translated into about 50 languages. That's the only link I have. It's just a personal thing. I'm not ashamed of publishing the words of Jesus of Nazareth.
 
 [02:39:55] Caller 13:  
 Exactly, and the point is, like I say, with all these detractors, and like I say, I see them on message boards, and everyone's ripping you. But everything that you said, like I say, since this last four years or five years since you've been on this show, I have not seen any deviation from the norm.

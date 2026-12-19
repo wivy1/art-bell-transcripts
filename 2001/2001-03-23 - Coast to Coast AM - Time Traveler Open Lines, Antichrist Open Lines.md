@@ -1666,7 +1666,7 @@ You know you're the Antichrist.
 I've been told by others.
 
 [01:26:26] Art Bell:  
-You know what? That's actually even worse. In a lot of ways, if others are telling you're the Antichrist, no one's ever said that to me. They've said a lot about me, but they haven't said that. So what is it? What do you? What is it about you that makes people say that when they either look at you or they're near you or whatever?
+You know what? That's actually even worse. In a lot of ways, if others are telling you you're the Antichrist, no one's ever said that to me. They've said a lot about me, but they haven't said that. So what is it? What do you? What is it about you that makes people say that when they either look at you or they're near you or whatever?
 
 [01:26:46] Caller 13:  
 Well, I have some very. I have a message that I need to give to your audience, if that's all right.
@@ -2059,7 +2059,7 @@ Now, I had decided to stash it, and I had on the side of the road. I stood for a
 Yes.
 
 [01:39:46] Caller 15:  
-However, I only coasted two or three yards. There seemed to be a force pushing me backwards, and at the same time, I felt this sensation. You know, when ever you've been on a swing, you know how you hit the high point of a swing, and then you get like a queasy little sensation in your stomach.
+However, I only coasted two or three yards. There seemed to be a force pushing me backwards, and at the same time, I felt this sensation. You know, when ever you've been on a swing, you know how you hit the high point of a swing, all of a sudden you get like a queasy little sensation in your stomach.
 
 [01:40:02] Art Bell:  
 Oh yes.
@@ -2119,7 +2119,7 @@ I'm honest, Art.
 I knew it. Well, I appreciate your honesty.
 
 [01:42:16] Caller 15:  
-And I did come back four to five days later and check this out. I figure, what happened? I mean, I looked everywhere. This was close. I had landmarks, and I go down the road, and then, sure enough, I stop and I say, "Here's the landmarks. There's the bush, the big bush. There's the bent twig that I bent. There's the rock. I look down. There's the bottle sticking up. There's the big rock. There's the second rock. There's the third rock. I kick over the third rock. There's my stash. I got you." It must have been about three quarters to half a mile. I was in a different location.
+And I did come back four to five days later and check this out. I figure, what happened? I mean, I looked everywhere. This was close. I had landmarks, and I go down the road, and then, sure enough, I stop and I say, "Here's the landmarks. There's the bush, the big bush. There's the bent twig that I bent. There's the rock. I look down. There's the bottle sticking up. There's the big rock. There's the second rock. Then there's the third rock. I kick over the third rock. There's my stash. I got you." It must have been about three quarters to half a mile. I was in a different location.
 
 [01:42:51] Art Bell:  
 Well, you realize that for a lot of the audience, your story is tainted by your admission of dipping into the stash.
@@ -2242,7 +2242,7 @@ Okay, I just wanted to mention one other thing. Well, first of all, let me say I
 Oh, thank you.
 
 [01:50:11] Caller 16 (Steve):  
-And one thing I wanted to mention has been strangely haunting to me lately. You know how you learn things as a child, and you don't really think about much what they mean. Your articles of faith and things like that.
+And one thing I wanted to mention that has been strangely haunting to me lately. You know how you learn things as a child, and you don't really think about much what they mean. Your articles of faith and things like that.
 
 [01:50:24] Art Bell:  
 Sure.

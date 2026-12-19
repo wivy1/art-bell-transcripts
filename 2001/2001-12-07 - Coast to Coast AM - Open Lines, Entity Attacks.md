@@ -178,7 +178,7 @@ Can you understand that the average person might have some doubt about that?
 Well, yes. But we've also seen a UFO in 1977 right over us. We were sleeping out in the front yard.
 
 [00:18:17] Art Bell:  
-Well, in some ways, that really honestly doesn't compare to raining rocks. Three days of raining rocks. I'm going to have to think about this. That's first report I've ever heard of that. I'm Art Bell.
+Well, in some ways, that really honestly doesn't compare to raining rocks. Three days of raining rocks. I'm going to have to think about this. That's the first report I've ever heard of that. I'm Art Bell.
 
 [00:21:24] Art Bell:  
 Good morning everybody. I'm Art Bell and it's open lines absolutely open lines except for that one entity attack line all night long Friday night Saturday morning and now our first plunge to attack line. Only those attacked physically by entities may call this line. And on that line, you are on the air. Good morning.
@@ -2038,7 +2038,7 @@ Hi. I have a couple of quick stories to tell you.
 Oh.
 
 [01:46:40] Caller 19:  
-I'll give you the first one that's more amazing than the other, but the first one is when I was a young man, 22, I shared an apartment going through school with some roommates, and we started messing around with the Ouija board, and I have to catch my breath because this still sets me back a few steps just to think about it. We did the Ouija board, and we saw some things happening. We saw the doors opening, closed by themselves. We saw the Ouija board leave the floor and fly off by itself. All kinds of strange things like that.
+I'll give you the first one that's more amazing than the other, but the first one is when I was a young man, 22, I shared an apartment going through school with some roommates, and we started messing around with the Ouija board, and I have to catch my breath because this still sets me back a few steps just to think about it. We did the Ouija board, and we saw some things happening. We saw the doors open and close by themselves. We saw the Ouija board leave the floor and fly off by itself. All kinds of strange things like that.
 
 [01:47:26] Art Bell:  
 Well, you know, listen. Playing with Ouija boards, it's not quite as serious as sitting around with some people and trying to sell your soul. But
@@ -2581,7 +2581,7 @@ Yeah, I know this sounds really odd, but this is entirely true.
 Okay.
 
 [02:10:02] Caller 24 (David):  
-And then if you looked back down the hallway, which light was on because my mother was up as well, there were muddy boot prints.
+And then if you looked back down the hallway, which the light was on because my mother was up as well, there were muddy boot prints.
 
 [02:10:10] Art Bell:  
 Oh my!
@@ -2749,7 +2749,7 @@ My story is I know it's late, but it's kind of lengthy because it entails many y
 Well, try and boil it down.
 
 [02:15:58] Caller 26 (Rick):  
-I will boil it down. Okay. It started when I was eight. I was staying with my grandparents for a weekend, and this was up in Massachusetts. And when I lived up there, and I was on their couch one night sleeping. My sister was in the bedroom. We would switch out. You know, one night she's sleeping the bed, one night I'd sleep in the bed. And I was laying there in bed one night, and it was you know it was probably you know one, two, three o'clock in the morning.
+I will boil it down. Okay. It started when I was eight. I was staying with my grandparents for a weekend, and this was up in Massachusetts. And when I lived up there, and I was on their couch one night sleeping. My sister was in the bedroom. We would switch out. You know, one night she'd sleep in the bed, and one night I'd sleep in the bed. And I was laying there in bed one night, and it was you know it was probably you know one, two, three o'clock in the morning.
 
 [02:16:29] Art Bell:  
 Right?
