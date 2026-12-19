@@ -272,7 +272,7 @@ All right. Exactly, Doctor. What is that going to mean if you're right, and what
 What will it mean?
 
 [00:29:24] Art Bell:  
-Yes, sir. In other words, in another twenty or thirty years, in what different way, for example, will we be living if you're right, and and and how differently might we be living if Doctor Hansen's correct?
+Yes, sir. In other words, in another twenty or thirty years, in what different way, for example, will we be living if you're right, and how differently might we be living if Doctor Hansen's correct?
 
 [00:29:36] Roy Spencer:  
 Okay. Well, if I'm right, I think we're going to see some modest warming in the coming decades, and I I would hate to say anything beyond a few decades because I don't think we know what energy source we're going to be using in thirty years. But I, I, you know, I would predict modest warming enough that that we could little enough where mankind is basically going to be able to adapt to it, although there will be negative effects in some areas. You know, a net negative effect in some areas. If Jim Hansen's right, it's going to just keep warming, and you know, in another fifty or sixty years, we're going to have some serious problems coping with the change in climate, with the rising sea levels. You know, it's going to get to the point where some man-made structures along the coasts, the low-lying areas, will have to be abandoned. But you know, this is something that's going to be occurring, even if it does happen over a long period of time.
@@ -488,7 +488,7 @@ Yes,
 You know so many people think, oh well, they want to blame global warming for the whole thing. Well, I'm sorry. Category four and five hurricanes have always occurred. They always will occur. They're going to hit land occasionally. Maybe they'll get worse with global warming. Maybe they won't. But I could see that that maybe they will. But you still have to be prepared for a category four or five hurricane because they're going to hit with or without the help of mankind.
 
 [00:47:42] Art Bell:  
-I'm sure you're correct. But I I recall watching who I thought was a very good meteorologist on CNN, though somewhat temperamental, but very good, and he was just astounded at the the the rapid pressure drop. In fact, down at one point to a pressure that had never been measured before, and how quickly it got there, he was just shaking his head, going, "Oh my God!" And it's aimed, you know, right at this warm water ahead of it, and so forth and so on. And yeah,
+I'm sure you're correct. But I I recall watching who I thought was a very good meteorologist on CNN, though somewhat temperamental, but very good, and he was just astounded at the rapid pressure drop. In fact, down at one point to a pressure that had never been measured before, and how quickly it got there, he was just shaking his head, going, "Oh my God!" And it's aimed, you know, right at this warm water ahead of it, and so forth and so on. And yeah,
 
 [00:48:13] Roy Spencer:  
 Well, that's that's happened. That that typically happens more in the Pacific. There's been, you know, that's where the the biggest hurricanes, and of course they're called typhoons there, have occurred. You know, with those rapid pressure drops and the lowest pressures ever recorded. But remember, it hasn't been that many years that they've been flying into these things and measuring these pressures. I think we really don't know how many tropical storms there were before, let's say around 1970, when we were starting to get more routine satellite data.
@@ -674,7 +674,7 @@ Exactly.
 And if somebody could identify a system, you know, in the right stage where you didn't know which way it was going to go, if you put enough energy in there in the right places with, and all I can think of is nuclear weapons, which you wouldn't want to do, it might be possible to nudge it in one direction. So that's the only reason why I'm willing to admit that yes, you might be able to do something in the future, but to make it do what you want it to do, I don't know.
 
 [01:02:18] Art Bell:  
-Okay, and that leads me to another question: whether it's HAARP or whether it's an attempt to control the weather or anything else that science does. How comfortable are you with the oversight and the ethics? I've I've seen scientists do some pretty strange things. It's kind of like when you get down to the very end and you're ready to push the button. Do you press it or not? And and and more times, you know, the scientists without thinking about possible larger societal consequences inevitably push the button.
+Okay, and that leads me to another question: whether it's HAARP or whether it's an attempt to control the weather or anything else that science does. How comfortable are you with the oversight and the ethics? I've I've seen scientists do some pretty strange things. It's kind of like when you get down to the very end and you're ready to push the button. Do you press it or not? And more times, you know, the scientists without thinking about possible larger societal consequences inevitably push the button.
 
 [01:02:52] Roy Spencer:  
 Oh well, they don't give me any buttons to push at work, so I don't get to do that fun stuff.
@@ -773,7 +773,7 @@ Well, isn't that true of most of these? In other words, even even solar panels, 
 Well, now, not for solar panels. I mean, not it's all virtually all the energy you're getting. You know, you're you're not having to put energy into the system, whereas hydrogen, you know, you have to put for all the energy that you're going to get out of the hydrogen, you have to put in to create it in the first place.
 
 [01:10:11] Art Bell:  
-Hear, hear, the the president was touting for a time, and I guess still is the the the hydrogen economy. He calls it. You you feel it's not in the short term anyway.
+Hear, hear, the the president was touting for a time, and I guess still is the hydrogen economy. He calls it. You you feel it's not in the short term anyway.
 
 [01:10:23] Roy Spencer:  
 No, I I don't think it is. I'm not sure what the president's motivation and all this. I what I fear is that he's trying to placate too many constituencies at one time, because I feel like some of the stuff he's saying said lately about future energy is exaggerated or overly optimistic.
@@ -895,7 +895,7 @@ Okay,
 I was, I am a meteorologist. I'm an under, was an undergraduate student at Oregon State University back in the 70s, and everything I learned back then about radiation physics contradicts what these people are saying today. And nobody can answer my questions whenever I ask them. And well,
 
 [01:19:47] Art Bell:  
-Instead of asking questions, why don't you try and define what you say is contradictory, or you you you feel they're wrong about, and you know about?
+Instead of asking questions, why don't you try and define what you say is contradictory, or you feel they're wrong about, and you know about?
 
 [01:19:57] Caller 1:  
 Well, first of all, I'm not going to argue that climate change doesn't occur; it does. The issue I have with Spencer is he's blaming carbon dioxide, and what I learned back in the 70s is that the quantum physics derived from the great physics people back then, which still exist and are the greatest today. Come from Albert Einstein, Max Planck, all the people that derive the radiation of physics we use in atmospheric science.
@@ -922,7 +922,7 @@ Well, then I must have missed that part of the conversation. However, I gathered
 No, you missed that part. I mean, he really did cover that. Well, all right, With what you believe, then try and answer my question. With all that's happening, and there is a lot happening by any measure. I mean, it's now undeniable. Where do you think this is all leading, and and when?
 
 [01:21:57] Caller 1:  
-Well, I wish I could answer the question. There's there's so much that we don't know about what goes on in the atmosphere and and and from you know the sun. All of these things are very complex interactions. But there's a lot of other people that have come forth since the theories about CO2 that offer more plausible explanations than he did. And I'm referring to the latest studies that deal with cosmic rays, different radiative outputs from the sun. All these things are very likely culprits to climate change. Well,
+Well, I wish I could answer the question. There's there's so much that we don't know about what goes on in the atmosphere and from you know the sun. All of these things are very complex interactions. But there's a lot of other people that have come forth since the theories about CO2 that offer more plausible explanations than he did. And I'm referring to the latest studies that deal with cosmic rays, different radiative outputs from the sun. All these things are very likely culprits to climate change. Well,
 
 [01:22:27] Art Bell:  
 I agree. I look. I don't disagree with you. I just I'm curious how strongly you feel that there's a profound change underway.
@@ -970,7 +970,7 @@ Basically, that the the polarity of the Earth would shift on that day.
 I see.
 
 [01:25:51] Caller 2:  
-The the the magnetic polarity.
+The magnetic polarity.
 
 [01:25:56] Art Bell:  
 I see. Well, that could come and do one of many many things. I mean, it could be as innocuous as, well, the the compass suddenly points south instead of north. It could be that innocuous, and nothing more would occur, and then others believe that entire continents would shift their locations. Now, of course, there is evidence to point to the fact that entire continents have done that before. In fact, if you take the landmasses of the world and you push them all together, like puzzle pieces, they pretty much fit together real well, telling us that at one time they were they were one, and they're puzzle pieces now. So, who knows? Wildcard line, you're on the air. Good morning.

@@ -1893,19 +1893,19 @@ Your pacemaker. Hot Talk 105.1. KVBC-FM, Las Vegas.
 [01:53:48] Jason Walker:  
 USA Radio Network News. I'm Jason Walker. It's being called very scary. California Congressman Christopher Cox says China has been spying on America for decades.
 
-[01:53:59] Christopher Cox:  
+[01:53:59] Christopher Cox (recording):  
 These thefts began in the late 1970s, continued during the 1980s and '90s, and significantly, our report concludes it is exceptionally likely that that penetration of our U.S. national weapons laboratories continues to this very day.
 
 [01:54:19] Jason Walker:  
 The report on Chinese espionage concludes Beijing could soon have a warhead based on stolen American secrets. Energy Secretary Bill Richardson is warning against sensationalizing the report and says the spying is under control.
 
-[01:54:31] Bill Richardson:  
+[01:54:31] Bill Richardson (recording):  
 I can assure the American people that their nuclear secrets are now safe at the labs.
 
 [01:54:39] Jason Walker:  
 President Clinton says he adds that the Chinese and U.S. cooperation has made great strides in reducing tension and improving security.
 
-[01:54:47] Bill Clinton:  
+[01:54:47] Bill Clinton (recording):  
 I strongly believe that our continuing engagement with China has produced benefits for our national security. For example, China's decision to sign the Comprehensive Test Ban Treaty substantially reduces its ability to develop new nuclear weapons.
 
 [01:55:02] Jason Walker:  

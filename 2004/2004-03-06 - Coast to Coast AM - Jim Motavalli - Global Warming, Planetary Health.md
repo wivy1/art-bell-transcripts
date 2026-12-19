@@ -598,7 +598,7 @@ Right.
 But even even with a number of nations endorsing the treaty, the actual carbon dioxide emissions from most of the industrialized countries is far above what would be necessary for them to meet Kyoto goals. If you look, for instance, at Mexico, in 2010, it's projected to be 78% above the Kyoto goals. Korea is supposed to be 233% above, Brazil 150% above. So, these are these are emerging industrial powers that are drastically increasing their carbon dioxide emissions from manufacturing, from adding cars to the road, from burning coal, all the different things that contribute to.
 
 [00:58:04] Art Bell:  
-Well, I mean it's true. At one time, not very long ago, the United States was the leading and one of the only truly industrialized nations. And now, well, some years ago, I visited China, and that'll scare you to death. I mean, they've got 40 miles of factories I drove past, and and and semis going back and forth, and the air would would make our air look pristine. It was awful. And and and
+Well, I mean it's true. At one time, not very long ago, the United States was the leading and one of the only truly industrialized nations. And now, well, some years ago, I visited China, and that'll scare you to death. I mean, they've got 40 miles of factories I drove past, and semis going back and forth, and the air would would make our air look pristine. It was awful. And
 
 [00:58:30] Jim Motavalli:  
 Art, it's interesting to point out that their their air is that bad without private cars. But now they're switching to. In Shanghai, they've actually banned bicycles in the central city.
@@ -891,7 +891,7 @@ Well, I I would have to say I don't know what the carrying capacity of the earth
 Yes. Yes.
 
 [01:18:58] Jim Motavalli:  
-Are we really capable of of sustaining ten billion people? And and and what quality of life will they have?
+Are we really capable of of sustaining ten billion people? And what quality of life will they have?
 
 [01:19:05] Art Bell:  
 I I don't know. It's all a very good question. In the United States, we don't have enforced population control. In China, they do.

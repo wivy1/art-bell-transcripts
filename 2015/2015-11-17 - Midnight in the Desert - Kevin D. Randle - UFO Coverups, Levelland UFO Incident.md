@@ -268,7 +268,7 @@ All right. Keep 'em there.
 I'll be glad to.
 
 [00:22:57] Art Bell:  
-Yeah, don't worry about it. We'll figure it out one way or the other. So, you did, I know, research the hell out of Roswell. I mean, you really spent a lot of time on Roswell. So I'd like to get your insights. I know something. I do want to get covered is that I believe you had some work done, or someone had some work done on that famous memo that somebody was holding-
+Yeah, don't worry about it. We'll figure it out one way or the other. So, you did, I know, research the hell out of Roswell. I mean, you really spent a lot of time on Roswell. So I'd like to get your insights. I know something I do want to get covered is that I believe you had some work done, or someone had some work done on that famous memo that somebody was holding-
 
 [00:23:28] Kevin D. Randle:  
 General Ramey.
@@ -1312,7 +1312,7 @@ And the people I think of are in their forties, which, if you're twenty, is real
 Yeah,
 
 [02:03:30] Kevin D. Randle:  
-I think of people like Marc D'Antonio, who brings a scientific background to his study of the UFOs. I think of people like that. I don't really know many many people who are. I would consider the new guard.
+I think of people like Marc D'Antonio, who brings a scientific background to his study of the UFOs. I think of people like that. I don't really know many, many people who are, I would consider, the new guard.
 
 [02:03:45] Art Bell:  
 Well, Then you're answering the question kind of negatively in a way.

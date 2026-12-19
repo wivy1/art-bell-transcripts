@@ -579,7 +579,7 @@ First of all, it's not what I've done. I was wrong. It's not what I've done. I h
 Oh, it's
 
 [01:10:14] Art Bell:  
-It's powerful. It absolutely worked, and so then, would you think it would be true that many minds, concentrating on some result or influence, are more powerful thing in the universe, I suspect. Oh, my God. than a single mind at that attempt?
+It's powerful. It absolutely worked, and so then, would you think it would be true that many minds, concentrating on some result or influence, are more powerful than a single mind at that attempt?
 
 [01:10:29] R. Leo Sprinkle:  
 Yes, Aron and Aron's book, *The Maharishi Effect*, shows the results of studies that were done in terms of crime prevention and in terms of other social effects. So, the the caller who saying that things are getting worse. Well, Socrates said that society was going to the dogs, and so we hear that in the Bible too.
@@ -654,7 +654,7 @@ So then, you don't disagree that there may be some races that are not necessaril
 Oh yes. That don't have our best interests in mind. Oh yeah, there are. But you see, if you look at it, just like going down the street, you can turn toward a policeman or you can turn toward a thug in the alley. And the question is, why are some people headed down the alley and why are some people walking down the street?
 
 [01:16:58] Art Bell:  
-We're at the top of this hour. Do you want to stick around, answer a few phone questions, or okay, good, stay right where you are then. Dr. Leo Sprinkle is my guest. We'll be right back. Now these are powerful words. Words of love is probably the most powerful
+We're at the top of this hour. Do you want to stick around, answer a few phone questions, or okay, good, stay right where you are then. Dr. Leo Sprinkle is my guest. We'll be right back. Now these are powerful words. Words of love. It's probably the most powerful thing in the universe, I suspect. Oh, my God.
 
 [01:17:59] Unknown Speaker 1:  
 Got
