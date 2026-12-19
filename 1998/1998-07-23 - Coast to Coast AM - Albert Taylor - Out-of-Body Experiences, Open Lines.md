@@ -2249,7 +2249,13 @@ Call Art Bell in the Kingdom of Nye on the wildcard line at area code 702-727-12
 A pretty song, isn't it? I'm Art Bell, and this is Coast to Coast AM. Good morning, open lines. Here's somebody who writes. It's them from Tucson. "Hey Art, I have a chupacabra for sale. I'm looking for a buyer. I'm asking a firm fifty grand. I'll be listening to your program for a response. I'll fax you shortly with my contact info." Not me. I don't think I'd pay to get a chupacabra. I don't think so. I have an interesting comment about the electronics that are self-changing. I watched a show on the Learning Channel on robotics. It showed small robots that would learn from its mistakes. Then the next generation of robots would learn or know about the mistakes that the last generation made without having to make them itself. So in other words, they're better than us because we don't do that, do we? We continue to make the same mistakes and go through the same learning curves again and again. They call this robotic evolution. Show said the robotics could have hundreds of generations in just a few weeks or even months. There are also some robots that have circuits that can reroute around damaged areas. Great. One day we're going to wake up, and there will have been a coup d'état, and we will be run by a machine. West of the Rockies, you're on the air.
 
 [02:43:01] Caller 31 (Ben):  
-Hello. Hello. Yes. Hi, Bell. This is Ben calling from Montana.
+Hello.
+
+[02:43:01] Art Bell:  
+Hello.
+
+[02:43:02] Caller 31 (Ben):  
+Yes. Hi, Bell. This is Ben calling from Montana.
 
 [02:43:06] Art Bell:  
 Yes.

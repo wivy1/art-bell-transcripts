@@ -1994,7 +1994,7 @@ Yeah.
 One particular person, but again.
 
 [02:11:21] Caller 11 (Dina):  
-Yeah, the females with her all the time.
+Yeah, the female's with her all the time.
 
 [02:11:23] Art Bell:  
 Whitley, stay good and close to the phone for me.

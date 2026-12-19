@@ -1098,7 +1098,7 @@ Art, I love your show.
 [01:36:02] Art Bell:  
 And I hope that you can reformulate yourself and survive. It must be the humidity down there. East of the Rockies. You're on the air with Albert Taylor. Hello.
 
-[01:36:15] Albert Taylor:  
+[01:36:15] Caller 2:  
 I love your show, Art.
 
 [01:36:16] Art Bell:  

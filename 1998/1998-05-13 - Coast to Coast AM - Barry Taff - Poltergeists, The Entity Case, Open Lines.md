@@ -611,7 +611,7 @@ No, we tried that and we did nothing. But it was-it seems to affect people, but 
 Gotcha.
 
 [01:01:27] Barry Taff:  
-And this was quite intense, and it was very disturbing because everybody would like, you know, kept holding their nose and blowing, and nothing happened. And the case evolved. It evolved further to where, see, more brilliant balls of light that seemed to be responsive to our verbal commands. Like we'd ask things, and things would, you know, show up in response to our questions or comments. And the son, her 16-year-old son, who had, by the way, witnessed one instance where Doris was bounced around like a rag doll. He went try to go to her aid. Something picked him up and threw him in the wall, flipped him over, and broke his back.
+And this was quite intense, and it was very disturbing because everybody would like, you know, kept holding their nose and blowing, and nothing happened. And the case evolved. It evolved further to where, see, more brilliant balls of light that seemed to be responsive to our verbal commands. Like we'd ask things, and things would, you know, show up in response to our questions or comments. And the son, her 16-year-old son, who had, by the way, witnessed one instance where Doris was bounced around like a rag doll. He went try to go to her aid. Something picked him up and threw him in the wall, flipped him over, and almost broke his back.
 
 [01:02:04] Art Bell:  
 Good Lord!

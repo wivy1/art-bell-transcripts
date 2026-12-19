@@ -2849,7 +2849,13 @@ I'm sure everything can change. I don't know. I mean, as far as the genetic, I d
 Well, there have been rumors, you know, of physical evidence. We've heard about that, but there obviously has been no climax to the story yet. All right. Well, thank you very much for your call. And there is something we can all take to the bank or not, within the next sixty days. On the first time, whoops! You would have been missed you. Sorry about that. On my East of the Rockies line, you're on the air.
 
 [02:49:00] Caller 29 (Tony):  
-Art. Yes. Hey, this is Tony from Indiana.
+Art.
+
+[02:49:01] Art Bell:  
+Yes.
+
+[02:49:02] Caller 29 (Tony):  
+Hey, this is Tony from Indiana.
 
 [02:49:05] Art Bell:  
 Hello.
