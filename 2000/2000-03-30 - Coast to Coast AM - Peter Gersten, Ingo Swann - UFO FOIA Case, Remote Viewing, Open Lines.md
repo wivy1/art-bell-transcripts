@@ -1001,7 +1001,10 @@ Would our government lie to us, lack telling us the truth, deceive us, feed us d
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wild card line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:18:52] Art Bell:  
-The man said to be the man with the greatest natural ability in the areas we've been discussing, Ingo Swann, is my guest. A rare opportunity to look into the mind of the man who began it all. We'll be right back. All right. Once again, Ingo Swann and Ingo, welcome back. We were discussing the possibility of an you know a current program two or three black levels deep that would still be going on in this country, and you admitted it as at least a possibility. A mutual acquaintance of ours, John Alexander. You know him.
+The man said to be the man with the greatest natural ability in the areas we've been discussing, Ingo Swann, is my guest. A rare opportunity to look into the mind of the man who began it all. We'll be right back.
+
+[01:19:12] Art Bell:  
+All right. Once again, Ingo Swann and Ingo, welcome back. We were discussing the possibility of an you know a current program two or three black levels deep that would still be going on in this country, and you admitted it as at least a possibility. A mutual acquaintance of ours, John Alexander. You know him.
 
 [01:19:33] Ingo Swann:  
 Oh yeah.

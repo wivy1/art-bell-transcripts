@@ -122,6 +122,7 @@ Good to hear from you. Thanks.
 [00:23:22] Art Bell:  
 Good to hear you too, buddy. Take care, and see you tomorrow evening. And we will be back with Larry Schweiger in a moment.
 
+[00:23:30] Art Bell:  
 Once again, Larry Schweiger, and again, folks, you're listening to the Chief Executive Officer of the National Wildlife Federation. Larry, welcome back. Before we continue, you know, I have the opportunity to get little messages that are typed to me by the audience on a computer here as the show goes on, and I'm not going to read them on the air because I can't. I mean, not all of them, but some of them are just so poisonous. Anything that you know from the right, I guess it seems once they hear global warming or anything attached to it or anything like it or even the name Al Gore, boom, and they're so angry. What's this all about, anyway?
 
 [00:24:17] Larry Schweiger:  
@@ -644,7 +645,10 @@ Anyway, wild card line. I hope wild card line, you're on the air. Good morning,
 Hey, Art. God bless you. My name is Cornelius. I'm from Alexandria, Louisiana. I'm about 200 miles from New Orleans, and I wanted to tell you and the Coast to Coast listeners, Mr. Larry and George and your call screener Jason. God bless y'all. Y'all have been praying for us and stuff, so I really do appreciate that. Art, I had called you on the, you know, when you had your prediction line. I said the Saints would win the Super Bowl and it'd be the end of the world, and it looks like it's about happening. So I just wanted to say thank you, and we all appreciate you, Art.
 
 [02:05:19] Art Bell:  
-Right, thank you very much for the call, and take care. I guess I've gone through a transition in my life, and people have been listening to me for decades, have been along for that ride. But this whole environmental issue and what's going on in the world is what I think has pushed me in this direction. Let's say good morning. I believe on the international line, you're on the air with Larry Schweiger.
+Right, thank you very much for the call, and take care. I guess I've gone through a transition in my life, and people have been listening to me for decades, have been along for that ride. But this whole environmental issue and what's going on in the world is what I think has pushed me in this direction.
+
+[02:05:42] Art Bell:  
+Let's say good morning, I believe, on the international line. You're on the air with Larry Schweiger.
 
 [02:05:48] Caller 3:  
 Hello.
@@ -737,7 +741,7 @@ Hello.
 Yes, hello. Go ahead, sir.
 
 [02:16:29] Caller 6:  
-Okay. It's me. All right. Okay, Art. Well, I've been listening to you all night, and I disagree with most of the things you're saying, especially when you're slamming the Republicans. Now, I know when I make my statement, you're going to spin it in some way. So, what I'd like to do now is say, if anyone's really interested in this subject, that you get a book called Energy Victory by Robert Zubrin, Z-U-B-R-I-N. Read that book, and you'll see. It's called Energy Victory. You'll see that there's a very a solution to our environmental problems, our energy independence problems, our transportation problems, and it's American technology invented in the '70s. Brazil is using it to great success, but we are going. We're following all the failed models in the world. Cap and trade, all this baloney. All we have to do is legislate that every car sold in the United States is a flex fuel vehicle. That's a vehicle that runs either on gasoline, ethanol, or methanol, or any combination of three.
+Okay. It's me. All right. Okay, Art. Well, I've been listening to you all night, and I disagree with most of the things you're saying, especially when you're slamming the Republicans. Now, I know when I make my statement, you're going to spin it in some way. So, what I'd like to do now is say, if anyone's really interested in this subject, that you get a book called Energy Victory by Robert Zubrin, Z-U-B-R-I-N. Read that book, and you'll see. It's called Energy Victory. You'll see that there's a very a solution to our environmental problems, our energy independence problems, our transportation problems, and it's American technology invented in the '70s. Brazil is using it to great success, but we are going. We're following all the failed models in the world. Cap and trade, all this baloney. All we have to do is legislate that every car sold in the United States is a flex fuel vehicle. That's a vehicle that runs either on gasoline, ethanol, or methanol, or any combination of the three.
 
 [02:18:01] Art Bell:  
 All right, we're woefully short on time. I guess it's one of those things where you've got to read the book, and so I allowed you to get that out there. And I guess it's fine that people would read it. And I don't know if we're slamming Republicans; they're a big part of this country. It's just that God, we're headed in the wrong direction. And in fact, the Republicans are, to some degree, blocking legislation that could begin to head us in the right direction. But I'm also complaining about a president who could seize on this terrible tragedy as an opportunity to sit down with the American people and say, "Look, either we do this now, or else truly or else." From Manila in the Philippines another break point already.
@@ -811,7 +815,10 @@ So, you know, we've seen in the past when we pass the right kind of legal framew
 So, you know, in my mind, it's a matter of setting the policy in place first, and you know, we have a congressional system. We just need to make it work. It's up to us to be the lubricant to force our senators and house members to do the right thing. And once we do that, we'll see a tremendous opportunity for new jobs and for truly a green economy coming out of this dark age of carbon.
 
 [02:30:05] Art Bell:  
-Well, Larry, I think that's going to be the game, all right. It's just that I think the major player in the game is going to be closer to me here in the Philippines than to you there. Let's go to the oh, I guess perhaps the first time caller line. You're on the air.
+Well, Larry, I think that's going to be the game, all right. It's just that I think the major player in the game is going to be closer to me here in the Philippines than to you there.
+
+[02:30:17] Art Bell:  
+Let's go to the, oh, I guess perhaps the first-time caller line. You're on the air.
 
 [02:30:23] Caller 9:  
 Hi. Hi. Can you hear me?

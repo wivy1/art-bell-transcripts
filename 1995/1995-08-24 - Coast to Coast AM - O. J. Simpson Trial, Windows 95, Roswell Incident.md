@@ -2361,13 +2361,19 @@ Well, Alan, if you just got the catalog, then you look up in there and see the n
 Oh, are you saying you're ready to upgrade?
 
 [02:34:39] Art Bell:  
-Well, I've had this fax machine online now for about a year and a half, and I'll let somebody out out there do the math. But I get on average two to three hundred faxes a night, every night, and that's over a year and a half. So somebody out there do the math, and we'll find out how many faxes. I think that if it works at all anymore, it's a testimonial. Yeah. Yeah.
+Well, I've had this fax machine online now for about a year and a half, and I'll let somebody out out there do the math. But I get on average two to three hundred faxes a night, every night, and that's over a year and a half. So somebody out there do the math, and we'll find out how many faxes. I think that if it works at all anymore, it's a testimonial.
+
+[02:35:05] Caller 34 (Alan):  
+Yeah.
+
+[02:35:06] Art Bell:  
+Yeah.
 
 [02:35:06] Caller 34 (Alan):  
-Okay. Security wise, I heard you say. I've been running in and out by the radio, and I heard you say, "
+Okay. Security wise, I heard you say. I've been running in and out by the radio, and I heard you say, "Do the wild thing."
 
-[02:35:14] Art Bell:  
-Do the wild thing. It's 702-727-1295.
+[02:35:15] Art Bell:  
+It's 702-727-1295.
 
 [02:35:19] Caller 34 (Alan):  
 You said something.
