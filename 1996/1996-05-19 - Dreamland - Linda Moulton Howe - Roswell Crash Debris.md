@@ -29,7 +29,13 @@ You've been a middle person for me, and I really want to thank you because getti
 It is very difficult, Art, because you now are experiencing what for the last 16 years trying to find anybody with very credible professional credentials who would be willing to look at physical tissue and samples in the unusual animal deaths was difficult, and now having to deal with artifacts that may have come from a craft from someplace else is also difficult. And we are still experiencing the same syndrome that these professionals ask for and must remain anonymous in order to protect their positions in their work.
 
 [00:01:56] Art Bell (recording):  
-All right, how much can you how much can you tell us about the scientist? He's well credentialed, who examined this possible wreckage.
+All right, how much can you how much can you tell us about the scientist? He's well credentialed.
+
+[00:02:02] Linda Moulton Howe (recording):  
+Yes, he is.
+
+[00:02:03] Art Bell (recording):  
+Who examined this wreckage? Possible wreckage.
 
 [00:02:06] Linda Moulton Howe (recording):  
 Yes, and he is in a major Midwestern university. He has been helping me and several other investigators in several aspects of the phenomena for about seven years. His work is extremely good, well done, and he has been looking at the alleged Roswell UFO crash artifacts that you received last month.
@@ -74,7 +80,7 @@ Yeah, the five, and out of the ten pieces that you sent, eight of the ten had a 
 Yes.
 
 [00:06:48] Linda Moulton Howe (recording):  
-Now I'm going to have some other detailed remarks to make about the, we'll call it the blade and the vent. But first, I want to go to a sentence that is from the second communication that you now have out on the computer, and this is from the source who says, Granddad stated their own analysis. He's talking back in that he came in possession of these in 1974, but his grandfather who got them from the, I guess, the 1947 crash is what he's alleging. Granddad stated their own analysis of the sample indicated it as pure extract aluminum as a conductor for the electromagnetic fields created in the propulsion system. Unquote. And we'll stop there for a second. That sentence certainly seems to hold up. And they took the electron dispersive spectroscopy to every single one of the ten pieces and several parts of them. Now what they're doing in the EDS, you bombard with electrons and it knocks out electrons, kind of punches out the electrons. And those electrons have a very characteristic wavelength. They put out an X-ray when they fly out, and that X-ray has a very characteristic wavelength. And then you can tell exactly what the element is. Well, over and over and over again in every one of these, it was. is the phrase that is correct to use: greater than ninety-nine percent aluminum, and could not detect any other element. Because scientists are reluctant to say that anything is a hundred percent anything, because even putting your fingerprints or brushing it on soil can add something that might be picked up at one hundredth of a percent. Understand what I mean?
+Now I'm going to have some other detailed remarks to make about the, we'll call it the blade and the vent. But first, I want to go to a sentence that is from the second communication that you now have out on the computer, and this is from the source who says, Granddad stated their own analysis. He's talking back in that he came in possession of these in 1974, but his grandfather who got them from the, I guess, the 1947 crash is what he's alleging. Granddad stated their own analysis of the sample indicated it as pure extract aluminum as a conductor for the electromagnetic fields created in the propulsion system. Unquote. And we'll stop there for a second. That sentence certainly seems to hold up. And they took the electron dispersive spectroscopy to every single one of the ten pieces and several parts of them. Now what they're doing in the EDS, you bombard with electrons and it knocks out electrons, kind of punches out the electrons. And those electrons have a very characteristic wavelength. They put out an X-ray when they fly out, and that X-ray has a very characteristic wavelength. And then you can tell exactly what the element is. Well, over and over and over again in every one of these, it was, and this is the phrase that is correct to use: greater than ninety-nine percent aluminum, and could not detect any other element. Because scientists are reluctant to say that anything is a hundred percent anything, because even putting your fingerprints or brushing it on soil can add something that might be picked up at one hundredth of a percent. If you understand what I mean.
 
 [00:08:41] Art Bell (recording):  
 I do. Now, what does that mean? Now, for example, is there much terrestrial production done in pure aluminum, or is it usually for strength and alloy?
@@ -110,7 +116,7 @@ Not at this point, and the other question comes back to this fourth strange sent
 Answer is, of course, it's not magnetic. Aluminum is not magnetic. That's
 
 [00:13:07] Linda Moulton Howe (recording):  
-Right. So by next weekend, we may have a little bit more at least professional information about some of these questions. But at this point, Art, there is nothing that we can say that would confirm or deny that they are in fact extraterrestrial, other dimensional, time travel, or anything. It's aluminum, aluminum, aluminum, in shape, appear to have definitely been machined. Could they have been machined on the Earth? I am assuming definitely in this day and age they could have been 1947. Could that be, of course? We do not know, and all we've got to go by at this point are this man's two letters.
+Right. So by next weekend, we may have a little bit more at least professional information about some of these questions. But at this point, Art, there is nothing that we can say that would confirm or deny that they are in fact extraterrestrial, other dimensional, time travel, or anything. It's aluminum, aluminum, aluminum, in shape, appear to have definitely been machined. Could they have been machined on the Earth? I am assuming definitely in this day and age they could have been 1947. Could that be a source? We do not know, and all we've got to go by at this point are this man's two letters.
 
 [00:13:51] Art Bell (recording):  
 All right, and there's some chance that they impacted on something.
