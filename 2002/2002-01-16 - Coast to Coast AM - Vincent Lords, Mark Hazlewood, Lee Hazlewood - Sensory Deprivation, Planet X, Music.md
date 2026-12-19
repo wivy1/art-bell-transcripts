@@ -911,7 +911,13 @@ The song was written for a Nancy TV special in '67, I think it was, and they had
 Huh.
 
 [00:59:04] Lee Hazlewood:  
-That's what he mailed, and I said that's end, E N D N. I said, you know, I'm a Southerner. I say in and end the same way. Right. Oh, okay, then that's finally. So it went right on by; didn't make any difference.
+That's what he mailed, and I said that's end, E N D N. I said, you know, I'm a Southerner. I say in and end the same way.
+
+[00:59:12] Art Bell:  
+Right. Oh, okay, then that's fine, Lee.
+
+[00:59:14] Lee Hazlewood:  
+So it went right on by. It didn't make any difference.
 
 [00:59:16] Art Bell:  
 What about Phaedra?
@@ -956,7 +962,7 @@ And thanks for answering those very important questions. All right. Good night. 
 Well, so you hear him? Well, you know, when we named Mark, we weren't thinking about any special names. We just sort of slapped them down.
 
 [01:02:19] Mark Hazlewood:  
-Well, that's about it. I mean, everybody's named Bill or John or Mark. In school, always had another one of the same name.
+Well, that's about it. I mean, everybody that's named Bill or John or Mark in school always had another one of the same name.
 
 [01:02:27] Art Bell:  
 But Phaedra, that's awesome. Yeah, that's what you're talking about here. You know, it would be so easy to dismiss, and a lot of people do. They say, "Oh, you know, utter baloney." The problem I have with easily dismissing this is that we keep finding these ruins, like off the coast of Cuba, buildings, highways, pyramidal shapes. Now, off the coast of India, all over the world, we're beginning to find these things that would indicate that they were here and then gone, and unfortunately, the timelines work out just about right for it being something that comes round about every this often.
@@ -1229,7 +1235,7 @@ Well, I don't expect everyone to accept this. It will for the people that newly 
 It would if you believed it were true.
 
 [01:31:10] Mark Hazlewood:  
-It sure would. Yeah, if you reach that level of clarity, if you look at the subject close enough, that's what that's the process. I know it happened to me when I first developed the clarity. It took quite a while before you know I turned around and in a way embraced it and accepted it. It just changes so many things in your mind in life.
+It sure would. Yeah, if you reach that level of clarity, if you look at the subject close enough, that's what that's the process. I know what happened to me when I first developed the clarity. It took quite a while before you know I turned around and in a way embraced it and accepted it. It just changes so many things in your mind in life.
 
 [01:31:35] Art Bell:  
 Mark, maybe it's my mission in life ultimately to talk this baby in, and maybe that's what I'm here for.
@@ -1280,7 +1286,7 @@ All right.
 A lot of people much for them to understand the reality.
 
 [01:33:43] Art Bell:  
-A lot of people are going to want to start following the trail, you know they will be obviously curious enough, or worried enough, or concerned enough that they're going to want to start trying to find out for themselves whether this can be true. Now we've got a lot of links up on my website tonight, and everybody's going to have to make their own judgment. But there is a lot of information about what Mark's saying, and you need to do some reading before you, you know, cast this away as just baloney. So that would be a good place to begin. And ultimately, if somebody's really interested, you would suggest they get involved in this group, right?
+A lot of people are going to want to start following the trail, you know they will be obviously curious enough, or worried enough, or concerned enough that they're going to want to start to try to find out for themselves whether this can be true. Now we've got a lot of links up on my website tonight, and everybody's going to have to make their own judgment. But there is a lot of information about what Mark's saying, and you need to do some reading before you, you know, cast this away as just baloney. So that would be a good place to begin. And ultimately, if somebody's really interested, you would suggest they get involved in this group, right?
 
 [01:34:22] Mark Hazlewood:  
 That's correct. Also, there's another website there that lists about forty or fifty books as simply confirmation material for my text that is featured on top, and one of those books happens to be co-authored by a man by the name of Art Bell, The Coming Global Superstorm. I would I wouldn't suggest to go there to get it though.
@@ -1301,7 +1307,13 @@ Well, his first reaction was, you need to get on the Art Bell show.
 Did he really say that?
 
 [01:36:05] Mark Hazlewood:  
-Oh, absolutely, he did. I mean, and he's kept on saying that.
+Oh, absolutely.
+
+[01:36:06] Art Bell:  
+He did?
+
+[01:36:07] Mark Hazlewood:  
+I mean, and he's kept on saying that.
 
 [01:36:10] Art Bell:  
 Well, yeah, but I okay, but I don't mean.
@@ -1313,7 +1325,7 @@ And I'm serious. That was his first reaction. I mean, he didn't even he knew abo
 Maybe it was your only hope is Art Bell.
 
 [01:36:32] Mark Hazlewood:  
-That was his attitude. Get on the Art Bell show. The perfect format. He said.
+That was his attitude. Get on the Art Bell show. It's the perfect format, he said.
 
 [01:36:39] Art Bell:  
 Well, well, it is. It absolutely is the perfect format. He was dead right about that. So you know, I know a lot of people are headed to the links that we've got up there right now, including the one to your book. And they will. A lot of people, you know, they'll take it different ways. Some are going to be angry, Mark.
@@ -1322,10 +1334,10 @@ Well, well, it is. It absolutely is the perfect format. He was dead right about 
 Listen, I've gotten the most colorful emails imaginable.
 
 [01:37:00] Art Bell:  
-Yeah, I bet.
+Oh, I bet. Yeah, I bet.
 
 [01:37:01] Mark Hazlewood:  
-And by the way, I do not get upset at these people that approach me that way because when I was first introduced to this material, I fit in that category. I was my language is a little more colorful than even some of the ones that I've gotten, and I ignored it completely for several months. I mean, it just that's the nature of the first introduction to this material. All reactions are percolate, in my opinion.
+And by the way, I do not get upset at these people that approach me that way because when I was first introduced to this material, I fit in that category. I was my language is a little more colorful than even some of the ones that I've gotten, and I ignored it completely for several months. I mean, it just that's the nature of the first introduction to this material. All reactions are perfect, in my opinion.
 
 [01:37:31] Art Bell:  
 Okay. Well, then you're liable to get the range of them. I know that a lot of people in my audience know a lot about what you're talking about. That's a good thing. You're gonna sure get some of that, but I bet we get the full range. Anyway, we'll never know until we try. First time caller line, you're on the air with Mark Hazlewood. Hi.
@@ -1847,7 +1859,7 @@ Yeah, but what could we do to affect something of that size? I've had, you know,
 That they wouldn't be able to see it coming towards.
 
 [02:22:26] Art Bell:  
-No, no, they'd see it. That they could do nothing to affect
+No, no, they'd see it. That they could do nothing to affect it.
 
 [02:22:30] Caller 9:  
 Yeah, but I mean, I think that word should, you know, get out to the masses that you know something that this big is coming towards Earth and you know it's going to affect two thirds of the world population.
@@ -2021,7 +2033,7 @@ Yeah, this is John in Anchorage.
 Hello, John.
 
 [02:36:24] Caller 14 (John):  
-Yeah, I was wondering if Mark is familiar with the Granite Starship, written by Paul Coulbeck. I believe he had him on as a guest.
+Yeah, I was wondering if Mark is familiar with the Granite Starship, written by Paul Coulbeck. I believe you had him on as a guest.
 
 [02:36:32] Art Bell:  
 I sure did.
@@ -2042,7 +2054,7 @@ Well, there your theory parallels some of what I read in his book about a very o
 Yeah, yeah, 3,600 actually.
 
 [02:37:08] Art Bell:  
-That's very Sagan-like. I'm sorry. So anyway, the granite starship part of it. You want to explain that?
+That's very Sitchin-like. I'm sorry. So anyway, the granite starship part of it. You want to explain that?
 
 [02:37:17] Caller 14 (John):  
 Well, I guess it's conversations with aliens concerning the natures of the secrets of the universe. It has to do with this guy Daniel Hammer that gets abducted by aliens and they give him all this knowledge
