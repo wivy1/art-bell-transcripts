@@ -2798,7 +2798,13 @@ Thank you very much.
 Thank you very much for the call, sir. East of the Rockies, you're on the air with Kathleen Keating. Good morning.
 
 [02:37:01] Caller 14 (Bill):  
-Hello. Hello. Yes. Hi. Hi, Art.
+Hello.
+
+[02:37:02] Art Bell:  
+Hello.
+
+[02:37:02] Caller 14 (Bill):  
+Yes. Hi. Hi, Art.
 
 [02:37:03] Art Bell:  
 Hi.

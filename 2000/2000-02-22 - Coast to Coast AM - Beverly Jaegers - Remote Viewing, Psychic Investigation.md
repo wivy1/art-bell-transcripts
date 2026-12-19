@@ -1887,10 +1887,13 @@ Yes, it's what we're. well, I didn't exactly mean you. I was hoping she was stil
 [01:44:28] Art Bell:  
 Victim. Yeah, victim tattooed right across your forehead. First time calling a line. You're on the air with Beverly Jaegers. Hi.
 
-[01:44:34] Caller 5:  
-Hi. Yeah, I have a couple questions to ask you.
+[01:44:34] Beverly Jaegers:  
+Hi.
 
-[01:44:36] Art Bell:  
+[01:44:34] Caller 5:  
+Yeah, I have a couple questions to ask you.
+
+[01:44:36] Beverly Jaegers:  
 Sure. Where are you?
 
 [01:44:37] Caller 5:  
@@ -1954,7 +1957,7 @@ Wow, that's very inexpensive.
 I think it's miraculous.
 
 [01:47:21] Art Bell:  
-Yeah. If people would like to contact you by email, is there a way they can do that? And do you have a peel box or something or another?
+Yeah. If people would like to contact you by email, is there a way they can do that? And do you have a P.O. box or something or another?
 
 [01:47:30] Beverly Jaegers:  
 Yeah, it's on the website.
