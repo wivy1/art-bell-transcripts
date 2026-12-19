@@ -1545,7 +1545,13 @@ And it's the truth.
 And it has been since the dawn of time. So when you have been given extra knowledge and extra power, you're going to play with it. It's your responsibility to stay in balance.
 
 [01:55:23] Art Bell:  
-Yeah, but you're going to play with it. You're going to play. You're going to do exactly what most humans.
+Yeah, but you're going to play with it.
+
+[01:55:24] Evelyn Paglini:  
+But you're going to play with it.
+
+[01:55:25] Art Bell:  
+You're going to do exactly what most humans do.
 
 [01:55:27] Evelyn Paglini:  
 I played.

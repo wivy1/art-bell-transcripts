@@ -56,7 +56,13 @@ That's cold. That's cold, but it's not as cold as I'm telling you, man. It is in
 Oh, it does, and I've experienced that many a time here in this locale. I wanted to ask you, Art, if you've ever heard of the first thing I wanted to call your attention to is something called the Tree of Life. Do you know what the Tree of Life is? You know, it's the coconut tree.
 
 [00:20:31] Art Bell:  
-I've heard of that. The coco, all right, the coconut of course. Why should know that? Shouldn't I? Listen, I'm at a break point here. Can can you hold on whilst we? That pays for everything, you know. All right, stay right where you are. We'll be right back.
+I've heard of that. The coco, all right, the coconut of course. Why should know that? Shouldn't I? Listen, I'm at a break point here. Can can you hold on whilst we?
+
+[00:20:39] Caller 2 (Matt):  
+I would love to.
+
+[00:20:41] Art Bell:  
+That pays for everything, you know. All right, stay right where you are. We'll be right back.
 
 [00:20:46] Art Bell:  
 Yes, ladies and gentlemen, I'm back in the high desert, adjacent to Area 51, and I'm Art Bell. Great to be with you. Oh, that's right, from the Kingdom of Nye. If you missed the beginning of the program from the high desert and the great American Southwest, right around the corner from Area 51, I'm home, and yes, Airyn is with me, and all is well in the world, with the exception of the fact that I ought to be asleep right now, and I'm jet lagged, and I've got a cold. All those things aside, we have accomplished the unbelievable. In fact, we wanted to surprise everybody, and I think we achieved it. I only called a couple of friends and let them know very nearly at the last moment. Otherwise, this was a very closely held secret. Back to our East of the Rockies line. If you're still there, you're on the air again.
