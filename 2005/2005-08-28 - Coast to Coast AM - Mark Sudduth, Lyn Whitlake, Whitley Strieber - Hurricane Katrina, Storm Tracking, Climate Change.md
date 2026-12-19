@@ -929,7 +929,13 @@ Well, what they actually said was they had 65-foot waves around the eye wall,
 And this will-it's not built for that. That would take years to rebuild, and it's about half the Gulf of Mexico's production goes through there.
 
 [01:21:36] Art Bell:  
-Good Lord! All right. Well, thank you very, very much. I appreciate the call, and again, I suppose from that point of view, it is hitting us at an absolutely awful time, isn't it? Just when we're beginning to bend, not perhaps yet broken, with regard to oil and gas prices, something like this comes along. Actually, the least of our worries, though, right now, a city-a city, a very important city to the U.S., New Orleans. Its fate is literally in the air. Its fate at this hour is literally in the air. We could lose an old landmark city. I've never been there. The people who have love New Orleans, and to actually lose a city is unthinkable. To have a situation where 20 or 30 feet of water could be covering one of our major cities, where 1,200,000 people or a million people at least have left and will have nothing to come back to. All of this is almost unthinkable. What could happen to those who remain? Also unthinkable. Wildcard line, you're on the air. Hi. Hello. Wildcard line, are you there? Going once. Going twice.
+Good Lord! All right. Well, thank you very, very much. I appreciate the call, and again, I suppose from that point of view, it is hitting us at an absolutely awful time, isn't it? Just when we're beginning to bend, not perhaps yet broken, with regard to oil and gas prices, something like this comes along. Actually, the least of our worries, though, right now, a city-a city, a very important city to the U.S., New Orleans. Its fate is literally in the air. Its fate at this hour is literally in the air. We could lose an old landmark city. I've never been there. The people who have love New Orleans, and to actually lose a city is unthinkable. To have a situation where 20 or 30 feet of water could be covering one of our major cities, where 1,200,000 people or a million people at least have left and will have nothing to come back to. All of this is almost unthinkable. What could happen to those who remain? Also unthinkable. Wildcard line, you're on the air. Hi.
+
+[01:22:46] Caller 3:  
+Hello.
+
+[01:22:48] Art Bell:  
+Wildcard line, are you there? Going once. Going twice.
 
 [01:22:53] Caller 3:  
 Hello.
@@ -2087,7 +2093,10 @@ Okay. All right. I appreciate your call. Thank you very much. And that all sound
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:54:48] Art Bell:  
-It's a dreadful nightmare in progress right now, as this horrible hurricane, packing winds still of 150 miles an hour at this hour, moves toward New Orleans, Louisiana, and the associated coastline north at 15 miles an hour. It's a little bit faster. It's sped up a little bit. The pressure at 917 millibars, which is damn low, 28.8 North, 89.6 West. The exact I know a lot of you plot on a map, and it's beginning to happen. The winds they expected are beginning to occur now in the area. So we'll just watch it. Obviously, it's coming ashore a little faster than they thought it would. Let's see, 150, make that 90 miles rather south-southeast of New Orleans, and 15 miles an hour, and you can do the math. But you know, major portions of the storm are beginning to hit now. The network anchors I've been listening to are expressing fears that the levees in New Orleans will not hold. Of course, that was you know a fear all along, and I guess it's an appropriate time to say pray because there's nothing else to say, is there? Pray. As you know, on this program, we deal with a very great number of people who make predictions, whether it would be through remote viewing or what other, whatever other extra sort of sensory method of perceiving events. We have a lot of those kind of guests, many of them, and there's only one that I know that essentially called this. And you're welcome to, you know. You're welcome to go review the tapes for yourself. But Evelyn Paglini, I think, called it right down the line in terms of what was coming and what now is happening. I assume a lot of you are with us in the overnight hours, watching the coverage, listening to us, kind of hopping and skipping around the media. Generally, that's certainly what I do. I'm a news junkie, and so I kind of hop and skip around the media to find out what I can find out. I'm sure you're doing the same. And if you're hopping and skipping over us at the moment, welcome. We're talking to people in the area, people who have been affected or will be by this massive hurricane. First-time caller line, you're on the air. Hi. Hello.
+It's a dreadful nightmare in progress right now, as this horrible hurricane, packing winds still of 150 miles an hour at this hour, moves toward New Orleans, Louisiana, and the associated coastline north at 15 miles an hour. It's a little bit faster. It's sped up a little bit. The pressure at 917 millibars, which is damn low, 28.8 North, 89.6 West. The exact I know a lot of you plot on a map, and it's beginning to happen. The winds they expected are beginning to occur now in the area. So we'll just watch it. Obviously, it's coming ashore a little faster than they thought it would. Let's see, 150, make that 90 miles rather south-southeast of New Orleans, and 15 miles an hour, and you can do the math. But you know, major portions of the storm are beginning to hit now. The network anchors I've been listening to are expressing fears that the levees in New Orleans will not hold. Of course, that was you know a fear all along, and I guess it's an appropriate time to say pray because there's nothing else to say, is there? Pray. As you know, on this program, we deal with a very great number of people who make predictions, whether it would be through remote viewing or what other, whatever other extra sort of sensory method of perceiving events. We have a lot of those kind of guests, many of them, and there's only one that I know that essentially called this. And you're welcome to, you know. You're welcome to go review the tapes for yourself. But Evelyn Paglini, I think, called it right down the line in terms of what was coming and what now is happening. I assume a lot of you are with us in the overnight hours, watching the coverage, listening to us, kind of hopping and skipping around the media. Generally, that's certainly what I do. I'm a news junkie, and so I kind of hop and skip around the media to find out what I can find out. I'm sure you're doing the same. And if you're hopping and skipping over us at the moment, welcome. We're talking to people in the area, people who have been affected or will be by this massive hurricane. First-time caller line, you're on the air. Hi.
+
+[02:57:27] Caller 13 (Tom):  
+Hello.
 
 [02:57:29] Caller 13 (Tom):  
 Yeah, my name's Tom.
@@ -2633,117 +2642,129 @@ Yeah, it's unreal. What's happening is indeed unreal. It looks as though the eye
 So it was 30 degrees Celsius up here, and I was bitching all day, and now I feel bad.
 
 [03:26:07] Art Bell:  
-Yeah, I hear you're turning on the news. Hear that? All right. Thank you very, very much for the call. First-time caller line, you're on the air. Hello. Hello. Okay. Well, somebody's got their radio on, going once, going twice. Hello. Hello. Let's try it again. Hello. All right, we lost her. And do we have you? Hello there, Wildcard Line.
+Yeah, I hear you're turning on the news. Hear that? All right. Thank you very, very much for the call. First-time caller line, you're on the air.
 
-[03:26:30] Caller 25:  
+[03:26:11] Caller 25:  
+Hello.
+
+[03:26:13] Art Bell:  
+Hello. Okay. Well, somebody's got their radio on, going once, going twice. Hello. Hello. Let's try it again.
+
+[03:26:23] Caller 25:  
+Hello.
+
+[03:26:24] Art Bell:  
+All right, we lost her. And do we have you? Hello there, Wildcard Line.
+
+[03:26:30] Caller 26:  
 Hello.
 
 [03:26:31] Art Bell:  
 Yes, hello.
 
-[03:26:32] Caller 25:  
+[03:26:32] Caller 26:  
 You can hear me.
 
 [03:26:33] Art Bell:  
 I hear you.
 
-[03:26:34] Caller 25:  
+[03:26:34] Caller 26:  
 I thought that was. I thought we talked about it a minute ago. I had a couple of comments.
 
 [03:26:39] Art Bell:  
 Sounds like you're outside in the wind.
 
-[03:26:41] Caller 25:  
+[03:26:41] Caller 26:  
 I well, and I'm in Pensacola, Florida, and you can hear it.
 
 [03:26:45] Art Bell:  
 I can hear it.
 
-[03:26:46] Caller 25:  
+[03:26:46] Caller 26:  
 Miles, we're 200 miles from New Orleans.
 
 [03:26:47] Art Bell:  
 Yeah, so you're getting a pretty brisk breeze right now.
 
-[03:26:51] Caller 25:  
+[03:26:51] Caller 26:  
 Yeah, and they say it's going to get worse. And I had a couple of comments. You know, we've been through two tropical storms and two hurricanes since September of last year. We someone called earlier, and they were talking about Ivan, and this city was devastated, and it was a category three, a high three. But you know, I can only imagine what New Orleans is going through. And as bad as it is right now, those people, my house is still damaged. I mean, it's been a year, and my house is still damaged from Ivan. So those people are. This is just beginning for them. And the caller who made the comment about this is because of sin, and I just I can think of nothing that I did in my life that would have caused me to have spent the last year living and not me, but my child having to live in the situation that we're living in.
 
 [03:27:56] Art Bell:  
 I just don't buy into that whole theory, ma'am.
 
-[03:27:58] Caller 25:  
+[03:27:58] Caller 26:  
 Oh, it's just you know we're here. People are entitled to their beliefs.
 
 [03:28:02] Art Bell:  
 Exactly, exactly what I was going to say. We're here as talk radio to allow people to express those kind of beliefs, but I don't buy into it, and obviously you don't either.
 
-[03:28:11] Caller 25:  
+[03:28:11] Caller 26:  
 I know, and the guilt. There may be people who do, but I can't make myself believe that there's anything that any woman in any city has done to cause this. And the other comment that I had, and it's nothing against that caller, but someone had sort of criticized the mayor of New Orleans. I believe it was mayor earlier about not getting the word out fast enough.
 
 [03:28:38] Art Bell:  
 Well, not making the decision for mandatory fast enough. She was criticizing, yes.
 
-[03:28:43] Caller 25:  
+[03:28:43] Caller 26:  
 I know, and that may very well be, but at the same time, we've been through these storms. I've lived here for 40 years in Pensacola, and we've been through these storms over and over and over. And they say they're going to hit, they don't. And you pack, and it's gotten where every seems like every two months we spend $150 to $200 preparing for storms, and then they don't come. And it's almost you're not disappointed, but it's almost like we did it again. But
 
 [03:29:12] Art Bell:  
 I know
 
-[03:29:13] Caller 25:  
+[03:29:13] Caller 26:  
 Since Ivan, this city has been out of gas. I mean, we have our gas lines for two or three days have been. I mean, you'd have to wait for gas. It took us losing our part of our city, and still we're still recovering. It took us to open our eyes to say, "Okay, we don't need somebody to tell us get out." This is 175 mile an hour winds. No one should have to tell us to prepare.
 
 [03:29:46] Art Bell:  
 Okay, well that also is true. But thank you. Somebody has to tell you to prepare, and I can only imagine going back to the decision that had to be made, the incredible dynamics that went into that decision to order a mandatory evacuation of a major American city. My God, to make such a decision alone is there's so many angles to it, so many potential liabilities and problems that it's just a heroic thing to even come to that kind of decision. In a in one way of looking at it, certainly. East of the Rockies, you're on the air. Hello.
 
-[03:30:25] Caller 26:  
+[03:30:25] Caller 27:  
 Hi, East of the Rockies.
 
 [03:30:26] Art Bell:  
 Yes, sir.
 
-[03:30:26] Caller 26:  
+[03:30:26] Caller 27:  
 Hi. We it's a pleasure to talk to you. I wish it was under happier circumstances, and I'll be brief. I'm calling from Athens, Georgia, but they are saying that we will have outer feeder bands and the possibility of isolated tornadoes here in North Georgia.
 
 [03:30:42] Art Bell:  
 Yes.
 
-[03:30:43] Caller 26:  
+[03:30:43] Caller 27:  
 And I would like to say one quick thing that we hope and be prepared in the future for the people and also the little souls, the four-legged souls and the thin souls, the animals and the dogs that will need help after this disaster. And the best of luck to everybody. And I just wanted to call and say that the effects are going to be quite large. And we've had floods from several of the storms that we've this deluge of rough storms we've experienced flooding here and tornadoes and a lot of damage here in Georgia as well. But our hearts and prayers go out to these people down in the Gulf because they all need it.
 
 [03:31:30] Art Bell:  
 They all need it indeed. Thank you very very much. Yes, prayers. That's all there is right now is prayers and they are a force. I don't think you find too many people who would disagree with that. That prayers are a force. It may be a force associated with that other force we're examining. They may in fact be synonymous, but they are a force. It's real. First-time caller line, you're on the air. Hello.
 
-[03:31:56] Caller 27 (Ted):  
+[03:31:56] Caller 28 (Ted):  
 Yes. Good morning.
 
 [03:31:57] Art Bell:  
 Good morning.
 
-[03:31:59] Caller 27 (Ted):  
+[03:31:59] Caller 28 (Ted):  
 I'm Ted here in Butte La Rose, Louisiana, on the Atchafalaya River, which is the old Mississippi floodway where they built the dam. I wanted to answer that caller's question. He was comparing earlier. He was comparing apples and oranges. What's happening now has no bearing on whether or not there's a spillway above New Orleans, which there is. There's quite an extensive flood control program, but that's for in the spring whenever all the snow melts up north and comes down the Mississippi.
 
 [03:32:37] Art Bell:  
 Okay.
 
-[03:32:37] Caller 27 (Ted):  
+[03:32:37] Caller 28 (Ted):  
 And when you buy property here in Louisiana, one of the first things that you have to go in front of a lawyer for one thing, and one of the first things they look right at you and they say, now you understand that before we let New Orleans flood, we will flood the entire west, you know, rest of the state, and so you shake your head in agreement. Obviously, if you want to live here and you want to own something, and so, you know, what's going to happen to New Orleans, it looks like I'm sitting here watching it now, is that they're going to get the backflow. They're going to get the backhand of this. Thank goodness. And it's actually going to push water out of Lake Pontchartrain over into New Orleans. If people can understand, if you took a saucer or took a bowl and filled your bathtub up to the edge of that bowl,
 
 [03:33:30] Art Bell:  
 Yes.
 
-[03:33:30] Caller 27 (Ted):  
+[03:33:30] Caller 28 (Ted):  
 And then put you know, then tried to live in that bowl. So, but anyway, that yeah, there is a spillway and there's an extensive flood control program, but that's not what's going on this morning. I just looked outside and the banana leaves are just now starting to sway a little bit. But I imagine within the next two or three hours, we're only about 70 miles west of New Orleans, and I imagine here in the next few hours, my things are going to get pretty interesting.
 
 [03:33:58] Art Bell:  
 Pretty rough, yeah.
 
-[03:34:00] Caller 27 (Ted):  
+[03:34:00] Caller 28 (Ted):  
 Yeah.
 
 [03:34:00] Art Bell:  
 Do you is it your opinion, sir, that they won't hold? That New Orleans will end up getting flooded? Is that what's about to happen?
 
-[03:34:09] Caller 27 (Ted):  
+[03:34:09] Caller 28 (Ted):  
 Oh, you know, that's. I really don't know. I've spent a lot of time in New Orleans, and you stand there and you look up at those massive levees that they've built, and those massive gates and everything, and you think, how could the water possibly get that high? But then when you sit and you look at the force that's getting ready to come down on their head in just an hour and a half or two hours from now. Then you start to question. You know, maybe you start second guessing yourself. I just don't really have any kind of an educated opinion of whether it's going to hold or not. It's going to be by the skin of their teeth if it does.
 
 [03:34:57] Art Bell:  

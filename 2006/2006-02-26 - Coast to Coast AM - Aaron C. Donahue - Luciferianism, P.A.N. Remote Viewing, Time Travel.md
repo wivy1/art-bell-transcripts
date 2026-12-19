@@ -293,7 +293,13 @@ Maybe they blew. Maybe they blew in.
 I I wish I could have been hearing your show after the storm. On anything else that other people might have seen.
 
 [00:25:16] Art Bell:  
-Well, let's ask. You know, we've got we've got people listening all over that area, sir. So let's throw it out. Anybody else in the path of that horrible storm begin to see anything unusual after its passage east of the Rockies? You're on the air. Hi. Hello.
+Well, let's ask. You know, we've got we've got people listening all over that area, sir. So let's throw it out. Anybody else in the path of that horrible storm begin to see anything unusual after its passage? East of the Rockies, you're on the air.
+
+[00:25:30] Caller 5 (Glenn):  
+Hi.
+
+[00:25:32] Art Bell:  
+Hello.
 
 [00:25:33] Caller 5 (Glenn):  
 Hello, Art.
