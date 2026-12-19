@@ -3137,7 +3137,7 @@ For the show.
 [03:10:37] Art Bell:  
 I should do that, so we could broadcast the whole thing right here. Wouldn't that be cool? Still, you've got to get the video. You've got to see the expression on this colonel's face as he's forced to talk about time compression. Time compression. You know, people, they forget dates. A decade here, a decade there. They just, you know, it all gets muddled over together, spun together. I think that's a phrase he used. I'm Art Bell from the High Desert. This is CBC.
 
-[03:11:57] Announcer (recording):  
+[03:11:57] Ross Mitchell (recording):  
 702-727-1295, 702-727-1295. 702-727-1222, 702-727-1222. Now, here again, Art Bell.
 
 [03:12:25] Art Bell:  

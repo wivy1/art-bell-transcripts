@@ -1213,7 +1213,7 @@ Oh, I'm sorry. I had the wrong number.
 [01:17:44] Art Bell:  
 All right. Take care. West of the Rocky—
 
-[01:17:46] Recorded voice:  
+[01:17:46] Unknown Speaker 1 (recording):  
 Call the Wildcard lines, area 702-727-1295.
 
 [01:17:52] Art Bell:  

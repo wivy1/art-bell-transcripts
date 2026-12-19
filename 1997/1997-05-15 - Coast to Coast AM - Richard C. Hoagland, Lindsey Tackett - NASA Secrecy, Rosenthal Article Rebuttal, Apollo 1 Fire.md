@@ -1813,5 +1813,5 @@ Our question is, which is it?
 [02:39:30] Art Bell:  
 Which is it, indeed? All right, Richard. Hold it right there, and we'll be right back. We're at the bottom of the hour. Clock says we must stop. This is CBC.
 
-[02:39:46] KSTP Station ID (recording):  
+[02:39:46] Unknown Speaker 3 (recording):  
 The Talk Station, AM 1500, KSTP.

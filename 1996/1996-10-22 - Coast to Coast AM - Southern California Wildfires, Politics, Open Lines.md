@@ -2102,7 +2102,7 @@ You bet.
 [01:32:31] Art Bell:  
 Take care. First time caller line, you're on the air.
 
-[01:32:35] Recorded voice:  
+[01:32:35] Unknown Speaker 3 (recording):  
 First-time callers, call area 702-727-1222.
 
 [01:32:40] Caller 33 (Jim):  

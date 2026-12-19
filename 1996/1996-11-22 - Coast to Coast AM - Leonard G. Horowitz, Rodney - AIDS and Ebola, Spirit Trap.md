@@ -4,7 +4,7 @@
 **Guests:** Leonard G. Horowitz, Rodney  
 **Topics:** AIDS and Ebola, Spirit Trap
 
-[00:00:00] KABC station announcer:  
+[00:00:00] Unknown Speaker 1:  
 Talk Radio 790 KABC presents Coast to Coast AM with Art Bell.
 
 [00:00:16] Art Bell:  

@@ -1276,7 +1276,7 @@ Ken Johnston, Junior, Senior, will be with us. Ken, of course, is a NASA veteran
 [01:38:01] Art Bell:  
 All right, hold it right there. We'll be right back, and when we get back, folks, we're going to be talking about Egypt. So buckle down. Trust me, it will take your breath away. This is CBC.
 
-[01:38:33] KSTP Station ID:  
+[01:38:33] Unknown Speaker 1:  
 The talk station, AM 1500, KSTP.
 
 [01:39:21] Ross Mitchell (recording):  
