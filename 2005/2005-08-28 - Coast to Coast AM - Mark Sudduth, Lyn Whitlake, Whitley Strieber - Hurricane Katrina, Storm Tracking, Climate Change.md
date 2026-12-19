@@ -2383,7 +2383,7 @@ Coast to coast, and worldwide on the Internet, this is Coast to Coast AM with Ar
 [03:15:57] Art Bell:  
 It is. And remember, folks, I'm reserving three of these lines away for people in the affected area only. First-time caller, 775-727-1222. The wild card line, 775-727-1295. And east of the Rockies, 1-800-825-5033. Now, if you're calling on any other line, you're welcome, and we'll certainly take your comments. But for obvious reasons, we're trying to keep it to those in the particular affected area and get an idea as best we can from you. What's going on? What it's when you know what it is like right now? What you're experiencing? We're getting to that point in the program. Fifth hour of the show underway.
 
-[03:16:46] Unknown Speaker:  
+[03:16:46] Unknown Speaker 1:  
 With int...
 
 [03:16:58] Art Bell:  
