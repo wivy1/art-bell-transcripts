@@ -431,7 +431,7 @@ And but that's all I would be able to do. And then and then for and ask for and 
 Nine one one.
 
 [00:31:46] Caller 1 (Sharon):  
-But but not to think that I alone. What makes me think that I alone would be able to to do something?
+But but not to think that I alone. What makes me think that I alone would be able to to do something extraordinary?
 
 [00:31:54] Art Bell:  
 I understand. No, Sharon, I get it. But but my guest does. Thank you, Sharon. Was actually a good call. I thought she was headed down the road of either telling me she was a witch or that she had you know lethal weapons. So, but but with witchcraft, you actually can accomplish these things, and that is what I call a serious witch. And I, I've got to say, you are a serious witch. You're, you said twenty four years at it.
@@ -1348,7 +1348,10 @@ Puyallup up, Washington. Pull you up. Yeah, I'm familiar with it. All right. Wel
 Awesome. Thank you, Art.
 
 [01:30:12] Art Bell:  
-Right. Take care. And that's that's the way you do it. Get close to the the computer. Get it set up, and you're all set. Now, I'm seeing it suggested to me that she unplugged the USB headset that she's got plugged in and plug it back in again. Maybe it is a USB connected problem. Weird. On the phone, you're on the air. Hello.
+Right. Take care. And that's that's the way you do it. Get close to the the computer. Get it set up, and you're all set. Now, I'm seeing it suggested to me that she unplugged the USB headset that she's got plugged in and plug it back in again. Maybe it is a USB connected problem. Weird.
+
+[01:30:33] Art Bell:  
+On the phone, you're on the air. Hello.
 
 [01:30:36] Caller 8:  
 Yeah, I was just curious if she had ever dealt with a demonic any possession in her travels.
@@ -1672,7 +1675,7 @@ Ground and center.
 Yes, that's right. Scott, hello. You're on with Debbie.
 
 [01:45:59] Caller 12 (Scott):  
-Hi, Debbie.
+Hi. Is that me?
 
 [01:46:00] Art Bell:  
 That's you.
@@ -1861,7 +1864,7 @@ Yes, I believe in it. In a big black kitty.
 There you go. Let's go to Seattle, Washington, on the phone. Hi.
 
 [01:54:44] Caller 14:  
-Hey, Art. Honor to talk to you, and I think she's a good witch, and I wanted to tell you one thing.
+Hey, Art. It's an honor to talk to you, and I think she's a good witch, and I wanted to tell you one thing.
 
 [01:54:51] Art Bell:  
 Yes,
@@ -1969,7 +1972,10 @@ Good. Is it Midnight Fans you're going on?
 Midnight Fans. It's I'm sorry, Art Bell Fans under cover of the night. It's Larkin Walkins Group. Okay. Love you, Larkin. Thank you again.
 
 [02:02:31] Art Bell:  
-All right. Well, there are a bunch of different groups out there, like there are different covens, and so I'm sure this is fine, but be careful. There, there is another one that I deal with quite frequently called BellGab. They too probably worship the devil or or cats, and I'm not suggesting you worship the devil, but but maybe cats. Anyway, let's go to Torch. Torch Wood. Is that really your name?
+All right. Well, there are a bunch of different groups out there, like there are different covens, and so I'm sure this is fine, but be careful. There, there is another one that I deal with quite frequently called BellGab. They too probably worship the devil or or cats, and I'm not suggesting you worship the devil, but but maybe cats.
+
+[02:02:54] Art Bell:  
+Anyway, let's go to Torch. Torch Wood. Is that really your name?
 
 [02:03:01] Caller 16 (Torch):  
 Yep.
@@ -2182,7 +2188,10 @@ My experience was not good. That's all I'll say about it. It was not good, and i
 I completely agree with you. Intent is everything.
 
 [02:13:40] Art Bell:  
-Okey doke. Then she may be okay. Quake guy, whoever this would be, you're on the air.
+Okey doke. Then she may be okay.
+
+[02:13:42] Art Bell:  
+Quake guy, whoever this would be, you're on the air.
 
 [02:13:46] Caller 19 (Quake Guy):  
 Hello there, Art.
@@ -2191,7 +2200,7 @@ Hello there, Art.
 Okay, back back away from your microphone a little bit. You're too loud.
 
 [02:13:50] Caller 19 (Quake Guy):  
-Ah, sorry about that.
+Ah, sorry about that. Is that a bit better?
 
 [02:13:51] Art Bell:  
 Much better. Thank you.

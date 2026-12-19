@@ -1402,13 +1402,19 @@ And most scientists are just journeymen. You know, they're doing pretty routine 
 Well, let us get philosophical for a moment. If contact was made, no matter how it came, whether it came as a SETI signal or it came through some sort of actual contact from another civilization. How do you think it would be handled by the masses? You know, there's the old Brookings report suggestion of how it might unfold, not so pleasantly.
 
 [01:37:46] David Darling:  
-Yeah, I guess it would depend on the nature of it. You know, I mean, if it was, you know, the old classic of the flying saucer landing on the White House lawn. You know, obviously it's sensational, and but even so, even if that happened, you'd still get this period of uncertainty. You know, is it really an alien spaceship? Is it somebody filming a movie? Is it a hoax? You know, there's always, you know, and the media would get it, and all of a sudden it would be everywhere. A little bit like the SETI story.
+Yeah, I guess it would depend on the nature of it. You know, I mean, if it was, you know, the old classic of the flying saucer landing on the White House lawn. You know, obviously it's sensational, and but even so, even if that happened, you'd still get this period of uncertainty. You know, is it really an alien spaceship? Is it somebody filming a movie? Is it a hoax? You know, there's always, you know, and the media would get it, and all of a sudden it would be everywhere. A little bit like the SETI story that we had.
 
 [01:38:14] Art Bell:  
-Well, happened today, I'm sure the president would claim that we've met a new civilization, and Kerry would say it's a big stunt.
+Well, if it happened today, I'm sure the president would claim that we've met a new civilization, and Kerry would say it's a big stunt.
 
 [01:38:20] David Darling:  
-Exactly. Yeah, it would be manipulated somehow. You betcha. Absolutely. And of course, with it being election year, that's exactly how the public would. Yeah,
+Exactly. Yeah, it would be manipulated somehow.
+
+[01:38:24] Art Bell:  
+You betcha.
+
+[01:38:25] David Darling:  
+Absolutely. And of course, with it being election year, that's exactly how the public would view it. Yeah.
 
 [01:38:33] Art Bell:  
 That's right.
@@ -2264,7 +2270,7 @@ And I wonder if at some point there might not come a day where we can find a con
 Yeah, well, I would think that's where it would be. You know, you'd have to be able to trace the origin of everything, including consciousness, right down to that level. And I would think that is where any kind of possibility for free will goes because if you treat the brain just as a machine, you're going to end up with well, you know, we don't really have free will. It's just the brain picking through its motions and coming up with whatever response is appropriate at the time. We don't have any say in it, you know.
 
 [02:36:57] Caller 15:  
-Right, kind of that Newtonian thing.
+Right. So I'm just saying, it's kind of that Newtonian thing.
 
 [02:36:59] David Darling:  
 Yeah. So attention. You know, I'm not sure if free will exists in the in truly in the sense that it is free or not, or whether it's kind of just something that arrives and we think it's free will, but it's not. It's already been decided ahead of time.

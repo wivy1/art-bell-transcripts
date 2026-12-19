@@ -1694,13 +1694,13 @@ Hi, Robert.
 Hi, Dennis.
 
 [02:22:04] Caller 11 (Dennis):  
-Great movie I saw tonight.
+Great movie. I saw it tonight.
 
 [02:22:06] Art Bell:  
 Oh, thank you.
 
 [02:22:06] Caller 11 (Dennis):  
-Kind of alarming, but I'm with you guys 100%. I'm a longtime listener, and I just wanted to know if the scenario you're talking about does that have to do solely with Yellowstone blowing up, or and if Yellowstone blows up, am I safe in Palm Springs, or should because the United States is
+It's kind of alarming, but I'm with you guys 100%. I'm a longtime listener, and I just wanted to know if the scenario you're talking about does that have to do solely with Yellowstone blowing up, or and if Yellowstone blows up, am I safe in Palm Springs, or should because the United States is
 
 [02:22:27] Art Bell:  
 All right? Well, hold it. Wait, wait for your answer. Let's see. Okay. Does well? No. The larger picture on the ice age. Well, does it have to do with it, Robert?

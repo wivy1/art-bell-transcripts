@@ -1682,7 +1682,13 @@ Let me answer the first one. Can I answer the first one and then tell me the sec
 The second-
 
 [02:19:37] Art Bell:  
-No, no, no. Hold on, caller. Let him answer number one. Go ahead.
+No, no, no.
+
+[02:19:37] Anthony Rizzi:  
+Let me answer number one.
+
+[02:19:38] Art Bell:  
+Hold on, caller. Let him answer number one. Go ahead.
 
 [02:19:40] Anthony Rizzi:  
 Okay. So number one, the Doppler shift is really it's an interesting thing. It's a good question because the Doppler shift is really a different thing than the dilation we're talking about. And it's it takes usually it takes students a while to sort that out. And I'm not sure how many people really ever sort it out. It's one of those things that kind of takes you have to fiddle with it a while. But what because the way you can see it though in a little bit is that in sound like with the train going by you hear that as the train is coming towards you the whistle gets goes higher in pitch and as it goes away from you it goes lower in pitch. That's the Doppler effect that you're referring to. That happens as well, but on top of it, there's the time dilation. So then your second question?

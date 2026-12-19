@@ -1724,10 +1724,10 @@ Well, isn't that just scaring the food?
 Well, it's not scaring the food; it's notifying the food and allowing it to go into this defensive posture to where it doesn't feel the pain.
 
 [01:58:37] Art Bell:  
-Well, I think that's very
+Well—
 
 [01:58:39] Cleve Backster:  
-Basis, very likely of saying blessings.
+I think that's the very basis, very likely, of saying blessings.
 
 [01:58:42] Art Bell:  
 But still, it's the long kiss goodbye. I mean, it's notification that hey, jig is up.

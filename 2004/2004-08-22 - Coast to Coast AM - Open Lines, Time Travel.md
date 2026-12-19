@@ -1330,7 +1330,7 @@ And I just wrote that off as instinct. I guess you know she woke up and was frea
 Oh, really?
 
 [01:56:23] Caller 19 (Peter):  
-Yeah.
+Yeah, that's a good idea.
 
 [01:56:24] Art Bell:  
 Well, what a way to tell you, huh?
