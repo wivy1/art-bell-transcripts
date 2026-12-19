@@ -79,10 +79,11 @@ All right, with those being the parameters, area code two one five four nine one
 [00:07:54] Linda Moulton Howe:  
 Now I'd like to share with you a portion of a conversation with farmer Dennis Clayborn, who lives in Garnett, Kansas. He found one of his cows mutilated with the classic bloodless excisions of ear, eye, tongue, genitals, and rectum. The first was August 31st. The second was a young heifer, a little over a year old, found on June 21st in his farm in Garnett, Kansas. And when we pick up this particular part of the interview, I'm asking him about the comparison between the two mutilations on his farm.
 
+[00:08:32] Linda Moulton Howe (recording):  
 Yeah. And the other one, how similar was the August 31st mutilation to this new young heifer this week?
 
 [00:08:41] Dennis Clayborn (recording):  
-The exact same mutilation. There was no difference.
+It was the exact same mutilation. There was no difference.
 
 [00:08:42] Linda Moulton Howe (recording):  
 Everything was the same?
@@ -1288,10 +1289,10 @@ No, he doesn't have to tell me anything. He just asked for the declaration. Just
 Send a self -
 
 [01:45:53] Michael Lindemann:  
-He can tell me if he wants to, but I don't - He doesn't have to tell me.
+He can tell me if he wants to, but I don't - He doesn't have to tell me anything.
 
 [01:45:54] Art Bell:  
-Send a self-addressed stamped envelope, and that's all you need to, ma'am.
+Send a self-addressed stamped envelope, and that's all you need to do, ma'am.
 
 [01:45:57] Caller 10:  
 Okay. Then the second thing I needed to tell is there was a woman from - I've had a long time trying to get through to you. There's a woman from Portland that saw some circles in the land. And I don't know if I can get her phone number or if I can just report that on the phone here.
@@ -1300,17 +1301,17 @@ Okay. Then the second thing I needed to tell is there was a woman from - I've ha
 Well, do you mean the, the crop circles that have been reported in the Portland area over the last couple of weeks? The recent report?
 
 [01:46:17] Caller 10:  
-Yeah, because in Wisconsin, back in, I think it was about '89 or 1990, they were having a lot of crop circles in their land too, and they sounded dignified, like this former caller that just called and thought it was a bunch of crap that there were UFOs. It was a small town and a lot of dignified folks, and they, they saw these circles and they saw circles in their croplands.
+Yeah, because in Wisconsin, back in, I think it was about '89 or 1990, they were having a lot of crop circles in their land too, and they sounded dignified, like this former caller that just called and thought it was a bunch of crap that there were UFOs. It was a small town and a lot of dignified folks, and they, they saw these vessels and they saw circles in their croplands.
 
 [01:46:48] Art Bell:  
-All right, thank you. Yes, we're very well aware the Portland crop circles, aren't we, Michael?
+All right, thank you. Yes, we're very well aware of the Portland crop circles, aren't we, Michael?
 
 [01:46:53] Michael Lindemann:  
 Yes, we are. But I think it's important to note, first of all, the crop circles have been occurring in this country, in quite a few different states from time to time over the last number of years. It's not just an English phenomenon, of course.
 
 Now we also have to say that we now know from the English experience that some crop circles, including some of the very unusual, large, highly ornate crop formations are hoaxes. It is possible to hoax some of these, but it is also next to impossible, according to our best information, to hoax some of the features of a genuine circle, such as the work of Dr. W. C. Levengood out of Pinelandia Labs, the work that he's done showing the changes in the, in the cell pit structure, showing changes in growth rates, showing in germination rate, various changes, even changes in the electromagnetic behavior of the, of the, of the plant materials. Saying that this is the stuff that can't be hoaxed. It takes real work to test this stuff.
 
-Now that testing has not been done, to my knowledge, on the Oregon material. But Linda mentioned earlier that she's trying to get some samples to be able to find that out.
+Now that testing has not been done, to my knowledge, on the Oregon material. But Linda mentioned earlier that she's trying to get some samples. It would be important to find that out.
 
 [01:47:57] Art Bell:  
 That's right. I'm sure it's on the way. On the toll-free line, you're on the air with Michael Lindemann. Good evening.
@@ -1594,7 +1595,7 @@ Can I comment on that?
 Yeah, please go right. It's a good one. And by the way, some of the people he mentioned are not at the center of the scientific community investigating this phenomenon. That is true. Go ahead, Michael.
 
 [02:03:25] Michael Lindemann:  
-All right. Bottom line, I have great respect for Jacques Vallée. Jacques Vallée is an important, you might say, an almost a dissident voice in, in UFO research today. But he, but he operates at an almost unique level of subtlety, and for that reason, he cannot be ignored. Even if he is making statements that make everybody angry, and he does that on a regular basis, but the fact is that Dr. Vallée is basically saying our, our analysis tends to be too simplistic, too linear, too Western scientific. We are trying too hard to squeeze a round peg in a square hole. This ufology business is not a bunch of aliens that look approximately like us driving around in Toyota spacecraft. It isn't like that at all.
+All right. Bottom line, I have great respect for Jacques Vallée. Jacques Vallée is an important, you might say, an almost a dissident voice in, in UFO research today. But he, but he operates at an almost unique level of subtlety, and for that reason, he cannot be ignored. Even if he is making statements that make everybody angry, and he does that on a regular basis, but the fact is that Dr. Vallée is basically saying our, our analysis tends to be too simplistic, too linear, too Western scientistic. We are trying too hard to squeeze a round peg in a square hole. This ufology business is not a bunch of aliens that look approximately like us driving around in Toyota spacecraft. It isn't like that at all.
 
 He says it's much more complicated, much more subtle, and he's right. I'm convinced he's right. Now that does not mean that everything he says is right. I think Dr. Vallée takes potshots sometimes because he's aggravated at the stupidity of some ufologists. So I would say read his book with respect, but also take it with a grain of salt. Revelations, in particular, is a book flawed by a number of simple factual inaccuracies, which he has had the graciousness to, to cop to on a few occasions. But Dr. Vallée, if nothing else, has done us a service by saying, "Look, it isn't all that simple." Guess again, and he's also pointed out that there may be a control system operating in which the aliens themselves are manipulating our perception of who they are.
 
@@ -1662,7 +1663,7 @@ Dan from the University District asked Michael, I guess, on another occasion abo
 All right.
 
 [02:08:22] Michael Lindemann:  
-Sorry about the what?
+I'm sorry about the what?
 
 [02:08:23] Art Bell:  
 The reptiles.
