@@ -1412,7 +1412,13 @@ Well, people tend to comment, gee, you know, we hear the same thing from Dolores
 Yeah.
 
 [01:44:46] Art Bell:  
-And that would validate the whole thing, in my opinion. East of the Rockies, you're on the air with Dolores Cannon. Hello. Yes. Hello.
+And that would validate the whole thing, in my opinion.
+
+[01:44:51] Dolores Cannon:  
+I thought it would be very suspicious if it was contradictory.
+
+[01:44:54] Art Bell:  
+Precisely. East of the Rockies, you're on the air with Dolores Cannon. Hello. Yes. Hello.
 
 [01:44:59] Caller 9:  
 I want to know, has Nostradamus ever said anything about the New World Order or anything like that?

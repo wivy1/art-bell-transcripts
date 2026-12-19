@@ -1401,13 +1401,19 @@ Where are you, sir?
 I'm in Salt Lake City.
 
 [01:44:48] Art Bell:  
-Okay. C N R. Okay, C N R. Yes, sir.
+Okay. KCNR. Okay, KCNR. Yes, sir.
 
 [01:44:52] Caller 19:  
 Did you know that the 800 telephone system only gives you so many rings, and that doesn't?
 
 [01:44:53] Art Bell:  
-Yes, sir. We're well aware of it. That's true of every telephone system, not just the 800 number. Is yes, but that would make people angry because they'd be on hold for a long time. So we just go ahead and do it this way, sir.
+Yes, sir. We're well aware of it. That's true of every telephone system, not just the 800 number.
+
+[01:44:57] Caller 19:  
+Is there any way you can put an answer and hold on your end?
+
+[01:45:00] Art Bell:  
+Well, yes, but that would make people angry because they'd be on hold for a long time. So we just go ahead and do it this way, sir.
 
 [01:45:07] Caller 19:  
 Oh, it really, really complicates it. I got a, I got a good line three times.
