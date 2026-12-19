@@ -170,7 +170,25 @@ Up toward Las Vegas, in other words.
 Yes. Wheeler Pass Road, looking east. I saw like a green particle beam. Yep. That went over to the Nopah.
 
 [00:12:13] Art Bell:  
-Yeah, I've seen it. Fourth of July. Ah, yep. I've seen. Well, I don't know if I saw that specific one, but I've seen exactly what you're talking about. Yeah, whoosh. Whoosh is right. Yes, real fast. Well, people, you know, people outside don't understand, but because, of course, where we are, Area 51 is just over the hill from us, and that was a direction. Yeah, we see a lot of really weird stuff out here. Pahrumpians see weird stuff.
+Yeah, I've seen it.
+
+[00:12:15] Caller 2:  
+Fourth of July?
+
+[00:12:16] Art Bell:  
+Ah, yep. I've seen. Well, I don't know if I saw that specific one, but I've seen exactly what you're talking about.
+
+[00:12:21] Caller 2:  
+Yeah, whoosh.
+
+[00:12:23] Art Bell:  
+Whoosh is right.
+
+[00:12:24] Caller 2:  
+Yes, real fast.
+
+[00:12:26] Art Bell:  
+Well, people, you know, people outside don't understand, but because, of course, where we are, Area 51 is just over the hill from us, and that was a direction. Yeah, we see a lot of really weird stuff out here. Pahrumpians see weird stuff.
 
 [00:12:40] Caller 2:  
 So I called the sheriff's department.
@@ -437,7 +455,13 @@ You hoarded it?
 Yeah. Before they closed, I kept a little bit of it, but I ran out since then.
 
 [00:25:58] Art Bell:  
-You know, it was a project that we had in mind to try and actually market that because it would go crazy across the country. It would. And nobody else except that one little tiny restaurant in Paris and my wife know how to make it. That's it. It's full of about, oh, I don't know, ten or twelve ingredients. My wife would have to tell you, but there's I've never tasted. I don't eat pizza without it. I've got an endless supply here. Oh. Well, that's because I'm married to it. Yeah. Well, listen. Thanks for the call, sir.
+You know, it was a project that we had in mind to try and actually market that because it would go crazy across the country. It would. And nobody else except that one little tiny restaurant in Paris and my wife know how to make it. That's it. It's full of about, oh, I don't know, ten or twelve ingredients. My wife would have to tell you, but there's I've never tasted. I don't eat pizza without it. I've got an endless supply here. Oh. Well, that's because I'm married to it.
+
+[00:26:26] Caller 5 (Dave):  
+Yeah.
+
+[00:26:29] Art Bell:  
+Well, listen. Thanks for the call, sir.
 
 [00:26:30] Caller 5 (Dave):  
 Okay. Thank you.
@@ -809,4 +833,10 @@ Well, I guess batten down the hatches, hon, and we'll see what happens. That's a
 Yours is working?
 
 [00:40:24] Art Bell:  
-Mine was working. I don't know if it is now. All Joe, thanks. Good talking to you. Take care. All right. Listen, folks. Here's where I'm going to call a halt to it. I cannot talk to Pahrump about all night. I want to thank you all. We're going to go to tape here at the top of the hour, and it looks like we're not going to get our phone service through. So, for those of you who kept me going for an hour here in Pahrump, thank you. For everybody else, see you tomorrow night. But a good tape show coming up next.
+Mine was working. I don't know if it is now. All Joe, thanks.
+
+[00:40:31] Caller 9 (Joe):  
+Good talking to you.
+
+[00:40:32] Art Bell:  
+Take care. All right. Listen, folks. Here's where I'm going to call a halt to it. I cannot talk to Pahrump about all night. I want to thank you all. We're going to go to tape here at the top of the hour, and it looks like we're not going to get our phone service through. So, for those of you who kept me going for an hour here in Pahrump, thank you. For everybody else, see you tomorrow night. But a good tape show coming up next.

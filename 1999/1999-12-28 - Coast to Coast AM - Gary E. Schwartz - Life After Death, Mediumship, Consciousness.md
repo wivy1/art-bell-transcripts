@@ -1403,7 +1403,13 @@ The third thing you have to rule out, and this of course is really wild, but thi
 Right.
 
 [02:10:23] Gary E. Schwartz:  
-Right. You're right. Right. So you have to rule that out. So how do you? And if we can rule those things out, then what are you left with? You're left with, of course, what interests people the most, and that is the survival of our loved ones and ourselves.
+Right?
+
+[02:10:24] Art Bell:  
+You're right. Right.
+
+[02:10:25] Gary E. Schwartz:  
+So you have to rule that out. So how do you? And if we can rule those things out, then what are you left with? You're left with, of course, what interests people the most, and that is the survival of our loved ones and ourselves.
 
 [02:10:40] Art Bell:  
 Yes.

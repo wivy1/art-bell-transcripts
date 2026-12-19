@@ -140,7 +140,13 @@ Oh, I will foretell that to the world and tell them beware, such as the the effe
 Oh well, so do I. All right, well, so much for you. Maybe everything then is preordained, and you sound like kind of a lackey to to the the theory that everything is preordained. Why would you not attempt to avoid something horrid, horrible happening to even death? Well, because I got to go on the air. Well, you can't miss one day. No, with two previous clear incidences of precognition, and then an accurate accurate portrayal of those events in reality, I think I'd think three or four times. On my international line, you are on the air. Hello.
 
 [00:36:52] Caller 2 (Jeff):  
-Good evening, Art. Good evening. Jeff calling from Edmonton, Alberta.
+Good evening, Art.
+
+[00:36:53] Art Bell:  
+Good evening.
+
+[00:36:54] Caller 2 (Jeff):  
+Jeff calling from Edmonton, Alberta.
 
 [00:36:56] Art Bell:  
 How's every How's everything up north?
@@ -170,7 +176,13 @@ Yeah, that would be great. Actually, I have a little question for you here. You 
 Yeah.
 
 [00:37:40] Caller 2 (Jeff):  
-And I was wondering, you know, if back in the eighteen hundreds we had a lot less people roaming around on the earth, right? And nowadays we have like they say in six billion or something plus,
+And I was wondering, you know, if back in the eighteen hundreds we had a lot less people roaming around on the earth.
+
+[00:37:48] Art Bell:  
+Right.
+
+[00:37:49] Caller 2 (Jeff):  
+And nowadays we have like they say in six billion or something plus,
 
 [00:37:52] Art Bell:  
 Yes.
@@ -1126,7 +1138,13 @@ Yes, I do recall. And for those of you that have not heard the story, and I know
 You're welcome.
 
 [01:41:59] Art Bell:  
-All right, Larry. Right, yes, thank you very, very much, Larry. It takes some guts, you know, to to come forward in a situation like this. I'm going to try and call, if I'm able, and this may be quite a trick. Our last witness, who is, I'm going to do that as I'm speaking to you, and it's the only way I can do it. And then we're going to get to the whole story for those of you who may not have heard it. So let's see if we can get our last witness on the phone here. Hello. Hello there. Is this Shawn?
+All right, Larry. Right, yes, thank you very, very much, Larry. It takes some guts, you know, to to come forward in a situation like this. I'm going to try and call, if I'm able, and this may be quite a trick. Our last witness, who is, I'm going to do that as I'm speaking to you, and it's the only way I can do it. And then we're going to get to the whole story for those of you who may not have heard it. So let's see if we can get our last witness on the phone here.
+
+[01:42:34] Shawn Atlanti:  
+Hello.
+
+[01:42:35] Art Bell:  
+Hello there. Is this Shawn?
 
 [01:42:37] Shawn Atlanti:  
 Shawn Atlanti.

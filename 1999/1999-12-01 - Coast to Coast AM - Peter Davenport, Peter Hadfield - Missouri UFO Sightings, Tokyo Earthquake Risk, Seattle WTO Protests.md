@@ -248,7 +248,13 @@ You know, we're not really for sure yet. Not quite for sure yet. I'll put him on
 All right. Thank you very much.
 
 [00:29:18] Art Bell:  
-Very good. This is Amy's fiance, Mr. David Palmer. You're about to hear from. Hello. Hi, David.
+Very good. This is Amy's fiance, Mr. David Palmer. You're about to hear from.
+
+[00:29:23] David Palmer:  
+Hello?
+
+[00:29:23] Art Bell:  
+Hi, David.
 
 [00:29:24] David Palmer:  
 Yeah, how you doing?
@@ -715,7 +721,13 @@ Yes.
 Yeah. I've asked a lot of people about this. Supposing that we weren't too sure what the signs were. I mean, supposing there was a possibility of an earthquake, but it wasn't very clear. Would the prime minister issue that warning? Well, there's no certainty that he would. And in fact, it's even dubious that they can predict it. No earthquake has really been properly predicted. There. There have been some claims.
 
 [01:15:44] Art Bell:  
-I hear you. All right, Peter, hold on. We're going to break here again at the top of the hour. Wrestle a little bit. We'll be right back to you. Peter Hadfield, who I'm sure you've heard on ABC and read in local papers and national papers, is my guest. He's in Tokyo, Japan.
+I hear you.
+
+[01:15:44] Peter Hadfield:  
+All right.
+
+[01:15:45] Art Bell:  
+Peter, hold on. We're going to break here again at the top of the hour. Wrestle a little bit. We'll be right back to you. Peter Hadfield, who I'm sure you've heard on ABC and read in local papers and national papers, is my guest. He's in Tokyo, Japan.
 
 [01:16:16] Unknown Speaker 2:  
 [unclear: When you]
@@ -1709,7 +1721,13 @@ I think that this was not just something that people joined in on because they, 
 Well, they need to demonstrate their protest in a more focused attitude, such as maybe holding up signs that say, "If our gross domestic product is so high, why is our national debt even higher?"
 
 [02:50:11] Art Bell:  
-I will. Ah, fine. I object strongly and strenuously to your characterization of the people as sort of just a jumping on the bandwagon because they missed the other protests that occurred years ago. I think that's an insult to those who have legitimate concerns about what's going on up there and want input. That's all they want. They want input. I watched an awful lot of people talk about this issue and have talked to a lot of people privately. Not certainly not the media because you don't see much of that. But privately, and all they want is input. They realize the process is more or less inevitable. This world economy we have, but they want some input. They want some humanity. They don't want decisions made purely on a dollar basis. Like I said earlier, you know, money money talks, and everybody else is tear gassed. Little exaggeration. First time caller line, you're on the air. Turn your radio off, please. Okay. Okay, where are you?
+I will. Ah, fine. I object strongly and strenuously to your characterization of the people as sort of just a jumping on the bandwagon because they missed the other protests that occurred years ago. I think that's an insult to those who have legitimate concerns about what's going on up there and want input. That's all they want. They want input. I watched an awful lot of people talk about this issue and have talked to a lot of people privately. Not certainly not the media because you don't see much of that. But privately, and all they want is input. They realize the process is more or less inevitable. This world economy we have, but they want some input. They want some humanity. They don't want decisions made purely on a dollar basis. Like I said earlier, you know, money money talks, and everybody else is tear gassed. Little exaggeration. First time caller line, you're on the air. Turn your radio off, please.
+
+[02:51:23] Caller 15 (Ken):  
+Okay.
+
+[02:51:24] Art Bell:  
+Okay, where are you?
 
 [02:51:26] Caller 15 (Ken):  
 I'm in California. I'm a truck driver.

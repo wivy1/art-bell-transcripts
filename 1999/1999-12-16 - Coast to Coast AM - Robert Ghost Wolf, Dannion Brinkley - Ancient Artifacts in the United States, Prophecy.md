@@ -154,8 +154,17 @@ Yes. In South America he was known as Quetzalcoatl.
 [00:12:42] Art Bell:  
 Oh, gang on it!
 
-[00:12:43] Robert Ghost Wolf:  
-And his prophecy that things are not as we thought them to be, or he explained in these papers. He was known throughout each of these cultures by a different name with each culture, but the native nations, the native, the original native nations here. He just the conquistadors came over, and they were telling everybody here about their religion and their beliefs. Everybody welcomed them because it was the story of a person who they knew. Yes, and the artifacts that have remained after that period of time, the same thing that Patrick and I were working on together was that we were given information as to at the time of this being's disappearance or departure from here. Yes, where he promised to return at a certain time and a certain date. That the prophecies that go along with that have to do everything with the Mayan calendar, with the telling of time, with the recording of events that happened here that are parallel to the Bible, totally parallel to the Bible.
+[00:12:43] Art Bell:  
+And his prophecy that things are not as we thought them to be, or he explained in these papers.
+
+[00:12:51] Robert Ghost Wolf:  
+He was known throughout each of these cultures by a different name with each culture, but the native nations, the native, the original native nations here. He just the conquistadors came over, and they were telling everybody here about their religion and their beliefs. Everybody welcomed them because it was the story of a person who they knew.
+
+[00:13:16] Art Bell:  
+Yes?
+
+[00:13:18] Robert Ghost Wolf:  
+And the artifacts that have remained after that period of time, the same thing that Patrick and I were working on together was that we were given information as to at the time of this being's disappearance or departure from here. Yes, where he promised to return at a certain time and a certain date. That the prophecies that go along with that have to do everything with the Mayan calendar, with the telling of time, with the recording of events that happened here that are parallel to the Bible, totally parallel to the Bible.
 
 [00:14:04] Dannion Brinkley:  
 So that might be good or bad, sometimes. That might be good or bad. Like what happens when a bunch of Christians get together? And what we did kill people, you know, to take over know, to take over countries and stuff like that.
@@ -554,7 +563,19 @@ Isn't amazing know you don't die you know near death experiences I know all abou
 So you really Dan you became involved in this with Robert Ghost Wolf to as much as you're able to air time here to verify it
 
 [00:41:39] Dannion Brinkley:  
-I get involved with him because when he Ronnie Mound said a man was in trouble and he needed some help as a friend to go through some bright things uh huh and Ronnie Mound I said where does all that stuff Ronnie Mound works in Compassion in Action and works her butt off in VAs and now with the command to do it, and if I watched it and I looked at it, and I watched Robert and I came into it that way, I come to prove it's not true, because if it is a hoax, I must look at it from that point that it's a hoax, and I must do my research and explore it and look at it from that point, right, and disprove it, right. Well, I'm doing a real bad job of that art, because I send those photographs off to a Celtic study of ancient language. Yes, he's funny. I never tell him where it came from. I just ask him the period of time and written in this tablet, the stone is a typical place of it? And I'm getting ready to go to Ireland because I want to see where this quarry is. And this geologist said since Ireland is so small, he could find the exact location of the quarry.
+I get involved with him because when he Ronnie Mound said a man was in trouble and he needed some help as a friend to go through some bright things uh huh and Ronnie Mound I said where does all that stuff Ronnie Mound works in Compassion in Action and works her butt off in VAs and now with the command to do it, and if I watched it and I looked at it, and I watched Robert and I came into it that way, I come to prove it's not true, because if it is a hoax, I must look at it from that point that it's a hoax, and I must do my research and explore it and look at it from that point, right, and disprove it.
+
+[00:42:23] Art Bell:  
+Right.
+
+[00:42:24] Dannion Brinkley:  
+Well, I'm doing a real bad job of that art, because I send those photographs off to a Celtic study of ancient language.
+
+[00:42:35] Art Bell:  
+Yes.
+
+[00:42:37] Dannion Brinkley:  
+He's funny. I never tell him where it came from. I just ask him the period of time and written in this tablet, the stone is a typical place of it? And I'm getting ready to go to Ireland because I want to see where this quarry is. And this geologist said since Ireland is so small, he could find the exact location of the quarry.
 
 [00:42:58] Art Bell:  
 So you are in the midst of uncovering not just this ancient site, but looking for the rest of them too.
@@ -1004,7 +1025,13 @@ Well, you know, there's sites all over the earth. There's that black pyramid in 
 It is an amazing place. I've been over that area.
 
 [01:27:08] Art Bell:  
-All right, sir. I appreciate your call. Thank you. Thank you, and thank you for the contribution. East of the Rockies, you are on the air with Robert Ghost Wolf.
+All right, sir. I appreciate your call.
+
+[01:27:10] Caller 1 (Brad):  
+Thank you.
+
+[01:27:10] Art Bell:  
+Thank you, and thank you for the contribution. East of the Rockies, you are on the air with Robert Ghost Wolf.
 
 [01:27:17] Caller 2:  
 Hello. Hello. Yes, I'm in Kansas City.
