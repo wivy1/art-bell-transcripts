@@ -1576,7 +1576,10 @@ Call Art Bell toll-free. West of the Rockies at 1-800-618-8255, 1-800-618-8255. 
 It is, and I suspect we're all headed back to where we started from, and it probably has something to do with love. Good morning, everybody.
 
 [02:20:59] Art Bell:  
-I'm Art Bell, and my guest is Dannion Brinkley, and he'll be right back. Back now to Dannion Brinkley, who somehow is holding up back there. How are you doing?
+I'm Art Bell, and my guest is Dannion Brinkley, and he'll be right back.
+
+[02:23:57] Art Bell:  
+Back now to Dannion Brinkley, who somehow is holding up back there. How are you doing?
 
 [02:24:03] Dannion Brinkley:  
 I'm having a great time, Art. You know, it's always nice to visit with you and your people. Could I make a statement about your first commercial you were talking about, about the change in the currency?

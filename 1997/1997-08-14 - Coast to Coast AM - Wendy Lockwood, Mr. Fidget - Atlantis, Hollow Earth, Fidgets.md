@@ -2589,7 +2589,7 @@ The crowd?
 Well, it's a small crowd, but it's a crowd. Oh, I have a question. The guy here with the digital camera wants to know if he should send the digital photos to you or to Keith?
 
 [02:24:38] Art Bell:  
-Well, let's see. Have him send him to Keith.
+Well, let's see. Have him send them to Keith.
 
 [02:24:45] Mr. Fidget:  
 Keith.
@@ -2916,7 +2916,7 @@ Thank you so much. We had a lady drive up all the way from Monterey that showed 
 Oh, yeah. She's a thousand here.
 
 [02:34:15] Mr. Fidget:  
-Yep, yep. She drove, you know, 30 miles to come say hi to the Fidget guy. Flattered.
+Yep, yep. She drove, you know, 30 miles to come say hi to the Fidget guy. I was very flattered.
 
 [02:34:20] Art Bell:  
 Are you out of fidgets, by the way?
