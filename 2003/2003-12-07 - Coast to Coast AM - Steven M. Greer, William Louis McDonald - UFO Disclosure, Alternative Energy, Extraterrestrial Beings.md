@@ -1289,7 +1289,13 @@ If you could make me privy to a report or a conclusion, I'd be very grateful.
 I can arrange that. East of the Rockies, you're on the air with Bill McDonald. Hello.
 
 [02:20:17] Caller 3:  
-Hi, Art. Hi, Bill. Hi. Great show tonight. Thank you. I was wanting to know, Bill, a few things. I was wanting to know if you could expound on the 1.25 trillion per year that the government hides in the black budget, and if you could expound a little bit more on the average depth of the mile deep underground military bases that are around the country. There's approximately 129 of them. And the third was, if you could tell the people a little about if you knew about Phil Schneider. Thank you.
+Hi, Art. Hi, Bill.
+
+[02:20:19] Art Bell:  
+Hi.
+
+[02:20:20] Caller 3:  
+Great show tonight. Thank you. I was wanting to know, Bill, a few things. I was wanting to know if you could expound on the 1.25 trillion per year that the government hides in the black budget, and if you could expound a little bit more on the average depth of the mile deep underground military bases that are around the country. There's approximately 129 of them. And the third was, if you could tell the people a little about if you knew about Phil Schneider. Thank you.
 
 [02:20:56] William Louis McDonald:  
 Okay, first of all, I don't know Phil Schneider. I don't know a thing about him.
