@@ -487,7 +487,7 @@ Do I believe that? Yes, there are quite a few theoretical physicists who believe
 Sure, the number can pop around depending on you know different theories, but there are a number of people who work very seriously on the possibility that the universe has extra dimensions, and I do also work on that possibility. I am curious. It's not that I believe it or don't believe it. It's that I think it's possible, and as long as I think it's possible, I think we have to investigate that possibility, and then we you know we hope to make real hardcore observations that will determine one way or another whether or not they're actually there, and the only way to do that is if we understand them well enough that we know what kind of observations we could perform. So why is it if the universe has more dimensions that we can't see them, why is it that we can't perceive them? And so we discuss the possibility that those dimensions are finite. So if you imagine you're a tiny creature living on a straw, you might be aware that there was a long direction that you can move up and down the straw, but you might be less aware of the fact that it had a kind of curled up direction, the short direction of the straw, which is wound onto itself, which is curled onto itself, and that's kind of how we're imagining these extra dimensions. Maybe there are more dimensions, but they're curled up in some sense, and they're so small, literally small, that I can't stick my hand in that direction, and I just don't know it's there as a result.
 
 [00:55:27] Art Bell:  
-So it could be right next to us and all around us, and we would not
+So it could be right next to us and all around us, and we would not perceive it.
 
 [00:55:30] Janna Levin:  
 Exactly. So, in the straw, that extra dimension, in some sense, is everywhere. It's everywhere, and yet, if you're a creature of a certain size on that straw, you might never really know that extra dimension exists. You're only aware of moving up and down in the long direction. And so, we move around freely in three dimensions. It seems like the universe is very big, at least in those directions, if not infinite. Even if it is finite, it's at least very, very big. We know that there are huge galaxies out there and clusters of galaxies, and as far as the eye can see, it looks like space stretches. But maybe in those extra directions, they're so tightly curled and so again, they're finite that we don't notice that they're there.
@@ -573,7 +573,7 @@ Yes.
 Has anybody measured it? Actually measured it?
 
 [01:07:38] Janna Levin:  
-Well, we can't seem to measure it directly, and it's very difficult to think of a way to measure it directly. The best way to measure it is to look at the universe because the universe responds to this vacuum energy in a way that most other things don't. So, in a way, we are measuring it by measuring the expansion of the universe. Now, it's possible that we'll find out that there's some other explanation going on, and people are also busy trying to understand if there's another explanation, if maybe there isn't any dark energy. But the best way, really, to measure it is by looking at the expansion of the universe. So it's been.
+Well, we can't seem to measure it directly, and it's very difficult to think of a way to measure it directly. The best way to measure it is to look at the universe because the universe responds to this vacuum energy in a way that most other things don't. So, in a way, we are measuring it by measuring the expansion of the universe. Now, it's possible that we'll find out that there's some other explanation going on, and people are also busy trying to understand if there's another explanation, if maybe there isn't any dark energy. But the best way, really, to measure it is by looking at the expansion of the universe. So it's been quite a surprise.
 
 [01:08:17] Art Bell:  
 What about gravity?
@@ -963,7 +963,7 @@ Well, yeah. So I think there is something interesting. Let's say I imagine a cur
 Okay, Dave in Toronto, Canada. You're on with Dr. Janna Levin. Hi.
 
 [02:09:53] Caller 15 (Dave):  
-Good morning, Doctor. If you were to take a ball, absolutely hard, no give to it, assumably, and throw it against a wall that has no give to it, assumably, when the ball bounces back to whatever the rig can bounce, does it have to stop when something changes direction, given perfect hardness or whatever, as opposed to a sponge ball? Does it have to stop completely to reverse direction? At some point, does it come to a dead stop and reverse direction?
+Good morning, Doctor. If you were to take a ball, absolutely hard, no give to it, assumably, and throw it against a wall that has no give to it, assumably, when the ball bounces back to whatever degree it can bounce, does it have to stop when something changes direction, given perfect hardness or whatever, as opposed to a sponge ball? Does it have to stop completely to reverse direction? At some point, does it come to a dead stop and reverse direction?
 
 [02:10:32] Janna Levin:  
 Well, yes. If I did that idealized experiment you're talking about, you would see that the velocity came to a dead stop, but the change in the velocity, which we call the acceleration, did not come to a dead stop. It was quite the opposite. So it's because it feels this acceleration, it's causing it to speed up again in the other direction. But yes, under the deceleration when it hits the wall, it does come to a dead stop and reverse direction.
@@ -1148,7 +1148,7 @@ Doctor, it has been such a pleasure having you on the program. You've really bee
 Thank you so much, Art. It was really a lot of fun.
 
 [02:35:53] Art Bell:  
-It was a lot of fun. Good night, doctor.
+It was great to talk to you. It was a lot of fun. Good night, doctor.
 
 [02:35:56] Janna Levin:  
 Good night.

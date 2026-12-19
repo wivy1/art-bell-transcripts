@@ -938,10 +938,10 @@ Well, Professor, if your theory is about dark matter and its association to regu
 Well, so what's going to happen as this sort of process carries on is that the dark matter is going to go a little bit further away from the collision, but eventually the dark matter and the ordinary matter is still relatively close together. So that and they're still going to attract each other. So they'll there's been a collision. They've gone apart a bit, and that's how we see it right now. But then eventually they'll start slowly falling back towards each other and end up once again in the same place. So it's a very small patch of the universe that's very special in its place, but also in its time. We've caught it just at the right time after this collision to witness this the different behaviour of these different materials.
 
 [01:33:22] Art Bell:  
-Now, is this actually planets and stars in collision? There are.
+Now, is this actually planets and stars in collision?
 
 [01:33:32] Richard Massey:  
-It's enormous. It's bigger than the scale of planets, bigger than the scale of stars. It's on the scale of not only galaxies like the entire Milky Way, but even clusters of galaxies where there are hundreds of Milky Way sized things in these clusters of galaxies. So they're vast, they're huge. I mean, as far as particle accelerators going, if it's like a particle accelerator smashing things together, then it's the largest particle accelerator in the universe. Certainly bigger than anything we could build in Geneva.
+There are. It's enormous. It's bigger than the scale of planets, bigger than the scale of stars. It's on the scale of not only galaxies like the entire Milky Way, but even clusters of galaxies where there are hundreds of Milky Way sized things in these clusters of galaxies. So they're vast, they're huge. I mean, as far as particle accelerators going, if it's like a particle accelerator smashing things together, then it's the largest particle accelerator in the universe. Certainly bigger than anything we could build in Geneva.
 
 [01:34:00] Art Bell:  
 That's remarkable. How far from us is this?
@@ -1121,7 +1121,7 @@ Yeah, that's right.
 That's been done successfully, and oh, yeah, done successfully.
 
 [01:49:28] Richard Massey:  
-Yeah, it's a huge success. It's not quite as perfect as it was originally intended to be, but almost there. So, big success. Yeah.
+Yeah, it's a huge success. It's not quite as perfect as it was originally intended to be, but almost there. So it's a big success. Yeah.
 
 [01:49:37] Art Bell:  
 If you had your way and all the money in the world you needed, and you could put up any sort of telescope that you wanted into space, how good could it get?
@@ -1229,7 +1229,7 @@ I don't actually.
 You don't?
 
 [02:02:12] Richard Massey:  
-I've never actually been into.
+That's something that I've never actually been into.
 
 [02:02:15] Art Bell:  
 Well, that's very interesting. In other words, there is no telescope you could run out and buy that would be in any way satisfy you.
@@ -1277,7 +1277,7 @@ Of course, you never fully understand the possibilities of practical application
 Well, that's right. Yeah, I mean, who knows what exactly it might be, and in particular, what theory that if that proves supersymmetric theory is correct, then we'll have a slightly different understanding about the way that physics works, and that might lead to all sorts of discoveries.
 
 [02:08:09] Art Bell:  
-One never knows.
+One never knows. Caller?
 
 [02:08:10] Richard Massey:  
 Applications always tend to be spinoffs from sort of pure blue sky science.
@@ -1286,7 +1286,7 @@ Applications always tend to be spinoffs from sort of pure blue sky science.
 Right.
 
 [02:08:14] Caller 9 (John):  
-There's evidence on Earth now because of the pyramids that it had been harnessed in the past?
+Do you think there's evidence on Earth now because of the pyramids that it had been harnessed in the past?
 
 [02:08:20] Richard Massey:  
 I don't think the dark matter helped very much with the pyramids. I'm afraid it would have just flown out of the pyramids rather than helping build them up together.
@@ -1475,7 +1475,7 @@ That is the so-called smallest known object. Like the smallest thing we know so 
 The in fact, there's even smaller things that the protons and neutrons are made up of quarks. It seems each of them contains three quarks, which are even smaller particles.
 
 [02:25:14] Art Bell:  
-Have we actually identified a quark yet, Professor? I thought we had not.
+Have we actually identified a quark yet, Professor? I don't— I thought we had not.
 
 [02:25:18] Richard Massey:  
 You can't see them on their own because they like to go around in threes, and so they naturally group together in threes. And we only end up seeing them in the form of triplets, which would some of which are protons, some of which are neutrons, and
