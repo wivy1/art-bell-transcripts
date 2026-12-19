@@ -964,7 +964,7 @@ Well, you're right about warming. Actually, the thing about diseases is that you
 That's right.
 
 [02:12:32] Peter Ward:  
-Question. Great point.
+That's a great question. Great point.
 
 [02:12:33] Art Bell:  
 Malaria is a concern here where I am, as a matter of fact.
