@@ -562,7 +562,10 @@ But even I've said to my audience, for the purpose of trying to get the message 
 We have to make fairly drastic adjustments, and it's not the kind of thing we can comfortably do within our current American lifestyles. It's we're looking at fairly drastic changes that may have to be made.
 
 [00:55:27] Art Bell:  
-Just before we began the show, a gentleman from New Orleans called, and he said that they're down there passing legislation or something or another. But they're very concerned in New Orleans because, of course, they're very low, and low sea level.
+Just before we began the show, a gentleman from New Orleans called, and he said that they're down there passing legislation or something or another. But they're very concerned in New Orleans because, of course, they're very low.
+
+[00:55:40] Jim Motavalli:  
+They're below sea level.
 
 [00:55:42] Art Bell:  
 Well, yeah, and any rise in in sea level would put New Orleans, you know, kind of underwater.
@@ -814,9 +817,9 @@ Well, we can start saying this part, but then as more and more things start to d
 I'm saying it to provoke you.
 
 [01:14:34] Jim Motavalli:  
-Okay, you provoked me. I'm an environmentalist.
+Okay, you provoked me. I'm an environmentalist, Art.
 
-Our business has got me provoked.
+This has got me provoked.
 
 [01:14:39] Art Bell:  
 Okay, fine. So what? The whales disappear. I mean, when does it when does it affect me? When does it bother me living in Atlanta, living in New York?
