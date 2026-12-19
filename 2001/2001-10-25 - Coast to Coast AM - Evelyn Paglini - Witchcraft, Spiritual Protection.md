@@ -1733,7 +1733,13 @@ Yeah, I was wondering what backgrounds are your teachings from?
 Genesian. I am strega. I'm a Tuscany witch. It's one of the most ancient religions on the planet, long before the Druids and the Celts of Northern Europe, Southern Europe had its own traditions, and one of them was the strega. Really. And I am very proud of the heritage that I have.
 
 [01:49:01] Caller 16:  
-Do you? Is there any anything in that background relevant to Sirius? Yes. Okay, you know the Dog Star. Yes, I do. Okay, do you have any idea what the relation between Sirius and the occult is?
+Do you? Is there any anything in that background relevant to Sirius? Yes. Okay, you know the Dog Star?
+
+[01:49:09] Evelyn Paglini:  
+Yes, I do.
+
+[01:49:10] Caller 16:  
+Okay, do you have any idea what the relation between Sirius and the occult is?
 
 [01:49:16] Evelyn Paglini:  
 There is a lot to do with it. There is higher intelligence manifestations and occupations of this planet. We have had DNA tampering by extraterrestrials, and we are now finding out that we have been on this planet. That history will have to be pushed back a minimum of 575,000 years, and you are going to find that one of the people, extraterrestrials, came from the Dog Star.
