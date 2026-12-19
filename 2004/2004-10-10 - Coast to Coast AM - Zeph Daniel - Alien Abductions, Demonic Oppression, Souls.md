@@ -934,10 +934,7 @@ Well, later on in my life, the programming obviously fell apart, and at that tim
 Well, you sound reasonable. You're saying fantastic things, you know, but you do sound pretty reasonable, and not in a delusional state right now.
 
 [01:24:07] Zeph Daniel:  
-No, I'm no
-
-[01:24:08] Art Bell:  
-Sure.
+No, I'm not sure.
 
 [01:24:09] Zeph Daniel:  
 I don't think so. Well, what happened is I had, I guess what you would call in the, you know, just a few years ago, like a total breakdown of everything. Everything flooded back. All the memories flooded back. I suddenly looked around and I saw people, and I understood that they were assigned to me, and I understood this whole thing was so bizarre, and I cried out to God. Then that's how that began, and I just said, look, I'm too. I know they want me to kill myself, and I know they're going to kill me, and I'm beyond even caring anymore. But God, if you're there, if you're you know real, would you help me?
@@ -1597,7 +1594,10 @@ All right. Good. Zeph and his wife are my guests at the moment. I'm Art Bell. Th
 To talk with Art Bell, call the Wildcard Line at 1-775-727-1295. The first time caller line is 1-775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 1-800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:11:54] Art Bell:  
-So, what do you think, Pookie? Is life a circle, as she sang, or is it straight line? Do you go to the light, or do you go to the darkness? Is the light really a trick? My guest is Zeph Daniel, and now his wife. For a few more moments, we'll be right back. To be sure, a lot of what Zeph Daniel says is pretty wild stuff. I mean, it's absolutely out there. There's no question about it. And his wife is on the line. I couldn't resist. She's willing. Bless your heart for doing it. I mean, what have you seen that would tend to confirm. You said you saw, you've seen ships, you've seen aliens. What can you describe to me that you've seen that validates all of this, and how did it happen?
+So, what do you think, Pookie? Is life a circle, as she sang, or is it straight line? Do you go to the light, or do you go to the darkness? Is the light really a trick? My guest is Zeph Daniel, and now his wife. For a few more moments, we'll be right back.
+
+[02:12:30] Art Bell:  
+To be sure, a lot of what Zeph Daniel says is pretty wild stuff. I mean, it's absolutely out there. There's no question about it. And his wife is on the line. I couldn't resist. She's willing. Bless your heart for doing it. I mean, what have you seen that would tend to confirm. You said you saw, you've seen ships, you've seen aliens. What can you describe to me that you've seen that validates all of this, and how did it happen?
 
 [02:12:57] Caller 12 (Trish):  
 Well, Art, it's lovely talking to you. I guess what I've seen mostly is I've gone through a period of well, close to 15 years now with Zeph, and I'm really grateful that Yahweh, our Creator, has given me him as my husband and my soulmate, because I guess in my own soul track, I needed to hook up with him and be a blessing to him, and him be a blessing to me.
@@ -1915,7 +1915,10 @@ All right. What was happening? Hold on for a moment. Not 72 hours, but just a ve
 Wanna take a ride? To talk with Art Bell, call the Wildcard Line at 1-775-727-1295. The first time caller line is 1-775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 1-800-893-0903.
 
 [02:33:31] Art Bell:  
-Ain't it? Ever, ain't it? Zeph Daniel is my guest. Good morning, everybody. I'm Art Bell, and this is Coast to Coast AM. Definitely one of these where you make up your own mind, crazy or well, maybe not. Maybe not. And so far, these are just random calls. The answer is not. We'll be right back. Once again, Zeph Daniel. Zeph, I received a plea on the computer here that you plea. The person is lost and they don't know about Dulce, and they didn't know what you were referring to. Explain Dulce.
+Ain't it? Ever, ain't it? Zeph Daniel is my guest. Good morning, everybody. I'm Art Bell, and this is Coast to Coast AM. Definitely one of these where you make up your own mind, crazy or well, maybe not. Maybe not. And so far, these are just random calls. The answer is not. We'll be right back.
+
+[02:34:12] Art Bell:  
+Once again, Zeph Daniel. Zeph, I received a plea on the computer here that you plea. The person is lost and they don't know about Dulce, and they didn't know what you were referring to. Explain Dulce.
 
 [02:34:29] Zeph Daniel:  
 Dulce is a rumored, purported underground military alien base in Dulce, New Mexico, which is right near the Colorado border. And supposedly, it's on the Archuleta Mesa, which is about two and a half miles from Dulce. Really, just a you know, like a general store and a gas station is all it is.
