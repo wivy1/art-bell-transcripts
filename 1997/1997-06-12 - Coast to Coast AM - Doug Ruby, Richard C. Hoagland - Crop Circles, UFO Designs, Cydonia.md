@@ -1190,6 +1190,18 @@ It's been a very interesting week, hasn't it? Good morning, I'm Art Bell.
 [02:12:51] Art Bell:  
 You know, sometimes the most complex things are really the simplest.
 
+[02:12:55] Art Bell:  
+Complexity versus simplicity. Things that we contemplate as being incredibly complex that are actually very, very simplistic. You know, when you listened to what Doug said over the hours, in a way it seems so simple, but it really wasn't. Nobody else figured it out. Nobody else knew what it meant. Nobody else knew how to approach it. And for some reason, you call it. I can't. He knew. What a program.
+
+[02:13:26] Art Bell:  
+This is a question. I've been wanting to know about these crop circles. I mean, inside, I knew that there was a puzzle to be deciphered here. Knew these really meant something, and I have never had anybody on any program, and I've done a lot of programs on this subject, many, many, many, and I've never had anybody who has been within light years of the understanding that Doug has obviously got. He's got it. This is the answer.
+
+[02:13:59] Art Bell:  
+There is no way that anybody can listen to those two hours, particularly, without going, ah, I get it. Finally, I understand, and this is going to lead to some pretty tremendous things for our society. I do believe. I think this fellow is right on the money. You may be reminded of the old Close Encounters of the Third Kind, when the fellow was putting the mashed potatoes together, driven, compelled to do what he was doing. This pilot that we spoke with, Doug, a commercial pilot, was driven in exactly the same way. The thing is, he's come away with the answers.
+
+[02:14:40] Art Bell:  
+I mean, I've been doing talk radio a lot of years, and I know when a bomb has gone off. And a bomb has gone off. The information imparted tonight is going to end up, resulting in research that is going to change many, if not most, aspects of our lives. Maybe even in our lifetimes. I just know he's right. He's, he's right. That's all there is to it. He's right. But under any circumstance, I'm telling you, this is the most definitive, clear, obvious work on crop circles I've ever heard in my whole life. It comes from an airline pilot, of all places. You know, people ask me about my program, and I think tonight and maybe all week has been a particularly poignant example of why it works the way it works. It's unplanned, utterly, totally, completely unplanned.
+
 [02:15:43] Art Bell:  
 Back now to Doug Ruby, the man who has deciphered crop circles. Doug, there's a lot of people that want to talk to you, so we'll use the balance of this hour if we can to let you talk with them. If that's all right.
 
@@ -1653,7 +1665,7 @@ Thank you, Art, and thank you, folks.
 Thank you. Good night. All right, uh, there you have it, folks. That's, um... now that's one of the classic programs of all time. And again, I want to tell you, do yourself a favor. I really mean this. Do yourself a favor. Get a copy of this program on the way. It's a four-hour program. You can begin ordering now. The number is 1-800-917-4278. It'll be a complement to the book. I believe we have just actually spoken to the man who really has deciphered crop circles. It was a long, careful explanation, exquisite actually. Once again, to get a copy of this show, please keep calling until you can get through. It's 1-800-917-4278. I'm Art Bell. Open lines coming up.
 
 [02:51:35] Art Bell:  
-You know, I’ve been doing this program for years, a lot of years, too many years maybe. No, that's not true because I'm still loving it. But long enough to know when I hear the real thing. That was the real thing. You just heard the man who has actually deciphered the meaning of crop circles, and boy, was it profound. I'm telling you right now, get a copy of that program. Okay, we're about to go into open lines. Complexity versus simplicity. Things that we contemplate as being incredibly complex that are actually very, very simplistic. You know, when you listened to what Doug said over the hours, in a way it seems so simple, but it really wasn't. Nobody else figured it out. Nobody else knew what it meant. Nobody else knew how to approach it. And for some reason, you call it. I can't. He knew. What a program.
+You know, I’ve been doing this program for years, a lot of years, too many years maybe. No, that's not true because I'm still loving it. But long enough to know when I hear the real thing. That was the real thing. You just heard the man who has actually deciphered the meaning of crop circles, and boy, was it profound. I'm telling you right now, get a copy of that program. Okay, we're about to go into open lines.
 
 [02:52:45] Art Bell:  
 And then I hearken back to this fax that I got at the beginning from Stanley in Montgomery, Alabama: "Hi, Art. During the heat of the space race in the 1960s, the U.S. National Aeronautics and Space Administration decided that it needed a ballpoint pen, so that the astronauts might write in zero gravity in its space capsules. After considerable research and development, the astronaut pen was developed at a cost of about a million dollars. The pen worked, and also enjoyed some modest success as a novelty item back here on Earth. The Soviet Union, faced with the same problem, used a pencil." West of the Rockies, you're on the air. Good morning.
@@ -1962,7 +1974,7 @@ Please do that.
 Yes, excellent program, Art. Keep up the good work.
 
 [03:01:09] Art Bell:  
-Thank you. Take care and listen. The program began with us getting a photograph of the newest crop circle, it's in a brand new crop. In at Stonehenge, and of course at the speed of bytes flying through the air, it came from England. And I'm telling you folks the truth. Keith would back me up. An hour, or maybe even less than an hour prior to airtime, we got this Stonehenge crop circle up there for you to see. It is on my website now. Whatever you do, don't miss it. It's incredible. And Doug, of course, told us exactly what it was. Doug went back to 1990, and well, I'm not going to go through the whole thing. I'm telling you, order a copy of this program. This is one program that you've got to have, and when you get it, share it with your friends. This is a question. I've been wanting to know about these crop circles. I mean, inside, I knew that there was a puzzle to be deciphered here. Knew these really meant something, and I have never had anybody on any program, and I've done a lot of programs on this subject, many, many, many, and I've never had anybody who has been within light years of the understanding that Doug has obviously got. He's got it. This is the answer.
+Thank you. Take care and listen. The program began with us getting a photograph of the newest crop circle, it's in a brand new crop. In at Stonehenge, and of course at the speed of bytes flying through the air, it came from England. And I'm telling you folks the truth. Keith would back me up. An hour, or maybe even less than an hour prior to airtime, we got this Stonehenge crop circle up there for you to see. It is on my website now. Whatever you do, don't miss it. It's incredible. And Doug, of course, told us exactly what it was. Doug went back to 1990, and well, I'm not going to go through the whole thing. I'm telling you, order a copy of this program. This is one program that you've got to have, and when you get it, share it with your friends.
 
 [03:02:58] Art Bell:  
 And so I suppose he's going to be contacted by a lot of media. Again, get a copy of the program. It's your best bet. The number is 1-800-917-4278, 1-800-917-4278. First time, call the wild card lines area 702-727-1295. So you're not allowed to use your last name on the air.
@@ -2109,7 +2121,7 @@ And what was it? What was it that you were saying before I cut you off?
 Well, I said it was really great to hear this gentleman talk tonight about the subjects that he was talking about because it was like it was like having a big weight lifted off a person's shoulder because I've myself and my partner have built generators like this and showed them before, like the U.S. Senate and Congress and so forth in 1989, and we became pretty famous for it and also gotten tremendous trouble for it, showing 50 kW working generators and so forth, putting out, you know, 220, 60 cycle power, and it's neat to see that you're getting so many callers that are actually talking about this type of technology and people figuring out what's what's really going on out there. To me, it's just fantastic, and I just wanted to let you know that.
 
 [03:08:39] Art Bell:  
-Well, thank you, thank you very much, and thank you for the call. Yeah, you know, there was no question about what we heard tonight. I mean, there was simply no question. Now, if you joined the show late, you were probably lost. If you get the first hour repeated, glue yourself to the radio. There is no way that anybody can listen to those two hours, particularly, without going, ah, I get it. Finally, I understand, and this is going to lead to some pretty tremendous things for our society. I do believe. I think this fellow is right on the money. You may be reminded of the old Close Encounters of the Third Kind, when the fellow was putting the mashed potatoes together, driven, compelled to do what he was doing. This pilot that we spoke with, Doug, a commercial pilot, was driven in exactly the same way. The thing is, he's come away with the answers.
+Well, thank you, thank you very much, and thank you for the call. Yeah, you know, there was no question about what we heard tonight. I mean, there was simply no question. Now, if you joined the show late, you were probably lost. If you get the first hour repeated, glue yourself to the radio.
 
 [03:09:51] Art Bell:  
 East of the Rockies, you're on the air. Hi.
@@ -2202,7 +2214,7 @@ Yep,
 and the sooner the better.
 
 [03:12:57] Art Bell:  
-All right, I appreciate your call. It was that. I mean, I've been doing talk radio a lot of years, and I know when a bomb has gone off. And a bomb has gone off. The information imparted tonight is going to end up, resulting in research that is going to change many, if not most, aspects of our lives. Maybe even in our lifetimes. I just know he's right. He's, he's right. That's all there is to it. He's right. But under any circumstance, I'm telling you, this is the most definitive, clear, obvious work on crop circles I've ever heard in my whole life. It comes from an airline pilot, of all places. You know, people ask me about my program, and I think tonight and maybe all week has been a particularly poignant example of why it works the way it works. It's unplanned, utterly, totally, completely unplanned.
+All right, I appreciate your call. It was that.
 
 [03:14:25] Art Bell:  
 Get a copy of this program. I'm telling you, 1-800-917-4278. West of the Rockies, you're on the air. Hi.
