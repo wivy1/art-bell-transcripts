@@ -1800,7 +1800,7 @@ All right, on the wild card line, you're on the air with David Scott. Hi.
 [02:07:22] Caller 26:  
 Mr. Scott.
 
-[02:07:23] Unknown Speaker 10:  
+[02:07:23] David Scott:  
 Hi.
 
 [02:07:24] Caller 26:  
@@ -1830,7 +1830,7 @@ I love Debussy.
 [02:08:22] Caller 26:  
 Oh, that is so cool. Can I ask you, if you have any comments on the infinite nature of the overtone series? I'd be glad to hear them. Thank you.
 
-[02:08:32] Unknown Speaker 11:  
+[02:08:32] Unknown Speaker 10:  
 All right.
 
 [02:08:34] David Scott:  
