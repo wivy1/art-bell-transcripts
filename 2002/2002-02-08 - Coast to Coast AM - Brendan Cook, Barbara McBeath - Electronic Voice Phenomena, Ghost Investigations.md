@@ -88,10 +88,16 @@ How big?
 I don't know. Maybe your viewers from up there could call and let you know. But I thought that was pretty interesting.
 
 [00:29:14] Art Bell:  
-All right. For the most part, I have listeners, but yes, maybe they could call and let us know. All right, couple of earthquakes. Thank you very much, and take care. I remember the prediction. Now, that was not made by the guest. I think the prediction was made by a caller regarding the first week in February. I could be wrong about that, but that's my recollection. Jason, like somebody testifying, that's my recollection. Yeah, I've been working for Enron now for about a year. Hi, west of the Rockies. You're on the air.
+All right. For the most part, I have listeners, but yes, maybe they could call and let us know. All right, couple of earthquakes. Thank you very much, and take care. I remember the prediction. Now, that was not made by the guest. I think the prediction was made by a caller regarding the first week in February. I could be wrong about that, but that's my recollection. Jason, like somebody testifying, that's my recollection. Yeah, I've been working for Enron now for about a year. Hi, west of the Rockies. You're on the air. Hello.
 
 [00:29:47] Caller 3 (Maurice):  
-Hello. Hi, Art. Hello. Hi. How are you? I wish you and Ramona happy Valentine's Day.
+Hi, Art.
+
+[00:29:48] Art Bell:  
+Hello.
+
+[00:29:49] Caller 3 (Maurice):  
+Hi. How are you? I wish you and Ramona happy Valentine's Day.
 
 [00:29:52] Art Bell:  
 Thank you. Very same to you.
@@ -2281,10 +2287,10 @@ My,
 But I and I know that a lot of interpretation goes into these. A lot of people feel like they're wicked or evil because of the. I think because a lot of it is associated with them being color black, and but I don't believe that. I feel like they're just a regular manifestation of ghosts are able to manifest themselves in many different ways, and I think that that is just one way that they manifest.
 
 [02:45:07] Art Bell:  
-All right, Wildcard line, you're on the air with the GIS Group. Good evening.
+All right, Wildcard line, you're on the air with the GIS Group.
 
 [02:45:12] Caller 17 (Gary):  
-How are you? Hello.
+Good evening. How are you? Hello.
 
 [02:45:15] Art Bell:  
 Yeah, we're fine, sir. Go ahead.

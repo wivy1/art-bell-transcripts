@@ -2525,7 +2525,13 @@ Yeah, it'll be interesting to see when Dr. Van Flandern begins looking at the se
 Yeah, there's a guy by the name there's an astronomer by the name of Greg Orme, O-R-M-E, who found this. I believe he's an amateur astronomer, and he was the guy who actually made the discovery.
 
 [02:42:43] Art Bell:  
-Okay, east of the Rockies, you're on the air with Michael C. Luckman. Good morning. Hello. Yes. Yes.
+Okay, east of the Rockies, you're on the air with Michael C. Luckman. Good morning.
+
+[02:42:49] Caller 23:  
+Hello. Yes.
+
+[02:42:50] Art Bell:  
+Yes.
 
 [02:42:51] Caller 23:  
 I was wondering if he thought there was any connection between Sirius, the star, and the Mars between the two species breeding.
@@ -2534,10 +2540,10 @@ I was wondering if he thought there was any connection between Sirius, the star,
 Well, I don't know. I mean, I'm familiar with somewhat with The Sirius Mystery, the book, and the Dogon tribe and stuff, but I just have no idea.
 
 [02:43:10] Art Bell:  
-Too much of a connection to try to make right now. Anyway, west of the Rockies, you're on the air with Michael C. Luckman. Hello.
+Too much of a connection to try to make right now. Anyway, west of the Rockies, you're on the air with Michael C. Luckman.
 
-[02:43:17] Caller 24 (Arnie):  
-Hello, Art.
+[02:43:16] Caller 24 (Arnie):  
+Hello. Hello, Art.
 
 [02:43:18] Art Bell:  
 Yes, sir.

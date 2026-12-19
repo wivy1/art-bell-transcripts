@@ -1541,7 +1541,13 @@ Or how it may look. But it can be predictive as well. Absolutely.
 All right, west of the Rockies, you are on the air with Graham Hancock. Good morning.
 
 [02:40:54] Caller 20 (Jack):  
-Okay, hi Art. Hello, and Graham. Yeah, Art for you. We had a storm. I'm in the darkness of Coos Bay. My name is Jack. I'm in the darkness of Coos Bay. All right. We had a storm come in here of 70 mile an hour winds. It knocked down the poles. I have a 7,600 volt line in the front of my yard. It wasn't that I had emergency power. Well, I probably wouldn't be talking to you right now.
+Okay, hi Art. Hello, and Graham. Yeah, Art for you. We had a storm. I'm in the darkness of Coos Bay. My name is Jack. I'm in the darkness of Coos Bay.
+
+[02:41:04] Art Bell:  
+Oregon.
+
+[02:41:04] Caller 20 (Jack):  
+We had a storm come in here of 70 mile an hour winds. It knocked down the poles. I have a 7,600 volt line in the front of my yard. It wasn't that I had emergency power. Well, I probably wouldn't be talking to you right now.
 
 [02:41:17] Art Bell:  
 Yeah, the whole world right now is experiencing-
