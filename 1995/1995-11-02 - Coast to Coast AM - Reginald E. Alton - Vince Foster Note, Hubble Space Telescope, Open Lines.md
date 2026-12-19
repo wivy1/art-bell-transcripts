@@ -1957,638 +1957,638 @@ Yes, sir. Great. Well, thank you, sir. Appreciate your call. East of the Rockies
 [02:04:20] Art Bell:  
 Here's a nice letter: “Dear Art.” Well, it's a fax, actually. “I'm listening to you via the KABC station here in Los Angeles at 790 AM. Like a lot of other listeners you have mentioned tonight, I wasn't sure at first that I would enjoy your show, but Art, you kind of grow on your listeners. And now I can't wait for you to get on at night. You first hooked me into listening to you because you are from Pahrump. Many years ago, my parents purchased property in Pahrump for investment, possible retirement. For many years, this property was the butt of many family jokes.” Yes, I know. “But through you and some other friends we have now who live in your little community, it has come to my attention the place is growing.” Tell you it's growing. You know we've got about a 17 percent growth rate here. Anyway, he goes on: “There may come a day when I can say I live where Art Bell does his radio show. Smile. Now seriously, could you tell your listeners more about the local community? I'd love to hear what's going on out there. Besides, I do a considerable amount of business over the internet. If there was a local internet connection, I'd move to Pahrump in a month. Congratulations on your family's new radio station application.” Thank you. “As a family with strong connections in the radio industry, including WOC Davenport, Iowa, and WRNT Des Moines, Iowa, I know how difficult the folks at the FCC, the Federal Candy Commission, wink, are about getting a new applicant through the process. Please convey to your wife my sincere congratulations and my personal admiration for the good work.” That's very nice, Mary Lou. Thank you. What's going on in my town? Well, the big debate in our town right now is whether or not to incorporate. We are an unincorporated area. It is still—there's a little sign at the front when you enter our town says, "Heart of the New Old West," and it is. It's the last frontier. We are never—we are still not incorporated. Tragically, we just got our first stoplight here about a year ago, and you can still buy land here, build, and do what you want to do without getting a hundred thousand permits from ten thousand people—it is a wonderful place, and it is growing like mad. I think Las Vegas has the highest growth rate of something like twenty percent, really outrageous. But to put it in perspective, Las Vegas, just over the mountain, has about a million people now, in a valley that is half the size of the one I live in, which is about presently fifteen thousand people. I guess would be a good guess, and as I said, it's growing at about a seventeen percent growth rate. So obviously, people regard it as a place where you can have a good lifestyle. It is that. So without going into great amounts of detail about where I live, I love it. It's a good lifestyle. It's a good place to live, and it is a great place to broadcast from. And because it is so quiet and so peaceful, I have balance. It's also what helps me to continue. I have a very public side, and this is something else I went into very deeply in my book. I have a very public side. Here it is. I'm on the air, right? I love it. But then, when I'm off, I have a very private side in a very private place, and I have a place where you can go out and you can stand on your porch and hear absolutely nothing. Dead, total silence. I think that it's a thing that a lot of people in the cities miss, and they don't understand that they miss it. Dead, total silence. Great vistas, far as the eye can see, nada. Either you like that or you don't. I like it. It soothes my soul and provides great balance for me. So that is my answer. That's a very nice fax. Thank you. And it is true, as a gal said earlier, my program is very eclectic, and I jump all over the place, and I do it happily. So it takes a little while for a listener to assimilate what it is we do here, and then when they do, generally they become hooked on the show, and that's fine. I guess that is the idea, and I guess that's why it's popular, and that is why I am not going to change it.
 
-[02:09:27] Caller 23 (Nick):  
-Hi, Art. This is Nick over in Seattle.
-
-[02:09:28] Art Bell:  
-Good. Welcome.
-
-[02:09:29] Caller 23 (Nick):  
-Yeah, I'm calling on KOMO now, not KVI. So.
-
-[02:09:32] Art Bell:  
-That's right. Switch over at one o'clock.
-
-[02:09:34] Caller 23 (Nick):  
-Yep. Hey, got some information for you to pass along.
-
-[02:09:37] Art Bell:  
-Okay.
-
-[02:09:38] Caller 23 (Nick):  
-You said you did not have a picture of the stars or not?
-
-[02:09:42] Art Bell:  
-Well, I don't have a GIF file of the... of it yet. Okay,
-
-[02:09:46] Caller 23 (Nick):  
-I can give you three of them.
-
-[02:09:48] Art Bell:  
-Wow.
-
-[02:09:49] Caller 23 (Nick):  
-I have the web address to NASA, and if you want that, I can get that to you over the air.
-
-[02:09:54] Art Bell:  
-Well, you're, you're welcome. Is it a long address?
-
-[02:09:59] Caller 23 (Nick):  
-Yes and no. It's a NASA, basically. Yeah. So you go to NASA, their the main office on the web, their public address office. Right. They have all the public affairs office. They have all the images you ever want.
-
-[02:10:12] Art Bell:  
-Can you go to WebCrawler and just enter the keyword NASA and that'll take you there?
-
-[02:10:15] Caller 23 (Nick):  
-Exactly.
-
-That's how I did it.
-
-[02:10:16] Art Bell:  
-All right. There you go. These long. These. I'm telling you, I let people give out web addresses, and it's, it's just almost impossible. I mean, it goes on and on and on and on. They've got to figure out an easier way to get addresses on the web.
-
-[02:10:34] Caller 23 (Nick):  
-Oh yeah, definitely. They, they're just getting too long now. They got I mean almost thirty characters at least now. I know. And then they get longer and longer. You get files and stuff like that. I know. They'll shorten up eventually. Hey, what about that picture, though? I
-
-[02:10:47] Art Bell:  
-Think I've never in my life seen anything like it. I look forward to the high quality image that I'll get on my computer.
-
-[02:10:54] Caller 23 (Nick):  
-Oh yeah, they got three different kinds. They got a real general medium color resolution. They got a really high black and white one.
-
-[02:11:00] Art Bell:  
-When you, yeah, when you looked at it, and when you sit there and look at it, what kind of feeling comes over you?
-
-[02:11:09] Caller 23 (Nick):  
-A sheer awesome and power. That's the best way to describe it. And to be honest, I'm not a real religious person, but when I did see that, it did kind of like it looks like almost the hand of God or something like that. That's what I thought. I saw the three fingers, almost like the hand of God, you know, encompassing a star or something. It is pretty amazing sight. And I can't even believe how big this is. I mean, they, they found the news that this thing-the Earth is one little dot on this page.
-
-[02:11:35] Art Bell:  
-Sir, it seems illogical to me that there, that there is not a, a higher force behind it.
-
-[02:11:42] Caller 23 (Nick):  
-Yeah, it's incredible. It's just amazing. This actual seven thousand years ago. You know where we where we seven thousand years from now? So
-
-[02:11:49] Art Bell:  
-Yeah, I... it's wonderful. I mean, it's almost like a 2010 where you know something wonderful is going to happen. Well, that photograph is almost something wonderful.
-
-[02:12:03] Caller 23 (Nick):  
-When we're getting close, I'll tell you that much.
-
-[02:12:04] Art Bell:  
-Yeah,
-
-[02:12:05] Caller 23 (Nick):  
-I got a feeling we're getting close.
-
-[02:12:07] Art Bell:  
-Thank you, sir.
-
-[02:12:08] Caller 23 (Nick):  
-Sure, no problem.
-
-[02:12:09] Art Bell:  
-Take care. It is that impressive. The photograph obviously is going to rapidly circulate, and by morning I will have some good copies, and we'll take the best of what I find and put it on the bulletin board for you. It is like the hand of God, though. How can you watch the creation of stars, the actual creation, albeit seven thousand years ago? You're actually watching a star being born. And if you didn't see the photograph, there are not words that will do justice to what Hubble picked up. I think we just paid for Hubble. This photograph will, for the rest of our lives, I'm sure, be shown. It was and is remarkable. And how somebody can look at that and not imagine the hand of a creator is beyond me. I'm not a thumper. You know me. I'm not a thumper. But there is a, there is a force that we do not understand. Some of you will say, well, I understand it. There is a force that I don't understand that is behind that, and that's about as far as I can go. I do believe that there is a creator force, and that, that is comforting. And that photograph, for that reason, for me, is not eerie or scary. It is actually comforting.
-
-[02:13:46] Art Bell:  
+[02:09:27] Art Bell:  
 On CBS, they said the radar was out yesterday in Kansas City and Des Moines, and one other airport. Do you think this is in any way related to the talks in Ohio? No. Unless they were sucking copious amounts of power to light up the spaceship to show to the guys who are doing the negotiating, then it would be a yes. Otherwise, no. I think it's just an antique radar system that, increasingly across America, is beginning to fail. And you know, you almost have to wonder how many air-to-air collisions we're going to have. Not that we've had one yet, thank God. But are we going to have to have one or two before they decide time to update the radar? Also, can you contact Art, the necessary congressional people and/or news media, and tell them to have the gentleman from England appear before Congress on his findings on the Foster forgery? How about a press release of your conversation with him this morning? Well, any media out there, I'm going to take a second and tell you my attitude about, as you well know or may not know, I interviewed Chris Ruddy. There are a lot of people who are able to save Chris Ruddy while he's got an agenda up his sleeve, or this or that, or you know, they ran the 60 Minutes piece that took Chris apart—a real chop shop piece, I might add—and so I thought that I would back it up with the interview of the man without an agenda, the world's foremost forensic handwriting expert. And look, folks, we're either this is not a Republican slash job on my part; it's not—it's not, frankly, even—and I know a lot of you simply aren't going to believe it, but this is not an agenda on my part. You just heard the expert. I would be glad to make copies of this available to other media. Whether they want to take excerpts from it, you can contact my network, or I'm sure they could provide you with an audio tape somehow or another of the interview. We are either one America or another America. The evidence right now is too strong. If there is not an investigation, then you know if what I let you hear this morning does not provoke an investigation, then we are America number two. It is an America where the powerful politically powerful, are able to suppress anything. If the major media does not grab on to what I just gave all of you, then we are lost. If we no longer are the kind of America that is willing to pursue the truth, even if it leads in directions that the powerful don't want followed, then we are lost. If we are an America that will ignore evidence stronger than that that originally pointed to Watergate, then we are lost. That's it. The ball game's up. But see, I don't believe that. I don't believe that any reasonable person listening to the interview I did with Dr. Alton from Oxford can ignore it. Any patriotic American, on the left or the right, can ignore it. Oh, there are a few, I'm sure. But I believe in the America of our founders—it's still there somewhere, you know.
 
-[02:18:46] Art Bell:  
+[02:14:27] Art Bell:  
 Might be a good topic. Which America do you think we are, folks? Are we the America of our founding fathers, the one that would pursue the truth for the sake of truth, not for the sake of an agenda, but for the sake of truth? Are we an America that will ignore the world's foremost handwriting expert declaring a suicide note by the president's chief counsel a forgery? Are we really that America? I wonder. I'm just a talk show host, you know, and I throw this stuff out. I thought it was important to get that on, and so now I guess I just ponder what will occur as a result of that. Which America are we? Are we really now in America where those with power, those with influence, can - I'll make it metaphorical, the sake of safety - get away with murder? Maybe we are now that America. See, I can't believe that. That would be too sad. Why aren't you? You, you certainly are. You'll, you'll buy anything, won't you? I've got a bridge for you. Of course, we're that kind of America. I don't think so, but there are disquieting signs.
 
-[02:20:15] Art Bell:  
+[02:15:56] Art Bell:  
 I have got—it just came in—another letter from somebody claiming to be immortal. Don't ask me how we got started on this, but this just came in. Trying to decide whether I ought to read it to you. Sure. What the hell. “Dear Art Bell, your recent programs about immortality have compelled me to write to you. I don't know if I'm an immortal or not, but I would like to tell you my story. I was born in 1920 in what I now know as Hungary. My family came to this country when I was a child. I spent most of my life in this country. In 1957, I purchased a turn of the century farmhouse and land in Eastern Washington State. Some months after I moved onto my property, there was a windstorm that uprooted several trees. Under one tree, I found the shattered remains of what appears to be a person. Under another tree, I found the remains of what appeared to be aliens. The skeletons are almost glass-like. The skulls, when I reconstructed one, appeared to be that classic shape of the aliens we know today. In one of the alien skulls, get this now—it gets better. I found a sugar cube-sized piece of metal, sugar cube-sized. The cube had some markings on it, which I did not understand at the time. Along the other remains, I found a much larger cube, about 3.5 inches by 3.5 inches. I say approximate because it changes size from time to time, sometimes slightly smaller, sometimes slightly larger, it also changes weight from time to time. It too has the same markings as the cube I found in the skull of what I think to be the alien. I unearthed the alien remains and took them in the house along with the artifacts, and I gave the human remains a decent burial. Strange things started happening upon bringing the artifacts into the house. My house maintains a constant temperature of 76 degrees, summer or winter, with no source of cooling or heating on my part. The large cube moves around my house. You can put this cube on any edge or point, and it will be perfectly balanced. One time, the cube started spinning, and drilled right through my table, as if it were trying to get away from me. I recall that at that time, I was thinking about taking it in for analysis at a lab. I no longer contemplate such things. One day, I tripped over the larger cube, that was on the floor, and cracked open my skull on the hearth. Upon gaining consciousness, I inserted one of the small cubes into my own forehead. I did this not of my own volition, but from what I believed was an urging from the large cube. Ooh, I believed the small cube would help me. I recovered very quickly, and things began to get really strange. As I said, I was born in 1920. That makes me 75 years old, but I look exactly the same as I did in 1957. Dark hair, smooth skin, absolutely no signs of aging whatsoever. Since the cube implant, I've been able to communicate with the larger cube. The cube helps me with investments which I live off. The cube gives me ideas about what's going on in the world. I do not receive prophecy from the cube. I receive understanding. I know where things are going. At any rate, this is my story. I don't know if I'm an immortal. Sure, feels like it. I've made no attempt to disguise my identity from you, so I do implore that you do not reveal my identity.” Signed, nobody. That's a weird one. The cube guy. That was pretty good. I don't know what to make of faxes like this and information like this, but this one was just strange enough that I thought I ought to read it to you. The Cube guy. East of the Rockies, you're on the air. Hi,
 
-[02:25:23] Caller 24:  
+[02:21:04] Caller 23:  
 Morning, Art.
 
-[02:25:24] Art Bell:  
+[02:21:05] Art Bell:  
 Good morning.
 
-[02:25:25] Caller 24:  
+[02:21:06] Caller 23:  
 I was calling from Fort Myers, Florida.
 
-[02:25:28] Art Bell:  
+[02:21:09] Art Bell:  
 Yes, sir.
 
-[02:25:29] Caller 24:  
+[02:21:10] Caller 23:  
 To let you know that I was able to pick up the radio station from, where was it, 1180?
 
-[02:25:37] Art Bell:  
+[02:21:18] Art Bell:  
 Oh, you're kidding! You can hear Rochester, New York, down in Fort Myers.
 
-[02:25:41] Caller 24:  
+[02:21:22] Caller 23:  
 Yes.
 
-[02:25:42] Art Bell:  
+[02:21:23] Art Bell:  
 Holy moly!
 
-[02:25:45] Caller 24:  
+[02:21:26] Caller 23:  
 We used to have a station at twelve hundred. It's off the air now.
 
-[02:25:48] Art Bell:  
+[02:21:29] Art Bell:  
 Well, that's of course San Antonio.
 
-[02:25:50] Caller 24:  
+[02:21:31] Caller 23:  
 Yes, and I was able to pick it up last night and tonight. It fades in and out, but when it comes in, it booms.
 
-[02:25:58] Art Bell:  
+[02:21:39] Art Bell:  
 Well, let's see. That'd be about, what, about thirteen, fourteen hundred miles
 
-[02:26:02] Caller 24:  
+[02:21:43] Caller 23:  
 At least.
 
-[02:26:03] Art Bell:  
+[02:21:44] Art Bell:  
 Holy smokes. That's a big... That's a big station.
 
-[02:26:08] Caller 24:  
+[02:21:49] Caller 23:  
 Yes, I normally listen to you on twelve forty down here, WINK AM.
 
-[02:26:12] Art Bell:  
+[02:21:53] Art Bell:  
 Right.
 
-[02:26:13] Caller 24:  
+[02:21:54] Caller 23:  
 But you went off at five o'clock down here.
 
-[02:26:15] Art Bell:  
+[02:21:56] Art Bell:  
 Oh, that's right.
 
-[02:26:16] Caller 24:  
+[02:21:57] Caller 23:  
 And it's great hearing you.
 
-[02:26:18] Art Bell:  
+[02:21:59] Art Bell:  
 Well, it's great being there.
 
-[02:26:19] Caller 24:  
+[02:22:00] Caller 23:  
 I figured I'd give you a radio check, long distance DX talk.
 
-[02:26:22] Art Bell:  
+[02:22:03] Art Bell:  
 That really is long distance. That's, that's so totally cool. Eleven eighty. Well, that's a clear channel frequency, truly clear and they radiate equally in all directions.
 
-[02:26:34] Caller 24:  
+[02:22:15] Caller 23:  
 Wow!
 
-[02:26:35] Art Bell:  
+[02:22:16] Art Bell:  
 Imagine that.
 
-[02:26:36] Caller 24:  
+[02:22:17] Caller 23:  
 They can probably hear you in Newfoundland, man.
 
-[02:26:38] Art Bell:  
+[02:22:19] Art Bell:  
 Yeah, that'd be my guess.
 
-[02:26:40] Caller 24:  
+[02:22:21] Caller 23:  
 Yeah.
 
-[02:26:41] Art Bell:  
+[02:22:22] Art Bell:  
 And then we've got, we've got stations up in Alaska, for example, KFAR in Fairbanks.
 
-[02:26:46] Caller 24:  
+[02:22:27] Caller 23:  
 Yes.
 
-[02:26:47] Art Bell:  
+[02:22:28] Art Bell:  
 It radiates equally going up toward the North Pole, so figure.
 
-[02:26:51] Caller 24:  
+[02:22:32] Caller 23:  
 Yes.
 
-[02:26:51] Art Bell:  
+[02:22:32] Art Bell:  
 Thanks for the call.
 
-[02:26:52] Caller 24:  
+[02:22:33] Caller 23:  
 Thank you.
 
-[02:26:53] Art Bell:  
+[02:22:34] Art Bell:  
 Take care. Ah, Fort Myers, Florida. Wow. Thanks for the call. That's some DXing. Some night we'll, we'll see how far we really get. You know, we'll just... What I really wish I had is an international line. That'd be fun, huh? We're also on satellite, by the way, for those of you that are not aware. If you've got a home dish system, we are on F one, transponder number five, six point eight wideband audio, and they carry the entire program, and Dreamland, and a lot of other network products. So, so there you are. That's where we're located. East of the Rockies, you're on the air. Good morning. West of the Rockies, you're on the air. Hi.
 
-[02:27:40] Caller 25:  
+[02:23:21] Caller 24:  
 Good morning, Art.
 
-[02:27:41] Art Bell:  
+[02:23:22] Art Bell:  
 Good morning.
 
-[02:27:41] Caller 25:  
+[02:23:22] Caller 24:  
 Calling from Seattle.
 
-[02:27:42] Art Bell:  
+[02:23:23] Art Bell:  
 Yes, sir.
 
-[02:27:43] Caller 25:  
+[02:23:24] Caller 24:  
 Yeah, I agree with you that we've got a problem. If they don't pick up on that story, we've, you know, we're lost, right?
 
-[02:27:50] Art Bell:  
+[02:23:31] Art Bell:  
 Well, what kind of America are we? Right. And
 
-[02:27:53] Caller 25:  
+[02:23:34] Caller 24:  
 I want. Ask you a question. I can't. Maybe you can help me figure this out. What else could it be besides a murder, because why would you forge a suicide note if it was a suicide? Why would you have to forge? I can't think of what else besides a murder would cause someone to forge a suicide note.
 
-[02:28:16] Art Bell:  
+[02:23:57] Art Bell:  
 It's of course speculation, but it's reasonable speculation. I mean,
 
-[02:28:23] Caller 25:  
+[02:24:04] Caller 24:  
 right.
 
-[02:28:23] Art Bell:  
+[02:24:04] Art Bell:  
 Look, I say it again: if they can ignore what I just did on the radio, and I did it intentionally at an early hour, you know, between one and two,
 
-[02:28:31] Caller 25:  
+[02:24:12] Caller 24:  
 right?
 
-[02:28:32] Art Bell:  
+[02:24:13] Art Bell:  
 And I know the coverage went over Washington D.C. and Baltimore and all the centers of power back there,
 
-[02:28:38] Caller 25:  
+[02:24:19] Caller 24:  
 right?
 
-[02:28:38] Art Bell:  
+[02:24:19] Art Bell:  
 And if they can ignore it, then then everything has changed, and it's still a nice place to live. But, baby, she's not America anymore.
 
-[02:28:47] Caller 25:  
+[02:24:28] Caller 24:  
 Right, right. But I, I guess it's puzzling what what would be the motivation to forge a suicide note if it was a suicide. Why? Why? What difference does it make if there was a note or not? The reason you would forge a note would be to cover a murder.
 
-[02:29:04] Art Bell:  
+[02:24:45] Art Bell:  
 Well, did you- do you- Well, yeah, but did you read? Have you ever read the actual contents of the note?
 
-[02:29:10] Caller 25:  
+[02:24:51] Caller 24:  
 I've I've heard about it.
 
-[02:29:12] Art Bell:  
+[02:24:53] Art Bell:  
 When it first, I'll tell you what what I said when it first came out. I said, you know, this reads like it came out of the White House press office. You know.
 
-[02:29:20] Caller 25:  
+[02:25:01] Caller 24:  
 Oh, right, right.
 
-[02:29:21] Art Bell:  
+[02:25:02] Art Bell:  
 That you can't believe the innocence of the Clintons. Oh, come on. I mean, it just is not something you'd say in a moment of depression. The Clintons are such innocents. They're such good people, and this town destroys people. And that that part you could understand, but it sounded like came right out of the press White House press office. I'm not saying it did, but it sure sounded that way.
 
-[02:29:44] Caller 25:  
+[02:25:25] Caller 24:  
 Yeah.
 
-[02:29:45] Art Bell:  
+[02:25:26] Art Bell:  
 So you know, if you're looking to motivation.
 
-[02:29:47] Caller 25:  
+[02:25:28] Caller 24:  
 Okay. Yeah. Right. And now that we know that it's a forgery, then that's all the more reason why why it could have come out of the like a almost like you say like a press like like a—
 
-[02:29:59] Art Bell:  
+[02:25:40] Art Bell:  
 Well, I'm not, I'm not, sir, I am not a handwriting expert. But I just talked to the world's foremost, and if they, if you know, if everybody can ignore that, then it's over.
 
-[02:30:10] Caller 25:  
+[02:25:51] Caller 24:  
 Well, there were also two others, concurred—concurred with him, right?
 
-[02:30:12] Art Bell:  
+[02:25:53] Art Bell:  
 I know, I know. I know, I know, but I thought I would...
 
-[02:30:15] Caller 25:  
+[02:25:56] Caller 24:  
 Right.
 
-[02:30:15] Art Bell:  
+[02:25:56] Art Bell:  
 for the purpose of my interview, I would go after the top dog.
 
-[02:30:19] Caller 25:  
+[02:26:00] Caller 24:  
 You're right, but if they can ignore that, then then it's over, right?
 
-[02:30:22] Art Bell:  
+[02:26:03] Art Bell:  
 Sure. All right. Thank you very much for the call. It'll be fun to see, when all the smoke clears—no pun intended—what kind of America we've still got. All right. Here's a fax in right on point: “Dear Art, even if the Vince Foster suicide note was a forgery, what makes you think it was forged by someone in the Clinton administration? Could have been gangsters. He might owed money to the mob, was unable to pay him back.” Yeah, could be. Look, I didn't say it was a Clinton administration. Did you hear me say that? I said, it leads one into easy speculation about obstruction of justice or murder. That's what I said. How can I get this through to you, even those of you on the left, politically? Aren't you listening? This is such strong evidence that if it is not followed, it means we don't have the same old America anymore. If there's not some senator, some congressman who, on the basis of this, demands an investigation, pursues an investigation, then it's over. That's all. It's over. Now. I have no reason not to provide to other media, and I will gladly do so on the part of the network copies of the aforementioned interview. So, if you're in the media, any of you in the media out there, and you want a copy, I will gladly give you my network telephone number, and I'm sure you can work it out with them. Okay, and get a copy of that interview, the interview with Dr. R. E. Alton at Oxford. My network telephone number is area code 503-664-8829. Now this is not an offer to the general public. It is an offer to the media. It is an offer to any lawmaker. It is an offer to anybody who cares to pursue the truth and has the means and the ability to do so. That's what I'm offering. So if you're in the media, if you're a legislator, and you want a copy of that to buttress your call for an examination, then contact my network. I'm sure they'll be glad to provide it for you. We're either now a country that is going to pursue the truth wherever it may lead without regard to political agenda and power brokering behind the scenes, or we're not. And if 60 Minutes can chop up Chris Ruddy, then it seems—then how can they ignore this? If everybody can, after this, sit back and say, “Oh, gee, I'm satisfied. You know, they ruled it was suicide. Obviously, a suicide.” Well, the note that they held up as proof of it, or partial proof of it, if that is a forgery, and nobody investigates, then it's over. It's over. We no longer live in a land that wants to pursue the truth. We live in a land where enough accumulated political power is able to obstruct justice, and that means it's over. East of the Rockies, you're on the air. Hi.
 
-[02:34:14] Caller 27 (Don):  
+[02:29:55] Caller 25 (Don):  
 Hi, Art. This is Don from Fort Dodge calling.
 
-[02:34:16] Art Bell:  
+[02:29:57] Art Bell:  
 From where?
 
-[02:34:17] Caller 27 (Don):  
+[02:29:58] Caller 25 (Don):  
 Fort Dodge, Iowa.
 
-[02:34:18] Art Bell:  
+[02:29:59] Art Bell:  
 Excellent. Glad to have you.
 
-[02:34:20] Caller 27 (Don):  
+[02:30:01] Caller 25 (Don):  
 Well, thanks. Say, I think... I don't think everything is over with just because all the powers that be are ignoring Art Bell.
 
-[02:34:29] Art Bell:  
+[02:30:10] Art Bell:  
 Well, it's not Art Bell. It's Chris Ruddy, it's Dr. Alton, and two other handwriting experts. It's either a pursuit of the truth or not. Art Bell doesn't have anything to do with it.
 
-[02:34:45] Caller 27 (Don):  
+[02:30:26] Caller 25 (Don):  
 What, didn't you have a man on the air a few months back after the Oklahoma City bombing, who was just so certain, had all this overwhelming evidence that the number two man for the bombing was there in Oklahoma City.
 
-[02:34:59] Art Bell:  
+[02:30:40] Art Bell:  
 They said they were pursuing somebody they considered to be a suspect. That's what he said.
 
-[02:35:03] Caller 27 (Don):  
+[02:30:44] Caller 25 (Don):  
 I see.
 
-[02:35:05] Art Bell:  
+[02:30:46] Art Bell:  
 Your memory is selective, sir.
 
-[02:35:07] Caller 27 (Don):  
+[02:30:48] Caller 25 (Don):  
 Well, it's, it's selective. It's, it's downright poor sometimes.
 
-[02:35:11] Art Bell:  
+[02:30:52] Art Bell:  
 Well, I mean, look - you heard the handwriting expert. I presume you did, didn't you?
 
-[02:35:14] Caller 27 (Don):  
+[02:30:55] Caller 25 (Don):  
 Yes, I did.
 
-[02:35:15] Art Bell:  
+[02:30:56] Art Bell:  
 All right.
 
-[02:35:17] Caller 27 (Don):  
+[02:30:58] Caller 25 (Don):  
 Well, I'm not saying that's not true. I'm just saying that you're...
 
-[02:35:18] Art Bell:  
+[02:30:59] Art Bell:  
 I'll tell you what. I have a newscast coming up, and I would be more than happy to hold you over until the other end of it if you can wait.
 
-[02:35:26] Caller 27 (Don):  
+[02:31:07] Caller 25 (Don):  
 Oh sure, Art. Thanks.
 
-[02:35:28] Art Bell:  
+[02:31:09] Art Bell:  
 All right, stand by. East of the Rockies on hold. CBC on hold. We'll be right back.
 
-[02:36:30] Art Bell:  
+[02:32:11] Art Bell:  
 Back now to my caller, and I'm sorry. You said where you were, and I forgot.
 
-[02:36:34] Caller 27 (Don):  
+[02:32:15] Caller 25 (Don):  
 Fort Dodge, Iowa.
 
-[02:36:35] Art Bell:  
+[02:32:16] Art Bell:  
 That's right. All right. Before we move on to the Vince Foster business, you know the whole thing on Oklahoma City and John Doe number two is far from over, and I mean far from over. As far as I know, they still have not found John Doe number two. As far as I know, they have not given up the search for John Doe number two. Having said that, let us now move on to this handwriting expert, one of three, the most prestigious of the group. If you were a special investigator or special counsel or somebody who would decide based on evidence placed in front of you whether to investigate something or not, and you heard what I put on the air this morning, what would your decision be?
 
-[02:37:24] Caller 27 (Don):  
+[02:33:05] Caller 25 (Don):  
 There's nothing wrong with him being listened to, but you could probably find a half a dozen other experts who would disagree with him. It's not an exact science. I think we could all agree with that. He might be good at it, but there's a lot of guys good at it, and probably we can find a bunch of them that disagree.
 
-[02:37:36] Art Bell:  
+[02:33:17] Art Bell:  
 Yeah, but sir, even allowing for that, and I'll allow for that, let's say it's not an exact science. Although he, to some degree, certainly did argue with that, I think, effectively. But let's say it's not exact; it's still strong enough that somebody should be pursuing the whole matter further. And if they don't, something is obviously wrong.
 
-[02:38:01] Caller 27 (Don):  
+[02:33:42] Caller 25 (Don):  
 That, that may be the case, but I still think you're overstating things when you say that America, as we know it, is no more.
 
-[02:38:07] Art Bell:  
+[02:33:48] Art Bell:  
 Well, if
 
-[02:38:08] Caller 27 (Don):  
+[02:33:49] Caller 25 (Don):  
 They may be looking into it, they just may not be making a bunch of noise about it right now.
 
-[02:38:11] Art Bell:  
+[02:33:52] Art Bell:  
 Yeah,
 
-[02:38:12] Caller 27 (Don):  
+[02:33:53] Caller 25 (Don):  
 He's probably not being ignored.
 
-[02:38:14] Art Bell:  
+[02:33:55] Art Bell:  
 Uh huh. Do you remember White... Do you remember the Watergate hearings?
 
-[02:38:19] Caller 27 (Don):  
+[02:34:00] Caller 25 (Don):  
 Yeah, I'm not that old, but I faintly remember.
 
-[02:38:21] Art Bell:  
+[02:34:02] Art Bell:  
 That's too bad. That's too bad because there was a lot of noise. You know, a big investigation and a lot of noise, and we have more evidence right now that should scream for an investigation than they had when Watergate began, by far. And there is a deafening silence - a better silence than I can get out my front door. So, I don't know what to say to you. It's not Art Bell. It's, it's the guy in Oxford.
 
-[02:38:52] Caller 27 (Don):  
+[02:34:33] Caller 25 (Don):  
 Okay, well, just that I can remember when you had the, the man from Oklahoma City on.
 
-[02:38:56] Art Bell:  
+[02:34:37] Art Bell:  
 The man from Oklahoma City was a very reputable man.
 
-[02:38:59] Caller 27 (Don):  
+[02:34:40] Caller 25 (Don):  
 He, he made a heck of a story.
 
-[02:39:00] Art Bell:  
+[02:34:41] Art Bell:  
 No, no, no, no, no, no. You're wrong again. See, your memory is very selective. He was an investigator for the television station, KFOR Television, in Oklahoma City.
 
-[02:39:09] Caller 27 (Don):  
+[02:34:50] Caller 25 (Don):  
 Oh, okay. I did. I remember that. I thought he was an investigative reporter, but he's just an investigator.
 
-[02:39:13] Art Bell:  
+[02:34:54] Art Bell:  
 An investigator,
 
-[02:39:15] Caller 27 (Don):  
+[02:34:56] Caller 25 (Don):  
 PI. But anyway, I just remember him. I was just waiting for the story to break, and it just... it never did, or at least it hasn't yet.
 
-[02:39:19] Art Bell:  
+[02:35:00] Art Bell:  
 And nor has it changed.
 
-[02:39:23] Caller 27 (Don):  
+[02:35:04] Caller 25 (Don):  
 Well, maybe you should get him back on there and see what he's up to.
 
-[02:39:26] Art Bell:  
+[02:35:07] Art Bell:  
 Well, maybe we should. I appreciate your call. Thank you.
 
-[02:39:29] Caller 27 (Don):  
+[02:35:10] Caller 25 (Don):  
 Thanks, Art.
 
-[02:39:29] Art Bell:  
+[02:35:10] Art Bell:  
 Right. Uh, no, no, that is far from settled. I think there's some civil litigation underway in that case. But I don't recall the FBI giving up on John Doe number two. Anybody else out there hear an announcement saying there is no John Doe number two? I don't. Looked a little like Josh, they thought, but still, FBI hasn't given up looking for John Doe number two. Do we know the whole truth about what occurred in Oklahoma City? Not only no, but hell no.
 
-[02:40:03] Art Bell:  
+[02:35:44] Art Bell:  
 West of the Rockies, you're on the air.
 
-[02:40:04] Caller 28:  
+[02:35:45] Caller 27:  
 Hi, Art. Um, I'm calling from Seaside, Oregon.
 
-[02:40:07] Art Bell:  
+[02:35:48] Art Bell:  
 Yes.
 
-[02:40:08] Caller 28:  
+[02:35:49] Caller 27:  
 And I was just watching CNN. They were showing those pictures of the star being born.
 
-[02:40:13] Art Bell:  
+[02:35:54] Art Bell:  
 Is that amazing or what?
 
-[02:40:14] Caller 28:  
+[02:35:55] Caller 27:  
 Oh, it's just gorgeous. But there's two angles. They show it, you know, kind of like the fingers going to the left,
 
-[02:40:20] Art Bell:  
+[02:36:01] Art Bell:  
 Right,
 
-[02:40:20] Caller 28:  
+[02:36:01] Caller 27:  
 Of the TV screen. And then they have it where it's going straight up for the diamond sculptures, and it looks just like fingers.
 
-[02:40:27] Art Bell:  
+[02:36:08] Art Bell:  
 I know.
 
-[02:40:27] Caller 28:  
+[02:36:08] Caller 27:  
 Like a hand. It is so beautiful.
 
-[02:40:30] Art Bell:  
+[02:36:11] Art Bell:  
 I know.
 
-[02:40:30] Caller 28:  
+[02:36:11] Caller 27:  
 I know. But
 
-[02:40:31] Art Bell:  
+[02:36:12] Art Bell:  
 It's creation.
 
-[02:40:33] Caller 28:  
+[02:36:14] Caller 27:  
 Yeah. Well, it is. It is kind of awe-inspiring. But I agree with someone who said earlier, what are they not telling us that we are already finding out there some spectacular things coming?
 
-[02:40:44] Art Bell:  
+[02:36:25] Art Bell:  
 Well, I don't know. What's in that photograph is as good as any science fiction book anywhere.
 
-[02:40:50] Caller 28:  
+[02:36:31] Caller 27:  
 Yeah, well, I don't think we need to live with much science fiction anymore. Most of what, like Jules Verne, has came true, and then every time we talk about science fiction, it becomes the now science.
 
-[02:41:00] Art Bell:  
+[02:36:41] Art Bell:  
 It certainly does.
 
-[02:41:01] Caller 28:  
+[02:36:42] Caller 27:  
 Yeah, and I want to thank you. You have such a nice show.
 
-[02:41:03] Art Bell:  
+[02:36:44] Art Bell:  
 I know,
 
-[02:41:04] Caller 28:  
+[02:36:45] Caller 27:  
 And I get you in about sixteen different ways, probably on the coast here.
 
-[02:41:08] Art Bell:  
+[02:36:49] Art Bell:  
 You do well.
 
-[02:41:09] Caller 28:  
+[02:36:50] Caller 27:  
 I get five or six stations. I get as far as Spokane, sometimes Salt Lake, sometimes Reno, sometimes Eugene, sometimes Portland.
 
-[02:41:18] Art Bell:  
+[02:36:59] Art Bell:  
 All depends on the atmosphere.
 
-[02:41:20] Caller 28:  
+[02:37:01] Caller 27:  
 Yeah, we're, we're right on the ocean here.
 
-[02:41:23] Art Bell:  
+[02:37:04] Art Bell:  
 Well, then, then I think that does enhance skip a little bit.
 
-[02:41:28] Caller 28:  
+[02:37:09] Caller 27:  
 I want to ask you something else.
 
-[02:41:30] Art Bell:  
+[02:37:11] Art Bell:  
 Sure.
 
-[02:41:30] Caller 28:  
+[02:37:11] Caller 27:  
 With all the things that we... you talk about on your show, how do you balance it without getting too anxious about the possibilities of the things that could happen? I know, you know, you encourage people not get paranoid.
 
-[02:41:45] Art Bell:  
+[02:37:26] Art Bell:  
 No, I do. I do, and I balance myself in a lot of different ways, ma'am. And I don't always succeed, and I don't mean to give that impression. There are times when I am affected by what I do, but I try. I mean, you know, life is life, and if a comet's going to come crashing in Earth, basically, I can't stop it.
 
-[02:42:07] Caller 28:  
+[02:37:48] Caller 27:  
 Well, I'm worried about the tsunami that we're going to get here in Oregon.
 
-[02:42:10] Art Bell:  
+[02:37:51] Art Bell:  
 Well, all right. I've been prepared. Tsunami? That's, that's another good thing. If a hundred-foot wave is going to come washing over your head,
 
-[02:42:17] Caller 28:  
+[02:37:58] Caller 27:  
 You don't have a chance anyway.
 
-[02:42:19] Art Bell:  
+[02:38:00] Art Bell:  
 There's not a lot you're going to do about it.
 
-[02:42:21] Caller 28:  
+[02:38:02] Caller 27:  
 Yeah, unless you get some warning.
 
-[02:42:22] Art Bell:  
+[02:38:03] Art Bell:  
 Try a little body surfing for a few seconds, and then it's over.
 
-[02:42:26] Caller 28:  
+[02:38:07] Caller 27:  
 Well, I, I know something else I wanted to ask you from a long time ago when you first had the alien things on about the autopsy.
 
-[02:42:34] Art Bell:  
+[02:38:15] Art Bell:  
 Oh yes.
 
-[02:42:34] Caller 28:  
+[02:38:15] Caller 27:  
 And I got your newsletter.
 
-[02:42:35] Art Bell:  
+[02:38:16] Art Bell:  
 Yes.
 
-[02:42:36] Caller 28:  
+[02:38:17] Caller 27:  
 When I opened that and I saw those figures, every time I see a crop circle, I get the same impression. I know what they are, but I can't tell you. It's like I've seen them, or they're in my mind somewhere, or I've seen them somewhere. But when I see a crop circle, I'm almost certain there's a message there, but I can't translate it.
 
-[02:42:54] Art Bell:  
+[02:38:35] Art Bell:  
 You're not yet to the mashed potato stage.
 
-[02:42:57] Caller 28:  
+[02:38:38] Caller 27:  
 Well, I don't know what you mean by that.
 
-[02:42:58] Art Bell:  
+[02:38:39] Art Bell:  
 Well, don't you remember Close Encounters of the Third Kind?
 
-[02:43:01] Caller 28:  
+[02:38:42] Caller 27:  
 Oh no, huh?
 
-[02:43:02] Art Bell:  
+[02:38:43] Art Bell:  
 Remember the mashed potato thing where it's building the little. No,
 
-[02:43:04] Caller 28:  
+[02:38:45] Caller 27:  
 It makes me calm when I see it. Though it's like a lot of the things that you know have been coming out about this. It's like okay, I know that it's okay. I don't feel scared of that.
 
-[02:43:14] Art Bell:  
+[02:38:55] Art Bell:  
 I'm not beyond believing there is a conditioning process underway.
 
-[02:43:20] Caller 28:  
+[02:39:01] Caller 27:  
 I believe that too because I know that there was things that they knew about Pegasus 51 a couple years ago.
 
-[02:43:27] Art Bell:  
+[02:39:08] Art Bell:  
 Boy, and
 
-[02:43:27] Caller 28:  
+[02:39:08] Caller 27:  
 For it to be released now.
 
-[02:43:29] Art Bell:  
+[02:39:10] Art Bell:  
 There sure have been a lot of recent discoveries, haven't there?
 
-[02:43:32] Caller 28:  
+[02:39:13] Caller 27:  
 It makes you stop and say, "Well, it's like the guy last night from Australia. You stop and evaluate your personal life, and you live your life according to what you can.
 
-[02:43:41] Art Bell:  
+[02:39:22] Art Bell:  
 That's right.
 
-[02:43:41] Caller 28:  
+[02:39:22] Caller 27:  
 And you hope you don't get run over by a Mack truck.
 
-[02:43:43] Art Bell:  
+[02:39:24] Art Bell:  
 That is about my attitude. And I don't commute anymore, so my, my odds of getting hit by the Mack truck are reduced.
 
-[02:43:50] Caller 28:  
+[02:39:31] Caller 27:  
 Well, and I'm disabled, so I don't hardly go anywhere either.
 
-[02:43:53] Art Bell:  
+[02:39:34] Art Bell:  
 Well, there you are. All right. Thank you very much for the call. And just hang in there. Dealing with current events and news and the things I do, you have to learn some sort of balance. And as I said, I do not always succeed. I'm human, like everybody else. Some of the Scallion stuff gets to me. But again, you know, what are you gonna do? I suppose if California drops off and falls into the ocean or something, I'll take notice and I'll say, "Well, gee whiz, better move east." But I don't know where you're gonna go. If Scallion's future map were to be, life on this planet would never be the same again, ever.
 
 Well, you should never say never, but generally speaking, in the foreseeable generations, it would not be. It would reshape everything. I'm not saying all life would be extinguished because it would not, but it wouldn't be the same for a long time. So you contemplate these things as you do the birth of stars and photographs of the birth of stars and the process of creation and all of these other things. They're wonderful to contemplate, and so I'm happy to be around contemplating them. And I settle for that. West of the Rockies, you're on the air. Hi.
 
-[02:45:27] Caller 29:  
+[02:41:08] Caller 28:  
 Yeah, Art. Do you recall when they were investigating the Koresh problems and those two ATF agents were in the gun shop and the guy that owned the gun shop called Koresh and invited them to talk to him? And Koresh offered them to come out and inspect his, his armory.
 
-[02:45:46] Art Bell:  
+[02:41:27] Art Bell:  
 I do.
 
-[02:45:47] Caller 29:  
+[02:41:28] Caller 28:  
 Now that was sworn testimony, so I'm assuming it has to be true. So nothing was done about that, so there was no need to cover up or anything else. The ATF had an opportunity at any time that they wanted to go out there and inspect his arms to see if there was any problems, which they didn't, and it led to a whole bunch of other problems. Then we get back to Ruby Ridge, and we see a whole flock of things that went on within the ATF and the FBI.
 
-[02:46:14] Art Bell:  
+[02:41:55] Art Bell:  
 Yes, yes.
 
-[02:46:15] Caller 29:  
+[02:41:56] Caller 28:  
 And then we get back to this. What do they call it when Hillary is trying to switch the agency for travel arrangements and everything?
 
-[02:46:25] Art Bell:  
+[02:42:06] Art Bell:  
 Travelgate.
 
-[02:46:25] Caller 29:  
+[02:42:06] Caller 28:  
 And they, they called in the FBI to validate what you know they claim was wrong with that bunch of people.
 
-[02:46:33] Art Bell:  
+[02:42:14] Art Bell:  
 Yes.
 
-[02:46:34] Caller 29:  
+[02:42:15] Caller 28:  
 Major point. We get down to this. We get down to this forgery thing, and this note was given to the FBI for inspection for forgery, and they only looked at one other document that he had written on. Yes, sir. They came back and said this is obviously a valid document.
 
-[02:46:50] Art Bell:  
+[02:42:31] Art Bell:  
 Yes.
 
-[02:46:50] Caller 29:  
+[02:42:31] Caller 28:  
 Now, what does this profile tell you about what's going on here, about the accuracy and the efficiency of these agencies that we're dealing with here?
 
-[02:47:00] Art Bell:  
+[02:42:41] Art Bell:  
 Well, we already know there is an international group that's going to look into the FBI's crime lab because of exactly those kinds of problems. So, what does it tell you? I'm not concerned about the FBI, sir. They'll be looked into. I am well aware that they only looked at one example of handwriting to come to the conclusion they did. I'm saying that I just presented stronger evidence than theirs that it is a forgery. Now either something happens as a result of that or not. Either that is a, an absolute reason to force an investigation that, that will either confirm or deny what was just heard on my program a couple hours ago. You know, or it's not. And if it's not, then that means there are basic things that have changed about America since even the days of Watergate. You see, I lived through those days. I remember. So I guess I'm a little philosophical about the whole thing. I probably ought to be angry and jumping up and down. I just laid it out, and either somebody's going to pick it up and say, "Look, this demands, this is evidence that demands an investigation, or not." Simple as that. You tell me, and your answer says a lot about what kind of America we live in right now. And I'll repeat for effect: it's not an agenda.  
 
 All right, I'm not a Clinton basher. I don't like President Clinton. I'll, I'll be flat out honest with you. Some guy called early in the show this morning said he's a communist. I said, no, he's not. No, he's not. He's not a communist. He's you know communists. They, they have, they have principles, albeit ones we don't agree with. They have principles, things they believe in. To me, our president is without any basic grounding, with the exception of the desire to be reelected and be in office. So I really don't. I don't. I can't say that I hate him because I don't. I don't hate President Clinton. He's been kind of a mediocre president. He's done, done a lot of things I certainly disagree with. But if you think that I put on this expert in handwriting, the world's a foremost expert at Oxford, to go after Clinton for political reasons, you're all wet. Absolutely, flat out, all wet. I did it just in case anybody out there cares to pursue the truth. If it's important anymore in this country, with regard to Ruby Ridge and Waco, God knows we've got just the ending of another Waco hearing. Ruby Ridge, we know a lot about that, don't we? We know what they did wrong there, don't we? There's been testimony. There's been people copping the fifth. It's not over. There may be people indicted. So we know a lot about Ruby Ridge. We know a lot about Waco, but what do we know about the supposed suicide of Vince Foster? You tell me. What do we know? Well, we now know that the suicide note, according to an expert, is in all likelihood a forgery. In fact, he was quite plain about it. Now, what does that mean? If the note was forged, I don't want to. I don't want to lay it out for you. You lay it out for me. What does it mean if that note is a forgery? What does it mean? Wildcard line, you're on the air. Hi.
+
+[02:48:07] Caller 29 (Nick):  
+Hi, Art. This is Nick over in Seattle.
+
+[02:48:08] Art Bell:  
+Good. Welcome.
+
+[02:48:09] Caller 29 (Nick):  
+Yeah, I'm calling on KOMO now, not KVI. So.
+
+[02:48:12] Art Bell:  
+That's right. Switch over at one o'clock.
+
+[02:48:14] Caller 29 (Nick):  
+Yep. Hey, got some information for you to pass along.
+
+[02:48:17] Art Bell:  
+Okay.
+
+[02:48:18] Caller 29 (Nick):  
+You said you did not have a picture of the stars or not?
+
+[02:48:22] Art Bell:  
+Well, I don't have a GIF file of the... of it yet. Okay,
+
+[02:48:26] Caller 29 (Nick):  
+I can give you three of them.
+
+[02:48:28] Art Bell:  
+Wow.
+
+[02:48:29] Caller 29 (Nick):  
+I have the web address to NASA, and if you want that, I can get that to you over the air.
+
+[02:48:34] Art Bell:  
+Well, you're, you're welcome. Is it a long address?
+
+[02:48:39] Caller 29 (Nick):  
+Yes and no. It's a NASA, basically. Yeah. So you go to NASA, their the main office on the web, their public address office. Right. They have all the public affairs office. They have all the images you ever want.
+
+[02:48:52] Art Bell:  
+Can you go to WebCrawler and just enter the keyword NASA and that'll take you there?
+
+[02:48:55] Caller 29 (Nick):  
+Exactly.
+
+That's how I did it.
+
+[02:48:56] Art Bell:  
+All right. There you go. These long. These. I'm telling you, I let people give out web addresses, and it's, it's just almost impossible. I mean, it goes on and on and on and on. They've got to figure out an easier way to get addresses on the web.
+
+[02:49:14] Caller 29 (Nick):  
+Oh yeah, definitely. They, they're just getting too long now. They got I mean almost thirty characters at least now. I know. And then they get longer and longer. You get files and stuff like that. I know. They'll shorten up eventually. Hey, what about that picture, though? I
+
+[02:49:27] Art Bell:  
+Think I've never in my life seen anything like it. I look forward to the high quality image that I'll get on my computer.
+
+[02:49:34] Caller 29 (Nick):  
+Oh yeah, they got three different kinds. They got a real general medium color resolution. They got a really high black and white one.
+
+[02:49:40] Art Bell:  
+When you, yeah, when you looked at it, and when you sit there and look at it, what kind of feeling comes over you?
+
+[02:49:49] Caller 29 (Nick):  
+A sheer awesome and power. That's the best way to describe it. And to be honest, I'm not a real religious person, but when I did see that, it did kind of like it looks like almost the hand of God or something like that. That's what I thought. I saw the three fingers, almost like the hand of God, you know, encompassing a star or something. It is pretty amazing sight. And I can't even believe how big this is. I mean, they, they found the news that this thing-the Earth is one little dot on this page.
+
+[02:50:15] Art Bell:  
+Sir, it seems illogical to me that there, that there is not a, a higher force behind it.
+
+[02:50:22] Caller 29 (Nick):  
+Yeah, it's incredible. It's just amazing. This actual seven thousand years ago. You know where we where we seven thousand years from now? So
+
+[02:50:29] Art Bell:  
+Yeah, I... it's wonderful. I mean, it's almost like a 2010 where you know something wonderful is going to happen. Well, that photograph is almost something wonderful.
+
+[02:50:43] Caller 29 (Nick):  
+When we're getting close, I'll tell you that much.
+
+[02:50:44] Art Bell:  
+Yeah,
+
+[02:50:45] Caller 29 (Nick):  
+I got a feeling we're getting close.
+
+[02:50:47] Art Bell:  
+Thank you, sir.
+
+[02:50:48] Caller 29 (Nick):  
+Sure, no problem.
+
+[02:50:49] Art Bell:  
+Take care. It is that impressive. The photograph obviously is going to rapidly circulate, and by morning I will have some good copies, and we'll take the best of what I find and put it on the bulletin board for you. It is like the hand of God, though. How can you watch the creation of stars, the actual creation, albeit seven thousand years ago? You're actually watching a star being born. And if you didn't see the photograph, there are not words that will do justice to what Hubble picked up. I think we just paid for Hubble. This photograph will, for the rest of our lives, I'm sure, be shown. It was and is remarkable. And how somebody can look at that and not imagine the hand of a creator is beyond me. I'm not a thumper. You know me. I'm not a thumper. But there is a, there is a force that we do not understand. Some of you will say, well, I understand it. There is a force that I don't understand that is behind that, and that's about as far as I can go. I do believe that there is a creator force, and that, that is comforting. And that photograph, for that reason, for me, is not eerie or scary. It is actually comforting.
 
 [02:52:26] Art Bell:  
 I've got a fax here that I'm going to read, and I'll deal with it in a second concerning Vince Foster and the hearings yesterday. And I was aware of it. I will read the fax and deal with it. I didn't bring it up for a good reason, but I will read the fax. Here we go, Art. The following occurred yesterday in the Senate Whitewater hearings. During a series of intense questions regarding phone records, Maggie Williams, Mrs. Clinton's chief of staff, answered, "Quote, the night Vince was killed." End quote, and then quickly corrected herself to the night Vince committed suicide. This was about a half hour into the hearing. I've got it on tape. If you'd like to hear it, I did hear it. Thank you. Please verify an error if you feel it is relevant. Either way, it sure was an interesting slip of the tongue. I was going to phone, but I felt you'd rather have the choice of airing this or not? Thanks again for all the great information, Bonnie of Foster City. Well, Bonnie, yes, I was aware of it. It's just that I think that if we want the investigation to move forward, we're not going to do it on the backs or the back of a slip of the tongue. We're going to do it with what the kind of thing that I gave you and everybody else this morning. That is what's going to push a deeper investigation. So I was aware of it. It is interesting, but it would be regarded as generally irrelevant by anybody who would be considering a, you know, a further investigation or probe into the whole Vince Foster matter. Now what I gave you this morning is not irrelevant, and would be considered by anybody judging whether to further investigate as undeniably important information demanding a pursuit. So I chose not to air that, even though I am... I was aware of it. I saw it. Interesting, but maybe I watch too much of Judge Ito. You know, when you're considering what it will take to force a further look, a slip of the lip will not do it, but a world-renowned handwriting expert and two others will. East of the Rockies, you're on the air. Good morning.
