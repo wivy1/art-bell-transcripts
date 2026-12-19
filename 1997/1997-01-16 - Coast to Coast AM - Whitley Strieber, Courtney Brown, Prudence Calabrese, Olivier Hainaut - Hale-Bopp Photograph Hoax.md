@@ -243,7 +243,7 @@ Okay, the Institute for Astronomy at the University of Hawaii.
 And you work with an astronomer there. What is his name?
 
 [00:29:54] Olivier Hainaut:  
-Oh, Dave Tholen is a colleague of mine. I don't work especially with him. Is one of the many colleagues of the Institute for Astronomy.
+Oh, Dave Tholen is a colleague of mine. I don't work especially with him. He's one of the many colleagues of the Institute for Astronomy.
 
 [00:30:03] Art Bell:  
 All right, myself and Whitley Strieber released a photograph, given to us by Prudence Calabrese and Professor Brown from Emory University, on the 15th of this month. I presume that you saw that photograph?
