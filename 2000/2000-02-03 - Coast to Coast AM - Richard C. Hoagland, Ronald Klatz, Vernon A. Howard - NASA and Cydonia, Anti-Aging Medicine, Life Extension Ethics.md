@@ -806,7 +806,7 @@ That's a very good point. But by the time I wrote that book, I had already becom
 Yes, but Doctor, our entire society now demands that we die. I mean, it's set up that way. Insurance companies. What would become of them? Everything you could talk about, everything you could imagine, would change. Can we really, are we really prepared in the kind of time that Dr. Klatz is talking about to go through this kind of change? It's unimaginable.
 
 [01:11:29] Vernon A. Howard:  
-I think that is is is precisely the question to ask, and and in my own opinion, the answer is no. We are not prepared, and that's why we're having this conversation. Let me just add this. I think ageism is perhaps the last casual prejudice, rampant in the workplace and far beyond. And our society's preconceptions of age and aging are shaped by centuries of hardship, disease, and resignation to relative well, let's call it shortevity, and the religious, artistic, and cultural expressions engendered by that condition. So as a consequence, we have inherited a legacy of ageism in our personal lives, in corporate life, in education, in the media, and the popular press. That must change, if future longer-lived generations are to reach their full potential as responsible and productive citizens in a democratic society. No, we're not ready for that.
+Art, I think that is is is precisely the question to ask, and and in my own opinion, the answer is no. We are not prepared, and that's why we're having this conversation. Let me just add this. I think ageism is perhaps the last casual prejudice, rampant in the workplace and far beyond. And our society's preconceptions of age and aging are shaped by centuries of hardship, disease, and resignation to relative well, let's call it shortevity, and the religious, artistic, and cultural expressions engendered by that condition. So as a consequence, we have inherited a legacy of ageism in our personal lives, in corporate life, in education, in the media, and the popular press. That must change, if future longer-lived generations are to reach their full potential as responsible and productive citizens in a democratic society. No, we're not ready for that.
 
 [01:12:22] Art Bell:  
 All right. When you hear that, Doctor Klatz, knowing the way the science is moving right now, and I know that you know the way it's moving, what do you say?
@@ -1186,7 +1186,7 @@ Now, if there's anyone out there who would like to help the academy, you know, w
 Oh, oh, that brings up kind of an interesting ethical question for you, Doctor. Let's say I was a Howard Hughes type.
 
 [01:44:32] Ronald Klatz:  
-I think you are Howard Hughes type.
+Well, I think you are a Howard Hughes type.
 
 [01:44:34] Art Bell:  
 No, I'm not. No, I'm not. No, I'm not. Let's say I had billions of dollars, and I don't. Okay. And let's say I came to you privately and sat down in front of your desk, and I said, " Look, Doctor, I've got all the money you're ever going to need for the research you're doing. But I want you to keep me alive for at least 150 years. I want you to do everything in your power to do that. And here's three billion dollars or ten billion dollars.
@@ -2416,22 +2416,16 @@ Yes, but there will come a time in a not too distant future where there will be 
 All right, west of the Rockies, without a lot of time, you're on the air with Doctor Klatz and Doctor Howard. Hello,
 
 [03:20:02] Caller 11:  
-Hi, Art. One time, you had a caller that called in and said that her doctor had advised her that cancer survivors should not take like human growth stimulators, and I wondered if the doctors had any opinions on
+Hi, Art. One time, you had a caller that called in and said that her doctor had advised her that cancer survivors should not take like human growth stimulators, and I wondered if the doctors had any opinions on that.
 
 [03:20:14] Art Bell:  
-That. Some lady did say that.
+Some lady did say that, yes.
 
 [03:20:15] Caller 11:  
-Yeah,
-
-[03:20:15] Art Bell:  
-I
-
-[03:20:15] Caller 11:  
-Was wondering what the doctors had to say about
+Yeah, I was wondering what the doctors had to say about it.
 
 [03:20:17] Art Bell:  
-That. Yeah, in other words, Doctor, somebody who who has had just had a bout with cancer, the uncontrolled growth of cells might be tampering with something they ought not if they're prone to.
+Yeah, in other words, Doctor, somebody who who has had just had a bout with cancer, the uncontrolled growth of cells might be tampering with something they ought not if they're prone to.
 
 [03:20:28] Ronald Klatz:  
 Certainly, the latest evidence on human growth hormone. There was a concern with prostate cancer with human growth hormone. The latest reports on human growth hormone is that there is no association between it and cancer. Certainly, at least not prostate cancer. Some cancers are stimulated by growth factors, whether they be testosterone, estrogen, human growth hormone, or whatever it is that's a stimulatory agent. If you have cancer, you really need. If you're doing anti-aging medicine, period, you need to be under a physician's supervision because this is not, you know, this isn't like taking a little extra vitamin C every day. This is a very complex, complicated type of therapeutics that requires laboratory analysis and lots of it

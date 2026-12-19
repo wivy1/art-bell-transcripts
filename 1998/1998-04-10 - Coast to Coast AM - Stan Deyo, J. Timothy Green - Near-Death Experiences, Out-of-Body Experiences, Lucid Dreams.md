@@ -455,7 +455,7 @@ Which is a naturally occurring opiate in the body. Now, that is a reasonable hyp
 Right
 
 [00:55:12] J. Timothy Green:  
-Is that these experiences have been shown to occur in people who are not near death quite frequently, and I think that that in itself argues very strongly against any kind of dying brain.
+Is that these experiences have been shown to occur in people who are not near death quite frequently, and I think that that in itself argues very strongly against any kind of dying brain hypothesis.
 
 [00:55:29] Art Bell:  
 Well, then let's try this avenue. What does it argue for in terms of what happens to us when we die? Whether it is a traditional Christian, you know, sort of heaven and angel floating around up there type thing, or whether we are reincarnated, whether we come back again and again, or you know what our what the final disposition is, as it were.
@@ -1043,7 +1043,7 @@ Shamanism is an applied clinical methodology. It's more like psychotherapy than 
 Must have been as much a shock for you as it was for her.
 
 [01:48:26] J. Timothy Green:  
-Well, my it is awesome and it's also very humbling too. Is for some reason I just feel an incredible sense of humility. But it also, I the point I'm trying to make is that being able to do this and it doesn't take that much.
+Well, my experience, it is awesome and it's also very humbling too. Is for some reason I just feel an incredible sense of humility. But it also, I the point I'm trying to make is that being able to do this and it doesn't take that much.
 
 [01:48:44] Art Bell:  
 Oh, I get your point very clearly.
@@ -1754,10 +1754,10 @@ Yes,
 They are in almost constant contact, usually during the dream state.
 
 [02:42:53] Art Bell:  
-Well, I was going to ask, how did you talk her out of this?
+Well, I was going to ask, how did you talk her out of this in any way?
 
 [02:42:56] J. Timothy Green:  
-In well, I just told her that it was that this is something that people go through. That I had her read a number of books. I had her talk to other people who had near-death experiences.
+Well, I just told her that it was that this is something that people go through. That I had her read a number of books. I had her talk to other people who had near-death experiences.
 
 [02:43:09] Art Bell:  
 So in other words, you really, in essence, told her she need not die to experience this.

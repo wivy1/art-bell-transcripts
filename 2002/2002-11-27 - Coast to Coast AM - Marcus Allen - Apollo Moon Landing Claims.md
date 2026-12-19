@@ -2263,7 +2263,7 @@ That's right.
 My question is: What kind of proof do you need to say that we have been to the moon? I mean, do you need an astronaut on the moon waving a great big flag?
 
 [02:22:57] Art Bell:  
-Well, no, actually, it's a pretty good question, Marcus. If you were to set out to try and prove the opposite of what you've been discussing tonight, and you were going to try and prove we've been to the moon other than television and the photographs that were taken, what evidence would you cite that we had been to the moon? If you're trying to set out to prove the opposite argument, what would you use?
+Well, no, actually, it's a pretty good question, Marcus. If you were to set out to try and prove the opposite of what you've been discussing tonight, and you were going to try and prove we've been to the moon other than television and the photographs that were taken, what evidence would you cite that we had been to the moon? If you were trying to set out to prove the opposite argument, what would you use?
 
 [02:23:20] Marcus Allen:  
 Right, very very good question. It's a point which I do get asked, so I have been asked in the past, and it's very valid because I will always answer it exactly the same way.
@@ -2287,7 +2287,7 @@ Isn't that what they're about to do?
 That's why I-
 
 [02:23:50] Art Bell:  
-But wait a minute! This article in a- was it the London Observer? I think it was the London Observer, right? Yeah, London Observer says that you're saying that it won't prove anything. That if we take pictures, photographs of the lander would not prove that the U.S. put man on the moon is what you're quoted here as saying.
+But wait a minute! This article in a- was it the London Observer? I think it was the London Observer, right? Yeah, London Observer says that you're saying that it won't prove anything. That if we take pictures, photographs of the lander would not prove that the U.S. put men on the moon is what you're quoted here as saying.
 
 [02:24:10] Marcus Allen:  
 That is correct. When I was asked by the journalist who wrote the article, Robert Matthews, he asked me actually the same question. He said, "What would prove it?" And because he knew about this telescope, that was why he wrote the article. When I said that it wouldn't actually prove that anybody went to the moon, what I what he didn't write, but what I said in addition to that was more of a joke. It was I've heard of Adobe Photoshop too, meaning obviously with computers you can do anything these days. Now that was a fairly flippant reply, but it was trying to demonstrate that it's possible to produce photographs nowadays using computers, where you can show virtually anything you like. You can show a shark swimming around Central Park if you want to.
@@ -2302,7 +2302,7 @@ So, to take a photograph of a lander on the moon, at some point, I'm going to ha
 One in Chile.
 
 [02:25:22] Marcus Allen:  
-In Chile, it's a fairly new telescope, or it was taken, or a picture taken from an orbiting unmanned craft. Now, there's an interesting point here because in 1994, NASA launched the Clementine satellite,
+In Chile, yeah, it's a fairly new telescope, or it was taken, or a picture taken from an orbiting unmanned craft. Now, there's an interesting point here because in 1994, NASA launched the Clementine satellite,
 
 [02:25:37] Art Bell:  
 Right,
@@ -2500,7 +2500,7 @@ Was this lead foil?
 Yellowne. As far as I knew, for heavy radiation dosage, it's got to be very, very heavy. That was certainly my impression, and so that you would have a weight factor with regard to the, you know,
 
 [02:38:20] Marcus Allen:  
-Yeah, you would certainly have a weight factor. Dr. Bishop also mentioned the cameras. We've not actually talked about the cameras used on the Apollo missions, but maybe this is an opportune moment to do so because I've actually handled one of the Apollo lunar cameras. They're called. It's made by Hasselblad of Sweden. It's the best camera. Hasselblads are the best cameras you can buy today. They were the best cameras you could buy back in the 1960s. They are medium format cameras, and they were constructed basically to the specification NASA requested of Hasselblad. The prime point is they didn't have a viewfinder because you couldn't use a viewfinder with a spacesuit. They didn't have a viewfinder.
+Yeah, you would certainly have a weight factor. Dr. Bishop also mentioned the cameras. We've not actually talked about the cameras used on the Apollo missions, but maybe this is an opportune moment to do so because I've actually handled one of the Apollo lunar cameras. They're called. It's made by Hasselblad of Sweden. It's the best camera. Well, Hasselblads are the best cameras you can buy today. They were the best cameras you could buy back in the 1960s. They are medium format cameras, and they were constructed basically to the specification NASA requested of Hasselblad. The prime point is they didn't have a viewfinder because you couldn't use a viewfinder with a spacesuit. They didn't have a viewfinder.
 
 [02:39:04] Art Bell:  
 You just point and click.
