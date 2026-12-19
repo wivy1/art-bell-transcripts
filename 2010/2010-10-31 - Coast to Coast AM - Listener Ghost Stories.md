@@ -163,7 +163,13 @@ Indeed, I am here. How appropriate is that bumper music? No need to fear the rea
 Oh, one quick story that came by email, Art. I've been waiting to share my story with you for a lot of years. I grew up in Sacramento, California, and at 12 years old in the late '50s, we lived in one of these old houses built in the 1900s. It was a two-story, many bedrooms. Being one of the oldest of five girls, can you imagine five girls? I've got one. Imagining five is terrifying in itself. I got my own room. She says, "Us girls always had some sibling conflicts going on. We weren't very gentle with each other." It was a warm, moonlit night. My bed faced the window. I had the window open. Light from outside slightly lit up the room, so you could make things out in the room. I was under the sheet, not asleep yet. Looked at the foot of my bed, saw what I thought was one of my sisters sitting there. My sister was about same age, eight years old, and also had long brown hair. This girl was wearing a white dress, lots of ruffles, sort of olden style. Just sitting there at the edge of my bed, with her back to me, looking out the window. And I said, "What are you doing? Get off my bed!" She didn't move. She did nothing. I said again, "Get off my bed!" This time, with my foot under the cover, I aimed my foot at her back and her bottom to shove her off, or my foot went right through her into the air. I gasped in shock, too afraid to scream. Pulled the covers over my head, too scared to move, not knowing what I saw. From that point on, I was terrified something was going to happen to my sister. I never told anyone until my adult life. Years later, over the years, my father told us the family who had lived there before us had lost a little girl. Took me years to put it all together, but now I know that's who I was trying to shove off my bed. That's from Deanie, by the way. Did you know there was a ghost story associated with Ted Bundy? Get to that one. Wild card line. You're on the air. Good morning. Where are you, please?
 
 [00:24:06] Caller 3:  
-Hi. Hi. I'm in southeastern Oregon.
+Hi.
+
+[00:24:07] Art Bell:  
+Hi.
+
+[00:24:08] Caller 3:  
+I'm in southeastern Oregon.
 
 [00:24:10] Art Bell:  
 Okay.
