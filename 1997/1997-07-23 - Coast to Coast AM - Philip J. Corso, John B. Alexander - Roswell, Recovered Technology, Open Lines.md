@@ -1755,7 +1755,13 @@ And that's what you're. I know that's what you're asking me now. But I'm. My poi
 All right, I'll see to it. Thanks, sir. Thank you very much for the call. Yeah, maybe it's not fair that I ask you to react because I'm not sure how to react myself. What we were just told is that a very great deal of what we utilize now, our current technology, computer technology, fiber optics, night vision, and certain fabrics, much of our current technology has been derived not through our own specific ingenuity. Although I suppose you can give credit where credit is due, they had to figure out what they had in their hands. But this technology came from elsewhere, and you've got to kind of let that settle in on you a little bit before you can react. So maybe I'm asking for reaction too quickly. First-time caller line, you're on the air. Hi.
 
 [02:08:22] Caller 2 (Jack):  
-Hello, Art. Hello. This is Jack from Seattle. Turn my radio.
+Hello, Art.
+
+[02:08:23] Art Bell:  
+Hello.
+
+[02:08:23] Caller 2 (Jack):  
+This is Jack from Seattle. Turn my radio.
 
 [02:08:26] Art Bell:  
 Okay, Jack. Thank you. That's important to do. Have it close by, folks, so you can just turn that sucker off. Otherwise, it's very confusing.

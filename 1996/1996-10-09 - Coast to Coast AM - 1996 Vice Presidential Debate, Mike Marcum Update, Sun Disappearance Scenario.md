@@ -224,17 +224,14 @@ Does because well, it does because they're the ones left now. Unions have been o
 [00:29:53] Caller 4 (Ben):  
 Right,
 
-[00:29:54] Art Bell:  
-And so the public
-
 [00:29:54] Caller 4 (Ben):  
-Sector is out there with their hand out, and that's why they're supporting Clinton.
+And so the public sector is out there with their hand out, and that's why they're supporting Clinton.
 
 [00:29:57] Art Bell:  
-I see. Does that make
+I see.
 
 [00:30:00] Caller 4 (Ben):  
-Sense? Yeah.
+Does that make sense? Yeah.
 
 [00:30:01] Art Bell:  
 Yes, but do you think that accounts for the twenty-one point difference?

@@ -251,7 +251,13 @@ And that eternally great question came up: If time travel is possible, where are
 Right. I think I have a reasonable answer to that.
 
 [00:15:11] Art Bell:  
-Well, let me tell you what he said. Okay. He said that they will be here, and it will occur when time travel is invented. From that moment on, you will see many, many time travelers, but it will not be possible to travel back past the point where it was invented.
+Well, let me tell you what he said.
+
+[00:15:14] Wayne Green:  
+Okay.
+
+[00:15:15] Art Bell:  
+He said that they will be here, and it will occur when time travel is invented. From that moment on, you will see many, many time travelers, but it will not be possible to travel back past the point where it was invented.
 
 [00:15:32] Wayne Green:  
 Mm-hmm.
@@ -3017,10 +3023,10 @@ Douglass mentioned a research project that had 2,800 multiple sclerosis patients
 All right. Well, look. Let's see what we can find here. On my first-time caller line, you're on the air with Wayne Green. Are you a dentist?
 
 [02:43:37] Caller 12:  
-Hello, sir. Hello.
+Hello, sir.
 
 [02:43:38] Art Bell:  
-Are you? Yes, you are.
+Hello. Are you? Yes, you are.
 
 [02:43:39] Caller 12:  
 Yes, I drill them and I fill them.
