@@ -95,7 +95,7 @@ Yeah, I haven't got my copy, so
 Exactly. All right. You know, there's a lot of communicators out there who have the opportunity to do something. So the bottom line is that despite all of our advanced technologies, movements towards singularity, and everything that we'll be talking about tonight, our governments and corporations are woefully unprepared and have not prepared the population for the options of you know what would we do next? There's been no public discussion about it at that level, and so I think that's sort of at the top of the show. That shows where we're at in terms of our sociological capacity to handle advanced technologies.
 
 [00:19:24] Art Bell:  
-How about you personally? When you hear this news, if this news were to become 100%, they really are there. How would you greet that? I mean,
+How about you personally? When you hear this news, if this news were to become 100% (they really are there), how would you greet that? I mean-
 
 [00:19:39] Douglas Mulhall:  
 Well, you know, when Einstein was asked if he were told that the world was ending in an hour, what would you do? He said, "I would spend the first 55 minutes thinking about it, and then five minutes doing something about it."
@@ -988,10 +988,10 @@ Oh, 790, yeah.
 Ah, no, KXNT is 840.
 
 [01:41:53] Caller 2 (Mike):  
-Oh my goodness.
+Oh my goodness. Yeah.
 
-[01:41:55] Art Bell:  
-Yeah. You've got it wrong. In a way, you've got it right. You don't know that, but you've got it wrong. Anyway, do you have a-
+[01:41:56] Art Bell:  
+You've got it wrong. In a way, you've got it right. You don't know that, but you've got it wrong. Anyway, do you have a-
 
 [01:42:02] Caller 2 (Mike):  
 I mean-
@@ -1600,7 +1600,7 @@ All right, we're going to have to hold it there. The world's sharpest knife. Tha
 Me too.
 
 [02:22:08] Art Bell:  
-You too. All right. Well, program is ending. So what do you want to plug? Anything?
+You too. All right. Well, the program is ending. So what do you want to plug? Anything?
 
 [02:22:14] Douglas Mulhall:  
 I would just say, if you really want to do something that you can control, go to the website, download this PDF file that we've got there on nanomedicine for all, and let's get going on this and work on it together.
