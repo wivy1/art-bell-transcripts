@@ -95,7 +95,13 @@ No. So this is the kind of thing that Paz will report from time to time. Quote: 
 Oh my God!
 
 [00:10:18] Whitley Strieber:  
-Now this was recent. We have, incidentally, as it's the lead story on `UnknownCountry.com` right now. It was the lead story a couple of days ago. We put it back up for your listeners tonight. If they want to go to Unknown Country, they can see it. Now, what's interesting about this is at virtually the same time, in Australia.
+Now this was recent. We have, incidentally, as it's the lead story on `UnknownCountry.com` right now. It was the lead story a couple of days ago. We put it back up for your listeners tonight.
+
+[00:10:31] Art Bell:  
+Okay.
+
+[00:10:32] Whitley Strieber:  
+So if they want to go to Unknown Country, they can see it. Now, what's interesting about this is at virtually the same time, in Australia.
 
 [00:10:43] Art Bell:  
 Yeah, but wait a minute. Stop. Okay. Let's roll back to this one. I mean, you said a craft landed with beings. I'd like more details. What kind of craft? How did it?
@@ -113,7 +119,7 @@ Everybody's still down there.
 Okay. All right. All right. So.
 
 [00:11:15] Whitley Strieber:  
-And out of communication, I can't find.
+And out of communication, I can't find them.
 
 [00:11:17] Art Bell:  
 Okay, but this is a serious close encounter of the third kind, right?
@@ -131,7 +137,7 @@ Again, exactly. That's what's so interesting, and of course the people in Chile 
 That's actually, you know, that's even occurred here down in Laughlin, places like that.
 
 [00:12:36] Whitley Strieber:  
-Right, a couple of years ago in Laughlin, at a big UFO conference, there were just incredible UFO sightings.
+That's right, a couple of years ago in Laughlin, at a big UFO conference, there were just incredible UFO sightings.
 
 [00:12:43] Art Bell:  
 Yeah. Now maybe you know what? Maybe the aliens have given up on the United States and Canada. Maybe they've basically said, you know, we've tried. We've flown with their airliners. We've made landings. We've even had a couple of crashes. We're trying to be noticed, but not to disturb the population, but sort of get word out. And it's just not working there in the U.S. Let's work on South America and Australia now.
@@ -368,7 +374,10 @@ Oh lucky you! I'd love to do that, but you know, here I am every night. So I wou
 If I do that, yeah. But that it remains to be seen. I'm not going to. I'm not going to go all the way down there for nothing.
 
 [00:22:53] Art Bell:  
-Hold on, we're at bottom of the hour. We'll be right back. This is basically my philosophy of life. Actually, that's what she's singing about. My philosophy of life. Something gets in your way, go round it.
+Hold on, we're at bottom of the hour. We'll be right back.
+
+[00:22:58] Art Bell:  
+This is basically my philosophy of life. Actually, that's what she's singing about. My philosophy of life. Something gets in your way, go round it.
 
 [00:26:51] Art Bell:  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505, or log on `artbell.com`, hit the library link to the secure server to order.
@@ -377,7 +386,7 @@ Military weather control, the Indiana Hum, Planet X, Earth changes, underground 
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:29:35] Art Bell:  
-It is exactly that. Good morning, everybody. At the top of the hour, Richard C. Hoagland, new pictures of Cydonia, in very important new pictures of Cydonia. I intentionally have not looked. I want to see them same time you do tonight as we engage Richard C. Hoagland at the top of the hour right now with an incredible story. We've got Whitley Strieber, and boy, I've got a couple more questions. Things going on, for example in Ecuador and you know if that kind of thing really was going on, I too would get on an airplane, no doubt about it.
+It is exactly that. Good morning, everybody. At the top of the hour, Richard C. Hoagland, new pictures of Cydonia, in very important new pictures of Cydonia. I intentionally have not looked. I want to see them same time you do tonight as we engage Richard C. Hoagland at the top of the hour right now with an incredible story. We've got Whitley Strieber, and boy, I've got a couple more questions. Remarkable things going on, for example in Ecuador and you know if that kind of thing really was going on, I too would get on an airplane, no doubt about it.
 
 [00:32:16] Art Bell:  
 My webmaster Keith Rowland is on the road right now, so he didn't get a link up to Whitley's website. But if you want to see the translated story he's talking about, go to his website. It's `unknowncountry.com`. `Unknowncountry.com`, right, Whit?
@@ -782,7 +791,7 @@ Call right now to reserve your copy of the April issue of the one and only After
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:01:32] Art Bell:  
-Listen, what's coming up? We've got Odyssey going around Mars, and it's just now taking new pictures of the Cydonia region, the face on Mars, the pyramids, the whole schmear. Brand new photographs, and who better to talk about it than Richard C. Hoagland, one-time NASA advisor, advisor to Walter C. Cronkite, Angstrom Science Award winner, Richard C. Hoagland, who's been on this for as long as I've known him. Now you don't know how I've just saved you all. He wasn't going to talk about the Odyssey pictures first. He was going to save them for last, and I said, Richard, it just can't happen. They'd hang us both. We need that Odyssey information up. So, other than a couple little things, we'll hit on. The Odyssey information is coming right up. Stay right there.
+Listen, what's coming up? We've got Odyssey going around Mars, and it's just now taking new pictures of the Cydonia region, the face on Mars, the pyramids, the whole schmear. Brand new photographs, and who better to talk about it than Richard C. Hoagland, one-time NASA advisor, advisor to Walter C. Cronkite, Angstrom Science Award winner, Richard C. Hoagland, who's been on this for as long as I've known him. Now you don't know how I've just saved you all. He wasn't going to talk about the Odyssey pictures first. He was going to save them for last, and I said, Richard, it just can't happen. They'd hang us both. We need that Odyssey information up front. So, other than a couple little things, we'll hit on. The Odyssey information is coming right up. Stay right there.
 
 [01:05:48] Art Bell:  
 All right, all right, all right. From a new location, somewhere or another in the New Mexico area, here is Richard C. Hoagland. So, so in other words, you picked up everything you own, and you have yet once again moved to a new location. Is that right?
@@ -965,7 +974,7 @@ Yeah,
 Is the most incredible radio I have ever owned.
 
 [01:10:41] Art Bell:  
-Well, I only say that every night.
+Well, I only say that every single night.
 
 [01:10:44] Richard C. Hoagland:  
 You now boom in.
@@ -1766,7 +1775,7 @@ He's been talking about bushes and trees and artifacts.
 Right.
 
 [02:09:36] Richard C. Hoagland:  
-And you know he's done everything but basically say, you know, it's there. What he did say in his email Martin people who actually built the spacecraft the day it was launched, is he sent this email and he said basically, I won't believe in artifacts until I can read the license plates. Go find them.
+And you know he's done everything but basically say, you know, it's there. What he did say in his email to the Lockheed Martin people who actually built the spacecraft the day it was launched, is he sent this email and he said basically, I won't believe in artifacts until I can read the license plates. Go find them.
 
 [02:09:56] Art Bell:  
 Yes.
@@ -2141,7 +2150,7 @@ All right, let's.
 Somebody used to be us,
 
 [02:33:40] Art Bell:  
-Richard. Let's do it. Scroll down just one more, and you're at the three, right?
+Richard. Let's do it. Scroll down just one more, and you're at the three faces, right?
 
 [02:33:45] Richard C. Hoagland:  
 Yep.
@@ -2171,7 +2180,10 @@ Right.
 With a primitive vidicon camera. Remember vidicon cameras, Art?
 
 [02:34:06] Art Bell:  
-Yes, of course. I ruined many of them. I, yes. Well, I came after image orthicon, so that shows how lowly I am.
+Yes, of course. I ruined many of them. I, yes.
+
+[02:34:10] Richard C. Hoagland:  
+Well, they came after image orthicon, so that shows how old I am.
 
 [02:34:14] Richard C. Hoagland:  
 Uh huh. Okay, the middle image is the one you didn't like.
@@ -2357,7 +2369,7 @@ And an awful lot of people get involved in the process.
 Well, I would say these new photographs are going to the new Odyssey photographs are going to buttress the case, you know, for the movie, not to mention the Mars mission. I mean, they're going to buttress the case for the movie. I believe.
 
 [02:40:23] Richard C. Hoagland:  
-No, it's a terrible pun. You mean the D&M pyramid buttress?
+That's a terrible pun. You mean the D&M pyramid buttresses?
 
 [02:40:27] Art Bell:  
 No, I mean all the new pictures, all of them.
@@ -2471,10 +2483,10 @@ My first NASA briefing at NASA Lewis, where Dan Goldin was working on nuclear pr
 Curious. I'm curious about something, Richard. I know that NASA imagines manned missions to Mars.
 
 [02:46:10] Richard C. Hoagland:  
-Well, we don't know that
+Well, we don't know that somebody there is.
 
 [02:46:11] Art Bell:  
-Somebody there is in their present imaginings of a manned mission to Mars. Where would be the first place we would land? What is their current thinking about where we would land? Would it be Cydonia, that region? Would it be where they think they've seen all this vegetation? Would it be at one of the poles? Where would they go, Richard?
+In their present imaginings of a manned mission to Mars, where would be the first place we would land? What is their current thinking about where we would land? Would it be Cydonia, that region? Would it be where they think they've seen all this vegetation? Would it be at one of the poles? Where would they go, Richard?
 
 [02:46:35] Richard C. Hoagland:  
 Well, remember the key prerequisite for a manned or a person mission.
@@ -2507,7 +2519,7 @@ Current maybe microbial life on Mars.
 Whatever, but I mean, water almost guarantees you to find something.
 
 [02:47:06] Richard C. Hoagland:  
-That's right. Well, Odyssey, a few months ago, a couple months ago, gave us this stunning confirmation that Mars dripping.
+That's right. Well, Odyssey, a few months ago, a couple months ago, gave us this stunning confirmation that Mars is dripping.
 
 [02:47:15] Art Bell:  
 Yep,
@@ -2561,19 +2573,19 @@ It's like talcum powder. And talcum powder, even thrown at you at 300 miles an h
 Three hundred mile an hour.
 
 [02:49:15] Richard C. Hoagland:  
-Now what it would do, of course, would be you know we actually know what this looked like because Viking and Pathfinder were on the surface during dust storms, and we know that even during the most severe storms during the Viking era, that didn't get the kind of blinding clouds that you know reduce visibilities.
+Now what it would do, of course, would be you know we actually know what this looked like because Viking and Pathfinder were on the surface during dust storms, and we know that even during the most severe storms during the Viking era, that didn't get the kind of blinding clouds that you know reduce visibility...
 
-[02:49:33] Art Bell:  
-Ramona was saying the other day to zero,
+[02:49:33] Richard C. Hoagland:  
+As Ramona was saying the other day, to zero.
 
 [02:49:36] Richard C. Hoagland:  
 To zero.
 
 [02:49:37] Art Bell:  
-So, so in other words, you could be cloudy
+So, so in other words, you could be in...
 
 [02:49:39] Richard C. Hoagland:  
-Day on Earth.
+It becomes like a cloudy day on Earth.
 
 [02:49:40] Art Bell:  
 Yeah. Oh, so okay, that's what I was asking. So you could be in a dust storm, and it would be nothing more than a cloudy day.
@@ -3059,7 +3071,7 @@ Military weather control. The Indiana Hum, Planet X, Earth changes, underground 
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [03:29:34] Art Bell:  
-Top of the morning from the windblown high desert. I am Art Bell and Richard C. Hoagland is here. If you'll just stay right where you are, we've got another segment to go and a lot of people who want to talk to Richard.
+Top of the morning from the windblown high desert. I am Art Bell and Richard C. Hoagland is here. If you'll just stay right where you are, we've got another segment to go and a lot of people who want to talk to Richard. Don't move.
 
 [03:32:09] Art Bell:  
 Once again to the mountains of New Mexico and Edge World. Here is Richard C. Hoagland. So many people waiting to talk to you, Richard. Let's go ahead and I know it's a marketing technique, but it's really a good marketing technique. I think you know if people order your tape series, they get with it a free, an autographed 2001 version of the Monuments of Mars. And that's something you all should have. It is our future, and I think it'll be a collector's item. So it's good to get it just for that. I think a lot of people do that. Number is 1-800-350-4639. That's 1-800-350-4639, 24 hours a day, including right now, if you'd like to. All right, Richard, I'm trying to devote this as much as I can to callers. West of the Rockies, you're on the air with Richard C. Hoagland. Hello.
@@ -3089,7 +3101,13 @@ Okay, if you go up to the top image. All right.
 Let's see, top image. Very top of the article. I've got a fast connection here. Okay, here I am.
 
 [03:33:55] Richard C. Hoagland:  
-You see the face. Yep. Down a little bit, all the way to the left.
+You see the face?
+
+[03:33:56] Art Bell:  
+Yep.
+
+[03:33:57] Richard C. Hoagland:  
+Down a little bit, all the way to the left.
 
 [03:34:01] Art Bell:  
 Okay.
