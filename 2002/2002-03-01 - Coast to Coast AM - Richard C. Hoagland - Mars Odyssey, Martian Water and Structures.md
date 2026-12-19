@@ -1121,7 +1121,13 @@ Yeah, waiting for the boom.
 For the boom lift.
 
 [01:23:04] Art Bell:  
-Hold on, Richard. All right, here we are at the bottom of the hour. That's a lot of water. All right, that's really a lot of water. Don't you wonder what really happened to Mars? Is it really some moon that was somewhere, freed from going around the planet because the planet blew up? I don't know. Did all that happen about the time the dinosaurs died? And if so, what do you suppose came through? Something really big, eh?
+Hold on, Richard. All right, here we are at the bottom of the hour. That's a lot of water. All right.
+
+[01:23:10] Richard C. Hoagland:  
+That's really a lot of water.
+
+[01:23:13] Art Bell:  
+Don't you wonder what really happened to Mars? Is it really some moon that was somewhere, freed from going around the planet because the planet blew up? I don't know. Did all that happen about the time the dinosaurs died? And if so, what do you suppose came through? Something really big, eh?
 
 [01:26:55] Art Bell:  
 The After Dark newsletter has been reporting subjects that we talked about right here on the show. And just like the show, After Dark has been evolving and changing and keeping folks guessing. You never know what you're going to get next, but it's always a lot of fun. Give yourself a treat and subscribe. Just log on to my website `artbell.com`. Go to the library link on the left. You'll find the After Dark link in the menu there. Click and you can subscribe on the secure server, or call any time of the day or night toll free 1-888-727-5505. That's 1-888-727-5505 for only $39.95. You'll receive this four-color magazine every month for a year. Subscribe right now and you'll get two free issues. 14 for the price of 12. Subscribe online at `artbell.com` or call right now, 1-888-727-5505. That's 1-888-727-5505.
@@ -2366,7 +2372,13 @@ That's right.
 Shadow government, which I had to laugh at as well.
 
 [02:39:23] Art Bell:  
-Where did they come up with that name? I'm not sure. What kind of idiots are we raising back there or electing? I mean, five minutes, and they'd know that would be the dumbest thing they could call it.
+Where did they come up with that name?
+
+[02:39:25] Caller 12:  
+I'm not sure.
+
+[02:39:26] Art Bell:  
+What kind of idiots are we raising back there or electing? I mean, five minutes, and they'd know that would be the dumbest thing they could call it.
 
 [02:39:33] Caller 12:  
 You'd think they would have to be aware of that, but apparently not.

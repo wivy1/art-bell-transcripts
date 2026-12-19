@@ -2114,7 +2114,13 @@ There's a way that we might be able to do this, to where we could find some very
 There are also a lot of scientists who would like to investigate you. If you can really do that, for example, find a quarter hidden under a carpet, a lot of people would like to, I don't know, toy with you. East of the Rockies, you're on the air with Sean David Morton. Not a lot of time. Hello.
 
 [02:51:59] Caller 13:  
-Oh, hi, Art. Hi. Yes, you mentioned something about gas hitting $3.50 a gallon in the summer.
+Oh, hi, Art. Hi.
+
+[02:52:00] Art Bell:  
+Yes.
+
+[02:52:01] Caller 13:  
+You mentioned something about gas hitting $3.50 a gallon in the summer.
 
 [02:52:05] Sean David Morton:  
 Yes, $3.

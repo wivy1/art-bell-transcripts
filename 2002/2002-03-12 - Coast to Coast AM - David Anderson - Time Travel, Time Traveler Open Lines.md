@@ -353,13 +353,19 @@ One we're in. What you're doing, but
 Yes, yes, the the one that we're in currently, Senator. Yes.
 
 [00:15:47] Art Bell:  
-Stop with the senator stuff already. Okay.
+Stop with the senator stuff already.
 
 [00:15:49] Caller 2 (Robert):  
-All right.
+Okay. All right.
 
 [00:15:49] Art Bell:  
-I'm not a senator in this dimension. Okay. And I don't much have respect for a lot of them either.
+I'm not a senator in this dimension.
+
+[00:15:51] Caller 2 (Robert):  
+Okay.
+
+[00:15:52] Art Bell:  
+And I don't much have respect for a lot of them either.
 
 [00:15:54] Caller 2 (Robert):  
 Okay. Well, then I apologize.
@@ -473,7 +479,10 @@ They can. I mean, I know of you at least in one other dimension where you host. 
 Basically, you know, I would entertain that option if it were given to me. Listen, there's somebody who would like to ask you a quick question on my international line. Where are you calling from?
 
 [00:21:27] Caller 3 (Larry):  
-Hi, my name is Larry. I'm calling from Sudbury, Ontario, 300 miles north of Toronto. Actually, territory that isn't even actually Canada.
+Hi, my name is Larry. I'm calling from Sudbury, Ontario, 300 miles north of Toronto.
+
+[00:21:32] Art Bell:  
+Actually, territory that isn't even actually Canada.
 
 [00:21:36] Caller 2 (Robert):  
 That's right. To my present, there is there is an Ontario. It's just another flag in the United States.
@@ -754,7 +763,13 @@ But getting back to precisely where you were is almost not possible. So it's lik
 Very difficult.
 
 [00:30:14] Art Bell:  
-Well, if this one is kind of like the one you came from, or with very few, what are the differences? Can you describe any differences? Do they have dogs there? Yeah. Yeah. Houses.
+Well, if this one is kind of like the one you came from, or with very few, what are the differences? Can you describe any differences? Do they have dogs there?
+
+[00:30:26] Caller 5:  
+Yeah.
+
+[00:30:26] Art Bell:  
+Yeah. Houses.
 
 [00:30:28] Caller 5:  
 Yeah.
