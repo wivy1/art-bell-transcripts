@@ -121,7 +121,10 @@ It is 12 p.m. or should I say a.m.?
 12 a.m. That's pretty cool because it's 7:16 here.
 
 [00:16:47] Caller 2:  
-Oh wow, it's very early there.
+Oh wow.
+
+[00:16:48] Art Bell:  
+It's very early there.
 
 [00:16:50] Art Bell:  
 It's also very wrong, my friend. Absolutely wrong. It would have to be 12:16. Going like the wind, my friend. Not even a very good accent, frankly. As they go, so coming up in a moment is Loyd Auerbach. He should be an extremely interesting guest, and you, with your accent, ought to be ashamed of yourself. I'm Art Bell, this is Dark Matter.

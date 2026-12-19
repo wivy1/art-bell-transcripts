@@ -1511,7 +1511,13 @@ The Oscar program, the Oscar robot, is capable of holding a. It will be eventual
 Very quickly, you're on the air with Dr. Taylor. Hello.
 
 [03:26:32] Caller 19:  
-Hello. Hello, Art.
+Hello.
+
+[03:26:34] Art Bell:  
+Hello.
+
+[03:26:36] Caller 19:  
+Art?
 
 [03:26:37] Art Bell:  
 Yes, we have very little time, sir. Go ahead.

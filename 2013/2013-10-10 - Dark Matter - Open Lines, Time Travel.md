@@ -1406,8 +1406,11 @@ All right, sir. You guys have a great night. Tell that guy on the CB band he nee
 [01:39:58] Art Bell:  
 Well, I you know a lot of hams are somewhat. Tend to get somewhat upset with CBers. I'm not one of them. I really don't care how you get into radio. If your path is through the CB band, that's fine. And as a matter of fact, CB is actually fine. So I am not one of those hams. I don't. Get my nose out of place with CBers at all. In fact, when I'm on the road, I will use CB because CB will tell you what's going on, where the trouble is, where the traffic jam is, roads to take to get around it. It has very serious use. Anyway, it's a great way for people to get into radio and then eventually into real radio, which is ham radio. So I'm kind of a fan of it, frankly. Whatever stepping stone. You're on the air. This is Dark Matter.
 
-[01:40:58] Caller 30 (Florida Jim):  
-Hi, Art. How you doing?
+[01:40:58] Art Bell:  
+Hi.
+
+[01:40:59] Caller 30 (Florida Jim):  
+Art. How you doing?
 
 [01:41:01] Art Bell:  
 Very well, sir.
@@ -1431,7 +1434,13 @@ I had the privilege to interact with him back on your old Post to Post AM forum 
 You mean Coast to Coast?
 
 [01:41:18] Caller 30 (Florida Jim):  
-Well, yeah. You guys had a forum up with the post post name. Oh, I see. Yeah, Keith Rand, and he struck me as a anti government kind of guy. But he made an interesting offer. He said, "Listen, I'm going back to 1998. If you want to email yourself, you know, three years in the past, send it to me." I was like, "Yeah, it's an interesting idea." So I did that. Ever since then, I keep experiencing timeline changes that nobody around me has any awareness of.
+Well, yeah. You guys had a forum up with the post post name.
+
+[01:41:22] Art Bell:  
+Oh, I see.
+
+[01:41:23] Caller 30 (Florida Jim):  
+Yeah, Keith Rand, and he struck me as a anti government kind of guy. But he made an interesting offer. He said, "Listen, I'm going back to 1998. If you want to email yourself, you know, three years in the past, send it to me." I was like, "Yeah, it's an interesting idea." So I did that. Ever since then, I keep experiencing timeline changes that nobody around me has any awareness of.
 
 [01:41:53] Art Bell:  
 All right, now we're off to the races here. When you say timeline changes, explain it to me.
@@ -1518,7 +1527,7 @@ I got a story back in 2001. I used to deliver to stores at night, and we had the
 Well, thank you very much. Good to hear from you, and take care. Yeah, that's weird. Life is full of weird things that occur, and there simply is no explanation for. I know many of you, if not most of you, have had them occur to you. So, I guess that's what makes programs like this: the fact that these things do occur, and there is no explanation, no logical explanation for them at all. Unlike most things that happen in life, every now and then one of these rolls into your life, and when it does, it stops you cold. This is Dark Matter, and you're on the air. Hello.
 
 [01:53:30] Caller 34:  
-Hi, I'm Roswell.
+Hi, it's Roswell.
 
 [01:53:32] Art Bell:  
 Thank you.
@@ -2163,7 +2172,7 @@ If it happens, let people know.
 [02:39:11] Art Bell:  
 It's your fault. That's what it'll be. Your fault.
 
-[02:39:13] Caller 46:  
+[02:39:13] Art Bell:  
 All right. Thank you very much.
 
 [02:39:15] Art Bell:  
