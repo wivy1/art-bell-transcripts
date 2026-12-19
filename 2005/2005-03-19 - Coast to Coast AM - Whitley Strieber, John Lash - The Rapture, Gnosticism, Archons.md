@@ -1582,10 +1582,10 @@ Yes.
 Are you there?
 
 [02:23:15] Art Bell:  
-Yes.
+Yes. Yes. Waiting for the question.
 
-[02:23:15] Caller 3 (Al):  
-Yes. Waiting for the question. All right, I didn't hear you. All right, I have a question. I was wondering if you think the aliens are could be fallen angels or other angels. My other question is, I remember a previous show when one of the guests said that when the aliens are abducting people, that the people would say, "Help me, Jesus!" and the people and the aliens would scream and yell and they'd leave. I'm wondering if that has any connection between the aliens and being the same thing as demons and them being afraid of Christ's name.
+[02:23:16] Caller 3 (Al):  
+All right, I didn't hear you. All right, I have a question. I was wondering if you think the aliens are could be fallen angels or other angels. My other question is, I remember a previous show when one of the guests said that when the aliens are abducting people, that the people would say, "Help me, Jesus!" and the people and the aliens would scream and yell and they'd leave. I'm wondering if that has any connection between the aliens and being the same thing as demons and them being afraid of Christ's name.
 
 [02:23:44] Art Bell:  
 All right, are they angels? We sort of covered that already.

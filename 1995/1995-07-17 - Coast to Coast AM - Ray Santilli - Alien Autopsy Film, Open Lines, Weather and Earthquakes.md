@@ -67,7 +67,7 @@ What?
 New World? Well, it's like, like the death, the heat death, all these deaths, everything is dying, dying. It's like a new world order population control agenda or something.
 
 [00:27:09] Art Bell:  
-You think maybe the new world order people threw the heat on Chicago? I am, I am very curious about what's going on there and with our weather. It's odd. Part of the quickening? Oh, I don't know. You might argue. You really might. That's too many people. Does anybody out there ever remember 300 people dying from a heat wave in the Midwest in the summer? I don't. I sure don't. And they showed an awful lot of people in Chicago, who didn't have never recalled anything like this either. A quirk, maybe, part of a more general disruption of the force. I have no else to put it. Maybe, maybe sort of a disruption of the force, whatever that is.
+You think maybe the new world order people threw the heat on Chicago? I am, I am very curious about what's going on there and with our weather. It's odd. Part of the quickening? Oh, I don't know. You might argue. You really might. That's too many people. Does anybody out there ever remember 300 people dying from a heat wave in the Midwest in the summer? I don't. I sure don't. And they showed an awful lot of people in Chicago, who didn't have never recalled anything like this either. A quirk, maybe, part of a more general disruption of the force. I don't know how else to put it. Maybe, maybe sort of a disruption of the force, whatever that is.
 
 Wildcard line, you're on the air.
 
@@ -2465,7 +2465,7 @@ And maybe you can tell me this without giving away his identity, Ray. What was h
 No, I don't think he really cares too much about the story. I mean, we found him by accident in 1993, and we originally met him and discussed a completely different subject with him because this guy spends his life as a freelance cameraman after he left the military. And we purchased some other footage from him, which was strictly on a cash basis.
 
 [02:25:20] Art Bell:  
-I heard you were originally after some Elvis Presley early footage or something, and then stumbled into this. Is that?
+I heard you were originally after some Elvis Presley early footage or something, and then stumbled into this. Is that what you're saying?
 
 [02:25:27] Ray Santilli:  
 Yeah. Well, firstly, I mean, what happened was that we were doing a documentary based on you know the early movement of of rock and roll and the influences that it had and on society and what concern there was in America about rock and the damage rock and roll was was doing to the to the youth of the day. And we purchased some footage from a guy that was a freelance cameraman in '55, and you know he shot some relevant footage. And you know when we bought the footage from him, he he then explained that prior to '52 he worked in the military, and then he relayed the story of Roswell. I mean, at the time we didn't have a clue what Roswell was all about, but you know when someone says to you that they've got an alien autopsy even if you think it's ridiculous, you you know want to go and have a look at it, which is what we did.

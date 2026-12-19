@@ -575,7 +575,7 @@ Enjoy your show, immensely. Thank you. Just one quick question, and I'll, and I'
 Well, give me an example.
 
 [01:13:46] Caller 10:  
-Not not anything in specific, but whenever somebody tries to call and call you on something, I you you you you can't admit you're wrong, ever. I mean, you'll dig your way out of it any way possible. But other than that, I I love your show. I just like to hear a little. Well,
+Not not anything in specific, but whenever somebody tries to call and call you on something, I you you you you can't admit you're wrong, ever. I mean, you'll dig your way out of it any way possible. But other than that, I I love your show. I just like to hear a little bit more. Well,
 
 [01:14:00] Art Bell:  
 I I appreciate the criticism, but I would imagine that you you should be able to come up with at least one example.
@@ -596,7 +596,7 @@ Well, when okay again, I would I would plead. Do you have? I'm giving you time t
 Since I'm on the mobile, I don't want to waste good airtime. I'll just when I think of an example, I'll call you.
 
 [01:15:04] Art Bell:  
-All right, I'll look forward to that. Thank you. I don't mind admitting I'm wrong. I've been wrong lots of times. I've been on the air for you know 11 years, and there have been a lot of times people have called and have said this or that, and I've said you're out your mind. You out your mind, and it turned out I was wrong, and I've said I'm wrong, and so I don't mind the criticism. Come ahead, I've been wrong before. I try to admit it when it's obvious I'm wrong, or if I don't think I'm wrong, then I'm not going to admit it. I'm going to sit here and argue. You know, that's what I do. West of the Rockies, you're on the air. Hello.
+All right, I'll look forward to that. Thank you. I don't mind admitting I'm wrong. I've been wrong lots of times. I've been on the air for you know 11 years, and there have been a lot of times people have called and have said this or that, and I've said you're out of your mind. You out your mind, and it turned out I was wrong, and I've said I'm wrong, and so I don't mind the criticism. Come ahead, I've been wrong before. I try to admit it when it's obvious I'm wrong, or if I don't think I'm wrong, then I'm not going to admit it. I'm going to sit here and argue. You know, that's what I do. West of the Rockies, you're on the air. Hello.
 
 [01:15:39] Caller 11 (Aaron):  
 Yes, all right. This is Aaron from El Cerrito, California.
@@ -1791,7 +1791,7 @@ Appreciate you playing the tape.
 Well, it's relevant. I mean, considering what's going on right now.
 
 [02:33:30] Caller 30 (Dan):  
-Well, I hadn't heard it before, and it was interesting to me because you held over the second half, or was talking about the Martinique events down in the Caribbean Islands.
+Well, I hadn't heard it before, and it was interesting to me because you held over the second half where he was talking about the Martinique events down in the Caribbean Islands.
 
 [02:33:42] Art Bell:  
 Yes, sir.
