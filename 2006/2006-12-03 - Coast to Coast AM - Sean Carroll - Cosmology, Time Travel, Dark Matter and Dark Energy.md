@@ -1092,8 +1092,11 @@ I
 [02:26:25] Art Bell:  
 Don't. We better find one pretty soon. Western, Western, the Rockies. You're on the air with Sean Carroll.
 
+[02:26:30] Art Bell:  
+Hi.
+
 [02:26:31] Caller 11 (Dave):  
-Hi. Hey, hey, Sean. How you guys doing?
+Hey, hey, Sean. How you guys doing?
 
 [02:26:33] Sean Carroll:  
 Good.
