@@ -470,16 +470,16 @@ I don't think that I would use the term critical. I think that that if that if t
 Can you confirm though that evacuation has been considered and at a couple of points has been close.
 
 [01:00:04] Don Savage:  
-I don't know that. I really again don't work in that area. But what I what I've heard was they did have a couple of situations of, I think a leak in in a coolant system that caused some anxiety and some problems for them. But they were able to to get those resolved. I don't know if they ever were close to abandoning the station. I really am not certain about that. No, I don't think that. I don't think that it ever got that critical,
+I don't know that. I really again don't work in that area. But what I what I've heard was they did have a couple of situations of, I think a leak in in a coolant system that caused some anxiety and some problems for them. But they were able to to get those resolved. I don't know if they ever were close to abandoning the station. I really am not certain about that. No, I don't think that. I don't think that it ever got that critical, though.
 
 [01:00:39] Art Bell:  
-Though. All right, let's talk a little bit about Mars. Mars is a very interesting subject. There course, the infamous face on Mars. Is there an official present NASA position on the relative scientific interest interest regarding the face on Mars? Well,
+All right, let's talk a little bit about Mars. Mars is a very interesting subject. There course, the infamous face on Mars. Is there an official present NASA position on the relative scientific interest interest regarding the face on Mars?
 
 [01:01:00] Don Savage:  
-The the scientific position, I guess, is that we have a very limited data set. We've got, I think, about nine images from the Viking era, which was the Viking missions were orbiting and also two landers, but two orbiters of Mars from 1976 to roughly 1982, that the last last of the signals were received. About nine images are not all that high of resolution, but it's a very interesting looking feature. You know, it's of course called the face on Mars. When the the the picture first came back, I think it was in 1976. Shortly after it got there, when the mapping began that year, Viking Orbiter One sent back the the picture, and somebody noticed it on there, and it's kind of a neat
+Well, the the scientific position, I guess, is that we have a very limited data set. We've got, I think, about nine images from the Viking era, which was the Viking missions were orbiting and also two landers, but two orbiters of Mars from 1976 to roughly 1982, that the last last of the signals were received. About nine images of that. The best of them are not all that high of resolution, but it's a very interesting looking feature. You know, it's of course called the face on Mars. When the the the picture first came back, I think it was in 1976. Shortly after it got there, when the mapping began that year, Viking Orbiter One sent back the the picture, and somebody noticed it on there, and it's kind of a neat thing.
 
 [01:02:01] Art Bell:  
-Thing. Gee, looks like a face. Listen, I've got to ask you both to pause. We're once again at the bottom of the hour. Okay. I believe it was Dr. Goldin himself who has suggested that the public interest in the face on Mars may indeed, in fact, the way NASA proceeds in trying to examine it. In other words, public pressure, and and we'll ask about that, and more about the face on Mars when we return. This is CBC.
+Gee, looks like a face. Listen, I've got to ask you both to pause. We're once again at the bottom of the hour. Okay. I believe it was Dr. Goldin himself who has suggested that the public interest in the face on Mars may indeed affect the way NASA proceeds in trying to examine it. In other words, public pressure, and and we'll ask about that, and more about the face on Mars when we return. This is CBC.
 
 [01:02:58] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
@@ -1426,13 +1426,13 @@ Yes, Oklahoma. Where in Oklahoma, pray tell,
 Are you?
 
 [02:38:57] Caller 13:  
-Oh, all right,
+Oh, all right, Oklahoma City.
 
-[02:38:58] Caller 13:  
-Oklahoma City.
+[02:38:58] Art Bell:  
+Oklahoma City, all right.
 
 [02:38:59] Caller 13:  
-Oklahoma previous caller was mentioning about the fly into Area 51.
+Previous caller was mentioning about the fly into Area 51.
 
 [02:39:05] Art Bell:  
 Yes. You don't have a very good phone, sir. You're kind of hard

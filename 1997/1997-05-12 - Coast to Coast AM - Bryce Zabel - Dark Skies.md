@@ -229,7 +229,7 @@ All right, my guest is Bryce Zabel, the producer of the freshly canceled Dark Sk
 Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [00:22:18] Art Bell:  
-Once again, here I am. Good morning. A little late, but better late than never. We were trying desperately in those last seconds to get this letter up there, and we may have succeeded. We'll know shortly. on the website. So when Bryce is talking about by the year two thousand two seven— Well, all right. I think that we may have Bryce. Are you there?
+Once again, here I am. Good morning. A little late, but better late than never. We were trying desperately in those last seconds to get this letter up there, and we may have succeeded. We'll know shortly. on the website. So when Bryce is talking about by the year 2002 - well, all right. I think that we may have Bryce. Are you there?
 
 [00:22:45] Bryce Zabel:  
 I'm here.
