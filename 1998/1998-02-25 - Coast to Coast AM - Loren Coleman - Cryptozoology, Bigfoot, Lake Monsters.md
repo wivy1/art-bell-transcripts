@@ -1050,7 +1050,7 @@ The show was on in February of '92, and in May of '92, somebody stole the Pangbo
 Oh my God! Dr. Coleman, stand by. We'll get right back to you. All right.
 
 [01:11:16] Loren Coleman:  
-Sure.
+Sure, thank you.
 
 [01:11:16] Art Bell:  
 We're at the top of the hour. Doctor Loren Coleman is my guest. I'm Art Bell. This is Coast to Coast AM. To note for you on my website, one, Keith, in his inimitable way has managed to get the Nightline fax up there. So if you want to see the actual fax from Nightline, it's on the site right now. Also, you'll note he mentions links at the top of the page. If you click on that, you will go to the page which has a story which is entitled "What the WHO, World Health Organization, Doesn't Want You to Know About Cannabis." So many people requested that I put that up there. That I talked Keith into putting it up there. So there it is.

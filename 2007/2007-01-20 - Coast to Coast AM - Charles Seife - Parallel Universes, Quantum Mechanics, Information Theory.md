@@ -962,7 +962,7 @@ Yes, that was the. Yes. You go up to nine.
 Yes.
 
 [02:19:56] Caller 10 (Ann):  
-Zero to nine, and it was fascinating. In fact, I'm looking to see my note tonight. I'm. I can't find it right now.
+Zero to nine, and it was fascinating. In fact, I'm looking to see my notes, and I can't find it right now.
 
 [02:20:03] Art Bell:  
 Anyway-

@@ -1868,7 +1868,7 @@ Oh, months or less. All right. I would assume that humanity would, like in the m
 Well, the two movies you saw actually came right out of a conference that I was lucky enough to be at in 1995. We had a conference asking that question, and Spielberg had a representative there, and the movie Deep Impact and Armageddon were both a result of that of the three days.
 
 [02:08:11] Art Bell:  
-Oh, be darned!
+I'll be darned!
 
 [02:08:12] Peter Ward:  
 I was lucky enough actually to meet Edward Teller, who is the father of the hydrogen bomb, and had lunch with him. He was the perfect doppelganger, the the double of Bela Lugosi. He looked like him, he sounded like him, and he was as scary as Bela Lugosi. And he was there because it was his point that a hydrogen bomb could deflect one of these. But it was really interesting because Los Alamos at that time, because we were just going out of the Cold War, had redirected its scientists to look for a new threat. In other words, you know, justify your own existence, and the one they looked for were asteroids and meteors. And so they put together a lot of interesting studies. And one of the most interesting and bizarre, they had they did an insurance investigation on looking at the risk to the infrastructure from meteor impact, and they had all the various risk factors, including the number of millions of people killed,

@@ -1256,7 +1256,7 @@ I think that was pretty reminiscent of what happened on 9/11. So the visions you
 Well, it was the other coast.
 
 [02:18:35] Caller 16 (Michael):  
-On the west coast, Art.
+Oh, on the West Coast, Art?
 
 [02:18:36] Gordon-Michael Scallion:  
 Yes, it was.

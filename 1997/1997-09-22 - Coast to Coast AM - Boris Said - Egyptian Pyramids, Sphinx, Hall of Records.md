@@ -947,10 +947,16 @@ Sure.
 I don't know any other way to do it. I don't know any other way that we're ever going to combat the big money interest, the people that are stifling this information, other than a whole bunch of little people banding together.
 
 [01:47:03] Art Bell:  
-Now you told me that the deal with Fox fell through because you weren't about to sign a contract turning over creative and content
+Now you told me that the deal with Fox fell through because you weren't about to sign a contract turning over creative and content to Fox.
 
 [01:47:14] Boris Said:  
-That I have the operative paragraph pinned to my wall here. Really, Fox shall have complete prior business and creative control and approval over all elements of each program ordered hereunder, including, without limitation, the script development, the material, all versions thereof, titles of the program, casting, producer, director, composer, host, writer, story editor, replacements for any such personnel, music, use and selection of film clips, still photographs, and it goes on for a paragraph.
+That I have the operative paragraph pinned to my wall here.
+
+[01:47:21] Art Bell:  
+Really?
+
+[01:47:21] Boris Said:  
+It says, Fox shall have complete prior business and creative control and approval over all elements of each program ordered hereunder, including, without limitation, the script development, the material, all versions thereof, titles of the program, casting, producer, director, composer, host, writer, story editor, replacements for any such personnel, music, use and selection of film clips, still photographs, and it goes on for a paragraph.
 
 [01:47:46] Art Bell:  
 My God, so they were taking it all, and this was of something that you had already ninety percent finished the shooting on.

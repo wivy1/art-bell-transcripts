@@ -449,10 +449,10 @@ Right.
 Anyway, Tom, why don't you finish with this segue in terms of the bags? Because when you went and got the inspector, and he evidenced really interesting surprise: a guy who works for Hawes. This raises a really interesting speculation as to what might be going on. So why don't you wrap that part of it up?
 
 [00:45:06] Tom Danley:  
-Okay. Well, I did, like I said before, it did take some explanation before he appeared to really believe what I was saying about the digging and stuff, and I couldn't really tell from his reaction why he was reluctant to tell his boss. You know, it could be that since he was in charge of security there, that maybe this is doesn't look good for him or his boss or exactly what I'm not sure. But so far as I know, he certainly was going
+Okay. Well, I did, like I said before, it did take some explanation before he appeared to really believe what I was saying about the digging and stuff, and I couldn't really tell from his reaction why he was reluctant to tell his boss. You know, it could be that since he was in charge of security there, that maybe this is doesn't look good for him or his boss or exactly what I'm not sure. But so far as I know, he certainly was going to tell his boss and take him up there.
 
 [00:45:49] Richard C. Hoagland:  
-As an acoustic expert, could you give us a feel for the acoustics of the place if you were in the King's Chamber and someone was upstairs digging? Could you hear it?
+Now, as an acoustic expert, could you give us a feel for the acoustics of the place if you were in the King's Chamber and someone was upstairs digging? Could you hear it?
 
 [00:46:01] Tom Danley:  
 Probably not, unless they were out over the middle of the ceiling. Granite actually conducts sound pretty well, and if, in other words, if you're on the other side of the ceiling, even though those slabs are four or five feet thick, that you could-I wouldn't be surprised if you could hear. Maybe you could even hear them working in the area adjacent to that. The day there are so many tourists going in and out that would certainly muffle the sound.
@@ -839,7 +839,7 @@ Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. 
 That's who we are, and I've got several guests right now: Richard C. Hoagland, with Marv Czarnik and Ken Johnston, both NASA veterans. Richard C. Hoagland is telling us that present location or near the present location, where Pathfinder is and Rover, there is a city buried beneath that entire area, that floodplain area, and that I believe is what NASA is really investigating. I think that's exactly what he's telling us. If I'm wrong, we'll find out in a moment. All right, I am receiving many, many faxes from the Phoenix area. Richard C. Hoagland suggested there would be an occurrence between the 20th and the 26th that would be connected to Phoenix or have to do with Phoenix. And Richard, all the people want to know exactly what it is you think occurred.
 
 [01:23:58] Richard C. Hoagland:  
-Well, I didn't say it was going to be in it was going to be part of this whole connection, which links the Moon, Phoenix, Giza, and Mars.
+Well, I didn't say it was going to be in Phoenix. I said it was going to be part of this whole connection, which links the Moon, Phoenix, Giza, and Mars.
 
 [01:24:05] Art Bell:  
 Okay.
@@ -1502,7 +1502,7 @@ Yep. All right. Second site at AT&T. Let me give you that one. `http://nasa.att.
 All right. Let's now turn to Ron. Ron, if we have confirmed the validity of these high resolution photographs, then I think we can now begin talking about them as though they are the real thing, right? And not somebody's fud photos. That's right. It seems to me we've got enough evidence. So, Ron, what do you see in these high res photos?
 
 [02:11:56] Ron Nicks:  
-Well, in a nutshell, what we just finished in the last segment that yes, there is clearly evidence of the catastrophic flooding that took place, and in those two, well, in the high resolution photos, I concentrated on the large color photo. To me, the most interesting thing about the high resolution photo was it didn't take a picture of the area that I'd like to look at. What they did was they took the very top of the right hand peak.
+Well, in a nutshell, what we just finished in the last segment was the fact that, yes, there is clearly evidence of the catastrophic flooding that took place, and in those two, well, in the high resolution photos, I concentrated on the large color photo. To me, the most interesting thing about the high resolution photo was it didn't take a picture of the area that I'd like to look at. What they did was they took the very top of the right hand peak.
 
 [02:12:24] Art Bell:  
 Yes.
@@ -2108,7 +2108,7 @@ Yes.
 The CIA basically has taken over NASA, and they're running the space program. He was trying to tell you lots of clues the other night between the lines, but he's looking for a few good men and women to step up to the plate and do their constitutional duty, which is to demand some accountability. This should not be going on, and the only reason it is is because our representatives in the press are too damn dumb to know what questions to ask, and everybody else is too timid. I mean, Peter Smith is leaking instead of sitting there saying, "Look what we've found, and look how we're going to test it."
 
 [02:54:34] Art Bell:  
-I really do find it a little difficult to believe that using the frequency they're using with FM, that they could not safely begin to venture out. In other words, what we can see, and we're not far from ground level, is line of sight, and the antenna is up at that same altitude. There's no reason in the world why they can't move that little rover way out. I agree. West of the Rockies, you're on the air with Richard C. Hoagland.
+I really do find it a little difficult to believe that using the frequency they're using with FM, that they could not safely begin to venture that far out. In other words, what we can see, and we're not far from ground level, is line of sight, and the antenna is up at that same altitude. There's no reason in the world why they can't move that little rover way out. I agree. West of the Rockies, you're on the air with Richard C. Hoagland.
 
 [02:55:01] Caller 4 (Tedette):  
 Good morning, gentlemen. My name is Tedette. I'm from Lathrop, California.

@@ -186,7 +186,13 @@ All right. Have a good night.
 You too. The speed of gravity. Some guests thought it to be instantaneous, and I thought, well, then how would you not? How would you ever prove that it was not so? Because all matter is presently in existence, and to measure the speed of gravity, which relates to the mass of an object, you would have to create a new mass and then measure its effect from point A to point B. Right. So I still have questions. A Wildcard line. You're on the air. Hello.
 
 [00:34:22] Caller 5:  
-Yeah. Hi. Hi. Hi, Art.
+Yeah. Hi.
+
+[00:34:23] Art Bell:  
+Hi.
+
+[00:34:24] Caller 5:  
+Hi, Art.
 
 [00:34:25] Art Bell:  
 Hello.

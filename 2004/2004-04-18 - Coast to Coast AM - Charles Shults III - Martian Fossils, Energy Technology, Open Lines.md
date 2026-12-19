@@ -1235,7 +1235,13 @@ To talk with Art Bell, call the Wild Card Line at area code 775-727-1295. The fi
 That would be us. Good morning, everybody. It's great to have you along. And Sir Charles was absolutely excellent. So if you have some follow up you want to make to that, or any other subject, that's what open lines is really all about. Anything you want to talk about, that's exactly what's coming right up. I would like to point out that, in my opinion, the Good Lord did not construct our backs with sufficient engineering knowledge to make them hold up. That's just a sort of a mental note I'm making that the human back does not seem properly constructed from an engineering perspective, purely, to comfortably hold up what we put upon it. And that's the statement of a back. Oh, there's one more thing. This is earlier today. My wife and I were watching CNN, and they were doing a story on Johnnie Cochran, who is getting over some unfortunate neurological problem that his camp decided not to make public, which is perfectly fine. It was one of those classic moments, and you know, CNN had just said, "Well, they had chosen not to explain what the neurological problem was." And Ramona looks at me and says, "Maybe he was growing a conscience." And I thought, "Yeah, right." And you know, they went in to excise it before it could grow. You got to laugh at life sometimes. Sorry, Johnnie. I thought that was so funny. I don't know why. She just hit me at the right moment with that. Maybe it's a conscience. First time caller line. You're on the air. Hello.
 
 [01:52:15] Caller 1:  
-Hello. Hi. Hi, Mr. Bell. Hi. It's a great show. I'm first time call, long time listener. You and your guest discussed the SETI radio telescope.
+Hello.
+
+[01:52:16] Art Bell:  
+Hi.
+
+[01:52:17] Caller 1:  
+Hi, Mr. Bell. Hi. It's a great show. I'm first time call, long time listener. You and your guest discussed the SETI radio telescope.
 
 [01:52:28] Art Bell:  
 That's right.

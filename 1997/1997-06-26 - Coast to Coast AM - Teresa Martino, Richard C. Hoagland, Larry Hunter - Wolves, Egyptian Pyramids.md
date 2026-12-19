@@ -221,7 +221,7 @@ Yeah, it would depend. Sometimes I was only able to go on weekends, and then oth
 That seriously into the wilderness. I mean, you were actually just out without general cover, and you were trekking through the wilderness with this wolf, or and who led who?
 
 [00:17:24] Teresa Martino:  
-I in the beginning led her, and what I did is followed water, you know, followed because most game that's what they do-they follow water. Uh huh. And then after a while, she would I would follow her because obviously her senses were such, you know, they were much more acute than mine were. And one thing that was really interesting about hunting with her is how wild animals pass through the brush without fighting it. They move very delicately, and they can move very slowly, and they don't like. We have a tendency if you go to a city, you know. They march along, and they go very quickly.
+I in the beginning led her, and what I did is followed water, you know, followed because most game that's what they do-they follow water. Uh huh. And then after a while, she would I would follow her because obviously her senses were such, you know, they were much more acute than mine were. And one thing that was really interesting about hunting with her is how wild animals pass through the brush without fighting it. They move very delicately, and they can move very slowly, and they don't like. We have a tendency if you go to a city, people march, you know, they march along, and they go very quickly.
 
 [00:18:05] Art Bell:  
 Well, wouldn't your scent as a human being spoil if the wind was the wrong way? Any opportunity for your wolf?
@@ -476,7 +476,7 @@ I've kind of gone the other way in my adventure with this cat, Teresa. In other 
 Yeah, a truly wild animal,
 
 [00:35:17] Art Bell:  
-And it has been. I've actually thought of writing a book about it myself because it has been the biggest adventure of my life. It's impossible to convey to the listeners, but I spend hours per day trying to bond with this cat, and it works, but it works at in very tiny little increments. And had anybody else, put their hands on this cat, I guarantee they would have put this cat down as something that could never be helped, never be tamed, never bond with any human being. I have no idea how it could have become that wild, that feral. Not have lived. Purity, it would not have lived. They would have thought it, perhaps even diseased. You know, it was lashing out. But the truth is, when I finally got down to the basic personality of this cat, it is the sweetest animal I've ever seen, and all wildness, or what I saw as wildness or craziness, was fear.
+And it has been. I've actually thought of writing a book about it myself because it has been the biggest adventure of my life. It's impossible to convey to the listeners, but I spend hours per day trying to bond with this cat, and it works, but it works at in very tiny little increments. And had anybody else, put their hands on this cat, I guarantee they would have put this cat down as something that could never be helped, never be tamed, never bond with any human being. I have no idea how it could have become that wild, that feral, but it would not have lived. Purity, it would not have lived. They would have thought it, perhaps even diseased. You know, it was lashing out. But the truth is, when I finally got down to the basic personality of this cat, it is the sweetest animal I've ever seen, and all wildness, or what I saw as wildness or craziness, was fear.
 
 [00:36:27] Teresa Martino:  
 Yeah,
@@ -995,7 +995,7 @@ Teresa, how are you this evening?
 Good.
 
 [01:09:45] Caller 5:  
-This pleasure to get through to you. I can't believe it. I've been listening to you since January. Been many topics that I've really tried to call all night to get through to you and haven't been able to. I pull for Federal Express.
+This pleasure to get through to you. I can't believe it. I've been listening to you since January. There have been many topics that I've really tried to call all night to get through to you and haven't been able to. I pull for Federal Express.
 
 [01:10:02] Art Bell:  
 Oh yes, between Fort Wayne and Indianapolis. Now they don't call themselves Federal Express anymore. FedEx. FedEx. That's right. They don't want to be confused with the government.
@@ -1187,7 +1187,7 @@ That's right, and it's made of metal and it's got little reticulated wheels, and
 All right, well that hangs. You're right. Unless something really remarkable happens, and they know it's going to happen. We'll leave that one though for the next few days. We'll just have to wait and see. Is there any update on MIR? Just before we launch to Egypt here, is there any update on MIR that you know of?
 
 [01:27:40] Richard C. Hoagland:  
-Well, the interesting thing about the MIR story is that it is now developing that they're going to launch a Progress rocket probably in the next week or so to bring up supplies. And in essence, what they're discussing is because when the Progress supply rocket or capsule, whatever you want to term this, ran into them yesterday, when they lost control of it through reasons that are totally unclear at this point, and it literally put a hole in the hull of the Spektr module. Yes. Which was Mike Foale's module with all his bio engineering and medical experiments, where he actually lived and he had his exercise gear and his clothes and his toothbrush and his toothpaste. It was so interesting to hear him asking for five toothpaste to be sent up on the resupply rocket this morning. Their plan is now to basically send them a bunch of new equipment, including jumper cables, and they're planning to string power cables, in essence, you know, super long jumper cables from the solar panels that are still functioning on the outside of that module, either outside by doing an EVA, a spacewalk, along the hull to the batteries inside in the station part of the station that's still functioning.
+Well, the interesting thing about the MIR story is that it is now developing that they're going to launch a Progress rocket probably in the next week or so to bring up supplies. And in essence, what they're discussing is because when the Progress supply rocket or capsule, whatever you want to term this, ran into them yesterday, when they lost control of it through reasons that are totally unclear at this point, and it literally put a hole in the hull of the Spektr module. Yes. Which was Mike Foale's module with all his bio engineering and medical experiments, where he actually lived and he had his exercise gear and his clothes and his toothbrush and his toothpaste. It was so interesting to hear him asking for five tubes of toothpaste to be sent up on the resupply rocket this morning. Their plan is now to basically send them a bunch of new equipment, including jumper cables, and they're planning to string power cables, in essence, you know, super long jumper cables from the solar panels that are still functioning on the outside of that module, either outside by doing an EVA, a spacewalk, along the hull to the batteries inside in the station part of the station that's still functioning.
 
 [01:29:00] Art Bell:  
 Or an internal spacewalk.
@@ -1205,7 +1205,7 @@ I mean, that's primitive. That's primitive. But it works, and the Russian philos
 Mm-hmm.
 
 [01:29:50] Richard C. Hoagland:  
-The interesting thing to me is, as I said last night, this drama would play itself out over the next several days or maybe like that the spacewalk is going to take place right across the 20th of July. In which case, no space reporter worth his salt is going to be wearing, caring at all what happens on Mars, or if a spacecraft disappears or anything. But will be focused on Mir.
+The interesting thing to me is, as I said last night, this drama would play itself out over the next several days or maybe weeks. And now it looks like that the spacewalk is going to take place right across the 20th of July. In which case, no space reporter worth his salt is going to be wearing, caring at all what happens on Mars, or if a spacecraft disappears or anything. But will be focused on Mir.
 
 [01:30:21] Art Bell:  
 Of course, the man, the drama.
@@ -1415,7 +1415,7 @@ I thought it was 91.
 You're right. You're right. All right.
 
 [01:49:56] Richard C. Hoagland:  
-The robot was sent up. Rudolf Gantenbrink, who was a German engineer operating under the German Archaeological Institute with licenses from Dr. Hawass and supposedly the Antiquities Council, came to Egypt to the pyramid, ostensibly this robot to clean the shafts, the air shafts leading from the king's chamber at a 45 degree angle north and south, out to the exterior of the pyramid.
+The robot was sent up. Rudolf Gantenbrink, who was a German engineer operating under the German Archaeological Institute with licenses from Dr. Hawass and supposedly the Antiquities Council, came to Egypt to the pyramid, ostensibly to use this robot to clean the shafts, the air shafts leading from the king's chamber at a 45 degree angle north and south, out to the exterior of the pyramid.
 
 [01:50:29] Art Bell:  
 Right.
@@ -1760,7 +1760,7 @@ Yeah, well, I'm about to.
 Well, please go ahead, Richard.
 
 [02:25:57] Richard C. Hoagland:  
-In February, when the Schor people were there again, my source reported that a new wrinkle had been added. You can only get to this chamber above the King's chamber by a very rickety ladder, very long ladder that had been built. Two parts. You climb up at the end of there is a tunnel up there that was dug in what the 1600s, Larry, by Davison himself. That's why it's called the Davison Chamber. It's a hole. What our Schor source reported was that there was a very thick power cable that had been added, running from the Grand Gallery up into this tunnel and disappearing in the direction over the King's Chamber, and it was hot to the touch.
+In February, when the Schor people were there again, my source reported that a new wrinkle had been added. You can only get to this chamber above the King's chamber by a very rickety ladder, very long ladder that had been built. Two parts. You climb up at the end of the Grand Gallery. And there is a tunnel up there that was dug in what the 1600s, Larry, by Davison himself. That's why it's called the Davison Chamber. It's a hole. What our Schor source reported was that there was a very thick power cable that had been added, running from the Grand Gallery up into this tunnel and disappearing in the direction over the King's Chamber, and it was hot to the touch.
 
 [02:26:41] Art Bell:  
 So they were using high current devices. They were digging. They were digging.
