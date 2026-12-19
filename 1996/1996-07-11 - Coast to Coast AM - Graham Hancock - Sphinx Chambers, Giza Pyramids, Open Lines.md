@@ -95,7 +95,7 @@ The Great Pyramid is more than four hundred and fifty feet tall and weighs six m
 How could they have done it, Graham?
 
 [00:12:58] Graham Hancock:  
-Well, they knew something. They knew something. Many things that that we do not know. And actually, I don't know how they did it. All I know is they didn't do it the way that our scholars, our orthodox scholars, tell us they did do it. That I'm sure of, as sure as I can be of anything on the face of this earth. They didn't build it with teams of unwilling workers and ramps a mile long. No, it wasn't done that.
+Well, they knew something. They knew something. Many things that that we do not know. And actually, I don't know how they did it. All I know is they didn't do it the way that our scholars, our orthodox scholars, tell us they did do it. That I'm sure of, as sure as I can be of anything on the face of this earth. They didn't build it with teams of unwilling workers and ramps a mile long. No, it wasn't done that way.
 
 [00:13:24] Art Bell:  
 All right. Before we go to the phones, this is very important. I got a, in fact, several panicked communications. This is really interesting, Graham. From some people up in the Bay Area, in San Francisco, after the last program we did, and they were very, very concerned about the commercialization of the opening of the Sphinx.
@@ -197,13 +197,13 @@ I believe that that information could change the entire world, and I believe it 
 Well, I'm not sure what that says about our present state of social affairs. But Graham, you mentioned hints. Are there any hints about when these things should be found. I mean, is there any text, any anything that tells us the timeline when these things should be found?
 
 [00:31:42] Graham Hancock:  
-There is a there is a curious there is a curious suggestion of this, which is locked deeply into the entire ancient Egyptian system of knowledge, and this is connected to the changing patterns of the stars and the great cycle of the constellation of Orion, which, like all the stars in the sky, changes its positions over over a 26,000 year cycle. And the effect of this changing position is to cause its altitude above the horizon to continuously rise for 13,000 years, then to fall for 13,000 years, then to rise again for 13,000 years. and if we go back to the beginning of that cycle, we find ourselves in the period when these monuments, when this incredible site was was originally conceived, which I'm absolutely adamantly certain is the epoch of ten thousand five hundred BC. And it is now a simple astronomical fact that we're at the end of the current cycle. We're at the highest altitude, whereas at that time the stars were at the lowest altitude. We were then at the first time of Orion or Sirius, and we are now at the last time. What would be in astronomical terms, literally the last of days. And there is a strong indication in that material that this is the time, the time we live in now. Of course, you're speaking in terms of vast expanses of thousands of years, and you would have to say, give or take a hundred or two hundred years, but it is our time. This this appears to be the time that this was intended to happen. And when I look around the world and see the state and the mess that we are in, it frankly seems to me that this is indeed the time when we desperately need vision from the past, something that will shake us up and help us and help us to understand that we must absolutely must find a new direction in life as a species if we are not to completely blow it, completely waste and destroy the opportunity we've been given. And that's why I'm so concerned about the projects that are taking place at Giza. I'm concerned with the secrecy surrounding these projects, and I'm and I'm concerned that that object could actually be removed from those chambers, and it could be taken away without the rest of us knowing anything about it whatsoever.
+There is a there is a curious there is a curious suggestion of this, which is locked deeply into the entire ancient Egyptian system of knowledge, and this is connected to the changing patterns of the stars and the great cycle of the constellation of Orion, which, like all the stars in the sky, changes its positions over over a 26,000 year cycle. And the effect of this change in position is to cause its altitude above the horizon to continuously rise for 13,000 years, then to fall for 13,000 years, then to rise again for 13,000 years. and if we go back to the beginning of that cycle, we find ourselves in the period when these monuments, when this incredible site was was originally conceived, which I'm absolutely adamantly certain is the epoch of ten thousand five hundred BC. And it is now a simple astronomical fact that we're at the end of the current cycle. We're at the highest altitude, whereas at that time the stars were at the lowest altitude. We were then at the first time of Orion Osiris, and we are now at the last time. What would be in astronomical terms, literally the last of days. And there is a strong indication in that material that this is the time, the time we live in now. Of course, you're speaking in terms of vast expanses of thousands of years, and you would have to say, give or take a hundred or two hundred years, but it is our time. This this appears to be the time that this was intended to happen. And when I look around the world and see the state and the mess that we are in, it frankly seems to me that this is indeed the time when we desperately need a vision from the past, something that will shake us up and help us and help us to understand that we must absolutely must find a new direction in life as a species if we are not to completely blow it, completely waste and destroy the opportunity we've been given. And that's why I'm so concerned about the projects that are taking place at Giza. I'm concerned with the secrecy surrounding these projects, and I'm and I'm concerned that objects could actually be removed from those chambers, and it could be taken away without the rest of us knowing anything about it whatsoever.
 
 [00:33:54] Art Bell:  
-Or, no, I don't know a lot about the pyramids, but I remember all the old movies, Graham, about the pyramids and sand shifting and walls and rocks coming down. Is it not possible that if they go blundering in in the wrong way, Graham, there could be destruction?
+Now, I don't know a lot about the pyramids, but I remember all the old movies, Graham, about the pyramids and sand shifting and walls and rocks coming down. Is it not possible that if they go blundering in in the wrong way, Graham, there could be destruction?
 
 [00:34:12] Graham Hancock:  
-Yes, it's highly possible. I would say, I would say it's highly possible. I would say that the ancient geniuses who created these structures had a profound knowledge of human nature and knew that greed and ego and the lust for power would come into play when these chambers were being discovered, and it is most probable indeed that they will have taken safeguards to protect against that, which still doesn't mean that the rest of us should be complacent about it. Perhaps the safeguard that they created was a psychological one. Perhaps the safeguard is us. Perhaps it's up to us. Perhaps it's up to the world community to assert definitely that these monuments are a legacy of the whole of mankind, and that the research and the project that are taking place at them cannot be monopolised in secret by a few wealthy and powerful individuals. Perhaps that's the safeguard. Perhaps it's awakening human knowledge which will protect these chambers ultimately.
+Yes, it's highly possible. I would say, I would say it's highly possible. I would say that the ancient geniuses who created these structures had a profound knowledge of human nature and knew that greed and ego and the lust for power would come into play when these chambers were being discovered, and it is most probable indeed that they will have taken safeguards to protect against that, which still doesn't mean that the rest of us should be complacent about it. Perhaps the safeguard that they created was a psychological one. Perhaps the safeguard is us. Perhaps it's up to us. Perhaps it's up to the world community to assert definitely that these monuments are a legacy of the whole of mankind, and that the research and the projects that are taking place at them cannot be monopolised in secret by a few wealthy and powerful individuals. Perhaps that's the safeguard. Perhaps it's awakening human knowledge which will protect these chambers ultimately.
 
 [00:35:11] Art Bell:  
 All right. One quick question, then we've got to go to the phones. Here it is. My question to Mr. Hancock is by fax: if the pyramids were not built, as the scholars say it was, by thousands of unwilling workers and made long sand ramps, then tell me, Mr. Hancock, how was it built? Please be please be specific. If you are so sure how it was not built,
@@ -281,7 +281,7 @@ Hi.
 Where are you, sir?
 
 [00:48:51] Caller 1:  
-Speak to both you, Mr. Bell and Mr. Hancock.
+Speak to both of you, Mr. Bell and Mr. Hancock.
 
 [00:48:53] Art Bell:  
 Yes, sir. Where are you?
@@ -314,10 +314,10 @@ Ah, the name rings a bell, but you better-you better remind me.
 Okay, I'm holding the book in my hand that was published in 1974 called *Pyramid Power* by Dr. Patrick Flanagan. It's autographed.
 
 [00:50:54] Graham Hancock:  
-I had come across the book.
+I had come across the book, yes.
 
 [00:50:56] Caller 1:  
-It's autographed to me, and in the book, it covers subjects about magnetic fields around the body.
+It's autographed to me, and in the book, it covers subjects about magnetic fields around the body, how it affects the body.
 
 [00:51:03] Graham Hancock:  
 Yes.
@@ -338,7 +338,7 @@ Yeah, yes, indeed. And the golden section is is expressed in the mathematics of 
 All right, try this out. This goes to Mr. Hoagland's work, I believe. Yeah. Graham, the shafts in the pyramid at Giza were used to quote tune, end quote, the instrument to the base frequency of the Earth. Purpose to attempt to keep the Earth in tune and prevent geologic disasters.
 
 [00:52:34] Graham Hancock:  
-Well, I think that when we when we look at monuments like the three great pyramids of Egypt, we are looking at complex, multifunctional monuments which do many different things. To give a couple of before I come to that point that you've just raised, to give a couple of other examples, we know now that the three great pyramids represent on the ground the three stars of the belt of the constellation of Orion. They're laid out in exactly the pattern of those three stars, and indeed in the pattern of those three stars in 10,500 B.C. So they're at one level they're a stellar diagram. The Great Pyramid of Egypt is also a mathematical scale model of the northern hemisphere of the Earth. If you take the height of the Great Pyramid and multiply it by forty-three thousand two hundred, which is not a random number, it would take me too long to explain why, but it's connected to the precession of the equinoxes. Then you get the polar radius of the Earth, and if you take the base perimeter of the Great Pyramid and multiply it by the same value, forty-three thousand two hundred, then you get the equatorial circumference of the Earth. So we're already seeing that these monuments can be at one level a model of the Earth, at another level that they map three stars in the constellation of Orion, and I think it's highly likely. I'm absolutely certain about the initiatory function of the monument, but extraordinary ceremonies took place inside them, aimed at heightening and spiritualizing the consciousness of mankind, and we express this in the message of the Sphinx. It is also highly likely that these monuments had a function related to the Earth itself and to the balancing of the Earth itself. Many people are unaware that the three great pyramids stand precisely on latitude thirty, and latitude thirty is exactly one third of the way between the equator and the North Pole. This positioning is not accidental. These monuments may well have been designed to have a balancing function, and we go into this to some extent in an appendix in the in in the message of the Sphinx. And those and those shafts, whilst I'm certain that they had important symbolic and ritual functions, may also have had much more practical function, so I would not dismiss that notion at all.
+Well, I think that when we when we look at monuments like the three great pyramids of Egypt, we are looking at complex, multifunctional monuments which do many different things. To give a couple of before I come to that point that you've just raised, to give a couple of other examples, we know now that the three great pyramids represent on the ground the three stars of the belt of the constellation of Orion. They're laid out in exactly the pattern of those three stars, and indeed in the pattern of those three stars in 10,500 B.C. So they're at one level they're a stellar diagram. The Great Pyramid of Egypt is also a mathematical scale model of the northern hemisphere of the Earth. If you take the height of the Great Pyramid and multiply it by forty-three thousand two hundred, which is not a random number, it would take me too long to explain why, but it's connected to the precession of the equinoxes. Then you get the polar radius of the Earth, and if you take the base perimeter of the Great Pyramid and multiply it by the same value, forty-three thousand two hundred, then you get the equatorial circumference of the Earth. So we're already seeing that these monuments can be at one level a model of the Earth, at another level that they map three stars in the constellation of Orion, and I think it's highly likely. I'm absolutely certain about the initiatory function of the monument, but extraordinary ceremonies took place inside them, aimed at heightening and spiritualizing the consciousness of mankind, and we express this in the message of the Sphinx. It is also highly likely that these monuments had a function related to the Earth itself and to the balancing of the Earth itself. Many people are unaware that the three great pyramids stand precisely on latitude thirty, and latitude thirty is exactly one third of the way between the equator and the North Pole. This positioning is not accidental. These monuments may well have been designed to have a balancing function, and indeed we go into this to some extent in an appendix in the in in the message of the Sphinx. And those and those shafts, whilst I'm certain that they had important symbolic and ritual functions, may also have had much more practical functions, so I would not dismiss that notion at all.
 
 [00:54:51] Art Bell:  
 Here's a dumb question for you: the Middle East has always been a place that we've had to worry about war and rumours of wars. Suppose there were a war. Suppose a nuclear device destroyed the Sphinx, the pyramids, the whole area.
@@ -455,7 +455,7 @@ It reinforced the idea that that behind the Egyptian sacred science was a comple
 All right, all right. I must ask you both to hold on. We'll be right back. Graham Hancock is my guest on his game for sure.
 
 [01:03:37] Art Bell:  
-My guest is Graham Hancock. If you want to get a piece of Mr. Hancock's intellect, those are the numbers, and we will be paying increasing attention. Phones here, I promise, promise.
+My guest is Graham Hancock. If you want to get a piece of Mr. Hancock's intellect, those are the numbers, and we will be paying increasing attention. Phones here, I promise, I promise.
 
 [01:04:17] Art Bell:  
 Back now to my guest Graham Hancock and our caller. Caller, you're back on the air again. I think you are. No, wait a minute. As soon as I press the button, you are. Let me try this now. I think you're back on the air again.
@@ -494,7 +494,7 @@ I had a multiple question on the shafts in the in the Great Pyramid.
 Yes.
 
 [01:08:54] Caller 4 (Ken):  
-A couple things bothered me. I was wondering why these shafts were aligned on different stars when the the shafts conclude at the at their bases and angle off, thereby you can't see up the shafts. And I was wondering if these shafts were continued on their normal course, would they possibly align on any chambers that we are unaware of in the Great Pyramid? And had one more question.
+A couple of things bothered me. I was wondering why these shafts were aligned on different stars when the the shafts conclude at the at their bases and angle off, thereby you can't see up the shafts. And I was wondering if these shafts were continued on their normal course, would they possibly align on any chambers that we are unaware of in the Great Pyramid? And had one more question.
 
 [01:09:18] Art Bell:  
 All right, well, hold that one. Let's tackle that one. Yeah, it is interesting.
@@ -563,7 +563,7 @@ Yes.
 Do you know whether or not that book is banned by the Catholic Church? Because I know the Catholic Church is very strong in Louisiana.
 
 [01:14:12] Graham Hancock:  
-I I'm not aware of of any formal ban on the book anywhere. the the way that the the knowledge filter works in our society is to generally discourage people in one way or another. Sometimes by making books difficult to get from from reading things.
+I I'm not aware of of any formal ban on the books anywhere. the the way that the the knowledge filter works in our society is to generally discourage people in one way or another. Sometimes by making books difficult to get from from reading things.
 
 [01:14:33] Art Bell:  
 She may she may have run into a personal ban.
@@ -584,7 +584,7 @@ Yeah, there's a new bookstore in town, and she can now get your books. You'll be
 Good, I'm glad.
 
 [01:14:46] Caller 5:  
-But I actually want to know. There's there's book police out there.
+But I thought you'd want to know. There's there's book police out there.
 
 [01:14:49] Graham Hancock:  
 Yeah, well, there definitely are book police out there. There's no there's no doubt about it.
@@ -650,7 +650,7 @@ Thanks. I have a couple of questions. Well, actually, one.
 All right.
 
 [01:20:23] Caller 7 (Kay):  
-It's kind of a two-parter, but it's all related. You mentioned earlier that you were afraid of the individuals that were going to be getting involved in this next-I don't know if you want to call it excavation or digging or whatever.
+It's kind of a two-parter, but it's all related. You mentioned earlier that you were afraid of the individuals that were going to be getting involved in this next-I don't know if you want to call it an excavation or digging or whatever.
 
 [01:20:39] Graham Hancock:  
 Yes, the expedition that is taking place at the Sphinx at the moment, and the plans for a similar expedition to be mounted inside the Great Pyramid for the opening of the door inside that pyramid. Yes, I'm concerned about the conditions that surround these projects, about the secrecy, about the hints of of heavyweight commercialization, and about the possibility of a hidden agenda. And I'm concerned that objects and artifacts of enormous significance to mankind under these circumstances could be removed from those chambers, and that other artifacts could be replaced within them, and that we may never get to the truth as a result of this.
@@ -662,7 +662,7 @@ Have you ever read the book, The Celestine Prophecies?
 Yes, I have read The Celestine Prophecies.
 
 [01:21:22] Caller 7 (Kay):  
-Okay, are you kind of thinking something on that order, where the the government or whoever the powers it may be would be interested in hiding or spirited away, so to speak, any information that might be enlightening to people that might be a threat to?
+Okay, are you kind of thinking something on that order, where the the government or whoever the powers it may be would be interested in hiding or spiriting away, so to speak, any information that might be enlightening to people that might be a threat to?
 
 [01:21:39] Graham Hancock:  
 I think there are definitely people who have an interest in hiding the potentially explosive discoveries that that could be made at the Great Pyramids and the Great Sphinx, of hiding them and keeping them from the rest of the world, of not allowing that information to come out.
@@ -842,7 +842,7 @@ There are no carvings or inscriptions in any of the three great pyramids of Egyp
 All right,
 
 [01:37:08] Graham Hancock:  
-Let me let me find artifacts, carvings, very old from the oldest strata that do appear to be people manipulating some kind of technical device.
+You can find artifacts, carvings, very old from the oldest strata that do appear to be people manipulating some kind of technical device.
 
 [01:37:16] Art Bell:  
 All right, well let me follow up. Mr. Hancock has set my mind on fire with his latest assertion of the pyramids being some sort of spiritual alarm clock. Please ask him about the Mayans and their pyramids. Could they be of the same design? Ever since I've been a child, I was fascinated by pyramids, but when I learned about the Mayan culture and civilization, became obsessed, reading everything I could, trying to understand about them, so it captures my imagination. Could could these be of the of the same genre?
@@ -872,10 +872,10 @@ Well, to answer the first question first, yes, all three of the Great Pyramids. 
 Ah, so it is known. And the capstone,
 
 [01:42:33] Graham Hancock:  
-The missing capstone of the Great Pyramid, is an extremely interesting matter. We cannot be we cannot be certain that it was ever in place. It is possible that the that the Great Pyramid never did have a capstone. I personally think it probably it probably it probably did have a capstone, but since it has been missing since recorded history began, we cannot be we cannot be absolutely certain of this. I've climbed the Great Pyramid three times, and the top of the Great Pyramid today forms a perfect square, roughly twenty feet along each side, with with half an additional course of masonry. What happened is that that that masonry has been knocked off the top and rolled down over the centuries. There there is some there is enormous significance in Egyptian tradition attached to the pyramidion, the capstone, the top of a pyramid. It was called, as I said earlier, the benben. It was the ultimate symbol of the immortality of the soul, and my colleague Robert Bauval has argued in his earlier book, *The Orion Mystery*, that what that one possibility for what may be hidden inside one of the concealed chambers in the Great Pyramid is indeed this missing capstone-that it was taken off by the high priest at a certain point and placed inside the pyramid.
+The missing capstone of the Great Pyramid, is an extremely interesting matter. We cannot be we cannot be certain that it was ever in place. It is possible that the that the Great Pyramid never did have a capstone. I personally think it probably it probably it probably did have a capstone, but since it has been missing since recorded history began, we cannot be we cannot be absolutely certain of this. I've climbed the Great Pyramid three times, and the top of the Great Pyramid today forms a perfect square, roughly twenty feet along each side, with with half an additional course of masonry. What's happened is that that that masonry has been knocked off the top and rolled down over the centuries. There there is some there is enormous significance in Egyptian tradition attached to the pyramidion, the capstone, the top of a pyramid. It was called, as I said earlier, the benben. It was the ultimate symbol of the immortality of the soul, and my colleague Robert Bauval has argued in his earlier book, *The Orion Mystery*, that what that one possibility for what may be hidden inside one of the concealed chambers in the Great Pyramid is indeed this missing capstone-that it was taken off by the high priest at a certain point and placed inside the pyramid.
 
 [01:43:55] Art Bell:  
-Well, you'd have to wonder what would happen if they put it back.
+Boy, you'd have to wonder what would happen if they put it back.
 
 [01:43:58] Graham Hancock:  
 Yes.
@@ -949,7 +949,7 @@ Oh yes.
 [01:50:04] Caller 11:  
 And he used to sit for on the on the air for hours and read from this book called I think it was called *The Secrets of the Great Pyramid*.
 
-And a book which purported that the passages in the Great Pyramid were sort of like a calendar that sort of pre-recorded modern history. Could you expand on that?
+And a book which purported that the passages in the Great Pyramid were sort of like a calendar that sort of pre-recorded modern history. Could you expound on that?
 
 [01:50:24] Graham Hancock:  
 Well, I'm suspicious of of the of the notion which which has been expressed in some rather badly researched, in my view, that that specific modern events, such as, for example, the Great Depression and and other events in the 20th century, have in some way been prefigured by the angles of certain passages inside the Great Pyramid. I don't think the the geniuses who created the Great Pyramid, the spiritual geniuses who created that, were particularly were particularly interested in predicting the ups and downs of the modern economy. I think that I think that their focus was was spiritual. I think there is a sense in which the Great Pyramid is a prophetic device, and which it is, and in which it is bringing to a focus today the energies of millions of people around the world. And I think that it was always designed to do that. But no, I don't think that it specifically predicts particular events. I think that, as a matter of fact, I don't I don't think that any destiny is carved in stone. I think we make our own destiny as we go along, and we always confront crossroads, and we always have to make choices. And the fundamental choice in the world today is the choice between good and evil. And all the ancient texts say that evil exists in the world, and that God could not prevent evil from existing in the world, but that mankind was created with the power of choice. That we have the power to choose between good and evil. We have the power to choose the destiny that will confront us. And for that, for that reason, I reject the notion that the Great Pyramid is specifically prophetic of particular events in our century.
@@ -1298,7 +1298,7 @@ All right.
 Thank you.
 
 [02:18:56] Art Bell:  
-Thank you, and have a good morning. West of the Rockies, you're on the air. Hello. Hello. Going, going, go on. First time caller line. You're on the air. Hi.
+Thank you, and have a good morning. West of the Rockies, you're on the air. Hello. Hello. Going, going, going. First time caller line. You're on the air. Hi.
 
 [02:19:08] Caller 20:  
 Hello.
@@ -1307,7 +1307,7 @@ Hello.
 Hello.
 
 [02:19:09] Caller 20:  
-I haven't heard you mention anything about this, and I'm just wondering about the the energy. No, there was ten, fifteen years ago. It was a big thing about pyramid energy, and I've experimented with it. I found it does have there is an energy to it. It's quite subtle, but it's there.
+I haven't heard you mention anything about this, and I was just wondering about the the energy. You know, there was ten, fifteen years ago. It was a big thing about pyramid energy, and I've experimented with it. I found it does have there is an energy to it. It's quite subtle, but it's there.
 
 [02:19:28] Art Bell:  
 I believe that to be so, and and perhaps it's magnified with the size of what you have at Giza.
@@ -2382,7 +2382,7 @@ No.
 No. And it segments the little cat brain apart in different parts of the cat brain, and it labels them. And the most disgusting part of the whole labeling system is, it shows the barf gland connected to the lick gland.
 
 [03:11:00] Caller 34:  
-Think I've seen something similar to that dog.
+I think I've seen something similar to that dog.
 
 [03:11:04] Art Bell:  
 I never have gotten over that. It's true.
@@ -2484,7 +2484,7 @@ I believe he still does.
 Yeah, he does. He's up there on satellite,
 
 [03:13:04] Caller 35 (Joe):  
-And he but he'd never come to the point. And your your guest was was Very precise and very illuminating. I guess that's the word I'm looking for, and I'd like to compliment you on that. But the other thing is, I when I was very young or relatively young, I went to the to the Mexican pyramid, and while I was there, it was the eeriest feeling. I remember climbing the the side of the pyramid.
+And he but he'd never come to the point. And your your guest was was Very precise and very illuminating. I guess that's the word I'm looking for, and I'd like to compliment you on that. But the other thing is, I when I was very young or relatively young, I went to the to the Mexican pyramids, and while I was there, it was the eeriest feeling. I remember climbing the the side of the pyramid.
 
 [03:13:33] Art Bell:  
 Yeah, there is something to it,
@@ -2496,7 +2496,7 @@ And true and truly, it was amazing.
 I know, I know, there really is something to it, sir. It's not easily put into words. It's one of those things that you have got to go experience for yourself.
 
 [03:13:48] Caller 35 (Joe):  
-And if if the Egyptian pyramids are half as interesting as, and I'm sure they're more than the Mexican ones, somehow, some way, somewhere, I got to get there.
+And if if the Egyptian pyramids are half as interesting as, and I'm sure they're more than the Mexican ones, somehow, some way, somewhere, I've got to get there.
 
 [03:14:00] Art Bell:  
 Then you will.
@@ -2526,10 +2526,10 @@ Well, that's a that's a good positive attitude. I'd like to know how I can pick 
 Well, hang in there. It is not an easy project because there are a number of domestic shortwave radio stations that we could already be on right now, but we don't want that.
 
 [03:14:50] Caller 35 (Joe):  
-Right. We're. I understand the logic that you want to encircle the world.
+Right. We're. I understand the logic, but you want to encircle the world better.
 
 [03:14:54] Art Bell:  
-So, so that's right. So we are presently in contact with and talking to shortwave stations in Eastern Europe, and it's not an easy process because we've got to get a satellite hop across the Atlantic. That's all got to be. You know, we've got to write up contracts for all of that. Write up contracts with a shortwave station. Do all
+That's right. So we are presently in contact with and talking to shortwave stations in Eastern Europe, and it's not an easy process because we've got to get a satellite hop across the Atlantic. That's all got to be. You know, we've got to write up contracts for all of that. Write up contracts with a shortwave station. Do all
 
 [03:15:15] Caller 35 (Joe):  
 Perhaps by Christmas?
@@ -2597,7 +2597,7 @@ This is Tony in Portland.
 Yes, sir.
 
 [03:16:45] Caller 36 (Tony):  
-Quickly, couple points. Morning Sky, when you have him on,
+Quickly, a couple points. Morning Sky, when you have him on,
 
 [03:16:49] Art Bell:  
 Yes.

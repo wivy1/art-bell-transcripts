@@ -4,7 +4,7 @@
 **Guests:** Peter Davenport, Mark Macy  
 **Topics:** UFO Reports, Spirit Communication Recordings  
 
-[00:00:00] Unknown Speaker 1:  
+[00:00:00] Unknown Speaker 1 (recording):  
 He's intriguing. He's captivating, and he can stay up really late. It's Coast to Coast with Art Bell on KOMO News Talk 1000.
 
 [00:00:09] Art Bell:  
@@ -91,7 +91,7 @@ All right. I expect listening to your phone. I will hear from you shortly. I wil
 [00:18:34] Jeff French:  
 Westphal amassed a 191-88 record in the regular season, while guiding Phoenix to a 25 and 19 run in the playoffs. Search and rescue crews busy once again today on Mount Rainier, locating a man who broke his ankle while making a climb Tuesday. Authorities say the 60-year-old Calgary man was injured at the 10,000-foot level. He had to spend the night last night before rangers were able to reach him by helicopter and bring him down today. A state audit that is of a controversial parking garage invested by the city of Seattle clears the city of any wrongdoing. The audit says Seattle did not give away any public money or violate other laws when it invested in the Pacific Place project. Opponents said the city spent the $73 million to benefit Nordstrom, which threatened to move its new corporate headquarters out of downtown. Mayor Paul Schell says the garage is an important component of the revitalization of the downtown area. The KOMO 24-hour traffic network reports no blocking stalls or accidents, and just be mindful of the ongoing roadwork on many stretches of freeway here in the Central Sound area. In baseball action, another loss for the Mariners, losing to Anaheim four to two. Our forecast: partly cloudy with increasing low clouds overnight. Lows in the low 50s and clouds with a chance of light rain Thursday into the low 60s. I'm Jeff French, KOMO News Talk 1000.
 
-[00:23:14] Ross Mitchell:  
+[00:23:14] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:24:10] Art Bell:  
@@ -706,10 +706,10 @@ I'd estimate the fares could go up 100 to 150 to make that refundable then on al
 [00:51:18] Jeff French:  
 Alaska Airlines defends the restrictions as a way to provide lower fares and says the suit is groundless. The battleship Missouri is expected to arrive at its new home at Pearl Harbor this weekend, and thousands of spectators are expected to line the shores of the Honolulu area to watch the ship come in. The mighty Mo was towed out of the Puget Sound Naval Shipyard at Bremerton last month. It's expected to berth at her new home by this Sunday or Monday. Some residents who live on the Trident submarine base on Hood Canal are concerned about their safety because of a black bear seen roaming the sprawling, primarily wooded complex. Wildlife officials say they may have to kill the animal because it's been seen near homes and people, and apparently shows no fear of humans. Bothell sixth grader Evan Thomas had no idea how far his note in a bottle would travel. Two years ago, the boy threw a beer bottle into Puget Sound with a note inside asking whoever finds it to let him know. Well, he got his reply all the way from Spain. Turns out a Slovakian tourist on vacation on the coast of Spain found the bottle. Scientists say it's unlikely the bottle floated all the way across a couple of oceans, and speculate humans or sea animals nudge the bottle towards Europe. In baseball action tonight, another loss for the Mariners, losing to Anaheim four to two. KOMO News Time 11:04. We'll check traffic and weather in a minute. KOMO news time 11:05. The KOMO 24-hour traffic network reports no stalls or accidents to complicate your drive this late Wednesday. But some roadwork maintenance projects resumes on many stretches of freeway and highway here in the Puget Sound area. And if you do approach the construction zone, be prepared for slowdowns due to lane closures. Our forecast: clouds overnight into tomorrow with some light rain or drizzle for Thursday. The high tomorrow in the low 60s. News on the hour. The half or when it breaks. Good evening. I'm Jeff French on KOMO News Talk 1000, Seattle's news, traffic and weather station.
 
-[00:54:17] Unknown Speaker 1:  
+[00:54:17] Unknown Speaker 1 (recording):  
 Entertaining, stimulating, provocative. It's Coast to Coast with Art Bell on KOMO News Talk 1000.
 
-[00:54:51] Ross Mitchell:  
+[00:54:51] Ross Mitchell (recording):  
 The Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [00:55:28] Art Bell:  
@@ -979,10 +979,10 @@ Now from KOMO News Talk One Thousand K O M O Seattle's news, traffic, and weathe
 [01:16:39] Jeff French:  
 Good evening, KOMO News. Time eleven twenty nine. I'm Jeff French with this hour's top local stories. We have developing news out of West Seattle tonight. Seattle Police SWAT team at the scene of a standoff on Thirty Fourth Avenue West in West Seattle. Apparently, an arrest warrant was served at a residence, and the man inside decided he did not want to go along with police, so he barricaded himself inside the house. We do understand that heavy equipment has been brought in along with FBI negotiators to try to talk this man out of the standoff. Again, it's on Thirty Fourth Avenue West in West Seattle will continue to follow this story throughout the evening. Assault charges could be filed against a 15-year-old Tacoma boy after he accidentally shot his three-year-old cousin in the chest today. The girl has been upgraded to serious condition at Mary Bridge Children's Hospital in Tacoma. The Immigration and Naturalization Service is also investigating because some of the family members could be illegal aliens. A 29-year-old Sultan man accused of abducting and repeatedly raping a woman over a week's time has been slapped with drug charges. Russell Sturm is accused of possessing methamphetamine and growing marijuana in his home after he surrendered to police following a 21-hour standoff last week. Rape and kidnapping charges are also pending against Sturm, and a state audit of a controversial parking garage invested by the city of Seattle clears the city of any wrongdoing. The audit says Seattle did not give away any public money or violate other laws when it invested in the Pacific Place project. Mayor Paul Schell says the garage is an important component of the revitalization of downtown. The KOMO 24-hour traffic network reports a blocking accident northbound 405 just south of the Maple Valley Highway, State Route 169, two lanes blocked. The exclusive KOMO Weather Center forecast: clouds overnight into tomorrow, with some light rain or drizzle Thursday, into the low 60s for a high tomorrow. News on the hour, the half, or when it breaks. Good evening. I'm Jeff French on KOMO News Talk 1000.
 
-[01:21:45] Unknown Speaker 1:  
+[01:21:45] Unknown Speaker 1 (recording):  
 When news breaks, break in. KOMO News Talk 1000, Seattle's news, traffic and weather station, and the home of Dr. Laura.
 
-[01:22:29] Ross Mitchell:  
+[01:22:29] Ross Mitchell (recording):  
 Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:23:31] Art Bell:  
@@ -1315,10 +1315,10 @@ If you buy a ticket to the Paramount Theater for a show and can't go, do you go 
 [01:46:14] Eric Kirschner:  
 Alaska Airlines defends the restrictions as a way to provide lower fares and says the suit is groundless. A state audit of a controversial parking garage invested by the city of Seattle clears the city of any wrongdoing. The audit says Seattle did not give away any public money or violate other laws while invested in the Pacific Place Project. Back with traffic and weather right after this on KOMO News Talk 1000. Checking the KOMO 24 Hour Traffic Network. No accidents blocking your way. However, plenty of construction. 405 and 522. Once again, repaving projects. There are lane closures there till 5 a.m.  Well, in the forecast, the KOMO Exclusive Weather Center forecast, we've got a chance of a shower once again throughout the evening and into the early morning hours. Look for the high sixty to sixty five for Thursday. Right now, cloudy skies and fifty five degrees in downtown Seattle at KOMO News Talk 1000.
 
-[01:48:14] Unknown Speaker 1:  
+[01:48:14] Unknown Speaker 1 (recording):  
 He's intriguing. He's captivating, and he can stay up really late. It's Coast to Coast with Art Bell on KOMO News Talk 1000.
 
-[01:48:25] Ross Mitchell:  
+[01:48:25] Ross Mitchell (recording):  
 To talk with Art Bell in the kingdom of Nye from outside the U.S. First, dial your access number to the USA. Then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [01:49:22] Art Bell:  
@@ -1522,7 +1522,7 @@ Already, many of the delegates are talking about going back, maybe teaching Engl
 [02:11:52] Eric Kirschner:  
 Mona Locke says she hopes to have further dialogue with Chinese education officials in the near future to keep the information exchange going. And Bothell sixth grader Evan Thomas had no idea how far his note in a bottle would travel. Two years ago, the boy threw a beer bottle into Puget Sound with a note inside, asking whoever finds it to let him know. Well, he got a reply all the way from Spain. In the KOMO 24 hour traffic network, lots of construction around the Sound. Do drive carefully as you come up and approach that in the highways. In the exclusive KOMO Weather Center forecast, increasing low clouds with a low about 53 degrees. Later on for your Thursday, cloudy skies with a chance of light rain or drizzle, and the high 60 to 65. Clouds and 55 in downtown Seattle at KOMO News Talk 1000. News at the top, the bottom, when it breaks. I'm Eric Kirschner on KOMO News Talk 1000, Seattle's news, traffic and weather station.
 
-[02:15:44] Ross Mitchell:  
+[02:15:44] Ross Mitchell (recording):  
 Is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:16:39] Art Bell:  
@@ -1810,7 +1810,7 @@ Well, it feels great. I couldn't be happier. It's I think it's the best job that
 [02:44:40] Eric Kirschner:  
 Westphal replaces George Karl, who was ousted after six seasons as coach of the Sonics. And court papers indicate a police chase that ended with officers firing fatal shots at the suspect was the result of the man attempting to point and fire a shotgun at police. An investigation also showed that 22 full cans of beer were found in Kevin Rangish's car. He was killed June 10 in South Everett after the chase began in Shoreline. Ryan Getchell served prison time for killing five people in a drunken driving accident in 1983, and was cited for numerous traffic violations after his release in 1997. His death is being investigated by a police task force. Back with traffic and weather after this on KOMO News Talk 1000.  In the KOMO 24 hour traffic network, all quiet this morning. Just construction going on throughout the sound. Do drive carefully on I-405 and 5 where repaving projects are going on.  In the exclusive KOMO Weather Center forecast, clouds and we still have a chance of light rain or drizzle right into the morning hours. High sixty to sixty five for your Thursday afternoon. Cloudy skies, fifty three in downtown Seattle at KOMO News Talk 1000. News at the top of the hour, the bottom, or when it breaks. I'm Eric Kirschner on KOMO News Talk 1000, Seattle's news, traffic and weather station. Now Coast to Coast with Art Bell on KOMO News Talk 1000.
 
-[02:47:37] Ross Mitchell:  
+[02:47:37] Ross Mitchell (recording):  
 Kingdom of Nye, from East of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:48:36] Art Bell:  
@@ -2056,7 +2056,7 @@ I estimate the fares could go up $100 to $150 to make that refundable then on al
 [03:10:41] Eric Kirschner:  
 Alaska Airlines defends the restrictions as a way to provide lower fares and says the suit is groundless. In Everett, police have released the name of a man who was shot and killed during an argument yesterday morning. No one has been arrested in the shooting death of 23-year-old Joseph Nagel of Everett. In the KOMO 24-hour traffic network, no accidents to report, but lots of construction going on around the Sound. Do drive carefully. In the exclusive KOMO Weather Center forecast, partly cloudy skies, still chance of light rain or drizzle by morning, and the high 60 to 65 by Thursday afternoon. Cloudy skies, 53 degrees in downtown Seattle. At KOMO News Talk 1000, next news at the top of the hour when it breaks. I'm Eric Kirschner on KOMO News Talk 1000.
 
-[03:14:25] Ross Mitchell:  
+[03:14:25] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222. Now here again is Art.
 
 [03:15:02] Art Bell:  
@@ -2350,7 +2350,7 @@ It struck me that that was unfair. It violates the Consumer Protection Act, and 
 [03:43:58] Eric Kirschner:  
 He's filed a class action lawsuit against Alaska Airlines. Alaska defends its restrictions as a way to provide lower fares and says the suit is groundless. Back with traffic and weather after this on KOMO News Talk 1000. Checking the KOMO 24-hour traffic network. State Patrol says a wide open road for you this morning.  In the exclusive KOMO Weather Center forecast, look for a chance of showers and the high sixty to sixty-five. Cloudy skies and fifty-five degrees in downtown Seattle at KOMO News Talk 1000.
 
-[03:45:35] Unknown Speaker 1:  
+[03:45:35] Unknown Speaker 1 (recording):  
 Entertaining, stimulating, provocative. It's Coast to Coast with Art Bell on KOMO News Talk 1000.
 
 [03:45:42] Ross Mitchell:  
@@ -2857,7 +2857,7 @@ Already, many of the delegates are talking about going back, maybe teaching Engl
 [04:09:20] Eric Kirschner:  
 Mona Locke says she hopes to have further dialogue with Chinese education officials in the near future to keep the information exchange going. In the KOMO 24-hour traffic network, just construction around the sound, lots of repaving projects, no accidents, no disables blocking your path, and your commute should be an easy one. In the exclusive KOMO Weather Center forecast, look for increasing clouds and look for the low between 50 and 55 degrees. The high for Thursday afternoon, 60 Cloudy skies. 51 in downtown Seattle at KOMO News Talk 1000. News at the top and the bottom of the hour when it breaks. I'm Eric Kirschner on KOMO News Talk 1000.
 
-[04:13:00] Ross Mitchell:  
+[04:13:00] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S. First dial your access number to the U.S.A. Then 800-893-0903. If you're a first time caller, call at seven zero two seven eight hundred eight two five five zero three three. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call us at one eight hundred six one eight eighteen five five.
 
 [04:14:11] Art Bell:  
