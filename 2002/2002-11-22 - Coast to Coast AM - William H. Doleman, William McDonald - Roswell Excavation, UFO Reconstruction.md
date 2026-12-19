@@ -1889,7 +1889,13 @@ Yes, sir.
 We don't have a whole lot of time, so I've got to get to it. Wildcard line, you're on the air with Bill McDonald. Hello.
 
 [02:30:15] Caller 1:  
-Yes, sir, Bill. Yes. You spoke earlier of the reptilian nature of the skin of the underarms.
+Yes, sir, Bill.
+
+[02:30:17] William McDonald:  
+Yes.
+
+[02:30:18] Caller 1:  
+You spoke earlier of the reptilian nature of the skin of the underarms.
 
 [02:30:23] Art Bell:  
 Yes.
