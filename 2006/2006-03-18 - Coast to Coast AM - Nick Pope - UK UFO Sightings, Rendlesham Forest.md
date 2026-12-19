@@ -1335,7 +1335,7 @@ And they plotted it out, and it formed the shape of an equilateral triangle, sug
 The quality of the witnesses. There were three total witnesses to it. Is that correct? Actually, seeing it on the ground.
 
 [01:22:28] Nick Pope:  
-Yes, Jim Penniston, John Burrows, and Ed Cabansag.
+Yes, Jim Penniston, John Burroughs, and Ed Cabansag.
 
 [01:22:33] Art Bell:  
 Now, were these military men?
