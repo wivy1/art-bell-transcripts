@@ -2499,14 +2499,11 @@ Yeah, we can measure the rate between them. We know the starting point. We know 
 [03:23:48] Chuck Missler:  
 Right. Well, if it's linear, and that links to the days of Peleg in the books of Genesis, probably, but that's speculation too.
 
-[03:23:55] Caller 20 (Dave):  
-In the Bible,
-
-[03:23:56] Mark Eastman:  
-In Genesis chapter 10, Art, it talks about in the days of Peleg, the earth was divided. We're told prior to that that the earth was gathered all to one in one place. So the notion that the landmass was all together in one place was written about in the Bible 3,500 years ago, and the fact that the landmass was separated was written about in Genesis 10 in the days of Peleg. So it's actually a scientific discovery which was written about 3,400 years before modern scientists discovered and we created its process.
+[03:23:55] Mark Eastman:  
+In the Bible, in Genesis chapter 10, Art, it talks about in the days of Peleg, the earth was divided. We're told prior to that that the earth was gathered all to one in one place. So the notion that the landmass was all together in one place was written about in the Bible 3,500 years ago, and the fact that the landmass was separated was written about in Genesis 10 in the days of Peleg. So it's actually a scientific discovery which was written about 3,400 years before modern scientists discovered and we created its process.
 
 [03:24:25] Art Bell:  
-May be so, as he pointed out, though we know the rate of change.
+But while that may be so, as he pointed out, though we know the rate of change.
 
 [03:24:29] Caller 20 (Dave):  
 Well,

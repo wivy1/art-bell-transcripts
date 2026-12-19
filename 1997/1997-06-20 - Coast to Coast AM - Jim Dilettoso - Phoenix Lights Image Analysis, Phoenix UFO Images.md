@@ -137,7 +137,7 @@ Right. Well, what the actual press story says is that the names are by name. Say
 Now, in other words, she never said there were flares. It was a quote from an Apache helicopter pilot, right? Who said that he had he thought he had seen flares.
 
 [00:13:04] Jim Dilettoso:  
-Correct. And that became a snowball that the National Guard had launched flares. And when this first came up, I spent a lot of time and attention optically studying flares, airplanes, Harrobo, city lights, these lights, etc., etc., in excruciating detail.
+Correct. And that became a snowball that the National Guard had launched flares. And when this first came up, I spent a lot of time and attention optically studying flares, airplanes, Hale-Bopp, city lights, these lights, etc., etc., in excruciating detail.
 
 [00:13:27] Art Bell:  
 All right, let me stop you for one second, and then you can enlarge on that. I just want to tell you my conversation with Richard earlier was that Richard, if you can give me somebody from the National Guard who says I shot, I dropped flares, whatever, I was the pilot, I dropped the flares at such and such a time, then we've got something to talk about. But if we are only going to talk about a press report quoting somebody as saying something, we have nothing. Essentially, we have nothing, and he agreed. I said, so get me that person. If you can find me that person, we'll go on the air and we'll put it on the air.

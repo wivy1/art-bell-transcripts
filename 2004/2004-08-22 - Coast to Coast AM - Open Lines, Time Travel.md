@@ -196,7 +196,7 @@ Hey, how you doing? Alex here in Long Beach, California, on 640 KFI.
 Yes, Alex.
 
 [00:41:09] Caller 4 (Alex):  
-Hey, a little nervous here, so bear with me, okay, you guys. Back in '99, I first started listening to you, I think, late '98 and '99. I moved up to Northern California on my way up to Oregon. I stopped off in a small town right near the Oregon border.
+Hey, I'm a little nervous here, so bear with me, okay, you guys. Back in '99, I first started listening to you, I think, late '98 and '99. I moved up to Northern California on my way up to Oregon. I stopped off in a small town right near the Oregon border.
 
 [00:41:24] Art Bell:  
 Can I get the name of the town?
@@ -208,7 +208,7 @@ Sure. Yreka, California. Actually, it's probably like Bigfoot country. That's wh
 Yes.
 
 [00:41:31] Caller 4 (Alex):  
-Anyway, my story is: I was taking care of my sister's hardware store for the summer, just helping her out. Really slow up there. One day, this old, old gentleman came in. Must have been late '80s, mid '80s, I guess. He kind of walked around the store, kind of picked up shovels, and kind of, you know, looked around. I finally said to him, "Hey, old timer, how you doing?" He walked through. He's like, "Well, you know, this is this what makes the story so real for me, at least." And I've never called you before, and never actually really shared with the story with anybody else other than you and maybe a couple friends, and he said, "Well, not much. And take care of my sister that's dying. My wife, she's dying too. You know, in the valley nearby." I was like, "Oh." And since he had like an old Air Force type looking jacket on. Have you ever seen those old jackets the old timers wear from like a long time ago? They wear the hats with it and stuff.
+Anyway, my story is: I was taking care of my sister's hardware store for the summer, just helping her out. Really slow up there. One day, this old, old gentleman came in. Must have been late '80s, mid '80s, I guess. He kind of walked around the store, kind of picked up shovels, and kind of, you know, looked around. I finally said to him, "Hey, old timer, how you doing?" He walked through. He's like, "Well, you know, this is this what makes the story so real for me, at least." And I've never called you before, and never actually really shared with the story with anybody else other than you and maybe a couple friends, and he said, "Well, not much. I'm taking care of my sister that's dying. My wife, she's dying too. You know, in the valley nearby." I was like, "Oh." And since he had like an old Air Force type looking jacket on. Have you ever seen those old jackets the old timers wear from like a long time ago? They wear the hats with it and stuff.
 
 [00:42:22] Art Bell:  
 Yeah.
@@ -644,7 +644,7 @@ Then it moved over to where my wife was and it just stared at her. About this ti
 Yes.
 
 [01:12:06] Caller 8 (Wayne):  
-She got up, and her eyes get big as saucers, and she screams, and she dives underneath the covers, and she- and I ask, "What did you see?" And he said, "There's a clown at the foot of the bed." And so I became kind of angry at this point, and I got up, and I went to squeeze the clown's neck, and right when I went to squeeze the clown's neck, there was nothing there. It disappeared.
+She got up, and her eyes get big as saucers, and she screams, and she dives underneath the covers, and she- and I asked her, "What did you see?" And she said, "There's a clown at the foot of the bed." And so I became kind of angry at this point, and I got up, and I went to squeeze the clown's neck, and right when I went to squeeze the clown's neck, there was nothing there. It disappeared.
 
 [01:12:31] Art Bell:  
 I want you to make sure and try and call George and tell him this story. He loves clown stories, so plant that one on him. All right, that's a good one. I appreciate your calls, sir. Thank you. Right, take care. And so he gave the clown a good old choke. That is indeed kind of a weird story. What do you make of all this? These things that happen to people that we're hearing on the air, these things that cannot be explained, these things that I don't know. You say, "Well, he's crazy as a loon," but you know, these people are not. I mean, in this case, we have two witnesses. So, what was that? An apparition, spirit, something manifested from his own mind or that of his sleeping wife? Well, who knows? East of the Rockies, you're on the air. Hi.

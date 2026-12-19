@@ -3218,7 +3218,7 @@ Good morning, Art. Tim in Denver. Hi, country.
 Hi, Tim.
 
 [02:47:25] Caller 33 (Tim):  
-We've been getting the snow most tonight.
+We've been getting the snow most of the night.
 
 [02:47:28] Art Bell:  
 Really?

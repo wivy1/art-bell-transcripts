@@ -175,7 +175,7 @@ Well, I mean, to answer the question, I guess in the best way I know how, is the
 You don't think there's anything about the emotional aspect of a woman's personality that would tend to bring on more tells, or I don't know, something?
 
 [00:16:48] Chris Moneymaker:  
-Well, they can be as crafty as we can, if not craftier. So, you know, sort of tough. The only thing difference I can see with the women I've played with versus the men is just men in general are more aggressive. They'll you know they'll bet with they'll play more aggressive poker in general, and some women will, but most of them I've played with, I'm not saying all, but they'll tend to sit back more and wait for the hands a little bit more.
+Well, they can be as crafty as we can, if not craftier. So, you know, that's sort of tough. The only thing difference I can see with the women I've played with versus the men is just men in general are more aggressive. They'll you know they'll bet with they'll play more aggressive poker in general, and some women will, but most of them I've played with, I'm not saying all, but they'll tend to sit back more and wait for the hands a little bit more.
 
 [00:17:09] Art Bell:  
 All right. Well, in the old poker, it was all about the cards you had. I mean, yeah, there was some bluffing, but in the new poker, it seems like it's all about aggressiveness and how much you can scare the other guys.
