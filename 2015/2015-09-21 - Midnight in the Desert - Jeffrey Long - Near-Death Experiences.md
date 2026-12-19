@@ -603,7 +603,10 @@ Thank you. Take care. Another really, really remarkable story, Doctor.
 Yeah, really is very typical that they're told it's not your time, often by you know a spiritual being there, and that there is purpose on of their earthly life. I hear that over and over in near death experience accounts, and I think that's a hugely important message to all of us. And by the way, the descriptions there were scenes from the future, and I just pulled up our most recent survey data. It's unusual, but not rare. In my most recent survey, I asked directly, "Did scenes from the future come to you?" And 5.7% of people that had a near death experience said they saw scenes from the world's future, and another 9% said scenes from my personal future. So, again, unusual but not rare, and remarkable to think that they may have evidential observations of that which may come to pass on this earth.
 
 [01:31:43] Art Bell:  
-Wow, that's just a wow! I don't know what else to say. Both those stories that we got, just amazing, incredible stuff. I'm Art Bell. Doctor, Welcome back.
+Wow, that's just a wow! I don't know what else to say. Both those stories that we got, just amazing, incredible stuff. I'm Art Bell.
+
+[01:31:52] Art Bell:  
+Doctor, welcome back.
 
 [01:31:55] Jeffrey Long:  
 Yeah, welcome back to this fascinating show, Art.
