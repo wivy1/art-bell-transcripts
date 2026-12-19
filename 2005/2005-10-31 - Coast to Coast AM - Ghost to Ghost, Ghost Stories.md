@@ -684,7 +684,7 @@ So I went over and walked into the bathroom, and you know, got my stuff, and I s
 [00:38:38] Art Bell:  
 Children, again, children.
 
-[00:38:42] Art Bell:  
+[00:38:53] Art Bell:  
 Good morning, everybody. It's your program, and therefore directly to the lines we go. First-time caller line, you're on the air. Good morning.
 
 [00:39:04] Caller 7 (Mike):  

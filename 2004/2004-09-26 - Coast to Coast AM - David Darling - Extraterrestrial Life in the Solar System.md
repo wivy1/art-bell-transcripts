@@ -1330,7 +1330,7 @@ Yeah, you can change the world, and you're immortal and everything. You know, bu
 Well, you know, the Romans were top dogs. Now my point is that I'm reading all of these stories every week, and these seem like big stories. You know, Antarctic glaciers melting, ice floes falling apart, and the North. You know, polar bears disappearing. I'm reading all these stories every week, and but I'm not seeing them on the ABC Evening News, CBS Evening News, NBC.
 
 [01:25:07] David Darling:  
-Not on our doorstep yet. And you know, it's not on our doorstep. You know, it is.
+It's not on our doorstep yet. And you know, it's not on our doorstep. You know, it is.
 
 [01:25:11] Art Bell:  
 Well, it depends on how you consider our doorstep. Is our doorstep begin? You know, on the east coast or the west coast?
