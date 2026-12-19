@@ -811,7 +811,7 @@ Really?
 Sure.
 
 [00:51:57] Art Bell:  
-You know, I wonder. I've been wondering why internet gambling is legal. I don't. You have any thoughts on that?
+You know, I wonder. I've been wondering why internet gambling is legal. Do you have any thoughts on that?
 
 [00:52:07] Caller 17 (Ben):  
 I have no idea.
@@ -1386,7 +1386,10 @@ Well. Let me tell you, hon. If something like that happened, I would be one very
 Awesome, wonderful. Well, good luck with your baby, and happy New Year to you and Airyn. And thanks. Bye.
 
 [01:37:08] Art Bell:  
-Okay, bye bye. I would be one excited guy if that occurred. You remember when Ross Perot ran, and I'm talking about before he sort of quit and then came back, disappointing everybody. I was so excited, not because Ross was such great shakes. I just thought he would go to Washington and he would just shake the hell out of everybody. And I'm always hoping that a candidate like that will come along. All right, folks, we're going to take a break here. I think we're going to take a break here. Yes, there is the break music, and we'll be back with more predictions right after. Right after this, the official prediction show, actually the second of the prediction shows for 2007, and we're going to plunge right back into it in a moment and try and well, let's see, we're at number 86, so we're kind of on track to get this all done and get about the normal number of predictions for two shows that we get. I'm Art Bell. Stay right where you are. The predictions continue. Following the program tonight, as every year, these predictions will go into the Bell family vault to be pulled out yet next year and reviewed, and hopefully, we'll be clapping because you have done so well. On the first time caller line, Bud from Battle Creek, Michigan. Your turn.
+Okay, bye bye. I would be one excited guy if that occurred. You remember when Ross Perot ran, and I'm talking about before he sort of quit and then came back, disappointing everybody. I was so excited, not because Ross was such great shakes. I just thought he would go to Washington and he would just shake the hell out of everybody. And I'm always hoping that a candidate like that will come along. All right, folks, we're going to take a break here. I think we're going to take a break here. Yes, there is the break music, and we'll be back with more predictions right after. Right after this.
+
+[01:37:53] Art Bell:  
+The official prediction show, actually the second of the prediction shows for 2007, and we're going to plunge right back into it in a moment and try and well, let's see, we're at number 86, so we're kind of on track to get this all done and get about the normal number of predictions for two shows that we get. I'm Art Bell. Stay right where you are. The predictions continue. Following the program tonight, as every year, these predictions will go into the Bell family vault to be pulled out yet next year and reviewed, and hopefully, we'll be clapping because you have done so well. On the first time caller line, Bud from Battle Creek, Michigan. Your turn.
 
 [01:38:41] Caller 35 (Bud):  
 Hello. Hi. I this you know I've been lucky. This is the third year in a row I've been lucky enough to get you on these prediction shows.
@@ -2348,7 +2351,7 @@ Okay, first of all, congratulations on the forthcoming birth of your baby daught
 Oh, think it'll be a daughter. You think, huh?
 
 [02:31:03] Caller 56 (Brenda):  
-Oh yeah, you're gonna.
+Oh yeah, you're gonna have a little baby girl.
 
 [02:31:04] Art Bell:  
 Well, if it is, her name is gonna. Let me tell you, she was conceived in Hong Kong.

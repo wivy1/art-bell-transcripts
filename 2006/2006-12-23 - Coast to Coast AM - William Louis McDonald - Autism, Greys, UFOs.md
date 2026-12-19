@@ -656,7 +656,7 @@ Derrel Sims did an interview, and I don't remember if it was with you or George,
 Well, that's fine, but whether it's you or it's Derrel, it's not the New York Times front page. It's not the CBS Evening News lead story.
 
 [01:50:15] William Louis McDonald:  
-Katie Couric doing something with this? She has a free speech segment. I'll be happy to, you know, sit there and talk about this for, you know, forty seconds. I would love to do the free speech segment, you know, on Katie Couric's broadcast.
+Why isn't Katie Couric doing something with this? She has a free speech segment. I'll be happy to, you know, sit there and talk about this for, you know, forty seconds. I would love to do the free speech segment, you know, on Katie Couric's broadcast.
 
 [01:50:30] Art Bell:  
 I mean, when it gets down to one in one hundred and sixty-six births, it's a it's a change in all of humanity, Bill. That requires more than just Bill McDonald or anybody else you've named. It requires international attention.
@@ -933,10 +933,13 @@ Oh yeah, he lives with me. He has severe depression, a learning disorder, and he
 Well, that's because a lot of people don't want to apply resources, and a lot of people are not only afraid of anything related to mental illness. They apply things to mental illness that are not, and they are revulsed and disgusted by this kind of thing, and they don't want to help. I have people wanting to beat me up because of the way my child acts in a Walmart parking lot. People don't react well to this sort of thing.
 
 [02:19:55] Art Bell:  
-Yeah, you you mentioned that, and I I can easily understand what you're talking about and the hell that you must be going through, Bill. Hold tight, we're at the bottom of the hour. What a night this has been. I I don't know if you came in in the middle of this. You you might be struggling with it, but If you've been here the whole time, I don't see how you cannot understand the gravity of the situation. I'm Art Bell. Howdy, everybody. Bill McDonald is my guest, and for my money, he's made way too much sense tonight. As I said, going into the break, if you joined us midway or three quarters of the way through the program, you probably are wondering what it's all about. It's about autism, with a possible connection to those who are visiting us from the future. The numbers, the autistic children, number of them, the numbers is mind-boggling. Nineteen ninety-six, one in ten thousand births. The year two thousand, one in five thousand births had doubled. The year two thousand and six, one in one hundred and sixty six births. So, what did it do then, and where is it going? That's a change in all of humanity. Bill McDonald will be back for your calls in a moment. Bill McDonald has a book called Oasis Earth Hypothesis, and I would think you can probably pick it up at Amazon or your favorite bookstore. Generally available.
+Yeah, you you mentioned that, and I I can easily understand what you're talking about and the hell that you must be going through, Bill. Hold tight, we're at the bottom of the hour. What a night this has been. I I don't know if you came in in the middle of this. You you might be struggling with it, but If you've been here the whole time, I don't see how you cannot understand the gravity of the situation. I'm Art Bell. Howdy, everybody. Bill McDonald is my guest, and for my money, he's made way too much sense tonight. As I said, going into the break, if you joined us midway or three quarters of the way through the program, you probably are wondering what it's all about. It's about autism, with a possible connection to those who are visiting us from the future. The numbers, the autistic children, number of them, the numbers is mind-boggling. Nineteen ninety-six, one in ten thousand births. The year two thousand, one in five thousand births had doubled. The year two thousand and six, one in one hundred and sixty six births. So, what did it do then, and where is it going? That's a change in all of humanity. Bill McDonald will be back for your calls in a moment.
+
+[02:21:37] Art Bell:  
+Bill McDonald has a book called Oasis Earth Hypothesis, and I would think you can probably pick it up at Amazon or your favorite bookstore. Generally available.
 
 [02:21:47] William Louis McDonald:  
-Sorry, it's not yet published.
+I'm sorry, it's not yet published.
 
 [02:21:49] Art Bell:  
 Not yet published.
