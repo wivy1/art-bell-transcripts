@@ -214,7 +214,7 @@ I've encountered many mysterious things, coincidences, or whatever you know. How
 That's true. Well, how do you define magic? As that as things yet to be understood?
 
 [00:30:06] Todd Robbins:  
-Yes, yeah, I would, yes, exactly. Because we, though we may love a mystery, people want answers, and that's where the problem comes in. When you settle for easy, comfortable answers that feel good, but might not be true, and there's a number of people out there who will be more than willing to deceive you to take your money on many levels and provide you with answers. And that's where, then, that's where we get into a whole area that just you kind of scratch your head and say, why are people believing this stuff?
+Yes, yeah, I would, yes, exactly. Because we, though we may love a mystery, people want answers, and that's where the problem comes in. When you settle for easy, comfortable answers that feel good, but might not be true, and there's a number of people out there who will be more than willing to deceive you to take your money on many levels and provide you with answers. And that's where, then, that's where we get into a whole area that just you kind of scratch your head and say, why, why are people believing this stuff?
 
 [00:30:46] Art Bell:  
 And I say it all the time.
@@ -232,7 +232,7 @@ Exactly, and that's what you know keeps me going is wondering what tomorrow is g
 Have you seen it?
 
 [00:31:44] Todd Robbins:  
-I haven't. I but I'm going to take a look at that as soon as we finish here tonight.
+I haven't. I- but I'm going to. I'm going to take a look at that as soon as we finish here tonight.
 
 [00:31:49] Art Bell:  
 Okay. So you don't have a computer in front of you right now.
@@ -986,7 +986,7 @@ Yeah,
 I the range of comments is astounding. Astounding. "Worst thing you ever did, Art, turning off your show, first time ever. WTF?" Then "That's awesome, Radio Gold." "Oh my God, that's so not okay." And you know it goes on and on and on. It's either "Radio Gold, God, that was great," or, you know, "I'm going to turn you off," and too late, buddy. You can't unhear that, or if you go to the website, you can't unsee it once you've seen it. So,
 
 [01:27:05] Todd Robbins:  
-What you said about pickles early on, you know, at the top of the show, it said, you know, if you know, tune in tomorrow night, and you know, there'll be something different. I guarantee it's a ever changing landscape.
+Well, you know, it's what you said about pickles early on, you know, at the top of the show, it said, you know, if you know, tune in tomorrow night, and you know, there'll be something different. I guarantee it's a ever changing landscape.
 
 [01:27:20] Art Bell:  
 Oh, that's for sure. That's what we do here. So, why do you like the dark and the mysterious and the stuff that you can't ever like unsee or unhear? Why?
@@ -998,10 +998,10 @@ Well, because it's you know, I- you were talking about this earlier. It's things
 I know
 
 [01:28:59] Todd Robbins:  
-They want to see.
+They want to see it.
 
 [01:29:00] Art Bell:  
-I know. They don't admit it, but yes, they want to see it. Now,
+I know, I know. They don't admit it, but yes, they want to see it. Now,
 
 [01:29:04] Todd Robbins:  
 Yeah,
@@ -1124,7 +1124,7 @@ Good question.
 Yes, I had a show we did off Broadway called Play Dead, and that closed down. And we've toured that around. We're actually going to be opening that in Las Vegas, but in New York, I'm one of the regular performers and actually one of the producers of New York's longest running magic show called Monday Night Magic. It is every Monday night at the Players Theatre in Greenwich Village. You can find out more information at `MondayNightMagic.com`.
 
 [01:38:17] Caller 1 (John):  
-All right, great. Now, one other thing, I was with the NYPD for about twenty-five years, and I do agree with what you said regarding people having a macabre part of their, you know, internally, definitely inside them, because I've been to enough accident scenes and everything else where people just want to look and see everything that's going on.
+All right, great, great. Now, one other thing, I was with the NYPD for about twenty-five years, and I do agree with what you said regarding people having a macabre part of their, you know, internally, definitely inside them, because I've been to enough accident scenes and everything else where people just want to look and see everything that's going on. How horrific it looks.
 
 [01:38:37] Art Bell:  
 That's right.
@@ -1316,7 +1316,7 @@ Yeah,
 It's probably- Yeah, it's just there's it's it is with along the lines of glass eating. It is the most dangerous thing to do. The thing about it is that if you do it and you're having trouble, you can stop. Whereas once you swallow the glass, you don't have that option any longer.
 
 [01:51:03] Art Bell:  
-Well, that's true. There's a rumor that Anton LaVey, founder of the Church of Satan, and I've had somebody on from that church, sent you a fan letter.
+Well, that's true. There's a rumor that Anton LaVey, founder of the Church of Satan, and I've had somebody on from that church, has sent you a fan letter?
 
 [01:51:14] Todd Robbins:  
 Yeah, I did a instructional video. There was so much bad information out there about sideshow stunts.
@@ -1884,10 +1884,10 @@ Oh, I've said Macbeth. I've whistled. I've said good luck to people. Yeah. Just 
 Okay. And my other question was: Did you see the Jack Cassidy episode on Columbo where he played the Great Santini?
 
 [02:20:43] Todd Robbins:  
-Yes, yes. That was that's a wonderful episode, and it was set in a place that was like the Magic Castle. Wasn't the Magic Castle itself, but it was set in a nightclub that was very similar. And that was a great one, and that was a lot of fun. And I believe one of the members of the Magic Castle, one of the early members was a consultant on that and helped them script that. But I remember him doing that because he was just a wonderful actor and he was perfect to play the role of this grand and inglorious magician and murderer.
+Yes, yes. That was that's a wonderful episode, and it was set in a place that was like the Magic Castle. Wasn't the Magic Castle itself, but it was set in a nightclub that was very similar. And that was a great one, and that was a lot of fun. And I believe one of the members of the Magic Castle, one of the early members was a consultant on that and helped them script that. But I remember him doing that because he was just a wonderful actor and he was perfect to play the role of this grand and glorious magician and murderer.
 
 [02:21:16] Art Bell:  
-Exactly. All right, caller, thank you very much. Let's go to somebody carries the handle of Danny. Hello, Danny.
+Exactly. All right, caller, thank you very much. Let's go to somebody who carries the handle of Danny. Hello, Danny.
 
 [02:21:24] Caller 10 (Danny):  
 Hello.

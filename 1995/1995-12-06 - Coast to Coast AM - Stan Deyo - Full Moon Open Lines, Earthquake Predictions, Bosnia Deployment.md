@@ -18,7 +18,7 @@ I want to caution you, as you hear what you're about to hear, that what you're h
 “Dear Art. As you are aware, Japan's Kuril Islands-that's K-U-R-I-L Islands-were hit with a magnitude 8.0 earthquake this week. Now it's underlined. This is the first of four events I have predicted for the time frame beginning in December of 1995. See Earth Changes Report, three of 95. That would have been March. He goes on and signals the beginning of my third four quake scenario for 1995. Events will now progress quickly. On Friday, December 8, 1995, I will be releasing a press and media update to this prophecy, including potential events that I see occurring in the U.S. as part of this scenario. I promise to keep you informed on any updates, and I will send you the latest release on Friday, the eighth, at 9 a.m. Eastern Time. I regret my health is such I cannot appear on your program due to its late airtime. Five years of visions has taken its toll. I can, if you wish, discuss this update for up to an hour with you, via phone at 10 a.m. or 2 p.m. Eastern on the eighth, that's Friday, which, if appropriate for you and your listeners, could be rebroadcast on your Friday night, Saturday morning coast-to-coast show. He goes on. I do not wish to alarm anyone, but I sense we are very close to major geological events occurring in the U.S. and elsewhere. Since both of my earlier four-quake scenarios have occurred, let me say that again. Since both of my earlier four-quake scenarios have occurred in sequence and on time, I can only assume the potential now exists. The complete four-quake scenario, which has just begun, may now occur. Even if the percentage of such an event occurring is low, I would still feel that everyone in high-risk areas should be prepared. No different than if a hurricane warning were posted. I pray the visions I'm seeing now are wrong. If it should turn out to be so, those who got prepared will be better prepared for when it does occur. The scientific community and myself are no longer so far apart in our predictions. The only difference between us now is the time frame and extent of damage. Sincerely, Gordon Michael Scallion.” We'll be right back.
 
 [00:21:03] Art Bell:  
-Top of the morning, everybody. Two hundred and forty-one affiliates now strong across the nation, and if I could tell you all the secrets I knew, and the cities we're going to soon, did it blow your mind? Does mine? Well, there is a full moon up there, and about twenty-five minutes, it is officially full. So, this was just great time-a great time to drop all this on you from Gordon Michael Scallion. I would be, of course, interested in your comments on it. Again, I say it is prophecy, and as such, you know, you've got to take it with a grain of salt. However, maybe we'll get into what my, you know, I've had all day long to think about what he just told us in this fax, and those of you that have been following what he's had to say over the time I've been interviewing him, you know what this means. And I've done a lot of thinking about it personally all day long, and I have come to some of my own conclusions on a personal basis. East of the Rockies, you're on the air. Hello.
+Top of the morning, everybody. Two hundred and forty-one affiliates now strong across the nation, and if I could tell you all the secrets I knew, and the cities we're going to soon, it'd blow your mind. Does mine. Well, there is a full moon up there, and about twenty-five minutes, it is officially full. So, this was just great time-a great time to drop all this on you from Gordon Michael Scallion. I would be, of course, interested in your comments on it. Again, I say it is prophecy, and as such, you know, you've got to take it with a grain of salt. However, maybe we'll get into what my, you know, I've had all day long to think about what he just told us in this fax, and those of you that have been following what he's had to say over the time I've been interviewing him, you know what this means. And I've done a lot of thinking about it personally all day long, and I have come to some of my own conclusions on a personal basis. East of the Rockies, you're on the air. Hello.
 
 [00:22:20] Caller 1:  
 Ah, hi. I'd like to speak with Art Bell, if I can.
@@ -57,7 +57,7 @@ I'm calling from KTRH.
 Houston.
 
 [00:22:38] Caller 1:  
-Yes, sir. And I'm an over-the-road truck driver. I don't get to listen to you very often. The last time I listened, you had a I can't remember the gentleman's name, a philanthropist, Tom, that was talking about the fusion cold pack.
+Yes, sir. And I'm an over-the-road truck driver. I don't get to listen to you very often. The last time I listened, you had a I can't remember the gentleman's name, a philanthropist on, that was talking about the fusion cold pack.
 
 [00:22:54] Art Bell:  
 That would have been a physicist.
@@ -89,7 +89,7 @@ All right, sir. Thank you. A lot of people were really fascinated with that, and
 Sunday, December 24th, in other words, Christmas Eve. Dreamland will re-air the Whitley Strieber program. So Whitley Strieber on Sunday, December 24th. On coast to coast AM Monday, Christmas night or Christmas day, if you will, I'll be off. We will air re-air the interview we did with Harry Browne, the Libertarian Party hopeful. Dreamland Sunday, December 31st, the following week, we will re-air the show we did on dreams with Dr. Gillian Holloway. Then coast to coast Monday, New Year's Day. Again, I am off, and we will re-air the show with Wayne Green that so many of you wanted to hear. So that is the schedule for me through the holidays. I work most holidays, with the exception of Christmas and New Year's, and I get a three-day holiday each one of those weeks. And I am looking forward to it, assuming Nevada remains planted in roughly the same area it is now. Wildcard line, you're on the air. Hi. Hello. Goodbye. First time caller line, you're on the air. Good morning. Hello.
 
 [00:25:58] Caller 2:  
-Hi, Art. Hello. Hey, this really great to talk to you. Just gotta say that I love you, and you're really hot, man. We just love the hell out of you.
+Hi, Art. Hello. Hey, this is really great to talk to you. Just gotta say that I love you, and you're really hot, man. We just love the hell out of you.
 
 [00:26:07] Art Bell:  
 Where are you?
@@ -101,7 +101,7 @@ I'm right outside of Portland, KEX.
 Well, thank you for all that. What's on your mind?
 
 [00:26:13] Caller 2:  
-Well, boy, I tell you this, Gordon Michael Scallion, and and what's going on with the quickening and everything. I just have to be excited about it. All I know it's going to be some rough stuff that we're going to have to go through. But I believe that the change is imminent, and it's exactly what we need.
+Well, boy, I tell you, this is Gordon Michael Scallion, and and what's going on with the quickening and everything. I just have to be excited about it. All I know it's going to be some rough stuff that we're going to have to go through. But I believe that the change is imminent, and it's exactly what we need.
 
 [00:26:32] Art Bell:  
 I don't feel that way.
@@ -203,7 +203,7 @@ Good morning, Art. Hi, Tim in Denver. How are you doing this morning?
 Just fine, Tim.
 
 [00:33:27] Caller 4 (Tim):  
-Great. I want to make two comments. First of all, the same morning that you watched Apollo 13, I also had rented it and watched it as soon as I got off work at six in the morning. And I wanted to go back to the point they made when everything was kind of breaking down, and one of the gentlemen says in NASA control how things were just falling apart, things couldn't be any worse than that. And the other gentleman says, on the contrary, I think this will be NASA's finest hour. Do you remember that part?
+Great. I want to make two comments. First of all, the same morning that you watched Apollo 13, I also had rented it and watched it as soon as I got off work at six in the morning. And I wanted to go back to the point they made when everything was kind of breaking down, and one of the gentlemen says in NASA control how things were just falling apart, things couldn't be any worse than that. And the other gentleman says, on the contrary, I think this will be not NASA's finest hour. Do you remember that part?
 
 [00:34:03] Art Bell:  
 Well, you got it a little wrong. He said, on the contrary, I don't think things are falling apart. I think it will be NASA's finest hour.
@@ -245,7 +245,7 @@ Oh, yes, sir.
 Very good.
 
 [00:38:13] Caller 5:  
-Anyway, I just had a few comments to make. I was wondering what you think about the weather this year.
+Anyway, I just had a few comments to make. I was wondering what do you think about the weather this year.
 
 [00:38:22] Art Bell:  
 Well, the people to ask would be in Alaska, and I asked them last night, and I got about 20 faxes after I went off the air, saying something is radically wrong with the weather here. Yeah, it's cold, cold, 20 degrees below, but they've got almost no snow on the ground.
@@ -329,13 +329,16 @@ And yeah, I don't necessarily deny that I may feel that, but I may be affected. 
 Good morning, Art.
 
 [00:48:46] Art Bell:  
-How you doing?
+Hi.
+
+[00:48:46] Caller 7 (Mike):  
+How are you doing?
 
 [00:48:47] Art Bell:  
 I'm just fine.
 
 [00:48:48] Caller 7 (Mike):  
-All right, this is Mike again from Portland. Talked to you last night. I'll talk to you today.
+All right, this is Mike again from Portland. Talked to you last night. I want to talk to you today.
 
 [00:48:53] Art Bell:  
 Okay, Mike.
@@ -347,7 +350,7 @@ So how are we doing?
 We already covered that.
 
 [00:48:56] Caller 7 (Mike):  
-Okay. Well, you caught me on when we were talking about that Bigfoot last night. I don't mean to be on the thing forever, but you were talking about when you were Boy Scout. You know, you asked me if I'd seen any Bigfoot, and I said no. And you asked about if they gobbled one up. There's never been any reports of anyone being any Boy Scouts missing in the woods.
+Okay. Well, you caught me on when we were talking about that Bigfoot last night. I mean, I don't mean to be on the thing forever, but you were talking about when you were a Boy Scout. You know, you asked me if I'd seen any Bigfoot, and I said no. And you asked about if they gobbled one up. There's never been any reports of anyone being any Boy Scouts missing in the woods.
 
 [00:49:18] Art Bell:  
 Boy Scouts are Bigfoot food, sir.
@@ -356,7 +359,7 @@ Boy Scouts are Bigfoot food, sir.
 By whose by whose rights?
 
 [00:49:24] Art Bell:  
-They eat them. They spit the merit badges out and gobble them down.
+They eat them, and they spit the merit badges out and gobble them down.
 
 [00:49:28] Caller 7 (Mike):  
 Who said that?
@@ -440,7 +443,7 @@ I heard some lady had called in earlier. In fact, I've been trying to get a hold
 Oh, I see. Well, you know, should we ever meet, why, I'd be glad to autograph it for you.
 
 [00:51:22] Caller 8:  
-Okay, I was just hoping there was some way I could get an autograph.
+Okay, I was just hoping there was some way I could get an autograph on it.
 
 [00:51:24] Art Bell:  
 Well, yeah, we're talking about, you know, we're talking about maybe doing a signing someplace. So we'll see.
@@ -452,13 +455,13 @@ Yeah, that was that deal you were talking about about all the four personalities
 No, no, I mentioned that last night. That is going to occur in Las Vegas, I think, in January. Sponsored by KVEG in Las Vegas, but no, I don't know that that will be it.
 
 [00:51:48] Caller 8:  
-No.
+Oh.
 
 [00:51:49] Art Bell:  
 Okay, so we'll we'll get it done. I'm sure one of these days.
 
 [00:51:52] Caller 8:  
-One other thing you were talking about last night-you don't really have any love for rabbits.
+One of the things you were talking about last night, you don't really have any love for rabbits.
 
 [00:51:56] Art Bell:  
 No. None.
@@ -488,7 +491,7 @@ Yes, my name is Rob. I'm calling you from Charlotte, North Carolina.
 Ah, yes, sir. How you doing?
 
 [00:53:29] Caller 9 (Rob):  
-Ah, pretty good. I'm picking up on WJR out of Detroit.
+Ah, pretty good. I'm picking you up on WJR out of Detroit.
 
 [00:53:33] Art Bell:  
 Boy, I'll tell you, that's a big signal. And
@@ -500,13 +503,13 @@ I'm in my car on my cellular phone.
 I can tell.
 
 [00:53:37] Caller 9 (Rob):  
-I thought I'd throw that in. I was just talking about. Okay, there was a remark I heard you make last night about a guy called in was talking about Michael News.
+I thought I'd throw that in. I was just talking about. Okay, there was a remark I heard you make last night about a guy called in was talking about Michael New.
 
 [00:53:46] Art Bell:  
 That's right.
 
 [00:53:47] Caller 9 (Rob):  
-Talking about how you know he was. You know, you didn't agree with that because he was not following a lawful order.
+He was talking about how, you know, he was... You know, he didn't agree with that because he was not following a lawful order.
 
 [00:53:53] Art Bell:  
 That's correct.
@@ -533,7 +536,7 @@ But sir, but sir, sir, you are confusing, sir. You're confusing the way you say 
 Yeah, but you don't get the same people that put us in the mess we're in to get us out of it. The the people that the people that fired at the British soldiers in Lexington were breaking the law, but they got our country, they got the people, the colonists out from under the king's rule.
 
 [00:55:04] Art Bell:  
-Look, if Michael knew wants to do it the way he's doing it, that's fine. He can do it, and he will get exactly what you get when you disobey orders in the military: a court martial. So he will get his day in court.
+Look, if Michael New wants to do it the way he's doing it, that's fine. He can do it, and he will get exactly what you get when you disobey orders in the military: a court martial. So he will get his day in court.
 
 [00:55:18] Caller 9 (Rob):  
 Yeah. Well, I didn't mean to call him. Give you a hard time. I love your show.
@@ -557,7 +560,7 @@ Well, I appreciate your call.
 I love your show, and you have a good evening.
 
 [00:55:44] Art Bell:  
-Thank you. I am a, I'm an ex-military person. I know what it means to follow lawful orders, and I do not agree with the UN. I do not agree with our participation. I don't want our men under command of anybody else. Thank you very much. They need to be under the command of American officers. I agree with that, but I am able in my head to separate that. the United States has made lawful treaties with member nations of the UN. They are lawful treaties. They are the law of the land. When Michael News said he would not adorn that on his uniform, which he was ordered to, he was breaking a portion of the UCMJ that says you will, you will obey lawful orders. And by God, it was lawful. Now, if you don't think it's lawful, you're out here in the private sector. Maybe you have a chance to change it. You get on the phone to Congressman or your senator and tell us to get the hell out of those treaties. To vote to get us out of those treaties, the proper way is for you to do it, for whoever doesn't like it to do it, not for Michael New to do it. First time caller line, you're on the air.
+Thank you. I am a, I'm an ex-military person. I know what it means to follow lawful orders, and I do not agree with the UN. I do not agree with our participation. I don't want our men under command of anybody else. Thank you very much. They need to be under the command of American officers. I agree with that, but I am able in my head to separate that. the United States has made lawful treaties with member nations of the UN. They are lawful treaties. They are the law of the land. When Michael New said he would not adorn that on his uniform, which he was ordered to, he was breaking a portion of the UCMJ that says you will, you will obey lawful orders. And by God, it was lawful. Now, if you don't think it's lawful, you're out here in the private sector. Maybe you have a chance to change it. You get on the phone to Congressman or your senator and tell us to get the hell out of those treaties. To vote to get us out of those treaties, the proper way is for you to do it, for whoever doesn't like it to do it, not for Michael New to do it. First time caller line, you're on the air.
 
 [00:57:13] Caller 10:  
 Hi, is this Art Bell?
@@ -641,7 +644,7 @@ Hey, you know, you got to watch the quickening. You got to watch how many passpo
 Really?
 
 [01:08:32] Caller 12 (Joe):  
-Yeah. Because that's where if I ever didn't get any money, I'm gonna go to Switzerland, and live out my life.
+Yeah. Because that's where if I ever tend to get any money, I'm gonna go to Switzerland, and live out my life.
 
 [01:08:39] Art Bell:  
 Live out your life in Switzerland.
@@ -703,7 +706,13 @@ I beg your pardon?
 I said I can feel your what you're feeling over the radio.
 
 [01:10:59] Art Bell:  
-Well, then. No, it isn't.
+Well, then...
+
+[01:11:00] Caller 13:  
+Really weird.
+
+[01:11:01] Art Bell:  
+No, it isn't.
 
 [01:11:02] Caller 13:  
 Yes, it is.
@@ -715,19 +724,16 @@ No, it isn't. I intend for you to be able to feel what I'm feeling.
 You do?
 
 [01:11:07] Art Bell:  
-Sure. I
+Sure.
 
 [01:11:08] Caller 13:  
-Mean, like you send out psychic messages on purpose just so I will feel your feelings?
+You mean, like you send out psychic messages on purpose just so I will feel your feelings?
 
 [01:11:12] Art Bell:  
 No, I say things in a specific tone and a way to convey my feelings.
 
-[01:11:18] Caller 13:  
-It's
-
 [01:11:18] Art Bell:  
-Part of what I do.
+It's part of what I do.
 
 [01:11:19] Caller 13:  
 Different. This is different.
@@ -817,7 +823,7 @@ Yeah.
 And as you're well aware, also, I think what Schwartzkopf says is true: that the United States is rapidly becoming overextended, we we we have.
 
 [01:14:17] Art Bell:  
-That's a different... no, no, sir. All right, thank you. Look, that's a different argument. You're drifting all over the place there. It's a different argument. What I said is that Michael knew had a lawful order, and he disobeyed it. And he's in the military. And if you want to change that, then change the treaties that make it a lawful order. You don't do that inside the military as a ground pounder. You understand? This is what I I just somehow I can't get through to people. When you hold up your hand, you go into the military. You say you will accept lawful orders, constitutional orders. Well, this is a constitutional order. When you disobey it, you get court-martialed. That's how it works in the military under the UCMJ. West of the Rockies, you're on the air.
+That's a different... no, no, sir. All right, thank you. Look, that's a different argument. You're drifting all over the place there. It's a different argument. What I said is that Michael New had a lawful order, and he disobeyed it. And he's in the military. And if you want to change that, then change the treaties that make it a lawful order. You don't do that inside the military as a ground pounder. You understand? This is what I I just somehow I can't get through to people. When you hold up your hand, you go into the military. You say you will accept lawful orders, constitutional orders. Well, this is a constitutional order. When you disobey it, you get court-martialed. That's how it works in the military under the UCMJ. West of the Rockies, you're on the air.
 
 [01:15:03] Caller 15:  
 Hey, Arnold. Pope calling you from Fairfax, California. I need to turn my radio down just for half a second.
@@ -874,7 +880,7 @@ Yeah.
 Ah, that's probably a good idea, sir. Thank you very much. And my fax number is area code seven zero two seven two seven eight four nine nine seven zero two seven two seven eighty four ninety nine, and I am all for getting the French to stop that idiotic testing out in the Pacific. And that doesn't make me a tree hugger. Again, I'm very pragmatic about it, and I think nuclear detonations are a bad idea. We know by now they work. There should be some sort of universal test ban treaty. It should stop. I do agree with that, by the way. Wildcard line, you're on the air.
 
 [01:17:11] Caller 16:  
-Hi, I heard something in the news a couple months ago they had to do a military order about a fellow who refused to fly with women because it was against his religion, and for that reason they let him go. They didn't charge him or anything. Do you know anything about that?
+Hi, I heard something in the news a couple months ago that had to do with a military order about a fellow who refused to fly with women because it was against his religion, and for that reason they let him go. They didn't charge him or anything. Do you know anything about that?
 
 [01:17:28] Art Bell:  
 He wouldn't fly with women. Yeah,
@@ -1771,7 +1777,7 @@ No matter how stealthy they tried to make the B two, sir, it is seen on radar. S
 Right back.
 
 [02:04:24] Art Bell:  
-I just got a fax from Tony, who said, "Do not read on the air, please." And so I'm not going to. It is about Stan Deyo. Tony had just spoken with Stan Deyo down in Australia, way down under in Perth, Australia. So I believe in going straight to the source. And since Tony doesn't want me to tell what Stan wants to say, I'm going to let Stan say it for himself. I've got Stan from Perth, Australia, on the line. First, I want to read, and I know he's listening, the scallion facts that I've got. Here it is, Stan. "Dear Art, as you are aware, Japan's Kuril Islands were hit with a magnitude 8.0 earthquake this week. This is the first of four events I have predicted for the time frame beginning December of 95. See the Earth Changes report in March of 95. It signals the beginning of my third four quake scenario for 1995. Events will now progress quickly. On Friday, December 8, 1995, I will be releasing a press and media update to this prophecy, including potential events I see occurring in the U.S. as part of this scenario. I promise to keep you informed on any updates, and I will send you the latest release on Friday, the eighth at 9 a.m. Eastern. I regret my health is such that I cannot appear on your program due to its late airtime. Five years of visions has taken its toll. I can, if you wish, discuss this update for up to an hour with you on the phone at 10 a.m. or 2 p.m. Eastern time on the eighth, which, if appropriate for you and your listeners, could be rebroadcast on your Friday or Saturday evening. In other words, Friday night, Saturday morning. I do not wish to alarm anyone, but I sense we are very close to major geological events occurring in the U.S. and elsewhere. Since both of my earlier forequake scenarios have occurred in sequence and on time, I can only assume the potential now exists that the complete four quake scenario, which has just begun, may now occur. Even if the percentage of such an event occurring is low, I would still feel that everyone in high risk areas should be prepared, no different than a hurricane warning. I pray the visions I'm seeing are wrong. Should it turn out to be so, those who prepared will be better prepared for when it does occur. The scientific community and myself are no longer so far apart in our predictions. The only difference between us is the time frame and extent of damage. Sincerely, Gordon Michael." Well, that's the prophecy end of it. The guy who watches the thermal areas of the Earth is on the line with me from Perth, Australia. Yo, Stan, it's Artichoke here. Are you there? Are you there? Are you
+I just got a fax from Tony, who said, "Do not read on the air, please." And so I'm not going to. It is about Stan Deyo. Tony had just spoken with Stan Deyo down in Australia, way down under in Perth, Australia. So I believe in going straight to the source. And since Tony doesn't want me to tell what Stan wants to say, I'm going to let Stan say it for himself. I've got Stan from Perth, Australia, on the line. First, I want to read, and I know he's listening, the Scallion fax that I've got. Here it is, Stan. "Dear Art, as you are aware, Japan's Kuril Islands were hit with a magnitude 8.0 earthquake this week. This is the first of four events I have predicted for the time frame beginning December of 95. See the Earth Changes report in March of 95. It signals the beginning of my third four quake scenario for 1995. Events will now progress quickly. On Friday, December 8, 1995, I will be releasing a press and media update to this prophecy, including potential events I see occurring in the U.S. as part of this scenario. I promise to keep you informed on any updates, and I will send you the latest release on Friday, the eighth at 9 a.m. Eastern. I regret my health is such that I cannot appear on your program due to its late airtime. Five years of visions has taken its toll. I can, if you wish, discuss this update for up to an hour with you on the phone at 10 a.m. or 2 p.m. Eastern time on the eighth, which, if appropriate for you and your listeners, could be rebroadcast on your Friday or Saturday evening. In other words, Friday night, Saturday morning. I do not wish to alarm anyone, but I sense we are very close to major geological events occurring in the U.S. and elsewhere. Since both of my earlier four-quake scenarios have occurred in sequence and on time, I can only assume the potential now exists that the complete four quake scenario, which has just begun, may now occur. Even if the percentage of such an event occurring is low, I would still feel that everyone in high risk areas should be prepared, no different than a hurricane warning. I pray the visions I'm seeing are wrong. Should it turn out to be so, those who prepared will be better prepared for when it does occur. The scientific community and myself are no longer so far apart in our predictions. The only difference between us is the time frame and extent of damage. Sincerely, Gordon Michael." Well, that's the prophecy end of it. The guy who watches the thermal areas of the Earth is on the line with me from Perth, Australia. Yo, Stan, it's Artichoke here. Are you there? Are you there? Are you
 
 [02:07:46] Stan Deyo:  
 Going?
@@ -1846,7 +1852,7 @@ Now, I take those color images of the entire planet twice a day, and I use a pro
 I
 
 [02:10:08] Stan Deyo:  
-Don't want the absolute temperature; I want the change in temperature. See if it's warming up or if it's cooling down in various areas of the ocean. Now, in the beginning, this was just a novel curiosity, but very quickly I realized that these temperature changes, when they went up and down next to each other in tight little patterns, earthquakes or volcanoes occurred within a few days in those areas. Now, what is causing it? Is it magma movements beneath the crust? I mean, this is quite unusual to have something like this happen. Is it something to do in the ionosphere, or is it something to do with simply pressure in the crust generating a temperature differential just from the pure pressure, which heats up the water a degree or so, or half degree.
+Don't want the absolute temperature; I want the change in temperature. See if it's warming up or if it's cooling down in various areas of the ocean. Now, in the beginning, this was just an idle curiosity, but very quickly I realized that these temperature changes, when they went up and down next to each other in tight little patterns, earthquakes or volcanoes occurred within a few days in those areas. Now, what is causing it? Is it magma movements beneath the crust? I mean, this is quite unusual to have something like this happen. Is it something to do in the ionosphere, or is it something to do with simply pressure in the crust generating a temperature differential just from the pure pressure, which heats up the water a degree or so, or half degree.
 
 [02:10:50] Art Bell:  
 Right.
@@ -1860,17 +1866,11 @@ Sure.
 [02:10:59] Stan Deyo:  
 Now, something else in the last week has been happening on another image that I get from the Navy that is unusual. Well, to me, it is anyway. I've not seen it before. On your map, if you look at 90 degrees east latitude and 12 degrees south latitude. That's kind of in the middle of the Indian Ocean,
 
-[02:11:24] Art Bell:  
-In
-
 [02:11:24] Stan Deyo:  
-The middle of nowhere. A thing about oh, 60 miles in diameter, a circular thing, kind of like a yin yang symbol, developed around the second, first or second of December, and it's just a perfectly round, chase its tail type yin yang symbol that developed there, showing that the wave height in the middle of the Indian Ocean in that tight little circle had increased. Now, this is okay. I mean, a hurricane will generate a symbol like that, perhaps a little smaller, but it will generate a symbol,
-
-[02:11:57] Art Bell:  
-You
+in the middle of nowhere. A thing about oh, 60 miles in diameter, a circular thing, kind of like a yin yang symbol, developed around the second, first or second of December, and it's just a perfectly round, chase its tail type yin yang symbol that developed there, showing that the wave height in the middle of the Indian Ocean in that tight little circle had increased. Now, this is okay. I mean, a hurricane will generate a symbol like that, perhaps a little smaller, but it will generate a symbol,
 
 [02:11:58] Stan Deyo:  
-Know, a raised wave height. But this thing sat in one spot for three days and didn't move. wasn't a hurricane, didn't get any any hurricane reports or anything. It was just an upwelling of wave heights. Now, until I was talking to Tony, it hadn't dawned on me a long time ago, oh seventy nine or so. I remember reading about the smokers, you know, the deep sea vents that have superheated water gushing up through them.
+you know, a raised wave height. But this thing sat in one spot for three days and didn't move. It wasn't a hurricane, didn't get any any hurricane reports or anything. It was just an upwelling of wave heights. Now, until I was talking to Tony, it hadn't dawned on me a long time ago, oh seventy nine or so. I remember reading about the smokers, you know, the deep sea vents that have superheated water gushing up through them.
 
 [02:12:24] Art Bell:  
 Sure.
@@ -1933,7 +1933,7 @@ All right, Stan, I gave everybody my web page address. I'll do it again. All
 Right.
 
 [02:17:02] Art Bell:  
-I really, really appreciate you taking a few minutes out. And
+I really, really appreciate your taking a few minutes out. And
 
 [02:17:05] Stan Deyo:  
 Well, thanks for sharing with that telegram. I didn't know that had happened.
@@ -1942,7 +1942,10 @@ Well, thanks for sharing with that telegram. I didn't know that had happened.
 Yeah. How do you how do you react to that after what you've just seen? By the way.
 
 [02:17:14] Stan Deyo:  
-Well, I know something unusual is happening. I, as I say, it's so new a science or semi-science that we're doing here that I don't know what I'm seeing. That something unusual is happening, and most of it at the moment seems to be Indian Ocean toward Australia. Australia has a hotspot developing under it, so I just it's working. Stan, tell you things over here are brewing.
+Well, I know something unusual is happening. I, as I say, it's so new a science or semi-science that we're doing here that I don't know what I'm seeing. That something unusual is happening, and most of it at the moment seems to be Indian Ocean toward Australia. Australia has a hotspot developing under it, so I just it's working.
+
+[02:17:35] Art Bell:  
+Stan, all I can tell you is things over here are brewing.
 
 [02:17:36] Art Bell:  
 All right, Stan. Thank you, my friend. We'll check back with you, and we'll stay in close touch.
@@ -1978,10 +1981,10 @@ I have been wanting to call you for a long time and tried several times.
 Okay, well you've got me now.
 
 [02:18:12] Caller 30 (Kathy):  
-Well, I like to tell you, I've lived out here for about 18 years now, and went through the Big Landers earthquake out here, and ever since then, including the day that it happened, for about a month after that, we got straight, solid, white haze in our desert, all around us for about
+Well, I'd like to tell you, I've lived out here for about 18 years now, and went through the Big Landers earthquake out here, and ever since then, including the day that it happened, for about a month after that, we got straight, solid, white haze in our desert, all around us for about a month.
 
 [02:18:33] Art Bell:  
-A month. White haze.
+White haze?
 
 [02:18:35] Caller 30 (Kathy):  
 White haze. It looked like looked like clouds coming up out of the ground.
@@ -2218,7 +2221,7 @@ You don't. If you're told to burn a village full of children, you don't do it.
 That would be considered illegal, of course.
 
 [02:29:32] Art Bell:  
-That's there. You are all right. So otherwise, if you get a legal order, you do what you are ordered to do. And we can take it Joe's way and discuss whether Michael knew is some sort of hero. To me, he is not. If you wish to change the obligation the UN has through treaty to other UN member nations, then you do that by changing the treaties. You don't do it by joining the U.S. military, holding up your hand, promising to uphold the U.S. Constitution. And if you'll check out the U.S. Constitution, you will find that treaties, when they are made, become the supreme law of the land. And then disobey it. That isn't the way you do it. You run for Congress, you petition your Congress people, your Senate people, even the president, whoever you want to petition, to see to it that that treaty is abrogated. That's the way you do it. You don't go into the military and then refuse to take an order. And when you do, you get court-martialed. Now, you may consider Michael New a hero. I don't. I don't. I consider him somebody who has disobeyed a lawful order, and properly faces a court martial. Wildcard line, you're on the air.
+That's there. You are all right. So otherwise, if you get a legal order, you do what you are ordered to do. And we can take it Joe's way and discuss whether Michael New is some sort of hero. To me, he is not. If you wish to change the obligation the UN has through treaty to other UN member nations, then you do that by changing the treaties. You don't do it by joining the U.S. military, holding up your hand, promising to uphold the U.S. Constitution. And if you'll check out the U.S. Constitution, you will find that treaties, when they are made, become the supreme law of the land. And then disobey it. That isn't the way you do it. You run for Congress, you petition your Congress people, your Senate people, even the president, whoever you want to petition, to see to it that that treaty is abrogated. That's the way you do it. You don't go into the military and then refuse to take an order. And when you do, you get court-martialed. Now, you may consider Michael New a hero. I don't. I don't. I consider him somebody who has disobeyed a lawful order, and properly faces a court martial. Wildcard line, you're on the air.
 
 [02:30:53] Caller 35:  
 Well, there, calling from San Diego.
@@ -2263,7 +2266,7 @@ All right. Just wanted to you know pass it along.
 Thank you. I appreciate that little bit of cheer in the morning. Thank you. East of the Rockies, you're on the air.
 
 [02:32:16] Caller 36:  
-Hi, Art. You know the Michael News thing. The New American December issue has got an article called " More More Soldiers Saying No," and there is a treaty. It's called the United Nations Participation Act of 1945. So Korea and the Persian Gulf and Vietnam, they were under this, and it empowers the president to make troops available for peacekeeping and peace enforcement missions.
+Hi, Art. You know the Michael New thing. The New American December issue has got an article called " More More Soldiers Saying No," and there is a treaty. It's called the United Nations Participation Act of 1945. So Korea and the Persian Gulf and Vietnam, they were under this, and it empowers the president to make troops available for peacekeeping and peace enforcement missions.
 
 [02:32:44] Art Bell:  
 Yes, I know.
@@ -2305,7 +2308,7 @@ Well, from Reno.
 Cool.
 
 [02:34:24] Caller 37:  
-Way out there, I heard Ross Mitchell about 5:15 in the morning talking about Barbara Vucinovich not running for re-election. Got him for about a half an hour, kind of scratchy, but it was definitely Reno.
+Way out there, I heard Ross Mitchell about 5:15 in the morning talking about Barbara Vucanovich not running for re-election. Got him for about a half an hour, kind of scratchy, but it was definitely Reno.
 
 [02:34:35] Art Bell:  
 Yep.
@@ -2407,7 +2410,7 @@ Radio Free America.
 Hey, hey.
 
 [02:37:25] Caller 39 (Radio Free America):  
-Fifty-one percent approve of Clem's handling, huh?
+Fifty-one percent approve of Clint's handling, huh?
 
 [02:37:28] Art Bell:  
 That's what it says.
@@ -2563,10 +2566,10 @@ I don't know. It depends on your point of view. If you're previously, if you wer
 Okay, buddy.
 
 [02:41:50] Caller 40:  
-Thank you. See
+Thank you.
 
 [02:41:50] Art Bell:  
-You later. You got to maintain a sense of humor. West of the Rockies, you're on the air.
+See you later. You've got to maintain a sense of humor. West of the Rockies, you're on the air.
 
 [02:41:59] Caller 41 (Dan):  
 Good morning.
@@ -2611,7 +2614,7 @@ Snow.
 That's weird.
 
 [02:42:25] Caller 41 (Dan):  
-And I think that guy just called. That's headed out to Bristol Bay in January on that factory trawler. Got a lot more to worry about than earthquakes. You get forty and fifty foot seas in January out in Bristol Bay, and they've been known to take down a few trawlers from time to time.
+And I think that guy just called us, headed out to Bristol Bay in January on that factory trawler, got a lot more to worry about than earthquakes. You get forty and fifty foot seas in January out in Bristol Bay, and they've been known to take down a few trawlers from time to time.
 
 [02:42:42] Art Bell:  
 Really?
@@ -2752,16 +2755,16 @@ Way, special little truck, so I can.
 A little truck with a big dish on top.
 
 [02:45:46] Art Bell:  
-Art Bell on the road. Art
+Art Bell on the road.
 
 [02:45:48] Caller 42 (Steve):  
-Bell on the road, coast
+Art Bell on the road, coast to coast.
 
 [02:45:50] Art Bell:  
-To coast. Oh God!
+Oh God!
 
 [02:45:51] Caller 42 (Steve):  
-Of course, the coast are a little smaller, but
+Of course, the coasts are a little smaller, but
 
 [02:45:54] Art Bell:  
 Goodbye, sir.
