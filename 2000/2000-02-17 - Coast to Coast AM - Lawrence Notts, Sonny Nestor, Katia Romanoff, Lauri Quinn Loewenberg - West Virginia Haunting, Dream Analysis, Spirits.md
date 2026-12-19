@@ -389,10 +389,13 @@ Well, in a certain way, they burn your eyes, but they don't feel like a pin pric
 No, no, no.
 
 [00:16:18] Sonny Nestor:  
-And this is what happened to my left eye first, and within a matter of seconds, my my left eye, then my right eye, and I was and and it hurt at that time when it when it felt like it pricked my eye, like somebody was putting a pin.
+And this is what happened to my left eye first, and within a matter of seconds, my my left eye, then my right eye, and I was and and it hurt at that time when it when it felt like it pricked my eye.
 
-[00:16:35] Art Bell:  
-Yes,
+[00:16:33] Art Bell:  
+Like somebody was putting a pin.
+
+[00:16:35] Sonny Nestor:  
+Yes.
 
 [00:16:35] Sonny Nestor:  
 And then it then it just quit. You know, it wasn't something that stayed there because everybody has pains in their eyes on occasion.

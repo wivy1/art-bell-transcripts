@@ -361,10 +361,10 @@ Most people listening to this broadcast are too young to know what it was like t
 I remember it, Harry. Let's take a 16-year-old who's out selling drugs right now, making hundreds of dollars a week, if not thousands, lots of money. So Harry Browne legalizes drugs,
 
 [01:10:01] Harry Browne:  
-And he can
+And he can no longer make hundreds of dollars selling drugs.
 
-[01:10:01] Art Bell:  
-No longer make hundreds of dollars selling drugs. Now is this little guy going to go marching over to McDonald's and say, "Boy, I guess that's it. I'm out of business. I'm going to have to go flip burgers. Here I go."
+[01:10:03] Art Bell:  
+Now is this little guy going to go marching over to McDonald's and say, "Boy, I guess that's it. I'm out of business. I'm going to have to go flip burgers. Here I go."
 
 [01:10:13] Harry Browne:  
 Not all of them will. Some will look for other criminal enterprises, but a great many of them will because the drug market is such an easy, simple way to get into this. And you know, some gangs, for instance, that are being financed now with drug money, may turn to numbers or prostitution or something of that sort, but there are already people in those businesses and they're going to have a tough time muscling into those.

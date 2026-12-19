@@ -2204,10 +2204,10 @@ Anyway, sir, it's a pleasure talking to you. And I must admit, I'm not familiar 
 Boy, does that sound like remote viewing or what?
 
 [02:59:22] Caller 15:  
-And this is like what's amazing about this. If I remember right, this is like eight hundred to a thousand years ago, and I'm wondering is this where the government maybe got their inspiration from because obviously they don't have the quacks back then, so to speak, that we do now, and you kind of don't be so sure about that.
+And this is like what's amazing about this. If I remember right, this is like eight hundred to a thousand years ago, and I'm wondering is this where the government maybe got their inspiration from because obviously they don't have the quacks back then, so to speak, that we do now. And you kind of…
 
-[02:59:41] Art Bell:  
-Well, I mean, hey, they were reading palms and stuff way back.
+[02:59:40] Art Bell:  
+Don't be so sure about that. Well, I mean, hey, they were reading palms and stuff way back.
 
 [02:59:46] Caller 15:  
 But I'm not trying to be too critical. But you see, you got to today you have to separate the chaff from the grain,

@@ -449,7 +449,13 @@ Positive use. Oh yeah, positive. That's true. It's positive. No, that's right. I
 I love it. I'm not going to give out her secret, but that is part of when you want to attract a particular person's vibration and bind them to you in their heart, it is called a binding action. She started the process. God love her. She is a natural.
 
 [00:52:03] Art Bell:  
-This was within, I would say, a week of our meeting each other. She made up her mind quick. I want this man. All right, then there was
+This was within, I would say, a week of our meeting each other.
+
+[00:52:09] Evelyn Paglini:  
+She made up her mind quick. "I want this man."
+
+[00:52:16] Art Bell:  
+All right, then there was…
 
 [00:52:17] Evelyn Paglini:  
 Wonderful. That is a beautiful story.
@@ -1969,7 +1975,10 @@ Hello. Hello, Art. This is Jean from Edmonds, Washington.
 Yes.
 
 [03:03:55] Caller 20 (Jean):  
-I have a question for Dr. Paglini. About two years ago, July 3rd to be exact, I woke up with a lot of stains on my hands, and it looked like I was holding tight to something, both hands. And I didn't tell anyone about it. Took three days to scrub them off. And then, exactly ten days later, I woke up with the same stains on my hands. This time, I took a Polaroid picture and went to a friend and showed her the stains, and she said, "Jean, you have them on your feet also, and it looks like they're little drawings on your feet." I have tried to incorporate this in my life and moved to the present place where I live now. Last September, woke up again, brown stains on my feet, with, and I wanted to know if. If you have any insight into this. Have you ever heard of such a thing, Doctor?
+I have a question for Dr. Paglini. About two years ago, July 3rd to be exact, I woke up with a lot of stains on my hands, and it looked like I was holding tight to something, both hands. And I didn't tell anyone about it. Took three days to scrub them off. And then, exactly ten days later, I woke up with the same stains on my hands. This time, I took a Polaroid picture and went to a friend and showed her the stains, and she said, "Jean, you have them on your feet also, and it looks like they're little drawings on your feet." I have tried to incorporate this in my life and moved to the present place where I live now. Last September, woke up again, brown stains on my feet, with, and I wanted to know if. If you have any insight into this.
+
+[03:04:47] Art Bell:  
+Have you ever heard of such a thing, Doctor?
 
 [03:04:49] Evelyn Paglini:  
 Yes, I have, and depending on the circumference and the design, she may indeed be being made contact by a being. I would have to have a lot more information to be able to give her a bona fide judgment.
