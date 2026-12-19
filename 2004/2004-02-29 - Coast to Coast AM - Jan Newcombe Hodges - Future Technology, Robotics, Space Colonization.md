@@ -904,7 +904,7 @@ Yeah,
 And you let go of it,
 
 [00:58:05] Art Bell:  
-So you can get it up, but it's not stable.
+So you can get it up, but it's not stable, is what you're saying.
 
 [00:58:09] Jan Newcombe Hodges:  
 Yes, it's not stable. You're going to need some type of vector control on the plate itself.

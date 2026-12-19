@@ -386,7 +386,7 @@ Yes. Hello.
 Hi, where are you, sir?
 
 [00:39:11] Caller 6:  
-Nice speaking to Art Bell.
+Am I speaking to Art Bell?
 
 [00:39:12] Art Bell:  
 Yes, yes, yes.

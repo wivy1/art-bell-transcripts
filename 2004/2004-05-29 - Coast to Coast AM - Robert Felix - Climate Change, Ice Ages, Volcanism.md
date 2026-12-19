@@ -170,7 +170,7 @@ Yeah, but the Christians is.
 See, I've always, I kind of, I've got a little bit of a problem with that, you know, that just the Christians are going to go up.
 
 [00:33:51] Caller 4 (Dave):  
-I believe it's more than, well, it says that the gospel has to be preached in the whole world before the end can come.
+I believe it's more than, well, it says that the gospel will have to be preached in the whole world before the end can come.
 
 [00:33:57] Art Bell:  
 So in other words, everybody will be given their choice.

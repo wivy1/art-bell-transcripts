@@ -377,7 +377,13 @@ In Florida, a sandstorm?
 Yes, it's from the Sahara, and it even might affect people with respiratory, you know, ailments, and you know. And I was just wondering because I know that you're on top of all of these things.
 
 [00:36:26] Art Bell:  
-Well, we were hit with a sandstorm here, hon, from Asia, from Mongolia, and it turned our skies yellow, and it didn't make the national press. I mean, all of the skies of Las Vegas and all of Southern Nevada, and for all I know, a lot more turned yellow because we had a sandstorm from Mongolia. So these things do happen more and more lately.
+Well, we were hit with a sandstorm here, hon, from Asia, from Mongolia, and it turned our skies yellow, and it didn't make the national press. I mean, all of the skies of Las Vegas and all of Southern Nevada, and for all I know, a lot more turned yellow.
+
+[00:36:45] Caller 6 (Rena):  
+Oh, my God.
+
+[00:36:46] Art Bell:  
+Because we had a sandstorm from Mongolia. So these things do happen more and more lately.
 
 [00:36:55] Caller 6 (Rena):  
 You think so? Yeah, I know how you feel about the you know weather changes.
