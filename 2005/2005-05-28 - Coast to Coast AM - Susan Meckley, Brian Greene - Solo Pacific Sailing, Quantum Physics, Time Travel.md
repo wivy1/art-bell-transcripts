@@ -657,7 +657,13 @@ Well, you have to ask. You know who was doing what when this accident took place
 We're a quantum fluctuation. I'll tell you what, Professor. Hold on one sec. I rushed right into you and I didn't do my break. So let me take care of my break, and we of the quantum fluctuation will be right back.
 
 [00:58:38] Art Bell:  
-See that's what happens when I get so interested in what I'm talking about. I just blow right by my breaks, or the necessity for them. All right, Professor, we're back on it. So a quantum fluctuation-that's a sort of a physics accident, I guess. Instant. And then I'm trying to picture what was here before that magic instant. Was there no such thing as time? No such thing as space? Were we some giant blank slate? Did - was there no space?
+See that's what happens when I get so interested in what I'm talking about. I just blow right by my breaks, or the necessity for them. All right, Professor, we're back on it. So a quantum fluctuation-that's a sort of a physics accident, I guess.
+
+[00:58:51] Brian Greene:  
+In a sense.
+
+[00:58:53] Art Bell:  
+And then I'm trying to picture what was here before that magic instant. Was there no such thing as time? No such thing as space? Were we some giant blank slate? Did - was there no space?
 
 [00:59:09] Brian Greene:  
 Yes, that's actually part of current thinking that when you get back to the most basic form of the universe, the earliest moments, if you will, the very notion of space and the very notion of time, in fact, which even makes it hard to talk about this regime, has ceased to have meaning. It's as if we enter a realm that's spaceless and timeless, and only when this region or this realm evolves to a form that's close to what we are familiar with, do the ideas of space and time even emerge. So it's even hard to dream up language that used to describe this realm because we are so embedded in our language ideas of space and time. I mean, the notion of before, the notion of a moment-that's temporal. That has to do with time. But if these ideas are correct, we'll have to excise those ideas and find new language and new mathematics to describe the realm from which our universe emerged in the earliest moment,

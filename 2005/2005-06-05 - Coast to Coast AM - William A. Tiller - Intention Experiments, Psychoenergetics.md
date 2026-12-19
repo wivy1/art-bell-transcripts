@@ -599,7 +599,13 @@ All right, I've got it. Well, you can't - look, It's entirely possible. You know
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:40:39] Art Bell:  
-Remember last hour, we were talking about cryogenically freezing car parts, and the guy who got 120 miles per gallon as a result of doing that. Well, I find now, due to about a million Fast Blasts, that we apparently cryogenically freeze rifle barrels to improve accuracy and the speed of the bullet, so we can kill better. But we don't do it with car parts. Maybe I should have Premiere cryogenically freeze my microphone. Ah, well. Anyway, coming up, William A. Tiller, fellow to the American Academy for the Advancement of Science, professor emeritus William A. Tiller of Stanford University's Department of Materials Sciences spent 34 years in academia after nine years as an advisory physicist with Westinghouse Research Labs. Wow! In his conventional science field, he has published over 250 scientific papers, four books, and several patents. In parallel for the past 30 years, he's been pursuing avocationally-that means as a hobby-serious experimental and theoretical study of the field of psychoenergetics, which he thinks will become a very important part of tomorrow's physics. In this new area, he has published to date an additional 100 scientific papers and three seminal books: Science and Human Transformation, Conscious Acts of Creation, and the newest book, Some Science Adventures with Real Magic, coming right up. Just one quick interruption before William Tiller. This is Matt. Matt is the one who wrote to me that Yucca Mountain was on fire. Matt, you're in Beatty.
+Remember last hour, we were talking about cryogenically freezing car parts, and the guy who got 120 miles per gallon as a result of doing that. Well, I find now, due to about a million Fast Blasts, that we apparently cryogenically freeze rifle barrels to improve accuracy and the speed of the bullet, so we can kill better. But we don't do it with car parts. Maybe I should have Premiere cryogenically freeze my microphone. Ah, well. Anyway, coming up, William A. Tiller, fellow to the American Academy for the Advancement of Science, professor emeritus William A. Tiller of Stanford University's Department of Materials Sciences spent 34 years in academia after nine years as an advisory physicist with Westinghouse Research Labs. Wow! In his conventional science field, he has published over 250 scientific papers, four books, and several patents. In parallel for the past 30 years, he's been pursuing avocationally-that means as a hobby-serious experimental and theoretical study of the field of psychoenergetics, which he thinks will become a very important part of tomorrow's physics. In this new area, he has published to date an additional 100 scientific papers and three seminal books: Science and Human Transformation, Conscious Acts of Creation, and the newest book, Some Science Adventures with Real Magic, coming right up. Just one quick interruption before William Tiller. This is Matt. Matt is the one who wrote to me that Yucca Mountain was on fire. Matt, you're in Beatty? Beatty, Nevada. Matt, is that correct? Hello, Matt. You there?
+
+[00:42:34] Caller 11 (Matt):  
+Yep, I'm here.
+
+[00:42:35] Art Bell:  
+Okay, good. You're in Beatty, correct?
 
 [00:42:36] Caller 11 (Matt):  
 Yep.
@@ -2026,7 +2032,7 @@ Good morning, Art and Professor Tiller.
 Hi.
 
 [02:08:19] Caller 14:  
-A waft of names have come to mind with regards to the work you've cited: Werner Heisenberg and his uncertainty principle, John Bell and his extrapolations of the EPR paradox and action at a distance, Brian Josephson and his application of the Josephson junction for SQUID technology, Evan Harris Walker, mathematical modeling,
+A waft of names have come to mind with regards to the work you've cited: Werner Heisenberg and his uncertainty principle, John Bell and his extrapolations of the EPR paradox and action at a distance, Brian Josephson and his application of the Josephson junction for SQUID technology, Evan Harris Walker, mathematical modeling of consciousness,
 
 [02:08:38] William A. Tiller:  
 Right.
