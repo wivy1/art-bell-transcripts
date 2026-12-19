@@ -2969,10 +2969,10 @@ No, that's quite right.
 Single parents with small children need not apply.
 
 [02:40:38] Art Bell:  
-Let's go offshore. International line, you're on the air. Hello.
+Let's go offshore. International line, you're on the air.
 
 [02:40:42] Caller 23:  
-Good morning or late evening, whatever it is, gentlemen.
+Hello. Good morning or late evening, whatever it is, gentlemen.
 
 [02:40:44] Art Bell:  
 Whatever it is. Yes. Where are you, by the way?

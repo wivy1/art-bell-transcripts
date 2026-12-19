@@ -573,7 +573,10 @@ This part of the show, listen online with Streamlink. Log on to `coasttocoastam.
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:23:30] Art Bell:  
-Even though I've been having a little fun with Morgan, Morgan is a to read from his email again a blood-drinking, casket-sleeping vampire. And you know, in the first half hour of calling Morgan, I began to get the idea that no, Morgan isn't kidding. He really is this. He's got plans to be buried five feet down with a little straw going up to take air, so he can really get the feel of the dirt. Anyway, Morgan's vampire, and we'll be right back with him. Once again, Morgan. All right, Morgan.
+Even though I've been having a little fun with Morgan, Morgan is a to read from his email again a blood-drinking, casket-sleeping vampire. And you know, in the first half hour of calling Morgan, I began to get the idea that no, Morgan isn't kidding. He really is this. He's got plans to be buried five feet down with a little straw going up to take air, so he can really get the feel of the dirt. Anyway, Morgan's vampire, and we'll be right back with him.
+
+[00:24:12] Art Bell:  
+Once again, Morgan. All right, Morgan.
 
 [00:24:16] Morgan:  
 Yes.
@@ -600,7 +603,7 @@ When they meet someone who claims to be a vampire, don't jump into anything.
 Well, right. But why do you say that? I mean,
 
 [00:24:42] Morgan:  
-There are a lot of psychotic people in the world that will take advantage of you.
+There are a lot of psychotic people in the world that will take advantage of you. And you have to be very careful.
 
 [00:24:49] Art Bell:  
 And that wouldn't be you.
@@ -2022,7 +2025,10 @@ Across the long black road to the darkened sky in its
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033, from west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:09] Art Bell:  
-If I've been listening to William correctly, and I think I have, he's telling us we really need to redefine everything we think we know about life, death, especially, and that we're simply talking about different vibrational rates, different dimensions, if you if you prefer, and all of this, all the dead, all of everything that's ever been or ever will be, is all around us in a different state. Something to really think about. We'll be right back. I don't think I overdramatize that, did I? In other words, you have to sort of there there is no heaven, there is no hell as we think of them most traditionally, but then there is everything, and it's all around us. That includes the dead, and that includes what was, is, and will be, and in some way that we can't. Well, I guess you might understand. Is that fair?
+If I've been listening to William correctly, and I think I have, he's telling us we really need to redefine everything we think we know about life, death, especially, and that we're simply talking about different vibrational rates, different dimensions, if you if you prefer, and all of this, all the dead, all of everything that's ever been or ever will be, is all around us in a different state. Something to really think about. We'll be right back.
+
+[01:28:55] Art Bell:  
+I don't think I overdramatize that, did I? In other words, you have to sort of there there is no heaven, there is no hell as we think of them most traditionally, but then there is everything, and it's all around us. That includes the dead, and that includes what was, is, and will be, and in some way that we can't. Well, I guess you might understand. Is that fair?
 
 [01:29:25] William Buhlman:  
 I think that's a good analogy. I think the most important point that I really like to make is that you know you cover a lot of subjects on this show.
@@ -2629,7 +2635,10 @@ Sign up for Streamlink at `www.coasttocoastam.com`, and you can hear tonight's s
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:11:33] Art Bell:  
-A simple physical dissociative experience, do you think, folks? Or do you think it's as real as everything else that's around us? I guess that's what it really comes down to. My guest is William Buhlman, and we're going to be discussing OBEs, and we're going to start taking your calls. And of course, they're stacked up like cordwood because so many of you have had these. It is common. It's everywhere. Everybody's having them, or almost having them. We'll be right back. This should be interesting. From William's survey. Now, bear in mind, this is a survey of 16,185 people. A 98% of those responding experienced a jolt or jerk awake. 85% experienced sounds like buzzing, humming, roaring. 56% experienced vibrations or high energy sensations, 82%. Wow, experience floating, sinking, or spinning sensations, 72%. Sleep paralysis, 81%. Flying in a dream, my personal favorite, 33%. Being touched or lifted, never had that one. 46%, a panic attack. I've had that one. Overwhelming urge or fear created by strange vibrations or sounds, 46%. Hearing voices or footsteps, 37%. Seeing through closed eyelids, 49%. Wow, lucid dreaming, 79%. Seeing or feeling the presence of an unknown non-physical being, 22%, and seeing, hearing, or speaking to a deceased loved one, 24%, and the phone lines are just blazing. As is my computer screen. So obviously, this is serious stuff. This is, this is, I guess, universal, almost universal.
+A simple physical dissociative experience, do you think, folks? Or do you think it's as real as everything else that's around us? I guess that's what it really comes down to. My guest is William Buhlman, and we're going to be discussing OBEs, and we're going to start taking your calls. And of course, they're stacked up like cordwood because so many of you have had these. It is common. It's everywhere. Everybody's having them, or almost having them. We'll be right back.
+
+[02:12:17] Art Bell:  
+This should be interesting. From William's survey. Now, bear in mind, this is a survey of 16,185 people. A 98% of those responding experienced a jolt or jerk awake. 85% experienced sounds like buzzing, humming, roaring. 56% experienced vibrations or high energy sensations, 82%. Wow, experience floating, sinking, or spinning sensations, 72%. Sleep paralysis, 81%. Flying in a dream, my personal favorite, 33%. Being touched or lifted, never had that one. 46%, a panic attack. I've had that one. Overwhelming urge or fear created by strange vibrations or sounds, 46%. Hearing voices or footsteps, 37%. Seeing through closed eyelids, 49%. Wow, lucid dreaming, 79%. Seeing or feeling the presence of an unknown non-physical being, 22%, and seeing, hearing, or speaking to a deceased loved one, 24%, and the phone lines are just blazing. As is my computer screen. So obviously, this is serious stuff. This is, this is, I guess, universal, almost universal.
 
 [02:13:45] William Buhlman:  
 Oh, absolutely. And you know what I found really interesting is that there seems to be almost an evolutionary shift. People are becoming, let's just say, more open.
