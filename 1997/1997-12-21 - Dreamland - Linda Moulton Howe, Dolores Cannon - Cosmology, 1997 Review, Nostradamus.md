@@ -377,10 +377,10 @@ Okay, there is a big difference. As one thing, people are saying that what I've 
 No, no, alive, alive in the physical sense.
 
 [00:39:04] Dolores Cannon:  
-In the physical sense, yes. It is as though we are really in his life, as though making a telephone call to him while he is living. Because if in the books I go into many times where his wife would come knocking at the door and he'd say, I'm sorry, I have to leave. She's got supper on the table. One time they brought a child to him that had been hurt, carried outside the house. I mean, no,
+In the physical sense, yes. It is as though we are really in his life, as though making a telephone call to him while he is living. Because if in the books I go into many times where his wife would come knocking at the door and he'd say, I'm sorry, I have to leave. She's got supper on the table. One time they brought a child to him that had been hurt, carried outside the house. I mean -
 
-[00:39:28] Art Bell:  
-I understand. Let me stop you. Are you saying then that you are communicating with the present incarnation of Nostradamus?
+[00:39:27] Art Bell:  
+No, I understand. Let me stop you. Are you saying then that you are communicating with the present incarnation of Nostradamus?
 
 [00:39:37] Dolores Cannon:  
 Yes. That's what makes it different and strange, and there's no way that it can be explained. But see, if that is true, that brings up the metaphysical theory of simultaneous time, that there is no time; it's all occurring at once.
