@@ -797,7 +797,7 @@ The question to me is not whether he went to Caltech or MIT. The question is not
 The fact is that what Bob's story tells us is confirmed by many, many other witnesses who I have interviewed over the years, who are still talking to me. In fact, the story is consistent, the facts are consistent. That is the central question-not whether what school he went to.
 
 [01:22:15] Stanton Friedman:  
-But George, his credibility is the central question. It seems
+But George, his credibility is the central question, it seems to me.
 
 [01:22:19] George Knapp:  
 Well, it's a central question to you.

@@ -744,7 +744,7 @@ I'm in an apartment with my roommate. I'm in my room. I smoke a pipe, and when y
 Okay.
 
 [00:32:28] Caller 16 (Jereen):  
-So I get ready to smoke my pipe. I keep all my pipe stuff in a little box. I open the box. My tamp isn't in there. So I start looking around, and I'm the kind of guy when I lose something, I just go bananas. I gotta find it. So I'm looking around in my immediate area, like, hey, it could have fell on the floor. It may be on the desk. So I look around. I don't see it. I get frustrated. I'm like, okay, well, wait a minute. It's gotta be here someplace. Okay. So I move the chair away. I get up. I start looking around. I don't see it anyplace. I go and I ask my roommate. He's in the other room. I say, hey, have you seen my tamp? Did I leave it out here? No, man. I haven't seen it. Great. I go back in there. In a long story short, I took everything out of the room, item by item, systematically, one at a time. I get freaky when I lose stuff.
+So I get ready to smoke my pipe. I keep all my pipe stuff in a little box. I open the box. My tamp isn't in there. So I start looking around, and I'm the kind of guy when I lose something, I just go bananas. I gotta find it. So I'm looking around in my immediate area, like, hey, it could have fell on the floor. It may be on the desk. So I look around. I don't see it. I get frustrated. I'm like, okay, well, wait a minute. It's gotta be here someplace. Okay. So I move the chair away. I get up. I start looking around. I don't see it anyplace. I go and I ask my roommate. He's in the other room. I say, "Hey, have you seen my tamp? Did I leave it out here?" "No, man. I haven't seen it." Great. I go back in there. Long story short, I took everything out of the room, item by item, systematically, one at a time. I get freaky when I lose stuff.
 
 [00:33:11] Art Bell:  
 No, I know I've done it myself.
@@ -1320,7 +1320,10 @@ Are you a fair person?
 I am a fair person.
 
 [00:49:55] Art Bell:  
-Okay, that's enough. See how easy it is. One more. I need one more. Hello there. Hello.
+Okay, that's enough. See how easy it is. One more. I need one more. Hello there.
+
+[00:50:03] Caller 24 (Ed):  
+Hello.
 
 [00:50:04] Caller 24 (Ed):  
 Hello.
@@ -1599,7 +1602,7 @@ We basically just get startled because we don't know what it is. Then all of a s
 You know I hate red eyes.
 
 [00:59:35] Caller 27 (Tyler):  
-Yeah, I tell you, I'm there with you, buddy. And it just started emitting some kind of mix between a howl and hiss. And it just basically at that point we just hightailed it, stumbling through the dark, barely making it back to the campsite, and just you know commenced to try and get a shred of sleep for the rest of the night. But just still I laid in my sleeping bag, pretty much what you would do when you just zip it over your face and pretend like it's not there. And the next morning, the park ranger came around, you know, checking on the sites and everything, and said that there had been a lot of commotion last night. And sorry, it's just kind of hard to put it. Basically, there was some animal remains that had kind of looked like a predator had attacked it.
+Yeah, I tell you, I'm there with you, buddy. And it just started emitting some kind of mix between a howl and hiss. And it just basically at that point we just hightailed it, stumbling through the dark, barely making it back to the campsite, and just you know commenced to try and get a shred of sleep for the rest of the night. But just still I laid in my sleeping bag, pretty much what you would do when you just zip it over your face and pretend like it's not there. And the next morning, the park ranger came around, you know, checking on the sites and everything, and said that there had been a lot of commotion last night. And sorry, it's just kind of hard to put it. Basically, there were some animal remains that had kind of looked like a predator had attacked it.
 
 [01:00:32] Art Bell:  
 I'm glad that they weren't remains of your buddies.
@@ -1860,7 +1863,7 @@ I sure do.
 Still working on that last one. Okay, so proceed. Jury, please listen.
 
 [01:07:34] Caller 29 (Ralph):  
-Probably about, let's see, this happened about 20 years ago. I picked up a car for my daughter. She was going to school in Alabama. I lived in Georgia. There's a manual car driving the car from Alabama to Georgia. It's a four-lane highway.
+Probably about, let's see, this happened about 20 years ago. I picked up a car for my daughter. She was going to school in Alabama. I lived in Georgia. There's a manual car driving the car from Alabama to Georgia. It was a four-lane highway.
 
 [01:07:52] Art Bell:  
 Yes.
@@ -1896,7 +1899,7 @@ And all of a sudden, the wheels turn on the car for some reason, go across the t
 So your car roll. It was on a hill, right?
 
 [01:08:46] Caller 29 (Ralph):  
-Well, it's sort of on a hill, not a very big hill. It's pretty flat, but it was on a hill. But you know, I know the clutch went out, and I thought I put it in gear when I pulled on the side of the road, but obviously I didn't, or it came out of gear and it started rolling back towards me, so.
+Well, it was sort of on a hill, not a very big hill. It's pretty flat, but it was on a hill. But you know, I know the clutch went out, and I thought I put it in gear when I pulled on the side of the road, but obviously I didn't, or it came out of gear and it started rolling back towards me, so.
 
 [01:09:01] Art Bell:  
 And then

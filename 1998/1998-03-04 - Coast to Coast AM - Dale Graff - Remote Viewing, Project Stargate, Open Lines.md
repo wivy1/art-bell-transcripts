@@ -200,7 +200,7 @@ The end is near. 666, come with me to the millennium. Yeah. Well, all right. I a
 All right. Well, good hearing.
 
 [00:27:25] Art Bell:  
-Thank you very much. Yeah. 666. It's all over the place, but it's like I'll tell you what it's like. It's like when you buy a car. All of a sudden, you begin noticing all the other cars. For example, if you get a brand new Geo Metro, I like Geos, so I use that comparison. Then you're riding around town. All of a sudden, you see Geo Metros everywhere. It's like Geo Metro City, and I think that's what's going with six six six. I mean, after all, that is a reoccurring number, all over the place, right? I mean, at one point, consider my website would have had 6,666,666. So, and for some people, that's too much. I mean, they're ready to
+Thank you very much. Yeah. 666. It's all over the place, but it's like I'll tell you what it's like. It's like when you buy a car. All of a sudden, you begin noticing all the other cars. For example, if you get a brand new Geo Metro, I like Geos, so I use that comparison. Then you're riding around town. All of a sudden, you see Geo Metros everywhere. It's like Geo Metro City, and I think that's what's going with six six six. I mean, after all, that is a reoccurring number, all over the place, right? I mean, at one point, consider my website would have had 6,666,666. So, and for some people, that's too much. I mean, they're ready to faint.
 
 [00:28:25] Art Bell:  
 On the air. Good morning.
@@ -326,7 +326,7 @@ Yeah, New Mexico.
 Just think, you know, it just occurred to me with the resolution of my new studio cameras, if I got flesh-eating disease before before a five-hour show would end, you would see most of me gone. I got to run, sir. Thank you very much for the call. East of the Rockies, you're on the air. Hi. Hello. Going once. Going twice.
 
 [00:32:11] Art Bell:  
-You're on the air.
+Wildcard line, you're on the air.
 
 [00:32:12] Caller 5:  
 Hi, Art. Yes. Oh, no way! Amazing. Fantastic. Yeah, I've got a pretty good theory as to what's going on.

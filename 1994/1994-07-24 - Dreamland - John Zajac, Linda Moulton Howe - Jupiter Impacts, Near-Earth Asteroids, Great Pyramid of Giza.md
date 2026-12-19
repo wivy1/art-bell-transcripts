@@ -465,7 +465,7 @@ John, John, John. You got to freeze it right there. We're out of time at the top
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now, toll-free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wild card line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:42:34] Art Bell:  
-Now again, here I am, Dreamland on a Sunday evenings. John Zajac is my guest, and we'll get back to him in just a moment. And John, here's a quick question for you. In by fax from Albuquerque. "A quick question for your guest. What is your best guess as to when this dark body, the one you referred to, will again pay us a visit?" John?
+Now again, here I am, Dreamland on a Sunday evenings. John Zajac is my guest, and we'll get back to him in just a moment. And John, here's a quick question for you. It came in by fax from Albuquerque. "A quick question for your guest. What is your best guess as to when this dark body, the one you referred to, will again pay us a visit?" John?
 
 [00:42:58] John Zajac:  
 Well, that dark body probably isn't due for, well, another couple of million years.

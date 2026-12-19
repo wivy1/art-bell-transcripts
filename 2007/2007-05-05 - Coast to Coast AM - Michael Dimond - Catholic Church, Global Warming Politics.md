@@ -1585,7 +1585,7 @@ Hi.
 Yes, you know when Jesus, our Lord, was crucified, the temple in the temple of the Holy of Holies, there was a great thick sheet that was rent from top to bottom, and that's that took away the definition that we need to go before anyone but except straight to the Father for salvation, for repentance, and we're supposed to confess our sins one to another. The Bible says because all are guilty and all fall short of the kingdom of God and of the glory of God.
 
 [02:33:50] Michael Dimond:  
-Well, that's not what the Bible states, though. The Bible states, He says in Luke 10:16, He that heareth you heareth me, and him that despiseth you despiseth me. He gives the power to forgive sins in John 20:23. Whoever sins, you shall forgive; they are forgiven. Whoever sins, you shall not forgive; they are not forgiven.
+Well, that's not what the Bible states, though. The Bible states, He says in Luke 10:16, He that heareth you heareth me, and him that despiseth you despiseth me. He gives the power to forgive sins in John 20:23. "Whose ever sins you shall forgive, they are forgiven. Whose ever sins you shall not forgive, they are not forgiven."
 
 [02:34:11] Caller 25 (John):  
 But the true followers of Christ are the ones that believe in the name of the Lord Jesus Christ, and these signs shall follow them, and amongst them are is forgiveness.
