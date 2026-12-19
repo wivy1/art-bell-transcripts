@@ -1080,7 +1080,7 @@ Okay. So, what did Charles say that is so bad?
 Yeah. For the last half hour of his talk, he simply switched gears, and he directed every comment, dozens and dozens of data points, at my co-author Larry Warren, who is the whistleblower? Who is the person that broke this case wide open, made it the situation happen that it went totally worldwide in October of 1983.
 
 [01:37:00] Art Bell:  
-Comments of what
+Comments of what—
 
 [01:37:01] Peter Robbins:  
 Anybody can bear that out.
@@ -1271,7 +1271,7 @@ Well, who are any of us to say what is or isn't when it comes down to it? For me
 Entry level?
 
 [01:49:40] Peter Robbins:  
-Well, in that for those folks that have been looking at this case, examining it, reading about it, visiting the area, networking with other people, these things have all come up. For most people, the way to really begin to appreciate the depth of this case is to begin to read the available literature on it. There are a number of great documentaries on it. You can visit the area itself. If you download the free book that I put online last year, it has over three pages of data, military documents, letters, memos, maps. You can become something of an authority and examine that data for yourself.
+Well, in that for those folks that have been looking at this case, examining it, reading about it, visiting the area, networking with other people, these things have all come up. For most people, the way to really begin to appreciate the depth of this case is to begin to read the available literature on it. There are a number of great documentaries on it. You can visit the area itself. If you download the free book that I put online last year, it has over 300 pages of data, military documents, letters, memos, maps. You can become something of an authority and examine that data for yourself.
 
 [01:50:27] Art Bell:  
 All right. All right.
@@ -1351,7 +1351,31 @@ Any device that has a webcam, whether it's a laptop, a tablet, or a smartphone, 
 Toronto Police said the couple reported the incident immediately after they received the pictures on July 23rd, adding that an investigation is ongoing and the computer had been seized for analysis. Dark Matter News needs you. We are going to select a few key people to expand our correspondent network. Send your resume along with a headshot. We need to make sure you're not an alien, so send that headshot to `darkmatternews.com`. I'm Leo Ashcraft for Dark Matter News.
 
 [02:00:52] Art Bell:  
-Not going to love so much what's coming up. I get messages on computer as I do the program, Peter. I'm going to read you one screen of my latest messages right now. Okay, here they come from Chuck. You're right, Art. Your guest is being argumentative. Sounds like a crybaby gives and it gives him a weak defensive tone. Not good. Hope you can stick to the subject for the rest of the show. From Andrew, Art. Glad you feel the same way. Sent a message earlier on here. Then you express the same feelings on the air a few minutes later. I was excited for a classic UFO landing discussion, but what we got used for is his petty fight. Thanks for speaking up. Or from Jocko in New York City, Art. Sounds like this guy's going to cry. What a baby! Totally discredits himself. Let the accused, which isn't him, defend themselves. Or D initial only. Hey Art, I got to say it for old times' sake. This guest bonk! Mary: I hate to be negative, but this guy seems like a whining, pretentious pop. Scott in Andover. Well, I'm enjoying the show tonight. I don't feel a good use of airtime though to discuss nitpicking between Lieutenant Colonel Halt and Mister Robbins. Mark says I think the dispute being aired right now is not necessarily compelling radio, but it is very illustrative of the noise in this field that muddles the waters so badly. How much is disinformation, and how much is ideological headbutting? And finally, Allison (that's where my screen ends at the moment): "What I heard was petty, depressing, and unprofessional, or not professional. Let me tell your guest, please tell your guest to air his dirty laundry elsewhere. Most people don't want to hear this kind of thing. Your guest is making the other guy look better, and it kind of probably gets worse from there."
+Not going to love so much what's coming up. I get messages on computer as I do the program, Peter. I'm going to read you one screen of my latest messages right now.
+
+[02:01:03] Art Bell:  
+Okay, here they come, from Chuck: "You're right, Art. Your guest is being argumentative. Sounds like a crybaby gives and it gives him a weak defensive tone. Not good. Hope you can stick to the subject for the rest of the show."
+
+[02:01:18] Art Bell:  
+From Andrew: "Art, glad you feel the same way. Sent a message earlier on here. Then you express the same feelings on the air a few minutes later. I was excited for a classic UFO landing discussion, but what we got used for is his petty fight. Thanks for speaking up."
+
+[02:01:36] Art Bell:  
+Or from Jocko in New York City: "Art, sounds like this guy's going to cry. What a baby! Totally discredits himself. Let the accused, which isn't him, defend themselves."
+
+[02:01:46] Art Bell:  
+Or D, initial only: "Hey, Art, I got to say it for old times' sake. This guest bonk!"
+
+[02:01:54] Art Bell:  
+Mary: "I hate to be negative, but this guy seems like a whining, pretentious pop."
+
+[02:02:00] Art Bell:  
+Scott in Andover: "Well, I'm enjoying the show tonight. I don't feel a good use of airtime though to discuss nitpicking between Lieutenant Colonel Halt and Mister Robbins."
+
+[02:02:10] Art Bell:  
+Mark says, "I think the dispute being aired right now is not necessarily compelling radio, but it is very illustrative of the noise in this field that muddles the waters so badly. How much is disinformation, and how much is ideological headbutting?"
+
+[02:02:28] Art Bell:  
+And finally, Allison (that's where my screen ends at the moment): "What I heard was petty, depressing, and unprofessional, or not professional. Let me tell your guest, please tell your guest to air his dirty laundry elsewhere. Most people don't want to hear this kind of thing. Your guest is making the other guy look better, and it kind of probably gets worse from there."
 
 [02:02:52] Art Bell:  
 What do you think, Peter?
@@ -1375,7 +1399,7 @@ He stipulated that Larry Warren would not be allowed in the hall if he showed up
 So even if that's the cost to get in, £20, right?
 
 [02:03:34] Peter Robbins:  
-Yeah, yes, that's what they charge.
+Yeah, yes, that's what they charge for.
 
 [02:03:36] Art Bell:  
 Well, he should have tested it then, brought his £20, laid it on the line, and see if they actually barred him.
@@ -1435,7 +1459,10 @@ Yeah. Okay. Got it.
 Thank you. First of all, Art, you really should have Jim Penniston and John Burroughs on the show. I'm talking, you know, as an outside investigator of not even their case. If that's the case, one thing I do not believe is that Jim created this. I think he's a true victim, and I think he either believes this happened to him or he's so involved and invested in it that it's very difficult to back out now.
 
 [02:05:42] Art Bell:  
-Maybe it's look. It's really hard to buy into anything that suddenly pops up 30 years later. Skype, Lewis, you're on the air with Peter.
+Maybe it's look. It's really hard to buy into anything that suddenly pops up 30 years later.
+
+[02:05:50] Art Bell:  
+Skype, Lewis, you're on the air with Peter.
 
 [02:05:52] Caller 5 (Lewis):  
 Thank you. I would like to respond to Mr. Bell's question and ask a question based on new testimony on Dr. J's show just prior to your show, Mister Bell
@@ -1546,7 +1573,10 @@ Yeah. Caller, let's get specific. Caller, get specific. What are you talking abo
 Oh boy.
 
 [02:09:39] Art Bell:  
-Yeah, he's gone. He's gone. That's all right. We'll just move on because he didn't have anything to back up what he was saying. Hi there, you're on the air.
+Yeah, he's gone. He's gone. That's all right. We'll just move on because he didn't have anything to back up what he was saying.
+
+[02:09:45] Art Bell:  
+Hi there, you're on the air.
 
 [02:09:47] Caller 7:  
 Art, it's great to hear you back.
@@ -1708,7 +1738,10 @@ No kidding, caller.
 Well, yeah. I mean, it sounds like a breakup in high school, where one person's telling one side of the story at the event, the other one's telling the other one.
 
 [02:16:05] Art Bell:  
-Kind of, yeah. Let's move on, caller. A new caller. You're on the air. Hello. Yes. Hi.
+Kind of, yeah.
+
+[02:16:06] Art Bell:  
+Let's move on, caller. A new caller. You're on the air. Hello. Yes. Hi.
 
 [02:16:11] Caller 11:  
 Hello.
@@ -1729,7 +1762,7 @@ I want to stay anonymous. I don't like getting in fights, but I think Peter's a 
 I haven't said anything derogatory, ma'am. I have simply repeated what people have either written on the internet or have said here on the air. That's it.
 
 [02:16:40] Caller 11:  
-Oh well. Anyway, I'm glad you're back. I think you're the all-time greatest, and it's just much, much happier that you're back on the air. But Peter is, I met him, and he's a very honest, sincere man, and I think you know he's just trying to bring his truth to the public, and I think you know he's really gotten bashed. But I'm just I also knew Chuck DeCaro and his early days when he worked in New Orleans, and I know he worked on that Rendlesham documentary.
+Oh well. Anyway, I'm glad you're back. I think you're the all-time greatest, and it's just much, much happier that you're back on the air. But Peter is, I've met him, and he's a very honest, sincere man, and I think you know he's just trying to bring his truth to the public, and I think you know he's really gotten bashed. But I'm just I also knew Chuck DeCaro and his early days when he worked in New Orleans, and I know he worked on that Rendlesham documentary.
 
 [02:17:20] Peter Robbins:  
 Yeah.
