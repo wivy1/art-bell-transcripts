@@ -2342,7 +2342,7 @@ Hi, Rick. How's it going in Canada?
 Good. Good. Yourself.
 
 [03:09:55] Sean David Morton:  
-I'm doing good. Thanks. It's nice to see you.
+I'm doing good. Thanks. It's nice and sunny in California.
 
 [03:09:57] Caller 23 (Rick):  
 Happy New Year to you, though. How does this frequency change as it's happening, and the electronic failures that you see? How is this going to affect our nuclear facilities, such as our energy plants that are nuclear, nuclear weapons, nuclear subs, nuclear ships, airplanes,
