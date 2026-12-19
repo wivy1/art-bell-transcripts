@@ -871,7 +871,13 @@ Well, you're off onto a different track there, caller. Listen, Doctor Shargel, y
 Sure.
 
 [00:41:47] Art Bell:  
-I'm sure there are a lot of people. The lines are absolutely jammed. So, stay around. I'm not this one. I'm not for the long haul. Down in WFTL country, that's where we're heard in Fort Lauderdale, Florida.
+I'm sure there are a lot of people. The lines are absolutely jammed. So, stay around.
+
+[00:41:51] Lee Shargel:  
+I'm not this one. I'm up for the long haul.
+
+[00:41:54] Art Bell:  
+Down in WFTL country, that's where we're heard in Fort Lauderdale, Florida.
 
 [00:41:57] Lee Shargel:  
 WFTL. WFTL

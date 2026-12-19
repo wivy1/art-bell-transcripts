@@ -1084,7 +1084,13 @@ No, but I mean for them to contact us to say I would like to be part of this. Oh
 Not really. I mean I think they should contact by email. But I actually had in mind that I could find them. I mean I know I know a number of amateur astronomers, right? And I have four or five in mind already. But if there's anyone who wants to join join this and has got top drawer four star amateur credentials, which to me means the possession and a knowledge of the use of top-level amateur equipment and a long history in the amateur astronomy community, then please do write. That would be wonderful.
 
 [01:18:12] Art Bell:  
-All right. In addition, if there's any hams out there, I'll I'd be glad to handle that end of it. The ways to contact me are well known, and if anybody out there is receiving a signal, there are a lot of ears. Then I certainly want to know about it, and you can believe that we will make it public. So if the hams would contact me and the astronomers would contact Whitley, we will we'll go from here. Sound reasonable? Absolutely. All right, Whitley, you're a real trooper to be up this late. What is it about five o'clock?
+All right. In addition, if there's any hams out there, I'll I'd be glad to handle that end of it. The ways to contact me are well known, and if anybody out there is receiving a signal, there are a lot of ears. Then I certainly want to know about it, and you can believe that we will make it public. So if the hams would contact me and the astronomers would contact Whitley, we will we'll go from here. Sound reasonable?
+
+[01:18:38] Whitley Strieber:  
+Absolutely.
+
+[01:18:39] Art Bell:  
+All right, Whitley, you're a real trooper to be up this late. What is it about five o'clock?
 
 [01:18:44] Whitley Strieber:  
 About five o'clock here. I'm going to go take a. I'm going to go take a nap. That's going to last until noon.

@@ -1640,25 +1640,28 @@ So if I might just leave people with some good words,
 You might.
 
 [02:46:56] Robert Ghost Wolf:  
-It's a prayer from the American Indian here. It's called Great Spirit Grandfather. I ask you to look upon the faces of the children of this earth. Can you see as I that they are all the same? I ask you to look upon them and help us to hold a memory of the original teachings that we might open the people's ask you to help that they might stand strong as we face these winds of change. That they might learn once again to walk without fear and judgment of themselves and each other. For upon this earth, all are your children.
+It's a prayer from the American Indian here. It's called Great Spirit Grandfather. I ask you to look upon the faces of the children of this earth. Can you see as I that they are all the same? I ask you to look upon them and help us to hold a memory of the original teachings that we might open the people's hearts. Grandfather, I ask you to help that they might stand strong as we face these winds of change. That they might learn once again to walk without fear and judgment of themselves and each other. For upon this earth, all are your children.
 
 [02:47:29] Art Bell:  
-That should do it. Thank you,
+That should do it.
 
 [02:47:31] Robert Ghost Wolf:  
-And I'll be here.
+Thank you. And I'll be here.
 
 [02:47:35] Art Bell:  
-And I'll be here. Tell Keith I'm sorry. We'll do it again.
+And I'll be here.
 
-[02:47:39] Robert Ghost Wolf:  
-I'll pass it on.
+[02:47:36] Robert Ghost Wolf:  
+Tell Keith I'm sorry.
+
+[02:47:37] Art Bell:  
+We'll do it again. I'll pass it on.
 
 [02:47:40] Art Bell:  
 Okay, Robert. Good night.
 
 [02:47:42] Robert Ghost Wolf:  
-Good night, Roy.
+Good night, Art.
 
 [02:47:43] Art Bell:  
 That's it, folks. That's Robert Ghost Wolf. And tonight we covered the seven thunders that are coming. Unless we collectively do something about it, I guess it's up to us. Well, what a night, huh? Radio's something else. There's no question about it. In case my line gets back up, my books can be ordered at 1-800-864-7991. Autographed copies for a short while longer. That's it from the high desert. Good night.

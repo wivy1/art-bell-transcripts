@@ -652,7 +652,10 @@ Well, then she should go after people saying anti-Christian things, anti-Jewish 
 Yeah, it just blows my mind that you have the Attorney General of the United States say that.
 
 [00:44:42] Art Bell:  
-Sir. Yeah, okay. Well, I appreciate your call and your sentiment and thought, but ain't going to happen. We still have this thing just barely, but we have this thing called the Constitution, right? I am Art Bell, so you can call that number. That's the national number. Welcome, everybody. I noted the news at the top of the show. I know a lot of stations join here in the second hour. Why I don't know. It seems like it should be hour one, hour two, hour three, but it happens. So we know it was ISIS now, without question. She, the wife, that is, sent out a Facebook message saying that she pledged her allegiance to the Islamic State at about eleven in the morning, and then killed a lot of people along with her husband, who I think she probably was responsible for radicalizing, but that's just my guess. And so it's here in the homeland, but that's not really what we're talking about. We're talking about well, anything you want. This is your program, Friday night. It's all you. Whatever you want to talk about, fair game. I do have one special line. It is my inhuman encounter line. Very productive, I might add. Thus far, those of you who have had a face-to-face encounter with something clearly not human. It would be area code 575-208-7787, 575-208-7787. Let us now go to that line, and see what we can find. Hello. Hello. Hello. Hi.
+Sir. Yeah, okay. Well, I appreciate your call and your sentiment and thought, but ain't going to happen. We still have this thing just barely, but we have this thing called the Constitution, right? I am Art Bell, so you can call that number. That's the national number. Welcome, everybody. I noted the news at the top of the show. I know a lot of stations join here in the second hour. Why I don't know. It seems like it should be hour one, hour two, hour three, but it happens. So we know it was ISIS now, without question. She, the wife, that is, sent out a Facebook message saying that she pledged her allegiance to the Islamic State at about eleven in the morning, and then killed a lot of people along with her husband, who I think she probably was responsible for radicalizing, but that's just my guess. And so it's here in the homeland, but that's not really what we're talking about. We're talking about well, anything you want. This is your program, Friday night. It's all you. Whatever you want to talk about, fair game. I do have one special line. It is my inhuman encounter line. Very productive, I might add. Thus far, those of you who have had a face-to-face encounter with something clearly not human. It would be area code 575-208-7787, 575-208-7787.
+
+[00:46:28] Art Bell:  
+Let us now go to that line, and see what we can find. Hello. Hello. Hello. Hi.
 
 [00:46:37] Caller 8:  
 Hello.
@@ -856,7 +859,10 @@ But nothing after that.
 Oh my gosh, Art! I've seen so many things. I could go on a whole show about Lake Erie mis-the Lake Erie mysteries.
 
 [00:55:25] Art Bell:  
-No, firefly story was sufficient. Thank you very very much, and take care. It would be pretty weird if fireflies just sort of followed you around. I mean, every time you look back, there is a little swarm of light, sort of tailing away from you. Yeah, I suppose I'd eventually ask too. On our encounter line, you are on the air. Hello.
+No, firefly story was sufficient. Thank you very very much, and take care. It would be pretty weird if fireflies just sort of followed you around. I mean, every time you look back, there is a little swarm of light, sort of tailing away from you. Yeah, I suppose I'd eventually ask too.
+
+[00:55:48] Art Bell:  
+On our encounter line, you are on the air. Hello.
 
 [00:55:55] Caller 10 (Jason):  
 Hi. My name is Jason.
@@ -2248,7 +2254,10 @@ All right. We are now going to engage fast blast. All of the numbers that I gave
 God, please bless the earth.
 
 [02:10:38] Art Bell:  
-Indeed, very well done. Thank you. Hello, you're on the air.
+Indeed, very well done. Thank you.
+
+[02:10:40] Art Bell:  
+Hello, you're on the air.
 
 [02:10:42] Caller 26:  
 I once had an encounter with an inhuman. He happens to come on after you.
@@ -2302,7 +2311,10 @@ Hello, you're on the air.
 Hi, this is Matt, the Dungeons and Dragons guy. I found a girl and she likes to wear elf ears for me. So that's pretty cool, right?
 
 [02:12:03] Art Bell:  
-That's way cool, sir. Hello, you're on the air.
+That's way cool, sir.
+
+[02:12:05] Art Bell:  
+Hello, you're on the air.
 
 [02:12:07] Caller 32:  
 If you're not comfortable in your own skin, you're probably just hanging out with the wrong people.
@@ -2494,7 +2506,10 @@ Yes.
 How dare you?
 
 [02:17:10] Art Bell:  
-I do dare. How dare you? Hello. You're on the air.
+I do dare. How dare you?
+
+[02:17:13] Art Bell:  
+Hello. You're on the air.
 
 [02:17:15] Caller 60:  
 God came to me when I was 4 years old, as well.
@@ -2536,7 +2551,10 @@ Earlier, thank you. You're on the air. Hello.
 I saw shadow people in Afghanistan. And I see them in the house too.
 
 [02:17:56] Art Bell:  
-I bet they're everywhere. Actually, you're on the air. Hello.
+I bet they're everywhere, actually.
+
+[02:17:57] Art Bell:  
+You're on the air. Hello.
 
 [02:17:59] Caller 65:  
 I want you to have Willie Nelson on again.
@@ -2662,7 +2680,10 @@ Is you.
 Okay. All right. Good. I think it's pretty scary. Last week during Fast Blast, someone predicted a terrorist attack.
 
 [02:20:30] Art Bell:  
-Yeah, that might be true. You're on the air. Hello.
+Yeah, that might be true.
+
+[02:20:32] Art Bell:  
+You're on the air. Hello.
 
 [02:20:34] Caller 78:  
 Yes, sir. Good morning. Gas is only good if you can pass it.
