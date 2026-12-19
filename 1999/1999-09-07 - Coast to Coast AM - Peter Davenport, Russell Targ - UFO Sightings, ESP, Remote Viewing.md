@@ -875,7 +875,7 @@ I think there's been a survey done. I can't quote that. Somebody I was just disc
 You are familiar with many claims of psychokinetic occurrences, poltergeist activity, that sort of thing-things moving in the air. Frequently, these things seem to occur, Russell, near maturing young women, young teenage girls. Most frequently, seem to be involved in incidents of psychokinetic occurrence. Do you have any thoughts on that, or do you think that it's all a bunch of baloney with regard to claims made of you know things actually move physically moved with the mind?
 
 [01:51:49] Russell Targ:  
-Now I think that things probably move physically. In fact, I have a book in my hand by Ingo Swann called Psychic Sexuality. This whole book that he just published privately talks about the energy that's associated with sexuality, whether it's repressed or manifest. So there's now a tremendous amount of published literature, investigations by psychic researchers, principally William Roll.
+No, I think that things probably move physically. In fact, I have a book in my hand by Ingo Swann called Psychic Sexuality. This whole book that he just published privately talks about the energy that's associated with sexuality, whether it's repressed or manifest. So there's now a tremendous amount of published literature, investigations by psychic researchers, principally William Roll.
 
 [01:52:16] Art Bell:  
 Break all that down in English. What is the basic contention with regard to sexual energy? That's really interesting.

@@ -439,7 +439,7 @@ Abundant, and the cave in Mexico is a habitat for these things. We know they're 
 They live in that cave. Live in the cave? Is that fair to say?
 
 [00:29:15] Jose Escamilla:  
-Yeah. Cave, for whatever reason it is, they're there all the time. I mean, we've had footage from the cave from five different video production crews that have been there the last five years.
+Yeah. Or they exist in the cave, for whatever reason it is, they're there all the time. I mean, we've had footage from the cave from five different video production crews that have been there the last five years.
 
 [00:29:25] Art Bell:  
 That's in here too. Would you explain to people exactly what's on that footage? If they were - draw a mental picture of the whole cave story and just sort of lay it out for us without the video.
