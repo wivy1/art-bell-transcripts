@@ -1453,7 +1453,7 @@ It requires balance. It requires discipline and discernment.
 Try this on for size. I'll let it haunt you the way it has haunted me.
 
 [01:47:22] Brad Steiger:  
-All right, my.
+All right, by the way-
 
 [01:47:22] Art Bell:  
 There is a friend of mine, the son of Bill Lear, John Lear. I'm sure you've heard the name.

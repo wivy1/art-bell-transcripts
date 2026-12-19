@@ -49,7 +49,7 @@ Because it's never, never run through a projector. Actually, the cameraman devel
 Of course. Well, that would answer that as well. This is beginning to look more and more like the real thing.
 
 [00:06:49] Michael Hesemann:  
-I fully agree with you, and this is what we try to do. I'm an independent journalist and UFO researcher, and I started to contact Ray Santilli in February when I heard about it the first time. And my intention was really to find out if this is true or not, and I was very sceptic after the film the first time on May the fifth in the May the fifth viewing. And my intention was to verify or to check out the cameraman's claim.
+I fully agree with you, and this is what we try to do. I'm an independent journalist and UFO researcher, and I started to contact Ray Santilli in February when I heard about it the first time. And my intention was really to find out if this is true or not, and I was very sceptic after I saw the film the first time on May the fifth in the May the fifth viewing. And my intention was to verify or to check out the cameraman's claim.
 
 And one part of it was that in July I went to New Mexico and I tried to locate the crash site, the actual crash site according to the description of the cameraman, and just to check him out how good he knows the area, and to see if we find any traces of any military operation or retrieval operation. And what happened is, first I got a very vague description by Ray Santilli, then I asked Ray, who always was very cooperative, to call the cameraman and give me a more detailed description. And after about five hours, we finally reached the cameraman, and I called him back, and I got a very accurate description, and I followed the description, and it all pointed to an area southwest of Socorro, New Mexico. 
 
@@ -308,7 +308,7 @@ God, I can't imagine. I mean, let's face it, if it were in a language, almost ce
 Would you then think that could be discredited?
 
 [00:38:10] John Anthony West:  
-That would be a very
+That would be a very good question.
 
 [00:38:11] Art Bell:  
 Well. Yes, yes, yes. But if it if it contained that kind of information, John, I don't know how cynical you are, but do you think it would be allowed out?

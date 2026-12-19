@@ -73,7 +73,10 @@ Yeah, but the numbers come in like also a much kinder, gentler number, you see.
 What do you mean?
 
 [00:27:04] Caller 1 (Frank):  
-Well, it's not as harsh as it seems, but what's going to happen is going to happen very soon. That's why it's coming very. Let's break it here on the show.
+Well, it's not as harsh as it seems, but what's going to happen is going to happen very soon. That's why it's coming very.
+
+[00:27:12] Art Bell:  
+Let's break it here on the show.
 
 [00:27:16] Art Bell:  
 What's going to happen?
@@ -1012,9 +1015,9 @@ Yeah,
 You know the pleasure part that sounds good, but there's this story going around up here that you know a lot of people who do this sort of thing end up in the end with their soul in the hot fiery place, getting tortured. You know, there's that story going around up here. Now, if that's wrong, you should correct our impressions.
 
 [01:00:07] Caller 8:  
-Well, no, it's pain and suffering that gives us wisdom, that teaches us the lessons, and then we find the pleasure in it.
+Well, no, it's pain and suffering that gives us wisdom, that teaches us the lessons, and then we find the pleasure in it. It's an easy, complacent life that keeps people living like that.
 
-[01:00:15] Art Bell:  
+[01:00:20] Art Bell:  
 Ah, so ah, it is the pleasure in the pain that people have to understand before they can want what you have to give, right?
 
 [01:00:26] Caller 8:  
@@ -3988,7 +3991,13 @@ That's fine.
 All right, Mark Twain.
 
 [02:53:13] Art Bell:  
-Oh, really? That's really excellent.
+Oh, really?
+
+[02:53:14] Caller 30 (Rachel):  
+Uh-huh.
+
+[02:53:15] Art Bell:  
+Now that's really excellent.
 
 [02:53:16] Caller 30 (Rachel):  
 Awesome, huh?

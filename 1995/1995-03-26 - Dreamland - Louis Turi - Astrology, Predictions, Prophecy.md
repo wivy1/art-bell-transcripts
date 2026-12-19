@@ -131,7 +131,7 @@ So I'm going to ask again your people, your listeners, to make notes of those da
 Wait a minute. Wait a minute. You're telling us that you hit the earthquake that, that was just reported?
 
 [00:10:50] Louis Turi:  
-Yes, you have a copy. I send it to you. You have a copy. I send it to you.
+Yes, you have a copy. I send it to you. You have a copy. I send it to you right now.
 
 [00:10:54] Art Bell:  
 I do, and I'll check it here.
@@ -458,7 +458,7 @@ Absolutely, you do, and you improve it as you gain more senses as you pass into 
 The fourth dimension. Is it possible, Doctor, to contact somebody who has passed on?
 
 [00:32:38] Louis Turi:  
-Yes, it is possible. But if you happen to be born with a dragon star in Pisces, Scorpio, Cancer, you are strongly advised not to do so because you carry with you a lot of residual witchcraft, which could get your soul being possessed. So it is not a good idea unless you have the tools and natural protection as God has designed through your stars. That's why I recommend everybody to be very careful with psychics because they could, not knowingly, obviously, subconsciously they can they can reach that very sensitive area that we call the subconscious, and there they could manipulate your own creativity, the own subtle forces that create a man, so to speak.
+Yes, it is possible. But if you happen to be born with a dragon's tail in Pisces, Scorpio, or Cancer, you are strongly advised not to do so because you carry with you a lot of residual witchcraft, which could get your soul being possessed. So it is not a good idea unless you have the tools and natural protection as God has designed through your stars. That's why I recommend everybody to be very careful with psychics because they could, not knowingly, obviously, subconsciously they can they can reach that very sensitive area that we call the subconscious, and there they could manipulate your own creativity, the own subtle forces that create a man, so to speak.
 
 [00:33:18] Art Bell:  
 So in other words, you could you could contact something that you would not want to contact.

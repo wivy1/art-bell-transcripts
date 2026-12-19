@@ -667,9 +667,9 @@ His guess is that somebody with the idea perhaps of a scam decided that a dried 
 That's right. Yes.
 
 [01:05:02] Linda Moulton Howe:  
-And this is precisely what the drawings and the photographs of the rays in the ichthyology book looks like. It includes the long, what are called claspers, which in the so-called extraterrestrial, they were, they look like somebody had made them as to be legs. The claspers on a stingray are used when there is some sort of sexual intercourse between a male and a female stingray. And there is also a long tail on the stingray, which, when you look at these creatures from the side, in some of the cases, the tail has been doubled up on the back into an odd V shape, which the ichthyologist immediately identified as being the curled up tail of the ray.
+And this is precisely what the drawings and the photographs of the rays in the ichthyology book looks like. It includes the long, what are called claspers, which in the book on the so-called extraterrestrial, they were, they look like somebody had made them as to be legs. The claspers on a stingray are used when there is some sort of sexual intercourse between a male and a female stingray. And there is also a long tail on the stingray, which, when you look at these creatures from the side, in some of the cases, the tail has been doubled up on the back into an odd V shape, which the ichthyologist immediately identified as being the curled up tail of the ray.
 
-And I personally have to comparing the library book from Lajas Library with the ichthyology book. My sense of things and the ichthyologist, Art, is that somebody has tried to pawn off by putting artificial eyes in the air holes at the bottom of the stingray, something that they passed off as being something from outer space, and it's not. It's from the ocean.
+And I personally, after comparing the library book from Lajas Library with the ichthyology book. My sense of things and the ichthyologist, Art, is that somebody has tried to pawn off by putting artificial eyes in the air holes at the bottom of the stingray, something that they passed off as being something from outer space, and it's not. It's from the ocean.
 
 [01:06:21] Art Bell:  
 From wet space. That's right. All right. So there it is, a hoax.
