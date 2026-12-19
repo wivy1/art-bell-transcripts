@@ -1761,7 +1761,7 @@ Good. I have a question for Seth. First off, are the Phoenix Lights enough evide
 Oh no, no. Of course, it's not enough evidence for him. He would have said so.
 
 [03:09:28] Caller 14:  
-Enough. What would be? What would he be looking for?
+It's not enough. What would be? What would he be looking for?
 
 [03:09:32] Art Bell:  
 Now that's a good question. All right, what would be, Seth? That's a good question. What would be enough evidence? What would convince you?
