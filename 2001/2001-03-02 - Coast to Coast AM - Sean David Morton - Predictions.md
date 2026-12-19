@@ -1682,7 +1682,13 @@ When's your next show going to be on UFO sightings? Because I've got a story for
 Well, those shows happen as the sightings occur. All right. So we'll do one one of these days. Usually it's with contemporary occurrences. First-time caller line. You're on the air with Sean David Morton. Hi.
 
 [02:43:34] Caller 8 (Chuck):  
-Hi, Art. Hi, Sean. Hi. Hi. This is Chuck from Washington, Indiana.
+Hi, Art. Hi, Sean.
+
+[02:43:36] Art Bell:  
+Hi.
+
+[02:43:36] Caller 8 (Chuck):  
+Hi. This is Chuck from Washington, Indiana.
 
 [02:43:39] Sean David Morton:  
 Hi, Chuck.

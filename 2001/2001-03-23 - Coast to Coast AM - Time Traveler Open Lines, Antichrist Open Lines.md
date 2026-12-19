@@ -988,7 +988,19 @@ Oh, those are the people in the lower hell realms. Yeah, that would be all of us
 You're trying to suggest you're above. You're above all that.
 
 [00:59:15] Caller 8:  
-We have a mission, and what is it? It is to bring you closer to our Father, to bring it to bring him love, and to bring you pleasure, and to draw you into our world. Pleasure, because he is the God of this world, and those of you who don't want to accept us will go off with that other.
+We have a mission.
+
+[00:59:18] Art Bell:  
+And what is it?
+
+[00:59:21] Caller 8:  
+It is to bring you closer to our Father, to bring it to bring him love, and to bring you pleasure, and to draw you into our world.
+
+[00:59:31] Art Bell:  
+Pleasure.
+
+[00:59:32] Caller 8:  
+Because he is the God of this world, and those of you who don't want to accept us will go off with that other.
 
 [00:59:40] Art Bell:  
 All right, here's the thing that I think stop stops a lot of people who are listening right now from coming over to your side.
@@ -3613,7 +3625,13 @@ Yeah, but I see.
 I told them about the earthquake in the northwest, and they got pretty prepared for that. But-
 
 [02:39:25] Art Bell:  
-The one in Seattle, in that area, yeah. So you then feel like you helped somebody.
+The one in Seattle?
+
+[02:39:28] Caller 27:  
+In that area, yeah.
+
+[02:39:31] Art Bell:  
+So you then feel like you helped somebody.
 
 [02:39:34] Caller 27:  
 What's that?
@@ -4480,7 +4498,13 @@ Oh, I see. So you were much further than into the game.
 Yeah. These are things that take place in this year.
 
 [03:06:46] Art Bell:  
-The last baseball game. Yes. Good lord.
+The last baseball game?
+
+[03:06:47] Caller 37:  
+Yes.
+
+[03:06:48] Art Bell:  
+Good lord.
 
 [03:06:49] Caller 37:  
 There's, boy, I spent a lot of time studying up in libraries, learning as much as I could.

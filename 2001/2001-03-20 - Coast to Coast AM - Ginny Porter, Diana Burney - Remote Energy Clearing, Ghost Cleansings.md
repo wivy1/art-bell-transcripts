@@ -2414,7 +2414,13 @@ Hello, Art. This is Larry in Seattle.
 Yes, Larry.
 
 [02:23:20] Caller 17 (Larry):  
-Hey, I just attended a seminar with Doctor Scott Pearl. Eric Scott Pearl. Yes. He was on your radio show here several months ago. Yes, he was. And it would be great if you had him back on. What a phenomenal experience that was.
+Hey, I just attended a seminar with Doctor Scott Pearl. Eric Scott Pearl. Yes. He was on your radio show here several months ago.
+
+[02:23:28] Art Bell:  
+Yes, he was.
+
+[02:23:29] Caller 17 (Larry):  
+And it would be great if you had him back on. What a phenomenal experience that was.
 
 [02:23:34] Art Bell:  
 And what did you see him do?
@@ -2807,7 +2813,19 @@ Right. And when I heard that, it was more of a muffled sound. But the scream you
 Ah, yeah, they were close.
 
 [02:45:35] Caller 22 (Don):  
-And another thing I was wondering about: you remember Steve that used to call in a long time ago when you were on before you went off, time traveler Steve? Yeah. Yes. I thought he was pretty interesting talking about the Commandant and how Kennedy was killed and stuff. Do you think he really knew anything, or what's your opinion on that?
+And another thing I was wondering about: you remember Steve that used to call in a long time ago when you were on before you went off?
+
+[02:45:41] Art Bell:  
+Time traveler Steve?
+
+[02:45:43] Caller 22 (Don):  
+Yeah.
+
+[02:45:43] Art Bell:  
+Yes.
+
+[02:45:44] Caller 22 (Don):  
+I thought he was pretty interesting talking about the Commandant and how Kennedy was killed and stuff. Do you think he really knew anything, or what's your opinion on that?
 
 [02:45:57] Art Bell:  
 I don't know. I that's an honest answer. I don't know whether he really knew anything. I'm sure that if we do a time traveler night, Steve will pop up.

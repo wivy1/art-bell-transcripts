@@ -406,7 +406,13 @@ You know what's interesting about it is that many years ago, a man who was with 
 All right, back for a second to the environment, and then back to The Key. I'm still convinced it's all somehow tied together. But somebody asked on our fast blast, Whitley, for you to recap the book that you co-authored years ago regarding warnings about the environment. Then, Nature's End.
 
 [00:49:01] Whitley Strieber:  
-Nature's End. Yes, Nature's End was written in- it was published in 1985, written with a guy named James Kunetka, an old friend, a science writer at the time, and Jim and I basically put together a story of the future as we saw it in year 2050, which turned out to be full of all kinds of weirdly prophetic stuff. That some of it was in the genuinely strange, and some of it is simply good scientific forethought on Jim's part. You can see he's a very smart man. The strange part is like we have an automobile in the book called the Hunyadi, and a few years later here comes the Hyundai, and little things like that. There's another thing, for example, in it we have in it the idea of solar probe and of a probe that is periodically sent into the sun to determine what weather changes the changing nature of the sun will cause on Earth, and that was all pooh-poohed at the time as being nonsense that the Earth the sun's energy hitting the Earth was so constant that it wasn't a factor. Now there are scientists saying, and I'm just working on this right now, that that the solar wind, the solar the protons and gamma rays that come out, for example, during a solar maximum, which is happening right now, have a massive effect on the Earth's atmosphere. So that was all turned out to be true. The book is coming true. What can I tell you? Nature's end is happening.
+Nature's End. Yes, Nature's End was written in- it was published in 1985, written with a guy named James Kunetka, an old friend, a science writer at the time, and Jim and I basically put together a story of the future as we saw it in year 2050, which turned out to be full of all kinds of weirdly prophetic stuff. That some of it was in the genuinely strange, and some of it is simply good scientific forethought on Jim's part. You can see he's a very smart man. The strange part is like we have an automobile in the book called the Hunyadi, and a few years later here comes the Hyundai, and little things like that. There's another thing, for example, in it we have in it the idea of solar probe and of a probe that is periodically sent into the sun to determine what weather changes the changing nature of the sun will cause on Earth, and that was all pooh-poohed at the time as being nonsense that the Earth the sun's energy hitting the Earth was so constant that it wasn't a factor. Now there are scientists saying, and I'm just working on this right now, that that the solar wind, the solar the protons and gamma rays that come out, for example, during a solar maximum, which is happening right now, have a massive effect on the Earth's atmosphere. So that was all turned out to be true. The book is coming true.
+
+[00:50:38] Art Bell:  
+What can I tell you?
+
+[00:50:39] Whitley Strieber:  
+Nature's end is happening.
 
 [00:50:41] Art Bell:  
 I know, and I'm worried about global superstorms happening.
@@ -415,7 +421,13 @@ I know, and I'm worried about global superstorms happening.
 Well, I'm very worried about it happening because what's so scary is it's happening. It's so much faster than I thought it would.
 
 [00:50:53] Art Bell:  
-All right, let's proceed with what the gentleman who fed you the white liquid. I'll never get over that, I have to say, he said there is a much larger world behind your backs, meaning humans, of course. Right. It is this world to which man is blind, man is soul blind, and God blind. Yes. What do you think he meant?
+All right, let's proceed with what the gentleman who fed you the white liquid. I'll never get over that, I have to say, he said there is a much larger world behind your backs, meaning humans, of course. Right. It is this world to which man is blind, man is soul blind, and God blind.
+
+[00:51:16] Whitley Strieber:  
+Yes.
+
+[00:51:17] Art Bell:  
+What do you think he meant?
 
 [00:51:18] Whitley Strieber:  
 I think that he meant that we only see a very small part of the world around us. He talks about in there, for example, he talks about what a psychic is and how that actually works. He just he says that there is a layer of a sort of electromagnetic kind of above the skin of the body, which is there. It's what we, when we put an EKG on somebody, we're detecting it through that, that electromagnetic layer. He says this is an organ, and that he shows how to use it to be psychic. It's quite amazing. In just a couple of sentences in here, I think what he's saying is we're just not really looking up, and we need to look up, and we also need to look inside ourselves because we have souls, and they're really important. He goes in this as to why they're important. He talks about sin and ecstasy and heaven and all that kind of stuff, but he makes it so clear, there's no mystery to it when he's finished. It's just very straightforward and very simple, and you understand where we are.
@@ -553,7 +565,13 @@ Let me just pick out one little part of the book. A question: Are you an intelli
 That's a man who must know, must have had experience with intelligent machines wherever he was from. And you know, there's a book. It's not out yet. I believe it's being written right now by a scientist who's saying essentially the same thing that intelligent machines may emerge in our world without our realizing it, and that they wouldn't necessarily let themselves be known to us because their first concern would be their own survival. Of course, and so when he said that, if I was, I would deceive you. I thought even at the time, my God, he looks human. What is this? Nothing is there but a bunch of wires.
 
 [01:15:55] Art Bell:  
-Well, that's right. Sure. What is your best guess about who this man was?
+Well, that's right.
+
+[01:15:56] Whitley Strieber:  
+Sure.
+
+[01:15:58] Art Bell:  
+What is your best guess about who this man was?
 
 [01:16:03] Whitley Strieber:  
 Well, that changes from day to day. My best guess before I read Sir Peter Horsley's memoir was that he was like a an enlightened person, like a Knight Templar or something. Someone like the mysterious man who allegedly appeared during the signing of the Declaration of Independence and convinced the ones who were afraid of signing it to go ahead and do it? The you know one of these or like Hecatecoddle or someone who just these people who appear mysteriously and seem to be possessed of great knowledge and we just never know where they come from. Then I thought he might have been an angel. That is, was Michael and a friend, Lori Barnes, who had an encounter with someone who said his name was Michael and said he was an archangel, very bluntly and scared her so badly she's never forgotten it. And I thought maybe it's true. Maybe they do come among us. I mean, I'd be the ideal person to be caught unaware by an angel, as it says in the, I believe, in the Bible.
@@ -817,7 +835,13 @@ Yeah, it's the same here. Same, the way people react to it, my life as well.
 All right. Not a lot of time. First-time caller line, you're on the air with Whitley Strieber. Hello.
 
 [01:40:51] Caller 5 (Cheryl):  
-Hello. Hi, hi, hi, Art. Hi, I'm glad you're back.
+Hello. Hi, hi, hi, Art.
+
+[01:40:54] Art Bell:  
+Hi.
+
+[01:40:54] Caller 5 (Cheryl):  
+I'm glad you're back.
 
 [01:40:55] Art Bell:  
 I'm glad I'm back.

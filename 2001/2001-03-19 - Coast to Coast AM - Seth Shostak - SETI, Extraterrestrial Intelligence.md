@@ -1111,7 +1111,13 @@ Yeah, well, maybe that might be the case, but all I'm saying is that it might re
 Absolutely,
 
 [01:13:31] Seth Shostak:  
-And the next generation of that, and it's just like computers, and pretty soon you've got machines that are, you know, far smarter than the entire human population. Absolutely, and so since I think obviously that that's going to be very uncomfortable for us.
+And the next generation of that, and it's just like computers, and pretty soon you've got machines that are, you know, far smarter than the entire human population.
+
+[01:13:36] Art Bell:  
+Absolutely.
+
+[01:13:38] Seth Shostak:  
+And so since I think obviously that that's going to be very uncomfortable for us.
 
 [01:13:47] Art Bell:  
 Well, another, I guess what I'm saying is biology is rather fragile compared to, oh, I don't know, 100 generations of artificial intelligence improving upon itself. We would be considered very fragile indeed.

@@ -1050,7 +1050,13 @@ And I'd like to try to play that for you if I can. Oh. Yeah, this was over a yea
 Yes.
 
 [01:22:50] Caller 4 (Josh):  
-It wasn't on that Halloween, but it was near it. I was working at Halloween store, and I had a friend, couple friends actually, they were telling me about weird stuff they saw around their apartment near in Seattle near SeaTac area. Right. And so I had heard on your show actually from the GIS.
+It wasn't on that Halloween, but it was near it. I was working at Halloween store, and I had a friend, couple friends actually, they were telling me about weird stuff they saw around their apartment near in Seattle near SeaTac area.
+
+[01:23:05] Art Bell:  
+Right.
+
+[01:23:06] Caller 4 (Josh):  
+And so I had heard on your show actually from the GIS.
 
 [01:23:11] Art Bell:  
 Yes,
@@ -1923,10 +1929,22 @@ Very different, separate energies.
 Maybe.
 
 [02:17:47] Caller 14 (Barbara):  
-Maybe it was the same, and it was just playing tricks on me because you know that's what they do. And I hadn't been drinking.
+Maybe it was the same, and it was just playing tricks on me because you know.
+
+[02:17:50] Art Bell:  
+That's what they do.
+
+[02:17:51] Caller 14 (Barbara):  
+And I hadn't been drinking.
 
 [02:17:52] Art Bell:  
-I'm with you. All right, thank you very much. It seems to happen to those who drink and snort and smoke, as well as those who are stone cold sober. So make of that what you will. West of the Rockies, you're on the air. Good morning.
+I'm with you.
+
+[02:17:54] Caller 14 (Barbara):  
+All right.
+
+[02:17:55] Art Bell:  
+Thank you very much. It seems to happen to those who drink and snort and smoke, as well as those who are stone cold sober. So make of that what you will. West of the Rockies, you're on the air. Good morning.
 
 [02:18:08] Caller 15:  
 Hello.
@@ -2283,7 +2301,13 @@ We went to one of the priests in town, who did the floral blessing of the house.
 Well, I appreciate the call. I don't like things with red eyes. I've never liked things with red eyes. To me, for some reason, that is evil personified. Red glowing eyes. I don't know why I feel that way, but I do. Evil personified. Nightmare stuff. West of the Rockies, you're on the air.
 
 [02:36:33] Caller 19 (Deb):  
-Hi, Art. Hi. Hi. I got a story for you from Okinawa.
+Hi, Art.
+
+[02:36:33] Art Bell:  
+Hi.
+
+[02:36:34] Caller 19 (Deb):  
+Hi. I got a story for you from Okinawa.
 
 [02:36:37] Art Bell:  
 Okinawa.

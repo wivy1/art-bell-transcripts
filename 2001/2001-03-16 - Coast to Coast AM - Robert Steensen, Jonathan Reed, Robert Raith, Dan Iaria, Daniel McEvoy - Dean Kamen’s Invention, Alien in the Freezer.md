@@ -761,7 +761,13 @@ Uh-huh. All right. So you believe that to be yourself up there?
 As far as I can tell, I don't have a computer in front of me.
 
 [01:12:59] Art Bell:  
-All right. Keith knows the web address. People can check it out for themselves. Doctor, are you practicing now? No, you're not.
+All right. Keith knows the web address. People can check it out for themselves. Doctor, are you practicing now?
+
+[01:13:09] Jonathan Reed:  
+No.
+
+[01:13:10] Art Bell:  
+You're not?
 
 [01:13:10] Jonathan Reed:  
 No, I've been on the move ever since this happened.
@@ -2144,7 +2150,13 @@ My background is in mechanical engineering. I graduated from Purdue University w
 All right. Well, look, you've been a lot closer to this than any of the rest of us, so you've done a lot more investigation. Obviously, you've got documentation on the website, which we're getting a link to right now. It should be up there by now. And I just don't know how to thank you. Is there anything else, Dan, that you'd like to add?
 
 [02:56:00] Dan Iaria:  
-Yes. The information that you were talking about with the email verification earlier in the show that somebody had emailed you with. Yes, I have that up on my website as well, so they can step down through that and take a look at how the process behind it. Art, yes, Jonathan just called me on my cell phone and said for you to try calling him again.
+Yes. The information that you were talking about with the email verification earlier in the show that somebody had emailed you with.
+
+[02:56:06] Art Bell:  
+Yes.
+
+[02:56:07] Dan Iaria:  
+I have that up on my website as well, so they can step down through that and take a look at how the process behind it. Art, yes, Jonathan just called me on my cell phone and said for you to try calling him again.
 
 [02:56:21] Art Bell:  
 All right, I'll try that in a few moments. We're coming up to a break. I want to finish with Dan, so we'll pick it all back up and put it back together. I hope at the bottom of the hour. So, Dan, may I ask you this? Beyond any shadow of a doubt, how convinced are you that all of this is absolutely real, Dan?

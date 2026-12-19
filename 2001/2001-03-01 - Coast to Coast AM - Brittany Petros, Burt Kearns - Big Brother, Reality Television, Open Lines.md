@@ -1464,7 +1464,19 @@ So we found a couple, brought them to a to an island that was deserted. It was j
 Yeah.
 
 [01:35:46] Burt Kearns:  
-So after the first day, the couple were covered in welts from mosquito bites. Not exactly good camera fodder. Then after several days, they began to warm to each other, and they had a very romantic evening, which was followed by the morning when they began to confess to each other their sins. Whereupon the wife confessed on camera to her husband that in the three years of their marriage she had more than fifty affairs, including one with his brother. Fifty and one with his brother. And we were lucky to get everyone off the island alive. But it.
+So after the first day, the couple were covered in welts from mosquito bites.
+
+[01:35:52] Art Bell:  
+Not exactly good camera fodder.
+
+[01:35:54] Burt Kearns:  
+Then after several days, they began to warm to each other, and they had a very romantic evening, which was followed by the morning when they began to confess to each other their sins. Whereupon the wife confessed on camera to her husband that in the three years of their marriage she had more than fifty affairs, including one with his brother.
+
+[01:36:15] Art Bell:  
+Fifty and one with his brother.
+
+[01:36:17] Burt Kearns:  
+And we were lucky to get everyone off the island alive. But it.
 
 [01:36:20] Art Bell:  
 Yeah, I was going to say, you know, that could have turned out very differently. It could have turned out with somebody dying and then what?
@@ -2109,7 +2121,13 @@ Yeah,
 Burt.
 
 [02:10:37] Burt Kearns:  
-Question one: Yes, the Truman Show was a bit prophetic, and again, when you look at people who have these internet cams where you can follow them around, you know, all day, unscripted, just following their lives, it's out there now, and that's what that's what's happening now. And yes, do I feel a twinge of guilt over what we have wrought? Yes, in television today. Yes, and I would say the answer would have to be yes, because in some cases it's a twinge of pride when you see that today, that more of America is being covered by the news.
+Question one: Yes, the Truman Show was a bit prophetic, and again, when you look at people who have these internet cams where you can follow them around, you know, all day, unscripted, just following their lives, it's out there now, and that's what that's what's happening now. And yes, do I feel a twinge of guilt over what we have wrought? Yes, in television today.
+
+[02:10:59] Art Bell:  
+Yes.
+
+[02:10:59] Burt Kearns:  
+And I would say the answer would have to be yes, because in some cases it's a twinge of pride when you see that today, that more of America is being covered by the news.
 
 [02:11:16] Art Bell:  
 Yeah, but here's a fair question on your side of things, a defense for you, and it's that which is first, the horse or the cart. In other words, are you guys producing something that tempts people, tantalizes people, suckers people in, puts a hook in them, and you know, certainly the hook's in me. It's in my wife. We both love these things. Or aren't you really just giving people what they want, or are you creating the market itself? I mean, you must wonder about that a lot.

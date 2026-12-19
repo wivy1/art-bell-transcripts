@@ -680,7 +680,13 @@ So you could see the houses, modern houses,
 But it was like you could see buffalo. They were brown. They had color, and they were running. I could see muscles and heads popping up and down, and it was very brief, but the time that seemed very real. And I started wondering if I was losing sanity, quite frankly.
 
 [01:41:37] Art Bell:  
-I understand. All right, Sparrow. Listen, I've got to run, but I really, really appreciate your call. Thank you. Thank you. That's a result of eight MRIs. I'm not sure if Bloomington was where the buffalo roamed in the old days. Might have been the really old days, and so it might have been a hallucination, right? Or it could have been. You've got to imagine the possibility that it could have been a bit of a time slip as well. West of the Rockies, You're on the air. Hello.
+I understand. All right, Sparrow. Listen, I've got to run, but I really, really appreciate your call. Thank you.
+
+[01:41:41] Caller 3 (Sparrow):  
+Thank you.
+
+[01:41:41] Art Bell:  
+That's a result of eight MRIs. I'm not sure if Bloomington was where the buffalo roamed in the old days. Might have been the really old days, and so it might have been a hallucination, right? Or it could have been. You've got to imagine the possibility that it could have been a bit of a time slip as well. West of the Rockies, You're on the air. Hello.
 
 [01:42:07] Caller 4 (Wendy):  
 Hi. Hi. Hi. This is Wendy on Vashon Island.
@@ -974,7 +980,13 @@ Okay, well it was good talking to you, Art. I am glad to have you back.
 Oh well, glad to be back. All right, 2.4 megawatts or more at 180 cycles. My God, that's a lot. And there you are. Strange things happen. Now, is it affecting the brain? Possibly. Or is it creating an immediate field that's allowing these things to be seen? Either one or both are possible, aren't they? Wildcard line. You're on the air. Hi.
 
 [02:03:45] Caller 6 (Ann):  
-Hello, Art. Hello. Yes, this is Ann in Springfield, Missouri.
+Hello, Art.
+
+[02:03:47] Art Bell:  
+Hello.
+
+[02:03:48] Caller 6 (Ann):  
+Yes, this is Ann in Springfield, Missouri.
 
 [02:03:50] Art Bell:  
 How are you doing, Ann?
@@ -992,7 +1004,13 @@ This is wonderful. Yes. I have a dimensional experience story for you.
 Oh.
 
 [02:04:10] Caller 6 (Ann):  
-Back in 1992, I was living in the Colorado Rocky Mountains, and this was in November of 92. Yes. I lived on the side of the mountain on the Continental Divide, just below timberline.
+Back in 1992, I was living in the Colorado Rocky Mountains, and this was in November of 92.
+
+[02:04:17] Art Bell:  
+Yes.
+
+[02:04:17] Caller 6 (Ann):  
+I lived on the side of the mountain on the Continental Divide, just below timberline.
 
 [02:04:21] Art Bell:  
 Right.
@@ -1010,7 +1028,13 @@ About 11,000 feet.
 Eleven thousand, that's way up there.
 
 [02:04:33] Caller 6 (Ann):  
-Yeah, very thin air. Yeah, indeed. It was about eleven thirty at night. Had been visiting some friends in Breckenridge and was on my way home in my four-wheel drive truck. Right. It was a very quiet evening. No moonlight yet. Nice fresh snowfall. You know how quiet it gets in the mountains or the desert after a rain or a snow.
+Yeah, very thin air.
+
+[02:04:35] Art Bell:  
+Yeah, indeed.
+
+[02:04:36] Caller 6 (Ann):  
+It was about eleven thirty at night. Had been visiting some friends in Breckenridge and was on my way home in my four-wheel drive truck. Right. It was a very quiet evening. No moonlight yet. Nice fresh snowfall. You know how quiet it gets in the mountains or the desert after a rain or a snow.
 
 [02:04:50] Art Bell:  
 I do indeed.
@@ -1163,7 +1187,13 @@ Well, if the bump suddenly begins to ripple and something with large teeth bites
 I'll do that.
 
 [02:10:01] Art Bell:  
-All right, thank you. Thank you. Take care. Just a little bump. Would you go to the doctor? I don't know. That's a pretty strange story. East of the Rockies, you're on the air. Hello.
+All right, thank you.
+
+[02:10:02] Caller 6 (Ann):  
+Thank you.
+
+[02:10:02] Art Bell:  
+Take care. Just a little bump. Would you go to the doctor? I don't know. That's a pretty strange story. East of the Rockies, you're on the air. Hello.
 
 [02:10:17] Caller 7:  
 Hi, Art. Hello. I'm calling. I have an uncle of my family that worked down at Groom Lake in the early '50s.

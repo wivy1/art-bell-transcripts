@@ -1160,7 +1160,13 @@ No. When I talked to Dr. Jack Kasher, he's a professor of physics in Nebraska. H
 Have you ever seen a rod do anything heroic? I mean, or in some interaction with a human being, is there any indication that they care about us at all, other than we're just sort of something that moves very, very slowly and is not to be thought of as anything special?
 
 [01:19:49] Jose Escamilla:  
-No, I haven't, but I did see a shot, and you know, the network in Northern Oregon has not released the footage to me, but I saw this man. It's a football game where this rod flies in along the field. The guy throws the football, and there's a referee running alongside the guy that's going to catch the ball. Yep, they do. This rod flies through and hits the referee, and he reacts. Really? Yeah, he reacts, and then you can see what appears to be like a water substance hit the ground.
+No, I haven't, but I did see a shot, and you know, the network in Northern Oregon has not released the footage to me, but I saw this man. It's a football game where this rod flies in along the field. The guy throws the football, and there's a referee running alongside the guy that's going to catch the ball. Yep, they do. This rod flies through and hits the referee, and he reacts.
+
+[01:20:11] Art Bell:  
+Really?
+
+[01:20:11] Jose Escamilla:  
+Yeah, he reacts, and then you can see what appears to be like a water substance hit the ground.
 
 [01:20:17] Art Bell:  
 Well, I've seen a lot of really bad calls, Jose.
@@ -2705,7 +2711,13 @@ Right, that was Skyfish, you said.
 Right, it's Skyfish at `pacbell.net`.
 
 [02:44:50] Caller 9 (Jerry):  
-`pacbell.net`. Yes, sir. All right, I got you. And Art, appreciate your show, buddy.
+`pacbell.net`.
+
+[02:44:52] Art Bell:  
+Yes, sir.
+
+[02:44:53] Caller 9 (Jerry):  
+All right, I got you. And Art, appreciate your show, buddy.
 
 [02:44:56] Art Bell:  
 All right, thank you very much for calling. Take care.

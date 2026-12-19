@@ -1466,7 +1466,13 @@ And so we thought to ourselves, well, this must be some sort of you know ghost.
 You heard footsteps, or you actually saw footprints, or what?
 
 [01:50:50] Melvin Morse:  
-No, we heard them, and we didn't just hear them. We would occasionally rent the place out, really, and our renters would also make the same comments.
+No, we heard them, and we didn't just hear them. We would occasionally rent the place out.
+
+[01:50:54] Art Bell:  
+Really?
+
+[01:50:54] Melvin Morse:  
+And our renters would also make the same comments.
 
 [01:50:57] Art Bell:  
 Well, now see, that should have modified your attitude a little bit.
@@ -1544,7 +1550,13 @@ Yeah, I'll be humbled. That's for sure.
 All right. Listen, listen. Here we go. We got to get the phones a little bit. Wildcard line, you're on the air with Doctor Morse.
 
 [01:56:24] Caller 2 (Dave):  
-Hi, Art. Hi. This is Dave in Pahrump.
+Hi, Art.
+
+[01:56:25] Art Bell:  
+Hi.
+
+[01:56:25] Caller 2 (Dave):  
+This is Dave in Pahrump.
 
 [01:56:26] Art Bell:  
 Hi, Dave. Oh, here in town.
@@ -1946,7 +1958,13 @@ Well, all it devalues is the concept of consciousness continuing.
 Sure,
 
 [02:16:12] Art Bell:  
-That's all. I'm not in any way devaluing the experience itself. I'm sure it's very spiritual, very wonderful, comforting, eases death, and does all of that. But heightens your psychical abilities, activates the areas of the brain. All of that. All of that. Yes. Listen. Since he brought that up, electrocution. Did you hear the story I read in the first hour before you got on the air? No. Tell me. Let me read it to you. From Reuters News Service, mainstream news service, right? Just in, electrocuted man rises from the dead. A Kazakh man, as in Kazakhstan, okay, who was electrocuted and buried, shocked his friends and family by turning up for his own funeral feast. Now listen carefully. The man was wrapped in a cloth shroud, according to Muslim tradition, buried in a shallow grave after apparently dying while trying to steal power cables in eastern Kazakhstan. But get this, doctor. Two days later, he regained consciousness, rose naked from the ground, and actually they go on to say he had difficulty flagging down a vehicle to take him home. Yes, I'm sure he did.
+That's all. I'm not in any way devaluing the experience itself. I'm sure it's very spiritual, very wonderful, comforting, eases death, and does all of that. But heightens your psychical abilities, activates the areas of the brain. All of that. All of that. Yes. Listen. Since he brought that up, electrocution. Did you hear the story I read in the first hour before you got on the air?
+
+[02:16:38] Melvin Morse:  
+No. Tell me.
+
+[02:16:39] Art Bell:  
+Let me read it to you. From Reuters News Service, mainstream news service, right? Just in, electrocuted man rises from the dead. A Kazakh man, as in Kazakhstan, okay, who was electrocuted and buried, shocked his friends and family by turning up for his own funeral feast. Now listen carefully. The man was wrapped in a cloth shroud, according to Muslim tradition, buried in a shallow grave after apparently dying while trying to steal power cables in eastern Kazakhstan. But get this, doctor. Two days later, he regained consciousness, rose naked from the ground, and actually they go on to say he had difficulty flagging down a vehicle to take him home. Yes, I'm sure he did.
 
 [02:17:28] Melvin Morse:  
 Yeah.
@@ -2429,7 +2447,13 @@ All right.
 Oh, okay. Because what my theory is that we use a certain part of our brain called our right temporal lobe to access a timeless, spaceless, sort of endless source of energy and knowledge that physicists would call non-local reality, which is you know, which is basically all of reality all wrapped up together, so the seeing the future and seeing the past, of course, then you know would be quite straightforward because you're accessing this timeless place. And I would use as evidence of that when you look at people like, for example, Edgar Cayce, who you know I think you know a credible sort of prophet. One thing that you notice about them is they can't tell you exactly when it's going to happen, you know. And Edgar Cayce himself said that when he was in these states, he couldn't really tell whether it's going to happen in 10 years or 100 years or 1,000 years.
 
 [02:48:35] Art Bell:  
-Remote viewers have the exact same difficulty. Exactly, they seem to get the events right, the timelines way wrong.
+Remote viewers have the exact same difficulty.
+
+[02:48:38] Melvin Morse:  
+Exactly.
+
+[02:48:38] Art Bell:  
+They seem to get the events right, the timelines way wrong.
 
 [02:48:41] Melvin Morse:  
 But remote viewing studies also show that it's not time dependent. For example, they can ask someone to remote view what a target, you know, what the target person is going to see tomorrow, or saw yesterday, and they're just as accurate, you know, with those kinds of targets as they are with real time targets.

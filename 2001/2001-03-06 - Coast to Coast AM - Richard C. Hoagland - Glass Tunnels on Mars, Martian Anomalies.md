@@ -131,7 +131,13 @@ Yes.
 And then he says, the solar system has failed to live up to expectations. Although the moon was written off a long time ago, there were still hopes for Mars until our space probes showed that it was a frozen desert with an atmosphere far too thin to breathe, even if it contained oxygen, which it doesn't. No canals, no princesses, probably no life of any kind. Then he said, the beginning of his escalation. Well, I don't believe it. The still busy Mars Surveyor has sent back some of the most extraordinary images ever received from space. One shows what any unbiased observer would say are clumps of bushes in a frozen landscape. Even more spectacular are gigantic glass worms, hundreds of feet long. They are probably frozen lava tubes, but I can't help hoping. And he ended his piece, which was pretty provocative to you and me, Art, with "Stay tuned."
 
 [00:13:21] Art Bell:  
-Stay tuned. All right, I stick with my original premise, and I bolster my original premise by actually going to some things that you have said in the past about Dr. Carl Sagan before he passed, Richard. Yes. Sorry, but I'm sticking to it. As Dr. Sagan was coming to the end of his life, and he fully well knew he was coming to the end of his life, he began to say some things that were very, very different than his professional life.
+Stay tuned. All right, I stick with my original premise, and I bolster my original premise by actually going to some things that you have said in the past about Dr. Carl Sagan before he passed, Richard.
+
+[00:13:36] Richard C. Hoagland:  
+Yes.
+
+[00:13:37] Art Bell:  
+Sorry, but I'm sticking to it. As Dr. Sagan was coming to the end of his life, and he fully well knew he was coming to the end of his life, he began to say some things that were very, very different than his professional life.
 
 [00:13:53] Richard C. Hoagland:  
 Well, all right. Let's not get hung up on the why.
@@ -925,7 +931,13 @@ And then on the right, we have a close-up of the front of it.
 Yes.
 
 [00:49:55] Richard C. Hoagland:  
-That teardrop shape is about two miles long, and that structure is absolutely not geology. There's no geological mechanism that Ron or anybody else has come up with to explain that. The closest we could come were some kind of organic remains, like bone structures, or if you do thin sections of oh, and that's where the plasma is generated, yes, white blood cells and all that,
+That teardrop shape is about two miles long, and that structure is absolutely not geology. There's no geological mechanism that Ron or anybody else has come up with to explain that. The closest we could come were some kind of organic remains, like bone structures, or if you do thin sections of oh, and that's where the plasma is generated.
+
+[00:50:23] Art Bell:  
+Yes.
+
+[00:50:24] Richard C. Hoagland:  
+White blood cells and all that,
 
 [00:50:25] Art Bell:  
 Right?
