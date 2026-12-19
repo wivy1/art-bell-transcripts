@@ -840,7 +840,7 @@ That's right, and I think all of us have a right to know precisely what the risk
 Go ahead. Go ahead.
 
 [01:44:48] Michio Kaku:  
-Is `mkaku@aol.com`. I have another address for my university, but I keep that for my scientific correspondence with the Russians and
+Is `mkaku@aol.com`. I have another address for my university, but I keep that for my scientific correspondence with the Russians and French, and French.
 
 [01:45:00] Art Bell:  
 That's `mkaku@aol.com`.

@@ -3278,10 +3278,10 @@ I saw one in 1982.
 Well, then you are a constituent of Peter Gersten’s and CAUS.
 
 [03:20:35] Caller 13 (Mike):  
-This was strange. It was at a carnival, on a golf course in New York State. As
+This was strange. It was at a carnival, on a golf course in New York State.
 
 [03:20:41] Art Bell:  
-Good a place as any, I guess.
+It was as good a place as any, I guess.
 
 [03:20:43] Caller 13 (Mike):  
 Yeah, it came over a. Well, it kind of like hovered, over a patch of trees, and it stopped right above me and three other people. We just looked up at it for I don't know how long, but. Yep. It just, I mean, kind of grew small.

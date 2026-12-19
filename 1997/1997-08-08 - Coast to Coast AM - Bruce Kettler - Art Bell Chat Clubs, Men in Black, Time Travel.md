@@ -3839,10 +3839,10 @@ I know, but if I tell you, he'll hear Well, I can tell you. I could tell you on 
 Yeah, but if you're not on the line and we ask that question and he gives an answer, we've got to accept it.
 
 [03:05:45] Caller 31 (Tony):  
-You're going to ask him afterwards when you know when you and him are talking privately. You told him to. Yeah, but still,
+You're going to ask him afterwards when you know when you and him are talking privately. You told him to.
 
 [03:05:50] Art Bell:  
-How am I going to know? If he's telling me the truth, he could tell me any cock and bull story, and you're not going to be here to verify where the portal is. So I'm dead.
+Yeah, but still, how am I going to know? If he's telling me the truth, he could tell me any cock and bull story, and you're not going to be here to verify where the portal is. So I'm dead.
 
 [03:06:00] Caller 31 (Tony):  
 Well, no, you're not dead.

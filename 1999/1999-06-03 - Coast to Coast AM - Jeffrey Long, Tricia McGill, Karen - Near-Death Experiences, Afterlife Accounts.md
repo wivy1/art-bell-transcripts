@@ -56,7 +56,7 @@ And see- well, no, we'll get separate and then see if the near-death experience 
 Well, actually, I don't believe there was anything so noble as to try to change their criminal behavior. Although that would be, to me, one of the major interests.
 
 [00:04:02] Art Bell:  
-Possibilities.
+It always has possibilities, right?
 
 [00:04:03] Tricia McGill:  
 Yeah, it definitely has possibilities because after a life review, most people do change for the better. They are much more spiritual, less materialistic, loving, and generally good people. And so, to me, that would be an interesting thing. But these people didn't tell us initially what they had in mind. They kind of hooked us first.

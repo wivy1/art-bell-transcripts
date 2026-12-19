@@ -939,7 +939,7 @@ Ah, well, in the sense of what I'm doing, you have you know these four intersect
 Wildcard line in Florida, Philip, you're on the air with Professor Mallett.
 
 [02:16:58] Caller 12 (Philip):  
-Good morning. I just have two brief questions. One is: Is it is there any more likelihood of either the past or the future being more accessible, hypothetically, because the past has already happened, might it be a little easier to go to the you know to the past than the future as a theory? And then one of the brief question after that.
+Good morning. I just have two brief questions. One is: Is it is there any more likelihood of either the past or the future being more accessible, hypothetically, because the past has already happened, might it be a little easier to go to the you know to the past than the future as a theory? And then one other brief question after that.
 
 [02:17:27] Art Bell:  
 Okay, right. I tell you what. Before you answer either one of them, we're going to have to take a break. So, Professor and caller, hold tight right there. I think in the past it's always been thought that it would be easier to go to the future than the past, but we'll find out more of that after the break. Then, when you know what we do have the time, Professor, let's tackle that one.

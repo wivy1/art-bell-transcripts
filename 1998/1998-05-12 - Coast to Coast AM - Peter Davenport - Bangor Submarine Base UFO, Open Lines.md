@@ -2348,7 +2348,7 @@ No.
 No,
 
 [02:18:54] Caller 25 (Kurt):  
-Good. No, they never did show the bird. They just talked about it. That was pretty wild myself.
+Good. No, they never did show the bird. They just talked about it. I thought that was pretty wild myself.
 
 [02:19:00] Art Bell:  
 We've got birds here in the Pahrump Valley where I live that are big enough to carry a cat off.

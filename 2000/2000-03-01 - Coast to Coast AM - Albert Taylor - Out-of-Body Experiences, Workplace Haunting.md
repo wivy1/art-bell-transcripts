@@ -2298,7 +2298,7 @@ Yes, yeah.
 You want to give it out?
 
 [02:32:55] Albert Taylor:  
-Sure, definitely. write me, and I answer all my email. You can either go to my web at `albertaylor.com`, or you can write me at S O L T R A V as in Victor L E R at `aol.com`, and I answer all of my email. It just takes me a little while.
+Sure, definitely. They can write me, and I answer all my email. You can either go to my web at `albertaylor.com`, or you can write me at S O L T R A V as in Victor L E R at `aol.com`, and I answer all of my email. It just takes me a little while.
 
 [02:33:15] Art Bell:  
 S O L Soul Traveler
@@ -2926,7 +2926,7 @@ I understand. You know, and and this is the difference between what you're shari
 Of course not.
 
 [03:07:55] Albert Taylor:  
-Maybe someone else could twist it that way. No. Very difficult for me to see it that way.
+Maybe someone else could twist it that way. No. It would seem very difficult for me to see it that way.
 
 [03:07:58] Art Bell:  
 No, hardly anybody could twist that the wrong way.
