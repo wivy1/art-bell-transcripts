@@ -556,7 +556,7 @@ Uh huh.
 [00:42:13] Art Bell:  
 All right, let's see if we can.
 
-[00:42:16] EVP recording:  
+[00:42:16] Unknown Speaker 1 (recording):  
 No. No.
 
 [00:42:21] Art Bell:  
@@ -574,7 +574,7 @@ You know, it's very theatrical.
 [00:42:36] Art Bell:  
 Yeah, that's what I thought too. Let me hear that again.
 
-[00:42:39] EVP recording:  
+[00:42:39] Unknown Speaker 1 (recording):  
 No. No. No.
 
 [00:42:44] Art Bell:  
@@ -854,7 +854,7 @@ And that's exactly what we think.
 [01:11:39] Art Bell:  
 That is what you think. All right, let's listen to this one more time. First, it throws a bolt, and then it says:
 
-[01:11:48] EVP recording:  
+[01:11:48] Unknown Speaker 2 (recording):  
 Get out, get out, get out.
 
 [01:11:52] Art Bell:  
@@ -1100,13 +1100,13 @@ All right. I mean, even uses bad English.
 [01:37:40] Art Bell:  
 All right, all right. Here we go.
 
-[01:37:42] EVP recording:  
+[01:37:42] Unknown Speaker 3 (recording):  
 I don't see any mirrors. I don't see any mirrors. I don't see any mirrors.
 
 [01:37:53] Art Bell:  
 Oh boy, that's too clear. I guess one more time we'll do this. As far as I'm concerned, this is too clear. It sounds- it sounds like an older fella, doesn't it? Listen.
 
-[01:38:09] EVP recording:  
+[01:38:09] Unknown Speaker 3 (recording):  
 I don't see any mirrors. I don't see any mirrors. I don't-
 
 [01:38:17] Art Bell:  
@@ -1475,7 +1475,7 @@ Well, this one we recorded in a cemetery, and I think it sounds quite- I felt re
 [02:10:48] Art Bell:  
 Oh my! Really? All right. Let's see. Let's see what we've got here.
 
-[02:10:53] EVP recording:  
+[02:10:53] Unknown Speaker 4 (recording):  
 Completely dead. Completely dead. Completely dead.
 
 [02:10:58] Art Bell:  

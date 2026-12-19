@@ -4,7 +4,7 @@
 **Guest:** Richard C. Hoagland  
 **Topics:** Global Consciousness, Mass Consciousness Experiment  
 
-[00:00:18] KCMO Station ID:  
+[00:00:18] Unknown Speaker 1 (recording):  
 KCMO,
 
 [00:00:21] Art Bell:  
@@ -297,7 +297,7 @@ I also never thought that humans could get hoof and mouth.
 [00:45:20] Art Bell:  
 Right. I- Well, of course, in Europe, they essentially do. Right. I think there was an outbreak in Europe along with mad cow, wasn't there? All right. Listen, we're going to do it again. This is we're coming up now to part two of this great experiment. And as we go into the break, and during the news break, again, I am going to ask you to simply close your eyes, block out everything else, and concentrate with us. Concentrate on one thing: the healing of Rush's ears. Picture Rush in your mind. As I said earlier, the new svelte, thinner- Rush looks pretty good, doesn't he? What a job he's done in losing weight. Anyway, picture Rush, if you can, picture his ears, if you can, inside as well as out, and send a prayer to God if you want. Send white healing light or any healing color that you wish, and do nothing else. Just close your eyes and concentrate as hard as you can on that during the news, during the break, and when we get back, we'll have Richard C. Hoagland here because he'll tell- he's going to tell you all about what's going on at Princeton as they're monitoring tonight's experiment and one yet to go. All right, folks, let's begin now. Close your eyes and go into intense concentration. As much healing light as you can send from the high desert. I'm Art Bell, and this is Coast to Coast AM. Don't touch that dial.
 
-[00:47:14] KCMO Station ID:  
+[00:47:14] Unknown Speaker 1 (recording):  
 KCMO.
 
 [00:48:45] Ross Mitchell:  
@@ -576,7 +576,7 @@ Well, because the physics works by means of vortices, three dimensions.
 [01:09:38] Art Bell:  
 I understand. All right, hold on, Richard. We're toward the bottom of the hour. Let me modify this a little bit. All right. We know that they're looking at the results at Princeton. So, as Richard suggested, picture Princeton and the campus, if you wish, the Ivy League campus, and picture these computers spitting out random numbers, which on a computer screen would produce, for example, white noise or just like your TV when there's no signal at all. Well, what we want to do is picture non-randomness. Pick a single number, if you want, the number five. I don't care. Pick five. Pick the number five. Fine. Let's concentrate on five. In other words, stopping the random nature of what the computers are doing right now. So, going into this break, beginning right now, picture Princeton. Picture the university, if you wish, in your mind, and take a single number, five, and concentrate on that, or concentrate on the computers that are randomly spitting out those numbers, stopping what they're doing and stopping the randomness, and becoming something singular. All of you, together, close your eyes and concentrate on stopping the random nature of what's going on at Princeton. Let's see if we can bring those Pentiums to their knees from the high desert. I'm Art Bell. This is Coast to Coast AM. Begin now.
 
-[01:11:14] KCMO Station ID:  
+[01:11:14] Unknown Speaker 1 (recording):  
 KCMO.
 
 [01:12:08] KCMO Station ID:  
@@ -588,10 +588,10 @@ To reach Art Bell in the Kingdom of Nye from west of the Rockies, dial 1-800-618
 [01:12:52] Art Bell:  
 It certainly is. Good morning, everybody. I've got it. All right, fine. Here's the way we're going to do it. During the next two minutes, during the commercial break, I'm going to ask you to try the following. It came to me as I tried my own concentration during the break. Here's the deal. If random numbers are visually presented by white noise on the screen, and they are, in other words, as Richard pointed out, if you were to turn on your TV with no cable connected or antenna, you'd see the millions of white dots. That's white noise. That's random noise. And if that is what's represented by random noise, then when you begin your concentration, I'm going to ask you to do it again during this commercial break. Instead of concentrating or seeing white noise, I want you to see the opposite. What would that be? How about black? How about red or any solid color? Any completely solid color. Instead of seeing the white noise, push with your mind and try and create a solid screen. A solid red, solid blue, solid black. It doesn't matter. The opposite of white noise would be a solid color. Any solid color. It would turn randomness from randomness to non-randomness. Right? To put that solid color up there, you'd have to have a great deal of non-randomness. So push with your mind. Imagine starting out, seeing that white noise, the flickering on the screen. Then imagine slowly driving that away, and producing on the screen only one single solid color, black or any other color you wish to imagine. But driving that random white away. Kind of picture Princeton in your mind, and then picture driving that random noise away and making it into a solid color. Do that during the next two minutes break, and then once again at the top of the hour, and that will conclude our experiment. I hope we knock the needles right off the chart at Princeton. Begin
 
-[01:14:59] KCMO Station ID:  
+[01:14:59] Unknown Speaker 1 (recording):  
 KCMO.
 
-[01:17:04] KCMO Station ID:  
+[01:17:04] Unknown Speaker 1 (recording):  
 KCMO.
 
 [01:17:07] Art Bell:  
@@ -873,10 +873,10 @@ I know exactly. I remember it vividly. You know, it's microsecond by microsecond
 [01:33:48] Art Bell:  
 All right, Richard, hold tight. We'll be back after the top of the hour. Listen to me now. Here comes the great experiment, number two tonight, part number two. I want you to close your eyes during this news break, and I want you to intensely concentrate on the following: randomness as generated by the computers is generally represented graphically or on a computer screen by TV noise. You know, like your TV when there's no when there's nothing hooked up, no cable, you just get that white flickering noise. That's random noise. I want you to concentrate as hard as humanly possible during this break on first the random noise and then the random noise going away. Make it solid, make it a solid black screen, a solid red screen, anything you want, any solid color that represents total non-randomness. And I want you to center it over Princeton at Princeton, New Jersey, over the college campus. You're turning randomness into non-randomness, and we're going to knock their needle right off the peg. Let us begin now.
 
-[01:34:59] KCMO Station ID:  
+[01:34:59] Unknown Speaker 1 (recording):  
 KCMO.
 
-[01:35:35] KCMO Station ID:  
+[01:35:35] Unknown Speaker 1 (recording):  
 KCMO.
 
 [01:35:59] Ross Mitchell:  
@@ -885,7 +885,7 @@ Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. Eas
 [01:36:43] Art Bell:  
 More powerful than the atomic bomb, the hydrogen bomb, maybe so, maybe so. I've seen it work again and again and again. Now Princeton's doing the real work, and we've got about another two minutes to do this. And again, the easy way to do this, and it really is easy, if you want to be part of this experiment, it's your last opportunity. During the next two minutes of commercials, simply close your eyes, imagine that white flickering stuff on the screen with no antenna connected. Then imagine over Princeton, New Jersey, over the campus of Princeton, all of a sudden that white noise going away and becoming a solid color, any color of your choice, but solid, non-random. Make all that red. Drive with your brain, drive that randomness away, and produce a solid color. Drive that randomness away. Picture it happening in your mind and make it solid. That's very non-random, folks, and that should drive their needles right off the chart. So, beginning right now, do it one last time, and then we are done for tonight.
 
-[01:37:58] KCMO Station ID:  
+[01:37:58] Unknown Speaker 1 (recording):  
 KCMO.
 
 [01:38:03] Art Bell:  
@@ -893,7 +893,7 @@ All right, I gave it my best shot, and you should still be going now. Listen to 
 
 And now, the stock market, another very rough day today for the market. And almost everybody now is saying the 9/11 events, as well as the weak economy prior to those events, are driving the economy into recession. Clearly, it is so. And during recessionary times, well, it's already happening. Gold takes a gigantic jump, and I mean a gigantic jump. As things get worse in the market, gold gets better. So, anybody is, in my opinion, a damn fool who does not have part, underlined part of their portfolio in something stable and anti-recessionary as gold is. You've seen, what have you seen the interest rates? Anybody out there converting or rolling a CD is just sick to their stomach about what's happening. But of course they're trying to give the economy a shot in the arm. Anyway, gold is good, and it's going up as other things are going down. If you want to know more about all this and how to protect some of your assets and not see them leak away every day, call my sponsor, please, Lear Financial. They will send you a couple of really neat things free of charge. Ask for their Gold Profit Guide and their new audio seminar, a full seminar on tape free of charge. Both of these worth $29, free. If you mention my name, Art Bell, call 800-474-4259, 800-474-4259, and just tell them I told you to call, and they'll send it to you free of charge. You can decide if it all makes sense, and it does certainly now more than ever. The number again, 800-474-4259. Stay right where you are.
 
-[01:41:45] KCMO Station ID:  
+[01:41:45] Unknown Speaker 1 (recording):  
 KCMO.
 
 [01:41:47] Art Bell:  
@@ -1181,7 +1181,7 @@ Okay.
 [01:58:10] Art Bell:  
 Can do. Hold it right there. How could it have gotten down that far? Something really big had to have happened. Something that we have no particular reference for. Maybe in the exploration. Maybe National Geographic and others who are looking will find out exactly what did happen. I think Richard has a couple of his own ideas about how it may have happened. We'll check that out. And oh, we've got Daniel Goldin ahead yet. So keep it right where you've got it. From the High Desert, this is Coast to Coast AM, and I'm Art Bell.
 
-[01:59:31] KCMO Station ID:  
+[01:59:31] Unknown Speaker 1 (recording):  
 KCMO.
 
 [02:00:00] Ross Mitchell:  

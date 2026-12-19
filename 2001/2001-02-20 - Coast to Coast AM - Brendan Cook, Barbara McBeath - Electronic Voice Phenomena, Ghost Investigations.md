@@ -322,7 +322,7 @@ And we've gotten some really great voices out of the station. This one, however,
 [00:25:30] Art Bell:  
 Michael, Michael, huh? All right, let me play that. Let's see what we've got here.
 
-[00:25:34] EVP recording:  
+[00:25:34] Unknown Speaker 1 (recording):  
 Michael. Michael. Michael.
 
 [00:25:40] Art Bell:  
@@ -562,13 +562,13 @@ Yes. Okay. And so we're in there. We're doing our investigation, and in this cli
 [00:39:53] Art Bell:  
 It's dark in here. All right, let's see what we've got.
 
-[00:39:56] EVP recording:  
+[00:39:56] Unknown Speaker 2 (recording):  
 It's dark in here.
 
 [00:39:57] Art Bell:  
 Oh yeah.
 
-[00:39:58] EVP recording:  
+[00:39:58] Unknown Speaker 2 (recording):  
 It's dark in here. It's dark in here.
 
 [00:40:02] Art Bell:  
@@ -754,7 +754,7 @@ Here we go.
 [00:50:07] Barbara McBeath (recording):  
 Will you talk to me?
 
-[00:50:08] EVP recording:  
+[00:50:08] Unknown Speaker 3 (recording):  
 Yes.
 
 [00:50:14] Art Bell:  
@@ -769,7 +769,7 @@ All right, let's try it one more time. Here we go.
 [00:50:30] Barbara McBeath (recording):  
 Will you talk to me?
 
-[00:50:31] EVP recording:  
+[00:50:31] Unknown Speaker 3 (recording):  
 Yes.
 
 [00:50:34] Art Bell:  
@@ -1012,7 +1012,7 @@ All right, here we go. It's supposed to be saying two of us.
 [01:00:36] Barbara McBeath (recording):  
 Is there something that you need?
 
-[01:00:38] EVP recording:  
+[01:00:38] Unknown Speaker 4 (recording):  
 Two of us.
 
 [01:00:39] Art Bell:  
@@ -1099,7 +1099,7 @@ We thought you'd appreciate this.
 [01:08:49] Art Bell:  
 Yeah, right. Let's hear it. Oh God.
 
-[01:08:53] EVP recording:  
+[01:08:53] Unknown Speaker 5 (recording):  
 It says Arthur. It says Arthur.
 
 [01:08:57] Art Bell:  
@@ -1174,7 +1174,7 @@ He reminds me of a PR guy.
 [01:11:26] Art Bell:  
 All right, let's hear it.
 
-[01:11:32] EVP recording:  
+[01:11:32] Unknown Speaker 6 (recording):  
 Hello, I'll come back. Hello, I'll come back. Hello, I'll come back.
 
 [01:11:39] Art Bell:  
@@ -1282,7 +1282,7 @@ Oh, really? Okay, let's hear this.
 [01:15:55] Barbara McBeath (recording):  
 I just don't know where it's going to be watering next.
 
-[01:15:59] EVP recording:  
+[01:15:59] Unknown Speaker 7 (recording):  
 Right here.
 
 [01:16:00] Barbara McBeath (recording):  
@@ -1348,13 +1348,13 @@ And I think he was joking around.
 [01:17:59] Art Bell:  
 Marco Polo, huh? All right, let's see if we can hear it.
 
-[01:18:03] EVP recording:  
+[01:18:03] Unknown Speaker 8 (recording):  
 Marco Polo.
 
 [01:18:03] Art Bell:  
 Oh yeah.
 
-[01:18:04] EVP recording:  
+[01:18:04] Unknown Speaker 8 (recording):  
 Marco Polo. Marco Polo.
 
 [01:18:08] Art Bell:  
@@ -1600,13 +1600,13 @@ And Roger says, "Which one's that?" And Barbara says, "It's the one." And then t
 [01:31:24] Art Bell:  
 All right. Let's see what we've got.
 
-[01:31:25] EVP recording:  
+[01:31:25] Unknown Speaker 9 (recording):  
 Almost dead. Almost dead.
 
 [01:31:30] Art Bell:  
 My!
 
-[01:31:34] EVP recording:  
+[01:31:34] Unknown Speaker 9 (recording):  
 Almost dead. Almost dead.
 
 [01:31:35] Art Bell:  
@@ -1675,7 +1675,7 @@ And had changed it from A Company to Company A, and I recorded this voice repeat
 [01:34:08] Art Bell:  
 Okay. Here we go.
 
-[01:34:09] EVP recording:  
+[01:34:09] Unknown Speaker 10 (recording):  
 Over there, Company A. Over there, Company A. Over there, Company A.
 
 [01:34:22] Art Bell:  
@@ -1750,7 +1750,7 @@ Yeah, and I don't see the reason for an exhale. I mean, it doesn't have the phys
 [01:37:24] Art Bell:  
 Good point. All right, here we go.
 
-[01:37:29] EVP recording:  
+[01:37:29] Unknown Speaker 11 (recording):  
 Boys. Ooh. Boys. Boys.
 
 [01:37:47] Art Bell:  
@@ -1852,19 +1852,19 @@ I'm Lewis. Really. All right. Here we go.
 [01:41:38] Roger McBeath (recording):  
 Are you the one who said Marco Polo or Lewis?
 
-[01:41:41] EVP recording:  
+[01:41:41] Unknown Speaker 12 (recording):  
 Lewis.
 
 [01:41:42] Roger McBeath (recording):  
 Are you the one who said Marco Polo or Lewis?
 
-[01:41:47] EVP recording:  
+[01:41:47] Unknown Speaker 12 (recording):  
 Lewis.
 
 [01:41:48] Roger McBeath (recording):  
 Are you the one who said Marco Polo or Lewis?
 
-[01:41:53] EVP recording:  
+[01:41:53] Unknown Speaker 12 (recording):  
 Lewis.
 
 [01:41:56] Art Bell:  
@@ -1969,7 +1969,7 @@ No, we thought it was saying Iban. But what's interesting is we found that they 
 [01:49:49] Art Bell:  
 All right, everybody, quiet for a moment. Let's listen to this and see if we can decide for ourselves. Here it is. Ten number two.
 
-[01:49:54] EVP recording:  
+[01:49:54] Unknown Speaker 13 (recording):  
 Behind. Behind. Behind.
 
 [01:49:59] Art Bell:  

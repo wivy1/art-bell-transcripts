@@ -886,7 +886,7 @@ Yes, and then Brendan says who, and I say you, and Brendan says what? So the voi
 [01:06:23] Art Bell:  
 All right, here we go.
 
-[01:06:26] EVP recording:  
+[01:06:26] Unknown Speaker 1 (recording):  
 Who? Who? Who?
 
 [01:06:34] Art Bell:  
@@ -1213,7 +1213,7 @@ I want to hear the first part again. One more time.
 [01:25:55] Barry (recording):  
 Little bear, no, Big bear.
 
-[01:25:55] EVP recording:  
+[01:25:55] Unknown Speaker 2 (recording):  
 Big bear.
 
 [01:26:01] Art Bell:  
@@ -1462,7 +1462,7 @@ All right, here we go.
 [01:38:52] Barry (recording):  
 There's no bodies down there.
 
-[01:38:52] EVP recording:  
+[01:38:52] Unknown Speaker 3 (recording):  
 Talk to the dead. Talk to the dead. Talk to the dead.
 
 [01:38:55] Art Bell:  
@@ -1471,7 +1471,7 @@ Oh brother. One more time, "Talk to the dead."
 [01:38:57] Barry (recording):  
 There's no bodies down there.
 
-[01:38:57] EVP recording:  
+[01:38:57] Unknown Speaker 3 (recording):  
 Talk to the dead. Talk to the dead. Talk to the dead.
 
 [01:39:13] Art Bell:  
@@ -1480,7 +1480,7 @@ Huh? That's just great, absolutely great.
 [01:39:19] Barry (recording):  
 There's no bodies down there.
 
-[01:39:19] EVP recording:  
+[01:39:19] Unknown Speaker 3 (recording):  
 Talk to the dead. Talk to the dead. Talk to the dead.
 
 [01:39:26] Art Bell:  
@@ -1561,7 +1561,7 @@ No.
 [01:44:08] Art Bell:  
 All right. Let's see what we've got.
 
-[01:44:11] EVP recording:  
+[01:44:11] Unknown Speaker 4 (recording):  
 People. People.
 
 [01:44:13] Barbara McBeath:  
@@ -1837,7 +1837,7 @@ Mm-hmm.
 [01:58:47] Art Bell:  
 Ah, gee, maybe there's kitty cats on the other side.
 
-[01:58:49] EVP recording:  
+[01:58:49] Unknown Speaker 5 (recording):  
 Go kitty cat. Go kitty cat. Go kitty cat.
 
 [01:58:59] Art Bell:  
@@ -1987,7 +1987,7 @@ This next one was sent in to us after the last show, I believe, and I think this
 [02:07:07] Art Bell:  
 Blasphemy, huh? All right, let's see if we can hear that. Here we go. It says in fine print. Here we go.
 
-[02:07:18] EVP recording:  
+[02:07:18] Unknown Speaker 6 (recording):  
 Blasphemy. Blasphemy. Blasphemy.
 
 [02:07:21] Art Bell:  

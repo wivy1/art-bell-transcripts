@@ -571,7 +571,7 @@ Many, and I would say this in retrospect, rightly so. You see, the thing that is
 [01:01:28] Art Bell:  
 All right, Stephen, hold it right there. We're at the bottom of the hour. We'll be right back. We've got so much to cover tonight with Stephen Quayle. His book is Breathe No Evil. Oh, what an appropriate title, wouldn't you say? I'm Art Bell from the High Desert. This is Coast to Coast AM,
 
-[01:01:48] KCMO Station ID:  
+[01:01:48] Unknown Speaker 1 (recording):  
 Talk Radio 710 KCMO.
 
 [01:02:59] Ross Mitchell:  
@@ -748,7 +748,7 @@ Actually, it's more. You know, all the fatality figures, and I've talked these. 
 [01:22:26] Art Bell:  
 All right, on that note, hold it right there. We'll try and get more truth you all in the next hour. Stephen Quayle is my guest. I'm Art Bell.
 
-[01:22:36] KCMO Station ID:  
+[01:22:36] Unknown Speaker 1 (recording):  
 Talk Radio 710 KCMO.
 
 [01:24:11] Ross Mitchell:  
@@ -1057,7 +1057,7 @@ Sure.
 [02:04:29] Art Bell:  
 All right. Then I've had my time with Steve Quayle. Now comes your time. Coming right up, we're going to open the lines. And any questions you would like to ask, you're welcome to. I'm Art Bell, and this is Coast to Coast AM, roaring through the nighttime with you.
 
-[02:05:03] KCMO Station ID:  
+[02:05:03] Unknown Speaker 1 (recording):  
 Talk radio 710 KCMO.
 
 [02:05:59] Ross Mitchell:  
@@ -1066,7 +1066,7 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 [02:06:49] Art Bell:  
 It is. My guest is Steve Quayle, and let me read you a little bit of one of the references he made that we now have as a link under his name. You just go to my website `artbell.com` in case you don't believe this, and go to program tonight's guest info under the name Steve Quayle. Click on one of the two links to Yahoo or the `Newsmax.com`. Reading just a bit from that story, listen to this, folks. What has been described as the largest outbreak in history. This was written October 4th. The largest outbreak in history of lethal Ebola is killing Pakistanis in a city that borders on Afghanistan, raising the possibility that the epidemic is the work of Osama bin Laden. The disease, which causes victims to bleed to death with blood oozing out of every bodily orifice, is rampaging through the Pakistani city of Quetta. According to Britain's Daily Telegraph, at least 75 people have been felled by the outbreak. Eight victims died as of this writing. All the victims were either recent arrivals from Afghanistan or lived close to the frontier between that nation and Pakistan. According to Daily Telegraph correspondent Tim Butcher, there is evidence that the outbreak started in Afghanistan, which harbors terrorist chieftain Bin Laden, known to be seeking biological weapons for use against America and the West. It sure does sound unlikely that that would have just occurred, doesn't it? And it really, the whole thing sounds more like a message to me than anything else. I wonder if it was received. All right. On that note, in a moment, we'll get back to Steve and your calls.
 
-[02:08:46] KCMO Station ID:  
+[02:08:46] Unknown Speaker 2 (recording):  
 KCMO.
 
 [02:08:50] Art Bell:  
@@ -1270,7 +1270,7 @@ Sure, and I mean I just I'm just answering the question.
 [02:24:36] Art Bell:  
 Yes, and you answered it properly, in my opinion. All right, we'll break here at the bottom of the hour. We'll continue to take calls for Steve Quayle, whose book is Breathe No Evil, you can only get it from him, and I'll give you information one more time in a few moments on how to do that. Stay right there.
 
-[02:25:13] KCMO Station ID:  
+[02:25:13] Unknown Speaker 1 (recording):  
 Talk radio 710 KCMO.
 
 [02:26:27] Ross Mitchell:  
@@ -1279,7 +1279,7 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 [02:27:02] Art Bell:  
 It is, and you are hearing things here tonight that you obviously will not hear elsewhere. This is Coast to Coast AM. Steve Quayle will be right back.
 
-[02:27:13] KCMO Station ID:  
+[02:27:13] Unknown Speaker 2 (recording):  
 KCMO.
 
 [02:27:14] Art Bell:  

@@ -4,7 +4,7 @@
 **Guests:** Richard C. Hoagland, Howard Bloom  
 **Topics:** Mars Odyssey, Mass Psychology, Islamic Extremism  
 
-[00:00:00] KCMO Station ID:  
+[00:00:00] Unknown Speaker 1 (recording):  
 Talk Radio 710 KCMO.
 
 [00:00:21] Art Bell:  
@@ -616,7 +616,7 @@ Good night, Art.
 [00:46:54] Art Bell:  
 Good night, Richard C. Hoagland from the mountains of New Mexico, where they have humming phones. Coming up after the break is Howard Bloom from the high desert. I'm Art Bell, and this is Coast to Coast AM.
 
-[00:47:36] KCMO Station ID (recording):  
+[00:47:36] Unknown Speaker 1 (recording):  
 Talk Radio 710 KCMO.
 
 [00:48:17] Ross Mitchell (recording):  
@@ -835,7 +835,7 @@ He's an absolute hero. Here's what happens in Nigeria, which has only been a par
 [01:10:37] Art Bell:  
 I knew it. Hold on, we're at the bottom of the hour. We'll be right back with Howard Bloom. I'm Art Bell. This is Coast to Coast AM.
 
-[01:13:00] KCMO Station ID:  
+[01:13:00] Unknown Speaker 1 (recording):  
 Talk Radio 710 KCMO.
 
 [01:13:29] Art Bell:  
@@ -1039,7 +1039,7 @@ First time callers may reach Art at 1-775-727-1222, and the wildcard line is ope
 [01:36:21] Art Bell:  
 Howard Bloom is my guest. Good morning, I'm Art Bell, and this is Coast to Coast AM. He'll be right back. We've got a hot one going.
 
-[01:36:31] KCMO Station ID:  
+[01:36:31] Unknown Speaker 2 (recording):  
 KCMO.
 
 [01:36:31] Art Bell:  
@@ -1293,7 +1293,7 @@ First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 
 [02:00:38] Art Bell:  
 Seventy virgins. I can't get over that. That really does paint a very different picture. See, not much has changed at all. We're still the same. Swords, crusades, right? Crusades.
 
-[02:01:33] KCMO Station ID:  
+[02:01:33] Unknown Speaker 1 (recording):  
 Radio 710 KCMO.
 
 [02:01:35] Dane Spotts:  
@@ -1820,7 +1820,7 @@ Help get me out.
 [02:45:31] Art Bell:  
 Hold on, Howard. I don't know. I don't know about cell phones. I don't. You know, I'm not attached to my cell phone at all. But I do have an emotional attachment to my car. That lady could be right. I know it's just metal and leather and you know it's just a car, but I think I love it.
 
-[02:47:27] KCMO Station ID:  
+[02:47:27] Unknown Speaker 1 (recording):  
 Talk Radio 710 KCMO.
 
 [02:47:38] Ross Mitchell:  
@@ -1829,7 +1829,7 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 [02:48:15] Art Bell:  
 Howard Bloom, who has suggested to me a topic for Friday, or at least what he said to me suggested it. I think it's going to be perfect. Think outside the box. How are we going to win the war? There's a million ideas out there, and we'll hear most of them, or a good sample of them, on Friday night, Saturday morning. It's coming. Howard Bloom, we'll be right back. Don't move. My friends, we're well into the new year, and by now, I'm sure some of you have given up on that most famous resolution of them all, to lose that unwanted fat, you've heard me offer you the challenge of losing ten pounds in one month. Well, you can with Ultimate Slim, a revolutionary diet formula that's having great success for people like you from as far away as Guam to New York City and beyond. Ultimate Slim is the only diet product I recommend because it not only melts fat into energy, but it also does something most formulas just overlook. It helps relieve bloating. You've heard my pearls of wisdom on this topic before. Regardless of how much you starve yourself, if you're bloated, and I know it's frustrating, you'll not lose those excess pounds. This is why Ultimate Slim is unique. It allows you to release the excess water buildup that causes bloating and simultaneously turns fat into energy, which will trim those inches off your waistline. Ultimate Slim is not a pretender. This is a product that really works. Take it from me. When you order two bottles of Ultimate Slim, you'll get two more bottles absolutely free and incredible 50 percent off. And it's guaranteed to work or your money back. Call now. 1-800-557-4627. That's 1-800-557-4627. Once more, 1-800-557-4627.
 
-[02:50:59] KCMO Station ID:  
+[02:50:59] Unknown Speaker 2 (recording):  
 KCMO.
 
 [02:51:05] Art Bell:  
@@ -2207,5 +2207,5 @@ Hey, thanks, Art.
 [03:09:49] Art Bell:  
 Good night. Intellectually, I certainly understand his argument, but emotionally- From the high desert, ta-ta.
 
-[03:10:21] KCMO Station ID:  
+[03:10:21] Unknown Speaker 2 (recording):  
 KCMO.

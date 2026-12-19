@@ -2521,7 +2521,7 @@ That's a scary thought.
 [03:12:51] Art Bell:  
 It is. I gotta go. Good morning, everybody. It's a breaking news morning. Check out the crop circle on my website.
 
-[03:15:03] Network Announcer:  
+[03:15:03] Unknown Speaker 2 (recording):  
 Premiere Radio Networks.
 
 [03:15:05] Art Bell:  
