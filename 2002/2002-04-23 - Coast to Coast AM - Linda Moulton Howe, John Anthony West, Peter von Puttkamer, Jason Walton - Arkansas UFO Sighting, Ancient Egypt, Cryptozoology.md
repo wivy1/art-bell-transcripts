@@ -859,9 +859,9 @@ I seen this thing going across the top of the bushes, and the only way I can des
 Yeah, it sounds like a woman screaming, but real loud. If you can picture amplification, you know, loudest scream you ever heard, maybe ten times more or even fifteen times more, where it would wake you up out of a dead sleep, and it would just scream bloody murder, and I'm telling you, you had to hear it to believe actually how loud it would be.
 
 [01:16:37] Art Bell:  
-All right, that that's the first cut, and that's about the Jersey Devil, and this one too, Laura Luder, I believe it is, followed by a couple of authors on the Jersey Devil.
+All right, that that's the first cut, and that's about the Jersey Devil, and this one too, Laura Leuter, I believe it is, followed by a couple of authors on the Jersey Devil.
 
-[01:16:48] Laura Luder (recording):  
+[01:16:48] Laura Leuter (recording):  
 There's just the immense curiosity that builds up behind this legend. How can it be a hoax when all of this stuff has happened? How could all of these people have seen it? Is it really the Thirteenth Child? Is it a biological creature we haven't found yet? What is it?
 
 [01:17:05] Unknown Speaker 6 (recording):  
