@@ -461,13 +461,10 @@ And
 Richard Hoagland apparently has been getting calls on exactly the same thing. So obviously, there's something to this.
 
 [00:53:28] Courtney Brown:  
-This object is four times, approximately four times, the size of the planet Earth, and it's headed our way. And it's basically it. But I have a now. I don't know how your commercial break is, but I'll start right now. We're all right. Go
-
-[00:53:42] Unknown Speaker 2:  
-Go ahead.
+This object is four times, approximately four times, the size of the planet Earth, and it's headed our way. And it's basically it. But I have a now. I don't know how your commercial break is, but I'll start right now.
 
 [00:53:42] Art Bell:  
-Go ahead. Go ahead.
+We're all right. Go... Go ahead. Go ahead. Go ahead.
 
 [00:53:43] Courtney Brown:  
 Okay. Wherever there are beings, they organize themselves, and we now know that in the in the galaxy out there, there is something called a galactic federation, a council.
@@ -1018,7 +1015,7 @@ Subspace object
 [01:43:03] Art Bell:  
 Combined. And subspace.
 
-[01:43:04] Unknown Speaker 3:  
+[01:43:04] Unknown Speaker 2:  
 All right.
 
 [01:43:05] Courtney Brown:  
@@ -1042,7 +1039,7 @@ Remember, everybody. Again, we're getting this data raw.
 [01:45:16] Courtney Brown:  
 Yeah, I've not had time. This has just come in. So this hasn't been prettyed up. It came in while the show was beginning. I had the reviewers. I had the viewers target these this object just this evening. The Greys, one of the groups of extraterrestrials, which I've talked about extensively in my book Cosmic Voyage, and John Mack has also talked about in his book Abduction. He's the professor of psychiatry at Harvard. The Greys were instrumental in the technology because they had it in the construction of this thing, the Galactic Council is watching with serious intent because it is the humans who are causing a delay. They understand, but are very eager. There is a window of opportunity now. Now the viewer then went on and chewed on the target object's purpose. The purpose is awakening and transportation. It is like a form of meditation for the group needing it. It has been discovered by a government group in U.S. in the U.S. which does not have a clue. They are trying to use it for another purpose in their total ignorance and arrogance.
 
-[01:46:32] Unknown Speaker 4:  
+[01:46:32] Unknown Speaker 3:  
 The first was perceiving
 
 [01:46:34] Art Bell:  
@@ -1105,7 +1102,7 @@ It's sort of an intergalactic FEMA operation.
 [01:52:25] Courtney Brown:  
 Yes, and it's a way to alert us humans that in fact these E.T.s are benign, good, gentle. They're trying to tell us that we're not. They're not. We're not supposed to be afraid of them. And then what's going to happen soon after that is, and we're assuming it'll be a few days, but we don't really know the exact timing. What's going to happen after that is a major flyover of perhaps hundreds of thousands of ships. All by the way, these are going to be flown mostly by the Grays, these short guys with the wraparound eyes. They have got. They've had a lot of bad publicity because they're so different from us.
 
-[01:52:59] Unknown Speaker 5:  
+[01:52:59] Unknown Speaker 4:  
 Bad
 
 [01:53:00] Courtney Brown:  
@@ -1893,7 +1890,7 @@ Near St. Louis.
 [03:07:13] Art Bell:  
 Yes, ma'am.
 
-[03:07:15] Unknown Speaker 6:  
+[03:07:15] Unknown Speaker 5:  
 Huh.
 
 [03:07:15] Art Bell:  
@@ -1914,7 +1911,7 @@ Oh, El Nora. All right. I'm sorry. Go right ahead.
 [03:07:34] Caller 7 (El Nora):  
 Okay. I've been listening to you for quite a while. I I listen to Art Bell quite, you know, a lot at night. Uh huh. And I never know what station I'm on or that because I just switch around in the dark. Uh huh. And I had this on shortwave about oh it might be four months ago or even six.
 
-[03:07:52] Unknown Speaker 7:  
+[03:07:52] Unknown Speaker 6:  
 Huh.
 
 [03:07:53] Caller 7 (El Nora):  

@@ -811,7 +811,10 @@ The only one. All right, Budd, hold on. I want to talk to you about a whole bunc
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll-free 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:12] Art Bell:  
-We are discussing rides with Budd Hopkins. Good morning, everybody. I'm Art Bell, and this is Coast to Coast AM. My guest is Budd Hopkins, and we're discussing abduction, specifically abductions that you cannot see for the most part. Hence the title of his latest book, Sight Unseen, a book you might want to check out. It's his latest. He doesn't write a lot of them. When he does, he's got a good reason. We'll be right back, and you'll hear some more of them. We'll be right back. I would certainly be interested, you know, in any accounts out there of apparent- I'd say apparent, a spontaneous invisibility, because you might well, of course, not know then that it is attached to a period of time that you might be missing, not everybody notices the fact they've had missing time. Budd, welcome back.
+We are discussing rides with Budd Hopkins. Good morning, everybody. I'm Art Bell, and this is Coast to Coast AM. My guest is Budd Hopkins, and we're discussing abduction, specifically abductions that you cannot see for the most part. Hence the title of his latest book, Sight Unseen, a book you might want to check out. It's his latest. He doesn't write a lot of them. When he does, he's got a good reason. We'll be right back, and you'll hear some more of them. We'll be right back.
+
+[01:28:56] Art Bell:  
+I would certainly be interested, you know, in any accounts out there of apparent- I'd say apparent, a spontaneous invisibility, because you might well, of course, not know then that it is attached to a period of time that you might be missing, not everybody notices the fact they've had missing time. Budd, welcome back.
 
 [01:29:20] Budd Hopkins:  
 Glad to be back.
@@ -1219,7 +1222,10 @@ Yeah, I'm not a big fan of channeling. Not because I don't think it exists; beca
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:11:16] Art Bell:  
-Man, you ought to see the Fast Blasts I'm getting. "Poor Art, everything going wrong." Oh nonsense! This is what live radio's all about. Believe me, it's what it's all about. It's what makes it fun. That's why television is not so much fun because nothing ever goes wrong when you're pre-taped and you can edit everything. James from Alberta, Canada, writes, "Something strange just happened across the internet. You lost your connection with Budd. Here, seconds later, my whole system lost its resources and locked up. Three other friends reported the same thing at the same time. Thought you might want to know." William in New Mexico says, "Art, all the planets and stars and moon are in the wrong place in the sky. Seriously, their positions are way off from where they ought to be. Something's going on big time out there, and no one seems to notice." Or, "Art, I'm totally enthralled with tonight's show. Keep up the great interviews." You know, anyway, nonsense. Look, that's why live talk radio is so cool, and live talk radio, the last bastion really of live period, is so cool. So, operating on the premise that Budd's telephone may indeed have needed charge time during the break that's about to ensue, I will call him back. It will have had a little charge time, and we'll see if we can conclude this interview, or did somebody wait until just the right moment and step in? Once again, Budd Hopkins. Budd, it was very dramatic when we got cut off. It just went.
+Man, you ought to see the Fast Blasts I'm getting. "Poor Art, everything going wrong." Oh nonsense! This is what live radio's all about. Believe me, it's what it's all about. It's what makes it fun. That's why television is not so much fun because nothing ever goes wrong when you're pre-taped and you can edit everything. James from Alberta, Canada, writes, "Something strange just happened across the internet. You lost your connection with Budd. Here, seconds later, my whole system lost its resources and locked up. Three other friends reported the same thing at the same time. Thought you might want to know." William in New Mexico says, "Art, all the planets and stars and moon are in the wrong place in the sky. Seriously, their positions are way off from where they ought to be. Something's going on big time out there, and no one seems to notice." Or, "Art, I'm totally enthralled with tonight's show. Keep up the great interviews." You know, anyway, nonsense. Look, that's why live talk radio is so cool, and live talk radio, the last bastion really of live period, is so cool. So, operating on the premise that Budd's telephone may indeed have needed charge time during the break that's about to ensue, I will call him back. It will have had a little charge time, and we'll see if we can conclude this interview, or did somebody wait until just the right moment and step in?
+
+[02:12:51] Art Bell:  
+Once again, Budd Hopkins. Budd, it was very dramatic when we got cut off. It just went.
 
 [02:12:56] Budd Hopkins:  
 I know.
@@ -1402,7 +1408,10 @@ All right, let me get Budd back on the line and ask exactly that. Through the ni
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:32:48] Art Bell:  
-The night is not as it would seem. Oh, ain't that a fact? My intermittent guest this night is Budd Hopkins, and in a moment, with luck, we'll get right back to him. In a night full of mystery, here's Budd once again. Budd, welcome back.
+The night is not as it would seem. Oh, ain't that a fact? My intermittent guest this night is Budd Hopkins, and in a moment, with luck, we'll get right back to him.
+
+[02:33:12] Art Bell:  
+In a night full of mystery, here's Budd once again. Budd, welcome back.
 
 [02:33:16] Budd Hopkins:  
 Glad to be back, and I hope I can hang in there.
