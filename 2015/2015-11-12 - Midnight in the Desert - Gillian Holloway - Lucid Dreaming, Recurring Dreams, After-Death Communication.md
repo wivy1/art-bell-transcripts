@@ -1223,10 +1223,10 @@ Maybe another dimension.
 That's what I was wondering. But it kind of it feels like. Have you ever been to like an ashram?
 
 [01:30:25] Gillian Holloway:  
-Not personally, but I've
+Not personally, but I've seen...
 
 [01:30:27] Caller 5:  
-Seen a temple or yeah. That's kind of the feeling that you get. It's like a feeling of like you know peace and away from all the hostility and the negativity and everything that you get from regular life.
+Like a temple, or... Yeah. That's kind of the feeling that you get. It's like a feeling of like you know peace and away from all the hostility and the negativity and everything that you get from regular life.
 
 [01:30:40] Gillian Holloway:  
 Yeah, yeah.
@@ -1274,7 +1274,7 @@ Wow!
 I've just never had a dream like that ever in my life, and I've never heard anybody have a dream like that.
 
 [01:32:19] Gillian Holloway:  
-Yeah, that's a wild one. That I love it, though. I-
+Yeah, that's a wild one. That I love it, though. I love it.
 
 [01:32:22] Art Bell:  
 The sun, by the way, doctor goes in eleven-year cycles.
@@ -2101,7 +2101,13 @@ Well, this show's pretty good tonight, but thanks, guys.
 Thank you.
 
 [02:18:20] Art Bell:  
-Thank you. All right. So let's go to. Is it Ren? Is that correct? Hello, Ren. R E N is Ren, right?
+Thank you. All right. So let's go to. Is it Ren? Is that correct? Hello, Ren.
+
+[02:18:30] Caller 18 (Ren):  
+Ren.
+
+[02:18:31] Art Bell:  
+R E N is Ren, right?
 
 [02:18:33] Caller 18 (Ren):  
 Yes.
@@ -2200,7 +2206,7 @@ Write the phone number down.
 Listen, my friend, I am so sorry to do this to you, but we are out of time. Hold on the line now. Don't go anywhere. Stay right there, okay?
 
 [02:23:58] Caller 19 (David):  
-Okay. Thanks.
+Okay. Thank you.
 
 [02:23:58] Art Bell:  
 Okay. Don't hang up. Don't hang up. Doctor Holloway, I want to thank you so, so very much for a wonderful program, and I think we've got links to your website and all that up there, don't we?
