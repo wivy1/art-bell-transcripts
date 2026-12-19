@@ -46,7 +46,7 @@ And he showed the arms dangled way down past the knees. And when he turned to lo
 And then finally they collected their faculties together, and the girl went over and looked at the footprints because they had just snowed, and she just said they were enormous. And I said, oh my gosh, why didn't you take a picture or something? And still they came down into the camp, and when they came into the camp, they told their friends about it, and of course their friends didn't believe them. And then they went back the next day, and there was a deer there, and she thought it was very unusual because the rectum of the deer had been cored out.
 
 [00:06:16] Linda Moulton Howe:  
-Now, historically, Bigfoot has been associated with animal mutilations in which rectums have been cored out as well as other excisions since going back to at least the early 1970s. And in one famous case near Elizabeth, Colorado, used to call out of Springs, a rancher watched a huge hairy Bigfoot creature run from the pasture and knock down a section of fence around his ranch house. This was investigated by several and it was reported to the sheriff there. I talked with the sheriff and deputy when I was working on my documentary A Strange Harvest about this incident where this big, huge, they estimated above eight foot tall, hairy creature had literally run into the fence, knocking it down, and the big creature ran across the yard. And not far from there, at that same time period, two cows had been found dead with their rectums pulled out and other typical excisions of tissue associated with unusual animal deaths, raising again that issue: is there some connection between these creatures and maybe some of the mutilations?
+Now, historically, Bigfoot has been associated with animal mutilations in which rectums have been cored out as well as other excisions since going back to at least the early 1970s. And in one famous case near Elizabeth, Colorado, east of Colorado Springs, a rancher watched a huge hairy Bigfoot creature run from the pasture and knock down a section of fence around his ranch house. This was investigated by several scientists and it was reported to the sheriff there. I talked with the sheriff and deputy when I was working on my documentary A Strange Harvest about this incident where this big, huge, they estimated above eight foot tall, hairy creature had literally run into the fence, knocking it down, and the big creature ran across the yard. And not far from there, at that same time period, two cows had been found dead with their rectums pulled out and other typical excisions of tissue associated with unusual animal deaths, raising again that issue: is there some connection between these creatures and maybe some of the mutilations?
 
 [00:07:24] Art Bell:  
 Sure.
@@ -111,7 +111,7 @@ No, no, and I might have even imagined it had glowing red eyes. I'd be gone. Lis
 Right.
 
 [00:11:41] Art Bell:  
-On my syndicated weekly program, interviewed Ray Santilli from London.
+On my syndicated weekly program, I interviewed Ray Santilli from London.
 
 [00:11:48] Linda Moulton Howe:  
 Great.
@@ -183,10 +183,13 @@ Many of you have no idea there is a Senate bill right now. Really, an existing, 
 
 Can't make use of the last couple of moments before the bottom of the hour to go to JoAnn and Star. We'll do that out of the bottom of the hour. Fresh. I've got some information you need. I just talked a moment ago to Linda Moulton Howe about the Santilli pictures, which are going to be published in our newsletter. These are five separate photographs of what purports to be an alien creature being autopsied, and there's been a great deal of talk about it. I've interviewed Mr. Santilli. We have enhanced versions of these photographs available as of about an hour ago on our bulletin board system. I repeat, enhanced copies of these photographs available on our bulletin board system. In addition, they will be published in our newsletter. So there are two ways to get them. To call our bulletin board area code 702-727-1709. You've got to have a computer and a modem, and you can download the photographs free of charge at area code 702-727-1709.
 
-We well understand most of you don't have a computer, so in the next issue of our newsletter, we're publishing all five photographs by special permission from Ray Santilli in London. If you want the newsletter, it is $29.95 a year. As long as you order now, you'll get the issue with the photos. Have I said enough to get the newsletter? The number is 1-800-917-4278. That's 1-800-917-4278. Or send a check or money order for $29.95 to newsletter 744 East Pine Street, P-I-N-E, Central Point, Oregon, zip code 97502. Newsletter 744 East Pine, Central Point, Oregon, 97502. Max the
+We well understand most of you don't have a computer, so in the next issue of our newsletter, we're publishing all five photographs by special permission from Ray Santilli in London. If you want the newsletter, it is $29.95 a year. As long as you order now, you'll get the issue with the photos. Have I said enough to get the newsletter? The number is 1-800-917-4278. That's 1-800-917-4278. Or send a check or money order for $29.95 to newsletter 744 East Pine Street, P-I-N-E, Central Point, Oregon, zip code 97502. Newsletter 744 East Pine, Central Point, Oregon, 97502.
 
-[00:19:29] Ross Mitchell (recording):  
-First time callers, area code 702-727-1222 702-727-1222 or the wild card line at area code 702-727-1295 727-1295 in the 702 area code. Now again, here's Art Bell.
+[00:19:29] Art Bell:  
+Max, the Crystal Skull, is next.
+
+[00:19:54] Ross Mitchell (recording):  
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222 702-727-1222 or the wild card line at area code 702-727-1295 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:20:25] Art Bell:  
 Now again, here I am, and into the land of crystal skulls in just a moment. Should be an interesting one. JoAnn, you are gonna tell us. We got a couple of minutes here. The scientists, what have they found out?
@@ -444,7 +447,7 @@ Mm-hmm.
 These are people who no doubt are ill, and they've been to the doctor. They've had X-rays. They've had every manner of test, and so that's pretty well documented. They're sick one way or the other.
 
 [00:36:49] JoAnn Parks:  
-Yes, and what they do, they tell me that they receive the healing, but they never send me any documentation proof of it. They just said Max has done this for me. Max has healed me this, and then of course a lot of people I do believe that Max is here for mankind's spiritual growth. So for some reason he seems to touch their hearts and heal them in some spiritual way.
+Yes, and what they do, they tell me that they receive the healing, but they never send me any documentation proof of it. They just said Max has done this for me. Max has helped me this, and then of course a lot of people I do believe that Max is here for mankind's spiritual growth. So for some reason he seems to touch their hearts and heal them in some spiritual way.
 
 [00:37:06] Art Bell:  
 Right, but it would be nice to have a little documentation.
@@ -503,7 +506,7 @@ This Star Bell show.
 Yes, it is Dreamland, sir.
 
 [00:40:04] Caller 3:  
-I was wondering what do you think about the people in Chicago that sit in a room, and are scared to open a window or a door, and die in there because they figure somebody's robbed them.
+I was wondering what do you think about the people in Chicago that sit in a room, and are scared to open a window or a door, and die in there because they figure somebody would rob them.
 
 [00:40:16] Art Bell:  
 Well, that is not the subject of the discussion this evening. Those are people with a very special disease, and maybe Max would help people like that. I don't know. They're literally-I can't recall the name of it-but they've got to remain in the house. They're afraid to go out of the house. Does Max help with that kind of thing?
@@ -571,7 +574,7 @@ Max has shown you. You said the future.
 That which we're moving towards. Yes, in our path back home, what I believe is that we are ascending, that we are going back from whence we came, and Max has given me glimpses of the mansion worlds.
 
 [00:43:45] Art Bell:  
-I'm sorry, the mansion.
+I'm sorry, the mansion worlds?
 
 [00:43:47] Star Johnsen-Moser:  
 The mansion worlds. Yes, of the higher multidimensional levels that are the promise, the kingdom of heaven. These are the kinds of things that I've seen and.
@@ -607,7 +610,7 @@ I appreciate. Okay, I appreciate.
 That's what I believe. But if we focus on negativity and fear, then that's what we're going to create. Thoughts are things.
 
 [00:45:49] Art Bell:  
-Yes, yes, yes, Star. But a pragmatic, cold view. What's going on around us right now, societally, economically, politically, boy, you name it, it's a mess and arguably getting messier. Earthquake activity, strange weather, all the rest of it, seems to be intensifying. If the future is nothing but a bunch of multidimensional mansions and all looks cool, then why are we in this mess?
+Yes, yes, yes, Star. But a pragmatic, cold view of what's going on around us right now, societally, economically, politically, boy, you name it, it's a mess and arguably getting messier. Earthquake activity, strange weather, all the rest of it, seems to be intensifying. If the future is nothing but a bunch of multidimensional mansions and all looks cool, then why are we in this mess?
 
 [00:46:20] Star Johnsen-Moser:  
 I believe that the lid is being blown off all of the denial and all of that which has been held inside and stuffed and not looked at for generations and generations, and that all of that is coming out now that it can be healed.
@@ -684,10 +687,13 @@ Oh, may I ask JoAnn a question?
 Yes.
 
 [00:49:20] Caller 5 (Jim):  
-JoAnn, could you elucidate on whether this was the man I think you said earlier that instructed you to seek out. Yes. Yes. You didn't go. Didn't you know? Expound on that. Could you tell the more about him?
+JoAnn, could you elucidate on whether this was the man I think you said earlier that instructed you to seek out. Yes. Yes. You didn't go. Didn't you know? Expound on that. Could you tell a little about him?
 
 [00:49:42] Art Bell:  
-All right, sir. She can, but it's going to have to be after the break. Ladies, we're coming up to the breaks. Tight. Relax for a few moments. One more hour with JoAnn and Star and Max the Crystal Skull. There are only thirteen ancient crystal skulls in the world. JoAnn has one of them. We'll be back. Was it 20/20 or 60 Minutes. One of them went down there and exposed the Filipino healers. That's what I recall.
+All right, sir. She can, but it's going to have to be after the break. Ladies, we're coming up to the breaks. Tight. Relax for a few moments. One more hour with JoAnn and Star and Max the Crystal Skull. There are only thirteen ancient crystal skulls in the world. JoAnn has one of them. We'll be back.
+
+[00:50:13] Art Bell:  
+Was it 20/20 or 60 Minutes? One of them went down there and exposed the Filipino healers. That's what I recall.
 
 [00:50:22] Star Johnsen-Moser:  
 You can't say that about all the Filipino healers. And I will say that in the five years that I traveled with the healer, I saw some incredible miracles happen.
@@ -726,7 +732,10 @@ That's pretty serious.
 But this healer that I worked with was not so much into the manifestation as he was into people believing in the power of God within themselves to heal themselves, and that was the focus of this healer. There are other healers who are into big manifestation. This healer that I worked with was not that way. He worked on a spiritual level.
 
 [00:51:54] Art Bell:  
-All right, good enough. The both of you hold on. We'll be right to you. This is Dreamland. We're talking about Max the Crystal Skull. Back now to JoAnn and Star, and to a call somewhere east of the Rockies. You're on the air. Where are you calling from, please?
+All right, good enough. The both of you hold on. We'll be right to you. This is Dreamland. We're talking about Max the Crystal Skull.
+
+[00:52:03] Art Bell:  
+Back now to JoAnn and Star, and to a call somewhere east of the Rockies. You're on the air. Where are you calling from, please?
 
 [00:52:11] Caller 7:  
 Oklahoma. I know the late Joe Pyne from the Korean War. He exposed the some of the people that were cutting the bandages with their hands, and then they were pretending to pull chickens and turkeys out of people's fatty areas, and it was already there and stuff. This was a TV show that was on in the '60s.
@@ -945,7 +954,7 @@ What I wanted to ask is, I was doing some research, and the question that Star h
 All right.
 
 [01:00:31] JoAnn Parks:  
-Well, when we take photographs, research photographs of the skull, you can see various images in it. You can see pyramids, there are several pyramids under its nose that goes back inside. You can see that looks like Bigfoot. You can see underwater scenes, inner earth scenes. You can see extraterrestrial that sits in its eye. You can see UFOs.
+Well, when we take photographs, research photographs of the skull, you can see various images in it. You can see pyramids, there are several pyramids under its nose that goes back inside. You can see something that looks like Bigfoot. You can see underwater scenes, inner earth scenes. You can see extraterrestrial that sits in its eye. You can see UFOs.
 
 [01:00:54] Art Bell:  
 Matter of fact, in the photograph I've got here, you can see a couple of things. I'm and maybe the more the you stare, the more you see. I'm not sure. Exactly. But it is odd.
@@ -978,7 +987,7 @@ Yes, sir.
 I'll say my compliments to you for another call because you got a guest. I want to know if Max has any visions for the future about our future life and stuff like that.
 
 [01:02:01] Art Bell:  
-Did we kind of covered that, sir? I appreciate your call. According to Star, Star only nothing but the good, right?
+Okay, we kind of covered that, sir. I appreciate your call. According to Star, Star only nothing but the good, right?
 
 [01:02:10] Star Johnsen-Moser:  
 Well, what I've seen in Max is from whence we came, and that's the same place that we're going back to.
@@ -993,7 +1002,7 @@ Mm and light to light.
 Well, I don't know that I'm fully comfortable with that. Ladies, stay where you are. We'll be right back to you. Positive higher dimensions, but you know somehow or another that sounds like the end of this physical life, and I think that's what I'll ask when we come back, which will be in a moment.
 
 [01:02:53] JoAnn Parks:  
-We're going to continue to allow Max to be a joint inspiration to many thousands of people to come.
+We're going to continue to allow Max to be a joy and inspiration to many thousands of people to come.
 
 [01:02:58] Art Bell:  
 Well, I find that you do not charge to be a credible thing. Both of you, JoAnn Star. Thank you.
@@ -1005,7 +1014,7 @@ Thank you very much.
 It's been a pleasure.
 
 [01:03:06] Art Bell:  
-All right, good night. And you'll be hearing from people. You're going to be hearing from people. All right.
+All right, good night. And you'll be hearing from people. Believe me, you're going to be hearing from people. All right.
 
 Again, the Roswell photographs are due to appear in our newsletter, and I'm not exactly sure when the deadline is. So I'm telling you, get in now, get the newsletter now. It's just $29.95 a year. Max, we will try to get a GIF picture whisked together of Max. He is very odd, and we'll get that on the bulletin board and maybe in the newsletter. If you'd like to order the newsletter, the magic number to call right now or twenty four hours a day. You've got to get it done. If it's busy, please keep trying. It's 1-800-917-4278 1-800-917-4278 or the bulletin board at area code 702-727-1709.
 
