@@ -1364,51 +1364,57 @@ Okay, well, take care, sir. And let's see. The first question: Your satellite re
 Well, it would be nice to think that somebody's getting yet more money to engage in space exploration. As you know, NASA is always underfunded; has been at least for decades now, and they're cutting back a lot of space science simply because the principal marching orders they have at NASA are to build, you know, a replacement for the shuttle and get us to the moon and then on to Mars. That's the president's vision, and that's you know wreaking havoc in the scientific community because there isn't enough money to do that and the research. The thought that there might be another budget of comparable magnitude with, you know, facilities somewhere where we're launching other stuff into space, you know, gosh, it just doesn't sound very reasonable. And I think that you might notice that there were rockets being launched from somewhere other than where we know they're being launched. It doesn't ring true to me.
 
 [02:05:58] Art Bell:  
-All right, let's go here west of the Rockies. James in California, you're on with Seth. Hello, James. James does not appear to be there. James, going once. Hello. Going twice. There you are, James. No, you just weren't fast enough, James. Jim in Pennsylvania, you're on the air with Seth.
+All right, let's go here west of the Rockies. James in California, you're on with Seth. Hello, James. James does not appear to be there. James, going once.
 
-[02:06:21] Caller 12 (Jim):  
+[02:06:13] Caller 12 (James):  
+Hello?
+
+[02:06:14] Art Bell:  
+Going twice. There you are, James. No, you just weren't fast enough, James. Jim in Pennsylvania, you're on the air with Seth.
+
+[02:06:21] Caller 13 (Jim):  
 Hi, Art, and hi, Seth.
 
 [02:06:23] Seth Shostak:  
 Hi.
 
-[02:06:23] Caller 12 (Jim):  
+[02:06:23] Caller 13 (Jim):  
 How you doing tonight?
 
 [02:06:24] Seth Shostak:  
 Just fine.
 
-[02:06:25] Caller 12 (Jim):  
+[02:06:25] Caller 13 (Jim):  
 I wanted to make just a couple quick comments. Back, I'm a ham radio operator, and back in over the mid 1970s, I got a letter published in QST suggesting that one of the first letters I saw suggesting the use of amateurs for SETI work, listening and possibly transmitting, and I got a little static from it from some of the local hams. Some of us thought it was ridiculous, and a few other various comments. Now, beyond that, one of the questions I would have: We always talk about as far as people detecting our signals from broadcasting stations and so forth as being something that would alert other civilizations that we're, you know, we're here. And I would think if we had the capability of listening on the same frequencies which we use for broadcasting and for high frequency communications and so forth, we would have a much better chance of actually picking up signals rather than listening just up near the hydrogen frequency, and unfortunately we can't do that from the surface of the Earth because we were jamming our own signals.
 
 [02:07:38] Art Bell:  
 That's a very very interesting point.
 
-[02:07:40] Caller 12 (Jim):  
+[02:07:40] Caller 13 (Jim):  
 What would be -
 
 [02:07:41] Art Bell:  
 We are.
 
-[02:07:42] Caller 12 (Jim):  
+[02:07:42] Caller 13 (Jim):  
 Yeah, what would be the possibility of getting either a shielded antenna out in space that would block the transmissions from the Earth, or hopefully someday getting an antenna on the backside of the Moon?
 
 [02:07:54] Seth Shostak:  
 Yeah.
 
-[02:07:55] Caller 12 (Jim):  
+[02:07:55] Caller 13 (Jim):  
 I think if we did that, frankly, I think we would pick up signals really fairly easily.
 
 [02:08:00] Seth Shostak:  
 Well, Jim, I'm with you. In fact, not just I, there are other people in the SETI community who have actually even put some effort into studying the you know the how feasible it would be to put a SETI antenna and for that matter other kinds of antennas on the back side of the moon because indeed the moon is you know blocking all this interference from Earth. And if you think about it, the far side of the moon is the only place in the entire universe that's perpetually shielded from all the radio noise that we're putting out. The problem with that is of course the very practical one: there's no money. SETI runs on a shoestring and unfortunately shoestring budgets do not allow you to put antennas on the moon. The hope is that in the future we'll be able to do that. As to your first question there though you were talking a little bit about hams and how they could get involved in SETI. Tell those guys who are somewhat skeptical about this that are giving you static is tell them that they might be able to pick up some ET static if they would join the search and check out on the web the SETI League. The SETI League, that's headquartered actually not very far from where you are. It's northern New Jersey and so forth. But that's a group of people who use amateur equipment to do SETI searches. It's for real.
 
-[02:09:14] Caller 12 (Jim):  
+[02:09:14] Caller 13 (Jim):  
 Yes, I had been a member of that for a number of years. I'm also a member of your Team SETI group. I in a very good group out there.
 
 [02:09:22] Seth Shostak:  
 Well, that's great. That's the SETI Institute's membership organization.
 
-[02:09:26] Caller 12 (Jim):  
+[02:09:26] Caller 13 (Jim):  
 Okay, well, it's been good talking to you.
 
 [02:09:27] Art Bell:  
@@ -1438,19 +1444,19 @@ Well, that's our best guess. Nobody's come up with a better guess, in my opinion
 [02:11:49] Art Bell:  
 All right, let's go to Jeff. I think it is in Morro Bay, California. You're on with Seth. Hello, Jeff. Jeff, Jeff does not seem. Hello, Jeff. Going once, going twice, gone. Mary Lee in Arkansas, you're on with Seth.
 
-[02:12:11] Caller 13 (Mary Lee):  
+[02:12:11] Caller 14 (Mary Lee):  
 Great, thank you. I'm interested in knowing if you understand the. This subject is much like the climate, global warming. It's the beep that government doesn't want us to talk about, and that the internet has been a boon of information. And I come across this book that is a, written by a Roswell crash survivor by Commander Sanni Emyetti Ceto, who is a Zeti reincarnated, as a woman now, and she has described her whole experience of the Roswell crash, and her memories of it.
 
 [02:13:00] Art Bell:  
 You say she's
 
-[02:13:01] Caller 13 (Mary Lee):  
+[02:13:01] Caller 14 (Mary Lee):  
 Grew up as a woman.
 
 [02:13:02] Art Bell:  
 Are you saying that? You say she's reincarnated from the crash.
 
-[02:13:07] Caller 13 (Mary Lee):  
+[02:13:07] Caller 14 (Mary Lee):  
 Incarnated as a woman now.
 
 [02:13:10] Art Bell:  
@@ -1462,7 +1468,7 @@ No, I must say I haven't seen her on Larry King or whatever. I don't know anythi
 [02:13:27] Art Bell:  
 Okay, Jeff in Nashville, Tennessee, you're on the air with Seth.
 
-[02:13:32] Caller 14 (Jeff):  
+[02:13:32] Caller 15 (Jeff):  
 Hey, Seth. I have a quick question. Art touched on this earlier, but he really didn't press into it whether or not traveling faster than the speed of light was possible, and whether or not there was any testing actually going on that is actually the access has been allowed.
 
 [02:13:50] Seth Shostak:  
@@ -1549,13 +1555,13 @@ Really want to impress somebody the next time you go to a cocktail party, you st
 [02:22:06] Art Bell:  
 All right, Tim in Phoenix, you're on with Seth.
 
-[02:22:11] Caller 15 (Tim):  
+[02:22:11] Caller 16 (Tim):  
 Hi, how you doing?
 
 [02:22:12] Art Bell:  
 Just fine.
 
-[02:22:13] Caller 15 (Tim):  
+[02:22:13] Caller 16 (Tim):  
 The 25-watt bulb in our brain, like Art was talking about, it's very interesting. I still think that we can perceive and put our thoughts out in the universe. It doesn't matter what the wattage is and the question I was going to ask Seth is about maybe extraterrestrial craft actually comes through to Earth by folding time, warping time. In other words, you think about everything about expansion. Wonder if it's all here, just like a wormhole.
 
 [02:22:52] Seth Shostak:  
@@ -1564,7 +1570,7 @@ Yeah, well, as I say, I mean you can indeed warp space and time, right? Black ho
 [02:24:12] Art Bell:  
 Okay, George in Kirkland, Washington, you're on with Seth.
 
-[02:24:17] Caller 16 (George):  
+[02:24:17] Caller 17 (George):  
 Yes. Good evening. Thank you for taking my call. I have three questions. What is the most powerful radio signal in terms of wattage that has been transmitted from the Earth to space? Have we heard any reflections of that signal coming back? And my third question is: Will you be doing any more shows about Mel's Hole?
 
 [02:24:43] Art Bell:  
@@ -1594,13 +1600,13 @@ So if you don't aim it at the moon, and there isn't a planet in the way, and the
 [02:27:00] Art Bell:  
 Sure. Okay, to Susan in San Diego.
 
-[02:27:05] Caller 17 (Susan):  
+[02:27:05] Caller 18 (Susan):  
 Hi, thank you for taking my call.
 
 [02:27:08] Art Bell:  
 Sure.
 
-[02:27:08] Caller 17 (Susan):  
+[02:27:08] Caller 18 (Susan):  
 You were talking a minute ago. It's really interesting show, by the way. You were talking a minute ago about the two-slit experiment and the action at a distance. And I guess what my question is, and what I've been wondering, is knowing just the bit that I, the little bit that I know about the two slit, if you don't measure either of the two slits, then you get a diffraction pattern. And if you put some kind of a measuring device on one of the slits, then it, the diffraction pattern disappears. And so what I wonder is if you had entangled particles, and you put one two-slit thing at one end of the universe and one at the other, and sent the particles in both directions, and then you measured only one. Would it not cause the diffraction pattern to disappear on the other end? And also, and would you not then communicate?
 
 [02:28:07] Seth Shostak:  
@@ -1615,19 +1621,19 @@ Well, I mean, I guess you could say that if the universe weren't like this, mayb
 [02:29:46] Art Bell:  
 Thomas in Oregon, you're on with Seth.
 
-[02:29:49] Caller 18 (Thomas):  
+[02:29:49] Caller 19 (Thomas):  
 Yeah. Hi. I just have a question about a statement, Mr. Shostak - I'm sorry, Doctor Shostak. Is that how it's pronounced?
 
 [02:29:56] Seth Shostak:  
 Yes.
 
-[02:29:57] Caller 18 (Thomas):  
+[02:29:57] Caller 19 (Thomas):  
 You made earlier about Jimmy Carter's sighting. He said that it hadn't been Venus, and I would like you to clarify that assertion in light of the testimony we have from him on his NICAP report from September the 18th. I mean, he says that the object changed brightness, it changed shape, it changed colors, it moved to distance, and then it disappeared. And that 12 men all saw it. And given the fact that Mr. President Carter was a nuclear physicist, certainly in the course of those studies, he took an observational astronomy class once or twice. I mean, he'd been familiar with the planet Venus. You want us to trust your interpretation of that event over his?
 
 [02:30:37] Seth Shostak:  
 Well, what are you suggesting? That he actually saw an alien craft?
 
-[02:30:41] Caller 18 (Thomas):  
+[02:30:41] Caller 19 (Thomas):  
 Perhaps. I certainly don't think it was Venus, considering the testimony we have from him.
 
 [02:30:46] Seth Shostak:  
