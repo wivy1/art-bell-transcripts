@@ -734,7 +734,7 @@ No?
 No.
 
 [01:43:07] Caller 1:  
-You don't remember Steven?
+You don't remember Steven Gibbs?
 
 [01:43:08] Art Bell:  
 I remember Steven Gibbs vaguely. Yes.
@@ -1262,7 +1262,7 @@ All right, we hold on, hold on, hold on.
 You're wrong because it's not -
 
 [02:16:46] Caller 12:  
-Energy density.
+Energy density per second.
 
 [02:16:47] Art Bell:  
 All right, let's go, caller. Go ahead, professor.
