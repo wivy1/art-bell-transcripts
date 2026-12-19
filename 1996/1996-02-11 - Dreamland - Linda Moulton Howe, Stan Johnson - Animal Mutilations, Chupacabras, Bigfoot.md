@@ -1305,8 +1305,11 @@ From Duluth, Minnesota.
 [01:01:14] Art Bell:  
 Oh, okay.
 
+[01:01:17] Art Bell:  
+Go ahead.
+
 [01:01:17] Caller 8:  
-Go ahead. Oh. Yes. Duluth, Minnesota.
+Oh. Yes. Duluth, Minnesota.
 
 [01:01:21] Art Bell:  
 Yes, I got that. Go ahead, sir.

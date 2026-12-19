@@ -812,7 +812,13 @@ Very good question. There were essentially figures who assisted the star beings 
 All right. And by the way, for everybody out there, I have the most remarkable, remarkable photograph of what is clearly an angel that you've ever seen in your whole life. And I want to make something very clear because I have received a couple of messages to the contrary. I we have a I shouldn't say I. There is a fellow across town, retired FBI fellow, who has put up a bulletin board and is kindly carrying for us the files and photographs that we collect that are unusual that I would like to be able to share with all of you. There is no charge to go on that bulletin board one time each day and download a photograph. I urge you, if you have a computer, to go and download a photograph called angel.gif. That's angel.gif, and you can do it at the bulletin board. And I'll repeat this one more time, so I hope it's clear to all. You absolutely can go on there, member or not, free of charge, one time per day. You want to upgrade your status from there? It's fine. It'll cost you some bucks, a few bucks, not very many. But one time per day, it is free. F R E E, free. The number to call to get into the bulletin board is area code seven zero two seven two seven one seven zero nine seven zero two, area code seven two seven one seven zero nine. And we're going to be talking more about that photograph. So if you can lay your hands on it, by all means, and our phone lines west of the Rockies. You're on the air.
 
 [01:29:18] Caller 8 (Todd):  
-Hi, hi, hi, Robert, Art, and Robert.
+Hi.
+
+[01:29:18] Robert Morning Sky:  
+Hi.
+
+[01:29:19] Caller 8 (Todd):  
+Hi, Robert, Art, and Robert.
 
 [01:29:22] Robert Morning Sky:  
 Yes, yes. Good evening, sir.

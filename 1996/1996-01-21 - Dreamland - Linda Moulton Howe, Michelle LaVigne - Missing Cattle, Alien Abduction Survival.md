@@ -754,13 +754,10 @@ Actually, I don't. I have in the past tried to do things like that. I never got 
 Ah, now you're talking.
 
 [00:52:21] Michelle LaVigne:  
-Yeah, and they'll do that to people. And but and you know the person usually you know is so excited. I'm going to be the one, and I'm going to show the world, and I finally have proof. And then, right before they bring you home, they tell you, "Well, I'm sorry, you know, plans have changed. We can't let you do this." And they take
-
-[00:52:36] Unknown Speaker 2:  
-The
+Yeah, and they'll do that to people. And but and you know the person usually you know is so excited. I'm going to be the one, and I'm going to show the world, and I finally have proof. And then, right before they bring you home, they tell you, "Well, I'm sorry, you know, plans have changed. We can't let you do this." And they take it away.
 
 [00:52:36] Art Bell:  
-Way. Well, you see, you know, you see that there you are, there there you are, Michelle. William Safire would say that probably makes them a bunch of congenital liars.
+Well, you see, you know, you see that there you are, there there you are, Michelle. William Safire would say that probably makes them a bunch of congenital liars.
 
 [00:52:47] Michelle LaVigne:  
 Yeah, you know, the interesting thing about this particular scenario is that generally they'll bring the piece back to the person. And say to the person, I changed my mind. You can have it again. And they'll keep doing this back and forth until the person finally says, Forget it. I don't even want to see that thing. Get it away from me, okay? And until they really frustrate the person. And sometimes, I mean, these head games don't always make sense. I'll admit that. I know that when I've asked about them, usually I get an answer like, You have to know deception when you see it, or things like that.
@@ -858,8 +855,11 @@ Okay.
 [00:59:43] Art Bell:  
 And and it's been with you all your life. They're just introduced to you tonight. Right on the wildcard line, you're on the air with Michelle LaVigne.
 
-[00:59:52] Caller 2 (Mark):  
-Hi. Hi. This is Mark in Honolulu, and I'm on line with the IRC people. And one of the questions we'd like to know is what kind of changes in Michelle's spirituality has occurred from the beginning to now, relevant to her experiences.
+[00:59:52] Art Bell:  
+Hi.
+
+[00:59:53] Caller 2 (Mark):  
+Hi. This is Mark in Honolulu, and I'm on line with the IRC people. And one of the questions we'd like to know is what kind of changes in Michelle's spirituality has occurred from the beginning to now, relevant to her experiences.
 
 [01:00:09] Art Bell:  
 All right, it's a good question, and and let's even expand it. Are you of any specific religion, Michelle?
@@ -1296,7 +1296,7 @@ Huh. Is impregnation always? Do you think an antiseptic sort of medical procedur
 [01:25:44] Michelle LaVigne:  
 Well, first off, I'd like to separate the nakedness from the sex, okay? Because there is sex involved in some of the procedures. Often, abductees have their clothes removed, but it's not like orgy time, okay? It doesn't really connect. I mean, if you're naked and scared, you're not going to be
 
-[01:26:03] Unknown Speaker 3:  
+[01:26:03] Unknown Speaker 2:  
 Naked
 
 [01:26:04] Art Bell:  
