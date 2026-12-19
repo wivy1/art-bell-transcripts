@@ -292,7 +292,7 @@ Well, right, and it is a movie of a man who crossed through heaven and hell to b
 Yes.
 
 [00:28:20] Art Bell:  
-I guess that's the easiest way to-
+I guess that's the easiest way to do it.
 
 [00:28:21] Stephen Simon:  
 Yes, and has- when I read the galleys for that book, which Richard gave to me during the entire making of Somewhere in Time, he said, "This is my new book." And I remember that so vividly because I stayed up all night. I read the book. I cried. I read it again. I cried. I went over to him and I said, "Richard, we made a handshake deal on Somewhere in Time. Let me make the same deal with you on What Dreams May Come. I promise you, I'll get it made, and I promise you, it won't take three years." It didn't take three years. I was right. It took twenty, and it began this tremendous saga. And the thing that connected to me in What Dreams May Come, and connected to me so powerfully, is that all of the great love stories, all the great love stories, are based on the obstacles between the lovers, starting with Romeo and Juliet. And every movie that you've ever seen, the obstacles between the lovers are the linchpin upon the power of the film.
@@ -601,7 +601,7 @@ Oh, you know what? I've got the DVD. I just went out and bought the DVD.
 Oh, good.
 
 [00:58:11] Art Bell:  
-And you're telling me there's a different ending?
+And you're telling me there's a different ending on it?
 
 [00:58:13] Stephen Simon:  
 Yeah, the original ending of What Dreams May Come is actually we included on the DVD. It's not finished because we never finished all of the effects, and it was a very, very different concept.

@@ -645,7 +645,10 @@ Thank you very much. All the best.
 Take care. All right. All the best to you too. That's Nick Pope from Great Britain. In the Philippines, I'm Art Bell.
 
 [01:39:34] Art Bell:  
-What a rare opportunity to have Nick Pope with us right after the breaking news of his retirement from the Ministry of Defense, and he did indeed say one thing that kind of rocked me back and has me curious, but I couldn't push any further, folks. And that was that if he was not bound by this lifetime secrecy agreement, would there be anything that really would rock our world that he could tell us about? And the answer was sort of a yes. So you've got to wonder, both in Britain and the U.S., what do they know that we don't know that we'd just love to know? I guess that's why we have people on like Nick and just push as far as we can. Good day, everybody. I'm Art Bell, filling in for George Noory, who's taking a very well earned night off. We're into open lines now, once again, and anything you want to talk about is absolutely fair game. Let's go here to, I believe, North Hollywood, California, and Bruce. Hi, Bruce.
+What a rare opportunity to have Nick Pope with us right after the breaking news of his retirement from the Ministry of Defense, and he did indeed say one thing that kind of rocked me back and has me curious, but I couldn't push any further, folks. And that was that if he was not bound by this lifetime secrecy agreement, would there be anything that really would rock our world that he could tell us about? And the answer was sort of a yes. So you've got to wonder, both in Britain and the U.S., what do they know that we don't know that we'd just love to know? I guess that's why we have people on like Nick and just push as far as we can.
+
+[01:40:38] Art Bell:  
+Good day, everybody. I'm Art Bell, filling in for George Noory, who's taking a very well earned night off. We're into open lines now, once again, and anything you want to talk about is absolutely fair game. Let's go here to, I believe, North Hollywood, California, and Bruce. Hi, Bruce.
 
 [01:40:56] Caller 6 (Bruce):  
 That's me. Hi. Amazing night so far. Amazing show. You've had the Maitreya and the Pope. How do you follow that?
@@ -666,7 +669,7 @@ Yeah, like 20, 30% of the population has left. So to build a base of operations 
 Maybe he'll be the only one there.
 
 [01:41:40] Caller 6 (Bruce):  
-Could be. He'll be. It'll the one-eyed was it the kingdom of the blind? The one-eyed man is king, right?
+Could be. He'll be. It'll... the one-eyed man, what is it? The kingdom of the blind, the one-eyed man is king, right?
 
 [01:41:47] Art Bell:  
 It drives me nuts, Bruce. When somebody comes on and says, basically, well, I'm the guy and I have a world plan, an entire new economic system that I'm going to lay out for the world. But I can't tell you about it right now. I'm going to reach through the phone line and grab them by the throat.

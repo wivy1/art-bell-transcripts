@@ -780,7 +780,7 @@ What are you going to try to do? You're going to get many minds to focus, right?
 Yeah, we're going to send, tell them to. Let's say our first target is going to be we're creating a little mini Gaia, you know, like a little mini world, and we want to artificially raise the temperature. And we're going to ask all of our readers at that point, and I think that's. I think we've got our first one targeted for March 24th, and we're going to have people all send their intention at the same time-a very specific intention that I'm going to have on our website that basically says, you know, we're going to try to lower this temperature by a certain number of degrees, and we'll see. We're going to have the scientists on board. We'll have our webcam, and we're going to see, you know, whether or not we can do that. We've got a lot of plans for a number of. They're all philanthropic targets. We're not trying to win the lottery here. We're not trying to make anybody a million dollars or whatever. We're just trying to see, you know, what can we do with our thoughts? Can they be a big force for good?
 
 [01:32:48] Art Bell:  
-Yes, they can. They can be a big force. I'm not sure that that's the part that got me. You know, we created Rainland. You know about my experiments?
+Yes, they can. They can be a big force. I'm not sure that that's the part that got me. You know, we created rain, Lynne. You know about my experiments?
 
 [01:33:00] Lynne McTaggart:  
 Oh, I do.

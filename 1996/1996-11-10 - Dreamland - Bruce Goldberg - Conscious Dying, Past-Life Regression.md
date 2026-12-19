@@ -195,13 +195,13 @@ Going to lead to a near death experience. It's going to lead to a full blown out
 I know.
 
 [00:14:22] Bruce Goldberg:  
-And if you if you lose someone or have lost someone, you can then guide them into the white light, so they can then reincarnate. And what's interesting is that, which you also don't hear much about, is that when a loved one goes into the white light, you know what happens immediately to the person on the airplane? The bereavement stops. Isn't that interesting?
+And if you if you lose someone or have lost someone, you can then guide them into the white light, so they can then reincarnate. And what's interesting is that, which you also don't hear much about, is that when a loved one goes into the white light, you know what happens immediately to the person on the Earth plane? The bereavement stops. Isn't that interesting?
 
 [00:14:41] Art Bell:  
 Yes, it is.
 
 [00:14:42] Bruce Goldberg:  
-Griefment and grief ends when the departed soul enters the white light. You can do that with a conscious out-of-body experience very easily and very quickly. You can also recall your own past lives.
+Bereavement and grief ends when the departed soul enters the white light. You can do that with a conscious out-of-body experience very easily and very quickly. You can also recall your own past lives.
 
 [00:14:51] Art Bell:  
 Doctor, the skeptics would say we are curing ourselves. We are, in effect, that our brain is going through an exercise that results in its own healing. That this is not something occurring truly externally, but that it is internal. What do you say about that?

@@ -1144,7 +1144,7 @@ Well, I hope not, because I was there.
 Oh, you were there.
 
 [01:34:07] Uri Geller:  
-But just to complete our story about England and Scotland, just a week ago, Scotland called me and they said, Uri, now you have to help us because they are going to play England in about two weeks.
+But just to complete, Art, the story about England and Scotland, just a week ago, Scotland called me and they said, Uri, now you have to help us because they are going to play England in about two weeks.
 
 [01:34:20] Art Bell:  
 Oh.
@@ -1156,10 +1156,10 @@ So I'll find myself hovering in a helicopter this time, helping Scotland.
 Funny. I suppose you could put yourself out to the highest bidder.
 
 [01:34:30] Uri Geller:  
-Well, no,
+Well, no, I have to—
 
 [01:34:31] Art Bell:  
-That's what you used to do, huh?
+But that's what you used to do, huh?
 
 [01:34:32] Uri Geller:  
 I have to be neutral. I helped England. Now I'm going to help Scotland. It's fun, you know, but it's it really does help because once again, it's the masses, it's the millions of people. When Brazil played in Los Angeles against Italy, and Baggio was going to score a penalty, I visualized 80 million Brazilians sending him these thought waves to miss, and he kicked the ball, and it actually went out of control, and he missed the penalty. So I believe it was the millions of Brazilians that influenced Baggio to miss the penalty.

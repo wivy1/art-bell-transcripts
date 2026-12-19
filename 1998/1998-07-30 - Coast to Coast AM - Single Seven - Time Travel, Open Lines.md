@@ -798,8 +798,14 @@ Like I said before, by 2051.
 [00:41:40] Art Bell:  
 By 2051. All right, fine. First time caller line, you are on the air with Jonathan. Hi.
 
-[00:41:49] Caller 5 (Pat):  
-Hello. Hello. I am. This is Pat calling.
+[00:41:49] Caller 5 (Todd):  
+Hello.
+
+[00:41:50] Art Bell:  
+Hello.
+
+[00:41:51] Caller 5 (Todd):  
+I am. This is Todd calling.
 
 [00:41:54] Art Bell:  
 From where?
@@ -807,13 +813,13 @@ From where?
 [00:41:55] Single Seven:  
 Hello.
 
-[00:41:55] Caller 5 (Pat):  
+[00:41:55] Caller 5 (Todd):  
 Actually, I'm calling from the future.
 
 [00:41:58] Art Bell:  
 You claim to be a time traveler.
 
-[00:42:00] Caller 5 (Pat):  
+[00:42:00] Caller 5 (Todd):  
 Right. Well, I'm on with this. Well, this is a long story here. I'm gonna try to make this short. I see. I'm calling from my agency from the future. Okay. We're tracking down this fellow, Single Seven.
 
 [00:42:15] Art Bell:  
@@ -822,13 +828,13 @@ All right. Well, this is somebody who claims to be tracking you down, Jonathan.
 [00:42:20] Single Seven:  
 Excuse me.
 
-[00:42:22] Caller 5 (Pat):  
+[00:42:22] Caller 5 (Todd):  
 Hello. Yes. Yes. We're calling from right now, the future. Okay. We managed to communicate with Earth, and with the current date as is now 1998, this fellow here, Single Seven, okay, is not given an accurate perform an accurate description of what's going on. I'm actually working for a detective agency for the United Nations, as he calls it, the Sovereign Nations, and it's not quite as.
 
 [00:42:58] Art Bell:  
 What is not accurate about what he has said?
 
-[00:43:00] Caller 5 (Pat):  
+[00:43:00] Caller 5 (Todd):  
 Okay, what's not accurate is that we are not going to kill out anybody like he says. You know, you see, we're just warming up the Earth to proper temperature, but we're not actually going to do anything of that sort to kill out millions of people. We are. We know what goes on. We do not want to disrupt life as it is.
 
 [00:43:22] Art Bell:  

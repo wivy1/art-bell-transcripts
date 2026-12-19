@@ -1857,10 +1857,10 @@ Okay.
 Do you have a theory on that?
 
 [02:39:22] Charles Shults III:  
-Well, we haven't any chance of getting anywhere near a black hole at this point, unless we make one, and they're trying that in some of the accelerator experiments now. Any black hole that we know of is many, many light years away. So before we could even begin thinking about such a system, we'd have to find a way to get there.
+Well, we haven't any chance of getting anywhere near a black hole at this point, unless we make one, and they're trying that in some of the accelerator experiments now. Any black hole that we know of is many, many light years away. So before we could even begin thinking about such a system, we'd have to find a way to get there first.
 
 [02:39:39] Art Bell:  
-Be easier to make one than travel to one?
+Would it be easier to make one than travel to one?
 
 [02:39:42] Charles Shults III:  
 It surely would. Yes.
@@ -1893,7 +1893,7 @@ One time I heard that there is a large circular escarpment on one side of Mars. 
 Actually, no. I think that Phobos is a captured asteroid, and that other asteroids have struck the surface. There's no doubt that asteroids and meteors have struck Mars in the past and left all the cratering that we see. We see a record of that on our own moon, and in some places even on our Earth. The only difference is on the Earth, erosion has erased most of these signs. On the Moon, that erosion doesn't occur. Mars has very little erosion compared to the Earth, and so many of its craters and basins that have been created by impacts are still very visible today.
 
 [02:41:45] Art Bell:  
-Remember the giant pummeling that Jupiter took.
+Remember the giant pummeling that, was it, Jupiter took?
 
 [02:41:51] Charles Shults III:  
 Yes, just a few years back.

@@ -40,7 +40,16 @@ And there were some earlier rumors. No one's confirmed this. That before any of 
 Now, since then, why do you call them strandings? By the way, to me, it's suicide.
 
 [00:05:46] Randall L. Eaton:  
-Well, it's a matter of interpretation, of course. You know, the scientists who typically work with cetaceans, the whales and dolphins, have given different ideas on why these creatures go ashore, why they put their bodies out of the water onto the beach, and they try to come up with all kinds of explanations. And there may be it may be that none of them are mutually exclusive. For example, pilot whales often beach off the certain coast of northeastern North America, and they think that perhaps this has something to do with polarities in the surface of the earth that throw them off on their movements. Magnetic lines that are navigation that kind of thing. Exactly. But the thing is that no one still can explain why it is they would throw themselves up on shore. I mean, even if your directions your bearings are wrong, certainly a whale knows that land does not see. I mean, it doesn't account for the fact that.
+Well, it's a matter of interpretation, of course. You know, the scientists who typically work with cetaceans, the whales and dolphins, have given different ideas on why these creatures go ashore, why they put their bodies out of the water onto the beach, and they try to come up with all kinds of explanations. And there may be it may be that none of them are mutually exclusive. For example, pilot whales often beach off the certain coast of northeastern North America, and they think that perhaps this has something to do with polarities in the surface of the earth that throw them off on their movements.
+
+[00:06:29] Art Bell:  
+Magnetic lines, navigation, that kind of thing.
+
+[00:06:31] Randall L. Eaton:  
+Exactly. But the thing is that no one still can explain why it is they would throw themselves up on shore. I mean, even if your directions your bearings are wrong, certainly a whale knows that land does not see.
+
+[00:06:44] Art Bell:  
+I mean, it doesn't account for the fact that…
 
 [00:06:47] Art Bell:  
 And air sure ain't water. Yeah, as we know that if we go underwater and don't come back up, we drown and die.
