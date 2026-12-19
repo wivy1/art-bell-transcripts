@@ -17,16 +17,16 @@ Aha, the very seat of power. Well, wonderful, and of course it is after two a.m.
 Well, I am. This is pushing it, but yes. Glad to be with you.
 
 [00:05:28] Art Bell:  
-Glad, glad to have you. I just absolutely love this kind of topic, as my audience well knows. You have done just about everything under the sun. It looks like to me, and and a little more. What led you into the life of science?
+Glad, glad to have you. I just absolutely love this kind of topic, as my audience well knows. You have done just about everything under the sun. It looks like to me, and a little more. What led you into the life of science?
 
 [00:05:45] Richard Berendzen:  
 You know, when I was a child growing up in Dallas, Texas, the skies, in fact, are big and bright there, as I know they are where you live. You go out at night; it's pretty awe-inspiring. You look up and can see four or five thousand dots of light. And as a youngster, I wondered, what are they, and so I'd ask teachers and others what are they, and they'd say, "Well, go read a book." So I did, and ended up majoring in physics as an undergrad, and then astrophysics in grad school.
 
 [00:06:11] Art Bell:  
-Uh huh. Well, you're right about our skies out here; they are incredible, and and the people in cities now, particularly those troubled with air problems, and that's a lot of them, don't really know anymore what the real sky is like. Do they?
+Uh huh. Well, you're right about our skies out here; they are incredible, and the people in cities now, particularly those troubled with air problems, and that's a lot of them, don't really know anymore what the real sky is like. Do they?
 
 [00:06:27] Richard Berendzen:  
-They really do not, and I think most Americans do not. Certainly, most of the people in East Coast towns, and most Americans in any urban area, do not because of light pollution. We all hear about air pollution, but light pollution's an equal problem. We we do not have our lights oriented properly. We put out vastly more light than is needed for safety, security, or just getting around at night, and so what we're really doing is fogging the sky and depriving ourselves and our children of the opportunity of seeing the wonders of what's really out there. I remember driving once across West Texas by myself late at night, and I noticed how beautiful the sky was. I stopped, got out of the car, standing there as the breeze was blowing across around 11:00 p.m., and I saw a whitish blur, and I thought that's a strange looking cloud. Then I realized what it was: it's the Milky Way. So, like the ancient peoples of thousands of years ago, I stood there in awe and looked up at what we now, of course, know is literally hundreds of billions of unresolved stars. It makes you wonder what people centuries ago must have thought and wondered, and how fascinating it truly was to them.
+They really do not, and I think most Americans do not. Certainly, most of the people in East Coast towns, and most Americans in any urban area, do not because of light pollution. We all hear about air pollution, but light pollution's an equal problem. We do not have our lights oriented properly. We put out vastly more light than is needed for safety, security, or just getting around at night, and so what we're really doing is fogging the sky and depriving ourselves and our children of the opportunity of seeing the wonders of what's really out there. I remember driving once across West Texas by myself late at night, and I noticed how beautiful the sky was. I stopped, got out of the car, standing there as the breeze was blowing across around 11:00 p.m., and I saw a whitish blur, and I thought that's a strange looking cloud. Then I realized what it was: it's the Milky Way. So, like the ancient peoples of thousands of years ago, I stood there in awe and looked up at what we now, of course, know is literally hundreds of billions of unresolved stars. It makes you wonder what people centuries ago must have thought and wondered, and how fascinating it truly was to them.
 
 [00:07:30] Art Bell:  
 I bet they wondered the same things that I wonder when I look at that sight, and that is, are we ever going to get to one of those stars? I mean, we don't yet travel faster than light, and presumably, unless we're willing to donate generations into space travel, unless we can do that, we're not going to get there, or are we?
@@ -56,13 +56,13 @@ Well, a light year is the distance light travels in a year, and 186,000 miles pe
 If life had evolved there, surely we should have by now heard radio or television or something. Eight light years is not that far, and surely our signals are bombarding bombarding their system. Is that would that not be so? Or
 
 [00:12:20] Richard Berendzen:  
-No, that's absolutely a fact. In fact, it's one of the sobering realities of our time that the principal way that intelligence on this planet is known off of the planet is not through the great writings of our religions or of Shakespeare or the the science of Einstein or Newton. It's because of television, which is seeping out. So Ricky Lake becomes our interstellar emissary.
+No, that's absolutely a fact. In fact, it's one of the sobering realities of our time that the principal way that intelligence on this planet is known off of the planet is not through the great writings of our religions or of Shakespeare or the science of Einstein or Newton. It's because of television, which is seeping out. So Ricky Lake becomes our interstellar emissary.
 
 [00:12:40] Art Bell:  
 Well, at least they'd get some of the early stuff, Ozzie and Harriet, and some on the early shows first,
 
 [00:12:46] Richard Berendzen:  
-Exactly. Jackie Gleason and all the rest of that. Well, with respect to our picking up a signal from from out there, we'd have to assume that their life forms began at about the same time ours did. That their star began at about the same time ours did. Our sun is approximately 4.6 billion years old, and a universe that many of us think is of the order of 12 to 15 billion years old.
+Exactly. Jackie Gleason and all the rest of that. Well, with respect to our picking up a signal from out there, we'd have to assume that their life forms began at about the same time ours did. That their star began at about the same time ours did. Our sun is approximately 4.6 billion years old, and a universe that many of us think is of the order of 12 to 15 billion years old.
 
 [00:13:11] Art Bell:  
 Right.
@@ -77,7 +77,7 @@ What are the odds? I'm going to ask it the other way around. What are the odds t
 Well, I have been one of the people for a long time who's been saying that in the vastness of our enormous universe, given all the multitudes of astronomical objects that we know about, to assume that we are the only beings that have ever been or could ever be seems to me preposterous. It's just difficult to imagine. Now, it is possible, however, that life could have arisen elsewhere and not have become intelligent enough to communicate off of its planet. There are a number of biologists who point out that out of the billions of species that have come into being on our planet, as far as we know, only one human beings are capable of communicating off of the planet. Chimpanzees and dolphins and whales and many have their own languages, but they can't communicate off the planet. So, if those kind of odds apply elsewhere, even if there is life, communicating with it might be very difficult. Do you consider? Of course, we're just extrapolating.
 
 [00:14:40] Art Bell:  
-Sure. Do you consider it possible that intelligent life could or would form without forming what we know of as an industrial scientific civilization? In other words, at at some level, they could they could form and simply never find a need nor a want for that sort of thing and exist differently.
+Sure. Do you consider it possible that intelligent life could or would form without forming what we know of as an industrial scientific civilization? In other words, at some level, they could form and simply never find a need nor a want for that sort of thing and exist differently.
 
 [00:15:02] Richard Berendzen:  
 Oh, it certainly is imaginable. With the only case study we know, as I said, is human beings, and we know our own progress, and we know how we slowly, tortuously, started in Babylonia, and then with the Greeks, and went to our long period of silence and the dark ages or Middle Ages, and then eventually we rose again, and then finally came to the Industrial Revolution and so on. Now, whether or not that's the story elsewhere, who's to say? The First question is whether or not there are viable stars or planets around likely stars, and increasingly, astronomers are finding that the pieces of the puzzle are coming together. We know that there are multitudes of stars out in space, not dissimilar from our own sun. so without being overly chauvinistic about the Earth, if we want to be highly conservative and only look for life sites somewhat similar to our own, and assume that the life is forming on a planet, and who's to say maybe it could form in a cloud or elsewhere, but assuming that it forms on a planet, are there planets out there? A year ago, no one could have said definitively, but now we can, because at least a half a dozen have been found. And bear in mind the planets are only about one billionth as bright as their stars, so they're terribly hard to see. By the turn of the century, we're going to find dozens.
@@ -116,7 +116,7 @@ Yes, absolutely. The problem with optical light is that you cannot transmit it o
 Yes, Doctor, I've got a question with regard to possible radio reception. When we get back in just a moment.
 
 [00:21:13] Art Bell:  
-My guest, Dr. Richard Berendzen. He's a physicist, something of an astronomer. He's been connected with SETI, and and we're talking about that, and we'll get back to that in just a moment. Back now to Dr. Berendzen. Welcome back. Good. Doctor, I'm a ham radio operator, so I understand a little bit about the radio spectrum, and the lower frequencies, of course, tend to pretty much bounce off the ionosphere and return to Earth. That which we're on now, AM radio, does it very well at night. Short wave frequencies do it, and not until you get up, oh, I don't know, into at least VHF, can you be assured that it'll pass through the ionosphere and keep going out to space. Now, the center of my question here is, what are the most likely frequencies to listen to that would arrive, you know, make it across all this space and make it to Earth. Where would you listen?
+My guest, Dr. Richard Berendzen. He's a physicist, something of an astronomer. He's been connected with SETI, and we're talking about that, and we'll get back to that in just a moment. Back now to Dr. Berendzen. Welcome back. Good. Doctor, I'm a ham radio operator, so I understand a little bit about the radio spectrum, and the lower frequencies, of course, tend to pretty much bounce off the ionosphere and return to Earth. That which we're on now, AM radio, does it very well at night. Short wave frequencies do it, and not until you get up, oh, I don't know, into at least VHF, can you be assured that it'll pass through the ionosphere and keep going out to space. Now, the center of my question here is, what are the most likely frequencies to listen to that would arrive, you know, make it across all this space and make it to Earth. Where would you listen?
 
 [00:22:36] Richard Berendzen:  
 Well, where most of the listening has occurred is close to 21 centimeters, which is about 1420 megacycles.
@@ -143,19 +143,19 @@ In
 That area. Very interesting.
 
 [00:23:28] Richard Berendzen:  
-And tune up and down the dial because you don't know exactly where to look. And the largest, most ambitious undertaking of that sort is now being done at Harvard, and this was privately funded, not government funded. I was the first person to testify before Congress actually for government funding of of study some years ago, and it was in fact provided for a time, and then, of course, it's provided and then cut and back and forth depending on the year. At the present time, it was cut off, as you probably know.
+And tune up and down the dial because you don't know exactly where to look. And the largest, most ambitious undertaking of that sort is now being done at Harvard, and this was privately funded, not government funded. I was the first person to testify before Congress actually for government funding of study some years ago, and it was in fact provided for a time, and then, of course, it's provided and then cut and back and forth depending on the year. At the present time, it was cut off, as you probably know.
 
 [00:23:58] Art Bell:  
 Yes.
 
 [00:23:58] Richard Berendzen:  
-In nineteen ninety two, it was turned on in a major way in the 500th anniversary of the landing of, of Columbus in this hemisphere. But then, just a few months later, it was cut off again because of the budget squeeze here in Washington. Well, I'm a member of the board of the Planetary Society, and you know we're a very large space-oriented organization. And through private philanthropy, they provided the money so that a team up at Harvard is running what's called the billion-channel analyzer. So it is scanning up and down the radio dial, literally looking at a billion different frequency bands.
+In nineteen ninety two, it was turned on in a major way in the 500th anniversary of the landing of Columbus in this hemisphere. But then, just a few months later, it was cut off again because of the budget squeeze here in Washington. Well, I'm a member of the board of the Planetary Society, and you know we're a very large space-oriented organization. And through private philanthropy, they provided the money so that a team up at Harvard is running what's called the billion-channel analyzer. So it is scanning up and down the radio dial, literally looking at a billion different frequency bands.
 
 [00:24:34] Art Bell:  
 Years ago, you'd be the perfect person to answer this. Really, there was something called the Brookings Report, and I bet you're familiar with it. If not, in brief, it simply says if we were to con if we were contacted or visited by an intelligence greater than ours, and that information got out, that it would so destroy religious scientific paradigms as to cause anarchy, people giving up on faiths, all that sort of crazy thing. What do what do you think?
 
 [00:25:07] Richard Berendzen:  
-I don't I don't I don't buy that kind of thinking at all. First of all, it may or may not be true, and nobody knows, and and it's just terribly hard to know because we don't have any case study to to compare it with. And by being more advanced, the beings elsewhere might be one year more advanced or a billion years more advanced. We would not normally carry on a lively conversation with a flatworm, and yet the extraterrestrials could be that much more advanced than we are, or maybe we're more advanced than they are. If we assume that we're roughly in the same stage of advancement, or maybe they're only a hundred years more advanced, would that be utterly traumatizing to us? And would this be something that we should fear?
+I don't buy that kind of thinking at all. First of all, it may or may not be true, and nobody knows, and it's just terribly hard to know because we don't have any case study to compare it with. And by being more advanced, the beings elsewhere might be one year more advanced or a billion years more advanced. We would not normally carry on a lively conversation with a flatworm, and yet the extraterrestrials could be that much more advanced than we are, or maybe we're more advanced than they are. If we assume that we're roughly in the same stage of advancement, or maybe they're only a hundred years more advanced, would that be utterly traumatizing to us? And would this be something that we should fear?
 
 [00:25:48] Art Bell:  
 Just before you answer that, here on Earth, when we have contacted very old peoples, we have generally subverted what culture they have. I don't want to necessarily say we've enslaved them, though in past times we've done that. In other words, greater technological societies have a way of what's the word I'm searching for subverting lesser ones. What makes you think that wouldn't happen in this case?
@@ -209,13 +209,13 @@ Apparently, and they are the little guys that sort of burrow down, and they didn
 Did. So then, what about those who theorize, and there are many now doing it, that man has been here, not just this time, but previous times, and that Earth is very old indeed, and that man may have come and gone, or some version of man, any number of times. Possible?
 
 [00:31:24] Richard Berendzen:  
-Well, I suppose it's possible. A lot of things are possible. The question is, what is the strong evidence? And I have not seen evidence that's compelling in that. I don't presume to be a expert in anthropology or archaeology, but I certainly read about those subjects. I teach history of science, and the story that I think that we generally present is certainly a very beautiful one, and it seems to me to have good documentation that the universe began about 12 to 15 billion years ago. Our sun is probably a second, maybe a third generation star, so that some of the elements in the sun and in the earth and indeed in our own bodies were made in the interior of stars now long dead. We could not be alive except the fact that another star died, and today we are made of its material. The director of the Harvard Observatory once said, " We're brothers of the boulders and cousins of the clouds. Indeed, we are. As for the origin and evolution of civilization, we think we're getting closer and closer to that. It appears that given the atmosphere and the and the early conditions of planet Earth, when acted upon by radiation from the sun and volcanism and radioactive decay and electrical discharge in the atmosphere, we think probably you could have formed the prebiological molecules necessary in the oceans to have led to the life. Is that miraculous or is it not? Well, I think it's pretty extraordinary. If you want to call it a miracle, that's no quarrel with me. In any case, it would have come about, and as far as I know, have arisen only once.
+Well, I suppose it's possible. A lot of things are possible. The question is, what is the strong evidence? And I have not seen evidence that's compelling in that. I don't presume to be a expert in anthropology or archaeology, but I certainly read about those subjects. I teach history of science, and the story that I think that we generally present is certainly a very beautiful one, and it seems to me to have good documentation that the universe began about 12 to 15 billion years ago. Our sun is probably a second, maybe a third generation star, so that some of the elements in the sun and in the earth and indeed in our own bodies were made in the interior of stars now long dead. We could not be alive except the fact that another star died, and today we are made of its material. The director of the Harvard Observatory once said, " We're brothers of the boulders and cousins of the clouds. Indeed, we are. As for the origin and evolution of civilization, we think we're getting closer and closer to that. It appears that given the atmosphere and the early conditions of planet Earth, when acted upon by radiation from the sun and volcanism and radioactive decay and electrical discharge in the atmosphere, we think probably you could have formed the prebiological molecules necessary in the oceans to have led to the life. Is that miraculous or is it not? Well, I think it's pretty extraordinary. If you want to call it a miracle, that's no quarrel with me. In any case, it would have come about, and as far as I know, have arisen only once.
 
 [00:32:57] Art Bell:  
-Okay, you take the traditional position that there was what is known as the Big Bang. Yes. All right. I'm going to ask some silly questions about this, I guess. Number one, what was? I take it the Big Bang was a very, very dense ball of matter surrounded by virtually empty space. And and a physicist I had on last night, I asked him a question. He said it's a very troubling question for physicists. What was before the Big Bang? Just emptiness?
+Okay, you take the traditional position that there was what is known as the Big Bang. Yes. All right. I'm going to ask some silly questions about this, I guess. Number one, what was? I take it the Big Bang was a very, very dense ball of matter surrounded by virtually empty space. And a physicist I had on last night, I asked him a question. He said it's a very troubling question for physicists. What was before the Big Bang? Just emptiness?
 
 [00:33:34] Richard Berendzen:  
-No, nothing. I I think the modern the answer of the modern cosmologists is that there was no time before the Big Bang. You know, intuition tells you that time has existed forever, that it's infinite and it had no beginning. But stop and and consider that, challenge that assumption for a moment.
+No, nothing. I think the modern the answer of the modern cosmologists is that there was no time before the Big Bang. You know, intuition tells you that time has existed forever, that it's infinite and it had no beginning. But stop and consider that, challenge that assumption for a moment.
 
 [00:33:54] Art Bell:  
 Right.
@@ -308,7 +308,7 @@ Doctor Richard Berendzen. I presume by now you're getting the idea. There will b
 From the Great American Southwest, I bid you good morning. I'm Art Bell. My guest is a brilliant man, Dr. Richard Berendzen, and his credentials are ten miles long. I know some of you are just joining us at this hour, so good morning. You're in for a real treat. Dr. Berendzen has consulted with the SETI program. He has been a professor of physics with the American University. Consulted with NASA, an associate professor on leave from Boston University, and I could go on and on and on about every award, just about every professional accolade ever given to somebody in his field. Has worked with Dr. Carl Sagan. We're going to ask him about that as well in a moment, and I have pulled from him one more hour. I want to remind you that at 2:00 a.m. following this segment, we're going to be talking to another physicist, way far away, Stan Friedman, in New Brunswick, and he's got a real shocker for you about what he just found, what they just found in South America, in Brazil, he just got back. He'll be here at two, in about an hour. All right, now back to Dr. Berendzen. Thank you, Dr. Berendzen. I realize I probably put undue pressure on you to get another hour here, shamelessly, but you're fascinating. Here are a couple of kind of far-out questions by Facts. One is: It is interesting. Is it possible that Nostradamus and others in his category, in your view, could possibly see events ahead in time, things that lie ahead for us.
 
 [00:43:40] Richard Berendzen:  
-No, I I certainly don't think so. I know that there are people who do believe that, there are many books that have been written about it. But what you don't normally hear about are all the predictions that Nostradamus or anyone else made that didn't work.
+No, I certainly don't think so. I know that there are people who do believe that, there are many books that have been written about it. But what you don't normally hear about are all the predictions that Nostradamus or anyone else made that didn't work.
 
 [00:43:53] Art Bell:  
 Right.
@@ -320,7 +320,7 @@ What people like to do is to point out things which are rather vaguely stated, a
 And the quatrains indeed were sort of vague and seem to apply to many things. All right. One other question, kind of far out, from a physicist's point of view, what is a ghost?
 
 [00:44:38] Richard Berendzen:  
-I don't know. I would personally imagine it's something best answered by a psychiatrist, psychologist, someone else. I don't. I I don't know. I don't presume to know. I've never studied that. But from what little I do know about it, I've never seen any evidence that there is such a thing. And now, you know, the people who would probably be the most intrigued and love to know that there really are such things would be physicists.
+I don't know. I would personally imagine it's something best answered by a psychiatrist, psychologist, someone else. I don't. I don't know. I don't presume to know. I've never studied that. But from what little I do know about it, I've never seen any evidence that there is such a thing. And now, you know, the people who would probably be the most intrigued and love to know that there really are such things would be physicists.
 
 [00:45:03] Art Bell:  
 Absolutely.
@@ -386,10 +386,10 @@ But
 We would try.
 
 [00:51:19] Art Bell:  
-Uh huh. He has been, and I I will ask you about yourself, Mr. Sagan, Doctor Sagan has been at times seemingly rather unfriendly to the UFO crowd.
+Uh huh. He has been, and I will ask you about yourself, Mr. Sagan, Doctor Sagan has been at times seemingly rather unfriendly to the UFO crowd.
 
 [00:51:35] Richard Berendzen:  
-Oh, I think that's I think that's true. I mean, I don't know whether he's unfriendly, but he certainly is not accepting to of UFOs, and I think that's true of most astronomers, actually. and I don't, I don't personally believe in UFOs. I do believe that there are things sighted in the sky which people don't understand.
+Oh, I think that's I think that's true. I mean, I don't know whether he's unfriendly, but he certainly is not accepting to of UFOs, and I think that's true of most astronomers, actually. and I don't personally believe in UFOs. I do believe that there are things sighted in the sky which people don't understand.
 
 [00:51:54] Art Bell:  
 Unidentified.
@@ -398,7 +398,7 @@ Unidentified.
 Unidentified, indeed. But ninety, ninety-five percent of them end up being explained, and now there's a residual five or ten percent, which some people want to explain in terms of extraterrestrials coming to visit us. But my personal hunch is that fully a hundred percent are explicable in terms of natural, normal terrestrial phenomena of one sort or another.
 
 [00:52:20] Art Bell:  
-If we are being watched, and there is always that possibility that we are being observed by some some group, I think if I were up there observing and looking at the social structure down here presently, I I wouldn't land.
+If we are being watched, and there is always that possibility that we are being observed by some some group, I think if I were up there observing and looking at the social structure down here presently, I wouldn't land.
 
 [00:52:35] Richard Berendzen:  
 Maybe not. Is there intelligence on Earth?
@@ -419,13 +419,13 @@ It's a pleasure to speak to you. I had two quick questions. I'll take off the ai
 Right. It's already been covered, but we'll readdress it.
 
 [00:53:14] Caller 2:  
-Well, when you look at those types of distances, even traveling at the speed of light, is is it reasonable that you could have that, you can achieve that? And also concerning the planet Mars, there are some scientists that believe that there were great, great rivers on that planet, even a couple of large oceans on the on the planet Mars. I'd like to know if you believe that, and if that were true, what do you think happened to get rid of those rivers and all right oceans?
+Well, when you look at those types of distances, even traveling at the speed of light, is it reasonable that you could have that, you can achieve that? And also concerning the planet Mars, there are some scientists that believe that there were great, great rivers on that planet, even a couple of large oceans on the planet Mars. I'd like to know if you believe that, and if that were true, what do you think happened to get rid of those rivers and all right oceans?
 
 [00:53:48] Art Bell:  
 All right, very good.
 
 [00:53:49] Richard Berendzen:  
-All right. Well, first with respect to the the travel, we talked about that earlier. You might not have heard that discussion though. But our galaxy, in fact, is not a thousand light years across; it's a hundred thousand light years across. Some people suggest one hundred and twenty, so it's really big. And indeed, we cannot go faster than the speed of light, and even to approach it is quite a ponderous feat. So, travel among the stars will not be, so far as we know, the way that it's done in Star Trek, where they conveniently go to warp speed. What we would assume is first we will explore our own solar system, but eventually we will send robotic craft. In fact, four American-made craft have already left our solar system, as you know, and are traveling now out among the stars. Or they will be within a few years as they move further out. You can imagine situations where you actually have human beings aboard spacecraft moving at extraordinarily fast speeds, perhaps using cryogenics, freezing them, keeping them frozen in some sort of state to extend their life expectancy. Who knows? Or maybe you have whole generations of people who never live back here on Earth, but are born in the spacecraft. They go through their lives, they have their children, they die, their children continue. Or maybe you build outposts, and it's not a matter of something where you take a trip, like flying to Chicago and back. But this is something which is generational in occurring, because it is truly that epic making in scope, so that it involves literally thousands of years of outward expansion and travel. With respect to your second, Mars, second issue about Mars, yes, there's a great deal of evidence that Mars used to have flowing water. The images which came back from the Viking spacecraft, taken in 1976, which was the United States bicentennial, so we sent two spacecraft to land there, and also two orbiters, really provided, I think, very strong evidence that there used to be heavy flooding on Mars. And later this year, there will be three robots sent to Mars, three robotic missions, two American, one Russian, and one of these will involve the first rover ever to land on a planet. It's A cute little thing about the size of a microwave. It has six wheels and a very charming name. I think we had a contest nationwide to have somebody come up with a name, and a young woman who was eleven, I think, in Rhode Island, submitted the winning name, and she suggested naming it after the black slave woman in the Civil War in the South who changed her name and wandered around the South giving lectures about the evil of slavery, and she had changed her name to Sojourner Truth, and so this first robotic rover on another planet will be named Sojourner.
+All right. Well, first with respect to the travel, we talked about that earlier. You might not have heard that discussion though. But our galaxy, in fact, is not a thousand light years across; it's a hundred thousand light years across. Some people suggest one hundred and twenty, so it's really big. And indeed, we cannot go faster than the speed of light, and even to approach it is quite a ponderous feat. So, travel among the stars will not be, so far as we know, the way that it's done in Star Trek, where they conveniently go to warp speed. What we would assume is first we will explore our own solar system, but eventually we will send robotic craft. In fact, four American-made craft have already left our solar system, as you know, and are traveling now out among the stars. Or they will be within a few years as they move further out. You can imagine situations where you actually have human beings aboard spacecraft moving at extraordinarily fast speeds, perhaps using cryogenics, freezing them, keeping them frozen in some sort of state to extend their life expectancy. Who knows? Or maybe you have whole generations of people who never live back here on Earth, but are born in the spacecraft. They go through their lives, they have their children, they die, their children continue. Or maybe you build outposts, and it's not a matter of something where you take a trip, like flying to Chicago and back. But this is something which is generational in occurring, because it is truly that epic making in scope, so that it involves literally thousands of years of outward expansion and travel. With respect to your second, Mars, second issue about Mars, yes, there's a great deal of evidence that Mars used to have flowing water. The images which came back from the Viking spacecraft, taken in 1976, which was the United States bicentennial, so we sent two spacecraft to land there, and also two orbiters, really provided, I think, very strong evidence that there used to be heavy flooding on Mars. And later this year, there will be three robots sent to Mars, three robotic missions, two American, one Russian, and one of these will involve the first rover ever to land on a planet. It's A cute little thing about the size of a microwave. It has six wheels and a very charming name. I think we had a contest nationwide to have somebody come up with a name, and a young woman who was eleven, I think, in Rhode Island, submitted the winning name, and she suggested naming it after the black slave woman in the Civil War in the South who changed her name and wandered around the South giving lectures about the evil of slavery, and she had changed her name to Sojourner Truth, and so this first robotic rover on another planet will be named Sojourner.
 
 [00:56:45] Art Bell:  
 That's wonderful.
@@ -443,7 +443,7 @@ And I'm not just talking about the penguins and so on, but there's microbial lif
 Okay, this leads to a couple of other begs a couple of other questions. One is, obviously, if there was once water there, as we have it here, flowing, then you know the last thing we would want is to lose our water on this planet. In other words, whatever happened there, could it happen here?
 
 [00:58:03] Richard Berendzen:  
-Well, we we sure don't, and we now have the benefit of what is called comparative planetology. This is really a new field; it's only come into being the last twenty or thirty years. It's arisen because of the exploration of of the other planets, and perhaps the most interesting one to consider in that case is not Mars, but rather Venus.
+Well, we sure don't, and we now have the benefit of what is called comparative planetology. This is really a new field; it's only come into being the last twenty or thirty years. It's arisen because of the exploration of the other planets, and perhaps the most interesting one to consider in that case is not Mars, but rather Venus.
 
 [00:58:22] Art Bell:  
 Venus, yes.
@@ -467,7 +467,7 @@ Your oven only gets to 500 degrees. It is so hot that it would melt lead, and mo
 A true ear-popping experience.
 
 [00:59:25] Richard Berendzen:  
-It is. Now, how did it get to that? How did it get to that dreadful state? We think that what happened was that in the early days of Venus there was volcanism, and the volcanoes blew out carbon dioxide, they blew out nitrogen, they blew out water, and many other things, and that's what volcanoes typically do. The water, however, because Venus is close to the sun, broke apart, and the little hydrogen atoms, the lightest elements of all, were moving around so fast that they simply escaped from Venus. And once a planet has lost its water, you can't get it back; it's gone. So the hydrogen is gone. You're left with the oxygen, which can combine with the carbon into make into the carbonate rocks or to make carbon dioxide atmosphere, and that's how it got this thick smoggy carbon dioxide atmosphere, which then trapped the radiation under it-the famous greenhouse effect-which heated up the the surface even more, pumped out even more of the gasses, which led to even more carbon dioxide. It was a runaway greenhouse effect, and that is certainly not a direction we want our own planet to go.
+It is. Now, how did it get to that? How did it get to that dreadful state? We think that what happened was that in the early days of Venus there was volcanism, and the volcanoes blew out carbon dioxide, they blew out nitrogen, they blew out water, and many other things, and that's what volcanoes typically do. The water, however, because Venus is close to the sun, broke apart, and the little hydrogen atoms, the lightest elements of all, were moving around so fast that they simply escaped from Venus. And once a planet has lost its water, you can't get it back; it's gone. So the hydrogen is gone. You're left with the oxygen, which can combine with the carbon into make into the carbonate rocks or to make carbon dioxide atmosphere, and that's how it got this thick smoggy carbon dioxide atmosphere, which then trapped the radiation under it-the famous greenhouse effect-which heated up the surface even more, pumped out even more of the gasses, which led to even more carbon dioxide. It was a runaway greenhouse effect, and that is certainly not a direction we want our own planet to go.
 
 [01:00:32] Art Bell:  
 Is that the direction we're going in?
@@ -482,10 +482,10 @@ Oh no!
 But that amount of temperature increase would begin to melt the giant glaciers and ice flows up in Greenland, which in turn would raise the water table enough to where you would have flooding along the coastal regions of the United States. Yes. It would be very severe indeed. My conservative friends and colleagues claim that the industrialization is not that bad and that in fact volcanoes and other things pump out these materials all the time
 
 [01:01:30] Art Bell:  
-That we don't have the power and it's egotistical to imagine we do to affect the the environment. Which school of thought scientifically, forget the politics for a moment, do you accept?
+That we don't have the power and it's egotistical to imagine we do to affect the environment. Which school of thought scientifically, forget the politics for a moment, do you accept?
 
 [01:01:40] Richard Berendzen:  
-Oh, I accept the former. I really think that the evidence is is pretty compelling that since the beginning of the industrial revolution, we have been pumping out these greenhouse gasses, and I think the automobiles and the factories are today. I'm not an alarmist. I'm not suggesting that we stop industrialization for heaven's sake.
+Oh, I accept the former. I really think that the evidence is pretty compelling that since the beginning of the industrial revolution, we have been pumping out these greenhouse gasses, and I think the automobiles and the factories are today. I'm not an alarmist. I'm not suggesting that we stop industrialization for heaven's sake.
 
 [01:01:59] Art Bell:  
 I understand.
@@ -503,7 +503,7 @@ Top of the morning across the greater part of the world. My guest is Dr. Richard
 No, I haven't. But those kind of things have happened before, and they can happen again.
 
 [01:03:52] Art Bell:  
-So apparently, our climate, according to scientists, is is far more fragile than we previously thought it was. In other words, small change, big effect.
+So apparently, our climate, according to scientists, is far more fragile than we previously thought it was. In other words, small change, big effect.
 
 [01:04:04] Richard Berendzen:  
 Well, you know, this is one of the outcomes of chaos theory, and we are beginning to get more refined on being able to predict these kind of seemingly unpredictable phenomena. I don't think the listeners, though, in the Midwest, should panic about this. I really think an alarmist sound here would would be unwarranted. I think what it suggests is that meteorology and very careful study of this is warranted, and I hope the federal government will do that. What we have known in geological times in the past is that regions have changed dramatically. Where there have been no deserts, deserts have formed. We can find very compelling evidence that regions of the world today, where you would never think there would have ever been a desert, there used to be deserts.
@@ -536,7 +536,7 @@ Certainly not. And the Soviet Union, by the way, had gone there before we had. S
 Probably planted a little flag. They might have.
 
 [01:07:23] Richard Berendzen:  
-Who knows? And of course, they were the first to Venus, and we were the first to Mars. But we don't own any of those things with respect to terraforming, I suspect a a modified general form of that definitely will occur. I was asked by NASA headquarters a few years ago to come in and work on the space plans for the United States off into the twenty first century, and I can tell you we have in the files detailed plans of how to build space colonies on the on Mars, on asteroids, on on the Moon, and elsewhere, and how to use indigenous material. You know, the main cost is getting the material there, just the weight of lifting it and transporting it. And one of the things that you desperately need, of course, is water.
+Who knows? And of course, they were the first to Venus, and we were the first to Mars. But we don't own any of those things with respect to terraforming, I suspect a modified general form of that definitely will occur. I was asked by NASA headquarters a few years ago to come in and work on the space plans for the United States off into the twenty first century, and I can tell you we have in the files detailed plans of how to build space colonies on the on Mars, on asteroids, on the Moon, and elsewhere, and how to use indigenous material. You know, the main cost is getting the material there, just the weight of lifting it and transporting it. And one of the things that you desperately need, of course, is water.
 
 [01:08:07] Art Bell:  
 Yes,
@@ -548,7 +548,7 @@ We consume huge amounts of water, and water weighs sixty four pounds per cubic f
 Yes, it
 
 [01:08:15] Richard Berendzen:  
-Is. On the other hand, if we can extract hydrogen and we can extract oxygen out of the lunar regolith, out of the lunar soil, we could combine the two and make our own water out of the lunar material. So that I think we will do, and I think we will build encased in capsules which will produce our own atmosphere, so the astronauts can walk around without wearing spacesuits. That is a modified form of terraforming in terms of rebuilding the whole place to somehow look like Earth. I I don't know.
+Is. On the other hand, if we can extract hydrogen and we can extract oxygen out of the lunar regolith, out of the lunar soil, we could combine the two and make our own water out of the lunar material. So that I think we will do, and I think we will build encased in capsules which will produce our own atmosphere, so the astronauts can walk around without wearing spacesuits. That is a modified form of terraforming in terms of rebuilding the whole place to somehow look like Earth. I don't know.
 
 [01:08:45] Art Bell:  
 Wouldn't glass be? I say again, glass be a natural building material in such a place.
@@ -569,13 +569,13 @@ Hi, Jerry.
 Yeah, Doctor, you just hit just about on the question I was going to ask. Why don't we take when we know some of these asteroids and these comets are coming by in our close in our proximity? Why don't we hitch a ride on these asteroids or comets with a beeping device or some type of sensor device that can send back data to the United to the United States to the world to us here on their travels?
 
 [01:10:21] Richard Berendzen:  
-Actually, that's a that's a really a very good point, Jerry. And indeed, we intend to do that. And one of the things which is on the drawing board to do early in the next century is to send a craft. Think about this; it's really the stuff of romance to fly alongside a comet. A comet, as you know, is this iceberg which is in orbit around the sun. And as it approaches the sun, it begins to defrost and forms this long filamentary tail, which can stretch tens of millions of miles. Well, we flew through Halley's comet in 1986, or rather, the Europeans did. But this would give us a case, a chance, actually, to fly along with it throughout its entire course. We have just not yet studied very well these near Earth passing objects, and we really should because it's a terrific opportunity, and they could be life threatening as well as life giving. Some of the organic material in your body came from comets that fell on Earth, and the next time you get a drink of water, ask yourself where did the water come from, and you say, well, it came from the reservoir. Yeah, and where did it come from? Well, it came from the rain, and where did it come from? What came from volcanoes that blew it out of the center of the Earth? But where did it come from? Well, we think we think about. You know, like much of it, in fact, came from comets falling on Earth,
+Actually, that's a that's a really a very good point, Jerry. And indeed, we intend to do that. And one of the things which is on the drawing board to do early in the next century is to send a craft. Think about this; it's really the stuff of romance to fly alongside a comet. A comet, as you know, is this iceberg which is in orbit around the sun. And as it approaches the sun, it begins to defrost and forms this long filamentary tail, which can stretch tens of millions of miles. Well, we flew through Halley's comet in 1986, or rather, the Europeans did. But this would give us a case, a chance, actually, to fly along with it throughout its entire course. We have just not yet studied very well these near Earth passing objects, and we really should because it's a terrific opportunity, and they could be life threatening as well as life giving. Some of the organic material in your body came from comets that fell on Earth, and the next time you get a drink of water, ask yourself where did the water come from, and you say, well, it came from the reservoir. Yeah, and where did it come from? Well, it came from the rain, and where did it come from? What came from volcanoes that blew it out of the center of the Earth? But where did it come from? Well, we think about. You know, like much of it, in fact, came from comets falling on Earth,
 
 [01:11:36] Caller 3 (Jerry):  
-Like like the the comet that they just found. They didn't know where it came from, or comets that we know come by every two two thousand years or so. Why not hitch a ride on one of those? Because they go so far out into the solar system, and the data and stuff like that that it could retrieve while traveling and send back that data to Earth.
+Like like the comet that they just found. They didn't know where it came from, or comets that we know come by every two two thousand years or so. Why not hitch a ride on one of those? Because they go so far out into the solar system, and the data and stuff like that that it could retrieve while traveling and send back that data to Earth.
 
 [01:11:56] Richard Berendzen:  
-Well, that's an interesting idea. In other words, hitch a ride along on a a long period comet. I think one of our problems on that, though, Jerry, is is just the orbital mechanics of achieving it. You have such a very short lead time. You don't know when the those long period comets are going to come. You have absolutely zero warning. You don't know that it's going to come two years and three days from now. The shorter period guys are all tabulated in books, and we we really know their orbits really quite well. And and in order for us to send a probe so that it could go into the right kind of trajectory and latch onto it or travel with it, we'd really have to plan that many many months in advance. And for example, the comet that came by just a few months ago, we had a lead time of all of about a month or so.
+Well, that's an interesting idea. In other words, hitch a ride along on a long period comet. I think one of our problems on that, though, Jerry, is is just the orbital mechanics of achieving it. You have such a very short lead time. You don't know when the those long period comets are going to come. You have absolutely zero warning. You don't know that it's going to come two years and three days from now. The shorter period guys are all tabulated in books, and we really know their orbits really quite well. And in order for us to send a probe so that it could go into the right kind of trajectory and latch onto it or travel with it, we'd really have to plan that many many months in advance. And for example, the comet that came by just a few months ago, we had a lead time of all of about a month or so.
 
 [01:12:45] Art Bell:  
 By the way, surprise of the detection
@@ -587,7 +587,7 @@ Of
 X rays being emitted by a high altitude.
 
 [01:12:51] Richard Berendzen:  
-Absolutely, I mean nobody expected anything like that, and and moreover, you know this is a very bizarre comet. Its its chemistry is now suggesting to us that either it's of a class of comets that we know virtually nothing about, or even more interesting, it's maybe not a part of our solar system. Maybe this is a comet that got captured by our solar system and was not originally a part of our own.
+Absolutely, I mean nobody expected anything like that, and moreover, you know this is a very bizarre comet. Its its chemistry is now suggesting to us that either it's of a class of comets that we know virtually nothing about, or even more interesting, it's maybe not a part of our solar system. Maybe this is a comet that got captured by our solar system and was not originally a part of our own.
 
 [01:13:18] Art Bell:  
 What
@@ -644,7 +644,7 @@ Unbelievable, extraordinary, and talking about what happens if you were to hit o
 That would be very bad. How fast does a neutron star spin? And as it spins, it it generates, does it not, radio waves?
 
 [01:17:11] Richard Berendzen:  
-Yeah, and its rate of spin depends upon the object, its mass and so on, but they spin exceedingly fast. They they might be of the order of turning around its axis once a second, or maybe even a hundred times a second. So you have to imagine an object which is initially ten times perhaps the mass of the sun, now collapsing down to such a small, compact, rapidly rotating object that it can spin around a hundred times a second. Quite
+Yeah, and its rate of spin depends upon the object, its mass and so on, but they spin exceedingly fast. They might be of the order of turning around its axis once a second, or maybe even a hundred times a second. So you have to imagine an object which is initially ten times perhaps the mass of the sun, now collapsing down to such a small, compact, rapidly rotating object that it can spin around a hundred times a second. Quite
 
 [01:17:37] Art Bell:  
 Amazing. Aren't they kind of like radio beacons in space?
@@ -818,7 +818,7 @@ You mean they? You mean they didn't get Phil Class over there?
 No, no. The opposition was a writer, a very clever writer, who also seemed to be ignorant of the facts. I presented slides for twenty minutes. Anyway, what was important is the bottom line. Only members can vote. Anybody can go to the place, but the only members can vote on the topic at hand after the debate. And it was two oh seven to one forty. Sixty percent said, "Yea, verily, Earth is being visited by intelligent."
 
 [01:31:55] Art Bell:  
-Congratulations, you you won.
+Congratulations, you won.
 
 [01:31:58] Stanton Friedman:  
 Yeah, you know what surprised me? I did forty interviews during that two week period. Radio, television, newspapers, whatever. There was a publicist going crazy, arranging all these things all over England, and I found that ninety eight percent of the English knew nothing about the subject. Many of my audiences, none of them had read any of the five large-scale scientific studies that I discussed. So, even though there are some fine English ufologists, this was by and large a country which hasn't heard about the science side of things. So to get sixty percent under those circumstances of, I mean, a pretty good audience at Oxford University, was very pleasing to my partner and I. Why
@@ -1013,7 +1013,7 @@ Yes, it is, and it's been underway for a while. I spoke with Linda Moulton Howe 
 In
 
 [01:51:23] Art Bell:  
-The area. Has found nobody who has said there is application, or we ever know of anybody who has put or layered this bismuth magnesium in in this way. And so, how would you classify this in terms of of interest levels, say, compared to what they've found down or has been turned over to the museum in Roswell?
+The area. Has found nobody who has said there is application, or we ever know of anybody who has put or layered this bismuth magnesium in this way. And so, how would you classify this in terms of interest levels, say, compared to what they've found down or has been turned over to the museum in Roswell?
 
 [01:51:44] Stanton Friedman:  
 Well, this stuff is no no doubt. This as opposed to the aluminum pieces, which is another matter entirely. This stuff is undoubtedly curiouser and curiouser. It's weird. It's strange. It's different. That doesn't yet make it extraterrestrial, but certainly puts it at center stage to say what in the world is this? In other words, nobody running to the junkyard could come up with this, as far as I know.
@@ -1055,7 +1055,7 @@ Yes, the other interesting thing about, of course, is it's very charred on the o
 Yeah, I saw that discussion fascinating on that end of things.
 
 [01:56:02] Art Bell:  
-So yeah, so the the whole thing is is stranger and stranger, and the and the deeper we dig, I take it you talked to Linda earlier in the day. She's beginning to get in a sort of quiet way, pretty excited.
+So yeah, so the whole thing is stranger and stranger, and the deeper we dig, I take it you talked to Linda earlier in the day. She's beginning to get in a sort of quiet way, pretty excited.
 
 [01:56:16] Stanton Friedman:  
 Well, yeah, and one thing I should stress here, and a lot of people may not realize, Linda doesn't have a real budget for analysis.
@@ -1079,7 +1079,7 @@ Sure.
 Hey, the guy was doing the work for nothing.
 
 [01:57:48] Art Bell:  
-That's right, and and I don't know whether you know who the guy is. We don't say, of course.
+That's right, and I don't know whether you know who the guy is. We don't say, of course.
 
 [01:57:53] Stanton Friedman:  
 No.
@@ -1115,10 +1115,10 @@ Sure.
 But this work does not come cheap.
 
 [01:58:27] Art Bell:  
-So at the end of the investigation, and I'll tell you, Stan. I turned it over to Linda. It's not. I'll tell you, Stan. It's not such a blessing getting materials like this. At first, you think, Wow, this is really cool. This is great. You quickly realize, from several points of view, that it's not such a blessing as you might imagine it is, and the world begins to come toward you with all kinds of criticisms and boy, I'll see you know. So it's been a little rough going, but I'm committed to keep going, and I'm glad we did, or else we never would have come to the point we are we are at now, which is a fascinating point. And I suppose at the end of this, if the anomalies remain unanswered, then you go out and you look for funding, and you get the kind of work done that you just talked about.
+So at the end of the investigation, and I'll tell you, Stan. I turned it over to Linda. It's not. I'll tell you, Stan. It's not such a blessing getting materials like this. At first, you think, Wow, this is really cool. This is great. You quickly realize, from several points of view, that it's not such a blessing as you might imagine it is, and the world begins to come toward you with all kinds of criticisms and boy, I'll see you know. So it's been a little rough going, but I'm committed to keep going, and I'm glad we did, or else we never would have come to the point we are at now, which is a fascinating point. And I suppose at the end of this, if the anomalies remain unanswered, then you go out and you look for funding, and you get the kind of work done that you just talked about.
 
 [01:59:19] Stanton Friedman:  
-Well, there is something else, but I hope the guy who sent the stuff in is listening. You know, when I first read the first letter you got, my thought was science fiction, and it sounds science fiction. I hate to say that, but it's true. If we could work more on the other end, that is the provenance. If we could find out who his grandfather was and establish that that person was indeed at Roswell, I've got a copy of the base yearbook, and there's a lot of checking you can do on people. I've located lots of people and records on them and stuff. That would give us, even without going public with that, getting a certified notarized statement from somebody that they have checked the records and so forth that the party of the first part was indeed at Roswell and and that sort of thing that would give us a real leg up because not knowing who got it or how he got it there's a story there but we don't know who the person was I that would make life a great deal simpler and for example suppose he had picked up pieces of strange material at some other site entirely where they were testing the latest in rocket systems or lord knows what that would be very different from being involved with Roswell.
+Well, there is something else, but I hope the guy who sent the stuff in is listening. You know, when I first read the first letter you got, my thought was science fiction, and it sounds science fiction. I hate to say that, but it's true. If we could work more on the other end, that is the provenance. If we could find out who his grandfather was and establish that that person was indeed at Roswell, I've got a copy of the base yearbook, and there's a lot of checking you can do on people. I've located lots of people and records on them and stuff. That would give us, even without going public with that, getting a certified notarized statement from somebody that they have checked the records and so forth that the party of the first part was indeed at Roswell and that sort of thing that would give us a real leg up because not knowing who got it or how he got it there's a story there but we don't know who the person was I that would make life a great deal simpler and for example suppose he had picked up pieces of strange material at some other site entirely where they were testing the latest in rocket systems or lord knows what that would be very different from being involved with Roswell.
 
 [02:00:40] Art Bell:  
 All right.
@@ -1187,7 +1187,7 @@ I speaking in English and being translated, and then speaking in English. Boy, t
 Yes.
 
 [02:05:47] Stanton Friedman:  
-The the holding on to your attention while they translate, never sure whether the audience is hearing what you said or thought, or whether the interpreter has done a little interpretation there. But anyway, before I went down, The man in charge of the conference had notified me that there was quite a fuss about this Varginha case, about the capture of a couple of alien bodies with nets, alien beings, and them being sent off to the states. And frankly, I had a very highly raised eyebrow. Sure. Because it just it sounded weird. But he told me he promised me that at the conference there would be people that I could talk to who spoke English.
+The holding on to your attention while they translate, never sure whether the audience is hearing what you said or thought, or whether the interpreter has done a little interpretation there. But anyway, before I went down, The man in charge of the conference had notified me that there was quite a fuss about this Varginha case, about the capture of a couple of alien bodies with nets, alien beings, and them being sent off to the states. And frankly, I had a very highly raised eyebrow. Sure. Because it just it sounded weird. But he told me he promised me that at the conference there would be people that I could talk to who spoke English.
 
 [02:06:32] Art Bell:  
 Okay.
@@ -1369,7 +1369,7 @@ Big city, yeah.
 Yeah, and not far from Sao Paulo and so forth. And see, my picture was on the front page with a CD-ROM I'm holding up about UFOs. John Carpenter was pictured on the front page on a different day, and we asked people to translate, of course. It was not silly season hits Curitiba. It was taken very seriously, and so I'm optimistic that more information will come forward. A book is probably in there for somebody down there, because there are so many different strands of what was going on and where it was going on. And incidentally, Art, I'd like to make an offer. I've got a two-page report from a English language, actually by an American who lives down there, on the Vargina case. This just came out a couple weeks ago, and I'd be happy to send a copy if people will send me a self-addressed, stamped, numbered ten envelope. And you can imagine if I had to write all the envelopes and put all the postage on, it's an enormous chore. A copy of this two-page article about Varginha. I'll have a list of my books and papers and about the CD-ROM and all that stuff too. But
 
 [02:19:33] Art Bell:  
-But but what's known about the incident down there? You've got a two-page report. You're willing to give it to him?
+But what's known about the incident down there? You've got a two-page report. You're willing to give it to him?
 
 [02:19:38] Stanton Friedman:  
 Yeah, yeah, and just a self-addressed stamped envelope. Send it to Stan Friedman or UFO P.O. Box 958, Houlton, H-O-U-L-T-O-N, Maine, which is ME, folks, not MA. 04730-0958. And I know from past experience that there are a lot of people are going to send the envelope. That's why I say self-addressed stamped, please.
@@ -1378,7 +1378,7 @@ Yeah, yeah, and just a self-addressed stamped envelope. Send it to Stan Friedman
 Sure,
 
 [02:20:15] Stanton Friedman:  
-But it's the latest on Varginha that's available anyway. It's in English, and it may open a few eyes. And this is a a story that's ongoing.
+But it's the latest on Varginha that's available anyway. It's in English, and it may open a few eyes. And this is a story that's ongoing.
 
 [02:20:27] Art Bell:  
 All right, let me help you out here because I know Stan from experience. It's the middle of the night in a lot of the nation, and people are are racing for a pencil or a pen. So let me repeat it. Send it to Stan Friedman, and that's F R I E D M A N. Right. And I assume, Stan, that your post office is like mine, and if it just comes UFO, it gets to Stan Friedman.
@@ -1539,7 +1539,7 @@ Okay. It you asked me about that and I told you it was the color of tinfoil but 
 And
 
 [02:32:48] Caller 6 (Carol):  
-And I wanted to know, Art, the the pieces that you received in the mail.
+And I wanted to know, Art, the pieces that you received in the mail.
 
 [02:32:54] Art Bell:  
 Yes.
@@ -1629,7 +1629,7 @@ Hi, Art. Hi, Stanton.
 Hi.
 
 [02:37:16] Caller 9 (Clayton):  
-I just wanted to give you some information, Stanton, in in regards to the the Brazil thing in February, late February. I'm down in Laughlin, Nevada. This is Clayton, Art. I saw a diesel go up on 95 heading towards Las Vegas, a flatbed on the back of it. It said "Biological Containment Unit."
+I just wanted to give you some information, Stanton, in regards to the Brazil thing in February, late February. I'm down in Laughlin, Nevada. This is Clayton, Art. I saw a diesel go up on 95 heading towards Las Vegas, a flatbed on the back of it. It said "Biological Containment Unit."
 
 [02:37:35] Art Bell:  
 Great,

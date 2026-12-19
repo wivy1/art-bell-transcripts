@@ -277,8 +277,10 @@ You bet.
 [00:12:40] Art Bell:  
 All right. When I come back, I want to ask Doctor Long very briefly, since oncology is his stock-in-trade, about Terence McKenna. So we'll do that, and we'll talk a bit about Sarah. And we have a young lady coming up you're definitely going to hear from, believe me. I'm Art Bell from the High Desert, where you're liable to hear just about anything in the nighttime. This is Coast to Coast AM.
 
+[00:13:16] Art Bell:  
 If you were a career criminal and you had a life sentence, no possibility of parole, would you volunteer for an experiment like that? Go to the other side for a few minutes, see what it's like. Come back and tell us. Probably come back. Doctor Jeff Long is a radiation oncology physician. Doctor Tricia McGill is a licensed clinical psychologist with a PhD in hypnotherapy. In a moment, they'll be right back, and we'll ask about Terence McKenna. We may not get an answer, but we'll ask.
 
+[00:13:58] Art Bell:  
 Top of the evening or morning to you, wherever you are. Great to have you along. Let us go back now to our guests, Doctor Long and Doctor McGill. Are you two there?
 
 [00:14:09] Tricia McGill:  
@@ -987,7 +989,10 @@ Gotcha. All right, Karen, hold on, and doctors, hold on. Oh, now that's interest
 Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:51:00] Art Bell:  
-You're on a ride this morning, all right, to the other side. Young lady named Karen is with us-a schoolteacher, a mom, housewife, and somebody who went places that I sure haven't gone, and I imagine many of you as well. So, if your curiosity has been tweaked a little bit, then stay right where you are because we have only just begun. All right, once again, my guests, Doctor Jeff Long, Doctor Tricia McGill, and Karen from Arizona is with us. And Doctor McGill, you were going to add something. We were talking during the break, and-
+You're on a ride this morning, all right, to the other side. Young lady named Karen is with us-a schoolteacher, a mom, housewife, and somebody who went places that I sure haven't gone, and I imagine many of you as well. So, if your curiosity has been tweaked a little bit, then stay right where you are because we have only just begun.
+
+[00:51:28] Art Bell:  
+All right, once again, my guests, Doctor Jeff Long, Doctor Tricia McGill, and Karen from Arizona is with us. And Doctor McGill, you were going to add something. We were talking during the break, and-
 
 [00:51:44] Tricia McGill:  
 Well, I just wondered how many of your listeners realize that as they are listening to this woman's tale, that she was already told by the beings in heaven, if you will, that she was dead. So basically, you're listening to a dead woman.
@@ -1335,7 +1340,13 @@ Hold it right there.
 Thank you.
 
 [01:09:34] Art Bell:  
-And rest during the top of the hour. Same for you, doctors. Stand by, and we'll be right back. Oh man, what a story! Our guest is Karen at the moment, along with Dr. Jeff Long and Dr. Tricia McGill. I'm Art Bell. This is Coast to Coast AM. The thing, this is the kind of thing we're doing right now is the kind of thing that you do after dark, and you do it for a lot of important reasons because people during the day can't absorb this kind of information. They're too busy. But at night time, somehow you can. All right, back now to Dr. Long, Dr. McGill, and Karen in Arizona. Welcome back, everybody.
+And rest during the top of the hour. Same for you, doctors. Stand by, and we'll be right back. Oh man, what a story! Our guest is Karen at the moment, along with Dr. Jeff Long and Dr. Tricia McGill. I'm Art Bell. This is Coast to Coast AM.
+
+[01:09:52] Art Bell:  
+The thing, this is the kind of thing we're doing right now is the kind of thing that you do after dark, and you do it for a lot of important reasons because people during the day can't absorb this kind of information. They're too busy. But at night time, somehow you can.
+
+[01:10:10] Art Bell:  
+All right, back now to Dr. Long, Dr. McGill, and Karen in Arizona. Welcome back, everybody.
 
 [01:10:17] Jeffrey Long:  
 Greetings.

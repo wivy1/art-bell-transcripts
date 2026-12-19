@@ -800,7 +800,7 @@ Yes.
 You've heard of this person?
 
 [01:35:00] Graham Hancock:  
-Well, I know that Constantine and the the jackbooted involvement of the Roman Empire in Christianity was the worst thing that ever happened to this otherwise beautiful religion.
+Well, I know that Constantine and the jackbooted involvement of the Roman Empire in Christianity was the worst thing that ever happened to this otherwise beautiful religion.
 
 [01:35:13] Caller 8:  
 And there was this one man that people remembered, but not Christ. They didn't remember Christ, but they really did remember him. He really is in history, Apollinist. I don't know what to say. This,
@@ -1015,7 +1015,7 @@ Oh, wonderful! They're going to go to Egypt with John.
 Yes.
 
 [01:57:40] Graham Hancock:  
-Well, they'll have a marvellous journey because John has the deepest and and most profound and beautiful knowledge of the mysteries of ancient Egypt.
+Well, they'll have a marvellous journey because John has the deepest and most profound and beautiful knowledge of the mysteries of ancient Egypt.
 
 [01:57:52] Caller 13:  
 Yes, and I've seen his video on his theories of that area as well. But my question to you was, I'm looking for information that my son, who is now ten, who will then be twelve, that he can look at and gather knowledge about that is a truer sense of the history of Egypt. Because after listening to you and listening to my grandmother, your textbook is not necessarily what the history of Egypt is about.
@@ -1033,7 +1033,7 @@ Well, I find I give many talks, public talks at bookshops and in and at conferen
 The Orion Mystery-that was the other one. I couldn't remember the name.
 
 [01:59:51] Graham Hancock:  
-That's Robert Bauval's previous book, and then he and I and my previous book was *Fingerprints of the Gods*, and both of these books deal extensively with Egypt. And then we got together to write *The Message of the Sphinx*. Now I feel it's my responsibility as an author to write books that are readable, Above all else, a book has to be read, and I try to tell a story, which is a readable story, and and which will not bore the reader. But at the same time, to convey truthful and solid information, and that's why I always include footnotes in my book. But you know, don't be put off by that. The information is all there, and I think it is accessible to young people.
+That's Robert Bauval's previous book, and then he and I and my previous book was *Fingerprints of the Gods*, and both of these books deal extensively with Egypt. And then we got together to write *The Message of the Sphinx*. Now I feel it's my responsibility as an author to write books that are readable, Above all else, a book has to be read, and I try to tell a story, which is a readable story, and which will not bore the reader. But at the same time, to convey truthful and solid information, and that's why I always include footnotes in my book. But you know, don't be put off by that. The information is all there, and I think it is accessible to young people.
 
 [02:00:35] Caller 13:  
 Well, that's great. We also homeschool, so it's going to be a great adventure to have a year and a half to work on the information together.

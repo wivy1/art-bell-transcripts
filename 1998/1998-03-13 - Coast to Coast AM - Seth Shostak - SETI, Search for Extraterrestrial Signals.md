@@ -227,7 +227,7 @@ Well, we certainly hope to be able to continue, and that depends. To be quite ho
 Some people would say if there is a signal that has been coming our way for a long time, that by now we should have heard it. How much of the sky has actually been surveyed thus far? Can you tell me that?
 
 [00:18:28] Seth Shostak:  
-Well, only in very general terms, because when you say survey, you know, the question is, well, how carefully have you surveyed it? And even if you have looked in the direction of a particular star, and you know, spent a day looking at it, right? Well, that star got its day, but you know, it could be that ET the transmitters off that day, or the planet was rotated so the wrong side was facing you, or something like that. So
+Well, only in very general terms, because when you say survey, you know, the question is, well, how carefully have you surveyed it? And even if you have looked in the direction of a particular star, and you know, spent a day looking at it, right? Well, that star got its day, but you know, it could be that ET had the transmitters off that day, or the planet was rotated so the wrong side was facing you, or something like that. So
 
 [00:18:52] Art Bell:  
 Yeah, that the sun was creating the noise that you were hearing, and anything that might be coming from a planet would be completely blocked.
@@ -644,7 +644,7 @@ Now, there are rumors all the time about SETI, and you will occasionally hear, "
 Well, we've had signals that have looked interesting for a while, that's for sure. And in fact, I think the most dramatic of those was less than a year ago. Now was last June, late in June, and we were observing using the telescope in Green Bank, in West Virginia, and a signal came in that was looking good to the system. In other words, it was passing all these sort of automated tests that are designed to throw out the interference that we get so often. Unfortunately, our second antenna down in Georgia was not working that day. There were some mechanical problems, and that would have saved us a little bit of, well, heightened blood pressure anyhow. But it was interesting to see what happened because it took 24 hours to find out that this was in fact the SOHO satellite. Now, SOHO satellite is a European research satellite designed to study the sun, and it's a million miles from where you're sitting in the direction of the sun.
 
 [00:49:24] Art Bell:  
-So, in other words, you knew that it was not a geosynchronous
+So, in other words, you knew that it was not a geosynchronous satellite.
 
 [00:49:30] Seth Shostak:  
 Yeah, right.
@@ -659,7 +659,7 @@ Right, and you know we did a simple test that we kind of talked about in the las
 How frequently does that occur?
 
 [00:49:52] Seth Shostak:  
-Well, every couple of days, you get a source that you know passes a lot of the tests, and in fact, it kind of sets the threshold, the sensitivity for the experiment, because if it was too much more often than that, you'd probably go batty. So you know you kind of crank up the sensitivity till it beeps at you that often, but it happens every couple of days, and then what the telescope does is it moves off the source. In other words, you're pointing at some star system, right? Some nearby star, fifty light years away. Right.
+Well, every couple of days, you get a source that you know passes a lot of the tests, and in fact, it kind of sets the threshold, the sensitivity for the experiment, because if it was too much more often than that, you'd probably go batty. So you know you kind of crank up the sensitivity till it beeps at you that often, but it happens every couple of days, and then what the telescope does is it moves off the source. In other words, you're pointing at some star system, right? Some nearby star, fifty light years away or something. Right.
 
 [00:50:21] Art Bell:  
 Right.
@@ -671,10 +671,10 @@ And you're getting this signal. So you say, well, now if that's ET, then I can p
 Exactly what Jodie Foster did.
 
 [00:50:33] Seth Shostak:  
-Right. Right. Well, and that's not coincidence, of course, because you know Warner Brothers spent a lot of time talking to us. Ah. Then you would move the antenna back onto the star system you're scrutinizing, trying
+Right. Right. Well, and that's not coincidence, of course, because you know Warner Brothers spent a lot of time talking to us. Ah. Then you would move the antenna back onto the star system you're scrutinizing.
 
 [00:50:45] Art Bell:  
-To reacquire the signal,
+You're trying to reacquire the signal.
 
 [00:50:47] Seth Shostak:  
 And try and reacquire it. And in this case, in late June, the signal came back, and then we moved the antenna off again, and the signal went away. We moved it back, it came back, and we did that half a dozen times.
@@ -905,7 +905,7 @@ Yeah, taking a lot of the money that should be used for other projects, and the 
 Yes,
 
 [01:08:56] Seth Shostak:  
-People are interested in that, and the NASA administrator, Dan he realizes that he makes speeches about building telescopes that can be fired off, you know, beyond the orbit of Jupiter that could find Earth-like planets around other stars.
+People are interested in that, and the NASA administrator, Dan Goldin, he realizes that. He makes speeches about building telescopes that can be fired off, you know, beyond the orbit of Jupiter that could find Earth-like planets around other stars.
 
 [01:09:11] Art Bell:  
 Right.
