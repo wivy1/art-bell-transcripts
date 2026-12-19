@@ -2113,7 +2113,7 @@ I'm not sure they could give everybody a private viewing.
 Well, they do it in front of everybody. You know, everyone knows who had an actual physical thing.
 
 [02:19:09] Art Bell:  
-So I mean, are you working up to? You came to the conclusion that was all hooey.
+So I mean, are you working up to—you came to the conclusion that it was all hooey?
 
 [02:19:14] Caller 21:  
 I'm still trying to talk myself into that. There's something I missed, but you know, and I believe that it can happen, that people can do this, but I don't think he's doing it.

@@ -694,10 +694,10 @@ He's never met with another reporter in his life, including any Israeli reporter
 It's real.
 
 [01:16:20] Michael Drosnin:  
-Coming true.
+It keeps coming true.
 
 [01:16:21] Art Bell:  
-Keeps coming true.
+It keeps coming true.
 
 [01:16:22] Michael Drosnin:  
 You may not want to believe in it, but when it keeps coming true -

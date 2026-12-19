@@ -2274,7 +2274,7 @@ Not this time.
 I see.
 
 [02:25:37] Caller 14 (Georgia):  
-Thank goodness. But and I am on a path of redeeming myself.
+Thank goodness. But and I am on a path of redeeming myself in this lifetime.
 
 [02:25:42] Art Bell:  
 Wait a minute. Just a moment now. You said that you believe you have lived many times, up to a half dozen times.
@@ -2676,7 +2676,7 @@ Your friend. I said your friend was coming to let you know it was all right.
 Yeah, I guess. I mean, he didn't go into specifics, and I couldn't get anything out of him. And to tell you the truth, I was kind of like froze up. I couldn't really really talk to him. But what's even stranger is after the point, once you know, I realized that he had passed away and stuff. You know, and you know, I have a higher believing. I think you know about death. I don't really think we really die. We just kind of move on to the light or whatever you want to say how you want to say it. But I'm moving into a new apartment, right? And I'm carrying these boxes. Well, when we came out to Arizona, we bought a car together.
 
 [02:41:49] Art Bell:  
-Okay, very quickly now, sir.
+Okay, very quickly now, sir. We're almost there.
 
 [02:41:51] Caller 16:  
 Yeah, okay, okay. Well, I paid about $300 on the car, and he'd pay the rest. You know, and he ended up going back to Hawaii, like I said, and I, you know, I never paid him what I owed him, and I'm carrying these boxes, and I'm kind of looking up at the ceiling, you know, and I'm like, well, at least I don't have to pay the 300 bucks I owe he told me, because we were close friends, you know. And right then, at that time, man, the bottom of the box falls out, and these pictures fly out, and on the top three, four pictures, they're all him.
@@ -2865,7 +2865,7 @@ The first time that they came out, I was under the age of twelve.
 Under the age of twelve-that's a little early. Maybe even not legally old enough to.
 
 [02:52:15] Caller 19:  
-Not man's law, sir. God's law. At the age of twelve, the agreements that you make between God and or the devil.
+Not man's law, sir. God's law. At the age of twelve, the agreements that you make between God and or the devil gives you a trend.
 
 [02:52:23] Art Bell:  
 Oh, is that really the age of consent? As far as God and the devil are concerned, twelve years old, and boom-you can make a deal.

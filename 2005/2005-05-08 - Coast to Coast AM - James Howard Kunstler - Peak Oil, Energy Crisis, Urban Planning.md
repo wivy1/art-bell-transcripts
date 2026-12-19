@@ -822,10 +822,10 @@ In a way, this was necessary, right?
 Well, you know, it was necessary if we wanted that part of the world to remain stable.
 
 [01:16:47] Art Bell:  
-Well, we do.
+Well, we did.
 
 [01:16:49] James Howard Kunstler:  
-Spinning out of control, and you know, it was a desperate attempt also to keep the United States, life in the United States, stable, because you know we have this enormous kind of economic system cranked up that depends utterly on reliable oil production from that part of the world.
+It was kind of spinning out of control, and you know, it was a desperate attempt also to keep the United States, life in the United States, stable, because you know we have this enormous kind of economic system cranked up that depends utterly on reliable oil production from that part of the world.
 
 [01:17:16] Art Bell:  
 And for how much longer do you think that's going to remain reliable? Either way you look at it, from a political point of view, or even just how much oil is really left, and at what price? More importantly,
