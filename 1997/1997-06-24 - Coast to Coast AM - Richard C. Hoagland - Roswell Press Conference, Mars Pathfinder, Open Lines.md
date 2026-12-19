@@ -694,85 +694,91 @@ I've got kind of a big piece of information for you. If you're in the New York C
 [01:10:39] Art Bell:  
 Here's yet another one from Ron. Ron says I only had a chance to catch a small part of the press conference, but what I did catch blew me away. In particular, I heard a high-ranking Air Force officer, that would be our Colonel, trying to explain how people became confused about the facts. What he did, however, is instead reveal the truth. He did this through a complete accident. I heard him trying to explain their conclusions, but in doing so, he said, and I quote, " If you take that and spin it, he's right. He did say that. If you take all that, you know the balloon trains and the dummies they talked about. You take that and you spin it. Why it explains everything. No doubt a Freudian slip that revealed his true mission and objectives. Personally, I do not believe for certain it was a UFO crash with dead or alive aliens. But after witnessing the circus-like atmosphere of the Air Force news conference effort, I'm left with no choice but to believe there is a wholesale cover-up in progress. What I don't understand is why. Why bother? Why now? Why risk it? Does the Air Force really believe they have any real measure of credibility with the American people? If they did have any, as of yesterday, what they did today created some serious damage to their credibility. All the best, Ron, and he gives his last name as well. And then this art, please tell the story of the guy on the plane with a gun. Congratulations on the award, 73s must be a ham. Aloha, must be in Hawaii. Well, I really didn't get to tell that story, did I? We went to the big conference in Los Angeles. The conference of NARTSH, National Association of Radio Talk Show Hosts and Talkers Magazine, and we had to go to L.A., so we flew. It's a one-hour flight. You know, you get up, they give you a quick beverage, and by the time you're about halfway through it, you're descending. Very fast flight from McCarran down to LAX. Anyway, on the way home, about eight o'clock or so at night, little before eight, we went to gate number one, which is generally the gate to fly back to Las Vegas from L.A. And here comes a couple of cops, and they go running in, you know, past the gate into where the airplane is that we're about to get on. Pretty soon, here come three more cops. I mean, just at a flat run, By the time it was over, there were eleven cops on that airplane. Well, time passes. We all wonder what's going on. Here comes this guy, bound in handcuffs, being carried, escorted off the airplane. And a stewardess told us that it was a guy with a gun. Now, my understanding is that the guy with the gun actually-have you ever seen those cigarette lighters? They look exactly like guns, except when you pull the trigger, they light a cigarette, right? Well, he must have had one of those in a suitcase or something, and they scanned it, and they found it, but they didn't stop him there. Somehow he got on the aircraft. So everybody freaked out, including me, because I thought, " Great, we were about to get on an airplane that was probably about to be hijacked." So we got off the ground a little late, needless to say, and it was kind of an interesting experience. And that is the story. West of the Rockies, you're on the air.
 
-[01:14:51] Caller 9 (Chris and John):  
+[01:14:51] Caller 9:  
 Hi.
 
 [01:14:51] Art Bell:  
 Hello there. Hello. Going once, going twice. Are you there?
 
-[01:14:59] Caller 9 (Chris and John):  
+[01:14:59] Caller 9 (Chris):  
 Yes. My dad is right. My dad's right here. He wanted to hold the line, and he got to.
 
 [01:15:08] Art Bell:  
 I see.
 
-[01:15:09] Caller 9 (Chris and John):  
+[01:15:09] Caller 9 (John):  
 This is John in Petaluma.
 
 [01:15:10] Art Bell:  
 How are you doing?
 
-[01:15:11] Caller 9 (Chris and John):  
+[01:15:11] Caller 9:  
 It's Chris, by the way.
 
 [01:15:12] Art Bell:  
 I see. Chris seemed very surprised to be suddenly on the air.
 
-[01:15:17] Caller 9 (Chris and John):  
+[01:15:17] Caller 9 (John):  
 He was. He was. We were listening to the story about the airport.
 
 [01:15:20] Art Bell:  
 Yes.
 
-[01:15:21] Caller 9 (Chris and John):  
-First of all, congratulations on that award. Yeah, thank you. I listen to you a lot. I'm a security guard, so I'm up at night. So when I'm walking around, I got the Walkman on, listening to you all night.
+[01:15:21] Caller 9 (John):  
+First of all, congratulations on that award.
+
+[01:15:25] Art Bell:  
+Yeah, thank you.
+
+[01:15:26] Caller 9 (John):  
+I listen to you a lot. I'm a security guard, so I'm up at night. So when I'm walking around, I got the Walkman on, listening to you all night.
 
 [01:15:32] Art Bell:  
 Helps pass the time. But you know what? I always wondered if you're a security guard and you've got a Walkman on, you're listening to my top show, and some guy's sneaking up on you, you're dead meat.
 
-[01:15:44] Caller 9 (Chris and John):  
+[01:15:44] Caller 9 (John):  
 Oh well, it'd be worth it. I sent you some email. I'm not sure if you got it because I tried like four times on the weekend that you were gone, and it kept saying that your mailbox was full.
 
 [01:16:00] Art Bell:  
 Yeah, I know.
 
-[01:16:02] Caller 9 (Chris and John):  
+[01:16:02] Caller 9 (John):  
 But it was a friend of mine up at the up here at the Sonoma County Airport's a air museum, non profit air museum, and one of the members had the honor of being at the Pearl Harbor anniversary.
 
 [01:16:19] Art Bell:  
 Oh yes.
 
-[01:16:20] Caller 9 (Chris and John):  
+[01:16:20] Caller 9 (John):  
 And he got to take his seaplane on the Carl Vinson aircraft carrier over to Pearl, and then they took off from the carrier, him along with some other military planes, and landed there, and then they brought him back. And on the way over there, you advertise the Magellan.
 
 [01:16:37] Art Bell:  
 That's right,
 
-[01:16:38] Caller 9 (Chris and John):  
+[01:16:38] Caller 9 (John):  
 And that's why I wanted to tell you this because the skipper was showing them all over the ship. First thing he showed them was the computer that shows where they are, you know, and it pinpoints it, everything else, and then next one down and back up, and then the next one down. He says, "If those two, if we really want to know what's going on, we go to this screen." He turns it on, and CNN. And then the navigator was, you know, explaining, you know, that three of them go out, weather permitting, and get star fixes each night, like they used to with the sextant and everything.
 
 [01:17:13] Art Bell:  
 Yeah,
 
-[01:17:14] Caller 9 (Chris and John):  
+[01:17:14] Caller 9 (John):  
 And they're explaining everything about how they navigate. He says, "But actually, how we really know where we are?" And he opens the drawer, and in the drawers of Magellan.
 
 [01:17:25] Art Bell:  
 Well, of course that's correct. I mean, there really is nothing that is going to be at sea or in the air or wherever you happen to be. The Magellan is going to tell you exactly where you are.
 
-[01:17:33] Caller 9 (Chris and John):  
+[01:17:33] Caller 9 (John):  
 Right, and I, you know, I just thought it was so neat. Here we are, top of the line aircraft carrier of the United States, and we get a Magellan in the drawers, and they know where they are.
 
 [01:17:43] Art Bell:  
 Yeah, well, that's good backup. You use all your training, and you use everything they've taught you to determine position. But just to be sure, you pull out the Magellan; it tells you the truth.
 
-[01:17:53] Caller 9 (Chris and John):  
+[01:17:53] Caller 9:  
 Mm-hmm.
 
 [01:17:54] Art Bell:  
 It's like taking a calculator to school, you know.
 
-[01:17:56] Caller 9 (Chris and John):  
+[01:17:56] Caller 9 (John):  
 That's right. Have a good night, sir.
 
 [01:17:58] Art Bell:  

@@ -1037,13 +1037,13 @@ I've not been listening to the program, so I don't know what you're discussing t
 Well, in that case, you shouldn't be calling. I appreciate your call, sir. Thank you. East of the Rockies, you're on the air with Teresa Martino.
 
 [01:13:20] Caller 7:  
-Hi, Art.
+Hi, Art. Hi, Teresa.
 
 [01:13:20] Teresa Martino:  
-Hi,
+Hi.
 
 [01:13:20] Caller 7:  
-Teresa. Hi. I live out in the country, and I'm a big dog lover. No offense, Art. I don't own a dog, and really, I guess don't need one because I have daily visitation from all the neighbor dogs.
+I live out in the country, and I'm a big dog lover. No offense, Art. I don't own a dog, and really, I guess don't need one because I have daily visitation from all the neighbor dogs.
 
 [01:13:34] Teresa Martino:  
 Oh,
