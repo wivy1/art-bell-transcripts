@@ -593,7 +593,7 @@ Alper would agree with a lot of what you just said.
 Oh, I know. And a neuroscientist who would disagree with his explanation of it would also agree with him. There's a lot of agreement here. It really it comes down again to that sort of radio analogy: is it the thing that produces the sound waves, or does it receive them from somewhere else? So ultimately, it comes down to this issue of: are you a materialist, or are you not?
 
 [01:53:06] Art Bell:  
-Okay. What about? Let's go back for a second to intelligent design. What about the argument that as we look around us every day, Mike, everything is just as it has to be. Now you can attribute that to a maker, or you can attribute that to the fact that we're here and we wouldn't be unless it was as it must be. We need, you know, we came up in a world where we need this kind of oxygen mix, the right gases, the right you know. There's water. There's everything that we need. Well, you can attribute that to a designer, if you wish, or you can attribute it to the fact that it couldn't be any other way. And have us.
+Okay. What about? Let's go back for a second to intelligent design. What about the argument that as we look around us every day, Mike, everything is just as it has to be. Now you can attribute that to a maker, or you can attribute that to the fact that we're here and we wouldn't be unless it was as it must be. We need, you know, we came up in a world where we need this kind of oxygen mix, the right gases, the right you know. There's water. There's everything that we need. Well, you can attribute that to a designer, if you wish, or you can attribute it to the fact that it couldn't be any other way and have us be here.
 
 [01:53:56] Michael Heiser:  
 Right. Well, that's true. And someone who, I mean, you've interviewed Hugh Ross before, and this is exactly where Hugh Ross is at the so-called anthropic principle,
@@ -674,7 +674,7 @@ Okay, because in terms of other civilizations or God or Adam and Eve, I mean, I 
 Well, on one level, I don't care because I think the point of the Bible is not to teach us science. Now, I think creation is something that we should study. Something that God would expect us to study. Science is just as much of a worthy endeavor as you know pastoring a church or something like that. It's about a set of ideas, and I think the ideas, not just with the Bible, but you know other ancient texts, are coherent. We didn't put creation here; the creation we experience and see. We're not responsible for it, so somebody else must be. Okay, That takes you to this idea of a creator, and I think that's a reasonable assumption. It didn't make itself.
 
 [02:05:20] Art Bell:  
-But Mike, Mike, Mike, Mike, Mike, Mike. I think that a lot of ideas that talk about previous civilizations and or creatures from elsewhere they're coherent. I think a lot of these ideas are coherent, and it does seem to me, Mike, that when it comes to those sorts of things, you demand a very great level of proof. But when it comes, you know where I'm going, right?
+But Mike, Mike, Mike, Mike, Mike, Mike, Mike. I think that a lot of ideas that talk about previous civilizations and or creatures from elsewhere they're coherent. I think a lot of these ideas are coherent, and it does seem to me, Mike, that when it comes to those sorts of things, you demand a very great level of proof. But when it comes, you know where I'm going, right?
 
 [02:05:52] Michael Heiser:  
 Yeah. Yeah. Oh, yeah.
@@ -1379,10 +1379,10 @@ Right.
 No, no biological proof for you.
 
 [03:13:35] Michael Heiser:  
-No, I know that that's actually gnosticism, which doesn't mean it's a bad word. And if you hold that position, Art, here's something for you to wrestle with because I remember you talking about that and you finding some real, you know, there's an emotional impact, you know, that that you know had with you that you really liked that argument, but if you hold that, you have to be a materialist. In other words, you don't really have a consciousness outside of the material world because if God is everything and everything is God, there is nothing outside the material creation. And I don't know if you want to go there intellectually. I mean, obviously you can, but I've heard a lot of content on your show that would suggest to me that you do think consciousness is different than the material world. Now, maybe
+No, I know that that's actually gnosticism, which doesn't mean it's a bad word. And if you hold that position, Art, here's something for you to wrestle with because I remember you talking about that and you finding some real, you know, there's an emotional impact, you know, that that you know had with you that you really liked that argument, but if you hold that, you have to be a materialist. In other words, you don't really have a consciousness outside of the material world because if God is everything and everything is God, there is nothing outside the material creation. And I don't know if you want to go there intellectually. I mean, obviously you can, but I've heard a lot of content on your show that would suggest to me that you do think consciousness is different than the material world.
 
-[03:14:26] Art Bell:  
-It may be. I'm open. I'm open to proof, Mike.
+[03:14:24] Art Bell:  
+Now, maybe it may be. I'm open. I'm open to proof, Mike.
 
 [03:14:29] Michael Heiser:  
 Right.
