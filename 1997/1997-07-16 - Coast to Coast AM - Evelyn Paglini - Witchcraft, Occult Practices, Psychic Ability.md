@@ -1819,10 +1819,10 @@ I understand the EP, Evelyn Paglini. What is the Q?
 Question.
 
 [02:52:46] Art Bell:  
-Very good. West of the Rockies, you're on the air with Doctor Evelyn Paglini.
+Very good. West of the Rockies, you're on the air with Doctor Evelyn Paglini. Hello.
 
 [02:52:52] Caller 17 (Debbie):  
-Hello. Hi, this is Debbie from Orange County.
+Hi, this is Debbie from Orange County.
 
 [02:52:55] Art Bell:  
 Hello, Debbie.
@@ -1966,10 +1966,10 @@ All right. Well, that'll give them something to think about for a while. The dis
 Yes, I'm here.
 
 [03:03:44] Art Bell:  
-Okay, so are a lot of people who would like to talk to you. First time caller line. You're on the air with Dr. Paglini.
+Okay, so are a lot of people who would like to talk to you. First time caller line. You're on the air with Dr. Paglini. Hello.
 
 [03:03:52] Caller 20 (Jean):  
-Hello. Hello, Art. This is Jean from Edmonds, Washington.
+Hello, Art. This is Jean from Edmonds, Washington.
 
 [03:03:55] Art Bell:  
 Yes.
