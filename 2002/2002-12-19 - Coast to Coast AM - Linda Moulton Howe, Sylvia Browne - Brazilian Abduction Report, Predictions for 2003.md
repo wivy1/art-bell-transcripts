@@ -221,13 +221,13 @@ All right. I'm looking, you know, at these photographs. Good God Almighty! It lo
 No kidding!
 
 [00:18:55] Art Bell:  
-Yeah, yeah, I did. But it's worth the wait. All right, Linda, hold it right there. Holy mackerel! `earthfiles.com`. You've got to see these photographs. Looks like something's coming off that bed and right through the ceiling. It is odd. And rocks falling from the heavens. I'm Art Bell.
+Yeah, yeah, I did. But it's worth the wait. All right, Linda, hold it right there. Holy mackerel! `earthfiles.com`. You've got to see these photographs. Looks like something took him off that bed and right through the ceiling. It is odd. And rocks falling from the heavens. I'm Art Bell.
 
 [00:20:14] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:21:10] Art Bell:  
-Well, certainly isn't difficult to see why Linda's pursuing this. You've got to see the photographs at `earthfiles.com`. There's an imprint on the sheet, and then identical flipped imprint on the ceiling. It's totally awesome. Obviously, something happened there. Rocks from the clouds off the roof of the house. Back into the fray once again from Philadelphia, Pennsylvania. Here is Linda Moulton Howe. Linda, welcome back. Obviously, you know after seeing this, a lot of people going to want to know what kind of information was imparted.
+Well, certainly isn't difficult to see why Linda's pursuing this. You've got to see the photographs at `earthfiles.com`. There's an imprint on the sheet, and then identical flipped imprint on the ceiling. It's totally awesome. Obviously, something happened there. Rocks from the clouds off the roof of the house. Back into the fray once again from Philadelphia, Pennsylvania. Here is Linda Moulton Howe. Linda, welcome back. Obviously, you know after seeing this, a lot of people are going to want to know what kind of information was imparted.
 
 [00:21:51] Linda Moulton Howe:  
 That's right, and what I've got now is an excerpt about what Mr. Oliveira told Mr. Branco and all of those other researchers there after they got into through the locked door and found him inside of his bedroom, wanting to get out. Here now is Mr. Branco about what Mr. Oliveira said.
@@ -362,7 +362,7 @@ Yes, and Mr. Branco said that Mr. Oliveira refers to a vortex, at least in the P
 Right.
 
 [00:35:35] Linda Moulton Howe:  
-That he refers to it as like a vortex, a an opening that the and he refers to them as extraterrestrials from other planets. Nothing about dimensions. He says very frankly that they are from some planet, someplace, and that they know how to use electromagnetic fields in certain ways that this planet has magnetic lines that change, and some will weaken and collapse, and then reform. And that these beings know somehow how to interact with that.
+That he refers to it as like a vortex, a—an opening that they—and he refers to them as extraterrestrials from other planets. Nothing about dimensions. He says very frankly that they are from some planet, someplace, and that they know how to use electromagnetic fields in certain ways that this planet has magnetic lines that change, and some will weaken and collapse, and then reform. And that these beings know somehow how to interact with that.
 
 [00:36:11] Art Bell:  
 Last night I was speaking with Dr. Michio Kaku, Professor Kaku. He said if you had some antimatter, actual material, that it would provide a fairly reliable portal between hither and yon, both in time and space. In other words, you'd be a different you could be in a different place in space as well as in time. It was a very interesting conversation. It's something that's not on this Earth right now, of course.
@@ -872,7 +872,7 @@ Oh, I know why. I know that God gave it to me, and I've always treated it as suc
 Well, why do you think it's been given to you? Why you?
 
 [01:18:12] Sylvia Browne:  
-Well, you see, I'm enough of a scientific bent that I do, and this is absolutely validated. 300 years of psychics, so I have to believe that it's a genetic component part, and I do believe that I chose to do it. And between you and I, it hasn't always been the easiest. You know, people think it's glamorous. It hasn't always been the easiest road to take. I've heard people say, " Oh, I'd love to be you in this world of psychic." I said, " No, necessarily, you wouldn't. You don't want to find that a child is dead and have to tell the parents and all that. No, that's not fun. That's horrifying.
+Well, you see, I'm enough of a scientific bent that I do, and this is absolutely validated. 300 years of psychics, so I have to believe that it's a genetic component part, and I do believe that I chose to do it. And between you and I, it hasn't always been the easiest. You know, people think it's glamorous. It hasn't always been the easiest road to take. I've heard people say, " Oh, I'd love to be you in this world of psychic." I said, " No, not necessarily, you wouldn't. You don't want to find that a child is dead and have to tell the parents and all that. No, that's not fun. That's horrifying.
 
 [01:18:47] Art Bell:  
 How much do you hold back? I mean, in
@@ -1217,7 +1217,7 @@ Hold tight, Sylvia. Hold tight. We'll be right back.
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:46:47] Art Bell:  
-You ever wonder if it's all baloney? And I mean all baloney. I'll talk to you about that in a moment. I don't know if I really believe that, but I have dark, wondering thoughts about it. We'll talk with Sylvia Browne about it in a moment. What if it's all? I just played what I consider to be a really beautiful song about reincarnation. And you know, I tend myself to believe in that, and certainly in something more than we are now. I mean, you people will say to you, "Look around you, God is everywhere in every detail, every thing. It's so perfect." But then there's another argument, folks, and that is that it would have to be that way for us to have evolved and be here, for us to consider everything to be God all around us. Maybe just ourselves fooling ourselves. In other words, yes, the leaves are perfect and they are so beautiful, and the changing of the seasons and the snow and the rocks and the magnificence of everything that's on the earth that allows us to be here, but it has to be here for us to have evolved, and there's the Amazing Randi, and then there's Matthew Alper, who I think convinced me that even if you go into the darkest part of the jungle where man has never been before, and you find people have never been touched by man, modern man, they worship something, absolutely, the sun, the earth. They worship something. They do sacrifices to stuff, and all you know, they all have some kind of belief.
+You ever wonder if it's all baloney? And I mean all baloney. I'll talk to you about that in a moment. I don't know if I really believe that, but I have dark, wondering thoughts about it. We'll talk with Sylvia Browne about it in a moment. What if it's all crap? I just played what I consider to be a really beautiful song about reincarnation. And you know, I tend myself to believe in that, and certainly in something more than we are now. I mean, you people will say to you, "Look around you, God is everywhere in every detail, every thing. It's so perfect." But then there's another argument, folks, and that is that it would have to be that way for us to have evolved and be here, for us to consider everything to be God all around us. Maybe just ourselves fooling ourselves. In other words, yes, the leaves are perfect and they are so beautiful, and the changing of the seasons and the snow and the rocks and the magnificence of everything that's on the earth that allows us to be here, but it has to be here for us to have evolved, and there's the Amazing Randi, and then there's Matthew Alper, who I think convinced me that even if you go into the darkest part of the jungle where man has never been before, and you find people have never been touched by man, modern man, they worship something, absolutely, the sun, the earth. They worship something. They do sacrifices to stuff, and all you know, they all have some kind of belief.
 
 [01:48:26] Sylvia Browne:  
 It's innate within man to always- It seems to be innate within man to love something or be holding to something that's greater than him. Problem is-
@@ -1370,7 +1370,7 @@ Oh, yeah, I've heard that before.
 Well, now I've interviewed a lot of exorcists, and they say they are here. And of course, there are warnings in the Bible about those who would prophesize, and so that's something that has to have gone through your mind at least.
 
 [01:58:08] Sylvia Browne:  
-Yeah, but I think that if you really, really are trying to do good and you love God and you're trying to do good for people, I don't choose to give too much attention to the devil. I think, in fact, we've made the devil too important. Why do we just have a great big God and a little bitty devil? We've got so much of this folder all about demonic possession and demons and all that. Let's, you know, and there we go again. What we think? Why don't we just look at God being a loving God who's given us a place to react and learn from, and forget about somebody that's going to always be and how egotistical. I have a friend which I won't mention because she's very fairly famous. Thinks that the devil's always bothering her, and I said to her one day, "What? Who are you anyway that you're so important that the devil would just want to bother you? Is there something else the devil would want to do if there is such a thing? I mean, that's kind of reverse ego, isn't?
+Yeah, but I think that if you really, really are trying to do good and you love God and you're trying to do good for people, I don't choose to give too much attention to the devil. I think, in fact, we've made the devil too important. Why do we just have a great big God and a little bitty devil? We've got so much of this folder all about demonic possession and demons and all that. Let's, you know, and there we go again. What we think? Why don't we just look at God being a loving God who's given us a place to react and learn from, and forget about somebody that's going to always be and how egotistical. I have a friend which I won't mention because she's very fairly famous. Thinks that the devil's always bothering her, and I said to her one day, "What? Who are you anyway that you're so important that the devil would just want to bother you? Is there something else the devil would want to do if there is such a thing? I mean, that's kind of reverse ego, isn't it?
 
 [01:59:11] Art Bell:  
 I guess perhaps it is.
@@ -2126,7 +2126,7 @@ Yeah.
 Some people seem to cross so easily, even sometimes unexpectedly, and others have it's such A horrible time. Yes, and that's all the way it's supposed to go for you.
 
 [02:34:37] Sylvia Browne:  
-Absolutely, but you know what's amazing, Art? All the people that I've found that have been in past lives that died-they didn't remember their death. I tell you what, they did remember-is how horrible it was coming in.
+Absolutely, but you know what's amazing, Art, is all the people that I've found that have been in past lives that died-they didn't remember their death. I tell you what, they did remember-is how horrible it was coming in.
 
 [02:34:47] Art Bell:  
 Yeah. Wildcard line, you're on the air with Sylvia Browne. Hello.
