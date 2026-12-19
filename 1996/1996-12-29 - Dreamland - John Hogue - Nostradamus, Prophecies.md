@@ -65,7 +65,7 @@ Yes, it's the important thing for a human life to keep challenging itself.
 Something people should bear in mind the next time we're talking about the NASA budget.
 
 [00:07:47] John Hogue:  
-Indeed. Indeed, I mean, I grew up. My parents were really great about allowing me to take home some memorable times of my life. Was to sit at four in the morning, holy tired, so looking at the first images of Viking One on Mars was remarkable.
+Indeed. Indeed, I mean, I grew up. My parents were really great about allowing me to stay home from school. Some memorable times of my life. Was to sit at four in the morning, holy tired, so looking at the first images of Viking One on Mars was remarkable.
 
 [00:08:08] Art Bell:  
 Yes, and we may have a similar one soon if our probe gets there intact.
