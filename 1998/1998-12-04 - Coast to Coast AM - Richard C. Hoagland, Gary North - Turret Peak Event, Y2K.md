@@ -2083,7 +2083,7 @@ Oh, hi.
 Hi.
 
 [02:25:20] Caller 9 (Travis):  
-Travis in Missoula, Montana.
+This is Travis in Missoula, Montana.
 
 [02:25:22] Art Bell:  
 Yes, sir.
@@ -2506,7 +2506,10 @@ So you buy and store fuel.
 Sure, and you have it. I've got a tractor, so forth, and I can buy the fuel for the tractor, and it is for the tractor because I, frankly, am not going to be spending a lot of time going out on the highway in the year 2000 if this thing begins to disintegrate. So that is one source of fuel. You can buy kerosene. Put it in a 55-gallon drum. You can light your house with it, or you can cook with it. These kinds of things are available now, and nobody's breaking any law or creating any suspicion for buying them or using them. So go ahead and do it while you can. But by springtime, that may change. Oh, for some items, I'd be surprised in springtime if you can still get solar panels.
 
 [02:54:23] Art Bell:  
-Yes, so am I. Wildcard line, you're on the air with Gary North. Hi.
+Yes, so am I. Wildcard line, you're on the air with Gary North.
+
+[02:54:27] Caller 14:  
+Hi.
 
 [02:54:28] Caller 14:  
 Yes, Art.
