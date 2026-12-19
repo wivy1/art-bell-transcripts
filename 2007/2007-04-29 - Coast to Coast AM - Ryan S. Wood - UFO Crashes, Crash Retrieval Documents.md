@@ -928,7 +928,7 @@ Yeah, I just want to like I said, I was this is one project I was never asked to
 Interesting,
 
 [02:03:12] Caller 8 (Randy):  
-Because it does you know according to them it just didn't exist, you know, and they could never say it existed because my name's net you know it's not going to show up anywhere.
+Because it doesn't, you know, according to them it just didn't exist, you know, and they could never say it existed because my name's net you know it's not going to show up anywhere.
 
 [02:03:22] Art Bell:  
 Did you ask any questions about it?

@@ -1310,7 +1310,7 @@ I shouldn't laugh, but I mean, you can politically say anything you want. Sorry,
 It's not happening.
 
 [02:02:44] Art Bell:  
-It's that's equivalent.
+It's not happening.
 
 [02:02:45] Whitley Strieber:  
 You would be making decisions under the radar of the country, and that a region as vulnerable as this should have its have the budgets in the areas that might help protect it cut, slashed, even is simply incredible. I mean, it's like throwing matches at gasoline. It's utterly irresponsible, and I'm sorry to see it. I am not a, as you know, I am not a particularly political person. I'm a, I'm an old-fashioned, middle-of-the-road American. I'm not a Republican. I'm not a Democrat. I'm not a liberal. I'm not a conservative. But I am practical. I'm real practical, and practical says we need to work on this because we got a lot of people in this country who have beautiful lives in a beautiful country. We want to keep it that way. That means we have to pay attention because in nature, no matter what you may say politically, what you want to believe or don't want to believe, or what somebody, some idiot's telling you on the radio, and this doesn't happen to be one of them, I do know what I'm talking about. Two and two in nature is always four. It's never going to be three and three quarters or four and an eighth, no matter what they say.

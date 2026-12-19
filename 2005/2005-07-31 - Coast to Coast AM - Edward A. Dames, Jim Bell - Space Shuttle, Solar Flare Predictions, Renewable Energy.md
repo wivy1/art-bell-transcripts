@@ -1394,7 +1394,7 @@ Yeah, those it's those three things are really the whole ball of wax. I say I do
 You really think so?
 
 [01:24:18] Jim Bell:  
-I really think so. And I in my first book, I cited some scientists who were saying the you know the very same thing. It's you know I guess people that feel that way are a minority, but when you look at a waste that's going to be around 10,000 years, and there's ever been peace on the planet.
+I really think so. And I in my first book, I cited some scientists who were saying the you know the very same thing. It's you know I guess people that feel that way are a minority, but when you look at a waste that's going to be around 10,000 years, and there's never been peace on the planet.
 
 [01:24:32] Art Bell:  
 There is that problem.

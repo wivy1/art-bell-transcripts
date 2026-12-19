@@ -2096,7 +2096,7 @@ No, there there is nothing to that. To take that literally, it's wrong. I love m
 So it's metaphorical.
 
 [02:23:26] Aaron C. Donahue:  
-Yes, you could say yeah. Yeah. Okay. You can't blame one's parents.
+Yes, you could say yeah. Yeah. Okay. You can't blame one's parents for that.
 
 [02:23:30] Art Bell:  
 All right. Well,
