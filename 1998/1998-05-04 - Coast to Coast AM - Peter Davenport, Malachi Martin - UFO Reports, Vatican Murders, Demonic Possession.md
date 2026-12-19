@@ -211,7 +211,7 @@ Sure.
 [00:17:44] Art Bell:  
 Stay right there, Father Malachi Martin from New York City, is my guest, and we are about also to discuss what has happened in the Vatican hours ago, in all of man's living memory, there has not been murder in the Vatican until tonight. This is Coast to Coast AM.
 
-[00:18:14] KSTP Station ID:  
+[00:18:14] Unknown Speaker 1 (recording):  
 Broadcasting to 20 states and five Canadian provinces with 50,000 watts of Twin Cities radio. You're listening to AM 1500, KSTP, Saint-
 
 [00:18:27] Malachi Martin:  
@@ -589,7 +589,7 @@ Well, there's a very good reason why they would never install that. It was insta
 [00:54:17] Art Bell:  
 Well, they might be. Father, hold on. We're at the bottom of the hour. My guest is the exorcist, Father Malachi Martin from New York City. This is Coast to Coast AM.
 
-[00:54:36] KSTP Station ID:  
+[00:54:36] Unknown Speaker 1 (recording):  
 Broadcasting to 20 states and five Canadian provinces with 50,000 watts in Twin Cities.
 
 [00:54:42] Art Bell:  
@@ -1759,7 +1759,7 @@ That makes sense. Yes, it makes sense in the sense that I know of cases where so
 [02:06:30] Art Bell:  
 Why, you know, so many things seem possible that a casual observer and thinker of our Lord just wouldn't imagine to be possible. Little children condemned to hell by their parents who know how to do it, and what you just mentioned. Father, hold on, we're at the bottom of the hour. It does move quickly, doesn't it? From the high desert, I'm Art Bell, and this is Coast to Coast AM.
 
-[02:07:10] KSTP Station ID:  
+[02:07:10] Unknown Speaker 1 (recording):  
 Broadcasting to 20 states and-
 
 [02:07:18] Art Bell:  

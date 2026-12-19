@@ -93,7 +93,7 @@ Turn up.
 [00:15:40] Art Bell:  
 Good. Stay right there, Steve. Stephen Bassett, and coming up in a moment, Dr. Heather Anne Harder, a Democrat and a presidential candidate from the High Desert, where the winds howled earlier today. This is Coast to Coast AM.
 
-[00:15:55] KSTP station ID (recording):  
+[00:15:55] Unknown Speaker 1 (recording):  
 You're listening to the Twin Cities Talk Station, AM 1500 KSTP.
 
 [00:16:12] Art Bell:  
@@ -442,7 +442,7 @@ It's been my joy.
 [00:52:45] Art Bell:  
 You take care, and we'll be back with Stephen Bassett and Richard C. Hoagland and more shortly.
 
-[00:52:53] Unknown Speaker 1:  
+[00:52:53] Unknown Speaker 2:  
 You're listening to the Twin Cities Talk Station, AM fifteen hundred KSTP. When the wind blows.
 
 [00:53:02] Ross Mitchell (recording):  
@@ -805,7 +805,7 @@ No, but yeah, whatever would have happened would have damaged his wife's campaig
 [01:29:29] Art Bell:  
 I got it. All right, hold on, everybody. We will be right back.
 
-[01:29:40] KSTP station ID (recording):  
+[01:29:40] Unknown Speaker 1 (recording):  
 You're listening to the Twin Cities Talk Station, AM 1500 KSTP.
 
 [01:30:46] Ross Mitchell (recording):  
@@ -898,7 +898,7 @@ It disappears too.
 [01:37:55] Richard C. Hoagland:  
 No.
 
-[01:37:56] Unknown Speaker 2:  
+[01:37:56] Unknown Speaker 3:  
 All help.
 
 [01:37:57] Art Bell:  
@@ -1310,7 +1310,7 @@ And it was a very working of the Stanford Dish, according to my sources that do 
 [02:06:07] Art Bell:  
 All right, hold on, Richard. We'll be right back.
 
-[02:06:41] KSTP station ID (recording):  
+[02:06:41] Unknown Speaker 1 (recording):  
 You're listening to the Twin Cities Talk Station, AM 1500 KSTP.
 
 [02:06:44] Ross Mitchell (recording):  
@@ -2008,7 +2008,7 @@ Honest guys.
 [02:43:50] Art Bell:  
 I got you. Hold it right there, Richard. I'm Art Bell. This is Coast to Coast AM. And we're going to be right back. More Richard C. Hoagland. Stay right there.
 
-[02:44:14] KSTP station ID (recording):  
+[02:44:14] Unknown Speaker 1 (recording):  
 You're listening to the Twin Cities Talk Station, AM fifteen hundred KSTP.
 
 [02:44:55] Ross Mitchell (recording):  

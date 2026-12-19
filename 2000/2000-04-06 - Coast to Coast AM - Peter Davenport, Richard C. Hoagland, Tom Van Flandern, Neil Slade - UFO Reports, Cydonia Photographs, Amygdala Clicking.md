@@ -1014,7 +1014,7 @@ Yes, and-
 [00:52:17] Richard C. Hoagland:  
 We're all going to be really paying close attention because-
 
-[00:52:19] KSTP Announcer:  
+[00:52:19] Unknown Speaker 1 (recording):  
 You're listening to the Twin Cities Talk Station, AM 1500 KSTP.
 
 [00:52:21] Richard C. Hoagland:  

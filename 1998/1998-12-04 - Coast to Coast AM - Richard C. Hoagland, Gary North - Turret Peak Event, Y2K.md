@@ -4,7 +4,7 @@
 **Guests:** Richard C. Hoagland, Gary North  
 **Topics:** Turret Peak Event, Y2K  
 
-[00:00:02] KSTP Announcer (recording):  
+[00:00:02] Art Bell (recording):  
 Rockies, and you're listening to AM 1500 KSTP.
 
 [00:00:28] Art Bell:  
@@ -296,7 +296,7 @@ Stay tuned.
 [00:18:23] Art Bell:  
 Stay tuned is right. All right. There you have it. We all should stay tuned. Everybody's been talking about the sixth or seventh of December in Arizona. So now you know what we know, which isn't much, but it's going to be interesting to see what happens. As Richard said, you are adults. Take the information I've just given you and do with it what you will. But be cautious. This is Coast to Coast AM.
 
-[00:18:56] KSTP Station ID (recording):  
+[00:18:56] Unknown Speaker 1 (recording):  
 The Talk Station, AM 1500 KSTP.
 
 [00:19:11] Ross Mitchell (recording):  
