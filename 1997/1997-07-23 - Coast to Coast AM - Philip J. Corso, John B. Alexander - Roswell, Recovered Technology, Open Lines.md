@@ -2035,7 +2035,13 @@ All right.
 Thank you for the call. Richard is going to be here Friday night, Saturday morning, and tomorrow night. Tomorrow night. I think you're going to find to be fascinating. Tomorrow night, we're going to discuss a very, very unusual topic that I have never heard discussed on the radio for real. My guest is Jim Keith tomorrow night. He wrote a book called "Casebook: Men in Black," a casebook, actual cases of the Men in Black. In my mind, I think that I probably placed the Men in Black business pretty much with the Black Helicopter business. However, it is reasonable to conclude, if you believe what the Colonel had to say over the last several hours, and I do, that on occasions when evidence manifested itself that would have blown all this wide open, those who would keep it secret would send their agents to confiscate or discredit witnesses, and those would be what we know as the men in black. So, if what Colonel Corso said is true, then the men in black may be true, or perhaps there is a germ of truth that has grown into a myth that we now know as the men in black. West of the Rockies, you're on the
 
 [02:29:18] Caller 8:  
-Yes, I had a comment about tonight's show. Okay. Yes, I didn't hear all of it, but I'd heard the previous interview on Dreamland with Colonel Corso. Right, which was essentially it was a little different than tonight, but essentially the same information. Yes, and I haven't read the book. I'd be very interested in doing so. But I've got to say, firstly, I'm a big fan of your show, but I'm very skeptical about this, and I think that people shouldn't get too excited too quickly. There are a number of things that concern me here. You know, firstly, if you think about the technology involved in fiber optics, integrated circuits, and such, this is really most of this was a logical extension of existing technology, not
+Yes, I had a comment about tonight's show. Okay. Yes, I didn't hear all of it, but I'd heard the previous interview on Dreamland with Colonel Corso.
+
+[02:29:28] Art Bell:  
+Right, which was essentially it was a little different than tonight, but essentially the same information.
+
+[02:29:34] Caller 8:  
+Yes, and I haven't read the book. I'd be very interested in doing so. But I've got to say, firstly, I'm a big fan of your show, but I'm very skeptical about this, and I think that people shouldn't get too excited too quickly. There are a number of things that concern me here. You know, firstly, if you think about the technology involved in fiber optics, integrated circuits, and such, this is really most of this was a logical extension of existing technology, not
 
 [02:30:08] Art Bell:  
 Well. You're going to have to lay down some foundation for that one because I don't see it.

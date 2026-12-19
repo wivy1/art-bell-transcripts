@@ -180,6 +180,9 @@ And I was wondering. I know that you're not a research investigator or anything,
 [00:34:48] Art Bell:  
 Now I don't know that they actually found it.
 
+[00:34:52] Art Bell:  
+That's what I'm saying.
+
 [00:34:53] Caller 2:  
 Yeah, they did.
 

@@ -2147,10 +2147,10 @@ Well, certainly it can't hurt. But the big question is, can it? Can it help?
 Well, it's a test. Let's try it. Let's all try it. That would be a great one to aim for.
 
 [01:57:15] Art Bell:  
-What I always worry about is, oh my God, the ozone hole has closed, and now there's environmental problems because we were supposed to have a hole. You know, I just think it's thy will be done.
+What I always worry about is, oh my God, the ozone hole has closed, and now there's environmental problems because we were supposed to have a hole. You know, I just worry about it.
 
-[01:57:27] Marilyn Schlitz:  
-You know, you have to really visualize for the best outcome. I think is really a big part of it. But I wanted to tell you, we were talking about who are people that are most responsive to these kind of effects and so on. And I did a project at the Juilliard School in New York with the students there, and they are people who are trained in music, dance, and drama.
+[01:57:25] Marilyn Schlitz:  
+I think it's thy will be done. You know, you have to really visualize for the best outcome. I think is really a big part of it. But I wanted to tell you, we were talking about who are people that are most responsive to these kind of effects and so on. And I did a project at the Juilliard School in New York with the students there, and they are people who are trained in music, dance, and drama.
 
 [01:57:51] Art Bell:  
 Right.

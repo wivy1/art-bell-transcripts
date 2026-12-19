@@ -1889,7 +1889,13 @@ Yeah. Okay.
 I'm not a doctor, so there's a little bit of Greek there for me. I can tell you this though, she was examined by many doctors. And the problem is this: my mother would sit down and figure out, okay, what symptoms should I show to help? Yeah, exhibit to help lessen my sentence, and so she could fool the best of them. Like I said, I've spoken with a lot of behavioral therapists. I've talked to people who would know, and I've not found an answer that I feel comfortable with yet. And none of the answers they can give, they would always say, "Well, you know, with your mother, she is so unique that it's almost impossible to tell because you can't tell if she's lying or not." So it's one of those questions that I wish I could give you an answer to, but as far as I'm concerned, it's just what she is at this point.
 
 [02:18:01] Art Bell:  
-Well, you know, it's interesting. On this program, we've dealt with the question of evil. You know, whether there really is an external evil or not, whether it really is inside singly the person involved, and there's no external influence at all. We've had that discussion a million times, and I've used as an example of what I thought was pure evil Manson. You know, I've seen interviews with Manson. Yeah, the intensity is definitely there. In jail, and it's just all over him. I mean, you can't look at the fellow without seeing it. It's just it's all over him. But it's a little different, but still the same. You say with your mom.
+Well, you know, it's interesting. On this program, we've dealt with the question of evil. You know, whether there really is an external evil or not, whether it really is inside singly the person involved, and there's no external influence at all. We've had that discussion a million times, and I've used as an example of what I thought was pure evil Manson. You know, I've seen interviews with Manson…
+
+[02:18:28] Kent Walker:  
+Yeah, the intensity is definitely there.
+
+[02:18:29] Art Bell:  
+In jail, and it's just all over him. I mean, you can't look at the fellow without seeing it. It's just it's all over him. But it's a little different, but still the same. You say with your mom.
 
 [02:18:41] Kent Walker:  
 Well, the difference with mom is that she, you know, you look at Manson and you feel that evil. I have the same experience as you do, and I don't like to judge people, but that I feel that's the same thing. Looking at pictures of him. My mother came across, initially at least, as angelic. Almost, people loved her. She had charisma. She was fun to be with. I don't care what kind of mood you were in. If she wanted you to be in a good mood, you'd be euphoric instantaneously. If she wanted to feel fear, she could do that to you. She can crawl inside you and just manipulate your emotions in the way she wanted to. Now, if that's an evil trait, then she's evil. If that's a good trait, then she's good. It depends on what the end result is.

@@ -536,10 +536,16 @@ Asked, I've got a couple of pictures of you, and what the pictures are, it's a i
 Which one's right? Well, I I put it on the left, and then I sort of erase it with a, you know, I blow blow dry my hair.
 
 [00:38:04] Caller 7:  
-Okay, I got a request for you. While you're gone on that wonderful trip, that I'm not going to be able to go on with you, unfortunately. Please, please play the best of Art Bell, because when you were gone last time, these may be some of your very best friends that filled in for you. But Art, you're so far above them on the scale. That's very nice of you. I don't know. I don't. I don't know what we're going to do yet. I don't want to hurt their feelings because I'm, you know, sure they're nice people. But it just wasn't anywhere close to listen to the Art Bell show. Well, you get much rather listen to reruns of you. You get used to things.
+Okay, I got a request for you. While you're gone on that wonderful trip, that I'm not going to be able to go on with you, unfortunately. Please, please play the best of Art Bell, because when you were gone last time, these may be some of your very best friends that filled in for you. But Art, you're so far above them on the scale.
 
-[00:38:40] Art Bell:  
-I think that's probably what they're going to do. But you know, final determination, as they say, has not been made. So, well,
+[00:38:25] Art Bell:  
+That's very nice of you. I don't know. I don't. I don't know what we're going to do yet.
+
+[00:38:28] Caller 7:  
+I don't want to hurt their feelings because I'm, you know, sure they're nice people. But it just wasn't anywhere close to listen to the Art Bell show. Well, you get much rather listen to reruns of you.
+
+[00:38:38] Art Bell:  
+You get used to things. I think that's probably what they're going to do. But you know, final determination, as they say, has not been made. So, well,
 
 [00:38:46] Caller 7:  
 You've had so many great shows here lately. You just got a wealth of stuff to choose from to put on. So

@@ -446,7 +446,7 @@ Yes.
 All right, stand by. We're at a break. It's the bottom of the hour now. My guest is Kathy Keeton, and we're going to get the website address and get a link up. Stay right where you are.
 
 [00:21:02] Art Bell:  
-My guest is Kathy Keeton. She was diagnosed with stage four breast cancer, which means it's throughout your entire body. She is taking hydrazine sulfate, and I'm going to ask her a little bit about that now. And by the way, in just a moment or two, we believe that we are going to have Miss Keeton's web link up on our web page. But I understand that all of you do not have computers. I'll monitor and let you know when it gets up there. In the meantime, Kathy, what is what can you tell me about hydrazine, Kathy? If people want to know more, and believe me, from the last show with Bob, I know they do, and they don't have a computer. Not everybody does. What do they do?
+My guest is Kathy Keeton. She was diagnosed with stage four breast cancer, which means it's throughout your entire body. She is taking hydrazine sulfate, and I'm going to ask her a little bit about that now. And by the way, in just a moment or two, we believe that we are going to have Miss Keeton's web link up on our web page. But I understand that all of you do not have computers. I'll monitor and let you know when it gets up there. In the meantime, Kathy, if people want to know more, and believe me, from the last show with Bob, I know they do, and they don't have a computer. Not everybody does. What do they do?
 
 [00:21:45] Kathy Keeton:  
 Everything they could possibly want to know is in the current issue, Penthouse, the September issue.
@@ -467,7 +467,13 @@ That's another way, an easy way.
 And then, barring that, if somebody's afraid, you know, there's some people that will be afraid to go buy Penthouse.
 
 [00:22:10] Kathy Keeton:  
-Go to the public library and ask for books on hydrazine. They’ve been written. Ralph Moss has an excellent book out. Hydrazine is a. It's been around for a long time. It's been in the pharmacopeia for about 55 years, and in addition to its medicinal purposes and values, it has other attributes. It's a rocket fuel, and it's in a very effective industrial cleaner. Therefore, it's made in huge quantities, and that's why it's so cheap.
+Go to the public library and ask for books on hydrazine. They’ve been written. Ralph Moss has an excellent book out.
+
+[00:22:16] Art Bell:  
+What is… what can you tell me about hydrazine, Kathy?
+
+[00:22:18] Kathy Keeton:  
+Hydrazine is a. It's been around for a long time. It's been in the pharmacopeia for about 55 years, and in addition to its medicinal purposes and values, it has other attributes. It's a rocket fuel, and it's in a very effective industrial cleaner. Therefore, it's made in huge quantities, and that's why it's so cheap.
 
 [00:22:42] Art Bell:  
 Do you have any idea how it works?

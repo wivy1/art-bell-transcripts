@@ -3194,6 +3194,9 @@ Oh my gosh! Well, till they moved me to Wisconsin. They sent me to go live with 
 [03:08:19] Art Bell:  
 I got you. All right. Well, that's horrible. That's horrible, horrible. The only thing that could be worse would be the special effects you see in horror movies, where a wood door bows inward. But I mean to sit there shaking with the knob going back and forth, and then to grab it and open it and have nothing be there. I couldn't go through that. Well, once again, you as an audience have outdone yourself, and we have selected nine brand new ghost photographs sent tonight, this very night, to Keith Rowland, my webmaster, and they're on the website right now. Not one, not two, not five, but nine brand new ghost photographs of varying scary intensity. So you're welcome to go look. They're on the website right now: `www.artbell.com`. If you don't get in tonight, then get in tomorrow. Wildcard line, you're on Ghost to Ghost AM with Art Bell.
 
+[03:09:24] Art Bell:  
+Hi.
+
 [03:09:24] Caller 27 (Craig):  
 Good morning, Art. This is Craig from Northern California, listening to you on KSRO 1350.
 

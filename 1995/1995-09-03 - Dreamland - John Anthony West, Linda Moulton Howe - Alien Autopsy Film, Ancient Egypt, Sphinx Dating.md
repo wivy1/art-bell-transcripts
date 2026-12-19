@@ -17,15 +17,15 @@ In addition, I have new photographs available on our bulletin board as of right 
 [00:03:20] Michael Hesemann:  
 And the first thing we try to find out is if the photo really is from 1947, because, I mean, and visit the major points, visit the connection to the UFO crash and near Socorro, which is alleged to have happened on June the third, 1947.
 
-The first checking was with Kodak, and Kodak was informed about the geometric year marking on the print and Kodak Hollywood replied to Ray Santilli on June 28 of this year that the original negative stock was definitely manufactured in Rochester, New York, in either 1947 or 1967. Now, to be for sure, which of the two possibilities we have, you have to make a chemical analysis because in the 1950s Kodak changed the film material, the film stock, from what they had before, with the acetate propionate material, to triacetate, and we have both chemical terminology for, for safety, safety film, and so the important thing was to check out the original material.
+The first checking was with Kodak, and Kodak was informed about the geometric year marking on the print and Kodak Hollywood replied to Ray Santilli on June 28 of this year that the original negative stock was definitely manufactured in Rochester, New York, in either 1947 or 1967. Now, to say for sure which of the two possibilities we have, you have to make a chemical analysis because in the 1950s Kodak changed the film material, the film stock, from what they had before, with the acetate propionate material, to triacetate, and we have both chemical terminology for, for safety, safety film, and so the important thing was to check out the original material.
 
-So Ray Santilli was willing to give a piece of the original 16-millimeter autopsy film with images on it to Bob Shell, a certified FBI phototechnical consultant. And I just got four days ago the summary, the full report by Bob Shell, and he came to the conclusion that it is definitely without a shadow of doubt 1947 original film. And more than that, he wrote that you can use it only - you could use this type of film only for two years. So it must have been exposed between 1947 and 1949.
+So Ray Santilli was willing to give a piece of the original 16-millimeter autopsy film with images on it to Bob Shell, a certified FBI phototechnical consultant. And I just got four days ago the summary, the full report by Bob Shell, and he came to the conclusion that it is definitely without a shadow of a doubt 1947 original film. And more than that, he wrote that you can use it only - you could use this type of film only for two years. So it must have been exposed between 1947 and 1949.
 
 [00:05:21] Art Bell:  
 Wow!
 
 [00:05:21] Michael Hesemann:  
-And it would be impossible to take unexposed Super 8 film from 1947 and expose it today and get any sort of usable image. So we can clearly exclude any photographic fake or forgery.
+And it would be impossible to take unexposed double-edged film from 1947 and then expose it today and get any sort of usable image. So we can clearly exclude any photographic fake or forgery.
 
 [00:05:38] Art Bell:  
 All right. Let me be clear, Michael. Are you able to hear me all right?
@@ -69,7 +69,7 @@ Bob Shell.
 Bob Shell.
 
 [00:09:59] Michael Hesemann:  
-And actually, he is also an editor of many major photo magazines all over the world. He is author of 14 special books on photography, including the Canon Compendium and the most important book about Canon cameras. He is editor and photo technical adviser of Shutterbug, Photo Pro, Outdoor Nature Photography, and many other photographic magazines. Actually, he started in the Smithsonian Institution in Washington, working for them, and then he specialized in technical photography. He is a professional photographer, and he is especially the phototechnical advisor and phototechnical advisor of the FBI and other government agencies in Washington.
+And actually, he is also an editor of many major photo magazines all over the world. He is the author of 14 special books on photography, including the Canon Compendium and the most important book about Canon cameras. He is editor and photo technical adviser of Shutterbug, Photo Pro, Outdoor Nature Photography, and many other photographic magazines. Actually, he started in the Smithsonian Institution in Washington, working for them, and then he specialized in technical photography. He is a professional photographer, and he is especially the phototechnical advisor and phototechnical advisor of the FBI and other government agencies in Washington.
 
 [00:10:49] Art Bell:  
 Well, Michael, we're very short on time, but you have given us big news, and especially just the day before it is to be rebroadcast here with new footage. We don't know what kind of new footage here in America on Fox. So I want to - I would like to thank you especially for being there at three o'clock in the morning, and if you would put Linda on for us for just a moment once again.
@@ -168,18 +168,18 @@ That's right, Athens, New York.
 John, how in the world did you get started, or even interested in all of this?
 
 [00:20:43] John Anthony West:  
-Well, it wasn't actually long story, but I'll cut it short, even though we've got two and a half hours on. I initially started out as writer, novelist, playwright, screenwriter, and so on. Got very interested while I was living in Spain back in the early 60s in ancient science, ancient religion, mysticism, and so on. Had a novel published in England and got very friendly with my editor, who was a Cambridge-trained mathematician turned publisher. And we were drinking in a pub one day, and the subject of astrology came up. And this is a subject I studied in some depth, but it wasn't my favorite subject anyway. Subject of astrology came up. He said, "That's a lot of rubbish." And I said, "Well, I believe it isn't. There's a certain amount of of evidence out there, and if you collected it, direct and indirect, you'd actually have a case." And he said, "Well, is that really true? Let me see." So I brought some stuff in, and he said, "Well, gee, this is - I'm not convinced, but this is interesting. Would you do a book on it?" I basically said, "Well, yeah, you pay me some money, I'll do a book on anything."
+Well, it wasn't actually long story, but I'll cut it short, even though we've got two and a half hours on. I initially started out as writer, novelist, playwright, screenwriter, and so on. Got very interested while I was living in Spain back in the early 60s in ancient science, ancient religion, mysticism, and so on. Had a novel published in England and got very friendly with my editor, who was a Cambridge-trained mathematician turned publisher. And we were drinking in a pub one day, and the subject of astrology came up. And it was a subject I'd studied in some depth, but it wasn't my favorite subject anyway. Subject of astrology came up. He said, "That's a lot of rubbish." And I said, "Well, I believe it isn't. There's a certain amount of of evidence out there, and if you collected it, direct and indirect, you'd actually have a case." And he said, "Well, is that really true? Let me see." So I brought some stuff in, and he said, "Well, gee, this is - I'm not convinced, but this is interesting. Would you do a book on it?" And I basically said, "Well, yeah, you pay me some money, I'll do a book on anything."
 
 [00:21:41] John Anthony West:  
 Being flat broke like most writers at the time, and then all of a sudden I had to get professional about this interest. And in doing the research for that book on astrology called *The Case for Astrology*, originally my first nonfiction book published seventy or sixty-eight or something like that, I came across the work, the Egyptological work of R. A. Schwaller de Lubicz, a French philosopher with the unpronounceable name, and just stopped what I was doing and spent a year in the British Museum researching Schwaller, who at that time hadn't been translated out of French.
 
-Included a a chapter which really didn't belong in the astrology book, which has interested me so much, on Schwaller's symbolist Egypt in that first astrology book, and then that generated a lot more interest because, as I said, Schwaller hadn't been translated at the time, and so publishers came to me and said, "Well, would you do a book on Schwaller and this interpretation of Egypt?" Well, that interested me more than astrology, actually, and I said, "You bet." And you know, another five years to get professional in that, study my classical Egyptology as well, and then that sort of took over. And most of the last 25 years, one way or another, have been devoted to to Egypt, with you know, some time in between to get some stories and plays written and things of that sort. But mostly Egypt.
+Included a a chapter which really didn't belong in the astrology book, which has interested me so much, on Schwaller's symbolist Egypt in that first astrology book, and then that generated a lot more interest because, as I said, Schwaller hadn't been translated at the time, and so publishers came to me and said, "Well, would you do a book on Schwaller and this interpretation of Egypt?" Well, that interested me more than the astrology, actually, and I said, "You bet." And you know, another five years to get professional in that, study my classical Egyptology as well, and then that sort of took over. And most of the last 25 years, one way or another, have been devoted to to Egypt, with you know, some time in between to get some stories and plays written and things of that sort. But mostly Egypt.
 
 [00:23:02] Art Bell:  
 All right. Well, I take it your view of the age of Egypt is very different than that of the traditional geologists or Egyptologists. Is that correct?
 
 [00:23:13] John Anthony West:  
-Well, yes and no. Dynastic Egypt, the Egypt that everyone knows about, of the temples and the tombs and so on. No, that that basically arises around 3000 BC when the Egyptologists and the archaeologists say it arose. However, the Sphinx and it's complicated. The the present pyramids actually almost certainly date from when they're supposed to date, about 2500 BC.
+Well, yes and no. Dynastic Egypt, the Egypt that everyone knows about, of the temples and the tombs and so on. No, that that basically arises around 3000 BC when the Egyptologists and the archaeologists say it arose. However, the Sphinx and it's complicated. But the the present pyramids actually almost certainly date from when they're supposed to date, about 2500 BC.
 
 [00:23:41] Art Bell:  
 Okay.
@@ -191,7 +191,10 @@ However, they are built. They they either replace or, in one case, certainly, ar
 Talk with Art Bell. First time callers to Dreamland dialed 702-727-1222. This is Dreamland on the CBC Radio Network.
 
 [00:24:45] Art Bell:  
-It is indeed. My guest is John Anthony West. We'll be back to him in just a moment. The deal is almost over. If you would like to get in on UFO facts, now to our guest, John Anthony West. John,
+It is indeed. My guest is John Anthony West. We'll be back to him in just a moment. The deal is almost over. If you would like to get in on UFO facts-
+
+[00:24:56] Art Bell:  
+Now to our guest, John Anthony West. John,
 
 [00:24:58] John Anthony West:  
 Hello.
@@ -200,16 +203,16 @@ Hello.
 Hi, John. Give us a little primer. Those of us who don't know a lot about it, what is the Sphinx?
 
 [00:25:08] John Anthony West:  
-Ah, what is the Sphinx? It's a gigantic statue, two hundred and forty feet long. I think the largest statue on Earth, sixty-six feet high, carved out of solid bedrock out of the limestone. It's the body of a lion and the head of a human being, usually assumed to be male, but maybe not. Could well could could be female, and there it is, you know, Titanic statue. Hard to imagine anybody doesn't actually know, hasn't seen pictures of the Sphinx, what it signifies, what it's meant to represent. Big arguments about the ancient Egyptians themselves never.
+Ah, what is the Sphinx? It's a gigantic statue, two hundred and forty feet long. I think it's the largest statue on Earth, sixty-six feet high, carved out of solid bedrock out of the limestone. It's the body of a lion and the head of a human being, usually assumed to be male, but maybe not. Could well could could be female, and there it is, you know, Titanic statue. Hard to imagine anybody doesn't actually know, hasn't seen pictures of the Sphinx, what it signifies, what it's meant to represent. Big arguments about the ancient Egyptians themselves never.
 
 [00:25:48] Art Bell:  
 What do you lean toward?
 
 [00:25:49] John Anthony West:  
-Well, I'm particularly in the work that's come out in the last couple of years, not just our work, but work of Robert Bauval, the Belgian engineer who's done all of this interesting astronomical work around the pyramids and Sphinx, and our dating, which seems to put it back probably around 10,000 B.C., unless it's the precessional cycle before that, but it, it - the astrological significance seems to impose itself upon you. In other words, the the body of the lion. Hard to imagine that that's not the sign of Leo. And the head of human being. Some people think it represents the cusp between Leo and Virgo. Another way of looking at it is that it that it represents the axis of of Leo and Aquarius. I must say I'm more inclined to that myself.
+Well, I'm particularly in the work that's come out in the last couple of years, not just our work, but work of Robert Bauval, the Belgian engineer who's done all of this interesting astronomical work around the pyramids and Sphinx, and our dating, which seems to put us back probably around 10,000 B.C., unless it's the precessional cycle before that, but it, it - the astrological significance seems to impose itself upon you. In other words, the the body of the lion. Hard to imagine that that's not the sign of Leo. And the head of human being. Some people think it represents the cusp between Leo and Virgo. Another way of looking at it is that it that it represents the axis of of Leo and Aquarius. I must say I'm more inclined to that myself.
 
 [00:26:42] John Anthony West:  
-But even without the even without the astronomical astrological interpretation, symbolically it would seem to represent the the lion is in all the great cat is is always a symbol of in every culture in the Mayans and the Indians and so on, in India, they use the tiger and the Mayans, jaguar.
+But even without the even without the astronomical astrological interpretation, symbolically it would seem to represent the the lion is in all the great cat is is always a symbol of in every culture in the Mayans and the Indians and so on, in India, they use the tiger and the Mayans, the jaguar.
 
 The great cat is always a solar symbol, and seems to represent the the manifest power of the sun. And the the human head would seem to be the ability of of the physical to become spiritual. In other words, to to unite again with the with the celestial or divine source. And so, there seems symbolically the Sphinx could be that there was a kind of a metaphysical teaching in and of itself.
 
@@ -235,7 +238,7 @@ Well, that's that's also possible, but I think more likely is that they didn't g
 
 And this is this newest work just in the last five years. Robert Bauval and other people are doing this work. They wrote it in in myth and in symbol and in astronomy. Basically, I mean things are astronomically aligned, and one of the ways in which we're able now not just our work is geological, but Bauval's work, which is astronomical, showing that that temples and pyramids and so on were were aligned very very precisely to certain stars and star systems and constellations at certain periods of time, and there's still more work coming out. I mean it's all breaking now. It's funny we were talking earlier how how things are suddenly happening in such a such a barrage that you can't keep up with them. Whereas 20 years ago it'd be a bit here and a bit there, and you always wondered what was found and what wasn't. All of a sudden, there's a ton of information coming through, and now, with the astronomy, it's getting clear that if you read the old texts correctly, what looked like funny stories and myths being told, if you read it correctly, you see that very often is quite precise scientific information, often astronomical information.
 
-But to what end? Why that astronomical information was so important to them? That to me is the big one of the big sixty four thousand dollar questions out there. Why should this very slow shift around the zodiac have been of such paramount importance to the ancients? In other words, why should they build a pyramid in such a way that it's aligned precisely to the cardinal points and drill a shaft? I mean, can't imagine how much work it takes to build one of these shafts that go through the whole core body of the pyramid, hundreds of feet, exactly, precisely aligned to zero in on the stars making up the Belt of Orion in 2450 BC. Why should they do such a thing? Obviously, it's some real significance to them. In other words,
+But to what end? Why that astronomical information was so important to them? That to me is the big one of the big sixty four thousand dollar questions out there. Why should this very slow shift around the zodiac have been of such paramount importance to the ancients? In other words, why should they build a pyramid in such a way that it's aligned precisely to the cardinal points and drill a shaft? I mean, I can't imagine how much work it takes to build one of these shafts that go through the whole core body of the pyramid, hundreds of feet, exactly, precisely aligned to zero in on the stars making up the Belt of Orion in 2450 BC. Why should they do such a thing? Obviously, it's some real significance to them. In other words,
 
 [00:32:00] Art Bell:  
 Yes, oh yes,
@@ -253,7 +256,7 @@ Yeah, you bet.
 Edgar said that it contained the Atlantean library. I wonder. I wonder if you could shine any light on that.
 
 [00:32:25] John Anthony West:  
-Oh yeah, I'm shining a lot of light on that. It's not a tomb, actually. It's a chamber, and there is such a chamber there. Our seismographs found it, and using a much less precise method of investigation, the Japanese team before us also found some sort of an anomaly there. But our seismographs, you know, we had a chance to do some pretty detailed work, show that there's very definitely a pretty substantial chamber, about nine by twelve meters. That's what forty-five feet by no forty feet, something like that by thirty feet, something of the sort, under about under about fifteen feet of bedrock between the paws of the Sphinx, exactly where Cayce said it was.
+Oh, yeah, I can shine a lot of light on that. It's not a tomb, actually. It's a chamber, and there is such a chamber there. Our seismographs found it, and using a much less precise method of investigation, the Japanese team before us also found some sort of an anomaly there. But our seismographs, you know, we had a chance to do some pretty detailed work, show that there's very definitely a pretty substantial chamber, about nine by twelve meters. That's what forty-five feet by no forty feet, something like that by thirty feet, something of the sort, under about under about fifteen feet of bedrock between the paws of the Sphinx, exactly where Cayce said it was.
 
 Now our next big move is, I mean, this is part of our video. The whole world wants to know what's in that chamber, including us. But so far we haven't been able to get permission to go look into it. And I mean, really, we wouldn't do that. I mean, we're not archaeologists; we're geologists, renegades basically. But you know, we a team of archaeologists, either theirs or ours, could look into that. And prior to looking, all you have to do is drill a hole through the through the bedrock and stick in a fiber optic camera and see if there's something there.
 
@@ -267,9 +270,9 @@ Well, we hope so. You can imagine that, I mean, we're basically we're upsetting 
 Of course.
 
 [00:33:54] John Anthony West:  
-On the other hand, you know it's solid stuff. We're we're dealing with with highly credentialed geophysicists, geologists, and and it's all done according to standard operating procedure. And of course, it's very public now. Millions of people have seen this, and everybody wants to know what's in that chamber. So we're I'm kind of hoping that that that we can get is not necessarily some allies over there. At least people who recognize that we we really are doing things according to standard operating procedure. And and there's some if there's something in there we'd like to know, and it's of interest not just to us but to them as well and to the whole world, and so we'll see.
+On the other hand, you know it's solid stuff. We're we're dealing with with highly credentialed geophysicists and geologists, and and it's all done according to standard operating procedure. And of course, it's very public now. Millions of people have seen this, and everybody wants to know what's in that chamber. So we're I'm kind of hoping that that that we can get is not necessarily some allies over there. At least people who recognize that we we really are doing things according to standard operating procedure. And and there's some if there's something in there we'd like to know, and it's of interest not just to us but to them as well and to the whole world, and so we'll see.
 
-But but in fact, with or without the the Library of Atlantis in that chamber, we're we're in fact quite certain that if we can get back there with our seismographs and all of our equipment, and there's a whole bunch of there now dating techniques where you can you can use the isotopic dating, you can date stone in a somewhat analogous way to the way you date organic material with carbon dating. Whether or not that technique is good enough to give you thousands of years rather than geological millions of years, that we don't know yet either. But the the point is that there's a lot. on just even even just a couple of months over there wouldn't even be very expensive to mount such an expedition. We're sure we'd come up with a lot of very very interesting information. And as I said, the the chamber is there exactly where Cayce said it was. And curiously enough, some of those nasty reviews that came up following our show said that West is completely discredited because he mentions Edgar Cayce. The fact that Cayce in fact predicted the chamber right where there is a chamber. I mean, our you know Cayce was giving this information. I mean, then called what mediumship, but now called transchanneling.
+But but in fact, with or without the the Library of Atlantis in that chamber, we're we're in fact quite certain that if we can get back there with our seismographs and all of our equipment, and there's a whole bunch of there now dating techniques where you can you can use the isotopic dating, you can date stone in a somewhat analogous way to the way you date organic material with carbon dating. Whether or not that technique is good enough to give you thousands of years rather than geological billions of years, that we don't know yet either. But the the point is that there's a lot. on just even even just a couple of months over there wouldn't even be very expensive to mount such an expedition. We're sure we'd come up with a lot of very very interesting information. And as I said, the the chamber is there exactly where Cayce said it was. And curiously enough, some of those nasty reviews that came up following our show said that West is completely discredited because he mentions Edgar Cayce. The fact that Cayce in fact predicted the chamber right where there is a chamber. I mean, our you know Cayce was giving this information. I mean, then called what mediumship, but now called transchanneling.
 
 [00:35:51] Art Bell:  
 I follow Gordon Michael Scallion.
@@ -284,7 +287,7 @@ And very closely. He's been on the program many times, and he receives many of t
 Some of them.
 
 [00:36:09] Art Bell:  
-Some well, yeah, some of them eighty some odd percent. Yeah. Pretty good batting average.
+Some well, yeah, some of them eighty some odd percent. That's a pretty good batting average.
 
 [00:36:14] John Anthony West:  
 Is it really as good as that? Yeah, certainly as good as that.
@@ -325,7 +328,7 @@ Sure. Well, I mean, if it was information that was basically telling us we're go
 If you feel about the tomb of Ramses, is there something new or some new discovery surrounding the tomb, John?
 
 [00:40:20] John Anthony West:  
-Well, no. This is - yes and no. I mean, obviously, this is a major tomb of the sons of Ramses II, the great pharaoh of the of the New Kingdom, supposedly I think fifty or sixty of his sons. He was very prolific individual. That that Ramses. I mean, it's one of the great ironies of modern history that or of modern advertising that Ramses, who had supposedly I think sixty six wives and one hundred and ninety children, had a condom named after him. But there's Madison Avenue for you. Anyway, Ramses, this huge tomb. I mean, gives you interesting the the Valley of the Kings, where they honeycombed every inch of this over the course of a hundred years, suddenly divulges what seems to be the biggest one of the biggest tombs ever discovered.
+Well, no. This is - yes and no. I mean, obviously, this is a major tomb of the sons of Ramses II, who was the great pharaoh of the of the New Kingdom, supposedly I think fifty or sixty of his sons. He was a very prolific individual. That that Ramses. I mean, it's one of the great ironies of modern history that or of modern advertising that Ramses, who had supposedly I think sixty six wives and one hundred and ninety children, had a condom named after him. But there's Madison Avenue for you. Anyway, Ramses, this huge tomb. I mean, gives you interesting the the Valley of the Kings, where they honeycombed every inch of this over the course of a hundred years, suddenly divulges what seems to be the biggest one of the biggest tombs ever discovered.
 
 [00:41:10] Art Bell:  
 Right.
@@ -333,7 +336,7 @@ Right.
 [00:41:10] John Anthony West:  
 What they find in there, in other words, if everything's been rifled, then no. It's I mean interesting historically. Here you have a great tomb that you know with inscriptions on the wall. Presumably, it's not going to teach them anything new. If they come in, if they come, if they find any any bit or piece of it that's unplundered, well then they might come up with all kinds of marvelous. Who knows? Gold, jewelry, and things of that sort. You know, similar to perhaps Tutankhamun's tomb. They don't seem to think that there's much chance of that. 
 
-From when I understand, from my points of view, even if they found that, well that's more of the same, and it's very interesting historically. Doesn't teach us anything new. To me, the interesting thing would be a text on astronomy or a text on mathematics or something like that. Well, who knows? I mean, you know, things are coming up all the time. So it's certainly a you know a major discovery and and something of of intense interest. But it I'd be surprised if it took our knowledge of Egypt any deeper or further. And that aspect of things, particularly the depth rather than the extent, that interests me.
+From what I understand, from my point of view, even if they found that, well that's more of the same, and it's very interesting historically. Doesn't teach us anything new. To me, the interesting thing would be a text on astronomy or a text on mathematics or something like that. Well, who knows? I mean, you know, things are coming up all the time. So it's certainly a you know a major discovery and and something of of intense interest. But it I'd be surprised if it took our knowledge of Egypt any deeper or further. And that aspect of things, particularly the depth rather than the extent, that interests me.
 
 [00:42:18] Art Bell:  
 All right, John. Hold on. We'll be right back to you. Rest for about four moments. When we come back, we're going to open the phone lines. So get ready. Questions about Egypt or earlier civilizations? They come next.
@@ -342,6 +345,7 @@ Simply pass it to you as the network passed it to me, Art. It says just a remind
 
 Remember, the issue will contain the photo of Hale-Bopp, the comet, a photo of Max, the crystal skull, and a large color photo of your studio, my studio, and a dynamite interview with Dr. John Mack from Harvard regarding alien abduction syndrome, among many other interesting items. Also, our subscription price increase goes into effect December first. In other words, call now. Now my guess would be, it's just a guess. I don't guarantee it that throughout the night tonight they will take orders for the newsletter. But I guarantee when dawn breaks, that's it. They couldn't get them into the computer before morning, so I'm making an assumption here. I would be dialing right now. Our newsletter is $29.95 per year, and you can get it by calling right now, as fast as you as your little fingers can move, 1-800-917-4278. That's 1-800-917-4278.
 
+[00:44:21] Art Bell:  
 Now back to our guest, John Anthony - John Anthony West. And John, I've got one question for you, and then we'll go to the phones.
 
 [00:44:29] John Anthony West:  
@@ -369,9 +373,9 @@ And that collects all of the information about when and where and how this happe
 
 And the Flem-Aths' book, When the Sky Fell, takes Hapgood's work, and then there's been a tremendous amount of of implementation of that theory over the course of the last twenty or thirty years. And it sounds ridiculous to say it that the Atlantis described at great length by Plato in his Timaeus is actually what now Antarctica, but it isn't. It sounds crazy, but it's not at all crazy. And my own geologists and I'm you know in contact with all sorts of lots of geologists who say, well, look, this is you know difficult to prove at the moment, but it really isn't. You know, this is not implausible, and the theory accounts for a number of things that are otherwise inexplicable, like the mammoth extinctions around 11,000 B.C. and so on. So I think, and then of course there's our famous chamber between the paws of the Sphinx. I, you know, I'd almost bet odds on that within the next four or five years we really do have, we have stuff so sure that there were these civilizations or at least a civilization back around 10,000 B.C. that it really gets accepted, you know, even by most bitter opponents at the moment.
 
-And then what are you going to do about that? I mean that went down almost certainly in a great geological cataclysm. Now the legends, if you if you look into the mythology, this is one piece of the puzzle. All the old myths and legends and so on. Now, a lot of them talk about Bible included, Old Testament, that you know through man's iniquity and you know you know evil and blah blah blah and sin, that the whole thing went kaput and so forth and so on. Now, okay, you look at this from a rationalist point of view, looks absurd.
+And then what are you going to do about that? I mean that went down almost certainly in a great geological cataclysm. Now the legends, if you if you look into the mythology, this is one piece of the puzzle. All the old myths and legends and so on. Now, a lot of them talk about Bible included, Old Testament, that you know through man's iniquity and you know you know evil and blah blah blah and sin, that the whole thing went kaput and so forth and so on. Now, okay, you look at this from a rationalist point of view, it looks absurd.
 
-However, from a totally other point of view, there's some very interesting work being done now by some very brainy guys at at Princeton and other other other universities. The next is an organization called the SSE, Society for Scientific Exploration, and Schoch, my geologist, myself, gave a lecture there. One of the presentations at a recent meeting, but these people are interested in they they're looking into and using very hard nosed scientific methods things like psychokinesis and and telepathy and so on and they're finding out using very delicate instrumentation that it is in fact possible and provable that that you can influence effectively the throw of the dice by will and by by thinking. Now, by extension, I mean this is a very delicate scientific experiment. You know, that shows itself up in very minute statistics, but the implications are enormous. In other words, how we think and how we feel and how we behave.
+However, from a totally other point of view, there's some very interesting work being done now by some very brainy guys at at Princeton and other other other universities. The next is an organization called the SSE, Society for Scientific Exploration, and Schoch, my geologist, and myself gave a lecture there. One of the presentations at a recent meeting, but these people are interested in they they're looking into and using very hard nosed scientific methods things like psychokinesis and and telepathy and so on and they're finding out using very delicate instrumentation that it is in fact possible and provable that that you can influence effectively the throw of the dice by will and by by thinking. Now, by extension, I mean this is a very delicate scientific experiment. You know, that shows itself up in very minute statistics, but the implications are enormous. In other words, how we think and how we feel and how we behave.
 
 [00:50:56] Art Bell:  
 Would it be your view that these these talents, psychic talents, are long forgotten or now developing?
@@ -386,7 +390,7 @@ I do. I'm. I'm. I'm a little iffy on channeling, John. I
 Don't know. I don't know either.
 
 [00:52:02] Art Bell:  
-Let's go to the phone here and see what we've got. East of the Rockies. You're on the air with John Anthony West. Hi.
+Let's go to the phone here and see what we've got. Okay, east of the Rockies. You're on the air with John Anthony West. Hi.
 
 [00:52:08] Caller 1 (Mike):  
 Hello.
@@ -401,7 +405,7 @@ This is Mike. I'm like.
 Good. Yes, Mike.
 
 [00:52:13] Caller 1 (Mike):  
-I'd like to ask your guest. Is he familiar with Richard Hoagland and some of his theories?
+I'd like to ask your guest if he's familiar with Richard Hoagland and some of his theories?
 
 [00:52:18] John Anthony West:  
 Yeah, very much so. Sure.
@@ -436,7 +440,7 @@ I'm in Boise.
 Boise, Idaho. Okay, all right, go ahead.
 
 [00:54:38] Caller 2:  
-Yeah, made a statement earlier about the Egyptians not keeping track of history, and I think that was an inaccurate statement because it was either the first or second Caesar, and they did hieroglyphs on, and one of the hieroglyph pictorial about him going up into the heavens aboard a spaceship. I want to know if he heard of this or who.
+Yeah, I made a statement earlier about the Egyptians not keeping track of history, and I think that was an inaccurate statement because it was either the first or second Caesar, and they did hieroglyphs on, and one of the hieroglyph pictorial about him going up into the heavens aboard a spaceship. I want to know if he heard of this or who.
 
 [00:55:02] John Anthony West:  
 Wait a minute, wait. The first or the second Caesar?
@@ -451,7 +455,7 @@ Now went up into the heavens in a spaceship? Yeah. No, wait, hold on. One, if it
 No, maybe it was the pharaoh then.
 
 [00:55:29] John Anthony West:  
-Yeah, but they're not. an interesting point, actually, because the pharaoh after death, his soul goes as the exact language as his soul becomes a star and travels across the sky in the company of Ra, who's basically the sun in his boat of millions of years. Now, if you take this literally that he went up there in a spaceship, you can do it that way. But you see that the hieroglyphs themselves translation is rather difficult. Now, do they mean that symbolically? That, in other words, that his spiritual body went up there, or do they mean it literally that it went up there as we as we say?
+Yeah, but they're not. It's an interesting point, actually, because the pharaoh after death, his soul goes as the exact language as his soul becomes a star and travels across the sky in the company of Ra, who's basically the sun in his boat of millions of years. Now, if you take this literally that he went up there in a spaceship, you can do it that way. But you see that the hieroglyphs themselves translation is rather difficult. Now, do they mean that symbolically? That, in other words, that his spiritual body went up there, or do they mean it literally that it went up there as we as we say?
 
 [00:56:06] Art Bell:  
 Yes, as we imagine our spiritual selves to travel.
@@ -525,7 +529,7 @@ All right, all right. We'll be right back. This is C B C.
 Mexico and so on, mainly Mexico, are certainly newer than the ones in Egypt, and they're they use they're they use a very different geometry and mathematics, and yet there are numerical relationships. My my sense of it is that is that both stem... there's not a direct connection, I think, between Egypt and and that earlier pre-Maya Mayan or pre-Mayan civilization, but I think both probably stem from a common source, and which which I think is that Atlantean civilization that went down around 10,000 B.C. Because there are enough parallels in the way that they use geometry and mathematics to make me think that the same order of knowledge is there, but not a direct connection. In other words, ancient Egyptians didn't go over and colonize Mexico and then subsequently build their pyramids in a totally different way, even though their pyramids.
 
 [01:04:23] Art Bell:  
-Sorry, one more and then back the phone. Please ask your guest how he views the work of Zecharia Sitchin. It seems very relevant to his area of expertise. That's from Portland.
+Sorry, one more and then back to the phone. Please ask your guest how he views the work of Zecharia Sitchin. It seems very relevant to his area of expertise. That's from Portland.
 
 [01:04:35] John Anthony West:  
 Okay. Well, it's sort of relevant. I think Sitchin. I think Sitchin is is definitely on to something. With, I mean, particularly in dating the pyramids and the Sphinx as older and so on. His extraterrestrial contact theory, I think, probably has something to it too. However, see, I'm not a Sumerologist and an Assyriologist, so when he's talking about Sumeria and Assyria, I'm not in a position to. I'm not in a position to argue. However, when he's talking about Egypt, it seems to me, without going into specifics here, we don't have enough time on a thing like on a on a radio show. It seems to me that he's he's making the the data conform to what he wants it to say. Beyond that, he's effectively what I call a galactic materialist. In other words, the beings from outer space, as it were, are just smarter and even more malignant people than ourselves, and have colonized us to be slaves for them. And there is no higher consciousness, there is no meaning, there is no destiny. And quite frankly, though I respect his work in many ways, I find his philosophy and his conclusions repellent.
@@ -564,7 +568,7 @@ All right. Speaking from personal experience, I think that can be gauged. And ag
 All right.
 
 [01:07:27] Caller 3 (Karen):  
-All right. I had a a family member in whom I was talking well, rather deeply with about a family problem, and in order to get a dramatic response from him, a yes or a no, a very direct response, I had to word a question I had to ask about another family member and say it in such a way that I would get the right response. You know, from the heart is what I was looking for, and so I had to be a bit abrupt and curt. But I said it, and then the person sat very calmly. But this dark brown eyed person, his eyes flashed blue, and then he was very calm and serene. And instead of getting a very verbal answer back, he was very quiet and got up and walked out of the room and came back and his whole personality had changed. I did. I've never seen this happen before, where the brown eyes turned blue, but I knew there was something that was emitted there in response. And so several days later, I happened to pick up a book by Nikola about Nikola Tesla's life.
+All right. I had a a family member in whom I was talking well, rather deeply with about a family problem, and in order to get a dramatic response from him, a yes or a no, a very direct response, I had to word a question I had to ask about another family member and say it in such a way that I would get the right response. You know, from the heart is what I was looking for, and so I had to be a bit abrupt and curt. But I said it, and then the person sat very calmly. But this dark brown eyed person, his eyes flashed blue, and then he was very calm and serene. And then instead of getting a very verbal answer back, he was very quiet and got up and walked out of the room and came back and his whole personality had changed. I did. I've never seen this happen before, where the brown eyes turned blue, but I knew there was something that was emitted there in response. And so several days later, I happened to pick up a book by Nikola about Nikola Tesla's life.
 
 [01:08:38] John Anthony West:  
 Oh yeah.
@@ -582,7 +586,7 @@ Okay, the evolution of things from the spirit and all this. Okay, Nikola Tesla h
 All right. Well, thank you. Crystal Gayle sang about brown eyes turning blue too. Any response to that? Make anything out of that more than I did?
 
 [01:09:29] John Anthony West:  
-No, it was very interesting, but it it's not actually germane to the question of evolution or has that been or hasn't that been? I mean, it's interesting in the sense that there are moments of higher consciousness, and if that reflects in eyes that are brown turning blue, well, so be it.
+No, it was very interesting, but it it's not actually germane to the question of evolution or has there been or hasn't there been? I mean, it's interesting in the sense that there are moments of higher consciousness, and if that reflects in eyes that are brown turning blue, well, so be it.
 
 [01:09:45] Art Bell:  
 Are there? Do you think that, arguably, there are more moments now of increased consciousness or fewer? And our great technological civilization-boy, we've got cellular phones, television, we've got the internet, we've got the web, we've got all of this-is this masking it and hiding it and causing us to not raise our level of consciousness as we should in quiet contemplation and obscuring a message that we ought to be getting right now?
@@ -590,13 +594,13 @@ Are there? Do you think that, arguably, there are more moments now of increased 
 [01:10:21] John Anthony West:  
 Good question. Actually, yes and no. I would say the technology in and of itself is deadening. In other words, anything that does something for you that you don't do yourself, you know, a one, a power mower doesn't build up muscle, but a push mower does. Anything that the machine does for you is something you're not doing yourself. On the other hand, suddenly there is access to the whole world of knowledge, stuff that absolutely, I mean, a hundred years ago things weren't available at all. I mean, you just couldn't find them. Now a press of a button puts you in touch with a whole world of stuff that simply wasn't available before.
 
-So, in other words, if technology is understood as not a means, an end in itself, but a means toward an end, I mean, I'm from being sort of a really a neo-Luddite myself 30 years ago, I've now become pretty technophilic in the sense that, I mean, I really think that the stuff is there to be used, and if it's used intelligently, it does open means of doing things. It doesn't. Still, anything that's of any value is something that you have to do yourself. No, no machine will teach you to play the violin or do a martial art.
+So, in other words, if technology is understood as not a means, an end in itself, but a means toward an end, I mean, I'm from being sort of a really a neo-Luddite myself 30 years ago, I've now become pretty technophiliac in the sense that, I mean, I really think that the stuff is there to be used, and if it's used intelligently, it does open means of doing things. It doesn't. Still, anything that's of any value is something that you have to do yourself. No, no machine will teach you to play the violin or do a martial art.
 
 [01:11:38] Art Bell:  
 So you're not saying here. You're not saying good or evil. You're saying both.
 
 [01:11:43] John Anthony West:  
-I'm not. I'm saying actually neither. In other words, if it's, it's a, it's a, it's a, it's a means toward an end. If it's used intelligently, it facilitates things. But if it if it if it simply something if it if it I mean obviously what's communicated is what counts. If it's rubbish is communicated, well, then that's what you're going to get. I mean, what do they say? What is it? Garbage in, garbage out.
+I'm not. I'm saying actually neither. In other words, if it's, it's a, it's a, it's a, it's a means toward an end. If it's used intelligently, it facilitates things. But if it if it if it simply something if it if it I mean obviously what's communicated is what counts. If it's rubbish is communicated, well, then that's what you're going to get. I mean, what does it say? What is it? Garbage in, garbage out.
 
 [01:12:06] Art Bell:  
 That's what they say.
@@ -626,7 +630,7 @@ Hold on a minute. Secrets of the Great Pyramid, Peter Tompkins' book.
 Yes.
 
 [01:12:59] John Anthony West:  
-Mmm. I don't know who he's talking about there. That says one, it wasn't faced with granite, faced with limestone. That's anyway the Great Pyramid. Nobody's sure that the it's thought that the the very top of it, the pyramidion as it's called, had a coating of electrum, which is an amalgam of gold and silver. Yes. Now the question was, would that what? Could repeat the question again.
+Mmm. I don't know who he's talking about there. That says one, it wasn't faced with granite. It's faced with limestone. That's anyway the Great Pyramid. Nobody's sure that the it's thought that the the very top of it, the pyramidion as it's called, had a coating of electrum, which is an amalgam of gold and silver. Yes. Now the question was, would that what? Could repeat the question again.
 
 [01:13:25] Caller 4:  
 Well, I I just wondered if you had any information on that. I guess the assumption was that it was at one time some form of radio, for lack of a better word, radio transmitter.
@@ -661,10 +665,10 @@ Ah, yeah, John. This is Transformer from Montana. I get the Scallion newsletter,
 All right.
 
 [01:16:14] John Anthony West:  
-Hard to say, actually. I mean, you know, in in a sense, I would I would agree it is some sort of a time machine. But depends on what sense you mean. A crystal that moveable. We don't know about a crystal. There is it there? Was it there? Impossible to say. you know. I I simply can't. There's no answer to questions like that until, from my point of view, until you can actually demonstrate that.
+Hard to say, actually. I mean, you know, in in a sense, I would I would agree it is some sort of a time machine. But it depends on what sense you mean. A crystal that's movable? You don't know about a crystal. There is it there? Was it there? Impossible to say. you know. I I simply can't. There's no answer to questions like that until, from my point of view, until you can actually demonstrate that.
 
 [01:16:38] Art Bell:  
-All right, your sense is though that I think you said the next three or four year time period there will be great new discoveries.
+All right, your sense is though that I think you said in the next three or four year time period there will be great new discoveries.
 
 [01:16:46] John Anthony West:  
 Yeah, I'm pretty sure there will be. Actually, I mean, just even even I mean, our work is, you know, is very in a way, even though it it kind of blows all of history out out the window, it's very orthodox. It's geology and geophysics, and you know, very hard nosed science. And of course, if we find the object, if we get into that chamber between the poles of the things, and we actually find something that that the opposition cannot deny, that in and of itself blows all of history out out
@@ -678,7 +682,8 @@ We're at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1
 [01:18:03] Art Bell:  
 The only number not given there was the east of the Rockies number. Anywhere is 1-800-825-5033. That's 1-800-825-5033.
 
-Back to our guest now, an Egyptologist, Me West John. Just before we take any more calls, I assume you haven't done it, so I'm going to try and make you do it here. You probably got books. I know you've got book. You've got videotapes.
+[01:18:39] Art Bell:  
+Back to our guest now, an Egyptologist, Mr. West. John, just before we take any more calls, I assume you haven't done it, so I'm going to try and make you do it here. You've probably got books. I know you've got a book. You've got videotapes.
 
 [01:18:54] John Anthony West:  
 Yeah, I do indeed.
@@ -701,7 +706,13 @@ And there you can get either of my books: "The Serpent in the Sky," which is sym
 How much? How much? How much, John, is the videotape?
 
 [01:20:12] John Anthony West:  
-Videotape is, I think I'm not sure. It's either $24.95 or $29.95. I'm not sure. One or the other. What's the buzz?
+Videotape is, I think I'm not sure. It's either $24.95 or $29.95.
+
+[01:20:19] Art Bell:  
+All right.
+
+[01:20:19] John Anthony West:  
+I'm not sure. One or the other. What's the buzz?
 
 [01:20:21] Art Bell:  
 They can find out. 1-800, 1-800-508-0558. Operator A as in alpha.
@@ -776,7 +787,7 @@ And maybe take it further, but that is the word from one person that's working o
 All right. Yes.
 
 [01:21:49] Caller 6 (Mark):  
-And they say this thing is three thousand miles across, or something. Now, seems like something you know, like Halley's Comet, that comes through every, I don't know how how often. Wouldn't something this big have come through before?
+And they say this thing is three thousand miles across, or something. Now, it seems like something you know, like Halley's Comet, that comes through every, I don't know how how often. Wouldn't something this big have come through before?
 
 [01:22:01] Art Bell:  
 Oh yes,
@@ -790,7 +801,7 @@ There are there are present estimates of two- to three-thousand-year orbit.
 [01:22:10] John Anthony West:  
 Yeah. Yeah. Yeah. It's not you know it's not impossible. I mean, Pluto is whatever it is, three hundred and sixty some odd years, and they never would have discovered Pluto without you know without fairly major telescopes. So yes, I mean that's not the part of. I have no argument about that. In other words, that's there to be demonstrated. I mean, I can't say yes or no, myself.
 
-Really, as far as Sitchin is concerned, it's his it's his materialistic philosophy that I'm that I'm opposed to. Plus the fact that when it gets to Egypt, he's fudging sometimes. I mean, he's taking data, and not difficult to do this in scholarship. And and unless you're really deeply involved with the subject, it looks as though it's bona fide. And if you know the text that he's talking about well enough, you can say, well, no, he's twisting it to make it do such and such. Velikovsky does the same sort of thing. But of course, so do the so do the absolutely orthodox people. They're doing it all the time.
+Really, as far as Sitchin is concerned, it's his it's his materialistic philosophy that I'm that I'm opposed to. Plus the fact that when it gets to Egypt, he's fudging sometimes. I mean, he's taking data, and it's not difficult to do this in scholarship. And and unless you're really deeply involved with the subject, it looks as though it's bona fide. And if you know the text that he's talking about well enough, you can say, well, no, he's twisting it to make it do such and such. Velikovsky does the same sort of thing. But of course, so do the so do the absolutely orthodox people. They're doing it all the time.
 
 [01:23:12] Art Bell:  
 What about - what about John Anthony West?
