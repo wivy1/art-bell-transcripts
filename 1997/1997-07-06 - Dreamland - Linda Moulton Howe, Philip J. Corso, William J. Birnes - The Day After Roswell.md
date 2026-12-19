@@ -62,7 +62,7 @@ I was a, I was an intelligence officer, and I was known to have a good retention
 Huh.
 
 [00:17:58] Philip J. Corso:  
-No ears, no nose, no mouth. Slits on it, and the eyes were large, standard, large compared to our eyes, but not great large eyes. The arms were sort of spindly, and the legs were sort of spindly.
+No ears, no nose, no mouth. Slits on it, and the eyes were large, slanted, large compared to our eyes, but not great large eyes. The arms were sort of spindly, and the legs were sort of spindly.
 
 [00:18:13] Art Bell:  
 How big would you say this creature was?
@@ -142,7 +142,7 @@ Yes, and it's exactly what I was leading to for Mr. Birnes to explain how this c
 [00:22:33] Art Bell:  
 Excellent. We will pick up on that point with William J. Birnes when we return. I'm Art Bell. My guests are Linda Moulton Howe, Colonel Philip J. Corso retired, and William J. Birnes, and we'll all be right back.
 
-[00:28:29] Ross Mitchell:  
+[00:28:29] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255. First-time callers, area code 702-727-1222, or the Wild Card line at 702-727-1295. This is the CBC Radio Network.
 
 [00:28:56] Art Bell:  
@@ -292,7 +292,7 @@ We believe that there's a real possibility that China and the Riadys and the Lip
 [00:57:34] Russ Rothman:  
 Burton was on Fox News Sunday. This is USA Radio News. There's more information on the tainted donated blood in several states: Arkansas, Oklahoma, Louisiana, Alabama, Mississippi, and Texas. The CDC is concerned that the blood may be infected with a tick-borne illness. Dr. Stephen Graves is at St. Edward Mercy Medical Center in Arkansas, and he says symptoms need to be recognized as early as possible. Was donated by 385 U.S. servicemen and women at Fort Chaffee, Arkansas, over the past six weeks. In South Lebanon today, as battleguerrillas and the Israeli troops traded artillery rounds and Israeli airstrikes hit several encampments, in the West Bank town of Hebron it was quiet today after a full week of violent protests. Infighting in the prime minister's camp continues as well. This is USA Radio
 
-[01:00:33] Ross Mitchell:  
+[01:00:33] Ross Mitchell (recording):  
 We continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. First-time callers, area code 702-727-1222, or the Wild Card line at area code 702-727-1295. Now again, here's Art Bell.
 
 [01:01:02] Art Bell:  
@@ -350,7 +350,7 @@ Yes.
 And what did you find, and how did your own words, sir?
 
 [01:10:14] Philip J. Corso:  
-Yes. Well, just let me go back a little bit. General Trudeau said he's going to send for me. He told me this. He came over to visit Germany, and when I came back, he sent for me, and the chief personnel called me. I ran to General Trudeau and I said, General Birdfield. And yes, he said, watch things for me. They feel the rest don't understand. And that is what General Birdfield just described to you what he meant really. So he made me his special assistant. Then about oh, I'd say a week or ten days passed, and I was appointed on the technology division. When I moved into the technology division, just shortly after that, General Trudeau called me and said, I'm delivering a file cabinet to you. He said, you're going through it, and you start working up a plan of action and recommendations to me,
+Yes. Well, just let me go back a little bit. General Trudeau said he's going to send for me. He told me this. He came over to visit Germany, and when I came back, he sent for me, and the chief of personnel called me. I ran to General Trudeau and I said, General Birdfield. And yes, he said, watch things for me. They feel the rest don't understand. And that is what General Birdfield just described to you what he meant really. So he made me his special assistant. Then about oh, I'd say a week or ten days passed, and I was appointed on the technology division. When I moved into the technology division, just shortly after that, General Trudeau called me and said, I'm delivering a file cabinet to you. He said, you're going through it, and you start working up a plan of action and recommendations to me,
 
 [01:11:10] Art Bell:  
 Without telling you what was in it.
@@ -547,7 +547,7 @@ Now that is a strange little story here, an interesting little story. So what di
 [01:22:28] Art Bell:  
 All right, Colonel. Hold it right there for a moment. We're going to take a break here at the bottom of the hour. My oh my, Colonel Philip J. Corso retired, along with William J. Birnes, who co-authored The Day After Roswell, and of course Linda Moulton Howe. I'm Art Bell from an area near Dreamland. This is Dreamland.
 
-[01:28:33] Ross Mitchell:  
+[01:28:33] Ross Mitchell (recording):  
 You're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255. First-time callers, area code 702-727-1222, or the Wild Card line at 702-727-1295. This is the CBC Radio Network.
 
 [01:28:55] Art Bell:  
@@ -862,7 +862,7 @@ Clearly, if you've got questions of foreign involvement, foreign illegal foreign
 [01:58:42] Russ Rothman:  
 And in the House, the Governmental Reform and Oversight Committee continues to probe the financial illegality in campaign financing. Indiana's Republican Dan Burton heads up that committee. Lawmakers returned to Capitol Hill Monday, ending a week-long July 4th holiday break. The Republican leadership in the House believes the long-awaited tax cut bill for middle Americans will be finalized in seven to ten days. This is the USA Radio Network.
 
-[02:00:32] Ross Mitchell:  
+[02:00:32] Ross Mitchell (recording):  
 We continue with your calls on Dreamland with Art Bell. Call right now, toll free at 1-800-618-8255. First-time callers, area code 702-727-1222, or the Wild Card line at area code 702-727-1295. Now again, here's Art Bell.
 
 [02:01:02] Art Bell:  
@@ -1030,7 +1030,7 @@ Not something bulky and big which he can't wear. And has to carry. He has to put
 [02:22:25] Art Bell:  
 All right, Colonel. We've got to hold it there for a moment. Stand by. We'll get back to you, Colonel Philip J. Corso. You know, it's hard to know what to say to this kind of information, excepts. Oh my God. I'm Art Bell on Independence Day weekend. It's a good weekend for this sort of thing, eh? This is CBC.
 
-[02:28:32] Ross Mitchell:  
+[02:28:32] Ross Mitchell (recording):  
 You're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255. First-time callers, area code 702-727-1222, or the Wild Card line at 702-727-1295. This is the CBC Radio Network.
 
 [02:28:56] Art Bell:  
