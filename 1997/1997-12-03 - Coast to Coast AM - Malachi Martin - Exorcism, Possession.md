@@ -77,7 +77,13 @@ That is absolutely remarkable. Now, what is the modern Church's attitude with re
 It depends on the modern churchmen, the certainly the present Holy Father does not consult, has not gotten, does not consult astrologers. The there is nothing inherently against Catholic teaching or Catholic faith in astrology, provided that you see it all beneath the hand of God, because again the Catholic doctrine is that God can manifest His will and tell you what to do in your life through various material happenings, and one of them is the arrangement of the planets. So there's nothing against faith. What is would be against faith is one placed all one's trust in that and relied on that to be the deciding factor about life and death, and that's forbidden.
 
 [00:04:40] Art Bell:  
-That nevertheless seems to be a very liberal interpretation. Yes, it is, particularly for popes of many years ago.
+That nevertheless seems to be a very liberal interpretation.
+
+[00:04:44] Malachi Martin:  
+Yes, it is.
+
+[00:04:44] Art Bell:  
+Particularly for popes of many years ago.
 
 [00:04:47] Malachi Martin:  
 I know for hundreds of years, ah, hundreds of years, literally. Certainly, you could say that between, say, as a cliche, date twelve hundred, and say, middle of the sixteen hundreds, it was very common, very common.
@@ -1807,7 +1813,13 @@ You really are missing something, though. She actually took steps, and what I as
 It's feasible. It's feasible. The case is an extraordinary thing. The genuine Luciferians and Satanists you meet, they look forward to hell.
 
 [01:45:28] Art Bell:  
-She did. She absolutely did. It was one of the most unnerving interviews I've ever done my whole life. Father, we're at the top of the hour. You good for one last hour?
+She did. She absolutely did. It was one of the most unnerving interviews I've ever done my whole life.
+
+[01:45:34] Malachi Martin:  
+They really do.
+
+[01:45:35] Art Bell:  
+Father, we're at the top of the hour. You good for one last hour?
 
 [01:45:39] Malachi Martin:  
 Certainly.

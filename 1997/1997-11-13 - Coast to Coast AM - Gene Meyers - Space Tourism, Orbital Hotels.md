@@ -38,7 +38,13 @@ Right. So when they were designing the shuttles back in the mid seventies, early
 So you would have a dozen 747s.
 
 [00:11:37] Gene Meyers:  
-You'd have, as in effect, a dozen 747s sort of welded into a circle. It wouldn't quite be welded, but you could picture it that way. Sure. And it'd be a rigid ring. You'd have two more of these external tanks going through the center of this wheel, the way an axle goes through a wheel, and then you'd have between four and eight spokes ran from the center, these two central external tanks out to the ring itself. So the ring would slowly rotate, one or two revolutions per minute, and the central column would be broken up into cabins that would be zero g cabins for the tourism industry. So if you lived out in the ring, or if you say spent the night out in the ring,
+You'd have, as in effect, a dozen 747s sort of welded into a circle. It wouldn't quite be welded, but you could picture it that way.
+
+[00:11:45] Art Bell:  
+Sure.
+
+[00:11:46] Gene Meyers:  
+And it'd be a rigid ring. You'd have two more of these external tanks going through the center of this wheel, the way an axle goes through a wheel, and then you'd have between four and eight spokes ran from the center, these two central external tanks out to the ring itself. So the ring would slowly rotate, one or two revolutions per minute, and the central column would be broken up into cabins that would be zero g cabins for the tourism industry. So if you lived out in the ring, or if you say spent the night out in the ring,
 
 [00:12:25] Art Bell:  
 You would have artificial gravity.
@@ -608,7 +614,13 @@ Sure.
 So the shipyards could actually build the external tanks. There's nothing magical about it. It's a pretty straightforward construction thing, and they could add these little these aft cargo carriers, you know, that I was talking about the little sort of a trunk that goes in the end. Right. They could build those whole structures actually for quite a bit less than Martin Marietta is charging. They're selling their tanks now for about forty million each. The shipyards could build them for half that price with all the electronics, you know, and all that built into it. And then of course they would be in a very good position to design the life support system for the whole station because they have to worry about you know plumbing and electrical things on the cruise ships and the in the you know the submarines and that that they do.
 
 [01:14:57] Art Bell:  
-Gene, you're on the air right now. Everywhere NASA is, yes. What kind of reaction do you think that you would get, or maybe you already know, because I'm sure you have talked to some people at NASA about this.
+Gene, you're on the air right now. Everywhere NASA is. 
+
+[01:15:01] Gene Meyers:  
+Yes.
+
+[01:15:03] Art Bell:  
+What kind of reaction do you think that you would get, or maybe you already know, because I'm sure you have talked to some people at NASA about this.
 
 [01:15:12] Gene Meyers:  
 Well,

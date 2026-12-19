@@ -692,7 +692,13 @@ Hey, how's it going, Art?
 Okay.
 
 [00:57:26] Caller 5 (Tony):  
-Hey, how's it going, William? Hi. My name is Tony. I'm calling from Las Vegas, KXNT. Right.
+Hey, how's it going, William?
+
+[00:57:27] Art Bell:  
+Hi.
+
+[00:57:28] Caller 5 (Tony):  
+My name is Tony. I'm calling from Las Vegas, KXNT. Right.
 
 [00:57:31] William Henry:  
 Tony.

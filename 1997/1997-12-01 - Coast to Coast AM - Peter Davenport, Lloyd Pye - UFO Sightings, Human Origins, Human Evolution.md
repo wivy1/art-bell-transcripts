@@ -521,7 +521,13 @@ Well, I've been on for years. Yes, it is a subject we have covered.
 Fabulous. Can you tell me the date and can I get a copy of that that show?
 
 [00:43:49] Art Bell:  
-Ah, let's see. No, offhand, I can't tell you the date. We're dealing with years and years here. Okay. But I will try and come up with it and get it on the air.
+Ah, let's see. No, offhand, I can't tell you the date. We're dealing with years and years here.
+
+[00:43:55] Lloyd Pye:  
+Okay.
+
+[00:43:56] Art Bell:  
+But I will try and come up with it and get it on the air.
 
 [00:43:59] Caller 7 (Robert):  
 Okay. And one more thing. Have you ever had anyone on your show regarding the HIV/AIDS fraud?
@@ -1694,7 +1700,13 @@ I'm not a scientist, and I don't have scholarship in this area. I've only read M
 All right. Well, very good. I thank you for the call, and it's too bad we could not get down to specifics. But if you have any of your friends who can, have them call. That's what we're here for. Wildcard line, you're on the air with Lloyd Pye. Hello.
 
 [03:04:16] Caller 19 (Paul):  
-Yes. Good morning. Good morning. This is Paul in Philadelphia. Hello, Mister Pye.
+Yes. Good morning.
+
+[03:04:17] Art Bell:  
+Good morning.
+
+[03:04:17] Caller 19 (Paul):  
+This is Paul in Philadelphia. Hello, Mister Pye.
 
 [03:04:19] Lloyd Pye:  
 Hello. How are you, Paul?

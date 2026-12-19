@@ -1613,7 +1613,13 @@ All right.
 Because you know there are some solutions that we can use and some technology that's right on the horizon, that came right out of this same study.
 
 [01:56:19] Art Bell:  
-All right, my friend, listen, we're out of time, but I thank you. It has been extremely educational, and personally, I think you're dead flat on the mark. So keep it up, and we'll have you back, Charles. Thank you. Okay. Take care.
+All right, my friend, listen, we're out of time, but I thank you. It has been extremely educational, and personally, I think you're dead flat on the mark. So keep it up, and we'll have you back, Charles. Thank you.
+
+[01:56:31] Charles Cagle:  
+Okay.
+
+[01:56:31] Art Bell:  
+Take care.
 
 [01:56:32] Charles Cagle:  
 Good day.

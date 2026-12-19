@@ -338,7 +338,13 @@ You learned a procedure which led to a change in brainwave state.
 Right.
 
 [00:38:09] Tom Danley:  
-Then there was biofeedback that monitored your brainwaves and gave you a better access to what you were doing, and would allow you to change states much quicker than learning meditation routine. One of the things that's popular right now are the what they call light and sound machines that have headphones and glasses with lights in them. That's right. And the idea with that is you, excuse me, present your brain with a stimulus that it just can't ignore, and you're sort of taken on a meditation ride.
+Then there was biofeedback that monitored your brainwaves and gave you a better access to what you were doing, and would allow you to change states much quicker than learning meditation routine. One of the things that's popular right now are the what they call light and sound machines that have headphones and glasses with lights in them.
+
+[00:38:35] Art Bell:  
+That's right.
+
+[00:38:37] Tom Danley:  
+And the idea with that is you, excuse me, present your brain with a stimulus that it just can't ignore, and you're sort of taken on a meditation ride.
 
 [00:38:51] Art Bell:  
 And so that that is in essence what occurs inside the sarcophagus, inside the king's chamber itself, is of an altered state is produced even by the natural forget the Tom Danley equipment Sonics and all the rest of it by this a subtle but very interesting frequency combination.
@@ -563,7 +569,13 @@ Right at the end. Right.
 And I think people that have gotten that tape will have heard it. It just gives you some small hint as to what happens when you're actually there.
 
 [01:11:00] Art Bell:  
-There's also the sound of the F sharp flute. Yes. Which was very interesting. I just think it is a it would be a remarkable experiment to do. Now I understand it would take probably lab conditions. It would take the right kind of reflectors and very specific speaker systems producing low low frequency amplification and all the rest of it. But it sure would be worth a try.
+There's also the sound of the F sharp flute.
+
+[01:11:04] Boris Said:  
+Yes.
+
+[01:11:06] Art Bell:  
+Which was very interesting. I just think it is a it would be a remarkable experiment to do. Now I understand it would take probably lab conditions. It would take the right kind of reflectors and very specific speaker systems producing low low frequency amplification and all the rest of it. But it sure would be worth a try.
 
 [01:11:32] Tom Danley:  
 Yeah, I certainly. I'm gonna.
@@ -644,7 +656,13 @@ If people built them, all right,
 Yeah.
 
 [01:14:55] Art Bell:  
-All right, Tom, my friend. Then at that this point, then I think I'm going to thank you, and I'm going to continue with Boris, and I'm going to look forward to hearing from you when you come back after this next trip. Okay, Tom. Thank you.
+All right, Tom, my friend. Then at that this point, then I think I'm going to thank you, and I'm going to continue with Boris, and I'm going to look forward to hearing from you when you come back after this next trip.
+
+[01:15:05] Tom Danley:  
+Okay.
+
+[01:15:06] Art Bell:  
+Tom. Thank you.
 
 [01:15:07] Tom Danley:  
 Good night. All thanks.
@@ -752,7 +770,13 @@ Oh, okay. Oh, well, that wouldn't be really the hundredth monkey.
 Well, no. But what I'm saying is, it could. There are lots of different potential explanations. But what I want to know is how come the American, the Native Americans, had the same knowledge of resonance, apparently, that the Egyptians did, and managed to produce it with a piece of carved wood, where the Egyptians were producing it with two and a half million blocks of stone. I want to know how come there is that correlation. That can't be a coincidence, and that's what I think we have to study. And bear in mind, as I keep saying, I'm a humble filmmaker. I make documentaries. I'm trying to get guys like Tom Danley and Dobecki and Bob Schoch and some of these men of letters, some of these brilliant scientists, to work on these problems. I don't have an answer, but I think I'm pointing out a relationship that demands some sort of study.
 
 [01:23:42] Art Bell:  
-All right, you're going back to Egypt, and last time you were on, we had the long discussion about the involvement with Schor and all the rest of it going over there. Right. You're kind of on your own now.
+All right, you're going back to Egypt, and last time you were on, we had the long discussion about the involvement with Schor and all the rest of it going over there.
+
+[01:23:50] Boris Said:  
+Right.
+
+[01:23:51] Art Bell:  
+You're kind of on your own now.
 
 [01:23:53] Boris Said:  
 Well, yes. Here's what I'm hoping to do, as you know, and you've certainly been very helpful, and I hope later I can sneak in an 800 number. We've been selling these tell-all tapes, which are basically a compilation of what I've done in Egypt and where we are today. And we are hoping that enough people are going to buy these tapes to allow us to go back to Egypt and persuade the Egyptian government to open this tunnel themselves, not the Schor Foundation or Florida State University or Boston College or anyone like that, but the Egyptian Antiquities Department, University of Cairo, whatever. We're going to try and persuade them to open this tunnel because so many thousands of people want to know. And hopefully we'll have permission to do a co-production on a film over there, which will bring this news to the world. It's two and a half meters of already disturbed earth that we've got to penetrate to see if this tunnel exists, and I'm hoping we're going to get permission. I'm hoping to go there in December and speak with the new minister of the new secretary of the Antiquities Council and the minister of culture to get this permission.
@@ -1427,7 +1451,13 @@ Hello. Hello, this is Karen in Houston. How are you, Art?
 Fine.
 
 [02:36:56] Caller 6 (Karen):  
-All right. I've got a question for you, gentlemen, and a little bit of a statement intermingled in here. Sure. Okay, you answered part of it just now when you said that Dr. Hawass was there in Virginia Beach. What kind of credit does he give Edgar Cayce for his comments and insight into the pyramids and the Sphinx? I mean, if he's a believer, more or less, then he would understand, you know, that in the earlier Cayce writings, also, he said that the pyramid was a place of initiation.
+All right. I've got a question for you, gentlemen, and a little bit of a statement intermingled in here.
+
+[02:37:00] Art Bell:  
+Sure.
+
+[02:37:01] Caller 6 (Karen):  
+Okay, you answered part of it just now when you said that Dr. Hawass was there in Virginia Beach. What kind of credit does he give Edgar Cayce for his comments and insight into the pyramids and the Sphinx? I mean, if he's a believer, more or less, then he would understand, you know, that in the earlier Cayce writings, also, he said that the pyramid was a place of initiation.
 
 [02:37:27] Art Bell:  
 Yes. I really think my answer is I don't think Zahi has a lot of respect for that, but I can't speak for Boris. Boris?
@@ -1508,7 +1538,16 @@ Hello, this is Walter in West Chicago. Good morning.
 Oh, West Chicago. Hi, Walter.
 
 [02:42:34] Caller 8 (Walter):  
-Yeah, you want the secret to the pyramids? Yes. Yes, we do. The secret is the seven chords of ancient scriptures. You know what a chord is? Yes. A tone. A I know you can do a chord on a piano. Yeah, right. That I was told that's the secret to the pyramid. The seven chords of the ancient scriptures, and that that would that would be the answer to your problem.
+Yeah, you want the secret to the pyramids?
+
+[02:42:37] Boris Said:  
+Yes.
+
+[02:42:37] Art Bell:  
+Yes, we do.
+
+[02:42:38] Caller 8 (Walter):  
+The secret is the seven chords of ancient scriptures. You know what a chord is? Yes. A tone. A I know you can do a chord on a piano. Yeah, right. That I was told that's the secret to the pyramid. The seven chords of the ancient scriptures, and that that would that would be the answer to your problem.
 
 [02:43:01] Art Bell:  
 Well, that would be off into the category of the acoustic expert, and I wouldn't be able to answer that. You know anything about that, Boris?
@@ -1727,7 +1766,13 @@ Yes, I have.
 All right. Oh, great. Do you remember the part where the question was asked of Jodie Foster? Is this worth dying for? The opportunity to go on that machine. Right. Is the opportunity to go down that tunnel and find out what might be in that chamber worth dying for?
 
 [02:58:23] Boris Said:  
-Of course. Of course, because it hasn't been proved to me yet that dying is anything other than another life experience. I mean, I've lived my whole life not so much in, you know, with no regard for the possibility of dying. But I think that death is only a catastrophe in a three dimensional world. And if we're in a three dimensional world, then I might just as well be dead because it can't be a three dimensional world. Ask Michio.
+Of course. Of course, because it hasn't been proved to me yet that dying is anything other than another life experience.
+
+[02:58:32] Art Bell:  
+Okay.
+
+[02:58:33] Boris Said:  
+I mean, I've lived my whole life not so much in, you know, with no regard for the possibility of dying. But I think that death is only a catastrophe in a three dimensional world. And if we're in a three dimensional world, then I might just as well be dead because it can't be a three dimensional world. Ask Michio.
 
 [02:58:56] Art Bell:  
 Well, that that is absolutely correct. West of the Rockies, you are on the air with the fearless Boris Said.

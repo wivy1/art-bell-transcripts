@@ -2012,7 +2012,13 @@ Yeah, that's true. I also had a comment. I was kind of hoping that Harlot would 
 And well, maybe we can get her comment, Harlot. You know how to contact me.
 
 [02:22:45] Caller 11:  
-I hope she does, because I'll make for a good show. Leave it at that. All right. All right. Well, Merry Christmas, both of you, and it's a great show. And I'm a faithful listener, and I'll keep it up.
+I hope she does, because I'll make for a good show. Leave it at that. All right.
+
+[02:22:48] Art Bell:  
+All right.
+
+[02:22:49] Caller 11:  
+Well, Merry Christmas, both of you, and it's a great show. And I'm a faithful listener, and I'll keep it up.
 
 [02:22:53] Art Bell:  
 Thank you, and take care. We might have time for one more first-time caller line. You're on the air with David Oates. Hi.

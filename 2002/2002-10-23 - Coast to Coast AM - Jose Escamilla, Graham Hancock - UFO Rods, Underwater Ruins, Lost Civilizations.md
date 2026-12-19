@@ -29,7 +29,7 @@ Top of the evening or morning, whatever it is, everybody. I'm Art Bell. Coming u
 Hello, Art.
 
 [00:24:21] Art Bell:  
-Hi, Jose. Obviously, at some point today, either you happen to have the TV on and you were watching CNN headline news, or somebody called you on the phone. I wonder which, and you got to see the video they were running of the in quotes UFO.
+Hi, Jose. Obviously, at some point today, either you happened to have the TV on and you were watching CNN headline news, or somebody called you on the phone. I wonder which, and you got to see the video they were running of the in quotes UFO.
 
 [00:24:37] Jose Escamilla:  
 Oh, I've been getting emails since Sunday night. Not only from the TV station that filmed it, but from people out you know out of New York, and yeah, today when it aired on CNN headline news, man, it was just going crazy.
@@ -38,7 +38,7 @@ Oh, I've been getting emails since Sunday night. Not only from the TV station th
 Well, they did a wonderful job. Now we've got listen, everybody, we've got a video of this on my website, but it does not- it has not done as much justice in the video as frankly it was on CNN. They did a very good job. They slowed the video, then they stopped it, put a circle around it. This whatever in the hell they called it a UFO, you know, with the airliner. But this UFO, it was a rod.
 
 [00:25:13] Jose Escamilla:  
-It's a rod, baby. No matter how you look at it.
+It was a rod, baby. No matter how you look at it.
 
 [00:25:16] Art Bell:  
 That's it, Jose. What is a rod, to the best of your knowledge?
@@ -209,7 +209,7 @@ Well, you are to be congratulated on the lucky validation of everything you've a
 I want to thank you for breaking the story with us, and I'm going to tell you right now, Team Rods is happy, man. We're being vindicated little by little, and our work has not gone for, you know, for naught. You know,
 
 [00:37:22] Art Bell:  
-Jose, in order that the research on these whatever they are's continue, in order that other people now jump in and we try and figure out what we're dealing with here, how do you think that we should proceed? If there were money available, scientists, how do we proceed to investigate these?
+Jose, in order that the research on these, whatever they are, continue, in order that other people now jump in and we try and figure out what we're dealing with here, how do you think that we should proceed? If there were money available, scientists, how do we proceed to investigate these?
 
 [00:37:41] Jose Escamilla:  
 Well, the first thing we do, of course, like you said, it needs money. It takes funding, and that's what we have not had. The next step that we must proceed, we need to get these scientists, these forensic experts, you know, the authorities, to say, look, we have something here that is in our atmosphere, and they are in our homes too, because you know we do have footage of things inside the cats chase, you know, dogs bite at them. There's something that passes by. You see them in your eye peripheral.
@@ -239,7 +239,7 @@ All right.
 And we have critics out there that still maintain it's an insect, but you know what? It's part of the deal. It's part of the thing that I had to go through in order to prove it is a real phenomenon. Here we have a forensic expert that said, "Look -"
 
 [00:39:45] Art Bell:  
-Indeed. How do people contact you, Jose? Is there a way? Is there anything, by the way, in the waning moments here that you'd like to plug, including your way for people to get a hold of you?
+Indeed. How do people contact you, Jose? Is there a way? Is there anything, by the way, in the waning moments here that you'd like to plug, including a way for people to get a hold of you?
 
 [00:39:56] Jose Escamilla:  
 Okay, well they can contact me through `roswellrods.com`. That's the website.
@@ -254,7 +254,7 @@ Exactly.
 All right.
 
 [00:40:04] Jose Escamilla:  
-And my email address is Skyfish, S K Y F I S H at `pacbell.net`. P A C B E L L dot net. I do have a video, a new video that's out that has incredible footage. I have a DVD that's out, and I have a little donation thing up there, Art, you know, that takes money. But you know, perhaps this will wake up the scientific community to finally get the research facilitation that we've needed all these years, and thanks to you and many other people that have supported this.
+And my email address is Skyfish, S K Y F I S H at `pacbell.net`. P A C B E L L dot net. I do have a video, a new video that's out that has incredible footage. I have a DVD that's out, and I have a little donation thing up there, Art, you know, that takes money. But you know, perhaps this will wake up the scientific communities and finally get the research facilitation that we've needed all these years, and thanks to you and many other people that have supported this.
 
 [00:40:36] Art Bell:  
 You're very welcome. Skyfish-that's skyfish at `pacbell.net`. P-A-C-P-A-C-B-E-L-L dot net. Skyfish at `pacbell.net`. Skyfish, I think, is a really good email address and a really good description of either skyfish or sky. Fish is good, I guess, Jose.
@@ -792,7 +792,7 @@ We're going to break here at the bottom of the hour. We'll be right back from th
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:42:31] Art Bell:  
-Incidentally, those wishing to reach me may do so at the following email address: I'm Art Bell. That's A R T B E L L at mindspring dot com. That's `artbell@mindspring.com`. Graham Hancock is my guest. His new book, Underworld, is what we're discussing. Underworld. That would indicate under everything. That is what's left. Somehow, perhaps the water kept all of this in slightly better shape. You know, whether it would be ancient civilizations or perhaps the rocks that built the pyramid that we surely don't understand. In some ways, these people understood either how to make of rock or to move rock that we in ways that we simply cannot fathom today. That is perhaps, except a one minor or major modern example, and that would be the Coral Castle down in Florida. I wonder if you ever got around to looking into that at all, Graham?
+Incidentally, those wishing to reach me may do so at the following email address: I'm Art Bell. That's A R T B E L L at mindspring dot com. That's `artbell@mindspring.com`. Graham Hancock is my guest. His new book, Underworld, is what we're discussing. Underworld. That would indicate that under everything, that is what's left. Somehow, perhaps the water kept all of this in slightly better shape. You know, whether it would be ancient civilizations or perhaps the rocks that built the pyramid that we surely don't understand. In some ways, these people understood either how to make of rock or to move rock that we in ways that we simply cannot fathom today. That is perhaps, except a one minor or major modern example, and that would be the Coral Castle down in Florida. I wonder if you ever got around to looking into that at all, Graham?
 
 [01:43:36] Graham Hancock:  
 No, is the short answer. I've not been to the Coral Castle. Of course, I've read about it and know a bit about it. It seems to me a fascinating problem. And I completely agree with you. There was an ancient and it seems globally distributed technique for manipulating huge masses of stone.
@@ -891,7 +891,7 @@ Yeah.
 And the result is sort of a nervous chuckle, and then back onto the internet.
 
 [01:52:14] Graham Hancock:  
-Yeah, that's absolutely correct. I had a very moving experience in the Hopi Nation back in 1994, where I met with and talked at length with a Hopi elder. He changed my perspective on the world forever. There was such - Paul Saufkie, he was called - there was such gravity about him and such depth -
+Yeah, that's absolutely correct. I had a very moving experience in the Hopi Nation back in 1994, where I met with and talked at length with a Hopi elder. He changed my perspective on the world forever. There was such - Paul Sifki, he was called - there was such gravity about him and such depth -
 
 [01:52:38] Art Bell:  
 Oh, yes.
@@ -945,7 +945,7 @@ Yeah.
 In specific directions for -
 
 [01:54:02] Graham Hancock:  
-Yes, that's right. Huge forces are at work, which is very hard for any individual to deal with. So what I come back to is, what is the sphere in which an individual can operate, and that's in the immediate sphere that surrounds us. And if we take the trouble to make that better, if everybody takes the trouble to say to make that better, and I know it sounds wishy washy, but it's true. If everybody takes the trouble to make that better, then it is going to change the world. It is going to change the world. But if we give up and we don't hope and we don't believe that we can do something, if we just feel utterly powerless and don't bother, then of course the world will go along on its present direction.
+Yes, that's right. Huge forces are at work, which is very hard for any individual to deal with. So what I come back to is, what is the sphere in which an individual can operate, and that's in the immediate sphere that surrounds us. And if we take the trouble to make that better, if everybody takes the trouble to make that better, and I know it sounds wishy washy, but it's true. If everybody takes the trouble to make that better, then it is going to change the world. It is going to change the world. But if we give up and we don't hope and we don't believe that we can do something, if we just feel utterly powerless and don't bother, then of course the world will go along on its present direction.
 
 [01:54:42] Art Bell:  
 And its present direction is very worrisome.

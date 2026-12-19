@@ -74,10 +74,19 @@ Good. Yes, this is a. It's déjà vu.
 Yeah, well, it's very exciting. Last Friday night, and I think you've got some remarkable things to tell us again tonight.
 
 [00:08:02] Peter Davenport:  
-Well, it's gotten even more interesting, and I'm absolutely delighted to be back this soon because a lot of water has crossed the dam since our first report from up here on Friday night.
+Well, it's gotten even more interesting, and I'm absolutely delighted to be back this soon because a lot of water has crossed the dam since our first report from up here on Friday night. And a lot of emails.
 
 [00:08:12] Art Bell:  
-And a lot of emails. I've been getting nothing but email after email, Peter. Wanting an update on what the hell happened this past Friday. Absolutely. We, okay. Hold on, just one sec here. Okay, go ahead. There you go, Peter. I think no. Let me do this a different way. I'm going to have to do this a different way. Let's see. We'll do that and we'll do this, and there you are. I think Peter, you should be there. Sounds good to me. Okay, good. All right.
+I've been getting nothing but email after email, Peter. Wanting an update on what the hell happened this past Friday. Absolutely. We, okay. Hold on, just one sec here. Okay, go ahead. There you go, Peter. I think no. Let me do this a different way. I'm going to have to do this a different way. Let's see. We'll do that and we'll do this, and there you are. I think Peter, you should be there.
+
+[00:08:38] Peter Davenport:  
+Sounds good to me.
+
+[00:08:39] Art Bell:  
+Okay, good.
+
+[00:08:40] Whitley Strieber:  
+All right.
 
 [00:08:41] Peter Davenport:  
 Well, yes, we're in the same boat, Art. We've been receiving probably hundreds of email requests every day about the data, and I apologize. I haven't been able to respond to all of them, but there could be no better way to answer many of them than over coast to coast. And I'm really delighted to have an opportunity this soon. A lot has happened, and if we have a few extra seconds towards the end of the report, I'd like to play about a fifteen-second cut.
@@ -116,7 +125,13 @@ The officer told me yesterday that that booster had been launched out of Russia,
 So Peter, you're telling me, if I'm hearing this correctly, that you've got to go to the Russians to get information that you're not getting from NORAD.
 
 [00:13:21] Peter Davenport:  
-That's what we're doing. It's not that we're not getting information from NORAD, although this officer did apprise me of the fact. I can almost quote him, Art. He said he was a little uncomfortable sharing this data with somebody in the civilian sector. Really? This is just routine space data, so far as I can tell. But it is our intention. In fact, we have already initiated a process to try to get the information from the Soviet, excuse me, from the Russians, on the actual facts surrounding this launch, so we can simply corroborate what the Air Force has represented.
+That's what we're doing. It's not that we're not getting information from NORAD, although this officer did apprise me of the fact. I can almost quote him, Art. He said he was a little uncomfortable sharing this data with somebody in the civilian sector.
+
+[00:13:39] Art Bell:  
+Really?
+
+[00:13:40] Peter Davenport:  
+This is just routine space data, so far as I can tell. But it is our intention. In fact, we have already initiated a process to try to get the information from the Soviet, excuse me, from the Russians, on the actual facts surrounding this launch, so we can simply corroborate what the Air Force has represented.
 
 [00:14:00] Art Bell:  
 Peter, is it worth asking the following? NORAD is the North American Air Defense Command. Now, these are the guys who watch missile launches and watch movement of aircraft. Blah blah blah, and if Russia should ever launch or China or something, they would track the missiles that were headed toward the U.S., destroying those that they could before they hit us, and so forth and so on. Now that's a pretty important job. NORAD tracked the objects going east to west, which we clearly know that that simply wasn't true. How comfortable are you with that?
@@ -932,7 +947,19 @@ Let's try.
 You want to try it one more time?
 
 [01:36:24] Whitley Strieber:  
-Yeah, I do. As a matter of fact. Let me boost the volume a little bit more. Right. Because I'd really like people to hear this. All right. And it'll just be the tail end of it. All right.
+Yeah, I do. As a matter of fact. Let me boost the volume a little bit more.
+
+[01:36:26] Art Bell:  
+Right.
+
+[01:36:27] Whitley Strieber:  
+Because I'd really like people to hear this.
+
+[01:36:28] Art Bell:  
+All right.
+
+[01:36:29] Whitley Strieber:  
+And it'll just be the tail end of it. All right.
 
 [01:36:36] Art Bell:  
 Trying this one more time. Right, I heard a voice that time, but it was not decipherable to me. Marla, you've heard this and you have the original tape, right? Any idea what was at the very end of that? It wasn't very audible, obviously. Here, right?
@@ -1280,7 +1307,13 @@ Both with abduction backgrounds, and both with objects in them which are almost 
 Doctor, how could something that, when wet, resist a surgical knife, and then dry become so brittle you could just scrape it away? Are you aware of any sort of chemical substance that could exhibit that?
 
 [02:26:14] Dr. Roger Leir:  
-Well, I told you, you know how long I've been working in this field. Exactly. And the first time you come up with anything like this, the first thing you do is you begin to doubt your own veracity. You know, what did I miss? You know, maybe there's something new. Maybe the body's doing something that I don't know about. So I spent a long time, sure, sitting at the screen and getting on the net, going in the Harvard Medical School library and some of these others, and it was a good education because I realized that the cost of these things are not cheap. They charge you for every little library book you open in one of these medical libraries. But the upshot was that I found out that since I had gotten out of school. It didn't look like the body changed anyway at all. So you know, and there wasn't anything in Robbins Pathology, which is the bible of pathology. There just wasn't anything that that had anything like this or could explain it. So you have to start asking questions of those people who are in biochemistry and people that are researchers in biopathology as to you know what kind of tissue. But when I get into in a moment, I'll tell you what this thing was made of, and maybe that will help to answer the question. All right. Daryl had told me that the surrounded the object would come back with indicating no inflammatory response, and that there would be a lot of atypical nerve cells in the area. And all I could do was chuckle because you know how do you get something in the body and not have an inflammatory reaction?
+Well, I told you, you know how long I've been working in this field.
+
+[02:26:19] Art Bell:  
+Exactly.
+
+[02:26:19] Dr. Roger Leir:  
+And the first time you come up with anything like this, the first thing you do is you begin to doubt your own veracity. You know, what did I miss? You know, maybe there's something new. Maybe the body's doing something that I don't know about. So I spent a long time, sure, sitting at the screen and getting on the net, going in the Harvard Medical School library and some of these others, and it was a good education because I realized that the cost of these things are not cheap. They charge you for every little library book you open in one of these medical libraries. But the upshot was that I found out that since I had gotten out of school. It didn't look like the body changed anyway at all. So you know, and there wasn't anything in Robbins Pathology, which is the bible of pathology. There just wasn't anything that that had anything like this or could explain it. So you have to start asking questions of those people who are in biochemistry and people that are researchers in biopathology as to you know what kind of tissue. But when I get into in a moment, I'll tell you what this thing was made of, and maybe that will help to answer the question. All right. Daryl had told me that the surrounded the object would come back with indicating no inflammatory response, and that there would be a lot of atypical nerve cells in the area. And all I could do was chuckle because you know how do you get something in the body and not have an inflammatory reaction?
 
 [02:28:05] Art Bell:  
 I don't know. I'm not a doctor. And atypical nerve cells. What do you mean?

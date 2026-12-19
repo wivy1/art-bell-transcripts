@@ -152,7 +152,13 @@ My name is Kitty.
 Hi, Kitty.
 
 [00:24:25] Caller 2 (Kitty):  
-I hey Art, I was listening to you last night when you had the thing on it with Nostradamus. Yes. You know, on the changes and.
+I hey Art, I was listening to you last night when you had the thing on it with Nostradamus.
+
+[00:24:30] Art Bell:  
+Yes.
+
+[00:24:31] Caller 2 (Kitty):  
+You know, on the changes and.
 
 [00:24:32] Art Bell:  
 That was on Dreamland, an expert on Nostradamus. Yes.
@@ -212,7 +218,13 @@ I'm in Dallas.
 Dallas.
 
 [00:27:16] Caller 3 (Brian):  
-Okay. Yes, and I just wanted to talk about Nostradamus. All right. I hear the world's going to end in 1999. I didn't hear your show the other night, but a few of my friends told me about it, and I hear the world's going to end, and I just wanted to hear your thoughts on it.
+Okay. Yes, and I just wanted to talk about Nostradamus.
+
+[00:27:19] Art Bell:  
+All right.
+
+[00:27:20] Caller 3 (Brian):  
+I hear the world's going to end in 1999. I didn't hear your show the other night, but a few of my friends told me about it, and I hear the world's going to end, and I just wanted to hear your thoughts on it.
 
 [00:27:33] Art Bell:  
 Who did? Who did? You want to hear the thoughts? My thoughts on the world ending in 1999?

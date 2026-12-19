@@ -20,7 +20,13 @@ Oh, great! Yeah, this is Vince in Chicago, Art.
 Yes, Vince.
 
 [00:14:06] Caller 1 (Vince):  
-I'd like to elaborate a little on the house of cards that Major Ed Dames talked about in Asian markets, financial markets. All right. Well, my prediction is that 1998, the financial house of cards hits America, and a lot of people that have bought into the into all the good prosperity.
+I'd like to elaborate a little on the house of cards that Major Ed Dames talked about in Asian markets, financial markets.
+
+[00:14:15] Art Bell:  
+All right.
+
+[00:14:16] Caller 1 (Vince):  
+Well, my prediction is that 1998, the financial house of cards hits America, and a lot of people that have bought into the into all the good prosperity.
 
 [00:14:29] Art Bell:  
 Well, no, wait a minute. The financial house of cards has already hit America. If you're talking about the impact of Asia on America, that's already history.
@@ -308,7 +314,13 @@ Well, you would imagine so. But generally, whenever you get a government ID, usu
 Plus, I will pay my taxes. I respect the IRS as a legitimate organization.
 
 [00:27:08] Caller 4:  
-That kind of thing, yeah, all those things. Plus, you know, your standard American or European absolute oath of allegiance. You know, international laws and your, you know, your multicultural nation and all. Really, that type of thing.
+That kind of thing, yeah, all those things. Plus, you know, your standard American or European absolute oath of allegiance. You know, international laws and your, you know, your multicultural nation and all.
+
+[00:27:22] Art Bell:  
+Really?
+
+[00:27:23] Caller 4:  
+That type of thing.
 
 [00:27:24] Art Bell:  
 All the horribly politically correct things that everybody fears, huh?
@@ -506,7 +518,13 @@ Yeah.
 Did you used to live in L.A.?
 
 [00:33:06] Caller 7:  
-No, I didn't. No, no, I've never lived.
+No, I didn't.
+
+[00:33:07] Art Bell:  
+No.
+
+[00:33:07] Caller 7:  
+No, I've never lived.
 
 [00:33:08] Art Bell:  
 If you were, what kind of work do you do?

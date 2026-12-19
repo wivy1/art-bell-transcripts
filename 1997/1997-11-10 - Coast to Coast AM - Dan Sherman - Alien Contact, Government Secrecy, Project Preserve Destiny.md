@@ -359,7 +359,13 @@ Exactly. I'm just a manipulated human.
 I see. Well, I suppose one way or the other. So then what?
 
 [00:28:02] Dan Sherman:  
-Well, he that was it in a nutshell. He just I he told me exactly what the background was, and he said that I was while I was there, I would be going through a school at night to uncover these abilities, and during the day I'd be going to my regular school. So of course I had a long day every day. Right. And we finished the conversation. He escorted me back out of the building, and he wanted me to meet with him. Having to do with my security clearances for the school. After they were in, we were going to meet again, and he was going to take me to the schoolhouse where I would be learning to uncover my abilities.
+Well, he that was it in a nutshell. He just I he told me exactly what the background was, and he said that I was while I was there, I would be going through a school at night to uncover these abilities, and during the day I'd be going to my regular school. So of course I had a long day every day.
+
+[00:28:23] Art Bell:  
+Right.
+
+[00:28:24] Dan Sherman:  
+And we finished the conversation. He escorted me back out of the building, and he wanted me to meet with him. Having to do with my security clearances for the school. After they were in, we were going to meet again, and he was going to take me to the schoolhouse where I would be learning to uncover my abilities.
 
 [00:28:44] Art Bell:  
 Okay. This was an NSA project.
@@ -1478,7 +1484,13 @@ Wow. You know, there's something happened to me while I was at school that I hav
 All right, I have a question for you, Dan. Alrighty, I have interviewed people from a company called Pair Inc., which has a product derived from research done at Princeton, and it is a computer program that allows a person to sit down and basically it's a random number generator, and you can pull down two photographs on the computer screen, one on the left, which I would favor would be total random noise, you know, like a television with no antenna on it, right? Random noise. And on the right, you would bring down a photograph of it doesn't matter a bridge, a castle, a building, something. And these two images would begin to intermix. And your job would be to sit in front of the computer monitor and try and affect one of the pictures to predominate, to solidify, you know, the bridge or the random noise. And you would sit there and concentrate. And the computer program would score you on your ability to do that. I've got that program, and I have found, and this is the honest to God truth, folks. I'm telling you that if you walk away and just let the program run on itself, the scores will be tiny: 8, 10, 12, 14, 20 at the most. But if you sit there and concentrate and actually try to solidify one of the photographs, inevitably your scores will be 60, 70, 80, even 90 or better. And in other words, I'm telling you, it works. Now it seems to me that with your training, Dan, you would be a prime candidate to try a program like that.
 
 [02:18:33] Dan Sherman:  
-Yeah, actually, that would be very-it'd be fascinating. To let you know, I have tried on my own on just regular equipment because you know, in you know in electronic intelligence we work with spectrum analyzers, oscilloscopes, and all that stuff. And I have sat there during an eight hour period and tried to move some sort of electron, you know, the actual sine waves in the screen, and to no avail, to absolutely no avail. So I obviously came up with the conclusion that it had, there was obviously some sort of technology there that that is either alien technology or very very classified human technology or whatever I don't know.
+Yeah, actually, that would be very-it'd be fascinating. To let you know, I have tried on my own on just regular equipment because you know, in you know in electronic intelligence we work with spectrum analyzers, oscilloscopes, and all that stuff. And I have sat there during an eight hour period and tried to move some sort of electron, you know, the actual sine waves in the screen, and to no avail. 
+
+[02:19:06] Art Bell:  
+To absolutely no avail.
+
+[02:19:08] Dan Sherman:  
+So I obviously came up with the conclusion that it had, there was obviously some sort of technology there that that is either alien technology or very very classified human technology or whatever I don't know.
 
 [02:19:22] Art Bell:  
 But this is why I'm leaning toward believing your story. I think Dan, because at every opportunity, every corner where you could have told something that would be incredible or amazing or easy to say,

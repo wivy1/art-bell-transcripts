@@ -82,7 +82,13 @@ Where is Coulee City, please?
 Coulee City is about halfway between Ellensburg and Spokane, and about 50 miles north of Interstate 90, right above Moses-
 
 [00:07:57] Art Bell:  
-No, I'm not great with all this, but Ellensburg is central Washington, right? And you're saying that it came down at some point even further east of that?
+No, I'm not great with all this, but Ellensburg is central Washington. 
+
+[00:08:01] Caller 1:  
+Right.
+
+[00:08:02] Art Bell:  
+And you're saying that it came down at some point even further east of that?
 
 [00:08:07] Caller 1:  
 Right. It would be about halfway between Spokane and Ellensburg, which would put- I'm looking at my map, which puts it straight above Moses Lake, about 50 miles above Interstate 90, just kind of runs pretty much straight across the state.
