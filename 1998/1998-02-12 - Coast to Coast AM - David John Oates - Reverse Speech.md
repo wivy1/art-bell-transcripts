@@ -2089,8 +2089,17 @@ It would be deja vu.
 [01:56:20] David John Oates:  
 Right. Yeah. Good one. Okay. This is actually from Australian TV program. It's the reporter asking a man about a threatening letter his wife received, and right at the end he says, "Well, you know, he she offers to show him this letter."
 
-[01:56:39] Australian TV Clip (recording):  
-Well, she says it was in your handwriting. Well, then she should produce that letter and let's have a look. Have you seen the letter? Yes, I have. Do you want to see it? Yes.
+[01:56:39] Unknown Speaker 4 (recording):  
+Well, she says it was in your handwriting.
+
+[01:56:42] Unknown Speaker 5 (recording):  
+Well, then she should produce that letter and let's have a look. Have you seen the letter?
+
+[01:56:46] Unknown Speaker 4 (recording):  
+Yes, I have. Do you want to see it?
+
+[01:56:47] Unknown Speaker 5 (recording):  
+Yes.
 
 [01:56:49] David John Oates:  
 Now, where he says she should produce that letter, play that. Let's have a look. Have you seen the letter? Have you seen the letter? Backwards, he says, "I want to see that letter." I want to see all of us.
@@ -2101,8 +2110,17 @@ Yeah, fine.
 [01:57:06] David John Oates:  
 What I've done here is I've actually going to play the track again and I'll splice the track and put the reversal right in where it occurred and you'll hear the reversal occurs and she immediately says, "Do you want to see it?"
 
-[01:57:19] Australian TV Clip (recording):  
-Well, she says it was in your handwriting. Well, then she should produce that letter and let's have a look. Have you seen the letter? Yes, I have. Do you want to see it? Yes.
+[01:57:19] Unknown Speaker 4 (recording):  
+Well, she says it was in your handwriting.
+
+[01:57:21] Unknown Speaker 5 (recording):  
+Well, then she should produce that letter and let's have a look. Have you seen the letter?
+
+[01:57:26] Unknown Speaker 4 (recording):  
+Yes, I have. Do you want to see it?
+
+[01:57:28] Unknown Speaker 5 (recording):  
+Yes.
 
 [01:57:29] David John Oates:  
 Look at that. I think that's amazing.
@@ -2158,19 +2176,19 @@ Deja vu.
 [01:59:06] David John Oates:  
 Yeah. Right. This is just incredible stuff. And actually, well, looking we're looking at some of the odder Deja reverse speech. Let's do another one of like that. Here we have a reversal backwards before it said forwards. I mean, a session with a client. Once again, I'm pulling out some stereotypical examples here, and I play these type of reversals on my latches, which I don't tend to play on the radio. And she's telling me about a career. Well, we'll just play it.
 
-[01:59:37] Unknown Speaker 4 (recording):  
+[01:59:37] Unknown Speaker 6 (recording):  
 Don't laugh, but when you said that word, it reminded me of my first business.
 
 [01:59:40] David John Oates (recording):  
 Oh, really?
 
-[01:59:41] Unknown Speaker 4 (recording):  
+[01:59:41] Unknown Speaker 6 (recording):  
 I was about nine years old.
 
 [01:59:44] David John Oates (recording):  
 Doing what?
 
-[01:59:45] Unknown Speaker 4 (recording):  
+[01:59:45] Unknown Speaker 6 (recording):  
 Well, back east they used coal in the winter time.
 
 [01:59:50] David John Oates:  
@@ -2188,19 +2206,19 @@ Just remarkable.
 [02:00:19] David John Oates:  
 Yeah, here we go.
 
-[02:00:21] Unknown Speaker 4 (recording):  
+[02:00:21] Unknown Speaker 6 (recording):  
 Don't laugh, but when you said that word, it might be my first business.
 
 [02:00:24] David John Oates:  
 Oh really? It was wrong. It's reversal.
 
-[02:00:27] Unknown Speaker 4 (recording):  
+[02:00:27] Unknown Speaker 6 (recording):  
 I was about nine years old.
 
 [02:00:29] David John Oates (recording):  
 Doing what?
 
-[02:00:31] Unknown Speaker 4 (recording):  
+[02:00:31] Unknown Speaker 6 (recording):  
 Well, back east they used.
 
 [02:00:33] David John Oates:  
