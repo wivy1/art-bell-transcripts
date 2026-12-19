@@ -1730,10 +1730,10 @@ All right. Well.
 Or at that time.
 
 [01:43:58] Art Bell:  
-All right. Two years. Can you give a precise date? Yes.
+All right. Two years. Can you give a precise date?
 
 [01:44:01] Caller 9:  
-It's it'll be it's not even two. Well.
+Yes. It's it'll be it's not even two. Well.
 
 [01:44:05] Art Bell:  
 All right. Just give us a date.
