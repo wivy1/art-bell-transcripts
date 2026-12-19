@@ -604,7 +604,7 @@ I have to tell you that you know when I read the book, the manuscript, I just I 
 No, no, no, no, no! Not everybody's heard about them. What are they?
 
 [01:01:23] Loyd Auerbach:  
-Well, there was a book called Psychic Discoveries Behind the Iron Curtain. They came out back in the '70s. Very, very famous book.
+Well, there was a book called Psychic Discoveries Behind the Iron Curtain that came out back in the '70s. Very, very famous book.
 
 [01:01:29] Art Bell:  
 Right.
@@ -1789,7 +1789,7 @@ Hi, this is Hal from Maryland.
 Yes, Hal.
 
 [02:41:17] Caller 5 (Hal):  
-Hi. Well, first I have to tell you I've been many Roswells to you.
+Hi. Well, first I have to tell you I've been- many Roswells to you.
 
 [02:41:22] Art Bell:  
 Thank you.
@@ -2185,7 +2185,7 @@ And that's something interestingly enough that a parapsychologist first talked a
 Yes, sir. All the way up to Canada, and it's Bob. Hi, Bob.
 
 [03:13:51] Caller 11 (Bob):  
-Hey, how are you doing, Mega Roswells there, Art? And
+Hey, how are you doing? Mega Roswells there, Art. And-
 
 [03:13:54] Art Bell:  
 Thank you.
