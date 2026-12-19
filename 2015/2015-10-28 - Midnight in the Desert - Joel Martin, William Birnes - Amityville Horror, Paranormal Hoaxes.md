@@ -1617,7 +1617,7 @@ Take care. All right. So, Bill, how about it?
 No, I'm not in the CIA. I did work for the Department of Justice a million years ago. I was part of a team.
 
 [02:09:46] Art Bell:  
-You're not in the CIA.
+You're not in the CIA?
 
 [02:09:47] William Birnes:  
 No,
@@ -1683,7 +1683,7 @@ Yes.
 If he's a religious fellow and if he's such a spiritual fellow, why would the CIA send him to pick up alien technology? It just seems a little bit silly to me that they would send a Catholic spiritualist to go pick up something that could possibly shatter his faith. I was wondering what the two guests might have to say about that.
 
 [02:11:24] Art Bell:  
-Others. Might say the perfect cover.
+Others might say the perfect cover.
 
 [02:11:26] William Birnes:  
 Yeah. Well, first of all, our theory is, and this is what this one person did intimate to me, that one of the reasons that Malachi Martin left regular orders is that he was recruited, and that the CIA isn't just a bunch of people that this person on television, you know, played by Claire Danes, they have their links into far more organizations, far more governments, even the papacy, than most people realize. I mean, and it's not just the CIA. The Russians have it. So do the British. There is a. I hate the word to use the word huge, but there is a huge network of interconnected intelligence gathering agencies. I met another person who he I forget whose brother he was, but he also worked for the Defense Intelligence Agency. And one of the things that he said to me was that we were talking about Malachi Martin, but he said that the network of interconnected intelligence agencies is vast. It's like a neural network, and the papacy's involved, the monarchs are involved, and the church is involved. And he said it's just not that insular as you think it is.

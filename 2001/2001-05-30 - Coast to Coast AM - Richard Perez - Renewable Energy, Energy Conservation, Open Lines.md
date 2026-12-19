@@ -2110,7 +2110,7 @@ Yeah, go ahead.
 The problem that I always had with them was twofold. One that the house that certainly it cools the house, but that the house begins to get musty.
 
 [02:22:55] Caller 15:  
-Well, you have to keep a window open, and that makes it in you know whatever window you
+Well, you have to keep a window open, and that makes it in, you know, whatever window you open.
 
 [02:22:59] Art Bell:  
 Actually for it to even work properly, you have to have a window somewhat open.

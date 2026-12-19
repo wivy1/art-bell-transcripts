@@ -1209,7 +1209,7 @@ Boy, that's a good question.
 Yeah.
 
 [01:08:25] Caller 21:  
-That's a good question. Well, I was just going to say that since we have all these other planets out there, and I know that. Yes. Why wouldn't I have sent Satan to those places where there's no life, where nobody would have suffered, instead of here, where all this suffering would come?
+That's a good question. Well, I was just going to say that since we have all these other planets out there, and I know that. Yes. Why wouldn't I have sent Satan to those places where there's no life, where nobody would have suffered, instead of here, where all this suffering would come from?
 
 [01:08:41] Art Bell:  
 Well, because we are at play. You see, in the field of dreams down here, we are the souls. Are what is in play. We are the prize. I mean, that is what I'm told.
@@ -1242,7 +1242,7 @@ Yes, sir.
 First thing I would have done was to put the apples on the tree of knowledge of good and evil out of reach, and then now I would make everyone willingly accept responsibility for their own actions.
 
 [01:09:42] Art Bell:  
-Would have scurried up the tree and knocked him down anyway.
+Eve would have scurried up the tree and knocked him down anyway.
 
 [01:09:44] Caller 22 (Jim):  
 Well, did you ever try to climb a tree without any clothes on?
@@ -1953,7 +1953,7 @@ Well, see, there you are. There is something happening here. Maybe there are man
 This is interesting. Bruce, up in Toronto, Canada, expresses the following: If I was God, I'd kick my children out of the house and tell them to do something with their lives and quit trying to rely on the old man to bail them out of everything. I think Bruce may have some issues.
 
 [01:45:50] Art Bell:  
-A motorist was unknowingly caught in an automated speed trap. You know what those are, right? They measure your speed using radar, and instead of having a real live cop there, they have a camera, and it takes a picture of your car, and it prints the speed that you were doing right there on the film. It's like you're caught, you're dead meat. There's nothing you can do. Anyway, this fellow was caught in trap. He later received in the mail a ticket for $40 and a photo of his car. So instead of paying, he sent the police department a photograph of $40. Several days later, he received a letter back from the police that contained a picture in it. It was a picture of handcuffs. He immediately mailed in his $40 fine. First time caller line, you're on the air. Hello.
+A motorist was unknowingly caught in an automated speed trap. You know what those are, right? They measure your speed using radar, and instead of having a real live cop there, they have a camera, and it takes a picture of your car, and it prints the speed that you were doing right there on the film. It's like you're caught, you're dead meat. There's nothing you can do. Anyway, this fellow was caught in such a trap. He later received in the mail a ticket for $40 and a photo of his car. So instead of paying, he sent the police department a photograph of $40. Several days later, he received a letter back from the police that contained a picture in it. It was a picture of handcuffs. He immediately mailed in his $40 fine. First time caller line, you're on the air. Hello.
 
 [01:46:51] Caller 35 (Corinne):  
 Hello.

@@ -1712,7 +1712,7 @@ Losing color. I want to know how this comes out. All right.
 Yeah, let us know.
 
 [01:37:16] Caller 5:  
-I will call back another time, and I'll let you know for sure. I really appreciate it. Thank you so much for having a resident witch on. If this works, I think it's good as gone, man. Thank you very much.
+I will call back another time, and I'll let you know for sure. I really appreciate it. Thank you so much for having a resident witch on. If this works, I think it's good as gold, man. Thank you very much.
 
 [01:37:27] Art Bell:  
 Yeah, thank you. All right, so that leads me to this. And if the answer is yes, I like it. Do curses and hexes work any better if they're cast at midnight? Tish?

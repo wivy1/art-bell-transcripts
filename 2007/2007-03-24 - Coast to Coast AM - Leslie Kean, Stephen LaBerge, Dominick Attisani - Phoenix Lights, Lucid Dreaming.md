@@ -25,7 +25,7 @@ It's a monster story, Leslie. But of course, it would have been a lot bigger ten
 Well, that's true. But you know, I think what's important now is to focus on the fact that this man has come forward. That it takes a lot of courage to do that, and we, you know, we can really benefit from him being part of all of this now. And he's really very committed to it. He cares, so I don't want to focus so much on the fact that he didn't do it before. Although I know a lot of witnesses have strong feelings about it, but I'm just trying to get this out as a very positive development.
 
 [00:07:27] Art Bell:  
-Well, it is a positive development, but it's inescapable, Leslie. After all, you know we've had so many UFO stories, some of them better than others. This was one of the best, Leslie. One of the best. I was on the air the night this occurred and took a gazillion phone calls, and you know it would have been so if the governor had come out and said he saw it, it would have been such a monster of a story. Now I understand what he said about because he didn't want to panic the populace, but I mean, was the populace honestly going to get any more panicked, in your opinion, than it was already, if he had just said he'd seen it too?
+Well, it is a positive development, but it's inescapable, Leslie. After all, you know we've had so many UFO stories, some of them better than others. This was one of the best, Leslie. One of the best. I was on the air the night this occurred and took a gazillion phone calls, and you know it would have been so big if the governor had come out and said he saw it, it would have been such a monster of a story. Now I understand what he said about because he didn't want to panic the populace, but I mean, was the populace honestly going to get any more panicked, in your opinion, than it was already, if he had just said he'd seen it too?
 
 [00:08:11] Leslie Kean:  
 I don't know, Art. I mean, I'm not really in a position to, you know, know what the answer to that is. I mean, my concern with all this right now is simply as a journalist, I'm very interested in telling your listeners what it's like to try and cover a story like this, and just some observations that I've made not only about the case in terms of my own investigation, but and also just how the media works around all of this. I think it's really really an interesting journey to be on. Quite honestly.
@@ -624,7 +624,7 @@ Yeah,
 You can see their little mouths going, as though they're eating something and they or whatever. And you're telling me that they are unable to discern between a dream and reality.
 
 [00:58:35] Stephen LaBerge:  
-Well, we presume that the dreams of the cat are like the lives of the cat. They experience the dogs and cats and bats and whales and all of these. All mammals have dreams, or at least we know they have REM sleep. And we presume, if you do as I do, that something's going on in that creature. If you got cats, you know that the cats have a life, right? They have an experience. So why not dream? But how would they know the difference? I mean, people talk about experience and say, like, you must have said when you were a child, "Mommy, there's a bear in the closet," you know. And no, dear, it's just a dream. I don't care what it is; it's going to get me, right?
+Well, we presume that the dreams of the cat are like the lives of the cat. They experience the dogs and cats and bats and whales and all of these. All mammals have dreams, or at least we know they have REM sleep. And we presume, if you do as I do, that something's going on in that creature. If you got cats, you know that the cats have a life, right? They have an inner experience. So why not dream? But how would they know the difference? I mean, people talk about experience and say, like, you must have said when you were a child, "Mommy, there's a bear in the closet," you know. And no, dear, it's just a dream. I don't care what it is; it's going to get me, right?
 
 [00:59:17] Art Bell:  
 That's right.
@@ -927,7 +927,7 @@ Right.
 So that's the fundamental technology we've used for many years to encourage people to one practice and two to begin developing dream signs, become aware of this different state.
 
 [01:46:27] Stephen LaBerge:  
-Yeah. Well, we have a new version of the NovaDreamer that we're bringing out in probably a couple of months now. And so, if people are interested, they ought to just go to the website and sign up the mailing list of lucid.
+Yeah. Well, we have a new version of the NovaDreamer that we're bringing out in probably a couple of months now. And so, if people are interested, they ought to just go to the website and sign up the mailing list of lucid dreams.
 
 [01:46:39] Art Bell:  
 Well, I'm interested. How does it work? How does it sense?

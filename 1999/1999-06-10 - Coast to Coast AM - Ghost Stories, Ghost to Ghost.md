@@ -939,7 +939,7 @@ It was kind of scurrying.
 All right.
 
 [01:05:09] Caller 6 (Tony):  
-And it went from behind one tree onto the next tree, and it was behind this tree as well. Not getting a great look at it, I proceeded towards the tree with my butcher's knife. I got to the oak tree. I prepared for the worst, knowing whatever it was had to be there according to all the laws of physics.
+And it went from behind one tree onto the next tree, and it was behind this tree as well. Not getting a great look at it, I proceeded towards the tree with my butcher's knife. When I got to the oak tree, I prepared for the worst, knowing whatever it was had to be there according to all the laws of physics.
 
 [01:05:27] Art Bell:  
 Right.

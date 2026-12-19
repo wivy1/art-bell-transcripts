@@ -410,7 +410,7 @@ All right.
 I was calling to talk to you about the death penalty. I would like to explain to you why I stand in my position.
 
 [00:31:52] Art Bell:  
-What is your Well, first tell us what your position is, actually.
+What is your position? Well, first tell us what your position is, actually.
 
 [00:31:55] Caller 4 (Kawasi):  
 All right. I am against it.
@@ -1940,7 +1940,7 @@ It's low power, but but ten watts for us is a lot of power, of course.
 Sure.
 
 [02:13:28] Seth Shostak:  
-It's only a million miles away and ten ten watts. That's a whopping signal for us, and so this signal was sort of leaking in, you know, sort of coming in the side of the telescope, coming in what are called the side lobes.
+If it's only a million miles away and ten ten watts, that's a whopping signal for us, and so this signal was sort of leaking in, you know, sort of coming in the side of the telescope, coming in what are called the side lobes.
 
 [02:13:40] Art Bell:  
 Right.

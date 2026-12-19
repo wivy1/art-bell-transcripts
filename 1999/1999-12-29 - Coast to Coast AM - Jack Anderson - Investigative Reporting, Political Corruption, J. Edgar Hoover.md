@@ -219,7 +219,7 @@ Girls' answers.
 Oh, really? And the answer was?
 
 [00:35:41] Caller 3 (Kurt):  
-And the answer was, which was the best answer I've had to date about Y2K, and something I agree very much with, and that is, anybody tries to tell you it's definitely not going to be anything at all is wrong. Anybody that tries to say it's going to be the end of the world is probably wrong too. It's somewhere in the middle, and nobody for sure.
+And the answer was, which was the best answer I've had to date about Y2K, and something I agree very much with, and that is, anybody tries to tell you it's definitely not going to be anything at all is wrong. Anybody that tries to say it's going to be the end of the world is probably wrong too. It's somewhere in the middle, and nobody knows for sure.
 
 [00:36:01] Art Bell:  
 Yeah, that's my take on it too. I have no idea what's going to happen now. This, I'm calling it a precursor event in Great Britain that got vastly underreported. Is, I think, a kind of an interesting indicator, don't you?
@@ -573,7 +573,7 @@ They were following me two blocks behind wherever I went. I mean, literally foll
 Nixon used the IRS?
 
 [01:06:18] Jack Anderson:  
-Did they use the IRS? Let me tell you the sad story. They cracked down on my income tax returns. My accountant said, "Don't worry about it. They will determine in 48 hours that your returns are clear. They're very simple. I've taken good care of them. Don't worry." Six years later, they were still investigating me. They were looking for dirt, and believe this or not, Art, they forged a tax return in my name. I cannot prove that this was done by the top people. It may have been done by anybody inside the IRS. They forged a phony tax return and used that to crack down on my bank accounts, to start closing my bank accounts, to start putting me out of business. Fortunately, I had a source inside of Internal Revenue. He came up with the forged return, and I waved this under the noses of the Internal Revenue people, and they dropped their investigation.
+Did they use the IRS? Let me tell you the sad story. They cracked down on my income tax returns. My accountant said, "Don't worry about it. They will determine in 48 hours that your returns are clear. They're very simple. I've taken good care of them. Don't worry." Six years later, they were still investigating me. They were looking for dirt, and believe this or not, Art, they forged a tax return in my name. I cannot prove that this was done by the top people. It may have been done by anybody inside the IRS. They forged a phony tax return and used that to crack down on my bank accounts, to start closing my bank accounts, to start putting me out of business. Fortunately, I had a source inside of Internal Revenue. He came up with the forged return, and I waved this under the noses of the Internal Revenue people, and they dropped their investigation in a big hurry.
 
 [01:07:29] Art Bell:  
 You're telling me they forged your signature on a tax return.
@@ -645,7 +645,7 @@ Oh yeah. Oh yeah. In my hand, I couldn't hold them all. I had about a.
 But you just pointed out yourself, Jack. It's not legal.
 
 [01:11:46] Jack Anderson:  
-It's not legal. I had a two foot stack of surveillance reports from the FBI. One of them was they were following me when I had lunch with the CIA director, Helms had lunch with him at the at a hotel in Washington, and there's big discussion in the CIA papers about what are we going to do? Can we spy on our own boss? And they resolved it by not eavesdropping on our conversation, but taking a table about three or four tables down so they could watch us. They watched us, but they turned off the eavesdropping machines while I was sitting with the director of the CIA.
+It's not legal. I had a two foot stack of surveillance reports from the FBI. One of them was they were following me when I had lunch with the CIA director, Richard Helms, had lunch with him at the at a hotel in Washington, and there's big discussion in the CIA papers about what are we going to do? Can we spy on our own boss? And they resolved it by not eavesdropping on our conversation, but taking a table about three or four tables down so they could watch us. They watched us, but they turned off the eavesdropping machines while I was sitting with the director of the CIA.
 
 [01:12:41] Art Bell:  
 That's that implies there's movement within the CIA, not directed by the director.
