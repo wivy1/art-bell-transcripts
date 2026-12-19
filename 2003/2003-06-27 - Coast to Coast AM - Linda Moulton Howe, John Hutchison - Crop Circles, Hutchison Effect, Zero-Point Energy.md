@@ -131,7 +131,7 @@ The formation was exactly in the area where the light came from, but because the
 And as we move past the bottom of the half hour into the next segment, we will hear some more comments from England, from Belgium, and the United States on extraordinary formations there.
 
 [00:21:01] Art Bell:  
-All right, all right, Linda, hold tight, and we'll be right back to you. You know, it seems to me that Linda, more than anybody that we interview, has investigated crop circles. I mean, really poured into it scientifically, and she should have an opinion, wouldn't you think, on what they mean, or maybe even just a good educated guess. But that's the question I'd like to ask. Overall, after all these years and all these formations, what the hell do they mean? Maybe, as Ed Dames said, it's obvious what they mean. Means goodbye crops from the high desert. I'm Art Bell.
+All right, all right, Linda, hold tight, and we'll be right back to you. You know, it seems to me that Linda, more than anybody that we interview, has investigated crop circles. I mean, really poured into it scientifically, and she should have an opinion, wouldn't you think, on what they mean, or maybe even just a good educated guess. But that's the question I'd like to ask. Overall, after all these years and all these formations, what the hell do they mean? Maybe, as Ed Dames said, it's obvious what they mean. It means goodbye crops. From the High Desert, I'm Art Bell.
 
 [00:22:29] Ross Mitchell (recording):  
 Premiere Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George here's special guest host Art Bell.
@@ -275,10 +275,10 @@ Yes, I did. I obviously I was very skeptical at first and looked at the center p
 And he didn't find any tracks of any kind anywhere. And the aerials, which are on the June 13th `earthfiles.com` of this formation, show it to be extraordinarily beautiful, very similar to what you think of now when you think of England and Germany and Holland, which is very unusual for the United States.
 
 [00:42:04] Art Bell:  
-All right, Linda, we're right up against top of the hour. If you want to give out any contact info, do it now.
+All right, Linda, we're right up against the top of the hour. If you want to give out any contact info, do it now.
 
 [00:42:09] Linda Moulton Howe:  
-Yes, thanks. Contact me, `earthfiles@earthfiles.com`. Go look at the website `earthfiles.com` and tonight's report, and please let me know if anything occurs in your area, your state, or your country.
+Yes, thanks. Contact me at `earthfiles@earthfiles.com`. Go look at the website `earthfiles.com` and tonight's report, and please let me know if anything occurs in your area, your state, or your country.
 
 [00:42:25] Art Bell:  
 All right. Ah, as always, Linda, an absolute pleasure having you here.
@@ -302,7 +302,10 @@ Anybody got a minute?
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [00:45:08] Art Bell:  
-You know, many times over the years we've interviewed people, scientists, people with PhDs, and very extremely well credentialed men. Every now and then we interview a scientist who may not be so well credentialed, but may discover something that'll rock the world. And that would be the case with tonight's John Kenneth Hutchison. He may rock the world. He may have discovered what others theorize is there, think is there, this zero-point energy, this source energy that we don't understand at all. He may have harnessed it. He may have begun to release it. At any rate, a lot of times people like John, they just don't know what they shouldn't do, you know, and so they go ahead and they do it anyway with very shocking results. I mean, very surprising results, and it's just because they don't know they shouldn't try it. They go ahead and they try it anyway. In a moment from Western Canada, John Kenneth Hutchison, stay right where you are. Canadian-born scientist John Kenneth Hutchison is credited with the discovery of a highly anomalous electromagnetic field that causes, get this, the gelification of metals, spontaneous levitation of common substances, and other effects resulting from what is believed to be a very complex scalar wave interaction between electromagnetic fields and matter. That's pretty complicated. Sounds that way, right? But the gelification of metals, the spontaneous levitation of things-that means rising, just rising into the air. Of the so-called Hutchison effect from Western Canada. Here is John. John, welcome to the program.
+You know, many times over the years we've interviewed people, scientists, people with PhDs, and very extremely well credentialed men. Every now and then we interview a scientist who may not be so well credentialed, but may discover something that'll rock the world. And that would be the case with tonight's John Kenneth Hutchison. He may rock the world. He may have discovered what others theorize is there, think is there, this zero-point energy, this source energy that we don't understand at all. He may have harnessed it. He may have begun to release it. At any rate, a lot of times people like John, they just don't know what they shouldn't do, you know, and so they go ahead and they do it anyway with very shocking results. I mean, very surprising results, and it's just because they don't know they shouldn't try it. They go ahead and they try it anyway. In a moment from Western Canada, John Kenneth Hutchison, stay right where you are. Canadian-born scientist John Kenneth Hutchison is credited with the discovery of a highly anomalous electromagnetic field that causes, get this, the gelification of metals, spontaneous levitation of common substances, and other effects resulting from what is believed to be a very complex scalar wave interaction between electromagnetic fields and matter. That's pretty complicated. Sounds that way, right? But the gelification of metals, the spontaneous levitation of things-that means rising, just rising into the air. Of the so-called Hutchison effect from Western Canada. Here is John.
+
+[00:47:12] Art Bell:  
+John, welcome to the program.
 
 [00:47:13] John Hutchison:  
 Well, it's nice to be with you again, Art.
@@ -1966,7 +1969,7 @@ Plenty of those, and all kinds of religious reaction of all sorts. That'd be wil
 Yeah, and that's something I really don't want to bring that kind of energy towards me.
 
 [02:04:00] Art Bell:  
-How are you in the in the real world, one in which you're forced to live, John? Eventually, you're going to have to make some bucks out of all of this. Either that, or it's time for a second career. You've got either figure out a way to to pay off, or you know you're going to just sort of fade away, and there's not going to be any future for you. So you got to figure out a way to make this pay off. You need what investors, people to have a demonstration, become believers, and then support you.
+How are you in the in the real world, one in which you're forced to live, John? Eventually, you're going to have to make some bucks out of all of this. Either that, or it's time for a second career. You've got to either figure out a way to to pay off, or you know you're going to just sort of fade away, and there's not going to be any future for you. So you got to figure out a way to make this pay off. You need what investors, people to have a demonstration, become believers, and then support you.
 
 [02:04:32] John Hutchison:  
 What? I've always seemed to have angels that come along, and I never really, you know, I. To me, it's I may fade away. So what? I mean, we all fade away in time.
@@ -2098,7 +2101,7 @@ Yes,
 My sponsor there went out to the University of British Columbia and started he started talking, and then oh we don't touch that area. The guys just sort of backed off real quick, and then same thing sort of happened in the Pentagon when in the early days when they took the film there, one general really got set and said you can't show that stuff in here, and then the other general said what if it's true? Are you ready to go see Reagan right away about it? And so something was a deal.
 
 [02:13:23] Art Bell:  
-Raving lunatic wasn't in my little list here, but I'll add it. It says right down the line there, raving lunatic. All all right. Here comes some phone calls. Let's let's see what people have to say. All right.
+Raving lunatic wasn't in my little list here, but I'll add it. It says right down the line there, raving lunatic. All all right. Here come some phone calls. Let's let's see what people have to say. All right.
 
 [02:13:36] John Hutchison:  
 Oh, okay, Art.
@@ -2431,7 +2434,10 @@ And nobody ended up in the middle of the cement in your basement or something.
 No, nothing of whereof.
 
 [02:22:41] Art Bell:  
-East of the Rockies, you're on the air with John Hutchison. Hello. Number one, I can't take your name on the air. Number two, your audio is so distorted, I could never understand a word you'd say. Number one, I can't take your name on the air. Number two, your audio is so distorted, I could never understand a word you'd say. I have no idea what you were on there, but it was not a good phone. West of the Rockies, let's try you. You're on the air with John Hutchison. Hello.
+East of the Rockies, you're on the air with John Hutchison. Hello. Number one, I can't take your name on the air. Number two, your audio is so distorted, I could never understand a word you'd say. Number one, I can't take your name on the air. Number two, your audio is so distorted, I could never understand a word you'd say. I have no idea what you were on there, but it was not a good phone.
+
+[02:22:59] Art Bell:  
+West of the Rockies, let's try you. You're on the air with John Hutchison. Hello.
 
 [02:23:03] Caller 3:  
 Hello there. I was wondering if you've ever incorporated color into your equations.
@@ -2589,7 +2595,7 @@ Premiere Radio Networks presents Coast to Coast AM with George Noory, and now fi
 George is probably off on an island somewhere, sipping martinis with pretty island girls and palm fronds, and it's probably not that, but that's what you want to imagine, right? Anyway, he's recharging his batteries with some good zero-point something or another, and he'll be back Monday. In the meantime, I'm Art Bell. How you doing? My guest is John Hutchison, and he's either, I suppose, from many points of view out there, a total raving lunatic, or he's a man onto something that could literally save civilization, pull it up by its bootstraps, and give it the energy it's going to need to survive. We'll be right back. I'm curious, John. very curious. Do you invite more media attention? I mean, if after doing this program, for example, you you get calls from I I don't know the BBC, independents up there, American television stations or networks that want to come and film your effect. Do you invite that? Do you want that, or is that a pain in the butt?
 
 [02:31:50] John Hutchison:  
-I kind of enjoy interacting with people. I you know if you get a good producer and director, it's kind of fun to do these things because I find kids love it. You know the the finished product. I get kind of shy. I don't want to go outside. You know I kind of hide away for a while when there's
+I kind of enjoy interacting with people. I you know if you get a good producer and director, it's kind of fun to do these things because I find kids love it. You know the the finished product. I get kind of shy. I don't want to go outside. You know I kind of hide away for a while when it airs.
 
 [02:32:05] Art Bell:  
 I hear sirens back there. They're not coming for you, are they?
@@ -2724,7 +2730,7 @@ Yeah.
 And so you're just talking about. You're not even going further with a new lab and current experiments and going further.
 
 [02:37:26] John Hutchison:  
-It's more been in the '90s. More of to Japan and other countries to go on lecture tours, and there was a huge, huge in Hiroshima City a huge Tesla lab set up there for me. But it just seemed to be, I call it the Roaring Nineties of doing. The
+It's more been in the '90s. More of invitations to Japan and other countries to go on lecture tours, and there was a huge, huge in Hiroshima City a huge Tesla lab set up there for me. But it just seemed to be, I call it the Roaring Nineties of doing. The
 
 [02:37:46] Art Bell:  
 Nineties were roaring for you. You did the work in the eighties. It got noticed and to some degree funded in the nineties. But now, not not so much. Is that true?

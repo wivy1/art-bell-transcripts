@@ -38,7 +38,7 @@ Yeah, well, basically, it's like never tell anybody what you're doing. You sign 
 All right, so you didn't get a call like, you know, how's the family, doctor? Cute little girl you have there, or something awful like that?
 
 [00:11:27] Barry E. Taff:  
-No, but I did get a visit from members of two different groups on a weekend morning at about 11 a.m. in the late seventies, and they were complaining about someone I can't use the name of a powerful family who was trying to investigate me through these agencies, and I learned who it was. I went, "What? This is the aunt of a girl I'm dating, and the girl, she's my age. It was like 29 or 30 at the time."
+No, but I did get a visit from members of two different groups on a weekend morning at about 11 a.m. in the late seventies, and they were complaining about someone I can't use the name of a powerful family who was trying to investigate me through these agencies, and I learned who it was. I went, "What? This is the aunt of a girl I'm dating." "How old is the girl?" "She's my age. It was like 29 or 30 at the time."
 
 [00:11:57] Art Bell:  
 Right.
@@ -119,7 +119,7 @@ In other words, you were sick of school. You were ready to get expelled.
 No, I didn't. No, I just told him about. He meant doing it to other students.
 
 [00:20:46] Art Bell:  
-Oh, I see. Yeah, but he had just threatened you with expulsion for doing.
+Oh, I see. Yeah, but he had just threatened you with expulsion for doing it.
 
 [00:20:49] Barry E. Taff:  
 Yeah,
@@ -262,7 +262,7 @@ So we took her notes. We took notes down, but we looked. They said, "Really, the
 What I was going to ask: Could you measure it?
 
 [00:32:09] Barry E. Taff:  
-Not all the time. The temperature drop was also correlated with a disgusting odor of decomposing organic matter, like a body rotting.
+Not all the time. We also- The temperature drop was also correlated with a disgusting odor of decomposing organic matter, like a body rotting.
 
 [00:32:20] Art Bell:  
 Right,
@@ -274,7 +274,7 @@ And you know we smelled it. We didn't. We smelled it. We didn't. We brought in a
 Can I ask you when you say pops? I actually have a couple questions. When you say pops of light, what do you mean?
 
 [00:32:58] Barry E. Taff:  
-Like just like a light popped on real quickly, and it popped on and popped off, popped on. But the lights began to move. We called them. I called them corpuscular masses because they looked like gelatinous in nature, and they were clearly three dimensional, very dynamic, and flying around the room. And they were always lime green in color. Do not ask me why, because I have no idea.
+Like just like a light popped on real quickly, and it popped on, it popped off, popped on. But the lights began to move. We called them. I called them corpuscular masses because they looked like gelatinous in nature, and they were clearly three dimensional, very dynamic, and flying around the room. And they were always lime green in color. Do not ask me why, because I have no idea.
 
 [00:33:20] Art Bell:  
 Okay, but what I will ask is, take you back one other question, then you can go on, and that is, you said you encountered witnesses to corroborate this woman's story before you really got into it. What did they see, and how many witnesses?
@@ -610,7 +610,7 @@ Going back decades, it's nothing new.
 Right.
 
 [01:21:20] Barry E. Taff:  
-And I discuss here's the whole thing, but this is in my book and in my website. If we are the result of someone else's experiment, then they're not from Earth. That means we have an inconceivable future and an unimaginable, an unthinkable past and unimaginable future. It throws into question everything about the human race.
+And I discuss here's the whole thing, but this is in my book and in my website. If we are the result of someone else's experiment, then they're not from Earth. That means we have an inconceivable future and an unimaginable, an inconceivable past and unimaginable future. It throws into question everything about the human race.
 
 [01:21:40] Art Bell:  
 Yeah.
@@ -751,7 +751,7 @@ What things seem? It seems there have relevance emotionally to us. So you really
 Look, I don't. I hate that phrase. I love my car. I liked my car. It served a useful function, but I wasn't like a lot of people. I wasn't a car nut. I didn't go out and go, oh car, car, I love you. You know, I wasn't like that with my car. It's just a thing. So I don't want to overblow it.
 
 [01:32:45] Barry E. Taff:  
-No, but see, it might have. Even though it may not be a conscious thing, you know, like we all go out and buy certain cars for certain needs. We like the way it looks, the way it feels, the way it drives, the way it sounds, versus just buying any piece of junk we're in front of our eyes.
+No, but see, it might have. Even though it may not be a conscious thing, you know, like we all go out and buy certain cars for certain needs. We like the way it looks, the way it feels, the way it drives, the way it sounds, versus just buying any piece of junk we're in front of, in front of our eyes.
 
 [01:33:00] Art Bell:  
 Now my '98 Firebird Trans Am, I love that. Okay,
@@ -892,7 +892,7 @@ I have one more question.
 Yeah, go ahead.
 
 [01:40:54] Caller 4 (Al):  
-Has your guest ever heard of John Hutchison, the Canadian
+Has your guest ever heard of John Hutchison, the Canadian physicist?
 
 [01:40:58] Art Bell:  
 Sure.
@@ -901,7 +901,7 @@ Sure.
 Yes.
 
 [01:40:58] Caller 4 (Al):  
-Physicist, well, self-made physicist, and he recently, last I heard, using his equipment, opened up some sort of portal where he claims that he and his partner saw shadow people.
+Well, self-made physicist, and he recently, last I heard, using his equipment, opened up some sort of portal where he claims that he and his partner saw shadow people.
 
 [01:41:12] Art Bell:  
 Really?
@@ -967,7 +967,7 @@ Yes, Doctor Taff, I'm going to see if I can't wrap my mind around this, and then
 Okay. Well, we don't have a lot of time here. So if you have a question that evolves from this,
 
 [01:45:35] Caller 5:  
-The real mystery would be, and I'll shut this down. Real mystery to me would be who's holding the order of all of these manifestations that we call poltergeists and UFOs and humans and animals and plants and states of being? And hope that wasn't too complex. Thanks. It's a great show. Again, Art, thanks.
+The real mystery would be, and I'll shut this down. Real mystery to me would be who's holding the order of all of these manifestations that we call poltergeists and UFOs and humans and animals and plants and states of being? And I hope that wasn't too complex. Thanks. It's a great show. Again, Art, thanks.
 
 [01:45:53] Art Bell:  
 All right, well, thank you very much. I'm not sure that I got all of that, Doctor. Maybe you did.
@@ -1045,7 +1045,7 @@ Yes. Good evening. It's Adrian Vance.
 Yes, sir.
 
 [01:49:21] Caller 7 (Adrian Vance):  
-Old friend of Barry Taff and you know, we used to talk when I was at KDWN.
+I'm a friend of Barry Taff, and you, you know, we used to talk when I was at KDWN.
 
 [01:49:27] Art Bell:  
 Yes, sir.
@@ -1279,7 +1279,7 @@ I'm like, "Who the hell is Bob?"
 Yeah, who the hell is Bob?
 
 [01:58:40] Caller 9:  
-Well, that's - he's been following me since I was a little girl. And - but every time she was gone, this glowing ball of energy would sit in the and I tried to debunk it. I checked to make sure it wasn't you know lights from a different house. I blacked out the windows. I blacked out the doors, and the ball would still be there every time I would take out a camera to try to take a picture of it. It would go through the wall into the next room, like go into the next room, take a picture, and come back in the other room. It did not want to be photographed. When we got to arguments, I would feel like we had a huge fight one time. I she walked outside. I start to walk out into the living room, and I got thrown. So I don't know what it is, but nobody's ever been able to give me a logical explanation as how a hamburger gets pulled out of a bag, unwrapped right in front of me, and there's nobody within five feet of the damn thing.
+Well, that's - he's been following me since I was a little girl. And - but every time she was gone, this glowing ball of energy would sit in the and I tried to debunk it. I checked to make sure it wasn't you know lights from a different house. I blacked out the windows. I blacked out the doors, and the ball would still be there every time I would take out a camera to try to take a picture of it. It would go through the wall into the next room, like go into the next room, take a picture, and come back in the other room. It did not want to be photographed. When we got into arguments, I would feel like we had a huge fight one time. I she walked outside. I started to walk out into the living room, and I got thrown. So I don't know what it is, but nobody's ever been able to give me a logical explanation as how a hamburger gets pulled out of a bag, unwrapped right in front of me, and there's nobody within five feet of the damn thing.
 
 [01:59:33] Art Bell:  
 Doctor,
@@ -1640,7 +1640,7 @@ Yes, sir. That gave me an explanation, you know, as to what this, you know, this
 Right. An obsession, I guess you would call it. Is it? Is that a fair word? Obsession.
 
 [02:17:44] Caller 12:  
-I guess you could say that.
+I guess you could say that. Uh-huh.
 
 [02:17:45] Art Bell:  
 I did. All right. Well, thank you very much. Very interesting, and I would like to say something. I and by the way, we've lost the doctor. I can't really dial him back up right now in the middle of a show or in the middle of the last minutes of a show, but I am very, very interested in the possibility of past lives. I have no idea whether it could be or is, but I have this feeling that there is something to it, and I've sort of looked into it more than you know, and it's something I would like to get some guests on. Let's go to Fallon, Nevada. You're on the air. Hello.
