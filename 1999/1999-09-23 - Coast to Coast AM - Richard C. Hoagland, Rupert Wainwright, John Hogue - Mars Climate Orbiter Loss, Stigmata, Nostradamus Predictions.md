@@ -255,7 +255,13 @@ I know. I know. It sounds bad.
 But what I'm saying here is, look, we had sources after Mars Observer. This is what is so eerie and what relates specifically to this announcement I'm going to make in a couple of minutes here. We had sources, four different engineers inside NASA who called me after the so-called disappearance six years ago, and told me it was alive and well, and had been taken into the black. And when you start to go through the detailed timeline of all the efforts that were conducted to bring it back, to find it, to rescue it, determine if it was still alive somewhere out there, six years ago, you find the one thing that was never done, which was inexplicable and is unaddressed to this day. And that is they did not reboot the backup computer.
 
 [00:27:31] Art Bell:  
-I remember, yes, I remember. Right, yes, yes.
+I remember, yes, I remember.
+
+[00:27:32] Richard C. Hoagland:  
+Right?
+
+[00:27:33] Art Bell:  
+Yes, yes.
 
 [00:27:33] Richard C. Hoagland:  
 And remember, you carry on spacecraft two separate computers just in case something goes wrong with number one. You got number two. It's called redundancy.

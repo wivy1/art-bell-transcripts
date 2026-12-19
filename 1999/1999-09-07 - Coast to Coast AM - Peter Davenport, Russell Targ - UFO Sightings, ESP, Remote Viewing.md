@@ -2314,7 +2314,13 @@ That's really remarkable. I understand there's some experimentation going on now
 You've got to connect the camera to it.
 
 [03:50:13] Art Bell:  
-Something like that. Really weird. Listen, it has been a total pleasure to have you on, Russell. Thank you very much. I hope everybody goes out and buys Heart of the Mind, and I can assure you, after hearing this, a lot of people are going to.
+Something like that. Really weird. Listen, it has been a total pleasure to have you on, Russell.
+
+[03:50:18] Russell Targ:  
+Thank you very much.
+
+[03:50:19] Art Bell:  
+I hope everybody goes out and buys Heart of the Mind, and I can assure you, after hearing this, a lot of people are going to.
 
 [03:50:26] Russell Targ:  
 Thank you very much. It was a pleasure talking with you tonight.

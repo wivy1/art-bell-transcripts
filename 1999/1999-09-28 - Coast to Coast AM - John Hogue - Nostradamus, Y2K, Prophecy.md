@@ -1015,7 +1015,13 @@ Yes, Deuteronomy.
 Yes, yes.
 
 [01:32:56] John Hogue:  
-And also Matthew. Yes, yes. And the only problem with that argument is you don't hear the opposite argument. You don't hear what the Hittites said about Deuteronomy or the Canaanites when Moses made those statements. And you know how it is with an argument. If the only data you have is from the group that supports one side of the argument, it's little. It's you know, it may be true, it may be not true, but objectively speaking, it's a bit subjective. It's open interpretation. It may be open to a certain prophetic bias, what I like to call propaganda.
+And also Matthew.
+
+[01:32:57] Art Bell:  
+Yes, yes.
+
+[01:32:58] John Hogue:  
+And the only problem with that argument is you don't hear the opposite argument. You don't hear what the Hittites said about Deuteronomy or the Canaanites when Moses made those statements. And you know how it is with an argument. If the only data you have is from the group that supports one side of the argument, it's little. It's you know, it may be true, it may be not true, but objectively speaking, it's a bit subjective. It's open interpretation. It may be open to a certain prophetic bias, what I like to call propaganda.
 
 [01:33:33] Art Bell:  
 Well, I guess that's true. What about the people who just don't care? In other words, their attitude is, well, if it's all going to end, you know, whether they happen to believe in the next life or not, there's not a damn thing I can do about it. So, you know,
@@ -1258,7 +1264,13 @@ Oh, I well,
 Bro, the world it would be a reversal of nations in Nostradamus.
 
 [01:56:08] Art Bell:  
-Well, for one thing, we'd better give up sex if that happens, and we'll be at just the wrong stage to give it up with our hormones raging away, right? Yeah. And the government will be preaching no sex. Talk about a revolution.
+Well, for one thing, we'd better give up sex if that happens, and we'll be at just the wrong stage to give it up with our hormones raging away, right?
+
+[01:56:16] John Hogue:  
+Yeah.
+
+[01:56:17] Art Bell:  
+And the government will be preaching no sex. Talk about a revolution.
 
 [01:56:24] John Hogue:  
 Yeah. I mean, there's some wonderful and wacky things that are going to come in the next millennium. It's going to be it's not going to be boring.

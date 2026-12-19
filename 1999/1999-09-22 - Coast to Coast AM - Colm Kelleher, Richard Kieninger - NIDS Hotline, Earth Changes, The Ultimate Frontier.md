@@ -582,7 +582,13 @@ Well, how did these people come to you? I mean, is it just one of those things w
 Well, a stranger approached me while I was standing on the sidewalk in front of the apartment where I lived as a child, and started telling me some very interesting things. I mean, I paid attention. Mostly, he was giving me answers to things I hadn't had any questions about yet. But as I grew older and the questions arose, I realized that I already had the answers, and that was a big help.
 
 [01:07:54] Art Bell:  
-All right, I'm trying to get an overview of what you've done and why you've done it. And so these people kept appearing to you then throughout your life, right? Fairly frequently,
+All right, I'm trying to get an overview of what you've done and why you've done it. And so these people kept appearing to you then throughout your life.
+
+[01:07:59] Richard Kieninger:  
+Right.
+
+[01:08:00] Art Bell:  
+Fairly frequently,
 
 [01:08:03] Richard Kieninger:  
 About every six months or so.
@@ -1909,7 +1915,13 @@ Well, certain radio stations do certain other things at that moment, and so we'r
 I agree. I agree.
 
 [02:44:32] Art Bell:  
-Yeah, I like it. All right, thank. I hope something develops. All right, sir. Thank you. Take care. Right. East of the Rockies, you're on the air. Good morning.
+Yeah, I like it. All right, thank. I hope something develops. All right, sir.
+
+[02:44:35] Caller 12 (Jason):  
+Thank you.
+
+[02:44:35] Art Bell:  
+Take care. Right. East of the Rockies, you're on the air. Good morning.
 
 [02:44:40] Caller 13:  
 Hello, Art. It's it was kind of serendipitous that the caller called in earlier about the Nag Hammadi texts. Oh, yes. I had just opened that book not more than a half hour earlier and was sitting at my table reading it.
@@ -1969,7 +1981,13 @@ Oh, it sounds very good. Sounds very good. Well, we all know the Catholic Church
 Never.
 
 [02:47:05] Art Bell:  
-Goodbye, sir. Thank you. I'm looking forward to that tomorrow night. As you know, I perhaps conducted the most comprehensive interviews ever done on radio with Father Malachi Martin. Malachi, I guess I should say, who also has passed away, and he was very much aware of these sorts of things, stigmata, the phenomena of stigmata. So I'm really looking forward to that, and I have every expectation that we will have the director of that movie on tomorrow night to talk about the phenomena and the movie. Do I believe in that? Yes, I do. Do I believe that the manifestation could occur if a person believed it strongly enough? In other words, it could be a product of their own faith and belief? Yes, I think that's possible. But it is at any rate a very interesting topic. So tomorrow night, with luck, the director of the movie *Stigmata*. West of the Rockies, you're on the air. Hello.
+Goodbye, sir.
+
+[02:47:06] Caller 13:  
+Thank you.
+
+[02:47:07] Art Bell:  
+I'm looking forward to that tomorrow night. As you know, I perhaps conducted the most comprehensive interviews ever done on radio with Father Malachi Martin. Malachi, I guess I should say, who also has passed away, and he was very much aware of these sorts of things, stigmata, the phenomena of stigmata. So I'm really looking forward to that, and I have every expectation that we will have the director of that movie on tomorrow night to talk about the phenomena and the movie. Do I believe in that? Yes, I do. Do I believe that the manifestation could occur if a person believed it strongly enough? In other words, it could be a product of their own faith and belief? Yes, I think that's possible. But it is at any rate a very interesting topic. So tomorrow night, with luck, the director of the movie *Stigmata*. West of the Rockies, you're on the air. Hello.
 
 [02:48:23] Caller 14 (Deb):  
 Art Bell.
@@ -2059,7 +2077,13 @@ Hi, Art. How you doing tonight?
 Just fine, sir.
 
 [02:55:00] Caller 15 (Robert):  
-Good. This is Robert from Saskatchewan, Canada. Yes, sir. Up by the crop circle there.
+Good. This is Robert from Saskatchewan, Canada.
+
+[02:55:03] Art Bell:  
+Yes, sir?
+
+[02:55:03] Caller 15 (Robert):  
+Up by the crop circle there.
 
 [02:55:05] Art Bell:  
 Yes, indeed.
@@ -2371,7 +2395,13 @@ You do. How you doing? Did you get my pages on evil people incorporated? Kind of
 Well, I'm sorry, I don't recall.
 
 [03:07:08] Caller 21 (Steve):  
-That's all right. I'm glad things are doing well, and I'm back in Phoenix. Actually, I'm in Glendale, and I'm listening to you. And I'm again concerned with the earthquakes. Yeah. How's Gordon? Michael Gordon doing? Is he Gordon-Michael Scallion? Yeah.
+That's all right. I'm glad things are doing well, and I'm back in Phoenix. Actually, I'm in Glendale, and I'm listening to you. And I'm again concerned with the earthquakes.
+
+[03:07:17] Art Bell:  
+Yeah.
+
+[03:07:18] Caller 21 (Steve):  
+How's Gordon? Michael Gordon doing? Is he Gordon-Michael Scallion? Yeah.
 
 [03:07:23] Art Bell:  
 Well, I imagine he's sort of shaking his head, yes. Right now, about now.

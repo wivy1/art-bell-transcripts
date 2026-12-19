@@ -377,7 +377,13 @@ You've got to imagine that it's possible that we're dealing with a military expe
 Well, if it's our hardware, it's a quarter mile long, it can outfly an F-15, and it can hover motionless. I am impressed with the engineers that can design and build those things.
 
 [00:40:50] Art Bell:  
-That is impressive. In the next hour, I'm going to have Doctor Steven Greer on, and as you know, he is well convinced that we are being visited. Yes. Have you come to the same conclusion yet? Or, in other words, are you beginning to topple toward extraterrestrial visitation as the only reasonable answer?
+That is impressive. In the next hour, I'm going to have Doctor Steven Greer on, and as you know, he is well convinced that we are being visited.
+
+[00:40:59] Peter Davenport:  
+Yes.
+
+[00:41:00] Art Bell:  
+Have you come to the same conclusion yet? Or, in other words, are you beginning to topple toward extraterrestrial visitation as the only reasonable answer?
 
 [00:41:12] Peter Davenport:  
 Yeah. There's very little remaining doubt in my mind. That is my conclusion. That is the conclusion of most serious-minded investigators, not just in the United States but around the world. We are dealing with sophisticated craft that are under intelligent control. That's my belief, and the government doesn't want us to think about this. I recently stumbled upon a fascinating little book by an American author. His name is William Dudley Pelley. Very well known in the 1920s and '30s. *Seven Minutes in Eternity*. He rented a bungalow outside Los Angeles in 1929, and one night he found himself going up a tube of white light, and he arrived in a round room or an oval-shaped room with curved walls. He was lying on a very cool table, and he reports in that book that he saw friends who had long been deceased in that room, and he spoke with them. Now, some have concluded it might have been a near death experience, but it is a fascinating account and it dominated this author's life until his death in I think the nineteen late fifties or sixties. He wrote copious quantities about that incident.
@@ -578,7 +584,13 @@ Well, you know it's still going to be difficult. I mean, we have wonderful theor
 No, what you have to do is you have to pull it both together, and that's exactly what I'm trying to do in this new book. And by the way, one way to do it is to take these people out with you. I'll give you an example. There's a tenured professor of hard sciences at the University of New Hampshire who is connected at a very high level to the National Science Foundation and to other big institutions. He heard about me through a top secret witness who is his cousin, an Eisenhower era witness who actually saw the Roswell remains. And this man contacted me and got involved with CSETI. I took him out to Joshua Tree Wilderness in Southern California on a training, and by the way, we're going there in November. People can find out about that at `www.cseti.org`. And what I did was take him out there. We engage these protocols, which are admittedly really outside the box.
 
 [01:25:07] Art Bell:  
-All right, we'll talk about that. This is a cliffhanger. We're at the top of the hour. We are okay. Yeah, relax, and we'll tackle this one when we get back. So a PhD went out, huh? Now this is going to be interesting indeed, because obviously the protocols work. And by the way, we will talk about those contact protocols shortly. This is Coast to Coast AM.
+All right, we'll talk about that. This is a cliffhanger. We're at the top of the hour.
+
+[01:25:12] Steven M. Greer:  
+We are, okay.
+
+[01:25:12] Art Bell:  
+Yeah, relax, and we'll tackle this one when we get back. So a PhD went out, huh? Now this is going to be interesting indeed, because obviously the protocols work. And by the way, we will talk about those contact protocols shortly. This is Coast to Coast AM.
 
 [01:28:17] Art Bell:  
 My guest, of course, is Doctor Steven Greer. CSETI's Doctor Steven Greer. You may go to his new website by simply going to mine and scrolling down to his name and clicking on it. We've got a link right there for you. His new book, *Extraterrestrial Contact: The Evidence and the Implications*. And you can read a little bit about his new book up there, and I guess a little synopsis, or at least does some part of it as well. Sounds like a pretty good deal to me.

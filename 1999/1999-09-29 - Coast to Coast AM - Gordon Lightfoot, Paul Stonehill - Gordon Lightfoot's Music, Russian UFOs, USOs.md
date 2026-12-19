@@ -752,7 +752,11 @@ They will be taken care of. There will be whatever wealth they have in Russia wi
 [00:55:56] Art Bell:  
 Well, now you're just really scaring the hell out of me. All right, Paul, hold on. We're going to a break here at the bottom of the hour, and we'll be right back.
 
-Okay, I'm here. All right, good. Stay, stay there. Don't, don't hang up. No matter what you do, don't hang up. Well, great. And unfortunately, I think he's exactly correct. That's the way it's headed. The question is, what it's going to be like on the other end for us, our relationship with the new Soviet Union. Is that what we have to think about? Good morning, everybody. Paul Stonehill is here, and we're going to get to UFOs and the paranormal. But I don't know, this stuff is even scarier. And here, I thought it was safe to come out of the fallout shelter. We'll be right back.
+[00:56:05] Paul Stonehill:  
+Okay, I'm here.
+
+[00:56:06] Art Bell:  
+All right, good. Stay, stay there. Don't, don't hang up. No matter what you do, don't hang up. Well, great. And unfortunately, I think he's exactly correct. That's the way it's headed. The question is, what it's going to be like on the other end for us, our relationship with the new Soviet Union. Is that what we have to think about? Good morning, everybody. Paul Stonehill is here, and we're going to get to UFOs and the paranormal. But I don't know, this stuff is even scarier. And here, I thought it was safe to come out of the fallout shelter. We'll be right back.
 
 You know what happens? He continues to people who don't have guns. Remember Tiananmen Square? Chinese didn't have guns. Chinese government had tanks, and that's what happens to people who don't have guns. And you might say, "Well, what good guns against tanks?" Well, I don't know. If you give up your guns, expect anything. That'd be my point of view. Paul, welcome back.
 
@@ -1711,7 +1715,13 @@ Well, they of course the aggression from the United States towards you know brot
 I understand. Listen, we have one more hour. Can you stay? Or do you want to go to bed? It's your choice.
 
 [02:33:28] Paul Stonehill:  
-I need I have an appointment. I need to leave. Okay. Let's do it. I promise we can do it the next time. Yes. Call me and we can set it up.
+I need I have an appointment. I need to leave. Okay. Let's do it. I promise we can do it the next time.
+
+[02:33:35] Art Bell:  
+Yes.
+
+[02:33:35] Paul Stonehill:  
+Call me and we can set it up.
 
 [02:33:37] Art Bell:  
 Done deal. Thank you for being here.

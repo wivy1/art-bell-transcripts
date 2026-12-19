@@ -17,7 +17,13 @@ Good evening, Arthur. How are you?
 Well, it figures. How am I? Ten seconds before I went back on the air, all the power went away for the entire valley here. I had to go to generator, and something is happening in our skies right now.
 
 [00:03:05] Peter Gersten:  
-It's a great story. It sounds like it. Yeah, it's the ETs' acknowledgement of the CAUS lawsuit today.
+It's a great story. It sounds like it.
+
+[00:03:08] Art Bell:  
+Yeah.
+
+[00:03:08] Peter Gersten:  
+It's the ETs' acknowledgement of the CAUS lawsuit today.
 
 [00:03:13] Art Bell:  
 You think so?
