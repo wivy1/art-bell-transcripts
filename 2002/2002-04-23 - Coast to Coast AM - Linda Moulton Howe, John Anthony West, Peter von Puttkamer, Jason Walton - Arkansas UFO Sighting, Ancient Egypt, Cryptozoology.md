@@ -633,7 +633,13 @@ In your virtual reality site, do you take people beyond the tombs and the pyrami
 Actually, not Nabta, but that's on our plan for our geology panel to get out there and look at the alignments there. But elsewhere, yes, the Red Pyramid that we were talking about before, everywhere, and in fact, on that virtual reality site, it's really-I mean, the technology is absolutely breathtaking. Just nothing like it.
 
 [00:48:17] Art Bell:  
-I've been hearing a lot about Nabta and other areas and things that are going on. That's why I asked you that question, John. Yeah, because there are other things going on in Egypt and the. Oh,
+I've been hearing a lot about Nabta and other areas and things that are going on. That's why I asked you that question, John.
+
+[00:48:23] John Anthony West:  
+Yeah.
+
+[00:48:24] Art Bell:  
+Because there are other things going on in Egypt and the. Oh,
 
 [00:48:26] John Anthony West:  
 Nabta, yeah, but that's no secret. It's just-it's just hell to get to. It's way out by Abu Simbel and all the way out in the desert, so you know, it's not-it's not as though you can take a tourist bus out there.
@@ -1568,7 +1574,13 @@ And.
 You know, and so you kind of go, oh yeah, well, gee, that sounds pretty fantastic. But then I'm up on an unrelated on a different project actually. I'm in a native community in northern British Columbia, and I'm talking to these people. And I said to them, these are Native Indian women, and I asked them about this island that's just off of their reservation there, and they said, well, that's a special place. That's where our young people went for initiation. So we've left that alone. We don't touch that at all. It's all forested, and we've left it. And they said the other thing that was special. That's the place where a serpent used to come out of the water onto the beach. And if you were a young person on a vision quest and you saw that you had brought you great luck in your life, and but this was described as the place where a serpent came up on the beach.
 
 [02:21:53] Art Bell:  
-Well, yeah, but these descriptions, for example, of the long neck, that sounds like Nessie. Yeah. Doesn't it? I mean, there have been pictures of Nessie, and we've all seen that long neck coming up out of the water. Sounds just like that.
+Well, yeah, but these descriptions, for example, of the long neck, that sounds like Nessie.
+
+[02:21:58] Peter von Puttkamer:  
+Yeah.
+
+[02:21:58] Art Bell:  
+Doesn't it? I mean, there have been pictures of Nessie, and we've all seen that long neck coming up out of the water. Sounds just like that.
 
 [02:22:08] Peter von Puttkamer:  
 Mm-hmm. Well, I, I mean, the one thing that we talked to, you know, a well-respected scientist, and about this whole phenomenon, and he was actually pretty open-minded about it. I mean, he said for him, the deep ocean is, you know, uncharted territory, and he is open to the idea of there being these types of creatures there, and a friend of his, he told us kind of off the record, I guess, but he said that a friend of his who is also you know whose opinion he respects as a trained scientist and so on did see a wake moving at about 20 knots through deep cove one day, and it just you know totally confused him. He couldn't figure out what it was. It wasn't a whale. It wasn't a seal, and it was very very odd. So he had an open mind. So I think that there's something to this.

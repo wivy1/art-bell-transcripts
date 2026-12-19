@@ -491,7 +491,13 @@ Basically, our military has signaled to them that we don't want them here, and t
 And I've got to stop you again. In the teleportation, they use that word teleportation.
 
 [00:39:13] Whitley Strieber:  
-That's the word he used. Yes. Okay. And this is something that's really familiar to me from my own life. This sudden awareness, where a whole plan of a contact experience will come into your head, and then you go and enact it a few days later, and it happens. I've had that happen, and so.
+That's the word he used. Yes.
+
+[00:39:16] Art Bell:  
+Okay.
+
+[00:39:16] Whitley Strieber:  
+And this is something that's really familiar to me from my own life. This sudden awareness, where a whole plan of a contact experience will come into your head, and then you go and enact it a few days later, and it happens. I've had that happen, and so.
 
 [00:39:37] Art Bell:  
 Well, is that precognitive or causative?
@@ -560,7 +566,13 @@ Indeed. Ah, all right. Well, that's an amazing story, Whit. And the second you g
 No, no, don't worry. I won't. I won't scoop you, Art. Mine's a weekly show. Yours is. Yours is much more hot news oriented.
 
 [00:42:15] Art Bell:  
-Five nights a week. So yeah, if something really does break, you know to give me a call right away. Absolutely. All right. Listen, I don't know whether we talked about it. I can't remember now, but I don't think we did since the Larsen B ice shelf broke off and...
+Five nights a week. So yeah, if something really does break, you know to give me a call right away.
+
+[00:42:21] Whitley Strieber:  
+Absolutely.
+
+[00:42:22] Art Bell:  
+All right. Listen, I don't know whether we talked about it. I can't remember now, but I don't think we did since the Larsen B ice shelf broke off and...
 
 [00:42:30] Whitley Strieber:  
 No, we haven't talked about it.
@@ -668,7 +680,13 @@ Yeah, that's really comforting. Great. I had no idea you felt that way. You woul
 Yes, it certainly would. We are again in a situation where we're going to be blindsided. I think just as it's possible in the UFO thing, we will too, because we're just not able to keep up with these changes on an institutional level. We just can't do it. We're not. We're not. We don't have the. We don't have the imagination. We don't have the insight. We don't have the instruments to tell us. And the present time, in terms of environmental reporting, we're we are in the process of shutting down as much as we can in order that people will not know these changes are taking place.
 
 [00:49:44] Art Bell:  
-Well, it seems like a big secret to keep, but maybe it's one that you hide in plain sight. I mean, you talk to Alaskans and they say, you know, yeah, tundra's melting, right? Right. I have Alaskans all over the place. You do on your show too. Ask them sometime. Tundra melting. Oh yeah, tundra's melting. So this is maybe it's just sort of a in front of your face secret that's not really a secret. I, you know, I don't know. I don't know. Maybe the government just assumes that the people assume the government can't do a damn thing about it anyway. It's the weather. It's not there any more in their control than it is ours. But there are people who think this Tesla technology has been used.
+Well, it seems like a big secret to keep, but maybe it's one that you hide in plain sight. I mean, you talk to Alaskans and they say, you know, yeah, tundra's melting.
+
+[00:49:54] Whitley Strieber:  
+Right.
+
+[00:49:54] Art Bell:  
+Right. I have Alaskans all over the place. You do on your show too. Ask them sometime. Tundra melting. Oh yeah, tundra's melting. So this is maybe it's just sort of a in front of your face secret that's not really a secret. I, you know, I don't know. I don't know. Maybe the government just assumes that the people assume the government can't do a damn thing about it anyway. It's the weather. It's not there any more in their control than it is ours. But there are people who think this Tesla technology has been used.
 
 [00:50:23] Whitley Strieber:  
 If we put our minds to it, we could completely turn this situation around. In so far as we are responsible for it as human beings, we're not entirely, because it's also part of a big natural cycle.
@@ -3443,10 +3461,22 @@ Well, that's the whole program in itself.
 It certainly is.
 
 [03:47:49] Richard C. Hoagland:  
-That's the decision, and I've been discussing this with Steve Bassett in terms of the politics of this. It tells us a lot about the idea that we're going to have partial disclosure, but not full disclosure, and certain things are going to be held back. I mean, if that was released into the public domain, our friend Eugene Mallove, notwithstanding, and the cold fusion and infinite energy crowd, you can imagine what would happen economically to oil futures and coal and things like that.
+That's the decision, and I've been discussing this with Steve Bassett in terms of the politics of this. It tells us a lot about the idea that we're going to have partial disclosure, but not full disclosure.
+
+[03:48:01] Art Bell:  
+Sure.
+
+[03:48:02] Richard C. Hoagland:  
+And certain things are going to be held back. I mean, if that was released into the public domain, our friend Eugene Mallove, notwithstanding, and the cold fusion and infinite energy crowd, you can imagine what would happen economically to oil futures and coal and things like that.
 
 [03:48:19] Art Bell:  
-Yeah, and the markets are in enough trouble right now, and the whole Enron debacle. Yeah. West of the Rockies, you're on the air with Richard C. Hoagland. Hello.
+Yeah, and the markets are in enough trouble right now.
+
+[03:48:22] Richard C. Hoagland:  
+And the whole Enron debacle.
+
+[03:48:24] Art Bell:  
+Yeah. West of the Rockies, you're on the air with Richard C. Hoagland. Hello.
 
 [03:48:27] Caller 10:  
 Yeah. Good evening. I just wanted to say, Richard, I was one of the first to send you a fax on the guy toasting with that woman at the table on the Queen Mary. I sent you a fax maybe in February about the picture movie, and I hope that you would really consider me. I'm really to get into this film.

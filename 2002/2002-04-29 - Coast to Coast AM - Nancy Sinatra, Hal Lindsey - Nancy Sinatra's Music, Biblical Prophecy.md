@@ -1073,7 +1073,13 @@ Yes.
 So you can see that exponential effect. But then, at just the time when we need to have more ways of feeding mouths, we see this climate change, and also the disruption of whole populations by war, civil wars and so forth. That's what's devastating Africa in many places like that, and so what you have is a built-in mathematical certainty of terrible famines coming in the future, and of course another factor that's going to bring it in is the shortage of fresh water.
 
 [02:12:14] Art Bell:  
-Drought. There are going to be water wars. Yeah. Now there are reports now bubbling under of drought all the way across the nation. A terrible, one of the worst droughts we've ever seen. Emergencies beginning to be declared across the country. We're in a severe drought right now. It's underreported. Absolutely, we're in one right now. It's part of the climate change.
+Drought. There are going to be water wars. Yeah. Now there are reports now bubbling under of drought all the way across the nation. A terrible, one of the worst droughts we've ever seen. Emergencies beginning to be declared across the country. We're in a severe drought right now. It's underreported.
+
+[02:12:32] Hal Lindsey:  
+Absolutely.
+
+[02:12:33] Art Bell:  
+We're in one right now. It's part of the climate change.
 
 [02:12:35] Hal Lindsey:  
 Yes, it is, and I mean, you will be able to see that probably crops are going to have to be grown further and further north, and one of the things Jesus said to watch for is that as all of this was taking place, that there would be, that men's hearts would fail them for fear at the roaring of the waves of the sea, and that, in other words, these storms that would be generated around the equatorial belt of the world,
@@ -1715,7 +1721,13 @@ And it also says that we're translated without seeing physical death.
 All right, first time caller line. You're on the air with Hal Lindsey. Good morning. Hello. Hello.
 
 [03:36:10] Caller 5 (Joe):  
-Hey, hi there. I'm calling you from KFI, Los Angeles. Yes, sir. This is Joe calling from East Los Angeles. Yes, I would like to discuss. There was a certain prophecy that Jesus stated that as it was in days of Noah, so shall it be in the last days of man, which is referring to as the Nephilim, the necromancy of demons into the human genome. And I would also like to discuss the two prophets that were supposed to come towards the end, and the Antichrist kills the two prophets, and then the prophets are resurrected by God Himself.
+Hey, hi there. I'm calling you from KFI, Los Angeles.
+
+[03:36:13] Art Bell:  
+Yes, sir.
+
+[03:36:14] Caller 5 (Joe):  
+This is Joe calling from East Los Angeles. Yes, I would like to discuss. There was a certain prophecy that Jesus stated that as it was in days of Noah, so shall it be in the last days of man, which is referring to as the Nephilim, the necromancy of demons into the human genome. And I would also like to discuss the two prophets that were supposed to come towards the end, and the Antichrist kills the two prophets, and then the prophets are resurrected by God Himself.
 
 [03:36:42] Hal Lindsey:  
 You've just introduced a subject that takes about ten hours to discuss. It's a really good one, and

@@ -1475,7 +1475,13 @@ Still on the job. You know, it gives new meaning to the work. New sort of phrase
 All right. I really would like to know the results of the experiments. In other words, what dropped your jaw? Tell me and tell everybody because we weren't there. We've heard how the experiments were controlled. I really want to hear what you got.
 
 [01:34:20] Gary E. Schwartz:  
-Okay. Let me give you an example, and this is one of my favorite examples. Sure. And this was a turning point. Okay. And by the way, I've now done this. I've described this particular experiment, these findings to over 7,000 people. So I'll give you the results of what they reported, and your audience can even try this as we go along. Okay, it's sitter number three, the third sitter, in the Canyon Ranch experiment, the one that I told you about. And John says, first of all, he says, during the silent, the sitter silent period, he says, I'm sensing that the person has a deceased grandmother. Well, if you ask people how many of you have a deceased grandmother, almost everybody raises her hand. Most. So that's not terribly meaningful.
+Okay. Let me give you an example, and this is one of my favorite examples.
+
+[01:34:24] Art Bell:  
+Sure.
+
+[01:34:25] Gary E. Schwartz:  
+And this was a turning point. Okay. And by the way, I've now done this. I've described this particular experiment, these findings to over 7,000 people. So I'll give you the results of what they reported, and your audience can even try this as we go along. Okay, it's sitter number three, the third sitter, in the Canyon Ranch experiment, the one that I told you about. And John says, first of all, he says, during the silent, the sitter silent period, he says, I'm sensing that the person has a deceased grandmother. Well, if you ask people how many of you have a deceased grandmother, almost everybody raises her hand. Most. So that's not terribly meaningful.
 
 [01:35:04] Art Bell:  
 Right.

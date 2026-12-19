@@ -1865,7 +1865,13 @@ Well, this is
 This is a function more of our educational system than it is energy technology.
 
 [02:31:43] Art Bell:  
-Oh, well said. Wildcard line, you're on the air with Don and Art. Hello. Good evening. Good evening.
+Oh, well said. Wildcard line, you're on the air with Don and Art. Hello.
+
+[02:31:48] Caller 14:  
+Good evening.
+
+[02:31:49] Art Bell:  
+Good evening.
 
 [02:31:50] Caller 14:  
 How are you? I have to take exception with a couple of the things that your guest has said. First of all, let me first address his comments about indoor air quality.

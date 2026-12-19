@@ -2219,7 +2219,13 @@ Oh yeah, and there was someone recently killed, I believe it was Dallas, Texas, 
 So you got into a hail storm?
 
 [03:07:24] Warren Faidley:  
-We were driving in Southwest Kansas back, I believe, it was June of 1993. And just made a mistake. Tried to cut in front of a storm and get to the backside of it. And first, it was rain, but you could see that ugly green, kind of sick green color off to the right of us, and we knew we were in big trouble. And of course, being out there in the middle of Kansas, in the middle of the field with no shelter, we had no choice but to drive through it.
+We were driving in Southwest Kansas back, I believe, it was June of 1993.
+
+[03:07:29] Art Bell:  
+Right.
+
+[03:07:30] Warren Faidley:  
+And just made a mistake. Tried to cut in front of a storm and get to the backside of it. And first, it was rain, but you could see that ugly green, kind of sick green color off to the right of us, and we knew we were in big trouble. And of course, being out there in the middle of Kansas, in the middle of the field with no shelter, we had no choice but to drive through it.
 
 [03:07:52] Art Bell:  
 So it's kind of green, you say?

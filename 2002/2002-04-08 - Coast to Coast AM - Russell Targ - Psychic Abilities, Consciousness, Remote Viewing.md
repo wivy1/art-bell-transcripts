@@ -884,7 +884,13 @@ And they are able to do that. And the only way that could have occurred is if th
 So that would appear to cross the time barrier.
 
 [01:27:50] Russell Targ:  
-That's right. William is very interested in this retroactive healing. He published a paper on it in Larry Dossey's journal Alternative Therapies, where he says that one of the things that a healer can do is heal a sick person at an earlier time, to not change things presently, but to change the trajectory that the healing person is on. Wow! They've passed through time and space and gotten to this moment, and with your healing intention or your loving prayers, you send them on a healthful trajectory. But the activity could have occurred from the present into the past.
+That's right. William is very interested in this retroactive healing. He published a paper on it in Larry Dossey's journal Alternative Therapies, where he says that one of the things that a healer can do is heal a sick person at an earlier time, to not change things presently, but to change the trajectory that the healing person is on.
+
+[01:28:13] Art Bell:  
+Wow!
+
+[01:28:14] Russell Targ:  
+They've passed through time and space and gotten to this moment, and with your healing intention or your loving prayers, you send them on a healthful trajectory. But the activity could have occurred from the present into the past.
 
 [01:28:31] Art Bell:  
 Okay. Well, that again would seem to be consistent with the claims of the abilities of remote viewers. Unlike yourself, remote viewers say that there is no barrier to time in terms of remote viewing. That you can remote view the past, the present, and the future.
@@ -1739,10 +1745,10 @@ You can unlearn it
 With the demand of a remote viewing teacher. And if you wish to unlearn it, if you wish to get in touch with a part of yourself that psychic, then you can do it.
 
 [02:45:01] Art Bell:  
-Then you can do it. Your books are available mainly on `Amazon.com`, bookstores around America. Amazon is a
+Then you can do it. Your books are available mainly on `Amazon.com`, bookstores around America.
 
 [02:45:07] Russell Targ:  
-Good place to do it.
+Amazon is a good place to do it.
 
 [02:45:08] Art Bell:  
 Amazon is a good place to do it. They give steep, impossible discounts. Yeah. Make me wonder how they're going to stay in business. It has been a pleasure to have you on the air tonight, Doctor.

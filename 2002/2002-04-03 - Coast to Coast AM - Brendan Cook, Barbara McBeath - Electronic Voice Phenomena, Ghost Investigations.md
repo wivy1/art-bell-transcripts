@@ -356,7 +356,13 @@ You know that's what I thought too. I mean, are both these bodies swimming in th
 Pretty much. In fact, it's a fairly even split there. So you would think that any fin motion would drive the fish forward more or less straight ahead, and maybe at more of so. This must been a fast fish.
 
 [00:36:52] Caller 3 (Patrick):  
-Fast fish. Well, northerns do grow quick. Start it with the frogs. Now I guess it's going to start with the fish. Well, well, I haven't seen a mutated frog in quite some time now, though. Good. So that that is a good sign.
+Fast fish. Well, northerns do grow quick. Start it with the frogs. Now I guess it's going to start with the fish. Well, well, I haven't seen a mutated frog in quite some time now, though.
+
+[00:37:02] Art Bell:  
+Good.
+
+[00:37:02] Caller 3 (Patrick):  
+So that that is a good sign.
 
 [00:37:04] Art Bell:  
 All right. Well, listen, I appreciate your call, sir.
@@ -1409,7 +1415,13 @@ It almost it could be a residual voice. I mean, there's no real interaction othe
 Or it could have been a line that she used.
 
 [01:53:48] Art Bell:  
-Yeah. How about this one? Just let me throw another one in on the pile here. Suppose it's true that a prostitution is some kind of sin. I'm just throwing this in, right? That it's some kind of serious sin that we don't know about, more serious than we thought that is. So then maybe she, the ghost, is eternally a prostitute. Now I would think that would be pretty much a hell. Listen to it one more time. Just thought I'd throw that in. You guys think about that kind of thing at all?
+Yeah. How about this one? Just let me throw another one in on the pile here. Suppose it's true that a prostitution is some kind of sin. I'm just throwing this in.
+
+[01:54:01] Barbara McBeath:  
+Right.
+
+[01:54:02] Art Bell:  
+That it's some kind of serious sin that we don't know about, more serious than we thought that is. So then maybe she, the ghost, is eternally a prostitute. Now I would think that would be pretty much a hell. Listen to it one more time. Just thought I'd throw that in. You guys think about that kind of thing at all?
 
 [01:54:38] Brendan Cook:  
 Oh yeah.
@@ -2111,10 +2123,22 @@ Now maybe do I seem little? Maybe.
 Yeah, yeah. That's what I'm getting. That's what I was getting at.
 
 [02:39:17] Art Bell:  
-All right, hold on. I don't know. I don't know. Caller, thank you for making the suggestion. I don't know if I hear that, but thanks. Okay, thank you. All right, take care. East of the Rockies, you're on the air with the GIS Group. Good morning.
+All right, hold on. I don't know. I don't know. Caller, thank you for making the suggestion. I don't know if I hear that, but thanks.
+
+[02:39:31] Caller 7 (Jeff):  
+Okay, thank you.
+
+[02:39:31] Art Bell:  
+All right, take care. East of the Rockies, you're on the air with the GIS Group. Good morning.
 
 [02:39:36] Caller 8 (Scott):  
-Hello, Art. Hello. Hey, how you doing? This is Scott calling out of Peoria, Illinois, on WMBD 1470.
+Hello, Art.
+
+[02:39:37] Art Bell:  
+Hello.
+
+[02:39:38] Caller 8 (Scott):  
+Hey, how you doing? This is Scott calling out of Peoria, Illinois, on WMBD 1470.
 
 [02:39:42] Art Bell:  
 Yes, sir.

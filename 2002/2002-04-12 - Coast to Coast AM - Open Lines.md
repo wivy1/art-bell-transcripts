@@ -41,7 +41,13 @@ Hello, Lord.
 Hello, sir.
 
 [00:24:40] Caller 1 (Ricardo):  
-This is Ricardo from San Francisco. Yes. And I want to wish you well-earned two days or three days off. You did, and I hope your back is feeling better.
+This is Ricardo from San Francisco.
+
+[00:24:42] Art Bell:  
+Yes.
+
+[00:24:43] Caller 1 (Ricardo):  
+And I want to wish you well-earned two days or three days off. You did, and I hope your back is feeling better.
 
 [00:24:51] Art Bell:  
 Yeah, it was too, and it's much better. It was a real shocker. Anyway, sir, what's up?
@@ -1832,7 +1838,13 @@ It had a face. As I recall, it was bat. It was it looked like a bat face.
 Like a bat.
 
 [01:29:39] Caller 15 (Jim):  
-Like a bat, a regular bat. Yes. Saw a bat. Just take that bat face and enlarge it,
+Like a bat, a regular bat?
+
+[01:29:40] Art Bell:  
+Yes.
+
+[01:29:41] Caller 15 (Jim):  
+Saw a bat. Just take that bat face and enlarge it,
 
 [01:29:44] Art Bell:  
 Like to a human size, even bigger?
@@ -2834,7 +2846,19 @@ Hi, Art. I just had a quick question for you.
 Okay.
 
 [02:21:03] Caller 26:  
-I guess would be close to regarding shadow people. I guess every once in a while, I wake up in the middle of the night, and I have an incredible fear-not of anything in particular, but I'm just scared out of my mind. I guess you could say, and only for a couple of seconds, and my body seems to go stiff, yes, vibrate very quickly, right? And I was wondering if you had heard anything about shadow people maybe doing that to people when they're asleep and then waking them up or something like that.
+I guess would be close to regarding shadow people. I guess every once in a while, I wake up in the middle of the night, and I have an incredible fear-not of anything in particular, but I'm just scared out of my mind. I guess you could say, and only for a couple of seconds, and my body seems to go stiff.
+
+[02:21:20] Art Bell:  
+Yes.
+
+[02:21:21] Caller 26:  
+Vibrate very quickly.
+
+[02:21:22] Art Bell:  
+Right.
+
+[02:21:23] Caller 26:  
+And I was wondering if you had heard anything about shadow people maybe doing that to people when they're asleep and then waking them up or something like that.
 
 [02:21:33] Art Bell:  
 Well, certainly, I'm very aware of the state of be. You get paralyzed. There's a buzzing sound, and you feel your body is essentially paralyzed, and you cannot move, and it's terrifying. And then you can either mentally end it quickly yourself if you learn to do that, or if it progresses and you go with it and sort of let it go. I am told you have an out-of-body experience. Now, how that relates to shadow people, I don't have any idea. It may be a time that you know when shadow people are very interested in that particular little strange twilight time you get in. East of the Rockies, you're on the air.

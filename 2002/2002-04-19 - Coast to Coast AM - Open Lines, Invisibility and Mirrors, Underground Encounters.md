@@ -1715,7 +1715,13 @@ Hello. Hello.
 Yes.
 
 [01:49:58] Caller 22 (Trace):  
-I'm sorry. I didn't realize I was on. Yes, you are. All right. I'm in California.
+I'm sorry. I didn't realize I was on.
+
+[01:50:00] Art Bell:  
+Yes, you are.
+
+[01:50:01] Caller 22 (Trace):  
+All right. I'm in California.
 
 [01:50:04] Art Bell:  
 Yes.
@@ -1823,7 +1829,13 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, 
 Mirrors and invisibility-that seems to be where we're going this night. And to continue with what this investigator Donna Higbee has said, she says, "In our culture we have sayings like 'She looked right through me,' 'They acted like I wasn't there,' and so forth. There are several reasons why someone might use that kind of phraseology. There's been the supposition that minorities, and to some extent women, are somehow less in our society. Thankfully, this attitude has been undergoing a change in recent years. But a person who falls into that category that society has traditionally considered less and important might take on the stereotyped role and believe this to be true to the extent he or she feels so unimportant that to him they don't even notice he or she feels invisible. Another reason could be the mental health of the person involved. Severely depressed people can experience what is termed nihilism, or the feeling of such uselessness and worthlessness that they feel invisible to people about them. A person with extremely low self-esteem might feel he or she is unworthy of being noticed, therefore feels invisible. In these cases, the feeling of invisibility is a subjective one, on the part of the experiencer, not necessarily based in fact. And I think we have all had the experience of a person simply not paying attention to us, not seeing us, or what we're doing. But if we were to go up to them, stand directly in front of them, and speak to them, their attention would be drawn to us, and we'd interact. The phenomena of human spontaneous, involuntary invisibility is quite different. My research has shown the people to be well-adjusted, well-educated, and taken totally by surprise at the occurrence of invisibility. Often it takes several such occurrences before they realize they're truly invisible during certain times to other people. They attempt to interact with those around them, simply can't be seen nor heard. This produces frustration and, in many cases, a sense of fear at something which they don't understand. There's big difference between a person purposely not interacting with you because some cultural or personal reason, versus a person not interacting with you because he can neither see nor hear you." Well, here's something new under the sun. I guess ask yourself this: Would you like the best night's sleep you've ever had in your whole life? When you think back, there are times when you have simply had a stupendous night's sleep, and you wake up in the morning and you know it, and you know you've just had a really good, and you're going to have a good day, right? How would you like to have that experience every night of your life? Well, then select comfort. I say the Select Comfort number bed, folks. Here's what it is: it's got air chambers inside, electronic controls on each side of the bed for you and your partner, and you can adjust this bed until it perfectly conforms to your body, until it gives you the exact firmness that you want, and then an electronic number is assigned to that very special setting, and you and your partner can have it your own way on each side of the bed. Want a brochure? Want a free video on all of this? I mean, you need make no decision. Right now, you just send away and it'll come free. Just say you're listening to Art Bell and you'd like to get the free information on the Sleep Number bed. It's 1-800-985-7100. That's 1-800-985-7100. Tell them you would like to sleep like Art Bell. Select Comfort. Well, all right, back we go, and you are back on the air once again.
 
 [02:07:18] Caller 22 (Trace):  
-All right. Hi. Hi. Well, as I said, I was looking in the mirror and I heard this voice because I was really frightened. But it wasn't like a preteen voice. was like this adult voice, saying, "I'm not ready for this yet."
+All right.
+
+[02:07:19] Art Bell:  
+Hi.
+
+[02:07:19] Caller 22 (Trace):  
+Hi. Well, as I said, I was looking in the mirror and I heard this voice because I was really frightened. But it wasn't like a preteen voice. was like this adult voice, saying, "I'm not ready for this yet."
 
 [02:07:36] Art Bell:  
 Really?
@@ -3729,7 +3741,19 @@ Thank you. Take care. Oh wow! Can you imagine that? You just you get behind some
 East of the Rockies, you're on the air. Hello.
 
 [03:43:43] Caller 36 (Tom):  
-Hi, Art. This is Tom from Philly, outside Philly. WPHT, the big talker, 1210 AM That's right. A couple quick hits. All right. First of all, about the mirrors. Garry Shandling once said that he had something that said, "The mirror over my bed reads, objects appear larger than they are." But anyway, the great Colin Wilson. I don't know if he was on your show, Art, or one of your cohorts, but you should get him one. I have had an interest in mirrors for years, and every book I read, I will index it myself.
+Hi, Art. This is Tom from Philly, outside Philly. WPHT, the big talker, 1210 AM.
+
+[03:43:52] Art Bell:  
+That's right.
+
+[03:43:54] Caller 36 (Tom):  
+A couple quick hits.
+
+[03:43:55] Art Bell:  
+All right.
+
+[03:43:56] Caller 36 (Tom):  
+First of all, about the mirrors. Garry Shandling once said that he had something that said, "The mirror over my bed reads, objects appear larger than they are." But anyway, the great Colin Wilson. I don't know if he was on your show, Art, or one of your cohorts, but you should get him one. I have had an interest in mirrors for years, and every book I read, I will index it myself.
 
 [03:44:24] Art Bell:  
 Well, you've heard a multitude of stories tonight. Some of them sounded absolutely straight on to me.
