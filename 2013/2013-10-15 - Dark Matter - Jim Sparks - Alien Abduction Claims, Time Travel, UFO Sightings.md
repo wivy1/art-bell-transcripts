@@ -1034,10 +1034,16 @@ Okay, Jim.
 Oh well, yeah. I can clarify that now. What I did say was, I wish that there were more people around other than those people. That I was hoping that there would be a lot more people, and I kind of laughed about it, because you know, here I am asking. I would like someone to witness this with me because it would make me feel better as a human being, and they did just that. So there wasn't any more.
 
 [03:07:08] Art Bell:  
-Okay. Very good. Okay, 855-REAL-UFO is our number. If you have a question for Jim, we're going to. Let's see. I'm not sure where we're going here. Hello there. Hello. Hello. Yes, hi. You're on the air.
+Okay. Very good. Okay, 855-REAL-UFO is our number. If you have a question for Jim, we're going to. Let's see. I'm not sure where we're going here. Hello there.
+
+[03:07:25] Caller 8:  
+Hello. Hello.
+
+[03:07:26] Art Bell:  
+Yes, hi. You're on the air.
 
 [03:07:28] Caller 8:  
-Hi, Many Roswells to you, Art.
+Hi. Many Roswells to you, Art.
 
 [03:07:31] Art Bell:  
 Thank you.
@@ -1151,7 +1157,7 @@ And yeah, over the years, I definitely have picked up on that. Definitely.
 All right, to Canada up north, and John.
 
 [03:14:45] Caller 11 (John):  
-Hello. Yeah, just a quick question there for your guest, Sir Jim. Good day, Mike. Did you ever ask them by chance? Because I know I would if they had any hands in the pyramids or the Aztec ones. Evidence of them being here.
+Hello. Yeah, just a quick question there for your guest, or Jim. Good day, Mike. Did you ever ask them by chance? Because I know I would if they had any hands in the pyramids or the Aztec ones. Evidence of them being here.
 
 [03:15:02] Art Bell:  
 Okay, did they have any hand in the construction, the design, whatever of the pyramids?
