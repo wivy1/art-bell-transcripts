@@ -625,7 +625,13 @@ That's a terrifying thought.
 For me too. But just can't we wait till these next few years come into existence. It's going to be so exciting. And my last thing is, I want to say, how is your beautiful bride? We don't get to hear much about her.
 
 [01:49:39] Art Bell:  
-She is just wonderful. She couldn't be better. She takes the opportunity when I'm on the air. It is after. You've got to remember, it's afternoon here. Hi. To go to the mall. That's right. That's exactly where she goes shopping. And my young youngest, you know, three-year-old. She wants. She decided she wants a yellow dress today. So they're off buying a yellow dress.
+She is just wonderful. She couldn't be better. She takes the opportunity when I'm on the air. It is after. You've got to remember, it's afternoon here. Hi. To go to the mall.
+
+[01:49:50] Caller 4:  
+That's right.
+
+[01:49:51] Art Bell:  
+That's exactly where she goes shopping. And my young youngest, you know, three-year-old. She wants. She decided she wants a yellow dress today. So they're off buying a yellow dress.
 
 [01:50:05] Caller 4:  
 Oh, it's awesome! I have a three-year-old granddaughter, so I've been going along with you as you've been going along, and it's so exciting to hear about the family. And thank goodness she came along and I know it's all meant to be. And so, thank you so much. It's so awesome to hear your voice and to have you with us again and I've been with you since, I think, the beginning. I got my nurse's license in Vegas. I think I heard you on the phone in 1973 talking about bodies found at you know in the desert and so we go back a long way. We were in the war together, Art. You just didn't know.
@@ -649,10 +655,16 @@ Oh, thank you.
 I was wondering how much input you had in getting George Noory, because it seems like George is about the only one that could follow in your footsteps.
 
 [01:52:33] Art Bell:  
-I- how much input did I have? I don't know. I sat down with George, had an opportunity to sit down with George before he took the chair. But not as much as you might think. Not as much, really, as you might think. There were a number of things that went on. You recall in years past that affected my ability to do the program at that time. So, not as much as you might think would be my answer. But as I mentioned, I did have an opportunity to sit down and talk with George before he took over, and I'll leave it at that. So, I am here filling in tonight for George Noory, who's taking a well-deserved vacation, I know that when you do this program, doing it as I do it right now is a luxury. In other words, only every now and then. If you're in the seat every single night, I certainly don't want to say it's a grind because it's a pleasure, it's a joy. But on the other hand, when you do it every single night, night in and night out, I remember years past. I did it six nights a week. I used to do a five and six hour show. This was before the network. Five and six hours, six nights a week. Can you imagine that? It's not a show. It's a way of life. I guess that'd be the way to put it. Good morning. I think it's the international line. You're on the air. Hello.
+I- how much input did I have? I don't know. I sat down with George, had an opportunity to sit down with George before he took the chair. But not as much as you might think. Not as much, really, as you might think. There were a number of things that went on. You recall in years past that affected my ability to do the program at that time. So, not as much as you might think would be my answer. But as I mentioned, I did have an opportunity to sit down and talk with George before he took over, and I'll leave it at that. So, I am here filling in tonight for George Noory, who's taking a well-deserved vacation, I know that when you do this program, doing it as I do it right now is a luxury. In other words, only every now and then. If you're in the seat every single night, I certainly don't want to say it's a grind because it's a pleasure, it's a joy. But on the other hand, when you do it every single night, night in and night out, I remember years past. I did it six nights a week. I used to do a five and six hour show. This was before the network. Five and six hours, six nights a week. Can you imagine that? It's not a show. It's a way of life. I guess that'd be the way to put it. Good morning. I think it's the international line. You're on the air.
 
-[01:54:03] Caller 6:  
-Hello. No, I'm a wild card, I guess.
+[01:54:02] Caller 6:  
+Hello?
+
+[01:54:03] Art Bell:  
+Hello.
+
+[01:54:04] Caller 6:  
+No, I'm a wild card, I guess.
 
 [01:54:07] Art Bell:  
 Are you a wild card?
@@ -815,10 +827,10 @@ Well, why? Wait. Why would talking to somebody who had been in a coma? Why would
 When you're unconscious, you know your body function is moving, and sometimes you've got a breathing tube in your throat, and they pull the plug on you. Sometimes your body kicks in, you know, out of a miracle or whatever that might be. But it kicks in and keeps your mind occupied, and it operates your lungs.
 
 [02:11:38] Art Bell:  
-Well, your brain, of course, keeps the basic functions of your body going under normal circumstances. But I can't see why talking to somebody who'd been in a coma would shed any light on all of this. I don't get that at all. Sorry, unless they had some sort of experience that they would tell us about that was beyond the body. First time caller line, you are on the air. Hello,
+Well, your brain, of course, keeps the basic functions of your body going under normal circumstances. But I can't see why talking to somebody who'd been in a coma would shed any light on all of this. I don't get that at all. Sorry, unless they had some sort of experience that they would tell us about that was beyond the body. First time caller line, you are on the air.
 
-[02:12:06] Caller 11:  
-And since you are in Manila, good afternoon, Art.
+[02:12:05] Caller 11:  
+Hello. And since you are in Manila, good afternoon, Art.
 
 [02:12:09] Art Bell:  
 Good afternoon.
@@ -935,10 +947,10 @@ Yes, but when you get to the quantum world, you need a theory to explain the ine
 Well, you need a theory to you need to sort out your observations. So we need theories to describe our to explain, if you will, our observations, and we need to be careful about the use of the word explain as well. Philosophy, underlying principles, those are explanations. Science itself is a description. Science is the what and the how, and philosophy and principles and axioms are the underlying reasons, and those are the why. And our theory, the structure of a theory, is the global explanatory model that we're making to explain or give the reasons why nature appears to you know to be behaving as it does. So our consensus reality is what we are seeking to explain, and it's because we can never isolate ourselves from the universe. We are using consciousness to try to explain consciousness, and that's a self-reference problem. The scientific method, you see, would have us isolate ourselves from those things we seek to describe and explain, but we can never do that in the absolute case with ourselves because we are part of the universe we're trying to explain, and so that is exactly the problem. In a nutshell, is that we should think of reality not as a reality as it really absolutely is. Science does not uncover reality as it absolutely is. We cannot make absolute statements because we cannot separate ourselves from the from that which we seek to explain.
 
 [02:21:13] Art Bell:  
-Okay, well, I now feel the headache that I had earlier coming back. I certainly appreciate your call, sir, though, and your attempt to again explain the inexplicable. I don't know. I've got to think about. I've got to give a lot of thought to what my guest said. That well that all of this around us, everything we see, everything we perceive, is only there because of our consciousness, and were it not for our consciousness, it would not, presumably, would not be here, or it would be. Well, that's what causes the headache. First time caller line, you're on the air. Hello,
+Okay, well, I now feel the headache that I had earlier coming back. I certainly appreciate your call, sir, though, and your attempt to again explain the inexplicable. I don't know. I've got to think about. I've got to give a lot of thought to what my guest said. That well that all of this around us, everything we see, everything we perceive, is only there because of our consciousness, and were it not for our consciousness, it would not, presumably, would not be here, or it would be. Well, that's what causes the headache. First time caller line, you're on the air.
 
-[02:22:02] Caller 14:  
-Am I on?
+[02:22:01] Caller 14:  
+Hello. Am I on?
 
 [02:22:04] Art Bell:  
 It's you. Yes,
@@ -965,10 +977,10 @@ Well, you think you were abducted?
 I honestly do not know. I mean, but again, it happened on my 16th birthday. Then nothing on my 24th. I'm wondering if anything's going to happen on my 32nd birthday.
 
 [02:23:24] Art Bell:  
-Well, if it does, be sure and give us a call. You know, I don't know what to say about that, nor about abductions in general. But it is a fascinating topic. It really is, and I know it's there on the fringe of even what we talk about. But I've talked to a lot of abductees, and as I was saying a little bit earlier, even at the base of most lies, there is some truth. So there's something going on. Are we being told about it? No. Wildcard line, you're on the air. Hello.
+Well, if it does, be sure and give us a call. You know, I don't know what to say about that, nor about abductions in general. But it is a fascinating topic. It really is, and I know it's there on the fringe of even what we talk about. But I've talked to a lot of abductees, and as I was saying a little bit earlier, even at the base of most lies, there is some truth. So there's something going on. Are we being told about it? No. Wildcard line, you're on the air.
 
-[02:24:00] Caller 15 (Joe):  
-That me?
+[02:23:59] Caller 15 (Joe):  
+Hello. That me?
 
 [02:24:02] Art Bell:  
 That's you.
@@ -1010,7 +1022,7 @@ Hello.
 Hello. Yes. Hello.
 
 [02:28:46] Caller 17:  
-Hi there. I wanted to offer a theory that you mentioned about before the Big Bang. What was the consciousness that had to make that real? And something I came across was that there is just one singular consciousness, and that me and you and everybody else is just all one. And so the Big Bang is a is we're still kind of in this bubble, and it's just a different form of that. And then we have a you know the subconscious level where you know you are, Mike. That's the physical plane we're in, but we're still inside, you know, that singular consciousness, and that what created the Big Bang.
+Hi there. I wanted to offer a theory that you mentioned about before the Big Bang. What was the consciousness that had to make that real? And something I came across was that there is just one singular consciousness, and that me and you and everybody else is just all one. And so the Big Bang is a is we're still kind of in this bubble, and it's just a different form of that. And then we have a you know the subconscious level where you know you are on mic. That's the physical plane we're in, but we're still inside, you know, that singular consciousness, and that what created the Big Bang.
 
 [02:29:44] Art Bell:  
 Well, it may well be, sir, that God is inside all of us. I some I read somebody's prose that suggested that there was God, and he was lonely, and he was so lonely that he blew himself up, and that was the Big Bang. And that we are now that God is within all of us. I don't know if that is so, but I found it compelling and interesting to think about. Let's go back to the first time caller line, giving somebody a chance. You're on the air. Hello.
