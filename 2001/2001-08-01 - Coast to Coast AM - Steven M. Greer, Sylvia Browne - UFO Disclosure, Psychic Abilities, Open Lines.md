@@ -692,7 +692,7 @@ Yes.
 Whether it has to do with panic, anxiety attacks, or illnesses, or you know where you're going to move. It's not well. It's different, but it's still that survival mechanism that's operating.
 
 [01:09:11] Art Bell:  
-But how does it cross over to be able to receive information about others, and where do you think that information is actually? I Sylvia, have you ever heard a remote viewer describe how they do what they do?
+But how does it cross over to be able to receive information about others, and where do you think that information is actually coming from? I— Sylvia, have you ever heard a remote viewer describe how they do what they do?
 
 [01:09:28] Sylvia Browne:  
 Absolutely, we've done it.

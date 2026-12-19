@@ -230,7 +230,7 @@ Well, not really. If you know, if the energy that you pick up from the ghosts ar
 Well, that's important.
 
 [00:19:58] Sharon Gill:  
-Not at all. We, we would watch to see what was going to happen next. The noises would occur every night in the basement. We would go down the next day to see what had been moved. What it sounded like the place was falling apart at night, and in the morning there was nothing changed, and we never felt intimidated. It was more like a game to see what would happen next. And these are the kinds of stories that we've encountered over the last two years.
+Not at all. We, we would watch to see what was going to happen next. The noises would occur every night in the basement. We would go down the next day to see what had been moved. What it sounded like the place was falling apart at night, and in the morning there wasn't a thing changed, and we never felt intimidated. It was more like a game to see what would happen next. And these are the kinds of stories that we've encountered over the last two years.
 
 [00:20:25] Art Bell:  
 Well, again, no offense, but in every movie I've ever seen, the basement is not the source of good things.
@@ -290,7 +290,7 @@ On film. On film. Now that begins to get my interest. I have several pictures of
 I got them on regular. One place it was 400 ASA and another place it was 200 ASA color film. And they came out very well, very clear.
 
 [00:24:10] Art Bell:  
-Well, describe what you've got on. Boy, I'd like to have these photos. Describe what you see on film.
+Well, describe what you've got on film. Boy, I'd like to have these photos. Describe what you see on film.
 
 [00:24:17] Sharon Gill:  
 The last one that we got are looks like a tornado, the shape of a tornado.
@@ -344,7 +344,7 @@ That'd be fine, and, and we in fact we can get some copies made and send them to
 That'd be good too.
 
 [00:25:51] Dave Oester:  
-That way you see the actual original.
+That way you can see the actual original.
 
 [00:25:52] Art Bell:  
 I can actually scan here as well.
@@ -468,7 +468,7 @@ That was the night I got the picture of the entity behind me.
 So.
 
 [00:33:59] Dave Oester:  
-Yeah, I walked up those same stairs with the EMF meter, found absolutely nothing. It's kind of like they, they can come and go as they want, and I think the one time we, we can find them is when they want us to be found.
+Yeah, I walked up those same stairs with the EMF meter, found absolutely nothing. It's kind of like they, they can come and go as they want, and I think the only time we, we can find them is when they want us to be found.
 
 [00:34:12] Art Bell:  
 When they want to be found. When they want to be found. Do you, do you think they, they enjoy people like Dave and Sharon and ah some ghost investigators? Let's have some fun here.
@@ -645,7 +645,10 @@ Yeah. Yet now let's talk about this entity. That, as far as I know, his name was
 Paul has appeared to not only the the manager but some of the customers at time, and appears as a six-foot man dressed in white, very slim, with a Panama hat, a white tuxedo, and a devilish smile on his face. And as soon as you look at him, he grins and he's gone instantly.
 
 [00:50:01] Art Bell:  
-No, all right, I'll tell you a story in a moment. You two stand by, my guests, Dave Oester, Sharon Gill, the subject, ghosts. We're talking about ghosts, and again, it is very important. And I take a very serious approach to this topic because I believe there is something to it, as I believe there is something to an afterlife. And this is one method, and I particularly enjoy these two because they're doing actual measurements and finding actual differences in magnetic flux fields, and they're finding it in photography and all the rest of it. It's a hands-on kind of thing. Dave and Sharon, is that the way you decided to follow this as a hands-on kind of operation?
+No, all right, I'll tell you a story in a moment. You two stand by, my guests, Dave Oester, Sharon Gill, the subject, ghosts.
+
+[00:50:17] Art Bell:  
+We're talking about ghosts, and again, it is very important. And I take a very serious approach to this topic because I believe there is something to it, as I believe there is something to an afterlife. And this is one method, and I particularly enjoy these two because they're doing actual measurements and finding actual differences in magnetic flux fields, and they're finding it in photography and all the rest of it. It's a hands-on kind of thing. Dave and Sharon, is that the way you decided to follow this as a hands-on kind of operation?
 
 [00:50:57] Dave Oester:  
 Yes. When we got into it, first. Is now the idea of writing about ghosts and, and folklore taking place? I kind of got attracted into. I started collecting. We got curious because why do you think if a ghost is real of life after death? We tried to eliminate as much as we could that could be explained by, by, for example, if you're on, on medication and you see something.
@@ -710,7 +713,7 @@ In other words, you guys are making noise.
 No, normally the family or whoever is living there is so excited about the investigation, they just jabber on and on.
 
 [00:57:13] Art Bell:  
-I see. Well, that wouldn't make sense. All right. Now I asked you prior to the break, what has really truly scared you, and you might both want to respond or individually or together. I don't know.
+I see. Well, that would make sense. All right. Now I asked you prior to the break, what has really truly scared you, and you might both want to respond or individually or together. I don't know.
 
 [00:57:27] Dave Oester:  
 Would it individually?
@@ -956,7 +959,7 @@ And I think I figured it out. Now, some time after that, my younger brother fell
 Interesting. Again, typical, you two?
 
 [01:14:23] Dave Oester:  
-Yes, it is. Yes, it shows very much a protective. You know, when an older lady passes on, she still is very concerned about her, her possessions, her home, her things until until the result.
+Yes, it is. Yes, it shows very much a protective. You know, when an older lady passes on, she still is very concerned about her, her possessions, her home, her things until, until they're resolved.
 
 [01:14:38] Art Bell:  
 In other words, in the near afterlife, our concerns are very much like they were here.
@@ -1081,13 +1084,13 @@ You know, you have the different races you hear about, and you know, and some ar
 Well, Dave, I'm not even sure, and Sharon, that there is a difference between what we're calling aliens and what you're calling ghosts.
 
 [01:20:59] Dave Oester:  
-It may not be. They're unseen entities, or unseen the twilight visitors who come and go. Some are helpful, and some, depending upon how they're helping you, some will call our guardian angel, our guardian spirit.
+In some cases there may not be. They're unseen entities, or unseen the twilight visitors who come and go. Some are helpful, and some, depending upon how they're helping you, some will call our guardian angel, our guardian spirit.
 
 [01:21:12] Art Bell:  
 Well, might it not, though, depend on your perspective as an individual? Let us say you have an experience and you see an entity. Some people might come away from that and say, "I saw an alien. I saw something not of Earth." And another person might come back and say, "Well, I saw a ghost, or I saw Aunt Mary, or my grandmother, or whatever."
 
 [01:21:37] Sharon Gill:  
-Absolutely, it is all a matter of a person's perspective, because we have stories of a very protective entities who's taking care of children, and yet some people would, would label them as guardian angels.
+Absolutely, it is all a matter of a person's perspective, because we have stories of a very protective entities who've taken care of children, and yet some people would, would label them as guardian angels.
 
 [01:21:57] Dave Oester:  
 And yet you have others like this, like this energy vortex. Was that your picture of?
@@ -1113,7 +1116,10 @@ Yes.
 Well, then we show them the negatives, and you don't have - it's not characteristic of a chemical stain. Okay, it's right in the, the, the film itself, and you can see both the, the vortex. You can see the shadow We're on a normal chemical stain from developing. It's quite apparent if you look at it.
 
 [01:23:20] Art Bell:  
-All right, you two. Hold on just a moment. We will be right back to you. Dave Oester, Sharon Gill are my guests. They have written Twilight Visitors, a compilation of 70 true ghost stories. We'll be right back. Now, briefly before the bottom of the hour, back to Dave and Sharon. Okay, you two, you're back on the air again.
+All right, you two. Hold on just a moment. We will be right back to you. Dave Oester, Sharon Gill are my guests. They have written Twilight Visitors, a compilation of 70 true ghost stories. We'll be right back.
+
+[01:23:45] Art Bell:  
+Now, briefly before the bottom of the hour, back to Dave and Sharon. Okay, you two, you're back on the air again.
 
 [01:23:52] Dave Oester:  
 Okay.

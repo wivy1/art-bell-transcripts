@@ -872,7 +872,13 @@ Well, there have been not medical events but emotional events that we don't know
 That's a whole separate and fascinating topic. There are there's really a fascinating interplay psychologically that goes on with crews, isn't there?
 
 [01:15:11] Tess Gerritsen:  
-Well, you know, you think about it. The kind of people that go into space tend to be alpha personalities, very alpha people who are take charge people. That's right. What happens when you get six of them together in one little space? And you know, space travel it's very stressful. A lot of the flight surgeons I've talked to said their worst concern about long term space flight to Mars is not really the physical effects, although that's a problem. It's the emotional effects. Is somebody going to go bonkers up there? It has happened. There has been a problem, and it happened aboard Mir. One of the cosmonauts who was up there, his mother died while he was up in space, and he was so grief stricken and so upset that he locked himself away in one of the modules and would not talk to Russian mission control for two weeks.
+Well, you know, you think about it. The kind of people that go into space tend to be alpha personalities.
+
+[01:15:15] Art Bell:  
+Very alpha.
+
+[01:15:16] Tess Gerritsen:  
+People who are take charge people. That's right. What happens when you get six of them together in one little space? And you know, space travel it's very stressful. A lot of the flight surgeons I've talked to said their worst concern about long term space flight to Mars is not really the physical effects, although that's a problem. It's the emotional effects. Is somebody going to go bonkers up there? It has happened. There has been a problem, and it happened aboard Mir. One of the cosmonauts who was up there, his mother died while he was up in space, and he was so grief stricken and so upset that he locked himself away in one of the modules and would not talk to Russian mission control for two weeks.
 
 [01:16:00] Art Bell:  
 Two weeks.
@@ -1428,7 +1434,10 @@ Let
 To talk with Art Bell, call the Wild Card Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:50:14] Art Bell:  
-Indeed, so this could be about a killer, a serial killer. If you ever notice the words. Stand your hair right up. We'll be right back. Stay right where you are. We're going to talk about serial killers here in a second, but you know, I've got to ask a question and answer for my audience something that for years now we've been bantering around at certain morbid moments, and it goes back just a little bit in the interview to this two-minute thing. know, in years past, they'd cut off people's heads and they'd fall into a basket, right?
+Indeed, so this could be about a killer, a serial killer. If you ever notice the words. Stand your hair right up. We'll be right back. Stay right where you are.
+
+[01:50:42] Art Bell:  
+We're going to talk about serial killers here in a second, but you know, I've got to ask a question and answer for my audience something that for years now we've been bantering around at certain morbid moments, and it goes back just a little bit in the interview to this two-minute thing. know, in years past, they'd cut off people's heads and they'd fall into a basket, right?
 
 [01:51:05] Tess Gerritsen:  
 Right.
@@ -1981,7 +1990,7 @@ Yes, ma'am.
 Yes, I think that if we are going to be invaded by an extraterrestrial being, I think it's going to be on the microbial level. You know, this is a funny thing. Ever since I was a child, and I continue to have this nightmare-believe it or not-I do have nightmares. My nightmare always has to do with invaders from the sky.
 
 [02:20:47] Tess Gerritsen:  
-Really strange thing. I've always been afraid of that. But when you look at certain organisms that we have on Earth, these these archaeons that I talk about in in Gravity, which are true true organisms, they're single organisms are so ancient that they probably split off at the same time that bacteria and eukaryotes split off. So they're the third branch of life. They are extremely hardy. They archaeons,
+And it's a strange thing. I've always been afraid of that. But when you look at certain organisms that we have on Earth, these these archaeons that I talk about in in Gravity, which are true true organisms, they're single organisms are so ancient that they probably split off at the same time that bacteria and eukaryotes split off. So they're the third branch of life. They are extremely hardy. They archaeons,
 
 [02:21:11] Art Bell:  
 Right? Is that correct? Archaeons.

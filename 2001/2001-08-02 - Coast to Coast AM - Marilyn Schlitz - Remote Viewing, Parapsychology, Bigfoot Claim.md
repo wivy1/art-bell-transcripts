@@ -2609,7 +2609,7 @@ No, she should. Maybe she's not clicking at the right place. You have to registe
 That's right, because if you find a wonder person, you want to contact them.
 
 [02:28:25] Marilyn Schlitz:  
-Yeah, they're not registered by name. You can register under any name, but we just have to have an ID number so that we can, you know, record how many people we.
+Yeah, they're not registered by name. You can register under any name, but we just have to have an ID number so that we can, you know, record how many people we have.
 
 [02:28:31] Art Bell:  
 Well, then how do you manage to track them down and strap them on a gurney and do things to them?

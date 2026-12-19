@@ -1674,13 +1674,19 @@ You're really quite sure of that?
 Absolutely. Yeah.
 
 [01:46:05] Art Bell:  
-I like the way you say Houston. Houston. Yeah. Houston. Houston. Houston. Houston.
+I like the way you say Houston.
 
-[01:46:13] Marcus Allen:  
-It just shows I've got out of Britain. Well, pretty interesting.
+[01:46:08] Marcus Allen:  
+Houston.
 
-[01:46:17] Art Bell:  
-All right, listen. Hold on to this rock thing for a moment. We'll be right back. I've always wanted to know what happened to those damn rocks, and I've always wondered.
+[01:46:09] Art Bell:  
+Yeah. Houston. Houston. Houston.
+
+[01:46:12] Marcus Allen:  
+Houston. It just shows I'm a goddamn Brit, doesn't it?
+
+[01:46:20] Art Bell:  
+Well, pretty interesting. All right, listen. Hold on to this rock thing for a moment. We'll be right back. I've always wanted to know what happened to those damn rocks, and I've always wondered.
 
 [01:48:50] Art Bell:  
 My guest from the Lost Empire is Marcus Allen, Great Britain. He's talking about why we did or didn't, in his view, did not go to moon, not go to moon with man. He doesn't dispute the fact that machines were taken there. In fact, there's a telescope that's about to go find those machines on the moon. Marcus, however, would not be surprised because he does think we sent machines to the moon. He just doesn't think we sent man. In at the moment, we're talking about all the rocks they brought back, the fact that down at Houston they still got 600 pounds plus of those rocks. All right, you know Tim in Michigan, in Detroit, I think, really does have a very good point here. We're going to get back to the rocks in a second, but you know he brings up a good point. Please, he said, finish explaining why the Russians didn't cry foul. In a way, we didn't get to that. I mean, you gave me a reason why the Russians perhaps believed that it couldn't be done, but you sure didn't tell me why they didn't cry foul.
@@ -2007,7 +2013,7 @@ That's what most people would assume. Space, because it's a vacuum, which means 
 Yeah, right.
 
 [02:12:48] Marcus Allen:  
-If you put a spacecraft into space, it is immediately affected by the sun. The sun generates heat; is radiant energy.
+If you put a spacecraft into space, it is immediately affected by the sun. The sun generates heat. It's radiant energy.
 
 [02:12:59] Art Bell:  
 Right.

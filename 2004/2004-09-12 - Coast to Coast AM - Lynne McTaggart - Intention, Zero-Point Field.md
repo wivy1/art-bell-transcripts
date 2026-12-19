@@ -559,10 +559,10 @@ $220,000.
 They're a bit expensive at the moment, but there's other viable alternatives. And I've got solar on my roof, and I run electric vehicles all the time.
 
 [00:36:31] Art Bell:  
-Uh huh. Like
+Uh huh.
 
 [00:36:32] Caller 12:  
-Free energy to me.
+Looks like free energy to me.
 
 [00:36:33] Art Bell:  
 Who makes the electric car you're talking about?
@@ -982,7 +982,10 @@ This is Coast to Coast AM.
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:28:44] Art Bell:  
-The field, the force. I have a feeling that we're talking about the driving force of the universe. That's really what we're trying to talk about, but since we don't understand it yet fully, we can talk just about what you know, what we know so far, and it's so little in a field so big. Nevertheless, one of the experts in it, Lynne McTaggart, back in a moment. Stay right where you are. You're listening to Coast to Coast AM. Back now to London, England, and Lynne McTaggart. Lynne, Lynne McTaggart. I'm sorry, Lynne. We were talking about actual measurements that are being taken, people in states of meditation, that sort of thing. So I assume that we can measure activity in the brain as these things are going on. But have we yet measured any actual external influence at all? In other words, we don't have the slightest idea if there is radiation external to the brain. On what frequency or where it's occurring, we don't know, do we?
+The field, the force. I have a feeling that we're talking about the driving force of the universe. That's really what we're trying to talk about, but since we don't understand it yet fully, we can talk just about what you know, what we know so far, and it's so little in a field so big. Nevertheless, one of the experts in it, Lynne McTaggart, back in a moment. Stay right where you are. You're listening to Coast to Coast AM.
+
+[01:29:28] Art Bell:  
+Back now to London, England, and Lynne McTaggart. Lynne, Lynne McTaggart. I'm sorry, Lynne. We were talking about actual measurements that are being taken, people in states of meditation, that sort of thing. So I assume that we can measure activity in the brain as these things are going on. But have we yet measured any actual external influence at all? In other words, we don't have the slightest idea if there is radiation external to the brain. On what frequency or where it's occurring, we don't know, do we?
 
 [01:30:05] Lynne McTaggart:  
 Well, we do. There have been some really interesting studies of both by a fellow called William Tiller, and also the biofeedback expert, the guy who came up with that, called Elmer Green. Elmer Green did a study of healers in what he's called the copper wall experiments because he put them all in this room that had all copper walls, which would shield out any other electromagnetic energy, and he then had them, you know, send out healing intentions while they were all hooked up to sort of machines that measured the voltage coming from their bodies, and he found out when they sent out a healing intent, their voltage, their electricity sent out, went up a hundred thousand times. So we had an actual measurement like that just blasting out of them, and he also found out where it was coming from. It was coming mainly from their abdomen. So in Eastern thought, you know, they talk about that being the seat of emotions and the really important, one of the important, really important chakras, and that's where it was all coming from. The same thing with,
