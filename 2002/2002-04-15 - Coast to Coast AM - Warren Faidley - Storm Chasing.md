@@ -1564,7 +1564,7 @@ It's like finding a needle in a haystack, DePaola says, sifting for clues throug
 [01:58:42] Jason Walker:  
 Record high temperatures Monday in some unlikely areas for this time of the year: 86 in Chicago and in Minneapolis, and 90 in parts of southern Minnesota. Jason Walker with news on the USA Radio Network.
 
-[01:58:59] Art Bell:  
+[01:58:59] Art Bell (recording):  
 Military weather control. The Indiana Hum. Planet X. Earth changes. Underground cities. Human experiments by the Grays at New Mexico military bases. Lizard people under the Denver airport. Green children. Robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505, or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505.
 
 [02:00:52] Ross Mitchell (recording):  

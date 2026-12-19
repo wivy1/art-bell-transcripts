@@ -1027,7 +1027,7 @@ It shakes my sense of confidence in those who govern the Church. The Church as t
 [01:58:40] Jason Walker:  
 Manufacturer of abortion pill RU-486 warning U.S. doctors: One woman has died, another has had a heart attack after taking the drug. That medication is taken in combination with other drugs to end a pregnancy. Jason Walker with News on the U.S.A. Radio Network.
 
-[01:59:00] Art Bell:  
+[01:59:00] Art Bell (recording):  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505. For just $39.95, you get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505. Or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505.
 
 [02:00:39] Ross Mitchell:  
@@ -2362,5 +2362,5 @@ Good night, my brother.
 [03:51:22] Art Bell:  
 Okay, folks, that's it for tonight. And I know that some of you, a good portion actually, heard and understood what you heard. Others rejected it entirely, but that's the way the world goes. From the High Desert, I'm Art Bell. Good night.
 
-[03:59:06] Art Bell:  
+[03:59:06] Art Bell (recording):  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get two free issues, fourteen for the price of twelve. The number to subscribe is 1-888-727-5505, or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505.

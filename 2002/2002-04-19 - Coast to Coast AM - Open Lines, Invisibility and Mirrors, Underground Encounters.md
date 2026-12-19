@@ -3388,7 +3388,7 @@ I'm, I'm just fine. I don't know why, why does, why do people say how are you?
 [03:26:49] Ross Mitchell:  
 This is
 
-[03:26:56] Art Bell:  
+[03:26:56] Art Bell (recording):  
 Military weather control. The Indiana Hum, Planet X, Earth Changes, Underground Cities, Human Experiments by the Grays at New Mexico Military Bases, Lizard People under the Denver Airport, Green Children, Robot Cats. What on earth am I talking about? Of course, it's the one and only After Dark Newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. You can believe that in the April issue of After Dark. Subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505, or log on artbell.com, hit the library link to the secure server to order. Call now 1-888-727-5505.
 
 [03:28:47] Ross Mitchell (recording):  

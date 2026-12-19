@@ -1246,7 +1246,7 @@ I have a tendency to think that it's true.
 [01:23:08] Art Bell:  
 All right, hold on. We'll be right back. Richard C. Hoagland is my guest, and we are going to take you on a true adventure tonight through these photographs, and I must admit, even me, the guy who said nothing but a pile of rocks last time, this time I look at it. Oh my, I see a face. This is really interesting. It's like the old face, same face, new face, same as the old face. We'll be right back.
 
-[01:26:59] Art Bell:  
+[01:26:59] Art Bell (recording):  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on Earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505, or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505.
 
 [01:29:38] Ross Mitchell (recording):  
@@ -1690,7 +1690,7 @@ That's a very good question.
 [01:50:56] Art Bell:  
 And it's a very good place to take a break. Richard C. Hoagland is my guest. Always strange things going on with Mars, inexplicable in so many ways. They release information like these photographs that again take us back to the fact that we've got a face here and a lot more than a face, I might add. Pyramids, all the kinds of things that you see at Giza in Egypt. So there's something about Mars, right? There's definitely something about Mars, but do we or do we not wish to go there? I don't know. It's hard to figure out. Two faces coming from NASA. We'll be right back.
 
-[01:51:49] Art Bell:  
+[01:51:49] Art Bell (recording):  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505. Or log on `artbell.com`. Hit the library link to the secure server to order. Call now 1-888-727-5505.
 
 [01:54:00] Jason Walker:  
@@ -3592,5 +3592,5 @@ You too.
 [03:51:12] Art Bell:  
 Take care. Has been a very good friend over the years, Richard C. Hoagland, folks. That's it for tonight. Again, for those of you in the local Southern Nevada area, we've had a revision of the forecast, and we're looking at the possibility of 55 mile an hour winds later on this morning and into the day. So beware. Buckle up, everybody. Good night. Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you didn't believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get two free issues, fourteen for the price of twelve. Number to subscribe is 1-888-727-5505. Or log on `artbell.com`, hit the library link to the secure server to order.
 
-[03:58:59] Art Bell:  
+[03:58:59] Art Bell (recording):  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get two free issues, fourteen for the price of twelve. The number to subscribe is 1-888-727-5505 or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505.

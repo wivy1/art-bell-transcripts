@@ -1363,7 +1363,7 @@ President Bush's longtime top communications adviser Karen Hughes announced she 
 [01:58:37] Jason Walker:  
 Six thousand treadmills being recalled by Wisconsin-based Horizon Fitness. The problem: an electronic control panel that can cause the belt to suddenly accelerate. Wall Street: The Dow lost forty-seven points in active trading. Jason Walker with news on the USA Radio Network.
 
-[01:59:00] Art Bell:  
+[01:59:00] Art Bell (recording):  
 Military weather control. The Indiana Hum. Planet X. Earth changes. Underground cities. Human experiments by the Grays at New Mexico military bases. Lizard people under the Denver airport. Green children. Robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505. Or log on artbell.com, hit the library link to the secure server to order. Call now 1-888-727-5505.
 
 [02:00:46] Ross Mitchell (recording):  
@@ -2905,7 +2905,7 @@ Good night. Good night to both of you. There you have it, folks. Monsters. You'r
 
 Absolutely wild stuff from the high desert. Good night.
 
-[03:51:50] Art Bell:  
+[03:51:50] Art Bell (recording):  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get two free issues, fourteen for the price of twelve. The number to subscribe is 1-888-727-5505. Or log on ArtBell.com, hit the library link to the secure server to order. Call now 1-888-727-5505.
 
 [03:53:17] Art Bell (recording):  
@@ -2978,5 +2978,5 @@ Despite the wide disagreement on both sides, the U.S. and the European Union did
 [03:58:41] Jason Walker:  
 President Bush losing a top member of his team. Advisor Karen Hughes says she and her family are homesick and they plan to soon return to Austin, Texas. Jason Walker with news on the USA Radio Network.
 
-[03:59:00] Art Bell:  
+[03:59:00] Art Bell (recording):  
 Military weather control. The Indiana Hum. Planet X. Earth changes. Underground cities. Human experiments by the Grays at New Mexico military bases. Lizard people under the Denver Airport. Green children. Robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get two free issues, fourteen for the price of twelve. The number to subscribe is 1-888-727-5505 or log on ArtBell.com, hit the library link to the secure server to order. Call now 1-888-727-5505.
