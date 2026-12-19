@@ -698,7 +698,7 @@ Oh boy, that's got spine tingling.
 I thought so.
 
 [01:14:41] Merle Haggard:  
-Yeah, that's great. The what I was the point I was driving to a while ago, or towards, was the fact that there's been no predictions by anybody made after I think There is no predictions by anybody. There is no prophecy of any sort.
+Yeah, that's great. The what I was the point I was driving to a while ago, or towards, was the fact that there's been no predictions by anybody made after, I think, 2005. There is no predictions by anybody. There is no prophecy of any sort.
 
 [01:15:07] Art Bell:  
 And if you want to hear something even more chilling, you probably heard it if you listen to the program. I've done shows with a whole number of remote viewers, and the majority of them say there is a point just about where you're talking about there, past which they cannot see, and they say there is some sort of event that's going to occur, and they can't see past it, and that bothers me a bit.
@@ -830,7 +830,7 @@ We were getting the same sort of a situation. I'm sure they're in East Las Vegas
 Do you remember when the above ground tests went off?
 
 [01:29:48] Merle Haggard:  
-Well, yeah, I was around there. I was like, I grew. I was born in Bakersfield, and then and the I started coming to Vegas as early as about and worked there and lived there one for one year, sixty one to sixty two, and that was during you know all of that stuff going on, and you know and who's to know I may have lived to die from results of some something that they did over there then even yet.
+Well, yeah, I was around there. I was like, I grew. I was born in Bakersfield, and then and the I started coming to Vegas as early as about 1953 and worked there and lived there one for one year, sixty one to sixty two, and that was during you know all of that stuff going on, and you know and who's to know I may have lived to die from results of some something that they did over there then even yet.
 
 [01:30:20] Art Bell:  
 Can you remember the sky lighting up?
@@ -2114,7 +2114,7 @@ And you know, and talk. Yeah. He's one of the most interesting people in America
 Well, but I think he'd be real approachable, very easy to talk to as celebrities go.
 
 [03:03:39] Merle Haggard:  
-I've seen him talk to. I've seen him sign autographs for three, at a time, and talk to everybody about whatever they wanted to talk about, and he knows a lot about a lot of things. He shoots park golf and plays real good poker, and he rides horses.
+I've seen him talk to. I've seen him sign autographs for three or four hours at a time, and talk to everybody about whatever they wanted to talk about, and he knows a lot about a lot of things. He shoots park golf and plays real good poker, and he rides horses.
 
 [03:03:56] Caller 12 (Becky):  
 That can't be all bad.

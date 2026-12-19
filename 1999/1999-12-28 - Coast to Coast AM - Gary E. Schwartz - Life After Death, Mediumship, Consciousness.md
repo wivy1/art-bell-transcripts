@@ -2324,4 +2324,10 @@ Remarkable. Doctor, uh, there has not been enough time to do this in nearly the 
 It would be my pleasure. You have a wonderful audience and you ask remarkable questions.
 
 [03:19:51] Art Bell:  
-Well, thank you. And you take care and get whatever's left of your night's sleep. Thank you. I hope it'll do. Take care, doctor. Good night. All right, that's Doctor Gary Schwartz, and that's it for tonight, folks. We're out of time now. Tomorrow night, a living legend is going to be here, columnist Jack Anderson, who in a survey commissioned by President Reagan was found to be a more credible or trustworthy than Walter Cronkite. Now Jack Anderson is known to many of you, and for those of you who don't know him, tomorrow night you're going to find out a lot about him. He's got some real stories to tell. Some of them about the wise guys. You know those guys. From the High Desert, I'm Art Bell. Ciao.
+Well, thank you. And you take care and get whatever's left of your night's sleep.
+
+[03:19:56] Gary E. Schwartz:  
+Thank you.
+
+[03:19:57] Art Bell:  
+I hope it'll do. Take care, doctor. Good night. All right, that's Doctor Gary Schwartz, and that's it for tonight, folks. We're out of time now. Tomorrow night, a living legend is going to be here, columnist Jack Anderson, who in a survey commissioned by President Reagan was found to be a more credible or trustworthy than Walter Cronkite. Now Jack Anderson is known to many of you, and for those of you who don't know him, tomorrow night you're going to find out a lot about him. He's got some real stories to tell. Some of them about the wise guys. You know those guys. From the High Desert, I'm Art Bell. Ciao.
