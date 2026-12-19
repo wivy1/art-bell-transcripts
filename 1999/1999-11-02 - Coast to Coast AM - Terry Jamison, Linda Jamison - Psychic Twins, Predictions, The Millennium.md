@@ -1693,7 +1693,7 @@ You know you can't fool me. I've been loving you too long. It started
 So easy. You want to carry on. Lost
 
 [01:52:25] Art Bell:  
-You're getting a nice little peek into the future. The Jamison twins Linda Jamison. The Jamison twins are here. They're psychic, and they are indeed identical twins as well. So, more of that in a moment.
+You're getting a nice little peek into the future. The Jamison twins are here. They're psychic, and they are indeed identical twins as well. So, more of that in a moment.
 
 [01:54:03] Art Bell:  
 All right, going into a final segment now with the psychic twins, the Jamison sisters, Terry and Linda, and here they are once again. Ladies, are you ready?
@@ -2090,7 +2090,7 @@ Okay. You know, many times after something like this is said, I get a visit from
 So they can get you in trouble.
 
 [02:05:58] Art Bell:  
-Wild card line. That's right. Linda Jamison. That's right. You're on the air with the Jamison sisters. Hello.
+Wild card line. That's right. You're on the air with the Jamison sisters. Hello.
 
 [02:06:03] Caller 27 (Marty):  
 Hi, my name is Marty. I'm calling from Sacramento, California.
