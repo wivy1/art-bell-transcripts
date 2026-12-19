@@ -854,7 +854,10 @@ Well, then how come people can eat fish now?
 That's a discipline. That's not a matter of truth.
 
 [00:56:38] Art Bell:  
-Okay, all right, Father. This is going to be, I can tell, very, very interesting. Once again, Father Coomaraswamy, welcome back, Father.
+Okay, all right, Father. This is going to be, I can tell, very, very interesting.
+
+[00:56:45] Art Bell:  
+Once again, Father Coomaraswamy, welcome back, Father.
 
 [00:57:02] Rama P. Coomaraswamy:  
 I may I make a minor correction.
@@ -1100,7 +1103,7 @@ Sorry, it's a tough one. So you would agree with that? The old traditional mass 
 Well, I wouldn't use the word " strayed." I'd be inclined to use that it's the the new mass is is a joke.
 
 [01:17:25] Art Bell:  
-Is a joke.
+Is a joke?
 
 [01:17:27] Rama P. Coomaraswamy:  
 I mean, it's no mass at all. And let me take just a second to point out that the reason for the increase of evil activity is related to everything that I speak of in my book on The Destruction of the Christian Tradition. It also has a whole chapter on why the new mass is. Well, you
@@ -1328,7 +1331,10 @@ You've said enough things to keep this audience going for ten years. Trust me wh
 I'd do my best.
 
 [01:33:52] Art Bell:  
-All right, good. Then stay right where you are. I think this will be very, very interesting, Father. Rama P. Coomaraswamy is going to take calls from the audience. He actually, when you get right down to it, the different accent, but you know he sounds a lot like Father Martin in most respects. Father, welcome back.
+All right, good. Then stay right where you are. I think this will be very, very interesting.
+
+[01:34:10] Art Bell:  
+Father Rama P. Coomaraswamy is going to take calls from the audience. He actually, when you get right down to it, the different accent, but you know he sounds a lot like Father Martin in most respects. Father, welcome back.
 
 [01:34:25] Rama P. Coomaraswamy:  
 Thank you.
