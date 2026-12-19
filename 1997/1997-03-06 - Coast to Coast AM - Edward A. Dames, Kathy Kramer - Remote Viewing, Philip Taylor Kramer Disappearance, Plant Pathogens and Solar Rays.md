@@ -1414,13 +1414,25 @@ Go ahead.
 Yeah, I want to know something with the 24 hours. Within 24 hours, you can tell us that would happen.
 
 [02:17:38] Art Bell:  
-That's what. No, I I don't have to ask you that. I can tell you that the answer is no, and it goes back to a basic understanding of what what remote viewing is. People, Ed, come to you and they think you're a psychic. Yeah, it's the crystal ball. Yeah, the crystal ball. In other words, we can just look in your crystal ball. But we do it a different way. That's right. Remote viewing is a long, disciplined process that takes many people quite a bit of work, and you just don't say, "Tell me what's going to happen tomorrow." But people are impatient, and that's what they want, and so it just is not the way it works. So sorry to disappoint, caller.
+That's what. No, I I don't have to ask you that. I can tell you that the answer is no, and it goes back to a basic understanding of what what remote viewing is. People, Ed, come to you and they think you're a psychic.
+
+[02:17:50] Edward A. Dames:  
+Yeah, it's the crystal ball.
+
+[02:17:51] Art Bell:  
+Yeah, the crystal ball. In other words, we can just look in your crystal ball. But we do it a different way. That's right. Remote viewing is a long, disciplined process that takes many people quite a bit of work, and you just don't say, "Tell me what's going to happen tomorrow." But people are impatient, and that's what they want, and so it just is not the way it works. So sorry to disappoint, caller.
 
 [02:18:13] Edward A. Dames:  
 Now, Art, you don't have to work as a team to achieve results.
 
 [02:18:17] Art Bell:  
-Understood. That's okay. Understood, but it's not as though you can right now go into a slightly altered state and say tomorrow the market will do the following. Am I correct? That's correct. Wildcard line, you're on the air with Major Ed Dames. Hello.
+Understood. That's okay. Understood, but it's not as though you can right now go into a slightly altered state and say tomorrow the market will do the following. Am I correct?
+
+[02:18:27] Edward A. Dames:  
+That's correct.
+
+[02:18:28] Art Bell:  
+Wildcard line, you're on the air with Major Ed Dames. Hello.
 
 [02:18:31] Caller 8:  
 Hi, I'm calling from L.A. I just wanted to say that I think what Ed is saying is right on the money. I've been taking blue-green algae now for quite a while as a food supplement, but I really do believe is a food and not a supplement. Your your guest Wayne Green was on a while ago, and he recommended some books, and I did pick up one of them called Secrets of the Soil. And I was wondering if Dames, if you were familiar with, I believe his name is Coleman, Daryl Coleman.
