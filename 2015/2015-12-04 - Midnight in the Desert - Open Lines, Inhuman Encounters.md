@@ -661,7 +661,7 @@ Hello.
 Yes.
 
 [00:46:39] Caller 8:  
-Can you hear me? Okay.
+Can you hear me okay?
 
 [00:46:40] Art Bell:  
 I hear you, along with an echo of myself. Somehow, I'm getting myself. You don't have me on speaker, do you?
@@ -1570,7 +1570,13 @@ One would think so. Yes.
 And but then my other comment was earlier today you talked about
 
 [01:33:50] Art Bell:  
-If you have another comment, hold on to it. We've got a break. So I got my producer on the line. She's hard to fool. So I said, "Ha ha, did you buy it? Truth." She responds, "First bite, yeah. Then I realized you were pranking us." I said, "It's the first, only the first bite I cared about." She responded, "I thought you'd finally flipped your cookie. Was dying laughing." Don't rule it out. One day I may give it a try but not after studying some silly video. Hello there, you're back on the air again, sir.
+If you have another comment, hold on to it. We've got a break.
+
+[01:33:54] Art Bell:  
+So I got my producer on the line. She's hard to fool. So I said, "Ha ha, did you buy it? Truth." She responds, "First bite, yeah. Then I realized you were pranking us." I said, "It's the first, only the first bite I cared about." She responded, "I thought you'd finally flipped your cookie. Was dying laughing." Don't rule it out. One day I may give it a try but not after studying some silly video.
+
+[01:34:33] Art Bell:  
+Hello there, you're back on the air again, sir.
 
 [01:34:36] Caller 16:  
 All right, thanks, Art. My last comment was: I know earlier you mentioned the recent news about women being able to go into various combat roles in the military.
@@ -1678,7 +1684,10 @@ So scared, she squeaked.
 She did. It was-it was insane.
 
 [01:39:24] Art Bell:  
-All right, sir. Thank you very much for the call. I love the part about her climbing in the car, turning the key on, and peeling out, leaving you to deal with this horrible, grotesque thing that causes people to squeak. Just bad, bad, bad. All right, folks. We're in the last hour here, so I guess let me recite the phone numbers. If you would like to join us, if you have had an inhuman encounter, then we have an inhuman encounter line. That means those of you who have had a, at the very least, a face to face encounter, kind of like this man just described, with something clearly not human. If that's you, it's area code 575-208-7787. Area code 575-208-7787. And if you're a first time caller to the program, it's area code 775-285-5800. Then, of course, Skype MITD51 in North America. And remember, just talk directly into the phone, no speaker phones. If you doubt whether your Skype is working, there's this thing called the Skype Echo Server. You can talk into it and listen to how it comes back, and you'll know whether you're going to sound good before you call. So there you have it. Let's go to the first-time caller line. You're on the air.
+All right, sir. Thank you very much for the call. I love the part about her climbing in the car, turning the key on, and peeling out, leaving you to deal with this horrible, grotesque thing that causes people to squeak. Just bad, bad, bad. All right, folks. We're in the last hour here, so I guess let me recite the phone numbers. If you would like to join us, if you have had an inhuman encounter, then we have an inhuman encounter line. That means those of you who have had a, at the very least, a face to face encounter, kind of like this man just described, with something clearly not human. If that's you, it's area code 575-208-7787. Area code 575-208-7787. And if you're a first time caller to the program, it's area code 775-285-5800. Then, of course, Skype MITD51 in North America. And remember, just talk directly into the phone, no speaker phones. If you doubt whether your Skype is working, there's this thing called the Skype Echo Server. You can talk into it and listen to how it comes back, and you'll know whether you're going to sound good before you call. So there you have it.
+
+[01:41:00] Art Bell:  
+Let's go to the first-time caller line. You're on the air.
 
 [01:41:04] Caller 18 (Larry):  
 Art Bell.
@@ -1792,7 +1801,7 @@ They-I don't know why they didn't just go ahead and call it Mel's Hole.
 Yeah, that's a good question. I don't know.
 
 [01:44:17] Art Bell:  
-That's a guy I'd love to interview. Is Mel? I, you know, I think he's in Australia. Mel, if you can hear me, buddy, call.
+That's a guy I'd love to interview, is Mel. I, you know, I think he's in Australia. Mel, if you can hear me, buddy, call.
 
 [01:44:25] Caller 19:  
 The last I, the last show I had heard, he was in Australia.
@@ -2122,7 +2131,10 @@ Yes,
 It was like really strange.
 
 [01:57:56] Art Bell:  
-Well, guardian angels, huh? I wouldn't test that theory any more than I'd eat a light bulb for real. Let's go to. I have no idea what this is. First time caller line. You're on the air.
+Well, guardian angels, huh? I wouldn't test that theory any more than I'd eat a light bulb for real.
+
+[01:58:06] Art Bell:  
+Let's go to. I have no idea what this is. First time caller line. You're on the air.
 
 [01:58:13] Caller 18 (Larry):  
 Art Bell, this is Larry again.
@@ -2194,7 +2206,10 @@ Yeah, you obviously are right on board. Now, I've never met anybody who, at a mo
 Dark Matter Network News. This is Amy Martin. The Supreme Court has halted the development of a 30-meter telescope project in Hawaii. For now, building is on hold as the permit has been rescinded. The project must wait until a public hearing is conducted, which will allow Hawaiian native protesters to be heard. Mauna Kea, the highest point in Hawaii, is seen by some as a sacred home to deities, and some claim it should only be used for religious ceremonies. A California resident reports seeing a bizarre creature in a field following a sonic boom. According to MUFON report number 71925, the person was sitting in a field painting when they heard two sonic booms. After the second boom, they had decided to investigate with camera in hand. The following is their narrative. It jumped out of the bush, snarling and sniffing. I snapped a photo and forgot to turn off the sound. It heard the noise, went to investigate, but it got around thirty feet away and didn't notice me. Out of fear, I was ready to turn back and get out of there, but the curiosity got to me. I knew of a local sewer that I thought I could have tried to take shelter at, so I brought a flashlight and got my camera. After what seemed about two hundred yards of walking, I heard footsteps other than mine. I turned off the flashlight and yelled, "I have a knife and I'm not afraid to use it." Then I heard a roar and growl come from the end of the tunnel. I froze in fear and dropped my flashlight as it rolled back and forth, flickering on and off. I waited for it to stop moving. I stood there next to the thing that I saw that haunted me. It was a human reptile creature staring at me with eyes that reflected the light of the flashlight. I quickly started running until I was about a mile away from the area. I never went back, but for what I know, it could still be hiding in the sewers, waiting. They also warn: for those who read this, be warned. It can still be out there in the Elk Grove sewer system, waiting for its next prey. Heed my advice and don't be a hero. According to Cryptozoology News, a retired electrical contractor has submitted a narrative of his encounter with an alleged Bigfoot creature. The man told the blog site that he was fishing by himself in South Carolina when he had the experience. "It was just starting to get dark," he said. "I decided I had better leave because I had no lights, and I knew my wife would be getting worried about me." As he was packing up for the day, he noticed the creature behind a bush about seventy-five yards away from his location. He continues, "The bush was approximately five feet high, and then this thing stands up from behind the bush and looks right at me." He then goes on to describe the creature as being covered with brownish-black hair, eight feet tall, and having the face like a worn leather couch. This has been Amy Martin with Dark Matter Network News.
 
 [02:04:21] Art Bell:  
-About ten minutes before the end of the show, we're going to begin doing what I call fast blast. And here's the way it's going to work: We're going to do it tonight only on the telephone, telephone lines only. Therefore, prepare to jot down a number. I'm going to give them out here in a second. And when I answer the phone, I'm going to say you're on the air, and that's all I'm going to say. And you're going to hear a little ding sound. Then you're going to hear me say I'm on the air. Don't say how are you, Art. Don't say hi, Art. Just give me one sentence that's meaningful. All right. Don't say anything bad because if you do, I will push the button on you, and then your sentence will not be heard by anybody. Do not give out a website because we're not allowing websites to be given out any more because of people who give out triple X websites. I don't want anybody misled into well, heaven knows what, right? So those are the rules. One sentence. Say your sentence, whatever it is. Don't say hi, Art. Don't say how are you, Art. Don't even say Roswells. Nothing. Just give me your sentence. One sentence. I'm going to give you about ten seconds, and I'm going to move on to the next call. Now, all of that said, here are the numbers. The public number is area code 952-225-5278. Are you getting this? 952-225-5278. Keep dialing because we're going to move so fast that you know once we begin, you'll get through. Then also, you can use area code 575-208-7787. That is presently our creature line. Area code 575-208-7787. And finally, the first-time caller line is also available at area code 775-285-5800. One more time, 775-285-5800. And we're about ten or fifteen minutes away from that point. And when we get there, we're just going to go through lines like there's no tomorrow. Let's go to Denver and say, yo, you're on the air.
+About ten minutes before the end of the show, we're going to begin doing what I call fast blast. And here's the way it's going to work: We're going to do it tonight only on the telephone, telephone lines only. Therefore, prepare to jot down a number. I'm going to give them out here in a second. And when I answer the phone, I'm going to say you're on the air, and that's all I'm going to say. And you're going to hear a little ding sound. Then you're going to hear me say I'm on the air. Don't say how are you, Art. Don't say hi, Art. Just give me one sentence that's meaningful. All right. Don't say anything bad because if you do, I will push the button on you, and then your sentence will not be heard by anybody. Do not give out a website because we're not allowing websites to be given out any more because of people who give out triple X websites. I don't want anybody misled into well, heaven knows what, right? So those are the rules. One sentence. Say your sentence, whatever it is. Don't say hi, Art. Don't say how are you, Art. Don't even say Roswells. Nothing. Just give me your sentence. One sentence. I'm going to give you about ten seconds, and I'm going to move on to the next call. Now, all of that said, here are the numbers. The public number is area code 952-225-5278. Are you getting this? 952-225-5278. Keep dialing because we're going to move so fast that you know once we begin, you'll get through. Then also, you can use area code 575-208-7787. That is presently our creature line. Area code 575-208-7787. And finally, the first-time caller line is also available at area code 775-285-5800. One more time, 775-285-5800. And we're about ten or fifteen minutes away from that point. And when we get there, we're just going to go through lines like there's no tomorrow.
+
+[02:06:41] Art Bell:  
+Let's go to Denver and say, yo, you're on the air.
 
 [02:06:46] Caller 24:  
 Hi, Art. I've never been on a radio show before, so I'm real nervous.
@@ -2224,7 +2239,10 @@ Ten seconds, sir.
 Okay. He looked over. She's crying. He couldn't move. She couldn't move. And there were these figures standing around him. And he heard somebody talking to me. And then all of a sudden, I started screaming. Everything disappeared. And then he ran and got his gun and came in there. That's the whole story.
 
 [02:10:10] Art Bell:  
-All right. Thank you very much for wrapping it up. All right. We are now going to engage fast blast. All of the numbers that I gave you are now operational. So when I punch that button, I want you to give me about one sentence that's very important, and stop there, because that's all the time we've got. And here we go. You're on the air.
+All right. Thank you very much for wrapping it up.
+
+[02:10:13] Art Bell:  
+All right. We are now going to engage fast blast. All of the numbers that I gave you are now operational. So when I punch that button, I want you to give me about one sentence that's very important, and stop there, because that's all the time we've got. And here we go. You're on the air.
 
 [02:10:35] Caller 25:  
 God, please bless the earth.
@@ -2596,13 +2614,19 @@ Two.
 I've been hearing some pretty interesting-
 
 [02:19:38] Art Bell:  
-One. Hello, you're on the air. Hello, you're on the air.
+One. Hello, you're on the air.
+
+[02:19:43] Art Bell:  
+Hello, you're on the air.
 
 [02:19:45] Caller 73:  
 Hey, Art. Blues Image thinks you're great, man. Keep playing "Ride Captain Ride." Thanks, buddy.
 
 [02:19:50] Art Bell:  
-All right, thank you. Hi, you're on the air. Hello. No.
+All right, thank you.
+
+[02:19:52] Art Bell:  
+Hi, you're on the air. Hello? No?
 
 [02:19:57] Caller 74:  
 Hello, I-
