@@ -629,7 +629,10 @@ Yeah, you know, Art. Ever since I was really young, I was just very compelled by
 Okay, well, just remember how it works in the movies.
 
 [01:25:33] Art Bell:  
-We're going to take some calls, David. Let's go to Knoxville, Tennessee. Say hello there.
+We're going to take some calls, David.
+
+[01:25:35] Art Bell:  
+Let's go to Knoxville, Tennessee. Say hello there.
 
 [01:25:40] Caller 1:  
 Hello.
@@ -749,7 +752,7 @@ I was about maybe seven or eight. Also, just to preface this, we lived in a smal
 You saw yourself.
 
 [01:36:35] Caller 3 (Stephen):  
-The thing is, that's like what I said to myself, like at the time. What I saw was I saw a shadow of. It wasn't like an like a shadow person, like you saw, like a person, like standing in the room. It was the shadow. It was a shadow, like on the ground, as if I was the actual person, like but I was invisible. Say, walking out of my parents' room, and just my shadow was on the floor. It was going and it was walking right into my room. It was a shadow of like a little boy about like my age, walking from their room into my room.
+The thing is, that's like what I said to myself, like at the time. What I saw was I saw a shadow of. It wasn't like a shadow, like a shadow person, like you saw, like a person, like standing in the room. It was the shadow. It was a shadow, like on the ground, as if I was the actual person, like but I was invisible. Say, walking out of my parents' room, and just my shadow was on the floor. It was going and it was walking right into my room. It was a shadow of like a little boy about like my age, walking from their room into my room.
 
 [01:37:06] Art Bell:  
 Yes.
@@ -920,7 +923,7 @@ As I was driving to work, and I mean, I was in my car, and as I was approaching 
 Aswang.
 
 [01:46:53] Caller 8 (John):  
-Vampire type. Aswang. Yes, sir. And she said, and of course, she kind of got worried about me, but I was. And she said it's like a vampire type being, and that's what is is that what the similar is that what a black-eyed child is related to is like a vampire type thing?
+Vampire type. Aswang. Yes, sir. And she said, and of course, she kind of got worried about me, but I was. And she said it's like a vampire type being, and I thought, is that what the similarity is? Is that what a black-eyed child is related to, is like a vampire type thing?
 
 [01:47:09] Art Bell:  
 Well, good question, David.
@@ -965,7 +968,10 @@ Now, David, you almost have to wonder if intent or mass intent begins to create 
 Collective consciousness creating something, and that's there's an ancient belief in what's called a tulpa that is spelled T-U-L-P-A. The ancient Tibetans had this concept that something could be manifested from pure thought all the way into physical form, and that's a chilling idea when we look at something like the Slender Man and question what is the collective consciousness co-creating?
 
 [01:54:20] Art Bell:  
-You know what's a really terrifying thought that springs from that? There is this rumor going around right now on the internet, on the internet, David, that the end of the world be coming, that an asteroid is going to slam Earth into little pieces, that we're all doomed, that it's the end of the world. Well, if enough people start buying into it, and I'll just leave it right there. On Skype, Jeremy. Hi, you're on the air.
+You know what's a really terrifying thought that springs from that? There is this rumor going around right now on the internet, on the internet, David, that the end of the world be coming, that an asteroid is going to slam Earth into little pieces, that we're all doomed, that it's the end of the world. Well, if enough people start buying into it, and I'll just leave it right there.
+
+[01:54:43] Art Bell:  
+On Skype, Jeremy. Hi, you're on the air.
 
 [01:54:46] Caller 9 (Jeremy):  
 Hi, Art. This is Jeremy from Omaha, and I want to give a shout out to the DM Talk crowd before I start.
@@ -1051,7 +1057,10 @@ Dark Matter News. I'm Leo Ashcraft. Have you ever looked at an octopus and thoug
 Last August marked the 10-year anniversary of Hurricane Katrina's devastation upon the city of New Orleans, and though it's been a decade since the catastrophe, there may be one troubled soul who is still experiencing the horror of the events from beyond the grave. WGNO of New Orleans recently reported that the owners of Charcoal's Gourmet Burger Bar on the corner of Magazine and Jackson Street claim to be haunted by the spirit of a woman who died tragically the day after the Category 3 storm brought unrest to the Big Easy. The restaurant was built upon the burial site of Vera Smith, one of the vicious tropical cyclone's many victims, creating the classic formula for a haunted edifice. Smith was 65 years of age at the time of her death, caused by the hit-and-run accident of a drunk driver. Witnesses say she then bled out in the street, where she laid unattended for five days due to the calamitous situation with which the local authorities had to prioritize in the aftermath of the powerful hurricane. Smith was well known within her community, and neighbors finally decided to give her neglected corpse a makeshift memorial grave, which stood on the property until Charcoal's was constructed in 2012. Even though Smith's body was cremated and scattered in Texas, the restaurant's co-owners Craig Walker believes that her spirit's presence remain on his property in Bayou Country. Walker blamed Smith's ghost's activity for slow business and a series of other misfortunes bestowed upon the restaurant. Searching for a remedy, Walker enlisted the help of Simon Hardeveld, a famous local artist who owns an art gallery adjacent to the restaurant. He requested that Simon build a memorial peace fountain outside the building in Smith's honor. In a desperate attempt to rid the area of her bad vibes, believing that doing so will allow the cursed burger joint the chance at prosperity. Perhaps naming a signature sandwich after her wouldn't hurt either. Well, not your typical haunting, but anyway, tell us what you think at `DarkMatterNews.com`. I'm Leo Ashcraft, Dark Matter News.
 
 [02:02:05] Art Bell:  
-Hi, everybody. A couple of things. My guest, of course, is David Weatherly, and we have been talking of some pretty strange things. To be sure, and we'll continue that. I've still got Kel on the line, and we'll go back to it in a moment. I just want to say that the story I began to tell you of Stephen Painter earlier and the shadow person attack-I didn't tell you all of it. It's too long, but come Friday, I'll read the whole thing to you. It is indeed creepy. All right, once again, let's go to Kel. You're back on the air, Kel.
+Hi, everybody. A couple of things. My guest, of course, is David Weatherly, and we have been talking of some pretty strange things. To be sure, and we'll continue that. I've still got Kel on the line, and we'll go back to it in a moment. I just want to say that the story I began to tell you of Stephen Painter earlier and the shadow person attack-I didn't tell you all of it. It's too long, but come Friday, I'll read the whole thing to you. It is indeed creepy.
+
+[02:02:37] Art Bell:  
+All right, once again, let's go to Kel. You're back on the air, Kel.
 
 [02:02:42] Caller 10 (Kel):  
 Thanks, Art.
@@ -1171,7 +1180,7 @@ Yes, sir.
 Uh huh. I mean, did he say this in a sermon, or how did you get the information?
 
 [02:08:20] Caller 12 (Akaya):  
-He told me personally. We're a friend of our family, and we've been going to his church for years.
+He told me personally. He was a friend of our family, and we've been going to his church for years.
 
 [02:08:26] Art Bell:  
 Okay.
