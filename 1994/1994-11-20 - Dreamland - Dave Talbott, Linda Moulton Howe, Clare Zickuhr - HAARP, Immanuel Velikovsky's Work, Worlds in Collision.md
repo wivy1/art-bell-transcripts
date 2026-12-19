@@ -461,7 +461,13 @@ I've often wondered if there could be a series of planets on the opposite side o
 Okay, this is, this is, I'm sorry to say, outside completely my own area of expertise. All those subjects are very fascinating to me, but I just have to defer to to people who are really expert in that area.
 
 [00:58:46] Art Bell:  
-All right, all right, very good. On the first time caller line, you're on the air with Dave Talbott. Hello. Hello. Yes, sir. Where are you?
+All right, all right, very good. On the first time caller line, you're on the air with Dave Talbott. Hello.
+
+[00:58:51] Caller 2:  
+Hello.
+
+[00:58:52] Art Bell:  
+Yes, sir. Where are you?
 
 [00:58:53] Caller 2:  
 I'm in Burden, Kansas.

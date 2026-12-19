@@ -505,7 +505,13 @@ Dr. Turi, it's people just like you we're looking for for this program. So you'r
 Hello.
 
 [00:35:03] Art Bell:  
-Yes, sir. You're on the air. Where are you calling from? Hello. Hello. Can you hear us?
+Yes, sir. You're on the air. Where are you calling from?
+
+[00:35:07] Louis Turi:  
+Hello.
+
+[00:35:08] Art Bell:  
+Hello. Can you hear us?
 
 [00:35:10] Louis Turi:  
 I don't think he can.
@@ -522,8 +528,11 @@ Hello?
 [00:35:21] Caller 2:  
 I'm calling from Phoenix, Arizona.
 
-[00:35:22] Louis Turi:  
-Yes, sir. You're next door. Are you my neighbor? What can I do for you, my friend?
+[00:35:22] Art Bell:  
+Yes, sir.
+
+[00:35:23] Louis Turi:  
+You're next door. Are you my neighbor? What can I do for you, my friend?
 
 [00:35:27] Caller 2:  
 I'm from Phoenix. I'm a real- I sense and I know what you mean because I've been saying for a long time that there's been an earthquake in Arizona because it needs it for the corruption, negligence, and as far as personal and prejudice. Well, I'm saying be very honest, very truthful, just like you are.
@@ -1101,7 +1110,13 @@ Each one of these stars you see out there, a million miles lights away, supports
 West of the Rockies, you're on the air with Dr. Louis Turi. Hello.
 
 [01:05:46] Caller 14:  
-Hello. Hello. I am listening. Yes, I, I have a question about specific anything coming up for the New Madrid Fault.
+Hello. Hello.
+
+[01:05:47] Louis Turi:  
+I am listening.
+
+[01:05:49] Caller 14:  
+Yes, I, I have a question about specific anything coming up for the New Madrid Fault.
 
 [01:05:55] Art Bell:  
 Okay, now he, he's not doing that, sir. Everybody needs to listen very carefully. He is not predicting specific fault troubles. He's simply giving us dates, which indicate a great deal of negative energy is present. And whether it's the New Madrid fault or the California faults or faults anywhere, these will be days, correct, Doctor, that something could happen. Doesn't that even have to be an earthquake?
