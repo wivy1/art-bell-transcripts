@@ -1489,10 +1489,10 @@ There's a long time been floating around stories about what is called the Honey 
 What is it?
 
 [01:25:30] Caller 21 (Sky):  
-Well, the. By the way,
+Well, the -
 
 [01:25:31] Art Bell:  
-Is your radio on, sir?
+By the way, is your radio on, sir?
 
 [01:25:33] Caller 21 (Sky):  
 Oh, I'm sorry. I did turn it back on during the report. Turn it off. It is off.
