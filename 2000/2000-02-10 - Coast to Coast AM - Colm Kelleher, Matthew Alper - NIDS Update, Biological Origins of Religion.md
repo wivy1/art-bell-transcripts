@@ -1982,10 +1982,10 @@ Yeah.
 Means that it is ordered.
 
 [02:30:53] Matthew Alper:  
-All right. So you could say all chaos is order too. I mean, now we're just playing semantics. Yeah,
+All right. So you could say all chaos is order too. I mean, now we're just playing semantics.
 
 [02:30:57] Art Bell:  
-We are. I, I, you know, plus I had a doctor on the other night, the leading longevity physician in the world, Dr. Klatz, and he said, "Look, you manage to live for another thirty or forty years, and there is some great possibility that we will stop, even reverse the aging process. That's how close we're getting."
+Yeah, we are. I, I, you know, plus I had a doctor on the other night, the leading longevity physician in the world, Dr. Klatz, and he said, "Look, you manage to live for another thirty or forty years, and there is some great possibility that we will stop, even reverse the aging process. That's how close we're getting."
 
 [02:31:21] Unknown Speaker 2:  
 Mm-hmm.

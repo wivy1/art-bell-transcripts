@@ -1247,7 +1247,7 @@ You know, kind of odd in a way for an Oriental woman to be that strong, that pol
 That she's a New Yorker.
 
 [01:37:57] Art Bell:  
-Socially, well, still, I know, but there's roots.
+So she kind of—well, still, I know, but there's roots.
 
 [01:38:00] Eric Burdon:  
 Yeah.
