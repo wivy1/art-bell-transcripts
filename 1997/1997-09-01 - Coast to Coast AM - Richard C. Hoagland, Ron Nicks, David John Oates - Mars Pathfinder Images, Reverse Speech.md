@@ -2177,8 +2177,8 @@ So they come out to a press conference and they announce that it is the most biz
 [03:04:07] Art Bell:  
 All right, hold it right there, Richard. Hold it. We'll be right back. This is Coast to Coast AM.
 
-[03:04:53] Ross Mitchell:  
-That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+[03:04:45] Ross Mitchell (recording):  
+Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [03:05:10] Art Bell:  
 Well, once again, yes, I am here. Good morning, everybody. It is great to be here. Ron Nicks and Richard C. Hoagland are my guests, and they will be back in a moment, and we'll have it explained to us what is so special about quartz. I always thought quartz in rock was a fairly common occurrence. So we'll see what we can find out about that in a moment as they come back. Hearing this country reminds me to remind you tomorrow night at the beginning of program hour one, Merle Haggard. That's tomorrow night five. Now back to Ron Nicks and Richard C. Hoagland, gentlemen. Quartz doesn't surprise me. What is unusual about quartz? I thought that was a very common element in rocks.
