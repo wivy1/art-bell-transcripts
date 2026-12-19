@@ -646,7 +646,7 @@ Yes, I am aware of it, and I got to make the point that when the pilot was heard
 All right, all right. To the phones and east of the Rockies, you're on the air with Art Bell and Martin Caidin.
 
 [01:08:16] Caller 1:  
-Art.
+Hello, Art.
 
 [01:08:17] Art Bell:  
 Hello.

@@ -1703,7 +1703,7 @@ First of all, I think we should do a reverse speech on JC.
 Either that
 
 [02:46:31] Caller 17:  
-Or have Monty guest.
+Or have him on as a guest.
 
 [02:46:33] Art Bell:  
 Well, I did that once, and we've got an hour of tape on JC, and I've had so many requests that maybe I'll send it off to David.

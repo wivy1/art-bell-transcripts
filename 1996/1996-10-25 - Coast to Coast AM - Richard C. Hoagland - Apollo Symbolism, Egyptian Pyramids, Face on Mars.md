@@ -692,7 +692,7 @@ And in fact, since we now know from our own research and investigation that trac
 You are in effect tonight, it seems to me, beginning to agree with Graham Hancock.
 
 [00:47:50] Richard C. Hoagland:  
-Well, I didn't say I didn't agree with Graham. Well, any, no, I have disagreed not with his conclusion, but with what he was doing prior to reaching that conclusion, and our our main disagreement was, you know, until we had this new set of of data, this new evidence, I would have desired to have been there, you know,
+Well, I didn't say I didn't agree with Graham. Well, any, no, I have disagreed not with his conclusion, but with what he was doing prior to reaching that conclusion, and our our main disagreement was, you know, until we had this new set of of data, this new evidence, I would have desired to have been there, you know, to be able to do it.
 
 [00:48:11] Art Bell:  
 Under any circumstance. In other words, even if it was going to be some great fake,

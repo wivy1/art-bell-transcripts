@@ -1094,7 +1094,7 @@ So he stayed away, and this was interesting with the Inanna legend, also the myt
 All right. So you went to this circle that had been prepared, and what happened?
 
 [01:21:11] Robert Cougar:  
-Well, like I say, about seven o'clock in the morning, from I remember is when I came to, and when I came out, it was I looked around through the trees and could see, to my perception, there were the forces of nature behind the trees. I was beginning to see, and over coming over that was what I could feel was like a battle between good and evil, and somehow evil was allowed the reins for that day to come to me, and when that occurred, I saw an abyss, or went into an abyss which was completely dark.
+Well, like I say, about seven o'clock in the morning, from what I can remember, is when I came to, and when I came out, it was I looked around through the trees and could see, to my perception, there were the forces of nature behind the trees. I was beginning to see, and over coming over that was what I could feel was like a battle between good and evil, and somehow evil was allowed the reins for that day to come to me, and when that occurred, I saw an abyss, or went into an abyss which was completely dark.
 
 [01:22:04] Art Bell:  
 So you found yourself in a completely dark place.

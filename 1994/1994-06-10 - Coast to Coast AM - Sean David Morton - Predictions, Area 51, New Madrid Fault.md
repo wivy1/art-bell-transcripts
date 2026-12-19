@@ -251,7 +251,7 @@ Have you seen anything like that at the base up there?
 No, I've just seen the. All we've seen is the discs or the brilliant balls of light. I do have a piece of videotape that was taken from on top of the Tropicana Hotel in April of 1991 of a number of brilliant triangles that that may be what you're what you're describing. But there was a whole. It looked like a squadron of about of them doing maneuvers over downtown Las Vegas.
 
 [00:23:26] Art Bell:  
-Fifty one, or is that segment of your life over?
+Are you still coming over to Area 51, or is that segment of your life over?
 
 [00:23:28] Sean David Morton:  
 Well, it's not that it's over. There's just not. I mean, I'll explain to you what I think is going on there, and I'll just let you know some of the stuff that I'm that I'm working on that I just think is interesting. I it is my belief that a number of the that most of the saucer technology and a lot of the really weird stuff has been actually moved out of fifty one and was moved out probably around the beginning of this year.

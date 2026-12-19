@@ -516,7 +516,7 @@ Now, as for whether the the stuff has been moved, sure, you can move it. You can
 All right. For the less adventurous, I doubt I'd hike up for a couple of. There is the Black Mailbox, and where is that? And on what road? And if people wanted to find it, go to infamous Black Mailbox. You might tell him about that.
 
 [00:48:49] Glenn Campbell:  
-Well, this is yeah. I call the sacred site a religious site. There is a a mailbox, a rancher's mailbox, on this lonely Highway 375. Where because this is the only landmark in a very long stretch of empty highway, this is where the UFO believers gather to look for UFOs. I personally try to stay away from that because it's become such a social a social center, and I believe that the government is that all wise would not put on a display for people who just happen to show up. But this is the place where the true believers go and to look for UFOs. And as I say, when they're looking for, they see them, because there's a lot of light in the sky that could be ambiguous.
+Well, this is yeah. I call the sacred site a religious site. There is a a mailbox, a rancher's mailbox, on this lonely Highway 375. Where because this is the only landmark in a very long stretch of empty highway, this is where the UFO believers gather to look for UFOs. I personally try to stay away from that because it's become such a social a social center, and I believe that the government, if it is at all wise, would not put on a display for people who just happen to show up. But this is the place where the true believers go and to look for UFOs. And as I say, when they're looking for, they see them, because there's a lot of light in the sky that could be ambiguous.
 
 [00:49:36] Art Bell:  
 When is a good time to go? I'm sure you get that question all the time.
@@ -1119,7 +1119,7 @@ Okay. Well, the the earthquake did occur.
 Yeah, I'm sure it did.
 
 [01:21:52] Art Bell:  
-You can check check USGS figures, and you'll hear about it. So it is. Any any question from my guests?
+You can check check USGS figures, and you'll hear about it. So it is. Any any question for my guests?
 
 [01:22:01] Glenn Campbell:  
 Shoot, anything you want.

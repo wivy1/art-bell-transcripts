@@ -3519,7 +3519,13 @@ And also, we talked about the Racing Federation there, in all three of those ven
 Then we will be watching for you. And it has been a pleasure having you on the program.
 
 [02:49:14] Ron Fink:  
-I'm very happy to be here. A lot of fun. We definitely should talk again.
+I'm very happy to be here.
+
+[02:49:16] Art Bell:  
+A lot of fun.
+
+[02:49:16] Ron Fink:  
+We definitely should talk again.
 
 [02:49:18] Art Bell:  
 All right. Well, we shall. Good night, Ron.

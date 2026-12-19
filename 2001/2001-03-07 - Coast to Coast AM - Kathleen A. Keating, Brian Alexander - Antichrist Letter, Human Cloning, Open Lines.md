@@ -1238,7 +1238,7 @@ Well, I would consider it a possible nightmare. I would not necessarily consider
 We might have time for one more wildcard line. You're on the air with Brian Alexander. Hi, first-time callers, area code 775-727-1222. Merle, hold on. I'm going to have to take that out. We don't use all of your name.
 
 [01:21:56] Caller 14 (Merle):  
-I will.
+Oh, well, I'll use it.
 
 [01:21:56] Art Bell:  
 Just your first name, Merle. Where are you, by the way?

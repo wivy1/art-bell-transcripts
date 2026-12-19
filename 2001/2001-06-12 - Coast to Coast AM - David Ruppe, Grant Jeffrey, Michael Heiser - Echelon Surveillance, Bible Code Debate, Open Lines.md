@@ -449,10 +449,16 @@ Only a dummy like that would say no, right? Everybody wants to feel younger. Wha
 Good evening. Good evening, Art.
 
 [01:05:46] Art Bell:  
-Okay, I thought that we'd start out with Grant, and I don't know why I think this, except that I don't know a lot about either one of your professional endeavors, gentlemen. I don't know a lot about the Bible Code, and so Grant, it made sense to me that we would start with you, if that's all right. Certainly. Can you tell us, Grant? Give us Bible Code 101. What is the Bible Code? Okay.
+Okay, I thought that we'd start out with Grant, and I don't know why I think this, except that I don't know a lot about either one of your professional endeavors, gentlemen. I don't know a lot about the Bible Code, and so Grant, it made sense to me that we would start with you, if that's all right.
+
+[01:06:03] Grant Jeffrey:  
+Certainly.
+
+[01:06:05] Art Bell:  
+Can you tell us, Grant? Give us Bible Code 101. What is the Bible Code?
 
 [01:06:12] Grant Jeffrey:  
-First of all, the Bible Code is something that I heard about ten years ago in Israel during the trip that some Israeli mathematicians at Hebrew University were analyzing the Hebrew text of the Old Testament, and they had discovered a fascinating phenomena of equidistant letter sequence where they would find particular meaningful, in their mind, Hebrew words spelled out by skipping, let's say, every twenty-five letters, every fifty letters, maybe every seven letters,
+Okay. First of all, the Bible Code is something that I heard about ten years ago in Israel during the trip that some Israeli mathematicians at Hebrew University were analyzing the Hebrew text of the Old Testament, and they had discovered a fascinating phenomena of equidistant letter sequence where they would find particular meaningful, in their mind, Hebrew words spelled out by skipping, let's say, every twenty-five letters, every fifty letters, maybe every seven letters,
 
 [01:06:44] Art Bell:  
 Right?

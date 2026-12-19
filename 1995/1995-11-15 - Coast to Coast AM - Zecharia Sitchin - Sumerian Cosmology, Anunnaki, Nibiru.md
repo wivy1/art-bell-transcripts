@@ -5,7 +5,10 @@
 **Topics:** Sumerian Cosmology, Anunnaki, Nibiru  
 
 [00:00:00] Art Bell:  
-I'm Art Bell, and coming up in a moment, Zecharia Sitchin. He only has a limited time with us, and so we're going to try and cover as much as we can as quickly as we can. All right, no delay. Now to New York, and here he is, Zecharia Sitchin. He should need no introduction. Those of you who have for years read this genre of material should know him. The 12th Planet, Stairway to Heaven, Genesis Revisited, The Lost Realms, When Time Began, The Earth Chronicles, Genesis Revisited, just unfolding now.
+I'm Art Bell, and coming up in a moment, Zecharia Sitchin. He only has a limited time with us, and so we're going to try and cover as much as we can as quickly as we can.
+
+[00:00:20] Art Bell:  
+All right, no delay. Now to New York, and here he is, Zecharia Sitchin. He should need no introduction. Those of you who have for years read this genre of material should know him. The 12th Planet, Stairway to Heaven, Genesis Revisited, The Lost Realms, When Time Began, The Earth Chronicles, Genesis Revisited, just unfolding now.
 
 Not a rehash of current events, but a factual account of divine encounters. That's what this book is going to be about. Moving also into all kinds of metaphysical areas, even touching on the current rage of angels. And here he is from New York, Zecharia Sitchin. Welcome to the program.
 

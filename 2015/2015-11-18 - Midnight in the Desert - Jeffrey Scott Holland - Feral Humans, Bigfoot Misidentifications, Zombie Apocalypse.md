@@ -20,7 +20,10 @@ And then I've got one other. This is from Elizabeth. Art, I live in Texas, and t
 All right, coming up in a moment is Jeffrey Hind. He's an author, photographer, originally from the wilderness of Kentucky, currently living in Florida. Interesting. His lifelong interest in cryptids and paranormal culminated in his popular book Weird Kentucky, and its fictional accompaniment, The Devil and Daniel Boone. He co-starred in Something Wicked on the Biography Channel, and an independent film based on his novel, The Bartender, is scheduled for 2017. Be released in 2017. Holland's recurring fascination with feral humans, partially inspired by his rural upbringing, has become something of a cult legend since his original appearance on my show. Everybody reminds me in 1997. His upcoming nonfiction paranormal book, Invisible Topography, postulates the possibility of communicating with ghosts via microscope and Undomesticated, a novel which will explore the feral human and werewolf phenomena, which are currently in the works. Really, werewolves. I wonder if we're going to be allowed to ask him about that. Werewolves.
 
 [00:09:40] Art Bell:  
-Nothing at all gentle about the nights around here. Believe me, Jeffrey Scott Holland is my guest, and he's going to talk to us about feral humans. Jeffrey, welcome to Midnight in the Desert.
+Nothing at all gentle about the nights around here. Believe me, Jeffrey Scott Holland is my guest, and he's going to talk to us about feral humans.
+
+[00:09:48] Art Bell:  
+Jeffrey, welcome to Midnight in the Desert.
 
 [00:09:52] Jeffrey Scott Holland:  
 Salutations, Art. It's good to speak to you again.
@@ -254,7 +257,7 @@ We're going to finish this up. We've got a break coming up that I have to do. So
 Dark Matter Network News. This is Amy Martin. French officials are still working to identify two people killed and eight arrested after a standoff Wednesday morning in which heavy gunfire was exchanged and over 5,000 rounds were shot from French police. Among the dead included a woman who is believed to have blown herself up with a suicide belt. Though officials cite that this point needs to be verified by an analysis of the body and human remains. Police launched the operation after receiving information from tapped phone calls, surveillance, and other tip-offs suggesting that the 27-year-old suspect was holed up in an apartment. Authorities say that the suspected ringleader of the Paris attack and a fugitive wanted over the deadly rampage were not arrested in a massive police raid just north of the capital, but could have been among those killed. The site of Wednesday's raid is not far from the stadium where three suicide bombers blew themselves up during an international soccer game as part of the attacks last Friday that left 129 people dead and hundreds still wounded. French police have banned public demonstrations until November 22nd in Paris and surrounding towns, and the latest utilization of expanded security measures, which were permitted under the state of emergency installed following last Friday's attacks. The ban on marches and other demonstrations enters into effect midnight Wednesday. The head of Sweden's intelligence service, SAPO, says police are searching for a man who is wanted in connection with terror probes. Anders Thornberg said Wednesday that police have launched a preliminary investigation regarding preparation for a terrorist offense. He said that this case was not linked to the Paris attacks. He also said that the suspect had entered Sweden this week, but declined to give any further details about the person. The agency had said earlier Wednesday that it has raised the Scandinavian country's terror alert to the second highest level after it received concrete information. At least 34 people have been killed, with another 80 wounded in Nigeria following attacks from a Boko Haram suicide bomber in a Yola market. These blasts were the latest by Boko Haram, Nigeria's homegrown extremist, whose six-year insurgency has killed 20,000 and forced 2.3 million to flee their homes. Boko Haram was named Wednesday as the world's most deadly extremist group in the Global Terrorism Index. Deaths attributed to the group have increased by 317% in 2014 to 6,644, compared to just over 6,000 blamed on the Islamic State group. Boko Haram pledged allegiance to IS in March and calls itself the group's West Africa province. This has been Amy Martin with Dark Matter Network News.
 
 [00:27:41] Art Bell:  
-All right, once again, Jeffrey Scott Holland is here and we are discussing feral humans. What he calls feral humans, not Nell, not the movie. If any of you saw that, but he has changed his position actually from 1997 till now, and now he believes that feral humans are, well, people who have in some ways snapped. Fair, Jeffrey?
+All right, once again, Jeffrey Scott Holland is here and we are discussing feral humans. What he calls feral humans, not Nell, not the movie. If any of you saw that, but he has changed his position actually from 1997 till now, and now he believes that feral humans are, well, people who have in some way snapped. Fair, Jeffrey?
 
 [00:28:12] Jeffrey Scott Holland:  
 Fair enough.
@@ -296,7 +299,7 @@ I wonder how something or somebody like that survives very long, or maybe they d
 Well, when I talked about this to other locals, I heard a lot of similar stories in subsequent years from people who talked about old mountain men who have lost their minds, living deep in the mountains and revert to an animal like state. And so I began to think, okay, I'm onto something here. What if they really are like feral humans living in these deep remaining pockets of wilderness still in America?
 
 [00:30:47] Art Bell:  
-Oh, yeah! I sure would like to interview somebody like that, or in some way, I'd love it. I mean, what happened to them, and what happens to them? A psychiatrist, you know, you'd want somebody like that sit down and be analyzed. And I do understand that it can happen because God knows people are snapping in a million different ways, and there is a lot more dementia out there. We're in a period where one in fifty some odd male children are not well. I guess you've heard about that, right?
+Boy, I sure would like to interview somebody like that, or in some way, I'd love it. I mean, what happened to them, and what happens to them? A psychiatrist, you know, you'd want somebody like that sit down and be analyzed. And I do understand that it can happen because God knows people are snapping in a million different ways, and there is a lot more dementia out there. We're in a period where one in fifty some odd male children are not well. I guess you've heard about that, right?
 
 [00:31:24] Jeffrey Scott Holland:  
 What's that?
@@ -1099,10 +1102,10 @@ Oh, I love that show! Isn't that tremendous? But
 Yes,
 
 [01:26:14] Caller 7 (David):  
-As they go in through the 21st day to the 19th day, you notice how they're just like Jeffrey saying they have less language skill.
+As they go in through the 21st day to the 19th day, you notice how they're just like Jeffrey saying they have less language skills.
 
 [01:26:23] Art Bell:  
-I see.
+Oh, I see.
 
 [01:26:24] Caller 7 (David):  
 They're much more animalistic. They're
