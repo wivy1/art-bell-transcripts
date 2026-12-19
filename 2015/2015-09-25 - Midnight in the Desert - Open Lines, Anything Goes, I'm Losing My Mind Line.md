@@ -1438,7 +1438,7 @@ Well, if they're trying to hide, they turn off the lights.
 Exactly. Well, yeah. Okay, good. And
 
 [01:18:33] Art Bell:  
-That's I could do there.
+That's what I could do there.
 
 [01:18:34] Caller 17 (Steve):  
 I called in a few weeks ago, and you promised Steven Greer on this show pretty soon. Is it going to happen this year?
@@ -2570,10 +2570,10 @@ And I was following along, and then the conversation. You started talking about 
 Really?
 
 [02:08:54] Caller 32 (Michael):  
-I was trying to follow your conversation, and pretty soon I was like, "I'm losing my mind trying to follow what you said." That what we talk about the virgins
+I was trying to follow your conversation, and pretty soon I was like, "I'm losing my mind trying to follow what you said." What were you talking about the virgins?
 
 [02:09:01] Art Bell:  
-Are the vestal virgins, yes.
+The Vestal Virgins, yes.
 
 [02:09:05] Caller 32 (Michael):  
 What was that about?
