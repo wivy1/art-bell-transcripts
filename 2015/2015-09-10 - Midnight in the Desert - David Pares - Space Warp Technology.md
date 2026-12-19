@@ -240,7 +240,7 @@ And the Bruce Gernon story from nineteen seventy, December fourth, nineteen seve
 What happened exactly. What happened to him?
 
 [00:26:13] David Pares:  
-He was on a business trip with his father and another business associate down to Andros Island, and the setup the story you got to understand is that there's no refueling. There's a grass runway down there at that time.
+He was on a business trip with his father and another business associate down to Andros Island, and to set up the story, you got to understand is that there's no refueling. There's a grass runway down there at that time.
 
 [00:26:27] Art Bell:  
 Where is Andros Island, Caribbean?
@@ -882,7 +882,7 @@ You're stepping on airline toes. I mean, for example.
 Well, they would be the biggest benefactors of something like this. I mean, a 747 uses like what, 600,000 pounds of fuel.
 
 [01:31:23] Art Bell:  
-Oh, oh, no argument for me. I'm just talking about the toes.
+Oh, oh, no argument from me. I'm just talking about the toes.
 
 [01:31:26] David Pares:  
 But I mean, well, it's a paradigm shift. When are we going to accept something of a new paradigm shift? Are we that afraid? You know, the civilization, if they want to play with this stuff, is going to have to wake up and and think differently.
