@@ -2017,7 +2017,7 @@ Well, I'm again I'm not turning my nose up at it. We when I decided when we were
 Moving. Wait a minute, hold it. You're moving off the project.
 
 [02:41:37] Lloyd Pye:  
-I'm moving off the project as caretaker. Yes, Doctor Ted Robinson, who you talked to, and a fellow named Chad Deepkin, who's a friend of ours in Vancouver, are going to be taking over my role as as the caretaker and as the individual in charge.
+I'm moving off the project as caretaker. Yes, Doctor Ted Robinson, who you talked to, and a fellow named Chad Deetken, who's a friend of ours in Vancouver, are going to be taking over my role as as the caretaker and as the individual in charge.
 
 [02:41:53] Art Bell:  
 That's big news. Why are you doing that?
