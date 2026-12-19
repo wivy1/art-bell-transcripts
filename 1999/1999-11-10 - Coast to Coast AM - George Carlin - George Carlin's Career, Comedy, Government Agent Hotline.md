@@ -3129,6 +3129,10 @@ All right. Well, then say good night, everybody.
 Good night, the world.
 
 [03:32:43] Art Bell:  
-Good night to the world. Yes. Well done. Thank you. See you later. Bye.
+Good night to the world. Yes. Well done. Thank you. See you later.
 
+[03:32:47] Caller 18:  
+Bye.
+
+[03:32:48] Art Bell:  
 All right. Now Peter Davenport in the first hour tomorrow night, with a couple of major heavy pilots, pilots of heavies, I guess I ought to say, and an air traffic controller. It's going to be quite a night. And then of course, it's Ed Dames from the High Desert. Night all.

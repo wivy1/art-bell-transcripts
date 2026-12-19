@@ -491,7 +491,13 @@ You're welcome.
 Right.
 
 [00:36:27] Art Bell:  
-All right. Well, goodbye. And I can see now why you're not praying and why you go to the third secret. So we'll have to get some more opinion. I thought it was pretty good. Came from a 16 year old boy in Las Vegas, Las Vegan. I don't know how he got his hands on it. Maybe something. Maybe nothing. Atheists. Really interesting. Here lies so and so, all dressed up and nowhere to go, an atheist, tombstone. First time caller line, you're on the air. Hi. Hello. Yes, hello.
+All right. Well, goodbye. And I can see now why you're not praying and why you go to the third secret. So we'll have to get some more opinion. I thought it was pretty good. Came from a 16 year old boy in Las Vegas, Las Vegan. I don't know how he got his hands on it. Maybe something. Maybe nothing. Atheists. Really interesting. Here lies so and so, all dressed up and nowhere to go, an atheist, tombstone. First time caller line, you're on the air. Hi.
+
+[00:37:00] Caller 7:  
+Hello.
+
+[00:37:00] Art Bell:  
+Yes, hello.
 
 [00:37:01] Caller 7:  
 Yes.

@@ -1125,7 +1125,13 @@ You're the chairman of Tri-State Militias. All right, and
 Absolutely the largest networking group in America.
 
 [01:42:14] Art Bell:  
-And where are you located? I'm in New Mexico. In New Mexico, and chairman of Tri-State Militias. All right.
+And where are you located?
+
+[01:42:15] Caller 11:  
+I'm in New Mexico.
+
+[01:42:18] Art Bell:  
+In New Mexico, and chairman of Tri-State Militias. All right.
 
 [01:42:21] Caller 11:  
 Yeah, you had John Parsons, the head of my CIC, on during the big flare-up over the idiots going to the border to defend it.

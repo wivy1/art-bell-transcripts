@@ -1045,7 +1045,7 @@ Yeah.
 But the I thought that the close-up of the the upper torso where they're cutting into the neck and upper chest cavity was very good. And I was wondering if you're going to include those in your newsletter as well.
 
 [01:45:40] Art Bell:  
-No, I don't think so. We're going to include the original five, and if you listen to the interview with Ray Santini, excuse me, Santilli, we have permission only to publish the five, and so that's exactly what we're going to do. Wildcard line, you're on the air. What is your first name?
+No, I don't think so. We're going to include the original five, and if you listen to the interview with Ray Santini, excuse me, Santilli, we have permission only to publish the five, and so that's exactly what we're going to do.
 
 [01:51:21] Art Bell:  
 Do you remember Gordon-Michael Scallion's prediction about UFOs, about the world having proof in late '95? I don't remember the exact quote, but that was the gist of it. You want to hear strange weather? I'll tell you. Here in Houston, the weather has been relatively nice. Now you know the world is getting bizarre. Chris in Houston.
@@ -2007,7 +2007,10 @@ I do, and that's all you can do. In all probability, you can take some global or
 And that's where it starts.
 
 [02:30:25] Art Bell:  
-You got it. Thanks for the call. That caller is exactly right. Exactly right. Wildcard line, you're on the air.
+You got it. Thanks for the call. That caller is exactly right. Exactly right.
+
+[02:30:29] Art Bell:  
+East of the Rockies, you're on the air. Good morning.
 
 [02:30:33] Caller 29:  
 Hi, KSOO, Sioux Falls.
@@ -2091,7 +2094,10 @@ Jail time. Jail time is what he'd get. All right. Thank you very much for the ca
 
 But I think we can all see through it, can't we, guys? The the two women at a time thing is what busted you. See, everything else might be explained. Yeah, sure. A little extra time because you got to fool the dispenser. I'll give you that. But given that, there is still a gigantic disparity to the degree that women are breaking into men's rooms now. And and I say that is caused primarily by two women going at a time. Now, if women would stop that practice, I'll bet you the time in the bathrooms would be cut by-I'm, I'm going to say by half. And how much would that alleviate the problem? Probably totally. Wouldn't even be an issue.
 
-So, we're going to do a little truth this morning about this wild card line. You're on the air. Hi.
+So, we're going to do a little truth this morning about this.
+
+[02:33:26] Art Bell:  
+Wildcard line, you're on the air.
 
 [02:33:29] Caller 30:  
 Is it Al?
@@ -2290,7 +2296,8 @@ Comment for Doc Democrat. Yes, I thought it was very clever of the BATF to save 
 
 Well, I'll tell you, you've got to pre-read these. I bring them in, I bring these in, and read them as I read them. And fortunately, early on in my life, I learned to scan a sentence ahead because a lot of these faxes are simply not airable.
 
-East of the Rockies, you're on the air. Good morning.
+[02:41:08] Art Bell:  
+Wildcard line, you're on the air. What is your first name?
 
 [02:41:12] Caller 33 (Corey):  
 Corey.
