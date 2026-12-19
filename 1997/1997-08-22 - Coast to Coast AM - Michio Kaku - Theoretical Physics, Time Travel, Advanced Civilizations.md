@@ -140,7 +140,7 @@ Yes, dead plants, oil, right? What probability do you assign to the possibility 
 Well, every physicist I've talked to, okay, and you know I'm very well established within the physics community, right? Everyone believes that there is intelligent life in outer space. It would be arrogant of us to think that we're the only ones. Okay, there's so many stars in the galaxy, so many galaxies that we can photograph. I saw one photograph with a billion galaxies in it. It's just mind-blowing how many galaxies are out there. And each galaxy, in turn, contains a hundred billion stars. Now, where we differ among physicists is whether or not they've actually visited us. Okay. Now, when a Type II or a Type III civilization would visit us, it's not going to be Captain Kirk coming out of his Enterprise because that's the most inefficient way, as I point out in my book Hyperspace, to colonize the galaxy. What you would do is you would send probes out that are self-replicating. They would land on a moon which has very little gravity. They would then mine the moon and make copies of themselves, millions of copies of themselves, and these would then rocket off into new star systems, and then they would land on a moon, and it would start all over again. So, starting from one probe, you could get trillions of probes and explore the galaxy at the speed of light.
 
 [00:26:28] Art Bell:  
-Nanotechnological.
+Nanotechnological world.
 
 [00:26:30] Michio Kaku:  
 That's right. This is using nanotechnology. That's the movie 2001. Everyone asked, "What the hell was that? Was that monolith in 2001?" That was called the von Neumann probe. Of course, Kubrick never mentioned that, but we physicists are the ones who invented it. A von Neumann probe is a self-replicating robot using nanotechnology. Lands on the moon, makes copies of itself, and is basically an alarm clock. So, whenever you reach the moon, okay, you set off the alarm clock, which then tells the mother civilization that, oh, gee, the apes have finally reached the moon and have space travel, and that was the instant in the movie 2001. Remember when the astronaut touched the monolith and there was this ringing sound, and everyone had to hold their ears. That was the alarm clock that went off, saying that humans have come of age. Okay.
@@ -649,7 +649,7 @@ Okay, a Type Zero civilization is one like ours that uses dead plants or oil for
 Perhaps. Here's a fact, Doctor. When I was a kid, I had an ant farm. I watched those little critters for a while, and then let them go. Was more interested in playing Doctor with a little blonde girl down the street than mating with an ant. However, this does not obviate the possibility that one of my fellow man, for reasons of his own, may be intensely involved in the study of those tiny creatures for a range of reasons, including biological, genetic, interactive, etc. We should not get into the trap of applying our own reasoning and motivations to others, no matter what class civilization they, in quotes, represent.
 
 [01:25:03] Michio Kaku:  
-Right. But as a physicist, I also realize that if a Type II civilization were to probe nearby star systems, there's so many potential ant colonies, right?
+Mm-hmm, right. But as a physicist, I also realize that if a Type II civilization were to probe nearby star systems, there's so many potential ant colonies, right?
 
 [01:25:14] Art Bell:  
 Yes.
@@ -1419,7 +1419,13 @@ How's that?
 Of course, light cannot make that trip, but in principle, in principle, if you had a super duper telescope, you would see that somebody's back of the head is facing you that didn't comb his hair that day, and then you remember that you didn't comb your hair that day either.
 
 [02:44:09] Art Bell:  
-All right, caller. All right, sounds good. Right. Take care. That'll keep him busy for a while. Wildcard line, you're on the air with Dr. Kaku. Hello.
+All right, caller?
+
+[02:44:10] Caller 6:  
+All right, sounds good.
+
+[02:44:11] Art Bell:  
+All right. Take care. That'll keep him busy for a while. Wildcard line, you're on the air with Dr. Kaku. Hello.
 
 [02:44:18] Caller 7 (Doran):  
 Hi, this is Doran from Hyattsville, Maryland.
@@ -1593,10 +1599,16 @@ No, go ahead. Go ahead.
 Is `mkaku@aol.com`, and I'll then relay your email address to the relevant group.
 
 [02:53:28] Art Bell:  
-All right, that's `mkaku@aol.com`, right? Right. All right, hang tight, doctor. We are once again at the bottom of the hour with a thirty minute span of time to go, and we'll come back and do that in just a moment. That's going to be a week done for me, and then a day next week with the climatologist, and it's off to Alaska. This is Coast to Coast. My guest is Dr. Michio Kaku, and he not only has a great mind but a strong constitution to be able to hang out here for five hours. Congratulations, doctor. That's quite a siege.
+All right, that's `mkaku@aol.com`, right?
+
+[02:53:33] Michio Kaku:  
+Right.
+
+[02:53:33] Art Bell:  
+All right, hang tight, doctor. We are once again at the bottom of the hour with a thirty minute span of time to go, and we'll come back and do that in just a moment. That's going to be a week done for me, and then a day next week with the climatologist, and it's off to Alaska. This is Coast to Coast. My guest is Dr. Michio Kaku, and he not only has a great mind but a strong constitution to be able to hang out here for five hours. Congratulations, doctor. That's quite a siege.
 
 [02:54:42] Michio Kaku:  
-Well, no problems. A lot of fun, in fact.
+Oh, well, no problem. It's a lot of fun, in fact.
 
 [02:54:44] Art Bell:  
 It is fun. Radio is actually a blast. Here we go again. First time caller line. You're on the air with Professor Kaku. Hi.

@@ -1124,10 +1124,10 @@ Yes, I have.
 Okay, and I wrote a book called "Living in an Indigo House," and one of my websites is to support first wave indigos, and these kids are extremely psychic. I call them real live X-Men.
 
 [01:41:46] Art Bell:  
-Well, for the sake of the audience, define. Okay, an indigo.
+Well, for the sake of the audience, define the indigo children.
 
-[01:41:50] Laura Lee Mistycah:  
-Okay.
+[01:41:49] Laura Lee Mistycah:  
+Okay, an indigo? Okay.
 
 [01:41:51] Art Bell:  
 Yes.
@@ -1145,10 +1145,10 @@ And you can see them all over the place, and they're not afraid, and you can't i
 Well, I would say they were well intentions, well intentioned, but not particularly well organized.
 
 [01:43:15] Laura Lee Mistycah:  
-The indigos are
+The indigos, or—
 
 [01:43:16] Art Bell:  
-No the occupiers who were indigos.
+No, the occupiers who were indigos.
 
 [01:43:19] Laura Lee Mistycah:  
 Well, actually, they are and were very well. They act like they're not, but there was a huge a lot of the things that they did were never covered by the mainstream media, so you didn't.

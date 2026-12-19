@@ -844,10 +844,10 @@ Right.
 And when you lay down, then just do a whatever. There's a numerous visual relaxation techniques you can do. I list several in my book, but basically, what you want to do is just try to relax every muscle in your body. You start one at a time from the top of your head and just move down your body all the way to your feet until you've relaxed.
 
 [01:17:26] Art Bell:  
-Oh, I know about that. I've had a lot of sleep troubles, Albert. And one way to get to sleep, I found, is to close your eyes. No matter if nothing else works, think of your finger, relax your finger, then relax the rest of your fingers one at a time. Then relax your arm and consciously work. I've done that to get to get to
+Oh, I know about that. I've had a lot of sleep troubles, Albert. And one way to get to sleep, I found, is to close your eyes. No matter if nothing else works, think of your finger, relax your finger, then relax the rest of your fingers one at a time. Then relax your arm and consciously work. I've done that to get to sleep.
 
 [01:17:47] Albert Taylor:  
-Sleep. Exactly that works. And what happens is, is while you're going through this process and you're just laying there, don't move under any circumstances. Try not to move. What what will happen is, and this is really phenomenal, your body will fall asleep, but your consciousness will stay wide awake. And suddenly, you'll find yourself in that paralysis state. Now, you may even hear your body snoring, and that's when you really become aware that you're something a little different than the than the body.
+Exactly. That works. And what happens is, is while you're going through this process and you're just laying there, don't move under any circumstances. Try not to move. What what will happen is, and this is really phenomenal, your body will fall asleep, but your consciousness will stay wide awake. And suddenly, you'll find yourself in that paralysis state. Now, you may even hear your body snoring, and that's when you really become aware that you're something a little different than the than the body.
 
 [01:18:14] Art Bell:  
 Oh, that's weird. You may hear yourself snoring.
@@ -868,10 +868,10 @@ But you're still not really at that point out of your body. No. You're just sort
 Correct, correct. And you're occupying. You're still occupying the same space as your physical body. But now it's time. Once you disconnect from from the physical, then it's time to switch over your thinking and focus your thoughts on moving the astral form or the second body, as Robert Monroe will call it.
 
 [01:18:50] Art Bell:  
-I was lucky to have interviewed Robert before he died, and we had a long discussion about the different levels, dimensional or different levels of hierarchy. Do you do you agree with that aspect of his? One hundred
+I was lucky to have interviewed Robert before he died, and we had a long discussion about the different levels, dimensional or different levels of hierarchy. Do you agree with that aspect of his?
 
 [01:19:08] Albert Taylor:  
-Percent.
+One hundred percent.
 
 [01:19:09] Art Bell:  
 You do.

@@ -117,10 +117,10 @@ Hi, hi. This is Charlie from the Daytona Beach area.
 Hey, Charlie.
 
 [00:28:37] Caller 3 (Charlie):  
-I had really two issues. Just a brief thought on the gay marriage, and then I did have a UFO experience from about 150 feet away. The gay marriage, if you take religion out of it all, and that's apparently what everybody wants to do. I believe, first of all, the Creator created everyone with the idea we have a test here on the planet, and the test is is going to be strengths and weaknesses in all of us, and we all have to deal with them, and we have to deal with other people, and it's our test if we show people compassion, scorn, whatever it but I think the big hidden agenda, taking religion out of it all.
+I had really two issues. Just a brief thought on the gay marriage, and then I did have a UFO experience from about 150 feet away. The gay marriage, if you take religion out of it all, and that's apparently what everybody wants to do. I believe, first of all, the Creator created everyone with the idea we have a test here on the planet, and the test is going to be strengths and weaknesses in all of us, and we all have to deal with them, and we have to deal with other people, and it's our test if we show people compassion, scorn, whatever it but I think the big hidden agenda, taking religion out of it all.
 
 [00:29:18] Art Bell:  
-Well, no, you you can't. Now I just realized that the first two calls, you can't take religion out of this. That's what that's what's really behind it. I mean, listen to what those people said. I'm not going to argue with that. I mean, if it's their absolute belief that you know God would strike down the nation, strike down whatever.
+Well, no, you can't. Now I just realized that the first two calls, you can't take religion out of this. That's what that's what's really behind it. I mean, listen to what those people said. I'm not going to argue with that. I mean, if it's their absolute belief that you know God would strike down the nation, strike down whatever.
 
 [00:29:37] Caller 3 (Charlie):  
 True,
@@ -129,10 +129,10 @@ True,
 Honestly.
 
 [00:29:38] Caller 3 (Charlie):  
-Well, I just think the hidden agenda, the important issue in the secular world that we we have to face every day, is the fact it's the burden of the costs of the disease of AIDS. Okay, that's that's just my thought. I think it's a it's a wonderful way to get the bills paid. For no, I
+Well, I just think the hidden agenda, the important issue in the secular world that we have to face every day, is the fact it's the burden of the costs of the disease of AIDS. Okay, that's that's just my thought. I think it's a it's a wonderful way to get the bills paid. For no, I
 
 [00:29:56] Art Bell:  
-Don't. You know what? It was spread early on with homosexuals because of the nature of the sex act, but it's well entrenched in the heterosexual population as well now, and I don't I don't think you can co-associate the two particularly anymore. So again, I suppose that gay people have to be safe the way heterosexual people have to be, and I don't think that I believe in a God that would send somebody who is gay from birth to hell. I don't. I I just don't believe in that kind of a vengeful God. Well, there's only one God, Art. I know. I'll see the emails. It's one God, and it doesn't matter what you believe. I just don't think the God that I think of would do that. Boy, could I be wrong, huh? I'm big a lot of scores. West of the Rockies, you're on the air, huh?
+Don't. You know what? It was spread early on with homosexuals because of the nature of the sex act, but it's well entrenched in the heterosexual population as well now, and I don't I don't think you can co-associate the two particularly anymore. So again, I suppose that gay people have to be safe the way heterosexual people have to be, and I don't think that I believe in a God that would send somebody who is gay from birth to hell. I don't. I just don't believe in that kind of a vengeful God. Well, there's only one God, Art. I know. I'll see the emails. It's one God, and it doesn't matter what you believe. I just don't think the God that I think of would do that. Boy, could I be wrong, huh? I'm big a lot of scores. West of the Rockies, you're on the air, huh?
 
 [00:30:57] Caller 4 (John):  
 Hello, Art.
@@ -159,7 +159,7 @@ Yeah, that's what the news
 Says. As as in missing Earth.
 
 [00:31:22] Caller 4 (John):  
-They don't know. I I vaguely not certain on it.
+They don't know. I vaguely not certain on it.
 
 [00:31:26] Art Bell:  
 Yes, I'm vaguely recalling a story about something that will way out there somewhere-it's not that far-come pretty close to Earth, and they won't be able to predict until it really gets close.
@@ -261,7 +261,7 @@ I'm on the air.
 You're darn right.
 
 [00:33:07] Caller 6 (Kathy):  
-Oh, okay. I'm Kathy. My topic is is Edgar Mitchell.
+Oh, okay. I'm Kathy. My topic is Edgar Mitchell.
 
 [00:33:12] Art Bell:  
 Oh yes.
@@ -291,16 +291,16 @@ Well, I'm calling because of his epiphany, his experience.
 Yes.
 
 [00:34:05] Caller 6 (Kathy):  
-And I think that there are people. I know that people doubt that that we even went to the moon. So by interviewing him and and having him explain that on the way his way back.
+And I think that there are people. I know that people doubt that that we even went to the moon. So by interviewing him and having him explain that on the way his way back.
 
 [00:34:16] Art Bell:  
 All right. Well, I yes that
 
 [00:34:19] Caller 6 (Kathy):  
-He had this experience. That's proving also that he was in such a state that he went into a cosmic consciousness experience. So that it's not only proving that we did go to the moon, but also that there is such an experience as an epiphany. And I was upset one time when someone called in and talked about his experience, and you cut him off. And this is a very-it can be a spiritual emergency, which is is what people go through, and often they never have a chance to tell anyone about it, and they don't realize that there are other people who have these types of experiences. And when you interviewed Betty, Betty Eadie, she talked about these experiences, and hers was a near-death experience, but it's the same. It can be the same type of of emergency that people go through, and they need help, and they need to know-not all of them, but some of them need to know that there are others who do have experiences like this, and they don't know.
+He had this experience. That's proving also that he was in such a state that he went into a cosmic consciousness experience. So that it's not only proving that we did go to the moon, but also that there is such an experience as an epiphany. And I was upset one time when someone called in and talked about his experience, and you cut him off. And this is a very-it can be a spiritual emergency, which is what people go through, and often they never have a chance to tell anyone about it, and they don't realize that there are other people who have these types of experiences. And when you interviewed Betty, Betty Eadie, she talked about these experiences, and hers was a near-death experience, but it's the same. It can be the same type of emergency that people go through, and they need help, and they need to know-not all of them, but some of them need to know that there are others who do have experiences like this, and they don't know.
 
 [00:35:19] Art Bell:  
-Well, all right, that's why Edgar Mitchell is there in the first place, and that's why he established the institute that he did for people who have had this. But but I I must tell you, I know there's a bunch of people. I'm not one of them who think we didn't go to the moon. Their case is to some degree bolstered by, in my opinion, by what Edgar said on the show once, and that was that he had few memories of the emotions and what he felt and what he thought about when he was on the moon. I mean that sounded strange to me. Now that may have been part of what happened to Edgar and what he went through in this epiphany that she was just talking about. It may all be part of it. I don't know, but it kind of bolstered the cases, the case that people make, saying we didn't go to the moon. He should be able to remember all the details. Maybe not. Wildcard line, you're on the air. Hi.
+Well, all right, that's why Edgar Mitchell is there in the first place, and that's why he established the institute that he did for people who have had this. But I must tell you, I know there's a bunch of people. I'm not one of them who think we didn't go to the moon. Their case is to some degree bolstered by, in my opinion, by what Edgar said on the show once, and that was that he had few memories of the emotions and what he felt and what he thought about when he was on the moon. I mean that sounded strange to me. Now that may have been part of what happened to Edgar and what he went through in this epiphany that she was just talking about. It may all be part of it. I don't know, but it kind of bolstered the cases, the case that people make, saying we didn't go to the moon. He should be able to remember all the details. Maybe not. Wildcard line, you're on the air. Hi.
 
 [00:36:15] Caller 7:  
 Oh my goodness, it's Art Bell. Yes. My husband was telling me about a show that you had years ago, where a gentleman was in a plane flying it. Oh yes. Area 51.
@@ -384,13 +384,13 @@ You mean you don't think there should be a constitutional amendment?
 That's correct. I think that should be reserved strictly for the protection of the people in this country.
 
 [00:38:06] Art Bell:  
-Well, all right then. Think about this. I mean, I understand why the president did it. In in a state, for example, like I think Massachusetts, or one of those, the high court of the state has looked at the constitution and said there appears to be nothing in here that forbids gay marriage, and so based on that, I mean that's all the constitution does is interpret the law, right? Based on the constitution, and so if you don't want to have gay marriage, then I guess you have to have a constitutional amendment, which I might add is kind of dangerous.
+Well, all right then. Think about this. I mean, I understand why the president did it. In a state, for example, like I think Massachusetts, or one of those, the high court of the state has looked at the constitution and said there appears to be nothing in here that forbids gay marriage, and so based on that, I mean that's all the constitution does is interpret the law, right? Based on the constitution, and so if you don't want to have gay marriage, then I guess you have to have a constitutional amendment, which I might add is kind of dangerous.
 
 [00:38:39] Caller 8:  
-I think so. I think it takes too much from the people. I, as a Christian, I believe I believe because I believe. I don't. I don't believe we we have the right to force that on to other people. I don't think it's going to do them any good.
+I think so. I think it takes too much from the people. I, as a Christian, I believe I believe because I believe. I don't. I don't believe we have the right to force that on to other people. I don't think it's going to do them any good.
 
 [00:38:54] Art Bell:  
-What you what you believe is very clear, sir. I and I have no argument with it. And you know what. I really believe it or not, didn't even think about that. I I thought I'm not sure the president brought God into it when he spoke, and so I I thought pretty much about you know a constitutional amendment, and I thought about the law, and I thought about myself, and whether it would harm me, and I thought about gee, would it harm the state or the federal government, and who would it harm? Well, I mean, obviously, taking the calls this evening, I have so far, you feel it would harm God. You know, it would be against God's will, and we would be no doubt struck down in some way. And there there is no argument for people's faith in what they believe. I was just thinking, on a very practical, from a very practical point of view, who would be harmed? So anyway, there you are. Wildcard line, you are on the air. Good morning. Hello.
+What you what you believe is very clear, sir. I and I have no argument with it. And you know what. I really believe it or not, didn't even think about that. I thought I'm not sure the president brought God into it when he spoke, and so I thought pretty much about you know a constitutional amendment, and I thought about the law, and I thought about myself, and whether it would harm me, and I thought about gee, would it harm the state or the federal government, and who would it harm? Well, I mean, obviously, taking the calls this evening, I have so far, you feel it would harm God. You know, it would be against God's will, and we would be no doubt struck down in some way. And there there is no argument for people's faith in what they believe. I was just thinking, on a very practical, from a very practical point of view, who would be harmed? So anyway, there you are. Wildcard line, you are on the air. Good morning. Hello.
 
 [00:39:53] Caller 9:  
 Good morning.
@@ -465,7 +465,7 @@ Well, there you are.
 I'm sorry.
 
 [00:41:01] Art Bell:  
-That's all right. Okay. Anyway, so you you how do you think of it? I mean, do you do you think of it as right or wrong? Is it wrong to you, morally, ethically, somehow?
+That's all right. Okay. Anyway, so you how do you think of it? I mean, do you do you think of it as right or wrong? Is it wrong to you, morally, ethically, somehow?
 
 [00:41:11] Caller 9:  
 Well, I feel that I feel society has a lot to do with with how things are going on nowadays. Gay being around. I mean, for example, in wildlife, you don't see two male birds wanting to get together. And you know,
@@ -510,7 +510,7 @@ Don't care.
 I see.
 
 [00:42:10] Caller 9:  
-You know. I mean. Well, I mean, I do care. I mean, you know, if it's a relationship, you know, if two people of the same sex wants to get together, hey, that's fine with me, and I'm sure it's fine with a bunch of other people. But I mean, marriage is, you know, this totally different. I mean, you you want to? I don't know. I suppose I pretty much had my point on that. I mean, I I can debate about a lot of things. Extraterrestrial life, all that other stuff.
+You know. I mean. Well, I mean, I do care. I mean, you know, if it's a relationship, you know, if two people of the same sex wants to get together, hey, that's fine with me, and I'm sure it's fine with a bunch of other people. But I mean, marriage is, you know, this totally different. I mean, you want to? I don't know. I suppose I pretty much had my point on that. I mean, I can debate about a lot of things. Extraterrestrial life, all that other stuff.
 
 [00:42:45] Art Bell:  
 Easier than this, huh? That's easier. That's easier. Extraterrestrial life is easier to talk about than gay marriage, right?
@@ -555,7 +555,7 @@ Last hour is probably enough.
 Yeah, I'm. I'm just kidding you. I'm just kidding you. But I do want to ask you about time. God, I am so in love with the whole concept of time and what it is. What time really is. Whether it really is anything to be concerned about at all. Is it? Is it just something we measure here on Earth? You know, literal, straightforward, linear time, and that's all there is to it. Or is there a lot more?
 
 [00:47:49] Brian Greene:  
-Yeah, no, I think there's a a lot more to it beyond just what we can measure. Certainly, our measurement of time is our most direct access to time in our everyday lives. Hours, minutes, seconds, years, and so forth, but Einstein taught us a long time ago that the notion of a time that extends throughout the universe and is the same everywhere and every when just isn't correct. So, for instance, if you and I are moving relative to each other, there's a real sense in which time elapses at different rates. Our watches tick off seconds at different rates because we're moving relative to each other. Or if I go near the edge of a black hole, time will elapse far more slowly for me than it will for you far away from the black hole.
+Yeah, no, I think there's a lot more to it beyond just what we can measure. Certainly, our measurement of time is our most direct access to time in our everyday lives. Hours, minutes, seconds, years, and so forth, but Einstein taught us a long time ago that the notion of a time that extends throughout the universe and is the same everywhere and every when just isn't correct. So, for instance, if you and I are moving relative to each other, there's a real sense in which time elapses at different rates. Our watches tick off seconds at different rates because we're moving relative to each other. Or if I go near the edge of a black hole, time will elapse far more slowly for me than it will for you far away from the black hole.
 
 [00:48:32] Art Bell:  
 We know that for sure?
@@ -600,7 +600,7 @@ You're on a cheap phone.
 Well, it didn't look so cheap when I first got it, but it's a bit old by now.
 
 [00:49:34] Art Bell:  
-We we ran the big phone, the old phone company off that that produced the good old, you know. I've got one here, the real old, honest-to-good. Indestructible one. That's right, indestructible ones. Now we've got this is what we're left with. Is that how we move forward in science? Then we've got cell phones, which are a degradation of audio beyond all belief. Right. It just seems like science sometimes, when they take a step forward, it sounds more like one in reverse.
+We ran the big phone, the old phone company off that that produced the good old, you know. I've got one here, the real old, honest-to-good. Indestructible one. That's right, indestructible ones. Now we've got this is what we're left with. Is that how we move forward in science? Then we've got cell phones, which are a degradation of audio beyond all belief. Right. It just seems like science sometimes, when they take a step forward, it sounds more like one in reverse.
 
 [00:50:03] Brian Greene:  
 Sometimes it is that way.
@@ -672,7 +672,7 @@ People are dead.
 People are dead. The 21st century is long since forgotten. It's a piece of ancient history.
 
 [00:54:50] Art Bell:  
-So, so then, time travel in that sense is, or or would be possible.
+So, so then, time travel in that sense is, or would be possible.
 
 [00:54:57] Brian Greene:  
 Completely, but it's a special kind of time travel. It's time travel to the future. We definitely know that physics allows for a particle or a being in principle to leapfrog from one moment in time into a future moment. Getting back is the hard part.
@@ -851,7 +851,7 @@ The world,
 So indeed science can go both ways. It provides powerful tools. The question is, what do people do with the tools? You know, a hammer can do good things. A hammer can do bad things. It really depends on whose hand you place the hammer. So, in terms of string theory itself, though, I should say that the scales at which we are describing the universe are so incredibly small. The strings in the conventional formulation are a hundredth of a billionth of a billionth the size of an atomic nucleus. That's how small they are. So, it's a little hard for me to imagine that in any reasonable length of time, people will use string theory to do anything really practical, bad or good, in the world around us. Really, it's more a matter of understanding the deep laws of the universe.
 
 [01:11:16] Art Bell:  
-Where is today's Einstein? We, we, we, any thoughts on that? I mean, we had a man who's already lived and died, who showed us things that, unless he had showed us, we might not still have.
+Where is today's Einstein? We, any thoughts on that? I mean, we had a man who's already lived and died, who showed us things that, unless he had showed us, we might not still have.
 
 [01:11:30] Brian Greene:  
 Sure.
@@ -941,7 +941,7 @@ There was the Forbin Project.
 I'm not familiar with that one.
 
 [01:16:07] Art Bell:  
-Oh no, really? Well, it was a computer that got a hold of the nuclear arsenals, you know, and you can imagine from there. But I mean, today we we seem to live in a time when it seems to me that the average person can begin to speculate that we're moving so quickly that it's foreseeable that we will create a computer that will rival or even exceed human processing capability.
+Oh no, really? Well, it was a computer that got a hold of the nuclear arsenals, you know, and you can imagine from there. But I mean, today we seem to live in a time when it seems to me that the average person can begin to speculate that we're moving so quickly that it's foreseeable that we will create a computer that will rival or even exceed human processing capability.
 
 [01:16:30] Brian Greene:  
 Sure.
@@ -1136,7 +1136,7 @@ I wonder if you think about me It's a part of the time, and you're the one I'm m
 To talk with Art Bell, call the wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:29:00] Art Bell:  
-Creation, actually, that's interesting. The scientists, the physicists, people like Dr. Greene, call it the singularity. That single thing, that big single thing. I was kind of curious what conditions might have been like at that time. In other words, was there truly nothingness? In in the not that humans can grasp the concept of nothingness, but no space, no dark matter, no planets, no just nothing. Think about that. Would those have been the conditions? That's what we'll ask about in a second.
+Creation, actually, that's interesting. The scientists, the physicists, people like Dr. Greene, call it the singularity. That single thing, that big single thing. I was kind of curious what conditions might have been like at that time. In other words, was there truly nothingness? In the not that humans can grasp the concept of nothingness, but no space, no dark matter, no planets, no just nothing. Think about that. Would those have been the conditions? That's what we'll ask about in a second.
 
 Once again, Dr. Brian Greene. Doctor, welcome back.
 
@@ -1161,7 +1161,7 @@ Somebody's been watching the Matrix a little too much, perhaps.
 Well, maybe.
 
 [01:32:32] Brian Greene:  
-Look again. It's sort of like the the God question. How can anyone ever rule out the existence of God? We can't. How could anyone truly rule out that we might literally, right now, be in the Matrix and everything that we're doing right now is fake? It's just stimulation, electrical stimulation of our brains, and we're all floating in pods, and our our energy is being used by other mechanical beings. Is that possible? Yeah. Could the moon be made of cheese? Yeah, you have to admit a lot of things are possible. But is it likely?
+Look again. It's sort of like the God question. How can anyone ever rule out the existence of God? We can't. How could anyone truly rule out that we might literally, right now, be in the Matrix and everything that we're doing right now is fake? It's just stimulation, electrical stimulation of our brains, and we're all floating in pods, and our our energy is being used by other mechanical beings. Is that possible? Yeah. Could the moon be made of cheese? Yeah, you have to admit a lot of things are possible. But is it likely?
 
 [01:33:04] Art Bell:  
 No.
@@ -1173,7 +1173,7 @@ Is it completely nonsense? Probably. But can we prove it? No. These are very har
 But if we find this equation that we talked about a while ago, then that might be one of the things that we would suddenly grasp, right? That the way creation is.
 
 [01:33:26] Brian Greene:  
-Yeah, I mean, would we gain any insight into the the callers or the the emailer's question? Probably not, because again, we are talking about the basic laws that govern the microscopic structure of everything around us. What interesting large-scale entities you can build from the microscopic entities themselves is a little hard for a theory, any theory, to access. It's just too complicated. Look, we understand the biology of single cells, but it's very hard to use that understanding to understand how the brain works. We've not yet been able to do that, even though we understand everything that makes up the brain by and large. So it's very hard to understand complicated systems in the world. In fact, might even just say in a sentence: there are three big questions that face science. How does the biggest stuff in the world work? How does the smallest stuff in the world work? And how does the complex stuff in the world work? We spent most of our time working on the big, Einstein's theory of gravity, understanding the small, quantum mechanics, but it's a big challenge to understand the complex.
+Yeah, I mean, would we gain any insight into the callers or the emailer's question? Probably not, because again, we are talking about the basic laws that govern the microscopic structure of everything around us. What interesting large-scale entities you can build from the microscopic entities themselves is a little hard for a theory, any theory, to access. It's just too complicated. Look, we understand the biology of single cells, but it's very hard to use that understanding to understand how the brain works. We've not yet been able to do that, even though we understand everything that makes up the brain by and large. So it's very hard to understand complicated systems in the world. In fact, might even just say in a sentence: there are three big questions that face science. How does the biggest stuff in the world work? How does the smallest stuff in the world work? And how does the complex stuff in the world work? We spent most of our time working on the big, Einstein's theory of gravity, understanding the small, quantum mechanics, but it's a big challenge to understand the complex.
 
 [01:34:33] Art Bell:  
 The complex, and and the human brain squarely in the middle of that one.
@@ -1224,7 +1224,7 @@ Yes.
 Somebody in the audience yelled out, "You're discussing hell," and and I responded, "I don't think I'm discussing hell at all." In fact, I think that response merely means that some people are too attached to the particular biological makeup of the of the human body, what's so special about the gray thing in our head that makes it somehow superior to or would be contaminated by interfacing with something of our own synthetic makeup?
 
 [01:37:44] Art Bell:  
-We we don't know yet. I mean, to some people, that is a description of hell. You know, and and of course, you know about six six six and all the rest of that stuff. And hey, a lot of people believe that. And so,
+We don't know yet. I mean, to some people, that is a description of hell. You know, and of course, you know about six six six and all the rest of that stuff. And hey, a lot of people believe that. And so,
 
 [01:37:59] Brian Greene:  
 Wait, we mean six six six the devil or something? I mean,
@@ -1281,7 +1281,7 @@ Okay, which would mean what then for another dimension?
 Well, another dimension perhaps is less exotic than it sounds. It would really, literally, be another direction in which we could move, in which we could walk. Now, it's not some combination of say going north and east, and you're going northeast. No, it would be a brand new direction that none of us has ever encountered previously. So, of course, the natural question is, well, why haven't we seen these extra dimensions that the theory predicts?
 
 [01:40:49] Art Bell:  
-All right, let's say I walk through one. Just play with me here. I know this is terribly theoretical, but if I were to be able to move in the direction of this new dimension, do you suppose that I would be stuck in some horribly boring, irrelevant place? It's a just a perhaps a nothing, a chasm, a a sort of a hell in a way compared to what I'm used to.
+All right, let's say I walk through one. Just play with me here. I know this is terribly theoretical, but if I were to be able to move in the direction of this new dimension, do you suppose that I would be stuck in some horribly boring, irrelevant place? It's a just a perhaps a nothing, a chasm, a sort of a hell in a way compared to what I'm used to.
 
 [01:41:16] Brian Greene:  
 Well, not necessarily. So, one of the ideas for why we can't see these extra dimensions somewhat contradicts your question. But then I'll bend it a little bit so I can give you a more interesting answer.
@@ -1353,7 +1353,7 @@ Yeah, since we don't know what happened, I suppose any theory like that is worth
 So long as it doesn't contradict data, I should always emphasize that there are many ideas that anybody could come up with. Your callers may have many ideas of their own. The yardstick by which we measure success is whether the theory conflicts with observation. And the Big Bang does not conflict with observation. It does a very good job of explaining observation. And people are now working very hard on this new Big Splat theory to see whether or not it conflicts with observation. Some people claim that it does. Some people claim that it doesn't. It's controversial right now.
 
 [01:45:35] Art Bell:  
-Uh huh. I thought there was actually quite a bit of evidence to. Well, I guess you you could still you can call it a splat or a bang. It might not matter, huh?
+Uh huh. I thought there was actually quite a bit of evidence to. Well, I guess you could still you can call it a splat or a bang. It might not matter, huh?
 
 [01:45:44] Brian Greene:  
 Yes, it might not matter. It might give rise to effectively similar predictions for what we should see. One difference, though, with the Big Splat, I should say, which is interesting, you could imagine that these two membranes, these two slices of bread, slam into each other. They bounce off of each other. You know, that's the bang. They go apart for a while, but then they might come back together and slam once again. So you might have the universe being created after universe being created in a cyclical type process. In fact, that's what this approach is called. It's called the cyclical universe.
@@ -1407,7 +1407,7 @@ Even in death.
 Even in death. Because the difference between life and death, from the point of view physics, is not much. You're still basically made of the same stuff. It's just not functioning in exactly the same way as it was when you were alive.
 
 [01:53:25] Art Bell:  
-Boy, the the more you scientists move into the areas you're in now, the more you're going to collide with the Christians. Here's a, here's a doctor, ah, medical doctor in New Orleans, who says you sound condescending. He says, patronizing. I mean, there are a billion Christians. He says in the world, and he boldly and condescendingly, yeah, he does say that, snickers at the suggestion of a devil. I guess he doesn't believe in the spirit world.
+Boy, the more you scientists move into the areas you're in now, the more you're going to collide with the Christians. Here's a, here's a doctor, ah, medical doctor in New Orleans, who says you sound condescending. He says, patronizing. I mean, there are a billion Christians. He says in the world, and he boldly and condescendingly, yeah, he does say that, snickers at the suggestion of a devil. I guess he doesn't believe in the spirit world.
 
 Now that leads me into a question about the paranormal. There are a lot of things that seem and appear to be inexplicable, that that do happen, Doctor. Is there any any possible way you could ever lean towards understanding or believing that there is indeed there are things that we we don't understand that I might call the paranormal on Coast to Coast AM, but you might perhaps attribute to I don't know something else. I mean, there do seem to be these inexplicable things.
 
@@ -1505,7 +1505,7 @@ Yes.
 In the correlated behaviors that I'm referring to, the behavior on one side of the universe and the behavior on the other side of the universe would be completely random. Again, would be the quantum mechanical statement that the object can be one way or the other, and it randomly decides which to be, let's say, in New York and which to be in California. So the result of your measurements in New York and California would simply be a random assortment of results.
 
 [02:00:33] Art Bell:  
-So you're saying there is no direct connectiveness, but but there is.
+So you're saying there is no direct connectiveness, but there is.
 
 [02:00:37] Brian Greene:  
 Well, the connectiveness can only be recognized when you take the results of your measurements in New York and the results of your measurements in California, you compare them. When you compare them, you do see something wonderfully shocking: the results agree on every measurement.
@@ -1570,7 +1570,7 @@ That's okay.
 No, no, I got it yesterday.
 
 [02:03:32] Brian Greene:  
-That's fine. But the only point I want to make is that I give both of these points of view air time in in chapter four and in chapter seven. The traditional one, which is the one that I just spoke of, that no information is given faster than the speed of light from place to place, and the minority viewpoint would suggest that there's still something to figure out here: how it is that these two objects somehow remain in lockstep, even though they are far apart from one another. My own view is that there is still some part of this that needs to be worked out, but I strongly believe that when the dust settles, there'll be no conflict with Einstein's relativity.
+That's fine. But the only point I want to make is that I give both of these points of view air time in chapter four and in chapter seven. The traditional one, which is the one that I just spoke of, that no information is given faster than the speed of light from place to place, and the minority viewpoint would suggest that there's still something to figure out here: how it is that these two objects somehow remain in lockstep, even though they are far apart from one another. My own view is that there is still some part of this that needs to be worked out, but I strongly believe that when the dust settles, there'll be no conflict with Einstein's relativity.
 
 [02:04:10] Art Bell:  
 Would it be your view that that all mediums, all psychics, all people who claim to be able to remote view,
@@ -1606,7 +1606,7 @@ Sure, that's a good question.
 Oh, Jesus!
 
 [02:04:53] Brian Greene:  
-And and all I will say is that there are no examples that I am aware of of reproducible under controlled circumstances, remote sensing, or telekinesis, or any of the things that sometimes are described. But are you asking me? Do I rule it out? No, I have an open mind. I have an open mind. Well, but nor do I have the time to actually investigate it myself, which is just the mere fact that time and life are limited, and you have to look at things that you find most interesting.
+And all I will say is that there are no examples that I am aware of reproducible under controlled circumstances, remote sensing, or telekinesis, or any of the things that sometimes are described. But are you asking me? Do I rule it out? No, I have an open mind. I have an open mind. Well, but nor do I have the time to actually investigate it myself, which is just the mere fact that time and life are limited, and you have to look at things that you find most interesting.
 
 [02:05:27] Art Bell:  
 Well, yes, certainly. But if if one of these things would happen to be true, then it might perhaps be an avenue. I mean, you've got to imagine it could be an avenue for finding a door to one of these other realms that that we speculate about, right?
@@ -1657,7 +1657,7 @@ In my apartment, come home from work, sit down, watch the evening news like a no
 Yes.
 
 [02:06:27] Art Bell:  
-Sitting on the couch, all of a sudden, waves upon waves, like ocean crashing waves, start coming over me. Mentally, someone's going to hit your car. Someone's going to hit your car. I thought, that's stupid, and I, you know, but I was bothered enough. I went over and parted the curtains and looked out this sliding door we've got. Right, looked at my car and it was cool. It was parked in the street right in front of the apartment. I could see it was cool. I said, "Boy, is this stupid?" And I I went back and watched TV, and it began immediately, overpoweringly. It started. Someone's going to hit your car. It's it. Someone is going to hit your car. I finally I said to myself, "Damn it, I can't stand this." I went back over, parted the curtains, looked. Here goes a guy walking down the pathway, gets in the car right in front of mine, starts it up and backs into my car. Boom. While I'm watching.
+Sitting on the couch, all of a sudden, waves upon waves, like ocean crashing waves, start coming over me. Mentally, someone's going to hit your car. Someone's going to hit your car. I thought, that's stupid, and I, you know, but I was bothered enough. I went over and parted the curtains and looked out this sliding door we've got. Right, looked at my car and it was cool. It was parked in the street right in front of the apartment. I could see it was cool. I said, "Boy, is this stupid?" And I went back and watched TV, and it began immediately, overpoweringly. It started. Someone's going to hit your car. It's it. Someone is going to hit your car. I finally I said to myself, "Damn it, I can't stand this." I went back over, parted the curtains, looked. Here goes a guy walking down the pathway, gets in the car right in front of mine, starts it up and backs into my car. Boom. While I'm watching.
 
 [02:07:20] Brian Greene:  
 Right.
@@ -1726,7 +1726,7 @@ It is an interesting question. Certainly, she's right. To an infant, one thirtie
 I don't think from the point of view of the fundamental physics itself. So we, when we talk about time's property, are not really attempting to explain the psychological experience of time, but we're trying to explain time itself. But I think what the caller brings up is certainly something that we're all very familiar with, and I think it comes from the simple fact that the longer we're alive, the more likely it is that the things we experience are things we've experienced before, or we've seen before, and therefore the novelty, the rate at which we receive novel stimuli from the environment, gets really down. I mean, a baby, everything is new, and that's why a day in the life of an infant is huge. There's so much new information coming in. You know, I don't know if you've experienced this, but I have. When I've gone away on an exotic trip to some place that's very unfamiliar, like trekking in Nepal, for instance, one day there does seem like two weeks here because so much is new. So I think it's really a matter of how many new stimuli you receive from the environment versus how many are just old hat, and that's what makes time psychologically appear to slow down or speed up.
 
 [02:15:45] Art Bell:  
-Do you think that the modern world, with its World Wide Web and communications and satellites, is is is adding to the speed of evolution, or perhaps could a case be made that it's slowing it down because there is, in effect, less and less novelty?
+Do you think that the modern world, with its World Wide Web and communications and satellites, is adding to the speed of evolution, or perhaps could a case be made that it's slowing it down because there is, in effect, less and less novelty?
 
 [02:16:09] Brian Greene:  
 When you say evolution, do you mean literal Darwinian evolution, or just like progress?
@@ -1771,7 +1771,7 @@ Well, what I experienced, though, Doctor, was more like a freight train. It wasn
 Right. That's the difference. I don't think I've ever had that experience.
 
 [02:19:12] Caller 11:  
-I have two scientific things to ask you. What a pleasure it is to be able to do that. Thanks, Art, for your show to build a a rookie physicist all my life as a hobby. Could it ever be that the time paradox, if I traveled in time across the universe, or at any other point, arrived there at that time. We'll say to before you kill your mother or whatever, I'm there. I exist in reality in the physics in the way you've been speaking tonight. My my molecular structure is there now. If I kill my mother, there is no paradox because I simply was there at that time, and time from that point forward travels, we'll say, on that tangent or on that skew that it is then, but there is no leap then that physics would enforce. And then another quick question. I'll hang up and let you answer.
+I have two scientific things to ask you. What a pleasure it is to be able to do that. Thanks, Art, for your show to build a rookie physicist all my life as a hobby. Could it ever be that the time paradox, if I traveled in time across the universe, or at any other point, arrived there at that time. We'll say to before you kill your mother or whatever, I'm there. I exist in reality in the physics in the way you've been speaking tonight. My my molecular structure is there now. If I kill my mother, there is no paradox because I simply was there at that time, and time from that point forward travels, we'll say, on that tangent or on that skew that it is then, but there is no leap then that physics would enforce. And then another quick question. I'll hang up and let you answer.
 
 [02:20:03] Art Bell:  
 Well, now let him address that one. Okay.
@@ -1804,7 +1804,7 @@ I see what you're saying. Yeah. The other quick and you know, I was listening to
 It's a little hard to make full sense of what you're suggesting because I think you're imagining that there's something beyond sort of the end of space.
 
 [02:22:33] Art Bell:  
-Okay, let's ask about that. I I wonder about that myself. In other words, we can see out now. I I saw an interesting article about using some something to magnify something else, and we have now seen out to the very edge and the very first things that exist in the universe, or the last things, I guess. However you want it, first things really.
+Okay, let's ask about that. I wonder about that myself. In other words, we can see out now. I saw an interesting article about using some something to magnify something else, and we have now seen out to the very edge and the very first things that exist in the universe, or the last things, I guess. However you want it, first things really.
 
 [02:22:56] Brian Greene:  
 Yeah.
@@ -1953,7 +1953,7 @@ Pardon me?
 But it continues to expand.
 
 [02:30:29] Brian Greene:  
-No, that's actually not true. So eleven really is where we are at, and any sense that somehow it may go to twelve, thirteen, fifteen, or a hundred is is really unfounded.
+No, that's actually not true. So eleven really is where we are at, and any sense that somehow it may go to twelve, thirteen, fifteen, or a hundred is really unfounded.
 
 [02:30:40] Caller 12:  
 At this point in time.
@@ -2001,7 +2001,7 @@ Yeah, go ahead.
 Yeah, so in a sense, I have to mention this, Dr. Greene. I'm not a mathematician, and I know that when we get into more than four dimensions, the math becomes incredibly complex. But my question was basically this: When I look back to the history of science and study what Einstein was doing for the last 20 years of his life, trying to work, let's say, within one system or one group of dimensions to find his grand unification theory that would be applicable across the board without having to go into other dimensions and other levels of complexity, we know that he had difficulty. But the point is, as a non-scientist, I find it very interesting. But I'm just wondering if, you know, will there be, let's say, some type of pedagogical limitation imposed on the theory when it gets too complex because I do understand with computers getting more advanced and supercomputing and things that we could conceivably you know take this out into numerous dimensions, to find relationships among the particles that may not exist in one or two or six dimensions, but possibly you know in the twentieth dimension or whatever, and then it really becomes almost impossible to understand to the layperson.
 
 [02:35:40] Art Bell:  
-All right, let's hold it there. But but yeah, is there a way to lay that on the layperson?
+All right, let's hold it there. But yeah, is there a way to lay that on the layperson?
 
 [02:35:46] Brian Greene:  
 Yeah, well, one thing I would emphasize is that naively it certainly would seem that a universe with more dimensions is somehow more complicated than a universe with fewer dimensions, but in reality when you actually study the theory in detail, you find that by passing to this string theory framework, it actually is a much simpler scenario than any scenario that had been previously proposed. I know we haven't gone into any detail here, and the hour is late, but let me just say, in a nutshell, string theory says that everything in the world is fundamentally made up of one kind of ingredient: these little tiny vibrating filaments of energy. They look like strings, that's why they're called strings. That's why it's called string theory. And in this picture, then, the richness that we see in the world around us emerges from the simplest possible starting point: one kind of ingredient that merely can vibrate in different ways. So, although it may naively sound like this approach is more complicated than theories that came before, I really don't think that it is.
@@ -2052,7 +2052,7 @@ But
 The data, and there will still be the data.
 
 [02:38:53] Art Bell:  
-It would be the data, but but it would be it would have to be say recorded on a tape and played back at one fiftieth speed or whatever.
+It would be the data, but it would be it would have to be say recorded on a tape and played back at one fiftieth speed or whatever.
 
 [02:39:01] Brian Greene:  
 Yeah, that's right. Because the wavelength of the light would be changed by the relative motion, and therefore your detector would have to be smart enough to decode the signal that had been affected by the relative motion.
@@ -2157,7 +2157,7 @@ It is within possibilities.
 Excuse me. Say it again.
 
 [02:43:05] Caller 14:  
-It, it is it is within the realm of possibility then that the technology could be developed to to be able to measure without affecting it.
+It is within the realm of possibility then that the technology could be developed to be able to measure without affecting it.
 
 [02:43:14] Brian Greene:  
 It's within the realm of possibility that we may get a clearer glimpse of that underlying reality. What that would look like, I don't know. But indeed, I do think that's the way the underlying reality is put together. I guess I partially agree with you.
@@ -2184,7 +2184,7 @@ Now, I'm wondering if we could sort of analyze this, especially since what reall
 It's difficult for me to respond, I fear, in a way that you'll find satisfying. It sounds like a very vivid experience, and it does sound like a very rich use of imagination to really put yourself in a circumstance that your friend had described informally before you went into the more formal part of holding hands and really trying to go back there. My own feeling is that you did create in your mind something which was akin to the situation that your friend described. How indeed you got the dog's description correct? I don't know. Could she have mentioned it to you before? Could you have taken it in subliminally? Could you have just gotten lucky? I don't know, but my gut feeling is, and I'd actually say beyond gut feeling, my my large certainty is that no time travel took place. That all it was was reimagining a past, but in the present, the imagination took place in the present.
 
 [02:47:33] Art Bell:  
-If we can have the seemingly impossible, the seeming impossibility of quantum entanglement at any distance and over time, then why is it difficult to project that perhaps consciousness or the active, alive human brain may be able to, in in the same way, these people, these remote viewers who claim some remarkable things, may, may be making use of some variation of the concept of quantum entanglement.
+If we can have the seemingly impossible, the seeming impossibility of quantum entanglement at any distance and over time, then why is it difficult to project that perhaps consciousness or the active, alive human brain may be able to, in the same way, these people, these remote viewers who claim some remarkable things, may, may be making use of some variation of the concept of quantum entanglement.
 
 [02:48:06] Brian Greene:  
 Yep.
@@ -2253,7 +2253,7 @@ But that would be a prediction.
 I mean, then you'd see a spike and you'd say X, Y, Z is going to happen.
 
 [02:51:33] Art Bell:  
-Well, I guess all right. I guess you you could say.
+Well, I guess all right. I guess you could say.
 
 [02:51:35] Brian Greene:  
 And if it can really do that with some accuracy, yeah, then it would be fantastically interesting. My sense is that it will never happen. But look, I don't mean to sound dogmatic. I'm open-minded, and if they can make these predictions, I'm-I'd be fascinated. I'd love to see it.
@@ -2277,7 +2277,7 @@ Listen, we're-you know what? We're out of time. We're out of time. It's that fas
 That's correct.
 
 [02:52:40] Art Bell:  
-But I'm sure you would recommend your your latest work, would you not?
+But I'm sure you would recommend your latest work, would you not?
 
 [02:52:44] Brian Greene:  
 Absolutely.

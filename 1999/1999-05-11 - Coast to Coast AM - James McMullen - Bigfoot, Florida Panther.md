@@ -928,7 +928,13 @@ Oh well, let me put it this way: I had no evil intentions, but I must tell you, 
 Why?
 
 [00:47:59] James McMullen:  
-But that - well, I had one incident where this fellow wanted to be the person to kill the last panther, and he was an old hunter. This type of thing, you know. Oh yeah. So obviously, I'm dead against all of that.
+But that - well, I had one incident where this fellow wanted to be the person to kill the last panther, and he was an old hunter. This type of thing, you know.
+
+[00:48:13] Art Bell:  
+Oh yeah.
+
+[00:48:14] James McMullen:  
+So obviously, I'm dead against all of that.
 
 [00:48:16] Art Bell:  
 Would you try? Can you explain the psychology behind somebody who wants to be the person to kill the last of a species on Earth? What kind of person is that, by the way?
@@ -1423,7 +1429,13 @@ Yeah, I have kind of like what I call a working theory on this, and it's sort of
 Intelligent species. That's where we'll pick up now. I guess I can walk and chew gum too, because during our conversation in this last 15 minutes, I have scanned the two photographs in question. They are quite remarkable. One of them includes the plaster cast of the Bigfoot foot. You won't believe the size of this damn thing. So shortly, I'll send these to Keith, and we'll get them on the website. I'm Art Bell, and this is Coast to Coast AM.
 
 [01:40:55] Art Bell:  
-You know what turned me on to this song? When I saw the movie Slap Shot with Paul Newman. Remember that? They used this song in that movie, and I thought it fit so well. That was a funny movie. All right. Well, we're talking about Bigfoot this night. If you have questions, we're about to get the lines open for Jim McMullen. Now I have scanned the two photographs in question and actually sent them off to Keith. How soon they will get there? Anybody? It's anybody's guess. I would guess in the next 10 or 15 minutes if we're lucky, and then Keith will reduce them in size for me because I sent them big, and we'll get them up on the website. We'll tell you all about them. All right. In a moment, we'll get back to my guest and Bigfoot and an environmental question while we're at it, and then we'll go to the phones. Jim McMullen just around the corner. There is one other candidate for a Bigfoot sound which I have held on to for a number of years now. I am not quite as convinced by this one, but it certainly is a terrorizing sound. Imagine being in the forest at night and hearing the following. Any comment, James?
+You know what turned me on to this song? When I saw the movie Slap Shot with Paul Newman. Remember that? They used this song in that movie, and I thought it fit so well. That was a funny movie. All right. Well, we're talking about Bigfoot this night. If you have questions, we're about to get the lines open for Jim McMullen. Now I have scanned the two photographs in question and actually sent them off to Keith. How soon they will get there? Anybody? It's anybody's guess. I would guess in the next 10 or 15 minutes if we're lucky, and then Keith will reduce them in size for me because I sent them big, and we'll get them up on the website. We'll tell you all about them. All right. In a moment, we'll get back to my guest and Bigfoot and an environmental question while we're at it, and then we'll go to the phones. Jim McMullen just around the corner.
+
+[01:41:55] Art Bell:  
+There is one other candidate for a Bigfoot sound which I have held on to for a number of years now. I am not quite as convinced by this one, but it certainly is a terrorizing sound. Imagine being in the forest at night and hearing the following.
+
+[01:42:37] Art Bell:  
+Any comment, James?
 
 [01:42:38] James McMullen:  
 Yeah, I'll tell you something interesting right off. It sounded like more than one. The reason I'm a little bit intrigued with that sound, I must also tell you that it sounded a little mechanical.
