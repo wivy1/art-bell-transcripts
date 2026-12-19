@@ -278,7 +278,7 @@ Well, it could be. You know, we when we left out the last time, you mentioned th
 Let's do it.
 
 [00:24:58] Marshall Masters:  
-Okay. Now, when the right now on the internet, the big translation of that nineteen or that two thousand two Crabwood formation was, beware the bearers of false gifts and their broken promises. Much pain, but still time. Damaged word. There is good out there. We oppose deception, conduit closing, bell sound. However, when we did a detailed analysis, and that was Maurice Osborn did that with his video, stepped it through it, and he had the binary code based on the Arecibo message originally been sent by Carl Sagan. Now, in that original Earthfiles translation, where that damaged word was the word " believe," where it was bell sound, it was a comma. Disinformation always starts with truth, and then you just change it enough to send people down a rabbit hole.
+Okay. Now, when the right now on the internet, the big translation of that nineteen or that two thousand two Crabwood formation was, beware the bearers of false gifts and their broken promises. Much pain, but still time. Damaged word. There is good out there. We oppose deception, conduit closing, bell sound. However, when we did a detailed analysis, and that was Maurice Osborn did that with his video, stepped it through it, and he had the binary code based on the Arecibo message originally been sent by Carl Sagan. Now, in that original Earthfiles translation, where it said 'damaged word' was the word " believe," where it was bell sound, it was a comma. Disinformation always starts with truth, and then you just change it enough to send people down a rabbit hole.
 
 [00:25:52] Art Bell:  
 Well, sure. Otherwise, people don't believe.
@@ -740,7 +740,10 @@ It's circular.
 Yes.
 
 [00:58:24] Caller 4:  
-All right. Now, don't ask me how, but I know I'm in telepathic contact. And ever since this has happened, I've had like all right. Well, it's very important to understand.
+All right. Now, don't ask me how, but I know I'm in telepathic contact. And ever since this has happened, I've had, like...
+
+[00:58:32] Art Bell:  
+All right. Well, it's very important to understand.
 
 [00:58:35] Art Bell:  
 Hold it, sir. What did they tell you? If you were in contact, what was? What did
@@ -1127,7 +1130,7 @@ Have you been contacted, visited, probed, or otherwise met with aliens?
 Well, I work. I work for municipality here. That's the same as working for aliens. But anyhow, would if you would ask Mr. Noory, or when you talk to him, that if he could keep the program more on point, more on topic.
 
 [01:18:39] Art Bell:  
-Well, all right. You're not going to come back. Okay, that's a little bit of a misnomer. Let me explain to you on the radio about that. All right, The people who actually listen to this program already know what I'm going to say, and there are a lot of casual listeners, and perhaps I'm here just because I happen to be here tonight. All right. This program, in the larger media, you know, whether it's CNN or whether it's whoever is commenting on this program, you know, the program has been stamped as nothing about but about UFOs and extraterrestrials and spacey things and all the rest of it. But this program is not just that, nor has it ever been just that. This program has taken forays into all kinds of strange areas, anything that's interesting, not just aliens, though they're very interesting, but anything. and so when something interesting in the medical world comes along, when something interesting in the terrorism world comes along, or something that you know really affects us all, then this program does shows on it, and that's always been the case. People have always sort of stamped this as just one thing, but it's not just one thing. So the program will go all over the place. That's just the nature of it. I wouldn't have it any other way. Any other way be boring. East of the Rockies, you're on the air.
+Well, all right. You're not going to come back. Okay, that's a little bit of a misnomer. Let me explain to you on the radio about that. All right, The people who actually listen to this program already know what I'm going to say, and there are a lot of casual listeners, and perhaps I'm here just because I happen to be here tonight. All right. This program, in the larger media, you know, whether it's CNN or whether it's whoever is commenting on this program, you know, the program has been stamped as nothing about but about UFOs and extraterrestrials and spacey things and all the rest of it. But this program is not just that, nor has it ever been just that. This program has taken forays into all kinds of strange areas, anything that's interesting, not just aliens, though they're very interesting, but anything. and so when something interesting in the medical world comes along, when something interesting in the terrorism world comes along, or something that you know really affects us all, then this program does shows on it, and that's always been the case. People have always sort of stamped this as just one thing, but it's not just one thing. So the program will go all over the place. That's just the nature of it. I wouldn't have it any other way. Any other way would be boring. East of the Rockies, you're on the air.
 
 [01:19:58] Caller 11 (Jeff):  
 Hi.
@@ -2046,7 +2049,7 @@ Yeah.
 I don't know. I've heard so many stories over years of what appear to be steps into other dimensions, or time slips, or little things that seem out of place that happen in just regular course of life. A lot of people probably don't even notice or don't pay attention, and then every now and then somebody does, and boom, you catch it.
 
 [02:04:47] Caller 23 (Teresa):  
-Yeah, this nothing ever you know happened to us like that before. This was just a one-time occurrence, and we we both saw. If it had just been one of us, it would be different. But you know, having both seen it, and you know, everybody just saying, "No, there's only been one." We're just wondering, you know, maybe maybe a coast to coast listener has had the same experience.
+Yeah, this nothing ever you know happened to us like that before. This was just a one-time occurrence, and we we both saw. If it had just been one of us, it would be different. But you know, having both seen it, and you know, everybody just saying, "No, there's only been one." We were just wondering, you know, maybe maybe a coast to coast listener has had the same experience.
 
 [02:05:06] Art Bell:  
 Oh, that you can depend on. Thank you very much.

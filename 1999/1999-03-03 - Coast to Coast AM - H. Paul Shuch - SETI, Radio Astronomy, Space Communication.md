@@ -2803,7 +2803,13 @@ Oh, those were the days. Those were the days. I still have a lot of video clips 
 I imagine so.
 
 [03:26:03] Art Bell:  
-East of the Rockies, you're on the air, Dr. Paul Shuch. Hi. Hello.
+East of the Rockies, you're on the air, Dr. Paul Shuch.
+
+[03:26:06] Caller 21 (Perry):  
+Hi.
+
+[03:26:07] Art Bell:  
+Hello.
 
 [03:26:08] Caller 21 (Perry):  
 Hello.

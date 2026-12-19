@@ -3623,10 +3623,16 @@ Yeah, I don't buy any of that. West of the Rockies, you're on the air with Kenny
 I'm in Hollywood, California.
 
 [02:28:48] Art Bell:  
-Hollywood. Yes, sir.
+Hollywood. Hollywood. Yes, sir.
 
 [02:28:50] Caller 8:  
-Yep, where the movies are done. This is incredible. It just sounds like some off a movie here, and except it's not. Yeah, that's what's really amazing. And a little side note for you, I was going to say when you go on Larry King, it'd be better to try to fit in with probably a suit or something because most people, besides your listeners, are going to probably think you're off base pretty much if you dress. And usually they
+Yep, where the movies are done. This is incredible. It just sounds like some off a movie here, and-
+
+[02:28:55] Art Bell:  
+Except it's not.
+
+[02:28:57] Caller 8:  
+Yeah, that's what's really amazing. And a little side note for you, I was going to say when you go on Larry King, it'd be better to try to fit in with probably a suit or something because most people, besides your listeners, are going to probably think you're off base pretty much if you dress. And usually they
 
 [02:29:14] Art Bell:  
 Yeah, but you know what? I really don't care.

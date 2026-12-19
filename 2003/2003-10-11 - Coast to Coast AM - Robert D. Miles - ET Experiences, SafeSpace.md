@@ -280,7 +280,7 @@ No, that's one I hadn't heard of.
 Photographed. Oh, millions saw her in Egypt back in the the sixties, and it did stop the war between the Christians and the Muslims. And it's amazing. It's on websites somewhere.
 
 [00:38:12] Art Bell:  
-Well, if you have any information on that event at all? I would heartily appreciate an email if you can email me any links on that. That's really. So I wonder if that's true that Mary appeared on television in Israel and in smear of nations. Is that what occurred? Huh? How could news of that magnitude not be apparent in the rest of the world? A wild card line. You're on the air. Hello.
+Well, if you have any information on that event at all? I would heartily appreciate an email if you can email me any links on that. That's really. So I wonder if that's true that Mary appeared on television in Israel and in some Arab nations. Is that what occurred? Huh? How could news of that magnitude not be apparent in the rest of the world? A wild card line. You're on the air. Hello.
 
 [00:38:40] Caller 5:  
 Good evening, Art.
@@ -1791,7 +1791,7 @@ Now I think I see why they got you because you're a shipbuilder. Makes sense.
 Makes sense.
 
 [02:05:49] Art Bell:  
-So you had experience in the field. So you have more or less been directed to, or what would be the right word, enlisted to build this ship for them, really for us, but but but by their direction,
+So you had experience in the field. So you have more or less been directed to, or would it be the right word, enlisted to build this ship for them, really for us, but but but by their direction,
 
 [02:06:10] Robert D. Miles:  
 And not only to build it, but during the process of building it, to communicate the information, the knowledge, and the message, which is that people can do this. You know, people can you know can prepare for better times. I mean, I'm not saying that people shouldn't prepare for
@@ -2560,7 +2560,7 @@ That's right. But anyway, I met him in San Diego, and I was living on a boat. I'
 Well, he is. That is what he does. He gives visions of hope, and he's he's a very positive person. A whole lot more positive than I am.
 
 [02:48:54] Caller 13 (Bruce):  
-Okay, right. I I got that from your your comments, and it kind of reminded me of the the Pay It Forward movie, and actually actually changed my life to the extent that I became more or less cynical, and have been more positive in my approach to to society, and maybe that little bit of influence is what he's talking about with his changing of the world.
+Okay, right. I I got that from your your comments, and it kind of reminded me of the the Pay It Forward movie, and it actually changed my life to the extent that I became more or less cynical, and have been more positive in my approach to to society, and maybe that little bit of influence is what he's talking about with his changing of the world.
 
 [02:49:27] Art Bell:  
 Maybe. Well, there you have it. A virtual testimonial for you, Robert.
