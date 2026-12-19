@@ -386,7 +386,13 @@ Yeah, it's going to be interesting to watch, sir. All right, thank you.
 Okay, bye.
 
 [00:26:30] Art Bell:  
-Right, take care. Yeah, the whole thing is, I'm trying. It's protective in a way. Otherwise, I would get angry at the lack of coverage. But I mean, a story this big by people you know with so much authority and science behind them to be ignored is just that's just absolutely totally amazing to me. West of the Rock, do the wild thing at 775-727-1295. No, hold on. We got to start fresh here, buddy. We're not allowed to give last names on the air, so let's just take your first name only as Tony, right?
+Right, take care. Yeah, the whole thing is, I'm trying. It's protective in a way. Otherwise, I would get angry at the lack of coverage. But I mean, a story this big by people you know with so much authority and science behind them to be ignored is just that's just absolutely totally amazing to me. West of the Rock-
+
+[00:26:54] Ross Mitchell (recording):  
+Do the wild thing at 775-727-1295.
+
+[00:26:59] Art Bell:  
+No, hold on. We got to start fresh here, buddy. We're not allowed to give last names on the air, so let's just take your first name only as Tony, right?
 
 [00:27:07] Caller 7 (Tony):  
 Right.
