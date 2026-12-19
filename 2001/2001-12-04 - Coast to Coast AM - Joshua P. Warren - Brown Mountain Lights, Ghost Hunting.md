@@ -863,15 +863,18 @@ Or maybe it's the spot where it's easiest for you to transition. In other words,
 Yes, that's true.
 
 [00:57:28] Art Bell:  
-I don't know. I'm just guessing. All right. When we get back, I want to talk to you about two different types of ghosts, and to me there are two very distinctive, different kinds of ghosts: type one and type two. And I'm real worried about. Well, I guess type one wouldn't matter. I could assign either type. I'm worried about it though. You know, the one that has continued consciousness and knows it's dead. You are on the air on the international line. Where are you calling from, please?
+I don't know. I'm just guessing. All right. When we get back, I want to talk to you about two different types of ghosts, and to me there are two very distinctive, different kinds of ghosts: type one and type two. And I'm real worried about. Well, I guess type one wouldn't matter. I could assign either type. I'm worried about it though. You know, the one that has continued consciousness and knows it's dead.
 
-[00:58:34] Caller 6:  
+[00:58:31] Art Bell (recording):  
+You are on the air on the international line. Where are you calling from, please?
+
+[00:58:34] Caller 6 (recording):  
 I'm from Scotland.
 
-[00:58:35] Art Bell:  
+[00:58:35] Art Bell (recording):  
 You are the first caller from Scotland. Where are you, please?
 
-[00:58:38] Caller 6:  
+[00:58:38] Unknown Speaker 1 (recording):  
 I'm in Madrid.
 
 [00:58:59] Ross Mitchell (recording):  

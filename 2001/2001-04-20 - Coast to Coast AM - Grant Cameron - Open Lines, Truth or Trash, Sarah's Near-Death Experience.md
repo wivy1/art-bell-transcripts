@@ -2513,9 +2513,6 @@ Trash.
 Trash. Uh-oh, leaning over in the trash direction here. All right, we take a total of five votes on these things, which you know is not a big sample. East of the Rockies, do you think that had the ring of truth or the dull thud of trash?
 
 [02:18:15] Caller 21 (Gabriel):  
-Oh shoot, I had a story, but it's trash.
-
-[02:18:15] Caller 21 (Gabriel):  
 Oh, shoot, I had a story, but it's trash.
 
 [02:18:18] Art Bell:  

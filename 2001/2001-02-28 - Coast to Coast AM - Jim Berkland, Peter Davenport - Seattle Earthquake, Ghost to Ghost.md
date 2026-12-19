@@ -1674,7 +1674,13 @@ Actually, this is Ghost to Ghost AM and we may be talking about more than just g
 A long time, and they wanted someone who would appreciate the home, and so my daughter got it, and they'd been in it about five months, and I went out to visit, and I hadn't been in the house five minutes. My daughter was helping me bring my suitcases up to the bedroom that they decided to put me in, and I walked into the bedroom, and I got the hair standing up on the back of the neck, etc., and I turned to her and I said, "I hate to tell you this, but there's somebody in this room." And she just went, "Oh, mom!" She said, "You know," she said, "I told-" She told her husband when they had moved in there. They started. I finally I got the story then.
 
 [02:00:15] Art Bell:  
-Oh no, you can feel it. I mean, you said the hair on the back of your neck stood up. Oh yeah, you absolutely can feel it. I've had that happen to me, and you're never wrong.
+Oh no, you can feel it. I mean, you said the hair on the back of your neck stood up.
+
+[02:00:20] Caller 10:  
+Oh, yeah.
+
+[02:00:20] Art Bell:  
+You absolutely can feel it. I've had that happen to me, and you're never wrong.
 
 [02:00:24] Caller 10:  
 No, I know it.
@@ -1683,7 +1689,13 @@ No, I know it.
 I know it. If the hair on the back of your neck stands up,
 
 [02:00:28] Caller 10:  
-Yeah, something's happening. Big time. There's somebody there. Yep. So anyway, so she tells me what's been happening the five months. They had not told anyone this, and since they had moved in, they especially in the evening, after they'd put their young daughter to bed, they would hear somebody walking in the upstairs hall. And originally, of course, they would think that their daughter had gotten up and was walking around, and so they'd holler up the stairs like good parents. And then somebody'd go up to put her back to bed, and she'd be sound asleep.
+Yeah.
+
+[02:00:28] Art Bell:  
+Something's happening. Big time.
+
+[02:00:29] Caller 10:  
+There's somebody there. Yep. So anyway, so she tells me what's been happening the five months. They had not told anyone this, and since they had moved in, they especially in the evening, after they'd put their young daughter to bed, they would hear somebody walking in the upstairs hall. And originally, of course, they would think that their daughter had gotten up and was walking around, and so they'd holler up the stairs like good parents. And then somebody'd go up to put her back to bed, and she'd be sound asleep.
 
 [02:01:00] Art Bell:  
 Sure.
@@ -1758,7 +1770,13 @@ All right. Well, I appreciate the story.
 Okay. Thank you. Anyway, we found out later who it. It actually was a woman, the last of the family that owned the house, had died in the house.
 
 [02:04:35] Art Bell:  
-I see. Well, I, you know, I listen. If something like this happened, I'd like to have somebody like you around. Get the hell out of here. Thank you very much. Ah, bye. East of the Rockies, you're on the air. Good morning. Hello there. Hello. Yes, you're on the air, sir.
+I see. Well, I, you know, I listen. If something like this happened, I'd like to have somebody like you around. Get the hell out of here. Thank you very much. Ah, bye. East of the Rockies, you're on the air. Good morning. Hello there.
+
+[02:04:48] Caller 11 (Mark):  
+Hello.
+
+[02:04:49] Art Bell:  
+Yes, you're on the air, sir.
 
 [02:04:50] Caller 11 (Mark):  
 Oh, this is Mark from Richmond, Virginia.
@@ -2082,7 +2100,10 @@ I don't know what to say about you, that's a scary one. All right, I appreciate 
 Thanks.
 
 [02:22:37] Art Bell:  
-Thank you very much. Take care. First-time caller line, you're on the air on Ghost to Ghost AM. Hello.
+Thank you very much. Take care. First-time caller line, you're on the air on Ghost to Ghost AM.
+
+[02:22:43] Caller 16:  
+Hello.
 
 [02:22:44] Caller 16:  
 Good morning.
