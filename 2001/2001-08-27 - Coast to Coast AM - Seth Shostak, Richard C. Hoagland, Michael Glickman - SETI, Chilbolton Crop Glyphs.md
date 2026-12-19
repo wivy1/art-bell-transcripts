@@ -310,7 +310,7 @@ All right, all right, Seth, hold tight. We're at the bottom of the hour. I think
 Seth, welcome back. Just two fast things. Actually, three. One is it did appear, and we've got a photograph of it further down the page. This thing appeared right in front, not further down the page, up the page one, right in front of the- is it the Chilbolton Observatory?
 
 [00:17:11] Seth Shostak:  
-Yes, it is. Yes, it is. It's by the way, not the first time they've had
+Yes, it is. Yes, it is. It's by the way, not the first time they've had such glyphs appear.
 
 [00:17:15] Art Bell:  
 You talked with them?
@@ -565,7 +565,13 @@ No, it's on Fox.
 Richard, it was on Fox tonight.
 
 [00:32:52] Richard C. Hoagland:  
-No, yeah. Oh, what's his name? O'Reilly, the O'Reilly Factor. Really? He interviewed Linda.
+No, yeah. Oh, what's his name? O'Reilly, the O'Reilly Factor.
+
+[00:32:58] Art Bell:  
+Really?
+
+[00:32:58] Richard C. Hoagland:  
+He interviewed Linda.
 
 [00:32:59] Art Bell:  
 Oh, looks very good. By the way, good for him and good for Linda.
