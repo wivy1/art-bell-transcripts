@@ -2579,37 +2579,37 @@ Yes.
 [01:28:42] Art Bell:  
 All right. Well, thank you. Thank you for the. That's one the jury got absolutely right. Let's try Peter. Hello, Peter.
 
-[01:28:51] Caller 38 (Peter and Sherry):  
+[01:28:51] Caller 38 (Peter):  
 Oh yeah, us. Yes, yes. Perfect. My wife is here. She has a story for you, Art.
 
 [01:28:58] Art Bell:  
 Your wife?
 
-[01:28:59] Caller 38 (Peter and Sherry):  
+[01:28:59] Caller 38 (Peter):  
 Yeah, Sherry.
 
 [01:29:01] Art Bell:  
 Sherry.
 
-[01:29:01] Caller 38 (Peter and Sherry):  
+[01:29:01] Caller 39 (Sherry):  
 Hi. Yes. We're using his computer.
 
 [01:29:05] Art Bell:  
 Okay.
 
-[01:29:06] Caller 38 (Peter and Sherry):  
+[01:29:06] Caller 39 (Sherry):  
 Okay. So a number of years ago, when I was at work, I had a lady come in off the street, and I don't know if you've ever experienced that, or those that have worked in an office, and somebody comes in and tries to sell you things off the street. So I ended up buying this cute little farm duck, and it was a stuffed animal. And when you tapped it on its head, it would play or quack out three different songs right in a row, like quack quack quack quack quack quack quack quack quack quack quack quack. And then Frère Jacques quack quack quack quack quack quack. Anyway, so the whole idea was this stuffed animal would only quack out like three songs without separate notes. So I took this thing home for my children. I raised two boys, and they were teenage boys. And one day, I had this thing in my son's room, my younger son's room, and I was vacuuming while the kids were at school, and this thing started quacking at me, separate notes, while I was about ten feet away. So that kind of freaked me out. I shut the vacuum cleaner off, ran downstairs, and the boys came home, and I was still shaking. And I said, "This is what happened." We all went upstairs, and they were, of course, laughing and quite cynical about it. And we started asking questions. And I said, "Okay, if this is for real, one quack for yes, two quacks for no." And the boys, of course, are laughing hysterically. And sure enough, within about ten seconds of me asking the first question, "Are you related to one of our family members that has passed?" And about ten seconds later, through their hysteria and laughing, it quacked once for yes.
 
 [01:30:42] Art Bell:  
 Wow.
 
-[01:30:43] Caller 38 (Peter and Sherry):  
+[01:30:43] Caller 39 (Sherry):  
 Yeah. So it was pretty freaky, and this carried on a few more questions. And at the end of the third or fourth question, that was enough for my boys. My younger son literally went over to the little stuffed animal, picked it up, and wrenched it across to the other side of the room, and it shattered, and a few little the feathers came out.
 
 [01:31:03] Art Bell:  
 Very smart child.
 
-[01:31:05] Caller 38 (Peter and Sherry):  
+[01:31:05] Caller 39 (Sherry):  
 Yeah, so I had a ended up with a possessed stuffed animal in my home.
 
 [01:31:10] Art Bell:  
@@ -2639,61 +2639,61 @@ I'm going to say it's a true story, but most likely a defective item.
 [01:31:54] Art Bell:  
 Yeah. All right. Well. All right. So is it truth or trash, caller?
 
-[01:31:58] Caller 38 (Peter and Sherry):  
+[01:31:58] Caller 39 (Sherry):  
 That's an absolutely true story.
 
 [01:32:00] Art Bell:  
 A true story. Can you quack it out once more for us?
 
-[01:32:04] Caller 38 (Peter and Sherry):  
+[01:32:04] Caller 39 (Sherry):  
 You want all three songs?
 
 [01:32:05] Art Bell:  
 Well, not all three. No, I just.
 
-[01:32:07] Caller 38 (Peter and Sherry):  
+[01:32:07] Caller 39 (Sherry):  
 Quack quack quack quack quack quack quack quack quack quack quack quack.
 
 [01:32:11] Art Bell:  
 That'll do. Thank you very much. All right, that was in the spirit of exactly what I want. Let's go to Frank, wherever Frank is. It's your turn.
 
-[01:32:26] Caller 39 (Frank):  
+[01:32:26] Caller 40 (Frank):  
 Yes, hello, Art Bell.
 
 [01:32:27] Art Bell:  
 Hi.
 
-[01:32:28] Caller 39 (Frank):  
+[01:32:28] Caller 40 (Frank):  
 I'm calling from Denver.
 
 [01:32:29] Art Bell:  
 Excellent.
 
-[01:32:31] Caller 39 (Frank):  
+[01:32:31] Caller 40 (Frank):  
 Any more room for jury members tonight? A little bit late for that.
 
 [01:32:35] Art Bell:  
 No, I could form another jury, but I mean I kind of like this jury. They have a sense of humor.
 
-[01:32:40] Caller 39 (Frank):  
+[01:32:40] Caller 40 (Frank):  
 Well, hey, I tell you, I would contribute. I'm pretty fair, and I've heard all your normal stories.
 
 [01:32:46] Art Bell:  
 You don't have to sell yourself as a juror. Do you have a story though?
 
-[01:32:50] Caller 39 (Frank):  
+[01:32:50] Caller 40 (Frank):  
 Ah, yes, I actually do. So, when I was about 18, I went to Deadwood out in South Dakota.
 
 [01:32:57] Art Bell:  
 Oh yes.
 
-[01:32:58] Caller 39 (Frank):  
+[01:32:58] Caller 40 (Frank):  
 A family trip, and when I was out there, my parents decided to stay in this old casino type of hotel, and it was a very old place. And you know, I grew up watching horror films and whatnot, so naturally, I was a bit nervous, as I am right now. You know, once again, I'm a huge fan. I've been listening since I've been six years old.
 
 [01:33:19] Art Bell:  
 Wow, and what 90 now?
 
-[01:33:24] Caller 39 (Frank):  
+[01:33:24] Caller 40 (Frank):  
 So I'm there at the hotel, and my, you know, I'm underage, so my parents go gambling, and they're like, "Well, you can go on up to the hotel and wait for us up there." So give me the key. I go up to the hotel, and our room's at the very end of this long hallway. And I'm walking down the hallway, have the key in my hand, and find the door. The key number matches the door, so I start to put the key into the door, turn it. It won't go in. And at the very same time,
 
 [01:33:54] Art Bell:  
@@ -2705,31 +2705,31 @@ Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA.
 [01:34:24] Art Bell:  
 Well, there you have it. All right, let us bring back our caller. Hi there. You had a key in your hand, I believe, and were headed for the door.
 
-[01:34:32] Caller 39 (Frank):  
+[01:34:32] Caller 40 (Frank):  
 Yes, Art Bell. Really quick, in case anyone's just now tuning in. Very short recap. I was out in Deadwood, stayed in an old hotel. I'm on a family vacation with my parents, so yes, I'm in an old casino hotel. You know, my parents are gambling. They give me the key and they say, "Hey, go on up to the room. You know, we'll be up there later." So, I find the room number. It's at the very end of a very long hallway, and you know, I have the key in my hand. It matches the room number, so I'm there with the key and I insert it into the door. It's not going in, and at the same time, you know, I'm struggling trying to get it in. It's not going in. At the very end of the hallway, I look to my right at the very end of the hallway, and I see a bluish orb floating mid in the air, just kind of floating there, kind of moving almost like in a circular, but kind of like in a random type of way.
 
 [01:35:27] Art Bell:  
 Yeah.
 
-[01:35:28] Caller 39 (Frank):  
+[01:35:28] Caller 40 (Frank):  
 I'm feeling extremely fearful. I start nervously, you know, shaking, sweating. Million thoughts are shooting through my head, and you know, then it just in an instant it just goes away. The second that it goes away, the key goes right into the door, and I get into the room.
 
 [01:35:47] Art Bell:  
 Okay.
 
-[01:35:48] Caller 39 (Frank):  
+[01:35:48] Caller 40 (Frank):  
 And once I got into the room, you know, I was so freaked out. I ran back downstairs and waited for my parents, and then I slept in the car that night.
 
 [01:35:57] Art Bell:  
 Pretty interesting, but it's very hard for a jury to judge something like that-a blue-a blue orb.
 
-[01:36:04] Caller 39 (Frank):  
+[01:36:04] Caller 40 (Frank):  
 Sure, yeah, you know, it's maybe one of the jury members had a similar experience or you know something like that.
 
 [01:36:11] Art Bell:  
 I think that's the only thing that's going to help you. All right, let me find out. Let's see who we've got here. We've got most of our jury left. I think we've got a new jury member from Kirkfield, Ontario. Is that correct?
 
-[01:36:28] Caller 40 (Terry):  
+[01:36:28] Caller 41 (Terry):  
 That's correct, Art.
 
 [01:36:29] Art Bell:  
@@ -2753,13 +2753,13 @@ Some weird remote time.
 [01:36:53] Art Bell:  
 I think we lost Diane, and so our new juror is
 
-[01:36:58] Caller 40 (Terry):  
+[01:36:58] Caller 41 (Terry):  
 Terry.
 
 [01:36:59] Art Bell:  
 Terry. And what do you think, Terry?
 
-[01:37:03] Caller 40 (Terry):  
+[01:37:03] Caller 41 (Terry):  
 I like the way he delivered the story. It sounded very matter of factly, and he presented it very well. I bought it. I say it's true.
 
 [01:37:14] Art Bell:  
@@ -2771,79 +2771,79 @@ Yes, sir. I'm going to say trash. The part about him sleeping in the car is what
 [01:37:25] Art Bell:  
 Gotcha. All right. Well. So. Fair enough. Now the truth, please.
 
-[01:37:33] Caller 39 (Frank):  
+[01:37:33] Caller 40 (Frank):  
 Yes, absolutely true, 100%. I, as I said, I was about, let's see, 16, 17 when that happened.
 
 [01:37:41] Art Bell:  
 Okay, good enough. I appreciate the answer, thank you. And let's see if I can straighten everything out here. This has been tough tonight because I expected to do it sort of an opposite way from this. Nevertheless, let us proceed with Marvin. Hello, Marvin.
 
-[01:37:59] Caller 41 (Marvin):  
+[01:37:59] Caller 42 (Marvin):  
 Hello, Art.
 
 [01:38:00] Art Bell:  
 Marvin, you sound very far away from your computer, and it's hard, hard to hear you.
 
-[01:38:05] Caller 41 (Marvin):  
+[01:38:05] Caller 42 (Marvin):  
 I'm using a headset.
 
 [01:38:07] Art Bell:  
 Pardon me?
 
-[01:38:08] Caller 41 (Marvin):  
+[01:38:08] Caller 42 (Marvin):  
 I'm using a headset.
 
 [01:38:09] Art Bell:  
 Now you sound good, Marvin.
 
-[01:38:11] Caller 41 (Marvin):  
+[01:38:11] Caller 42 (Marvin):  
 Okay. Well, I've got a story.
 
 [01:38:16] Art Bell:  
 Okay.
 
-[01:38:18] Caller 41 (Marvin):  
+[01:38:18] Caller 42 (Marvin):  
 Now this happened about 13 years ago, and I had gotten sick with, you know, my doctor diagnosed me as having some kind of pneumonia.
 
 [01:38:33] Art Bell:  
 Okay.
 
-[01:38:34] Caller 41 (Marvin):  
+[01:38:34] Caller 42 (Marvin):  
 And after I had been home for about, oh, I guess, two weeks or so, I went to bed, and then I guess, I had a kind of a dream or kind of a vision.
 
 [01:38:52] Art Bell:  
 Okay. Again, this is going to be very hard for people to judge.
 
-[01:38:56] Caller 41 (Marvin):  
+[01:38:56] Caller 42 (Marvin):  
 But there is a real living element to it.
 
 [01:39:00] Art Bell:  
 All right.
 
-[01:39:01] Caller 41 (Marvin):  
+[01:39:01] Caller 42 (Marvin):  
 And what happened was, is I saw strange robed figures, very tall, but they didn't really seem human. And they were playing some kind of game using stones with symbols carved on them. And there was a giant octagonal kind of, I guess, board on the floor wherever they were at. And they were playing this game, and I was watching them do it. And they were moving these stones, but gradually the symbols on them turned to characters I could recognize, just plain English text. And it said, "You shall not die here." And I woke up from that dream, and I wasn't really sure what it was about. But the next day, my illness got worse, and my parents actually drove me to the hospital. And it was at Beaumont Hospital, and the lobby in that hospital. When I looked up at the ceiling from the wheelchair they had me in, that ceiling, and I'd never been there before, but that ceiling was the room was roughly octagonally shaped, and had black and white tiles. And looking up at that, I felt a lot better. I felt like I was in the right place, and I was in that hospital for actually a whole month, and actually underwent a lung surgery there, which still frightened me nonetheless. But I felt that I had something going for me, and I actually pulled through.
 
 [01:40:37] Art Bell:  
 What was wrong with you? Why did you need lung surgery?
 
-[01:40:42] Caller 41 (Marvin):  
+[01:40:42] Caller 42 (Marvin):  
 I had too much fluid in my lungs.
 
 [01:40:44] Art Bell:  
 Not good.
 
-[01:40:44] Caller 41 (Marvin):  
+[01:40:44] Caller 42 (Marvin):  
 They put a chest tube in.
 
 [01:40:46] Art Bell:  
 And so your dream was you'd be okay, and the answer was you were okay.
 
-[01:40:50] Caller 41 (Marvin):  
+[01:40:50] Caller 42 (Marvin):  
 Yes.
 
 [01:40:51] Art Bell:  
 After a month and a half.
 
-[01:40:52] Caller 41 (Marvin):  
+[01:40:52] Caller 42 (Marvin):  
 And I connected what I saw in that dream with what I saw in that lobby on the ceiling.
 
 [01:40:59] Art Bell:  
@@ -2861,13 +2861,13 @@ Sounds like the good stuff kicked in, so I'm going to say it's true.
 [01:41:28] Art Bell:  
 Terry.
 
-[01:41:30] Caller 40 (Terry):  
+[01:41:30] Caller 41 (Terry):  
 I have concerns about his oxygen level to his brain at the time. I'm going to call trash.
 
 [01:41:35] Art Bell:  
 Trash.
 
-[01:41:35] Caller 40 (Terry):  
+[01:41:35] Caller 41 (Terry):  
 Okay.
 
 [01:41:38] Art Bell:  
@@ -2879,25 +2879,25 @@ I'll say it's true, but I'm sure it was a hallucination.
 [01:41:45] Art Bell:  
 Well. Okay. All right. So what say you, caller?
 
-[01:41:50] Caller 41 (Marvin):  
+[01:41:50] Caller 42 (Marvin):  
 From my perspective, at least, it did happen, and I've.
 
 [01:41:55] Art Bell:  
 Okay. So you're saying it's true.
 
-[01:41:57] Caller 41 (Marvin):  
+[01:41:57] Caller 42 (Marvin):  
 Yes.
 
 [01:41:57] Art Bell:  
 Okay. All right. Thank you very much for the call and take care. From your perspective, it happened. Interesting. Hello, Scott.
 
-[01:42:06] Caller 42 (Scott):  
+[01:42:06] Caller 43 (Scott):  
 Hey, Art. How's it going?
 
 [01:42:07] Art Bell:  
 It's going well. Do you have a story?
 
-[01:42:09] Caller 42 (Scott):  
+[01:42:09] Caller 43 (Scott):  
 Hello, jury. I've got a nice story for you.
 
 [01:42:11] Caller 21 (Sharon):  
@@ -2906,25 +2906,25 @@ Hello, Scott.
 [01:42:13] Art Bell:  
 All right, go ahead.
 
-[01:42:14] Caller 42 (Scott):  
+[01:42:14] Caller 43 (Scott):  
 All right. 1973. I got my first job in radio.
 
 [01:42:19] Art Bell:  
 Mm-hmm.
 
-[01:42:19] Caller 42 (Scott):  
+[01:42:19] Caller 43 (Scott):  
 I was at it for several months and was driving in to do the morning shift, 5 a.m. to 9 a.m. And about 10 minutes before I got to the station, the radio went dead. And I checked the radio, and all the other stations were coming in okay. So I switched back to our station. Still nothing. So, like I say, I'm 10 minutes out from the station. I pull into the little parking lot, go into the building, and there, lying in the hallway, is the overnight guy, dead.
 
 [01:42:51] Art Bell:  
 Oh my God!
 
-[01:42:52] Caller 42 (Scott):  
+[01:42:52] Caller 43 (Scott):  
 So, self-inflicted gunshot wound.
 
 [01:42:54] Art Bell:  
 Uh huh.
 
-[01:42:55] Caller 42 (Scott):  
+[01:42:55] Caller 43 (Scott):  
 And I walk into the studio to pick up the phone and call the cops, and I look down on the desk at the program log, and the final entry, which coincided with the time the radio went dead, was suicide.
 
 [01:43:12] Art Bell:  
@@ -2942,22 +2942,22 @@ I'll say it's a true story just because crazy things have been happening with pe
 [01:43:43] Art Bell:  
 They have, and very recently too. Terry.
 
-[01:43:46] Caller 40 (Terry):  
+[01:43:46] Caller 41 (Terry):  
 Yep. I'd like to ask Scott a question.
 
 [01:43:49] Art Bell:  
 Okay, go ahead.
 
-[01:43:51] Caller 40 (Terry):  
+[01:43:51] Caller 41 (Terry):  
 Scott, what is an Arbitron?
 
-[01:43:55] Caller 42 (Scott):  
+[01:43:55] Caller 43 (Scott):  
 Arbitron is a company in I think Hyattsville or Beltsville, Maryland, that does the ratings for radio stations.
 
 [01:44:03] Art Bell:  
 Good one. All right, Terry.
 
-[01:44:05] Caller 40 (Terry):  
+[01:44:05] Caller 41 (Terry):  
 Okay, I'll say true.
 
 [01:44:08] Art Bell:  
@@ -2969,13 +2969,13 @@ I'm going to say trash because I would find it hard to believe there's no other 
 [01:44:18] Art Bell:  
 Well, no, wait a minute. It was the overnight guy. All right. Well, anyway, trash it is. All right, Scott. Time for the truth.
 
-[01:44:26] Caller 42 (Scott):  
+[01:44:26] Caller 43 (Scott):  
 Well, Art and three quarters of the panel, I am happy to say I got you guys, but not the last guy. Strangely enough, actually, the station was about 40 miles outside of DC in the suburbs back in '73, so there wouldn't have been anybody overnights. But that story actually did happen at another place.
 
 [01:44:48] Art Bell:  
 Well, that's all right. You know, you're allowed to lie. That's the whole point of this thing.
 
-[01:44:53] Caller 42 (Scott):  
+[01:44:53] Caller 43 (Scott):  
 I thought I'd spring it on you guys, and I was three quarters of the way successful.
 
 [01:44:57] Art Bell:  
@@ -2987,49 +2987,49 @@ The clock strikes twelve, and Midnight in the Desert is pounding packets your wa
 [01:45:59] Art Bell:  
 By the way, I'm sorry, we lost one of our jury members earlier. She wanted to tell a story, so she probably split. I think it was Diane to try and tell a story instead. So if I see Diane calling, I'll try and get her as quickly as I can. In the meantime, let's give a shot. Let's try Jim. Hello, Jim.
 
-[01:46:22] Caller 43 (Jim):  
+[01:46:22] Caller 44 (Jim):  
 Hey, Art. I'm calling from Washington D.C. I've got a story for you.
 
 [01:46:25] Art Bell:  
 Absolutely, go ahead.
 
-[01:46:28] Caller 43 (Jim):  
+[01:46:28] Caller 44 (Jim):  
 My first wife and I, we lived in a house on top of the hill next to Arlington Cemetery here, and there were some nights when she seemed to be harassed by these unseen energies. She would like sit up in bed and swat at them and yell at them, and it was a fairly common occurrence. And one night, just after I'd gone to bed, she was already asleep. She sat up, started yelling at them, swatting at them like that, and she was completely unresponsive to me. I couldn't get her to stop or, you know, acknowledge me or anything.
 
 [01:46:59] Art Bell:  
 You couldn't see a thing.
 
-[01:47:00] Caller 43 (Jim):  
+[01:47:00] Caller 44 (Jim):  
 I didn't see a thing.
 
 [01:47:01] Art Bell:  
 All right.
 
-[01:47:03] Caller 43 (Jim):  
+[01:47:03] Caller 44 (Jim):  
 So that evening, I'd been reading a book that offered techniques for protecting yourself from malevolent energies, and the author spoke of visualizing a white light and surrounding yourself with it and expanding it to push these things away.
 
 [01:47:16] Art Bell:  
 Heard about that? Yep.
 
-[01:47:17] Caller 43 (Jim):  
+[01:47:17] Caller 44 (Jim):  
 So I closed my eyes and I started the process. I started to visualize the white light, and when I felt that I was surrounded with that, I expanded it to surround the entire bed. Then I further increased it to engulf the entire house, and it was at precisely this point she turns at me and grabs my arm and yells, "What did you do?". I said, "What do you mean?". She said, "You put something around the house!".
 
 [01:47:43] Art Bell:  
 Really?
 
-[01:47:43] Caller 43 (Jim):  
+[01:47:43] Caller 44 (Jim):  
 I almost had a heart attack.
 
 [01:47:45] Art Bell:  
 Yes.
 
-[01:47:46] Caller 43 (Jim):  
+[01:47:46] Caller 44 (Jim):  
 I was doing this only in my mind. I had never mentioned the technique to her at all before.
 
 [01:47:51] Art Bell:  
 Wow.
 
-[01:47:52] Caller 43 (Jim):  
+[01:47:52] Caller 44 (Jim):  
 And the next day she had no recollection of what had happened.
 
 [01:47:56] Art Bell:  
@@ -3047,7 +3047,7 @@ I'm going to say it's true as well.
 [01:48:21] Art Bell:  
 All right, that's two. Terry.
 
-[01:48:25] Caller 40 (Terry):  
+[01:48:25] Caller 41 (Terry):  
 There's just a little bit too much coincidence in the whole story. I'm going to say trash.
 
 [01:48:31] Art Bell:  
@@ -3065,61 +3065,61 @@ Since Arlington was originally owned by Robert E. Lee, it might have been the gh
 [01:48:46] Art Bell:  
 All right. All right. So there you have it. One, two, three truths. What's the absolute truth, please?
 
-[01:48:53] Caller 43 (Jim):  
+[01:48:53] Caller 44 (Jim):  
 Art, I've been wanting to tell you this story on the air for close to 20 years now. It's absolutely true.
 
 [01:48:58] Art Bell:  
 Wow. Wow. All right. Well, no matter how you look at it, it's a cool story. You were doing that in your mind, and what a story. Excellent. All right. Let's go to. I think it's Jim. If he's there. Are you there, Jim? No, he's not. Let's go to Rob. Hello, Rob.
 
-[01:49:22] Caller 44 (Rob):  
+[01:49:22] Caller 45 (Rob):  
 Hi. Hi. I'm calling from the land of the midnight sun in Anchorage, Alaska.
 
 [01:49:26] Art Bell:  
 Way up north.
 
-[01:49:28] Caller 44 (Rob):  
+[01:49:28] Caller 45 (Rob):  
 Yep. And my story is this. So when I was 16 or 17, I lived with my mom and dad along with my whole family. My older sister used to get really bad nightmares, and she used to sleepwalk very, very bad.
 
 [01:49:42] Art Bell:  
 Right.
 
-[01:49:43] Caller 44 (Rob):  
+[01:49:43] Caller 45 (Rob):  
 She would have dreams that she was at work. And she would act out her work. She was even like a pirate queen one time, and she was shouting, "Burn them all!" and laughing maniacally. But one night, she was on a love seat, crouching because we were trying to get her to, you know, calm down. And she jumped 20 feet from the middle of the room up onto this professional speaker system that we had.
 
 [01:50:13] Art Bell:  
 20 feet.
 
-[01:50:15] Caller 44 (Rob):  
+[01:50:15] Caller 45 (Rob):  
 Yep.
 
 [01:50:15] Art Bell:  
 My God.
 
-[01:50:16] Caller 44 (Rob):  
+[01:50:16] Caller 45 (Rob):  
 Straight up.
 
 [01:50:16] Art Bell:  
 So straight up to a speaker system.
 
-[01:50:20] Caller 44 (Rob):  
+[01:50:20] Caller 45 (Rob):  
 Yep. I'm. Well, it wasn't. It wasn't straight up. It was over and up.
 
 [01:50:24] Art Bell:  
 Over and up, but a total of twenty feet.
 
-[01:50:27] Caller 44 (Rob):  
+[01:50:27] Caller 45 (Rob):  
 Yep. The speaker system was about. Yeah, it was crazy. The speaker system was about five feet off the ground. So she was up and over.
 
 [01:50:39] Art Bell:  
 Good thing you didn't have surround sound. So that's a true story. You're telling me that's a true story, right? How do you think the jury will see that? A 20-foot jump is like superhuman. Is there?
 
-[01:50:52] Caller 44 (Rob):  
+[01:50:52] Caller 45 (Rob):  
 I have to say that that story is actually not true. It is. It was only ten feet, but it was pretty impressive.
 
 [01:51:00] Art Bell:  
 You shouldn't have told me that. You just spoiled. We didn't even check with the jury yet.
 
-[01:51:05] Caller 44 (Rob):  
+[01:51:05] Caller 45 (Rob):  
 Oh.
 
 [01:51:05] Art Bell:  
@@ -3137,13 +3137,13 @@ Your sister, you said, slept walk a lot. So you said just a moment ago you're tr
 [01:51:25] Art Bell:  
 Yeah.
 
-[01:51:26] Caller 44 (Rob):  
+[01:51:26] Caller 45 (Rob):  
 Well, I know that, but we would we were really afraid that she was gonna hurt herself because there was a couple times she was like heading to work and she grabbed the grabbed her keys and was starting to go out the door. So we were we're mainly just trying to keep her corralled.
 
 [01:51:42] Art Bell:  
 And she actually jumped ten feet.
 
-[01:51:44] Caller 44 (Rob):  
+[01:51:44] Caller 45 (Rob):  
 It was ten feet.
 
 [01:51:47] Caller 21 (Sharon):  
@@ -3158,7 +3158,7 @@ I'm going to say trash because, I mean, no one can jump ten feet.
 [01:52:01] Art Bell:  
 No one. That's right. Terry.
 
-[01:52:04] Caller 40 (Terry):  
+[01:52:04] Caller 41 (Terry):  
 Ah, gosh, Rob, it sounds like nobody had a measuring tape that night. Can't quite decide. I'm going to have to, I'm going to have to say trash.
 
 [01:52:14] Art Bell:  
@@ -3167,7 +3167,7 @@ Trash. All right, that's three trash. And Ed.
 [01:52:18] Caller 24 (Ed):  
 Quick question. How many stories was the home you lived in?
 
-[01:52:22] Caller 44 (Rob):  
+[01:52:22] Caller 45 (Rob):  
 Just one.
 
 [01:52:22] Caller 24 (Ed):  
@@ -3176,109 +3176,109 @@ It was just a one story. I'm going to say trash as well.
 [01:52:26] Art Bell:  
 All right, thoroughly, completely trashed. Now, the real truth is or isn't ten feet.
 
-[01:52:33] Caller 44 (Rob):  
+[01:52:33] Caller 45 (Rob):  
 It was ten feet over. She jumped. It was the weirdest thing that I have ever seen, and she landed right on top of this of the speaker and perched there. It was one of the craziest things I've seen in my life.
 
 [01:52:47] Art Bell:  
 For real, true, huh?
 
-[01:52:48] Caller 44 (Rob):  
+[01:52:48] Caller 45 (Rob):  
 For real, true.
 
 [01:52:49] Art Bell:  
 All right, buddy. Thank you very much for the call and the story. I too had a sister that sleepwalked, and while you don't you're not supposed to wake them up. Indeed, they can do damage. I mean, something bad can happen. So I kind of get it, but ten feet up onto a speaker, holy moly! Let's try. I think it's Mike. Is that right?
 
-[01:53:14] Caller 45 (Mike):  
+[01:53:14] Caller 46 (Mike):  
 That's correct, Art.
 
 [01:53:15] Art Bell:  
 Hello, Mike. Do you have a story?
 
-[01:53:18] Caller 45 (Mike):  
+[01:53:18] Caller 46 (Mike):  
 I do.
 
 [01:53:19] Art Bell:  
 Good.
 
-[01:53:21] Caller 45 (Mike):  
+[01:53:21] Caller 46 (Mike):  
 Eight years ago, I had a cyst, and it was, let's say -
 
 [01:53:29] Art Bell:  
 Where? Can I -
 
-[01:53:30] Caller 45 (Mike):  
+[01:53:30] Caller 46 (Mike):  
 An unmentionable reason.
 
 [01:53:32] Art Bell:  
 It was in a what?
 
-[01:53:34] Caller 45 (Mike):  
+[01:53:34] Caller 46 (Mike):  
 Unmentionable reason.
 
 [01:53:35] Art Bell:  
 Unmentionable. Okay, a cyst in a bad place. Yeah, we get it.
 
-[01:53:39] Caller 45 (Mike):  
+[01:53:39] Caller 46 (Mike):  
 Okay. They're called pilonidal cysts.
 
 [01:53:42] Art Bell:  
 How big? How big was this cyst?
 
-[01:53:45] Caller 45 (Mike):  
+[01:53:45] Caller 46 (Mike):  
 Oh, about the size of three thumbs.
 
 [01:53:49] Art Bell:  
 That's a big cyst.
 
-[01:53:51] Caller 45 (Mike):  
+[01:53:51] Caller 46 (Mike):  
 I couldn't sit down. I couldn't sleep, and I went and had it removed.
 
 [01:53:57] Art Bell:  
 Uh huh.
 
-[01:53:58] Caller 45 (Mike):  
+[01:53:58] Caller 46 (Mike):  
 I woke up from anesthesia. And the doctor came in and said, "Well, we got some news for you." He said they got it all, and all was good, but they found teeth, hair,
 
 [01:54:12] Art Bell:  
 My God!
 
-[01:54:13] Caller 45 (Mike):  
+[01:54:13] Caller 46 (Mike):  
 And a small bit of brain matter.
 
 [01:54:15] Art Bell:  
 Oh my God.
 
-[01:54:16] Caller 45 (Mike):  
+[01:54:16] Caller 46 (Mike):  
 Yeah.
 
 [01:54:17] Art Bell:  
 For real, huh? Okay. All right.
 
-[01:54:20] Caller 45 (Mike):  
+[01:54:20] Caller 46 (Mike):  
 No, there's more.
 
 [01:54:22] Art Bell:  
 Okay, go ahead.
 
-[01:54:25] Caller 45 (Mike):  
+[01:54:25] Caller 46 (Mike):  
 We did some DNA testing on it.
 
 [01:54:27] Art Bell:  
 Yes.
 
-[01:54:28] Caller 45 (Mike):  
+[01:54:28] Caller 46 (Mike):  
 And found out it was my twin.
 
 [01:54:33] Art Bell:  
 Boy, we had one other story like this, sort of.
 
-[01:54:37] Caller 45 (Mike):  
+[01:54:37] Caller 46 (Mike):  
 Yeah. And we actually had it buried in the family plot.
 
 [01:54:40] Art Bell:  
 Oh my God.
 
-[01:54:42] Caller 45 (Mike):  
+[01:54:42] Caller 46 (Mike):  
 It was horrible.
 
 [01:54:43] Art Bell:  
@@ -3296,13 +3296,13 @@ How long had it been there? Yes.
 [01:55:02] Caller 21 (Sharon):  
 Yes.
 
-[01:55:04] Caller 45 (Mike):  
+[01:55:04] Caller 46 (Mike):  
 Well, it didn't really start bothering me until you know it was a couple months where it really got really bad. But I mean, I'm guessing it's been in there since I was born.
 
 [01:55:12] Caller 21 (Sharon):  
 Okay. If you wouldn't notice it, like prior to it beginning to hurt you didn't notice it at all prior to this pain.
 
-[01:55:24] Caller 45 (Mike):  
+[01:55:24] Caller 46 (Mike):  
 Honestly, I thought it was just part of my tailbone.
 
 [01:55:29] Art Bell:  
@@ -3311,7 +3311,7 @@ Yeah.
 [01:55:29] Caller 21 (Sharon):  
 Part of your tailbone.
 
-[01:55:30] Caller 45 (Mike):  
+[01:55:30] Caller 46 (Mike):  
 Yeah.
 
 [01:55:31] Caller 21 (Sharon):  
@@ -3326,13 +3326,13 @@ I'm going to say that it's true. It could happen.
 [01:55:41] Art Bell:  
 Hate to think of teeth in there though. All right, Terry.
 
-[01:55:46] Caller 40 (Terry):  
+[01:55:46] Caller 41 (Terry):  
 Well, he does have the cyst in the right location. It would be at the tailbone. I'm just trying to decide if the rest of it is true. And I'm going to give him the benefit of the doubt.
 
 [01:55:59] Art Bell:  
 True. All right, Ed.
 
-[01:56:00] Caller 40 (Terry):  
+[01:56:00] Caller 41 (Terry):  
 True.
 
 [01:56:01] Caller 24 (Ed):  
@@ -3344,13 +3344,13 @@ All right, let's find out what's for real and what's not, Mike. It's time for th
 [01:56:16] Caller 21 (Sharon):  
 Oh no!
 
-[01:56:18] Caller 45 (Mike):  
+[01:56:18] Caller 46 (Mike):  
 Is it so much trash?
 
 [01:56:20] Art Bell:  
 It's trash?
 
-[01:56:23] Caller 45 (Mike):  
+[01:56:23] Caller 46 (Mike):  
 It's trash.
 
 [01:56:24] Art Bell:  
@@ -3368,73 +3368,73 @@ Good on you, Ed.
 [01:56:34] Art Bell:  
 All right, everybody, hold on. We might have time to do. Let's go here. Hello there, Ryan, I believe.
 
-[01:56:43] Caller 46 (Ryan):  
+[01:56:43] Caller 47 (Ryan):  
 Hey, Art, how's it going?
 
 [01:56:44] Art Bell:  
 It's going well, Ryan. Where are you?
 
-[01:56:46] Caller 46 (Ryan):  
+[01:56:46] Caller 47 (Ryan):  
 I'm in Mount Pleasant, North Carolina.
 
 [01:56:48] Art Bell:  
 Excellent. Okay. Well, the jury listens.
 
-[01:56:51] Caller 46 (Ryan):  
+[01:56:51] Caller 47 (Ryan):  
 Okay. About 20 years ago, I lived in Raleigh, North Carolina, and I'm a musician, but I was working in a sign shop at the time, and this guy walked in one day, and he asked, "How big can you make signs?" And I mean, that's a really general question. I'm like, "Well, I don't know how big you need to make it." And he's like, "Well, I've got kind of an odd request." I said, "Okay, well, what is it?" He says, "I want to communicate with aliens, and I want to make some symbols that'll go on the side of a mountain." And he had my attention immediately.
 
 [01:57:37] Art Bell:  
 I'm sure.
 
-[01:57:37] Caller 46 (Ryan):  
+[01:57:37] Caller 47 (Ryan):  
 And I'm like, "Okay, well, I gave him a couple of suggestions. I was like, ' Look, man, you know, if you're you know really wanting to do this, we can come up with a way to make it happen. How big do you want to go? And he's like, well, I was thinking 100, 150 feet per character.
 
 [01:57:56] Art Bell:  
 Right.
 
-[01:57:57] Caller 46 (Ryan):  
+[01:57:57] Caller 47 (Ryan):  
 And I'm like, well, what kind of characters are you gonna make to communicate with aliens?
 
 [01:58:04] Art Bell:  
 Right.
 
-[01:58:04] Caller 46 (Ryan):  
+[01:58:04] Caller 47 (Ryan):  
 He was like, well, I've got some symbols.
 
 [01:58:08] Art Bell:  
 Okay.
 
-[01:58:09] Caller 46 (Ryan):  
+[01:58:09] Caller 47 (Ryan):  
 I'm like, okay, fair enough. And you know, I couldn't spend that much time with it. So we talked a little more about how we would actually fabricate these things. He thanked me and went on his way. And over the years, you know, I've thought about it here, there, and you know, just briefly, it'll pop into my head and whatnot. Well. The more I think about it, I remember what the guy sounded like. I remember what the guy looked like. I think it was Dr. Steven Greer.
 
 [01:58:43] Art Bell:  
 Oh, really? Dr. Steven Greer, the Dr. Steven Greer, we interview from time to time here.
 
-[01:58:50] Caller 46 (Ryan):  
+[01:58:50] Caller 47 (Ryan):  
 Exactly. He's from North Carolina.
 
 [01:58:53] Art Bell:  
 Right?
 
-[01:58:55] Caller 46 (Ryan):  
+[01:58:55] Caller 47 (Ryan):  
 He was going to do this in the Appalachian Mountains.
 
 [01:58:57] Art Bell:  
 Cool. Might be something Dr. Greer would have done too.
 
-[01:59:01] Caller 46 (Ryan):  
+[01:59:01] Caller 47 (Ryan):  
 And yeah, I mean, it sounds like the kind of thing he would do.
 
 [01:59:05] Art Bell:  
 It really does. I and you've seen photographs of Dr. Greer since, I presume.
 
-[01:59:10] Caller 46 (Ryan):  
+[01:59:10] Caller 47 (Ryan):  
 Oh, yeah, absolutely. And
 
 [01:59:12] Art Bell:  
 So, are you suggesting to us that it was in fact Dr. Greer?
 
-[01:59:17] Caller 46 (Ryan):  
+[01:59:17] Caller 47 (Ryan):  
 I so I think so.
 
 [01:59:20] Art Bell:  
@@ -3452,7 +3452,7 @@ To initiate a dialogue sequence with Art Bell, please coordinate your phalanges 
 [02:00:21] Art Bell:  
 Technology. Okay, so unfortunately, unless he calls back, we lost Ryan. I'm sorry about that, Ryan. Although it sounded as though there's Ryan. There's Ryan. Good. Hello, Ryan. Hello, hello, Ryan.
 
-[02:00:40] Caller 46 (Ryan):  
+[02:00:40] Caller 47 (Ryan):  
 I'm back.
 
 [02:00:40] Art Bell:  
@@ -3479,13 +3479,13 @@ It does, Terry.
 [02:01:25] Caller 23 (Lewis):  
 It does. Kind of weird. Okay.
 
-[02:01:28] Caller 40 (Terry):  
+[02:01:28] Caller 41 (Terry):  
 I think this is a masterfully constructed lie.
 
 [02:01:33] Art Bell:  
 Okay.
 
-[02:01:35] Caller 40 (Terry):  
+[02:01:35] Caller 41 (Terry):  
 He's crafted it so well, and he's got you to buy in on it, kind of on a personal level. Yeah, you're right. You might know, and everything. I'm going to say, I'm going to say trash.
 
 [02:01:44] Art Bell:  
@@ -3497,67 +3497,67 @@ I'm going to say trash as well, because I would have been like, sure, I can buil
 [02:01:51] Art Bell:  
 All right. Well, then that splits the jury right down the middle. So Ryan, the truth, please.
 
-[02:01:59] Caller 46 (Ryan):  
+[02:01:59] Caller 47 (Ryan):  
 I swear to God, it happened.
 
 [02:02:01] Art Bell:  
 It okay.
 
-[02:02:02] Caller 46 (Ryan):  
+[02:02:02] Caller 47 (Ryan):  
 Oh yes. With a caveat.
 
 [02:02:05] Art Bell:  
 Yes.
 
-[02:02:06] Caller 46 (Ryan):  
+[02:02:06] Caller 47 (Ryan):  
 It was 20 years ago.
 
 [02:02:08] Art Bell:  
 Huh.
 
-[02:02:08] Caller 46 (Ryan):  
+[02:02:08] Caller 47 (Ryan):  
 And I've you know I've seen his movie. I've seen some clips of him on YouTube.
 
 [02:02:15] Art Bell:  
 Yes.
 
-[02:02:15] Caller 46 (Ryan):  
+[02:02:15] Caller 47 (Ryan):  
 It could be my brain.
 
 [02:02:17] Art Bell:  
 All right. All right. Well, look, I'll settle this once and for all because I'm going to have him on the show and I will ask him. Okay.
 
-[02:02:23] Caller 46 (Ryan):  
+[02:02:23] Caller 47 (Ryan):  
 Please do.
 
 [02:02:23] Art Bell:  
 All right.
 
-[02:02:23] Caller 46 (Ryan):  
+[02:02:23] Caller 47 (Ryan):  
 That'd be great.
 
 [02:02:24] Art Bell:  
 All right. All right, jury. Thank you. Hold on, jury. And we will get back to you. In the meantime, I think we will go to Amy. Are you there?
 
-[02:02:34] Caller 47 (Amy):  
+[02:02:34] Caller 48 (Amy):  
 Hi, Art. It's Amy. It's the haunted skeptic. How are you?
 
 [02:02:38] Art Bell:  
 I'm fine. Fine, Amy. Do you have a story for us?
 
-[02:02:40] Caller 47 (Amy):  
+[02:02:40] Caller 48 (Amy):  
 I yes, I do. I wow, I get really nervous thinking about this story because it happened about five years ago.
 
 [02:02:47] Art Bell:  
 Okay.
 
-[02:02:48] Caller 47 (Amy):  
+[02:02:48] Caller 48 (Amy):  
 I was out on a road trip with my girlfriend. We were doing this great American road trip through the Southwest. It was wonderful, brilliant. But we were on our way back home and we were taking this route through West Texas and we had some car trouble, so it was getting late, it was really late in the day, and as you probably know, it's like there's no cellular reception out there in West Texas in a lot of places. It's really spotty.
 
 [02:03:12] Art Bell:  
 Right, every time, even in movies, when people get in trouble and monsters and bad people come, there's never cell reception, never.
 
-[02:03:20] Caller 47 (Amy):  
+[02:03:20] Caller 48 (Amy):  
 I know, right? Well, I've driven plenty of places. I am a road trip queen. I love my road trips. I've hardly ever had like any issues going out on road trips or anything. But back to the story. So started having some car trouble, and we had like no cellular reception, and it was around the end of the day. But I had remembered passing like this house about maybe a mile or so back, and so after walking for a little bit, we came upon this I guess it was like a farmhouse. So we knocked on the door and we asked if we could use the phone. And this guy answers and he just tells us he's like a caretaker there for the owner, but they didn't actually have a phone there.
 
 So it was getting late, but he said that we could go ahead and stay overnight. And he promised to drive us to the nearest town the next morning, which was probably about maybe 50 miles away. So what could we do? We said okay, it was better than sleeping in the car. So it was totally weird though. The guy had like no food. We just sat there maybe for the better part of an hour and he just stared at us, like before he offered to let us go ahead and sleep in like one of the guest rooms or something, and so I decided. Okay, well, I'm getting tired. I don't want to just sit there and stare at this guy anymore for the rest of the night. So I went off to get changed, and I had this really funny feeling. And I just kind of out of the corner of my eye, I glanced out the window, and I noticed the guy was peeking in on me from the outside. And I did not want to say anything. I didn't want to act startled or anything. I just kind of turned around slowly. I was going to go and get my girlfriend. I think she was like outside looking for a dog or something. She'd let her dog out because we'd had it on the trip too. But then I turned around, and like there he was. He was right there in front of my face. And so I was thinking, how in the world is this possible? And then he started Talking like really nice to me, and so I just kind of pushed past him, and I decided, okay, well, I'm going to go and find my girlfriend. And so she's probably outside with her dog. And
@@ -3565,31 +3565,31 @@ So it was getting late, but he said that we could go ahead and stay overnight. A
 [02:05:27] Art Bell:  
 What was he saying? Like, I really like you. You're a really nice girl.
 
-[02:05:34] Caller 47 (Amy):  
+[02:05:34] Caller 48 (Amy):  
 You know, it was actually kind of like that. I mean, he was talking about my hair and everything, and it was just, it was really weird.
 
 [02:05:41] Art Bell:  
 Okay, so we've got to get to the end of it. So what happened?
 
-[02:05:44] Caller 47 (Amy):  
+[02:05:44] Caller 48 (Amy):  
 Okay, so getting to the end of it, I went outside and I was looking for my girlfriend. I see this light kind of out in this field back behind the house, and I don't see her anywhere. I don't hear the dog. So I decided, okay, well, maybe there's like another house or something over there. Maybe she went to go and talk to somebody else for the phone. So I walked toward this light, and turns out it's like this giant bonfire. And so I approach like this area, this whole area, and I just see nothing but like maybe it was like maybe eight women out there fighting in nightgowns. It was just so strange. It was the strangest thing. It was like they were in some sort of makeshift temple or something.
 
 [02:06:21] Art Bell:  
 Got it.
 
-[02:06:22] Caller 47 (Amy):  
+[02:06:22] Caller 48 (Amy):  
 And then I heard this really loud growl. It's like nothing I have ever heard in my life.
 
 [02:06:28] Art Bell:  
 Yes.
 
-[02:06:28] Caller 47 (Amy):  
+[02:06:28] Caller 48 (Amy):  
 And then I turned around again, and I saw this guy. He was this really dark figure. He was a really tall, dark figure. He was dressed in these robes, these black robes. And I was just really freaked out about that. And so I ran straight back to the house. I found my girlfriend. She was there. She had not found her dog yet. But she told me, yeah, that she had met the women out there, and they said that they were like the wives of like this guy. And I was like, wives? So this is like some strange like polygamous cult thing going on? I don't know. I have no idea. We decided that we were just going to get out of there, and we thought we'd heard her dog like a little bit further down the road.
 
 [02:07:11] Art Bell:  
 Okay, we're about out of time here, so real quick.
 
-[02:07:13] Caller 47 (Amy):  
+[02:07:13] Caller 48 (Amy):  
 Okay, but real quick, we walked down the road. Eventually, a cop car drove past. He picked us up, and we told him everything that had happened, and he basically said that nobody had lived there for the better part of a decade after like these two vacationers were found dead there, and we never found my girlfriend's dog. It just went completely missing.
 
 [02:07:40] Art Bell:  
@@ -3607,7 +3607,7 @@ I've lived in, unfortunately lived in Texas and driven through West Texas, and t
 [02:08:11] Art Bell:  
 Rap on Texas. Terry.
 
-[02:08:13] Caller 40 (Terry):  
+[02:08:13] Caller 41 (Terry):  
 Well, I think this is straight out of Rod Serling and Night Gallery, so I'm going to say trash.
 
 [02:08:21] Art Bell:  
@@ -3619,7 +3619,7 @@ I'm going to say trash as well because I'd rather sleep in my car than a strange
 [02:08:29] Art Bell:  
 So, all right, that's three trashes and a true. What's the? Give us the straight scoop, Amy.
 
-[02:08:37] Caller 47 (Amy):  
+[02:08:37] Caller 48 (Amy):  
 Okay, so the straight scoop is that's just a variation on a really old B movie called Manos: The Hands of Fate.
 
 [02:08:43] Caller 21 (Sharon):  
@@ -3631,85 +3631,85 @@ Whatever.
 [02:08:46] Art Bell:  
 I knew it. I knew it. I knew it.
 
-[02:08:47] Caller 47 (Amy):  
+[02:08:47] Caller 48 (Amy):  
 It was voted like one of the worst movies of all time.
 
 [02:08:48] Art Bell:  
 I told the man when there was no cell service, I knew it. All right. Thank you, Amy. And this is one where you can make up what you want to make up, it's just fine. Let's go to Mark. Hello, Mark. Hello, Mark. Going once, Mark. Going twice, gone. Looks like it's going to be Richard. Hello, Richard.
 
-[02:09:19] Caller 48 (Richard):  
+[02:09:19] Caller 49 (Richard):  
 Hi, Art.
 
 [02:09:19] Art Bell:  
 Hi.
 
-[02:09:21] Caller 48 (Richard):  
+[02:09:21] Caller 49 (Richard):  
 How are you doing?
 
 [02:09:22] Art Bell:  
 Fine. Do you have a story, Richard?
 
-[02:09:25] Caller 48 (Richard):  
+[02:09:25] Caller 49 (Richard):  
 Oh, I do, Art.
 
 [02:09:26] Art Bell:  
 All right, turn your radio device, whatever, down, off.
 
-[02:09:30] Caller 48 (Richard):  
+[02:09:30] Caller 49 (Richard):  
 I'm going to turn the amp off, Art.
 
 [02:09:32] Art Bell:  
 Yes.
 
-[02:09:32] Caller 48 (Richard):  
+[02:09:32] Caller 49 (Richard):  
 The amp's off.
 
 [02:09:33] Art Bell:  
 Yes. Okay. Good. Got a story?
 
-[02:09:37] Caller 48 (Richard):  
+[02:09:37] Caller 49 (Richard):  
 Yes, I do, Art.
 
 [02:09:38] Art Bell:  
 Go ahead.
 
-[02:09:38] Caller 48 (Richard):  
+[02:09:38] Caller 49 (Richard):  
 First of all, can I just say before I start my story to my stepkids and to my grandchildren in Texas. I love you, and can I also say to everyone at BellGab, I love you too.
 
 [02:09:52] Art Bell:  
 Okay. Where are you, by the way?
 
-[02:09:52] Caller 48 (Richard):  
+[02:09:52] Caller 49 (Richard):  
 And everyone here who is not a Time Traveler, please sign up. It will cost you three pound fifty sterling, four pound forty euro. You will get the best entertainment you have ever got. Please, please, please sign up and keep this man on the radio.
 
 [02:10:10] Art Bell:  
 All right, thank you. It's very kind, Richard. Now your story.
 
-[02:10:15] Caller 48 (Richard):  
+[02:10:15] Caller 49 (Richard):  
 Well, Art, here's the story. Until I was fourteen, I did not realise that my parents weren't my parents. They were my grandparents. So, a lot of your people won't know who this person even is, but back in the day, I was terrified by a guy called Frankenstein in the old black and white movies, and a guy called Boris Karloff. So I used to go to England from Northern Ireland, and I used to go to England, and I used to see a man who I thought was my brother, but he wasn't my brother. He was actually my father. I didn't realise this, but my father had been a stage hypnotist. And one day he said to me, "Let's go. We're going to go and have lunch with a man, and his name is Bill Pratt, and we're going to go and have lunch with -" And we went out and we had lunch. And I'll never forget the woman that served me the what he called. She wasn't. She was the most beautiful of women, not in a Playboy sense, but her skin was perfection, Art. Never forget it. I never forget the smell. She served us a little trays of fish pie.
 
 [02:11:43] Art Bell:  
 Okay, and the story is.
 
-[02:11:46] Caller 48 (Richard):  
+[02:11:46] Caller 49 (Richard):  
 Well, I was terrified by this guy called Frankenstein. And he says to me, he says, Richard, this is Bill. This is Bill. And I says, "Oh, I says, hello, Bill." And I shook his hand. I never forget it. And he took me out into his room. He says, "Come on," he says, "Bill's going to show you who he is." Bill Pratt was Boris Karloff. It was Boris Karloff.
 
 [02:12:20] Art Bell:  
 It was real Boris Karloff.
 
-[02:12:23] Caller 48 (Richard):  
+[02:12:23] Caller 49 (Richard):  
 It was Boris Karloff. It was Frankenstein. And I never forgot. I never forgot that day. And I was never afraid again. Art, I was never afraid again.
 
 [02:12:34] Art Bell:  
 So you met the real Frankenstein.
 
-[02:12:37] Caller 48 (Richard):  
+[02:12:37] Caller 49 (Richard):  
 I met. I met Bill Pratt, and I met. I was never terrified after that. Every time I seen Frankenstein after that, I looked at the black and white movies.
 
 [02:12:48] Art Bell:  
 Got it.
 
-[02:12:48] Caller 48 (Richard):  
+[02:12:48] Caller 49 (Richard):  
 And I thought, ah, that's fantastic.
 
 [02:12:51] Art Bell:  
@@ -3739,7 +3739,7 @@ Sorry, trash.
 [02:13:13] Art Bell:  
 Two trash. All right. Terry.
 
-[02:13:16] Caller 40 (Terry):  
+[02:13:16] Caller 41 (Terry):  
 It's a little too convoluted. I'm going to say trash.
 
 [02:13:19] Art Bell:  
@@ -3748,7 +3748,7 @@ Trash. All right, Ed.
 [02:13:22] Caller 24 (Ed):  
 Quick question for Richard. What year around? What did this happen?
 
-[02:13:26] Caller 48 (Richard):  
+[02:13:26] Caller 49 (Richard):  
 This happened in 1974.
 
 [02:13:29] Caller 24 (Ed):  
@@ -3757,127 +3757,127 @@ Okay. Well, Boris Karloff died in 1969, so it's trash.
 [02:13:33] Art Bell:  
 Okay. Okay. Well, I'm afraid you lost that one, buddy. But we appreciate your attempt anyway. That was good, and that was a good catch there. Very good catch, jury. All right. Do we have time for more? I think we do. Let's try Andy. Hello there, Andy, from somewhere. Yeah.
 
-[02:13:58] Caller 49 (Andy):  
+[02:13:58] Caller 50 (Andy):  
 Hey, how's it going, Art?
 
 [02:14:00] Art Bell:  
 Okay, I can sort of just barely hear you, Andy. Not a good connection.
 
-[02:14:03] Caller 49 (Andy):  
+[02:14:03] Caller 50 (Andy):  
 I've got my mic right up to my mouth. Still can't hear me?
 
 [02:14:09] Art Bell:  
 No, not a good connection. I can hear you, but it's not a good connection for a story. So you might want to repair that and get back to us. Jacob, We're going to give you a try. Hello, Jacob.
 
-[02:14:21] Caller 50 (Jacob):  
+[02:14:21] Caller 51 (Jacob):  
 Hello.
 
 [02:14:22] Art Bell:  
 Hello.
 
-[02:14:24] Caller 50 (Jacob):  
+[02:14:24] Caller 51 (Jacob):  
 And good evening to the jury as well. I was calling because I wanted to tell a story about them.
 
 [02:14:30] Art Bell:  
 All right, you're going to have to get good and close to your mic there.
 
-[02:14:34] Caller 50 (Jacob):  
+[02:14:34] Caller 51 (Jacob):  
 Oh, sorry. Is that better?
 
 [02:14:36] Art Bell:  
 What are you using?
 
-[02:14:38] Caller 50 (Jacob):  
+[02:14:38] Caller 51 (Jacob):  
 It's on my webcam, but it's
 
 [02:14:41] Art Bell:  
 Okay. Here's what you do. Here's what you do, and everybody hear this. Pick the webcam up with your hand and talk into it like a mic.
 
-[02:14:49] Caller 50 (Jacob):  
+[02:14:49] Caller 51 (Jacob):  
 That's what I had been doing.
 
 [02:14:51] Art Bell:  
 Okay.
 
-[02:14:53] Caller 50 (Jacob):  
+[02:14:53] Caller 51 (Jacob):  
 Okay. So can I go with my story?
 
 [02:14:55] Art Bell:  
 Yes, you may.
 
-[02:14:56] Caller 50 (Jacob):  
+[02:14:56] Caller 51 (Jacob):  
 All right. So my cat has me trained. Basically, she'll jump into my windowsill at night when she wants to come in and like slap the window, and I'll go out and get her. But one night it was pretty foggy outside, so I couldn't really see, and I heard the knocking. So I was going on my way out to get her, and I saw a room with a light on, and I went to turn it off because I figured my brothers had left it on when they went to bed. But my cat was in there sleeping, and I ended up not going outside at all.
 
 [02:15:30] Art Bell:  
 Okay.
 
-[02:15:32] Caller 50 (Jacob):  
+[02:15:32] Caller 51 (Jacob):  
 And that's the whole story.
 
 [02:15:33] Art Bell:  
 That's the story. Well, I'm not even going to submit that one. Thank you for the attempt, but very quickly, Joe, do you have a story?
 
-[02:15:43] Caller 51 (Joe):  
+[02:15:43] Caller 52 (Joe):  
 Yeah.
 
 [02:15:43] Art Bell:  
 Hello.
 
-[02:15:45] Caller 51 (Joe):  
+[02:15:45] Caller 52 (Joe):  
 Can you hear me?
 
 [02:15:47] Art Bell:  
 Yeah, now I can.
 
-[02:15:48] Caller 51 (Joe):  
+[02:15:48] Caller 52 (Joe):  
 Okay. Yeah, back in about 2001, I was working at a photomat.
 
 [02:15:56] Art Bell:  
 Okay, your audio is not good, buddy.
 
-[02:16:00] Caller 51 (Joe):  
+[02:16:00] Caller 52 (Joe):  
 Can you hear me now?
 
 [02:16:01] Art Bell:  
 A little better. I don't know. What are you using?
 
-[02:16:04] Caller 51 (Joe):  
+[02:16:04] Caller 52 (Joe):  
 It's an Android phone.
 
 [02:16:06] Art Bell:  
 An Android phone. Are you speaker phone or what?
 
-[02:16:10] Caller 51 (Joe):  
+[02:16:10] Caller 52 (Joe):  
 How's that?
 
 [02:16:11] Art Bell:  
 Oh God, much better.
 
-[02:16:12] Caller 51 (Joe):  
+[02:16:12] Caller 52 (Joe):  
 Okay. Yeah, back in 2001, I was working at a photomat in North Carolina, inside of a Target. It was like a Kodak booth, you know.
 
 [02:16:21] Art Bell:  
 Right.
 
-[02:16:23] Caller 51 (Joe):  
+[02:16:23] Caller 52 (Joe):  
 And there would be this arson investigator that would come in, and you know, maybe a couple times a week, he would have photos developed of different fire scenes he was investigating.
 
 [02:16:35] Art Bell:  
 Right.
 
-[02:16:36] Caller 51 (Joe):  
+[02:16:36] Caller 52 (Joe):  
 And he, you know, the work he did was kind of interesting. So when his photos popped out of the developing machine, I would look at them kind of closely.
 
 [02:16:47] Art Bell:  
 Very quickly, because the show is ending on us here.
 
-[02:16:50] Caller 51 (Joe):  
+[02:16:50] Caller 52 (Joe):  
 So, anyways, I pointed out this little, like, burnt can that was in one of the photos, and he said he hadn't noticed it. And he went back to that place, investigated it again.
 
 [02:17:02] Art Bell:  
 Right.
 
-[02:17:03] Caller 51 (Joe):  
+[02:17:03] Caller 52 (Joe):  
 Basically, I solved an arson case by looking at a photograph.
 
 [02:17:07] Art Bell:  
@@ -3901,25 +3901,25 @@ I'll say true.
 [02:17:32] Art Bell:  
 True.
 
-[02:17:33] Caller 40 (Terry):  
+[02:17:33] Caller 41 (Terry):  
 And Terry here, Art, I'll say true.
 
 [02:17:35] Art Bell:  
 Okay. Terry, listen, I want to take a moment. Well, first, let's find out is it a true story or not.
 
-[02:17:43] Caller 51 (Joe):  
+[02:17:43] Caller 52 (Joe):  
 No, it's completely false.
 
-[02:17:45] Caller 40 (Terry):  
+[02:17:45] Caller 41 (Terry):  
 Oh!
 
-[02:17:48] Caller 51 (Joe):  
+[02:17:48] Caller 52 (Joe):  
 I did see it. I saw a naked rock thing,
 
 [02:17:49] Caller 21 (Sharon):  
 Jeez!
 
-[02:17:49] Caller 51 (Joe):  
+[02:17:49] Caller 52 (Joe):  
 But I can't talk about that because then I will get sued.
 
 [02:17:51] Art Bell:  
@@ -3937,7 +3937,7 @@ Oh, thank you, Art.
 [02:18:05] Caller 23 (Lewis):  
 Thank you.
 
-[02:18:06] Caller 40 (Terry):  
+[02:18:06] Caller 41 (Terry):  
 Thank you.
 
 [02:18:07] Caller 24 (Ed):  
