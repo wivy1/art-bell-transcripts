@@ -138,7 +138,7 @@ Yeah.
 You get up there, suddenly you're thinking, "Well, darn! You know, how am I going to land this thing?" You know, that's what I'm thinking.
 
 [00:30:32] Art Bell:  
-The way a bird lands. Just have you ever watched a bird land?
+The way a bird lands. Haven't you ever watched a bird land?
 
 [00:30:37] Caller 3:  
 Well, sure.
@@ -662,7 +662,7 @@ Why? Why is that important?
 Well, it's interesting to study pulsars because they are the collapsed remains of very large stars. Now, that might not sound like it's so interesting in and of itself.
 
 [01:00:37] Art Bell:  
-Does to me.
+It does to me.
 
 [01:00:39] Seth Shostak:  
 Well, it turns out if you take a star that's say two or three times as big as the sun, ultimately, of course, it'll run out of fuel, just as our own sun will run out of fuel. And when it does, it it collapses because there's no more heat to keep it from collapsing.
@@ -1034,10 +1034,10 @@ And in fact, the first planets were found right here at this telescope by a fell
 In other words, the pulsar, in its way, illuminated the fact that they were there.
 
 [01:34:46] Seth Shostak:  
-Yeah, because the pulsar is such a regular clock, it's easy to detect very slight irregularities in that clock. The clock was slowing. One of these pulsars had a clock that was kind of slowing up for a while, and then speeding up, and then slowing down, and then speeding. And the explanation for that was that there were some planets encircling that pulsar. But in fact, we know that at least five or six percent of all stars have planets. So you know, there are at least tens of billions of planets just in our galaxy. I mean, we know all that. So what we don't know is how many of them might have life.
+Yeah, because the pulsar is such a regular clock, it's easy to detect very slight irregularities in that clock. The clock was slowing. One of these pulsars had a clock that was kind of slowing up for a while, and then speeding up, and then slowing down, and then speeding up. And the explanation for that was that there were some planets encircling that pulsar. But in fact, we know that at least five or six percent of all stars have planets. So you know, there are at least tens of billions of planets just in our galaxy. I mean, we know all that. So what we don't know is how many of them might have life.
 
 [01:35:19] Art Bell:  
-Well, because we didn't know it for sure until, as you pointed out, just a few years ago. But now, it seems to me the the calculations, the math, can change a little bit with the knowledge of the last, say, five years. Before that, we had to imagine planets. Now we know they're there.
+Well, of course we didn't know it for sure until, as you pointed out, just a few years ago. But now, it seems to me the the calculations, the math, can change a little bit with the knowledge of the last, say, five years. Before that, we had to imagine planets. Now we know they're there.
 
 [01:35:36] Seth Shostak:  
 That's right. We do. We know that there are other worlds. It's just not, you know, a bunch of guys saying, "Oh, well, you know, planets are probably a dime a dozen." I mean, now we know what the price is.
@@ -1163,7 +1163,7 @@ Going off. What does that mean?
 Yeah. Well, it it sounds like something wrong with our mental state, but actually that's not it. It just means that the telescope has found a signal that it thinks is interesting enough to go look at another part of the sky and see if we can see it.
 
 [01:42:08] Art Bell:  
-Oh, I see, and then come back and see it.
+Oh, I see, and then come back and see if...
 
 [01:42:11] Unknown Speaker 4:  
 Huh.
@@ -1619,7 +1619,7 @@ All right. Do you, from time to time, actually check on what's going on with wit
 Oh yeah, absolutely. Yeah, and they're not being planted in the ground yet. We're not that that far. We have a small test array actually near Berkeley, California, of more conventional backyard satellite antennas, which allow us to test out systems for rejecting interference and you know things like that. So no, it's a big big engineering job, and it's well on its way. These guys are very keen and I might say very clever.
 
 [02:17:40] Art Bell:  
-All right, I want to read you a bit of a story. See if you agree with this from Boston. Astronomers on alien planets almost certainly have the Earth listed as a world teeming with life, according to a leading scientist, Dr. Roger Angel from the University of Arizona in Tucson, said. Earth observers were about 20 years away from identifying distant planets on which life exists. Therefore, it was likely that other civilizations in distant star systems, assuming they exist, have already come to the same conclusion about the Earth." He said, " I'm convinced that if there were aliens with technology a bit more advanced than ours, they would know that there's life on this planet." Does that make sense?
+All right, I want to read you a bit of a story. See if you agree with this from Boston. Astronomers on alien planets almost certainly have the Earth listed as a world teeming with life, according to a leading scientist, Dr. Roger Angel from the University of Arizona in Tucson, said. Earth observers were about 20 years away from identifying distant planets on which life exists. Therefore, it was likely that other civilizations in distant star systems, assuming they exist, have already come to the same conclusion about the Earth." He said, quote, "I'm convinced that if there were aliens with technology a bit more advanced than ours, they would know that there's life on this planet." Does that make sense?
 
 [02:18:31] Seth Shostak:  
 It does. It does. But it's life on this planet, not necessarily intelligent life. Obviously, intelligent humans have been broadcasting our presence into space for what 50, 60, 70 years, something like that.
@@ -1828,7 +1828,7 @@ Ah, yes, Doctor. What about that? We we do assume that the conditions that we ha
 It is a possibility. It's much harder. I mean, silicon is not nearly as good at making really big molecules as carbon, and you know, life really likes to have big molecules. Life is a fairly complicated chemical exercise, and therefore you need these big molecules. And there's lots of carbon in the universe, you know. So it isn't that there's a shortage of carbon; we have to resort to silicon. But I mean, it is possible if you look at the what makes up life here on Earth. You know, it's really only a couple of elements. I mean, there are 92 elements, but there are only a few that are really involved with life: carbon, nitrogen, oxygen, phosphorus, sulfur. That's about it. Hydrogen, I neglected hydrogen. So you know, five, seven elements make up probably 99 percent of you and everything else that's alive on the planet. Those are very common elements. They're light elements. They're very common throughout the universe. But the thing that you may need is liquid water to get the chemistry going. Although, although there have been some experiments recently in which they've just taken some dry dust grains, the kind of things you find floating between the stars, and exposed them to a little bit of starlight, as it were, and they produce some amino acids, which are some of the building blocks of life. So, you know, who's to say life might be very ingenious?
 
 [02:30:14] Art Bell:  
-We don't know. We're looking now carefully at Mars, and of course, we've got another spacecraft now around Mars, and we're finding water. There appears to be a significant amount of water on Mars, and we know it once had an atmosphere of sorts, and something catastrophic occurred on Mars. Arthur C. Clarke has made some interesting comments recently from Sri Lanka, where he's sort of sequestered, and he said that he believes there may be large life on Mars. Now, wonder why he'd say that.
+We don't know. We're looking now carefully at Mars, and of course, we've got another spacecraft now around Mars, and we're finding water. There appears to be a significant amount of water on Mars, and we know it once had an atmosphere of sorts, and something catastrophic occurred on Mars. Arthur C. Clarke has made some interesting comments recently from Sri Lanka, where he's sort of sequestered, and he said that he believes there may be large life on Mars. Now, I wonder why he'd say that.
 
 [02:30:46] Seth Shostak:  
 Yeah, well, to be honest, so do I. But and I've heard him say it. He said it. He said it in some sense personally. I mean, we had him on the phone. But you know, clearly, I mean, you can't rule it out. But the conditions on Mars are just not very good for life at the moment.
@@ -1987,7 +1987,7 @@ Yeah, yeah, high, yeah, high powers.
 High power, right? So, so they would have been receiving the signal now for perhaps ten years, if they were looking,
 
 [02:42:02] Seth Shostak:  
-That's right. But keep in mind that if even if they, as soon as they found it, they found that signal, they decide, hey, let's send them an reply.
+That's right. But keep in mind that if even if they, as soon as they found it, they found that signal, they decided, hey, let's send them a reply.
 
 Yeah, that reply hasn't gotten here yet.
 
@@ -2064,7 +2064,7 @@ Well, I don't know. It depends on how you look at it. In in one sense, it would 
 Indeed, indeed. I I personally would find that a rather scary to think that all the eggs of the universe were in one very small basket.
 
 [02:47:07] Art Bell:  
-A basket which, by the way, is looking at least beginning to look for near Earth orbiting that could just ruin the basket at any break all the eggs at any given moment.
+A basket which, by the way, is looking at least beginning to look for near-Earth orbiting objects that could just ruin the basket at any... all the eggs. Break all the eggs at any given moment.
 
 [02:47:20] Seth Shostak:  
 Yep, could happen before the show is over.
@@ -2103,7 +2103,7 @@ I think that there are two points there worth keeping in mind. One is that the t
 Not enough proof. All right.
 
 [02:51:10] Seth Shostak:  
-Not enough. And the second thing to keep in mind is that people have looked for that Nemesis star with infrared telescopes, and they come up short every time. They haven't found it. It probably doesn't exist.
+Not enough proof. And the second thing to keep in mind is that people have looked for that Nemesis star with infrared telescopes, and they come up short every time. They haven't found it. It probably doesn't exist.
 
 [02:51:22] Art Bell:  
 All right. A couple of very quick things. We're running out of time. Isn't it possible that extraterrestrials, despite the way we think about them, might have absolutely no interest whatsoever in communicating with either other life or specifically with us?

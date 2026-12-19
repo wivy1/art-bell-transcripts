@@ -354,7 +354,7 @@ Oh, definitely, definitely. And matter of fact, that's the first thing I did is 
 Really, I'm curious. What did the psychiatrist say?
 
 [00:40:37] Albert Taylor:  
-Well, I went because I was like I said I didn't know about this stuff, so I was thinking because it was happening to several people in my family that it was neurological and or maybe a psychosis of some sort. So I went to the doctor and I explained to him some of the things, not in detail. I wanted to leave and go home too, but I explained to him some of the details of the things that were happening, and they put me through an incredible amount of testing: MRIs, neurological ink blot, all kinds.
+Well, I went because I was like I said I didn't know about this stuff, so I was thinking because it was happening to several people in my family that it was neurological and or maybe a psychosis of some sort. So I went to the doctor and I explained to him some of the things, not in detail. I wanted to leave and go home too, but I explained to him some of the details of the things that were happening, and they put me through an incredible amount of testing: MRIs, neurological ink blot, all kinds of things.
 
 [00:41:13] Art Bell:  
 Really, really, really.
@@ -603,7 +603,7 @@ Well, I've looked for it. I don't doubt that some people have seen it, experienc
 Like, training wheels, Albert.
 
 [01:00:53] Albert Taylor:  
-Breadcrumbs. It's like breadcrumbs.
+It's like breadcrumbs. It's like breadcrumbs.
 
 [01:00:55] Art Bell:  
 Training wheels.
@@ -1451,7 +1451,7 @@ Right. Yeah. Yeah. There's a range of consciousness, meaning that you can be at 
 So you could kind of, in a way, have multiple occasions where you wake up multiple times, which is something I've experienced, where you wake up like four or five times in the same place, and you just don't know what reality is. And it's actually really interesting when you get to that stage. But yeah, thank you for that.
 
 [02:21:38] Albert Taylor:  
-A long time ago, one more thing to address that. A long time ago, one of the clues to having an out-of- that you're having an out of body experience is that you may wake up more than once. You wake up into the dream that you thought you're already waking. So remember, there's a duality of consciousness. There's the physical consciousness, and then there's the super consciousness. So those two things can interact and can feel like you wake up twice. You wake up into the super consciousness, and then as you come out of that, you return and wake up into the physical consciousness.
+A long time ago, one more thing to address that. A long time ago, one of the clues to having an out-of- that you're having an out of body experience is that you may wake up more than once. You wake up into the dream that you thought you're already awake in. So remember, there's a duality of consciousness. There's the physical consciousness, and then there's the super consciousness. So those two things can interact and can feel like you wake up twice. You wake up into the super consciousness, and then as you come out of that, you return and wake up into the physical consciousness.
 
 [02:22:12] Art Bell:  
 Okay, all right. Let's go to DeLand, Florida. I guess. Hello.

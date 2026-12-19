@@ -194,7 +194,7 @@ Yes,
 It would generate immediately a half trillion dollars. A half trillion dollars. That's five hundred billion dollars in revenue.
 
 [00:38:54] Caller 6 (Joy):  
-It would do so very much that is positive. It would create so much more the the border issues. A lot of that would be negated because people could be growing things down in Mexico. They would have income down there also. Also, honorable income. It is one of the most honorable and magnificent plants. For ten thousand years, it has been utilized, and here it has been maybe seventy years or so that it's been lied about and deceived all of us. So, or not all of us, but for some extent. So, I think it's time that we
+It would do so very much that is positive. It would create so much more the the border issues. A lot of that would be negated because people could be growing things down in Mexico. They would have income down there also. Also, honorable income. It is one of the most honorable and magnificent plants. For ten thousand years, it has been utilized, and here it has been maybe seventy years or so that it's been lied about and deceived all of us. So, or not all of us, but for some extent. So, I think it's time that we talk about it.
 
 [00:39:34] Art Bell:  
 I know I know I know I know
