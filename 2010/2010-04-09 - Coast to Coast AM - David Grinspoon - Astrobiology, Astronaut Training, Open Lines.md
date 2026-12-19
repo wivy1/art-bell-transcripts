@@ -784,13 +784,13 @@ It's the commercial.
 Well, turn your radio off. That's that. By the way, everybody, you've got to turn your radio off right away when you get on the air. Look, there's a time delay. Don't worry about it. Turn your radio off and let her rip.
 
 [02:02:10] Caller 5:  
-Okay, try third.
+Can I talk to Eric?
 
 [02:02:13] Art Bell:  
 Okay, you gotta really turn that radio off and proceed, sir. You're on the air. Honest to goodness.
 
 [02:02:20] Caller 5:  
-Here, how are you doing?
+Hey, Eric. How are you doing?
 
 [02:02:23] Art Bell:  
 I'm doing fine, sir.
@@ -961,7 +961,10 @@ Yes.
 And she goes, "That's him." I just thought that, you know, for I just thought that was kind of astonishing.
 
 [02:13:18] Art Bell:  
-Well, I would normally I guess express some giant surprise at what you've just said, but I'm not going to. I believe that children, especially children, he said, for my daughter's age. My daughter, for example, frequently will be lying in bed in our bedroom, and she'll wave at the ceiling. She'll say hi, hi, you know, as though somebody is greeting her. And this has been going on now for the better part of a year, I would guess. She's obviously seeing someone. This is not a joke, and I'm not just saying this to concur with that caller or anything else. But my daughter is, you know, I could have conjecture about who it might be, but there's no question about it. She is seeing somebody. She is communicating with somebody. And you know what I think? I think that many small children do this in just a natural way. They communicate with those who may have passed on. They communicate with who knows who it is. As I said, I could conjecture, and I do have some personal conjecture, but there is no question she is seeing somebody. And I think that what we do is we train our children away from this. We train our children to say, or to believe, as we do, that's silly. There's nobody there. Well, eventually, I guess they come to the same conclusion: that's silly. There's nobody there, and they no longer see them. That doesn't mean there wasn't somebody there. Wildcard line, you're on the air. Good morning.
+Well, I would normally I guess express some giant surprise at what you've just said, but I'm not going to. I believe that children, especially children, he said, for my daughter's age. My daughter, for example, frequently will be lying in bed in our bedroom, and she'll wave at the ceiling. She'll say hi, hi, you know, as though somebody is greeting her. And this has been going on now for the better part of a year, I would guess. She's obviously seeing someone. This is not a joke, and I'm not just saying this to concur with that caller or anything else. But my daughter is, you know, I could have conjecture about who it might be, but there's no question about it. She is seeing somebody. She is communicating with somebody. And you know what I think? I think that many small children do this in just a natural way. They communicate with those who may have passed on. They communicate with who knows who it is. As I said, I could conjecture, and I do have some personal conjecture, but there is no question she is seeing somebody. And I think that what we do is we train our children away from this. We train our children to say, or to believe, as we do, that's silly. There's nobody there. Well, eventually, I guess they come to the same conclusion: that's silly. There's nobody there, and they no longer see them. That doesn't mean there wasn't somebody there.
+
+[02:14:56] Art Bell:  
+Wildcard line, you're on the air. Good morning.
 
 [02:14:58] Caller 10:  
 Mr. Bell. How are you doing? I am one of your biggest fans from Bismarck, North Dakota.
@@ -979,7 +982,10 @@ Yes, of course. Yes, oh yes. I have two houses there and quite a bit of property
 Okay. Well, the reason I ask is I have a friend here that made a trip down to Las Vegas a couple years back when Oscar used to call the show a lot, and he went through Pahrump and said he put a note in your mailbox that Oscar was here. I was just wondering if that's true.
 
 [02:15:36] Art Bell:  
-Yes, it's true. It's absolutely true. I used to get. It's not that I'm. How can I put this? It's not that I don't like people because, of course, I do. I love people, but we used to have people, you know, who would knock on our door middle of the night, any kind of strange time of day or night, and you know, want to say hello or would ask for an autograph, and you just sort of can't have that and have a semi-normal life at the same time. So we had to end up putting up a fence finally, and in some ways, it's really nice to be here in the Philippines, where not a lot of people know me, so people would resort then to putting you know notes in mailboxes and that sort of thing. So I had a lot of notes in my mailbox, and I do think that I recall Oscar actually. Wildcard line, you're on the air. Good morning.
+Yes, it's true. It's absolutely true. I used to get. It's not that I'm. How can I put this? It's not that I don't like people because, of course, I do. I love people, but we used to have people, you know, who would knock on our door middle of the night, any kind of strange time of day or night, and you know, want to say hello or would ask for an autograph, and you just sort of can't have that and have a semi-normal life at the same time. So we had to end up putting up a fence finally, and in some ways, it's really nice to be here in the Philippines, where not a lot of people know me, so people would resort then to putting you know notes in mailboxes and that sort of thing. So I had a lot of notes in my mailbox, and I do think that I recall Oscar actually.
+
+[02:16:37] Art Bell:  
+Wildcard line, you're on the air. Good morning.
 
 [02:16:40] Caller 11:  
 Good morning.
@@ -1057,7 +1063,10 @@ Well, they might turn us into soup, sir. I mean, if really realistically, if you
 But the chuckle I was that made me laugh was how his the other scientist said he actually started trying to send out messages of the altruism with the stick figures and stuff.
 
 [02:22:53] Art Bell:  
-Yeah, yeah, I know, I know. I think I responded to that and I said so we'd lie, in other words, if we send out a constant signal to the universe and we talk about ourselves, other than giving what I consider to be critical and possibly deadly information to the aliens, you know, the makeup of our genetic code, all the rest of it. What would we say about ourselves? Would we send out this altruistic lie about how good we are? I guess we could do that, but if they've actually been observing us, well, they'd know. East of the Rockies, you're on the air. Good morning.
+Yeah, yeah, I know, I know. I think I responded to that and I said so we'd lie, in other words, if we send out a constant signal to the universe and we talk about ourselves, other than giving what I consider to be critical and possibly deadly information to the aliens, you know, the makeup of our genetic code, all the rest of it. What would we say about ourselves? Would we send out this altruistic lie about how good we are? I guess we could do that, but if they've actually been observing us, well, they'd know.
+
+[02:23:31] Art Bell:  
+East of the Rockies, you're on the air. Good morning.
 
 [02:23:34] Caller 14 (Jason):  
 Hello. Jason calling from Ann Arbor, Michigan.
@@ -1069,7 +1078,10 @@ Hello, Jason.
 Oh, it's wonderful to hear your voice, Art. I'm a cab driver, and you've certainly helped through many, many, many nights. And the question I had for you, sir, could you kind of take us behind the scenes? What's the creative process? You guys have one of the top radio shows. What do you do off-air to decide the directions you want to take the show? What subjects you want to cover? How do you keep a program that's been on the air as long as you have fresh? If you could-
 
 [02:24:06] Art Bell:  
-Boy, is that a good question. That's a, it's a wonder. All right, I'll do my best. It's a wonderful question. In the early years of Coast, I actually did it all. In other words, not only did I run my own board, you know, in other words, electronically and mechanically, I ran everything. I had all the incoming lines coming to my house as opposed to going to the network as they do now. But I also gathered together all the guests when we did have guests. I gathered them all together. I did that personally. Now that process has evolved, of course, and we now have a producer. And I can tell you that when I speak with her, her name is Lisa. That is one of the biggest problems that she has as a producer for Coast to Coast AM. That is keeping the show fresh. What do you do to keep the show fresh? Obviously, there are guests who are recurring guests. You know, come back again and again because they are so interesting. But you have to be careful with that because you want new material on the air. So it would be a question best served up to Lisa, and maybe we'll get her on the air one of these days if she hasn't been already, and she can explain the agonies of trying to keep something fresh. Good morning, Wildcard Line. You're on the air.
+Boy, is that a good question. That's a, it's a wonder. All right, I'll do my best. It's a wonderful question. In the early years of Coast, I actually did it all. In other words, not only did I run my own board, you know, in other words, electronically and mechanically, I ran everything. I had all the incoming lines coming to my house as opposed to going to the network as they do now. But I also gathered together all the guests when we did have guests. I gathered them all together. I did that personally. Now that process has evolved, of course, and we now have a producer. And I can tell you that when I speak with her, her name is Lisa. That is one of the biggest problems that she has as a producer for Coast to Coast AM. That is keeping the show fresh. What do you do to keep the show fresh? Obviously, there are guests who are recurring guests. You know, come back again and again because they are so interesting. But you have to be careful with that because you want new material on the air. So it would be a question best served up to Lisa, and maybe we'll get her on the air one of these days if she hasn't been already, and she can explain the agonies of trying to keep something fresh.
+
+[02:25:25] Art Bell:  
+Good morning, Wildcard Line. You're on the air.
 
 [02:25:28] Caller 15 (Mike):  
 Oh.
@@ -1129,7 +1141,10 @@ Yes, Dwight.
 And been a long time listener to your show. I'm going to tell a little brief story. I'm a photographer for a long time, 27, 30 years. About 16 years ago, I worked on a feature film that shot in Azusa, California, and we were going up to a cabin to shoot a couple scenes in it. And lo and behold, the producers went out there to look at it first, and they took a couple of pictures with some Polaroid cameras, and they brought it back to the hotel one night, and they were showing them to me. And as a cinematographer, I was looking at these images, and I noticed that one of them had what looked like a face of a man. And I looked at it a little bit longer, and I realized that I think he actually got a ghost image. And I told him that, and he looked at it, and he agreed with me. And then we went up to shoot the movie. And in the time that we were up there, we were all joking about no, the place is haunted and stuff. And there was my time to take care of the place, kind of watch over it, watch the equipment, what have you. And one night, something happened in the cabin. A lamp swung from a ceiling, and it startled me pretty dramatically. And the makeup woman's Polaroid was on a apple box nearby. I grabbed it and I sat in this chair. And then I didn't even think about it. I just took the camera and I took the image. And I thought that I sat there and I thought that nothing was going to come out. And then, within a minute, there was an image of a man's face on it, and it was a it was pretty disturbing image. And from that point on, I was convinced that you know this place was indeed something was going on there.
 
 [02:31:29] Art Bell:  
-Okay, well, I guess anything that we don't understand, whether it's disturbing or not, I mean, it is disturbing. If you see something that ought not be there, something that might be classified as a ghost, even if it's not frowning or snarling at you or baring its teeth at you, it's going to be disturbing because it doesn't belong there, and it's going to upset you. I have seen a number of photographs that I would classify as real ghost pictures. We used to kind of collect them and put them on the website. I think they still do that from time to time. But there have been things caught on film that I just don't see how you can deny what they very well might be. On what I think is the international line, you're on the air. Hello.
+Okay, well, I guess anything that we don't understand, whether it's disturbing or not, I mean, it is disturbing. If you see something that ought not be there, something that might be classified as a ghost, even if it's not frowning or snarling at you or baring its teeth at you, it's going to be disturbing because it doesn't belong there, and it's going to upset you. I have seen a number of photographs that I would classify as real ghost pictures. We used to kind of collect them and put them on the website. I think they still do that from time to time. But there have been things caught on film that I just don't see how you can deny what they very well might be.
+
+[02:32:17] Art Bell:  
+On what I think is the international line, you're on the air. Hello.
 
 [02:32:21] Caller 17:  
 How you doing?
@@ -1177,7 +1192,10 @@ No, I've seen pyramidal objects, yes, but not Sphinx.
 Tell me a little more in depth what you think about that and what that's about. I wanted to get your perspective on that.
 
 [02:33:37] Art Bell:  
-All right. Well, Richard C. Hoagland and I have gone around and around, around and around, about this sort of thing. The face on Mars, when it was a low-resolution shot, one of the early shots taken, really clearly, I think, would cause anybody to say, you know, that might have been put there intentionally, and it might be a face. But when you see it with some of the higher-resolution photographs taken at different sun angles, I think it can, it may be dismissed. Some of the pyramids, some of the other things seen on Mars, not so easily dismissed. But where Richard sees, I don't know, people, faces, buildings, I kind of see rocks most of the time. We've been around and around about that, but I see a lot of rocks. First-time caller line, you're on the air. Good morning.
+All right. Well, Richard C. Hoagland and I have gone around and around, around and around, about this sort of thing. The face on Mars, when it was a low-resolution shot, one of the early shots taken, really clearly, I think, would cause anybody to say, you know, that might have been put there intentionally, and it might be a face. But when you see it with some of the higher-resolution photographs taken at different sun angles, I think it can, it may be dismissed. Some of the pyramids, some of the other things seen on Mars, not so easily dismissed. But where Richard sees, I don't know, people, faces, buildings, I kind of see rocks most of the time. We've been around and around about that, but I see a lot of rocks.
+
+[02:34:35] Art Bell:  
+First-time caller line, you're on the air. Good morning.
 
 [02:34:38] Caller 18 (Angel):  
 Hello.
@@ -1201,7 +1219,10 @@ The hag, yes.
 Okay, and I had an incident where, well, I woke up in the middle of the night and found there was a woman on top of me, and she was nude, but I couldn't really see her face. I think she had long black flowing hair, which covered her private areas. And it was a. I had a real, like, if you ball up every negative feeling that you could ever have, I felt that you know it was like radiating from her, and I couldn't really move. And then, when I happened to look next to me, there was another woman laying down next to me, also nude with long flowing hair, also covering her parts. But I felt a real like motherly presence from her, like how you would feel towards your mother, real protective. And I happened to move when I saw her, and she had her arm extended, like trying to reach out to me, but she couldn't. But she was right next to me, and as soon as I was able to move, then because I focused on her, try to reach out to her, and right before our hands touched, I just woke up. And-
 
 [02:36:14] Art Bell:  
-Okay, well, okay, the implication of what you just said is that you were asleep while this was going on. So, why should we not? Why should we not conclude that it was a dream? Because you just said you woke up. So, I don't know if I guess if you're going to if you're going to suddenly realize that there's a naked woman on top of you, you probably don't want it to be something you'd label as a hag. Wildcard line, you're on the air. Hello.
+Okay, well, okay, the implication of what you just said is that you were asleep while this was going on. So, why should we not? Why should we not conclude that it was a dream? Because you just said you woke up. So, I don't know if I guess if you're going to if you're going to suddenly realize that there's a naked woman on top of you, you probably don't want it to be something you'd label as a hag.
+
+[02:36:44] Art Bell:  
+Wildcard line, you're on the air. Hello.
 
 [02:36:47] Caller 19 (Patia):  
 Yeah. Hi. How you doing, Art?
@@ -1261,4 +1282,7 @@ I don't get his emails here, so-
 All righty, but yeah, he I met a giant, and he was dressed in orange. He's about 20 foot tall, and he was telling me that we should. They're coming here to help, and it's the humans we should worry about.
 
 [02:38:07] Art Bell:  
-Well, very much like the government, which when they come many times suggests they are there to help you. All I can say is beware. 20-foot orange giant. All right. Well, that'll do it. I wish we had more time for open lines. I really do. We'll come back and do an open lines show one of these days. It's been my pleasure filling in for George Noory, who will be back, of course, next week. Ian Punnett over the weekend, but for right now, from Southeast Asia, Manila, in the Philippines, where it's very dry. I'm Art Bell. Good night, all.
+Well, very much like the government, which when they come many times suggests they are there to help you. All I can say is beware. 20-foot orange giant.
+
+[02:38:21] Art Bell:  
+All right. Well, that'll do it. I wish we had more time for open lines. I really do. We'll come back and do an open lines show one of these days. It's been my pleasure filling in for George Noory, who will be back, of course, next week. Ian Punnett over the weekend, but for right now, from Southeast Asia, Manila, in the Philippines, where it's very dry. I'm Art Bell. Good night, all.
