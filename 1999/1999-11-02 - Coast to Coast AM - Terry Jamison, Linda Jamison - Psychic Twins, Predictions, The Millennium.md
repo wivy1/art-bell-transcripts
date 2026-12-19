@@ -601,7 +601,7 @@ And so that does happen with us, but we take it much farther, and we're able to 
 [00:53:09] Art Bell:  
 When did you two realize that your psychic abilities went beyond the norm, even for twins.
 
-[00:53:17] Unknown Speaker 7:  
+[00:53:17] Linda Jamison:  
 I would say it's probably around 15 years ago. Terry and I began to experiment with psychic work, and we decided all of a sudden one day together that we could probably get more detailed information through automatic or channeled writing. We had never really known anyone who did this. We just decided to give it a try, and we thought, well, maybe we can actually write answers that come from the spirit world or a higher source of intelligence. And sure enough, we did. We were able to write pages and pages of information in an almost archaic language.
 
 [00:53:59] Art Bell:  

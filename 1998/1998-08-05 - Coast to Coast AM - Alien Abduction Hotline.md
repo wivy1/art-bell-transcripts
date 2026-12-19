@@ -450,13 +450,13 @@ First, the top local news on KOMO News Talk 1000.
 [00:45:21] Jeff French:  
 KOMO News Time 11:02. Good evening. I'm Jeff French with this hour's top local stories. And fire continues to top our news. Several wildfires are burning across our state. The biggest right now at the south shore of Lake Chelan. The 25 Mile Creek Fire has now burned at least 4,000 acres, and firefighters having a difficult time getting a handle on that blaze because of the erratic winds and the rugged terrain, the Forest Service says that fire began in some leaves about nine days ago and exploded to life last night. Firefighters are tackling a grass fire near the town of Tenino. That's in Thurston County. 150 acres have burned. Fire lines have been built around homes, but they are not threatened at this point. It's hoped that that fire will be out by tomorrow morning. Firefighters earlier today were able to knock down a grass and brush fire that broke out near Shelton. That blaze burned through high voltage power lines, and that sparked other fires and caused a widespread power outage on the Kitsap and Olympic Peninsulas. Up in Bellingham, an apartment complex burned; eight units destroyed, and that made 25 residents homeless. No reports of any injuries. The cause of that fire is under investigation. Federal authorities are joining in the investigation following this morning's bombing of a Shoreline police cruiser. Detectives say someone put a large firecracker or tennis ball bomb underneath the car's gas tank and then lit the fuse, that resulted in an explosion and fire that destroyed the vehicle.
 
-[00:46:49] Unknown Speaker 4:  
+[00:46:49] Steve (recording):  
 Oh yeah, it was huge, was big, big. It was like a big fireball, just
 
 [00:46:54] Jeff French:  
 That's Steve Craddie. He lives next door to the police station where the bombing occurred. Police and Federal Bureau of Alcohol, Tobacco, and Firearms agents are looking for a motive and suspects in that case. This news update brought to you by Albertsons, which introduces Certified Angus Choice beef. It's naturally juicier, more tender, and more flavorful. You'll love it naturally, Albertsons. It's your store. KOMO News Time, 11:04. We'll check traffic and weather coming up in a moment. KOMO News Time, 11:05. A check of the KOMO 24-hour traffic network. Northbound the Valley Freeway at fifteenth Northwest. There was an earlier accident that's in the Auburn area. That's been cleared, but traffic is still slow approaching the scene as there are police, State Patrol troopers at the scene of that earlier mishap. And a stalled semi that lost its trailer southbound I-5 approaching Highway 18 and Federal Way is still blocking the center lane. This traffic check is service of Fast Signs. Put the sign experts at Fast Signs to work for you today. Fast Signs, your single source for all of your signage and banner needs. Eight area locations. The exclusive KOMO Weather Center forecast: clouds overnight into the morning with local drizzle, then afternoon clearing with a high tomorrow in the mid seventies. News on the hour, the half, or when it breaks. I'm Jeff French on KOMO News Talk 1000.
 
-[00:49:10] Unknown Speaker 5 (recording):  
+[00:49:10] Unknown Speaker 4 (recording):  
 He's intriguing. He's captivating, and he can stay up really late. It's Coast to Coast with Art Bell on KOMO News Talk 1000.
 
 [00:49:26] Ross Mitchell:  
@@ -1248,7 +1248,7 @@ Richard Butler, the head of the UN's weapons team, has described this as being t
 [01:42:31] Dorothy McIntyre:  
 Butler plans to brief the UN Security Council today. Residents of Marion, Indiana, saw the worst flooding in decades Wednesday when the Mississinewa River spilled over its banks, forcing an evacuation.
 
-[01:42:42] Unknown Speaker 6:  
+[01:42:42] Unknown Speaker 5:  
 Only thing we can do is try to Beat it and hope it doesn't rain anymore. But look like it is.
 
 [01:42:48] Dorothy McIntyre:  
@@ -1266,7 +1266,7 @@ For individual investors, it's not market timing; it's time in the market. The l
 [01:43:41] Dorothy McIntyre:  
 Farrell was on ABC's Nightline. You're listening to ABC News.
 
-[01:43:45] Unknown Speaker 7 (recording):  
+[01:43:45] Unknown Speaker 6 (recording):  
 More traffic, more often. Reports every six minutes. More on KOMO News Talk 1000.
 
 [01:43:54] Eric Kirschner:  
@@ -1281,7 +1281,7 @@ The boys were taken to Harborview Medical Center for observation and are reporte
 [01:44:58] George Lynn:  
 Ray Ford was fishing in a lake when his boat overturned, throwing him into the water. Investigators say he got caught on the anchor, which pulled him overboard and caused him to drown. Some of Ford's colleagues say they'll remember him as a guy who always got the job done.
 
-[01:45:12] Unknown Speaker 8:  
+[01:45:12] Unknown Speaker 7:  
 If he needed something, he would do it. And hard worker and actually excellent firefighter. Ray was the first one usually into a house.
 
 [01:45:20] George Lynn:  
@@ -1290,7 +1290,7 @@ Ford served 24 years with the fire department. He leaves behind two kids, a gran
 [01:45:27] Eric Kirschner:  
 Federal authorities are joining in the investigation following Wednesday morning's bombing of a Shoreline police cruiser. Detectives say someone put a large firecracker or tennis ball bomb underneath the car's gas tank and lit the fuse, resulting in an explosion and fire that destroyed the vehicle.
 
-[01:45:42] Unknown Speaker 4:  
+[01:45:42] Steve (recording):  
 Oh yeah, it was huge. Was big big. It was like
 
 [01:45:44] Eric Kirschner:  
@@ -1299,7 +1299,7 @@ Steve Crady, who lives next door to the police station where the bombing occurre
 [01:47:16] Eric Kirschner:  
 The KOMO 24-hour traffic network. Roadway is wide open for your early morning commute. Construction going on 520 eastbound. Closed down to one lane there, so do drive carefully. In the exclusive KOMO Weather Center forecast, low clouds and fog develop. Possibility of local drizzle. Lows near 55 degrees. Later on, the highs near 75. Cloudy skies, 66 degrees in downtown Seattle. At KOMO News Talk 1000. News at the top of the hour. The half or when it breaks. I'm Eric Kirschner on KOMO News Talk 1000, Seattle's news, traffic, and weather station.
 
-[01:47:45] Unknown Speaker 5 (recording):  
+[01:47:45] Unknown Speaker 4 (recording):  
 Now, Coast to Coast with Art Bell on KOMO News Talk 1000.
 
 [01:47:59] Ross Mitchell:  
@@ -2064,25 +2064,25 @@ Security at the federal courthouse here in Washington, where Monica Lewinsky wil
 [02:41:17] Dorothy McIntyre:  
 Hall of Fame broadcaster Jack Brickhouse has died in Chicago. The longtime voice of the Chicago Cubs was 82. He had undergone surgery for a malignant brain tumor in March. And Todor Zhivkov, Bulgaria's former longtime communist dictator and the last surviving Soviet bloc Stalinist leader, has died. He was 86. Zhivkov had suffered from various health problems for several months. It's raining again in Marion, Indiana, but so far no additional evacuations have been ordered. Yesterday, heavy rain and a broken levee prompted the evacuation of 20 homes. Today marks the 53rd anniversary of the bombing of Hiroshima, Japan, the world's first atomic bombing. Thousands of people gathered there to remember the dead and renew their commitment to peace. You're listening to ABC News.
 
-[02:42:01] Unknown Speaker 9 (recording):  
+[02:42:01] Unknown Speaker 8 (recording):  
 News in the morning, stimulating talk all day on KOMO News Talk 1000.
 
 [02:42:08] Eric Kirschner:  
 KOMO News Time 1:02. Good Thursday morning. I'm Eric Kirschner with this hour's top local stories. Seattle police continue to search for a man believed to have abducted two young boys in West Seattle yesterday afternoon. The nine and eleven year olds were seen by neighbors wandering out of some woods with no clothes on. Investigators closed off several streets in the Delridge area and brought in canine units. Police spokesman Christie-Lynne Bonner says the suspect is described as a white male, thirty-five to forty years old, wearing with great black, with gray black hair, wearing a blue shirt and orange or gray shorts or pants. The boys were taken to Harborview. A KeyBank branch in Seattle's International District, is open again following a bold weekend break-in where burglars cleaned out over 200 safety deposit boxes. The thieves entered the vault by entering a crawl space and then drilling through 18 inches of reinforced concrete.
 
-[02:42:54] Unknown Speaker 10:  
+[02:42:54] Chris Arnold (recording):  
 This was not your garden variety bank robbery by any stretch. Certainly, it's put our company in a difficult situation.
 
 [02:43:03] Eric Kirschner:  
 KeyBank spokesman Chris Arnold says the burglars were able to override the bank's alarm system and no one was there when the heist finally was discovered. Was Monday morning. This customer may have lost everything he kept in one safe deposit box.
 
-[02:43:14] Unknown Speaker 11:  
+[02:43:14] Unknown Speaker 9:  
 It's pretty shocking. To say the truth, because that's the reason you put stuff in a safety deposit to keep from you know losing it.
 
 [02:43:23] Eric Kirschner:  
 Unless bank customers bought their own policies, the items taken in the burglary were not insured. Some leaders of Washington state's Indian tribes were in the nation's capital yesterday, explaining to federal regulators why they need slot machines at tribal casinos. The flap is over an order by the government for the Shoalwater Indian Tribe to remove several hundred of the gambling devices from its casino near the coastal town of Tokeland. Joseph McCruthers of the Toar Colville Tribe says the slots bring in much needed revenue.
 
-[02:43:48] Unknown Speaker 12 (recording):  
+[02:43:48] Unknown Speaker 10 (recording):  
 Been a big boost for our tribe. It's about 75% to 80% of our revenues right now is our machine gaming.
 
 [02:43:55] Eric Kirschner:  
@@ -2094,7 +2094,7 @@ The threat of erratic winds came through. We have fairly erratic winds right now
 [02:44:22] Eric Kirschner:  
 Temperatures have also been above the century mark. The blaze is just one of a number that have burned in Washington State. Tens of thousands of acres have been destroyed. Back with traffic and weather right after this on KOMO News Talk 1000. In the KOMO 24-hour traffic network, no accidents. Lots of construction out there. Do drive carefully as you drive through that. Just look at traffic. A service at the Museum of Flight. It's Seafair and the Blue Angels are back. Come see them. Come close. Thursday through Sunday outside the museum. A flight at the south end of Boeing Field. In the exclusive KOMO Weather Center forecast: low clouds, fog developing, chance of local drizzle. Lows near fifty-five. Cloudy skies and sixty-four degrees in downtown Seattle. At KOMO News Talk 1000. Next news at the bottom of the hour when it breaks. I'm Eric Kirschner on KOMO News Talk 1000.
 
-[02:46:03] Unknown Speaker 5 (recording):  
+[02:46:03] Unknown Speaker 4 (recording):  
 Entertaining, stimulating, provocative. It's Coast to Coast with Art Bell on KOMO News Talk 1000.
 
 [02:46:19] Ross Mitchell:  
