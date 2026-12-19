@@ -734,7 +734,13 @@ And that's it. All right. So, what is your first recollection? Your first recoll
 The first thing that I remember was being in a very complete, utterly black place. It- I didn't have any sense of up or down or direction or perspective. It was just as black as you can imagine. And in this place, I had an awareness that I still had a body, but other than that, I had no idea where I was or what was happening next at all. You know, I was just kind of stunned.
 
 [00:50:13] Art Bell (recording):  
-Was there any sense of the real world? The Sarah was no, no.
+Was there any sense of the real world? The Sarah was…
+
+[00:50:20] Caller 6 (Sarah) (recording):  
+No.
+
+[00:50:20] Art Bell (recording):  
+No.
 
 [00:50:21] Caller 6 (Sarah) (recording):  
 No, it was.
@@ -1466,7 +1472,7 @@ I don't know.
 I don't know either. I haven't done a very good job with that.
 
 [01:29:43] Art Bell (recording):  
-All right. Let's finish it. You came out of this second room where people were on a yellow floor, sort of.
+All right. Well, let's finish it. You came out of this second room where people were on a yellow floor, sort of.
 
 [01:29:49] Caller 6 (Sarah) (recording):  
 Yes.

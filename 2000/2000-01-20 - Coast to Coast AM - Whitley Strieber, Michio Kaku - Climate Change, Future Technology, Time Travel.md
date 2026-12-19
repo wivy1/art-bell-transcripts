@@ -1523,10 +1523,22 @@ You say, "Well, how are you, slash, squiggle, today?"
 That's right. We use stop talk when we talk to each other.
 
 [01:55:58] Art Bell:  
-West of the Rockies, you're on the air with Dr. Kaku. Hi.
+West of the Rockies, you're on the air with Dr. Kaku.
+
+[01:56:00] Caller 4 (Rob):  
+Hi.
+
+[01:56:01] Art Bell:  
+Hi.
 
 [01:56:01] Caller 4 (Rob):  
-Hi. Good morning, Professor. Good morning, Art. Morning. Morning. Rob from LA here. Yeah, things about the black hole and the weather. I was going to say about it's strange. I don't know. You're the first person I've ever listened to that actually talks about the same sort of things I talk about. It's weird. I explain things in physics to people and stuff. It's funny. One person asked me about UFOs. I said, "We're no more gonna notice UFOs because if they were here in front of us, they'd be so advanced, it'd be like a dog trying to identify a plane flying over."
+Good morning, Professor. Good morning, Art. Morning.
+
+[01:56:03] Michio Kaku:  
+Good morning.
+
+[01:56:04] Caller 4 (Rob):  
+Rob from LA here. Yeah, things about the black hole and the weather. I was going to say about it's strange. I don't know. You're the first person I've ever listened to that actually talks about the same sort of things I talk about. It's weird. I explain things in physics to people and stuff. It's funny. One person asked me about UFOs. I said, "We're no more gonna notice UFOs because if they were here in front of us, they'd be so advanced, it'd be like a dog trying to identify a plane flying over."
 
 [01:56:31] Caller 4 (Rob):  
 And it's basically the same thing. It could even be here and weren't not even seen them yet.

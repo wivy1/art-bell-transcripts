@@ -1141,7 +1141,7 @@ Well, you know, we were kind of talking about this a little bit earlier. Domesti
 No, that sounds good to me.
 
 [01:22:53] Art Bell:  
-Yeah, seems wise. It seems wise. I had heard, for example, that long before we would hit $55 per barrel, that you know the pumping in California and all around the nation would be going full tilt boogie, but it's not yet. Really, isn't? I mean, we're already at $55 a barrel, and they're not crank. You don't see them cranking up yet, so maybe that's the wrong price. Maybe it's going to be $75 a barrel, $100 a barrel before it becomes interesting and productive to start our own wells up again to get what's left. I don't know. First-time caller line, you're on the air.
+Yeah, seems wise. It seems wise. I had heard, for example, that long before we would hit $55 per barrel, that you know the pumping in California and all around the nation would be going full tilt boogie, but it's not yet, really, is it? I mean, we're already at $55 a barrel, and they're not crank. You don't see them cranking up yet, so maybe that's the wrong price. Maybe it's going to be $75 a barrel, $100 a barrel before it becomes interesting and productive to start our own wells up again to get what's left. I don't know. First-time caller line, you're on the air.
 
 [01:23:35] Caller 16 (Stephanie):  
 This is Stephanie from Del Mar, California. Hello. Hello. I'm also an organic farmer.
@@ -1276,7 +1276,7 @@ This is Jim in Colorado.
 Yo, Jim.
 
 [01:34:50] Caller 17 (Jim):  
-Hey, Art. You ever feel like that guy on the movie Network that you're mad as hell and you're not going to take this anymore?
+Hey, Art. Do you ever feel like that guy on the movie Network that you're mad as hell and you're not going to take this anymore?
 
 [01:34:56] Art Bell:  
 Yeah.

@@ -551,6 +551,7 @@ Yeah, Mars and the Earth were formed at the same time, but Mars hasn't been resh
 [01:00:08] Art Bell:  
 Hold tight, Professor. We'll be right back. This is Coast to Coast AM. What an honor, Professor Jim Bell. We're learning the real story of what we're finding on Mars. He's the man who runs the machines, Spirit and Opportunity, the little crawlers that we have on Mars that were supposed to last about three months and they're well, just about three years into their mission. That in itself is nothing short of incredibly amazing, just amazing. Back to what we're learning about Mars in a moment.
 
+[01:01:00] Art Bell:  
 Once again, Professor Jim Bell. Jim, welcome back. Now you were saying that Mars is relatively young, as is Earth. So we're what about the same age, roughly? Is that a good guess?
 
 [01:01:12] Jim Bell:  

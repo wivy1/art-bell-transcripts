@@ -135,7 +135,7 @@ I do. Look, there is no hobby. Ham radio has enriched my entire life. It is prob
 Yeah, because ever since I've started listening to you, I just heard you talk about this ham radio, and it just sounds so fascinating. And I love studying electronics and radio and the ionosphere, and it's just so interesting to me. And
 
 [00:29:37] Art Bell:  
-Everybody, that's the path for you. Just find a club in your area; they'll take it from there.
+Then, buddy, that's the path for you. Just find a club in your area; they'll take it from there.
 
 [00:29:42] Caller 4 (Nathan):  
 Thank you. It's been an honor speaking to you.
@@ -204,7 +204,7 @@ Well, I was asleep. My wife was asleep.
 Right.
 
 [00:34:59] Caller 6 (Paul):  
-And I woke up screaming. This huge flash, white flash, went off in the room, and my wife was screaming too. The house felt like it was exploding, and I opened our door and ran out to look for the children. I was thinking the walls would be gone, the roof was gone,
+And I woke up screaming. This huge flash, white flash, went off in the room, and my wife was screaming too. The house felt like it was exploding, and I opened our door and ran out to look for the children. I was thinking the walls would be gone, the roof would be gone,
 
 [00:35:17] Art Bell:  
 Right.
