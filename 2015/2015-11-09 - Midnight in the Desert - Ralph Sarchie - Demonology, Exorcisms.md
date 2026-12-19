@@ -641,7 +641,7 @@ I'm fine. John, you're a little far away from your microphone. Whatever it is yo
 Okay, can you hear me now?
 
 [01:22:40] Art Bell:  
-Well, you're still echoing, but go ahead.
+Well, you're still echoey, but go ahead.
 
 [01:22:42] Caller 1 (John):  
 Well, I'm sorry about the connection. I thought it was better, but I wanted to ask your guest. Hello, Ralph. I wanted to ask your guest if he knew that about one of your guests earlier on your new show that told the story that Father Malachi Martin had been a contract agent for the Central Intelligence Agency.
@@ -671,10 +671,10 @@ But you've heard these things.
 I've heard rumors, of course, you know, and I would say that this could be very feasible. But you got to remember that the Vatican had themselves a probably one of the best intelligence agencies in the entire universe because God was at the head of that one.
 
 [01:25:02] Art Bell:  
-Okay, Jackson, Mississippi. Hello.
+Okay, Jackson, Mississippi.
 
 [01:25:06] Caller 2:  
-Hello.
+Hello. Hello?
 
 [01:25:08] Art Bell:  
 Yes, ma'am. You've got a lot of noise in the background.
@@ -791,7 +791,10 @@ Yes, you would like me. Oh well, yeah. So when I say my prayers and I say to the
 Can't argue with that, I guess.
 
 [01:33:09] Art Bell:  
-All right, let's go to Phoenix. You're on the air with Ralph Sarchie. Hi.
+All right, let's go to Phoenix. You're on the air with Ralph Sarchie.
+
+[01:33:13] Caller 5 (Michael):  
+Hi.
 
 [01:33:15] Caller 5 (Michael):  
 Hi, this is Michael. Yep,
@@ -1016,7 +1019,7 @@ So the whole thing is demonic. If
 I would believe it's demonic because it leads us away from that thought of we are created in the image of God. If there is another being created, then that theory is pretty much out of whack.
 
 [01:54:28] Art Bell:  
-Okay, then. Oh, Ralph, I've got one for you, buddy. I sure got one for you. All right, then. Let's imagine the following, Ralph. A being comes down, representative of another world of alien beings, intelligent alien beings, and down the ramp he walks of the spacecraft, and we find a way to communicate with him, and he indicates that he seems like a good fella for the most part. But Ralph, he indicates that he doesn't understand the concept of God or religion or anything to do with anything like that. But yeah, he's a good fella, nevertheless. You would dub that being a demonic being?
+Okay, then. Oh, Ralph, I've got one for you, buddy. I've sure got one for you. All right, then. Let's imagine the following, Ralph. A being comes down, representative of another world of alien beings, intelligent alien beings, and down the ramp he walks of the spacecraft, and we find a way to communicate with him, and he indicates that he seems like a good fella for the most part. But Ralph, he indicates that he doesn't understand the concept of God or religion or anything to do with anything like that. But yeah, he's a good fella, nevertheless. You would dub that being a demonic being?
 
 [01:55:14] Ralph Sarchie:  
 Well, at this particular point, yeah, and I know it's a hypothetical situation. It is, so it's a pretty tough question to answer. I am always searching for answers.
