@@ -971,7 +971,7 @@ Sure. First-time caller line. You're on the air with Lauren Weinstein and Art Be
 [02:10:40] Caller 9:  
 Good evening, Lauren. How you doing, Art?
 
-[02:10:42] Art Bell:  
+[02:10:42] Lauren Weinstein:  
 Hi there.
 
 [02:10:42] Caller 9:  

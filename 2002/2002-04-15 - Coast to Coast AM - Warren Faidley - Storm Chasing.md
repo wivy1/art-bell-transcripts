@@ -14,7 +14,7 @@ I before moving on, well, here's an interesting one from Racine, Wisconsin. Art,
 Now, let me tell you what happened here. Yesterday, I began receiving weather reports indicating there was a giant pressure gradient difference developing here in the West. And we had very hot weather. We were touching a hundred degrees during the day and only going down into the 80s at night. Right now, the temperature is 55.9 degrees. Now, we went down approximately 30 degrees in both daytime and nighttime temperature in a period of three hours. We were getting warnings yesterday that we were going to get winds here, perhaps in excess, gusting in excess of 60 miles per hour. You know, there's a lot of times when you hear these warnings and it turns out to be 30 or 40. But not 60 today, and we were very concerned. So Ramona and myself went to the radio station yesterday afternoon, and then again last night during George's program, and we tried to warn everybody. We told them what we saw coming, and said they had better batten down the hatches. Well, let me tell you, a beginning about mid morning, and beginning to get severe at about noon. In all the years I've lived in the desert, and we get big winds in the desert, you know we're used to them. I have never seen anything like this. Now I cannot be sure. All I can tell you is I looked over at my Davis weather station. I was at KNYE, of course. Both Ramona and myself went down when this began, and I looked over. We were almost always in excess of 60 miles an hour. We were frequently in excess of 70 miles an hour, and it hit 84 miles per hour. Now there is a significant amount of damage to our town. Quite a bit of damage. There are obviously fences down. Buildings have blown over. Several houses have self-destructed. They're nothing more than a sort of pieces of small pieces of matchbox right now. We really, really got slammed. Was a very frightening experience for all concerned, and what we did was go down to our local station, KNYE, and get on the air and begin talking with people. And we were blessed; so many areas of town lost power. We didn't, but one short moment, and we got on the air and began talking with local residents, taking reports of damage. It was so bad they didn't let the children out of school at the appointed time. Las Vegas also caught hell, but it's my understanding it wasn't quite as bad as what we got. McCarran International Airport was closed. The desert was a screaming mess, and all over town there are down power lines. There are down trees, and by the way, a lot of people have trees over their homes right now. You're going to want to get that taken care of rapidly, as there is more wind on the in the forecast for Wednesday. It was a very harrowing day. Now it's kind of interesting because I've got tonight's guest in the next hour. He is going to be a storm chaser of all things. Warren Faidley is going to be here. He's a professional storm chaser, and we'll have a lot to talk about because I used to do that. But what we had today, oh my God, what we had today was incredible. It was beyond all belief. I'm telling you, it was just. Any cars that were out got a new paint job, or at least will have one. They were sandblasted. Our neighbor here at the house, our neighbor, not that we were at the house, we stayed at the radio station and dutifully talked to people. But when we got home, we discovered our neighbor's roof has a very large section of it gone, and he needs to be notified of that fact. So if you're out there, bud, you need to check in. Portion of your roof there at the top is missing, and not just tiles. They, you know, have these very special tiles, but down to where you can see the insulation, and that's an obvious danger either for more wind or for any moisture. A lot of people in very serious trouble here. A lot of people lost a lot of possessions here in the desert today. It was awful. It was absolutely awful. And if you can think of 70 and 80 mile an hour winds, that went on for three solid hours. To a lesser degree, for probably well all day until the sun finally went down. But all day long, and then for three hours there was nothing but sheer terror. When you have 70 to 84 mile an hour winds, it's sheer terror. You have no idea what's coming down or what's probably going to come down. So I am going to restrict the first-time caller line to people in Pahrump or the Southern California area that experienced this today. There is no doubt our weather is in the midst of a serious change, and it is going to become more violent and stranger very, very quickly. That would seem apparent. I think George had a guest last night on about a new ice age, the possibility of a new ice age. Well, that may be, or it may be global. You know, who knows? The only thing obvious out of it, while the scientists argue, is that there is a massive, massive change underway, and we got a taste of it here today. Whether the jet stream, of course, was over us or near us, it may have actually come down and touched down. Who knows? I have never in my life seen sustained winds like that here in the desert, and that would include about my short fifteen years' experience here in Pahrump, Nevada. Nothing like this has ever happened before, and I inquired of many, many local residents as I talked to them through the day. It's pretty scary if anybody had ever seen anything this bad before, and uniformly they said absolutely not.
 
 [00:12:13] Art Bell:  
-And again, I want to remind my audience that I'm just holding this first-time caller line open for people in the local area who experienced what I just told you about. You just can't imagine the damage around the valley: down trees, down power lines, homes destroyed or very heavily damaged. Others not as heavily damaged. It just sort of it ranged. It was awful, absolutely awful. On the first-time caller line, you're on the air. Hello.
+Well, all right, here we go. And again, I want to remind my audience that I'm just holding this first-time caller line open for people in the local area who experienced what I just told you about. You just can't imagine the damage around the valley: down trees, down power lines, homes destroyed or very heavily damaged. Others not as heavily damaged. It just sort of it ranged. It was awful, absolutely awful. On the first-time caller line, you're on the air. Hello.
 
 [00:14:11] Caller 1 (John):  
 This is John from Sandy Valley.
@@ -566,10 +566,10 @@ So it did come through Salt Lake.
 Yeah, 90 mile an hour winds, power poles blown down, trucks blown over, the whole bit.
 
 [00:41:02] Art Bell:  
-I'll tell you, my friend, we're going into a time when weather is-it's going to get more violent all the time, and I guess we just had our own local taste of it here in the
+I'll tell you, my friend, we're going into a time when weather is-it's going to get more violent all the time, and I guess we just had our own local taste of it here in the West.
 
 [00:41:11] Caller 10 (Wild Bill):  
-West. One of the first times I ever heard your show was when Ed Dames was on there talking about the wind, how many years ago now?
+One of the first times I ever heard your show was when Ed Dames was on there talking about the wind, how many years ago now?
 
 [00:41:17] Art Bell:  
 Well, you remember all those years ago, sir. What he said was, for the first time, the jet stream will begin to touch down. Yep. Well, I think it came down and touched us a bit.
@@ -914,7 +914,7 @@ Thank you very much.
 Okay, Art.
 
 [00:49:22] Art Bell:  
-And take care. We just went down there and did reports through the whole thing, onto this 195-foot tower. It was a pretty harrowing day. Just giving you an idea. Local line, you're on the air. Hello.
+And take care. We just went down there and did reports through the whole thing, onto this 195-foot tower. And so it was a pretty harrowing day. Just giving you an idea. Local line, you're on the air. Hello.
 
 [00:49:38] Caller 16 (Bill):  
 Yes, Bill, Salt Lake City.
@@ -1055,7 +1055,7 @@ Well, to put it as simple as you can, it was just a very intense low pressure sy
 So it was a pressure gradient then, different.
 
 [01:08:03] Warren Faidley:  
-Correct, right? Yeah, the atmosphere is always trying to balance. You know, you have the holes which are low pressure, and you have the highs which are the building pressure. If you look at it that way, and this was just one of those holes in the atmosphere being rapidly filled with flowing air, and that on the surface that translates into really high winds.
+Correct, right? Yeah, the atmosphere is always trying to balance. You know, you have the holes which are low pressure, and you have the highs which are the building pressure, if you want to look at it that way, and this was just one of those holes in the atmosphere being rapidly filled with flowing air, and that on the surface that translates into really high winds.
 
 [01:08:20] Art Bell:  
 Well, I tell you, we dived 30 degrees in an extremely short time. So that tells you how much energy was at battle. I guess is a way to put it.
@@ -1244,7 +1244,7 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 My guest is Warren Faidley. He's one of the premier storm chasers in America, and we've got a lot of storms to chase in America. I just got a really interesting email. It says, "Hi Art, my name is Frankie Muniz, and I'm probably slaughtering your name." I hope not, Frankie. He says, "I play on Fox's Malcolm in the Middle, where I play Malcolm. My friend Haley turned me on to your show, and I think the show's really interesting. So interesting, every night I go to bed, I flip it on, listen the whole night while I'm asleep. Anyway, I heard your show on the Shadow People, and I still believe in them. Well, just wanted to write and tell you I'm a big fan. Best wishes in the near future." That's Malcolm. Best wishes to you too, Malcolm. We're big fans of your show, and I suspect we've been watching you longer than you've been listening to us. But it's good to have you aboard. Be a lot of fun to interview you one night if you would enjoy doing that. I'm sure we could fit in an hour slot for Malcolm. That's an incredible show, and it deserves every single award that it's received. And boy, it's received a lot of them. All right, we'll get back to the weather and storm chasing, and there's just been a lot of weather here, so it's a grand topic for me this night.
 
 [01:33:03] Art Bell:  
-May be outside your immediate storm chasing experience. However, it may relate to what we're talking about tonight. You know, we've got a situation in the world right now where, for example, the Larsen B ice shelf just collapsed and is in a million pieces right now and can be seen from satellite at the down at the Antarctic. At the North Pole, our Navy is talking about a new ocean because it's melting. No more subs being able to hide under the ice up there because there won't be any ice in Alaska. The tundra is melting. I mean, there are some fairly significant changes going on in the world right now, and that's bound to affect your work.
+All right, Warren, this may be outside your immediate storm chasing experience. However, it may relate to what we're talking about tonight. You know, we've got a situation in the world right now where, for example, the Larsen B ice shelf just collapsed and is in a million pieces right now and can be seen from satellite at the down at the Antarctic. At the North Pole, our Navy is talking about a new ocean because it's melting. No more subs being able to hide under the ice up there because there won't be any ice in Alaska. The tundra is melting. I mean, there are some fairly significant changes going on in the world right now, and that's bound to affect your work.
 
 [01:33:43] Warren Faidley:  
 Absolutely, and over the course of the last twenty years, I've noticed changes. The best example, if you ask anyone here in the Southwest, in Tucson, about the summer monsoons, they'll tell you that in the last ten to fifteen years, the monsoons have changed. As a matter of fact, most of the what I would consider my best lightning shots were accomplished ten or fifteen years ago when we had a large volume, a large number of summer thunderstorms. But in the last ten or fifteen years, that number has dropped off.
@@ -1334,10 +1334,10 @@ May I ask you a question? I'm also weather nut, and when there's a hurricane, fo
 I have run into them.
 
 [01:38:47] Art Bell:  
-You have run into on
+You have run into them?
 
 [01:38:48] Warren Faidley:  
-Different stories.
+On different stories.
 
 [01:38:49] Art Bell:  
 I've always wondered, you know, during a hurricane, the practice lately has been to take some poor correspondent who doesn't seem to be have anything better to do that day, I guess, and say, "Listen, you're on an airplane. You're going down to where we think the eye of the hurricane is going to be." And here's this poor guy hanging onto a lamp pole, you know, with a camera pointed at him. And you wonder, man, he drew the short straw.
@@ -1637,7 +1637,7 @@ Well, I don't know. I know that tornadoes can move in very odd directions, and t
 Right.
 
 [02:08:45] Warren Faidley:  
-But they can do odd things. There's tornadoes that have made complete circles. There's tornadoes that have stopped. There's tornadoes. Matter of fact, a couple years ago, there was one moving at 100 miles per hour.
+But they can do odd things. There's tornadoes that have made complete circles. There's tornadoes that have stopped. There's tornadoes. As a matter of fact, a couple years ago, there was one moving at 100 miles per hour.
 
 [02:08:54] Art Bell:  
 I heard, Warren, that occasionally tornadoes have actually become so strong, so fast, that they've broken away from the thunderstorm that was feeding them and moved ahead of it.
@@ -1798,8 +1798,11 @@ You know, there's some researchers in Oklahoma that are doing that right now. A 
 [02:22:21] Art Bell:  
 Oh, that's an interesting term.
 
-[02:22:23] Warren Faidley:  
-So they're learning. I mean, for example, they've found out that a lot of the tornadoes are the result of boundaries left over from other storms. Matter of fact, if I remember right, on this day, I believe there were some existing on the Oklahoma day in 1999. There were some boundaries from previous precipitation earlier in the day.
+[02:22:23] Art Bell:  
+So they're learning.
+
+[02:22:24] Warren Faidley:  
+I mean, for example, they've found out that a lot of the tornadoes are the result of boundaries left over from other storms. Matter of fact, if I remember right, on this day, I believe there were some existing on the Oklahoma day in 1999. There were some boundaries from previous precipitation earlier in the day.
 
 [02:22:42] Art Bell:  
 Just as a matter of interest, since you do this as a full time profession, when things are totally calm and it's a beautiful day and the birds are singing and there's no bad weather anywhere, do you sit around and pout or what?
@@ -2537,7 +2540,13 @@ Yeah, but his point was it inevitably changes course. So when you want to get in
 Right. Sometimes they'll ask for the next kin to kind of stir your emotions and make you think about it, which they've done to me on several occasions.
 
 [03:34:03] Art Bell:  
-But well, maybe we can go together. There we go. Do you live broadcast from the eye of the hurricane? Yeah, you do take volunteers in occasionally.
+But well, maybe we can go together.
+
+[03:34:05] Warren Faidley:  
+There we go. Live broadcast from the eye of the hurricane.
+
+[03:34:09] Art Bell:  
+Yeah, you do take volunteers in occasionally.
 
 [03:34:12] Warren Faidley:  
 We work with volunteers, same people I've worked with for years. I'm kind of against getting too many people in a group because it gets a little bit more difficult to keep track of everyone and be safe. But I'm you know it's just one of those things where I'd rather chase with people that have some experience now. Occasionally, I do offer, you know, opportunities for people to chase, but of course there is a fee for that, and that's just the way it goes. You know, you have to support chasing.
@@ -2597,7 +2606,7 @@ Really,
 Last year in Childress, Texas, I waited too long in one location and decided not to move, and I had the actual what we call the mesocyclone go right above me. I mean, you could actually see the rotation, like I was saying before, rapidly rotating right above me. And of course, afterwards, I really was upset with myself for doing something so stupid. Tornado could have came down any second, but that's chasing. One thing I do want to point out, Art, is you know we talked a lot about chasing and how exciting and fun and things like that. But I also want to point out because I did have someone email me at the break here and ask me about this. You know, it's you know it's not always fun and games. There, it's a lot of tragic, you know. There's a lot of tragedy associated with it. And as a journalist, I've seen it. My very first storm chase in 1987. Ironically, the very first day I ever went storm chasing in the plains, I ended up in Saragosa, Texas, which had been hit by a violent tornado and killed, I think, 29 or 30 people. And at that point, as a journalist, you know, I made it very clear to myself that my work from that moment on would involve, you know, safety and education. And a lot of the work I do does go to the Red Cross and the Weather Service. So I want everyone listening to know that you know it is chasing can be exciting like any other job, but there is a serious side of it, and I do take that very serious.
 
 [03:38:11] Art Bell:  
-Now, when you take somebody with you for a fee, whatever, you make them sign releases, that sort of thing?
+Now, when you take somebody with you for a fee, whatever, do you make them sign releases, that sort of thing?
 
 [03:38:17] Warren Faidley:  
 Yeah, I haven't done that yet. I actually put up an ad on eBay to do that to try to raise some funds. But yeah, of course, yeah, they would have to be all kinds of waivers, releases, and things like that signed.
@@ -2735,7 +2744,7 @@ You know, I wouldn't say that. I don't. I don't think there's any evidence that.
 Why would that be? Why would we be such a popular tornado place?
 
 [03:44:03] Warren Faidley:  
-You know, we just have the absolute perfect setup with the Gulf of Mexico bringing the moisture into the Central Plains. You know, with the systems moving across the country the west to the east, it's just it's just the perfect setup of cold air meeting warm air, warm humid air. You really you know couldn't have a better setup to create tornadoes.
+You know, we just have the absolute perfect setup with the Gulf of Mexico bringing the moisture into the Central Plains. You know, with the systems moving across the country from the west to the east, it's just it's just the perfect setup of cold air meeting warm air, warm humid air. You really you know couldn't have a better setup to create tornadoes.
 
 [03:44:27] Art Bell:  
 I see.
@@ -2879,7 +2888,7 @@ It could be. Listen, what a pleasure it has been to have you on the program. Eve
 `www.stormchaser.com`. Really, real easy to remember.
 
 [03:50:48] Art Bell:  
-It sure is, and it's a wonderful website to explore. And you're going to end up bookmarking part of it, Warren. Thank you for being here. Good luck, and listen, listen. Since you've got a cell phone, one of these when you're out there and you're really into something hot. Let's arrange a way for you to get through to me.
+It sure is, and it's a wonderful website to explore. And you're going to end up bookmarking part of it, Warren. Thank you for being here. Good luck, and listen, listen. Since you've got a cell phone, one of these nights when you're out there and you're really into something hot. Let's arrange a way for you to get through to me.
 
 [03:51:06] Warren Faidley:  
 Absolutely, I'll be happy to do a live broadcast from out there any old time. You just let me know and we'll
