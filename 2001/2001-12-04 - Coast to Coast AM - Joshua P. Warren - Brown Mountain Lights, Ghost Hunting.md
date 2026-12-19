@@ -962,7 +962,7 @@ Well, okay. I don't know where to start. First of all, with the instruments you 
 Well, most frequently, we do find very erratic, spontaneous bursts of electromagnetic energy, and of course, that's you know commonly described in conjunction with paranormal events, especially ghostly events, and that's one of the first things that we do look for any sort of an anomalous field. And aside from that, the typical things that we find really vary a lot. Again, depending on what we're researching, but we are very active in researching the infrared environment.
 
 [01:13:06] Art Bell:  
-Yeah, all right. Let's do one at a time. With regard to magnetic measurements, what is the biggest deviation from the norm that you've seen? Do you see double, triple, a hundred percent more, three hundred percent more, five hundred? What? How big an increase in magnetic effect you see at the height of one of these things?
+Yeah, all right. Let's do one at a time. With regard to magnetic measurements, what is the biggest deviation from the norm that you've seen? Do you see double, triple, a hundred percent more, three hundred percent more, five hundred? What? How big an increase in magnetic effect do you see at the height of one of these things?
 
 [01:13:31] Joshua P. Warren:  
 Well, generally we look at fields which are maybe 1 to 10 milligauss, and that's your TV produces maybe around 5 to 7 milligauss, something like that.
@@ -1088,7 +1088,7 @@ Lines of magnetism, kind of like the Earth itself has. Very interesting. We've b
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:21:15] Art Bell:  
-Well, there's breaking news, folks. CNN is reporting another suicide bombing, or that the police in Jerusalem have reported another suicide bombing. We don't have details beyond that right now. The Israelis have just about had it. That whole situation is falling apart very, very rapidly. All right, stay right there. My guest is Joshua P. Warren. He is an expert. He's a paranormal investigator, and I really want hear about this active stuff, generating electrostatic charges in an area where something's going on. Dicey, I would think, at best. Once again, here is Joshua P. Warren. Joshua, welcome back.
+Well, there's breaking news, folks. CNN is reporting another suicide bombing, or that the police in Jerusalem have reported another suicide bombing. We don't have details beyond that right now. The Israelis have just about had it. That whole situation is falling apart very, very rapidly. All right, stay right there. My guest is Joshua P. Warren. He is an expert. He's a paranormal investigator, and I really want to hear about this active stuff, generating electrostatic charges in an area where something's going on. Dicey, I would think, at best. Once again, here is Joshua P. Warren. Joshua, welcome back.
 
 [01:22:03] Joshua P. Warren:  
 Thank you.
@@ -1250,7 +1250,7 @@ Oh, it's a real beaut. Joshua, hold on, we're at the bottom of the hour. My gues
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the Wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:39:54] Art Bell:  
-It certainly is. And when something is close to you, when an entity is in the area, it's like something is in the air, and you definitely can feel it. Have you ever felt that? Your hair standing on end, a sudden cold rush near you. A lot of people have, and a lot of people have felt and seen a lot more than that. Anyway, Joshua is an investigator into this whole sort of thing, and has been all his life. We'll get right back to- Long as we're on the subject of electromagnetics, I can't let this one go. Joshua, are you familiar with what an MRI is?
+It certainly is. And when something is close to you, when an entity is in the area, it's like something is in the air, and you definitely can feel it. Have you ever felt that? Your hair standing on end, a sudden cold rush near you. A lot of people have, and a lot of people have felt and seen a lot more than that. Anyway, Joshua is an investigator into this whole sort of thing, and has been all his life. We'll get right back to him. As long as we're on the subject of electromagnetics, I can't let this one go. Joshua, are you familiar with what an MRI is?
 
 [01:40:39] Joshua P. Warren:  
 Yes.
