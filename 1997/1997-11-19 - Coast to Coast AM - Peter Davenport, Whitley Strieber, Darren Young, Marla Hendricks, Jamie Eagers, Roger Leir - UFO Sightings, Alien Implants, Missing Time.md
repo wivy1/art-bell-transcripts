@@ -212,7 +212,7 @@ Peter, is where that is out west of Seattle on that big peninsula that forms the
 Right. Okay. This guy was camped up there. I think he was on his own, and this is what he described to us just yesterday morning. That went directly over his head when he was camped up there in the mountains. Here we go.
 
 [00:29:00] Peter Davenport (recording):  
-Mike Kuschman, what'd you see, please, sir?
+Lake Cushman. What'd you see, please, sir?
 
 [00:29:02] Unknown Speaker 2 (recording):  
 Yeah, I went into the mountains that Friday night and doing some driving, and I looked up and saw these about five or six. But they were in a group. There was one in the background that was zigzagging back and forth, and then there was sparks coming off the rear of these craft or whatever they were. So I watched them for quite a while, but they were heading north, northeast.
@@ -854,10 +854,16 @@ Until a month later, here it goes. Okay.
 I wish they would show us again. Perfect UFO. I want to see it again.
 
 [01:33:33] Whitley Strieber:  
-Okay, Art, I'm going to pause
+Okay, Art, I'm going to pause it now.
 
-[01:33:45] Art Bell:  
-But I heard whose voice say it was a perfect UFO. I want to see it again. That was Marla. That was you, Marla.
+[01:33:41] Art Bell:  
+Okay, what I heard, it could have been a little louder, but I heard whose voice say it was a perfect UFO. I want to see it again.
+
+[01:33:50] Whitley Strieber:  
+That was Marla.
+
+[01:33:51] Art Bell:  
+That was you, Marla?
 
 [01:33:52] Marla Hendricks:  
 That was my voice. Yes.
