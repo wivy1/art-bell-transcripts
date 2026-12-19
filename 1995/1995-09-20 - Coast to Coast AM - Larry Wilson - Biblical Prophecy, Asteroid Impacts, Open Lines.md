@@ -1513,7 +1513,7 @@ Oh, I don't know if you say so. You said,
 yeah, right. Everyone's saying
 
 [02:04:42] Art Bell:  
-that. That'd be Gordon. That'd be Gordon Michael Stallion, wouldn't it?
+that. That'd be Gordon. That'd be Gordon Michael Scallion, wouldn't it?
 
 [02:04:45] Caller 14 (Italian Style):  
 Yeah, but you said, “Oh, everyone's saying that.” I'm right. I I called it right off.
