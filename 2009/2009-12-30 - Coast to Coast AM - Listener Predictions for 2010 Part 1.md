@@ -2252,10 +2252,10 @@ My name is Pete, and I'm from Denver, North Carolina.
 Okay, Pete. What do you think is going to happen in 2010?
 
 [02:19:08] Caller 49 (Pete):  
-Well, my prediction in 2010 will be a great year, and the stock market will get to a new ten-year high of 1450.
+Well, my prediction in 2010 will be a great year, and the stock market will get to a new ten-year high of 1,450.
 
 [02:19:14] Art Bell:  
-Wow. 14,500.
+Wow. 14,500?
 
 [02:19:18] Caller 49 (Pete):  
 14,500. Yeah, 14,500. Correct.
@@ -2534,13 +2534,13 @@ Hi, Art. This is the Tree Planter in Eugene, Oregon.
 Tree Planter. Yes.
 
 [02:30:41] Caller 57 (Tree Planter):  
-Yes. My prediction is in a relates to a question that you had to two. You remember the callers that called in about this spiritual awakening.
+Yes. My prediction is in a relates to a question that you had to two. You remember the callers that called in about this spiritual awakening?
 
 [02:30:52] Art Bell:  
 Oh yes, several of them.
 
 [02:30:53] Caller 57 (Tree Planter):  
-And the question you asked is the an event that would precede it. This is the event.
+And the question you asked is an event that would precede it. This is the event.
 
 [02:31:00] Art Bell:  
 Okay.

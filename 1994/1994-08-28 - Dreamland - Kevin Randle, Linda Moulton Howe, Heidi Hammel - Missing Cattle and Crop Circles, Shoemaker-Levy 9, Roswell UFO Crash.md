@@ -1731,13 +1731,13 @@ This is Cal from Los Angeles.
 Los Angeles.
 
 [01:58:27] Caller 26 (Cal):  
-All right. Kevin, I want to ask you about space. Are these interdimensional, or or do they just go to other parts of the universe?
+All right. Kevin, I want to ask you about holes in space. Are these interdimensional, or or do they just go to other parts of the universe?
 
 [01:58:37] Art Bell:  
 You're referring to black holes.
 
 [01:58:39] Caller 26 (Cal):  
-Yes, I had a caller with a couple individuals that informed me that they travel through these holes.
+Yes, I had an encounter with a couple individuals that informed me that they travel through these holes.
 
 [01:58:45] Art Bell:  
 All right, thank you.
@@ -1755,7 +1755,7 @@ Hey, Kevin, how you doing?
 Just fine, thank you.
 
 [01:59:07] Caller 27:  
-I had a couple of questions. One, I find it quite astonishing. Well, most people aren't aware of what's really going on here, and done a lot of marvelous work here. But this is what he is talking about is something that has been documented in multiple cultures for over three thousand years. And I got a question: Is he's heard of this particular device? But this has been I've traced it back through Hebrew, through Greek, Chaldean, many, many, many, many different things of exactly what he's talking about. Events just like this happening many thousands of years ago.
+I had a couple of questions. One, I find it quite astonishing. Well, most people aren't aware of what's really going on here, and Kevin has done a lot of marvelous work here. But this is what he is talking about is something that has been documented in multiple cultures for over three thousand years. And I got a question: Is he's heard of this particular device? But this has been I've traced it back through Hebrew, through Greek, Chaldean, many, many, many, many different things of exactly what he's talking about. Events just like this happening many thousands of years ago.
 
 I mean, even before Christ was born, these events took. I wanted to ask him: Has he heard anything on the time resonifier? It's a device, a resonifier, is something that picks up and knocks on a half. Like when you're tuning a instrument or something, you hit a certain note and it makes the vibrate and it resonifies at a certain frequency. There's supposedly a device that's been created called the time resonifier that you know everybody who is skeptical about it says, well, you know that's ten light years. Would you drive ten years just come over here and see what Earth is about according to this instead of you know having warp one a warp two a warp.
 
