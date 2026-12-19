@@ -373,8 +373,11 @@ Right, and we should also mention, you know, the voices that we play on your sho
 [00:34:25] Art Bell:  
 All right, and people should also understand you're not hearing the responses in live time, as something we've talked about in the past, it might be possible to do so, though not an easy job. You hear them later when you sit down and review the tapes, and as you just mentioned, sometimes you're talking over them, which I guess is sad because you probably miss some good ones.
 
-[00:34:51] Brendan Cook:  
-That's correct. Yeah, there's nothing more frustrating than we'll go, guys. Can you imagine if that you know nobody was talking when that voice came in? But it happens more times than we'd like to admit, where we just talk over whatever it is in the background, and it just it's frustrating.
+[00:34:51] Barbara McBeath:  
+That's correct.
+
+[00:34:52] Brendan Cook:  
+Yeah, there's nothing more frustrating than we'll go, guys. Can you imagine if that you know nobody was talking when that voice came in? But it happens more times than we'd like to admit, where we just talk over whatever it is in the background, and it just it's frustrating.
 
 [00:35:07] Barbara McBeath:  
 I think we've got an example, a good example of that later on on our list.
@@ -673,8 +676,11 @@ All right. Well, you know, we couldn't get out of here without playing a kid's v
 [00:52:55] Art Bell:  
 Actually, kids' voices, folks, kids' voices. Sorry, are actually probably the majority of what they get. Is that fair? Maybe not. It's probably half of what you get, isn't it?
 
-[00:53:11] Brendan Cook:  
-Oh yeah. Yeah. Easy. Yeah, and it's as we mentioned, it's something that really bothers us because, you know, when you hear ghosts and you hear EVP, you don't expect, you know, to hear a child, especially young children that we actually record.
+[00:53:11] Barbara McBeath:  
+Oh yeah.
+
+[00:53:12] Brendan Cook:  
+Yeah. Easy. Yeah, and it's as we mentioned, it's something that really bothers us because, you know, when you hear ghosts and you hear EVP, you don't expect, you know, to hear a child, especially young children that we actually record.
 
 [00:53:27] Art Bell:  
 Right. Okay. So again, this is the I think the final one at this location.
@@ -815,10 +821,10 @@ Yeah, in fact, there'll be a couple of examples of that towards the end of the c
 Okay, that's certainly fair. What percentage of the time do you get?
 
 [01:01:35] Brendan Cook:  
-Not very often, and I think a lot of that has to do with it's because of the locations we're going. I mean, the locations that we investigate are English-speaking locations. You know, I think if we were to investigate, say, in Spain, we'd pick up a lot of Spanish. I know there's a lot of German investigators; they pick theirs up in German. So
+Not very often, and I think a lot of that has to do with it's because of the locations we're going. I mean, the locations that we investigate are English-speaking locations. You know, I think if we were to investigate, say, in Spain, we'd pick up a lot of Spanish. I know there's a lot of German investigators; they pick theirs up in German.
 
 [01:01:57] Art Bell:  
-I think that's you know that's fair. So in other words, these spirits tend to stay, you know, more or less in the area that they know, and I think that's what you would expect. All right, we're going on now to Wilshire, and this is an old theater.
+So I think that's, you know, that's fair. So in other words, these spirits tend to stay, you know, more or less in the area that they know, and I think that's what you would expect. All right, we're going on now to Wilshire, and this is an old theater.
 
 [01:02:12] Barbara McBeath:  
 Yes.
@@ -2026,13 +2032,13 @@ I don't know if it had to figure it out on its own. Maybe it was taught slowly, 
 Well said. I have no explanation for all of this. I believe it.
 
 [02:31:56] Caller 11 (Connie):  
-My question.
+My question-
 
 [02:31:58] Art Bell:  
 Yes,
 
 [02:31:58] Caller 11 (Connie):  
-It's okay. You know, the individual who was talking about needing all the physical aspects to actually speak. Does that mean that he's completely pushing out theories or ideas like telepathy, any other way of communicating via, you know, where you can actually hear the person's voice? I mean, it's not recorded because you're the only one hearing it. But still, telepathy and everything else-if you're actually hearing the sounds and the words-again, this is without a physical being. So I assume that means none of these theories jive with him, or
+If it's okay, you know the individual who was talking about needing all the physical aspects to actually speak? Does that mean that he's completely pushing out theories or ideas like telepathy, any other way of communicating via, you know, where you can actually hear the person's voice? I mean, it's not recorded because you're the only one hearing it. But still, telepathy and everything else-if you're actually hearing the sounds and the words-again, this is without a physical being. So I assume that means none of these theories jive with him, or
 
 [02:32:34] Art Bell:  
 Okay. Oh, your reaction, folks.
