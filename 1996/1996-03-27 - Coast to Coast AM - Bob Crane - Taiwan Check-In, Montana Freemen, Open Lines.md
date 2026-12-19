@@ -1661,7 +1661,7 @@ Really?
 That's - it's just not a completely correct thing to talk about.
 
 [02:12:34] Art Bell:  
-Tell me something. No, we'll talk about it. Come on, we'll talk about anything. You think this last series of Republican primaries across the country was vote fraud?
+Tell me something. No, we'll talk about it. I don't mind. We'll talk about anything. You think this last series of Republican primaries across the country was vote fraud?
 
 [02:12:47] Caller 15:  
 I think that that's a nation of corporate politicians that

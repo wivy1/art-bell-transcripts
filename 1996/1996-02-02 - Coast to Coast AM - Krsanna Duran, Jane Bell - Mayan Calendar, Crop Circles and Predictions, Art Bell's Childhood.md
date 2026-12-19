@@ -2131,7 +2131,7 @@ I am in Subzero St. Cloud, Minnesota.
 St. Cloud, Minnesota. Hey, how cold is it?
 
 [02:14:03] Caller 20:  
-It's well. Last night it was 35 below, and tonight it's moving towards that. We've got record record cold weather all through Minnesota tonight.
+It's well. Last night it was 35 below, and tonight it's moving towards that, too. We've got record record cold weather all through Minnesota tonight.
 
 [02:14:14] Art Bell:  
 They showed a picture of a guy throwing hot water into the air, which came down as ice crystals.

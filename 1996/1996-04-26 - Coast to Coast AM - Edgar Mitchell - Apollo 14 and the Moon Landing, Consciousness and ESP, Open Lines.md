@@ -1769,7 +1769,7 @@ That trying to get some of these ideas down on film because that's a modern mode
 And they would contact you at the same.
 
 [02:11:30] Edgar Mitchell:  
-Well, no, I've got a number for that. You contact me, but the best thing is to go directly to interested in getting involved to North Tower Films, which is four one five eight six eight one four five two.
+Well, no, I've got a number for that. You can contact me, but the best thing is to go directly to interested in getting involved to North Tower Films, which is four one five eight six eight one four five two.
 
 [02:11:44] Art Bell:  
 One four five two.
@@ -2324,10 +2324,7 @@ Okay.
 Yeah, name's Andy, and I just I wanted to know how the doctor felt about, or if he was familiar with Doctor Robert Monroe's work. About...
 
 [03:08:21] Edgar Mitchell:  
-Very well.
-
-[03:08:22] Unknown Speaker 1:  
-But he's not yet...
+Very well, when he was alive, yes.
 
 [03:08:23] Caller 30 (Andy):  
 Oh, really? Really? Astounding books, out of body experience, and Far Journeys, and I just wanted to get your feelings on on his discoveries, on his out of body, you know, his interdimensional travels, and
