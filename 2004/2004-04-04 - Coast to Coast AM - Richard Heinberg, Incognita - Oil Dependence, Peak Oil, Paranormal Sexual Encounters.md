@@ -1541,7 +1541,7 @@ And so we're the ones driving this, and same deal with the car companies. They w
 Right, and we need good information on which to base our decisions. You're right. In a sense, the government is us, but we're going to make bad decisions as long as we have bad information. And right now I think most of us, most Americans, assume that, you know, cheap oil is our birthright, because that's what we've been told.
 
 [02:18:42] Art Bell:  
-Our birthright. Wildcard line, you're on the air with Richard Heinberg. Hi.
+That's right. Wildcard line, you're on the air with Richard Heinberg. Hi.
 
 [02:18:47] Caller 12 (Randall):  
 Okay, is that me?

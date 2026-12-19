@@ -2121,7 +2121,7 @@ Not publicly, no. No, it would happen some other way. So I hadn't considered unt
 Much easier.
 
 [02:23:48] Art Bell:  
-The remote viewers almost all claim that the government had its $20 million dabble with remote viewing, and it's all done and finished. And [unclear: Iowa], so you know, if remote viewing really works reliably, and there are so many that claim that it does, I've interviewed so many, then they wouldn't be done with it. How could they be? So we all heard the Nightline show where they finally admitted, yes, we did do it. 20 million bucks of taxpayer money was spent on remote viewing secretly for years, and so I, for one, think that if it did work, it's still now going on, and probably a parallel effort to yours as well. I wonder where all this might happen.
+The remote viewers almost all claim that the government had its $20 million dabble with remote viewing, and it's all done and finished. And I always thought, well, you know, if remote viewing really works reliably, and there are so many that claim that it does, I've interviewed so many, then they wouldn't be done with it. How could they be? So we all heard the Nightline show where they finally admitted, yes, we did do it. 20 million bucks of taxpayer money was spent on remote viewing secretly for years, and so I, for one, think that if it did work, it's still now going on, and probably a parallel effort to yours as well. I wonder where all this might happen.
 
 [02:24:36] Dean Radin:  
 Well, you're making what was taught to me over and over again, and it's called the rational man mistake. You're making the hypothesis that people are rational, and especially that in politics people are rational, and it just doesn't work that way.
