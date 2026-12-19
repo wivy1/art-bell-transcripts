@@ -208,7 +208,7 @@ I can guarantee you that the affected people, the users of the project, and the 
 [00:25:33] Jeff French:  
 Governor Gary Locke says the new bridge is needed, but motorists should have the option of a free bridge or a toll bridge. Barring any legal obstacles, construction on the new span is scheduled to begin sometime in 2000. King County prosecutors have filed a second-degree murder charge against a 20-year-old Salvadoran national accused of murdering a 13-year-old girl. Kavita Baber's body was found over the weekend in a North Seattle drainage ditch. Javier De Leon, an illegal immigrant, admits he killed the girl during an argument following a sexual encounter on September 29th. Updating the KOMO 24-hour traffic network, the only problem we have is the closure of the University Bridge here in Seattle for maintenance work until 5:00 a.m. Closed to vehicular traffic, but open to foot traffic and bicyclists. Our forecast: increasing clouds with a chance of rain overnight into Thursday, continuing into Friday and Saturday. Good evening, I'm Jeff French on KOMO News Talk 1000.
 
-[00:30:01] Ross Mitchell:  
+[00:30:01] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wild Card Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:30:44] Art Bell:  
@@ -1399,7 +1399,7 @@ The KOMO 24-hour traffic network reports things are running pretty smoothly out 
 [01:59:46] Unknown Speaker 1:  
 He's intriguing. He's captivating, and he can stay up really late. It's Coast to Coast with Art Bell on KOMO News Talk 1000.
 
-[02:00:11] Ross Mitchell:  
+[02:00:11] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wild Card Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:00:54] Art Bell:  
@@ -2338,7 +2338,7 @@ Checking the KOMO 24-hour traffic network. Nothing really to report. Things are 
 [02:58:49] Unknown Speaker 1:  
 Now Coast to Coast with Art Bell on KOMO News Talk 1000.
 
-[02:59:20] Ross Mitchell:  
+[02:59:20] Ross Mitchell (recording):  
 Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell.
 
 [03:04:20] Unknown Speaker 2 (recording):  
@@ -2389,7 +2389,7 @@ KOMO 24-hour Traffic Network reports a disabled Metro bus westbound 18 at Peasle
 [03:10:27] Unknown Speaker 1:  
 Entertaining, stimulating, provocative. It's Coast to Coast with Art Bell on KOMO News Talk 1000.
 
-[03:11:49] Ross Mitchell:  
+[03:11:49] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [03:11:56] Art Bell:  
