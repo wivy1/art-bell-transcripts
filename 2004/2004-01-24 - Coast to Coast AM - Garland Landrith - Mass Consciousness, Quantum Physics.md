@@ -2246,7 +2246,7 @@ A B-1 bomber is a billion dollars. It's like as many people meditating as we wan
 [02:29:52] Art Bell:  
 It's like the gold standard. All right, hold it right there. Yeah, I'm sure that for a B-1, you could get you could can get a lot of meditators, one way or the other. From the high desert in the middle of the night, this is Coast to Coast AM. I'm Art Bell.
 
-[02:31:45] Ross Mitchell:  
+[02:31:45] Ross Mitchell (recording):  
 Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint Access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:32:24] Art Bell:  

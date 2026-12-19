@@ -749,16 +749,16 @@ So you see, at that time, then there would have been more favorable atmospheric 
 Oh really?
 
 [01:31:14] Brad Steiger:  
-So yeah, and that is shown in the special, and I think that's very well. That is
+So yeah, and that is shown in the special, and I think that's very interesting.
 
 [01:31:19] Art Bell:  
-Very interesting.
+Well, that is very interesting.
 
 [01:31:20] Brad Steiger:  
 Yeah,
 
 [01:31:20] Art Bell:  
-Really interesting. Where did he create this biodome?
+That's really interesting. Where did he create this biodome?
 
 [01:31:28] Brad Steiger:  
 We have Doctor Antelman, who is in Israel at the Weizmann Institute, and I believe Doctor Ba is in Canada.
@@ -773,7 +773,13 @@ Yeah, as we know they would have been.
 And he's creating giants.
 
 [01:31:47] Brad Steiger:  
-I mean, of lower species. He doesn't have any people in there. But I think that's very fascinating. I think it's very intriguing research.
+I mean, of lower species. He doesn't have any people in there.
+
+[01:31:51] Art Bell:  
+Uh-huh.
+
+[01:31:52] Brad Steiger:  
+But I think that's very fascinating. I think it's very intriguing research.
 
 [01:31:56] Art Bell:  
 I do too, and certainly a richer oxygen mixture would have been needed.
@@ -1022,7 +1028,7 @@ Oh yes.
 Do you think the giants were? We have ample evidence of people who have seen flying things since as long as man could carve the image of flying things into rocks.
 
 [01:51:21] Brad Steiger:  
-That's right. I think, and in that extraordinary book that will soon be re-released in quality paperback, The Source.
+That's right, I think. And then that extraordinary book that will soon be re-released in quality paperback, The Source.
 
 [01:51:33] Art Bell:  
 Oh yeah.
@@ -1223,7 +1229,13 @@ And he.
 I saw it with my own eyes.
 
 [02:02:18] Art Bell:  
-You did. Yes. Did you speak with him about it?
+You did?
+
+[02:02:19] Brad Steiger:  
+Yes.
+
+[02:02:22] Art Bell:  
+Did you speak with him about it?
 
 [02:02:24] Brad Steiger:  
 Oh yeah, yeah. I mean, this was. What had his? This was during World War II, so when he went into the navy, yeah, surgical removal.
@@ -1265,10 +1277,13 @@ Oh, twice that night.
 Yeah.
 
 [02:04:19] Art Bell:  
-All right, the Learning Channel that's coming up on Friday. My guest is Brad Steiger, and as I mentioned a moment ago, if you have any stories in this arena. We want to hear from you tonight, and it's kind of continuation of last week when we were talking about this and/or the giants. We're open for business. Phone lines next with Brad Steiger. I'm Art Bell. This is Coast to Coast AM.
+All right, the Learning Channel that's coming up on Friday. My guest is Brad Steiger, and as I mentioned a moment ago, if you have any stories in this arena. We want to hear from you tonight, and it's kind of a continuation of last week when we were talking about this and/or the giants. We're open for business. Phone lines next with Brad Steiger. I'm Art Bell. This is Coast to Coast AM.
 
 [02:06:57] Art Bell:  
-This night with Brad Steiger, and he's got a very big special coming up this Friday on the Learning Channel. Check local listings. Check it out. It's going to be talking and showing you things that will back up exactly what you're hearing tonight. You know, a lot of people are saying things like you said. People have been born with tails, but they're removed in secret. I didn't say it. Actually, he says if they're removed in secret, how do we know that this really is happening? He just flat didn't believe it, and I didn't say it was a secret. What I said was, people just don't talk very much about it. And if you'd been born with a tail and had it removed, odds are you wouldn't talk it up a lot. We'll get back to all of this and your calls with Brad Steiger in a moment. Once again, from the rumbling thunder emerges Brad Steiger. Hey Brad,
+This night with Brad Steiger, and he's got a very big special coming up this Friday on the Learning Channel. Check local listings. Check it out. It's going to be talking and showing you things that will back up exactly what you're hearing tonight. You know, a lot of people are saying things like you said. People have been born with tails, but they're removed in secret. I didn't say it. Actually, he says if they're removed in secret, how do we know that this really is happening? He just flat didn't believe it, and I didn't say it was a secret. What I said was, people just don't talk very much about it. And if you'd been born with a tail and had it removed, odds are you wouldn't talk it up a lot. We'll get back to all of this and your calls with Brad Steiger in a moment.
+
+[02:07:53] Art Bell:  
+Once again, from the rumbling thunder emerges Brad Steiger. Hey Brad,
 
 [02:08:00] Brad Steiger:  
 I got to get one of those. What was you know, Young Frankenstein?
@@ -1340,7 +1355,7 @@ Yeah, the hooded beings. Is Dave still on?
 No.
 
 [02:10:29] Brad Steiger:  
-Oh, I did. I thought I sent Dave material. I'm sorry. He said I haven't sent him anything. I thought I had.
+Oh, I did. I thought I sent Dave material. I'm sorry. He said I hadn't sent him anything. I thought I had.
 
 [02:10:37] Art Bell:  
 There is so much on the subject.
@@ -1532,7 +1547,7 @@ At the same time.
 Yeah, but I mean, this is before swamp. You know, you thought of those things, but it could have been will-o'-the-wisp or you know, foxfire or whatever. So I thought, well, that's a good story. So one night I'm driving home after dark, and there it is in front of my car, again just as this gentleman is describing in the headlights. But this thing came right at me and went right through my windshield and right out the rear window.
 
 [02:23:56] Art Bell:  
-Oh my, Brad, hold it right there. Right through the car, just like that. Who you guys think we're dealing with, anyway? I'm Art Bell. We'll be right back.
+Oh my, Brad, hold it right there. Right through the car, just like that. What do you guys think we're dealing with, anyway? I'm Art Bell. We'll be right back.
 
 [02:26:36] Art Bell:  
 This night with Brad Steiger, and if you'll hold on right there, he'll be right back with your phone call. Well, here's one answer for the special coming up Friday. Mar Marlonia, I believe it is in Toronto, Canada. Says, well, I guess if you're in Toronto, TLC Giants are on Friday 9 p.m. and midnight Toronto time, so if you're in Toronto, there you go. Hope it helps your listeners. I suppose everybody must just for their own, and then too they can run it at different times. So as Brad said, you're going to have to check your TV guide, but it will air twice, so it's going to be all across Canada too. Well, all right, Brad, if you're ready, here they come.
@@ -1781,10 +1796,22 @@ It was observing me. And all I could think of, I'm 44 now, so this happened like
 Oh yeah, in Pascagoula, the two fishermen, right, right,
 
 [02:35:08] Caller 6:  
-That one. So I that was in the news at the time or whatever, and I really got scared. Flew on down the road. You just want to go through what they've gone through. Slid into the driveway and telling them I seen a UFO up the street and when I turned around and said there it is right there and it sit out over our pasture over a pine tree for twenty two to half a minute or so and then just took off just like that just
+That one. So I that was in the news at the time or whatever, and I really got scared and flew on down the road.
+
+[02:35:15] Brad Steiger:  
+You didn't want to go through what they had gone through.
+
+[02:35:17] Caller 6:  
+Slid into the driveway and telling them I seen a UFO up the street and when I turned around, I said, "And there it is right there," and it sit out over our pasture over a pine tree for twenty two to half a minute or so and then just took off just like that just
 
 [02:35:35] Art Bell:  
-All right, sir, thank you very much. Great story. Thank you. John in Toronto asked an interesting question going back to the giants, and then I've really got something for you. He asks, have DNA screenings been done on any of the North American giants, and if so, have comparisons been done with giants of other parts of the world?
+All right, sir, thank you very much.
+
+[02:35:37] Brad Steiger:  
+Great story.
+
+[02:35:39] Art Bell:  
+Thank you. John in Toronto asked an interesting question going back to the giants, and then I've really got something for you. He asks, have DNA screenings been done on any of the North American giants, and if so, have comparisons been done with giants of other parts of the world?
 
 [02:35:55] Brad Steiger:  
 That's a very interesting question, and I can't give a complete answer to that. I think that some people are trying to do that now. It's there are bits of hair on some of these skeletal remains. That would be
@@ -1850,7 +1877,7 @@ Well, that's been sort of the basis of. I've written 22 books on UFOs now, and e
 You have revised your view of the relative danger of UFOs and those who inhabit them or pilot them or whatever.
 
 [02:39:35] Brad Steiger:  
-Well, at that time, again, that was not title I chose. It was simply indicating we should be very cautious in approaching UFOs and cautious in dealing with the entire mystery because it could be hazardous to your health.
+Well, at that time, again, that was not the title I chose. It was simply indicating that one should be very cautious in approaching UFOs and cautious in dealing with the entire mystery because it could be hazardous to your health.
 
 [02:39:53] Art Bell:  
 I'm not sure that that's changed.
@@ -1904,7 +1931,7 @@ Yeah,
 It's the best picture I've ever seen. I've heard about Coral Castle and I've seen pictures of the outside of it, but I have never, never seen anything like this. That's amazing.
 
 [02:42:11] Brad Steiger:  
-Wasn't in the documentary we just saw.
+It wasn't in the documentary we just saw.
 
 [02:42:13] Art Bell:  
 Well, it probably should have been, huh?
@@ -1952,7 +1979,7 @@ Yes.
 Oh well, that makes it even more interesting.
 
 [02:44:48] Brad Steiger:  
-Yeah, Alex Hamilton Brown is the really wonderful man who put this together, and Graham Wiffler, who has done a number of specials for NBC, and David McCallum is the narrator. He was a friend, boyhood chum of Alec's dad back in Scotland. And this grew out of Alec Hamilton Brown reading my Worlds Before Our Own in the British edition, and cherishing the idea. The chapter Giant Men and Giant Reptiles.
+Yeah, Alex Hamilton-Brown is the really wonderful man who put this together, and Graham Wiffler, who has done a number of specials for NBC, and David McCallum is the narrator. He was a friend, a boyhood chum of Alex's dad back in Scotland. And this grew out of Alec Hamilton Brown reading my Worlds Before Our Own in the British edition, and cherishing the idea. The chapter Giant Men and Giant Reptiles.
 
 [02:45:25] Art Bell:  
 So it's coming up this Friday. Check local listings on the Learning Channel. Bless their heart for doing this, and bless your heart for being here tonight, Brad.
