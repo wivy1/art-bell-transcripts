@@ -1674,7 +1674,10 @@ Okay, my p- my- really it's a point more than a question.
 All right, well then you've made it, and we've got a break here, Doctor. We'll be right back.
 
 [02:26:14] Art Bell:  
-All right, in one more moment, we'll do another half hour of phones with Dr. Rod Lewis from Houston. Stay right there. All right, back now to Houston and Dr. Rod Lewis. And Doctor, here's an interesting fax. Brings up an interesting point. "Art, as you know, many of our military contractors are California based companies. Could you please ask your guest if he has any knowledge of their concerns or strategic concerns in planning by the U.S. military in the event of a catastrophic event on the West Coast?"
+All right, in one more moment, we'll do another half hour of phones with Dr. Rod Lewis from Houston. Stay right there.
+
+[02:26:23] Art Bell:  
+All right, back now to Houston and Dr. Rod Lewis. And Doctor, here's an interesting fax. Brings up an interesting point. "Art, as you know, many of our military contractors are California based companies. Could you please ask your guest if he has any knowledge of their concerns or strategic concerns in planning by the U.S. military in the event of a catastrophic event on the West Coast?"
 
 [02:26:47] Dr. Rod Lewis:  
 Well, unfortunately, I think most of them are probably not aware because they are operating on a need-to-know basis, and basically, in in intelligence parlance or military parlance, that just means we tell you what you need to know to do your job. So I think they're pretty ignorant as far as actually knowing what's going on. Now, the people who do know, of course, we have this thing called continuity of government, and these underground facilities that basically honeycomb the desert Southwest.
@@ -1989,7 +1992,13 @@ Your bulletin board will it accept new users?
 Yes, it will. The only thing, if if you just leave a message to me that you heard me on Art Bell, we'll get you set up. We won't have to go through all those validation procedure. Just leave a message, and I'll upgrade your access, and you can log on and—
 
 [02:44:54] Art Bell:  
-Okay, so the main voice number, Doctor, is area code 713-558-1630. All right. Well, it has been surely a pleasure having you on the program.
+Okay, so the main voice number, Doctor, is area code 713-558-1630.
+
+[02:45:00] Dr. Rod Lewis:  
+That's right.
+
+[02:45:01] Art Bell:  
+All right. Well, it has been surely a pleasure having you on the program.
 
 [02:45:06] Dr. Rod Lewis:  
 Well, thanks a lot.
