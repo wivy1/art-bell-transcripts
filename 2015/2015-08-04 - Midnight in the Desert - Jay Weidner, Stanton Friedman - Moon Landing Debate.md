@@ -99,7 +99,7 @@ Yes, I did.
 So that would mean then that the Saturn V that we saw lift off that took men to the moon, that was wrong. Wasn't real?
 
 [00:18:48] Jay Weidner:  
-I mean, just a few years before the Saturn V was finished, Wernher von Braun told CBS, I believe it was, that the rocket would have to be the size of the Empire State Building.
+Well, I mean, just a few years before the Saturn V was finished, Wernher von Braun told CBS, I believe it was, that the rocket would have to be the size of the Empire State Building.
 
 [00:19:01] Art Bell:  
 Well, it was pretty big.
@@ -171,7 +171,7 @@ They're not.
 They are.
 
 [00:24:45] Jay Weidner:  
-Look at every- Art, if you go to any Apollo site where they have all the photographs, go to the photographs and begin looking, and you will see a telltale break in the horizon behind the astronauts. It's in every shot. The grain on the ground changes. It's a direct straight line right behind it, and you can see the granularity of the surface of the ground changes in every shot. That is a fingerprint, telltale fingerprint of the use of front screen projection. He perfected it in the ape scenes in 2001: A Space Odyssey, which were all shot in a studio. He, everybody in Hollywood agrees. Nobody could do front screen projection like Stanley Kubrick.
+If you look at every- Art, if you go to any Apollo site where they have all the photographs, go to the photographs and begin looking, and you will see a telltale break in the horizon behind the astronauts. It's in every shot. The grain on the ground changes. It's a direct straight line right behind it, and you can see the granularity of the surface of the ground changes in every shot. That is a fingerprint, telltale fingerprint of the use of front screen projection. He perfected it in the ape scenes in 2001: A Space Odyssey, which were all shot in a studio. He, everybody in Hollywood agrees. Nobody could do front screen projection like Stanley Kubrick.
 
 [00:25:33] Art Bell:  
 Jay, Jay, I'm not a photographic expert, but what about what Stan? What about okay? I'll take that from you. What about what Stanton said? What if that is an indication of somebody who has enhanced or done a little something with the photographs? Doesn't mean they're totally fake. It means perhaps they've been upgraded.
@@ -250,10 +250,13 @@ Yeah, yeah.
 You know, things like mistakes happen.
 
 [00:36:49] Art Bell:  
-All right. So that's good. But okay.
+All right. So that's good.
+
+[00:36:51] Stanton Friedman:  
+But okay. So we're not.
 
 [00:36:54] Jay Weidner:  
-So we're not. Let me point out something. Let me point out something that's very important here that I haven't ever really said in public before. If you take a long term film production, like say Lord of the Rings, you'll notice if you're an astute film watcher, you'll notice that the production values get better with each film. By the time the third film comes out, everybody who's been working together for like three or four years is all humming together, the well oiled machine, and the production values are by the third film are skyrocketed. Actually, over the first film.
+Let me point out something. Let me point out something that's very important here that I haven't ever really said in public before. If you take a long term film production, like say Lord of the Rings, you'll notice if you're an astute film watcher, you'll notice that the production values get better with each film. By the time the third film comes out, everybody who's been working together for like three or four years is all humming together, the well oiled machine, and the production values are by the third film are skyrocketed. Actually, over the first film.
 
 [00:37:27] Art Bell:  
 Okay.
@@ -321,10 +324,10 @@ And he said, " You know what? It's a funny thing. I don't remember much of it. "
 [00:41:57] Stanton Friedman:  
 I hadn't heard that. As a matter of fact, Edgar wrote the foreword to my book, Flying Saucers and Science, and certainly I don't consider him a liar. Now you're not calling him a liar,
 
-[00:42:08] Art Bell:  
+[00:42:08] Jay Weidner:  
 No. I'm not calling anybody a liar.
 
-[00:42:10] Jay Weidner:  
+[00:42:10] Art Bell:  
 Nor am I calling him a liar.
 
 [00:42:11] Art Bell:  
@@ -867,7 +870,7 @@ Yeah, yeah, the number of technical issues that face you trying to just get to t
 Remember, there was a fire that killed three astronauts too in 1964.
 
 [01:40:40] Jay Weidner:  
-Yeah, in 1964 there was a fire, and five years later they, you know, they got to the moon. But even the fire itself is like you talk about stupid. They're they've got open electrical circuits inside a pure oxygen environment, and no one can figure out that this may not be a good idea. I mean, that fire that killed those three astronauts is absolutely one of the most stupid things I've ever seen in my life. I cannot believe it's as stupid as taping over the tapes. And yet you got another one, and these are the guys that got us to the moon, and I don't know. I don't see a whole lot of intelligence going.
+Yeah, in 1964 there was a fire, and five years later they, you know, they got to the moon. But even the fire itself is like you talk about stupid. They're they've got open electrical circuits inside a pure oxygen environment, and no one can figure out that this may not be a good idea. I mean, that fire that killed those three astronauts is absolutely one of the most stupid things I've ever seen in my life. I cannot believe it's as stupid as taping over the tapes. And yet you got another one, and these are the guys that got us to the moon, and I don't know. I don't see a whole lot of intelligence going on.
 
 [01:41:23] Stanton Friedman:  
 We don't live in a perfect world, that's for sure. No, I think there are a number of remarkable things that we're talking about here, and I'm convinced we did go to the moon, and I've met several of the astronauts, and I'm convinced they weren't off on a soundstage someplace else. Because remember, it isn't enough to say that what the public was shown was fraudulent, but the astronauts had to be involved in that. You're saying we don't know who was in the suits?
@@ -1005,7 +1008,7 @@ You know, so there's a whole gray area here, if you'll pardon the expression. Ok
 Speaking of gray, Stanton, I'd like to point something out. I'm glad you brought that up. When the Chinese sent the rabbit, the Jade Rabbit, to the moon a year ago or whatever, they took pictures of the moon surface. You agree that's probably true, right? But surface of the moon is brown in those pictures, not slate gray like it is in all the Apollo photographs. And I haven't heard anybody explain why is there such a huge difference in the color of the moon between the two operations, especially when you consider that the astronauts were shooting Ektachrome, which is far superior to digital. So I don't know.
 
 [01:52:19] Stanton Friedman:  
-I'm glad to hear you say that last thing. I get people telling me we live in a digital world, everything's more advanced than it was before, and I say, hey-
+I'm glad to hear you say that last thing. I get people telling me we live in a digital world, and everything's more advanced than it was before, and I say, hey-
 
 [01:52:26] Jay Weidner:  
 No.
@@ -1122,7 +1125,7 @@ Hello, Art, and those two. Clarification, or actually a correction: the Apollo 1
 Okay, get good and close to the mic on your computer, please.
 
 [01:57:15] Caller 4:  
-Okay. The other thing. Now let me understand it. We landed on the moon, but what we saw on Earth was fake. Is that the premise?
+Okay. The other thing. Now let me understand it. We landed on the moon, but what we saw on Earth was faked. Is that the premise?
 
 [01:57:25] Art Bell:  
 That's Jay's premise. Yes.
@@ -1405,7 +1408,7 @@ Well, you know, Paul LaViolette, a good friend of mine, and he worked in the pat
 All right, we're supposed to be at the phones, Kokomo, Indiana. Hello.
 
 [02:21:43] Caller 9 (Steve):  
-Hi, it's Steve in Indiana.
+Hi, this is Steve from Indiana.
 
 [02:21:45] Art Bell:  
 Yes.
@@ -1414,7 +1417,7 @@ Yes.
 And Art, it's a pleasure talking to you. And Mr. Friedman, I followed your career for years, and I'm entitled to agree with you. And the reason I say that is, how would you explain if we had such advanced technology at the time and we were using it? How would you explain the Apollo 13 that Tom Hanks brought to light?
 
 [02:22:13] Stanton Friedman:  
-What do I have to explain? You got some smart astronauts doing clever things.
+What do I have to explain? You've got some smart astronauts doing clever things.
 
 [02:22:22] Jay Weidner:  
 Okay.
