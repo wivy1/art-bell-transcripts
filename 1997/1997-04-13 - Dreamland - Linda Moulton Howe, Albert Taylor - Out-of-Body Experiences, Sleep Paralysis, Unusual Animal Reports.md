@@ -516,8 +516,8 @@ And Tiger Woods finishing eighteen under par wins four hundred eighty six thousa
 [00:56:56] Unknown Speaker 1:  
 A couple of sites where crews thought they may find the Air Force pilot and his jet fighter, missing more than a week, have turned up empty. They'll continue looking in the Colorado Rockies tomorrow. Conservatives should take more positive steps to improve community relations before taking on affirmative action. That's statements from Newt Gingrich, Speaker of the House, says proposing federal laws limiting affirmative action is not on his short-term agenda. Gingrich says he's against quotas and setting aside some jobs and education for minorities, but he adds too many conservatives were passive during the segregation fight or were candidly on the side of segregation. A dangerous visit and the first by a pope to Sarajevo has ended for John Paul II, and
 
-[00:57:35] Art Bell:  
-His meeting with not one but three presidents of Bosnia Herzegovina, a Muslim, a Serb, a Croat, and the Polish pope himself, a Slav, delivered a by now familiar message of reconciliation to this trio of former enemies. You are Southern Slavs," he said, united by background but now divided by history. So you must learn to forgive. There were handshakes and gifts, but as for forgiveness, after years of madness here, there's still precious little of that. Jim Upton, ABC News, Sarajevo.
+[00:57:35] Jim Wooten:  
+His meeting with not one but three presidents of Bosnia Herzegovina, a Muslim, a Serb, a Croat, and the Polish pope himself, a Slav, delivered a by now familiar message of reconciliation to this trio of former enemies. You are Southern Slavs," he said, united by background but now divided by history. So you must learn to forgive. There were handshakes and gifts, but as for forgiveness, after years of madness here, there's still precious little of that. Jim Wooten, ABC News, Sarajevo.
 
 [00:58:10] Chuck Sivertsen:  
 Another sign of the future: Kodak's introducing the first digital camera for under a thousand dollars. Sharp pictures are captured on a light-sensitive chip instead of film. This is ABC News.
