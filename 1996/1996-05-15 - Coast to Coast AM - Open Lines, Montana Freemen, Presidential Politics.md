@@ -436,7 +436,7 @@ No, I didn't.
 Okay, well, it's on the tape that I've got, and I was wondering if you have a. I know you keep copies of your tapes.
 
 [00:47:59] Art Bell:  
-Well, the network does. I don't. I don't listen my own programs. I can't handle it.
+Well, the network does. I don't. I don't listen to my own programs. I can't handle it.
 
 [00:48:03] Caller 9:  
 Oh, okay. Because he called it some kind of a T probe or something. And I'm wondering if this guy knows a little more than he led on to.
@@ -3123,10 +3123,10 @@ Citizen Dole. It's a very wise move on his part, Elizabeth. Well,
 What has he got? Like 72 years worth of voting record hung around his neck, or something?
 
 [03:00:01] Art Bell:  
-Yeah, something like that. Not quite really that much as an adult voter, but. That
+Yeah, something like that. Not quite really that much as an adult voter, but...
 
 [03:00:07] Caller 51 (Elizabeth):  
-Guy's got tread marks on him, but anyway, you know, an earlier caller was talking about the demonic imagery of the chupacabra. Mm-hmm. Yeah, and you remember my call on the cattle mutilators and kosher, kosher animal ritual sacrifice.
+That guy's got tread marks on him, but anyway, you know, an earlier caller was talking about the demonic imagery of the chupacabra. Mm-hmm. Yeah, and you remember my call on the cattle mutilators and kosher, kosher animal ritual sacrifice.
 
 [03:00:22] Art Bell:  
 Yes.
@@ -3407,7 +3407,7 @@ This is Lou in Hayward.
 [03:12:20] Art Bell:  
 Hey, Lou.
 
-[03:12:21] Caller 56 (Lou):  
+[03:12:21] Art Bell:  
 Yeah, I heard on a newscast today that that the Hayward Fault is showing a lot of shadowing, which is a
 
 [03:12:26] Art Bell:  
