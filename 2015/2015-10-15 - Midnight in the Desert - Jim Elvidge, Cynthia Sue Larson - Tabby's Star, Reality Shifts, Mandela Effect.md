@@ -49,10 +49,10 @@ If there is, we'd be having a very different conversation. But even the one we'r
 Absolutely.
 
 [00:09:55] Art Bell:  
-These light dips. What explains these light dips?
+Now, these light dips. What explains these light dips?
 
 [00:10:02] Jim Elvidge:  
-Okay, so I'm sure you probably talked about this a little bit last night too, if you introduced this last night. But for new listeners, if you could imagine, if you're looking at the sun, but from a position fixed relative to the sun behind, say Jupiter, every time Jupiter moved in front of you, it would block out some of the sun's luminosity, and the total amount of light that you would be receiving would be dropping down. That's essentially the way the Kepler space telescope works. It points at certain stars, certain distant stars, and it looks for these small dips in light, in the intensity of the light that it's receiving from those stars. It has ways to kind of you know check the data and make sure that this isn't something that's an aberration. But that little dip is usually caused by a planet that transits, is the word that's used, transits in front of that star and blocks out some of the light. And they've found so far over a thousand exoplanets, is what they call them, in 440 star systems. They've got a bunch of unconfirmed ones that they're still trying to test, and the nearest one’s about 12 light years away.
+Okay, so I'm sure you probably talked about this a little bit last night too, if you introduced this last night. But for new listeners, if you could imagine, if you're looking at the sun, but from a position fixed relative to the sun behind, say Jupiter, every time Jupiter moved in front of you, it would block out some of the sun's luminosity, and the total amount of light that you would be receiving would be dropping down. That's essentially the way the Kepler space telescope works. It points at certain stars, certain distant stars, and it looks for these small dips in light, in the intensity of the light that it's receiving from those stars. And it has ways to kind of you know check the data and make sure that this isn't something that's an aberration. But that little dip is usually caused by a planet that transits, is the word that's used, transits in front of that star and blocks out some of the light. And they've found so far over a thousand exoplanets, is what they call them, in 440 star systems. They've got a bunch of unconfirmed ones that they're still trying to test, and the nearest one’s about 12 light years away.
 
 [00:11:13] Art Bell:  
 In other words, this is the process they are using to locate these perhaps Earth-like planets.
@@ -82,7 +82,7 @@ Yes.
 Using this method, they suddenly began seeing something that did not look like a planet blocking out the light, and why would it be different, Jim, than a planet blocking out the light? What they saw?
 
 [00:12:16] Jim Elvidge:  
-Because it really has to do with the size of the planet. We're so far away from these stars that it's not like if you were right up against Jupiter, it would block out all of the sun. But since we're so far away from the stars, the actual size of the planet relative to the size of the sun is reflected in this light. So if something's going to block out, you know, a major portion of the light of that star, it has to be very large in comparison to the size of the star. So you could use the ratio of, you know, if you remember the area of a circle is relative to the square of the radius
+Because it really has to do with the size of the planet. We're so far away from these stars that it's not like if you were right up against Jupiter, it would block out all of the sun. But since we're so far away from the stars, the actual size of the planet relative to the size of the sun is reflected in this light. So if something's going to block out, you know, a major portion of the light of that star, it has to be very large in comparison to the size of the star. So you'd use the ratio of, you know, if you remember the area of a circle is relative to the square of the radius
 
 [00:12:53] Art Bell:  
 Right. That's-
@@ -154,7 +154,7 @@ If we put ourselves back in that time frame, we were in you know nuclear Armaged
 By the way, a lot of that fear is coming back these days.
 
 [00:16:42] Jim Elvidge:  
-Oh, it is, and definitely in a different way. But I think the idea of harnessing lots of energy and harnessing all the energy of a planet isn't necessarily something we want to do anymore. We're maybe facing like a sixth extinction because we're trying to do that. Now, it's not to say that this that there could be some other civilization that's progressed technologically in a completely different way than we have and has a completely different mentality.
+Oh, it is, and definitely in a different way. But I think the idea of harnessing lots of energy and harnessing all the energy of a planet isn't necessarily something we want to do anymore. We're maybe facing like a sixth extinction because we're trying to do that. Now, that's not to say that this that there could be some other civilization that's progressed technologically in a completely different way than we have and has a completely different mentality.
 
 [00:17:07] Art Bell:  
 Wait a minute, let me- I'm sorry. Let me back up to what you just said. You said we are facing the possibility of an extinction. Because of what?
@@ -395,7 +395,7 @@ Kind of like a Star Trek Genesis, only marked just for the nukes.
 Exactly, and I, you know, I kind of think that that kind of thinking may outpace the thinking of developing something that is catastrophic.
 
 [00:41:20] Art Bell:  
-I really like you, Jim. You're a hell of an optimist. I'm afraid I'm not that optimistic. Anyway, back to the story for a moment. You must admit that this is one whale of a story, and it's going to be fun to see how. When can we find out something else, Jim? In other words, how long do you think Kepler will be down? When can we take another look? When can we know more?
+I really like you, Jim. You're a hell of an optimist. I'm afraid I'm not that optimistic. Anyway, back to this story for a moment. You must admit that this is one whale of a story, and it's going to be fun to see how. When can we find out something else, Jim? In other words, how long do you think Kepler will be down? When can we take another look? When can we know more?
 
 [00:41:47] Jim Elvidge:  
 Yeah, actually, to be honest, Art, I'm not sure what the plan is for resurrecting it. There are a couple of possibilities that have been posited so far on this that are interesting, and there's one that I looked up myself that I haven't seen anybody talk about. There was a planet discovered earlier this year that was orbiting a star called J1407b, and it had super rings. They called it a super Saturn. The rings were 200 times the size of Saturn, and they claimed that those rings blocked out 95% of the light from the sun from its star. So that's an interesting possibility. Now this couldn't be that because it's not periodic enough, or maybe it's wobbling or something. So the second time around, it had a little bit different signature. I don't know. There's a possibility. Another one that makes sense to me is some sort of debris field, and the question is like, how would that be created?
@@ -407,7 +407,7 @@ Well, they were asked about that, and they kind of ruled that one out.
 The debris field?
 
 [00:42:51] Art Bell:  
-And they also ruled out error at that time in Kepler. In other words, before they announced this, they ruled a lot of things out.
+And they also ruled out error at the time in Kepler. In other words, before they announced this, they ruled a lot of things out.
 
 [00:43:00] Jim Elvidge:  
 They did, and they ruled out the debris field because of the lack of infrared radiation. But that is based on the assumption that it was created by a collision. Maybe there's another reason for a debris field. I can't think of one right now, but you know, some like we have an asteroid belt. We have a very old solar system, but we have an asteroid belt. It's not opaque enough to block out much of the sun, but maybe there is this very unusual type of asteroid belt debris field that orbits between stars. It doesn't happen very often, and of the 145,000 stars that Kepler has tracked, they just happen to find one where there is this thing. I don't know. I mean, these are really tough questions, but I think the more they look at the data and maybe find other ways to confirm or deny some of these hypotheses, you know, hopefully they'll come up with something that's a little more credible.
@@ -434,7 +434,7 @@ Good. Well, I hope I you know gave a little bit of a perspective here and some t
 In the you know in the story. What do you think had them go for the Dyson sphere? Why even mention something from the sci-fi realm?
 
 [00:45:15] Jim Elvidge:  
-I think because of the depth of the dip in luminosity. Nothing, a planet can't exist, and there's no known astronomical structure that's it's that big and that opaque that could cause that. So, what's left, man-made?
+I think because of the depth of the dip in luminosity. Nothing, a planet can't exist, and there's no known astronomical structure that's it's that big and that opaque that could cause that. So, what's left? Man-made.
 
 [00:45:30] Art Bell:  
 Everybody has experienced less sunlight. I think most of us have been through a sun eclipse, which is really weird. You know, the sun starts going away and going away and going away, and it the air starts to look thin. It's really really weird.
@@ -827,7 +827,7 @@ Right,
 You know, I of course have no way of scientifically proving that, but I believe it.
 
 [01:29:01] Cynthia Sue Larson:  
-We can see it with dogs, and I love cats too. But they have dog shaming websites. You can't shame a dog unless it has self awareness, you know.
+You can see it with dogs, and I love cats too. But they have dog shaming websites. You can't shame a dog unless it has self awareness, you know.
 
 [01:29:11] Art Bell:  
 What? Well, you know that's a good point. How can you shame a dog unless it is aware of its own misdeed?
@@ -1229,7 +1229,7 @@ Right, and time travel definitely does get involved with a lot of these reality 
 Really?
 
 [01:58:31] Cynthia Sue Larson:  
-Yes, so definitely some what you might call aberrations in time can occur.
+Yes, so definitely some what you might call aberrations in time, that can occur.
 
 [01:58:37] Art Bell:  
 All right. Well, here is an aberration in distance. Jazmunda, welcome to the show from Australia.
@@ -1482,7 +1482,7 @@ I'm a big fan.
 Thank you.
 
 [02:17:13] Caller 12 (Peter):  
-I had a really funny story to tell you. I'm an identical twin, and you were just telling a story about a lady coming through the door that was nicely dressed. You see her again. Well, I've actually done that to my boss once because we both dressed up in exactly the same clothes, and because we look so alike, I would come in one door, walk through, and go out the other, and then my twin brother would come through another door, dressed exactly the same, and go through another door, and we'd do that a couple times until our boss thought he was going nuts, and then we both walked into both at the same time,
+Yeah, I had a really funny story to tell you. I'm an identical twin, and you were just telling a story about a lady coming through the door that was nicely dressed. You see her again. Well, I've actually done that to my boss once because we both dressed up in exactly the same clothes, and because we look so alike, I would come in one door, walk through, and go out the other, and then my twin brother would come through another door, dressed exactly the same, and go through another door, and we'd do that a couple times until our boss thought he was going nuts, and then we both walked into both at the same time,
 
 [02:17:53] Art Bell:  
 Pretty cruel, pretty cruel.
@@ -1491,7 +1491,7 @@ Pretty cruel, pretty cruel.
 And then shook hands and then walked out, and he was like, "What?" You know.
 
 [02:17:58] Cynthia Sue Larson:  
-Well, that's interesting. When we asked the second walk, you know, it seemed like the same person again. She was wearing a, you know, the same outfit, same kind of expression on her face. Then she got totally exasperated when we asked her about it. So it wasn't that kind of look on your face, like ha, gotcha, or anything like that. It was just like, why are you bothering me? I don't know what you're talking about. She didn't seem to understand anything we were talking about. Like, didn't you just come through here? She thought we were nuts, and it was really obvious from her facial expression. There was no trace whatsoever of ha ha.
+Well, that's interesting. When we asked the second walk, you know, it seemed like the same person again. She was wearing a, you know, the same outfit, same kind of expression on her face. And then she got totally exasperated when we asked her about it. So it wasn't that kind of look on your face, like ha, gotcha, or anything like that. It was just like, why are you bothering me? I don't know what you're talking about. She didn't seem to understand anything we were talking about. Like, didn't you just come through here? She thought we were nuts, and it was really obvious from her facial expression. There was no trace whatsoever of ha ha.
 
 [02:18:31] Art Bell:  
 But to intentionally set out to do this to somebody, especially a boss, probably one you don't like that much, is pretty cruel, sir. I appreciate your call. Anyway, let's go to Portland, Oregon, on the phone. Hi.
