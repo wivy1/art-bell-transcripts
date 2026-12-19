@@ -292,6 +292,7 @@ That's it.
 [00:19:56] Art Bell:  
 All right. Hold on, Seth. Thought I was going to squeeze some good information out there. But you know, when you think about it, he does have the ability to answer that question. In other words, he could get hold of known orbits and compare them to what he gets, and eventually come up with an answer about what percentage of satellites are secret military satellites. We'll be right back.
 
+[00:20:40] Art Bell:  
 This is interesting from Syracuse, New York. I'm told by George we are in the midst of a most visual auroral display. Are we really? Are we having some sort of solar storm at the moment? That's interesting. Welcome back, Seth.
 
 [00:20:55] Seth Shostak:  
@@ -928,7 +929,10 @@ Dolphins would be number two, huh? So maybe they are intelligent, and maybe they
 I'll be here.
 
 [00:58:06] Art Bell:  
-Good. Maybe the dolphins are all saying, Why would we want to talk to them? We occasionally save a swimmer, but otherwise they're useless beings. I'm Art Bell, and this is Coast to Coast AM. Stay right where you are. Back now to Seth Shostak. Seth, welcome back. So, dolphins, really, even though we know that the brain ratio says they ought to be fairly intelligent, and in some ways they certainly seem fairly intelligent, for the purposes of the SETI search, they'd be dumb life, right?
+Good. Maybe the dolphins are all saying, Why would we want to talk to them? We occasionally save a swimmer, but otherwise they're useless beings. I'm Art Bell, and this is Coast to Coast AM. Stay right where you are.
+
+[00:58:48] Art Bell:  
+Back now to Seth Shostak. Seth, welcome back. So, dolphins, really, even though we know that the brain ratio says they ought to be fairly intelligent, and in some ways they certainly seem fairly intelligent, for the purposes of the SETI search, they'd be dumb life, right?
 
 [00:59:05] Seth Shostak:  
 Yeah, well, they're not communicative life. Yeah, that's right. And you mentioned the fact that, well, all right, dolphin brains may be big, and they may be intelligent in ways that we don't understand. I mean, they're intelligent, but it's a different kind of intelligence.
@@ -1502,6 +1506,7 @@ See, that's an important point. That was really the point I was trying to make t
 [01:36:31] Art Bell:  
 I thought that was kind of a silly movie compared to Contact. Listen, hold on a moment. We're at the bottom of the hour. We'll be right back. There's more. I'm Art Bell. Seth Shostak is here from SETI, and this, of course, is Coast to Coast AM. Just driving on through the night. Glad you're here.
 
+[01:37:05] Art Bell:  
 All right, let's try this angle of attack, shall we? It's early on in detection. They have their Wow signal. They're really wowed. They've got confirmation, let's say from at least one other source, maybe two. And the information has made it to the government. Well, I contend our government, being what it is, would send a contingent down to Arecibo where Seth would be, no doubt on his 25th cup of coffee since the discovery of the Wow signal, and they'd come in. And Seth, let's pretend for a second that there you are working away at Arecibo, just excited as all can get out. You've got a signal that looks real, and I walk in, and I'm Frank Brown, from NSA.
 
 [01:37:55] Seth Shostak:  
