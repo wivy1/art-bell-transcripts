@@ -566,7 +566,7 @@ There could be another hole. It could be the hole here comes out there. Who know
 Could be.
 
 [00:37:35] Art Bell:  
-Anyway, I'll keep my. I've never seen a black beam.
+Anyway, I'll keep my eye— I've never seen a black beam.
 
 [00:37:39] Caller 8:  
 I haven't either, and I can't imagine. And they were totally shocked by it. Oh, and I saw something a month ago that I just have to tell you about. It was a chemtrail.
@@ -631,7 +631,7 @@ Oh, it's really late there or early, actually.
 Right, right and early.
 
 [00:42:36] Art Bell:  
-Well, glad to have you. I hope you're coffeeed up and ready to go.
+Well, glad to have you. I hope you're coffeed up and ready to go.
 
 [00:42:39] Eugene Linden:  
 I'm all geared up.
@@ -652,7 +652,7 @@ I'll get back. Okay. Then think about the Little Ice Age. I don't know if you're
 Yes.
 
 [00:44:41] Eugene Linden:  
-And temperatures dropped globally by about two degrees Celsius, and it threw the world into havoc. Actually, we'd all be speaking Norwegian were it not for the Little Ice Age, because that wiped out the Viking colonies up in Greenland and favored the maritime countries like Britain and France, and then the Little Ice Age died down, began to calm down about 150 years ago. Well, a little more than that, in the early 19th century. So the last 150 or so years has been relatively good weather, and during that period we've seen extraordinarily growth in economic development and in human numbers, and so our whole all you know are all our prosperity and everything else seems to be tied to this period of climate stability nested in climate stability. Simple going back way back.
+And temperatures dropped globally by about two degrees Celsius, and it threw the world into havoc. Actually, we'd all be speaking Norwegian were it not for the Little Ice Age, because that wiped out the Viking colonies up in Greenland and favored the maritime countries like Britain and France, and then the Little Ice Age died down, began to calm down about 150 years ago. Well, a little more than that, in the early 19th century. So the last 150 or so years has been relatively good weather, and during that period we've seen extraordinarily growth in economic development and in human numbers, and so our whole all you know are all our prosperity and everything else seems to be tied to this period of climate stability nested in climate stability. Simple, and going back, way back.
 
 [00:45:37] Art Bell:  
 Very simple equation. So it's a very simple equation. Then it's a good weather. It's a good economy.
@@ -718,7 +718,7 @@ Yeah.
 Did you read? I've got an article here from the BBC. A lot of the stuff has to come from Europe, where, by the way, Europe just got slammed with 120 mile an hour winds. I don't know if you read that in the current news, but this just came out the other day, 24 January. A 20 year study of lakes on an Antarctic island has revealed dramatic ecological changes caused by one degree Celsius rise in temperature. Scientists who carried out the research say the study provides more evidence of extreme changes in the Antarctic Peninsula region, which has warmed up faster than almost anywhere else on Earth. An increase of 2.5 degrees Celsius in the last 50 years. They have lakes up there now.
 
 [00:51:37] Eugene Linden:  
-This is on the peninsula, and it's you're absolutely right. It's out just outside the vortex that seals off the interior of Antarctica, but they've had rain at McMurdo Sound, and I was after going to the Antarctic. I went up to the Arctic a couple of years ago, and there the changes are just incredibly dramatic. You have what's called patchy permafrost that's melting throughout the subarctic region, and when that melts, you get an entire change of ecosystem.
+This is on the peninsula, and it's you're absolutely right. It's out just outside the vortex. It seals off the interior of Antarctica, but they've had rain at McMurdo Sound, and I was after going to the Antarctic. I went up to the Arctic a couple of years ago, and there the changes are just incredibly dramatic. You have what's called patchy permafrost that's melting throughout the subarctic region, and when that melts, you get an entire change of ecosystem.
 
 [00:52:12] Art Bell:  
 I have a lot of friends in Alaska who call me constantly, and the permafrost in Alaska is melting.
@@ -745,7 +745,7 @@ So I hear.
 And it's extremely hard to decipher that signal because some of the effects that you're seeing today could have started 12,000 years ago. In other words, it's not responding to events in the last hundred years, but responding to events at the end of the last ice age. And yet, other things have a more recent signal.
 
 [00:53:39] Art Bell:  
-So is there any possibility at all? Scientists consider there to be any possibility that the ice sheet itself will slip off. That could happen. It could happen, but it would fracture and slip off.
+So is there any possibility at all? Scientists consider there to be any possibility that the ice sheet itself will slip off? That, that could happen? It could happen, but it would fracture and slip off.
 
 [00:53:51] Eugene Linden:  
 Well, what happens is the grounding line gradually retreats as ice is these ice streams, which are literally rivers of ice within the ice sheet, they transport ice to the coast, and it drops off as icebergs, right?
@@ -790,10 +790,10 @@ And so essentially, you're shutting down the Gulf Stream. It's called the term f
 Recent evidence?
 
 [00:57:41] Eugene Linden:  
-Recent evidence. The last few years. None of this stuff is ever going to be conclusive until long after we're suffering the effects. That's the problem with something like this. Climate's so complex that, you know, even if you have one scientist or ten scientists or a hundred scientists who are absolutely convinced of something happening, you're going to find a few, maybe not as many, who are absolutely convinced that something else is happening, and they'll be, and that's the way it proceeds.
+Recent evidence. The last few years. None of this stuff is ever going to be conclusive until long after we're suffering the effects. That's the problem with something like this. The climate's so complex that, you know, even if you have one scientist or ten scientists or a hundred scientists who are absolutely convinced of something happening, you're going to find a few, maybe not as many, who are absolutely convinced that something else is happening, and they'll be, and that's the way it proceeds.
 
 [00:58:06] Art Bell:  
-As I understand it, though, everybody believes pretty much that without the Gulf Stream, Europe would be more or less like Alaska.
+Well, as I understand it, though, everybody believes pretty much that without the Gulf Stream, Europe would be more or less like Alaska.
 
 [00:58:15] Eugene Linden:  
 Oh yeah, and this happened before it in this period called the Younger Dryas.
@@ -850,7 +850,7 @@ Togas could come back too.
 But and when you think about it, what else happens in those, actually?
 
 [01:04:27] Art Bell:  
-The way it's going right now, Eugene. I had callers calling and speculating that we're going to get togas pretty soon to travel on aircraft. In other words, they'll just take their clothes and such like that. Oh no, you get you know you get in your toga thing and go onto the aircraft and that's it.
+The way it's going right now, Eugene. I had callers calling and speculating that we're going to get to togas pretty soon to travel on aircraft. In other words, they'll just take their clothes and such like that. Oh no, you get you know you get in your toga thing and go onto the aircraft and that's it.
 
 [01:04:44] Eugene Linden:  
 Right.
@@ -859,7 +859,7 @@ Right.
 Laugh. Go ahead and laugh.
 
 [01:04:45] Eugene Linden:  
-It's getting close to that. I think that's what's interesting about instability is it changes everything. On the other hand, you know xenophobia, fear of foreigners, and things like that would become more pronounced.
+It's getting close to that. I think that that's what's interesting about instability is it changes everything. On the other hand, you know xenophobia, fear of foreigners, and things like that would become more pronounced.
 
 [01:04:58] Art Bell:  
 And gee, we don't have that.
@@ -910,7 +910,7 @@ Which by the way is now coming back.
 It should be coming back. It's on a regular schedule.
 
 [01:07:29] Art Bell:  
-Well, it's heating in the Pacific now and the Indian Ocean, so they say here it comes.
+Well, it's heating in the Pacific now, in the Indian Ocean, so they say here it comes.
 
 [01:07:34] Eugene Linden:  
 And that, and if it's anywhere as severe as the last one, it's going to do a lot of damage. The 1997-98 El Niño is estimated to have done $100 billion damage around the world.
@@ -955,7 +955,7 @@ Well, the other thing it does is increase UVB radiation, which happens when you 
 Well, let's assume, for the sake of this conversation, the worst and assume that it occurs and that the instability follows. What kind of world do you envision? In other words, obviously, some cities are going to probably be underwater.
 
 [01:13:24] Eugene Linden:  
-Yeah, I think sea level rise would be an issue. I think the bigger issues would be a lot more disease, a lot more new diseases emerging, a lot of changes of ecosystems. Strife over water would be a huge issue. We already have a lot of nations at each other's throats over water. I mean, humans just for our own use, we use 50% of, or more than 50% of all the available fresh water on Earth. And water is, for all the notions that you can desalinate the oceans, it's still very expensive, and you can't really do that on a scale that makes agriculture affordable. You can produce water, drinking water for people, but you know, 85 to 90% of water is used for irrigation around the world, and so you'd have real constraints on food supply. One of my scenarios is set in Kansas, in a world that's been on a farm, in a world that has been racked by climate change. And this farmer, one, he's deeply religious guy, is very conservative. He's more like a you know a Pennsylvania Dutch farmer,
+Yeah, I think sea level rise would be an issue. I think the bigger issues would be a lot more disease, a lot more new diseases emerging, a lot of changes of ecosystems. Strife over water would be a huge issue. We already have a lot of nations at each other's throats over water. I mean, humans just for our own use, we use 50% of, or more than 50% of all the available fresh water on Earth. And water is, for all the notions that you can desalinate the oceans, it's still very expensive, and you can't really do that on a scale that makes agriculture affordable. You can produce water, drinking water for people, but you know, 85 to 90% of water is used for irrigation around the world, and so you'd have real constraints on food supply. One of my scenarios is set in Kansas, in a world that's been on a farm, in a world that has been racked by climate change. And this farmer, one, he's a deeply religious guy, he's very conservative. He's more like a you know a Pennsylvania Dutch farmer,
 
 [01:14:37] Art Bell:  
 Right?
@@ -973,7 +973,7 @@ He's growing a whole different set of crops that are highly resistant to crop pe
 So the price of food, for example.
 
 [01:15:04] Eugene Linden:  
-Well, that's another interesting case. You go around the world. The food. If you're a poor person, which means that, let's say, your family earns under $1,000 a year, as a few billion people do, that means your primary food is going to be rice. Only something small percentage, 6 or 8% of the rice crop is on the export market. That means you grow your own rice. Rice needs water. And what happened in Indonesia when they had an El Nino? They had droughts, as you recall.
+Well, that's another interesting case. You go around the world. The food. If you're a poor person, which means that, let's say, your family earns under $1,000 a year, as a few billion people do, that means your primary food is going to be rice. Only a small percentage, 6 or 8% of the rice crop is on the export market. That means you grow your own rice. Rice needs water. And what happened in Indonesia when they had an El Nino? They had droughts, as you recall.
 
 [01:15:37] Art Bell:  
 I do.
@@ -1684,7 +1684,7 @@ Yeah. About what he just said, I'm a motocrosser.
 Okay.
 
 [02:26:22] Caller 11:  
-And if you're familiar with the sport, I think you'll see more of motocross and supercross and freestyle motocross. If you these are very entertaining sports that involve risk, and always going to be people that will want to do that. You know, there's always going to be people that will want to imitate Evel Knievel.
+And if you're familiar with the sport, I think you'll see more of motocross and supercross and freestyle motocross. If you these are very entertaining sports that involve risk, and there's always going to be people that will want to do that. You know, there's always going to be people that will want to imitate Evel Knievel.
 
 [02:26:48] Eugene Linden:  
 Oh, sure, I don't disagree with that. I mean, that's but that's a different issue than we were just talking about. No, I think that people like to push the limits, and that's human nature, and it's always been thus, and always will be.
@@ -1735,13 +1735,13 @@ It. They have a totally different personality.
 Absolutely, absolutely.
 
 [02:29:43] Eugene Linden:  
-One of the funny things that I uncovered along the way was that you know cats are not supposed to be anywhere near as intelligent as primates, for instance, the great apes. And one of the indicators of intelligence is teaching, because teaching involves sacrifice on the part of the teacher and everything else. And there's a few small examples of teaching with chimps. There's a couple of examples of teaching with orca. There are hundreds of examples of teaching with tigers, for instance, teaching their young and other cats. Teaching's rampant among cats. I've always, it you know, one of the eye openers of doing this book is I think I tended to share some of the prejudices of researchers that the bigger the brain the more intelligence you're going to see. It's sort of logical, but it doesn't mean you're not going to see intelligence in an animal that has been perfected where like the cat where one design fits all and it goes back millions of years. As you offload various behaviors and autom make them more automatic, maybe it frees up mental space. And a cat as a predator and a hunter, it has to make plans. It has to evaluate situations. All these things are higher mental abilities. It has to suit its strategy to different prey. And so one of the things I've become I'm a cat lover myself, but I've become convinced there's a lot more intelligence there than I previously suspected.
+One of the funny things that I uncovered along the way was that you know cats are not supposed to be anywhere near as intelligent as primates, for instance, the great apes. And one of the indicators of intelligence is teaching, because teaching involves sacrifice on the part of the teacher and everything else. And there's a few small examples of teaching with chimps. There's a couple of examples of teaching with orca. There are hundreds of examples of teaching with tigers, for instance, teaching their young and other cats. Teaching's rampant among cats. I've always, it you know, one of the eye openers of doing this book is I think I tended to share some of the prejudices of researchers that the bigger the brain the more intelligence you're going to see. It's sort of logical, but it doesn't mean you're not going to see intelligence in an animal that has been perfected where like the cat where one design fits all and it goes back millions of years. As you offload various behaviors and autom make them more automatic, maybe it frees up mental space. And a cat is a predator and a hunter, it has to make plans. It has to evaluate situations. All these things are higher mental abilities. It has to suit its strategy to different prey. And so one of the things I've become I'm a cat lover myself, but I've become convinced there's a lot more intelligence there than I previously suspected.
 
 [02:31:13] Art Bell:  
 Oh yes.
 
 [02:31:13] Eugene Linden:  
-I'm sure the cases with dogs. I'll give you one funny story about a dog. In Texas, this family had a big fence around their backyard, and they noticed the dog kept getting out. And so one day they hung out and sort of spied on the dog, and they saw that what it was doing was climbing the woodpile and jumping over the fence, right? So what they did is they moved the woodpile to the center of the yard. Then they noticed the dog grabbing the logs one by one and moving them back over to the side of the fence. That you know that almost duplicates a famous experiment on intelligence done in the 1930s with apes.
+I'm sure the case is with dogs. I'll give you one funny story about a dog. In Texas, this family had a big fence around their backyard, and they noticed the dog kept getting out. And so one day they hung out and sort of spied on the dog, and they saw that what it was doing was climbing the woodpile and jumping over the fence, right? So what they did is they moved the woodpile to the center of the yard. Then they noticed the dog grabbing the logs one by one and moving them back over to the side of the fence. That you know that almost duplicates a famous experiment on intelligence done in the 1930s with apes.
 
 [02:31:51] Art Bell:  
 Well, I'll give you one. I don't know what this means, but this was many, many, many, many years ago, when my son was born. I had a golden retriever, and my son was very young, an infant, and he had all kinds of you know the way you do with babies. He had toys everywhere, and stuffed animals, and little goodies, and things all around him. And my golden retriever, which was, boy, a prolific multiplier, I'll tell you, she'd have thirteen pups at a time. It was incredible. Anyway, one time, here she was about to have her pups. On the night that before she had her pups, she went into my son's room, and she took every single toy that he had, every stuffed toy, every little trinket, whatever plastic, whatever it was made of, airplanes, every little toy for a baby. Took it out of my son's room and made a circle, and had her puppies in the middle of the circle. Now, after she had her puppies, if we tried to take away a toy, she would chase us, get the toy back, and put it back in the circle around her puppies.
@@ -1825,7 +1825,7 @@ Good.
 Okay. Now, when you talk about the natural patterns of atmosphere and how we could have sudden climatic changes, I was starting to think about the precession of the Earth and the changing of the axis, the poles, the magnetism, and Hapgood's Earth crustal displacement theory. I was just wondering what you two thought on how that played into all this on what you were speaking of earlier.
 
 [02:36:00] Eugene Linden:  
-And you know, I think there are many natural cycles in climate that have to do with things as big as changes in the orbit of the Earth and the precession of the axis, and there are various types of ringing, as they call it. You know, also the slow expansion contraction in the ice sheets, the reactions of the oceans to these changes, and they set up a regular pattern. There is every 1,450 years, for instance, there is a little ice age. We're just coming out of, probably coming out of the last one, as I mentioned earlier, and that's called natural variation. It has a very real effect on climate.
+And you know, I think there are many natural cycles in climate that have to do with things as big as changes in the orbit of the Earth and the precession of the axis, and there are various types of ringing, as they call it. You know, also the slow expansion and contraction in the ice sheets, the reactions of the oceans to these changes, and they set up a regular pattern. There is every 1,450 years, for instance, there is a little ice age. We're just coming out of, probably coming out of the last one, as I mentioned earlier, and that's called natural variation. It has a very real effect on climate.
 
 [02:36:46] Art Bell:  
 Are you aware of a NASA plan, Eugene? Wasn't widely circulated, but they're contemplating it because of global warming. They have this idea that they could take a large comet or a large body, direct it toward the Earth, causing it to have a near miss with the Earth, throwing the Earth into a different orbit, further away from the Sun, which would cut down on global warming, and of course, this is go and laugh. It's a serious.

@@ -173,7 +173,10 @@ Okay. I appreciate the call. Were you in the show?
 No, I wasn't in the show.
 
 [00:25:06] Art Bell:  
-Well, then I don't know how you can know that it was a hypnosis deal. But that's interesting. Very interesting. West of the Rockies, you're on the air. Hello. I take it you're in Las Vegas.
+Well, then I don't know how you can know that it was a hypnosis deal. But that's interesting. Very interesting.
+
+[00:25:15] Art Bell:  
+West of the Rockies, you're on the air. Hello. I take it you're in Las Vegas.
 
 [00:25:19] Caller 3:  
 That's correct.
@@ -509,10 +512,19 @@ I see. Did you see all this when the handkerchief fell?
 Shortly after, yeah.
 
 [00:33:08] Art Bell:  
-Shortly after. All right. I appreciate the testimony. Thank you. I think we're getting a picture here, huh? Just talking people is the best way to get a picture of what happened. You beginning to get a picture of what happened out there? I am. I certainly am. On the first time caller line, you're on the air. Hello.
+Shortly after. All right. I appreciate the testimony. Thank you. I think we're getting a picture here, huh? Just talking to people is the best way to get a picture of what happened. You beginning to get a picture of what happened out there? I am. I certainly am.
+
+[00:33:26] Art Bell:  
+On the first-time caller line, you're on the air. Hello.
 
 [00:33:29] Caller 8:  
-Hello. Hi. Hi.
+Hello.
+
+[00:33:30] Art Bell:  
+Hi.
+
+[00:33:31] Caller 8:  
+Hi.
 
 [00:33:31] Art Bell:  
 Hi. Turn your radio off. That's the procedure. Okay, turn radio off. Hurry, hurry. Yeah, turn radio. Hurry, hurry to turn that radio off. No, they've still got it on.
@@ -737,7 +749,10 @@ You've never.
 Thank you.
 
 [00:40:34] Art Bell:  
-Okay, you're very welcome. Now those were four flares, and I saw those because I was out setting up the webcam at that time, and I said, Oh man, look at that flares! And I called my wife out, and she saw one of them too. That those were four flares that somebody fired, but you know, if somebody wanted us to think those were UFOs, they're out of their mind. Those were absolutely flares. All right. So Kreskin saying it's all over. I think that I gave you a pretty good picture. I hope I did of what's going on out there tonight, just over the hill from me. Coming up next, and I'm in a way I'm thanking Kreskin for declaring this over, and we'll just leave it. I think you've got good impressions of what happened. We'll just leave it right there because we have a hell of an interview to do. This is the real McCoy coming up, Bob Lazar. Now this is a physicist who worked at Area 51. So I'm kind of glad the other story is clear of us now, and that you understand just as I do everything we just heard in this last hour. However, coming up, what's coming up next? You've never heard Bob Lazar's story. You are really in for a treat. He worked with alien craft at Area 51 actually, and he's got new information. If you've heard the story before, he says new information tonight. All of that should be coming up next. I'm Art Bell. In the mid 1980s, a fascinating story emerged. A man claiming to have worked out at a test site designated S-4, which is part of the Groom Lake test site, came forward to tell his remarkable story to local Las Vegas news anchor George Knapp. I bet you George Knapp was out there at the Kreskin affair tonight with cameras. The man was Robert S. Lazar, Bob never claimed to have made contact with, worked with, or has ever seen any aliens at S-4. But he did claim to have worked on a revolutionary propulsion system, seen saucer-shaped craft in a hangar built into the side of the mountain, and had witnessed live trials of a manned flying disc. His story made headlines around the world, brought hundreds of thousands of people to the desert, spawned a multi-million dollar publishing and merchandising circus, and shook up a country to the core of its beliefs. It is worth noting that for nearly 15 years now, Bob Lazar has never tried to embellish his story, change it, and neither the U.S. military nor the government has ever denied any of it to be true. Bob Lazar, the man behind the legend of Area 51, as the center of a massive U.S. government cover-up surrounding craft-alien spacecraft, has recently signed a deal with UK-based Blue Book Films to finally bring his unique story to the screen. And this is a man who does not do interviews. He's even worse than I am. I mean, he's very shy, probably somewhat reclusive. I get accused of being reclusive a lot, and I am. And I guess Bob is too. Bob, are you reclusive?
+Okay, you're very welcome. Now those were four flares, and I saw those because I was out setting up the webcam at that time, and I said, Oh man, look at that flares! And I called my wife out, and she saw one of them too. That those were four flares that somebody fired, but you know, if somebody wanted us to think those were UFOs, they're out of their mind. Those were absolutely flares. All right. So Kreskin saying it's all over. I think that I gave you a pretty good picture. I hope I did of what's going on out there tonight, just over the hill from me. Coming up next, and I'm in a way I'm thanking Kreskin for declaring this over, and we'll just leave it. I think you've got good impressions of what happened. We'll just leave it right there because we have a hell of an interview to do. This is the real McCoy coming up, Bob Lazar. Now this is a physicist who worked at Area 51. So I'm kind of glad the other story is clear of us now, and that you understand just as I do everything we just heard in this last hour. However, coming up, what's coming up next? You've never heard Bob Lazar's story. You are really in for a treat. He worked with alien craft at Area 51 actually, and he's got new information. If you've heard the story before, he says new information tonight. All of that should be coming up next. I'm Art Bell. In the mid 1980s, a fascinating story emerged. A man claiming to have worked out at a test site designated S-4, which is part of the Groom Lake test site, came forward to tell his remarkable story to local Las Vegas news anchor George Knapp. I bet you George Knapp was out there at the Kreskin affair tonight with cameras. The man was Robert S. Lazar, Bob never claimed to have made contact with, worked with, or has ever seen any aliens at S-4. But he did claim to have worked on a revolutionary propulsion system, seen saucer-shaped craft in a hangar built into the side of the mountain, and had witnessed live trials of a manned flying disc. His story made headlines around the world, brought hundreds of thousands of people to the desert, spawned a multi-million dollar publishing and merchandising circus, and shook up a country to the core of its beliefs. It is worth noting that for nearly 15 years now, Bob Lazar has never tried to embellish his story, change it, and neither the U.S. military nor the government has ever denied any of it to be true. Bob Lazar, the man behind the legend of Area 51, as the center of a massive U.S. government cover-up surrounding craft-alien spacecraft, has recently signed a deal with UK-based Blue Book Films to finally bring his unique story to the screen. And this is a man who does not do interviews. He's even worse than I am. I mean, he's very shy, probably somewhat reclusive. I get accused of being reclusive a lot, and I am. And I guess Bob is too.
+
+[00:44:13] Art Bell:  
+Bob, are you reclusive?
 
 [00:44:15] Bob Lazar:  
 I guess you could say that.
@@ -893,7 +908,7 @@ So, in other words, this was a sort of a protective detective device, right? For
 They essentially frisk you with it. Yep. When you leave, it also scans the floors and cars as they leave too.
 
 [00:51:20] Art Bell:  
-Was that a pretty good business, being?
+Was that a pretty good business to be in?
 
 [00:51:21] Bob Lazar:  
 It was fantastic. Huh? It was absolutely fantastic at the time, and we were awarded a government contract about four years in a row, and things were great. Well, I did still go down to the lab a lot because I knew people there, and one day there was a local Los Alamos newspaper called the Monitor,
@@ -1163,7 +1178,7 @@ That was still working for it. But in either case, I got to the lecture hall rea
 Of course.
 
 [01:02:54] Bob Lazar:  
-And so I went and introduced myself, and you know we talked for a bit, and the lecture got delayed a little bit, so we had walked around and you know I got to talk to the guy.
+And so I went and introduced myself, and you know we talked for a bit, and actually the lecture got delayed a little bit, so we had walked around and you know I got to talk to the guy.
 
 [01:03:09] Art Bell:  
 What was he like? Out of curiosity, I mean, how did he strike?
