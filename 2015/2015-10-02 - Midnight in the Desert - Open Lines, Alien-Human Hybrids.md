@@ -2636,6 +2636,9 @@ All right. So pray tell, what did you do to get booted from the plane?
 [02:07:31] Caller 34 (Jesse):  
 I'm not really sure, but I went into that office at one point, and there was a man in like a charcoal gray suit with just brilliant blue eyes and white hair, and he turned around and said, "You're not allowed to be here anymore." And he like snapped his fingers, and I haven't been able to get back.
 
+[02:07:55] Art Bell:  
+Wow.
+
 [02:07:56] Art Bell:  
 Well, well, I guess that's kind of sad. I guess you feel like you did something wrong, but I'm sure you did not. Maybe you just that's a real grouch.
 
