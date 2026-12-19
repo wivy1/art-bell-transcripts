@@ -1427,19 +1427,25 @@ Alright, I believe people love to hear you twenty-four-seven. If you could ever 
 Well, I thank you for the vote of confidence. That's very nice, but again, I it's my view that this program belongs precisely where it is, in the night time, and I don't want to change that.
 
 [02:02:52] Art Bell:  
-On my international line, you are on the air. Hello. Hello.
+On my international line, you are on the air.
 
-[02:02:57] Caller 9:  
-Yes. Yes. Yes. Yes. Yes. I was calling about the photo that you said to take a look at.
+[02:02:54] Caller 9:  
+Hello.
+
+[02:02:56] Art Bell:  
+Hello. Yes. Yes. Yes. Yes.
+
+[02:02:59] Caller 9:  
+Yes. I was calling about the photo that you said to take a look at.
 
 [02:03:03] Art Bell:  
 Ah, or the photographs.
 
 [02:03:05] Caller 9:  
-Yes. All right. Fine.
+Yes.
 
-[02:03:09] Art Bell:  
-What do you think?
+[02:03:07] Art Bell:  
+All right. Fine. What do you think?
 
 [02:03:11] Caller 9:  
 Ah. I deal in graphic arts. That's my business, and I looked at it closely.
