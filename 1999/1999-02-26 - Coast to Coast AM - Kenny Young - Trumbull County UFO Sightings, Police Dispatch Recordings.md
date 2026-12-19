@@ -595,13 +595,13 @@ What's the sign?
 [00:36:20] Unknown Speaker 1 (recording):  
 Sir, he just advised in the air, in the sky. He didn't advise direction.
 
-[00:36:26] Unknown Speaker 4 (recording):  
+[00:36:26] Tobe Melero (recording):  
 9-9-8.
 
 [00:36:27] Unknown Speaker 1 (recording):  
 998, go ahead.
 
-[00:36:29] Unknown Speaker 4 (recording):  
+[00:36:29] Tobe Melero (recording):  
 Did he give you a description on the object?
 
 [00:36:37] Unknown Speaker 1 (recording):  
@@ -739,7 +739,7 @@ All right, bye-bye.
 [00:39:05] Unknown Speaker 1 (recording):  
 998, go ahead.
 
-[00:39:06] Unknown Speaker 4 (recording):  
+[00:39:06] Tobe Melero (recording):  
 I'll be in the area in about just 30 seconds here. Is there one particular block that's going over one area of the Sampson Road or drive?
 
 [00:39:22] Royanne (recording):  
@@ -1048,13 +1048,13 @@ All right.
 [00:50:49] Unknown Speaker 6 (recording):  
 All right, ma'am.
 
-[00:50:57] Unknown Speaker 4 (recording):  
+[00:50:57] Tobe Melero (recording):  
 998 to radio.
 
 [00:50:59] Unknown Speaker 1 (recording):  
 998, go ahead.
 
-[00:51:01] Unknown Speaker 4 (recording):  
+[00:51:01] Tobe Melero (recording):  
 Okay, a CC stopped me, said it appeared to be hovering about 50 feet off the ground heading towards Sodom Hutchings. I'm going to be checking that area. It's supposed to be a large object with a lot of lights on it.
 
 [00:51:15] Unknown Speaker 1 (recording):  
@@ -1066,13 +1066,13 @@ I'll go that. That Fifth Avenue Extension just came in?
 [00:51:36] Unknown Speaker 1 (recording):  
 This is just in now.
 
-[00:51:46] Unknown Speaker 4 (recording):  
+[00:51:46] Tobe Melero (recording):  
 98
 
 [00:51:48] Unknown Speaker 1 (recording):  
 998, go ahead.
 
-[00:51:48] Unknown Speaker 4 (recording):  
+[00:51:48] Tobe Melero (recording):  
 I see some lights over one block from me, I'm gonna try to get over there, I gotta go down the street here. A large object, whatever it is
 
 [00:51:58] Unknown Speaker 1 (recording):  
@@ -1099,13 +1099,13 @@ Alright.
 [00:52:39] Unknown Speaker 8 (recording):  
 925 to 998.
 
-[00:52:46] Unknown Speaker 4 (recording):  
+[00:52:46] Tobe Melero (recording):  
 Go ahead.
 
 [00:52:46] Unknown Speaker 8 (recording):  
 Should I set my phaser for stun?
 
-[00:52:51] Unknown Speaker 4 (recording):  
+[00:52:51] Tobe Melero (recording):  
 Yeah, go ahead and do that.
 
 [00:53:04] Unknown Speaker 1 (recording):  
@@ -1321,7 +1321,7 @@ Okay, well, you know, we don't. We I have a. If I was downstairs in the radar ro
 [01:05:53] Royanne (recording):  
 Okay, I just I thought I'd pass along in case somebody was maybe flying without permission and you know night flying or something like that. I didn't know what was going on, but as long as I've done my job, passing along, and I don't want to sound like a crackpot, but that's what we've got in so far. Okay, thank you. Bye.
 
-[01:06:17] Unknown Speaker 4 (recording):  
+[01:06:17] Tobe Melero (recording):  
 Nine ninety eight radio.
 
 [01:06:19] Unknown Speaker 1 (recording):  
@@ -2473,7 +2473,7 @@ Are you coming out this way? I'm running up old 82, running east on old 82, beca
 [01:42:57] Unknown Speaker 3 (recording):  
 Okay, I can see a large red, blue, and green light up in the sky. It's east. I'm on Liberty. It's going east. Stand by. All right, we'll see if we can get a better location. On Ravine. This thing's like going so fast, there's no way to keep up with it.
 
-[01:43:23] Unknown Speaker 4 (recording):  
+[01:43:23] Tobe Melero (recording):  
 998 radio.
 
 [01:43:26] Unknown Speaker 1 (recording):  
@@ -2545,7 +2545,7 @@ That's fine. I understand. Really 999, this thing is going pretty good, it's all
 [01:47:25] Unknown Speaker 11 (recording):  
 999, I saw it real briefly.
 
-[01:47:38] Unknown Speaker 4 (recording):  
+[01:47:38] Tobe Melero (recording):  
 998 to radio.
 
 [01:47:41] Unknown Speaker 1 (recording):  
@@ -2626,13 +2626,13 @@ Last check at radar at the airport. They're advising they have nothing on their 
 [01:50:47] Unknown Speaker 1 (recording):  
 It's in Brookfield now.
 
-[01:51:00] Unknown Speaker 4 (recording):  
+[01:51:00] Tobe Melero (recording):  
 998 to radio.
 
 [01:51:02] Unknown Speaker 1 (recording):  
 998\.
 
-[01:51:03] Unknown Speaker 4 (recording):  
+[01:51:03] Tobe Melero (recording):  
 We can see it from 62. It's a large light. I don't know if it's changing color. I can see red in it. It just seems to be hovering right now.
 
 [01:51:23] Unknown Speaker 17 (recording):  
@@ -3073,13 +3073,13 @@ Okay.
 [02:08:54] Unknown Speaker 19 (recording):  
 Bye.
 
-[02:08:59] Unknown Speaker 4 (recording):  
+[02:08:59] Tobe Melero (recording):  
 998 to radio.
 
 [02:09:02] Unknown Speaker 1 (recording):  
 Go ahead.
 
-[02:09:04] Unknown Speaker 4 (recording):  
+[02:09:04] Tobe Melero (recording):  
 The Air Force base never get back to you about what this possibly could be?
 
 [02:09:09] Unknown Speaker 1 (recording):  
@@ -3100,19 +3100,19 @@ Negative, so we'll check for one.
 [02:09:24] Unknown Speaker 8 (recording):  
 Copy.
 
-[02:09:38] Unknown Speaker 4 (recording):  
+[02:09:38] Tobe Melero (recording):  
 98\.
 
 [02:09:40] Unknown Speaker 1 (recording):  
 Go ahead.
 
-[02:09:43] Unknown Speaker 4 (recording):  
+[02:09:43] Tobe Melero (recording):  
 Reports from all these local police departments, right?
 
 [02:09:47] Unknown Speaker 1 (recording):  
 That's affirmative, they're all recorded. 98, one party advised this may be some kind of celestial planet showing during meteor shower.
 
-[02:10:04] Unknown Speaker 4 (recording):  
+[02:10:04] Tobe Melero (recording):  
 Okay. Just earlier, when we had that earlier call, what I saw was not a planet. It was close to the tree lines, and it gave off a big red light. It was almost like it was daylight, but red outside.
 
 [02:10:23] Unknown Speaker 1 (recording):  
