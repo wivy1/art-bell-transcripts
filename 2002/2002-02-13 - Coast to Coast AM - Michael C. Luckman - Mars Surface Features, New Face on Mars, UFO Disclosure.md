@@ -1761,7 +1761,13 @@ Current spacecraft up there.
 Yeah. Do you? But I do have to admit it's a very interesting thing that they're making it a priority at this particular time.
 
 [01:58:01] Art Bell:  
-Yes, it is. Do you think there will be? If you were to guess, Michael, do you think when we get the photographs, there is there going to be this incredible, startling admission that maybe there is something to it after all? And by God, we might be able to justify a Mars mission.
+Yes, it is. Do you think there will be? If you were to guess, Michael, do you think when we get the photographs, there is there going to be this incredible, startling admission that maybe there is something to it after all?
+
+[01:58:14] Michael C. Luckman:  
+You know, that's what I'm saying.
+
+[01:58:15] Art Bell:  
+And by God, we might be able to justify a Mars mission.
 
 [01:58:18] Michael C. Luckman:  
 Yes, that's my feeling on it. Definitely, my feeling on it. Now, Tom- Tom Van Flandern does sort of feels the opposite, it seems, but this is my gut feeling on it.
@@ -1979,7 +1985,7 @@ Hey, had a really good question for you. I think it's really good. You have you 
 Who was that? Dune. Dune. Dune.
 
 [02:17:03] Michael C. Luckman:  
-Well, I haven't read it myself. The movie was based on.
+Well, I haven't read it myself. Have you read what the movie was based on?
 
 [02:17:07] Art Bell:  
 Yeah, I've read it. Caller, what's the point?
