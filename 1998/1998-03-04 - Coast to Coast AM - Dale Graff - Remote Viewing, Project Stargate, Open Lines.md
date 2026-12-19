@@ -1037,7 +1037,7 @@ Well, there were people that did that, but early on, we had some very encouragin
 There you are again.
 
 [01:24:44] Dale Graff:  
-Yeah, you got me going. But the they we were looked at as sort of an innovative, creative group. But that was because the mindset and the attitudes of the early managers in our chain of command were very, very innovative. They were very futuristic in a sense. Later on, when a number of people came on board at higher management levels that really did not have any comfort level with this field at all, and this is one of the reasons. There were others, but this is one of the reasons that the group had to take a low profile. In fact, one of our military commanders even asked us not to do anything for one whole year for a while.
+Yeah, you got me going. But the they we were looked at as sort of an innovative, creative group. But that was because the mindset and the attitudes of the early managers in our chain of command were very, very innovative. They were very futuristic in a sense. Later on, when there were a number of people that came on board at higher management levels that really did not have any comfort level with this field at all, and this is one of the reasons. There were others, but this is one of the reasons that the group had to take a low profile. In fact, one of our military commanders even asked us not to do anything for one whole year for a while.
 
 [01:25:20] Art Bell:  
 Really.

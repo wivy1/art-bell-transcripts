@@ -2560,7 +2560,7 @@ Okay, the magazine's a local magazine about folklore, legends, ghosts, paranorma
 All right, you're telling me it's a true story, anyway.
 
 [01:47:04] Caller 54 (Tom):  
-Well, as far as of what I read, I mean, I'm you know, I did try to fool the, but I do I had read an article on the.
+Well, as far as of what I read, I mean, I'm you know, I did try to fool the, but I do I had read an article on the subject.
 
 [01:47:12] Art Bell:  
 It was the way you told the story. Didn't sound believable at all. Actually,

@@ -4545,10 +4545,10 @@ You take care. There was a little something about her voice, wasn't there? Wildc
 Good evening, or good morning.
 
 [03:04:51] Art Bell:  
-Good morning, actually. You're going to have to speak up, good and loud. You're
+Good morning, actually. You're going to have to speak up, good and loud. You're not going to be able to do it.
 
 [03:04:54] Caller 49:  
-Not. I was. I've been listening to you for about three years now, and I wanted to first of all agree with the gentleman that called earlier regarding the serpent class. And before this conversation is over, you'll see that the Christians and the other religionists are really the Antichrist.
+I was. I've been listening to you for about three years now, and I wanted to first of all agree with the gentleman that called earlier regarding the serpent class. And before this conversation is over, you'll see that the Christians and the other religionists are really the Antichrist.
 
 [03:05:10] Art Bell:  
 The Christians are actually the Antichrist.
