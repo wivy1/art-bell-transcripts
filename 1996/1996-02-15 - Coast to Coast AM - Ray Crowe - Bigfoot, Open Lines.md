@@ -276,7 +276,7 @@ All right. Well, I've got I've got one for you, Ray. Stand by a second. I want y
 You know, as a matter of fact, I know the fellow who took that tape originally.
 
 [00:31:29] Art Bell:  
-Oh, you do? do. What can you tell us? What about it? What do you know?
+Oh, you do? You do. What can you tell us? What about it? What do you know?
 
 [00:31:33] Ray Crowe:  
 He thinks it's very good. As a matter of fact, I've had other tapes come in. Two other tapes come in, and the sounds are very similar. There's another. Both these are from Oregon, but then I have another one from North California, and they're still very similar. I think they got an actual creature in there. I think it's a good tape.
@@ -1035,16 +1035,16 @@ Hi, Tony. Glad to have you, KOB.
 Yeah, thank you. Turn
 
 [01:58:07] Art Bell:  
-Turn your radio off, please.
+Turn your radio off, if you would, please.
 
 [01:58:08] Caller 11 (Tony):  
 Okay, please hold on.
 
 [01:58:09] Art Bell:  
-We'll hold. You always want to have your radio close by. Turn. Okay,
+We'll hold. You always want to have your radio close by. Turn.
 
 [01:58:12] Caller 11 (Tony):  
-I'm back.
+Okay, I'm back.
 
 [01:58:12] Art Bell:  
 All right, good.
