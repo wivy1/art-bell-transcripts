@@ -146,7 +146,13 @@ And had them delivered here in the afternoon. My wife took delivery of them, and
 Oh,
 
 [00:12:57] Caller 3:  
-And I'm a ham operator. See, oh yes, and I got all kinds of equipment and stuff, and I'm always wanting something. Well, when the box came, it says FedEx tube on the side, and when my wife saw that, she goes, "What did he order for himself?"
+And I'm a ham operator. See-
+
+[00:12:59] Art Bell:  
+Oh, yes.
+
+[00:12:59] Caller 3:  
+And I got all kinds of equipment and stuff, and I'm always wanting something. Well, when the box came, it says FedEx tube on the side, and when my wife saw that, she goes, "What did he order for himself?"
 
 [00:13:11] Art Bell:  
 He thought it was. She thought it was a giant tube.
@@ -582,10 +588,10 @@ You're Art Bell.
 Yes.
 
 [00:45:50] Caller 10:  
-Art Bell. Art Bell. By because my brother-in-law named Ben Smith listened to the radio in Arizona. You know. Have you talked? Have you talked before? I'm not. Well, I don't know.
+Art Bell. Art Bell. By because my brother-in-law named Ben Smith listened to the radio in Arizona. You know. Have you talked? Have you talked before? I'm not.
 
 [00:46:06] Art Bell:  
-I don't know. Maybe we have talked with him before. Yes.
+Well, I don't know. I don't know. Maybe we have talked with him before. Yes.
 
 [00:46:10] Caller 10:  
 Yes. Have you talked him before? The name is Ben Smith of Arizona.
@@ -1134,7 +1140,13 @@ And I wanted to talk a little bit about something I read in Details magazine. I 
 Details.
 
 [01:33:16] Caller 18 (Charles):  
-Yeah, it's a men's magazine. It was a quote that I found kind of shocking, and it has to do with race relations. it was from John Pike, who's the head of CBS late night programming. Yes, and he was referring to a group called the State. I don't know if you've heard of them, but they're they do sketches like Saturday Night Live, and they were offered to do a promo for CBS, and if that got a certain rating, then they would go full network.
+Yeah, it's a men's magazine. It was a quote that I found kind of shocking, and it has to do with race relations. it was from John Pike, who's the head of CBS late night programming.
+
+[01:33:29] Art Bell:  
+Yes.
+
+[01:33:30] Caller 18 (Charles):  
+And he was referring to a group called the State. I don't know if you've heard of them, but they're they do sketches like Saturday Night Live, and they were offered to do a promo for CBS, and if that got a certain rating, then they would go full network.
 
 [01:33:47] Art Bell:  
 I see,
@@ -2078,7 +2090,10 @@ Huh. All right.
 All right. We'll mark this one down and dub it as doggy craft and try and remember it.
 
 [02:33:31] Caller 26 (Marilyn):  
-Okay. All right.
+Okay.
+
+[02:33:31] Art Bell:  
+All right.
 
 [02:33:32] Art Bell:  
 Take care, Marilyn. Good luck with the volcano. First time caller in the line. You're on the air. Hello.
@@ -2233,8 +2248,11 @@ Yeah, it's like I'm in Ozoland.
 [02:38:07] Art Bell:  
 All right, sir. Thank you very much for the call. Oh yes, the children's band, CB. He probably sat there for hours, tanked to the gills, talking on one channel, wondering why he wasn't getting answers. Oh yes, for pure entertainment, listen to the CB band. Guaranteed. Kicker, east of the Rockies. You're on the air.
 
+[02:38:40] Art Bell:  
+Hi.
+
 [02:38:42] Caller 29 (Brad):  
-Hi. Hi. What is this?
+Hi. What is this?
 
 [02:38:44] Art Bell:  
 Well, what were you expecting?

@@ -985,11 +985,29 @@ Let's look at the communication in reverse, because reverse speech is a communic
 [01:02:44] Art Bell:  
 So
 
-[01:02:46] David John Oates:  
-How long have you been smoking? Since I was 17. And you're? I'm 47. Okay, I'm just going to play one small section forwards again with my sentence where I said, and you're. And you're. And backwards it says how old. Ah, older. Ah, older. Ah,
+[01:02:46] David John Oates (recording):  
+How long have you been smoking?
 
-[01:03:14] Art Bell:  
-Older.
+[01:02:47] Unknown Speaker 7 (recording):  
+Since I was 17.
+
+[01:02:49] David John Oates (recording):  
+And you're?
+
+[01:02:50] Unknown Speaker 7 (recording):  
+I'm 47.
+
+[01:02:52] David John Oates:  
+Okay, I'm just going to play one small section forwards again with my sentence where I said, and you're.
+
+[01:02:59] David John Oates (recording):  
+And you're.
+
+[01:03:01] David John Oates:  
+And backwards it says how old.
+
+[01:03:04] David John Oates (reversed recording):  
+Ah, older. Ah, older. Ah, older.
 
 [01:03:14] David John Oates:  
 So what I'm going to do now is I'm going to play the soundtrack forwards again, and I'm going to splice the reversal right into the forward track. So you'll actually hear the reversal mixed in the forward dialogue, and you'll hear how she directly responds to my speech.
@@ -1000,11 +1018,23 @@ That's fine. Go ahead.
 [01:03:31] David John Oates:  
 Yeah.
 
-[01:03:33] Unknown Speaker 1 (recording):  
-How old? How old are you? Since I was 17. And you're. Ah, older. I'm 47. And
+[01:03:33] David John Oates (recording):  
+How old? How old are you?
 
-[01:03:39] David John Oates:  
-You can hear that. That's a very simple example of a conversation backwards. Well, that's you know quite a simple one. Let me play another simple one, and we can get as complex as you want. You know, I mean I've got thousands and thousands of these examples. Every single tape I have ever analysed for the last 13 years, I have stored away with all the transcripts and reversals dumped. I've got so much evidence to verify this is real.
+[01:03:34] Unknown Speaker 7 (recording):  
+Since I was 17.
+
+[01:03:35] David John Oates (recording):  
+And you're.
+
+[01:03:37] David John Oates (reversed recording):  
+Ah, older.
+
+[01:03:38] Unknown Speaker 7 (recording):  
+I'm 47.
+
+[01:03:41] David John Oates:  
+And you can hear that. That's a very simple example of a conversation backwards. Well, that's you know quite a simple one. Let me play another simple one, and we can get as complex as you want. You know, I mean I've got thousands and thousands of these examples. Every single tape I have ever analysed for the last 13 years, I have stored away with all the transcripts and reversals dumped. I've got so much evidence to verify this is real.
 
 [01:04:16] Art Bell:  
 All right, all right, David, hold on. We're at the bottom of the hour here. Okay. Just dig out some of your best, and we'll be back to you after the bottom of the hour. David John Oates is my guest. The subject is reverse speech. Almost makes you afraid to say something forward, doesn't it?
@@ -1165,7 +1195,7 @@ That's quite clear.
 [01:15:55] David John Oates:  
 Yes, that one's quite clear. Now, okay. Now listen to what the reporter says. This is now the reporter hears that and then responds forward.
 
-[01:16:03] Unknown Speaker 7 (recording):  
+[01:16:03] Unknown Speaker 8 (recording):  
 If a Republican Congress sent you legislation cracking down on abortion, would you sign it?
 
 [01:16:08] David John Oates:  
@@ -1174,7 +1204,7 @@ And backwards he says, "I now see you will show them." So what he so what happen
 [01:16:31] Art Bell:  
 I've got you.
 
-[01:16:33] Unknown Speaker 7 (reversed recording):  
+[01:16:33] Unknown Speaker 8 (reversed recording):  
 And I'll see doing the showman. And I'll see doing the showman. And I'll see doing the showman.
 
 [01:16:41] Art Bell:  
@@ -1216,7 +1246,7 @@ Yeah.
 [01:18:24] David John Oates:  
 Here we are.
 
-[01:18:26] Unknown Speaker 8 (recording):  
+[01:18:26] Unknown Speaker 9 (recording):  
 What's your celebration plan?
 
 [01:18:28] Bob Hawke (recording):  
@@ -1723,7 +1753,7 @@ You poor thing, you.
 [01:56:24] Caller 5 (Alan):  
 Oh, it's great. In Honolulu.
 
-[01:56:25] Unknown Speaker 9:  
+[01:56:25] Unknown Speaker 10:  
 What is?
 
 [01:56:26] Art Bell:  
@@ -2803,7 +2833,7 @@ Yes, he did. Well, sometimes it is in metaphors. Sometimes it's quite clear, and
 [02:52:02] Caller 19 (Jane):  
 Yeah, that'd be fun.
 
-[02:52:03] Unknown Speaker 10:  
+[02:52:03] Unknown Speaker 11:  
 Okay,
 
 [02:52:04] Caller 19 (Jane):  

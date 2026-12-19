@@ -366,7 +366,10 @@ Yeah, for sure.
 So that worries me. I mean, what have I got on my hands here?
 
 [00:38:46] Caller 5:  
-Well, what if it was like metal from another part of the galaxy? What if it was?
+Well, what if it was like metal from another part of the galaxy?
+
+[00:38:50] Art Bell:  
+What if it was?
 
 [00:38:52] Art Bell:  
 What if it was?
@@ -1227,10 +1230,10 @@ Is either the sixteenth or seventeenth because it was right before the primaries
 Well, just remember, Doctor Begich, but but I believe that's correct, and you can check that they all have the dates.
 
 [02:15:03] Caller 16 (Chris):  
-Well, keep up the good work, and if they can get rid of their Radio Shack equipment over here at WWTN, maybe we can keep you on the air a little longer. All right, thanks.
+Well, keep up the good work, and if they can get rid of their Radio Shack equipment over here at WWTN, maybe we can keep you on the air a little longer.
 
 [02:15:11] Art Bell:  
-That's not fair. Geez, you know, see, that's what people do. You know, they slam their affiliates around. WWTN happens to be one of the largest, strongest FM stations in the whole nation, and they just cover many states. And I know that you see that's what happens. People get frustrated. You know, they want to hear a show, and look here now. These were some of the worst tornadoes. There were a thousand. I said no, eleven hundred homes that were either damaged or destroyed, and I'm sure it's some of the same weather that took them down. Radio stations have big towers. The bigger the radio station, generally speaking, the bigger the tower, and they attract lightning. And satellite dishes and very sensitive equipment. When there's lightning around, the the LNA or LNB or whatever it is they're using as the pickup device on the dish is very subject to lightning strikes, near lightning strikes, EMP, and they're affected. So be nice to these guys. They're not trying to be off the air. They're trying to be on the air. Things are better for them when they're on the air. So it's not as though they're doing this. It's not like you know. I mean, that's casting aspersions on Radio Shack A, and B. I guess I better be careful here. And B, it's suggesting that that they don't care. Well, they do. They care a lot. Take it easy on these people. Sheesh. Wildcard line, you're on the air. Hello.
+All right, thanks. That's not fair. Geez, you know, see, that's what people do. You know, they slam their affiliates around. WWTN happens to be one of the largest, strongest FM stations in the whole nation, and they just cover many states. And I know that you see that's what happens. People get frustrated. You know, they want to hear a show, and look here now. These were some of the worst tornadoes. There were a thousand. I said no, eleven hundred homes that were either damaged or destroyed, and I'm sure it's some of the same weather that took them down. Radio stations have big towers. The bigger the radio station, generally speaking, the bigger the tower, and they attract lightning. And satellite dishes and very sensitive equipment. When there's lightning around, the the LNA or LNB or whatever it is they're using as the pickup device on the dish is very subject to lightning strikes, near lightning strikes, EMP, and they're affected. So be nice to these guys. They're not trying to be off the air. They're trying to be on the air. Things are better for them when they're on the air. So it's not as though they're doing this. It's not like you know. I mean, that's casting aspersions on Radio Shack A, and B. I guess I better be careful here. And B, it's suggesting that that they don't care. Well, they do. They care a lot. Take it easy on these people. Sheesh. Wildcard line, you're on the air. Hello.
 
 [02:16:59] Caller 17 (Jerry):  
 Hey. Good morning. I finally got in.
@@ -1317,7 +1320,13 @@ Actually nearly full right now. But believe me, the desert. It is a place to kin
 Once again, here I am. Sometimes talk radio gets even surreal for me. You know it? Really surreal. Man, what a night. Morning, Art. Since I haven't heard you mention it, I'll assume you don't know. So the MCI girl, ha ha. God, she's cute. Her latest advertisement, she's cuter than ever. She ever gets she gets any cuter than that, they're going to have to just figure a way to bottle that, you know, or something. Anyway, she has a major role in the movie Mr. Holland's Opus. Her hair is very dark, but it's definitely her. If they used her voice, she can really sing. Check it out, Art. I think you'll agree she's going to be a major star or starlet before long. Richard, Covina, California, listening to KABC. Yes, Richard, I agree with you. She's major star material. She is the quintessential all-American, rosy-cheeked. Oh my God, that's cute kind of girl. People sometimes write to me and say, how can you talk about cute women like that? Shannen Doherty, bad girl, MCI, good girl. How can you do that? Doesn't your wife go nuts? No, she allows me to appreciate beauty, and I do, I really do. Has anybody seen the movie about Norma Jean and Marilyn? Boy, they sure picked a good one for that too. Cute, ooh. "Art, why not invite a member of the governing board of the ARRL to be interviewed on your show? They might relish the opportunity to air their ideas and opinions." Mike, Who Dat, New Orleans. Yeah, I know. Yeah, I think I will. Look, what I'll do is I'll check into this, and if it's real, besides throwing up, sure I'll invite the ARRL on. I, even though I'm, not what you'd call one of their biggest fans, I'd have them on, especially if they're prepared to fight this with real resources. "Dear Art, there is a science fiction book out called Heat by Arthur Herzog. It's about how the Earth reacts to rampant global warming. Sounds similar to what's happening now." Scott in Carlinville, Illinois, I think it is. Dear Art, you were wondering about Christian identity. Oh yeah. Well, I'll tell you what. If anything's probably due to end the Earth, it's this. As far as I'm concerned, Christian identity is, I am told, combining white supremacy with Christian ideals. Anyway, let me read his facts. You were wondering about Christian identity and how they can combine white supremacy and Christianity. They believe that the whites are the Israelites and they are the chosen people. Chosen for what? To be superior. And to combine that with what Christ taught? These are the confused people of the world, and if anything is going to bring the three hundred mile winds, you know they're ushering them right in. As far as I'm concerned, east of the Rockies, you're on the air,
 
 [02:26:57] Caller 18:  
-Mr. Bell. Yes. Yeah, I'd like to thank you for scaring the hell out of me this morning.
+Mr. Bell?
+
+[02:26:57] Art Bell:  
+Yes.
+
+[02:26:58] Caller 18:  
+Yeah, I'd like to thank you for scaring the hell out of me this morning.
 
 [02:27:01] Art Bell:  
 Yeah, you're welcome. Scared the hell out of myself.
@@ -1606,7 +1615,13 @@ That's great.
 Against this, so hang in there, and we'll get it straightened out.
 
 [02:39:56] Caller 23 (Dave):  
-All right, we'll see what happens. Thank you. All right, good night, Art.
+All right, we'll see what happens.
+
+[02:39:58] Art Bell:  
+Thank you.
+
+[02:39:58] Caller 23 (Dave):  
+All right, good night, Art.
 
 [02:39:59] Art Bell:  
 Take care. The average person does not know what we're talking about. I really don't want to go into it deeply until I'm sure of what I'm talking about, but at that point, we'll raise some serious hell. West of the Rockies, you're on the air. Hi.

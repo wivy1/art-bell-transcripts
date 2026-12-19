@@ -2336,8 +2336,11 @@ Okay.
 [02:34:15] Art Bell:  
 We'll take the sun up a little further on the east coast. Stay right where you are. You're listening to the CBC Radio Network, the American CBC Radio Network. We'll be right back.
 
-[02:35:04] Unknown Speaker 5:  
-Come on, wake up out there! Don't touch that dial.
+[02:35:04] Art Bell:  
+Come on, wake up out there!
+
+[02:35:08] Unknown Speaker 5:  
+Don't touch that dial.
 
 [02:35:15] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
