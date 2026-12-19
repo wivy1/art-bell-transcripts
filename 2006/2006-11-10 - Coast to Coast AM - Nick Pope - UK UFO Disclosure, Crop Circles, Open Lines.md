@@ -572,8 +572,11 @@ The United States, Nick, after Project Blue Book, said basically, whatever these
 [01:30:17] Nick Pope:  
 That's a point that I've made many times, including in government to my own bosses. It's the ultimate Catch-22 of the UFO phenomenon. The party line, indeed, of both the American and the British government, and I'm sure others too, is that there's no evidence of anything of any defence significance. So there's no real need to spend too much time and resources on this, as you correctly point out. That's simply a way of saying that, generally speaking, they haven't actually shown themselves overtly and displayed outright hostility. But as you say, it's quite right. If our air defences are routinely penetrated by structured craft of unknown origin who display speeds and manoeuvres way ahead of anything we can match, when these things are tracked on radar, seen by pilots, that's got to be at least of potential concern, and therefore it must be of defence significance, and it must be something that we should take seriously.
 
-[01:31:29] Art Bell:  
-I agree. That doesn't constitute a threat to national defence, and I would be interested in the definition of exactly what does.
+[01:31:29] Nick Pope:  
+I agree.
+
+[01:31:30] Art Bell:  
+That doesn't constitute a threat to national defence? Then I would be interested in the definition of exactly what does.
 
 [01:31:35] Nick Pope:  
 Well, you may be familiar. I'm sure you are with a former chief of the defence staff here in the United Kingdom, who sadly died a few years ago. But Lord Hill-Norton, he spoke out, and he just summed it up perfectly in relation to the Bentwaters incident in 1980, where a UFO, of course, landed and was seen by many witnesses, including the deputy base commander, Lieutenant Colonel Charles Halt, and Lord Hill-Norton, as Britain's most senior military officer, chief of the defence staff after his retirement, said, well, he said, "There are only two possibilities," he said. "Either that event happened exactly as Colonel Halt and his men claim, and a UFO landed next to these two military bases, or Colonel Halt and a large body of his men hallucinated some experience whilst on duty at these two sensitive military bases." And he said, "And this is the great punchline." He said, "And in either of those two scenarios, it simply must be of defence concern."
