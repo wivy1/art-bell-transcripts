@@ -343,10 +343,16 @@ And brick is like a different texture from wood.
 Oh, oh, oh, wait. Describe it. You said you can feel it if you walk through a wall, never having walked through one. Tell me, what does it feel like?
 
 [00:28:45] Preston Dennett:  
-Well, you know, it's hard to describe, but you can feel the surface of the material, whether it's rough or smooth. Like brick is kind of grainy and rocky, and you can feel it right through your entire body, through your arms and legs.
+Well, you know, it's hard to describe, but you can feel the surface of the material, whether it's rough or smooth. Like brick is kind of grainy and rocky, and you can feel it right through your entire body.
+
+[00:28:58] Art Bell:  
+Wow.
+
+[00:28:58] Preston Dennett:  
+Through your arms and legs.
 
 [00:28:59] Art Bell:  
-Wow. Wow.
+Wow.
 
 [00:29:00] Preston Dennett:  
 And which is different from wood and smaller, you know, thinner substances like glass.
@@ -1201,7 +1207,13 @@ Well, this is something you want to do all day long. You know, when you wake up,
 Yeah, I will try this out. I hope I don't hurt my finger. But love the show, Art. Love the show. Love that you're back, and Dino giving you a shout out there. Love you.
 
 [01:24:44] Art Bell:  
-I love being here. Thank you very much. And we've got an international caller, I believe, on the line. Hello. Hello there. Are you there? Going once. Come on. I know you're there. Brendan. Brandon. Is that right? Brandon, are you there? No. I guess Brandon's not going to say anything. Okay. No problem. We can move on. And we've got a million calls here, so not sure where to go. Let's go to the phones and say hello there. You are on Midnight. Hello. Yes.
+I love being here. Thank you very much.
+
+[01:24:46] Art Bell:  
+And we've got an international caller, I believe, on the line. Hello. Hello there. Are you there? Going once. Come on. I know you're there. Brendan. Brandon. Is that right? Brandon, are you there? No. I guess Brandon's not going to say anything. Okay. No problem. We can move on. And we've got a million calls here, so not sure where to go.
+
+[01:25:16] Art Bell:  
+Let's go to the phones and say hello there. You are on Midnight. Hello. Yes.
 
 [01:25:25] Caller 2 (Gary):  
 Yeah. Hi. This is Gary out in Phoenix and some Roswells over there.
@@ -1903,7 +1915,7 @@ One time I thought maybe, but for the most part, no.
 Well, it's a good question, Preston. Do people see that cord? Do they actually see it?
 
 [02:00:05] Preston Dennett:  
-You know, I never did. I looked for. Finally, I'm like, you know what? I'm going to see it, and I finally did.
+You know, I never did. I looked for it. Finally, I'm like, you know what? I'm going to see it, and I finally did.
 
 [02:00:11] Art Bell:  
 I was going to say, otherwise, how do you know it's there?
@@ -1993,7 +2005,7 @@ Yeah, no. Like I say, it was-it's a lot when you have it happen to you. There's 
 Got to be really quick. We're coming up on break here.
 
 [02:05:37] Caller 9:  
-I think it was Albert Taylor had mentioned about your higher self,
+I think it was Albert Taylor that mentioned about your higher self,
 
 [02:05:40] Art Bell:  
 Right?
@@ -2081,7 +2093,7 @@ Into another vessel, per se.
 Oh boy! Yeah, this is talked about all the time, and it's also one of the concerns, by the way, Preston, what this caller brought up, and that is, let me take it from here, Donald. That while you're out of your body, your body becomes occupied by some sort of entity that may or may not be friendly. Just leave it there.
 
 [02:14:55] Preston Dennett:  
-Right. Well, it hasn't been my experiences that's true. What's the real case is when you're doing this work, you almost always have a guide with you, even if you don't perceive them. I felt like I was on my own, and I really still feel like that most of the time. Because if I have a guide, they rarely show themselves. They have, but it's my understanding that they are there, and I have not found that to be a problem, even though I've done this many, many times. And I can't find any good evidence that this has ever really occurred. And as far as inhabiting someone else, well, to a certain extent, you can perceive other people's thoughts.
+Right. Well, it hasn't been my experience that that's true. The real case is when you're doing this work, you almost always have a guide with you, even if you don't perceive them. I felt like I was on my own, and I really still feel like that most of the time. Because if I have a guide, they rarely show themselves. They have, but it's my understanding that they are there, and I have not found that to be a problem, even though I've done this many, many times. And I can't find any good evidence that this has ever really occurred. And as far as inhabiting someone else, well, to a certain extent, you can perceive other people's thoughts.
 
 [02:15:36] Art Bell:  
 Oh, well, that's not the same as inhabiting another person.
@@ -2327,7 +2339,10 @@ So yeah, you have to deal with that. You can sense bad energies. You can sense g
 But my question was that it gave me a name. This is the first time that anything I've seen in that weird state that I was in.
 
 [02:27:07] Art Bell:  
-Caller, I'm gonna have to go. We're so short on time. I want to say hello to Brenda very quickly. Hi, Brenda. Hello, Brenda. Going once.
+Caller, I'm gonna have to go. We're so short on time.
+
+[02:27:10] Art Bell:  
+I want to say hello to Brenda very quickly. Hi, Brenda. Hello, Brenda. Going once.
 
 [02:27:18] Caller 13 (Brenda):  
 Hello.
