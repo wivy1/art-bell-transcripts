@@ -158,7 +158,7 @@ What had happened is you remember the Roper study?
 Oh yes.
 
 [00:17:07] Barbie Taylor:  
-Okay. Well, when they had done the Roper study, they had put together which, for your listeners, by the way, this is sort of like a Gallup poll they were interested in including a few questions that would indicate whether somebody might have had an abduction experience, and these were questions that were embedded in other questions. So it wasn't like people weren't asked directly, "Have you been abducted by ET?"
+Okay. Well, when they had done the Roper study, they had put together which, for your listeners, by the way, this is sort of like a Gallup poll, but they were interested in including a few questions that would indicate whether somebody might have had an abduction experience, and these were questions that were embedded in other questions. So it wasn't like people weren't asked directly, "Have you been abducted by ET?"
 
 [00:17:31] Art Bell:  
 They were not led into it.
@@ -482,7 +482,7 @@ Hi, Art.
 Hello.
 
 [00:54:21] Caller 3 (Jake):  
-Jake in Yakima.
+This is Jake in Yakima.
 
 [00:54:22] Art Bell:  
 Hi, Jake.
