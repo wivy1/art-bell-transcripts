@@ -720,7 +720,7 @@ Well, there's good support at zero. Is the is an old cynical market expression, 
 Oh my God! All right, Michael, hold it right there. Michael J. Panzner is my guest. We'll be right back.
 
 [01:38:24] Art Bell:  
-The future won't last; it'll soon be your tomorrow. Well, tomorrow is today, and we're in big, big trouble. My guest is Michael J. Panzner, and he's written a book called "When Giants Fall." That's the latest book. First book, "Financial Armageddon," in 2007. And in a moment, we will continue to chat a little bit about best and worst scenarios ahead.
+"The future won't last; it'll soon be your tomorrow." Well, tomorrow is today, and we're in big, big trouble. My guest is Michael J. Panzner, and he's written a book called "When Giants Fall." That's the latest book. First book, "Financial Armageddon," in 2007. And in a moment, we will continue to chat a little bit about best and worst scenarios ahead.
 
 [01:38:50] Art Bell:  
 Well, all right. Whether you love them or hate them, the bailouts have occurred and will, I guess, continue to occur. There's going to be another tranche going to the banks soon, I think, and you know, the first tranche went, and then the market price went up, and on the two big banks, and now, of course, it's fallen to pretty desperate levels again, and fairly quickly. Will another tranche will it do the job, Michael? Or are big banks headed for nationalization?

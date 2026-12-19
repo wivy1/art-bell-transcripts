@@ -1393,10 +1393,10 @@ Yep. I mean, you could see the man is as frail as a man can be and still be aliv
 Thanks. Hello. Hello.
 
 [02:48:17] Caller 6:  
-Can you hear me? Yes.
+Can you hear me?
 
 [02:48:20] Art Bell:  
-Turn your radio off.
+Yes. Turn your radio off.
 
 [02:48:22] Caller 6:  
 Okay. Hold it.

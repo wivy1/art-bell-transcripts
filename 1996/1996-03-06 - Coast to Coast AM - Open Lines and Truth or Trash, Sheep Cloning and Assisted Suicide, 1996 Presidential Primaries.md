@@ -1966,7 +1966,19 @@ Uh, Dolores-
 They almost killed my daughter in foster care.
 
 [01:57:38] Art Bell:  
-All right, Dolores. We got Dolores. We got to stop it there. All right, let's see what they think. Hang on. Good heavens! Now, the way I make that one out, good heavens to Betsy. Oh, as a matter of fact, I don't even have enough time to finish this right now. Dolores, are you there? Yes. Listen, can you afford to hold through the news? Yeah. This is such an incredible story. Hang in there. We'll get a judgment about all of this right after the news.
+All right, Dolores. We got Dolores. We got to stop it there. All right, let's see what they think. Hang on. Good heavens! Now, the way I make that one out, good heavens to Betsy. Oh, as a matter of fact, I don't even have enough time to finish this right now. Dolores, are you there?
+
+[01:58:00] Caller 43 (Dolores):  
+Yes.
+
+[01:58:01] Art Bell:  
+Listen, can you afford to hold through the news?
+
+[01:58:05] Caller 43 (Dolores):  
+Yeah.
+
+[01:58:06] Art Bell:  
+This is such an incredible story. Hang in there. We'll get a judgment about all of this right after the news.
 
 [01:58:50] Art Bell:  
 Hey Pookie, tired of the same old " let's trash the government and the politicians" talk radio? Well, it's not here tonight. We're playing Truth or Trash. Dolores wrote a book called Spiders and Webs. She weaves a tale of Oregon and its dark, darker aspects, chasing her, taking her children. In a moment, we'll find out what you think of that story, truth or trash. Well, well, well, well, well. You've heard about what's going on, I'm sure, in Taiwan, haven't you? The Chinese are going to blockade Taiwan. The Chinese are acting very belligerently toward Taiwan. It's too bad because the best radio that we know of in the whole world, for the money, is made in Taiwan, and I'm increasingly beginning to believe supplies are going to be cut off. I have no way of knowing that for sure, but I'd say it's beginning to get to be a damn good possibility. AM/FM shortwave, a built-in cassette deck. It's built like a tank. It's the best all-around all communications radio inside the body of a portable I've ever seen. Forty-five one-touch memories, like a telephone touchpad to enter frequencies individually. Scanning timers. It is the best all-around radio made, and you soon may not be able to get it. We'll sell it to you now while supplies still exist at two hundred twenty-four dollars and ninety-five cents. Now I'll tell you if something happens. If something happens and the supplies of it dry up, we'll find another good radio. I guarantee you, and we'll sell it Because that's what the C. Crane Company does. But right now, this moment, this is the best one for the money. No kidding. A word to the wise: the number to call in the morning at 7:30 a.m. is 1-800-522-8863. I wouldn't blow this one off any longer if I were you. 1-800-522-8863. It is the C. Crane Company. They endeavor to, and in fact, sell nothing but the best. All right. Let us first be sure. Dolores is still. You're still there, right? Yes. All right. Well, here comes Judgment Day, Dolores. Stand by. West of the Rockies, you're on the air. What do you think of the story that Dolores wove for us,

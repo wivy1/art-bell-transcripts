@@ -1567,7 +1567,13 @@ Yeah, a lot of people have faith in science, perhaps misplaced. Wildcard line, y
 Hello.
 
 [02:32:08] Art Bell:  
-Yes, sir. Hi. Hello. Hello. Hello. Well, that's you and I, saying hello, Adair. We're trying for a third person here. Hello there, are you there? Yes. Oh, you are there. Good. Where are you?
+Yes, sir. Hi. Hello. Hello. Hello. Well, that's you and I, saying hello, Adair. We're trying for a third person here. Hello there, are you there?
+
+[02:32:16] Caller 8:  
+Yes.
+
+[02:32:17] Art Bell:  
+Oh, you are there. Good. Where are you?
 
 [02:32:19] Caller 8:  
 I'm in New Iberia, Louisiana.
