@@ -1676,7 +1676,10 @@ I know about that one. All right, hold on, both of you. We are at the top of the
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:07:47] Art Bell:  
-Remember, use Internet Explorer. That's the browser you want to use. Go to my website, go to What's New, and follow directions very carefully and get in on the voting. It'll be going on, incidentally, all day long today. I'm sure that Rick Gilmour will be mustering his evil minions to try and catch up and surpass me. And remember, a vote for Rick is a vote for me. That's the way it works. You've got to be very careful how you vote. Incidentally, have you ever listened to- have you ever really listened to the beginning of this song? Scientists are now saying that the Big Bang theory appears to be absolutely the way they're suggesting it happened. Listen carefully. Once again, everybody, my guests- an incredible program, if you've been following, and I hope you have- Dr. Scott Mandelker and David Wilcock. Gentlemen, welcome back.
+Remember, use Internet Explorer. That's the browser you want to use. Go to my website, go to What's New, and follow directions very carefully and get in on the voting. It'll be going on, incidentally, all day long today. I'm sure that Rick Gilmour will be mustering his evil minions to try and catch up and surpass me. And remember, a vote for Rick is a vote for me. That's the way it works. You've got to be very careful how you vote. Incidentally, have you ever listened to- have you ever really listened to the beginning of this song? Scientists are now saying that the Big Bang theory appears to be absolutely the way they're suggesting it happened. Listen carefully.
+
+[02:08:43] Art Bell:  
+Like that. Once again, everybody, my guests- an incredible program, if you've been following, and I hope you have- Dr. Scott Mandelker and David Wilcock. Gentlemen, welcome back.
 
 [02:08:58] Scott Mandelker:  
 Thank you.
@@ -2063,7 +2066,10 @@ All right. I'll begin to pay attention to the Fast Blast questions in the final 
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:49:27] Art Bell:  
-It certainly is. Dr. Scott Mandelker and David Wilcock are my guests, and we're talking about something pretty big, The Time of Global Shift. Not only pretty big, but pretty soon, and we'll be right back. All right. Some of this, gentlemen, in the last hour or so, has been pretty complicated stuff. If I can, I want to let some people ask questions, and let's do that through Fast Blast. One question is from Bob in Los Angeles: "The grid points that you talked about- are they the same things that others know as ley lines?"
+It certainly is. Dr. Scott Mandelker and David Wilcock are my guests, and we're talking about something pretty big, The Time of Global Shift. Not only pretty big, but pretty soon, and we'll be right back.
+
+[02:49:42] Art Bell:  
+All right. Some of this, gentlemen, in the last hour or so, has been pretty complicated stuff. If I can, I want to let some people ask questions, and let's do that through Fast Blast. One question is from Bob in Los Angeles: "The grid points that you talked about- are they the same things that others know as ley lines?"
 
 [02:50:03] David Wilcock:  
 Oh, absolutely. Various cultures all throughout time have been able to see these psychically. The Polynesians call them te lapa, or lines of light. The Aborigines call them dream paths. The Chinese call them dragon lines or chi lines, and, of course, the Indo-European cultures have been known to call them ley lines. It's all one and the same thing, and these are actually physically, tangibly visible if you have the ability to see with the higher self. So yes, the answer is yes.
