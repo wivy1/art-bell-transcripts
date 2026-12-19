@@ -389,10 +389,10 @@ Can only tell you what my experience is, having counseled many such couples. The
 When you counsel them, do you counsel them that they should not be together because they are of different race?
 
 [00:42:03] Emmanuel McLittle:  
-Well, in the twelve years that I did practice, I didn't get into a habit of saying you should do or you should not do. I got a good therapist, and I since then don't believe in the powers of psychology anymore. But a good therapist would simply show them the reality that they are trying to avoid in their own minds, and they will eventually tell you themselves that they shouldn't have done it. I've heard it a thousand times that the reason that we all get married in the same race is too often trivial and fickle, and do not have enough of the deeper things that life is made out of. Emmanuel, of 15
+Well, in the twelve years that I did practice, I didn't get into a habit of saying you should do or you should not do. I got a good therapist, and I since then don't believe in the powers of psychology anymore. But a good therapist would simply show them the reality that they are trying to avoid in their own minds, and they will eventually tell you themselves that they shouldn't have done it. I've heard it a thousand times that the reason that we all get married in the same race is too often trivial and fickle, and do not have enough of the deeper things that life is made out of.
 
-[00:42:52] Art Bell:  
-Years. Emmanuel, Emmanuel, I've got to interrupt. We're at the top of the hour. Stand by. We'll be right back to you.
+[00:42:50] Art Bell:  
+Emmanuel, of 15 years. Emmanuel, Emmanuel, I've got to interrupt. We're at the top of the hour. Stand by. We'll be right back to you.
 
 [00:44:38] Art Bell:  
 Well, I'll tell you what, it's going to be an interesting one this morning. My guest is Emmanuel McLittle. He is the founder, publisher, editor-in-chief of Destiny Magazine. He grew up in Detroit's inner city, young, angry black kid. Suddenly, the somehow the light bulb went on. He went and got an education. Went out west and now publishes a magazine with some very interesting points of view. And we'll be right back to him.
@@ -410,10 +410,10 @@ Well, I'm sure there are a lot of blacks that'll call you up and say they can he
 Well, I haven't heard it yet from blacks. What I am hearing it is from Art Bell.
 
 [00:50:45] Art Bell:  
-Yep. In other
+Yep. In other words, I am.
 
 [00:50:46] Emmanuel McLittle:  
-Words, I am. Isn't this strange, Art Bell, that you, an intelligent man, would hurl questions at me about why Emmanuel McLittle lives on a ranch in a remote small town, and he's black. But that is supposed to be an automatic right for a man like yourself to live, probably in a remote area in a desert town.
+Isn't this strange, Art Bell, that you, an intelligent man, would hurl questions at me about why Emmanuel McLittle lives on a ranch in a remote small town, and he's black. But that is supposed to be an automatic right for a man like yourself to live, probably in a remote area in a desert town.
 
 [00:51:17] Art Bell:  
 I do,
