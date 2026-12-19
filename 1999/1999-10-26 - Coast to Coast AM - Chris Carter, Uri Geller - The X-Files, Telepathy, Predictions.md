@@ -54,7 +54,7 @@ Oh, well, then there'll be another one.
 [00:07:41] Chris Carter:  
 Look, I think they-they've already spoken to me about it, of course, and I think it's just a matter of choosing what kind of story to tell.
 
-[00:07:58] Art Bell:  
+[00:07:52] Art Bell:  
 The episode you've got coming up on November 7, which is a very interesting date anyway, is entitled "The Sixth Extinction."
 
 [00:08:06] Chris Carter:  

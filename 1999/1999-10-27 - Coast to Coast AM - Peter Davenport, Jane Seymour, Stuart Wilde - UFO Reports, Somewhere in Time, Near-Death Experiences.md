@@ -271,10 +271,10 @@ Oh wow, that has to be amazing. I think I've only ever seen it once on the big s
 [00:33:41] Art Bell (recording):  
 Were you aware that in the book from which the movie came, Bid Time Return, they used in the book the Hotel del Coronado?
 
-[00:33:41] Jane Seymour (recording):  
+[00:33:50] Jane Seymour (recording):  
 Right.
 
-[00:33:41] Art Bell (recording):  
+[00:33:51] Art Bell (recording):  
 Which was amazing to me. I picked up the book the other day and began to read it, and I said, "Wow, a different hotel altogether."
 
 [00:33:56] Jane Seymour (recording):  
@@ -458,10 +458,10 @@ Yeah, with a million candle watt lamp, you know. Because I was out in Australia,
 Slow up, back up. The greys were coming through your walls.
 
 [00:58:40] Stuart Wilde:  
-Yes, sir. Like just right in my bedroom, just standing there at the end of the bed.
+Yes, sir. Like just right in my bedroom, just standing there at the end of the bed, you know?
 
 [00:58:45] Art Bell:  
-You know? No, I don't. In other words, that's never happened to me. I've had several UFO sightings now, but nary a grey standing at the end of my bed. That bears a little bit of description. Now, I mean, when did that first happen?
+No, I don't. In other words, that's never happened to me. I've had several UFO sightings now, but nary a grey standing at the end of my bed. That bears a little bit of description. Now, I mean, when did that first happen?
 
 [00:58:59] Stuart Wilde:  
 Well, what happened was I was in London some years ago, three or four years ago, and I was just laying in bed reading at about eleven o'clock at night.
@@ -860,7 +860,7 @@ Okay. When I got, let's say, within 20 yards in my mind's eye from the bottom of
 Yes,
 
 [01:26:55] Stuart Wilde:  
-I couldn't move any further, and it took me three years to cover the last 20, but in the end, I found I could lay at the bottom of the near-death tube in my mind's eye, and actually pull those transdimensional worlds to me. The tube has a bend in it. I don't know what effect, gravitational or spiritual or whatever.
+I couldn't move any further, and it took me three years to cover the last 20 yards, but in the end, I found I could lay at the bottom of the near-death tube in my mind's eye, and actually pull those transdimensional worlds to me. The tube has a bend in it. I don't know what effect, gravitational or spiritual or whatever.
 
 [01:27:14] Art Bell:  
 Just one thing, Stuart. Yep. You know, an awful lot of people die in their sleep.

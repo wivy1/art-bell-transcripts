@@ -245,7 +245,10 @@ All right. Well, hold it right there. Gordon Lightfoot is here. Listen to the wo
 Art Bell is taking your calls from West of the Rockies at 1-800-618-8255, East of the Rockies at 1-800-825-5033.
 
 [00:19:53] Art Bell:  
-I get it. If you listen to the words after hearing what was going on, now you get it too. Good morning, everybody. I'm Art Bell. Gordon Lightfoot is here, and he'll be right back. All right. Once again, from Canada, here is Gordon Lightfoot. And Gordon, you know, now that you've told me what you told me about that song. Listening to the words, it goes click, click, click for me. But I've got to tell you that before you told me what that was about, my interpretation and that of my wife-we are oh so close, Gordon. We're really soulmates, and we have talked about what would happen if the other, if one of us, you know, were to leave the earth before the other. And that song kind of resonated with me that way. That you know, I'll never be gone. I'll never be free as long as your ghost is there. As long, I somehow took it that way, and I think everybody does that with music. They put their own little mental print on it, and it means something, you know, very special to them.
+Now I get it. If you listen to the words after hearing what was going on, now you get it too. Good morning, everybody. I'm Art Bell. Gordon Lightfoot is here, and he'll be right back.
+
+[00:20:07] Art Bell:  
+All right. Once again, from Canada, here is Gordon Lightfoot. And Gordon, you know, now that you've told me what you told me about that song. Listening to the words, it goes click, click, click for me. But I've got to tell you that before you told me what that was about, my interpretation and that of my wife-we are oh so close, Gordon. We're really soulmates, and we have talked about what would happen if the other, if one of us, you know, were to leave the earth before the other. And that song kind of resonated with me that way. That you know, I'll never be gone. I'll never be free as long as your ghost is there. As long, I somehow took it that way, and I think everybody does that with music. They put their own little mental print on it, and it means something, you know, very special to them.
 
 [00:21:01] Gordon Lightfoot:  
 That that sounds like a very acceptable interpretation to me.

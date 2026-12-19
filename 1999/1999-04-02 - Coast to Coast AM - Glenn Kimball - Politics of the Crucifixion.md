@@ -1146,7 +1146,7 @@ Yeah.
 It was partially an economic issue because they would set dates and times for people to meet merchant vessels and to do business transactions, and because they use different calendar systems, they couldn't transact business. And so Dionysius Ignatius creates our calendar for us from the year 533 A.D. However, he goofed. He was originally instructed by Caesar to use the beginning of the Roman Empire when Romulus and Remus founded the city of Rome. However, with the onslaught of Christianity, Dionysius decided and convinced Caesar to use the year of Jesus's birth as the year zero. But he missed in that one too. You notice a very coincidental thing between 33 A.D. and 533 A.D. They both have a 33 in them. Dionysius presumed that Jesus was born or died 500 years prior to that celebration. When he created the calendar, he missed the date by seven years.
 
 [01:43:40] Caller 10:  
-Yes. Well, the aspect that I find interesting, and again, I'm just in my walk. And again, it's - I don't, I have not. In fact, I was - I do feel like another earlier call, like a chosen one, one that the creator of the universe found and allowed me to see, you know, just the littlest bit of who this Yeshua, you know, this Jesus Christ is. And one of the things that I'm seeing is that well, one of the things that kept me from seeing is what I've coined a phrase as is churchianity, having very just a great number of traditions. And Jesus, in fact, spoke of the traditions of the Pharisees that rendered the word of God null. And Art, you'll recognize a null meter.
+Yes. Well, the aspect that I find interesting, and again, I'm just in my walk. And again, it's - I don't, I have not. In fact, I was - I do feel like another earlier call, like a chosen one, one that the creator of the universe found and allowed me to see, you know, just the littlest bit of who this Yeshua, you know, this Jesus Christ is. And one of the things that I'm seeing is that well, one of the things that kept me from seeing is what I've coined a phrase as is churchianity, having very little, just a great number of traditions. And Jesus, in fact, spoke of the traditions of the Pharisees that rendered the word of God null. And Art, you'll recognize a null meter.
 
 [01:44:31] Art Bell:  
 Oh yes.
@@ -1191,7 +1191,7 @@ No, you can't though, because we don't have the time. So the question actually i
 Call toll-free 1-800-618-8255.
 
 [01:46:59] Art Bell:  
-Well, there we go again. There we go again. Now that is so unfair that we would lose Doctor Kimball in the very last moments of the show. I'm not going to let that happen. We're going to get him right back so we can say goodbye. Just absolutely astounding. We're going to have to check into what's going on.
+Well, there we go again. There we go again. Now that is so unfair that we would lose Doctor Kimball in the very last moments of the show. I'm not going to let that happen. We're going to get him right back so we can say goodbye. Astounding. Just absolutely astounding. We're going to have to check into what's going on.
 
 [01:47:20] Glenn Kimball:  
 I am here.

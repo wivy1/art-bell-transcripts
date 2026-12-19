@@ -254,13 +254,13 @@ Yeah, it's probably been dead 400 years.
 Zahi, who is a brilliant man, looked at all these and said, "What?"
 
 [00:17:20] Dannion Brinkley:  
-He says, " I can tell you which period it is, and
+He says, " I can tell you which period it is, and he could read the hieroglyphics on it."
 
 [00:17:29] Art Bell:  
-He could read the hieroglyphics on it.
+He could read the hieroglyphics?
 
 [00:17:29] Dannion Brinkley:  
-He could read the hieroglyphics, yes. And he said, if I had a sample of it, I could date it and see where it came from, in what region, what period of time. And usually they would know when it was excavated or when, you know, discovered or been looted or whatever. And he would tell me.
+Yes. And he said, if I had a sample of it, I could date it and see where it came from, in what region, what period of time. And usually they would know when it was excavated or when, you know, discovered or been looted or whatever. And he would tell me.
 
 [00:17:49] Art Bell:  
 So we, you know, like we have one of two things here. We either have the biggest hoax ever perpetrated anywhere. I mean, it's like salting a mine with diamonds or something, or we've got something that is going to blow open archaeology and the history of the world as we thought we knew it. We have one of these two, right?
@@ -496,8 +496,14 @@ Through the Eye of the Shaman. I have a copy of it here. By the way, it's beauti
 [00:35:30] Robert Ghost Wolf:  
 And that's now available. And the new one that's coming, that's going out now, is " Days of Destiny," which " Days of Destiny," which tells about this site and all of these prophecies that have to do with this particular time, and the importance of activating these ancient sites at this time because they were here for a specific purpose, and the purpose was to protect us against what is
 
-[00:36:22] Art Bell:  
-We've been through this with the Hopi. Yep, you brought me the Hopi. We talked to them. They seem to have a somewhat different view. They said you might a you might change it a little, but it's underway and you can't stop it. Yeah, it cannot be stopped. All right. That said, listen, you don't do promos well. There's a toll free number for these new publications, so let's get that out.
+[00:36:31] Art Bell:  
+We've been through this with the Hopi. Yep, you brought me the Hopi. We talked to them. They seem to have a somewhat different view. They said you might a you might change it a little, but it's underway and you can't stop it. Yeah.
+
+[00:36:46] Robert Ghost Wolf:  
+It cannot be stopped.
+
+[00:36:48] Art Bell:  
+All right. That said, listen, you don't do promos well. There's a toll free number for these new publications, so let's get that out.
 
 [00:36:54] Robert Ghost Wolf:  
 It's a the numbers 1-800. Oh God, I love it so much. 646, 646-7770, and they can order right now.
@@ -833,7 +839,7 @@ All right, we're about to end the segment, and Dan is going to go to bed and try
 Thank you, I really appreciate.
 
 [01:05:52] Robert Ghost Wolf:  
-Like Dannion said, you know, when I brought it to him, I said, "Look at this jigsaw puzzle. What are we looking at?" And we realized we have to do this one at it.
+Like Dannion said, you know, when I brought it to him, I said, "Look at this jigsaw puzzle. What are we looking at?" And we realized we have to do this one step at a time.
 
 [01:06:31] Dannion Brinkley:  
 It is absolutely phenomenal, and to do it a little at a time. I don't want to do it, but I know if it's as powerful as it is, every control system would be put in place. A university would put it in some shelf somewhere or shut it out, or a company would play it off as something, or they would be limited in being able to use it. But I don't think they can do that, Art Bell. No, not I. I think that it can be streamed on as good as digital could be, or some way radio to your the cameras that you have. I mean, my mind doesn't move all into that kind of stuff. I do television, and I write stuff with them, and I help create the Egyptian thing. And you know, I'm always in the background trying to create spiritual awareness. But I think that there is a way to do that, just step by step at a time. Yeah, because I think it's the most fantastic thing I've ever seen. And it's here. And each time I look at it, and I go and look and do my research, because I'm, you know, reasonably knowledgeable, and I've been in 81 countries, and I can see and identify it as soon as Robert showed it. He said, how do you know each of the languages and where it came from in Trushkin? Well, I pay attention to that stuff. I know. And here comes the chance to go step by step and to look at as grown men.

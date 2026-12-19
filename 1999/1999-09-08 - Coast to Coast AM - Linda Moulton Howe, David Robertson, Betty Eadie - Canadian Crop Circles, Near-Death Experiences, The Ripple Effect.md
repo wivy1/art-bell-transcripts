@@ -86,7 +86,7 @@ But if you extend your hand at an arm's length distance like you're doing,
 Yes.
 
 [00:15:30] Linda Moulton Howe (recording):  
-And you compare it against the trees, how would you-
+And you compare it against the trees, how would you compare it?
 
 [00:15:33] Carl Salt (recording):  
 Well, if you put your fingers up against a window now, I would say it would be about the width of my two fingers, which is almost the width of the canopy of one of these large trees I can see now. So-
