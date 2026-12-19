@@ -1039,7 +1039,7 @@ No.
 Fenced backyard.
 
 [01:04:03] Kathleen A. Keating:  
-It was fenced in backyard.
+It was a fenced-in backyard.
 
 [01:04:05] Art Bell:  
 Fenced in backyard. So here's a guy on your property. He shouldn't be certainly in the back and over the fence.
@@ -1156,7 +1156,7 @@ So it would have had to have been her free will.
 Her free will that would allowed that door to be opened.
 
 [01:08:53] Kathleen A. Keating:  
-Right. Right, and there are a lot of contexts from what I have found.
+Right. Right, and there are a lot of contexts from what I have found out.
 
 [01:08:57] Art Bell:  
 So do you think that this man who was in your backyard, who walked into thin air. Do you think that if you had engaged him in conversation, you would have been offered the same deal?
@@ -1240,7 +1240,7 @@ Well, I think it would be darned unsettling if we knew what was out there. And I
 Did you speak with Father Martin about the third secret of Fatima?
 
 [01:13:38] Kathleen A. Keating:  
-Only in vagaries and verifying information that I had had, because he was sworn an oath that he would not reveal it. But we, he did intimate enough detail that you got a pretty good.
+Only in vagaries and verifying information that I had had, because he was sworn to an oath that he would not reveal it. But we, he did intimate enough detail that you got a pretty good.
 
 [01:13:51] Art Bell:  
 Do you recall his saying that? Imagine the worst that you can imagine.
