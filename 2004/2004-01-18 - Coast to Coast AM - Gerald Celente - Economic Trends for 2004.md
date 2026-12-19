@@ -1493,13 +1493,13 @@ Really?
 And I rode it, by the way, all the way up. I bought it the last day too, when it hit 875. $875. Yeah.
 
 [01:58:57] Art Bell:  
-You actually sold at that point.
+You actually sold at that point?
 
 [01:58:59] Gerald Celente:  
-Excuse me.
+Excuse me?
 
 [01:58:59] Art Bell:  
-You actually?
+You actually sold?
 
 [01:59:00] Gerald Celente:  
 No, no. I bought more even at that level.
@@ -1793,7 +1793,7 @@ We're going to be taking very shortly.
 But you're not now.
 
 [02:18:24] Gerald Celente:  
-Now there's a mistake on this. This was a it was a mess up that just happened.
+No, there's a mistake on this. This was a— it was a mess up that just happened.
 
 [02:18:30] Caller 8 (Bill):  
 Okay. Is it affordable for an individual?

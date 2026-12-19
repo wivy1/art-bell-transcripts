@@ -224,7 +224,7 @@ Isn't that a good point? I mean, the Saddam Husseins, the leaders of Cambodia, w
 Right. I mean, this guy murdered close to a million people.
 
 [00:30:55] Art Bell:  
-Yeah, it's a very good point, sir. I take your point. There are those who just think we are the most evil thing that the world has ever seen. The U.S. We're not. There are many, many, many worse than we are. We that does not say we are not somewhat warlike people. We are. We are. The U.S. has generally been involved in one conflict or another, haven't we? So we are as warlike as any other, but we are not as bad as many. Would be the way to put it. West of the Rockies, you're on the air. Hi.
+Yeah, it's a very good point, sir. I take your point. There are those who just think we are the most evil thing that the world has ever seen. The U.S. We're not. There are many, many, many worse than we are. We— that is not to say we are not somewhat warlike people. We are. We are. The U.S. has generally been involved in one conflict or another, haven't we? So we are as warlike as any other, but we are not as bad as many. Would be the way to put it. West of the Rockies, you're on the air. Hi.
 
 [00:31:32] Caller 5 (Jamie):  
 Hello, Art.
@@ -1421,7 +1421,7 @@ Hello.
 Yes, yes, dear, you're on the air all the way to Dublin. So, if you have a question, sort of go ahead and pose it, and then wait for a second.
 
 [02:23:52] Caller 14:  
-All right. I was wondering if he had ever read in any Nordic mythology where they had doom of the gods, where there was going to be three years that would seem like one long year of Fimbulwinter, and if he had what was his take on the Nordic gods and Loki, who's supposed to be bound in chains underneath the earth?
+All right. I was wondering if he had ever read any Nordic mythology where they had about the doom of the gods, where there was going to be three years that would seem like one long year of Fimbulwinter, and if he had what was his take on the Nordic gods and Loki, who's supposed to be bound in chains underneath the earth?
 
 [02:24:17] Patrick Heron:  
 Well, that's all part of the same stuff I was talking about. The Nordics had their gods and their giants, and their mythology is just the same as we had here in Ireland. There's, in fact, I have a little cottage on the west coast of Ireland, Art, a beautiful cottage looking right over the sea with a little salmon river nearby and beautiful mountains around. It's gorgeous, and there's a heap of stones about a half a mile away from me in the hill, and it's called locally as the grave of the giant. In Irish history, it records giants being in Ireland in the famous Balor at the Battle of Moytura. That they found Oscar Wilde's father wrote a couple of books on ancient Neolithic tombs and cairns and souterrains around Ireland, and he talks about a church outside Castlebar in the county of Mayo, where a hundred years ago they found a tomb and with an inscription on it that said, "Here lies Genan, King of Ireland, anno mundi 1798, which is sometime BC." And inside the tomb was a skeleton twelve and a half feet long.

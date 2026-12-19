@@ -756,7 +756,7 @@ That's so fascinating. Before you would be able to transport a human being from 
 Well, it's not so easy because according to string theory -
 
 [01:15:37] Art Bell:  
-I never said it was easy.
+Well, I never said it was easy.
 
 [01:15:39] Michio Kaku:  
 Right. According to string theory, our sheet of paper, we are prisoners of our sheet of paper. That is, light, matter, electrons. Even though electrons dance many places at the same time inside our PCs in our universe, they're confined like a prison to our universe. However, gravity is the only force.
@@ -897,7 +897,7 @@ And perhaps 10% of them have Earth-like planets.
 So that's a gigantic number, then, so -
 
 [01:23:19] Michio Kaku:  
-Astronomical.
+It's astronomical.
 
 [01:23:20] Art Bell:  
 Yes. So then, a person like yourself would almost have to lean in the very high percentages that life is likely, right?
@@ -1203,7 +1203,7 @@ The news of what's happening in Alaska is not making it to the lower 48 in the w
 Well, unfortunately, the media is concentrated in places like New York City. So when Alaska thaws out, people say, "Well, it's nothing but a bunch of polar bears." But when Wall Street is underwater, I think people are going to think twice about this global warming business.
 
 [01:43:20] Art Bell:  
-Well, they definitely would at that point. But right now, there are astounding. I mean, they're canceling traditional dog races because there's no snow. I got an email from a guy up at Prudhoe Bay earlier tonight. I read it. It's warm up at Prudhoe Bay. Let's see here. Here it is. They oh, I see. Here he is. He's up at Prudhoe Bay at the oil field, and he's writing that it just - it's raining up there right now. Professor, raining. This is January in Prudhoe Bay. Raining in Prudhoe Bay. That doesn't make sense.
+Well, they definitely would at that point. But right now, there are astounding. I mean, they're canceling traditional dog races because there's no snow. I got an email from a guy up at Prudhoe Bay earlier tonight. I read it. It's warm up at Prudhoe Bay. Let's see here. Here it is. They oh, I see. Here he is. He's up at Prudhoe Bay at the oil field, and he's writing that it just - it's raining up there right now. It's raining. This is January in Prudhoe Bay. Raining in Prudhoe Bay. That doesn't make sense.
 
 [01:44:00] Michio Kaku:  
 Yeah, and the seasons are all getting knocked out of kilter. The early bird may not get the worm anymore because worms and birds have different cycles.

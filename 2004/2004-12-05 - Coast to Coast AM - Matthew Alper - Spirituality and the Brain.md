@@ -414,7 +414,7 @@ You're up against the break here pretty soon.
 Yeah, not that soon.
 
 [00:36:46] Caller 4 (Bennett):  
-Two things bug me. First, the people who think that they're putting out the streetlights with psychic powers, or because maybe they've been abducted or something like that.
+Two things that bug me. First, the people who think that they're putting out the streetlights with psychic powers, or because maybe they've been abducted or something like that.
 
 [00:36:54] Art Bell:  
 Oh yeah.
@@ -549,7 +549,7 @@ I hear you.
 Why can't we have a pop-up blocker for TV?
 
 [00:40:50] Art Bell:  
-Pop-up blocker for TV? That's a great idea, sir. And in this digital age, it might be entirely possible. So if you didn't want to see those damn bars, you could just press no. That'd be cool, huh?
+A pop-up blocker for TV? That's a great idea, sir. And in this digital age, it might be entirely possible. So if you didn't want to see those damn bars, you could just press no. That'd be cool, huh?
 
 [00:41:03] Caller 5 (Jeff):  
 Exactly. Wouldn't that be neat? But like I said, if I'm going to rent a movie or buy a movie or whatnot, I don't want to watch all that garbage at the beginning of it. I want to watch the movie.
