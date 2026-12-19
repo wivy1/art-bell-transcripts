@@ -272,10 +272,13 @@ Well, any moment you do, you be sure and call us. Otherwise, hindsight is twenty
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222 to talk with Art Bell from east of the Rockies. Call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:22:16] Art Bell:  
-That certainly would be me, a creature of the night. Probably a lot of you too. How you doing? I'm Art Bell, and we're going to go roaring through this night, and it's going to be absolutely fascinating. Little Damien last half hour was pretty interesting. Let me. We'll be right back. It is very nearly a full moon out there. I don't know if you've looked. First time caller line, you're on the air. Hello.
+That certainly would be me, a creature of the night. Probably a lot of you too. How you doing? I'm Art Bell, and we're going to go roaring through this night, and it's going to be absolutely fascinating. Little Damien last half hour was pretty interesting, wasn't it? We'll be right back.
+
+[00:22:43] Art Bell:  
+It is very nearly a full moon out there. I don't know if you've looked. First time caller line, you're on the air. Hello.
 
 [00:22:50] Caller 4 (Mike):  
-Hey, all right. This is Mike from Louisiana.
+Hey, Art. This is Mike from Louisiana.
 
 [00:22:52] Art Bell:  
 Hello, Mike.
