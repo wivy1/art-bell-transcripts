@@ -1419,6 +1419,9 @@ My comment is this: is that all the things you have talked about the past week t
 [02:28:40] Art Bell:  
 Got it, sir. Hold on. We're here at the bottom of the hour. Actually, I do want to delve into this a little bit. That perhaps these powers were understood and explained very carefully. If you read the Bible, I wonder if that could be true. That's actually a pretty interesting question. It's like talking about American natives, only this time it's the Bible. We'll ask.
 
+[02:29:11] Ross Mitchell (recording):  
+Get it in writing with the After Dark newsletter. Subscribe by calling 1-888-727-5505.
+
 [02:29:22] Art Bell:  
 In fact, in fact, you know what? We actually have time to ask. Where am I going? We're in here earlier, so let's ask that, Lynne. Is it possible that some of this is written in the Bible?
 

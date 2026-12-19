@@ -1630,7 +1630,7 @@ This is Steve from Albany, Oregon.
 Yes, Steve.
 
 [02:43:04] Caller 19 (Steve):  
-KP and W.
+KPNW.
 
 [02:43:05] Art Bell:  
 Yes, sir.
@@ -2004,7 +2004,7 @@ Yes.
 [03:00:00] Caller 25:  
 It's lowest in the horizon. It appears to be low. It's definitely by far the largest star in the sky.
 
-[03:00:07] Harry Browne:  
+[03:00:07] Art Bell:  
 Yes.
 
 [03:00:08] Caller 25:  

@@ -1457,7 +1457,7 @@ So, I expect that's not the answer.
 [02:10:27] Art Bell:  
 All right, hold it right there. Well, something is though. Something is pushing those spacecraft apparently at a faster and faster speed. Makes you wonder. Not all of this, really. My guest is Professor Brian Greene. I'm Art Bell.
 
-[02:11:59] Art Bell:  
+[02:12:19] Art Bell:  
 Good morning, everybody. We're about to start taking calls for Professor Brian Greene. Based on the material you've heard this evening, if you have a question, well, here's how you do it:
 
 [02:12:30] Ross Mitchell (recording):  

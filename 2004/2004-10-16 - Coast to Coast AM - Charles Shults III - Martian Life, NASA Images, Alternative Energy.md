@@ -960,7 +960,7 @@ I have done some rough figures, and some of them are based on studies done all t
 [01:47:02] Art Bell:  
 All right, hold it right there. This is a lot to contemplate. Why do you think we're not doing it? Anybody else out there have any thoughts on what the big secret is? They don't want us to know, and why we're not doing what Sir Charles is talking about right now from the high desert in the middle of the darkness. I'm Art Bell.
 
-[01:47:59] Art Bell:  
+[01:48:23] Art Bell:  
 Good morning. I'm Art Bell. My guest is Sir Charles Shults, and we've got in a moment. I'm going to try. We've got news on Anne Strieber. I think I'm going to be able to get Whitley on the phone here in a moment, and it's more serious than we first thought. So stay right where you are, and let me see what I can do. I'm going to ask Sir Charles to be patient with us for a moment. At the top of the program tonight, I told you that Whitley Strieber was to be with us, but he was not because his wife Anne collapsed. I mean, I called him, and that's all I heard was, "Art, I can't go on the air. My wife Anne has collapsed," and that was it. The connection broke. We had word from Richard Strieber, his brother, that Anne is stable and possibly had had a diabetic reaction of some sort. Well, that was very early information. Now, a couple of hours, I guess, have passed. A little better than a couple of hours, actually, and I believe that we have Whitley Strieber on the phone. So let's find out what's going on. Here is my co-author and my very good friend, Whitley Strieber. Hey, Whit.
 
 [01:49:41] Whitley Strieber:  

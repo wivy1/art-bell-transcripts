@@ -31,7 +31,7 @@ Yeah, 7:30 p.m. God, I hope it's p.m. Let me look. No, it's 7 p.m.
 7 p.m.
 
 [00:06:12] Whitley Strieber:  
-Signing books at 7 a.m. Must be interesting.
+Signing books at 7 p.m. That would be interesting.
 
 [00:06:15] Art Bell:  
 You're on an author tour, which means that you're here and there and everywhere. Like if today it's today, it must be right. Must be Denver.
@@ -1066,7 +1066,7 @@ I haven't thought about the stock market. You know, I don't know if I can answer
 All right. Well, then let me ask you what you have been focused on. What has grabbed your interest recently?
 
 [01:54:24] Stephan A. Schwartz:  
-Well, I'm really interested in how individuals and small groups cause social change. That's mostly what I'm focused. I'm doing two things. I'm writing. I'm putting everything I know about remote viewing into these four books. I'm doing Secret Vaults of Time, Alexandria Project. Secret Vaults is about, which was the first one, is a hundred years of research of remote viewing in practical situations, done all over the world by all kinds of people, not me. The Alexandria Project is a book about a very focused project in Egypt that resulted in the discovery of Cleopatra's Palace. All that stuff I talked about last time.
+What I'm really interested in is how individuals and small groups cause social change. That's mostly what I'm focused. I'm doing two things. I'm writing. I'm putting everything I know about remote viewing into these four books. I'm doing Secret Vaults of Time, Alexandria Project. Secret Vaults is about, which was the first one, is a hundred years of research of remote viewing in practical situations, done all over the world by all kinds of people, not me. The Alexandria Project is a book about a very focused project in Egypt that resulted in the discovery of Cleopatra's Palace. All that stuff I talked about last time.
 
 [01:55:00] Art Bell:  
 Sure, sure.
@@ -1624,7 +1624,7 @@ Absolutely, no question about it. But then there are others. The Amazing Randi c
 I know Randi.
 
 [02:51:08] Art Bell:  
-Yes, I know. First-time caller line. You're on the air with Stephan Schwartz. Hi.
+Yes, so do I. First-time caller line. You're on the air with Stephan Schwartz. Hi.
 
 [02:51:13] Caller 4:  
 Hello. Hello. My question is, well, first off, your show is addicting.

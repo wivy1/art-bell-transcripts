@@ -1459,10 +1459,10 @@ I was waiting for this money. I sold about maybe equivalent of one hundred thous
 Sure.
 
 [01:33:07] Albert Taylor:  
-And I was waiting for the mail to come. Standing out there, the mailman came, and then there was this wonderful envelope with Atrium on it. And I thought, Ah, my check is here. You know, I'm surviving since I left aerospace. I opened up the envelope, and inside was a letter saying that we're sorry, but because times have been gone rough, that we're going bankrupt with all of your money, and we may be able to pay you ten cents on a dollar at some future date. That was the beginning. Oh my God!
+And I was waiting for the mail to come. Standing out there, the mailman came, and then there was this wonderful envelope with Atrium on it. And I thought, Ah, my check is here. You know, I'm surviving since I left aerospace. I opened up the envelope, and inside was a letter saying that we're sorry, but because times have been gone rough, that we're going bankrupt with all of your money, and we may be able to pay you ten cents on a dollar at some future date. That was the beginning.
 
 [01:33:35] Art Bell:  
-Well, that's hell, all right.
+Oh my God! Well, that's hell, all right.
 
 [01:33:36] Albert Taylor:  
 That was the beginning, and it got worse. And the the ride got steeper and faster from there, Art.
@@ -1629,7 +1629,7 @@ Deal's above.
 Well, yeah, I mean, you know that you made a deal. Stay right there. Just sign right here, son. You'll be able to leave anytime you want. It's just that the final trip will be to here.
 
 [01:44:02] Art Bell:  
-Well, you know that's exactly the kind of deal that you know I'm talking We'll ask Al Taylor, Doctor Al Taylor, more about that. Don't stay right where you are. This is Coast to Coast AM from the High Desert, where it's cold and dark.
+Well, you know that's exactly the kind of deal that you know I'm talking about. We'll ask Al Taylor, Doctor Al Taylor, more about that. Don't stay right where you are. This is Coast to Coast AM from the High Desert, where it's cold and dark.
 
 [01:46:54] Art Bell:  
 All right. Well, here he is again, Dr. Albert Taylor. Albert, welcome back.
@@ -2484,7 +2484,7 @@ Thank you.
 Thank you very much. You're welcome. West of the Rockies, you're on the air with Dr. Albert Taylor. Hi.
 
 [02:39:14] Caller 8:  
-Hi, Al. Hi, Art. Hello. Oh, this is great. Get a make a short experience and find out what Al's take on this is. 15 months without electricity, most of the time no gas, several times no water, and house in foreclosure. Had a had an awful dream one night, and dream, in the upper left-hand corner, you were watching a TV screen. A person appeared, and I know who the person was, dressed in all kind of like beige, holding something in one hand and one hand outstretched towards me, and a very very beautific smile on her face. And this happened once before, but I did not validate it. This the second time I did told people about it. Four days later, I received confirmation that a loan that I had applied for came through, and my life is now back in order. I call her a watcher. Does that make sense?
+Hi, Al. Hi, Art. Hello. Oh, this is great. Get a make a short experience and find out what Al's take on this is. 15 months without electricity, most of the time no gas, several times no water, and house in foreclosure. Had a had an awful dream one night, and in this dream, in the upper left-hand corner, you were watching a TV screen. A person appeared, and I know who the person was, dressed in all kind of like beige, holding something in one hand and one hand outstretched towards me, and a very very beautific smile on her face. And this happened once before, but I did not validate it. This the second time I did told people about it. Four days later, I received confirmation that a loan that I had applied for came through, and my life is now back in order. I call her a watcher. Does that make sense?
 
 [02:40:29] Albert Taylor:  
 Watcher guide, definitely makes sense. Each one of us has this thing that is is looking out for our well-being. Kind of like we're the kids playing in the sandbox, and the teacher is standing over the over the yard, making sure we don't hurt ourselves. Every one of us. I didn't believe it, but everybody who's had these kind of beyond the physical experiences reports a presence or some being of some sort being there.

@@ -1078,7 +1078,7 @@ I'm so old, you know.
 I'll be ageless. So anyway, we then the answer to that is we really don't know about the nature of time, not completely. We know we know something about it, but not.
 
 [01:02:36] Beverly Jaegers:  
-No, in in many of my books, I've tried to address that subject. Not that I know any more than anyone else does. When Lyn Buchanan and some of us have an ongoing discussion about that, I guess we're going to wring all the juice out of it someday and know what the truth is. But so far, quantum people are coming in with some answers that may very well apply. they're talking about, which is hard enough to start with. But it does. I would say the closest was Einstein, who said that time wasn't a railroad track from there to there to the end of the future, and the past, present, and future were all one. And I think he came closer to that than anyone else.
+No, in in many of my books, I've tried to address that subject. Not that I know any more than anyone else does. When Lyn Buchanan and some of us have an ongoing discussion about that, I guess we're going to wring all the juice out of it someday and know what the truth is. But some of our quantum people are coming in with some answers that may very well apply. they're talking about, which is hard enough to start with. But it does. I would say the closest was Einstein, who said that time wasn't a railroad track from there to there to the end of the future, and the past, present, and future were all one. And I think he came closer to that than anyone else.
 
 [01:03:27] Art Bell:  
 So there could, I suppose, the track could take some detours, but in the end, it still ends up in San Francisco or wherever it terminates. Right. There's
@@ -1708,7 +1708,7 @@ We were asked to look into the UFO flap at Piedmont, And we saw the vehicle, or 
 Nothing bounced.
 
 [01:34:05] Beverly Jaegers:  
-If it was indeed a craft, whatever was making it go was reduced down to its common denominator. It wasn't intelligent.
+If it was indeed a craft, whatever was making it go, let's bring it down to its common denominator, wasn't intelligent.
 
 [01:34:16] Art Bell:  
 Now, isn't that interesting?
@@ -2035,10 +2035,10 @@ Not. Actually, Mitchell was working with three receivers here on And one of them
 Right.
 
 [01:51:36] Beverly Jaegers:  
-However, the receivers here were able to receive anyway, so they were making a time jump without even realizing
+However, the receivers here were able to receive anyway, so they were making a time jump without even realizing it.
 
 [01:51:46] Art Bell:  
-Now isn't that interesting? So, in other words, it was not telepathy as conventionally defined, but rather remote viewing. And it wouldn't make any difference when he sent the message; it would be received anyway.
+Oh, now, isn't that interesting? So, in other words, it was not telepathy as conventionally defined, but rather remote viewing. And it wouldn't make any difference when he sent the message; it would be received anyway.
 
 [01:52:01] Beverly Jaegers:  
 You have put your finger on the truth. Yes.

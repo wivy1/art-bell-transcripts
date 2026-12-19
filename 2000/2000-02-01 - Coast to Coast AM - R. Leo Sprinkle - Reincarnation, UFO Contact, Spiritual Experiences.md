@@ -332,10 +332,10 @@ No, I haven't seen the movie. I've heard about it.
 You, you should go and see that really soon. Believe me. I
 
 [00:41:03] R. Leo Sprinkle:  
-Understand.
+Understand. It's a good one.
 
 [00:41:03] Art Bell:  
-It's a good one. Yeah, it's a good one. Did you hear the the little commercial that just ran about seeing people who are dead?
+Yeah, it's a good one. Did you hear the the little commercial that just ran about seeing people who are dead?
 
 [00:41:09] R. Leo Sprinkle:  
 Yes, I've seen the TV announcement. I haven't seen the program.
@@ -666,7 +666,7 @@ A heartache.
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and then dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:19:20] Art Bell:  
-You know there's a lot of energy in this record, and I think that's what I like about it. Doctor Leo Sprinkle, you should have been paying attention to those phone numbers because we are going to get working over the phone lines and let you ask whatever question you want. Coming up in a moment. Here's something to think about. "I kind of like this, Art. I've always wondered if the Greys are friendly, sane beings or evil, insane beings. I think you may have stumbled on the perfect litmus test for them: Ramona's cookies versus orange test. Would they choose the cookie or the orange? If they go for the cookie, we're okay. But if they go for the orange, we're in trouble, right, Art?" I don't know. By the way, man, who wrote that fax to me about the Greys being friendly sane beings or evil insane beings, he finishes up by saying, "You know, Art, I don't think I want to be in a federation of beings that can pass up a chocolate chip cookie for an orange." Welcome back, Doctor. We're about to go to the phones, but here's one other really really interesting fax. Responding to the first fax I had to the person who says that he can't remember his past lives and hence they don't exist, can he remember what he did on January 4th two years before? No, make that after he was born. The answer is obviously no. So does that part of his life not exist? In other words, how much can we really remember, even in this life, let alone what happened a few centuries ago? That's a really good point.
+You know there's a lot of energy in this record, and I think that's what I like about it. Doctor Leo Sprinkle, you should have been paying attention to those phone numbers because we are going to get working over the phone lines and let you ask whatever question you want. Coming up in a moment. Here's something to think about. "I kind of like this, Art. I've always wondered if the Greys are friendly, sane beings or evil, insane beings. I think you may have stumbled on the perfect litmus test for them: Ramona's cookies versus orange test. Would they choose the cookie or the orange? If they go for the cookie, we're okay. But if they go for the orange, we're in trouble, right, Art?" I don't know. By the way, man, who wrote that fax to me about the Greys being friendly sane beings or evil insane beings, he finishes up by saying, "You know, Art, I don't think I want to be in a federation of beings that can pass up a chocolate chip cookie for an orange." Welcome back, Doctor. We're about to go to the phones, but here's one other really really interesting fax. Responding to the first fax I had to the person who says that he can't remember his past lives and hence they don't exist, can he remember what he did on January 4th two years before? No, make that after he was born. The answer to that is obviously no. So does that part of his life not exist? In other words, how much can we really remember, even in this life, let alone what happened a few centuries ago? That's a really good point.
 
 [01:21:01] R. Leo Sprinkle:  
 Good point.
@@ -1894,7 +1894,7 @@ Well, I remember him saying that a few years ago that he wasn't even interested 
 Well, times are very hard to pin down. He did say you realize that he did say Y2K would be a non-event. He did say that, and that it would be eclipsed by an event from the sun. Now, our sun is presently doing backflips, so with with that in mind, and with the fact that a time is very difficult to call with regard to remote viewing, and he'd be the first one to tell you that, I don't think I'd relax just yet.
 
 [02:30:59] Caller 20:  
-Oh, I'm not, but just I don't know. I'm a little less excited about remote viewing these days. I was really thinking about ordering the tapes. Always seems to be followed by a, yeah, you can do this for remote viewing, but did you hear my guest tonight? When he was doing on the Super Bowl, yeah, Monty always said, you know, for sure he got a Florida team. I know, and
+Oh, I'm not, but just I don't know. I'm a little less excited about remote viewing these days. I was really thinking about ordering the tapes. Always seems to be followed by a, yeah, you can do this for remote viewing, but did you hear my guest tonight? When he was doing on the Super Bowl, a month ago he said that, you know, for sure he got a Florida team. I know, and
 
 [02:31:19] Art Bell:  
 He came right out and said he blew that one big time.

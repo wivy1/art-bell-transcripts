@@ -1321,10 +1321,10 @@ Yeah, which one?
 It had to, well, one of the things. Yeah, I mean, there's so many things you've covered. That's great. There was the mysterious sound, the large-
 
 [01:10:29] Art Bell:  
-Described as a wall of sound.
+Described as a wall of sound. Yes. Yes.
 
 [01:10:31] Neil Slade:  
-Yes. Yes. I know of a brain phenomenon which that may have been. That's a very striking phenomenon. Now we talk a lot about clicking the amygdala,
+I know of a brain phenomenon which that may have been. That's a very striking phenomenon. Now we talk a lot about clicking the amygdala,
 
 [01:10:45] Art Bell:  
 But remember this was a husband, and a wife, and children on an Indian reservation.

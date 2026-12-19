@@ -689,7 +689,13 @@ Well, I walked into the place and I said, " Well, where's the detector?" I wasn'
 It stopped.
 
 [00:52:52] Ingo Swann:  
-It stopped. Yes, this had been running, and it was a nice sine wave going up and down. It had been running for I don't know months and months and months.
+It stopped.
+
+[00:52:53] Art Bell:  
+It stopped.
+
+[00:52:54] Ingo Swann:  
+Yes, this had been running, and it was a nice sine wave going up and down. It had been running for I don't know months and months and months.
 
 [00:53:00] Art Bell:  
 So then if I have this straight, the drawing of it would be what we perceive as remote viewing. The stopping of it would be what is psychokinesis, the ability to affect a signal.
@@ -1439,7 +1445,7 @@ I love reading between the lines, and boy, you sure have lots of good reading be
 Well, I only have two available, and I think they should read both of them because actually they're on totally different topics, but the thing they're interrelated. The first one's called Penetration: The Question of Extraterrestrial and Human Telepathy, and the second one is called Psychic Sexuality: The Biopsychic Anatomy of Sexual Energies, and they both cost $18.95.
 
 [01:49:29] Art Bell:  
-Eighteen. All right, I've got the phone numbers, so let me give them out. Are these phone numbers I'm about to give out getting pencil? I hope everybody in paper. Are these phone numbers day and night or just day or what?
+$18.95. All right, I've got the phone numbers, so let me give them out. Are these phone numbers I'm about to give out getting pencil? I hope everybody in paper. Are these phone numbers day and night or just day or what?
 
 [01:49:41] Ingo Swann:  
 Well, right now they're being manned.
