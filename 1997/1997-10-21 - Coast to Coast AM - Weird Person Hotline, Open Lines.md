@@ -1359,1991 +1359,1991 @@ All right. Well, contact me privately because I've got some very famous nails fo
 [01:21:50] Art Bell:  
 Good morning, everybody. We are doing many things this morning. Nothing tremendously important, but a lot of fun. I've got a special weird person line open. Now, why would I open a line for weird people? Well, because earlier in the day I got a call from Strange Universe, you know the TV show, and they wanted me to be a judge. They're going to have a weird person contest, and I've been invited to be one of five judges. And I thought, well, I have a program. I have weird people, maybe even more than the average. And so I thought I would open a line for weird people, and I am so far not disappointed. Now the caller just before the top of this last hour definitely was a nine on a scale of ten. I mean, we're talking about a man who watched Faces of Death 27 times and finds it erotic. We're talking about a man who collects toenails. He had an entire coffee can full of toenails. Some of them from famous people. In fact, some of them even labeled as Madonna's toenails. And here too is a man who followed an ant on his hands and knees for five hours until it fooled him by going down a storm drain. I'm giving him a good nine out of ten. Then there was an earlier fellow who has invented and possibly patented, I forgot to ask about that, orgasm machines. One for men, one for women. Here's somebody faxing. Art, tell your caller I will sell my toenails for 20¢ each. I'm broke. Signed, Tom. And this, I guess, on a more serious note, Dale from Atlanta, Georgia, just heard on ABC News thousands of seabirds found dead in Alaska due to starvation. El Nino is what's being blamed. The quickening. Oh, and that reminds me. He says the quickening continues. It's from Dale. East of the Rockies, you're on the air. Good morning.
 
-[01:25:50] Caller 14 (Dakota):  
-Good morning, Art.
-
-[01:25:51] Art Bell:  
-Good morning to you.
-
-[01:25:52] Caller 14 (Dakota):  
-Hey, I consider myself weird, but yes, true. My fifth birthday, when I was younger, it was a big disappointment to me, and I can still remember it. But what I remember was a lady visiting me. It was more of a spiritual lady that I met when I was about five, and she's always contacted me when I'm alone or when I'm meditating. I've always called her like a mother, like a second mother to me. And what she's taught me, I mean, I know this for true, what she's taught me is how to control the wind.
-
-[01:26:31] Art Bell:  
-The wind?
-
-[01:26:31] Caller 14 (Dakota):  
-Yes, indeed.
-
-[01:26:32] Art Bell:  
-Now let me get this straight. This is a woman who comes to you psychically.
-
-[01:26:39] Caller 14 (Dakota):  
-In fact, right. When I was little, you know, when I was little, I had a better imagination, or I was in touch better, and I'd actually see her. But as I've grown up, I can hear her, and it's not that I'm trying to contact her. It's just instantly she's there at the least moment I'll expect it.
-
-[01:26:57] Art Bell:  
-Okay. How do you control the wind?
-
-[01:27:00] Caller 14 (Dakota):  
-Well, the way I figure it, it's more I get myself into a like a meditation state,
-
-[01:27:06] Art Bell:  
-Right?
-
-[01:27:07] Caller 14 (Dakota):  
-Where I just concentrate on what I'm doing, or either that, or my feelings are in rage, and it just kind of flows through me. In fact, I remember my it was my 21st birthday. I was living out in Nebraska,
-
-[01:27:20] Art Bell:  
-Right?
-
-[01:27:20] Caller 14 (Dakota):  
-And I was really really upset for I don't remember why, but I was really upset over it, and I created a twister probably about five miles south of me.
-
-[01:27:31] Art Bell:  
-God, you mean a tornado?
-
-[01:27:32] Caller 14 (Dakota):  
-A tornado, indeed.
-
-[01:27:34] Art Bell:  
-And I must have been really ticked off.
-
-[01:27:36] Caller 14 (Dakota):  
-Ah, yeah, I was. I was really ticked off. In fact.
-
-[01:27:39] Art Bell:  
-Well, can it go the other way? In other words, if it's blowing hard outside, let's say it's annoying you and you want it to stop.
-
-[01:27:47] Caller 14 (Dakota):  
-No, not really. No, no, I can't do that. But when it's really still or when it's a clear day out, I'm not talking. I can control the wind all over the world. It's like it seems to me like in a fifteen twenty mile radius of me.
-
-[01:28:00] Art Bell:  
-A localized thing.
-
-[01:28:02] Caller 14 (Dakota):  
-Yeah, exactly, exactly. And I just, it just, it's just a feeling that just comes through my hands and my head and just blows through me. And it's really awesome. Some neat things happen.
-
-[01:28:13] Art Bell:  
-That is cool. I mean, you ought really not create tornadoes. That's nasty.
-
-[01:28:18] Caller 14 (Dakota):  
-Well, yeah, that's true enough. True enough. I went out to Nebraska to see one and never did, and I finally did though. But
-
-[01:28:26] Art Bell:  
-You know the city of Los Angeles could use you.
-
-[01:28:29] Caller 14 (Dakota):  
-Hey, get on their payroll.
-
-[01:28:33] Art Bell:  
-Well, when it's still in L.A., you know, when you don't have a good offshore breeze or something, naturally you've got a lot of pollution.
-
-[01:28:40] Caller 14 (Dakota):  
-Sure.
-
-[01:28:41] Art Bell:  
-And anybody who could generate wind would be of truly great value.
-
-[01:28:46] Caller 14 (Dakota):  
-True. Yeah, my name's Dakota, by the way.
-
-[01:28:48] Art Bell:  
-Dakota.
-
-[01:28:49] Caller 14 (Dakota):  
-Dakota with the T.
-
-[01:28:50] Art Bell:  
-Dakota.
-
-[01:28:50] Caller 14 (Dakota):  
-Yeah. Hey, I got another thing I want to throw at you. I'd like your advice on real quick. Okay. I talked to you before on this, and I never really got a straight answer from you. Anyway, what it involves was this Sean Morton, I think.
-
-[01:29:03] Art Bell:  
-Sean David Morton.
-
-[01:29:03] Caller 14 (Dakota):  
-Yeah. Yeah. There you go. He was on the other night.
-
-[01:29:05] Art Bell:  
-Yep.
-
-[01:29:06] Caller 14 (Dakota):  
-Anyway, and another fellow, probably about a year back, was talking about this Aurora project. Yes. Area 51.
-
-[01:29:12] Art Bell:  
-Right.
-
-[01:29:13] Caller 14 (Dakota):  
-Well, I've got a fact of proof with it, and I'd like to tell you a quick story about it because it's really it's pretty awesome.
-
-[01:29:20] Art Bell:  
-Well, wait a minute. You said you asked me a question and didn't get a straight answer. What was it?
-
-[01:29:25] Caller 14 (Dakota):  
-Excuse me.
-
-[01:29:26] Art Bell:  
-You said you asked me a question and didn't get a straight answer. What was it?
-
-[01:29:29] Caller 14 (Dakota):  
-Well, what it was a couple years back. I was living in a small town in southern Colorado, and a preacher friend of mine. I was I wasn't too old anyway. He took a vacation out to Lake Powell. Yes. And was using was on one of those ferry boat rides.
-
-[01:29:46] Art Bell:  
-Yes.
-
-[01:29:46] Caller 14 (Dakota):  
-And was using high speed photography just to take you know a picture of the scenery and da da da da da, and just took a picture in the afternoon time, and he got home and developed it, and all of a sudden there was this craft right in the middle of it that was just splitting the wind in two, and you could see like four huge jets coming out of the back of it. This guy didn't see it. He didn't hear it. Nothing. Zelt is just a chance in a million, right?
-
-[01:30:10] Art Bell:  
-A phantom craft.
-
-[01:30:12] Caller 14 (Dakota):  
-You got it. So what he did, he sent it to the Pentagon. He took a couple of you know proofs of it and kept them for himself and blew it up a little bit. He sent it to the Pentagon, and about two weeks later, the Pentagon sent back a letter. I have the letter that you know is a rough copy, just stating that you know it's probably fluke in your photography. It's nothing to worry about. But we'd like your negatives, right? Yeah, indeed. So he knew he had something right away. Yeah, men in men
-
-[01:30:39] Art Bell:  
-In black.
-
-[01:30:40] Caller 14 (Dakota):  
-You got it. What he tried to do, and he contacted Time Magazine.
-
-[01:30:44] Art Bell:  
-Yes.
-
-[01:30:45] Caller 14 (Dakota):  
-And within two days, this must have put out a red light for him or something, because two days later, men in black came to his house.
-
-[01:30:53] Art Bell:  
-Here we go.
-
-[01:30:54] Caller 14 (Dakota):  
-He was a minister, right? They put a federal warrant on his house, saying that he was embezzling money through the church.
-
-[01:31:01] Art Bell:  
-Oh boy.
-
-[01:31:01] Caller 14 (Dakota):  
-And they took him away. And in the meantime, in those two or three days, he gave me a picture, a fairly good sized picture of this craft.
-
-[01:31:08] Art Bell:  
-Uh huh.
-
-[01:31:10] Caller 14 (Dakota):  
-And nobody, as far as I know, it's last one remaining, and it is just awesome. I mean, just, I mean, there's no way it's a fluke. There's no way that it's a fake, and it's fact. I mean, it's split in the air in two, and it's just incredible, incredible. And I've been sitting on it for about five, five years now, and whoever you know, whoever doesn't know what I'm talking about, as far as what I understand is, is this craft is if let's say Russia were to send up a ICBM at us, right? That we'd have something so fast to travel over to Russia or wherever and knock out this ballistic missile on their own soil.
-
-[01:31:50] Art Bell:  
-All right. Well, I'm still not clear on what question you asked me that I did not answer properly.
-
-[01:31:56] Caller 14 (Dakota):  
-Okay. Well, here you go. The thing that bothers me is I'm a patriot at heart. I mean, our government, you know, it's got its bad points. It's got its good points. Yes.
-
-[01:32:05] Art Bell:  
-Yes.
-
-[01:32:05] Caller 14 (Dakota):  
-The thing is, I don't understand. Is I know it's true. I just worry about national security. Now, last time I talked to you, you're like, "Oh, just send it in. I'll throw it on my website." Well, I contacted my.
-
-[01:32:17] Art Bell:  
-Oh, you mean the photograph?
-
-[01:32:18] Caller 14 (Dakota):  
-Yeah, the photograph.
-
-[01:32:19] Art Bell:  
-Well,
-
-[01:32:19] Caller 14 (Dakota):  
-Right. Well, I talked to my state representative, my senator here in Colorado.
-
-[01:32:24] Art Bell:  
-Yes.
-
-[01:32:25] Caller 14 (Dakota):  
-And he immediately put me in with Space Command down at NORAD.
-
-[01:32:29] Art Bell:  
-Yes.
-
-[01:32:29] Caller 14 (Dakota):  
-And NORAD told me what they believe it was what I said it was. Yes. That they want me to send it to them for them to send it to the CIA, just to bury it.
-
-[01:32:43] Art Bell:  
-All right. Well, I'm going to give you the same answer I gave you before. Don't send it to the CIA. Don't give it to the guys in suits. Send it to me. And I don't see how you can refer to that as an unsatisfactory reply, because if I get it, I'll put it up on the web and everybody can see it. Well, that that was a painful way to get an answer to that question. Back to the lines we go. On my weird person line, you are on the air. Hello.
-
-[01:33:20] Caller 15:  
-Hello, am I on the air?
-
-[01:33:21] Art Bell:  
-You're on the air.
-
-[01:33:22] Caller 15:  
-Yeah. Well, I was. First of all, I was a weird child. When I was born with web toes.
-
-[01:33:31] Art Bell:  
-Web toes?
-
-[01:33:32] Caller 15:  
-Yeah. What? I was always double jointed. I could do weird things when I was a kid, like.
-
-[01:33:39] Art Bell:  
-I mean, you actually have skin between all your toes.
-
-[01:33:42] Caller 15:  
-Not all of them. Between two of my toes.
-
-[01:33:45] Art Bell:  
-Does it help you when you swim?
-
-[01:33:47] Caller 15:  
-People always ask me that, but not really. I was double jointed when I was a child. I could.
-
-[01:33:56] Art Bell:  
-Well, not a lot of people are double jointed.
-
-[01:33:57] Caller 15:  
-But I could do weird things like wrap my legs and arms and into like a pretzel, and I would walk around on my knees, and then I would like stick my stomach out to like about almost a foot, and then suck it in and scare my mom to death.
-
-[01:34:13] Art Bell:  
-Really?
-
-[01:34:14] Caller 15:  
-Yes, just terribly weird. I would swallow stones.
-
-[01:34:17] Art Bell:  
-Swallow you? You ate rocks?
-
-[01:34:19] Caller 15:  
-Yeah.
-
-[01:34:20] Art Bell:  
-Why did? Why?
-
-[01:34:22] Caller 15:  
-Because they because I could.
-
-[01:34:26] Art Bell:  
-Did they taste good? Or was it just sort of a thing like, hey, I can eat rocks. Watch.
-
-[01:34:32] Caller 15:  
-They kind of felt good going down when they hit the stomach. That also scared my mother.
-
-[01:34:36] Art Bell:  
-That would scare me.
-
-[01:34:38] Caller 15:  
-Well,
-
-[01:34:39] Art Bell:  
-What size rocks could you? I mean, surely you couldn't eat a jagged rock.
-
-[01:34:44] Caller 15:  
-No, they were round, smooth rocks.
-
-[01:34:48] Art Bell:  
-Like you'd find in a pond, or maybe at the beach, or something that had been worn away by the water.
-
-[01:34:53] Caller 15:  
-No, just right out in the yard.
-
-[01:34:55] Art Bell:  
-Yard rocks.
-
-[01:34:55] Caller 15:  
-Yeah.
-
-[01:34:56] Art Bell:  
-Where are you, by the way?
-
-[01:34:58] Caller 15:  
-Right now, I'm calling from Maybrook, New York.
-
-[01:35:00] Art Bell:  
-Maybrook, New York. Where were you when you were eating rocks?
-
-[01:35:04] Caller 15:  
-Green Bay, Wisconsin.
-
-[01:35:05] Art Bell:  
-Green Bay, Wisconsin. Do you have any idea whether the rocks? Now, obviously, a rock is not something that you're going to be able to assimilate and digest.
-
-[01:35:15] Caller 15:  
-Well, that's what my mother was worried about, so she called the doctor, and the doctor said not to worry that they would pass right through, which I don't remember happening. But another thing that I did is I took a stick and I started digging a hole in my knee, and so I got to the bone.
-
-[01:35:30] Art Bell:  
-You what?
-
-[01:35:32] Caller 15:  
-I would dig. I take a kind of a pointy stick, and I would start digging a hole
-
-[01:35:36] Art Bell:  
-In your knee.
-
-[01:35:36] Caller 15:  
-Yeah, in my knee, and then I see some white stuff in there, and
-
-[01:35:40] Art Bell:  
-That, that's probably your bone.
-
-[01:35:40] Caller 15:  
-Yeah, it was bone or cartilage or something. It was kind of neat. That that you know, I just had a weird life, just completely eyeball weird.
-
-[01:35:50] Art Bell:  
-You're right. You are weird. Now, how old are you now?
-
-[01:35:54] Caller 15:  
-I'm thirty-seven.
-
-[01:35:55] Art Bell:  
-Thirty-seven. Now, when did how long were you eating rocks?
-
-[01:36:00] Caller 15:  
-Well, I stopped. My mother made me stop after a while, but I would say for about a week or so.
-
-[01:36:08] Art Bell:  
-A week of eating rocks.
-
-[01:36:09] Caller 15:  
-Yeah.
-
-[01:36:11] Art Bell:  
-Do you have any idea what caused you to be?
-
-[01:36:15] Caller 15:  
-Well, when I was told my father was in the service, and I was told that he was on a cruiser. This is how the story goes: a Navy cruiser during the atomic testing.
-
-[01:36:27] Art Bell:  
-Yes.
-
-[01:36:28] Caller 15:  
-And I've always had a theory that that sort of kind of passed on to me.
-
-[01:36:34] Art Bell:  
-Ah, so you think he may have been genetically irradiated, causing a defect in you, which caused you to eat rocks and pick your knee open?
-
-[01:36:43] Caller 15:  
-Well, yeah, but I don't consider my consider a defect. I consider it kind of like an enhancement. You know what I mean? Kind of like a superior being, a mutant, like on the X Men or something like that. You dig?
-
-[01:36:59] Art Bell:  
-Yeah, I do. Do you still feel that, for example, today you could eat a rock? And that? Oh,
-
-[01:37:05] Caller 15:  
-Definitely. I could definitely eat a rock. It would.
-
-[01:37:08] Art Bell:  
-Do you actually find yourself longing for an occasional rock?
-
-[01:37:14] Caller 15:  
-Well, considering that the nutritional value of most of the food nowadays isn't all that high, I would think a rock would be fairly good for you.
-
-[01:37:22] Art Bell:  
-Well, there would be trace minerals, certainly.
-
-[01:37:25] Caller 15:  
-Well, yeah, a lot of dirt. Dirt is supposed to be good for you, really, if you think about it.
-
-[01:37:29] Art Bell:  
-You didn't eat dirt, did you?
-
-[01:37:30] Caller 15:  
-Well, there was dirt on the rock.
-
-[01:37:31] Art Bell:  
-That's true. So I suppose, in a way, your body probably did assimilate some of what you ate.
-
-[01:37:38] Caller 15:  
-Well, I would think so. I never, like I said, I don't remember passing them.
-
-[01:37:43] Art Bell:  
-Have you ever seen a snake eat a mouse?
-
-[01:37:47] Caller 15:  
-Ah, no, I don't believe I have.
-
-[01:37:50] Art Bell:  
-It's really horrible. You can see the mouse actually, you know, as a giant lump slowly going down the snake and being digested as it goes.
-
-[01:38:00] Caller 15:  
-Doesn't the snake's jaw kind of disconnect so it can?
-
-[01:38:04] Art Bell:  
-That's right. That's exactly right. Now you what size rocks? I mean, did you eat what we would generally call a pebble?
-
-[01:38:13] Caller 15:  
-Oh no, like about a bird's egg size rock. I mean, I couldn't obviously take a five pound rock and swallow. Excuse me, swallow it. I mean, it was just a stone, nothing, you know, fancy.
-
-[01:38:27] Art Bell:  
-Well, look, I'm not exactly sure how to classify you, but you're definitely up there on a scale of ten.
-
-[01:38:35] Caller 15:  
-Ah, sir, it doesn't end there, but I don't know if you have enough time for me.
-
-[01:38:38] Art Bell:  
-You mean there's more?
-
-[01:38:40] Caller 15:  
-There is more. I have to admit it.
-
-[01:38:43] Art Bell:  
-Well, I do have time for you.
-
-[01:38:45] Caller 15:  
-Well, when I was 16 or in my teenage years, I was pretty much, I don't know, the village idiot. You know, a kind of not too smart of a guy. You know.
-
-[01:38:55] Art Bell:  
-Well, probably from eating rocks.
-
-[01:38:58] Caller 15:  
-Yeah. Well, see, what I did is I kind of sat.
-
-[01:39:02] Art Bell:  
-Wait a minute. Let this be a cliffhanger. Can you afford to hold on?
-
-[01:39:06] Caller 15:  
-I don't know. I've got a prepaid phone card. I'm not that rich.
-
-[01:39:10] Art Bell:  
-Oh. All right. Well, call me back then, and we'll continue. Tonight or today? Well, no, tomorrow.
-
-[01:39:15] Caller 15:  
-Tomorrow?
-
-[01:39:16] Art Bell:  
-Yeah. Sure, I can do that. All right. I'll look forward to your. I'll think of you as a rock man. All right.
-
-[01:39:20] Caller 15:  
-Rock man.
-
-[01:39:21] Art Bell:  
-All right. All right. Thank you. Okay. What do you folks think? That deserves a good eight out of ten.
-
-[01:40:57] Art Bell:  
-Well, as you can see, I'm doing weird tonight, and I'm definitely not disappointed. We've had some real winners thus far. What do you folks think, Tony? Anyway, it continues. If you think you qualify as an exceptionally weird person for one reason or another, I have my weird person line open since I'm going to be an official judge in a contest of this sort. I thought I might prepare, and there probably is no way to prepare for something like this. So anyway, that's what we're doing for whatever that's worth.
-
-[01:42:31] Art Bell:  
-There was a young woman named Bright, who could travel faster than light. She went up one day in a relative way and returned the previous night. On my weird line, you're on the air. Hello.
-
-[01:42:45] Caller 16:  
-Yeah. Hi, Art. Hi. How you doing? Okay. Basically, what I do that's weird is go around all day, walking up to strangers and asking them, "What does it feel like to be alive on this planet?"
-
-[01:42:59] Art Bell:  
-Really?
-
-[01:42:59] Caller 16:  
-Yes.
-
-[01:43:00] Art Bell:  
-And what sort of responses do you garner?
-
-[01:43:03] Caller 16:  
-Well, a lot of them give me a double take.
-
-[01:43:07] Art Bell:  
-Well, you know, I, you know, for if you were to do that to me, I might regard that as a threat. In other words, like you're asking me, you know, how does it feel to be alive on the planet? In a way to suggest how would it feel not to be alive?
-
-[01:43:24] Caller 16:  
-Yeah. Well, some of them would rather they would say, "Well, I'd rather talk that to a psychiatrist than saying it out to you." Some of them give me a double take, as I said. Some of them want to talk about the actual miracle of life here, and then we'll get into talking about life and the different nuances. And I'll
-
-[01:43:45] Art Bell:  
-Well, it definitely has its ups and downs. I mean, there's a lot of ways of looking at it. Life sometimes is wonderful, and sometimes it's a total bummer.
-
-[01:43:55] Caller 16:  
-Yeah, I like to share my personal philosophies, so I'll even put out ideas that you know, passing people by in the street is a totally unnatural thing. I mean, we all tolerate it, but I like to share that idea with people and see what they think about it. Now, I'll go do this in malls, in parks, in bookstores,
-
-[01:44:18] Art Bell:  
-Really,
-
-[01:44:18] Caller 16:  
-Train stations, bus stations, wherever I can get around.
-
-[01:44:28] Art Bell:  
-You probably scare people.
-
-[01:44:29] Caller 16:  
-Well, if I scare people, I think maybe they're neurotic, you know. Well, there is that. Seemingly, however, my behavior would be taken as neurotic, but in a sense, well, I'd be normal because the only way we can,
-
-[01:44:47] Art Bell:  
-You know, normal is a strange kind of word anyway. I mean, what's normal? The only way you can suggest that something is normal is by averages. In other words, that say nine out of ten people would say you're neurotic or strange, and so by that measure, I suppose we could say you are, according to the norm, neurotic. That doesn't necessarily make you so, but there's a good chance you are.
-
-[01:45:12] Caller 16:  
-Yeah, there's a psychiatrist that's dead now named R. D. Laing, who spoke to this whole thing, and he said the people that go around the way they do in everyday society, robotic like dead. Yep. This is actually more abnormal than the so-called neurotic. In other words, yeah. The way people pass each other by in everyday society, and
-
-[01:45:43] Art Bell:  
-You think it's really dumb that people, in effect, pass each other on the street without any form of communication.
-
-[01:45:50] Caller 16:  
-Yeah, I think.
-
-[01:45:50] Art Bell:  
-Or interaction.
-
-[01:45:52] Caller 16:  
-Well, see. We're tribal people in a sense, and the way society has been structured, matter of fact, the social nature of us is not social in the natural, intimate sense of the word.
-
-[01:46:05] Art Bell:  
-No, absolutely not. You're right. We are very distant from each other in modern society, and you are doing your little part to change that.
-
-[01:46:14] Caller 16:  
-Yeah, yeah.
-
-[01:46:15] Art Bell:  
-Which could land you in a mental institution.
-
-[01:46:18] Caller 16:  
-Right now, this is what all the prophets did, and they were considered that crazy too. I mean, if they came back today, any of the prophets, they would probably be put in an institution, as you say. Well,
-
-[01:46:30] Art Bell:  
-I wonder when they put you in, and then did your examination, and tried to determine if you were sane or not. What does a psychiatrist would have to say about you?
-
-[01:46:40] Caller 16:  
-I think he'd probably be under the old structure, which you know tries to put dysfunctional make people functional and put them back in a dysfunctional society, which
-
-[01:46:58] Art Bell:  
-So he'd try to cure.
-
-[01:46:59] Caller 16:  
-It is impossible.
-
-[01:47:00] Art Bell:  
-He would try to cure you.
-
-[01:47:02] Caller 16:  
-Yeah, that seems to be the psychiatrist's way of things to put people back into a dysfunctional society, so-called functional, which I don't think you can do.
-
-[01:47:12] Art Bell:  
-No, I follow you.
-
-[01:47:13] Caller 16:  
-And well, I'm calling from King of Prussia, Pennsylvania.
-
-[01:47:18] Art Bell:  
-Okay.
-
-[01:47:18] Caller 16:  
-Which is a strange name, first of all. It people realize what that is? That is an actual town.
-
-[01:47:25] Art Bell:  
-It's probably a small town, isn't it?
-
-[01:47:27] Caller 16:  
-Yeah, it has the largest shopping mall, the third largest shopping mall in the country.
-
-[01:47:32] Art Bell:  
-See, in New York or Los Angeles, you would not actually be a thought of as particularly strange, or you know, as somebody who stands out because you're going around asking people this question. But I would imagine in King of Prussia, well, they probably think of you as
-
-[01:47:54] Caller 16:  
-Well. It also has Valley Forge National Historic Park in it, and one of the biggest malls in the country. So it's a one and the other. In other words, it's two of the most opposite things you can have, like a natural paradigm combined with the biggest mall, one of the biggest malls in the country.
-
-[01:48:14] Art Bell:  
-What is the most interesting answer you ever got to your question?
-
-[01:48:19] Caller 16:  
-Basically, I guess it runs along the lines of some of the same things that people say that, you know, just the fact that we have arms and legs here and are standing up is like a miracle in itself. Like that very fact, you know. I mean,
-
-[01:48:36] Art Bell:  
-What is for a lot of people. All right, sir. Well, I appreciate the call. I can imagine that you would have some difficulty in a small Pennsylvania town walking around asking people that kind of question. So yes, you're weird. Probably though, no more than say about five on a scale of ten. East of the Rockies, you're on the air, hi.
-
-[01:49:00] Caller 17:  
-Yes, Art. I just call me from Alabama.
-
-[01:49:05] Art Bell:  
-Okay, it's me from Alabama.
-
-[01:49:08] Caller 17:  
-Okay. I'd like to talk about something about me being weird. Plus, I'd like to end it with talking about these scientists inventing the or having these clones on these torsos.
-
-[01:49:21] Art Bell:  
-Oh yes, well, two separate subjects, or maybe not. How are you weird?
-
-[01:49:25] Caller 17:  
-Okay, I walk around with money in my shoes. I've got four type shoes, and the rest of my shoes are sandals and high heels.
-
-[01:49:35] Art Bell:  
-Yeah.
-
-[01:49:36] Caller 17:  
-And the largest amount of money I walk on is at least $4.
-
-[01:49:41] Art Bell:  
-Well, why do you do that?
-
-[01:49:42] Caller 17:  
-And it's all in change. Well, this is money that I find in parking lots and things like that, and I put it in the right shoe.
-
-[01:49:51] Art Bell:  
-Yeah.
-
-[01:49:52] Caller 17:  
-And I get money within a couple of days. It may not be money; most of the time it's money.
-
-[01:49:57] Art Bell:  
-So, in other words, it is your theory that if you find money or even put money in your shoe, that will cause you to find money.
-
-[01:50:07] Caller 17:  
-Well, mostly when I put the money in my shoe and walk on it, it I've handed money. Money is given to me.
-
-[01:50:16] Art Bell:  
-Wow.
-
-[01:50:17] Caller 17:  
-And one time I found a dime and a nickel, and that's mostly more than I find. Usually it's pennies, and I thought, well, I wonder what I'm gonna get for that. And I was given $300 within two days later. And people laugh at me because when I take my shoes off somewhere when I'm sitting around, there's always some change in my shoes. And every pair that I have, except my sandals or high heels, have money in it.
-
-[01:50:42] Art Bell:  
-How did you discover that this works?
-
-[01:50:46] Caller 17:  
-Well, the Bible says, "Whatever the soles of your feet tread on, that shall you possess."
-
-[01:50:52] Art Bell:  
-Boy, it's hard to believe they were talking. It's hard to believe they were talking about money there, though.
-
-[01:50:56] Caller 17:  
-Well, the sole of my feet saw it, didn't it?
-
-[01:51:01] Art Bell:  
-Well, you can't argue with success.
-
-[01:51:04] Caller 17:  
-No. Now, can I mention that about the torsos that they're inventing for the parts, human parts?
-
-[01:51:13] Art Bell:  
-Absolutely.
-
-[01:51:14] Caller 17:  
-Did you see on television? It was on either Hard Copy or Access. I'm not really sure. The first of this week, where this doctor was on there, that had he has successfully moved, removed a head from a baboon and put it on another one.
-
-[01:51:31] Art Bell:  
-Oh no.
-
-[01:51:32] Caller 17:  
-And he wants to do this to human. And they showed this paralytic in a wheelchair, and he said he would be willing for them to, if they found the body, like a body in a wreck, that wasn't nothing wrong with it,
-
-[01:51:44] Art Bell:  
-Put his head on it.
-
-[01:51:46] Caller 17:  
-Be willing to put his head on it. He said, if you was in my shoes, you would think so different than you know.
-
-[01:51:52] Art Bell:  
-Of course.
-
-[01:51:53] Caller 17:  
-And the doctor said that he's in the process of getting the spine, you know, where the head connects.
-
-[01:51:59] Art Bell:  
-Yeah.
-
-[01:52:00] Caller 17:  
-When he gets that thoroughly done, which they've already successfully done it on a baboon, he's going to do it on humans.
-
-[01:52:05] Art Bell:  
-You know what worries me even more than that? I once had a guest on the show who said we now have the technical capability to keep a head alive by itself, with no body.
-
-[01:52:19] Caller 17:  
-Well, just they probably do, like you said a while ago. They can do that, but well, they can do the cold too. They just don't want to do it.
-
-[01:52:27] Art Bell:  
-I look going back now to your earlier thing. It's very intriguing. Do you find that there's any difference in the amount of money you put in your shoe in terms of what will come to you then from doing that?
-
-[01:52:40] Caller 17:  
-Well, yes, sir. I did because usually I find people lose pennies for some reason. I don't know why they don't lose more, but they lose pennies.
-
-[01:52:48] Art Bell:  
-Well, I tell you one reason people don't even pick up pennies. It's come to the stage now where a penny is worth so little that if it's on the ground, people won't even bother to reach down and pick it up.
-
-[01:52:59] Caller 17:  
-Well, I do, and I try to put it in the right shoe.
-
-[01:53:02] Art Bell:  
-Yep. What I mean is, let's say you had 25¢ in your shoe, and then let's say on another day you had a $100 bill in your shoe. Would there be a difference in what they would bring?
-
-[01:53:18] Caller 17:  
-I believe it. Well, yes, from what I've experimented on the small change that I have, I know because now I haven't put a hundred dollar bill in there that would kindly, you know, rot out of there. But
-
-[01:53:30] Art Bell:  
-Well, a $100 bill, all things considered, would be easier to walk on than say 25¢.
-
-[01:53:35] Caller 17:  
-Yes, it would. But it seems like the money that I have placed in my shoe has been money that I found. Seems like just finding it kind of adds to the.
-
-[01:53:46] Art Bell:  
-I understand.
-
-[01:53:46] Caller 17:  
-The ability that it's going to happen. Like I found the dime and the nickel, and I thought, gosh, wonder what that's going to bring. And I got $300 unexpectedly within about two days.
-
-[01:53:58] Art Bell:  
-Totally cool.
-
-[01:53:59] Caller 17:  
-Fifteen and fifteen is thirty.
-
-[01:54:01] Art Bell:  
-Like bank error in your favor, like in Monopoly. All right, thank you very much. That's pretty cool. I'm going to have to give that a try. Have any of the rest of you ever done that? You find money, change, small change, pennies even, and put it in your right shoe, and then within a day or two, money will come to you through somewhat you know unexpected way. Somebody will hand you money, bank error in your favor, whatever. You will make money. I've always had a thing about pennies, and I always, always, always pick them up. Very important to me. I feel as though if I ever leave a penny, I know this is you know very superstitious, but if I ever leave a penny, I think that I will have terrible financial trouble, so I don't do it. I always pick up pennies. Wildcard line, you're on the air. Hi.
-
-[01:55:01] Caller 18 (Steve):  
-Yes.
-
-[01:55:02] Art Bell:  
-Good morning.
-
-[01:55:03] Caller 18 (Steve):  
-Good morning, Mr. Bell. It's an honor to speak to you and welcome back from your trip from Egypt. This is Steve.
-
-[01:55:08] Art Bell:  
-Hi, Steve.
-
-[01:55:09] Caller 18 (Steve):  
-From the Area 51 line and the MIB line and all that.
-
-[01:55:13] Art Bell:  
-Oh, that's Steve. Yes.
-
-[01:55:14] Caller 18 (Steve):  
-I got a new phone. How do you like it? A lot better than the old one.
-
-[01:55:17] Art Bell:  
-Oh, Steve, it is superb.
-
-[01:55:20] Caller 18 (Steve):  
-Thank you. I've been ordered to return tonight and actually defend David John Oates.
-
-[01:55:27] Art Bell:  
-Really?
-
-[01:55:28] Caller 18 (Steve):  
-Yeah, the earlier caller. And actually, I do agree. I would like to defend David Oates, but first, I think I need to apologize for what I said in reverse about him being a rotten schmuck. So sorry, David. Oh,
-
-[01:55:40] Art Bell:  
-That's right. People can't control what they say in reverse.
-
-[01:55:44] Caller 18 (Steve):  
-I know that, but I, you and I were talking about the NASA PR men, and I was thinking about them.
-
-[01:55:50] Art Bell:  
-Yeah.
-
-[01:55:51] Caller 18 (Steve):  
-So I think I was talking about them.
-
-[01:55:54] Art Bell:  
-That could be.
-
-[01:55:55] Caller 18 (Steve):  
-And you know where there was the other reversal where I said I beef it up. Yeah. That was the security at Area 51. I was thinking about.
-
-[01:56:02] Art Bell:  
-Ah.
-
-[01:56:04] Caller 18 (Steve):  
-And where I said I make it up at the beginning, I was talking about my name. I was going to use Richard Charles Hoagland's first two names and call myself Ricardo Carlos.
-
-[01:56:13] Art Bell:  
-Yes.
-
-[01:56:13] Caller 18 (Steve):  
-But I couldn't get the Spanish accent right.
-
-[01:56:15] Art Bell:  
-I see.
-
-[01:56:16] Caller 18 (Steve):  
-And stole my life reversal, you know, the men in black.
-
-[01:56:22] Art Bell:  
-Yes.
-
-[01:56:22] Caller 18 (Steve):  
-I was thinking about the women in black. See, I tell the men in black what to do, but the women in black tell me what to do. And I was thinking about that. That's what I meant by stole my life. I bet you're interested in find the script.
-
-[01:56:37] Art Bell:  
-Vaguely.
-
-[01:56:38] Caller 18 (Steve):  
-Mm-hmm. Find the script, the reversal. It was on the other side of the room, and I didn't have it with me. And he had one reversal, David did it. Said I'm arrogant.
-
-[01:56:47] Art Bell:  
-Mm-hmm.
-
-[01:56:48] Caller 18 (Steve):  
-But I was actually thinking in my mind it was near the end of the call. I was thinking I'm going to have to be on the air again.
-
-[01:56:55] Art Bell:  
-Mm-hmm.
-
-[01:56:55] Caller 18 (Steve):  
-And that's why that happened like that. And he said on another reversal that I pierced a big enemy.
-
-[01:57:00] Art Bell:  
-Mm-hmm.
-
-[01:57:01] Caller 18 (Steve):  
-But that was actually me saying I fear it's the big enemy. And I also can tell you why you were knocked off the air that night.
-
-[01:57:14] Art Bell:  
-Why?
-
-[01:57:14] Caller 18 (Steve):  
-You were knocked off the air by the Supreme Commandant.
-
-[01:57:17] Art Bell:  
-Of what?
-
-[01:57:20] Caller 18 (Steve):  
-Of the Pleiadian Alliance. She told me all about it and showed me a 3D image of the caller called David from Philadelphia, who should have sent you a package by now. And
-
-[01:57:33] Art Bell:  
-Not that I know of.
-
-[01:57:35] Caller 18 (Steve):  
-And well, he will. And he believes it's a hoax now, but he doesn't realize that he has been forced to believe that he hoax the call. But it was the call was timed. His call. He was forced to time his call to when she blacked out the satellite, so that it would create more credibility.
-
-[01:57:58] Art Bell:  
-So it was definitely a she who did it.
-
-[01:58:01] Caller 18 (Steve):  
-Yes, yes, and she wanted me to tell you about Ed Dames and his explanation for the lights over Phoenix.
-
-[01:58:08] Art Bell:  
-Yes.
-
-[01:58:09] Caller 18 (Steve):  
-Since Ed Dames has been in the government since the time he's left, the government's got new and more advanced remote viewers, and they're so advanced that the government dispatched them out to Phoenix on the day they knew that Ed Dames and associates would be remote viewing to find out what the lights were. And these new government advanced remote viewers were able to project images of industrial infrared lasers intersecting each other into the minds of Ed Dames and his associates to cause him and to break the belief barrier and cause him to believe that's what caused the lights.
-
-[01:58:41] Art Bell:  
-You're telling me that Ed Dames was remotely influenced?
-
-[01:58:45] Caller 18 (Steve):  
-He was remotely programmed, and I've got all the documents here. I can explain who did it and how, and I can even tell you something about Bill Clinton visiting South America and how he visited those military families down there.
-
-[01:58:58] Art Bell:  
-All right, well we'll have to hold it there. We're at the top of the hour. Thanks for all of that info, and we'll have to check with Ed and see what he thinks. We'll be right back. Stay right where you are.
-
-[02:00:22] Art Bell:  
-Good morning, everybody. It's great to be here. We're doing a weird person night, and for that reason, I've got a special weird person line. And I should not forget that if you want to call us from anywhere overseas, from London, from Australia, from New Zealand, from anywhere in Europe, from South America, we've got a toll free line, a international toll free line. It will not cost you anything. So if you're sitting there listening to a real audio right now from Audionet in Dallas. Those good people. Anywhere in the world, you can call us by getting hold of the AT&T operator, or getting the AT&T USA direct country code for your country, and then dialing 800-893-0903. That's 800-893-0903. I'm always forgetting to read that. On my weird line, you're on the air. Hello.
-
-[02:01:35] Caller 19:  
-Hi, Art.
-
-[02:01:35] Art Bell:  
-Hello. Where are you?
-
-[02:01:37] Caller 19:  
-In Alabama, actually.
-
-[02:01:39] Art Bell:  
-Alabama. All right.
-
-[02:01:40] Caller 19:  
-Kind of transplanted from Pennsylvania, but I like to eat paste.
-
-[02:01:47] Art Bell:  
-Come again.
-
-[02:01:48] Caller 19:  
-Paste.
-
-[02:01:49] Art Bell:  
-Paste. You mean like Elmer's glue? That kind of paste?
-
-[02:01:51] Caller 19:  
-Yeah. I ate paste when I was a little kid.
-
-[02:01:55] Art Bell:  
-Yeah.
-
-[02:01:56] Caller 19:  
-First grade. Do you ever have like you like roll them up in your palm and make the like peel and skin off your hand, right?
-
-[02:02:03] Art Bell:  
-Now you're talking about superglue.
-
-[02:02:06] Caller 19:  
-No, not superglue, because that stuff sticks your fingers together. I mean, like.
-
-[02:02:10] Art Bell:  
-Well, I mean, you said peel the skin off your hand.
-
-[02:02:14] Caller 19:  
-Oh yeah. Well, no, no, no, not literally peel the skin off your hand. But you take the Elmer's white glue.
-
-[02:02:19] Art Bell:  
-Yeah.
-
-[02:02:19] Caller 19:  
-And you put it on your hand and you let it dry.
-
-[02:02:21] Art Bell:  
-Yeah.
-
-[02:02:22] Caller 19:  
-And then when you peel it off, it looks like your skin.
-
-[02:02:26] Art Bell:  
-Yeah. And you would eat that?
-
-[02:02:30] Caller 19:  
-Yeah. That or like the kind of sticky, stinky stuff that smells kind of funny. Like in art class when you're a little kid, it's kind of white, but I don't.
-
-[02:02:42] Art Bell:  
-How much of it did you eat?
-
-[02:02:46] Caller 19:  
-Whenever, well, actually, whenever I got the chance.
-
-[02:02:49] Art Bell:  
-Really? I mean, is that the sort of thing you've got to develop a taste for, or did you naturally, you know? I mean, how did it start? Did you like casually lick your hand one day and say, "Ooh, that's good"?
-
-[02:02:59] Caller 19:  
-I don't know. It's. I always thought that when I was a little kid, it smelled kind of good and it tastes a little sweet. It's I don't know if it just starts from enjoying playing with it.
-
-[02:03:14] Art Bell:  
-Yeah.
-
-[02:03:15] Caller 19:  
-You know, but it always it's got a nice kind of sweet kind of taste to it. It's like a candy kind of thing, and I don't know. I always just kind of enjoyed it. I mean, I don't know how actually.
-
-[02:03:26] Art Bell:  
-How much of it do you actually think you might have consumed?
-
-[02:03:30] Caller 19:  
-In my lifetime. Well, yeah.
-
-[02:03:34] Art Bell:  
-I mean, if we're talking about your average Elmer's glue bottle.
-
-[02:03:40] Caller 19:  
-Okay, well, I don't know. I think like from like a because actually the first time you know you really come in contact with it is like when you're like in first grade or second grade, right?
-
-[02:03:51] Art Bell:  
-Right.
-
-[02:03:52] Caller 19:  
-And I think when I really got interested in it a little bit, if I get the chance now, you know, I'll kind of take a little bit of a lick of it.
-
-[02:04:04] Art Bell:  
-Yeah.
-
-[02:04:05] Caller 19:  
-But I mean, it's not like when I was a kid.
-
-[02:04:07] Art Bell:  
-So it's like you don't feast on it now.
-
-[02:04:09] Caller 19:  
-No, no.
-
-[02:04:11] Art Bell:  
-But you did when you were young.
-
-[02:04:12] Caller 19:  
-But I haven't had it. Yeah. Oh, absolutely. But I mean,
-
-[02:04:15] Art Bell:  
-Did anybody, your teachers, your mother, your father, anybody ever talk to you about it?
-
-[02:04:21] Caller 19:  
-No, it wasn't like a mom or dad kind of at the house thing. It was more of an in-class, like Wednesday art class kind of thing.
-
-[02:04:30] Art Bell:  
-Sure, when they'd give you glue and you'd be all right. Well, do were there any effects that you suffered or enjoyed from this? In other words, as the glue passed through your system,
-
-[02:04:42] Caller 19:  
-I don't really think so. Except for, like I said, I don't know. I don't know how weird this is, but I mean, I'm not necessarily embarrassed about it by it now. You know?
-
-[02:04:54] Art Bell:  
-No, it's all right. I you know what I used to eat?
-
-[02:04:57] Caller 19:  
-What
-
-[02:04:57] Art Bell:  
-Erasers?
-
-[02:04:58] Caller 19:  
-Erasers?
-
-[02:04:59] Art Bell:  
-Yeah.
-
-[02:05:00] Caller 19:  
-The pink kind.
-
-[02:05:01] Art Bell:  
-Well, the you know like the erasers on the end of a pencil.
-
-[02:05:04] Caller 19:  
-Right.
-
-[02:05:05] Art Bell:  
-I always thought they tasted reasonably decent.
-
-[02:05:07] Caller 19:  
-Well, there's a kind that it's about like an inch and well, it's about three quarters of an inch wide, about two inches long. It's called a Pink Pearl. You know what kind that is?
-
-[02:05:18] Art Bell:  
-Yeah, I wouldn't eat that.
-
-[02:05:19] Caller 19:  
-You.
-
-[02:05:20] Art Bell:  
-That's too much.
-
-[02:05:21] Caller 19:  
-No, it's good though.
-
-[02:05:21] Art Bell:  
-Well, yeah, but it's well anyway. So you ate glue?
-
-[02:05:26] Caller 19:  
-Yeah, absolutely paste. It's not exactly glue. It's it. Well, it is glue, but I don't mean like in the rubber cement kind of way.
-
-[02:05:34] Art Bell:  
-Yeah.
-
-[02:05:34] Caller 19:  
-Not the kind that you get on the brush, but I mean the paste that comes. It's a specific kind. Elmer's makes it, and when you open it up, it has a paddle inside, like a little thin kind of plastic. Sure. You know what I mean?
-
-[02:05:48] Art Bell:  
-Sure, of course I remember it.
-
-[02:05:50] Caller 19:  
-It was, I don't know, it's kind of tasty.
-
-[02:05:54] Art Bell:  
-Well, all right.
-
-[02:05:56] Caller 19:  
-I don't know if that's weird or not.
-
-[02:05:57] Art Bell:  
-I don't know. It may even have nutritional value, for all I know.
-
-[02:06:01] Caller 19:  
-I have absolutely no idea.
-
-[02:06:02] Art Bell:  
-All right. How old are you now?
-
-[02:06:05] Caller 19:  
-25\.
-
-[02:06:06] Art Bell:  
-25\.
-
-[02:06:06] Caller 19:  
-Yeah.
-
-[02:06:07] Art Bell:  
-It may be that you don't naturally eliminate it, and one day when you have not had enough liquids, the paste will solidify and glue you shut.
-
-[02:06:18] Caller 19:  
-Well, I had to have my appendix out in March. I don't know. I kind of wonder if that had anything to do with it. Either that or chewing bubble gum.
-
-[02:06:29] Art Bell:  
-Yeah, a lot of people swallow bubble gum. That's not good. All right. Well, listen. Thank you very much. Thank you. You definitely qualify as in there. He eats paste. Now, as an adult, he does not consume large quantities as he did earlier, but rather takes an occasional lick. On my international line, you are on the air. Good morning.
-
-[02:06:50] Caller 20 (Larry):  
-Good morning, Art.
-
-[02:06:51] Art Bell:  
-Where are you? Hello. Hello.
-
-[02:06:54] Caller 20 (Larry):  
-Yeah. Okay. Hey, welcome back.
-
-[02:06:56] Art Bell:  
-Well, thank you. Where are you?
-
-[02:06:58] Caller 20 (Larry):  
-From Kamloops, British Columbia.
-
-[02:07:00] Art Bell:  
-All right.
-
-[02:07:01] Caller 20 (Larry):  
-Larry.
-
-[02:07:01] Art Bell:  
-Yes, Larry.
-
-[02:07:02] Caller 20 (Larry):  
-Yes. While you were away, there was an item that made the national news here in Canada on the other CBC network about two amateur inventors in it was either Rockland, Quebec, or Rock Island, Quebec.
-
-[02:07:16] Art Bell:  
-Yes.
-
-[02:07:17] Caller 20 (Larry):  
-Who claimed that they came up with a device that attaches onto a conventional car engine and produces no emissions. Pretty bold claim.
-
-[02:07:30] Art Bell:  
-I should say. Now, where are these guys now?
-
-[02:07:33] Caller 20 (Larry):  
-Well, this was big news for two or three days in the media up here, and then nothing since.
-
-[02:07:39] Art Bell:  
-That's always the way it is.
-
-[02:07:42] Caller 20 (Larry):  
-They claimed they had a Toyota or something running in a garage for twenty four hours with emissions equipment hooked up to it, and that it gave off no emissions. This, if this is true, this is something that's a win win for environmentalists and oil companies.
-
-[02:07:56] Art Bell:  
-Well, you know why you haven't heard anything else, though, don't you?
-
-[02:07:59] Caller 20 (Larry):  
-Well, I can imagine the old 100-mile-per-gallon carburetor.
-
-[02:08:03] Art Bell:  
-You got it. The oil companies have dungeons, and people like that are in dungeons.
-
-[02:08:11] Caller 20 (Larry):  
-Well, they claim that they have been inundated with calls from every conceivable oil, gas, other interested parties.
-
-[02:08:19] Art Bell:  
-If you had to guess, do you think they're still alive?
-
-[02:08:21] Caller 20 (Larry):  
-Well, I would certainly hope so, but this was a prominent story in the news up here, and then it lasted three days, and I've heard nothing since.
-
-[02:08:31] Art Bell:  
-Mm-hmm. Well.
-
-[02:08:32] Caller 20 (Larry):  
-So you might want to keep your ear to the ground to hear if you hear any more on this.
-
-[02:08:36] Art Bell:  
-Well, you're in Canada, right?
-
-[02:08:38] Caller 20 (Larry):  
-Yeah. Well, I'd like to. I'm going to contact the CBC myself to try and find out if they have any more information on it.
-
-[02:08:43] Art Bell:  
-If you can get me a number, if you can.
-
-[02:08:45] Caller 20 (Larry):  
-I have your fax number.
-
-[02:08:47] Art Bell:  
-You have their fax number?
-
-[02:08:48] Caller 20 (Larry):  
-No, I have your fax number.
-
-[02:08:49] Art Bell:  
-Oh, my fax number. Okay, then.
-
-[02:08:50] Caller 20 (Larry):  
-I can send you the information if I find something.
-
-[02:08:52] Art Bell:  
-I said to me, and I will immediately follow up.
-
-[02:08:55] Caller 20 (Larry):  
-I thought you'd be interested in this story.
-
-[02:08:56] Art Bell:  
-Of course, I would even be willing to interview them from an oil company dungeon.
-
-[02:09:05] Caller 20 (Larry):  
-All right, well, I'll do a little digging and see if I can come up with any more information. And if anybody else listening knows any more about it, you know, call in.
-
-[02:09:12] Art Bell:  
-All right,
-
-[02:09:13] Caller 20 (Larry):  
-All right, Art.
-
-[02:09:14] Art Bell:  
-That's cool. Thank you very much. Sure, of course, I would interview somebody like that, or a pair of somebody's like that. But I fear for their safety, particularly in view of the fact that there has been no follow up. First time caller line, no, actually weird line. You're on the air. Hello.
-
-[02:09:34] Caller 21:  
-Well, hello, Art. Let me turn off the radio.
-
-[02:09:35] Art Bell:  
-Yes, oh yes, please.
-
-[02:09:36] Caller 21:  
-Thank you.
-
-[02:09:37] Art Bell:  
-Do that.
-
-[02:09:37] Caller 21:  
-Been enjoying it, and I'm so glad you're back. I missed you a lot.
-
-[02:09:41] Art Bell:  
-Well, I missed being here. Believe me.
-
-[02:09:43] Caller 21:  
-I'm weird because I've had these strange, strange and psychic experiences in my life, and I don't know how weird you think they are, but they seem to have fallen into three or four categories.
-
-[02:09:54] Art Bell:  
-Like what?
-
-[02:09:55] Caller 21:  
-Well, okay, the categories are like whatever happened, a couple of past lives that I learned about when I was a kid, and you got to understand I'm 54 years old, and this is just this is not just a hoot, but I really believe this about myself, but in retrospect, these were past life experiences, and then I went through a period of some you know like out of body type visioning things that turned out to happen, and then there's a spiritual nature, and there was a couple of prophetic dreams, and I don't know. I felt strange about it all my life,
-
-[02:10:34] Art Bell:  
-And I don't think that's weird.
-
-[02:10:38] Caller 21:  
-It's not.
-
-[02:10:38] Art Bell:  
-No. Well,
-
-[02:10:39] Caller 21:  
-I just. Well,
-
-[02:10:41] Art Bell:  
-I mean, not at least not in the context of my program. Well, that's the norm.
-
-[02:10:46] Caller 21:  
-Actually,
-
-[02:10:47] Art Bell:  
-I. Now, people who eat glue, swallow rocks, collect toenails, that's weird.
-
-[02:10:53] Caller 21:  
-That's weird. That's weird. That toenail thing there, that was a real kick to me.
-
-[02:10:58] Art Bell:  
-Can you imagine an entire coffee can full of toenails?
-
-[02:11:03] Caller 21:  
-I just wonder, you know, if that might not be a pollution problem in relation to ship releasing mass amounts of athlete's foot into the atmosphere.
-
-[02:11:12] Art Bell:  
-Oh my God! I never thought about that.
-
-[02:11:14] Caller 21:  
-I hope he keeps it closed.
-
-[02:11:18] Art Bell:  
-You mean with the plastic lid on?
-
-[02:11:19] Caller 21:  
-Yeah, well, sealed with wax, preferably, you know.
-
-[02:11:22] Art Bell:  
-All right, thank you very much. No psychic experiences cannot be considered weird on this program. They are the norm. Weird are some of the other things that we've heard about this morning. On my weird line, you're on the air. Good morning.
-
-[02:11:39] Caller 22 (Sachidananda):  
-Good morning, Art. How are you doing?
-
-[02:11:41] Art Bell:  
-All right. Where are you?
-
-[02:11:42] Caller 22 (Sachidananda):  
-I'm calling from San Jose, California.
-
-[02:11:44] Art Bell:  
-Okay.
-
-[02:11:45] Caller 22 (Sachidananda):  
-KSFO country.
-
-[02:11:46] Art Bell:  
-Yes, sir.
-
-[02:11:47] Caller 22 (Sachidananda):  
-And glad to hear you back from Egypt. Hope you had a good time.
-
-[02:11:51] Art Bell:  
-I did.
-
-[02:11:52] Caller 22 (Sachidananda):  
-And the reason I'm calling is, the reason is, I am none other than the great Sachidananda.
-
-[02:11:58] Art Bell:  
-The what?
-
-[02:11:59] Caller 22 (Sachidananda):  
-The great Sachidananda.
-
-[02:12:01] Art Bell:  
-What is that?
-
-[02:12:02] Caller 22 (Sachidananda):  
-Well, I am a master in the Great White Brotherhood.
-
-[02:12:07] Art Bell:  
-Great White Brotherhood?
-
-[02:12:09] Caller 22 (Sachidananda):  
-Yeah, you haven't heard of that?
-
-[02:12:11] Art Bell:  
-Is that like some sort of racist thing?
-
-[02:12:13] Caller 22 (Sachidananda):  
-No, no, no, no, no. It's got nothing to do with that.
-
-[02:12:16] Art Bell:  
-Well, it sounds that way. I mean, Great White Brotherhood.
-
-[02:12:19] Caller 22 (Sachidananda):  
-Well, white in this case refers to the light.
-
-[02:12:22] Art Bell:  
-Oh. Okay, then why don't you call it the Great Light Brotherhood?
-
-[02:12:28] Caller 22 (Sachidananda):  
-Well, that's another good name for it. Actually, I'd take that suggestion. The important thing is whatever people feel that means. You know, that means the right thing, not what the words are.
-
-[02:12:36] Art Bell:  
-Are you like an offshoot of the Trilateral Commission?
-
-[02:12:39] Caller 22 (Sachidananda):  
-No, in fact, we're the reverse. The Trilateral Commission is a member of what we call the False Illuminati, the Eye on the Pyramid, but we are the Pyramid in the Eye.
-
-[02:12:48] Art Bell:  
-Wait a minute! You're the Pyramid in the Eye?
-
-[02:12:52] Caller 22 (Sachidananda):  
-That's right. There's two ways of looking at reality.
-
-[02:12:55] Art Bell:  
-Uh huh.
-
-[02:12:55] Caller 22 (Sachidananda):  
-Right? Either you feel that your being is contained within a physical reality, which is the literally the Eye in the Pyramid, which is probably what you were when you went off to Egypt, right? You were the Eye inside the Pyramid.
-
-[02:13:07] Art Bell:  
-I was the Eyes in the Pyramid.
-
-[02:13:08] Caller 22 (Sachidananda):  
-Ah.
-
-[02:13:09] Art Bell:  
-I was even in the sarcophagus. Really cool. I've got a picture on the website.
-
-[02:13:14] Caller 22 (Sachidananda):  
-You know, I haven't gotten to that yet. I've got it.
-
-[02:13:16] Art Bell:  
-As a matter of fact, now I'm glad you mentioned that. Do you mind if I take a second out to tell everybody about something?
-
-[02:13:20] Caller 22 (Sachidananda):  
-I'd be delighted.
-
-[02:13:21] Art Bell:  
-There was a UFO that appeared over Las Vegas this last Friday, and I received a whole bunch of faxes and email about it. And finally, somebody sent me a photograph taken from a video shot of what appeared over Las Vegas, and it's on my website right now. And thank you for reminding me. So anybody who wants to see, yeah, right. Anybody who wants to see what appeared over Las Vegas, it's at `www.artbell.com`. Thank you. Oh, you're welcome.
-
-[02:13:51] Caller 22 (Sachidananda):  
-Anyway, so you know the sarcophagus figures into this thing because you see the pyramid was an initiation place to show people that to transcend from becoming the consciousness, the being trapped within inside physical reality, to get them to so more or less die, and when they die, not literally but figuratively, and when they died, they realized that all of physical reality is contained within consciousness. Actually, the reverse. That's what I mean by the pyramid in the eye.
-
-[02:14:24] Art Bell:  
-How many people are in this? I presume it is a secret brotherhood.
-
-[02:14:29] Caller 22 (Sachidananda):  
-Well, it's it is a secret brotherhood, but it's not secret by virtue of the fact that we don't tell anybody. It's mostly secret by the fact that nobody will believe you when you tell them. That's what makes it so weird in the context of today.
-
-[02:14:40] Art Bell:  
-See now, that's exactly how the Trilateral Commission flourishes.
-
-[02:14:44] Caller 22 (Sachidananda):  
-Well, the darkness always tries to emulate the light.
-
-[02:14:47] Art Bell:  
-Wow. But I mean, in a lot of ways, though your goals may be different, you sound a lot alike.
-
-[02:14:55] Caller 22 (Sachidananda):  
-Well, that's because the best disguise for the devil is as God, right?
-
-[02:15:00] Art Bell:  
-So you consider well. I'm sure the people in the Trilateral Commission consider themselves to be light beings.
-
-[02:15:05] Caller 22 (Sachidananda):  
-They do, but here's one difference. You can always tell them, Art, which is they will always try to trap and control people and take away their freedom. We in the Great Light Brotherhood, taking your suggestion, will always try to bring people to themselves. Like I'm not a guru. I may be a master, but I'm not a guru. I would never ask anybody to follow me because you know what? You know this. Everyone recognizes the truth for itself when they hear it. Everyone always makes the judgment of truth by themselves.
-
-[02:15:33] Art Bell:  
-Do you guys have like secret ceremonies and secret handshakes and stuff?
-
-[02:15:37] Caller 22 (Sachidananda):  
-Sometimes you know. Sometimes you know, sometimes people get together, but not really. It's not really a brotherhood in the physical sense that we get together with meetings or whatever. But we know each other when we encounter each other, and we talk to each other, and we recognize the hallmarks.
-
-[02:15:50] Art Bell:  
-Okay, how would you recognize another brother?
-
-[02:15:54] Caller 22 (Sachidananda):  
-Well, one way to do it would be to talk to them for a while, and if they tell me the great secret, the last secret, which is there's only one consciousness in the universe, not many, then I know right away that it's a brother. Yes.
-
-[02:16:10] Art Bell:  
-Okay. Well, that's cool. Thank you.
-
-[02:16:12] Caller 22 (Sachidananda):  
-That weird?
-
-[02:16:13] Art Bell:  
-Yeah, that's weird. Take care.
-
-[02:16:16] Caller 22 (Sachidananda):  
-You too, Ike.
-
-[02:16:17] Art Bell:  
-Bye. You know what you're hearing here? This is Cusco. It's from Apurimac III, and guess what the name of this cut is? It's called Pahrump, Big Water. Now I ask you, is that cool or what? Pahrump, Big Water, from Apurimac III by Cusco, honoring my little town.
-
-[02:18:37] Art Bell:  
-Here I am indeed, and we are doing what's called a weird line tonight. I'm doing this in preparation for becoming a judge. To be a judge, because Strange Universe is going to have a contest to find the weirdest person in the world, and I already have several obvious contestants this morning, don't I? So I can see this is going to be fun. No question about it. Here's a fax from somebody. Hi, Art. Just about everybody I know, including myself, thinks I'm weird. For example, my favorite desert dish, excuse me, dessert, is a vanilla ice cream with a rich topping of Pepto-Bismol and a couple of slices of pickle. Come on! I also prefer to drive my car in reverse rather than forward, and with deflated tires. What do you think of that? Regards from Merrick in Vancouver, B.C. You drive your car in reverse with deflated tires? Definitely abnormal. On my weird line, you're on the air. Good morning.
-
-[02:19:56] Caller 23:  
-Hi, Art.
-
-[02:19:58] Art Bell:  
-Hello there.
-
-[02:20:00] Caller 23:  
-That one broke me up. I'm so sorry. Yeah, I learned to do something a long time ago, and I talked you off air a little bit. Anyway, I can separate traffic. Okay, And what I do is, this is Los Angeles. Listeners are on now. You can
-
-[02:20:15] Art Bell:  
-Set, oh, of course, you can separate traffic.
-
-[02:20:18] Caller 23:  
-Yes. What I do is, is I learn to do this through a certain amount of meditation and incantation, and what I can do is I can separate them just by you meditate first, and you do this over a study of a period of time. And for the Los Angeles listeners, this will be important to them. Very. I used to work in Long Beach, and I used to go over to a San Pedro area, okay. And that 405 over there is about oh ten lanes wide anyway, and I was in a hurry always because I worked the night shift.
-
-[02:20:49] Art Bell:  
-Sure.
-
-[02:20:50] Caller 23:  
-And the traffic would just get out of my way, just get out of my way. And when I go past a car, as an example, when I'm driving, let's say up to Santa Barbara, when I used to do that. Now, because I live in the Oregon Coast at this moment, but anyway, what I do is I get up near a car, and they always pull back because I'm thinking that they're thinking that I am going faster than them, and the truth of the matter is I'm not. And what they do is they back off their throttle, and I go right past them. And I'll tell you what, it works ninety percent of the time.
-
-[02:21:20] Art Bell:  
-So you induce in them,
-
-[02:21:22] Caller 23:  
-You bet,
-
-[02:21:24] Art Bell:  
-A feeling that that you are really, really going fast, and they need to get out of your
-
-[02:21:28] Caller 23:  
-Way. Absolutely. And the thing is, I stopped doing this, and these your L.A. listeners will be able to verify this. For the last four or five years, I lived in Los Angeles, which is in the late seventies and early eighties, there was eight shootings on the four hundred five.
-
-[02:21:46] Art Bell:  
-You don't think you were responsible, do you?
-
-[02:21:48] Caller 23:  
-No, no, no. I'm not responsible, but I thought that maybe if I did this kind of thing and people didn't know it was going on, they might take a shot at me. But there's a better one than that. Now this one is a little different, but it comes out the same. I can stop the rain. Now, here is the kicker to that. I had this is done through emotion. Now I won't say this is. You can stop rain. Yes, I've done it. I had. Well,
-
-[02:22:14] Art Bell:  
-Then you are the answer to that famous question posed by Creedence Clearwater Revival.
-
-[02:22:18] Caller 23:  
-No, I'm gonna. But
-
-[02:22:19] Art Bell:  
-Remember that who'll stop the rain?
-
-[02:22:21] Caller 23:  
-I'll tell you what I could demonstrate it to you if you give me a reason to. Now this was the reason.
-
-[02:22:26] Art Bell:  
-Well, it doesn't rain enough here to make a good demonstration, but
-
-[02:22:31] Caller 23:  
-No, I seriously did this, and I have a. Why I say I have 125 witnesses or thereabouts is I had a dear, dear friend that died. I felt prematurely, and I was very, very upset. And his wife, which was a dear friend of mine also, was very upset. And it was a rainy, rainy day that they buried him.
-
-[02:22:52] Art Bell:  
-Okay, sure.
-
-[02:22:54] Caller 23:  
-And the thing is, is I walked her back to the car, the poor lady. Okay, so I did that. The widow. And the thing yes, and the thing is, is I felt so bad, and the thing is, I felt bad through the funeral because this was an outdoor funeral because they didn't have the money. Art, it really was sad for me. Still sad. Anyway. And what I did is, I talked to call it God if you wish, but I wanted the rain to stop. I didn't want it to rain on her. He didn't matter, and so I knelt by her on in the car in the you know limousine and so forth. And during that period of time, it had stopped raining, and I've done this twice, and it was all over an emotional response from me, which is not the same as the parting of traffic. This was an emotional thing.
-
-[02:23:44] Art Bell:  
-I understand now.
-
-[02:23:45] Caller 23:  
-So I think I have the power to do it
-
-[02:23:48] Art Bell:  
-Because well, this is a hell of a year for you because there is El Nino. You know what that is?
-
-[02:23:53] Caller 23:  
-Yeah, you bet I do. Hey, hey, when I can go off the pier and catch tuna, and they get a marlin in Seattle. See, I live right up. Well, you know what Coos Bay is? Of course, that's where I rain up there. Yeah, I live there. And the thing is, is we're getting fresh tuna right off the bay here. And the thing is, is tuna are usually 250 miles out. Okay, so that gives you an example of what's going on. And guess what? I live at a good position here, and I've been able to. There was a hurricane, a class two hurricane came over here, and it did very little damage. And I
-
-[02:24:29] Art Bell:  
-And you take credit for that?
-
-[02:24:31] Caller 23:  
-No, no, no, I don't. No, no, no, no, no. Oh, yeah, get it straight. I take credit for this house that I live in not to be damaged.
-
-[02:24:39] Art Bell:  
-I see.
-
-[02:24:39] Caller 23:  
-Well,
-
-[02:24:40] Art Bell:  
-So in other words, you can have a personal localized effect.
-
-[02:24:43] Caller 23:  
-That is correct, and I wouldn't want to go any further than this. I am not God. I have a certain amount of power, and I got it through my teachings and my learning.
-
-[02:24:53] Art Bell:  
-Well, that is to most people a little godlike.
-
-[02:24:56] Caller 23:  
-Well, yeah. Well, I think we're all part of that one that is. Anyway, there is only one. By the way, I think you know that already.
-
-[02:25:03] Art Bell:  
-Well, I know, but there's a little piece of him in all of us. I think.
-
-[02:25:05] Caller 23:  
-I do believe that it's called it's. It's a thing. I run a little group here, and I call it the Church of I Am, and what it means I Am God, and what I Am God means is not an egotistical position.
-
-[02:25:19] Art Bell:  
-Am I also tax exempt?
-
-[02:25:23] Caller 23:  
-If you wish to be. All right.
-
-[02:25:24] Art Bell:  
-I don't know. I've got to run, sir. I appreciate your call, and I appreciate your ability be able to stop the rain. That's cool. I would like to see that demonstrated, particularly on you know, like one of those steady rainy days where you know it's going to rain all day long. We get very few of them in the desert, but I would love to see a demonstration of that. Good morning. You're on my weird line and on the air.
-
-[02:25:53] Caller 24:  
-Good morning, Mister Bell.
-
-[02:25:54] Art Bell:  
-Hi.
-
-[02:25:55] Caller 24:  
-It's a pleasure listening to a program, but I might qualify for the category that you've stated.
-
-[02:26:00] Art Bell:  
-You are.
-
-[02:26:01] Caller 24:  
-I might possibly call it qualify.
-
-[02:26:03] Art Bell:  
-In what way?
-
-[02:26:04] Caller 24:  
-I'm the only individual, so far as I know, in the world that has a system that I designed that's keeping me alive. An off-the-shelf hardware. I am totally 100% dependent upon pacemaker technology.
-
-[02:26:18] Art Bell:  
-Yes. Well, there are many people with pacemakers.
-
-[02:26:21] Caller 24:  
-Oh, but that's not the story. The thing is that out of the million or so in this country of pacemakers, about 250,000 are totally dependent upon pacemakers.
-
-[02:26:33] Art Bell:  
-Yes.
-
-[02:26:33] Caller 24:  
-In other words, if one of the 50 or so parts, the component parts in the pacemaker, malfunctions,
-
-[02:26:38] Art Bell:  
-They're out. They're dead. They're dead. Yeah.
-
-[02:26:40] Caller 24:  
-So over the years, I had tried to come up with some means to find a way to build a redundancy system for those who are totally pacemaker dependent, such as myself. And I finally was able to do this in 1983. I had the system implanted, and since that time, the system has kept me alive. And when one event, when two pacemakers malfunctioned, and they malfunctioned in such a manner they were firing intermittently to keep the heart going.
-
-[02:27:08] Art Bell:  
-Bad news.
-
-[02:27:09] Caller 24:  
-Bad news. So the point being is that I have just had my system rejuvenated, replaced. You might say for the third time, except that this second time or third time on the system, the physicians refused to go ahead because they couldn't understand why you would need more than one pacemaker.
-
-[02:27:27] Art Bell:  
-So your idea, what you've done is to put two pacemakers.
-
-[02:27:31] Caller 24:  
-This is correct. What I used off-the-shelf hardware, Art, and we put in one pacemaker that runs a steady rate. It's called VVI. Runs at let's say 80 beats. That's the primary power source. The secondary backup unit is set to kick in at 45. If the main pacemaker or the primary unit malfunctions or the lead should go bad,
-
-[02:27:58] Art Bell:  
-Yeah,
-
-[02:27:59] Caller 24:  
-And it drops down below when it once it hits 44, the backup unit comes on and kicks in. It will keep me alive long enough to get the main source replaced.
-
-[02:28:11] Art Bell:  
-I've got you. And you designed this yourself.
-
-[02:28:13] Caller 24:  
-Yes.
-
-[02:28:13] Art Bell:  
-Well, how did you get them to implant it into you?
-
-[02:28:15] Caller 24:  
-I had one heck of a time, right? You cannot imagine talking to physicians as an aerospace type is like talking to a brick wall. I had a very devil of a time getting this thing in. Right now, I've got the secondary backup as I'm looking at a possible failure on the leads in the near future, and I just came out of hospital where they refused to replace the second backup unit.
-
-[02:28:40] Art Bell:  
-I understand.
-
-[02:28:40] Caller 24:  
-And they had me under anesthesia. It's a sticky thing, but the really unfortunate thing is I have had this unit this system implanted, which is redundancy backups in aircraft. As you know, we have three backups. We had on the shuttle flights. We've got three power generators. The one flight, two of them failed.
-
-[02:29:00] Art Bell:  
-Sure.
-
-[02:29:01] Caller 24:  
-So it seems incredible that it is so difficult to get the medical profession to realize that it's not a medical necessity, as they say, in having two pulse generators. It's a matter of redundancy or safety.
-
-[02:29:16] Art Bell:  
-Well, you know, with a pacemaker, of course, you cannot get near strong RF fields.
-
-[02:29:21] Caller 24:  
-Well, they have pretty well shielded that out. They have they put a couple of Zeners in these things, which does shield them. I haven't had any problems.
-
-[02:29:29] Art Bell:  
-You're referring to Zener diodes, right?
-
-[02:29:31] Caller 24:  
-Yeah, right. I haven't had any problems. I've been in power generating plants, and I had no problems.
-
-[02:29:37] Art Bell:  
-Well, that's one thing, but an intense RF radio frequency field is something else again.
-
-[02:29:42] Caller 24:  
-Well, I imagine if you were in an MRI, it might shut you down.
-
-[02:29:45] Art Bell:  
-Oh, an MRI? That'd definitely do you.
-
-[02:29:47] Caller 24:  
-I think that might do it in. But the main thing is, as far as I know at this time, I'm the only person in the world with a redundant redundancy system. And it's a shame I can't get the word out.
-
-[02:29:58] Art Bell:  
-Well, try getting it through the FDA. Good luck.
-
-[02:30:02] Caller 24:  
-Exactly. Good luck. But I'd say that anyone that has a backup system for essentially total function of heart operation would be considered unusual.
-
-[02:30:11] Art Bell:  
-Okay, well, I wouldn't consider that weird, though. I would consider that to be a medical breakthrough. In other words, here is a man who has designed a backup that, once the heart rate, which is supposed to be maintained at eighty, drops to forty, the backup automatically kicks in, giving the doctors time to get another pacemaker in. He has designed his own backup system. Brilliant. On my weird line, you're on the air. Hello.
-
-[02:30:41] Caller 25 (Dan):  
-Good morning, Art. This is Dan in Virginia.
-
-[02:30:43] Art Bell:  
-Hi, Dan.
-
-[02:30:44] Caller 25 (Dan):  
-Welcome back. Thank you.
-
-[02:30:45] Art Bell:  
-Ah, it's good to be here.
-
-[02:30:46] Caller 25 (Dan):  
-I have a couple of questions. Before I get into the questions, there was something that happened last night. I was listening to WRC here in Washington, and within 30 minutes, right in the middle of your program, they start running this emergency test.
-
-[02:31:05] Art Bell:  
-Oh, yes. And stations are required to do that every so often.
-
-[02:31:11] Caller 25 (Dan):  
-Well, it's very unusual. Most of the time, when they do that kind of a test, they do it during a break, not in the middle of a program.
-
-[02:31:18] Art Bell:  
-Well, it depends. Now, some sometimes it is an automated deal, and it just runs when it is told to run.
-
-[02:31:25] Caller 25 (Dan):  
-I see. Okay. I was going to ask you while you were in the pyramid, did you have any unusual sensations or expanded consciousness while you were inside? Yes. Would you mind that?
-
-[02:31:41] Art Bell:  
-No, I will. Sure, I'll talk to you about it. All right. Please listen on the air there near our nation's capital. Yes, the answer is yes. And it occurred when I laid in the sarcophagus. There is actually a photograph of me laying in there. And let's see. How do I describe to you what I felt? I spoke words when I was lying in the sarcophagus, and there was a resonance that I did not just hear, but I felt in every part of my being. I'm going to describe this the best way I can. I guess I've been waiting for somebody to ask that question. In every bone, in every fiber of my being, I felt a resonance occurring as I simply spoke. I heard the resonance, but more than hearing it, I felt it. Now I don't know if this properly describes it, and I really, I just can't put the right words together to exactly describe to you what I felt, a deep, all-consuming resonance that I could feel in every fiber of my being, and that's the only way I can think of to describe it. And I have never in my life felt anything like that before. Now, it didn't lead to any out-of-body anything. However, given, for example, an entire night to go up there in the dark with nobody else present, and to be able to lie in that sarcophagus, I can imagine that much more would occur. So I've done the best I can. That's what I felt. It didn't take me to any strange place. I didn't have an out-of-body experience or anything like that. But I did absolutely feel a resonance that was everywhere. And that's insufficient. I'm sorry, I can't do better than that. But that's the best answer I can give. First time caller line, you're on the air. Hi.
-
-[02:34:04] Caller 26:  
-Yeah.
-
-[02:34:05] Art Bell:  
-Weird line, actually. Right. Are you weird?
-
-[02:34:09] Caller 26:  
-No. I was just talking about a carburetor. A carburetor? I heard on the radio a while ago, or at least I'm listening on the tape. I got a hundred mile an hour carburetor.
-
-[02:34:18] Art Bell:  
-Well, first of all, you've got your radio on. That's a no-no.
-
-[02:34:22] Caller 26:  
-Yeah.
-
-[02:34:23] Art Bell:  
-Yeah. Number two, no, we were not talking. Well, only in passing. There are a couple of guys who claim to have something real hot up in Canada, and I said, "You've still got your radio on." I got it off. You got it off now. It's the old 100-mile-per-gallon carburetor story, you know, that's locked up somewhere in oil company shelf.
-
-[02:34:44] Caller 26:  
-You know, there's a bunch of designs. There's like eight or ten designs for the as a vapor carburetor or a hundred mile carburetor. But I got one that's running on an engine. If you'd like to see it.
-
-[02:34:56] Art Bell:  
-Where?
-
-[02:34:57] Caller 26:  
-I live in Houston.
-
-[02:34:58] Art Bell:  
-So I'd have to come all the way to Texas.
-
-[02:35:00] Caller 26:  
-Well, I can bring it to you.
-
-[02:35:03] Art Bell:  
-Hundred miles a gallon, huh?
-
-[02:35:04] Caller 26:  
-Hundred miles a gallon.
-
-[02:35:05] Art Bell:  
-In what kind of car?
-
-[02:35:07] Caller 26:  
-Ah, it's on a 350 Chevrolet motor.
-
-[02:35:09] Art Bell:  
-Really?
-
-[02:35:10] Caller 26:  
-I've been using 350.
-
-[02:35:11] Art Bell:  
-Now that should be normally a gas hog.
-
-[02:35:14] Caller 26:  
-Yeah, well some there's different Chevrolets, different cubic inches. Some of them is you know bigger.
-
-[02:35:20] Art Bell:  
-And you have this?
-
-[02:35:21] Caller 26:  
-I have one.
-
-[02:35:22] Art Bell:  
-You have one?
-
-[02:35:23] Caller 26:  
-I have one sitting in my garage. I've been working on this stuff about 25 years.
-
-[02:35:27] Art Bell:  
-Do you have any idea what the oil companies would do to you if they caught you?
-
-[02:35:31] Caller 26:  
-Yeah, a friend of mine was Fisher. He lived in El Paso. He invented Michael Brown is selling them right now. The venturi travels up and down. And the he come up missing.
-
-[02:35:47] Art Bell:  
-Yeah. See, aren't you afraid of that?
-
-[02:35:51] Caller 26:  
-Well I got a shop and I got some pretty mean old boys that hang around. Mechanics, you know. So if they get me, they get me. But the information will be out there.
-
-[02:36:05] Art Bell:  
-Well, I'm sure that's what they all thought. I mean, you're not the only one who's done this,
-
-[02:36:09] Caller 26:  
-Right?
-
-[02:36:10] Art Bell:  
-According to history,
-
-[02:36:11] Caller 26:  
-Right? According to history, this system has been around for a long time. It was patent. You go to the patent office in 1932. It was the first vapor carburetor built.
-
-[02:36:20] Art Bell:  
-So you would what? You would drive it out here and show it to me?
-
-[02:36:24] Caller 26:  
-Right now, I got it on the stationary engine. I'm building a generator right now, so I can run it stationary. You should be welcome to fly in here, and I'll pick you up at the airport.
-
-[02:36:36] Art Bell:  
-Now I've got to go to Texas. Well, let me think about it. Send me some information on it. You never know. I might do it. Yeah, it'd make a good show.
-
-[02:36:50] Caller 26:  
-Ah, it would make a cool show. It's about. There's at least. I've got plans for at least seven different ones.
-
-[02:36:57] Art Bell:  
-All right. All right. I appreciate the call, sir. Thank you. West of the Rockies, you're on the air without much time. Hello. Hello. How you doing?
-
-[02:41:06] Caller 27 (Dave):  
-Hey, Art.
-
-[02:41:06] Art Bell:  
-Hi.
-
-[02:41:07] Caller 27 (Dave):  
-This is Dave. I'm calling you from Central Iowa.
-
-[02:41:09] Art Bell:  
-Iowa, yes, nation's heartland.
-
-[02:41:11] Caller 27 (Dave):  
-Gosh, when I was a little kid, there were these, I don't know if this was a dream or what, but it was constant, constantly happening to me. These creatures would come into my room.
-
-[02:41:24] Art Bell:  
-Really?
-
-[02:41:25] Caller 27 (Dave):  
-And I would refer to them as beeties.
-
-[02:41:27] Art Bell:  
-Beeties?
-
-[02:41:28] Caller 27 (Dave):  
-Yes, and they were tiny little, like three-foot-tall creatures with heads that looked like pickaxes, totally black-colored, like night black.
-
-[02:41:37] Art Bell:  
-Oh man!
-
-[02:41:39] Caller 27 (Dave):  
-But the thing that got to me was some of them had paper sacks with large, big black eyes. And like a few years ago, I saw that book cover of a book by, I think, Whitley Strieber.
-
-[02:41:53] Art Bell:  
-That's right. *Communion*.
-
-[02:41:55] Caller 27 (Dave):  
-Yes, and
-
-[02:41:57] Art Bell:  
-And you recognize them?
-
-[02:41:58] Caller 27 (Dave):  
-And vaguely, yes. I don't know if that's what it was, but it scared the heck out of me. I don't know if that's what it was, but like these things would come into my room at night.
-
-[02:42:08] Art Bell:  
-And do what?
-
-[02:42:09] Caller 27 (Dave):  
-Well, surround me and make this weird noise. It was kind of like a kind of, but like it was all out of sync. There was like a lot of them.
-
-[02:42:17] Art Bell:  
-Let me hear that again.
-
-[02:42:19] Caller 27 (Dave):  
-It was like a kind of like a weird like breathing through your teeth noise.
-
-[02:42:24] Art Bell:  
-Oh man.
-
-[02:42:25] Caller 27 (Dave):  
-But some of it sounded like kind of like it was coming out of an electronic box or something. It was really.
-
-[02:42:29] Art Bell:  
-I thought that sounded like the guys who breathe in slasher movies.
-
-[02:42:33] Caller 27 (Dave):  
-It yeah, who knows? But it was I don't know. I've only told my parents and like one friend about it, and it's, you know, it was like when I was two or three years old. I can remember it way back then. It was just always at this one old house we lived at. It's never happened, you know. After that, it was something else, I guess.
-
-[02:42:53] Art Bell:  
-Very weird, sir.
-
-[02:42:54] Caller 27 (Dave):  
-Definitely weird.
-
-[02:42:56] Art Bell:  
-Do you think they did anything to you?
-
-[02:42:59] Caller 27 (Dave):  
-Gosh, you know, I don't know. Other than the fact that it was way too intense to have been a dream. I mean, maybe it was. I don't know. Little kids have wild imaginations.
-
-[02:43:12] Art Bell:  
-I suppose you told your mom or dad.
-
-[02:43:14] Caller 27 (Dave):  
-Oh yeah.
-
-[02:43:15] Art Bell:  
-What they say?
-
-[02:43:16] Caller 27 (Dave):  
-I think they just shrugged it off as you know, dumb little kid. Yeah. Whatever. But.
-
-[02:43:21] Art Bell:  
-Did you go under the covers?
-
-[02:43:22] Caller 27 (Dave):  
-Yeah. Like I used to wake up on the floor under the bed. You know, I don't remember getting there, but heck, I know. Guess I'll never know what it was.
-
-[02:43:35] Art Bell:  
-Is there anything unusual now in your adult life that you can describe?
-
-[02:43:40] Caller 27 (Dave):  
-You know, after I read Strieber's books and stuff, and I tried to think of any sort of a weird, you know, missing time type of thing or anything like that.
-
-[02:43:49] Art Bell:  
-Sure.
-
-[02:43:50] Caller 27 (Dave):  
-And I can't think of anything that's happened since then. So it might have just been like a dream thing or something. Who knows?
-
-[02:43:58] Art Bell:  
-How old are you now?
-
-[02:43:59] Caller 27 (Dave):  
-I'm 23 right now.
-
-[02:44:01] Art Bell:  
-23\. Well, there's a lot of life left for you, and it may yet manifest itself.
-
-[02:44:06] Caller 27 (Dave):  
-Well, maybe I'm better off never finding out.
-
-[02:44:10] Art Bell:  
-Yeah, that's right. Maybe you are. Thank you very much for the call. I don't like the sound of that. Little guys about three feet tall with heads like pickaxes. Yuck. Total yuck. West of the Rockies, you are on the air. Good morning.
-
-[02:44:27] Caller 28:  
+[01:25:50] Caller 14:  
 Good morning, Mr. Bell.
 
-[02:44:28] Art Bell:  
+[01:25:51] Art Bell:  
 Yes.
 
-[02:44:29] Caller 28:  
+[01:25:52] Caller 14:  
 Yes. About your trip to Egypt.
 
-[02:44:30] Art Bell:  
+[01:25:53] Art Bell:  
 Yes.
 
-[02:44:31] Caller 28:  
+[01:25:54] Caller 14:  
 Must have been beautiful.
 
-[02:44:32] Art Bell:  
+[01:25:55] Art Bell:  
 It was.
 
-[02:44:33] Caller 28:  
+[01:25:56] Caller 14:  
 I wanted to ask you, the Egyptian calendar isn't that supposed to be one of the oldest calendars in the world?
 
-[02:44:39] Art Bell:  
+[01:26:02] Art Bell:  
 Well, I'm sure it's old. I mean, the Egyptian civilization is certainly very old.
 
-[02:44:44] Caller 28:  
+[01:26:07] Caller 14:  
 Well, I heard it goes back like to seven thousand years, but it's consecutive years. I mean, it's nothing like time wasted or anything like that. I heard a lot about the Egyptian calendar. Now, the Sphinx and the pyramids that you saw, that was built five thousand years ago.
 
-[02:45:01] Art Bell:  
+[01:26:24] Art Bell:  
 Well, probably a lot of people estimate four or five thousand years. There are others who think the Sphinx is as old as twelve thousand years. It's very unclear. Very unclear.
 
-[02:45:14] Caller 28:  
+[01:26:37] Caller 14:  
 Okay. Now, that was built by the Egyptian slaves.
 
-[02:45:18] Art Bell:  
+[01:26:41] Art Bell:  
 I think those are the indications, but nobody can still show how it was done. But I saw the tombs of the workers that built the pyramid, so there is no question that human beings were involved. But how they moved the blocks remains as much of a mystery as ever.
 
-[02:45:36] Caller 28:  
+[01:26:59] Caller 14:  
 Okay, now that's the pharaohs are buried there. That's the kings of Egypt.
 
-[02:45:40] Art Bell:  
+[01:27:03] Art Bell:  
 Yeah, the pharaohs. Yeah.
 
-[02:45:41] Caller 28:  
+[01:27:04] Caller 14:  
 Okay, because that's in the Bible too. Now there's Alexandria, Egypt.
 
-[02:45:46] Art Bell:  
+[01:27:09] Art Bell:  
 I was there.
 
-[02:45:47] Caller 28:  
+[01:27:10] Caller 14:  
 Okay, that was named by Alexander the Great. That was built by Alexander the Great during the Greek Empire. Is that correct? Right.
 
-[02:45:55] Art Bell:  
+[01:27:18] Art Bell:  
 I think that's correct.
 
-[02:45:57] Caller 28:  
+[01:27:20] Caller 14:  
 And that's 300 years BC. That was built by. But it's wonderful. See how European history in a way and Eastern, Southern European history and the Middle East history.
 
-[02:46:08] Art Bell:  
+[01:27:31] Art Bell:  
 Yeah, I'll tell you. As a matter of fact, I'll tell you some about that. Where are you calling from?
 
-[02:46:11] Caller 28:  
+[01:27:34] Caller 14:  
 Minneapolis.
 
-[02:46:12] Art Bell:  
+[01:27:35] Art Bell:  
 Minneapolis. All right. Well, you listen to what I have to say. Whether you're talking about. Paris, as a matter of fact, I think CNN did something on this recently. Paris, London, any other major European capital that you could name, save perhaps the former Eastern Bloc countries, their society is very, their civilization much, much, much older than us or any of our cities, and yet their cities are kept well, their infrastructure is clean and efficient, and safe. When you walk around their streets, you are generally safe. Now, I would not necessarily say that about Cairo. I'm talking more about the northerly European cities, very old, very safe, very clean, and here we are, very new, and our infrastructure is falling apart. Our bridges are a mess. Many of our inner cities are total disasters. Washington D.C., our nation's capital, certainly is one of those. You look at the monuments that are maintained, and they're very pretty, but outside of that, Washington D.C. is basically surrounded by basically a ghetto. There are certainly nice areas of Washington, but there are a lot of not so nice areas, and you've just got to wonder why that is. And it's not confined to Washington D.C. That was the example I think that a CNN or TBS used, I forget which it was, TBS maybe, but any inner major U.S. inner city has a lot of areas that, frankly, a lot of Americans would be ashamed of when they go and look at the European capitals that are much older. And I wonder why that is. West of the Rockies, you are on the air. Hi.
+
+[01:30:17] Caller 15 (Dakota):  
+Good morning, Art.
+
+[01:30:18] Art Bell:  
+Good morning to you.
+
+[01:30:19] Caller 15 (Dakota):  
+Hey, I consider myself weird, but yes, true. My fifth birthday, when I was younger, it was a big disappointment to me, and I can still remember it. But what I remember was a lady visiting me. It was more of a spiritual lady that I met when I was about five, and she's always contacted me when I'm alone or when I'm meditating. I've always called her like a mother, like a second mother to me. And what she's taught me, I mean, I know this for true, what she's taught me is how to control the wind.
+
+[01:30:58] Art Bell:  
+The wind?
+
+[01:30:58] Caller 15 (Dakota):  
+Yes, indeed.
+
+[01:30:59] Art Bell:  
+Now let me get this straight. This is a woman who comes to you psychically.
+
+[01:31:06] Caller 15 (Dakota):  
+In fact, right. When I was little, you know, when I was little, I had a better imagination, or I was in touch better, and I'd actually see her. But as I've grown up, I can hear her, and it's not that I'm trying to contact her. It's just instantly she's there at the least moment I'll expect it.
+
+[01:31:24] Art Bell:  
+Okay. How do you control the wind?
+
+[01:31:27] Caller 15 (Dakota):  
+Well, the way I figure it, it's more I get myself into a like a meditation state,
+
+[01:31:33] Art Bell:  
+Right?
+
+[01:31:34] Caller 15 (Dakota):  
+Where I just concentrate on what I'm doing, or either that, or my feelings are in rage, and it just kind of flows through me. In fact, I remember my it was my 21st birthday. I was living out in Nebraska,
+
+[01:31:47] Art Bell:  
+Right?
+
+[01:31:47] Caller 15 (Dakota):  
+And I was really really upset for I don't remember why, but I was really upset over it, and I created a twister probably about five miles south of me.
+
+[01:31:58] Art Bell:  
+God, you mean a tornado?
+
+[01:31:59] Caller 15 (Dakota):  
+A tornado, indeed.
+
+[01:32:01] Art Bell:  
+And I must have been really ticked off.
+
+[01:32:03] Caller 15 (Dakota):  
+Ah, yeah, I was. I was really ticked off. In fact.
+
+[01:32:06] Art Bell:  
+Well, can it go the other way? In other words, if it's blowing hard outside, let's say it's annoying you and you want it to stop.
+
+[01:32:14] Caller 15 (Dakota):  
+No, not really. No, no, I can't do that. But when it's really still or when it's a clear day out, I'm not talking. I can control the wind all over the world. It's like it seems to me like in a fifteen twenty mile radius of me.
+
+[01:32:27] Art Bell:  
+A localized thing.
+
+[01:32:29] Caller 15 (Dakota):  
+Yeah, exactly, exactly. And I just, it just, it's just a feeling that just comes through my hands and my head and just blows through me. And it's really awesome. Some neat things happen.
+
+[01:32:40] Art Bell:  
+That is cool. I mean, you ought really not create tornadoes. That's nasty.
+
+[01:32:45] Caller 15 (Dakota):  
+Well, yeah, that's true enough. True enough. I went out to Nebraska to see one and never did, and I finally did though. But
+
+[01:32:53] Art Bell:  
+You know the city of Los Angeles could use you.
+
+[01:32:56] Caller 15 (Dakota):  
+Hey, get on their payroll.
+
+[01:33:00] Art Bell:  
+Well, when it's still in L.A., you know, when you don't have a good offshore breeze or something, naturally you've got a lot of pollution.
+
+[01:33:07] Caller 15 (Dakota):  
+Sure.
+
+[01:33:08] Art Bell:  
+And anybody who could generate wind would be of truly great value.
+
+[01:33:13] Caller 15 (Dakota):  
+True. Yeah, my name's Dakota, by the way.
+
+[01:33:15] Art Bell:  
+Dakota.
+
+[01:33:16] Caller 15 (Dakota):  
+Dakota with the T.
+
+[01:33:17] Art Bell:  
+Dakota.
+
+[01:33:17] Caller 15 (Dakota):  
+Yeah. Hey, I got another thing I want to throw at you. I'd like your advice on real quick. Okay. I talked to you before on this, and I never really got a straight answer from you. Anyway, what it involves was this Sean Morton, I think.
+
+[01:33:30] Art Bell:  
+Sean David Morton.
+
+[01:33:30] Caller 15 (Dakota):  
+Yeah. Yeah. There you go. He was on the other night.
+
+[01:33:32] Art Bell:  
+Yep.
+
+[01:33:33] Caller 15 (Dakota):  
+Anyway, and another fellow, probably about a year back, was talking about this Aurora project. Yes. Area 51.
+
+[01:33:39] Art Bell:  
+Right.
+
+[01:33:40] Caller 15 (Dakota):  
+Well, I've got a fact of proof with it, and I'd like to tell you a quick story about it because it's really it's pretty awesome.
+
+[01:33:47] Art Bell:  
+Well, wait a minute. You said you asked me a question and didn't get a straight answer. What was it?
+
+[01:33:52] Caller 15 (Dakota):  
+Excuse me.
+
+[01:33:53] Art Bell:  
+You said you asked me a question and didn't get a straight answer. What was it?
+
+[01:33:56] Caller 15 (Dakota):  
+Well, what it was a couple years back. I was living in a small town in southern Colorado, and a preacher friend of mine. I was I wasn't too old anyway. He took a vacation out to Lake Powell. Yes. And was using was on one of those ferry boat rides.
+
+[01:34:13] Art Bell:  
+Yes.
+
+[01:34:13] Caller 15 (Dakota):  
+And was using high speed photography just to take you know a picture of the scenery and da da da da da, and just took a picture in the afternoon time, and he got home and developed it, and all of a sudden there was this craft right in the middle of it that was just splitting the wind in two, and you could see like four huge jets coming out of the back of it. This guy didn't see it. He didn't hear it. Nothing. Zelt is just a chance in a million, right?
+
+[01:34:37] Art Bell:  
+A phantom craft.
+
+[01:34:39] Caller 15 (Dakota):  
+You got it. So what he did, he sent it to the Pentagon. He took a couple of you know proofs of it and kept them for himself and blew it up a little bit. He sent it to the Pentagon, and about two weeks later, the Pentagon sent back a letter. I have the letter that you know is a rough copy, just stating that you know it's probably fluke in your photography. It's nothing to worry about. But we'd like your negatives, right? Yeah, indeed. So he knew he had something right away. Yeah, men in men
+
+[01:35:06] Art Bell:  
+In black.
+
+[01:35:07] Caller 15 (Dakota):  
+You got it. What he tried to do, and he contacted Time Magazine.
+
+[01:35:11] Art Bell:  
+Yes.
+
+[01:35:12] Caller 15 (Dakota):  
+And within two days, this must have put out a red light for him or something, because two days later, men in black came to his house.
+
+[01:35:20] Art Bell:  
+Here we go.
+
+[01:35:21] Caller 15 (Dakota):  
+He was a minister, right? They put a federal warrant on his house, saying that he was embezzling money through the church.
+
+[01:35:28] Art Bell:  
+Oh boy.
+
+[01:35:28] Caller 15 (Dakota):  
+And they took him away. And in the meantime, in those two or three days, he gave me a picture, a fairly good sized picture of this craft.
+
+[01:35:35] Art Bell:  
+Uh huh.
+
+[01:35:37] Caller 15 (Dakota):  
+And nobody, as far as I know, it's last one remaining, and it is just awesome. I mean, just, I mean, there's no way it's a fluke. There's no way that it's a fake, and it's fact. I mean, it's split in the air in two, and it's just incredible, incredible. And I've been sitting on it for about five, five years now, and whoever you know, whoever doesn't know what I'm talking about, as far as what I understand is, is this craft is if let's say Russia were to send up a ICBM at us, right? That we'd have something so fast to travel over to Russia or wherever and knock out this ballistic missile on their own soil.
+
+[01:36:17] Art Bell:  
+All right. Well, I'm still not clear on what question you asked me that I did not answer properly.
+
+[01:36:23] Caller 15 (Dakota):  
+Okay. Well, here you go. The thing that bothers me is I'm a patriot at heart. I mean, our government, you know, it's got its bad points. It's got its good points. Yes.
+
+[01:36:32] Art Bell:  
+Yes.
+
+[01:36:32] Caller 15 (Dakota):  
+The thing is, I don't understand. Is I know it's true. I just worry about national security. Now, last time I talked to you, you're like, "Oh, just send it in. I'll throw it on my website." Well, I contacted my.
+
+[01:36:44] Art Bell:  
+Oh, you mean the photograph?
+
+[01:36:45] Caller 15 (Dakota):  
+Yeah, the photograph.
+
+[01:36:46] Art Bell:  
+Well,
+
+[01:36:46] Caller 15 (Dakota):  
+Right. Well, I talked to my state representative, my senator here in Colorado.
+
+[01:36:51] Art Bell:  
+Yes.
+
+[01:36:52] Caller 15 (Dakota):  
+And he immediately put me in with Space Command down at NORAD.
+
+[01:36:56] Art Bell:  
+Yes.
+
+[01:36:56] Caller 15 (Dakota):  
+And NORAD told me what they believe it was what I said it was. Yes. That they want me to send it to them for them to send it to the CIA, just to bury it.
+
+[01:37:10] Art Bell:  
+All right. Well, I'm going to give you the same answer I gave you before. Don't send it to the CIA. Don't give it to the guys in suits. Send it to me. And I don't see how you can refer to that as an unsatisfactory reply, because if I get it, I'll put it up on the web and everybody can see it. Well, that that was a painful way to get an answer to that question. Back to the lines we go. On my weird person line, you are on the air. Hello.
+
+[01:37:47] Caller 16:  
+Hello, am I on the air?
+
+[01:37:48] Art Bell:  
+You're on the air.
+
+[01:37:49] Caller 16:  
+Yeah. Well, I was. First of all, I was a weird child. When I was born with web toes.
+
+[01:37:58] Art Bell:  
+Web toes?
+
+[01:37:59] Caller 16:  
+Yeah. What? I was always double jointed. I could do weird things when I was a kid, like.
+
+[01:38:06] Art Bell:  
+I mean, you actually have skin between all your toes.
+
+[01:38:09] Caller 16:  
+Not all of them. Between two of my toes.
+
+[01:38:12] Art Bell:  
+Does it help you when you swim?
+
+[01:38:14] Caller 16:  
+People always ask me that, but not really. I was double jointed when I was a child. I could.
+
+[01:38:23] Art Bell:  
+Well, not a lot of people are double jointed.
+
+[01:38:24] Caller 16:  
+But I could do weird things like wrap my legs and arms and into like a pretzel, and I would walk around on my knees, and then I would like stick my stomach out to like about almost a foot, and then suck it in and scare my mom to death.
+
+[01:38:40] Art Bell:  
+Really?
+
+[01:38:41] Caller 16:  
+Yes, just terribly weird. I would swallow stones.
+
+[01:38:44] Art Bell:  
+Swallow you? You ate rocks?
+
+[01:38:46] Caller 16:  
+Yeah.
+
+[01:38:47] Art Bell:  
+Why did? Why?
+
+[01:38:49] Caller 16:  
+Because they because I could.
+
+[01:38:53] Art Bell:  
+Did they taste good? Or was it just sort of a thing like, hey, I can eat rocks. Watch.
+
+[01:38:59] Caller 16:  
+They kind of felt good going down when they hit the stomach. That also scared my mother.
+
+[01:39:03] Art Bell:  
+That would scare me.
+
+[01:39:05] Caller 16:  
+Well,
+
+[01:39:06] Art Bell:  
+What size rocks could you? I mean, surely you couldn't eat a jagged rock.
+
+[01:39:11] Caller 16:  
+No, they were round, smooth rocks.
+
+[01:39:15] Art Bell:  
+Like you'd find in a pond, or maybe at the beach, or something that had been worn away by the water.
+
+[01:39:20] Caller 16:  
+No, just right out in the yard.
+
+[01:39:22] Art Bell:  
+Yard rocks.
+
+[01:39:22] Caller 16:  
+Yeah.
+
+[01:39:23] Art Bell:  
+Where are you, by the way?
+
+[01:39:25] Caller 16:  
+Right now, I'm calling from Maybrook, New York.
+
+[01:39:27] Art Bell:  
+Maybrook, New York. Where were you when you were eating rocks?
+
+[01:39:31] Caller 16:  
+Green Bay, Wisconsin.
+
+[01:39:32] Art Bell:  
+Green Bay, Wisconsin. Do you have any idea whether the rocks? Now, obviously, a rock is not something that you're going to be able to assimilate and digest.
+
+[01:39:42] Caller 16:  
+Well, that's what my mother was worried about, so she called the doctor, and the doctor said not to worry that they would pass right through, which I don't remember happening. But another thing that I did is I took a stick and I started digging a hole in my knee, and so I got to the bone.
+
+[01:39:57] Art Bell:  
+You what?
+
+[01:39:59] Caller 16:  
+I would dig. I take a kind of a pointy stick, and I would start digging a hole
+
+[01:40:03] Art Bell:  
+In your knee.
+
+[01:40:03] Caller 16:  
+Yeah, in my knee, and then I see some white stuff in there, and
+
+[01:40:07] Art Bell:  
+That, that's probably your bone.
+
+[01:40:07] Caller 16:  
+Yeah, it was bone or cartilage or something. It was kind of neat. That that you know, I just had a weird life, just completely eyeball weird.
+
+[01:40:17] Art Bell:  
+You're right. You are weird. Now, how old are you now?
+
+[01:40:21] Caller 16:  
+I'm thirty-seven.
+
+[01:40:22] Art Bell:  
+Thirty-seven. Now, when did how long were you eating rocks?
+
+[01:40:27] Caller 16:  
+Well, I stopped. My mother made me stop after a while, but I would say for about a week or so.
+
+[01:40:35] Art Bell:  
+A week of eating rocks.
+
+[01:40:36] Caller 16:  
+Yeah.
+
+[01:40:38] Art Bell:  
+Do you have any idea what caused you to be?
+
+[01:40:42] Caller 16:  
+Well, when I was told my father was in the service, and I was told that he was on a cruiser. This is how the story goes: a Navy cruiser during the atomic testing.
+
+[01:40:54] Art Bell:  
+Yes.
+
+[01:40:55] Caller 16:  
+And I've always had a theory that that sort of kind of passed on to me.
+
+[01:41:01] Art Bell:  
+Ah, so you think he may have been genetically irradiated, causing a defect in you, which caused you to eat rocks and pick your knee open?
+
+[01:41:10] Caller 16:  
+Well, yeah, but I don't consider my consider a defect. I consider it kind of like an enhancement. You know what I mean? Kind of like a superior being, a mutant, like on the X Men or something like that. You dig?
+
+[01:41:26] Art Bell:  
+Yeah, I do. Do you still feel that, for example, today you could eat a rock? And that? Oh,
+
+[01:41:32] Caller 16:  
+Definitely. I could definitely eat a rock. It would.
+
+[01:41:35] Art Bell:  
+Do you actually find yourself longing for an occasional rock?
+
+[01:41:41] Caller 16:  
+Well, considering that the nutritional value of most of the food nowadays isn't all that high, I would think a rock would be fairly good for you.
+
+[01:41:49] Art Bell:  
+Well, there would be trace minerals, certainly.
+
+[01:41:52] Caller 16:  
+Well, yeah, a lot of dirt. Dirt is supposed to be good for you, really, if you think about it.
+
+[01:41:56] Art Bell:  
+You didn't eat dirt, did you?
+
+[01:41:57] Caller 16:  
+Well, there was dirt on the rock.
+
+[01:41:58] Art Bell:  
+That's true. So I suppose, in a way, your body probably did assimilate some of what you ate.
+
+[01:42:05] Caller 16:  
+Well, I would think so. I never, like I said, I don't remember passing them.
+
+[01:42:10] Art Bell:  
+Have you ever seen a snake eat a mouse?
+
+[01:42:14] Caller 16:  
+Ah, no, I don't believe I have.
+
+[01:42:17] Art Bell:  
+It's really horrible. You can see the mouse actually, you know, as a giant lump slowly going down the snake and being digested as it goes.
+
+[01:42:27] Caller 16:  
+Doesn't the snake's jaw kind of disconnect so it can?
+
+[01:42:31] Art Bell:  
+That's right. That's exactly right. Now you what size rocks? I mean, did you eat what we would generally call a pebble?
+
+[01:42:40] Caller 16:  
+Oh no, like about a bird's egg size rock. I mean, I couldn't obviously take a five pound rock and swallow. Excuse me, swallow it. I mean, it was just a stone, nothing, you know, fancy.
+
+[01:42:54] Art Bell:  
+Well, look, I'm not exactly sure how to classify you, but you're definitely up there on a scale of ten.
+
+[01:43:02] Caller 16:  
+Ah, sir, it doesn't end there, but I don't know if you have enough time for me.
+
+[01:43:05] Art Bell:  
+You mean there's more?
+
+[01:43:07] Caller 16:  
+There is more. I have to admit it.
+
+[01:43:10] Art Bell:  
+Well, I do have time for you.
+
+[01:43:12] Caller 16:  
+Well, when I was 16 or in my teenage years, I was pretty much, I don't know, the village idiot. You know, a kind of not too smart of a guy. You know.
+
+[01:43:22] Art Bell:  
+Well, probably from eating rocks.
+
+[01:43:25] Caller 16:  
+Yeah. Well, see, what I did is I kind of sat.
+
+[01:43:29] Art Bell:  
+Wait a minute. Let this be a cliffhanger. Can you afford to hold on?
+
+[01:43:33] Caller 16:  
+I don't know. I've got a prepaid phone card. I'm not that rich.
+
+[01:43:37] Art Bell:  
+Oh. All right. Well, call me back then, and we'll continue. Tonight or today? Well, no, tomorrow.
+
+[01:43:42] Caller 16:  
+Tomorrow?
+
+[01:43:43] Art Bell:  
+Yeah. Sure, I can do that. All right. I'll look forward to your. I'll think of you as a rock man. All right.
+
+[01:43:47] Caller 16:  
+Rock man.
+
+[01:43:48] Art Bell:  
+All right. All right. Thank you. Okay. What do you folks think? That deserves a good eight out of ten.
+
+[01:45:24] Art Bell:  
+Well, as you can see, I'm doing weird tonight, and I'm definitely not disappointed. We've had some real winners thus far. What do you folks think, Tony? Anyway, it continues. If you think you qualify as an exceptionally weird person for one reason or another, I have my weird person line open since I'm going to be an official judge in a contest of this sort. I thought I might prepare, and there probably is no way to prepare for something like this. So anyway, that's what we're doing for whatever that's worth.
+
+[01:46:58] Art Bell:  
+There was a young woman named Bright, who could travel faster than light. She went up one day in a relative way and returned the previous night. On my weird line, you're on the air. Hello.
+
+[01:47:12] Caller 17:  
+Yeah. Hi, Art. Hi. How you doing? Okay. Basically, what I do that's weird is go around all day, walking up to strangers and asking them, "What does it feel like to be alive on this planet?"
+
+[01:47:26] Art Bell:  
+Really?
+
+[01:47:26] Caller 17:  
+Yes.
+
+[01:47:27] Art Bell:  
+And what sort of responses do you garner?
+
+[01:47:30] Caller 17:  
+Well, a lot of them give me a double take.
+
+[01:47:34] Art Bell:  
+Well, you know, I, you know, for if you were to do that to me, I might regard that as a threat. In other words, like you're asking me, you know, how does it feel to be alive on the planet? In a way to suggest how would it feel not to be alive?
+
+[01:47:51] Caller 17:  
+Yeah. Well, some of them would rather they would say, "Well, I'd rather talk that to a psychiatrist than saying it out to you." Some of them give me a double take, as I said. Some of them want to talk about the actual miracle of life here, and then we'll get into talking about life and the different nuances. And I'll
+
+[01:48:12] Art Bell:  
+Well, it definitely has its ups and downs. I mean, there's a lot of ways of looking at it. Life sometimes is wonderful, and sometimes it's a total bummer.
+
+[01:48:22] Caller 17:  
+Yeah, I like to share my personal philosophies, so I'll even put out ideas that you know, passing people by in the street is a totally unnatural thing. I mean, we all tolerate it, but I like to share that idea with people and see what they think about it. Now, I'll go do this in malls, in parks, in bookstores,
+
+[01:48:45] Art Bell:  
+Really,
+
+[01:48:45] Caller 17:  
+Train stations, bus stations, wherever I can get around.
+
+[01:48:55] Art Bell:  
+You probably scare people.
+
+[01:48:56] Caller 17:  
+Well, if I scare people, I think maybe they're neurotic, you know. Well, there is that. Seemingly, however, my behavior would be taken as neurotic, but in a sense, well, I'd be normal because the only way we can,
+
+[01:49:14] Art Bell:  
+You know, normal is a strange kind of word anyway. I mean, what's normal? The only way you can suggest that something is normal is by averages. In other words, that say nine out of ten people would say you're neurotic or strange, and so by that measure, I suppose we could say you are, according to the norm, neurotic. That doesn't necessarily make you so, but there's a good chance you are.
+
+[01:49:39] Caller 17:  
+Yeah, there's a psychiatrist that's dead now named R. D. Laing, who spoke to this whole thing, and he said the people that go around the way they do in everyday society, robotic like dead. Yep. This is actually more abnormal than the so-called neurotic. In other words, yeah. The way people pass each other by in everyday society, and
+
+[01:50:10] Art Bell:  
+You think it's really dumb that people, in effect, pass each other on the street without any form of communication.
+
+[01:50:17] Caller 17:  
+Yeah, I think.
+
+[01:50:17] Art Bell:  
+Or interaction.
+
+[01:50:19] Caller 17:  
+Well, see. We're tribal people in a sense, and the way society has been structured, matter of fact, the social nature of us is not social in the natural, intimate sense of the word.
+
+[01:50:32] Art Bell:  
+No, absolutely not. You're right. We are very distant from each other in modern society, and you are doing your little part to change that.
+
+[01:50:41] Caller 17:  
+Yeah, yeah.
+
+[01:50:42] Art Bell:  
+Which could land you in a mental institution.
+
+[01:50:45] Caller 17:  
+Right now, this is what all the prophets did, and they were considered that crazy too. I mean, if they came back today, any of the prophets, they would probably be put in an institution, as you say. Well,
+
+[01:50:57] Art Bell:  
+I wonder when they put you in, and then did your examination, and tried to determine if you were sane or not. What does a psychiatrist would have to say about you?
+
+[01:51:07] Caller 17:  
+I think he'd probably be under the old structure, which you know tries to put dysfunctional make people functional and put them back in a dysfunctional society, which
+
+[01:51:25] Art Bell:  
+So he'd try to cure.
+
+[01:51:26] Caller 17:  
+It is impossible.
+
+[01:51:27] Art Bell:  
+He would try to cure you.
+
+[01:51:29] Caller 17:  
+Yeah, that seems to be the psychiatrist's way of things to put people back into a dysfunctional society, so-called functional, which I don't think you can do.
+
+[01:51:39] Art Bell:  
+No, I follow you.
+
+[01:51:40] Caller 17:  
+And well, I'm calling from King of Prussia, Pennsylvania.
+
+[01:51:45] Art Bell:  
+Okay.
+
+[01:51:45] Caller 17:  
+Which is a strange name, first of all. It people realize what that is? That is an actual town.
+
+[01:51:52] Art Bell:  
+It's probably a small town, isn't it?
+
+[01:51:54] Caller 17:  
+Yeah, it has the largest shopping mall, the third largest shopping mall in the country.
+
+[01:51:59] Art Bell:  
+See, in New York or Los Angeles, you would not actually be a thought of as particularly strange, or you know, as somebody who stands out because you're going around asking people this question. But I would imagine in King of Prussia, well, they probably think of you as
+
+[01:52:21] Caller 17:  
+Well. It also has Valley Forge National Historic Park in it, and one of the biggest malls in the country. So it's a one and the other. In other words, it's two of the most opposite things you can have, like a natural paradigm combined with the biggest mall, one of the biggest malls in the country.
+
+[01:52:41] Art Bell:  
+What is the most interesting answer you ever got to your question?
+
+[01:52:46] Caller 17:  
+Basically, I guess it runs along the lines of some of the same things that people say that, you know, just the fact that we have arms and legs here and are standing up is like a miracle in itself. Like that very fact, you know. I mean,
+
+[01:53:03] Art Bell:  
+What is for a lot of people. All right, sir. Well, I appreciate the call. I can imagine that you would have some difficulty in a small Pennsylvania town walking around asking people that kind of question. So yes, you're weird. Probably though, no more than say about five on a scale of ten. East of the Rockies, you're on the air, hi.
+
+[01:53:27] Caller 18:  
+Yes, Art. I just call me from Alabama.
+
+[01:53:32] Art Bell:  
+Okay, it's me from Alabama.
+
+[01:53:35] Caller 18:  
+Okay. I'd like to talk about something about me being weird. Plus, I'd like to end it with talking about these scientists inventing the or having these clones on these torsos.
+
+[01:53:48] Art Bell:  
+Oh yes, well, two separate subjects, or maybe not. How are you weird?
+
+[01:53:52] Caller 18:  
+Okay, I walk around with money in my shoes. I've got four type shoes, and the rest of my shoes are sandals and high heels.
+
+[01:54:02] Art Bell:  
+Yeah.
+
+[01:54:03] Caller 18:  
+And the largest amount of money I walk on is at least $4.
+
+[01:54:08] Art Bell:  
+Well, why do you do that?
+
+[01:54:09] Caller 18:  
+And it's all in change. Well, this is money that I find in parking lots and things like that, and I put it in the right shoe.
+
+[01:54:18] Art Bell:  
+Yeah.
+
+[01:54:19] Caller 18:  
+And I get money within a couple of days. It may not be money; most of the time it's money.
+
+[01:54:24] Art Bell:  
+So, in other words, it is your theory that if you find money or even put money in your shoe, that will cause you to find money.
+
+[01:54:34] Caller 18:  
+Well, mostly when I put the money in my shoe and walk on it, it I've handed money. Money is given to me.
+
+[01:54:43] Art Bell:  
+Wow.
+
+[01:54:44] Caller 18:  
+And one time I found a dime and a nickel, and that's mostly more than I find. Usually it's pennies, and I thought, well, I wonder what I'm gonna get for that. And I was given $300 within two days later. And people laugh at me because when I take my shoes off somewhere when I'm sitting around, there's always some change in my shoes. And every pair that I have, except my sandals or high heels, have money in it.
+
+[01:55:09] Art Bell:  
+How did you discover that this works?
+
+[01:55:13] Caller 18:  
+Well, the Bible says, "Whatever the soles of your feet tread on, that shall you possess."
+
+[01:55:19] Art Bell:  
+Boy, it's hard to believe they were talking. It's hard to believe they were talking about money there, though.
+
+[01:55:23] Caller 18:  
+Well, the sole of my feet saw it, didn't it?
+
+[01:55:28] Art Bell:  
+Well, you can't argue with success.
+
+[01:55:31] Caller 18:  
+No. Now, can I mention that about the torsos that they're inventing for the parts, human parts?
+
+[01:55:40] Art Bell:  
+Absolutely.
+
+[01:55:41] Caller 18:  
+Did you see on television? It was on either Hard Copy or Access. I'm not really sure. The first of this week, where this doctor was on there, that had he has successfully moved, removed a head from a baboon and put it on another one.
+
+[01:55:58] Art Bell:  
+Oh no.
+
+[01:55:59] Caller 18:  
+And he wants to do this to human. And they showed this paralytic in a wheelchair, and he said he would be willing for them to, if they found the body, like a body in a wreck, that wasn't nothing wrong with it,
+
+[01:56:11] Art Bell:  
+Put his head on it.
+
+[01:56:13] Caller 18:  
+Be willing to put his head on it. He said, if you was in my shoes, you would think so different than you know.
+
+[01:56:19] Art Bell:  
+Of course.
+
+[01:56:20] Caller 18:  
+And the doctor said that he's in the process of getting the spine, you know, where the head connects.
+
+[01:56:26] Art Bell:  
+Yeah.
+
+[01:56:27] Caller 18:  
+When he gets that thoroughly done, which they've already successfully done it on a baboon, he's going to do it on humans.
+
+[01:56:32] Art Bell:  
+You know what worries me even more than that? I once had a guest on the show who said we now have the technical capability to keep a head alive by itself, with no body.
+
+[01:56:46] Caller 18:  
+Well, just they probably do, like you said a while ago. They can do that, but well, they can do the cold too. They just don't want to do it.
+
+[01:56:54] Art Bell:  
+I look going back now to your earlier thing. It's very intriguing. Do you find that there's any difference in the amount of money you put in your shoe in terms of what will come to you then from doing that?
+
+[01:57:07] Caller 18:  
+Well, yes, sir. I did because usually I find people lose pennies for some reason. I don't know why they don't lose more, but they lose pennies.
+
+[01:57:15] Art Bell:  
+Well, I tell you one reason people don't even pick up pennies. It's come to the stage now where a penny is worth so little that if it's on the ground, people won't even bother to reach down and pick it up.
+
+[01:57:26] Caller 18:  
+Well, I do, and I try to put it in the right shoe.
+
+[01:57:29] Art Bell:  
+Yep. What I mean is, let's say you had 25¢ in your shoe, and then let's say on another day you had a $100 bill in your shoe. Would there be a difference in what they would bring?
+
+[01:57:45] Caller 18:  
+I believe it. Well, yes, from what I've experimented on the small change that I have, I know because now I haven't put a hundred dollar bill in there that would kindly, you know, rot out of there. But
+
+[01:57:57] Art Bell:  
+Well, a $100 bill, all things considered, would be easier to walk on than say 25¢.
+
+[01:58:02] Caller 18:  
+Yes, it would. But it seems like the money that I have placed in my shoe has been money that I found. Seems like just finding it kind of adds to the.
+
+[01:58:13] Art Bell:  
+I understand.
+
+[01:58:13] Caller 18:  
+The ability that it's going to happen. Like I found the dime and the nickel, and I thought, gosh, wonder what that's going to bring. And I got $300 unexpectedly within about two days.
+
+[01:58:25] Art Bell:  
+Totally cool.
+
+[01:58:26] Caller 18:  
+Fifteen and fifteen is thirty.
+
+[01:58:28] Art Bell:  
+Like bank error in your favor, like in Monopoly. All right, thank you very much. That's pretty cool. I'm going to have to give that a try. Have any of the rest of you ever done that? You find money, change, small change, pennies even, and put it in your right shoe, and then within a day or two, money will come to you through somewhat you know unexpected way. Somebody will hand you money, bank error in your favor, whatever. You will make money. I've always had a thing about pennies, and I always, always, always pick them up. Very important to me. I feel as though if I ever leave a penny, I know this is you know very superstitious, but if I ever leave a penny, I think that I will have terrible financial trouble, so I don't do it. I always pick up pennies. Wildcard line, you're on the air. Hi.
+
+[01:59:28] Caller 19 (Steve):  
+Yes.
+
+[01:59:29] Art Bell:  
+Good morning.
+
+[01:59:30] Caller 19 (Steve):  
+Good morning, Mr. Bell. It's an honor to speak to you and welcome back from your trip from Egypt. This is Steve.
+
+[01:59:35] Art Bell:  
+Hi, Steve.
+
+[01:59:36] Caller 19 (Steve):  
+From the Area 51 line and the MIB line and all that.
+
+[01:59:40] Art Bell:  
+Oh, that's Steve. Yes.
+
+[01:59:41] Caller 19 (Steve):  
+I got a new phone. How do you like it? A lot better than the old one.
+
+[01:59:44] Art Bell:  
+Oh, Steve, it is superb.
+
+[01:59:47] Caller 19 (Steve):  
+Thank you. I've been ordered to return tonight and actually defend David John Oates.
+
+[01:59:54] Art Bell:  
+Really?
+
+[01:59:55] Caller 19 (Steve):  
+Yeah, the earlier caller. And actually, I do agree. I would like to defend David Oates, but first, I think I need to apologize for what I said in reverse about him being a rotten schmuck. So sorry, David. Oh,
+
+[02:00:07] Art Bell:  
+That's right. People can't control what they say in reverse.
+
+[02:00:11] Caller 19 (Steve):  
+I know that, but I, you and I were talking about the NASA PR men, and I was thinking about them.
+
+[02:00:17] Art Bell:  
+Yeah.
+
+[02:00:18] Caller 19 (Steve):  
+So I think I was talking about them.
+
+[02:00:21] Art Bell:  
+That could be.
+
+[02:00:22] Caller 19 (Steve):  
+And you know where there was the other reversal where I said I beef it up. Yeah. That was the security at Area 51. I was thinking about.
+
+[02:00:29] Art Bell:  
+Ah.
+
+[02:00:31] Caller 19 (Steve):  
+And where I said I make it up at the beginning, I was talking about my name. I was going to use Richard Charles Hoagland's first two names and call myself Ricardo Carlos.
+
+[02:00:40] Art Bell:  
+Yes.
+
+[02:00:40] Caller 19 (Steve):  
+But I couldn't get the Spanish accent right.
+
+[02:00:42] Art Bell:  
+I see.
+
+[02:00:43] Caller 19 (Steve):  
+And stole my life reversal, you know, the men in black.
+
+[02:00:49] Art Bell:  
+Yes.
+
+[02:00:49] Caller 19 (Steve):  
+I was thinking about the women in black. See, I tell the men in black what to do, but the women in black tell me what to do. And I was thinking about that. That's what I meant by stole my life. I bet you're interested in find the script.
+
+[02:01:04] Art Bell:  
+Vaguely.
+
+[02:01:05] Caller 19 (Steve):  
+Mm-hmm. Find the script, the reversal. It was on the other side of the room, and I didn't have it with me. And he had one reversal, David did it. Said I'm arrogant.
+
+[02:01:14] Art Bell:  
+Mm-hmm.
+
+[02:01:15] Caller 19 (Steve):  
+But I was actually thinking in my mind it was near the end of the call. I was thinking I'm going to have to be on the air again.
+
+[02:01:22] Art Bell:  
+Mm-hmm.
+
+[02:01:22] Caller 19 (Steve):  
+And that's why that happened like that. And he said on another reversal that I pierced a big enemy.
+
+[02:01:27] Art Bell:  
+Mm-hmm.
+
+[02:01:28] Caller 19 (Steve):  
+But that was actually me saying I fear it's the big enemy. And I also can tell you why you were knocked off the air that night.
+
+[02:01:41] Art Bell:  
+Why?
+
+[02:01:41] Caller 19 (Steve):  
+You were knocked off the air by the Supreme Commandant.
+
+[02:01:44] Art Bell:  
+Of what?
+
+[02:01:47] Caller 19 (Steve):  
+Of the Pleiadian Alliance. She told me all about it and showed me a 3D image of the caller called David from Philadelphia, who should have sent you a package by now. And
+
+[02:02:00] Art Bell:  
+Not that I know of.
+
+[02:02:02] Caller 19 (Steve):  
+And well, he will. And he believes it's a hoax now, but he doesn't realize that he has been forced to believe that he hoax the call. But it was the call was timed. His call. He was forced to time his call to when she blacked out the satellite, so that it would create more credibility.
+
+[02:02:25] Art Bell:  
+So it was definitely a she who did it.
+
+[02:02:28] Caller 19 (Steve):  
+Yes, yes, and she wanted me to tell you about Ed Dames and his explanation for the lights over Phoenix.
+
+[02:02:35] Art Bell:  
+Yes.
+
+[02:02:36] Caller 19 (Steve):  
+Since Ed Dames has been in the government since the time he's left, the government's got new and more advanced remote viewers, and they're so advanced that the government dispatched them out to Phoenix on the day they knew that Ed Dames and associates would be remote viewing to find out what the lights were. And these new government advanced remote viewers were able to project images of industrial infrared lasers intersecting each other into the minds of Ed Dames and his associates to cause him and to break the belief barrier and cause him to believe that's what caused the lights.
+
+[02:03:08] Art Bell:  
+You're telling me that Ed Dames was remotely influenced?
+
+[02:03:12] Caller 19 (Steve):  
+He was remotely programmed, and I've got all the documents here. I can explain who did it and how, and I can even tell you something about Bill Clinton visiting South America and how he visited those military families down there.
+
+[02:03:25] Art Bell:  
+All right, well we'll have to hold it there. We're at the top of the hour. Thanks for all of that info, and we'll have to check with Ed and see what he thinks. We'll be right back. Stay right where you are.
+
+[02:04:49] Art Bell:  
+Good morning, everybody. It's great to be here. We're doing a weird person night, and for that reason, I've got a special weird person line. And I should not forget that if you want to call us from anywhere overseas, from London, from Australia, from New Zealand, from anywhere in Europe, from South America, we've got a toll free line, a international toll free line. It will not cost you anything. So if you're sitting there listening to a real audio right now from Audionet in Dallas. Those good people. Anywhere in the world, you can call us by getting hold of the AT&T operator, or getting the AT&T USA direct country code for your country, and then dialing 800-893-0903. That's 800-893-0903. I'm always forgetting to read that. On my weird line, you're on the air. Hello.
+
+[02:06:02] Caller 20:  
+Hi, Art.
+
+[02:06:02] Art Bell:  
+Hello. Where are you?
+
+[02:06:04] Caller 20:  
+In Alabama, actually.
+
+[02:06:06] Art Bell:  
+Alabama. All right.
+
+[02:06:07] Caller 20:  
+Kind of transplanted from Pennsylvania, but I like to eat paste.
+
+[02:06:14] Art Bell:  
+Come again.
+
+[02:06:15] Caller 20:  
+Paste.
+
+[02:06:16] Art Bell:  
+Paste. You mean like Elmer's glue? That kind of paste?
+
+[02:06:18] Caller 20:  
+Yeah. I ate paste when I was a little kid.
+
+[02:06:22] Art Bell:  
+Yeah.
+
+[02:06:23] Caller 20:  
+First grade. Do you ever have like you like roll them up in your palm and make the like peel and skin off your hand, right?
+
+[02:06:30] Art Bell:  
+Now you're talking about superglue.
+
+[02:06:33] Caller 20:  
+No, not superglue, because that stuff sticks your fingers together. I mean, like.
+
+[02:06:37] Art Bell:  
+Well, I mean, you said peel the skin off your hand.
+
+[02:06:41] Caller 20:  
+Oh yeah. Well, no, no, no, not literally peel the skin off your hand. But you take the Elmer's white glue.
+
+[02:06:46] Art Bell:  
+Yeah.
+
+[02:06:46] Caller 20:  
+And you put it on your hand and you let it dry.
+
+[02:06:48] Art Bell:  
+Yeah.
+
+[02:06:49] Caller 20:  
+And then when you peel it off, it looks like your skin.
+
+[02:06:53] Art Bell:  
+Yeah. And you would eat that?
+
+[02:06:57] Caller 20:  
+Yeah. That or like the kind of sticky, stinky stuff that smells kind of funny. Like in art class when you're a little kid, it's kind of white, but I don't.
+
+[02:07:09] Art Bell:  
+How much of it did you eat?
+
+[02:07:13] Caller 20:  
+Whenever, well, actually, whenever I got the chance.
+
+[02:07:16] Art Bell:  
+Really? I mean, is that the sort of thing you've got to develop a taste for, or did you naturally, you know? I mean, how did it start? Did you like casually lick your hand one day and say, "Ooh, that's good"?
+
+[02:07:26] Caller 20:  
+I don't know. It's. I always thought that when I was a little kid, it smelled kind of good and it tastes a little sweet. It's I don't know if it just starts from enjoying playing with it.
+
+[02:07:41] Art Bell:  
+Yeah.
+
+[02:07:42] Caller 20:  
+You know, but it always it's got a nice kind of sweet kind of taste to it. It's like a candy kind of thing, and I don't know. I always just kind of enjoyed it. I mean, I don't know how actually.
+
+[02:07:53] Art Bell:  
+How much of it do you actually think you might have consumed?
+
+[02:07:57] Caller 20:  
+In my lifetime. Well, yeah.
+
+[02:08:01] Art Bell:  
+I mean, if we're talking about your average Elmer's glue bottle.
+
+[02:08:07] Caller 20:  
+Okay, well, I don't know. I think like from like a because actually the first time you know you really come in contact with it is like when you're like in first grade or second grade, right?
+
+[02:08:18] Art Bell:  
+Right.
+
+[02:08:19] Caller 20:  
+And I think when I really got interested in it a little bit, if I get the chance now, you know, I'll kind of take a little bit of a lick of it.
+
+[02:08:31] Art Bell:  
+Yeah.
+
+[02:08:32] Caller 20:  
+But I mean, it's not like when I was a kid.
+
+[02:08:34] Art Bell:  
+So it's like you don't feast on it now.
+
+[02:08:36] Caller 20:  
+No, no.
+
+[02:08:38] Art Bell:  
+But you did when you were young.
+
+[02:08:39] Caller 20:  
+But I haven't had it. Yeah. Oh, absolutely. But I mean,
+
+[02:08:42] Art Bell:  
+Did anybody, your teachers, your mother, your father, anybody ever talk to you about it?
+
+[02:08:48] Caller 20:  
+No, it wasn't like a mom or dad kind of at the house thing. It was more of an in-class, like Wednesday art class kind of thing.
+
+[02:08:57] Art Bell:  
+Sure, when they'd give you glue and you'd be all right. Well, do were there any effects that you suffered or enjoyed from this? In other words, as the glue passed through your system,
+
+[02:09:09] Caller 20:  
+I don't really think so. Except for, like I said, I don't know. I don't know how weird this is, but I mean, I'm not necessarily embarrassed about it by it now. You know?
+
+[02:09:21] Art Bell:  
+No, it's all right. I you know what I used to eat?
+
+[02:09:24] Caller 20:  
+What
+
+[02:09:24] Art Bell:  
+Erasers?
+
+[02:09:25] Caller 20:  
+Erasers?
+
+[02:09:26] Art Bell:  
+Yeah.
+
+[02:09:27] Caller 20:  
+The pink kind.
+
+[02:09:28] Art Bell:  
+Well, the you know like the erasers on the end of a pencil.
+
+[02:09:31] Caller 20:  
+Right.
+
+[02:09:32] Art Bell:  
+I always thought they tasted reasonably decent.
+
+[02:09:34] Caller 20:  
+Well, there's a kind that it's about like an inch and well, it's about three quarters of an inch wide, about two inches long. It's called a Pink Pearl. You know what kind that is?
+
+[02:09:45] Art Bell:  
+Yeah, I wouldn't eat that.
+
+[02:09:46] Caller 20:  
+You.
+
+[02:09:47] Art Bell:  
+That's too much.
+
+[02:09:48] Caller 20:  
+No, it's good though.
+
+[02:09:48] Art Bell:  
+Well, yeah, but it's well anyway. So you ate glue?
+
+[02:09:53] Caller 20:  
+Yeah, absolutely paste. It's not exactly glue. It's it. Well, it is glue, but I don't mean like in the rubber cement kind of way.
+
+[02:10:01] Art Bell:  
+Yeah.
+
+[02:10:01] Caller 20:  
+Not the kind that you get on the brush, but I mean the paste that comes. It's a specific kind. Elmer's makes it, and when you open it up, it has a paddle inside, like a little thin kind of plastic. Sure. You know what I mean?
+
+[02:10:15] Art Bell:  
+Sure, of course I remember it.
+
+[02:10:17] Caller 20:  
+It was, I don't know, it's kind of tasty.
+
+[02:10:21] Art Bell:  
+Well, all right.
+
+[02:10:23] Caller 20:  
+I don't know if that's weird or not.
+
+[02:10:24] Art Bell:  
+I don't know. It may even have nutritional value, for all I know.
+
+[02:10:28] Caller 20:  
+I have absolutely no idea.
+
+[02:10:29] Art Bell:  
+All right. How old are you now?
+
+[02:10:32] Caller 20:  
+25\.
+
+[02:10:33] Art Bell:  
+25\.
+
+[02:10:33] Caller 20:  
+Yeah.
+
+[02:10:34] Art Bell:  
+It may be that you don't naturally eliminate it, and one day when you have not had enough liquids, the paste will solidify and glue you shut.
+
+[02:10:45] Caller 20:  
+Well, I had to have my appendix out in March. I don't know. I kind of wonder if that had anything to do with it. Either that or chewing bubble gum.
+
+[02:10:56] Art Bell:  
+Yeah, a lot of people swallow bubble gum. That's not good. All right. Well, listen. Thank you very much. Thank you. You definitely qualify as in there. He eats paste. Now, as an adult, he does not consume large quantities as he did earlier, but rather takes an occasional lick. On my international line, you are on the air. Good morning.
+
+[02:11:17] Caller 21 (Larry):  
+Good morning, Art.
+
+[02:11:18] Art Bell:  
+Where are you? Hello. Hello.
+
+[02:11:21] Caller 21 (Larry):  
+Yeah. Okay. Hey, welcome back.
+
+[02:11:23] Art Bell:  
+Well, thank you. Where are you?
+
+[02:11:25] Caller 21 (Larry):  
+From Kamloops, British Columbia.
+
+[02:11:27] Art Bell:  
+All right.
+
+[02:11:28] Caller 21 (Larry):  
+Larry.
+
+[02:11:28] Art Bell:  
+Yes, Larry.
+
+[02:11:29] Caller 21 (Larry):  
+Yes. While you were away, there was an item that made the national news here in Canada on the other CBC network about two amateur inventors in it was either Rockland, Quebec, or Rock Island, Quebec.
+
+[02:11:43] Art Bell:  
+Yes.
+
+[02:11:44] Caller 21 (Larry):  
+Who claimed that they came up with a device that attaches onto a conventional car engine and produces no emissions. Pretty bold claim.
+
+[02:11:57] Art Bell:  
+I should say. Now, where are these guys now?
+
+[02:12:00] Caller 21 (Larry):  
+Well, this was big news for two or three days in the media up here, and then nothing since.
+
+[02:12:06] Art Bell:  
+That's always the way it is.
+
+[02:12:09] Caller 21 (Larry):  
+They claimed they had a Toyota or something running in a garage for twenty four hours with emissions equipment hooked up to it, and that it gave off no emissions. This, if this is true, this is something that's a win win for environmentalists and oil companies.
+
+[02:12:23] Art Bell:  
+Well, you know why you haven't heard anything else, though, don't you?
+
+[02:12:26] Caller 21 (Larry):  
+Well, I can imagine the old 100-mile-per-gallon carburetor.
+
+[02:12:30] Art Bell:  
+You got it. The oil companies have dungeons, and people like that are in dungeons.
+
+[02:12:38] Caller 21 (Larry):  
+Well, they claim that they have been inundated with calls from every conceivable oil, gas, other interested parties.
+
+[02:12:46] Art Bell:  
+If you had to guess, do you think they're still alive?
+
+[02:12:48] Caller 21 (Larry):  
+Well, I would certainly hope so, but this was a prominent story in the news up here, and then it lasted three days, and I've heard nothing since.
+
+[02:12:58] Art Bell:  
+Mm-hmm. Well.
+
+[02:12:59] Caller 21 (Larry):  
+So you might want to keep your ear to the ground to hear if you hear any more on this.
+
+[02:13:03] Art Bell:  
+Well, you're in Canada, right?
+
+[02:13:05] Caller 21 (Larry):  
+Yeah. Well, I'd like to. I'm going to contact the CBC myself to try and find out if they have any more information on it.
+
+[02:13:10] Art Bell:  
+If you can get me a number, if you can.
+
+[02:13:12] Caller 21 (Larry):  
+I have your fax number.
+
+[02:13:14] Art Bell:  
+You have their fax number?
+
+[02:13:15] Caller 21 (Larry):  
+No, I have your fax number.
+
+[02:13:16] Art Bell:  
+Oh, my fax number. Okay, then.
+
+[02:13:17] Caller 21 (Larry):  
+I can send you the information if I find something.
+
+[02:13:19] Art Bell:  
+I said to me, and I will immediately follow up.
+
+[02:13:22] Caller 21 (Larry):  
+I thought you'd be interested in this story.
+
+[02:13:23] Art Bell:  
+Of course, I would even be willing to interview them from an oil company dungeon.
+
+[02:13:32] Caller 21 (Larry):  
+All right, well, I'll do a little digging and see if I can come up with any more information. And if anybody else listening knows any more about it, you know, call in.
+
+[02:13:39] Art Bell:  
+All right,
+
+[02:13:40] Caller 21 (Larry):  
+All right, Art.
+
+[02:13:41] Art Bell:  
+That's cool. Thank you very much. Sure, of course, I would interview somebody like that, or a pair of somebody's like that. But I fear for their safety, particularly in view of the fact that there has been no follow up. First time caller line, no, actually weird line. You're on the air. Hello.
+
+[02:14:01] Caller 22:  
+Well, hello, Art. Let me turn off the radio.
+
+[02:14:02] Art Bell:  
+Yes, oh yes, please.
+
+[02:14:03] Caller 22:  
+Thank you.
+
+[02:14:04] Art Bell:  
+Do that.
+
+[02:14:04] Caller 22:  
+Been enjoying it, and I'm so glad you're back. I missed you a lot.
+
+[02:14:08] Art Bell:  
+Well, I missed being here. Believe me.
+
+[02:14:10] Caller 22:  
+I'm weird because I've had these strange, strange and psychic experiences in my life, and I don't know how weird you think they are, but they seem to have fallen into three or four categories.
+
+[02:14:21] Art Bell:  
+Like what?
+
+[02:14:22] Caller 22:  
+Well, okay, the categories are like whatever happened, a couple of past lives that I learned about when I was a kid, and you got to understand I'm 54 years old, and this is just this is not just a hoot, but I really believe this about myself, but in retrospect, these were past life experiences, and then I went through a period of some you know like out of body type visioning things that turned out to happen, and then there's a spiritual nature, and there was a couple of prophetic dreams, and I don't know. I felt strange about it all my life,
+
+[02:15:01] Art Bell:  
+And I don't think that's weird.
+
+[02:15:05] Caller 22:  
+It's not.
+
+[02:15:05] Art Bell:  
+No. Well,
+
+[02:15:06] Caller 22:  
+I just. Well,
+
+[02:15:08] Art Bell:  
+I mean, not at least not in the context of my program. Well, that's the norm.
+
+[02:15:13] Caller 22:  
+Actually,
+
+[02:15:14] Art Bell:  
+I. Now, people who eat glue, swallow rocks, collect toenails, that's weird.
+
+[02:15:20] Caller 22:  
+That's weird. That's weird. That toenail thing there, that was a real kick to me.
+
+[02:15:25] Art Bell:  
+Can you imagine an entire coffee can full of toenails?
+
+[02:15:30] Caller 22:  
+I just wonder, you know, if that might not be a pollution problem in relation to ship releasing mass amounts of athlete's foot into the atmosphere.
+
+[02:15:39] Art Bell:  
+Oh my God! I never thought about that.
+
+[02:15:41] Caller 22:  
+I hope he keeps it closed.
+
+[02:15:45] Art Bell:  
+You mean with the plastic lid on?
+
+[02:15:46] Caller 22:  
+Yeah, well, sealed with wax, preferably, you know.
+
+[02:15:49] Art Bell:  
+All right, thank you very much. No psychic experiences cannot be considered weird on this program. They are the norm. Weird are some of the other things that we've heard about this morning. On my weird line, you're on the air. Good morning.
+
+[02:16:06] Caller 23 (Sachidananda):  
+Good morning, Art. How are you doing?
+
+[02:16:08] Art Bell:  
+All right. Where are you?
+
+[02:16:09] Caller 23 (Sachidananda):  
+I'm calling from San Jose, California.
+
+[02:16:11] Art Bell:  
+Okay.
+
+[02:16:12] Caller 23 (Sachidananda):  
+KSFO country.
+
+[02:16:13] Art Bell:  
+Yes, sir.
+
+[02:16:14] Caller 23 (Sachidananda):  
+And glad to hear you back from Egypt. Hope you had a good time.
+
+[02:16:18] Art Bell:  
+I did.
+
+[02:16:19] Caller 23 (Sachidananda):  
+And the reason I'm calling is, the reason is, I am none other than the great Sachidananda.
+
+[02:16:25] Art Bell:  
+The what?
+
+[02:16:26] Caller 23 (Sachidananda):  
+The great Sachidananda.
+
+[02:16:28] Art Bell:  
+What is that?
+
+[02:16:29] Caller 23 (Sachidananda):  
+Well, I am a master in the Great White Brotherhood.
+
+[02:16:34] Art Bell:  
+Great White Brotherhood?
+
+[02:16:36] Caller 23 (Sachidananda):  
+Yeah, you haven't heard of that?
+
+[02:16:38] Art Bell:  
+Is that like some sort of racist thing?
+
+[02:16:40] Caller 23 (Sachidananda):  
+No, no, no, no, no. It's got nothing to do with that.
+
+[02:16:43] Art Bell:  
+Well, it sounds that way. I mean, Great White Brotherhood.
+
+[02:16:46] Caller 23 (Sachidananda):  
+Well, white in this case refers to the light.
+
+[02:16:49] Art Bell:  
+Oh. Okay, then why don't you call it the Great Light Brotherhood?
+
+[02:16:55] Caller 23 (Sachidananda):  
+Well, that's another good name for it. Actually, I'd take that suggestion. The important thing is whatever people feel that means. You know, that means the right thing, not what the words are.
+
+[02:17:03] Art Bell:  
+Are you like an offshoot of the Trilateral Commission?
+
+[02:17:06] Caller 23 (Sachidananda):  
+No, in fact, we're the reverse. The Trilateral Commission is a member of what we call the False Illuminati, the Eye on the Pyramid, but we are the Pyramid in the Eye.
+
+[02:17:15] Art Bell:  
+Wait a minute! You're the Pyramid in the Eye?
+
+[02:17:19] Caller 23 (Sachidananda):  
+That's right. There's two ways of looking at reality.
+
+[02:17:22] Art Bell:  
+Uh huh.
+
+[02:17:22] Caller 23 (Sachidananda):  
+Right? Either you feel that your being is contained within a physical reality, which is the literally the Eye in the Pyramid, which is probably what you were when you went off to Egypt, right? You were the Eye inside the Pyramid.
+
+[02:17:34] Art Bell:  
+I was the Eyes in the Pyramid.
+
+[02:17:35] Caller 23 (Sachidananda):  
+Ah.
+
+[02:17:36] Art Bell:  
+I was even in the sarcophagus. Really cool. I've got a picture on the website.
+
+[02:17:41] Caller 23 (Sachidananda):  
+You know, I haven't gotten to that yet. I've got it.
+
+[02:17:43] Art Bell:  
+As a matter of fact, now I'm glad you mentioned that. Do you mind if I take a second out to tell everybody about something?
+
+[02:17:47] Caller 23 (Sachidananda):  
+I'd be delighted.
+
+[02:17:48] Art Bell:  
+There was a UFO that appeared over Las Vegas this last Friday, and I received a whole bunch of faxes and email about it. And finally, somebody sent me a photograph taken from a video shot of what appeared over Las Vegas, and it's on my website right now. And thank you for reminding me. So anybody who wants to see, yeah, right. Anybody who wants to see what appeared over Las Vegas, it's at `www.artbell.com`. Thank you. Oh, you're welcome.
+
+[02:18:18] Caller 23 (Sachidananda):  
+Anyway, so you know the sarcophagus figures into this thing because you see the pyramid was an initiation place to show people that to transcend from becoming the consciousness, the being trapped within inside physical reality, to get them to so more or less die, and when they die, not literally but figuratively, and when they died, they realized that all of physical reality is contained within consciousness. Actually, the reverse. That's what I mean by the pyramid in the eye.
+
+[02:18:51] Art Bell:  
+How many people are in this? I presume it is a secret brotherhood.
+
+[02:18:56] Caller 23 (Sachidananda):  
+Well, it's it is a secret brotherhood, but it's not secret by virtue of the fact that we don't tell anybody. It's mostly secret by the fact that nobody will believe you when you tell them. That's what makes it so weird in the context of today.
+
+[02:19:07] Art Bell:  
+See now, that's exactly how the Trilateral Commission flourishes.
+
+[02:19:11] Caller 23 (Sachidananda):  
+Well, the darkness always tries to emulate the light.
+
+[02:19:14] Art Bell:  
+Wow. But I mean, in a lot of ways, though your goals may be different, you sound a lot alike.
+
+[02:19:22] Caller 23 (Sachidananda):  
+Well, that's because the best disguise for the devil is as God, right?
+
+[02:19:27] Art Bell:  
+So you consider well. I'm sure the people in the Trilateral Commission consider themselves to be light beings.
+
+[02:19:32] Caller 23 (Sachidananda):  
+They do, but here's one difference. You can always tell them, Art, which is they will always try to trap and control people and take away their freedom. We in the Great Light Brotherhood, taking your suggestion, will always try to bring people to themselves. Like I'm not a guru. I may be a master, but I'm not a guru. I would never ask anybody to follow me because you know what? You know this. Everyone recognizes the truth for itself when they hear it. Everyone always makes the judgment of truth by themselves.
+
+[02:20:00] Art Bell:  
+Do you guys have like secret ceremonies and secret handshakes and stuff?
+
+[02:20:04] Caller 23 (Sachidananda):  
+Sometimes you know. Sometimes you know, sometimes people get together, but not really. It's not really a brotherhood in the physical sense that we get together with meetings or whatever. But we know each other when we encounter each other, and we talk to each other, and we recognize the hallmarks.
+
+[02:20:17] Art Bell:  
+Okay, how would you recognize another brother?
+
+[02:20:21] Caller 23 (Sachidananda):  
+Well, one way to do it would be to talk to them for a while, and if they tell me the great secret, the last secret, which is there's only one consciousness in the universe, not many, then I know right away that it's a brother. Yes.
+
+[02:20:37] Art Bell:  
+Okay. Well, that's cool. Thank you.
+
+[02:20:39] Caller 23 (Sachidananda):  
+That weird?
+
+[02:20:40] Art Bell:  
+Yeah, that's weird. Take care.
+
+[02:20:43] Caller 23 (Sachidananda):  
+You too, Ike.
+
+[02:20:44] Art Bell:  
+Bye. You know what you're hearing here? This is Cusco. It's from Apurimac III, and guess what the name of this cut is? It's called Pahrump, Big Water. Now I ask you, is that cool or what? Pahrump, Big Water, from Apurimac III by Cusco, honoring my little town.
+
+[02:23:04] Art Bell:  
+Here I am indeed, and we are doing what's called a weird line tonight. I'm doing this in preparation for becoming a judge. To be a judge, because Strange Universe is going to have a contest to find the weirdest person in the world, and I already have several obvious contestants this morning, don't I? So I can see this is going to be fun. No question about it. Here's a fax from somebody. Hi, Art. Just about everybody I know, including myself, thinks I'm weird. For example, my favorite desert dish, excuse me, dessert, is a vanilla ice cream with a rich topping of Pepto-Bismol and a couple of slices of pickle. Come on! I also prefer to drive my car in reverse rather than forward, and with deflated tires. What do you think of that? Regards from Merrick in Vancouver, B.C. You drive your car in reverse with deflated tires? Definitely abnormal. On my weird line, you're on the air. Good morning.
+
+[02:24:23] Caller 24:  
+Hi, Art.
+
+[02:24:25] Art Bell:  
+Hello there.
+
+[02:24:27] Caller 24:  
+That one broke me up. I'm so sorry. Yeah, I learned to do something a long time ago, and I talked you off air a little bit. Anyway, I can separate traffic. Okay, And what I do is, this is Los Angeles. Listeners are on now. You can
+
+[02:24:42] Art Bell:  
+Set, oh, of course, you can separate traffic.
+
+[02:24:45] Caller 24:  
+Yes. What I do is, is I learn to do this through a certain amount of meditation and incantation, and what I can do is I can separate them just by you meditate first, and you do this over a study of a period of time. And for the Los Angeles listeners, this will be important to them. Very. I used to work in Long Beach, and I used to go over to a San Pedro area, okay. And that 405 over there is about oh ten lanes wide anyway, and I was in a hurry always because I worked the night shift.
+
+[02:25:16] Art Bell:  
+Sure.
+
+[02:25:17] Caller 24:  
+And the traffic would just get out of my way, just get out of my way. And when I go past a car, as an example, when I'm driving, let's say up to Santa Barbara, when I used to do that. Now, because I live in the Oregon Coast at this moment, but anyway, what I do is I get up near a car, and they always pull back because I'm thinking that they're thinking that I am going faster than them, and the truth of the matter is I'm not. And what they do is they back off their throttle, and I go right past them. And I'll tell you what, it works ninety percent of the time.
+
+[02:25:47] Art Bell:  
+So you induce in them,
+
+[02:25:49] Caller 24:  
+You bet,
+
+[02:25:51] Art Bell:  
+A feeling that that you are really, really going fast, and they need to get out of your
+
+[02:25:55] Caller 24:  
+Way. Absolutely. And the thing is, I stopped doing this, and these your L.A. listeners will be able to verify this. For the last four or five years, I lived in Los Angeles, which is in the late seventies and early eighties, there was eight shootings on the four hundred five.
+
+[02:26:13] Art Bell:  
+You don't think you were responsible, do you?
+
+[02:26:15] Caller 24:  
+No, no, no. I'm not responsible, but I thought that maybe if I did this kind of thing and people didn't know it was going on, they might take a shot at me. But there's a better one than that. Now this one is a little different, but it comes out the same. I can stop the rain. Now, here is the kicker to that. I had this is done through emotion. Now I won't say this is. You can stop rain. Yes, I've done it. I had. Well,
+
+[02:26:41] Art Bell:  
+Then you are the answer to that famous question posed by Creedence Clearwater Revival.
+
+[02:26:45] Caller 24:  
+No, I'm gonna. But
+
+[02:26:46] Art Bell:  
+Remember that who'll stop the rain?
+
+[02:26:48] Caller 24:  
+I'll tell you what I could demonstrate it to you if you give me a reason to. Now this was the reason.
+
+[02:26:53] Art Bell:  
+Well, it doesn't rain enough here to make a good demonstration, but
+
+[02:26:58] Caller 24:  
+No, I seriously did this, and I have a. Why I say I have 125 witnesses or thereabouts is I had a dear, dear friend that died. I felt prematurely, and I was very, very upset. And his wife, which was a dear friend of mine also, was very upset. And it was a rainy, rainy day that they buried him.
+
+[02:27:19] Art Bell:  
+Okay, sure.
+
+[02:27:21] Caller 24:  
+And the thing is, is I walked her back to the car, the poor lady. Okay, so I did that. The widow. And the thing yes, and the thing is, is I felt so bad, and the thing is, I felt bad through the funeral because this was an outdoor funeral because they didn't have the money. Art, it really was sad for me. Still sad. Anyway. And what I did is, I talked to call it God if you wish, but I wanted the rain to stop. I didn't want it to rain on her. He didn't matter, and so I knelt by her on in the car in the you know limousine and so forth. And during that period of time, it had stopped raining, and I've done this twice, and it was all over an emotional response from me, which is not the same as the parting of traffic. This was an emotional thing.
+
+[02:28:11] Art Bell:  
+I understand now.
+
+[02:28:12] Caller 24:  
+So I think I have the power to do it
+
+[02:28:15] Art Bell:  
+Because well, this is a hell of a year for you because there is El Nino. You know what that is?
+
+[02:28:20] Caller 24:  
+Yeah, you bet I do. Hey, hey, when I can go off the pier and catch tuna, and they get a marlin in Seattle. See, I live right up. Well, you know what Coos Bay is? Of course, that's where I rain up there. Yeah, I live there. And the thing is, is we're getting fresh tuna right off the bay here. And the thing is, is tuna are usually 250 miles out. Okay, so that gives you an example of what's going on. And guess what? I live at a good position here, and I've been able to. There was a hurricane, a class two hurricane came over here, and it did very little damage. And I
+
+[02:28:56] Art Bell:  
+And you take credit for that?
+
+[02:28:58] Caller 24:  
+No, no, no, I don't. No, no, no, no, no. Oh, yeah, get it straight. I take credit for this house that I live in not to be damaged.
+
+[02:29:06] Art Bell:  
+I see.
+
+[02:29:06] Caller 24:  
+Well,
+
+[02:29:07] Art Bell:  
+So in other words, you can have a personal localized effect.
+
+[02:29:10] Caller 24:  
+That is correct, and I wouldn't want to go any further than this. I am not God. I have a certain amount of power, and I got it through my teachings and my learning.
+
+[02:29:20] Art Bell:  
+Well, that is to most people a little godlike.
+
+[02:29:23] Caller 24:  
+Well, yeah. Well, I think we're all part of that one that is. Anyway, there is only one. By the way, I think you know that already.
+
+[02:29:30] Art Bell:  
+Well, I know, but there's a little piece of him in all of us. I think.
+
+[02:29:32] Caller 24:  
+I do believe that it's called it's. It's a thing. I run a little group here, and I call it the Church of I Am, and what it means I Am God, and what I Am God means is not an egotistical position.
+
+[02:29:46] Art Bell:  
+Am I also tax exempt?
+
+[02:29:50] Caller 24:  
+If you wish to be. All right.
+
+[02:29:51] Art Bell:  
+I don't know. I've got to run, sir. I appreciate your call, and I appreciate your ability be able to stop the rain. That's cool. I would like to see that demonstrated, particularly on you know, like one of those steady rainy days where you know it's going to rain all day long. We get very few of them in the desert, but I would love to see a demonstration of that. Good morning. You're on my weird line and on the air.
+
+[02:30:20] Caller 25:  
+Good morning, Mister Bell.
+
+[02:30:21] Art Bell:  
+Hi.
+
+[02:30:22] Caller 25:  
+It's a pleasure listening to a program, but I might qualify for the category that you've stated.
+
+[02:30:27] Art Bell:  
+You are.
+
+[02:30:28] Caller 25:  
+I might possibly call it qualify.
+
+[02:30:30] Art Bell:  
+In what way?
+
+[02:30:31] Caller 25:  
+I'm the only individual, so far as I know, in the world that has a system that I designed that's keeping me alive. An off-the-shelf hardware. I am totally 100% dependent upon pacemaker technology.
+
+[02:30:45] Art Bell:  
+Yes. Well, there are many people with pacemakers.
+
+[02:30:48] Caller 25:  
+Oh, but that's not the story. The thing is that out of the million or so in this country of pacemakers, about 250,000 are totally dependent upon pacemakers.
+
+[02:31:00] Art Bell:  
+Yes.
+
+[02:31:00] Caller 25:  
+In other words, if one of the 50 or so parts, the component parts in the pacemaker, malfunctions,
+
+[02:31:05] Art Bell:  
+They're out. They're dead. They're dead. Yeah.
+
+[02:31:07] Caller 25:  
+So over the years, I had tried to come up with some means to find a way to build a redundancy system for those who are totally pacemaker dependent, such as myself. And I finally was able to do this in 1983. I had the system implanted, and since that time, the system has kept me alive. And when one event, when two pacemakers malfunctioned, and they malfunctioned in such a manner they were firing intermittently to keep the heart going.
+
+[02:31:35] Art Bell:  
+Bad news.
+
+[02:31:36] Caller 25:  
+Bad news. So the point being is that I have just had my system rejuvenated, replaced. You might say for the third time, except that this second time or third time on the system, the physicians refused to go ahead because they couldn't understand why you would need more than one pacemaker.
+
+[02:31:54] Art Bell:  
+So your idea, what you've done is to put two pacemakers.
+
+[02:31:58] Caller 25:  
+This is correct. What I used off-the-shelf hardware, Art, and we put in one pacemaker that runs a steady rate. It's called VVI. Runs at let's say 80 beats. That's the primary power source. The secondary backup unit is set to kick in at 45. If the main pacemaker or the primary unit malfunctions or the lead should go bad,
+
+[02:32:25] Art Bell:  
+Yeah,
+
+[02:32:26] Caller 25:  
+And it drops down below when it once it hits 44, the backup unit comes on and kicks in. It will keep me alive long enough to get the main source replaced.
+
+[02:32:38] Art Bell:  
+I've got you. And you designed this yourself.
+
+[02:32:40] Caller 25:  
+Yes.
+
+[02:32:40] Art Bell:  
+Well, how did you get them to implant it into you?
+
+[02:32:42] Caller 25:  
+I had one heck of a time, right? You cannot imagine talking to physicians as an aerospace type is like talking to a brick wall. I had a very devil of a time getting this thing in. Right now, I've got the secondary backup as I'm looking at a possible failure on the leads in the near future, and I just came out of hospital where they refused to replace the second backup unit.
+
+[02:33:07] Art Bell:  
+I understand.
+
+[02:33:07] Caller 25:  
+And they had me under anesthesia. It's a sticky thing, but the really unfortunate thing is I have had this unit this system implanted, which is redundancy backups in aircraft. As you know, we have three backups. We had on the shuttle flights. We've got three power generators. The one flight, two of them failed.
+
+[02:33:27] Art Bell:  
+Sure.
+
+[02:33:28] Caller 25:  
+So it seems incredible that it is so difficult to get the medical profession to realize that it's not a medical necessity, as they say, in having two pulse generators. It's a matter of redundancy or safety.
+
+[02:33:43] Art Bell:  
+Well, you know, with a pacemaker, of course, you cannot get near strong RF fields.
+
+[02:33:48] Caller 25:  
+Well, they have pretty well shielded that out. They have they put a couple of Zeners in these things, which does shield them. I haven't had any problems.
+
+[02:33:56] Art Bell:  
+You're referring to Zener diodes, right?
+
+[02:33:58] Caller 25:  
+Yeah, right. I haven't had any problems. I've been in power generating plants, and I had no problems.
+
+[02:34:04] Art Bell:  
+Well, that's one thing, but an intense RF radio frequency field is something else again.
+
+[02:34:09] Caller 25:  
+Well, I imagine if you were in an MRI, it might shut you down.
+
+[02:34:12] Art Bell:  
+Oh, an MRI? That'd definitely do you.
+
+[02:34:14] Caller 25:  
+I think that might do it in. But the main thing is, as far as I know at this time, I'm the only person in the world with a redundant redundancy system. And it's a shame I can't get the word out.
+
+[02:34:25] Art Bell:  
+Well, try getting it through the FDA. Good luck.
+
+[02:34:29] Caller 25:  
+Exactly. Good luck. But I'd say that anyone that has a backup system for essentially total function of heart operation would be considered unusual.
+
+[02:34:38] Art Bell:  
+Okay, well, I wouldn't consider that weird, though. I would consider that to be a medical breakthrough. In other words, here is a man who has designed a backup that, once the heart rate, which is supposed to be maintained at eighty, drops to forty, the backup automatically kicks in, giving the doctors time to get another pacemaker in. He has designed his own backup system. Brilliant. On my weird line, you're on the air. Hello.
+
+[02:35:08] Caller 26 (Dan):  
+Good morning, Art. This is Dan in Virginia.
+
+[02:35:10] Art Bell:  
+Hi, Dan.
+
+[02:35:11] Caller 26 (Dan):  
+Welcome back. Thank you.
+
+[02:35:12] Art Bell:  
+Ah, it's good to be here.
+
+[02:35:13] Caller 26 (Dan):  
+I have a couple of questions. Before I get into the questions, there was something that happened last night. I was listening to WRC here in Washington, and within 30 minutes, right in the middle of your program, they start running this emergency test.
+
+[02:35:32] Art Bell:  
+Oh, yes. And stations are required to do that every so often.
+
+[02:35:38] Caller 26 (Dan):  
+Well, it's very unusual. Most of the time, when they do that kind of a test, they do it during a break, not in the middle of a program.
+
+[02:35:45] Art Bell:  
+Well, it depends. Now, some sometimes it is an automated deal, and it just runs when it is told to run.
+
+[02:35:52] Caller 26 (Dan):  
+I see. Okay. I was going to ask you while you were in the pyramid, did you have any unusual sensations or expanded consciousness while you were inside? Yes. Would you mind that?
+
+[02:36:08] Art Bell:  
+No, I will. Sure, I'll talk to you about it. All right. Please listen on the air there near our nation's capital. Yes, the answer is yes. And it occurred when I laid in the sarcophagus. There is actually a photograph of me laying in there. And let's see. How do I describe to you what I felt? I spoke words when I was lying in the sarcophagus, and there was a resonance that I did not just hear, but I felt in every part of my being. I'm going to describe this the best way I can. I guess I've been waiting for somebody to ask that question. In every bone, in every fiber of my being, I felt a resonance occurring as I simply spoke. I heard the resonance, but more than hearing it, I felt it. Now I don't know if this properly describes it, and I really, I just can't put the right words together to exactly describe to you what I felt, a deep, all-consuming resonance that I could feel in every fiber of my being, and that's the only way I can think of to describe it. And I have never in my life felt anything like that before. Now, it didn't lead to any out-of-body anything. However, given, for example, an entire night to go up there in the dark with nobody else present, and to be able to lie in that sarcophagus, I can imagine that much more would occur. So I've done the best I can. That's what I felt. It didn't take me to any strange place. I didn't have an out-of-body experience or anything like that. But I did absolutely feel a resonance that was everywhere. And that's insufficient. I'm sorry, I can't do better than that. But that's the best answer I can give. First time caller line, you're on the air. Hi.
+
+[02:38:31] Caller 27:  
+Yeah.
+
+[02:38:32] Art Bell:  
+Weird line, actually. Right. Are you weird?
+
+[02:38:36] Caller 27:  
+No. I was just talking about a carburetor. A carburetor? I heard on the radio a while ago, or at least I'm listening on the tape. I got a hundred mile an hour carburetor.
+
+[02:38:45] Art Bell:  
+Well, first of all, you've got your radio on. That's a no-no.
+
+[02:38:49] Caller 27:  
+Yeah.
+
+[02:38:50] Art Bell:  
+Yeah. Number two, no, we were not talking. Well, only in passing. There are a couple of guys who claim to have something real hot up in Canada, and I said, "You've still got your radio on." I got it off. You got it off now. It's the old 100-mile-per-gallon carburetor story, you know, that's locked up somewhere in oil company shelf.
+
+[02:39:11] Caller 27:  
+You know, there's a bunch of designs. There's like eight or ten designs for the as a vapor carburetor or a hundred mile carburetor. But I got one that's running on an engine. If you'd like to see it.
+
+[02:39:23] Art Bell:  
+Where?
+
+[02:39:24] Caller 27:  
+I live in Houston.
+
+[02:39:25] Art Bell:  
+So I'd have to come all the way to Texas.
+
+[02:39:27] Caller 27:  
+Well, I can bring it to you.
+
+[02:39:30] Art Bell:  
+Hundred miles a gallon, huh?
+
+[02:39:31] Caller 27:  
+Hundred miles a gallon.
+
+[02:39:32] Art Bell:  
+In what kind of car?
+
+[02:39:34] Caller 27:  
+Ah, it's on a 350 Chevrolet motor.
+
+[02:39:36] Art Bell:  
+Really?
+
+[02:39:37] Caller 27:  
+I've been using 350.
+
+[02:39:38] Art Bell:  
+Now that should be normally a gas hog.
+
+[02:39:41] Caller 27:  
+Yeah, well some there's different Chevrolets, different cubic inches. Some of them is you know bigger.
+
+[02:39:47] Art Bell:  
+And you have this?
+
+[02:39:48] Caller 27:  
+I have one.
+
+[02:39:49] Art Bell:  
+You have one?
+
+[02:39:50] Caller 27:  
+I have one sitting in my garage. I've been working on this stuff about 25 years.
+
+[02:39:54] Art Bell:  
+Do you have any idea what the oil companies would do to you if they caught you?
+
+[02:39:58] Caller 27:  
+Yeah, a friend of mine was Fisher. He lived in El Paso. He invented Michael Brown is selling them right now. The venturi travels up and down. And the he come up missing.
+
+[02:40:14] Art Bell:  
+Yeah. See, aren't you afraid of that?
+
+[02:40:18] Caller 27:  
+Well I got a shop and I got some pretty mean old boys that hang around. Mechanics, you know. So if they get me, they get me. But the information will be out there.
+
+[02:40:32] Art Bell:  
+Well, I'm sure that's what they all thought. I mean, you're not the only one who's done this,
+
+[02:40:36] Caller 27:  
+Right?
+
+[02:40:37] Art Bell:  
+According to history,
+
+[02:40:38] Caller 27:  
+Right? According to history, this system has been around for a long time. It was patent. You go to the patent office in 1932. It was the first vapor carburetor built.
+
+[02:40:47] Art Bell:  
+So you would what? You would drive it out here and show it to me?
+
+[02:40:51] Caller 27:  
+Right now, I got it on the stationary engine. I'm building a generator right now, so I can run it stationary. You should be welcome to fly in here, and I'll pick you up at the airport.
+
+[02:41:03] Art Bell:  
+Now I've got to go to Texas. Well, let me think about it. Send me some information on it. You never know. I might do it. Yeah, it'd make a good show.
+
+[02:41:17] Caller 27:  
+Ah, it would make a cool show. It's about. There's at least. I've got plans for at least seven different ones.
+
+[02:41:24] Art Bell:  
+All right. All right. I appreciate the call, sir. Thank you. West of the Rockies, you're on the air without much time. Hello. Hello. How you doing?
+
+[02:45:33] Caller 28 (Dave):  
+Hey, Art.
+
+[02:45:33] Art Bell:  
+Hi.
+
+[02:45:34] Caller 28 (Dave):  
+This is Dave. I'm calling you from Central Iowa.
+
+[02:45:36] Art Bell:  
+Iowa, yes, nation's heartland.
+
+[02:45:38] Caller 28 (Dave):  
+Gosh, when I was a little kid, there were these, I don't know if this was a dream or what, but it was constant, constantly happening to me. These creatures would come into my room.
+
+[02:45:51] Art Bell:  
+Really?
+
+[02:45:52] Caller 28 (Dave):  
+And I would refer to them as beeties.
+
+[02:45:54] Art Bell:  
+Beeties?
+
+[02:45:55] Caller 28 (Dave):  
+Yes, and they were tiny little, like three-foot-tall creatures with heads that looked like pickaxes, totally black-colored, like night black.
+
+[02:46:04] Art Bell:  
+Oh man!
+
+[02:46:06] Caller 28 (Dave):  
+But the thing that got to me was some of them had paper sacks with large, big black eyes. And like a few years ago, I saw that book cover of a book by, I think, Whitley Strieber.
+
+[02:46:20] Art Bell:  
+That's right. *Communion*.
+
+[02:46:22] Caller 28 (Dave):  
+Yes, and
+
+[02:46:24] Art Bell:  
+And you recognize them?
+
+[02:46:25] Caller 28 (Dave):  
+And vaguely, yes. I don't know if that's what it was, but it scared the heck out of me. I don't know if that's what it was, but like these things would come into my room at night.
+
+[02:46:35] Art Bell:  
+And do what?
+
+[02:46:36] Caller 28 (Dave):  
+Well, surround me and make this weird noise. It was kind of like a kind of, but like it was all out of sync. There was like a lot of them.
+
+[02:46:44] Art Bell:  
+Let me hear that again.
+
+[02:46:46] Caller 28 (Dave):  
+It was like a kind of like a weird like breathing through your teeth noise.
+
+[02:46:51] Art Bell:  
+Oh man.
+
+[02:46:52] Caller 28 (Dave):  
+But some of it sounded like kind of like it was coming out of an electronic box or something. It was really.
+
+[02:46:56] Art Bell:  
+I thought that sounded like the guys who breathe in slasher movies.
+
+[02:47:00] Caller 28 (Dave):  
+It yeah, who knows? But it was I don't know. I've only told my parents and like one friend about it, and it's, you know, it was like when I was two or three years old. I can remember it way back then. It was just always at this one old house we lived at. It's never happened, you know. After that, it was something else, I guess.
+
+[02:47:20] Art Bell:  
+Very weird, sir.
+
+[02:47:21] Caller 28 (Dave):  
+Definitely weird.
+
+[02:47:23] Art Bell:  
+Do you think they did anything to you?
+
+[02:47:26] Caller 28 (Dave):  
+Gosh, you know, I don't know. Other than the fact that it was way too intense to have been a dream. I mean, maybe it was. I don't know. Little kids have wild imaginations.
+
+[02:47:39] Art Bell:  
+I suppose you told your mom or dad.
+
+[02:47:41] Caller 28 (Dave):  
+Oh yeah.
+
+[02:47:42] Art Bell:  
+What they say?
+
+[02:47:43] Caller 28 (Dave):  
+I think they just shrugged it off as you know, dumb little kid. Yeah. Whatever. But.
+
+[02:47:48] Art Bell:  
+Did you go under the covers?
+
+[02:47:49] Caller 28 (Dave):  
+Yeah. Like I used to wake up on the floor under the bed. You know, I don't remember getting there, but heck, I know. Guess I'll never know what it was.
+
+[02:48:02] Art Bell:  
+Is there anything unusual now in your adult life that you can describe?
+
+[02:48:07] Caller 28 (Dave):  
+You know, after I read Strieber's books and stuff, and I tried to think of any sort of a weird, you know, missing time type of thing or anything like that.
+
+[02:48:16] Art Bell:  
+Sure.
+
+[02:48:17] Caller 28 (Dave):  
+And I can't think of anything that's happened since then. So it might have just been like a dream thing or something. Who knows?
+
+[02:48:25] Art Bell:  
+How old are you now?
+
+[02:48:26] Caller 28 (Dave):  
+I'm 23 right now.
+
+[02:48:28] Art Bell:  
+23\. Well, there's a lot of life left for you, and it may yet manifest itself.
+
+[02:48:33] Caller 28 (Dave):  
+Well, maybe I'm better off never finding out.
+
+[02:48:37] Art Bell:  
+Yeah, that's right. Maybe you are. Thank you very much for the call. I don't like the sound of that. Little guys about three feet tall with heads like pickaxes. Yuck. Total yuck. West of the Rockies, you are on the air. Good morning.
 
 [02:48:54] Caller 29:  
 Hi, Art. How are you?
