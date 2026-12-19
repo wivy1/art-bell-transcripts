@@ -2049,7 +2049,13 @@ Right?
 They appear to be really super duper cameras.
 
 [02:12:54] Art Bell:  
-All right, so let me jump ahead, and here's what we're going to do. My mind now. We're going to take the pictures with these secret cameras. We're going to beam it back to Earth, not using radio that can be intercepted, but lasers that cannot. And then we're going to decide whether we want to tell the world what we just found.
+All right, so let me jump ahead, and here's what we're going to do.
+
+[02:12:57] Richard C. Hoagland:  
+Read my mind now.
+
+[02:12:58] Art Bell:  
+We're going to take the pictures with these secret cameras. We're going to beam it back to Earth, not using radio that can be intercepted, but lasers that cannot. And then we're going to decide whether we want to tell the world what we just found.
 
 [02:13:13] Richard C. Hoagland:  
 Mr. Bell, you go to the head of the class.
@@ -2283,10 +2289,10 @@ Now that one, that one, that one.
 It's too damn symmetrical.
 
 [02:24:22] Art Bell:  
-Yeah, that one is way too symmetrical. That really.
+Yeah, that one is way too symmetrical.
 
-[02:24:25] Richard C. Hoagland:  
-And it's got a pipe.
+[02:24:24] Richard C. Hoagland:  
+That really- And it's got a pipe.
 
 [02:24:26] Art Bell:  
 And it's shiny too. And it's shiny.
@@ -2715,7 +2721,13 @@ Yes. Hello, can you hear me?
 Yes, we hear you. Go ahead.
 
 [02:48:31] Caller 9:  
-Oh, excellent, excellent. Hey, it's great to talk to you guys. I just wanted to ask Richard about the Dark Knight satellite. I mean, is that thing real? I can't find any information on it. I mean, what the heck is it?
+Oh, excellent.
+
+[02:48:33] Richard C. Hoagland:  
+Excellent.
+
+[02:48:34] Caller 9:  
+Hey, it's great to talk to you guys. I just wanted to ask Richard about the Dark Knight satellite. I mean, is that thing real? I can't find any information on it. I mean, what the heck is it?
 
 [02:48:47] Richard C. Hoagland:  
 Okay, what he's talking about, Art, is in the 1950s. The government and NASA didn't exist then, of course. It's before 58. Announced. This is before the launch of Sputnik, and before the launch of Explorer One, our own first satellite. Okay. There was some object in polar orbit that they called the Dark Knight, and it. There were a couple of news stories, including in the Washington Post. I've got the actual stories, and then all references and knowledge disappeared. Now you know as much as I do.
@@ -3094,8 +3106,11 @@ Hi.
 [03:08:44] Caller 16:  
 Is this me on the air?
 
-[03:08:48] Art Bell:  
-It is you. It is you. Yes.
+[03:08:48] Richard C. Hoagland:  
+It is you.
+
+[03:08:49] Art Bell:  
+It is you. Yes.
 
 [03:08:51] Caller 16:  
 Look at that. Okay. First of all, Art, I'd like to say Roswells, and-
