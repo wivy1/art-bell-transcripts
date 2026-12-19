@@ -1979,7 +1979,13 @@ Isn't that life though? Isn't that evolution? Isn't that progression? Isn't that
 Well, that's what's happening. So apparently, so east of the Rockies, you're on the air with James Van Praagh. Hi.
 
 [02:12:15] Caller 14 (Max):  
-Hello. Hello. Hi. How are you?
+Hello.
+
+[02:12:16] Art Bell:  
+Hello.
+
+[02:12:16] Caller 14 (Max):  
+Hi. How are you?
 
 [02:12:17] Art Bell:  
 I'm fine. Where are you, sir?

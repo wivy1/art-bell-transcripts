@@ -891,8 +891,11 @@ Okay. All right.
 [01:41:23] Art Bell:  
 Thank you very much. You never know exactly how to react to a story like that. I have no reason to believe he's not telling the truth. There's no way, of course, at this point to prove it. However, in the future, if he has such vivid visions, then he has the opportunity to get them here, and I'll get them on the air, and we'll memorialize them. Then we'll listen harder. East of the Rockies, you're on the air.
 
+[01:41:51] Art Bell:  
+Hi.
+
 [01:41:52] Caller 12:  
-Hi. Hi. How are you?
+Hi. How are you?
 
 [01:41:53] Art Bell:  
 Okay, sir. Where are you?

@@ -73,7 +73,13 @@ Well, they are spirits, but you just can't manifest them when there's no reason.
 [00:06:16] Art Bell:  
 All right. I think I've got you. We'll have to hold it right there. I don't know about that. A lot of people have said that they are of the negative side and that they are, you know, maybe the spirits that come and get you when it's your time. So somehow I can picture this shadow person standing at the door, just going with his finger, "Come here, little boy. It's your time." "No, but I don't want to go." "Come on, this way." Or maybe not. Maybe they're simply people out there having OBEs and a good time, and every now and then, when they're seen straight on, they get startled and they go in the other direction. I don't know. They might even be ghosts, or they might be them. My last caller's "them." This is Coast to Coast AM. We'll be right back.
 
-Now here's somebody with what I think is a pretty good idea. Remember the DNA that was submitted to scientists in Britain to test? They thought it might have been a Yeti, but the scientists tested the DNA, and they say it's not human. It's not any mammal they know of or can identify. It's good DNA. They simply don't know what it belongs to. Somebody wrote me an email and suggested that they clone whatever it is and find out what it is. Wouldn't that be interesting? If you could take a DNA of a completely unknown creature and simply clone it, grow it in the womb of a cow or whatever. You imagine the tension while you're waiting for whatever it is? East of the Rockies, you're on the air. Hello. Going once. Going twice, gone. West of the Rockies, you're on the air. Good morning.
+Now here's somebody with what I think is a pretty good idea. Remember the DNA that was submitted to scientists in Britain to test? They thought it might have been a Yeti, but the scientists tested the DNA, and they say it's not human. It's not any mammal they know of or can identify. It's good DNA. They simply don't know what it belongs to. Somebody wrote me an email and suggested that they clone whatever it is and find out what it is. Wouldn't that be interesting? If you could take a DNA of a completely unknown creature and simply clone it, grow it in the womb of a cow or whatever. You imagine the tension while you're waiting for whatever it is?
+
+[00:08:08] Art Bell:  
+East of the Rockies, you're on the air. Hello. Going once. Going twice, gone.
+
+[00:08:17] Art Bell:  
+West of the Rockies, you're on the air. Good morning.
 
 [00:08:18] Caller 2:  
 Oh, hello, Art.
@@ -1056,7 +1062,7 @@ Of course you haven't heard.
 I can't draw any connection that someone almost died that their body in some kind of way had to- the paddles had to be brought in or the CPR or some kind of thing happened that they almost died.
 
 [01:07:35] Art Bell:  
-By the way, have you seen that commercial on TV where the guy- they put the paddles on the guy? It's a credit card commercial, and they revive him and he's suddenly happy and indicates that he's so happy he saved money using this particular credit card. It's a right. Hold on, Albert. We'll be right back. Doctor Albert Taylor is my guest. This is Coast to Coast AM.
+By the way, have you seen that commercial on TV where the guy- they put the paddles on the guy? It's a credit card commercial, and they revive him and he's suddenly happy and indicates that he's so happy he saved money using this particular credit card. It's a riot. Hold on, Albert. We'll be right back. Doctor Albert Taylor is my guest. This is Coast to Coast AM.
 
 [01:08:13] Art Bell:  
 So tomorrow night the kiddies are out of the room, and right now too, because the next segment is going to contain some rather adult material, something we haven't covered with Al Taylor previously, but it's about to. This will be a trick easy question first from Ken in Phoenix, Arizona. I think it's a very interesting question. In my experience, the further out you go, the more peaceful, safe it becomes. Does Albert agree?
