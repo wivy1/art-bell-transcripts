@@ -88,7 +88,7 @@ Wow, you might ought to have somebody take a look. It's different. I've never se
 [00:08:11] Unknown Speaker 1 (recording):  
 I don't know. It's strange, um, but it's right out east-southeast. It's way up, and it's just a circle of a lot of different lights flickering, and it's different than any airplane.
 
-[00:08:26] Unknown Speaker 2:  
+[00:08:26] Unknown Speaker 2 (recording):  
 Okay.
 
 [00:08:30] Art Bell:  
@@ -288,7 +288,7 @@ In fact, I say I had I had an interesting confrontation. I was doing an I was do
 Right.
 
 [00:29:28] Bruce Goldberg:  
-And the the host of the show, who's an old friend of mine, his name is Tom Bauerle. You may know him. And Tom says, you know, I did some research, doctor. I have a little. I have a person I want. I want you to speak to. And I said, sure. Now, what he said was that the Department of Public Health said that for $10, anybody can walk in there and get the birth certificate of anyone, including Governor Cuomo.
+And the the host of the show, who's an old friend of mine, his name is Tom Bauerle. You may know him. And Tom says, you know, I did some research, doctor. I have a little. I have a person on the line I want, I want you to speak to. And I said, sure. Now, what he said was that the Department of Public Health said that for $10, anybody can walk in there and get the birth certificate of anyone, including Governor Cuomo.
 
 [00:29:46] Art Bell:  
 Right.
@@ -342,7 +342,7 @@ Yes.
 [00:34:23] Bruce Goldberg:  
 But I read the Bridey Murphy case, and I found that as a scientist and clinician, I found that extremely interesting. And I think you know. I want to test this hypothesis in dental school. I decided I wanted to use hypnosis for pain control and apprehension control, which is very important and an excellent use for dentistry. And I used it for 13 years in my dental practice.
 
-However, I wanted to test the hypothesis while I was a resident being trained in Florida. I took a course by the American Society of Clinical Hypnosis, which, by the way, does not believe in nor in any way accept the concept of reincarnation. I mean, they're a very, very hardline, very conservative, very straightlaced, and if not reactionary group. So I shouldn't get my my stimulation from them.
+However, I wanted to test the hypothesis while I was a resident being trained in Florida. I took a course by the American Society of Clinical Hypnosis, which, by the way, does not believe in nor in any way accept the concept of reincarnation. I mean, they're a very, very hardline, very conservative, very straightlaced, and if not reactionary group. So I sure didn't get my my stimulation from them.
 
 [00:35:02] Art Bell:  
 I see.
@@ -374,7 +374,7 @@ And what was interesting was that while I was working with her, I wasn't doing a
 
 She she had two habits and a phobia that I wasn't even aware of. She was a smoker, but a very infrequent one. She had a bulimic habit, which is a eating disorder, which of course is easy to hide if you don't live with the person or doesn't know that well. And then she also had a fear of water, which I didn't know because we used to go to the beach, and she would never go into water. But you know, a lot of women don't like to do it because of skin issues or whatever. They just you know like like to sun tan themselves. But she was afraid of the water.
 
-As a result of going through these regressions, she overcame each of those three issues, and I wasn't even trying to work with her. I never gave her any direct suggestions or any techniques. She just by going through the experience and by going through what I didn't know at that time was a technique I was led to to document and develop called the subconscious mindset, which we'll talk about, was able to actually help her to raise her own soul's energy and rise above the issue, like the immune system, if you will, and was able to permanently. I mean, I knew her for about 13 years. Or 12 or 13 years later, she eventually moved up to the East Coast, and I knew her professionally as we were colleagues. So here's a woman who overcame this issue is very, very extremely.
+As a result of going through these regressions, she overcame each of those three issues, and I wasn't even trying to work with her. I never gave her any direct suggestions or any techniques. She just by going through the experience and by going through what I didn't know at that time was a technique I was led to to document and develop called the superconscious mind tap, which we'll talk about, was able to actually help her to raise her own soul's energy and rise above the issue, like the immune system, if you will, and was able to permanently. I mean, I knew her for about 13 years. Or 12 or 13 years later, she eventually moved up to the East Coast, and I knew her professionally as we were colleagues. So here's a woman who overcame this issue is very, very extremely.
 
 So that really got me into the idea that you know something this deserves more attention. I immediately developed a part-time practice even before I developed my full-time my dental practice. I was actually a resident at the time, and when I moved back to Baltimore to do open my dental office, I practiced dentistry only two years full-time and hypnotherapy part-time. Within two years, hypnotherapy was now my full-time practice, and dentistry was about 10 hours a week. So it was it was a very intense dedication and commitment very early to hypnotherapy.
 
@@ -564,7 +564,7 @@ Okay.
 [00:53:52] Bruce Goldberg:  
 See, so therefore that gives again indirect but very substantial evidence. Anyway, they go through. There are various different procedures. Everybody has their own mentality. For example, in Past Lives, Future Lives, I describe a talk show host from Baltimore who's now in New York, Harry Martin, who's now at WABC-TV, New York, who went to this like dome experience where he would choose his next life. He was in like a dome experience, in almost the equivalent of a network headquarters, where you'd have monitors showing all your past lives, your your future options, and and then he was he would have his masters and guides, his higher self would be there, his departed relatives, that he had all kinds of advice as to what to choose in his next life.
 
-Other people might report being on the Himalaya mountaintops or whatever you feel comfortable is what you're given. But there isn't in between life state where you are accessing what we call your higher self, which as you'll see is very important for the therapeutic components of what I do.
+Other people might report being on the Himalaya mountaintops or whatever you feel comfortable is what you're given. But there is an in-between-life state where you are accessing what we call your higher self, which as you'll see is very important for the therapeutic components of what I do.
 
 [00:54:44] Art Bell:  
 All right, I, I've got to touch on it. Religion is going to mix into all of this for a lot of people, and so I would ask you: Is there any report that these people give of a review, a judgment of any sort, with regard to the life just lived?
@@ -697,7 +697,7 @@ All right, we've got to get to telephones here, but here's a question came in by
 [01:15:34] Bruce Goldberg:  
 No, actually, what God is very interesting. This is something that is going to both disappoint and thrill some of your listeners. You can you can pray, you can go through all kinds of mentalities and rituals all you want to, you will never contact God by doing that because God has no conception to the lower five planes or the karmic cycle. What God is is not a mathematical constant. It's actually the energy that we have a remnant of our superconscious mind, which is a clinical term, and it's actually provable, by the way, demonstrable. Our superconscious mind, or what your listeners would be would known in the literature as the higher self, is actually a remnant of the God energy.
 
-The only time you ever go to meet the God energy is when you are perfect, when you ascend into the higher planes and go to either whatever you believe in, whether it be the thirteenth plane, the All That Is, Nameless Plane. There's all kinds of name sports that are all man made, if you will. But yes, is a God. God is energy, and energy is the basis of the universe. The Big Bang theory, which I, by the way, buy as a concept until proven otherwise, says that the universe began as a pencil point full of energy that exploded. It was energy, not matter, that preceded it. In fact, the basis of the universe is energy, nothing else. So the God energy is nothing but a perfect form of that energy of which we have a remnant of, and therefore, yes, there is hope and salvation.
+The only time you ever go to meet the God energy is when you are perfect, when you ascend into the higher planes and go to either whatever you believe in, whether it be the thirteenth plane, the All That Is, Nameless Plane. There's all kinds of names for it that are all man made, if you will. But yes, is a God. God is energy, and energy is the basis of the universe. The Big Bang theory, which I, by the way, buy as a concept until proven otherwise, says that the universe began as a pencil point full of energy that exploded. It was energy, not matter, that preceded it. In fact, the basis of the universe is energy, nothing else. So the God energy is nothing but a perfect form of that energy of which we have a remnant of, and therefore, yes, there is hope and salvation.
 
 And not only that, but I've done progressions. You know, I developed the field of progression hypnotherapy in 1977 when I asked the patient to go to the origin of a problem, and she decided to go into the 23rd century rather than back in time as I suspected she would. And I've taken patients as far forward as the 36th century, and that is documented, Past Lives, Future Lives. And so yes, there is going to be quite a future for us, for human
 
@@ -819,7 +819,7 @@ I know, but your listeners out there, unfortunately, they've been brainwashed to
 
 So, but the communication, you'll find that these communications that people receive from these spirits, if you will, or poltergeists, are really quite positive and very beautiful. They're not like desperate.
 
-Sometimes there is a difficulty in a traumatic death which has to be worked out, and in one of the techniques which I'd like to deal with more here is the idea of what we call a superconscious mind level, where the patient is trained to access their own higher self. Not only can they perceive their own past and future lives, but they can also access departed loved ones. They can access their own guides and be instructed as to how they can help empower themselves and to go on with their life and to accomplish goals and do many other things. We're all seeing future events.
+Sometimes there is a difficulty in a traumatic death which has to be worked out, and in one of the techniques which I'd like to deal with more here is the idea of what we call a superconscious mind level, where the patient is trained to access their own higher self. Not only can they perceive their own past and future lives, but they can also access departed loved ones. They can access their own guides and be instructed as to how they can help empower themselves and to go on with their life and to accomplish goals and do many other things, as well as seeing future events.
 
 [01:25:42] Art Bell:  
 Haven't you ever wondered, though, doctor, whether it's something we really ought to be doing? In other words, accessing this higher self while we're here - is it something we're really intended to do, or are we tampering with Mother Nature?
@@ -985,13 +985,13 @@ So you're
 [01:35:40] Bruce Goldberg:  
 Perfectly safe. And like I say, the out-of-body experience tape is is a very complicated one in a sense that you don't just play it once and all of a sudden you know go to Cleveland. But it it takes a little bit of conditioning, but it's a very beautiful experience and it's one that like I say anyone can do.
 
-And have you had some experiences that that that have you had out other experiences that you can recall, Jennifer, that you're referring to?
+And have you had some experiences that that that have you had out-of-body experiences that you can recall, Jennifer, that you're referring to?
 
 [01:36:02] Caller 6 (Jennifer):  
 No, no. Well, actually, there there was one experience, and and I don't know if you would call it an astral thing, but did have one experience where I was doing some pretty heavy thinking about nature and and the earth, and I felt, you know, I had my eyes closed, and I felt like I I had just zoomed away from the earth and and saw everything in kind of a a different way.
 
 [01:36:27] Bruce Goldberg:  
-Well, that that's what you but that that's what you're describing. What you're describing is that that's one of the characteristics of a near-death experience. You you may not have heard the earlier caller who was watching an eclipse on on their rooftop.
+Well, that that's what you but that that's what you're describing. What you're describing isn't— that's one of the characteristics of a near-death experience. You you may not have heard the earlier caller who was watching an eclipse on on their rooftop.
 
 [01:36:37] Caller 6 (Jennifer):  
 Yeah, I did hear that.
@@ -1483,7 +1483,7 @@ Go ahead.
 My questions are: You've been talking a little bit about astral projections. How can I, with my girlfriend, sit down and for us to both go through this and to experience?
 
 [02:02:20] Bruce Goldberg:  
-Very simple. Call 1-800-527-6248, and let, let me- My office will be open tomorrow. You can give me your full name and address, and I'll be happy to send you a list of the tapes. The one that you're looking for is the Out-of-Body Experience tape. This is a self-hypnotic tape that you and your girlfriend can use together or separately, and it will it will train you and give you all the techniques to lift out, have a very safe trip, and come back into the body perfectly at ease with memories of what you've experienced.
+Very simple. What I would suggest you do is call 1-800-527-6248, and let, let me- My office will be open tomorrow. You can give me your full name and address, and I'll be happy to send you a list of the tapes. The one that you're looking for is the Out-of-Body Experience tape. This is a self-hypnotic tape that you and your girlfriend can use together or separately, and it will it will train you and give you all the techniques to lift out, have a very safe trip, and come back into the body perfectly at ease with memories of what you've experienced.
 
 And what we call now, we call it actually remote viewing, but it's a very simple technique. I mean, it takes a little conditioning, but it's something that is perfectly safe, and you can do it by tape very simply.
 

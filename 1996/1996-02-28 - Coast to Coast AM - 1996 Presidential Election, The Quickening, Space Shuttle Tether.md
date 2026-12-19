@@ -1212,858 +1212,861 @@ Yeah, I saw it this morning. I missed your first hour, so I don't know if anybod
 I know it was a hatchet job. Yeah. It was a hatchet job without evidence. Thank you very much. They went after John Mack from Harvard, and my guest Budd Hopkins, and John, and all those folks went after him tooth and nail, and it was a hatchet job. And the reason I say that is because they offered no scientific proof, and they had an opportunity to do that. I mean, they were going after these guys, and they had an opportunity to do testing. They had a big budget for it, and they didn't do it. Why didn't they do it? That was the unfair part of that program. I mean, they could have gone for MRIs and X-rays, and had psychological battery tests done, and all kinds of things they could have done to back up their assertion that all of this is some sort of false memory syndrome or mass hypnotic effect. This is Carl Sagan saying that. Whatever it was, they had a grand opportunity to actually do a good exploration of that possibility and have a show with great impact. Instead, they decided to offer a kind of collective opinion without scientific portfolio that it's all baloney. Well, that adds up to hatchet job.
 
 [01:31:51] Art Bell:  
-On the first time caller line, you're on the air. Hello.
+Back now to the unknown. On the first time caller line, you're on the air. Hi. Hello, hello.
 
-[01:31:55] Caller 19:  
-Hi. All right. How are you doing?
+[01:31:56] Caller 19 (Randy):  
+Hello, Art.
 
-[01:31:56] Art Bell:  
-Fine. Turn your radio off. Yes,
+[01:31:57] Art Bell:  
+Yes, that's me. Turn your radio off.
 
-[01:31:58] Caller 19:  
-It's going off right now. I was just so surprised
+[01:31:59] Caller 19 (Randy):  
+Oh.
 
-[01:32:01] Art Bell:  
-I was listening. I understand.
+[01:32:00] Art Bell:  
+That's always very important.
 
-[01:32:01] Caller 19:  
-Nutrini commercial there, and all of a sudden, hey, I'm on the air.
+[01:32:02] Caller 19 (Randy):  
+I thought I had you all figured out.
 
-[01:32:04] Art Bell:  
-That's that's how it works.
+[01:32:03] Art Bell:  
+Nobody has me all figured out.
 
-[01:32:05] Caller 19:  
-Oh, great. Super. Hey. All right. You know, I was giving you a call here the other night. Some people were calling and talking about immortals. I didn't know you guys actually talked about this on the show.
+[01:32:05] Caller 19 (Randy):  
+This is Randy in Omaha.
 
-[01:32:16] Art Bell:  
-Sir, we talk about everything here. Yes, we talk about immortals.
+[01:32:08] Art Bell:  
+Yes, Omaha. Well,
 
-[01:32:19] Caller 19:  
-Do you think there are really immortals?
+[01:32:09] Caller 19 (Randy):  
+I've been listening to you for about five years now, and three of them were in Denver, and I caught you from midnight to five.
+
+[01:32:17] Art Bell:  
+Right.
+
+[01:32:18] Caller 19 (Randy):  
+And then I moved to Omaha, and I catch you from two to five.
 
 [01:32:21] Art Bell:  
-I think it's possible.
+Two to five. All right.
 
-[01:32:23] Caller 19:  
-Yeah. Well, you know, there was a guy who called, and you kind of cut him off, and and he was talking about like in the Bible, they were talking about immortals, and I've read that too. Are you familiar with that?
+[01:32:22] Caller 19 (Randy):  
+And I heard you mentioned that you're going to pick up Dreamland here.
 
-[01:32:33] Art Bell:  
-Yes.
+[01:32:24] Art Bell:  
+Omaha is indeed going to pick up Dreamland sometime next month. Ah. And today is twenty ninth, right? Right. Leap year twenty ninth. So next month begins tomorrow. Now that doesn't mean they're going to start tomorrow or this Sunday, but sometime I forget during the month, around two thirds of the way through the month or something, they're going to start carrying Dreamland. Yes.
 
-[01:32:34] Caller 19:  
-About I think it was John, one of the apostles, who Jesus said he could live. Yes,
-
-[01:32:40] Art Bell:  
-I am familiar with the basically
-
-[01:32:41] Caller 19:  
-Forever. Yes, if you know if you know anything, Mormonism has sir actually three. Do they call them Nephites that were also immortals?
-
-[01:32:50] Art Bell:  
-Okay, sir.
-
-[01:32:51] Caller 19:  
-Had you heard about that?
-
-[01:32:52] Art Bell:  
-Yes, I had. Oh, sir.
-
-[01:32:53] Caller 19:  
-Had
+[01:32:44] Caller 19 (Randy):  
+That'll be great. Hey, I think you will enjoy that that third prophecy movie though, because they had a little segment on the Philadelphia experiment.
 
 [01:32:53] Art Bell:  
-Sir?
+Now that is one part I actually saw with Al Bielek.
 
-[01:32:54] Caller 19:  
+[01:32:57] Caller 19 (Randy):  
 Yeah.
 
-[01:32:55] Art Bell:  
+[01:32:57] Art Bell:  
+And oh yes, I saw that.
+
+[01:32:59] Caller 19 (Randy):  
+Well, I couldn't remember because it was in Denver when I listened to you, but the guy that committed suicide in the car-I don't-I didn't catch that part.
+
+[01:33:08] Art Bell:  
+Well, they talked about the guy who committed suicide, and then they said there was a report two men were seen walking away.
+
+[01:33:13] Caller 19 (Randy):  
+Oh, I see. So before I forget, you remember that air purification system you used to do?
+
+[01:33:19] Art Bell:  
+Alpine, of course. I have it in my house. I wouldn't be without it.
+
+[01:33:22] Caller 19 (Randy):  
+Well, the thing is, you don't advertise it anymore.
+
+[01:33:24] Art Bell:  
+Well, you know, it's funny you should say that because I think we're about to. We're going to start doing it again. Yeah, it's an amazing. You People think it is a filter. It isn't a filter, even though it does do some filtering. That is not the way it achieves what it does. It puts ions into the air.
+
+[01:33:42] Caller 19 (Randy):  
+Oh sure, yeah.
+
+[01:33:44] Art Bell:  
+I've seen it. Listen, I've seen it. It literally drops smoke right out of the air. It's the damnedest thing ever saw.
+
+[01:33:50] Caller 19 (Randy):  
+Yeah, well, that's why I want to order it. See, I've already gotten. I mean, I've followed you for five years. I got your gold rose. I got a Permac one and two, and I'm going to order the ones. What is that, Mystic 2000?
+
+[01:34:03] Art Bell:  
+Well, that's one of them. Yes. Yeah. Cusco 2000 and Mystic Island, and I think
+
+[01:34:09] Caller 19 (Randy):  
+Right, right,
+
+[01:34:09] Art Bell:  
+Yeah.
+
+[01:34:10] Caller 19 (Randy):  
+Hey, can you tell that I'm on a cordless phone?
+
+[01:34:13] Art Bell:  
+No, you can't. No, sir.
+
+[01:34:15] Caller 19 (Randy):  
+See, I was wondering that. This is an AT and and T phone.
+
+[01:34:18] Art Bell:  
+Well, that's a good one.
+
+[01:34:19] Caller 19 (Randy):  
+That's rare. Yeah.
+
+[01:34:20] Art Bell:  
+Most of them sound like crap.
+
+[01:34:22] Caller 19 (Randy):  
+And I was going to wait for you to say, could you get on a real phone? But I guess this one's all right.
+
+[01:34:27] Art Bell:  
+Well, so far so good. Now, are you walking around?
+
+[01:34:29] Caller 19 (Randy):  
+Yeah. And I'm in the basement too.
+
+[01:34:33] Art Bell:  
+Sounds good.
+
+[01:34:33] Caller 19 (Randy):  
+Yeah.
+
+[01:34:34] Art Bell:  
+Sounds good. Well,
+
+[01:34:35] Caller 19 (Randy):  
+I believe in your digital stuff, and this one, you know, I've always heard you say that my brother's got a cellular.
+
+[01:34:40] Art Bell:  
+Well, the problems inherent with what you've got, are go beyond just the sound, but that one sounds damn good. Good. And I will say this: you could still have a neighbor listening to you. You see. Uh huh. Because those forty-nine megahertz phones transmit the same place the baby monitors transmit, the same place other cordless phones transmit, and they can be heard. People with scanners, people with baby monitors.
+
+[01:35:11] Caller 19 (Randy):  
+I've got one last question for you, real quick.
+
+[01:35:13] Art Bell:  
+Sure.
+
+[01:35:14] Caller 19 (Randy):  
+You know, I I mean, I know Gordon Michael Scallion just like you know you do, and I heard him on TV. I saw him on TV tonight. Right. What's his percentage on his predictions? I never hear anybody say that.
+
+[01:35:25] Art Bell:  
+About 87%.
+
+[01:35:26] Caller 19 (Randy):  
+87%. Yes, sir. That's pretty good.
+
+[01:35:31] Art Bell:  
+Well, it's better than a sharp stick in the eye. Thank you very much for the call. And yeah, that phone sounded very good. Matter of fact, it's very rare. Most 49 MHz phones really sound lousy.
+
+[01:35:45] Art Bell:  
+On the first time caller line, you're on the air. Hello.
+
+[01:35:49] Caller 20:  
+Hi. All right. How are you doing?
+
+[01:35:50] Art Bell:  
+Fine. Turn your radio off. Yes,
+
+[01:35:52] Caller 20:  
+It's going off right now. I was just so surprised
+
+[01:35:55] Art Bell:  
+I was listening. I understand.
+
+[01:35:55] Caller 20:  
+Nutrini commercial there, and all of a sudden, hey, I'm on the air.
+
+[01:35:58] Art Bell:  
+That's that's how it works.
+
+[01:35:59] Caller 20:  
+Oh, great. Super. Hey. All right. You know, I was giving you a call here the other night. Some people were calling and talking about immortals. I didn't know you guys actually talked about this on the show.
+
+[01:36:10] Art Bell:  
+Sir, we talk about everything here. Yes, we talk about immortals.
+
+[01:36:13] Caller 20:  
+Do you think there are really immortals?
+
+[01:36:15] Art Bell:  
+I think it's possible.
+
+[01:36:17] Caller 20:  
+Yeah. Well, you know, there was a guy who called, and you kind of cut him off, and and he was talking about like in the Bible, they were talking about immortals, and I've read that too. Are you familiar with that?
+
+[01:36:27] Art Bell:  
+Yes.
+
+[01:36:28] Caller 20:  
+About I think it was John, one of the apostles, who Jesus said he could live. Yes,
+
+[01:36:34] Art Bell:  
+I am familiar with the basically
+
+[01:36:35] Caller 20:  
+Forever. Yes, if you know if you know anything, Mormonism has sir actually three. Do they call them Nephites that were also immortals?
+
+[01:36:44] Art Bell:  
+Okay, sir.
+
+[01:36:45] Caller 20:  
+Had you heard about that?
+
+[01:36:46] Art Bell:  
+Yes, I had. Oh, sir.
+
+[01:36:47] Caller 20:  
+Had
+
+[01:36:47] Art Bell:  
+Sir?
+
+[01:36:48] Caller 20:  
+Yeah.
+
+[01:36:49] Art Bell:  
 Thank you.
 
-[01:32:55] Caller 19:  
+[01:36:49] Caller 20:  
 Can I say something?
 
-[01:32:56] Art Bell:  
+[01:36:50] Art Bell:  
 You bet. Go ahead.
 
-[01:32:57] Caller 19:  
+[01:36:51] Caller 20:  
 Whether you look at it from a biblical perspective, right? Or you imagine that on Earth now there seems to be an exception to anything you can name, even with AIDS, which is supposed to be a hundred percent fatal. There are prostitutes in Africa immune to AIDS. They have proven this now. So, if there's an exception to everything we can think about, then surely there are some humans walking around out there who had a little genetic switch thrown in another direction, however it was done, and they're not aging.
 
-[01:33:32] Art Bell:  
+[01:37:26] Art Bell:  
 Yeah, so it could be. I don't rule it out biblically or scientifically.
 
-[01:33:35] Caller 19:  
+[01:37:29] Caller 20:  
 Right. Well, scientifically, let's say just from the aspect of scientifically, someone was walking around who was immortal. What would what what would keep them from coming out and saying I'm an immortal and going on talk shows and saying clock me for 200 years and watch I won't die barring a train wreck or
 
-[01:33:55] Art Bell:  
+[01:37:49] Art Bell:  
 The answer to that is the answer to that is simple and obvious, sir. The answer to that is simple and obvious. Uh huh. We would grind them up into little immortal juice and test it. They would become an immediate guinea pig, locked up until we figured out why, so we could be too.
 
-[01:34:10] Caller 19:  
+[01:38:04] Caller 20:  
 Well, it would take quite a while before we believed that they were actually immortal.
 
-[01:34:14] Art Bell:  
+[01:38:08] Art Bell:  
 I know, but if if you did a convincing job on proving you were immortal, then that would be your fate. You just know it would be. The scientists would have you in a little room. Best case, worst case, you'd be grind ground up into little petri dish size.
 
-[01:34:32] Caller 19:  
+[01:38:26] Caller 20:  
 Oh, I don't think so. I don't think that you got enough press that that based on on our system of government. Oh man,
 
-[01:34:41] Art Bell:  
+[01:38:35] Art Bell:  
 You
 
-[01:34:41] Caller 19:  
+[01:38:35] Caller 20:  
 Really individual rights. Do you,
 
-[01:34:43] Art Bell:  
+[01:38:37] Art Bell:  
 Sir? Do you mean? Do you mean? Is that the same government, the one that fed the plutonium to children?
 
-[01:34:49] Caller 19:  
+[01:38:43] Caller 20:  
 I'm sorry, whose children?
 
-[01:34:51] Art Bell:  
+[01:38:45] Art Bell:  
 Our children, sir. Hazel O'Leary's admission that we fed radiation to children, old people, pregnant women-would that be the same government you're talking about?
 
-[01:35:00] Caller 19:  
+[01:38:54] Caller 20:  
 That would be the same government, but we would-I mean, the press on it would be as such so early that they wouldn't have a chance to do something like that. You know what I'm saying? I mean, if you come out and you say I'm immortal, and you go to the to the news stations and you say I'm immortal, and you say clock me for a hundred years, NBC, and NBC clocks you for a hundred years, and you don't age in a hundred years, the government is not going to be able to come and just say, okay, we're going to snatch this guy up, grind him up, and and and and and see what what made it that way.
 
-[01:35:34] Art Bell:  
+[01:39:28] Art Bell:  
 Well, you've got a point there. I mean, there's Dick Clark; they haven't ground him up yet.
 
-[01:35:37] Caller 19:  
+[01:39:31] Caller 20:  
 Well, Dick, yeah, you may be right about Dick Clark. He very well could be immortal.
 
-[01:35:43] Art Bell:  
+[01:39:37] Art Bell:  
 Well, he could be. Thank you very much for the call. And you know, I think that they say his program is coming back, isn't it? Again, I used to live outside Philadelphia in a place called Media, Pennsylvania, and so I saw Bandstand from its very inception. We had it very early in Philadelphia. Anyway, Dick Clark, yeah, he may be an immortal, but I really do think that anybody who would really be immortal-and I'm not ruling it in or out-but if the answer is in, for the sake of our discussion, I do think that any person That the government actually decided was immortal would be in little bitty petri-sized dishes before you could say the next hundred years. I'm Art Bell and this is Coast to Coast AM.
 
-[01:37:22] Art Bell:  
+[01:41:16] Art Bell:  
 From the high desert, where finally it's kind of clear out there this morning. It's been very wet here. I'm getting the full range of response to the question about the shuttle. For example, "Art, who the hell cares what went wrong with the shuttle? NASA screws up again. I, as a taxpayer, have had it. I want my money back. End the space program now. It's a pathetic joke." Dan, the future teller and Eugene, Dan and Eugene, actually. Gee, Dan, that's kind of a limited attitude there. As far as I'm concerned, I think it was a neat experiment. The idea was to create power by, I guess, creating a delta in the orbit between the tethered satellite and the shuttle, and then that friction would generate, which it did for a very short time until it broke. Would generate immense amounts of electrical power, making a lot of things easier in space. You've got to wonder if a version of a tethered something or another could be used for interplanetary travel, and I'm sure that's what they're thinking about when they try this experiment. You would think certainly so, wouldn't you? Although when you when you leave the orbit of a planet, then you don't have the dynamics necessary, perhaps, unless Richard C. Hoagland is right, and you know he might be, to generate the electricity needed. It's all very interesting. 
 
 Art, please call me Jim in Honolulu. This is from the NASA World Wide Web page. Notice there are gravitational forces, contact with the upper atmosphere, an electrical charge, and an admission that NASA doesn't yet know quite what they're doing. Or this, Art. The now This is from the doctor that called, faxed earlier, and he's probably right, dear Art. The reaction when the tether broke was minimal, due to the obviously much greater mass of the shuttle as compared to the satellite, on several orders of magnitude. As a matter of fact, no doubt the satellite experienced the brunt of the reaction. In other words, mv equals mv, or large mass times slow velocity must equal small mass times high velocity. Conservation of momentum. Sincerely, Doctor Warren, we will call him. 
 
 And then, so that we get the full range of response, this, "Art, we've all been duped. NASA just launched a top-secret satellite that was reported as a failed scientific experiment. A bowling ball tied to the end of a tether would have worked just as well. But the experiment was not the only objective. For a moment, the 12-mile copper wire generated electricity, so the experiment worked. The fully operational satellite is now headed into space at 100 miles an hour. It'll take years for it to re-enter the Earth's atmosphere, giving it and its operators ample time to control its top-secret mission." That's James from Gardnerville, Nevada. Well, who knows? Maybe James is right. But that's the full range of response. East of the Rockies, you're on the air. Hello.
 
-[01:41:04] Caller 20 (Tom):  
+[01:44:58] Caller 21 (Tom):  
 Hi, Art. Tom in Omaha.
 
-[01:41:06] Art Bell:  
+[01:45:00] Art Bell:  
 Yes, sir.
 
-[01:41:07] Caller 20 (Tom):  
+[01:45:01] Caller 21 (Tom):  
 Have you ever had Robert Anton Wilson on the air? Or I don't even know for sure if he's alive still. But have you heard of the Illuminati trilogy? And
 
-[01:41:15] Art Bell:  
+[01:45:09] Art Bell:  
 Yes, I am a member of the Illuminati and a 99th degree Mason.
 
-[01:41:20] Caller 20 (Tom):  
+[01:45:14] Caller 21 (Tom):  
 No, there's a nonfiction companion to the fiction trilogy. It's a little interesting, though not real substantiated.
 
-[01:41:29] Art Bell:  
+[01:45:23] Art Bell:  
 So I've heard of it. Of course, I'm part of it.
 
-[01:41:32] Caller 20 (Tom):  
+[01:45:26] Caller 21 (Tom):  
 Yeah. I was just wondering.
 
-[01:41:34] Art Bell:  
+[01:45:28] Art Bell:  
 We we we rule, sir.
 
-[01:41:36] Caller 20 (Tom):  
+[01:45:30] Caller 21 (Tom):  
 Okay. Bye,
 
-[01:41:37] Art Bell:  
+[01:45:31] Art Bell:  
 Tim. Yep. See you later. We rule. Secretly, we are the hidden hand that does everything. See, I can I can admit that. West of the Rockies, you're on the air. Hello.
 
-[01:41:52] Caller 21:  
+[01:45:46] Caller 22:  
 Hi, Art. This is something Shingletown.
 
-[01:41:54] Art Bell:  
+[01:45:48] Art Bell:  
 Oh boy, you've got all kinds of echo on your line or something.
 
-[01:41:57] Caller 21:  
+[01:45:51] Caller 22:  
 Oh, do I?
 
-[01:41:58] Art Bell:  
+[01:45:52] Art Bell:  
 It's a little bit better now. Where are you again?
 
-[01:42:00] Caller 21:  
+[01:45:54] Caller 22:  
 We've got a storm up here, Shingletown, California.
 
-[01:42:03] Art Bell:  
+[01:45:57] Art Bell:  
 Shingletown. All right.
 
-[01:42:04] Caller 21:  
+[01:45:58] Caller 22:  
 Am I ready?
 
-[01:42:05] Art Bell:  
+[01:45:59] Art Bell:  
 Yes.
 
-[01:42:06] Caller 21:  
+[01:46:00] Caller 22:  
 Did you get to catch Scallion tonight on TV?
 
-[01:42:10] Art Bell:  
+[01:46:04] Art Bell:  
 I taped it. I didn't have time to watch it. What did he say?
 
-[01:42:14] Caller 21:  
+[01:46:08] Caller 22:  
 Well, it's not so much what he said. I mean, you know, the things that he said, he says over the air with you. But there were a lot of other prophecies that they had on the air with it, and I think it's something that's really worth watching.
 
-[01:42:27] Art Bell:  
+[01:46:21] Art Bell:  
 Well, again, I would like to know what did he say.
 
-[01:42:31] Caller 21:  
+[01:46:25] Caller 22:  
 Well, just a minute. I got my notes. let me see.
 
-[01:42:38] Art Bell:  
+[01:46:32] Art Bell:  
 When Scallion speaks,
 
-[01:42:39] Caller 21:  
+[01:46:33] Caller 22:  
 There would be a magma displacement.
 
-[01:42:42] Art Bell:  
+[01:46:36] Art Bell:  
 Huh.
 
-[01:42:42] Caller 21:  
+[01:46:36] Caller 22:  
 And dispersion of the earth would be displaced, and that he saw massive earthquakes in Boston.
 
-[01:42:52] Art Bell:  
+[01:46:46] Art Bell:  
 Boston.
 
-[01:42:53] Caller 21:  
+[01:46:47] Caller 22:  
 Uh huh. In Buffalo.
 
-[01:42:55] Art Bell:  
+[01:46:49] Art Bell:  
 Buffalo, New York.
 
-[01:42:56] Caller 21:  
+[01:46:50] Caller 22:  
 Yeah, that there would be a lot of activity.
 
-[01:43:00] Art Bell:  
+[01:46:54] Art Bell:  
 Wow.
 
-[01:43:01] Caller 21:  
+[01:46:55] Caller 22:  
 And then he had mentioned something about three days of darkness from the volcano, but that's supposed to be something that's way into the future, and that there would be movement from Virginia to the Bahamas.
 
-[01:43:18] Art Bell:  
+[01:47:12] Art Bell:  
 Really?
 
-[01:43:19] Caller 21:  
+[01:47:13] Caller 22:  
 Yeah.
 
-[01:43:20] Art Bell:  
+[01:47:14] Art Bell:  
 Oh, that's quite remarkable. All right, thank you very much. I've got to watch it. I know Gordon was on the third prophecy program on NBC last night, and of course I taped it, but didn't have time to get to it before airtime. Boston, huh? Buffalo, New York, huh? Gee, that's getting a little close to home for Scallion. He's in New Hampshire. Well, how do you feel about that in Buffalo, huh? Wild card line, you're on the air. Hello.
 
-[01:43:55] Caller 22 (Steve):  
+[01:47:49] Caller 23 (Steve):  
 Yeah, this is Steve in Portland.
 
-[01:43:57] Art Bell:  
+[01:47:51] Art Bell:  
 Hello, Steve.
 
-[01:43:58] Caller 22 (Steve):  
+[01:47:52] Caller 23 (Steve):  
 And on about Steve Forbes being so redundant, you know, saying the same thing over and over again.
 
-[01:44:03] Art Bell:  
+[01:47:57] Art Bell:  
 Yes.
 
-[01:44:04] Caller 22 (Steve):  
+[01:47:58] Caller 23 (Steve):  
 Well, you can blame that on Bill Gates.
 
-[01:44:07] Art Bell:  
+[01:48:01] Art Bell:  
 What?
 
-[01:44:07] Caller 22 (Steve):  
+[01:48:01] Caller 23 (Steve):  
 Promises the Forbes ninety six upgrade, but it just hasn't arrived yet.
 
-[01:44:12] Art Bell:  
+[01:48:06] Art Bell:  
 So.
 
-[01:44:14] Caller 22 (Steve):  
+[01:48:08] Caller 23 (Steve):  
 And Gordon Michael, I did watch that show tonight.
 
-[01:44:18] Art Bell:  
+[01:48:12] Art Bell:  
 Yes.
 
-[01:44:19] Caller 22 (Steve):  
+[01:48:13] Caller 23 (Steve):  
 And you know how NBC they kind of overdramatized everything, but.
 
-[01:44:24] Art Bell:  
+[01:48:18] Art Bell:  
 Yes.
 
-[01:44:24] Caller 22 (Steve):  
+[01:48:18] Caller 23 (Steve):  
 It was sort of a laundry list of Art Bell programs, actually.
 
-[01:44:28] Art Bell:  
+[01:48:22] Art Bell:  
 Well, cool. Then I'll enjoy watching it.
 
-[01:44:31] Caller 22 (Steve):  
+[01:48:25] Caller 23 (Steve):  
 Yeah. And
 
-[01:44:33] Art Bell:  
+[01:48:27] Art Bell:  
 Also, there's, sir, there is nothing wrong with a good, healthy dose of Armageddon.
 
-[01:44:39] Caller 22 (Steve):  
+[01:48:33] Caller 23 (Steve):  
 That's right.
 
-[01:44:40] Art Bell:  
+[01:48:34] Art Bell:  
 So is my attitude.
 
-[01:44:42] Caller 22 (Steve):  
+[01:48:36] Caller 23 (Steve):  
 And on the earthquakes coming up the coast.
 
-[01:44:45] Art Bell:  
+[01:48:39] Art Bell:  
 Yes.
 
-[01:44:45] Caller 22 (Steve):  
+[01:48:39] Caller 23 (Steve):  
 I figure about two and a half weeks they'll be here in Portland.
 
-[01:44:48] Art Bell:  
+[01:48:42] Art Bell:  
 That makes the two of us. You know, if you watch the march, I mean, it's all pretty obvious. You don't have to be Gordon Michael Scallion to see what's going on.
 
-[01:44:56] Caller 22 (Steve):  
+[01:48:50] Caller 23 (Steve):  
 That's right. But you don't have to worry because the Oregon Convention Center's built according to the latest Japanese earthquake standards. Goodbye, Kobe.
 
-[01:45:07] Art Bell:  
+[01:49:01] Art Bell:  
 Goodbye.
 
 Now, see, he would remind me of that. Actually, that'd be a fitting way to go, wouldn't it? Don't you think that'd be a fitting way for me to go, doing my book signing up in Oregon? Somebody, somebody sent me my own epitaph, which I thought was pretty cool. I read it at the beginning of the program. I really should read it again. I think it's kind of cute. Ah, are you ready? Dateline, Pahrump, Nevada, October of the year 2145. At least I've got a while, according to this. Beloved ether talk show host Art Bell succumbs after all internal pig part organs fail following a brief but futile battle with an Australian rabbit kiwi swine virus and nearly two centuries of chain smoking. A large wake was held for Mr. Talk by his widow Ramona. Isn't it interesting that even in the future, after nearly 200 years, the female still manages to outlive us. The deceased was roasted at a lovely ceremony over Mount Vesuvius, only stopping once every hour to baste the guest of honor. That's baste. The highlight being sweet and sour art. Is few remaining unswine remains that were not consumed were promptly dipped in beautiful twenty four karat gold by one of art's longtime sponsors, the Gold Rose and Body Parts Company, for just one hundred and thirty nine dollars and ninety five cents. The lovely tear filled event was followed by a nine point eight earthquake in Los Angeles in his honor. Guests, eulogist G. Gordon Scallion, and Stan Deyo, even they are still alive, delivered eulogies filled with heartwarming memories of art and predictions for his future in the afterlife. Foot tapping music provided by Cusco and selected songs, "Don't Fear the Reaper," "In the Year 2525," and "Eve of Destruction," were performed by Linda M. Howe, uh, by Linda Moulton Howe and her 1,200 Voice Alien Choir. The sendoff was attended by thousands of friends, fans, a myriad of aliens, a small tribe of Sasquatch, and 40 immortals. The latter group quickly changing their names and relocating to parts unknown following the ceremony, due to the impending threat of a raid by rogue IRS agents after them for several thousand years of unpaid back taxes. The only incident marring the near flawless event was the issuance of a few traffic tickets to alien mourners for hovering their craft too close to a fire hydrant. Art's widow Ramona concluded that ceremony by unveiling a large memorial stone shaped like an ancient AM radio. The stone memorial was engraved with a fitting epitaph to the man who kept us up at night through so many many years. Dear Lord, dear Lord, art was all talk, but his talk was art. And then there's a little asterisk down at the bottom here, in which he reminds me: you never know, it could happen. And unfortunately, I didn't retain the pages with the person's name because they certainly deserve credit one way or the other for this little epitaph. West of the Rockies, you're on the air. Hello. Hello.
 
-[01:48:47] Caller 23:  
+[01:52:41] Caller 24:  
 Yeah. Hi, Art.
 
-[01:48:48] Art Bell:  
+[01:52:42] Art Bell:  
 Well, yeah. Hi, sir.
 
-[01:48:50] Caller 23:  
+[01:52:44] Caller 24:  
 I just wanted. I'm sorry. Turn the stuff down. I wanted to tell you, I was on Monday night. Was watching this STS pulling the tether. I'm a little nervous. I'm sorry.
 
-[01:49:03] Art Bell:  
+[01:52:57] Art Bell:  
 Sorry.
 
-[01:49:04] Caller 23:  
+[01:52:58] Caller 24:  
 And they were just talking along, going through their process. and all of a sudden the line snapped. Yes. And as they went into their version of Houston, we have a problem.
 
-[01:49:16] Art Bell:  
+[01:53:10] Art Bell:  
 Mm-hmm.
 
-[01:49:17] Caller 23:  
+[01:53:11] Caller 24:  
 On the bottom part of the screen, a little bit to the left, and way in the distance, on a black and white TV, I saw a little white dot just kind of shoot across.
 
-[01:49:29] Art Bell:  
+[01:53:23] Art Bell:  
 Here we go.
 
 Here we go.
 
-[01:49:31] Caller 23:  
+[01:53:25] Caller 24:  
 Well, I was wondering if somebody had a tape of it could maybe, you know, do a review of that, look at it in slow motion. I only got to see it once, but I thought I saw it.
 
-[01:49:41] Art Bell:  
+[01:53:35] Art Bell:  
 It was probably an alien archer.
 
-[01:49:44] Caller 23:  
+[01:53:38] Caller 24:  
 Well, maybe somebody didn't like the experiment. And
 
-[01:49:49] Art Bell:  
+[01:53:43] Art Bell:  
 Same way to say something.
 
-[01:49:51] Caller 23:  
+[01:53:45] Caller 24:  
 And there is a a thing out here a civilization called Mu.
 
-[01:49:56] Art Bell:  
+[01:53:50] Art Bell:  
 Mu? Oh yes.
 
-[01:49:56] Caller 23:  
+[01:53:50] Caller 24:  
 You heard that yesterday. Yes. Well, they say it sunk in the Channel Islands.
 
-[01:50:00] Art Bell:  
+[01:53:54] Art Bell:  
 Uh huh.
 
-[01:50:01] Caller 23:  
+[01:53:55] Caller 24:  
 And up on a Decker Canyon over Malibu Zuma, they have some very interesting little trails through a place called Old Bony Trail. I've been through there. I'm surprised archaeologists aren't going crazy about it. Anyways, that's true. And
 
-[01:50:20] Art Bell:  
+[01:54:14] Art Bell:  
 The lost continent of Mu.
 
-[01:50:23] Caller 23:  
+[01:54:17] Caller 24:  
 Well, there's some very interesting things up there that shouldn't be, and I'm surprised that more people don't know about it.
 
-[01:50:30] Art Bell:  
+[01:54:24] Art Bell:  
 Well, all right, sir. There are things all over the world that should not be. I mean, look, the program the other night, I thought pointed out some awfully important things. How in the world could there be dinosaurs in the Antarctic? And when they open them up, they find well-preserved tropic flowers that these dinosaurs ate. How can that be? If the Antarctic has always been the Antarctic, there shouldn't have been dinosaurs there in the first place. Number one, and number two, they certainly could not have been eating flowers because flowers can't grow in that kind of ice. So there are a lot of challenges to traditional science out there. A lot of challenges, and a lot of things that are not properly explained. I mean, there's just simply no question about that. All right, look, we're going to break for a very quick moment here, and we'll be right back. What I'm doing tonight is trying to discuss all kinds of things without discussing politics. We'll get back to it. It's, but it's. I'll tell you, it's like I've had it right up to here with politics. I'm not particularly embracing anybody in the field right now. I consider the primaries the other day just a big reshuffle, and it's just sort of a. It's kind of a weak field in a lot of ways, and I. So I've had it up to here. Now I'll get interested again, I suppose, if the results in Georgia Reshuffle it in some new way, but you know you know that feeling where you've had it right up to here. We'll be right back. Wildcard line, you're on the air. Hello, Charlie.
 
-[01:52:37] Caller 24 (Charlie):  
+[01:56:31] Caller 25 (Charlie):  
 Hey. Part of the so-called crisis, I think Bill Clinton is going to do the right thing. Personally, I think he'll he'll go along his same lines and not take your advice, which he hasn't since he's been in office. Actually,
 
-[01:52:49] Art Bell:  
+[01:56:43] Art Bell:  
 It's held him in good stead so far, Charlie.
 
-[01:52:52] Caller 24 (Charlie):  
+[01:56:46] Caller 25 (Charlie):  
 Well, actually, you're 100 right. foreign policy has not even been greatly attacked by the Republicans.
 
-[01:52:58] Art Bell:  
+[01:56:52] Art Bell:  
 Maybe he'll send Jimmy Carter down there.
 
-[01:53:00] Caller 24 (Charlie):  
+[01:56:54] Caller 25 (Charlie):  
 Well, I'll tell you this: Jimmy Carter has been the most active, the most successful ex-president this country has had probably this century. I can't think of one.
 
-[01:53:09] Art Bell:  
+[01:57:03] Art Bell:  
 That actually is true, and he he has been very active. He has been very successful. There's no doubting it. The only the only question is, what good is our Secretary of State?
 
-[01:53:22] Caller 24 (Charlie):  
+[01:57:16] Caller 25 (Charlie):  
 Well, Warren Christopher, I think, has been a very good Secretary of State. I think he did a hell of a job getting those two countries in Bosnia together. Like one one of the things that impresses me about Clinton on foreign policy is the fact that the man is very very cautious, and I think that's something that you need in a president. Like he's very cautious.
 
-[01:53:43] Art Bell:  
+[01:57:37] Art Bell:  
 Well, what I want to know is how is this cautious nature you describe going to translate into the way he's going to handle the Cuban thing on the weekend?
 
-[01:53:50] Caller 24 (Charlie):  
+[01:57:44] Caller 25 (Charlie):  
 I think he won't make a big. See, the thing is, is that he plays his cards close to his chest. He doesn't.
 
-[01:53:55] Art Bell:  
+[01:57:49] Art Bell:  
 Oh, come on! Don't quit hitting me with that stuff. How do you think he's going to handle it?
 
-[01:53:58] Caller 24 (Charlie):  
+[01:57:52] Caller 25 (Charlie):  
 Well, I think he's. I think he's not going to do. I think he's not going to do anything militarily, and I think. I think basically he'll just go with the with the sanctions, and he'll get some complaints. He'll get some complaints about that, but it won't be a big enough story, and I don't think you're going to get a big enough incident out of it to hurt him politically.
 
-[01:54:16] Art Bell:  
+[01:58:10] Art Bell:  
 Well, if the brothers fly down there and they're shot down again, Charlie.
 
-[01:54:20] Caller 24 (Charlie):  
+[01:58:14] Caller 25 (Charlie):  
 Well, see if
 
-[01:54:20] Art Bell:  
+[01:58:14] Art Bell:  
 They're shot down, and the president has done nothing, then the word "complain" is not going to do justice.
 
-[01:54:25] Caller 24 (Charlie):  
+[01:58:19] Caller 25 (Charlie):  
 Yeah, but you see, if they're shot down again, then it changes into a major situation. Right now, it's not. I think he, if they're shot down again, then I think he would do something.
 
-[01:54:34] Art Bell:  
+[01:58:28] Art Bell:  
 But Charlie, Charlie, Charlie, the word is going to be. Now the president knew they were going down, and he did nothing. And I mean, he's going to really take some pretty hard raps.
 
-[01:54:45] Caller 24 (Charlie):  
+[01:58:39] Caller 25 (Charlie):  
 Well, first of all, I do not think that Castro is that stupid. I'd be, I mean, Castro's been in office for thirty years, and you, you do not, you do not stay in power that long being that stupid.
 
-[01:54:56] Art Bell:  
+[01:58:50] Art Bell:  
 Oh, come on!
 
-[01:54:56] Caller 24 (Charlie):  
+[01:58:50] Caller 25 (Charlie):  
 So I would be amazed if Castro would do something as dumb as that. I mean, he might, he might, but I would be amazed. Let me say quickly. The last note is: if I had to make a prediction right now, it does look like Bob Dole is going to wrap it up, and the reason I say that is Alexander appears to be becoming weaker and weaker.
 
-[01:55:15] Art Bell:  
+[01:59:09] Art Bell:  
 Well, now wait a minute. You'll have to see what he does in the South.
 
-[01:55:18] Caller 24 (Charlie):  
+[01:59:12] Caller 25 (Charlie):  
 That's absolutely correct. But right now, polls indicate that South Carolina is going to go to Dole big time. If that is if that is true, it means that Dole could be very strong in the South. He's going to do good and do well in the New England area. I honestly think there's an opening for him. I think he. I think by April 1st, I think that'll be the day. If we, if we're pretty sure he's has it wrapped up by April 1st, I think, I think he's going to be the nominee. And my guess is that he is going to be the nominee. And the good news for the Republicans is I don't think it's going to be a long drawn out battle. I think he's gonna he's gonna be in pretty good shape the next couple of months. So I think it's gonna be a tough I think it's gonna be a tougher campaign than what people think.
 
-[01:56:01] Art Bell:  
+[01:59:55] Art Bell:  
 All right, Charlie, thank you. Well, it may be, it may be. And as I've said earlier, I really would like to talk to Bob Dole, and I don't mean just a typical media kind of interview, but a talk radio kind of interview. I'd like to have him sit down. No, he doesn't have to be here. It's a nice thing about radio; doesn't make any difference. He can do it from wherever he is, but spend a little time and try to let the audience know what he's all about. Past the sound bites, past the flashes of anger, past a lot of what you see on TV. I would like to know what Bob Dole is all about, wouldn't you? Well, it's about news time again. We'll be right back.
 
-[01:57:21] Art Bell:  
+[02:01:15] Art Bell:  
 Once again, I am here. Hello, everybody. Good to be here. West of the Rockies, you're on the air. Hi,
 
-[01:57:29] Caller 25 (Sam):  
+[02:01:23] Caller 26 (Sam):  
 Art Bell!
 
-[01:57:29] Art Bell:  
+[02:01:23] Art Bell:  
 Yes. Oh, oh my gosh!
 
-[01:57:32] Caller 25 (Sam):  
+[02:01:26] Caller 26 (Sam):  
 Santa Cruz.
 
-[01:57:33] Art Bell:  
+[02:01:27] Art Bell:  
 It's Sam.
 
-[01:57:35] Caller 25 (Sam):  
+[02:01:29] Caller 26 (Sam):  
 How you doing, Art?
 
-[01:57:37] Art Bell:  
+[02:01:31] Art Bell:  
 From the depths of the sunken continent, Mu.
 
-[01:57:41] Caller 25 (Sam):  
+[02:01:35] Caller 26 (Sam):  
 Art, just arrived back from beautiful, beautiful Hawaii. What a beautiful state it is.
 
-[01:57:48] Art Bell:  
+[02:01:42] Art Bell:  
 It is, yeah.
 
-[01:57:49] Caller 25 (Sam):  
+[02:01:43] Caller 26 (Sam):  
 I've been sort of listening to you on the periphery. I think your show's going— I used to, you know, I've listened to you for years, haven't I?
 
-[01:57:58] Art Bell:  
+[02:01:52] Art Bell:  
 Years and years.
 
-[01:57:59] Caller 25 (Sam):  
+[02:01:53] Caller 26 (Sam):  
 And I think you're getting a little bit off the beaten path, Art, with some of these yo-yos you have on your show, but anyway, what I called about was—
 
-[01:58:11] Art Bell:  
+[02:02:05] Art Bell:  
 Sam. Think of yourself as just one more yo, one more yo.
 
-[01:58:15] Caller 25 (Sam):  
+[02:02:09] Caller 26 (Sam):  
 My mad Art Bell, Art. I want to talk a little bit about my favorite person. I like to send a big God bless to O.J. Simpson, my main man, who has been wrongfully accused and browbeaten. The Constitution has been trampled. The Fourth Amendment. I notice, you know, and I don't want to bring race into this because you know people accuse me of being, you know, racist, partisan.
 
-[01:58:44] Art Bell:  
+[02:02:38] Art Bell:  
 Well, you are,
 
-[01:58:45] Caller 25 (Sam):  
+[02:02:39] Caller 26 (Sam):  
 but I'm not partisan. I mean, you know, I'm from a mixed race couple myself,
 
-[01:58:50] Art Bell:  
+[02:02:44] Art Bell:  
 and you are. Look, I am as long as I've known you, you've been a racist. What are you talking about?
 
-[01:58:54] Caller 25 (Sam):  
+[02:02:48] Caller 26 (Sam):  
 But I mean, Art, let's let's get real here.
 
-[01:58:57] Art Bell:  
+[02:02:51] Art Bell:  
 We are.
 
-[01:58:57] Caller 25 (Sam):  
+[02:02:51] Caller 26 (Sam):  
 I see that Mr. Raspin, the man who was accused of killing and admitted that he killed the Solberg young lady. I see the Fourth Amendment applied to him, and they threw the evidence out. And they're going to have to release this man when he admitted it. But I mean, the great O.J. Simpson.
 
-[01:59:24] Art Bell:  
+[02:03:18] Art Bell:  
 Well, the Juice is
 
-[01:59:25] Caller 25 (Sam):  
+[02:03:19] Caller 26 (Sam):  
 who has not
 
-[01:59:26] Art Bell:  
+[02:03:20] Art Bell:  
 the Juice is free.
 
-[01:59:27] Caller 25 (Sam):  
+[02:03:21] Caller 26 (Sam):  
 Well, the point.
 
-[01:59:28] Art Bell:  
+[02:03:22] Art Bell:  
 Look, look, look, look, look. No, the point is
 
-[01:59:30] Caller 25 (Sam):  
+[02:03:24] Caller 26 (Sam):  
 the point.
 
-[01:59:31] Art Bell:  
+[02:03:25] Art Bell:  
 The point is, sir, if you actually think he is innocent, then
 
-[01:59:34] Caller 25 (Sam):  
+[02:03:28] Caller 26 (Sam):  
 I know he's innocent.
 
-[01:59:35] Art Bell:  
+[02:03:29] Art Bell:  
 Well, in that case, you should be here applauding the judicial system for having done its constitutional job.
 
-[01:59:43] Caller 25 (Sam):  
+[02:03:37] Caller 26 (Sam):  
 Well, what I'm
 
-[01:59:44] Art Bell:  
+[02:03:38] Art Bell:  
 wouldn't you like the opportunity to do that? Come on, come on, applaud the system, sir.
 
-[01:59:48] Caller 25 (Sam):  
+[02:03:42] Caller 26 (Sam):  
 Art, what I'm looking at, sir, I'm looking at.
 
-[01:59:51] Art Bell:  
+[02:03:45] Art Bell:  
 Come on, come on, let me hear your hand come together. You like the justice system because it did its job. Come on.
 
-[01:59:56] Caller 25 (Sam):  
+[02:03:50] Caller 26 (Sam):  
 I’m looking at the, at the puta by the name of Geraldo Rivera.
 
-[02:00:01] Art Bell:  
+[02:03:55] Art Bell:  
 Yo yo.
 
-[02:00:03] Caller 25 (Sam):  
+[02:03:57] Caller 26 (Sam):  
 Who has—who has gone on every day in L.A. and he has he acts like he was dating Nicole Simpson. When you actually think about it, Art, how many of the people who are angry about the decision actually knew Nicole? If she wasn't, she wasn't married to O.J. Simpson, who would really care?
 
-[02:00:26] Art Bell:  
+[02:04:20] Art Bell:  
 All right, thanks for the call. But you know, you should have taken the opportunity I gave you. You thought O.J. was innocent. You argued incessantly that he was innocent. So when he finally walked, I would think you'd want the opportunity to thank the wonderful, fair, just American judicial system for doing its constitutional job. And I tried very hard to give you that opportunity. And I'm just, I'm shocked that you wouldn't want to take that that moment to applaud the wonderful, just, properly weighted judicial system, but you just you fluffed right by that. I can't believe it. So disappointed. On the first-time caller line, you're on the air. Hello. Hello. Hello. Yes.
 
-[02:01:20] Caller 26 (Doug):  
+[02:05:14] Caller 27 (Doug):  
 This is Doug in Woodburn.
 
-[02:01:22] Art Bell:  
+[02:05:16] Art Bell:  
 Hi, Doug.
 
-[02:01:23] Caller 26 (Doug):  
+[02:05:17] Caller 27 (Doug):  
 How you doing tonight?
 
-[02:01:26] Art Bell:  
+[02:05:20] Art Bell:  
 Well, you're listening.
 
-[02:01:28] Caller 26 (Doug):  
+[02:05:22] Caller 27 (Doug):  
 Yeah. I just wanted to let you know I enjoy your program.
 
-[02:01:33] Art Bell:  
+[02:05:27] Art Bell:  
 Thank you.
 
-[02:01:35] Caller 26 (Doug):  
+[02:05:29] Caller 27 (Doug):  
 I've been listening now for about a year. It's the first time I've called. Know some friends and I at work have sent you some email.
 
-[02:01:43] Art Bell:  
+[02:05:37] Art Bell:  
 I get a lot of email. Well,
 
-[02:01:46] Caller 26 (Doug):  
+[02:05:40] Caller 27 (Doug):  
 We sent you kind of a silly one about the Leaning Tower of Pisa here. About
 
-[02:01:50] Art Bell:  
+[02:05:44] Art Bell:  
 I remember that one. I get a lot of silly email.
 
-[02:01:54] Caller 26 (Doug):  
+[02:05:48] Caller 27 (Doug):  
 Yeah, that was one of my thoughts. But want to let you know that I hope I get a chance to come up and see you in Portland. There, could you make it?
 
-[02:02:08] Art Bell:  
+[02:06:02] Art Bell:  
 You think you could make? How far is it from Woodland to Portland?
 
-[02:02:11] Caller 26 (Doug):  
+[02:06:05] Caller 27 (Doug):  
 Woodburn.
 
-[02:02:11] Art Bell:  
+[02:06:05] Art Bell:  
 I'm sorry, Woodburn.
 
-[02:02:14] Caller 26 (Doug):  
+[02:06:08] Caller 27 (Doug):  
 Well, we're about 30 miles south.
 
-[02:02:16] Art Bell:  
+[02:06:10] Art Bell:  
 Oh, that's not bad. Yeah, that's not bad. You could do that. Yeah. Well, I will be there. Saggie eyed a little bit because I will have been up all night, but I'm going to be there.
 
-[02:02:26] Caller 26 (Doug):  
+[02:06:20] Caller 27 (Doug):  
 Yeah. I know.
 
-[02:02:27] Art Bell:  
+[02:06:21] Art Bell:  
 Signing away.
 
-[02:02:30] Caller 26 (Doug):  
+[02:06:24] Caller 27 (Doug):  
 Yeah, that's great.
 
-[02:02:30] Art Bell:  
+[02:06:24] Art Bell:  
 All right.
 
-[02:02:32] Caller 26 (Doug):  
+[02:06:26] Caller 27 (Doug):  
 Well. Well,
 
-[02:02:33] Art Bell:  
+[02:06:27] Art Bell:  
 Look forward to it. Come to Portland and see me, March 16th, 12 noon. Thank you. You guys are gonna love this one. “Hi, Art. This is a follow-up to my previous fax, with respect to my immortal cat. I realize I'm taking an enormous risk, so please do not use my name, as it's almost as unusual as my cat tale. And I don't wish my cat to be pulverized into immortal kitty juice. I bumped into my doctor neighbors upon whose garage my cat was nearly decapitated. Yet my cat escaped unscathed, and they reiterated their amazement, at his still being a hundred percent alive. You see, they told me that when the garage door—” God, this is awful. “—was finally unlocked…” In other words, Kitty here got, got caught in the closing garage door. Oh, what a terrible thought that is! “But when it finally was unlocked and opened, they both checked my kitty for a pulse before mutually finding him dead.” Now remember, this is a couple, two doctors, pronounced Kitty dead. “So they pronounced him dead, and they came to get me, just in case they could try to somehow save him or bring him back. They then announced that I would never lose him. They told me my cat. These two doctors told me my cat is immortal. I swear this to be true.” And I am journalistically bound to hold his name and location a secret, but he has given it to me here. So here you can see a man claims to have an immortal cat, and I I would never, of course, give away his location because he's right; it would be turned into kitty juice. First-time caller line. You're on the air. Hi. Going once, going twice, gone. West West of the Rockies, you are on the air.
 
-[02:04:52] Caller 27:  
+[02:08:46] Caller 28:  
 Ah, yeah, Art.
 
-[02:04:53] Art Bell:  
+[02:08:47] Art Bell:  
 Yes, sir.
 
-[02:04:54] Caller 27:  
+[02:08:48] Caller 28:  
 Ah, yeah, I'd like to talk to you about that the tethered satellite that got loose.
 
-[02:05:00] Art Bell:  
+[02:08:54] Art Bell:  
 Yes.
 
-[02:05:01] Caller 27:  
+[02:08:55] Caller 28:  
 And I got a little bit of an idea that what might happen on it. From what I understand, I heard that that was an Italian satellite.
 
-[02:05:08] Art Bell:  
+[02:09:02] Art Bell:  
 Really?
 
-[02:05:09] Caller 27:  
+[02:09:03] Caller 28:  
 Well, yeah, it was like some company in Italy or something had wanted this experiment to be done, and so they contracted NASA to do it.
 
-[02:05:17] Art Bell:  
+[02:09:11] Art Bell:  
 Uh huh.
 
-[02:05:18] Caller 27:  
+[02:09:12] Caller 28:  
 And so, being as that's it, maybe there's a possibility that the government released it, let it go, and said that it broke loose because by chance, maybe this experiment may bring up, may show some evidence of possibly, maybe what HAARP is doing up there.
 
-[02:05:38] Art Bell:  
+[02:09:32] Art Bell:  
 I'm not able quite to connect the Italian part to the HAARP part.
 
-[02:05:44] Caller 27:  
+[02:09:38] Caller 28:  
 Well, they wouldn't want other countries to know what they're doing. Very possibly.
 
-[02:05:51] Art Bell:  
+[02:09:45] Art Bell:  
 Well,
 
-[02:05:52] Caller 27:  
+[02:09:46] Caller 28:  
 Possible.
 
-[02:05:55] Art Bell:  
+[02:09:49] Art Bell:  
 Look, anything's possible. I mean, who knows? But I just I'm trying to connect all you said there, and I'm not quite making it. Well, but that's all right, sir. I mean, your theory is as good as anybody else's. But
 
-[02:06:05] Caller 27:  
+[02:09:59] Caller 28:  
 I do want to say one more thing.
 
-[02:06:07] Art Bell:  
+[02:10:01] Art Bell:  
 Yes.
 
-[02:06:08] Caller 27:  
+[02:10:02] Caller 28:  
 You know, on the nanotechnology.
 
-[02:06:09] Art Bell:  
+[02:10:03] Art Bell:  
 Yes.
 
-[02:06:10] Caller 27:  
+[02:10:04] Caller 28:  
 I heard that show, and it was excellent. And I remember a gentleman asked him later on in the show, asked him if you know what, how far have they advanced on this, and I was watching a deal on PBS, a show called "Stuff of Dreams."
 
-[02:06:24] Art Bell:  
+[02:10:18] Art Bell:  
 Yes,
 
-[02:06:25] Caller 27:  
+[02:10:19] Caller 28:  
 This was oh back several months ago, about eight months ago.
 
-[02:06:29] Art Bell:  
+[02:10:23] Art Bell:  
 Right,
 
-[02:06:29] Caller 27:  
+[02:10:23] Caller 28:  
 And on it they were talking, showing that this these guys used one of these electron microscopes, and they picked up separate atoms, and they stood, they took, made two stacks of atoms.
 
-[02:06:40] Art Bell:  
+[02:10:34] Art Bell:  
 Yes,
 
-[02:06:40] Caller 27:  
+[02:10:34] Caller 28:  
 One I think was like silver, and the other one was copper or something, and they they were like about twenty atoms apart from each other.
 
-[02:06:47] Art Bell:  
+[02:10:41] Art Bell:  
 Yes,
 
-[02:06:48] Caller 27:  
+[02:10:42] Caller 28:  
 And they stacked them, stacked them up, and what they noticed several days later when they looked at it again is that one stack had gotten smaller and the other one larger.
 
-[02:06:57] Art Bell:  
+[02:10:51] Art Bell:  
 Oh, now that thank you very much. That is interesting. Not exactly sure what it means, but it's interesting.
 
-[02:07:27] Art Bell:  
-Back now to the unknown. On the first time caller line, you're on the air. Hi. Hello, hello.
-
-[02:07:32] Caller 28 (Randy):  
-Hello, Art.
-
-[02:07:33] Art Bell:  
-Yes, that's me. Turn your radio off.
-
-[02:07:35] Caller 28 (Randy):  
-Oh.
-
-[02:07:36] Art Bell:  
-That's always very important.
-
-[02:07:38] Caller 28 (Randy):  
-I thought I had you all figured out.
-
-[02:07:39] Art Bell:  
-Nobody has me all figured out.
-
-[02:07:41] Caller 28 (Randy):  
-This is Randy in Omaha.
-
-[02:07:44] Art Bell:  
-Yes, Omaha. Well,
-
-[02:07:45] Caller 28 (Randy):  
-I've been listening to you for about five years now, and three of them were in Denver, and I caught you from midnight to five.
-
-[02:07:53] Art Bell:  
-Right.
-
-[02:07:54] Caller 28 (Randy):  
-And then I moved to Omaha, and I catch you from two to five.
-
-[02:07:57] Art Bell:  
-Two to five. All right.
-
-[02:07:58] Caller 28 (Randy):  
-And I heard you mentioned that you're going to pick up Dreamland here.
-
-[02:08:00] Art Bell:  
-Omaha is indeed going to pick up Dreamland sometime next month. Ah. And today is twenty ninth, right? Right. Leap year twenty ninth. So next month begins tomorrow. Now that doesn't mean they're going to start tomorrow or this Sunday, but sometime I forget during the month, around two thirds of the way through the month or something, they're going to start carrying Dreamland. Yes.
-
-[02:08:20] Caller 28 (Randy):  
-That'll be great. Hey, I think you will enjoy that that third prophecy movie though, because they had a little segment on the Philadelphia experiment.
-
-[02:08:29] Art Bell:  
-Now that is one part I actually saw with Al Bielek.
-
-[02:08:33] Caller 28 (Randy):  
-Yeah.
-
-[02:08:33] Art Bell:  
-And oh yes, I saw that.
-
-[02:08:35] Caller 28 (Randy):  
-Well, I couldn't remember because it was in Denver when I listened to you, but the guy that committed suicide in the car-I don't-I didn't catch that part.
-
-[02:08:44] Art Bell:  
-Well, they talked about the guy who committed suicide, and then they said there was a report two men were seen walking away.
-
-[02:08:49] Caller 28 (Randy):  
-Oh, I see. So before I forget, you remember that air purification system you used to do?
-
-[02:08:55] Art Bell:  
-Alpine, of course. I have it in my house. I wouldn't be without it.
-
-[02:08:58] Caller 28 (Randy):  
-Well, the thing is, you don't advertise it anymore.
-
-[02:09:00] Art Bell:  
-Well, you know, it's funny you should say that because I think we're about to. We're going to start doing it again. Yeah, it's an amazing. You People think it is a filter. It isn't a filter, even though it does do some filtering. That is not the way it achieves what it does. It puts ions into the air.
-
-[02:09:18] Caller 28 (Randy):  
-Oh sure, yeah.
-
-[02:09:20] Art Bell:  
-I've seen it. Listen, I've seen it. It literally drops smoke right out of the air. It's the damnedest thing ever saw.
-
-[02:09:26] Caller 28 (Randy):  
-Yeah, well, that's why I want to order it. See, I've already gotten. I mean, I've followed you for five years. I got your gold rose. I got a Permac one and two, and I'm going to order the ones. What is that, Mystic 2000?
-
-[02:09:39] Art Bell:  
-Well, that's one of them. Yes. Yeah. Cusco 2000 and Mystic Island, and I think
-
-[02:09:45] Caller 28 (Randy):  
-Right, right,
-
-[02:09:45] Art Bell:  
-Yeah.
-
-[02:09:46] Caller 28 (Randy):  
-Hey, can you tell that I'm on a cordless phone?
-
-[02:09:49] Art Bell:  
-No, you can't. No, sir.
-
-[02:09:51] Caller 28 (Randy):  
-See, I was wondering that. This is an AT and and T phone.
-
-[02:09:54] Art Bell:  
-Well, that's a good one.
-
-[02:09:55] Caller 28 (Randy):  
-That's rare. Yeah.
-
-[02:09:56] Art Bell:  
-Most of them sound like crap.
-
-[02:09:58] Caller 28 (Randy):  
-And I was going to wait for you to say, could you get on a real phone? But I guess this one's all right.
-
-[02:10:03] Art Bell:  
-Well, so far so good. Now, are you walking around?
-
-[02:10:05] Caller 28 (Randy):  
-Yeah. And I'm in the basement too.
-
-[02:10:09] Art Bell:  
-Sounds good.
-
-[02:10:09] Caller 28 (Randy):  
-Yeah.
-
-[02:10:10] Art Bell:  
-Sounds good. Well,
-
-[02:10:11] Caller 28 (Randy):  
-I believe in your digital stuff, and this one, you know, I've always heard you say that my brother's got a cellular.
-
-[02:10:16] Art Bell:  
-Well, the problems inherent with what you've got, are go beyond just the sound, but that one sounds damn good. Good. And I will say this: you could still have a neighbor listening to you. You see. Uh huh. Because those forty-nine megahertz phones transmit the same place the baby monitors transmit, the same place other cordless phones transmit, and they can be heard. People with scanners, people with baby monitors.
-
-[02:10:47] Caller 28 (Randy):  
-I've got one last question for you, real quick.
-
-[02:10:49] Art Bell:  
-Sure.
-
-[02:10:50] Caller 28 (Randy):  
-You know, I I mean, I know Gordon Michael Scallion just like you know you do, and I heard him on TV. I saw him on TV tonight. Right. What's his percentage on his predictions? I never hear anybody say that.
-
-[02:11:01] Art Bell:  
-About 87%.
-
-[02:11:02] Caller 28 (Randy):  
-87%. Yes, sir. That's pretty good.
-
-[02:11:07] Art Bell:  
-Well, it's better than a sharp stick in the eye. Thank you very much for the call. And yeah, that phone sounded very good. Matter of fact, it's very rare. Most 49 MHz phones really sound lousy. West of the Rockies, you're on the air. Hello. Yes, hello. Turn your radio off.
+[02:11:19] Art Bell:  
+West of the Rockies, you're on the air. Hello. Yes, hello. Turn your radio off.
 
 [02:11:26] Caller 29 (Stan):  
 Okay, let me get to it.
