@@ -623,7 +623,7 @@ Well, I am. We don't have a lot of crocodiles here, for example.
 Well, up north, when you get to more to the tropics, it becomes sort of like a savanna, very hot. When it's hot, you just... you can hardly breathe, and then you become crocodile bait, I suppose.
 
 [00:41:28] Art Bell:  
-I think I'll be. Well, I guess that old thing of Crocodile Dundee and so forth is fairly accurate. There really are people like that there, huh?
+Crocodile bait. Well, I guess that old thing of Crocodile Dundee and so forth is fairly accurate. There really are people like that there, huh?
 
 [00:41:38] Caller 8 (Ross):  
 The crocodiles up there was enough to frighten the Japanese army away during the Second World War.
@@ -1358,7 +1358,7 @@ And people thought he was a crackpot, and some of his ideas were kind of strange
 So nothing is really a misnomer.
 
 [01:42:44] Michio Kaku:  
-Yeah, nothing has something. There's a certain amount of energy associated with nothing called dark energy. Now Einstein knew this. He played with it, but he threw it away. He thought it was just incredible that nothing could have energy. But now we know that if you take a look at the universe in fact is accelerating as it expands. This bubble that we talked about is accelerating. It will accelerate and eventually become a gigantic, very cold universe, too cold to sustain any life. And dark matter, dark energy, is what's causing the acceleration. This dark energy is an anti-gravity. It pushes the galaxies away. We have the expansion to begin with, but the dark energy pushes the galaxies away, and that's why the universe is, in fact, is accelerating. Now, on one hand, it's kind of depressing realizing that trillions of years from now we're all going to freeze to death, and that the temperature of the universe will approach absolute zero. It won't reach absolute zero, but get very close. And some people think that's the end of all Type Threes. That even a Type Four would have to die when the universe becomes that cold.
+Yeah, nothing has something. There's a certain amount of energy associated with nothing called dark energy. Now Einstein knew this. He played with it, but he threw it away. He thought it was just incredible that nothing could have energy. But now we know that if you take a look at the universe, the universe in fact is accelerating as it expands. This bubble that we talked about is accelerating. It will accelerate and eventually become a gigantic, very cold universe, too cold to sustain any life. And dark matter, dark energy, is what's causing the acceleration. This dark energy is an anti-gravity. It pushes the galaxies away. We have the expansion to begin with, but the dark energy pushes the galaxies away, and that's why the universe is, in fact, is accelerating. Now, on one hand, it's kind of depressing realizing that trillions of years from now we're all going to freeze to death, and that the temperature of the universe will approach absolute zero. It won't reach absolute zero, but get very close. And some people think that's the end of all Type Threes. That even a Type Four would have to die when the universe becomes that cold.
 
 [01:43:57] Art Bell:  
 Because they, even a Type Four, could not escape the bubble, right?

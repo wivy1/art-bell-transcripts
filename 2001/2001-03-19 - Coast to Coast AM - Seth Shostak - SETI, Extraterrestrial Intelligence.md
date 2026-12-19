@@ -242,7 +242,7 @@ Yeah.
 And you know, two nights in a row at, you know, 1,425 megahertz on the dial, you run into this signal. Right. You know that's some sort of transmitter that's causing you some QRM, some you know, some interference, and so you just write that down your logbook. You say this frequency is- has got interference, and you don't know what it is. It could be a military satellite. It could be the diathermy machine next to- I mean, you know, whatever it is.
 
 [00:17:30] Art Bell:  
-Yeah, I don't know this analogy works though because I can listen, and I can pretty much tell you what it is I'm hearing. As I mentioned earlier, I can tell you it's packet or it's some form of data or whatever. I can identify that because I'm listening to it.
+Yeah, I don't know if this analogy works though because I can listen, and I can pretty much tell you what it is I'm hearing. As I mentioned earlier, I can tell you it's packet or it's some form of data or whatever. I can identify that because I'm listening to it.
 
 [00:17:45] Seth Shostak:  
 Right. Yeah. Well, but again, we don't listen to it. All we know is that it's at this spot on the dial, and that's just about all we know. We, in fact, that's really all that we know.
@@ -269,7 +269,7 @@ Yeah, that's just the kind of thing we're looking for. Right, that's to us the s
 Yes.
 
 [00:18:28] Seth Shostak:  
-But we check that out two ways. First, when we get a signal like that, we send the information about the signal to a second radio telescope that's sitting there in lovely Jodrell Bank, England, where our man, I mean, just returned from you know a bad pub dinner, is manning that telescope. Okay, and if he can't find it in England, then you can say, well, whatever it is, it's not ET, because you know ET signal should be just as visible to us in England as it is in Puerto Rico. So that plus some other tests tell us is this still an interesting signal? Occasionally, the guys in England will find it. We find it in Puerto Rico, and then what we do is we just move the telescope in Puerto Rico a little bit. We move it, you know, slightly off the star system we're looking at, and see if that signal goes away.
+But we check that out two ways. First, when we get a signal like that, we send the information about the signal to a second radio telescope that's sitting there in lovely Jodrell Bank, England, where our man, having just returned from a bad pub dinner, is manning that telescope. Okay, and if he can't find it in England, then you can say, well, whatever it is, it's not ET, because you know ET signal should be just as visible to us in England as it is in Puerto Rico. So that plus some other tests tell us is this still an interesting signal? Occasionally, the guys in England will find it. We find it in Puerto Rico, and then what we do is we just move the telescope in Puerto Rico a little bit. We move it, you know, slightly off the star system we're looking at, and see if that signal goes away.
 
 [00:19:15] Art Bell:  
 Right.
@@ -1174,7 +1174,7 @@ Let's see how far out would those nuclear explosions be now? It'd be ways out th
 That's right. Well, the guys with the guns-I mean, the government kind of shut them down, kind of took over the project.
 
 [01:18:43] Art Bell:  
-Kinda, yeah. Kinda. Now, movies are really, really close to real life, Seth. If we go back in our history, and I'll just make this case the best I can. Go back, say, to Tesla's death. What happened? They ran in, and they grabbed all of Tesla's stuff and his plans and schematics and ideas, and they took them away, and we haven't seen them since. That's what they did when Tesla died. Now, when it comes to other important national secrets, they go to all kinds of lengths to see to it that we don't find out about these things. I mean, that our government thrives on secrecy. Our government is built on secrecy. I mean, secrets are almost the coin of the realm in our government. You disagree with that?
+Kinda, yeah. Kinda did. Now, movies are really, really close to real life, Seth. If we go back in our history, and I'll just make this case the best I can. Go back, say, to Tesla's death. What happened? They ran in, and they grabbed all of Tesla's stuff and his plans and schematics and ideas, and they took them away, and we haven't seen them since. That's what they did when Tesla died. Now, when it comes to other important national secrets, they go to all kinds of lengths to see to it that we don't find out about these things. I mean, that our government thrives on secrecy. Our government is built on secrecy. I mean, secrets are almost the coin of the realm in our government. You disagree with that?
 
 [01:19:38] Seth Shostak:  
 Well, I you know I think it's a matter of degree. I'm not going to disagree with you yet. I'm going to take a look at the trend.

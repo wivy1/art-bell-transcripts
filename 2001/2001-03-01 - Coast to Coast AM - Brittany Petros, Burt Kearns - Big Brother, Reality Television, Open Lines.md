@@ -409,7 +409,7 @@ No, I mean, where are you going to put it on an application? First of all, you k
 I wonder how many people at that point turned around, walked away.
 
 [00:25:24] Brittany Petros:  
-Yeah, oh, I'm sure a lot of people did, and so I, it was funny because they turned off the camera. I got up to leave, and I was like, "Oh God," she said five times an extensive physical, and I turned around and I said to the interviewer, "I said, okay, there's something that I haven't told you. I haven't exactly had sex yet."
+Yeah, oh, I'm sure a lot of people did, and so I, it was funny because I turned off the camera. I got up to leave, and I was like, "Oh God," she said five times an extensive physical, and I turned around and I said to the interviewer, "I said, okay, there's something that I haven't told you. I haven't exactly had sex yet."
 
 [00:25:43] Art Bell:  
 So, so they still they knew this then before the final final right?
@@ -952,7 +952,7 @@ So everyone was taken totally by surprise tonight when poor Mike fell into the f
 Well, I don't see how they could bring anybody back since they didn't do what they normally do and boot somebody off because he was taken away. That would add a week to the whole thing, wouldn't it?
 
 [00:58:27] Burt Kearns:  
-Right, it wouldn't. The ratings are good; they would love nothing more than to have another week.
+Right, it wouldn't. If the ratings are good, they would love nothing more than to have another week.
 
 [00:58:32] Art Bell:  
 Yeah, you've got a good point there.
@@ -1669,7 +1669,7 @@ All right, hold on. My guest is Burt Kearns, and we're going to take another hal
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:46:49] Art Bell:  
-It is. Good morning, everybody. We're talking about reality TV, and we're talking with Burt Kearns, who wrote a book called Tabloid Baby. That you're definitely going to, if you want the real behind the scenes look at everything that's gone on, Tabloid Baby has got it. Believe me. And of course, his website as well, which is linked from ours. You can check it out by going to `www.artbell.com`, the guest area, and the links will be right there for you. All right. Here's one that I've got to ask. I guess I don't mind admitting it. I'm hooked. My wife is hooked. She's got a compulsion about this kind of television. I don't know tabloid television, but reality TV. What we're calling reality TV now. Temptation Island, The Mole, especially Survivor, and on and on and on. You know, each one of them, we absolutely love them. We unabashedly admit it. I don't know what the hook is, but and actually, that's the question, Burt. What in the world is the hook that gets you into shows like this and just absolutely grabs you and holds you.
+It is. Good morning, everybody. We're talking about reality TV, and we're talking with Burt Kearns, who wrote a book called Tabloid Baby. That you're definitely going to want, if you want the real behind the scenes look at everything that's gone on, Tabloid Baby has got it. Believe me. And of course, his website as well, which is linked from ours. You can check it out by going to `www.artbell.com`, the guest area, and the links will be right there for you. All right. Here's one that I've got to ask. I guess I don't mind admitting it. I'm hooked. My wife is hooked. She's got a compulsion about this kind of television. I don't know tabloid television, but reality TV. What we're calling reality TV now. Temptation Island, The Mole, especially Survivor, and on and on and on. You know, each one of them, we absolutely love them. We unabashedly admit it. I don't know what the hook is, but and actually, that's the question, Burt. What in the world is the hook that gets you into shows like this and just absolutely grabs you and holds you.
 
 [01:48:05] Burt Kearns:  
 I think it's very similar to the appeal that tabloid television had ten, fifteen years ago. You are able to look over the picket fence into the house next door.

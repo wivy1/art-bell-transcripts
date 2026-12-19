@@ -89,7 +89,7 @@ So I mean these the children that I studied were truly at the brink of death. An
 Boy, does that pop a giant myth! Holy mackerel! All right, let's try this one out for size. You mentioned actually dead. What is actually dead?
 
 [00:10:06] Melvin Morse:  
-Well, you know, all right. When you're dead, you're dead. You know, I've never resuscitated anybody who had truly died. So I guess in this day and age, you would define the death as the irreversible onset of brain function.
+Well, you know, Art, when you're dead, you're dead. You know, I've never resuscitated anybody who had truly died. So I guess in this day and age, you would define the death as the irreversible onset of brain function.
 
 [00:10:21] Art Bell:  
 Yeah, well, but that is somewhat controversial.
