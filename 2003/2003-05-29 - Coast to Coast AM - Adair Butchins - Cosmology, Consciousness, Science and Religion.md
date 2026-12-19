@@ -1710,16 +1710,19 @@ Well, you're quite right about that. All right, West of the Rockies, you're on t
 Good morning.
 
 [02:40:18] Art Bell:  
-Yes, sir. Good morning.
+Yes, sir.
+
+[02:40:19] Caller 10 (Walter):  
+Good morning.
 
 [02:40:20] Art Bell:  
-Good morning. There you are. Okay. Yes,
+Good morning. There you are. Okay.
 
 [02:40:22] Caller 10 (Walter):  
-My name is Walter. I'm in Eatonville, Washington. And hello,
+Yes, my name is Walter. I'm in Eatonville, Washington. And...
 
-[02:40:25] Art Bell:  
-Walter.
+[02:40:25] Adair Butchins:  
+Hello, Walter.
 
 [02:40:25] Caller 10 (Walter):  
 Hello, Mr. Butchins. I'd like to ask you about the ascension thing you were talking about, I mean, it seems I don't see why science can't figure that out. Since it seems like science is on the path of beaming people up into space, and so and like the only drawback I can see from it, or people might not like, is that I could think I'm a messenger of God and want to kill everybody and arrange the meeting of God that way, and everybody gets to ascend into heaven. You know, I mean, that's the only thing I can't see why you seem like you're down on the ascension that people can't just leave the planet and ascend and meet God. You know, I mean, except maybe.
