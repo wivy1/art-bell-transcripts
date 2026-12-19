@@ -572,7 +572,7 @@ Well, that's our best bet to create what is called the magnetic bottle. You take
 For what period of time?
 
 [01:00:49] Michio Kaku:  
-Well, less than a second. You have to do what is called attain Lawson's criterion. Lawson's criterion is attained in the center of stars. It's also attained in hydrogen warheads, and we're not quite there yet with Lawson's criterion in a fusion reactor. We're about one tenth of Lawson's criterion. You need to contain the gas for about one full second. So far, we can do it for a fraction of a second before the plasma disintegrates, because you know you're squeezing this balloon. Every time you squeeze the gas at one point, it bulges out someplace else. The gas is unstable. That's the reason why we still rely upon oil and coal, because magnets have a dipole charge, plus and minus, I mean north and south, and it's quite difficult. It's quite difficult to squeeze gas using dipoles, and the best we can do is use donuts to squeeze the gas. But the French, as I mentioned, and the European Union, and the United States, and Japan, Korea, are investing hundreds of millions of dollars on the ITER, the International Thermonuclear Experimental Reactor, to be based in southern France, and it has the best hope of attaining fusion, perhaps by 2030. And if that takes place, then commercialization will take place around 2040.
+Well, less than a second. You have to do what is called attain Lawson's criterion. Lawson's criterion is attained in the center of stars. It's also attained in hydrogen warheads, and we're not quite there yet with Lawson's criterion in a fusion reactor. We're about one tenth of Lawson's criterion. You need to contain the gas for about one full second. So far, we can do it for a fraction of a second before the plasma disintegrates, because you know you're squeezing this balloon. Every time you squeeze the gas at one point, it bulges out someplace else. The gas is unstable. That's the reason why we still rely upon oil and coal, because magnets have a dipole charge, plus and minus, I mean north and south, and it's quite difficult. It's quite difficult to squeeze gas using dipoles, and the best we can do is use donuts to squeeze the gas. But the French, as I mentioned, and the European Union, and the United States, and Japan, Korea, are investing hundreds of millions of dollars on the ITER, the International Thermonuclear Experimental Reactor, to be based in southern France, and it has the best hope, the best hope of attaining fusion, perhaps by 2030. And if that takes place, then commercialization will take place around 2040.
 
 [01:02:12] Art Bell:  
 Well, a couple of questions. You suggest if it can go for a second, it can then keep going. So, is that a process that once it's going for a second or so, will then be self-sustaining?
@@ -1160,7 +1160,7 @@ That's right. Exactly. You got
 It. All right. CNN the other day did an interesting survey. They found that sixty plus percentage of people surveyed, in this case Republicans, think that they want a president who is religious, a president who worships the same God they do, and such a president would make a far better leader. Surprised?
 
 [02:02:20] Michio Kaku:  
-No, I mean it's a free country. People are definitely allowed to you know have opinions like this. My only point of view is that as a scientist, I always believe that you know scientific investigation presents us with the best options, and the best possible hope for you know cures for diseases and solutions for problems. But then the taxpayer, has to look at this data and make up their own mind as to what they want to do about it.
+No, I mean it's a free country. People are definitely allowed to you know have opinions like this. My only point of view is that as a scientist, I always believe that you know scientific investigation presents us with the best options, the best options, and the best possible hope for you know cures for diseases and solutions for problems. But then the taxpayer, has to look at this data and make up their own mind as to what they want to do about it.
 
 [02:02:51] Art Bell:  
 Okay. Well, that said, that of course in religion you have these you know these Ten Commandment things and all these precepts that dictate that even though it's not followed all the time, that evil not be done. What precepts, similar precepts, are in science ensuring that evil not be done?
@@ -1385,7 +1385,7 @@ Well, okay. See, the tokamak design, which is the design that came out of Russia
 I think I've heard of a polygon of solenoids too that did that around in a race track.
 
 [02:19:39] Michio Kaku:  
-Yeah, well, believe me, a lot of designs were tried. Even the threads of a baseball, believe it or not, in the 60s, people actually tried to make a plasma machine out of the threads of a baseball.
+Yeah, well, believe me, a lot of designs were tried. Even the threads of a baseball, believe it or not, in the 60s, people actually tried to make a plasma machine out of the threads, the threads of a baseball.
 
 [02:19:52] Caller 8 (Charles):  
 Okay. Yeah, that that makes some sense.

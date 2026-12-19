@@ -1138,7 +1138,7 @@ Yeah, well, if let me tell you from a personal side, if I had a God that had sav
 That must be a hard work.
 
 [01:51:55] Dannion Brinkley:  
-Well, it is the most rewarding work that I can find to do. Because if I have been through this, I've gone through it. I'm not afraid of death. I know the wonders and the the glories of it. And if I have been through this, and I wasn't out here every day writing books about it and talking about it and lecturing about it, trying to help those of us born between 1940 and 1964 deal with that loss, then who am I? So for Sean, the Bible is a great book. but the spiritual advancement and the growth each of us determine our own way. And yes, there's a hell. It's a hell when you have to face yourself, knowing what you are capable of doing, and then not doing it, which is something we all change in faith each day.
+Well, it is the most rewarding work that I can find to do. Because if I have been through this, I've been through this, gone through it. I'm not afraid of death. I know the wonders and the the glories of it. And if I have been through this, and I wasn't out here every day writing books about it and talking about it and lecturing about it, trying to help those of us born between 1940 and 1964 deal with that loss, then who am I? So for Sean, the Bible is a great book. but the spiritual advancement and the growth each of us determine our own way. And yes, there's a hell. It's a hell when you have to face yourself, knowing what you are capable of doing, and then not doing it, which is something we all change in faith each day.
 
 [01:52:49] Art Bell:  
 That's right. All right, first time caller line. You're on the air with Dannion Brinkley. Good morning.
@@ -1573,7 +1573,7 @@ All right, Dannion, we've got a million people calling. Can you afford to stay a
 Call Art Bell toll-free. West of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:20:45] Art Bell:  
-It is, and I suspect we're all headed back to where we started from, and it probably has something to do with love. Good morning, everybody.
+It is, and I suspect we're all headed back to where we started from, and it probably has something to do with love. Good morning, everybody. All right, and it's coming up. We've got to get right back to where we started.
 
 [02:20:59] Art Bell:  
 I'm Art Bell, and my guest is Dannion Brinkley, and he'll be right back.
