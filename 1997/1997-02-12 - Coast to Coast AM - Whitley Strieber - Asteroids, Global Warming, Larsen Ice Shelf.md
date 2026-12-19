@@ -50,7 +50,7 @@ No, no, no. Precisely the opposite. We have had just in the past three or four y
 So, in other words, the next time around, it's going to be in a slightly different place with respect to where it crosses Earth's orbit, correct?
 
 [00:06:32] Whitley Strieber:  
-Well, yeah, but it won't be back for a long time, and it's not the ones that we've already seen aren't the problem. It's the ones we haven't seen.
+Well, yeah, but it won't be back for a long time, and it's not good. The ones that we've already seen aren't the problem. It's the ones we haven't seen.
 
 [00:06:39] Art Bell:  
 The ones we haven't seen.
@@ -83,7 +83,7 @@ Well, comets are easy to track because they're big, dirty snowballs.
 Yeah, right. They're real visible.
 
 [00:07:43] Art Bell:  
-Yeah, they're said they have long tails. The sun is causing them to be active, and they're very bright. We see them way ahead of time.
+Yeah, they're said they have long tails. The sun is causing them to be active, and they're very bright, and we see them way ahead of time.
 
 [00:07:50] Whitley Strieber:  
 Right.
@@ -137,7 +137,7 @@ Sure,
 They're going on all the time.
 
 [00:12:19] Art Bell:  
-Matter of fact, last night we had quite a meteor shower, and we had quite a show out here in the desert.
+As a matter of fact, last night we had quite a meteor shower, and we had quite a show out here in the desert.
 
 [00:12:23] Whitley Strieber:  
 Well, you know the National UFO Reporting Center, Peter Davenport's organization, and Peter called me the other day and said that there was just an exceptional number of meteors being reported worldwide, and that they were orange fireballs with green tails, which is one type of meteoric pattern, but the interesting thing about these is that they're incoming from all different directions of the compass, meaning it's not an organized shower.
@@ -323,7 +323,7 @@ Yeah, I might try to do some things in Las Vegas that I would never otherwise at
 Ah, now there's another interesting question, and that is how the Las Vegas oddsmakers would approach this entire thing. I'm sure they'd take bets on it, Whitley. I'm sure they would. And with regard to large bets made on sporting events, I suppose their attitude would be much like the credit companies. What the hell?
 
 [00:29:19] Whitley Strieber:  
-But you know, I think that that most people would become very concerned about themselves and their immediate surroundings, the people around them. They would want to enact what was left of their lives in whatever particular way. I don't think, for example, you'd find policemen staying on the job or the military remaining organized or anything like that. I don't think companies would remain organized. I think there would be a whole different people' perspective would shift very rapidly.
+But you know, I think that that most people would become very concerned about themselves and their immediate surroundings, the people around them. They would want to enact what was left of their lives in whatever particular way. I don't think, for example, you'd find policemen staying on the job or the military remaining organized or anything like that. I don't think companies would remain organized. I think there would be a whole different - people's perspective would shift very rapidly.
 
 [00:29:50] Art Bell:  
 It's a good point.
@@ -353,7 +353,7 @@ Yes. Now, yeah, exactly. Well, what happened then was it didn't end, but it cert
 Well, I think that it is my contention, as you know, and you may want to address this, that we are in decline. Period. Socially, economically, politically, in every single area of human endeavor, Whitley, we are in decline. Things are rapidly heating up. They're changing. Yeah, moving toward. Oh, I don't know something.
 
 [00:34:39] Whitley Strieber:  
-Well, look at the situation we're in right now. We're- the planet is filling up with human beings, and at the same time, the economies of many parts of the world are getting much more complex. People are getting richer. That's in South America, in Asia, all over the world. In 10, inside of 10 years, if only the prosperous, the middle class, the upper class in China get automobiles, that will mean that there will be one million new cars in China that aren't being used in China that are not being used in China right now, and at some point something basic in the system is going to stop working. It's going to give.
+Well, look at the situation we're in right now. We're- the planet is filling up with human beings, and at the same time, the economies of many parts of the world are getting much more complex. People are getting richer. That's in South America, in Asia, all over the world. In 10, inside of 10 years, if only the prosperous, the middle class, the upper class in China get automobiles, that will mean that there will be 100 million new cars in China that aren't being used in China that are not being used in China right now, and at some point something basic in the system is going to stop working. It's going to give.
 
 [00:35:30] Art Bell:  
 Oh, absolutely.
@@ -553,7 +553,7 @@ And no, it isn't going to cause the sea levels to rise much, but- if at all, and
 When you say dilution, you mean freshwater added to the oceans?
 
 [00:57:52] Whitley Strieber:  
-Adding of fresh water to the oceans, because there is a mechanism that has been identified, probable mechanism, by which the oceans are periodically dramatically changed in their salinity, apparently because of melting ice, and it had been thought in the past that these changes were slow; the process was slow, but it has been discovered that changes in the temperature of the planet of up to 7 degrees Celsius occur routinely over a 3- to 4-decade period, a 30- to 40-year period. For example, if this diluted water is moved up by ocean currents into the North Atlantic, it could change the direction that the Gulf Stream flows in. And if that happened, it could really just very quickly transform Norway and England into climates that are similar to the climate of Greenland. That is the worst-case scenario. Nobody thinks that would happen, but nobody knows. The point is, we're-I think-playing with fire when we allow situations like this to occur because of- apparently because of emissions, carbon dioxide emissions being made by man.
+Adding of fresh water to the oceans, because there is a mechanism that has been identified, a probable mechanism, by which the oceans are periodically dramatically changed in their salinity, apparently because of melting ice, and it had been thought in the past that these changes were slow; the process was slow, but it has been discovered that changes in the temperature of the planet of up to 7 degrees Celsius occur routinely over a 3- to 4-decade period, a 30- to 40-year period. For example, if this diluted water is moved up by ocean currents into the North Atlantic, it could change the direction that the Gulf Stream flows in. And if that happened, it could really just very quickly transform Norway and England into climates that are similar to the climate of Greenland. That is the worst-case scenario. Nobody thinks that would happen, but nobody knows. The point is, we're-I think-playing with fire when we allow situations like this to occur because of- apparently because of emissions, carbon dioxide emissions being made by man.
 
 [00:59:36] Art Bell:  
 Well, I was about to say, how do we stop that?
@@ -571,7 +571,7 @@ And there has been very little response. There was an Earth Summit conference in
 You know, interestingly, Whitley, there was there is presently a new regulation being contemplated by the EPA that would shut down lawnmowers and people out doing barbecues and all that sort of thing. In other words, really getting strict. But what they're saying is, look, we're not living up to the present regulations we have. There's absolutely no point in piling on new regulations that nobody's going to abide by anyway. It's ridiculous lawmaking, feel-good lawmaking, because we're not going to change. And if we're not going to change, then what's coming is inevitable, isn't it?
 
 [01:01:37] Whitley Strieber:  
-If snow melts and things like the collapse of the of the of this ice shelf cause a decline in the salinity of the ocean, it is going to change ocean currents dramatically, and we're going to lose a lot of crop-growing areas as well as possibly have situations occur, as has happened many times in the past in Earth history, where there are sudden changes in the in in in the climate, especially in the northern latitudes that render areas that are now inhabited uninhabitable.
+If snow melts and things like the collapse of the of the of this ice shelf cause a decline in the salinity of the ocean, it is going to change ocean currents dramatically, and we're going to lose a lot of crop-growing areas as well as possibly have situations occur, as has happened many times in the past in Earth's history, where there are sudden changes in the in in in the climate, especially in the northern latitudes that render areas that are now inhabited uninhabitable.
 
 [01:02:18] Art Bell:  
 Well, heaven knows we're not seeing any climate change, are we?
@@ -625,7 +625,7 @@ The majority of them is not the word. All of them. They become-
 Everything. Everything would be underwater.
 
 [01:08:26] Whitley Strieber:  
-Yeah, yeah. You'd have a massive disaster. However, bear in mind that some of that ice is 25 million years old and maybe even older. It's not likely to happen that way. However, we do know from the geologic and historical record that there are periods of time when there are sudden, dramatic changes on the planet, which we were talking about 12,000 years ago, which we do not really understand at all. We don't understand the mechanism of these changes. We know that in the past, areas like England and Greenland have turned. I mean, England and Norway have turned into climates like Greenland in a matter of 20 or 30 years. That has happened.
+Yeah, yeah. You'd have a massive disaster. However, bear in mind that some of that ice is 25 million years old and maybe even older. It's not likely to happen that way. However, we do know from the geologic and historical record that there are periods of time when there are sudden, dramatic changes on the planet, which we were talking about 12,000 years ago, which we do not really understand at all. We don't understand the mechanism of these changes. We know that in the past, areas like England and Greenland have turned. I mean, England and Norway have turned into climates like Greenland in a matter of 20 or 30 years. And it's happened.
 
 [01:09:16] Art Bell:  
 I want to ask you a really hard question. Almost all of this that is going on, that is man-made, if it is man-caused, is because there are so many of us trying to lead such an industrial, modern life. The answer, if there is one, to reversing that is to have far fewer people-
@@ -688,7 +688,7 @@ And so, if it is true then that we are changing our climate from what we're putt
 It- that's correct. It will stop. It will not. We will not make it the way it's going right now. It has to change. And the probability is that we're going to see that nature will make those changes for us to some extent. I don't know how great that will be. Hopefully, we won't get into one of these situations where the whole system just snaps on us. But that there will be a series of, let's put it this way, things like the Larsen Ice Shelf, which, if there was ever an early warning when this thing goes, that will be a very significant early warning. I think. I hope. Unfortunately, if it doesn't have any immediate effect on people's lives, they'll just- I'm afraid that they'll simply decide, "Well, then I guess we don't need the Antarctic. It doesn't matter."
 
 [01:13:01] Art Bell:  
-Yeah, it's like people will say, "Well, so what?" Now there was a scientist, I think it was about a year ago, who went to the Antarctic. I think you may have even mentioned his name, and he was saying all kinds. He was saying, "Oh my God, this is a tragedy. You should see what's occurring. The deep fissures. It's getting ready to go. The entire ice shelf is going to go." And people heard it and they went, "Wow," and then sort of forgot it.
+Yeah, it's like people will say, "Well, so what?" Now there was a scientist, I think it was about a year ago, who went to the Antarctic. I think you may have even mentioned his name, and he was saying all kinds of - he was saying, "Oh my God, this is a tragedy. You should see what's occurring. The deep fissures. It's getting ready to go. The entire ice shelf is going to go." And people heard it and they went, "Wow," and then sort of forgot it.
 
 [01:13:27] Whitley Strieber:  
 I was down in Auckland, New Zealand, in 1989, and everyone in Auckland, the city, was complaining that the U.S. Air Force was using the the local airport so extensively day and night that that it was causing disruptions and a lot of noise, and they were protesting to the government about it. And I have had members of my family in the Air Force, and I had very little trouble finding out what was going on. And it turned out that they were doing supply missions to to bases in the Antarctic that were observing the ice. And the the situation with the Larsen Ice Shelf is only just. me, but it's the tip of the iceberg. There's a lot more wrong down there. There's, for example, we have to differentiate between ice shelves and ice sheets. The sheets are not now floating; they are on land. And one of the things that apparently happens to glaciers is that they get a material under them, between the glacier and the and the surface it's on. That's a kind of a almost like the consistency of a snow cone would be. You know, in other words, it's not it's not completely melted, and then the whole thing suddenly slides into the sea. And this is a this is can be a sudden process, and there's a substantial amount of evidence that that type of material is appearing under certain glaciers and and parts of the ice sheet in Antarctica. Now, if that happens, we're gonna we're gonna we're gonna feel it. I mean, that will be an environmental catastrophe that people will be able to feel because it will cause a change in sea levels. And you can have a situation very easily where something like that causes a change in sea levels of five or six inches, average worldwide. But then, when you have a storm surge, you'll find out that areas of the planet that have not flooded in living memory will be substantially flooded because of that that rise in sea level.
@@ -859,7 +859,7 @@ Well, I happen to agree with your professor, and I bet Whitley does too. I'll te
 That's correct. I'm sure that's true. I feel that with what's happening to the Larsen Ice Shelf, we're having an early warning of the way nature will take its course. You know, it was an interesting thing that I forgot to mention earlier in the show that I wrote about in a book I published in 1988 called *Transformation*, the second of my books about close encounter.
 
 [01:32:26] Art Bell:  
-You sent me a copy of it.
+You sent me a copy of it, isn't it?
 
 [01:32:27] Whitley Strieber:  
 Yeah, about the Fatima letter, the letter that was allegedly left by- a letter of predictions that was opened by Pope John XXIII in 1960.
@@ -883,7 +883,7 @@ Yeah, I agree. All right, back to the phones. Wildcard line, you're on the air w
 Art. This is Rick in Cleveland.
 
 [01:34:58] Art Bell:  
-How you doing?
+How are you doing?
 
 [01:34:59] Caller 2 (Rick):  
 Pretty good. I wanted to say hi to you both, you and Whitley from the Grassy Knoll here on AOL.
@@ -922,7 +922,7 @@ How you doing, Art?
 All right.
 
 [01:37:11] Caller 3:  
-Whitley, you talking a while ago about the Christian program that said you was a Satanist because you was involved with-
+Whitley, you were talking a while ago about the Christian program that said you was a Satanist because you was involved with-
 
 [01:37:23] Art Bell:  
 Yes.
@@ -964,10 +964,10 @@ Well, what's your point about it? You were in the occult.
 Yeah.
 
 [01:38:11] Art Bell:  
-What does that got to do with?
+What has that got to do with?
 
 [01:38:13] Caller 3:  
-Okay, based on what they were saying, which I didn't get to hear the program, so I don't. I'm not trying to say what they said about you because I don't see that you're a Satanist or anything. Because no, you know, just well once you've been in, you pretty much know what's going on with it. But on the other hand, the occult, the word occult simply means mysterious or hidden.
+Okay, based on what they were saying, which I didn't get into the program, so I don't. I'm not trying to say what they said about you because I don't see that you're a Satanist or anything. Because no, you know, just well once you've been in it, you pretty much know what's going on with it. But on the other hand, the occult, the word occult simply means mysterious or hidden.
 
 [01:38:38] Art Bell:  
 Yeah, that I know.
@@ -1030,7 +1030,7 @@ I also don't discount it, Whitley, but I'm loath to jump as so many fundamentali
 Well, exactly. That was the other thing. If it's, I always ask people about that. I, you know, why wouldn't it be angelic? And why would- you know, there's a reason in the Bible that when angels are depicted, they're fearsome and terrible, because they know the truth. And mankind, you know, Satan says, is secretive, and we conceal our sins from ourselves. It could be that something that looks terrifying to a sinner looks that way because it's good.
 
 [01:43:05] Art Bell:  
-Yeah, it's a good point. West of the Rockies, you're on the air with Whitley Strieber and Art Bell. Hi.
+Yeah, that's a good point. West of the Rockies, you're on the air with Whitley Strieber and Art Bell. Hi.
 
 [01:43:10] Caller 4:  
 Hi.
@@ -1099,7 +1099,7 @@ Okay, he hasn't really investigated, or I.
 He's got a very great deal to say about the environment, and if you listen closely, not much of it is very different, really.
 
 [01:47:24] Caller 7:  
-Okay. And now to Whitley, is it possible that I know you already mentioned kind of a little bit about this earlier, but is it possible that this is just the start and it's going to be like a chain reaction type thing where more ice will break off?
+Okay. And now for Whitley, is it possible that I know you already mentioned kind of a little bit about this earlier, but is it possible that this is just the start and it's going to be like a chain reaction type thing where more ice will break off?
 
 [01:47:42] Whitley Strieber:  
 Oh yes, I think that's not possible, but it's probable. It's very likely because you're talking- what's happening is that the average temperature on the surface of the ice is rising, and it's not just rising on the Larsen Ice Shelf. It's rising on the whole Antarctic continent. And the problem is that we can sustain the loss of this relatively small 4,600-square-mile ice shelf with unknown but probably not disastrous environmental consequences.
@@ -1359,7 +1359,7 @@ Hi. This is Bud from Owensboro, Kentucky.
 Hi, Bud.
 
 [02:12:59] Caller 11 (Bud):  
-I just have one quick question, and then I want to get off here and listen. Do you think the- you guys think the repairing of the Hubble right now in any way coincides with the coming of the comet? That's all I want to know.
+I just have one quick question, and then I'll get off here and listen. Do you think the- you guys think the repairing of the Hubble right now in any way coincides with the coming of the comet? That's all I want to know.
 
 [02:13:10] Art Bell:  
 All right. A lot of people have had that on their mind. They are doing some upgrades or repair to the Hubble, and the timing is rather interesting, Whitley. Yeah.
@@ -1379,7 +1379,7 @@ Yeah. And there's a lot of nervousness about aiming the Hubble too close to the 
 But it'll be interesting to see how they improve Hubble's vision or what they're doing-that really has not been explained. Do you have any idea what they're doing?
 
 [02:14:33] Whitley Strieber:  
-No, it's not clear. It's not explained. Not, not to my knowledge. It may be explained in, like in the astronomy mag- in *Astronomy* magazine and places like that. I have not seen a recent issue, but it hasn't been explained in the general press right clearly at all.
+No, it's not clear. It's not explained. Not, not to my knowledge. It may be explained in, like in the astronomy mag- in *Astronomy* magazine and places like that. I have not seen a recent issue, but it hasn't been explained in the general press very clearly at all.
 
 [02:14:52] Art Bell:  
 All right, first time caller line. You're on the air with Whitley Strieber and Art Bell. Good morning.
@@ -1565,7 +1565,7 @@ You're gonna need a—you're gonna need another couple of weeks at least.
 That's right. All right, west of the Rockies, you're on the air with Whitley Strieber. Hi.
 
 [02:31:39] Caller 15 (D-Man):  
-How you doing, Art?
+How are you doing, Art?
 
 [02:31:40] Art Bell:  
 All right.
@@ -1748,7 +1748,7 @@ I'm in the northwest suburbs of Chicago.
 All right.
 
 [02:39:32] Caller 18:  
-And I wanted to just to say, Art, I've enjoyed your show and your web page there too, and Whitley, even as I've been listening to you, I'm also one of the fundamental Christians, and I'm not here to make just negative comments or anything. But what I want to say is, I'm also part of a group of a network of prophets all over the world, and we're seeing things that are going to be taking place. We're followers of Jesus Christ, and we are look seeing things that are taking place right now. That very soon, that could be very cataclysmic events that are going to be taking place, and we're perceiving now that it looks like things are going to start happening. And I'm one of those people that believe that you know, hey, if aliens are here, and it's you know, I can see how God can allow that to happen. I'm one of those people that, when I look out and I look in the Word of God and the Bible, I see that there is definitely a war with Lucifer and a war with the powers of darkness.
+And I wanted to just to say, Art, I've enjoyed your show and your web page there too, and Whitley, even as I've been listening to you, I'm also one of the fundamental Christians, and I'm not here to make just negative comments or anything. But what I want to say is, I'm also part of a group of a network of prophets all over the world, and we're seeing things that are going to be taking place. We're followers of Jesus Christ, and we are look seeing things that are taking place right now. That very soon, there could be very cataclysmic events that are going to be taking place, and we're perceiving now that it looks like things are going to start happening. And I'm one of those people that believe that you know, hey, if aliens are here, and it's you know, I can see how God can allow that to happen. I'm one of those people that, when I look out and I look in the Word of God and the Bible, I see that there is definitely a war with Lucifer and a war with the powers of darkness.
 
 [02:40:34] Art Bell:  
 Caller, do you regard these as the end times?
