@@ -282,7 +282,13 @@ Very interesting.
 I appreciate your call, sir. Thank you. Yeah, very well. Interesting in that. I mean, here we are talking about. I feel as though I shouldn't even mention it. You know, we shouldn't talk much about this tonight, and that's how nervous about it I am. Because I don't really want to have a repeat performance. Thank you very much. Once is enough. And if we turn our attention to it, we're liable to cause it. Do I really believe that? I, you know, I don't know. I'm beginning to believe. I think I'm beginning to believe these things. Yes, with the great experiments we have all done. That I'm very hesitant to repeat. I may have just repeated one the other night, just by talking about the topic at all, making it the focus of so many minds. Again, I reference last night's show. God, this is so interesting. West of the Rockies, you're on the air. Hello.
 
 [00:45:05] Caller 6 (Joanne):  
-Hi. Hi. This is Joanne from Gresham, Oregon.
+Hi.
+
+[00:45:06] Art Bell:  
+Hi.
+
+[00:45:07] Caller 6 (Joanne):  
+This is Joanne from Gresham, Oregon.
 
 [00:45:09] Art Bell:  
 Hello, Joanne.
@@ -1388,7 +1394,13 @@ No, no, there would be no incentive for announcing this at all.
 All right. Quite the opposite. Yeah. First time caller line, you're on the air with Graham Hancock. Hello.
 
 [02:32:40] Caller 17:  
-Hello. Hi. Hi, Graham.
+Hello.
+
+[02:32:41] Art Bell:  
+Hi.
+
+[02:32:42] Caller 17:  
+Hi, Graham.
 
 [02:32:43] Graham Hancock:  
 Hi.
