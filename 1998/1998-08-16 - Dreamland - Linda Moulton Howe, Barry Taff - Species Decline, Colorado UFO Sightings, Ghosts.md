@@ -496,7 +496,7 @@ The White House has pleased the American students will be expelled from Burma or
 [00:57:11] Heather Scott:  
 Nearly 3,500 Union maintenance workers for Conrail are on strike. The employees walked off the job over the use of outside contractors to construct railroad tracks in Marysville, Ohio. Conrail says the strike is illegal and is seeking a temporary restraining order against the striking workers. Conrail has 21,000 miles of tracks through 14 states. This is USA Radio News. Chicago millionaire Steve Fossett is halfway through his attempt to become the first person to circle the world nonstop in a hot air balloon. Fossett is about 2,400 miles west of Australia. Alan Blount with Fossett Mission Control says earlier the balloon had been blown off course.
 
-[00:58:24] Alan Blount:  
+[00:58:24] Alan Blount (recording):  
 The team had asked Steve to climb to 28,000 feet to once again, for the third time, to test the higher altitude winds and see if he could get that shift to the right, which would take him east. He did that, and it was a little frightening because on the way up he went through several altitude levels where he was actually tracking the wrong way towards the northwest.
 
 [00:58:46] Heather Scott:  
@@ -1036,7 +1036,7 @@ It certainly brings a lot of a floodlight of scrutiny to the Rangoon military go
 [01:57:10] Russ Rothman:  
 The activists were handing out pro democracy leaflets. Meanwhile, balloonist Steve Fossett's hot air trip around the world is back on track.
 
-[01:57:17] Alan Blount:  
+[01:57:17] Alan Blount (recording):  
 We're pretty close to 090, which is due east, and so the maneuver it did succeed, and we're very happy with it.
 
 [01:57:24] Russ Rothman:  
