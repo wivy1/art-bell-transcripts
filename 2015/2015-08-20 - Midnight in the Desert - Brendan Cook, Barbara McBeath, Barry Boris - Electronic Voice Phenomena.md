@@ -378,7 +378,13 @@ There's plenty of those around.
 There you go. What would you recommend they use for equipment?
 
 [00:20:57] Brendan Cook:  
-As of now, here's the thing, and this is, Barbara. You're gonna hate me. Cell phones. Well, kinda, yeah. So essentially, a cell phone. Make sure you have the antenna shut off. I mean, because this is kind of the equivalent of the analog tapes, always using a fresh tape. You turn it on airplane mode.
+As of now, here's the thing, and this is, Barbara, you're gonna hate me.
+
+[00:21:03] Barbara McBeath:  
+Cell phones.
+
+[00:21:05] Brendan Cook:  
+Well, kinda, yeah. So essentially, a cell phone. Make sure you have the antenna shut off. I mean, because this is kind of the equivalent of the analog tapes, always using a fresh tape. You turn it on airplane mode.
 
 [00:21:22] Art Bell:  
 Oh my god. Okay, cell phones. I mean, I just like put me in a trance for a second. I hate cell phones. And.
