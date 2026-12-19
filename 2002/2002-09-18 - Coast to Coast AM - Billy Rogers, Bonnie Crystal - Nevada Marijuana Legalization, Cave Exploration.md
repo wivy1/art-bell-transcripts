@@ -1850,7 +1850,7 @@ Yeah, it's a lot of fun. Okay. You take a couple of gallons of water with you. M
 Bonnie, have you ever underground run into anything that you shouldn't have? Like I don't know, like a government project or like I mean I can imagine that you would get close to something and realize you're near something that you shouldn't be. Has that ever occurred?
 
 [02:23:16] Bonnie Crystal:  
-Well, a friend of mine did run into such a thing. I'm evidently a military project at one of the caves, and I was not on that trip with him. He was a very dear friend, and I did not go back to that cave because I didn't want to mess with anything there. But those places are there, and you know, people with guns protect them. You know, and it's not something I think I run at the shadow of the whip. You know.
+Well, a friend of mine did run into such a thing, evidently a military project at one of the caves, and I was not on that trip with him. He was a very dear friend, and I did not go back to that cave because I didn't want to mess with anything there. But those places are there, and you know, people with guns protect them. You know, and it's not something I think I run at the shadow of the whip. You know.
 
 [02:23:48] Art Bell:  
 It. In other words, you really so he did run into something. So then it is possible that underground you could meet a guy with a gun. What a thing that would be! Break through something or another, and there's a guy with a submachine gun.
