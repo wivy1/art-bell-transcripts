@@ -1825,358 +1825,361 @@ Thank you.
 Thank you.
 
 [02:28:34] Art Bell:  
-Yeah. What you know, I mean, having sex with the dead is so perverse, so sick, so awful that it's almost-it's beyond-it's-it's beyond discussion almost. It's-it's almost hard to comment on. Truly. Truly. It actually gives it gives me the heebie-jeebies. This whole thing that I call the quickening gives me the heebie-jeebies. And maybe you would like to call up and say, " Hey, Art, you know, you're really out to lunch. I mean, you're picking on this and that little item, and you're drawing these things together into some sort of cataclysmic conclusion that is is not is not right." Do you feel that? Is there anybody else out there? Is there anybody out there that really feels that? Or do you have the same sort of psychic hairs standing up on the back of your neck, saying it's really going south quickly? I put it that way. West of the Rockies, you're on the air. Hi.
+Yeah. What you know, I mean, having sex with the dead is so perverse, so sick, so awful that it's almost-it's beyond-it's-it's beyond discussion almost. It's-it's almost hard to comment on. Truly. Truly. It actually gives it gives me the heebie-jeebies. This whole thing that I call the quickening gives me the heebie-jeebies. And maybe you would like to call up and say, " Hey, Art, you know, you're really out to lunch. I mean, you're picking on this and that little item, and you're drawing these things together into some sort of cataclysmic conclusion that is is not is not right." Do you feel that? Is there anybody else out there? Is there anybody out there that really feels that? Or do you have the same sort of psychic hairs standing up on the back of your neck, saying it's really going south quickly? I put it that way.
 
-[02:29:58] Caller 19:  
-Yeah, this is Eagle River, Art.
-
-[02:30:00] Art Bell:  
-Eagle River, Alaska!
-
-[02:30:02] Caller 19:  
-The river of eagles.
-
-[02:30:03] Art Bell:  
-Now I've not heard that in a long time.
-
-[02:30:05] Caller 19:  
-Hey, listen, Art. Warren Christopher's nephew has a pretty strange idea of what safe sex is, huh?
-
-[02:30:13] Art Bell:  
-Please.
-
-[02:30:14] Caller 19:  
-Hey, yeah. Listen. Do you,
-
-[02:30:18] Art Bell:  
-You know, did you hear what I just said before you called?
-
-[02:30:22] Caller 19:  
-Well, I'm refresh my mind.
-
-[02:30:25] Art Bell:  
-Refresh. You know, God, we're gonna be we're gonna be OJing it from now until forever.
-
-[02:30:31] Caller 19:  
-Hey, listen. Speaking of that, that's why I called.
-
-[02:30:33] Art Bell:  
-Oh, okay, good.
-
-[02:30:34] Caller 19:  
-And I want to tie it in. You've been talking a lot about Colin Powell.
-
-[02:30:37] Art Bell:  
-That's a brighter subject. A double murder. Sure, let's talk about that.
-
-[02:30:40] Caller 19:  
-Yeah. Well, I saw Colin Powell Powell being interviewed, and he said it was a shame that there's still people like Detective Mark Fuhrman in America, and I have an answer to for Colin.
-
-[02:30:53] Art Bell:  
-What is that answer?
-
-[02:30:55] Caller 19:  
-Actually, it's twofold. But the first thing that came to my mind, yeah, it may be we don't know what the truth is about Detective Fuhrman. He may be being framed by the scheme team. But then on the other hand, Colin, how about the other Colin from Jamaica that took it upon himself to weed out the white people on the Long Island commuter train? It's funny that Colin didn't mention that, and he, Colin Ferguson, has been convicted, and Colin Powell doesn't realize that that's what the real shame is. The real shame is Colin Ferguson.
-
-[02:31:29] Art Bell:  
-No, they're both. No, they're look. They're both shames. They're both shames on us. Colin Ferguson is a shame on us. I see where you're coming from and where you're how you're coming at him. That's clear. But Colin Powell's not wrong. He's not wrong. It is a shame. It's another sign of the quickening. Race relations appear to be other than in lawful ways or legislative ways. Race relations in the hearts of people seem to be hardening and worsening. So Colin Powell's not wrong about that. And what difference does it make whether you talk about some crazy black man who takes a gun and shoots up white people, or the other way around? Anybody who's killing or maiming or burning because of racial or ethnic differences is all about in the same boat, as far as I'm concerned. So I don't fully disagree with what Colin Powell said. And you know, I mean, really, it is true. In in a lot of ways, race relations in America are on the. We're not doing very well here. Are we? But it's just one more sign. It's one more thing on onto the pile. I think Rush once made a a list, didn't he, of fifty absolute truths? I can't remember what it was. He made a list of somebody ought to make a list of the quickening signs, and there are at least fifty.
-
-[02:33:30] Art Bell:  
-East of the Rockies, you're on the air. Hi.
-
-[02:33:32] Caller 20:  
-Hi, Art. First of all, I'm calling KRAM St. Louis. KRAM's been. I've got something else to say after this. KRAM's got a new satellite switching equipment, so we've been having some problems like fade out and you know dead air and little commercials popping out and you know. So they're trying to fix. I want to tell the St. Louisans they're trying to fix the new switching equipment. You know.
-
-[02:33:56] Art Bell:  
-Sure.
-
-[02:33:56] Caller 20:  
-And they'll have it all figured. So, see, KRAM is computerized. They said.
-
-[02:34:00] Art Bell:  
-It is.
-
-[02:34:01] Caller 20:  
-And they're going to fix it, and we'll be okay. Otherwise, you're not. Right now, you're coming real clear. You know, I called them and and they they brought an engineer and I think to fix it and I think they're gonna make it you know fix it permanently.
-
-[02:34:14] Art Bell:  
-I'm sure they will.
-
-[02:34:16] Caller 20:  
-Okay, can I say something? You know about you know our our government scary right now. Our world, our weather, everything's scary, Jeff, because everything's happening. It's just like blowing up. You know, blowing up in our faces. We're not used to this stuff. I'm not. I'm really not.
-
-[02:34:34] Art Bell:  
-Not this kind of thing.
-
-[02:34:36] Caller 20:  
-No, I mean everything is that. Like God will God depopulates depopulates the world by natural disasters. We don't need a Cairo conference. I mean, God will take care of these things. You know, earthquakes and
-
-[02:34:50] Art Bell:  
-He does it himself. Here's something to think about: if if there is no God, and mankind continues to slide into this abysmal black hole that he seems to be going into right now, what was it they once said about nuclear war? That the living would envy the dead. Well, maybe it will not take a nuclear war for the living to envy the dead. Do you follow me? It is a night for dark thought, but the news is really provoking it. I mean, this story from LA. This is the worst yet. And I, as long as I've been in talk radio, and we're talking a lot of years now, I have not seen it this bad. Really, I haven't seen it this bad. This last year has been the absolute worst. Really, I haven't seen it this bad. This last maybe from a talk radio point of view, in terms of provocative topics, it's the best. But believe me, I could live without it. We could do plenty of good talk radio and not have to talk about things like people having sex with dead people.
-
-[02:37:09] Art Bell:  
+[02:29:58] Art Bell:  
 Well, maybe it'll be fun just to stick around and see how low we can go. What do you think? I will snap myself out of this. It cannot be fun to listen to a talk show host who is depressed. And I actually admit this morning I am really kind of depressed about the state of mankind. And you know, somewhere here I've got the Unabomber's quote. You know, he wasn't altogether wrong necessarily. He wasn't altogether wrong. Says the great guru of of modern technology. I'm you know I'm dead set in the middle of it. I you know what though? I don't think modern technology is the cause. I think maybe he is really wrong about that. Modern technology is not the cause. I think I hope I think of the social degeneration that we are clearly seeing. What is? I'm not altogether sure, but I don't think it is computers, or microchips, or advances in technology. I don't think that's causing people to throw babies through windows and drown them, and have sex with the dead, and do all these kinds of depraved, horrendous, totally indigestible social acts. I don't think it is technology. I really don't. And I don't think it's TV either. But it is something. Wildcard line, you're on the air.
 
-[02:38:50] Caller 21:  
+[02:31:39] Caller 19:  
 Yeah, hi. I'm calling from Eugene, the land of political correctness.
 
-[02:38:54] Art Bell:  
+[02:31:43] Art Bell:  
 Correctness. Yes, it is, isn't it?
 
-[02:38:55] Caller 21:  
+[02:31:44] Caller 19:  
 Yeah, it's terrible here. Listen, if Colin Powell can run as a Republican, then why not Walter Mondale or Mike Dukakis? I mean, if you're not dead set against raising taxes, as far as I'm concerned, you're for them. And if you're not dead set against illegal immigration, you're for it. And those are the two big issues in this coming election.
 
-[02:39:16] Art Bell:  
+[02:32:05] Art Bell:  
 And if you're not dead set against stopping gun control, then I agree. Then you're for it.
 
-[02:39:22] Caller 21:  
+[02:32:11] Caller 19:  
 I agree.
 
-[02:39:23] Art Bell:  
+[02:32:12] Art Bell:  
 I so yes. I look. I don't see a great deal of difference ideologically between Colin Powell and the governor of California, Pete Wilson. And I don't think either one of them is electable in a convention that is going to be made up of pretty much ideologically pure Republicans. No way, Jose.
 
-[02:39:43] Caller 21:  
+[02:32:32] Caller 19:  
 Thank you. I wanted to hear that. Art, I was depressed, but that that statement made me feel better.
 
-[02:39:49] Art Bell:  
+[02:32:38] Art Bell:  
 Does that cheer you up, really?
 
-[02:39:50] Caller 21:  
+[02:32:39] Caller 19:  
 It does. It does.
 
-[02:39:52] Art Bell:  
+[02:32:41] Art Bell:  
 Well, whatever does it for you, sir. Thank you very much for the call. You know, if you've been around for a while in politics, you know what conventions are like. And it is either going to be-I think it's going to be Bob Dole. But now you want to be depressed again. Survey says that Colin Powell could beat Bill Clinton by a much bigger margin than could Bob Dole, who is, by the way, in a statistical tie with Colin Powell for the nomination. Colin Powell would beat Bill Clinton right now, 48 to 33 percent. Imagine that. And if you really want something to worry about, check this out. Over 70 percent of the American people say they don't really know very much about Colin Powell, but they're ready to make him president. We are doomed. Doomed. I tell you, I'll be in a better mood tomorrow.
 
-[02:41:00] Art Bell:  
+[02:33:46] Art Bell:  
+West of the Rockies, you're on the air. Hi.
+
+[02:33:49] Caller 20:  
+Yeah, this is Eagle River, Art.
+
+[02:33:51] Art Bell:  
+Eagle River, Alaska!
+
+[02:33:53] Caller 20:  
+The river of eagles.
+
+[02:33:54] Art Bell:  
+Now I've not heard that in a long time.
+
+[02:33:56] Caller 20:  
+Hey, listen, Art. Warren Christopher's nephew has a pretty strange idea of what safe sex is, huh?
+
+[02:34:04] Art Bell:  
+Please.
+
+[02:34:05] Caller 20:  
+Hey, yeah. Listen. Do you,
+
+[02:34:09] Art Bell:  
+You know, did you hear what I just said before you called?
+
+[02:34:13] Caller 20:  
+Well, I'm refresh my mind.
+
+[02:34:16] Art Bell:  
+Refresh. You know, God, we're gonna be we're gonna be OJing it from now until forever.
+
+[02:34:22] Caller 20:  
+Hey, listen. Speaking of that, that's why I called.
+
+[02:34:24] Art Bell:  
+Oh, okay, good.
+
+[02:34:25] Caller 20:  
+And I want to tie it in. You've been talking a lot about Colin Powell.
+
+[02:34:28] Art Bell:  
+That's a brighter subject. A double murder. Sure, let's talk about that.
+
+[02:34:31] Caller 20:  
+Yeah. Well, I saw Colin Powell Powell being interviewed, and he said it was a shame that there's still people like Detective Mark Fuhrman in America, and I have an answer to for Colin.
+
+[02:34:44] Art Bell:  
+What is that answer?
+
+[02:34:46] Caller 20:  
+Actually, it's twofold. But the first thing that came to my mind, yeah, it may be we don't know what the truth is about Detective Fuhrman. He may be being framed by the scheme team. But then on the other hand, Colin, how about the other Colin from Jamaica that took it upon himself to weed out the white people on the Long Island commuter train? It's funny that Colin didn't mention that, and he, Colin Ferguson, has been convicted, and Colin Powell doesn't realize that that's what the real shame is. The real shame is Colin Ferguson.
+
+[02:35:20] Art Bell:  
+No, they're both. No, they're look. They're both shames. They're both shames on us. Colin Ferguson is a shame on us. I see where you're coming from and where you're how you're coming at him. That's clear. But Colin Powell's not wrong. He's not wrong. It is a shame. It's another sign of the quickening. Race relations appear to be other than in lawful ways or legislative ways. Race relations in the hearts of people seem to be hardening and worsening. So Colin Powell's not wrong about that. And what difference does it make whether you talk about some crazy black man who takes a gun and shoots up white people, or the other way around? Anybody who's killing or maiming or burning because of racial or ethnic differences is all about in the same boat, as far as I'm concerned. So I don't fully disagree with what Colin Powell said. And you know, I mean, really, it is true. In in a lot of ways, race relations in America are on the. We're not doing very well here. Are we? But it's just one more sign. It's one more thing on onto the pile. I think Rush once made a a list, didn't he, of fifty absolute truths? I can't remember what it was. He made a list of somebody ought to make a list of the quickening signs, and there are at least fifty.
+
+[02:37:21] Art Bell:  
 East of the Rockies, you're on the air. Hello,
 
-[02:41:02] Caller 22:  
+[02:37:23] Caller 21:  
 Mr. Bell.
 
-[02:41:03] Art Bell:  
+[02:37:24] Art Bell:  
 Yes.
 
-[02:41:04] Caller 22:  
+[02:37:25] Caller 21:  
 Yes, I enjoyed listening to your guest. I thought he was very interesting and very sincere.
 
-[02:41:10] Art Bell:  
+[02:37:31] Art Bell:  
 Well, he was. He was very sincere. There is no question about it.
 
-[02:41:16] Caller 22:  
+[02:37:37] Caller 21:  
 Okay. Now, about all the horrible stories that you've been mentioning on the show, you know, the Book of Revelation is very deep, but it's very prophetic, and people fail to mention about the ten kings. Ten kings will come to power, seven and then ten, and they'll give their strength to the beast, and they'll give authority to the beast, and there'll be one mind. And then the Bible also says about people having the nature of brute beast. And I think, and I hope I'm wrong, but I think that a lot of times those kings and queens are in NATO countries, Western Europe, and they team up with the United Nations and the United States. And now it's becoming more very militaristic. It's becoming like, and I hate to use this expression, gang warfare, like when it happened in the Persian Gulf in Iraq, and I certainly wasn't Saddam Hussein. I think he deliberately set his people up. But still, in all, when you think of fifteen, and the whole war was the war against Saddam Hussein. That's all you heard, but nothing happened to Saddam Hussein. But well, I've got
 
-[02:42:24] Art Bell:  
+[02:38:45] Art Bell:  
 All right.
 
-[02:42:24] Caller 22:  
+[02:38:45] Caller 21:  
 But the people were devastated.
 
-[02:42:26] Art Bell:  
+[02:38:47] Art Bell:  
 Yep.
 
-[02:42:27] Caller 22:  
+[02:38:48] Caller 21:  
 Fifteen, twenty countries ganging up on one country, Mr. Bell.
 
-[02:42:30] Art Bell:  
+[02:38:51] Art Bell:  
 All right, thank you. I've got a couple things to say about that. I did see the 60 Minutes piece on Saddam Hussein, his double, and was-is it Saddam's son and his double? And they told the story of the son who goes out and roams the streets of Baghdad for women. And when he finds a woman that he likes, as in the case of a honeymoon couple, he, according to that program, has the husband beaten or shot, takes the wife away to his hotel room and rapes her, and then instructs his goons to go out and and run her over with a car. Now I sat and I watched that and I thought, my God. Debauchery at its greatest. But how does that differ marginally from this story we're getting from Los Angeles this morning? Does anybody want to comment on that? Horrified as I was at what I saw Sunday, is it really any more horrible than what is going on right here, right now? Do we separate ourselves from Iraq that easily and say they're so bad, we're so good? Are we? Or is it a universal quickening? Stay right there. We'll be right back.
 
-[02:44:47] Art Bell:  
+[02:41:08] Art Bell:  
 Wildcard line, you're on the air. Hi,
 
-[02:44:50] Caller 23 (Charlie Liberal):  
+[02:41:11] Caller 22 (Charlie Liberal):  
 Charlie Liberal, California.
 
-[02:44:53] Art Bell:  
+[02:41:14] Art Bell:  
 Mm-hmm.
 
-[02:44:54] Caller 23 (Charlie Liberal):  
+[02:41:15] Caller 22 (Charlie Liberal):  
 I must say, these end of the world nuts that you've had on lately are really starting to irk me. Well, they've always irked me. These Bible thumpers. You know, if they think if they're so excited about the end of the world, why they all get on a cliff and jump up, jump off the cliff and see God as much as they want? It absolutely makes me sick to my stomach. In a sense, in a sense, they're right. You know, everybody, most of the people listening to your radio show, yeah, the end of the world is going to come in the next century because because probably ninety nine percent of the people listening to the show are going to die sometime in the next century, probably relatively early in the next century.
 
-[02:45:31] Art Bell:  
+[02:41:52] Art Bell:  
 Well, that'll be the end of their world. But look, Charles, you know there are there really are aside from what you're saying, and I know how you're coming at this. You hear the story out of L.A. this morning?
 
-[02:45:46] Caller 23 (Charlie Liberal):  
+[02:42:07] Caller 22 (Charlie Liberal):  
 What story out of L.A.? No, I didn't hear a story out of L.A.
 
-[02:45:49] Art Bell:  
+[02:42:10] Art Bell:  
 Really?
 
-[02:45:50] Caller 23 (Charlie Liberal):  
+[02:42:11] Caller 22 (Charlie Liberal):  
 But whatever. Here's here's the bottom line. You know, we could go either way in the next century, but the next century is not going to be for us. It's going to be for our children. And the and the thing about it is, man has one great weakness, and that is he tends to give in to fear and ignorance. Just like some island guy, he'll see it snowing on the island and an earthquake on the island, and rather than deal with the problem, he hides and says the gods are coming to get me. We need to be. We need to put aside our fears and realize that if it's going to be the end of the world, there's nothing. And there's nothing we can do about it. Fine, but but we ought to start thinking, thinking forward for our children. That's moving forward and doing the things that we need to do. And I think these Bible thumpers. toward the end of the world, and you listen to these people. What do they talk about? They don't talk about the things that we can do to make the future better. They don't talk about where we can go with science. They talk about who's going to be saved, who's not going to be saved, where you need to go to be saved.
 
-[02:46:52] Art Bell:  
+[02:43:13] Art Bell:  
 Charlie, Charlie, I don't think that science is necessarily going to make the world socially better. Nor do I necessarily accuse science, as many do, the Unabomber, for example, for being responsible for the world's ills right now.
 
-[02:47:07] Caller 23 (Charlie Liberal):  
+[02:43:28] Caller 22 (Charlie Liberal):  
 I agree. I agree with that. Science is not science is not the total answer. That's true. But we need to look for answers. And when we talk 99 percent of the time about well, the turn of the century is going to be the end of the world. We're not talking about answers. That's what the problem is. These these nutsoes who talk about the end of the world-they're not discussing answers. They're discussing what am I going to do when the world ends, not how I can stop the world from ending.
 
-[02:47:34] Art Bell:  
+[02:43:55] Art Bell:  
 Right.
 
-[02:47:35] Caller 23 (Charlie Liberal):  
+[02:43:56] Caller 22 (Charlie Liberal):  
 In other words, their total philosophy is wrong.
 
-[02:47:37] Art Bell:  
+[02:43:58] Art Bell:  
 Let me, Charlie, Charlie, Charlie, slow up a second. Let me read you something. I want your reaction to this. Just sit there for a second. There was a story that began breaking last night out of Los Angeles. It involved some people, two men. It was thought last night, two Latino men, early last night, who broke into a Hollywood Hills mortuary. They first reported, as I said, they were two Latinos. Now, KMPC reported in the last hour that one is named Gonzalez, obviously of Latino extraction. The other looks dark, but his name actually is Brandon Christopher. Brandon Christopher, the grand nephew of Warren Christopher, the Secretary of State. It is alleged these two broke into the Hollywood Hills mortuary, stole some computers and related equipment, but before they left, they they had sex with two of the dead bodies. One woman in a casket was 45 years old. The other in the preparation room on the table was 75 years old. And there is no law against having sex with the dead in California. Now, how do you deal with that story, Charles?
 
-[02:49:10] Caller 23 (Charlie Liberal):  
+[02:45:31] Caller 22 (Charlie Liberal):  
 Well, it's a terrible story. Although human beings have been doing weird things for thousands of years, and I'm sure humans have been having some humans have been having sex with other other dead people. But I would say that if you look at, we've gone forward in some areas. For example, we don't practice slavery anymore. And unfortunately, we've gone backwards in some areas. That's true. But I don't think you can garner up all this and say that the end of the world is coming.
 
-[02:49:38] Art Bell:  
+[02:45:59] Art Bell:  
 I'm not saying that. I'm saying I'm just observing. Or this story, Charles, also in this morning, in the Sacramento Bee, about a six and seven-year-old, a six-year-old and seven-year-old were in a fight over a Barbie doll. These these gals, girls, little girls. One said, "I'm going to kill you." Went into the other room, got a steak knife, Charlie, and plunged it into the back of the other girl.
 
-[02:50:06] Caller 23 (Charlie Liberal):  
+[02:46:27] Caller 22 (Charlie Liberal):  
 Yeah, I know. I know. I know where you're saying. I know where you're coming from. But we have this. We have this unreal belief that in the olden days, or back in human history, everybody was kind and good. Human beings.
 
-[02:50:17] Art Bell:  
+[02:46:38] Art Bell:  
 No, I don't. I don't think that's right. In other words, there has always been some debauchery. There has always been a problem, a social problem. But it has, I think, without a doubt, arguably grown profoundly worse.
 
-[02:50:32] Caller 23 (Charlie Liberal):  
+[02:46:53] Caller 22 (Charlie Liberal):  
 Well, I think you can, I think you can argue that that both ways. But certainly, certainly,
 
-[02:50:37] Art Bell:  
+[02:46:58] Art Bell:  
 Well, then let me hear your argument go the other way.
 
-[02:50:40] Caller 23 (Charlie Liberal):  
+[02:47:01] Caller 22 (Charlie Liberal):  
 Well, let's let's put it this way: you can go back in history. The first, the first girl executed was 12 years old when she was executed for killing. I think it was an Indian girl, and she was executed for killing a seven-year-old white girl. And you can you can find acts of butchery and barbarism through throughout American history, such as the time that we were burning people for being witches, such as American slavery, which was probably one of the most brutal things practiced, the wiping out of the Indians and the wiping out of the Aztecs. Human history-if you look through human history-it is full of absolute barbarism. That's that's part of human nature. But humans also have another side that I think we're forgetting. And as we go into the next century, one of those sides is one of those sides is going to take over. Maybe you're right, and it's going to be the barbaric side. But it also could be the positive side, and that is that human beings also have this power to adapt to new things and to change. We no longer practice slavery. We no longer burn people at the stake-at least in most civilized countries. And so, so you know, we could go either way. And I think that we need to start getting off the negativism and start working on some of these social problems that we have, but just because we have serious social problems doesn't mean that that society is about to collapse.
 
-[02:52:00] Art Bell:  
+[02:48:21] Art Bell:  
 All right. All right, Charles. Thanks. I am actually slightly cheered by that. Slightly cheered by that. It's true that there has been barbarism in humanity ever since we've been here. It's true that there has been barbarism. It does seem as though there's an awfully big rash of totally irrational barbarism and debauchery and all the rest of it at the moment. Rash of totally irrational barbarism. So I will consider that, but I really think that, from my cat's seat, sitting here dealing with the news day in and day out over now greater than a decade, I'm here to tell you I believe that it is worsening. I'm here to tell you that it is my observation, truly, folks, that it is not getting better; that it is, in fact, getting worse. In a lot of ways, I would like to apologize to the audience this morning. I really have been in a very melancholy, reflective, almost depressed mood, and you will hear that from me from time to time. And I guess I'm not going to hide it. It is not my nature, and I am a little bit up and down, and that is the way I do this program. I'm not going to hide it. I could artificially come on here and, I suppose, mock up anything. If you follow me, I could, I could kind of hype myself up, and I, I could even do that right now. I'm capable of it, but I'm not going to do it, ever. And that occasionally is going to result in you hearing me sound a little more vulnerable than than than a lot of talkers might allow themselves to be on the air. I, I can't do it. Five hours is too long. It can't be faked. We'll be back. This is Coast to Coast AM.
 
-[02:55:37] Art Bell:  
+[02:51:58] Art Bell:  
 Now, see, this cheers me up a little. This is a new piece of bumper music that I found yesterday, that I remembered yesterday. You know what it is, don't you? Huh? It's Diamond from Hot August Night. And it is hot. Good morning. Good to be with you. Very good to be with you. Even though it's been an abysmal night, in my opinion, in a lot of ways, really abysmal. I've been in foul mood, and it's the news. It really is. I, I just, I can't handle. This happened to me one other night. About how long ago did this? You remember the night the Susan Smith thing happened. I went into such a funk over that, and this feels just like it. It's you know the the stories that I've got here are so depressing. About you know Charlie was right about one thing, and that is that I'm 50. I don't know how old you are from your 20s, 30s, 40s, 50s, 60s, whatever. The children will go on, but what I see occurring with our children right now gives me more than just a little bit of pause, doesn't it? You. Do you think they're going to make it? Is it just to you tell me? What do you think? What do you see? Are today's children slipping into an abyss that we have created? I don't know. Trying to figure it all out. People having sex with the dead. Kids throwing killing each other. Mothers throwing children out of windows. Families going down alleys and being shot dead by gang members in L.A. You know, it all sort of fits together, and maybe I shouldn't be fitting it together, but it does, or at least it is hitting me that way right now. I will go into my desert, stare at the stars, and contemplate greater things when I'm off the air here. That's what I'll do. That always helps. And if you want to know, that's one of the reasons I'm out here. There is there is a closeness that you can feel to God, our Creator. And boy, you got to know, I'm really not a strictly religious. You know, I don't go to church on Sunday, ever. But you feel that you can feel the creation around you here where I live. It's one of the reasons that I am here, and it helps. It will reset me, and I need some resetting at the moment. Okay, here we go. East of the Rockies, you're on the air. Hi.
 
-[02:58:48] Caller 24:  
+[02:55:09] Caller 23:  
 Hi, Art.
 
-[02:58:49] Art Bell:  
+[02:55:10] Art Bell:  
 Yes.
 
-[02:58:51] Caller 24:  
+[02:55:12] Caller 23:  
 I can't believe I got you.
 
-[02:58:53] Art Bell:  
+[02:55:14] Art Bell:  
 Well, you must believe it, and you must turn down your radio.
 
-[02:58:56] Caller 24:  
+[02:55:17] Caller 23:  
 I turned it off.
 
-[02:58:57] Art Bell:  
+[02:55:18] Art Bell:  
 All right, good. Where are you?
 
-[02:59:01] Caller 24:  
+[02:55:22] Caller 23:  
 I'm in Spokane.
 
-[02:59:02] Art Bell:  
+[02:55:23] Art Bell:  
 Oh.
 
-[02:59:04] Caller 24:  
+[02:55:25] Caller 23:  
 Art, I am a pastor.
 
-[02:59:08] Art Bell:  
+[02:55:29] Art Bell:  
 Well, ma'am, you're on the wrong line.
 
-[02:59:11] Caller 24:  
+[02:55:32] Caller 23:  
 I, I am.
 
-[02:59:12] Art Bell:  
+[02:55:33] Art Bell:  
 Yeah. See, you're on our East of the Rockies line, and your Spokane is west of the Rockies, isn't it?
 
-[02:59:19] Caller 24:  
+[02:55:40] Caller 23:  
 No, I don't think. I don't know for sure.
 
-[02:59:22] Art Bell:  
+[02:55:43] Art Bell:  
 You know what? I'm not positive. I'm pretty sure you are.
 
-[02:59:24] Caller 24:  
+[02:55:45] Caller 23:  
 Well, I thought it was east of.
 
-[02:59:27] Art Bell:  
+[02:55:48] Art Bell:  
 Really?
 
-[02:59:28] Caller 24:  
+[02:55:49] Caller 23:  
 I thought
 
-[02:59:28] Art Bell:  
+[02:55:49] Art Bell:  
 Spokane actually might be. All right. Well, I'm not going to fight it anyway. Go ahead. You're a pastor, you say?
 
-[02:59:34] Caller 24:  
+[02:55:55] Caller 23:  
 I'm a pastor.
 
-[02:59:35] Art Bell:  
+[02:55:56] Art Bell:  
 Uh huh.
 
-[02:59:36] Caller 24:  
+[02:55:57] Caller 23:  
 And what I've heard tonight is what scares me. It makes the hair curl on the back of my neck.
 
-[02:59:44] Art Bell:  
+[02:56:05] Art Bell:  
 Yeah, I bet it does.
 
-[02:59:45] Caller 24:  
+[02:56:06] Caller 23:  
 Because I have heard so much blasphemies, and then they wonder why we're in the condition we are. That's exactly the answer. I mean, you know, Art, if you have never eaten ice cream, you'll never know how sweet it is, will you?
 
-[03:00:04] Art Bell:  
+[02:56:25] Art Bell:  
 Right.
 
-[03:00:05] Caller 24:  
+[02:56:26] Caller 23:  
 Well, it's the same way with the Lord. If you've never tasted of His love, you'll never know how sweet it is.
 
-[03:00:12] Art Bell:  
+[02:56:33] Art Bell:  
 Well, thank you, ma'am. Look, I I really, honestly appreciate your words, but I just I can't. I appreciate your words, and I know that you feel that, and you have that, and I don't. I appreciate your words. And so, I you're. I don't put you down. I don't put religious people down. But I also don't embrace it. I'm sorry. I wish I could. I'm as sorry about it as you. And it causes the world to want to reach out and save me, but I'm the kind of guy who's got to put my hand on everything that I can then say yes, I believe, or I have faith, and I know that when I get in this kind of mood, people want to reach out and they want to save me and they want to help me. It's a natural instinct for anybody who has faith. And I appreciate that, but I've got to come to it myself if I ever am to. I cannot be brought to it. Much as those with faith wish to bring you to it, this has to come from within me if it's ever going to occur. And I'm not exactly sure that it is helped by listening to the kind of things that I've, you know, the kind of stories that we've been covering this morning. Just makes me sick. That's all. Is this what a creator intended for mankind to have little children, little girls stabbing each other, so that we might grow into a point where mothers will throw their little children through windows without even bothering to open them? To where people will break in to steal something, and while they're at it, and oh by the way, have some sex with the dead people? Yes. West of the Rockies, you're on the air. Hello.
 
-[03:02:16] Caller 25 (Craig):  
+[02:58:37] Caller 24 (Craig):  
 Hello. This is Craig from Anchorage, Alaska.
 
-[03:02:20] Art Bell:  
+[02:58:41] Art Bell:  
 Hi, Craig.
 
-[03:02:20] Caller 25 (Craig):  
+[02:58:41] Caller 24 (Craig):  
 Kill this thing. a great show tonight. I just had to call you, first time caller, and I just had to call you considering the subject and all. And I am a Bible scholar, and you had some questions about the end warnings and people predicting the time, and I'd like to reply to that.
 
-[03:02:50] Art Bell:  
+[02:59:11] Art Bell:  
 Don't quote scripture.
 
-[03:02:51] Caller 25 (Craig):  
+[02:59:12] Caller 24 (Craig):  
 Right.
 
-[03:02:52] Art Bell:  
+[02:59:13] Art Bell:  
 Okay.
 
-[03:02:53] Caller 25 (Craig):  
+[02:59:14] Caller 24 (Craig):  
 I'll paraphrase as much as I can, but
 
-[03:02:55] Art Bell:  
+[02:59:16] Art Bell:  
 Well, you no, you're going to have to do that period, or else I cannot continue. So if you can paraphrase, we can continue. Otherwise, I'll have to go.
 
-[03:03:04] Caller 25 (Craig):  
+[02:59:25] Caller 24 (Craig):  
 Okay. Well, it was a parable, and that is when the man told his disciples that when you see the leaves are budding on the fig tree, know that the time is near.
 
-[03:03:21] Art Bell:  
+[02:59:42] Art Bell:  
 I don't have fig trees here. And we grow a few pines. That's about it.
 
-[03:03:26] Caller 25 (Craig):  
+[02:59:47] Caller 24 (Craig):  
 Well, what he's talking about is is the warning signs, and we will not know the day or the hour, but the signs will be evident.
 
-[03:03:34] Art Bell:  
+[02:59:55] Art Bell:  
 Well, so you got figs up there?
 
-[03:03:39] Caller 25 (Craig):  
+[03:00:00] Caller 24 (Craig):  
 No, no figs. No figs. But just the signs of the time.
 
-[03:03:42] Art Bell:  
+[03:00:03] Art Bell:  
 Signs do seem evident, don't they?
 
-[03:03:44] Caller 25 (Craig):  
+[03:00:05] Caller 24 (Craig):  
 Yes. And I wanted to talk to about your your quickening about the time you come up with that,
 
-[03:03:53] Art Bell:  
+[03:00:14] Art Bell:  
 Imagine this, sir. Imagine this, that there really is no God, and that we are just sinking into a social abyss which has no end, and that is the true hell.
 
-[03:04:11] Caller 25 (Craig):  
+[03:00:32] Caller 24 (Craig):  
 If there is no God, then the Christians of the world are the most pitiful for putting a faith in in nothing. But the way my philosophy is is if religion helps you live a better, productive life, then then you know what the heck.
 
-[03:04:32] Art Bell:  
+[03:00:53] Art Bell:  
 I well, I absolutely agree with that, and I didn't mean it to sound like I believe there is no God because I actually do believe there is. Sometimes it's harder to believe than other times. When you are a student of the news, and of social occurrences, on some days it really is a lot more difficult to believe than other days. But imagine the horrible future for our children, and their children, if this a social deterioration simply continues without end. Well, I suppose there is an end, a horrid end of some sort, propagated by man himself, if something doesn't change. But but imagine if the process would simply continue to quicken. Imagine that.
+
+[03:01:52] Art Bell:  
+East of the Rockies, you're on the air. Hi.
+
+[03:01:54] Caller 25:  
+Hi, Art. First of all, I'm calling KRAM St. Louis. KRAM's been. I've got something else to say after this. KRAM's got a new satellite switching equipment, so we've been having some problems like fade out and you know dead air and little commercials popping out and you know. So they're trying to fix. I want to tell the St. Louisans they're trying to fix the new switching equipment. You know.
+
+[03:02:18] Art Bell:  
+Sure.
+
+[03:02:18] Caller 25:  
+And they'll have it all figured. So, see, KRAM is computerized. They said.
+
+[03:02:22] Art Bell:  
+It is.
+
+[03:02:23] Caller 25:  
+And they're going to fix it, and we'll be okay. Otherwise, you're not. Right now, you're coming real clear. You know, I called them and and they they brought an engineer and I think to fix it and I think they're gonna make it you know fix it permanently.
+
+[03:02:36] Art Bell:  
+I'm sure they will.
+
+[03:02:38] Caller 25:  
+Okay, can I say something? You know about you know our our government scary right now. Our world, our weather, everything's scary, Jeff, because everything's happening. It's just like blowing up. You know, blowing up in our faces. We're not used to this stuff. I'm not. I'm really not.
+
+[03:02:56] Art Bell:  
+Not this kind of thing.
+
+[03:02:58] Caller 25:  
+No, I mean everything is that. Like God will God depopulates depopulates the world by natural disasters. We don't need a Cairo conference. I mean, God will take care of these things. You know, earthquakes and
+
+[03:03:12] Art Bell:  
+He does it himself. Here's something to think about: if if there is no God, and mankind continues to slide into this abysmal black hole that he seems to be going into right now, what was it they once said about nuclear war? That the living would envy the dead. Well, maybe it will not take a nuclear war for the living to envy the dead. Do you follow me? It is a night for dark thought, but the news is really provoking it. I mean, this story from LA. This is the worst yet. And I, as long as I've been in talk radio, and we're talking a lot of years now, I have not seen it this bad. Really, I haven't seen it this bad. This last year has been the absolute worst. Really, I haven't seen it this bad. This last maybe from a talk radio point of view, in terms of provocative topics, it's the best. But believe me, I could live without it. We could do plenty of good talk radio and not have to talk about things like people having sex with dead people.
 
 [03:05:31] Art Bell:  
 Wildcard line. You're on the air.
