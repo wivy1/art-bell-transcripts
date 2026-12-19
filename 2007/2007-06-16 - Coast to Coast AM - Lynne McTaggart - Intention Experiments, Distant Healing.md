@@ -1596,7 +1596,7 @@ Oh, huge amounts. And I mean, what we what I've tried to say in the book is very
 Yeah, fantastic. That's great because I think that's where a lot of people miss their intention, power is by focusing on a result, and this is maybe where a problem with the scientific tangibility of an intention comes into. But I think it's so amazing that you're doing this work, and I so support it.
 
 [02:28:44] Lynne McTaggart:  
-Okay, thank you. I mean, we still have the result. You know, people are told, as I say, the participants. I give them a program and basically saying the last thing I tell them is move aside, let go of the outcome. You know, you put out your intention and ask that it be filled, basically.
+Okay, thank you. I mean, we still have the result. You know, people are told, as I say, the participants. I give them a program and basically say, and the last thing I tell them is move aside, let go of the outcome. You know, you put out your intention and ask that it be filled, basically.
 
 [02:29:03] Art Bell:  
 Okay,

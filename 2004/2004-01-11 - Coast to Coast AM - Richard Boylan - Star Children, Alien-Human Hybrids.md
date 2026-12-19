@@ -594,7 +594,7 @@ Hi, all right. How you doing?
 I'm doing well.
 
 [00:37:25] Caller 10 (Chris):  
-I'm Chris from Missoula, Montana. Listen to you on KGVO.
+This is Chris from Missoula, Montana. Listen to you on KGVO.
 
 [00:37:29] Art Bell:  
 Yes, sir.
@@ -1622,7 +1622,7 @@ Right?
 Yeah, I'm aware of that.
 
 [02:36:07] Caller 13:  
-Getting that for them.
+I'm getting that for them.
 
 [02:36:12] Richard Boylan:  
 I respectfully listen to that information, Hudson's and Gardner's. You know, I'm always as a scientist looking for the evidence. I of course read the Bible many times, and it could be that monatomic platinum class metals were the element that was that has strange and curative properties that were used to do some of these miraculous things, but I always look for the evidence and how do we cinch it that that was indeed what manna was or what was used by some of the ancient biblical folks to work the wonders that were worked.

@@ -251,7 +251,7 @@ Called the SCENAR. Well, this ophthalmologist in Texas decided to see what it mi
 Well, it's another kind of miracle story. What I would ask you to do is email me the information. I'd be glad to follow up on it. But you always have to wonder. You hear these stories about miracle cures and that sort of thing, and I'm sure it happens. Whether you can actually attribute it to that specific instrument or not would require a whole lot more testing and a lot more results. But I'd be glad to look at it. Anything that's new, anything that has a chance of really being you know a miracle to people with horrible diseases like that, I'd be glad to look into. I hear about a million of those things a year. People email me about all sorts of medical miracles that they've run into and special machines that cleanse the blood and machines that do this and that. Some of them, I'm sure, work. Now, do they make it through the rigorous testing that's required before anything makes it to market? No, they don't. Are most of them real? No, they're not. Could some of them be real? Yes, they could. All the way to Georgia and Reverend Dane. Is that correct?
 
 [00:33:27] Caller 6 (Dane):  
-Yes, sir. Glad to talk with you. Hey, I got a question for you and then a comment about a sighting of my own concerning a UFO, and I'm a Christian.
+Yes, sir. I'm glad to talk with you. Hey, I got a question for you and then a comment about a sighting of my own concerning a UFO, and I'm a Christian.
 
 [00:33:37] Art Bell:  
 Well, the question first.
@@ -263,7 +263,7 @@ Okay. First of all, I host a television show in this area, and I was looking. I 
 Okay, I'm waiting for the question.
 
 [00:34:06] Caller 6 (Dane):  
-Okay, okay, is that it? Okay, that was the question. Is there someone in this area that you could reply to my email? You could point me to the pair of my show.
+Okay, okay, is that it? Okay, that was the question. Is there someone in this area that you could reply to my email? You could point me to, to appear on my show.
 
 [00:34:17] Art Bell:  
 Well, I can't allow you to give your email out on the air.
@@ -1103,7 +1103,7 @@ That's true. That's true.
 Oh, okay. So, what about the theory of walk-ins? How does that fit into the universe?
 
 [02:09:14] Art Bell:  
-Doesn't believe in that either.
+I don't believe in that either.
 
 [02:09:16] Caller 9 (Julia):  
 Really?
