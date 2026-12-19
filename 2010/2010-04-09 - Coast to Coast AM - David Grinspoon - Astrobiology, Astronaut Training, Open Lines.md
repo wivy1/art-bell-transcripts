@@ -925,7 +925,7 @@ Pleasure to speak with you.
 Pleasure to speak with you. What's up?
 
 [02:12:14] Caller 9:  
-I just- my great-niece had a weird incident. I've been listening to you guys for years, mainly for entertainment, driving down the road. My great-niece is three years old. I was sitting on my niece's new house they just bought up here in Michigan, and she's sitting there talking to herself. My niece is like, "What are you talking about?" "This is my imaginary friend. Don't you see him?" She's laughing. She's going, "No, no." She goes, "Oh, don't be silly, Mom." And my niece goes, "Well, what's he look like?" She goes, "Oh, he's kind of bald, has glasses. He's really friendly. He's my new best friend." So my niece goes to the photo album and pulls out a picture of my dad who passed away about eight years ago.
+I just- my great-niece had a weird incident. I've been listening to you guys for years, mainly for entertainment, driving down the road. My great-niece is three years old. I was sitting on my niece's new house they just bought up here in Michigan, and she's sitting there talking to herself. My niece is like, "What are you talking about?" She's like, "Oh, it's my imaginary friend. Don't you see him?" She's laughing. She's going, "No, no." She goes, "Oh, don't be silly, Mom." And my niece goes, "Well, what's he look like?" She goes, "Oh, he's kind of bald, has glasses. He's really friendly. He's my new best friend." So my niece goes to the photo album and pulls out a picture of my dad who passed away about eight years ago.
 
 [02:13:08] Art Bell:  
 Yes.
@@ -1033,7 +1033,7 @@ But the chuckle I was that made me laugh was how his the other scientist said he
 Yeah, yeah, I know, I know. I think I responded to that and I said so we'd lie, in other words, if we send out a constant signal to the universe and we talk about ourselves, other than giving what I consider to be critical and possibly deadly information to the aliens, you know, the makeup of our genetic code, all the rest of it. What would we say about ourselves? Would we send out this altruistic lie about how good we are? I guess we could do that, but if they've actually been observing us, well, they'd know. East of the Rockies, you're on the air. Good morning.
 
 [02:23:34] Caller 14 (Jason):  
-Hello, Jason, calling from Ann Arbor, Michigan.
+Hello. Jason calling from Ann Arbor, Michigan.
 
 [02:23:37] Art Bell:  
 Hello, Jason.
