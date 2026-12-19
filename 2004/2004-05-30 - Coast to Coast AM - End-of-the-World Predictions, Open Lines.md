@@ -2734,10 +2734,10 @@ Yeah, your theory about that biological thing, that's probably how it's going to
 But you see, if you don't worship J.C.'s God exactly, then you're ending up in a boiling pit of sewage. Which so it's not like any God, according to some people. You understand that?
 
 [02:14:37] Caller 37:  
-Well, it's all the same God. We just have different perspectives. It's like we're all standing inside this great big fence, looking out these knotholes into infinity, and each of us sees a different portion of infinity. So if we come back together, instead of killing each other over our visions, if we accept each other's truth, and you know, we can have a greater. We're still not going to understand infinity, but
+Well, it's all the same God. We just have different perspectives. It's like we're all standing inside this great big fence, looking out these knotholes into infinity, and each of us sees a different portion of infinity. So if we come back together, instead of killing each other over our visions, if we accept each other's truth, and you know, we can have a greater. We're still not going to understand infinity, but we'll at least have a greater understanding.
 
 [02:15:00] Art Bell:  
-Absolute, many more of us would kill each other than we do now.
+Sir, if truth was absolute, many more of us would kill each other than we do now.
 
 [02:15:09] Caller 37:  
 I have to think about that.

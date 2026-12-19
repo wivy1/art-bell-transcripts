@@ -896,7 +896,7 @@ So what we're down to here is is looking at that ten percent anomalies that are 
 Granted.
 
 [01:09:51] Michael Shermer:  
-So for me, it's perfectly okay to just say I don't know. We don't know. We don't have a good explanation for it.
+So for me, it's perfectly okay to just say I don't know. We don't know. We don't have a good explanation for it. Let's just leave it at that.
 
 [01:09:57] Art Bell:  
 But see, that's not perfectly okay to say that. It's perfectly okay to say there's ten percent we cannot explain. But wouldn't that justify a serious scientific investigation of that? Was a yes?

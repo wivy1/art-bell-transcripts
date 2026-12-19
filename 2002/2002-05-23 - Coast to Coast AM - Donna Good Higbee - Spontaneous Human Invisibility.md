@@ -30,7 +30,10 @@ People, I saw a really- I love NYPD Blue, and Sipowicz and company had this guy 
 Hey, by the way, there's a really interesting abcnews.com story about cats entitled "Meanings of Meow." Now, I'm not sure whether I sent this to Keith or not. I certainly should. It's quite a long article, but what it comes down to is the following: Scientists now believe that cats, living alongside humans for how many years? The Egyptians had them, right, and worshipped them. That cats have begun to learn humans, and that they have adjusted their meows accordingly, so that the meows mean something to their human partners. It's really, really, really an interesting study, and I think that it's right. We have four cats, or children, slash children. They're like children, of course. And we have both noticed that every single cat has its own meow. We've also noticed, and non-cat owners, fine. You can think I'm out of my mind. We're out of our minds, but we're not. It's absolutely true. Each cat's meow is, first of all, different, as different as you know one human voice is to another. Moreover, we've begun to learn. I guess, or they, I'm not sure which way it goes. We've learned their meows. That's what I was going to say. They've learned to tell us what they want. There's a go outside meow. There's a time for food meow. There's a how come you're not paying attention to me meow. There's an angry meow. There's even a laugh and a happy meow. These scientists are dead right, and so I think the evolutionary chain, the parallel that exists between cats all these years and humans is beginning to somewhat come together.
 
 [00:24:03] Art Bell:  
-Now, by the way, I'm open for any suggestions as to any theme you might find intriguing to do in open lines tomorrow night, Friday night, Saturday morning is going to be open lines this week, and so anything that you find particularly fascinating, you know me, I will do anything. So, if you have a particular subject you'd like to see in tomorrow night's open lines explored, send it to me, artbell@mindspring.com. That's A-R-T-B-E-L-L at mindspring.com, and who knows what we'll do tomorrow night. But right now, off into the night we go. First-time caller line, you are on the air. Hello.
+Now, by the way, I'm open for any suggestions as to any theme you might find intriguing to do in open lines tomorrow night, Friday night, Saturday morning is going to be open lines this week, and so anything that you find particularly fascinating, you know me, I will do anything. So, if you have a particular subject you'd like to see in tomorrow night's open lines explored, send it to me, artbell@mindspring.com. That's A-R-T-B-E-L-L at mindspring.com, and who knows what we'll do tomorrow night. But right now, off into the night we go.
+
+[00:24:57] Art Bell:  
+First-time caller line, you are on the air. Hello.
 
 [00:25:01] Caller 1:  
 Hello, Art?
@@ -491,7 +494,7 @@ Yes, it comes upon them. In fact, many of them. I'm going to read, if I may, lat
 Yeah, that's exactly right.
 
 [00:52:47] Donna Good Higbee:  
-"Thought I was absolutely insane. I don't feel so alone. I'm so pleased you put that on the internet."
+"I thought I was absolutely insane. I don't feel so alone. I'm so pleased you put that on the internet."
 
 [00:52:54] Art Bell:  
 So that was the this report that I'm holding that I used for that show. That was the focal beginning for you as a collection point for this kind of information, is that
@@ -503,7 +506,7 @@ No, not quite. After Vera came to me, I filed that away, wondering what the heck
 Sure,
 
 [00:53:13] Donna Good Higbee:  
-Not having heard of it myself, and thought, well, maybe she's just a little imaginative, having had other kinds of psychic experiences. And then a second person came to me sometimes later, not knowing the first person, and reported a similar type of thing. This one was similar to what the one you said earlier. The woman was sitting on her sofa, staring at the wall, trying to decide what kind of wallpaper to get, and went into kind of a reverie state, just staring at the wall. And actually, she said that she noticed that the wall seemed not quite so solid, and she became really fascinated with looking at the less solid nature of that particular wall that she was staring at. And she became so fascinated with that that she kind of saw the husband walking back and forth through the house, through the living room, kind of just saw him as a shadow passing by. Paid no attention. She was really lost in her thoughts.
+Not having heard of it myself, and I thought, well, maybe she's just a little imaginative, having had other kinds of psychic experiences. And then a second person came to me sometimes later, not knowing the first person, and reported a similar type of thing. This one was similar to what the one you said earlier. The woman was sitting on her sofa, staring at the wall, trying to decide what kind of wallpaper to get, and went into kind of a reverie state, just staring at the wall. And actually, she said that she noticed that the wall seemed not quite so solid, and she became really fascinated with looking at the less solid nature of that particular wall that she was staring at. And she became so fascinated with that that she kind of saw the husband walking back and forth through the house, through the living room, kind of just saw him as a shadow passing by. Paid no attention. She was really lost in her thoughts.
 
 [00:54:11] Art Bell:  
 Right.
@@ -581,7 +584,7 @@ Part of it's within us, but part of it is not. Or let's say it, there's some ext
 What do you imagine?
 
 [01:00:32] Donna Good Higbee:  
-Well, you want me to? Have we got? No, you're going to go off for a break.
+Well, do you want me to? Have we got? No, you're going to go off for a break.
 
 [01:00:35] Art Bell:  
 Well, don't worry about the break. Just, you know, we'll just segue right around it. So just plunge into it.
@@ -662,7 +665,7 @@ Okay, that that makes sense to me. I think that you know, I wrote a book about i
 It is. It is. I really believe that it is. So, how about a few more letters? Just give your
 
 [01:11:29] Art Bell:  
-Absolutely.
+Oh, absolutely.
 
 [01:11:30] Donna Good Higbee:  
 I've got some good ones here.
@@ -812,7 +815,10 @@ All right, hold it right there. We're at the top of the hour, Donna. Now she is 
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:26:34] Art Bell:  
-Certainly is, and I want to lay down another big one on top of what Donna Good Higbee just said. You know, it's going to be a wild night, so I'm going to lay down some wild stuff, and this is under that category. Over the past, I might even say year, I've had another series of emails that I don't think that I've ever talked to you about, but it makes sense in view of what Donna just said, which I thought, incidentally, was dead flat on the money. You know, it's the kind of thing you disregard. Even talk show hosts like myself, doing the kind of program that I do, I you tend to disregard some stuff. And but I feel obligated to mention this because I have had a large number of emails over the last two or three years from people who say the sun looks different. I know you say, "What do you mean the sun looks different?" I'm telling you, I'm getting a lot of observations from people who say the sun looks different, and inevitably they go on to explain that the sun looks whiter. That they think that a lot of the yellowish content of the color, and I'm trying to be as specific as I can, has become more white. Now this got punctuated the other day. Ramona, out of the blue, said to me, "Hey, hon, have you noticed the sun is whiter, is brighter, is more burning?" And I said, "Oh God, you know I really should say something about that on the show." And I did notice it myself when I looked. Now you're not supposed to look at the sun, everybody. Of course, everybody always gives out those warnings, right? When we have eclipses and so forth, so don't go look at the sun. But under certain conditions, I have, and yes, I have noticed it. So there's another wild one to just throw out there, and into Zulu land that's going to generate a million responses. I know it is. We'll get back to Donna Good Higbee in a moment. Back now to Donna Good Higbee. Did you hear what I just said about the sun?
+Certainly is, and I want to lay down another big one on top of what Donna Good Higbee just said. You know, it's going to be a wild night, so I'm going to lay down some wild stuff, and this is under that category. Over the past, I might even say year, I've had another series of emails that I don't think that I've ever talked to you about, but it makes sense in view of what Donna just said, which I thought, incidentally, was dead flat on the money. You know, it's the kind of thing you disregard. Even talk show hosts like myself, doing the kind of program that I do, I you tend to disregard some stuff. And but I feel obligated to mention this because I have had a large number of emails over the last two or three years from people who say the sun looks different. I know you say, "What do you mean the sun looks different?" I'm telling you, I'm getting a lot of observations from people who say the sun looks different, and inevitably they go on to explain that the sun looks whiter. That they think that a lot of the yellowish content of the color, and I'm trying to be as specific as I can, has become more white. Now this got punctuated the other day. Ramona, out of the blue, said to me, "Hey, hon, have you noticed the sun is whiter, is brighter, is more burning?" And I said, "Oh God, you know I really should say something about that on the show." And I did notice it myself when I looked. Now you're not supposed to look at the sun, everybody. Of course, everybody always gives out those warnings, right? When we have eclipses and so forth, so don't go look at the sun. But under certain conditions, I have, and yes, I have noticed it. So there's another wild one to just throw out there, and into Zulu land that's going to generate a million responses. I know it is. We'll get back to Donna Good Higbee in a moment.
+
+[01:29:15] Art Bell:  
+Back now to Donna Good Higbee. Did you hear what I just said about the sun?
 
 [01:29:19] Donna Good Higbee:  
 I did, I did. That fits in perfectly. A helium sun, I think, might appear that way. That's very interesting.
@@ -820,8 +826,8 @@ I did, I did. That fits in perfectly. A helium sun, I think, might appear that w
 [01:29:27] Art Bell:  
 Yeah, I know.
 
-[01:29:28] Donna Good Higbee:  
-Well, now
+[01:29:28] Art Bell:  
+And now
 
 [01:29:29] Art Bell:  
 I'll get a million emails about it.
@@ -1241,7 +1247,7 @@ Many others talk of, and even many theoretical physicists right now are beginnin
 Right. Well, this is what they found, you know, and they and I'm just wondering, and my feeling is that for those people who, because the Schumann resonance is rising and they are entraining, there's a lot more people out there that will find themselves in that entrained state, and if at the same time they are the type of people to feel very, very loving towards their fellow people and very grateful for their life, etc. Those will be the very people that evolve, that that go through this DNA change and begin to evolve. And the more you evolve, the more your frequency would rise because your chakras, your energy system of the body, would be able to bring in the higher frequencies and process them, and you would be evolving. And in the shift of those frequencies, as your body is undergoing this, I'm just thinking that probably what we might be seeing are some of these shifting frequencies in these people that are experiencing bouts of HSII as they're undergoing some of this evolution.
 
 [01:58:07] Art Bell:  
-You care to speculate on where you think it's headed and how quickly it's headed there?
+Would you care to speculate on where you think it's headed and how quickly it's headed there?
 
 [01:58:14] Donna Good Higbee:  
 Oh, yes. Well, there are. I've read a lot of different theories. There's one good theory. I like it. It's a theory I don't know, but that says the Earth is forming a parallel reality, kind of like the aura around our own bodies.
@@ -1517,10 +1523,13 @@ I don't know. It would be very interesting to find out.
 Well, maybe we're talking to enough people right now that we will.
 
 [02:22:17] Donna Good Higbee:  
-Well, here's some.
+We'll hear some.
 
 [02:22:18] Art Bell:  
-All right. Again, Donna's email address, because I know you're going to be writing to her, is good Higbee. That's all in lowercase letters. Just write this down: G-O-O-D-H-I-G-B-E-E. GoodHigbee at `aol.com`. That's her address. And we obviously need to learn a lot more, and so talking to this many people, I think we can pull enough stories together to jumpstart your research from wherever it is right now, and it's already pretty far down the road. East of the Rockies, you're on the air with Donna. Hello.
+All right. Again, Donna's email address, because I know you're going to be writing to her, is good Higbee. That's all in lowercase letters. Just write this down: G-O-O-D-H-I-G-B-E-E. GoodHigbee at `aol.com`. That's her address. And we obviously need to learn a lot more, and so talking to this many people, I think we can pull enough stories together to jumpstart your research from wherever it is right now, and it's already pretty far down the road.
+
+[02:22:54] Art Bell:  
+East of the Rockies, you're on the air with Donna. Hello.
 
 [02:22:58] Caller 8 (Richard):  
 Hello?
