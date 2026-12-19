@@ -163,7 +163,13 @@ Had it been a dirigible, it would have come flaming down. So,
 Right, exactly. So anyway, the worst thing that happened was some of that flak came down in the mountains, San Gabriel Mountains, and set them on fire, and some houses got on fire because of the burning debris.
 
 [00:30:39] Art Bell:  
-Right. The Battle of Los Angeles. All right. Well, thank you very much, Bob. As a matter of fact, I recall the newspaper headlines, anyway. East of the Rockies, you're on the air. Good morning.
+Right. The Battle of Los Angeles.
+
+[00:30:41] Caller 2 (Bob):  
+All right.
+
+[00:30:41] Art Bell:  
+Well, thank you very much, Bob. As a matter of fact, I recall the newspaper headlines, anyway. East of the Rockies, you're on the air. Good morning.
 
 [00:30:48] Caller 3 (Kathleen):  
 Good morning to you. This is Kathleen, Houston.

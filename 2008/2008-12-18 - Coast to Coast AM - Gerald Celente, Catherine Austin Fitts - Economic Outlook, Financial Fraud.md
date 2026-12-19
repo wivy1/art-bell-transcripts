@@ -674,7 +674,7 @@ Well, that's how everybody got to Madoff.
 [01:28:06] Catherine Austin Fitts:  
 Ah,
 
-[01:28:07] Art Bell:  
+[01:28:07] Catherine Austin Fitts:  
 Yeah.
 
 [01:28:08] Catherine Austin Fitts:  
