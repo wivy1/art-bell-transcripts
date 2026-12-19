@@ -2168,7 +2168,7 @@ Sure.
 And one night I it was on and I was listening and here were these two guys talking about people that had been abducted by aliens and I went ha ha snicker this is crazy and I listened on the way home and I thought this guy is making sense. It was an interview with John Mack.
 
 [02:16:13] Art Bell:  
-Oh yes, John Mac.
+Oh yes, John Mack.
 
 [02:16:14] Dick Allgire:  
 And I went home and it was the first time that I had ever stayed up all night to listen to a radio show and I was amazed that this guy was making sense and here was this great interview. I went out and bought the book and I started listening to your show, and you've opened me up to so many new ideas. And I just want to say to your critics two things. One, first of all, Art Bell is true to good radio. I mean, it's good, interesting, fun radio. That's the first thing. That's the most important thing that you're true to, right?
@@ -2225,7 +2225,7 @@ Yeah, they said in his biography. I said, Doctor Musgrave, I know someone with a
 Dick, have you seen the STS-80 yet? Video?
 
 [02:20:58] Dick Allgire:  
-No, I haven't. I'd love see it. I wish I had a copy of it because I would, I'd take it there and play it for him.
+No, I haven't. I'd love to see it. I wish I had a copy of it because I would, I'd take it there and play it for him.
 
 [02:21:05] Art Bell:  
 I could probably arrange that I have a copy of it.
