@@ -831,257 +831,302 @@ Oh no! There was there, I forget what it was. Thank you very much for the call. 
 
 Don't forget our new international line. It's up and running. It's totally cool. Wherever you are in the world, we want to hear from you. If you're listening on the internet in Europe, in Britain, in Australia, it doesn't matter where you are. It's toll free. It won't cost you any money. So call us. Get the AT&T USA direct access number for America. And then simply dial 800-893-0903. Now, in some countries, like we found out yesterday in Hong Kong, you've got to call the operator, and she'll take the eight hundred number from you, and there'll be no charge. USA Direct Access, then 800-893-0903. West of the Rockies, you're on the air.
 
-[01:00:33] Caller 11 (Virginia):  
-Hi, this is Virginia.
-
-[01:00:34] Art Bell:  
+[01:00:25] Caller 11:  
 Hello.
 
-[01:00:35] Caller 11 (Virginia):  
+[01:00:25] Caller 11:  
+I'm sorry.
+
+[01:00:26] Art Bell:  
+You're on the air. Why are you sorry?
+
+[01:00:30] Caller 11:  
+I'm not sorry.
+
+[01:00:30] Art Bell:  
+Okay, go ahead then.
+
+[01:00:32] Caller 11:  
+I turn my radio down. I'm calling from San Diego.
+
+[01:00:36] Art Bell:  
+From San Diego. Yes. Uh huh.
+
+[01:00:39] Caller 11:  
+And I was wondering if you ever feel like you're working in a museum.
+
+[01:00:44] Art Bell:  
+No.
+
+[01:00:45] Caller 11:  
+Why all the people call up and say, "Is this art?" Oh,
+
+[01:00:50] Art Bell:  
+That was a little funny, huh?
+
+[01:00:52] Caller 11:  
+Well, not too funny, I guess. What I'm calling about really is, I guess the president sent back the long where the babies aborted in close to being birth, giving birth. Late-term abortions, right?
+
+[01:01:14] Art Bell:  
+The bill that the president said he would veto, yes,
+
+[01:01:18] Caller 11:  
+And he did. He sent it back to Congress. I was wondering if they were killing prisoners on death row in this matter, how many of the human rights groups would be around fighting for this? If they were doing prisoners in this manner, no pun intended.
+
+[01:01:44] Art Bell:  
+Mm-hmm. Uh, well, it's a very good question. It's a ver—very, very good question.
+
+[01:02:01] Caller 12 (Virginia):  
+Hi, this is Virginia.
+
+[01:02:02] Art Bell:  
+Hello.
+
+[01:02:03] Caller 12 (Virginia):  
 Hi, this is Art?
 
-[01:00:37] Art Bell:  
+[01:02:05] Art Bell:  
 Yes, where are you, Virginia?
 
-[01:00:38] Caller 11 (Virginia):  
+[01:02:06] Caller 12 (Virginia):  
 I am in Greenville, South Carolina.
 
-[01:00:41] Art Bell:  
+[01:02:09] Art Bell:  
 Very good.
 
-[01:00:42] Caller 11 (Virginia):  
+[01:02:10] Caller 12 (Virginia):  
 And I was very interested in the facts that you received earlier about the big leap to euthanasia against the patient's will.
 
-[01:00:56] Art Bell:  
+[01:02:24] Art Bell:  
 Yes,
 
-[01:00:57] Caller 11 (Virginia):  
+[01:02:25] Caller 12 (Virginia):  
 I happen to be a registered nurse, and this already has happened.
 
-[01:01:01] Art Bell:  
+[01:02:29] Art Bell:  
 I'm sure it has. There have been nurses arrested for what amounts to murder.
 
-[01:01:08] Caller 11 (Virginia):  
+[01:02:36] Caller 12 (Virginia):  
 This was what I would call murder by default. A patient that we had in the hospital that had essentially ruined his own life and had been in the hospital for many many months would probably never be able to go home. I overheard the doctors in the hallway saying,
 
-[01:01:28] Art Bell:  
+[01:02:56] Art Bell:  
 Listen, hon, I want you to stop your story right there because we're coming up on a break, so hold on through the break. It's our nickel. We'll hold you and come right back to you after the break. All right. Okay, stay right there. We've got a nurse's point of view on euthanasia, or is it doctor-assisted suicide, or is it murder? Now we'll find out.
 
-[01:02:53] Art Bell:  
+[01:04:21] Art Bell:  
 Once again, here we are live. That's right, live overnight talk radio, right here now with sort of an international flavor, as we can get it going, the international line. Dial AT&T USA Direct. Get that number, the AT&T USA Direct number, access number. Then call 800-893-0903. 800-893-0903 internationally. Now back to a young nurse. You're back on the air again.
 
-[01:03:31] Caller 11 (Virginia):  
+[01:04:59] Caller 12 (Virginia):  
 Yes, I wanted understood that this was a thirty-five year old man. The patient was
 
-[01:03:37] Art Bell:  
+[01:05:05] Art Bell:  
 Okay.
 
-[01:03:38] Caller 11 (Virginia):  
+[01:05:06] Caller 12 (Virginia):  
 This happened at a university affiliated hospital, a very, very well known university, with a very well known doctor who made the decision. This man overheard the physicians in the hallway saying that they were no longer going to assist him when he was in a life-and-death situation with respiratory problems.
 
-[01:04:00] Art Bell:  
+[01:05:28] Art Bell:  
 No heroic measures. Yes.
 
-[01:04:02] Caller 11 (Virginia):  
+[01:05:30] Caller 12 (Virginia):  
 None. We're not talking about a comatose patient. We're not talking about a vegetable. We're not talking about someone who was about to die.
 
-[01:04:10] Art Bell:  
+[01:05:38] Art Bell:  
 What was wrong? What was wrong with him?
 
-[01:04:13] Caller 11 (Virginia):  
+[01:05:41] Caller 12 (Virginia):  
 Well, he had abused alcohol and drugs, and was he had just ruined his his body. His heart was in bad trouble. His kidneys were in bad trouble, and he accumulated a lot of fluid in his body, and which essentially suffocated and drowned him. And he needed help very frequently from respiratory therapy to survive.
 
-[01:04:39] Art Bell:  
+[01:06:07] Art Bell:  
 I've got you. And they made a decision not to intervene.
 
-[01:04:43] Caller 11 (Virginia):  
+[01:06:11] Caller 12 (Virginia):  
 Right. He overheard this, and a nurse heard him crying in his room. That-she went in to ask him what the problem was, and he told her that he was not ready to die. He did not want to die. He had heard what the doctor said, and she went to the doctors concerned and told them what the patient said. He didn't want to die. The doctor's response to this was to go to his chart and write DNR, which means do not resuscitate.
 
-[01:05:12] Art Bell:  
+[01:06:40] Art Bell:  
 Right.
 
-[01:05:13] Caller 11 (Virginia):  
+[01:06:41] Caller 12 (Virginia):  
 They called his brother, who was a minister, and told him the next time he went-got into trouble, they would not be resuscitating him, and within 24 hours he was dead.
 
-[01:05:26] Art Bell:  
+[01:06:54] Art Bell:  
 Well, that's quite a story.
 
-[01:05:28] Caller 11 (Virginia):  
+[01:06:56] Caller 12 (Virginia):  
 It's absolutely true, and if you like, I can send you a copy of the letter of protest written by the nurses because I wrote it on their behalf.
 
-[01:05:37] Art Bell:  
+[01:07:05] Art Bell:  
 I would appreciate that.
 
-[01:05:38] Caller 11 (Virginia):  
+[01:07:06] Caller 12 (Virginia):  
 Yes,
 
-[01:05:39] Art Bell:  
+[01:07:07] Art Bell:  
 I really would appreciate that. Would you send that, please?
 
-[01:05:41] Caller 11 (Virginia):  
+[01:07:09] Caller 12 (Virginia):  
 I absolutely will if you'll give me the information. I don't know how to send anything to you.
 
-[01:05:45] Art Bell:  
+[01:07:13] Art Bell:  
 All right, you don't have a fax machine, do you?
 
-[01:05:47] Caller 11 (Virginia):  
+[01:07:15] Caller 12 (Virginia):  
 No, I don't.
 
-[01:05:47] Art Bell:  
+[01:07:15] Art Bell:  
 All right, then my address is Art Bell, Post Office Box, four seven five five, in a strange named town.
 
-[01:05:59] Caller 11 (Virginia):  
+[01:07:27] Caller 12 (Virginia):  
 I've been by it.
 
-[01:06:00] Art Bell:  
+[01:07:28] Art Bell:  
 Oh, you have? All right. Four
 
-[01:06:01] Caller 11 (Virginia):  
+[01:07:29] Caller 12 (Virginia):  
 Seven five
 
-[01:06:02] Art Bell:  
+[01:07:30] Art Bell:  
 Five. Forty-seven fifty-five, Pahrump, Nevada, P-A-H-R-U-M-P, Nevada, zip code eight nine zero four one.
 
-[01:06:10] Caller 11 (Virginia):  
+[01:07:38] Caller 12 (Virginia):  
 Eight nine zero four one.
 
-[01:06:11] Art Bell:  
+[01:07:39] Art Bell:  
 Dash four seven five five.
 
-[01:06:13] Caller 11 (Virginia):  
+[01:07:41] Caller 12 (Virginia):  
 Dash four seven five
 
-[01:06:15] Art Bell:  
+[01:07:43] Art Bell:  
 Five.
 
-[01:06:16] Caller 11 (Virginia):  
+[01:07:44] Caller 12 (Virginia):  
 Okay. Yes.
 
-[01:06:17] Art Bell:  
+[01:07:45] Art Bell:  
 All right. Thank you very much, and I'll look forward to that. Well, that that would seem to be, although we don't know the medical particulars, that would seem to be a bit of a slide down the slippery slope, on the face of it. That brings up the opposite point of view: somebody who wants to live, who wants to live, expresses a vocal desire to live, and is denied the measures to attempt to achieve that. So that's a pretty serious story, and I don't want that, and you shouldn't want that, and nobody should want that. But I don't know that that changes my view, which is that the New York and Washington decisions were correct. We, we just have to be very careful.
 
 First time caller line, you're on the air. Hi.
 
-[01:07:21] Caller 12 (Tom):  
+[01:08:49] Caller 13 (Tom):  
 Hi, Art. This is Tom from Phoenix.
 
-[01:07:22] Art Bell:  
+[01:08:50] Art Bell:  
 Hi, Tom.
 
-[01:07:23] Caller 12 (Tom):  
+[01:08:51] Caller 13 (Tom):  
 Yeah, I was calling in regards to the in regards to the acceptance of alien cultures coming into, as far as that's concerned, I think right now you're right as far as people not accepting it.
 
-[01:07:44] Art Bell:  
+[01:09:12] Art Bell:  
 Well, let's let's test you a little bit. Let's say I'm an alien, the lead-I'm, I'm the leader of the leadership of a large number of ships, and I come to Earth, and I land, and I say, "Well, we've got news for you. We we've figured out. We think you're ready. We are your creators. We created you. We did a lot of DNA work, which we continue to monitor and do today, and we created you. There is not, as you understand it, a god other than us-you know, the gray guys here-we did the work. We are your fathers and mothers." Now, how do you think that news would be greeted?
 
-[01:08:29] Caller 12 (Tom):  
+[01:09:57] Caller 13 (Tom):  
 It would be very devastating to a lot of people.
 
-[01:08:32] Art Bell:  
+[01:10:00] Art Bell:  
 Or if I came down and regarded you as a potato chip, you wouldn't be real happy about it, right? Nope. So there are various possibilities. If I came down and I said, "We're from planet-we're from the Pleiades, and we've been watching you for a long time. We've been around for thousands more years than you have, and we're just here to say hi." Even that would be extremely disturbing. So the Brookings Report, in my opinion, is probably correct.
 
-[01:09:05] Caller 12 (Tom):  
+[01:10:33] Caller 13 (Tom):  
 Yeah, I totally agree with you on that.
 
-[01:09:08] Art Bell:  
+[01:10:36] Art Bell:  
 All right. Well, thank you. It's, you know, Richard C. Hoagland holds another view, but I think that's more of his personal view. I think Richard C. Hoagland is ready, and a lot of other people are, and even I might be able to accept it. But I've been doing talk radio a long time, and I know there are a lot of people out there that are not ready. And I would presume that part of the decision that would be made by any alien culture would be to try to judge whether we are ready before they-wouldn't we do that if we found a planet? What do you think we would do if we found a planet that had man at about or just past the caveman stage, or even a little further along? How would we handle that? What kind of debate would we have about whether we should or should not disturb their society, their civilization? Whether we should help them, give them some of our technology, make them slaves? Oh, there'd be a great debate, or just leave them alone, let them develop. I don't know. There would be a great, great debate, and so I would expect there would be one among any alien civilization, wouldn't there? Before contact.
 
 East of the Rockies, you're on the air. Hi.
 
-[01:10:26] Caller 13:  
+[01:11:54] Caller 14:  
 Hi, Art. You know what I think we'd do if we were cannibals.
 
-[01:10:31] Art Bell:  
+[01:11:59] Art Bell:  
 If we were cannibals,
 
-[01:10:33] Caller 13:  
+[01:12:01] Caller 14:  
 Yeah, you know what we would do, don't you?
 
-[01:10:37] Art Bell:  
+[01:12:05] Art Bell:  
 What?
 
-[01:10:37] Caller 13:  
+[01:12:05] Caller 14:  
 Well, we'd probably, if we didn't want to frighten frighten them too bad, we'd probably abduct them every now and then.
 
-[01:10:45] Art Bell:  
+[01:12:13] Art Bell:  
 Just have a snack every now.
 
-[01:10:47] Caller 13:  
+[01:12:15] Caller 14:  
 Yeah. You really have an interesting program. It really is thought-provoking. It's kind of hard to get through to, though.
 
-[01:10:55] Art Bell:  
+[01:12:23] Art Bell:  
 Well, where are you?
 
-[01:10:57] Caller 13:  
+[01:12:25] Caller 14:  
 I talked to before, Milaca, north of Princeton, Minnesota, central Minnesota.
 
-[01:11:02] Art Bell:  
+[01:12:30] Art Bell:  
 Oh, yes.
 
-[01:11:02] Caller 13:  
+[01:12:30] Caller 14:  
 Have you ever been in that area?
 
-[01:11:04] Art Bell:  
+[01:12:32] Art Bell:  
 That's one area I have actually never been in.
 
-[01:11:06] Caller 13:  
+[01:12:34] Caller 14:  
 I'll tell you, it's a beautiful, beautiful area. I've been all around the United States. I've been to Hawaii, and I keep coming back. It's, it's gorgeous.
 
-[01:11:13] Art Bell:  
+[01:12:41] Art Bell:  
 Still kind of cold up there now, isn't it?
 
-[01:11:15] Caller 13:  
+[01:12:43] Caller 14:  
 Yeah, it's about ten degrees colder than, than normal, and it's been, you know, a cold winter all over. But
 
-[01:11:22] Art Bell:  
+[01:12:50] Art Bell:  
 What's your temperature out there right now?
 
-[01:11:24] Caller 13:  
+[01:12:52] Caller 14:  
 I haven't heard for a while, but I suppose I suppose maybe twenty-five.
 
-[01:11:29] Art Bell:  
+[01:12:57] Art Bell:  
 Twenty-five.
 
-[01:11:29] Caller 13:  
+[01:12:57] Caller 14:  
 Oh, maybe maybe a little lower.
 
-[01:11:31] Art Bell:  
+[01:12:59] Art Bell:  
 Twenty. Long winters, yes. Well,
 
-[01:11:33] Caller 13:  
+[01:13:01] Caller 14:  
 Yeah, it gets really cold here. But what about global warming?
 
-[01:11:36] Art Bell:  
+[01:13:04] Art Bell:  
 Well, what about? I mean, it's been a very long, hard winter.
 
-[01:11:39] Caller 13:  
+[01:13:07] Caller 14:  
 That's what I'm saying.
 
-[01:11:40] Art Bell:  
+[01:13:08] Art Bell:  
 So it's pretty hard to talk about global warming, right?
 
-[01:11:42] Caller 13:  
+[01:13:10] Caller 14:  
 Well, that's what I'm saying. It doesn't make sense.
 
-[01:11:44] Art Bell:  
+[01:13:12] Art Bell:  
 Well, maybe maybe it's a new ice age.
 
-[01:11:46] Caller 13:  
+[01:13:14] Caller 14:  
 Well, that's not really what they're throwing out there. I wanted to ask you one more question, Art. Have you changed your mind? I don't know if you recall talking to me, but have you changed your mind on Iron Mountain or Behold the Pale Horse yet?
 
-[01:11:59] Art Bell:  
+[01:13:27] Art Bell:  
 No.
 
-[01:12:00] Caller 13:  
+[01:13:28] Caller 14:  
 Have you? How long has it been since you've looked at either one of those?
 
-[01:12:03] Art Bell:  
+[01:13:31] Art Bell:  
 Oh, it's been a few years.
 
-[01:12:04] Caller 13:  
+[01:13:32] Caller 14:  
 Yeah, I don't know. It kind of, you know, it's pretty weird. But a lot of the stuff, like the woman Sunday night, was, you know, it's all kind of strange. But you got something right. Something's going on.
 
-[01:12:15] Art Bell:  
+[01:13:43] Art Bell:  
 Oh, sure. All right. Thank you very much for the call, Central Minnesota, where there are long, long winters. Got to like snow to live there.
 
 Art, I've had a strong desire-I have one-to comment on the right to die legislation being debated in our courts now. I feel very strongly the assisted-that assisted suicide should be legalized. I've got a personal outlook on the subject. My mother died when I was fifteen. Now that may not seem like that big a deal, but when your father is a quadriplegic from an auto accident, your brother is legally deaf. It kind of stiffens the blow, if you know what I mean. It left me at 15 to care for my family. If anyone would want to hold on to their loved ones, it would be me. The horrendous amount of pain that not only my mother went through, but my family was overwhelming. I slowly watched my mother lose her life. At the end, she had completely lost her cognitive and memory skills. Matter of fact, the cancer had eradicated her memory literally. She forgot who I was, who my brother was, who my dad was. And I could go on with this, but I'm not. You see the road that he's going down. This deserves to be, I think, a great debate in our society, and I guess it's time that we had it. And these court decisions are going to rush that.
@@ -1092,142 +1137,142 @@ So there you are. This is an issue, by the way, all over the world. In many part
 
 All right, back to it we go. We may line up a debate between a couple of you in the next hour with regard to this assisted suicide business. It's now going to go to the Supreme Court, and we are going to make a grand national decision, one probably as big and with as much impact as Roe v. Wade. Wildcard line, you're on the air. Hello.
 
-[01:16:17] Caller 14 (Andreas):  
+[01:17:45] Caller 15 (Andreas):  
 Hey, good morning, Art.
 
-[01:16:18] Art Bell:  
+[01:17:46] Art Bell:  
 Good morning to you.
 
-[01:16:19] Caller 14 (Andreas):  
+[01:17:47] Caller 15 (Andreas):  
 How are you today?
 
-[01:16:19] Art Bell:  
+[01:17:47] Art Bell:  
 Fine.
 
-[01:16:20] Caller 14 (Andreas):  
+[01:17:48] Caller 15 (Andreas):  
 This is Andreas, the American avatar from KOMO or KVI.
 
-[01:16:24] Art Bell:  
+[01:17:52] Art Bell:  
 Yes, sir.
 
-[01:16:25] Caller 14 (Andreas):  
+[01:17:53] Caller 15 (Andreas):  
 You know, a couple of things here. Did you hear about the child molester in Texas?
 
-[01:16:30] Art Bell:  
+[01:17:58] Art Bell:  
 Yes, the one who had requested to
 
-[01:16:34] Caller 14 (Andreas):  
+[01:18:02] Caller 15 (Andreas):  
 Be castrated
 
-[01:16:35] Art Bell:  
+[01:18:03] Art Bell:  
 And is now due to be released. Yes.
 
-[01:16:38] Caller 14 (Andreas):  
+[01:18:06] Caller 15 (Andreas):  
 Yes. And now Bush boldly vows to place a 24-hour watch on the molester and tail him and do whatever it takes. Spend more money.
 
 Why don't they just castrate him? He wants it. Turn him into a little puppy dog. That's what we need to do.
 
-[01:16:55] Art Bell:  
+[01:18:23] Art Bell:  
 Well, look. First of all, there is not a lot of evidence that castration would, as you put it, turn him into a little puppy dog. I'm not sure.
 
-[01:17:06] Caller 14 (Andreas):  
+[01:18:34] Caller 15 (Andreas):  
 I thought that changed the testosterone levels, the hormones.
 
-[01:17:09] Art Bell:  
+[01:18:37] Art Bell:  
 Yeah, but let us first step back a little bit and see why he's committing these crimes. In other words, is it because of a sexual drive, or is it a mental aberration that doesn't have a whole lot to do with sexual drive? That's a very important question.
 
-[01:17:24] Caller 14 (Andreas):  
+[01:18:52] Caller 15 (Andreas):  
 Yeah. Well, wouldn't, wouldn't counseling find that out if he went into therapy?
 
-[01:17:30] Art Bell:  
+[01:18:58] Art Bell:  
 I don't-I really don't have answers to all of this. I think that the state of Washington had the answer, and I know it sounds awful, but they gave people like that man indeterminate sentences. In other words, they would just keep them in jail for as long as they thought they were a threat. Now that sounds like a horrible thing. I know.
 
-[01:17:56] Caller 14 (Andreas):  
+[01:19:24] Caller 15 (Andreas):  
 If it works, why not try it?
 
-[01:17:57] Art Bell:  
+[01:19:25] Art Bell:  
 But when you've got somebody saying, "Look, you let me out, I'm going to go molest another child," and I believe this man said-"and then I'm going to have to kill the child so it won't tell anybody." In other words, I'm going to do it again. He's saying right now in jail, "I'm going to do it again."
 
-[01:18:11] Caller 14 (Andreas):  
+[01:19:39] Caller 15 (Andreas):  
 But he wants to be castrated.
 
-[01:18:14] Art Bell:  
+[01:19:42] Art Bell:  
 Well, I'm not sure. Well, yeah, a lot of people also say he said that just to draw attention to his case.
 
-[01:18:21] Caller 14 (Andreas):  
+[01:19:49] Caller 15 (Andreas):  
 Well, I don't know. I think, I think-well, wait a minute. It works with, with-doesn't it work with animals? You have cats, don't you?
 
-[01:18:29] Art Bell:  
+[01:19:57] Art Bell:  
 Yes, but we human beings commit crimes for a lot of different reasons. Witness the mother who strapped her children in the back of the seat and drove the car into the lake. You know, we have a lot of different motivations. Intelligence seems to add to the pile of reasons why we kill.
 
-[01:18:47] Caller 14 (Andreas):  
+[01:20:15] Caller 15 (Andreas):  
 And that little kitty that saved her little kittens one by one in the flames.
 
-[01:18:51] Art Bell:  
+[01:20:19] Art Bell:  
 I know.
 
-[01:18:52] Caller 14 (Andreas):  
+[01:20:20] Caller 15 (Andreas):  
 She did that, and then people throw their children out the window.
 
-[01:18:55] Art Bell:  
+[01:20:23] Art Bell:  
 I know. Thank you very much. We'll see. You just made my point. And so I'm not certain. I've always wondered about this: whether castration really would affect the behavior of somebody like that. I don't even know that that's true. It might-if the drive were purely sexual, then it might. But I have this feeling that there is mental derangement that might make that crime completely eclipse what condition the plumbing happens be in. If you follow me, I'm not sure about that. But rape generally is not thought of many times as a sexual crime. I mean, old women are raped. Not sexually attractive women, just old women. Why do that? It's a power trip. That's why.
 
 East of the Rockies, you're on the air. Hi.
 
-[01:19:53] Caller 15 (Scott):  
+[01:21:21] Caller 16 (Scott):  
 Hey, all right, it's Scott.
 
-[01:19:54] Art Bell:  
+[01:21:22] Art Bell:  
 Hi, Scott.
 
-[01:19:55] Caller 15 (Scott):  
+[01:21:23] Caller 16 (Scott):  
 I'm calling from Houston.
 
-[01:19:55] Art Bell:  
+[01:21:23] Art Bell:  
 Yes, sir.
 
-[01:19:56] Caller 15 (Scott):  
+[01:21:24] Caller 16 (Scott):  
 I was. You're calling. We just called in about that rapist guy.
 
-[01:20:00] Art Bell:  
+[01:21:28] Art Bell:  
 Yes.
 
-[01:20:01] Caller 15 (Scott):  
+[01:21:29] Caller 16 (Scott):  
 The child molester.
 
-[01:20:02] Art Bell:  
+[01:21:30] Art Bell:  
 Yes.
 
-[01:20:02] Caller 15 (Scott):  
+[01:21:30] Caller 16 (Scott):  
 He had said-I found out on the news late tonight that they had said that they're gonna. They're demanding about just letting them out. They said that they're either gonna go ahead and castrate him, or they're gonna send him off to a halfway house far away from Houston.
 
-[01:20:18] Art Bell:  
+[01:21:46] Art Bell:  
 Well, it's a problem, no matter how you look at it. I, I don't know what they're going to do. Keep a-somebody just said your governor said he's going to put a twenty-four hour guard on the guy. Is that right?
 
-[01:20:31] Caller 15 (Scott):  
+[01:21:59] Caller 16 (Scott):  
 I haven't heard too much about that. I do know he was saying something about the indeterminate sentencing and all that about how long it takes them to keep it in.
 
-[01:20:38] Art Bell:  
+[01:22:06] Art Bell:  
 Oh, really?
 
-[01:20:39] Caller 15 (Scott):  
+[01:22:07] Caller 16 (Scott):  
 Well, I heard him saying something. They're talking. I was in class today, and my professor was saying something about that. They might have to do something like that to change the books about this case, because even if they do deny him his parole or whatever it is, that his time's pretty much almost up anyway.
 
-[01:20:55] Art Bell:  
+[01:22:23] Art Bell:  
 Well, I heard earlier in the day they were reviewing his supposed good time to see if he really was eligible for parole,
 
-[01:21:03] Caller 15 (Scott):  
+[01:22:31] Caller 16 (Scott):  
 Yeah,
 
-[01:21:04] Art Bell:  
+[01:22:32] Art Bell:  
 But they said that he was. Yeah, okay, then if you've got somebody who's saying he will go out and molest another child and kill that child, then the state of Texas, hard as it is, has an obligation because if it does nothing, it is then liable, I believe. If you know something happens to a child, which inevitably it will. Thank you very much. That's what I heard. There would be a liability actually incurred by the state of Texas, and so it's not easy for Texas. I don't envy them this.
 
 Ah, modern America, strange place, huh, folks? Strange time to be alive.
 
-[01:22:40] Music:  
+[01:24:08] Music:  
 Don't say that you love me.
 
-[01:23:40] Art Bell:  
+[01:25:08] Art Bell:  
 It absolutely is, and again, the only number not given there is our brand new international number from anywhere in the world. Anywhere in the world, you can dial your AT and T USA direct access number, then our international line, which is 800-893-0903, and for you it will be toll free. We pay from anywhere in the world. It is the first truly international toll free line ever in existence, and we've got it. So there you've got it. That's how to do it. Call the AT&T USA direct access number then 800-893-0903.
 
 Talking about many things, assisted suicide because of the decision in New York and the Supreme Court case on the way. We're going to finally decide in this country. It's going to be a decision that will rival Roe v. Wade, the beating in Riverside County, California, that all of you should have seen no less than ten times, if you're a newswatcher, by now. Your feelings about that.
@@ -1250,106 +1295,106 @@ Then we've got the New York thing-a decision by the federal, federal appeals cou
 
 West of the Rockies, you're on the air. Hi.
 
-[01:30:40] Caller 16:  
+[01:32:08] Caller 17:  
 Hello. Yes, I was calling to see what you thought about that art exhibit in Arizona. I believe it was Arizona.
 
-[01:30:46] Art Bell:  
+[01:32:14] Art Bell:  
 Yeah, it's Arizona. Flag in the toilet.
 
-[01:30:48] Caller 16:  
+[01:32:16] Caller 17:  
 Yes.
 
-[01:30:49] Art Bell:  
+[01:32:17] Art Bell:  
 Flag on the ground, so you can walk on it. Yes. Log in. What do I think about it? I think it sucks.
 
-[01:30:57] Caller 16:  
+[01:32:25] Caller 17:  
 So do I.
 
-[01:30:58] Art Bell:  
+[01:32:26] Art Bell:  
 I mean, what else do you say?
 
-[01:31:00] Caller 16:  
+[01:32:28] Caller 17:  
 And I think that it might have been a little different in, I guess, there was last year when that amendment was going where it was making it unconstitutional, or the amendment was going to be passed to make it against the law.
 
-[01:31:16] Art Bell:  
+[01:32:44] Art Bell:  
 Against the law to desecrate the flag.
 
-[01:31:18] Caller 16:  
+[01:32:46] Caller 17:  
 Yeah, and I wish that would have passed.
 
-[01:31:20] Art Bell:  
+[01:32:48] Art Bell:  
 Well, I appreciate your call. It's a-it's down in Arizona, and that's something else we can talk about, as if we didn't already have enough. But yeah, I saw it. Sucks. You know, they've got-they call it art. They call it art, and the American flag is in a toilet, and it's supposed to represent the protest years with regard to Vietnam. But I'm sorry I saw it. I'm sorry I saw it. Now, I-I don't know about-I don't really necessarily support a constitutional amendment against flag desecration because I, you know, to me, my protest is to just stay away. I wouldn't go to see that. I'm sorry, I saw it on my television, and it just causes my blood pressure to rise, and I get really angry. But I've thought about it, you know, a constitutional amendment. Now, these are fools-just absolute fools. Anybody would do that. It's just disgusting. So, you want to know what I think about it? That's what I think about it. It's really disgusting, and it raises your blood pressure. And I guess that's exactly what it's designed to do. So, my my way to protest it is, I wouldn't go in there. They couldn't pay me to go in there. First time caller line, you're on the air.
 
-[01:32:57] Caller 17:  
+[01:34:25] Caller 18:  
 I just had a comment to make about aliens coming to Earth.
 
-[01:33:01] Art Bell:  
+[01:34:29] Art Bell:  
 Really?
 
-[01:33:01] Caller 17:  
+[01:34:29] Caller 18:  
 Yeah, I just thought Christianity needs to be shook up a little.
 
-[01:33:06] Art Bell:  
+[01:34:34] Art Bell:  
 It does, huh?
 
-[01:33:07] Caller 17:  
+[01:34:35] Caller 18:  
 I think so.
 
-[01:33:08] Art Bell:  
+[01:34:36] Art Bell:  
 So you think it would be healthy for it?
 
-[01:33:11] Caller 17:  
+[01:34:39] Caller 18:  
 Well, I'm just tired of getting the Bible shoved down my throat.
 
-[01:33:17] Art Bell:  
+[01:34:45] Art Bell:  
 Well, I, I guess I feel a little that way myself. I'm kind of private about it. I talk about it if somebody asks me about it, but then everybody, I guess it's a natural instinct for people who are believers and have great faith to want to convert and explain so others might understand and be saved. But it's a little-a tiresome for the person being preached to all the time.
 
-[01:33:44] Caller 17:  
+[01:35:12] Caller 18:  
 Oh, don't I know it! I get preached to every night. I'm getting really sick of it.
 
-[01:33:50] Art Bell:  
+[01:35:18] Art Bell:  
 Well, I tried to tell Leonard politely a little earlier that, despite his best efforts, it would have to be if it's going to be my own personal light bulb that goes off, and he's not the guy with his hand on the switch, no matter what he says.
 
-[01:34:06] Caller 17:  
+[01:35:34] Caller 18:  
 Yeah.
 
-[01:34:07] Art Bell:  
+[01:35:35] Art Bell:  
 He's well, well-intended, but it does-it makes you crazy.
 
-[01:34:10] Caller 17:  
+[01:35:38] Caller 18:  
 I have my own personal religion, and it has nothing to do with anybody else's, and I kind of like it that way.
 
-[01:34:17] Art Bell:  
+[01:35:45] Art Bell:  
 Well, that's fine.
 
-[01:34:18] Caller 17:  
+[01:35:46] Caller 18:  
 Yeah.
 
-[01:34:19] Art Bell:  
+[01:35:47] Art Bell:  
 I I wouldn't argue with you, and if they had your phone number, you'd be sorry.
 
-[01:34:26] Caller 17:  
+[01:35:54] Caller 18:  
 That's exactly right. But I don't have a label for my religion. It's just fine.
 
-[01:34:31] Art Bell:  
+[01:35:59] Art Bell:  
 That's that's fine.
 
-[01:34:32] Caller 17:  
+[01:36:00] Caller 18:  
 But on the euthanasia thing-
 
-[01:34:35] Art Bell:  
+[01:36:03] Art Bell:  
 Yes,
 
-[01:34:35] Caller 17:  
+[01:36:03] Caller 18:  
 I think it ought to be legalized too.
 
-[01:34:38] Art Bell:  
+[01:36:06] Art Bell:  
 I think it's going to be, but it's going to be over the great loud objections of the Catholic Church.
 
-[01:34:46] Caller 17:  
+[01:36:14] Caller 18:  
 Well, it needs to be brought down a notch or two, as far as I'm concerned.
 
-[01:34:51] Art Bell:  
+[01:36:19] Art Bell:  
 All right. Well, thank you very much for the call. We may do a debate on that subject. It's a good subject to debate. It's time we did it.
 
 "Art, love the show. Why are you upside down on your web page? How odd!" Well, my web page people turned me upside down as our little April Fool's joke, and I had about a million messages yesterday about that, so that's the name of that tune. Presumably, I'm right side up again today, unless they forgot.
@@ -1358,1048 +1403,1006 @@ Speaking of internet humor, here's some material for the show. These are the bes
 
 East of the Rockies, you're on the air. Hi.
 
-[01:36:13] Caller 18:  
+[01:37:41] Caller 19:  
 Hey, Art. How's it going?
 
-[01:36:15] Art Bell:  
+[01:37:43] Art Bell:  
 Okay.
 
-[01:36:16] Caller 18:  
+[01:37:44] Caller 19:  
 Good deal. Say, talking about these legal aliens, kind of brought something back to mind, which was, excuse me, the guest you had on Dreamland Sunday.
 
-[01:36:33] Art Bell:  
+[01:38:01] Art Bell:  
 Yes.
 
-[01:36:34] Caller 18:  
+[01:38:02] Caller 19:  
 Joy Gilbert.
 
-[01:36:36] Art Bell:  
+[01:38:04] Art Bell:  
 Joy. Yes.
 
-[01:36:37] Caller 18:  
+[01:38:05] Caller 19:  
 Yeah. Well, I think that was a very, you know, very good program.
 
-[01:36:43] Art Bell:  
+[01:38:11] Art Bell:  
 Happy, happy, joy, joy. She was, she was very much enjoying her experience.
 
-[01:36:52] Caller 18:  
+[01:38:20] Caller 19:  
 Yeah, yeah. She she's a very articulate person. Hey, and
 
-[01:36:57] Art Bell:  
+[01:38:25] Art Bell:  
 There was-it was very interesting. There was more reaction to that on both sides, and of course, I get a lot of follow up after any guest on Dreamland or even here, but on Dreamland, it's very intense. And I noticed that it was broken in half. The reaction: half the people like you absolutely loved her, and the other half thought she was a total fruitcake. Well,
 
-[01:37:18] Caller 18:  
+[01:38:46] Caller 19:  
 Well, that's-well, yeah, well, that's, that's one part of me. I thought she was very articulate, articulate, and very interesting. The only thing I wanted to mention: there's, there's just some things to her beliefs and what she was saying, they just kind of really shocked me and
 
-[01:37:37] Art Bell:  
+[01:39:05] Art Bell:  
 Shocked me too,
 
-[01:37:38] Caller 18:  
+[01:39:06] Caller 19:  
 Knocked me off my seat. And I was thinking, you know, I was thinking about the quickening, you know, and I feel, you know, as this quickening starts to quicken ever more so quickly, you know,
 
-[01:37:48] Art Bell:  
+[01:39:16] Art Bell:  
 Yes,
 
-[01:37:49] Caller 18:  
+[01:39:17] Caller 19:  
 I I really believe there's going to be literally, you know, thousands, hundreds of thousands of people like Mr., Mrs. Gilberts that came out sharing those beliefs, which I believe, you know, she pretty much stuck to a new age type of philosophy with the guise of extraterrestrials. And I think, hey, you know, when things start really getting out of hand all over the world, you know, with the quickening and and to global proportions, hey, you know I think we're going to need a way out. You know.
 
-[01:38:23] Art Bell:  
+[01:39:51] Art Bell:  
 All right. Well, I don't know that it is extraterrestrials, though. Thanks very much for the call, sir. I, I was-look. Joy-Dreamland is a show intended to push the envelope in every direction, and that is what it will continue to do. And it has guests on there. Sometimes you're going to love them. Sometimes you're going to hate them. Sometimes you're going to think they're crazy. Sometimes you're going to think all kinds of things. It is a show very much like this one, only even more so, designed to push the envelope, and that's exactly what we do. We push the envelope in all kinds of areas, and we will continue to do that. So I know it's just right when I get a hundred or two hundred responses, just general comments on a show, and people either intensely loved it or intensely hated it. That means that we're pushing just the right buttons out there and doing exactly what we want to do. That show, this one too, will continue to be all over the map.
 
 East of the Rockies, you're on the air.
 
-[01:39:38] Caller 19:  
+[01:41:06] Caller 20:  
 Yes, Mr. Bell. You, you really hate-I don't know about you, but to kill, Mr. Bell, is to kill one made like God, and man is in God's image, and there's only one God, no other than Jesus Christ. None.
 
-[01:39:56] Art Bell:  
+[01:41:24] Art Bell:  
 Okay.
 
-[01:39:57] Caller 19:  
+[01:41:25] Caller 20:  
 And your UFOs, Mister Bell, they're just-that's the devil. The devil's child is science, and UFOs are demons or angels' work. And the devil, Mister Bell, has made technology that this earth could-your mind could never behold.
 
-[01:40:17] Art Bell:  
+[01:41:45] Art Bell:  
 You-you believe? Let me get this straight. Stop. Stop. Stop for a second, sir. You believe the devil is responsible for technology? Is that correct?
 
-[01:40:27] Caller 19:  
+[01:41:55] Caller 20:  
 Yes, it is. It's created for-it's the child of science. Is
 
-[01:40:31] Art Bell:  
+[01:41:59] Art Bell:  
 May I understand from you? May I understand from you where that began? In other words, technology began with fire or the wheel, or in other words, where did the devil begin to enter the picture when, when man first discovered fire or the wheel? Was that the devil's work?
 
-[01:40:49] Caller 19:  
+[01:42:17] Caller 20:  
 Well, it's all a lie, Mr. Bell.
 
-[01:40:51] Art Bell:  
+[01:42:19] Art Bell:  
 No, no, no! Come on! I'm asking you. I am asking you a legitimate question. Plan that. I'm not supposed to come. Now, stop! Stop! You want to have a conversation, or do you want me to leave the line?
 
-[01:41:02] Caller 19:  
+[01:42:30] Caller 20:  
 No, I said it was began with the man.
 
-[01:41:04] Art Bell:  
+[01:42:32] Art Bell:  
 Okay,
 
-[01:41:05] Caller 19:  
+[01:42:33] Caller 20:  
 Stop. Coming from monkeys.
 
-[01:41:06] Art Bell:  
+[01:42:34] Art Bell:  
 Man coming from monkeys.
 
-[01:41:07] Caller 19:  
+[01:42:35] Caller 20:  
 Yes, that's that's your science, isn't it?
 
-[01:41:09] Art Bell:  
+[01:42:37] Art Bell:  
 That's not my science. It is science.
 
-[01:41:13] Caller 19:  
+[01:42:41] Caller 20:  
 Well, like I said, it's the devil's child.
 
-[01:41:17] Art Bell:  
+[01:42:45] Art Bell:  
 All technology?
 
-[01:41:19] Caller 19:  
+[01:42:47] Caller 20:  
 Yes, yes, all of it. of it can be used for good, but when you're talking about UFOs, you're not talking about-
 
-[01:41:26] Art Bell:  
+[01:42:54] Art Bell:  
 Not just talking about UFOs. The statement you made was technology is from the devil.
 
-[01:41:31] Caller 19:  
+[01:42:59] Caller 20:  
 Yes,
 
-[01:41:32] Art Bell:  
+[01:43:00] Art Bell:  
 Science is. Science is. So.
 
-[01:41:35] Caller 19:  
+[01:43:03] Caller 20:  
 Well, we have nuclear weapons. We have all sorts of science things that will finish this earth.
 
-[01:41:41] Art Bell:  
+[01:43:09] Art Bell:  
 What about cars? What about automobiles, sir? Are they from the devil? Is that a close call, or is it the devil's work? Or
 
-[01:41:51] Caller 19:  
+[01:43:19] Caller 20:  
 I, I think it all is. It all.
 
-[01:41:53] Art Bell:  
+[01:43:21] Art Bell:  
 All right. All right. I appreciate your call. Thank you. Now that seems to me that would represent probably the Unabomber's position, wouldn't? All technology is from the devil, all of it. And if there are any ships up there, they're from the devil. And this caller was sent from heaven. Because he absolutely proves what I've been telling you about the reaction to anything new. Anything that he wouldn't understand is either magic, witches of the devil, or all technology beginning with the wheel forward is the devil's work. Now, think about it. What do you think that man would do if they ever showed up? First time caller line, you're on the air. Hello.
 
-[01:42:48] Caller 20 (Laura):  
+[01:44:16] Caller 21 (Laura):  
 Hello. Hello. Art Bell?
 
-[01:42:49] Art Bell:  
+[01:44:17] Art Bell:  
 That's me.
 
-[01:42:51] Caller 20 (Laura):  
+[01:44:19] Caller 21 (Laura):  
 This is Laura from Denver.
 
-[01:42:52] Art Bell:  
+[01:44:20] Art Bell:  
 Well, hi.
 
-[01:42:53] Caller 20 (Laura):  
+[01:44:21] Caller 21 (Laura):  
 I I wanted to speak about the assisted suicide thing.
 
-[01:42:56] Art Bell:  
+[01:44:24] Art Bell:  
 Yes.
 
-[01:42:56] Caller 20 (Laura):  
+[01:44:24] Caller 21 (Laura):  
 I'm the mother of six, grandmother of twelve, great-grandmother four.
 
-[01:43:00] Art Bell:  
+[01:44:28] Art Bell:  
 Wow.
 
-[01:43:00] Caller 20 (Laura):  
+[01:44:28] Caller 21 (Laura):  
 And revere life. I never wanted to be anything but a mother, and I I've had a real struggle with the abortion thing because although I don't believe in abortion personally, I have been involved with it a couple times, and I vowed that I would not be involved again.
 
-[01:43:19] Art Bell:  
+[01:44:47] Art Bell:  
 All right. But all right, hold hold it right there. We're at we're at a break point, and I will keep you on hold if you wish to be through the break. All right.
 
-[01:43:26] Caller 20 (Laura):  
+[01:44:54] Caller 21 (Laura):  
 Yes. Thank you.
 
-[01:43:27] Art Bell:  
+[01:44:55] Art Bell:  
 All right. Well, mother of many and grandmother to even more. Back after the break.
 
-[01:45:09] Art Bell:  
+[01:46:37] Art Bell:  
 Morning, everybody.
 
-[01:45:40] Art Bell:  
+[01:47:08] Art Bell:  
 I love this. Want to get yourself going sometime? I'll tell you. Get a set of headphones and just let a little of this go. It'll absolutely give you a different outlook on life. Got a couple of more titles for you. Her cheating heart made a drunken fool out of me. Or, how can I miss you if you won't go away? I don't know whether to come home or go crazy. And then, and then this winner, don't want your body if your heart's not in it. All supposed to be country music titles.
 
 All right, everybody, one more item. Remember, our international line is open. They may be tinkering with it, and so we may not have it all the time. I don't know. It's being worked on. It's pretty much together, but there are blocks up, and we're trying to find out where it works and where it- Here's the way you do it. If you're in another country, somewhere far away, and hearing us on commercial radio or the internet or wherever you're hearing us, it doesn't matter. You can call us by calling the USA Direct Access number. Get it from your operator. She'll give it to you, or maybe even have to call your operator. It doesn't matter. It's a free call, free internationally from anywhere in the world. Dial that USA Direct Access number by AT&T, and then call 800-893-0903. Let me give it again: 800-893-0903, and you're back on the air again. Hi.
 
-[01:47:14] Caller 20 (Laura):  
+[01:48:42] Caller 21 (Laura):  
 Oh hi. Ah, I would just want to make a few points. I'm. I feel that I'm deeply religious, have a lot of moral values, and but I also agree with your last caller that Christians, quote, quote, I tend to try to force their beliefs on other people, and force is just as immoral.
 
-[01:47:34] Art Bell:  
+[01:49:02] Art Bell:  
 Well, they feel compelled to it.
 
-[01:47:36] Caller 20 (Laura):  
+[01:49:04] Caller 21 (Laura):  
 By persuasion, but not force. Persuasion's fine. You know, we all should feel obligated to do that. so, I don't think there's too much difference between the abortion issue and the assisted suicide.
 
-[01:47:55] Art Bell:  
+[01:49:23] Art Bell:  
 There is, though.
 
-[01:47:56] Caller 20 (Laura):  
+[01:49:24] Caller 21 (Laura):  
 Well,
 
-[01:47:57] Art Bell:  
+[01:49:25] Art Bell:  
 There is. I mean, let's examine that a little bit because it is important. An abortion involves the ending of a life, if you believe it is a life, without choice. The assisted suicide question involves the informed decision of a person with a terminal illness to end their own life, not that of another. So there really is a difference.
 
-[01:48:23] Caller 20 (Laura):  
+[01:49:51] Caller 21 (Laura):  
 Yeah, the thing that really shocked me a few years ago on public television, I watched a panel of doctors discuss, you know, the Hippocratic oath and not being able to allow people to die. And then there was the nurses who came on and said, "You know that there are lots of children who are born that really cannot live, cannot accept nourishment for one thing."
 
-[01:48:47] Art Bell:  
+[01:50:15] Art Bell:  
 Yes,
 
-[01:48:47] Caller 20 (Laura):  
+[01:50:15] Caller 21 (Laura):  
 And the doctors by the Hippocratic oath cannot terminate this child's life. They put those babies in the back of the nursery and let them slowly starve to death, which we would not do that to our animals. Do you know what I'm saying? It was such a shock to me to think that their hands were tied; they could not medicate these children or nourish them or anything. They just-
 
-[01:49:09] Art Bell:  
+[01:50:37] Art Bell:  
 All right. Well, this I appreciate your call, ma'am. Look, this exact thing and and several of the other calls that I've received tonight, I think pretty much vindicate my feeling that it's time to have a national debate and make a national decision about this. In other words, if it's going to be done, there have got to be certain guidelines, or the slippery slope is going to be sled upon, and we're going to go sliding right down. So we have to decide, as a nation, as a civilized country, whether or not we want to do this, and if so, under what conditions. Otherwise, you know, we're just going to have this mishmash of everything from Kevorkian to private stuff to outrageous stuff to the guy who didn't want to die, whose doctors told him that they would not resuscitate him, or he overheard that, that kind of thing. Unless there are guidelines, unless it is discussed openly, and I've vacillated about this because it's been done privately for years, but I guess it's getting to the point where there have to be some guidelines. And the only thing that's going to bring that on is a national debate on the issue, and probably a decision by the U.S. Supreme Court. Not easy issues, huh? Not easy at all.
 
 Look, I would very much like to do a debate on this subject, so let's let's have one. Here's how we do it. I would like somebody to call me right now. I'm going to give out some numbers, and I'm going to screen the calls. And I want somebody who favors the right to die, truly favors the right to die, physician-assisted suicide, to call me at area code seven o two, seven two seven, one two two two. If you radically favor, you may even belong to the Hemlock Society or wish you did. Really favor the right to die and would argue that area code seven o two, seven two seven, one two two two. On all of the other lines, I want somebody who radically will argue the other way, doesn't believe in the right to die, thinks the whole thing is a slippery slope, part of the quickening, end of civilization, will lead to ovens where old people go and that kind of thing. If that's what you believe, then call me on any other line. You know the other numbers, and we'll do a debate here. Just a few moments.
 
 Okay, I have not yet found my person who wants to argue who opposes the right to die, and that's what I'm looking for. So I'll just continue to do that right now. We've got somebody who favors it on the line. Hello there. Do you oppose the right to die? Oh wait a minute. Wrong pot. There we go. Do you oppose the right to die? There. Now maybe you're on the air. Are you there?
 
-[01:52:30] Caller 21 (Dave):  
+[01:53:58] Caller 22 (Dave):  
 Yeah.
 
-[01:52:31] Art Bell:  
+[01:53:59] Art Bell:  
 Do you oppose the right to die, sir?
 
-[01:52:32] Caller 21 (Dave):  
+[01:54:00] Caller 22 (Dave):  
 Yes, I do.
 
-[01:52:33] Art Bell:  
+[01:54:01] Art Bell:  
 You do.
 
-[01:52:34] Caller 21 (Dave):  
+[01:54:02] Caller 22 (Dave):  
 No one gave life, and no one can take it.
 
-[01:52:36] Art Bell:  
+[01:54:04] Art Bell:  
 Good enough. All right. What is your first name?
 
-[01:52:39] Caller 21 (Dave):  
+[01:54:07] Caller 22 (Dave):  
 Dave.
 
-[01:52:40] Art Bell:  
+[01:54:08] Art Bell:  
 Dave. All right, Dave. Where are you?
 
-[01:52:42] Caller 21 (Dave):  
+[01:54:10] Caller 22 (Dave):  
 I'm in west of Portland, Oregon.
 
-[01:52:44] Art Bell:  
+[01:54:12] Art Bell:  
 West of Portland, Oregon. All right. Let's go to our first-time caller line. And here's somebody who favors the right to die. What is your first name, please?
 
-[01:52:53] Caller 22 (John):  
+[01:54:21] Caller 23 (John):  
 John.
 
-[01:52:53] Art Bell:  
+[01:54:21] Art Bell:  
 John.
 
-[01:52:54] Caller 22 (John):  
+[01:54:22] Caller 23 (John):  
 Yes.
 
-[01:52:54] Art Bell:  
+[01:54:22] Art Bell:  
 Okay. Dave and John. John, where are you?
 
-[01:52:58] Caller 22 (John):  
+[01:54:26] Caller 23 (John):  
 Klamath Falls, Oregon.
 
-[01:52:59] Art Bell:  
+[01:54:27] Art Bell:  
 Klamath Falls. All right. Two Oregon calls. The right to die is the question, gentlemen. Go ahead.
 
-[01:53:06] Caller 21 (Dave):  
+[01:54:34] Caller 22 (Dave):  
 Okay. I believe that no one gave life, and according to my religious beliefs, I believe it's wrong to take life. And anyone that does is committing murder.
 
-[01:53:17] Caller 22 (John):  
+[01:54:45] Caller 23 (John):  
 Well, I respect your belief, and I also respect that it is your religious belief, and it is entirely your right to have that belief and to live your life accordingly. However, I am a citizen of the United States, which Constitution assures me that no person's religious belief shall interfere with my rights, and that the religious beliefs of any group, whether it be a minority or a majority, should not dictate the law of this land.
 
-[01:53:55] Caller 21 (Dave):  
+[01:55:23] Caller 22 (Dave):  
 Well, if everybody was like Doctor Kevorkian and could just make decisions on putting somebody out of their misery and terminating their life, everybody would be up. He would be up on murder charges, and everybody else would see. There's, there's no basis for for taking your own life or or taking someone else's life under any circumstances, as far as I'm concerned. And anyone does that, according to what the Bible says to me, that's committing murder.
 
-[01:54:21] Caller 22 (John):  
+[01:55:49] Caller 23 (John):  
 Again, you're quoting the Bible, and you're citing as your authority and your source for your belief the Bible. It was not the intention of the founders of this country to anchor the Constitution of this country upon any religion, whether it be Bible-based or any other basis.
 
-[01:54:40] Caller 21 (Dave):  
+[01:56:08] Caller 22 (Dave):  
 Oh, that's why I contest that, because our country was founded on the gospel and God. Clear back to Thomas Jefferson, who quoted the Bible many times. That's what our Constitution was founded on, and people still lay their hand on the Bible when they go into the courtroom to swear that they, upon the Bible, that they will tell the whole truth and nothing but the truth. Everywhere you turn, you see God in this country, and I think it's just it's silly for people to go around because they they think it's okay to take their life or aid in taking someone else's life. I don't see how they could have a conscience to rest at night time to think about the life they've taken or be a participant in any such matter like that.
 
-[01:55:24] Caller 22 (John):  
+[01:56:52] Caller 23 (John):  
 Well, I'm not aware that Dr. Kevorkian specifically has actually taken anyone's life. He may have assisted that, only upon request of a person in a in a witnessed situation.
 
-[01:55:37] Caller 21 (Dave):  
+[01:57:05] Caller 22 (Dave):  
 Well, let's not be silly.
 
-[01:55:38] Caller 22 (John):  
+[01:57:06] Caller 23 (John):  
 Let's face the fact. And I don't think I don't think my statements are is silly.
 
 I think my statement reflects facts. And I think if you will look at the record of trials that have been forced upon Doctor Kevorkian, every jury that has sat in judgment upon this man has agreed with me.
 
-[01:55:57] Caller 21 (Dave):  
+[01:57:25] Caller 22 (Dave):  
 Well,
 
-[01:55:57] Caller 22 (John):  
+[01:57:25] Caller 23 (John):  
 I tell you what. These are juries of twelve men and women, American citizens, who have looked at the facts, then presented all the information that the that the prosecutor could present, and the defense has in every case so far won.
 
-[01:56:16] Caller 21 (Dave):  
+[01:57:44] Caller 22 (Dave):  
 Like you say, so far, but there's other cases.
 
-[01:56:18] Caller 22 (John):  
+[01:57:46] Caller 23 (John):  
 The people who have have been asked to sit in judgment on this man has been that it is an individual's conscience and an individual's understanding of his or her own relationship with the with the God of their understanding, and not with the God of your Bible, sir, or the God of your Bible as you understand.
 
-[01:56:42] Caller 21 (Dave):  
+[01:58:10] Caller 22 (Dave):  
 Well, you made a misstatement. You said that Kevorkian didn't aid in the death of it. He set up the medicine.
 
-[01:56:47] Caller 22 (John):  
+[01:58:15] Caller 23 (John):  
 No, you said earlier that he killed them.
 
-[01:56:50] Caller 21 (Dave):  
+[01:58:18] Caller 22 (Dave):  
 Well, sure he did. When he put that needle into their arm and turned that medicine on into their body, he's killing them. When he put that exhaust hookup from the car, a mask over their face, and turned that car on and says, "Go ahead and relax now. Everything's going to be better in a few minutes." He's killing those people. There's no other way around it. He aided in doing those. Some of those people couldn't even put the mask on their face. He did that for them, turned the gas on.
 
-[01:57:12] Caller 22 (John):  
+[01:58:40] Caller 23 (John):  
 You see, you're sitting in judgment on him as one individual.
 
-[01:57:15] Caller 21 (Dave):  
+[01:58:43] Caller 22 (Dave):  
 Well,
 
-[01:57:16] Caller 22 (John):  
+[01:58:44] Caller 23 (John):  
 But no jury, no jury has agreed with you as yet.
 
-[01:57:19] Caller 21 (Dave):  
+[01:58:47] Caller 22 (Dave):  
 Well, the facts are the facts, and I'm sure there's people that will agree that he.
 
-[01:57:22] Caller 22 (John):  
+[01:58:50] Caller 23 (John):  
 Well, I'm sure the juries have had the facts, have they not?
 
-[01:57:24] Caller 21 (Dave):  
+[01:58:52] Caller 22 (Dave):  
 Well, there's still cases pending, and he will be prosecuted eventually for murder.
 
-[01:57:29] Caller 22 (John):  
+[01:58:57] Caller 23 (John):  
 Being prosecuted for murder every time he turns around.
 
-[01:57:32] Caller 21 (Dave):  
+[01:59:00] Caller 22 (Dave):  
 He will be found guilty of it, and these other cases are pending, and he continues to go on this way of aiding people in their death.
 
-[01:57:40] Caller 22 (John):  
+[01:59:08] Caller 23 (John):  
 Well, he's a man who certainly who certainly is true to his beliefs.
 
-[01:57:45] Caller 21 (Dave):  
+[01:59:13] Caller 22 (Dave):  
 Well, when he executes people, he doesn't execute as a people sitting on death row or in any other situation like that. So I'd say that Kevorkian is nothing more than a murderer. Anybody that takes their own life and or aids in someone else's life is nothing but a murderer, and there's no other facts about it. That's just a plain fact.
 
-[01:58:05] Caller 22 (John):  
+[01:59:33] Caller 23 (John):  
 It was my understanding, sir, that the founder of your religion admonished people not to sit in judgment on others.
 
-[01:58:13] Caller 21 (Dave):  
+[01:59:41] Caller 22 (Dave):  
 Well, you know, like the people say, these people judge. The word judges. A lot of a lot of energetic energetically believing Christians really choose, and it's already been mentioned on this radio show tonight already, choose to spend their lives pointing fingers. No, the word judges. The word says, "Do not commit murder. Do not commit adultery, so on and so forth." The Ten Commandments, you know, and it says, "Do not murder." And what does murder mean to you? Does that mean, under certain circumstances, it's okay to kill somebody? But according to what you think your philosophy is on it, or how do you feel? You either take it for what it says, or you disregard it altogether.
 
-[01:58:55] Caller 22 (John):  
+[02:00:23] Caller 23 (John):  
 My conscience tells me not to murder, and I and I expect never that I should murder.
 
-[01:59:00] Caller 21 (Dave):  
+[02:00:28] Caller 22 (Dave):  
 Okay, well then, then how can you can sit there and condone what's going on with aiding someone that's dying?
 
-[01:59:07] Caller 22 (John):  
+[02:00:35] Caller 23 (John):  
 Basically, sir, I don't see it as being any of my business.
 
-[01:59:10] Caller 21 (Dave):  
+[02:00:38] Caller 22 (Dave):  
 Well, I do because I know you do, and you should too, because you have a lot of Christian friends who who stand beside you with that.
 
-[01:59:18] Caller 22 (John):  
+[02:00:46] Caller 23 (John):  
 I but I do not, I do not, I do not relish the idea of living in a nation that is ruled ruled by the opinions of a bunch of religious zealots.
 
-[01:59:26] Caller 21 (Dave):  
+[02:00:54] Caller 22 (Dave):  
 Well, let's get away from the religious factor. But murder is murder. In this country, if you murder somebody, wash it away from it. There's people sitting on death row who have murdered people who are going to be executed. Yet this individual can go around and say, Yeah, I'll help you. You want to die? Let's get the gas going here from the car. Let's go ahead and get some medicine injected into you. I'll set it up. I'll purchase it. I'll make the machine and I'll do it. And he's one. He's an executioner. Is what he is. And there's no other way around it. He executes and kills these people, and he aids and abets it. And anybody else that does such things are just as guilty as he is. And there's no other way around it. Murder is murder.
 
-[02:00:06] Caller 22 (John):  
+[02:01:34] Caller 23 (John):  
 Well, and you aren't quite satisfied with with the veracity of that last statement. I just don't actually happen to agree with it.
 
-[02:00:12] Caller 21 (Dave):  
+[02:01:40] Caller 22 (Dave):  
 Well, you might not agree with it, but then you're disagreeing with the laws and the Constitution of our United States.
 
-[02:00:17] Caller 22 (John):  
+[02:01:45] Caller 23 (John):  
 Well, that hasn't been the wisdom of any jury that sat in judgment on Kevorkian yet. As I said earlier, and if you will also look to a little broader field, you'll notice that the that the assisted suicide law of the state of New York was struck down today by the Second U.S. Court of Appeals.
 
-[02:00:35] Caller 21 (Dave):  
+[02:02:03] Caller 22 (Dave):  
 But you see, there are other cases.
 
-[02:00:36] Caller 22 (John):  
+[02:02:04] Caller 23 (John):  
 If you want to know, sir, what the law of the land is, ask a court, because it is only the court that decides what the law of the land is.
 
-[02:00:46] Caller 21 (Dave):  
+[02:02:14] Caller 22 (Dave):  
 That's right. No, a lot of family members who have been held, the members killed,
 
-[02:00:51] Caller 22 (John):  
+[02:02:19] Caller 23 (John):  
 An anti-assisted suicide piece of legislation. They're being struck down at every opportunity.
 
-[02:00:58] Caller 21 (Dave):  
+[02:02:26] Caller 22 (Dave):  
 No, it's not exactly.
 
-[02:00:59] Caller 22 (John):  
+[02:02:27] Caller 23 (John):  
 So, Washington, just today in the state of New York, it also applies to Connecticut. I believe another state back there, Rhode Island.
 
-[02:01:06] Caller 21 (Dave):  
+[02:02:34] Caller 22 (Dave):  
 You're talking about two or three cases now.
 
-[02:01:07] Caller 22 (John):  
+[02:02:35] Caller 23 (John):  
 How many cases? Over a dozen cases, falling by the wayside, one by one, as every court that hasn't been seen yet gets to be seen.
 
-[02:01:15] Caller 21 (Dave):  
+[02:02:43] Caller 22 (Dave):  
 There are family members who that Jack Kevorkian helped murder. That are very upset about this. Are pursuing this in a very, you know, aggressive way.
 
-[02:01:26] Caller 22 (John):  
+[02:02:54] Caller 23 (John):  
 And I don't see the family members of any person whom Jack Kevorkian has assisted being a part of any prosecution or witness against him. They've all been witnesses in his behalf.
 
-[02:01:39] Caller 21 (Dave):  
+[02:03:07] Caller 22 (Dave):  
 That hasn't been the case, and in some of the latest cases, that the family members were upset that they went ahead and he assisted in death of their their family member. And this is not going to be able to continue in our country with people at free will setting up execution chambers to execute people. And some of the people that that he assisted weren't even close to death, and that he assisted in their death. And that's not right. Murder is murder. And if he's doing those kind of things, he's supposed to be a doctor. But doctors take an oath, in case you don't know it, to help to save and preserve life. He's doing totally the opposite. He's like Doctor Jekyll and Hyde, he's two different people in one. From what he represents himself to be, and doctors are never supposed to take life. They're supposed to assist in preserving and saving life, and you know that as well as I do.
 
-[02:02:29] Caller 22 (John):  
+[02:03:57] Caller 23 (John):  
 No, I do. I don't know that as well as you do.
 
-[02:02:31] Caller 21 (Dave):  
+[02:03:59] Caller 22 (Dave):  
 Well, you should know that doctors don't take lives. What do you think they work in emergency rooms to save lives?
 
-[02:02:38] Caller 22 (John):  
+[02:04:06] Caller 23 (John):  
 Doctors all over this nation and all over the world have, from today back into time immemorial, assisted the grievous and terminally ill person to leave this life.
 
-[02:02:49] Caller 21 (Dave):  
+[02:04:17] Caller 22 (Dave):  
 No, they have never assisted in murder.
 
-[02:02:51] Caller 22 (John):  
+[02:04:19] Caller 23 (John):  
 They have been doing it forever, and it is only recently that you Christian zealots have become have become on this bandwagon to start shaking their fingers at people choosing the time and manner of their own dying, which I think is entirely their prerogative. You have, in your in your judgmental and let me say somewhat limited range of vision, decided to start pointing and wagging fingers and sitting in judgment upon others. Well, I tell you what, you fly in violation of one of the prime one of the prime instructions given to you by the founder of your faith, Jesus the Christ.
 
-[02:03:33] Caller 21 (Dave):  
+[02:05:01] Caller 22 (Dave):  
 As I mentioned, let's get away from the religious aspect of it. Let's go to the Constitution. The Constitution and the laws of the land said murder is murder in any state of the union you want to go to. Murder is murder.
 
-[02:03:43] Caller 22 (John):  
+[02:05:11] Caller 23 (John):  
 One who's defining murder.
 
-[02:03:45] Caller 21 (Dave):  
+[02:05:13] Caller 22 (Dave):  
 Murder is taking someone else's life for the sake
 
-[02:03:48] Caller 22 (John):  
+[02:05:16] Caller 23 (John):  
 Ever accused Jack Kevorkian in any legal court of law in this land of having committed murder.
 
-[02:03:55] Caller 21 (Dave):  
+[02:05:23] Caller 22 (Dave):  
 He has been accused in every case of committing murder.
 
-[02:03:58] Caller 22 (John):  
+[02:05:26] Caller 23 (John):  
 Not of murder.
 
-[02:03:59] Caller 21 (Dave):  
+[02:05:27] Caller 22 (Dave):  
 Yes, he has.
 
-[02:03:59] Art Bell:  
+[02:05:27] Art Bell:  
 Well, he may want to back up. Wait a minute. Well, no, I'm going to change a little bit. Point of fact, he has been accused of murder. What you meant to say is he has not been convicted of murder.
 
-[02:04:10] Caller 21 (Dave):  
+[02:05:38] Caller 22 (Dave):  
 That's right.
 
-[02:04:11] Caller 22 (John):  
+[02:05:39] Caller 23 (John):  
 No, Art. He has been accused of violating the Michigan statute against assisted suicide.
 
-[02:04:15] Art Bell:  
+[02:05:43] Art Bell:  
 He's been accused of murder.
 
-[02:04:17] Caller 22 (John):  
+[02:05:45] Caller 23 (John):  
 Accused of murder.
 
-[02:04:18] Art Bell:  
+[02:05:46] Art Bell:  
 Oh, no, I believe he has been accused of murder. He has not been convicted of murder. Okay. All right, listen, gentlemen, we're going to have to break it off there anyway. We're out of time. Thank you both. Two people from Oregon, and that represents a pretty good cross section, really, of opinion and the way people are looking at this right now. So there you go. That because of a federal appeals court decision in New York, it's moving that way. Now it's going to move to the U.S. Supreme Court. That decision will be no less important, in my opinion, than Roe v. Wade. We'll be right back.
 
-[02:06:06] Art Bell:  
+[02:07:34] Art Bell:  
 All right. Well, I just noticed I'm not getting a dial tone on my international line, so there may be a slight glitch. Listen, we want you to give it a try, though. Keep trying to get through. If you're anywhere outside the country, this is you know still in the testing and development stage, but we are trying to get this international line going, and it sputters and goes, and I think adjustments are being made to it. But if you're anywhere outside the country, listening on the internet or any of our stations that reach far, far away, we have a toll free line for you, completely toll free, locked out of the U.S., Canada, and Mexico. So, if you're way out there someplace, call us toll free.
 
 I'm not so thrilled about this fax that I just got, and I want you to hear it because it points out what's going on now in this country, and it's not good. "Art, since I was in kindergarten, it was jammed into my head that hating people because of the color of their skin or religion was wrong. It seems that people of color are not being taught the same way. The obvious lopsidedness of this issue is causing more and more anger in the white race, and all this anti-racist teaching is going to be for nothing. I worry, Art. My feelings toward other races have been changing over the past few years for the worse, and I'm not alone. This is not good for America. The left is creating what they claim to be fighting against. God help us! An angry white Republican in Napa Valley." Well, of course, he's right. Sadly, he's right, and I don't know what we do about it. I'll tell you something: the anti-immigrant, anti-color sentiment is growing worldwide. It's not just in America. It's everywhere. It's literally everywhere, worldwide. In Germany, it always has been. In Japan, in other countries around the world, anti-immigrant sentiment is growing, not lessening. It's a problem everywhere, and it's producing nationalistic cliques of race haters, and it's just growing and growing. And I don't know why. You would think, you would think, wouldn't you, that in modern America, or even in the modern world, that the trend would be going the other way, but it's not. It's absolutely not. It's getting worse. Anybody have any ideas on that? Shouldn't we all be getting consciousness raising feelings? And shouldn't these feelings of prejudice be lessening, not increasing? But they're increasing. Why is it getting worse? Why in the modern world, with more communication, more understanding, is it getting worse? Anybody have any thoughts on that? It's a whale of a good question. Really, is a good question. West of the Rockies, you're on the air.
 
-[02:10:11] Caller 23:  
+[02:11:39] Caller 24:  
 Hi.
 
-[02:10:11] Caller 23:  
+[02:11:39] Caller 24:  
 Hello. Yes. Hello, Mr. Bell.
 
-[02:10:12] Art Bell:  
+[02:11:40] Art Bell:  
 Hello.
 
-[02:10:15] Caller 23:  
+[02:11:43] Caller 24:  
 You know, I I've never called a radio program before. I'm just an ordinary guy. I don't belong to anything. I'm just a grandfather. I try to make ends meet and play with my grandkids when I can, and and all that.
 
-[02:10:32] Art Bell:  
+[02:12:00] Art Bell:  
 Sure.
 
-[02:10:32] Caller 23:  
+[02:12:00] Caller 24:  
 You know, I've been listening to you for a long time. I work at night, and so I've been listening to you for a year or so.
 
-[02:10:42] Art Bell:  
+[02:12:10] Art Bell:  
 Okay.
 
-[02:10:43] Caller 23:  
+[02:12:11] Caller 24:  
 And I hear you constantly, you know, giving us all your opinions about a lot of things. And most of the time, sir, especially when it when it comes to the laws of this land, you're off the wall and out to lunch. You really are.
 
-[02:11:06] Art Bell:  
+[02:12:34] Art Bell:  
 Give me.
 
-[02:11:07] Caller 23:  
+[02:12:35] Caller 24:  
 I wish that you would take the advice, sir. Okay. Give me an example of our founding.
 
-[02:11:10] Art Bell:  
+[02:12:38] Art Bell:  
 Give me an example.
 
-[02:11:13] Caller 23:  
+[02:12:41] Caller 24:  
 Well, you have a lot of opinions about our laws and our history.
 
-[02:11:18] Art Bell:  
+[02:12:46] Art Bell:  
 Okay. Give me an example.
 
-[02:11:19] Caller 23:  
+[02:12:47] Caller 24:  
 Every time somebody calls you who is obviously knowledgeable about our laws, you cut them off.
 
-[02:11:25] Art Bell:  
+[02:12:53] Art Bell:  
 I'm not cutting you off. So I, I'm not cutting you off, sir, sir, sir, sir. I'm not cutting you off. I'm asking you to give me an example that we can discuss. Can you do that?
 
-[02:11:38] Caller 23:  
+[02:13:06] Caller 24:  
 Well, I could give you a thousand of them.
 
-[02:11:40] Art Bell:  
+[02:13:08] Art Bell:  
 I'm only asking for one.
 
-[02:11:42] Caller 23:  
+[02:13:10] Caller 24:  
 What I'm asking you to do.
 
-[02:11:43] Art Bell:  
+[02:13:11] Art Bell:  
 I'm only asking for one example.
 
-[02:11:44] Caller 23:  
+[02:13:12] Caller 24:  
 Do is.
 
-[02:11:46] Art Bell:  
+[02:13:14] Art Bell:  
 Now, now wait a minute. Now, now wait a minute. Now, sir, it's got to be a discussion, and you're not holding up your end of it. I'm willing to have a discussion with you. Give me an example of where I'm off the wall. Go ahead.
 
-[02:12:03] Caller 23:  
+[02:13:31] Caller 24:  
 Well, I give you one.
 
-[02:12:04] Art Bell:  
+[02:13:32] Art Bell:  
 Okay.
 
-[02:12:05] Caller 23:  
+[02:13:33] Caller 24:  
 It's the first one I can think of.
 
-[02:12:06] Art Bell:  
+[02:13:34] Art Bell:  
 Okay.
 
-[02:12:07] Caller 23:  
+[02:13:35] Caller 24:  
 There are so many, you know, it's hard to keep track.
 
-[02:12:09] Art Bell:  
+[02:13:37] Art Bell:  
 I understand. It's hard.
 
-[02:12:10] Caller 23:  
+[02:13:38] Caller 24:  
 I I wish you would give people time to.
 
-[02:12:13] Art Bell:  
+[02:13:41] Art Bell:  
 I'm giving you time right now, sir. I'm giving you time now.
 
-[02:12:17] Caller 23:  
+[02:13:45] Caller 24:  
 Well, you're all right, sir. You're always telling us that this is a democracy.
 
-[02:12:21] Art Bell:  
+[02:13:49] Art Bell:  
 No, I'm not.
 
-[02:12:22] Caller 23:  
+[02:13:50] Caller 24:  
 It's a democracy.
 
-[02:12:23] Art Bell:  
+[02:13:51] Art Bell:  
 No, sir, I'm not. I said it's a republic.
 
-[02:12:27] Caller 23:  
+[02:13:55] Caller 24:  
 Oh no.
 
-[02:12:28] Art Bell:  
+[02:13:56] Art Bell:  
 Oh yes. Oh yes. No, we are. We are. No, sir. We are a representative democracy, that is, a republic. Hello.
 
-[02:12:41] Caller 23:  
+[02:14:09] Caller 24:  
 Well, yeah, that's that's foolishness.
 
-[02:12:46] Art Bell:  
+[02:14:14] Art Bell:  
 It is.
 
-[02:12:46] Caller 23:  
+[02:14:14] Caller 24:  
 However. It is. We're not a representative democracy. If you were to take our founding fathers' advice, all of them told us that we should, as citizens, as responsible citizens, if we wanted to keep our republic, that we should all become knowledgeable in our law and in our history and never forget it. If you were to do that, then you might do a little easier on these guys, like in Montana.
 
-[02:13:14] Art Bell:  
+[02:14:42] Art Bell:  
 Ah.
 
-[02:13:16] Caller 23:  
+[02:14:44] Caller 24:  
 You mean you wouldn't? You mean that I would understand
 
-[02:13:18] Art Bell:  
+[02:14:46] Art Bell:  
 The the
 
-[02:13:19] Caller 23:  
+[02:14:47] Caller 24:  
 Freedom and federal government attacks American citizens. I see. You might wonder where they get the jurisdiction to do that.
 
-[02:13:26] Art Bell:  
+[02:14:54] Art Bell:  
 Where do they? You don't think the FBI has jurisdiction to be in Montana right now?
 
-[02:13:34] Caller 23:  
+[02:15:02] Caller 24:  
 Where would they get that from, sir?
 
-[02:13:38] Art Bell:  
+[02:15:06] Art Bell:  
 I asked you. You think the FBI has no jurisdiction to be in Montana, attacking American citizens?
 
-[02:13:47] Caller 23:  
+[02:15:15] Caller 24:  
 Because they claim they wrote a bad check.
 
-[02:13:48] Art Bell:  
+[02:15:16] Art Bell:  
 When did they attack the people in Montana?
 
-[02:13:52] Caller 23:  
+[02:15:20] Caller 24:  
 Well, I think they're attacking them now.
 
-[02:13:54] Art Bell:  
+[02:15:22] Art Bell:  
 They are. I didn't hear the news. I mean,
 
-[02:13:57] Caller 23:  
+[02:15:25] Caller 24:  
 Federal prison. That's what you said.
 
-[02:13:58] Art Bell:  
+[02:15:26] Art Bell:  
 Oh, you mean that they've charged them? Well, yeah. If you write bad checks, you can be charged. Yes, absolutely correct. They threatened the lives of public officials. Allegedly, they're charged with that. They're charged with all kinds of things. A conspiracy to kidnap. Don't you think that laws like that should be upheld?
 
-[02:14:23] Caller 23:  
+[02:15:51] Caller 24:  
 Well, I doubt that any of that's true.
 
-[02:14:25] Art Bell:  
+[02:15:53] Art Bell:  
 Oh, you do?
 
-[02:14:26] Caller 23:  
+[02:15:54] Caller 24:  
 I really do.
 
-[02:14:27] Art Bell:  
+[02:15:55] Art Bell:  
 Well,
 
-[02:14:27] Caller 23:  
+[02:15:55] Caller 24:  
 Yeah.
 
-[02:14:28] Art Bell:  
+[02:15:56] Art Bell:  
 Wouldn't you think that the proper place to make that determination would be a court of law?
 
-[02:14:33] Caller 23:  
+[02:16:01] Caller 24:  
 What court? What court?
 
-[02:14:36] Art Bell:  
+[02:16:04] Art Bell:  
 Yeah, the federal court. Ah, if necessary, a federal grand jury. You see, sir. If
 
-[02:14:45] Caller 23:  
+[02:16:13] Caller 24:  
 You is the FBI and the ATF and the man at the Army, are they going to investigate and arrest us for every charge in this country now?
 
-[02:14:55] Art Bell:  
+[02:16:23] Art Bell:  
 All right. Well, I've had enough of that conversation, and I'm glad that I was able to finally drag it out from you and see where it is that you stand. Look, you can make excuses until the cows come home for these people in Montana if you want to. I strongly suspect you're nowhere near Montana. If you had bothered to listen, which obviously you haven't, last week you would have heard probably, well, let me guess, eight, twelve hours, twelve, thirteen hours worth of calls from Montana, from the people in Montana who are thanking God and the government that the FBI is there. That these people have been terrorizing the people of Montana, but but you don't care about that, do you? You don't care about any of it.
 
 As far as you're concerned, people ought to do whatever they want, make up their own laws, huh? Doesn't matter if they violate the ones that we've got because they're not valid, are they, sir? Our laws aren't valid, are they? You're another one of these so-called patriots. You know, I think it's really screwed up and ruined the word patriot. People like this have. Well, why don't you understand and understand about common law, and understand that they can be completely autonomous. That they can be sovereign if they want to make up their own laws, banks write their own checks. You know that's such a load of garbage that I'm glad I was able to keep you on the line long enough to finally drag out from you what you're really all about. And you know what you're all about. You're all about the problem we're having. Part of the problem. You are part of the problem.
 
 East of the Rockies, you're on the air. Hello.
 
-[02:16:52] Caller 24 (Andy):  
+[02:18:20] Caller 25 (Andy):  
 Good morning, Art. This is Andy calling from Minneapolis, Saint Paul.
 
-[02:16:56] Art Bell:  
+[02:18:24] Art Bell:  
 Hi, Andy. How are you?
 
-[02:16:58] Caller 24 (Andy):  
+[02:18:26] Caller 25 (Andy):  
 Okay. You sounded like you got a little worked up over that last call.
 
-[02:17:01] Art Bell:  
+[02:18:29] Art Bell:  
 Well, I wanted to get. You know, he was he was just sort of generally, "Why do you cut people off?" I don't cut people off. Well, and or I cut everybody off, depending on how you look at it. "Why don't you understand the law?" he said. And then finally we get around to, well, if you did, you'd understand that the Freemen are right.
 
-[02:17:22] Caller 24 (Andy):  
+[02:18:50] Caller 25 (Andy):  
 Can I give you what I heard in that conversation?
 
-[02:17:25] Art Bell:  
+[02:18:53] Art Bell:  
 Sure.
 
-[02:17:26] Caller 24 (Andy):  
+[02:18:54] Caller 25 (Andy):  
 I heard something that has become extremely common today. And you know, you asked earlier about why is racism and intolerance increasing?
 
-[02:17:34] Art Bell:  
+[02:19:02] Art Bell:  
 Yes.
 
-[02:17:34] Caller 24 (Andy):  
+[02:19:02] Caller 25 (Andy):  
 When we have a culture where the dissemination of information is exploding, and and you know, at at a moment's glance, you might think, well, this should allow us to be more educated and enlightened. And what I see over and over again, and especially with this last caller, is that a lot of people today seem to be extremely committed to their current opinions, even though they seem to be unable to substantiate them.
 
-[02:18:02] Art Bell:  
+[02:19:30] Art Bell:  
 Yeah, it doesn't matter. It doesn't matter, and they will throw back general arguments like, "Well, if you understood about our founding fathers, if you understood about our Constitution, if you understood about common law, if you understood that the Sixteenth Amendment was never ratified, I could really go on with a list. If you understood about the Federal Reserve, about our fiat money, I could make you a whole list. Then you would understand what the free men are doing."
 
-[02:18:26] Caller 24 (Andy):  
+[02:19:54] Caller 25 (Andy):  
 Yeah, well, it's interesting that you asked him to give one example of a give one example in which-
 
-[02:18:32] Art Bell:  
+[02:20:00] Art Bell:  
 I know.
 
-[02:18:32] Caller 24 (Andy):  
+[02:20:00] Caller 25 (Andy):  
 Well, what did you ask him? You asked him for one example in which you did not understand, you know, you had a failure to grasp laws, and he said, "Well," he said, "Well, there's thousands of them." Will you give me one?
 
-[02:18:44] Art Bell:  
+[02:20:12] Art Bell:  
 Yeah, that's right.
 
-[02:18:45] Caller 24 (Andy):  
+[02:20:13] Caller 25 (Andy):  
 You know, and this seems to be all too common that people seem to be thoroughly tied up in their their not necessarily religious convictions, but-
 
-[02:18:54] Art Bell:  
+[02:20:22] Art Bell:  
 Almost, almost, it's almost a religion, and they've they've attached the name patriot to it. Now, if the name patriot was not attached to it, what would you otherwise call it? Simple lawlessness. That's that's what. Just simple lawlessness.
 
-[02:19:12] Caller 24 (Andy):  
+[02:20:40] Caller 25 (Andy):  
 Yeah.
 
-[02:19:13] Art Bell:  
+[02:20:41] Art Bell:  
 But if you attach the name patriot, then it becomes almost a religious experience for a lot of people.
 
-[02:19:21] Caller 24 (Andy):  
+[02:20:49] Caller 25 (Andy):  
 Yeah, I think you're you're in a tough situation there because you know now that you've expanded your calling base to an international basis.
 
-[02:19:28] Art Bell:  
+[02:20:56] Art Bell:  
 Yes.
 
-[02:19:29] Caller 24 (Andy):  
+[02:20:57] Caller 25 (Andy):  
 I think you're going to get perspectives from who knows the the Muslim community in the Middle East.
 
-[02:19:35] Art Bell:  
+[02:21:03] Art Bell:  
 Yep.
 
-[02:19:35] Caller 24 (Andy):  
+[02:21:03] Caller 25 (Andy):  
 You may get people calling in from Kuwait. Who knows where people will call from, and they'll, God knows who, who will be denouncing you next Wednesday night or what have you.
 
-[02:19:46] Art Bell:  
+[02:21:14] Art Bell:  
 Well, look, if I was a pincushion. Anyway, I've got to take off. Thank you very much for the call. It's fine. It's what we're here for.
 
 Look, the fact that a lot of people are as this man so obviously was, just devoted to a cause that I believe firmly in my own mind that even he doesn't firmly understand because he couldn't really express it. There's no, there's no way to justify the complete flouting of our laws and virtually anarchy. There's no way to justify it. So after a while, if they stay on the line long enough for you to draw from them what it is they really mean, then they begin to reveal themselves and they cannot explain themselves because how can you explain calling for complete lawlessness or condoning complete lawlessness? The only way you can do it is by saying, "Look, if you were a patriot, damn it, you'd understand all this," and you're obviously not a patriot. Well, I'm not going to let that guy or anybody else attach that to me, because I think I do have an understanding, a very good one, of what patriotism is and what it is not.
 
 First time caller line, you're on the air. Hi. Hello. Hello. Yes, it is.
 
-[02:21:11] Caller 25:  
+[02:22:39] Caller 26:  
 Hi, Art. I'd like to clarify a word that you use. You called him a patriot. Is more on the lines of a parrot.
 
-[02:21:20] Art Bell:  
+[02:22:48] Art Bell:  
 Well,
 
-[02:21:20] Caller 25:  
+[02:22:48] Caller 26:  
 He just repeats his theory.
 
-[02:21:22] Art Bell:  
+[02:22:50] Art Bell:  
 Yeah, I know.
 
-[02:21:23] Caller 25:  
+[02:22:51] Caller 26:  
 You know, mindlessly.
 
-[02:21:24] Art Bell:  
+[02:22:52] Art Bell:  
 Well, I thought it would be worth examining what the word "patriot" really means before we lose it altogether, because it's being attached willy-nilly now to anybody who hates the government, doesn't want to pay taxes, or won't move out of a house because they are not paying their mortgage anymore, or writes bad checks. Are these patriots?
 
-[02:21:45] Caller 25:  
+[02:23:13] Caller 26:  
 I wouldn't think so. I would think of more of veterans of one and two, Korea, Vietnam, even in the Gulf Storm fiasco. Would be more on the lines of true patriots standing for their country and representing what their country means, and also the taxpayers that are out here making ends meet and paying taxes and everything else. That's more of a patriot than a some guy that thinks that making your own laws is okay because it isn't.
 
-[02:22:20] Art Bell:  
+[02:23:48] Art Bell:  
 What? Where are you calling from?
 
-[02:22:22] Caller 25:  
+[02:23:50] Caller 26:  
 Actually, right now I'm in Seattle somewhere.
 
-[02:22:25] Art Bell:  
+[02:23:53] Art Bell:  
 In Seattle somewhere in your car, I guess, huh?
 
-[02:22:28] Caller 25:  
+[02:23:56] Caller 26:  
 Yeah, in a truck.
 
-[02:22:30] Art Bell:  
+[02:23:58] Art Bell:  
 All right. Well, I I appreciate your call, and I would add to that. What about the people out there just working every day? The people with families who go to work and struggle and try to be productive and pay taxes and want the best for their children and try to send their children off to a college, try to achieve them the American dream, which I guess is trying to improve things for your children. Have a reasonable, safe, reasonably safe anyway, life. Try to participate in your community at a local level. I mean, what is a patriot? Most people, I think, are patriots. Most people are patriots, and I think that right now that word is being subverted. It's being subverted to mean somebody who is not interested in the present laws of this land, not participating in our civilization, not adhering to its rules. Somebody who has given up on the system and wants to tear it down and want something else. Is that a patriot? We better stop and think a little bit about what a patriot really is.
 
-[02:27:41] Art Bell:  
+[02:29:09] Art Bell:  
 First-time caller line, you're on the air.
 
-[02:27:44] Caller 26:  
+[02:29:12] Caller 27:  
 Mr. Bell?
 
-[02:27:44] Art Bell:  
+[02:29:12] Art Bell:  
 Yes,
 
-[02:27:45] Caller 26:  
+[02:29:13] Caller 27:  
 I'd like to address the patriot issue real quick, maybe in a roundabout way.
 
-[02:27:50] Art Bell:  
+[02:29:18] Art Bell:  
 Okay,
 
-[02:27:51] Caller 26:  
+[02:29:19] Caller 27:  
 I think it has to do with what you're talking about, your quickening, and people believing that they're more self important than the part of the whole. And I think that may have been Biblical origins, but I think the word "patriot" should be used in plural, and and I'd like to try to define it and maybe throw something at the wall, and something might stick if we look at it in a collective stance. And and a patriot should be a collective righteous indignation after long suffering under direct psychological and or physical tyranny. But I think if you start to think that you're a patriot and you single yourself out, then that could be a little self indulgent, little self important, and that might be some of the problems that we're having up in Montana as people not looking at a team situation anymore, but thinking that their little unit, not the overall picture of Americans, but they're important patriots and they're changing things, and that could be part of our problem.
 
-[02:28:55] Art Bell:  
+[02:30:23] Art Bell:  
 They are the only ones who properly understand the Constitution.
 
-[02:28:59] Caller 26:  
+[02:30:27] Caller 27:  
 Exactly.
 
-[02:29:00] Art Bell:  
+[02:30:28] Art Bell:  
 They are the only ones who properly understand that these laws are not constitutional. They are the only ones who properly understand that nobody should have to pay taxes, or you should be able to create your own bank and currency and write checks against it.
 
-[02:29:14] Caller 26:  
+[02:30:42] Caller 27:  
 Exactly.
 
-[02:29:15] Art Bell:  
+[02:30:43] Art Bell:  
 And that you cheat other individual people out of things doesn't matter because they just don't understand the Constitution.
 
-[02:29:22] Caller 26:  
+[02:30:50] Caller 27:  
 Well, they lost sight of the collectivity of our our society and our melting pot culture and how we have to look at everything instead of just from one perspective, instead from every other perspective. So if you're going to be defining patriot, you can't be a lone patriot. You have to be patriots together and have suffered together under direct tyranny. Also, I would like to say I've been listening to you for two years, and in that time, I agree with you most all the time on most of your subjects. And even lately, I've noticed a little bit more of a. I want to say I'm a lot like you in this way a little bit more stern approach lately. And as far as dealing with callers and that gentleman that called earlier that you thankfully shredded, you know he. I can see his point, except that you do give everyone a fair shot. You're just more stern than I've heard in the past two years, well…
 
-[02:30:19] Art Bell:  
+[02:31:47] Art Bell:  
 These—these are very important issues, and I don't, you know, I take it in the side all the time, and I don't mind somebody calling up and say, "Why do you cut this person off or cut that person off?" That's fine. In the end, I end up cutting everybody off.
 
-[02:30:32] Caller 26:  
+[02:32:00] Caller 27:  
 Exactly. I just, I, I didn't want to make an issue of it. I just wanted to say that I can appreciate that because I have that problem amongst my peers as well.
 
-[02:30:40] Art Bell:  
+[02:32:08] Art Bell:  
 All right.
 
-[02:30:40] Caller 26:  
+[02:32:08] Caller 27:  
 And I appreciate your show and thank you very much.
 
-[02:30:42] Art Bell:  
+[02:32:10] Art Bell:  
 Thank you, and, uh, have a good morning. You know, some of these issues are very important right now. This particular patriot business is really important. So I did finally cut him off when I finally understood what it was that he was driving at. It took a little while, but I felt it important to try and understand what he meant by that. Well, what he really meant by that is he thoroughly disagrees with me. He said, "Well, you're out to lunch on everything." Well, pull from him what he mean by that, and we and we did successfully, and finally I understood what it meant. It meant that he agreed with these so-called freemen, which, in my opinion, is agreeing with a virtual state of anarchy, wanting a state of anarchy, thinking that our Constitution, our founding fathers, were writing about anarchy, about people being able to do any damn thing they wanted. Well, that that actually is not the definition of freedom. Freedom has attached to it responsibility, or should have, and that's the part that they're forgetting. They talk a lot about freedom and a lot about patriotism, and not very much about responsibility. East of the Rockies, you're on the air. Hi.
 
-[02:31:59] Caller 27:  
+[02:33:27] Caller 28:  
 Hi, Art.
 
-[02:32:00] Art Bell:  
+[02:33:28] Art Bell:  
 Hello.
 
-[02:32:01] Caller 27:  
+[02:33:29] Caller 28:  
 Hi, Art. I think you're kind of pinning yourself in the corner here.
 
-[02:32:05] Art Bell:  
+[02:33:33] Art Bell:  
 I'm exactly where I want to be, sir.
 
-[02:32:08] Caller 27:  
+[02:33:36] Caller 28:  
 No, you don't.
 
-[02:32:09] Art Bell:  
+[02:33:37] Art Bell:  
 I am exactly where I want to be.
 
-[02:32:11] Caller 27:  
+[02:33:39] Caller 28:  
 Okay, just let me just bring up three points. What you've been talking about tonight.
 
-[02:32:15] Art Bell:  
+[02:33:43] Art Bell:  
 Sure. One,
 
-[02:32:15] Caller 27:  
+[02:33:43] Caller 28:  
 Michael Hoagland.
 
-[02:32:17] Art Bell:  
+[02:33:45] Art Bell:  
 Richard C. Hoagland.
 
-[02:32:18] Caller 27:  
+[02:33:46] Caller 28:  
 Richard, excuse me. Ah, if someone could come in, which they can do today, and artificially inseminate what someone, especially if it was under the secrecy of dark, would you be condoning that or not? And would you be considering them a god that they could do that, and would that change your religion?
 
-[02:32:38] Art Bell:  
+[02:34:06] Art Bell:  
 No,
 
-[02:32:39] Caller 27:  
+[02:34:07] Caller 28:  
 no, you no won't.
 
-[02:32:41] Art Bell:  
+[02:34:09] Art Bell:  
 I said no.
 
-[02:32:41] Caller 27:  
+[02:34:09] Caller 28:  
 Another thing, Art. Let me just make three points.
 
-[02:32:43] Art Bell:  
+[02:34:11] Art Bell:  
 Well, what before you finish, let's do them one at a time. What was what was the purpose of your first point?
 
-[02:32:50] Caller 27:  
+[02:34:18] Caller 28:  
 Number one is it's not going to change your religion. That's a very number one honors type of thing. Any human being.
 
-[02:32:56] Art Bell:  
+[02:34:24] Art Bell:  
 We're not talking about me, sir. Did you hear the caller that was on a few minutes ago who said technology was from the devil?
 
-[02:33:02] Caller 27:  
+[02:34:30] Caller 28:  
 We're no. I'm just talking about what we're talking about, Art.
 
-[02:33:04] Art Bell:  
+[02:34:32] Art Bell:  
 That that is what we're talking about.
 
-[02:33:06] Caller 27:  
+[02:34:34] Caller 28:  
 I'm just talking about what I'm talking about with you, if that's okay.
 
-[02:33:09] Art Bell:  
+[02:34:37] Art Bell:  
 I yeah, but I am not. I am not all the people in this country, or for that matter, the world. I'm only me.
 
-[02:33:15] Caller 27:  
+[02:34:43] Caller 28:  
 and they can do that today. You know that. Does that make them a god, or is that going to change your religion? All they are doing is—
 
-[02:33:22] Art Bell:  
+[02:34:50] Art Bell:  
 I already answered that. I already answered that. I already answered that, and the answer is no.
 
-[02:33:26] Caller 27:  
+[02:34:54] Caller 28:  
 Okay. Another point: you were talking about the-you had the lawyer on there with the other guy, the Christian. Ah, number one, the Hippocratic Oath is to preserve life. What that man was saying was totally hypocrisy. Not only what what he was accentuating was the Christian religion, any other religion, whether it's Buddhist, Mohammed-I'd be interested to ask him what religion are you. Okay.
 
-[02:33:57] Art Bell:  
+[02:35:25] Art Bell:  
 What difference does it make?
 
-[02:33:58] Caller 27:  
+[02:35:26] Caller 28:  
 Number because number one, Art, if you look at your history, you are in a Christian nation, that's the reason you are able to be on the radio right now.
 
-[02:34:07] Art Bell:  
+[02:35:35] Art Bell:  
 Predominantly Christian,
 
-[02:34:08] Caller 27:  
+[02:35:36] Caller 28:  
 saying what you are saying.
 
-[02:34:09] Art Bell:  
+[02:35:37] Art Bell:  
 Predominantly
 
-[02:34:10] Caller 27:  
+[02:35:38] Caller 28:  
 nation,
 
-[02:34:10] Art Bell:  
+[02:35:38] Art Bell:  
 predominantly Christian.
 
-[02:34:11] Caller 27:  
+[02:35:39] Caller 28:  
 You're acting like a Christian. You could be persecuted. The reason you are on right now is because if you look at your history books, those were all Christians who created this nation.
 
-[02:34:22] Art Bell:  
+[02:35:50] Art Bell:  
 You're out to lunch.
 
-[02:34:23] Caller 27:  
+[02:35:51] Caller 28:  
 Oh, I'm out to lunch.
 
-[02:34:25] Art Bell:  
+[02:35:53] Art Bell:  
 Yep.
 
-[02:34:25] Caller 27:  
+[02:35:53] Caller 28:  
 Oh, please look at your look at your history.
 
-[02:34:28] Art Bell:  
+[02:35:56] Art Bell:  
 You're out to lunch.
 
-[02:34:29] Caller 27:  
+[02:35:57] Caller 28:  
 Who wasn't a Christian among the founders of this nation?
 
-[02:34:31] Art Bell:  
+[02:35:59] Art Bell:  
 This is a predominantly Christian na—
 
-[02:34:32] Caller 27:  
+[02:36:00] Caller 28:  
 Who was—
 
-[02:34:33] Art Bell:  
+[02:36:01] Art Bell:  
 This is a predominantly Christian nation. The reason I'm able to be on the air is because of our Constitution, because of freedom of speech. That's why I'm on the air.
 
-[02:34:43] Caller 27:  
+[02:36:11] Caller 28:  
 The founders of this nation was not a Christian.
 
-[02:34:47] Art Bell:  
+[02:36:15] Art Bell:  
 What what difference does that make?
 
-[02:34:49] Caller 27:  
+[02:36:17] Caller 28:  
 Because they gave you the right to be on right now questioning Christianity.
 
-[02:34:55] Art Bell:  
+[02:36:23] Art Bell:  
 Our Constitution.
 
-[02:34:56] Caller 27:  
+[02:36:24] Caller 28:  
 Any other country you go around the world.
 
-[02:34:57] Art Bell:  
+[02:36:25] Art Bell:  
 Our Constitution gives me that right.
 
-[02:35:00] Caller 27:  
+[02:36:28] Caller 28:  
 Could you say that in another country? No.
 
-[02:35:03] Art Bell:  
+[02:36:31] Art Bell:  
 That's usually my point.
 
-[02:35:04] Caller 27:  
+[02:36:32] Caller 28:  
 You are going against this country.
 
-[02:35:06] Art Bell:  
+[02:36:34] Art Bell:  
 I am.
 
-[02:35:06] Caller 27:  
+[02:36:34] Caller 28:  
 It gives you the right.
 
-[02:35:08] Art Bell:  
+[02:36:36] Art Bell:  
 How
 
-[02:35:08] Caller 27:  
+[02:36:36] Caller 28:  
 to question? How?
 
-[02:35:10] Art Bell:  
+[02:36:38] Art Bell:  
 How? By expressing freedom of speech, I'm going against my country?
 
-[02:35:14] Caller 27:  
+[02:36:42] Caller 28:  
 No, no, because you are accentuating especially Christianity from that previous caller. That he was saying
 
-[02:35:22] Art Bell:  
+[02:36:50] Art Bell:  
 that was a debate between those two guys, sir.
 
-[02:35:24] Caller 27:  
+[02:36:52] Caller 28:  
 In terms of right to life, that this was something Christian.
 
-[02:35:27] Art Bell:  
+[02:36:55] Art Bell:  
 You're rambling. No, you're rambling.
 
-[02:35:29] Caller 27:  
+[02:36:57] Caller 28:  
 In terms of it, you asked,
 
-[02:35:31] Art Bell:  
+[02:36:59] Art Bell:  
 sir. You're rambling.
 
-[02:35:32] Caller 27:  
+[02:37:00] Caller 28:  
 Islam condone killing.
 
-[02:35:34] Art Bell:  
+[02:37:02] Art Bell:  
 Okay, well, don't
 
-[02:35:35] Caller 27:  
+[02:37:03] Caller 28:  
 ask me. Come on, instead of you know, just hanging up.
 
-[02:35:38] Art Bell:  
+[02:37:06] Art Bell:  
 I'm gonna. If you don't pause, I am gonna hang up. If you don't pause, I am gonna hang up. Do you want me to hang up on you? Goodbye.
 
-[02:35:48] Caller 28:  
-Hello.
-
-[02:35:48] Caller 28:  
-I'm sorry.
-
-[02:35:49] Art Bell:  
-You're on the air. Why are you sorry?
-
-[02:35:53] Caller 28:  
-I'm not sorry.
-
-[02:35:53] Art Bell:  
-Okay, go ahead then.
-
-[02:35:55] Caller 28:  
-I turn my radio down. I'm calling from San Diego.
-
-[02:35:59] Art Bell:  
-From San Diego. Yes. Uh huh.
-
-[02:36:02] Caller 28:  
-And I was wondering if you ever feel like you're working in a museum.
-
-[02:36:07] Art Bell:  
-No.
-
-[02:36:08] Caller 28:  
-Why all the people call up and say, "Is this art?" Oh,
-
-[02:36:13] Art Bell:  
-That was a little funny, huh?
-
-[02:36:15] Caller 28:  
-Well, not too funny, I guess. What I'm calling about really is, I guess the president sent back the long where the babies aborted in close to being birth, giving birth. Late-term abortions, right?
-
-[02:36:37] Art Bell:  
-The bill that the president said he would veto, yes,
-
-[02:36:41] Caller 28:  
-And he did. He sent it back to Congress. I was wondering if they were killing prisoners on death row in this matter, how many of the human rights groups would be around fighting for this? If they were doing prisoners in this manner, no pun intended.
-
-[02:37:07] Art Bell:  
-Mm-hmm. Uh, well, it's a very good question. It's a ver—very, very good question. You know, I think going back to that other rambling caller, that a lot of people in this country have religion and our Constitution thoroughly and utterly confused. I'm quite certain that our founding fathers were very religious, but for you, or for me, to enjoy the freedoms provided and the rights provided in so carefully written down in that wonderful document called the Constitution, does not demand that we be believers. For us to enjoy those freedoms does not demand that we be religious or pay homage to anybody's god, or the god whatever you consider to be the god, in order to enjoy these. Am I being clear? I hope so. The beauty of what we have in America is that we have it whether or not we bow down and worship at all. We have the freedom not to do it at all. And while I certainly agree that the country is predominantly Christian, it is not entirely Christian, and it is not demanded that the country be entirely Christian. Thank goodness. And what I am makes no difference to the argument.
+[02:37:17] Art Bell:  
+You know, I think going back to that other rambling caller, that a lot of people in this country have religion and our Constitution thoroughly and utterly confused. I'm quite certain that our founding fathers were very religious, but for you, or for me, to enjoy the freedoms provided and the rights provided in so carefully written down in that wonderful document called the Constitution, does not demand that we be believers. For us to enjoy those freedoms does not demand that we be religious or pay homage to anybody's god, or the god whatever you consider to be the god, in order to enjoy these. Am I being clear? I hope so. The beauty of what we have in America is that we have it whether or not we bow down and worship at all. We have the freedom not to do it at all. And while I certainly agree that the country is predominantly Christian, it is not entirely Christian, and it is not demanded that the country be entirely Christian. Thank goodness. And what I am makes no difference to the argument.
 
 [02:38:51] Art Bell:  
 Wildcard line, you're on the air.
