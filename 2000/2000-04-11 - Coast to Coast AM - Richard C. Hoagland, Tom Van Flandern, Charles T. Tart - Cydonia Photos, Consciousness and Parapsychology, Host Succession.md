@@ -844,7 +844,7 @@ It's good to know what state of consciousness you're in.
 [01:09:33] Art Bell:  
 All right, I would hold it right there, Doctor. We'll be right back. Professor Charles Tart is my guest. I'm Art Bell.
 
-[01:15:30] Ross Mitchell:  
+[01:15:30] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the Wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:16:17] Art Bell:  
@@ -1141,7 +1141,7 @@ At 12:02, I'm Dennis Shannon with our top local story: a large drug bust in Bell
 [01:46:19] Unknown Speaker 2 (recording):  
 Now, Coast to Coast with Art Bell on KOMO News Talk 1000.
 
-[01:47:00] Ross Mitchell:  
+[01:47:00] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the Wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:48:00] Art Bell:  
@@ -1678,7 +1678,7 @@ At 1:02, I'm Debra Shannon with our top local story. The FAA has ordered inspect
 [02:40:53] Unknown Speaker 2 (recording):  
 He's intriguing. He's captivating, and he can stay up really late. It's Coast to Coast with Art Bell on KOMO News Talk 1000.
 
-[02:41:27] Ross Mitchell:  
+[02:41:27] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:42:23] Art Bell:  
@@ -2224,7 +2224,7 @@ Yesterday, protesters were outnumbered by police as authorities deployed heavy s
 [03:36:03] Dennis Shannon:  
 At 2:02, I'm Dennis Shannon with our top local story. New court documents indicate Ahmed Ressam's fingerprints were found on the timing devices seized in his rental car following his arrest in Port Angeles. Investigators say Ressam was part of a well-organized terrorist ring that plotted to bomb U.S. targets to punish the United States backing of a military regime in Algeria. The Seattle Times reports Ressam's fingerprints could undermine a defense claim that he was an unwitting courier in an international bomb plot. Checking the KOMO 24-hour traffic network. No problems on Interstate 5, both I-20 and I-90, wide open right now. But they are doing some construction work eastbound inside the Mount Baker tunnels. Watch out for that. This update brought to you by Pearle Vision. All ten Puget Sound locations, including the new Tukwila store, have half-off frames and lenses. Hurry, the sale ends Saturday. Call 800 Yes Eyes for the closest location. Restrictions apply. The forecast calling for some clouds moving in. The highs in the lower 60s. Art Bell next on KOMO News Talk 1000.
 
-[03:40:15] Ross Mitchell:  
+[03:40:15] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [03:41:24] Art Bell:  
