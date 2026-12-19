@@ -903,10 +903,10 @@ They do. They enforce. I think this is actually breaking down a bit, but they ha
 Right.
 
 [01:19:24] Jim Motavalli:  
-And I think in some cases you can have two children now, but it's interesting because the world fertility, the number of children people have, is actually falling around the world. That's why world population is expected to level off, probably around nine to ten billion, and it actually could start shrinking after that. The problem is that all of the population increase, 97% of it, is in the third world, which means that the places least able to to support greater populations are where they're going to be. We're talking about Africa and Asia. Asia is already under a brown cloud of particulate matter caused by burning cooking fires and auto rickshaws. And you you were in Asia, so you've had this
+And I think in some cases you can have two children now, but it's interesting because the world fertility, the number of children people have, is actually falling around the world. That's why world population is expected to level off, probably around nine to ten billion, and it actually could start shrinking after that. The problem is that all of the population increase, 97% of it, is in the third world, which means that the places least able to to support greater populations are where they're going to be. We're talking about Africa and Asia. Asia is already under a brown cloud of particulate matter caused by burning cooking fires and auto rickshaws. And you you were in Asia, so you've had this experience.
 
 [01:20:15] Art Bell:  
-Experienced it, and it's hard for any American to understand how really bad it is. I mean, it's so bad that you take in a lungful of air, and it hurts.
+I experienced it, and it's hard for any American to understand how really bad it is. I mean, it's so bad that you take in a lungful of air, and it hurts.
 
 [01:20:25] Jim Motavalli:  
 I had that experience myself.

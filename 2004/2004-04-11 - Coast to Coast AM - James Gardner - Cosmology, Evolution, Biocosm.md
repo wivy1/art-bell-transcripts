@@ -2009,10 +2009,10 @@ Okay.
 And here's my challenge to you: How come most of the universe seems to be bio unfriendly? That it seems to be inhospitable to life. If you look at things like mass extinction events, ice ages, meteor bombardments, diseases, it seems to be that there's a lot of bad design, a lot of contingent events in the universe, like the Neanderthals and the dinosaurs probably would say that it wasn't very well designed for them. So, how about all the evidence that points that disconfirms your theory?
 
 [02:36:06] James Gardner:  
-Yeah, it's an excellent question, and I think that you can look at that same evidence and infer from it that those events or at least patterns of events like those may be in fact essential for the process of the continued emergence of ever greater intelligence. Otherwise,
+Yeah, it's an excellent question, and I think that you can look at that same evidence and infer from it that those events or at least patterns of events like those may be in fact essential for the process of the continued emergence of ever greater intelligence.
 
 [02:36:32] Art Bell:  
-Part of the design is what.
+Otherwise, part of the design is what you're saying.
 
 [02:36:33] James Gardner:  
 Yeah, if the meteorite you know hadn't hit the Earth, dinosaurs might still be in charge, and mammals might still be little mouse like critters.

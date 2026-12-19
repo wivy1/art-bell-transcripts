@@ -552,10 +552,10 @@ Are you going to take your normal casket with you, or is it going to be a specia
 No, I'm going to buy a different one.
 
 [00:20:27] Art Bell:  
-Oh, you're going to buy a special casket.
+Oh, you're going to buy a special casket for this?
 
 [00:20:29] Morgan:  
-Yes, I have two caskets in the home, and they're very beautiful, and I wouldn't want to get them dirty.
+Yes, yes. I have two caskets in the home, and they're very beautiful, and I wouldn't want to get them dirty.
 
 [00:20:34] Art Bell:  
 Oh, that would be one for you and
@@ -1599,7 +1599,7 @@ Well, that's one of the things I did my survey on. I was fascinated with the wha
 Oh, all right. Well, tell them about your survey. I guess how many people did you? May I ask?
 
 [00:56:06] William Buhlman:  
-Sure. Yeah, the survey I started it. It was first published in my first book, and then I put it on my website, which is linked to yours.
+Sure. Yeah, the survey I started it. It was, of course, published in my first book, and then I put it on my website, which is linked to yours.
 
 [00:56:14] Art Bell:  
 Yes.
@@ -2157,7 +2157,7 @@ It has a whole different function. Now I don't know that I don't know much about
 All right, let's talk about the safe side of this for a second because while I certainly know you can leave your body, it doesn't. Well, it you know there are questions. I mean, reasonable people who have never done this but might be willing to give it a try would have serious questions, and serious questions would include: Is it safe?
 
 [01:35:21] William Buhlman:  
-Oh, absolutely. It's that's one of the big questions, and I think my very presence here today is evidence that it is. My first out-of-body experiences in 1972.
+Oh, absolutely. It's that's one of the big questions, and I think my very presence here today is evidence that it is. My first out-of-body experience was in 1972.
 
 [01:35:33] Art Bell:  
 Really?

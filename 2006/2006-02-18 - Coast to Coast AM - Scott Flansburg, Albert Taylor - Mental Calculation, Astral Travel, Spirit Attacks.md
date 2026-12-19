@@ -2374,7 +2374,7 @@ I'm teaching an ongoing out-of-body experience class here in Anaheim. It's calle
 Ha!
 
 [02:11:08] Albert Taylor:  
-It's every Monday at 7 p.m. It's at what's called the Learning Light Foundation, and if anybody's interested in joining, the class is quite large, but we accept new people. It's 714-533-2311. And I'm also like to mention the website for the paranormal stuff we're doing.
+It's every Monday at 7 p.m. It's at what's called the Learning Light Foundation, and if anybody's interested in joining, the class is quite large, but we accept new people. It's 714-533-2311. And I'm also- I'd like to mention the website for the paranormal stuff we're doing.
 
 [02:11:29] Art Bell:  
 Wait a minute, a lot of people are going to, you know, you give numbers and it goes right past people. Let me give it again. I heard 714-533-2311.
