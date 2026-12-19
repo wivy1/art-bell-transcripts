@@ -1691,7 +1691,7 @@ And I believe that possibly the humming was a way for you to almost distract you
 Mm-hmm.
 
 [02:29:36] Morgan Spence:  
-And that could have, if assuming this was more than quote just a dream. I don't know really if there is such a thing as just.
+And that could have, if assuming this was more than quote just a dream. I don't know really if there is such a thing as just a dream.
 
 [02:29:42] Art Bell:  
 Well, it's kind of a vocal pinching yourself, right?
@@ -1915,7 +1915,7 @@ And I think the doctor could research it and actually prove the time travel is g
 Ah.
 
 [02:47:09] Caller 12 (Don):  
-The, are you aware of the fact that people that supposedly have photographic memories as they area but history stays photographic.
+The, are you aware of the fact that people that supposedly have photographic memories as they age, their memory in every area but history stays photographic?
 
 [02:47:22] Morgan Spence:  
 No, no, I wasn't.
@@ -1924,7 +1924,10 @@ No, no, I wasn't.
 No, I was not aware of that.
 
 [02:47:27] Caller 12 (Don):  
-In every area, but history. Very interesting.
+In every area, but history.
+
+[02:47:32] Morgan Spence:  
+Very interesting.
 
 [02:47:33] Art Bell:  
 God, that's fascinating.
@@ -2026,7 +2029,10 @@ Yes.
 And they all, like there was probably seven or eight of these shadow people, and they all turned and walked away from me at the same time. And the dogs kind of scurried, like away from me for a second, and then they turned into spirits and started flying around me. And I heard this really loud screeching, piercing noise that woke me up from my sleep, and I was completely terrified. And I guess it was about a month ago. My girlfriend was watching a show on TV. She was at her parents' house, and she called me on the phone. And it was a show on sleep paralysis, and there was a woman on there that was talking about these dark entities, and they wear ankhs around their neck.
 
 [02:53:33] Art Bell:  
-And sir, we're going to have to leave line. We're woefully short on time. I very much appreciate your call, and particularly your first story. Doctor, Your ebook. You're going to have an ebook. You're writing a book, which is going to be called Shadow Beings: Reality Unveiled. It's going to be available on the net. When?
+And sir, we're going to have to leave the line. We're woefully short on time. I very much appreciate your call, and particularly your first story.
+
+[02:53:42] Art Bell:  
+Doctor, your ebook. You're going to have an ebook. You're writing a book, which is going to be called Shadow Beings: Reality Unveiled. It's going to be available on the net. When?
 
 [02:53:54] Morgan Spence:  
 On June 18th.
@@ -2044,7 +2050,13 @@ Day after my birthday.
 Oh.
 
 [02:53:59] Art Bell:  
-Interesting. Right, and then it's going to be out in paperback for him, is that correct?
+Interesting.
+
+[02:54:00] Morgan Spence:  
+All right.
+
+[02:54:01] Art Bell:  
+And then it's going to be out in paperback form, is that correct?
 
 [02:54:04] Morgan Spence:  
 Yes, I believe August.

@@ -1657,7 +1657,10 @@ I can tell you this: it is a it's a big feeling of freedom to be free from the p
 I suffered with anxiety.
 
 [01:51:28] Art Bell:  
-Wait, wait, Lucinda. That was an inappropriate manner to begin this commercial set, so we're going to have to do it again. I don't know. Ah, computers. This was the fault of this computer. Now I'm telling you, the computer is beginning to gain on me. We're we're having a little contest. My fault, computer's fault. Lately, it's been more the computer's fault than mine, and so I'm beginning to wonder about this machine. Richard Perez is here from Home Power Magazine. He's been doing this since '87, November of '87. He's got a magazine that comes out bi-monthly, and you can order it. I'll give you the 800 number, or you can get it free on the web. The whole thing is published free on the web. If you don't have the web, then obviously getting the magazine. In fact, even if you do have the web, you might want to support him. But it's free. Sounds like a really good investment either way. Richard, welcome back.
+Wait, wait, Lucinda. That was an inappropriate manner to begin this commercial set, so we're going to have to do it again. I don't know. Ah, computers. This was the fault of this computer. Now I'm telling you, the computer is beginning to gain on me. We're we're having a little contest. My fault, computer's fault. Lately, it's been more the computer's fault than mine, and so I'm beginning to wonder about this machine. Richard Perez is here from Home Power Magazine. He's been doing this since '87, November of '87. He's got a magazine that comes out bi-monthly, and you can order it. I'll give you the 800 number, or you can get it free on the web. The whole thing is published free on the web. If you don't have the web, then obviously getting the magazine. In fact, even if you do have the web, you might want to support them. But it's free. Sounds like a really good investment either way.
+
+[01:52:33] Art Bell:  
+Richard, welcome back.
 
 [01:52:34] Richard Perez:  
 Thank you, Art.
@@ -1933,7 +1936,7 @@ Oh, look at all these sodium vapor lights they'll put up in your backyard for al
 There, that's true. Actually, I hate those things.
 
 [02:08:02] Richard Perez:  
-Oh, why?
+So do I.
 
 [02:08:03] Art Bell:  
 And if ever there was a likely candidate for target practice, in my mind, it's those damn sodium vapor lights.
@@ -2032,7 +2035,7 @@ Right?
 Is the answer to that. So for that, you would begin to need batteries of some description.
 
 [02:19:08] Caller 13 (Kelly):  
-Right? But I can handle that. This is more like for an emergency thing or something. I originally thought of it.
+Right? But I can handle that. This is more like for an emergency thing or something I originally thought of before.
 
 [02:19:13] Art Bell:  
 Okay, okay. But the answer to the question is a solid yes. Of course, you can take the output of a solar panel or an array, and you can directly go through an inverter and produce power on the other end. Sure, it's not a very efficient way to do it. The efficient way to do it is to store the excess energy you use, as was carefully explained to you over the last couple of hours, wherever it comes from. First-time caller line, you're on the air. Hi.

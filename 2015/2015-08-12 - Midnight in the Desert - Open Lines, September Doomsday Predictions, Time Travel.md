@@ -14,6 +14,7 @@ So, look, it's open lines coming up. I'll have to dig out which line I really wa
 
 You may also Skype up, as it were, if you have a computer or you have a cell phone, either Apple or Android. I'm an Apple guy over here. Then you can call us. Just put in, open up your iPhone and initiate a new contact and put in MITD51. You don't have to actually call, or you can MITD51, and then hereafter it will be in your contact list, and you can just turn on Skype on your phone and hit MITD51, and you'll get through. Let it ring until it's answered. If I don't answer, then try again. Keep trying until you get through. Now, outside of North, that number I gave you is for North America: America and Canada. Outside of those areas, rest of the world, it's MITD55. That's MITD as Midnight in the Desert, 55. MITD55. We love Skype calls because they sound so good. So, what I would like to do now is take a brief break, and when I come back, I'm going to sort of take your temperature. All right. So once again, our guest tonight, Andrew Basiago. I believe that is correct. Basiago? Yes, it is correct. Basiago. Unable to be here because of multiple sound failures. Too much hum on Skype when I called him, and then the backup phone was a cell phone, and of course we don't do that. That's just looking for nuclear problems. But what we are going to probably talk about tonight, although when I, you know, all these lines are blinking, I don't know what awaits. Truly, I don't. But I'm thinking that you're going to comment on this mass consciousness deal going on on the internet, going on, I guess around the country, and I do give credence to it. I sure do. I think we are like now. What would I compare it to? Like I don't know, some animal perched delicately in the forest with a cougar coming up behind it on soft paws, and then at the last minute, it turns and it knows that it's about to be dinner. Not a very good picture to draw, but that's kind of what I'm getting out of this internet buzz out there.
 
+[00:14:05] Art Bell:  
 Let's start by going to the islands, all the way out to the islands to Hilo, Hawaii. Hello, hello, Hilo. I think I've done it right. Yes, I have. Hello, Hilo. Hilo, Hilo, are you there? Let's try it again. Ah, now you're there. Hello.
 
 [00:14:24] Caller 1:  
@@ -35,7 +36,7 @@ Yeah, we got a storm coming our way.
 Oh. You mean like a hurricane?
 
 [00:14:40] Caller 1:  
-No, not the hurricane. It went up to a Category 4 at one point. Right. Oh.
+It was a hurricane. It went up to a Category 4 at one point. Right. Oh.
 
 [00:14:45] Art Bell:  
 Oh, oh, not good. Not good.
@@ -376,7 +377,10 @@ You mean the world government, like taking over?
 No, I mean like all the different world governments. How things are kind of changing around the world, and you know, it's kind of something in the air. You know, it's something that it's hard to really put into words. You just kind of feel it.
 
 [00:29:47] Art Bell:  
-All right, it's the best way you just said it. Something in the air. Thank you very much for the call. Yeah. Okay. I, you know, I can buy that. Something in the air says it as well as anything else, right? You feel something you don't quite know what it is, but it's kind of eerie and a little chilling. Yeah, I'm so down with that. All right, let's go to a time traveler. Now, this is a gentleman. I will not tell you where he's calling from, though I can see it if it's true. Of course, you can fake that kind of thing. He has been sending me messages on Facebook, and I told him next time we have open lines, call in. Tell us you're a time traveler. Are you a time traveler? Hello, sir. Wait a minute. Make sure you're on the air. There you are. Are you a time traveler?
+All right, it's the best way you just said it. Something in the air. Thank you very much for the call. Yeah. Okay. I, you know, I can buy that. Something in the air says it as well as anything else, right? You feel something you don't quite know what it is, but it's kind of eerie and a little chilling. Yeah, I'm so down with that. All right, let's go to a time traveler. Now, this is a gentleman. I will not tell you where he's calling from, though I can see it if it's true. Of course, you can fake that kind of thing. He has been sending me messages on Facebook, and I told him next time we have open lines, call in. Tell us you're a time traveler.
+
+[00:30:33] Art Bell:  
+Are you a time traveler? Hello, sir. Wait a minute. Make sure you're on the air. There you are. Are you a time traveler?
 
 [00:30:42] Caller 5:  
 Yes, sir.
@@ -961,7 +965,10 @@ Jay.
 Yeah.
 
 [00:51:36] Art Bell:  
-Jay, the time traveler from Australia. Jay, thank you for the call. I do appreciate it, and actually, you sounded pretty good, frankly. I kind of like that one. I don't know why. You get a sense about these things. Some of them, you know, I'm going. He sounded well for an Aussie, pretty normal. That's the best way to put it, huh? Hello there on Skype. No, I guess you're not on the air. This poor person gave up just before I went. Here she is. I believe it's Amanda. Hello, Amanda.
+Jay, the time traveler from Australia. Jay, thank you for the call. I do appreciate it, and actually, you sounded pretty good, frankly. I kind of like that one. I don't know why. You get a sense about these things. Some of them, you know, I'm going. He sounded well for an Aussie, pretty normal. That's the best way to put it, huh? Hello there on Skype. No, I guess you're not on the air. This poor person gave up just before I went.
+
+[00:52:06] Art Bell:  
+Here she is. I believe it's Amanda. Hello, Amanda.
 
 [00:52:11] Caller 8:  
 How you doing?
@@ -1204,7 +1211,10 @@ Astounding. Thank you so very much for the call.
 My pleasure. Art, be well.
 
 [00:59:32] Art Bell:  
-Take care. You be well too. All the way from Switzerland. What a world. Here we go. Sean on Skype. You're on the air. Hi, Sean. Attention, Sean.
+Take care. You be well too. All the way from Switzerland. What a world.
+
+[00:59:37] Art Bell:  
+Here we go. Sean on Skype. You're on the air. Hi, Sean. Attention, Sean.
 
 [00:59:45] Caller 10 (Sean):  
 Is it? Yes. Art Bell?
@@ -1587,7 +1597,10 @@ It is cool beyond belief, isn't it?
 It is. Yeah, it's really nice.
 
 [01:15:36] Art Bell:  
-Yeah. What? Thank you very much for the call. What? He's right. What we're doing is state of the art through and through. People are working. You wouldn't believe how we're working. We're working on the audio. We're working on the audio for the playback shows. We're working on the RSS feed. We're doing all of this at once. It is a very high tech network being put together by people who truly know what they're doing, with an awful lot of help from some good people over at BellGab. I mean, it's going very, very well. And if you have not yet seen the RSS feed, so called, on your podcast player, it's incredible. I mean, even me, I had never seen it. I put it on my iPhone 6, and I almost dropped over. It was so cool. That's all I can tell you. You've got to give it a try. And by the way, if you're not a time traveler yet, and by that I mean with our program, get with it. The price goes up August 20, and so you can still get in as a time traveler. And you want to do it now before the price increase, because if you become a time traveler now, then you are frozen, grandfathered in at five bucks. So it's really, really, really a good deal. I just I can't recommend it enough, and you need to do it now before the 20th, before the price goes up. Let us go to Pete. Hello, Pete.
+Yeah. What? Thank you very much for the call. What? He's right. What we're doing is state of the art through and through. People are working. You wouldn't believe how we're working. We're working on the audio. We're working on the audio for the playback shows. We're working on the RSS feed. We're doing all of this at once. It is a very high tech network being put together by people who truly know what they're doing, with an awful lot of help from some good people over at BellGab. I mean, it's going very, very well. And if you have not yet seen the RSS feed, so called, on your podcast player, it's incredible. I mean, even me, I had never seen it. I put it on my iPhone 6, and I almost dropped over. It was so cool. That's all I can tell you. You've got to give it a try. And by the way, if you're not a time traveler yet, and by that I mean with our program, get with it. The price goes up August 20, and so you can still get in as a time traveler. And you want to do it now before the price increase, because if you become a time traveler now, then you are frozen, grandfathered in at five bucks. So it's really, really, really a good deal. I just I can't recommend it enough, and you need to do it now before the 20th, before the price goes up.
+
+[01:17:07] Art Bell:  
+Let us go to Pete. Hello, Pete.
 
 [01:17:11] Caller 14 (Pete):  
 Hey, Art.
@@ -1743,7 +1756,10 @@ I do know other talk show hosts who sound like they do that, and you know sort o
 Well, what I like about it is you know it's basically you know meditation with self-guided affirmations, and I find it works extremely well for. I use it for stress relief. I work in a very stressful job, and it just does wonders for stress relief. There's another topic I love to listen to on Power of Now. It just helps me embrace the moment, and I find that it just does wonders for me, and it's drug free. And the reason I thought it would be an interesting topic is if you could ever find someone who does self-hypnosis, but maybe does some of the cool stuff. Let's say someone who has does self-hypnosis to get you to have an out-of-body experience, or self-hypnosis to go back to a previous life, and maybe they might even sell tapes or have them for free. It would be really interesting, and then guess you know us as viewers could check that stuff out, try it, report experiences. That kind of angle I just think would be interesting. As a
 
 [01:25:07] Art Bell:  
-How about hypnosis for nicotine quitting? See, that'd be all right. I do all right. Thank you very much for the call. That's what I would go for. I have gone from, let me see, cigarettes, which I dearly love and miss, to the gum, which was okay. Then to electronic cigarettes, and then to the little lozenges. They have this new lozenge that you can get. You just put it in the corner of your mouth. None of those, and the patch. Let's not forget the patch. So I have tried them all, and I sort of stick with what I can. But I am still hooked. My advice to you is: don't smoke. Don't ever smoke. Don't start. It gets you very quickly. And I'd be willing to try hypnosis. Nobody has ever successfully hypnotized me. I have tried, by the way. Jeffrey, I believe it is. Hello. Hello, Jeffrey. Oh, gee, you're going to miss your chance, Jeffrey. So many people calling. Ah, well, that's life. Ciao, brother. Let's go with Scott. Hello, Scott.
+How about hypnosis for nicotine quitting? See, that'd be all right. I do all right. Thank you very much for the call. That's what I would go for. I have gone from, let me see, cigarettes, which I dearly love and miss, to the gum, which was okay. Then to electronic cigarettes, and then to the little lozenges. They have this new lozenge that you can get. You just put it in the corner of your mouth. None of those, and the patch. Let's not forget the patch. So I have tried them all, and I sort of stick with what I can. But I am still hooked. My advice to you is: don't smoke. Don't ever smoke. Don't start. It gets you very quickly. And I'd be willing to try hypnosis. Nobody has ever successfully hypnotized me. I have tried, by the way. Jeffrey, I believe it is. Hello. Hello, Jeffrey. Oh, gee, you're going to miss your chance, Jeffrey. So many people calling. Ah, well, that's life. Ciao, brother.
+
+[01:26:27] Art Bell:  
+Let's go with Scott. Hello, Scott.
 
 [01:26:30] Caller 16 (Scott):  
 Oh.
@@ -1857,7 +1873,10 @@ All right, all right. Here, listen. We're coming to the end of this hour, and I'
 Cool. I recommend Nir Shaviv, astrophysicist from the University of Jerusalem.
 
 [01:31:26] Art Bell:  
-Huh. I'll keep that name in mind. Thank you very much for the call. And stay tuned, everybody, because there is going to be a lot about that. All right, going to Michelle out there somewhere or another. Hello, Michelle.
+Huh. I'll keep that name in mind. Thank you very much for the call. And stay tuned, everybody, because there is going to be a lot about that.
+
+[01:31:34] Art Bell:  
+All right, going to Michelle out there somewhere or another. Hello, Michelle.
 
 [01:31:40] Caller 17 (Michelle):  
 Hello. How are you?
@@ -2247,7 +2266,10 @@ Well, now you-you sound. You sound hesitant.
 Because it's a really strange experience, and no one, people don't usually believe this sort of thing.
 
 [01:48:40] Art Bell:  
-Okay, I'm over time for a break. Hold on, I'll bring you back. I am Art Bell, and this is Midnight in the Desert. Now check this out before I go back to April. From John, it says Art, the lady in Japan was incorrect. If she was, she's going to be twice embarrassed. The Tony Hawk hoverboard thing was later acknowledged as a hoax. The Lexus hoverboard is real. It uses magnets and requires a metallic surface. Oh no! Could she have been wrong twice? Could the time traveler have been right? Speaking of which, April claims to be a time traveler. April, you're back on.
+Okay, I'm over time for a break. Hold on, I'll bring you back. I am Art Bell, and this is Midnight in the Desert. Now check this out before I go back to April. From John, it says Art, the lady in Japan was incorrect. If she was, she's going to be twice embarrassed. The Tony Hawk hoverboard thing was later acknowledged as a hoax. The Lexus hoverboard is real. It uses magnets and requires a metallic surface. Oh no! Could she have been wrong twice? Could the time traveler have been right?
+
+[01:49:18] Art Bell:  
+Speaking of which, April claims to be a time traveler. April, you're back on.
 
 [01:49:23] Caller 20 (April):  
 Oh, hello.
@@ -2423,7 +2445,10 @@ Dark Matter News. I'm Leo Ashcraft. Reports this year from Chile described a wom
 A castle mysteriously crumbles in Scotland. Did ghosts cause this castle to collapse? Called Scotland's most haunted site, paranormal experts are blaming spirits who were angry that it was about to be turned into apartments. Historic Birkwood Castle in Lanarkshire was formerly used as a psychiatric hospital and is considered among paranormal circles to be one of the UK's most haunted places. The dilapidated buildings on the 86-acre estate, which dates back to 1860, are currently being renovated as part of a multi-million-dollar project to convert it into a boutique hotel and luxury housing. But the plans have been thrown into jeopardy after parts of the building fell down, collapsing with such force that nearby residents reported hearing an explosion. Local paranormal experts have now suggested that the partial collapse of the Gothic mansion is linked to the reported ghost activity on site. One local resident believes the ghosts might have forced the wall to fall because they were being evicted from their home. According to local folklore, the imposing property is home to the ghosts of the former patients who were treated at the hospital. A number of people have reported supernatural occurrences at that castle, including the sighting of a cigar-smoking spook and the spirit of a man stabbed through the throat. There are also rumors of strange smells, lights turning themselves off, and the sound of mysterious footsteps tramping up and down the empty corridors. Among the paranormal inhabitants, a boy called Michael is believed to stalk the grand spiral staircase where he fell and died. A young girl's voice has been reported crying and singing within empty rooms in other parts of the castle, and it has been claimed that the figure of a doctor who suffered a heart attack and died while working at the hospital has been seen at the huge sash windows. In 2013, Ghost Hunters Glasgow paranormal investigations filmed an episode of their series Haunted Planet TV there, and said it was one of the most active locations in which they had filmed. The castle closed as a hospital in 2002, but plans were announced last year to bring it back to life as part of a $50 million project by property tycoons Chris Naylor and Joe Lloyd. The developers want to regenerate the estate with the castle as a focal point. They hope to finish the work, which would include a luxury hotel and apartments, by April 2016. I'm Leo Ashcraft for Dark Matter News.
 
 [01:59:19] Art Bell:  
-This is the first night, ladies and gentlemen, that my Skype, three times, mind you, three times already, has just thrown up its little Skype hands and said, "Program quits. I've had enough." I have so many names over the screen that it just goes. So I'm forced to restart it, and if that blows anybody out of here, I'm really, really sorry about that. People, obviously, who are ringing when that happens, Skype was probably not designed to have you know scores of people calling it at the same time, if not more. Where was I? I was in London. Hello.
+This is the first night, ladies and gentlemen, that my Skype, three times, mind you, three times already, has just thrown up its little Skype hands and said, "Program quits. I've had enough." I have so many names over the screen that it just goes. So I'm forced to restart it, and if that blows anybody out of here, I'm really, really sorry about that. People, obviously, who are ringing when that happens, Skype was probably not designed to have you know scores of people calling it at the same time, if not more.
+
+[01:59:56] Art Bell:  
+Where was I? I was in London. Hello.
 
 [01:59:58] Caller 22 (Nicholas):  
 Hey, Art.
@@ -2483,7 +2508,10 @@ Uh huh. What do you think the world would be like, and the United States, if he 
 I think it would be a crazy place. I think he'd be. He'd give him the nuclear button. He'd press it just to see what would happen if he did it.
 
 [02:02:46] Art Bell:  
-Well, listen, my friend. Thank you so very, very much for the call. And I've got high hopes for September, but I'm worried. After listening to all of you, I'm now officially worried. I knew that you know there was something cooking here, but I didn't know that it was that bad. So it's all over the internet. It is a sort of a mass consciousness. It may be. It may be nothing. It may be people getting each other worked up. I mean, there have been a million of these things that have come along. Right? People get worried. A certain date is talked about. A certain comet goes flashing by, and people freak out. It may be that, but you can't totally ignore it. When this many people are upset about something, ignore it at your own peril-possible peril. John, you are on the air on Skype. Hi,
+Well, listen, my friend. Thank you so very, very much for the call. And I've got high hopes for September, but I'm worried. After listening to all of you, I'm now officially worried. I knew that you know there was something cooking here, but I didn't know that it was that bad. So it's all over the internet. It is a sort of a mass consciousness. It may be. It may be nothing. It may be people getting each other worked up. I mean, there have been a million of these things that have come along. Right? People get worried. A certain date is talked about. A certain comet goes flashing by, and people freak out. It may be that, but you can't totally ignore it. When this many people are upset about something, ignore it at your own peril-possible peril.
+
+[02:03:44] Art Bell:  
+John, you are on the air on Skype. Hi.
 
 [02:03:47] Caller 23 (John):  
 Hi, Art. I want to ask your opinion about something.

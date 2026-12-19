@@ -2936,7 +2936,7 @@ I'm sure they're going to be very curious in the morning to see what happened. I
 Yeah, I'm sure they will, Seth.
 
 [03:20:44] Seth Shostak:  
-Great. All right. It's actually been my pleasure. I always enjoy it.
+Great. All right. It's actually been my pleasure, and I always enjoy it.
 
 [03:20:47] Art Bell:  
 Take care, Seth.
