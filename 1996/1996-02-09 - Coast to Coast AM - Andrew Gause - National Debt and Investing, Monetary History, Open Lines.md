@@ -1872,1049 +1872,1050 @@ I'm Art Bell. This is CBC.
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:02:28] Art Bell:  
-And what you're hearing is the theme music for Dreamland. Here to remind me to promote this coming Sunday, a brand new Dreamland. Stan Johnson, author of Bigfoot Memoirs: My Life with the Sasquatch. So lo and behold, finally we've got a guest coming on Sasquatch, coming this Sunday on Dreamland. If you don't get Dreamland at your radio station, whatever it is you're listening to right now, give them a call and politely request they carry Dreamland, which is racing now toward 200 affiliates all on its own. That's how big Dreamland is getting. So I think you'll enjoy it. If you don't yet have it, politely request that your local affiliate get it. And by the way, somebody sent me a fax that said Dan Rather, both at the beginning and end of his newscast, noted that Sasquatch, Bigfoot, whatever you want to call it, has now actually been put on the endangered species list. Is that really true? Have they really done that? At any rate, we'll be talking about that Sunday. Don't miss it. News of the day, very quickly. IRA says the ceasefire is over. They said it with a huge bomb that went off in London. It went off in the underground garage of an office building at the city's east end. A hundred people injured, two of those critically. An IRA code word was used, so it does appear it is the IRA. Sinn Féin president Gerry Adams said only he was saddened at the occurrence. Prime Minister John Major called it an atrocity, and I cannot help but wonder if Bill Clinton is thinking back to his visit at the White House with Mr. Adams. And I wonder how many of those pictures we're going to see on our telly. What do you think? You think we'll see Mr. Adams with President Clinton? What do you think the White House will buy back all of that footage? The flooding continues to be a big story. Southwest Washington, Oregon, still in trouble. The rain has stopped. Some rivers continue to rise. Oregon City. Two hundred homes in Oregon City under water. I saw pictures of homes where the the water had risen to the ceiling, about a foot or two below the ceiling. Not much to come home to after that, huh? About seven hundred and fifty roads closed. I-5, I-84. Of those damaged, one in five has flood insurance. Costs too much. Pays too little. People can't afford it. A lot of people going to be out a lot of money. Portland, it looks like, has been spared, along with my affiliate there, KEX. And I must say, due to a large degree, to the wonderful people of Oregon, specifically of Portland, who came out, and pitched in, and went to work to save themselves. God really does look kindly on those who, while praying for relief, act to produce it. The other news, political politics, Iowa, Iowa caucuses are going to be Monday, and we'll have a lot to talk about, folks. It was quite a remarkable day yesterday. Steve Forbes, Mr. Flat Tax, came out looking and sounding to me like a don't lie about my record, very angry Bob Dole. That was Forbes yesterday. He may be blowing it. Forbes says he's being undermined. He was really angry by social conservatives. His staff says he's lost one fifth of his support in Iowa. This is very serious. He accused his Republican rivals of sabotage. Sabotage, saying people have been making anonymous phone calls, anonymous pamphlets are passed about, misrepresenting my position. He said on abortion, gays in the military, that kind of thing. To this, I would say, Mr. Forbes, welcome to American politics. Claims he's being demonized by the religious right. He is. It's American politics. He attacked Dole and the religious right like a pit bull. About 25 percent of people polled in Iowa have not made up their mind. So Monday is indeed going to be an interesting day. It is a must-win day for Bob Dole. It's a make-or-break day for Phil Gramm. It'll be an interesting day for Pat Buchanan. If Pat Buchanan, I'm going to say this, all right. If Pat Buchanan should happen to take Iowa. If he should happen to take the caucuses, then the miracle that the Buchanan people have been looking for will possibly have occurred, because Buchanan is going to play well in New Hampshire. If he gets past Iowa, even in second place, I tell you, it's going to be an interesting race, and Monday is going to be a very interesting day. Very interesting. What do you What do you think is going to happen if you were in Iowa and you could cast a vote? Ah, what sort of vote would you be casting on Monday? Make or break day for a lot of people, and then whoever is not made or broken by that day will certainly be in New Hampshire. So we're getting close, and I still hang on the fax that somebody sent me last this week, as a matter of fact, saying, "Art, you know what? Buchanan would make a great vice president for Dole," and I know this just absolutely rankles you Buchanan people. It's insulting. A Buchanan joining up with the compromise express Bob Dole. It, but you know what? It actually makes a lot of sense. It makes a lot of political sense. If Bob Dole comes out of Iowa in first place, which is the biggest probability, then and Buchanan makes a good showing, then I'll bet you a million dollars that the Buchanan people, the Dole people, and the Buchanan people will begin to talk. Why? Because of several reasons. It's in everybody's interests. Bob Dole is seen as a compromiser, middle of the road. Er, not much passion. Buchanan would bring the passion. Buchanan would bring the right. Buchanan would bring the religious right, the social conservatives. Probably Buchanan would bring with him the people who voted for the Little Texan. When you think about it, it's a marriage made in political heaven because Pat Buchanan, who has no previous government experience, would suddenly acquire it. And in four years, Pat Buchanan, who I do not honestly consider electable as president right now, would indeed be electable as president after being vice president. That is presuming they could beat the sitting president, and I don't presume that. But I do think such talks will take place, depending on what occurs in Iowa. So, it's getting very interesting out there. West of the Rockies, you're on the air.
-
-[02:11:07] Art Bell:  
-Hi.
-
-[02:11:07] Caller 22 (Andy):  
-Hi, this is Andy. I'm from Oregon.
-
-[02:11:09] Art Bell:  
-Hello, Andy.
-
-[02:11:09] Caller 22 (Andy):  
-I live about seven miles from Portland, where it flooded.
-
-[02:11:12] Art Bell:  
-Right. didn't flood though. Portland is safe.
-
-[02:11:15] Caller 22 (Andy):  
-I mean, where it worked flooded. I didn't mean Portland. I meant where it flooded.
-
-[02:11:19] Art Bell:  
-Oh, I see. Yes. Well, what do you want to tell us?
-
-[02:11:22] Caller 22 (Andy):  
-Oh, I want to tell you that there's no water where I am, but a couple places are flooded, a couple miles from here.
-
-[02:11:28] Art Bell:  
-There's no water.
-
-[02:11:29] Caller 22 (Andy):  
-Oh,
-
-[02:11:30] Art Bell:  
-You mean you mean you're not flooded?
-
-[02:11:31] Caller 22 (Andy):  
-Lake Oswego.
-
-[02:11:33] Art Bell:  
-Yes.
-
-[02:11:33] Caller 22 (Andy):  
-West Linn, Oregon City. I used to live there, but I just moved out here in Clackamas, and this place didn't get any water.
-
-[02:11:40] Art Bell:  
-Well, aren't you glad?
-
-[02:11:41] Caller 22 (Andy):  
-Yeah.
-
-[02:11:42] Art Bell:  
-I hit the high ground. That's good.
-
-[02:11:44] Art Bell:  
-East of the Rockies, you're on the air. Good morning.
-
-[02:11:47] Caller 23 (Jeremiah):  
-Hello there, Art. This is Jeremiah, Evans, Colorado.
-
-[02:11:50] Art Bell:  
-Jeremiah, the bullfrog. Yes.
-
-[02:11:51] Caller 23 (Jeremiah):  
-Oh yes. A couple things, sir. First, I'm glad to see that Steve Forbes is showing his true colors. I think that's going to really
-
-[02:12:00] Art Bell:  
-help. Well, he he kind. I guess he did. He reminded me. He really did, Jeremiah, of the angry Bob Dole. Of you know the don't you lie about my record. He really sounded like Bob Dole in that regard. He's got a temper. We now know.
-
-[02:12:14] Caller 23 (Jeremiah):  
-Yes. A couple things to talk about tonight. First, a question. Who sings that song? I believe you call it your quickening theme song.
-
-[02:12:22] Art Bell:  
-No, it's not. It's not a quickening theme song. You call it
-
-[02:12:25] Caller 23 (Jeremiah):  
-that one.
-
-[02:12:26] Art Bell:  
-It's the well. It is sort of the you mean the Reaper?
-
-[02:12:30] Caller 23 (Jeremiah):  
-Yeah.
-
-[02:12:30] Art Bell:  
-Ah, that's the Blue Öyster Cult, Jeremiah.
-
-[02:12:33] Caller 23 (Jeremiah):  
-Okay. All right. A couple other things here on this consumption tax.
-
-[02:12:38] Art Bell:  
-Yes.
-
-[02:12:39] Caller 23 (Jeremiah):  
-I really agree with the concept, but the thing that I don't get is a person who has like ten billion dollars. If they only eat at Burger King and whatever, they could really hoard a lot of money.
-
-[02:12:48] Art Bell:  
-Well, sure they could, but if you had ten million dollars, Jeremiah, you probably wouldn't eat at Burger King. You prob you probably eat at nice places. You would. You would consume, Jeremiah. Oh,
-
-[02:13:01] Caller 23 (Jeremiah):  
-I understand. Like I said, I really agree with the concept, but you know how this is basically just a sales tax on everything, and a real big increase in that.
-
-[02:13:09] Art Bell:  
-That's true. But I mean, it would replace, though—thank you—the income tax. That's the whole idea—and in a lot of ways, it would be the fairest of them all when you think about it. Those who consume would support those who are not consuming at that level. It would be a fair, equitable redistribution of wealth, and you know, you eventually will have trouble if you don't do that. You cannot allow wealth to become too centralized. That will eventually cause a revolution. So that is one one way that you could fairly, equitably, reasonably, in effect redistribute the wealth. It could be done, and so that too is worth considering. He was Andrew Gause was a very good, very good guest.
-
-[02:14:29] Art Bell:  
-East of the Rockies, you're on the air. Hi.
-
-[02:14:32] Caller 24 (Tillman):  
-Hi, Art.
-
-[02:14:33] Art Bell:  
-Yes.
-
-[02:14:34] Caller 24 (Tillman):  
-Glad I finally got through. It took forever.
-
-[02:14:36] Art Bell:  
-I know. Where Where are you, sir?
-
-[02:14:38] Caller 24 (Tillman):  
-I'm Clarksville, Tennessee.
-
-[02:14:39] Art Bell:  
-All right.
-
-[02:14:40] Caller 24 (Tillman):  
-My name's Tillman, and I have a couple questions. First, how much is a copy of this program?
-
-[02:14:49] Art Bell:  
-Well, it's a three-hour show, and I'm sorry, I don't have that figure for you. But if you call the 800 number, they'll give it to you.
-
-[02:14:56] Caller 24 (Tillman):  
-Okay. And also, I'm 18 years old.
-
-[02:14:58] Art Bell:  
-Right.
-
-[02:14:59] Caller 24 (Tillman):  
-And I make about $10 an hour at the job I'm at.
-
-[02:15:02] Art Bell:  
-Not bad for an 18-year-old, I'll say.
-
-[02:15:05] Caller 24 (Tillman):  
-Yeah, going to be. I'm going up to $12 an hour here in about a month.
-
-[02:15:09] Art Bell:  
-Congratulations! You're doing very well.
-
-[02:15:12] Caller 24 (Tillman):  
-Thank you. I was wondering if you could tell me, or maybe some of your callers could help me out on how to invest some of my extra money.
-
-[02:15:20] Art Bell:  
-I would send it directly to me. No, I, I, we don't give out that kind of advice, frankly. The general advice dispensed by our guest was to buy tangibles, and I'm, you know, I'm, I'm, I'm fairly comfortable with that. I don't know. I'm very thoughtful about investments myself, and I think he is right. If you look at what's dead ahead, and I view it as dead ahead, tangibles do make the most sense. They won't necessarily earn you a lot of money, but they might keep you going if what he believes is coming comes. And I, I'm afraid that I also believe it. I've been saying it for a couple of years now, several years.
-
-[02:16:09] Caller 24 (Tillman):  
-Yeah, I plan on calling his number to get his free information is for booklets that he has.
-
-[02:16:15] Art Bell:  
-Nothing to lose.
-
-[02:16:17] Caller 24 (Tillman):  
-Yeah, and I have another question too. Last night I heard on the show you was talking about your book, and you said that callers of the limited edition of a thousand.
-
-[02:16:27] Art Bell:  
-Yes.
-
-[02:16:28] Caller 24 (Tillman):  
-The callers that aren't going to be able to make it on the trip.
-
-[02:16:31] Art Bell:  
-I'll tell you what I'll do. I'm ready to make an announcement about that, and so after the break at the bottom of the hour, I will announce what I have to say about this special edition. Okay.
-
-[02:16:42] Caller 24 (Tillman):  
-Okay. Yeah, I was wondering because you did say yesterday.
-
-[02:16:44] Art Bell:  
-I did. I. But I. I didn't tell the whole story, and after the break here, I'll tell the rest of the story. Okay.
-
-[02:16:52] Caller 24 (Tillman):  
-All right. Thank you very much.
-
-[02:16:53] Art Bell:  
-All right. Stay right there, and I will indeed blow it all out right after the bottom of the hour break, this is CBC.
-
-[02:17:32] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
-
-[02:17:57] Art Bell:  
-All right, here I am again.
-
-[02:17:59] Art Bell:  
-Wild card line, you're on the air. Hi.
-
-[02:18:01] Caller 25:  
-Radio Free America.
-
-[02:18:02] Art Bell:  
-Well, good morning.
-
-[02:18:02] Caller 25:  
-Morning, Art. White House plan to groom S&L witness. Beverly Bassett Schaffer, the
-
-[02:18:10] Art Bell:  
-Former
-
-[02:18:10] Caller 25:  
-Arkansas Securities Commissioner,
-
-[02:18:12] Art Bell:  
-Right,
-
-[02:18:12] Caller 25:  
-Approved a proposed stock sale designed to keep Madison Guaranty Savings & Loan afloat. Republican critics have suggested that Hillary Clinton, then the first lady of Arkansas as well as an attorney for Madison, used undue influence. And then it goes on to say, important and if we blank expletive this up, we're done. I'd say that someone's trying to strong arm Miss Bassett into lying for the first lady.
-
-[02:18:40] Art Bell:  
-Well, that could be. There's an awful lot of rickety walls getting ready to fall in on the White House. I'll tell you what, though. I'll bet you. I'll bet you they managed to hold most of this off until after the election. Want a bet?
-
-[02:18:55] Caller 25:  
-I don't think so. I tell you what, they've got Garen now. I mean, this popped out of nowhere after it's been subpoenaed for two years and icky's.
-
-[02:19:05] Art Bell:  
-I know, I know.
-
-[02:19:06] Caller 25:  
-Complicated, I know. I think that they're going down.
-
-[02:19:10] Art Bell:  
-Do not underestimate the power of delay.
-
-[02:19:14] Caller 25:  
-Yeah, but this this story ran national. It just it didn't just pop up in the Washington Times. It ran national, so I keep an eye on this thing. I think they're I think they're going to get him.
-
-[02:19:23] Art Bell:  
-I'll do it, sir. Thank you. Well, maybe maybe not. If I were a bet man, other than on football, I would put my money on his being able to delay any real difficulties until after the election. That's where my money would go because I know the power can be wielded from the White House, not to necessarily forestall something forever, but to keep it buried past a certain date. Remarkable things can be done. God, I'm getting so cynical. First time caller line, you're on the air.
-
-[02:20:02] Art Bell:  
-Hi.
-
-[02:20:03] Caller 26 (John):  
-Morning, Art.
-
-[02:20:03] Art Bell:  
-Good morning to you.
-
-[02:20:05] Caller 26 (John):  
-Never believe I got through. This is John from Dane, Wisconsin.
-
-[02:20:07] Art Bell:  
-Well, you're through.
-
-[02:20:08] Caller 26 (John):  
-Well, great. I had a quick question about Vidian for you.
-
-[02:20:11] Art Bell:  
-All right.
-
-[02:20:12] Caller 26 (John):  
-Are they going to produce an OS/2 version of that software? Do you know?
-
-[02:20:17] Art Bell:  
-That's a good question. And I don't have a good answer. So.
-
-[02:20:22] Caller 26 (John):  
-Well, you can put put a bug in their ear for us. I use OS/2, and I OS/2 Warp with, and it has Windows in it. But unfortunately, the version I sell right now, I can't use it because it doesn't have some of the drivers from Windows in it.
-
-[02:20:36] Art Bell:  
-Correct. Gee, there ought to be a way to get around that.
-
-[02:20:39] Caller 26 (John):  
-Okay, well, maybe I'll look into it and I'll get back to you.
-
-[02:20:41] Art Bell:  
-All right, thanks
-
-[02:20:41] Caller 26 (John):  
-Thanks a lot, Art.
-
-[02:20:42] Art Bell:  
-Take care. There ought to be a way to get those drivers in there. Wildcard line, you're on the air. Hi.
-
-[02:20:47] Caller 27 (Jim):  
-Hi, Art. How you doing?
-
-[02:20:48] Art Bell:  
-Okay.
-
-[02:20:48] Caller 27 (Jim):  
-This might be a tough call.
-
-[02:20:50] Art Bell:  
-Well, I I get a lot of tough calls.
-
-[02:20:52] Caller 27 (Jim):  
-Well, I hope this is one of them.
-
-[02:20:54] Art Bell:  
-All right.
-
-[02:20:54] Caller 27 (Jim):  
-Jim from Mission Hills. I called you a few nights ago, and I was drunk.
-
-[02:20:57] Art Bell:  
-Oh, were you?
-
-[02:20:58] Caller 27 (Jim):  
-Yeah, I was. I brought up something about why doesn't one of the Republican candidates, given there's this Contract with America that that Newt's pushing, why doesn't someone come to the fore? But anyway, I didn't call about that. I called about your guest tonight.
-
-[02:21:16] Art Bell:  
-Yes. Uh huh. Sure.
-
-[02:21:18] Caller 27 (Jim):  
-What possessed you to put that man
-
-[02:21:21] Art Bell:  
-on? Trying to get information. What possessed me to put him on? I think
-
-[02:21:26] Caller 27 (Jim):  
-he was he was a scaremonger.
-
-[02:21:27] Art Bell:  
-No, he wasn't. No, he isn't. And I happen to believe what he said is absolutely dead on.
-
-[02:21:32] Caller 27 (Jim):  
-What? We're going to have to, you know, start spending gold. You know, that's the only thing of value in in Paris era.
-
-[02:21:38] Art Bell:  
-No, and that isn't what he said.
-
-[02:21:40] Caller 27 (Jim):  
-I didn't hear a whole lot.
-
-[02:21:42] Art Bell:  
-Oh, it's obvious.
-
-[02:21:43] Caller 27 (Jim):  
-Well, I heard his eight hundred number.
-
-[02:21:45] Art Bell:  
-Yup.
-
-[02:21:47] Caller 27 (Jim):  
-Yeah. And it's
-
-[02:21:47] Art Bell:  
-he is in no he is he is in no way connected to us or our sponsors or anybody else.
-
-[02:21:53] Caller 27 (Jim):  
-Yeah, but he's selling gold.
-
-[02:21:54] Art Bell:  
-He probably is. Yes.
-
-[02:21:56] Caller 27 (Jim):  
-Of course he is.
-
-[02:21:57] Art Bell:  
-And I have I have North American Trading, which is my sponsor and sells gold.
-
-[02:22:01] Caller 27 (Jim):  
-I know they do.
-
-[02:22:02] Art Bell:  
-A lot of people sell gold. Yeah,
-
-[02:22:04] Caller 27 (Jim):  
-but gold is only suppose. Well, I shouldn't say this. I'm a CPA.
-
-[02:22:09] Unknown Speaker 6 (recording):  
-Call the Wild Card Lines, area 702-727-1295.
-
-[02:22:15] Art Bell:  
-Well, all right now, you know, sir, I've got to ask you something. I don't mind taking a tough call. All right, I don't mind taking a tough call. Thank you. But either A, you are drunk again, or B, you're not aware that you can't use that kind of language on the radio. I don't know which it is. You tell me.
-
-[02:22:32] Caller 27 (Jim):  
-I be honest with you, I felt that that I'm
-
-[02:22:36] Art Bell:  
-asking you: Are you drunk, or are you simply not aware that you can't use four-letter words on the air?
-
-[02:22:42] Caller 27 (Jim):  
-No, I was actually angry that the man was stirring up, you know, fright out there in America. I was. That's what I was afraid of, and that's what I was concerned about.
-
-[02:22:54] Art Bell:  
-I see. Well, I'm going to try it one more time, and then if you don't answer, I'm going to hang up on you.
-
-[02:23:00] Caller 27 (Jim):  
-Okay.
-
-[02:23:00] Art Bell:  
-My question is, you're not
-
-[02:23:02] Caller 27 (Jim):  
-drunk.
-
-[02:23:02] Art Bell:  
-You're not drunk.
-
-[02:23:03] Caller 27 (Jim):  
-No.
-
-[02:23:04] Art Bell:  
-So then, are you aware that there are ways to say things without using the S word or the F word?
-
-[02:23:10] Caller 27 (Jim):  
-Yes, I am.
-
-[02:23:11] Art Bell:  
-You are. Well, then, can you manage to do that when you call me?
-
-[02:23:15] Caller 27 (Jim):  
-Yes, Art. I can. Yes, I can. I actually, I was, I was. At times, I use that word.
-
-[02:23:23] Art Bell:  
-No, I don't care where you use it, sir. You can use it all day long. You can call your wife those names, but you can't come on.
-
-[02:23:30] Caller 27 (Jim):  
-I would never consider doing that.
-
-[02:23:31] Art Bell:  
-Well, then, then don't. Then, then please don't consider coming on the air and insulting all of us by doing it.
-
-[02:23:39] Caller 27 (Jim):  
-I understand. I'm sorry.
-
-[02:23:40] Art Bell:  
-All right. Thank you very much for the call, and frankly, when somebody uses language like he just used, it completely destroys whatever whatever point he was trying to make. Besides, he was absolutely wrong, and as far as I'm concerned, Andrew Gause is absolutely right. And it's not just Andrew Gause; anybody who sits down and does a little number crunching and looks at what's coming is bound, absolutely bound, and determined to come to the same conclusion. If you don't, you can't count. West of the Rockies, you're on the air. Hi,
-
-[02:24:19] Caller 28 (Phil):  
-Art. My name is Phil in Oregon City.
-
-[02:24:21] Art Bell:  
-Hi, Phil.
-
-[02:24:22] Caller 28 (Phil):  
-How you doing?
-
-[02:24:23] Art Bell:  
-You're in Oregon City. Isn't that one of the really totally flooded out?
-
-[02:24:27] Caller 28 (Phil):  
-I wanted to I wanted to let you know something. Don't be misled into thinking that Portland didn't flood. What happened was the waterfront didn't flood. That's where everybody was building up the wall.
-
-[02:24:37] Art Bell:  
-Well, I know, but it had the river actually spilled over the wall, sir?
-
-[02:24:40] Caller 28 (Phil):  
-Well, in different places it actually did, but not down not down at the at the Tom McCall waterfront.
-
-[02:24:47] Art Bell:  
-In other words, it didn't flood city center.
-
-[02:24:49] Caller 28 (Phil):  
-Well, one side of it it did, and and kind of the northeast side pretty bad. But but downtown Portland proper was was spared. Yeah, right. It was lucky. There was quite a quite a thing going on there, and
-
-[02:25:03] Art Bell:  
-The Oregon Convention Center, I take it, is intact.
-
-[02:25:06] Caller 28 (Phil):  
-Oh, it's beautiful. Right, right up next to the Rose Garden.
-
-[02:25:09] Art Bell:  
-Ah, good. All right.
-
-[02:25:10] Caller 28 (Phil):  
-Yeah, it's high and dry. You're going to like it there. It's a real beautiful building, big glass colosseums. It's really nice.
-
-[02:25:15] Art Bell:  
-Okay. And
-
-[02:25:16] Caller 28 (Phil):  
-anybody that doesn't invest in gold is a fool.
-
-[02:25:19] Art Bell:  
-Yeah, I know.
-
-[02:25:20] Caller 28 (Phil):  
-So, okay, my two cents worth.
-
-[02:25:22] Art Bell:  
-Thank you, my friend. Look, anybody who goes and takes all of their money and puts it in gold is a fool. Anybody who doesn't recognize the tangibles, and that's what he was preaching, are going to be very, very important, and that any portfolio should contain some percentage of tangibles, whether it's gold, silver, food, guns, tangibles, things, is not a very safe portfolio at all. So, Mr. Gause was correct, and this last caller was correct as well, and so am I. Okay, east of the Rockies, you're on the air. Hi. Hello. West of the Rockies, you're on the air. Good morning.
-
-[02:26:13] Caller 29:  
-Good morning, Art.
-
-[02:26:14] Art Bell:  
-Hi.
-
-[02:26:14] Caller 29:  
-The Washington and Oregon flood sure is devastating, ain't it?
-
-[02:26:19] Art Bell:  
-Yes, it is.
-
-[02:26:20] Caller 29:  
-Yeah, I got an idea of how they can prevent a future catastrophe like that.
-
-[02:26:26] Art Bell:  
-How, how would you suggest it would be done?
-
-[02:26:30] Caller 29:  
-They, they, and.
-
-[02:26:31] Art Bell:  
-Sir, you've got your radio on in the background. Would you turn that off for us, please?
-
-[02:26:36] Caller 29:  
-Then the other states.
-
-[02:26:39] Art Bell:  
-Well, bye. Still had his radio on.
-
-[02:26:41] Art Bell:  
-Wildcard line, you're on the air.
-
-[02:26:43] Caller 30 (Rittmeister Gerhard):  
-Good morning, Rittmeister Gerhard in Oakland, California.
-
-[02:26:47] Art Bell:  
-Good morning.
-
-[02:26:48] Caller 30 (Rittmeister Gerhard):  
-I have to agree with Mr. Radio Free America that Bill Clinton's bodies are digging themselves out of the ground as we speak, and they're going to close in.
-
-[02:26:58] Art Bell:  
-I'm not going to be willing to put up with a repeat of yesterday, Rittmeister.
-
-[02:27:03] Caller 30 (Rittmeister Gerhard):  
-R I T T. Now I won't attempt to explain to you what I tried to explain to you yesterday. I'll send that to you in a letter.
-
-[02:27:12] Art Bell:  
-Okay, that's fine.
-
-[02:27:13] Caller 30 (Rittmeister Gerhard):  
-That's history.
-
-[02:27:14] Art Bell:  
-That's fine.
-
-[02:27:15] Caller 30 (Rittmeister Gerhard):  
-I'll explain history
-
-[02:27:17] Art Bell:  
-To you. Be sure be sure in the letter to supply me with the proof of the allegations you're talking about. Okay.
-
-[02:27:22] Caller 30 (Rittmeister Gerhard):  
-No problem.
-
-[02:27:23] Art Bell:  
-I'll look forward to that.
-
-[02:27:24] Caller 30 (Rittmeister Gerhard):  
-Now, Mr. Clinton is unre-electable. He was elected with 43% of the popular vote. Correct. And that was before the damage that he did with NAFTA, GATT, the Brady Bill, all these dead Americans coming back from overseas and all these various countries where we had.
-
-[02:27:44] Art Bell:  
-Well, Mr. Mr. Meister. One one little question.
-
-[02:27:48] Caller 30 (Rittmeister Gerhard):  
-Yeah.
-
-[02:27:49] Art Bell:  
-You say not electable. Unre
-
-[02:27:51] Caller 30 (Rittmeister Gerhard):  
-Electable.
-
-[02:27:52] Art Bell:  
-Whatever, Mister Meister. All the polls show that no matter which Republican candidate you pit against Bill Clinton, Bill Clinton wins. So, what do you mean?
-
-[02:28:03] Caller 30 (Rittmeister Gerhard):  
-Well, what I mean is these polls are full of it. I mean, it's like their polls are all. These polls might as well be selling, you know, phony angel photographs and Bigfoot howls and silliness like that. We're talking politics here. I have yet to be wrong on politics.
-
-[02:28:23] Art Bell:  
-Well, I don't know your record, so I can't really verify that. It's like saying
-
-[02:28:30] Caller 30 (Rittmeister Gerhard):  
-Bill Clinton.
-
-[02:28:30] Art Bell:  
-Every time I step up to the bat, I hit a home run. Bill
-
-[02:28:34] Caller 30 (Rittmeister Gerhard):  
-Clinton is damaged goods and just how damaged he is.
-
-[02:28:38] Art Bell:  
-Yeah, but that's in my. You see, see, that's in Meister's mind. And oh,
-
-[02:28:43] Caller 30 (Rittmeister Gerhard):  
-It's not, sir. It is in the public's mind.
-
-[02:28:45] Art Bell:  
-Well, okay. Well, see, you know, end of conversation. The public's mind is revealed reasonably accurately in the polls. Now, I'm not saying I like them. I'm just saying that I believe them. And Mr. Meister, you choose to say they are all baloney. As you seem to suggest, much else is baloney. For example, for example, my angel picture. I think not. I think it's a damn good one. And as far as my Yeti yell is concerned, I'd hold on to that like gold. Anyway, the polls do say that. That doesn't mean he's going to be reelected, but it flies in the face of what you just told us.
-
-Listen, do you have pain, people? This, of course, is Cusco. One of these days, that's going to be one of my trips. I'm going to go down to a place called Cusco, Peru. Maybe we'll make that one of our one of our trips in the future. Anyway, that's the story of Higher Octave. I'm Art Bell. This is CBC.
-
-[02:30:52] Ross Mitchell (recording):  
-Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
-
-[02:31:15] Art Bell:  
 It is.
 
-[02:31:16] Art Bell:  
+[02:02:29] Art Bell:  
 I'm Art Bell. Good, good morning, everybody. It is, it's good to be here.
 
-[02:31:24] Art Bell:  
+[02:02:37] Art Bell:  
 Isn't it? Nice music. Anyway, I guess that there was there's been a problem in Los Angeles with power, and I know this because my fax machine lit up like a Christmas tree. People telling me that KABC had gone off the air. One faxer saying that his three radios had lost it, and that was following some sort of power dip or surge or something. And indeed, there has been some sort of power problem. So if you're in L.A., you might let us know what happened to you. I believe KABC is back upon the air now. These things do occur. Glad you got to hear the guest. Would assume that you didn't miss more than about 30 minutes of the program. But one thing, surely obvious, we've got a lot of listeners in L.A. Holy mackerel! My machine just went absolutely nuts. East of the Rockies, you're on the air. Hi.
 
-[02:32:23] Caller 31 (Tim):  
+[02:03:36] Caller 22 (Tim):  
 Hi. This is Tim in Minneapolis.
 
-[02:32:25] Art Bell:  
+[02:03:38] Art Bell:  
 Hi, Tim.
 
-[02:32:25] Caller 31 (Tim):  
+[02:03:38] Caller 22 (Tim):  
 Hi. I have two questions for you. They're not rhetorical. They're legitimate questions. One is concerning the gold. These companies that sell gold, how how do they make money on it if it's a good investment?
 
-[02:32:39] Art Bell:  
+[02:03:52] Art Bell:  
 Well, they make money when they sell you the spread, and he he admitted that he was frankly honest, and I I say the same thing. If you buy a coin that is a very low grade coin in terms of collectability, it's very close to the actual price of gold.
 
-[02:32:59] Caller 31 (Tim):  
+[02:04:12] Caller 22 (Tim):  
 Okay.
 
-[02:33:00] Art Bell:  
+[02:04:13] Art Bell:  
 A very little amount of difference. There is a small margin there when you buy perhaps even a you know a circulated coin, but yet a collectible coin. You've got one ounce of solid, real twenty-four karat, honest God, gold.
 
-[02:33:15] Caller 31 (Tim):  
+[02:04:28] Caller 22 (Tim):  
 Sure.
 
-[02:33:15] Art Bell:  
+[02:04:28] Art Bell:  
 Now, when you go into the uncirculated realms, then you begin to acquire numismatic collectible value. Then you're into, you know, a riskier venture. You're paying more money for it,
 
-[02:33:30] Caller 31 (Tim):  
+[02:04:43] Caller 22 (Tim):  
 And
 
-[02:33:31] Art Bell:  
+[02:04:44] Art Bell:  
 You're hoping, with good reason, by the way, that it will increase in value. So there's two ways to buy gold. One is to speculate that the coins are going to be worth a lot more.
 
-[02:33:43] Caller 31 (Tim):  
+[02:04:56] Caller 22 (Tim):  
 Sure.
 
-[02:33:44] Art Bell:  
+[02:04:57] Art Bell:  
 The other is to buy just down, you know, down and dirty near the actual ounce price of gold, and you pay a little bit for the protection of the numismatic value, which means they cannot come and take it away from you, as they did once before, so there you are.
 
-[02:34:02] Caller 31 (Tim):  
+[02:05:15] Caller 22 (Tim):  
 Okay.
 
-[02:34:02] Art Bell:  
+[02:05:15] Art Bell:  
 So they they make their money on the spread.
 
-[02:34:06] Caller 31 (Tim):  
+[02:05:19] Caller 22 (Tim):  
 Another. The
 
-[02:34:08] Art Bell:  
+[02:05:21] Art Bell:  
 Different.
 
-[02:34:08] Caller 31 (Tim):  
+[02:05:21] Caller 22 (Tim):  
 I'll have to talk to somebody else.
 
-[02:34:10] Art Bell:  
+[02:05:23] Art Bell:  
 Okay. No, the difference between the actual price of gold for an ounce of gold
 
-[02:34:14] Caller 31 (Tim):  
+[02:05:27] Caller 22 (Tim):  
 And
 
-[02:34:15] Art Bell:  
+[02:05:28] Art Bell:  
 A collectible coin.
 
-[02:34:17] Caller 31 (Tim):  
+[02:05:30] Caller 22 (Tim):  
 Okay, I see what you're saying.
 
-[02:34:19] Art Bell:  
+[02:05:32] Art Bell:  
 Do you?
 
-[02:34:19] Caller 31 (Tim):  
+[02:05:32] Caller 22 (Tim):  
 I think so. Okay. So that's so if you if you want to resell it then, Boy, it would be hard for me to sell it. Then I'd have to sell it back to the company, or how would how would I sell it?
 
-[02:34:32] Art Bell:  
+[02:05:45] Art Bell:  
 There's there's they're very well established prices and grading systems,
 
-[02:34:37] Caller 31 (Tim):  
+[02:05:50] Caller 22 (Tim):  
 And
 
-[02:34:39] Art Bell:  
+[02:05:52] Art Bell:  
 You can you can go sell it to just about any coin dealer.
 
-[02:34:43] Caller 31 (Tim):  
+[02:05:56] Caller 22 (Tim):  
 Okay, and my second question was-is just this is way off the topic, but somebody was talking about the savings and loan scandal. I don't know anything about it, and I was wondering if you kind of-I'll hang up and just.
 
-[02:34:56] Art Bell:  
+[02:06:09] Art Bell:  
 Okay, well that's that's way old news now. Thank you. What happened basically is that the savings and loan institutions were deregulated, so that they could begin to themselves invest money in risky ventures. They did, and a lot of them lost their shirts, and and actually what they lost was the taxpayers' shirts because we the ones had to pony up the money to guarantee, you know, they had they had guarantees. I mean, they were like banks. It shouldn't have been allowed to gamble that way, but they did. And then when it broke down, we, the American public, had to come up with a way to give the American people's money back. The only flaw in the whole system, in the first place, was the guarantee. There shouldn't have been any hundred percent guarantee. When you and I go gamble, our money in the stock market or whatever we're going to do with it, we take a chance, right? You can you can make a lot of money, you can lose a lot of money. That's the way it works, both ways. The S&L scandal occurred because there were guarantees in place, and then we allowed them to go out and gamble this money, and many did, and they lost. And then the American taxpayer lost. So, in a nutshell, that's the scandal. The scandal is that it was all guaranteed. First-time caller line, you're on the air.
 
-[02:36:34] Caller 32 (Steve):  
+[02:07:47] Caller 23 (Steve):  
 Hi, Art.
 
-[02:36:35] Art Bell:  
+[02:07:48] Art Bell:  
 Hello.
 
-[02:36:35] Caller 32 (Steve):  
+[02:07:48] Caller 23 (Steve):  
 This is Steve in Sacramento.
 
-[02:36:38] Art Bell:  
+[02:07:51] Art Bell:  
 Hi, Steve.
 
-[02:36:40] Caller 32 (Steve):  
+[02:07:53] Caller 23 (Steve):  
 I wanted to ask you about ordering tapes and stuff. Did that go back quite a while? You created an insomniac here about a year and a half ago when I heard, Al Bielek.
 
-[02:36:52] Art Bell:  
+[02:08:05] Art Bell:  
 Yeah, we've got that tape.
 
-[02:36:53] Caller 32 (Steve):  
+[02:08:06] Caller 23 (Steve):  
 Okay.
 
-[02:36:54] Art Bell:  
+[02:08:07] Art Bell:  
 You can order the Al Bielek.
 
-[02:36:55] Caller 32 (Steve):  
+[02:08:08] Caller 23 (Steve):  
 Yeah. How Do you spell his name? By by by right by the way. you know.
 
-[02:37:00] Art Bell:  
+[02:08:13] Art Bell:  
 No, I don't want to try it because I'll get it wrong. Okay, that's fine. As long as you can pronounce it, they can. Okay,
 
-[02:37:05] Caller 32 (Steve):  
+[02:08:18] Caller 23 (Steve):  
 That's fine.
 
-[02:37:05] Art Bell:  
+[02:08:18] Art Bell:  
 Another
 
-[02:37:06] Caller 32 (Steve):  
+[02:08:19] Caller 23 (Steve):  
 Thing, I agree with you about Shannen Doherty.
 
-[02:37:10] Art Bell:  
+[02:08:23] Art Bell:  
 No.
 
-[02:37:11] Caller 32 (Steve):  
+[02:08:24] Caller 23 (Steve):  
 Yeah, and then I saw a movie tonight, and somebody else, Isabella Rossellini. You could really see Ingrid Bergman in her face. It was amazing. Anyway, it's real good to talk to you. I really appreciate your show, and like I say, it kind of created a incurable insomnia here.
 
-[02:37:31] Art Bell:  
+[02:08:44] Art Bell:  
 I appreciate the support. Thank you very much. What we do here is nothing regular. As you heard tonight, we had a very serious program about the economy, about money. And then I'm just as likely to go the other way and do something totally silly. It just is, you know, night to night. This program is not the same. It's kind of funny because they'll come to me and ask me to make a promo for the show. How do you promo what we do here? It is not consistent enough to promo, and I don't want it to be. And so inevitably, I end up in promos saying, " Look, you know, tune in. It's live, interactive, unscreened, provocative, funny, sad, scary. You know, it's different every night what we do, and I I wouldn't have it. The only way I could keep going if I had to come on here every day and do do the same damn thing, I couldn't do it. I don't know how Rush does it. I mean, nothing but politics all day. How can he do it? Here are some excerpts from an AP story I saw the other day. Art Bob Kerrey. Oh, I know Bob Kerrey, a Democratic senator from Nebraska, was quoted in the January issue of *Esquire* magazine as saying, "Clinton's an unusually good liar. Unusually good. Do you realize that?" Kerrey said Tuesday he apologized to Clinton in December after learning the quote was made public. It was an unfortunate remark. That once it's in print, it looks a lot worse than it actually is. Kerrey said. But does he think the president is a liar? "I don't really want to comment further," Kerrey replied.
 
 This is from a Russell in L.A. Well, Russell, at least he didn't use the c-word. East of the Rockies, you're on the air.
 
-[02:39:26] Caller 33 (Steve):  
+[02:10:39] Caller 24 (Steve):  
 Hi. Hi, Art. This is Steve in Des Moines, Iowa.
 
-[02:39:29] Art Bell:  
+[02:10:42] Art Bell:  
 Hi, Steve.
 
-[02:39:31] Caller 33 (Steve):  
+[02:10:44] Caller 24 (Steve):  
 Yeah, I was hearing what you were saying about Forbes and how he's gone down in the polls. I've heard that on the news tonight too.
 
-[02:39:37] Art Bell:  
+[02:10:50] Art Bell:  
 Well, I what I said about Forbes is that he looks like Bob Dole when Bob Dole was angry. It's kind of like quit lying about my record.
 
-[02:39:45] Caller 33 (Steve):  
+[02:10:58] Caller 24 (Steve):  
 I have not seen this yet.
 
-[02:39:47] Art Bell:  
+[02:11:00] Art Bell:  
 Oh,
 
-[02:39:47] Caller 33 (Steve):  
+[02:11:00] Caller 24 (Steve):  
 You're in the middle of it all. I
 
-[02:39:48] Art Bell:  
+[02:11:01] Art Bell:  
 Know. What do you think is going to happen? You're in Iowa. That's right. The capital of Iowa. That's right. So what do you think is going to happen?
 
-[02:39:56] Caller 33 (Steve):  
+[02:11:09] Caller 24 (Steve):  
 I think Dole will probably come out number one. Unfortunately, Buchanan a good number two. Number three is anybody's guess really right now. And do you think?
 
-[02:40:10] Art Bell:  
+[02:11:23] Art Bell:  
 And I I was asking the audience about this earlier. Do you think that the Dole and Buchanan people will talk?
 
-[02:40:18] Caller 33 (Steve):  
+[02:11:31] Caller 24 (Steve):  
 I don't think so at all. No. No. You you might. You know, I was thinking about this all day. Would he talk to even Morry Taylor or Alan Keyes? Alan Keyes might have better luck getting some kind of job with Buchanan, but no, not Dole. And I I think it was wrong for Dole to run for this in the first place. Who do you just stayed in the Senate?
 
-[02:40:41] Art Bell:  
+[02:11:54] Art Bell:  
 Who do you think Dole would look to for a VP? That's what I meant when I said talk.
 
-[02:40:47] Caller 33 (Steve):  
+[02:12:00] Caller 24 (Steve):  
 Well, if if he isn't courting Colin Powell now, I don't know. I really and I don't care. I mean, my my governor here in this state is is supporting. If I
 
-[02:41:01] Art Bell:  
+[02:12:14] Art Bell:  
 If I was Colin Powell,
 
-[02:41:02] Caller 33 (Steve):  
+[02:12:15] Caller 24 (Steve):  
 Yeah,
 
-[02:41:03] Art Bell:  
+[02:12:16] Art Bell:  
 I would I would I I wouldn't be courted by anybody just yet. I'd say I'm sitting back here for about a month or two. We'll let a few of the you know the Iowas and New Hampshires go by, and then we'll decide who to talk to.
 
-[02:41:17] Caller 33 (Steve):  
+[02:12:30] Caller 24 (Steve):  
 Well, you're sort of onto something there. You got to remember though, around here, if you get you know the number one ranking, it's really the kiss of death. It is. I mean, who was that last guy who won Iowa, and the guy before him? So, and the only reason that Dole is is so big in the polls, and I think the latest poll is slightly artificially inflated, is because Dole is from you know the the farming communities down there in Kansas, and you know our governor is big on farming. He's a farmer himself, and so is Senator Grassley, and and it just that that farming mentality of of the past sixty years. Well, we got to get our subsidies from Washington.
 
-[02:42:06] Art Bell:  
+[02:13:19] Art Bell:  
 Yeah,
 
-[02:42:07] Caller 33 (Steve):  
+[02:13:20] Caller 24 (Steve):  
 And and that's the only reason why he's supported and held to such a height as he is.
 
-[02:42:11] Art Bell:  
+[02:13:24] Art Bell:  
 Well, anyway, your best guess is that it will be Dole out of Iowa.
 
-[02:42:16] Caller 33 (Steve):  
+[02:13:29] Caller 24 (Steve):  
 I think so, and and Buchanan number two and three. It could be Forbes or possibly even Alexander. I expect Gramm to come in somewhere around fifth.
 
-[02:42:28] Art Bell:  
+[02:13:41] Art Bell:  
 Well, that'll be the end of Gramm.
 
-[02:42:30] Caller 33 (Steve):  
+[02:13:43] Caller 24 (Steve):  
 Yeah, no. Matter of fact, I started out liking Gramm this year.
 
-[02:42:33] Art Bell:  
+[02:13:46] Art Bell:  
 Well, I actually kind of like Phil Gramm too, and I appreciate your call, sir. Thank you. Any other Iowa calls would be welcome. It's funny thing. I kind of like Gramm. I sure like Gramm. Alexander is also probably Lamar Alexander is one of the better candidates, but he's just not caught fire. Buchanan's kind of catching fire, but I have disagreements with Pat, but I really like Pat. Can you understand that? I really like Pat. There are so few people out there. I appreciate his honesty, his forthrightness. He's the kind of guy you can ask him a question, and he gives you the meat. You know, he gives you a meaty, real answer. He doesn't dance. There's so many dancers running now. So I like Pat. Don't fully agree with him, but I like him. Bob Dole, he dances. Bob Dole has not caught fire. If Bob Dole doesn't come out number one in Iowa, he's had it. If Gramm comes out lower than three, he's had it. Could be the death knell for others. It's going to narrow down very quickly. I think that Mr. Forbes demonstrated a temper yesterday that's going to lose him an awful lot of votes.
 
-[02:44:08] Art Bell:  
+[02:15:21] Art Bell:  
 We'll be right back.
 
-[02:44:10] Art Bell:  
+[02:15:23] Art Bell:  
+Wildcard line, you're on the air.
+
+[02:15:25] Caller 25 (Rittmeister Gerhard):  
+Good morning, Rittmeister Gerhard in Oakland, California.
+
+[02:15:29] Art Bell:  
+Good morning.
+
+[02:15:30] Caller 25 (Rittmeister Gerhard):  
+I have to agree with Mr. Radio Free America that Bill Clinton's bodies are digging themselves out of the ground as we speak, and they're going to close in.
+
+[02:15:40] Art Bell:  
+I'm not going to be willing to put up with a repeat of yesterday, Rittmeister.
+
+[02:15:45] Caller 25 (Rittmeister Gerhard):  
+R I T T. Now I won't attempt to explain to you what I tried to explain to you yesterday. I'll send that to you in a letter.
+
+[02:15:54] Art Bell:  
+Okay, that's fine.
+
+[02:15:55] Caller 25 (Rittmeister Gerhard):  
+That's history.
+
+[02:15:56] Art Bell:  
+That's fine.
+
+[02:15:57] Caller 25 (Rittmeister Gerhard):  
+I'll explain history
+
+[02:15:59] Art Bell:  
+To you. Be sure be sure in the letter to supply me with the proof of the allegations you're talking about. Okay.
+
+[02:16:04] Caller 25 (Rittmeister Gerhard):  
+No problem.
+
+[02:16:05] Art Bell:  
+I'll look forward to that.
+
+[02:16:06] Caller 25 (Rittmeister Gerhard):  
+Now, Mr. Clinton is unre-electable. He was elected with 43% of the popular vote. Correct. And that was before the damage that he did with NAFTA, GATT, the Brady Bill, all these dead Americans coming back from overseas and all these various countries where we had.
+
+[02:16:26] Art Bell:  
+Well, Mr. Mr. Meister. One one little question.
+
+[02:16:30] Caller 25 (Rittmeister Gerhard):  
+Yeah.
+
+[02:16:31] Art Bell:  
+You say not electable. Unre
+
+[02:16:33] Caller 25 (Rittmeister Gerhard):  
+Electable.
+
+[02:16:34] Art Bell:  
+Whatever, Mister Meister. All the polls show that no matter which Republican candidate you pit against Bill Clinton, Bill Clinton wins. So, what do you mean?
+
+[02:16:45] Caller 25 (Rittmeister Gerhard):  
+Well, what I mean is these polls are full of it. I mean, it's like their polls are all. These polls might as well be selling, you know, phony angel photographs and Bigfoot howls and silliness like that. We're talking politics here. I have yet to be wrong on politics.
+
+[02:17:05] Art Bell:  
+Well, I don't know your record, so I can't really verify that. It's like saying
+
+[02:17:12] Caller 25 (Rittmeister Gerhard):  
+Bill Clinton.
+
+[02:17:12] Art Bell:  
+Every time I step up to the bat, I hit a home run. Bill
+
+[02:17:16] Caller 25 (Rittmeister Gerhard):  
+Clinton is damaged goods and just how damaged he is.
+
+[02:17:20] Art Bell:  
+Yeah, but that's in my. You see, see, that's in Meister's mind. And oh,
+
+[02:17:25] Caller 25 (Rittmeister Gerhard):  
+It's not, sir. It is in the public's mind.
+
+[02:17:27] Art Bell:  
+Well, okay. Well, see, you know, end of conversation. The public's mind is revealed reasonably accurately in the polls. Now, I'm not saying I like them. I'm just saying that I believe them. And Mr. Meister, you choose to say they are all baloney. As you seem to suggest, much else is baloney. For example, for example, my angel picture. I think not. I think it's a damn good one. And as far as my Yeti yell is concerned, I'd hold on to that like gold. Anyway, the polls do say that. That doesn't mean he's going to be reelected, but it flies in the face of what you just told us.
+
+[02:18:13] Art Bell:  
 East of the Rockies, you're on the air. Hi.
 
-[02:44:13] Caller 34 (Tom):  
+[02:18:16] Caller 26 (Tom):  
 Hi, Art. How are you? This is Tom. I'm calling from Loveland, Colorado.
 
-[02:44:16] Art Bell:  
+[02:18:19] Art Bell:  
 Excellent. I'm very well, Tom. Thank you.
 
-[02:44:18] Caller 34 (Tom):  
+[02:18:21] Caller 26 (Tom):  
 Hey, I wanted to thank you personally because I did the fresh cut flower carnation thing.
 
-[02:44:23] Art Bell:  
+[02:18:26] Art Bell:  
 Oh, yeah.
 
-[02:44:24] Caller 34 (Tom):  
+[02:18:27] Caller 26 (Tom):  
 And you are so right, my friend. You brought joy and sunshine to a very sweet lady's heart, and just wanted to personally thank you for that. It was a wonderful idea, and I'm glad I did it.
 
-[02:44:33] Art Bell:  
+[02:18:36] Art Bell:  
 Well, we check out our advertisers. It is it is a good deal.
 
-[02:44:36] Caller 34 (Tom):  
+[02:18:39] Caller 26 (Tom):  
 Yeah. It Was amazing because her feedback was verbatim. I mean, she loved everything about them-the massive quantity, the way they looked-and it was great. I had one question pertaining to tonight's topic, though. All
 
-[02:44:47] Art Bell:  
+[02:18:50] Art Bell:  
 Right.
 
-[02:44:49] Caller 34 (Tom):  
+[02:18:52] Caller 26 (Tom):  
 In terms of mail-order gold, I'm such a skeptic. How do I know, or how do I check out that I didn't get back like gold-plated lead?
 
-[02:44:58] Art Bell:  
+[02:19:01] Art Bell:  
 Well, when you buy, when you buy, for example, a double eagle, which is a U.S. mint twenty-dollar gold piece,
 
-[02:45:08] Caller 34 (Tom):  
+[02:19:11] Caller 26 (Tom):  
 Correct.
 
-[02:45:09] Art Bell:  
+[02:19:12] Art Bell:  
 You get one solid ounce of gold. Period. Flat out. No mistaken. Nothing shady about it. It's a it's a coin.
 
-[02:45:19] Caller 34 (Tom):  
+[02:19:22] Caller 26 (Tom):  
 Well, I know, but how do I get it? I mean, it's just a hunk of gold, or something that looks like just a hunk of gold.
 
-[02:45:22] Art Bell:  
+[02:19:25] Art Bell:  
 Well, you can always take it down to a coin dealer or an assayer, and they will quickly verify what it is for you.
 
-[02:45:32] Caller 34 (Tom):  
+[02:19:35] Caller 26 (Tom):  
 Okay. Well. All right. Well. Again, I owe you big, and I appreciate your show. I love listening to you.
 
-[02:45:37] Art Bell:  
+[02:19:40] Art Bell:  
 Thanks for the call, sir. Yes, Sir.
 
-[02:45:38] Art Bell:  
+[02:19:41] Art Bell:  
 Take care. Sure. That is when the U.S. printed real, honest-to-God gold money, twenty-dollar gold pieces, a real solid ounce of gold. Art Bell, hello again. Now here's a weird one for you. This is the crow in Wenatchee. Art, did you know I can hold my breath for four and one half minutes without having to take a breath? Swimming is one of my favorites. Now on to my point. I'm beginning to get weird visions. They're frightening me. They're not always pleasant. I saw my death, a real death, total inky blackness. Well, Cersei, you hold your breath for four and a half minutes. You're going to see inky blackness. I'm also starting to have strange experiences with electronic devices. Check this out. Lately, I've been able to say what song is going to be played on the radio before I turn it on. I've also noticed that when I don't like a show or an ad on TV, the white noise and snow becomes unbearable. This is the first time something like this has happened to me. Do you have any advice for me? Remember a girl named Carrie? This sounds like a guy named Carrie. Remember Carrie? Sir, I don't have any advice for you. I would stop holding my breath for four and a half minutes. That's as far as I'm willing to go. And people who do that tend to see inky blackness. Wildcard line, you're on the air. Hi.
 
-[02:47:24] Caller 35 (Bob):  
+[02:21:27] Caller 27 (Bob):  
 Good morning, Art. How are you?
 
-[02:47:25] Art Bell:  
+[02:21:28] Art Bell:  
 Fine.
 
-[02:47:25] Caller 35 (Bob):  
+[02:21:28] Caller 27 (Bob):  
 This is Bob from San Diego.
 
-[02:47:27] Art Bell:  
+[02:21:30] Art Bell:  
 Yes, sir.
 
-[02:47:28] Caller 35 (Bob):  
+[02:21:31] Caller 27 (Bob):  
 And this weekend on Dreamland, you're going to have the Bigfoot.
 
-[02:47:31] Art Bell:  
+[02:21:34] Art Bell:  
 That's right.
 
-[02:47:32] Caller 35 (Bob):  
+[02:21:35] Caller 27 (Bob):  
 Cool.
 
-[02:47:32] Art Bell:  
+[02:21:35] Art Bell:  
 I'm going to. Well, I mean, I'm not actually going to have Bigfoot here, but yes, this weekend we're going to be talking about Bigfoot. Let's put it that way. Hey, can you hold?
 
-[02:47:42] Caller 35 (Bob):  
+[02:21:45] Caller 27 (Bob):  
 Sure can.
 
-[02:47:43] Art Bell:  
+[02:21:46] Art Bell:  
 All right. Well, I've got a break and I've got to do Maria, so here she is.
 
-[02:48:59] Ross Mitchell (recording):  
+[02:23:02] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
-[02:49:23] Art Bell:  
+[02:23:26] Art Bell:  
 Once again, here I am. Somebody from the County of Los Angeles Department of the Coroner. This is actually from the Department of the Coroner, Coroner's office in L.A. Says, "Art, no way does that guy—" It's on you know. It's on stationery here. "Art, no way does that guy hold his breath for four and a half minutes. If he did, he'd no longer be here with us. Lieutenant Mike." Oh, right on, Mike. In my view, he'd be there with you. Four and a half minutes. You know, I mean, if he wonders why his life is getting strange and he he holds his breath for four and a half minutes, Mike, you and I are on the same page here. That's actually from the Coroner's office in L.A. Cool. You're back on the air again. Hi.
 
-[02:50:11] Caller 35 (Bob):  
+[02:24:14] Caller 27 (Bob):  
 Hi. Yeah, we were talking about Bigfoot, Art.
 
-[02:50:14] Art Bell:  
+[02:24:17] Art Bell:  
 Yeah.
 
-[02:50:14] Caller 35 (Bob):  
+[02:24:17] Caller 27 (Bob):  
 And you know, there's another North American creature that I want you to know about. We got it in captivity in the White House. It's called Big Nose.
 
-[02:50:24] Art Bell:  
+[02:24:27] Art Bell:  
 Big Nose, yeah. They're going to have to put wheels on it the way it's going.
 
-[02:50:28] Caller 35 (Bob):  
+[02:24:31] Caller 27 (Bob):  
 Oh yeah.
 
-[02:50:29] Art Bell:  
+[02:24:32] Art Bell:  
 And
 
-[02:50:30] Caller 35 (Bob):  
+[02:24:33] Caller 27 (Bob):  
 There's another thing I want to talk about.
 
-[02:50:32] Art Bell:  
+[02:24:35] Art Bell:  
 Well, just one moment. You know, I'm going to be dragging this one out Sunday. Yeah,
 
-[02:50:43] Caller 35 (Bob):  
+[02:24:46] Caller 27 (Bob):  
 But for Big Nose, though, we're going to need like one of those people that blow their nose and it sounds like a trumpet. Yeah, Art, I want to talk to you about that one guy that calls the show all the time, or actually bothers it, his name Charlie Liberace.
 
-[02:50:59] Art Bell:  
+[02:25:02] Art Bell:  
 Oh yeah,
 
-[02:51:00] Caller 35 (Bob):  
+[02:25:03] Caller 27 (Bob):  
 It's another another big nose. You're talking. Yeah, Mamasan on the line last week.
 
-[02:51:05] Art Bell:  
+[02:25:08] Art Bell:  
 You know, some of those people actually do their cause, whatever their cause is, great harm with the kind of calls they make.
 
-[02:51:14] Caller 35 (Bob):  
+[02:25:17] Caller 27 (Bob):  
 Yeah.
 
-[02:51:16] Art Bell:  
+[02:25:19] Art Bell:  
 They just make asses of themselves, and they probably have a devoted cause that they really want, and they're trying to drive home a point. It's just that they're being so ridiculous about it that they instead they harm their point.
 
-[02:51:31] Caller 35 (Bob):  
+[02:25:34] Caller 27 (Bob):  
 Oh yeah. He Mamasan was on the line last week.
 
-[02:51:35] Art Bell:  
+[02:25:38] Art Bell:  
 Yeah.
 
-[02:51:35] Caller 35 (Bob):  
+[02:25:38] Caller 27 (Bob):  
 And he he said you were a knuckle-dragger.
 
-[02:51:40] Art Bell:  
+[02:25:43] Art Bell:  
 And I
 
-[02:51:41] Caller 35 (Bob):  
+[02:25:44] Caller 27 (Bob):  
 Don't see where he got that from. I mean, a butt-dragger calling someone a knuckle-dragger.
 
-[02:51:46] Art Bell:  
+[02:25:49] Art Bell:  
 All right, sir. Thank you. Another way of getting another shot in. East of the Rockies, you're on the air. Hi. Hello there. Going once, twice, gone. First time caller line. You're on the air. Hi.
 
-[02:52:00] Caller 36:  
+[02:26:03] Caller 28:  
 Art, I made it.
 
-[02:52:01] Art Bell:  
+[02:26:04] Art Bell:  
 You made it.
 
-[02:52:01] Caller 36:  
+[02:26:04] Caller 28:  
 Oh, Art, you're kidding me.
 
-[02:52:03] Art Bell:  
+[02:26:06] Art Bell:  
 No, I would. Where are you?
 
-[02:52:05] Caller 36:  
+[02:26:08] Caller 28:  
 Trying for two years. I'm calling from Vermont.
 
-[02:52:08] Art Bell:  
+[02:26:11] Art Bell:  
 For two years.
 
-[02:52:10] Caller 36:  
+[02:26:13] Caller 28:  
 For two years. Well, I was down in Connecticut listening to WAVZ.
 
-[02:52:14] Art Bell:  
+[02:26:17] Art Bell:  
 Right.
 
-[02:52:14] Caller 36:  
+[02:26:17] Caller 28:  
 And then Art, I've gone crazy. I moved up by the by the mountain. I lost you for three months. Thanks to Bob Crane, that wonderful crew. I got my eight one eight. Uh huh. And now and then I found out. Now I'm listening to you on satellite. I can get five hours of your show.
 
-[02:52:31] Art Bell:  
+[02:26:34] Art Bell:  
 That's true.
 
-[02:52:32] Caller 36:  
+[02:26:35] Caller 28:  
 Oh, all right. Your book, it was was fabulous.
 
-[02:52:35] Art Bell:  
+[02:26:38] Art Bell:  
 Thank you.
 
-[02:52:36] Caller 36:  
+[02:26:39] Caller 28:  
 Anybody that can blow up the backyard, jump off the barn, and save those Amerasians.
 
-[02:52:43] Art Bell:  
+[02:26:46] Art Bell:  
 All right, now don't don't don't be telling don't don't be don't be telling them all about it.
 
-[02:52:47] Caller 36:  
+[02:26:50] Caller 28:  
 Okay, I'm sorry. I'm just very excited that I that I got through to you. I really can't believe it.
 
-[02:52:53] Art Bell:  
+[02:26:56] Art Bell:  
 Well, as a matter of fact, soon we will be on WELI in New Haven.
 
-[02:52:57] Caller 36:  
+[02:27:00] Caller 28:  
 Oh, really?
 
-[02:52:58] Art Bell:  
+[02:27:01] Art Bell:  
 Yeah, making a bit of a change.
 
-[02:52:59] Caller 36:  
+[02:27:02] Caller 28:  
 Well, I travel a lot, so I take my newsletters with me, and I pick up. You know, I'm always hitting the stations. All right, I wanted to say too about Pat Buchanan. I think he's a breath of fresh air, and that idea of him being vice president-yes, wouldn't that be great?
 
-[02:53:15] Art Bell:  
+[02:27:18] Art Bell:  
 Not a lot of Buchanan supporters think so, but I'm a pragmatic kind of guy, and I think that Buchanan actually would be a great vice president for Dole.
 
-[02:53:26] Caller 36:  
+[02:27:29] Caller 28:  
 Yeah, me too. I mean, I really missed Colin Powell when we lost him. I felt such the leadership that we really needed in this country, or someone that could direct that. Anyway, we we lost it totally.
 
-[02:53:41] Art Bell:  
+[02:27:44] Art Bell:  
 You know, you know who I wish had run, Schwartz-Schwarzkopf.
 
-[02:53:45] Caller 36:  
+[02:27:48] Caller 28:  
 Me too. I love him too.
 
-[02:53:47] Art Bell:  
+[02:27:50] Art Bell:  
 I really, really.
 
-[02:53:48] Caller 36:  
+[02:27:51] Caller 28:  
 My father-in-law was and in Vietnam in the guard, and he's made a career out of it, and he really liked him too.
 
-[02:53:55] Art Bell:  
+[02:27:58] Art Bell:  
 All right, sir. Well, I appreciate your call. Thank you very much. I'm glad you finally got through, and it's getting to the point now in the country where you can hear us just about any place. Yeah, Schwarzkopf. Every time I see Schwarzkopf, I like him more. I wish he had decided to run. Oh well. West of the Rockies, you're on the air.
+
+[02:28:24] Art Bell:  
+Listen, do you have pain, people? This, of course, is Cusco. One of these days, that's going to be one of my trips. I'm going to go down to a place called Cusco, Peru. Maybe we'll make that one of our one of our trips in the future. Anyway, that's the story of Higher Octave. I'm Art Bell. This is CBC.
+
+[02:29:45] Ross Mitchell (recording):  
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
+
+[02:30:08] Art Bell:  
+And what you're hearing is the theme music for Dreamland. Here to remind me to promote this coming Sunday, a brand new Dreamland. Stan Johnson, author of Bigfoot Memoirs: My Life with the Sasquatch. So lo and behold, finally we've got a guest coming on Sasquatch, coming this Sunday on Dreamland. If you don't get Dreamland at your radio station, whatever it is you're listening to right now, give them a call and politely request they carry Dreamland, which is racing now toward 200 affiliates all on its own. That's how big Dreamland is getting. So I think you'll enjoy it. If you don't yet have it, politely request that your local affiliate get it. And by the way, somebody sent me a fax that said Dan Rather, both at the beginning and end of his newscast, noted that Sasquatch, Bigfoot, whatever you want to call it, has now actually been put on the endangered species list. Is that really true? Have they really done that? At any rate, we'll be talking about that Sunday. Don't miss it. News of the day, very quickly. IRA says the ceasefire is over. They said it with a huge bomb that went off in London. It went off in the underground garage of an office building at the city's east end. A hundred people injured, two of those critically. An IRA code word was used, so it does appear it is the IRA. Sinn Féin president Gerry Adams said only he was saddened at the occurrence. Prime Minister John Major called it an atrocity, and I cannot help but wonder if Bill Clinton is thinking back to his visit at the White House with Mr. Adams. And I wonder how many of those pictures we're going to see on our telly. What do you think? You think we'll see Mr. Adams with President Clinton? What do you think the White House will buy back all of that footage? The flooding continues to be a big story. Southwest Washington, Oregon, still in trouble. The rain has stopped. Some rivers continue to rise. Oregon City. Two hundred homes in Oregon City under water. I saw pictures of homes where the the water had risen to the ceiling, about a foot or two below the ceiling. Not much to come home to after that, huh? About seven hundred and fifty roads closed. I-5, I-84. Of those damaged, one in five has flood insurance. Costs too much. Pays too little. People can't afford it. A lot of people going to be out a lot of money. Portland, it looks like, has been spared, along with my affiliate there, KEX. And I must say, due to a large degree, to the wonderful people of Oregon, specifically of Portland, who came out, and pitched in, and went to work to save themselves. God really does look kindly on those who, while praying for relief, act to produce it. The other news, political politics, Iowa, Iowa caucuses are going to be Monday, and we'll have a lot to talk about, folks. It was quite a remarkable day yesterday. Steve Forbes, Mr. Flat Tax, came out looking and sounding to me like a don't lie about my record, very angry Bob Dole. That was Forbes yesterday. He may be blowing it. Forbes says he's being undermined. He was really angry by social conservatives. His staff says he's lost one fifth of his support in Iowa. This is very serious. He accused his Republican rivals of sabotage. Sabotage, saying people have been making anonymous phone calls, anonymous pamphlets are passed about, misrepresenting my position. He said on abortion, gays in the military, that kind of thing. To this, I would say, Mr. Forbes, welcome to American politics. Claims he's being demonized by the religious right. He is. It's American politics. He attacked Dole and the religious right like a pit bull. About 25 percent of people polled in Iowa have not made up their mind. So Monday is indeed going to be an interesting day. It is a must-win day for Bob Dole. It's a make-or-break day for Phil Gramm. It'll be an interesting day for Pat Buchanan. If Pat Buchanan, I'm going to say this, all right. If Pat Buchanan should happen to take Iowa. If he should happen to take the caucuses, then the miracle that the Buchanan people have been looking for will possibly have occurred, because Buchanan is going to play well in New Hampshire. If he gets past Iowa, even in second place, I tell you, it's going to be an interesting race, and Monday is going to be a very interesting day. Very interesting. What do you What do you think is going to happen if you were in Iowa and you could cast a vote? Ah, what sort of vote would you be casting on Monday? Make or break day for a lot of people, and then whoever is not made or broken by that day will certainly be in New Hampshire. So we're getting close, and I still hang on the fax that somebody sent me last this week, as a matter of fact, saying, "Art, you know what? Buchanan would make a great vice president for Dole," and I know this just absolutely rankles you Buchanan people. It's insulting. A Buchanan joining up with the compromise express Bob Dole. It, but you know what? It actually makes a lot of sense. It makes a lot of political sense. If Bob Dole comes out of Iowa in first place, which is the biggest probability, then and Buchanan makes a good showing, then I'll bet you a million dollars that the Buchanan people, the Dole people, and the Buchanan people will begin to talk. Why? Because of several reasons. It's in everybody's interests. Bob Dole is seen as a compromiser, middle of the road. Er, not much passion. Buchanan would bring the passion. Buchanan would bring the right. Buchanan would bring the religious right, the social conservatives. Probably Buchanan would bring with him the people who voted for the Little Texan. When you think about it, it's a marriage made in political heaven because Pat Buchanan, who has no previous government experience, would suddenly acquire it. And in four years, Pat Buchanan, who I do not honestly consider electable as president right now, would indeed be electable as president after being vice president. That is presuming they could beat the sitting president, and I don't presume that. But I do think such talks will take place, depending on what occurs in Iowa. So, it's getting very interesting out there. West of the Rockies, you're on the air.
+
+[02:38:47] Art Bell:  
+Hi.
+
+[02:38:47] Caller 29 (Andy):  
+Hi, this is Andy. I'm from Oregon.
+
+[02:38:49] Art Bell:  
+Hello, Andy.
+
+[02:38:49] Caller 29 (Andy):  
+I live about seven miles from Portland, where it flooded.
+
+[02:38:52] Art Bell:  
+Right. didn't flood though. Portland is safe.
+
+[02:38:55] Caller 29 (Andy):  
+I mean, where it worked flooded. I didn't mean Portland. I meant where it flooded.
+
+[02:38:59] Art Bell:  
+Oh, I see. Yes. Well, what do you want to tell us?
+
+[02:39:02] Caller 29 (Andy):  
+Oh, I want to tell you that there's no water where I am, but a couple places are flooded, a couple miles from here.
+
+[02:39:08] Art Bell:  
+There's no water.
+
+[02:39:09] Caller 29 (Andy):  
+Oh,
+
+[02:39:10] Art Bell:  
+You mean you mean you're not flooded?
+
+[02:39:11] Caller 29 (Andy):  
+Lake Oswego.
+
+[02:39:13] Art Bell:  
+Yes.
+
+[02:39:13] Caller 29 (Andy):  
+West Linn, Oregon City. I used to live there, but I just moved out here in Clackamas, and this place didn't get any water.
+
+[02:39:20] Art Bell:  
+Well, aren't you glad?
+
+[02:39:21] Caller 29 (Andy):  
+Yeah.
+
+[02:39:22] Art Bell:  
+I hit the high ground. That's good.
+
+[02:39:24] Art Bell:  
+East of the Rockies, you're on the air. Good morning.
+
+[02:39:27] Caller 30 (Jeremiah):  
+Hello there, Art. This is Jeremiah, Evans, Colorado.
+
+[02:39:30] Art Bell:  
+Jeremiah, the bullfrog. Yes.
+
+[02:39:31] Caller 30 (Jeremiah):  
+Oh yes. A couple things, sir. First, I'm glad to see that Steve Forbes is showing his true colors. I think that's going to really
+
+[02:39:40] Art Bell:  
+help. Well, he he kind. I guess he did. He reminded me. He really did, Jeremiah, of the angry Bob Dole. Of you know the don't you lie about my record. He really sounded like Bob Dole in that regard. He's got a temper. We now know.
+
+[02:39:54] Caller 30 (Jeremiah):  
+Yes. A couple things to talk about tonight. First, a question. Who sings that song? I believe you call it your quickening theme song.
+
+[02:40:02] Art Bell:  
+No, it's not. It's not a quickening theme song. You call it
+
+[02:40:05] Caller 30 (Jeremiah):  
+that one.
+
+[02:40:06] Art Bell:  
+It's the well. It is sort of the you mean the Reaper?
+
+[02:40:10] Caller 30 (Jeremiah):  
+Yeah.
+
+[02:40:10] Art Bell:  
+Ah, that's the Blue Öyster Cult, Jeremiah.
+
+[02:40:13] Caller 30 (Jeremiah):  
+Okay. All right. A couple other things here on this consumption tax.
+
+[02:40:18] Art Bell:  
+Yes.
+
+[02:40:19] Caller 30 (Jeremiah):  
+I really agree with the concept, but the thing that I don't get is a person who has like ten billion dollars. If they only eat at Burger King and whatever, they could really hoard a lot of money.
+
+[02:40:28] Art Bell:  
+Well, sure they could, but if you had ten million dollars, Jeremiah, you probably wouldn't eat at Burger King. You prob you probably eat at nice places. You would. You would consume, Jeremiah. Oh,
+
+[02:40:41] Caller 30 (Jeremiah):  
+I understand. Like I said, I really agree with the concept, but you know how this is basically just a sales tax on everything, and a real big increase in that.
+
+[02:40:49] Art Bell:  
+That's true. But I mean, it would replace, though—thank you—the income tax. That's the whole idea—and in a lot of ways, it would be the fairest of them all when you think about it. Those who consume would support those who are not consuming at that level. It would be a fair, equitable redistribution of wealth, and you know, you eventually will have trouble if you don't do that. You cannot allow wealth to become too centralized. That will eventually cause a revolution. So that is one one way that you could fairly, equitably, reasonably, in effect redistribute the wealth. It could be done, and so that too is worth considering. He was Andrew Gause was a very good, very good guest.
+
+[02:42:09] Art Bell:  
+East of the Rockies, you're on the air. Hi.
+
+[02:42:12] Caller 31 (Tillman):  
+Hi, Art.
+
+[02:42:13] Art Bell:  
+Yes.
+
+[02:42:14] Caller 31 (Tillman):  
+Glad I finally got through. It took forever.
+
+[02:42:16] Art Bell:  
+I know. Where Where are you, sir?
+
+[02:42:18] Caller 31 (Tillman):  
+I'm Clarksville, Tennessee.
+
+[02:42:19] Art Bell:  
+All right.
+
+[02:42:20] Caller 31 (Tillman):  
+My name's Tillman, and I have a couple questions. First, how much is a copy of this program?
+
+[02:42:29] Art Bell:  
+Well, it's a three-hour show, and I'm sorry, I don't have that figure for you. But if you call the 800 number, they'll give it to you.
+
+[02:42:36] Caller 31 (Tillman):  
+Okay. And also, I'm 18 years old.
+
+[02:42:38] Art Bell:  
+Right.
+
+[02:42:39] Caller 31 (Tillman):  
+And I make about $10 an hour at the job I'm at.
+
+[02:42:42] Art Bell:  
+Not bad for an 18-year-old, I'll say.
+
+[02:42:45] Caller 31 (Tillman):  
+Yeah, going to be. I'm going up to $12 an hour here in about a month.
+
+[02:42:49] Art Bell:  
+Congratulations! You're doing very well.
+
+[02:42:52] Caller 31 (Tillman):  
+Thank you. I was wondering if you could tell me, or maybe some of your callers could help me out on how to invest some of my extra money.
+
+[02:43:00] Art Bell:  
+I would send it directly to me. No, I, I, we don't give out that kind of advice, frankly. The general advice dispensed by our guest was to buy tangibles, and I'm, you know, I'm, I'm, I'm fairly comfortable with that. I don't know. I'm very thoughtful about investments myself, and I think he is right. If you look at what's dead ahead, and I view it as dead ahead, tangibles do make the most sense. They won't necessarily earn you a lot of money, but they might keep you going if what he believes is coming comes. And I, I'm afraid that I also believe it. I've been saying it for a couple of years now, several years.
+
+[02:43:49] Caller 31 (Tillman):  
+Yeah, I plan on calling his number to get his free information is for booklets that he has.
+
+[02:43:55] Art Bell:  
+Nothing to lose.
+
+[02:43:57] Caller 31 (Tillman):  
+Yeah, and I have another question too. Last night I heard on the show you was talking about your book, and you said that callers of the limited edition of a thousand.
+
+[02:44:07] Art Bell:  
+Yes.
+
+[02:44:08] Caller 31 (Tillman):  
+The callers that aren't going to be able to make it on the trip.
+
+[02:44:11] Art Bell:  
+I'll tell you what I'll do. I'm ready to make an announcement about that, and so after the break at the bottom of the hour, I will announce what I have to say about this special edition. Okay.
+
+[02:44:22] Caller 31 (Tillman):  
+Okay. Yeah, I was wondering because you did say yesterday.
+
+[02:44:24] Art Bell:  
+I did. I. But I. I didn't tell the whole story, and after the break here, I'll tell the rest of the story. Okay.
+
+[02:44:32] Caller 31 (Tillman):  
+All right. Thank you very much.
+
+[02:44:33] Art Bell:  
+All right. Stay right there, and I will indeed blow it all out right after the bottom of the hour break, this is CBC.
+
+[02:45:12] Ross Mitchell (recording):  
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+
+[02:45:37] Art Bell:  
+All right, here I am again.
+
+[02:45:39] Art Bell:  
+Wild card line, you're on the air. Hi.
+
+[02:45:41] Caller 32:  
+Radio Free America.
+
+[02:45:42] Art Bell:  
+Well, good morning.
+
+[02:45:42] Caller 32:  
+Morning, Art. White House plan to groom S&L witness. Beverly Bassett Schaffer, the
+
+[02:45:50] Art Bell:  
+Former
+
+[02:45:50] Caller 32:  
+Arkansas Securities Commissioner,
+
+[02:45:52] Art Bell:  
+Right,
+
+[02:45:52] Caller 32:  
+Approved a proposed stock sale designed to keep Madison Guaranty Savings & Loan afloat. Republican critics have suggested that Hillary Clinton, then the first lady of Arkansas as well as an attorney for Madison, used undue influence. And then it goes on to say, important and if we blank expletive this up, we're done. I'd say that someone's trying to strong arm Miss Bassett into lying for the first lady.
+
+[02:46:20] Art Bell:  
+Well, that could be. There's an awful lot of rickety walls getting ready to fall in on the White House. I'll tell you what, though. I'll bet you. I'll bet you they managed to hold most of this off until after the election. Want a bet?
+
+[02:46:35] Caller 32:  
+I don't think so. I tell you what, they've got Garen now. I mean, this popped out of nowhere after it's been subpoenaed for two years and icky's.
+
+[02:46:45] Art Bell:  
+I know, I know.
+
+[02:46:46] Caller 32:  
+Complicated, I know. I think that they're going down.
+
+[02:46:50] Art Bell:  
+Do not underestimate the power of delay.
+
+[02:46:54] Caller 32:  
+Yeah, but this this story ran national. It just it didn't just pop up in the Washington Times. It ran national, so I keep an eye on this thing. I think they're I think they're going to get him.
+
+[02:47:03] Art Bell:  
+I'll do it, sir. Thank you. Well, maybe maybe not. If I were a bet man, other than on football, I would put my money on his being able to delay any real difficulties until after the election. That's where my money would go because I know the power can be wielded from the White House, not to necessarily forestall something forever, but to keep it buried past a certain date. Remarkable things can be done. God, I'm getting so cynical. First time caller line, you're on the air.
+
+[02:47:42] Art Bell:  
+Hi.
+
+[02:47:43] Caller 33 (John):  
+Morning, Art.
+
+[02:47:43] Art Bell:  
+Good morning to you.
+
+[02:47:45] Caller 33 (John):  
+Never believe I got through. This is John from Dane, Wisconsin.
+
+[02:47:47] Art Bell:  
+Well, you're through.
+
+[02:47:48] Caller 33 (John):  
+Well, great. I had a quick question about Vidian for you.
+
+[02:47:51] Art Bell:  
+All right.
+
+[02:47:52] Caller 33 (John):  
+Are they going to produce an OS/2 version of that software? Do you know?
+
+[02:47:57] Art Bell:  
+That's a good question. And I don't have a good answer. So.
+
+[02:48:02] Caller 33 (John):  
+Well, you can put put a bug in their ear for us. I use OS/2, and I OS/2 Warp with, and it has Windows in it. But unfortunately, the version I sell right now, I can't use it because it doesn't have some of the drivers from Windows in it.
+
+[02:48:16] Art Bell:  
+Correct. Gee, there ought to be a way to get around that.
+
+[02:48:19] Caller 33 (John):  
+Okay, well, maybe I'll look into it and I'll get back to you.
+
+[02:48:21] Art Bell:  
+All right, thanks
+
+[02:48:21] Caller 33 (John):  
+Thanks a lot, Art.
+
+[02:48:22] Art Bell:  
+Take care. There ought to be a way to get those drivers in there. Wildcard line, you're on the air. Hi.
+
+[02:48:27] Caller 34 (Jim):  
+Hi, Art. How you doing?
+
+[02:48:28] Art Bell:  
+Okay.
+
+[02:48:28] Caller 34 (Jim):  
+This might be a tough call.
+
+[02:48:30] Art Bell:  
+Well, I I get a lot of tough calls.
+
+[02:48:32] Caller 34 (Jim):  
+Well, I hope this is one of them.
+
+[02:48:34] Art Bell:  
+All right.
+
+[02:48:34] Caller 34 (Jim):  
+Jim from Mission Hills. I called you a few nights ago, and I was drunk.
+
+[02:48:37] Art Bell:  
+Oh, were you?
+
+[02:48:38] Caller 34 (Jim):  
+Yeah, I was. I brought up something about why doesn't one of the Republican candidates, given there's this Contract with America that that Newt's pushing, why doesn't someone come to the fore? But anyway, I didn't call about that. I called about your guest tonight.
+
+[02:48:56] Art Bell:  
+Yes. Uh huh. Sure.
+
+[02:48:58] Caller 34 (Jim):  
+What possessed you to put that man
+
+[02:49:01] Art Bell:  
+on? Trying to get information. What possessed me to put him on? I think
+
+[02:49:06] Caller 34 (Jim):  
+he was he was a scaremonger.
+
+[02:49:07] Art Bell:  
+No, he wasn't. No, he isn't. And I happen to believe what he said is absolutely dead on.
+
+[02:49:12] Caller 34 (Jim):  
+What? We're going to have to, you know, start spending gold. You know, that's the only thing of value in in Paris era.
+
+[02:49:18] Art Bell:  
+No, and that isn't what he said.
+
+[02:49:20] Caller 34 (Jim):  
+I didn't hear a whole lot.
+
+[02:49:22] Art Bell:  
+Oh, it's obvious.
+
+[02:49:23] Caller 34 (Jim):  
+Well, I heard his eight hundred number.
+
+[02:49:25] Art Bell:  
+Yup.
+
+[02:49:27] Caller 34 (Jim):  
+Yeah. And it's
+
+[02:49:27] Art Bell:  
+he is in no he is he is in no way connected to us or our sponsors or anybody else.
+
+[02:49:33] Caller 34 (Jim):  
+Yeah, but he's selling gold.
+
+[02:49:34] Art Bell:  
+He probably is. Yes.
+
+[02:49:36] Caller 34 (Jim):  
+Of course he is.
+
+[02:49:37] Art Bell:  
+And I have I have North American Trading, which is my sponsor and sells gold.
+
+[02:49:41] Caller 34 (Jim):  
+I know they do.
+
+[02:49:42] Art Bell:  
+A lot of people sell gold. Yeah,
+
+[02:49:44] Caller 34 (Jim):  
+but gold is only suppose. Well, I shouldn't say this. I'm a CPA.
+
+[02:49:49] Unknown Speaker 6 (recording):  
+Call the Wild Card Lines, area 702-727-1295.
+
+[02:49:55] Art Bell:  
+Well, all right now, you know, sir, I've got to ask you something. I don't mind taking a tough call. All right, I don't mind taking a tough call. Thank you. But either A, you are drunk again, or B, you're not aware that you can't use that kind of language on the radio. I don't know which it is. You tell me.
+
+[02:50:12] Caller 34 (Jim):  
+I be honest with you, I felt that that I'm
+
+[02:50:16] Art Bell:  
+asking you: Are you drunk, or are you simply not aware that you can't use four-letter words on the air?
+
+[02:50:22] Caller 34 (Jim):  
+No, I was actually angry that the man was stirring up, you know, fright out there in America. I was. That's what I was afraid of, and that's what I was concerned about.
+
+[02:50:34] Art Bell:  
+I see. Well, I'm going to try it one more time, and then if you don't answer, I'm going to hang up on you.
+
+[02:50:40] Caller 34 (Jim):  
+Okay.
+
+[02:50:40] Art Bell:  
+My question is, you're not
+
+[02:50:42] Caller 34 (Jim):  
+drunk.
+
+[02:50:42] Art Bell:  
+You're not drunk.
+
+[02:50:43] Caller 34 (Jim):  
+No.
+
+[02:50:44] Art Bell:  
+So then, are you aware that there are ways to say things without using the S word or the F word?
+
+[02:50:50] Caller 34 (Jim):  
+Yes, I am.
+
+[02:50:51] Art Bell:  
+You are. Well, then, can you manage to do that when you call me?
+
+[02:50:55] Caller 34 (Jim):  
+Yes, Art. I can. Yes, I can. I actually, I was, I was. At times, I use that word.
+
+[02:51:03] Art Bell:  
+No, I don't care where you use it, sir. You can use it all day long. You can call your wife those names, but you can't come on.
+
+[02:51:10] Caller 34 (Jim):  
+I would never consider doing that.
+
+[02:51:11] Art Bell:  
+Well, then, then don't. Then, then please don't consider coming on the air and insulting all of us by doing it.
+
+[02:51:19] Caller 34 (Jim):  
+I understand. I'm sorry.
+
+[02:51:20] Art Bell:  
+All right. Thank you very much for the call, and frankly, when somebody uses language like he just used, it completely destroys whatever whatever point he was trying to make. Besides, he was absolutely wrong, and as far as I'm concerned, Andrew Gause is absolutely right. And it's not just Andrew Gause; anybody who sits down and does a little number crunching and looks at what's coming is bound, absolutely bound, and determined to come to the same conclusion. If you don't, you can't count. West of the Rockies, you're on the air. Hi,
+
+[02:51:59] Caller 35 (Phil):  
+Art. My name is Phil in Oregon City.
+
+[02:52:01] Art Bell:  
+Hi, Phil.
+
+[02:52:02] Caller 35 (Phil):  
+How you doing?
+
+[02:52:03] Art Bell:  
+You're in Oregon City. Isn't that one of the really totally flooded out?
+
+[02:52:07] Caller 35 (Phil):  
+I wanted to I wanted to let you know something. Don't be misled into thinking that Portland didn't flood. What happened was the waterfront didn't flood. That's where everybody was building up the wall.
+
+[02:52:17] Art Bell:  
+Well, I know, but it had the river actually spilled over the wall, sir?
+
+[02:52:20] Caller 35 (Phil):  
+Well, in different places it actually did, but not down not down at the at the Tom McCall waterfront.
+
+[02:52:27] Art Bell:  
+In other words, it didn't flood city center.
+
+[02:52:29] Caller 35 (Phil):  
+Well, one side of it it did, and and kind of the northeast side pretty bad. But but downtown Portland proper was was spared. Yeah, right. It was lucky. There was quite a quite a thing going on there, and
+
+[02:52:43] Art Bell:  
+The Oregon Convention Center, I take it, is intact.
+
+[02:52:46] Caller 35 (Phil):  
+Oh, it's beautiful. Right, right up next to the Rose Garden.
+
+[02:52:49] Art Bell:  
+Ah, good. All right.
+
+[02:52:50] Caller 35 (Phil):  
+Yeah, it's high and dry. You're going to like it there. It's a real beautiful building, big glass colosseums. It's really nice.
+
+[02:52:55] Art Bell:  
+Okay. And
+
+[02:52:56] Caller 35 (Phil):  
+anybody that doesn't invest in gold is a fool.
+
+[02:52:59] Art Bell:  
+Yeah, I know.
+
+[02:53:00] Caller 35 (Phil):  
+So, okay, my two cents worth.
+
+[02:53:02] Art Bell:  
+Thank you, my friend. Look, anybody who goes and takes all of their money and puts it in gold is a fool. Anybody who doesn't recognize the tangibles, and that's what he was preaching, are going to be very, very important, and that any portfolio should contain some percentage of tangibles, whether it's gold, silver, food, guns, tangibles, things, is not a very safe portfolio at all. So, Mr. Gause was correct, and this last caller was correct as well, and so am I. Okay, east of the Rockies, you're on the air. Hi. Hello. West of the Rockies, you're on the air. Good morning.
+
+[02:53:53] Caller 36:  
+Good morning, Art.
+
+[02:53:54] Art Bell:  
+Hi.
+
+[02:53:54] Caller 36:  
+The Washington and Oregon flood sure is devastating, ain't it?
+
+[02:53:59] Art Bell:  
+Yes, it is.
+
+[02:54:00] Caller 36:  
+Yeah, I got an idea of how they can prevent a future catastrophe like that.
+
+[02:54:06] Art Bell:  
+How, how would you suggest it would be done?
+
+[02:54:10] Caller 36:  
+They, they, and.
+
+[02:54:11] Art Bell:  
+Sir, you've got your radio on in the background. Would you turn that off for us, please?
+
+[02:54:16] Caller 36:  
+Then the other states.
+
+[02:54:19] Art Bell:  
+Well, bye. Still had his radio on.
 
 [02:54:21] Caller 37:  
 Yes. Hello. Yes. I have a question.
