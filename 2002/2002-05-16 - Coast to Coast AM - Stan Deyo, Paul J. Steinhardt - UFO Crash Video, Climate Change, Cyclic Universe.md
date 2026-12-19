@@ -1757,7 +1757,13 @@ There'd be they'd merge, and there would be a release of energy. So, so the grav
 Okay, not a lot of time here. First-time caller line, you're on the air with Professor Steinhardt. Hello.
 
 [02:49:02] Caller 7 (Curtis):  
-Hello, Professor. Hi. Hi, this is Curtis from San Diego. I have a question on black holes. Now that you're talking about it, that's quite appropriate.
+Hello, Professor.
+
+[02:49:04] Paul J. Steinhardt:  
+Hi.
+
+[02:49:05] Caller 7 (Curtis):  
+Hi, this is Curtis from San Diego. I have a question on black holes. Now that you're talking about it, that's quite appropriate.
 
 [02:49:12] Art Bell:  
 Okay, fire away.
