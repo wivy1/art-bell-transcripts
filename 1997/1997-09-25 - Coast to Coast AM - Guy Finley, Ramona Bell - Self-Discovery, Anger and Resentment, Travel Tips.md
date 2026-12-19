@@ -2172,16 +2172,40 @@ Oh, Kadena?
 Yes, yes.
 
 [02:51:23] Art Bell:  
-No kidding, my old alma mater, Kadena. Really? Yes.
+No kidding, my old alma mater, Kadena.
+
+[02:51:26] Caller 15 (John):  
+Really?
+
+[02:51:27] Art Bell:  
+Yes.
 
 [02:51:27] Caller 15 (John):  
 I listen to the show all over the internet.
 
 [02:51:30] Art Bell:  
-Uh-huh. How's Gate Two Street, still about the same? Gate Two Street is about the same. All right. Well, thanks for the call, and you call me again, please. Okay. Thank you. Take care. That's the island of Okinawa, where the day is different, and believe me, the life is very different. First time caller line, you're on the air. Hi,
+Uh-huh. How's Gate Two Street, still about the same?
+
+[02:51:33] Caller 15 (John):  
+Gate Two Street is about the same.
+
+[02:51:37] Art Bell:  
+All right. Well, thanks for the call, and you call me again, please.
+
+[02:51:40] Caller 15 (John):  
+Okay. Thank you.
+
+[02:51:40] Art Bell:  
+Take care. That's the island of Okinawa, where the day is different, and believe me, the life is very different. First time caller line, you're on the air.
 
 [02:51:52] Caller 16:  
-Hello, Mr. Bell. Yes, all in Fresno, California. Hi there. Hi there. I find that your guest, Mr. Finley, had plenty of good content. I mean, I like just the content. If I could read it on paper, I'd say it was great. But his presentation was lacking, and I think he can improve on it. By that I mean his speaking style, his tone. It was just a little. He had a little sharp tone, so it looked. It sounded like he was scolding us. But I really do think he knows what he's talking about, and it had plenty of meaning in it. Mm-hmm.
+Hi. Hello, Mr. Bell. Yes, all in Fresno, California.
+
+[02:51:55] Art Bell:  
+Hi there.
+
+[02:51:56] Caller 16:  
+Hi there. I find that your guest, Mr. Finley, had plenty of good content. I mean, I like just the content. If I could read it on paper, I'd say it was great. But his presentation was lacking, and I think he can improve on it. By that I mean his speaking style, his tone. It was just a little. He had a little sharp tone, so it looked. It sounded like he was scolding us. But I really do think he knows what he's talking about, and it had plenty of meaning in it. Mm-hmm.
 
 [02:52:31] Art Bell:  
 It is, of course, the spiritual way. There's no question. I mean, he was on the righteous side of things. Yeah. And that is what Jesus preached, and that is to turn the other cheek and all the rest of it. However, I guess I would offer up the fact that he also seemed to go after the money changers with some diligence.
@@ -2190,16 +2214,22 @@ It is, of course, the spiritual way. There's no question. I mean, he was on the 
 I see. I just what I thought, perhaps on your part, Mr. Bell, and a few other callers, is they reacted very negatively to his tone of voice and really couldn't get the value of his message because his oral presentation was just.
 
 [02:53:13] Art Bell:  
-Well, how you deliver a message very important. Yes,
+Well, how you deliver a message very important.
 
-[02:53:15] Caller 16:  
-And that's how I found that was the biggest the weakest link in his chain, so to speak.
+[02:53:16] Caller 16:  
+Yes, and that's how I found that was the biggest the weakest link in his chain, so to speak.
 
 [02:53:23] Art Bell:  
-Well, it's very important. I mean, when you're dealing with a vocal medium, you've got to be able to deliver the message in that medium well to be understood. Mm-hmm.
+Well, it's very important. I mean, when you're dealing with a vocal medium, you've got to be able to deliver the message in that medium well to be understood.
 
 [02:53:32] Caller 16:  
-And I found a few writers that I've met in my life have that problem. They're very good in choosing their words on paper, yes, sir.
+Mm-hmm. And I found a few writers that I've met in my life have that problem. They're very good in choosing their words.
+
+[02:53:40] Art Bell:  
+On paper.
+
+[02:53:40] Caller 16:  
+Yes, sir.
 
 [02:53:41] Art Bell:  
 And not so well at vocally expressing them.

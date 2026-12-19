@@ -1127,7 +1127,10 @@ It could go years. Okay, and I think that is unconscionable. I think that's a di
 All right, let's go to the phones. First time caller line. You're on the air with Boris Said. Hello.
 
 [02:05:15] Caller 2:  
-Greetings, Art and Boris. Hi there.
+Greetings, Art and Boris.
+
+[02:05:16] Boris Said:  
+Hi there.
 
 [02:05:17] Art Bell:  
 Where are you, sir? Where are you?
@@ -1694,7 +1697,13 @@ Beautiful program, Art. Really fantastic. I goosebumps all over. The Sphinx has 
 By Uli?
 
 [02:33:07] Caller 13:  
-No, Yusuf. Yusuf Ali. Yusuf Ali. Yusuf Ali. Okay. Right. All right. And look through there and study that, and you can get a lot of information out of that. Okay. All right. All right. Thank you for the good show, Said.
+No, Yusuf. Yusuf Ali. Yusuf Ali.
+
+[02:33:10] Boris Said:  
+Yusuf Ali. Okay.
+
+[02:33:11] Caller 13:  
+Right. All right. And look through there and study that, and you can get a lot of information out of that. Okay. All right. All right. Thank you for the good show, Said.
 
 [02:33:20] Boris Said:  
 Thank you. Thank you, sir.
