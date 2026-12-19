@@ -1213,11 +1213,8 @@ Sounds like you fell across the room to us.
 [01:26:17] Caller 3 (Mike):  
 I was just going. I was just going over to the kitchen to turn the oven off, and then you came through.
 
-[01:26:23] Art Bell:  
-Sorry about that.
-
-[01:26:24] Caller 3 (Mike):  
-Back. Got to go back. So, hey, Art, how's it going?
+[01:26:23] Caller 3 (Mike):  
+Sorry about that. Back. Got to go back. So, hey, Art, how's it going?
 
 [01:26:29] Art Bell:  
 Well, sir, go ahead.
@@ -1900,10 +1897,10 @@ Yes.
 How they're not used by any other. I'm getting echo. Yeah.
 
 [02:09:52] Art Bell:  
-Yeah, there's something wrong with this connection, Michael. I'm sorry. What you can try doing once you get on Skype, there is an echo server. It's called an echo server. So you can just click on that and talk into it, and it will play back your audio to you. So if you're trying to test and get your audio right, use the Skype echo server. And when you've got it right, call back. Marysville, something or another. Hello.
+Yeah, there's something wrong with this connection, Michael. I'm sorry. What you can try doing once you get on Skype, there is an echo server. It's called an echo server. So you can just click on that and talk into it, and it will play back your audio to you. So if you're trying to test and get your audio right, use the Skype echo server. And when you've got it right, call back. Marysville, something or another.
 
-[02:10:18] Caller 16:  
-Hi. Is this me?
+[02:10:16] Caller 16:  
+Hello. Hi. Is this me?
 
 [02:10:20] Art Bell:  
 It well, only you know that for sure. But it sounds a lot like you, sir.
@@ -1975,10 +1972,10 @@ Really? It sounds like a good reason for a trip, actually. So you really think t
 I hear that every day from people in my store. Again, it may not work for you, but I hear it all the time. Herniated discs, you know, post-surgical issues, just general back pain. Depending on the strain, typically a heavy indica will help that.
 
 [02:13:44] Art Bell:  
-Right. Well, somebody had to ask, of course. Wilmington, North Carolina. Hello.
+Right. Well, somebody had to ask, of course. Wilmington, North Carolina.
 
-[02:13:48] Caller 18:  
-Hello, Art.
+[02:13:47] Caller 18:  
+Hello. Hello, Art.
 
 [02:13:51] Art Bell:  
 Back there in tobacco country, right?
