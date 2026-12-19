@@ -1580,7 +1580,13 @@ Oh, that's true.
 Yes.
 
 [01:19:57] Art Bell:  
-Jim Berkland, the geologist, watches that very closely. Right for earthquakes and so forth and so on. And I would think you would want to because you certainly wouldn't want to be in the hole when there's an earthquake.
+Jim Berkland, the geologist, watches that very closely.
+
+[01:20:02] Dallas Thompson:  
+Right.
+
+[01:20:03] Art Bell:  
+For earthquakes and so forth and so on. And I would think you would want to because you certainly wouldn't want to be in the hole when there's an earthquake.
 
 [01:20:08] Dallas Thompson:  
 Actually, the animals are really sensitive. The whales and dolphins are already experiencing the shift. We are already in the shift. It's already started. It's just a slow process before it does it real quick. That's why the animals are going to go berserk again. They're going to beach themselves. Sharks-they're going to attack again. A lot of people say that's with heart, but it goes beyond and it has.
@@ -3395,7 +3401,13 @@ Okay, I'm getting thousands of email from all the world, and I apologize, I can'
 Well, where do people send you email?
 
 [02:17:28] Dallas Thompson:  
-Okay, they can go to `cosmicmanuscript.com`. Yeah. And that's actually my book. I'm really excited. I wrote a book.
+Okay, they can go to `cosmicmanuscript.com`.
+
+[02:17:31] Art Bell:  
+Yeah.
+
+[02:17:32] Dallas Thompson:  
+And that's actually my book. I'm really excited. I wrote a book.
 
 [02:17:35] Art Bell:  
 Yeah. Oh, you did. Oh, you wrote a book.
@@ -3736,11 +3748,14 @@ We're just getting toward the turbulence.
 [02:30:33] Art Bell:  
 The fan.
 
-[02:30:34] Dallas Thompson:  
+[02:30:34] Art Bell:  
 Yes.
 
-[02:30:34] Art Bell:  
-Exactly. All right. Anything else here?
+[02:30:36] Dallas Thompson:  
+Exactly.
+
+[02:30:36] Art Bell:  
+All right. Anything else here?
 
 [02:30:38] Caller 15 (Nikki):  
 No, that's all. I love you. I appreciate.

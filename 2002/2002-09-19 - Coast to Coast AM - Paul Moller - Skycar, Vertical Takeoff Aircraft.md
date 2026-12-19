@@ -1625,7 +1625,13 @@ Yeah, that's fast.
 If you were to do that without the pressurization, it would be a painful experience. So pressurization again eases that process and makes it less painful, or at least hopefully not painful whatsoever to do that.
 
 [02:36:36] Art Bell:  
-Bad thing to do with a cold. Have you ever done that? Oh, yeah, of course. Well, I'll tell you to pack it in there like cement. All right, here we go. First-Time Caller line. You're on the air with Dr. Paul Moller. Hi.
+Bad thing to do with a cold. Have you ever done that?
+
+[02:36:38] Paul Moller:  
+Oh, yeah.
+
+[02:36:40] Art Bell:  
+Of course. Well, I'll tell you to pack it in there like cement. All right, here we go. First-Time Caller line. You're on the air with Dr. Paul Moller. Hi.
 
 [02:36:47] Caller 13:  
 Yeah, hi, Doctor. I'm calling from the island of Kauai in Hawaii.

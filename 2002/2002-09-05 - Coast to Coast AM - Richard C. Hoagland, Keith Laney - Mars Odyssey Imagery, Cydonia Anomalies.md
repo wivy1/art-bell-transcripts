@@ -566,7 +566,13 @@ Gotcha.
 This is 2,000 square miles of Martian real estate.
 
 [00:27:56] Art Bell:  
-Okay. All right. Yes.
+Okay.
+
+[00:27:56] Richard C. Hoagland:  
+All right.
+
+[00:27:57] Art Bell:  
+Yes.
 
 [00:27:57] Richard C. Hoagland:  
 And as you look from the top to the bottom of the image, you will see that there is a qualitative change in these blocks, in these rectangles. They appear to have little bright rims in the north of the thing.
@@ -2540,7 +2546,13 @@ Sure.
 And in fact, we tried to get some of that data from our source, and there was a bit of a tizzy because when we asked for it, some people thought we'd actually been given classified data, and we had a bit of a dust up earlier last week until it was clarified that no one had given us anything that we weren't supposed to have. So we're looking at every aspect of this, and I want to bring you now back to more data. Look at image number, I think it's six. All right.
 
 [01:50:44] Art Bell:  
-Hold on. Image number six. It's a side by side comparison. Okay, this is a final one, actually. Okay, I'm at six.
+Hold on. Image number six.
+
+[01:50:48] Richard C. Hoagland:  
+It's a side by side comparison.
+
+[01:50:50] Art Bell:  
+Okay, this is a final one, actually. Okay, I'm at six.
 
 [01:50:54] Richard C. Hoagland:  
 Okay. It's a side by side comparison.
