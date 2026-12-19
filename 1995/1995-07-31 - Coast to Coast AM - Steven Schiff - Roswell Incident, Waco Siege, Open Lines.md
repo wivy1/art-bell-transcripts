@@ -279,7 +279,7 @@ All right.
 [00:20:37] Art Bell:  
 Okay, we're going to break here and come back and get the rest of the story from Congressman Schiff, New Mexico. Congressman Schiff. What an answer it is they've given. Well, it it wasn't a balloon. Well, it was a balloon. Well, didn't happen. Did happen. We'll be back.
 
-[00:21:27] Ross Mitchell:  
+[00:21:27] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222, 702-727-1222. Now here again, Art Bell.
 
 [00:21:51] Art Bell:  
@@ -591,7 +591,7 @@ All right, I'm yours.
 [00:43:28] Art Bell:  
 All right, stay right there. Congressman Steven Schiff, New Mexico's. We'll be back.
 
-[00:44:01] Ross Mitchell:  
+[00:44:01] Ross Mitchell (recording):  
 Call Art Bell toll-free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:44:23] Art Bell:  
@@ -829,7 +829,7 @@ I'd be glad to talk to you about that.
 [01:03:42] Art Bell:  
 We'll cover that in a moment and take some calls as promised, and do another half hour. Congressman Schiff, New Mexico's Congressman Schiff, is my guest. More in a moment.
 
-[01:04:24] Ross Mitchell:  
+[01:04:24] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:04:49] Art Bell:  
@@ -1085,7 +1085,7 @@ Do- I'll do my best.
 [01:27:36] Art Bell:  
 Thank you, thank you, Congressman Schiff from New Mexico. This is CBC.
 
-[01:28:12] Ross Mitchell:  
+[01:28:12] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:28:34] Art Bell:  
@@ -1127,7 +1127,7 @@ But look at what this story is saying. It's saying that there is something here.
 
 All right, we're going to break here at the bottom of the hour. I've got new affiliates in Attleboro, Massachusetts, and Hazleton, Pennsylvania, and so everybody else hold off on the east of the Rockies line and let them get through. Calling Massachusetts, Rhode Island, Pennsylvania, 1-800-825-5033 is the number, 1-800-825-5033. This is CBC.
 
-[01:47:22] Ross Mitchell:  
+[01:47:22] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:48:19] Art Bell:  
@@ -1586,7 +1586,7 @@ For having, she he has absolutely no proof that Clinton made the decision, and s
 [02:06:59] Art Bell:  
 All right. On that note, Doc, hold on while we all consider that incredible statement you just made. That somehow you know that Zeliff has got nothing to back it up. Fool. I will look like fool. I will be right back.
 
-[02:07:45] Ross Mitchell:  
+[02:07:45] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:08:07] Art Bell:  
@@ -1892,7 +1892,7 @@ Yes, this program, no matter what anybody says, kind of rocks and rolls all over
 
 I am convinced that we are undergoing a change. I realize that anything in any given year can occur, but it has been too hot. There have been too many deaths. The weather is showing us patterns that I believe are unusual and represent a change. I've got a lot of people faxing me about this. I'm going to pick out a couple of people who study the weather, and I think I'm going to have them on as guests. This is CBC.
 
-[02:26:44] Ross Mitchell:  
+[02:26:44] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at seven zero two- 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:27:08] Art Bell:  
@@ -2303,7 +2303,7 @@ All right, sir. Thank you. I'm not sure it's a dastardly deed, and I'm not sure 
 
 So try it. Let me repeat one other number because this is critical. The cutoff is tomorrow for our newsletter. If you want the issue with the incredible Roswell photographs, and let me tell you, the four best photographs, we'll get all five in there, but the four best are going to take a full half page each. Check it out. Deadline time is now. Call 1-800-917-4278. If you want those photographs, the copy of the newsletter with those photographs, you've got to you've got to do it now. 1-800-917-4278. Just keep trying.
 
-[02:47:08] Ross Mitchell:  
+[02:47:08] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:47:32] Art Bell:  
@@ -2567,7 +2567,7 @@ If we're not going to get the truth on Roswell, Waco, Whitewater, if everything 
 
 We've got a Category 1 (hopefully it will not move to 2) hurricane with a great deal of moisture moving straight toward southern Florida. Tens of thousands are evacuating. It's going to be a rough season.
 
-[03:05:14] Ross Mitchell:  
+[03:05:14] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [03:05:42] Art Bell:  

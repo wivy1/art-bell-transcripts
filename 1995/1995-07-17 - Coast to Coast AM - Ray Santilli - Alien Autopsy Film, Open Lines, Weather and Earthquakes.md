@@ -366,7 +366,7 @@ you know our our two local papers, very liberal over the weekend, were discussin
 [00:40:09] Art Bell:  
 I'm a strong supporter of it today, always have been. I agree. There would have been hundreds of thousands of U.S. casualties. And Jerry, I'll tell you something. I think the psychology then is applicable today under certain conditions, and I'll talk about that after the top of the hour, Jerry. I've got to run. We have news. Thank you very much. That's Jerry in Minneapolis from KSTP. I can't believe we're going to have KSTP and WSTP. That's really pretty cool. Anyway,
 
-[00:41:33] Unknown Speaker 2:  
+[00:41:33] Unknown Speaker 2 (recording):  
 This is the CBC Radio Network.
 
 [00:41:35] Art Bell:  
