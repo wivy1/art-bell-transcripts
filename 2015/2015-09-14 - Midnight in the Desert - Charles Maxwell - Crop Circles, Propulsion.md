@@ -1243,7 +1243,7 @@ Awesome. Thank you, Art.
 Good night. Have a good night.
 
 [01:44:12] Caller 13 (Peter):  
-Good night, Art. Can you hear me well?
+G'day, Art. Can you hear me well?
 
 [01:44:14] Art Bell:  
 Good day. I do indeed.
