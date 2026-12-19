@@ -2177,7 +2177,7 @@ Yes, I have. I'm looking at them right now. This is Sean from Tulsa.
 Yes.
 
 [02:20:36] Caller 9 (Sean):  
-And they're remarkable. I mean, there's no way that is. I think these could have been formed naturally. I want to make note of the IR photos, infrared photos.
+And they're remarkable. I mean, there's no way that I think these could have been formed naturally. I want to make note of the IR photos, infrared photos.
 
 [02:20:46] Art Bell:  
 Yes.
@@ -2195,7 +2195,10 @@ I don't know. I wish they'd wake up because I think it's time to go something. I
 All right, caller, got it. One more quickly, wildcard line. You're on the air with Richard C. Hoagland and Art Bell.
 
 [02:21:42] Caller 10 (Fred):  
-Hello. Hello.
+Hello.
+
+[02:21:42] Richard C. Hoagland:  
+Hello.
 
 [02:21:43] Art Bell:  
 Hi. Are you seeing these photographs?
