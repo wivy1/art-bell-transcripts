@@ -17,7 +17,7 @@ Anyway, Nassim Haramein was born in Geneva, Switzerland, in 1962. As early as ni
 No call screening, no waiting on hold, no requirement to kiss Art's ring. Just good talk. Join Art by calling 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:13:22] Art Bell:  
-All right. I just have one more comment on folks. Thank you for all the contact. Don't hurt me. It's going to be a good interview. I'm just interested in the philosophy. I've heard a number of recordings from that group, so don't get me. All right, let's see if we can go all the way to Paris, France, and say hello. Nassim, you're on the air.
+All right. I just have one more comment on Anon, folks. Thank you for all the contact. Don't hurt me. It's going to be a good interview. I'm just interested in the philosophy. I've heard a number of recordings from that group, so don't get me. All right, let's see if we can go all the way to Paris, France, and say hello. Nassim, you're on the air.
 
 [00:13:58] Nassim Haramein:  
 Hi, Art.
@@ -38,7 +38,13 @@ It's amazing, isn't it?
 Yes.
 
 [00:14:37] Nassim Haramein:  
-And when you look at Paris layout, the way the streets are laid out and the geometry of the whole thing, it's an amazing thing. Actually, it is. It's remarkable. There's no, you know, ninety angled corners or very little. It's all round.
+And when you look at Paris layout, the way the streets are laid out and the geometry of the whole thing, it's an amazing thing, actually.
+
+[00:14:46] Art Bell:  
+It is.
+
+[00:14:47] Nassim Haramein:  
+It's remarkable. There's no, you know, ninety angled corners or very little. It's all round.
 
 [00:14:55] Art Bell:  
 That's right.
@@ -53,7 +59,7 @@ Yeah, that's okay. I just went down by the Seine and sat down with some nice Fre
 Food for sure.
 
 [00:15:14] Art Bell:  
-Yeah, down to business here. You're a physicist now. You don't have a doctorate. Many have compared you favorably with, for example, Tesla. You've been at. You've studied physics for thirty years, and so I guess the first and most obvious question is: What in the world led you into the field?
+Yeah, down to business here. You're a physicist. Now, you don't have a doctorate. Many have compared you favorably with, for example, Tesla. You've been at. You've studied physics for thirty years, and so I guess the first and most obvious question is: What in the world led you into the field?
 
 [00:15:37] Nassim Haramein:  
 Well, I think it was a natural curiosity right from the beginning when I was young, trying to, you know, like most people are born and then they're just having this experience we call life, and they don't really think twice about it. But for me, it was like, how is this happening? How is it that I'm alive? And what is all this stuff around me? And how did it get there? And how did I get here? And all that were really kind of fundamental questions that I thought had to be addressed. And so I kind of launched myself on a journey to try to figure some of this stuff out.
