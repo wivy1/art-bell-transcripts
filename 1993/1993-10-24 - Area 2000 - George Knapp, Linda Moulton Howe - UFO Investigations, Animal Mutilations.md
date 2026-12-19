@@ -172,7 +172,7 @@ With my colleagues, I think there was a lot of damage, but with the people that 
 [00:24:28] Art Bell:  
 Let me quickly. I need the station, George. We'll be right back. Good evening, everybody. You're listening to Area 2000.
 
-[00:24:45] Unknown Speaker 2:  
+[00:24:45] Unknown Speaker 2 (recording):  
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
 
 [00:24:49] Art Bell:  
@@ -488,7 +488,7 @@ Okay.
 [00:53:45] Art Bell:  
 All right. Stay right there. If you want to start stacking up on the lines for George Knapp, this will be your opportunity. We'll get the numbers out as soon as we come back from the news. This is Area 2000.
 
-[00:53:59] Unknown Speaker 2:  
+[00:53:59] Unknown Speaker 2 (recording):  
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
 
 [00:54:09] Art Bell:  
@@ -796,7 +796,7 @@ I do. I find it intriguing. Like I said, I think somebody got to him or infiltra
 [01:18:40] Art Bell:  
 No question about it, George. Hold on, just one sec while I ID. You're listening to Area 2000 from Las Vegas, I'm Art Bell. My guest, George Knapp.
 
-[01:18:51] Unknown Speaker 2:  
+[01:18:51] Unknown Speaker 2 (recording):  
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
 
 [01:18:56] Art Bell:  

@@ -259,7 +259,7 @@ Now, this does not- certainly does not concur with scientific method as I learne
 [00:27:05] Art Bell:  
 All right. In the real world. Dan, stand by just one moment, please. I've got to do a quick station identification. We'll be right back to Linda Moulton Howe, and Dan Drasin. You're listening to Area 2000.
 
-[00:27:26] Unknown Speaker 2:  
+[00:27:26] Unknown Speaker 2 (recording):  
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
 
 [00:27:30] Art Bell:  
@@ -551,7 +551,7 @@ Okay.
 [00:53:42] Art Bell:  
 So stay right there. Budd Hopkins is my guest, and we will be opening the telephone lines. So stand by for that. You're listening to Area 2000 from Las Vegas. I'm Art Bell.
 
-[00:53:59] Unknown Speaker 2:  
+[00:53:59] Unknown Speaker 2 (recording):  
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
 
 [00:54:29] Art Bell:  
@@ -933,8 +933,8 @@ Okay.
 [01:19:10] Art Bell:  
 All right, both of you stand by, and we're going to do a quick station identification here.
 
-[01:19:41] Unknown Speaker 2:  
-Gaughan's Plaza downtown, this is KDWN Las Vegas.
+[01:19:41] Unknown Speaker 2 (recording):  
+From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
 
 [01:19:44] Art Bell:  
 All right, we got that done. Good evening, everybody. You're listening to Area 2000. My guest is Budd Hopkins, and we just made a transaction there, and we got the number. And Budd Hopkins now has it back. Now to Budd Hopkins. Budd, are you there?
