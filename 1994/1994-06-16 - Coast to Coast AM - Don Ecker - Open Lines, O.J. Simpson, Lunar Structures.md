@@ -2388,259 +2388,154 @@ Here's another. 'Hey, Art, I really hope you got my eclipse photos. They would m
 
 And on the first-time caller line, you're on the air. Hi.
 
-[02:04:03] Caller 25 (Nathan):  
-Wow, Mr. Bell, this is Nathan.
-
-[02:04:05] Art Bell:  
-Hello, Nathan.
-
-[02:04:06] Caller 25 (Nathan):  
-Well, it's good to talk to you again.
-
-[02:04:09] Art Bell:  
-Gladly.
-
-[02:04:10] Caller 25 (Nathan):  
-I didn't get up your ire too much with that last conversation.
-
-[02:04:13] Art Bell:  
-Well, that's all right. Look, we're not here. We're not serving up mush here. This is the real thing, so don't worry about it.
-
-[02:04:20] Caller 25 (Nathan):  
-Ah, yes, indeed. I'd like to talk about treaties if I could. This sounds completely off the wall, but believe me, I think it fits with something very important.
-
-[02:04:30] Art Bell:  
-Well, it'll fit right in. So go ahead.
-
-[02:04:32] Caller 25 (Nathan):  
-Okie doke. I would like to discuss the idea- okay, throwing an idea out there- of a different kind of ratification for treaties. Not peace treaties to end wars, but treaties like- I'm not sure if GATT's a treaty or an agreement, but a treaty of that nature. And it would involve ratification by the states.
-
-[02:04:55] Art Bell:  
-Ratification by the states. In other words, you think not enough parties are being heard from here?
-
-[02:05:00] Caller 25 (Nathan):  
-I think that ratification- Well, again, I don't have a solid, definite view yet, but I'm considering very seriously the notion that just having the Senate to ratify is not- it's not enough to preserve in these kind of treaties sovereignty issues for smaller local communities. Again, I'm not sure if GATT's a treaty or an agreement, but if it's a treaty, oh boy.
-
-[02:05:26] Art Bell:  
-Well, I believe it is a treaty.
-
-[02:05:28] Caller 25 (Nathan):  
-Wow!
-
-[02:05:29] Art Bell:  
-And I'm not sure about GATT myself yet. There are a few things in GATT that do bother me, so I'm trying to- I'm looking more carefully, and I'm not ready to say yet.
-
-[02:05:40] Caller 25 (Nathan):  
-Well, there's a lot of things in GATT, quite frankly, that bother me, and if this is a treaty-
-
-[02:05:44] Art Bell:  
-Were you, were you an NAFTA supporter?
-
-[02:05:46] Caller 25 (Nathan):  
-Heck no, no.
-
-[02:05:48] Art Bell:  
-Well, I was, and I'm hesitating a little at GATT. Well-
-
-[02:05:53] Caller 25 (Nathan):  
-NAFTA was an agreement.
-
-[02:05:54] Art Bell:  
-That's right.
-
-[02:05:56] Caller 25 (Nathan):  
-So at least we can get out of it.
-
-[02:05:57] Art Bell:  
-Right.
-
-[02:05:58] Caller 25 (Nathan):  
-And it just seems to me that- that-
-
-[02:06:02] Art Bell:  
-A- and by the way, I'm not really sure on that.
-
-[02:06:05] Caller 25 (Nathan):  
-I understand.
-
-[02:06:06] Art Bell:  
-So we'll find out.
-
-[02:06:07] Caller 25 (Nathan):  
-And I just think that- that the- it seems to me that the sovereignty of the states in these kinds of issues, particularly where this is practically a- this is practically an overhaul of our whole- almost, it almost seems like it's an overhaul of our old system of government.
-
-[02:06:27] Art Bell:  
-Yeah, what you're demanding, what you're demanding, almost amounts to a referendum.
-
-[02:06:32] Caller 25 (Nathan):  
-Yeah, and that's how that seems to me, Mr. Bell. It seems it wasn't the- it seems like the original reasons why a federal government was created (currency, defense, and treaties like this) are being usurped. And-
-
-[02:06:47] Art Bell:  
-Well, yes, but it's still in the proper arena. In other words, an agreement of this sort would be made by the federal government, and it would be a matter of national economic security.
-
-[02:07:00] Caller 25 (Nathan):  
-Well, but you see, are you sure that it's the job of simply the federal government to be ratifying something like this? Because I ask people to think about this again. I'm throwing out an idea. I'm not claiming to have the definite answers, but I really think we ought to seriously think about this.
-
-[02:07:18] Art Bell:  
-All right. Well, there-
-
-[02:07:19] Caller 25 (Nathan):  
-Seems to me-
-
-[02:07:20] Art Bell:  
-There's a challenge. Let's see what people say. See you later.
-
-[02:07:22] Art Bell:  
-On the toll-free line, you're on the air.
-
-[02:07:52] Caller 21 (John):  
+[02:04:03] Caller 21 (John):  
 Hello, Mr. Bell. Hi. This is John from Phoenix.
 
-[02:07:55] Art Bell:  
+[02:04:06] Art Bell:  
 Hi, John.
 
-[02:07:56] Caller 21 (John):  
+[02:04:07] Caller 21 (John):  
 Hi. I was calling about the O.J. Simpson thing.
 
-[02:07:58] Art Bell:  
+[02:04:09] Art Bell:  
 Yes.
 
-[02:08:00] Caller 21 (John):  
+[02:04:11] Caller 21 (John):  
 I think the real problem that people aren't asking is not whether the press is trying him. It's obvious that they are. The real question is, why are they doing it? And I think it's the same reason that they spent so much time on the Tonya Harding and the Michael Jackson and anything else that came up, because if they didn't talk about that, they'd have to lower themselves to talking about other newsworthy things like, oh, Vince Foster's death, or Travelgate, or even get in more with Paula Jones.
 
-[02:08:27] Art Bell:  
+[02:04:38] Art Bell:  
 O.J. Simpson, in the matter of the allegations or suspicion of a double murder, is big news, sir.
 
-[02:08:35] Caller 21 (John):  
+[02:04:46] Caller 21 (John):  
 Yes, it is big news, but he hasn't even been arrested yet, and I've already seen, I've already seen it on Crossfire, Rivera and CMU.
 
-[02:08:42] Art Bell:  
+[02:04:53] Art Bell:  
 Everywhere.
 
-[02:08:43] Caller 21 (John):  
+[02:04:54] Caller 21 (John):  
 Oh, it's all over the place.
 
-[02:08:44] Art Bell:  
+[02:04:55] Art Bell:  
 Of course.
 
-[02:08:45] Caller 21 (John):  
+[02:04:56] Caller 21 (John):  
 But the real thing was the Tonya Harding and Nancy Kerrigan thing. That was just absolutely ridiculous. And you see this trend. They don't want to talk about the scandals that are going on in the Clinton administration. If this was a Republican administration, they'd be impeached by now.
 
-[02:08:59] Art Bell:  
+[02:05:10] Art Bell:  
 Well, I'm almost glad that there's room in the news for some less than weighty stories. You know, I followed the Harding business very closely. I enjoyed it in a lot of ways. Pretty sick.
 
-[02:09:14] Caller 21 (John):  
+[02:05:25] Caller 21 (John):  
 Well, it was good for about the first week, but after about the second month, it got a little boring.
 
-[02:09:19] Art Bell:  
+[02:05:30] Art Bell:  
 Well, yeah, like most things, they do it to death. But you know, some of the- there's room in the news for some things that are not the Koreas.
 
-[02:09:28] Caller 21 (John):  
+[02:05:39] Caller 21 (John):  
 You know,
 
-[02:09:30] Art Bell:  
+[02:05:41] Art Bell:  
 I understand your complaint.
 
-[02:09:31] Caller 21 (John):  
+[02:05:42] Caller 21 (John):  
 That's just my opinion, because I mean, I- unfortunately, being a conservative, we have to get most of our information from you or Rush Limbaugh, and automatically, when you talk to somebody about it and you tell them, 'I heard it from Art Bell or heard it on the Rush Limbaugh Show,'
 
-[02:09:44] Art Bell:  
+[02:05:55] Art Bell:  
 Right?
 
-[02:09:44] Caller 21 (John):  
+[02:05:55] Caller 21 (John):  
 They throw their arms up in the air. But if the normal press would just spend half their time on it, digging into the mystery around Vince Foster's death or the possible felonies that were committed by Bill Clinton in Travelgate, be- it'd be ridiculous.
 
-[02:09:59] Art Bell:  
+[02:06:10] Art Bell:  
 Well, with the special prosecutor looking into all this, it's sort of temporarily silenced it. But trust me.
 
-[02:10:11] Caller 21 (John):  
+[02:06:22] Caller 21 (John):  
 Oh, yeah.
 
-[02:10:12] Art Bell:  
+[02:06:23] Art Bell:  
 Trust me. The hearings are coming up, and when they do, believe me, it'll be big news.
 
-[02:10:19] Caller 21 (John):  
+[02:06:30] Caller 21 (John):  
 Well, I hope so because for 12 years we heard about how bad the Republicans were, and I just like to see if they can take it as well as they can dish it out.
 
-[02:10:29] Art Bell:  
+[02:06:40] Art Bell:  
 Every yellow dog has his day. I gotta go, sir. Huh? I gotta go.
 
-[02:10:33] Caller 21 (John):  
+[02:06:44] Caller 21 (John):  
 All right.
 
-[02:10:34] Art Bell:  
+[02:06:45] Art Bell:  
 Thank you. Yeah, there's a day and time for things, and I do recognize that the news has an agenda of its own in the way it follows stories, and right now Whitewater is kind of sitting in the investigative stage, and so most people are staying away from it. It looks now as though the hearings on Whitewater will come, probably about 30 days to the day after the special investigator finishes his business, when he concludes one way or the other. From about 30 days from that date, the congressional hearings will begin, and there may be room to move all over the place, and Vince Foster will be, I'm sure, a large part of that. So it's coming.
 
 Listen, there is one other thing I wish to mention. A man called about 45 minutes ago and told me about a breaking story in the Reno area. And I don't wish to invade anybody's privacy, but I do want to know more about the story. The story is that, as he told it now, it's from a caller, that a three-year-old child in Reno has been taken from her house while her mother showered, kidnapped from her house. And if you have any more information on that, I would appreciate very much a call.
 
 On the wildcard line, you're on the air. Hello.
 
-[02:12:17] Caller 22 (Dan):  
+[02:08:28] Caller 22 (Dan):  
 Happy birthday, Art.
 
-[02:12:18] Art Bell:  
+[02:08:29] Art Bell:  
 Thank you.
 
-[02:12:19] Caller 22 (Dan):  
+[02:08:30] Caller 22 (Dan):  
 I'm gonna get to a better phone here. Yeah, this is Dan from the University District.
 
-[02:12:24] Art Bell:  
+[02:08:35] Art Bell:  
 Hi, Dan.
 
-[02:12:25] Caller 22 (Dan):  
+[02:08:36] Caller 22 (Dan):  
 Hi. Richard Hoagland's gonna be up here, I just found out, July 10th, giving his presentation of the pictures of the moon. So I'm gonna go to that.
 
-[02:12:36] Art Bell:  
+[02:08:47] Art Bell:  
 Well, he's due to be on Dreamland. Boy, you know what? He's due to be on Dreamland. Let me see. I think it's July 10th. It sure is. July 10th. He's due to be on Dreamland.
 
-[02:12:48] Caller 22 (Dan):  
+[02:08:59] Caller 22 (Dan):  
 Oh, same night.
 
-[02:12:49] Art Bell:  
+[02:09:00] Art Bell:  
 Great. Oh, he's gonna be a busy guy, isn't he?
 
-[02:12:52] Caller 22 (Dan):  
+[02:09:03] Caller 22 (Dan):  
 Well, he sure is. Yeah, he'll be at Kane Hall at the university from about 7 to 10, I guess. And-
 
-[02:12:59] Art Bell:  
+[02:09:10] Art Bell:  
 All right.
 
-[02:13:03] Caller 22 (Dan):  
+[02:09:14] Caller 22 (Dan):  
 Yeah, yeah, I do. Yeah, I've already heard it. Yeah, but it's a great show.
 
-[02:13:07] Art Bell:  
+[02:09:18] Art Bell:  
 I recommend it to everybody. It's very important.
 
-[02:13:10] Caller 22 (Dan):  
+[02:09:21] Caller 22 (Dan):  
 Absolutely, yeah. I can't wait to see those pictures.
 
 Do you know what you're going to do for your birthday yet?
 
-[02:13:19] Art Bell:  
+[02:09:30] Art Bell:  
 Well, no, I don't. We're going to do something special. I don't know what.
 
-[02:13:23] Caller 22 (Dan):  
+[02:09:34] Caller 22 (Dan):  
 And the other question is, with that stuff you put on your hoses, has it helped yet?
 
-[02:13:29] Art Bell:  
+[02:09:40] Art Bell:  
 Yeah, I have been out now every break, every single break, and I turn on my floods, and I have not seen one rabbit. And you know what that means? That means that I've missed the fun because I would have- I'd give, I'd give a substantial sum to be able to just sit out there and watch them come up and bite into the thing and see their little whiskers screw up, see them, maybe hear them screech a few times and hear them run away. I'd give almost anything for that.
 
-[02:14:02] Caller 22 (Dan):  
+[02:10:13] Caller 22 (Dan):  
 Well, too bad a video cam wasn't set up, but that's okay as long as it works. That's the important thing.
 
-[02:14:07] Art Bell:  
+[02:10:18] Art Bell:  
 Boy, now you just gave me another idea. The trouble is, I'd need enough light out there.
 
-[02:14:12] Caller 22 (Dan):  
+[02:10:23] Caller 22 (Dan):  
 Oh yeah, and they don't like the light.
 
-[02:14:14] Art Bell:  
+[02:10:25] Art Bell:  
 They don't. Yeah, they run when the light comes on. All right. Well, listen. Thank you.
 
-[02:14:18] Caller 22 (Dan):  
+[02:10:29] Caller 22 (Dan):  
 Okay.
 
-[02:14:18] Art Bell:  
+[02:10:29] Art Bell:  
 You take care. Bye-bye. Yeah, I know that seems really mean to take some joy, you know, in seeing them bite into that, but it would be joy, and I would enjoy that, and they deserve it.
 
 Here are the Dreamland guests that are coming up. I thought you might enjoy this. Let's see, June 19th, Dr. Chet Snow on past life regressions and future life progressions. That'll be coming up this Sunday. And by the way, a lot of stations joining Dreamland on this Sunday, beginning this Sunday.
@@ -2653,214 +2548,319 @@ On August 7th, a return engagement of Sean Morton, author of The Gulf Breeze Pro
 
 On the toll-free line, you're on the air. Hello.
 
-[02:16:42] Caller 23:  
+[02:12:53] Caller 23:  
 Good morning, Mr. Bell. This is a socialist from Kansas City.
 
-[02:16:44] Art Bell:  
+[02:12:55] Art Bell:  
 Well, well, well. What a- It can't be complete night without you.
 
-[02:16:48] Caller 23:  
+[02:12:59] Caller 23:  
 Yeah. I'll say it for Charlie. I don't care about your birthday. I laughed so hard last night when he said he didn't care about your rabbit.
 
-[02:17:01] Art Bell:  
+[02:13:12] Art Bell:  
 Well, I don't. That's right. And I think I compared him to a growth on the foot too.
 
-[02:17:07] Caller 23:  
+[02:13:18] Caller 23:  
 That's great radio. You know, you got to have some humor in all this serious-
 
-[02:17:11] Art Bell:  
+[02:13:22] Art Bell:  
 Yeah, that's true. You got to laugh every now and then.
 
-[02:17:14] Caller 23:  
+[02:13:25] Caller 23:  
 Hey, this guy that called a while ago that didn't like the news media. God, he's all wet. You know, the newspapers and broadcast media in this whole country is all owned by wealthy individuals.
 
-[02:17:27] Art Bell:  
+[02:13:38] Art Bell:  
 Oh, it is not.
 
-[02:17:28] Caller 23:  
+[02:13:39] Caller 23:  
 Oh, it is too.
 
-[02:17:29] Art Bell:  
+[02:13:40] Art Bell:  
 Oh, not it is not. And you know, not such a bunch of garbage.
 
-[02:17:33] Caller 23:  
+[02:13:44] Caller 23:  
 These reporters that are dedicated to their profession, they try to be- be partial. I believe they do, but they're influenced by the paycheck. They know who's paying the bills, and they write for them, just like they write for the advertisers. You know, advertisers, a Goodyear or Standard Oil or something. They aren't going to put up with-
 
-[02:17:55] Art Bell:  
+[02:14:06] Art Bell:  
 There is, there is rich media in this country. There is moderately rich media, and there's poor media. There's every kind of media you can imagine. We have more freedom of the press. It's a wonderful, wonderful thing we have in this country. It's free.
 
-[02:18:12] Caller 23:  
+[02:14:23] Caller 23:  
 Oh, I think, yeah, I think you're basically right, but to say that the press is biased to the left is really a misnomer. It's biased to the right.
 
-[02:18:23] Art Bell:  
+[02:14:34] Art Bell:  
 Did you see? Did you see? Did you see the interview with Sam Donaldson and Paula Jones?
 
-[02:18:29] Caller 23:  
+[02:14:40] Caller 23:  
 No, I didn't.
 
-[02:18:30] Art Bell:  
+[02:14:41] Art Bell:  
 Oh, too bad.
 
-[02:18:32] Caller 23:  
+[02:14:43] Caller 23:  
 I didn't miss that.
 
-[02:18:32] Art Bell:  
+[02:14:43] Art Bell:  
 I really would have been interested in your objective opinion about where the bias was there.
 
-[02:18:38] Caller 23:  
+[02:14:49] Caller 23:  
 The bias is, where was this gal when it happened? You know, why didn't she go to the police? Why didn't she make a complaint? You know, she sees fame and fortune coming her way. You know, I don't know why. It's just your anti- You know, your real- Your right-wingers are really drugged politics into the gutter. You know, it started with your really horned head.
 
-[02:18:57] Art Bell:  
+[02:15:08] Art Bell:  
 Did we?
 
-[02:18:58] Caller 23:  
+[02:15:09] Caller 23:  
 And, well, actually, yes, you have. You know, we've got all these problems facing us, and all these, you know, world and national- Why, you know, we are talking about-
 
-[02:19:09] Art Bell:  
+[02:15:20] Art Bell:  
 We probably- You know, sir, we probably hired that gal to go sit on Gary Hart's lap, huh?
 
-[02:19:18] Caller 23:  
+[02:15:29] Caller 23:  
 Sir, you you shouldn't hold a man personally accountable for his personal characteristics. If he's doing a good job, you know, it doesn't matter what I do when I go home, as long as when I'm on the job, I do my best and I give my employee, employee or the-
 
-[02:19:36] Art Bell:  
+[02:15:47] Art Bell:  
 So it doesn't matter, a hundred women, a thousand women? Who cares? As long as he's doing a good job.
 
-[02:19:41] Caller 23:  
+[02:15:52] Caller 23:  
 You always hyperbolically- See, that's how you right-wingers always twist the truth, you know. You're on the attack constantly, and you take words and you manipulate them, you know.
 
-[02:19:52] Art Bell:  
+[02:16:03] Art Bell:  
 So you think then this poor president has been cast by conservatives into something that he is not?
 
-[02:19:59] Caller 23:  
+[02:16:10] Caller 23:  
 Oh, yes, definitely. I mean, you people are- you're serious about this politics thing. It's a war with you, and you're going for the jugular. You know, it's money. You're fighting for money, you know, and you're going for the jugular. You don't like his agenda, so you're going to attack him. Let's debate his agenda.
 
-[02:20:18] Art Bell:  
+[02:16:29] Art Bell:  
 Yeah, but look, there's some jugulars hanging out there so far, it's- the people that have them are in danger of tripping over them. In other words, it's out there to be cut or wounded in some way. Well, yeah,
 
-[02:20:34] Caller 23:  
+[02:16:45] Caller 23:  
 Yeah, you're going for it. Let's talk about his agenda instead of talking about his character. You don't like his agenda, okay? Let's address the agenda. Let's talk about employer mandates for health care. You know, let's- That's so-
 
-[02:20:47] Art Bell:  
+[02:16:58] Art Bell:  
 Why? Why? I've been- I've been- Look, sir, sir. I have been taught not to talk about the dead.
 
-[02:20:53] Caller 23:  
+[02:17:04] Caller 23:  
 Not talk about- I'm sorry, didn't hear you.
 
-[02:20:55] Art Bell:  
+[02:17:06] Art Bell:  
 Not to talk about the dead.
 
-[02:20:56] Caller 23:  
+[02:17:07] Caller 23:  
 The dead?
 
-[02:20:57] Art Bell:  
+[02:17:08] Art Bell:  
 Yeah, the dead. The dead.
 
-[02:20:58] Caller 23:  
+[02:17:09] Caller 23:  
 Oh, the dead.
 
-[02:20:59] Art Bell:  
+[02:17:10] Art Bell:  
 The dead. Yeah, the dead.
 
-[02:21:01] Caller 23:  
+[02:17:12] Caller 23:  
 You mean talk bad about him?
 
-[02:21:02] Art Bell:  
+[02:17:13] Art Bell:  
 Yeah, you were asking about employer mandates.
 
-[02:21:05] Caller 23:  
+[02:17:16] Caller 23:  
 Oh, you're saying it's dead. Well, does that mean I can talk about Nixon?
 
-[02:21:09] Art Bell:  
+[02:17:20] Art Bell:  
 Why would you want to do that? Is that the best you can do at the end of the call here, with nothing else works? You're going to talk about Nixon. I got to run, sir. Thanks for the call. Yeah, that's right. Don't speak ill of the dead, right? Employer mandates are dead, absolutely dead. You don't- you what? You don't buy that? You think not? Oh, I think they are. I think they are dead as doorknobs.
 
 Let me take one more quick call on the wild card line. You're on the air. Hello.
 
-[02:21:47] Caller 24 (Val):  
+[02:17:58] Caller 24 (Val):  
 Hi, Art. This is Val in Albuquerque.
 
-[02:21:49] Art Bell:  
+[02:18:00] Art Bell:  
 Hi.
 
-[02:21:49] Caller 24 (Val):  
+[02:18:00] Caller 24 (Val):  
 Got through the first try. I'm so happy because I wanted to answer that guy that just called. Ronald Reagan was a good man who did a good job, and he's responsible for everything bad that's ever happened since the creation of the world,
 
-[02:22:02] Art Bell:  
+[02:18:13] Art Bell:  
 Including the potholes in the road.
 
-[02:22:04] Caller 24 (Val):  
+[02:18:15] Caller 24 (Val):  
 Yeah, and, you know, the fact that I get nosebleeds from my allergies, that's all his fault, and so I don't know where this guy gets off, you know, saying that all of a sudden- Well, I mean, I guess I do because the liberals all do it, but all of a sudden, because it's Bill Clinton, and we love liberals, then, you know, we're gonna- all of a sudden now it's just been invented.
 
-[02:22:21] Art Bell:  
+[02:18:32] Art Bell:  
 Did you see Paula Jones?
 
-[02:22:23] Caller 24 (Val):  
+[02:18:34] Caller 24 (Val):  
 No, unfortunately I didn't.
 
-[02:22:24] Art Bell:  
+[02:18:35] Art Bell:  
 Darn it, darn it, darn it! See, I really would have valued your opinion. I want some female opinions on this.
 
-[02:22:29] Caller 24 (Val):  
+[02:18:40] Caller 24 (Val):  
 Well, I'm sorry about that. I had to work and earn a living.
 
-[02:22:32] Art Bell:  
+[02:18:43] Art Bell:  
 Well, look, they're going to be showing that interview. I guarantee they're going to be repeating it. So,
 
-[02:22:36] Caller 24 (Val):  
+[02:18:47] Caller 24 (Val):  
 Oh, yeah.
 
-[02:22:37] Art Bell:  
+[02:18:48] Art Bell:  
 See it somewhere for me.
 
-[02:22:39] Caller 24 (Val):  
+[02:18:50] Caller 24 (Val):  
 We have time for a name, real quick, for Clinton's foreign policy?
 
-[02:22:41] Art Bell:  
+[02:18:52] Art Bell:  
 Ah, sure, go ahead.
 
-[02:22:43] Caller 24 (Val):  
+[02:18:54] Caller 24 (Val):  
 Well, you remember back in the '70s, there's this horrible comedian called the Unknown Comic who wore a paper bag?
 
-[02:22:47] Art Bell:  
+[02:18:58] Art Bell:  
 Do you want to hold on?
 
-[02:22:48] Caller 24 (Val):  
+[02:18:59] Caller 24 (Val):  
 Sure.
 
-[02:22:49] Art Bell:  
+[02:19:00] Art Bell:  
 All right, hold on. We'll be back.
 
-[02:23:45] Art Bell:  
+[02:19:56] Art Bell:  
 Good morning, everybody. I'm Art Bell. It's good to be here.
 
 On the wild card line, you're back on the air. Thanks for holding.
 
-[02:24:25] Caller 24 (Val):  
+[02:20:36] Caller 24 (Val):  
 Oh, sure. Well, let's see. Where were we? I'm about to turn 30, speaking of birthdays, and I tell you that because I'm going to have to admit that I'm one of those people that's just old enough to have come home from school and watched The Gong Show from time to time. And you remember there was a guy called the Unknown Comic?
 
-[02:24:41] Art Bell:  
+[02:20:52] Art Bell:  
 I do. A really annoying person.
 
-[02:24:44] Caller 24 (Val):  
+[02:20:55] Caller 24 (Val):  
 Oh, yeah, and he always- he wore a bag until, like, the end of the show. Sometimes he'd let you see what he really looked like.
 
 And so I would like to dub Clinton's foreign policy the Unknown Foreign Policy because it sticks its hand out, it sticks its foot out now and again, but we're not really going to see it until it's too late. We're not really going to know what it really is.
 
-[02:25:03] Art Bell:  
+[02:21:14] Art Bell:  
 Well, and then put another way, perhaps, as we look carefully at it, we conclude it is best with a paper bag over its head.
 
-[02:25:10] Caller 24 (Val):  
+[02:21:21] Caller 24 (Val):  
 Oh, absolutely, absolutely.
 
-[02:25:13] Art Bell:  
+[02:21:24] Art Bell:  
 All right, thank you very much.
 
-[02:25:14] Caller 24 (Val):  
+[02:21:25] Caller 24 (Val):  
 Sure.
 
-[02:25:15] Art Bell:  
+[02:21:26] Art Bell:  
 The blowing-in-the-wind foreign policy of Bill Clinton. Jimmy Carter in North Korea, declaring- not quite declaring peace in our time, but very close. The president back home, the hesitant believer, while the man charged with really doing this sort of thing for the United States appears on MacNeil/Lehrer. Weird, weird stuff. I'm tempted to do a Jimmy Carter foreign policy panel, and I might do that.
 
 On the wild card line, you're on the air. Hello.
+
+[02:22:03] Caller 25 (Nathan):  
+Wow, Mr. Bell, this is Nathan.
+
+[02:22:05] Art Bell:  
+Hello, Nathan.
+
+[02:22:06] Caller 25 (Nathan):  
+Well, it's good to talk to you again.
+
+[02:22:09] Art Bell:  
+Gladly.
+
+[02:22:10] Caller 25 (Nathan):  
+I didn't get up your ire too much with that last conversation.
+
+[02:22:13] Art Bell:  
+Well, that's all right. Look, we're not here. We're not serving up mush here. This is the real thing, so don't worry about it.
+
+[02:22:20] Caller 25 (Nathan):  
+Ah, yes, indeed. I'd like to talk about treaties if I could. This sounds completely off the wall, but believe me, I think it fits with something very important.
+
+[02:22:30] Art Bell:  
+Well, it'll fit right in. So go ahead.
+
+[02:22:32] Caller 25 (Nathan):  
+Okie doke. I would like to discuss the idea- okay, throwing an idea out there- of a different kind of ratification for treaties. Not peace treaties to end wars, but treaties like- I'm not sure if GATT's a treaty or an agreement, but a treaty of that nature. And it would involve ratification by the states.
+
+[02:22:55] Art Bell:  
+Ratification by the states. In other words, you think not enough parties are being heard from here?
+
+[02:23:00] Caller 25 (Nathan):  
+I think that ratification- Well, again, I don't have a solid, definite view yet, but I'm considering very seriously the notion that just having the Senate to ratify is not- it's not enough to preserve in these kind of treaties sovereignty issues for smaller local communities. Again, I'm not sure if GATT's a treaty or an agreement, but if it's a treaty, oh boy.
+
+[02:23:26] Art Bell:  
+Well, I believe it is a treaty.
+
+[02:23:28] Caller 25 (Nathan):  
+Wow!
+
+[02:23:29] Art Bell:  
+And I'm not sure about GATT myself yet. There are a few things in GATT that do bother me, so I'm trying to- I'm looking more carefully, and I'm not ready to say yet.
+
+[02:23:40] Caller 25 (Nathan):  
+Well, there's a lot of things in GATT, quite frankly, that bother me, and if this is a treaty-
+
+[02:23:44] Art Bell:  
+Were you, were you an NAFTA supporter?
+
+[02:23:46] Caller 25 (Nathan):  
+Heck no, no.
+
+[02:23:48] Art Bell:  
+Well, I was, and I'm hesitating a little at GATT. Well-
+
+[02:23:53] Caller 25 (Nathan):  
+NAFTA was an agreement.
+
+[02:23:54] Art Bell:  
+That's right.
+
+[02:23:56] Caller 25 (Nathan):  
+So at least we can get out of it.
+
+[02:23:57] Art Bell:  
+Right.
+
+[02:23:58] Caller 25 (Nathan):  
+And it just seems to me that- that-
+
+[02:24:02] Art Bell:  
+A- and by the way, I'm not really sure on that.
+
+[02:24:05] Caller 25 (Nathan):  
+I understand.
+
+[02:24:06] Art Bell:  
+So we'll find out.
+
+[02:24:07] Caller 25 (Nathan):  
+And I just think that- that the- it seems to me that the sovereignty of the states in these kinds of issues, particularly where this is practically a- this is practically an overhaul of our whole- almost, it almost seems like it's an overhaul of our old system of government.
+
+[02:24:27] Art Bell:  
+Yeah, what you're demanding, what you're demanding, almost amounts to a referendum.
+
+[02:24:32] Caller 25 (Nathan):  
+Yeah, and that's how that seems to me, Mr. Bell. It seems it wasn't the- it seems like the original reasons why a federal government was created (currency, defense, and treaties like this) are being usurped. And-
+
+[02:24:47] Art Bell:  
+Well, yes, but it's still in the proper arena. In other words, an agreement of this sort would be made by the federal government, and it would be a matter of national economic security.
+
+[02:25:00] Caller 25 (Nathan):  
+Well, but you see, are you sure that it's the job of simply the federal government to be ratifying something like this? Because I ask people to think about this again. I'm throwing out an idea. I'm not claiming to have the definite answers, but I really think we ought to seriously think about this.
+
+[02:25:18] Art Bell:  
+All right. Well, there-
+
+[02:25:19] Caller 25 (Nathan):  
+Seems to me-
+
+[02:25:20] Art Bell:  
+There's a challenge. Let's see what people say. See you later.
+
+[02:25:22] Art Bell:  
+On the toll-free line, you're on the air.
 
 [02:25:52] Caller 26:  
 Well, happy birthday, Art.
