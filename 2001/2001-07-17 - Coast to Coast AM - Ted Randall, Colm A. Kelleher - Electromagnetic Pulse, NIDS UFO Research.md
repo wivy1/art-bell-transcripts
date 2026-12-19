@@ -1560,7 +1560,7 @@ No, see that's beautiful thing about an RV. You don't have suitcases, sir. Every
 I think something set you up for that accident. I think you were strained doing something during the trip. I don't know what.
 
 [02:28:05] Art Bell:  
-Well, I appreciate your thought, but it should have occurred if it was going to prior to that. Certainly prior to that. No, this was. Listen, trust me when I tell you, I was on the phone. As a matter of fact, I was on the telephone when this happened. I walked out. You know, I'm on the phone all the time. It's like one's glued to me. And in fact, I was on the phone with my boss. And I went out. I was talking to him about this or that regarding the network and going back on the air and everything. And I got out at the porch, leaned down, put the solar candle down in the sun, and he heard the crack on the phone. He could hear my back go on the telephone. That's how loud it was. You don't want to know. I mean, it was just absolutely awful. If you can imagine a kind of a, I can't even simulate it properly. It was actually a sharper sound. Something that it's going to make me hurt just to think about it. First time caller line, you're on the air. Hello.
+Well, I appreciate your thought, but it should have occurred if it was going to prior to that. Certainly prior to that. No, this was. Listen, trust me when I tell you, I was on the phone. As a matter of fact, I was on the telephone when this happened. I walked out. You know, I'm on the phone all the time. It's like one's glued to me. And in fact, I was on the phone with my boss. And I went out. I was talking to him about this or that regarding the network and going back on the air and everything. And I got out at the porch, leaned down, put the solar candle down in the sun, and he heard the crack on the phone. He could hear my back go on the telephone. That's how loud it was. You don't want to know. I mean, it was just absolutely awful. If you can imagine a kind of a, I can't even simulate it properly. It was actually a sharper sound. Something like that. It's going to make me hurt just to think about it. First time caller line, you're on the air. Hello.
 
 [02:29:06] Caller 6 (Richard):  
 Ah, good morning, Art.
@@ -2167,7 +2167,7 @@ You know, reading from the Carteret incident, Carteret, New Jersey, occurred on 
 Want to remind everybody out there that I will monitor our international line very carefully, and it rings all the time. I just frequently am in the middle of another call and I can't get to it. So, wherever you are in the world, from Europe to South America to the Orient, if you want to get to us, go to my website `artbell.com`. If you can get to it tonight, and we've got a list of codes up there that you can use to call us from anywhere in the world, toll free. It's free. We pay for the call, and then and or just call the AT&T operator and try to get through to us on the international line, which is 800-893-0903. That's 800-893-0903, and I will try and get to you as soon as I can. A while west of the Rockies, rather. You're on the air. Hi.
 
 [02:52:38] Caller 12 (Montana John):  
-Hi, doing, Art.
+How you doing, Art?
 
 [02:52:39] Art Bell:  
 Okay, sir. How are you?

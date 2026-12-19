@@ -34,7 +34,7 @@ Yes. Yeah, yeah, yeah.
 Now you have actually, you've implanted a chip into your own arm. You did that when?
 
 [00:05:01] Kevin Warwick:  
-Well, it's actually a doctor did that. It was in the fall of '98, so I guess about three and a half years ago. That was a sort of an ID type chip, but what we tried to get it to do, as you were saying earlier, what we tried to get it to do was to interact with the computer here in the building. So, rather than just tracking me or monitoring me, which was quite possible, what we got it doing was opening doors for me and switching on lights and talking to me and things like that as I moved around the building.
+Well, it's actually a doctor did that. It was in the fall of '98, so I guess about three and a half years ago. That wasn't a sort of an ID type chip, but what we tried to get it to do, as you were saying earlier, what we tried to get it to do was to interact with the computer here in the building. So, rather than just tracking me or monitoring me, which was quite possible, what we got it doing was opening doors for me and switching on lights and talking to me and things like that as I moved around the building.
 
 [00:05:34] Art Bell:  
 Did it really work?
@@ -121,7 +121,7 @@ Yes.
 Can we get somebody like that? People like that, at least in the future, to have some movement to pick up cups and things like that. Is that possible? I mean, I think it's worth pushing in that direction. And what we're doing, hopefully, will help in that sort of area. We'll understand things a bit more. Can we send essentially? Can we send signals from a computer onto the nervous system to bring about movement, to cause fingers to move. When either when the nervous system is broken, in Christopher Reeve's case, or in my case, it's not broken, but the computer will be. We hope causing movement, causing muscular movement.
 
 [00:10:47] Art Bell:  
-Now, what might we see? In other words, might you go to the computer and move a little finger, an image of a little finger, and your little finger would then move accordingly?
+Now, what might we see? In other words, might you go to the computer and move a little finger, or an image of a little finger, and your little finger would then move accordingly?
 
 [00:10:58] Kevin Warwick:  
 Yeah, that would be the sort of thing. I mean, how dramatic we're going to be able to get movements, but in principle, that's it. Yes, I mean essentially, I will move. Let's say, I mean, it'd be more my index finger, but move my index finger. The signals that cause that movement. The electronic signals will be recorded. They'll be transmitted from the implant to the computer, stored in the computer, which then remembers it and knows how to then issue an order to make that same movement. And it goes back down onto my nervous system and will bring about the same, exactly the same.
