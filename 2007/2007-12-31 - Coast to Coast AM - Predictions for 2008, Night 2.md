@@ -2453,7 +2453,7 @@ Well, it's internet trends, more or less. He has the most YouTube subscribers an
 Well, listen, my friend. I appreciate your prediction, but I've asked for psychic predictions, and so yours doesn't qualify. You know, if it is, in other words, I understand that you've seen it on the internet, that you have seen the amount of money that his campaign is generating, and you know the excitement, all the rest of it. I appreciate that, but based on what you've seen on the internet, that doesn't qualify as a prediction we would take. Wildcard line, you're on the air.
 
 [02:08:01] Caller 53:  
-Hello, another from Canada, Toronto, and my prediction is that the government or Congress or whoever is subsidizing all the mental health quacks in psychiatry - they're going to stop doing that. Psychiatrists are going to go out of business, and people are going to get down to putting their own lives together, get back to work, and start producing products that we can market to the rest of the world.
+Hello. Another from Canada, Toronto. And my prediction is that the government or Congress or whoever is subsidizing all the mental health quacks in psychiatry - they're going to stop doing that. Psychiatrists are going to go out of business, and people are going to get down to putting their own lives together, get back to work, and start producing products that we can market to the rest of the world.
 
 [02:08:29] Art Bell:  
 And why do you think this will happen?
