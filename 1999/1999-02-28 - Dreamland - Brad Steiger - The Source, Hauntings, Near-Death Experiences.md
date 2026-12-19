@@ -105,7 +105,7 @@ At 7:33, the KOMO 24-hour traffic network reports that accident northbound five 
 [00:26:39] Unknown Speaker 3 (recording):  
 This ain't your ordinary radio show. Dreamland with Art Bell on KOMO News Talk 1000.
 
-[00:27:03] Ross Mitchell:  
+[00:27:03] Ross Mitchell (recording):  
 To talk with Art Bell on Dreamland from the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. If you're a first-time caller to Dreamland, reach Art at area code 702-727-1222. This is Dreamland with Art Bell.
 
 [00:27:30] Art Bell:  
@@ -437,7 +437,7 @@ Good evening at 8:02. I'm Eric Heintz with our top local story. Stanwood School 
 [00:58:01] Unknown Speaker 3 (recording):  
 This ain't your ordinary radio show. Dreamland with Art Bell now on KOMO News Talk 1000.
 
-[00:58:09] Ross Mitchell:  
+[00:58:09] Ross Mitchell (recording):  
 To talk with Art Bell on Dreamland from the Kingdom of Nye east of the Rockies, dial 1-800-825-5033. West of the Rockies 1-800-618-8255, including Montana, Wyoming, Colorado, and New Mexico. First time callers may reach Art at area code 702-727-1222, or call Art on the Wild Card line at area code 702-727-1295. Now again, here's Art Bell.
 
 [00:58:52] Art Bell:  
@@ -638,7 +638,7 @@ At 8:33, the KOMO 24-hour traffic network reports up in the Everett area northbo
 [01:25:26] Unknown Speaker 3 (recording):  
 This ain't your ordinary radio show. Dreamland with Art Bell on KOMO, News Talk 1000.
 
-[01:25:44] Ross Mitchell:  
+[01:25:44] Ross Mitchell (recording):  
 To talk with Art Bell on Dreamland from the Kingdom of Nye. From east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. 1-800-618-8255. If you're a first-time caller to Dreamland, reach Art at area code 702-727-1222. This is Dreamland with Art Bell.
 
 [01:26:09] Art Bell:  
@@ -887,7 +887,7 @@ Good evening at 9:02. I'm Eric Heintz with our top local story. You might not ha
 [01:56:45] Unknown Speaker 3 (recording):  
 This ain't your ordinary radio show. Dreamland with Art Bell. Now on KOMO News Talk 1000.
 
-[01:57:08] Ross Mitchell:  
+[01:57:08] Ross Mitchell (recording):  
 To talk with Art Bell on Dreamland from the Kingdom of Nye, east of the Rockies, dial 1-800-825-5033. West of the Rockies, 1-800-618-8255, including Montana, Wyoming, Colorado, and New Mexico. First time callers may reach Art at area code 702-727-1222, or call Art on the Wildcard Line at area code 702-727-1295. Now again, here's Art Bell.
 
 [01:57:35] Art Bell:  
@@ -1146,7 +1146,7 @@ At 9:33, the KOMO 24-hour traffic network reports northbound 405 just past 167. 
 [02:24:05] Unknown Speaker 12 (recording):  
 The opinions expressed by the participants of this show do not constitute station editorials and do not necessarily reflect the opinions of the staff, advertisers, management, or ownership of KOMO Radio. Nor are the views restricted in any way.
 
-[02:24:25] Ross Mitchell:  
+[02:24:25] Ross Mitchell (recording):  
 To talk with Art Bell on Dreamland from the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. If you're a first-time caller to Dreamland, reach Art at area code 702-727-1222. This is Dreamland with Art Bell.
 
 [02:24:52] Art Bell:  

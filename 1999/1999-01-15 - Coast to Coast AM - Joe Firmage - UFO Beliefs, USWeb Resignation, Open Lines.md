@@ -27,7 +27,7 @@ Oh, I read. Remember, I read you some things that you've been dying to know, pro
 
 And then there's one more, and this one is startling. This one is shocking, and I want to know why. But check this out, folks. Right-handed people live on average nine years longer than left-handed people. Holy mackerel! Right-handed people live on average nine years longer than left-handed people. Why would that be? Somewhere out there, there's got to be somebody who can answer this one for me. What the hell's the difference? You're right-handed, you're left-handed, and there's nine years difference in lifespan. Good Lord! Top of the hour, Joseph Firmage is going to be here. We'll have a one-on-one interview and try to get to know Joe. Joe Firmage. He's a very, very bright guy. So why would somebody with a lot of money and a great position and a company he created get up and walk away? We'll find out.
 
-[00:18:43] Ross Mitchell:  
+[00:18:43] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell, from east of the Rockies. Call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499.
 
 [00:19:29] Art Bell:  
@@ -279,7 +279,7 @@ Sure.
 [00:35:31] Art Bell:  
 And so I don't get to hear it. I sort of get everything secondhand from people who hear things and write me email. So that's I don't know that much, but I do know this. With respect to what you said, for example, I can tell you within the body of my show that WABC has no more ads than anybody else. We all operate by a clock, what's called a clock. And there are only so many positions for ads nationally or locally. So trying to jump down the throat of WABC there, it's kind of unfair. Everybody out there, every single radio station has the same commercial opportunities, and that's definitely true in the case of WABC. I would I just want to thank them, you know, for getting us on an hour earlier. Thank you, and I really really want to thank all of the people listening to WABC, obviously in very large numbers. I mean, look here, in the 25 to 54, we're number one there, number one, and in the 25, he brags to 54-year age group as of yesterday when survey came in, we went from a 6.5 share to an eight share, an eight share in New York City. I'm telling you, I'm going to Disneyland. Anyway, coming up next, a one on one with Joseph Firmage. Trust me when I tell you, this you're going to want to hear. From the High Desert, I'm Art Bell, and this is Coast to Coast AM.
 
-[00:37:29] Ross Mitchell:  
+[00:37:29] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:38:31] Art Bell:  
@@ -461,7 +461,7 @@ And if your email isn't filtered out, maybe your address is okay, because you're
 [00:56:06] Art Bell:  
 It's actually it's probably more than ridiculous. Hold on, Joe, we're at the bottom of the hour. It's probably more than ridiculous. I would go beyond that. I would say that there is a specific agenda. I don't think this comes under the category of simple lazy reporting. There is a definite agenda. Once those three little letters pop up, UFO or anything connected, an agenda kicks in, and a story is written in a very certain way. The way they wrote about Joe. We'll be right back.
 
-[00:56:59] Ross Mitchell:  
+[00:56:59] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wild Card line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:58:17] Art Bell:  
@@ -665,7 +665,7 @@ That is roughly correct. But we'll get there in our own good time.
 [01:16:48] Art Bell:  
 All right, good. We've got a break here at the top of the hour, so just relax. My guest is a fascinating man, as you should begin to discern as you listen. He's Joseph Firmage. He's been big headlines everywhere lately, but I think that his real task, the one that you and I know about, lies before him. So the big headlines are just sort of one stepping stone in that direction. The real journey lies ahead. I have a feeling we're going to be hearing a lot from Mr. Firmage. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
-[01:18:14] Ross Mitchell:  
+[01:18:14] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:18:52] Art Bell:  
@@ -875,7 +875,7 @@ So when you do the reading on those who venture out speculative guesses about gr
 [01:37:03] Art Bell:  
 Could possibly operate. Joe, hold on. We're at the bottom of the hour. We'll pick up with gravity when we come back. Joseph Firmage is my guest, and you're going to get the full story tonight. All you've got to do is lay back and listen, and decide for yourself. I'm Art Bell, and this is Coast to Coast AM.
 
-[01:37:57] Ross Mitchell:  
+[01:37:57] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from East of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wild Card line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:38:42] Art Bell:  
@@ -1042,7 +1042,7 @@ I feel very strongly that we're going to end up looking much closer to something
 [01:57:45] Art Bell:  
 Very good. All right, hold it right there. We'll pick up when we come back. There's one other little item that I've been confronted with in my life that has sent me down the very same road. From the high desert, I'm Art Bell, and this is Coast to Coast AM with Joe Firmage.
 
-[01:58:31] Ross Mitchell:  
+[01:58:31] Ross Mitchell (recording):  
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now here again is Art.
 
 [01:59:15] Art Bell:  
@@ -1164,7 +1164,7 @@ Correct.
 [02:16:55] Art Bell:  
 Maybe we could talk about that coming instability and the technology that you and I have both been talking about, and how it's all-it's kind of like a little race, and whether that technology is going to be used in time or not used at all. I really wonder about that. So we'll pick up on that when we come back. So here's a man whose book you can buy, or whose book he offers for free in a condensed version on his website. We've got a link up to it on my site right now. It's `www.artbell.com`. Scroll down to the name Joe Firmage.
 
-[02:18:06] Ross Mitchell:  
+[02:18:06] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [02:18:49] Art Bell:  
@@ -1371,7 +1371,7 @@ Good night, Joe. That's Joe Firmage, folks. And he's on the right track. It's on
 [02:39:15] Art Bell:  
 You want to read about it? The link's on my website.
 
-[02:40:31] Ross Mitchell:  
+[02:40:31] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
 
 [02:40:54] Art Bell:  
@@ -1556,7 +1556,7 @@ But I think the other thing that he had the foresight to see was the monumental 
 [02:59:55] Art Bell:  
 All right, sir. Well, I appreciate your view, but you have missed what the message of the night was. If everything that we think is true is true, and I don't mean those of us who believe as Joe believes, and I put myself in that category, but if the traditionalists are right, and all we've got in terms of technology is what we see-the space shuttle launches, the beginning of the International Space Station-if technology is no more than we see on the surface right now, then what you say is absolutely logical. I mean, you know, yeah, we'll get back to the moon, then we'll probably get a man to orbit Mars or even land on one somewhere down line. But you miss the larger message, and the larger message is that that's all a facade. The entire thing is a facade because there exists another technology, known and controlled by few, that makes all of this virtually a laughing stock. And the fact that President Kennedy would sign a document-that's big news tonight, folks. On the very same date as a document signed in the Majestic documents. I mean, he laid that on us kind of easily, but that's-it's a bombshell-that President Kennedy would have signed a document in that time period, suggesting cooperation in space. There had to be a hell of a lot more going on. In fact, I think that most of you can rather easily imagine what was going on and what had to have been going on for such a document to have been signed at that time. So you know it was a bombshell. Believe me, you need to go up onto my website for and oh, and also by the way, lightening it up, the Millennium photos are in from Millennium. The Millennium people sent them to me and I scanned them and they are now on the web. Go take a look. Pretty cool pictures, actually. I like them. We will be right back.
 
-[03:03:27] Ross Mitchell:  
+[03:03:27] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [03:04:05] Art Bell:  

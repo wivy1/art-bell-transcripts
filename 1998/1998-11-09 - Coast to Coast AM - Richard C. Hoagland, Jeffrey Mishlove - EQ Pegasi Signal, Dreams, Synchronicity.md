@@ -1011,7 +1011,7 @@ I did not see it, but I have an affidavit from Sidney Margulies, who is an attor
 [00:57:24] Art Bell:  
 Remarkable. All right, doctor, stand by. We're already at the bottom of this particular half hour. Doctor Jeffrey Mishlove is my guest. I'm Art Bell, and boy, do you have a lot to hear tonight. Pointing your finger and bringing down a bolt of lightning. I say it can happen. We'll be right back.
 
-[00:58:27] Ross Mitchell:  
+[00:58:27] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:59:10] Art Bell:  
@@ -1179,7 +1179,7 @@ I have had those experiences myself, and in my case, I would say some of them di
 [01:16:16] Art Bell:  
 The big sixty-four gazillion-dollar question is: Is this an experience that proves, in some way, our consciousness survives death, or is it simply an unknown artifact of a living mind? Because I was certainly alive when this occurred. I was out of my body. I know I was, but I can't conclusively say. Someone told me the other day, "Well, that's as dead as you're ever going to be, because that's where you're going and beyond." I don't know that to be true. I hope that's true, Doctor. Hold on, we'll be right back. Doctor Jeffrey Mishlove is my guest. Don't move.
 
-[01:17:34] Ross Mitchell:  
+[01:17:34] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye on the Wildcard line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [01:18:02] Art Bell:  
@@ -1461,7 +1461,7 @@ You really should see this. When you were talking to Richard C. Hoagland, I mean
 [01:37:14] Art Bell:  
 All right, please fax it to me, and we'll go from there. Thank you, and stay right where you are. Doctor Jeffrey Mishlove is my guest, and we'll talk a little bit about the weather because it's been so bad lately. I wonder if somebody's up there tampering with it where they ought not be. That's a pretty good question, 'cause it has been bad. We'll be right back.
 
-[01:38:48] Ross Mitchell:  
+[01:38:48] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:39:26] Art Bell:  
@@ -1725,7 +1725,7 @@ Okay. Well, I don't. Please don't write me off as a nutcase first thing, okay? I
 [01:58:41] Art Bell:  
 All right, let's try. Let's start, ma'am. Let's try it from this approach, Doctor. How many people do you think who are diagnosed with some sort of clinical psychological problem or even institutionalized perhaps don't deserve the diagnosis or the institutionalization? That's a question that's going to have to wait, unfortunately, for after the top of the hour. Something to think about. How many people in institutions really ought not be there? This is Coast to Coast AM.
 
-[01:59:51] Ross Mitchell:  
+[01:59:51] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:00:35] Art Bell:  
@@ -2028,7 +2028,7 @@ Well, that's true. I say a little prayer before I play it. You know.
 [02:18:07] Art Bell:  
 All right. Listen, caller. Hold on through the break. And doctor, hold on. That's just my view because actually that's something I really don't talk about. But I did have one rather negative experience with a Ouija board that was left for me. A very old, old Ouija board. I won't say more than that. Open doors. You never know. This is Coast to Coast AM.
 
-[02:19:11] Ross Mitchell:  
+[02:19:11] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [02:20:00] Art Bell:  
@@ -2397,7 +2397,7 @@ I'll be happy to stay.
 [02:39:01] Art Bell:  
 Be happy to stay. All right, then stay you shall. Stay right where you are, and when we come back, we will begin to talk a little bit about the nature of time. I think it's a fascinating subject, and what might be true is that time, as we understand it, is our invention in this dimension, and that as you move elsewhere, a time really does not exist. I'm going to have a guest next week, by the way, on the nature of time. You might take a look at my web page. That'll be next Monday. But in the meantime, it certainly relates to what we're talking about. Can you imagine a place where time is simply not a subject, thought of, considered, and nor is it linear in any way? In fact, there really is no time. I'm Art Bell, and this is Coast to Coast AM.
 
-[02:40:47] Ross Mitchell:  
+[02:40:47] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:41:25] Art Bell:  
@@ -2727,7 +2727,7 @@ Oh, they're all closet mystics.
 [02:59:13] Art Bell:  
 Hold on, doctor. We'll be right back. This is Coast to Coast AM.
 
-[03:00:39] Ross Mitchell:  
+[03:00:39] Ross Mitchell (recording):  
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now here again is Art.
 
 [03:01:00] Art Bell:  
