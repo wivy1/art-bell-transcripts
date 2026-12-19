@@ -557,7 +557,10 @@ Yes.
 Yes.
 
 [01:02:12] Art Bell:  
-Exactly. All right. Hold tight. If the glove doesn't fit, you must acquit. I don't know. Maybe we'll be right back. From Tammy in Texas, who says, "Art, would you please ask Dr. Hutter what he thinks about Stephen Hawking's prediction that AI will be the end of humankind? How would this occur?" Thank you.
+Exactly. All right. Hold tight. If the glove doesn't fit, you must acquit. I don't know. Maybe we'll be right back.
+
+[01:02:25] Art Bell:  
+Here is one for you from Tammy in Texas, who says, "Art, would you please ask Dr. Hutter what he thinks about Stephen Hawking's prediction that AI will be the end of humankind? How would this occur?" Thank you.
 
 [01:02:47] Marcus Hutter:  
 It could be, as I said before, but it depends on how we approach it, which is maybe only partly in our control, but maybe we have some control over it. So to give you some scenarios, how the future could look like. So we could, you know, develop AI artificially. We have suddenly the super intelligent systems which are so smart they feel that humans are dangerous. They kill us all, like Terminator-like scenario. Okay, so that's one scenario. Another scenario is that we enhance ourselves. So for instance, maybe we already enhance ourselves. We have all smartphones. We can look up all the knowledge in the world in seconds. We don't do simple calculations anymore. That's all in our smartphone. So next step is, and experimentally it's already possible that they implant chips in our brain, and rather than viewing at the result and speaking or typing, we just think about the question and the questions get answered. Okay, and if you do that early on, if you implant it early on your life, it will become extremely natural. Yeah. It's like with an exoskeleton. So if you have ever used an exoskeleton, after a while it feels like this is your own body.
@@ -827,7 +830,10 @@ Soul. That soul word. That soul word. So you dismiss the concept of a soul as po
 Yeah, I'm not sure what the soul actually is. I mean, it usually has a religious connotation. I mean, I don't dismiss the concept of consciousness and self-awareness and qualia, but as explained before, this seems to be emergent phenomena. I mean, it is still absolutely fascinating, and I don't want to downplay this phenomenon. Why-
 
 [01:35:23] Art Bell:  
-Professor? I'm sorry, I really hate cutting you off here, but I have to. We'll be right back. Okay, Professor. Back to for a moment, and probably only a moment, the concept of soul. While many, many, many humans believe we have a soul, it is not- it's not definable, and I guess ultimately self-awareness is, but a soul, not so much. And you just simply don't give it much credence, right?
+Professor? I'm sorry, I really hate cutting you off here, but I have to. We'll be right back. Professor Hutter is my guest.
+
+[01:35:31] Art Bell:  
+Okay, Professor. Back to for a moment, and probably only a moment, the concept of soul. While many, many, many humans believe we have a soul, it is not- it's not definable, and I guess ultimately self-awareness is, but a soul, not so much. And you just simply don't give it much credence, right?
 
 [01:35:58] Marcus Hutter:  
 Yes, that is right. I don't know what it is, right? I mean, maybe you can, if you strip off the religious connotation, maybe you could call the soul - I don't know - the stream of self or something over time or life. So, it seems to have no scientific credence.
