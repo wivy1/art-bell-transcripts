@@ -440,7 +440,7 @@ Now, just briefly before we begin taking telephone calls, Dr. Turi, I would like
 [00:31:37] Louis Turi:  
 Well, put it this way. There is- reincarnation is proven to us every single day. When you look at a worm in the water, which is living in its own world and will metamorphose and transform into a butterfly flying straight into the sun, that tells you that there is afterlife right there, right on this physical manifestation. You can appreciate and understand that there is an afterlife.
 
-What's happening out there? You become a part of God, so to speak. You do not need the physical manifestation, so you create your own reality with your own thought power. You are into the superconscious diamond space where matter do not mean anything anymore. You actually are the creator of your own reality.
+What's happening out there? You become a part of God, so to speak. You do not need the physical manifestation, so you create your own reality with your own thought power. You are into the superconscious, in time and space, where matter do not mean anything anymore. You actually are the creator of your own reality.
 
 [00:32:17] Art Bell:  
 Do we? That's interesting. We are the creators of our own reality.
@@ -541,7 +541,7 @@ I'm from Phoenix. I'm a real- I sense and I know what you mean because I've been
 All right, thank you. All right, what he's saying, yeah, Dr. Turi, is that Arizona is somehow corrupt, or Arizona deserves an earthquake? Is that the reason that earthquakes happen?
 
 [00:36:01] Louis Turi:  
-No, no, absolutely not. The ultimate design of God's always manifestation is through the stars. Those stars out there are more than rocks hanging for the sake of beauty. There is a divine message. There is a divine power within each of the stars.
+No, no, absolutely not. The ultimate design of God, or his manifestation, is through the stars. Those stars out there are more than rocks hanging for the sake of beauty. There is a divine message. There is a divine power within each of the stars.
 
 [00:36:16] Art Bell:  
 It is not punishment.
@@ -750,7 +750,10 @@ That's right.
 [00:45:25] Art Bell:  
 All right, doctor. Hold on. We'll be right back to you. This is Dreamland.
 
-Are you interested in past lives? What about future lives? I want to talk to Dr. Turi about something that I like to ask people like Dr. Turi about. Dr. Turi. Somebody once told me, a friend of mine, that when you die, going to the light is a trick, and that instead you should go to the darkness. That has bothered me for a long time, Doctor.
+Are you interested in past lives? What about future lives?
+
+[00:45:38] Art Bell:  
+I want to talk to Dr. Turi about something that I like to ask people like Dr. Turi about. Dr. Turi. Somebody once told me, a friend of mine, that when you die, going to the light is a trick, and that instead you should go to the darkness. That has bothered me for a long time, Doctor.
 
 [00:46:06] Louis Turi:  
 Well, I think it would bother me too. I would hate to go the wrong direction.

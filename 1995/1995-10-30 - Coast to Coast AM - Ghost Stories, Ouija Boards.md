@@ -876,7 +876,7 @@ You're saying it was like he he was in combat with a with some force.
 I don't know what was going on, but what I can say that really frightened me was he was speaking out of his own mouth and cursing me and doing all this, but there were multiple voices coming out. Sometimes there were one, sometimes it sounded like two or three or five or six.
 
 [01:08:32] Caller 8 (Jeff):  
-And then he he stopped breathing, and the guy was foaming at the mouth. And that... I went down, I checked his pulse and all that. I had to give him CPR, get him breathing again, and I had to run over. He pulled the phone out of the wall. I had to run over to the neighbors and ask them to call the cops, and and then the cops, the fire department, the all them came over. They took him off to ER, and I thought, well, you know, when he was talking to me, it just, it was, it was horrible. It was something I can't even explain.
+And then he he stopped breathing, and the guy was foaming at the mouth. And that... I went down, I checked his pulse and all that. I had to give him CPR, get him breathing again, and I had to run over. He pulled the phone out of the wall. I had to run over to the neighbors and ask them to call the cops, and and then the cops, the fire department, the EMTs, all of them came over. They took him off to ER, and I thought, well, you know, when he was talking to me, it just, it was, it was horrible. It was something I can't even explain.
 
 [01:09:15] Art Bell:  
 What would you say? Would you think he was possessed, or was he being beaten by some outside force?
@@ -1317,7 +1317,7 @@ Thank you. It is a different kind of program.
 [01:36:23] Caller 14:  
 Well, it certainly is. Every, I think I have nightmares every about every Sunday night. Well, anyway, if I may relate a story to your audience, I don't know if it's necessarily a ghost story, but I always thought it was spooky, and I I always think of it from time to time, and I tell people.
 
-Well, one Saturday morning, I it was back in two weeks before I was going to go out of town. That's how I remember. I started to wake up on a Saturday morning. All of a sudden, this blue light shined. It was like a blue light shine inside of my head. Inside.
+Well, one Saturday morning, I it was back in 1988. It was two weeks before I was going to go out of town. That's how I remember. I started to wake up on a Saturday morning. All of a sudden, this blue light shined. It was like a blue light shine inside of my head. Inside.
 
 [01:36:56] Art Bell:  
 Wait a minute. Wait a minute. Inside of your head.
