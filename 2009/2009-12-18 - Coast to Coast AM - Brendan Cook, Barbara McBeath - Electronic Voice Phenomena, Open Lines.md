@@ -600,10 +600,12 @@ And then you hear them again, and they just kind of seem frustrated that you don
 [00:59:52] Art Bell:  
 All right, you two, we're at a break point, so hold on. Listen, I realize that once you're sitting down in a slightly darkened room and you're listening to this sort of stuff. It can really scare the hell out of you. So, I don't think I'd recommend this for children, and frankly, some adults as well. I'm Art Bell.
 
+[01:00:13] Art Bell:  
 Good afternoon. It is afternoon here in the Philippines from Manila. I'm Art Bell, filling in for George Noory, taking the night off, and it's great to be here. This is a very difficult subject. These are electronic voice phenomena cuts. They're cuts from I don't know some middle area before heaven or hell. I suppose it's troubling. It's scary, and you know I'm getting some Fast Blasts that indicate I'm not going to listen. Barry in Vancouver, BC, says we refuse to listen. This kind of stuff is not for anyone. Well, this is the kind of stuff we do, and it is not for everyone. And so, fair warning, they're going to get even scarier as the night progresses. So, you know, use good judgment. If you have a child present who's troubled by this sort of thing, don't let them listen. It's that simple. They will get more troubling as the night progresses.
 
-Okay, I've got email. If you'd like to email me, I'm Art Bell, A-R-T-B-E-L-L at mindspring.com, A-R-T-B-E-L-L at mindspring, M-I-N-D com. More GIS in a moment.
+Okay, I've got email. If you'd like to email me, I'm Art Bell, A-R-T-B-E-L-L at mindspring.com, A-R-T-B-E-L-L at mindspring, M-I-N-D-S-P-R-I-N-G dot com. More GIS in a moment.
 
+[01:01:36] Art Bell:  
 You two understand, I presume, that there are people out there who feel listening to this sort of thing is not healthy, not good for you, and beyond scary, just plain not healthy to listen to. How do you react to that?
 
 [01:01:51] Barbara McBeath:  
@@ -708,7 +710,13 @@ Yeah, yeah. This is, and it goes with a book that was written, I'd say, 25, 30 y
 Longer than that, it was.
 
 [01:06:05] Brendan Cook:  
-Was it? Okay, it was called "Phone Calls from the Dead," and it went along with the same kind of EVP premise that you know, loved ones that passed on would call loved ones still living, trying to communicate. And this clip was sent to us. The man had said that there was no phone call that came in. Their answering machine just suddenly started recording, and you're going to hear on this clip the answering machine saying "Message Four," and then this kind of breathing noise, and then a man just says, "They're coming home."
+Was it? Okay, it was called "Phone Calls from the Dead," and it went along with the same kind of EVP premise that you know, loved ones that passed on would call loved ones still living.
+
+[01:06:17] Barbara McBeath:  
+Trying to communicate.
+
+[01:06:19] Brendan Cook:  
+And this clip was sent to us. The man had said that there was no phone call that came in. Their answering machine just suddenly started recording, and you're going to hear on this clip the answering machine saying "Message Four," and then this kind of breathing noise, and then a man just says, "They're coming home."
 
 [01:06:41] Art Bell:  
 Okay. All right. Cut 9.
@@ -1022,7 +1030,7 @@ As of recently, we haven't been able to do it as much, and that's just mainly be
 Babies.
 
 [01:23:48] Brendan Cook:  
-Yeah, me and having two young kids. But we will, if somebody contacts us from another state, we will try and point them in the right direction to somebody locally in their area. I mean, pretty much every state has at least two or three groups now.
+Yeah, me and having two young, young kids. But we will, if somebody contacts us from another state, we will try and point them in the right direction to somebody locally in their area. I mean, pretty much every state has at least two or three groups now.
 
 [01:24:09] Art Bell:  
 I did a show not long ago regarding the Spiricom tapes, the George Meek's thing, and it looks like people are beginning to doubt the veracity of the whole George Meek business. What do you think?
@@ -1119,6 +1127,7 @@ Not so bad that you can't see, but dark.
 [01:29:02] Art Bell:  
 Wow.
 
+[01:29:14] Art Bell:  
 Boy, I agree. It sounds like a sing song voice, as you pointed out, and it really does sound like he's saying "he's complaining." Is that what you hear, Barbara?
 
 [01:29:23] Barbara McBeath:  
@@ -1256,8 +1265,10 @@ We're just presenting what we get.
 [01:39:22] Art Bell:  
 Yeah, I don't know about show and tell, and comparing it to school, but yeah, okay. So there you have it, folks. We're at another break point here, and that's just what we're going to do. Take a break, and we'll be right back. But these are getting troubling. We will have some open lines coming up in the final hour from Manila, Philippines. I'm Art Bell.
 
+[01:39:45] Art Bell:  
 So much truth in music; it'll soon be your tomorrow's. Believe me, a lot of truth in that. I still feel like I'm in my twenties or something, but I'm not. I'm now 64 years old, and it just sort of happened. That's the way it works. So keep it in mind, folks. Life is short, even though it doesn't seem that way. And toward the latter end of life, time seems to speed up. It's a real phenomena. It does. When you're very young, of course, it's only very small. One day is a very small portion of your life when you're very young. One week, very long indeed. A month, forever. But as you get older, everything seems to speed up. It's function of. I don't know what it's a function of, but it definitely happens. More EVPs in a moment.
 
+[01:40:36] Art Bell:  
 That OnStar commercial was pretty cute. I, you know, how disappointing it would be, you know, if you're a thief and you get your car out there somewhere, your stolen car, and realize that you know the cops are on the way. You'll hear the sirens, and then it's all over. Very disappointing if you're a thief. Very, very disappointing. And I guess they're going to have to keep up with the technology.
 
 All right, EVPs are what we're all about. We'll try and I don't. We've got some real whoppers coming up, so we'll try and get through them in this half hour, and devote the following hour to your calls if we can do that. So Brendan and Barbara, on to number 16. Tell me where it was recorded.
@@ -1289,7 +1300,7 @@ Yeah, it's like you're not welcome, and it's like they know what you're doing, a
 brings us back for more.
 
 [01:43:40] Brendan Cook:  
-Well, yeah, but especially in this house, I rarely have bad feelings about places. I mean, I don't feel anything at all. I mean, I go into prisons and I don't feel anything there. This house, there was just something ominous about it that I did not like. And of course, you know, having the condenser mic, I had to sit there by myself waiting for people to show up. So I'm just sitting there, you know, trying to talk to people on the radio, and that actually leads us into the next voice.
+Well, yeah, but especially in this house. This house, I rarely have bad feelings about places. I mean, I don't feel anything at all. I mean, I go into prisons and I don't feel anything there. This house, there was just something ominous about it that I did not like. And of course, you know, having the condenser mic, I had to sit there by myself waiting for people to show up. So I'm just sitting there, you know, trying to talk to people on the radio, and that actually leads us into the next voice.
 
 [01:44:10] Art Bell:  
 Okay, all right, number. Well, wait, before we do it, I'm going to let 16 go one more time, just because of the tone of the voice. 16 again, please, and we'll move on.
@@ -1458,11 +1469,13 @@ Okay, I'm back from upstairs and found nothing. Okay, yeah, the footsteps have n
 [01:58:36] Art Bell:  
 Good lord. Okay, we will do that one more time as we come back from the top of the hour. We're going to take a break, and I can use it right now. You're listening to EVP from the GIS, the Ghost Investigators Society. I'm Art Bell from the flip side of the world, Manila in Philippines, Southeast Asia. We'll be right back.
 
+[01:59:03] Art Bell:  
 Land of the Mayon Volcano that's getting ready to go. They really think it's going to blow big. Hopefully, it will not. But if it does, I suppose we could have ash raining down on us here. It's an interesting life here, to be sure. Other side of the world, and it's great to be talking with you. It's great to be here. Period.
 
 My guests are the GIS, Barbara McBeath, and Brendan Cook, representing the GIS this evening. And we've been playing a number of cuts that I can- I- To me, they're extremely troubling, very troubling. Why? Because none of them are happy. They're not happy at all. So wherever they are, I guess I can only conclude, for the most part, it's not a happy place. The rest of you can just sort of, I guess, I don't know. Let me know what you think. What do you think we're hearing? What do you think this is? In a moment. We're going to replay cut number 19, which is certainly troubling. All the banging and the I don't know. Anyway, listen, GIS back in a moment.
 
-Couple of very quick things. One is kind of a summary of the Fast Blasts that I've been receiving. Those are messages I get by computer that come in virtually real time from all of you. There was vast agreement that earlier one of the cuts or a couple of the cuts actually were a Native American tongue, and a you know a whole bunch of different tribes were suggested, but nobody's quite sure.
+[02:00:14] Art Bell:  
+A couple of very quick things. One is kind of a summary of the Fast Blasts that I've been receiving. Those are messages I get by computer that come in virtually real time from all of you. There was vast agreement that earlier one of the cuts or a couple of the cuts actually were a Native American tongue, and a you know a whole bunch of different tribes were suggested, but nobody's quite sure.
 
 The second and I think very interesting observation from the Fast Blasts would be that a high percentage of them seem to indicate that animals, cats, and dogs have been getting very, very disturbed by these cuts. Now, I have no idea what that means. I'm simply reporting to you the messages as I get them. Do either one of you have any thoughts on animals getting disturbed by these?
 
@@ -1867,7 +1880,7 @@ Well, there's nothing harmful. I mean, all it's just noise and banging. There's 
 That's a good point, Jason in Sacramento. You're on with GIS. Good morning.
 
 [02:33:28] Caller 11 (Jason):  
-Hello. Yeah, I was listening on the part with the right before the Native American sounded like the lady was singing. It sounded like she had the devil in there. And another thing, I was wondering if you ever if they ever bring dogs or cats in when they go into these houses it's you know the animals react to experience.
+Hello. Yeah, I was listening on the part with the right before the Native American sounded like the lady was singing. It sounded like she had the devil in there. And another thing, I was wondering if you ever if they ever bring dogs or cats in when they go into these houses it's you know the animals react to spirits.
 
 [02:33:50] Art Bell:  
 Well, all I can say again is, of these Fast Blasts, I'm getting a lot of people have said their animals are disturbed just from what they've heard on the radio. So that much I can tell you.
@@ -1884,6 +1897,6 @@ We have two family cemeteries in the small town that I come from, and I was wond
 [02:34:41] Art Bell:  
 Okay. Have you ever had anybody record in a cemetery, recognize you know their relative's voice? Let me do that. Okay. So how about it, Brendan, Barbara? Okay. Apparently, we lost Brendan and Barbara, but that's okay. I think we can live with that. It's toward the end of the program, anyway. If we get them back, fine, and we'll say goodnight. But we're very close to the end.
 
-You know, all of this is very, very, very thought provoking for me. Very thought-provoking. I'm going to spend a lot of time thinking about this program, as I have each and every one of the GIS programs that we've done over the years, because I think it's the most credible evidence of some kind of life after death. The troubling part of it is, it doesn't sound like a good existence. I won't say life because apparently life is over. Although suggested earlier in the program, and I think reasonably so, was the fact that perhaps when we cross over, now kind of like the Matrix, and again excuse the use of that expression, the other side becomes reality as real as what you're living right now, and so perhaps we're the ghosts that they occasionally hear, as we seem to occasionally hear them. I don't know. It's really hard to say, isn't it? But again, what you've heard tonight was presented for your consideration, and I certainly hope you've done that.
+You know, all of this is very, very, very thought provoking for me. Very thought-provoking. I'm going to spend a lot of time thinking about this program, as I have each and every one of the GIS programs that we've done over the years, because I think it's the most credible evidence of some kind of life after death. The troubling part of it is, it doesn't sound like a good existence. I won't say life because apparently life is over. Although suggested earlier in the program, and I think reasonably so, was the fact that perhaps when we cross over, now kind of like the Matrix, and again excuse the use of that expression, the other side becomes reality as real as what you're living right now, and so perhaps we're the ghosts that they occasionally hear, as we seem to occasionally hear them. I don't know. It's really hard to say, isn't it? But again, what you've heard tonight was presented for the, for your consideration, and I certainly hope you've done that.
 
 And if you want to email me, remember I'm `artbell@mindspring.com`. I'd love to know what you thought you heard tonight and what you thought of the I don't know kind of negative aspect of most of what was said or heard. At any rate, that's what Coast to Coast AM is for: not the usual, but the unusual. From Manila in the Philippines, Southeast Asia, I'm Art Bell. Good night.
