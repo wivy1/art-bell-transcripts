@@ -2507,7 +2507,22 @@ Some on this side too. Okay. By the bottom of the hour, I want to clear out thes
 This one was recorded in a cemetery, and we were discussing ghosts and ghost pictures that we have taken, and I recorded this voice that sounds like a woman, and she says, "I'm completely dead." And I felt so sad for this person when I first heard this voice. It's like she just realized at that time that she was dead.
 
 [02:22:18] Art Bell:  
-She was dead. All right, let's hear the tone. Here we go. I'm completely dead. Oh my god. I'm completely dead. I'm completely dead. Oh, that one's creepy. That's really creepy. You're right. It sounds like a realization or repeating a realization that is that occurred pretty recently.
+She was dead. All right, let's hear the tone. Here we go.
+
+[02:22:21] Unknown Speaker 7 (recording):  
+I'm completely dead.
+
+[02:22:23] Art Bell:  
+Oh my god.
+
+[02:22:24] Unknown Speaker 7 (recording):  
+I'm completely dead.
+
+[02:22:26] Unknown Speaker 7 (recording):  
+I'm completely dead.
+
+[02:22:30] Art Bell:  
+Oh, that one's creepy. That's really creepy. You're right. It sounds like a realization or repeating a realization that is that occurred pretty recently.
 
 [02:22:44] Barbara McBeath:  
 Yes.
@@ -2539,7 +2554,7 @@ This one was recorded by Barbara, and it was in that same cemetery as the last v
 [02:25:28] Art Bell:  
 Really? All right. Here we go.
 
-[02:25:34] Unknown Speaker 7 (recording):  
+[02:25:34] Unknown Speaker 8 (recording):  
 Destroyer.
 
 [02:25:36] Art Bell:  
@@ -2758,7 +2773,7 @@ I don't right now. I
 [02:39:04] Art Bell:  
 let's let's try it the other way around. I know you guys have an email address, right?
 
-[02:39:08] Unknown Speaker 8:  
+[02:39:08] Unknown Speaker 9:  
 Yes.
 
 [02:39:08] Art Bell:  
@@ -2824,7 +2839,7 @@ All right, uh…
 [02:40:56] Brendan Cook:  
 That's—that's eerie. That—that does make a lot of sense now that you brought that up.
 
-[02:40:58] Unknown Speaker 9:  
+[02:40:58] Unknown Speaker 10:  
 Haunting.
 
 [02:41:01] Caller 17:  
@@ -2866,7 +2881,7 @@ Amazing. As a matter of fact, arm yourselves, folks. Here it is. There you go.
 [02:41:58] Caller 18:  
 Just something.
 
-[02:42:00] Unknown Speaker 10:  
+[02:42:00] Unknown Speaker 11:  
 That's interesting that so many people's animals are reacting that way.
 
 [02:42:04] Caller 18:  
