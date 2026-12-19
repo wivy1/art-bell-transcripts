@@ -23,7 +23,7 @@ All right. Well, you heard what I said before the break, and I really am startin
 Well, it's a good question, and I don't believe there's a simple answer to that, and I don't believe you know there is a single factor. I think there's a lot of things attributing to it, you know, things that we don't see. You know, I look at the total breakdown of society as far as you know any kind of spirituality is concerned, and I see God being pushed out of society more and more.
 
 [00:08:26] Art Bell:  
-It actually goes right into our topic, doesn't it?
+Yeah, it actually goes right into our topic, doesn't it?
 
 [00:08:29] Ralph Sarchie:  
 Yeah, pretty much it does. Everything leads back to those roads, as far as I'm concerned. You know, that's the way I view the world.
@@ -563,7 +563,7 @@ Oh boy, I'm trying to figure that one out myself.
 Wouldn't that be the same type of person who would say to the devil, "Hey, listen, possess me. I want the power. I want the money." You know, I speak to a lot of people, and a lot of them are not exactly what you would consider somebody that I would go out and sit and have a beer with. You could say that they are my enemy because of who they worship. And basically, they say that they know that the devil. At a certain point, they find out that the devil is in fact a liar. He's not going to give you anything except for what he's giving you right now, and that's usually money, sex, drugs, and power. And that satisfies the narcissist. It's here, it's now. I want it, and I don't give a damn who I got a crush, and they don't even give a damn where their soul ends up at the end. But they're going to worry about it when they do take their last breath, because then they're going to realize what they did, and it's going to be too late.
 
 [01:11:52] Art Bell:  
-I interviewed somebody you'd be quite surprised about. Her name is Blanche Barton, and she's like the high priestess of the Church of Satan. And you know, Ralph, I thought it would be a really scary interview. I mean, I was waiting for rattling chains and all the rest of it. Well, you know what I got instead? I got this wonderful, articulate, sweet-sounding woman who was telling me how wonderful her faith in her church was in just the nicest way you can imagine. It was not scary. It was like the sweetest invitation you've ever heard in your whole life, and the audience said, "Oh, that wasn't scary." But then a day later, when I reviewed the program and I listened to what she said and the way she said it scared the hell out of me. Frankly,
+I interviewed somebody you'd be quite surprised about. Her name is Blanche Barton, and she's like the high priestess of the Church of Satan. And you know, Ralph, I thought it would be a really scary interview. I mean, I was waiting for rattling chains and all the rest of it. Well, you know what I got instead? I got this wonderful, articulate, sweet-sounding woman who was telling me how wonderful her faith in her church was in just the nicest way you can imagine. It was not scary. It was like the sweetest invitation you've ever heard in your whole life, and the audience said, "Oh, that wasn't scary." But then a day later, when I reviewed the program and I listened to what she said and the way she said it, it scared the hell out of me, frankly.
 
 [01:13:04] Ralph Sarchie:  
 Well, you know the way I look at it. When I go to my church, it's beautiful and it's not scary.
@@ -893,16 +893,16 @@ Well, I'll tell you. Ask me a question. I'm going to give you the truth. I'm not
 Wow. I had another priest on not long ago who said the same thing, and they tore him to pieces.
 
 [01:42:24] Ralph Sarchie:  
-Well, they could tear me to pieces. I don't care. I rather have God love me than the people who are tearing me to pieces. Trust me.
+Well, they could tear me to pieces. I don't care. I'd rather have God love me than the people who are tearing me to pieces. Trust me.
 
 [01:42:31] Art Bell:  
 First time caller line in Tucson. Hi.
 
 [01:42:35] Caller 7:  
-Hello. Tell you the truth, I am a Roman Catholic priest, and I have to agree with you. I have some questions about the current pope, and Operation Gladio is part of that. Anyway, we weren't taught much about demonology when I was ordained about 30 years ago, 33, and I used to have a wonderful prayer life before the Blessed Sacrament. A fellow priest who was an alcoholic came in during a very, very deep meditative period, and in a terrible voice, gruff voice, I was so much at peace. He said, "Are you wrapped?" This vicious, nasty thing that somehow got into my heart and soul before the Blessed sacrament, and I hadn't been able to pull out of it. This was about oh, 25 years ago. I tried and tried to pray around it, pray past it, but every time I get close to our Lord and the Holy Eucharist again, to be honest, Ralph, it's the-I hear that horrible voice, and I was wondering because we were taught so little about demonology. Sadly, I remember Father Malachi Martin speaking with Art about that back in the 1990s. That we are sadly, badly trained, and it's true in the priesthood. How-would that be like an insertion, do you think, of the evil one? How do we get around that? My ministry has been superficialism. I'm sorry. Go ahead.
+Hello. Tell you the truth, I am a Roman Catholic priest, and I have to agree with you. I have some questions about the current pope, and Operation Gladio is part of that. Anyway, we weren't taught much about demonology when I was ordained about 30 years ago, 33, and I used to have a wonderful prayer life before the Blessed Sacrament. A fellow priest who was an alcoholic came in during a very, very deep meditative period, and in a terrible voice, gruff, gruff voice, I was so much at peace. He said, "Are you wrapped?" This vicious, nasty thing that somehow got into my heart and soul before the Blessed sacrament, and I hadn't been able to pull out of it. This was about oh, 25 years ago. I tried and tried to pray around it, pray past it, but every time I get close to our Lord and the Holy Eucharist again, to be honest, Ralph, it's the-I hear that horrible voice, and I was wondering because we were taught so little about demonology. Sadly, I remember Father Malachi Martin speaking with Art about that back in the 1990s. That we are sadly, badly trained, and it's true in the priesthood. How-would that be like an insertion, do you think, of the evil one? How do we get around that? My ministry has been superficialism. I'm sorry. Go ahead.
 
 [01:44:17] Ralph Sarchie:  
-He's using methods to that that human weakness. You know when you focus on a certain sound, you try to sleep, you can't do it. My suggestion to you would be, if you haven't done already, is to offer this suffering that you're going through right now, because it's keeping you from getting close to Jesus. Offer the suffering up to the Blessed Mother to give to her Son to use in any manner that he wants. And when you turn a suffering from the devil into a grace, he flees from that. Can't stay around that. Right. Father, do you pray the Rosary every day?
+He's using methods to that that human weakness. You know when you focus on a certain sound, you try to sleep, you can't do it. My suggestion to you would be, if you haven't done already, is to offer this suffering that you're going through right now, because it's keeping you from getting close to Jesus. Offer the suffering up to the Blessed Mother to give to her Son to use in any manner that he wants. And when you turn a suffering from the devil into a grace, he flees from that. Can't stay around that. I don't know, Father, do you pray the Rosary every day?
 
 [01:44:59] Art Bell:  
 I'm sorry, he's gone. He got disconnected. Not by eye.
@@ -950,7 +950,13 @@ Well, you know, I haven't heard it to that degree, but that is the sum and the e
 Right?
 
 [01:49:02] Ralph Sarchie:  
-And but what I want to get, and it's very important, is whenever you address what you might feel is a demonic spirit, you never command it in your own name. You always command it in the name of Jesus, because we don't have authority over these beings; only Jesus does, and He gives us that authority in His name. But here's the kicker: you need to have a relationship with Jesus in order to use His name, if you don't have it, chances are you're going to be in some serious trouble. Gotcha. No protection.
+And but what I want to get, and it's very important, is whenever you address what you might feel is a demonic spirit, you never command it in your own name. You always command it in the name of Jesus, because we don't have authority over these beings; only Jesus does, and He gives us that authority in His name. But here's the kicker: you need to have a relationship with Jesus in order to use His name, if you don't have it, chances are you're going to be in some serious trouble.
+
+[01:49:35] Art Bell:  
+Gotcha.
+
+[01:49:36] Ralph Sarchie:  
+You've got no protection.
 
 [01:49:37] Art Bell:  
 Okay. All right. Let's go to who's next, and it looks like Denver. Hi.
@@ -974,7 +980,7 @@ Easy. Easy. There you go. Sorry. Thanks for the second swing at that. Anyway, th
 Well, thank you. I appreciate that.
 
 [01:50:39] Caller 10 (Mark the Amp-Shark):  
-Two things, real quick, Art. Write this down, and I hold you personally responsible, sir. And same with all these other nationwide shows, quote unquote. I think you do humankind a disservice by not occasionally holding. And I know this is shaky territory here, but I still feel you are morally bound, sir, to hold occasional mass, world prayer meetings. You it doesn't have to be specific. We have to pray for good against the devil. We have a very good chance to be overwhelmed by the devil, new world order, and we also have a very good chance to defeat these people. So please, Art, consider that. Thank you. And to Ralph, my question, sir, I'm a wayward Catholic. I had to divorce myself from the evil, what I see as the Roman Catholic Church, and I'm done, finished through with those people. So, how would you also? The one thing I can't quite squeeze into my new faith, sir, is I'm not quite over the threshold on Jesus. I think he was a definite. I'll call him a historical phenomenon. I'm not. I can't say with all of my heart that I believe that part of the story. I lean more to the wacko side. So here's my $64 question for Ralph: How do you comport, sir, all this wacko stuff, which I believe a lot of, and comment if you would on the same RCC Roman Catholic Church? Also, they're watching the heavens too. There's UFOs, ETs out there. I see God as part of one of these competing ETs. I cut it simple. I pray to the good side, and we know the Roman Catholic Church has their Lucifer telescope and they're watching the heavens too. And how do you see our? I'm sorry, Ralph. Both of you guys, that's all. Shut up! I've hogged it enough. So, all right.
+Two things, real quick, Art. Write this down, and I hold you personally responsible, sir. And same with all these other nationwide shows, quote unquote. I think you do humankind a disservice by not occasionally holding. And I know this is shaky territory here, but I still feel you are morally bound, sir, to hold occasional mass, world prayer meetings. You it doesn't have to be specific. We have to pray for good against the devil. We have a very good chance to be overwhelmed by the devil, new world order, and we also have a very good chance to defeat these people. So please, Art, consider that. Thank you. And to Ralph, my question, sir, I'm a wayward Catholic. I had to divorce myself from the evil, what I see as the Roman Catholic Church, and I'm done, finished through with those people. So, how would you also? The one thing I can't quite squeeze into my new faith, sir, is I'm not quite over the threshold on Jesus. I think he was a definite. I'll call him a historical phenomenon. I'm not. I can't say with all of my heart that I believe that part of the story. I lean more to the wacko side. So here's my $64 question for Ralph: How do you comport, sir, all this wacko stuff, which I believe a lot of, and comment if you would on the same RCC Roman Catholic Church? Also, they're watching the heavens too. There's UFOs, ETs out there. I see God as part of one of these competing ETs. I cut it simple. I pray to the good, the good side, and we know the Roman Catholic Church has their Lucifer telescope and they're watching the heavens too. And how do you see our? I'm sorry, Ralph. Both of you guys, that's all. Shut up! I've hogged it enough. So, all right.
 
 [01:52:34] Art Bell:  
 Thank you very much for the call. And I'm not even sure what you said, but the chances of me holding a mass on here are slim and zero. So, that's my answer to you. Now, I think he was sort of. I'll construct a question for him, even though what he said was somewhat disconnected, discombobulated. He did manage to get in the Lucifer telescope. In fact, there is a telescope that they've jokingly named Lucifer, and I guess it's next to the Vatican's telescope in Arizona. And he then started to refer to UFOs and the rest of it. So, I wonder how the church views the possibility of alien life, or do you not feel qualified to address that?
@@ -1010,7 +1016,7 @@ That's true. That's definitely true. And that would be a personal thing, you kno
 You do. Some of the religious people that I proffered that question to, Ralph, said that if that were it, could not be true, because there is one, but one God for all. So if they came down and didn't know of God, their faith would be shattered because it just can't be.
 
 [01:56:18] Ralph Sarchie:  
-No, no, it can't be. And like I said, we haven't crossed that bridge yet. And you know, if the time comes that we do cross that bridge, then I'm going to have to start to look at things. But you know, the way I feel about it and what I know and what I see, that day will never come.
+No, no, it can't be. And like I said, we haven't crossed that bridge yet. And you know what? If the time comes that we do cross that bridge, then I'm going to have to start to look at things. But you know, the way I feel about it and what I know and what I see, that day will never come.
 
 [01:56:35] Art Bell:  
 Okay, Max on Skype, you're on the air. Good evening.
@@ -1469,7 +1475,7 @@ I'm sorry, I myself cannot believe that out of the size of our universe that we'
 Yeah.
 
 [02:20:24] Ralph Sarchie:  
-Well, let me ask you a question. In our lifetime, in this world, you know, whenever somebody has ever visited another country, they usually it was a conquest, and they were taking it from them. If we were going to be visited by any kind of alien life, if it does exist, they're coming here to take us over, not to make nicey. They're not going to need it. They're more advanced than us. They're going to wipe us out.
+Well, let me ask you a question. In our lifetime, in this world, you know, whenever somebody has ever visited another country, they usually it was a conquest, and they were taking it from them. If we were going to be visited by any kind of alien life, if it does exist, they're coming here to take us over, not to make nicey nicey. They're not going to need it. They're more advanced than us. They're going to wipe us out.
 
 [02:20:49] Caller 18 (Bill):  
 Well, just like you said, in my opinion, they don't need to do that. And you're absolutely right. Everything has been a conquest from what we've witnessed here on our planet, but however, like the one that we think might be fifteen, fourteen hundred and eighty light years away, they obviously don't need whatever we have. If that's saying, if it is an alien structure,
@@ -1508,7 +1514,7 @@ Yeah, I just wanted to say that very interesting show you're having tonight.
 It is actually yes.
 
 [02:21:57] Caller 19:  
-And I wanted to ask him one question. It's very obvious. I think he's hit right on it when he was talking about the UFOs and stuff. Somebody said it. Somebody said it this way: living symbols. So I guess it basically goes. It comes down to is I. I myself, I'm in like a twelve step program. I try going to church as much as I possibly can, but I realized halfway going through the twelve step program, I couldn't even say the name Jesus. I knew at that point that there was definitely something starting to, I mean, I was spiritually starting to have some kind of growth and realize that the, a lot more peace came back in my life. I, but I think everybody deals with demonic influence.
+And I wanted to ask him one question. It's very obvious. I think he's hit right on it when he was talking about the UFOs and stuff. Somebody said it. Somebody said it this way: living symbols. So I guess it basically goes. It comes down to is I. I myself, I'm in like a twelve step program. I try going to church as much as I possibly can, but I realized halfway going through the twelve step program, I couldn't even say the name Jesus. I knew at that point that there was definitely something starting to, I mean, I was spiritually starting to have some kind of growth and realized that the, a lot more peace came back in my life. I, but I think everybody deals with demonic influence.
 
 [02:23:02] Art Bell:  
 Yeah, I think so. All right, we're so short on time here, Ralph. Do you have anything to comment?
