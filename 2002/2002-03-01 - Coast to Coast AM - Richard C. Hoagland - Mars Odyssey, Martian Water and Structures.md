@@ -2000,7 +2000,7 @@ Or listen to me. Yeah, that's right. West of the Rockies, you're on the air with
 Hi, it's me.
 
 [02:15:10] Art Bell:  
-Now to you.
+That's you.
 
 [02:15:11] Caller 4 (Ian):  
 Hey, Art. This is Ian in Portland, Oregon.
