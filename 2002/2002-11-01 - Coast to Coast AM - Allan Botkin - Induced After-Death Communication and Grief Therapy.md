@@ -1309,4 +1309,4 @@ That's very possible. You never know. Great job, thank you, Allan.
 Thank you, George. You've been very good to me.
 
 [02:05:26] George Noory:  
-And again, his website is all linked up with Mister Art Bell's. But let me give it to you just in case you have trouble getting into it. It's `www.induced-adc.com`, I-N-D-U-C-E-D. But you can find it on Art Bell's website. For Will Hilliard, Rondey Bussinger, Lisa Lyon, Dayloni Conrad, Howard Morton, Keith Rowland, the webmaster, Alan Corbeth, and of course Art Bell. I'm George Noory. Somewhere out there, and Barbara Simpson Saturday and Sunday. I'll see you again Monday on Coast to Coast AM.
+And again, his website is all linked up with Mister Art Bell's. But let me give it to you just in case you have trouble getting into it. It's `www.induced-adc.com`, I-N-D-U-C-E-D. But you can find it on Art Bell's website. For Will Hilliard, Rondey Bussinger, Lisa Lyon, DeLani Conrad, Howard Morton, Keith Rowland, the webmaster, Alan Corbeth, and of course Art Bell. I'm George Noory. Somewhere out there, and Barbara Simpson Saturday and Sunday. I'll see you again Monday on Coast to Coast AM.
