@@ -29,7 +29,10 @@ Oh, yeah, okay.
 What I say, so that we get our stories straight here, is that yes, there was an incident that occurred years ago with that board, and it's the one thing that I will not talk about on the air.
 
 [00:19:00] Caller 1:  
-Oh, wow! I'm sorry. No, that's all right.
+Oh, wow! I'm sorry.
+
+[00:19:02] Art Bell:  
+No, that's all right.
 
 [00:19:04] Art Bell:  
 It really-it's the one thing I will not talk about on the air.
@@ -1536,10 +1539,10 @@ An angel, as defined in the Bible.
 Oh, yeah. I mean, there may be other places that angels defined, but that's one. Yeah.
 
 [01:37:23] Art Bell:  
-No, you're. I mean, you're using that word angel. Right. Now maybe you shouldn't be word using the word angel. If you really think it's an angel, then you've got to accept the possibility that these are, like I said, not the in crowd. I mean, cast off from, you know, from from God. And one
+No, you're. I mean, you're using that word angel. Right. Now maybe you shouldn't be word using the word angel. If you really think it's an angel, then you've got to accept the possibility that these are, like I said, not the in crowd. I mean, cast off from, you know, from from God. And...
 
 [01:37:40] Albert Taylor:  
-Of the reasons that I use the word angel in this particular context because we because I don't want to say higher self right now because we haven't even touched on that area. Well, see, see. But that's where people can kind of still understand where I'm headed and what what kind of being or entity I'm kind of talking about. I can go into further and really tell you what I really feel this thing is, but I think angel for the amount of of the description that I've given thus far in this conversation here, kind of still, people are still following me, so we can explore that a little more, and we can go back into what I really feel is this angelic-like thing, but not necessarily the angel type of thing that you would see in a lot of religions, the way they describe it. But it still, to me, arose by any other name, still itself smells of sweet. So it doesn't matter what you call this thing; it still has its particular function, and it's independent of what you believe.
+One of the reasons that I use the word angel in this particular context because we because I don't want to say higher self right now because we haven't even touched on that area. Well, see, see. But that's where people can kind of still understand where I'm headed and what what kind of being or entity I'm kind of talking about. I can go into further and really tell you what I really feel this thing is, but I think angel for the amount of of the description that I've given thus far in this conversation here, kind of still, people are still following me, so we can explore that a little more, and we can go back into what I really feel is this angelic-like thing, but not necessarily the angel type of thing that you would see in a lot of religions, the way they describe it. But it still, to me, a rose by any other name, still itself smells of sweet. So it doesn't matter what you call this thing; it still has its particular function, and it's independent of what you believe.
 
 [01:38:35] Art Bell:  
 Okay, but if there is a creator, which you believe, right?

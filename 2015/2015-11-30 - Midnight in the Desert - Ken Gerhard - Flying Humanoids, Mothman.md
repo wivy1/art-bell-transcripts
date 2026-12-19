@@ -58,7 +58,7 @@ Oh, you know what? I don't know where you are. Are you? You're not in Mexico, ri
 I'm in San Antonio, Texas.
 
 [00:14:20] Art Bell:  
-Well, you're close. Okay. I went to basic in San Antonio, so I know exactly where you are.
+San Antonio. Well, you're close. Okay. I went to basic in San Antonio, so I know exactly where you are.
 
 [00:14:26] Ken Gerhard:  
 Absolutely. So you know, again, it's kind of the interesting thing about the taking a global perspective and look at these flying humanoid creatures is there are many similarities in different cultures around the world. The fear is very real, as you indicated. The descriptions do vary, and you know that that is the really interesting part.
@@ -525,7 +525,7 @@ Hey Art, how are you tonight?
 Very well, thank you.
 
 [01:25:10] Caller 2:  
-Hey, I just want to ask Ken what he thought about. I heard this theory about certain UFOs, like possibly not all, but you know, people, the things that they're seeing in the sky as being possible a biological organism that actually lives in the atmosphere and people are because some of these UFOs are actually seen to morph into different shapes, almost like placebo-like creatures, you know.
+Hey, I just wanted to ask Ken what he thought about. I heard this theory about certain UFOs, like possibly not all, but you know, people, the things that they're seeing in the sky as being possible a biological organism that actually lives in the atmosphere and people are because some of these UFOs are actually seen to morph into different shapes, almost like placebo-like creatures, you know.
 
 [01:25:38] Art Bell:  
 Yeah, I think it's a fair question. Actually, things that live in our atmosphere and perhaps at very high altitudes, so we don't even notice them. I mean, heck, the jet is up at cruising altitude; you barely even notice it when it goes over. So, how about it, Ken?
@@ -612,7 +612,10 @@ It is, Ken. It's a fair question. I know you can't really answer it, but do you 
 Well, I think that you know, when addressing the problem of flying cryptids, I think we're dealing with a lot of different things here, and I think that that kind of muddies the water, so to speak. In the case of the flying humanoids, things like Mothman, Owlman, and so forth, I think you would absolutely have to say that we're dealing with something supernatural or spectral in nature. You know they don't resemble anything in the fossil history. They seem to vanish as quickly as they appear, and in sort of a supernatural fashion, but on the other hand, you have these again these thunderbird type creatures, you know, which is kind of what you're talking about there. This giant prehistoric bird like creature that could very well be some type of surviving pterosaur or pteranodon or something from our prehistoric past. So I think there's a bit of a confusion there because people tend to lump all of the flying cryptids together and associate them when in fact we may be looking at something that is cryptozoologically viable in terms of a surviving prehistoric a giant bird or flying reptile, and then you also have these reports of these spectral Mothman type flying humanoids, and you know I think people tend to lump all of that stuff together just because they're big scary flying things.
 
 [01:34:37] Art Bell:  
-Okay, well do me a favor, Ken. It'll probably be after the program, but download or copy the picture on my site, right? The one I've got up there that I talked about, and use any program you've got and go in and amplify as far as you can go without it pixelating. You know, get as close as you can, and boy, this thing-I'm telling you-it looks so prehistoric. That slash X guy-he didn't have to hide himself. He's so now I know he's a 4chan guy. You could have said that. Jeez, dude! We all know that those people at 4chan are hairy and cryptid-like and interested in this sort of topic. So next time, feel free to promo away. No problem with that. I let everybody promo their groups on here. Okay, back now to our guest. Ken, you're back on.
+Okay, well do me a favor, Ken. It'll probably be after the program, but download or copy the picture on my site, right? The one I've got up there that I talked about, and use any program you've got and go in and amplify as far as you can go without it pixelating. You know, get as close as you can, and boy, this thing-I'm telling you-it looks so prehistoric.
+
+[01:35:02] Art Bell:  
+That's funny. Um, that slash X guy-he didn't have to hide himself. He's so now I know he's a 4chan guy. You could have said that. Jeez, dude! We all know that those people at 4chan are hairy and cryptid-like and interested in this sort of topic. So next time, feel free to promo away. No problem with that. I let everybody promo their groups on here. Okay, back now to our guest. Ken, you're back on.
 
 [01:35:35] Ken Gerhard:  
 Yes, good to be back, Art. And I'm excited, hopefully we'll have some more callers-
@@ -672,7 +675,13 @@ Oh wow! Okay, so you're a neighbor. Well, if you consider 600 miles neighborly, 
 We're actually on the border with Mexico. Maybe that's why.
 
 [01:37:52] Art Bell:  
-That's right. El Paso is right on the border, across the river. So you yeah you've seen it, huh?
+That's right. El Paso is right on the border.
+
+[01:37:54] Caller 4:  
+And across the river.
+
+[01:37:56] Art Bell:  
+So you yeah you've seen it, huh?
 
 [01:37:59] Caller 4:  
 Yeah, and it definitely wasn't a plane or anything like that. I mean, you could see a human type shape.
@@ -1272,7 +1281,7 @@ Yes, sir. Yeah, and it was recorded in an actual local newspaper of you know it 
 I'm familiar with the account, and I think John Keel documented in some of his books. Now, as strange as it sounds from someone that investigates monsters for a living, I am very skeptical about some of these old newspaper accounts from the old you know the late 1800s and early 1900s. I get the sense, having read a lot of these types of articles, that you know back in the day they oftentimes would take some shall we say creative license with some of these stories in order to sell more newspapers. So, but you know, not to totally rain on your parade. There's an even more famous account that's relative to the United States in 1886 or 1890, according to an article in the Tombstone Arizona Epitaph newspaper. There was a giant pterodactyl that was shot just outside of Tombstone in the Whetstone Mountains, and there was actually a photograph taken of this thing stretched out across a barn with several people standing in front of it. So it's a very it's known as the Thunderbird photo, and it's an elusive photograph that may or may not exist that could conclusively prove that these giant pterodactyl type thunderbirds exist. But although many people have claimed to have seen this photograph, no one has been able to produce a copy of it in modern times.
 
 [02:21:05] Caller 14:  
-Wow, nice. That's something I'll have to research. And then also, whenever the callers started calling in about the like the hybrid, you know, creatures, you know, I actually had a. It reminded me of a time when I was younger. I grew up in Central West Virginia in the mountains, pretty rural area. You know, a hunter, fisherman, outdoors person for years. This has happened when I was younger, about five or six. Is me, my mother, and my sister were driving home. We lived out in the middle of nowhere on a mountain, and we had two neighbors. And for the longest time, they had been reported seeing something that looked like a fox or a raccoon hybrid. And they said you know it looked like a the markings of a raccoon, but it stood pretty tall. You know, almost taller than what a fox would stand. It had long, longer legs. Had kind of like a bandit looking markings on the face, but then it had a ring tail. And they said that you know didn't look like a you know like a fox's tail. You know, it's kind of bushy. They said this was you know like a long, thin tail that had rings on it. And I was wondering if it was possible for you know foxes and raccoons to I guess
+Wow, nice. That's something I'll have to research. And then also, whenever the callers started calling in about the like the hybrid, you know, creatures, you know, I actually had a. It reminded me of a time when I was younger. I grew up in Central West Virginia in the mountains, pretty rural area. You know, a hunter, fisherman, outdoors person for years. This has happened when I was younger, about five or six. Is me, my mother, and my sister were driving home. We lived out in the middle of nowhere on a mountain, and we had two neighbors. And for the longest time, they had been reported seeing something that looked like a fox or a raccoon hybrid. And they said you know it looked like a the markings of a raccoon, but it stood pretty tall. You know, almost taller than what a fox would stand. It had long, longer legs. Had kind of like the bandit-looking markings on the face, but then it had a ring tail. And they said that you know didn't look like a you know like a fox's tail. You know, it's kind of bushy. They said this was you know like a long, thin tail that had rings on it. And I was wondering if it was possible for you know foxes and raccoons to I guess
 
 [02:22:26] Art Bell:  
 Mate?

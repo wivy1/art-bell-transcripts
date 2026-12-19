@@ -1597,7 +1597,7 @@ Oh man!
 They also did this.
 
 [01:26:48] Art Bell:  
-Neil, hold on. We're at the top of the hour. Let me find my button here. What do you think? Can we do that? Would that be a good thing or would that be a bad thing? Well, the answer is we can do it, but I'm not sure about the question. I am Art Bell. This is Coast to Coast AM. Taking a trip inside tonight.
+Neil, Neil, hold on. We're at the top of the hour. Let me find my button here. What do you think? Can we do that? Would that be a good thing or would that be a bad thing? Well, the answer is we can do it, but I'm not sure about the question. I am Art Bell. This is Coast to Coast AM. Taking a trip inside tonight.
 
 [01:27:25] Art Bell:  
 Sure that that's not dangerous?

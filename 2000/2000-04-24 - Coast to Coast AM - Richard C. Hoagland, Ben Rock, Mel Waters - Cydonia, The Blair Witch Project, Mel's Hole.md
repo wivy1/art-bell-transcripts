@@ -665,7 +665,7 @@ Oh, those are. I've had similar uses of.
 Yeah, they take their video cameras and they split, man.
 
 [00:28:39] Mel Waters:  
-Yeah, especially if they have the night vision on, you know.
+Yeah, they hate that a lot. Especially if they have the night vision on, you know.
 
 [00:28:44] Art Bell:  
 So then, you were so much of a believer in, I don't know, dare I say, the power of the hole?

@@ -26,7 +26,7 @@ Well, what the judge did basically is he granted the U.S. Attorney's motion for 
 Really?
 
 [00:04:36] Peter Gersten:  
-He did. It's interesting. It's actually disappointing, but not surprising. It's not like it wasn't expected. No, you talked about this last.
+He did. It's interesting. It's actually disappointing, but not surprising. It's not like it wasn't expected. No, you talked about this last year.
 
 [00:04:47] Art Bell:  
 Yeah, you did predict this would occur.
@@ -1640,10 +1640,10 @@ Involving, involving what?
 Well, some people were going to do things that I didn't think should be done, and I had no way of stopping them except to will it.
 
 [02:06:35] Art Bell:  
-Except to—
+Except to do that.
 
 [02:06:36] Ingo Swann:  
-It did not get done.
+Except it did not get done.
 
 [02:06:38] Art Bell:  
 Except to will it.

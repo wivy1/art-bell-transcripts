@@ -158,7 +158,10 @@ It's happening.
 They would destroy any future possibility they would ever have of having NASA consult on a movie.
 
 [00:09:07] Richard C. Hoagland:  
-Oh, a colleague at the other part of the government. Because remember, it's one big unhappy family. You screw with one part of the government, and the other part is going to say, "Heck, I'm not going to get into bed with those people." Oh, those probably audit half of them.
+Oh, a colleague at the other part of the government. Because remember, it's one big unhappy family. You screw with one part of the government, and the other part is going to say, "Heck, I'm not going to get into bed with those people."
+
+[00:09:18] Art Bell:  
+Oh, those probably audit half of them.
 
 [00:09:20] Art Bell:  
 Yeah, sure. I mean, that's a little overdoing it, but I mean, you're right, Richard. It's screwing with the government. No, no question.
