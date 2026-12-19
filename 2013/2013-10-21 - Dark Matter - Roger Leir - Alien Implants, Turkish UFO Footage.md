@@ -1476,7 +1476,7 @@ Ooh, that's not good.
 Hello, Jack.
 
 [03:16:31] Caller 12 (Jack):  
-Ask my question and then take my answer off the air.
+I'll ask my question and then take my answer off the air.
 
 [03:16:33] Art Bell:  
 Okay, go ahead. Go ahead and pose the question.
@@ -1617,7 +1617,7 @@ All right, Doctor Leir, you know we're out of time. I'm so sorry. I could keep g
 Well, it was an absolute pleasure, Art, and I'm really sorry we didn't get to touch on the Varginha case because there's some new stuff and but maybe some other time.
 
 [03:28:34] Art Bell:  
-Another night, another show. Good night, my friend.
+Another night, another show. Good night, my friend. Take care.
 
 [03:28:37] Roger Leir:  
 Good night, Art.
