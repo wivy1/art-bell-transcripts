@@ -1063,7 +1063,10 @@ How far are we from that?
 I don't know.
 
 [01:06:51] Caller 5 (Robert):  
-But what I'd like to make a recommendation of, because I'm looking at a magazine about cats and animals, and looking through the various ads and the things that they say with chicken and turkey and so forth, along with vegetables, we think that that's all that's in the food. This has been a deception. This has been-we've been lied to. What do the laws have to say? What can we do besides boycotts to make sure that we stop this?
+But what I'd like to make a recommendation of, because I'm looking at a magazine about cats and animals, and looking through the various ads and the things that they say with chicken and turkey and so forth, along with vegetables, we think that that's all that's in the food. This has been a deception. This has been-we've been lied to.
+
+[01:07:13] Caller 5 (Robert):  
+What do the laws have to say? What can we do besides boycotts to make sure that we stop this?
 
 [01:07:21] Art Bell:  
 Yeah, and how do we even know where to point the boycott? Now, I'm intentionally not mentioning company names because I don't know who's doing what and how how can how can you know, Ann? Or is the answer simply you can't know?

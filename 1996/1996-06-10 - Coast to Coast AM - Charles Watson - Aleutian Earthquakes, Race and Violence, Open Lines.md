@@ -228,7 +228,10 @@ Well, personally, I-I look at that and I-I go, well, that's different than what 
 Yes,
 
 [00:16:44] Charles Watson:  
-It it kind of relieved the strain and along the the Hayward Fault, and and so that it just didn't all the creep stopped all the all the micro earthquakes slowed down, but they're saying now that perhaps that shadow has kind of gone away, and you know we can expect to start seeing increased seismicity in that direction again. Yeah. Yeah. All right. And the Calaveras Fault, which is you know another offshoot of the Hayward, just a little bit to the east, is a another one of equally high importance, it's got just as long a rupture, possible rupture zone, and it's cut through towns like Danville, Pleasanton, San Jose. I mean, some areas which are heavily populated.
+It it kind of relieved the strain and along the the Hayward Fault, and and so that it just didn't all the creep stopped all the all the micro earthquakes slowed down, but they're saying now that perhaps that shadow has kind of gone away, and you know we can expect to start seeing increased seismicity in that direction again.
+
+[00:17:06] Charles Watson:  
+Yeah. Yeah. All right. And the Calaveras Fault, which is you know another offshoot of the Hayward, just a little bit to the east, is a another one of equally high importance, it's got just as long a rupture, possible rupture zone, and it's cut through towns like Danville, Pleasanton, San Jose. I mean, some areas which are heavily populated.
 
 [00:17:29] Art Bell:  
 All right, I want to test your craziness quotient here. If you knew, this will be a several part question. If you knew where there was going to be a six point oh earthquake, and you knew for sure where it was going to be, and you knew where the exact epicenter was going to be, and you were certain of this, would you go stand on the epicenter?

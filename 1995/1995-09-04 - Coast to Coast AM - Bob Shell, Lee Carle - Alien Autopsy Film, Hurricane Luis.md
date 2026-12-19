@@ -11,6 +11,7 @@ Now, many of you will have seen the repeat, or maybe you even saw it for the fir
 
 Well, I've done a little of my own homework, and I have found the man that Linda Moulton Howe talked about on Dreamland Sunday. His name is Bob Shell. He's a photo analyst. He has done consulting work for the FBI. Once, actually, was in the CIA, he tells me, though it's certainly not relevant to this. And if it was, he couldn't tell us anyway, of course. But he's got some shocking news, actually on several aspects of the whole Roswell business. So I'm going to take care of a little bit of business first, and we're going to go, I think, to New York, Manhattan.
 
+[00:01:44] Art Bell:  
 We're going to talk directly with Bob Shell, who was nice enough to get up at this time of the morning for us. Now let's go, I think, to Manhattan. I think that's where Bob is. Bob, actually, where are you?
 
 [00:02:06] Bob Shell:  
@@ -1504,7 +1505,10 @@ Okay, that is a very good question. In fact, it coincides with the fax I've got 
 Well, not according to the cameraman. According to the cameraman, the, the entire craft was taken to Wright-Patterson and studied and stored there. And as far as he knows, it's still there. He, he has not commented about Hangar 18 and possibly has no personal knowledge about this, this part of the thing, this whole mythology that's been built up later on.
 
 [01:30:19] Art Bell:  
-All right, I have. I always thought it was mythology, Bob. But I've got a tape of Mike Murphy in at KCMO in Kansas City, who interviewed Barry Goldwater, and in Barry Goldwater's voice, and I played it several times in the last week. Barry Goldwater says he asked Curt LeMay about Wright-Patterson Air Force Base. General LeMay. General LeMay replied to him in four-letter words that nobody can repeat and said, "Don't you dare ever ask me about this again, ever." To me, that lends quite a bit of credit. I always thought that was some sort of urban legend, but I've got it in Goldwater's words.
+All right, I have. I always thought it was mythology, Bob. But I've got a tape of Mike Murphy in at KCMO in Kansas City, who interviewed Barry Goldwater, and in Barry Goldwater's voice, and I played it several times in the last week. Barry Goldwater says he asked Curt LeMay about Wright-Patterson Air Force Base. General LeMay. General LeMay replied to him in four-letter words that nobody can repeat and said, "Don't you dare ever ask me about this again, ever."
+
+[01:30:53] Art Bell:  
+To me, that lends quite a bit of credit. I always thought that was some sort of urban legend, but I've got it in Goldwater's words.
 
 [01:31:02] Bob Shell:  
 Yeah, well, when I was speaking about urban mythology, you know, it doesn't mean it's necessarily not true, or that some parts of it are not true. It's just become ensconced as a myth and repeated endlessly by people who tend to embellish it each time they repeat it.

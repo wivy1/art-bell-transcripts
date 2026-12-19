@@ -703,7 +703,7 @@ Hi, Art. How are you?
 Oh, it's Jazz.
 
 [00:48:41] Caller 6 (Jazmunda):  
-Hey, Art. How you going?
+Hey, Art. How are you going?
 
 [00:48:43] Art Bell:  
 I'm going quite well. How are you, Jazz?
@@ -1290,7 +1290,7 @@ Yeah. Want to take a ride?
 Oh yeah, baby. We're on a ride, all right.
 
 [01:19:42] Caller 11 (John):  
-All right. I got one story for you. I was driving home from work down in Phoenix, Arizona.
+All right. I got one story for you. I was driving home from work down at Phoenix, Arizona.
 
 [01:19:47] Art Bell:  
 Yes.
@@ -1917,10 +1917,10 @@ Yes, and I mean it was vivid. I
 Okay, such short time. For how long did you remain there?
 
 [01:44:51] Caller 18 (Rich):  
-That particular morning, or that particular time?
+That particular morning, or-
 
-[01:44:55] Art Bell:  
-Yes, or were you there for days and days, or months, or years, or what?
+[01:44:54] Art Bell:  
+That particular time, yes, or were you there for days and days, or months, or years, or what?
 
 [01:44:59] Caller 18 (Rich):  
 No, just a few hours.
@@ -2667,7 +2667,7 @@ Electronic.
 Everything I was wondering.
 
 [02:27:11] Art Bell:  
-Electronic voice phenomena.
+Electronic voice phenomenon.
 
 [02:27:13] Caller 28:  
 How long do you think it's going to take for JC to find you?
@@ -2967,7 +2967,7 @@ My dad and I used to listen to that. We actually listened to the archives before
 Sure, I should interview Travis again. Now his story doesn't change, you know. So it's something that you'll just hear again. But it is such a believable story.
 
 [02:34:41] Caller 31:  
-Exactly. I have a recommendation for you there, Art. If you got a couple seconds,
+Exactly. I have a recommendation for you there, Art. If you've got a couple seconds,
 
 [02:34:45] Art Bell:  
 Just a couple.

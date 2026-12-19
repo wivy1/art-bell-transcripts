@@ -2444,10 +2444,10 @@ All right. How about this? Please ask Dr. Anderson from John in Auburn, Alabama,
 What was his name again?
 
 [02:41:47] Art Bell:  
-John. John.
+John.
 
 [02:41:49] David Anderson:  
-Actually, it's interesting because I believe John wrote me an email earlier today.
+John. Actually, it's interesting because I believe John wrote me an email earlier today.
 
 [02:41:52] Art Bell:  
 All right. Well, he's not quite done. The Einstein Probe is anticipated to provide new, stringent tests of some of the predictions of general relativity, in particular, the spacecraft is designed to test for frame dragging by the Earth as it rotates in space.
@@ -2858,10 +2858,10 @@ The email address again is d as in David D Anderson at time-travel dot com. Agai
 I may come knocking on your door again pretty soon, Doctor.
 
 [03:18:00] David Anderson:  
-It would be a pleasure.
+It would be a pleasure. All right.
 
-[03:18:01] Art Bell:  
-All right, then. In that case, thank you, my friend, for being here. What a night! Get some sleep.
+[03:18:02] Art Bell:  
+Then, in that case, thank you, my friend, for being here. What a night! Get some sleep.
 
 [03:18:07] David Anderson:  
 Actually, I'm going to go back to work for a few hours and then get some sleep.
