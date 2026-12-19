@@ -195,7 +195,13 @@ Who?
 Well, there's a business effort to through pollution credits to take away the most of the public's automobiles.
 
 [00:29:48] Art Bell:  
-I don't believe that. You don't believe that? No, Americans love their cars. They wouldn't give up their cars. There'd be a revolution. What do you mean take away most of the public's cars?
+I don't believe that.
+
+[00:29:49] Caller 3 (Charlie):  
+You don't believe that?
+
+[00:29:50] Art Bell:  
+No, Americans love their cars. They wouldn't give up their cars. There'd be a revolution. What do you mean take away most of the public's cars?
 
 [00:29:56] Caller 3 (Charlie):  
 In California, there is a process called pollution credits trading that we're told
@@ -721,8 +727,11 @@ Florence, Columbia, Spartanburg, Greenwood.
 [00:46:51] Caller 9:  
 Greenwood.
 
-[00:46:53] Unknown Speaker 9:  
-Greenville. Greenville.
+[00:46:53] Art Bell:  
+Greenville.
+
+[00:46:54] Caller 9:  
+Greenville.
 
 [00:46:54] Art Bell:  
 Yeah. Any of those sound familiar?
@@ -895,7 +904,7 @@ Yes, sir.
 [00:52:09] Art Bell:  
 Well, this is the first I've heard of it. Now there, I've received a lot of faxes from people who are onto it. Yeah. And I'm waiting. Somebody, somebody, I guarantee will make. Too
 
-[00:52:18] Unknown Speaker 10:  
+[00:52:18] Unknown Speaker 9:  
 Late.
 
 [00:52:18] Caller 12:  
@@ -1968,19 +1977,28 @@ I've got a little joke for you.
 All right,
 
 [01:42:09] Caller 31:  
-About IBM's and Macs, Macintoshes. What? What's Macintosh? Okay. What? Macintosh is a computer. It is. Yep. Macintosh. Really? Apple Macintosh.
+About IBM's and Macs, Macintoshes. What?
+
+[01:42:10] Art Bell:  
+What's Macintosh?
+
+[01:42:12] Caller 31:  
+Okay. What? Macintosh is a computer. It is. Yep. Macintosh. Really? Apple Macintosh.
 
 [01:42:19] Art Bell:  
-No
+No kidding.
 
-[01:42:19] Caller 31:  
-Kidding.
-
-[01:42:21] Unknown Speaker 11:  
+[01:42:21] Caller 31:  
 Okay.
 
 [01:42:21] Art Bell:  
-When did when did they start making those? In eighty four. Eighty four. Wow. Think I should have heard of them by now.
+When did when did they start making those?
+
+[01:42:23] Caller 31:  
+In eighty four.
+
+[01:42:24] Art Bell:  
+Eighty four. Wow. Think I should have heard of them by now.
 
 [01:42:27] Caller 31:  
 Okay, they at school we were talking about Macs and IBM's and somebody said Macs means make another choice and IBM's means I've been misled.
@@ -2066,10 +2084,10 @@ Bye.
 [01:45:06] Art Bell:  
 See you later. East of the Rockies, you're on the air.
 
-[01:45:09] Unknown Speaker 12:  
+[01:45:09] Unknown Speaker 10:  
 Hi.
 
-[01:45:10] Unknown Speaker 13:  
+[01:45:10] Unknown Speaker 11:  
 Hi.
 
 [01:45:11] Art Bell:  
@@ -3398,7 +3416,7 @@ Yeah, I got a Nader. I got a number here for you, Art.
 [02:31:23] Art Bell:  
 Well, you can't give it on the air, so you're. Well, I
 
-[02:31:25] Unknown Speaker 14:  
+[02:31:25] Unknown Speaker 12:  
 Give.
 
 [02:31:26] Caller 106:  
@@ -4676,7 +4694,7 @@ Why? Because he didn't invite her. Oh, give me a break! That is not a criminal a
 [03:09:49] Art Bell:  
 Bell. Top of the morning, everybody. Good to be here. On Art's parts, Dan and Eugene just sent this. "Art, has anyone pointed out the fact that bismuth, that is the substance in some of Art’s Parts, is one of the most powerfully anti-magnetic substances on Earth. It will actually repel a magnet. Check into it; could be important." Dan and Eugene, bismuth is really strange stuff. Dan, the more I find out about it, the stranger it seems. it's very high up on the element scale, and it it really is strange. Can anybody tell me what what is bismuth? What number is it on the element group? Anyway, we'll get a full report this coming Sunday from Linda Howe on Dreamland. A lot to tell. West of the Rockies, you're on the air.
 
-[03:10:44] Unknown Speaker 16:  
+[03:10:44] Unknown Speaker 13:  
 Yes. Pancake.
 
 [03:10:48] Art Bell:  

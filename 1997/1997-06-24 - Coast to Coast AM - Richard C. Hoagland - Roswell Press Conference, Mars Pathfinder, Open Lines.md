@@ -1981,7 +1981,13 @@ Okay.
 Good morning, Mr. Good Positive Wednesday.
 
 [02:23:08] Art Bell:  
-Whoever that is, and wherever you are. Wouldn't you like to know? Yeah. Probably a new boyfriend.
+Whoever that is, and wherever you are.
+
+[02:23:09] Caller 28:  
+Wouldn't you like to know?
+
+[02:23:12] Art Bell:  
+Yeah. Probably a new boyfriend.
 
 [02:23:14] Caller 28:  
 I doubt it. Although I always happen to pick the good ones that are always married.
