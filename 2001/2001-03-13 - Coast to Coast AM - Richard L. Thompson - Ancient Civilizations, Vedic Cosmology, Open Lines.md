@@ -229,10 +229,10 @@ No food. People had to revert to a nomadic way of life. So there's evidence for 
 Doctor, just for the fun of it, a lot of us have noticed that we seem to be going through a climate change right now, or at the beginning of one. Could another or a similar thing occur today? And if it did, would it knock modern civilization back quite a few steps? Should it occur, if a vast drought or a vast flood or a global warming came along, the temperatures came up, the oceans began to inundate coastal cities, that sort of thing, could it knock mankind back again?
 
 [00:25:58] Richard L. Thompson:  
-Well, presumably it could.
+Well, presumably it could. That's just...
 
 [00:25:59] Art Bell:  
-That just-that's what I thought. All right. How convincing is the evidence that supports your contention here?
+That's what I thought. All right. How convincing is the evidence that supports your contention here?
 
 [00:26:12] Richard L. Thompson:  
 Well, there's a lot of interlocking evidence. The evidence that I'm focusing on is mostly quantitative. It's a matter of numbers. For example, this map of the solar system that I was talking about, you find that this ancient text, the Bhagavata Purana, is the name of it. But in any case, this ancient text describes this disk of the Earth, and it gives numbers for the dimensions of the disk. And in the surface of this disk, there's a series of rings, and numbers are given for the dimensions of those rings. Now those numbers are in a certain unit of measurement, and we have some evidence as to how long that was. So given that, you know how big the rings are, and you compare those with planetary orbits, and you find that things match up, so it's a question of the numbers matching up, which indicates that well, either they've matched up just by chance, it's just a coincidence, or somebody must have known something.
@@ -504,7 +504,7 @@ Oh yes.
 Well, Schwaller de Lubicz was the person who first pointed out the erosion marks on the Sphinx, and John Anthony West picked up on that and, of course, investigated it further. So, Schwaller de Lubicz lived in Egypt for a long time, and he made lots of measurements of the different monuments there. And he's written extensively on that subject. But basically, what he found was that the units of measurement were, as others have also claimed, based on accurate earth measurements.
 
 [00:53:36] Art Bell:  
-Oh, great! Let's nail that one down. You say here the Egyptians not only knew the diameter of the Earth, but they also knew the magnitude of the Earth's equatorial bulge, which is not easy to measure even today. I mean, how, in God's name, I guess I'll say that, could they, could they possibly have known the diameter of the Earth? How could the Egyptians possibly have known? There's no way they could have known, and yet you're saying they knew.
+Oh, okay. Let's nail that one down. You say here the Egyptians not only knew the diameter of the Earth, but they also knew the magnitude of the Earth's equatorial bulge, which is not easy to measure even today. I mean, how, in God's name, I guess I'll say that, could they, could they possibly have known the diameter of the Earth? How could the Egyptians possibly have known? There's no way they could have known, and yet you're saying they knew.
 
 [00:54:09] Richard L. Thompson:  
 Well, the just to say why would you say that they knew? Well, I'll give you an example from Schwaller de Lubicz. This illustrates the kind of thing that you're dealing with. So he was measuring this temple at Luxor, as a matter of fact. Okay, there's this big room inside the temple, oriented north south. So you measure the northern wall of the temple, and you find that it's 12 fathoms. Now a fathom, of course that's the English word for it. In terms of body parts, if you stretch your arms out, that's the distance from one fingertip to the other. But again, that had an exact definition. It turns out that the fathom is 1/1,000 of a minute of latitude. So, using modern figures for latitude, and taking 1/1,000 of that for the fathom, you find that the northern wall of the- of this room in the temple is 12 fathoms, and the southern wall, the length is 12 fathoms.
@@ -600,7 +600,7 @@ Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255, Eas
 [01:04:33] Art Bell:  
 It is indeed, Dr. Richard L. Thompson is my guest. He's co-author of Forbidden Archeology. You know a lot about that, and he's author of a brand new book called Mysteries of the Sacred Universe. And of course, we've got a link to that on our website as usual. If you want to learn more about what you're hearing tonight, just to think how wrong we could be about all of it.
 
-Once again, here is Dr. Richard L. Thompson. Ben in Indianapolis, Indiana writes, Doctor, if all this is true, then where are the global communication satellites? They'd have needed them for global communications. Global communications is necessary for a global society, which you're describing. Did they rust in space?
+Once again, here is Dr. Richard L. Thompson. Ben in Indianapolis, Indiana, writes, "Doctor, if all this is true, then where are the global communication satellites? They'd have needed them for global communications. Global communications is necessary for a global society, which you're describing. Did they rust in space?"
 
 [01:05:30] Richard L. Thompson:  
 Well, if you look at the British, are you there?
