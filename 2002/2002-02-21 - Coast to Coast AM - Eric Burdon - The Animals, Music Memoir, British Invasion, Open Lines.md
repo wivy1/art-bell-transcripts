@@ -644,7 +644,7 @@ I don't. I don't think you can. No, I don't think they have that ability. I wish
 Because I'd be able to rip it and put it on an MP3 player and listen to it during the day.
 
 [00:39:49] Art Bell:  
-Your choices are to record it on a recorder, uh-huh, or to subscribe to listen to it live on the net. But so you're not going to want to do that anyway. So that's not going to help you out. Your best shot is to record it and take it with you the next day. If they'll let you play something like this on the day shift, they'll probably run you back to nights if you play mine.
+Your choices are to record it on a recorder, uh-huh, or to subscribe to listen to it live on the net. But so you're not going to want to do that anyway. So that's not going to help you out. Your best shot is to record it and take it with you the next day. If they'll let you play something like this on the day shift, they'll probably run you back to nights if you play my show.
 
 [00:40:08] Caller 10 (Andrew):  
 I want to be able to put it on an MP3 player.
@@ -785,7 +785,7 @@ Oh yeah, sharp. Everybody was sharp. That was the thing was to be sharp, you kno
 Yeah.
 
 [00:56:31] Eric Burdon:  
-And the music just cut through because people- every- I remember coming to New York, and when I first did the streets of New York, and I met this guy on the street, and he said- I remember I stopped and looked at him because he had one shoe on, he had a shoe missing, and he said, "You want to have English bands?" and I said, "Yeah," and he said, "Man, people love a beat. In America, people love anything with a beat."
+And then the music just cut through because people- every- I remember coming to New York, and when I first did the streets of New York, and I met this guy on the street, and he said- I remember I stopped and looked at him because he had one shoe on, he had a shoe missing, and he said, "You want to have English bands?" and I said, "Yeah," and he said, "Man, people love a beat. In America, people love anything with a beat."
 
 [00:57:02] Art Bell:  
 That's right.
@@ -875,7 +875,7 @@ Oh yeah. There are certain gigs, certain places, and at certain times, of course
 You know when you're in the zone, right?
 
 [01:01:56] Eric Burdon:  
-Yeah. Yeah. You just look out there and you see these faces lit up. You know, eyes wide open. Everybody's just lit up by what you do, and that's-
+Yeah. Yeah. You just look out there and you see these faces lit up. You know, eyes wide open. Everybody's just lit up by what you're doing. That's—
 
 [01:02:05] Art Bell:  
 That's it. Eric, hold on. We're at the bottom of the hour. We'll be right back. I've got Eric Burdon here. I'm Art Bell. This is Coast to Coast AM.
@@ -917,7 +917,7 @@ Special, but I think the one thing that Presley did for every for all of us was 
 What was it? You know, during a lot of the years that you were doing that, I was Top 40 disc jockey. I was in the air force. I was overseas. I was a disc jockey. I played that music when you were making it, and I remember the women really well, Eric. And I was just a disc jockey, and I remember the women, and I can I can't even imagine what it must have been like for you.
 
 [01:07:37] Eric Burdon:  
-Well, basically, that's why guys got in bands and groups. The quickest way to the girls. Just go to a rehearsal room and plug up the amplifiers and crack up a couple of tunes, and you know girls would wander in off the street just with their mouths dropped in.
+Well, basically, that's why guys got in bands and groups. The quickest way to the girls. Just you'd go to a rehearsal room and plug up the amplifiers and crack up a couple of tunes, and you know girls would wander in off the street just with their mouths dropped in.
 
 [01:07:59] Art Bell:  
 Yes.
@@ -929,7 +929,7 @@ Wow, what's going on here?
 And other things, and so you know, now that you're older and you look back on all of that, all of those years, how do you feel about it now? Any regrets, or just really good memories, or both?
 
 [01:08:16] Eric Burdon:  
-Great memories. A few regrets. You know, I probably wouldn't cough up on the radio with them. Basically, I'd say I don't have any regrets. I think I've had a great life. I am still having a great life. In fact, probably having a better time now than I've ever had because I'm more aware of what I'm doing now, and I like myself better now. You know, for years I had trouble with myself. You know, I was like because I grew up thinking it was hip to be uptight. I had to be tough, you know, the rebel. You know, the whole need to be. I was going to say James Dean, but James Dean never portrayed the bad rebel. I always thought he was a great rebel. I always thought he was a very feeling person. But as soon as I saw Marlon Brando, you know, with the dark glasses on, the leather jacket, with "Johnny" scrawled on it, and The Wild One. This is where the story started for me on a two-lane blacktop outside of, you know, we were there. I mean, you wanted to go, but I wanted to go to America and be as bad as I could possibly be. You know, of course, you know, you got to learn from those lessons.
+Great memories. A few regrets. You know, I probably wouldn't cough up on the radio with them. Basically, I'd say I don't have any regrets. I think I've had a great life. I am still having a great life. In fact, probably having a better time now than I've ever had because I'm more aware of what I'm doing now, and I like myself better now. You know, for years I had trouble with myself. You know, I was like because I grew up thinking it was hip to be uptight. I had to be tough, you know, the rebel. You know, the whole need to be. I was going to say James Dean, but James Dean never portrayed the bad rebel. I always thought he was a great rebel. I always thought he was a very feeling person. But as soon as I saw Marlon Brando, you know, with the dark glasses on, the leather jacket, with "Johnny" scrawled on it, and The Wild One. This is where the story started for me on a two-lane blacktop outside of, you know, we were there. I mean, you wanted to go. Well, I wanted to go to America and be as bad as I could possibly be. You know, of course, you know, you got to learn from those lessons.
 
 [01:09:42] Art Bell:  
 Well, I mean, now you're in your, you made it to your 60s, but boy, an awful lot of you all haven't made it that far at all. So many, and I know you knew one of them very well, Jimi Hendrix, huh?
@@ -983,7 +983,7 @@ Did- sorry?
 Did you know the girl?
 
 [01:15:10] Eric Burdon:  
-No, I'd never seen her before, and I at that time I understood that they were an item, so to speak, and but I didn't know that he just met her on a recent German tour, and the first night he came and jammed with me, he was in a terrible state, and I sort of could smell heroin. You know, I thought it was smok. He was into, and I was totally disgusted, and I told him to go away and come back the next night. He came back the next night, and he was totally straight. He jammed with my band with War, and I got the feeling from him on stage that night that he realized that that's where he want. He should have been. This is the place he should be with a band of you know black brothers jamming and having a good time, and the last time I saw him, he had a smile on his face, but he was dead two days later.
+No, I'd never seen her before, and I at that time I understood that they were an item, so to speak, and but I didn't know that he just met her on a recent German tour, and the first night he came and jammed with me, he was in a terrible state, and I sort of could smell heroin. You know, I thought it was smok. He was into, and I was totally disgusted, and I told him to go away and come back the next night. He came back the next night, and he was totally straight, and he jammed with my band with War, and I got the feeling from him on stage that night that he realized that that's where he want. He should have been. This is the place he should be with a band of you know black brothers jamming and having a good time, and the last time I saw him, he had a smile on his face, but he was dead two days later.
 
 [01:16:11] Art Bell:  
 But dead two days later. See, that doesn't sound like somebody who was going to go commit suicide.
@@ -1181,7 +1181,7 @@ His name is Elk Thunder, and Elk Thunder has told me that Hendrix often would me
 In jail.
 
 [01:32:19] Eric Burdon:  
-Yep, and all they needed was a definite power and a definite force to rally people to their cause. And Hendrix would have definitely been the guy for that.
+Yep, and all they needed was a definite power and a definite force to rally people to their cause. And Hendrix would have definitely, would have been the guy for that.
 
 [01:32:33] Art Bell:  
 Well, again, apparently in '79, some college students, University of Santa Barbara, filed for release of some of the FBI files on Hendrix. What they got back? Blank, blank, blank, blank, blank, blank, blank, at blank, blacked out, yeah, sure, stuff. So they were really, really interested in Mr. Hendrix. Really interested.
@@ -1217,7 +1217,7 @@ Yeah, of course. That was you know that's always the you know a trigger mechanis
 Did you know- You knew John?
 
 [01:35:33] Eric Burdon:  
-Yeah, quite well. I'll never forget billboards on Sunset Boulevard in big, huge black and white letters that said, "War is over now if you want it." Says John and Yoko, you know. And this was when the Vietnam War was still raging away. I mean, I think it was '72 or whatever.
+Yeah, quite well. I'll never forget billboards on Sunset Boulevard in big, huge black and white letters that said, "War is over now if you want it." It says John and Yoko, you know. And this was when the Vietnam War was still raging away. I mean, I think it was '72 or whatever.
 
 [01:35:56] Art Bell:  
 Yeah.
@@ -1229,7 +1229,7 @@ So and he wasn't even a citizen, so he was definitely throwing rocks in a glass 
 What do you know of what happened with John and Yoko and the whole breakup and whole mess?
 
 [01:36:56] Eric Burdon:  
-Well, John needed a woman. You know, he needed a strong woman in his life. That was the one thing that was missing in his world. And Yoko, or whatever anybody thinks about her, she fit the bill. And she told him that there was life beyond the Beatles, and in effect, broke up the Beatles in order to do that. But their love affair came first, and at that point in time, the Beatles came second. So you have to put that in perspective. She was hated for doing that, but she, you know, she and John had become this artist and muse, man and wife, lovers, whatever, political and politically oriented people with their bed-in demonstrations and so forth.
+Well, John needed a woman. You know, he needed a strong woman in his life. That was the one thing that was missing in his world. And Yoko, or whatever anybody thinks about her, she fit the bill. And she taught him that there was life beyond the Beatles, and in effect, broke up the Beatles in order to do that. But their love affair came first, and at that point in time, the Beatles came second. So you have to put that in perspective. She was hated for doing that, but she, you know, she and John had become this artist and muse, man and wife, lovers, whatever, political and politically oriented people with their bed-in demonstrations and so forth.
 
 [01:37:48] Art Bell:  
 You know, kind of odd in a way for an Oriental woman to be that strong, that political, that involved.
@@ -2246,7 +2246,7 @@ Hello. Yeah, you got me here, Petaluma.
 I do.
 
 [02:38:45] Caller 19 (Mike):  
-All right, Mike here. Hey, Eric. Been a long time. I helped you get on the stage there in Doheny. Remember, you came in just about didn't make it there. I like the band. Doheny. It was about a year ago.
+All right, Mike here. Hey, Eric. It's been a long time. I helped you get on the stage there in Doheny. Remember, you came in just about didn't make it there. I like the band. Doheny. It was about a year ago.
 
 [02:38:57] Eric Burdon:  
 Oh yeah.
@@ -2258,7 +2258,7 @@ Coming in from the desert.
 Oh yeah.
 
 [02:39:01] Caller 19 (Mike):  
-Yeah. And I like the band. I wondered, are you promoting your new album now or a book?
+Yeah. And I like the band. I was wondering, are you promoting your new album now or a book?
 
 [02:39:07] Eric Burdon:  
 Not yet. I can't promote any of the new album until it's all of the legal paperwork publishing is all complete because there's so many bootleggers out there that I have to have, I have to be covered lawfully before I perform any of the new right.
@@ -2267,7 +2267,7 @@ Not yet. I can't promote any of the new album until it's all of the legal paperw
 Yeah, that's a very good point. The world is changing, Eric, with the internet and with the bootleggers and with you know the minute anybody's got their hands on anything, it's everywhere and it's unstoppable. Yeah, what do you think will be happening with this ultimately?
 
 [02:39:49] Eric Burdon:  
-Well, it's killed the music business, on my point of view. It's very damaging. I haven't been in the recording studio for many years because a I don't understand the new technology. I can't. I couldn't see a place for my voice in it until recently when I met a producer who once was a drummer for me, Tony Braunagel, and showed me that he and his musicians and the system that he has in L.A. can record digitally but can mix it and make it sound like it was recorded analog. And I'm very happy with the way my new record sounds. But I produced it myself, financed it myself, and I know the minute that it's released, it's going to be downloaded and bootleg. But at least if I have the publishing all tied up, at least I'll have some recourse to go after people.
+Well, it's killed the music business, on my point of view. It's very damaging. I haven't been in the recording studio for many years because a I don't understand the new technology. I can't. I couldn't see a place for my voice in it until recently when I met a producer who once was a drummer for me, Tony Braunagel, and showed me that he and his musicians and the system that he has in L.A. can record digitally but can mix it and make it sound like it was recorded analog. And I'm very happy with the way my new record sounds. But I produced it myself, financed it myself, and I know the minute that it's released, it's going to be downloaded and bootlegged. But at least if I have the publishing all tied up, at least I'll have some recourse to go after people.
 
 [02:40:56] Art Bell:  
 The difference in music in the '60s and now with all the digital technology-it's a big, not a little difference. It's a gigantic difference. I mean, there was everything then was tubes. There was a certain built-in kind of nice distortion to it all. It's hard to describe, but there's
@@ -2354,7 +2354,7 @@ It's out now. You can order it on Amazon. `Amazon.com`, or directly from Thunder
 Yeah, we've got all that. As a matter of fact, linked on my website right now, so that's an easy step for everybody. You, how do you feel about a, you know, after writing a book like that and then it's suddenly out there? And how do you feel about it?
 
 [02:47:02] Eric Burdon:  
-I feel pretty good about it. I am some of the Q&As that I've done at signings, particularly when people have read the book and they want to get deeper into some of the things that I've written. And it's a lot of fun to just stand up there and answer people's questions and play around with theories. You know, they give me their theories and I give them my input, and I enjoy it a lot. It's really good. I want to continue. I want to continue writing. I just, I think I got several books in me.
+I feel pretty good about it. I am some of the Q&As that I've done at signings, particularly when people have read the book and they want to get deeper into some of the things that I've written. And it's a lot of fun to just stand up there and answer people's questions and play around with theories. You know, they give me their theories and I give them my input, and I enjoy it a lot. It's really good. I want to continue. I want to continue writing. I just, I think I've got several books in me.
 
 [02:47:42] Art Bell:  
 So. So you're going to keep going.
