@@ -439,7 +439,13 @@ Yes, I believe that in next year, either late spring or in summer, that there's 
 Okay, we'll call it a big deal in our skies.
 
 [00:47:53] Caller 12 (Linda):  
-That's what I yeah I do it. You know, it's the third, and me I said I think I'm going to be thirteen, Harry was 12. I was close. Close. Yes.
+That's what I yeah I do it. You know, it's the third, and me I said I think I'm going to be 13, and here I was 12. I was close.
+
+[00:48:02] Art Bell:  
+Close?
+
+[00:48:03] Caller 12 (Linda):  
+Yes.
 
 [00:48:05] Art Bell:  
 Okay.
