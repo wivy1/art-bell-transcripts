@@ -110,7 +110,7 @@ Well. Do you believe the chupacabra began in Puerto Rico?
 To all indications, yes. This would have been in March of 1995, when a reporter for the WKAQ TV station first started to inform his audience of what was going on in Orocovis, which is a town municipality in the center of the island. A number of sheep had been found completely drained of blood. People were seeing strange entities running around, entities corresponding to what we've come to know as the gray aliens, quote unquote. Well,
 
 [00:12:42] Art Bell:  
-Here we go, UFO convention.
+Here we go, UFO connection.
 
 [00:12:44] Scott Corrales:  
 Exactly. That's where you start getting this gray area, of no pun intended, involving strange creatures, manifestations of earlier aberrant beings that were never seen again during the Chupacabras way. The tree dwelling graves, for lack of a better description.
@@ -221,7 +221,7 @@ Well, I think that the Department of Agriculture in Puerto Rico was steadfast in
 Has anybody ever seen a feral monkey do this?
 
 [00:19:20] Scott Corrales:  
-Ah, apparently there have been a troop of feral monkeys in Puerto Rico since a certain laboratory conducting experiments shut down or released a certain number of them into wilderness, and they have apparently managed to coexist with the local wildlife.
+Ah, apparently there have been troops of feral monkeys in Puerto Rico since a certain laboratory conducting experiments shut down or released a certain number of them into wilderness, and they have apparently managed to coexist with the local wildlife.
 
 [00:19:40] Art Bell:  
 Yes, but would they have the ability, physical ability, to do to these animals what has been done?
@@ -2130,7 +2130,7 @@ Okay. And it's called you know the prefix of the book is called Voices of Comfor
 Yes.
 
 [02:46:26] Caller 26 (Kate):  
-Okay. Now you know it's kind of hard to prove channeling, so I can't tell you this is honest truth. Correct?
+Okay. Now you know it's kind of hard to prove channeling, so I can't tell you this is the honest truth. Correct?
 
 [02:46:36] Art Bell:  
 Well, that's you know, people have different points of view about that. Yes, we do. You know how I feel about channeling. I'm suspicious.

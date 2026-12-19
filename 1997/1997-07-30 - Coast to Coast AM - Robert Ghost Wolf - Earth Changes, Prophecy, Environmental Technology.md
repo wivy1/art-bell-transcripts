@@ -711,7 +711,7 @@ The ghost dance comes, and we hope that we can raise the spirits of everyone, an
 All right, hold tight. We'll be right back to you, and we're going to go to the phones. Everybody wants to talk to you. So coming next, folks, if you want to talk to Robert Ghost Wolf, this is your opportunity. I'm Art Bell from the High Desert. This is CBC, and by the way, this is Cusco, Ghost Dance. Of the guests on Coast to Coast AM are so interesting that they have listeners spellbound for as much as four or five hours. Hello, I'm Art Bell. My rules for guests are simple. They have to be entertaining to me, and if they are, they're probably entertaining to you too. Join me and my entertaining guests on Coast to Coast AM. You'll find us on the country's great radio stations. There such a thing as life beyond this life? That's one of the questions forming the basis of a program called Dreamland. I'm the host, Art Bell.
 
 [02:23:24] Unknown Speaker 9:  
-On Dreamland this weekend, Jim and Pat Free J, authors of Know Your Dreams, Know Yourself. Don't you dare miss it!
+On Dreamland this weekend, Jim and Pat Fregia, authors of Know Your Dreams, Know Yourself. Don't you dare miss it!
 
 [02:23:32] Art Bell:  
 Wow! If you're as curious about this kind of stuff as I am, join me right here for Dreamland.
@@ -807,10 +807,10 @@ Saturday night, about somewhere around 1:30 in the morning, I had the urge to go
 Sounds like you saw a vision of the phoenix.
 
 [02:35:48] Caller 1 (Maria):  
-I've been trying to figure this out for a while now, and I, you know, it's been bothering me.
+I've been trying to figure this out for a while now, and I, you know, it's been bothering me, you know?
 
 [02:35:55] Robert Ghost Wolf:  
-You know. Well, we're told at this time that the phoenix would be awakening, and that the phoenix would start to flap its wings, and when it started to flap its wings, we would feel the thunder of the earth. And that the fire was the consumption of human desires that had gone awry. And to see something like that with the moon, which is totally tied into the feminine energy, would be a pretty powerful sign.
+Well, we're told at this time that the phoenix would be awakening, and that the phoenix would start to flap its wings, and when it started to flap its wings, we would feel the thunder of the earth. And that the fire was the consumption of human desires that had gone awry. And to see something like that with the moon, which is totally tied into the feminine energy, would be a pretty powerful sign.
 
 [02:36:19] Caller 1 (Maria):  
 Yes.
@@ -1765,7 +1765,7 @@ I definitely believe.
 And I also, my personal quest is to bring forth the rest of the truths.
 
 [04:18:14] Caller 16:  
-And I, that's what's precious about you because I know that in the translation there had to have been a lot that was lost in the history.
+And I, that's what's precious about you because I know that in the translation there had to have been a lot that was lost, a lot that was lost in the history.
 
 [04:18:24] Robert Ghost Wolf:  
 And there's a lot of it in my book, Last Cry, and I'm working on a new book now, which has no name yet because just the information is coming out. But you know, many of the stories are very old,
