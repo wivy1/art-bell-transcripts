@@ -487,7 +487,7 @@ In a moment, we're going all the way to Puerto Rico and Dr. Seth Shostak, who is
 [00:47:42] Art Bell:  
 All right, this should be kind of cool. We are now going to call. As I speak, we're going to call Arecibo. I think. So, I wanted you to hear this. Let's see. Let's do this and bring this
 
-[00:48:00] Telephone recording:  
+[00:48:00] Unknown Speaker 1 (recording):  
 When dialing operator assisted calls with a zero or direct dial calls with a one, you must dial the area code and the telephone number.
 
 [00:48:06] Art Bell:  
@@ -496,13 +496,13 @@ I did. Of course, that's what's going to happen when you try something like this
 [00:48:14] Art Bell:  
 Huh huh huh huh huh. See what happens this time.
 
-[00:48:25] Telephone recording:  
+[00:48:25] Unknown Speaker 1 (recording):  
 When dialing operator assisted calls with a zero or direct dial calls with a one, you must dial the area code and the telephone number to complete your call.
 
 [00:48:32] Art Bell:  
 Well, that's what I did. That's what I did. Are you an operator-assisted call? Are you a human? You're not a human. You're not even a human. Oh, good. See, I was going to do this for dramatic value because I thought it was really cool, And now I can't. Before I got right through, I'll try it again here. It's ridiculous. Dialing the whole number.
 
-[00:49:02] Arecibo Observatory recording:  
+[00:49:02] Unknown Speaker 2 (recording):  
 This is the Arecibo Observatory. Este es el Observatorio de Arecibo. Para versión en español, oprima el uno. Our business hours are Monday through Friday from 8 a.m. to 4:30 p.m. If you are using a touchtone phone and you know the desired extension, dial it now. For visitor center information, press four. For our directory by department, press five. For our directory by name, press six.
 
 [00:49:27] Art Bell:  
@@ -724,7 +724,7 @@ They didn't know what they were, and they seriously thought that well, something
 [01:04:18] Art Bell:  
 Hold tight, Seth. We'll be right back. It is bottom of the hour, and this is really cool. These photographs live from Arecibo are really cool. You can actually see inside the control room. It's a little congested right now, but hang in there.
 
-[01:05:16] Unknown Speaker 1:  
+[01:05:16] Unknown Speaker 3:  
 Oh.
 
 [01:06:20] Art Bell:  
@@ -1159,7 +1159,7 @@ Yeah. Well, it it sounds like something wrong with our mental state, but actuall
 [01:42:08] Art Bell:  
 Oh, I see, and then come back and see it.
 
-[01:42:11] Unknown Speaker 2:  
+[01:42:11] Unknown Speaker 4:  
 Huh.
 
 [01:42:12] Seth Shostak:  
@@ -1393,7 +1393,7 @@ Since you're an astronomer, I've got this story from `abcnews.com` that I would 
 [01:57:08] Seth Shostak:  
 Well, I think that that's a very legitimate result. Mind you, you know it's a little hard because it's very indirect to know exactly what it is that's causing these comets to to come to the inner solar system. But this is certainly a reasonable explanation. On the other hand, you know that thing's out three trillion miles away. That's the number you gave there. That's that's you know that's far out, man. I mean that's that's a half a light year away.
 
-[01:57:36] Unknown Speaker 3:  
+[01:57:36] Unknown Speaker 5:  
 Right.
 
 [01:57:38] Seth Shostak:  

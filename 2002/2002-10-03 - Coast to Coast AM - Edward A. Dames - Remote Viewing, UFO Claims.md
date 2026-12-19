@@ -31,13 +31,13 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies dial 1-800-618
 [00:22:40] Art Bell:  
 Seven horses seem to be on the mark. The Doors have been haunting me, absolutely haunting me. I don't get it, but it's true. Yes. There's just something about that phrase that grabs me. We'll be right back with something that'll grab you. Incidentally, a credit where credit is due. Again, with regard to the first photograph at the Pahrump Harvest Festival, is just getting underway. What a kick butt event it is! The photo of our booth there, which I think is really cool. The face you see, the shiny little face you see inside, is that of Ramona. In case you don't recognize her, it's at some distance, but that is indeed her shiny little face, my wife. So, now on to business, and boy, are we into some business here! A lot of people have written, thinking that is you know the shadow people are something I cooked up on my show. Well, the broadcast that you're about to hear in part, that's called the Shadow People, was made in, on 9/5/1952. Let's see. I would have been about seven years old when this was made, and it's in the public domain now. Sent to us by Tom Dorfmeister. It's an old radio show, and I suggest you listen to every single word of what you're about to hear and see if it sounds familiar to you. Here we go.
 
-[00:24:26] Hall of Fantasy Announcer (recording):  
+[00:24:26] Unknown Speaker 1 (recording):  
 And now, the Hall of Fantasy.
 
 [00:24:35] Art Bell:  
 Boy, those were the days. Radio.
 
-[00:24:37] Hall of Fantasy Announcer (recording):  
+[00:24:37] Unknown Speaker 1 (recording):  
 Welcome to the Hall of Fantasy. Welcome to the series of radio dramas dedicated to the supernatural, the unusual, and the unknown. Come with me, my friends. We shall descend to the world of the unknown and forbidden, down to the depths where the veil of time is lifted and the supernatural reigns as king. Come with me, and this is the tale of the shadow people.
 
 [00:25:07] David (radio drama recording):  
@@ -73,7 +73,7 @@ Over to your left. David, what's wrong? Why didn't you leave the light on?
 [00:25:44] David (radio drama recording):  
 Your father's dead, Elaine.
 
-[00:25:53] Hall of Fantasy Announcer (recording):  
+[00:25:53] Unknown Speaker 1 (recording):  
 In just a moment, the Hall of Fantasy will present the Shadow People. And now for our story, an original tale of fantasy by Richard Thorne entitled "The Shadow People."
 
 [00:26:08] David (radio drama recording):  
@@ -172,31 +172,31 @@ Of course, that's possible, but I'm sure I didn't. It was so real, so real that 
 [00:29:51] David (radio drama recording):  
 There was an old man I knew of, a doctor Hesselius. I'd heard that he knew quite a good deal about the supposed supernatural manifestations which had taken place in the world. I went to him to see if he knew anything that might explain the events of the story Elaine had told us. It'll love us.
 
-[00:30:18] Radio Drama Female Voice (recording):  
+[00:30:18] Unknown Speaker 2 (recording):  
 Yes, my good sir. What do you wish?
 
 [00:30:21] David (radio drama recording):  
 I have an appointment with Doctor Hesselius.
 
-[00:30:23] Radio Drama Female Voice (recording):  
+[00:30:23] Unknown Speaker 2 (recording):  
 Oh yes, if he mentioned something about it, you are Mr. Drake.
 
 [00:30:27] David (radio drama recording):  
 Yes.
 
-[00:30:27] Radio Drama Female Voice (recording):  
+[00:30:27] Unknown Speaker 2 (recording):  
 If you'll come inside.
 
 [00:30:29] David (radio drama recording):  
 Thank you.
 
-[00:30:32] Radio Drama Female Voice (recording):  
+[00:30:32] Unknown Speaker 2 (recording):  
 Doctor Hesselius is in the study. Please come with me. Doctor, a visitor for you.
 
 [00:30:40] Dr. Hesselius (radio drama recording):  
 Oh yes, bring him in. You may go now.
 
-[00:30:48] Radio Drama Female Voice (recording):  
+[00:30:48] Unknown Speaker 2 (recording):  
 Yes, Doctor.
 
 [00:30:49] Dr. Hesselius (radio drama recording):  

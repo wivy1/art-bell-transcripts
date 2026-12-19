@@ -509,40 +509,40 @@ Yeah, I can hear you. Over. Now Carol, let's switch to channel 14. Over.
 [00:28:23] Carol (recording):  
 Alrighty.
 
-[00:28:25] REACT Operator (recording):  
+[00:28:25] Unknown Speaker 1 (recording):  
 KLW 91602, this is Santiago REACT, KBW 8882, unit 66, sir, have you identified your location? Unit six six sir, you identify your location at this time.
 
 [00:28:35] Larry Walters (recording):  
 Ah, I can from my altitude, which is approximately 13,000 feet, I'm over an airport. I think it's Long Beach Airport. Over, they should have me on radar. Over.
 
-[00:28:47] REACT Operator (recording):  
+[00:28:47] Unknown Speaker 1 (recording):  
 Roger. What kind of assistance can I obtain for you? This location isn't equipped with VHF and also landline radio. Call.
 
 [00:28:58] Larry Walters (recording):  
 Ah, I'm down into a gradual descent, and we're on the descent. I don't know, and I can see a few. I believe I see the interchange of the. I can see the ports of Los Angeles. I can see a freeway, which is probably a four or five. So that would make it to Long Beach Freeway. I mean, the Long Beach Airport. Hold on.
 
-[00:29:27] REACT Operator (recording):  
+[00:29:27] Unknown Speaker 1 (recording):  
 KLW-91602, say again your point of departure.
 
 [00:29:32] Larry Walters (recording):  
 My point of departure was 1633 West 7th Street, San Pedro.
 
-[00:29:41] REACT Operator (recording):  
+[00:29:41] Unknown Speaker 1 (recording):  
 Sir, if you're at 13,000 feet in the air, what airport did you take off from?
 
 [00:29:49] Larry Walters (recording):  
 This is KLW-91602. I'm having difficulty picking up your signal. Over. Could you please repeat?
 
-[00:29:57] REACT Operator (recording):  
+[00:29:57] Unknown Speaker 1 (recording):  
 KLW-91602, do you have sideband capability?
 
 [00:30:02] Larry Walters (recording):  
 I'm talking with a 5-watt portable CB handheld unit. Over.
 
-[00:30:09] Ground Crew (recording):  
+[00:30:09] Unknown Speaker 2 (recording):  
 Breaking into conversation, this is KRR 91405, ground control of, [unclear: craft], of- Am I being copied, over?
 
-[00:30:25] REACT Operator (recording):  
+[00:30:25] Unknown Speaker 1 (recording):  
 What airport did you depart from?
 
 [00:30:27] Larry Walters (recording):  
@@ -587,16 +587,16 @@ Yeah, go ahead.
 [00:31:45] Mark Barry:  
 Okay.
 
-[00:31:45] REACT Operator (recording):  
+[00:31:45] Unknown Speaker 1 (recording):  
 Say again the name of the airport?
 
 [00:31:47] Larry Walters (recording):  
 Torrance. Torrance Airport.
 
-[00:31:48] REACT Operator (recording):  
+[00:31:48] Unknown Speaker 1 (recording):  
 Roger, that's Torrance. Sir, can you give me the direction of your drift
 
-[00:31:58] REACT Operator (recording):  
+[00:31:58] Unknown Speaker 1 (recording):  
 In the winds aloft? Over.
 
 [00:32:03] Larry Walters (recording):  
@@ -605,52 +605,52 @@ This is KLW-91602, [unclear].
 [00:32:12] Larry Walters (recording):  
 I can make out a path. I can make out what appears to be a cluster of maybe about 12, maybe like oil storage tanks. Over.
 
-[00:32:21] REACT Operator (recording):  
+[00:32:21] Unknown Speaker 1 (recording):  
 Roger, sir, and what is the direction of your drift? North, east, south, west?
 
 [00:32:27] Larry Walters (recording):  
 Right now, I'm going approximately northwest.
 
-[00:32:34] REACT Operator (recording):  
+[00:32:34] Unknown Speaker 1 (recording):  
 Roger, sir, that's northwest.
 
 [00:32:36] Larry Walters (recording):  
 That's correct, northwest.
 
-[00:32:40] REACT Operator (recording):  
+[00:32:40] Unknown Speaker 1 (recording):  
 I still have you on voice contact sir. Do you have a crew on the ground that is prepared to assist you at this time?
 
-[00:32:46] Ground Crew (recording):  
+[00:32:46] Unknown Speaker 2 (recording):  
 This is the ground crew. Can anybody copy? I am KRR 91405. Over.
 
-[00:32:54] REACT Operator (recording):  
+[00:32:54] Unknown Speaker 1 (recording):  
 Could you please repeat?
 
-[00:32:57] Ground Crew (recording):  
+[00:32:57] Unknown Speaker 2 (recording):  
 This is KRR nine one four zero five on the ground at the launch point. Do you copy?
 
 [00:33:03] Larry Walters (recording):  
 2-3-8-4-4.
 
-[00:33:07] REACT Operator (recording):  
+[00:33:07] Unknown Speaker 1 (recording):  
 Roger, sir. Is that a 213 area code?
 
 [00:33:10] Larry Walters (recording):  
 Yes, sir.
 
-[00:33:13] REACT Operator (recording):  
+[00:33:13] Unknown Speaker 1 (recording):  
 What information can I disseminate to that telephone number at this time?
 
 [00:33:19] Larry Walters (recording):  
 Could you please repeat?
 
-[00:33:21] REACT Operator (recording):  
+[00:33:21] Unknown Speaker 1 (recording):  
 What information do you wish me to tell them at this time as to your location and your difficulty?
 
 [00:33:28] Larry Walters (recording):  
 The difficulty is, this is an unauthorized balloon launch. And I'm sorry, I know I'm interfering with federal airspace, and I'm sure my ground crew has alerted the proper authority. But just to call them and tell them that I'm okay.
 
-[00:33:49] REACT Operator (recording):  
+[00:33:49] Unknown Speaker 1 (recording):  
 Roger, that is a man-virus frequency. I'll stay on the frequency, over. Okay. All right, that is somebody standby this frequency. I'll stand by this frequency, over.
 
 [00:34:01] Larry Walters (recording):  

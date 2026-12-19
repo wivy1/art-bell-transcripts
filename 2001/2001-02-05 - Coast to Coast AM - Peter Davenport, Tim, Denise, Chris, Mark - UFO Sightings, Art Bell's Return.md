@@ -1535,13 +1535,13 @@ All right,
 [02:31:56] Peter Davenport:  
 Here we go, Rhode Island, June 22nd of last year.
 
-[02:32:00] Commercial pilot (recording):  
+[02:32:00] Unknown Speaker 1 (recording):  
 It was approximately 9:30 p.m., maybe a little earlier. The sun had already gone down, but the horizon to the west was still orange. And the aircraft I was in had taken off out of Nantucket, Massachusetts, and we were headed westbound, diverting around some weather, and I was looking forward out the windscreen and saw what appeared to be at first I thought it was a bird, and I reached to disconnect the autopilot to avoid a collision with the bird or just get the maneuver away from it. When my eye discerned that there was going to be no collision, but the object moved at high speed, what appeared to be probably 50 feet above us and just over the right wing of the aircraft, and the object was only in sight for maybe four to five seconds, but it appeared to be black against the sky, no lights on it, and the best I can describe it without drawing is that it was an egg standing upright, and that's the way it moved through the air, and the top of the egg was had three points on it, kind of like W-shaped, and the bottom of the object was the same way, a mirror image of the top of it.
 
 [02:33:09] Peter Davenport (recording):  
 Yep.
 
-[02:33:10] Commercial pilot (recording):  
+[02:33:10] Unknown Speaker 1 (recording):  
 I immediately called Providence Approach, to whom I was being controlled by at the time, and asked them if they had any primary targets on their radar screen. And the first, the initial information was no, that they had nothing on the screen. But just a few seconds later, maybe a minute later or so, the controller called back. Called said that there was a primary target in trail of our aircraft. I'm assuming at the same speed. And then he mentioned that it had then appeared that it had stopped and then started drifting slowly towards the east. The radar controller called the object as traffic to some departing airliner. I'm not sure of the origin of the aircraft, but called it as traffic and reported that another aircraft had seen the object but was unable to identify it.
 
 [02:33:58] Peter Davenport:  
@@ -1685,7 +1685,7 @@ Thank you, Art. You know, there's a tendency, I think, in most of us, even me, I
 [02:50:43] Art Bell:  
 All right.
 
-[02:50:43] Eagle Rock witness (recording):  
+[02:50:43] Unknown Speaker 2 (recording):  
 Eagle Rock area where I live. I have views in my living room. I was looking out at the mountains and saw something extremely unusual. And I'm close to the Pasadena Rose Bowl area. I have views of the San Gabriel Mountains, which is where I saw this object. There was also a helicopter in the area. Could have been a news chopper or a police chopper trying to hover and flash a spotlight in the sky at this oncoming object, which got very close. Looked like it spooked the helicopter. Helicopter fled very quickly in the air. And this object, I got a glimpse of it because it was in front of my house, right near the mountains. Was very elongated, tubular. There were no wings. It was very dark gray color. Very elongated, tubular type. Definitely not a helicopter. Definitely, I saw no wings. It seemed to be bouncing in an up and down position. Approaching the helicopter, the helicopter fled away very quickly, and the object had very long stream of blinking lights from one end to the other, and it seemed to bounce up and down and fly around in front of my house near the mountains, and went away after about five minutes. So,
 
 [02:51:58] Art Bell:  
@@ -1736,13 +1736,13 @@ Oh yes.
 [02:55:15] Peter Davenport:  
 This is a report that came to us just before the program. I had time to transcribe it to a fresh tape. This is what allegedly, while we're on the subject of trans of triangles, allegedly was seen near Pittsboro, North Carolina, tonight. Here we go.
 
-[02:55:33] Pittsboro witness (recording):  
+[02:55:33] Unknown Speaker 3 (recording):  
 I was heading south on Jones Ferry Road from Chapel Hill, North Carolina, toward you know my home. The date is the fifth of February, 2001. What I saw was a triangle-shaped wedge. On the left rear corner was a bright blue light. On the right rear corner of it was a bright white light. There was no other light in the front. This thing was up above about treetop level near my truck, flying next to me, and then it made a hard 90-degree turn just before a church that I come past on Jones Ferry Road, and just disappeared off into the sky. No sound.
 
 [02:56:17] Peter Davenport (recording):  
 How long did you watch it, please?
 
-[02:56:19] Pittsboro witness (recording):  
+[02:56:19] Unknown Speaker 3 (recording):  
 I watched it for almost a minute. The nearest town would be Pittsboro, North Carolina.
 
 [02:56:24] Peter Davenport:  
@@ -1859,19 +1859,19 @@ Oh, we have all sorts of things. Another recent case. This is from the great sta
 [03:05:08] Art Bell:  
 Okay.
 
-[03:05:08] Salem witness (recording):  
+[03:05:08] Unknown Speaker 4 (recording):  
 I was traveling home approximately 4:05 in the afternoon. It was February 1st, 2001. I noticed something in the sky and took quick note of it, noting that it was something very abnormal. It was high, much higher than birds, because I seen a line of birds traveling over the Route 93 from 111 where I was. And as I looked up to get a closer or a more a longer impression of these objects, there was four to five objects darting in and out of clouds. There was a there wasn't a complete cloud cover. It had there was gray ominous clouds floating in a blue sky background, and these objects were darting in and out with the sun brightly shone from them, I would call them luminescent, if not silver. Having flown myself, these things were at least 20,000 to 25,000 feet in the air, and they had to be of good size, even though they were very, very small, darting in and out of clouds and going around the clouds at the speeds they had to have been traveling. They were good-sized objects.
 
 [03:06:24] Peter Davenport (recording):  
 How long did you witness these, please?
 
-[03:06:26] Salem witness (recording):  
+[03:06:26] Unknown Speaker 4 (recording):  
 For a duration of about five minutes. When I finally got to stop, I seen them for another minute following that duration, and then they went behind the clouds. I didn't see them again, and I strained my eyes to see.
 
 [03:06:37] Peter Davenport (recording):  
 And this is what state and town were you in?
 
-[03:06:39] Salem witness (recording):  
+[03:06:39] Unknown Speaker 4 (recording):  
 I was in the state of New Hampshire, Salem, New Hampshire.
 
 [03:06:43] Peter Davenport:  
@@ -1937,13 +1937,13 @@ That's fast.
 [03:12:43] Peter Davenport:  
 It did not generate a sonic boom. What I would like to do is play about a 60-second audio cut of my conversation with one of three young Canadian youth from Aldergrove, British Columbia, who also saw this object. But they saw it when it stopped. Let me just play this audio clip. It's about 60 seconds of what they reported from straight north of Seattle, about 100, 120 miles. Here we are.
 
-[03:13:09] Aldergrove witness (recording):  
+[03:13:09] Unknown Speaker 5 (recording):  
 It was Friday, April 28th, at approximately 10 o'clock p.m. Me and two other friends were driving down 216th and 264th in Aldergrove, BC, and we just were on our way, right almost to the intersection of 264th, when out from the clouds a bright blue object came down. Seemed like it came out of the clouds, and it stopped and it stayed stationary for, I'd say about five or ten seconds, and then it just started shooting across the sky, and there was a long tail with it, and it just ripped right across the sky, and then once again became stationary, and went up and vanished. And that's the last I seen of it. I would say probably a quarter of the moon.
 
 [03:13:57] Peter Davenport (recording):  
 Quarter of the diameter of the full moon?
 
-[03:13:59] Aldergrove witness (recording):  
+[03:13:59] Unknown Speaker 5 (recording):  
 Yes, diameter of full moon. Was bright blue, with a white shade around it, but bright blue, like it was just a light that I seen. Also, like coming out from the blue ball, and that was that's it.
 
 [03:14:10] Art Bell:  
@@ -2057,19 +2057,19 @@ This is from Houston, Texas, the 8th of September. I was speaking down in Housto
 [03:23:08] Art Bell:  
 All right.
 
-[03:23:09] Houston witness (recording):  
+[03:23:09] Unknown Speaker 6 (recording):  
 Yes. It was approximately 6:15 Friday the 8th of September. I was driving to work, and as I approached the interchange over the Sam Houston Tollway West Belt Southbound, I noticed what I thought was an airplane, a large airplane making a pretty low angle left turn over the freeway. And the closer I got to it, I noticed that it was stationary. And as I got closer to it, I saw a dark outline of what appeared to be a metallic, matte black or gray object that had conical ends to it, like a pencil sharpened on both ends. And right past the apex of the point, I saw two very large but not very bright red lights. And then on the what I assumed to be the forward-facing red light, or the one closest to me. I saw a small, dim white light or dome above that. And as I approached the object and saw more of the aft section of it, I noticed what appeared to be a very bright, almost like a halogen spotlight, protruding down and shining down over the houses.
 
 [03:24:18] Peter Davenport (recording):  
 How long do you estimate you witnessed it, please?
 
-[03:24:21] Houston witness (recording):  
+[03:24:21] Unknown Speaker 6 (recording):  
 A minute and a half.
 
 [03:24:24] Peter Davenport (recording):  
 Okay. Did other people appear to take note of the object?
 
-[03:24:29] Houston witness (recording):  
+[03:24:29] Unknown Speaker 6 (recording):  
 I think they did because as I slowed down to watch it through the windshield, I looked around me and I saw other people slowing down.
 
 [03:24:37] Peter Davenport:  

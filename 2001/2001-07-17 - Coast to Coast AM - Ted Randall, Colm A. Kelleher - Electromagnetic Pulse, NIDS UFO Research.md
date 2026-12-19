@@ -648,28 +648,28 @@ Yeah, hang on.
 [00:48:06] Art Bell:  
 Okay.
 
-[00:48:11] New Jersey police officer (recording):  
+[00:48:11] Unknown Speaker 1 (recording):  
 12:45 on the night of the incident, I was standing outside my patrol car. I noticed a diamond shape pattern in the sky of lights. And then, after a few moments, the diamond shape went to a straight line. The one in the front, the light in the front went a little bit farther, and the other ones drifted overhead. They weren't going too fast. I would say I saw them for about five minutes, and they drifted off over to the horizon. That's about it.
 
-[00:48:50] NIDS interviewer (recording):  
+[00:48:50] Unknown Speaker 2 (recording):  
 Did they drift off separately?
 
-[00:48:52] New Jersey police officer (recording):  
+[00:48:52] Unknown Speaker 1 (recording):  
 No, all together.
 
-[00:48:53] NIDS interviewer (recording):  
+[00:48:53] Unknown Speaker 2 (recording):  
 All together, they stayed in formation.
 
-[00:48:54] New Jersey police officer (recording):  
+[00:48:54] Unknown Speaker 1 (recording):  
 Yeah, it looked like flares. You could actually see little pieces falling off. Actually, it looked like to me like a balloon or something with a flare on the bottom. But I never seen stayed in straight line.
 
-[00:49:10] NIDS interviewer (recording):  
+[00:49:10] Unknown Speaker 2 (recording):  
 They did pretty much stay together then.
 
-[00:49:11] New Jersey police officer (recording):  
+[00:49:11] Unknown Speaker 1 (recording):  
 Just about, yeah.
 
-[00:49:12] NIDS interviewer (recording):  
+[00:49:12] Unknown Speaker 2 (recording):  
 Okay.
 
 [00:49:16] Art Bell:  
@@ -979,19 +979,19 @@ About ten days ago, we got a call from a police officer who had been on vacation
 [01:18:52] Art Bell:  
 All right.
 
-[01:18:55] Minnesota officer (recording):  
+[01:18:55] Unknown Speaker 3 (recording):  
 12:50. 12:50 a.m. or in the morning. Uh huh. Okay. There was four of us camping on a very, very, very remote area. It's basically rivers and bays, you know, and cliffs and stuff like that. It's very remote. Huh. At national park, we're camping at one of their campsites, and there was four of us in two tents. And me and my friend were kind of half asleep in our tent, and my other two friends, one of them was kind of asked the other, "Hey, well, what star is that?" Something like that, and everyone gets up and looks at it. And it was no star. It only had like a ring around it or something like that.
 
-[01:19:35] NIDS interviewer (recording):  
+[01:19:35] Unknown Speaker 4 (recording):  
 And what color was it?
 
-[01:19:36] Minnesota officer (recording):  
+[01:19:36] Unknown Speaker 3 (recording):  
 It was red. And it was red, like a ring around it or something. Then it started moving around. The long and the short of it is, we watched this thing for close to an hour. It was in kind of the same general area of the sky, but it would go up and down and sideways, back and forth, and doing like almost like loops. It was like loops, just or like almost like figure eights and loops and loops in the sky. It would disappear and come back, and it was completely clear that night, not a cloud in the sky. You could see all the stars. It's not like we're going to find a cloud bank or anything. And then we finally got out a pair of binoculars and looked at it. And when I looked at it, the binoculars almost dropped. I didn't freak me out so much. It was you very definitely see a bright center light, which is what light? Wait, bright center light. There's two brighter lights off on each side, which were kind of a reddish color. And then there was a small light to the top and one small light to the bottom from the center. Four of us had seen that,
 
-[01:20:50] NIDS interviewer (recording):  
+[01:20:50] Unknown Speaker 4 (recording):  
 And did you all look through the binoculars?
 
-[01:20:52] Minnesota officer (recording):  
+[01:20:52] Unknown Speaker 3 (recording):  
 Three of us did.
 
 [01:20:55] Colm A. Kelleher:  
