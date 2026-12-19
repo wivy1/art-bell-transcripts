@@ -1156,7 +1156,7 @@ I'd love to hear that.
 [01:34:25] Mark Macy:  
 All right. This is a higher being who tells us he's never been in a physical body, has no gender, and when some people listen to it, they think it sounds like a woman. Some people think it sounds like a fellow, and but it's a really beautiful voice as far as I'm concerned. It's just a very ethereal kind of voice. Okay, I'll play the first part of the message. Came on a telephone answering machine. All right.
 
-[01:34:52] Technician (recording):  
+[01:34:52] Unknown Speaker 5 (recording):  
 Decades of thousands of earthly years, beings interested in human species meet to decide on the continuation of the.
 
 [01:34:59] Mark Macy:  
@@ -1192,7 +1192,7 @@ Yeah, sure, go ahead.
 [01:36:06] Mark Macy:  
 Okay. Wow.
 
-[01:36:09] Technician (recording):  
+[01:36:09] Unknown Speaker 5 (recording):  
 We're problems. The course of bygone decades, of thousands of earthly years, beings interested in the human species meet to decide on the continuation of the project.
 
 [01:36:45] Art Bell:  
@@ -1483,7 +1483,7 @@ Okay,
 [02:05:44] Mark Macy:  
 For the benefit of the planet. So I'm all queued up now. If you want me to fire away, okay. This is a conversation between myself and Konstantin Raudive about a year ago on the telephone.
 
-[02:06:00] Unknown Speaker 5 (recording):  
+[02:06:00] Unknown Speaker 6 (recording):  
 The Progress here in Colorado is my group. How soon will people be able to expand into television contacts and computer contacts while we've been stuck with voice for quite a while? I'm thinking of incorporating several energy technologies into the system on my system. See you next time. Thank you, Bob. I got 40 years, and you both have to wait for the uh, thought you, um, you will have to wait for the, uh, thank you that, uh, you can tell me. Okay. Um, can you tell me about the equipment that you use to produce such a perfect, almost perfect, voice. I must take a lot of work on your side. Well, it depends on your... perception. Or, mainly, on your psyche perception. We intend to give plants power systems And to that, too, we also wanted to give a word from that as our work several important things were.
 
 [02:07:48] Mark Macy:  
@@ -1549,7 +1549,7 @@ Absolutely.
 [02:22:05] Mark Macy:  
 So you can see, you can, you won't be able to understand the conversation on the telephone with the gal, but they're speaking in Luxembourgish, I believe. But you can get the feel for the good feelings between them. All right, okay. But first of all, we'll play this section. I'm going to play now. I'll read it first so you know what he's saying. He says, "This is the seventh time that we accompany and guide you on your progress toward a free, wealthy, and sane future, a future in which humanity would have stripped off the chains of intolerance and cruelty, a future in which it will be able to establish fruitful, durable relationships with the light, ethereal realms of existence. So what he's saying is, the whole intent of this is to enrich humanity with very high levels of spirit, where love and light exist. All right, I'll play that now.
 
-[02:22:58] Technician (recording):  
+[02:22:58] Unknown Speaker 5 (recording):  
 This is the seventh time that we accompany and guide you in your progress toward the free, wealthy, and sane future, in which humanity would have stripped off the chains of intolerance and cruelty, a future in which it will be able to
 
 [02:23:14] Art Bell:  
@@ -2227,7 +2227,7 @@ All right. You said you had one more to play.
 [03:29:04] Mark Macy:  
 Yeah. This is as I mentioned earlier. It's very difficult for our spirit colleagues to contact us, especially if they've been away from the Earth for a while. They have to revert to old patterns of thinking and acting that were that they were used to on Earth that they've long forgotten. And with this is a contact from Scott Joplin. He was a ragtime composer. He composed the music for a movie that came out a few years ago called The Sting. And he's been in contact with us a little bit off and on for the past ten years. And this was his very first contact with Earth after he had died. It came in 1987. He called Maggy Harsch-Fischbach in Luxembourg, and you can tell the difficulty he had trying to just say the word hello at the beginning of the conversation. It took about four efforts before he could finally say hello. Okay, so you'll hear that now.
 
-[03:30:08] Unknown Speaker 6 (recording):  
+[03:30:08] Unknown Speaker 7 (recording):  
 Hello? Hello? Hello? Hello? Hello? Hello? I'm Mr. Chaplin. Tell me if you want to speak. Chaplin. Chaplin Scott. Hello? Chaplin. Yes, I can hear you. Okay. I'm Mr. Chaplin. I'm here with me. Hello, Mr. Chaplin. I'm here with me. Hello. Mr. Chaplin. Yes? We see...
 
 [03:30:32] Mark Macy:  
