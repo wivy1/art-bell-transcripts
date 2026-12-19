@@ -2209,7 +2209,10 @@ Another science fiction. There are many, many multifaceted, interconnected futur
 Many possibilities.
 
 [03:19:51] Lyn Buchanan:  
-Right. I think so. I was getting that confused with another science fiction, which has threads dropping from the sky and and as plant pathogens killing all the life. There is a science fiction book out to that. I think that we'll find that there are many paths we can go down. And I don't know about alternate universes. As far as I'm concerned, I stick with one, and so that one is the one I'm concerned about. But I think there are many threads. Yes, I think there are many paths we can go down.
+Right. I think so. I was getting that confused with another science fiction, which has threads dropping from the sky and and as plant pathogens killing all the life. There is a science fiction book out to that. I think that we'll find that there are many paths we can go down.
+
+[03:20:17] Lyn Buchanan:  
+And I don't know about alternate universes. As far as I'm concerned, I stick with one, and so that one is the one I'm concerned about. But I think there are many threads. Yes, I think there are many paths we can go down.
 
 [03:20:33] Art Bell:  
 I would be utterly remiss if I didn't pop this has to be asked question because nobody else has yet. Carl in Spokane would like to know if you have remote viewed the Kennedy assassination.

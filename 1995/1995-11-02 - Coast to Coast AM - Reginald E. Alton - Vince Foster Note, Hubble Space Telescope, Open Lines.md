@@ -454,6 +454,7 @@ So, eclectically, we will in about an hour call. Well, I guess the Doctor Lee. Y
 
 All right, a few, a few faxes have come in. Dear Art. I am not devoutly religious, but I do feel sorry for Steve. Actually, all Steves, for it must be a private hell just to be so profoundly unintelligent. We did finally receive your book, both copies, yesterday. So far, it appears to be a very good read. We're listening on Talk Radio H N K C M O. The station's so big, its call letters are on cop cars all over town. Thanks for a great show, a hound dog and nightshade, hound dog and nightshade. And again on the Hubble picture, what really blew my mind, other than the beauty and awesomeness of the photograph, was the fact that we were privileged to see in our lifetime something that happened seven thousand years ago in real time. It was magnificent. I hope this is issued for purchase because they are truly worthy of framing as fine art. Well, shouldn't have to. You know, we paid for the Hubble. Remember that? We lowly little taxpayers-that was our money. Put the Hubble up there.
 
+[00:45:37] Art Bell:  
 We shouldn't have to pay.  
 
 On a much sadder note, see, we go from awe-inspiring to the very bottom. On a much sadder note, did you hear the news about the young mother in, I believe, Michigan? No, I haven't. Who drowned her few-weeks-old baby in a pond near her house? Threw her baby in a pond to stop it from crying. Where will this ever stop, Art? Charlotte, listening to KEX. Charlotte, I don't know. It's not going to stop, Charlotte, until something changes, and that's what I view that we're rushing toward. Some great change, and not to be outdone, Mark, the avowed atheist in Louisiana, who faxes but never calls, says the following. Art, regarding your opinion that through the ages some religious stories may have been exaggerated. You know that if you ask a number of people which fruit Adam, when tempted by Eve, ate, most would say an apple. I would have said that. Wrong. Oh, Genesis only mentions that Adam ate from the fruit of a tree. The whole apple part was added later by some nondescript person, probably a teacher. The Bible would make a good movie on the science fiction channel. Mark. Oh, Mark. Oh, Mark. West of the Rockies, you're on the air. Hi.
@@ -1946,7 +1947,10 @@ Forrest Gump on acid. They called you Forrest Gump on acid. Not bad actually.
 Thoughts are things, and things have wings.
 
 [02:00:13] Art Bell:  
-Later. Okay, later. I, I've been flamed. Flaming means when you go after somebody. It's the internet. The internet expression for going after somebody, and lots of people go after me. I learned long ago not to let it bother me, and it actually moved from that to, it invigorates me. I actually enjoy it. I suppose I ought not tell those who do it that I do, but I do really enjoy it. It's kind of like getting faxes from people who go after me. You know, I, I like reading them. It's funny. I learned not to be offended long ago, and actually, if you any talk show host who does not monitor their mail and their email, if they have it and everything else, for a certain amount of hate, if you're not getting that, you better be worried because it probably means you're not doing very much anything at all. Wildcard line, you're on the air. Hello.
+Later. Okay, later. I, I've been flamed. Flaming means when you go after somebody. It's the internet. The internet expression for going after somebody, and lots of people go after me. I learned long ago not to let it bother me, and it actually moved from that to, it invigorates me. I actually enjoy it. I suppose I ought not tell those who do it that I do, but I do really enjoy it. It's kind of like getting faxes from people who go after me. You know, I, I like reading them.
+
+[02:00:47] Art Bell:  
+It's funny. I learned not to be offended long ago, and actually, if you any talk show host who does not monitor their mail and their email, if they have it and everything else, for a certain amount of hate, if you're not getting that, you better be worried because it probably means you're not doing very much anything at all. Wildcard line, you're on the air. Hello.
 
 [02:01:10] Caller 22 (Leonard):  
 Good morning, Mister Bell.
@@ -2470,6 +2474,7 @@ Well, and I'm disabled, so I don't hardly go anywhere either.
 [02:39:34] Art Bell:  
 Well, there you are. All right. Thank you very much for the call. And just hang in there. Dealing with current events and news and the things I do, you have to learn some sort of balance. And as I said, I do not always succeed. I'm human, like everybody else. Some of the Scallion stuff gets to me. But again, you know, what are you gonna do? I suppose if California drops off and falls into the ocean or something, I'll take notice and I'll say, "Well, gee whiz, better move east." But I don't know where you're gonna go. If Scallion's future map were to be, life on this planet would never be the same again, ever.
 
+[02:40:30] Art Bell:  
 Well, you should never say never, but generally speaking, in the foreseeable generations, it would not be. It would reshape everything. I'm not saying all life would be extinguished because it would not, but it wouldn't be the same for a long time. So you contemplate these things as you do the birth of stars and photographs of the birth of stars and the process of creation and all of these other things. They're wonderful to contemplate, and so I'm happy to be around contemplating them. And I settle for that. West of the Rockies, you're on the air. Hi.
 
 [02:41:08] Caller 28:  

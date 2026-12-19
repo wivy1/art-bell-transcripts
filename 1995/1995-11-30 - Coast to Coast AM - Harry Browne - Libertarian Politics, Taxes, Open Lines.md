@@ -2170,7 +2170,10 @@ Yeah, I'm very pragmatic. I think it's going to be a Dole-Clinton race, and in s
 Well, I don't either, but I'm afraid there's some kind of a trade off going out off behind the scenes there, and I I just this this Bosnia thing is just is is just not going to work out well, and I'm just so sorry that Dole is getting, you know, getting aboard. But in any event, as always, I want to say I'm very grateful for talk radio format, in particular yours, because it is the only chance that people, the everyday citizen, has to really get the news and to given and receive news. We just don't get it any other way. And you're the best. Thanks a million.
 
 [03:06:33] Art Bell:  
-Thank you, sir. Have a good morning. Very nice. I really don't know what I'll do. I think that like that man, if I had to vote right now, I would vote for Pat Buchanan in a primary. If the nominee is Bob Dole, and I fully expect him to be, and the race is with Bill Clinton, I don't know what the hell I'm going to do. I don't want to vote for either one of them. So I'm out there slowly twisting in the breeze right now politically, and I don't know what to tell you about my own situation. I'm sure that I'm not alone.
+Thank you, sir. Have a good morning. Very nice. I really don't know what I'll do. I think that like that man, if I had to vote right now, I would vote for Pat Buchanan in a primary. If the nominee is Bob Dole, and I fully expect him to be, and the race is with Bill Clinton, I don't know what the hell I'm going to do.
+
+[03:07:02] Art Bell:  
+I don't want to vote for either one of them. So I'm out there slowly twisting in the breeze right now politically, and I don't know what to tell you about my own situation. I'm sure that I'm not alone.
 
 [03:07:23] Art Bell:  
 East of the Rockies, you're on the air.
