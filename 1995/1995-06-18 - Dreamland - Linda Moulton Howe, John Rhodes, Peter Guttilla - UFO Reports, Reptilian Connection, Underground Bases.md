@@ -709,7 +709,7 @@ I'm calling from Oklahoma City.
 Okay.
 
 [01:05:45] Caller 1:  
-I I've been listening to your show, and I just caught in on the latter part of your show this evening. One of the things I had in question, when we were talking about reptilian, is I have a large amount of paperwork and work that's been gathered for the past ten years from a friend of mine who believes she's an alien or a part alien, and she has given me her work, and it has hundreds of drawings and cryptic writing, and I'd like to know whom I can get in touch with to show this work to.
+I I've been listening to your show, and I just caught in on the latter part of your show this evening. One of the things I had in question when we were talking about reptilian, is I have a large amount of paperwork and work that's been gathered for the past ten years from a friend of mine who believes she's an alien or a part alien, and she has given me her work, and it has hundreds of drawings and cryptic writing, and I'd like to know whom I can get in touch with to show this work to.
 
 [01:06:20] Art Bell:  
 Well, cryptic writings, aliens. Does it seem to relate to some sort of reptilian connection?
@@ -835,6 +835,7 @@ Here's a quick -
 
 [01:16:20] Unknown Speaker 4:  
 This is Talk 102.
+
 [01:16:22] Art Bell:  
 crazy question because we're about at the top of the hour. People, a lot of people, when they are abducted, some have actually reported underground experiences. Others have reported that they are in the interior of something. Now, I wonder if it could be, John, that in many times they are not in a craft at all, but in some sort of underground structure.
 

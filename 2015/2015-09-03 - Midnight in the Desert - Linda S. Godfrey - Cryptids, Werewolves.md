@@ -334,7 +334,7 @@ Not in cases that are reported to me directly. I've heard of other cases where p
 [00:46:44] Art Bell:  
 Pretty good proof, actually. All right, Linda, hold tight. We'll be right back.
 
-[00:47:12] Ross Mitchell:  
+[00:47:12] Ross Mitchell (recording):  
 To initiate a dialogue sequence with Art Bell, please coordinate your phalanges and call 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:47:22] Art Bell:  
@@ -1181,7 +1181,7 @@ And that's Asia. All right, Linda, welcome back. I want to remind everybody I ha
 Great.
 
 [01:59:12] Art Bell:  
-Very impressed with everybody. Let's go to Nathan. Nathan, you're on with Linda. Hi.
+I'm very impressed with everybody. Let's go to Nathan. Nathan, you're on with Linda. Hi.
 
 [01:59:20] Caller 9 (Nathan):  
 Hey, thanks for having me back on. Art.
