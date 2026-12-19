@@ -854,7 +854,13 @@ Exactly.
 Uh huh. But I don't.
 
 [01:00:01] Caller 3 (Scott):  
-They seem to be asleep that night, and they don't investigate any of those things either. There was another really strange thing that I thought that happened in my neck of the woods here, and that was about a half an hour after the thing floated by, just an enormous amount of helicopter activity up up here. They were flying north from my house and seemed to be landing someplace, and one flew right over my house and almost stopped.
+They seem to be asleep that night.
+
+[01:00:04] Art Bell:  
+And they don't investigate any of those things either.
+
+[01:00:07] Caller 3 (Scott):  
+There was another really strange thing that I thought that happened in my neck of the woods here, and that was about a half an hour after the thing floated by, just an enormous amount of helicopter activity up up here. They were flying north from my house and seemed to be landing someplace, and one flew right over my house and almost stopped.
 
 [01:00:27] Art Bell:  
 Military sir, military or civilian?

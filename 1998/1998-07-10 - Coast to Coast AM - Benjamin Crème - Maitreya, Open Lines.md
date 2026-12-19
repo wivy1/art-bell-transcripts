@@ -2375,7 +2375,13 @@ No, that's right. You thought it was somebody else.
 That's right. Another Collier.
 
 [02:38:55] Caller 24 (Alan):  
-Check the guy out on the website. Wild stuff. Absolutely wild stuff would be perfect for a Coast to Coast and Dreamland.
+Check the guy out on the website.
+
+[02:38:58] Art Bell:  
+Wild stuff.
+
+[02:38:59] Caller 24 (Alan):  
+Absolutely wild stuff would be perfect for a Coast to Coast and Dreamland.
 
 [02:39:04] Art Bell:  
 All right, I'm up for it. You know me, I'll do anything. Yeah, that's right. Get him in. Yeah, I'll do it.

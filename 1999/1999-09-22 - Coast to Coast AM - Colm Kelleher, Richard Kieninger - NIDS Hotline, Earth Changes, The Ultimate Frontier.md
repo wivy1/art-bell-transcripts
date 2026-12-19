@@ -969,7 +969,13 @@ Sounds slightly militaristic.
 Yeah, I guess it could be because it's pretty organized.
 
 [01:37:30] Art Bell:  
-I was sort of joking with you. Yeah, well, but in other words, there's a hierarchy of rank, really. So I'm not that far off in a way.
+I was sort of joking with you.
+
+[01:37:33] Richard Kieninger:  
+Yeah.
+
+[01:37:35] Art Bell:  
+Well, but in other words, there's a hierarchy of rank, really. So I'm not that far off in a way.
 
 [01:37:42] Richard Kieninger:  
 Which is based entirely upon ability, and not upon politics.
