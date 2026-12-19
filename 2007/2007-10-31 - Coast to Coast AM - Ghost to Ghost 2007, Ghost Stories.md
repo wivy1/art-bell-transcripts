@@ -1765,16 +1765,16 @@ Gee whiz. Why do you think you? Well, you already told me. You called them. Why?
 Well, he's famous for his books, and he promised to help everybody who tried to approach him in going to the other world. But turns out they were predators. They were tricking everybody.
 
 [02:32:42] Art Bell:  
-You might want to see an exorcist. Actually, first time caller line. You're on the air.
+You might want to see an exorcist, actually. First time caller line. You're on the air.
 
 [02:32:47] Caller 41:  
 Hey, Art. I'm in. All right. Great. How you doing tonight?
 
 [02:32:50] Art Bell:  
-I'm just fine, sir. Don't have a lot of time here, so wait
+I'm just fine, sir. Don't have a lot of time here, so right on.
 
 [02:32:53] Caller 41:  
-On us. Here we go. This is it. Okay. Wow. Okay. I'm escorting my this girlfriend of mine. She's a friend, and her boyfriend just died, and so we get there. I knew the guy, but not very well, so I leave her alone for a moment with you know there at the gravesite with the boyfriend, and I'm walking, and I come across this dug up grave that someone's going to be laid down to rest tomorrow, the next day. So I, crazy as it was, I was in my early twenties. I go, wow, you know, how would it feel to just lay down in something like this? So I jump in, you know, I jump in this thing right, and oh boy, and so that night, I'm in bed and this lady appears right, and she goes, you know, I really don't appreciate you laying where I'm going to be laid to rest, you know. In other words,
+Here we go. This is it. Okay. Wow. Okay. I'm escorting my this girlfriend of mine. She's a friend, and her boyfriend just died, and so we get there. I knew the guy, but not very well, so I leave her alone for a moment with you know there at the gravesite with the boyfriend, and I'm walking, and I come across this dug up grave that someone's going to be laid down to rest tomorrow, the next day. So I, crazy as it was, I was in my early twenties. I go, wow, you know, how would it feel to just lay down in something like this? So I jump in, you know, I jump in this thing right, and oh boy, and so that night, I'm in bed and this lady appears right, and she goes, you know, I really don't appreciate you laying where I'm going to be laid to rest, you know. In other words,
 
 [02:33:57] Art Bell:  
 Yes.
