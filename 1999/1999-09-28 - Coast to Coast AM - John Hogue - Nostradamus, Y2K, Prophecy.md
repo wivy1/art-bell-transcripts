@@ -1822,229 +1822,229 @@ Right.
 Overwhelm on many levels is going to be one of the definitive challenges for individuals and collective groups alike. How do we siphon through all of this information? How do we? I often think that what it may do is bring about a whole new interest in some of the more ancient sciences of self observation. Because when you can virtually make reality, when you can, when you have to deal with so much information, you either get overwhelmed or you have to become a center of this, a quiet kind of conscious center in the cyclone of all that stuff. And you know, it may be the best way to deal individually with the roller coaster times that are coming to be a center of the cyclone, to deal with it as best you can, but always retain your oasis of peace and awareness and love.
 
 [02:48:21] Art Bell:  
-I, without further comment, A first-time caller line. You're on the air with Art Bell and John Hogue. Hello.
+I, without further comment, east of the Rockies, you're on the air with John Hogue and Art Bell. Hi.
 
-[02:48:27] Caller 12:  
-Yes, hello. I'm quite amazed that I got through. Well, it's not quite related. In a way, I'm kind of going through a spiritual awakening, and in contact with a lot of different things. It's a little bewildering. I wonder which way is up. I actually listen to your show. I mean, I've only listened to your show a few times, and
-
-[02:48:55] Art Bell:  
-Are you in Canada?
-
-[02:48:57] Caller 12:  
-Yeah,
-
-[02:48:57] Art Bell:  
-Yeah, I thought so.
-
-[02:48:59] Caller 12:  
-Yeah, I'm in a place that's considered by some of the people around here protected.
-
-[02:49:06] Art Bell:  
-Must be up in Alberta somewhere.
-
-[02:49:10] Caller 12:  
-No, it's BC.
-
-[02:49:12] Art Bell:  
-Yeah, British Columbia. Other, I've heard people say that, but you know, if we are, if we're doing what I think we're doing to our environment, I don't think there's anywhere to hide. Now that's just me, negative, old, cynical me. But I look at the, I've been following the environment like a hawk, and I really think the changes are going to be global, and there's not really going to be a safe place to hide if what I think is going to happen is going to happen.
-
-[02:49:43] John Hogue:  
-Your consciousness is your only safe place. The one myth the Osho used to call the Noah's Ark of consciousness.
-
-[02:49:48] Art Bell:  
-Yeah, the Ark we're going to have.
-
-[02:49:51] John Hogue:  
-Yeah. Our own intelligence is going to be our Ark to get us through the navigate through this time.
-
-[02:52:48] Art Bell:  
-What does it mean? Sometimes I feel it's a sin. I think it's a sin when I get feeling better. When I, when I, it's a mystery of a record, and we'll get to ask the man who wrote it and sang it tomorrow night. Should be very, very interesting. Once again, here is one of the world's experts on Nostradamus and predict. John Hogue, welcome back, John.
-
-[02:53:18] John Hogue:  
-Ah, it's great to be here. We are in the final hour.
-
-[02:53:21] Art Bell:  
-You holding up all right?
-
-[02:53:22] John Hogue:  
-Oh yes, I'm pretty perky.
-
-[02:53:24] Art Bell:  
-Okay, good.
-
-[02:53:25] John Hogue:  
-I'm a night owl.
-
-[02:53:26] Art Bell:  
-Yeah, so am I. I just don't know what it would be like to have to work daytime hours anymore. I don't think I could do it actually.
-
-[02:53:34] John Hogue:  
-Oh, I can't either. I write my books at night because you know there's a certain magical time where it's almost like all the thoughts get locked back into their heads.
-
-[02:53:43] Art Bell:  
-It's a creative time.
-
-[02:53:44] John Hogue:  
-Yes, it's like you really touch something that you don't touch in the static of the day. And
-
-[02:53:50] Art Bell:  
-and I think there's more to it than yes, there's a lot going on during the day and business and normality and phones ringing and all that, but there's something even beyond that.
-
-[02:53:59] John Hogue:  
-Oh yeah, it's like, it's like it's a you know the many many mystical groups. That's when they do their meditations. I mean, one time I did a Tibetan meditation called Nada Brahma, which is usually done at three in the morning. You get up out of bed and you hum for thirty minutes, and then do this hand exercise, and then you go back to bed. And when you go back to bed, you don't really completely fall asleep. You actually are able to watch your dreams, and then it kind of changes your whole day after that. I did it every night for six months.
-
-[02:54:33] Art Bell:  
-Did you really?
-
-[02:54:34] John Hogue:  
-Yeah.
-
-[02:54:35] Art Bell:  
-With an end result of,
-
-[02:54:38] John Hogue:  
-well, it it it made me like sometimes in around three a.m. If I'm working, sometimes you can just sort of that barrier between the conscious and the unconscious is not so strong with me anymore. I can.
-
-[02:54:53] Art Bell:  
-That's right.
-
-[02:54:54] John Hogue:  
-See some very interesting things that are coming up from my subconscious, and often that's I get in that space when I'm writing.
-
-[02:55:05] Art Bell:  
-Have you? Well, that's creativity. Have you ever felt yourself to perhaps be a prophet?
-
-[02:55:15] John Hogue:  
-Well, you can't be in this business and taste it fully unless you have both feet and both sides of it, the scholar and the mystical. That's at least my testimony to it. And yes, I mean, definitely, I try to have a direct experience of the things that the prophets talk about. I do the meditations to unlock those things. I in fact kind of stick my magic wand out there to be strucken by posterity in this book, 1000 for 2000, because this is the first book where I insert several hundred of my own prophecies. Just as you know, it'll be there a documentation. Either either history will go down and look at what an idiot I was, or you know they'll be able to see some things that did happen. Because really, I think everybody has this facility. It just depends on how one's developed and how one's de-educated that we sort of lose these, what I think are natural talents of the mind.
-
-[02:56:28] Art Bell:  
-Well, I'm not a prophet, but I have a strong, strong, strong feeling that between now and the spring of 2000, we're really in for a wild ride. I really, really feel that strongly.
-
-[02:56:43] John Hogue:  
-I concur. It is, but the wild ride. This might be the first wave, and then we might get a little break, and then it comes again in 2008.
-
-[02:56:53] Art Bell:  
-Right.
-
-[02:56:53] John Hogue:  
-In 2010 through 12, and then it comes really dynamite stuff happening in the what I call the Roaring Twenty Twenties. So, yeah, we it's it started in July of 1999, and now we're on the roller coaster ride. And I mean, but ultimately, we were talking way back about in the first hour about what a what a sacred what a what an amazing place America is. What a great hope for the world. Of course,
-
-[02:57:24] Art Bell:  
-yes.
-
-[02:57:25] John Hogue:  
-And there are prophecies that back that up that say that America in the coming Aquarian Age is going to be the cradle of a new human race, a Homo Novus, a new humanity. This humanity is more balanced in that it's probably coming from the cradle of a melting pot like America, where we are a microcosm of the world. It is sort of a an integration of all the different ethnicities and cultures that creates critical mass that creates actually a a more balanced human society that that sees the sacredness in the physical as well as the spiritual. And Madame Blavatsky in 1888 had interesting things to say about that. She said, "Even now, under our very eyes, the new race of races is preparing to be formed, and it is in America that the transformation will take place. Thus, it is the the mankind of the new world whose mission and karma is to sow the seeds of the forthcoming grander and far more glorious race than any of those we know of at present, the cycles of matter will be succeeded by the cycles of spirituality and the fully developed mind." All right, here we go again.
-
-[02:58:40] Art Bell:  
-First time caller line, you're on the air with Art Bell and John Hogue. Good morning.
-
-[02:58:43] Caller 13:  
-Hi, Art. How you doing? Fine. Okay, great. John, under your interpretation, what did Nostradamus predict about the third Antichrist? And did he ever mention anything about the aligning of the planets on May 5th of 2000?
-
-[02:59:02] John Hogue:  
-For first, for the last part, the there are at least seven references to spring as being a very important time. The year is not given, but since it links to that long narrative that I spoke of a few hours ago, my interpretation is that it links to the coming spring in the year 2000, and yeah, you name it-the huge winds, the wind storms-he talks about earthquakes, reversals of nations. These these things are definitely coming between now and spring. Whether he is fallen victim, as many prophets do, to over exaggerating from the emotional charge that he has, whether he's misinterpreted his signs by seeing large areas black out and think the world is going to black out-I guess that'll be the test of the coming few months.
-
-[02:59:53] Art Bell:  
-What are you going to do on New Year's Eve?
-
-[02:59:56] John Hogue:  
-Ah, well, you know, I have this big bottle of Moët that one of my French friends, Nadine Joye, gave me, and who I've had the pleasure of eating on the terrace of her parents' house in the Rue de Goblan in the center of Paris, about three times now. Yes, and they gave me this wonderful bottle of Moët, so I'm kind of looking for people to enjoy with me because it's far too much for me to consume.
-
-[03:00:26] Art Bell:  
-Well, that that sounds practical.
-
-[03:00:30] John Hogue:  
-Yes.
-
-[03:00:31] Art Bell:  
-In other words, you're going to plant yourself someplace and bring in the New Year
-
-[03:00:34] John Hogue:  
-with some close friends. Yes. Nice quiet party. We'll probably look out the window and see the Space Needle do its fireworks number. Quite an amazing thing. The whole thing blows up, and I can see it right out my window right now. Actually, all the lights are off right now.
-
-[03:00:50] Art Bell:  
-Really?
-
-[03:00:51] John Hogue:  
-Yeah, they do that late at night.
-
-[03:00:53] Art Bell:  
-Seattle is one of the most beautiful cities that you can possibly imagine, and I did a program once from up top of the Space Needle, and then I got to go up and eat in the restaurant, you know, that rotates. And boy, what a skyline Seattle is! Just awesome.
-
-[03:01:11] John Hogue:  
-You should have seen the sunset tonight. It was one of the most beautiful fall sunsets. Gold filament clouds, purple Puget Sound, and purple mountains of the Olympics. I mean, it's quite a unique place to live, and I love it up here.
-
-[03:01:24] Art Bell:  
-Indeed, wildcard line, you're on the air with John Hogue in Seattle.
-
-[03:01:29] Caller 14:  
-Is that me?
-
-[03:01:29] Art Bell:  
-That's you. Hey. Hey.
-
-[03:01:31] Caller 14:  
-Are you? John, I read your book. That was so good, the Millennium Book of Prophecy.
-
-[03:01:36] John Hogue:  
-Ah, yes.
-
-[03:01:36] Caller 14:  
-Yeah, really excellent. And I was calling because, like, there are several books that I've looked at about Nostradamus and everything, and it seems like so much of what he predicted was really accurate up until the whole Hitler atrocity. But then, if you look at the predictions that he made that were supposed to come after that, the further away you get from World War II and Hitler, it seems like almost something happened, like something changed that and the way predictions are played out.
-
-[03:02:09] John Hogue:  
-Well, it might have happened because there is some. He's a bit perplexed when he gets into our latter half of the twentieth century, and I think the reason why is that his anchor for seeing the future was France. It was he's very French in that he sees things through what happens to France, and if and then he starts talking about Europe as a nation, and when he starts talking about that, it's like France is not no longer in the forefront. It's like he's lost his anchor. He can't filter the future through the national body of that country because we are entering a period of time of globalism where nation bodies are going the way of the dinosaur. That wouldn't make sense, and so like his first two antichrists answered part two of one of the other questions. are very clearly defined, but the third is he's a little perplexed. Is it a person? It's a. Is it a thing? Is it a weapon? It seems like he can't quite grasp it. Is it somebody from the Middle East or North Africa, or is it actually the code name for what Saddam Hussein calls his missile, the Alabas, the Mabas? it's. I think it's much harder to delve into Nostradamus and find clear messages from this point on, except for the few real blazers like 3797 A.D. and the sun devouring the earth, and the references after that where people living in the constellations of Aquarius and Cancer, but it's it's it's out there for most of it. But there's still maybe hundreds of prophecies that talk about the times coming, thousands of years.
-
-[03:03:53] Art Bell:  
-Are there any modern day prophets that you are following and consider to be worthy of following? I guess I'll put it that way.
-
-[03:04:05] John Hogue:  
-Well, you know, it's the problem is with time, Art. It's there are many case studies I'm observing, and what I usually tell people. Who who get in contact with me? Is it give me give me some prophecies for the coming year? And if you got 75 percent accuracy,
-
-[03:04:23] Art Bell:  
-yes,
-
-[03:04:23] John Hogue:  
-then then I take you seriously. It is. So you know there are a lot of cases that I'm looking at, and I can't really announce them until some time has passed.
-
-[03:04:34] Art Bell:  
-Okay.
-
-[03:04:35] John Hogue:  
-And
-
-[03:04:35] Art Bell:  
-all right, but you are doing some study.
-
-[03:04:38] John Hogue:  
-Oh yes.
-
-[03:04:38] Art Bell:  
-In that area.
-
-[03:04:39] John Hogue:  
-Oh yes, and I tend to basically cut off from the people that actually write about it. The most recent, really, from the 1980s. The people from the 90s, I'm still looking at.
-
-[03:04:58] Art Bell:  
-east of the Rockies, you're on the air with John Hogue and Art Bell. Hi.
-
-[03:05:00] Caller 15:  
+[02:48:23] Caller 12:  
 Good morning. How are you?
 
-[03:05:01] Art Bell:  
+[02:48:24] Art Bell:  
 Fine.
 
-[03:05:02] Caller 15:  
+[02:48:25] Caller 12:  
 Excellent. I have a question for your guest, sir. Where is the evidence, or where can I find evidence that states that the credibility of Nostradamus exists? I've heard a lot in the papers and a lot of tabloid magazines about Nostradamus, and just you know bits and pieces here and there. But I mean his credibility as far as being similar to Moses or maybe Abraham, so that we may take these prophecies as being serious. I mean, where is the evidence that states that he is of such stature?
 
-[03:05:39] John Hogue:  
+[02:49:02] John Hogue:  
 Okay, first, what you need to do is not look into the National Post Spiral or some of the newspapers because most of the time there they don't even give you the index number to the prophecy because usually it's made up. The next place to look is at a complete examination of the prophecies. Now, in the last 35-40 years, has only been two made. One, a very fine one that's quite a skeptical approach by Edgar Leoni, and that is anybody interested in Nostradamus should look at that. The other one is the one that I wrote, which I released in 1997, and what I like to consider is that one looks at Leoni's work as well as others and tries to find kind of a middle road between skepticism and blind believers. But the other way to do it is you have to go back and find the earliest edition of Nostradamus's original French, which I did happen to find in the Aix-en-Provence library, and they were nice enough to kind enough to give me a copy of it. And then you have to at least what I've done is study the possible nuances of ancient and medieval I mean medieval and Renaissance French, Latin, and some of the local dialects like Provençal and Languedoc, to get a feel for how Nostradamus filtered what he saw, and so I mean it's quite a study, and it's not something that can be done on a shoestring or just real quick zipped through it. I am going to try to write a little pocketbook that'll be released scheduled in the spring, which will kind of give you a kind of a Cliff Notes on Nostradamus.
 
-[03:07:29] Caller 15:  
+[02:50:52] Caller 12:  
 Okay. One more question, actually, for both of you. I've heard some people tell me that the Antichrist is on Earth today, yes, and some people say that it's the Pope, and they say this because of some sort of Roman numerals or something like this in his clothing, or in headgear, or something like this. Does anyone know anything about this?
 
-[03:07:54] John Hogue:  
+[02:51:17] John Hogue:  
 Well, some people think that the Vicarius Filii Dei is sometimes used in his mitre cap, and that Latin, ancient Latin translation numbers as 666. But yeah, that is a tradition that's been around, especially since the Great Reformation, the split and the schism in the church between Protestants protesters and the Catholic mainstream at the time of the 16th century, 17th century, and so there is a tradition, and in the book 1000 for 2000, I also address that tradition that looks at some future pope as the Antichrist. In a way. A lot of new religions can be viewed, also as antichrist. Maybe in an in a wrong way. Maybe they're just new, and the new is terrifying.
+
+[02:52:11] Art Bell:  
+A first-time caller line. You're on the air with Art Bell and John Hogue. Hello.
+
+[02:52:17] Caller 13:  
+Yes, hello. I'm quite amazed that I got through. Well, it's not quite related. In a way, I'm kind of going through a spiritual awakening, and in contact with a lot of different things. It's a little bewildering. I wonder which way is up. I actually listen to your show. I mean, I've only listened to your show a few times, and
+
+[02:52:45] Art Bell:  
+Are you in Canada?
+
+[02:52:47] Caller 13:  
+Yeah,
+
+[02:52:47] Art Bell:  
+Yeah, I thought so.
+
+[02:52:49] Caller 13:  
+Yeah, I'm in a place that's considered by some of the people around here protected.
+
+[02:52:56] Art Bell:  
+Must be up in Alberta somewhere.
+
+[02:53:00] Caller 13:  
+No, it's BC.
+
+[02:53:02] Art Bell:  
+Yeah, British Columbia. Other, I've heard people say that, but you know, if we are, if we're doing what I think we're doing to our environment, I don't think there's anywhere to hide. Now that's just me, negative, old, cynical me. But I look at the, I've been following the environment like a hawk, and I really think the changes are going to be global, and there's not really going to be a safe place to hide if what I think is going to happen is going to happen.
+
+[02:53:33] John Hogue:  
+Your consciousness is your only safe place. The one myth the Osho used to call the Noah's Ark of consciousness.
+
+[02:53:38] Art Bell:  
+Yeah, the Ark we're going to have.
+
+[02:53:41] John Hogue:  
+Yeah. Our own intelligence is going to be our Ark to get us through the navigate through this time.
+
+[02:56:38] Art Bell:  
+What does it mean? Sometimes I feel it's a sin. I think it's a sin when I get feeling better. When I, when I, it's a mystery of a record, and we'll get to ask the man who wrote it and sang it tomorrow night. Should be very, very interesting. Once again, here is one of the world's experts on Nostradamus and predict. John Hogue, welcome back, John.
+
+[02:57:08] John Hogue:  
+Ah, it's great to be here. We are in the final hour.
+
+[02:57:11] Art Bell:  
+You holding up all right?
+
+[02:57:12] John Hogue:  
+Oh yes, I'm pretty perky.
+
+[02:57:14] Art Bell:  
+Okay, good.
+
+[02:57:15] John Hogue:  
+I'm a night owl.
+
+[02:57:16] Art Bell:  
+Yeah, so am I. I just don't know what it would be like to have to work daytime hours anymore. I don't think I could do it actually.
+
+[02:57:24] John Hogue:  
+Oh, I can't either. I write my books at night because you know there's a certain magical time where it's almost like all the thoughts get locked back into their heads.
+
+[02:57:33] Art Bell:  
+It's a creative time.
+
+[02:57:34] John Hogue:  
+Yes, it's like you really touch something that you don't touch in the static of the day. And
+
+[02:57:40] Art Bell:  
+and I think there's more to it than yes, there's a lot going on during the day and business and normality and phones ringing and all that, but there's something even beyond that.
+
+[02:57:49] John Hogue:  
+Oh yeah, it's like, it's like it's a you know the many many mystical groups. That's when they do their meditations. I mean, one time I did a Tibetan meditation called Nada Brahma, which is usually done at three in the morning. You get up out of bed and you hum for thirty minutes, and then do this hand exercise, and then you go back to bed. And when you go back to bed, you don't really completely fall asleep. You actually are able to watch your dreams, and then it kind of changes your whole day after that. I did it every night for six months.
+
+[02:58:23] Art Bell:  
+Did you really?
+
+[02:58:24] John Hogue:  
+Yeah.
+
+[02:58:25] Art Bell:  
+With an end result of,
+
+[02:58:28] John Hogue:  
+well, it it it made me like sometimes in around three a.m. If I'm working, sometimes you can just sort of that barrier between the conscious and the unconscious is not so strong with me anymore. I can.
+
+[02:58:43] Art Bell:  
+That's right.
+
+[02:58:44] John Hogue:  
+See some very interesting things that are coming up from my subconscious, and often that's I get in that space when I'm writing.
+
+[02:58:55] Art Bell:  
+Have you? Well, that's creativity. Have you ever felt yourself to perhaps be a prophet?
+
+[02:59:05] John Hogue:  
+Well, you can't be in this business and taste it fully unless you have both feet and both sides of it, the scholar and the mystical. That's at least my testimony to it. And yes, I mean, definitely, I try to have a direct experience of the things that the prophets talk about. I do the meditations to unlock those things. I in fact kind of stick my magic wand out there to be strucken by posterity in this book, 1000 for 2000, because this is the first book where I insert several hundred of my own prophecies. Just as you know, it'll be there a documentation. Either either history will go down and look at what an idiot I was, or you know they'll be able to see some things that did happen. Because really, I think everybody has this facility. It just depends on how one's developed and how one's de-educated that we sort of lose these, what I think are natural talents of the mind.
+
+[03:00:18] Art Bell:  
+Well, I'm not a prophet, but I have a strong, strong, strong feeling that between now and the spring of 2000, we're really in for a wild ride. I really, really feel that strongly.
+
+[03:00:33] John Hogue:  
+I concur. It is, but the wild ride. This might be the first wave, and then we might get a little break, and then it comes again in 2008.
+
+[03:00:43] Art Bell:  
+Right.
+
+[03:00:43] John Hogue:  
+In 2010 through 12, and then it comes really dynamite stuff happening in the what I call the Roaring Twenty Twenties. So, yeah, we it's it started in July of 1999, and now we're on the roller coaster ride. And I mean, but ultimately, we were talking way back about in the first hour about what a what a sacred what a what an amazing place America is. What a great hope for the world. Of course,
+
+[03:01:14] Art Bell:  
+yes.
+
+[03:01:15] John Hogue:  
+And there are prophecies that back that up that say that America in the coming Aquarian Age is going to be the cradle of a new human race, a Homo Novus, a new humanity. This humanity is more balanced in that it's probably coming from the cradle of a melting pot like America, where we are a microcosm of the world. It is sort of a an integration of all the different ethnicities and cultures that creates critical mass that creates actually a a more balanced human society that that sees the sacredness in the physical as well as the spiritual. And Madame Blavatsky in 1888 had interesting things to say about that. She said, "Even now, under our very eyes, the new race of races is preparing to be formed, and it is in America that the transformation will take place. Thus, it is the the mankind of the new world whose mission and karma is to sow the seeds of the forthcoming grander and far more glorious race than any of those we know of at present, the cycles of matter will be succeeded by the cycles of spirituality and the fully developed mind." All right, here we go again.
+
+[03:02:30] Art Bell:  
+First time caller line, you're on the air with Art Bell and John Hogue. Good morning.
+
+[03:02:33] Caller 14:  
+Hi, Art. How you doing? Fine. Okay, great. John, under your interpretation, what did Nostradamus predict about the third Antichrist? And did he ever mention anything about the aligning of the planets on May 5th of 2000?
+
+[03:02:52] John Hogue:  
+For first, for the last part, the there are at least seven references to spring as being a very important time. The year is not given, but since it links to that long narrative that I spoke of a few hours ago, my interpretation is that it links to the coming spring in the year 2000, and yeah, you name it-the huge winds, the wind storms-he talks about earthquakes, reversals of nations. These these things are definitely coming between now and spring. Whether he is fallen victim, as many prophets do, to over exaggerating from the emotional charge that he has, whether he's misinterpreted his signs by seeing large areas black out and think the world is going to black out-I guess that'll be the test of the coming few months.
+
+[03:03:43] Art Bell:  
+What are you going to do on New Year's Eve?
+
+[03:03:46] John Hogue:  
+Ah, well, you know, I have this big bottle of Moët that one of my French friends, Nadine Joye, gave me, and who I've had the pleasure of eating on the terrace of her parents' house in the Rue de Goblan in the center of Paris, about three times now. Yes, and they gave me this wonderful bottle of Moët, so I'm kind of looking for people to enjoy with me because it's far too much for me to consume.
+
+[03:04:16] Art Bell:  
+Well, that that sounds practical.
+
+[03:04:20] John Hogue:  
+Yes.
+
+[03:04:21] Art Bell:  
+In other words, you're going to plant yourself someplace and bring in the New Year
+
+[03:04:24] John Hogue:  
+with some close friends. Yes. Nice quiet party. We'll probably look out the window and see the Space Needle do its fireworks number. Quite an amazing thing. The whole thing blows up, and I can see it right out my window right now. Actually, all the lights are off right now.
+
+[03:04:40] Art Bell:  
+Really?
+
+[03:04:41] John Hogue:  
+Yeah, they do that late at night.
+
+[03:04:43] Art Bell:  
+Seattle is one of the most beautiful cities that you can possibly imagine, and I did a program once from up top of the Space Needle, and then I got to go up and eat in the restaurant, you know, that rotates. And boy, what a skyline Seattle is! Just awesome.
+
+[03:05:01] John Hogue:  
+You should have seen the sunset tonight. It was one of the most beautiful fall sunsets. Gold filament clouds, purple Puget Sound, and purple mountains of the Olympics. I mean, it's quite a unique place to live, and I love it up here.
+
+[03:05:14] Art Bell:  
+Indeed, wildcard line, you're on the air with John Hogue in Seattle.
+
+[03:05:19] Caller 15:  
+Is that me?
+
+[03:05:19] Art Bell:  
+That's you. Hey. Hey.
+
+[03:05:21] Caller 15:  
+Are you? John, I read your book. That was so good, the Millennium Book of Prophecy.
+
+[03:05:26] John Hogue:  
+Ah, yes.
+
+[03:05:26] Caller 15:  
+Yeah, really excellent. And I was calling because, like, there are several books that I've looked at about Nostradamus and everything, and it seems like so much of what he predicted was really accurate up until the whole Hitler atrocity. But then, if you look at the predictions that he made that were supposed to come after that, the further away you get from World War II and Hitler, it seems like almost something happened, like something changed that and the way predictions are played out.
+
+[03:05:59] John Hogue:  
+Well, it might have happened because there is some. He's a bit perplexed when he gets into our latter half of the twentieth century, and I think the reason why is that his anchor for seeing the future was France. It was he's very French in that he sees things through what happens to France, and if and then he starts talking about Europe as a nation, and when he starts talking about that, it's like France is not no longer in the forefront. It's like he's lost his anchor. He can't filter the future through the national body of that country because we are entering a period of time of globalism where nation bodies are going the way of the dinosaur. That wouldn't make sense, and so like his first two antichrists answered part two of one of the other questions. are very clearly defined, but the third is he's a little perplexed. Is it a person? It's a. Is it a thing? Is it a weapon? It seems like he can't quite grasp it. Is it somebody from the Middle East or North Africa, or is it actually the code name for what Saddam Hussein calls his missile, the Alabas, the Mabas? it's. I think it's much harder to delve into Nostradamus and find clear messages from this point on, except for the few real blazers like 3797 A.D. and the sun devouring the earth, and the references after that where people living in the constellations of Aquarius and Cancer, but it's it's it's out there for most of it. But there's still maybe hundreds of prophecies that talk about the times coming, thousands of years.
+
+[03:07:43] Art Bell:  
+Are there any modern day prophets that you are following and consider to be worthy of following? I guess I'll put it that way.
+
+[03:07:55] John Hogue:  
+Well, you know, it's the problem is with time, Art. It's there are many case studies I'm observing, and what I usually tell people. Who who get in contact with me? Is it give me give me some prophecies for the coming year? And if you got 75 percent accuracy,
+
+[03:08:13] Art Bell:  
+yes,
+
+[03:08:13] John Hogue:  
+then then I take you seriously. It is. So you know there are a lot of cases that I'm looking at, and I can't really announce them until some time has passed.
+
+[03:08:24] Art Bell:  
+Okay.
+
+[03:08:25] John Hogue:  
+And
+
+[03:08:25] Art Bell:  
+all right, but you are doing some study.
+
+[03:08:28] John Hogue:  
+Oh yes.
+
+[03:08:28] Art Bell:  
+In that area.
+
+[03:08:29] John Hogue:  
+Oh yes, and I tend to basically cut off from the people that actually write about it. The most recent, really, from the 1980s. The people from the 90s, I'm still looking at.
 
 [03:08:48] Art Bell:  
 Right, west of the Rockies. You're on the air with John Hogue. Hello. Hello. Oh, I didn't push the button. Sorry. Now you're on the air, west of the Rockies.
