@@ -2228,7 +2228,7 @@ I haven't talked to you since last July.
 It's been a while
 
 [03:03:39] Caller 34 (Steve):  
-Since the Phoenix events.
+Since the Phoenix events, matter of fact.
 
 [03:03:40] Art Bell:  
 Yes. Yes.

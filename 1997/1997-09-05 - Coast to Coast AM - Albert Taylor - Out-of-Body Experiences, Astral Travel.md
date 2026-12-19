@@ -1415,13 +1415,37 @@ The question I have is: about ten years ago, I had an experience, and what I had
 Right.
 
 [02:18:50] Caller 4:  
-And I got pretty scared. I thought maybe I died in my sleep or something. But when I went to the front door and looked out my front door, I saw it was raining out. I could see the direction the rain was falling and everything, the lights out in the streets. But when I went back to bed, I was I jumped back in bed, laid down, thought, "Well, maybe I can wake up." So I rolled around, tossed and turned. When I finally did get up, I put the light on again. Nothing. I actually could not turn on anything. Wonderful. So after I did this a couple of times, you know, I really had it was a good experience, but it was also kind of frightening.
+And I got pretty scared. I thought maybe I died in my sleep or something. But when I went to the front door and looked out my front door, I saw it was raining out. I could see the direction the rain was falling and everything, the lights out in the streets. But when I went back to bed, I was I jumped back in bed, laid down, thought, "Well, maybe I can wake up." So I rolled around, tossed and turned. When I finally did get up, I put the light on again. Nothing. I actually could not turn on anything.
+
+[02:19:21] Albert Taylor:  
+Wonderful.
+
+[02:19:22] Caller 4:  
+So after I did this a couple of times, you know, I really had it was a good experience, but it was also kind of frightening.
 
 [02:19:28] Albert Taylor:  
 Uh huh.
 
 [02:19:28] Caller 4:  
-But I couldn't wake up for nothing until my wife kind of rolled over and nudged me. Right. Instantly, I'm awake. Right. Up, I'm shaking like a leaf. Wonderful. So what do you make of this?
+But I couldn't wake up for nothing until my wife kind of rolled over and nudged me.
+
+[02:19:32] Albert Taylor:  
+Right.
+
+[02:19:32] Caller 4:  
+Instantly, I'm awake.
+
+[02:19:33] Albert Taylor:  
+Right.
+
+[02:19:34] Caller 4:  
+Up, I'm shaking like a leaf.
+
+[02:19:36] Albert Taylor:  
+Wonderful.
+
+[02:19:37] Caller 4:  
+So what do you make of this?
 
 [02:19:39] Albert Taylor:  
 Well, you were out of body, no doubt about it. So many people, because when you have an out of body experience, it doesn't feel very abnormal, and a lot of times you don't know it. You think you're in your physical body because you feel as if you have legs, arms, and everything. So many people get up in the middle of the night. That's one of the best indications is if you wake up twice, where you wake up once and you get up and walk around, and then all of a sudden you find out you never did any of that. You were very disconnected. Where you came back and put your arm through the wall and all that. That's wonderful.

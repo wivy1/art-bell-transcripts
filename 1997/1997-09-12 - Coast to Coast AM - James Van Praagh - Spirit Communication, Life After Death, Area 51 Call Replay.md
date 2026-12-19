@@ -371,7 +371,7 @@ Okay. Now I'm also I'm going to preface it by saying all of my answers for the p
 Yes.
 
 [00:29:12] James Van Praagh:  
-What that means, the various spiritual levels which exist, of which there are many, and you go to that level which you created on the earth based upon your thoughts, your words, and your deeds. The love that you make is the love that you take. You know, there was always that little saying about God writing this book and you know writing down everything that we do. It's very true in many respects. In that every experience we have, it is recorded in what's called our aura, the electromagnetic field around us. And at time of death, as Dannion will also attest to this, we go through a review of our life and we see what we did good and what we did bad, or if you want to call it that, we judge ourselves. There is no God that sits in judgment says you go there, you go there.
+What that means is the various spiritual levels which exist, of which there are many, and you go to that level which you created on the earth based upon your thoughts, your words, and your deeds. The love that you make is the love that you take. You know, there was always that little saying about God writing this book and you know writing down everything that we do. It's very true in many respects. In that every experience we have, it is recorded in what's called our aura, the electromagnetic field around us. And at time of death, as Dannion will also attest to this, we go through a review of our life and we see what we did good and what we did bad, or if you want to call it that, we judge ourselves. There is no God that sits in judgment says you go there, you go there.
 
 [00:29:52] Art Bell:  
 We judge ourselves.
@@ -915,7 +915,7 @@ I don't go for life support. I believe there's natural time to come in, go out. 
 All right. Please ask James. Assuming that a soul is reincarnated, is there any particular time in which this occurs? For example, upon death, is a soul immediately reincarnated, or is there a sort of waiting state? If there is a waiting state, what do you believe determines which soul gets reincarnated to the new life?
 
 [01:09:46] James Van Praagh:  
-Very good question. I do believe reincarnation. What happens is the average time for a soul to reincarnate is 200 to 300 Earth years. That does not mean that that soul cannot come back earlier than that. But you have to remember also that they prepare for the next incarnation. And as I said, things have to be in its natural progression. For instance, they also, when I said prepare, let's say they want to be a doctor in the next life. For some reason, they have to go through being a medical doctor. They might prepare and study this in between incarnations to do that. And many times, people will wait for other beings, their soul mates, to come back into the light. And we usually come back in group souls, families, and friends to rework the karma from the other lifetime, you know.
+Good question. Very good question. I do believe in reincarnation. What happens is the average time for a soul to reincarnate is 200 to 300 Earth years. That does not mean that that soul cannot come back earlier than that. But you have to remember also that they prepare for the next incarnation. And as I said, things have to be in its natural progression. For instance, they also, when I said prepare, let's say they want to be a doctor in the next life. For some reason, they have to go through being a medical doctor. They might prepare and study this in between incarnations to do that. And many times, people will wait for other beings, their soul mates, to come back into the light. And we usually come back in group souls, families, and friends to rework the karma from the other lifetime, you know.
 
 [01:10:33] Art Bell:  
 I've got the September-October. Somebody sent just sent it to me. 1997 Backwoods Home Magazine, whatever that is, but it's got a classified area in it, and I'm going to read you a quick classified ad. It said, "Wanted, someone to go back in time with me. This is not a joke. It gives a PO box in Oakview, California. You get paid after we get back. Bring your own weapons. Safety not guaranteed. I've done this only once before." It's my way of introducing a question: Is or do you think time travel will be possible?
@@ -1869,7 +1869,7 @@ It was an upset about money. He's talking to me about.
 Yeah.
 
 [01:49:36] James Van Praagh:  
-And was there a fight over money or a disagreement over money?
+And was there a fight over money or a disagreement over money? And where it should go?
 
 [01:49:41] Caller 5 (Darcy):  
 Not so much a fight as there was sort of confusion.
@@ -2625,7 +2625,7 @@ Sure.
 After he passed away, I had a dream, and in my dream, he came to me, and he we were walking together, we were holding hands, and he said that I had to drive a car, and as I let go of his hand, he said to me, "I'll be back for you." And he, and then that was the end of my dream. And I woke up, and I was very distressed, and so I was just wondering.
 
 [02:12:08] James Van Praagh:  
-Doesn't mean you're passing over.
+He doesn't mean you're passing over.
 
 [02:12:09] Caller 10 (Oscar):  
 Okay, oh, I know, but I was just like, does will he be waiting for me as I go over?

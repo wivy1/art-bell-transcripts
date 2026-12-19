@@ -280,7 +280,7 @@ Here they were trying to summon up something with big teeth, and
 Right in the middle of it, I made the comment: "If there is a devil, give us a sign."
 
 [00:42:51] Art Bell:  
-Oh, that makes you part of it, you know.
+Oh, wait a minute. That makes you part of it, you know.
 
 [00:42:55] Caller 4 (Eric):  
 Well, yeah, I guess so. But at the same time, I was being a sarcastic little schnuck.
@@ -2290,7 +2290,7 @@ And
 Oh, you know, I was on the air in Sacramento earlier today.
 
 [03:45:19] Caller 28 (Anita):  
-Really?
+Were you, really?
 
 [03:45:19] Art Bell:  
 Yes, I was.

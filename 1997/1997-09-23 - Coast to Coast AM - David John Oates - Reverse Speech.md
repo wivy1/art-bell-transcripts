@@ -200,7 +200,7 @@ Right, I'm running the whole track backwards to hear the reversal amongst the gi
 Okay. Now the only word I heard clearly out of that was money.
 
 [00:15:27] David John Oates:  
-Huh. Okay. Well, we got one more in this trend. Let's.
+Huh. Okay. Well, we got one more in this trend. Let's do that.
 
 [00:15:30] Art Bell:  
 I favor the very clear ones.
@@ -380,7 +380,7 @@ So, and we'll look at that after, unless you want to play them right now.
 Oh no! I thought that's what you were setting up to do.
 
 [00:25:42] David John Oates:  
-Oh, okay. Yeah, I can set that up. Let's. I was. I had a thing. I had a trend. I was going to go to here, but no. We can set that one up right now. And so I will do that while I'm.
+Oh, okay. Yeah, I can set that up. Let's. I was. I had a thing. I had a trend. I was going to go to here, but no. We can set that one up right now. And so I will do that while I'm setting up.
 
 [00:25:55] Art Bell:  
 Let's do that one. You've got me interested. You did the whole setup, so I might as well go and hear it.
