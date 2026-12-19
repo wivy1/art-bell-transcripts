@@ -775,7 +775,7 @@ Mega Roswells, Art.
 Thank you.
 
 [01:34:51] Caller 2 (Mike):  
-Might I say you're the cure? You're the antidote for 5-hour Energy for us drivers out here on the highway. I really appreciate it.
+And might I say you're the cure? You're the antidote for 5-hour Energy for us drivers out here on the highway. I really appreciate it.
 
 [01:35:00] Art Bell:  
 You're very welcome.
@@ -1237,7 +1237,7 @@ I thought that was kind of cool. But yeah, I lived in. I was born in like Lake C
 Yeah.
 
 [02:11:05] Caller 13 (Tom):  
-And I remember this, but I don't know if it's true or not. But my neighbor, block down the road, was looking at something, and I asked her what she's looking at, and she pointed out this big flying saucer just hovering in the air north of town there. And I don't, I mean, like I said, you know, it's in the sixties. I don't. Oh, I still remember this day, seeing it up there. But I don't know what happened to it or anything. You know how it disappeared or left. You know, but I've been trying to get a hold of you and find out. You know, have you heard of anything like that? Or
+And I remember this, but I don't know if it's true or not. But my neighbor, block down the road, was looking at something, and I asked her what she's looking at, and she pointed out this big flying saucer just hovering in the air north of town there. And I don't, I mean, like I said, you know, it's in the sixties. I don't. Oh, I still remember to this day, seeing it up there. But I don't know what happened to it or anything. You know how it disappeared or left. You know, but I've been trying to get a hold of you and find out. You know, have you heard of anything like that? Or
 
 [02:11:42] Art Bell:  
 I've heard of nothing but things like that, sir.
@@ -1996,7 +1996,7 @@ Gotcha.
 Usually, I have to say the other way around, but you're really pumping some audio there, my friend. So what's up?
 
 [02:46:49] Caller 25 (Kenny):  
-Roswells, Art. Good to hear you again on the radio, and that's all I wanted to say.
+Roswells, Art. It's good to hear you again on the radio, and that's all I wanted to say.
 
 [02:46:52] Art Bell:  
 All right. Well, I appreciate the call. You said it. Take care. And I think some people sometimes just want to see if they can get through. Yes, you can get through. But be prepared to answer the question about evil. To Dave in Florida. Hello, Dave.
@@ -2098,7 +2098,7 @@ Hey, what's up? How are you doing today?
 I'm just spiffy.
 
 [02:53:35] Caller 28 (Mike):  
-Well, yeah. First time caller. I just want to say before I tell you, before I actually ask a couple questions, I was going to say, you know, big fan. Actually stumbled across. I found out about you through YouTube. I stumbled across some of your videos just while surfing through YouTube a couple months back, and then found out you're off the radio through Wikipedia. Then found out you were back on the radio. It's just it's cool to actually be able to talk to you, though. So I want to say that.
+Well, yeah. First time caller. I just want to say before I tell you, before I actually ask a couple questions, I was going to say, you know, big fan. Actually stumbled across. I found out about you through YouTube. I stumbled across some of your videos just when I was surfing through YouTube a couple months back, and then found out you're off the radio through Wikipedia. Then found out you were back on the radio. It's just it's cool to actually be able to talk to you, though. So I want to say that.
 
 [02:54:01] Art Bell:  
 Oh, thank you.
@@ -2262,7 +2262,8 @@ And I was always I was brought up not to lie, and I promised my mom that I would
 [03:01:51] Art Bell:  
 I understand. Well, white lies almost don't qualify as evil, frankly, Jason. But I do appreciate the effort at it. But white lies. How about the rest of you? Do you do that? You tell little white lies. Let me give you an example. Ham radio. I'm a ham radio operator, right? Ham radio operators are consistently asking each other, "How's my signal?" Right? It's an obvious question. It's all you've got is your signal. So, most times, more times than not, you will hear one operator ask another, and the other operator will always say, "Five by five, some of the best audio I've ever heard." When it's patently untrue. I mean, the guy just sounds terrible. But somehow or another, people feel compelled to give good reports. Absolutely compelled. Right now, I'm compelled to take a break. Open lines. Anything you want to talk about is fair game. I'm Art Bell, and this is Dark Matter.
 
-Lines. Anything you want to talk about? Absolutely fair game. And I keep looking at the wait times here, trying to pick the appropriate people. Nate in Utah. Hello there.
+[03:03:06] Art Bell:  
+Open lines. Anything you want to talk about? Absolutely fair game. And I keep looking at the wait times here, trying to pick the appropriate people. Nate in Utah. Hello there.
 
 [03:03:18] Caller 31 (Nate):  
 Hey, how's it going, Art?
