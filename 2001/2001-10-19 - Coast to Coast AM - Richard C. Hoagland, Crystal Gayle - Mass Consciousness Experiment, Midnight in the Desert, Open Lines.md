@@ -1093,7 +1093,13 @@ She came out of Pittsburgh. She was a faith healer, and I was just thinking, wel
 Okay. I appreciate the call. It's not me that did it at all. Believe me, I was just. You could think of me as the conductor. I only help by playing my own little instrument during the prescribed times. You know, I did my bit. I did my concentration. But you could only think of me as the conductor, and all of you are the orchestra. And the music is clearly printed out here on this graph. I'm telling you, this is just a mind blower. Wildcard line, you're on the air. Hello.
 
 [01:33:44] Caller 14 (John):  
-Hi, Hi. This is John calling from Raymond, Illinois.
+Hi, Art.
+
+[01:33:45] Art Bell:  
+Hi.
+
+[01:33:46] Caller 14 (John):  
+This is John calling from Raymond, Illinois.
 
 [01:33:49] Art Bell:  
 Hi, John.
@@ -1159,7 +1165,13 @@ If you read the book, it will explain it all to you, because that is what life i
 Well, I thank you. I have dealt with some big things in my time, my years on the air, my more than decade, well, in excess of a decade, on the air, I've dealt with some pretty amazing things, but nothing at this scale. Not even close. Not even close. A lot of people are going to write about. They're going to write about this. There'll be a lot more written if I repeat it. But I'm telling you, I really am leaning against that idea. Compelling as it is, I'm for some reason I'm leaning against it. You know, this happened to the men who created, imagined, and created the atomic bomb. They had the Wow signal, right, and then they proceeded. But as they proceeded, they began to have some reservations about what they were doing, for good reason, right? So I had some of those reservations. First time caller line, you're on the air. Hello.
 
 [01:39:20] Caller 16 (Jonathan):  
-Hi. Hi. My name's Jonathan.
+Hi.
+
+[01:39:20] Art Bell:  
+Hi.
+
+[01:39:21] Caller 16 (Jonathan):  
+My name's Jonathan.
 
 [01:39:22] Art Bell:  
 Jonathan, you're on a cell phone too, aren't you?

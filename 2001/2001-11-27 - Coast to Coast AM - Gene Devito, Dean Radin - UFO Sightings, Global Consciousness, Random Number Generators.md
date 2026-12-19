@@ -416,7 +416,19 @@ Okay. All right. Because cloning, yeah, cloning was part of the subject matter. 
 Well, I was about to say, just wait until they get to people, but they've already done that, haven't they? Boy, I am fascinated with this whole cloning business. The people who are suggesting that oh, it's nothing more than an identical twin, they don't even begin to contemplate where this can go, and we're going to find out. We're going to have an expert on it, but I, you know, just the thing sent to me earlier from this gentleman gives you some idea of where it could conceivably go, and where it could go is usually where it does go. We generally do the things we imagine, don't we? Almost inevitably. West of the Rockies, you're on the air. Good morning.
 
 [00:30:48] Caller 4:  
-Good morning. Hi, Art. Yes. Last Sunday during the meteor shower, I saw no less than eight V-shaped crafts.
+Good morning.
+
+[00:30:49] Art Bell:  
+Hi.
+
+[00:30:50] Caller 4:  
+Art?
+
+[00:30:50] Art Bell:  
+Yes.
+
+[00:30:51] Caller 4:  
+Last Sunday during the meteor shower, I saw no less than eight V-shaped crafts.
 
 [00:30:58] Art Bell:  
 Really?
