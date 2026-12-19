@@ -3416,7 +3416,13 @@ Oh yeah. Oh yeah. No question. It goes back to T. Townsend Brown.
 Okay, all the way from Norway. Thank you very much. So short on time here. First time caller line. You're on the air with Richard C. Hoagland.
 
 [03:45:33] Caller 9 (Cameron):  
-Hello. Hello. Hi. Hi. My name is Cameron. I'm calling from Toronto. Toronto. Yes, sir. While I've been sitting on the line here, somebody has actually mentioned exactly what I've been talking about, but to me, the tetrahedral ruin. There's a round structure right above it, and the caller was saying it looks oddly symmetrical. To me, it's jumping right out at me. At me, more clear even than the original face on Mars as a skull. It looks eroded on the bottom half, but you can see the kind of pits of the eyes and the forehead very clearly.
+Hello. Hello. Hi. Hi. My name is Cameron. I'm calling from Toronto.
+
+[03:45:37] Art Bell:  
+Toronto. Yes, sir.
+
+[03:45:39] Caller 9 (Cameron):  
+While I've been sitting on the line here, somebody has actually mentioned exactly what I've been talking about, but to me, the tetrahedral ruin. There's a round structure right above it, and the caller was saying it looks oddly symmetrical. To me, it's jumping right out at me. At me, more clear even than the original face on Mars as a skull. It looks eroded on the bottom half, but you can see the kind of pits of the eyes and the forehead very clearly.
 
 [03:46:15] Richard C. Hoagland:  
 Well, we'll go take a look, but I'd be careful of these projections because it's so easy to see that kind of stuff that's anthropomorphic. I'm much more trustworthy of the geometry.
