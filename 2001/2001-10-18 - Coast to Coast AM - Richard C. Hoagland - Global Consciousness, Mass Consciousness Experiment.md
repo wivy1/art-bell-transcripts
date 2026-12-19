@@ -22,7 +22,7 @@ Let's look briefly at the news, and it's not very good, of course. Seems like a 
 
 And what I'm going to ask you to do as we go to the bottom of the hour, which we're close a few minutes here, is as it begins. I want all of you to imagine in your mind, and this is what you have to do: just close your eyes, block out everything else, and I really mean block out everything else. We'll have several minutes here at the bottom of the hour, probably five or six minutes. And during that time, please concentrate as follows. You can do any variation of this that you wish, and I think it will be effective if we all do it together. Imagine the new, I might add, more svelte, thinner Rush Limbaugh, and imagine his ears, and imagine these hairs that are supposed to be there to vibrate to produce sound, and imagine them healing, and imagine his hearing returning. And what you can do is project white light if you want, with that in mind. I'm setting it up for you right now. If you're listening to me, then you're getting set up right now as to how to do this. It's just a matter of quietly closing your eyes and intensely concentrating and projecting white light, which is a healing light. Say a prayer if you wish, if you are so inclined, a real prayer. But most of all, intensely concentrate. When this break begins here in a couple minutes. Just cast everything out. Forget the break. Forget everything until I get back after the commercial set. And during the whole time, concentrate on Rush's ears healing, on his hearing returning. Close your eyes and just do only that. Princeton University is going to be monitoring what we do here in a minute, as well as next hour, because we're going to do another experiment next hour. This one's all for Rush. And I know that a lot of people don't like Rush because of what he believes and says, and that's fine. But I would think the majority of you. In fact, I know the majority of you who will participate in the coming experiment, whether you agree or disagree with him, surely would love to help a fellow human being regain his hearing, and that's what we're going to try to do. So, beginning right now, close your eyes and begin concentrating on healing for Rush Limbaugh. I'm Art Bell.
 
-[00:24:47] Ross Mitchell:  
+[00:24:47] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the Wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:25:36] Art Bell:  
@@ -588,10 +588,10 @@ I understand. All right, hold on, Richard. We're toward the bottom of the hour. 
 [01:11:14] Unknown Speaker 1 (recording):  
 KCMO.
 
-[01:12:08] KCMO Station ID:  
+[01:12:08] Unknown Speaker 2 (recording):  
 Talk Radio 710 KCMO. KCMO
 
-[01:12:15] Ross Mitchell:  
+[01:12:15] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the Wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:12:52] Art Bell:  
@@ -888,7 +888,7 @@ KCMO.
 [01:35:35] Unknown Speaker 1 (recording):  
 KCMO.
 
-[01:35:59] Ross Mitchell:  
+[01:35:59] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:36:43] Art Bell:  
@@ -1193,7 +1193,7 @@ Can do. Hold it right there. How could it have gotten down that far? Something r
 [01:59:31] Unknown Speaker 1 (recording):  
 KCMO.
 
-[02:00:00] Ross Mitchell:  
+[02:00:00] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. And the Wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:00:43] Art Bell:  
@@ -1853,7 +1853,7 @@ Now everybody,
 [02:45:52] Art Bell:  
 You're right. We have to. Richard, hold on. We're at the break point here. Bottom of the hour. I want to try to get some calls in the next half hour. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
-[02:47:59] Ross Mitchell:  
+[02:47:59] Ross Mitchell (recording):  
 Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the Wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:48:35] Art Bell:  

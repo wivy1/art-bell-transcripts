@@ -614,7 +614,7 @@ Doesn't matter, Art. This is how it works.
 I hear you.
 
 [01:14:43] Dannion Brinkley:  
-Will happen. But here's the coolest part about it, Art. Watch this. When it all passes, and you'll be amazed at how much good stuff you've done. But what will happen is how the judgment system. This is what has amazed me through two near death the judgment system is as though the best way that I can describe it is think of looking at your life review from this perspective. If God could come today, and God sent you in the life you're now reviewing, what difference has God made? Not anything to do with you. You are looking at it from a perspective. As you go through it, there was also that dimension. Now, when I went through my first panoramic life review, it was a depressing time for God because that was a different time we're supposed to make. I mean, it was a bad day in heaven. I trust me, because I had been just a jackass locally at here. I had taken jackass them all over the world and had mastered it as an art form. I had to feel what they went through, and I had to understand. My God, this is the result of my action, and no matter how I thought or felt bad about it, I'm too busy feeling what they went through to think of being afraid of it happening. Well, watch it, because it's an automatic nature. It's automatically happens. It will happen to everybody. What I write about is how to take it as being midlife, or in our mid in our midlife, and how to take it and apply it to your life today so that you change. When I write my book, I dedicate them all to baby boomers, to those of us as we face our own mortality. We must help those who we love and who have loved us face theirs. Stare. The sky's just a little before me, the people just a little after me. But they're in a place where they're having to look at their lives and take a full inventory of their health, especially with the way insurance is going. And then they have family members that are making this transition from this world to the next world.
+Will happen. But here's the coolest part about it, Art. Watch this. When it all passes, and you'll be amazed at how much good stuff you've done. But what will happen is how the judgment system. This is what has amazed me through two near-death experiences. The judgment system is as though the best way that I can describe it is think of looking at your life review from this perspective. If God could come today, and God sent you in the life you're now reviewing, what difference has God made? Not anything to do with you. You are looking at it from a perspective. As you go through it, there was also that dimension. Now, when I went through my first panoramic life review, it was a depressing time for God because that was a different time we're supposed to make. I mean, it was a bad day in heaven. I trust me, because I had been just a jackass locally at here. I had taken jackass them all over the world and had mastered it as an art form. I had to feel what they went through, and I had to understand. My God, this is the result of my action, and no matter how I thought or felt bad about it, I'm too busy feeling what they went through to think of being afraid of it happening. Well, watch it, because it's an automatic nature. It's automatically happens. It will happen to everybody. What I write about is how to take it as being midlife, or in our mid in our midlife, and how to take it and apply it to your life today so that you change. When I write my book, I dedicate them all to baby boomers, to those of us as we face our own mortality. We must help those who we love and who have loved us face theirs. Stare. The sky's just a little before me, the people just a little after me. But they're in a place where they're having to look at their lives and take a full inventory of their health, especially with the way insurance is going. And then they have family members that are making this transition from this world to the next world.
 
 [01:16:48] Art Bell:  
 All right, but what you know, with what you've told me of your life to that point, you should have been bound to the down escalator after that review.
@@ -728,7 +728,7 @@ Waiting to be born.
 All right, yeah, but aren't we talking now about born or reborn?
 
 [01:37:21] Dannion Brinkley:  
-Well, I don't know about that. I mean, reincarnation is not a factor in my life that I can to the near death experience.
+Well, I don't know about that. I mean, reincarnation is not a factor in my life that I can attach to the near-death experience.
 
 [01:37:32] Art Bell:  
 In this book, since you've touched on it, what form did these beings have who are waiting to be born? Did they have form, physical form?
@@ -803,7 +803,13 @@ You know, Dannion. When we have a dream at night, probably just before we awake 
 I believe that when people sleep, and this is a Dannion theory. This is not. So when I describe the near death experience, I describe it as emphatically, and I will back up anything I say, and I will hold this ground no matter what because of going through the experience of it myself.
 
 [01:43:53] Art Bell:  
-Right. What I'm saying is, you've told this and told it again. You know the story because you've told it so many times. It's committed now to your conscious memory. What I'm asking is, though, otherwise would it? Do you think it would have faded like a dream fades?
+Right. What I'm saying is, you've told this and told it again. You know the story because you've told it so many times. It's committed now to your conscious memory.
+
+[01:44:02] Dannion Brinkley:  
+Absolutely.
+
+[01:44:03] Art Bell:  
+What I'm asking is, though, otherwise would it? Do you think it would have faded like a dream fades?
 
 [01:44:10] Dannion Brinkley:  
 I would think that it would have done that. I think that it would have passed. I could never forget that the things of that not being afraid of dying, and the comfort and the love and the wonderment that's over on that side. There is so much wonderment. There is so much what is love in its most majestic concept that you can conceive of, and that stays with me, and it'll never go away. But I believe that if I hadn't have seen the future events that are made me my made me so famous, which I didn't know it was the future events that the things like Chernobyl and the collapse of the Soviet Union and the war in the Middle East and called it storm something and this big deal about designer boots and how I'm not in 1975.
@@ -983,10 +989,10 @@ And so, and as I watched these, you know, I said Chernobyl would happen in 1975,
 Okay, let me stop you, Dannion.
 
 [02:11:25] Dannion Brinkley:  
-Yeah,
+Getting ahead of myself here.
 
 [02:11:26] Art Bell:  
-You are, because I want to complete. I want to put closure to the first thing. How did you get back?
+Yeah, you are, because I want to complete. I want to put closure to the first thing. How did you get back?
 
 [02:11:34] Dannion Brinkley:  
 Well, when I came back after seeing the things in the Crystal City, I returned. I came out of the Crystal City and returned to a place where these twelve beings were, and it was they were still there, but I was cognizant of the place. The difference in the visions was that I really was living them. I was a part of them. I could smell the smells and see the things, although it was almost physical, like the heat of the explosion. Whereas that spiritual realm, none of that happened like that. It was more like I was communicating, and I was a part of them, and they were a part of me, and I could communicate with them. And so then they told me I had to go back, and I had to stay and follow up on looking at these things and putting into place a center, a place where people could experience stuff. That really did never sink in until about a year after the experience. But when I came back, I found myself in the hallway, floating, and I was looking for my body, and I couldn't figure out if I found it, how was I going to get back in it? So these are the things I think about.

@@ -2263,7 +2263,7 @@ This was transmitted 20 minutes ago. If you are ready to roll, I can just press 
 [02:49:21] Art Bell:  
 All right. This is the Voice of Russia, folks. Let's rock and roll. Hit the button.
 
-[02:49:27] Voice of Russia newsreader (recording):  
+[02:49:27] Unknown Speaker 5 (recording):  
 Russia has developed a one-of-a-kind underwater missile capable of hitting any target with high precision and effectiveness. The Interfax news agency learned this on Thursday from Professor Evgeny Shakhidzhanov, the head of the Moscow-based Regen Design Bureau, which developed the new weapon. Mr. Shakhidzhanov said there is no weapon in the world able to shoot down the very high-speed and computer-packed new missile. And to wrap up the news,
 
 [02:50:06] Caller 14 (Ross):  
