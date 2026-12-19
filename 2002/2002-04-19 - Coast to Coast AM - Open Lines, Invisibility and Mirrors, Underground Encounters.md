@@ -218,7 +218,7 @@ Military weather control, the Indiana Hum, Planet X, Earth changes, underground 
 Five zero three three. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:29:43] Art Bell:  
-So let's let's give this a try. If anybody out there has any experience with invisibility, man, is that an interesting topic! Invisibility-there a lot of that going on out there. Actual invisibility. Let's see how many are out there, shall we? Things encountered under the ground in holes, deep holes, caves, whatever. Be very interested to any cavers out there of any stories. Just and of course mirrors and anybody with experience just like Sandy. What an experience with mirrors. We're going to hear more about that in a moment. Stay right where you are.
+So let's let's give this a try. If anybody out there has any experience with invisibility, man, is that an interesting topic! Invisibility-there a lot of that going on out there. Actual invisibility. Let's see how many are out there, shall we? Things encountered under the ground in holes, deep holes, caves, whatever. Be very interested to any cavers out there of any stories. Just and of course mirrors and anybody with experience just like Sandy. What an experience with a mirror. We're going to hear more about that in a moment. Stay right where you are.
 
 [00:32:29] Art Bell:  
 Now the more I hear from Sandy, the creepier. This really is creepy. I mean, can you imagine looking at yourself in the mirror and and and seeing yourself frozen? It's like you caught the mirror freezing you, and the moment that your mirror self realized that it wasn't mirroring you, it caught up with you. Which and that it sounds like that's exactly you were just sitting there admiring your extraordinary self, and that's what happened.
@@ -245,7 +245,7 @@ Oh, that's really creepy. Oh, that's very creepy.
 And then I popped out of this like trance-like state, and I had like ghost temple. I was like, whoa.
 
 [00:33:21] Art Bell:  
-That would that would utterly totally do me in, Sandy. Thank you. I'm expecting we're going to hear that was Sandy in Chicago. We're going to hear probably more like that. That would be that would utterly completely creep me out. Can you imagine? Turn around. There you are, right? But the eyes are looking down or something, and then as you watch in the mirror, the eyes look-they come up to you. Ay ay ay. Incredible, absolutely incredible. That would that would do me. On the first time caller line, you're on the air. Good morning.
+That would that would utterly totally do me in, Sandy. Thank you. I'm expecting we're going to hear that was Sandy in Chicago. We're going to hear probably more like that. That would be that would utterly completely creep me out. Can you imagine turning around? There you are, right? But the eyes are looking down or something, and then as you watch in the mirror, the eyes look-they come up to you. Ay ay ay. Incredible, absolutely incredible. That would that would do me. On the first time caller line, you're on the air. Good morning.
 
 [00:34:01] Caller 5 (Eric):  
 Yeah, this is Eric from St. Paul.
@@ -532,7 +532,7 @@ No no no no. As I just told you, not me. Thank you.
 I bet you could.
 
 [00:45:25] Art Bell:  
-Well, you know, on the other side of the point is, I've never actively tried.
+Well, you know, the other side of the point is, I've never actively tried.
 
 [00:45:30] Caller 7 (Mary):  
 I didn't realize that I was doing something unusual.
@@ -676,7 +676,7 @@ Okay, but you were obviously in an altered state.
 Yeah.
 
 [00:50:58] Art Bell:  
-Better way to put it: you were in an state, and the second you snapped out of that altered state, boom, it was gone.
+Better way to put it: you were in an altered state, and the second you snapped out of that altered state, boom, it was gone.
 
 [00:51:04] Caller 8 (Kelly):  
 Yes, and so I tried to concentrate again. I started making myself relax again, and as soon as I did this, as soon as I started to see a picture again, it's like something inside of me-not really a clear voice, but just something in my head-and it said to me, "Do you really want to be shown this?" And.
@@ -1314,7 +1314,7 @@ Military weather control, the Indiana Hum, Planet X, Earth changes, underground 
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator, and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:30:13] Art Bell:  
-Bill in the state of Illinois says, "I agree. Your callers are playing with fire in capitals, looking into mirrors, Ouija boards and so forth. People are biblically illiterate and will follow the antichrist, thinking he is Jesus. It is written in capital letters. Fire players." This, the author Donna Higbee of this article, goes on interestingly. "How is this cloud created intentionally? It's difficult to say. There are references to and descriptions of invisibility and its creation in the writings of secret societies, but most people don't have any access to these writings. One could go to Indiana, I'm sorry, India, and become an apprentice of a student of an Indian guru or perhaps a teacher to learn these techniques, but that probably is not practical in modern life. To the everyday person, the knowledge of how invisibility works is a mystery. With that being the case, just how are people having experiences of spontaneous, involuntary invisibility? I wish I had the answers. We are still in the midst of our research. Indeed, they are forming the light-absorbing free electron cloud around themselves. They're doing it unknowingly and without knowledge of the method. Some kind of focused mental thought process must be employed to make the cloud form around oneself. Then it might be that these people are doing this unconsciously. At the start of my research, I was interested to see if there was a correlation between human invisibility and people who report having experiences with non-human entities. It is known that invisibility is one of the components making up the abduction phenomena. The first several people who came to me with invisibility experiences were abductees, and I hope to show a link between abduction and human invisibility." And it-
+Bill in the state of Illinois says, "I agree. Your callers are playing with fire in capitals, looking into mirrors, Ouija boards and so forth. People are biblically illiterate and will follow the antichrist, thinking he is Jesus. It is written in capital letters. Fire players." This, the author Donna Higbee of this article, goes on interestingly. "How is this cloud created intentionally? It's difficult to say. There are references to and descriptions of invisibility and its creation in the writings of secret societies, but most people don't have any access to these writings. One could go to Indiana, I'm sorry, India, and become an apprentice of a student of an Indian guru or perhaps a teacher to learn these techniques, but that probably is not practical in modern life. To the everyday person, the knowledge of how invisibility works is a mystery. With that being the case, just how are people having experiences of spontaneous, involuntary invisibility? I wish I had the answers. We are still in the midst of our research. Indeed, they are forming the light-absorbing free electron cloud around themselves. They're doing it unknowingly and without knowledge of the method. Some kind of focused mental thought process must be employed to make the cloud form around oneself. Then it might be that these people are doing this unconsciously. At the start of my research, I was interested to see if there was a correlation between human invisibility and people who report having experiences with non-human entities. It is known that invisibility is one of the components making up the abduction phenomena. The first several people who came to me with invisibility experiences were abductees, and I hope to show a link between abduction and human invisibility." And it goes on.
 
 [01:34:52] Art Bell:  
 You know, I've often said we own the night. I mean, we are here in the nighttime hours, right? And as it was once said that sleep is a little slice of death, it may well be that nighttime is a little slice of invisibility. First time caller line, you're on the air. Good morning.
@@ -2392,7 +2392,7 @@ Military weather control, the Indiana Hum, Planet X, Earth changes, underground 
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:29:22] Art Bell:  
-It sure is. We're talking about people who have had experiences being invisible. We're talking about people who have had experiences with mirrors that go way beyond the norm, and I mean way beyond the norm. Let me tell you what else is going on tonight. The Earth is being bombarded by heavy, very, very heavy solar radiation. As a matter of fact, there are many of you in the northern latitudes who, if you go outside, will observe tonight the Northern Lights ablazing. The A count is through the roof. The radiation Really hitting Earth big time. There was a full halo event from the sun, and that was headed toward, and now is impacting Earth right now. So there's probably various radio blackouts going on, and there's probably northern lights blazing. You might check it out,
+It sure is. We're talking about people who have had experiences being invisible. We're talking about people who have had experiences with mirrors that go way beyond the norm, and I mean way beyond the norm. Let me tell you what else is going on tonight. The Earth is being bombarded by heavy, very, very heavy solar radiation. As a matter of fact, there are many of you in the northern latitudes who, if you go outside, will observe tonight the Northern Lights ablazing. The A count is through the roof. The radiation Really hitting Earth big time. There was a full halo event from the sun, and that was headed toward, and now is impacting Earth right now. So there's probably various radio blackouts going on, and there's probably northern lights blazing. You might check it out, get a chance.
 
 [02:32:43] Art Bell:  
 Back into the night we go. That little slice of invisibility. The night gives you that anyway, doesn't it? But we're talking about something far more concrete here. Good morning. You're on the air.
@@ -2814,7 +2814,7 @@ I would like, yes. Stay right there, all right.
 I will. Okay.
 
 [02:51:07] Art Bell:  
-Recovered from a mile and a half below the ocean surface. Would I like to hold on? Yes, I think I would.
+Recovered from a mile and a half below the ocean's surface. Would I like to hold on? Yes, I think I would.
 
 [02:51:52] Art Bell:  
 Your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu, the secure server, where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-5505.
