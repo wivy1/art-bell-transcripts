@@ -308,7 +308,10 @@ Together
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903, from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:23:23] Art Bell:  
-Dead Like Me is about a young lady, beautiful young lady. In this case, Ellen Muth, who plays Georgia, who gets hit by a re-entering toilet seat, re-enters the atmosphere and kills her. And instead of dying completely, actually she does die. She becomes a reaper, and her assignment is to take others' souls, other people's souls, just before they die in generally horrific, and if they can be funny, and they are funny, deaths of others. So she reaps souls. We'll get back to Ellen and Hank Cohen, who's president of MGM Television Entertainment, in just a moment. Stay right there. Once again, Hank Cohen, president of MGM Television, and Ellen Muth, star of Dead Like Me. Hello again, you two. Hank.
+Dead Like Me is about a young lady, beautiful young lady. In this case, Ellen Muth, who plays Georgia, who gets hit by a re-entering toilet seat, re-enters the atmosphere and kills her. And instead of dying completely, actually she does die. She becomes a reaper, and her assignment is to take others' souls, other people's souls, just before they die in generally horrific, and if they can be funny, and they are funny, deaths of others. So she reaps souls. We'll get back to Ellen and Hank Cohen, who's president of MGM Television Entertainment, in just a moment. Stay right there.
+
+[00:24:13] Art Bell:  
+Once again, Hank Cohen, president of MGM Television, and Ellen Muth, star of Dead Like Me. Hello again, you two. Hank.
 
 [00:24:20] Hank Cohen:  
 Yeah.

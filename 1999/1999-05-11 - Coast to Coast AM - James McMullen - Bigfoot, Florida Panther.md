@@ -1678,7 +1678,7 @@ Very much so, and I also might add that the state of Florida's gathering of sigh
 Well, then here's an obvious question: What about the rest of the world? Would Bigfoot be indigenous just to North America, or are there reports from South America, the Australian continent, Europe, Africa? What about the rest of the world?
 
 [01:58:23] James McMullen:  
-Yes, I've been following that as closely as I can, and there is a world map. It's on a website. I brought it out on a website, and there was red dots literally all over the world. You know, I mean, in China, in Russia, you name it, there's red dots spotted all over the world. And going back to what you just said, here is an extremely adaptable species. They quite literally can adapt to a cold weather climate, as well as subtropical, and then down into South America, of tropical. It's incredible.
+Yes, I've been following that as closely as I can, and there is a world map that I believe, it's on a website. I brought it out on a website, and there was red dots literally all over the world. You know, I mean, in China, in Russia, you name it, there's red dots spotted all over the world. And going back to what you just said, here is an extremely adaptable species. They quite literally can adapt to a cold weather climate, as well as subtropical, and then down into South America, of tropical. It's incredible.
 
 [01:59:04] Art Bell:  
 Actually, that would make it more adaptable than we are. We require support, as in air conditioning or heating, or protection from the elements to some greater degree than they obviously do, so that would make them more adaptable to climatic changes than we are.

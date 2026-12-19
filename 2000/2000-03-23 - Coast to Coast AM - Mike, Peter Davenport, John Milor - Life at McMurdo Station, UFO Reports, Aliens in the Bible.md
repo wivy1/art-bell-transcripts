@@ -53,7 +53,7 @@ Okay. How far east is McMurdo from Little America?
 Yeah, I hate to profess my ignorance before so many listeners, but I'm not even sure where Little America is.
 
 [00:05:31] Art Bell:  
-Okay, it's to the west of you, almost directly to the west of you. And you told me before we went on the air somehow you got through on one of my 800 lines. I sat here thinking the international line, and that's what I sent. And then I thought, oh God, maybe he won't get through on the international line. And then I started to try to think whether you were east or west of the Rockies, and I couldn't figure that out.
+Okay, it's to the west of you, almost directly to the west of you. And you told me before we went on the air somehow you got through on one of my 800 lines. I sat here thinking the international line, and that's what I sent. And then I thought, oh God, maybe he won't get through on the international line. And then I started to try to think whether you were east or west of the Rockies, and I couldn't figure that out. So I didn't know what to say.
 
 [00:05:56] Mike:  
 Well, the most direct route would be west. If you were to fly from the west coast to New Zealand, which is what those of us at McMurdo have done, they bring us in through Christchurch, where we're issued all of our cold weather gear and get a little bit of cold weather information. And then it's about 2,400 nautical miles southeast from New Zealand to McMurdo.

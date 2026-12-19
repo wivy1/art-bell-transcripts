@@ -432,7 +432,7 @@ But moreover, the most important feeling was that I felt like I couldn't get eno
 Yes.
 
 [00:41:11] Travis Walton:  
-When the actor's laying on the table and aliens are surrounding him and he's struggling, screaming through this membrane, struggling to breathe through it. That didn't actually happen, but I think in that case, it does a better job of explaining the source of my panic, or at least the chief source that, you know, that feeling of suffocation combined with the feeling of weakness, like you can't move when you need to move quickly, to get away. And so, you know, suddenly realizing where I was gave me a shot of adrenaline, enough a burst of strength to actually sort of lash out at them. It was, you know, pretty weak, and it was more of a push than a hit, and I rolled away in the opposite direction. This device they had lying across my chest fell off and hit the floor. But I just mainly kept my eyes on them as I backed away or stumbled backwards. And when I bumped up against this shelf behind me, I just looked real quick to see what I'd run into. And there was some things there, and I just grabbed the biggest thing there and started flailing in their direction, and that stopped their approach.
+When the actor's laying on the table and aliens are surrounding him and he's struggling to scream through this membrane, struggling to breathe through it. That didn't actually happen, but I think in that case, it does a better job of explaining the source of my panic, or at least the chief source that, you know, that feeling of suffocation combined with the feeling of weakness, like you can't move when you need to move quickly, to get away. And so, you know, suddenly realizing where I was gave me a shot of adrenaline, enough a burst of strength to actually sort of lash out at them. It was, you know, pretty weak, and it was more of a push than a hit, and I rolled away in the opposite direction. This device they had lying across my chest fell off and hit the floor. But I just mainly kept my eyes on them as I backed away or stumbled backwards. And when I bumped up against this shelf behind me, I just looked real quick to see what I'd run into. And there was some things there, and I just grabbed the biggest thing there and started flailing in their direction, and that stopped their approach.
 
 [00:42:37] Art Bell:  
 All right, two things to ask. One, the movie depicted a lack of gravity. You said something fell and hit the floor, so obviously there was some gravity.
@@ -678,7 +678,7 @@ And I apparently, in most ways, there was something odd about the eyes. But agai
 Sure. These creatures, were they wearing helmets, or were they breathing, if they were breathing?
 
 [01:02:37] Travis Walton:  
-Well, the human-looking one, the so-called greys were not wearing anything but coveralls, but the human-looking one was wearing a helmet over his head, and so that was the reason I sort of accepted the fact that he was not responding to my babbling, my screaming, begging questions, you know.
+Well, the human-looking one, the so-called greys were not wearing anything but coveralls, but the human-looking one is wearing a helmet over his head, and so that was the reason I sort of accepted the fact that he was not responding to my babbling, my screaming, begging questions, you know.
 
 [01:03:02] Art Bell:  
 All right, I'm going back to my computer for a second here, with a question. Yes, I've got it. Heather would like to know. She may have information. Is it true Travis was found to have radiation signatures in his blood that can only be found if a person is exposed to radiation, like in space, outside of Earth's atmosphere?
@@ -980,7 +980,7 @@ Yep. Yes, absolutely correct. Again, there, Art.
 Hi.
 
 [01:34:55] Caller 4:  
-Thanks for taking my call, and hello, Travis. I actually have two questions. Have two questions. First one is, do you think that the aliens are here to help us? Because you always hear that there's the negative experiences, but do you think that they're here for the good or the bad? Is the first question.
+Thanks for taking my call, and hello, Travis. I actually have two questions. I have two questions. First one is, do you think that the aliens are here to help us? Because you always hear that there's the negative experiences, but do you think that they're here for the good or the bad? Is the first question.
 
 [01:35:10] Travis Walton:  
 Well, you know, this is just my opinion, and it mostly speaks to the species that I encountered, and I really do not see them as malevolent. However, I think that there is something that's you know been suggested in science fiction as the prime directive, the non-interference directive, that it's against the rules to overtly infuse any kind of technology because you know that's like giving matches to kids. You know, we're just going to use it to hurt ourselves. So it makes sense that they're not going to do it. And I can expound on this a little further. You know, the skeptics are fond of saying if this was real, they'd land on the White House lawn and say, "Here we are, Mr. President."
@@ -1334,7 +1334,7 @@ I understand some people do remember, but I didn't.
 Gotcha. Flagstaff, Arizona. Your turn. Hello.
 
 [01:54:49] Caller 11 (Zach):  
-Hi, thanks.
+All right, thanks.
 
 [01:54:50] Art Bell:  
 Sure. Go ahead.

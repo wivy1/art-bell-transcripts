@@ -859,7 +859,13 @@ Males can also begin to experience multiple orgasmic experience and extend it be
 Out to an hour?
 
 [00:55:41] Neil Slade:  
-To a minute, to 10 minutes, to a half an hour, to an hour or longer. Stanford University. Now here's the clincher. Now these Mantak Chia and the Taoist and Brauer and there have been other books that have recently come out in the past few years of how women and men can intensify and extend this experience. But what they've all missed is why this is happening. What is behind all of this? And there's also- there's all these rules you've got, you know, I mean there's all these things you have to learn, and these are big, thick books, and you've got, you know, it takes- you know, you've got to remember to do this thing and this thing. Here's the real clincher. T.D. Lingo, back in the mid-'60s, okay, started teaching people how the human brain works, how to click the amygdala forward, and how to turn on the frontal lobe. And they were starting to tap into all the paranormal abilities that start- just came out of nowhere. They just started happening. He did- they did the Stanford-Binet and they discovered people made 10- to 50-point jumps on the Stanford-Binet test once they learned how to click their amygdala forward. They did a test called the Getzels-Jackson creativity test. 500 to 1,400% jumps on that test once people started clicking their amygdala forward. And suddenly, what he was hearing from students, they would go home, do the exercises, and they started telling Lingo, "This is what happened when I had sex with my girlfriend the other night. I went on and on and on and on." People were, without even trying, just as a matter of clicking the amygdala forward without doing any additional exercises or anything, their sexual experience skyrocketed. Okay, and he worked with these people for a long time, and he came up with his own ideas of why this was happening. Okay,
+To a minute, to 10 minutes, to a half an hour, to an hour or longer.
+
+[00:55:48] Art Bell:  
+Wouldn't that?
+
+[00:55:49] Neil Slade:  
+Stanford University. Now here's the clincher. Now these Mantak Chia and the Taoist and Brauer and there have been other books that have recently come out in the past few years of how women and men can intensify and extend this experience. But what they've all missed is why this is happening. What is behind all of this? And there's also- there's all these rules you've got, you know, I mean there's all these things you have to learn, and these are big, thick books, and you've got, you know, it takes- you know, you've got to remember to do this thing and this thing. Here's the real clincher. T.D. Lingo, back in the mid-'60s, okay, started teaching people how the human brain works, how to click the amygdala forward, and how to turn on the frontal lobe. And they were starting to tap into all the paranormal abilities that start- just came out of nowhere. They just started happening. He did- they did the Stanford-Binet and they discovered people made 10- to 50-point jumps on the Stanford-Binet test once they learned how to click their amygdala forward. They did a test called the Getzels-Jackson creativity test. 500 to 1,400% jumps on that test once people started clicking their amygdala forward. And suddenly, what he was hearing from students, they would go home, do the exercises, and they started telling Lingo, "This is what happened when I had sex with my girlfriend the other night. I went on and on and on and on." People were, without even trying, just as a matter of clicking the amygdala forward without doing any additional exercises or anything, their sexual experience skyrocketed. Okay, and he worked with these people for a long time, and he came up with his own ideas of why this was happening. Okay,
 
 [00:57:57] Art Bell:  
 Yeah, I'm trying to absorb this. Okay, I'm trying to imagine this.
@@ -1210,7 +1216,7 @@ Pigs don't have the same emotions that humans have, and they don't have-they won
 Gotcha. All right. I want to go to the phones now and let people begin to ask you questions. Is that all right?
 
 [01:10:30] Neil Slade:  
-That's perfectly fine.
+That's perfectly fine with me.
 
 [01:10:32] Art Bell:  
 All right, because I'll get in trouble if I keep going. So wild card line, you're on the air with Neil Slade. Hello.
@@ -1906,7 +1912,7 @@ Oh well, thank you,
 And I'd like to thank you guys for your time.
 
 [01:41:35] Neil Slade:  
-Thank you.
+Thank you for your time.
 
 [01:41:36] Art Bell:  
 Thank you, sir, and take care. I had no idea you had such a thing, Neil. You should have told me about that. I'd have been using it.

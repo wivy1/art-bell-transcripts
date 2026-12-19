@@ -3258,7 +3258,7 @@ Still east of the Rocky, though.
 Way east. Yeah.
 
 [03:05:23] Caller 44:  
-Great. I mean, you're off the air here, so I'm flying blind again. And it was great that you got the interview in before you went off the.
+Great. I mean, you're off the air here, so I'm flying blind again. And it was great that you got the interview in before you went off the air, off the internet.
 
 [03:05:33] Art Bell:  
 Oh, good. So you you were able to hear that in Memphis.

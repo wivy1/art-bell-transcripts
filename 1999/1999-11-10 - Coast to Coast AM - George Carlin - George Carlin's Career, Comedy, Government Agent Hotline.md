@@ -1846,7 +1846,7 @@ But I had an album career in the '70s where I had six albums, and four of them w
 That's right.
 
 [02:18:48] George Carlin:  
-So that that kind of faded in '76, '77, and along came HBO, and I had another medium, such as albums are, where I was uninterrupted by commercials, and I was uncensored by someone looking over my shoulder. On an album, you put out whatever you want, and on an HBO show, I do whatever I want, and that took my career, which was in the middle of a crossroads, and really pushed it to a high status. And I've done those shows. I average one every. I'm sorry, I've done 11. I keep thinking about the next one, but I've done 11 of them. And in 22 years now, I've done 11, and that's every two years.
+So that that kind of faded in '76, '77, and along came HBO, and I had another medium, such as albums are, where I was uninterrupted by commercials, and I was uncensored by someone looking over my shoulder. On an album, you put out whatever you want, and on an HBO show, I do whatever I want, and that took my career, which was in the middle of a crossroads, and really pushed it to a high status. And I've done 12 of those shows. I average one every. I'm sorry, I've done 11. I keep thinking about the next one, but I've done 11 of them. And in 22 years now, I've done 11, and that's every two years.
 
 [02:19:26] Art Bell:  
 How did you feel about the cross from doing albums to television? That's a big jump.

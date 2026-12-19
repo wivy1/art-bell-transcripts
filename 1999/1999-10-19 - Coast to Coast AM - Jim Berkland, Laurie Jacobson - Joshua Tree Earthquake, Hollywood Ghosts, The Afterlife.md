@@ -1347,7 +1347,7 @@ So for him, it was a very spiritual passing. After all the things he'd written, 
 Sounds like Rodney King.
 
 [01:57:32] Laurie Jacobson:  
-Know, he lived a full life. When you talk about people dying violently, usually they are lives cut short.
+But he had, you know, he lived a full life. When you talk about people dying violently, usually they are lives cut short.
 
 [01:57:40] Art Bell:  
 Yes.

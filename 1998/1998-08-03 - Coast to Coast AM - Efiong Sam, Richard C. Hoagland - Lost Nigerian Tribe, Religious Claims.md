@@ -52,8 +52,11 @@ Yes, 2.0 and below. Yeah, that but swarming in the hundreds and hundreds of them
 [00:31:01] Art Bell:  
 That's right. Very interesting. Thank you very very much for that report. A rock fall, huh? Yeah, maybe. Here I've got in front of me the plans of the Social Security system for Y2K. I'll try and read that to you. Wildcard line, you're on the air.
 
-[00:31:24] Caller 2 (Jason):  
-Hi. Hi, Art. It's Jason in Pahrump.
+[00:31:24] Art Bell:  
+Hi.
+
+[00:31:25] Caller 2 (Jason):  
+Hi, Art. It's Jason in Pahrump.
 
 [00:31:27] Art Bell:  
 Jason, hi.

@@ -1408,8 +1408,14 @@ I'm calling from New York City.
 [02:21:48] Art Bell:  
 I almost detected that in your voice, George in New York City. Well, anyway, welcome.
 
+[02:21:53] Caller 13 (George):  
+Hi.
+
+[02:21:54] Art Bell:  
+Hi.
+
 [02:21:54] Caller 13 (George):  
-Hi. Hi. Yes, I have an experience that I had a long time ago when I was at summer camp.
+Yes, I have an experience that I had a long time ago when I was at summer camp.
 
 [02:22:00] Art Bell:  
 Summer camp. We all had some kind of strange experience.
