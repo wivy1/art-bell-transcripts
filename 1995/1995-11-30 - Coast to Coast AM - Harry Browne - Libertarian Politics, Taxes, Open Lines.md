@@ -1208,7 +1208,13 @@ Off. Oh man, long time. I've I've tried the first time caller line one night and
 You did. Where are you?
 
 [02:15:00] Caller 12:  
-I'm in California, Contra Costa County. Yes, sir. And I just wanted to talk about the Libertarian for a moment, but first let me ask you, how long since you've heard Pat Buchanan on radio answering questions on TV or radio?
+I'm in California, Contra Costa County.
+
+[02:15:03] Art Bell:  
+Yes, sir.
+
+[02:15:05] Caller 12:  
+And I just wanted to talk about the Libertarian for a moment, but first let me ask you, how long since you've heard Pat Buchanan on radio answering questions on TV or radio?
 
 [02:15:16] Art Bell:  
 Mmm. I've seen him on some interview shows. I interviewed him here about
@@ -2128,7 +2134,13 @@ Well, at second second go round.
 I was going to say it beats the alternative.
 
 [03:03:31] Caller 26:  
-Yes, it certainly does. It certainly does. I think I've lost half a step, but there are maybe half and half. Well, keep your chin up. I still got a half left, so.
+Yes, it certainly does. It certainly does. I think I've lost half a step, but there are maybe half and half.
+
+[03:03:36] Art Bell:  
+Well, keep your chin up.
+
+[03:03:37] Caller 26:  
+I still got a half left, so.
 
 [03:03:39] Art Bell:  
 I I can hear it's there. Right. Thanks for the call. Okay. Take care. That is a voice that has not called in many years. We'll be right back.
@@ -2176,10 +2188,10 @@ I'm doing just fine. I'm kind of curious. Does any of these people actually read
 Well, some of them obviously have.
 
 [03:07:36] Caller 28 (Robert):  
-You know, because they say that you like denying them the right to not believe in God? How could you do that?
+You know, because they say that you like denying them the right to not believe in God?
 
 [03:07:43] Art Bell:  
-I don't.
+How could you do that? I don't.
 
 [03:07:43] Caller 28 (Robert):  
 That's impossible. I mean, they have the right to believe in whatever they want.

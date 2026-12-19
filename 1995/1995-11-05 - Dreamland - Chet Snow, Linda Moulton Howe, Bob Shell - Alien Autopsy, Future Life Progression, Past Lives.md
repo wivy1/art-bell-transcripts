@@ -1283,7 +1283,10 @@ Okay.
 In what sense?
 
 [01:46:44] Caller 12 (Jim):  
-Well, I have the luxury to wander the spirit realms when I sleep, so I get to see what's going on in the spirit world, and these spirit worlds coexist with physical places on the earth, and I see the spirits there, and they are conscious living entities. They're not some kind of recording or image of an entity. Rather, a soul.
+Well, I have the luxury to wander the spirit realms when I sleep, so I get to see what's going on in the spirit world, and these spirit worlds coexist with physical places on the earth, and I see the spirits there, and they are conscious living entities. They're not some kind of recording.
+
+[01:47:05] Art Bell:  
+Or image of an entity, rather, a soul.
 
 [01:47:08] Caller 12 (Jim):  
 Yes, actually, the spirit world on the earth is very organized.

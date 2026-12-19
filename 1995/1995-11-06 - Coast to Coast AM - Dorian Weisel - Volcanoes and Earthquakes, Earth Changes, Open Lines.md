@@ -325,7 +325,10 @@ Pretty much, actually.
 Excellent.
 
 [00:18:50] Caller 3 (Chris):  
-Thank you very much. Thank you.
+Thank you very much.
+
+[00:18:51] Art Bell:  
+Thank you.
 
 [00:18:53] Art Bell:  
 You know the commercial, right? Here's your brain on drugs. As a matter of fact, I've got something that simulates that very well. This outside part of it. Here's your brain on drugs. It's a cigarette crinkle pack. Try it yourself. Works great. Your brain on drugs. First time caller line. You're on the air.
@@ -1366,10 +1369,19 @@ It is. It is. And I am a native Hawaiian here with ancestral roots back to so fa
 In other words, some of your relatives may have been tossed into Dorian's volcano.
 
 [01:45:08] Caller 10 (Milani):  
-Yes, and I'm very impressed with his intellect, and I sense he has also. I don't know how long you've been on the island, but I sense you have a cultural feeling as well, which adapts to your philosophy with what you're saying. It's such a connection with Michael- Gordon Michael Scallion, and yourself, and you folks come from the complete opposite perspective, and I really am proud of hearing somebody like you on our island. Thank you very much.
+Yes, and I'm very impressed with his intellect, and I sense he has also. I don't know how long you've been on the island, but I sense you have a cultural feeling as well, which adapts to your philosophy with what you're saying. It's such a connection with Michael- Gordon Michael Scallion, and yourself, and you folks come from the complete opposite perspective, and I really am proud of hearing somebody like you on our island.
+
+[01:45:46] Dorian Weisel:  
+Thank you very much.
 
 [01:45:48] Art Bell:  
-All right, well, thank you very much for the call. Yeah, that that was very nice. That's a lot of miles to get from Hawaii to Hawaii.
+All right, well, thank you very much for the call.
+
+[01:45:50] Caller 10 (Milani):  
+Thank you very much.
+
+[01:45:50] Art Bell:  
+Yeah, that that was very nice. That's a lot of miles to get from Hawaii to Hawaii.
 
 [01:45:56] Dorian Weisel:  
 Yeah.
@@ -1542,7 +1554,13 @@ Yeah, I would just read this off.
 That's good, and tell us where you are.
 
 [02:00:43] Caller 14:  
-Anchorage, Anchorage, Alaska. Yes, sir.
+Anchorage.
+
+[02:00:44] Art Bell:  
+Anchorage, Alaska.
+
+[02:00:45] Caller 14:  
+Yes, sir.
 
 [02:00:46] Art Bell:  
 All right.

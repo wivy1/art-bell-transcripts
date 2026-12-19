@@ -1275,13 +1275,31 @@ I didn't get to see it. I would have liked to have seen it.
 Well, I bet CNN is still running it.
 
 [01:39:36] Caller 20 (Jake):  
-Oh, they'll probably play it all day tomorrow. All right, thank you, thank you very much. I had one other thing to say. I appreciate you telling exactly where to find these? Oh, your your bulletin board. Yeah, yes. Pictures. Yes, I downloaded a skull off of that one time. Oh, Max, Max. That's no, I didn't get Max. It was some archaeological find.
+Oh, they'll probably play it all day tomorrow.
+
+[01:39:38] Art Bell:  
+All right.
+
+[01:39:39] Caller 20 (Jake):  
+Thank you.
+
+[01:39:39] Art Bell:  
+Thank you very much.
+
+[01:39:40] Caller 20 (Jake):  
+I had one other thing to say. I appreciate you telling exactly where to find these? Oh, your your bulletin board. Yeah, yes. Pictures. Yes, I downloaded a skull off of that one time.
+
+[01:39:55] Art Bell:  
+Oh, Max, Max. That's Max.
+
+[01:39:57] Caller 20 (Jake):  
+No, I didn't get Max. It was some archaeological find.
 
 [01:40:00] Art Bell:  
-Oh, you got to get. And I wasted about
+Oh, you got to get Max.
 
 [01:40:02] Caller 20 (Jake):  
-Ten minutes downloading that.
+And I wasted about ten minutes downloading that.
 
 [01:40:03] Art Bell:  
 You got to see Max.
@@ -1719,7 +1737,7 @@ All right, ma'am. Thank you.
 Thank you.
 
 [01:54:50] Art Bell:  
-Take care. The KFH in Wichita, Kansas. Now, as I just told that lady, if the radio station you are listening to goes to a morning show, you know their morning show after our show, then there's probably not very much hope of getting the hours extended. But if they've got something else plugged in there, then it would certainly be worth your giving them a call and saying, "Hey, how about giving us another hour of Coast?" And I always like to remind everybody, when you do that, do it politely. You've got to really get to the program director or the manager of the radio station. And the worst thing that you can do is say, you know, call up and say, "Hi, you know that program you've got on after coast to coast? It's really a piece of crap. Why do you run such baloney on your radio station?" This is the wrong approach, and it tends to cause the hair on the back of their neck to go straight out, and they get defensive, and they say to themselves immediately, "What a jerk!" Because see, they're probably the person who decided to put that there in the first place. So when you say that it's junk, you're telling them that they're a jerk. That's very bad. Don't do that. Be instead positive, and simply say what you would like, or what you would enjoy them doing. Not so much a commentary on what you don't like as what you do like, and you're a lot more likely to have success. East of the Rockies, you're on the air.
+Take care. The KFH in Wichita, Kansas. Ma’am, thank you. Now, as I just told that lady, if the radio station you are listening to goes to a morning show, you know their morning show after our show, then there's probably not very much hope of getting the hours extended. But if they've got something else plugged in there, then it would certainly be worth your giving them a call and saying, "Hey, how about giving us another hour of Coast?" And I always like to remind everybody, when you do that, do it politely. You've got to really get to the program director or the manager of the radio station. And the worst thing that you can do is say, you know, call up and say, "Hi, you know that program you've got on after coast to coast? It's really a piece of crap. Why do you run such baloney on your radio station?" This is the wrong approach, and it tends to cause the hair on the back of their neck to go straight out, and they get defensive, and they say to themselves immediately, "What a jerk!" Because see, they're probably the person who decided to put that there in the first place. So when you say that it's junk, you're telling them that they're a jerk. That's very bad. Don't do that. Be instead positive, and simply say what you would like, or what you would enjoy them doing. Not so much a commentary on what you don't like as what you do like, and you're a lot more likely to have success. East of the Rockies, you're on the air.
 
 [01:56:32] Caller 25 (John):  
 Thank God I got through. I'm this is John in Midwest City, Oklahoma, and I'm upset tonight.
