@@ -1853,7 +1853,7 @@ But-
 Zappa time.
 
 [02:38:43] Caller 11:  
-I'm saying that I'm basically using my imagination to connect seemingly random events, which, random or organized, still add up to the same basic scenario. Well, the Bill of Rights, or in the words of the-
+I'm saying that I'm basically using my imagination to connect seemingly random events, which, random or organized, still add up to the same basic scenario. Well, the Bill of Rights, or in the words of the Bill of Rights.
 
 [02:38:53] Art Bell:  
 Last chance for Zappa.
@@ -2537,7 +2537,7 @@ Hi, yeah, Ed Dames. I have a couple questions for you. About two years ago, you 
 Actually, I think he said that. Let's see if I can remember. A discontinuity.
 
 [03:22:42] Caller 18:  
-Yeah. Was it on a spiritual sense? I mean, I know you said you couldn't put words.
+Yeah. Was it on a spiritual sense? I mean, I know you said you couldn't put words to describe it.
 
 [03:22:47] Edward A. Dames:  
 Yeah. At that time, we did not know what we were dealing with, and at all- we couldn't describe it. And then it took us two years to be able to ascertain it. We were dealing with an actual physical event, and it was- it dealt with our own sun.

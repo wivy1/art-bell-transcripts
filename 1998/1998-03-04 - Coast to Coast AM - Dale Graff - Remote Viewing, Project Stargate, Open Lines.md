@@ -1097,7 +1097,7 @@ I'm talking about college level physics.
 I understand. We're at the top of the hour, so relax. You've got a good long break here, and we'll get back to you. Dale Graff is my guest. He coined the name a Stargate project. We'll be right back.
 
 [01:30:29] Art Bell:  
-Once again, here I am. Dale Graff is my guest. Who is Dale Graff? He coined the term Stargate, Operation Stargate, and we're going to ask him about how all of this got public. Shortly, there was a program, a Nightline show, devoted entirely to this subject. The ability to see at great distance or even through things, impressions. It's a kind of a sensing. It's PSI. It's whatever you want to call it. But whatever it is, it does work. And I don't know if you call him the father of remote viewing, Ingo Swann. Who you would really call the father of remote viewing? But here's the guy who coined the term and was on Nightline. And I'm going to ask him about. I'm really, really curious how something like this suddenly, like that, gets made public, and how Nightline grabs it and does a whole show on it. I'm really curious about
+Once again, here I am. Dale Graff is my guest. Who is Dale Graff? He coined the term Stargate, Operation Stargate, and we're going to ask him about how all of this got public. Shortly, there was a program, a Nightline show, devoted entirely to this subject. The ability to see at a great distance or even through time. Objects, people, things, impressions. It's a kind of a sensing. It's PSI. It's whatever you want to call it. But whatever it is, it does work. And I don't know if you call him the father of remote viewing, Ingo Swann. Who you would really call the father of remote viewing? But here's the guy who coined the term and was on Nightline. And I'm going to ask him about. I'm really, really curious how something like this suddenly, like that, gets made public, and how Nightline grabs it and does a whole show on it. I'm really curious about
 
 [01:35:04] Art Bell:  
 All right, Dale Graff was the leading researcher and expert in the Defense Department in the area of parapsychological phenomena. That's a that's quite a line. He was DoA. He was DIA. DoD DoA. Sorry about that, Dale. DoD and DIA, A Department of Defense, Department of Intelligence, Defense Intelligence Agency, actually. And by the way, the man you're listening to, Dale Graff, is going to be on ABC's Good Morning America on Tuesday, March 10th. This is the fifth. He's going to be on Good Morning America, March 10th. So if you want to see Dale, that's going to be your opportunity. So the major media is obviously still very interested in Stargate, in remote viewing generally. Dale, you're back on the air now, and I want to ask you this. Okay. How did the Nightline program coalesce? How I mean, what a shock for America it was one night. There's Ted Koppel. There you are. There's others, and America is being told its government, for twenty years, has been dabbling in psychic phenomena.
@@ -2288,7 +2288,7 @@ And I still, to this day, cannot get it out of my head because it was so real an
 Well, it's like you said, Art. Earlier, we had talked a little bit about this, and it is possible, I believe, providing that the suggestion is acceptable by the other people, that this could happen, that you could suggest an action and they would go and do it. I've seen examples of this, I believe, in dog training, where sometimes people just think about the command, and the dog, the well-trained dog, will respond.
 
 [03:03:00] Art Bell:  
-Oh, I've seen that too. That's a whole other area, and I have been a real advocate of, I guess, what I call telepathy with animals. But I think there is no question about it. I have three cats. I'm a cat person, and communicate with my cats. I mean, I can go to my cat. I've got a wild cat, feral cat, and this feral cat myself over the last two years since I trapped it have become very close. And I'm telling you right now, I can go up to that cat, and I can project irritation, and that cat will get up and man, it's gone. Or I can go up and project pure love, and the cat will lie down, start purring by itself, turn over, and give me its belly. Now, I can do that.
+Oh, I've seen that too. That's a whole other area, and I have been a real advocate of, I guess, what I call telepathy with animals. But I think there is no question about it. I have three cats. I'm a cat person, and I absolutely can communicate with my cats. I mean, I can go to my cat. I've got a wild cat, feral cat, and this feral cat myself over the last two years since I trapped it have become very close. And I'm telling you right now, I can go up to that cat, and I can project irritation, and that cat will get up and man, it's gone. Or I can go up and project pure love, and the cat will lie down, start purring by itself, turn over, and give me its belly. Now, I can do that.
 
 [03:03:50] Dale Graff:  
 Yeah, in fact, it was an experiment down at the Parapsychology Foundation, conducted with J.B. Rhine's lab many years ago by Keith Harary, where he was able the movement of a cat and verify through statistical methods, this was in a laboratory setting.
@@ -2672,10 +2672,10 @@ No, it's been four hours. We've been at this, right?
 Oh, it is. I'm just waking up, Art.
 
 [03:32:17] Art Bell:  
-I want to warn you: when you go on ABC's Good Morning America this coming Tuesday, March 10th, right? They, you will not have four hours. I know that. You're going to be
+I want to warn you: when you go on ABC's Good Morning America this coming Tuesday, March 10th, right? They, you will not have four hours. I know that.
 
 [03:32:27] Dale Graff:  
-Worried about that.
+I'm worried about that.
 
 [03:32:28] Art Bell:  
 Exactly. You're going to do it. You've got to do it in sound bites, or it doesn't get done.

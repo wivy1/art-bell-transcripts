@@ -1058,7 +1058,7 @@ And I was like fortunate enough to get to speak with her, and she had just she h
 The Aura Meter,
 
 [00:38:13] Caller 6 (Reba):  
-Yeah, cool, and which is going to come out in a little around a year from now. Sounds kind of neat. Anyway, it is, and I'm excited about it. But anyway, and I had asked him, made a request before I spoke with her, for you to please contact or Michael Scallion because I felt that's someone you had developed a rapport with, because I just felt something really bad was going to happen on your, you know, while you were on vacation, and.
+Yeah, cool, and which is going to come out in a little around a year from now. Sounds kind of neat. Anyway, it is, and I'm excited about it. But anyway, and I had asked him, made a request before I spoke with her, for you to please contact Gordon Michael Scallion because I felt that's someone you had developed a rapport with, because I just felt something really bad was going to happen on your, you know, while you were on vacation, and.
 
 [00:38:42] Art Bell:  
 Well, that's not going too far out on a limb, considering all the history of my vacations.
@@ -1769,7 +1769,7 @@ Well, one thing I did want to ask you about is your shapeshifter program?
 Yes.
 
 [01:27:01] Marilyn Schlitz:  
-And to learn a little bit more about how that relates to all of this, and might use it to expand our.
+And to learn a little bit more about how that relates to all of this, and we might use it to expand our vision.
 
 [01:27:07] Art Bell:  
 Oh, all right. It's a very very good test. It's a random number generator is what it is, and when you bring up the program, I've got it right here, so I'm bringing it up as we speak. When you bring up the program, it has several, one, two, three, four, five, six, seven, eight pictures, and one is of the Earth as taken probably from on the way back from the moon. One is of a you know a nice lake, a serene lake, and on and on, just very picturesque type stuff. And one is random noise, and so as an example, you can put the Earth in one square, and then you can choose the random noise for another square, and then you just hit run. And your job is to sit there. Let me type in my name. Is to sit there and make the random noise your choice, either disappear or appear. In other words, it'll start going back and forth. The random noise will start covering up the Earth, then the Earth will appear, and your job is to either go to completely random noise, force it with your mind, or clear up the picture of the Earth, and it's all timed. You have so long to do it. Now, here's what I've done. I thought it was kind of scary when I first got the program. Both my wife and I extensively experimented with this over and over and over again. And here's what I did to test it. I would set up the program to run, and I would walk out of the room and just let it run to its conclusion. It would come back with a typically 17, 18, 20, 22, 26 at the most percentile, a very, very low percentile. Then the next time, I would sit here and actively try and force the Earth to appear and the random noise to disappear. My scores were in the high 80s and high 90s every single time.

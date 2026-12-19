@@ -95,7 +95,7 @@ Oh boy, that that would be it. Must be very difficult for the remote viewer when
 Well, there's this is Joe. There's there's inherent problems in remote viewing as well. It doesn't work all the time. So if you're operating with 60 or 70 percentile chance of actually making contact with a target, then you have to also look at the fact that there are times when you're going to be wrong.
 
 [00:18:44] Lyn Buchanan:  
-Now, not 100 correct?
+Do you mean to say that this is not 100% correct?
 
 [00:18:48] Art Bell:  
 That's what I was about to ask.
@@ -2170,10 +2170,16 @@ My name is John, and I'm from Rochester, New York.
 Hi, John.
 
 [03:17:59] Caller 14 (John):  
-And thank you, Mr. Bell and Art. I appreciate your service you're providing, Lyn. Can you hear me? Yes, huh? I have a number of questions. Is it possible that in the future that we will all be able to talk to each other and absorb all of the information at the same time, like a Pentium II computer?
+And thank you, Mr. Bell and Art. I appreciate your service you're providing, Lyn. Can you hear me?
+
+[03:18:08] Lyn Buchanan:  
+Yes, uh-huh.
+
+[03:18:11] Caller 14 (John):  
+I have a number of questions. Is it possible that in the future that we will all be able to talk to each other and absorb all of the information at the same time, like a Pentium II computer?
 
 [03:18:22] Lyn Buchanan:  
-Excuse another place where I would say I hope so. I hope that we can get to the point where we understand each other better, where where good intentions are realized as good intentions, and so forth. I think it's possible, and I I know that there are many influences that hold people back, and I just hope that those influences aren't as strong as man's desire to go forward. One of the most frustrating things is that that we hear all the information coming at us, and that we can't interchange it as quickly as we wish to.
+Excuse me. Here's another place where I would say I hope so. I hope that we can get to the point where we understand each other better, where where good intentions are realized as good intentions, and so forth. I think it's possible, and I I know that there are many influences that hold people back, and I just hope that those influences aren't as strong as man's desire to go forward. One of the most frustrating things is that that we hear all the information coming at us, and that we can't interchange it as quickly as we wish to.
 
 [03:19:05] Caller 14 (John):  
 Do you know anything about Jane Roberts?
