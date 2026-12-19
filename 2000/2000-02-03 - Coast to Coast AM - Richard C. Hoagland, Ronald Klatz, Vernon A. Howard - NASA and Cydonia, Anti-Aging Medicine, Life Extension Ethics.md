@@ -333,6 +333,7 @@ Well, what can the government do when you think about it? And and it's worth a l
 [00:29:49] Richard C. Hoagland:  
 Well, I don't know what they do. I mean, if you look at the Area 51 case, the environmental case that was filed by Jonathan Turley some years ago, that was slapped down vigorously by the administration. in this case, you you have a different scenario. You may have the visible effects of the subliminal war that we have been postulating has been going on between what we call the hangout crowd and the cover up crowd, and that this is an opportunity for the hangout crowd who understand that public policy has got to get in sync with the citizenry at some point in a republic such as ours. This may be the foil and the mechanism they're going to use to actually open the door to their version of events, because remember, there is no such thing as quote disclosure either on the ruins at Cydonia or on UFOs or black technology, or secret weapons, or you know the weird radar stuff, or the chemtrails. It is always going to be someone's version of the truth.
 
+[00:30:55] Richard C. Hoagland:  
 And the advantage of a legal process is you can get people under oath, under pain of perjury, to try to tell you the truth. Whereas in the political arena, you are much more dependent on the honor of men and women.
 
 [00:31:08] Art Bell:  
