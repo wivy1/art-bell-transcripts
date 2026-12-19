@@ -1345,7 +1345,13 @@ Big echo
 In the basement, actually.
 
 [01:09:46] Art Bell:  
-Are you? Yeah. All right. I'm sorry, I missed your addiction. What was it?
+Are you?
+
+[01:09:47] Caller 14 (Mark):  
+Yeah.
+
+[01:09:48] Art Bell:  
+All right. I'm sorry, I missed your addiction. What was it?
 
 [01:09:52] Caller 14 (Mark):  
 Riding Swiss trains.
@@ -2550,10 +2556,10 @@ Yes.
 About fast radio bursts.
 
 [02:01:01] Art Bell:  
-Bursts? From Australia? Yes.
+Bursts? From Australia?
 
 [02:01:02] Caller 29 (Mike):  
-Yep. This has been debunked already.
+Yes. Yep. This has been debunked already.
 
 [02:01:08] Art Bell:  
 Already.

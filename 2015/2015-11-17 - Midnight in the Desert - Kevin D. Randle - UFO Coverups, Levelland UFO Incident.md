@@ -1093,10 +1093,10 @@ You can check it out.
 Yeah, it's Lucky 43113 on YouTube. If anybody wants to, you know, check out some of my sky watches. But what I wanted to ask the guest was, I always had a thought of why, you know, at least our government, you know, will not disclose anything, and kind of get his opinion.
 
 [01:49:58] Art Bell:  
-Why our government won't disclose anything? Okay.
+Why our government won't disclose anything?
 
 [01:50:01] Caller 5 (William):  
-Main thing is, I don't think they're too concerned, like most people think. You know, public can't handle it or whatever. The main thing I think is, if they disclose that there's any extraterrestrials of any kind, then they'd be giving up kind of their power. You know, they're not quote top dog anymore. There's something else out there that they can't really do anything about.
+Okay. Main thing is, I don't think they're too concerned, like most people think. You know, public can't handle it or whatever. The main thing I think is, if they disclose that there's any extraterrestrials of any kind, then they'd be giving up kind of their power. You know, they're not quote top dog anymore. There's something else out there that they can't really do anything about.
 
 [01:50:22] Art Bell:  
 Well, people have thought that for a long time. In other words, that if our government knows they are there and our government is powerless to do anything about it, then obviously they would not want to admit that to the citizenry that it supposedly serves. Kevin?

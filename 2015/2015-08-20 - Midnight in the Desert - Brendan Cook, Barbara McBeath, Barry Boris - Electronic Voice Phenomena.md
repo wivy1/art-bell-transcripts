@@ -1150,7 +1150,7 @@ Well, it is disembodied for sure, right?
 [00:58:33] Brendan Cook:  
 I know. I was just hoping I could come up with some-
 
-[00:58:35] Art Bell:  
+[00:58:35] Brendan Cook:  
 Some other term
 
 [00:58:36] Brendan Cook:  
