@@ -952,12 +952,13 @@ All right, doctors, hold on. Bottom of the hour, we'll be right back. This is Co
 [01:41:26] Art Bell:  
 Doctors Hugh Ross and Fuz Rana are here from Reasons to Believe.
 
-[01:41:40] Unknown Speaker 1:  
-Never to step
+[01:41:40] Unknown Speaker 1 (recording):  
+Never to step on that line.
 
 [01:41:48] Art Bell:  
-On that line. Good morning, everybody. We'll get back to our guests in one moment. Stay right where you
+Good morning, everybody. We'll get back to our guests in one moment. Stay right where you are.
 
+[01:42:00] Art Bell:  
 Doctors, I'm not going to say this the way she said it, but I was in the other room talking to my wife, and without going in any detail, because it's really not necessary, we have been dealt in our life some really serious tragedies, some of which my audience is aware of, some of which they're not aware of. I mean, really serious, terrible stuff, doctors. And at the same time, we have been dealt some blessings. But really, truly, at both extremes, and so the temptation at times is to think that God doesn't give a damn, that He took the human race and just sort of threw us up in the air, and some of us landed on our head and got concussions. Others died. Some picked themselves up and blasted their brother till they got rich. That there just is no direction to it at all, and sometimes life feels that way.
 
 [01:43:02] Hugh Ross:  

@@ -406,7 +406,10 @@ I'm going to let Richard answer that one.
 Richard.
 
 [00:37:25] Richard C. Hoagland:  
-Well, if you take a a reversal film and you expose it, if the if if the moon was as advertised, all right. Even if you stop the the if you open the lens wide, and you had a time exposure of let's say several seconds, the sky should still be absolutely black. A vacuum is a vacuum is a vacuum. There's supposed to be no air on the moon, you know, except for maybe light scattered in the lens from the surface or the spacesuits, which would cause a kind of a graying out. You know, that sky should be beautiful, velvet black, as black as the blackest night you can imagine.
+Well, if you take a a reversal film and you expose it, if the if if the moon was as advertised, all right. Even if you stop the the if you open the lens wide, and you had a time exposure of let's say several seconds, the sky should still be absolutely black. A vacuum is a vacuum is a vacuum.
+
+[00:37:45] Richard C. Hoagland:  
+There's supposed to be no air on the moon, you know, except for maybe light scattered in the lens from the surface or the spacesuits, which would cause a kind of a graying out. You know, that sky should be beautiful, velvet black, as black as the blackest night you can imagine.
 
 [00:37:59] Art Bell:  
 Yes.
@@ -1026,7 +1029,10 @@ John Holliman is the science reporter, the space reporter for CNN.
 Yes, indeed.
 
 [01:21:48] Richard C. Hoagland:  
-Well, I was at that point feeling a little bit pissed off at CNN because they did not show up. They promised us on the phone they would show up. They did not show up. So I, you know, I pick up the phone and I said to John, "I said, hi, John. I said, Dick Hoagland here. I'm a fan of yours." And he said, "Dick, he says I'm becoming a fan of yours. What in the world is going on? Tell me about these pictures." And we had a conversation. He has agreed that he wants to do a major story on this. He wants to do it while Ken and company are still here in Washington at the Washington bureau.
+Well, I was at that point feeling a little bit pissed off at CNN because they did not show up. They promised us on the phone they would show up. They did not show up. So I, you know, I pick up the phone and I said to John, "I said, hi, John. I said, Dick Hoagland here. I'm a fan of yours." And he said, "Dick, he says I'm becoming a fan of yours. What in the world is going on? Tell me about these pictures."
+
+[01:22:13] Richard C. Hoagland:  
+And we had a conversation. He has agreed that he wants to do a major story on this. He wants to do it while Ken and company are still here in Washington at the Washington bureau.
 
 [01:22:24] Art Bell:  
 Well, sure.

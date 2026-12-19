@@ -1229,7 +1229,7 @@ And there's life because there's no there's well there is no light down there, s
 So if it could happen here, it could happen on another planet with similar volcanic matter, right?
 
 [00:58:18] Richard C. Hoagland:  
-Like the oceans of Europa, which is one of our ideas.
+That's right. Like the oceans of Europa, which is one of our ideas.
 
 [00:58:21] Art Bell:  
 All right, Richard, we're at the half hour mark. Gather yourself, take a good deep breath, and we'll be right back.
@@ -1751,7 +1751,7 @@ Exactly.
 Yeah.
 
 [01:28:35] Richard C. Hoagland:  
-Words above 32 degrees
+In other words, above 32 degrees
 
 [01:28:36] Art Bell:  
 Fahrenheit. Sure. Sure.
