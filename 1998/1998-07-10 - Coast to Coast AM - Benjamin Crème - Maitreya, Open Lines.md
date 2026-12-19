@@ -1742,213 +1742,231 @@ Yeah, it was eerie. In fact.
 Well, I missed it.
 
 [02:09:31] Art Bell:  
-Okay. Well, I appreciate the call. So, tornadoes in Eastern Washington. Tornado warnings. Unbelievable. Unbelievable, and I think that our weather is going to be increasingly unbelievable. We actually have a link now to Benjamin Crème's Maitreya. Actually, I guess not Benjamin Crème's Maitreya, but that who he claims is Maitreya, a photograph. So, if you want to see what Maitreya looks like, now's your chance. Why would anybody run in front of a bull? As I said earlier, perfectly good bull. Why would anybody choose to do that? And the story here about the bull run here in Nevada is that people are going to have to be sober to do it. That seems an unreasonable requirement. West of the Rockies, you're on the air. Hello. Hello. That seems an unreasonable requirement. That's the radio. Well, I'm glad to hear that you have reception. But what you heard there-that crackling sound in that person's radio-that's generally that was a very good example, actually, of AC line interference. You know, you get a little spark over on a pole out there, and that's what it sounds like. That that kind of little crackly sound in the background. Wildcard line, you're on the air. Hi. Hello. Going once, going twice. Yes, you just made it by the skin of your teeth.
+Okay. Well, I appreciate the call. So, tornadoes in Eastern Washington. Tornado warnings. Unbelievable. Unbelievable, and I think that our weather is going to be increasingly unbelievable. We actually have a link now to Benjamin Crème's Maitreya. Actually, I guess not Benjamin Crème's Maitreya, but that who he claims is Maitreya, a photograph. So, if you want to see what Maitreya looks like, now's your chance. Why would anybody run in front of a bull? As I said earlier, perfectly good bull. Why would anybody choose to do that? And the story here about the bull run here in Nevada is that people are going to have to be sober to do it. That seems an unreasonable requirement. West of the Rockies, you're on the air.
 
-[02:11:09] Caller 17 (Tracy):  
-Hello. Hello. This is Tracy calling from Seattle.
+[02:10:31] Caller 17:  
+Hello.
+
+[02:10:33] Art Bell:  
+Hello. That seems an unreasonable requirement. That's the radio. Well, I'm glad to hear that you have reception. But what you heard there-that crackling sound in that person's radio-that's generally that was a very good example, actually, of AC line interference. You know, you get a little spark over on a pole out there, and that's what it sounds like. That that kind of little crackly sound in the background. Wildcard line, you're on the air.
+
+[02:11:02] Caller 18 (Tracy):  
+Hi.
+
+[02:11:04] Art Bell:  
+Hello. Going once, going twice. Yes, you just made it by the skin of your teeth.
+
+[02:11:09] Caller 18 (Tracy):  
+Hello.
+
+[02:11:10] Art Bell:  
+Hello.
+
+[02:11:10] Caller 18 (Tracy):  
+This is Tracy calling from Seattle.
 
 [02:11:12] Art Bell:  
 Hi, Tracy.
 
-[02:11:13] Caller 17 (Tracy):  
+[02:11:13] Caller 18 (Tracy):  
 Hi, and I just wanted to say that the gentleman that was talking about Madame Blavatsky and the Theosophical Society.
 
 [02:11:20] Art Bell:  
 Yes.
 
-[02:11:20] Caller 17 (Tracy):  
+[02:11:20] Caller 18 (Tracy):  
 Well, that publishing company is the one that John Anthony West publishes this Serpent in the Sky.
 
 [02:11:26] Art Bell:  
 Oh, no kidding.
 
-[02:11:27] Caller 17 (Tracy):  
+[02:11:27] Caller 18 (Tracy):  
 And almost all of that and that Graham Hancock speaks about is right up there. I mean, it's all out of the everything that Blavatsky said in her Isis Unveiled book.
 
 [02:11:38] Art Bell:  
 Right up there, huh?
 
-[02:11:39] Caller 17 (Tracy):  
+[02:11:39] Caller 18 (Tracy):  
 Yeah, and he's right about the tornadoes. I'm from up here in Seattle, and that's crazy. We couldn't believe it.
 
 [02:11:45] Art Bell:  
 How frequently do you get tornadoes up there?
 
-[02:11:49] Caller 17 (Tracy):  
+[02:11:49] Caller 18 (Tracy):  
 Never. I looked it up, and there's no history of it.
 
 [02:11:52] Art Bell:  
 At least not until now.
 
-[02:11:54] Caller 17 (Tracy):  
+[02:11:54] Caller 18 (Tracy):  
 They said, "Hey, you know, go to a shelter." Well, we don't build shelters east of, you know.
 
 [02:11:59] Art Bell:  
 That's a very good point. Go to a shelter. Well, what do they mean by go to a shelter?
 
-[02:12:04] Caller 17 (Tracy):  
+[02:12:04] Caller 18 (Tracy):  
 We don't know. That's crazy. That's crazy. So, yeah, grab that Isis Unveiled, and it's not as crazy as it sounds.
 
 [02:12:14] Art Bell:  
 All right. All right. I appreciate it. Take care. And as I said, yes, if Maitreya's coming, why I want to have Maitreya on my program. But he's already been booked by a major network. Darn. Of course, I understand. I guess you know if one of the big three gives you the opportunity, you've got to go that way. But they'll probably chicken out anyway. So maybe we'll get lucky. West of the Rockies. You're on the air. Hello.
 
-[02:12:44] Caller 18 (Scott):  
+[02:12:44] Caller 19 (Scott):  
 Yeah, Art. This is Scott from Denver calling 630 KHOW.
 
 [02:12:47] Art Bell:  
 Yes, of course.
 
-[02:12:48] Caller 18 (Scott):  
+[02:12:48] Caller 19 (Scott):  
 Yeah, I listened to your guest, and
 
 [02:12:51] Art Bell:  
 Sounded just like Malachi Martin, didn't he?
 
-[02:12:53] Caller 18 (Scott):  
+[02:12:53] Caller 19 (Scott):  
 You know, I hope Gary North is listening.
 
 [02:12:56] Art Bell:  
 Did he sound like Malachi Martin?
 
-[02:12:58] Caller 18 (Scott):  
+[02:12:58] Caller 19 (Scott):  
 Yeah, he did.
 
 [02:12:59] Art Bell:  
 Why? Why? What do you hope Gary North is listening?
 
-[02:13:02] Caller 18 (Scott):  
+[02:13:02] Caller 19 (Scott):  
 Well, because he said that he's talking about Japan and how the Asian market went down, and
 
 [02:13:08] Art Bell:  
 Yes,
 
-[02:13:08] Caller 18 (Scott):  
+[02:13:08] Caller 19 (Scott):  
 It affected us. We said the next time the Asian market goes down is when this supposed
 
 [02:13:15] Art Bell:  
 Yeah
 
-[02:13:16] Caller 18 (Scott):  
+[02:13:16] Caller 19 (Scott):  
 Is supposed to come up. Well, as Gary North said, April 1, 1999, is when they hit fiscal year 2000, and of course, what's going to happen to the financial markets?
 
 [02:13:29] Art Bell:  
 I don't know.
 
-[02:13:30] Caller 18 (Scott):  
+[02:13:30] Caller 19 (Scott):  
 Japan's going to freak, and then they're going to start selling the U.S. stuff. We're going to have financial chaos, and then this guy's going to come in, and he did sound awfully socialist to me.
 
 [02:13:41] Art Bell:  
 Yeah, spread the wealth kind of deal. So I agree. All right, thank you very much. It did sound that way, but you know, in a lot of ways, if you read the Bible and if you read about Jesus, you would have to conclude Jesus, at a bare minimum, was a socialist. Somebody called earlier and said libertarian, but actually, his own particular political philosophy would lean towards socialism, certainly. Right, sharing what there is, and that the fat rich guys would have as much chance of going to heaven as pulling the humped camel through the eye of a needle, that kind of thing. Wildcard line, you're on the air. Hello, hello, hello. Going once, going twice, going three times, gone. First time caller line, you're on the air.
 
-[02:14:39] Caller 19 (Casey):  
+[02:14:39] Caller 20 (Casey):  
 Hi, this is Casey calling from Colorado Springs. KVOR Hot Talk 1300.
 
 [02:14:45] Art Bell:  
 That's way to do it. You're going to have to yell. You're not too loud.
 
-[02:14:49] Caller 19 (Casey):  
+[02:14:49] Caller 20 (Casey):  
 Okay. Better. Maybe it's just me, Art, but I think maybe I've just gone too cynical in my old age or something. But I've just never heard of a Messiah always hitting his favorite disciple up for bucks every time he sees him. I mean, is that strange? Is it just me, or you know? I mean.
 
 [02:15:09] Art Bell:  
 Well, it might be just you.
 
-[02:15:11] Caller 19 (Casey):  
+[02:15:11] Caller 20 (Casey):  
 Well, first the old bag lady, you know, he gives him a couple of bucks, and
 
 [02:15:15] Art Bell:  
 Yeah,
 
-[02:15:16] Caller 19 (Casey):  
+[02:15:16] Caller 20 (Casey):  
 You know, I mean, I think it's a little.
 
 [02:15:18] Art Bell:  
 Yeah, I mean, it really is true. I have a hard time with that myself, but you never know. I mean, but I'm with you. I'm kind of cynical about things these days, and I don't embrace anything automatically. And it did seem strange to me. Why would Maitreya be asking for money?
 
-[02:15:37] Caller 19 (Casey):  
+[02:15:37] Caller 20 (Casey):  
 Yeah, you know,
 
 [02:15:39] Art Bell:  
 Maybe.
 
-[02:15:40] Caller 19 (Casey):  
+[02:15:40] Caller 20 (Casey):  
 Well, you know, I mean, yeah, you just you know, thoughts of the Messiah. You know, you think you know he's done all these miracles to prove himself, and
 
 [02:15:48] Art Bell:  
 Well, but to Benjamin Crème, yes, to us, not as of yet.
 
-[02:15:53] Caller 19 (Casey):  
+[02:15:53] Caller 20 (Casey):  
 Right, but you know, he did all the miracles, and then he
 
 [02:15:56] Art Bell:  
 And I don't mean to put down miracles, but you know something, Benjamin quoted a big thing about. Well, I'm sure you heard it about milk or something.
 
-[02:16:04] Caller 19 (Casey):  
+[02:16:04] Caller 20 (Casey):  
 Right, right.
 
 [02:16:04] Art Bell:  
 Now, I know this is impertinent, but I require advance notice of a miracle, and then if it happens, boy, you've got my attention.
 
-[02:16:14] Caller 19 (Casey):  
+[02:16:14] Caller 20 (Casey):  
 Well, you know, I mean, you know, I figure, you know, if he can, you know, cause, you know, idols to slurp up milk and what have you, that he should be able to, you know, support himself without, you know, hitting people up for a couple of dollars. I mean, it just doesn't make any sense. I don't, you know, Mike, you know, I'm kind of putting my money on, you know, Christ being on Mars and now contacting Richard C. Hoagland. I think that's probably just as insane as anything else.
 
 [02:16:40] Art Bell:  
 All right, thank you very much. Richard thus far has not made that claim, and if he's here on Earth, he might be on Mars as well, but well said. I don't see anything burning up in here yet. So, east of the Rockies, you're on the air. Hello.
 
-[02:17:04] Caller 20 (321):  
+[02:17:04] Caller 21 (321):  
 Hey, Art. This is 321 in Peoria, going north. 321. Yeah, it's good enough for you, right?
 
 [02:17:11] Art Bell:  
 Kind of an unusual handle.
 
-[02:17:12] Caller 20 (321):  
+[02:17:12] Caller 21 (321):  
 Yeah. Okay. Three things. Let me get them all in, please.
 
 [02:17:15] Art Bell:  
 Three, huh?
 
-[02:17:16] Caller 20 (321):  
+[02:17:16] Caller 21 (321):  
 Yeah. All right. First of all, Jesus did not have a political philosophy. You know anything?
 
 [02:17:21] Art Bell:  
 Well, I know, but we're imagining if he were here today, what it would be by contemporary standards.
 
-[02:17:26] Caller 20 (321):  
+[02:17:26] Caller 21 (321):  
 I think he'd know the right way, which would be libertarianism. So, you know, that's my vote. All right. All right. After that, Blavatsky and the Theosophical Society.
 
 [02:17:37] Art Bell:  
 Yes.
 
-[02:17:37] Caller 20 (321):  
+[02:17:37] Caller 21 (321):  
 You need to research that, and then from there, I'd actually go on to Aleister Crowley and Thelema. Okay, the third thing, I forgot.
 
 [02:17:50] Art Bell:  
 Well, that's because that's what happens when you snap your fingers.
 
-[02:17:56] Caller 20 (321):  
+[02:17:56] Caller 21 (321):  
 Yeah.
 
 [02:17:56] Art Bell:  
 You forget.
 
-[02:17:57] Caller 20 (321):  
+[02:17:57] Caller 21 (321):  
 All right. Well, I'll catch you next time.
 
 [02:17:59] Art Bell:  
 All right. Take care. I mean, you call up and say, "Art, three things. You got to let me on. I got to go. Hold on." And then he forgets number three. International line, you're on the air.
 
-[02:18:11] Caller 21 (Eric):  
+[02:18:11] Caller 22 (Eric):  
 Hi, Art. This is Eric calling from Amsterdam in the Netherlands.
 
 [02:18:15] Art Bell:  
 Oh, Eric, welcome to the program.
 
-[02:18:18] Caller 21 (Eric):  
+[02:18:18] Caller 22 (Eric):  
 I'm calling to announce the unfortunate visit of Barry McCaffrey to Europe, and he's apparently starting to spread a whole bunch of lies. And the Netherlands ambassador-just the most recent news over the top of the hour-the reports that the Netherlands ambassador is very irked that Barry McCaffrey would have said that the Netherlands drug policy is a total failure, an unmitigated disaster. I believe is the quote.
 
 [02:18:55] Art Bell:  
 Well, look, I really need to speak more to you. So my bosses love it when I do this. I'm coming up on a break. Can you afford to hold on?
 
-[02:19:04] Caller 21 (Eric):  
+[02:19:04] Caller 22 (Eric):  
 I can.
 
 [02:19:05] Art Bell:  
@@ -1960,433 +1978,433 @@ Well, the callers are correct. Here it is. It was a. It's expired now, I guess, 
 [02:23:59] Art Bell:  
 Here's a very mean fax from Carl. Carl says he—meaning Benjamin Creme—said that Maitreya does not intend to violate our free will. Therefore, he will only appear on major media when invited. Creme said that at least said it at least twice. Yet you keep asking the same question, Art. Why do you act like a dummy sometimes? Well, I guess I'm trying to wheedle, you know, the opportunity to have him here on my program. Now I said that several times too, Carl, but you didn't hear that, huh? I'm really waiting now for high definition television. I will probably be one of the maniacs who will go and buy it very early. I've been waiting years for it. In fact, I'm dying to see it. I saw it once many years ago at Disneyland. I think it was Disneyland. They had a demonstration. Was it Disneyland? Somewhere. No, it was a trade show in Las Vegas, and I saw high-definition television, eleven hundred and some odd lines. Ooh, it was really good. West of the Rockies, you're on the air. Hi. Hello.
 
-[02:25:08] Caller 22 (Jeff):  
+[02:25:08] Caller 23 (Jeff):  
 Hello.
 
 [02:25:09] Art Bell:  
 Hello.
 
-[02:25:10] Caller 22 (Jeff):  
+[02:25:10] Caller 23 (Jeff):  
 Who is this?
 
 [02:25:11] Art Bell:  
 Ah, who are who you were expecting when you dialed?
 
-[02:25:15] Caller 22 (Jeff):  
+[02:25:15] Caller 23 (Jeff):  
 Was this ours?
 
 [02:25:16] Art Bell:  
 Bingo.
 
-[02:25:17] Caller 22 (Jeff):  
+[02:25:17] Caller 23 (Jeff):  
 Oh, sorry, Hein. You just kind of threw me off.
 
 [02:25:19] Art Bell:  
 Why? Why would I throw you off? I mean, you dialed my number.
 
-[02:25:23] Caller 22 (Jeff):  
+[02:25:23] Caller 23 (Jeff):  
 Yeah, I had a delay on the radio.
 
 [02:25:24] Art Bell:  
 Then I said something approximating, "Hi, you're on the air." That has meaning.
 
-[02:25:29] Caller 22 (Jeff):  
+[02:25:29] Caller 23 (Jeff):  
 I guess that was stupid.
 
 [02:25:31] Art Bell:  
 Anyway, what's up?
 
-[02:25:32] Caller 22 (Jeff):  
+[02:25:32] Caller 23 (Jeff):  
 Hey, Art, did I get you right about a was it a six ton air conditioner?
 
 [02:25:37] Art Bell:  
 Five.
 
-[02:25:38] Caller 22 (Jeff):  
+[02:25:38] Caller 23 (Jeff):  
 Five ton.
 
 [02:25:38] Art Bell:  
 Yeah, five.
 
-[02:25:39] Caller 22 (Jeff):  
+[02:25:39] Caller 23 (Jeff):  
 Wow, that's incredible.
 
 [02:25:40] Art Bell:  
 Well, you know where I live, right?
 
-[02:25:42] Caller 22 (Jeff):  
+[02:25:42] Caller 23 (Jeff):  
 Yeah, out there.
 
 [02:25:43] Art Bell:  
 It gets real hot here.
 
-[02:25:44] Caller 22 (Jeff):  
+[02:25:44] Caller 23 (Jeff):  
 Oh, I bet. Holy smoke!
 
 [02:25:46] Art Bell:  
 It was like the nightmare on Elm Street, though. I mean, it's like they put in one part, and then they had to put in another part, then they had to put in another part to count, you know, to allow for that. So anyway.
 
-[02:25:58] Caller 22 (Jeff):  
+[02:25:58] Caller 23 (Jeff):  
 Hey, I'm Jeff from Roseburg, Oregon.
 
 [02:26:00] Art Bell:  
 Yes.
 
-[02:26:01] Caller 22 (Jeff):  
+[02:26:01] Caller 23 (Jeff):  
 KTBR.
 
 [02:26:02] Art Bell:  
 Yes.
 
-[02:26:02] Caller 22 (Jeff):  
+[02:26:02] Caller 23 (Jeff):  
 Anyways.
 
 [02:26:04] Art Bell:  
 By the way, I should tell the audience I meant to go back to the fellow in. We lost the connection with Amsterdam. I'm sorry to say, go back to that guy, but he's gone.
 
-[02:26:13] Caller 22 (Jeff):  
+[02:26:13] Caller 23 (Jeff):  
 Hey. Know, out here in Oregon, I'm used to the green trees and all that. And where you live, you're living out in the desert like that.
 
 [02:26:21] Art Bell:  
 That's right.
 
-[02:26:21] Caller 22 (Jeff):  
+[02:26:21] Caller 23 (Jeff):  
 Do I picture a lot of sand and, you know, tumbleweed or?
 
 [02:26:25] Art Bell:  
 Yeah. Oh yeah, we have tumbleweeds. Yes.
 
-[02:26:28] Caller 22 (Jeff):  
+[02:26:28] Caller 23 (Jeff):  
 How's your front yard like? Is it just full of sand with tumbleweed in it or?
 
 [02:26:31] Art Bell:  
 Well, not sand exactly. It's more like clay and some sand and dirt and yeah, tumbleweeds and cactus and wow, you know, it's like the real desert.
 
-[02:26:48] Caller 22 (Jeff):  
+[02:26:48] Caller 23 (Jeff):  
 The real desert, huh? Yeah. That's interesting. Well, I got no not much to say. I just enjoy the show, and we'll catch you later.
 
 [02:26:55] Art Bell:  
 All right, take care. If the gentleman from Amsterdam would be so kind as to call us back. It's toll free. That happens a lot of times. I'm not exactly sure why. You go into a period of silence during a break in an international call, and you get a disconnect for whatever reason. It may be they do that automatically on international calls. I don't know. Let's see. Oh, with regard to the cruise, here's somebody writing. This is the euthanasia cruise. "Good morning, Art. Hey, what's the big deal? I, like many others, will take my mother-in-law along with me. A good time for all out at sea. Dave in Chicago." I don't know, Dave. The whole idea of a euthanasia cruise. Do you think? Now I've been on a lot of cruises. Do you think that there would be the tooting of the boat's whistle and people would throw confetti and stuff when they leave? Even more confetti or no confetti? Or maybe they'd throw something else more appropriate. To anyway, west of the Rockies, you're on the air.
 
-[02:28:11] Caller 23 (Hans):  
+[02:28:11] Caller 24 (Hans):  
 Yeah, Mr. Bell.
 
 [02:28:12] Art Bell:  
 Yes,
 
-[02:28:13] Caller 23 (Hans):  
+[02:28:13] Caller 24 (Hans):  
 Hans in Seattle.
 
 [02:28:14] Art Bell:  
 Can you hold on a second, because my international lines ring. It might be the guy in Amsterdam.
 
-[02:28:18] Caller 23 (Hans):  
+[02:28:18] Caller 24 (Hans):  
 Sure.
 
 [02:28:18] Art Bell:  
 All right, hold on. Let me just check. Hello there, you're on the air. Where are you calling from, please?
 
-[02:28:23] Caller 21 (Eric):  
+[02:28:23] Caller 22 (Eric):  
 This is Eric again from Amsterdam.
 
 [02:28:25] Art Bell:  
 Oh, I'm so glad you made it back in.
 
-[02:28:28] Caller 21 (Eric):  
+[02:28:28] Caller 22 (Eric):  
 So am I. You went to me and it just went click and I went oh no.
 
 [02:28:32] Art Bell:  
 Yeah, that kind of stuff happens. All right. Now, first of all, aside from the fact that McCaffrey's over there causing trouble, what is the general situation now in Amsterdam? Tell us the truth.
 
-[02:28:45] Caller 21 (Eric):  
+[02:28:45] Caller 22 (Eric):  
 Okay, I will give you the truth in five paragraphs of my own writing. How about that?
 
 [02:28:50] Art Bell:  
 Well, well,
 
-[02:28:51] Caller 21 (Eric):  
+[02:28:51] Caller 22 (Eric):  
 It's quite frankly, I know what you I know what you mean about people reading stuff over the air. Yeah. Trust me on this one, Art.
 
 [02:29:01] Art Bell:  
 All right. Well, here's the deal.
 
-[02:29:03] Caller 21 (Eric):  
+[02:29:03] Caller 22 (Eric):  
 Interrupt me.
 
 [02:29:05] Art Bell:  
 Yeah. Here's the deal. Now, when I first did nighttime talk radio, my boss said, "Okay, I'll put you out there, but if it doesn't work, the big hook is going to come along and yank you out."
 
-[02:29:14] Caller 21 (Eric):  
+[02:29:14] Caller 22 (Eric):  
 That's fine.
 
 [02:29:15] Art Bell:  
 Okay, so under that principle, I'll allow you to go ahead.
 
-[02:29:18] Caller 21 (Eric):  
+[02:29:18] Caller 22 (Eric):  
 Okay, due to the elegance with which the Dutch system of proportional representation and the generally much more civilized nature of political debate and political process in the Netherlands, the Dutch have been able to partially rid themselves of the yoke of prohibition, albeit under increasingly fierce and vitriolic international bitching, fuming, sniping, name calling, threats of impending doom, and abrogation of international treaty obligations, particularly on the part of France, Britain, and the United States. Personal possession and use of drugs, both hard and soft, are entirely legal. The open sale of marijuana, hashish, magic mushrooms, the entire range of ephedrine and pseudoephedrine products, often termed "smart drugs," and all other substances not appearing on the list of officially banned substances, like cocaine, heroin, and methamphetamine, is officially tolerated under the Dutch policy.
 
 [02:30:19] Art Bell:  
 Right.
 
-[02:30:20] Caller 21 (Eric):  
+[02:30:20] Caller 22 (Eric):  
 The results have been spectacular. Now, since research in the U.S. is forbidden entirely, there is nothing relevant that exists there. However, the same is not the case for the Netherlands.
 
 [02:30:33] Art Bell:  
 Well, what is McCaffrey over there saying? I mean, what is he saying it's a failure?
 
-[02:30:37] Caller 21 (Eric):  
+[02:30:37] Caller 22 (Eric):  
 He said as of the top of the hour, the America Online is where I got it from.
 
 [02:30:44] Art Bell:  
 Yeah,
 
-[02:30:44] Caller 21 (Eric):  
+[02:30:44] Caller 22 (Eric):  
 That it's been an unmitigated disaster.
 
 [02:30:47] Art Bell:  
 Well, did he quote statistics?
 
-[02:30:49] Caller 21 (Eric):  
+[02:30:49] Caller 22 (Eric):  
 He did not. And the Dutch ambassador to the United States is properly quoted as saying he is confounded and amazed because now a couple of buttes from the official documentation of the Netherlands drug policy, published jointly by the Netherlands Ministry of Health and Justice, updated regularly and entitled appropriately, the drug policy of the Netherlands will elegantly dash some of the pervasive lies which masquerade as common sense on this issue. Those lies which Barry McCaffrey is coming to Europe with in his suitcase, first marijuana. In the absence of the silliness of prohibition, marijuana's appeal and pathology is as follows: Use begins in the late teen years, 17 to 18.
 
 [02:31:39] Art Bell:  
 No, well, look, you don't need to go. You don't need to go through all this. I know about.
 
-[02:31:42] Caller 21 (Eric):  
+[02:31:42] Caller 22 (Eric):  
 No, it's one more sentence.
 
 [02:31:43] Art Bell:  
 One more sentence.
 
-[02:31:44] Caller 21 (Eric):  
+[02:31:44] Caller 22 (Eric):  
 The appeal of the drug peaks at age 23, and its use disappears entirely after, nearly entirely after age 30. Now, can you imagine trying to tell that to the Partnership for a Drug-Free America?
 
 [02:31:58] Art Bell:  
 No.
 
-[02:31:59] Caller 21 (Eric):  
+[02:31:59] Caller 22 (Eric):  
 Okay. Now, further, cocaine use. The research in the Netherlands shows does not yield negative sociological, physiological, or psychological results until its use exceeds two and a half grams per week.
 
 [02:32:14] Art Bell:  
 Well, yeah, but it does. Basically,
 
-[02:32:16] Caller 21 (Eric):  
+[02:32:16] Caller 22 (Eric):  
 I'm sorry. The research is here.
 
 [02:32:20] Art Bell:  
 Well, all right, fine, but I just happen to disagree with that too. I think that's a bunch of crap.
 
-[02:32:25] Caller 21 (Eric):  
+[02:32:25] Caller 22 (Eric):  
 Let's come up with the figures. Come up with the figures. All right, I have quoted for you my source, and you come up with.
 
 [02:32:33] Art Bell:  
 All right, look. Let me tell you. So hold it now, now, now. Pause now. Let me say something. All right, I'll let you traddle on there. Look, cocaine is a drug that, in order to, unlike marijuana, in order to achieve the same level of high, requires increased dosage. There's no question about that. No, there's no question about it.
 
-[02:32:57] Caller 21 (Eric):  
+[02:32:57] Caller 22 (Eric):  
 There is a question about
 
 [02:32:58] Art Bell:  
 No, there isn't. You build no, you build a tolerance to it.
 
-[02:33:01] Caller 21 (Eric):  
+[02:33:01] Caller 22 (Eric):  
 You are proceeding from assumptions which are flawed.
 
 [02:33:05] Art Bell:  
 No, they're not.
 
-[02:33:06] Caller 21 (Eric):  
+[02:33:06] Caller 22 (Eric):  
 Yes, they are. They are not because there are no because the base assumptions the you are proceeding from what you think is common sense, but your common sense is a pervasive a fabric of lies. And
 
 [02:33:25] Art Bell:  
 No, no, no. All right, see that's all right. Thanks. That's where you and I part company big time. There may be a lot of lies and untruths told about marijuana, but the fact that to achieve the same level of high requires a continued and greater use in an amount of cocaine is a general truth, so I'm sorry, I disagree with that completely. I think cocaine is an extremely dangerous drug, extremely dangerous, extremely addictive, and ruins lives, not just because it's illegal, but because it really is a very damaging drug. I believe that, and when you try and lump marijuana in with cocaine, you do irreparable damage to any possibility of a rational drug policy in this country. I don't give a damn what they're doing there. West of the Rockies, you're on the air.
 
-[02:34:23] Caller 23 (Hans):  
+[02:34:23] Caller 24 (Hans):  
 Ah, hello, Art.
 
 [02:34:24] Art Bell:  
 Thank you for waiting.
 
-[02:34:25] Caller 23 (Hans):  
+[02:34:25] Caller 24 (Hans):  
 Not a problem. Not a problem. This is Hans in Seattle, where we listen to you on KOMO 1000 AM.
 
 [02:34:30] Art Bell:  
 That would be tornado country.
 
-[02:34:32] Caller 23 (Hans):  
+[02:34:32] Caller 24 (Hans):  
 Well, yes, which is why I'm calling, actually.
 
 [02:34:36] Art Bell:  
 Really?
 
-[02:34:36] Caller 23 (Hans):  
+[02:34:36] Caller 24 (Hans):  
 Really?
 
 [02:34:37] Art Bell:  
 Do you have a basement?
 
-[02:34:38] Caller 23 (Hans):  
+[02:34:38] Caller 24 (Hans):  
 Do I have a base? Yes, I do, as a matter of fact.
 
 [02:34:40] Art Bell:  
 You do.
 
-[02:34:40] Caller 23 (Hans):  
+[02:34:40] Caller 24 (Hans):  
 And a little small room in the basement.
 
 [02:34:42] Art Bell:  
 Do most people have basements?
 
-[02:34:44] Caller 23 (Hans):  
+[02:34:44] Caller 24 (Hans):  
 I would say probably most people here have basements.
 
 [02:34:47] Art Bell:  
 Really?
 
-[02:34:47] Caller 23 (Hans):  
+[02:34:47] Caller 24 (Hans):  
 Yeah, I am. Every house that I have ever been in, which has of course been three, at least the older ones have basements because it was the style. You know, the basement was the thing to do.
 
 [02:34:58] Art Bell:  
 Here we don't have them. They don't just go to the basement.
 
-[02:35:01] Caller 23 (Hans):  
+[02:35:01] Caller 24 (Hans):  
 You go dig into clay. You know, you don't like the people out there. Don't like to do that.
 
 [02:35:06] Art Bell:  
 Well, we have clay on top, but then we have caliche. Do you know what caliche is?
 
-[02:35:09] Caller 23 (Hans):  
+[02:35:09] Caller 24 (Hans):  
 I have. I'm not a geologist or anything.
 
 [02:35:12] Art Bell:  
 Caliche is like steel. I mean, it's really just like steel.
 
-[02:35:16] Caller 23 (Hans):  
+[02:35:16] Caller 24 (Hans):  
 Which is why you guys do a lot of flooding and that sort of thing. Water doesn't go in, and digging into it is a pain, if nothing else. I wanted to call you, though. You had a woman on before you went to the break that was from this area and was saying that we never have earthquakes, tornadoes here. Yeah. And she is actually very wrong. We have in the past.
 
 [02:35:38] Art Bell:  
 You're not exactly what I would call Tornado Alley.
 
-[02:35:40] Caller 23 (Hans):  
+[02:35:40] Caller 24 (Hans):  
 No, no, we're not, and I will agree that they're very rare, but they do happen. In the past four years, I believe we have had four tornadoes somewhere, give or take. We had two of them about two years ago. One of them touched down in a motor home, mobile park, of course.
 
 [02:35:59] Art Bell:  
 Of course.
 
-[02:35:59] Caller 23 (Hans):  
+[02:35:59] Caller 24 (Hans):  
 Another one was up in Enumclaw. It didn't actually touch down, but the funnel appeared and then went away. And I believe it was last year or the year before we had a tornado that touched down in Tacoma and took off a chunk of a church before it went away.
 
 [02:36:14] Art Bell:  
 Some guy sent me something really cool that I put on the website. It was called a mobile home tornado escape pod, and it was a thing where if you get a warning and you get a message like that to go to your basement, of course there isn't one. So what happens is the guy in his easy chair with a supply of beer and television, you just push a button, it all descends down below ground until safe.
 
-[02:36:37] Caller 23 (Hans):  
+[02:36:37] Caller 24 (Hans):  
 Cool. I was. We had a on the Northwest News Channel. They had a thing on tornadoes in this area, and one of the supposed experts on it was saying that recently we have had an increase in tornado sightings, and according to their studies, it is because we have had more people. A lot of the tornadoes, he says, that occur.
 
 [02:37:01] Art Bell:  
 Oh no, I don't know about that.
 
-[02:37:02] Caller 23 (Hans):  
+[02:37:02] Caller 24 (Hans):  
 No, this is what he said. I don't know. I mean, I know back in 1965, the year I was born, in November,
 
 [02:37:10] Art Bell:  
 There are more. There are more tornadoes because there are more people.
 
-[02:37:13] Caller 23 (Hans):  
+[02:37:13] Caller 24 (Hans):  
 No, no, no, no, not because there are more people, but they're
 
 [02:37:15] Art Bell:  
 Being noticed
 
-[02:37:16] Caller 23 (Hans):  
+[02:37:16] Caller 24 (Hans):  
 Because there are more people.
 
 [02:37:17] Art Bell:  
 Oh, I see.
 
-[02:37:18] Caller 23 (Hans):  
+[02:37:18] Caller 24 (Hans):  
 You know, the people are beginning to move out into the country, into the areas where people didn't used to live.
 
 [02:37:22] Art Bell:  
 Yeah, that might be an argument that holds water.
 
-[02:37:24] Caller 23 (Hans):  
+[02:37:24] Caller 24 (Hans):  
 I mean, we had a tornado in 1965 that went up about four miles in Tacoma, started in a park, knocked down hundred-year-old trees. Actually, went between the house that my parents were in and I was in, and our neighbor's house, right between the two of them, and over the little rise and went away. So, I mean, we have tornadoes here. Rarely, yes. Never, no. We have them here.
 
 [02:37:48] Art Bell:  
 I have another theory.
 
-[02:37:51] Caller 23 (Hans):  
+[02:37:51] Caller 24 (Hans):  
 Okay.
 
 [02:37:51] Art Bell:  
 It's because of the proliferation of mobile homes. You know, I think some sort of magnetic thing that happens when you get a bunch of mobile homes together, it creates some sort of
 
-[02:38:02] Caller 23 (Hans):  
+[02:38:02] Caller 24 (Hans):  
 That's right
 
 [02:38:03] Art Bell:  
 Field and vortex. That's right. So why is it not equally reasonable to say it's the proliferation of mobile homes? More mobile homes, more tornadoes.
 
-[02:38:11] Caller 23 (Hans):  
+[02:38:11] Caller 24 (Hans):  
 No, that's a good enough reason for me.
 
 [02:38:14] Art Bell:  
 All right, sir.
 
-[02:38:15] Caller 23 (Hans):  
+[02:38:15] Caller 24 (Hans):  
 I'm not going to go into a mobile home.
 
 [02:38:17] Art Bell:  
 All right, I appreciate the call. Thank you. Prejudice sucker. East of the Rockies, you're on the air.
 
-[02:38:23] Caller 24 (Alan):  
+[02:38:23] Caller 25 (Alan):  
 How are you doing, Art? This is Alan from Pennsylvania.
 
 [02:38:30] Art Bell:  
 Where in PA?
 
-[02:38:31] Caller 24 (Alan):  
+[02:38:31] Caller 25 (Alan):  
 I am in the Philadelphia area.
 
 [02:38:33] Art Bell:  
 Philadelphia area, all right.
 
-[02:38:35] Caller 24 (Alan):  
+[02:38:35] Caller 25 (Alan):  
 Linda Howe country.
 
 [02:38:36] Art Bell:  
 Linda Howe, Linda Moulton Howe country, yeah. Yes. All right.
 
-[02:38:39] Caller 24 (Alan):  
+[02:38:39] Caller 25 (Alan):  
 And the other night, a gentleman called in.
 
 [02:38:43] Art Bell:  
 Gotta work fast. We're at a break. Okay.
 
-[02:38:45] Caller 24 (Alan):  
+[02:38:45] Caller 25 (Alan):  
 And he mentioned a man by the name of Alex Collier.
 
 [02:38:48] Art Bell:  
 Oh, sure. I've interviewed out. Oh no, I haven't.
 
-[02:38:50] Caller 24 (Alan):  
+[02:38:50] Caller 25 (Alan):  
 No, that's right. You thought it was somebody else.
 
 [02:38:53] Art Bell:  
 That's right. Another Collier.
 
-[02:38:55] Caller 24 (Alan):  
+[02:38:55] Caller 25 (Alan):  
 Check the guy out on the website.
 
 [02:38:58] Art Bell:  
 Wild stuff.
 
-[02:38:59] Caller 24 (Alan):  
+[02:38:59] Caller 25 (Alan):  
 Absolutely wild stuff would be perfect for a Coast to Coast and Dreamland.
 
 [02:39:04] Art Bell:  
 All right, I'm up for it. You know me, I'll do anything. Yeah, that's right. Get him in. Yeah, I'll do it.
 
-[02:39:12] Caller 24 (Alan):  
+[02:39:12] Caller 25 (Alan):  
 So you should check him out.
 
 [02:39:13] Art Bell:  
@@ -2395,511 +2413,511 @@ All right. Okay. Appreciated. Take care. Maybe somebody out there has got a cont
 [02:42:02] Art Bell:  
 I'm intrigued. Remember, Day of the Dead was it Night of the Dead, Day of the Dead, The Walking Dead, something? Dead have been known to make calls, and so I could have a deadline, couldn't I? It's worse than thought. Well, here's another fax from Joe in Worcester, Mass. Art, first off, I agree with the lady who called tonight regarding your guest having to give money to this messiah wherever he meets him. What's up with that? Secondly, why was your guest chosen to have this revealed to him rather than say you or I? Well, I don't know about that. Finally, I have viewed the picture of the Messiah through the link on your website, and it didn't do a lot for me. Actually, it looks kind of like Saddam Hussein. Well, I don't know, not that much like Saddam actually, but same genre. I would agree with that. All right, here is the story about McCaffrey. So the caller was correct. The Dutch caller was correct. The Clinton administration's drug czar raised the ire of the Dutch ambassador by criticizing the Netherlands' permissive drug laws. Retired General Barry McCaffrey, who was traveling to Europe today on a fact-finding tour, said the Netherlands' policy of letting its citizens use marijuana and other soft drugs for therapeutic and recreational purposes was, quote, an unmitigated disaster. Disaster. End quote. The Dutch ambassador to the U.S. said he was, quote, confounded and dismayed. End quote by McCaffrey's description of the Netherlands' drug policy. He said that on CNN's TalkBack Live. Well, again, you see in this story, it says nothing about cocaine. It is. It was my understanding. It was the soft drugs that were available, marijuana, so-called soft drugs, magic mushrooms, various things of that in that particular line, but not cocaine. So, what do I know? I'm here. He's there. I didn't think they made cocaine available. I still don't believe that, but I could be wrong. What I also believe is that cocaine requires increasing dosages to reach the same level of whatever it is you get when you do it. West of the Rockies, you're on the air. Hello.
 
-[02:44:38] Caller 25 (Joseph):  
+[02:44:38] Caller 26 (Joseph):  
 Hello.
 
 [02:44:40] Art Bell:  
 Hello.
 
-[02:44:41] Caller 25 (Joseph):  
+[02:44:41] Caller 26 (Joseph):  
 Is this Art Bell?
 
 [02:44:43] Art Bell:  
 What would be your best guess?
 
-[02:44:48] Caller 25 (Joseph):  
+[02:44:48] Caller 26 (Joseph):  
 Yeah. Yeah. Yeah. Yeah. Oh, that's pretty cool. Yeah. Well, how's it going?
 
 [02:44:58] Art Bell:  
 Well, it appears to be going all right.
 
-[02:45:01] Caller 25 (Joseph):  
+[02:45:01] Caller 26 (Joseph):  
 Yeah, this is Joseph over in Perris, California.
 
 [02:45:04] Art Bell:  
 Perris.
 
-[02:45:05] Caller 25 (Joseph):  
+[02:45:05] Caller 26 (Joseph):  
 Yeah, near Riverside. Okay. Just like to say that you got a great show going. I was thinking about going to do that stuff, you know, going to radio and stuff like that, trying to be, you know, kind of cool like you and stuff.
 
 [02:45:22] Art Bell:  
 You mean you want to be a talk show host?
 
-[02:45:24] Caller 25 (Joseph):  
+[02:45:24] Caller 26 (Joseph):  
 Yeah.
 
 [02:45:26] Art Bell:  
 Well, why?
 
-[02:45:29] Caller 25 (Joseph):  
+[02:45:29] Caller 26 (Joseph):  
 Because seems like you're making a lot of money and stuff, going on all these cruises and trips, you know, to France and Egypt and all that stuff.
 
 [02:45:39] Art Bell:  
 So that's why you would want to do it.
 
-[02:45:41] Caller 25 (Joseph):  
+[02:45:41] Caller 26 (Joseph):  
 Yeah,
 
 [02:45:42] Art Bell:  
 But see, you've got your priorities mixed up. You're seeking the rewards before you dive into the meat of the job. I mean, it's like you've got to want to be a talk show host to be a talk show host, and then if the rest of it comes. You see what I mean?
 
-[02:45:59] Caller 25 (Joseph):  
+[02:45:59] Caller 26 (Joseph):  
 Yeah,
 
 [02:45:59] Art Bell:  
 Yeah. See, you're part of the American instant gratification generation.
 
-[02:46:05] Caller 25 (Joseph):  
+[02:46:05] Caller 26 (Joseph):  
 Huh? Huh? Well, what does that mean?
 
 [02:46:07] Art Bell:  
 Well, all right, I'll try and explain. And there's another reason why you're not eligible yet to be a talk show host. What it means is, I ask you, why do you want to be a talk host? And you tell me, well, because I want to go on cruises and go to Paris and stuff like that. And what I'm trying to explain is that that is not exactly the way it works. First, you should want to be a talk show host, so that because for the pure joy of the job, of doing, of entering that career, of doing that work, and then, if you are successful, things like cruises and trips to Paris can be yours. But in the meantime, you're part of the instant gratification generation in the sense that you want to go to Paris, but, and that's your primary goal. That's sort of a benefit, a side benefit of it. It's not anyway. Wildcard line, you're on the air. Hello.
 
-[02:47:05] Caller 26 (Mitch):  
+[02:47:05] Caller 27 (Mitch):  
 Hi, Art.
 
 [02:47:06] Art Bell:  
 Hi.
 
-[02:47:06] Caller 26 (Mitch):  
+[02:47:06] Caller 27 (Mitch):  
 How are you?
 
 [02:47:07] Art Bell:  
 Fine.
 
-[02:47:08] Caller 26 (Mitch):  
+[02:47:08] Caller 27 (Mitch):  
 My name's Mitch. I'm from Windsor, California.
 
 [02:47:11] Art Bell:  
 Yes, sir.
 
-[02:47:11] Caller 26 (Mitch):  
+[02:47:11] Caller 27 (Mitch):  
 Land of KSRO.
 
 [02:47:13] Art Bell:  
 Ah, indeed.
 
-[02:47:14] Caller 26 (Mitch):  
+[02:47:14] Caller 27 (Mitch):  
 Also, a ham operator. I won't give my call sign.
 
 [02:47:17] Art Bell:  
 Thank you. That's a no-no.
 
-[02:47:20] Caller 26 (Mitch):  
+[02:47:20] Caller 27 (Mitch):  
 Just want to let you know that my mother and I both enjoy your show and listen to you for years.
 
 [02:47:24] Art Bell:  
 Thank you.
 
-[02:47:24] Caller 26 (Mitch):  
+[02:47:24] Caller 27 (Mitch):  
 I'm a first-time caller. First, I kind of had a. I wanted to ask you your at least your opinion on it.
 
 [02:47:34] Art Bell:  
 All right.
 
-[02:47:34] Caller 26 (Mitch):  
+[02:47:34] Caller 27 (Mitch):  
 Was the fact that our fearless leader, Mr. Clinton, when he went to Red China, I feel as though he had ulterior motives other than going over there.
 
 [02:47:47] Art Bell:  
 What do you think his motives were?
 
-[02:47:50] Caller 26 (Mitch):  
+[02:47:50] Caller 27 (Mitch):  
 Well, I don't know if you listen to Mike Savage or Savage Nation.
 
 [02:47:56] Art Bell:  
 No.
 
-[02:47:57] Caller 26 (Mitch):  
+[02:47:57] Caller 27 (Mitch):  
 They had a little insight. He plays on KSFO.
 
 [02:48:00] Art Bell:  
 Right, I know of him, but I, you know, I don't receive KSFO here, so I can't hear him.
 
-[02:48:05] Caller 26 (Mitch):  
+[02:48:05] Caller 27 (Mitch):  
 Right. Okay. Well, I kind of, I mean, I'm not the paranoid type, and I'll get to my point. Is that I think he went over there and to get the officers of the communistic China to get onto our battleships for eventually what might be a one world government.
 
 [02:48:32] Art Bell:  
 Huh?
 
-[02:48:33] Caller 26 (Mitch):  
+[02:48:33] Caller 27 (Mitch):  
 You can call me paranoid.
 
 [02:48:35] Art Bell:  
 Okay. Pretty paranoid, sir.
 
-[02:48:37] Caller 26 (Mitch):  
+[02:48:37] Caller 27 (Mitch):  
 Huh?
 
 [02:48:37] Art Bell:  
 You're pretty paranoid.
 
-[02:48:38] Caller 26 (Mitch):  
+[02:48:38] Caller 27 (Mitch):  
 Well, yeah. I mean, I pretty much keep an open mind to it. Just wondering what you thought about his visit over in China, and what his real motives were.
 
 [02:48:48] Art Bell:  
 Well, you know, actually, in a lot of ways, I thought it came off pretty well. Publicly, I expected it to be a big disaster.
 
-[02:48:58] Caller 26 (Mitch):  
+[02:48:58] Caller 27 (Mitch):  
 Right.
 
 [02:48:59] Art Bell:  
 It really wasn't. Okay. At least as far as I can see, I you know I was in Paris when he was in Tiananmen Square, and I got to see it.
 
-[02:49:08] Caller 26 (Mitch):  
+[02:49:08] Caller 27 (Mitch):  
 What was that like, being there in Tiananmen Square?
 
 [02:49:12] Art Bell:  
 Well, I have not. I have not been in Tiananmen Square, sir. I said the president was in Tiananmen Square. I've been in Communist China.
 
-[02:49:20] Caller 26 (Mitch):  
+[02:49:20] Caller 27 (Mitch):  
 Okay.
 
 [02:49:20] Art Bell:  
 But not Tiananmen Square.
 
-[02:49:22] Caller 26 (Mitch):  
+[02:49:22] Caller 27 (Mitch):  
 Aha.
 
 [02:49:23] Art Bell:  
 And it's a scary place.
 
-[02:49:25] Caller 26 (Mitch):  
+[02:49:25] Caller 27 (Mitch):  
 I bet.
 
 [02:49:26] Art Bell:  
 Really, truly scary. You're watched every minute.
 
-[02:49:31] Caller 26 (Mitch):  
+[02:49:31] Caller 27 (Mitch):  
 Uh-huh.
 
 [02:49:31] Art Bell:  
 You're not particularly liked.
 
-[02:49:33] Caller 26 (Mitch):  
+[02:49:33] Caller 27 (Mitch):  
 Right.
 
 [02:49:34] Art Bell:  
 And not particularly welcomed. And you have the feeling that, you know, I don't want to get in trouble here, or I'm never getting out. That kind of deal.
 
-[02:49:42] Caller 26 (Mitch):  
+[02:49:42] Caller 27 (Mitch):  
 Right. It's kind of like going to Mexico, or worse.
 
 [02:49:45] Art Bell:  
 And getting in trouble is real easy.
 
-[02:49:47] Caller 26 (Mitch):  
+[02:49:47] Caller 27 (Mitch):  
 Yeah. I definitely agree, Art.
 
 [02:49:51] Art Bell:  
 All right. Take care. Yeah. I thought publicly, from a PR point of view, the president's trip went pretty well. I didn't know that any Chinese leaders were installed on our battleships. That's a little worrisome, if true. I hadn't heard that. East of the Rockies, you're on the air.
 
-[02:50:13] Caller 27:  
+[02:50:13] Caller 28:  
 Good morning, Art.
 
 [02:50:14] Art Bell:  
 Good morning.
 
-[02:50:15] Caller 27:  
+[02:50:15] Caller 28:  
 I wanted to offer a slightly different viewpoint on what you said earlier about Christ being a socialist. I would make the argument that you know Christ upheld the keeping of all the Ten Commandments.
 
 [02:50:31] Art Bell:  
 Yeah.
 
-[02:50:31] Caller 27:  
+[02:50:31] Caller 28:  
 And because he told us to love one another and to love God.
 
 [02:50:35] Art Bell:  
 Right.
 
-[02:50:36] Caller 27:  
+[02:50:36] Caller 28:  
 And if you keep the first four, you your obligation of love to God is served. And if you keep
 
 [02:50:40] Art Bell:  
 But suppose, for example, you're really a rich guy. You have so much more than you need to maintain your own level of comfort, whatever that might be. All right. And you don't help anybody out. And you walk past people who need help. And you drive past people who need help, in your mind scoffing at them, or at least not giving a damn.
 
-[02:51:05] Caller 27:  
+[02:51:05] Caller 28:  
 Oh, I think Christ told us what to do. He told the rich man, you know, when the rich man that told him that you know he kept all the Ten Commandments, and then Christ asked him, you know, would you give all your money and help the poor? And the rich guy had to think about that because basically that falls back on another truism that I think it's in the Bible. It says that the root of all evil is the love of money, but money itself is not the evil thing. It's the love of money, the lust for more money. And
 
 [02:51:35] Art Bell:  
 Well, what does lust for more money mean?
 
-[02:51:38] Caller 27:  
+[02:51:38] Caller 28:  
 I think
 
 [02:51:38] Art Bell:  
 I mean what money? Do you have a job?
 
-[02:51:41] Caller 27:  
+[02:51:41] Caller 28:  
 Oh yes, sir.
 
 [02:51:42] Art Bell:  
 Do you?
 
-[02:51:42] Caller 27:  
+[02:51:42] Caller 28:  
 I'm working right now.
 
 [02:51:44] Art Bell:  
 Oh, you're working now. So you're calling me on your boss's time, right?
 
-[02:51:47] Caller 27:  
+[02:51:47] Caller 28:  
 Well, it's a very easy.
 
 [02:51:49] Art Bell:  
 What would the good Lord say about that?
 
-[02:51:51] Caller 27:  
+[02:51:51] Caller 28:  
 Well,
 
 [02:51:51] Art Bell:  
 And anyway, that's not the point. And you're calling on a toll-free number, so I guess it's all right.
 
-[02:51:57] Caller 27:  
+[02:51:57] Caller 28:  
 Yeah.
 
 [02:51:57] Art Bell:  
 But my question is, you make what by the hour? You make about
 
-[02:52:02] Caller 27:  
+[02:52:02] Caller 28:  
 $9.50.
 
 [02:52:03] Art Bell:  
 $9.50. Do you want to make more?
 
-[02:52:06] Caller 27:  
+[02:52:06] Caller 28:  
 Yeah. Well, that's not the point. I guess that's not the problem. I guess the
 
 [02:52:10] Art Bell:  
 Do you lust? Do you lust for $13 an hour or $16 an hour?
 
-[02:52:16] Caller 27:  
+[02:52:16] Caller 28:  
 I guess there's a fine line, maybe. You know, I think though that there are some people in the world that money has become their god, and that's where it becomes a sin. One thing that's interesting about communism and or socialism is that you know a lot of people have the idea that it they share the wealth program but every country in the world that's ever you know foisted communism onto its people has been a consolidate control the wealth program and you know which brings up an interesting thing that I've been studying that oftentimes communist movements have been started by rich guys there are several books that you can get from I forget the author's name but he writes about communism and the rise I think his argument was like Wall Street and the rise of Bolshevism and Wall Street the rise of Hitler he has like four books
 
 [02:53:09] Art Bell:  
 You know pure communism sounds good and when I say pure I mean pure. I have seen no example of it on this planet yet, because it always becomes perverted, and those with the power take the money.
 
-[02:53:22] Caller 27:  
+[02:53:22] Caller 28:  
 Well, it's like to me an ingenious vote-buying scheme, which in this country it's being done under the name of liberalism, I think, largely, and the Republicans are letting it happen.
 
 [02:53:31] Art Bell:  
 Actually, though, it's being also practiced by Republicans.
 
-[02:53:37] Caller 27:  
+[02:53:37] Caller 28:  
 Well,
 
 [02:53:37] Art Bell:  
 I mean, they're both doing it. Everybody's buying votes.
 
-[02:53:40] Caller 27:  
+[02:53:40] Caller 28:  
 Well, they're the Republicans, in my mind, and the Democrats. I don't even know if you can really divide it up, but they're both. They're buying. They're basically for welfare for the rich for the working.
 
 [02:53:51] Art Bell:  
 The entire sir. The entire. That's why I finally gave up on the Republican Party because the entire system is oriented toward buying votes, one way or the other. Largesse, distributed to those who have realized they can get it.
 
-[02:54:06] Caller 27:  
+[02:54:06] Caller 28:  
 Well, that's why I like the libertarian arguments. Me too. Basically, they want to divorce government from so many issues that basically the government can't use these issues to divide and conquer us and to basically control us.
 
 [02:54:17] Art Bell:  
 Hear, hear, hear, hear. You're right on.
 
-[02:54:18] Caller 27:  
+[02:54:18] Caller 28:  
 I called in that night that you had Harry Browne on the very last caller, and I just I really think it's wonderful that they're getting your support.
 
 [02:54:26] Art Bell:  
 I will have Harry on again.
 
-[02:54:27] Caller 27:  
+[02:54:27] Caller 28:  
 Can I ask you another thing? Some time ago, you had a guest on. I forget his name, but he was arguing that he was the real life Jerry Fletcher. Do you remember who that guy's name was? And you were going to check him out.
 
 [02:54:41] Art Bell:  
 Yes, I do. I did check him out. Yeah.
 
-[02:54:43] Caller 27:  
+[02:54:43] Caller 28:  
 What did you find out?
 
 [02:54:43] Art Bell:  
 Mixed results.
 
-[02:54:45] Caller 27:  
+[02:54:45] Caller 28:  
 Really? Had had.
 
 [02:54:46] Art Bell:  
 But you know, in a way, that's what you would have to expect with real life Jerry Fletcher. Mixed results, right? There were about half the people I contacted who thought that he was loony bins, and the other half backed up what he said. So I didn't immediately have him on again. I thought about it. I've still got the number, and I'll probably have him on again.
 
-[02:55:08] Caller 27:  
+[02:55:08] Caller 28:  
 Because he advertises, or I think I guess it's him that's advertising in a paper that I get, The Spotlight, and they, it's in the classified section. And I've been thinking about you know, I think he's selling a book or something. And I said, well, I'll wait until he gets back on Art's show, and then give it a thought to maybe buy something.
 
 [02:55:24] Art Bell:  
 All right. Well, hang in there. I'll probably have him back on. Yeah, the conspiracy theory guy, the real life Fletcher. Eyeballs taped open, the whole thing. Mind control. Very interesting. West of the Rockies, you're on the air. Good morning.
 
-[02:55:44] Caller 28 (Ray):  
+[02:55:44] Caller 29 (Ray):  
 Hello.
 
 [02:55:44] Art Bell:  
 Hello.
 
-[02:55:45] Caller 28 (Ray):  
+[02:55:45] Caller 29 (Ray):  
 This is Art Bell?
 
 [02:55:47] Art Bell:  
 Everybody asks that. Turn your radio off, please.
 
-[02:55:51] Caller 28 (Ray):  
+[02:55:51] Caller 29 (Ray):  
 Okay.
 
 [02:55:51] Art Bell:  
 You got it off.
 
-[02:55:52] Caller 28 (Ray):  
+[02:55:52] Caller 29 (Ray):  
 Huh.
 
 [02:55:53] Art Bell:  
 Good. Yes, this is Art Bell.
 
-[02:55:56] Caller 28 (Ray):  
+[02:55:56] Caller 29 (Ray):  
 Hello. Hi, this is Ray from Washington.
 
 [02:55:59] Art Bell:  
 Yes, sir. Tornado country.
 
-[02:56:02] Caller 28 (Ray):  
+[02:56:02] Caller 29 (Ray):  
 Yeah.
 
 [02:56:03] Art Bell:  
 Yeah.
 
-[02:56:04] Caller 28 (Ray):  
+[02:56:04] Caller 29 (Ray):  
 In fact, we had one last couple years. In fact, in a row. Last year was the Tacoma incident.
 
 [02:56:11] Art Bell:  
 Well, all I can say to you is, you guys better behave yourselves.
 
-[02:56:17] Caller 28 (Ray):  
+[02:56:17] Caller 29 (Ray):  
 Now, I was wondering if you heard of a book called The Bible Code.
 
 [02:56:22] Art Bell:  
 Yes, Michael Drosnin.
 
-[02:56:24] Caller 28 (Ray):  
+[02:56:24] Caller 29 (Ray):  
 Yeah. Mm-hmm. Have you looked into that at all?
 
 [02:56:29] Art Bell:  
 I have.
 
-[02:56:31] Caller 28 (Ray):  
+[02:56:31] Caller 29 (Ray):  
 What do you think of that?
 
 [02:56:33] Art Bell:  
 Well, I don't know. They say that it's mathematically proven, but if you do a search and you look, you sound nervous.
 
-[02:56:47] Caller 28 (Ray):  
+[02:56:47] Caller 29 (Ray):  
 Oh no. I'm excited. I got a hold of you.
 
 [02:56:51] Art Bell:  
 I see. Well, if you do a search and you're looking for specific phrases in something as lengthy as the Bible, you're going to find them. Now, whether it's provable that you find them with scientific regularity or not, yet I have not determined. But a lot of people are saying it is absolutely so. I just wonder why God would put stuff in a code.
 
-[02:57:14] Caller 28 (Ray):  
+[02:57:14] Caller 29 (Ray):  
 Oh yeah, well.
 
 [02:57:15] Art Bell:  
 In other words, why not just say it? Yeah. Yeah. Thanks for the call. Why not just say it? Thou shalt not kill. It's very clear. Why would God put predictions about when presidents are going to be killed in a code that would have to be deciphered by a computer into the Bible? That part bothers me a little bit, but I'm open to the possibility that it is scientifically verifiable. Believe me, I'm open. First time caller line, you're on the air.
 
-[02:57:55] Caller 29 (Jeffrey):  
+[02:57:55] Caller 30 (Jeffrey):  
 Oh, hi, Art. It's a real pleasure to get a hold of you.
 
 [02:57:58] Art Bell:  
 Glad you have. Where are you,
 
-[02:57:59] Caller 29 (Jeffrey):  
+[02:57:59] Caller 30 (Jeffrey):  
 Jeffrey. Calling from Ohio.
 
 [02:58:01] Art Bell:  
 Ohio, yes, Jeffrey. It's extremely early.
 
-[02:58:05] Caller 29 (Jeffrey):  
+[02:58:05] Caller 30 (Jeffrey):  
 Well, actually, I wanted to tell you a couple of things. That Helena Blavatsky of the Theosophical Society.
 
 [02:58:12] Art Bell:  
 Yes.
 
-[02:58:13] Caller 29 (Jeffrey):  
+[02:58:13] Caller 30 (Jeffrey):  
 She came right out and said that the masters of wisdom are satanic demons.
 
 [02:58:20] Art Bell:  
 Well. And there's a lot of people that believe that. I know.
 
-[02:58:24] Caller 29 (Jeffrey):  
+[02:58:24] Caller 30 (Jeffrey):  
 Yeah, and were you aware that Benjamin's magazine, Share International, is actually supported by the UN for some reason.
 
 [02:58:36] Art Bell:  
 Really?
 
-[02:58:36] Caller 29 (Jeffrey):  
+[02:58:36] Caller 30 (Jeffrey):  
 Yes.
 
 [02:58:37] Art Bell:  
 Well, then maybe the UN believes that Benjamin's Maitreya is real and is going to come back and organize the world in the way that the UN hasn't been able to do yet.
 
-[02:58:48] Caller 29 (Jeffrey):  
+[02:58:48] Caller 30 (Jeffrey):  
 Yeah, no doubt. Don't you find that kind of shocking that the UN would be involved with something like that?
 
 [02:58:53] Art Bell:  
 No.
 
-[02:58:54] Caller 29 (Jeffrey):  
+[02:58:54] Caller 30 (Jeffrey):  
 Really?
 
 [02:58:54] Art Bell:  
 No.
 
-[02:58:55] Caller 29 (Jeffrey):  
+[02:58:55] Caller 30 (Jeffrey):  
 I mean, that's an awfully big. You know, I've done a lot of study on this guy in the last year and a half, and
 
 [02:59:00] Art Bell:  
 I don't even think we had to pay our dues. I mean, as far as I'm concerned,
 
-[02:59:04] Caller 29 (Jeffrey):  
+[02:59:04] Caller 30 (Jeffrey):  
 I totally agree.
 
 [02:59:05] Art Bell:  
 Yeah.
 
-[02:59:05] Caller 29 (Jeffrey):  
+[02:59:05] Caller 30 (Jeffrey):  
 Yeah. Did they ever pay those parking tickets? By the way.
 
 [02:59:07] Art Bell:  
 You know what? They said the UN yesterday said that if we don't pay our debt, they're going to take our vote away.
 
-[02:59:14] Caller 29 (Jeffrey):  
+[02:59:14] Caller 30 (Jeffrey):  
 Oh, you know Russia's got 15 now. That was a cool move.
 
 [02:59:17] Art Bell:  
 He's what?
 
-[02:59:18] Caller 29 (Jeffrey):  
+[02:59:18] Caller 30 (Jeffrey):  
 Russia has 15 votes now.
 
 [02:59:20] Art Bell:  
 Was that a cool move? Well, how can they afford it? Is my question.
 
-[02:59:25] Caller 29 (Jeffrey):  
+[02:59:25] Caller 30 (Jeffrey):  
 Absolutely. I don't know if they're paying their dues either. I think we're supposed to do it, 25 percent or something.
 
 [02:59:31] Art Bell:  
 Well, you know, probably the deal is that we're going to pay for Russia's dues while ignoring our own. You got it. After all, we're paying for their space program and largely ignoring our own. Mm-hmm. We're paying to have their nukes taken apart.
 
-[02:59:49] Caller 29 (Jeffrey):  
+[02:59:49] Caller 30 (Jeffrey):  
 And well, we're a loving country. We got a lot to give. We're very sharing. You know.
 
 [02:59:53] Art Bell:  
 Did you hear the report earlier tonight about some defector who says there are teams training even in the U.S. to assassinate Americans?
 
-[03:00:02] Caller 29 (Jeffrey):  
+[03:00:02] Caller 30 (Jeffrey):  
 I did. I was reading that. I actually got email on that from a buddy of mine.
 
 [03:00:05] Art Bell:  
 Great friends, huh?
 
-[03:00:07] Caller 29 (Jeffrey):  
+[03:00:07] Caller 30 (Jeffrey):  
 Quite interesting stuff. Yeah, I've got.
 
 [03:00:09] Art Bell:  
@@ -2908,397 +2926,397 @@ I wonder if I'd be on that list. They would have to take over broadcasting, righ
 [03:03:02] Art Bell:  
 Welcome to the program, those of you who join at this hour. Anything is possible tonight, anything at all. Who knows? But then again, that's kind of the way I like it. Well, all right, from Terence the following: "Art, the eye of the needle is a place, a narrow passage where a camel can get through and barely get through loaded. Hence, a rich man like yourself, quite a presumption on your part, I must add, can get to heaven, but it's a rough passage." Thanks, Terence. Who says I'm rich? Besides, what is rich? Really not rich. First time caller line, you're back on the air.
 
-[03:03:49] Caller 29 (Jeffrey):  
+[03:03:49] Caller 30 (Jeffrey):  
 Hi. Hi, hi there. Well, looks like I made it through the break. That's good. I'm from the U.S.
 
 [03:03:54] Art Bell:  
 It's true.
 
-[03:03:55] Caller 29 (Jeffrey):  
+[03:03:55] Caller 30 (Jeffrey):  
 So, really, the main reason I called was, like I started to say, I've spent about a year and a half really digging into this whole Share International slash Benjamin Crème slash Maitreya bit.
 
 [03:04:05] Art Bell:  
 Right.
 
-[03:04:06] Caller 29 (Jeffrey):  
+[03:04:06] Caller 30 (Jeffrey):  
 And I feel like I might be able to offer some insight for some of those questions you were puzzling about.
 
 [03:04:11] Art Bell:  
 Okay. Fire away.
 
-[03:04:12] Caller 29 (Jeffrey):  
+[03:04:12] Caller 30 (Jeffrey):  
 What's on your mind? You asked a couple of questions.
 
 [03:04:16] Art Bell:  
 Well, I mean, there are all kinds of questions to ask with regard to what he said tonight. For example, why would he be required to- or be aware that he was in the presence of Maitreya when he met a beggar?
 
-[03:04:36] Caller 29 (Jeffrey):  
+[03:04:36] Caller 30 (Jeffrey):  
 Yeah, yeah, he has all sorts of question and answer pages each month, and it's all on the net.
 
 [03:04:43] Art Bell:  
 Well, I know, but you just said you could answer questions.
 
-[03:04:46] Caller 29 (Jeffrey):  
+[03:04:46] Caller 30 (Jeffrey):  
 Yeah, he speaks a lot about you know, kind of like being tested, you know, and so much of this seems to be about whether or not the world is ready, and it seems like there has to be a certain amount of faith. It's a very interesting new religion, but you know, I guess it's heavily based on the New Age movement with the esoteric and all this, but he
 
 [03:05:18] Art Bell:  
 So the answer is it's a test.
 
-[03:05:22] Caller 29 (Jeffrey):  
+[03:05:22] Caller 30 (Jeffrey):  
 Yeah, yeah. Okay, I actually went down to his lecture in Atlanta last November.
 
 [03:05:26] Art Bell:  
 Oh, there are a lot of people though who really that's why I put the man on the air because people by the gazillions have been asking me to do so. So
 
-[03:05:35] Caller 29 (Jeffrey):  
+[03:05:35] Caller 30 (Jeffrey):  
 Yeah, absolutely, he's a very interesting man. That's for sure. Yes, I actually saw the man when he was being overshadowed by Maitreya, which at the beginning and the end of his lecture he does an overshadowing, and this lasted about 20 minutes. Perfectly silent room, lights dimmed down to about 50 percent, and I swear to you, he was glowing, okay, like a lighthouse. He was glowing. It was the weirdest thing I've ever seen in my life.
 
 [03:06:05] Art Bell:  
 Well, I have learned not to mock or not to disbelieve just about anything because I've been caught up too many times, brought up short when something turns out to be true. So, I'm, you know, I just remain open.
 
-[03:06:18] Caller 29 (Jeffrey):  
+[03:06:18] Caller 30 (Jeffrey):  
 Yeah, it was. It's a very interesting thing. I've got a huge web page or website on it. I gave the link to Keith, so maybe he'll link it up.
 
 [03:06:27] Art Bell:  
 Okay. Well, right now we've already got about five or six links up there.
 
-[03:06:30] Caller 29 (Jeffrey):  
+[03:06:30] Caller 30 (Jeffrey):  
 Yeah, he's. Well, this one kind of links up UFOs, ET, crop circles, Maitreya.
 
 [03:06:37] Art Bell:  
 Well, he talked about that too. I'm sure. I'm sure you heard him. Thank you very much, sir. I appreciate it. Yeah, he's a very interesting man. Now, I understand that if you've not heard of him or if you don't know of Benjamin Crème, then to hear him suddenly, and to hear only an hour and a half in this case, you might sit there and think "crackpot city," and you might be right, or you might be wrong. Now, on my website, there's an abundance of links, and you can do some reading and see what you think. But there are many, many, many people out there, believe me, like the man you just heard, quite articulate, who follow exactly what he says, understand it, and can believe it. So there we are. Wildcard line, you're on the air. Hi.
 
-[03:07:29] Caller 30 (Ray):  
+[03:07:29] Caller 31 (Ray):  
 Hey, Art.
 
 [03:07:30] Art Bell:  
 Hey.
 
-[03:07:30] Caller 30 (Ray):  
+[03:07:30] Caller 31 (Ray):  
 This is Ray up in Saint George, Utah.
 
 [03:07:32] Art Bell:  
 Yes, sir.
 
-[03:07:33] Caller 30 (Ray):  
+[03:07:33] Caller 31 (Ray):  
 Listening to KDXU 890.
 
 [03:07:35] Art Bell:  
 Oh, they're actually a very powerful station.
 
-[03:07:38] Caller 30 (Ray):  
+[03:07:38] Caller 31 (Ray):  
 Yeah.
 
 [03:07:39] Art Bell:  
 KDXU comes in here, just crushes into the area where I am. Just a crusher of a signal.
 
-[03:07:46] Caller 30 (Ray):  
+[03:07:46] Caller 31 (Ray):  
 Yeah, I heard one night some guy said he was in Phoenix and he was listening to it.
 
 [03:07:49] Art Bell:  
 Absolutely.
 
-[03:07:50] Caller 30 (Ray):  
+[03:07:50] Caller 31 (Ray):  
 Wow.
 
 [03:07:51] Art Bell:  
 Yeah, 890 on the dial, same as WLS in Chicago, but out west here, and they're big signal. Yeah.
 
-[03:07:58] Caller 30 (Ray):  
+[03:07:58] Caller 31 (Ray):  
 Hey, Art, you remember in the first hour somebody said about having a bull running in Nevada?
 
 [03:08:04] Art Bell:  
 They're gonna do it. Yeah.
 
-[03:08:05] Caller 30 (Ray):  
+[03:08:05] Caller 31 (Ray):  
 I sent you a fax a little earlier from The Spectrum up here. They're talking about it. This is, I think they had it today. There's about 600 people who's going to run in it.
 
 [03:08:15] Art Bell:  
 Crazy as loons.
 
-[03:08:16] Caller 30 (Ray):  
+[03:08:16] Caller 31 (Ray):  
 And you know what's even crazier? They pay 50 bucks each to do it.
 
 [03:08:19] Art Bell:  
 I know, and plus they were required to do it sober. I think that was a completely unreasonable. I mean, if you're going to do something like that, you've got to be tanked.
 
-[03:08:28] Caller 30 (Ray):  
+[03:08:28] Caller 31 (Ray):  
 Yeah.
 
 [03:08:30] Art Bell:  
 Otherwise, what sane, sober person would pay money to run in front of a perfectly good bull?
 
-[03:08:37] Caller 30 (Ray):  
+[03:08:37] Caller 31 (Ray):  
 Exactly. Hey, Art, little thing I was talking about with one of the guys that work here the other day. You know how was it November? There's supposed to be a meteor shower coming through.
 
 [03:08:48] Art Bell:  
 Oh, it's going to be a beaut.
 
-[03:08:51] Caller 30 (Ray):  
+[03:08:51] Caller 31 (Ray):  
 In the scriptures, in the Bible, doesn't in like in Revelation or something like that, doesn't it say that there's isn't there like some like wormwood that's supposed to come down from the sky and kill about a third of the Earth's population or something.
 
 [03:09:04] Art Bell:  
 Poison the waters, yes, yes, yes.
 
-[03:09:06] Caller 30 (Ray):  
+[03:09:06] Caller 31 (Ray):  
 Yeah, doesn't that kind of like ring a bell or something?
 
 [03:09:09] Art Bell:  
 Well, you know, who knows? Did you know that Chernobyl translates to wormwood?
 
-[03:09:15] Caller 30 (Ray):  
+[03:09:15] Caller 31 (Ray):  
 Oh really?
 
 [03:09:15] Art Bell:  
 Oh yeah.
 
-[03:09:17] Caller 30 (Ray):  
+[03:09:17] Caller 31 (Ray):  
 Very interesting.
 
 [03:09:19] Art Bell:  
 Huh? I appreciate your call. Come November, I am going to do my program from outside. It is going to take quite a bit of preparation to do. But during that intense meteor shower, I am not going to stay inside and do this show. I am going to do it from outside. I don't know how I'm going to do it just yet, but I guarantee you, I'm going to do it. We are also going to have a night vision webcam pointed at the appropriate part of the sky. It's going to be very interesting. Maybe we'll get to see a big one out there and talk it in. East of the Rockies, you're on the air. Hi.
 
-[03:09:56] Caller 31:  
+[03:09:56] Caller 32:  
 Ah, good morning.
 
 [03:09:56] Art Bell:  
 Good morning.
 
-[03:09:57] Caller 31:  
+[03:09:57] Caller 32:  
 Listen, I think the reason people say Art Bell when you answer the phone, they don't realize that you're not screening the calls, so they'll
 
 [03:10:05] Art Bell:  
 I know, I know,
 
-[03:10:06] Caller 31:  
+[03:10:06] Caller 32:  
 Call directly in. There's a mystery of the world solved for you. Hey, got to tell you my libertarian joke before I get off the air. But what's the Kingdom of Nye?
 
 [03:10:14] Art Bell:  
 Nye County, Nevada.
 
-[03:10:15] Caller 31:  
+[03:10:15] Caller 32:  
 Ah, thank you. Remote viewing or clairvoyancy, mind reading from a distance. It exists, yes?
 
 [03:10:24] Art Bell:  
 Yes.
 
-[03:10:25] Caller 31:  
+[03:10:25] Caller 32:  
 Okay. Is there a defense against it?
 
 [03:10:28] Art Bell:  
 We have discussed that at some length with remote viewers, and the answer is a qualified yes.
 
-[03:10:37] Caller 31:  
+[03:10:37] Caller 32:  
 I see. There be ways I could find out if one was concerned espionage by remote viewing or something.
 
 [03:10:44] Art Bell:  
 Yeah, if one's able to, I guess master the discipline of remote viewing and get very good at it, then one would or might be aware when one is being remotely viewed.
 
-[03:10:56] Caller 31:  
+[03:10:56] Caller 32:  
 Very good, sir. Libertarian joke, world premiere. How many libertarians does it take to change a light bulb?
 
 [03:11:02] Art Bell:  
 I don't know.
 
-[03:11:06] Caller 31:  
+[03:11:06] Caller 32:  
 Well, that would be none, because once libertarians find out that they're not bothering anybody, they're content to sit in the dark. Now, the reason I say that, Art, I had a caller call into the most prominent political on a radio yesterday. He said he was libertarian, but he was going to vote Republican because he sees that libertarian party is not going anywhere.
 
 [03:11:28] Art Bell:  
 Well, he was a plant call then.
 
-[03:11:30] Caller 31:  
+[03:11:30] Caller 32:  
 Oh, seriously? That's an interesting comment.
 
 [03:11:32] Art Bell:  
 Well, it's an interesting comment, but I could make the same comment about the Republican Party or the Democrat Party.
 
-[03:11:38] Caller 31:  
+[03:11:38] Caller 32:  
 I see. Well,
 
 [03:11:40] Art Bell:  
 I mean, look. In the case of the Republicans and the Democrats, we have had all our lives and the lives of those who have come before us to observe where it has brought us.
 
-[03:11:50] Caller 31:  
+[03:11:50] Caller 32:  
 I understand.
 
 [03:11:51] Art Bell:  
 Do you? Do you?
 
-[03:11:52] Caller 31:  
+[03:11:52] Caller 32:  
 I well, I spent many hours, up to 40 or 50, with a well-known libertarian talking about libertarian philosophy, and I ascertained certain theoretical shortcomings in the libertarian theory. For example, there is no allowance for a greater good.
 
 [03:12:09] Art Bell:  
 Yes, there is. It simply relies on the on churches, on volunteer organizations, instead of the government. So, what are you talking about?
 
-[03:12:19] Caller 31:  
+[03:12:19] Caller 32:  
 All right, bear with me, sir. You mean most polite, and I am very respectful of you and your, you know, your endeavors. I understand that Churchill had to make a decision during World War II, finding out that a village of 800 people were about to be bombed. Now, had he taken in his own country, if he had taken a defense to trigger that, he would have triggered the to the Germans that the code had been broken, therefore jeopardizing many, many instances, even D-Day, that would have cost thousands, hundreds of thousands of lives. So
 
 [03:12:52] Art Bell:  
 He made the decision for the greater good.
 
-[03:12:54] Caller 31:  
+[03:12:54] Caller 32:  
 Yes, and what I pointed out to my libertarian friends, and I've been to libertarian parties, and they tried to recruit me. And actually, I have for you a gentleman who's a great future presidential candidate. I'd love to turn him over to you in college now. But in any event, that's a conversation for another time. That libertarian philosophy is very absolutist, and it would not allow for that greater good scenario.
 
 [03:13:17] Art Bell:  
 Okay, I appreciate the call. I'm not so sure about that. I'm not so sure that greater good wouldn't allow for the greater good. I'm not so sure about that. I think that would be within the philosophy. I think that libertarians would be very unlikely to get involved in any conflict that didn't come to their own shores, or that they weren't sure was going to. So it would be, from a military involvement point of view, there would be a military. Libertarian party certainly allows for national defense, but it would protect its own shores and would not be likely to be very adventurous. You know, protecting the world as we appear to be doing right now, the world's cops as we appear to be right now. West of the Rockies, you are on the air. Good morning.
 
-[03:14:15] Caller 32 (Steve):  
+[03:14:15] Caller 33 (Steve):  
 Morning. This is Steve from Eugene, Oregon.
 
 [03:14:17] Art Bell:  
 Hi, Steve.
 
-[03:14:18] Caller 32 (Steve):  
+[03:14:18] Caller 33 (Steve):  
 Yeah. Did you have anybody call back about the running of the bulls in Nevada?
 
 [03:14:22] Art Bell:  
 Well, somebody just mentioned it, and I had a conversation with a caller about it. I, you know, $50 and you're in.
 
-[03:14:29] Caller 32 (Steve):  
+[03:14:29] Caller 33 (Steve):  
 Oh, okay. I just heard it in the first hour, and I had to turn off for a while, and I didn't know if anybody filled in any details. So yeah, that's interesting.
 
 [03:14:37] Art Bell:  
 And plus, you have to be sober.
 
-[03:14:39] Caller 32 (Steve):  
+[03:14:39] Caller 33 (Steve):  
 Yeah, which is different than over in Italy. One question for you.
 
 [03:14:44] Art Bell:  
 Sure.
 
-[03:14:44] Caller 32 (Steve):  
+[03:14:44] Caller 33 (Steve):  
 How do you deal with people that are seem a little shy of a full deck?
 
 [03:14:53] Art Bell:  
 No, one at a time.
 
-[03:14:55] Caller 32 (Steve):  
+[03:14:55] Caller 33 (Steve):  
 You have great patience.
 
 [03:14:58] Art Bell:  
 Well, look, I'm of the view that if you're reasonably talented as a talk host, you can talk to anybody about anything and have it come out to be, I don't know, somehow entertaining, informative, funny, something.
 
-[03:15:13] Caller 32 (Steve):  
+[03:15:13] Caller 33 (Steve):  
 Yeah, because if it were me, I would commit radio rage.
 
 [03:15:17] Art Bell:  
 Would you?
 
-[03:15:18] Caller 32 (Steve):  
+[03:15:18] Caller 33 (Steve):  
 Yeah.
 
 [03:15:18] Art Bell:  
 Well, I've done it on occasion, but I think as I've grown older, I've become more tolerant.
 
-[03:15:23] Caller 32 (Steve):  
+[03:15:23] Caller 33 (Steve):  
 Yes. All right. Well, I enjoy your show.
 
 [03:15:24] Art Bell:  
 Thank you, and take care. Radio, he would commit radio rage. It happens very rarely to me these days. It can occur, but very rarely. I've become more tolerant, and as I said, I don't screen calls. As a matter of fact, that's all. In all of the articles, there's a bunch of articles about me. I'm There's a page plus in Newsweek this week about this program. There are four pages in the current issue of Penthouse about this program, a very extensive article. I thought it was pretty cool to be in Newsweek, and we'll be in a number of other publications. But current issues on the stand, if you go out and get Newsweek, you will have the rare copy that has a story about Coast to Coast AM this week, Newsweek, not the July 6 issue, but the one that comes after that. I think it actually came out on Monday. Some areas don't get it till later in the week, but you can go out and get it now, and you'll see it. And then Penthouse has my name on it, but usually Penthouse is behind the counter, so you have to ask for that. I'm waiting to see if my mom has a copy. East of the Rockies, you're on the air. Hello.
 
-[03:16:32] Caller 33:  
+[03:16:32] Caller 34:  
 Yeah, Art. How's it going?
 
 [03:16:33] Art Bell:  
 It's going fine.
 
-[03:16:34] Caller 33:  
+[03:16:34] Caller 34:  
 Congratulations on the new air conditioner.
 
 [03:16:36] Art Bell:  
 Oh well, thank you.
 
-[03:16:36] Caller 33:  
+[03:16:36] Caller 34:  
 All right. I just wanted to make a comment. How everyone keeps saying that the end is near, the end is near. And I hate to spoil their end of the world parties, but we're kind of living in the middle of the end as we speak.
 
 [03:16:51] Art Bell:  
 In other words, these are the end days, but it's not over yet.
 
-[03:16:55] Caller 33:  
+[03:16:55] Caller 34:  
 I like the R.E.M. song. Said it's the end of the world as we know it.
 
 [03:16:59] Art Bell:  
 It's not over until the guy in the great beard says so.
 
-[03:17:04] Caller 33:  
+[03:17:04] Caller 34:  
 Whatever it is, it's we're in the middle of it.
 
 [03:17:07] Art Bell:  
 Well, with that, I certainly agree. Thank you. We are in the middle of it, to be sure. We're in the middle of something. We're in the middle of something that is coming and coming now rapidly. I believe that with every fiber of my being. Not necessarily the end of the world. I'm not an end of the worlder, because the world is going to go on. However, whether we continue to walk upon it and twirl upon it, that's a different question entirely. West of the Rockies, you're a dial tone. You're boring. First time caller line. You're on the air. Hi. Going once. Going twice. Gone. Wildcard line. You're on the air. Good morning.
 
-[03:17:50] Caller 34 (Jeff):  
+[03:17:50] Caller 35 (Jeff):  
 Hey Art, how you doing?
 
 [03:17:51] Art Bell:  
 Okay.
 
-[03:17:51] Caller 34 (Jeff):  
+[03:17:51] Caller 35 (Jeff):  
 This is Jeff in Topanga Canyon, California.
 
 [03:17:54] Art Bell:  
 Hi Jeff.
 
-[03:17:55] Caller 34 (Jeff):  
+[03:17:55] Caller 35 (Jeff):  
 I had a comment about the Antichrist.
 
 [03:17:58] Art Bell:  
 Okay. He called earlier.
 
-[03:17:59] Caller 34 (Jeff):  
+[03:17:59] Caller 35 (Jeff):  
 I don't think so. I think the trait of the Antichrist would be to try and seduce you and kind of bloat your own self image, so that he could.
 
 [03:18:15] Art Bell:  
 Well, a lot of callers do that. Doesn't work.
 
-[03:18:17] Caller 34 (Jeff):  
+[03:18:17] Caller 35 (Jeff):  
 But the Antichrist tonight didn't do that.
 
 [03:18:21] Art Bell:  
 You mean he didn't suck up?
 
-[03:18:22] Caller 34 (Jeff):  
+[03:18:22] Caller 35 (Jeff):  
 Exactly.
 
 [03:18:25] Art Bell:  
 Well, I mean, time will tell. He sounded eerily relaxed and sure of himself. I didn't like that part very much.
 
-[03:18:35] Caller 34 (Jeff):  
+[03:18:35] Caller 35 (Jeff):  
 That pretty much sucks as far as the argument on his part.
 
 [03:18:38] Art Bell:  
 Think so?
 
-[03:18:39] Caller 34 (Jeff):  
+[03:18:39] Caller 35 (Jeff):  
 Yeah. I also had a list of some post discontinuity pickup lines.
 
 [03:18:45] Art Bell:  
 Post discontinuity pickup lines.
 
-[03:18:47] Caller 34 (Jeff):  
+[03:18:47] Caller 35 (Jeff):  
 Yeah. Number ten.
 
 [03:18:49] Art Bell:  
 Yes.
 
-[03:18:50] Caller 34 (Jeff):  
+[03:18:50] Caller 35 (Jeff):  
 So what rock did you crawl out from under? Number nine. Is it hot out here or is it you? Number eight. Can I buy you a drink of water?
 
 [03:19:02] Art Bell:  
 Yes.
 
-[03:19:03] Caller 34 (Jeff):  
+[03:19:03] Caller 35 (Jeff):  
 Seven. Mine shaft or yours?
 
 [03:19:07] Art Bell:  
 That's pretty good.
 
-[03:19:08] Caller 34 (Jeff):  
+[03:19:08] Caller 35 (Jeff):  
 Six. How about a cold shower? Five. Let's go into the tunnel of lava. Four. I love the way you sizzle. Three. My cave has a pool. Two. Mind if I smoke? And number one. Want to go outside Friday night? Thanks, Art.
 
 [03:19:29] Art Bell:  
 That's a symptom of too much Ed Dames. Listen, discontinuity is upon me. The show is over. Tell everybody good night.
 
-[03:19:37] Caller 34 (Jeff):  
+[03:19:37] Caller 35 (Jeff):  
 Good night, America.
 
 [03:19:38] Art Bell:  

@@ -3325,7 +3325,13 @@ So Cheney steps down after election.
 Well, I'm assuming there's a point he has to serve through, because I think I heard somewhere there is a cutoff like date?
 
 [02:32:16] Art Bell:  
-Yeah, that could be. Maybe you're right. I would, you know, I look. I think Dick Cheney, if he wanted to step down and remain in government service to cover some sort of retirement point, I would think he could do that nearly in any place in government that he wanted to, wouldn't you? But you believe he'll stay until that point and then leave. East of the Rockies, you're on the air. Hello. Hi. Hi. What is your first name? And you'll have to speak. Okay, you're 101 when you make your prediction, but I can barely hear you, so you're going to have to yell at me.
+Yeah, that could be. Maybe you're right. I would, you know, I look. I think Dick Cheney, if he wanted to step down and remain in government service to cover some sort of retirement point, I would think he could do that nearly in any place in government that he wanted to, wouldn't you? But you believe he'll stay until that point and then leave. East of the Rockies, you're on the air. Hello.
+
+[02:32:43] Caller 57:  
+Hi.
+
+[02:32:44] Art Bell:  
+Hi. What is your first name? And you'll have to speak. Okay, you're 101 when you make your prediction, but I can barely hear you, so you're going to have to yell at me.
 
 [02:32:54] Caller 57:  
 Okay. I predict that by credible science, they're going to discover that we can travel through planes. And I don't of existence. I don't know if they're going to actually perfect it this year, but it will be announced.
@@ -3352,10 +3358,16 @@ Pardon me.
 Did you say Bob and Linda?
 
 [02:33:50] Caller 58 (Bob and Linda):  
-Right. Okay.
+Right.
 
-[02:33:50] Art Bell:  
-Husband and wife. I've got you. All right.
+[02:33:51] Art Bell:  
+Okay.
+
+[02:33:51] Caller 58 (Bob and Linda):  
+Husband and wife.
+
+[02:33:52] Art Bell:  
+I've got you. All right.
 
 [02:33:53] Caller 58 (Bob and Linda):  
 All right, and we're sure happy that you're back on the air. Art, you're still better.
