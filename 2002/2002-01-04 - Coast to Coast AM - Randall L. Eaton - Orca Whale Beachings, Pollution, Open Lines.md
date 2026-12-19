@@ -2215,10 +2215,16 @@ Ryukyuso, we were, and we were up. I think I can't remember second, third floor,
 Yep, that was no small matter. Yeah, they shut them down one day. They came on with an emergency. They said we have to go off the air. They found an unexploded thousand-pound bomb right in their vicinity.
 
 [02:30:12] Art Bell:  
-Mm-hmm. Well, I mean, yes, thank you. There were, you know, a lot of things about living on that island that were really different, and there was a lot of ordnance, as you know, on that island, because the invasion of Okinawa was bloody, and difficult, and costly in terms of American lives, and so there was ordnance all over the place, found all the time, still being found. As a matter of fact, West of the Rockies, you're on the air.
+Mm-hmm. Well, I mean, yes, thank you. There were, you know, a lot of things about living on that island that were really different, and there was a lot of ordnance, as you know, on that island, because the invasion of Okinawa was bloody, and difficult, and costly in terms of American lives, and so there was ordnance all over the place, found all the time, still being found, as a matter of fact. West of the Rockies, you're on the air.
 
 [02:30:40] Caller 38:  
-Hello. Hi. Hi. Enjoy your program very much. Thank you. If I was the devil, I would get rid of love, compassion, and caring.
+Hello. Hi. Hi. Enjoy your program very much.
+
+[02:30:43] Art Bell:  
+Thank you.
+
+[02:30:43] Caller 38:  
+If I was the devil, I would get rid of love, compassion, and caring.
 
 [02:30:48] Art Bell:  
 Love, compassion, and caring.
@@ -2287,7 +2293,7 @@ You raise an actually a very good point because with these various books, there 
 Yeah, I'm the best devil.
 
 [02:33:40] Art Bell:  
-You really are. You may be the best devil of the night, and I. Finally appreciate your call. I've got to go.
+You really are. You may be the best devil of the night, and I heartily appreciate your call. I've got to go.
 
 [02:33:47] Caller 39:  
 Okay.
@@ -2296,10 +2302,10 @@ Okay.
 Maybe the devil drives a truck, huh?
 
 [02:33:49] Caller 39:  
-One more thing. Yeah, I do. Actually, I would also stop all the stem cell research. Look.
+One more thing. Yeah, I do. Actually, I would also stop all the stem cell research.
 
 [02:33:56] Art Bell:  
-Tell everybody good night. Show's over.
+Look, tell everybody good night. Show's over.
 
 [02:33:58] Caller 39:  
 Good night, everybody.
