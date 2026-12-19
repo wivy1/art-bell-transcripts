@@ -1516,6 +1516,9 @@ Thanks, Art. Bye.
 [01:53:15] Art Bell:  
 Yeah, that's the way it works. You know, people are reactive, and I do a lot of things that cause people to be reactive. I understand that. I understand that well, indeed. Is it just free flowing? I mean, we don't screen calls here, as you can tell, or maybe you can't tell. I'm just putting people on the air. I have no little screen saying, "Jonny and Clearwater and Tom and so and so and they want to talk about so and so." I don't. We don't do any of that screening. I just punch the next button, you
 
+[01:53:42] Art Bell:  
+East of the Rockies, you're on the air. Hello.
+
 [01:53:45] Caller 15:  
 Hi there. Yeah, I'm calling from Florida.
 
@@ -1811,7 +1814,7 @@ All right, my friend, thank you.
 Good talking to you.
 
 [02:01:09] Art Bell:  
-Take care. Ooh, that sounds like a similar shot, but if the foliage is different, then obviously, taken at a different place. Wow, first time caller line. You're on the air. Good morning. East of the Rockies, you're on the air. Good morning.
+Take care. Ooh, that sounds like a similar shot, but if the foliage is different, then obviously, taken at a different place. Wow. East of the Rockies, you're on the air. Good morning.
 
 [02:01:24] Caller 18:  
 Oh yeah, hi. I am here at Fort Walton, and I pick you up on two stations.
@@ -3122,7 +3125,7 @@ I should have her back on. She is such a neat person.
 Yeah, and see, I was just, you know, hoping to get through. I always miss you, miss the last hour here and everything. So, just tried to get through and wanted to say hello. And nothing like looking for a witch to divert the minds and well and have a pleasant evening and whatever.
 
 [02:53:26] Art Bell:  
-That's the fact. Everybody needs a little bit of that. I'm definitely one of those. Thank you. He's right. Every now and then, I just will take off and do something utterly different, as you can tell. I probably always will do that. "Aloha, Art. Great clarity and really good refresh rates on your studio cam. Would you mind holding up color bars so I can adjust my monitor?" I don't have any color bars handy. I used to have some color bars. I don't have them right now. Let's see. I don't have anything that would really serve as color bars. You can go buy my t-shirt. You see that t-shirt there? You see where it says Helsinki, Finland? And see the red in the middle? That that color is red. If you're seeing red and then kind of orange on the very edge of it, then I would say you're okay. Those are not exactly color bars, but that's the best I can do. East of the Rockies, you're on the air. Hello.
+That's the fact. Everybody needs a little bit of that. I'm definitely one of those. Thank you. He's right. Every now and then, I just will take off and do something utterly different, as you can tell. I probably always will do that. "Aloha, Art. Great clarity and really good refresh rates on your studio cam. Would you mind holding up color bars so I can adjust my monitor?" I don't have any color bars handy. I used to have some color bars. I don't have them right now. Let's see. I don't have anything that would really serve as color bars. You can go buy my t-shirt. You see that t-shirt there? You see where it says Helsinki, Finland? And see the red in the middle? That that color is red. If you're seeing red and then kind of orange on the very edge of it, then I would say you're okay. Those are not exactly color bars, but that's the best I can do. First time caller line. You're on the air. Good morning.
 
 [02:54:30] Caller 29:  
 Yes, I heard. I just wanted to talk about anything, you know.
