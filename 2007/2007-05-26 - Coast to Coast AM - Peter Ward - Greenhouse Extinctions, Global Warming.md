@@ -1379,7 +1379,10 @@ All right, he says. Let's see. Fully 90%, 95% of the greenhouse gas is water vap
 Well, what the your interesting listener forgot to note is that the global warming heats the entire planet, and that when you take specific parts, like just over the desert, there's not a lot of water vapor. We're looking at a planet-wide phenomenon of warming, and we're going to we're estimating at least a planetary rise in temperature between four and six degrees before the end of this century, if the worst of the models, or two to three in the best cases. But either way, significant rise of the entire planet's temperature. Now it doesn't matter whether there is or there isn't water vapor. You're looking at the entire planet. Water vapor is an excellent greenhouse gas, but as the planet gets warmer and CO2 helps it get warmer, the water vapor becomes even more efficient at helping raise temperatures. So those are all just sort of nonsense figures that I can—
 
 [02:03:00] Art Bell:  
-Nonsense. Okay, Professor, we're going to break here. We'll be right back. Well, all right. Professor Ward's book is "Life as We Do Not Know It." Is that correct, Professor?
+Nonsense. Okay, Professor, we're going to break here. We'll be right back.
+
+[02:03:04] Art Bell:  
+Well, all right. Professor Ward's book is "Life as We Do Not Know It." Is that correct, Professor?
 
 [02:03:11] Peter Ward:  
 Well, that's an older one. No, the one I've got out now is called "Under a Green Sky." Just came out two weeks ago.
@@ -1508,7 +1511,10 @@ Let us absolutely do that.
 Yeah, I'll get him on. I think he'd be wonderful for your listeners. He discovered directionality in humans. He found that we have magnetic particles, and some people do have greater directionality. But going back to the bee question, I was asking him this question.
 
 [02:17:16] Art Bell:  
-I'll tell you what, Professor. We're at the top of the hour. Hold the bee question until after the break. My guest is Professor Peter Ward. I'm Art Bell. Here I am. Hi, everybody. It's great to be here. My guest is Professor Peter Ward, and in a moment we will ask if there's any possibility that this whole bee thing is somehow climate related. We'll be right back. I think that to one degree or another, most all of us, whether we want to admit it or not, see the changes going on around us now. Professor, it's just asking you for a guess, but is it possible that this horrible thing going on with the bees is somehow climate related?
+I'll tell you what, Professor. We're at the top of the hour. Hold the bee question until after the break. My guest is Professor Peter Ward. I'm Art Bell. Here I am. Hi, everybody. It's great to be here. My guest is Professor Peter Ward, and in a moment we will ask if there's any possibility that this whole bee thing is somehow climate related. We'll be right back.
+
+[02:17:39] Art Bell:  
+I think that to one degree or another, most all of us, whether we want to admit it or not, see the changes going on around us now. Professor, it's just asking you for a guess, but is it possible that this horrible thing going on with the bees is somehow climate related?
 
 [02:18:00] Peter Ward:  
 Well, yeah, I think it might be. Again, I was talking to friends about this today because it's everywhere, isn't it? It's not just here. We were in Australia for four months. Just came back with my family, and the honey bee problem is there. It's in Europe. A bee expert who happens to be here with me right now suggests it's viral. And I asked, "What about the parasites? " There's also a parasite dealing with these, and he thinks it's the virus. Well, viral attacks on populations-you know-they rise and they fall, but they certainly could be stimulated by something that's new or strange. So why not say change in climate?
