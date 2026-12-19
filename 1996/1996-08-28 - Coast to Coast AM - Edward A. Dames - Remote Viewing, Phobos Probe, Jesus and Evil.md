@@ -404,7 +404,7 @@ And my question is, if something very disastrous is about to happen, would he in
 Good question. So, yes, in in a sense, you have already done that with respect to the the mother's milk, the baby's dying, the jet stream coming down on deck. But if you saw something really near term, really disastrous, what would you do?
 
 [00:40:59] Edward A. Dames:  
-We would subject it to further study. We're not going to put anything on. My company is not going to put anything on the streets that we're not certain about. Otherwise, the public will lose their confidence in our in our work. We we have to be sure. Sometimes that may mean that we missed the boat occurred in the past. But we would have to be we'd have to be certain. Those are those are my requirement as president of the company.
+We would subject it to further study. We're not going to put anything on. My company is not going to put anything on the streets that we're not certain about. Otherwise, the public will lose their confidence in our in our work. We we have to be sure. Sometimes that may mean that we missed the boat. And that has occurred in the past. But we would have to be we'd have to be certain. Those are those are my requirement as president of the company.
 
 [00:41:26] Art Bell:  
 I understand you've got to maintain the reputation of the company because that is everything that you are, and so when you say something, you've got to be very certain of it. Would you care to comment on anything that you knew about beforehand, but were hesitant or not sure enough to announce publicly, and then did occur?

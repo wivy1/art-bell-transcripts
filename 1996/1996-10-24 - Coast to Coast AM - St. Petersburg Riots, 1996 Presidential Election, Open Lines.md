@@ -3421,16 +3421,22 @@ Okay. Well, do you think your cat understands now that you're on a thousand radi
 Well, if if he does, then he can't count because the present count is just coming up on three hundred.
 
 [02:44:38] Caller 49:  
-Okay. What do you think your cat has any concept that you're broadcasting, or you're just sitting at a desk talking? I
+Okay. What do you think your cat has any concept that you're broadcasting, or you're just sitting at a desk talking?
 
 [02:44:48] Art Bell:  
-Would have no idea what my cat thinks about it.
+I would have no idea what my cat thinks about it.
 
 [02:44:50] Caller 49:  
-Possible that your cat would have a concept of what you do.
+Do you think it's possible that your cat would have a concept of what you do.
 
 [02:44:57] Art Bell:  
-Look, I wouldn't pretend to know what's in a cat's mind. I think it's knowable for a cat to know this. I mean, I'm trying to extrapolate by that. Do you think it's possible for human beings on this planet to really know the reality of universal existence? Wait a minute now. How did you get to universal existence? Well, okay. Okay, to my... reality of universal existence? Wait a minute now. How did you get to universal existence?
+Look, I wouldn't pretend to know what's in a cat's mind.
+
+[02:45:00] Caller 49:  
+I think it's unknowable for a cat to know this. I mean, I'm trying to extrapolate by that. Do you think it's possible for human beings on this planet to really know the reality of universal existence?
+
+[02:45:21] Art Bell:  
+Wait a minute now. How did you get to universal existence?
 
 [02:45:24] Caller 49:  
 Well, okay. To my cat, I'm God.

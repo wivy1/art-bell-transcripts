@@ -2154,7 +2154,7 @@ There's a few mandates that have been put out by some major companies, major ret
 Right?
 
 [02:00:24] Jan Newcombe Hodges:  
-It goes into the primer paint of cars. It goes onto the little meals you buy for your microwave oven when you shop at the stores. When you get home, you put in the microwave. The microwave reads that and cooks the food.
+It goes into the primer paint of cars. It goes onto the little meals you buy for your microwave oven when you shop at the store. So when you get home, you put in the microwave. The microwave reads that and cooks the food.
 
 [02:00:37] Art Bell:  
 No, I'm thoroughly I think in tune with what you're talking about. Everything again has a specific frequency,

@@ -3029,7 +3029,7 @@ Yeah.
 But did he not die on a motorcycle down out front of the beach? He was going too fast. We were taking turns on this motorcycle. Woman from the middle lane cut across right in front of him into the parking
 
 [02:33:00] Art Bell:  
-That was the Grim Reaper.
+Maybe that was the Grim Reaper.
 
 [02:33:02] Caller 33 (Pat):  
 I'm telling you.

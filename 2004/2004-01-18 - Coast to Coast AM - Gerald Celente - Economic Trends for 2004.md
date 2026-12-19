@@ -1547,7 +1547,7 @@ In what form? Coins, bullion, anything? Futures? What?
 I don't. Well, you know, doing futures. Wait, I have to tell you, I made a lot of money. It was very miserable. It was. It's not fun to do.
 
 [02:00:31] Art Bell:  
-That's a gutsy thing to do.
+No, it's a gutsy thing to do.
 
 [02:00:32] Gerald Celente:  
 Yeah, and I would never do that. What I do now, and I don't believe.
@@ -2327,10 +2327,10 @@ Oh, okay.
 Yeah, well, I'm sure he's right about that. All right, we are very short on time. Wildcard line, you're on the air with Gerald Celente. Hello. Hello. Hello.
 
 [02:45:36] Caller 16:  
-Yes, just a quick question regarding gold for the average guy or whatever, like gold coins, something like
+Yes, just a quick question regarding gold for the average guy or whatever, like gold coins, something like that.
 
 [02:45:45] Gerald Celente:  
-Tell you the coin that I like. It's called the Vienna Philharmonic, and when you buy an ounce of gold, an ounce is an ounce is an ounce. You pay different premiums because of the intricacy of how the coin is stamped.
+Yeah, I'll tell you the coin that I like. It's called the Vienna Philharmonic, and when you buy an ounce of gold, an ounce is an ounce is an ounce. You pay different premiums because of the intricacy of how the coin is stamped.
 
 [02:46:01] Caller 16:  
 Okay,

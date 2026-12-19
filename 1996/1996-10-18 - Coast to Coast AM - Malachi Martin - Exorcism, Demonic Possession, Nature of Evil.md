@@ -2808,14 +2808,11 @@ But it's still a good morning, though.
 [04:11:54] Art Bell:  
 It's not one of the three-
 
-[04:11:56] Malachi Martin:  
-Not one of the three days of darkness somewhere.
-
-[04:11:58] Art Bell:  
-No, no, no.
+[04:11:56] Art Bell:  
+Not one of the three days of darkness somewhere in the world?
 
 [04:11:58] Malachi Martin:  
-It's just good old American rain, you know. And it's probably the tail end of some hurricane or something out in the Atlantic.
+No, no, no. It's just good old American rain, you know. And it's probably the tail end of some hurricane or something out in the Atlantic.
 
 [04:12:06] Art Bell:  
 All right.

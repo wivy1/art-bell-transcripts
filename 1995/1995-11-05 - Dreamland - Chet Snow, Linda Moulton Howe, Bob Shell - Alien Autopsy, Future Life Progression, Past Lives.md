@@ -113,47 +113,47 @@ Right.
 [00:08:04] Linda Moulton Howe:  
 And yesterday, I interviewed Bob about what he saw at the Düsseldorf conference, including the unedited... And
 
-[00:08:17] Bob Shell:  
+[00:08:17] Bob Shell (recording):  
 What you can see is a being that looks similar to the one seen in the autopsy, lying on a table. Maybe it's a cot in a dimly illuminated area, which may be inside of a tent. You can't really tell it's a tent. It's a dark area. There's an emergency lantern hanging directly over the table that the creature's on. There's two people behind the table, and for convenience, I'm just calling them medical technicians because that seems to be what they are. They're wearing white lab coats like a medical technician would wear. The creature's not moving, at least not visibly moving. I do want to have someone look at this on a computer and see if any chest movement can be detected.
 
-[00:09:06] Linda Moulton Howe:  
+[00:09:06] Linda Moulton Howe (recording):  
 Does the head seem the same? Does the side seem the same? What? The head?
 
-[00:09:10] Bob Shell:  
+[00:09:10] Bob Shell (recording):  
 It's Again, it's not very clearly lighted, but the head does appear to be the same kind of a creature. Based on the height of the two people behind the table, just guesstimating height, it looks like this creature is larger than the one we've seen in the autopsy that's out on video.
 
-[00:09:25] Linda Moulton Howe:  
+[00:09:25] Linda Moulton Howe (recording):  
 Taller, longer?
 
-[00:09:27] Bob Shell:  
+[00:09:27] Bob Shell (recording):  
 Longer, taller. Yes, that's right. And...
 
-[00:09:30] Linda Moulton Howe:  
+[00:09:30] Linda Moulton Howe (recording):  
 Does the feet stick out, or...
 
-[00:09:32] Bob Shell:  
+[00:09:32] Bob Shell (recording):  
 The? The feet. The feet stick out from the bottom. It's covered by a sheet or a white piece of cloth, anyway. The feet stick out at the bottom. The head sticks out at the top, and the right hand and part of the right arm stick out on the side.
 
-[00:09:45] Linda Moulton Howe:  
+[00:09:45] Linda Moulton Howe (recording):  
 How many fingers and toes?
 
-[00:09:47] Bob Shell:  
+[00:09:47] Bob Shell (recording):  
 Now, the tape that we saw wasn't clear enough to count the toes. The feet are fairly well shattered anyway. The fingers are hard to see, but I'm - I'd say 95 percent sure that there are six of them. I tried several times counting them, and it always looked to me like there were six of them. The head does have the big black eye covers, like we've seen in the autopsy. So it appears to be the same kind of creature, but it appears to be a taller member of the same type of creature. According to Philip, who has seen both autopsies, both the tent footages, the creatures in both autopsies appear to be about the same size. This one again closer. So we do have on film three out of the four creatures that were supposed to have been at the crash. It's really impossible to tell exactly what these people, these medical technicians, are doing to this creature. But it looks like what they're doing is removing a fairly large quantity of wet, dark cloth. It could be surgical gauze saturated with a dark fluid like blood. It could be some other kind of cloth that's already dark in color. But if you assume they're medical technicians doing some kind of medical procedure, then it looks like what they're doing is removing a wound dressing, preparatory to perhaps replacing it with fresh dressing, and if they are in fact removing a wound dressing as saturated as the material appears to be from the way it flops around when they lift it up, I'd say that the creature had lost a considerable amount of fluid. But this is really speculation because we really don't know exactly what they're doing. It's just an impression of what they're doing.
 
 The other piece of film that surfaced at Düsseldorf that I did see because it was surfaced the day I was there is some film that was brought to Düsseldorf by an Italian member named Bongiovanni. Mr. Bongiovanni received this film from a friend of his in Brazil, and this film shows disc-type flying saucer on top of a military flatbed truck. Wendelle Stevens, who was at the conference, said that this was a standard-issue military flatbed from the 40s, and that the bed of the truck measures 40 feet long. In which case, the saucer is about half - the diameter of the saucer is about half the length of the trailer, which means the saucer is roughly 20 feet in diameter.
 
 The first sequence on this film shows the saucer on the back of the truck being supported vertically by some scaffolding. Second sequence shows it inside of a hangar, and again, Wendell says the hangar has every resemblance to being a hangar at Wright-Patterson from his days of being there, and the third part of the sequence shows some large object being hoisted out from inside the saucer by chain, and this large, strange-looking object is identified as the power plant of the saucer. All I can say about this film is that it looked good, in the sense that if it's a fake, it's an extremely well-done fake. Mr. Bongiovanni says that he can get the original film. What he had with him in Düsseldorf was a videotape made from the film, and if he can in fact get the original film, then we can go to work on verification of it also.
 
-[00:13:27] Linda Moulton Howe:  
+[00:13:27] Linda Moulton Howe (recording):  
 Can you give a little bit more detail on the object that is on the film? Is it lens-shaped, egg-shaped? What is the shape and color? And
 
-[00:13:34] Bob Shell:  
+[00:13:34] Bob Shell (recording):  
 It's the traditional saucer-shaped flying saucer, the one that looks like two saucers placed together. It's very shiny metal. It's black and white, so we can't tell color, but it's very shiny metal. It is smashed in on one side, apparently from an impact. It has a rip in the surface skin on it, also.
 
-[00:13:57] Linda Moulton Howe:  
+[00:13:57] Linda Moulton Howe (recording):  
 Can you see anything hanging out of where it's ripped?
 
-[00:14:00] Bob Shell:  
+[00:14:00] Bob Shell (recording):  
 The area where it's smashed in, you can see quite clearly the internal structure, which is a latticework of what look like metal I-beams. The I-beams look like they're probably similar to the I-beams we've seen in Santilli's film in the debris very complex latticework of I-beams and a metal skin stretched tightly over it, is my impression from looking at it. You can't really see inside the saucer because it's quite dark in it. And then again, there's the sequence of this very strange-looking object being hoisted out on the - in the chain hoist. It's not something that looks like anything I've ever seen before.
 
 [00:14:43] Linda Moulton Howe:  
