@@ -470,7 +470,7 @@ I'm sure of it. I'm not saying I'm sure of it because we're going to do it neces
 Yes.
 
 [00:50:59] Paul Moller:  
-So you can imagine what's going to happen the next ten years. I mean, you can see the traffic today coming to a stop. In your wildest imagination, I don't think people can understand what's going to happen the next ten years on the highway.
+So you can imagine what's going to happen in the next ten years. I mean, you can see the traffic today coming to a stop. In your wildest imagination, I don't think people can understand what's going to happen the next ten years on the highway.
 
 [00:51:11] Art Bell:  
 You know, the audience is also reacting to the news of the day. That's what audiences always do, and there is a lot of news about car bombs and truck bombs, and people are saying, "Boy, what a nightmare!" As far as terrorism is concerned, now you've got bombs delivered from the air. Has that occurred to you in recent years?
@@ -1166,7 +1166,10 @@ So it's gone, and it's that's that noise has disappeared entirely.
 All right, all right. Well, Dr. Paul Moller is my guest, and he's the kind of guy they're singing about here. You know, up from nothing. Why? Because he had a better idea. This is Coast to Coast AM in the nighttime.
 
 [01:46:31] Ross Mitchell (recording):  
-This part of the show listen online with Streamlink. Log on to `coasttocoastam.com`. Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+This part of the show listen online with Streamlink. Log on to `coasttocoastam.com`.
+
+[01:48:22] Ross Mitchell (recording):  
+Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:48:58] Art Bell:  
 A program designed to lead the way, and it does. And we've got somebody who leads the way himself on it right now, Dr. Paul Moller, designer, perhaps producer of the Skycar. It's a real thing, the real McCoy. It's about to be airborne in the spring for the world press. It'll happen over a lake, and it may well be your future mode of transportation. Your chance to talk to Dr. Moller coming right up. Once again, Doctor Moller, Doctor, before it gets away from me here, is there anything that we should have talked about this time in this interview that we didn't cover in depth sufficiently, or that we didn't cover at all?
@@ -1550,7 +1553,7 @@ Good night, doctor.
 Thank you very much.
 
 [02:08:22] Art Bell:  
-Take care. Okie dokie. In the next hour, we're going to shift gears big time, and we're going to talk to a vampire. How frequently on radio or television or anything else do you get to interview a vampire? Not too frequently, I would say, but we're going to do it.
+Take care. Okie dokie. In the next hour, we're going to shift gears big time, and we're going to talk to a vampire. How frequently on radio or television or anything else do you get to interview a vampire? Not too frequently, I would say, but we're going to do it next.
 
 [02:10:05] Ross Mitchell (recording):  
 Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard Line at 775-727-1295. To talk with Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
@@ -1883,7 +1886,7 @@ There's a lot of fear which is attached to death, which is deeply embedded into 
 There's
 
 [02:28:40] Nemo Hennessy:  
-Sometimes people who, in a very real sense, aren't very much there to begin with, and so as a consequence, there isn't really, if you will, an occupant. Again, the idea that we are in a body to begin-that's
+Sometimes people who, in a very real sense, aren't very much there to begin with, and so as a consequence, there isn't really, if you will, an occupant. Again, the idea that we are in a body to begin with, that's
 
 [02:28:54] Art Bell:  
 A little bit of a judgment call. A little bit of a judgment call there.
@@ -2120,7 +2123,7 @@ Uh-huh, just improving the way they feel and taking all that sort of milking the
 Yes, the human herd.
 
 [02:43:37] Art Bell:  
-The human herd. You see, it's necessary to kind of read in between the lines what you say, because I realize you're very adept at putting things in a almost acceptable way, you know, for people to listen to and say, "Well, hey, vampirism. No, never thought about it that way. Maybe."
+The human herd. You see, it's necessary to kind of read in between the lines of what you say, because I realize you're very adept at putting things in a almost acceptable way, you know, for people to listen to and say, "Well, hey, vampirism. No, never thought about it that way. Maybe."
 
 [02:43:54] Nemo Hennessy:  
 Well, for those who would accept it, there is the possibility, and they will find they're attracted to it. For those who find that it's objectionable, it's questionable whether they would ever get past that objection. We see what we look for; we look for what we see, and our perceptions are altered by what we expect.
@@ -2186,7 +2189,7 @@ We're doing this interview, and you know what? I don't even know where you, what
 Oh, I'm in Washington State.
 
 [02:45:57] Art Bell:  
-Washington State. All right. So you're on Pacific time, but nevertheless, it's a ten or two or so. You know. Now, are you a night creature? Are you nocturnal by choice?
+Washington State. All right. So you're on Pacific time, but nevertheless, it's ten to two or so. You know. Now, are you a night creature? Are you nocturnal by choice?
 
 [02:46:09] Nemo Hennessy:  
 Yes, I am. I go to bed around eight p.m. and I get up usually around four a.m.
@@ -2336,7 +2339,7 @@ Nemo, it's really interesting that you should say that. I have come to have cert
 What we would say is that that is you, and we have a procedure called the de-identification principle, which is taught at Second Circle in detail.
 
 [02:57:40] Art Bell:  
-Second Circle.
+Second Circle?
 
 [02:57:42] Nemo Hennessy:  
 Second Circle. There are five circles or five grades of accomplishment within the temple, based on written testimony from the members to their accomplishment. And second circle is where a person has validated that the temple is real and not just a joke, and that life force is real. If you wish, I can explain the others very quickly.
@@ -2420,7 +2423,19 @@ Yes.
 And then when they go into a ritual, and it does not have to be ritual, but it simply is a good way to structure things so that people basically do it right, if you will, a means to make contact. Then the life force that is excess, then that has been brought together above what you need is given to those who have been contacting you. They in turn return it to the member. This is called the reign of mercy. This carries with it the unconscious learning patterns from that more developed person to help the member advance more rapidly. Frankly, all knowledge, all skills that we really possess are unconscious. That's where the memories are, and it is possible to have direct transmission to the unconscious. In fact, this entire temple approach of going through the conscious mind, we hope will be as effective as the old ways. But it certainly still has to be tested thoroughly. It does seem to be working. So the teachings of the temple are nothing more than attempting to put into words what is transmitted by the undead. When you were asking about the future, I should also probably mention that, from a Nightside perspective, the temple teaches that the current state of human consciousness is quite unstable, fairly recent in terms of history. Probably one of the most excellent demonstrations I thought of this was written by Dr. Julian Jaynes of Princeton in his book The Origin of Consciousness in the Breakdown of the Bicameral Mind. And we do expect to see that more stable condition come to most people and not very far away, especially as people acquire longer lives. So as this consciousness shift happens, it'll be tremendously upsetting. A great deal of violence will probably occur as a consequence, but the final result will be beautiful.
 
 [03:05:26] Art Bell:  
-Most religions might not quite say it that way, but it boils down to about the same thing in the end. Great deal of what's out there is the same. Yeah. We're going to go through a very rough period, whoever you listen to. But then on the other side, it's going to be-I don't know-roses. Better than roses. Better than roses. Better than roses. You're obviously an extremely intelligent person.
+Most religions might not quite say it that way, but it boils down to about the same thing in the end.
+
+[03:05:35] Nemo Hennessy:  
+A great deal of what's out there is the same.
+
+[03:05:37] Art Bell:  
+Yeah. We're going to go through a very rough period, whoever you listen to. But then on the other side, it's going to be-I don't know-roses.
+
+[03:05:46] Nemo Hennessy:  
+Better than roses.
+
+[03:05:47] Art Bell:  
+Better than roses. Better than roses. You're obviously an extremely intelligent person.
 
 [03:05:54] Nemo Hennessy:  
 You're very kind.
@@ -2717,7 +2732,7 @@ Hello. I have two questions for Nemo.
 Yeah.
 
 [03:23:22] Caller 21 (Ron):  
-Okay, Nemo. You've mentioned this question number one that you could draw energy from humans and animals. Can you draw energy from, let's say, trees and plants?
+Okay, Nemo. You've mentioned, this is question number one, that you could draw energy from humans and animals. Can you draw energy from, let's say, trees and plants?
 
 [03:23:33] Nemo Hennessy:  
 Yes, I do believe that is possible, Ron. And part of the issue is that the energy which comes through the human body is highly condensed, and it's also in parallel with our own. The morphogenic shape that surrounds the human body that helps to maintain physical reality of the body matches our own. The further you move away from a human being, the less that you're easily able to relate to that. After all, pranayama from the different yogic practices is just another version of working with life force, and commonly yogis will work with simply drawing it in from the atmosphere. This requires a tremendous amount of work, though, years and years. When a person who has the sensitivity to feel it does it with a human being, they absorb some of the human energy. Things are entirely different. I might mention also that with the yogic approaches, there's so much attention paid to being in the presence of a master, having darshan, and that is probably because they are finally tapping into human life force, which is more powerful.
