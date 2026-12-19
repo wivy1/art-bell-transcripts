@@ -1236,7 +1236,7 @@ It's quite fortuitous I would get in touch with you tonight, actually. When you 
 Yes, sir.
 
 [02:06:29] Caller 11 (Steve):  
-My brother lives up there, and he came by the book signing and got me an autograph copy.
+My brother lives up there, and he came by the book signing and got me an autographed copy.
 
 [02:06:33] Art Bell:  
 Oh, no kidding.
