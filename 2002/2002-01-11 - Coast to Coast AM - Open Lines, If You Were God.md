@@ -2181,7 +2181,7 @@ Self-fertilization.
 Exactly.
 
 [01:53:42] Caller 37 (Jim):  
-Well, today a shark. The earthworm, and they have both sexes in one body. Know how much that would calm down a household. Not to have him and her fighting over stuff, and to take it one step further, I think I'd make everybody the same color. And I have no idea what color that could be-green, blue-I don't care.
+Well, today a shark. The earthworm, and they have both sexes in one body. You know how much that would calm down a household? Not to have him and her fighting over stuff, and to take it one step further, I think I'd make everybody the same color. And I have no idea what color that could be-green, blue-I don't care.
 
 [01:54:06] Art Bell:  
 But my wife came in. My wife came in a little while ago and said polka dots. There you go. But then you know we'd find people with differently placed polka dots, and God help somebody who would be born with dashes, right? So you know, I'm sure we'd get around to it if we still want it. But anyway, I appreciate your call.
@@ -2661,7 +2661,7 @@ Oh yeah, and sometimes and
 Then root canals down in there. First, you got to have the root canal, and then they shave the tooth and take.
 
 [02:12:50] Caller 45:  
-Well, I like how they try and talk to you when you can't say anything when your face is sliding off your skull. But yeah, there's just thousands and thousands of people I can't stand.
+Well, I like how they try and talk to you when you can't say anything when your face is sliding off your skull. But yeah, there's just thousands and thousands of people that can't stand-
 
 [02:13:04] Art Bell:  
 Now, now listen, I'm curious: could a person, if they were really careful, take us a mirror or something, and would it be on the outside or would it be on the inside? In other words, could they check and see if they've been so marked?

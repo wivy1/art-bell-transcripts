@@ -1356,7 +1356,7 @@ Yeah, it's kind of like your tonsils. It does something. We just don't know what
 All right, to North Carolina again, and Les. Hi.
 
 [02:47:06] Caller 12 (Les):  
-Hey, Art. Many Roswells to you, Jason. According to your the best math available. Where would Planet X be coming from? And I'll take my answer off the air. Thank you, guys.
+Hey, Art. Many Roswells to you. Jason, according to your— the best math available, where would Planet X be coming from? And I'll take my answer off the air. Thank you, guys.
 
 [02:47:21] Art Bell:  
 Oh, that's a really, really, really good question. If you were going to look in a direction, Jason, and you were directing a telescope to keep an eye out, where would you tell them to look?

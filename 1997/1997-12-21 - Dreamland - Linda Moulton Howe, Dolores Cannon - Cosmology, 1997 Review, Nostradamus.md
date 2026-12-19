@@ -107,7 +107,13 @@ Well, I believe the Hubble recently observed the dying of stars and the gases pr
 That's right, and that's matter producing matter. What these scientists at Princeton have done, and what David Bohm is talking about, is a conversion of energy to matter and matter back to energy in terms of light, which is it is in many ways remarkable because long ago there was a test of this called the Bell's experiment, in which they were experimenting with photons in a laboratory and they were testing the spin of the photons. It's been reproduced many times, and recently there have even been further evolutions on this test. And what they found is that the spin and the relationship of the photons, no matter what they did in the experiment, no matter where, no matter how far apart they put them, the photons acted as if every photon knew what every other photon was doing.
 
 [00:17:25] Art Bell:  
-Okay, hold it right there. We'll be right back.
+Okay.
+
+[00:17:26] Linda Moulton Howe:  
+The implication is the universe is connected from one end to the other.
+
+[00:17:30] Art Bell:  
+Hold it right there. We'll be right back.
 
 [00:17:34] Unknown Speaker 1 (recording):  
 This is Dreamland with Art Bell. Now here again is Art.
@@ -938,7 +944,7 @@ Hi, Miss Cannon. Do you think it would be possible that these lives that people 
 Well, this question is asked to me a lot. A lot of people say it could be genetic memory, just you know, from the cellular memory, or could it be from the great collection out there? I've delved into that, but really, I don't think so because when I do the therapy, the person will go to a lifetime that has great importance in this life that will explain their problems, sometimes physical problems, you know, and phobias. And I think, and it's always very specific that they know it relates to them. And I don't think it is cellular memory because of the one case, for instance, that I had where the girl was a Japanese man, and now she's a blonde American living here. And in the Japanese life, him and all his family died in the atomic bomb, so there's no way it could be cellular memory there.
 
 [01:17:58] Caller 2:  
-Well, if it was part of the collective consciousness, wouldn't everything be remembered by everyone? And maybe it's not just that specific person remembering that other life that I thought was there. It was part of the collective consciousness, and maybe that's why we're able to speak to Nostradamus because we're all part of that.
+Well, if it was part of the collective consciousness, wouldn't everything be remembered by everyone? And maybe it's not just that specific person remembering that other life that I thought was there. Maybe it was part of the collective consciousness, and maybe that's why we're able to speak to Nostradamus because we're all part of that.
 
 [01:18:18] Dolores Cannon:  
 Well, like I said in the beginning, when I'm speaking to Nostradamus, he is not dead. He is alive, living his life.

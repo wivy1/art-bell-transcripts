@@ -169,7 +169,7 @@ Oh, I'll slap myself.
 We're on KOMO 1000 on the dial.
 
 [00:30:03] Caller 3 (Gary):  
-That's right, 1000 AM. Yeah, listen, Art, I think it's very, very interesting that you tell your story over and over, and I think it's very good publicity because, just as you mentioned, I don't think the people that haven't seen you evolve can understand how it, like, the shock of that would rearrange your psychic universe.
+That's right, 1000 AM. Yeah, listen, Art, I think it's very, very interesting that you tell your story over and over, and I think it's very good publicity because, just as you mentioned, I don't think the people that haven't seen UFOs can understand how it, like, the shock of that would rearrange your psychic universe.
 
 [00:30:19] Art Bell:  
 Yeah, I can only. There is no way. It just has to happen to you. That's all.
@@ -187,7 +187,7 @@ Yeah, Art, I think the important effect to me, though, would be more the importa
 You think there'd be a Kreskin Bush summit?
 
 [00:30:55] Caller 3 (Gary):  
-I think even if there was it, I think Bush would be you know he would simply be overwhelmed by this news would just simply take over everything if it was well documented.
+I think even if there wasn't, I think Bush would be you know he would simply be overwhelmed by this news would just simply take over everything if it was well documented.
 
 [00:31:04] Art Bell:  
 Then there's the Verdants.
@@ -1051,7 +1051,7 @@ You would think, in the way that you are able and have discussed things on tonig
 You're being complimentary, thank you. Students here are very parochial. I've actually had more international students. About ten percent of my class this year was international study abroad students, mainly from the United States. They're pretty loyal because they're the bright students and they're here to learn. But a lot of our local students are parochial. They're interested in their part-time job and they've got other interests, and so they weigh up a lecture against a commitment for some extra cash on the job, and they take the job.
 
 [02:04:26] Art Bell:  
-Yeah, it's funny. You really do remind me of that scientist from On the Beach. I have sort of an attitude about you. All right, all right. Let's let the audience ask a few questions. East of the Rockies, you're on the air with Ted Bryant in New South Wales. Where are you, please?
+Yeah, it's funny. You really do remind me of that scientist from On the Beach. You have sort of an attitude about you. All right, all right. Let's let the audience ask a few questions. East of the Rockies, you're on the air with Ted Bryant in New South Wales. Where are you, please?
 
 [02:04:44] Caller 6 (Eddie):  
 Ah, this is Eddie from New York. Good morning, Art, and good evening, Ted. How are you? All right. I'll ask my question, and then I'll let you respond. Okay. I saw a report recently regarding I don't know if it was the Canaries, a volcanic island off the west coast of Spain, and they said if these volcanoes should ever become active, that the stored water would heat up, causing the western slopes of the volcano to just fall right into the sea, which would cause a tsunami. They said a super tsunami heading towards the east coast of America. I was wondering how devastating would it would be, what kind of warning, and if Ted was familiar with it at all.

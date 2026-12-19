@@ -827,7 +827,7 @@ Yes, I have.
 Okay.
 
 [00:36:39] Art Bell:  
-What are you in? Are you in that condition?
+Why? Are you in that condition?
 
 [00:36:41] Caller 12 (Dee):  
 I'm afraid not now.
@@ -1997,7 +1997,7 @@ You are listening to Electronic Voice Phenomena, i.e. voices from the other side
 Trudy in Sacramento, California, brings up an interesting point. She says, "I don't feel these are good voice clips. They just leave one confused about what's going on with the other side." Research and communication is still going on from the other side, so she firmly believes that. But she doesn't like the tone of these recordings because she says it confuses people about the other side. Well, we're not really here to, in my opinion, give you fluff. I mean, we're here to give you what it is they get, and this is what they're getting. I mean, if you listen to them, if anything, they argue the opposite argument that I do, and that apparently Trudy does too. They argue that these are not really evil spirits at all. However, I don't believe that. Some of these sound pretty evil to me. But you know, it does. I suppose it could confuse somebody about the nature of death and of life, or you know, continued consciousness following death. It could confuse people, couldn't it? Have you thought of that?
 
 [01:53:24] Barbara McBeath:  
-Yes, but you've got to take into consideration the location of where we recorded these voices. This prison really a horrendous place to be incarcerated. It wasn't a country club like a lot of the new prisons today. They didn't even get hot running water into this prison until 1978.
+Yes, but you've got to take into consideration the location of where we recorded these voices. This prison was really a horrendous place to be incarcerated. It wasn't a country club like a lot of the new prisons today. They didn't even get hot running water into this prison until 1978.
 
 [01:53:50] Art Bell:  
 Wow.

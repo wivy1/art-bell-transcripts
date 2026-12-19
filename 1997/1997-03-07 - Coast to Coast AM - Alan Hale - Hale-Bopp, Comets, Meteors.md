@@ -637,7 +637,7 @@ Hale-Bopp right now is strictly a northern hemisphere object. But do not despair
 However, it is at that point leaving the proximity of the sun, right?
 
 [00:49:36] Alan Hale:  
-Right. So it's going to be fading, and will probably have faded some by that point. But it should still be a fairly bright and impressive object. And in fact, the going back to a comet I made a little bit earlier, it's after the comet has gone around the sun is one times when you have your best tail development. So they may actually have a very impressive object, maybe not quite as bright as what we had had in early April, but may actually have a fairly decent tail, bright tail associated with this thing.
+Right. So it's going to be fading, and will probably have faded some by that point. But it should still be a fairly bright and impressive object. And in fact, the going back to a comment I made a little bit earlier, it's after the comet has gone around the sun is one times when you have your best tail development. So they may actually have a very impressive object, maybe not quite as bright as what we had had in early April, but may actually have a fairly decent tail, bright tail associated with this thing.
 
 [00:50:00] Art Bell:  
 Are you tempted to want to fly to Australia and see it from there?
@@ -961,7 +961,7 @@ I believe it. Don't quote me on that. It's somewhere around that. But of course,
 Oh, so as it goes round and round, eventually, if it is all ice, It will. If someday it'll just be gone, or is there, is there a core to it?
 
 [01:11:20] Alan Hale:  
-No, that pretty much is the core. There's ice. There's dust. There's organic materials and all sorts of junk. It's kind of a mixture of all this junk going through space. But yes, every time a comet goes around the sun, it loses its material, loses some of it, which never comes back to it. So you give a comet going around the sun enough times, eventually it loses all its volatiles and it disintegrates. We've seen this happen several times. In fact, it happened rather dramatically with a comet that appeared last fall. We saw this comet come in. It actually came bright enough to be visible to the naked eye briefly, but apparently it was a very tiny object. And as it came around the sun, just that was it.
+No, that pretty much is the core. There's ice. There's dust. There's organic materials and all sorts of junk. It's kind of a mixture of all this junk going through space. But yes, every time a comet goes around the sun, it loses its material, loses some of it, which never comes back to it. So you give a comet going around the sun enough times, eventually it loses all its volatiles and it disintegrates. We've seen this happen several times. In fact, it happened rather dramatically with a comet that appeared last fall. We saw this comet come in. It actually came bright enough to be visible to the naked eye briefly, but apparently it was a very tiny object. And as it came around the sun, just disintegrated. That was it.
 
 [01:11:58] Art Bell:  
 It got used up and
@@ -1120,7 +1120,7 @@ Yeah, and that was about forty-two hundred years ago. The reason that's differen
 Are we able to predict where it will cross next time?
 
 [01:23:08] Alan Hale:  
-It will come in on pretty much the same orbit that it came in this time. So they, somebody looking in four hundred years now, should be able to find it somewhere coming up from Sagittarius.
+It will come in on pretty much the same orbit that it came in this time. So they, somebody looking in twenty-four hundred years now, should be able to find it somewhere coming up from Sagittarius.
 
 [01:23:18] Art Bell:  
 Oh, all right. Well, I could go on asking questions forever, but I'm not going to. I'm going to turn it to the audience. First time caller line, you're on the air with Dr. Alan Hale. Where are you, please?
