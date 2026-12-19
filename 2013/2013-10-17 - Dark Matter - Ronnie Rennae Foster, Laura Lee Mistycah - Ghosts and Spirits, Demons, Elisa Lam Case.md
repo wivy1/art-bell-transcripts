@@ -803,13 +803,19 @@ Are you ready for this one? Oh boy.
 Probably not, but go ahead.
 
 [01:15:12] Ronnie Rennae Foster:  
-Yeah. So the ghosts are all gone, and now we had to deal with our demon and the egg. And Laura Lee woke him back up,
+Yeah. So the ghosts are all gone, and now we had to deal with our demon and the egg. And Laura Lee woke him back up, and he was ticked off.
 
-[01:15:22] Laura Lee Mistycah:  
-And he was ticked off. He was not a happy camper, and he's smelling again and raising all kinds of heck. And everybody smelled this rotten egg smell, and he's cursing, and he's spitting, and he's fuming, and it was horrible.
+[01:15:25] Laura Lee Mistycah:  
+He was not a happy camper, and he's smelling again and raising all kinds of heck.
 
-[01:15:42] Ronnie Rennae Foster:  
-And I'm thinking now, what do I do with him? You see, when we cross most ghosts, we don't make them go anywhere. It is-it's not something we force them to do. And so, what we found, if we can find something that they loved and bring them down the portal, because we create a portal to the other side, if we bring them back through the portal, it might help that ghost go. Well, nothing was working with that ghost.
+[01:15:31] Ronnie Rennae Foster:  
+And everybody smelled this rotten egg smell, and he's cursing, and he's spitting, and he's fuming, and it was horrible.
+
+[01:15:42] Laura Lee Mistycah:  
+And I'm thinking now, what do I do with him?
+
+[01:15:45] Ronnie Rennae Foster:  
+You see, when we cross most ghosts, we don't make them go anywhere. It is-it's not something we force them to do. And so, what we found, if we can find something that they loved and bring them down the portal, because we create a portal to the other side, if we bring them back through the portal, it might help that ghost go. Well, nothing was working with that ghost.
 
 [01:16:15] Laura Lee Mistycah:  
 Because he was an atheist.
@@ -1007,10 +1013,10 @@ Oh boy, is it and that guilt and I believe that when we cross, we do what's call
 It's going to be a rough movie.
 
 [01:31:54] Ronnie Rennae Foster:  
-Yeah, it's going to be a real rough movie.
+Yeah.
 
-[01:31:56] Art Bell:  
-I listen. I want to note here that, of course, Dannion has been a very close friend of mine for yeah a lot of years, and I know he does a lot of hospice work with veterans, particularly, and I know that you're working with him on those projects, and you are to be commended for that.
+[01:31:55] Art Bell:  
+It's going to be a real rough movie. I listen. I want to note here that, of course, Dannion has been a very close friend of mine for yeah a lot of years, and I know he does a lot of hospice work with veterans, particularly, and I know that you're working with him on those projects, and you are to be commended for that.
 
 [01:32:17] Ronnie Rennae Foster:  
 Thank you. Because doing the hospice work and sitting at the bedside of somebody that's dying is one of the greatest gifts that I receive. Because I also know they're not going to become a ghost, since I'm loving them into that next world. I've had veterans die in my arms, and I've just loved them into that next place, and they die in ecstasy with a smile on their face.
@@ -1673,7 +1679,10 @@ Hey, Art. Mega Roswells to you.
 Thank you.
 
 [02:16:43] Caller 5 (Keith):  
-I've got two quick questions. One is, you always hear about these haunted places that have children, and I hate to think that children don't get a free pass to the other side. So, what do you say about that?
+I've got two quick questions. One is, you always hear about these haunted places that have children, and I hate to think that children don't get a free pass to the other side.
+
+[02:16:53] Art Bell:  
+So, what do you say about that?
 
 [02:16:56] Ronnie Rennae Foster:  
 Yeah. All right. Well, they don't get a pass to the other side in all cases. One of the first child ghosts I came across was a young boy about four years old, and it was at the Glover Mansion. And what happened was he was always told not to play by the windows, the upper floor windows, and he didn't listen, and so he actually fell out the window and died. And because he was, his last thought was, "Mummy and Daddy won't love me anymore," and I could see him so clearly. He had little knickers on and a white shirt and suspenders, and the thought, "Mummy and Daddy won't love me anymore," is what kept him stuck because he did something wrong and he was guilty. And what I had to do for him was, I called his parents back. I mean, what better way to help the child cross? And his parents came back and brought him through the tunnel, and he stopped to say goodbye. A lot of ghosts just go, but he was so cute because he turned and he said thank you. It's like wow, wow. So yeah, sometimes go children that die in extreme situations like fire or suddenly can sometimes get stuck.
@@ -2493,8 +2502,11 @@ It's their spirit, or it's the spirits of them. But they're coming to tell you t
 [03:16:21] Caller 21 (Sarah):  
 Oh, okay, that never occurred to me at all, and I'm right here, right near the volcano over here, and I didn't know if that electromagnetic field just pulls in a lot more stuff or not.
 
-[03:16:39] Laura Lee Mistycah:  
-Yeah, it could. I would also maybe do a little activism and see if they go away. If you start, like Ronnie said, they want need help. So perhaps if you, in your spare time, you can, you know, sign petitions or whatever to help these manta rays. And I think you're going to get really connected to them, like Ronnie is with the whales and the dolphins. I think you have a real connection to that those life forms and to their energy, and so I would just pursue that because obviously they're coming to connect with you, and I'm sure that you're going to find a good synergistic, symbiotic relationship with them.
+[03:16:39] Art Bell:  
+Yeah, it could.
+
+[03:16:40] Laura Lee Mistycah:  
+I would also maybe do a little activism and see if they go away. If you start, like Ronnie said, they want need help. So perhaps if you, in your spare time, you can, you know, sign petitions or whatever to help these manta rays. And I think you're going to get really connected to them, like Ronnie is with the whales and the dolphins. I think you have a real connection to that those life forms and to their energy, and so I would just pursue that because obviously they're coming to connect with you, and I'm sure that you're going to find a good synergistic, symbiotic relationship with them.
 
 [03:17:32] Art Bell:  
 All right, manatees or dolphins, or cats or dogs, ladies, is it your view they have souls?
