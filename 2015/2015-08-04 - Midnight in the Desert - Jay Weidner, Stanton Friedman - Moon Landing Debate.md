@@ -942,7 +942,13 @@ Well, this is actually how I got started on my whole journey years ago. I discov
 All right, here's somebody I think might agree with you from Cleveland, Ohio. Something about Freemasons. Hello.
 
 [01:48:47] Caller 1:  
-Yes. Hi. Hi. You know, I've heard various thoughts and conspiracy about the Freemason being involved with the Buzz Aldrin thing and the flag being brought to the moon. I wonder what your guests thought about that.
+Yes. Hi.
+
+[01:48:48] Art Bell:  
+Hi.
+
+[01:48:50] Caller 1:  
+You know, I've heard various thoughts and conspiracy about the Freemason being involved with the Buzz Aldrin thing and the flag being brought to the moon. I wonder what your guests thought about that.
 
 [01:49:00] Stanton Friedman:  
 Well, I don't know of any connection between Buzz and Freemasons. I've met Buzz, but I don't know whether there's a Freemason attribute or connection at all. Do you, Jay?
@@ -1477,7 +1483,13 @@ They were all Freemasons, Art. Just like all the people that worked on Trinity, 
 Okay. No, my question was, what does that mean?
 
 [02:24:53] Jay Weidner:  
-Well, it means that you'll keep a secret. That's really what it means. You take an oath as a Freemason to protect your brothers, and if you make everybody on the project a Freemason, then everybody has to be quiet. Then you keep the secret oath. Okay. That's how they do it.
+Well, it means that you'll keep a secret. That's really what it means. You take an oath as a Freemason to protect your brothers, and if you make everybody on the project a Freemason, then everybody has to be quiet.
+
+[02:25:06] Art Bell:  
+Then you keep the secret oath.
+
+[02:25:08] Jay Weidner:  
+Okay. That's how they do it.
 
 [02:25:10] Art Bell:  
 Stanton, you have any argument with any of that?
