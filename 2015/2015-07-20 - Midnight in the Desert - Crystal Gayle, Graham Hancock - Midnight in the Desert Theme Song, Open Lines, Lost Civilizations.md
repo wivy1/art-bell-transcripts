@@ -707,7 +707,7 @@ It's almost like a dinosaur, you know. You don't want to. You'd like to see it c
 I think it's a nice thing for him to do that the kids get to see it.
 
 [01:33:49] Dennis Lynch (recording):  
-It's more cool to watch it, look at it than eat it.
+It's more cool to watch it and look at it than eat it.
 
 [01:33:53] Leo Ashcraft:  
 The new movie Selfless, released this month, is a provocative psychological science fiction thriller. An extremely wealthy man dying from cancer undergoes a radical medical procedure that transfers his consciousness into the body of a healthy young man.
