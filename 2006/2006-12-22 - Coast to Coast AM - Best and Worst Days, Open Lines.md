@@ -790,7 +790,7 @@ Art, how are you, my friend?
 I'm well, sir.
 
 [01:41:20] Caller 17 (Sean):  
-Good, good. A fellow radio person. I never heard your show before, but I'm hearing it today, and I had to call it with my story.
+Good, good. I'm a fellow radio person. I never heard your show before, but I'm hearing it today, and I had to call it with my story.
 
 [01:41:27] Art Bell:  
 Okay.
@@ -814,7 +814,7 @@ That's as disgusting as it gets. The rest is just hilarious. I have to share thi
 Okay.
 
 [01:43:22] Caller 17 (Sean):  
-I get off. I get off at the rest area, and I clean up. I'm wearing white shorts. Shows completely. It doesn't. Yeah, I clean it up. Get back on the road. Now, around exit forty, I see a sign for a sign, you know, Rite Aid or something like that. I'm like, I'll get some Maine shorts or something. They closed at like four p.m. on a Sunday because this is the sticks of Maine. They're right back on the road. I see a sign for Walmart. Like, yes, they're always open. I pull off. The Walmart hadn't been built yet.
+I get off. I get off at the rest area, and I clean up. I'm wearing white shorts. Shows completely. It doesn't. Yeah, I clean it up. Get back on the road. Now, I don't know. I exit forty. I see a sign for a sign, you know, Rite Aid or something like that. I'm like, I'll get some Maine shorts or something. They closed at like four p.m. on a Sunday because this is the sticks of Maine. They're right back on the road. I see a sign for Walmart. Like, yes, they're always open. I pull off. The Walmart hadn't been built yet.
 
 Art, I get back on that road. I accelerate, and I hear, Art, my transmission died on my car with stained shorts. Now it gets better because not only I don't have AAA, and she's ten minutes behind me.
 

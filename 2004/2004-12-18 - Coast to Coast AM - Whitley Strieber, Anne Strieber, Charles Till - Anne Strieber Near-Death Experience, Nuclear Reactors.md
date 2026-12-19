@@ -296,7 +296,7 @@ No, no, no. That didn't come from Coe. It was just like a voice.
 It was just a voice.
 
 [00:29:16] Anne Strieber:  
-Just a voice saying, "If you- you can keep going if you want to," and of course, I knew that that meant that if I wanted to die, I could go ahead and do it.
+It was just a voice saying, "If you- you can keep going if you want to," and of course, I knew that that meant that if I wanted to die, I could go ahead and do it.
 
 [00:29:23] Art Bell:  
 Then you felt the presence of Coe, or actually saw him?

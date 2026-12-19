@@ -1628,7 +1628,7 @@ By the way, on that, let me congratulate you for being sane and cautious here. I
 Well, that probably means you agree with me.
 
 [01:55:29] Lyn Buchanan:  
-I- an open mind, but I tend to agree. Yeah.
+I'm keeping an open mind, but I tend to agree. Yeah.
 
 [01:55:33] Art Bell:  
 Well, there is a lot of controversy. I mean, there really is. And you know, I've dealt so long now with pictures of things like ghosts and what people perceive as apparitions, and frankly, a good 10% of them I cannot explain. And I've posted many of those up. I mean, just inexplicable pictures, or what I thought were inexplicable. But the 90 plus percent that I cast off, I know damn well it's a lens reflection, or I know it's this, or I know it's that.
