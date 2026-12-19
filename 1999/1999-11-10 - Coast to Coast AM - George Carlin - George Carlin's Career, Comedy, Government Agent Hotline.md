@@ -2908,7 +2908,7 @@ Yeah, yeah. I'm westbound on I-84. I got a kick out of your secret agent truck d
 Well, again, my question was, were you actually involved in the investigation into Ruby Ridge? What occurred there?
 
 [03:22:12] Caller 16:  
-No, I wasn't. I was working in the witness protection program at the way it came over didn't make any sense. And well,
+No, I wasn't. I was working in the witness protection program at the time. But the way it came over didn't make any sense. And well,
 
 [03:22:23] Art Bell:  
 All right, then let me ask you then about something you know about the witness protection program. If if somebody rats on the mob or rats on somebody that would you know kill them for giving testimony, and they enter the witness protection program, can they really feel safe? Will the witness protection program really do what it says it does, or will they get to you anyway?
@@ -2982,7 +2982,7 @@ That's that's great.
 Yeah, that
 
 [03:25:08] Caller 17:  
-Is great. And something else I want to mention, I too am a fellow ham, also here.
+Is great. And something else I want to mention, I too am a fellow ham, also here in New York.
 
 [03:25:19] Art Bell:  
 Oh, you are?

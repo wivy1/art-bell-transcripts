@@ -2853,7 +2853,7 @@ I believe him. I mean, just listen to his voice That's the main thing about it. 
 All right. You've got your radio on, don't you?
 
 [02:52:54] Caller 44:  
-Hey, I'm on the air.
+Hang on, I'm going to turn it down.
 
 [02:52:54] Art Bell:  
 Yeah, thank you. Look, I I don't want to have to tell people to do that. When you get on the air, turn it down, turn it off automatically. All right, go ahead, sir.

@@ -2620,7 +2620,7 @@ All right.
 Thanks a lot.
 
 [03:32:46] Art Bell:  
-Thank you very much, and take care. You imagine going underwater in the loch, and actually coming face to face, kind of like Twenty Thousand Leagues Under the Sea, with this enormous monster? Not me. West of the Rockies. You're on the air. Hello.
+Thank you very much, and take care. Can you imagine going underwater in the loch, and actually coming face to face, kind of like Twenty Thousand Leagues Under the Sea, with this enormous monster? Not me. West of the Rockies. You're on the air. Hello.
 
 [03:33:14] Caller 25:  
 Hello.

@@ -400,7 +400,7 @@ Yes, he was. Very difficult to watch.
 Very difficult. I mean, he was just almost out of breath. I'm surprised he, frankly, didn't begin to hyperventilate and pass out.
 
 [00:33:30] Robert Raith:  
-Very, very close hyperventilation. And yeah, it was one of the most difficult things I've ever had to see. To be quite honest with you, it was amazing. But beyond that was just what he was going through. I could feel it viscerally. I mean, it was just incredible and very intense.
+He was very, very close to hyperventilation. And yeah, it was one of the most difficult things I've ever had to see. To be quite honest with you, it was amazing. But beyond that was just what he was going through. I could feel it viscerally. I mean, it was just incredible and very intense.
 
 [00:33:53] Art Bell:  
 You sent me a first package.
@@ -496,7 +496,7 @@ Yeah, it was very traumatic, and in a situation like that, you're not thinking, 
 I'm certain it would, and if it didn't, then I wouldn't. Then I'd have a hard time. I'd struggle with the story. I mean, can't look at this thing. There's no way that this is even remotely human. And while we're on the subject, the other comment that most people make is that this thing looks awfully old. It doesn't look like it just died. But then again, we have no idea how an alien should look. So -
 
 [00:39:01] Robert Raith:  
-That's right. I mean, their physiology is going to be quite different than ours. Yes, it was. That's one of the first things that actually struck me about it is the features. It wasn't just blank. It was - there's life or character, if you will, in those features. And that's what also disturbed me because I realized that this thing at one time was a living being, and it bothered Jonathan later on. I mean, it just really disturbed him. He felt terrible about the fact that he had done this because this was a living creature, was a living being.
+That's right. I mean, their physiology is going to be quite different than ours. Yes, it was. That's one of the first things that actually struck me about it is the features. It wasn't just blank. It was - there's life or character, if you will, in those features. And that's what also disturbed me because I realized that this thing at one time was a living being, and it bothered Jonathan later on. I mean, it just really disturbed him. He felt terrible about the fact that he had done this because this was a living creature. It was a living being.
 
 [00:39:40] Art Bell:  
 So would you say that this is rough approximation of what the being looked like when it was alive, or were there changes? I mean, when human beings die, there's rigor mortis. How much time was there between when he killed the alien and when these photographs were taken? How much time expired?
