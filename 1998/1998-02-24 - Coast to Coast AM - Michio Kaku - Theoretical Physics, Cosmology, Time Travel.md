@@ -155,7 +155,7 @@ Oh. Now, so, so in other words, gravity is a function of mass.
 That's right.
 
 [00:20:53] Art Bell:  
-Of mass. That I get. That I get. That I get. Then an understanding of gravity. If, let's say, you're correct, and it is mass, there would be no reasonably easy way to defy that force, or to cancel that force, or to come up with something that would defy gravity.
+Oh, function of mass. That I get. That I get. That I get. Then an understanding of gravity. If, let's say, you're correct, and it is mass, there would be no reasonably easy way to defy that force, or to cancel that force, or to come up with something that would defy gravity.
 
 [00:21:18] Michio Kaku:  
 Well, there have been a number of proposals to sort of get around this. Okay, first of all, it may be possible to make a trap door in the stage by which you may be able to make a hole called a wormhole, which you can go through the trap door and then exit someplace else.
@@ -593,7 +593,13 @@ There are smaller globular clusters and smaller things, but Andromeda is a big o
 So what's liable to happen when we collide with it?
 
 [00:46:07] Michio Kaku:  
-Well, we have beautiful photographs, again taken by the Hubble Space Telescope, of colliding galaxies, and it's going to be a hostile takeover. The Andromeda galaxy is going to gobble up the Milky Way galaxy, so that the night sky, you know, ten billion years from now, if you were to wake up and look at the night sky, you would see not just one sash of light, but two sashes of light, and this means that the two galaxies would collide. But it doesn't mean that stars are going to collide. You know, galaxies are basically made out of nothing, out of vacuum. So even though the two galaxies collide, it doesn't mean that stars are going to collide very frequently. They may only collide occasionally, but gases are going to collide, and so we're going to have an enormous amount of hot gas that's colliding between the two galaxies, and that would be very bad for the Earth, because it means that, for example, more comets could come tumbling back to the Earth. Comets exist in something called the Oort cloud, which surrounds the solar system.
+Well, we have beautiful photographs, again taken by the Hubble Space Telescope, of colliding galaxies, and it's going to be a hostile takeover. The Andromeda galaxy is going to gobble up the Milky Way galaxy, so that the night sky, you know, ten billion years from now, if you were to wake up and look at the night sky, you would see not just one sash of light, but two sashes of light, and this means that the two galaxies would collide. But it doesn't mean that stars are going to collide. You know, galaxies are basically made out of nothing, out of vacuum. So even though the two galaxies collide, it doesn't mean that stars are going to collide very frequently. They may only collide -
+
+[00:46:48] Art Bell:  
+Occasionally.
+
+[00:46:48] Michio Kaku:  
+Occasionally they'll collide. But gases are going to collide, and so we're going to have an enormous amount of hot gas that's colliding between the two galaxies, and that would be very bad for the Earth, because it means that, for example, more comets could come tumbling back to the Earth. Comets exist in something called the Oort cloud, which surrounds the solar system.
 
 [00:47:09] Art Bell:  
 Yes, and Doctor, lately we have been having all kinds of collisions. A giant thing came down and pounded Greenland. Another giant thing came down and exploded over El Paso, with what they rate as kilotonnage. And these have all been recent. We've been getting all these fireballs recently. And as far as I know, we're not in the middle of any sort of meteor shower. Any idea what's going on?
@@ -695,7 +701,7 @@ It depends on where you go. In New York, where I am right now in Manhattan, you'
 So, bottom line, it could happen again.
 
 [00:54:20] Michio Kaku:  
-It could happen again, and in my book, Visions, my latest book, I even mention that's a credible case for our eventually leaving the planet Earth. Is simply too dangerous. You mentioned with Ben Carl Sagan, who passed away, to build space colonies. Not, of course, in my lifetime. It costs too much money. But as the cost of space travel starts to drop, in fact, many of your listeners may eventually take a ride in outer space.
+It could happen again, and in my book, Visions, my latest book, I even mentioned that that's a credible case for our eventually leaving the planet Earth. Is simply too dangerous. You mentioned with Ben Carl Sagan, who passed away, to build space colonies. Not, of course, in my lifetime. It costs too much money. But as the cost of space travel starts to drop, in fact, many of your listeners may eventually take a ride in outer space.
 
 [00:54:48] Art Bell:  
 Are you aware, by the way, that there was a memo the ninth of last month that came from NASA? Excuse me, the ninth of this month, which said there will be not one penny spent on manned missions that any further than Earth orbit. Now, Dan Goldin then came back about a day or two later and said, "Not true," but he did not detail any plans for any missions with men to go anywhere. Period.

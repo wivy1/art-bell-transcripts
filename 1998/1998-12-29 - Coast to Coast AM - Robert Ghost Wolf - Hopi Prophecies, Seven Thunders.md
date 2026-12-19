@@ -853,7 +853,7 @@ It's called the Wolf Report.
 The Wolf Report. Good.
 
 [01:13:26] Robert Ghost Wolf:  
-And we'll have people from Richard Hoagland, to Dr. Steven Greer, to Sitchin, reporting information to us, the Mayan elders, the Hopi's information to us, almost on a weekly basis.
+And we'll have people from Richard Hoagland, to Dr. Steven Greer, to Zecharia Sitchin, reporting information to us, the Mayan elders, the Hopi's information to us, almost on a weekly basis.
 
 [01:13:37] Art Bell:  
 All right.
@@ -945,7 +945,7 @@ Coming back.
 Are coming back,
 
 [01:21:47] Robert Ghost Wolf:  
-And they will. And that correlates totally with the purifier being in the sky. Now, what brought me to these pictures was we have been watching not only the weather anomalies for the last two years. Because how do you prove a prophecy? How do you know that a prophecy has substance? I mean, there's what's the difference between a prophet and a lunatic? It depends on the time of day. You know, but if you say that something is going to occur and it occurs, then suddenly you get the snuff candle award. You're the prophet of the year.
+And they will. And that correlates totally with the purifier being in the sky. Now, what brought me to these pictures was we have been watching not only the weather anomalies for the last two years. Because how do you prove a prophecy? How do you know that a prophecy has substance? I mean, there's what's the difference between a prophet and a lunatic? It depends on the time of day. You know, but if you say that something is going to occur and it occurs, then suddenly you get the Snuffed Candle Award, and you're the prophet of the year.
 
 [01:22:23] Art Bell:  
 Yeah, that's right.

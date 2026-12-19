@@ -833,7 +833,7 @@ They were mental giants,
 But they were also warriors, right? In other words, the Mars influence. They were. They, for example, they take what they want, right?
 
 [01:12:03] Pamela Stonebrooke:  
-Well, this again is something we have to remember. We cannot blanket statement any extraterrestrial species because we can't blanket statement human beings. There are good ones, there are bad ones, and then when you take it out into the universe, into the cosmic realm, we're talking about from the past, from the future, evolved, unevolved. Not spiritually and vice versa.
+Well, this again is something we have to remember. We cannot blanket statement any extraterrestrial species because we can't blanket statement human beings. There are good ones, there are bad ones, and then when you take it out into the universe, into the cosmic realm, we're talking about from the past, from the future, evolved, unevolved physiologically, but not spiritually and vice versa.
 
 [01:12:27] Art Bell:  
 But still, you're talking about a warrior species, basically.
@@ -926,7 +926,7 @@ Obviously, on to you that these men may have snooped, peeped, recorded your enco
 I tell you, Art, the research that I've been doing has been pretty heavy since we since I first became aware of this. And I know that many people that have had military abductions right after going public. And I've had a couple experiences that are actually almost too scary to talk about. And I know that it happens. I have a couple theories about it. I've been researching mind control, and have found out some pretty startling things about you know the disposal program for the mind control victims who are implanted with extraterrestrial abduction experiences to cover covert operations they might that they might have been involved in, and so many records are destroyed once they're disposed of. I mean, it's very possible that on one hand they're muddying the waters of research for abduction because they've already set the ridicule campaign for abduction in action. That was a planned scheme on their part to discredit all of us.
 
 [01:19:03] Art Bell:  
-Well, you know, I really can't accept a couple of things that happened to me that are too scary to talk about. I'm going to have to try and pry that from you.
+Well, you know, I really can't accept a couple of things that happened to me that are too scary to talk about. I'm going to have to try and pry that from you, of course.
 
 [01:19:10] Pamela Stonebrooke:  
 Well, I'll tell you off the air.
@@ -1799,7 +1799,7 @@ Yes, sir. It wasn't. I've never heard. I turned into the radio station night and
 Oh no! Look, we're used to this. We open the lines. Last time we did it a year ago, we got the same kind of thing. Pamela, there's another reptilian sighting for you.
 
 [01:54:01] Pamela Stonebrooke:  
-I know. Well, and that's why it's really important for someone to be talking about this because I know the answers are out there if we're all brave enough to come forward and talk about it. Together.
+I know. Well, and that's why it's really important for someone to be talking about this because I know the answers are out there if we're all brave enough to come forward and talk about it, maybe get together.
 
 [01:54:12] Art Bell:  
 I think it's important to even ask Pamela how many women are involved with reptilians, or for that matter, how many men involved with reptilian females.
@@ -2720,7 +2720,7 @@ Hi, my name is Javier from Porterville.
 Porterville, yes, sir.
 
 [02:29:49] Caller 14 (Javier):  
-You might know me. I sent you an email from Santa Cruz. Had a UFO experience back in '72. Does this?
+You might know me. I sent you an email from Santa Cruz. Anyway, I had a UFO experience back in '72. Does this?
 
 [02:30:00] Art Bell:  
 Do you have a question for Pamela?

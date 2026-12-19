@@ -898,7 +898,7 @@ I'm sixty-nine.
 You sure don't sound it.
 
 [00:46:04] Robert O. Dean:  
-Well, there are days when I feel it. And I'll tell you this: I've seen things, I've been places, and I've lived a lot in the last sixty-nine years. I've become cynical, and I've become depressed, and I've become discouraged. But there is a part of me that refuses to give up on the human spirit. There is a part of me that refuses to give up on the fact that I think the human race will make it. I think that we're not alone, and we've never been.
+Well, there are days when I feel it. And I'll tell you this: I've seen things, I've been places, and I've lived a lot in the last sixty-nine years. I've become cynical, and I've become depressed, and I've become discouraged. But there is a part of me that refuses to give up on the human spirit. There is a part of me that refuses to give up on the fact that I think the human race will make it. I think that we're not alone, and we've never been alone.
 
 [00:46:33] Art Bell:  
 Created us?
@@ -1050,7 +1050,7 @@ Well, whether you think it's legend or myth, I think there's a lot of truth to t
 Yeah, it doesn't. It doesn't matter what they're called.
 
 [00:55:55] Robert O. Dean:  
-It doesn't matter.
+It doesn't matter what they're saying.
 
 [00:55:55] Art Bell:  
 In other words, you believe there is a select group of people who, for years, have been managing this whole thing.
@@ -1550,7 +1550,7 @@ Well, in my opinion, and that's all I can share with you, Art, is that if this m
 All right,
 
 [01:24:40] Robert O. Dean:  
-And our elected representatives don't even know what the hell.
+And our elected representatives don't even know what the hell they are.
 
 [01:24:44] Art Bell:  
 Okay, try this one out for size. We've been discussing the U.S. If they are real and they are here and they have been visiting for, well, maybe since we were created, then governments all over the world, the Russian government, the Chinese government, the British government, the French government, the even the African government, a lot of governments I could think of, the Canadian government, all of these governments would have to be to some degree aware of this as well. So now you're talking, just not about the U.S., right? But about a good portion of the world.
