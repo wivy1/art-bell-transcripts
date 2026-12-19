@@ -259,7 +259,7 @@ Sure.
 And you look north, and you see that that round building of a Capitol- Capitol Records,
 
 [00:20:38] Art Bell:  
-Yes.
+Capitol Records, yes.
 
 [00:20:39] John Dvorak:  
 You look beyond that, and Vine Street makes a ramp up. That's the Hollywood Fault.
@@ -462,7 +462,7 @@ No problem, because nobody knows. So if you don't know, it's better to say I don
 That's right.
 
 [00:36:33] Art Bell:  
-But again, it's been a long time, right? So again, the feeling that you know it's like the pressure is building, or is that not a proper way to look at it? Is the pressure always building, or some areas almost dormant for really, really long periods?
+But again, it's been a long time, right? So again, the feeling that you know it's like the pressure is building, or is that not a proper way to look at it? Is the pressure always building, or are some areas almost dormant for really, really long periods?
 
 [00:36:49] John Dvorak:  
 Well, the center of the continents are very, very stable. Like in North America, if you go to Canada, those are very stable platforms, and they're known as cratons. But almost all the geologic activity occurs on the plate boundaries. So along the west coast of North and South America, Japan, Indonesia-that's where almost all of the geologic activity is going on: earthquakes and volcanoes.
@@ -819,7 +819,13 @@ And so there's a huge uncertainty. The only thing that is certain right now is t
 And the cone, I'm sure, at that distance is well over you right now.
 
 [00:57:43] John Dvorak:  
-Well, the cone includes me. But it could also be for 500 miles north. So, but that's but long ago, I just learned you accept what's given to you in terms of nature.
+Well, the cone includes me.
+
+[00:57:45] Art Bell:  
+Yes.
+
+[00:57:45] John Dvorak:  
+But it could also be for 500 miles north. So, but that's but long ago, I just learned you accept what's given to you in terms of nature.
 
 [00:58:00] Art Bell:  
 So Mount St. Helens is the fact that it recently, fairly recently, exploded. Does that indicate to you that it's liable to go again, or exact opposite that it'll go to sleep for a while?
@@ -1083,7 +1089,7 @@ Right.
 And the surface would be billions of years old, but it's an active surface, which means the internal part of it's active, which means what's the source of the heat?
 
 [01:14:00] Art Bell:  
-Yes, sir. This geology. A B C, just like that. You get what's the source of the heat, and I guess you could guess radiation possibly, or I really don't know.
+Yes, sir. This geology. A B C, just like that. You get to what's the source of the heat, and I guess you could guess radiation possibly, or I really don't know.
 
 [01:14:11] John Dvorak:  
 But everything which we would put in will not work.
@@ -1800,7 +1806,7 @@ And people said, "Really?" And they said, "Yeah, that's what I was writing about
 Oh, you are so right. You are so right. That is what that movie was all about. Calgary, Alberta. You're on the air. Hello.
 
 [02:07:24] Caller 6:  
-Hello. I've just got a couple things. First of all, want something about an earthquake, but first of all, I know some people don't believe in coincidences. But how about this one? The moon is just far enough away from the Earth that during a full eclipse, it blocks out the sun exactly.
+Hello. I've just got a couple of things. First of all, well, something about an earthquake, but first of all, I know some people don't believe in coincidences. But how about this one? The moon is just far enough away from the Earth that during a full eclipse, it blocks out the sun exactly.
 
 [02:07:45] Art Bell:  
 Right.
@@ -1824,7 +1830,7 @@ Who knows?
 Okay.
 
 [02:08:05] Caller 6:  
-Just a big coincidence to me. And just one other thing, it's something I heard since I was a kid that during an earthquake or before an earthquake, like dogs or other animals know it's coming.
+Just a big coincidence to me. And just one other thing, it's something I heard since I was a kid that during an earthquake or before an earthquake, like dogs or other animals know what's coming.
 
 [02:08:19] Art Bell:  
 That's right.
