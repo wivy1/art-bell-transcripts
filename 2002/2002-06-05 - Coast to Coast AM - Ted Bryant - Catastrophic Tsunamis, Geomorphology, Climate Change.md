@@ -1156,7 +1156,7 @@ Okay. It's also been glaciated, so I don't know if the sand comes from glaciatio
 Shells?
 
 [02:15:31] Ted Bryant:  
-Marine shell in your sand that around you.
+Marine shell in your sand around you?
 
 [02:15:34] Art Bell:  
 In other words, you go checking around. Do you find shells in the sand?
