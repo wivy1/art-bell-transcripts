@@ -295,7 +295,7 @@ Why?
 That I think that they're coming down here to watch, possibly in 16 months, like the feller Hazlewood said the other day about the Nibiru. Yeah. About the doing the shift, and that they're coming to watch it scientifically, gonna watch the cataclysm maybe of it.
 
 [00:36:44] Art Bell:  
-Yeah, there was a movie, sir, that I cannot recall the name of, and it doesn't really matter. But it involved time travelers who would travel, as you would, with you know a group of travelers, and they would go back to various times in history when various cataclysms had occurred, and they were time tourists. They would check into a hotel about a week before a comet or something was going to smash into a particular area, and then they would watch the event and scurry away in time, you know, just sort of as tourist observers of a cataclysm. And you have to imagine that if time travel is possible, or if visitors from elsewhere are here, that they would very likely be aware of any cataclysm that might occur here prior to our being aware of it with their technology. West of the Rockies, you're on the air. Hello.
+Yeah, there was a movie, sir, that I cannot recall the name of it. It doesn't really matter, but it involved time travelers who would travel, as you would, with you know a group of travelers, and they would go back to various times in history when various cataclysms had occurred, and they were time tourists. They would check into a hotel about a week before a comet or something was going to smash into a particular area, and then they would watch the event and scurry away in time, you know, just sort of as tourist observers of a cataclysm. And you have to imagine that if time travel is possible, or if visitors from elsewhere are here, that they would very likely be aware of any cataclysm that might occur here prior to our being aware of it with their technology. West of the Rockies, you're on the air. Hello.
 
 [00:37:48] Caller 8 (Norm):  
 Art.
@@ -359,7 +359,7 @@ Well, that case has been investigated by MUFON, and tonight I have George Zeiler
 Thank you, Art. It's good to be on your show.
 
 [00:47:02] Art Bell:  
-Good to have you. Well, you somehow before I ask you about Stan's case, your interest in the UFO phenomena, it says here, was stirred after serving at Nellis Air Force Base. Now that's just over the hill for me here, and I was wondering what it was that occurred at Nellis that got you interested.
+Good to have you. Well, you somehow before I ask you about Stan's case, your interest in the UFO phenomena, it says here, was stirred after serving at Nellis Air Force Base. Now that's just over the hill from me here, and I was wondering what it was that occurred at Nellis that got you interested.
 
 [00:47:28] George Zeiler:  
 That's a good question, Art. It's really the beginning of the seed, if you might say. I, you know, I pretty much was a skeptic for up until a few years ago, but having been stationed at Nellis and working in classified projects when I came back from Vietnam.
@@ -542,7 +542,13 @@ Things the same way. So we take and do comparative analysis of what those witnes
 Really?
 
 [00:58:45] George Zeiler:  
-I mean, when you really listen to the tape, and you know, one of the things we do is we take those tapes and we sit and we listen to them, take them apart, and take them apart. Sure. And we hear the little minute details as well as the visual things. But you hear these little girls saying, "Aliens, aliens! Look, mom, there's aliens."
+I mean, when you really listen to the tape, and you know, one of the things that we do is we take those tapes and we sit and we listen to them.
+
+[00:58:58] Art Bell:  
+Take them apart.
+
+[00:58:59] George Zeiler:  
+And take them apart. Sure. And we hear the little minute details as well as the visual things. But you hear these little girls saying, "Aliens, aliens! Look, mom, there's aliens."
 
 [00:59:11] Art Bell:  
 Well, you know, on a scale of one to ten, with ten being you know really solid stuff. How solid is this case?
@@ -604,7 +610,7 @@ No, I you know I just know how the government works, and the safest aspect is to
 Okay. All right. That's good enough.
 
 [01:03:46] George Zeiler:  
-But the truth is, Art, I was still skeptic after I left. But in my private investigations firm, I had a partner who's done a number of shows for A&E, like the Cash-Landrum case.
+But the truth is, Art, I was still skeptic after I left. But in my prior investigations firm, I had a partner who's done a number of shows for A&E, like the Cash-Landrum case.
 
 [01:04:05] Art Bell:  
 Oh yes, uh-huh.
@@ -1127,7 +1133,7 @@ Absolutely not. In fact, in the case of Stan Romanek, here the case we've been t
 Right.
 
 [01:51:30] George Zeiler:  
-There was an obvious fire truck running with red lights and siren. You can hear the difference in the sirens. And then there was also an ambulance that ran. And I personally contacted every police agency in the Denver metropolitan area, in that area, and none of them had any reports, not only of the UFO, but they didn't have any reports of anybody running on an emergency run on an hour and a half time frame.
+There was an obvious fire truck running with red lights and siren. You could hear the difference in the sirens. And then there was also an ambulance that ran. And I personally contacted every police agency in the Denver metropolitan area, in that area, and none of them had any reports, not only of the UFO, but they didn't have any reports of anybody running on an emergency run on an hour and a half time frame.
 
 [01:52:03] Art Bell:  
 Gee, and people wonder where the Men in Black stories come from.
@@ -1294,7 +1300,7 @@ Yes. And I visited with him personally in Roswell a little over a year ago, here
 [01:59:35] Art Bell:  
 Sir, can you hold on? We've got a break coming up, and I'd like to hear what you have to say. So hold on through the break, and we'll come right back to you. I'm Art Bell. This is Coast to Coast AM.
 
-It certainly is. George Zeiler from MUFON is here, and we're going to continue this hour with your question. So stay right where you are. Once again from MUFON, George A. Zeiler. George, welcome back, and we've got a call holding. So please proceed, sir.
+It certainly is. George Zeiler from MUFON is here, and we're going to continue this hour with your questions. So stay right where you are. Once again from MUFON, George A. Zeiler. George, welcome back, and we've got a call holding. So please proceed, sir.
 
 [02:00:12] Caller 12 (Tim):  
 Yes, thank you very much, Art. I have had a lady here that's been involved in abductions more than once back in the '70s, '75 and '79. But we've had ships coming in quite regularly in around close to their house up here in the foothills, close to Pendleton, and I have that noted in the book that I've recently put out. And also, there's been sightings since, and other people have also sighted them on the same evening to know that it's not a hoax. But the one thing that I'm investigating now is I find all of these people in this family have a lot of health problems. The missus had two different cancer surgeries, and the father of girl had his pancreas put there shut down on him, and he isn't even 60 yet. And the girl's about 30, and she's had two major surgeries in her throat for cysts, and is suffering greatly now from many different. Well, her immune system is just zero, I would say, and she's only about 30. And when she came into my book signing in September, I got a little video, but she didn't want to talk about it. She's got some very very bad hangups with the whole thing.
@@ -1435,7 +1441,7 @@ That's correct.
 Okay.
 
 [02:12:54] George Zeiler:  
-Oh. You know he's really right. One of the things that we've seen is the crop circles, and ancient geometry. There's some symmetry to that, and you have to be open to viewpoints of everybody to really find the solution. You know, I don't think any of us have all the answers, and we're open to taking information from everywhere.
+Oh. You know he's really right that one of the things that, that we've seen is the crop circles, and ancient geometry. There's some symmetry to that, and you have to be open to viewpoints of everybody to really find the solution. You know, I don't think any of us have all the answers, and we're open to taking information from everywhere.
 
 [02:13:24] Art Bell:  
 Okay. Wildcard line, you're on the air with George Zeiler. Hi.
