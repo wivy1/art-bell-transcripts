@@ -462,10 +462,10 @@ There is no question about it. We owe him our gratitude for that. Can be doggone
 Well, what was it specifically that caused him to say you were lower than regurgitated filth of vultures? Now that's pretty bad.
 
 [00:55:04] Jack Anderson:  
-That's pretty bad, and I think that I think it was getting into his garbage. When Nixon came under fire, he sent his counsel. You remember his name, Art?
+That's pretty bad, and I think that I think it was getting into his garbage. When Nixon came under fire, he sent his counsel. You don't remember his name, Art, but—
 
 [00:55:23] Art Bell:  
-But are you talking about Magruder?
+Are you talking about Magruder?
 
 [00:55:25] Jack Anderson:  
 No, not Magruder. The one who defected.
@@ -1560,7 +1560,7 @@ I hadn't really thought about it. Somebody handsome.
 Your picture's in the book, so
 
 [02:09:54] Jack Anderson:  
-I don't want. Yeah, I want. I don't want people to think that I'm as ugly as I am. I've gotten the Alfred Hitchcock profile. I would like to be remembered as a little more slim and a little more handsome than I am today. And I'm going to insist upon a lead character that
+I don't want. Yeah, I want. I don't want people to think that I'm as ugly as I am. I've gotten an Alfred Hitchcock profile. I would like to be remembered as a little more slim and a little more handsome than I am today. And I'm going to insist upon a lead character that
 
 [02:10:27] Art Bell:  
 Portrays that.

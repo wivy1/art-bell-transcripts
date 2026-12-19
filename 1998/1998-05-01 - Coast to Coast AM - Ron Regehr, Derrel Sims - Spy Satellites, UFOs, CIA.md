@@ -1596,7 +1596,7 @@ Yeah, how can you guys work for people like this?
 You don't. You quit. Well, I did.
 
 [01:28:10] Ron Regehr:  
-Yeah. Sort of like being in a great B movie, and you want to see how it turns out.
+Yeah, it's sort of like being in a Grade B movie, and you want to see how it turns out.
 
 [01:28:18] Art Bell:  
 Excellent, excellent. So you do you finally get fed up? What about the people? And this is really a more important question. I'm very glad that you guys were that way, and I can understand why you'd get fed up and quit. While I enjoyed my stay in the Air Force, I found the way they did things was not particularly to my liking, and I was more independent. So I left. I mean, it's kind of the same psychology. Only you guys even had it worse. Now, what I want to ask you about is the guys who stay, the guys who can digest all this and stay. What does that mean? We end up with in the CIA, in the spy satellite business, the people who can be integrate into the kind of system we're just talking about right now. What kind of quality of people end up being lifers?

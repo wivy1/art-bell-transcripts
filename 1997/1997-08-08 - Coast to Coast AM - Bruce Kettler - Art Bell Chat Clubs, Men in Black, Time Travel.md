@@ -354,10 +354,16 @@ Isn't that from the lyrics of a Carpenters song?
 I don't recall
 
 [00:31:02] Caller 4:  
-Occupants of interplanetary craft.
+“Calling Occupants of Interplanetary Craft.”
 
 [00:31:05] Art Bell:  
-Oh, heard that song. I think I recall some song like that. Yes, but no, we don't sing it here.
+Oh.
+
+[00:31:07] Caller 4:  
+Have you ever heard that song?
+
+[00:31:08] Art Bell:  
+I think I recall some song like that. Yes, but no, we don't sing it here.
 
 [00:31:14] Caller 4:  
 The whole the whole concept sounded like it was like paranoid schizophrenic or something because really paranoid schizophrenics think that
@@ -2063,7 +2069,7 @@ Ah, yes, sir. He just said it helped him get away from things. But you know, I h
 I do, sir.
 
 [01:46:47] Caller 17:  
-That's the town I'm from, and you know the talking about the man in black crawling around on the bridge. Oh yeah, yep. The Mothman. You know I'm familiar with all that, but you know I myself have never seen any of that kind of stuff. But I just thought it was kind of odd that this guy come on in and start talking about a bridge, and yeah, I saw it.
+That's the town I'm from, and you know the talking about the man in black crawling around on the bridge. Oh yeah, yep. The Mothman. You know I'm familiar with all that, but you know I myself have never seen any of that kind of stuff. But I just thought it was kind of odd that this guy come on in and start talking about a fidget, and yeah, I saw it.
 
 [01:47:12] Art Bell:  
 You're kind of giving me the heebie-jeebies because frankly I didn't believe him.
