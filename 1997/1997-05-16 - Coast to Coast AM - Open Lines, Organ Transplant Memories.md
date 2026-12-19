@@ -3628,7 +3628,7 @@ They had a thing on Nightline. did you are you realize about the Mir subsidies?
 Yes,
 
 [03:10:32] Caller 40 (Josie):  
-He was very defensive in his posture. I
+He was very defensive in his posture. I kind of think that's a good question.
 
 [03:10:34] Art Bell:  
 Well, I think that's right. NASA is very defensive right now. Thank you about their Mir involvement. Their Mir involvement. A lot of congressmen are beginning to get a little irritated with regard to our involvement with Mir. Why are we involved with Mir? Have you asked yourself that question? Why are we launching space shuttle missions to maintain Mir? Why are we contributing oxygen equipment to keep Mir going? Why do we have an American on a spacecraft that I don't think is entirely safe, despite what NASA's said all week long? I don't have the answer to any of those questions. I would like to proceed with our own space station instead. We have joined the Ruskies for whatever reason. It really never has been explained satisfactorily. So I'll leave it at that for now. West of the Rockies, you're on the air. Hi.

@@ -2326,7 +2326,7 @@ That'll be some flyover.
 Okay, and you know what, ma'am? You still on?
 
 [02:54:41] Art Bell:  
-No, she's
+No, she's not.
 
 [02:54:41] Alex Collier:  
 Okay. I just want to say this. To me, the real issue is not whether or not there's ETs. I'll tell you what the real issue is that I see it is that everybody is going to realize that we're not alone, and that there is more to us than we possibly could have imagined, and you know we have a very bad self-esteem issue as a race, and that to me is the issue we're going to need to resolve because in that issue involves betrayal, and to me the betrayal is going to be the hardest thing for all of us to overcome because we're going to want to lash out, and you know that energy is not going to serve anybody. You know, once we really put all the pieces together, we're going to want to lash out at somebody for misleading us and lying to us. And I hope that is something that we handle with advanced maturity.

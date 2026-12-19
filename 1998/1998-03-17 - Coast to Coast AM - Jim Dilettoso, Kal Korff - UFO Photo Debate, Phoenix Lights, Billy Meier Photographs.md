@@ -2642,7 +2642,13 @@ And Kal Korff brought out the fact in his book that that was none other than his
 That well, may not be. I don't know. I would have no way of verifying that, and that that may be so. What I do know is that if what we are doing in ufology is trying to get to the truth, then what we did tonight is a service to that. There will be, there always are those out there who say, "Ah, it was just nothing but a bunch of noise and hot air." Well, no, it wasn't. There were many things revealed, many things revealed, and I think everybody involved, those who listened, those who participated, came away with perhaps a new respect for the truth. Served to give people a new respect for the truth, an understanding of why they should be searching for the truth, then it was indeed of service to the larger community, and that's what I meant for it to be. East of the Rockies, you are on the air.
 
 [03:07:03] Caller 7:  
-Hey, Art. Hey, yes. The only thing I got from this tonight is that neither one of these guys can be trusted as researchers.
+Hey, Art.
+
+[03:07:04] Art Bell:  
+Hey, yes.
+
+[03:07:05] Caller 7:  
+The only thing I got from this tonight is that neither one of these guys can be trusted as researchers.
 
 [03:07:13] Art Bell:  
 Okay.
