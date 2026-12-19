@@ -211,7 +211,7 @@ Professor, you have heard of hackers, right?
 Oh, very true. Yes, that is a bit of a problem.
 
 [00:17:07] Art Bell:  
-Why in the world would you a bit of a problem? Wow, I had no idea you're going on the internet. Oh my God!
+Why in the world would you... A bit of a problem? Wow, I had no idea you were going on the internet. Oh my God!
 
 [00:17:19] Kevin Warwick:  
 Well, it adds the element of distance and
@@ -250,7 +250,7 @@ Yeah, that is. I think we've got shutdown procedures, which we hope sort things 
 All right, all right, Professor, we're at the bottom of the hour. Hold it right there for a moment. I'm Art Bell. Once again, to Great Britain and Professor Warwick, Professor, we'll come back to the chips in a second. I want to ask you about something. In the 1950s, I remember very well because I'm a big science fiction buff. The promise of robotics. Oh my God! By the year 2000, or even before that, we were going to be surrounded by robots that were going to be tending to our every whim. And gosh, the promise of robotics has not quite unfolded worldwide the way we thought it was going to, and as quickly as we thought it was going to. What do you think has held it up?
 
 [00:19:02] Kevin Warwick:  
-Yeah, I think it's been different for sure. We've not got the sort of humanoid robots that look like us and talk like us, acting as butlers and helping. We've not gone that route at all. I mean, we do have a lot of technology around. If you think around the home, there's all sorts of pieces of machinery that are helping us and doing things for us. But it's been different. I don't know. Partly, maybe a social pick up. Are lots of different robots that we could have helping around the home, in particular. But we don't seem to want them for commercial reasons, or maybe they're just not fitting into society. But it's gone a different route,
+Yeah, I think it's been different for sure. We've not got the sort of humanoid robots that look like us and talk like us, acting as butlers and helping. We've not gone that route at all. I mean, we do have a lot of technology around. If you think around the home, there's all sorts of pieces of machinery that are helping us and doing things for us. But it's been different. I don't know. Partly, maybe a social pickup. There are lots of different robots that we could have helping around the home, in particular. But we don't seem to want them for commercial reasons, or maybe they're just not fitting into society. But it's gone a different route,
 
 [00:19:44] Art Bell:  
 Or the technology has not lived up to the promise of Harry the helpful butler who washes dishes and all the rest of it. In other words, the technology is not there yet either.
@@ -301,10 +301,10 @@ Let's see. You would be in that category, obviously.
 I'm in the category that says, well, let's have a look. At the moment, scientifically, let's look and see what's possible. But I really think there these questions are far far greater than the whole genetic questions that perhaps people are talking about. They're tinkering at the edges of humanity. This is really looking at changing it completely.
 
 [00:24:13] Art Bell:  
-Yes, yes,
+Yes, oh yes, it is.
 
 [00:24:14] Kevin Warwick:  
-It is potentially destroying it. I guess if we're looking at cyborgs.
+Even potentially destroying it, I guess, if we're looking at cyborgs.
 
 [00:24:20] Art Bell:  
 What? Why do you say that?
@@ -328,7 +328,7 @@ Exactly, exactly. So you're looking at a creature was a human, but now has been 
 It certainly does. And so, how do you deal with these questions when you speak with your students and you're on this issue of the morality and ethics of this? What do you say?
 
 [00:26:15] Kevin Warwick:  
-Well, I guess as scientists, you face the question: we don't know what's around the corner yet. We can speculate and do so in a serious scientific base, but we really don't know. Is it possible to have extra memory clipped on? We don't know yet. Nobody's done it, so I feel to stop now because of worries and say, "Well, this might happen, that might happen." We don't really know. There might be lots of positives. I feel it is worth looking. It's worth finding out because when you do look outside the box of the present way of considering life, you don't know what you're going to find. We're only looking and talking at the moment based on what we know. We actually look outside the box, put a bit of extra memory on, life may be very, very different.
+Well, I guess as scientists, you face the question: we don't know what's around the corner yet. We can speculate and do so in a serious scientific base, but we really don't know. Is it possible to have extra memory clipped on? We don't know yet. Nobody's done it, so I feel to stop now because of worries and say, "Well, this might happen, that might happen." We don't really know. There might be lots of positives. I feel it is worth looking. It's worth finding out because when you do look outside the box of the present way of considering life, you don't know what you're going to find. We're only looking and talking at the moment based on what we know. If we actually look outside the box, put a bit of extra memory on, life may be very, very different.
 
 [00:27:06] Art Bell:  
 Well, it would create, for one thing, classes of people. In other words, those with substantial extra memory would be in a class all by themselves. And with the way our system works here in the West, they would have advantages that would put them at the top of the heap nearly immediately.
@@ -481,7 +481,7 @@ Yes, and you cannot know for certain that your brain might not interpret the sig
 Well, that's right. You never know whether the whole suggestive ideas, what your brain would make of it, because it's something that it would not have experienced before. And what your brain's about largely is dealing with things based on what it's experienced before. That's the whole basis of learning and education. What do you do in certain circumstances? And in this case, it would be receiving signals and relationships between signals that probably wouldn't mean an awful lot to it. So it would make a best guess what to do, what it means, I guess, and therefore you really couldn't be. It would be a hell of a risk to take as a scientist.
 
 [00:39:45] Art Bell:  
-It- and here's another one for you. Let us suppose that you have a rather sophisticated link to a computer, which is on the internet, and just by accident, are you married?
+It would. And here's another one for you. Let us suppose that you have a rather sophisticated link to a computer, which is on the internet, and just by accident, are you married?
 
 [00:39:59] Kevin Warwick:  
 Yeah,
@@ -598,7 +598,7 @@ Yeah, sure, sure.
 I mean, all of these. So something this powerful is going to have very powerful good possibilities and very powerful bad possibilities.
 
 [00:48:16] Kevin Warwick:  
-Exactly that. And the big question is: should you stop the good ones because there are potential bad ones? I mean, at the moment, I think it's realistically, it's still early days. We need to, from a scientific point of view, we need to have a look and see what might be possible, what not. We can't really say, "Oh, this is extremely dangerous. We shouldn't go that route," because we don't really know enough quite yet.
+Exactly that. And the big question is: should you stop the good ones because there are potential bad ones? I mean, at the moment, I think it's still, realistically, it's still early days. We need to, from a scientific point of view, we need to have a look and see what might be possible, what not. We can't really say, "Oh, this is extremely dangerous. We shouldn't go that route," because we don't really know enough quite yet.
 
 [00:48:41] Art Bell:  
 Well, right, right, you are, a professor with this chip that you're about to attach to your nervous system, what are the range of possibilities from the low side to the high side?
@@ -661,7 +661,7 @@ No, no, no, no. I understand the students and your colleagues would be excited, 
 Oh well, I have to be honest. The vast majority of it is either questions, people trying to understand more what it is we're doing, or support, saying, "Wow, this is great." Like you were saying earlier, that maybe we haven't gone as far as we thought we would into the science fiction type of future that people were predicting, and yet I guess to a lot of people, that's exactly what we're doing here. We're actually taking a, you know, it's a bit like Blade Runner or Terminator or something. We're creating cyborgs in a way. So for some people, I think, well, you're actually doing it. This is great, but I don't know. It's less than 1%, I would say. From and it is more people that have a particular religious feeling. I think that question perhaps what I'm doing. And it is difficult to get most of the emails that I've had in that way. I don't know. It's difficult to see the logic that they're coming from, but maybe that's just me. I'm biased. I don't know. Well, but it's very few. Very few.
 
 [00:53:02] Art Bell:  
-You know all about the mark of the beast and so forth.
+You know all about the mark of the beast and so forth, right?
 
 [00:53:05] Kevin Warwick:  
 Yeah, quite a few pointed that out. Yeah.
@@ -682,10 +682,16 @@ Oh yeah, the Spielberg one.
 And I know that you're in the field a little bit, and I would like to ask you about this. I'm, I watch computers, you know, double in speed every 18 months, whatever it is, and so we're rapidly going down a highway that is going to take us. I'm not sure where, but it seems to me at some possibility, at some point there is a possibility that computers would become aware of self.
 
 [00:54:32] Kevin Warwick:  
-Oh yeah, no question. Yes, I think we one of so cyborgs is one of my interest. Robots is the other. And here in at Reading, we build a lot of robots. And when you see a computer as a brain of a robot, and the robot moves around and interacts with the world and changes what it does and learns and adapts, there's no question in my mind that the robot, the computer, is aware of itself. If it's sending out signals in a different way to a human, but nevertheless, yeah, perhaps.
+Oh yeah, no question. Yes, I think we one of so cyborgs is one of my interest. Robots is the other. And here in at Reading, we build a lot of robots. And when you see a computer as a brain of a robot, and the robot moves around and interacts with the world and changes what it does and learns and adapts, there's no question in my mind that the robot, the computer, is aware of itself. If it's sending out signals in a different way to a human, but nevertheless...
+
+[00:55:03] Art Bell:  
+Yeah, perhaps.
 
 [00:55:04] Art Bell:  
-All right, hold on, Professor. We'll be right back. We're at the bottom of the hour. When we get back, I want to talk about that. Computers becoming self-aware, beginning to make their own decisions, and how far we might be from that. From the High Desert, this is Coast to Coast AM. Very quickly, back to artificial intelligence, Professor. Do you how would you define consciousness?
+All right, hold on, Professor. We'll be right back. We're at the bottom of the hour. When we get back, I want to talk about that. Computers becoming self-aware. They're beginning to make their own decisions, and how far we might be from that. From the High Desert, this is Coast to Coast AM.
+
+[00:55:35] Art Bell:  
+Okay, very quickly, back to artificial intelligence. Professor, do you... how would you define consciousness?
 
 [00:55:47] Kevin Warwick:  
 Right. Well, I'm avoiding the question for a moment because I think there's human consciousness, which is a I think philosophers query over that. What exactly does it mean? And then of course you've got consciousness in say a rat or a cow. And are such creatures conscious? I would think yes, they are, but in their own way. And when it comes to a machine, which is probably the big question, such as a computer, again, I feel yes, it can be conscious, but in its own way, and that would probably be a very different way than a human. It would depend on how that machine individually was sensing the world around it and what it could do in and around the world. Human consciousness depends on how we sense the world. I don't have infrared consciousness and things. It's more in terms of the way I sense the world.
