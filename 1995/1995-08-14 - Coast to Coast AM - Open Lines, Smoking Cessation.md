@@ -301,10 +301,10 @@ Well, me neither. Yeah, Patrick Buchanan strikes me as being too far out into th
 I don't know that I would do that. I might. I think that Buchanan to me is the most interesting, but I tend to agree he's a little far out on the right. Clinton would- might eat him alive. He'd be a better candidate against Clinton than Dole, but that's not saying much.
 
 [00:32:45] Caller 4 (Dan):  
-You really think that?
+You really think so?
 
 [00:32:47] Art Bell:  
-Yeah, I don't think Dole's going to be much anything against Clinton.
+Yeah, I don't think Dole's going to be much of anything against Clinton.
 
 [00:32:50] Caller 4 (Dan):  
 I have an awful lot of respect for Dole.
@@ -322,7 +322,7 @@ I, I, you know, I voted for Perot, and I thought he would have shake- really gon
 Yeah, me too.
 
 [00:33:16] Art Bell:  
-And I doubt he would have remained very long. He'd probably quit, been tossed out. But he'd have really shaken him up, and there would have been real change.
+And I doubt he would have remained very long. He'd have probably quit, been tossed out. But he'd have really shaken him up, and there would have been real change.
 
 [00:33:26] Caller 4 (Dan):  
 Yeah, yeah. Sometimes change, you know, better or worse, is good just to get rid of the status quo and think a little more fresh, just to consider new ways of approaching problems.
@@ -418,7 +418,7 @@ I would think getting out there with a lot of dynamite, several sticks, and doin
 East of the Rockies, you're on the air.
 
 [00:38:27] Caller 6:  
-Hi. I'm just wondering. I'm going to hang up, and I wondered if you-we were cut off the other night. If you were just about to get into your argument about the cat, whether it be hat- better have the cat and dog, cat or dog, and we were cut off. We got into another station, and I was ready to listen to it. I wonder if you give me like that sort of scenario in 25 words or less once I hang up.
+Hi. I'm just wondering. I'm going to hang up, and I wondered if you-we were cut off the other night. If you were just about to get into your argument about the cat, whether it be hat- better have the cat and dog, cat or dog, and we were cut off. We got into another station, and I was ready to listen to it. I wonder if you can give me like that sort of scenario in 25 words or less once I hang up.
 
 [00:39:00] Art Bell:  
 Well,
@@ -608,7 +608,7 @@ I'm always curious. How did you think I would look?
 Like with sort of like long hair, like a mustache and a beard or something.
 
 [00:51:57] Art Bell:  
-Why a mustache?
+Well, I have a mustache.
 
 [00:51:58] Caller 9 (Eric):  
 Yeah, I mean like a bigger one.
@@ -733,7 +733,7 @@ You know, I- my sister told me something today. She was at a party and she heard
 I don't think so. As you know, his sisters and defense minister, a guy who ran the war, knows all the secrets, has defected to Jordan.
 
 [00:57:05] Caller 12:  
-Yeah, I know that. I've been watching CNN and all that stuff. But you know, she just- she must- she heard that. I just want to see if anybody can confirm it or something. You know. All right.
+Yeah, I know all that. I've been watching CNN and all that stuff. But you know, she just- she must- she heard that. I just want to see if anybody can confirm it or something. You know. All right.
 
 [00:57:16] Caller 12:  
 Where? Yeah. Wait. One more thing. You ever interviewed Bob Lazar?
@@ -742,7 +742,7 @@ Where? Yeah. Wait. One more thing. You ever interviewed Bob Lazar?
 Yes.
 
 [00:57:23] Caller 12:  
-Are you going to do at the end?
+Are you going to do it again?
 
 [00:57:24] Art Bell:  
 Possibly.
@@ -956,18 +956,18 @@ Now that- that- that's kind of uncatlike.
 [01:08:47] Caller 15:  
 Well, I never- I never really too much understood what the- what the- what was going on in this cat's mind.
 
-But at night, if I left the door open into the silly bathroom, had one of these very deep tubs with a slanted back, I'd fill that thing up all the way to the top with hot water, and I'd soak in that thing. And if that door was open, that cat would jump up on top that little ledge there and kind of skid around a little bit and fall in. And I'd have to pick it up and put it on the floor, and it'd do it. It would do it again, and there would be, like, soapsuds in it. And as long as it get over next to me, it was fine. But I never and never could figure out what was in that cat's mind. Maybe that I rescued it or something up there from the barn because it was kind of puny and wasn't getting along too well with the rest of them. When we'd feed it, it- it'd kind of get nosed out real quick. Like
+But at night, if I left the door open into the silly bathroom, had one of these very deep tubs with a slanted back, I'd fill that thing up all the way to the top with hot water, and I'd soak in that thing. And if that door was open, that cat would jump up on top of that little ledge there and kind of skid around a little bit and fall in. And I'd have to pick it up and put it on the floor, and it'd do it. It would do it again, and there would be, like, soapsuds in it. And as long as it could get over next to me, it was fine. But I never and never could figure out what was in that cat's mind. Maybe that I rescued it or something up there from the barn because it was kind of puny and wasn't getting along too well with the rest of them. When we'd feed it, it- it'd kind of get nosed out real quick. Like
 
 [01:09:38] Art Bell:  
 Well, that's the sign of a grateful cat, sir. Yes. The problem I'm having is that my big cat, my 16 or 17- Actually, he's lost about a pound, maybe two, because this new little cat of mine's chasing him all over the house. He's never had to exercise so much, and he hates her. I mean, he hates her guts. I think he wishes her dead. And they fight, and then at other times they sort of halfway tolerate each other, but more often than not they fight. And so I don't know what to do about it. He's even angry at me for bringing her into the house.
 
-Now she's a lover. She'll- she'll come up and she'll- she'll actually hug you. It's a dog on a single saw. Climb up and hug you around the neck. She will purr. She loves human beings. She even loves him. She tries to lick him. He bites her. It's really pathetic, and obviously he is spoiled. And I don't know whether he's- you know, he's got to work this out. It's big psychological problem. East of the Rockies, you're on the air. Good morning.
+Now she's a lover. She'll- she'll come up and she'll- she'll actually hug you. It's a dog on a single saw. Climb up and hug you around the neck. She will purr. She loves human beings. She even loves him. She tries to lick him. He bites her. It's really pathetic, and obviously he is spoiled. And I don't know whether he's- you know, he's got to work this out. It's a big psychological problem. East of the Rockies, you're on the air. Good morning.
 
 [01:10:49] Caller 16:  
-Morning, hi.
+Good morning, hi.
 
 [01:10:51] Art Bell:  
-How you doing? Okay.
+How are you doing? Okay.
 
 [01:10:51] Caller 16:  
 The air phone line- they're all busy. It's really hard to get through.
@@ -1020,7 +1020,7 @@ That Steward Observatory comet image.
 Yes,
 
 [01:14:04] Caller 17:  
-That must take nearly half hour to download. That's a four-megapixel image, isn't it?
+That must take nearly a half hour to download. That's a four-megapixel image, isn't it?
 
 [01:14:08] Art Bell:  
 Yes.
@@ -1029,16 +1029,16 @@ Yes.
 It'd take forever to download that.
 
 [01:14:11] Art Bell:  
-No, not if you got a good modem.
+No, not if you've got a good modem.
 
 [01:14:14] Caller 17:  
-You'd really have to boost it to get that. Did a few calculations on
+You'd really have to boost it to get that. There's a few calculations on
 
 [01:14:18] Art Bell:  
 What speed is your modem, sir?
 
 [01:14:20] Caller 17:  
-Well, at 9,600, I calculated take a half hour.
+Well, at 9,600, I calculated it'd take a half hour.
 
 [01:14:22] Art Bell:  
 Oh, no, you calculate wrong. You, you- I bet you could download that in under five minutes.
@@ -1065,7 +1065,7 @@ Well, it's even farther than that. 300 astronomical units is ten times as far as
 Right. Well, see, that's why everybody is so concerned. It ought not look that big, that far away.
 
 [01:15:16] Caller 17:  
-Well, right now it's just about as far away as Jupiter, and it's incoming. The period of this thing, if you calculate it, might be greater than 5,000 years. So the last time it visited us may have been at the time when they were building pyramids.
+Well, right now it's just about as far away as Jupiter, and it's incoming. The period of this thing, if you calculate it, it might be greater than 5,000 years. So the last time it visited us may have been at the time when they were building pyramids.
 
 [01:15:28] Art Bell:  
 Well, I've heard estimates ranging from 2,000 to 3,000 years.
@@ -1139,7 +1139,7 @@ He knows you. He spoke very highly of you. Actually,
 That's kind.
 
 [01:17:06] Caller 18:  
-And he's on one of the other stations, but he's in midnight slot too.
+And he's on one of the other stations, but he's in a midnight slot too.
 
 [01:17:12] Art Bell:  
 Oh, I see.
@@ -1157,7 +1157,7 @@ Yeah.
 Must be hard.
 
 [01:17:19] Caller 18:  
-Yeah. I just wonder who how it's going to be hard- how hard it's going to be on him because I sort of plug you over at the station. Well, I didn't- I didn't give him the time slot though.
+Yeah. I just wonder who how it's going to be hard- how hard it's going to be on him because I sort of plugged you over at the station. Well, I didn't- I didn't give him the time slot though.
 
 [01:17:32] Art Bell:  
 I see. Well, we're very glad to be in Los Angeles of course.
@@ -1233,7 +1233,7 @@ How you doing?
 Okay.
 
 [01:21:05] Caller 19:  
-Has anybody ever called and told you about one thing? If they have to hit one of the last numbers wrong when you're dialing, past what you get.
+Has anybody ever called and told you about one thing? If they happen to hit one of the last numbers wrong when you're dialing fast, what you get?
 
 [01:21:11] Art Bell:  
 What do you get?
@@ -1251,7 +1251,7 @@ It's one of them sex-line numbers.
 Really?
 
 [01:21:23] Caller 19:  
-Yeah. Just one of the last two numbers. If your finger slips off the button just right and hits the wrong number, we get a real interesting call.
+Yeah. Just one of the last two numbers. If your finger slips off the button just right and hits the wrong number, you get a real interesting call.
 
 [01:21:32] Art Bell:  
 Well, that is interesting. Wonder how many people think they've reached my program when they get that.
@@ -1277,17 +1277,14 @@ I know. I just don't like the guy.
 [01:22:07] Art Bell:  
 I can tell.
 
-[01:22:09] Caller 19:  
-I
-
 [01:22:09] Art Bell:  
-Mean, what- what is it about him, though, that- I mean, give me something specific.
+I mean, what- what is it about him, though, that- I mean, give me something specific.
 
 [01:22:13] Caller 19:  
 Well, he just seems too arrogant and stuff. And everything. Like I seen him on what is that? Not CNN, but you know, on what was that? C-SPAN garbage.
 
 [01:22:20] Caller 19:  
-And I seen him under- sitting up there. You know, like old King Tut sitting up there. Like that one show where he's sitting up there next to Clinton. You know, like you know, like he's got the world by the tail and stuff. You know, I'm just saying, man. Just- just- just don't like you.
+And I see him on there, sitting up there. You know, like old King Tut sitting up there. Like that one show where he's sitting up there next to Clinton. You know, like you know, like he's got the world by the tail and stuff. You know, I'm just saying, man. Just- just- just don't like him.
 
 [01:22:32] Art Bell:  
 Okay.
@@ -1693,13 +1690,13 @@ Long time no talk to you. You've been very popular lately.
 Yes.
 
 [01:39:17] Caller 25 (Clayton):  
-It's interesting how you just got this call from Frank Strange. Now you had the one that interrupted you last night about Frank as well.
+It's interesting how you just got this call on Frank Strange. Now you had the one that interrupted you last night about Frank as well.
 
 [01:39:23] Art Bell:  
 Yes.
 
 [01:39:23] Caller 25 (Clayton):  
-The synchronicity of being that Frank is a minister, and the whole thing of Val Thor being that he came to this Earth with no fingerprints.
+The synchronicity of it being that Frank is a minister, and the whole thing of Val Thor being that he came to this Earth with no fingerprints.
 
 [01:39:32] Art Bell:  
 He did.
@@ -1807,7 +1804,7 @@ Hey, good morning, Art Bell. Hi, truck driver Mike, Federal Way, Washington, lis
 And- and you're calling for the first time.
 
 [01:44:14] Caller 27 (Mike):  
-Right. Well, actually, Art, you mentioned long time ago, cell calls can call the first-time caller line.
+Right. Well, actually, Art, you mentioned a long time ago, cell calls can call the first-time caller line.
 
 [01:44:19] Art Bell:  
 That's true.
@@ -1825,7 +1822,7 @@ Oh, I don't know about that, but this thing'll definitely go through a half-inch
 Well, yeah, I mean, and then there's as I was saying earlier, dynamite. I mean, I could imagine a few sticks of dynamite would be a lot of fun.
 
 [01:45:21] Caller 27 (Mike):  
-Oh, I think it would be. But I tell you, nothing's better than seeing a baker-sized potato flying through the air, you know, a couple hundred yards. It's a lot of fun. Anyway, Art, thanks for keeping us up at night here.
+Oh, I think it would be. But I tell you, nothing's better than seeing a baker-sized potato flying through the air, you know, a couple hundred yards. It's a lot of fun. But anyway, Art, thanks for keeping us up at night here.
 
 [01:45:31] Art Bell:  
 All right, my friend, take care. You know, we're ruining so many things. I mean, dynamite used to be something that you would use for blowing up a stump or knocking some rocks around or something or another. And nowadays, with terrorism and all the rest of it, it's going to take all that away. Of course, no dynamite for the people anymore. I used to make bombs. See, they'll probably come get you for that, huh? I wrote about that in my book. I used to make- Well, I tried to make rockets. Many of them turned out to be bombs instead, and they went off. But I used to have a great fascination for that. And now, as an adult, I can imagine that you know, a few sticks of dynamite. Boy, it'd be great fun. You could, of course, electrically detonate dynamite the way I learned to electrically detonate other things, but I won't talk about that.
@@ -1840,7 +1837,7 @@ Hi. Hey, good morning. Hi.
 And to you.
 
 [01:48:27] Caller 28:  
-I'd just like to start by saying I'm a great supporter of your show. I love what you're doing with the radio, and I think you have the greatest job in the planet Earth.
+I'd just like to start by saying I'm a great supporter of your show. I love what you're doing with the radio, and I think you have the greatest job on the planet Earth.
 
 [01:48:34] Art Bell:  
 I do too.
@@ -1954,7 +1951,7 @@ Oh man, I'll tell you, it's ridiculous. You know, we've got this judge here, the
 Okay.
 
 [01:54:41] Caller 30 (Chuck):  
-You know, first they said, like the lady said, you know, she didn't have to cut her hair. Then they cut down the physical requirements that she- that she had to do, you know, and all of the stuff. And it's just, oh man, you know, this it's unreal.
+You know, first they said, like the lady said, you know, she didn't have to cut her hair. Then they cut down the physical requirements that she- that she had to do, you know, and all of this stuff. And it's just, oh man, you know, this it's unreal.
 
 [01:54:59] Art Bell:  
 I guess it was pretty hot there today, wasn't it?
@@ -2431,10 +2428,10 @@ Yeah, I gotta turn off my radio.
 Yes, you do. Click.
 
 [02:17:11] Caller 36:  
-Yeah, my first time caller from
+Yeah, I'm a first-time caller from Seattle.
 
 [02:17:13] Art Bell:  
-Seattle. Seattle, yes
+Seattle, yes.
 
 [02:17:14] Caller 36:  
 Sir, Coma. Yeah, XKVI. Quarter stick of dynamite. We buy dynamite out here... Well, good fireworks from Indian reservations, and M2000s is what we usually get. We call a quarter stick of dynamite.
@@ -2596,7 +2593,7 @@ But the thing about it is the way Clinton, and I'm only 23, of course, and the w
 I'm curious, who would you rather have?
 
 [02:23:11] Caller 37 (Jim):  
-Well, I've been listening a lot to your program, that's what's been cluing me in on looking for different candidates, and I really like Pat Buchanan. I like what he stands for, and believe you me, my family- we've been a die-hard Democrat for a long time, and you know, as far as keeping anything underneath my hat, I wouldn't have anything to be ashamed about if I pulled the lever down for Pat Buchanan.
+Well, I've been listening a lot to your program, and that's what's been cluing me in on looking for different candidates, and I really like Pat Buchanan. I like what he stands for, and believe you me, my family- we've been a die-hard Democrat for a long time, and you know, as far as keeping anything underneath my hat, I wouldn't have anything to be ashamed about if I pulled the lever down for Pat Buchanan.
 
 [02:23:37] Art Bell:  
 I thank you for the call, sir. Now there's something to think about. I would imagine Pat Buchanan would have some appeal across the South right now, perhaps even strong appeal. I think that the press in America right now is misleading us. I do not believe the polls that say Bob Dole is as far ahead for the nomination as the media says. I think we're being lied to. I think we're being misled, intentionally so. And I think Pat Buchanan is receiving a big disservice because I think he's a lot hotter right now than Bob Dole ever will be. We'll be right back. On the first-time caller line, you're on the air. Hello.
@@ -2608,7 +2605,7 @@ Yes, Art.
 Yes.
 
 [02:24:35] Caller 38 (Mike):  
-Mike in Milwaukee.
+This is Mike in Milwaukee.
 
 [02:24:36] Art Bell:  
 Hello, Mike.
@@ -2626,7 +2623,7 @@ Got me hooked about two months ago, and now I've got some.
 You have also a portable telephone, don't you?
 
 [02:24:44] Caller 38 (Mike):  
-Yes, I do. I can that if I
+Yes, I do. I can fix that if I
 
 [02:24:47] Caller 38 (Mike):  
 Answer. I got a real funny one for you.
@@ -2641,7 +2638,7 @@ This can go on your "I don't believe it" news.
 No, that's a big list I've got there. This
 
 [02:24:58] Caller 38 (Mike):  
-Is. I won't mention the name of the town. This was on the news today. This man came up to his vacation home and found the door was forced open.
+Is. I won't mention the name of the town, but this was on the news today. This man came up to his vacation home and found the door was forced open.
 
 [02:25:04] Art Bell:  
 Right.
@@ -2662,7 +2659,7 @@ Is he going to be charged with anything?
 Not at all. The police are chuckling when they're asked for a comment. They're probably sitting there saying, "You imagine what the squad room talk is like, you know." I mean, they're thinking, "You know, what if we did this? The ACLU would be all over us."
 
 [02:25:47] Art Bell:  
-Well, Drew, I wonder what they could charge him with.
+Well, it's true. I wonder what they could charge him with.
 
 [02:25:52] Caller 38 (Mike):  
 I don't know. It sure would have been nice to see the looks on their faces, though.
@@ -2689,19 +2686,19 @@ Oh,
 There's another good one. How many of you would do something like that? I mean, catch somebody in a fairly reasonably minor kind of crime and turn it to your own benefit, make them at the point of something or another do some work. I wonder if they'll charge him. First time caller line, you're on the air.
 
 [02:26:36] Caller 39 (Joanne):  
-Oh, my! I didn't right away.
+Oh, my! I got in right away.
 
 [02:26:38] Art Bell:  
 Yes, you did.
 
 [02:26:39] Caller 39 (Joanne):  
-Well, congratulations on your 200.
+Well, congratulations on your 200th.
 
 [02:26:43] Art Bell:  
 Thank you.
 
 [02:26:43] Caller 39 (Joanne):  
-Let me cut the video.
+Let me cut the radio off.
 
 [02:26:45] Art Bell:  
 Yes, where are you?
@@ -2725,7 +2722,7 @@ I'm Joanne.
 Well, welcome.
 
 [02:26:55] Caller 39 (Joanne):  
-Well, I've been joining the program for about six months.
+Well, I've enjoyed your program for about six months.
 
 [02:26:58] Art Bell:  
 Thank you.
@@ -2770,10 +2767,10 @@ Maybe
 There were four of them, and then all your hair was on the floor, and it sort of slowly began to grow back in. You went out, kind of going like, "Wow, 20 pounds thinner." West of the Rockies, you're on the air.
 
 [02:28:47] Caller 40 (Bill):  
-Yeah, hello. Hello. Aren't this Bill up and ready? Hi,
+Yeah, hello. Hello, Art. This is Bill up in Redding.
 
 [02:28:51] Art Bell:  
-Bill.
+Hi, Bill.
 
 [02:28:52] Caller 40 (Bill):  
 I was going to call you on Dreamland.
@@ -2942,7 +2939,7 @@ Hi there. How are you, Mister Art Bell?
 I'm okay.
 
 [02:36:00] Caller 42:  
-I'm high dudgeon and distress. I'm really really unhappy.
+I'm in high dudgeon and distress. I'm really really unhappy.
 
 [02:36:05] Art Bell:  
 Uh-oh.
@@ -3089,7 +3086,7 @@ He's wrong.
 I know.
 
 [02:41:21] Caller 44 (Alan):  
-I just went through this crap last night. Your show was a rerun, and there was nothing else on, so I was flipping through the radio, and I hit this place in San Diego- San Diego, I think, or Santa Rosa, California. Anyway, this is Alan from Soo, and they were talking about legalizing drugs and all that, so I was pretty interested. And I got through with the screener, and he put me on hold. So I sat there and I sat there, and like two seconds later, I was like, "What's going-" I gave up. So your way is much better.
+I just went through this crap last night. Your show was a rerun, and there was nothing else on, so I was flipping through the radio, and I hit this place in San Diego- San Diego, I think, or Santa Rosa, California. Anyway, this is Alan from Soo, and they were talking about legalizing drugs and all that, so I was pretty interested. And I got through with the screener, and he put me on hold. So I sat there and I sat there, and like two seconds later, I was like, "What's going on?" And I gave up. So your way is much better.
 
 [02:42:04] Art Bell:  
 Well, it is frustrating if you have to keep recalling. But the point is, if you get through, then- then you just- you're charged for only that.
@@ -3101,7 +3098,7 @@ It's not that big a deal. I mean, I'd much rather have somebody tell me, "Oh, yo
 Sure.
 
 [02:42:21] Caller 44 (Alan):  
-And one more thing for all those people with trouble with the radio, but they still want to hear themselves on the radio. Just have your little tape recorder set up. As soon as you answer, push- yeah, you have it set up so it's on pause.
+And one more thing for all those people with trouble with the radio, but they still want to hear themselves on the radio. Just have your little tape recorder set up. As soon as you answer, push- you know, you have it set up so it's on pause.
 
 [02:42:35] Art Bell:  
 I don't recommend it because you'll listen back to your own voice.
@@ -3125,13 +3122,13 @@ All you have to do is push one button. If you really want to hear yourself on a 
 But it's a bad idea.
 
 [02:42:52] Caller 44 (Alan):  
-Oh, is?
+Oh, it is?
 
 [02:42:52] Art Bell:  
 Yeah, because you'll think you sound terrible.
 
 [02:42:56] Caller 44 (Alan):  
-Oh, I'm well aware of that. That's why you have the job where you get paid for this.
+Oh, well, I'm well aware of that. That's why you have the job where you get paid for this.
 
 [02:43:01] Art Bell:  
 That's- that's right. I don't listen to my own voice. I don't listen to my own show. I don't do it. I can't handle it. Thank you very much for the call. For some reason, listening to my own voice kills me. And if you doubt that I'm- try it. Go ahead, do what he said. Call me up, and record your call and listen back to it. You'll be sorry. line, you're on the air. Hi.
@@ -3259,7 +3256,7 @@ Sure,
 Sure. But- or is it, is it, is it like a cosmic rock that you would skip across a pond?
 
 [02:47:23] Caller 46 (Bill):  
-Yeah, and and we don't really have much way of knowing right now. But I really do think it'd be interesting to slam into the moon.
+Yeah, and and we don't really have much way of knowing right now. But I really do think it'd be interesting to see it slam into the moon.
 
 [02:47:31] Art Bell:  
 I, I don't know about that.
@@ -3309,10 +3306,10 @@ Well, all it does is just tell you what the keys are. You don't know what the ac
 Well, then I I do not understand how you could operate it.
 
 [02:49:11] Caller 47 (Marty):  
-Well, you you still have to have help, but you know you know what the keys are. But that- it's- I told the bank when I had a mishap with the one of the new ATMs last week. I said, you know, the only problem with the Braille on the ATMs is that you know what the keys are, but what good does that do you if you can't know
+Well, you you still have to have help, but you know you know what the keys are. But that- it's- I told the bank when I had a mishap with the one of the new ATMs last week. I said, you know, the only problem with the Braille on the ATMs is that you know what the keys are, but what good does that do you if you can't know what the keys are?
 
 [02:49:33] Art Bell:  
-What exactly? And what was their answer?
+Exactly. And what was their answer?
 
 [02:49:36] Caller 47 (Marty):  
 She was kind of flabbergasted. She didn't know what to say.
