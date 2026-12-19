@@ -698,7 +698,7 @@ And when I talk to other doctors, they all say the same thing. When you are a me
 Right?
 
 [00:55:26] Tess Gerritsen:  
-In the hospital, the nurse has already decided this patient is dead. You're walking there, and you're it's maybe late at night, and you're exhausted, and you walk into the room, and they're all the relatives sitting around crying. You don't want to spend a lot of time in that room, so you maybe bent over and listen to the heart for you know 20 seconds, and you look, and they don't look like they're breathing, and you say, "I'm very sorry," and you walk out. And there have been a couple of times when I walk down, thought, "Did I listen long enough?" And I have heard from many doctors who said the same thing that there are times when they wonder whether they listened long enough.
+In the hospital, the nurse has already decided this patient is dead. You're walking there, and you're it's maybe late at night, and you're exhausted, and you walk into the room, and they're all the relatives sitting around crying. You don't want to spend a lot of time in that room, so you maybe bent over and listen to the heart for you know 20 seconds, and you look, and they don't look like they're breathing, and you say, "I'm very sorry," and you walk out. And there have been a couple of times when I walked out and thought, "Did I listen long enough?" And I have heard from many doctors who said the same thing that there are times when they wonder whether they listened long enough.
 
 [00:56:03] Art Bell:  
 Well, I even mean a little deeper in into the question of death. For example, after we die, everything doesn't wind down. I guess right away, and at the instant your heart stops, I mean, this is kind of like a private little horror for me. But I wonder if the dead lie there sometimes, aware of the fact that they have just died. Well, key word: aware.
@@ -2573,7 +2573,7 @@ Okay.
 Hi.
 
 [02:47:25] Caller 17:  
-As an agnostic, I'm sorry. As a believer of God, I have I've heard the different viewpoints of agnostics and their ideas, and tried to lay it. And I had to ask myself, you know, what if I'm wrong? And you know, what would be the consequences of that?
+As an agnostic, I'm sorry. As a believer of God, I have I've heard the different viewpoints of agnostics and their ideas, and tried to weigh it. And I had to ask myself, you know, what if I'm wrong? And you know, what would be the consequences of that?
 
 [02:47:52] Art Bell:  
 Yes.

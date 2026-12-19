@@ -1206,7 +1206,7 @@ How is that?
 In England and Scotland, there are a half a dozen universities with multiple faculty and multiple graduate students. I'm talking about the University of Edinburgh in particular, and also the University of Northampton in England.
 
 [02:23:56] Art Bell:  
-So then, even as an inquiring student, you might have to end up going to Europe as the answer.
+So then, even as an inquiring student, you might have to end up going to Europe, is the answer.
 
 [02:24:02] Dean Radin:  
 Most students who are interested in this do end up in Europe. Yes.
