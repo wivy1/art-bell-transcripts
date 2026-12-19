@@ -523,7 +523,7 @@ No, no. They they take me up in their spacecraft all the time, and and we, you k
 [00:39:02] Art Bell:  
 Uh huh. Well, I would say I don't know. Take it slow, slow. One slow clawed hand, sir. Well, we'll talk about calls like that with Peter Davenport, who's coming up in a few moments. That should be interesting groundwork for it all. From the high desert, I'm Art Bell.
 
-[00:39:44] Ross Mitchell:  
+[00:39:44] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:40:31] Art Bell:  
@@ -941,10 +941,10 @@ Well, I was the only one that saw it. Did you want me to answer this?
 If you're the only one that saw it, absolutely, I do. Yes.
 
 [01:03:21] Sue Watson:  
-I was looking at the front of it because it was so fascinating, and you know the kids were, the younger kids were running around and looking at it, and I was looking at it going south, and I saw this flash of light out of the right side of it, and it would almost remind you of like a laser that just shot down to the ground. And I was, you know, I got all excited. I said, "Did you guys see that?" And they were looking. It was that big to where you would miss something like that, and unfortunately the kids didn't see it and it didn't do it again. But it was really, really something. But I remember that because I told him that that night that I was the one that saw the flash and it did it. Almost looked like a laser beam went down, which I know sounds strange, but I saw it.
+I was looking at the front of it because it was so fascinating, and you know the kids were, the younger kids were running around and looking at it, and I was looking at it going south, and I saw this flash of light out of the right side of it, and it would almost remind you of like a laser that just shot down to the ground. And I was, you know, I got all excited. I said, "Did you guys see that?" And they were looking. It was that big to where you would miss something like that, and unfortunately the kids didn't see it and it didn't do it again. But it was really, really something. But I remember that because I told him that that night that I was the one that saw the flash and it did it. Almost looked like a laser beam went down, which I know sounds strange, but I saw it. So that's what I saw.
 
 [01:04:09] Art Bell:  
-So. All right. I saw. All right. I think we've got a pretty, very good description from the two of you and a completely believable. So I want to thank you both for being here. Well, wait a minute. Hang on a line. You might want to compare notes because we have Stacey Rhodes here, and Stacey actually is, I think in is Tucson.
+All right. I think we've got a pretty, very good description from the two of you and a completely believable. So I want to thank you both for being here. Well, wait a minute. Hang on a line. You might want to compare notes because we have Stacey Rhodes here, and Stacey actually is, I think in is Tucson.
 
 [01:04:32] Stacey Rhodes:  
 Yes.
