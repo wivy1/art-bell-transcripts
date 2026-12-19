@@ -1000,7 +1000,7 @@ All right. I I appreciate the call, and Ann. Hold on for a moment. We'll do anot
 Wonderful world, is it a wonderful world? Good morning, everybody. I'm Art Bell. My guest is Ann Martin, and she's in in Canada, actually, and she's talking to you about something that is not going on just in Canada. It's going on here. It's actually going on worldwide. We're feeding our pets to our pets. Think about it for a minute. It's cannibalism.
 
 [01:03:31] Art Bell:  
-I'll bet you, bet your baby, even babies know that it's wrong. All right, back to this. Now, I've got an article in front of me from the Earth Island Journal by Dr. Wendell Belfield, I believe it is B E L F I E L D, and he begins the article. It's a long article, but he begins it by saying the most frequently asked question in my practice is, "Which commercial pet food do you recommend?" My standard answer is none. When the label reads meat and bone meal, that includes dogs and cats. So there's something to back you up.
+I'll bet you, I'll bet you, babe, even babies know that it's wrong. All right, back to this. Now, I've got an article in front of me from the Earth Island Journal by Dr. Wendell Belfield, I believe it is B E L F I E L D, and he begins the article. It's a long article, but he begins it by saying the most frequently asked question in my practice is, "Which commercial pet food do you recommend?" My standard answer is none. When the label reads meat and bone meal, that includes dogs and cats. So there's something to back you up.
 
 [01:04:27] Ann N. Martin:  
 Yes.

@@ -1349,7 +1349,7 @@ Every time, cross culturally, you get it. You know, all all people get that. Tha
 A level one truth. Yeah. That that money or that six six six is money. How will it finally manifest itself? Do you know?
 
 [01:43:55] Aaron C. Donahue:  
-Absolutely. Well, first of all, the technology was given to me from the entity, and of course, I was born with an ability to. I have a love of mathematics, and when getting that here, it really drives people crazy. But what I'm going to say is that I use mathematics as a means to identify the highest probability, and I'm also involved with creating these probabilities. We create the realities. If you understand the process of psychokinetic activity and you put it into work, I'm a magician. I've been practicing magic all my life. I was born into this.
+Absolutely. Well, first of all, the technology was given to me from the entity, and of course, I was born with an ability to. I have a love of mathematics. I won't get into that here. It really drives people crazy. But what I'm going to say is that I use mathematics as a means to identify the highest probability, and I'm also involved with creating these probabilities. We create the realities. If you understand the process of psychokinetic activity and you put it into work, I'm a magician. I've been practicing magic all my life. I was born into this.
 
 [01:44:30] Art Bell:  
 And by that, I assume you mean real magic, not tricks.

@@ -2088,7 +2088,13 @@ Well, Carlsbad Caverns and also Mammoth Cave. The passages are so big that even 
 That would be perhaps okay, depending on what it takes to get to them. I mean, can you walk right in, literally, or
 
 [02:36:41] Bonnie Crystal:  
-You can walk right in. There are trails inside the cave, and it's huge.
+You can walk right in.
+
+[02:36:43] Art Bell:  
+That's my kind of cave.
+
+[02:36:43] Bonnie Crystal:  
+There are trails inside the cave, and it's huge.
 
 [02:36:45] Art Bell:  
 That's my kind of cave. All right, let's continue. Wildcard line, you're on the air with Bonnie Crystal. Good morning.
