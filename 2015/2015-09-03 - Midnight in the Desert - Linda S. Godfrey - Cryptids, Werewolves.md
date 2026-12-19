@@ -11,7 +11,10 @@ From the high desert and the great American Southwest, I bid you all good evenin
 Wanna take a ride? Your conductor Art Bell will punch your ticket when you call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:10:00] Art Bell:  
-That's it. All right. Now comes Linda Godfrey. We originally were going to have her on on Skype, but our Skype connection was bad, bad, bad. So here we are on the phone, and she sounds great anyway. Linda Godfrey, hello.
+That's it. All right. Now comes Linda Godfrey. We originally were going to have her on on Skype, but our Skype connection was bad, bad, bad. So here we are on the phone, and she sounds great anyway.
+
+[00:10:16] Art Bell:  
+Linda Godfrey, hello.
 
 [00:10:18] Linda S. Godfrey:  
 Hello. Thanks so much for having me.
@@ -812,7 +815,7 @@ Yes.
 My car was dented. It looked like a person. You said. What?
 
 [01:29:00] Linda S. Godfrey:  
-It looked like a person. You said.
+It looked like a person, you said?
 
 [01:29:02] Caller 4 (Abby):  
 Yeah, like out of the corner of my eye. I was really tired, so I don't, you know, I don't know what I saw, but I could have sworn it was on, it was on two legs, and it was probably about six feet tall or taller, and in the corner of my eye, I saw it, and what I thought I saw was a man wearing a gray sweatshirt with a hood on.
@@ -1202,7 +1205,10 @@ All right, we have this real quick break we have to do. So what we'll do is do i
 Hi, I'm Asia Bell, and it's very late, so I'm sleeping now. But you’re awake, so call my daddy because he's awake too. The number is 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:58:53] Art Bell:  
-And that's Asia. All right, Linda, welcome back. I want to remind everybody I have found Madman Marcum. He'll be here tomorrow night. Linda, it's great to have you back, and boy, we've been through a lot tonight. A lot of really good calls. I'm very
+And that's Asia.
+
+[01:58:57] Art Bell:  
+All right, Linda, welcome back. I want to remind everybody I have found Madman Marcum. He'll be here tomorrow night. Linda, it's great to have you back, and boy, we've been through a lot tonight. A lot of really good calls. I'm very
 
 [01:59:12] Unknown Speaker 3:  
 Great.
@@ -1310,7 +1316,13 @@ Okay, James on Skype. Hello there, you're on the air with Linda Godfrey.
 Hello, Art and Linda. I just wondered if Linda had ever heard the story of the Wooly Burger in Ohio, Central Ohio.
 
 [02:08:40] Linda S. Godfrey:  
-The Wooly Bear. Wooly Burger. Burger. Wooly.
+The Wooly Bear?
+
+[02:08:42] Caller 11 (James):  
+Wooly Burger.
+
+[02:08:43] Linda S. Godfrey:  
+Burger. Wooly.
 
 [02:08:44] Caller 11 (James):  
 Yeah.

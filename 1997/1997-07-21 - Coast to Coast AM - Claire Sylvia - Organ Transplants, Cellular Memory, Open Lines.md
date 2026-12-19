@@ -2946,8 +2946,11 @@ Yes, as a matter of fact. And then I got a message from the Lagrange MUFON guy w
 [03:04:17] Art Bell:  
 first time caller line. You're on the air.
 
-[03:04:19] Caller 38 (Deborah):  
-Hi. Hi, Art. This is Deborah from Prescott, Arizona.
+[03:04:19] Art Bell:  
+Hi.
+
+[03:04:20] Caller 38 (Deborah):  
+Hi, Art. This is Deborah from Prescott, Arizona.
 
 [03:04:22] Art Bell:  
 Hi, Deborah.

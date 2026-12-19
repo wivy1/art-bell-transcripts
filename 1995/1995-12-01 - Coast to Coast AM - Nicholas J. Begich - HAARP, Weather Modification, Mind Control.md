@@ -694,10 +694,10 @@ You bet. Hi, Doctor. Hi. How are you? I was thinking about all the different sce
 [01:34:22] Nicholas J. Begich:  
 You know, I never—this is the first time that anyone's ever raised that.
 
-So, to react to it, I I can't. But you know, it it seems that certainly there must be someone out there that that could react to that better than I. I just I just don't know. You know, one and it kind of leads me to the next point is, you know, a lot of the stuff that we were able to accumulate on this has been from people listening to us or reading something that we've written and sending something our direction. And we've been able to build since we published the book a pretty substantial file that will lead to something probably down the road as far as republishing because we are getting a lot of information. That application, I'll look for things as time goes on. I'm a fairly good researcher, and having having heard it, I'll keep my eyes. Well,
+So, to react to it, I I can't. But you know, it it seems that certainly there must be someone out there that that could react to that better than I. I just I just don't know. You know, one and it kind of leads me to the next point is, you know, a lot of the stuff that we were able to accumulate on this has been from people listening to us or reading something that we've written and sending something our direction. And we've been able to build since we published the book a pretty substantial file that will lead to something probably down the road as far as republishing because we are getting a lot of information. That application, I'll look for things as time goes on. I'm a fairly good researcher, and having having heard it, I'll keep my eyes on it.
 
 [01:35:10] Art Bell:  
-It's actually not that far technologically, using a lot of the same technology as was allegedly used in the Philadelphia experiment. Right,
+Well, it's actually not that far technologically, using a lot of the same technology as was allegedly used in the Philadelphia experiment. Right,
 
 [01:35:19] Nicholas J. Begich:  
 And I and I have read some of the materials on that. So you know, is it possible? Probably so. I don't think anything that human beings can conceive you can say is impossible. I think that we're we're, you know, that's kind of what we are. You know,

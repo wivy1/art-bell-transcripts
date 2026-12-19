@@ -3375,13 +3375,13 @@ That's not good news.
 But my question is, why was there a nuclear explosion in the 14th century?
 
 [03:14:13] Art Bell:  
-It's a very good question. Maybe it was caused by a close the close passage of a comet. Hey,
+It's a very good question. Maybe it was caused by a close the close passage of a comet.
 
 [03:14:20] Caller 56 (Diana):  
-That's it. We'll have to check and see if maybe Halley's path back there.
+Hey, that's it. We'll have to check and see if maybe Halley's passed back then or something.
 
 [03:14:24] Art Bell:  
-Was a stab in the dark. Thank you very much for the call. First time caller line, you're on the air. Hello.
+It was a stab in the dark. Thank you very much for the call. First time caller line, you're on the air. Hello.
 
 [03:14:30] Caller 57:  
 Hello.
