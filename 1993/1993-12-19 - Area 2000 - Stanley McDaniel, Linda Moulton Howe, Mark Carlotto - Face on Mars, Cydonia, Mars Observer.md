@@ -175,7 +175,7 @@ I think there were Mariner 9 images of Mars and even of that area, and I believe
 How much of an improvement was Viking?
 
 [00:23:07] Stanley McDaniel:  
-Well, then I think it's 100, it's 150 feet or around 50 meters per pixel for the Viking. So, on the digital photo is no smaller than 50 meters across. Yeah, 50 meters across.
+Well, then I think it's 100, it's 150 feet or around 50 meters per pixel for the Viking. That means that each dot on the digital photo is no smaller than 50 meters across. Yeah, 50 meters across.
 
 [00:23:28] Art Bell:  
 So we went from 300 to 50.

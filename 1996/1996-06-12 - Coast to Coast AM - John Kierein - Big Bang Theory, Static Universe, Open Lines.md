@@ -2883,7 +2883,7 @@ Well, glad to have you back.
 Well, in fact, it's been so long. Welcome back from China.
 
 [03:19:47] Art Bell:  
-That is a long time. I'll be headed to Europe in Moscow here around the first of August.
+That is a long time. I'll be headed to Europe and Moscow here around the first of August.
 
 [03:19:53] Caller 46 (Dan):  
 And when you get there, let us know if the Red Square is really red and it's really a square.
@@ -2892,10 +2892,10 @@ And when you get there, let us know if the Red Square is really red and it's rea
 I'll probably call you from Red Square. How would that be?
 
 [03:20:00] Caller 46 (Dan):  
-That sounds cool. How's everybody there where you are? Wonder if there's a
+That sounds cool. How's everybody there where you are?
 
-[03:20:04] Art Bell:  
-Phone booth in Red Square.
+[03:20:03] Art Bell:  
+I wonder if there's a phone booth in Red Square.
 
 [03:20:06] Caller 46 (Dan):  
 Well, there might be.
