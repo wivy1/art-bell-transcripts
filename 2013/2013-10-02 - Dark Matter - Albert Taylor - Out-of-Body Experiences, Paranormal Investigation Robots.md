@@ -995,7 +995,10 @@ Yes.
 Hey, nice to meet you. Long time listener from back when you were on the AM radio. I'm a truck driver. Glad to have you back on.
 
 [02:43:07] Art Bell:  
-Yes, sir. Thank you.
+Yes, sir.
+
+[02:43:07] Caller 7:  
+Thank you.
 
 [02:43:08] Caller 7:  
 You came on at a good time too because my Giants are 4-0, 0-4. So I couldn't listen to SportsCenter anymore. So great timing. I got a quick question for Mister Taylor.

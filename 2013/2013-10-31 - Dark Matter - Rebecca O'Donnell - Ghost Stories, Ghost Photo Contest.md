@@ -1896,7 +1896,10 @@ All right, what a pleasure. First off, I got to tell you, Mega Roswells, and it 
 Wow!
 
 [02:36:22] Caller 26 (Bill):  
-And they told the story. Yes.
+And they told the story.
+
+[02:36:23] Art Bell:  
+Yes.
 
 [02:36:25] Art Bell:  
 There was a story kind of like this that was actually in the mainstream press not long ago about a cat that would go and curl up next to somebody. I think it was in a nursing home, and every time this cat went to somebody, they would within as you point out, 24 hours or so, die.

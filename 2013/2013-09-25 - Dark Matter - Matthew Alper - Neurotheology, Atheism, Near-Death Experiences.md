@@ -1549,10 +1549,10 @@ You wouldn't happen to know the percentage of atheists in Russia, would you?
 No, I wouldn't. But it's fairly high, particularly since they just came from a communist regime that enforced atheism as the national religion.
 
 [02:30:59] Art Bell:  
-Exactly. Okay. All right. Back to the phone. So wherever you can manage to get the book, get it. Barnes & Noble, whatever. You're on the air with Matthew Alper. Hello. Hello. Hello. Hello. Hello. Oh yeah.
+Exactly. Okay. All right. Back to the phone. So wherever you can manage to get the book, get it. Barnes & Noble, whatever. You're on the air with Matthew Alper. Hello. Hello. Hello. Hello. Hello.
 
 [02:31:18] Caller 4:  
-Well, thanks for taking my call.
+Oh yeah. Well, thanks for taking my call.
 
 [02:31:20] Art Bell:  
 You're very welcome.
@@ -1561,10 +1561,10 @@ You're very welcome.
 Hi. Yeah, I got a question. Was it my? Did I hear right when I heard that no hypothetical near-death experience would cause Matthew to believe in a higher power.
 
 [02:31:36] Art Bell:  
-Certainly is what he said. Yes. Okay.
+Certainly is what he said. Yes.
 
 [02:31:38] Caller 4:  
-As a fellow 8%er, I guess I just came up with something that would actually make me believe.
+Okay. As a fellow 8%er, I guess I just came up with something that would actually make me believe.
 
 [02:31:45] Matthew Alper:  
 Okay.
