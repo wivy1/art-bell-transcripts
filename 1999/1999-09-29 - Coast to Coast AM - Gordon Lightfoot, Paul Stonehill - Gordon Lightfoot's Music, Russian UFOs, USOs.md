@@ -20,7 +20,7 @@ Yeah, one of the guys down at the gym was tuning into the program. Told me about
 You come.
 
 [00:04:16] Gordon Lightfoot:  
-I would whip off a fax. What I did. Yeah, I really appreciate it very much. Appreciate the play.
+I thought I would whip off a fax. What I did. Yeah, I really appreciate it very much. Appreciate the play.
 
 [00:04:23] Art Bell:  
 I was so honored to get the fax. I held it up to my camera here, so everybody could see. Gordon, you come from you were in choir when you were young, weren't you?
