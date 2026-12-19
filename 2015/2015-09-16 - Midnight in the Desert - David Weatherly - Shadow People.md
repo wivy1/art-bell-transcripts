@@ -626,7 +626,10 @@ All right. So I want to go back to where you said turn around. You turned around
 Yeah, you know, Art. Ever since I was really young, I was just very compelled by this. You know, all these weird things. I grew up reading Fate magazine and watching, you know, In Search of and you know all of these things. Just really, it's sort of my passion to pursue these things. And you know, someone asked me recently if I if I'd ever been really frightened in these situations. And to tell you the truth, I just I don't really think about it. I go into these situations because I want answers. I want the you know I want to know.
 
 [01:25:29] Art Bell:  
-Okay, well, just remember how it works in the movies. We're going to take some calls, David. Let's go to Knoxville, Tennessee. Say hello there.
+Okay, well, just remember how it works in the movies.
+
+[01:25:33] Art Bell:  
+We're going to take some calls, David. Let's go to Knoxville, Tennessee. Say hello there.
 
 [01:25:40] Caller 1:  
 Hello.
@@ -728,7 +731,10 @@ But more common at night, right?
 Much more common at night. Yes.
 
 [01:35:16] Art Bell:  
-Right. I guess the brain has a little more time to. I know if I it wouldn't matter if I'd seen this during the day, it would have been exactly the same. Stephen on Skype, you're on the air. Hi.
+Right. I guess the brain has a little more time to. I know if I it wouldn't matter if I'd seen this during the day, it would have been exactly the same.
+
+[01:35:25] Art Bell:  
+Stephen on Skype, you're on the air. Hi.
 
 [01:35:28] Caller 3 (Stephen):  
 Hi. So I think I just wanted to tell you a story about an incident that I had when I was like a young kid with I think was a shadow person.
@@ -776,7 +782,10 @@ Okay, Marty, you've got something wrong on your end. It's echoing like crazy. Ca
 Oh, I'm sorry.
 
 [01:38:34] Art Bell:  
-Yeah. Okay. Well, we can't continue with that, Marty. If you can get it fixed, by all means, give us a call back. But it was just a wreck of a call there. Let's go to the next one on the phone in Phoenix. I think.
+Yeah. Okay. Well, we can't continue with that, Marty. If you can get it fixed, by all means, give us a call back. But it was just a wreck of a call there.
+
+[01:38:43] Art Bell:  
+Let's go to the next one on the phone in Phoenix. I think.
 
 [01:38:47] Caller 5 (Dave):  
 Hello, Art.
@@ -848,7 +857,10 @@ All right, David.
 You know this sort of relates back to John's account from earlier in the show. I think that in his encounter, he was able to conquer his fear by resorting to his spirituality. And in a lot of cases, I find that people are sort of able to zero in their focus on one particular thing. In his case, it was prayer, and that sort of eliminates everything else going on in the you know in the mind and then the emotional reactions, and allows him to just focus on that one thing. Obviously, it's motivated by the fear, but I think that ability to sort of center themselves in is a big component in what allows them to conquer these things, or you know, eliminate them from their presence.
 
 [01:43:41] Art Bell:  
-All right, look, David. Here's something to consider: the phones are berserk. The phone lines are filled. The Skype calls are filling my screen. So this gives you some idea of how many people have seen something like this. I think it is more than just common. It's more than we know. It's more than people generally are willing to talk about. In other words, obviously, a lot of people are involved here. Let's go to Skype and tentatively somebody who IDs themselves as MV. Hello,
+All right, look, David. Here's something to consider: the phones are berserk. The phone lines are filled. The Skype calls are filling my screen. So this gives you some idea of how many people have seen something like this. I think it is more than just common. It's more than we know. It's more than people generally are willing to talk about. In other words, obviously, a lot of people are involved here.
+
+[01:44:10] Art Bell:  
+Let's go to Skype and tentatively somebody who IDs themselves as MV. Hello,
 
 [01:44:18] Caller 7 (Michael Mars):  
 Hello there, Art.
@@ -875,7 +887,10 @@ Wow, that's really unusual. There aren't too many encounters with beings that ar
 Oh, thank you, and thank you, Art.
 
 [01:45:44] Art Bell:  
-All right, take care. Just one after another after another. Hello on the phone. You're on the air, wherever you are.
+All right, take care. Just one after another after another.
+
+[01:45:46] Art Bell:  
+Hello on the phone. You're on the air, wherever you are.
 
 [01:45:50] Caller 8 (John):  
 Oh, hi, how you doing? I'm John from Lake Villa. Hi, Art, longtime listener. Can you hear me, okay, sir?
@@ -1060,7 +1075,10 @@ Sounds pretty typical, David.
 It does indeed, and I really appreciate you sharing that with us, Kel. You know, one of the themes she mentioned in that encounter, Art, were these unusual clothing, and that's something that we find in a lot of these encounters with black-eyed children. People will say that the kids are wearing old-fashioned clothing or clothing that seems ill-fitting. You know, it's just there's something not quite right about it. Some people think that the clothing is handmade. You know, I've heard more than once people say they look like Amish kids. You know, like they had handmade their clothing, but it didn't quite fit right. So it's just another bizarre component of these very disturbing encounters.
 
 [02:04:17] Art Bell:  
-Yeah, disturbing. All right. Let's go to outside the country somewhere to Mario. Hi, Mario.
+Yeah, disturbing.
+
+[02:04:19] Art Bell:  
+All right. Let's go to outside the country somewhere to Mario. Hi, Mario.
 
 [02:04:24] Caller 11 (Mario):  
 Oh, hi, Art. How you going?
@@ -1186,7 +1204,13 @@ Okay, well, thank you very, very much for the call. So there is a bit of a physi
 Right, and you know, again, we do hear those on occasion with these night hag incidents, and enough so that we can't. I don't think that we can dismiss all of those off as sleep paralysis. There's just a component of them. There's you know, percentage of them that just have unexplainable elements like this. You know, piece of physical evidence, essentially.
 
 [02:09:44] Art Bell:  
-Right. You'd have to look at that all the time and remember the incident. Going to Denver, Colorado, on the phone. Hi. Hello. Going once, going twice, gone like the wind. Omaha, Nebraska. Hi. Hello there. Omaha, Nebraska. Well, no, I'm wrong. Chapel Hill in Chapel Hill, something.
+Right. You'd have to look at that all the time and remember the incident.
+
+[02:09:49] Art Bell:  
+Going to Denver, Colorado, on the phone. Hi. Hello. Going once, going twice, gone like the wind.
+
+[02:09:58] Art Bell:  
+Omaha, Nebraska. Hi. Hello there. Omaha, Nebraska. Well, no, I'm wrong. Chapel Hill in Chapel Hill, something.
 
 [02:10:11] Caller 13 (Adam):  
 Yeah, this is Adam, and I'm an alien abductee, but I have experienced old hag OBEs, and I have a shadow person experience.
@@ -1222,7 +1246,10 @@ Yeah, it's a very good question, David. Is there any age-related part here? In o
 Yeah, and I noticed that tonight. It's very curious. But across the board, when we look at these shadow people encounters, they're not really clustered around particular age groups or you know race or ethnic background or anything else. They really across the board, it's a wide, wide variety of people of all ages and backgrounds that are experiencing these things,
 
 [02:12:52] Art Bell:  
-And they seem to be on the increase. Or people just want to talk about them more. I'm not sure what it is, but just everything is jammed with people. Robert on Skype hello.
+And they seem to be on the increase. Or people just want to talk about them more. I'm not sure what it is, but just everything is jammed with people.
+
+[02:12:59] Art Bell:  
+Robert on Skype hello.
 
 [02:13:02] Caller 14 (Robert):  
 Hey, how you doing?
