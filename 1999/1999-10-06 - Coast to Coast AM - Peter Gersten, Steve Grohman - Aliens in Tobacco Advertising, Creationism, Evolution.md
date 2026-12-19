@@ -146,10 +146,10 @@ Once again, we have the R.J. Reynolds Tobacco Company in some markets taking out
 I did. He issued a statement initially that made the mailing lists, and I responded to that statement, and in reply he stated in his email that I should ask them for an apology on behalf of all abductees everywhere and that they should acknowledge that they have no idea about anything related to UFO, alien abductions and whatever and possibly they might be open to funding research on the topic. Could you imagine that? No, I really funds alien abduction research.
 
 [00:20:06] Art Bell:  
-Well, this is so curious. So, so Bob wasn't so happy about this
+Well, this is so curious. So, so Bob wasn't so happy about this either.
 
 [00:20:13] Peter Gersten:  
-Either. No, how can anybody be happy? And the reason I wasn't happy is because it's directly, well, not directly, indirectly connected to my lawsuit. Basically, I'm vouching for the credibility of these abductees. I'm bringing a lawsuit against the state of Arizona and the U.S. government based on the U.S. Constitution, Article Four, Section Four, which requires the federal government to protect the states against invasion. The theory of my invasion are these alien abductions. So these will be the witnesses if we ever get out there in court. You know the dumbest people on earth. And it's not true. You see, that's the bottom line of it. It's not true. It's.
+No, how can anybody be happy? And the reason I wasn't happy is because it's directly, well, not directly, indirectly connected to my lawsuit. Basically, I'm vouching for the credibility of these abductees. I'm bringing a lawsuit against the state of Arizona and the U.S. government based on the U.S. Constitution, Article Four, Section Four, which requires the federal government to protect the states against invasion. The theory of my invasion are these alien abductions. So these will be the witnesses if we ever get out there in court. You know the dumbest people on earth. And it's not true. You see, that's the bottom line of it. It's not true. It's.
 
 [00:20:52] Art Bell:  
 Are they reacting to your lawsuit?
