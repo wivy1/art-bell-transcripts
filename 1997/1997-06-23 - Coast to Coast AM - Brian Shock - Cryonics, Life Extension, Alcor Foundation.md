@@ -311,10 +311,16 @@ Oh yes, it's actually fairly well known. It made national news. This was back in
 I see.
 
 [00:42:04] Brian Shock:  
-And he and his deputies entered the facility and quite literally said, "Give us the head of Dora Kent." He went to autopsy her to determine. He said, "If she was frozen before she was actually legally dead, could that determination have been made?"
+And he and his deputies entered the facility and quite literally said, "Give us the head of Dora Kent." He went to autopsy her to determine. He said, "If she was frozen before she was actually legally dead."
+
+[00:42:17] Art Bell:  
+Could that determination have been made?
+
+[00:42:19] Brian Shock:  
+That's a good question.
 
 [00:42:20] Art Bell:  
-That's a good question. With the head,
+With the head,
 
 [00:42:23] Brian Shock:  
 I am not convinced at all that the determination could have been made, and some of our medical experts weren't convinced either. We think the coroner was mainly interested in the publicity that this raid would generate, and it did generate quite a bit of publicity. He came into our facility and confiscated quite a bit of equipment, arrested our staff members, led them away in handcuffs.

@@ -2742,7 +2742,13 @@ Finally, I got through. Hello, Art. Hello, Mel. How are you?
 Okay.
 
 [02:44:10] Caller 24:  
-Mel. Yes. Now with this hole and these people who are on your land, you have to understand they are listening to this radio program right now. I'm sure. I'm absolutely certain. And you also have to understand these are military spooks. They are doing whatever they're doing right now, and anything that you do through the standard channels, like you know, getting a lawyer or or anything along those lines is going to serve only as a delay tactic. I would suggest to you that you do some research. If it was a plane crash, there has there is radar coverage of that area. I'm certain. Oh yeah, yeah, yeah. There would be a record of it somewhere. Well, unless if the if it's if it's an air if it's an airplane crash, where's the NTSB?
+Mel. Yes. Now with this hole and these people who are on your land, you have to understand they are listening to this radio program right now. I'm sure. I'm absolutely certain. And you also have to understand these are military spooks. They are doing whatever they're doing right now, and anything that you do through the standard channels, like you know, getting a lawyer or or anything along those lines is going to serve only as a delay tactic. I would suggest to you that you do some research. If it was a plane crash, there has there is radar coverage of that area. I'm certain.
+
+[02:44:50] Mel Waters:  
+Oh, yeah, yeah, yeah.
+
+[02:44:51] Caller 24:  
+There would be a record of it somewhere. Well, unless if the if it's if it's an air if it's an airplane crash, where's the NTSB?
 
 [02:45:01] Art Bell:  
 Well, sir, wait a minute. Hold on, hold on. Look, I live out here in Nevada, and I can tell you because there's been some experimental planes that have crashed out here, and a it does not get into the media. B the military cordons off the entire area, and trust me, you don't get anywhere near it. I know personally that's true.
@@ -2751,10 +2757,10 @@ Well, sir, wait a minute. Hold on, hold on. Look, I live out here in Nevada, and
 All you need to do is contact one of the aircraft, one of the air traffic controllers for the area, and find out if there's any record of anything in that area at that time. You can also find out. I mean, if it's an air crash, where's the NTSB? If it has anything to do with drugs, where's the DEA or the drug task force for that area, whatever it might be called? If there is anything to do with anything else, as far as the geological properties of the area, you can find all this information out from USGS. You can get satellite photos and infrared. You can get anything you want.
 
 [02:46:02] Art Bell:  
-Yeah, these are all good ideas. Although I think the plane crash story is an obvious falsehood. It's a lie, and you know, Mel. Again, they told you, look, they could find a drug lab there. So, the plane crash story was obviously a cover, and the story about the lab was obviously a threat. Yeah. Plain and simple. So, my friend, I don't know what you're going to do now.
+Yeah, these are all good ideas. Although I think the plane crash story is an obvious falsehood. It's a lie, and you know, Mel. Again, they told you, look, they could find a drug lab there. So, the plane crash story was obviously a cover, and the story about the lab was obviously a threat. Yeah. Plain and simple. So, my friend, I don't know what you're going to do now. And I guess you don't know.
 
-[02:46:28] Mel Waters:  
-And I guess you don't know. I'm going to think about it. I'm going to, you know, I'm going to think about it. I'm going to call the realtor tomorrow for one and ask him. I would prefer not to talk to him, but talk to someone. You know.
+[02:46:29] Mel Waters:  
+I'm going to think about it. I'm going to, you know, I'm going to think about it. I'm going to call the realtor tomorrow for one and ask him. I would prefer not to talk to him, but talk to someone. You know.
 
 [02:46:41] Art Bell:  
 I would ask him too. Who is making the offer? You have- you- they have to tell you who's making the offer.
