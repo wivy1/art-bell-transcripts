@@ -113,7 +113,7 @@ Yes.
 Okay. Then I guess that I was. I've got to learn my voice-
 
 [00:06:33] James McCanney:  
-Oh no, Earl was talking.
+Oh, no, I'm sorry. Earl was talking.
 
 [00:06:35] Art Bell:  
 Earl. Okay, Earl. Okay, that helps the audience as well, Earl. What makes you think anything has changed? I mean, if you look at what happened to Jim, hired, fired, hired, fired, it was the paradigm, obviously, that got him.
@@ -203,7 +203,7 @@ No, why would they do that?
 Because they want to have the say on what it says. They want to interpret it, and they do not want anybody else to interpret it for them.
 
 [00:12:56] Art Bell:  
-All right. So you had access.
+All right. So you had access to the statement.
 
 [00:12:57] Whitley Strieber:  
 I want to break in here just a second. Since NASA has been brought up, and I would like to get a reaction to the following statement made to me by somebody whose credentials and knowledge I have reason to respect.
@@ -1433,7 +1433,7 @@ It was regarding the location and the time of shooting and the background stars 
 That's right.
 
 [01:05:11] James McCanney:  
-So on and on. There's a whole-
+So on and on. There's a whole lot of things.
 
 [01:05:12] Art Bell:  
 Yeah, but those are all things he would say to substantiate the fact that that photograph, the original photograph, was only taken in one place, his place.

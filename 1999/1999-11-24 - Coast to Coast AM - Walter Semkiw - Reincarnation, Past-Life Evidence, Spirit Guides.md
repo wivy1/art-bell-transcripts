@@ -1309,7 +1309,7 @@ You know, now I'm much. I'm going to remember that lesson for many lifetimes to 
 So that is the answer.
 
 [01:56:07] Walter Semkiw:  
-Yeah,
+Yeah, it is.
 
 [01:56:07] Art Bell:  
 That is the answer. That's why we don't remember. If we remembered, then we would we would avoid our karmic lessons.
@@ -2303,7 +2303,7 @@ Uh huh. Seriously.
 Don't be telling me that, Art. I know better. I'm a long-time listener. I wouldn't do that to you.
 
 [02:51:50] Art Bell:  
-All right. Okay.
+All right. Okay, back to you.
 
 [02:51:51] Caller 19 (Dave):  
 Have a good Thanksgiving, Art.

@@ -1423,7 +1423,7 @@ Right, right. But then he goes on and says, if it doesn't happen, then we're goi
 And he said though he did pin it down and say it will complete before the year 1995 is out.
 
 [02:13:28] Caller 26 (Doctor Democrat):  
-No, but he says we're in another window of opportunity, January, I believe. But anyhow, if you listen to his tapes, and I've been listening to this Onionhead, and the thing of it is, he always provides cover because when when something goes wrong, it doesn't go against his record. But when something goes right, he says, "See, I told you so."
+No, but he says we're in another window of opportunity clear through January, I believe. But anyhow, if you listen to his tapes, and I've been listening to this Onionhead, and the thing of it is, he always provides cover because when when something goes wrong, it doesn't go against his record. But when something goes right, he says, "See, I told you so."
 
 Now, Mr. Clinton, ever since Mr. Clinton came into office, everything that's supposed to be up is up. Everything that's supposed to be down is down. And I don't care what issue you go through. The deficit is down. It's supposed to be down. The trade deficit is down. It's supposed to be down. Exports are up. They're supposed to be up. The standard of living, according to the latest prediction, is supposed to go up next year because inflation is supposed to come in at three percent. While the average increase in wages is supposed to be over four percent, so that means the standard living is going to go up at least one percent for most people.
 
@@ -2240,10 +2240,10 @@ Oh yeah.
 Maybe she can get Charlie into Mills College.
 
 [02:53:02] Art Bell:  
-By today's standards, I am a sexist, and I'm even sort of proud. So
+By today's standards, I am a sexist, and I'm even sort of proud of that.
 
 [02:53:07] Caller 37:  
-Am I. I guess I'll talk to you later.
+So am I, I guess. I'll talk to you later.
 
 [02:53:09] Art Bell:  
 See you later. Anybody see Shannon last night? On my Windows 95 line, you're on the air.

@@ -2342,7 +2342,7 @@ Yes.
 And one other title that Satan has is the angel of light. So you get all these people that have these NDEs; they always see this bright light. So just think about it, you know.
 
 [02:30:19] Art Bell:  
-I've thought a lot about it, caller. Thank you very much. As a matter of fact, this is probably getting old. You know, my audience is probably tired of hearing it, but it affected me so that I can never forget it. Everybody who talks about these NDEs, Hal, always talks about going to the light. The relatives beckoning them on, angelic beings, and all the rest of it. You know, the tunnel. Heard the whole story.
+I've thought a lot about it, caller. Thank you very much. As a matter of fact, this is probably getting old. You know, my audience is probably tired of hearing it, but it affected me so that I can never forget it. Everybody who talks about these NDEs, Hal, always talks about going to the light. The relatives beckoning them on, angelic beings, and all the rest of it. You know, the tunnel. You've heard the whole story, I'm sure.
 
 [02:30:42] Hal Lindsey:  
 That seems to all be very consistent.
