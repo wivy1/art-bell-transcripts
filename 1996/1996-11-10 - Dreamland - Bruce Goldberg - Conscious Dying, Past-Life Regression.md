@@ -1364,7 +1364,13 @@ Aha.
 Go ahead.
 
 [01:18:10] Caller 7:  
-I was only able to get out halfway before I. What was your definition of a negative? And I got a demonic.
+I was only able to get out halfway before I.
+
+[01:18:14] Bruce Goldberg:  
+What was your definition of a negative?
+
+[01:18:16] Caller 7:  
+And I got a demonic.
 
 [01:18:17] Art Bell:  
 All right, wait a minute, wait a minute. He's hold it, caller. He's stopping you. What is your definition of a negative experience? He says.
@@ -1402,26 +1408,29 @@ That's right.
 [01:19:32] Art Bell:  
 Interesting. West of the Rockies. West of the Rockies. You're on the air with Dr. Bruce Goldberg. Hello.
 
-[01:19:37] Bruce Goldberg:  
+[01:19:37] Caller 8:  
 Hello.
 
 [01:19:37] Art Bell:  
 Hello.
 
-[01:19:38] Bruce Goldberg:  
+[01:19:38] Caller 8:  
 Art.
 
 [01:19:38] Art Bell:  
 Yes.
 
-[01:19:40] Bruce Goldberg:  
-This is Richard Navel. Turkey. I'd like to find out what happens if you're blind. Oh, very good. Oh,
+[01:19:40] Caller 8:  
+This is Richard Navel. Turkey. I'd like to find out what happens if you're blind.
+
+[01:19:45] Bruce Goldberg:  
+Oh, very good.
 
 [01:19:46] Art Bell:  
-Yeah, that is a good
+Oh, yeah, that is a good question.
 
-[01:19:46] Bruce Goldberg:  
-Question. You're blind. Let me show you the the evidence of the of near death experiences. Ray Moody reports a case in one of his books about a woman who was blind for 50 years. She not only described the the mechanics of the operation of the o room where she died clinically, but she described the colors of the instruments on the table in order. And she had been blind for 50 years.
+[01:19:47] Bruce Goldberg:  
+You're blind. Let me show you the the evidence of the of near death experiences. Ray Moody reports a case in one of his books about a woman who was blind for 50 years. She not only described the the mechanics of the operation of the o room where she died clinically, but she described the colors of the instruments on the table in order. And she had been blind for 50 years.
 
 [01:20:05] Art Bell:  
 Now that is impressive.
@@ -1474,10 +1483,10 @@ When you're when the soul leaves the body, it will now retain all the senses, if
 [01:20:58] Art Bell:  
 Very good. East of the Rockies, you're on the air with Dr. Bruce Goldberg. Hi.
 
-[01:21:01] Bruce Goldberg:  
+[01:21:01] Caller 9:  
 Hi. It's been discovered that if an electrode is placed above and behind the right ear on that part of the skull, that the electrode causes an out of body experience into the spirit world. So, guest, are you in
 
-[01:21:19] Caller 8:  
+[01:21:19] Caller 9:  
 Favor of arranging to have hospitals to make this a common practice? I
 
 [01:21:23] Bruce Goldberg:  
@@ -1486,7 +1495,7 @@ Don't know what you're referring to. That technique you're referring to is reall
 [01:21:39] Art Bell:  
 Caller, caller, where are you?
 
-[01:21:40] Caller 8:  
+[01:21:40] Caller 9:  
 Boston, Massachusetts.
 
 [01:21:42] Art Bell:  
