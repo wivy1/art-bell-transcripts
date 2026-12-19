@@ -621,7 +621,7 @@ I wouldn't want to be quiet about it. In fact, I'm very loud about it, like you 
 Yes, yes.
 
 [00:53:58] Simeon Hein:  
-They said it's impossible. Why? Because things that are heavier than air can't fly. And you know we should all keep this in mind when we ride on airplanes nowadays. The fundamental tenets of science, you know, have to be challenged from time to time. And you know Thomas Kuhn and others have suggested that we get these paradigm shifts not by people changing their mind, but kind of you know by the old cadre just kind of dying off. And I'm afraid that's what's going to have to happen here because there's it's not only belief systems are it's the whole institutions that are built around these older mindsets. And you know I'm not against people making a living and feeling secure. We all want that, but it's coming at the cost of our own health in lots of different ways because we have this new type of science available to us, and yet there's so much resistance to it, you know.
+They said it's impossible. Why? Because things that are heavier than air can't fly. And you know we should all keep this in mind when we ride on airplanes nowadays. The fundamental tenets of science, you know, have to be challenged from time to time. And you know Thomas Kuhn and others have suggested that we get these paradigm shifts not by people changing their mind, but kind of you know by the old cadre just kind of dying off. And I'm afraid that's what's going to have to happen here because there's—it's not only belief systems, Art. It's the whole institutions that are built around these older mindsets. And you know I'm not against people making a living and feeling secure. We all want that, but it's coming at the cost of our own health in lots of different ways because we have this new type of science available to us, and yet there's so much resistance to it, you know.
 
 [00:54:44] Art Bell:  
 Well, what if this whole mass consciousness thing really is a gigantic power? Let's think about that for a second. Just suppose for a second that it was all really true, and all of this mass consciousness business, if properly directed, would be a power unlike we've ever experienced on Earth. Let's see. Would you want to keep that quiet?
@@ -1023,7 +1023,7 @@ Well, you know, I've been working with you know Ron Russell. He's been on your s
 How did you even get crop circle makers talk to you?
 
 [01:18:43] Simeon Hein:  
-They approached us. They had seen us there for several years, and we just thought these people were like, you know, hoaxers that they're just kind of making up tall tales. They can't really do it. But they said to us, "Do you want to see us make crop circles? You know, just we're going to do one." The first one was in the daytime, and Linda Moulton Howe was there too. And they said, "We've paid for the field. The farmer knows about it. You just want to watch us make one. You know, you're welcome to come." And we said, "Hey, you know, we've got nothing to lose." We went out and watched Matt Williams and his team, you know, do a legal formation in the daytime.
+They approached us. They had seen us there for several years, and we just thought these people were like, you know, hoaxers that they're just kind of making up tall tales. They can't really do it. But they said to us, "Do you want to see us make crop circles? You know, just we're going to do one." The first one was in the daytime, and Linda Moulton Howe was there too. And they said, "We've paid for the field. The farmer knows about it. If you just want to watch us make one, you know, you're welcome to come." And we said, "Hey, you know, we've got nothing to lose." We went out and watched Matt Williams and his team, you know, do a legal formation in the daytime.
 
 [01:19:12] Art Bell:  
 All right. So, what exactly happened?
@@ -1329,7 +1329,7 @@ Yeah.
 Blip! All the batteries are gone. It's like there's a wall of energy there, and it's real enough to affect your equipment. And you know you can feel it too. Sometimes people are in there, and they say, "I really feel charged," or the sometimes they make you feel kind of sick. And dowsers will go in there, and their dowsing rods will start moving around. And the most amazing thing to me was this Devil's Den formation. A dowser came in, and where she got the largest change in her dowsing rods was exactly where I had measured the largest static charge. Believe it or not, it's in the smallest circles, not in the biggest ones, where you get that big charge change. Now, again, I don't know if you're suggesting that the electrostatic charge can't affect the batteries, and I don't know enough about you know about the size of charges. But something else to do.
 
 [01:42:14] Art Bell:  
-I don't either. I just you know normal common sense tells me an electrostatic charge in the air. No, wouldn't affect batteries charge. I don't see how. Anyway, what else has happened within these circles?
+I don't either. I just you know normal common sense tells me an electrostatic charge in the air. No, wouldn't affect a battery's charge. I don't see how. Anyway, what else has happened within these circles?
 
 [01:42:31] Simeon Hein:  
 What people have seen a lot, and you've heard about this, of course, and the listeners, coast listeners, have heard about this. The balls of light. These are actually seen while people are making crop formations.
@@ -1386,7 +1386,7 @@ That's a very good question. It seems from our research that the effects do fade
 You get really high marks, in my opinion, for doing all of this. What's driving you to do all of this?
 
 [01:51:07] Simeon Hein:  
-When you spend 27 years in school, from kindergarten to PhD, the only reason you would do that is because you have a love of the truth. You really need to know the answers, and some of us who study this area of crop circles were just so fascinated by it. We just have to know what's going on, and I just feel driven to find out what is really happening here. It's one thing to listen to people talk about it, but you need to verify with your own experience and your own data.
+When you spend 27 years in school, from kindergarten to PhD, the only reason you would do that is because you have a love of the truth. You really need to know the answers, and some of us who study this area of crop circles were just so fascinated by it. We just have to know what's going on, and I just feel driven to find out what is really happening here. It's one thing to listen to people talk about it, but you need to verify it with your own experience and your own data.
 
 [01:51:34] Art Bell:  
 Yes,
@@ -1461,7 +1461,7 @@ What sort of incantations?
 The ones that I've been around in the circles that I've seen made at night. They are incantations for planetary evolution, planetary healing, magic, and positive things. This is, we're not talking about black magic here. We're talking about positive intentions. That, and basically, the prayer will go something like this: "That may everyone who enters this circle experience some sort of magic in their lives." Now, we know from the research of you know Dr. Larry Dossey and other people about the effects of prayer and intention that it does affect people's ability to heal, and I suspect it has an effect on the plants in that space because the plants are still alive when you when the circle is made, and so, this is another element I want to add to the equation beyond the electrostatic charge. Is the human intention that this could have a lot to do with the effects of the circles? Because you don't only have the human circle makers; you have some sort of interaction with the intelligence of the plants. And just like a colony of ants, a single ant doesn't have a lot of neurons in it. If you take the whole ant colony, it can act intelligently. I suspect a whole field of wheat can do something in a similar way. It's just a possibility. But
 
 [01:57:34] Art Bell:  
-Well, all right, is that all? It is a possibility. Now, so you're pretty far out on a limb when you start saying then there's some interaction between the people's intentions and the lives of these plants. That you're far out on a limb when you say that. The electrostatic field part I can buy, and I guess I can understand, and I would urge more experimentation. But when you start talking about, I don't know, some kind of interaction with the plants, that's-
+Well, all right, is that all? It is a possibility. Now, so you're pretty far out on a limb when you start saying then there's some interaction between the people's intentions and the lives of these plants. You're pretty far out on a limb when you say that. The electrostatic field part I can buy, and I guess I can understand, and I would urge more experimentation. But when you start talking about, I don't know, some kind of interaction with the plants, that's-
 
 [01:58:09] Simeon Hein:  
 Well, Art,
@@ -1674,7 +1674,7 @@ Yeah. I'd like to speak later too, but Michael can do a better job of pulverizin
 Well, now, pulverizing is not socially acceptable.
 
 [02:14:11] Simeon Hein:  
-Oh please! I mean, we have the right to disagree without pulverizing each other. I'm not civilized people here. Now let's not start burning witches at the stake because I don't agree with some of the fundamentalist researchers. I mean, I'm entitled to my point of view.
+Oh please! I mean, we have the right to disagree without pulverizing each other. Come on, we're civilized people here. Now let's not start burning witches at the stake because I don't agree with some of the fundamentalist researchers. I mean, I'm entitled to my point of view.
 
 [02:14:25] Art Bell:  
 Wait a minute.
@@ -2013,7 +2013,7 @@ It's the telepathic experiences in crop formations.
 All right, let's hear about it.
 
 [02:42:20] Simeon Hein:  
-Yeah, there are many instances, and again, this is something I'm just relaying to you from things that I've been told by the circle makers. I haven't seen it myself, but I've seen the patterns they've done, where they later found out that a circle that they made, someone had drawn the exact same circle and had never told them about it, and yet they went out and made it, and it had already been drawn two weeks ago by someone else. Or other cases, a circle maker had the feeling to go out and make a circle. He later found out the shape he made was the exact shape that a group was meditating upon about a half mile away, and so I think that's an example of the kind of simultaneity that we see in the crop formations. It's quite interesting.
+Yeah, there are many instances, and again, this is something that I'm just relaying to you from things that I've been told by the circle makers. I haven't seen it myself, but I've seen the patterns they've done, where they later found out that a circle that they made, someone had drawn the exact same circle and had never told them about it, and yet they went out and made it, and it had already been drawn two weeks ago by someone else. Or other cases, a circle maker had the feeling to go out and make a circle. He later found out the shape he made was the exact shape that a group was meditating upon about a half mile away, and so I think that's an example of the kind of simultaneity that we see in the crop formations. It's quite interesting.
 
 [02:42:54] Art Bell:  
 Ah, gee, is that mind reading or is that mind controlling?

@@ -1736,7 +1736,13 @@ It's all real. I've experienced it, so it has to be happening at some level that
 Yeah, I do. For those of you that have a computer, can get on my site and go to the Coast to Coast material. There's a actual picture that one of my associates in Singapore had sent me about two months ago from a monastery. And what you're looking at basically is a phase shift. Something is existing in a moment in time that we're not part of, but with our digital cameras, because the 256 or the 3 meg or whatever we're using in that lens do not fire all at once. Okay, it would totally drain the battery and wouldn't make any sense to the system. They're firing in a sequence, and one of those pixels or ten of those pixels pick up something within nanosecond, a femtosecond, or something that we can't see.
 
 [01:38:42] Art Bell:  
-All right, well, I've got something I want to try out on you. All right, Jan. This whole-I'm sure if you've heard the program before, you've heard the term "shadow people."
+All right, well, I've got something I want to try out on you.
+
+[01:38:44] Jan Newcombe Hodges:  
+All right.
+
+[01:38:45] Art Bell:  
+Jan. This whole-I'm sure if you've heard the program before, you've heard the term "shadow people."
 
 [01:38:52] Jan Newcombe Hodges:  
 Oh yeah,
@@ -3164,7 +3170,13 @@ Yes, Mr. Hodges, I'd like to ask you.
 Turn your radio off, sir.
 
 [02:48:04] Caller 24:  
-Okay, I've got it. Thank you. Caught me off guard.
+Okay, I've got it.
+
+[02:48:05] Art Bell:  
+Thank you.
+
+[02:48:06] Caller 24:  
+Caught me off guard.
 
 [02:48:07] Art Bell:  
 That's all right.

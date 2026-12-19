@@ -1320,7 +1320,13 @@ And my girlfriend came over just after that, and I told her the story, and I sta
 Oh, sure. Until you see your first one, right? And then it's not quite as hysterical.
 
 [01:24:50] Caller 18 (Carl):  
-She looked at me and stared right at me and said, "I've seen them." Yeah. And she said, "Not only I've seen them around your mother, I've seen them walk around this house." And she says, "I've seen small animals too." Well, anyway, I just read something in the Urantia Book, and they were talking about midway creatures.
+She looked at me and stared right at me and said, "I've seen them."
+
+[01:24:54] Art Bell:  
+Yeah.
+
+[01:24:54] Caller 18 (Carl):  
+And she said, "Not only I've seen them around your mother, I've seen them walk around this house." And she says, "I've seen small animals too." Well, anyway, I just read something in the Urantia Book, and they were talking about midway creatures.
 
 [01:25:08] Art Bell:  
 All right, listen, we're not going to have time for midway creatures. I appreciate very much your call. However, shadow people are real. Whatever they are, you know, maybe we're over dramatizing it, but they're real. Whatever they are, they're real.
@@ -1439,7 +1445,13 @@ Well, Michael Jackson, of course.
 Well, I don't. You know, I'm not in there.
 
 [01:33:45] Art Bell:  
-I appreciate your call, sir. All right, thank you. Right, take care. Ah, gee, you do have to wonder a little bit, and it will be. This will be instructive in terms of watching how the American media either does deal with this or doesn't deal with it at all. It is a big story. The scientific names are unimpeachable, really, and they almost have to talk about it. But will they? Wildcard line, you're on the air. Hi.
+I appreciate your call, sir.
+
+[01:33:47] Caller 19:  
+All right, thank you.
+
+[01:33:47] Art Bell:  
+Right, take care. Ah, gee, you do have to wonder a little bit, and it will be. This will be instructive in terms of watching how the American media either does deal with this or doesn't deal with it at all. It is a big story. The scientific names are unimpeachable, really, and they almost have to talk about it. But will they? Wildcard line, you're on the air. Hi.
 
 [01:34:18] Caller 20 (Esther):  
 Hello, Art.

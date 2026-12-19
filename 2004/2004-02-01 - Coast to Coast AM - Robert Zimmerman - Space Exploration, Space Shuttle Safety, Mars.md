@@ -875,7 +875,13 @@ Yes,
 And so that, I guess, is a good place to begin all of this. How much of an impact has that accident had with regard to what they're still doing? In other words, we're not yet flying again, which means they're still what dissecting, thinking, figuring out how not to have it happen again. What?
 
 [00:47:41] Robert Zimmerman:  
-Well, you know, NASA had set scheduled the next flight, return to flight, to be September of this year. Yes. And just this week, they pushed it back to October of this year, and there's real questions right now whether they can actually fix the technical problems that were identified as the cause of the Columbia accident. In this case, the foam breaking off the external tank.
+Well, you know, NASA had set scheduled the next flight, return to flight, to be September of this year.
+
+[00:47:48] Art Bell:  
+Yes.
+
+[00:47:49] Robert Zimmerman:  
+And just this week, they pushed it back to October of this year, and there's real questions right now whether they can actually fix the technical problems that were identified as the cause of the Columbia accident. In this case, the foam breaking off the external tank.
 
 [00:48:08] Art Bell:  
 Yeah. Okay. What are we up against? I mean, that is what happened, right? I think everybody's pretty clear on that. It was the foam and all the rest of it.
@@ -2171,7 +2177,13 @@ Yeah, the point I'm getting at though is no. I'm sorry. If that happened, he wou
 All right, so you're saying then that NASA's official policy on this is, if they ran into a alien, by God, we'd know about it right away.
 
 [02:28:50] Robert Zimmerman:  
-Oh yeah, no question about it. They could not keep that secret. Not a chance. Not a chance in a million years. I'm sorry. I don't believe that's conspiratorial stuff. That I think is silly. There's just no way to keep it secret because people talk, and too many people. Americans just assume they have the right to speak, and too many of those scientists are going to be talking very quickly. It just can't be kept secret. And there's too many press guys who are going to be wanting to know, including me, and who talk to them. It just can't. There's no way. I'm sorry. I mean, I know a lot of your listeners aren't going to agree with me, and they're going to say, "Ah, nah, he's part of the conspiracy." But I'm sorry, I just can't. I don't.
+Oh yeah.
+
+[02:28:50] Art Bell:  
+No question about it.
+
+[02:28:52] Robert Zimmerman:  
+They could not keep that secret. Not a chance. Not a chance in a million years. I'm sorry. I don't believe that's conspiratorial stuff. That I think is silly. There's just no way to keep it secret because people talk, and too many people. Americans just assume they have the right to speak, and too many of those scientists are going to be talking very quickly. It just can't be kept secret. And there's too many press guys who are going to be wanting to know, including me, and who talk to them. It just can't. There's no way. I'm sorry. I mean, I know a lot of your listeners aren't going to agree with me, and they're going to say, "Ah, nah, he's part of the conspiracy." But I'm sorry, I just can't. I don't.
 
 [02:29:25] Art Bell:  
 I wouldn't accuse you of that. However-

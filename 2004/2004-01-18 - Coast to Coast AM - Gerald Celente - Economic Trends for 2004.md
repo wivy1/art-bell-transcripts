@@ -2267,7 +2267,13 @@ Oh, rats jumping the ship. Yes. No, no, they're not. They're not. You know, I me
 But yes, But what he was saying was the fact that so many CEOs are bailing out, taking their millions and running. Does that mark or delineate where things are beginning to fall apart?
 
 [02:42:59] Gerald Celente:  
-Yes, it does. Yes, yes. Because with each new day, there's a new business scandal. You go back, you know, a couple of days ago, Morgan Stanley was fined $38 million. Last year, it was a $1.4 billion settlement reached against Wall Street firms. I mean, another story last week: the world's largest temp agency, you know, was hit by a scandal. The regulators. Another quote: a headline. Regulators allege widespread sales abuse within mutual fund industry. Last week, every day, every day. And when I said to you, Art, earlier about the people being demoralized,
+Yes, it does.
+
+[02:43:00] Art Bell:  
+Yes, yes.
+
+[02:43:00] Gerald Celente:  
+Because with each new day, there's a new business scandal. You go back, you know, a couple of days ago, Morgan Stanley was fined $38 million. Last year, it was a $1.4 billion settlement reached against Wall Street firms. I mean, another story last week: the world's largest temp agency, you know, was hit by a scandal. The regulators. Another quote: a headline. Regulators allege widespread sales abuse within mutual fund industry. Last week, every day, every day. And when I said to you, Art, earlier about the people being demoralized,
 
 [02:43:43] Art Bell:  
 Yes,
