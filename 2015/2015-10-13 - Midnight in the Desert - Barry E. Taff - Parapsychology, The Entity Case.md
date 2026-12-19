@@ -811,7 +811,13 @@ Sure.
 All right, let's go to a first-time caller in Wisconsin. Hello.
 
 [01:36:19] Caller 3 (Luke):  
-Hi. Hi there. This is Luke in Stevens Point. I'm calling tonight because I had a pretty interesting sighting tonight, actually.
+Hi.
+
+[01:36:20] Art Bell:  
+Hi there.
+
+[01:36:20] Caller 3 (Luke):  
+This is Luke in Stevens Point. I'm calling tonight because I had a pretty interesting sighting tonight, actually.
 
 [01:36:30] Art Bell:  
 Oh?
@@ -910,7 +916,7 @@ All right. Do me a favor, caller, before you go, and then we'll address your que
 I will. Actually, my friends are musicians, and they digitized it from cassette to high quality digital for me. I got very lucky.
 
 [01:41:28] Art Bell:  
-Excellent. All right, please send them along. I'll play them Halloween night. In fact, that goes for all of you. `artbell@knye.com`. `artbell@knye.com`. I would love to have them. So thank you very much. I'll look forward to that, Doctor.
+Excellent. All right, please send them along. I'll play them Halloween night. In fact, that goes for all of you. `artbell@knye.com`. `artbell@knye.com`. I would love to have them. So thank you very much, Al. Look forward to that. Doctor?
 
 [01:41:48] Barry E. Taff:  
 Yes, I know of what you said. I've seen videos of things that have happened, and the problem is, even though what he's doing is amazing, and some of the results are amazing, he doesn't keep or hasn't kept really great notes, so he can't replicate what he's doing all the time, which is problematic. The question is: Is he creating an electromagnetic environment that causes these effects to occur, or is he able to change the environment such a way to allow it to occur? And he doesn't keep notes. He doesn't keep like what he's doing, so he can't reproduce it all the time.
@@ -1165,7 +1171,13 @@ I mean, there's stuff about the Rendlesham Forest case, you know, Bentwaters thi
 Oh yes.
 
 [01:54:39] Barry E. Taff:  
-Now one of the things came out when they're suggesting that the information suggests that the vehicles that landed were from our future and they were doing things to help us survive. It's you know that's the latest stuff I've seen on some shows. I don't know. It's intriguing. It's interesting. Doesn't mean it's real. Doesn't mean I know that one of the guys touched a vehicle and it seems to put some stuff in his head. That he believes some kind of induction process. But you know, beyond all that, I mean, I will never forget Adrian Vance's name ever. It's just I remember in the lab one day, Doctor Moss calls from the office below. She said, "Barry, come down. Someone wants to meet you." Walked out. There's Adrian Vance. I'll never forget his name.
+Now one of the things came out when they're suggesting that the information suggests that the vehicles that landed were from our future and they were doing things to help us survive. It's you know that's the latest stuff I've seen on some shows.
+
+[01:54:52] Art Bell:  
+I don't know.
+
+[01:54:53] Barry E. Taff:  
+It's intriguing. It's interesting. Doesn't mean it's real. Doesn't mean I know that one of the guys touched a vehicle and it seems to put some stuff in his head. That he believes some kind of induction process. But you know, beyond all that, I mean, I will never forget Adrian Vance's name ever. It's just I remember in the lab one day, Doctor Moss calls from the office below. She said, "Barry, come down. Someone wants to meet you." Walked out. There's Adrian Vance. I'll never forget his name.
 
 [01:55:19] Art Bell:  
 My goodness, isn't that amazing? Flipska. Hello, you're on the air.
