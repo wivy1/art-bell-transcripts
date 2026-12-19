@@ -1050,7 +1050,13 @@ I agree.
 However, it is my view, Guy, that if somebody is sitting out there in a terminal condition, racked with pain, absolutely is going to die a very agonizing and painful death. I'm a libertarian. As far as I'm concerned, if they make and they can make a rational decision to take their own life, that is their business, not mine and not the government's. That's right, or any other body. I agree. Okay. Wildcard line, you're on the air with Guy Finley. Good morning. Hello. Hello. Yes, sir. You're on the air. Where are you?
 
 [01:25:19] Caller 2:  
-First call, Champaign, Illinois. Okay. And this is my mad high guy, hi Art. I was wondering, Guy, do you think that anger, depression, frustration? You saying that those kind of things are choices?
+First call, Champaign, Illinois.
+
+[01:25:21] Art Bell:  
+Okay.
+
+[01:25:22] Caller 2:  
+And this is my mad. Hi, Guy. Hi, Art. I was wondering, Guy, do you think that anger, depression, frustration? You saying that those kind of things are choices?
 
 [01:25:34] Guy Finley:  
 I'm saying that there, it is a kind of choice that's being made by our present nature, in the only way it knows to respond to the moment. But that we have something else within us that can recognize in these instances the futility of those states or the self defeating aspects of them. For instance, when we're frustrated, have you ever? I used to be a carpenter, and you know, you get mad at a piece of wood and a nail.
