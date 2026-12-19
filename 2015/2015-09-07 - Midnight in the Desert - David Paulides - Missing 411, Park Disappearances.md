@@ -893,7 +893,7 @@ All right, your guess. Maybe you can talk about this. Your guess after the first
 It's irrelevant.
 
 [01:33:09] Art Bell:  
-Yeah, I I do understand, and it sounds to me as though your guess would be somewhere in the paranormal world. And if I were you, I also wouldn't want to make it. So I guess we wait for evidence, but with the paranormal. Anyway, good. There's a lot of calls for you. Obviously, you know everything's filling up. People want to know about this. I, as I said earlier, it's every parent's nightmare, and hearing these things, I don't think it's going to, despite what you said about carrying a gun, location device. I don't think it's going to encourage people to go into the national parks. and I can't imagine the national park people are at all happy with you. So let's keep taking calls. Hello there, you're on the air with David.
+Yeah, I I do understand, and it sounds to me as though your guess would be somewhere in the paranormal world. And if I were you, I also wouldn't want to make it. So I guess we wait for evidence. But with the paranormal, a lot of times that just never comes. Anyway, good. There's a lot of calls for you. Obviously, you know everything's filling up. People want to know about this. I, as I said earlier, it's every parent's nightmare, and hearing these things, I don't think it's going to, despite what you said about carrying a gun, location device. I don't think it's going to encourage people to go into the national parks. and I can't imagine the national park people are at all happy with you. So let's keep taking calls. Hello there, you're on the air with David.
 
 [01:33:57] Caller 4 (Dean):  
 Hello.
@@ -1223,10 +1223,10 @@ Hi, Tom.
 Yeah, I just wanted to state that I firmly believe that the government knows what's going on. I think that they are possibly because it's taking place in national parks. It possibly could be connected with underground bases, as that's where they're taking the victims and possibly using them for scientific studies. And that's not even throwing out the possibility of the the possible treaty they have with the beings to allow that to happen at a certain percentage.
 
 [02:09:24] Art Bell:  
-Well, you know, all that sounds pretty crazy until you realize that the truth is the government has experimented on its own people. There's a lot of history, for example, in San Francisco years ago of experiments that were done with chemicals. And you know, you go, oh no, our government wouldn't do that, and yet they absolutely did. so you just can't rule it out. James, you're on the air with David. Hi,
+Well, you know, all that sounds pretty crazy until you realize that the truth is the government has experimented on its own people. There's a lot of history, for example, in San Francisco years ago of experiments that were done with chemicals. And you know, you go, oh no, our government wouldn't do that, and yet they absolutely did. so you just can't rule it out. James, you're on the air with David.
 
 [02:09:51] Caller 13 (James):  
-Hi, Art. Hi, David. It's a pleasure to speak with both of you. Art, I had emailed you a couple weeks ago about some mysterious staircases.
+Hi. Hi, Art. Hi, David. It's a pleasure to speak with both of you. Art, I had emailed you a couple weeks ago about some mysterious staircases.
 
 [02:10:01] Art Bell:  
 You're the one.
