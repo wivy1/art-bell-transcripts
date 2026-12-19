@@ -284,7 +284,7 @@ Well, we wanted more stereo of Cydonia. We wanted the tunnels. Remember the glas
 Is more stereo of Cydonia justified? In other words, are we still arguing about whether it's artificial or whether it's, you know, a constructed artifact?
 
 [00:24:42] Richard C. Hoagland:  
-Well, a number of people are. I mean, we aren't because we've got enormous amount of coverage of Cydonia, but there are some lighting angles and some geometry angles that would really help nail down some questions. The cliff, for instance, the tetrahedral pyramid over on the rim of that crater, the one that so that that's still
+Well, a number of people are. I mean, we aren't because we've got an enormous amount of coverage of Cydonia, but there are some lighting angles and some geometry angles that would really help nail down some questions. The cliff, for instance, the tetrahedral pyramid over on the rim of that crater, the one that so that that's still
 
 [00:25:00] Art Bell:  
 The
@@ -356,7 +356,7 @@ Which is carrying an incredible multiple-use German framing camera. The differen
 Right.
 
 [00:28:09] Richard C. Hoagland:  
-Framing camera takes one picture, snap. The whole thing is there.
+The framing camera takes one picture, snap. The whole thing is there.
 
 [00:28:13] Unknown Speaker 4:  
 Right.
@@ -578,7 +578,7 @@ Several times, Garvin made reference to our constituency, meaning basically the 
 All right.
 
 [00:41:04] Richard C. Hoagland:  
-The people, the Enterprise mission.
+The people of Enterprise Mission.
 
 [00:41:05] Art Bell:  
 All right, look, brother. Thank you for the update, airtime for you. Anytime you've got something like this, congratulations on getting back in touch with NASA.
@@ -698,7 +698,7 @@ Yes, and it costs them millions of dollars a year.
 This has been the, we have a 22-year solar cycle or an 11-year cycle depending on how you look at it. The hams say 11 years where it, you have a solar maximum and then a solar minimum. Then 11 years later you have a solar maximum again. This latest solar maximum we just went through has been really weird. Really weird. I mean we all thought it was over and there was a dip and then all of a sudden there was a second peak in the solar cycle and it just went berserk again. Is that unusual?
 
 [00:55:14] Ramon E. Lopez:  
-Double-peaked solar cycles are unusual, but not unknown. But yeah, you know, predicting the solar cycle is very much an art. There are no real physics models and people have all kinds of ways reading the tea leaves and it's sort of like Groundhog Day, and it fooled a lot of the forecasters.
+Double-peaked solar cycles are unusual, but not unknown. But yeah, you know, predicting the solar cycle is very much an art. There are no real physics models and people have all kinds of ways of reading the tea leaves and it's sort of like Groundhog Day, and it fooled a lot of the forecasters.
 
 [00:55:36] Art Bell:  
 Could there be a triple peak?
@@ -827,7 +827,7 @@ Well, all right. Eruptions like the one, the one we had today, July first. Gener
 Yes, I am. That was a Japanese space science satellite that was on its way to Mars. It's popularly known as PLANET-B, the name of the satellite. Nozomi is the actual name. It was launched by the equivalent of Japan's NASA, but it didn't die completely.
 
 [01:06:15] Art Bell:  
-It just got wounded.
+It just got wounded, huh?
 
 [01:06:16] Ramon E. Lopez:  
 It got wounded. It lost its communications and some of its scientific instruments were short circuited, but they they have been able to restore communication and some functioning of that particular probe. But that got zapped by a solar flare that went off on the sun.
@@ -1283,7 +1283,7 @@ Doctor, we're at the bottom of the hour, so hold on. We'll be right back. Doctor
 My guest is Dr. Ramon E. Lopez. His book is *Storms from the Sun*. If you want to know more about it, it's on my website. You can make your way to his book at `amazon.com`, where you can get it. The Sun. How important is it? Well, gee, an awful lot of remote civilizations and little tiny untouched areas of the world where people are found still worship the sun, and I wonder maybe they just didn't have it that wrong.
 
 [01:47:11] Art Bell:  
-Tell you something: if you go to my website and over on the left-hand side, down at the bottom where it says Home, is the last item on the left on the front of the website. There it says Home, and then you just hold your cursor over that, you go to Active. There you will go to current solar data from NOAA, and there you can go to today's space weather. There'll be a bunch of charts there showing what's going on on the sun. It's nice and quiet, I see at the moment, but it'll it'll show you on a daily basis what is going on. You can read the space weather for any given day. It's really, really, really interesting to be able to see what's going on. As a ham operator, of course, it affects me enough that I check that all the time. Doctor, welcome back to the program.
+Tell you something: if you go to my website and over on the left-hand side, down at the bottom where it says Home, is the last item on the left on the front of the website. There it says Home, and then you just hold your cursor over that and you go to Active. There you will go to current solar data from NOAA, and there you can go to today's space weather. There'll be a bunch of charts there showing what's going on on the sun. It's nice and quiet, I see at the moment, but it'll it'll show you on a daily basis what is going on. You can read the space weather for any given day. It's really, really, really interesting to be able to see what's going on. As a ham operator, of course, it affects me enough that I check that all the time. Doctor, welcome back to the program.
 
 [01:47:55] Ramon E. Lopez:  
 Thanks, Art.
@@ -1688,7 +1688,7 @@ Uh huh.
 Mario Molina, Mexican American, by the way. Oh,
 
 [02:20:43] Art Bell:  
-Oh, very good. How long, as a matter of curiosity, do the scientists, you fellows, feel that we have to wait before the turnaround begins to occur? And if it's all true, how big is that hole going to get before it starts getting smaller,
+Oh, very good. How long, as a matter of curiosity, do the scientists, do you fellows feel that we have to wait before the turnaround begins to occur? And if it's all true, how big is that hole going to get before it starts getting smaller,
 
 [02:21:01] Ramon E. Lopez:  
 I I don't know, not my area of expertise. I have read some things about it saying that they're that the freon and those things will cycle out of the atmosphere, but I don't remember the timescales by which that would happen. But that is independent of any solar cycle effect. And again, as the sunspot number increases, it seems that there's some kind of effect on.
@@ -1699,14 +1699,11 @@ Well, again, though that would depend on whether you're under one of these holes
 [02:21:45] Ramon E. Lopez:  
 Well, you will get an increased amount of ultraviolet radiation, yeah, and that translates directly into increased skin cancer rates.
 
-[02:21:53] Unknown Speaker 8:  
-Which
-
-[02:21:54] Art Bell:  
-Have
+[02:21:53] Art Bell:  
+Which have been…
 
 [02:21:54] Ramon E. Lopez:  
-Been how much? I don't know. I don't know. The increase in skin cancer rates are probably, you know, overall pretty small in terms of total number of additional incidences. It's not something that's acute. It's not immediately threatening. It's there though, and people do have to be aware of it.
+How much? I don't know. I don't know. The increase in skin cancer rates are probably, you know, overall pretty small in terms of total number of additional incidences. It's not something that's acute. It's not immediately threatening. It's there though, and people do have to be aware of it.
 
 [02:22:18] Art Bell:  
 Well, I I can't remember the stat, but there was a stat saying that for every percentile of loss of ozone above even North America, where we are, there would be x number of additional cancers per year. I think, right?
@@ -1855,7 +1852,7 @@ Eight minutes. Well, the thing goes off in the sun, and we don't know that it's 
 [02:32:26] Art Bell:  
 Ah, okay, very interesting. So a day or two. Well, what we've noticed is that Hams, that is, that from you know you see that event as it occurs on the Sun, and you can actually then watch the chart on the internet start up. That's that's really interesting. But then two or three days later, the ionosphere begins to absorb, and all of a sudden, signals aren't going anywhere anymore in the short wave spectrum.
 
-[02:32:53] Unknown Speaker 9:  
+[02:32:53] Unknown Speaker 8:  
 Mm-hmm.
 
 [02:32:54] Art Bell:  
@@ -1864,7 +1861,7 @@ Ah, very interesting. In fact, as you're listening, it can just suddenly go dead
 [02:33:49] Ramon E. Lopez:  
 Mm-hmm. Yeah, yeah, that that makes perfect sense because the ionosphere does get disturbed by these magnetic storms, and then it doesn't can't be used as you described it as a nice mirror type of surface to bounce radio signals off and to increase your range. And it's not only just the bouncing of radio signals; it's any radio signal that's got to go through the ionosphere can be distorted. So, for example, if you depend on GPS, you may have some trouble getting a GPS lock during one of these periods of ionospheric disturbance because the scintillation of the radio signals through the ionosphere are making it difficult to get a good fix.
 
-[02:34:31] Unknown Speaker 10:  
+[02:34:31] Unknown Speaker 9:  
 Well,
 
 [02:34:31] Art Bell:  
@@ -1900,7 +1897,7 @@ So oil companies also pay attention to space weather forecasts, and they are mon
 [02:36:11] Art Bell:  
 Oh, isn't that interesting? You know, I'd heard about all the rest of it, but never oil pipelines. But that, you know, on reflection, that makes absolute sense. Of course. Yeah.
 
-[02:36:19] Unknown Speaker 11:  
+[02:36:19] Unknown Speaker 10:  
 Wow.
 
 [02:36:20] Ramon E. Lopez:  
@@ -2009,7 +2006,7 @@ The last reversal.
 I'm sorry.
 
 [02:42:03] Ramon E. Lopez:  
-Yeah, the last reversal I believe took place. I don't know, somewhere around seven hundred thousand years ago. The evidence seems to be that over the last couple hundred million years, it's been roughly half million year intervals. Although that that's highly variable, the amount of time it takes.
+Yeah, the last reversal I believe took place. I don't know, somewhere around seven hundred thousand years ago. The evidence seems to be that over the last couple of hundred million years, it's been roughly half million year intervals. Although that that's highly variable, the amount of time it takes.
 
 [02:42:23] Art Bell:  
 Wait a minute. Wait a minute. You said the last reversal was about seven hundred thousand years ago, right?
