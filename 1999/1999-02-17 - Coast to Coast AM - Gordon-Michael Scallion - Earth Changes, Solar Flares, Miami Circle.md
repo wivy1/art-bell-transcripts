@@ -1101,7 +1101,7 @@ Work with it.
 Sure.
 
 [01:54:03] Gordon-Michael Scallion:  
-People who come into the world with certain skills, communications, such as you and myself, when we are when we get touched, I call it you know it's the awakening we talked about in early days with you. We get this awakening, and there's an inner urge for us that to communicate, to somehow let people know that there's something else out there. In your case, we would have to track it all the way back to your ham radio days. We'd have to say that that was your training ground.
+People who come into the world with certain skills, communications, such as you and myself, when we are when we get touched, I call it you know it's the awakening that we talked about in the early days with you. And we get this awakening, and there's an inner urge for us that to communicate, to somehow let people know that there's something else out there. In your case, we would have to track it all the way back to your ham radio days. We'd have to say that that was your training ground.
 
 [01:54:34] Art Bell:  
 It was.

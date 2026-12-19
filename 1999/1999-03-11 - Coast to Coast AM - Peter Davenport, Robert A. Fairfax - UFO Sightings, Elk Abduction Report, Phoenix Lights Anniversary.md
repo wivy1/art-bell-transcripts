@@ -655,7 +655,7 @@ You did tape, but obviously, for obvious reasons, we can't put that on the air.
 Right.
 
 [00:50:59] Peter Davenport:  
-Yep. They don't.
+Yep. They don't want to.
 
 [00:51:00] Robert A. Fairfax:  
 We do look for certain signs and things that we know are common, but most witnesses don't know about. And one of them was that the craft wobbled. It wobbled before it picked the creature up. It wobbled afterwards, and it wobbled in a interesting fashion. It oscillated around all points of the compass like a wave motion traveling around the circumference, which is typical of reports that we get with video, for instance. It's a very strange and peculiar type of movement.
@@ -1360,7 +1360,7 @@ Yeah, I don't know what to make of that. That's certainly not my field.
 I know.
 
 [01:36:23] Peter Davenport:  
-It is clear. It is clear from my vantage point up here in Seattle that we're dealing with something that we do not understand. It is vastly beyond what grasp of technology we have on this planet, and I am prepared to lend considerable ear to any assertion in the field of ufology, because the more we learn, the more confused we become, and it is clear that something is going on.
+It is clear. It is clear from my vantage point up here in Seattle that we're dealing with something that we do not understand. It is vastly beyond what grasp of technology we have on this planet, and I am prepared to give considerable, lend considerable ear to any assertion in the field of ufology, because the more we learn, the more confused we become, and it is clear that something is going on.
 
 [01:36:54] Art Bell:  
 The only thing that seems clear is, as you suggested, frankly earlier, that this is the biggest lie in the world.

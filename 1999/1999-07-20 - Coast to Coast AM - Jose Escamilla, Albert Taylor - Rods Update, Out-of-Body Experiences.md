@@ -847,7 +847,13 @@ The one thing I say is is that, and I don't want to generalize. Say this is goin
 In other words, it helped you. It helped you handle that.
 
 [01:23:49] Albert Taylor:  
-Definitely, definitely. I'm so glad that I had it because I can't imagine doing without it.
+Definitely, definitely. I'm so glad that I had it, because-
+
+[01:23:52] Art Bell:  
+I got it.
+
+[01:23:53] Albert Taylor:  
+I can't imagine doing without it.
 
 [01:23:54] Art Bell:  
 All right, hold on. We'll be right back. When we get back, we'll open the phone lines. So if you have a question for Albert Taylor, author of the best-selling book Soul Traveler, and yes, you really can travel outside your body - then we'll go to the phones when we get back. Don't touch that dial.
