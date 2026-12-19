@@ -676,7 +676,10 @@ Timothy, somebody who names himself Cardiopanic, interesting name, apparently wa
 Well, I've got a few in my new book, including one that's very seldom reproduced, which is a close-up through a telescope Adamski took of one of these bell-shaped craft, and often that picture isn't fully reproduced. I have reproduced the entire picture, which gives a better perspective of the whole thing. So that's in the new book, but other pictures are I've published of quite a lot of the Adamski pictures in previous books, like Beyond Top Secret, Above Top Secret, and some other books.
 
 [01:27:30] Art Bell:  
-Okay, what we're going to do here is take a brief pause and pick up on this. You might consider whether there's anywhere on the web that we can find these things. Just take a quick look. I'm sure the Adamski photographs are there somewhere. From the high desert and the great American Southwest. This is Dark Matter. All right, Timothy Good is my guest, and here is a question that comes in for you, Timothy, from Rich of Pennsylvania. He says, "Incredibly speculative. Instead of only referencing evidence of others, some pictures or actual evidence would be great. We are unique, and there is a conflict over us. But why and who?" So, let me reference the first. The Adamski pictures are they available on the web as well? Do you know?
+Okay, what we're going to do here is take a brief pause and pick up on this. You might consider whether there's anywhere on the web that we can find these things. Just take a quick look. I'm sure the Adamski photographs are there somewhere. From the high desert and the great American Southwest. This is Dark Matter.
+
+[01:27:55] Art Bell:  
+All right, Timothy Good is my guest, and here is a question that comes in for you, Timothy, from Rich of Pennsylvania. He says, "Incredibly speculative. Instead of only referencing evidence of others, some pictures or actual evidence would be great. We are unique, and there is a conflict over us. But why and who?" So, let me reference the first. The Adamski pictures are they available on the web as well? Do you know?
 
 [01:28:30] Timothy Good:  
 Do you know? I've never looked, Art.
@@ -718,7 +721,7 @@ If I take it off speaker, let me take it off speakerphone.
 Oh, never. Okay, everybody, never ever call on a speakerphone.
 
 [01:31:41] Caller 1 (Pete):  
-Never, never. I did that the other night. I should have been on my transmitter and talked me on AM. I probably would have done a lot better. But anyway, it's very interesting with the you know with the call or the your guest tonight, and I'm going to kind of not really go off subject, but in regards to UFOs and such, there's an area in New York up in the on the Tug Hill area called Happy Valley. Are you familiar with that at all?
+Never, never. I did that the other night. I should have been on my transmitter and talked to me on AM. I probably would have done a lot better. But anyway, it's very interesting with the you know with the call or the your guest tonight, and I'm going to kind of not really go off subject, but in regards to UFOs and such, there's an area in New York up in the on the Tug Hill area called Happy Valley. Are you familiar with that at all?
 
 [01:32:08] Art Bell:  
 I'm not.
@@ -802,7 +805,7 @@ Yes. Hello. Hi. Glad to have reached you. I got a couple of things. One is somet
 Yes.
 
 [01:38:40] Caller 3 (Gordon):  
-But you know, it was so far away, it was just like a streak of light. But I have an opinion that I would like to throw out there. A lot, you hear a lot of people saying, okay, if we do have aliens coming here, why? Why will they come to this little blue dot in the middle of the galaxy?
+But you know, it was so far away, it was just like a streak of light. But I have an opinion that I would like to throw out there. A lot, you hear a lot of people saying, okay, if we do have aliens coming here, why? Why would they come to this little blue dot in the middle of the galaxy?
 
 [01:38:59] Art Bell:  
 You know, that's really what I wanted to ask Timothy, but he didn't have an answer for it. If they're fighting over us, if we are in some way special, I would really, really love to know what that is.
@@ -997,7 +1000,7 @@ Sorry.
 No, might as well be from another planet. Not a good connection, but thank you for trying, Frank. Not a good connection. I'm sorry. I'm not sure whose side that was on, but we gave it a shot. Now here's something important, folks. If you're able to do it, if you're going to try the Skype direction, please, if you're able to, number one, wear a headset mic if you have one. That's ideal. If you don't have a headset mic, then what I would ask you to do is to get very close to the microphone on your speaker. I really, really, really want to experiment with Skype. I hope we get some good connections. Again, to call me, it's simply `art.bell51`. That's simple, and you'll get through. All right, let's go here, Arizona and Derek.
 
 [01:58:20] Caller 9 (Derek):  
-Hi, glad I made it through.
+Hi, I'm glad I made it through.
 
 [01:58:22] Art Bell:  
 I'm glad you did too.
@@ -2068,7 +2071,13 @@ Am I doing any special show?
 On New Year's Eve.
 
 [02:51:02] Art Bell:  
-Oh, on New Year's Eve predictions. You're talking about predictions. Yes, inevitably, I'm sure I will be. If I'm here on New Year's Eve, I'm sure I'll be doing it. But since you might not get in, Andrew, if you need to make a prediction for 2014, yes, what would you predict for 2014?
+Oh, on New Year's Eve predictions. You're talking about predictions. Yes, inevitably, I'm sure I will be. If I'm here on New Year's Eve, I'm sure I'll be doing it. But since you might not get in, Andrew, if you need to make a prediction for 2014—
+
+[02:51:18] Caller 27 (Andrew):  
+I don't know.
+
+[02:51:19] Art Bell:  
+Yes, what would you predict for 2014?
 
 [02:51:22] Caller 27 (Andrew):  
 I predict. Well, I think I'll predict the downfall of the other show, the show that must not be named. Hopefully, I get a ding, ding, ding.
