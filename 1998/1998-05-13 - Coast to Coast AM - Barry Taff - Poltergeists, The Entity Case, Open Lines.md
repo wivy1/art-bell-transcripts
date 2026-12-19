@@ -587,7 +587,7 @@ Yes, the pictures are contained in the book, and they're also on the site.
 All right, we've got a link to your site tonight, so people can go out and take a look.
 
 [01:00:01] Barry Taff:  
-Right. Well, right. Now, what's intriguing is that we began these lights were always greenish yellow, like a lime green. Why I don't know, but they were distinctively colored in that way. I don't know why. We don't know what they what it meant. We began to see this, and there was also two other physical aspects of this the early onset of the case. One was a distinctive odor, a pervasive stench of decomposing or rotting organic matter.
+Right. Well, I'm going to take a look for it. Right. Now, what's intriguing is that we began these lights were always greenish yellow, like a lime green. Why I don't know, but they were distinctively colored in that way. I don't know why. We don't know what they what it meant. We began to see this, and there was also two other physical aspects of this the early onset of the case. One was a distinctive odor, a pervasive stench of decomposing or rotting organic matter.
 
 [01:00:32] Art Bell:  
 Oh, great!

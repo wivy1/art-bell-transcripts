@@ -1562,7 +1562,7 @@ The whole composite memory that children have from birth.
 No, but that is - I've heard that before - as a Christian explanation for washing away what we might think we know about reincarnation. I'm sure you've heard that, haven't you?
 
 [02:29:52] Carol Bowman:  
-Yeah, but if you look at the evidence, it just doesn't hold up at all. Yeah, we've been talking about the-
+Yeah, but if you look at the evidence, it just doesn't hold up at all. Yeah, we've been talking about the demons-
 
 [02:30:00] Art Bell:  
 Well, let me take their position for a second. Well, the demons put the birthmarks there for exactly that reason - to lead you astray. That's what they'd say.

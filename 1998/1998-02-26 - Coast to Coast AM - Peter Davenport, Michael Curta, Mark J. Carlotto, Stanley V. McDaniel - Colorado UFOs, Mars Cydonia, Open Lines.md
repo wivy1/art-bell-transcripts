@@ -191,7 +191,7 @@ Correct. I'd love to know what kind of contamination testing that was. When did 
 Oh man!
 
 [00:17:44] Peter Davenport:  
-And this individual has photos. We're looking.
+And this individual has photos. We're looking to get a lot of things.
 
 [00:17:47] Art Bell:  
 Oh oh, we're going to get photos.
@@ -1907,7 +1907,7 @@ Yeah, I checked your web page and found it there.
 Now, UFO Mind is considered to be a cut above all other such groups. You know where really good information is sent. You're aware of that?
 
 [02:32:06] Caller 15 (Michael Hemmingson):  
-No, no, I really haven't even checked that page out. I've heard of it, but I've never had the time to really.
+No, no, I really haven't even checked that page out. I've heard of it, but I've never had the time to really check it out.
 
 [02:32:12] Art Bell:  
 When did you write this wonderful work of fiction?

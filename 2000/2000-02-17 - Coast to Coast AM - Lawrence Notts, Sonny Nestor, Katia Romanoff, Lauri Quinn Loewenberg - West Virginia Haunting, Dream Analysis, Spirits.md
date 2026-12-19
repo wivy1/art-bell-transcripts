@@ -1085,10 +1085,10 @@ I did that around the graveyard.
 Yeah, I I that that's what I've just heard this last half hour, and so I'm a little bit unsure. I'm unsure of what to tell you to do. I think I would like to see those videotapes. You know, to a lot of people, Lawrence, what you have on those tapes is evidence of either the survival of spirit after death, or maybe of evil personified in some sort of spirit. You know, I don't know how to put it, but in other words, you have very, very, very important evidence in the eyewitness testimony of your friend.
 
 [00:58:22] Lawrence Notts:  
-I'm sure one thing is, if you if you wondered whether the Bible was right or not, from something my friend.
+I'm sure one thing is, if you if you wondered whether the Bible was right or not, when something like that comes to messing with you, he won't have any trouble believing what the Bible tells you.
 
-[00:58:30] Art Bell:  
-Listen, I'll tell you what. I'm going to I'm going to give your number to somebody who can perhaps help you with your permission. I'll do that. All right. Okay. And you see about getting. Don't ever send me the original, but send me a copy of those videotapes. All right.
+[00:58:37] Art Bell:  
+All right, my friend, listen. I'll tell you what. I'm going to I'm going to give your number to somebody who can perhaps help you with your permission. I'll do that. All right. Okay. And you see about getting. Don't ever send me the original, but send me a copy of those videotapes. All right.
 
 [00:58:59] Lawrence Notts:  
 Okay. You have you have to pay attention to particular things on to get to know what what it is and when it's coming up and stuff.
