@@ -440,7 +440,13 @@ I'm doing okay, sir. Where are you?
 Iron Mike from Minnesota.
 
 [00:41:39] Art Bell:  
-Iron Mike. Iron Mike. Yes. All right.
+Iron Mike.
+
+[00:41:40] Caller 6 (Iron Mike):  
+Iron Mike. Yes.
+
+[00:41:41] Art Bell:  
+All right.
 
 [00:41:42] Caller 6 (Iron Mike):  
 I've been trying to get a hold of you for months.
@@ -1382,7 +1388,13 @@ The linear way of thinking is going to win, and you're going to say, I don't kno
 Exactly. You're going to brainwash yourself.
 
 [02:06:05] Art Bell:  
-Yes. Yeah. As you were brainwashed as a child, which is a circle back to the beginning of our conversation. Absolutely. Do you think we have any reason to be afraid of these beings?
+Yes. Yeah. As you were brainwashed as a child, which is a circle back to the beginning of our conversation.
+
+[02:06:12] Morgan Spence:  
+Absolutely.
+
+[02:06:15] Art Bell:  
+Do you think we have any reason to be afraid of these beings?
 
 [02:06:24] Morgan Spence:  
 Well,

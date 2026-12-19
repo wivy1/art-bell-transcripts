@@ -859,13 +859,25 @@ Where in the world are you, Whitley?
 I'm in Los Angeles.
 
 [00:42:12] Art Bell:  
-You're in L.A. In L.A., yeah. What are you doing in L.A.?
+You're in L.A.?
+
+[00:42:13] Whitley Strieber:  
+In L.A., yeah.
+
+[00:42:15] Art Bell:  
+What are you doing in L.A.?
 
 [00:42:17] Whitley Strieber:  
 Well, I'm working on a special for NBC, actually.
 
 [00:42:20] Art Bell:  
-Well, actually, I suppose we ought to tell the audience: NBC is sitting here in my studio right now. Right. Got this great big camera pointed at me. I'm not used to that. I'm a radio person. I have a face made for radio, not television.
+Well, actually, I suppose we ought to tell the audience: NBC is sitting here in my studio right now.
+
+[00:42:27] Whitley Strieber:  
+Right.
+
+[00:42:28] Art Bell:  
+Got this great big camera pointed at me. I'm not used to that. I'm a radio person. I have a face made for radio, not television.
 
 [00:42:36] Whitley Strieber:  
 No, I wouldn't say that.

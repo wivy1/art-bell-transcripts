@@ -2103,7 +2103,13 @@ And there are other people around the world who have come and visited him and wo
 Yes, but how many have we actually seen fly?
 
 [02:16:04] Paul Coulbeck:  
-I don't know. What is it we see flying now? Is that ours?
+I don't know.
+
+[02:16:05] Art Bell:  
+What is it we see flying now?
+
+[02:16:07] Paul Coulbeck:  
+Is that ours?
 
 [02:16:09] Art Bell:  
 Is it theirs? You raise a very, very interesting and good point. I hadn't thought about that. East of the Rockies, you're on the air with Paul Coulbeck. Hi.

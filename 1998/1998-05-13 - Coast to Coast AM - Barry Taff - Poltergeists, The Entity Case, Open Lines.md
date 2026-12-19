@@ -650,7 +650,13 @@ All right, hold it right there. We're at the bottom of the hour. It's a great ho
 Doctor Barry Taff is my guest. He was the principal investigator in the Entity case, the one they made the movie about. Except he investigated the real case, and so you're hearing the real story. I'll tell you something. The moment a kitchen cabinet opened and a frying pan took a parabolic arc across the room, I'd be beating a real straight line right for the door. Man, I would be out of there. Anyway, we'll get back to Doctor Taff in a moment. Back now to Dr. Taff. Dr. Taff, welcome back. We were in the middle of this story about the lights and the flying stuff and all the rest of this. Of this poor woman. This was in California.
 
 [01:08:05] Barry Taff:  
-This was in Culver City, California, 1970, summer of 1974.
+This was in Culver City, California.
+
+[01:08:07] Art Bell:  
+Culver City, all right.
+
+[01:08:08] Barry Taff:  
+1970, summer of 1974.
 
 [01:08:10] Art Bell:  
 So it just it continues.

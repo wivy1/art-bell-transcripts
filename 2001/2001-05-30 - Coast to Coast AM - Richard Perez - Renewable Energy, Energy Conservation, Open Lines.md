@@ -71,10 +71,22 @@ Hello.
 Yes, hello. Extinguish your radio for us.
 
 [00:16:28] Caller 2:  
-Yes. Hello, Art. Hi. Can I tell you a kitty kitty survival story?
+Yes. Hello, Art.
+
+[00:16:30] Art Bell:  
+Hi.
+
+[00:16:31] Caller 2:  
+Can I tell you a kitty kitty survival story?
 
 [00:16:35] Art Bell:  
-A cat survival story? Yes. Sure. Go ahead.
+A cat survival story?
+
+[00:16:36] Caller 2:  
+Yes. Sure.
+
+[00:16:37] Art Bell:  
+Go ahead.
 
 [00:16:38] Caller 2:  
 Okay. Recent move. People going in and out of the house, leaving the door open, and I pleaded with them to shut it because I had a spooky cat.
