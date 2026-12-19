@@ -8,10 +8,10 @@
 Here we go. Let us see if we can establish communication. Gordon-Michael Scallion, are you there? Well, as usual, hold on, Gordon. Let me put you over here, as usual. All right, now let us try it. Gordon, are you there?
 
 [00:00:42] Gordon-Michael Scallion:  
-Good morning,
+Good morning, Art.
 
 [00:00:43] Art Bell:  
-Earth. Good morning, and welcome to the program.
+Good morning, and welcome to the program.
 
 [00:00:45] Gordon-Michael Scallion:  
 Thank you.
@@ -1138,7 +1138,7 @@ Yeah, that occurs before the year 2012. I think the inauguration of that is 2011
 [01:49:15] Art Bell:  
 Underwater.
 
-[01:49:15] Unknown Speaker 1:  
+[01:49:15] Gordon-Michael Scallion:  
 Underwater.
 
 [01:49:16] Gordon-Michael Scallion:  
