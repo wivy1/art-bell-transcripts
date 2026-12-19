@@ -286,7 +286,7 @@ Can I ask a question, please, regarding Budd, and that is this: How close, Docto
 [00:42:09] David Jacobs:  
 Well, the difference between us was that he did a kind of a macro study of abductees across the country. He did a huge number of people. Most of them only had one or two sessions with him. I worked with a smaller group of people who I worked with sometimes for decades, and I looked at a lot of different experiences that they were having. I looked at experiences that they would have the night before, or the morning that they came to see me, for example. Something a woman came in once, and she said she had bent time. And I said, "Oh, I thought was I could do that." You know, how do you do that? Then she said- Well, she comes from New Jersey, and she gets on the Ben Franklin Bridge, and she knows exactly how long it's going to take her to get here. And she started out really late, and she knew she was going to be late, and she came right on time. And she doesn't remember a whole lot about the trip, but she came right on time. And she so she bent time. She told me so. We looked at that, and she was abducted. I think they got her off to a side road or something like that. From 95, she was coming down. I mean, from Route 30, I guess she was on going across to approach the Ben Franklin Bridge here, and the next thing she knew, she was on board this object. The car was there with her too, I believe, and they put her down. I asked her about this right carefully. I said, "Did you pay the toll to get into Philadelphia?" And she couldn't remember that because she still had. Apparently, she still had her money ready when she arrived at my house to pay the toll.
 
-They put her back on the other side of the Delaware River on the Philadelphia side, closer to me, and she bent time and she came right on time. She was only abducted for about a half an hour or 20 minutes or whatever. They just had to do some minor thing with her, but they can do things like that. They follow people. They can they know where they are. They can find them anywhere, and it's clandestine. It's secret. That's the key thing. Without secrecy, there would be no abduction phenomenon. We would have known about it years and years and years ago. We would have known about it in World War II. We would have found out ways by putting the best scientists together. And you got to remember, Einstein was around then, and Frederick and Teller, and Heisenberg, and there were all sorts of major, major, major scientists around who would recognize this as a threat to the as an existential threat.
+They put her back on the other side of the Delaware River on the Philadelphia side, closer to me, and she bent time and she came right on time. She was only abducted for about a half an hour or 20 minutes or whatever. They just had to do some minor thing with her, but they can do things like that. They follow people. They can they know where they are. They can find them anywhere, and it's clandestine. It's secret. That's the key thing. Without secrecy, there would be no abduction phenomenon. We would have known about it years and years and years ago. We would have known about it in World War II. We would have found out ways by putting the best scientists together. And you've got to remember, Einstein was around then, and Frederick and Teller, and Heisenberg, and there were all sorts of major, major, major scientists around who would recognize this as a threat to the as an existential threat.
 
 [00:45:05] Art Bell:  
 All right, hold on, professor. Stay right there. We're at a break point. It's short one, two minutes. We'll be right back. They must be in our political and business structure very deeply now, right? Wonderful, just wonderful. This is Midnight in the Desert. I'm Art Bell.
@@ -1069,7 +1069,10 @@ Okay. So the religious angle of it, Professor, the mark of the beast, three sixe
 Right. Well, you know, this happens to people who are religious, people who are not religious, people who are ministers, people who aren't ministers, people around the world who have no idea what the mark of the beast is, or and not only that, but these the aliens themselves do not know religion. They don't understand it. They don't get it. Nor do they know music. They don't get music either. They don't understand it. Or all sorts of things that you would think would just they would know automatically, but in fact they have to sort of learn what it is. And so I don't think it has any biblical implications. I think it's an entirely alien phenomenon.
 
 [02:00:37] Art Bell:  
-Well, maybe, but you know, if they don't know music, I feel sorry for them. That is it's losing a lot. Mike on Skype, very quickly. Hello.
+Well, maybe, but you know, if they don't know music, I feel sorry for them. That is it's losing a lot. Mike on Skype, very quickly.
+
+[02:00:45] Caller 9 (Mike):  
+Hello.
 
 [02:00:46] Caller 9 (Mike):  
 Hi.
@@ -1087,7 +1090,7 @@ Hello, sir.
 I've got a great insight here.
 
 [02:00:53] Art Bell:  
-Okay, you're not connecting well, so stay close to the mic.
+Yeah, you're not connecting well, so stay close to the mic.
 
 [02:00:57] Caller 9 (Mike):  
 Okay. My, your mind forgets when you sleep.
@@ -1237,7 +1240,7 @@ I wasn't giving him any posthypnotic suggestions. Lasts about 15 minutes at most
 It was the best I could do. I don't know what it's called. That's why I asked.
 
 [02:11:50] David Jacobs:  
-Yeah, but I'm sure. Well, it's such an odd situation in that his mind is being controlled by these beings, but he, and I tried it with somebody else who asked, who did manage to ask a question, and the question was this dumb, stupid question, which was, "Do you sleep?" This was early on, and she reported back to me that they said that we are all we always sleep or we're always asleep or something like that, and I thought, oh, that's interesting, but now I looked back on it, I realized that was confabulation. They probably didn't say that. She probably just picked that up out of her own mind.
+Yeah, but I'm sure. Well, it's such an odd situation in that his mind is being controlled by these beings, but he, and I tried it with somebody else who asked, who did manage to ask a question, and the question was this dumb, stupid question, which was, "Do you sleep?" This was early on, and she reported back to me that they said that we are all we always sleep or we're always asleep or something like that, and I thought, oh, that's interesting, but now I look back on it, I realize that was confabulation. They probably didn't say that. She probably just picked that up out of her own mind.
 
 [02:12:34] Art Bell:  
 Okay.
