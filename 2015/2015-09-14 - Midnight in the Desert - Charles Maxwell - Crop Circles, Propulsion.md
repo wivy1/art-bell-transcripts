@@ -53,7 +53,7 @@ I don't actually. I'm on the same page as you. Crop circles are pretty self-expl
 Very true.
 
 [00:08:36] Charles Maxwell:  
-So, so it was a fantastic opportunity for me. His and it's not a pixel. It's a giant formation in the wheat. Sometimes, if the farmer is you know kind enough, he will leave it there until harvest. You can have a picnic in this thing. You can stay to your heart's desire with his permission. The farmers and you can do some really simple experiments. You can look at the plants in depth, so it was a real chance for someone like me, who is a fascinated by the sense of the other, to go and really find out what was going on. And again, I have to be brutally honest: the first time I looked at crop circles, I wasn't impressed. But when I actually stepped into a crop circle, everything changed dramatically.
+So, so it was a fantastic opportunity for me. His and it's not a pixel. It's a giant formation in the wheat. Sometimes, if the farmer is you know kind enough, he will leave it there until harvest. You can have a picnic in this thing. You can stay in them to your heart's desire with his permission. The farmers and you can do some really simple experiments. You can look at the plants in depth, so it was a real chance for someone like me, who is a fascinated by the sense of the other, to go and really find out what was going on. And again, I have to be brutally honest: the first time I looked at crop circles, I wasn't impressed. But when I actually stepped into a crop circle, everything changed dramatically.
 
 [00:09:22] Art Bell:  
 What did you feel?
@@ -794,7 +794,10 @@ Going to Chilbolton, the antenna. I really don't know. I can tell you that the d
 Thank you.
 
 [01:19:40] Art Bell:  
-You're very welcome. Thank thank you for for carrying the call. We appreciate it. And let's go here to the phone. You're next. Whoever you are.
+You're very welcome. Thank thank you for for carrying the call. We appreciate it.
+
+[01:19:45] Art Bell:  
+And let's go here to the phone. You're next. Whoever you are.
 
 [01:19:50] Caller 5 (Ronald):  
 Yeah. Hi. This is Ronald calling from Malibu, California.
@@ -1192,7 +1195,10 @@ It was like it was.
 Wait, wait, wait, wait! You saw an orb with your eye, or something that was rendered on a camera?
 
 [01:40:44] Caller 11 (Steve):  
-Okay, I was outside and I saw it passing across the street, and it rested on the roof of the garage across the street from me, and just sat there, and it was like it was observing me, like I was observing it. That's really weird.
+Okay, I was outside and I saw it passing across the street, and it rested on the roof of the garage across the street from me, and just sat there, and it was like it was observing me, like I was observing it.
+
+[01:40:58] Art Bell:  
+That's really weird.
 
 [01:40:59] Art Bell:  
 I I don't. I'm sorry, Steve. I don't have. Yeah, I don't have a theory for you. The ones they catch on camera are pretty much baloney, in my opinion. But seeing one with your bare eyes beats me.
@@ -1351,7 +1357,7 @@ Sure. Why not?
 All right, Bendigo.
 
 [01:47:45] Art Bell:  
-Okay. Well, see, I don't.
+Okay. Well, see, I don't know.
 
 [01:47:46] Caller 13 (Peter):  
 It's a place north of Melbourne. That's about 150 k.
@@ -1714,7 +1720,7 @@ Hello, Art.
 Hi.
 
 [02:08:16] Caller 20:  
-Hi there. I'm a long time listener, and so happy that you're back. Well, thank you. You are radio.
+Hi there. I'm a long time listener, and so happy that you're back. To me, you are radio.
 
 [02:08:24] Art Bell:  
 Well, thank you.
