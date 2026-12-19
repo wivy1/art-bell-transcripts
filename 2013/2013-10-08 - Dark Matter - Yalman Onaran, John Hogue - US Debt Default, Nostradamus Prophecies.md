@@ -760,7 +760,13 @@ All right, so back in Washington, open the lines and hold on because we're going
 Said, "Oh, don't worry, he won't bite," and I yelled back, "But I do."
 
 [02:11:14] Art Bell:  
-No, it's fine. You can bite back. Double Scorpio man. Feel free to bite back. Just as I mentioned, and this goes for the audience too. Keep it clean, but intellectually, take a big bite. Here we go. Dark Matter. You're on the air with John Hogue.
+No, it's fine. You can bite back.
+
+[02:11:17] John Hogue:  
+Double Scorpio, man.
+
+[02:11:19] Art Bell:  
+Feel free to bite back. Just as I mentioned, and this goes for the audience too. Keep it clean, but intellectually, take a big bite. Here we go. Dark Matter. You're on the air with John Hogue.
 
 [02:11:31] Caller 1:  
 Hi there. First of all, Art, you sound great. It's great to have you back. Thanks for coming back. Really appreciate it.
@@ -1442,7 +1448,13 @@ Wow.
 That is because of a very interesting thing that I'm studying that deals with comet. No, deals with eclipses passing total eclipses passing over a region, and in that region, in the next 18 months to 24 months, having significant seismic activity, it's something I write about a lot at `hogueprophecy.com`, and I have my eyes out on what may happen in Pacific Northwest in August when the eclipse.
 
 [02:55:02] Art Bell:  
-Hogue, hello. Hello. Hi.
+Hogue, hello.
+
+[02:55:04] Caller 14 (Joe):  
+Hello.
+
+[02:55:05] Art Bell:  
+Hi.
 
 [02:55:06] Art Bell:  
 Hi.
@@ -1580,7 +1592,13 @@ South in 2016, fiat economy in crisis, bonds away. Got good.
 Bonds away. That's the way to end a program, John. That's the way to do it, buddy. All right, it has been a blast.
 
 [03:02:52] John Hogue:  
-I know it's gritty. I like it.
+I know.
+
+[03:02:53] Art Bell:  
+It's gritty.
+
+[03:02:54] John Hogue:  
+I like it.
 
 [03:02:54] Art Bell:  
 Yeah, well, you're gritty. That's what we are, gritty. You take care, buddy. We'll do it again.

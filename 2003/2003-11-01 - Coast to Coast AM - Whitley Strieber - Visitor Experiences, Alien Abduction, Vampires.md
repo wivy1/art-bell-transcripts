@@ -389,7 +389,13 @@ Right. So yes.
 Not to bring God into this, but I just think they use that as you know to pray for the priests, and it is a real thing.
 
 [00:36:01] Art Bell:  
-It's okay to bring God into it. That may be where the power comes from. I don't have a clue. Okay, thank you, thank you very much. I, you know, I just know it is a power. And I, as a matter of fact, I think it is power that exceeds, that makes nuclear power in the end look like a firecracker. I'm serious. I think that mass consciousness may have the ultimate defense of the Earth in its hands. That's the power. And could it be God? Yes. Well, sure, of course it could be. Could it simply be the nature of the universe? Yes, it could be that too. And that that could be from God. I don't know. You know, I don't know. I don't have the answers to all these questions. I just see the symptoms. West of the Rockies, you're on the air. Hello.
+It's okay to bring God into it. That may be where the power comes from. I don't have a clue.
+
+[00:36:06] Caller 5 (John):  
+Okay, thank you.
+
+[00:36:07] Art Bell:  
+Thank you very much. I, you know, I just know it is a power. And I, as a matter of fact, I think it is power that exceeds, that makes nuclear power in the end look like a firecracker. I'm serious. I think that mass consciousness may have the ultimate defense of the Earth in its hands. That's the power. And could it be God? Yes. Well, sure, of course it could be. Could it simply be the nature of the universe? Yes, it could be that too. And that that could be from God. I don't know. You know, I don't know. I don't have the answers to all these questions. I just see the symptoms. West of the Rockies, you're on the air. Hello.
 
 [00:36:48] Caller 6 (Gordon):  
 Art.

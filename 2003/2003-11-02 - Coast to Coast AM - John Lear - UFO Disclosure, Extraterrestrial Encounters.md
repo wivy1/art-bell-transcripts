@@ -1157,7 +1157,13 @@ Hi. How are you doing?
 I'm doing okay. How are you, and where are you?
 
 [02:17:11] Caller 4 (Barbara):  
-I'm. God. I'm doing great. My name is Barbara, and I'm from Laguna Beach, California.
+I'm. God. I'm doing great. My name is Barbara, and I'm from Laguna Beach.
+
+[02:17:16] Art Bell:  
+Okay, Barbara.
+
+[02:17:17] Caller 4 (Barbara):  
+California.
 
 [02:17:18] Art Bell:  
 Right.

@@ -1274,10 +1274,10 @@ I thought about it. All right, John. Thank you very much. Hold tight. We've got 
 In terms of sort of exploratory R&D, a good place to look is to check out the website for the NASA Institute of Advanced Concepts. The NIAC gentleman named Robert Casanova is the director of that center, and they do a lot of innovative work. Seems to me they just recently selected a bunch of new projects that may be going forward.
 
 [02:20:52] Art Bell:  
-Gotcha. All right, let's go west of the Rockies. You're on the air with John Mankins. Hi.
+Gotcha. All right, let's go west of the Rockies. You're on the air with John Mankins.
 
-[02:20:58] Caller 11:  
-West of the Rockies. Hi.
+[02:20:57] Caller 11:  
+Hi. West of the Rockies. Hi.
 
 [02:20:59] Art Bell:  
 Hi.

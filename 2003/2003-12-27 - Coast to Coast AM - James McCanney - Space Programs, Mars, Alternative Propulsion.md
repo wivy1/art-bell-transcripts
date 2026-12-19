@@ -2087,7 +2087,13 @@ Okay, but be specific about my question, I was asking about physical evidence, a
 No, no. To be very specifically, no. And but the other thing I contend is that these things have been found and have been basically tucked away.
 
 [02:40:11] Art Bell:  
-Right. I've got that. Okay. But the answer, the hard question, and it was a hard question. The answer is no. Wildcard line, you're on the air with Professor McCanney. Hello.
+Right. I've got that.
+
+[02:40:13] James McCanney:  
+Okay.
+
+[02:40:13] Art Bell:  
+But the answer, the hard question, and it was a hard question. The answer is no. Wildcard line, you're on the air with Professor McCanney. Hello.
 
 [02:40:23] Caller 17:  
 Yeah. Hi, Art. How are you?

@@ -2233,10 +2233,10 @@ Yeah, that would be the name in use. All right. Thank you very much for the call
 All right. You have a good night, Art.
 
 [02:22:57] Art Bell:  
-Right. Right. You too. And I hope this is sort of sinking in. It certainly is to me. In other words, what would occur? Is there really any question about what would occur if the pinch turned into a grab? If the oil began to dry up from an economic point of view, what at five, six, seven, eight, nine, ten dollars a gallon? Wherever it's ultimately headed, each one of those dollars would bring with it millions of Americans who would be homeless, or would not be able to feed their families, or would not be able to make their mortgage payments, or whatever. East of the Rockies, you're on the air. Hello.
+Right. Right. You too. And I hope this is sort of sinking in. It certainly is to me. In other words, what would occur? Is there really any question about what would occur if the pinch turned into a grab? If the oil began to dry up from an economic point of view, what at five, six, seven, eight, nine, ten dollars a gallon? Wherever it's ultimately headed, each one of those dollars would bring with it millions of Americans who would be homeless, or would not be able to feed their families, or would not be able to make their mortgage payments, or whatever. East of the Rockies, you're on the air.
 
-[02:23:39] Caller 26 (Ron):  
-East of the Rockies. Hi, Art.
+[02:23:38] Caller 26 (Ron):  
+Hello. East of the Rockies? Hi, Art.
 
 [02:23:41] Art Bell:  
 Yes, hi.
@@ -2251,10 +2251,10 @@ Yes, sir.
 90 miles north of St. Louis, listen on the good old KTRS, Big 550.
 
 [02:23:50] Art Bell:  
-It's big
+It's big.
 
 [02:23:51] Caller 26 (Ron):  
-Art. Fantastic program, and I'm in the middle of farm country here.
+Art, fantastic program, and I'm in the middle of farm country here.
 
 [02:23:58] Art Bell:  
 Right.

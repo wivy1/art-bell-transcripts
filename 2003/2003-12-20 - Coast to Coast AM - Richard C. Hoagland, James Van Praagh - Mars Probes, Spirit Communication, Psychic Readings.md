@@ -53,7 +53,13 @@ Is that a statement from you or just from?
 No, I'm paraphrasing. Yeah. They think that it's because our stuff is being shot down and batted out of the sky, and you know, there's a no trespass sign set up on Mars.
 
 [00:10:10] Art Bell:  
-Well, now, Richard, now you know there have been a couple of pretty interesting photographs. One, for example, by the Russian spacecraft that saw something. It saw something the size of a mountain coming at it.
+Well, now, Richard, now you know there have been a couple of pretty interesting photographs. One, for example, by the Russian spacecraft that saw something.
+
+[00:10:18] Richard C. Hoagland:  
+It's a new image.
+
+[00:10:19] Art Bell:  
+It saw something the size of a mountain coming at it.
 
 [00:10:22] Richard C. Hoagland:  
 Not exactly.
@@ -2261,7 +2267,7 @@ Is that me?
 That's you.
 
 [02:19:14] Caller 4:  
-Merry Christmas to you both.
+That's me, okay. Merry Christmas to you both.
 
 [02:19:17] Art Bell:  
 Thank you.

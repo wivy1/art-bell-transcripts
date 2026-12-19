@@ -311,7 +311,13 @@ Oh, good. He did not originally hear this, so this will be coming to him out of 
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell,
 
 [00:44:08] Art Bell:  
-And this is going to be very very interesting. Listen, at this hour I was due to have Bart Kosko on, and he will be on. He's going to be listening to what I'm going to do right now. In a moment, we're going to imagine Peter Davenport was elected to the U.S. House of Representatives. He did, in fact, run, but let's imagine that he gets elected. And Peter, your assignment is to listen to the briefing that's coming up. That's right. This is going to be a briefing for your ears only. And after you hear the facts, and I'm going to ask you to assume these facts are true, whether you believe them or not, for the purpose of the following test. Listen really carefully to the facts that you're about to hear, and then it will be your decision as Representative Davenport to release the information on your word, this information would be released to the American public. But I want you to listen very carefully to what's coming up in a moment, which I have dubbed the Lear Test. One more time. For the purpose of the following test, I would like Peter to, if he could, just sit back, listen, and assume that you are being briefed by the highest government officials you can imagine. So every word you're about to hear is the truth. It will be your decision about whether or not to release the information to the American public. Ready, Peter?
+And this is going to be very very interesting. Listen, at this hour I was due to have Bart Kosko on, and he will be on. He's going to be listening to what I'm going to do right now. In a moment, we're going to imagine Peter Davenport was elected to the U.S. House of Representatives. He did, in fact, run, but let's imagine that he gets elected. And Peter, your assignment is to listen to the briefing that's coming up.
+
+[00:44:32] Peter Davenport:  
+That's right.
+
+[00:44:33] Art Bell:  
+This is going to be a briefing for your ears only. And after you hear the facts, and I'm going to ask you to assume these facts are true, whether you believe them or not, for the purpose of the following test. Listen really carefully to the facts that you're about to hear, and then it will be your decision as Representative Davenport to release the information on your word, this information would be released to the American public. But I want you to listen very carefully to what's coming up in a moment, which I have dubbed the Lear Test. One more time. For the purpose of the following test, I would like Peter to, if he could, just sit back, listen, and assume that you are being briefed by the highest government officials you can imagine. So every word you're about to hear is the truth. It will be your decision about whether or not to release the information to the American public. Ready, Peter?
 
 [00:45:40] Peter Davenport:  
 I am standing by.
@@ -578,7 +584,13 @@ If faced with the possibility of continued consciousness, even though it's in a 
 I think a lot of folks would. They're taking a gamble right now. Many people think that they're going to get some kind of passage to a promised land without any evidence to support that. Here, at least, there's some scientific evidence that your consciousness, improperly and imperfectly maintained, perhaps, but some form of it will continue. The music of your mind will still be played on a different instrument.
 
 [01:24:54] Art Bell:  
-All right, all right, hold on, Professor. Professor Bart Kosko is my guest, and we're going to talk about all kinds of things, like heaven in a chip, like fuzzy logic, fuzzy engineering, and all of that. All of these things inherently are just about here. Live another ten or fifteen years and jump into a Pentium, maybe.
+All right.
+
+[01:24:54] Bart Kosko:  
+All right.
+
+[01:24:55] Art Bell:  
+Hold on, Professor. Professor Bart Kosko is my guest, and we're going to talk about all kinds of things, like heaven in a chip, like fuzzy logic, fuzzy engineering, and all of that. All of these things inherently are just about here. Live another ten or fifteen years and jump into a Pentium, maybe.
 
 [01:26:14] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.

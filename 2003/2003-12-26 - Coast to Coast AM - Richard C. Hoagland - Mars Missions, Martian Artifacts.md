@@ -2105,7 +2105,13 @@ All right.
 So.
 
 [02:07:33] Art Bell:  
-All right, Richard, you're going to have to hold it there. We're at the top of the hour. I do want to get some phones when we come back. All right. Okay. All right, good. Hold it right there. I'm Art Bell, and this is Coast to Coast AM. Anybody want to go to Mars?
+All right, Richard, you're going to have to hold it there. We're at the top of the hour. I do want to get some phones when we come back. All right.
+
+[02:07:39] Richard C. Hoagland:  
+Okay.
+
+[02:07:39] Art Bell:  
+All right, good. Hold it right there. I'm Art Bell, and this is Coast to Coast AM. Anybody want to go to Mars?
 
 [02:09:44] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with guest host Art Bell. To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. And now, sitting in for George Noory, here is Art Bell.
