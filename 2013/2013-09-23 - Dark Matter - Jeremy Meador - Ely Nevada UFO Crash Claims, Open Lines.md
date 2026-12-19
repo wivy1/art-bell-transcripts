@@ -62,7 +62,10 @@ All right.
 Because I was-being an intelligence officer, I was familiar with just about all materials used in aircraft and in our air travel. This was nothing like that. It could not be. It could not have been.
 
 [00:20:58] Art Bell:  
-There you go. That's Major Marcel himself. Interesting to be able to hear his words after all these years, huh? And then one adjoining fact that's pretty interesting: the Roswell incident occurred on July 7th of '47. It was only three months later that, by order of the National Security Act of 1947, that would be September 19th, 1947, the CIA was created. What a coincidence, huh? All right, coming up now, Jeremy Meador. Jeremy is a Las Vegas, Nevada resident, so he's just over the hill here, who's been interested in the paranormal and ufology since he was very young? So we can probably ask him about the paranormal too. He's part of a group from Southern Nevada called the Bigfoots Pad Paranormal. What a name! He co-founded that in 2003. Jeremy has appeared on numerous media interviews and TV networks like Sci-Fi, History Channel, International Channel. Speaks frequently about ufology and the supernatural. In the last few years, Jeremy has been working on a case from Northern Nevada involving lots of strange UFO activities. And here is Jeremy Meador. Jeremy, hello.
+There you go. That's Major Marcel himself. Interesting to be able to hear his words after all these years, huh? And then one adjoining fact that's pretty interesting: the Roswell incident occurred on July 7th of '47. It was only three months later that, by order of the National Security Act of 1947, that would be September 19th, 1947, the CIA was created. What a coincidence, huh?
+
+[00:21:36] Art Bell:  
+All right, coming up now, Jeremy Meador. Jeremy is a Las Vegas, Nevada resident, so he's just over the hill here, who's been interested in the paranormal and ufology since he was very young? So we can probably ask him about the paranormal too. He's part of a group from Southern Nevada called the Bigfoots Pad Paranormal. What a name! He co-founded that in 2003. Jeremy has appeared on numerous media interviews and TV networks like Sci-Fi, History Channel, International Channel. Speaks frequently about ufology and the supernatural. In the last few years, Jeremy has been working on a case from Northern Nevada involving lots of strange UFO activities. And here is Jeremy Meador. Jeremy, hello.
 
 [00:22:29] Jeremy Meador:  
 Yeah, how are you doing today, Art?
@@ -686,7 +689,10 @@ That that would be a logical yeah. That certainly would be a logical place to ta
 From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:12:04] Art Bell:  
-And this is the area of 51. Evening, everybody. Jeremy Meador is my guest now. What you're hearing about is very interesting because it really sounds, for all the world to me, just like a Roswell, only here in Nevada and little known. But obviously, there is some serious amount of evidence to go along with this. And by the way, on that note, it's my understanding Jeremy is emailing a couple of segments of photographs to my webmaster Keith Rowland, and we'll get them up for you. That may identify the location. Jeremy, you're back on the air again.
+And this is the area of 51. Evening, everybody. Jeremy Meador is my guest now. What you're hearing about is very interesting because it really sounds, for all the world to me, just like a Roswell, only here in Nevada and little known. But obviously, there is some serious amount of evidence to go along with this. And by the way, on that note, it's my understanding Jeremy is emailing a couple of segments of photographs to my webmaster Keith Rowland, and we'll get them up for you. That may identify the location.
+
+[01:12:48] Art Bell:  
+Jeremy, you're back on the air again.
 
 [01:12:51] Jeremy Meador:  
 Yeah, I'm sending you the pictures. About two or three separate emails because they won't let me send them all at once for some reason.
@@ -908,7 +914,10 @@ That'd be fine. I've received similar material, Jeremy, and I did exactly that. 
 Dark Matter, much like Sirius XM, is all around you. To beam up with us, please dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:34:16] Art Bell:  
-All right. Good evening. My guest is Jeremy Meador from Las Vegas, and he has been investigating a alleged crash in Ely, Nevada, back in 1952, July 7th of 1952. Now, thus far, we're talking about witnesses who have seen what aliens with pincers. There were possibly as many as 16 bodies. He has had a Men in Black sort of experience on the phone. I would say more than in person. He has interviewed people who actually saw other people, and I, you know, some of this is pretty important eyewitness stuff. Actually, crawling on a UFO, crawling on a UFO. It destroyed some train tracks, turned them into virtual pretzels, he said. It's coming out in sort of starts and stops and spurts, the story that is, but when you consider the totality of the story, and you consider that there is actual physical evidence to be examined, as well as a crash site, it adds up to quite a story. Now it is coming out sort of in somewhat disjointed pieces, and some of that may be my fault for asking early questions, or questions that should be asked later. Early, however, you want to look at it, I don't know. Jeremy, welcome back. Now, the whole the totality of your story is significant, and it seems to me that it's so significant that MUFON or some other very large organization should move in based on just what you found and the witnesses you've talked to, and conduct a real downtown investigation. What do you think?
+All right. Good evening. My guest is Jeremy Meador from Las Vegas, and he has been investigating a alleged crash in Ely, Nevada, back in 1952, July 7th of 1952. Now, thus far, we're talking about witnesses who have seen what aliens with pincers. There were possibly as many as 16 bodies. He has had a Men in Black sort of experience on the phone. I would say more than in person. He has interviewed people who actually saw other people, and I, you know, some of this is pretty important eyewitness stuff. Actually, crawling on a UFO, crawling on a UFO. It destroyed some train tracks, turned them into virtual pretzels, he said. It's coming out in sort of starts and stops and spurts, the story that is, but when you consider the totality of the story, and you consider that there is actual physical evidence to be examined, as well as a crash site, it adds up to quite a story. Now it is coming out sort of in somewhat disjointed pieces, and some of that may be my fault for asking early questions, or questions that should be asked later. Early, however, you want to look at it, I don't know.
+
+[01:35:44] Art Bell:  
+Jeremy, welcome back. Now, the whole the totality of your story is significant, and it seems to me that it's so significant that MUFON or some other very large organization should move in based on just what you found and the witnesses you've talked to, and conduct a real downtown investigation. What do you think?
 
 [01:36:10] Jeremy Meador:  
 I actually contacted MUFON and they weren't interested. I already sent them four or five emails talking about my material, and
@@ -995,7 +1004,10 @@ All right. Well, searching through the archives and the old newspapers, we came 
 Now, is there any record at all, of an alien being rounded up, as you put it, and brought in? You would think definitely that would be something the police would note. You know, alien walks in, got to make a report here.
 
 [01:44:26] Art Bell:  
-I think we just got cut off. I'm sorry to hear that. That was Jeremy Meador, and obviously we've lost him. So it's a lesson in telephonics, folks. When we book our guests, we try and make absolutely certain that they're on a landline phone for a whole lot of good reasons. One of them was just demonstrated by that click you heard. That was his phone going away, so I don't know what to make of all of this. How about you? Obviously, we've got a youngster here telling us a story that he's collected from a number, a whole bunch of eyewitnesses, right? And he's got a little bit of physical evidence of some sort. He's got some photographs, which, by the way, Keith Rowland still does not have. And I think we might have Jeremy back in the line. Jeremy, are you there?
+I think we just got cut off. I'm sorry to hear that. That was Jeremy Meador, and obviously we've lost him. So it's a lesson in telephonics, folks. When we book our guests, we try and make absolutely certain that they're on a landline phone for a whole lot of good reasons. One of them was just demonstrated by that click you heard. That was his phone going away, so I don't know what to make of all of this. How about you? Obviously, we've got a youngster here telling us a story that he's collected from a number, a whole bunch of eyewitnesses, right? And he's got a little bit of physical evidence of some sort. He's got some photographs, which, by the way, Keith Rowland still does not have.
+
+[01:45:24] Art Bell:  
+And I think we might have Jeremy back in the line. Jeremy, are you there?
 
 [01:45:27] Jeremy Meador:  
 Yeah, I'm. Yeah, I'm on.
@@ -1169,7 +1181,7 @@ I said, "Would you like to speak to us? Would you like to ask us questions? We'd
 I don't think I could have done that. Honestly, I don't.
 
 [01:56:58] Caller 1 (Teresa Freilicher):  
-Well, we did not feel now. Mary's mother is in the front seat, crying hysterically. Get in the car! Get in the car! I don't like this. I'm frightened. And Mary says, "Ma, shut up."
+Well, we did not feel. Now, Mary's mother is in the front seat, crying hysterically, "Get in the car! Get in the car! I don't like this. I'm frightened." And Mary says, "Ma, shut up."
 
 [01:57:14] Art Bell:  
 All right, listen. We're about out of time here. But what did the craft take off, or did you just drive away?
@@ -1661,7 +1673,10 @@ I wonder. I wonder what it is about mirrors. Do you have any thoughts? There's s
 I don't either. You know the gal I talked to, a paranormal specialist. She said that you know she said basically the same thing. She says I can't quite describe it, but she says I believe that they use like some sort of like a portal for it. You know, and my wife and I are you know this just happened roughly I would say three weeks ago, and we just kind of been tossing around because she's like I really like to come over to your house and do some you know EVPs and stuff like that. You know, and my wife is kind of like I just particularly don't think I want people in my house overnight. But I was like I think it'd be cool just to find out. It
 
 [02:38:52] Art Bell:  
-I guess it would. I really don't know. I here's a way to think about it. EVPs are creepy. I'm sorry, but there's no other right way to put it. They're creepy. When you hear a voice, a disembodied voice, coming out of a recorder of any sort, it's creepy. If you heard that, well, this was recorded in a graveyard, it's really creepy. If you heard this is recorded here in your house, then it's creepy to the point of, hey, let's think about moving. So I don't really, I wouldn't really want to hear an EVP from my house. Thank you very much. How about the rest of you? Any thoughts on that? You're on Dark Matter and on the air. Hi.
+I guess it would. I really don't know. I here's a way to think about it. EVPs are creepy. I'm sorry, but there's no other right way to put it. They're creepy. When you hear a voice, a disembodied voice, coming out of a recorder of any sort, it's creepy. If you heard that, well, this was recorded in a graveyard, it's really creepy. If you heard this is recorded here in your house, then it's creepy to the point of, hey, let's think about moving. So I don't really, I wouldn't really want to hear an EVP from my house. Thank you very much.
+
+[02:39:40] Art Bell:  
+How about the rest of you? Any thoughts on that? You're on Dark Matter and on the air. Hi.
 
 [02:39:49] Art Bell:  
 Hello there.
@@ -2072,7 +2087,10 @@ Really?
 Yeah.
 
 [03:00:51] Art Bell:  
-Interesting road. Interesting road indeed. From witchcraft and dabbling, as he put it, to Catholicism. You know, as unlikely a road as that sounds like. I get it. In other words, if you dabble enough, and you get into dark areas to the degree that you become a believer in things dark and things, dare I say it, evil, then I would think at some point in your life you would turn from that what you would think would save you, does that make sense? Certainly does to me. Prove one, and you've proven the other. Kind of like Richard's white bird. Hello there, dark matter, and you have arrived.
+Interesting road. Interesting road indeed. From witchcraft and dabbling, as he put it, to Catholicism. You know, as unlikely a road as that sounds like. I get it. In other words, if you dabble enough, and you get into dark areas to the degree that you become a believer in things dark and things, dare I say it, evil, then I would think at some point in your life you would turn from that what you would think would save you, does that make sense? Certainly does to me. Prove one, and you've proven the other. Kind of like Richard's white bird.
+
+[03:01:40] Art Bell:  
+Hello there, dark matter, and you have arrived.
 
 [03:01:44] Caller 19 (Mike):  
 All right.
@@ -2165,7 +2183,10 @@ Wait, wait, wait, wait, wait, wait, wait. Matrix. Do you believe that there's an
 We heard that over the air the last couple of days, and I you know I think that the answers are definitely out there. I went down to Sedona for a Indigo Children gathering here on 11-11 of 2011, and that's when I got to meet Peter. And the whole week that I was down there, I got to see a lot of things around all the different portals and everything else there that would really indicate that something's breaking down. So I there's more than meets the eye here. We're definitely crossing over to a different dimension. That's kind of what I feel that the whole 2012 movement was us moving into that new paradigm where we can't see things like that. So
 
 [03:08:04] Art Bell:  
-All right, I really appreciate the call. Thank you. How many of the rest of you think that we are living in some sort of matrix? Yeah, sure. I saw the movie like everybody else, but science is seriously considering this matter now. That we're in a matrix-that is to say, I've got quite a bit of material on it here, but I don't have to say much more than I've just said. How many of you have wondered whether we're actually living in a matrix? How many of you have seen some sort of evidence that you would cite that we actually are in a matrix? In other words, we're all puppets walking around in a pre-planned universe, and that if somebody were to throw the right switch, the pre-planned universe would effectively disappear, and we'd be somewhere or someone else. Dark Matter, you're on the air. Hello.
+All right, I really appreciate the call. Thank you. How many of the rest of you think that we are living in some sort of matrix? Yeah, sure. I saw the movie like everybody else, but science is seriously considering this matter now. That we're in a matrix-that is to say, I've got quite a bit of material on it here, but I don't have to say much more than I've just said. How many of you have wondered whether we're actually living in a matrix? How many of you have seen some sort of evidence that you would cite that we actually are in a matrix? In other words, we're all puppets walking around in a pre-planned universe, and that if somebody were to throw the right switch, the pre-planned universe would effectively disappear, and we'd be somewhere or someone else.
+
+[03:09:01] Art Bell:  
+Dark Matter, you're on the air. Hello.
 
 [03:09:03] Caller 21:  
 Yes, sir.
@@ -2303,7 +2324,13 @@ I might. Sure. Why not?
 All right. I sure missed those. Anyways, I'll keep it short. That was it. Great to hear you back on seven. Yeah, I had some other stuff, but I totally forgot. Seven three.
 
 [03:18:30] Art Bell:  
-Totally blew it out of your mind. Seven three. That's ham radio. Truth or trash. That's kind of fun, and it's very simple. You simply get somebody who's got a story. You know, it wouldn't be as easy for me because I'm not. I would have to actually screen the calls to some degree myself. To get somebody who's got a really outrageous story and let them tell it, and then kind of have a panel of three or four people to judge whether it's truth or trash, and then have the person come back and you know tell the panel if they're right or wrong. It's a lot of fun. Ah, you're on Dark Matter. Hello. Hello. No, I guess you're not. Let's try this one. Dark Matter, you're on the air. Hi.
+Totally blew it out of your mind. Seven three. That's ham radio. Truth or trash. That's kind of fun, and it's very simple. You simply get somebody who's got a story. You know, it wouldn't be as easy for me because I'm not. I would have to actually screen the calls to some degree myself. To get somebody who's got a really outrageous story and let them tell it, and then kind of have a panel of three or four people to judge whether it's truth or trash, and then have the person come back and you know tell the panel if they're right or wrong. It's a lot of fun.
+
+[03:19:14] Art Bell:  
+Ah, you're on Dark Matter. Hello. Hello. No, I guess you're not.
+
+[03:19:21] Art Bell:  
+Let's try this one. Dark Matter, you're on the air. Hi.
 
 [03:19:24] Caller 24:  
 Hi, Art Ross. How do you, my friends?
@@ -2315,7 +2342,13 @@ Thank you.
 Two things I have to tell you, and one's one to explain. The first thing is, as a young kid, we were throwing snowballs at cars, and in the middle of the night, we saw a big, huge orange fireball going across the sky.
 
 [03:19:40] Art Bell:  
-Wait a minute! Couldn't explain it. When you were a kid throwing snowballs at cars, I've seen you. You saw a big orange fireball in the sky?
+Wait a minute!
+
+[03:19:40] Caller 24:  
+Couldn't explain it.
+
+[03:19:41] Art Bell:  
+When you were a kid throwing snowballs at cars, I've seen you. You saw a big orange fireball in the sky?
 
 [03:19:48] Caller 24:  
 Yeah, in northeast Pennsylvania, and couldn't explain it. I looked it up on the internet, couldn't find
