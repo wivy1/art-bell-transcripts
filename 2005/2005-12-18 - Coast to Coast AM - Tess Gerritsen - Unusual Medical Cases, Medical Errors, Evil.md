@@ -245,7 +245,13 @@ You can feel it yourself, huh?
 I sure can.
 
 [00:36:21] Art Bell:  
-I appreciate your call, sir. Thank you. Thank you very much. Take care. East of the Rockies, you're on the air. Hi.
+I appreciate your call, sir. Thank you.
+
+[00:36:22] Caller 5:  
+Thank you very much.
+
+[00:36:23] Art Bell:  
+Take care. East of the Rockies, you're on the air. Hi.
 
 [00:36:27] Caller 6:  
 Hi there. How are you?
