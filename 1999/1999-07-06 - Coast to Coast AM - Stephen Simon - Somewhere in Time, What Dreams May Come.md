@@ -955,7 +955,7 @@ Right.
 Or overly sentimental, is extremely difficult, and there's no part in either of those two films that ring untrue.
 
 [01:30:06] Stephen Simon:  
-I thank you, and on behalf of Richard Matheson, who wrote the screenplay and the book for Somewhere in Time, and Richard and Ron Bass, who wrote the screenplay for What Dreams May Come, and I wince a little when anyone says that I was responsible for, because I can tell you that, and I do not say this in any false modesty; it's just the truth. Filmmaking is such a collaborative medium.
+I thank you, and on behalf of Richard Matheson, who wrote the screenplay and the book for Somewhere in Time, and Richard and Ron Bass, who wrote the screenplay for What Dreams May Come, and I wince a little when anyone says that I was responsible for it, because I can tell you that, and I do not say this in any false modesty; it's just the truth. Filmmaking is such a collaborative medium.
 
 [01:30:28] Caller 3:  
 Oh yeah.
@@ -1195,7 +1195,7 @@ Yeah.
 But occasionally-
 
 [01:42:57] Stephen Simon:  
-Fewer than you think.
+Much fewer than you think.
 
 [01:42:58] Art Bell:  
 At least occasionally, right?
@@ -2074,7 +2074,10 @@ You must have the same problem I do. When I was on one radio station for many, m
 Yeah, it's very hard not to.
 
 [02:38:23] Art Bell:  
-I still have- no, I have to, and if I lost touch with that, I'd lose touch with my program. I don't think anybody else can do it for me. That's not how I got here, and I doubt that's how I'm going to stay here. So I still have to sort of read about all the, you know, the possible guest material and all the rest of it, and read all the nasty letters I get and the good ones, and try and decide if it's about the right combination. I still have to do it myself. East of the Rockies. We don't have a lot of time. You're on the air with Stephen Simon.
+I still have- no, I have to, and if I lost touch with that, I'd lose touch with my program. I don't think anybody else can do it for me. That's not how I got here, and I doubt that's how I'm going to stay here. So I still have to sort of read about all the, you know, the possible guest material and all the rest of it, and read all the nasty letters I get and the good ones, and try and decide if it's about the right combination. I still have to do it myself.
+
+[02:38:49] Art Bell:  
+East of the Rockies. We don't have a lot of time. You're on the air with Stephen Simon.
 
 [02:38:53] Caller 18:  
 Good morning. I enjoy the program very much. Been listening to you for- ever since it's been on.

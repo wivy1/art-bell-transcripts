@@ -494,7 +494,13 @@ I'm not. You're not. But you say, "Hey," just like a Canadian does. East of the 
 Hello, Art. Is my radio causing interference?
 
 [00:54:53] Art Bell:  
-Ah, no, I don't hear it. Okay, but I would prefer you do not have it on in any form when you get on the air.
+Ah, no, I don't hear it.
+
+[00:54:55] Caller 1 (Tim):  
+Okay.
+
+[00:54:56] Art Bell:  
+But I would prefer you do not have it on in any form when you get on the air.
 
 [00:55:00] Caller 1 (Tim):  
 Yes. Okay. Should I turn it off now?
@@ -665,7 +671,7 @@ Okay, very good. I take that as the answer. Thank you. Goodbye.
 Okay, take care. East of the Rockies, you're on the air with Jim Keith. Good evening.
 
 [01:01:39] Caller 5:  
-Hi. Hi. We're on the air now.
+Hi. Hi. We're on the air now?
 
 [01:01:42] Art Bell:  
 I hope so.
@@ -1187,7 +1193,13 @@ My name is Steve. I'm calling from Portland.
 Yes, Steve.
 
 [01:39:07] Caller 13 (Steve):  
-Yes, and my grandmother used to scare us. I grew up on a ranch in Colorado. Used to scare us with a story about the men in black that came when her grandfather died. And it's you'll have to excuse me. I'm a little bit nervous. Quite right. But my her grandfather was belonged to a benevolent order, not the Masons, but another, and not very large, but still a significant benevolent order. I don't really want to mention that. But when he died, he always paid his dues. And my grandmother said they dressed him up like Dracula. He had a little sash around his neck, and he always he had this brooch. He worked in magnetics, and one of his hobbies was learning how to use hypnotism and magnetics to heal people.
+Yes, and my grandmother used to scare us. I grew up on a ranch in Colorado. Used to scare us with a story about the men in black that came when her grandfather died. And it's you'll have to excuse me. I'm a little bit nervous.
+
+[01:39:22] Art Bell:  
+Quite right.
+
+[01:39:23] Caller 13 (Steve):  
+But my her grandfather was belonged to a benevolent order, not the Masons, but another, and not very large, but still a significant benevolent order. I don't really want to mention that. But when he died, he always paid his dues. And my grandmother said they dressed him up like Dracula. He had a little sash around his neck, and he always he had this brooch. He worked in magnetics, and one of his hobbies was learning how to use hypnotism and magnetics to heal people.
 
 [01:39:58] Art Bell:  
 Yes.
@@ -1502,7 +1514,7 @@ All right, Jim.
 Yeah, in fact, John Keel, the main researcher who worked on the Mothman case, was in touch with a channeled entity named Apoll, who predicted that there was going to be a catastrophe in that area. He said something about a water processing plant blowing up or something. I don't remember the exact details that was going to take place on a certain date. In fact, on that the Silver Bridge collapsed. I believe 68 people were killed. The interesting thing that I find about that, aside from this prescience, this knowing that it was going to happen, is that just before the Silver Bridge collapsed, Men in Black showed up in the town of Point Pleasant. A large number of them, and people were seen crawling around on the bridge in the days prior to the collapse. I don't necessarily see that as a paranormal occurrence. The Mothman flap is truly an interesting case.
 
 [02:02:09] Art Bell:  
-All right, east of the Rockies, you're on the air with Jim Keith in Ardmore, High.
+All right, east of the Rockies, you're on the air with Jim Keith and Art Bell. Hi.
 
 [02:02:13] Caller 18 (Dave):  
 Yes, I had a strange situation happen back in 1985.

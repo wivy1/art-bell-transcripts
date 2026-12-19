@@ -150,16 +150,19 @@ Wait, wait, yes. Let's start at the beginning. Where are you?
 I'm California.
 
 [00:16:45] Art Bell:  
-California, San Diego. Now, was the pool full of water?
+California.
+
+[00:16:46] Caller 3:  
+San Diego.
+
+[00:16:47] Art Bell:  
+Now, was the pool full of water?
 
 [00:16:50] Caller 3:  
-Yeah,
-
-[00:16:51] Art Bell:  
-It still
+Yeah.
 
 [00:16:51] Caller 3:  
-Got water in it.
+It still got water in it.
 
 [00:16:52] Art Bell:  
 Uh huh. So whatever it is, hit hard enough to crack the bottom of your pool,
@@ -177,10 +180,10 @@ Now, presumably, a lot of water would have been displaced when such a an event o
 It's like half full, I guess, half empty, whatever you would say.
 
 [00:17:11] Art Bell:  
-Well, is that the way it was before the thing
+Well, is that the way it was before the thing hit?
 
 [00:17:14] Caller 3:  
-Hit. Oh no, it was full. I I think a lot of it went out through the cracks deep into the ground. Yep.
+Oh no, it was full. I I think a lot of it went out through the cracks deep into the ground. Yep.
 
 [00:17:22] Art Bell:  
 We've got to be straight here. The pool was full.
