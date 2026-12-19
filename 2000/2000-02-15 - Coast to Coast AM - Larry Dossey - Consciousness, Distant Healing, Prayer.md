@@ -1241,7 +1241,7 @@ Okay. Well, it has been really a pleasure having you on the program.
 Well, it's been a joy for me. I hope we can do it again sometime.
 
 [01:57:47] Art Bell:  
-We can do it again sometime, and you know, I think that people just-well, I guess people ought to go out and buy your book, is what they had to do.
+We can do it again sometime, and you know, I think that people just-well, I guess people ought to go out and buy your book, is what they ought to do.
 
 [01:57:55] Larry Dossey:  
 That's the obvious choice.
@@ -1538,7 +1538,7 @@ He had talked about them spraying. One theory he had was they were spraying to c
 Yeah.
 
 [02:12:20] Caller 14 (Martin):  
-And I had seen a picture of the ozone hole in the Antarctic, and I was shocked to see one that was huge over the Northwest here. And I live just down down the island from him. He lives up upaways from me, and I don't know exactly what's going on, but I'm absolutely shocked and amazed to see these huge contrails. And I'm wondering if if they're spraying to make a patch, then that means that there are some undesirable effects. And one thing I wondered is if the ozone layer is not covered, maybe there is a immune suppressant effect because of the radiation that would be coming in. Yeah,
+And I had seen a picture of the ozone hole in the Antarctic, and I was shocked to see one that was huge over the Northwest here. And I live just down down the island from him. He lives up a ways from me, and I don't know exactly what's going on, but I'm absolutely shocked and amazed to see these huge contrails. And I'm wondering if if they're spraying to make a patch, then that means that there are some undesirable effects. And one thing I wondered is if the ozone layer is not covered, maybe there is a immune suppressant effect because of the radiation that would be coming in. Yeah,
 
 [02:12:57] Art Bell:  
 We well, we can we can imagine all kinds of terrible things, sir. All kinds of things, and and that's all we're doing really is speculating until we get an air sample and find out what this really is. We're all just sort of speculating, and what I said a little while ago is nothing more than that-just just speculation. First time caller line, you are on the air. Good morning.

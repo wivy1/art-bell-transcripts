@@ -1307,7 +1307,7 @@ You're touching on something a lot of us expect that someday we won't live to se
 Oh, it's much more than that. It's so much more than that. Why wouldn't? Why shouldn't we be afraid, scared to death of that? Because that kind of available reality. I mean, they talk about reality TV. This would be actually being there, doing it, feeling every cut, every bruise, every bit of pain, every everything that person experienced. That would be so overwhelming and so encompassing that it would be tempting to forego life for one extreme experience after another.
 
 [01:12:52] Bart Kosko:  
-Well, again, if you jump there first, in the same way, can you imagine, Art, a hundred years ago telling someone we're going to have 200 people flying through the sky in metal boats? I mean, they'd say, "Are you kidding? I'd be terrified to do that." And we couldn't imagine society now without it. But if you get there by degrees, I think you'll find it'll be a popular form of entertainment. There's something else going on here too, and it has.
+Well, again, if you jump there first, in the same way, can you imagine, Art, a hundred years ago telling someone we're going to have 200 people flying through the sky in metal boats? I mean, they'd say, "Are you kidding? I'd be terrified to do that." And we couldn't imagine society now without it. But if you get there by degrees, I think you'll find it'll be a popular form of entertainment. But there's something else going on here too, and it has.
 
 [01:13:11] Art Bell:  
 We've got a problem now, doctor, with people watching five hours of television a day. If you offered them this, you would be offering them something that would be better than life.
@@ -1466,7 +1466,7 @@ You could even convince a machine that here have a grape, enjoy it.
 Again, I'd stress, Art, that if aliens came now and looked at us, they would say, "What are these two machines talking about to each other?" They are machines. Ultimately, they're energy and gears.
 
 [01:23:22] Art Bell:  
-That's very interesting. We've got a break here at the top of the hour, Doctor. Hold on. Remember, I think it was Doctor Kosko I asked. Wouldn't they? No, no, no. It was. I know who it was. It was Seth Shostak of SETI, and I said, "Doctor Shostak, isn't it likely that the first beings we will encounter, the first extraterrestrials, are going to be machines?" Asked him for the first time ever that question last time he was on, and he said, "Absolutely. The odds are very high indeed. They will be machines."
+That's very interesting. We've got a break here at the top of the hour, Doctor. Hold on. Remember, I think it was Doctor Kaku I asked. Wouldn't they? No, no, no. It was. I know who it was. It was Seth Shostak of SETI, and I said, "Doctor Shostak, isn't it likely that the first beings we will encounter, the first extraterrestrials, are going to be machines?" Asked him for the first time ever that question last time he was on, and he said, "Absolutely. The odds are very high indeed. They will be machines."
 
 [01:25:56] Art Bell:  
 A prophetic song, I imagine so. We'll ask in a moment. My guest is Professor Bart Kosko. All kinds of education, all kinds of experience in the areas that we're talking about: fuzzy logic, what's coming. Very well credentialed, and he'll be right back. Once again, Professor Bart Kosko, Professor, does that song sound perhaps a little prophetic to you?
@@ -2114,7 +2114,7 @@ I'm not sure why that should happen. At the same time, Art, if I turned around a
 Yes, yes, it is. But you would pursue experiencing that moment.
 
 [02:10:55] Bart Kosko:  
-Yeah, I think you would. I think we're all fascinated by the end. By the way, I wanted to point out there's a famous story by Robert Heinlein, the science fiction author. In fact, his first sold short story called "Life-Line", about a man who devises a technology. In principle, it's possible that just we have something called the leaky cable equation. If there's a leak in a telephone cable in the ocean, you can send an electrical signal through it and find out where the leak is, and the ships go out and fix it. He used that with the principle of the general relativity, and you're kind of a big pink worm in space time, with your birth and with your death, and you could send a signal down, and he would sell you the answer to when you would die and how, and the story proceeds from there.
+Yeah, I think you would. I think we're all fascinated by the end. By the way, I want to just point out there's a famous story by Robert Heinlein, the science fiction author. In fact, his first sold short story called "Life-Line", about a man who devises a technology. In principle, it's possible that just we have something called the leaky cable equation. If there's a leak in a telephone cable in the ocean, you can send an electrical signal through it and find out where the leak is, and the ships go out and fix it. He used that with the principle of the general relativity, and you're kind of a big pink worm in space time, with your birth and with your death, and you could send a signal down, and he would sell you the answer to when you would die and how, and the story proceeds from there.
 
 [02:11:33] Art Bell:  
 All right, I want to get to a few calls now, so here we go. West of the Rockies, you're on the air with Professor Kosko. Hi.

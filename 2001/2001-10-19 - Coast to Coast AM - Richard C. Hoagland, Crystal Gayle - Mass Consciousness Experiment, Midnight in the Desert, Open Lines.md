@@ -379,7 +379,7 @@ Well, what I want to say is I think the experiment again. I mean, because while 
 Huh? Yeah, I suppose that's absolutely right. I wonder what the consequences. What do you think the consequences of proving it to the rest of the world are? In other words, it's so radical, and I believe we could do it. We could do it, but if we prove this to the world, there's going to be a whole lot of change in thinking going on out there.
 
 [00:40:24] Caller 5 (Anthony):  
-That's true. I mean, you can't really foresee what the consequences will be, but the idea this hidden doesn't seem like the right thing either.
+That's true. I mean, you can't really foresee what the consequences will be, but the idea of keeping this hidden doesn't seem like the right thing either.
 
 [00:40:36] Art Bell:  
 Huh.
@@ -1675,7 +1675,7 @@ Sure.
 I. This is the first time I've said this out loud, but I've always known for a long time that I am empathic, and this every ever since the September 11th, I've had a whole lot of trouble dealing with the energy that I get from people, and I'm losing a lot of sleep. And I was wondering, since you and I appreciate, matter of fact, by the way, your willingness to delve into the extraordinary. But I was hoping that maybe you might have come across someone who, or maybe some type of reading material or something that might kind of help me to deal with what I'm kind of going through right now.
 
 [02:07:14] Art Bell:  
-You know, I'm not one to give you advice in this area. I think that a lot of us since that time have been losing sleep and have been kind of impasse as well. I perhaps you are to a greater extent. Trust me, sir, when I tell you, I'm no expert in this area, far from it. So I would not endeavor to give you advice.
+You know, I'm not one to give you advice in this area. I think that a lot of us since that time have been losing sleep and have been kind of empaths as well. I perhaps you are to a greater extent. Trust me, sir, when I tell you, I'm no expert in this area, far from it. So I would not endeavor to give you advice.
 
 [02:07:35] Caller 25:  
 Right. Well, being you know being here in the South, as it were, it's kind of you know. Like I said, this is the first time I've even never said this out loud. I mean, I've always it's coming handy in things like going to clubs and things like that and meeting women and all that. But it's always been self-serving, and now it's to a point to where I just you know I just want it to stop, you know, and or at least you know settle down some.
@@ -1852,7 +1852,7 @@ But anyway, concerning about this experiment you were going on with yesterday, l
 Yes, sir.
 
 [02:21:48] Caller 28 (Keith):  
-I participated in that, and if all the scriptures of all the major religions-Buddhist, Hindu, Muslim, Christian, Jewish-they all refer to the exact thing that you're participating in, and it's the use of conscious benefit of the universe for the goodness of the universe, and whatever power or whatever, however you want to define it or name it or anything, when you put your will with the will of the universe, the benefits, it and the things in it, good is going to come of it.
+I participated in that, and if all the scriptures of all the major religions-Buddhist, Hindu, Muslim, Christian, Jewish-they all refer to the exact thing that you're participating in, and it's the use of conscious benefit of the universe for the goodness of the universe, and whatever power or whatever, however you want to define it or name it or anything, when you put your will with the will of the universe to benefit it and the things in it, good is going to come of it.
 
 [02:22:30] Art Bell:  
 Right, then let me try this out on you. Okay, I don't know if the power that a witch would wield with black magic would be comparable in any way to this, but I have heard that it is possible to place on somebody a curse, for example, and that would be absolutely, from that person's point of view, the cursey. It would be a negative thing, a very very negative thing, and yet I am told that it does work.
@@ -1864,7 +1864,7 @@ Well, I think that generalology there is God hates witchcraft. If I may quote ou
 Well, you know, I mean, what you're saying sounds really good, and I hope you're right.
 
 [02:24:08] Caller 28 (Keith):  
-Oh, I'm just. This is just a theory. You know, I'm not. You know, I'm not. Nothing's written. Granted, but like Rush's ears, you didn't say, well, get some kind of, think about some kind of medical procedure that would heal his. No, you didn't do that. You just said let's just put some really good positive energy towards.
+Oh, I'm just. This is just a theory. You know, I'm not. You know, I'm not. Nothing's written in granite. But like Rush's ears, you didn't say, well, get some kind of, think about some kind of medical procedure that would heal his. No, you didn't do that. You just said let's just put some really good positive energy towards.
 
 [02:24:24] Art Bell:  
 That's correct.
@@ -2290,7 +2290,7 @@ And then we really could build a monument to Art Bell.
 No, I don't want any monuments. What monuments?
 
 [02:42:51] Caller 33 (Brandy):  
-Well, I just wanted to because you're talking about how you're leaning against it, and I just want you to think, you know, that this it doesn't have to be that way, you know, doesn't have to be that way, doesn't have to be negative.
+Well, I just wanted to because you're talking about how you're leaning against it, and I just want you to think, you know, that this doesn't have to be that way, you know? It doesn't have to be that way. It doesn't have to be negative.
 
 [02:43:02] Art Bell:  
 Yeah, I'm with you. I understand. I and believe me, your argument is strong and on my mind.

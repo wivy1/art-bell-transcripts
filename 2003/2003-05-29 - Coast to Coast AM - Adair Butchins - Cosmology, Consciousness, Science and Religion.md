@@ -289,7 +289,7 @@ Okay, this is Ron in San Diego.
 Yes,
 
 [00:39:45] Caller 4 (Ron):  
-I am tickled pink to talk to you. I'd like to talk to you about the Pan Am flying boats. I wondered if Pan Am flying boats could fly again. There's a seaplane ramp here at Coast Guard Station. goes back 70 years, and we need to save it. And I wondered if you'd take an interest in trying to save the flying boats. The engines, technology is there. The four seaplane ramps still exist. One in San Francisco. One in San Diego.
+I am tickled pink to talk to you. I'd like to talk to you about the Pan Am flying boats. I wondered if Pan Am flying boats could fly again. There's a seaplane ramp here at Coast Guard Station. It goes back 70 years, and we need to save it. And I wondered if you'd take an interest in trying to save the flying boats. The engines, technology is there. The four seaplane ramps still exist. One in San Francisco. One in San Diego.
 
 [00:40:09] Art Bell:  
 You want to save them for what? Historical reasons.
@@ -352,7 +352,7 @@ Yes, I will do it. Thank you.
 Thank you, sir.
 
 [00:41:35] Art Bell:  
-Take care. You send it to me. I'll look sure. And he's right. You know me and aviation. I had so much fun. I mean, that aerial photograph you see of the antenna is one that I took in a helicopter and was so cool. They took the door off the helicopter. I said, "Come on, let's rock," and I'm leaning out the door with my digital camera and just having a blast. I do absolutely. He said the helicopter pilot, Captain Vic said, "Aren't you afraid? Aren't you afraid of doing that?" I said, "No, not at all. Why should I be afraid? I've you know, hung out of helicopters before." He's over there shaking his head. No big deal. I do. I love. If I could fly, if God had given us wings, I don't think I'd ever be on the ground. Yes, indeed. The history of aviation. I'm Art Bell. Stay right where you are.
+Take care. You send it to me. I'll look sure. And he's right. You know me and aviation. I had so much fun. I mean, that aerial photograph you see of the antenna is one that I took in a helicopter and was so cool. They took the door off the helicopter. I said, "Come on, let's rock," and I'm leaning out the door with my digital camera and just having a blast. I do absolutely. He said the helicopter pilot, Captain Vic said, "Aren't you afraid? Aren't you afraid of doing that?" I said, "No, not at all. Why should I be afraid? I've you know, hung out of helicopters before." He's over there shaking his head. No big deal. I do. I love it. If I could fly, if God had given us wings, I don't think I'd ever be on the ground. Yes, indeed. The history of aviation. I'm Art Bell. Stay right where you are.
 
 [00:43:56] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
@@ -526,7 +526,7 @@ Well, it won't. This is what we've now discovered.
 Oh.
 
 [00:57:29] Adair Butchins:  
-This was the big problem we were trying to discover. But all the observations so far seem to say that that will not happen. What will happen is the universe will expand forever. And. seems to have been. You can use other methods as well: galaxy counts at different distances, and examination of the size of very small distortions in the microwave background, which I'll explain later. And all these seem to indicate that the universe is infinite and expanding. And then, of course, according to scientists generally, the chances of intelligent life developing on planets like ours is very, very small. But if you have a vast number of events, then even very very small probabilities can get an awful lot of results.
+This was the big problem we were trying to discover. But all the observations so far seem to say that that will not happen. What will happen is the universe will expand forever. And this seems to have been. You can use other methods as well: galaxy counts at different distances, and examination of the size of very small distortions in the microwave background, which I'll explain later. And all these seem to indicate that the universe is infinite and expanding. And then, of course, according to scientists generally, the chances of intelligent life developing on planets like ours is very, very small. But if you have a vast number of events, then even very very small probabilities can get an awful lot of results.
 
 [00:58:35] Art Bell:  
 Well, yes, the numbers grow rather large, considering the totality of the numbers. Yeah.
@@ -1145,7 +1145,7 @@ Might I rule out the possibility of an engineered little killer virus of some so
 That's possible, and I don't think there'll be an alien. Although dear to the hearts of UFO spotters, an alien invasion could only be launched from within our own galaxy. And as we've seen,
 
 [01:58:45] Art Bell:  
-Oh well. Now, while we're on the subject of UFOs, let's stop for a second. I saw one. I really saw one out there, close up. Yeah. A big, big triangle, moving, not flying, floating, not flying. Adair, I saw this. My wife saw it. It was close up. I could have thrown a rocket at the damn thing if I hadn't been in shock. I saw one of these. Now, they are something. They are not nothing. I saw this with my own eye. There's no question. Wasn't foggy, wasn't blurry, was perfectly clear, and without gravity, it floated right above my head and then on out across the valley in which I live. Now, these things are real. There's something out there. What do you make of all these UFO reports?
+Oh well. Now, while we're on the subject of UFOs, let's stop for a second. I saw one. I really saw one out there, close up. Yeah. A big, big triangle, moving, not flying, floating, not flying. Adair, I saw this. My wife saw it. It was close up. I could have thrown a rocket at the damn thing if I hadn't been in shock. I saw one of these. Now, they are something. They are not nothing. I saw this with my own eye. There's no question. It wasn't foggy, wasn't blurry. It was perfectly clear, and without gravity, it floated right above my head and then on out across the valley in which I live. Now, these things are real. There's something out there. What do you make of all these UFO reports?
 
 [01:59:28] Adair Butchins:  
 Well, I don't know because I've never seen one. But a UFO is just an unidentified flying object, which is perfectly normal. What I don't believe is I don't believe they're really from an alien civilization.
