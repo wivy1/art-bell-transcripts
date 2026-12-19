@@ -59,10 +59,10 @@ I'll go along with that. I, you know, look. I guess I'll have to stop there beca
 Hi, Phil.
 
 [00:18:38] Art Bell:  
-I'm Art. You're Art.
+I'm Art.
 
 [00:18:39] Caller 2 (Phil):  
-Did our diddles, Art?
+You're Art. Did our diddles, Art?
 
 [00:18:41] Art Bell:  
 Yes,
@@ -1212,7 +1212,7 @@ Very interesting question. The concept of least time, I remember hearing about i
 All right. West of the Rockies, autumn in New Mexico. You're on with Doctor Baumann.
 
 [02:19:49] Caller 13 (Autumn):  
-Yes. Good evening, Doctor. All right. I'm really enjoying your show.
+Yes. Good evening, Doctor. Art, I'm really enjoying your show.
 
 [02:19:52] Art Bell:  
 Thank you.
