@@ -227,7 +227,10 @@ The voltage from the antenna, no. However, I'll tell you something. I among othe
 Well, reckon that's all I needed. 73 to you.
 
 [00:19:28] Art Bell:  
-All right, 73 to you as well. That in ham radio land means sort of see you later, best wishes. Enjoy the conversation. A million different things. Kind of a goodbye. All right. So we will continue taking calls through the top of the hour. And then again at the top of the hour, I'm really, really looking forward to Dean Radin. I think that in my years of doing this, nothing has excited me as much as the realization that this is dead flat real. To you, the people west of the Rockies, you're on the air. Good morning.
+All right, 73 to you as well. That in ham radio land means sort of see you later, best wishes. Enjoy the conversation. A million different things. Kind of a goodbye. All right. So we will continue taking calls through the top of the hour. And then again at the top of the hour, I'm really, really looking forward to Dean Radin. I think that in my years of doing this, nothing has excited me as much as the realization that this is dead flat real.
+
+[00:20:15] Art Bell:  
+To you, the people west of the Rockies, you're on the air. Good morning.
 
 [00:20:27] Caller 5:  
 Hello.

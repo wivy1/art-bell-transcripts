@@ -1695,10 +1695,10 @@ All right. All right. Hold on a second, there, caller. And I tell you what I'm g
 It's an important point, and of course, not everyone's going to agree with my point of view on it. Of course, not everyone has been out with the circle makers at night like I have, and other researchers have been out with the circle makers. And I think if you're scientific, at least you know we live in a modern era where we're open to looking at new types of data, right? Types of information. I think it's healthy to be open-minded. I didn't call my book Opening Minds for nothing. I think if you look at the evidence,
 
 [02:15:51] Art Bell:  
-Hold on one second, Doctor. Doctor, Mr. Glickman, Michael. Hello, Michael. You know, I had, Mr. Glickman. Yes, hello, Michael Glickman. All right, hold on, Michael. It's Art Bell. All right, can I put you on the air for a sec, Michael? Is it okay to put you on the air for a second? Yes, I'll give you a minute. Go ahead. All right, all right. I'm going to put him on hold. I'm going to do this. I mean, this is a very non-trivial point. It's important. Yeah, for you to be coming on the program and saying, look, even the biggest, most intricate, and I've looked at these from you know the aerial shots here, sitting in front of the audience, and I told this audience, and I still really say it now. I can't believe that humans could do it. It's just, it's beyond my comprehension that humans could have done some of these. Yes, sure, granted, some of them, but it would have, in my opinion, have taken an army of people to produce some of these. And so, I don't know if this is going to work, but I'm going to try and put Michael Glickman on here. Michael, are you there? He's not there yet. Any, anyway,
+Hold on one second, Doctor. Doctor, Mr. Glickman, Michael. Hello, Michael. You know, I had, Mr. Glickman. Yes, hello, Michael Glickman. All right, hold on, Michael. It's Art Bell. All right, can I put you on the air for a sec, Michael? Is it okay to put you on the air for a second? Yes, I'll give you a minute. Go ahead. All right, all right. I'm going to put him on hold. I'm going to do this. I mean, this is a very non-trivial point. It's important. Yeah, for you to be coming on the program and saying, look, even the biggest, most intricate, and I've looked at these from you know the aerial shots here, sitting in front of the audience, and I told this audience, and I still really say it now. I can't believe that humans could do it. It's just, it's beyond my comprehension that humans could have done some of these. Yes, sure, granted, some of them, but it would have, in my opinion, have taken an army of people to produce some of these. And so, I don't know if this is going to work, but I'm going to try and put Michael Glickman on here. Michael, are you there? He's not there yet.
 
 [02:17:13] Simeon Hein:  
-No, people obviously disagree about this, and it's a very emotional issue.
+Any, anyway. No, people obviously disagree about this, and it's a very emotional issue.
 
 [02:17:17] Art Bell:  
 Yeah.
@@ -1707,7 +1707,13 @@ Yeah.
 But I think to be healthy, we live in an era where we're open to different interpretations, and I think we should be allowed to have different interpretations of the same phenomena, without wanting to burn each other at the stake.
 
 [02:17:28] Art Bell:  
-Well, okay, Michael, are you there? No, I hear telephones shifting around, but I don't yet hear Michael, and so I'm not sure what we're going to do here. We'll just hold tight, I guess, for a minute. I sure would like to get him on because he has been on in the past, and he has really strongly made the case that they just simply all could not be. Hello. Yes, hi, Michael.
+Well, okay, Michael, are you there? No, I hear telephones shifting around, but I don't yet hear Michael, and so I'm not sure what we're going to do here. We'll just hold tight, I guess, for a minute. I sure would like to get him on because he has been on in the past, and he has really strongly made the case that they just simply all could not be.
+
+[02:17:54] Michael Glickman:  
+Hello?
+
+[02:17:55] Art Bell:  
+Yes, hi, Michael.
 
 [02:17:57] Michael Glickman:  
 Hi.

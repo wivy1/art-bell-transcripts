@@ -1345,7 +1345,7 @@ Well, ours was closer. Ours was. We calculated that the first sounds we heard we
 That, if I were to hear that sound in the middle of the forest or the middle of the swamp, I think that I'd lose it. I mean, completely.
 
 [01:29:35] James McMullen:  
-Right through you. I gotta tell you, but I'll tell you something else. Because of that sound and the sighting that I had, I specifically set up on a full moon. I night tracked my guy, my hairy guy, so to speak, for an afternoon and night, and into the morning hours till daybreak. I actually night tracked him.
+It goes right through you. I gotta tell you, but I'll tell you something else. Because of that sound and the sighting that I had, I specifically set up on a full moon. I night tracked my guy, my hairy guy, so to speak, for an afternoon and night, and into the morning hours till daybreak. I actually night tracked him.
 
 [01:30:01] Art Bell:  
 You found tracks?

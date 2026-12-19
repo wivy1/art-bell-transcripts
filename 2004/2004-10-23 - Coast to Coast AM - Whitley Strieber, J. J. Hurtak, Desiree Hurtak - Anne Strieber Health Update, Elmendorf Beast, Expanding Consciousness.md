@@ -847,6 +847,7 @@ To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The fir
 [01:50:17] Art Bell:  
 Seems to me when they sang this song, they knew it was already underway, don't you think? You listen to the words very carefully. It's like C.W. McCall knew what was going on when he sang it. Stay right where you are. Dr. Hurtak is my guest, and we'll be right back.
 
+[01:50:53] Art Bell:  
 It is true, and you've got to wonder about it a little bit. You know, quite a number of our astronauts, particularly our early astronauts, Gordon Cooper, Ed Mitchell, Doctor Mitchell comes to mind. Actually, a raft of them have said things that the average American would honestly regard as incredible, truly incredible, just out there. But these men are not just any men. These men are, you know, the early right stuff guys. I mean, all the way around. You just can't imagine how much of the right stuff they had to have to participate in those programs and to be saying some of the things that they're saying right now is just astounding to a lot of average folks. Doctor Hurtak,
 
 [01:51:52] J. J. Hurtak:  

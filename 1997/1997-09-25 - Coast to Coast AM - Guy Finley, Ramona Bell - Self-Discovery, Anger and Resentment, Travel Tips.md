@@ -1862,13 +1862,25 @@ I think that he did agree with what you were saying on some points, and I don't 
 All right, thank you very much. But if you apply that, for example, to a relationship, then you will miss a lot. In other words, if in a relationship you cannot open up to love because you are afraid that if you do, you'll be wounded. Then you will miss the intimate relationship that otherwise would have occurred. And I perfectly well understand that. So you've got to let it hang out sometimes, folks, or you're going to miss life. But on the other hand, you don't have to. When wrong, a wrong is perpetrated upon you don't have to hang your head and just say that's my cosmic fate and sort of hang your head and walk away. That is not the way I react to difficulties and bumps in life as I go along. But that's me. I'm Type A. First time caller line, you're on the air. Hi.
 
 [02:19:31] Caller 11 (Sally):  
-Yes. Hi, Art. Hello. I am Sally from Seattle.
+Yes. Hi, Art.
+
+[02:19:33] Art Bell:  
+Hello.
+
+[02:19:34] Caller 11 (Sally):  
+I am Sally from Seattle.
 
 [02:19:36] Art Bell:  
 Sally from Seattle.
 
 [02:19:38] Caller 11 (Sally):  
-Right. First time call. Yeah. I enjoyed the conversation. It was a little frustrating because I felt like there was a big gap between the two of you there. Well, there is. A huge gap.
+Right. First time call. Yeah. I enjoyed the conversation. It was a little frustrating because I felt like there was a big gap between the two of you there.
+
+[02:19:50] Art Bell:  
+Well, there is.
+
+[02:19:51] Caller 11 (Sally):  
+A huge gap.
 
 [02:19:52] Art Bell:  
 Oh, but there are gaps between many people, and that doesn't mean we can't have discussions. Oh no. But that's what makes an interesting discussion.

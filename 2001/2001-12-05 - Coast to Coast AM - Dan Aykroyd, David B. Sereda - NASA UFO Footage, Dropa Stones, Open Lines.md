@@ -290,7 +290,13 @@ Well, they would have had to know that we were on our way down there. But yeah, 
 All right. Well, do me a favor, if you would, please. Thank you, and send some of those photographs as well as any of the earlier ones you have. I would really appreciate that. Oh yes, I know. We have a set of exclusive Ground Zero photographs up on the website that are astounding, simply astounding. The whole thing is astounding, and I suppose this event is going to be imprinted on the American psyche, the way Pearl Harbor was, it's certainly it's going to be in that category, and it's happened in your lifetime, and succeeding generations will speak of this as we now speak of Pearl Harbor. No question about it. It was the day America changed forever. You know, nothing is ever going to be the same. East of the Rockies, you're on the air. Good morning.
 
 [00:32:39] Caller 6 (Barb):  
-Hello. Hello. Hi, Art. This is Barb from Meadville, Pennsylvania.
+Hello.
+
+[00:32:39] Art Bell:  
+Hello.
+
+[00:32:40] Caller 6 (Barb):  
+Hi, Art. This is Barb from Meadville, Pennsylvania.
 
 [00:32:44] Art Bell:  
 Yes, Barb.
