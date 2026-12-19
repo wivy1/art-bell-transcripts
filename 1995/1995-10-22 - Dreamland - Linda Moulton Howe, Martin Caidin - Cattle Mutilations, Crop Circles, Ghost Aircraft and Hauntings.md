@@ -117,76 +117,76 @@ It wasn't a completely round circle. It was more. After we've looked at it more,
 [00:13:08] Linda Moulton Howe (recording):  
 Mm-hmm.
 
-[00:13:09] Unknown Speaker 1 (recording):  
+[00:13:09] Ray Kamper (recording):  
 And the corn was all tipped to the inside all the way around, like the spokes on a wheel.
 
 [00:13:13] Linda Moulton Howe (recording):  
 Right.
 
-[00:13:13] Unknown Speaker 1 (recording):  
+[00:13:13] Ray Kamper (recording):  
 Instead of being in a swirly condition or something like that, why this was all just straight right towards the center, and that brown spot would kind of be the hub in the center of the wheel.
 
 [00:13:34] Linda Moulton Howe (recording):  
 So the corn that's lying down is green.
 
-[00:13:39] Unknown Speaker 1 (recording):  
+[00:13:39] Ray Kamper (recording):  
 Yeah. Well, it was at that time, yeah.
 
 [00:13:41] Linda Moulton Howe (recording):  
 And then when it gets to the center, it was what color?
 
-[00:13:45] Unknown Speaker 1 (recording):  
+[00:13:45] Ray Kamper (recording):  
 Well, it was kind of brown, like it's been, well, like to say scorched or something. It was, but just the top layer of stalks were that way.
 
 [00:13:51] Linda Moulton Howe (recording):  
 Underneath?
 
-[00:13:51] Unknown Speaker 1 (recording):  
+[00:13:51] Ray Kamper (recording):  
 Underneath it was green yet then. It's just like one layer of stalks. It looked like the corn in the center was down first, and then as you put the corn in from the center, then it got several layers thick right in the center then.
 
 [00:14:07] Linda Moulton Howe (recording):  
 Okay.
 
-[00:14:08] Unknown Speaker 1 (recording):  
+[00:14:08] Ray Kamper (recording):  
 And that corn underneath that first layer of corn was was green yet then. But the top we.
 
 [00:14:15] Linda Moulton Howe (recording):  
 But the top was brown as if it had.
 
-[00:14:17] Unknown Speaker 1 (recording):  
+[00:14:17] Ray Kamper (recording):  
 Top was brown, yeah.
 
 [00:14:17] Linda Moulton Howe (recording):  
 As if it had been scorched.
 
-[00:14:19] Unknown Speaker 1 (recording):  
+[00:14:19] Ray Kamper (recording):  
 Yeah.
 
 [00:14:20] Linda Moulton Howe (recording):  
 Now has anyone, you or anyone else in that area, have you seen any strange, unusual thing in the sky?
 
-[00:14:27] Unknown Speaker 2 (recording):  
+[00:14:27] Unknown Speaker 1 (recording):  
 No.
 
-[00:14:27] Unknown Speaker 1 (recording):  
+[00:14:27] Ray Kamper (recording):  
 No, not really. There was two or three reported. No. At that time, we had kind of a meteor shower in this area here, and some of them, after we found out, they found out about this. Of course, nobody remembers everything then, and and they'd seen a couple red balls. They described them as if in the area anyway. believe they're not.
 
 [00:14:57] Linda Moulton Howe (recording):  
 Like a meteor falling or something?
 
-[00:15:02] Unknown Speaker 1 (recording):  
+[00:15:02] Ray Kamper (recording):  
 Yeah, but they've kind of everybody's looked at as ruled out as being a meteor. Yeah,
 
 [00:15:06] Linda Moulton Howe (recording):  
 But it's not a meteor.
 
-[00:15:07] Unknown Speaker 1 (recording):  
+[00:15:07] Ray Kamper (recording):  
 No, that's what they. That's what they ruled out anyway.
 
 [00:15:11] Linda Moulton Howe (recording):  
 And what about both of you? Have Have either of you seen anything like this before?
 
-[00:15:16] Unknown Speaker 1 (recording):  
+[00:15:16] Ray Kamper (recording):  
 No, not in this area or not anywhere. No.
 
 [00:15:19] Linda Moulton Howe (recording):  
@@ -198,7 +198,7 @@ Oh, well, we just celebrated our 50th wedding anniversary, and and that's 50 yea
 [00:15:27] Linda Moulton Howe (recording):  
 So in 50 years, you've never seen anything like this.
 
-[00:15:29] Unknown Speaker 1 (recording):  
+[00:15:29] Ray Kamper (recording):  
 Never even heard about one out in this particular area, anyway.
 
 [00:15:39] Linda Moulton Howe:  
@@ -418,7 +418,7 @@ But I will tell you one thing on this, Art. Jay Barbree from NBC News is a frien
 [00:42:11] Art Bell:  
 All right, Martin, hold on. We'll do our news break here at the top of the hour and be right back. The man knows how to tell a story, doesn't he? Martin Caidin, "Ghosts in the Air." More coming up.
 
-[00:42:29] Unknown Speaker 3 (recording):  
+[00:42:29] Unknown Speaker 2 (recording):  
 Attention, BQ fans. BQ has moved. Well, sort of anyway. You'll still be able to hear her from two to four afternoons here on Talk 102. But her show is actually on from 11 to 1. Confused? Anyway, if you want to call BQ, use your number from 11 to 1 and listen from two to four. The number is eight hundred five ten talk. So dial from eleven to one and listen from two to four at a regular time. It's the all new BQ View, sort of, on Central Illinois Talk Radio, Talk 102.
 
 [00:42:58] Bob Hirshon (recording):  
@@ -448,7 +448,7 @@ How could people here think that he is so wonderful and a savior when he is a ty
 [00:45:30] Jan Johnson:  
 Castro tonight took his pitch for lifting the economic embargo on Cuba to a church in Harlem. He says Washington acts as though there is still a cold war. I'm Jan Johnson.
 
-[00:46:02] Unknown Speaker 4:  
+[00:46:02] Unknown Speaker 3:  
 One oh six.
 
 [00:46:32] Ross Mitchell (recording):  
