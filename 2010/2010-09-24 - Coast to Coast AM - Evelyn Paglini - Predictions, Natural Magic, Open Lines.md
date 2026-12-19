@@ -1270,7 +1270,7 @@ Huh.
 You made the choice, and so you set other things in motion.
 
 [02:09:03] Art Bell:  
-Well, to some degree, I don't agree with the fact that there was no there is coincidence. There is coincidence, but not day after day after day after day, right?
+Well, to some degree, I don't agree with the fact that there is no—there is coincidence. There is coincidence, but not day after day after day after day, right?
 
 [02:09:15] Evelyn Paglini:  
 No, and the woman was very specific to her.

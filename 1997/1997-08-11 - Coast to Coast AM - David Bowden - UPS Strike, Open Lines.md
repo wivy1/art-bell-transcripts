@@ -1727,7 +1727,13 @@ Yes, sir. I just wanted to tell some of the people that are listening and some o
 You can name them.
 
 [02:08:49] Caller 18 (Don):  
-I can. Yeah. Okay, it's Roadway Package System.
+I can?
+
+[02:08:50] Art Bell:  
+Yeah.
+
+[02:08:51] Caller 18 (Don):  
+Okay, it's Roadway Package System.
 
 [02:08:52] Art Bell:  
 Okay.
@@ -1787,7 +1793,13 @@ I used to be.
 Okay.
 
 [02:11:12] Caller 19:  
-I was in it, Teamsters, not with UPS. But from what I understand, a union is only as strong as the people are. Am I correct? Yes, sir. And I don't understand why Mr. Carey won't allow these people to vote on it.
+I was in it, Teamsters, not with UPS. But from what I understand, a union is only as strong as the people are. Am I correct?
+
+[02:11:20] Art Bell:  
+Yes, sir.
+
+[02:11:21] Caller 19:  
+And I don't understand why Mr. Carey won't allow these people to vote on it.
 
 [02:11:25] Art Bell:  
 Well, I can tell you what I have discerned. I think the earlier caller's nailed it. They said, "Look, there's a lot of people out there, part timers. They've been working two or three years. They might work another year or two. They're not going to be career employees. There's a lot of them, and they would probably vote to go back to work."
