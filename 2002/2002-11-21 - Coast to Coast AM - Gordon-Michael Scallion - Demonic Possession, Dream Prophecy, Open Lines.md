@@ -14,7 +14,13 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 Exactly what it is. In a moment, we launch into the unknown of the night. Stay right where you are. By the way, the guy who sold his soul asked whether his ploy may have provoked a less humorous higher power. He said he meant no offense. That I wasn't attempting to be blasphemous, just tongue in cheek. It was just a promotional piece to show my flair for the creative. Well, I know how it all turns out. It always does. You die, and then you know, Rod Serling's waiting for you, and Rod Serling informs you that you didn't know it, but God bid, you know, and he hit the however many million it was, ten million, right on the head. Or was that God that bid? First-time caller line, you're on the air. Hello.
 
 [00:23:33] Caller 1:  
-Hi, Art. Hi. Hey, you want to talk about that trucker incident?
+Hi, Art.
+
+[00:23:33] Art Bell:  
+Hi.
+
+[00:23:34] Caller 1:  
+Hey, you want to talk about that trucker incident?
 
 [00:23:38] Art Bell:  
 Uh huh. Yeah, actually, I do. You're a trucker.
