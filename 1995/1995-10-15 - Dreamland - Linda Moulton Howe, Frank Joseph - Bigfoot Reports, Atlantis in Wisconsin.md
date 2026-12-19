@@ -29,7 +29,7 @@ Fell off an 80 foot cliff, down through the trees, busting branches on its way. 
 Good heavens! What exactly did you see when it turned around?
 
 [00:09:14] Skip Holmbach (recording):  
-What I saw, and here is the part that really has me concerned. This creature, when it rolled onto its left side and put its arm out, now I was seeing the right side of the back of its head. I could have swore that I heard like a servo type whine. You know what that sounds like? That kind of sound that a servo makes. It's actuating an electric device.
+What I saw, and here is the part that really has me concerned. This creature, when it rolled onto its left side and put its arm out, now I was seeing the right side of the back of its head. I could have swore that I heard like a servo type whine. Do you know what that sounds like? That kind of sound that a servo makes that's actuating an electric device.
 
 [00:09:44] Linda Moulton Howe (recording):  
 Right.
@@ -59,10 +59,10 @@ Its eyes were very deep set and as just like coal black marbles in its head. Ver
 Mhm.
 
 [00:12:02] Skip Holmbach (recording):  
-Got farther down the trail, I was breathing a sigh of relief because I figured, well it's gone. There's no sign of it here anywhere. I just turned around and looked, and I saw it break over the crest of the hill and run toward me. Came down at about a 45 degree angle on the hillside toward me, and ran as fast as it could through those bushes. I saw trees pushed aside. I saw trees float in the air. I saw rocks fly in my direction. Moss, sticks, twigs, everything seemed to be floating in the air behind me as this thing came towards me. And I ran with every inch of my life down that hillside, I slipped, slid down on a fairly flat sloped rock, went down underneath the vegetation and down into a clay type pit, small cave type thing, in the ground. By the time I climbed back out of the inside of that through a small opening in the underbrush, I looked behind me and I could still see the trees moving along the hillside as this thing ran back and forth in a zigzag pattern along the hillside looking for me.
+And as I got farther down the trail, I was breathing a sigh of relief because I figured, well it's gone. There's no sign of it here anywhere. I just turned around and looked, and I saw it break over the crest of the hill and run toward me. Came down at about a 45 degree angle on the hillside toward me, and ran as fast as it could through those bushes. I saw trees pushed aside. I saw trees float in the air. I saw rocks fly in my direction. Moss, sticks, twigs, everything seemed to be floating in the air behind me as this thing came towards me. And I ran with every inch of my life down that hillside, I slipped, slid down on a fairly flat sloped rock, went down underneath the vegetation and down into a clay type pit, a small cave type thing, in the ground. By the time I climbed back out of the inside of that through a small opening in the underbrush, I looked behind me and I could still see the trees moving along the hillside as this thing ran back and forth in a zigzag pattern along the hillside looking for me.
 
 [00:13:23] Linda Moulton Howe:  
-Well, he managed to get away, but he's gone back repeatedly to check the site and has told me in a fax today that he has found huge footprints in the area and grass mats inside the mine tunnels, suggesting that whatever the Bigfoot was, it's still there somewhere.
+Well, he managed to get away, but he's gone back repeatedly to check the site and has told me in a fax today that he has found huge footprints in the area and grass mats inside the mine tunnels, suggesting that whatever the Bigfoot was, it's still there somewhere, Art.
 
 [00:13:43] Art Bell:  
 God, there's something to this, Linda. I've got to tell you, I did a really, really neat show Friday night, Saturday morning with Brad Steiger. The subject of Bigfoot came up. Brad Steiger actually had some what he regarded as Bigfoot hair, actual samples, physical samples. So I may need to put you in touch with Brad Steiger.
@@ -80,7 +80,7 @@ That's right.
 And that sound is one of them. It curls my hair. It truly, truly curls my hair. All right, Linda. Look, we're way short on time here, so give us your address, your eight hundred number, that kind of stuff.
 
 [00:14:36] Linda Moulton Howe:  
-And I thank you and look forward to people writing me at Linda Moulton Howe, Post Office Box five thirty eight, in Huntingdon Valley, Pennsylvania, zip code one nine zero zero six, Post Office Box five three eight, Huntingdon spelled H N T I N G D like Dreamland O N Valley P A zip code one nine zero zero six and the toll free eight hundred number for information about the books and videos that I have produced is 800-707-9993. That's 800-707-9993.
+And I thank you and look forward to people writing me at Linda Moulton Howe, Post Office Box five thirty eight, in Huntingdon Valley, Pennsylvania, zip code one nine zero zero six, Post Office Box five three eight, Huntingdon spelled H U N T I N G D like Dreamland O N Valley P A zip code one nine zero zero six and the toll free eight hundred number for information about the books and videos that I have produced is 800-707-9993. That's 800-707-9993.
 
 [00:15:34] Art Bell:  
 All right, Linda, that that was a wonderful report. I'm so glad I got it on tape. I'm going to do a Halloween show.
@@ -170,7 +170,7 @@ There was a worldwide catastrophe. There was almost a total erasure, but it has 
 Right?
 
 [00:26:27] Frank Joseph:  
-Oh, right. No,
+but that it is parallel for our time. Oh, right. No,
 
 [00:26:28] Art Bell:  
 No, no. Oh, no. You're exactly right. Now you mentioned Edgar Cayce. Do you know the name Gordon Michael Scallion?
@@ -212,7 +212,7 @@ But the mining that took place abruptly. There is no indication that the mining,
 All right, what do we know about the technology, or what can we surmise about the technology that would have been required to remove that volume of copper?
 
 [00:32:25] Frank Joseph:  
-Well, I give you an idea. It is known that the technology that was used to remove that copper, for example, like digging down 60 feet through solid rock, was not obtained until the 18th century. Now, to answer your question earlier, why would they remove this copper?
+Well, I'll give you an idea. It is known that the technology that was used to remove that copper, for example, like digging down 60 feet through solid rock, was not obtained until the 18th century. Now, to answer your question earlier, why would they remove this copper?
 
 [00:32:41] Art Bell:  
 Yes.
@@ -230,7 +230,7 @@ Well, I just have this dumb faith in mankind, I suppose.
 I was hoping for more.
 
 [00:34:34] Frank Joseph:  
-We just survived Atlantis. But I should mention, though, correct you there a little bit. Although Atlantis itself was totally annihilated and may or may not be found as tech as our own technology develops, the civilizations that it left behind in other parts of the world are certainly intact, and our ruins definitely exist and can be pointed to as identifiably Atlantean. So the evidence is really quite strong. I don't mean to say that it is only circumstantial. There is plenty of hard physical evidence that we don't have a street.
+We just survived Atlantis. But I should mention, though, correct you there a little bit. Although Atlantis itself was totally annihilated and may or may not be found as tech as our own technology develops, the civilizations that it left behind in other parts of the world are certainly intact, and our ruins definitely exist and can be pointed to as identifiably Atlantean. So the evidence is really quite strong. I don't mean to say that it is only circumstantial. There is plenty of hard physical evidence that we don't have a street sign.
 
 [00:35:04] Art Bell:  
 Okay, well, let me deal with that hypothesis. Atlantis itself was destroyed, but a lot of what spread from it prior to that destruction remained or
@@ -242,10 +242,10 @@ Prior and after
 Survived, so then what happened to all those people? In other words, why are we not, or are we, their descendants?
 
 [00:35:27] Frank Joseph:  
-Well, I think that in some degree we are. I think that some of their genes have survived all this time. The best example of that, I'd say, were the Basque people of the Pyrenees in Spain and France, who are a European people but speak a language which is not Indo-European, and who have traditions about their ancestors coming from what they call the Green Isle, the Green Island or Green Isle, which was this beautiful, magnificent city on a green island far out in the Atlantic was lost in a terrible storm at sea, and they preserved these stories and their own genetic heritage pretty well intact in the isolations of the Pyrenees Mountains.
+Well, I think that in some degree we are. I think that some of their genes have survived all this time. The best example of that, I'd say, were the Basque people of the Pyrenees in Spain and France, who are a European people but speak a language which is not Indo-European, and who have traditions about their ancestors coming from what they call the Green Isle, the Green Island or Green Isle, which was this beautiful, magnificent city on a green island far out in the Atlantic that was lost in a terrible storm at sea, and they preserved these stories and their own genetic heritage pretty well intact in the isolations of the Pyrenees Mountains.
 
 [00:36:12] Art Bell:  
-All right. Earlier tonight, you heard the report very clearly, the chilling one from Linda, Linda Moulton Howe, about the Bigfoot, or the creature, whatever it is. We're just using words. Some unidentifiable creature. How do you deal with such stories? That and UFOs, and does any of it fit into any of the ancient research that you have done, or do you think it might?
+All right. Earlier tonight, you heard the report very clearly, the chilling one from Linda, Linda Moulton Howe, about the Bigfoot, or the creature, or whatever it is. We're just using words. Some unidentifiable creature. How do you deal with such stories? That and UFOs, and does any of it fit into any of the ancient research that you have done, or do you think it might?
 
 [00:36:39] Frank Joseph:  
 Oh, absolutely. I think it really does. The skeptical mindset that we've had for so long is now proving to be extremely narrow. People are afraid they're going to be gullible or something. But we have to. There's no such thing as scientific inquiry unless you keep an open mind and don't have a rush to judgment. As far as things like Bigfoot are concerned, yes, there are numerous traditions on both sides of the Atlantic about these giants, these people who were at a former time and some of them had, in fact, had been enslaved to do menial work and who would later come into severe conflict with the so-called civilized people. Who's to say that this isn't some kind of a remnant from that time? Mythological traditions are not fables. They're not stories. It's the only way that an illiterate people could preserve the things that were important to them from their past, so for us to dismiss these myths as just children's stories is doing doing a tremendous insult, I think, to the folk tradition. That myths are important and should be studied, and maybe stripped away of some of their poetic elements. But going to the core of them, yes, we see there was an Atlantis, and and there were strange things like, if you want to call it Bigfoot or whatever, we don't know the real names of what they were. The verdict isn't in on any of these things to be sure.
@@ -280,13 +280,13 @@ How much of a civilization did they have? I mean, deal with I guess the mytholog
 [00:40:29] Frank Joseph:  
 There are two excellent indications for that. One is from an ancient source, a wonderful Greek historian by the name of Hesiod, who lived about.
 
-Ecumenical council is a world council, and an ecumene is a worldwide culture. Now, what do we find to base to back up that? Well, not too long ago, Professor Charles Hapgood, who was until his death about ten years ago one of the leading cartographers of all modern times, discovered and dissected a map. Now, I'm not going to get into long parts of this, but this was an ancient map, and he found that this map had been preserved in in Turkey. It's called the Piri Reis map, and this map shows that somebody had tremendous geographical information about the coasts of America and even what Antarctica looks like underneath the ice, four thousand years before Christ. And the proof, which Doctor Hapgood came up with in his book called " Maps of the Ancient Sea Kings," that book's about thirty years old now, has never been disputed. It has been attacked and has never been disputed.
+Ecumenical council is a world council, and an ecumene is a worldwide culture. Now, what do we find to base to back up that? Well, not too long ago, Professor Charles Hapgood, who was until his death about ten years ago one of the leading cartographers of all modern times, discovered and dissected a map. Now, I'm not going to get into long parts of this, but this was an ancient map, and he found that this map had been preserved in in Turkey. It's called the Piri Reis map, and this map shows that somebody had tremendous geographical information about the coasts of America and even what Antarctica looks like underneath the ice, four thousand years before Christ. And the proof, which Doctor Hapgood came up with in his book called the "Maps of the Ancient Sea Kings," that book's about thirty years old now, has never been disputed. It has been attacked and has never been disputed.
 
 [00:41:40] Art Bell:  
 How accurate are the representations of that geography?
 
 [00:41:43] Frank Joseph:  
-I think I think Doctor Hapgood makes an extremely convincing case. He writes for a general audience, but believe me, the academics were down on him viciously, but could not dismantle his evidence. He has been able to show that there were an overlay of these maps in this old Turkish map, which relied on maps from old the Alexandrian Library, for example, from the time of the Ptolemaic time, and and that relied on even earlier maps, and he was able to peel back all the evidence to show yes that there were that's what he calls the ancient sea kings, which coincides now with the Menominee Indian tradition of these sea peoples, who came over here and stripped Mother Earth of her copper, and of course archaeologists will say oh modern man didn't have a ship that could cross the ocean like that. Well that's a lot of nonsense. If if ancient man could make the pyramid in Egypt, he certainly could make a boat that could go across the Atlantic Ocean, and I think that's what's happened now. See that I think is a great realization now is that it's a moral teaching, Atlantis. That is the greatest significance for humanity. That was a civilization that possessed great power, because of their materialism and rampant greed. They lost it, and you know it makes us look at our own world here.
+I think I think Doctor Hapgood makes an extremely convincing case. He writes for a general audience, but believe me, the academics were down on him viciously, but could not dismantle his evidence. He has been able to show that there were an overlay of these maps in this old Turkish map, which relied on maps from old the Alexandrian Library, for example, from the time of the Ptolemaic time, and and that relied on even earlier maps, and he was able to peel back all the evidence to show yes that there were that's what he calls them, ancient sea kings, which coincides now with the Menominee Indian tradition of these sea peoples, who came over here and stripped Mother Earth of her copper, and of course archaeologists will say oh modern man didn't have a ship that could cross the ocean like that. Well that's a lot of nonsense. If if ancient man could make the pyramid in Egypt, he certainly could make a boat that could go across the Atlantic Ocean, and I think that's what's happened now. See that I think is a great realization now is that it's a moral teaching, Atlantis. That is the greatest significance for humanity, is that it was a civilization that possessed great power, because of their materialism and rampant greed. They lost it, and you know it makes us look at our own world here.
 
 [00:42:57] Art Bell:  
 Well, it does, and that's a good pause point. Hang on just a second, Frank. We'll be right back to you. Fortunately, for humanity, we have none of that going on on this earth. So naturally, we have nothing to worry about, right? And maybe that's a perfect segue into North American Trading.
@@ -300,12 +300,16 @@ Well, I don't think there's any problem with that at all because in the traditio
 Yes,
 
 [00:44:04] Frank Joseph:  
-Yes, and you go in the Koran, and the Koran talks about the land of Ad Adi, and these were people who preceded all the the great culture bearers of Arabia, and who in fact inherited a lot of their ideas and their civilization from the people of Ad, who had a great palace on an island which disappeared because its people had committed a great sin against Allah in a horrible flood. Like I mentioned earlier, you have this tradition amongst virtually every people on the face of the earth, and it seems to indicate, unless you're willing to totally dismiss this as some kind of impossible coincidence, that there was in fact a worldwide event. Which I think, to answer your question, yes, it impacted the morality, the moral systems of every religion on the face of the earth. I think so because there's always a moral question involved, isn't there? For example, Noah is singled out as the last of the generous men.
+Yes, and you go in the Koran, and the Koran talks about the land of Ad, A-D, and these were people who preceded all the the great culture bearers of Arabia, and who in fact inherited a lot of their ideas and their civilization from the people of Ad, who had a great palace on an island which disappeared because its people had committed a great sin against Allah in a horrible flood. Like I mentioned earlier, you have this tradition amongst virtually every people on the face of the earth, and it seems to indicate, unless you're willing to totally dismiss this as some kind of impossible coincidence, that there was in fact a worldwide event. Which I think, to answer your question, yes, it impacted the morality, the moral systems of every religion on the face of the earth. I think so because there's always a moral question involved, isn't there? For example, Noah is singled out as the last of the generous men.
 
 [00:45:05] Art Bell:  
 Yeah, let me stop you right there with Noah because maybe you will have some comment on this. We're here at the bottom of the hour, but Frank, are you aware that there are there's satellite imagery now that has people up on the side of Mount Ararat digging archaeological digs, probably uncovering. I've heard odds a hundred thousand to one that it is anything but an artificial object. In other words, they think they may have found and are digging for Noah's Ark on the south side of Mount Ararat right now. And I'd I'd like your comments on that when we come back. So hang in there, Frank. You're listening to Dreamland. For a copy of this program, the C. Crane Company. We catalog. It's about to end tomorrow morning, so if you have not yet made it through to get it and throw away, folks, it's one you keep all year. You've got to get through it at six three. One eight hundred five two two eight eight six. This Wednesday at midnight. That's it. They're changing the plate and going directly into the second printing. So, enough said, I guess. Except the number is 1-800-864-7991. 1-800-864-7991. Right now or twenty four hours a day until you can get through.
 
-Now, we're about to open the lines here, and I'm going to let you ask Frank Joseph anything you want, and I've got a couple of questions of my own. We'll get those, and then the phone numbers to get in on the show because we're opening the lines now. First time callers, area code seven o two seven two seven one two two two. The wildcard lines, area code seven o two seven two seven one two nine five. Toll free, it's west of the Rockies, it's 1-800-618-8255. East of the Rockies, it's 1-800-825-5033. Again, east of the Rockies. 1-800-825-5033. And now back to Frank Joseph. Frank, I had a question which I had asked you just prior to the the break about Ararat and Noah's Ark.
+[00:46:24] Art Bell:  
+Now, we're about to open the lines here, and I'm going to let you ask Frank Joseph anything you want, and I've got a couple of questions of my own. We'll get those, and then the phone numbers to get in on the show because we're opening the lines now. First time callers, area code seven o two seven two seven one two two two. The wildcard lines, area code seven o two seven two seven one two nine five. Toll free, it's west of the Rockies, it's 1-800-618-8255. East of the Rockies, it's 1-800-825-5033. Again, east of the Rockies. 1-800-825-5033.
+
+[00:47:25] Art Bell:  
+And now back to Frank Joseph. Frank, I had a question which I had asked you just prior to the the break about Ararat and Noah's Ark.
 
 [00:47:32] Frank Joseph:  
 Yes.
@@ -320,10 +324,10 @@ Yes, I have. I took particular interest in that, of course, as I have of all thi
 Really.
 
 [00:47:49] Frank Joseph:  
-I do believe that it is an artificial creation. It may, however, have tremendous significance for the Genesis story, and it appears to be. Although it's still the verdict is yet to come, but there appears to be a monument to that flood, and a used monument, a kind of a temple or memorial chapel, as it were.
+I do believe that it is an artificial creation. It may, however, have tremendous significance for the Genesis story, and it appears to be. Although it's still the verdict is yet to come, but it appears to be a monument to that flood, and a used monument, a kind of a temple or memorial chapel, as it were.
 
 [00:48:09] Art Bell:  
-Be kind of rough though, wouldn't it, to build it that far up on Ararat?
+It would be kind of rough though, wouldn't it, to build it that far up on Ararat?
 
 [00:48:13] Frank Joseph:  
 Well, actually, yeah, that's true, but that's typical for places of great sanctity. I have to think about places like Delphi, which is way up in the mountains of Greece, or many of the Indian sanctuaries on the west coast, which are high up in the mountains of the Shoshone Indians. So in that regard, it would really be quite plausible. So I don't think I know for sure that it is not the Ark, but it tends, the evidence so far tends to show that it, in fact, could be a memorial, a monument that was built to the great flood.
@@ -377,7 +381,7 @@ We have photographs of the stone remains of several of the structures that were 
 Holy mackerel! I can see that your book is full of such photographs. As a matter of fact, isn't it?
 
 [00:51:14] Frank Joseph:  
-Well, the the Destruction of Atlantis was the first book I wrote, but the the next one that carries those photographs is called The Lost Pyramids of Rock Lake.
+Well, the the Destruction of Atlantis is the first book I wrote, but the the next one that carries those photographs is called The Lost Pyramids of Rock Lake.
 
 [00:51:22] Art Bell:  
 Well, even I'm talking about Atlantis in Wisconsin.
@@ -521,9 +525,10 @@ Well, the sun itself stimulates the ionosphere.
 It does. It does. But it is on the exterior. The ionosphere is extremely thick. It varies across the planet. It can be over 145 miles thick at certain points. But we are undermining it from our side by all of our pollution pollutants and is being stimulated and and helped by the sun. But we're like taking away the good work the sun does.
 
 [01:00:41] Art Bell:  
-Well, a lot of people scoff at the reports of the thinned ozone, and I'm not one of them. The scientific evidence gathered by our own satellites seems to be fairly comprehensive. Hold on a moment, Frank. We'll be right to you. Seems to be fairly comprehensive regarding the thinning of the the ozone. And while I'm not a great believer in the warming theory, I have great doubts about that. I have not so many doubts about the thinning of the ozone. The ozone across North America, for example, over the last a decade or so, has thinned about ten percent. That there may be a I have that wrong. It may be a longer period of time, but it's the last forty or fifty years certainly has thinned about ten percent. That has consequences. We are already feeling. We'll be right back. We all know information is what it's all about. Eight hundred eight thirty CyberMed Software.
+Well, a lot of people scoff at the reports of the thinned ozone, and I'm not one of them. The scientific evidence gathered by our own satellites seems to be fairly comprehensive. Hold on a moment, Frank. We'll be right to you. Seems to be fairly comprehensive regarding the thinning of the the ozone. And while I'm not a great believer in the warming theory, I have great doubts about that. I have not so many doubts about the thinning of the ozone. The ozone across North America, for example, over the last a decade or so, has thinned about ten percent. That there may be a I have that wrong. It may be a longer period of time, but it's the last forty or fifty years certainly has thinned about ten percent. That has consequences. We are already feeling. We'll be right back.
 
-Joseph and Frank, we've got time for one call, so let's take it. When we get back at the top of the hour, everybody should get a pencil and paper. We're going to tell them how they can get your books. I don't know how you write so many. I wrote one that almost killed me. East of the Rockies, you're on the air with Frank Joseph. Hi.
+[01:01:42] Art Bell:  
+Joseph. And, Frank, we've got time for one call, so let's take it. When we get back at the top of the hour, everybody should get a pencil and paper. We're going to tell them how they can get your books. I don't know how you write so many. I wrote one that almost killed me. East of the Rockies, you're on the air with Frank Joseph. Hi.
 
 [01:02:00] Caller 4:  
 Hi.
@@ -556,13 +561,13 @@ Here we go.
 Okay, go ahead.
 
 [01:02:15] Caller 4:  
-Yeah, I was, Mr. Bell. You have a really good show. I listen to every week.
+Yeah, I was, Mr. Bell. You have a really good show. I listen to you every week.
 
 [01:02:19] Art Bell:  
 Thank you.
 
 [01:02:20] Caller 4:  
-Yes, it's very interesting. I get a kick out of some of the stuff, and I was wondering, sir, what do you?
+Yes, it's very interesting. I get a kick out of some of this stuff, and I was wondering, sir, what do you?
 
 [01:02:29] Art Bell:  
 Oh, sir, you still have your radio on. Please turn it off all the way.
@@ -603,9 +608,6 @@ And that no longer exists. That was wiped out. But interestingly enough, over th
 [01:04:49] Art Bell:  
 All right, Frank. We're Frank. Hold it. Hold it. We'll get back to it. UFOs in Wisconsin, as well as Atlantis, and we'll get back to all of this after the break. News top of the hour from the area near Dreamland. This is Dreamland.
 
-[01:05:09] Unknown Speaker 1:  
-Many exercise machines, such as stationary bicycles, have the user move against a variable resistance.
-
 [01:05:16] Art Bell:  
 Other than the Boston Globe, so get ready for that. I know people think I'm off my nut a lot of times when I make comments about comets, but in addition to Hale-Bopp, there is Swift-Tuttle to be concerned about, and I'll tell you all about that in a moment. Absolutely fresh flowers. I will tell you about right now. It is a flower of honor for astrophysics. Is predicting that comet Swift-Tuttle could strike the Earth in the year 2126. Interesting year. Such a collision, Brian Marsden says, could possibly produce a cataclysmic impact more powerful than the one many scientists think wiped out the dinosaurs 65 million years ago. He estimates now you you don't really have to worry here. He estimates the odds of such a strike at about one in ten thousand, making it unlikely but certainly possible. He goes on to say, one of these passes, it will hit. Now, one in ten thousand. You say not. This is just for the one comet Swift-Tuttle. You might want to check into the odds of being hit by a truck, being struck by lightning, and a lot of other ways that one can demise. We're talking about here the demise of the entire human race, not one person. But if you want to talk about numbers, compare those numbers for that particular comet to the numbers of going in any one of many other ways, and I think you'll begin to follow me. And I thought that an interesting bit of documentation to back up what I was telling you a little bit earlier.
 
@@ -620,7 +622,7 @@ Well, the two books that are available that are dealing with the subject we're d
 Yes,
 
 [01:07:42] Frank Joseph:  
-Which discusses this ancient city at the bottom of a lake in Wisconsin that has been authenticated and found. It's the only book on that subject, and its companion volume is called Atlantis in Wisconsin. They are actually two volumes of the same thing. The first volume, the Lost Pyramids of Rock Lake, tells the Indian stories about the structures at the bottom of the lake, and it also follows along our adventure in finding these things, how we found them, and has photographs of them. Atlantis in Wisconsin that deals with the implications of this site, with the question of Atlantis and how they brought the copper from Wisconsin, the Upper Peninsula, over to Europe, describes how and when that was done. So what I'm doing is the both books are sold together as a set over the radio.
+Which discusses this ancient city at the bottom of a lake in Wisconsin that has been authenticated and found. It's the only book on that subject, and its companion volume is called Atlantis in Wisconsin. They are actually two volumes of the same thing. The first volume, the Lost Pyramids of Rock Lake, tells the Indian stories about the structures at the bottom of the lake, and it also follows along our adventure in finding these things, how we found them, and has photographs of them. Atlantis in Wisconsin that deals with the implications of this site, with the question of Atlantis and how they brought the copper from Wisconsin, the Upper Peninsula, over to Europe. It describes how and when that was done. So what I'm doing is the both books are sold together as a set over the radio.
 
 [01:08:28] Art Bell:  
 Oh.
@@ -800,7 +802,7 @@ Yes, there definitely is, and I think that it was pretty well shown what it is. 
 Wait a minute, Frank. This is a great hook. Okay, stay right there. We've got to break the Bermuda Triangle. A connection. Stay where you are. In my booklet. Incredible. All right. Now back to the the subject of the Bermuda. Triangle. You say there is a connection to what's below the water, and
 
 [01:19:35] Frank Joseph:  
-Right there definitely is. And the phenomena that has been taking place in the Bermuda Triangle is definite. It's real. It's too long for me to go into at this point, but most of the things the audience has heard about it are legitimate phenomena. I have known people that have lived there, that have worked there. It's real. What is causing it? Two deep sea holes were found there and written about in one of the best books on Atlantis. It's called The Secret of Atlantis by Otto Muck. And Otto Muck was a German rocket scientist, one of the leading physicists. As a matter of fact, the 1940s and 50s. Well, anyway, he wrote a book called The Secret of Atlantis, and he identified these two deep sea holes, which are pretty much in the general vicinity of the middle of the Bermuda Triangle, were caused by an asteroid that split in two as it streaked over North America and buried itself nine miles deep in the ocean floor. Now those those asteroids contain some of the largest concentration of pure nickel iron in the world, and that is what is probably causing the magnetic and other anomalies that are taking place there as it it interfaces with other geologic forces like seismic activity, tectonic activity, working on nickel iron. Like when an earthquake is about to take place, all the pressure develops in the the epicenter, and that is where these large deposits of nickel iron are.
+Right there definitely is. And the phenomena that has been taking place in the Bermuda Triangle is definite. It's real. It's too long for me to go into at this point, but most of the things the audience has heard about it are legitimate phenomena. I have known people that have lived there, that have worked there. It's real. What is causing it? Two deep sea holes were found there and written about in one of the best books on Atlantis. It's called The Secret of Atlantis by Otto Muck. And Otto Muck was a German rocket scientist, one of the leading physicists. As a matter of fact, the 1940s and 50s. Well, anyway, he wrote a book called The Secret of Atlantis, and he identified these two deep sea holes, which are pretty much in the general vicinity of the middle of the Bermuda Triangle, that were caused by an asteroid that split in two as it streaked over North America and buried itself nine miles deep in the ocean floor. Now those those asteroids contain some of the largest concentration of pure nickel iron in the world, and that is what is probably causing the magnetic and other anomalies that are taking place there as it it interfaces with other geologic forces like seismic activity, tectonic activity, working on nickel iron. Like when an earthquake is about to take place, all the pressure develops in the the epicenter, and that is where these large deposits of nickel iron are.
 
 [01:20:57] Art Bell:  
 All right, all right, Frank, we've got to hold it there. You've heard of Comet Hale-Bopp? Oh, you haven't heard about Hale-Bopp, huh? We just got a report. We'll talk about it when we come back. That a large piece or chunk of Hale-Bopp has broken off. Fascinating. This is Dreamland. We'll be right back.
@@ -809,7 +811,7 @@ All right, all right, Frank, we've got to hold it there. You've heard of Comet H
 1-800-618-TALK. First time callers, area code 702-727-1295 in the seven zero two area code. Now again, here's Art Bell.
 
 [01:21:42] Art Bell:  
-Okay, here I am again. Frank Joseph is my guest, author of Atlantis in Wisconsin. We've been talking about so very much, and we'll get back to it in just a second. As well as that piece separate from Comet Hale-Bopp. A couple of faxes, one of them very important. "Dear Art, What have we missed? It's 11:30 here in Ohio, and our Indians have finally beat Seattle for a 3-2 game lead. After much extra inning chat, you're finally on the air. We need to know how to get your book. What is the four-digit pin number?" Now, that's a little cryptic, but I know what it means, and it's bad news. You see, what happened is, in our newsletter, in my newsletter, they did a wonderful, wonderful ad for my new book, The Art of Talk. I mean, wonderful. It was beautiful. Only one minor problem with it: they put the wrong number in to order the book. So, my friend in Ohio, they put the the wrong number. That is, disregard that number. There is only one number that you can call to get my book, and I'm going to give it to you right now. So write it down. And I want everybody to know the number in the newsletter. I'm so sorry, is wrong. It was a comedy, a tragedy of errors, but it's wrong. And this person reminded me because when you call the wrong number, you get a little thing says, " give us a four digit pin number, so don't call that number, you'll go nuts. The only number to get The Art of Talk, and you better do it before Wednesday at midnight, otherwise you're not going to get a first edition. They're about gone. My publisher says it's going absolutely nuts. The only number is this one: 1-800-864-7991. You can call that right now, or keep calling until you're able to get through. 1-800-864-7991. Now I've got a fax for you, Frank. But okay, but first I really would like to. You hesitated or paused. Comet Hale-Bopp. Have you heard about it?
+Okay, here I am again. Frank Joseph is my guest, author of Atlantis in Wisconsin. We've been talking about so very much, and we'll get back to it in just a second. As well as that piece separate from Comet Hale-Bopp. A couple of faxes, one of them very important. "Dear Art, What have we missed? It's 11:30 here in Ohio, and our Indians have finally beat Seattle for a 3-2 game lead. After much extra inning chat, you're finally on the air. We need to know how to get your book. What is the four-digit pin number?" Now, that's a little cryptic, but I know what it means, and it's bad news. You see, what happened is, in our newsletter, in my newsletter, they did a wonderful, wonderful ad for my new book, The Art of Talk. I mean, wonderful. It was beautiful. Only one minor problem with it: they put the wrong number in to order the book. So, my friend in Ohio, they put the the wrong number. That is, disregard that number. There is only one number that you can call to get my book, and I'm going to give it to you right now. So write it down. And I want everybody to know the number in the newsletter. I'm so sorry, is wrong. It was a comedy, a tragedy of errors, but it's wrong. And this person reminded me because when you call the wrong number, you get the little thing that says, "Give us a four digit pin number, so don't call that number, you'll go nuts. The only number to get The Art of Talk, and you better do it before Wednesday at midnight, otherwise you're not going to get a first edition. They're about gone. My publisher says it's going absolutely nuts. The only number is this one: 1-800-864-7991. You can call that right now, or keep calling until you're able to get through. 1-800-864-7991. Now I've got a fax for you, Frank. But okay, but first I really would like to. You hesitated or paused. Comet Hale-Bopp. Have you heard about it?
 
 [01:24:02] Frank Joseph:  
 No, I'm not familiar with it.
@@ -887,7 +889,7 @@ Okay, we'll start with that.
 But I'd like to ask about space travel.
 
 [01:30:34] Frank Joseph:  
-No, I don't believe they had space travel. I don't think there's any indication of that. I agree with this gentleman a hundred percent. Yes, they had a technology that was at least the equal of ours, and in more advanced in some ways. But it was of a different type of technology. Right. We have evolved electronic and atomic technology. I do not believe they had that to much of a degree. Perhaps electronics to some small degree, but their science appears to have been based on a very close observation of natural forces, and that they use these natural forces, coupled with their genius, to achieve great scientific things. One of them, for example, the creation of the Great Pyramid. Now I cannot get into that. That's a huge subject. But I believe not. I'm not the only researcher who's done this, by the way. I can't claim that. But many researchers, I'm talking about like Fix and Bauval, have shown that the Great Pyramid was built by Atlanteans who had a superb technology that definitely shows in advance of our own, because the Great Pyramid cannot be duplicated by our technology. So yes, they did have a superior technology in some regards. It was also based, as Cayce said, on the recognition of the ultimate power which we don't have. The ultimate power is spiritual power, not atomic power, electronic power, and they harnessed the Atlanteans harnessed that spiritual power somehow and put it towards material ends, and it was okay as far as it went. But when it was turned to greed, they destroyed themselves.
+No, I don't believe they had space travel. I don't think there's any indication of that. I agree with this gentleman a hundred percent. Yes, they had a technology that was at least the equal of ours, and then more advanced in some ways. But it was of a different type of technology. Right. We have evolved electronic and atomic technology. I do not believe they had that to much of a degree. Perhaps electronics to some small degree, but their science appears to have been based on a very close observation of natural forces, and that they use these natural forces, coupled with their genius, to achieve great scientific things. One of them, for example, the creation of the Great Pyramid. Now I cannot get into that. That's a huge subject. But I believe not. I'm not the only researcher who's done this, by the way. I can't claim that. But many researchers, I'm talking about like Fix and Bauval, have shown that the Great Pyramid was built by Atlanteans who had a superb technology that definitely shows in advance of our own, because the Great Pyramid cannot be duplicated by our technology. So yes, they did have a superior technology in some regards. It was also based, as Cayce said, on the recognition of the ultimate power which we don't have. The ultimate power is spiritual power, not atomic power, electronic power, and they harnessed the Atlanteans harnessed that spiritual power somehow and put it towards material ends, and it was okay as far as it went. But when it was turned to greed, they destroyed themselves.
 
 [01:32:06] Art Bell:  
 Well, fortunately, we don't have greed here on Earth now. So no,
@@ -923,13 +925,13 @@ All right. Next question.
 And what was the purpose of the creation of the pyramid?
 
 [01:33:27] Frank Joseph:  
-All right. Great pyramid in Egypt, you mean?
+All right. The Great Pyramid in Egypt, you mean?
 
 [01:33:28] Caller 8:  
 Any any pyramid.
 
 [01:33:30] Frank Joseph:  
-No, not just any pyramid because they differ. I will tell you about this. I've never mentioned this on the air yet in public. It's a new book that I'm writing. Will be coming out. I will have it discussed there. But I believe that the creation of the great pyramid was not as a tomb. The creation of the Great Pyramid was, according to the Arabs, and I believe this, as a machine. It is a device that still operates, and I can demonstrate how. It is a device used to prevent seismic activity. It was built to prevent the destruction of Atlantis.
+No, not just any pyramid because they differ. I will tell you about this. I've never mentioned this on the air yet in public. It's a new book that I'm writing. It will be coming out, and I will have it discussed there. But I believe that the creation of the great pyramid was not as a tomb. The creation of the Great Pyramid was, according to the Arabs, and I believe this, as a machine. It is a device that still operates, and I can demonstrate how. It is a device used to prevent seismic activity. It was built to prevent the destruction of Atlantis.
 
 [01:34:04] Art Bell:  
 Are you familiar with Richard C. Hoagland?
@@ -947,15 +949,12 @@ Yes, that's right. I've studied his tapes and his book.
 And you know the way he feels about the pyramids, and I think that he now carries a theory that parallels yours, that says that cataclysmic geographic, geologic activity can, in fact, be prevented by the use of pyramidal technology at the right points on Earth.
 
 [01:34:39] Frank Joseph:  
-Absolutely correct. Let me just say this real quick. Most people don't realize that the Great Pyramid, the most massive building, most perfect building ever made on Earth, sits at the very center of the world's landmass. That means that if you took all the latitudinal, longitudinal lines, they would cross directly over the Great Pyramid. The Great Pyramid embodies all of the elements of the Earth, and it is used as a transducer. A transducer is a simple device invented, reinvented in the last century, to take mechanical power and transform it into electrical power. I believe that is what the Great Pyramid was built as, as a geologic transducer. The Atlanteans saw the tremendous catastrophe coming. They went to the very absolute center of the world's landmass and created the Great Pyramid as a transducer. I know it's a fantastic thing to talk about. The gentleman asked the question. I have to answer him as quickly and succinctly as possible.
+Absolutely correct. Let me just say this real quick. Most people don't realize that the Great Pyramid, the most massive building, most perfect building ever made on Earth, sits at the very center of the world's landmass. That means that if you took all the latitudinal and longitudinal lines, they would cross directly over the Great Pyramid. The Great Pyramid embodies all of the elements of the Earth, and it is used as a transducer. A transducer is a simple device invented, reinvented in the last century, to take mechanical power and transform it into electrical power. I believe that is what the Great Pyramid was built as, as a geologic transducer. The Atlanteans saw the tremendous catastrophe coming. They went to the very absolute center of the world's landmass and created the Great Pyramid as a transducer. I know it's a fantastic thing to talk about. The gentleman asked the question. I have to answer him as quickly and succinctly as I can.
 
 [01:35:34] Art Bell:  
 Well, I appreciate you're doing that first on my program, Frank. Hold on just a second. We'll be right back. This is Dreamland.
 
-Many of you health-conscious folks are familiar with antioxidants and their amazing health benefits. Now, vitamin C is probably the most famous of these. UCLA scientists found that antioxidant vitamin C can help avoid cancers, strokes, heart attacks, increase life expectancy an average of five years. Well, now, there are new antioxidants on the market, and listen, scientists say they are twenty times more powerful than vitamin C and fifty times the power of vitamin E. Another antioxidant, they're called pycnogenols, the super antioxidants. You want to remember that if you're a health conscious individual. Why? Well, according to Richard Passwater, Ph.D. and authority in the field, you're being bombarded by something called free radicals, toxins, environmental and otherwise, that break down cells, damage tissue, cause you to age faster, develop stiff joints and wrinkles sooner than you ought to. How can you fight these free radicals that bombard you every day? Antioxidants. And pycnogenols are the most effective antioxidant you can buy today. To order this amazing new food supplement I'm taking, call the folks at Health Naturally at 1-800-856-1119. These pycnogenols are pharmaceutical grade, made from ninety five percent pure grape seed extract. It's the very purest on the market, giving you the most benefits. Call 1-800-856-1119. That's 1-800-856-1119.
-
-We all know information is what it's all about, and if you want to be plugged into the latest hottest hard data on UFOs, well I got something for you. Please get a pen and paper. It's called UFO News World Report, and it's just brimming with the kind of info you've been looking for. UFO News searches the world to objectively cover the alien spectrum from sightings to encounters to alleged abductions and government cover-ups. Packs it all into a concise newsletter for just $24.95 a year. UFO News covers the world for you, formatted and written by seasoned journalists. You'll have monthly access to all this hard hitting information and more. Now you can be current in this tantalizing and elusive field of UFO phenomena. Find out what's happening. Call one eight hundred eight three zero ninety eight thirty. That's one eight hundred eight thirty ninety eight thirty. Twenty four hours a day, or send a check for twenty four ninety five to box twenty-seven fifty-seven Anaheim, California nine two eight one four. It's guaranteed you'll love it or your money back. Call one eight hundred eight thirty ninety eight thirty.
-
+[01:38:25] Art Bell:  
 Well, okay, not a lot of time left, Frank. You have been so, so damn good that I'm liable to try to invite you into a session on something called Coast to Coast AM, which I do during the week.
 
 [01:38:39] Frank Joseph:  
@@ -995,7 +994,7 @@ Mark from Collinsville on that
 Call. Collinsville, Illinois.
 
 [01:39:51] Caller 9 (Mark):  
-Yes. What was your source on the Hale-Bopp breakaway?
+Yes, Art. What was your source on the Hale-Bopp breakaway?
 
 [01:39:55] Art Bell:  
 I'm sorry. It would take me a few minutes to dig it up. It's the London. I believe it's the London Observatory. I read it on on the show. If you're going to get a repeat of my Coast show tonight at beginning in about an hour after this, I'll dig it out. I'll have it for you tomorrow night. But I did read it on the Coast show, so listen for that.
@@ -1007,7 +1006,7 @@ Okay, Mr. Joseph.
 Yes, sir.
 
 [01:40:20] Caller 9 (Mark):  
-I assume you are familiar with the research of Zecharia Sitchin and the six books he has written.
+I assume you are familiar with the research of Zecharia Sitchin and the six books that he has written.
 
 [01:40:26] Frank Joseph:  
 Yes, sir. I am. I've read them all.
