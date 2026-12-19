@@ -2107,7 +2107,10 @@ Hell no.
 Well, okay.
 
 [02:49:05] Art Bell:  
-But I mean that that does prove something. I'm not quite sure what it proves about the way we operate, but it proves something. I mean they all arrived at mathematically satisfactory conclusions, but they're meaningless, completely meaningless. And so it says something about the way we think, and I'm not sure exactly what. East of the Rockies, you're on the air with Michael Theroux. Hello.
+But I mean that that does prove something. I'm not quite sure what it proves about the way we operate, but it proves something. I mean they all arrived at mathematically satisfactory conclusions, but they're meaningless, completely meaningless. And so it says something about the way we think, and I'm not sure exactly what. East of the Rockies, you're on the air with Michael Theroux.
+
+[02:49:29] Michael Theroux:  
+Hello.
 
 [02:49:30] Caller 13:  
 Hi. Hello. Glad to see you're still on the air, Art. I was worried there for a while.
@@ -2449,7 +2452,10 @@ Right.
 It's very torturing.
 
 [03:06:42] Art Bell:  
-First time caller line, you're on the air with Michael Theroux and Art Bell. Hi. Hello, hello,
+First time caller line, you're on the air with Michael Theroux and Art Bell.
+
+[03:06:45] Caller 16 (Dave):  
+Hi. Hello, hello.
 
 [03:06:48] Caller 16 (Dave):  
 Hello, hello.

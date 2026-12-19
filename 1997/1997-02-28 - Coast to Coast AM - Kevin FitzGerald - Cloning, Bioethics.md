@@ -1851,10 +1851,16 @@ Yes, sir.
 Say, you recall the story of the guy who made a fortune selling the Brooklyn Bridge.
 
 [02:59:53] Art Bell:  
-Well, I think I've heard about that. And
+Well, I think I've heard about that.
 
 [02:59:55] Caller 24 (Bill):  
-How about the guy who made a fortune selling, soliciting donations to the widow of the unknown soldier? Yes. Yeah. Do you think someday Mel and his hole may, may rank alongside those people in notoriety?
+And how about the guy who made a fortune selling, soliciting donations to the widow of the unknown soldier?
+
+[03:00:01] Art Bell:  
+Yes.
+
+[03:00:02] Caller 24 (Bill):  
+Yeah. Do you think someday Mel and his hole may, may rank alongside those people in notoriety?
 
 [03:00:09] Art Bell:  
 Well, he may already be there.
@@ -2147,8 +2153,11 @@ Well, thank you, Art. That's all I had to say.
 [03:13:33] Art Bell:  
 Thank you, my friend. Take care. I don't want to get angry all over again. So, hi, Art. Perhaps you shouldn't take the rumors of your demise so hard. Of course, you remember the same thing happened to Mark Twain. Yeah, it did, huh? There. Also, there was a rumor a couple years ago Rush had passed away. Oh, I remember that. Said he had a heart attack or something. Given these two examples, seems you're in good company. Well, you know, maybe in retrospect I can look at it that way. But you know, when it's happening, it's really-I can't even describe the feeling. You know, when everybody's calling you up saying we thought you were dead. I mean, it's a really, really weird feeling. First time caller line, you're on the air.
 
+[03:14:23] Art Bell:  
+Hi.
+
 [03:14:23] Caller 29 (Keith):  
-Hi. Hello. This is Keith in Fairbanks, the Golden Heart City of the Last Frontier.
+Hello. This is Keith in Fairbanks, the Golden Heart City of the Last Frontier.
 
 [03:14:28] Art Bell:  
 Hey, Keith.
@@ -2324,8 +2333,11 @@ Andes Mountains, the Hopi.
 [03:20:28] Art Bell:  
 Yeah. All right. Thanks. Look, they don't. The point is that there were things described in the heavens by these various groups that you named, but that we have no way of knowing specific. As a matter of fact, there is a great argument raging about whether Hale-Bopp's even been around before, and that's evidenced by the early outgassing it was doing before there was apparent sufficient energy from the sun cause that much outgassing. Something else we'll ask Alan Hale about. West of the Rockies, you're on the air.
 
+[03:21:01] Art Bell:  
+Hi.
+
 [03:21:01] Caller 32 (Mary):  
-Hi. Hey, Art. This is Mary from Honolulu.
+Hey, Art. This is Mary from Honolulu.
 
 [03:21:04] Art Bell:  
 Hello there.

@@ -228,8 +228,11 @@ Well, love your show, Art. Thanks for taking my call.
 [00:34:49] Art Bell:  
 Thank you very much. In other words, any biological organism to live on such a planet would have to be incredibly dense, incredibly strong, and if they if that being was here, it would be literally Superman, certainly in strength, in the strength category, if if nothing else, and bullets would not pierce his skin, that kind of thing. East of the Rockies, you're on the air.
 
+[00:35:27] Art Bell:  
+Hi.
+
 [00:35:27] Caller 3 (Jeff):  
-Hi. Hi, Art. This is Jeff, the record cat from Milwaukee, six twenty WTMJ.
+Hi, Art. This is Jeff, the record cat from Milwaukee, six twenty WTMJ.
 
 [00:35:34] Art Bell:  
 Yes, sir.
@@ -2814,10 +2817,10 @@ All right. Well, we'll let the audience judge that. Thank you very much. Persona
 Hi there, Art. Sorry. Okay.
 
 [02:33:41] Art Bell:  
-What are you sorry? Oh,
+What are you sorry?
 
 [02:33:42] Caller 23 (Stephen):  
-Well, I had my radio on. I was listening to you and the phone at the same time.
+Oh, well, I had my radio on. I was listening to you and the phone at the same time.
 
 [02:33:46] Art Bell:  
 I see. That is worth an apology.
@@ -2829,7 +2832,13 @@ And I got I I'm all turned down now.
 Good.
 
 [02:33:52] Caller 23 (Stephen):  
-Okay. Where are you? I I'm calling from Fremont, California. Okay. Name is Stephen.
+Okay.
+
+[02:33:54] Art Bell:  
+Where are you?
+
+[02:33:55] Caller 23 (Stephen):  
+I I'm calling from Fremont, California. Okay. Name is Stephen.
 
 [02:34:04] Caller 23 (Stephen):  
 Oh. I I hope I'm not one of the Stephens thought to be out coming to get everybody.
@@ -3485,7 +3494,13 @@ Well, you know she's got all the time in the world. And probably as much money a
 I don't like this radio program.
 
 [02:59:29] Art Bell:  
-Oh, my! Good to be here. The weird middle of the night. I'm Art Bell. Here we go. Okay, now you're back on the air again. Okay. And it sounds like a very, very interesting story.
+Oh, my! Good to be here. The weird middle of the night. I'm Art Bell. Here we go. Okay, now you're back on the air again.
+
+[02:59:41] Caller 32 (Gabriella):  
+Okay.
+
+[02:59:41] Art Bell:  
+And it sounds like a very, very interesting story.
 
 [02:59:45] Caller 32 (Gabriella):  
 It is very interesting, and I'm still learning every day.
@@ -3686,7 +3701,13 @@ And I'll tell you something about KSFO.
 Yes.
 
 [03:06:12] Art Bell:  
-The ratings are out. Yeah. And we went from like about a number-I'm talking about my time slot now-from like about a number thirteen ranked to like tied for number two in a book in a ratings book, sir.
+The ratings are out.
+
+[03:06:14] Caller 33 (Scott):  
+Yeah.
+
+[03:06:15] Art Bell:  
+And we went from like about a number-I'm talking about my time slot now-from like about a number thirteen ranked to like tied for number two in a book in a ratings book, sir.
 
 [03:06:26] Caller 33 (Scott):  
 That's three months?
