@@ -143,7 +143,10 @@ Yeah, well, I don't know. All right, thank you very much. Uh huh. You take care.
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:23:31] Art Bell:  
-It is, and I. By the way, I just watched the latest installment of Dead Like Me with Ellen Muth, who I got to interview last week. This is where I found this music, you know, on Dead Like Me, which airs on Showtime. You guys got to see it. I mean, it's right down your alley. What a wonderful show! Ellen is cute as a bug, and it's kind of strange because during the interview last week, you may recall I asked her if, in one of the episodes coming up, she might lose her cosmic virginity, and lo and behold, just about an hour ago, it happened. We'll be right back. Music, kind of sets the mood. You know, it really does. Music, and that's one thing Ellen agreed, very much agreed with last night. It almost wasn't the same episode, minus the music, she said. And there's just something about this music that really trips my trigger. Just kind of-I don't know what it is. It just sets the mood for me." Wildcard line, you're on the air.
+It is, and I. By the way, I just watched the latest installment of Dead Like Me with Ellen Muth, who I got to interview last week. This is where I found this music, you know, on Dead Like Me, which airs on Showtime. You guys got to see it. I mean, it's right down your alley. What a wonderful show! Ellen is cute as a bug, and it's kind of strange because during the interview last week, you may recall I asked her if, in one of the episodes coming up, she might lose her cosmic virginity, and lo and behold, just about an hour ago, it happened. We'll be right back.
+
+[00:24:30] Art Bell:  
+Music kind of sets the mood. You know, it really does. Music, and that's one thing Ellen agreed, very much agreed with last night. It almost wasn't the same episode, minus the music, she said. And there's just something about this music that really trips my trigger. Just kind of-I don't know what it is. It just sets the mood for me." Wildcard line, you're on the air.
 
 [00:25:00] Caller 4 (Tim):  
 Hi. Hi, Art. This is Tim from L.A. Listening to you on KFI.
@@ -563,7 +566,7 @@ Yeah, my name is Mike.
 Okay, Mike. Good to have you.
 
 [00:39:24] Caller 11 (Mike):  
-Story for you.
+A little story for you.
 
 [00:39:25] Art Bell:  
 All right.
@@ -1730,7 +1733,10 @@ All right, doctor, hold on. This is fascinating. Doctor Jeffrey Long is my guest
 To talk with Art Bell, call the Wild Card Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:11:32] Art Bell:  
-You see, there is an advantage to being able to pick your own music. How you doing, everybody? Good morning, Doctor Jeffrey Long is my guest. Vicki Noratuk was here and described a very, very detailed, amazing NDE that she had. Blind from birth, she saw the whole thing, as well as hear and other tactile senses. We'll get back to Doctor Long, and guess what? I've got another one of his patients on the phone. We'll be right back. Are you once again, Doctor Jeffrey Long, who is, by the way, a radiation oncologist and has been compiling data on NDEs, near death experiences, for how long, Doctor?
+You see, there is an advantage to being able to pick your own music. How you doing, everybody? Good morning, Doctor Jeffrey Long is my guest. Vicki Noratuk was here and described a very, very detailed, amazing NDE that she had. Blind from birth, she saw the whole thing, as well as hear and other tactile senses. We'll get back to Doctor Long, and guess what? I've got another one of his patients on the phone. We'll be right back. Are you...
+
+[02:12:23] Art Bell:  
+Once again, Doctor Jeffrey Long, who is, by the way, a radiation oncologist and has been compiling data on NDEs, near death experiences, for how long, Doctor?
 
 [02:12:35] Jeffrey Long:  
 About six years, Art. Now we've got about seven hundred at this point.

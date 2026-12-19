@@ -1060,7 +1060,7 @@ In this scenario, you don't lose anything. You don't. You're not getting younger
 All your memories would be intact, and you'd be in this new universe where everything was happening, perhaps in a very different way.
 
 [01:37:27] Fred Alan Wolf:  
-Well, it might look similar, except for one thing: there is no second you there to talk about. There's these great time travel movies where guys go back in time and they meet themselves, and you know, and then they think about what happens if you meet yourself in a parallel universe.
+Well, it might look similar, except for one thing: there is no second you there to talk about. There's these great time travel movies where guys go back in time and they meet themselves, and you know, and then there's a thing about what happens if you meet yourself in a parallel universe.
 
 [01:37:41] Art Bell:  
 This absolutely answers that as well. Obviously, of course, you wouldn't be there. You're in a totally different universe.
