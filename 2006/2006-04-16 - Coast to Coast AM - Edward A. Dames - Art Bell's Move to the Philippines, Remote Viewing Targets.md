@@ -128,7 +128,7 @@ Good morning. Hi, Art. I’ve been listening to you since 1995.
 Long time.
 
 [00:22:38] Caller 3:  
-Yeah, got all your books, and we'll make a long story short. July 4th, 1990, I spent six weeks in the Philippines and almost 24 hours a day with my Chinese-born Filipina.
+And I've got all your books, and we'll make a long story short. July 4th, 1990, I spent six weeks in the Philippines and almost 24 hours a day with my Chinese-born Filipina.
 
 [00:22:57] Art Bell:  
 Really?
@@ -1250,7 +1250,7 @@ And the transmission back was, "We do." And my my my premise is that there's onl
 There you go. So, you tend toward believing the latter.
 
 [01:32:27] Edward A. Dames:  
-I, I, I rather go with facts than beliefs because I don't trust my own mind. We're so fallible, aren't we? We make wrong decisions all the time. That's why viewing is is is the way I go when I want facts. Yes, some some juncture if somebody holds my feet to the fire and says, "What do you believe about them?" I could probably try to pull a rabbit out of the hat. But honestly, this time I don't think I can't. I don't know what to believe about them. But I'm hanging some hopes on contact because I see mankind going down really fast, really, really fast, and I've talked to some Hollywood types, some directors, and they agree with me that probably the only thing that could get mankind to look up and away again, instead of towards nuclear weapons and warfare and all this, is contact. So that's why it's so important to me. That's what I've decided. Why I've decided to to to commit resources.
+I, I, I... I'd rather go with facts than beliefs because I don't trust my own mind. We're so fallible, aren't we? We make wrong decisions all the time. That's why viewing is is is the way I go when I want facts. Yes, some some juncture if somebody holds my feet to the fire and says, "What do you believe about them?" I could probably try to pull a rabbit out of the hat. But honestly, this time I don't think I can't. I don't know what to believe about them. But I'm hanging some hopes on contact because I see mankind going down really fast, really, really fast, and I've talked to some Hollywood types, some directors, and they agree with me that probably the only thing that could get mankind to look up and away again, instead of towards nuclear weapons and warfare and all this, is contact. So that's why it's so important to me. That's what I've decided. Why I've decided to to to commit resources.
 
 [01:33:23] Art Bell:  
 That is a true statement. I'm not sure what could possibly lead us from what otherwise appears to be an inevitable disastrous road.

@@ -1380,7 +1380,7 @@ Blah blah.
 Eight hundred dash four hundred dash, whatever.
 
 [01:19:29] Jan Newcombe Hodges:  
-Yeah. Like let's say the first day of school, all the five-year-olds get in line, going to the little chamber, listen to some music. They come out. They've been scanned. They have a life frequency number that follows them forever. That's their social security. That's their driver's license.
+Yeah. Like let's say the first day of school, all the five-year-olds get in line, going to the little chamber, listen to some music. They come out. They've been scanned. They have a life frequency number that follows them forever. That's their social security. That's their driver's license. On and on and on.
 
 [01:19:45] Art Bell:  
 Yes. I suppose if all of that were true, and if we do in effect have individual numbers, all-I mean, it's always been said-we're like individual little snowflakes. Well, they all have a number. God knows the government would get that, would get our number for sure.

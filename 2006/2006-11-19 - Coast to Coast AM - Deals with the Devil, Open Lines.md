@@ -938,7 +938,7 @@ Josie, Josie, Josie. So, Josie, you went from being Christian to agnostic to wel
 Well, yeah, we're kind of what I mean. People always say, "Oh, you're probably just some gothic kid because you're a Satanist and want attention," and it's not that way. We don't follow all of LaVey's preachings. I mean, yeah, he was a good guy. He came up with a lot of great ideas, but I don't. Where I used when I first became a Satanist, I did follow his preachings, but then I kind of evolved and looked into spiritual Satanism more.
 
 [01:40:37] Art Bell:  
-Well, let's find out how long this. How old are you now?
+Well, let's find out how long this has been. How old are you now?
 
 [01:40:40] Caller 17 (Josie):  
 I am 24.

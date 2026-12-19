@@ -303,7 +303,7 @@ Do you have any scoop marks or other physical manifestations of your experience?
 No, no. It was just the only thing that really, really left me with is just this really ominous feeling, and also a fascinating feeling too, because it was something that had never happened to me, and very you know hard to explain. And but I guess my really only point in calling is that if anyone else had one of these, it would be fabulous.
 
 [00:36:18] Art Bell:  
-But you mean if anybody else has had one, sir? If you look at the statistics gathered by pollsters who are commissioned to do this kind of thing, the percentage of people in America who believe they have seen a UFO, the percentage of people in America who believe they have been abducted or have come into contact with alien beings is astounding. Absolutely astounding! So many people believe that has happened to them. East of the Rockies, cheerio! You're on the air. Hello.
+What do you mean if anybody else has had one? Sir, if you look at the statistics gathered by pollsters who are commissioned to do this kind of thing, the percentage of people in America who believe they have seen a UFO, the percentage of people in America who believe they have been abducted or have come into contact with alien beings is astounding. Absolutely astounding! So many people believe that has happened to them. East of the Rockies, cheerio! You're on the air. Hello.
 
 [00:36:56] Caller 7 (Leah):  
 Hello, Art.

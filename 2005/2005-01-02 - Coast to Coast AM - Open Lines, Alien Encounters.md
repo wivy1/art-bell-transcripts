@@ -1145,7 +1145,7 @@ It's very.
 I mean, you know, a lot of people, Roy, would be in doubt of a story like this.
 
 [01:15:00] Caller 10 (Roy):  
-Got the documentation on my website, but I can't give websites. I've been given a worldwide broadcast, and I've had them on with me. J-Rod is a brother to the one that I've been in contact with, which was very popular in the UFO magazine, the August issue, and I have spoken with him because he is no longer on Earth. He was very badly treated at Area 51 and other bases.
+Well, I've got the documentation on my website, but I can't give websites. I've been given a worldwide broadcast, and I've had them on with me. J-Rod is a brother to the one that I've been in contact with, which was very popular in the UFO magazine, the August issue, and I have spoken with him because he is no longer on Earth. He was very badly treated at Area 51 and other bases.
 
 [01:15:23] Art Bell:  
 Yeah.
