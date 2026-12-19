@@ -2725,7 +2725,13 @@ I think you would. Anyway, the story is about a truck, semi, that had been in a 
 Right.
 
 [02:42:50] Caller 27:  
-And I may miss some of this because I read this in a little trucking magazine thing. Right. I think it happened in Kentucky, and every time she went by, she'd get a cold feeling over her shoulder. Every time she went through this one area, it was like the truck was beckoning her to go through here or something.
+And I may miss some of this because I read this in a little trucking magazine thing.
+
+[02:42:55] Art Bell:  
+Right.
+
+[02:42:55] Caller 27:  
+I think it happened in Kentucky, and every time she went by, she'd get a cold feeling over her shoulder. Every time she went through this one area, it was like the truck was beckoning her to go through here or something.
 
 [02:43:06] Art Bell:  
 Right.
