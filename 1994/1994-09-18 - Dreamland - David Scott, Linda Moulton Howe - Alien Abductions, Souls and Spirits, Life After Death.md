@@ -4,9 +4,10 @@
 **Guest:** David Scott  
 **Topics:** Alien Abductions, Souls and Spirits, Life After Death  
 
-[00:00:00] Art Bell:  
+[00:00:00] Art Bell (recording):  
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
 
+[00:00:39] Art Bell:  
 Good evening, everybody. It's Sunday evening. Welcome to another Dreamland. I'm Art Bell, and there's a bunch of news to catch you up on, and a couple of programming notes, and we'll launch as usual with Linda Moulton Howe this evening, parked in Denver, Colorado.
 
 First, though, I would like to welcome to the Dreamland group, KTUC AM in Tucson, Arizona, KTUC, one of the regular affiliates on the syndicated program, now joining Dreamland. Welcome, Tucson, and the person who had most to do with that, I guess, Mike Gabrielson, who is the program director at KTUC. Good to be in Tucson now with Dreamland. Also, WAIV FM, the station manager there, Richard Parker in Peru, Illinois. So, Richard, thank you for getting us on in Peru, Illinois. Welcome to those two affiliates. Now totaling 75 as Dreamland continues to grow, racing toward kind of a catch-up, I guess, in the number of affiliates with our regular syndicated program.
@@ -165,7 +166,7 @@ And in the course of the, the- of the movie, certain principles came out, that m
 Of course. But I mean, you could almost describe where he was in that movie as a spiritual plane or a middle ground of some kind. And is that what you feature we will go to?
 
 [00:20:09] David Scott:  
-Well, we go to about the Tenzart. When you, when you die- instance, I guess everyone's now familiar with Eadie's book, "Embraced by the Light."
+Well, we go to—it depends, Art. When you, when you die, you'll—for instance, I guess everyone's now familiar with Eadie's book, "Embraced by the Light."
 
 [00:20:22] Art Bell:  
 Absolutely.
@@ -556,7 +557,7 @@ I don't know whether you saw this program or not, but
 The Angels program with Patty Duke?
 
 [00:50:59] Art Bell:  
-No, don't know. At any rate, this doctor took a neon sign and put it up above the operating room on a high cabinet where nobody could see it except somebody who would actually literally float up to the ceiling, as so many people have said they do. And I forget, the neon sign could be programmed to say different things, and it said something stupid like "When the Popsicles bloom in August," or something or another. I can't remember what it was, but something that only somebody who had been up to the ceiling in the operating room would be able to see. Nobody has ever come back able to describe what that sign says.
+Well, I don't know. At any rate, this doctor took a neon sign and put it up above the operating room on a high cabinet where nobody could see it except somebody who would actually literally float up to the ceiling, as so many people have said they do. And I forget, the neon sign could be programmed to say different things, and it said something stupid like "When the Popsicles bloom in August," or something or another. I can't remember what it was, but something that only somebody who had been up to the ceiling in the operating room would be able to see. Nobody has ever come back able to describe what that sign says.
 
 [00:51:41] David Scott:  
 I saw the program that you're referring to. Good. I have no answer for you. On the one hand, you could say, well, maybe nothing happened. Maybe they didn't flow out of the bodies. On the other hand, maybe they did flow out of their bodies and came back in. It was such an interesting experience to them, or such a scary experience to them. They didn't want to say anything to anybody.
@@ -776,10 +777,10 @@ All right, thank you. Well, I am too, David. But I continue to explore, and, as 
 And they get angry. They get frustrated. They say you're going in areas you shouldn't be going into. You should stay away from this for your own good. But nevertheless, David, here we are, and we'll do more of it in a moment. Stay right there.
 
 [01:06:13] Ross Mitchell (recording):  
-You're hearing Dreamland with Art Bell. To participate in the program, call toll 618855, 1-800-618-8255. First-time caller, how are you called 702-727-1295? This is the CBC Radio Network.
+You're hearing Dreamland with Art Bell. To participate in the program, call toll-free 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [01:06:36] Art Bell:  
-It is good evening. I'm Art Bell. My guest is David Scott, and we're talking about life after death, if is one, kind of exploring what it might be like and what it's really all about, and it's one of the central questions, I guess, most humans strive to answer. And we are going to get back to David in just a moment, and I'll go outside the body and exactly what it is.
+It is. Good evening. I'm Art Bell. My guest is David Scott, and we're talking about life after death, if there is one, kind of exploring what it might be like and what it's really all about, and it's one of the central questions, I guess, most humans strive to answer. And we are going to get back to David in just a moment, and I'll go outside the body and exactly what it is.
 
 [01:07:08] David Scott:  
 Regression. Some people have the gift of being able to leave their body consciously and explore on their own the temporal realms of existence, going from place to place on Earth in the flicker of a thought.
@@ -1536,7 +1537,7 @@ How, though, as a matter of curiosity, do you think the Mormon Church would reac
 [01:53:31] Art Bell:  
 I'm Art Bell. Stay right where you are.
 
-[01:53:39] Unknown Speaker 8:  
+[01:53:39] Unknown Speaker 8 (recording):  
 Radio Network.
 
 [01:53:39] Art Bell:  
