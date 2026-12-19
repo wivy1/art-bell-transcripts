@@ -44,10 +44,10 @@ Nighttime. That's the concern.
 It's going to be nighttime.
 
 [00:04:55] The Amazing Kreskin:  
-It's going to be late. It's going to be late, Art. That's that's the concern, and I I just don't want. Listen, I I'm excited, but damn it, it is it is going to
+It's going to be late. It's going to be late, Art. That's that's the concern, and I, I just don't want—listen, I, I'm excited, but—
 
 [00:05:02] Art Bell:  
-Be it is going to be in my show, isn't it?
+Damn it, it is, it is going to be—it is going to be in my show, isn't it?
 
 [00:05:04] The Amazing Kreskin:  
 Art, and I will talk to you. I will talk to you that evening, and because I'm going to give directions, but people should come here at.
