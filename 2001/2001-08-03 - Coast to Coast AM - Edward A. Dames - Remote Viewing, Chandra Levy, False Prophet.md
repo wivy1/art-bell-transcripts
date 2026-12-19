@@ -261,7 +261,13 @@ Nevada. Eight nine zero four eight.
 Eight nine zero four eight. All righty. I will look for it. Be looking about next Thursday or Friday, and your back problems will be over soon.
 
 [00:27:45] Art Bell:  
-All right, my friend. Thank you. Take care. Wildcard line, you're on the air. Hello.
+All right, my friend.
+
+[00:27:46] Caller 4 (Leonard):  
+Thank you.
+
+[00:27:47] Art Bell:  
+Take care. Wildcard line, you're on the air. Hello.
 
 [00:27:50] Caller 5:  
 Hello, Art. I wanted to congratulate you first on your 500 stations. There, that's pretty fantastic.

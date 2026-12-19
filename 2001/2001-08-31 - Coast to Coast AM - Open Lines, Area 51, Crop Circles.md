@@ -853,7 +853,13 @@ Yes, sir. Hey, I got a couple of targets for you to chase down with your new Har
 Let's hear about it. I'm not real good at knowing where I'm pointing yet, but I'm getting better.
 
 [00:58:40] Caller 14:  
-Oh, the first one's going to be easy. Okay. On September the 10th, the moon is going to occult or pass in front of Saturn.
+Oh, the first one's going to be easy.
+
+[00:58:42] Art Bell:  
+Okay.
+
+[00:58:43] Caller 14:  
+On September the 10th, the moon is going to occult or pass in front of Saturn.
 
 [00:58:49] Art Bell:  
 I heard about this. Yes.
@@ -1114,7 +1120,13 @@ No, I'm a civilian now, but retired military.
 A man called a little while ago about a door that he saw. A portal. A portal. Yes. Have you ever seen anything like that?
 
 [01:09:39] Caller 16 (Dark Eagle):  
-Oh, yes. Yes. Very much like Stargate. You seen that?
+Oh, yes.
+
+[01:09:40] Art Bell:  
+Yes.
+
+[01:09:41] Caller 16 (Dark Eagle):  
+Very much like Stargate. You seen that?
 
 [01:09:46] Art Bell:  
 Are you able to explain what's on the other side of this portal? In other words, is it?
@@ -2308,7 +2320,13 @@ Wow, that's really something.
 Yep.
 
 [01:51:42] Caller 32 (Doug):  
-And that guy that was just on a little while ago, that disguised voice, yes, he had a great story.
+And that guy that was just on a little while ago, that disguised voice.
+
+[01:51:45] Art Bell:  
+Yes.
+
+[01:51:45] Caller 32 (Doug):  
+He had a great story.
 
 [01:51:46] Art Bell:  
 Yeah,
@@ -3331,4 +3349,10 @@ Yes, I would. I would. Yes.
 Okay, great. Art, you know, You put on a lot of good people over the years, and you do kind of present both sides, and I appreciate you know you don't have to be fair, and you don't have to let your paradigm you know budge any, but yet you do, and I appreciate that.
 
 [02:48:34] Art Bell:  
-I appreciate your call, sir. Thank you, and all of you. Listen, again, I want to say next week, Friday night, Saturday morning is going to be a Ghost to Ghost. Pass the word. Get your ghost stories ready. Most of all, get your ghost photographs ready and get them to me. In the meantime, I wish you all a wonderful barbecuing kind of weekend this weekend. Until Tuesday, I'm Art Bell from the High Desert.
+I appreciate your call, sir.
+
+[02:48:36] Caller 45 (Professor):  
+Thank you.
+
+[02:48:36] Art Bell:  
+And all of you. Listen, again, I want to say next week, Friday night, Saturday morning is going to be a Ghost to Ghost. Pass the word. Get your ghost stories ready. Most of all, get your ghost photographs ready and get them to me. In the meantime, I wish you all a wonderful barbecuing kind of weekend this weekend. Until Tuesday, I'm Art Bell from the High Desert.

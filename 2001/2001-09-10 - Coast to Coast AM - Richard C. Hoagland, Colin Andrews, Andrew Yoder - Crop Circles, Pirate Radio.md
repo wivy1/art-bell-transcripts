@@ -386,7 +386,13 @@ But the preliminary results?
 Yes. Well, what we basically have is that the magnetometer shows really nothing very unusual. I would be surprised if it shows any pattern that would raise a flag with us. It looks very normal, in other words. But the electrostatic was very different and very bizarre indeed.
 
 [00:31:11] Art Bell:  
-Electrostatic. Now, everybody, by that we mean you know, like when you shuffle across a carpet, folks. That's right. And you touch a hunk of metal, and there's a spark that flies. That's electrostatic.
+Electrostatic. Now, everybody, by that we mean you know, like when you shuffle across a carpet, folks.
+
+[00:31:16] Colin Andrews:  
+That's right.
+
+[00:31:17] Art Bell:  
+And you touch a hunk of metal, and there's a spark that flies. That's electrostatic.
 
 [00:31:21] Colin Andrews:  
 You go to pet your cat,

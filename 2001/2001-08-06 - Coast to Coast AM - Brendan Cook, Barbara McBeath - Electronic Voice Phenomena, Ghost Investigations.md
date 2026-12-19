@@ -338,7 +338,13 @@ I had convinced myself that it was my imagination.
 No, no.
 
 [00:33:42] Caller 6 (Jenny):  
-But it wasn't. No. And I also have realized now that I have been remote viewing all my life.
+But it wasn't.
+
+[00:33:43] Art Bell:  
+No.
+
+[00:33:44] Caller 6 (Jenny):  
+And I also have realized now that I have been remote viewing all my life.
 
 [00:33:49] Art Bell:  
 Well, you know, people say that, but I'm not so sure that you've been remote viewing. Well, you probably are psychic. But remote viewing is such a specific discipline. You must go to school virtually or get tapes that will instruct you, because it's so specific in protocols. It's probably fair to say you've been psychic all your life.
@@ -2249,7 +2255,13 @@ Yes.
 All right. Thank you very much. West of the Rockies, you're on the air with the GIS folks. Hello. Oh no, I didn't push the button. Now you're on the air, West of the Rockies. Hi.
 
 [02:18:43] Caller 11:  
-Hi, Art. Hello. Hey, thanks for taking my call.
+Hi, Art.
+
+[02:18:44] Art Bell:  
+Hello.
+
+[02:18:45] Caller 11:  
+Hey, thanks for taking my call.
 
 [02:18:46] Art Bell:  
 Sure.
@@ -2657,7 +2669,13 @@ I think he's kind of deranged. I don't look mentally ill. Mentally ill. I don't.
 Okay. West of the Rockies, you're on the air with the GIS Group. Good morning. Hello. Oh, dog on the switch. West of the Rockies. Now you're on the air. Hi.
 
 [02:36:08] Caller 19 (Derek):  
-All right. Hi, Art. Yes. This is Derek in Salt Lake City.
+All right. Hi, Art.
+
+[02:36:09] Art Bell:  
+Yes.
+
+[02:36:10] Caller 19 (Derek):  
+This is Derek in Salt Lake City.
 
 [02:36:12] Art Bell:  
 Yes, sir.

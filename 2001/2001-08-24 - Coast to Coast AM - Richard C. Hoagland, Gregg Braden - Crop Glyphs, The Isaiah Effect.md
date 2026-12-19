@@ -134,7 +134,13 @@ It's easy to do. You don't need to do that, Richard. All you need to do is squin
 Slide your cursor down. Image number two.
 
 [00:08:09] Art Bell:  
-Image number two. So you have blurred it for us. Oh, I see. Yes, that's exactly what you see. If you blur your eyes, that's exactly what you see, but that's a little better even.
+Image number two. So you have blurred it for us. Oh, I see.
+
+[00:08:12] Richard C. Hoagland:  
+Yes.
+
+[00:08:12] Art Bell:  
+That's exactly what you see. If you blur your eyes, that's exactly what you see, but that's a little better even.
 
 [00:08:18] Richard C. Hoagland:  
 Now you can see this guy is a human. He's an ancestor.

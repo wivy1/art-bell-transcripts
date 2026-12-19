@@ -1232,7 +1232,13 @@ So if it could happen here, it could happen on another planet with similar volca
 Like the oceans of Europa, which is one of our ideas.
 
 [00:58:21] Art Bell:  
-All right, Richard, we're at the half hour mark. Gather yourself, take a good deep breath, and we'll be right back. All right, we're talking about Mars. Actually, solving the mystery of Mars to some degree tonight. Richard C. Hoagland is my guest. Don't touch that dot.
+All right, Richard, we're at the half hour mark. Gather yourself, take a good deep breath, and we'll be right back.
+
+[00:58:26] Richard C. Hoagland:  
+All right.
+
+[00:58:27] Art Bell:  
+We're talking about Mars. Actually, solving the mystery of Mars to some degree tonight. Richard C. Hoagland is my guest. Don't touch that dot.
 
 [00:59:28] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
@@ -2378,7 +2384,13 @@ Okay, I understand that.
 Don't you don't think of rock as being plastic, like toothpaste?
 
 [01:49:42] Art Bell:  
-Okay, I'm with you all the way. Okay. Except Richard.
+Okay, I'm with you all the way.
+
+[01:49:44] Richard C. Hoagland:  
+Okay.
+
+[01:49:44] Art Bell:  
+Except Richard.
 
 [01:49:45] Richard C. Hoagland:  
 Let's go down to the next graphic.

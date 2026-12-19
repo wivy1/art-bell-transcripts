@@ -182,7 +182,13 @@ And so, would a laser? Could a laser do that?
 Well, that's been the fundamental argument on our list. You know, there's people who have worked in laser research who have said no way, and then there's other people who said yes. So it's right now the jury is out. But I think the general agreement so far that I've seen is that definitely this these latest ones have definitely been done from the air.
 
 [00:16:21] Art Bell:  
-From the air, yes, by us or by somebody.
+From the air.
+
+[00:16:23] Colm Kelleher:  
+Yes.
+
+[00:16:23] Art Bell:  
+By us or by somebody.
 
 [00:16:27] Colm Kelleher:  
 Yes, but the idea of a bunch of students kind of randomly putting the this Arecibo message together and doing it on the ground seems to me to be pretty ludicrous.
@@ -921,7 +927,13 @@ I appreciate the call. You know, he really might be right about that. I do seem 
 So this must have been in some of the early crop formations?
 
 [01:36:04] Art Bell:  
-Yeah, in the early, that's right. Yeah, that's correct. Yes, he's got a really good point. I'm going to go back and look. East of the Rockies, you're on the air with Colm Kelleher. Hello.
+Yeah, in the early, that's right.
+
+[01:36:06] Colm Kelleher:  
+Yeah.
+
+[01:36:07] Art Bell:  
+That's correct. Yes, he's got a really good point. I'm going to go back and look. East of the Rockies, you're on the air with Colm Kelleher. Hello.
 
 [01:36:14] Caller 7 (Brooke):  
 Yes, sir. This is Brooke. I'm calling from the Northeast Kingdom of Vermont.

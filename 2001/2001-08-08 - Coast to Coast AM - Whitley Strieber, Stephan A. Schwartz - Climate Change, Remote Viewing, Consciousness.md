@@ -1297,7 +1297,13 @@ Yeah, but suppose you could live in a small village that, and you could get thos
 You mean like a Walmart cube?
 
 [02:22:09] Stephan A. Schwartz:  
-Yes, like a Walmart cube. That's actually that's a very good. That's a good one. Yeah, it's like a Walmart cube. All right. You think about all the things that are in your house: cups, saucers, plates, rolls, things that are sticks. I mean, there's an awful lot of stuff that if you could manufacture it, you had a sort of material reservoir, and somebody could send down the blueprints to make this thing. You could manufacture, or maybe you'd do it at the village level, so you had a kind of village machine.
+Yes, like a Walmart cube. That's actually that's a very good.
+
+[02:22:12] Art Bell:  
+That's a good one.
+
+[02:22:14] Stephan A. Schwartz:  
+Yeah, it's like a Walmart cube. All right. You think about all the things that are in your house: cups, saucers, plates, rolls, things that are sticks. I mean, there's an awful lot of stuff that if you could manufacture it, you had a sort of material reservoir, and somebody could send down the blueprints to make this thing. You could manufacture, or maybe you'd do it at the village level, so you had a kind of village machine.
 
 [02:22:42] Art Bell:  
 Isn't that kind of the promise of nanotechnology?

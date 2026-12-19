@@ -92,7 +92,13 @@ Yeah, absolutely. Ever. Nobody's ever seen this until now.
 This is one of a kind. It's. I'll remind everybody, 2001. All right, and a friend of mine made some projections about things that might happen in 2001 that, you know, people might think about. So I started off thinking, okay, let's assume for a moment this is real. What would be the point? And I think I would agree with your emailers, Art, that the point is kind of a heads up.
 
 [00:08:27] Art Bell:  
-No, it was a caller's last night. I mean, everybody said the same thing. I kept asking, what's the message? If the message they all said soon. Okay. You know, no matter what they thought it was, whether it was a Shroud of Turin or whether it was the face on Mars or whether it was an alien, soon is a message.
+No, it was a caller's last night. I mean, everybody said the same thing. I kept asking, what's the message? If the message they all said soon.
+
+[00:08:37] Richard C. Hoagland:  
+Okay.
+
+[00:08:38] Art Bell:  
+You know, no matter what they thought it was, whether it was a Shroud of Turin or whether it was the face on Mars or whether it was an alien, soon is a message.
 
 [00:08:46] Richard C. Hoagland:  
 Let us scroll down from where we have Hoagland images on your site.
@@ -662,7 +668,13 @@ They arranged it so that the tram line cuts it just about in half at a little an
 Ah, what kind of dummies wouldn't see that?
 
 [00:31:34] Richard C. Hoagland:  
-I know. Who would not get that, right? But if this all hangs together, if we can mathematically link through Munck and Morton's work this field with Cydonia, we've got to look at their work to see that that really is there. And then the Arecibo message with the changed DNA on the left and the Persian carpet and the replicated message.
+I know.
+
+[00:31:35] Art Bell:  
+Who would not get that, right?
+
+[00:31:37] Richard C. Hoagland:  
+But if this all hangs together, if we can mathematically link through Munck and Morton's work this field with Cydonia, we've got to look at their work to see that that really is there. And then the Arecibo message with the changed DNA on the left and the Persian carpet and the replicated message.
 
 [00:31:55] Art Bell:  
 I can't believe this. The Arecibo message hits me even harder than the face, Richard. And it should. The face hit me so hard because we've always dealt with beautiful, beautiful circles and all of these intricate beautiful spirals and they're nice enough, but you always got to wonder what the hell are they? And here comes a face. No doubt about a face. So of course I get excited, and now, now, you're proving to me, I'm afraid, that we've been answered, that our radio signal has been answered.

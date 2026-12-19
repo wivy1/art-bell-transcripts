@@ -59,7 +59,7 @@ And the client thought I was having a stroke. I didn't know what I was having, a
 
 And so that night, I was watching television and just writing some notes, just trying to pass the time and not think about it. And, and the room filled up with all forms of light, colors, and rainbows, at which time, of course, I thought that indeed there was really something terribly wrong with me, and I reached for the nurse-call button and went to grab it and pulled, and the call button ended up swinging on the end of the bed, and I couldn't reach it. And I had IVs in both of my arms, and the bottle started swinging back and forth. And so I, I looked up and was trying to figure out how I can disconnect these bottles and, and go out into the hallway.
 
-And then something just came over me, and I calmed down for some strange reason. And, and a person appeared, or at least the, the form of a person, proceeded to tell me to write down some things. And I don't know if at that time if I was totally terrified or whether I remember at that time I was thinking that maybe it was something in the IVs that I was reacting to, some kind of a hallucinatory experience.
+And then something just came over me, and I calmed down for some strange reason. And, and a person appeared, or at least the, the form of a person, and proceeded to tell me to write down some things. And I don't know if at that time if I was totally terrified or whether I remember at that time I was thinking that maybe it was something in the IVs that I was reacting to, some kind of a hallucinatory experience.
 
 [00:06:17] Art Bell:  
 Of course.
@@ -77,7 +77,7 @@ Gordon, just back up for a second. What did the psychiatrist say to you? What wa
 [00:07:39] Gordon-Michael Scallion:  
 I went to him the next day, the day after I got out, and he, he suggested that I go through at least three-a battery of, of three exams, and then he also thought that I might want to do some other things.
 
-And so after the first exam, he said, he said, "I really don't see anything that would indicate, you know, deep stress in your life." And he said, "But I, I really think you should get a drug test," and stuff like that. He says, "I know you don't take drugs, but I really think you should do that to see if there's something that, you know, maybe on your boat because of the fumes or something."
+And so after the first exam, he said, he said, "I really don't see anything that would indicate, you know, deep stress in your life." And he said, "But I, I really think you should get a drug test," and stuff like that. He said, "I know you don't take drugs, but I really think you should do that to see if there's something that, you know, maybe on your boat because of the fumes or something."
 
 [00:08:17] Art Bell:  
 Sure.
@@ -113,7 +113,7 @@ Yeah. So the next morning he calls me up bright and early. It was like, like sev
 I can imagine.
 
 [00:09:34] Gordon-Michael Scallion:  
-Yeah. So he, he gave me some encouragement, and we, we did a lot of talking for the next week or so, but the phenomenon got so strong that I, I just couldn't deal with it.
+Yeah. So he, he gave me some encouragement, and we, we did a lot of talking for the next week or so, but the phenomena got so strong that I, I just couldn't deal with it.
 
 I had a lot of early-life religious background growing up, very strong religious background, and, and I, I just felt that maybe the problem was that I was having too good a time in life, and, and I-in every guilt feeling in my body started to come out, and I just decided that I just had to leave the area. I just couldn't. I figured if I went-if I moved away, it would-the phenomena would stop, and so I packed up everything and, and, and went back to New England, and it did stop for about two months.
 
@@ -121,7 +121,7 @@ I had a lot of early-life religious background growing up, very strong religious
 Your steps are logical, and I think anybody in your position would have done exactly the same thing: change your life, change the phenomenon, and so then it was quiet for a couple of months.
 
 [00:10:26] Gordon-Michael Scallion:  
-Couple of months, very quiet. Nothing really was happening, and then, and then other kinds of phenomena started happening. At first, it was, you know, seeing streaks of light out of the corner of my eye, like my peripheral vision. I would see these streaks of light, and it was almost like seeing a piece of a moving picture, but I couldn't quite pull it into focus.
+A couple of months, very quiet. Nothing really was happening, and then, and then other kinds of phenomena started happening. At first, it was, you know, seeing streaks of light out of the corner of my eye, like my peripheral vision. I would see these streaks of light, and it was almost like seeing a piece of a moving picture, but I couldn't quite pull it into focus.
 
 [00:10:48] Art Bell:  
 Yes.
@@ -135,7 +135,7 @@ And so over the period of the next month, I was seeing all kinds of things that 
 Gordon, you may be more of a student than, than I am, but I, I seem to recall that Nostradamus and others also suffered severe headaches.
 
 [00:11:22] Gordon-Michael Scallion:  
-I think my experience now, after being in this field for 15 years and meeting some very gifted, intuitive, and healers out there, is that that's a common trait that seems to go through it. Especially if you if you push hard trying to develop the ability, whatever level you're doing it. You know, when the body is not quite ready for it, you push too fast. These headaches, and I have observed that literally with with hundreds of clients of mine and and numerous very gifted people, as I said.
+I think my experience now, after being in this field for 15 years and meeting some very gifted intuitives and healers out there, is that that's a common trait that seems to go through it. Especially if you if you push hard trying to develop the ability, whatever level you're doing it. You know, when the body is not quite ready for it, you push too fast. These headaches, and I have observed that literally with with hundreds of clients of mine and and numerous very gifted people, as I said.
 
 [00:11:53] Art Bell:  
 Gordon, is it your view that the gift that you have is exactly that and relatively unique to you, or do you think that you've somehow simply developed what all of us may have?
@@ -153,7 +153,7 @@ And so these two men came to the door, and they said they knew who I was. They k
 
 I finally made the statement. I said, "Look at," I said, "I can't help you." I said, "I don't know first thing about any of this." I said, "I'm, I'm really going through a hard time right now." He said, "Well, what do you see? Just what do you see, quick?" And I remember I said, "I see mercury poisoning." And then they both looked at each other, and he said, "Well, tell me what else you see." And then I told him, I said, "Well, I see men in white jackets, kind of working in some kind of a laboratory. And I see, I see that the equipment looks very old, like it was in the '30s and '40s and '50s. It looks like, you know, an old time period." And then I, I said I also see it affecting liver, and and then all of a sudden I started saying medical names that I absolutely did not know. I remember one of the words was the the parasympathetic system, and I just started babbling on.
 
-And finally, I caught myself and I said, "Wait a second!" I said, "I'm sorry." I said, "I don't know what I'm talking about." I said, "You really need to go see a doctor." And one of the men turned to me and he said, "I am a doctor," and, and he said, "This is my friend. He's been - this has been my - he's been my partner for my whole life." And he said, "He's dying," and so we talked a bit more. I gave some suggestions.
+And finally, I caught myself and I said, "Wait a second!" I said, "I'm sorry." I said, "I don't know what I'm talking about." I said, "You really need to go see a doctor." And one of the men turned to me and he said, "I am a doctor," and, and he said, "This is my friend. He's been - this has been my - he's been my partner for my whole life." And he said, "He's dying," and so we talked a bit more. I gave him some suggestions.
 
 He left, and then everything was quiet for maybe a couple of months, six weeks, and then all of a sudden he came back and he said, "I just want to let you know that my friend is well." And then he just started sending people to me, and then for most of the '80s, people from around the world started coming, and and that's how I got through it. I got through it literally by being forced into it, and as I got into it more and more, it seemed like it was something that that was helpful, but it certainly was taking a toll on me physically and mentally.
 
@@ -172,7 +172,7 @@ Yes.
 And and that's that's when I shifted my whole focus and then began to to say that people need to know about what's going to be happening so they can they can prepare or hopefully if enough people get together we can modify what's going to happen.
 
 [00:17:47] Art Bell:  
-We're going to move quickly in earth changes. Do you still retain the ability to, in effect, call a human condition to, to - was, was there any healing involved, Gordon, or was it just the intuitive ability to call what it was that was wrong?
+We're going to move quickly into earth changes. Do you still retain the ability to, in effect, call a human condition to, to - was, was there any healing involved, Gordon, or was it just the intuitive ability to call what it was that was wrong?
 
 [00:18:05] Gordon-Michael Scallion:  
 It was it was diagnostics. I was kind of like a giant X-ray machine. I could I could diagnose what was going on and and give corrective remedies for it.
@@ -208,8 +208,9 @@ Right, Gordon, and I, I understand. We've got a break right here. We'll be right
 We continue now with your calls to Dreamland with Art Bell from the Kingdom of Nye.
 
 [00:20:58] Art Bell:  
-Well, inevitably, that always comes up. We're not continuing with calls. We may or may not get to them with Gordon-Michael Scallion. We'll see how the time goes. We've got a lot we've got to get in. And once again, in just a moment, Gordon-Michael Scallion, a gifted intuitive.
+Well, inevitably, that one always comes up. We're not continuing with calls. We may or may not get to them with Gordon-Michael Scallion. We'll see how the time goes. We've got a lot we've got to get in. And once again, in just a moment, Gordon-Michael Scallion, a gifted intuitive.
 
+[00:21:14] Art Bell:  
 Now back to Gordon-Michael Scallion. And again, I want to warn: we're about to get into the predictive segment here, and there are going to be some predictions, I feel, that will disturb some people. If you are disturbed by this sort of thing, please now tune out. With that caveat, back now to Gordon-Michael Scallion. Gordon?
 
 [00:21:37] Gordon-Michael Scallion:  
@@ -273,7 +274,7 @@ We're also going to move to three seasons in many parts of the country in 1995 i
 Three seasons?
 
 [00:25:36] Gordon-Michael Scallion:  
-Like New England, for example, has four seasons. We're only going to have three in '95. The weather is going to change that much. The, the temperatures. One of the predictions I had made back in December 7th was that we were going to see a winter where we're going to break weather records, day after day. That it was just going to be running warmer and warmer and warmer, followed by by rains, and so we're going to see that. We're going to see that in in the Northeast. We're going to see that in the, the Southeast part of the country as well.
+Like New England, for example, has four seasons. We're only going to have three in '95. The weather is going to change that much. The, the temperatures. One of the predictions I had made back in December 7th was that we were going to see a winter where we were going to break weather records, day after day. That it was just going to be running warmer and warmer and warmer, followed by by rains, and so we're going to see that. We're going to see that in in the Northeast. We're going to see that in the, the Southeast part of the country as well.
 
 So major weather pattern changes and the keynote, if we were to look at in 1996, looking back, and we were to say, "What was '95 like?" we would say it was the, it was the year of the wind, because all I see visions of are are constant rain, driven by by strong winds, massive tornadoes. Whatever we experienced, the total number of tornadoes and cyclones and things of that nature, and in any year in recorded history, '95 will exceed those significantly. So, so we're going to be seeing a lot of wind damage. So the the weather elements are are all going to change, and it's going to be a constant thing rather than a sporadic thing.
 
@@ -301,13 +302,13 @@ Do you interpret then the brightest one as the most probable reality?
 [00:28:35] Gordon-Michael Scallion:  
 Yes, and and then eventually what happens is that if I see a - I see many visions that I don't see again, and I and I don't publish those. I only publish the visions that I see at least three times. If I see the same vision three times over a period of weeks or months or even years, then I will publish it.
 
-I've learned. Usually by the time I see it for the third time, it's usually just one screen, and the other two screens are kind of a grayish color, and kind of washed out and less detail. And what that tells me is that the other two probabilities no longer are are there. That, that the - that what I'm seeing is probably going to occur.
+I've learned. Usually by the time I see it for the third time, it's usually just one screen, and the other two screens are kind of a grayish color, and kind of washed out in less detail. And what that tells me is that the other two probabilities no longer are are there. That, that the - that what I'm seeing is probably going to occur.
 
 [00:29:14] Art Bell:  
 Can you force it? Can you force seeing something, or does it just come involuntarily?
 
 [00:29:23] Gordon-Michael Scallion:  
-If I'm at, if I'm with a group, for example, if I'm doing a class or I'm doing kind of a public presentation, and people are there and ask questions about a subject matter, very often it will induce the vision. The difficulty always is is interpreting the vision. They're not symbolic. The visions that I typically see are actual experiences. I have to look at all three of these visions, and then again, I've trained myself to look for the ones with the brighter color.
+If I'm at, if I'm with a group, for example, if I'm doing a class or I'm doing kind of a public presentation, and people are there and ask questions about a subject matter, very often it will induce the vision. The difficulty always is is interpreting the vision. They're not symbolic. The visions that I typically see are actual experiences. I have to look at all three of these visions, and then again, I've trained myself to look for the ones with a brighter color.
 
 [00:29:56] Art Bell:  
 If you were to begin to have one right now, how would it affect you? Would you suddenly stop and pay attention to it? Would you be able to continue? In other words, how disruptive is it to your immediate environment?
@@ -317,7 +318,7 @@ I've had to literally train myself to be able to shut them off because after the
 
 So what happens is the visions are still running, and I kind of see through them. It's kind of like I just I fix my eyes and kind of a stare glaze, and I'm able to see right through the vision and then focus on something far, farther away.
 
-Because typically the visions that I'm seeing them, even though they're in my mind's eye, to me they appear to be three or four feet in front of me when I'm looking at them. I I can even see periphery vision of these of these trees. So I've learned to be able to tune around it. But the vision will just keep running, and then if I don't pay attention to it, the vision will come back.
+Because typically the visions that I'm seeing them, even though they're in my mind's eye, to me they appear to be three or four feet in front of me when I'm looking at them. I I can even see periphery vision of these of these trees. But I've learned to be able to tune around it. But the vision will just keep running, and then if I don't pay attention to it, the vision will come back.
 
 [00:30:58] Art Bell:  
 As though it's not finished. It's gonna, it's gonna play to you either now or later.
@@ -433,7 +434,7 @@ Yes.
 Gordon, I'm going to ask you a very selfish question. I'm located near Death Valley and west of Las Vegas. Should I not be comfortable about that?
 
 [00:43:15] Gordon-Michael Scallion:  
-Your, your state will experience earthquakes this year, and in the in the short term, the area that you're in, based on my future map, would indicate that short term in the short term, here is the next couple of years. There wouldn't be a concern that I would say. '98 to 2001, my visions show show your area to be at high risk.
+Your, your state will experience earthquakes this year, and in the in the short term, the area that you're in, based on my future map, would indicate that short term in the short term, here is the next couple of years. There wouldn't be a concern that I would see. '98 to 2001, my visions show show your area to be at high risk.
 
 So the things to watch for is to my future map shows things occurring in stages. I have an inset. It says this is the first thing that will happen, and the second thing, and the third thing. And so if the first thing does not happen, then you you simply forget everything I've said; it would not have any validity.
 
@@ -467,7 +468,7 @@ My sense is is that I expected that to go off last year, the last quarter of las
 Moving east, you have predicted... Brace yourselves, everybody. On the New Madrid fault or New Madrid vault in the '95-'96 span to be hit by a magnitude 9.0 earthquake plus or minus 0.5, yes?
 
 [00:45:56] Gordon-Michael Scallion:  
-Yes, and that one I may have to update soon because since I published that that particular prediction, it's been several months, and I have seen visions very recently that that are getting intense. I think it will be a larger quake than that. Now that area in in the in 1812, I believe, was in that range. Anyway, they had a tremendous quake there, so it's an area that's waiting to go. I believe it will occur after, however, the the L.A. quakes begin. So I see that later, and that's why I thought '96.
+Yes, and that one I may have to update soon because since I published that that particular prediction, it's been several months, and I have seen visions very recently that that are getting intense. I think it will be a larger quake than that. Now that area in in the in 1812, I believe it was in that range. Anyway, they had a tremendous quake there, so it's an area that's waiting to go. I believe it will occur after, however, the the L.A. quakes begin. So I see that later, and that's why I thought '96.
 
 [00:46:41] Art Bell:  
 You additionally see political changes. You see eventually thirteen states seceding from the Union, beginning with Texas. Is that correct?
@@ -477,7 +478,7 @@ I see. I see thirteen colonies, not thirteen states seceding. But I see when I l
 
 This happens and is created because of two factors. One is that the the United States can't, and even now it can't, handle the debt service that it has. Every time one of these natural disasters occurs, it's another ten or twenty billion dollars. You can't get insurance in many places now, in the West Coast, and this is going to just get worse. So I see as part of part of that, and also part of the fact that earthquakes have just caused such a condition that states have to band together and they become colonies.
 
-We still have a a presidential figure, but the colonies are independent, and we move more to different there's a new commodities exchanges that's not in New York City anymore, and colonies actually barter between each other through this exchange more for for real goods, which is silver, gold, or or commodities of one one form or another.
+We still have a a presidential figure, but the colonies are independent, and we move more to a different- there's a new commodities exchanges that's not in New York City anymore, and colonies actually barter between each other through this exchange more for for real goods, which is silver, gold, or or commodities of one one form or another.
 
 [00:48:16] Art Bell:  
 Precious metals, yes.
@@ -489,11 +490,11 @@ Right.
 Circling back for a second to the New Madrid fault, can you tell us what specific areas will realize the greatest damage?
 
 [00:48:33] Gordon-Michael Scallion:  
-It'll if you were to take a a pen and put it on on Missouri, just put it in the center of Missouri, and then if you were to take every state around Missouri. Each one of those states will be hard hit as a result of it. So it isn't an isolated area.
+It'll if you were to take a a pin and put it on on Missouri, just put it in the center of Missouri, and then if you were to take every state around Missouri. Each one of those states will be hard hit as a result of it. So it isn't an isolated area.
 
-This is entirely the quakes that I'm predicting. The first ones occurred. I I had predicted to watch for a a vertical thrust quake. I was on a program called Sightings over a year ago and more than a year ago, and I said watch for a vertical thrust quake that will occur in the Los Angeles area, and that's going to signal a change of the quakes. A vertical thrust is when the land is thrust up very sharply, very quickly, rather than a rolling action where a quake kind of rolls like a wave.
+This is entirely the quakes that I'm predicting. The first ones occurred. I I had predicted to watch for a a vertical thrust quake. I was on a program called Sightings over a year ago and more than a year ago, and I said watch for a vertical thrust quake that will occur in the Los Angeles area, and that's going to signal a change of the quake. A vertical thrust is when the land is thrust up very sharply, very quickly, rather than a rolling action where a quake kind of rolls like a wave.
 
-What I see happening is that the that the magma of the earth, the earth core itself, is shifting its position. I believe it began its first shift in 1932, and it's accelerating it now. It's kind of sloshing around like water in a bottle that you would move around, and it's going to cause large sections of land to be distorted in one places. So some places you're going to see land thrust upwards, and another part of the world you'll see land that will actually thrust downward.
+What I see happening is that the that the magma of the earth, the earth core itself, is shifting its position. I believe it began its first shift in 1932, and it's accelerating it now. It's kind of sloshing around like water in a bottle that you would move around, and it's going to cause large sections of land to be distorted in one place. So some places you're going to see land thrust upwards, and another part of the world you'll see land that will actually thrust downward.
 
 And this is if we follow any mythical studies such as lost continents like Lemuria or Atlantis. This is what my visions have indicated. Actually, indeed, did happen. And this is in a cycle that's repeating itself again. So we're going to we're going to see a very large area. The new mid-ocean floor will be one such area where the landmass will be pushed upward very fast, and then it will settle back down very fast.
 
@@ -501,9 +502,9 @@ And this is if we follow any mythical studies such as lost continents like Lemur
 So, really, the world as we know it is about to change.
 
 [00:50:27] Gordon-Michael Scallion:  
-Yeah, and it seems like we have a lot of indications. You know, 1991, when I I made my first public appearance, and I said these things. You know, I said we're going to see erratic weather, we're going to we're going to see fires, we're going to see quakes, and I mentioned all these things. And at that time, there wasn't a lot going on in the world. But if we look at 1991 to now, we see that the world has really changed.
+Yeah, and it seems like we have a lot of indications. You know, in 1991, when I I made my first public appearance, and I said these things. You know, I said we're going to see erratic weather, we're going to we're going to see fires, we're going to see quakes, and I mentioned all these things. And at that time, there wasn't a lot going on in the world. But if we look at 1991 to now, we see that the world has really changed.
 
-We have an electronic media system that immediately focuses on and shows us major things. What we're not seeing every day is what I see on my all of our computers here. We're tied into every news service in the world. Just about.
+We have this electronic media system that immediately focuses on and shows us major things. What we're not seeing every day is what I see on my all of our computers here. We're tied into every news service in the world. Just about.
 
 [00:51:05] Art Bell:  
 Right.
@@ -524,7 +525,7 @@ Yes,
 That's what this is, Gordon?
 
 [00:51:34] Gordon-Michael Scallion:  
-No, it begins at Armageddon. You know, it's from the biblical text and from the from from both testaments, but most of most of the biblical work or or the Koran for that matter or any text is is open to interpretation. We really scholars really aren't sure that it was written in such a way as to force you to really think about what's being said. And I can only share what what my understanding is is based on my visions, because many times I see visions of the past. I don't see just of the future. I see of the past, and sometimes these visions can last for an hour. It's like me attending a lecture, and so I've learned an awful lot about about ancient cultures.
+No, it begins at Armageddon. You know, it's from the biblical text and from the from from both testaments, but most of most of the biblical work or or the Koran for that matter or any text is is open to interpretation. We really scholars really aren't sure that it was written in such a way as to force you to really think about what's being said. And I can only share what what my understanding is is based on my visions, because many times I see visions of the past. I don't see it just of the future. I see it of the past, and sometimes these visions can last for an hour. It's like me attending a lecture, and so I've learned an awful lot about about ancient cultures.
 
 I just got back from Egypt, where I learned all about the Great Pyramid of the Sphinx, what's going on, and why that's probably the most important thing in 1995 that's about to happen.
 
@@ -532,7 +533,7 @@ I just got back from Egypt, where I learned all about the Great Pyramid of the S
 What what is going to happen there?
 
 [00:52:32] Gordon-Michael Scallion:  
-There is going to be major discoveries made momentarily here. I am involved in it in a small way, but we are going to find the records that were left, like an archive, like a time capsule that was left there. And what it's going to show is that the the site there, that structure, is much older than than anybody could could imagine. And it's also going to have prophecies for our days, for the years, for the nineties, literally up to the year 1998. So we're going to have prophecies for our times.
+There is going to be major discoveries made momentarily here. I am involved in it in a small way, but we are going to find the records that were left, like an archive, like a time capsule that was left there. And what it's going to show is that the the site there, the structure, is much older than than anybody could could imagine. And it's also going to have prophecies for our days, for the years, for the nineties, literally up to the year 1998. So we're going to have prophecies for our times.
 
 Plus, we're going to have a record of of the people who built them, where they came from, their knowledge that they knew that the changes were going to come, that Earth changes were going to happen during that time period, and so they archived this information to be found at a later time. And this is all going to come to the surface, and it's going to completely change history, and it's going to change our understanding of who we really are. We've really been here a lot longer, and and we've gone through Earth changes before.
 
@@ -580,11 +581,8 @@ We're also going to see the best of people. We're going to see people do extraor
 
 Cities themselves are going to be the most difficult place to be. Rural areas are going are going to fare better. There's lower numbers. If you take a place like Los Angeles, for example, you know everything is connected by bridges. All water comes in from a long distance through aqueducts.
 
-[00:58:54] Art Bell:  
-We
-
 [00:58:54] Gordon-Michael Scallion:  
-Look at Manhattan themselves. And Manhattan is is going to be devastated before the end of this decade. Everything comes over a bridge or an aqueduct.
+If you look at Manhattan themselves, And Manhattan is is going to be devastated before the end of this decade. Everything comes over a bridge or an aqueduct.
 
 You lose water, and all we have to do is just look at what's going on in Kobe. I mean, here was an earthquake preparedness country, and and they had drills and they and they really worked at this, and yet all of that, I'm convinced that the people, many of the people who who were saved, were saved from an intuitive flash, you know, to to maybe be away that day or or to pay attention to your dreams that that are constantly giving us guidance.
 
@@ -633,7 +631,7 @@ Thank you, Gordon.
 Okay. Good evening.
 
 [01:02:47] Art Bell:  
-Take care. Well, there's a lot for you all to think about, Gordon-Michael Scallion, and I guess I have no comments on the predictions made. Are they really not needed, are they? Good evening. I'm Art Bell, and this is Dreamland. We'll be back.
+Take care. Well, there's a lot for you all to think about, Gordon-Michael Scallion, and I guess I have no comments on the predictions made. They're really not needed, are they? Good evening. I'm Art Bell, and this is Dreamland. We'll be back.
 
 [01:03:22] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
@@ -696,7 +694,7 @@ That book is out and available, along with a brand new documentary that I did th
 
 But people can also write to me for information about this work at Linda Moulton Howe, Post Office Box five three eight, Huntingdon Valley, Pennsylvania, zip code one nine zero zero six. That's Post Office Box five three eight, Huntingdon, H U N T I N G D is in dog O N Valley, P A one nine zero zero six, and the fax number there is area code two one five four nine one nine eight four two.
 
-And in your upcoming guest, Michael Lindemann, I just want to say I am very excited and enthusiastic about ISCNI. I will be contributing as a faculty member, new stories, and hope that our listeners will join us in cyberspace with what may be in the future some very very interesting dialogue classes and the crossroads where more and more people can come with some confidence that they can have dialogue about facts and with some credibility.
+And in your upcoming guest, Michael Lindemann, I just want to say I am very excited and enthusiastic about ISCNI. I will be contributing as a faculty member, news stories, and hope that our listeners will join us in cyberspace with what may be in the future some very very interesting dialogue classes and the crossroads where more and more people can come with some confidence that they can have dialogue about facts and with some credibility.
 
 [01:12:44] Art Bell:  
 Yes, well, it's a very important resource. All right, next week is it back to Philadelphia?
@@ -740,7 +738,7 @@ No doubt about it.
 [01:15:33] Michael Lindemann:  
 It's a fabulous place. We're very pleased with our association with America Online, and in particular the the area of America Online that we are specifically sponsored by, which is the Electronic University Network, which places us squarely in an academic framework, which is where we want to be, to position this as credible, reasonable, not jumping to conclusions, but bringing to bear upon the subject of human contact with other intelligence all of the skills of intellectual inquiry, scientific research, as well as personal experience and speculation and philosophy.
 
-All of that has a place. All of it together in this environment, which has, for anyone involved with America Online, you can visit it for free, have a look around, join in the message boards, look at our public library, have a look at our bookstore, all of that for the cost of the General America Online membership, which we all half a million and half people already there.
+All of that has a place. All of it together in this environment, which has, for anyone involved with America Online, you can visit it for free, have a look around, join in the message board, look at our public library, have a look at our bookstore, all of that for the cost of the General America Online membership, which we all half a million and half people already there.
 
 [01:16:36] Art Bell:  
 Yeah, I think they they give people ten free hours, don't they?
@@ -798,10 +796,10 @@ Well, I know you won't turn your back on it. I commend you totally for the the a
 
 But on the other side, there are people taking risks. More and more people taking risks, and some of them run afoul of of you know the sort of the status quo, the the inertia that says this is still nonsense. Leave it alone; it'll go away. We have an example.
 
-For example, this book called "The Fire Officer's Guide to Disaster Control" is an example of what can happen to capable authors when they take a risk. The Fire Officer's Guide to Disaster Control, in its first edition, was one of the most often used training manuals for fire departments around America. In 1992, the authors Kramer and Bahme brought out a second edition, in which Bahme, in particular, an attorney and a well-known author and educator, took an enormous risk personally and professionally. He put in this popular training manual for fire officers a chapter, a subchapter, a portion of a chapter, in which he dared to say that the UFO phenomenon is absolutely real and could pose detrimental impacts on society, and therefore, it was high time for fire departments around the country to recognize that they could not hide from the possibility that there would be UFO events in which the fire department would be the first line of defense.
+For example, this book called "The Fire Officer's Guide to Disaster Control." It's an example of what can happen to capable authors when they take a risk. The Fire Officer's Guide to Disaster Control, in its first edition, was one of the most often used training manuals for fire departments around America. In 1992, the authors Kramer and Bahme brought out a second edition, in which Bahme, in particular, an attorney and a well-known author and educator, took an enormous risk personally and professionally. He put in this popular training manual for fire officers a chapter, a subchapter, a portion of a chapter, in which he dared to say that the UFO phenomenon is absolutely real and could pose detrimental impacts on society, and therefore, it was high time for fire departments around the country to recognize that they could not hide from the possibility that there would be UFO events in which the fire department would be the first line of defense.
 
 [01:23:32] Art Bell:  
-God, I bet he took a flash fire of criticism, Michael. We're at the top of the hour, so relax, get get another cup of coffee or whatever it is you're you're drinking, and we'll be back to you in just very few moments. Michael Lindemann is my guest from the 2020 Group. This is Dreamland.
+God, I bet he took a flash fire of criticism, Michael. We're at the top of the hour, so relax, get get another cup of coffee or whatever it is you're you're drinking, and we'll be back to you in just a very few moments. Michael Lindemann is my guest from the 2020 Group. This is Dreamland.
 
 [01:24:08] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
@@ -981,6 +979,7 @@ At the same time, there are powerful nationalistic forces, and this is one of th
 [01:41:28] Art Bell:  
 Yes, it is. Hold it right there. That's a good place to hold it. Michael Lindemann is my guest from the 2020 Group. I'm Art Bell. This is Dreamland. Remember to get a copy of this program with Visa or MasterCard. You can call 1-800-917-4278. They're there right now.
 
+[01:41:54] Art Bell:  
 This hour on a Sunday evening, the premier program of its kind in America. I'm Art Bell. My guest is Michael Lindemann, and we will take some calls this hour. Sorry, it's so late to be getting to the phones, everybody, but it's been a busy night. Let me give you the East of the Rockies number as well. If you're East of the Rockies and you have questions for Michael Lindemann, the number is 1-800-825-5033. Repeating East of the Rockies, 1-800-825-5033. At line as we can with Michael. Michael, are you there?
 
 [01:42:32] Michael Lindemann:  
@@ -1077,7 +1076,7 @@ All right, on the first-time caller line, you're on the air with Michael Lindema
 Yes, I was wondering what if any role the crop circles are playing in the prophecy.
 
 [01:47:02] Art Bell:  
-All right, where are you coming from?
+All right, where are you calling from?
 
 [01:47:05] Caller 3:  
 Tacoma, Washington.
@@ -1160,7 +1159,7 @@ Not a bad place at all.
 All right, on the west of the Rockies line, you're on the air with Michael Lindemann. Hi.
 
 [01:50:33] Caller 6:  
-How are you doing?
+Hi there. How are you doing?
 
 [01:50:34] Art Bell:  
 Okay, where are you?
@@ -1218,13 +1217,13 @@ Oh, you're asking for your answer. There's a - California is a sitting duck for 
 All right, east of the Rockies, you're on the air with Michael Lindemann. Hello. Hello there. Going once, twice, three times. Wildcard line, you're on the air. Hello.
 
 [01:54:54] Caller 8 (Bob):  
-All right, this is Bob in Phoenix.
+Hi, this is Bob in Phoenix.
 
 [01:54:56] Art Bell:  
 Hello, Bob.
 
 [01:54:57] Caller 8 (Bob):  
-Seems we had to keep our eye on our public officials, and if they all sudden take off for a coffee break and never come back, they're probably headed for the underground tunnel.
+Seems we ought to keep our eye on our public officials, and if they all of a sudden take off for a coffee break and never come back, they're probably headed for the underground tunnel.
 
 [01:55:05] Michael Lindemann:  
 Well, that's an interesting point. As a matter of fact, there has been a so-called brain drain to some of these underground bases. There's talk, for example, that a lot of these people are being relocated to the center of Australia to a wonderful place known as Alice Springs, and that there is a huge underground facility there, jointly run by several of our agencies and others, some international agencies. That may be the spookiest underground base on the planet, but there is some talk of that. So your idea is a little bit science fictiony, but not totally.
@@ -1233,7 +1232,7 @@ Well, that's an interesting point. As a matter of fact, there has been a so-call
 Any chance that the earthquakes are man-made?
 
 [01:55:40] Michael Lindemann:  
-I have no technological reason to think so. I have heard rumors to that effect. There are certainly people who think so. I have no proof.
+I have no technological reason to think so. I have heard rumors to that effect. There are certain people who think so. I have no proof.
 
 [01:55:50] Art Bell:  
 What do you think about the rain, Michael, and its relationship to earth movements?
@@ -1259,13 +1258,13 @@ But we have to we have to say if, for example, human behavior is contributing as
 All right, Michael. Time is so short. For one, we're going to book you for an entire show shortly.
 
 [01:58:00] Michael Lindemann:  
-Okay, love it.
+Okay, I'd love it.
 
 [01:58:01] Art Bell:  
 Two, I want to give you an opportunity to plug whatever it is you want to plug right now, ISCNI or whatever else you would like to plug. Go right ahead.
 
 [01:58:11] Michael Lindemann:  
-I thank you very much. I would like to just say again to your listeners, ISCNI is the Institute for the Study of Contact with Non-Human Intelligence. It is a new online information service on America Online. I'll give you two ways to reach us if you are already online on the internet or on America Online. Our email address is iscni at aol dot com. That's iscni at aol dot com. Send us an email; we'll send you information by email. Mention the Art Bell Show. Let us know you heard it on Art Bell.
+All right, thank you very much. I would like to just say again to your listeners, ISCNI is the Institute for the Study of Contact with Non-Human Intelligence. It is a new online information service on America Online. I'll give you two ways to reach us if you are already online on the internet or on America Online. Our email address is iscni at aol dot com. That's iscni at aol dot com. Send us an email; we'll send you information by email. Mention the Art Bell Show. Let us know you heard it on Art Bell.
 
 If you don't have a computer and want information, or if you're not online yet, call our eight hundred number. It's 1-800-41-ISCNI. It's 1-800-41-ISCNI. We'll send you information.
 
@@ -1291,7 +1290,7 @@ Thank you, sir.
 It always is a pleasure, and we will have you back again soon. We'll contact you to arrange a date.
 
 [01:59:39] Michael Lindemann:  
-Would appreciate it and look forward to it.
+We'd appreciate it and look forward to it.
 
 Thanks again.
 
@@ -1307,6 +1306,7 @@ What a Dreamland it has been. We'll begin once again next Sunday at 7 o'clock Pa
 [02:00:42] Art Bell (recording):  
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe but don't see. Please join us again next week at this time for Dreamland.
 
+[02:01:16] Art Bell:  
 We have - I guess I will take this time to once again say thank you for all these many, many months of Dreamland. It has been a great pleasure bringing this kind of material to you. It is an alternative kind of radio that you'll not hear anywhere else.
 
 So one more time around the horn here because we're getting so many calls on it right now. I understand with the nature of the program, with regard to Mr. Scallion's appearance. Tapes of the program with Visa or MasterCard may be purchased. 1-800-917-4278. 1-800-917-4278. Once again, on behalf of everybody, and there are many people who bring this program to you, Dreamland. Good night.
