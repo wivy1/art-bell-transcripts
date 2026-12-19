@@ -93,16 +93,16 @@ Cornell University's Laboratory of Ornithology has put the word out through Nort
 [00:18:49] Art Bell:  
 All right, Linda. Thank you very much, and we will of course catch you next Sunday on Dreamland. Well, I've seen a photograph of the birds that she was talking about, and it's really grotesque. These long, curved beaks that are kind of like the only way I could think to describe them is opposite hangnails, long, horribly deformed beaks, and one can only imagine what might be going on to cause that. There's one other little. Well, actually, let me get this in. You're about to hear Brad Steiger, who is a remarkable man, and Brad and I have authored a book together called The Source: Journey Through the Unexplained. The Source is available to you right now. It's going to be actually, I think it's now getting into bookstores nationally. But if you would like an autographed copy of the Source, not one autograph but two, that of Brad Steiger and myself, there is a very, very, very limited window to get hold of one. And I'm going to give you a number now. If you go to a bookstore, you are not going to get an autographed copy. And if you wait, you are not going to get an autographed copy. If you act quickly, as the old saying goes, you will get a dual autographed copy, and they're going to be rare items. So, 24 hours a day, you can call 1-800-864-7991, and you will get an autographed copy. Let me give you that number one more time. 24 hours a day, and by the way, all this comes to a screeching halt as soon as I feel that I can't sign any longer. Brad has a far stronger constitution that way than I do, so my tolerance is rather limited, and the offer is going to be very limited. 1-800-864-7991. The Source. You're going to absolutely love it. Love it. It covers virtually every subject we talk about on this program. All right, we're going to break here at the bottom of the hour, and when we come back, the other half of The Source. That's a little egotistical. And neither one of us are the source. Brad Steiger will be here. I'm Art Bell, and from an area near that special area that pilots call Dreamland, this is Dreamland.
 
-[00:23:02] KOMO announcer:  
+[00:23:02] Unknown Speaker 1 (recording):  
 This is KOMO. KOMO. KOMO. News Talk 1000.
 
-[00:25:31] KOMO announcer:  
+[00:25:31] Unknown Speaker 2 (recording):  
 Join Tony Miner and me for the top news plus traffic and weather every six minutes. That's five to nine weekdays on Seattle's Morning News on KOMO News Talk 1000.
 
 [00:25:59] Eric Heintz:  
 At 7:33, the KOMO 24-hour traffic network reports that accident northbound five at 75th in the South Everett area has been cleared off. However, there's still some residual backup from the accident. Taking a look at the KOMO Weather Center forecast for tonight: showers and breezy. Low is 35 to 40 degrees. Southwest wind 15 to 25 miles per hour.  I'm Eric Heintz with Art Bell on KOMO News Talk 1000.
 
-[00:26:39] KOMO announcer:  
+[00:26:39] Unknown Speaker 3 (recording):  
 This ain't your ordinary radio show. Dreamland with Art Bell on KOMO News Talk 1000.
 
 [00:27:03] Ross Mitchell:  
@@ -386,25 +386,25 @@ There's just one cap, and I hear the music.
 [00:49:25] Art Bell:  
 Yeah, that's it. Hold it right there, Brad. We'll be right back. No, I've never heard that story. Oh my, oh my! Not my kind of house. You know, you can sit here aesthetically listen to something like this. But if you live it, and I've had a couple of things happen to me, it just scares the you know what out of you. This is Dreamland.
 
-[00:49:50] TLC announcer:  
+[00:49:50] Unknown Speaker 4 (recording):  
 Every year on television, TLC's Alien Invasion Week investigates some pretty mysterious things.
 
-[00:49:56] TLC interview clip:  
+[00:49:56] Unknown Speaker 5 (recording):  
 Through the trees was this huge sphere of light.
 
-[00:50:00] TLC promo voice:  
+[00:50:00] Unknown Speaker 6 (recording):  
 Things were just right in front of us.
 
-[00:50:02] TLC announcer:  
+[00:50:02] Unknown Speaker 4 (recording):  
 Often, however, there's a simple explanation. Alien Invasion Week, a TLC television event that separates science from fiction. TLC, alien adventures for your mind. Alien Invasion Week, special event premiering tonight at 8.
 
-[00:50:50] KOMO announcer:  
+[00:50:50] Unknown Speaker 1 (recording):  
 This is KOMO, KOMO, KOMO. News Talk 1000.
 
 [00:51:23] Scoot:  
 This is Scoot on KOMO News Talk 1000. All things that fly, even the birds, are heading to the Puyallup Fairgrounds for the Northwest Aviation Conference and Trade Show. It's February 27 to 28. Doors will open at 9 a.m. on Saturday and 10 a.m. on Sunday. This annual event is free to the public. And join me for Seattle's hottest talk about Seattle's biggest issues weekday mornings, nine to eleven, here on KOMO News Talk 1000.
 
-[00:51:43] KOMO announcer:  
+[00:51:43] Unknown Speaker 7 (recording):  
 Newstalk 1000. KOMO, Seattle. Fisher Broadcasting. The best news. Plus traffic every six minutes in the morning. On KOMO, Newstalk 1000. Seattle's news, traffic and weather station.
 
 [00:52:09] Catherine Smith:  
@@ -428,13 +428,13 @@ His thinking is inconsistent with the governor's belief that we need to enhance 
 [00:53:56] Catherine Smith:  
 Williams had been under fire for his troopers stopping a disproportionate number of black motorists. You're listening to ABC News.
 
-[00:54:03] KOMO announcer:  
+[00:54:03] Unknown Speaker 8 (recording):  
 Best news in the morning. Best talk all day. KOMO News Talk 1000.
 
 [00:54:11] Eric Heintz:  
 Good evening at 8:02. I'm Eric Heintz with our top local story. Stanwood School District employees and district administrators continue to work on a new contract tonight. School bus drivers, cafeteria workers, and custodians walked the picket line Friday after talks broke down. School was canceled Friday when union teachers refused to cross the picket line. Teachers are also meeting tonight to decide if they will repeat the act of solidarity tomorrow if no agreement is reached. The KOMO 24-hour traffic network reports no blocking accidents or stalls in the King, Pierce or Snohomish County areas. And taking a look at the forecast for tonight: showers and breezy, lows 35 to 40 degrees. Wind southwest 15 to 25 miles per hour, and for back to work Monday, showers decreasing and sun breaks possible. Highs 45 to 50 degrees.  Art Bell is next on KOMO News Talk 1000.
 
-[00:58:01] KOMO announcer:  
+[00:58:01] Unknown Speaker 3 (recording):  
 This ain't your ordinary radio show. Dreamland with Art Bell now on KOMO News Talk 1000.
 
 [00:58:09] Ross Mitchell:  
@@ -635,7 +635,7 @@ Now in that hellish place where she saw all those thousands or millions of peopl
 [01:24:41] Eric Heintz:  
 At 8:33, the KOMO 24-hour traffic network reports up in the Everett area northbound I-5 at 185th. There is a car that's been spun around. It's on the left side. It is facing traffic, but it is off to the side of the road, so it's not blocking, but it might cause a distraction. The KOMO Weather Center forecast for tonight: showers and breezy. Low is 35 to 40 degrees. Wind southwest, 15 to 25 miles per hour. For back to work Monday, showers decreasing and sun breaks possible. Highs 45 to 50 degrees.  I'm Eric Heintz with Art Bell on KOMO News Talk 1000.
 
-[01:25:26] KOMO announcer:  
+[01:25:26] Unknown Speaker 3 (recording):  
 This ain't your ordinary radio show. Dreamland with Art Bell on KOMO, News Talk 1000.
 
 [01:25:44] Ross Mitchell:  
@@ -857,10 +857,10 @@ And again, that could certainly because she was only probably sixteen, I would t
 [01:48:24] Art Bell:  
 All right, Brad, hold it right there. We are once again at the top of the hour. Brad Steiger is my guest. Yikes! This is Dreamland.
 
-[01:49:33] KOMO announcer:  
+[01:49:33] Unknown Speaker 9 (recording):  
 When you're waiting in traffic, don't wait for traffic. Reports every six minutes in the morning. Six minutes in the morning. On KOMO News Talk 1000.
 
-[01:50:42] KOMO announcer:  
+[01:50:42] Unknown Speaker 7 (recording):  
 KOMO Seattle. Fisher Broadcasting. The news now on KOMO News Talk 1000, Seattle's news, traffic and weather station.
 
 [01:50:52] Dorothy McIntyre:  
@@ -878,13 +878,13 @@ The council doesn't rejoice in anybody's downfall. However, the council, upon lo
 [01:52:21] Dorothy McIntyre:  
 Reverend Reginald Jackson is executive director of the Black Ministers Council. Something to sing about in Coos Bay, Oregon. Russell Kirk from fifth grade music class wrote and sang a song about the New Carissa, that cargo ship that's been grounded off Coos Bay for weeks. It moved another 35 feet off the shore Sunday as workers continue to try to refloat that ship. You're listening to ABC News.
 
-[01:52:48] KOMO announcer:  
+[01:52:48] Unknown Speaker 10 (recording):  
 KOMO, this is Seattle's new traffic radio station. KOMO.
 
 [01:52:55] Eric Heintz:  
 Good evening at 9:02. I'm Eric Heintz with our top local story. You might not have cared about the NBA lockout, but you might end up paying for lost revenue at the Sonics' home court. The owners of 58 luxury boxes at KeyArena are getting $1.3 million in discounts. All told, the city of Seattle owns $2.5 million out of the $2.9 million lost during the strike. The KOMO 24-hour traffic network report: no blocking accidents or stalls. I-90 Snoqualmie Pass traction tires advised, and US 2 Stevens Pass traction tires are also advised. Check the KOMO Weather Center forecast for tonight: showers and breezy, lows 35 to 40 degrees, wind southwest 15 to 25 miles per hour.  Art Bell is next on KOMO. News Talk 1000.
 
-[01:56:45] KOMO announcer:  
+[01:56:45] Unknown Speaker 3 (recording):  
 This ain't your ordinary radio show. Dreamland with Art Bell. Now on KOMO News Talk 1000.
 
 [01:57:08] Ross Mitchell:  
@@ -1137,13 +1137,13 @@ That would be hell on earth.
 [02:18:47] Art Bell:  
 All right, stay right where you are. Again, we'll be right back from an area near Dreamland. This is Dreamland.
 
-[02:19:21] KOMO announcer:  
+[02:19:21] Unknown Speaker 11 (recording):  
 Ernie Brown, weekday afternoon, three till six on KOMO News Talk 1000, Seattle's news, traffic and weather station.
 
 [02:23:26] Eric Heintz:  
 At 9:33, the KOMO 24-hour traffic network reports northbound 405 just past 167. There's a disabled vehicle taking up the right lane. For heading over the passes, I-90 Snoqualmie traction tires advised, and US-2 Stevens Pass traction tires are also advised. The KOMO Weather Center forecast for tonight: showers and breezy, lows 35 to 40 degrees, wind southwest 15 to 25 miles per hour.  I'm Eric Heintz with Art Bell on KOMO News Talk 1000.
 
-[02:24:05] KOMO announcer:  
+[02:24:05] Unknown Speaker 12 (recording):  
 The opinions expressed by the participants of this show do not constitute station editorials and do not necessarily reflect the opinions of the staff, advertisers, management, or ownership of KOMO Radio. Nor are the views restricted in any way.
 
 [02:24:25] Ross Mitchell:  

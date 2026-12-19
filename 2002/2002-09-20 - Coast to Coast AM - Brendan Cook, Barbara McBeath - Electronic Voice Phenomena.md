@@ -985,13 +985,13 @@ Yeah, just not to treat it any differently than a living person. So some of thes
 [01:07:49] Art Bell:  
 Well, all right, good enough. Here it comes. Let's all listen very carefully. Here we go.
 
-[01:07:53] Funeral Director (recording):  
+[01:07:53] Unknown Speaker 1 (recording):  
 You can go to play in Derek's room, okay? Go ahead, go play.
 
 [01:07:58] Art Bell:  
 Oh wow. Okay. Okay. Oh, that was clearly, clearly, clearly a child, and clearly responding to a contemporary offer. You know, go play. Listen. Oh man, this is one of the better ones. Listen to this again.
 
-[01:08:15] Funeral Director (recording):  
+[01:08:15] Unknown Speaker 1 (recording):  
 Go to play in Derek's room, okay? Go ahead, go play.
 
 [01:08:27] Art Bell:  
@@ -1006,7 +1006,7 @@ In fact, there's some automated toys that, when the son hasn't been home, that'l
 [01:09:16] Art Bell:  
 Ah, one more time. I have got to hear this one more time. You see, I don't hear these folks purposely until the show. I don't want to hear them because I want to react the way I think the audience might be reacting. This one really grabs me.
 
-[01:09:32] Funeral Director (recording):  
+[01:09:32] Unknown Speaker 1 (recording):  
 You can go to play in Derek's room, okay? Go ahead, go play.
 
 [01:09:36] EVP recording:  
@@ -1057,7 +1057,7 @@ And so you're going to hear the owner, and he's referring to his wife. He'll say
 [01:12:53] Art Bell:  
 All right, let's see what we hear. Here it comes.
 
-[01:12:56] Funeral Director (recording):  
+[01:12:56] Unknown Speaker 1 (recording):  
 Did you hug her last night?
 
 [01:12:58] EVP recording:  
@@ -1066,7 +1066,7 @@ Just be okay. Just be okay. Just be okay.
 [01:13:07] Art Bell:  
 Oh, oh boy, is that clear? I think it be okay is what it sounds like. I want to again. I've got to hear it. Here we go.
 
-[01:13:16] Funeral Director (recording):  
+[01:13:16] Unknown Speaker 1 (recording):  
 Did you hug her last night?
 
 [01:13:19] EVP recording:  
@@ -1090,7 +1090,7 @@ But you know you're definitely correct, especially with the digital recorder. It
 [01:14:33] Art Bell:  
 Well, it's a big leap for the GIS to be moving into this, obviously, and for the program here because it's the clarity is just. I mean, it's absolutely astounding. One last time for my benefit.
 
-[01:14:48] Funeral Director (recording):  
+[01:14:48] Unknown Speaker 1 (recording):  
 Did you hug her last night?
 
 [01:14:58] Art Bell:  
@@ -1120,7 +1120,7 @@ The homeowner, yes, that's correct. And right after that, you hear a child say, 
 [01:15:56] Art Bell:  
 Here it comes.
 
-[01:15:58] Funeral Director (recording):  
+[01:15:58] Unknown Speaker 1 (recording):  
 Hey, buddy.
 
 [01:16:03] EVP recording:  
@@ -1135,7 +1135,7 @@ Okay.
 [01:16:17] Art Bell:  
 Okay. Oh God! I'm telling you, these are too much. These really are too much. These are the wildest ones you've ever come to me with yet. We're going to do this one more time. And there's a pause. There's a pause in that child's voice. That's kind of creepy. It's kind of like a conclusive thing for the child. Good. Then good. Listen very carefully. One more time.
 
-[01:16:50] Funeral Director (recording):  
+[01:16:50] Unknown Speaker 1 (recording):  
 Hey, buddy.
 
 [01:16:53] EVP recording:  
@@ -1156,7 +1156,7 @@ You can't imitate it.
 [01:17:41] Art Bell:  
 There's that change in. Well, you're right. You can't imitate that, can you? No. That's a. Oh man.
 
-[01:17:47] Funeral Director (recording):  
+[01:17:47] Unknown Speaker 1 (recording):  
 Hey, buddy.
 
 [01:17:49] EVP recording:  
@@ -1297,7 +1297,7 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 [01:25:27] Art Bell:  
 Oh, you know I do this kind of material, and I've done it for years and years and years. And every now and then, there's something that's too much for me. Once upon a time, when you were nine, that last EVP is haunting me, and I'm not exactly sure why. I think it has to do with the obvious intonation, and it's clear enough, you know, that you can hear that child's voice pause in between words, meditate almost, and then add an intonation that makes it so unbearably dramatic if you listen very closely. And you know, the man in the house says, "Here, buddy," as though he's talking to a child, and just listen, just listen.
 
-[01:26:15] Funeral Director (recording):  
+[01:26:15] Unknown Speaker 1 (recording):  
 Here, buddy.
 
 [01:26:21] EVP recording:  
@@ -1438,7 +1438,7 @@ Ah, okay. Here we go.
 [01:35:01] EVP recording:  
 Yeah.
 
-[01:35:01] Funeral Director (recording):  
+[01:35:01] Unknown Speaker 1 (recording):  
 Now you've been recording for the voices?
 
 [01:35:04] Brendan Cook (recording):  
@@ -1477,7 +1477,7 @@ On this one, you'll hear the homeowner say, "Oh, really," and you'll hear this v
 [01:37:35] Art Bell:  
 Ah, and here we go.
 
-[01:37:37] Funeral Director (recording):  
+[01:37:37] Unknown Speaker 1 (recording):  
 Oh really?
 
 [01:37:38] EVP recording:  
@@ -1630,7 +1630,7 @@ Oh really? All right. Let's take a listen.
 [01:47:11] EVP recording:  
 Hey.
 
-[01:47:12] Funeral Director's Wife (recording):  
+[01:47:12] Unknown Speaker 2 (recording):  
 What's your mom and dad's name?
 
 [01:47:22] Art Bell:  
@@ -1639,7 +1639,7 @@ All right, so here's the wife of this poor man who's had this follow him home pa
 [01:47:35] EVP recording:  
 Thanks, Brendan.
 
-[01:47:36] Funeral Director's Wife (recording):  
+[01:47:36] Unknown Speaker 2 (recording):  
 What's your mom and dad's name?
 
 [01:47:45] Art Bell:  
@@ -1660,7 +1660,7 @@ Let me do that again.
 [01:48:09] EVP recording:  
 Okay.
 
-[01:48:10] Funeral Director's Wife (recording):  
+[01:48:10] Unknown Speaker 2 (recording):  
 What's your mom and dad's name?
 
 [01:48:11] Art Bell:  
@@ -1669,7 +1669,7 @@ Oh yeah. Okay, no no no. Listen to the very beginning. You can hear the child's 
 [01:48:19] EVP recording:  
 Okay.
 
-[01:48:19] Funeral Director's Wife (recording):  
+[01:48:19] Unknown Speaker 2 (recording):  
 What's your mom and dad's name?
 
 [01:48:21] EVP recording:  
@@ -1852,13 +1852,13 @@ This was recorded up in Idaho at an old school that's now a museum, and you'll h
 [01:54:16] Art Bell:  
 Get out, get oh really get out. All right, let's listen.
 
-[01:54:21] Guide (recording):  
+[01:54:21] Unknown Speaker 3 (recording):  
 There's a lot of neat history behind the building.
 
 [01:54:37] Art Bell:  
 Yeah, it said get out. That's not good. Let's hear it one more time. And it was sort of a if you listened to the again the intonation, it's a kind of a real get out, you know, like you get the hell out of here kind of get out.
 
-[01:54:56] Guide (recording):  
+[01:54:56] Unknown Speaker 3 (recording):  
 There's a lot of neat history behind the building.
 
 [01:55:00] EVP recording:  
@@ -2512,7 +2512,7 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 [02:25:52] Art Bell:  
 Ever noticed I pick a lot of Doors music for programs like this? Have you ever noticed? Remember that story about Paris that I told you about? Paris. My wife and I went to visit a cemetery. Well, you might be interested to know the cemetery we went to, and we went way out of our way in suburban Paris to go there. It was eerie, a very very old cemetery. Was the cemetery where Jim Morrison was buried? We actually went to visit that cemetery to visit the gravesite of Jim Morrison, which in fact we did. All right, I said I would very quickly identify the one that totally freaks me out, and I'm going to do it again right now. Okay, it's number 4 that got me and gets me, and always will get me, I guess. There's something about it. This was recorded digitally. It's very clear. It's clearly, obviously a child, and this child is in a moment of internal reflection, and you can hear it in the voice, because the child says, you know, the man of the house says, "Here, buddy," putting a toy down, and the child clearly says, "I see, good." And there's a pause, and that's the reflective, thoughtful moment that just grabbed me by the privates and shook me around for a while here when I heard it, and then says, "Good again." Listen, listen very closely to the intonation.
 
-[02:27:30] Funeral Director (recording):  
+[02:27:30] Unknown Speaker 1 (recording):  
 Hey, buddy.
 
 [02:27:34] EVP recording:  
