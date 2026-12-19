@@ -1064,7 +1064,7 @@ They're first recorded a little over 100 years ago, 1898, in just south of Denve
 Hertz, yeah.
 
 [01:38:56] Gregg Braden:  
-And we believe that was a constant up until the mid-'80s is when we began seeing it change. Independent researchers globally now have documented 7.8 to 8, 8.23, 8.6 up to 9 hertz that I've seen personally. Some researchers have recorded higher readings. I have not seen that, so I can't substantiate that.
+And we believe that was a constant up until the mid-'80s is when we began seeing it change. Independent researchers globally now have documented 7.8 to 8, 8.23, 8.6 all the way up to 9 hertz that I've seen personally. Some researchers have recorded higher readings. I have not seen that, so I can't substantiate that.
 
 [01:39:19] Art Bell:  
 But even 7.8 to 9 hertz is a relatively large movement, indeed, in that short period of time.
@@ -1652,7 +1652,7 @@ But that's not what bothers me. I had to live like seven years without electrici
 That's interesting.
 
 [02:22:00] Caller 7 (Lady of Knik):  
-And it'll hold it and then it'll fluctuate it back up, and then it'll pull it back down and hold it. And I have been noting noticing this periodically, you know. And I also there don't seem to be as much northern borealis as are usually as either, you know.
+And it'll hold it and then it'll fluctuate it back up, and then it'll pull it back down and hold it. And I have been noting noticing this periodically, you know. And I also noticed there don't seem to be as much northern borealis as are usually as either, you know.
 
 [02:22:17] Gregg Braden:  
 So is the question what might be the cause of that?

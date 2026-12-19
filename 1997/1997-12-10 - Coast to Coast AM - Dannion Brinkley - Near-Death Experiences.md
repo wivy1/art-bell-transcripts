@@ -149,7 +149,7 @@ Actually, let me tell you something. I know a little bit about thunderstorms, Da
 Great time to tell me, Art.
 
 [00:16:27] Art Bell:  
-Well, that is true.
+Well, that is true. That is true.
 
 [00:16:29] Dannion Brinkley:  
 And listen, no crap, Sherlock.
@@ -1134,7 +1134,7 @@ Sounds like you're doing well this evening. After you've gone through something 
 Hope. It's not to yell at me about their book.
 
 [01:57:02] Art Bell:  
-Yeah, look. While we're at it, and before we begin, there are you calculate now there were thousands of books that.
+Yeah, look. While we're at it, and before we begin, there are you calculate now there were thousands of books that fell through.
 
 [01:57:09] Dannion Brinkley:  
 Oh yeah, thousands,

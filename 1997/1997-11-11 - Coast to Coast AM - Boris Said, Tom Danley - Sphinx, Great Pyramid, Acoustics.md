@@ -302,7 +302,7 @@ The strongest resonance would be somewhere around the lowest note on a pipe orga
 Now, how is that possible?
 
 [00:33:44] Tom Danley:  
-A mathematical model of the rough structure of the pyramid and treating it as simply as possible acoustically, and saying that the air shafts and the room itself were similar to blowing across the neck of a pop bottle, which is called a Helmholtz resonance. And if you what started me thinking about that was a movie clip that Boris sent me that shows the clouds and things blowing around the outside of the pyramid. So you certainly have a reasonable source with the wind, and the dimensions of everything involved are such that the frequencies that would be produced are right in the same range of what we found. In fact,
+Well, I made a mathematical model of the rough structure of the pyramid and treating it as simply as possible acoustically, and saying that the air shafts and the room itself were similar to blowing across the neck of a pop bottle, which is called a Helmholtz resonance. And if you what started me thinking about that was a movie clip that Boris sent me that shows the clouds and things blowing around the outside of the pyramid. So you certainly have a reasonable source of excitation with the wind, and the dimensions of everything involved are such that the frequencies that would be produced are right in the same range of what we found. In fact,
 
 [00:34:44] Art Bell:  
 Where are these openings to the outside? Because when I was in the King's Chamber, I saw no opening.
@@ -443,22 +443,22 @@ And when the two mixed together, they cancel each other out. There are a number 
 All right, my question would be this: Let's say that you successfully canceled the sound of a jet engine, just for the sake of the discussion. There would then be two opposite sounds, 180 degrees out of phase with each other. You hear the end result is you would hear nothing, but would you still be aware of the presence of the sound? I'm not sure I'm asking this properly, but the sound would still be there. It simply would be canceled. So if it were many many decibels, would your ears still be subject to that pressure?
 
 [00:50:40] Tom Danley:  
-No, actually, what really what you're doing when you cancel the sound is you erase the pressure part of it. The difficulty though is that well, in the case of an airplane flying by, the closer to the source cancellation signal. The more effective you are at canceling the signal over the entire area. Right. If you had, let's say, a microphone on a pole in your backyard and a speaker system to do the job, you could cancel some of the sound locally. In other words, in your yard, as the plane flew over. But
+No, actually, what really what you're doing when you cancel the sound is you erase the pressure part of it. The difficulty though is that well, in the case of an airplane flying by, the closer to the source you can place your cancellation signal, the more effective you are at canceling the signal over the entire area. Right. If you had, let's say, a microphone on a pole in your backyard and a speaker system to do the job, you could cancel some of the sound locally. In other words, in your yard, as the plane flew over. But
 
 [00:51:29] Art Bell:  
 Interesting.
 
 [00:51:29] Tom Danley:  
-That's a that would be for fairly low frequencies where the dimensions of the wavelengths are
+That's a that would be for fairly low frequencies where the dimensions of the wavelengths are large.
 
 [00:51:37] Art Bell:  
-Large. All right. Now back to the King's Chamber at Giza. Tom, what do you think the purpose of that pyramid was or is? Surely we have not found pharaohs or people buried there.
+All right. Now back to the King's Chamber at Giza. Tom, what do you think the purpose of that pyramid was or is? Surely we have not found pharaohs or people buried there.
 
 [00:51:58] Tom Danley:  
 No, that's true. I don't know if I don't have my own theory. That's for sure. But what I can say, after actually being there and going in a number of the places that we went to, that I went to with Boris, a couple things strike me. That for one thing, the Egyptians were very skilled at building tunnels and caves underground. We went in one that was over a hundred feet deep and had several different levels. And the pyramid also has several underground passages that appear to come up underneath the structure itself. They're all blocked off now, but given the ease with which they were tunneling, it's very easy to imagine that there was an underground access to the inside of the pyramid. That would be one observation. The other thing is that a lot of the theories are about the pyramid that it wasn't a tomb, and certainly the fact that they never found any mummies or anything else that directly pointed to that sort of supports that. If the pyramid were constructed to be a temple or a site of a ritual, then you have a whole different scenario possible that the sound part of the system was intentional and was designed into it.
 
 [00:53:50] Art Bell:  
-Actually designed to produce an altered state. All right. Then a next obvious question, you duplicate the acoustic properties of the pyramid, for example, on a CD or with some sort of computer-generated sound? Return to a sound you would make. I'm asking, in some way, would it be possible to come up with something that would duplicate the altered state produced by being actually being there?
+Actually designed to produce an altered state. All right. Then a next obvious question, Tom, is: couldn't you duplicate the acoustic properties of the pyramid, for example, on a CD or with some sort of computer-generated sound? Return to a sound you would make. I'm asking, in some way, would it be possible to come up with something that would duplicate the altered state produced by being actually being there?
 
 [00:54:33] Tom Danley:  
 At least to some approximation, you could. Yeah, the one of the things that's completely unique about the pyramid acoustically, though, is you have a situation where you have a structure that is about as rigid as it's possible to make. Yeah. I mean, if you think of hundreds of feet of stone all around you, that is a fairly solid object. And so, obviously, that circumstance you wouldn't run into in a normal house or even one made of bricks.

@@ -1190,7 +1190,7 @@ This is Dell. I'm in Waikiki. This is KHVH. 830 on the dial.
 Waikiki. Yeah. The active hotspot Hawaiian Islands.
 
 [01:35:06] Caller 3 (Dell):  
-Yes. Hotspot of the planet.
+Yes. That's it. Hotspot of the planet.
 
 [01:35:08] Art Bell:  
 Yes, sir.
