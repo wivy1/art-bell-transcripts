@@ -1885,8 +1885,11 @@ Yes, sir.
 [02:22:10] Art Bell:  
 Thank you, my friend from Australia. You know, let me give out my international number. I never do that. You can call us. In fact, we would be thrilled if you would call us from any part of the world. We have a toll free line. That means it doesn't cost you any money to call us. And I'm about to tell you how to do it. So get a piece of paper, will you? And write this down. I don't care where you are in the world. You can call this program toll free. Toll free, just like he did from Australia. Here's how you do it: you call your local operator, and you ask for the AT&T operator. The AT&T operator, and then you ask her to call 800-893-0903. It's the easiest way to do it. I mean, you can do it with country codes, but it's more complicated. So call the AT&T operator and tell her you want to call America toll-free, and the number is 800-893-0903. On my, On my international line, you're on the air.
 
+[02:23:35] Art Bell:  
+Hi.
+
 [02:23:35] Caller 14 (Alex):  
-Hi. Hi. My name is Alex. I'm from Ottawa, Ontario, Canada.
+Hi. My name is Alex. I'm from Ottawa, Ontario, Canada.
 
 [02:23:38] Art Bell:  
 Hello, Alex.

@@ -2030,7 +2030,13 @@ Yeah.
 All right. East of the Rockies, you're on the air with Eric Burdon. Good morning.
 
 [02:31:45] Caller 16:  
-Hello. Hello. Oh, hi.
+Hello.
+
+[02:31:45] Art Bell:  
+Hello.
+
+[02:31:46] Caller 16:  
+Oh, hi.
 
 [02:31:46] Art Bell:  
 Hi! Where are you?

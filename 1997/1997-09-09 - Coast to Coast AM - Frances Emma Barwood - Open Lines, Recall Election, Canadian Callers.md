@@ -1052,7 +1052,19 @@ I'm sorry, I'll wait until you reopen.
 All right, thank you. We'll do that next hour. We're holding the east and west of the Rockies line for Canada. West of the Rockies, you're on the air. Hi.
 
 [01:35:42] Caller 16 (Bob):  
-Hello. Hello. Hi, Art. Hi. Really enjoy your show. Calling from Vancouver, Vancouver. My name's Bob.
+Hello. Hello. Hi, Art.
+
+[01:35:44] Art Bell:  
+Hi.
+
+[01:35:44] Caller 16 (Bob):  
+Really enjoy your show. Calling from Vancouver.
+
+[01:35:47] Art Bell:  
+Vancouver.
+
+[01:35:48] Caller 16 (Bob):  
+My name's Bob.
 
 [01:35:49] Art Bell:  
 Yes, sir.

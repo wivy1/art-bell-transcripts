@@ -2128,8 +2128,17 @@ Sure enough.
 [02:47:24] Art Bell:  
 Good to hear. Obviously, Richard got a lot more coverage than he thought he got, or we thought he got. I mean, I've seen articles here now on AP and all kinds of articles, and apparently worldwide coverage. So this ball game is not over yet, folks. I'm glad that we were able to bring you this substantial update tonight. Very pleased indeed to have been able to do that. West of the Rockies, you're on the air.
 
+[02:47:50] Art Bell:  
+Hi.
+
 [02:47:51] Caller 20 (John):  
-Hi. Hi, Art. This is John in Pasadena, California, KABC country. Hi, John. I need to find out something real quick from you. Sure. I'm what what you would call an American native. What I call an American Indian.
+Hi, Art. This is John in Pasadena, California, KABC country.
+
+[02:47:55] Art Bell:  
+Hi, John.
+
+[02:47:56] Caller 20 (John):  
+I need to find out something real quick from you. Sure. I'm what what you would call an American native. What I call an American Indian.
 
 [02:48:06] Art Bell:  
 All right.
