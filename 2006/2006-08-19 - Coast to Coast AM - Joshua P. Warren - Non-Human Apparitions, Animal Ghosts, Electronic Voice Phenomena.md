@@ -879,7 +879,7 @@ Hi. How you doing? This is Dean out of Mesa, Arizona.
 Yes.
 
 [02:09:29] Caller 14 (Dean):  
-I was doing EVP of my own, and my I had a spike meter on there, and anyway it went up to a three, and a few seconds later it jumped up to a ten. I couldn't really make out what it was saying, but right after that happened, I had a cat at the foot of my bed, and I looked up. The cat looked up at the ceiling and jumped off the bed and ran. I looked up, and I could see like a black cloud hovering above my bed. Do you have any idea what that could have been?
+I was doing an EVP of my own, and my I had a spike meter on there, and anyway it went up to a three, and a few seconds later it jumped up to a ten. I couldn't really make out what it was saying, but right after that happened, I had a cat at the foot of my bed, and I looked up. The cat looked up at the ceiling and jumped off the bed and ran. I looked up, and I could see like a black cloud hovering above my bed. Do you have any idea what that could have been?
 
 [02:10:04] Joshua P. Warren:  
 So you saw the cat first, Dean, and then you saw the black cloud afterwards. Is that right?

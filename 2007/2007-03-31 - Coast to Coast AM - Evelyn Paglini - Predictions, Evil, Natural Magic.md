@@ -1719,13 +1719,13 @@ I feel like I may have come to the end of a destined journey that I've been on f
 Yes, absolutely. And you probably are a sensitive, and there may be the spirit of a young child that is reached out to you, and is causing you to come there and to help them cross over and to fight that which is holding them there, which may be a negative evil or force.
 
 [02:23:49] Caller 25 (Kelly):  
-I can't even tell you how many things have been screaming at me throughout the day, right up until I had to call three different times, got through, and was cut off. You know those three times and just I couldn't even believe I got through again. And I'm talking to you without the phone going.
+I can't even tell you how many things have been screaming at me throughout the day, right up until I had to call three different times, got through, and was cut off. You know those three times and just I couldn't even believe I got through again. And I'm talking to you without the phone going down.
 
 [02:24:04] Evelyn Paglini:  
 It was supposed to be.
 
 [02:24:06] Caller 25 (Kelly):  
-I know it.
+I know it was.
 
 [02:24:06] Evelyn Paglini:  
 You are a spiritual warrior. You're being called to perform a function for those discarnate entities that need to be released.

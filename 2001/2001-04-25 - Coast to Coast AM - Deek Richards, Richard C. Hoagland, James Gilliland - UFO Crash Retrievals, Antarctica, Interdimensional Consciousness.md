@@ -2492,7 +2492,10 @@ Dr. Greer also feels that he can communicate with these beings and cause contact
 Exactly.
 
 [01:59:37] Art Bell:  
-And they've got quite a few records of it. All right, I'm going to play this sound. I'm dying to hear it. So let's play the sound, and we'll be right back. Here it is, whatever it is. Holy smokes! Holy smokes! You're saying that it was delivering that sound from 2,000 feet up?
+And they've got quite a few records of it. All right, I'm going to play this sound. I'm dying to hear it. So let's play the sound, and we'll be right back. Here it is, whatever it is.
+
+[02:00:20] Art Bell:  
+Holy smokes! Holy smokes! You're saying that it was delivering that sound from 2,000 feet up?
 
 [02:00:32] James Gilliland:  
 Exactly, right to the camcorder. They have-

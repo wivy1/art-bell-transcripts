@@ -3407,7 +3407,7 @@ My golly, I ever get that way, I definitely will.
 I'm always open for a free lunch.
 
 [03:04:35] Caller 14:  
-I'd buy you a good supper. It's been a pleasure to meet you to talk to you. Really would. We lose you here at 5:30, so-
+I'd buy you a good supper. It would be an honor and a pleasure to meet you and talk to you, it really would. We lose you here at 5:30, so-
 
 [03:04:44] Art Bell:  
 Right.

@@ -2052,7 +2052,7 @@ So there'll be more.
 There will be more, and I'm always behind the curve, but I'm running as fast as I can. So I don't imagine I'm going to run out of good material for quite a while yet, some number of months. However, if there is no response made at this point, I think it may be prudent for me to put packages of this information and all the linkages and references together, and perhaps send them to some congressman to see if we can get some interest up to get some sort of a response.
 
 [02:51:20] Art Bell:  
-Certainly wish you luck, Sir Charles. And again, thank you for being here tonight. And as you mentioned, we have material for any number of future shows. Thank you, my friend.
+Well, I certainly wish you luck, Sir Charles. And again, thank you for being here tonight. And as you mentioned, we have material for any number of future shows. Thank you, my friend.
 
 [02:51:31] Charles Shults III:  
 Certainly, and you're welcome.

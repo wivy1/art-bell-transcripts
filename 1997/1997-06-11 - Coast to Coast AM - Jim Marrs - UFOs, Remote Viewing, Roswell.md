@@ -995,7 +995,7 @@ And some of them so deep and dark that you know, even the guy in the desk next t
 It's not even real possible to follow the money. You know, they say follow the money, but the money is so black, so dark.
 
 [01:48:46] Jim Marrs:  
-You can't follow it. In my book, Alien Agenda, I point out that just last year, the GAO reported that the NRO, which is the National Reconnaissance Office, one of these secret intelligence outfits, lost $12 billion. They just lost it. We don't know where it went. And they, and the New York Times in reporting this said that's due to the intense secrecy. That safes, and they, you know, different offices use different accounting principles, and they just didn't know where the money went.
+You can't follow it. In my book, Alien Agenda, I point out that just last year, the GAO reported that the NRO, which is the National Reconnaissance Office, one of these secret intelligence outfits, lost $12 billion. They just lost it. We don't know where it went. And they, and the New York Times in reporting this said that's due to the intense secrecy, that it's like safe within safe, and they, you know, different offices use different accounting principles, and they just didn't know where the money went.
 
 [01:49:19] Art Bell:  
 Well, how'd you like to be the poor slob who had to go before some sort of senatorial or congressional committee and say, explain how you lost $12 billion?
