@@ -37,13 +37,13 @@ And what do you think it was?
 I think I think it's one of the it's literally the the sixth sense I think we have is when we're a small child and we're uninhibited by so many of the societies.
 
 [00:24:37] Art Bell:  
-Yeah, I hear you. In other words, we we without having yet had our minds shaped and filtered by the media, TV, and all the rest of it, we're open to all of that until the door slams shut.
+Yeah, I hear you. In other words, we we without having yet had our minds shaped and filtered by the media, TV, and all the rest of it, we're open to all of that until the door slammed shut.
 
 [00:24:50] Caller 1 (Dean):  
 Exactly.
 
 [00:24:51] Caller 1 (Dean):  
-And I tell you what, then after that, it was almost it was an amazing thing. I went to kindergarten, and I'm sitting there. I can remember sitting in kindergarten on a swing set. I'm five years old, still haven't gone to the TV route yet. In a private kindergarten, of all the things, but I'm off in a little corner, just swinging away, and I don't hear the bell. Right, I'm kind of off my little world, and I remember suddenly stopping and realizing there is nobody out there, and it's just literally dead silent. It went from like 500 kids to zero, just me. And I can remember the stillness being so just. It was like almost like silence truly has a sound. I remember looking up in the sky, and literally in the same color, in the transparency, I am then given a almost a short movie on on a cloud, and it looks like the back scene of a back alley, or like a 1920s scene, and I remember as a child just being stunned by watching this, and thinking, "What am I watching?" Because it was almost like watching a, almost like a 1920s back alley of what life was like out there, and all of a sudden, bam, it was gone. And I was thinking, "Okay, this was strange."
+And I'll tell you what, then after that, it was almost it was an amazing thing. I went to kindergarten, and I'm sitting there. I can remember sitting in kindergarten on a swing set. I'm five years old, still haven't gone to the TV route yet. In a private kindergarten, of all the things, but I'm off in a little corner, just swinging away, and I don't hear the bell. Right, I'm kind of off my little world, and I remember suddenly stopping and realizing there is nobody out there, and it's just literally dead silent. It went from like 500 kids to zero, just me. And I can remember the stillness being so just. It was like almost like silence truly has a sound. I remember looking up in the sky, and literally in the same color, in the transparency, I am then given a almost a short movie on on a cloud, and it looks like the back scene of a back alley, or like a 1920s scene, and I remember as a child just being stunned by watching this, and thinking, "What am I watching?" Because it was almost like watching a, almost like a 1920s back alley of what life was like out there, and all of a sudden, bam, it was gone. And I was thinking, "Okay, this was strange."
 
 [00:25:47] Art Bell:  
 Like some some sort of time slip or something.
@@ -190,7 +190,7 @@ Really?
 And that worked.
 
 [00:31:20] Caller 2 (Mary Ann):  
-Well, many times it would. My sister also had the same thing happen when she would stay in the back room, and she said something to grab her and get into bed. I said, "Yes, it happens to me too."
+Well, many times it would. My sister also had the same thing happen when she would stay in the back room, and she said something to grab her and get into bed. And I said, "Yes, it happens to me too."
 
 [00:31:34] Art Bell:  
 Oh, bad!
@@ -286,7 +286,7 @@ No idea. No idea at all.
 Wasn't part of your family.
 
 [00:34:50] Caller 2 (Mary Ann):  
-No, no, because I was the estate.
+No, no, because I was asked that.
 
 [00:34:52] Art Bell:  
 Did your father look like that when he was young?
@@ -514,7 +514,7 @@ Oh, many years.
 What do you think? What do you What do you think?
 
 [00:49:00] Caller 4 (Letty):  
-To be honest, I don't know. I do not know. My mother and I, obviously, years later, we've talked about this, and there were several weird occurrences around that. At the same time that I woke with a start, she woke with a start, and she was maybe 15 miles away, and you know, just feeling kind of sick to her stomach, knowing something was wrong. All right, you know,
+To be honest, I don't know. I do not know. My mother and I, obviously, years later, we've talked about this, and there were several weird occurrences around that. At the same time that I woke up with a start, she woke with a start, and she was maybe 15 miles away, and you know, just feeling kind of sick to her stomach, knowing something was wrong. All right, you know,
 
 [00:49:19] Art Bell:  
 I, as I'm trying to consider the prospect of spirits beyond life, I absolutely understand that a human mind, mind-we have very complex minds-and it may well be that when somebody close to you dies, there's a blast of energy that-and-and because we hear all these stories of people who literally feel it when somebody close to them dies, or know it in some way. But when you add the dimension of a phone ringing and somebody telling you that your father has been shot and is dead,
@@ -612,7 +612,7 @@ You'd run the other way.
 Can you afford to hang on a line through the break?
 
 [00:52:37] Caller 5 (George):  
-Sure can, no problem.
+I sure can, no problem.
 
 [00:52:38] Art Bell:  
 All right, then please do that. So for the guy with the boots, oh boots, I couldn't resist. Sorry.
@@ -690,7 +690,7 @@ I got a couple of pretty weird ones.
 Well, give me your best shot.
 
 [00:56:38] Caller 6 (Tony):  
-Well, they're both pretty good. I don't know which one. I'll give you. It was probably about 1965, and my brother and I both were real Beatles freaks, and I had this portable record player, stereo.
+Oh, they're both pretty good. I don't know which one. I'll give you. It was probably about 1965, and my brother and I both were real Beatles freaks, and I had this portable record player, stereo.
 
 [00:56:54] Art Bell:  
 Right.

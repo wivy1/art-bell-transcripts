@@ -43,7 +43,7 @@ When I was in Egypt, I first met with Doctor Zahi Hawass. Doctor Hawass is the d
 Now I'm going to let you hear a couple of things. It's really a shame, and I only very occasionally wish I had television because I have video to go with what you're about to hear. What I did was dub the following down from my video camcorder. So let me sort of give you an idea of what you're going to hear. The first is yesterday. You may recall I told you there was a five-ton piece of granite that I saw one man, one man with a sledgehammer, break very precisely in half. I mean it was unbelievable. A guy took a sledgehammer and went to work on a five-ton piece of a granite, pure granite, and split that sucker right in half, like he had, you know, like a knife going through butter. It was amazing. Now I've got the audio from that, and then Zahi comments afterwards. You guys, listen, you know, listen very carefully. But here is just a few days ago, in Egypt. Here's a man going to work on a five-ton piece of granite. Listen carefully to the following. Oh my gosh. He's pounding away on that granite. I didn't think he was going to do it. He's getting ready to split that. Then you'll hear Zahi Hawass.
 
 [00:37:13] Zahi Hawass (recording):  
-Wow! Wow! That's exactly what I want to show to you. Wow! People always say how the Egyptians can cut stone.
+Wow! Wow! That's exactly what I want to show to you. Wow! People always say how the Egyptians can cut stones.
 
 [00:37:27] Art Bell (recording):  
 Yes.
@@ -56,11 +56,14 @@ All right, there was the first segment I wanted to play you. Now, obviously the 
 
 Now, what I'm going to play for you when we come back from the break is the actual trek that we were making up the Great Pyramid. Now, what I am going to play for you, you're going to have to listen very carefully because it was a noisy environment. I went up inside the Great Pyramid, the Great Pyramid, going up to the King's Chamber where the sarcophagus is, the one I actually laid down in. That's a whole other story. But on the way up, it's a very long, hot, difficult trek with a lot of people. Zahi Hawass, the director of the Antiquities at Giza, was directly ahead of me, and I don't think he knew that I had the camcorder running. Now I was huffing and puffing, and you will hear me very much out of breath, along with everybody else that was making the climb. But Zahi is directly in front of me, and Zahi, when I first met him, of course, was an extremely cordial, extremely seemingly open man, a very even-tempered man, I might add, very even-tempered. You know, when I was in his office, it was all smiles, and he was just glad handing me, and seemed to be a very, very nice man. But I had the camcorder running as we were making the climb up inside the Great Pyramid to the King's Chamber, and you will hear Zahi if you listen very carefully. You will hear him saying things to the tourists that were in front of us, like "I am the director of Antiquities here. I'm the director of this whole place. Move, move." So listen very carefully and see if you're able to hear that. It comes now. This is again as we were climbing the Great Pyramid.
 
+[00:40:40] Zahi Hawass (recording):  
+I'm the director of this.
+
 [00:41:22] Art Bell:  
-Anyway, that was it. That was Zahi directly in front of me, and you could hear me huffing and puffing. That was a real, a very serious climb. But as Zahi climbed in front of me, he was getting very annoyed, very annoyed with the people in front of him. So I thought I would play that little audio clip, and here is one more. This particular clip, again with everybody huffing and puffing as we're marching all over the place, is right at the side of the Sphinx. At the side of the Sphinx, there is a large hole, which has gone down X number of meters that Bauval and Hancock. In fact, you will hear Zahi mention Bauval and Hancock, who think that Zahi is hiding something, and he mentions Bauval and Hancock, and this claim says there's absolutely, absolutely nothing down here. So here's that audio clip.
+Well, anyway, that was it. That was Zahi directly in front of me, and you could hear me huffing and puffing. That was a real, a very serious climb. But as Zahi climbed in front of me, he was getting very annoyed, very annoyed with the people in front of him. So I thought I would play that little audio clip, and here is one more. This particular clip, again with everybody huffing and puffing as we're marching all over the place, is right at the side of the Sphinx. At the side of the Sphinx, there is a large hole, which has gone down X number of meters that Bauval and Hancock. In fact, you will hear Zahi mention Bauval and Hancock, who think that Zahi is hiding something, and he mentions Bauval and Hancock, and this claim says there's absolutely, absolutely nothing down here. So here's that audio clip.
 
 [00:42:19] Zahi Hawass (recording):  
-It opened in 1926 by Monsieur Baraize during the excavation of the site, and I have a slide and a photograph showing people inside the site. Then about a few months ago, a year ago, I announced that we're going to open this up. Then Hancock and Bauval and just look everywhere, they're looking to open because they're going to find something and will hide it. There's nothing there because it has been opened before. It was intact.
+It opened in 1926 by Monsieur Baraize during the restoration of the Sphinx, and I have a slide and a photograph showing people inside the site. Then about a few months ago, a year ago, I announced that we're going to open this up. Then Hancock and Bauval and just look everywhere, they're looking to open because they're going to find something and will hide it. There's nothing there because it has been opened before. It was intact.
 
 [00:42:44] Art Bell (recording):  
 And you will not hide it, huh?
@@ -90,13 +93,13 @@ In my opinion.
 Your opinion.
 
 [00:43:20] Zahi Hawass (recording):  
-The mystery of nothing. But to give the people that we hope that something can be done, just to give the people hope.
+The mystery has nothing. But to give the people that we hope that something can be discovered, just to give the people hope.
 
 [00:43:27] Art Bell (recording):  
 Could be true.
 
 [00:43:28] Zahi Hawass (recording):  
-The people needs hope. But in my opinion, for someone who has studied every piece of sand in this area, I know there is nothing in this except a desert. This is what we do. There is no one single artifact or a piece of sand has been found in the plateau to prove the existence of Atlantis.
+The people needs hope. But in my opinion, for someone who I studied every piece of sand in this area, I know there is nothing in this except a desert. This is what we do. There is no one single artifact or a piece of sand has been found in the plateau to prove the existence of Atlantis.
 
 [00:43:46] Art Bell (recording):  
 Nothing. That's true. Of Atlantis.

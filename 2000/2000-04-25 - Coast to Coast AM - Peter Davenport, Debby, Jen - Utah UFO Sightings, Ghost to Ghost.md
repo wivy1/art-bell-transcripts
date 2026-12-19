@@ -56,7 +56,7 @@ Yes, I am.
 All right, Deb. What did you see?
 
 [00:03:45] Debby:  
-I had been at my friend Jen's house watching a movie, and it was time to go home. And we walked out of her condo into the parking lot, and as soon as we stepped outside, we could see what we thought was a flock of geese flying overhead. And Jen pointed at them and said, "Oh, look! You know, some geese." And when we looked at them for a few seconds, we realized it was dark outside, the moon was not up, and geese do not glow.
+Well, I had been at my friend Jen's house watching a movie, and it was time to go home. And we walked out of her condo into the parking lot, and as soon as we stepped outside, we could see what we thought was a flock of geese flying overhead. And Jen pointed at them and said, "Oh, look! You know, some geese." And when we looked at them for a few seconds, we realized it was dark outside, the moon was not up, and geese do not glow.
 
 [00:04:13] Art Bell:  
 Well, maybe we better have both of you in here at the same time. Jennifer, is that roughly what you said?
@@ -149,7 +149,7 @@ Oh, okay. I've got you. Sure.
 Yeah, and when we saw the second set come over of the seven, then we thought, is this circling?
 
 [00:07:55] Art Bell:  
-Well, I'm trying to sit here thinking, wondering. Well, did they really see geese? Doesn't sound like.
+Well, I'm trying to sit here thinking, wondering. Well, did they really see geese? Doesn't sound like it.
 
 [00:08:00] Jen:  
 No,
@@ -497,7 +497,10 @@ That's really bad.
 Okay, as you know, then we'd be like Saturday morning, we'd be sleeping in, and she says, oh we better get up. Why? I said the kid, the kids are up. You can hear them walking around upstairs. You can hear the TV on.
 
 [00:25:30] Art Bell:  
-Let me guess. You went into the kids' room and there they were sleeping. Sleeping. The front door with a dead bolt. Yeah.
+Now, let me guess. You went into the kids' room and there they were sleeping.
+
+[00:25:34] Caller 1 (Marshall):  
+Sleeping. The front door with a dead bolt. Yeah.
 
 [00:25:37] Caller 1 (Marshall):  
 Wide open. Stereos on. TVs on.
@@ -842,7 +845,7 @@ By itself, the cat ran out, and the door shut.
 Okay.
 
 [00:45:22] Caller 3 (Steve):  
-And I was sitting by the door. There was no breeze, no wind, nothing. And I just kind of looked at that. I looked around, and everybody had just like quit talking. And they were all just their mouths were kind of dropped, you know, hanging down. And I guess probably about five, six seconds went by before I finally said, "Did anybody see what I just saw?" And everybody goes, "Yeah, you know." And they go, "Well, it must have been the wind or something." I go, "I'm sitting right here." And anyway, the door was latched.
+And I was sitting by the door. There was no breeze, no wind, nothing. And I just kind of looked at that. And I looked around, and everybody had just like quit talking. And they were all just their mouths were kind of dropped, you know, hanging down. And I guess probably about five, six seconds went by before I finally said, "Did anybody see what I just saw?" And everybody goes, "Yeah, you know." And they go, "Well, it must have been the wind or something." I go, "I'm sitting right here." And anyway, the door was latched.
 
 [00:45:56] Art Bell:  
 Well, obviously the cat saw whatever it was.
@@ -908,7 +911,7 @@ In 1957, my brother Jim was killed in an accident. He was only 23, and he had be
 Right.
 
 [00:48:25] Caller 4 (Jean):  
-Well, the new owners, after about a oh six months or a year, contacted my sister and myself.
+Well, the new owners, after about a year—oh, six months or a year—contacted my sister and myself.
 
 [00:48:30] Art Bell:  
 Oh.
@@ -1904,7 +1907,7 @@ My point exactly. I haven't the slightest idea why I did it.
 It's like bringing a knife to a gunfight, but all right, go ahead.
 
 [01:49:59] Caller 13 (Stephen):  
-And so we proceeded to go down the hallway, and the youngest one, he stopped, and then the next one stopped, and I looked at them and I couldn't figure out what it was. And they just turned pale as sheets. And I turned to see what they were looking at, and there was a woman in the hallway. And there were half dozen of us, and we were all, you know.
+And so we proceeded to go down the hallway, and the youngest one, he stopped, and then the next one stopped, and I looked at them and I couldn't figure out what it was. And they had just turned pale as sheets. And I turned to see what they were looking at, and there was a woman in the hallway. And there were half dozen of us, and we were all, you know.
 
 [01:50:23] Art Bell:  
 Was she fully manifested? In other words, fully in the physical, or?
@@ -1931,7 +1934,7 @@ That's more like it.
 One of the only smart callers here, I guess.
 
 [01:50:57] Art Bell:  
-Well, you know, I understand the guy was in the business. He would go investigate. Obviously, he was very curious. But for everybody else, I'd turn tail. I'm with you, and I'd run. And that's what you did.
+Well, you know, I understand the guy who was in the business. He would go investigate. Obviously, he was very curious. But for everybody else, I'd turn tail. I'm with you, and I'd run. And that's what you did.
 
 [01:51:09] Caller 13 (Stephen):  
 Right. And so, I get back into the classroom, and we're trying to tell the other guys, and they're all skeptical about it. And they're like, "Yeah, yeah, right." And my younger brother, who happens to be asleep across the room from me right now, I'm trying to keep quiet. He looks out the door and just points. His wife, his eyes wide as saucers, and we all look, and there's a huge, I mean, unhumanly huge arm.
@@ -2612,7 +2615,7 @@ And I lived by myself with my dog before he died, so you know the kind of the ha
 The hair is going up on the back of my neck.
 
 [02:41:01] Caller 21 (Roe):  
-And he had this real stern look on his face, and I thought, Oh my God, he knows every bad thing I've ever done in my life now. And so I said, "It's Dad. Is that you?" He had this thing that he used to do when he was upset with you, and his eyelids would flutter and his eyes would roll in the back of his head, and all you could see were the whites of his eyes. And he started doing that, like, "Idiot, can't you see me sitting here?" And so I went across the bed and I wrapped my arms around him, and he wrapped his arms around me, and he just hugged me very tight. And I was with him like that for about 30 minutes. He never said a word. I never said another word. I went to sleep with my head on my father's chest, and when I woke up the next morning, he was gone, I had been tucked into bed, and here I was, like 38 years old. I had been tucked into bed, and the covers had been pulled up over me, where the covers hadn't even been turned down.
+And he had this real stern look on his face, and I thought, Oh my God, he knows every bad thing I've ever done in my life now. And so I said, "It's Dad. Is that you?" He had this thing that he used to do when he was upset with you, and his eyelids would flutter and his eyes would roll in the back of his head, and all you could see were the whites of his eyes. And he started doing that, like, "Idiot, can't you see me sitting here?" And so I went across the bed and I wrapped my arms around him, and he wrapped his arms around me, and he just hugged me very tight. And I was with him like that for about 30 minutes. He never said a word. I never said another word. I went to sleep with my head on my father's chest, and when I woke up the next morning, he was gone, and I had been tucked into bed, and here I was, like 38 years old. I had been tucked into bed, and the covers had been pulled up over me, where the covers hadn't even been turned down.
 
 [02:42:12] Art Bell:  
 Wow, I don't even know what to say to that.
