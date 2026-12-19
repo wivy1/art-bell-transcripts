@@ -1826,7 +1826,7 @@ You can still get part two of that article in the December issue of After Dark. 
 [02:55:29] Pete Combs:  
 Pete Combs. A new government is taking shape in Afghanistan at this hour.
 
-[02:56:08] BBC Reporter:  
+[02:56:08] Unknown Speaker 1 (recording):  
 Security is tight around the Interior Ministry where the signing-in ceremony is taking place. Roads in the area have been cordoned off, and large numbers of armed soldiers and police are patrolling the streets. The ceremony began a short while ago with speeches praising the Afghan nation and the country's history. The outgoing president Burhanuddin Rabbani will hand over power to the incoming head of the new administration, Hamid Karzai. Tribal leaders from different ethnic groups are gathering for this new era in Afghanistan's history. Foreign dignitaries are also in attendance, including British and American officials, as well as representatives from Russia, Iran, the United Nations, the European Union, and elsewhere. Their presence underlines international support and recognition for this new interim administration.
 
 [02:56:59] Pete Combs:  

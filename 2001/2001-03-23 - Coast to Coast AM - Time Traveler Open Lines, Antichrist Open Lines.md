@@ -2853,43 +2853,43 @@ Hang on. This thing will work.
 [02:14:37] Art Bell:  
 Got a little hum on your phone, you know. I think somebody with your kind of power-
 
-[02:14:51] Recorded voice:  
+[02:14:51] Unknown Speaker 1 (recording):  
 Ancient warnings could indeed materialize. So, what exactly are we looking forward to? In the Book of Revelation, chapter 13, beginning with verse 16, John speaks of the great beast that will have all power in the last days.
 
 [02:15:00] Art Bell:  
 Oh.
 
-[02:15:01] Recorded voice:  
+[02:15:01] Unknown Speaker 1 (recording):  
 He also forced everyone, small and great, rich and poor, free and slave, to receive a mark on his right hand or on his forehead.
 
 [02:15:09] Art Bell:  
 Yes.
 
-[02:15:09] Recorded voice:  
+[02:15:09] Unknown Speaker 1 (recording):  
 That no one could buy or sell unless he had the mark.
 
 [02:15:12] Art Bell:  
 Yes.
 
-[02:15:12] Recorded voice:  
+[02:15:12] Unknown Speaker 1 (recording):  
 Which is the name of the beast.
 
 [02:15:14] Art Bell:  
 Yes.
 
-[02:15:14] Recorded voice:  
+[02:15:14] Unknown Speaker 1 (recording):  
 The number of his name.
 
 [02:15:15] Art Bell:  
 Yes.
 
-[02:15:16] Recorded voice:  
+[02:15:16] Unknown Speaker 1 (recording):  
 This calls for wisdom. If anyone has insight, let him calculate the number of the beast.
 
 [02:15:21] Art Bell:  
 The mark.
 
-[02:15:22] Recorded voice:  
+[02:15:22] Unknown Speaker 1 (recording):  
 It is a man's number. His number is 666.
 
 [02:15:26] Art Bell:  
@@ -4992,7 +4992,7 @@ I'm going to try.
 [03:24:36] Art Bell:  
 All right. Thank you very much. Listen to this voicemail.
 
-[03:24:39] Unknown Speaker 1 (recording):  
+[03:24:39] Unknown Speaker 2 (recording):  
 Thank you for calling Heaven. For English, press 1. For Italian, press 2. For all other languages, press 0. Please select one of the following options: press 1 for requests, 2 for Thanksgiving, and 3 for complaints. Press 4 for all other inquiries. I'm sorry, all of our angels and saints are busy helping other sinners right now. However, your prayer is important to us, and we will answer it in the order it was received. Please stay on the line. If you would like to speak to God, press 1. Jesus, press 2. Holy Spirit, press 3. And if you would like to hear King David sing a psalm while you're on hold, please press 4. To find a loved one that has been assigned to heaven, press 5. Then enter his or her social security number followed by the pound sign. If you receive a negative response, please hang up and try area code 666. For reservations at Heaven, please enter J-O-H-N, followed by the numbers 3-1-6. For answers to nagging questions about dinosaurs, the age of the Earth, life on other planets, or where Noah's Ark is, please wait until you arrive. Our computers show that you have already prayed today. Please hang up and try again tomorrow. The office is closed now for the weekend to observe a religious holiday. Please pray again on Monday after 9:30 a.m. If you are calling after hours and need emergency assistance, please contact your local pastor. Thank you and have a heavenly day.
 
 [03:26:21] Art Bell:  

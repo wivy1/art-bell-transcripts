@@ -1317,7 +1317,7 @@ Their computer was basically accessed completely inappropriately in an unauthori
 [01:59:52] Leo Ashcraft:  
 Constable Scott Mills says the best thing you can do is close your laptop after you've used it. Don't just kind of fall asleep with your laptop open and put it over to the side. He said more awareness could help. It's definitely possible that your webcam can get hacked.
 
-[02:00:06] Unknown Speaker 1 (recording):  
+[02:00:06] Scott Mills (recording):  
 Any device that has a webcam, whether it's a laptop, a tablet, or a smartphone, make sure that it has security software on it and that it is constantly being maintained. The reason being, that's how the malware gets onto your system. That's how the hackers are able to take control remotely of your device.
 
 [02:00:23] Leo Ashcraft:  

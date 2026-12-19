@@ -1312,7 +1312,7 @@ Well, I had two NASA public relations guys on the air with me, and it was very i
 [01:57:55] David B. Sereda:  
 And that's what I did for this six year investigation. And again, in the middle of this conversation, I'd actually like to point out that people can buy this video, the three part three hour documentary.
 
-[01:58:25] Emergency Alert System Test:  
+[01:58:25] Unknown Speaker 1:  
 This is a test of the Rochester, New York, emergency alert system. In the event of an emergency, this system would bring you important information. This test of the emergency alert system is now concluded.
 
 [01:58:40] Dan Aykroyd:  
