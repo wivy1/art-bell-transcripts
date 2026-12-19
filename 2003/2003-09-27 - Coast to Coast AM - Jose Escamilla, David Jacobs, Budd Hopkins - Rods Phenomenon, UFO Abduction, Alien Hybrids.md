@@ -223,13 +223,13 @@ Well, yeah, but it's got to be a very tremendous, you know, an object that's tra
 [00:20:37] Art Bell:  
 All right, hold on, Jose. I I don't know. I hope you all will go up there and take a look and decide for yourself. Rods, real or not? Maybe not. From the high desert, I'm Art Bell, and this is Coast to Coast AM.
 
-[00:21:10] Unknown Speaker 1:  
+[00:21:10] Music:  
 Said there's so much, but there's nothing that
 
-[00:21:11] Unknown Speaker 2:  
+[00:21:11] Music:  
 I don't understand. You shouldn't worry, I said. That ain't no crime. As if you get around.
 
-[00:21:17] Unknown Speaker 3:  
+[00:21:17] Unknown Speaker 1:  
 Ah, bum
 
 [00:22:19] Ross Mitchell (recording):  
@@ -637,7 +637,7 @@ Well, sticking with David's theory of how things might be, though, they also mig
 [01:16:17] David Jacobs:  
 I've never put it that way.
 
-[01:16:17] Unknown Speaker 4:  
+[01:16:17] Unknown Speaker 3:  
 Anything is possible.
 
 [01:16:21] Art Bell:  
@@ -703,7 +703,7 @@ Are sometimes scenes of devastation and destruction. Sometimes scenes of armies 
 [01:22:11] Budd Hopkins:  
 I one of the interesting cases. I was a man who was after he was examined and the physical procedures take place. He was allowed to walk in the craft independently, which is very very rare, but does happen. And he was in some area which was quite dark, and he looked down at the floor. He saw something on the floor, and there was a apparently dead or dying alien on the floor. And he looked down at it. He could see its face, and he felt this wave of sympathy for it, as a human might for any kind of a dying fellow creature of any sort.
 
-[01:22:47] Unknown Speaker 5:  
+[01:22:47] Unknown Speaker 4:  
 Yes,
 
 [01:22:48] Budd Hopkins:  
@@ -958,7 +958,7 @@ Sure.
 [01:44:35] David Jacobs:  
 And that is that first of all, aliens have no genitals, so having sex with them is is it's a tough one.
 
-[01:44:42] Unknown Speaker 6:  
+[01:44:42] Unknown Speaker 5:  
 Yeah.
 
 [01:44:42] David Jacobs:  
@@ -1381,7 +1381,7 @@ I'll try.
 [02:29:00] Art Bell:  
 Take care, Doctor David Jacobs.
 
-[02:29:59] Unknown Speaker 7:  
+[02:29:59] Unknown Speaker 6:  
 Should
 
 [02:30:55] Ross Mitchell (recording):  
