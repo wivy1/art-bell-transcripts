@@ -4,7 +4,7 @@
 **Guest:** Stanton Friedman  
 **Topics:** Alien Abduction Documentaries, UPN Lake County Special, Open Lines  
 
-[00:00:00] KSTP Announcer (recording):  
+[00:00:00] Unknown Speaker 1 (recording):  
 You're listening to AM 1500 KSTP.
 
 [00:00:22] Art Bell:  

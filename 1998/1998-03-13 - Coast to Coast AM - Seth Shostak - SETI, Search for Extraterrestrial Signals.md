@@ -262,7 +262,7 @@ Well, it's not really. See, these antennas, these are big antennas. I mean, thes
 [00:20:39] Art Bell:  
 All right, I'm okay. Hold on, we're at the bottom of the hour, and I'm going to ask you about exactly that. I want to know what kind of antennas you're using. As a matter of fact, a million questions. Seth Shostak is my guest. He is from the SETI project in Mountain View, California. You know, just like in the movie Contact, except for real, we'll be right back.
 
-[00:21:29] KSTP Announcer (recording):  
+[00:21:29] Unknown Speaker 1 (recording):  
 You're listening to AM 1500 KSTP, Saint Paul, Minneapolis. AM 1500 KSTP, Saint Paul, Minneapolis.
 
 [00:21:44] Ross Mitchell (recording):  
@@ -589,7 +589,7 @@ Not yet, nope.
 [00:43:39] Art Bell:  
 Wow, live and learn. All right, Seth, hold on. When we get back, we're going to talk about what hits they have had. This is Coast to Coast AM.
 
-[00:43:53] KSTP Announcer (recording):  
+[00:43:53] Unknown Speaker 1 (recording):  
 AM 1500 KSTP.
 
 [00:43:53] Ross Mitchell (recording):  
@@ -1102,7 +1102,7 @@ For those who care, there are at least another hundred billion galaxies, each wi
 [01:26:15] Art Bell:  
 Stay right there. We'll be right back to you.
 
-[01:26:22] KSTP Announcer (recording):  
+[01:26:22] Unknown Speaker 1 (recording):  
 AM 1500 KSTP.
 
 [01:26:26] Ross Mitchell (recording):  
@@ -1750,7 +1750,7 @@ That's a good number. Yeah, somewhere between ten and fifteen billion years. So 
 [02:05:32] Art Bell:  
 And if we could look past that Big Bang point, which someday I presume we'll be able to, I'll hold that one till we get back. Stay right there. I'm Art Bell, and this, of course, is Coast to Coast AM.
 
-[02:05:52] KSTP Announcer (recording):  
+[02:05:52] Unknown Speaker 1 (recording):  
 The talk station.
 
 [02:06:25] Ross Mitchell (recording):  
@@ -2296,5 +2296,5 @@ Okay, thanks a lot. Bye-bye.
 [02:47:43] Art Bell:  
 All right, that's it, folks. I am sorry, we are flat out of time. There may be a very interesting debate next week between Jim Dilettoso and an old nemesis of mine. You're going to want to look forward to that Tuesday if it occurs. Right now, that's it. From the High Desert. Good night.
 
-[02:48:05] KSTP Announcer:  
+[02:48:05] Unknown Speaker 1 (recording):  
 The talk station, AM 1500, KSTP.

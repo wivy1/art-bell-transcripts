@@ -4,7 +4,7 @@
 **Guests:** Frances Emma Barwood, Stephen Bassett, Gerald Celente  
 **Topics:** Phoenix Lights, Arizona Politics, Trends Research  
 
-[00:00:02] KSTP Station ID (recording):  
+[00:00:02] Unknown Speaker 1 (recording):  
 You're listening to AM 1500 KSTP.
 
 [00:00:27] Art Bell:  

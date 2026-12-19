@@ -679,7 +679,7 @@ And even if all goes well, the mapping mission is still at the mercy of whatever
 [01:40:05] Art Bell:  
 Are you completely comfortable that if he does get a good image of Cydonia, he will release it? I'll let you think about that during the break. That's not an easy question. Professor Tom Van Flandern is my guest. This is Coast to Coast AM.
 
-[01:40:32] KSTP Station ID (recording):  
+[01:40:32] Unknown Speaker 1 (recording):  
 The Talk Station, AM 1500 KSTP.
 
 [01:41:05] Ross Mitchell (recording):  
@@ -1105,7 +1105,7 @@ Question is, I didn't catch the very beginning of the show, but the parent plane
 [02:22:10] Art Bell:  
 Ah, all right. And on that note, we will break here at the half hour point. Caller, hold on. It is a good question. If Mars was the moon of much larger planet, how big was that planet? How much gravity would there have been, and what type of beings would have evolved? I'm Art Bell. This is Coast to Coast AM.
 
-[02:22:36] KSTP Station ID (recording):  
+[02:22:36] Unknown Speaker 1 (recording):  
 The talk station, AM 1500 KSTP.
 
 [02:23:00] Ross Mitchell (recording):  
