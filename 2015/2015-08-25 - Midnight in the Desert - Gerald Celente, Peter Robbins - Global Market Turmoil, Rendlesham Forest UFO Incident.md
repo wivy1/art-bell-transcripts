@@ -545,7 +545,7 @@ Sure.
 Been a long time. Tell us. Give us a brief description of actually what you know of that happened.
 
 [00:49:50] Peter Robbins:  
-Okay. Best kind of capsule description I can give you is on three consecutive nights between Christmas and New Year's, 1980, a series of UFO events happened over and around a highly secured pair of NATO bases, RAF Bentwaters, which had been leased to the Americans since World War II, and RAF Woodbridge, its sister base, an RAF base about seven or eight miles away. The bases are located in Suffolk, East Anglia, which is about seventy miles or so northeast of London. To locate it in the southeast of England, on the first night, the main event involved two gentlemen who are fairly well known now from all of their appearances. The fact that they had a book come out last year that they wrote with Nick Pope, called Encounter in the Rendlesham Forest. John Burroughs was an Airman First Class and member of the Law Enforcement Police. Jim Penniston was a Sergeant and a member of the security specialists, the security police on base, John observed a light go down in the woods from the east gate of RAF Woodbridge. It did not indicate a crash. There was no ground concussion, explosion, fire. It's a very tense moment in the Cold War. He radioed in for permission to investigate. Sergeant Penniston came along with Airman Cabansag. Cabansag was also a security cop, and he drove Jim and John into the forest to the degree that the vehicle could travel. They moved in on foot and encountered a machine of undetermined origin.
+Okay. Best kind of capsule description I can give you is on three consecutive nights between Christmas and New Year's, 1980, a series of UFO events happened over and around a highly secured pair of NATO bases, RAF Bentwaters, which had been leased to the Americans since World War II, and RAF Woodbridge, its sister base, an RAF base about seven or eight miles away. The bases are located in Suffolk, East Anglia, which is about seventy miles or so northeast of London. To locate it in the southeast of England, on the first night, the main event involved two gentlemen who are fairly well known now from all of their appearances. The fact that they had a book come out last year that they wrote with Nick Pope, called Encounter in the Rendlesham Forest. John Burroughs was an Airman First Class and member of the Law Enforcement Police. Jim Penniston was a Sergeant and a member of the security specialists, the security police on base, John observed a light go down in the woods from the east gate of RAF Woodbridge. It did not indicate a crash. There was no ground concussion, explosion, fire. It was a very tense moment in the Cold War. He radioed in for permission to investigate. Sergeant Penniston came along with Airman Cabansag. Cabansag was also a security cop, and he drove Jim and John into the forest to the degree that the vehicle could travel. They moved in on foot and encountered a machine of undetermined origin.
 
 [00:51:41] Art Bell:  
 Okay, so we have three guys now,
@@ -757,7 +757,7 @@ Thank you.
 Click on that, and then you'll get to these other photographs. Man, oh man, look at that above that A ten. So if you want to see it, start now. Okay, go ahead, Peter.
 
 [01:08:49] Peter Robbins:  
-Again, we don't have the negative. It may turn up someday. You know how these things are. But Bruce said, whatever it is, it's a real what's it. It's up there. This is. In the old days, if you tried to fake something, it wasn't the elegant details with Photoshop. The first thing we'd look for with a ten-power magnifying glass was the cutout edge of the paper where it had been glued down on the photograph. I mean, it was pretty rudimentary stuff. Whatever it is, it's the real deal. And then again, our friend Robert Martins in England did this graphic schematic accounting for distortion in the air and things. You see the drawings Larry did. You see the schematics. You see the shape of it, and you know this is not your standard UFO. And the last thing I include was a screen grab from March of something that looks like it came out of the same factory up on Alpha Centauri, wherever over Wisconsin, just you know, six months ago, whenever this for me was just a reminder that real evidence. This is not a time sensitive matter. Recently, I had the last bit of the original soil that I had taken from the site of Larry's event, and had it. I sent it back to the original chemist who had done the work, who is a very distinguished scientist. I'm glad I still stay in touch with him. I'm going to see him this weekend at a big conference called Experiencers Speak in Portland, Maine. And Matthew Moniz, just when he got the old sample,
+Again, we don't have the negative. It may turn up someday. You know how these things are. But Bruce said, whatever it is, it's a real what's it. It's up there. This is, you know, in the old days, if you tried to fake something, it wasn't the elegant details with Photoshop. The first thing we'd look for with a ten-power magnifying glass was the cutout edge of the paper where it had been glued down on the photograph. I mean, it was pretty rudimentary stuff. Whatever it is, it's the real deal. And then again, our friend Robert Martins in England did this graphic schematic accounting for distortion in the air and things. You see the drawings Larry did. You see the schematics. You see the shape of it, and you know this is not your standard UFO. And the last thing I include was a screen grab from March of something that looks like it came out of the same factory up on Alpha Centauri, wherever over Wisconsin, just you know, six months ago, whenever this for me was just a reminder that real evidence. This is not a time sensitive matter. Recently, I had the last bit of the original soil that I had taken from the site of Larry's event, and had it. I sent it back to the original chemist who had done the work, who is a very distinguished scientist. I'm glad I still stay in touch with him. I'm going to see him this weekend at a big conference called Experiencers Speak in Portland, Maine. And Matthew Moniz, just when he got the old sample,
 
 [01:10:28] Art Bell:  
 I'm sorry, Peter. I've got to do it to you again. I've got a break. I've got a break. So, hold on.
@@ -827,10 +827,10 @@ All right. So I want to thank you for breaking it here tonight. I mean, that's j
 No, they haven't.
 
 [01:19:29] Art Bell:  
-Really. And
+Really?
 
 [01:19:31] Peter Robbins:  
-I have a small circle of friends that I've been talking to in this manic five weeks that I have been working nonstop, investigating, researching, fact-checking.
+And I have a small circle of friends that I've been talking to in this manic five weeks that I have been working nonstop, investigating, researching, fact-checking.
 
 [01:19:43] Art Bell:  
 Wow,
@@ -897,7 +897,7 @@ Yeah, I got that
 Right.
 
 [01:27:30] Art Bell:  
-And then apparently was then
+And then apparently it was then
 
 [01:27:32] Peter Robbins:  
 Embarrassed his government.
@@ -913,6 +913,9 @@ Go ahead.
 
 [01:27:56] Peter Robbins:  
 "This book is dynamite. Larry Warren and Peter Robbins have done an excellent job in blowing the lid off a UFO case that could be bigger and more sinister than Roswell. There is much in this book that will make you angry, and rightly so. It raises serious questions about just how far certain people will go to prevent the truth about UFOs ever becoming public. The book is meticulously researched, gripping, provocative, and will undoubtedly lead to some long overdue questions being asked at the highest levels. This is a sensational book, and no matter what the skeptics and debunkers may say, this story is not going away." Nick Pope, Ministry of Defence. Things change.
+
+[01:28:36] Art Bell:  
+Sorry about that.
 
 [01:28:39] Art Bell:  
 So, all right. So,
@@ -1615,7 +1618,7 @@ Thank you.
 You kept your cool very well. I would not have. Nobody really wants to hear a chicken fight live on the air when there's only one chicken. This Rendlesham Forest incident has been talked about a lot. It's on the internet. It's everywhere. I would have liked to delineate points that are very hard to understand. Maybe some facts that are not well known by the public. For example, the binary code that telepathed into his brain, and that was talked about many times. I would like to hear something about that, and I can still hear something about that. What I do not want to hear is any more chicken fights. I've got enough chickens of my own.
 
 [02:13:28] Art Bell:  
-All right. So the binary. Thank you, caller. The binary code decoded said roughly what, Peter? Hello, Peter?
+All right. So the binary. Thank you, caller. The binary code decoded said roughly what here? Hello, Peter?
 
 [02:13:40] Peter Robbins:  
 Once again, once again, you really are talking to the wrong person. All I have is out of the book. It is a series of six longitude and latitudes of mystical locations around the world.
@@ -1732,7 +1735,7 @@ Oh, I would I wouldn't wish it on my best friend. Let him do whatever he's doing
 Guys, listen.
 
 [02:18:07] Peter Robbins:  
-I'm sorry. I've never been so badly attacked for trying to tell the truth as I have tonight.
+I'm sorry. I've never been so badly attacked for trying to tell the truth as I have been tonight.
 
 [02:18:11] Art Bell:  
 I know. I understand. I'm sorry. We're actually gonna have to cut it off right there. But thank you, Peter, for being here.
