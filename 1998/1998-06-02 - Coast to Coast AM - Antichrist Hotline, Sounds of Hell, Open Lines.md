@@ -1946,725 +1946,725 @@ I have already brought it on. The wheels are in motion; they cannot be stopped u
 [01:39:47] Art Bell:  
 All right. Well, I appreciate your call, but it seems to me the Antichrist would be more sure of himself. Not somebody saying, "Change your ways, get godly, or else." East of the Rockies, you're on the air. Hello.
 
-[01:40:02] Caller 26 (Dan):  
-Hi, Art. This is Dan in Virginia.
-
-[01:40:04] Art Bell:  
-Yes, Dan in Virginia. How are you doing?
-
-[01:40:06] Caller 26 (Dan):  
-Fantastic. Did you know yesterday that the capital, the U.S. capital, was exorcised?
-
-[01:40:13] Art Bell:  
-Ah, yes, I heard that. Yes, I know that an exorcist went there, and I believe pointed a sword up toward the steps in a symbolic exorcism. And then, after the ceremony, he declared he failed. I bet I didn't hear. Yeah, he declared he failed, and you can't imagine that one simple ceremony, particularly on the steps of the Capitol, could cleanse all that is wrong there.
-
-[01:40:41] Caller 26 (Dan):  
-Oh, I agree with that.
-
-[01:40:42] Art Bell:  
-That's too many devils drive out all at once.
-
-[01:40:44] Caller 26 (Dan):  
-I just thought it was incredible they even put it on the news.
-
-[01:40:48] Art Bell:  
-They did. Yeah. Yeah, it was one of those items they put on the news, and I thought how appropriate and honest that he would say he failed.
-
-[01:40:58] Caller 26 (Dan):  
-I agree. All right. Also, check with Stan Deyo on the earthquake and the bombs. All right. Okay.
-
-[01:41:07] Art Bell:  
-Thanks. All right. Thank you. Stan Deyo has a view on the earthquake and the bombs, huh? Guess I ought to do that. I'm Art Bell, and this is Coast to Coast AM.
-
-[01:42:41] Art Bell:  
-It well may be the Antichrist is located outside the country, right? Or he may be right here. So if the Antichrist is outside the country, then he needs to call me on the international line. You know, I never, I didn't, forgot about that. How could I have let that slip? The Antichrist could be in Canada. May well be in Canada. Antichrist could be in Australia, New Zealand, British Isles, Switzerland, anywhere, right? So I'll have to take Antichrist calls on the international line as well, which of course is available to you right now. You get the AT&T operator in whatever country you're in, Transylvania, and call 800-893-0903, and you'll get through. It's free call from anywhere in the world.
-
-[01:44:02] Art Bell:  
-Okay, here we go again. On the Antichrist line, you're on the air. Hello, my child. Child, your child?
-
-[01:44:15] Caller 27:  
-It is I.
-
-[01:44:16] Art Bell:  
-It is you, huh? It's really you.
-
-[01:44:19] Caller 27:  
-The one and only.
-
-[01:44:21] Art Bell:  
-How are we to know? How what can you tell us that will make us believe you are the one? You live now, and you are the one.
-
-[01:44:30] Caller 27:  
-There is evil everywhere. For I am the one giving it out.
-
-[01:44:35] Art Bell:  
-You're actually causing the evil.
-
-[01:44:38] Caller 27:  
-Our children are my children.
-
-[01:44:42] Art Bell:  
-So what are our children doing? Evil things in many cases, and you claim to be responsible for that.
-
-[01:44:52] Caller 27:  
-Who else could be responsible?
-
-[01:44:55] Art Bell:  
-Good point. Good point. What are your plans for the future?
-
-[01:45:01] Caller 27:  
-Destruction. Utter destruction.
-
-[01:45:06] Art Bell:  
-Utter destruction. Fire and brimstone.
-
-[01:45:12] Caller 27:  
-If you will, I tell one thing to all: three evil words. Tommy Boy Malloy, gotcha. WABC, kind of sliveroo. Ha ha ha ha ha ha ha ha ha ha ha.
-
-[01:45:41] Art Bell:  
-Yeah, you can't count. That was far more than three words. You're an underachiever. On my Antichrist line, you're on the air.
-
-[01:45:52] Caller 28:  
-Neil Rogers is the Antichrist.
-
-[01:45:54] Art Bell:  
-Neil Rogers? He hung up too. You think Neil Rogers is? Most people think Bill Gates or Bill Clinton. On my Antichrist line, you're on the air.
-
-[01:46:06] Caller 29:  
-Hello.
-
-[01:46:06] Art Bell:  
-Hello.
-
-[01:46:07] Caller 29:  
-Yeah, is this Art Bell?
-
-[01:46:09] Art Bell:  
-Good guess.
-
-[01:46:10] Caller 29:  
-Hold on a second. I gotta get these earphones off my head. Okay.
-
-[01:46:13] Art Bell:  
-All right.
-
-[01:46:14] Caller 29:  
-All right. You called in and you for verification.
-
-[01:46:18] Art Bell:  
-Well, are you the Antichrist?
-
-[01:46:20] Caller 29:  
-Okay. The parable is this: I'm either the Hebrew Messiah or I'm the Christian Antichrist. Am I the one person or am I two separate persons?
-
-[01:46:32] Art Bell:  
-Well, you tell me.
-
-[01:46:33] Caller 29:  
-You want some proof?
-
-[01:46:34] Art Bell:  
-Yeah. Okay. Absolutely. All right. Let's have it.
-
-[01:46:39] Caller 29:  
-Okay. There are six beasts in Genesis, and they start from Cainan and go to Lamech. If you want to take these numbers down and all your listeners too, get their pencils out. You'll have the verification.
-
-[01:47:01] Art Bell:  
-And how many numbers are there?
-
-[01:47:02] Caller 29:  
-There are six six numbers.
-
-[01:47:04] Art Bell:  
-All right, give them to me.
-
-[01:47:05] Caller 29:  
-Okay, starting at Cainan now.
-
-[01:47:08] Art Bell:  
-Now just give me the numbers.
-
-[01:47:10] Caller 29:  
-Okay, that's seventy.
-
-[01:47:11] Art Bell:  
-Seventy.
-
-[01:47:12] Caller 29:  
-Sixty-five. Sixty-five. One sixty-two. One sixty-two. Sixty-five. Sixty-five. One eighty-seven. One eighty-seven. And one eighty-two.
-
-[01:47:25] Art Bell:  
-One eighty-two. And those are the numbers that prove that you are the Antichrist.
-
-[01:47:29] Caller 29:  
-Now hold on now. Seventy-sixty-five. Okay, now out of those numbers, one eighty-seven and one eighty-two. You have to take Enoch's sixty-five years away, because when you total the total six numbers, it comes to seven hundred and thirty-one.
-
-[01:47:43] Art Bell:  
-Yeah.
-
-[01:47:44] Caller 29:  
-And if you take Enoch's sixty-five birth years away.
-
-[01:47:49] Art Bell:  
-Yeah.
-
-[01:47:50] Caller 29:  
-You end up with six, six, six.
-
-[01:47:52] Art Bell:  
-Well, I'll be darned if you don't. You sure do.
-
-[01:47:55] Caller 29:  
-I know everything about the Bible and everything is coming, Art.
-
-[01:47:59] Art Bell:  
-You do?
-
-[01:47:59] Caller 29:  
-Yes. Call me back and have your caller make sure they want me to come on. Thank you.
-
-[01:48:04] Art Bell:  
-Ah, you're welcome. All right. Well, there's the proof. Seventy-sixty-five, one-sixty-two, sixty-five, one-eighty-seven, which is the murder thing, right? One eighty-two is seven thirty-one minus sixty-five. Obviously, six, six, six. East of the Rockies, you're on the air. Hi. Hello there.
-
-[01:48:27] Caller 30 (Walt):  
-Hello. Hello. Who's this?
-
-[01:48:30] Art Bell:  
-Who do you think it is?
-
-[01:48:32] Caller 30 (Walt):  
-The Art Bell show
-
-[01:48:33] Art Bell:  
-Is the only possibility. I'm the only one here.
-
-[01:48:37] Caller 30 (Walt):  
-Okay, that's good. Hey, Art, this is your affiliate, WKBZ in Muskegon, Michigan.
-
-[01:48:43] Art Bell:  
-Ah, yes.
-
-[01:48:44] Caller 30 (Walt):  
-Yeah, it's Walt, the engineer.
-
-[01:48:45] Art Bell:  
-Hi, Walt.
-
-[01:48:46] Caller 30 (Walt):  
-I tell you what, Art. You know, you're talking about the weather.
-
-[01:48:48] Art Bell:  
-Yes.
-
-[01:48:49] Caller 30 (Walt):  
-We got our butt kicked.
-
-[01:48:50] Art Bell:  
-I know.
-
-[01:48:51] Caller 30 (Walt):  
-Big time.
-
-[01:48:52] Art Bell:  
-I know. Look, most of the meteorologists who have spoken on this have said the jet stream came and touched the ground.
-
-[01:48:59] Caller 30 (Walt):  
-That's it. You got it. We've been running on. You ready for this? We've been running on a World War II submarine diesel engine on a big generator since Sunday night. Wow. And I and the solid state transmitters don't like it because it's not frequency stable. So I had to fire up the old tube type.
-
-[01:49:16] Art Bell:  
-That's right. That's right. Solid state gets real picky when you start getting a few cycles off.
-
-[01:49:22] Caller 30 (Walt):  
-Oh yeah, especially the transmitters because they-they their modulation scheme is based on 60 cycles, and if it's even a cycle off, man, it's not good.
-
-[01:49:30] Art Bell:  
-Well, I know that, and I had to go and get a much better generator for my location here.
-
-[01:49:36] Caller 30 (Walt):  
-That's what we're thinking about here too. We had a problem getting the old diesel bird fired up, but we got it up and we kept yon.
-
-[01:49:43] Art Bell:  
-When do you expect that you're going to get commercial power back?
-
-[01:49:47] Caller 30 (Walt):  
-Well, the thing is, we're the we've been on sporadically with the generator, but steady since about early Monday morning, and we had the power company. I finally called and complained and said, "We're media, get us back on." They showed up here about eleven thirty with a truck and started going down the road and we haven't seen it since. Oh man! Who knows? But in the state of Michigan, they still got over 200,000 people out of power.
-
-[01:50:10] Art Bell:  
-My God, 200,000!
-
-[01:50:13] Caller 30 (Walt):  
-Yeah,
-
-[01:50:14] Art Bell:  
-That's absolute. People have no idea how violent the weather has been. This
-
-[01:50:17] Caller 30 (Walt):  
-Oh, it was. I stood with at my front door and watched the storm come through, and it came through at seventy miles an hour. They said, and it was horizontal rain. I could swear those trees uprooted all over the place here, and I could swear I saw the maples in my front yard. Those trunks were bent, and I was crossing my fingers.
-
-[01:50:38] Art Bell:  
-That's scary stuff.
-
-[01:50:39] Caller 30 (Walt):  
-You got that right. My wife was sitting in the couch, just going, "Oh my God!"
-
-[01:50:42] Art Bell:  
-You know. Yeah, I've been saying, as you well know, for a long time now, that we are in the middle of a quickly changing weather pattern.
-
-[01:50:49] Caller 30 (Walt):  
-Oh, I believe it.
-
-[01:50:51] Art Bell:  
-And I think it's self evident now. Where it's going to go, I have no idea. But the fact that it is changing, no question about global warming. Whatever you want to believe, is doing it. Something's doing it, and it is changing. That's all I know.
-
-[01:51:06] Caller 30 (Walt):  
-Yeah, I wish I had a Baygen Freeplay with the light. I'll tell you.
-
-[01:51:09] Art Bell:  
-Well, my advice is to get on the list and get one.
-
-[01:51:13] Caller 30 (Walt):  
-Yeah, I've got some other stuff from C. Crane. He's got a pretty cool place going there.
-
-[01:51:16] Art Bell:  
-Very cool.
-
-[01:51:17] Caller 30 (Walt):  
-Very cool.
-
-[01:51:18] Art Bell:  
-Hey, you know why?
-
-[01:51:19] Caller 30 (Walt):  
-Yeah.
-
-[01:51:19] Art Bell:  
-Because when they began, they dedicated themselves to finding and selling the best, and they really meant it. And they test and they sell nothing but the best. It's a very unique company,
-
-[01:51:33] Caller 30 (Walt):  
-And it's very good too.
-
-[01:51:34] Art Bell:  
-All right, my friend. Thank you.
-
-[01:51:36] Caller 30 (Walt):  
-Thank you, Art.
-
-[01:51:36] Art Bell:  
-You take care, and thanks for keeping us up on the air with a generator. You imagine that? Since Sunday. West of the Rockies, you're on the air. Hi.
-
-[01:51:50] Caller 31 (Lee):  
-Oh yes, intriguing night, Art. This is Lee from Gig Harbor.
-
-[01:51:54] Art Bell:  
-Yes.
-
-[01:51:55] Caller 31 (Lee):  
-I have possibly relevant little news clip for you.
-
-[01:52:00] Art Bell:  
-All right.
-
-[01:52:00] Caller 31 (Lee):  
-This comes from the little metropolis of Hell, Michigan.
-
-[01:52:05] Art Bell:  
-Hell, Michigan. There is indeed such a place, isn't there?
-
-[01:52:08] Caller 31 (Lee):  
-Yes, I've been there.
-
-[01:52:10] Art Bell:  
-Uh huh. And back.
-
-[01:52:11] Caller 31 (Lee):  
-And back. This news clip, they sent me this without saying what paper it came from, but probably came from the Jackson Citizen Patriot. And it states that the that it may be a little harder to go to hell this year because the bridge on the main road to hell is badly in need of repair, a project that could close the road for three months. And the business owners are complaining. The president of the Hell Chamber of Commerce, Jim Lay, claims it'll close the town and send stores into bankruptcy. So the officials acknowledge that the repair work is going to cause disruption, but they insist that their plans to fix the road to hell spring from good intentions. The road suffers damage each year when hell freezes.
-
-[01:53:03] Art Bell:  
-When hell freezes over, which I'm sure it does on a regular basis in Michigan.
-
-[01:53:10] Caller 31 (Lee):  
-Absolutely, it does.
-
-[01:53:12] Art Bell:  
-Is there any lore on why they named their town Hell?
-
-[01:53:17] Caller 31 (Lee):  
-I don't know. I have no idea. I went there many, many years ago, and at that time in the '60s, it was a very, very tiny, tiny little town, which really didn't appear to have, you know, outstanding natural features, you know, like bubbling mud pots or anything that you.
-
-[01:53:40] Art Bell:  
-But you know what they could. You know what they could do that would really boost tourism.
-
-[01:53:45] Caller 31 (Lee):  
-What's that?
-
-[01:53:46] Art Bell:  
-They could drill a really, really deep hole.
-
-[01:53:50] Caller 31 (Lee):  
-You know, I thought about that hole when I saw this article.
-
-[01:53:53] Art Bell:  
-Well, there you are. As you well know, we have. Thank you very much for the call. The sounds from hell. We have those, and I've got them right here. Now, it is claimed that these were recorded in Siberia with a microphone that was located into a, actually lowered into a, not all the way in, but lowered into a nine mile deep hole. And here's what they came up with. Listen, here it is. On the Antichrist line, you are on the air.
-
-[01:54:53] Caller 32 (Nick):  
-Art?
-
-[01:54:53] Art Bell:  
-Yes.
-
-[01:54:53] Caller 32 (Nick):  
-Am I here?
-
-[01:54:54] Art Bell:  
-Well, only you know that for sure. You, but yes, yes, you're on the air.
-
-[01:54:59] Caller 32 (Nick):  
-I mean, with you, that's good. This is Nick. Satan, Scratch, Beelzebub, the Devil, the Father of Lies, the Enemy of Righteousness, the Prince of Darkness.
-
-[01:55:11] Art Bell:  
-It is you.
-
-[01:55:13] Caller 32 (Nick):  
-I would say, although I do appreciate the other callers.
-
-[01:55:17] Art Bell:  
-Well, of course you do. They are your subjects. You have a sense of humor. I can at least.
-
-[01:55:25] Caller 32 (Nick):  
-Well, sure. I was going to give you a little background.
-
-[01:55:30] Art Bell:  
-What do you think? What do you think about the guy who gave me the numbers seventy sixty five one sixty two sixty five one eighty seven one eighty two and then deducted sixty five to get six six six? Was he on the mark?
-
-[01:55:41] Caller 32 (Nick):  
-Well, Art, I don't work alone, so any subjects I can get to help and any help we can get, any false prophets or rumors are okay by me.
-
-[01:55:51] Art Bell:  
-You even foster those. You want those. You want other people to even think they are you.
-
-[01:55:59] Caller 32 (Nick):  
-You know, even your program is is very exciting to me at this time to share the lovely things that that come are in store.
-
-[01:56:09] Art Bell:  
-Lovely things that are in store for us. Yeah, that's one very important question to ask you if you're willing to tell us what lies ahead.
-
-[01:56:18] Caller 32 (Nick):  
-Well, you know, I'm a student of the past more than the future.
-
-[01:56:24] Art Bell:  
-Aren't they one and the same usually?
-
-[01:56:26] Caller 32 (Nick):  
-Well, I am a great scholar in the past and dwell on the past and hope that the future holds great things for me and those who follow me.
-
-[01:56:43] Art Bell:  
-What do you consider to be great things?
-
-[01:56:47] Caller 32 (Nick):  
-What you
-
-[01:56:47] Art Bell:  
-See, define great things.
-
-[01:56:49] Caller 32 (Nick):  
-You see, there needs to be opposition in all things. There could not be a God, without,
-
-[01:56:56] Art Bell:  
-Without you.
-
-[01:56:57] Caller 32 (Nick):  
-Yeah.
-
-[01:56:58] Art Bell:  
-Yeah, you know what? That that really, really, really makes sense. I mean, how would one delineate good if one did not have evil to consider?
-
-[01:57:08] Caller 32 (Nick):  
-You could not have good without bad. You could not have pleasure without pain.
-
-[01:57:13] Art Bell:  
-So.
-
-[01:57:14] Caller 32 (Nick):  
-You could not have light without darkness.
-
-[01:57:16] Art Bell:  
-Exactly. So you would be into the pain part and the darkness.
-
-[01:57:20] Caller 32 (Nick):  
-Well, not necessarily pain. It's just my plan versus his plan, and you see, in history of the past, when we part the veil and we go back beyond. Yes. We find that that there was one third of all the host of heaven that followed me. That's one third of all the souls who have ever been born into this world. That's a great number. Plus all the numbers who are just
-
-[01:57:46] Art Bell:  
-About the number that elected our president. Actually, it really is.
-
-[01:57:53] Caller 32 (Nick):  
-He's one of my favorites.
-
-[01:57:57] Art Bell:  
-Yes.
-
-[01:57:58] Caller 32 (Nick):  
-You know that.
-
-[01:57:59] Art Bell:  
-Yes. Yes. Yes.
-
-[01:58:01] Caller 32 (Nick):  
-Well, would you like to have one little history lesson and something you won't find in your Sunday school class?
-
-[01:58:06] Art Bell:  
-That's why I'm here.
-
-[01:58:08] Caller 32 (Nick):  
-Well, let's go back. I don't know if you've ever done any Bigfoot shows. If you've done any Bigfoot shows,
-
-[01:58:13] Art Bell:  
-Absolutely. I've done lots of Bigfoot shows.
-
-[01:58:16] Caller 32 (Nick):  
-They've never found any that I know of any real skeletons or anything of a giant hairy man.
-
-[01:58:22] Art Bell:  
-And why would that be?
-
-[01:58:24] Caller 32 (Nick):  
-Well, back in the beginning of the world, after just after Adam and Eve, they had two sons, Cain and Abel.
-
-[01:58:32] Art Bell:  
-Yep.
-
-[01:58:32] Caller 32 (Nick):  
-And Cain killed his brother Abel, and he was cursed that he would never be able to be killed, that he would be a wanderer and a sojourner through the world. And he said that that was too terrible for him. Cain was one of my first and greatest followers. Cain is Sasquatch, Bigfoot, who still roams the earth today.
-
-[01:58:52] Art Bell:  
-Wow! You're right. I never thought about that.
-
-[01:58:57] Caller 32 (Nick):  
-Would you like one more good one?
-
-[01:58:58] Art Bell:  
-Whatever you're willing to offer.
-
-[01:59:01] Caller 32 (Nick):  
-Well, at the Tower of Babel was one of my greatest times. I don't know if you've read the New or the Old Testament. The Tower of Babel in Iraq. Yeah. Yes. The Tower of Babel that was destroyed when the languages were confused. Do you know what I'm talking about?
-
-[01:59:17] Art Bell:  
-Yes, of course.
-
-[01:59:18] Caller 32 (Nick):  
-Well, the Tower of Babel, man was all of one language, and I had great influence among the people, and they began to build a great project. This project they called a tower. It wasn't a large, tall building, but if you read the Scripture carefully, it says that anything that would be imaginable to the people, they would be able to accomplish. God had to destroy it. God had to destroy it, or man would be able to do it. That tower was not a tall, senseless building.
-
-[01:59:47] Art Bell:  
-Yeah, I understand. Is there to be a final battle between good and you?
-
-[01:59:55] Caller 32 (Nick):  
-You know, good is kind of a good as whoever wins. If I win, I'll be good.
-
-[02:00:06] Art Bell:  
-Good is whoever wins. If I win, I'll be good. Yeah, you've got to think about it that way, I guess, huh?
-
-[02:00:11] Caller 32 (Nick):  
-Yeah. Now, if I win, everyone will say that I'm good.
-
-[02:00:16] Art Bell:  
-And we'll worship you.
-
-[02:00:18] Caller 32 (Nick):  
-Many do already.
-
-[02:00:22] Art Bell:  
-You're very serious, aren't you?
-
-[02:00:24] Caller 32 (Nick):  
-Sure. Many, many do. Bill Clinton
-
-[02:00:28] Art Bell:  
-Worships you.
-
-[02:00:30] Caller 32 (Nick):  
-Absolutely. Where do you think he gets his power?
-
-[02:00:32] Art Bell:  
-You know, once I had Father. The last time I had Father Malachi Martin. I don't know whether you happen to hear that or not.
-
-[02:00:42] Caller 32 (Nick):  
-No. No.
-
-[02:00:43] Art Bell:  
-He's a priest. Has consulted many priests.
-
-[02:00:47] Caller 32 (Nick):  
-Followers of me.
-
-[02:00:49] Art Bell:  
-Well, that may remain. Yeah, that may be true. But what I'm getting to here is, I asked Father Martin whether Bill Clinton was perfectly possessed, and you know what he said? No comment. You find that humorous?
-
-[02:01:03] Caller 32 (Nick):  
-I find it. I find his power comes from a great and powerful source.
-
-[02:01:10] Art Bell:  
-How long have you been aware of what and who you are?
-
-[02:01:14] Caller 32 (Nick):  
-Since the age of twelve.
-
-[02:01:16] Art Bell:  
-And your age now?
-
-[02:01:18] Caller 32 (Nick):  
-Thirty-five.
-
-[02:01:20] Art Bell:  
-That's about the right age. And you're certain of this? There is no.
-
-[02:01:25] Caller 32 (Nick):  
-I can see beyond the veil. I have seen beyond the veil from the beginning of time. I can go beyond the back and forth at will. And it's a great, wonderful experience because I can remember the things that all the people of this world did before they came here. All the things they did to put me down and to foil my plan and to take my power away.
-
-[02:01:52] Art Bell:  
-And your day now is close, is it not?
-
-[02:01:56] Caller 32 (Nick):  
-It is at hand.
-
-[02:01:58] Art Bell:  
-Your day is at hand.
-
-[02:01:59] Caller 32 (Nick):  
-My day is at hand.
-
-[02:02:00] Art Bell:  
-So there will be the battle. It will be soon, and the winner will be worshipped.
-
-[02:02:05] Caller 32 (Nick):  
-The winner will be worshipped. And remember, one third followed me then, and my numbers grow daily, hourly, minutely, secondly.
-
-[02:02:17] Art Bell:  
-Well, I don't doubt that. In fact, in some ways, the mere fact that I opened the Antichrist line and I get so many calls that it's just utterly jammed with people saying they are the Antichrist may be a testimonial to everything you have just said.
-
-[02:02:35] Caller 32 (Nick):  
-The only problem is with all the people that join me in my power, in my kingdom, in my dominion. Others get just as strong going the other way, becoming you would call righteous.
-
-[02:02:50] Art Bell:  
-And you think there are equal numbers becoming righteous?
-
-[02:02:55] Caller 32 (Nick):  
-There, maybe not. No, I am definitely gaining more ground. But the people who are becoming righteous are becoming more and more powerful in their righteousness, which is a great struggle for me.
-
-[02:03:09] Art Bell:  
-All right, I appreciate your call. Thank you. And your call is one that I'm going to have to think very hard about. This is Coast to Coast AM.
-
-[02:04:53] Art Bell:  
-Good morning. The Antichrist line is open. Therefore, what has been called the first-time caller line, well, actually, it could be one and the same, couldn't it? Anyway, the Antichrist line only at area code 702-727-1222. Somebody writes, "Who said that Antichrist is a man? Just more patriarchal propaganda." Well, I agree. I haven't. I just have not had any women call yet who claim to be that person. Somebody from New York writes, "You're a very cruel person. Antichrist line? Maybe you should close the line and look in the mirror." Well, that's what I have my studio cam for. You know, got a monitor right here. I'm looking at it. Oh my! You should see my studio picture.
-
-[02:05:59] Art Bell:  
-Here we go again. Don't forget that Antichrist line is for Antichrist people only. Those claiming to be or knowing to be the Antichrist. Line is jammed. I mean, it's jammed. Now, is that not some kind of comment on the state of society, or what? That the line is so jammed. Look at.
-
-[02:06:25] Caller 33 (Shirley):  
+[01:40:02] Caller 26 (Shirley):  
 Hi, Art.
 
-[02:06:25] Art Bell:  
+[01:40:02] Art Bell:  
 Hello.
 
-[02:06:26] Caller 33 (Shirley):  
+[01:40:03] Caller 26 (Shirley):  
 Hi, this is Shirley. Calling from Jackson, Michigan.
 
-[02:06:29] Art Bell:  
+[01:40:06] Art Bell:  
 Jackson, Michigan. Ah, yes.
 
-[02:06:31] Caller 33 (Shirley):  
+[01:40:08] Caller 26 (Shirley):  
 I think you're the Antichrist. Let me tell you why.
 
-[02:06:34] Art Bell:  
+[01:40:11] Art Bell:  
 Sure.
 
-[02:06:35] Caller 33 (Shirley):  
+[01:40:12] Caller 26 (Shirley):  
 We can't get any work done around here because all these guys sit around and listen to you all night, talking about aliens and you know,
 
-[02:06:44] Art Bell:  
+[01:40:21] Art Bell:  
 I mean, you've got to consider that it's true. I talk about what? I talk about ghosts. I talk about spirits.
 
-[02:06:53] Caller 33 (Shirley):  
+[01:40:30] Caller 26 (Shirley):  
 Right.
 
-[02:06:53] Art Bell:  
+[01:40:30] Art Bell:  
 I talk about flying saucers.
 
-[02:06:55] Caller 33 (Shirley):  
+[01:40:32] Caller 26 (Shirley):  
 Right.
 
-[02:06:55] Art Bell:  
+[01:40:32] Art Bell:  
 I talk about. I mean, you're absolutely right,
 
-[02:06:58] Caller 33 (Shirley):  
+[01:40:35] Caller 26 (Shirley):  
 Art. We can't even get our donuts delivered on time because our donut man listens to you in his car.
 
-[02:07:04] Art Bell:  
+[01:40:41] Art Bell:  
 So you see, I'm affecting the flock.
 
-[02:07:08] Caller 33 (Shirley):  
+[01:40:45] Caller 26 (Shirley):  
 Yes, and I definitely don't think the antichrist is a woman.
 
-[02:07:14] Art Bell:  
+[01:40:51] Art Bell:  
 Ah, now you are the second woman to say that.
 
-[02:07:18] Caller 33 (Shirley):  
+[01:40:55] Caller 26 (Shirley):  
 That's right.
 
-[02:07:19] Art Bell:  
+[01:40:56] Art Bell:  
 And that seems rather sexist. Now, if Christ was a male, as we know, then why could the antichrist not even logically be female?
 
-[02:07:31] Caller 33 (Shirley):  
+[01:41:08] Caller 26 (Shirley):  
 I just don't think a female. No way. It's got to be a male. I just wanted to let you know, Art, that these guys all love you, and they're not getting any work done.
 
-[02:07:41] Art Bell:  
+[01:41:18] Art Bell:  
 Well, you know, under the circumstances, I'm not sure they should love me.
 
-[02:07:45] Caller 33 (Shirley):  
+[01:41:22] Caller 26 (Shirley):  
 But and they didn't think I would get through. So.
 
-[02:07:50] Art Bell:  
+[01:41:27] Art Bell:  
 Well, so see, guys, she got through.
 
-[02:07:53] Caller 33 (Shirley):  
+[01:41:30] Caller 26 (Shirley):  
 That's right.
 
-[02:07:53] Art Bell:  
+[01:41:30] Art Bell:  
 She was meant to get through tonight.
 
-[02:07:55] Caller 33 (Shirley):  
+[01:41:32] Caller 26 (Shirley):  
 That's right. But we do love you, Art, and I hope you find what you're looking for.
 
-[02:07:59] Art Bell:  
+[01:41:36] Art Bell:  
 Thank you. Bye. Me too. I wish that for everybody that you find what you're looking for. On my Antichrist line, you are on the air. Hello.
 
-[02:08:07] Caller 34:  
+[01:41:44] Caller 27:  
 You know who this is.
 
-[02:08:09] Art Bell:  
+[01:41:46] Art Bell:  
 No.
 
-[02:08:10] Caller 34:  
+[01:41:47] Caller 27:  
 This is not the Antichrist, but this is the Anti-Antichrist, and my number is nine nine nine, and many people know it. Well, I was called as an eleven-year-old boy.
 
-[02:08:20] Art Bell:  
+[01:41:57] Art Bell:  
 Don't you have it turned upside down? Everybody else thinks it's six and six and six.
 
-[02:08:25] Caller 34:  
+[01:42:02] Caller 27:  
 I'm the Anti-Antichrist. I am nine nine nine. I am the Antichrist hunter, and people think I'm evil, because I understand everything he thinks and everything he plans.
 
-[02:08:37] Art Bell:  
+[01:42:14] Art Bell:  
 Now you weren't listening. Did I ask for the Anti-Antichrist? No, I asked for the Antichrist.
 
-[02:08:43] Caller 34:  
+[01:42:20] Caller 27:  
 But
 
-[02:08:43] Art Bell:  
+[01:42:20] Art Bell:  
 So you're on the wrong line, aren't you?
 
-[02:08:45] Caller 34:  
+[01:42:22] Caller 27:  
 Well, this is very intriguing that people
 
-[02:08:47] Art Bell:  
+[01:42:24] Art Bell:  
 Intriguing maybe, but you're on the wrong line. I said Antichrist, not Anti-Anti, not Antichrist Hitler, just Antichrist. See, people just don't listen. So frustrating. East of the Rockies, you're on the air. Hi.
+
+[01:42:41] Caller 28 (Dan):  
+Hi, Art. This is Dan in Virginia.
+
+[01:42:43] Art Bell:  
+Yes, Dan in Virginia. How are you doing?
+
+[01:42:45] Caller 28 (Dan):  
+Fantastic. Did you know yesterday that the capital, the U.S. capital, was exorcised?
+
+[01:42:52] Art Bell:  
+Ah, yes, I heard that. Yes, I know that an exorcist went there, and I believe pointed a sword up toward the steps in a symbolic exorcism. And then, after the ceremony, he declared he failed. I bet I didn't hear. Yeah, he declared he failed, and you can't imagine that one simple ceremony, particularly on the steps of the Capitol, could cleanse all that is wrong there.
+
+[01:43:20] Caller 28 (Dan):  
+Oh, I agree with that.
+
+[01:43:21] Art Bell:  
+That's too many devils drive out all at once.
+
+[01:43:23] Caller 28 (Dan):  
+I just thought it was incredible they even put it on the news.
+
+[01:43:27] Art Bell:  
+They did. Yeah. Yeah, it was one of those items they put on the news, and I thought how appropriate and honest that he would say he failed.
+
+[01:43:37] Caller 28 (Dan):  
+I agree. All right. Also, check with Stan Deyo on the earthquake and the bombs. All right. Okay.
+
+[01:43:46] Art Bell:  
+Thanks. All right. Thank you. Stan Deyo has a view on the earthquake and the bombs, huh? Guess I ought to do that. I'm Art Bell, and this is Coast to Coast AM.
+
+[01:45:20] Art Bell:  
+It well may be the Antichrist is located outside the country, right? Or he may be right here. So if the Antichrist is outside the country, then he needs to call me on the international line. You know, I never, I didn't, forgot about that. How could I have let that slip? The Antichrist could be in Canada. May well be in Canada. Antichrist could be in Australia, New Zealand, British Isles, Switzerland, anywhere, right? So I'll have to take Antichrist calls on the international line as well, which of course is available to you right now. You get the AT&T operator in whatever country you're in, Transylvania, and call 800-893-0903, and you'll get through. It's free call from anywhere in the world.
+
+[01:46:41] Art Bell:  
+Okay, here we go again. On the Antichrist line, you're on the air. Hello, my child. Child, your child?
+
+[01:46:54] Caller 29:  
+It is I.
+
+[01:46:55] Art Bell:  
+It is you, huh? It's really you.
+
+[01:46:58] Caller 29:  
+The one and only.
+
+[01:47:00] Art Bell:  
+How are we to know? How what can you tell us that will make us believe you are the one? You live now, and you are the one.
+
+[01:47:09] Caller 29:  
+There is evil everywhere. For I am the one giving it out.
+
+[01:47:14] Art Bell:  
+You're actually causing the evil.
+
+[01:47:17] Caller 29:  
+Our children are my children.
+
+[01:47:21] Art Bell:  
+So what are our children doing? Evil things in many cases, and you claim to be responsible for that.
+
+[01:47:31] Caller 29:  
+Who else could be responsible?
+
+[01:47:34] Art Bell:  
+Good point. Good point. What are your plans for the future?
+
+[01:47:40] Caller 29:  
+Destruction. Utter destruction.
+
+[01:47:45] Art Bell:  
+Utter destruction. Fire and brimstone.
+
+[01:47:51] Caller 29:  
+If you will, I tell one thing to all: three evil words. Tommy Boy Malloy, gotcha. WABC, kind of sliveroo. Ha ha ha ha ha ha ha ha ha ha ha.
+
+[01:48:20] Art Bell:  
+Yeah, you can't count. That was far more than three words. You're an underachiever. On my Antichrist line, you're on the air.
+
+[01:48:31] Caller 30:  
+Neil Rogers is the Antichrist.
+
+[01:48:33] Art Bell:  
+Neil Rogers? He hung up too. You think Neil Rogers is? Most people think Bill Gates or Bill Clinton. On my Antichrist line, you're on the air.
+
+[01:48:45] Caller 31:  
+Hello.
+
+[01:48:45] Art Bell:  
+Hello.
+
+[01:48:46] Caller 31:  
+Yeah, is this Art Bell?
+
+[01:48:48] Art Bell:  
+Good guess.
+
+[01:48:49] Caller 31:  
+Hold on a second. I gotta get these earphones off my head. Okay.
+
+[01:48:52] Art Bell:  
+All right.
+
+[01:48:53] Caller 31:  
+All right. You called in and you for verification.
+
+[01:48:57] Art Bell:  
+Well, are you the Antichrist?
+
+[01:48:59] Caller 31:  
+Okay. The parable is this: I'm either the Hebrew Messiah or I'm the Christian Antichrist. Am I the one person or am I two separate persons?
+
+[01:49:11] Art Bell:  
+Well, you tell me.
+
+[01:49:12] Caller 31:  
+You want some proof?
+
+[01:49:13] Art Bell:  
+Yeah. Okay. Absolutely. All right. Let's have it.
+
+[01:49:18] Caller 31:  
+Okay. There are six beasts in Genesis, and they start from Cainan and go to Lamech. If you want to take these numbers down and all your listeners too, get their pencils out. You'll have the verification.
+
+[01:49:40] Art Bell:  
+And how many numbers are there?
+
+[01:49:41] Caller 31:  
+There are six six numbers.
+
+[01:49:43] Art Bell:  
+All right, give them to me.
+
+[01:49:44] Caller 31:  
+Okay, starting at Cainan now.
+
+[01:49:47] Art Bell:  
+Now just give me the numbers.
+
+[01:49:49] Caller 31:  
+Okay, that's seventy.
+
+[01:49:50] Art Bell:  
+Seventy.
+
+[01:49:51] Caller 31:  
+Sixty-five. Sixty-five. One sixty-two. One sixty-two. Sixty-five. Sixty-five. One eighty-seven. One eighty-seven. And one eighty-two.
+
+[01:50:04] Art Bell:  
+One eighty-two. And those are the numbers that prove that you are the Antichrist.
+
+[01:50:08] Caller 31:  
+Now hold on now. Seventy-sixty-five. Okay, now out of those numbers, one eighty-seven and one eighty-two. You have to take Enoch's sixty-five years away, because when you total the total six numbers, it comes to seven hundred and thirty-one.
+
+[01:50:22] Art Bell:  
+Yeah.
+
+[01:50:23] Caller 31:  
+And if you take Enoch's sixty-five birth years away.
+
+[01:50:28] Art Bell:  
+Yeah.
+
+[01:50:29] Caller 31:  
+You end up with six, six, six.
+
+[01:50:31] Art Bell:  
+Well, I'll be darned if you don't. You sure do.
+
+[01:50:34] Caller 31:  
+I know everything about the Bible and everything is coming, Art.
+
+[01:50:38] Art Bell:  
+You do?
+
+[01:50:38] Caller 31:  
+Yes. Call me back and have your caller make sure they want me to come on. Thank you.
+
+[01:50:43] Art Bell:  
+Ah, you're welcome. All right. Well, there's the proof. Seventy-sixty-five, one-sixty-two, sixty-five, one-eighty-seven, which is the murder thing, right? One eighty-two is seven thirty-one minus sixty-five. Obviously, six, six, six. East of the Rockies, you're on the air. Hi. Hello there.
+
+[01:51:06] Caller 32 (Walt):  
+Hello. Hello. Who's this?
+
+[01:51:09] Art Bell:  
+Who do you think it is?
+
+[01:51:11] Caller 32 (Walt):  
+The Art Bell show
+
+[01:51:12] Art Bell:  
+Is the only possibility. I'm the only one here.
+
+[01:51:16] Caller 32 (Walt):  
+Okay, that's good. Hey, Art, this is your affiliate, WKBZ in Muskegon, Michigan.
+
+[01:51:22] Art Bell:  
+Ah, yes.
+
+[01:51:23] Caller 32 (Walt):  
+Yeah, it's Walt, the engineer.
+
+[01:51:24] Art Bell:  
+Hi, Walt.
+
+[01:51:25] Caller 32 (Walt):  
+I tell you what, Art. You know, you're talking about the weather.
+
+[01:51:27] Art Bell:  
+Yes.
+
+[01:51:28] Caller 32 (Walt):  
+We got our butt kicked.
+
+[01:51:29] Art Bell:  
+I know.
+
+[01:51:30] Caller 32 (Walt):  
+Big time.
+
+[01:51:31] Art Bell:  
+I know. Look, most of the meteorologists who have spoken on this have said the jet stream came and touched the ground.
+
+[01:51:38] Caller 32 (Walt):  
+That's it. You got it. We've been running on. You ready for this? We've been running on a World War II submarine diesel engine on a big generator since Sunday night. Wow. And I and the solid state transmitters don't like it because it's not frequency stable. So I had to fire up the old tube type.
+
+[01:51:55] Art Bell:  
+That's right. That's right. Solid state gets real picky when you start getting a few cycles off.
+
+[01:52:01] Caller 32 (Walt):  
+Oh yeah, especially the transmitters because they-they their modulation scheme is based on 60 cycles, and if it's even a cycle off, man, it's not good.
+
+[01:52:09] Art Bell:  
+Well, I know that, and I had to go and get a much better generator for my location here.
+
+[01:52:15] Caller 32 (Walt):  
+That's what we're thinking about here too. We had a problem getting the old diesel bird fired up, but we got it up and we kept yon.
+
+[01:52:22] Art Bell:  
+When do you expect that you're going to get commercial power back?
+
+[01:52:26] Caller 32 (Walt):  
+Well, the thing is, we're the we've been on sporadically with the generator, but steady since about early Monday morning, and we had the power company. I finally called and complained and said, "We're media, get us back on." They showed up here about eleven thirty with a truck and started going down the road and we haven't seen it since. Oh man! Who knows? But in the state of Michigan, they still got over 200,000 people out of power.
+
+[01:52:49] Art Bell:  
+My God, 200,000!
+
+[01:52:52] Caller 32 (Walt):  
+Yeah,
+
+[01:52:53] Art Bell:  
+That's absolute. People have no idea how violent the weather has been. This
+
+[01:52:56] Caller 32 (Walt):  
+Oh, it was. I stood with at my front door and watched the storm come through, and it came through at seventy miles an hour. They said, and it was horizontal rain. I could swear those trees uprooted all over the place here, and I could swear I saw the maples in my front yard. Those trunks were bent, and I was crossing my fingers.
+
+[01:53:17] Art Bell:  
+That's scary stuff.
+
+[01:53:18] Caller 32 (Walt):  
+You got that right. My wife was sitting in the couch, just going, "Oh my God!"
+
+[01:53:21] Art Bell:  
+You know. Yeah, I've been saying, as you well know, for a long time now, that we are in the middle of a quickly changing weather pattern.
+
+[01:53:28] Caller 32 (Walt):  
+Oh, I believe it.
+
+[01:53:30] Art Bell:  
+And I think it's self evident now. Where it's going to go, I have no idea. But the fact that it is changing, no question about global warming. Whatever you want to believe, is doing it. Something's doing it, and it is changing. That's all I know.
+
+[01:53:45] Caller 32 (Walt):  
+Yeah, I wish I had a Baygen Freeplay with the light. I'll tell you.
+
+[01:53:48] Art Bell:  
+Well, my advice is to get on the list and get one.
+
+[01:53:52] Caller 32 (Walt):  
+Yeah, I've got some other stuff from C. Crane. He's got a pretty cool place going there.
+
+[01:53:55] Art Bell:  
+Very cool.
+
+[01:53:56] Caller 32 (Walt):  
+Very cool.
+
+[01:53:57] Art Bell:  
+Hey, you know why?
+
+[01:53:58] Caller 32 (Walt):  
+Yeah.
+
+[01:53:58] Art Bell:  
+Because when they began, they dedicated themselves to finding and selling the best, and they really meant it. And they test and they sell nothing but the best. It's a very unique company,
+
+[01:54:12] Caller 32 (Walt):  
+And it's very good too.
+
+[01:54:13] Art Bell:  
+All right, my friend. Thank you.
+
+[01:54:15] Caller 32 (Walt):  
+Thank you, Art.
+
+[01:54:15] Art Bell:  
+You take care, and thanks for keeping us up on the air with a generator. You imagine that? Since Sunday. West of the Rockies, you're on the air. Hi.
+
+[01:54:29] Caller 33 (Lee):  
+Oh yes, intriguing night, Art. This is Lee from Gig Harbor.
+
+[01:54:33] Art Bell:  
+Yes.
+
+[01:54:34] Caller 33 (Lee):  
+I have possibly relevant little news clip for you.
+
+[01:54:39] Art Bell:  
+All right.
+
+[01:54:39] Caller 33 (Lee):  
+This comes from the little metropolis of Hell, Michigan.
+
+[01:54:44] Art Bell:  
+Hell, Michigan. There is indeed such a place, isn't there?
+
+[01:54:47] Caller 33 (Lee):  
+Yes, I've been there.
+
+[01:54:49] Art Bell:  
+Uh huh. And back.
+
+[01:54:50] Caller 33 (Lee):  
+And back. This news clip, they sent me this without saying what paper it came from, but probably came from the Jackson Citizen Patriot. And it states that the that it may be a little harder to go to hell this year because the bridge on the main road to hell is badly in need of repair, a project that could close the road for three months. And the business owners are complaining. The president of the Hell Chamber of Commerce, Jim Lay, claims it'll close the town and send stores into bankruptcy. So the officials acknowledge that the repair work is going to cause disruption, but they insist that their plans to fix the road to hell spring from good intentions. The road suffers damage each year when hell freezes.
+
+[01:55:42] Art Bell:  
+When hell freezes over, which I'm sure it does on a regular basis in Michigan.
+
+[01:55:49] Caller 33 (Lee):  
+Absolutely, it does.
+
+[01:55:51] Art Bell:  
+Is there any lore on why they named their town Hell?
+
+[01:55:56] Caller 33 (Lee):  
+I don't know. I have no idea. I went there many, many years ago, and at that time in the '60s, it was a very, very tiny, tiny little town, which really didn't appear to have, you know, outstanding natural features, you know, like bubbling mud pots or anything that you.
+
+[01:56:19] Art Bell:  
+But you know what they could. You know what they could do that would really boost tourism.
+
+[01:56:24] Caller 33 (Lee):  
+What's that?
+
+[01:56:25] Art Bell:  
+They could drill a really, really deep hole.
+
+[01:56:29] Caller 33 (Lee):  
+You know, I thought about that hole when I saw this article.
+
+[01:56:32] Art Bell:  
+Well, there you are. As you well know, we have. Thank you very much for the call. The sounds from hell. We have those, and I've got them right here. Now, it is claimed that these were recorded in Siberia with a microphone that was located into a, actually lowered into a, not all the way in, but lowered into a nine mile deep hole. And here's what they came up with. Listen, here it is. On the Antichrist line, you are on the air.
+
+[01:57:32] Caller 34 (Nick):  
+Art?
+
+[01:57:32] Art Bell:  
+Yes.
+
+[01:57:32] Caller 34 (Nick):  
+Am I here?
+
+[01:57:33] Art Bell:  
+Well, only you know that for sure. You, but yes, yes, you're on the air.
+
+[01:57:38] Caller 34 (Nick):  
+I mean, with you, that's good. This is Nick. Satan, Scratch, Beelzebub, the Devil, the Father of Lies, the Enemy of Righteousness, the Prince of Darkness.
+
+[01:57:50] Art Bell:  
+It is you.
+
+[01:57:52] Caller 34 (Nick):  
+I would say, although I do appreciate the other callers.
+
+[01:57:56] Art Bell:  
+Well, of course you do. They are your subjects. You have a sense of humor. I can at least.
+
+[01:58:04] Caller 34 (Nick):  
+Well, sure. I was going to give you a little background.
+
+[01:58:09] Art Bell:  
+What do you think? What do you think about the guy who gave me the numbers seventy sixty five one sixty two sixty five one eighty seven one eighty two and then deducted sixty five to get six six six? Was he on the mark?
+
+[01:58:20] Caller 34 (Nick):  
+Well, Art, I don't work alone, so any subjects I can get to help and any help we can get, any false prophets or rumors are okay by me.
+
+[01:58:30] Art Bell:  
+You even foster those. You want those. You want other people to even think they are you.
+
+[01:58:38] Caller 34 (Nick):  
+You know, even your program is is very exciting to me at this time to share the lovely things that that come are in store.
+
+[01:58:48] Art Bell:  
+Lovely things that are in store for us. Yeah, that's one very important question to ask you if you're willing to tell us what lies ahead.
+
+[01:58:57] Caller 34 (Nick):  
+Well, you know, I'm a student of the past more than the future.
+
+[01:59:03] Art Bell:  
+Aren't they one and the same usually?
+
+[01:59:05] Caller 34 (Nick):  
+Well, I am a great scholar in the past and dwell on the past and hope that the future holds great things for me and those who follow me.
+
+[01:59:22] Art Bell:  
+What do you consider to be great things?
+
+[01:59:26] Caller 34 (Nick):  
+What you
+
+[01:59:26] Art Bell:  
+See, define great things.
+
+[01:59:28] Caller 34 (Nick):  
+You see, there needs to be opposition in all things. There could not be a God, without,
+
+[01:59:35] Art Bell:  
+Without you.
+
+[01:59:36] Caller 34 (Nick):  
+Yeah.
+
+[01:59:37] Art Bell:  
+Yeah, you know what? That that really, really, really makes sense. I mean, how would one delineate good if one did not have evil to consider?
+
+[01:59:47] Caller 34 (Nick):  
+You could not have good without bad. You could not have pleasure without pain.
+
+[01:59:52] Art Bell:  
+So.
+
+[01:59:53] Caller 34 (Nick):  
+You could not have light without darkness.
+
+[01:59:55] Art Bell:  
+Exactly. So you would be into the pain part and the darkness.
+
+[01:59:59] Caller 34 (Nick):  
+Well, not necessarily pain. It's just my plan versus his plan, and you see, in history of the past, when we part the veil and we go back beyond. Yes. We find that that there was one third of all the host of heaven that followed me. That's one third of all the souls who have ever been born into this world. That's a great number. Plus all the numbers who are just
+
+[02:00:25] Art Bell:  
+About the number that elected our president. Actually, it really is.
+
+[02:00:32] Caller 34 (Nick):  
+He's one of my favorites.
+
+[02:00:36] Art Bell:  
+Yes.
+
+[02:00:37] Caller 34 (Nick):  
+You know that.
+
+[02:00:38] Art Bell:  
+Yes. Yes. Yes.
+
+[02:00:40] Caller 34 (Nick):  
+Well, would you like to have one little history lesson and something you won't find in your Sunday school class?
+
+[02:00:45] Art Bell:  
+That's why I'm here.
+
+[02:00:47] Caller 34 (Nick):  
+Well, let's go back. I don't know if you've ever done any Bigfoot shows. If you've done any Bigfoot shows,
+
+[02:00:52] Art Bell:  
+Absolutely. I've done lots of Bigfoot shows.
+
+[02:00:55] Caller 34 (Nick):  
+They've never found any that I know of any real skeletons or anything of a giant hairy man.
+
+[02:01:01] Art Bell:  
+And why would that be?
+
+[02:01:03] Caller 34 (Nick):  
+Well, back in the beginning of the world, after just after Adam and Eve, they had two sons, Cain and Abel.
+
+[02:01:11] Art Bell:  
+Yep.
+
+[02:01:11] Caller 34 (Nick):  
+And Cain killed his brother Abel, and he was cursed that he would never be able to be killed, that he would be a wanderer and a sojourner through the world. And he said that that was too terrible for him. Cain was one of my first and greatest followers. Cain is Sasquatch, Bigfoot, who still roams the earth today.
+
+[02:01:31] Art Bell:  
+Wow! You're right. I never thought about that.
+
+[02:01:36] Caller 34 (Nick):  
+Would you like one more good one?
+
+[02:01:37] Art Bell:  
+Whatever you're willing to offer.
+
+[02:01:40] Caller 34 (Nick):  
+Well, at the Tower of Babel was one of my greatest times. I don't know if you've read the New or the Old Testament. The Tower of Babel in Iraq. Yeah. Yes. The Tower of Babel that was destroyed when the languages were confused. Do you know what I'm talking about?
+
+[02:01:56] Art Bell:  
+Yes, of course.
+
+[02:01:57] Caller 34 (Nick):  
+Well, the Tower of Babel, man was all of one language, and I had great influence among the people, and they began to build a great project. This project they called a tower. It wasn't a large, tall building, but if you read the Scripture carefully, it says that anything that would be imaginable to the people, they would be able to accomplish. God had to destroy it. God had to destroy it, or man would be able to do it. That tower was not a tall, senseless building.
+
+[02:02:26] Art Bell:  
+Yeah, I understand. Is there to be a final battle between good and you?
+
+[02:02:34] Caller 34 (Nick):  
+You know, good is kind of a good as whoever wins. If I win, I'll be good.
+
+[02:02:45] Art Bell:  
+Good is whoever wins. If I win, I'll be good. Yeah, you've got to think about it that way, I guess, huh?
+
+[02:02:50] Caller 34 (Nick):  
+Yeah. Now, if I win, everyone will say that I'm good.
+
+[02:02:55] Art Bell:  
+And we'll worship you.
+
+[02:02:57] Caller 34 (Nick):  
+Many do already.
+
+[02:03:01] Art Bell:  
+You're very serious, aren't you?
+
+[02:03:03] Caller 34 (Nick):  
+Sure. Many, many do. Bill Clinton
+
+[02:03:07] Art Bell:  
+Worships you.
+
+[02:03:09] Caller 34 (Nick):  
+Absolutely. Where do you think he gets his power?
+
+[02:03:11] Art Bell:  
+You know, once I had Father. The last time I had Father Malachi Martin. I don't know whether you happen to hear that or not.
+
+[02:03:21] Caller 34 (Nick):  
+No. No.
+
+[02:03:22] Art Bell:  
+He's a priest. Has consulted many priests.
+
+[02:03:26] Caller 34 (Nick):  
+Followers of me.
+
+[02:03:28] Art Bell:  
+Well, that may remain. Yeah, that may be true. But what I'm getting to here is, I asked Father Martin whether Bill Clinton was perfectly possessed, and you know what he said? No comment. You find that humorous?
+
+[02:03:42] Caller 34 (Nick):  
+I find it. I find his power comes from a great and powerful source.
+
+[02:03:49] Art Bell:  
+How long have you been aware of what and who you are?
+
+[02:03:53] Caller 34 (Nick):  
+Since the age of twelve.
+
+[02:03:55] Art Bell:  
+And your age now?
+
+[02:03:57] Caller 34 (Nick):  
+Thirty-five.
+
+[02:03:59] Art Bell:  
+That's about the right age. And you're certain of this? There is no.
+
+[02:04:04] Caller 34 (Nick):  
+I can see beyond the veil. I have seen beyond the veil from the beginning of time. I can go beyond the back and forth at will. And it's a great, wonderful experience because I can remember the things that all the people of this world did before they came here. All the things they did to put me down and to foil my plan and to take my power away.
+
+[02:04:31] Art Bell:  
+And your day now is close, is it not?
+
+[02:04:35] Caller 34 (Nick):  
+It is at hand.
+
+[02:04:37] Art Bell:  
+Your day is at hand.
+
+[02:04:38] Caller 34 (Nick):  
+My day is at hand.
+
+[02:04:39] Art Bell:  
+So there will be the battle. It will be soon, and the winner will be worshipped.
+
+[02:04:44] Caller 34 (Nick):  
+The winner will be worshipped. And remember, one third followed me then, and my numbers grow daily, hourly, minutely, secondly.
+
+[02:04:56] Art Bell:  
+Well, I don't doubt that. In fact, in some ways, the mere fact that I opened the Antichrist line and I get so many calls that it's just utterly jammed with people saying they are the Antichrist may be a testimonial to everything you have just said.
+
+[02:05:14] Caller 34 (Nick):  
+The only problem is with all the people that join me in my power, in my kingdom, in my dominion. Others get just as strong going the other way, becoming you would call righteous.
+
+[02:05:29] Art Bell:  
+And you think there are equal numbers becoming righteous?
+
+[02:05:34] Caller 34 (Nick):  
+There, maybe not. No, I am definitely gaining more ground. But the people who are becoming righteous are becoming more and more powerful in their righteousness, which is a great struggle for me.
+
+[02:05:48] Art Bell:  
+All right, I appreciate your call. Thank you. And your call is one that I'm going to have to think very hard about. This is Coast to Coast AM.
+
+[02:07:32] Art Bell:  
+Good morning. The Antichrist line is open. Therefore, what has been called the first-time caller line, well, actually, it could be one and the same, couldn't it? Anyway, the Antichrist line only at area code 702-727-1222. Somebody writes, "Who said that Antichrist is a man? Just more patriarchal propaganda." Well, I agree. I haven't. I just have not had any women call yet who claim to be that person. Somebody from New York writes, "You're a very cruel person. Antichrist line? Maybe you should close the line and look in the mirror." Well, that's what I have my studio cam for. You know, got a monitor right here. I'm looking at it. Oh my! You should see my studio picture.
+
+[02:08:38] Art Bell:  
+Here we go again. Don't forget that Antichrist line is for Antichrist people only. Those claiming to be or knowing to be the Antichrist. Line is jammed. I mean, it's jammed. Now, is that not some kind of comment on the state of society, or what? That the line is so jammed. Look at.
 
 [02:09:04] Caller 35:  
 Hi, Art Bell.
