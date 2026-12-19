@@ -1770,8 +1770,11 @@ I'm sorry?
 [01:46:51] Caller 12 (Dennis):  
 And like you say, we need to study them further.
 
+[01:46:54] Jose Escamilla:  
+Yeah.
+
 [01:46:54] Art Bell:  
-Yeah. Yeah. In other words, the evidence is so strong in this video that it does demand - it absolutely demands study.
+Yeah. In other words, the evidence is so strong in this video that it does demand - it absolutely demands study.
 
 [01:47:00] Jose Escamilla:  
 It demands scientific study.
@@ -1795,7 +1798,13 @@ Yes. Hello.
 Hello.
 
 [01:47:12] Caller 13 (Bud Z):  
-Hi. This is Bud Z from Potland, Oregon. Oh, and I just wanted to comment that one's for Willie. Anyways, do they seem to have an intelligence to them?
+Hi. This is Bud Z from Potland, Oregon.
+
+[01:47:17] Art Bell:  
+Hello, Bud.
+
+[01:47:19] Caller 13 (Bud Z):  
+Oh, and I just wanted to comment that one's for Willie. Anyways, do they seem to have an intelligence to them?
 
 [01:47:29] Art Bell:  
 That - boy, that you know, Jose, you're welcome to try the answer. I asked it earlier. It seems hard to answer. How do you ascribe intelligence to movement that you can't?

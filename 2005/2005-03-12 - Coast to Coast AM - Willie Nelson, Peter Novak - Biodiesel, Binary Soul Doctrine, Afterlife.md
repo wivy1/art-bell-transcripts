@@ -1924,7 +1924,10 @@ Uh huh. A consequence of what you did in your prior life. All right, my guest is
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:35:08] Art Bell:  
-It is. My guest is Peter Novak. He'll be back in a moment. Tomorrow night. Jim Berkland will be here, and with all the volcanoes popping, you know, of course, Mount St. Helens this last week, and that's not all. In Russia, all around the world, and a lot of earthquakes occurring. It's well, actually, a perfect time for Jim Berkland. Now we'll talk about what's going on with the Earth tomorrow night. It could use a little discussion, I would say, but in a moment, back to Peter Novak. Once again, here's Peter Novak. Peter, in your own personal life, do you think that you've connected the two halves of your mind sufficiently that you expect reincarnation as a whole?
+It is. My guest is Peter Novak. He'll be back in a moment. Tomorrow night, Jim Berkland will be here, and with all the volcanoes popping, you know, of course, Mount St. Helens this last week, and that's not all. In Russia, all around the world, and a lot of earthquakes occurring. It's well, actually, a perfect time for Jim Berkland. Now we'll talk about what's going on with the Earth tomorrow night. It could use a little discussion, I would say, but in a moment, back to Peter Novak.
+
+[02:35:54] Art Bell:  
+Once again, here's Peter Novak. Peter, in your own personal life, do you think that you've connected the two halves of your mind sufficiently that you expect reincarnation as a whole?
 
 [02:36:07] Peter Novak:  
 No, I don't.

@@ -878,7 +878,7 @@ Oh yes.
 Anyway, that was probably- well, I have another one.
 
 [00:46:09] Art Bell:  
-Now that'll do one per customer, and that's a beauty.
+No, that'll do. One per customer, and that's a beauty.
 
 [00:46:11] Caller 3 (Steve):  
 Can I tell you something about your UFO observation? It's real quick.
@@ -1229,7 +1229,7 @@ Actually, I do, sir. It happened in Anchorage, Alaska. A friend of mine was work
 You bet.
 
 [01:07:04] Caller 7 (Dean):  
-So finally, after much how you say finagling, because it was kind of a military base, he finally let me go one weekend when everybody was kind of like in transition between different, I guess they, because you had to literally live in this mountain when you got shipped in here, so it was kind of weird. It was like once you got into the you know through the about 20 minute railroad trip, it was you're pretty much locked in.
+So finally, after much, how do you say, finagling, because it was kind of a military base, he finally let me go one weekend when everybody was kind of like in transition between different, I guess they, because you had to literally live in this mountain when you got shipped in here, so it was kind of weird. It was like once you got into the you know through the about 20 minute railroad trip, it was you're pretty much locked in.
 
 [01:07:24] Art Bell:  
 Wow.
@@ -2639,7 +2639,7 @@ And I lived by myself with my dog before he died, so you know the kind of the ha
 The hair is going up on the back of my neck.
 
 [02:41:01] Caller 21 (Roe):  
-And he had this real stern look on his face, and I thought, Oh my God, he knows every bad thing I've ever done in my life now. And so I said, "It's Dad. Is that you?" He had this thing that he used to do when he was upset with you, and his eyelids would flutter and his eyes would roll in the back of his head, and all you could see were the whites of his eyes. And he started doing that, like, "Idiot, can't you see me sitting here?" And so I went across the bed and I wrapped my arms around him, and he wrapped his arms around me, and he just hugged me very tight. And I was with him like that for about 30 minutes. He never said a word. I never said another word. I went to sleep with my head on my father's chest, and when I woke up the next morning, he was gone, and I had been tucked into bed, and here I was, like 38 years old. I had been tucked into bed, and the covers had been pulled up over me, where the covers hadn't even been turned down.
+And he had this real stern look on his face, and I thought, Oh my God, he knows every bad thing I've ever done in my life now. And so I said, "It's Dad. Is that you?" He had this thing that he used to do when he was upset with you, and his eyelids would flutter and his eyes would roll in the back of his head, and all you could see were the whites of his eyes. And he started doing that, like, "You idiot, can't you see me sitting here?" And so I went across the bed and I wrapped my arms around him, and he wrapped his arms around me, and he just hugged me very tight. And I was with him like that for about 30 minutes. He never said a word. I never said another word. I went to sleep with my head on my father's chest, and when I woke up the next morning, he was gone, and I had been tucked into bed, and here I was, like 38 years old. I had been tucked into bed, and the covers had been pulled up over me, where the covers hadn't even been turned down.
 
 [02:42:12] Art Bell:  
 Wow, I don't even know what to say to that.

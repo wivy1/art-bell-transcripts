@@ -211,7 +211,7 @@ Okay.
 And never once an interesting side of this. When we've had Catholic Church officials, we've had them talk to us and everything else. Not one word was misspelled during the whole time.
 
 [00:10:18] Art Bell:  
-Not one
+Not one word.
 
 [00:10:19] Vance Davis:  
 Out of eight sessions, not one misspelled word.
@@ -1395,7 +1395,7 @@ I agree, and we're still trying to find the answers, Art.
 On the Wildcard Line, you're on the air with Vance Davis. Hello. Hello there. No, I guess you're not. That was a click. All right, Wildcard Line, you're on the air with Vance Davis. Hello.
 
 [00:58:51] Caller 4 (Carrie):  
-Hi, Art. Carrie from Sacramento.
+Hi, Art. This is Carrie from Sacramento.
 
 [00:58:53] Art Bell:  
 Hi, Carrie.
@@ -1473,7 +1473,7 @@ Yes,
 They get very, very tired. We were ready to go out for more. We were very energized.
 
 [01:00:37] Caller 4 (Carrie):  
-You had some good entities coming.
+You had some good entities coming through.
 
 [01:00:38] Vance Davis:  
 Yeah, we weren't tired at all.
@@ -1536,10 +1536,10 @@ On your comment, Art.
 Yes.
 
 [01:03:32] Vance Davis:  
-I would look at it logically. Most people know the government probably uses this stuff. Anybody intelligent knows because some of it may be true, some of it may not be.
+I would look at it logically. Most people know the government probably uses this stuff. Anybody intelligent knows because some of it may be true, some of it may not be true.
 
 [01:03:43] Art Bell:  
-Well, they haven't experimented with advanced; they're they're derelict.
+Well, if they haven't experimented with advanced, they're they're derelict.
 
 [01:03:48] Vance Davis:  
 Exactly, and Russia does it openly. We just don't do it openly because, quote, the normal public doesn't necessarily believe in a lot of this.
@@ -2092,7 +2092,7 @@ Really.
 Really.
 
 [01:27:00] Art Bell:  
-You going to do? Move to another location in the country?
+What are you going to do? Move to another location in the country?
 
 [01:27:04] Caller 12 (Theodore):  
 No, no, no. I'm staying here for right now. But you know, I'm waiting. You know, because I know that this false Messiah is coming, and that's who the Antichrist is. I want you to know that, and he's going to fool a lot of people. And I'm very very nervous, not only for being on the show, but just because of what's going to happen.
@@ -2380,10 +2380,10 @@ I received a letter a couple days ago, and
 Wait a minute. Have you called before? You have. You're not allowed to call again on this line.
 
 [01:38:59] Caller 15:  
-I've never called
+I've never called before.
 
 [01:39:00] Art Bell:  
-You've never called before.
+Oh, you've never called before?
 
 [01:39:01] Caller 15:  
 No.
@@ -2637,7 +2637,7 @@ Of course.
 I've been getting faxes. Everybody's talking about June 9. That's today.
 
 [01:47:58] Caller 17:  
-Yeah. Yeah. As far as biblical prophecy goes, the only thing that I can see as far as the significance of dating times and things that we are to know about would probably be if you follow the Hebrew scriptures, would be September 15th of 1994 or 1996. I tend personally to believe it be 94, which is supposed to be the scheduled Day of Atonement. And if you follow along the schedules of the Jubilees and the time periods and histories of biblical prophecy, that is supposed to be the close of man's probation time. Probation period.
+Yeah. Yeah. As far as biblical prophecy goes, the only thing that I can see as far as the significance of dating times and things that we are to know about would probably be if you follow the Hebrew scriptures, would be September 15th of 1994 or 1996. I tend personally to believe it would be 94, which is supposed to be the scheduled Day of Atonement. And if you follow along the schedules of the Jubilees and the time periods and histories of biblical prophecy, that is supposed to be the close of man's probation time. Probation period.
 
 Now, if you follow along with Revelation and Daniel, the plagues, the falling plagues, and the trumpets and things, those things are not supposed to happen until after the close of probation of mankind.
 

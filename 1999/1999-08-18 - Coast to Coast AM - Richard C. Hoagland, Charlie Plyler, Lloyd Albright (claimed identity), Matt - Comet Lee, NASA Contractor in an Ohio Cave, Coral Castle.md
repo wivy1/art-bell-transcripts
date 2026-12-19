@@ -873,151 +873,151 @@ All right, fascinating. All right, Richard, hold on. We're at the bottom of the 
 [01:03:53] Art Bell:  
 Let me tell you what we have. We have a number of stories indicating that a man named Lloyd Albright, a NASA scientist or a computer fellow at Kennedy, left his home in Florida and went to Ohio, where he was found in a cave. And we've been confirming the story; indeed, have confirmed it. I've even got an AP confirmation now that we'll try and get a link to as soon as I can talk to Keith. In the meantime, you're not going to believe this, and I'm not sure I do, but I tend to because somebody sent me the private number. I think that I've got Lloyd Albright on the phone. I'm not sure.  Where are you in Florida?
 
-[01:05:23] Lloyd Albright (claimed identity):  
+[01:05:23] Lloyd Albright:  
 Central East Coast.
 
 [01:05:25] Art Bell:  
 Central East Coast, and you are?
 
-[01:05:29] Lloyd Albright (claimed identity):  
+[01:05:29] Lloyd Albright:  
 I work as a subcontractor with NASA.
 
 [01:05:32] Art Bell:  
 As a subcontractor, you do. It said in the story that you do some sort of computer work.
 
-[01:05:39] Lloyd Albright (claimed identity):  
+[01:05:39] Lloyd Albright:  
 Utility software.
 
 [01:05:41] Art Bell:  
 Utility software for the shuttle program?
 
-[01:05:43] Lloyd Albright (claimed identity):  
+[01:05:43] Lloyd Albright:  
 Software just basically data conversion and reporting.
 
 [01:05:48] Art Bell:  
 Data conversion and reporting.
 
-[01:05:50] Lloyd Albright (claimed identity):  
+[01:05:50] Lloyd Albright:  
 Correct.
 
 [01:05:52] Art Bell:  
 All right, we, Lloyd, have been reading a story about you that appeared actually in a number newspapers, and even apparently in the Associated Press at some level, that you went to Ohio with your car and you were found in a cave.
 
-[01:06:07] Lloyd Albright (claimed identity):  
+[01:06:07] Lloyd Albright:  
 Well, I wasn't really inside the cave. Basically, I was outside of the cave. Basically, I'm going through a bit of marriage stress and -
 
 [01:06:21] Art Bell:  
 Marriage stress.
 
-[01:06:22] Lloyd Albright (claimed identity):  
+[01:06:22] Lloyd Albright:  
 Yes, marital stress. I'm probably facing a divorce right now.
 
 [01:06:29] Art Bell:  
 Sorry to hear that, Lloyd. Why? Everybody wants to know why you would have so many guns and so much.
 
-[01:06:38] Lloyd Albright (claimed identity):  
+[01:06:38] Lloyd Albright:  
 It was just I was kind of like distraught, if you might say, over the possibility of divorce.
 
 [01:06:44] Art Bell:  
 Yes.
 
-[01:06:44] Lloyd Albright (claimed identity):  
+[01:06:44] Lloyd Albright:  
 Because I've been married 23 years,
 
 [01:06:45] Art Bell:  
 Sure.
 
-[01:06:48] Lloyd Albright (claimed identity):  
+[01:06:48] Lloyd Albright:  
 Two and a half years courting, and the thought of facing real divorce was somehow almost unhinging. Instead of like facing the stress of that, I projected it onto this comet idea, just use that, or just my mind latched onto the idea as a reason to leave.
 
 [01:07:12] Art Bell:  
 So, the mental stress of your divorce was somehow converted to the stories you've been hearing. The obvious question everybody has, Lloyd, is, did you have any information as a subcontractor for NASA?
 
-[01:07:30] Lloyd Albright (claimed identity):  
+[01:07:30] Lloyd Albright:  
 No, absolutely not.
 
 [01:07:32] Art Bell:  
 That caused you to make this move?
 
-[01:07:33] Lloyd Albright (claimed identity):  
+[01:07:33] Lloyd Albright:  
 No, no. What happened exactly was, I happened to belong to a group that dabbles with psychic stuff. Unfortunately, I made a grievous error, and that I happened to be awake at the same time as a lady in Ohio, and we both like tried to read for each other, and came up with completely bogus, but information that motivated me to go up there.
 
 [01:08:02] Art Bell:  
 Really, do you understand why people are concerned about the story?
 
-[01:08:07] Lloyd Albright (claimed identity):  
+[01:08:07] Lloyd Albright:  
 They think I might have secret information or whatever. On and on and on.
 
 [01:08:13] Art Bell:  
 Exactly.
 
-[01:08:13] Lloyd Albright (claimed identity):  
+[01:08:13] Lloyd Albright:  
 Well, if you look at the hierarchy of NASA, they divide up the work geographically, and that while I have access to some data, I definitely have no access to planetary trajectory or visual or other data except over the web, and that's the same that everybody has.
 
 [01:08:35] Art Bell:  
 All right, Lloyd. Look, I know you're in trauma. You're up in the middle of the night. I suppose your phone's been ringing all day long, huh?
 
-[01:08:43] Lloyd Albright (claimed identity):  
+[01:08:43] Lloyd Albright:  
 Oh, actually, I haven't been here.
 
 [01:08:45] Art Bell:  
 How long -
 
-[01:08:45] Lloyd Albright (claimed identity):  
+[01:08:45] Lloyd Albright:  
 We even had the news crews out here.
 
 [01:08:47] Art Bell:  
 They had news crews.
 
-[01:08:48] Lloyd Albright (claimed identity):  
+[01:08:48] Lloyd Albright:  
 Yeah, interviewing my neighbors. What do you know about them?
 
 [01:08:51] Art Bell:  
 And so, when? How long ago did you get home?
 
-[01:08:54] Lloyd Albright (claimed identity):  
+[01:08:54] Lloyd Albright:  
 Let's see, Friday.
 
 [01:08:57] Art Bell:  
 Friday?
 
-[01:08:57] Lloyd Albright (claimed identity):  
+[01:08:57] Lloyd Albright:  
 Yeah.
 
 [01:08:57] Art Bell:  
 So then, what have you been doing all that time? Have you been back?
 
-[01:09:01] Lloyd Albright (claimed identity):  
+[01:09:01] Lloyd Albright:  
 Going to work.
 
 [01:09:02] Art Bell:  
 You've been back at work.
 
-[01:09:04] Lloyd Albright (claimed identity):  
+[01:09:04] Lloyd Albright:  
 Yeah.
 
 [01:09:04] Art Bell:  
 Trying to work. You work at home?
 
-[01:09:05] Lloyd Albright (claimed identity):  
+[01:09:05] Lloyd Albright:  
 It's no. No, I go to work and then I go home. No problem.
 
 [01:09:10] Art Bell:  
 You go to work and go home.
 
-[01:09:11] Lloyd Albright (claimed identity):  
+[01:09:11] Lloyd Albright:  
 Yep. Nothing else.
 
 [01:09:12] Art Bell:  
 Completely remarkable. Well, listen, I really, really want to thank you, Lloyd, for coming.
 
-[01:09:17] Lloyd Albright (claimed identity):  
+[01:09:17] Lloyd Albright:  
 I respect your radio program and have enjoyed it monthly.
 
 [01:09:22] Art Bell:  
 Good night. Get some sleep, Lloyd.
 
-[01:09:23] Lloyd Albright (claimed identity):  
+[01:09:23] Lloyd Albright:  
 Good night. Will do.
 
 [01:09:24] Art Bell:  

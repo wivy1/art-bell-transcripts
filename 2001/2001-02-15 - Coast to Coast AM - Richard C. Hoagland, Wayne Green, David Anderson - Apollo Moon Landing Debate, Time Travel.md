@@ -479,7 +479,7 @@ All right, gentlemen, hold on. We're at the bottom of the hour. We'll come back 
 Hello everybody, from the desert of the sea, this is Maggie. Do you want to take a ride?
 
 [00:22:15] Art Bell:  
-But I'd use Maggie to keep it short because we don't really want calls right now. I'm going to get back into this as quickly as I can. Richard C. Hoagland and Wayne Green are here. We'll be right back. Ooh, that was a thunderbolt. That's the garbage cans. Oh well, here we go.
+But I'd use Maggie to keep it short because we don't really want calls right now. I'm going to get back into this as quickly as I can. Richard C. Hoagland and Wayne Green are here. We'll be right back. Ooh, that wasn't the thunderbolt. That's the garbage cans. Oh well, here we go.
 
 [00:22:33] Richard C. Hoagland:  
 Well, it's very appropriate because this is garbage.
@@ -680,7 +680,13 @@ I-
 On the other hand, we got the film. The thing, boys and girls, is we've got the film.
 
 [00:35:08] Art Bell:  
-I have this old naive belief that Americans working at NASA never ever would have for any reason killed our own in such a tragic way. I can't believe it.
+I have this old naive belief that Americans working at NASA never ever would have for any reason killed our own in such a tragic way.
+
+[00:35:20] Richard C. Hoagland:  
+Well, who said it was NASA employees?
+
+[00:35:21] Art Bell:  
+I can't believe it.
 
 [00:35:22] Richard C. Hoagland:  
 Who said it was NASA employees?
@@ -1957,13 +1963,13 @@ Caller, you think you could contact him privately?
 Sure.
 
 [02:13:42] Art Bell:  
-It sounds like it's a marriage made in heaven. I'm falling in love here. I hear you, Anne. Thank you.
+It sounds like it's a marriage made in heaven. Hey, I'm falling in love here. I hear you, Anne. Thank you.
 
 [02:13:49] Caller 1 (Anne):  
 Thank you.
 
 [02:13:49] Art Bell:  
-And thank you so much. Take care. Holy mackerel! I'd like that call. I wasn't ready for that one at all. All right, Wildcard Line, you're on the air with Doctor David Anderson. Hello.
+And thank you so much. Take care. Holy mackerel! I like that call. I wasn't ready for that one at all. All right, Wildcard Line, you're on the air with Doctor David Anderson. Hello.
 
 [02:14:01] Caller 2 (Zen Man):  
 Hello, Art. Doctor Anderson.

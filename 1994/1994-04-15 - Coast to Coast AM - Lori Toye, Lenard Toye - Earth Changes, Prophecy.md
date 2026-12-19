@@ -470,7 +470,7 @@ It's determined by our
 Choices.
 
 [00:34:18] Lori Toye:  
-It's determined by choices. Let me read this to you. I got this in the mail, and I have to share this. It comes from Bob Webb of the Consciousness Network in Seattle.
+It's determined by our choices. Let me read this to you. I got this in the mail, and I have to share this. It comes from Bob Webb of the Consciousness Network in Seattle.
 
 The thinking of consciousness, the thinking you and I know by direct experience, is without restraint. We are free to think as we wish, and all our thoughts are equally real and productive of the conditions of our experience. But some thoughts harmonize with others, and others are antagonistic to each other.
 
@@ -500,7 +500,7 @@ But God bless our free will.
 Yes.
 
 [00:36:33] Lori Toye:  
-Because we can turn it around any time. Martin Luther King said, "If I knew the world was going to end tomorrow, I'd still plant my apple tree today." And what he was Is that I am going to keep my faith? I'm going to keep my hope because I have been blessed with free will and I have the ability to make a conscious choice. And those choices every day can change the world.
+Because we can turn it around any time. Martin Luther King said, "If I knew the world was going to end tomorrow, I'd still plant my apple tree today." And what he was saying is that I am going to keep my faith. I'm going to keep my hope because I have been blessed with free will and I have the ability to make a conscious choice. And those choices every day can change the world.
 
 And if you notice in the I Am America map, and this is the third stage of prophecy, and it's known as the Mystic Message. You notice all those coastlines and everything on there.
 
@@ -585,7 +585,7 @@ Right. Now that is one of the potentials in the prophecies that that is what we 
 Well, if you look at current events, Lori, and you look at the present state of this country, where do you find hope that things are turning in the direction you would hope for that would avert this prophecy? Where do you find hope for that, Lori?
 
 [00:42:42] Lori Toye:  
-I see it every day. We it here the spiritual awakening. When I first started studying Ascended Masters teachings back in 1978, and I'm just a babe. I mean, I've met so many other wonderful people out there who have studied and devoted their whole lives to this. I couldn't find the work, but at a few select places, and I'd have to usually special order it.
+I see it every day. We call it here the spiritual awakening. When I first started studying Ascended Masters teachings back in 1978, and I'm just a babe. I mean, I've met so many other wonderful people out there who have studied and devoted their whole lives to this. I couldn't find the work, but at a few select places, and I'd have to usually special order it.
 
 And now there are New Age bookstores everywhere. Everyone is very open and talking about this connection that they're making to their inner self.
 
@@ -1154,7 +1154,7 @@ This is a very common thing, and I think where we're at now in terms of evolutio
 You think it's a natural function.
 
 [01:17:06] Lori Toye:  
-It's a natural function, and and we limit it by our labels, and and like I said before, I mean this is a natural thing that happens to us, I think just by nature, the fact of the lifestyles that we're leading right now do everything to shut down the natural part of us that is part of this life giving force. I think that there are many prophets out there, many prophetic.
+It's a natural function, and and we limit it by our labels, and and like I said before, I mean this is a natural thing that happens to us, I think just by nature, the fact of the lifestyles that we're leading right now do everything to shut down the natural part of us that is part of this life giving force. I think that there are many prophets out there, many prophetic people.
 
 [01:17:33] Art Bell:  
 All right, well, let us try another one of them here on our toll free line. You're on the air with Lori Toye.
@@ -1574,7 +1574,7 @@ We're all needed.
 All right. On the toll-free line, you're on the air. Hello.
 
 [01:37:53] Caller 16:  
-Yes, I'm calling from KSD, St. Louis. I'm sort of like you are. I think I'm searching for something, but I'm not sure that this was it. For example, when you had Neil Chase on, he would answer. You'd ask a question, he had an answer. It was a clear, concise answer that we can understand. Somehow, I'm not really hearing any answers to any of the questions, even the simple one like, "What are these Golden Age cities?" And I, I want something to grasp onto, but I'm not hearing it here. Instead, I think I'm hearing Tammy Faye Bakker, and and I, I think I'm hearing a, you know, I think it's just rhetoric. I think I'm hearing, "Send me your money, and I'll get along fine." But it's not answering my questions.
+Yes, I'm calling from KSD, St. Louis. I'm sort of like you are. I think I'm searching for something, but I'm not sure that this was it. For example, when you had Neil Chase on, he would answer a question. You'd ask a question, he had an answer. It was a clear, concise answer that we can understand. Somehow, I'm not really hearing any answers to any of the questions, even the simple one like, "What are these Golden Age cities?" And I, I want something to grasp onto, but I'm not hearing it here. Instead, I think I'm hearing Tammy Faye Bakker, and and I, I think I'm hearing a, you know, I think it's just rhetoric. I think I'm hearing, "Send me your money, and I'll get along fine." But it's not answering my questions.
 
 [01:38:41] Art Bell:  
 All right, let's ask that specific question. What are these Golden Age cities, Lori?
@@ -1890,9 +1890,9 @@ I really wanted to share something with you since we're everybody's sharing diff
 Great.
 
 [01:54:16] Caller 21:  
-But I had a I had an experience at the age of 24 years old of a new birth, and it happened when I went into my home, and then I felt God's presence, and I used to wonder when people would say about being born again, and I experienced a spiritual birth, and that was the day when I took Christ as my personal Savior, and I have never been the same
+But I had a I had an experience at the age of 24 years old of a new birth, and it happened when I went into my home, and then I felt God's presence, and I used to wonder when people would say about being born again, and I experienced a spiritual birth, and that was the day when I took Christ as my personal Savior, and I have never been the same since.
 
-and I know in my heart that God is the Great I Am, and He's made such a difference in me, even in my thinking, and in my my appetites for things. He just it's like I became clay and He was the Potter, and I thought I'd share that with you, honey.
+And I know in my heart that God is the Great I Am, and He's made such a difference in me, even in my thinking, and in my my appetites for things. He just it's like I became clay and He was the Potter, and I thought I'd share that with you, honey.
 
 [01:55:02] Lori Toye:  
 Thanks for sharing your heart.
