@@ -1146,7 +1146,10 @@ All right, all Doctor. Hold that answer. Hold that answer. We'll be right back. 
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [01:42:12] Art Bell:  
-It absolutely is. My guest is Dr. Barry Taff, who worked with the Parapsychology Lab at UCLA's Neuropsychiatric Institute, investigating paranormal cases for nine years. Some of the most famous ones, many of which have been made into movies or videos, books have been written because they really happened. Do you believe? All right, back now to Doctor Barry Taff, and let's pick up where we left off. Abduction cases, paranormal phenomenon of the type that is documented in the photographs on my web page, and I only have a few. There really are quite a few more, Doctor. I don't have, aren't there?
+It absolutely is. My guest is Dr. Barry Taff, who worked with the Parapsychology Lab at UCLA's Neuropsychiatric Institute, investigating paranormal cases for nine years. Some of the most famous ones, many of which have been made into movies or videos, books have been written because they really happened. Do you believe?
+
+[01:42:56] Art Bell:  
+All right, back now to Doctor Barry Taff, and let's pick up where we left off. Abduction cases, paranormal phenomenon of the type that is documented in the photographs on my web page, and I only have a few. There really are quite a few more, Doctor. I don't have, aren't there?
 
 [01:43:14] Barry Taff:  
 Yes, there are many more.

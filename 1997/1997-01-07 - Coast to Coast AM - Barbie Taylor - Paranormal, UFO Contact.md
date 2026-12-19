@@ -694,7 +694,7 @@ Sure.
 [00:59:07] Art Bell:  
 Good. Because I'm feeling this is going to be interesting. I wonder if he was in another dimension. We'll be right back.
 
-[00:59:18] Unknown Speaker 2 (recording):  
+[00:59:30] Unknown Speaker 2 (recording):  
 This is the CBC Radio Network.
 
 [00:59:33] Art Bell:  
@@ -962,7 +962,7 @@ To organize our activities.
 Correct. Well, it also comes from the fact, thank you, that we are mortal beings, and so it is necessary that we measure time, if for no other reason than to know how much time we've got here, roughly, and to conduct our daily activities. So that's right, and it may well be that what we call the other side, for lack of a better term, simply may not measure time the way we do. You agree with that, Doctor?
 
 [01:31:04] Barbie Taylor:  
-I certainly think that that is undoubtedly very true, and that's why we can't quite perceive how it must be on the other side. And when we think in terms of reincarnation, and we think about somebody coming back, we think, well, how long are they there before they would come back? You know, what period of time is there in between? Because we're constantly perceiving things in terms of this linear model of time, and I don't believe that's what, and I believe that quantum physics is beginning to show, but that's not the way it really is. It's just the way we conceptualize.
+I certainly think that that is undoubtedly very true, and that's why we can't quite perceive how it must be on the other side. And when we think in terms of reincarnation, and we think about somebody coming back, we think, well, how long are they there before they would come back? You know, what period of time is there in between? Because we're constantly perceiving things in terms of this linear model of time, and I don't believe that's what, and I believe that quantum physics is beginning to show, but that's not the way it really is. It's just the way we conceptualize it.
 
 [01:31:39] Art Bell:  
 All right, Wildcard Line, you're on the air with Dr. Barbie Taylor. Hello.
@@ -974,7 +974,13 @@ Oh, thank you very much. How's that lovely wife, Ramona, doing?
 Fine, thank you.
 
 [01:31:47] Caller 6:  
-Good. That's great. Well, Doctor, I have a question for you. Okay. I'd like to challenge you to something. The next time you get together with some of your colleagues and you're trying to draw something extraterrestrial into our atmosphere, why don't you just try, just for the heck of it, to see if you can draw some of those MIAs and POWs that are still living in Southeast Asia to see if they could come home? Do you think that's possible?
+Good. That's great. Well, Doctor, I have a question for you.
+
+[01:31:50] Barbie Taylor:  
+Okay.
+
+[01:31:51] Caller 6:  
+I'd like to challenge you to something. The next time you get together with some of your colleagues and you're trying to draw something extraterrestrial into our atmosphere, why don't you just try, just for the heck of it, to see if you can draw some of those MIAs and POWs that are still living in Southeast Asia to see if they could come home? Do you think that's possible?
 
 [01:32:12] Barbie Taylor:  
 Well, I don't think in the type of techniques that we're doing that-that's going to be accomplished. But I certainly think it's important that there are people who continue to hold that in consciousness and deal with it in a political kind of a way, so that that reality can happen.

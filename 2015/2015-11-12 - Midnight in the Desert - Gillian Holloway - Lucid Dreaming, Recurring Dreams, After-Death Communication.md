@@ -1046,6 +1046,9 @@ Well, be different kind of Sean.
 [01:21:47] Gillian Holloway:  
 Hi, Sean.
 
+[01:21:48] Caller 3 (Sean):  
+I really am.
+
 [01:21:49] Art Bell:  
 You're using Sean's computer, right?
 
@@ -1239,7 +1242,10 @@ Like a temple, or... Yeah. That's kind of the feeling that you get. It's like a 
 Yeah, yeah.
 
 [01:30:42] Art Bell:  
-Well, there sure is. There is more to dreaming than we think. I mean, obviously, we're able to go other places, do other things that we could normally never ever do, and that's why we're doing programs like this. Let's go to Raymond somewhere in the world. Raymond, where are you?
+Well, there sure is. There is more to dreaming than we think. I mean, obviously, we're able to go other places, do other things that we could normally never ever do, and that's why we're doing programs like this.
+
+[01:30:58] Art Bell:  
+Let's go to Raymond somewhere in the world. Raymond, where are you?
 
 [01:31:03] Caller 6 (Raymond):  
 Hi, Art. I'm in the UK.
@@ -2237,7 +2243,10 @@ Listen, my friend, I am so sorry to do this to you, but we are out of time. Hold
 Okay. Thank you.
 
 [02:23:58] Art Bell:  
-Okay. Don't hang up. Don't hang up. Doctor Holloway, I want to thank you so, so very much for a wonderful program, and I think we've got links to your website and all that up there, don't we?
+Okay. Don't hang up. Don't hang up.
+
+[02:24:00] Art Bell:  
+Doctor Holloway, I want to thank you so, so very much for a wonderful program, and I think we've got links to your website and all that up there, don't we?
 
 [02:24:10] Gillian Holloway:  
 Yes, yes, you do.
