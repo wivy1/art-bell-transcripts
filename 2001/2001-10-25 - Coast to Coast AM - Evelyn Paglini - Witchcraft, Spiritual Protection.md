@@ -1580,7 +1580,13 @@ Is it okay if I call you Artie?
 No.
 
 [01:37:33] Caller 12:  
-All right. Art, Dr. Evelyn, how are you? Fine, sir. I have a quick question. Actually, two questions. I'll make it quick. I had an ex-employer threaten myself and my family, kind of similar to your story earlier. And my initial gut reaction was to, you know, inflict threats on them as well. And actually, I am very, very frightened by the threats. However, I don't want anything too bad come to them. I just basically want them to leave us alone. What would you suggest?
+All right. Art, Dr. Evelyn, how are you?
+
+[01:37:35] Evelyn Paglini:  
+Fine, sir.
+
+[01:37:37] Caller 12:  
+I have a quick question. Actually, two questions. I'll make it quick. I had an ex-employer threaten myself and my family, kind of similar to your story earlier. And my initial gut reaction was to, you know, inflict threats on them as well. And actually, I am very, very frightened by the threats. However, I don't want anything too bad come to them. I just basically want them to leave us alone. What would you suggest?
 
 [01:38:07] Evelyn Paglini:  
 Oh, pink candle, peace, love, and harmony. In other words, what you can do is you can send them peace and love and understanding and have harmony in the relationship. If you want them to move away, then there is another ritual where you can send them to find something better in life, a new opportunity, a better business, a bigger home. And so this way, what you are doing is removing the influence, and yet you are sending them no evil, no negativity, and no harm. You are only enhancing their life.

@@ -5152,7 +5152,13 @@ Yes, yes. We have a friend of ours in New Year's Eve with us, and she has all yo
 Well, I thank you for the call and all that obvious support. Thanks so much. Thank you, sir. Take care. All right, that's Anchorage, Alaska. Well, I guess then they did have a bomb threat. Shame. So many cities down here in what they call the Lower 48. They say they call it other things down here too. We went through it without being scathed, basically. Keith tells me the Naval Observatory clock screwed up. Now that would be something. That report on a website about the Naval Observatory clock. So there's you know there's going to be a lot that's going to happen over the next few days. East of the Rockies, you're on the air.
 
 [05:21:09] Caller 46 (Tom):  
-Hi. Hello, Art. How are you? Fine. Tom from New Jersey.
+Hi. Hello, Art. How are you?
+
+[05:21:10] Art Bell:  
+Fine.
+
+[05:21:11] Caller 46 (Tom):  
+This is Tom from New Jersey.
 
 [05:21:12] Art Bell:  
 Hi, Tom.
