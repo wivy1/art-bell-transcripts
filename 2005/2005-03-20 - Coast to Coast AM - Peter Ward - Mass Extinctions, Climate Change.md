@@ -1514,7 +1514,7 @@ Yeah, me too. Sometimes this piece of bumper music is just the right thing at ju
 Peter Ward, my guest, has a brand new book. It's called Gorgon. Oh, there's a title for you, Gorgon, and you ought to see the monster that is depicted right below. Well, it seems like the moon's up there. Where's that Earth? No, I think it's a moon. And then there's this horrible monster. Horrible monster. It says Gorgon, the monsters that ruled the planet before dinosaurs and how they died in the greatest catastrophe in Earth's history. And that's your new book, right?
 
 [01:52:17] Peter Ward:  
-The mouthful, is it? Yes, it is.
+It's a mouthful, isn't it? Yes, it is.
 
 [01:52:19] Art Bell:  
 Yeah, but that's still cool. I mean, that's a horrible-looking monster there.

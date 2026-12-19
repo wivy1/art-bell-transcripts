@@ -1109,7 +1109,13 @@ Is it-
 They say it's safety.
 
 [01:22:58] Art Bell:  
-Yes or no? Yes, it's a yes?
+Yes or no?
+
+[01:22:58] Robert Zimmerman:  
+Yes.
+
+[01:22:59] Art Bell:  
+It's a yes?
 
 [01:23:01] Robert Zimmerman:  
 Yes, they have said it is safety. Yes, that they don't want to go. It's not safe.

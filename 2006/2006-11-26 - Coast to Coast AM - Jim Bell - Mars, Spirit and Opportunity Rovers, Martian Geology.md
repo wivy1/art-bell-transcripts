@@ -230,7 +230,7 @@ That's going back. I'm gonna tell you that would be one to really think about. B
 I thought it was fine. I thought it was predictable, and I guess I'm kind of like the stock market. The stock market just loves it when we have divided government.
 
 [00:33:21] Caller 4 (Stephen):  
-Didn't go up, didn't it? And one other thing, I really enjoyed your guest last night, Joel Garreau. He was really good.
+It did go up, didn't it? And one other thing, I really enjoyed your guest last night, Joel Garreau. He was really good.
 
 [00:33:28] Art Bell:  
 He was good, wasn't he?

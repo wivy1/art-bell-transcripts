@@ -1356,7 +1356,7 @@ Well, I suppose you could be standing on a road and not see the car coming, and
 Well, that's true too.
 
 [02:43:28] Art Bell:  
-Have any warning whatsoever? West of the Rockies, you're on the air with Raymond, Doctor Raymond Moody. Hi.
+Not have any warning whatsoever? West of the Rockies, you're on the air with Raymond, Doctor Raymond Moody. Hi.
 
 [02:43:34] Caller 17 (Tim):  
 Hi, how are you? This is Tim from Phoenix.

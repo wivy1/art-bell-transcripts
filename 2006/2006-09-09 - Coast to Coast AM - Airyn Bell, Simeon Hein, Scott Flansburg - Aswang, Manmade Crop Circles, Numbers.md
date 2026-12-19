@@ -140,7 +140,7 @@ Yeah.
 So that, ladies and gentlemen, is aswang. I guess now the picture we have here was sent to me by somebody here in the Philippines. I don't know who sent it. It was anonymous, but it's not pixelized. It's not faked. It's real. Whatever the hell it is, it's real. And you say though that aswang normally would not come out during the day. Is that right?
 
 [00:04:59] Airyn Bell:  
-Yeah. Nobody did. They did not come out by daytime. At night.
+Yeah. Normally, they did not come out by daytime. At night.
 
 [00:05:05] Art Bell:  
 Only at night.
