@@ -419,10 +419,10 @@ Yes.
 I'm speaking not as a Wiccan, but as a member of a major mainstream Christian religion.
 
 [00:51:28] Art Bell:  
-Okay, fine.
+Okay, fine. But you're telling me it works.
 
 [00:51:28] M. R. Franks:  
-But if your Wicca works, so does prayer.
+So does prayer.
 
 [00:51:32] Art Bell:  
 But it really works, Professor. I'm trying to really nail this one down. It really works. In other words, it's not just a psychological something. It really works.
@@ -500,7 +500,7 @@ Two slit. S-L-I-T experiment.
 Okay.
 
 [00:56:42] M. R. Franks:  
-We're into the field of quantum physics now, and we're going back almost a century. But I believe it was Thomas Young trying to figure out whether light was a particle or a wave. Cut two slits in of, I don't know if it was metal or paper or what, but if you project light through that, if it's a particle, you'd expect to see on the wall behind the piece of paper the two slits reproduced. If it's a wave, you'd have an interference pattern. We're all familiar with these interference patterns when we throw two stones in a pond; you get an interference pattern.
+We're into the field of quantum physics now, and we're going back almost a century. But I believe it was Thomas Young trying to figure out whether light was a particle or a wave. Cut two slits in a piece of, I don't know if it was metal or paper or what, but if you project light through that, if it's a particle, you'd expect to see on the wall behind the piece of paper the two slits reproduced. If it's a wave, you'd have an interference pattern. We're all familiar with these interference patterns when we throw two stones in a pond; you get an interference pattern.
 
 [00:57:22] Art Bell:  
 The ripples.
@@ -1421,10 +1421,10 @@ In the French Quarter.
 Well, then that would be an admission by some high level of Catholic official, at least in that area, in the New Orleans area, an admission that it works.
 
 [02:03:43] M. R. Franks:  
-I would think so. They
+I would think so.
 
 [02:03:45] Art Bell:  
-And how could they live?
+And how could they?
 
 [02:03:46] M. R. Franks:  
 She would literally go to mass herself, consider herself a good Catholic, and go out into St. Louis Cemetery, right on the grounds of the main cathedral in New Orleans, which is named after St. Louis.
@@ -1571,7 +1571,7 @@ All right, I shall.
 How does he remain in her show when he's chosen? You know, another consciousness intervenes and chooses a separate path.
 
 [02:16:03] M. R. Franks:  
-Well, first of all, we may travel in groups through the universe. It's kind of like, and this is not original with me, a park in which there are several entrances, or there's an entrance at one end and an exit at the other, and some people walk the straightest path between the two. Others may veer off to the right, walk around the pond, look at the flowers, and rejoin the main path. Others may veer off in yet a different direction, but there may be a general well-trodden path through the park. And I'm not suggesting that each of us is unique at we are unique, yes, in our path the paths that we take, but not at every moment isolated and not transversing the same set of universes that others transverse.
+Well, first of all, we may travel in groups through the universe. It's kind of like, and this is not original with me, a park in which there are several entrances, or there's an entrance at one end and an exit at the other, and some people walk the straightest path between the two. Others may veer off to the right, walk around the pond, look at the flowers, and rejoin the main path. Others may veer off in yet a different direction, but there may be a general well-trodden path through the park. And I'm not suggesting that each of us is unique. We are unique, yes, in our path, the paths that we take, but not at every moment isolated and not transversing the same set of universes that others transverse.
 
 [02:17:13] Art Bell:  
 But I okay, I'm sorry. You're going to have to break it down. Her boyfriend goes shooting off in a new direction. He finds some other cute little face and leaves our caller who called a moment ago. But in her world, her universe, he remains with her. How can one consciousness be in both places?
@@ -1619,7 +1619,7 @@ Certainly, any force equal to God, I have a trouble accepting, but I don't have 
 Well, you explained it as simply a lack of good, not as
 
 [02:20:58] M. R. Franks:  
-Certainly is. It certainly is, and that can take on a force of its own.
+It certainly is. It certainly is, and that can take on a force of its own.
 
 [02:21:04] Art Bell:  
 Okay. A wildcard line. You're on the air with Professor Franks. Hello. Hello. Hello. Hello. Yes, it's you. Hi.
@@ -1628,7 +1628,7 @@ Okay. A wildcard line. You're on the air with Professor Franks. Hello. Hello. He
 Hi. Okay. I think it's a classic instruction to students seeking enlightenment is to live in the moment. And as you were describing the parallel universes, in your theory, it made me think of a non-linear arrangement of infinite nows. So I guess my question is, how is past, present, and future explained in your theory?
 
 [02:21:42] M. R. Franks:  
-All right. That is a very good question. Even conventional parallel universe theory accepts that time is but an illusion of consciousness. Even the Deutsch Everett interpretations, the original theories of parallel universe, accept that. If you've got a series of static universes that are like footage in a motion picture film, only instead of going in just one line, it's arranged in a structure or lattice such that consciousness can move about within this lattice. It might be useful to think of hexagonal tiles on a floor, or it might be useful to think a box full of cubes stacked together.
+All right. That is a very good question. Even conventional parallel universe theory accepts that time is but an illusion of consciousness. Even the Deutsch Everett interpretations, the original theories of parallel universe, accept that. If you've got a series of static universes that are like footage in a motion picture film, only instead of going in just one line, it's arranged in a structure or lattice such that consciousness can move about within this lattice. It might be useful to think of hexagonal tiles on a floor, or it might be useful to think of a box full of cubes stacked together.
 
 [02:22:34] Art Bell:  
 You are about to say, aren't you? Consciousness can travel in the past, present,
@@ -1652,7 +1652,7 @@ Yes,
 Yes, sir.
 
 [02:23:23] Caller 4 (Jason):  
-Hey, I was wondering if you're you were talking earlier about like the universe is static. Now, have you ever considered that the universe might be a holograph? Because, like you know, like you look at a hologram and it captures a three dimensional image on a two dimensional surface, and that image is static. Yet our consciousness perceives that image as three dimensional or motion. Now, what I'm thinking is that I've also come up with this theory earlier about that our consciousness moves through these parallel universes at a certain speed, but that the speed is sort of like you know extraction of the past events are based on future events which flow through our consciousness and that since we occupy space, open that something too crazy.
+Hey, I was wondering if you're you were talking earlier about like the universe is static. Now, have you ever considered that the universe might be a holograph? Because, like you know, like you look at a hologram and it captures a three dimensional image on a two dimensional surface, and that image is static. Yet our consciousness perceives that image as three dimensional or motion. Now, what I'm thinking is that I've also come up with this theory earlier about that our consciousness moves through these parallel universes at a certain speed, but that the speed is sort of like you know extraction of the past events are based on future events which flow through our consciousness and that since we occupy space, I hope I'm not sounding too crazy.
 
 [02:24:28] Art Bell:  
 I'm not quite getting all this.
