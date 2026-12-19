@@ -272,10 +272,10 @@ The reasons are the cofactors are many. I mean, I don't claim to know what drive
 It's true.
 
 [00:28:40] Jeffrey Scott Holland:  
-So, and we can get to those cofactors here in a bit. But anyway,
+So, and we can get to those cofactors here in a bit.
 
 [00:28:46] Art Bell:  
-Your story, continue with that.
+But anyway, your story. Continue with that.
 
 [00:28:48] Jeffrey Scott Holland:  
 Well, this man, this bearded, naked man with vines and mud all over him, tromping through. I mean, we're totally in the middle of nowhere at this point. I got there by car and then hiked several miles. How he got here, I have no idea. But his eyes seem to show like a little bit of intelligence. But I mean, he was basically out there now, this is sort of the classic. This is what sparked me to thinking about feral humans, obviously, because this person did not seem to be a person anymore, as we understand the term. But the similarities.
@@ -1411,7 +1411,7 @@ Well, I'm thinking back to 1965 when we went up to a ranch and the people that i
 Really? Where was this?
 
 [01:38:49] Caller 11:  
-That was in 1965. We were up near Marfa, M-A-R-F-A, Texas, on a, oh, about a 200-acre ranch. And the next day we were down playing chase around the dam, and it was my turn to chase the other two. They were on the what I call the left side of the ranch. I was over on the right, chasing footsteps in the dry leaves. And every time I chased in one direction, it would outrun me. Finally, I got tired of chasing it, thinking it was Charlie, the little brother. It was faster than I was, so I moseyed over and looked out across over the dam. Both Charlie and Vernon were standing there, looking up, wondering where I was. That scared me to death.
+That was in 1965. We were up near Marfa, M-A-R-F-A, Texas, on a, oh, about a 200-acre ranch. And the next day we were down playing chase around the dam, and it was my turn to chase the other two. They were on the what I call the left side of the ranch. I was over on the right, chasing footsteps in the dry leaves. And every time I'd chase in one direction, it would outrun me. Finally, I got tired of chasing it, thinking it was Charlie, the little brother. It was faster than I was, so I moseyed over and looked out across over the dam. Both Charlie and Vernon were standing there, looking up, wondering where I was. That scared me to death.
 
 [01:39:33] Art Bell:  
 Yes. Well, so there were feral humans in that area. You were warned. Jeffrey?
@@ -2103,7 +2103,7 @@ Good for you. Good.
 I mean, it's interesting, and it's the survival kick in us that once makes us like want to see a tornado, but not really be in one. I mean, who doesn't want to go out with?
 
 [02:10:09] Art Bell:  
-So you feel the you mean you feel the same way about a zombie? You don't really want it, but you're interested in it. You'll watch it, and if it happened, oh well.
+So you feel the you mean you feel the same way about a zombie? You don't really want it, but you're interested in it, and you'll watch it, and if it happened, oh well.
 
 [02:10:19] Caller 19 (Bill):  
 Yeah, I think it's survival thing. But before I hang up, I do have a question, and I know you're prepared, and all your tips are great. You had a survivalist guy on, like a week ago.

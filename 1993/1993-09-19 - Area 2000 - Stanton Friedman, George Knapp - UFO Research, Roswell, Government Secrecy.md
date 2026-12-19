@@ -848,19 +848,19 @@ Stan, talk to you later.
 [01:24:40] Art Bell:  
 All right, take care, George. So there you go, Stan. Again, it seems as though both of you agree that the records are missing. You simply come to different conclusions about what it means. Let's keep moving. Wildcard line three. You're on the air in Las Vegas with Stanton Friedman. Good evening.
 
-[01:24:59] Caller 4:  
+[01:24:59] Caller 4 (Tony):  
 Ah yes, good. I hope you can clear this up. In the 60s on television, I heard an ad lib conversation between Ed McMahon and Johnny Carson. And he, Ed McMahon, said he was stationed at that base and that he was in a bus going on leave with all the other fellows. And they came upon this confusion. And I've forgotten whether he said he saw what had taken place. I'm sure he didn't say that.
 
 [01:25:34] Stanton Friedman:  
 What base was this?
 
-[01:25:36] Caller 4:  
+[01:25:36] Caller 4 (Tony):  
 Stanton Friedman.
 
 [01:25:37] Stanton Friedman:  
 Yes.
 
-[01:25:38] Caller 4:  
+[01:25:38] Caller 4 (Tony):  
 And that the lights, the traffic jam, and silence. And the next day, he didn't get out of the bus. The next day, he and his friends went back to take pictures, and they were taking pictures of this giant crater. And I don't believe they mentioned anything about this is so long ago that they mentioned anything about debris. But the military came and took the film away from them.
 
 Now he wasn't joking, and it was just a conversation between guests coming on, and he just was shaking his head and said, I don't know what was going on. And
@@ -868,13 +868,13 @@ Now he wasn't joking, and it was just a conversation between guests coming on, a
 [01:26:25] Stanton Friedman:  
 Well, did he use the term flying saucer or UFO?
 
-[01:26:28] Caller 4:  
+[01:26:28] Caller 4 (Tony):  
 He- they were talking about that subject. I understand that in the 60s, that's the first I'd ever heard of such a thing. And they were talking about flying saucers. Apparently, I've forgotten how the whole thing started. Even it was so long ago. But he did say, yes, I was stationed there, and we came upon this in the bus and so on. And then they went back the next day, and there was a giant crater in the earth.
 
 [01:26:57] Art Bell:  
 Tony, where are you now?
 
-[01:26:58] Caller 4:  
+[01:26:58] Caller 4 (Tony):  
 I'm in Palm Springs.
 
 [01:26:59] Art Bell:  

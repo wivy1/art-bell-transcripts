@@ -1360,7 +1360,7 @@ I know the dark side.
 And decided to put a squash on everything and anybody who was associated with me or my life.
 
 [01:56:32] Art Bell:  
-All right, let's come back. I'm sorry. Let's come back to the witnesses. This is very important.
+All right, let's come back. I'm sorry. Let's come back to the witnesses. This is really important.
 
 [01:56:36] Jonathan Reed:  
 Robert's name was given to me after a year I had been gone, and I sat in a basement of a house with a gun in one hand and his phone number in the other. I was ready to kill myself because my life was over. Nothing was the way it should have been. I couldn't do anything. I couldn't work. My job had been taken away from me. I'd lost thousands of dollars. My life had been erased. All of my accreditation from all my colleges was gone. So I figured I can shoot myself any time. I might as well make this phone call. So I called this number, and these people said to me, "Jonathan, what can we do to help you? We know you're in distress." Okay. Well, this number wasn't Robert. This number was other people who I call the Alliance, who basically helped me, who basically got me healthy. I had lost over a hundred pounds. I had been stealing food just to survive. You know, I was homeless for a year. And
@@ -1507,7 +1507,7 @@ Yes.
 Dr. Harold Chacon, he's a microbiologist, right?
 
 [02:05:23] Jonathan Reed:  
-Harold Chacon is a microbiologist. I'm sorry. Immun, he's an immunologist. Is actually what he is. He deals with biology and immunology and little things, microscopic things, and all those kind of virusy things.
+Harold Chacon is a microbiologist. Oh, I'm sorry. Immun, he's an immunologist. Is actually what he is. He deals with biology and immunology and little things, microscopic things, and all those kind of virusy things.
 
 [02:05:42] Art Bell:  
 Okay.
@@ -1882,7 +1882,7 @@ Okay, all right, Doctor, hold tight right there. Now we are going to open the li
 Want to take a ride? To initiate a dialogue sequence with Art Bell, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:29:09] Art Bell:  
-It's a pleasure to be with you this night. My guest is Jonathan Reed, and I hope you've heard the story. If not, there's not going to be any way to catch you up. You'll have to get it on the repeat. But we're talking about an alien encounter, a very, very, very serious alien encounter, and we've got another witness who's coming forward. He would be Dan McEvoy, who is a UFO research investigator. We've got a call in to the microbiologist as well. But Dan McEvoy, if you're there, speak up now.
+It's a pleasure to be with you this night. My guest is Dr. Jonathan Reed, and I hope you've heard the story. If not, there's not going to be any way to catch you up. You'll have to get it on the repeat. But we're talking about an alien encounter, a very, very, very serious alien encounter, and we've got another witness who's coming forward. He would be Dan McEvoy, who is a UFO research investigator. We've got a call in to the microbiologist as well. But Dan McEvoy, if you're there, speak up now.
 
 [02:29:46] Dan McEvoy:  
 Hi, Art. How are you doing? It's great to be back on and your show to be back on here. Something sorely missed.
@@ -2071,7 +2071,7 @@ Many of the results are still available. We have actually published them on the 
 Of course, Dark Matter. You're on the air with Dr. Reed. Hello.
 
 [02:43:17] Caller 3:  
-Hello. I encountered an alien, and with my time with the Air Force, it made those strange noises too, and I could see the membrane in its mouth moving around. And the closest thing I've ever heard recorded. Unfortunately, that recording-it was really hard for us to hear. It made wind chime-like noises. That's the closest thing I've ever heard of was the demon-possessed children. Sometimes they'll make tones that sound like wind chimes that are just things that a human vocal cord couldn't make. I'm just wondering if you could tell us any more about the chimes and sounds.
+Hello. I encountered an alien, and with my time with the Air Force, it made those strange noises too, and I could see the membrane in its mouth moving around. And the closest thing that I've ever heard recorded. Unfortunately, that recording-it was really hard for us to hear. It made wind chime-like noises. That's the closest thing I've ever heard of was the demon-possessed children. Sometimes they'll make tones that sound like wind chimes that are just things that a human vocal cord couldn't make. I'm just wondering if you could tell us any more about the chimes and sounds.
 
 [02:43:51] Jonathan Reed:  
 He did make kind of a whistling, chiming sound sometimes, and I think it depended on his mood, his curiosity at the moment. He was extremely afraid, just like I was.
@@ -2509,7 +2509,7 @@ So there was some lucky accident, or maybe it wasn't an accident that he ended u
 Well, that's all I can assume. He never told me that I need to be in the cold. He never has ever indicated anything about it. He was free to come and go. I was so afraid of him during those first days that I would have been happy if he would have left on his own,
 
 [03:11:16] Art Bell:  
-I'm sure. All right, Dark Matter. You're on the air with Doctor Reed.
+Oh, I'm sure. All right, Dark Matter. You're on the air with Doctor Reed.
 
 [03:11:21] Caller 13:  
 Hi, Art Bell.
@@ -2594,6 +2594,9 @@ Let me tell you something. I know that our lives continue. I know that we are im
 
 [03:20:13] Art Bell:  
 I hope you're right about that.
+
+[03:20:15] Art Bell:  
+I really hope you're right. 
 
 [03:20:15] Jonathan Reed:  
 I know that we are. It's unquestionable to me. I have seen it, Art.

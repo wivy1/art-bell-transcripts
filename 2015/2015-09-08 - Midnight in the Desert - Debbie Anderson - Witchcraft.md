@@ -290,10 +290,10 @@ Exactly.
 And it seems to work.
 
 [00:22:12] Caller 1 (Sharon):  
-Well, yeah, it seems like you've been you've been doing pretty well with with what you do. Well,
+Well, yeah, it seems like you've been you've been doing pretty well with with what you do.
 
 [00:22:19] Art Bell:  
-I have noticed something very different about Midnight in the Desert.
+Well, I have noticed something very different about Midnight in the Desert.
 
 [00:22:22] Caller 1 (Sharon):  
 Yes,
@@ -527,7 +527,7 @@ No, the devil is very much a a creation of dualistic religions like Judaism, Chr
 I did a show with Blanche Barton. You know about that? I think Church of Satan, high priestess, Church of Satan. She considers herself a witch. Do you consider her to be one?
 
 [00:36:52] Debbie Anderson:  
-I don't consider her to be a witch because I don't see a spiritual aspect to what she does or what she believes. And I there's there is woefully little that any of us agree on what witchcraft is or what makes a witch. But I think we're all pretty much we're all unanimous in that idea that there has to be a spiritual element there. And I don't see it with her. I thought she was fantastic guest.
+I don't consider her to be a witch because I don't see a spiritual aspect to what she does or what she believes. And I there's there is woefully little that any of us agree on what witchcraft is or what makes a witch. But I think we're all pretty much we're all unanimous in that idea that there has to be a spiritual element there. And I don't see it with her. I thought she was a fantastic guest.
 
 [00:37:20] Art Bell:  
 She was, and and and I guess you heard my reaction, and it was a a delayed reaction. It was a very very. I rarely have such a reaction to a guest as I did to her, because when I interviewed her, she was articulate, she was smooth as silk, and I just I sort of sat here in a trance, not quite but close, as I listened to her. And then I went home and I thought about it. And people said, "Oh man, that wasn't a scary show at all. That really, that was awful. It just wasn't scary." And then the next day, when I thought about it, I thought, you know, actually that was scary, because instead of making it seem scary, no rattling bones, no skeletons, none of that baloney. She did the sweet sell, and I realized once it was all over, I bought it, at least temporarily.
@@ -644,7 +644,7 @@ Yes, absolutely. I faced those when I was first brought in by Fred. He and his f
 All right, all right, we we need to break here, so hold tight. You can do everything up to take a life with witchcraft. This kind of witchcraft. She is also a Freemason. She's also an attorney, a criminal attorney in Washington D.C. And we've got her. And I want to add before I let it go that after this show, there is a group that follows this show. can't think of their name just off the top of my head, but I know they put a message in here saying they they somehow hooked you into coming on after and answering sort of after show questions. Is that right?
 
 [00:47:31] Debbie Anderson:  
-Yes, I open for anything.
+Yes, I am open for anything.
 
 [00:47:36] Art Bell:  
 Really? And did you get the name of the group?
@@ -1049,7 +1049,7 @@ Oh,
 There! I believe that there are other planets that are inhabited, and there are souls out there waiting for their next incarnation, deciding what lessons they want to learn. We don't all have to be here at one time.
 
 [01:17:03] Art Bell:  
-That actually makes sense. It makes sense that out there, among all those little dots of light you see, those are all suns, planets going around them. So it probably is life out there, and is there something in control of it all, like God or like a maker? Well, maybe, huh?
+That actually makes sense. It makes sense that out there, among all those little dots of light you see, those are all suns, planets going around them. So there probably is life out there, and is there something in control of it all, like God or like a maker? Well, maybe, huh?
 
 [01:17:23] Debbie Anderson:  
 Something.
@@ -1262,10 +1262,10 @@ Is this any better?
 No, it's getting worse and worse. So let's disconnect and you call me back again immediately, okay?
 
 [01:26:58] Debbie Anderson:  
-I will do that. Okay. All right.
+I will do that. Okay.
 
 [01:26:59] Art Bell:  
-Thank you. I have no idea what that is, but I have suspicions. I have my suspicions. Now, if it is possible, and and here she is. Okay, Debbie. Let's see if it's better.
+All right, thank you. I have no idea what that is, but I have suspicions. I have my suspicions. Now, if it is possible, and and here she is. Okay, Debbie. Let's see if it's better.
 
 No, it's right back to being bad again.
 
@@ -1537,7 +1537,7 @@ It does
 Wiccan ethics and and legal ethics.
 
 [01:40:28] Art Bell:  
-Yes, but as an attorney, you might still go ahead and represent somebody that you're pretty well aware is guilty as sin.
+Yes, but, but, but, as an attorney, you might still go ahead and represent somebody that you're pretty well aware is guilty as sin.
 
 [01:40:38] Debbie Anderson:  
 Absolutely.
@@ -1831,7 +1831,7 @@ Okay.
 When I was in law school and away from my husband and my family, I would invoke her almost nightly, and put my head on her paws, and she'd lick me to sleep.
 
 [01:53:27] Art Bell:  
-Okay, I think that's actually what the caller was asking. May not be the answer he wanted, but I think.
+Okay, I think that's actually what the caller was asking. It may not be the answer he wanted, but I think-
 
 [01:53:32] Caller 13 (Sushi Dog):  
 Well, no, you're spot on, Art. See, I'm still. She's now that that situation she just described. Debbie just described. She was putting her head on a real life cat. I'm having a problem with this real life cat. Why? I know she described her cats at home. Why? And and this mystical cat, this goddess cat.
