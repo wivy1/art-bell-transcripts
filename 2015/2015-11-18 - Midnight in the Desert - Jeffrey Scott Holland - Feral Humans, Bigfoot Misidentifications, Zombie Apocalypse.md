@@ -1174,7 +1174,7 @@ Yeah, and a lot of them, by the way, in Las Vegas. Usually, Vegas is the first t
 Ah, yes, definitely. And Art, if you're going to be searching for a naked man on Google, I would clear your browser history before you go to bed.
 
 [01:31:21] Art Bell:  
-Yeah, before they get me, Jazz. Thanks for the call and take care. That's all the way from Australia, Jeffrey. You know, I mean, you didn't back away from it when I finally came out, and I mean, in the beginning, you said, "Well, not feral," the way I talked about in '97, but well, okay, not that, but even worse, zombie. And you didn't disagree with that word at all. You sort of jumped on it.
+Yeah, before they get me. Jaz, thank you for the call and take care. That's all the way from Australia, Jeffrey. You know, I mean, you didn't back away from it when I finally came out, and I mean, in the beginning, you said, "Well, not feral," the way I talked about in '97, but well, okay, not that, but even worse, zombie. And you didn't disagree with that word at all. You sort of jumped on it.
 
 [01:31:50] Jeffrey Scott Holland:  
 I'm I fully support the term zombie. You know, for lack of a better term. As I say, I see The Walking Dead as a training film.
@@ -1657,7 +1657,7 @@ I guess it's just a newer interest in what's going on with the UFOs and stuff, a
 So you don't think it's chemtrails and microwaves that caused you to listen?
 
 [01:47:11] Caller 13 (Gabriel):  
-Oh no, no, there's something crazy going on out in our in outer space
+Oh no, no, there's something crazy going on out in our in outer space and stuff.
 
 [01:47:14] Art Bell:  
 Hydrogen sulfide or methane?
@@ -2055,7 +2055,7 @@ Hello, Art. Hello, Jeffrey. Why not, Art?
 Why not?
 
 [02:09:21] Caller 19 (Bill):  
-Why not? Yeah. I really surprised this didn't come up when you had a guest on a year ago. Talked about biochemical warfare. How dangerously realistic it is. I'm an avid watcher of The Walking Dead, and if it really happens, The Walking Dead, I think, is the kind of zombies I want. They are so slow. Not want World War Z zombies.
+Why not? Yeah. I really surprised this didn't come up when you had a guest on a year ago. Talked about biochemical warfare. How dangerously realistic it is. I'm an avid watcher of The Walking Dead, and if it really happens, The Walking Dead, I think, is the kind of zombies I want. They are so slow. I do not want World War Z zombies.
 
 [02:09:47] Art Bell:  
 No, you don't want World War Z zombies. But and you're right, the zombies on Walking Dead are slow, but they still get a lot of people, and it's because of the numbers thing. You know, I mean, right?
