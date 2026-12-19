@@ -230,7 +230,13 @@ Hello.
 Hello.
 
 [00:32:17] Caller 4:  
-Hi. Hi. I want to say first of all that you're you are in my prayers every day.
+Hi.
+
+[00:32:18] Art Bell:  
+Hi.
+
+[00:32:18] Caller 4:  
+I want to say first of all that you're you are in my prayers every day.
 
 [00:32:22] Art Bell:  
 Thank you.
