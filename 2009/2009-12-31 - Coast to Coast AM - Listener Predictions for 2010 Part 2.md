@@ -917,7 +917,7 @@ Yes.
 All right, my friend. Take care.
 
 [01:05:07] Caller 19 (Mike):  
-All right, thank you.
+All right, take care.
 
 [01:05:08] Art Bell:  
 Thank you very much for the call, Las Vegas, where in 17 minutes the new year arrives. And think how long we've been in it here. It's just an amazing world in more ways than one. Wildcard line, you're on the air. Hi.
@@ -2274,7 +2274,7 @@ Right.
 Okay. All right. Well, I've got it recorded, and you never know. I mean, based on this show, it could be headed in that direction. Prediction number 106 is what it is. Thank you very much.
 
 [02:26:36] Caller 52 (Dave):  
-And happy New Year to you and your family. It was fun listening to him.
+And happy New Year to you and your family. It was fun listening to them.
 
 [02:26:39] Art Bell:  
 Take care. Yeah. All right. This really has been something, hasn't it? First-time caller line, you're on the air.
