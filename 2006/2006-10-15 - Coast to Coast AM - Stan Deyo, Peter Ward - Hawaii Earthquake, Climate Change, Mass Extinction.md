@@ -21,7 +21,7 @@ Sorry, 1995. There you go.
 I probably typed that wrong.
 
 [00:06:00] Art Bell:  
-I know you didn't. No, it's '95. I read it wrong.
+No, you didn't. No, it's '95. I read it wrong.
 
 [00:06:04] Stan Deyo:  
 Yeah, you know it is odd that we're on opposite sides of the world, but switched places. I did think about that earlier today, but we've gone full circle, I suppose.

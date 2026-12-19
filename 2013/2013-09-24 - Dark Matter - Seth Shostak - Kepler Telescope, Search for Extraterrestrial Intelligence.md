@@ -278,7 +278,10 @@ No, you're absolutely right. All right, hold tight, Seth. Seth Shostak, SETI's c
 From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [00:44:54] Art Bell:  
-When I was in music radio up in Alaska, I actually got to introduce the Grass Roots on stage. That was a big deal for me then. "Ladies and gentlemen, the Grass Roots!" Place would explode. Anyway, welcome back, everybody. Seth Shostak is my guest, and we're talking about them. We really are talking about them. Seth, welcome back.
+When I was in music radio up in Alaska, I actually got to introduce the Grass Roots on stage. That was a big deal for me then. "Ladies and gentlemen, the Grass Roots!" Place would explode.
+
+[00:45:09] Art Bell:  
+Anyway, welcome back, everybody. Seth Shostak is my guest, and we're talking about them. We really are talking about them. Seth, welcome back.
 
 [00:45:20] Seth Shostak:  
 Thanks, sir.
@@ -542,13 +545,19 @@ Well, there's a signal, and then there's a I guess if they just send a dead carr
 Yeah, no, and you say sending a dead carrier, just you know, a constant tone or something like that, which is what a dead carrier really is. I don't think they would go to the money of building a, or sorry, the trouble and spend the money to build a big transmitter that could communicate between the stars. And we're going to send them middle C or something like that. We're just going to send them this endless tone. I think that they would recognize that. Look, we're very far away from these guys. We might be 100 light years. We might be 1,000 light years. Whatever it is, which means that communication is really going to be very tedious because you know you say hello and it takes hundreds of years to get there and hundreds of years for that reply to get back to them. So I think that they would probably just want to send you a lot of information at once. You know, it's not going to be about conversation. It's about going into a library and reading a book. You're not having a conversation with the author, you're just reading what he had to say. So I think there will be a lot of information, and maybe they'll repeat it. But if they really want you to understand it, if this is a deliberate broadcast and not just, you know, some internal signal that you happen to pick up, if it's deliberate, they're going to make it very easy for you to figure it out. Maybe a lot of pictures or something like that.
 
 [01:07:55] Art Bell:  
-Pictures would be good, as long as they're not too ugly. All right, hold tight, Seth. Seth Shostak, my guest. He's the chief astronomer at SETI. I'm Art Bell, and this is Dark Matter.
+Pictures would be good, as long as they're not too ugly.
+
+[01:07:58] Art Bell:  
+All right, hold tight, Seth. Seth Shostak, my guest. He's the chief astronomer at SETI. I'm Art Bell, and this is Dark Matter.
 
 [01:09:42] Ross Mitchell (recording):  
 Dark Matter, much like Sirius XM, is all around you. To beam up with us, please dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:10:07] Art Bell:  
-Not to worry, we'll have plenty of time for call-ins, and I know you want those. Seth will answer questions. He will answer them, or else. Anyway, welcome back, and Seth, welcome back.
+Not to worry, we'll have plenty of time for call-ins, and I know you want those. Seth will answer questions. He will answer them, or else.
+
+[01:10:19] Art Bell:  
+Anyway, welcome back, and Seth, welcome back.
 
 [01:10:22] Seth Shostak:  
 Thank you.
@@ -996,7 +1005,10 @@ Okay. All right. I have a break coming up, and what I want to release the phone 
 From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:01:50] Art Bell:  
-My guest is Seth Shostak, chief astronomer at SETI, and what better a guy to ask questions of than Seth? He's a well-humored; otherwise, he would have already blasted me. And answers questions, and so I've only got one more for him before we go to the lines, and the lines are stacking up right now. And that question is this: Certainly, somebody like yourself, Seth, who's been looking for signals from ET and looking and scanning the sky like crazy and just waiting, has had lots of time to consider things. For example, if we do get an answer, if we do, oh God, that is a question I've got to ask the transmitting part. I forgot about that. Anyway, the question is: What do you think they might look like? Surely, in the moments while you've been waiting for a signal, you've thought a lot about what they might be like. What do you think?
+My guest is Seth Shostak, chief astronomer at SETI, and what better a guy to ask questions of than Seth? He's a well-humored; otherwise, he would have already blasted me. And answers questions, and so I've only got one more for him before we go to the lines, and the lines are stacking up right now. And that question is this: Certainly, somebody like yourself, Seth, who's been looking for signals from ET and looking and scanning the sky like crazy and just waiting, has had lots of time to consider things. For example, if we do get an answer, if we do, oh God, that is a question I've got to ask the transmitting part. I forgot about that.
+
+[02:02:41] Art Bell:  
+Anyway, the question is: What do you think they might look like? Surely, in the moments while you've been waiting for a signal, you've thought a lot about what they might be like. What do you think?
 
 [02:02:53] Seth Shostak:  
 Well, yeah, I thought about it a little bit. I find that few of my colleagues have given it a whole lot of thought because, after all, maybe they don't care what's behind the microphone, only that somebody's speaking into it. But it is a question I get a lot from, you know, the Hollywood folks who are putting together sci-fi movies because they'd like, yeah, they'd like to know what they look like. Well, of course, we don't know what they look like. There are some evolutionary biologists who think that they would look somewhat like us because we're a pretty good design from an engineering standpoint for an intelligent species, right? I mean, we've got that opposable thumb, and we've got stereovision, and all these things, and you know, that all sounds pretty reasonable. On the other hand, every time I go to the zoo and I look around, there are all these other designs that work perfectly well, as you know, as well as we do for most things, anyhow, and so it strikes me as unlikely they really look very much like us. But the real answer that I give most often is somewhat different. I say, look, anybody that you hear from has you know they have a bit of a lead on us. We're not broadcasting strong signals into space trying to signal anybody. If they're doing that, then they're you know maybe hundreds or thousands or maybe many more years in advance of us. And to me, that means they've gone beyond biological intelligence and they're already thinking machines. So they'll look like a machine, whatever their machines look like.
@@ -1209,7 +1221,10 @@ Okay, okay, that's not a question for me, though, sir. That's a statement, and w
 Okay.
 
 [02:17:57] Art Bell:  
-All right. Thank you. That's sort of a reflection of something that was said last night. That he wanted to state. That's not a question. You're on the air with Seth Shostak on Dark Matter. Hello,
+All right. Thank you. That's sort of a reflection of something that was said last night that he wanted to state. That's not a question.
+
+[02:18:04] Art Bell:  
+You're on the air with Seth Shostak on Dark Matter. Hello.
 
 [02:18:08] Caller 3:  
 Roswells, Art. Hi, Seth.
@@ -1251,7 +1266,10 @@ Right.
 I mean, they're predicted to exist. We haven't measured them yet, but there are a whole bunch of people who are spending their days trying to detect gravity waves, you know, I do get quite a number of emails from people who think we should be looking for gravity waves. But gravity waves don't seem to me to be a very good way to communicate because it's hard to make a gravity wave. You have to sort of shake something really big, like a planet or a star. That's harder than building a transmitter. And the second thing is, it's very hard to detect them. You need big, sensitive instruments. And third, they only go at the speed of light. They're no faster than radio waves. So I'm not quite sure what the attraction of gravity is. But you're right. Maybe there's something all around us and we just don't know.
 
 [02:20:49] Art Bell:  
-Well, there are theoretical physicists who believe there are multi dimensions, and gravity might be one thing that would bridge the dimensions. All right. I'm sorry. Dark Matter. You're on the air with Seth.
+Well, there are theoretical physicists who believe there are multi dimensions, and gravity might be one thing that would bridge the dimensions.
+
+[02:20:59] Art Bell:  
+All right. I'm sorry. Dark Matter. You're on the air with Seth.
 
 [02:21:03] Caller 4:  
 Hi. Hey Seth, don't worry. Art. My question is the first part of your comments tonight. Basically, we were saying that any civilization was light years away because we can theoretically only approach the speed of light. Well, suppose they went at physics from just a slightly different angle and it blew light speed out of the water. I mean, they could be here in next week.
@@ -1284,7 +1302,10 @@ That's right. That's right.
 And if you could do that, you know, if you could just create a wormhole and somehow figure out how to get through it in one piece, then it would indeed allow you to travel in space or time. Actually, you could go into the future, maybe into the past. But you know, again, it's unclear whether things that might work on the blackboard actually work in practice, it may be that yes, there are little black holes all around, and they may be the entrances to wormholes, but there's no way you can get anything through them. So that's an open question, so to speak.
 
 [02:23:27] Art Bell:  
-Well, if somebody does figure out how to go faster than light, then imagining a ship hovering over L.A. suddenly one day is not so wild. Could be done. You're on Dark Matter with Seth. Hello.
+Well, if somebody does figure out how to go faster than light, then imagining a ship hovering over L.A. suddenly one day is not so wild. Could be done.
+
+[02:23:37] Art Bell:  
+You're on Dark Matter with Seth. Hello.
 
 [02:23:41] Caller 5:  
 Hi, Art. Roswells to you.
@@ -1656,7 +1677,10 @@ All right, I really want you to take the time and trouble to go to my website wh
 All right, that sounds good to me. I'll check it out. I'll check it out.
 
 [02:59:30] Art Bell:  
-I thank you. I appreciate that. And you're on the air with Seth Shostak on Dark Matter. Hi,
+I thank you. I appreciate that.
+
+[02:59:33] Art Bell:  
+And you're on the air with Seth Shostak on Dark Matter. Hi.
 
 [02:59:38] Caller 11:  
 Roswells, Art. Seth, I have a quick comment and a question for you. You know, I believe as I look up into the night sky, I think it's hard for us to comprehend just how big the universe is, and so that led me to believe that you know if we're here, then there's probably a good chance that they are there, but we just may not have found each other yet. My question is: Comet ISON is coming around here in the next few months, I understand.
@@ -1854,7 +1878,10 @@ That's what I think. No, really, really?
 No, no, I could get on your show in the next two weeks.
 
 [03:12:52] Art Bell:  
-You could, you could, but I don't think you would. Dark Matter. You're on the air with Seth Shostak. Hello,
+You could, you could, but I don't think you would.
+
+[03:12:58] Art Bell:  
+Dark Matter. You're on the air with Seth Shostak. Hello,
 
 [03:13:01] Caller 15:  
 Infinite Roswells to you, Art.
@@ -1920,7 +1947,10 @@ I'm not particularly frustrated, but I hear what you're saying. You're saying th
 Yeah, I just think we're using smoke signals anyway. Great show tonight, guys. Thanks so much.
 
 [03:17:14] Art Bell:  
-Thank you very much. I could have just turned the rest of the show right over to that caller. You've got to take a break here. The last break, actually, boy, time does fly, doesn't it? From the high desert where the winds are blowing in the night. This is Dark Matter. I'm Art Bell, and oh, they are blowing out there, screaming across the desert.
+Thank you very much. I could have just turned the rest of the show right over to that caller.
+
+[03:17:21] Art Bell:  
+You've got to take a break here. The last break, actually, boy, time does fly, doesn't it? From the high desert where the winds are blowing in the night. This is Dark Matter. I'm Art Bell, and oh, they are blowing out there, screaming across the desert.
 
 [03:18:57] Ross Mitchell (recording):  
 It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.

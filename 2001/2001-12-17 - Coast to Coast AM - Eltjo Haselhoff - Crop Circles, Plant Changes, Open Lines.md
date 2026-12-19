@@ -218,10 +218,10 @@ He would have thrown you.
 Would have thrown me, which it wouldn't been easy because I'm six feet tall.
 
 [00:30:00] Art Bell:  
-Yeah, I'd remember that, hon.
+Yeah, I'd remember that, hon, when games get tight, you know, and you're sitting in the living room.
 
 [00:30:04] Caller 2 (Brandy):  
-When games get tight, you know, and you're sitting in the living room. Yeah, I'd go with my brother to NFL games.
+Yeah, I'd go with my brother to NFL games.
 
 [00:30:08] Art Bell:  
 Thanks for the call.
@@ -407,7 +407,7 @@ This is Maureen from San Diego.
 Mm-hmm.
 
 [00:35:59] Caller 4 (Maureen):  
-Hi again. I just like to know: Will the GIS Paranormal group be on tomorrow night?
+Hi again. I just like to know: Will the GIS Paranormal group, will they be on tomorrow night?
 
 [00:36:08] Art Bell:  
 Oh, the Voices from the Grave group.
@@ -1109,7 +1109,7 @@ Can you imagine when there's a summer season here, we have many formations, and 
 Wow.
 
 [02:05:42] Eltjo Haselhoff:  
-And you say, "Well, what's the point? What am I doing here?"" You feel like a fool sometimes. You know, you're muddy, you're wet, you're cold. You're not spending time with your family. And why are you doing this? Probably some farmer's son is having a tremendous laugh. He's seeing me here standing in this field performing measurement with a tape roller. He must have the day of his life. Sometimes that is frustrating. On the other hand, then when you come back and you work out all your measurements and you find these things, for example, the things I explained earlier with the triangles and the squares, that makes your day again and that keeps you going. And you say, why on earth did they do this? And when you're standing in this carrot formation and you're just seeing all these carrot leaves so delicately flattened against the soil, and it's so clear that nobody had set foot in that formation, when you're seeing a circle in a frozen field, you know, there is all of a sudden there is a huge circle and a cross in a snow-covered field, and all the snow is gone, and there are no footprints except your own. I mean, that's what keeps you going, and that's sort of what makes it up for all the days that you were sort of spending your money on gasoline and being cold and hungry.
+And you say, "Well, what's the point? What am I doing here?"" You feel like a fool sometimes. You know, you're muddy, you're wet, you're cold. You're not spending time with your family. And why are you doing this? Probably some farmer's son is having a tremendous laugh. He's seeing me here standing in this field performing measurement with a tape roller. He must have the day of his life. So it's, sometimes that is frustrating. On the other hand, then when you come back and you work out all your measurements and you find these things, for example, the things I explained earlier with the triangles and the squares, that makes your day again and that keeps you going. And you say, why on earth did they do this? And when you're standing in this carrot formation and you're just seeing all these carrot leaves so delicately flattened against the soil, and it's so clear that nobody had set foot in that formation, when you're seeing a circle in a frozen field, you know, there is all of a sudden there is a huge circle and a cross in a snow-covered field, and all the snow is gone, and there are no footprints except your own. I mean, that's what keeps you going, and that's sort of what makes it up for all the days that you were sort of spending your money on gasoline and being cold and hungry.
 
 [02:06:51] Art Bell:  
 Well, speaking of being cold and hungry, crop circle research usually doesn't send the kids to college, so I assume that's why you decided to write the book.

@@ -86,7 +86,7 @@ In other words, in the beam, if you were you know looking at the power coming ou
 Okay. Okay, so that's a really big signal.
 
 [00:04:15] Seth Shostak:  
-That's maybe at the time and maybe even today was the strongest single signal ever deliberately broadcast. Now, wow! You know, radars, some radars. In fact, the Arecibo radar is a little more powerful now, but that was one signal, you might say.
+That's maybe at the time and maybe even today was the strongest single signal ever deliberately broadcast. Now, wow! You know, radars, some radars. In fact, the Arecibo radar is a little more powerful now, but that was one honking signal, you might say.
 
 [00:04:31] Art Bell:  
 It sure was, and sent out. It was only a three-minute-long signal, right?
@@ -319,7 +319,7 @@ Seth, welcome back. Just two fast things. Actually, three. One is it did appear,
 Yes, it is. Yes, it is. It's by the way, not the first time they've had such glyphs appear.
 
 [00:17:15] Art Bell:  
-You talked with them?
+Have you talked with them?
 
 [00:17:17] Seth Shostak:  
 I tried to get hold of them, but believe it or not, it's a bank holiday in Britain today.
@@ -340,7 +340,7 @@ Well, why would you do it with really simple graphics? Why not just leave the En
 Oh, I see. You mean actually deliver it as opposed to putting it in wheat?
 
 [00:18:32] Seth Shostak:  
-Yeah, I mean they've come here to
+Yeah, I mean, if they've come here to
 
 [00:18:33] Art Bell:  
 Exactly. They've come here to
@@ -475,10 +475,10 @@ Yes, but the phenomenon.
 The phenomenon. I mean, I have a little experience with signals because if you go up to the top of our page there, you'll notice that we have a little representation of the Pioneer plaque. Eric Burgess and I were the guys who suggested to Carl that we start, you know, sending messages into the galaxy, and we started with a set of glyphs. We started with an actual picture of who we were and how big we were compared to the spacecraft and what planet we came from and where it was in the galaxy and all that good stuff. This is the first message in '71 that the human race actually sent into the galaxy.
 
 [00:24:57] Art Bell:  
-That is kind of a neat message, and it really is kind of a glyph, isn't it?
+That is kind of a neat message, and it really is kind of a glyph, isn't it? It is a glyph.
 
 [00:25:01] Richard C. Hoagland:  
-It is a glyph. It's not a kind of glyph. It is a glyph, and there is a binary code, you know, based on the hyperfine transition of hydrogen and all that. But it basically is a kind of a picture that you're supposed to use the binary to decode. And we only followed up in '74 with the Arecibo message. Now, let me stop you for a second, Seth, on the whole philosophical thing because I get, I find it slightly tedious when everybody keeps coming up with theories why aliens do this or why they do that or why they don't do this. As a point of fact, we don't know what an alien would think. We don't know what an alien would think would be economical, or political, or democratic. We have no basis for presuming anything. We got to start with what we got. All right. Well, that's good. And at the moment, what we have is a rather remarkable glyph, which, by the way, is still in the wheat field, guys. I got an email from England this morning, and it's still there. It has not been cut down.
+It's not a kind of glyph. It is a glyph, and there is a binary code, you know, based on the hyperfine transition of hydrogen and all that. But it basically is a kind of a picture that you're supposed to use the binary to decode. And we only followed up in '74 with the Arecibo message. Now, let me stop you for a second, Seth, on the whole philosophical thing because I get, I find it slightly tedious when everybody keeps coming up with theories why aliens do this or why they do that or why they don't do this. As a point of fact, we don't know what an alien would think. We don't know what an alien would think would be economical, or political, or democratic. We have no basis for presuming anything. We got to start with what we got. All right. Well, that's good. And at the moment, what we have is a rather remarkable glyph, which, by the way, is still in the wheat field, guys. I got an email from England this morning, and it's still there. It has not been cut down.
 
 [00:25:56] Art Bell:  
 Oh, okay. Anyway, he's right. That is certainly a glyph at the top. The first one we sent is glyph-like.

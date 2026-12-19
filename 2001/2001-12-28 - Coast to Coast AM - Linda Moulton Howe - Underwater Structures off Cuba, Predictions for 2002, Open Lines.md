@@ -275,7 +275,7 @@ And the main thing is that the life insight changes and their fear of death disa
 When you talk with that group, do you get any insights from them about why they themselves feel that some sort of philosophical, spiritual transformation continues to increase eight years after an NDE.
 
 [00:32:17] Pim van Lommel (recording):  
-Well, it's the process of that. They first of all they cannot talk about it. They are neglected or laughed at by doctors and nurses and family. And what I write is that individuals there is a society negative response to NDE, which leads individuals to deny, suppress their experience for fear of rejection or ridicule. And so they cannot talk about it. At last, when they trust somebody or find somebody who is open, then they can talk about it. And then the integration starts of the changed insight of losing the fear of death and what is important in life, those people at a panoramic life review.
+Well, it's the process of that. They first of all they cannot talk about it. They are neglected or laughed at by doctors and nurses and family. And what I write is that individuals there is a society negative response to NDE, which leads individuals to deny, suppress their experience for fear of rejection or ridicule. And so they cannot talk about it. At last, when they trust somebody or find somebody who is open, then they can talk about it. And then the integration starts of the changed insight of losing the fear of death and what is important in life. Especially those people who had a panoramic life review.
 
 [00:33:05] Linda Moulton Howe (recording):  
 And in those panoramic life reviews, what has impressed you about them?
@@ -811,7 +811,7 @@ You know, it's like nothing ever happens between the Christmas and the New Year,
 Yeah, sure, sure. And before I go here, I got to say that you know, when I was about nine or ten, and "Some Velvet Morning," I was just sure that I was going to marry Nancy. So I hope to talk to her when she gets on.
 
 [01:13:27] Art Bell:  
-All right. Well, all right. Maybe. That is an interesting song, and there are many interpretations of it, and some of them are rather controversial. "Some Velvet Morning" was made in the '60s. Lee Hazlewood is kind of an interesting guy, and what it's all about is, indeed, I think, very controversial. And one of the questions we'll ask Nancy Sinatra: Should we get her on? And by the way, Frank Junior. They wrote and said, "Oh, Frank Junior is a big fan of the show as well." So you never know. Maybe he would even be willing to come on. That'll be fun. It'll be interesting and very, very controversial. It was the '60s, you know, and are certain questions that I have, but I would hold them for the interview. East of the Rockies, you're on the air. Hello.
+All right. Well, all right. Maybe. That is an interesting song, and there are many interpretations of it, and some of them are rather controversial. "Some Velvet Morning" was made in the '60s. Lee Hazlewood is kind of an interesting guy, and what it's all about is, indeed, I think, very controversial. And one of the questions we'll ask Nancy Sinatra: Should we get her on? And by the way, Frank Junior. They wrote and said, "Oh, Frank Junior is a big fan of the show as well." So you never know. Maybe he would even be willing to come on. That'll be fun. It'll be interesting and very, very controversial. It was the '60s, you know. And, well, there are certain questions that I have, but I would hold them for the interview. East of the Rockies, you're on the air. Hello.
 
 [01:14:21] Caller 5:  
 Hi, Art.
@@ -1657,7 +1657,10 @@ I can't imagine it. Only imagine it.
 I mean, that's up to seven feet. That's like covering people's windows and stuff.
 
 [01:43:57] Caller 16 (Tim):  
-Yes, I have old photos of our home where the driveway has like ten foot on each side. That's a really serious storm.
+Yes, I have old photos of our home where the driveway has like ten foot on each side.
+
+[01:44:06] Art Bell:  
+That's a really serious storm.
 
 [01:44:08] Art Bell:  
 All right. Well, listen. I appreciate your call, and I'll check for some numbers in Buffalo here, and we'll talk to some people who are really under all seven feet of this, can you imagine? You're probably wondering who they ticked off up there.

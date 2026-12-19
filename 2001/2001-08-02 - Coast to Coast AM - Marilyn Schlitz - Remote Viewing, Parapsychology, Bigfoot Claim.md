@@ -260,7 +260,7 @@ And it's in the fallout shelter at the house.
 So you wait a minute. You brought it. You got it out of the woods and brought it back to the house.
 
 [00:07:10] Caller 1 (Rob):  
-We winched it, on a snowmobile trailer. Last night, and we put a tarp over it so no one can see, and we put it in the fallout shelter.
+We winched it, on a snowmobile trailer. Last night, and we put a tarp over it so no one can see it, and we put it in the fallout shelter.
 
 [00:07:21] Art Bell:  
 What is your wife? And so now you've got this creature sitting in a fallout shelter in your on your front lawn or your.
@@ -1403,7 +1403,7 @@ Yes, people in all of the experiments that I've done over the last twenty years,
 Sure, and the results?
 
 [00:58:44] Marilyn Schlitz:  
-And the results are highly significant. In other words, we're finding significant differences in autonomic nervous system activity when a person is being intended for, as compared to the control conditions. Doesn't work every time, but let me just give you an example of why this is important and relevant.
+And the results are highly significant. In other words, we're finding significant differences in autonomic nervous system activity when a person is being intended for, as compared to the control conditions. It doesn't work every time, but let me just give you an example of why this is important and relevant.
 
 [00:59:01] Art Bell:  
 Please.

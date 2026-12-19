@@ -1625,7 +1625,7 @@ Oh boy, I don't know the answer to that question because I'm. I guess I'm not as
 And that's as much of a tip of the hat to religion as you're really going to be making, right?
 
 [02:06:27] James Gardner:  
-Well, I guess other than to say that you know that when we talk about the end point of the evolutionary process that I'm hypothesizing, I think you're talking about a sophistication, intelligence-that you know, the ultra skeptic Michael Shermer said. Just as I, as the old saying goes, with regard to sufficiently advanced technology being indistinguishable from magic, sufficiently evolved mind is indistinguishable from our from the traditional notion of divinity of God.
+Well, I guess other than to say that you know that when we talk about the end point of the evolutionary process that I'm hypothesizing, I think you're talking about a state of development, sophistication, intelligence that, you know, the ultra skeptic Michael Shermer said. Just as I, as the old saying goes, with regard to sufficiently advanced technology being indistinguishable from magic, sufficiently evolved mind is indistinguishable from our from the traditional notion of divinity of God.
 
 [02:07:13] Art Bell:  
 Okay. Have you devoted in your studies very much time to religion? I mean, you must have taken moments and looked really hard at the Bible and looked at it literally and compared it with what you think might be so, and you just had to have done that. Yeah,

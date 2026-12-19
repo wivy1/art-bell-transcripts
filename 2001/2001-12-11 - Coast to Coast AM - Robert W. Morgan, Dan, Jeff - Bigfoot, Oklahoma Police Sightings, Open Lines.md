@@ -119,7 +119,7 @@ Right. The American Indians and well, the individual that discovered Lake Champl
 So it may well be that Champ comes and goes as Champ pleases.
 
 [00:28:18] Caller 2:  
-Correct. Maybe breeding or comes in there, you know, for certain reasons in the summertime, and that's when it seems to they have the highest sightings is around July and August. I was wondering if anybody really knows there was a pattern.
+Correct. Maybe breeding or comes in there, you know, for certain reasons in the summertime, and that's when it seems to they have the highest sightings is around July and August. I was wondering if anybody really knew if there was a pattern.
 
 [00:28:33] Art Bell:  
 No, I understand. Are you looking to be in the company of Champ?
@@ -224,7 +224,13 @@ Are you a potential follower?
 I don't think so. Just find them interesting.
 
 [00:34:33] Art Bell:  
-All righty, sir. Thank you. Thank you, and take care. East of the Rockies, you are on the air. Turn your radio off, please. There you go. You're in a truck, I bet.
+All righty, sir.
+
+[00:34:33] Caller 4 (Michael):  
+Thank you.
+
+[00:34:34] Art Bell:  
+Thank you, and take care. East of the Rockies, you are on the air. Turn your radio off, please. There you go. You're in a truck, I bet.
 
 [00:34:44] Caller 5 (Dale):  
 Yeah, I'm in a truck.
@@ -1517,7 +1523,7 @@ Well, he knows that I stand ready at a moment's notice to take him up on his off
 Oh, absolutely. The profits go to the American Anthropological Research Foundation.
 
 [02:24:10] Art Bell:  
-Why, in God's name, are you making a living?
+Well, how in God's name are you making a living?
 
 [02:24:12] Robert W. Morgan:  
 I beg your pardon.

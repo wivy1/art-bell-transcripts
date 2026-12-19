@@ -314,13 +314,13 @@ Okay. How you doing?
 Fine.
 
 [00:26:29] Caller 2:  
-Okay. Listen, Art, you had somebody on your show a few years ago that I've been personal contact with. Yeah, and had him on in a while. You may remember Jeff Nyquist.
+Okay. Listen, Art, you had somebody on your show a few years ago that I've been in personal contact with. You haven't had him on in a while. You may remember Jeff Nyquist.
 
 [00:26:38] Art Bell:  
 Oh, yes.
 
 [00:26:39] Caller 2:  
-I mean, has been talking. He'd like to come back on your show sometime. And with all going on, he'd be pretty good person with a lot of insight.
+I mean, he's been talking. He'd like to come back on your show sometime. And with all that's going on, he'd be a pretty good person with a lot of insight.
 
 [00:26:46] Art Bell:  
 I would imagine so. Actually, I think I did have him on again. It hasn't been that long.
@@ -479,7 +479,7 @@ It's completely, completely creepy.
 Yes, it is completely creepy. When I tell people about it, they just kind of poo-poo me and shake their heads.
 
 [00:34:41] Art Bell:  
-Well, I don't. So, really, I'm serious. I don't know if you can find a Polaroid these days, but don't you have a friend like with a digital camera or something like that?
+Oh, I don't. I don't. So, really, I'm serious. I don't know if you can find a Polaroid these days, but don't you have a friend like with a digital camera or something like that?
 
 [00:34:51] Caller 4 (Diane):  
 Oh, I would have to do some thinking. I'm maybe I'll do the best I can, Art.

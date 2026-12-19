@@ -428,7 +428,13 @@ No.
 Oh my God.
 
 [00:19:24] Art Bell:  
-No. There's millions of people trying to get in. That's obviously the case. This is going to be very difficult.
+No.
+
+[00:19:24] Richard C. Hoagland:  
+There's millions of people trying to get in.
+
+[00:19:26] Art Bell:  
+That's obviously the case. This is going to be very difficult.
 
 [00:19:29] Richard C. Hoagland:  
 We will then describe this because just be patient. It will load. It will eventually load. All right. So image number six is this wide angle showing that a few hundred feet away from our friendly glyph, you know, our face, our ancient face looking up at the stars. We have this rectangular carpet-looking thing. You said it looked like a Navajo rug. I said somebody people compared it to a Persian, you know, carpet.
@@ -2066,7 +2072,7 @@ Oh yes.
 Which solar systems have been affected by it, especially in the last five years?
 
 [02:47:32] Art Bell:  
-Well, they know how many light years it would be out, and that would be the number of years since 1974, and that would be a very long way out, sir. Specifically, where it would specifically where it would be. I intend to have Seth Shostak from SETI on Monday at in the first hour of the program. We will ask him exactly that.
+Well, they know how many light years it would be out, and that would be the number of years since 1974, and that would be a very long way out, sir. Specifically, where it would be. Specifically where it would be. I intend to have Seth Shostak from SETI on Monday at in the first hour of the program. We will ask him exactly that.
 
 [02:47:51] Caller 4 (Stephen):  
 That's a good. And it'd be interesting to see if any of those solar systems or constellations are related to the creation myths of ancient cultures.
