@@ -23,7 +23,7 @@ Way. And it's headed our way,
 Huh? Yes. The bad news is maybe several billion dollars worth of satellites could be damaged or made into useless junk. The good news is there's no danger to human beings or animals or pets or whatever, and there could be a rather spectacular light show in the northern skies when this stuff hits the magnetosphere of the Earth and creates the aurora borealis.
 
 [00:00:40] Art Bell:  
-Richard, I react more to the bad news. You see, I I have about three satellite hops that are required to get me from here to there, wherever there is. Yes. And if it takes out one of my satellites, it takes out me.
+Richard, I react more to the bad news. You see, I have about three satellite hops that are required to get me from here to there, wherever there is. Yes. And if it takes out one of my satellites, it takes out me.
 
 [00:00:56] Richard C. Hoagland:  
 We'll be listening to a lot of dead air.
@@ -44,7 +44,7 @@ All right. Let's back up and start a square one. For people who don't know anyth
 Okay. The
 
 [00:01:25] Richard C. Hoagland:  
-Sun is a star. It's almost a million miles in diameter. Eight hundred and some thousand miles across. It's very bright, and we are less than 100 million miles from the surface, 93 million miles. All right, we orbit in a period of one year. It's roughly a circular orbit. Our orbit varies by a couple of million miles, but basically we go around the sun at the same distance all year long, give or take a couple of percentage points. The sun is not a quiet star. It has activity both inside and ultimately on the surface. And regardless of what model you look to to to explain why the sun shines,
+Sun is a star. It's almost a million miles in diameter. Eight hundred and some thousand miles across. It's very bright, and we are less than 100 million miles from the surface, 93 million miles. All right, we orbit in a period of one year. It's roughly a circular orbit. Our orbit varies by a couple of million miles, but basically we go around the sun at the same distance all year long, give or take a couple of percentage points. The sun is not a quiet star. It has activity both inside and ultimately on the surface. And regardless of what model you look to to explain why the sun shines,
 
 [00:02:06] Art Bell:  
 Yes,
@@ -80,7 +80,7 @@ That's the standard model, is the fusion reactor. In fact, our data suggests tha
 On.
 
 [00:02:45] Richard C. Hoagland:  
-Right. One year being one orbit. All right. Okay. It will last for at least another five billion years. Okay. So this is a very natural, normal thing in the immense, enormous history of this star that we are tethered to, called the sun, on which all our life is totally, and I mean totally dependent. In the last 50 years, astronomers, of which I count myself one, because that's my background. This is really kind of, you know, old home for me because I, I, you know, eat this stuff up, and that's how I got into this field.
+Right. One year being one orbit. All right. Okay. It will last for at least another five billion years. Okay. So this is a very natural, normal thing in the immense, enormous history of this star that we are tethered to, called the sun, on which all our life is totally, and I mean totally dependent. In the last 50 years, astronomers, of which I count myself one, because that's my background. This is really kind of, you know, old home for me because I, you know, eat this stuff up, and that's how I got into this field.
 
 [00:03:20] Art Bell:  
 Sure.
@@ -110,13 +110,13 @@ The so-called solar cycle.
 Right.
 
 [00:05:47] Richard C. Hoagland:  
-The spottedness increases, comes to a peak, and then fades away. And you can actually draw almost a sine curve where where the curve goes up and down, up and down, in a very regular fashion. Except it isn't absolutely and that's the detail we don't need to get into tonight. Then, in the nineteen early 1900s, when people like Hale established observatories out west, the Palomar Observatory, Mount Wilson Observatory, whatever, they they invented devices to actually measure the magnetic fields of the sun by remote sensing. And Hale discovered that the sunspots waxed and waned, you know, grew and and receded in in frequency, in the same period as the magnetic field of the sun changed. Except it was half the period, so the full period is not 11 years; it's 22 years.
+The spottedness increases, comes to a peak, and then fades away. And you can actually draw almost a sine curve where where the curve goes up and down, up and down, in a very regular fashion. Except it isn't absolutely and that's the detail we don't need to get into tonight. Then, in the nineteen early 1900s, when people like Hale established observatories out west, the Palomar Observatory, Mount Wilson Observatory, whatever, they invented devices to actually measure the magnetic fields of the sun by remote sensing. And Hale discovered that the sunspots waxed and waned, you know, grew and receded in frequency, in the same period as the magnetic field of the sun changed. Except it was half the period, so the full period is not 11 years; it's 22 years.
 
 [00:06:36] Art Bell:  
 Right.
 
 [00:06:37] Richard C. Hoagland:  
-So that's now what's called the the total sunspot cycle. Half cycle is 11 years. The full cycle is 22 years for the sun to reverse polarity and go back to the same magnetic field polarity as it was two sunspot cycles earlier,
+So that's now what's called the total sunspot cycle. Half cycle is 11 years. The full cycle is 22 years for the sun to reverse polarity and go back to the same magnetic field polarity as it was two sunspot cycles earlier,
 
 [00:06:50] Art Bell:  
 And we are either at the low point or just coming out of the low point.
@@ -176,7 +176,7 @@ Incredible
 Amount
 
 [00:09:12] Richard C. Hoagland:  
-Of energy. All right. Well, one tenth of a percent of that is variable. That's an enormous variability. It's like having a bank account. You know, if if you say that your bank account varies by a tenth of a percent, doesn't mean anything. But let's say you have an annual income of a trillion dollars. A tenth of a percent is one hell of a variability, right?
+Of energy. All right. Well, one tenth of a percent of that is variable. That's an enormous variability. It's like having a bank account. You know, if you say that your bank account varies by a tenth of a percent, doesn't mean anything. But let's say you have an annual income of a trillion dollars. A tenth of a percent is one hell of a variability, right?
 
 [00:09:30] Art Bell:  
 Yes.
@@ -191,7 +191,7 @@ Okay.
 That's why everybody's looking at this solar variability. All
 
 [00:09:43] Art Bell:  
-Right. Explain to us there is a. I don't understand something myself, and I followed this whole thing. When I heard this afternoon, I ran to WWV and listened, and there was nothing abnormal at all. And I said, "Come on, Richard, what's going on?" And you played a six-minute John Hollomon piece from CNN on this whole thing for me. Yep. And I went, "Holy mackerel!" Now I I know what sun flares are. Yes. And I couldn't find any indication on WWV, the National Bureau of Standards, that the numbers were changing, and yet they're saying this massive thing is coming our way. And I so I understand what a flare and then a consequent storm is. Yep. I don't understand, Richard, the difference between a solar flare and what they're calling a solar plasma ejection.
+Right. Explain to us there is a. I don't understand something myself, and I followed this whole thing. When I heard this afternoon, I ran to WWV and listened, and there was nothing abnormal at all. And I said, "Come on, Richard, what's going on?" And you played a six-minute John Hollomon piece from CNN on this whole thing for me. Yep. And I went, "Holy mackerel!" Now I know what sun flares are. Yes. And I couldn't find any indication on WWV, the National Bureau of Standards, that the numbers were changing, and yet they're saying this massive thing is coming our way. And I so I understand what a flare and then a consequent storm is. Yep. I don't understand, Richard, the difference between a solar flare and what they're calling a solar plasma ejection.
 
 [00:10:28] Richard C. Hoagland:  
 Mm-hmm.
@@ -242,10 +242,10 @@ No, no, it's not. No, it's not. No, no. If you were above the solar system, you 
 Right.
 
 [00:12:47] Richard C. Hoagland:  
-Because it's rotating, the the blob of stuff does not fly straight out. It flies in a curved arc, like the water droplets from a spinning water thingy on
+Because it's rotating, the blob of stuff does not fly straight out. It flies in a curved arc, like the water droplets from a spinning water thingy on
 
 [00:13:02] Art Bell:  
-The on the ground. Or, or like when a golfer puts on a little hill, he sends it up on a little curve to the hole.
+The on the ground. Or like when a golfer puts on a little hill, he sends it up on a little curve to the hole.
 
 [00:13:06] Richard C. Hoagland:  
 Right.
@@ -299,7 +299,7 @@ Highly sensitive solid state chips and components and spinning gyros, in other w
 Something like
 
 [00:14:21] Richard C. Hoagland:  
-A satellite, sir. Like a satellite, yes. This stuff is bad news because what it does is it charges up the surface of the of the satellite. The satellite rotating creates magnetic
+A satellite, sir. Like a satellite, yes. This stuff is bad news because what it does is it charges up the surface of the satellite. The satellite rotating creates magnetic
 
 [00:14:32] Art Bell:  
 Fields. Yeah.
@@ -308,7 +308,7 @@ Fields. Yeah.
 And depending upon the strength of the material, how long it takes to go past the Earth, the blob is of course not a point. It's a blob. It takes some time for it to move past the Earth. Well, Telstar. It will cause all kinds of havoc with finely tuned satellite hardware in space. Right.
 
 [00:14:49] Art Bell:  
-Telstar 401 was lost along with, I guess, a couple of military satellites when with a a more minor occurrence than this not guess it's anybody's guess, Richard. It could either come and be relatively harmless, or it could be very harmful to satellites. Which well,
+Telstar 401 was lost along with, I guess, a couple of military satellites when with a more minor occurrence than this not guess it's anybody's guess, Richard. It could either come and be relatively harmless, or it could be very harmful to satellites. Which well,
 
 [00:15:08] Richard C. Hoagland:  
 I think the folks in the know know exactly how harmful, and they're not telling us, and that is bad news. That tells me that they're not being candid, and the fact that WWV four days after this event is not saying a damn thing about it indicates your government is not playing straight with you. If you wanted a more definitive example of how folks, when they get news they don't think we can handle, don't tell us the truth, that's a quintessence example.
@@ -455,7 +455,7 @@ Incredible colors and shifting
 Shimmering I know I've seen it I lived in Alaska and we've got listeners all over Alaska so they're probably in for a pretty good treat, huh?
 
 [00:23:16] Richard C. Hoagland:  
-Our our harp watchers up there are going to have one heck of a of a treat.
+Our our harp watchers up there are going to have one heck of a treat.
 
 [00:23:20] Art Bell:  
 Now the question is, how about before we get to the shuttle, how about how far south might it come? That's what they were talking about.
@@ -479,7 +479,7 @@ Would think.
 So it's going to be an interesting event, and you wouldn't necessarily out here in the desert sunbathe tomorrow.
 
 [00:24:04] Richard C. Hoagland:  
-Well, there's no problem with the with the light. Remember, the light got here in eight minutes. The flare occurred Sunday afternoon. Whatever you were doing outside out on Sunday afternoon, you've already gotten your dose.
+Well, there's no problem with the light. Remember, the light got here in eight minutes. The flare occurred Sunday afternoon. Whatever you were doing outside out on Sunday afternoon, you've already gotten your dose.
 
 [00:24:14] Art Bell:  
 Yeah. All right. Oh.
@@ -497,7 +497,7 @@ I'm extremely suspicious.
 You don't think that's the reason, huh?
 
 [00:24:33] Richard C. Hoagland:  
-No, and it's here's my my logic for this, and now this is going to you know move away from the mainstream into the the model that we've been working on for 15 years, and the physics and the hyperdimensional model, I have got up on the portable computer here a a copy of Redshift 2, which I went out and got a few days ago, which is the upgrade to the computer program that I've been talking about.
+No, and it's here's my logic for this, and now this is going to you know move away from the mainstream into the model that we've been working on for 15 years, and the physics and the hyperdimensional model, I have got up on the portable computer here a copy of Redshift 2, which I went out and got a few days ago, which is the upgrade to the computer program that I've been talking about.
 
 [00:24:56] Art Bell:  
 Yes.
@@ -572,7 +572,7 @@ In the 1920s and 30s.
 Right. I'm a ham. I'm shortwave all the time. This will crush the shortwave band for a while. Yeah.
 
 [00:26:58] Richard C. Hoagland:  
-Well, the problem with RCA was that they were charging people to send radio messages and and traffic and and and telegrams, and they couldn't charge them their customers if they couldn't get the message through.
+Well, the problem with RCA was that they were charging people to send radio messages and traffic and telegrams, and they couldn't charge them their customers if they couldn't get the message through.
 
 [00:27:09] Art Bell:  
 Right.
@@ -692,13 +692,13 @@ Than it is to just have them ride it out. Remember, they're deep under the Earth
 You said they've got solar cellar, or something. They have
 
 [00:30:48] Richard C. Hoagland:  
-A what's called a a storm cellar.
+A what's called a storm cellar.
 
 [00:30:51] Art Bell:  
 Okay.
 
 [00:30:51] Richard C. Hoagland:  
-And it's basically a protected part of the of the center of the ship of the space station, surrounded by water tanks and other stuff which absorb protons and
+And it's basically a protected part of the center of the ship of the space station, surrounded by water tanks and other stuff which absorb protons and
 
 [00:31:02] Art Bell:  
 Electrons. Oh, I was going to say like the thing that the dentist puts in your lap when he takes pictures of your teeth.
@@ -710,7 +710,7 @@ Well, no, it. Well, part of it is metal, part of it's lead, but most of it is ba
 All right. So anyway, it'll be interesting to watch the sun. You've got suspicions about why the shuttle is here, and now I would like to say congratulations on making Time Magazine.
 
 [00:31:25] Richard C. Hoagland:  
-Well, as as Mark Twain used to say about being ridden out of town on a rail after being tarred and feathered, if it weren't for the honor of the thing, I'd just as soon pass it up. Tell them what we're talking
+Well, as Mark Twain used to say about being ridden out of town on a rail after being tarred and feathered, if it weren't for the honor of the thing, I'd just as soon pass it up. Tell them what we're talking
 
 [00:31:40] Art Bell:  
 About. All right. In an article which I've been telling my audience about, entitled "The Man Who Started the Myth," Time Magazine wrote about me, wrote about my show. You know, it's the connection they tried to make to the the suicides in Rancho Santa Fe. And interestingly, as they wrote about me in their style, it says, "Other remarkable Bell shows" (I'm reading from the Time article) "have involved such subjects as a 57 Chevy that just fell out of the sky in Long Beach" (true), "a farmer who threw machinery and dead cows into a hole on his property and claimed that they never hit bottom" (true), "and an interview with Richard C. Hoagland who claims the government is suppressing news of alien structures on the Moon and Mars." Now, I did the interview with a guy from Time. Your name never came up, and yet you showed up

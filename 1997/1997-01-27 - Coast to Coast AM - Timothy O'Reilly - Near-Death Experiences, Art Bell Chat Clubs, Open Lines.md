@@ -587,7 +587,7 @@ Yes.
 Now, doesn't Russia have a vice president as well? I thought they did.
 
 [01:12:55] Art Bell:  
-But what they have in Russia that we don't have, sir, they have a lot of coup attempts. Coup attempts. Oh yeah. And there's every possibility that it would go to a, a very much hardliner, and that the entire political direction of Russia would suddenly change, and why while we are busily, I'll use the word co-opting, for NATO, the countries that once were satellite nations of the Soviet Union, there would be great immediate opposition, to that, and I think we'd be right back into the Cold War.
+But what they have in Russia that we don't have, sir, they have a lot of coup attempts. Coup attempts. Oh yeah. And there's every possibility that it would go to a very much hardliner, and that the entire political direction of Russia would suddenly change, and why while we are busily, I'll use the word co-opting, for NATO, the countries that once were satellite nations of the Soviet Union, there would be great immediate opposition, to that, and I think we'd be right back into the Cold War.
 
 [01:13:29] Caller 3:  
 I certainly hope not. And here's one thing I've been thinking about. I've thought about this for years.
@@ -1057,7 +1057,7 @@ James Oberg.
 Who is he?
 
 [01:53:48] Caller 11 (Steve):  
-Well, he was that he wrote about the about NASA. He used to work for NASA, and he he wrote about the the Soviet Union space program. He wrote some good books about that. Have you ever heard of James Oberg?
+Well, he was that he wrote about the about NASA. He used to work for NASA, and he wrote about the Soviet Union space program. He wrote some good books about that. Have you ever heard of James Oberg?
 
 [01:54:02] Art Bell:  
 No, I'm sorry, I haven't.
@@ -1366,7 +1366,7 @@ Hi, Art. Let's see. Tomorrow night on Strange Universe, they will be focusing on
 All right, what do you see?
 
 [02:01:55] Caller 14:  
-It looks like well, there's it's an image of something under the ice, but but but but what it is is hard to tell because it is under ice. And he says there's windows to it, etc. But it does look interesting, and he compares it with a ruin of a cathedral on Earth after World War II,
+It looks like well, there's it's an image of something under the ice, but what it is is hard to tell because it is under ice. And he says there's windows to it, etc. But it does look interesting, and he compares it with a ruin of a cathedral on Earth after World War II,
 
 [02:02:16] Art Bell:  
 Right?
@@ -1783,7 +1783,7 @@ Yes.
 Wow, I think that is a wonderful idea. Weigh a remote viewer. That is interesting.
 
 [02:32:01] Art Bell:  
-It would be. I mean, if the- the problem is, though, that we don't exactly know what mechanism is occurring when people are remote viewing. In other words, is their soul fully, really leaving their body, or is it a way of simply projecting some energy from it? And if so, you might not detect a weight loss.
+It would be. I mean, if the problem is, though, that we don't exactly know what mechanism is occurring when people are remote viewing. In other words, is their soul fully, really leaving their body, or is it a way of simply projecting some energy from it? And if so, you might not detect a weight loss.
 
 [02:32:24] Caller 22:  
 Yeah, we don't know on that. But anyway, the main reason I called in was I sent you an email a couple of weeks back about Hale-Bopp.
@@ -1900,7 +1900,7 @@ No, I don't believe so. I think it's later news than that. That was my impressio
 Alrighty, we'll certainly do that. And I love you, and say hi to Ramona.
 
 [02:35:34] Art Bell:  
-I I will. Thank you. I sure will. And by the way, I was wrong about something earlier. I am not going to have the the sister of the drummer to the song In-A-Gadda-Da-Vida, which is the way I remember Iron Butterfly on tomorrow night or tonight, if you will. Actually, tomorrow night was correct. Tonight, I'm going to have Scott Portzline. Portzline, I guess it is. We'll find out tonight. tonight. On well, he's got some incredible things to say about Three Mile Island. He does not think it was an accident. He's testified in front of the Senate, the NRC, on matters nuclear, and he will be here tomorrow night talking to you. West of the Rockies, you're on the air. Hi.
+I will. Thank you. I sure will. And by the way, I was wrong about something earlier. I am not going to have the sister of the drummer to the song In-A-Gadda-Da-Vida, which is the way I remember Iron Butterfly on tomorrow night or tonight, if you will. Actually, tomorrow night was correct. Tonight, I'm going to have Scott Portzline. Portzline, I guess it is. We'll find out tonight. tonight. On well, he's got some incredible things to say about Three Mile Island. He does not think it was an accident. He's testified in front of the Senate, the NRC, on matters nuclear, and he will be here tomorrow night talking to you. West of the Rockies, you're on the air. Hi.
 
 [02:36:24] Caller 24:  
 Yes. Good morning.

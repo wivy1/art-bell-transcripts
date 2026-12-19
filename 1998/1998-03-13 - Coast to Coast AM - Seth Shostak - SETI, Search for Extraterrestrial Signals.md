@@ -1787,7 +1787,7 @@ Well, you know, I said I'm familiar with, but only vaguely. You said a glow. Yea
 Well, something like that. Yeah, when the universe was very young. I mean, you got to imagine. You know, the universe is a big expanding thing right now. I mean, the galaxies are flying apart from one another and so forth. But in your mind, sort of like maybe like a hand grenade explosion, we're just bits of shrapnel. You could imagine. So I think what you want to get at is who pulled the pin, perhaps. But
 
 [02:10:09] Art Bell:  
-Well, I have a very hard time comprehending the whole explanation of how the Big Bang occurred. I just read a really neat book by Richard Preston entitled "First Light," which is kind of a love letter to Palomar Observatory, and it was all about Palomar, its construction and use, and you know, it was suggested in there that at one time there was nothing, and that there was something smaller than the size of a cork, which then exploded into everything that now is that we can see. Yeah, I just, I just can't buy it. I just can't buy it.
+Well, I have a very hard time comprehending the whole explanation of how the Big Bang occurred. I just read a really neat book by Richard Preston entitled "First Light," which is kind of a love letter to Palomar Observatory, and it was all about Palomar, its construction and use, and you know, it was suggested in there that at one time there was nothing, and that there was something smaller than the size of a cork, which then exploded into everything that now is that we can see. Yeah, I just can't buy it. I just can't buy it.
 
 [02:10:54] Seth Shostak:  
 It's not something you see every day. Well, let me just, I don't know.
