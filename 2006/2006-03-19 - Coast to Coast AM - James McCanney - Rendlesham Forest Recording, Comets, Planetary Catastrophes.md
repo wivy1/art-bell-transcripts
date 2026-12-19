@@ -493,13 +493,25 @@ Pieces of it are shooting off. There is no doubt about it. This is weird. To the
 There are definitely two lights.
 
 [00:36:22] Rendlesham patrol recording:  
-One light to the front. One light to the left. Keep flashlights off. There's something very, very strange. Get the headset on, see if it gets any stronger. Okay. Give us a. We've got a notation that this is on a beta reading too. On beta reading. Okay. The beta shield has been removed. Okay. Pieces are falling off it again. It just moved to the right. Yeah. Off to the right. Strange. I don't want to get left. Let's push to the edge of the woods up there. Can you undo a lot of lights? Let's do it carefully. Come on. Next field. Now we have multiple sightings of up to five lights with a similar shape and all, but they seem to be steady now, rather than pulsating or glow with a red flash. We just crossed the creek.
+One light to the front. One light to the left. Keep flashlights off. There's something very, very strange. Get the headset on, see if it gets any stronger. Okay. Give us a. We've got a notation that this is on a beta reading too. On beta reading. Okay. The beta shield has been removed. Okay. Pieces are falling off it again. It just moved to the right. Yeah. Off to the right. Strange. I don't want to get left. Let's push to the edge of the woods up there. Can you undo a lot of lights? Let's do it carefully. Come on.
+
+[00:36:54] Charles Halt (recording):  
+Okay, we're looking at the thing. We're probably about 200 to 300 yards away. It looks like an eye winking at you. Still moving from side to side. And when you put the Starscope on it, it sort of has a hollow center, a dark center... Yeah, like a pupil of an eye looking at you, winking. And the flash is so bright to the Starscope that it almost burns your eye.
+
+[00:37:15] Charles Halt (recording):  
+We've passed the farmer's house and are crossing the next field. Now we have multiple sightings of up to five lights with a similar shape and all, but they seem to be steady now, rather than pulsating or glow with a red flash. We just crossed the creek.
 
 [00:37:30] Charles Halt (recording):  
 And we're getting what kind of readings? Getting three good clicks on the meter. We're seeing strange lights in the sky.
 
 [00:37:36] Charles Halt (recording):  
-At 2:44, we're at the far side of the farmer's, the second farmer's field, and made sighting again, about 110 degrees. This looks like it's clear off to the coast. It's right on the horizon. Moves about a bit and flashes from time to time. Still steady, red in color. Also, after negative readings in the farmer's field, we're picking up the slight readings, four or five clicks now on the meter. 305. We see strange strobe-like flashes. They're sporadic, but there's definitely something there. Some kind of phenomenon. 305. At about 10 degrees, horizon directly north, we've got two strange objects, half-moon shape.
+At 2:44, we're at the far side of the farmer's, the second farmer's field, and made sighting again, about 110 degrees. This looks like it's clear off to the coast. It's right on the horizon. Moves about a bit and flashes from time to time. Still steady, red in color. Also, after negative readings in the farmer's field, we're picking up the slight readings, four or five clicks now on the meter. 305. We see strange strobe-like flashes. They're sporadic, but there's definitely something there. Some kind of phenomenon. 305. At about 10 degrees, horizon directly north, we've got two strange objects, half-moon shape, dancing about with colored lights on them. Guess to be about five to ten miles out, maybe less. The half moons have now turned into full circles, as though there was an eclipse or something there for a minute or two.
+
+[00:38:38] Charles Halt (recording):  
+3:15. Now we've got an object about 10 degrees directly south, 10 degrees off the horizon. And the ones to the north are moving. One's moving away from us.
+
+[00:38:47] Monroe Nevels (recording):  
+Moving out fast.
 
 [00:38:54] Art Bell:  
 Not a thing in the world I can add to that. As real as a heart attack. As real as a heart attack. That was from Lieutenant Colonel Charles Halt. Absolutely real. So if you know you want to deny it, then probably you ought to be like an editor at the White House or something. Incredible. Coming up, Professor James McCanney, M.S. is a physicist who has now spent decades promoting his theoretical work, showing that the solar system is ever changing and is electrically active. These theories have been confirmed with space probe data and prove that there are definite Earth effects resulting from our sun's electrical activity. He has openly opposed NASA's view That outer space is electrically neutral. McCanney was a faculty member of the physics and mathematics departments of Cornell University, Ithaca, New York. He has researched theoretical celestial mechanics and plasma physics for the layman. That would be studies of planetary motion and electrified gases in outer space, and has presented his theories at Los Alamos National Labs and the American Geophysical Union. That would certainly seem to qualify him, wouldn't it, James McCanney? In a moment.
