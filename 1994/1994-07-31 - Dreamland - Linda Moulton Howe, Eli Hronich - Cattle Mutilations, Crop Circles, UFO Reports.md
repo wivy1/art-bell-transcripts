@@ -525,7 +525,13 @@ Something like that. Why is it? How many of those do you believe are true, and h
 All right, thank you.
 
 [00:58:33] Linda Moulton Howe:  
-Well, this gets into the land of speculation because none of us know how to answer a question like that with any firm validity. All I can say is that if you and listeners went through the research files, let's say, of an engineer like Dick Haines in California, who has amassed an enormous amount of data on reports from airline pilots, military pilots, people who are highly professional to be handling such responsible jobs as being military pilots and airline pilots, who have encountered objects in the sky, either placing their airliner or their jet or their helicopter, or some other military vehicle, and have made such reports. And many of them are so anomalous.
+Well, this gets into the land of speculation.
+
+[00:58:36] Art Bell:  
+It sure does.
+
+[00:58:37] Linda Moulton Howe:  
+Because none of us know how to answer a question like that with any firm validity. All I can say is that if you and listeners went through the research files, let's say, of an engineer like Dick Haines in California, who has amassed an enormous amount of data on reports from airline pilots, military pilots, people who are highly professional to be handling such responsible jobs as being military pilots and airline pilots, who have encountered objects in the sky, either placing their airliner or their jet or their helicopter, or some other military vehicle, and have made such reports. And many of them are so anomalous.
 
 And I think that one of our big problems here is getting to the general public enough of the hard data, of which there's a lot that exists, but it's difficult getting it all put together in such a way that you can get out there in a credible context.
 
@@ -587,7 +593,7 @@ Well, right here in San Diego, we have a channel 109 with a NASA program. You kn
 Oh, yes, Linda. There were a number of reports that the SETI program has yielded some number. I don't know about a confirmed intelligence, but that they have apparently some signals that they consider not at all to be random. Had you heard anything about that?
 
 [01:04:28] Linda Moulton Howe:  
-Yes, in Glimpses of Other Realities. At the beginning of chapter four, which I was going to right now, it's TIME magazine, June 21, 1993, about a little over a year ago, page 19.
+Yes. In my book, Glimpses of Other Realities, at the beginning of chapter four, which I was going to right now, it's TIME magazine, June 21, 1993, about a little over a year ago, page 19.
 
 Quote: "After a year of the most intensive search ever mounted to detect radio signals from extraterrestrial civilizations, astronomers from the University of California, Berkeley, have picked up 164 signals out of 30 trillion recorded that, quote, “bear further investigation.” Unquote. This does not mean that ETs have been found, only that these anomalies have not yet been otherwise explained." Unquote.
 

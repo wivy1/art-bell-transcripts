@@ -359,7 +359,7 @@ Yeah, starting with the collider, I'm sure. Yeah,
 Back when they first flicked this on the switch of the collider, there was a YouTube clip of like the security camera of the parking lot outside of the CERN facility, and it had a countdown clock near it. Seconds till turn on, so it turns it on, and then this hole opens up in the parking lot. All the cars fall in. You know, people creative videographers, you know, especially when inspired by science catastrophe, makes for some entertaining viewing. So there is no risk of that. And by the way, your concern is healthy, but unfounded. When what I mean by healthy is one should always ask, what is the risk? Could this happen? Could this possibly be? And if you look at the history of these kinds of experiments, everybody's worst nightmare was never realized, and because the worst nightmares that people came up with were not based on the reality of the calculations that were actually done, and so yeah, we'll just look for more discoveries of things, and I don't even know what next particle they're looking for. Maybe next time we talk, I can come in with a portfolio of what remains to be discovered.
 
 [00:42:15] Art Bell:  
-Something smaller than Higgs, I know. I know that's more than Higgs.
+Something smaller than Higgs, I know. I know that's smaller than Higgs.
 
 [00:42:19] Neil deGrasse Tyson:  
 Exactly. Well, we'll consider that there are three kinds of discovery. There's I think something will be there, and I'll look for it, and lo and behold, I find it, and that gives credence to my hypotheses that I put forth to begin the experiment. But another one is it should be there, and I look, and it's not there. That's almost as interesting, maybe more interesting than finding what you're looking for. It's not finding what you're looking for, and then a third one is you find stuff that you never even dreamt should be there, and these are three fascinating outcomes.
@@ -1067,7 +1067,7 @@ Hello, Art. Thank you so much for taking my call, and hello, Doctor Tyson.
 Yeah, hello.
 
 [02:03:51] Caller 7:  
-I just actually wanted to ask if time travel would be possible. Should we say master the, I guess, energy output problem? So.
+I just actually wanted to ask if time travel would be possible should we, say, master the, I guess, energy output problem? So.
 
 [02:04:09] Neil deGrasse Tyson:  
 Yes. So, it turns out that if we had the power over the fabric of space and time enough to build wormholes, then there are trajectories around and through wormholes where you can come out in a different time from when you left, like in your past. And this is kind of scary because let's say you did that and then you prevented yourself from building the wormhole to travel back in time to see your past, and you wouldn't have... You have a time paradox, and so there's some people, I think Stephen Hawking included, who are thinking that though we have not discovered it yet, that eventually we will find a fundamental law of physics that prevents backward time travel, just so that we don't suffer from that paradox.

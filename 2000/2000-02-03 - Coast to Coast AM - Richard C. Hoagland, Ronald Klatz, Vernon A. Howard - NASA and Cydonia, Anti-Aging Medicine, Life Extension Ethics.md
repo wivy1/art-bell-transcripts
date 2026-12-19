@@ -2488,7 +2488,7 @@ And it's thanks to the both of you.
 All right then, doctors, good night.
 
 [03:23:03] Ronald Klatz:  
-Thank you. Thank you for a wonderful program.
+Thank you, Art. Thank you for a wonderful program.
 
 [03:23:06] Art Bell:  
 Well, there you have it, folks. You've heard it. Do you want it? My guess is, a lot of people will say no, not me. But most people are going to say, Oh yes, I want it. That's it. From the High Desert, I'm Art Bell. Good night.

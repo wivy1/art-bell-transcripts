@@ -309,10 +309,12 @@ And by the way, all my animals that give a shout out to your animals. Hey, there
 [00:38:11] Art Bell:  
 All right. Thank you very very much. Yes. I guess you could put it that way. We're souls encased in a very temporary body. I'm almost hesitant to. I've never really heard, for example, the voice of one of my cats. Not the voice, but I can look at them, and we both have an understanding. When I'm alone with one of my cats, I can look into its little eyes, and absolutely, there's an understanding that passes between us. And this is with all three of my current cats. That would be Yeti, Abydos, and Dolly, our little adoptee from the Philippines. So I expect that the next several hours that we spend with Amelia Kinkade are going to be very enlightening. I really feel very strongly about this, and it's something that I've thought deeply about for years and years and years. Our cats are all inside cats, and so our contact with them is constant. It's close, and I have come over the years to certain conclusions about animals, dogs, cats, and other animals as well. It's just that you know the cats have been close to me.
 
-So when we get back, one of the most renowned animal communicators on the planet, one of the top 100 psychics in the U.S. Amelia Kinkade. I'm Art Bell.
+So when we get back, one of the most renowned animal communicators on the planet, one of the top 100 psychics in the U.S., Amelia Kinkade. I'm Art Bell.
 
-Here I am, Amelia Kinkade. What a pleasure it is to have her on the air as the author of Straight from the Horse's Mouth: How to Talk to Animals and Get Answers, and The Language of Miracles: A Celebrated Psychic Teaches You to Talk to Animals. She's an international speaker and was featured in the top 100 psychics in America. Her unique abilities have been the focus of countless magazine and newspaper articles worldwide, and she's appeared on several national television programs. Amelia's true passion is assisting animal rescue organizations in Africa, who create safe havens for elephants, cheetah, and white lions. In 2002, she was honored to accept invitations to Buckingham Palace to work with the Household Cavalry of Queen Elizabeth II and to whisper with the hunting horses of Prince Charles. In a moment, we're going to talk to a lady who talks to animals. I'm Art Bell.
+[00:39:49] Art Bell:  
+Here I am. Amelia Kinkade. What a pleasure it is to have her on the air as the author of Straight from the Horse's Mouth: How to Talk to Animals and Get Answers, and The Language of Miracles: A Celebrated Psychic Teaches You to Talk to Animals. She's an international speaker and was featured in the top 100 psychics in America. Her unique abilities have been the focus of countless magazine and newspaper articles worldwide, and she's appeared on several national television programs. Amelia's true passion is assisting animal rescue organizations in Africa, who create safe havens for elephants, cheetah, and white lions. In 2002, she was honored to accept invitations to Buckingham Palace to work with the Household Cavalry of Queen Elizabeth II and to whisper with the hunting horses of Prince Charles. In a moment, we're going to talk to a lady who talks to animals. I'm Art Bell.
 
+[00:40:53] Art Bell:  
 Amelia Kinkade, welcome to Coast to Coast AM.
 
 [00:40:57] Amelia Kinkade:  
@@ -533,6 +535,7 @@ All right, I'll tell you what, Amelia. We're already at a break point. Hold tigh
 
 Well, all right. This is one of the best animal communicators in the United States, maybe in the world, a top 100 psychic. But she aims it all at animals, and she's the first one that I've ever spoken to that can actually get inside of an animal. Be walking two feet above the ground, as an animal would see through its eyes, hear through its ears, smell through its nose-the heightened sense, the incredibly heightened sense of smell that a dog would have. And I've got quite a few stories for her. But in a moment, we're going to get a crash course on how we can do it.
 
+[01:00:25] Art Bell:  
 Once again, Amelia Kinkade. Amelia, welcome back. I very much want to hear this crash course on how. And I think of myself as pretty sensitive, but I've never made it inside one of my cats. So yeah, a crash course. How can we begin? How does it work?
 
 [01:00:43] Amelia Kinkade:  
