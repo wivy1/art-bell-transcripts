@@ -1469,7 +1469,13 @@ The sort of thing that may very well have led to the collapse of major civilizat
 Something to think about. West of the Rockies, You're on the air with Doctor Mayewski. Hi.
 
 [02:39:32] Caller 4:  
-Hi, Art. I've got a comment and a question. Sure, Doc. About four or five years ago, the NOVA television series on PBS did a show where they followed around some of these ice core scientists to watch what they do. Were you a part of that group?
+Hi, Art. I've got a comment and a question.
+
+[02:39:34] Art Bell:  
+Sure.
+
+[02:39:35] Caller 4:  
+Doc, about four or five years ago, the NOVA television series on PBS did a show where they followed around some of these ice core scientists to watch what they do. Were you a part of that group?
 
 [02:39:48] Paul Mayewski:  
 Yes.
