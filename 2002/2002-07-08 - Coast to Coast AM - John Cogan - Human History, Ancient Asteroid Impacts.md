@@ -404,7 +404,13 @@ Where did this massive asteroid come down?
 Right in the middle of the North Atlantic Ocean. It crossed over Charleston, South Carolina, as it was falling, and came apart, and left 3,000 divots all around Charleston that are still there to this day, called the Carolina Bays. Left another 7,000 on the way out to where it hit. It hit 1,500 miles out in the Atlantic Ocean from Charleston on about a south-west course.
 
 [00:50:05] Art Bell:  
-Let's see, southeast. If that actually occurred, southeast course. So right out there in the middle of the Atlantic. All right, that would have created have put enormous amounts of water. How big was this asteroid? Do you have any estimate?
+Let's see.
+
+[00:50:06] John Cogan:  
+I mean, southeast.
+
+[00:50:07] Art Bell:  
+If that actually occurred, southeast course. So right out there in the middle of the Atlantic. All right, that would have created, would have put enormous amounts of water. How big was this asteroid? Do you have any estimate?
 
 [00:50:19] John Cogan:  
 Yeah, it was probably very close to six and a quarter miles in diameter.
@@ -449,7 +455,7 @@ In the book several times. And then we have evidence of the submergence of the M
 We know that happened. Yeah, of course they found vegetation in their mouths, that sort of thing. We all know that's true.
 
 [00:53:27] John Cogan:  
-That's right. And then finally, the key to this, Art, is the Camp Century Greenland Ice Core. A few years ago, after I'd already written some of the book and everything else, I walked into the University of Washington bookstore, and I saw this volume sitting there, and I just about died because it's called the Quaternary Environments. That means Ice Age. And I thought, and then I saw from just scanning the book a little bit that they'd taken an ice core at latitude 77 degrees in Greenland, and I thought, man, if they dug an ice core, it's got to show the asteroid, the evidence of the asteroid impact at the level of 10,500 years ago. So I can tell you that I bought that book, went to the nearest tavern, sat down, had a beer, lit up a cigar, and turned to the index to ice cores because it was all on the line right there. I was either right or I was wrong, and I started reading under ice cores, and there it is, all the proof I ever could have asked for that the asteroid hit.
+That's right. And then finally, the key to this, Art, is the Camp Century Greenland Ice Core. A few years ago, after I'd already written some of the book and everything else, I walked into the University of Washington bookstore, and I saw this volume sitting there, and I just about died because it's called the Quaternary Environments. That means Ice Age. And I thought, and then I saw from just scanning the book a little bit that they'd taken an ice core at latitude 77 degrees in Greenland, and I thought, man, if they dug an ice core, it's got to show the asteroid, the evidence of the asteroid impact at the level of 10,500 years ago. So I can tell you that I bought that book, went to the nearest tavern, sat down, had a beer, lit up a cigar, and turned to the index to ice cores because it was all on the line right there. I was either right or I was wrong, and I started reading under ice cores, and there it is, all the proof I ever could have asked for that the asteroid had hit.
 
 [00:54:35] Art Bell:  
 And how did they lay it out? Okay, I mean, how did how does that proof add up? Sort of give me the layman's version.
@@ -500,7 +506,13 @@ Yeah,
 And the answer is only the asteroid impact, because up there.
 
 [00:57:13] Art Bell:  
-Well, okay. Well, what about how does the evolution of man, though, fit into all of this? In other words, with the exception of what the missing link? Oh yeah, the exception of Lucy. Other than that, the evolution of man has been going on, according to science, for a really long time-more than 10,500 years-and according to you, it couldn't have been because man would have been as extinct as everything else had that rock hit.
+Well, okay. Well, what about how does the evolution of man, though, fit into all of this? In other words, with the exception of what? The missing link.
+
+[00:57:22] John Cogan:  
+Oh, yeah.
+
+[00:57:23] Art Bell:  
+The exception of the missing link. Other than that, the evolution of man has been going on, according to science, for a really long time-more than 10,500 years-and according to you, it couldn't have been because man would have been as extinct as everything else had that rock hit.
 
 [00:57:40] John Cogan:  
 Oh no, man made it just barely by the skin of his teeth, but a lot of animals didn't make it, but man was coming along at that time. 10,500. You have to have a picture of the world scene. Man had developed in North Africa. That's where he came down from the trees, turned into a hunter-gatherer, and then slowly from that point started to develop a civilization.
@@ -991,7 +1003,7 @@ Yes.
 The temperature rise, the carbon dioxide, the ash, the sea salt. They try to take each one and just speculate as to what might have happened. Like the sea salt, well, there must have been huge winds that blew this sea salt 2,000 or 3,000 miles up into Greenland, because you know ordinarily sea salt's left in the oceans.
 
 [01:38:02] Art Bell:  
-So that would be the wind, I would say.
+So that would be the wind, they would say.
 
 [01:38:04] John Cogan:  
 Yeah, that's so. That's the wind theory. Now the ash, it has to be blown from some volcanism somewhere,
@@ -1255,7 +1267,7 @@ Thank you, Art. I'd like to ask John, what is more destructive to the planet ove
 Interesting question.
 
 [01:56:11] John Cogan:  
-Oh, it would be a mid-ocean, probably without any doubt, the asteroid strike that we're talking about and where it hit was probably the most vulnerable part of the whole planet Earth, because the North Atlantic Ocean sea bottom is just riddled with these fracture lines that go east and west across the Mid-Atlantic Ridge, and then there's of course the ridge itself as a great fracture line all the way around the world that is north and south.
+Oh, it would be a mid-ocean, probably without any doubt, the asteroid strike that we're talking about and where it hit was probably the most vulnerable part of the whole planet Earth, because the North Atlantic Ocean sea bottom is just riddled with these fracture lines that go east and west across the Mid-Atlantic Ridge, and then there's of course the ridge itself has a great fracture line all the way around the world that is north and south.
 
 [01:56:40] Art Bell:  
 You know that's very interesting. I heard a story not long ago that from mainstream science about the Mid-Atlantic area that they were not ruling out the possibility of this horrible sudden slide that would produce you know tsunamis that would wipe out all the coasts.
@@ -1291,7 +1303,7 @@ Yeah, about 10,000 feet.
 So a six mile rock, it would penetrate right to the bottom.
 
 [01:58:06] John Cogan:  
-Well, I go right through it. Right, except that this one hit at an angle of about 30 degrees, and that helped us. It moved the crust of the Earth and it tilted the Earth a little bit because it's like a pool shot, you know, in a pool table.
+Well, I go right through it. Right, except that this one hit at an angle of about 30 degrees, and that helped us. It moved the crust of the Earth and it tilted the Earth a little bit because it's like a pool shot, you know, on a pool table.
 
 [01:58:20] Caller 8:  
 Sure.
