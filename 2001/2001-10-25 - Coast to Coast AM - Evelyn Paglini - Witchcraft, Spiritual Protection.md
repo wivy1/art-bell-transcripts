@@ -2276,7 +2276,13 @@ The innocent are not affected,
 Except they can arrive the same way, depending on how they're sent. East of the Rockies, you're on the air with Doctor Paglini. Hello.
 
 [02:18:02] Caller 24:  
-Hello, Art. Hi. How you doing tonight?
+Hello, Art.
+
+[02:18:03] Evelyn Paglini:  
+Hi.
+
+[02:18:03] Caller 24:  
+How you doing tonight?
 
 [02:18:04] Art Bell:  
 Fine.

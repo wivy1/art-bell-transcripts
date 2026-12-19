@@ -341,7 +341,7 @@ Yeah.
 In other words, this recall may be about a whole lot more than what you originally stated. In other words, you may be a total thorn in their side.
 
 [00:27:36] Frances Emma Barwood:  
-A vehicle for them to use.
+It may be the vehicle for them to use.
 
 [00:27:37] Art Bell:  
 Yeah.

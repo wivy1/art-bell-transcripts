@@ -1787,7 +1787,7 @@ Mhm. Oh, right. Definitely.
 Or at least it sure seems that way.
 
 [01:50:30] Katia Romanoff:  
-Uh huh. And that's why nightmares in the middle of the night will propel you into the waking state, so that you will remember them. A nightmare, above all, wants to be remembered, because it has the most powerful message for you. These were positive ones, so don't be afraid.
+Uh huh. And that's why nightmares in the middle of the night will propel you into the waking state, so that you will remember them. A nightmare, above all, wants to be remembered, because it has the most powerful message for you. These were positive ones, so don't be afraid of them.
 
 [01:50:45] Art Bell:  
 Let me tell you this: these were not. Much as I say, I'm not real happy about this happening. These weren't nightmares.

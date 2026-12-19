@@ -1715,7 +1715,7 @@ All right, caller.
 It was amazing.
 
 [02:17:47] Caller 8 (Dan):  
-All right, back to later, Art.
+All right, back to you later, Art.
 
 [02:17:48] Art Bell:  
 All right, take care. Wildcard line, you're on the air with Joel Rothschild. Hi.

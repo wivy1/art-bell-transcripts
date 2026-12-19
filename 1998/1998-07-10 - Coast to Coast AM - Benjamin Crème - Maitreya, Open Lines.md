@@ -1115,7 +1115,7 @@ You mean without the use of electronic media?
 Exactly.
 
 [01:36:18] Benjamin Crème:  
-He doesn't need the electronic. If he wanted to, he could. Face could appear on the television sets throughout the world simultaneously in the middle of your favourite programme.
+He doesn't need the electronic media. If he wanted to, he could—his face could appear on the television sets throughout the world simultaneously in the middle of your favourite programme.
 
 [01:36:30] Art Bell:  
 Well, then why not do it?
