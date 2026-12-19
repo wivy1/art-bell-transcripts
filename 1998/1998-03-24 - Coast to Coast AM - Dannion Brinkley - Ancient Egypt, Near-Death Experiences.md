@@ -539,13 +539,16 @@ Hi, Scott.
 I have three questions. One quick question: When you have the debate, do you plan on taping it and playing it back on your on later shows?
 
 [00:46:49] Art Bell:  
-I can't answer that right now. I imagine certainly we will in one manner or another. Do you play back on the
+I can't answer that right now. I imagine certainly we will in one manner or another. Do you play back on the air? Not. I don't know.
 
-[00:46:55] Dannion Brinkley:  
-Air? Not. I don't know. Okay. Oh, but it'll definitely be. We're not going. I believe. Let me add this to it. We're looking at every possible way. I'm not totally in control of this, and neither is Art. But we're looking at every possible way to do it the best that we know how to get the information out and to settle if the this first part to settle the issues of how we're going to look at it, and
+[00:46:55] Caller 2 (Scott):  
+Okay.
+
+[00:46:56] Dannion Brinkley:  
+Oh, but it'll definitely be. We're not going. I believe. Let me add this to it. We're looking at every possible way. I'm not totally in control of this, and neither is Art. But we're looking at every possible way to do it the best that we know how to get the information out and to settle if the this first part to settle the issues of how we're going to look at it.
 
 [00:47:21] Art Bell:  
-I can guarantee you this: if Zahi throws Robert Bauval or Graham Hancock over the side, we'll try and get videotape of that.
+And I can guarantee you this: if Zahi throws Robert Bauval or Graham Hancock over the side, we'll try and get videotape of that.
 
 [00:47:32] Dannion Brinkley:  
 Okay, which probably will happen, but somewhere in all of that, I know it's going to be great. You know what? I know it's going to be great, Scott. So we'll do our very best. I know I will, because that's why I'm a part of all of it.
@@ -557,10 +560,10 @@ Very fun to hear. I wish they could be there.
 Well, look forward. I mean, look forward to the conference in Cairo next year.
 
 [00:47:53] Caller 2 (Scott):  
-Yeah, that possibility. Anyway,
+Yeah, that possibility.
 
 [00:47:55] Art Bell:  
-Do you have another question?
+Anyway, do you have another question?
 
 [00:47:56] Caller 2 (Scott):  
 Yeah, the tomb, I guess, in Toshka. Yes. Would did they find any kind of Egyptian writing, or was it completely foreign from?

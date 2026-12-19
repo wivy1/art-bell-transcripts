@@ -59,7 +59,13 @@ No kidding.
 Yeah, it was really.
 
 [00:13:26] Art Bell:  
-Well, maybe we're pushing them right along, huh? Yeah. Hey, I'm really glad to hear that.
+Well, maybe we're pushing them right along, huh?
+
+[00:13:28] Caller 1 (Ken):  
+Yeah.
+
+[00:13:30] Art Bell:  
+Hey, I'm really glad to hear that.
 
 [00:13:32] Caller 1 (Ken):  
 It was something else, you know.

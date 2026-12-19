@@ -182,7 +182,7 @@ I don't know if it's a case of art imitating life or life imitating art, but tha
 No. Well, listen, sir. We, I don't know whether you heard it on the program, but one night, we found a man who had the actual audio from the ascent. In other words, Larry had a radio with him and he was communicating with his wife and with authorities. And we played all of that on the air. Were you aware of that?
 
 [00:13:50] Caller 2:  
-Unfortunately, I missed that one. I'm a long haul truck driver in there dead spots, believe it or not, in this nation.
+Unfortunately, I missed that one. I'm a long haul truck driver, and there are dead spots, believe it or not, in this nation.
 
 [00:13:55] Art Bell:  
 Oh, one of these nights, one of these nights, I will play that again because it's classic.
@@ -236,7 +236,7 @@ Okay, believe it or not, they don't come through to the desert.
 All right. Well, just keep trying those lower end stations, and you'll find us. I guarantee.
 
 [00:14:46] Caller 2:  
-Oh well, especially now that you've got so many more stations coming up, it's getting easier and easier to find you.
+Oh, I will, especially now that you've got so many more stations coming up, it's getting easier and easier to find you.
 
 [00:14:50] Art Bell:  
 In excess of 500 and building. Actually, we're chasing Rush right now, and whether or not we make it is really immaterial to me. Going in excess of 500 affiliates nationwide really is some kind of record for a long form radio show, and I'm very very very proud of that. East of the Rockies, you're on the air. Good morning.
@@ -428,7 +428,7 @@ Washington, D.C.
 You're really you.
 
 [00:22:05] Caller 6:  
-WWRC, and this used to be 1260. It's what it is. 1260 used to be a jazz station.
+WWRC, and this used to be 1260. It's what it is. 1260, it used to be a jazz station.
 
 [00:22:12] Art Bell:  
 Yeah, I know. We bounced all over the dial in Washington, D.C. Yeah, but finally we appear to be settling down in not one but two places with the addition of WTNT.
@@ -683,7 +683,7 @@ And let her tell you about herself.
 That would be really nice. Okay. Really nice. Also, I want to say, yes, thank you for talking about the weather changes, and thank you for keeping us listeners informed about the worldly news.
 
 [00:30:24] Art Bell:  
-Okay. Here's what I would say in further about the weather, and I've said this many times. Let me say it again. The weather is changing. The change is already underway. It's going to be a profound change, and we should not argue about whether it's occurring any longer, because even the experts now agree it is occurring. What we should do is begin to plan for it, so that whatever is going to occur, we can make it through to the other side. In other words, if the farm belt begins to fail, we need to begin making alternative plans right now. And maybe, unlike other civilizations that have come and gone and have been decimated by weather changes, short, fast weather changes that we appear to be on the edge of right now, our civilization has a chance of making it through. All we need to do is to begin to plan. First time caller line, you're on the air. Good morning.
+Okay. Here's what I would say in further about the weather, and I've said this many times. I'm going to say it again. The weather is changing. The change is already underway. It's going to be a profound change, and we should not argue about whether it's occurring any longer, because even the experts now agree it is occurring. What we should do is begin to plan for it, so that whatever is going to occur, we can make it through to the other side. In other words, if the farm belt begins to fail, we need to begin making alternative plans right now. And maybe, unlike other civilizations that have come and gone and have been decimated by weather changes, short, fast weather changes that we appear to be on the edge of right now, our civilization has a chance of making it through. All we need to do is to begin to plan. First time caller line, you're on the air. Good morning.
 
 [00:31:22] Caller 10 (Dale):  
 Hello, Art. How are you?
@@ -1250,7 +1250,7 @@ What good is Mars? Guess you might want to ask yourself that question. What good
 Sounds like New Mexico.
 
 [01:01:06] Art Bell:  
-Yeah, I know. We got a lot of that lately, haven't you?
+Yeah, I know. You've been getting a lot of that lately, haven't you?
 
 [01:01:09] Richard C. Hoagland:  
 Yes, it's gorgeous. It really is. One of the things I missed when I lived in San Francisco was that we never got thunderstorms. And one night, very late, oh, many, many years ago, a front rolled through across the Pacific.
@@ -2933,10 +2933,10 @@ The day it was launched.
 Right.
 
 [02:14:38] Richard C. Hoagland:  
-And he said, "I'm not quite willing to believe in artifacts yet, but go find them." And I think that's his tongue-in-cheek way of saying that he knows more than he's telling, and he's basically giving everybody a hint that they have to be there. Now, what will his spacecraft do that will test the tidal model? It carries three instruments. Are you aware
+And he said, "I'm not quite willing to believe in artifacts yet, but go find them." And I think that's his tongue-in-cheek way of saying that he knows more than he's telling, and he's basically giving everybody a hint that they have to be there. Now, what will his spacecraft do that will test the tidal model? It carries three instruments. Are you aware of that?
 
 [02:15:00] Art Bell:  
-Are they?
+What are they?
 
 [02:15:00] Richard C. Hoagland:  
 Okay, one is called THEMIS, which is a thermal imaging system. It's going to give us surface composition data,

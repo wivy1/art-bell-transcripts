@@ -305,7 +305,7 @@ No,
 Described, but it happens.
 
 [00:33:22] Art Bell:  
-Yes,
+Yes, it does.
 
 [00:33:23] Whitley Strieber:  
 And we do know that conditions now are like they were some time in terms of years, maybe a few years, maybe 50 years. We really don't know how long before that happened. We know this.
@@ -796,7 +796,7 @@ So this is the weird makeup of this with gold up with the stock market rising. I
 What about the Nasdaq? We haven't mentioned that. We've been looking at the Dow. Where in all of this will the Nasdaq? How will it move during all of this?
 
 [01:20:24] Sean David Morton:  
-Well, the Nasdaq's been doing. Obviously, once again, I predicted that you would see the Nasdaq recover, and that it would be the recovery in the technical sectors that would actually spur the economic upswing. I think, and I think once again, I think the biggest stocks to be traded, and I recommended this a year or so ago. Well, for quite some time, I've always thought that Apple Computer, I thought was a was not only a smart stock to buy, but an ethical stock to buy. And I think the biggest stock. I mean, give somebody some tips now. Yesterday, Pixar, of course, that did Finding Nemo and Toy Story One and Two and what have you, and Apple Computers. Steve Jobs walked away from their deal with Disney, which is going to make Pixar the next Lucasfilm, and I think, and already Pixar stock has gone up almost 3%. And I think Pixar is going to be one of the big stocks. I think entertainment stocks always are, shall we say, immune to a lot of the ups and downs of the markets as well.
+Well, the Nasdaq's been doing. Obviously, once again, I predicted that you would see the Nasdaq recover, and that it would be the recovery in the technical sectors that would actually spur the economic upswing. I think, and I think once again, I think the biggest stocks to be traded, and I recommended this a year or so ago. Well, for quite some time, I've always thought that Apple Computer, I thought was a was not only a smart stock to buy, but an ethical stock to buy. And I think the biggest stock. I mean, I'm going to give somebody some tips now. Yesterday, Pixar, of course, that did Finding Nemo and Toy Story One and Two and what have you, and Apple Computers. Steve Jobs walked away from their deal with Disney, which is going to make Pixar the next Lucasfilm, and I think, and already Pixar stock has gone up almost 3%. And I think Pixar is going to be one of the big stocks. I think entertainment stocks always are, shall we say, immune to a lot of the ups and downs of the markets as well.
 
 [01:21:22] Art Bell:  
 And we're one of the major exporters of entertainment for the world.

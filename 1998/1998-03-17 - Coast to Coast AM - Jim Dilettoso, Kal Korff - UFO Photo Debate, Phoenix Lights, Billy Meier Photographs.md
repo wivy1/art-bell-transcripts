@@ -2135,7 +2135,13 @@ Okay. Well, this report is dated October 19, 1991, written by you on NASA letter
 What's the first thing I say?
 
 [02:32:35] Kal Korff:  
-Let me finish, please. Okay. Yet you use NASA letterhead.
+Let me finish, please.
+
+[02:32:36] Jim Dilettoso:  
+Okay.
+
+[02:32:36] Kal Korff:  
+Yet you use NASA letterhead.
 
 [02:32:37] Jim Dilettoso:  
 I did.
@@ -2161,7 +2167,7 @@ Go ahead.
 [02:32:58] Kal Korff:  
 Do you want me to quote them?
 
-[02:32:59] Jim Dilettoso:  
+[02:32:59] Art Bell:  
 Go ahead.
 
 [02:33:00] Kal Korff:  

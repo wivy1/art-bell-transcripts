@@ -1172,7 +1172,10 @@ Everybody has. And they will operate within that as the refinement of their iden
 No, I'm with you.
 
 [01:28:49] Dannion Brinkley:  
-And as I came into this tunnel, I was more aware. You know, because I'm thinking, I'm trying to understand this. My nosy self is more interested than just going along with it. I have to. So that's important to me.
+And as I came into this tunnel, I was more aware. You know, because I'm thinking, I'm trying to understand this. My nosy self is more interested than just going along with it. I have to.
+
+[01:29:01] Art Bell:  
+So that's important to me.
 
 [01:29:02] Art Bell:  
 So there's something of you left.

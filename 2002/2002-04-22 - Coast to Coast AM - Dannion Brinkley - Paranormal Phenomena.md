@@ -56,7 +56,13 @@ The whole area is so, I don't know, early America beautiful. I mean, it's just a
 Oh yeah, and the wind's not blowing. It's like 80 degrees here.
 
 [00:07:52] Art Bell:  
-It's 80 there. Uh huh. We're getting 40 miles per hour plus. It's screaming. The devil winds of the desert, I call it. All right. Well, so it's not lightning. Yeah. Well, hey, did you like did you like my little or maybe you didn't like? I don't know. When you hear when you hear that sound, does that have a sort of a mental effect on you?
+It's 80 there. Uh huh. We're getting 40 miles per hour plus. It's screaming. The devil winds of the desert, I call it. All right.
+
+[00:08:00] Dannion Brinkley:  
+When it's not lightning.
+
+[00:08:02] Art Bell:  
+Yeah. Well, hey, did you like did you like my little or maybe you didn't like? I don't know. When you hear when you hear that sound, does that have a sort of a mental effect on you?
 
 [00:08:14] Dannion Brinkley:  
 Absolutely, it does.
@@ -872,7 +878,7 @@ Everybody has. And they will operate within that as the refinement of their iden
 No, I'm with you.
 
 [01:08:52] Dannion Brinkley:  
-And if I came into this tunnel, I was more aware. You know, because I'm thinking, I'm trying to understand this, my nosy self is more interested than just going along with it. I have to
+And as I came into this tunnel, I was more aware. You know, because I'm thinking, I'm trying to understand this, my nosy self is more interested than just going along with it. I have to
 
 [01:09:05] Art Bell:  
 Try. Well, see, so that's important to me. So there's something of you left.
@@ -1031,10 +1037,10 @@ That. All right. And so as I as I watched it, and I'm looking at it, another one
 Okay.
 
 [01:16:07] Dannion Brinkley:  
-And then I began to feel every feeling that I had ever felt. I mean, every emotion, every feeling, and little things, and then it would build itself into a psychology or a pattern of my behavior. Then all of a sudden, I had a 360 degree panoramic life review, holographic, from the day I was born to the day I died. I did not know I was dead, and had never put that into play through all this experience until I saw the lightning strike, which was the last part of the panoramic life review. So you
+And then I began to feel every feeling that I had ever felt. I mean, every emotion, every feeling, and little things, and then it would build itself into a psychology or a pattern of my behavior. Then all of a sudden, I had a 360 degree panoramic life review, holographic, from the day I was born to the day I died. I did not know I was dead, and had never put that into play through all this experience until I saw the lightning strike, which was the last part of the panoramic life review.
 
 [01:16:41] Art Bell:  
-You went all the way through your whole life. I I remember you telling me that, and you just said it again that you felt everything, every emotion that you imprinted on others came back, and you
+So you went all the way through your whole life. I I remember you telling me that, and you just said it again that you felt everything, every emotion that you imprinted on others came back, and you
 
 [01:16:54] Dannion Brinkley:  
 I watched it from a I felt it 360 degrees. I watched it. I watched it from a second place personality, like we two as friends look at each other, and I can't make you do anything, like you can't make me do anything, but I as a friend can stick by love and support, just like we do each other. You watch it from that second person point of view, and then you literally, at the same time, become every person, every person that you've ever encountered, and you will feel the direct results of those interactions.
@@ -1438,10 +1444,10 @@ Yeah, my point is that a lot of the predictions, which we won't go through now, 
 Well, I didn't know they were going to happen, but I was shown that they they were happening.
 
 [01:40:15] Art Bell:  
-Yeah, I guess at the time you you watched it, you couldn't know that you were seeing things that were going to happen. I didn't
+Yeah, I guess at the time you you watched it, you couldn't know that you were seeing things that were going to happen.
 
 [01:40:19] Dannion Brinkley:  
-Know it till five years later when Raymond called me on the phone.
+I didn't know it till five years later when Raymond called me on the phone.
 
 [01:40:22] Art Bell:  
 Raymond Moody.
@@ -1450,16 +1456,22 @@ Raymond Moody.
 Yeah, Raymond called me up, and the same scenario that I had described to him four or five years before that was on television, and he was telling me about it. So, when all this started, I didn't start this art. You know, I was still just working with it, coming, building centers, like they told me to do it. Anyway,
 
 [01:40:43] Art Bell:  
-There was a whole-I
+There was a whole lot.
 
 [01:40:44] Dannion Brinkley:  
-Didn't
+I didn't tell them.
 
 [01:40:44] Art Bell:  
-Tell us. Yeah, there was a whole lot of information that was imparted to you. Right? Can you give a couple of examples of that information? Sure. Things
+Yeah, there was a whole lot of information that was imparted to you. Right? Can you give a couple of examples of that information?
+
+[01:40:52] Dannion Brinkley:  
+Sure.
+
+[01:40:52] Art Bell:  
+Things that you saw.
 
 [01:40:53] Dannion Brinkley:  
-That you saw. Well, you can go to like what's happening in Israel today.
+Well, you can go to like what's happening in Israel today.
 
 [01:40:59] Art Bell:  
 Yes.

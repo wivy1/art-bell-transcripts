@@ -923,7 +923,7 @@ Oh, I'll tell you that this no, no, and that and the orbit that Columbia was in,
 Had there been communication between the spacecraft and ground about this potential problem?
 
 [00:51:15] Robert Zimmerman:  
-Yes, there was some conversation, but it was downplayed. It was low-keyed. They basically told the crew, "We noticed there was an impact from some foam. We're checking into it, but we don't think it's a concern. We've asked our engineers. We don't think it's one." That's what they basically told the crew, and they left it at that. And they didn't really pursue it very aggressively. There were engineers trying to get the management people to pursue it, but they couldn't get those management people to do it because they had other things on their mind.
+Yes, there was some conversation, but it was downplayed. It was low-keyed. They basically told the crew, "We noticed there was an impact from some foam. We're checking into it, but we don't think it's a concern. We've asked our engineers. We don't think it's a concern." That's what they basically told the crew, and they left it at that. And they didn't really pursue it very aggressively. There were engineers trying to get the management people to pursue it, but they couldn't get those management people to do it because they had other things on their mind.
 
 [00:51:43] Art Bell:  
 There was nothing in space that could have been utilized to try and get a picture of the shuttle?

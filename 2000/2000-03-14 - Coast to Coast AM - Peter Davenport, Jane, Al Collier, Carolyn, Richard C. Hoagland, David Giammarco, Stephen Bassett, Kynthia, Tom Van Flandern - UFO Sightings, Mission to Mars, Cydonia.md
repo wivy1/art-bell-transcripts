@@ -167,13 +167,13 @@ Yeah, and you don't do that with a meteor. I mean, these days, you know, NASA fi
 That's right.
 
 [00:10:12] Richard C. Hoagland:  
-More money.
+Give us more money.
 
 [00:10:12] Art Bell:  
 That's right. That's right. Well, I guess that's what we do here: the inexplicable.
 
 [00:10:18] Richard C. Hoagland:  
-And oh, it only goes to show you, Art, that the Bell family, as I was saying earlier, is coast to coast and beyond. And it's those of us that really want to get to the bottom of this that are ultimately going to make a difference.
+And oh, it only goes to show you, Art, that the Bell family, as I was saying earlier, is coast to coast and beyond. And it's those of us that really want to get to the bottom of this that are ultimately going to make a difference, I guess.
 
 [00:10:30] Art Bell:  
 Yep. All right. Let's talk about Mission to Mars.
@@ -788,7 +788,7 @@ No problem, Art, and good night.
 Good night, David.
 
 [01:00:40] Art Bell:  
-Yeah, all right. Just before going to Stephen Bassett, the nation's lobbyist in Washington. I got this fax, and it does say this, Richard. Tuned in late, Art, but have you talked with Richard about the special that ran on the Discovery Channel last night on Mars? It was loaded with NASA stuff about the possibility of life on Mars. Dan Goldin was in several clips.
+Yeah, all right. Just before going to Stephen Bassett, the nation's only UFO lobbyist in Washington. I got this fax, and it does say this, Richard. Tuned in late, Art, but have you talked with Richard about the special that ran on the Discovery Channel last night on Mars? It was loaded with NASA stuff about the possibility of life on Mars. Dan Goldin was in several clips.
 
 [01:01:08] Richard C. Hoagland:  
 I saw about the last twenty minutes of it.
@@ -860,7 +860,7 @@ Twenty years ago,
 And it has been in print now since '87 continuously. It's in its fourth edition because I've been updating and updating and updating. I'm in the process of writing a sequel, by the way, which is going to be called The Heritage of Mars. God, can you maybe guess what might be in that one?
 
 [01:05:11] Art Bell:  
-I can easily guess. Yes. Now to Washington Stephen Bassett, our nation's only UFO lobbyist in Washington D.C. Stephen, as a matter of curiosity, welcome to the show first, and have you seen the movie?
+I can easily guess. Yes. Now to Washington, D.C. Stephen Bassett, our nation's only UFO lobbyist in Washington D.C. Stephen, as a matter of curiosity, welcome to the show first, and have you seen the movie?
 
 [01:05:25] Stephen Bassett:  
 Oh yeah, I've seen it.
@@ -944,7 +944,7 @@ All right, now hold on, you two. We're at the top of the hour. I can almost envi
 To reach Art Bell on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. That's eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:14:38] Art Bell:  
-That's right, that's who I am. Richard C. Hoagland is here, and so is Stephen Bassett. It's all right. They've been calling me that for years. Problem. Listen to this. This sax wail. Oh boy, do I like sax! Anyway, we're back into it in about a minute. Once again, Richard C. Hoagland, along with Stephen Bassett in Washington D.C. Stephen, let's bring Stephen up if we can here. I think he's here. Stephen, yes. Okay, Stephen. The whole controversy that we've been discussing tonight this, in your view, some sort of part of disclosure?
+That's right, that's who I am. Richard C. Hoagland is here, and so is Stephen Bassett. It's all right. They've been calling me that for years. Problem. Listen to this. This sax wail. Oh boy, do I like sax! Anyway, we're back into it in about a minute. Once again, Richard C. Hoagland, along with Stephen Bassett in Washington D.C. Stephen, let's bring Stephen up if we can here. I think he's here. Stephen, yes. Okay, Stephen. The whole controversy that we've been discussing tonight, is this, in your view, some sort of part of disclosure?
 
 [01:15:53] Stephen Bassett:  
 Well, I think it, and there's other things that reflect this. I think it reflects the developing dynamic tensions that are building up amongst the big entities in our culture as we move closer to this event. Obviously, the huge corporations, the big agencies, the military, DOD: these are the structures that have much at stake as these things move forward, and are probably pretty interested in its outcome, and may even want to affect the outcome. And as we get closer, we're going to see this, and because we're dealing with what amounts to a cover-up and not an open situation, we're going to have to read between the lines constantly because no one's going to come out and just read a script for us. And so, this we are being given opportunities here. I think, as they say in the farm, we now need to bale some hay while the sun shines. And Dick and I certainly talked a lot about this. This movie is going to be seen by between ten and forty million people over the next couple of months. Right. And one of the things I would like them to give very serious consideration to is that everybody that goes to see this movie needs to come out of that movie and know one thing. First, know this: that there is a real Cydonia, there is a real artificial artificiality issue implied. It's been studied by a lot of people and is by no means been dismissed, regardless of what NASA says. And that they need to fax their representatives, they need to fax the major news entities, and they need to fax NASA and say, "You are our space agency. We pay every nickel of what you spend, and we want photographs of Cydonia. We want it photographed from A to Z and from Yin to Yang. We want it photographed until we are satisfied that there is enough there, high quality, solid shots covering all."
@@ -992,7 +992,7 @@ No. McCain is first of all, and I also want to refer to Dick's statement, namely
 For his theme song, for God's sake.
 
 [01:23:49] Stephen Bassett:  
-And you don't get to be great unless you take on the really tough stuff, and just waiting around to win an election isn't how you get that way. In fact, that's what we've seen in the past recently. McCain. I can't imagine McCain vice president to George Bush. I think that would be just an awful idea.
+And you don't get to be great unless you take on the really tough stuff, and just waiting around to win an election isn't how you get that way. In fact, that's what we've seen in the past recently. McCain does not— I can't imagine McCain vice president to George Bush. I think that would be just an awful idea.
 
 [01:24:07] Art Bell:  
 No, I doubt it.
@@ -1535,7 +1535,7 @@ Whereas what I think De Palma was hinting at in the ultimate result was Tom's mo
 Oh, really?
 
 [02:14:22] Richard C. Hoagland:  
-It's now called the NEAR Shoemaker Mission. Ah, my friend who died, and Tom, of course, doing too, a couple, three years ago in the wilds of Australia, got hit by a truck. You know, when he was in a lorry doing, you know, what he loved doing, which was investigating asteroid impacts here on Earth.
+It's now called the NEAR Shoemaker Mission. Ah, my friend who died, and Tom, of course, knew him too, a couple, three years ago in the wilds of Australia, got hit by a truck. You know, when he was in a lorry doing, you know, what he loved doing, which was investigating asteroid impacts here on Earth.
 
 [02:14:37] Art Bell:  
 Yes.
@@ -1544,7 +1544,7 @@ Yes.
 Anyway, this NEAR mission has been producing the most astonishing confirmations of what Tom has been talking about for 25 years, and the most amazing thing is that the project people are actually almost saying it right out loud, Tom.
 
 [02:14:55] Tom Van Flandern:  
-That's right. At the press conference they held a week went into orbit around the asteroid Eros and began taking close-up pictures, Andrew Cheng at Applied Physics Laboratory announced that it seemed clear that Eros must be a fragment of a planet-sized body.
+That's right. At the press conference they held a week after the spacecraft went into orbit around the asteroid Eros and began taking close-up pictures, Andrew Cheng at Applied Physics Laboratory announced that it seemed clear that Eros must be a fragment of a planet-sized body.
 
 [02:15:23] Richard C. Hoagland:  
 That was his phrase. Which is a stunning change from the previous positions of every NASA planetary scientist going back generations, Art.

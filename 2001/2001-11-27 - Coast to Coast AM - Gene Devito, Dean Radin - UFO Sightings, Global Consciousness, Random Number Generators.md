@@ -32,7 +32,7 @@ Well, I was out on the deck. We live on the beach.
 No, no, wait. First, this was last night, right?
 
 [00:03:52] Gene DeVito:  
-Last night, 10 p.m. Last night, actually, was it was 9:58 exactly because I looked at my watch and it's 9:58, and I looked at it for some reason, and then the light went on down below in my garage, and it's a security light, so I walked out to see what turned the light on.
+Last night, 10 p.m. Last night, actually, was it was 9:58 exactly because I looked at my watch and this is 9:58, and I looked at it for some reason, and then the light went on down below in my garage, and it's a security light, so I walked out to see what turned the light on.
 
 [00:04:09] Art Bell:  
 Uh huh.
@@ -245,7 +245,7 @@ You
 You what? I saw the lights at eight about eight o'clock. My husband has been seeing them over the last couple weeks. We've seen them twice.
 
 [00:23:50] Art Bell:  
-Do they approximate what this gentleman is captured?
+Do they approximate what this gentleman has captured?
 
 [00:23:54] Caller 1 (Carla):  
 Oh, exactly.
@@ -278,7 +278,7 @@ Art. Yes. Oh, okay. I'm on. Well, first, Art, I have something about shadow peop
 All right.
 
 [00:25:47] Caller 2:  
-I live out here in Jersey. Now, there's an entire shopping center that I don't know some kind of focal point for these things or what. I used to work in a theater. Now, these things would burn the film reels, which can cost you about ten grand. Ah, so that's.
+I live out here in Jersey. Now, there's an entire shopping center that I don't know if it's some kind of focal point for these things or what. I used to work in a theater. Now, these things would burn the film reels, which can cost you about ten grand. Ah, so that's.
 
 [00:26:01] Art Bell:  
 Wait, wait, wait. What do you mean they would burn them?
@@ -362,7 +362,7 @@ Worcester, Mass, sounds familiar.
 Oh yes.
 
 [00:28:27] Caller 3 (James):  
-Okay. Yeah, I am. It's ironic. A group of friends and I tried to get a hold of you last week. I have pretty good luck getting on.
+Okay. Yeah, I am. It's ironic. A group of friends and I tried to get a hold of you last week. I had pretty good luck getting on.
 
 [00:28:38] Art Bell:  
 Well, you've got me now. So what's up?
@@ -497,7 +497,7 @@ What do you think you did see, sir?
 I saw eight boomerang-shaped crafts flying in V-shaped formation in the direction towards what is the Stanford University's dish.
 
 [00:33:22] Art Bell:  
-If you had to guess, would you guess you saw terrestrial craft or extraterrestrial?
+If you had to guess, would you guess you saw terrestrial craft or extraterrestrial craft?
 
 [00:33:28] Caller 4:  
 No, they were definitely extra. Well, they were not a conventional craft because they were only visible for approximately ten seconds during each sighting. They would just simply sort of cloak, or sort of they were clear. They would cloak. They would just disappear.
@@ -1391,7 +1391,7 @@ There are many things going on in experiments like this that if I talk about it 
 You ruin the experiment, correct? Obviously, wouldn't it be interesting to have a large group of people in space, perhaps in orbit, generally away from the magnetic field altogether, in some sort of control group?
 
 [01:34:12] Dean Radin:  
-Yes, that reminds me. I'm currently at the Institute of Noetic Sciences, and our founder, the Apollo 14 astronaut Edgar Mitchell, did just that. We didn't have a group in space, but we had this astronaut in space coming back from the moon to the earth, and did, as far as we can tell, the only ESP experiment in history in space.
+Yes, that reminds me that I'm currently at the Institute of Noetic Sciences, and our founder, the Apollo 14 astronaut Edgar Mitchell, did just that. We didn't have a group in space, but we had this astronaut in space coming back from the moon to the earth, and did, as far as we can tell, the only ESP experiment in history in space.
 
 [01:34:34] Art Bell:  
 The only one ever talked about, anyway.
@@ -1706,7 +1706,7 @@ You would, yes.
 Three reports. In parapsychology, we found hundreds of reports. In fact, we just updated this analysis. We found 216 publications from 85 different principal investigators around the world. About 25 different laboratories were represented, and altogether there's 515 experiments. And the overall odds against chance are so infinitesimally small that they're difficult to calculate. It's effectively zero.
 
 [02:09:29] Art Bell:  
-Yes, but this is still by the larger scientific community ignored, generally ignored, not certainly not pursued. But if the proof were sufficient, and obviously you're quoting pretty good proof here, but if suddenly the mainstream scientific community were to embrace this, God knows where it would go.
+Yes, but this is still by the larger scientific community ignored, generally ignored, not certainly not pursued. But if the proof were sufficient, and obviously you're quoting some pretty good proof here, but if suddenly the mainstream scientific community were to embrace this, God knows where it would go.
 
 [02:09:49] Dean Radin:  
 The reason it's not embraced is because there's no theoretical reason to expect that is true. That's the only reason. But I think there's something that is beginning to change. I believe that the issue of theoretical explanation will be finessed, and it's going to be finessed fairly quickly. The reason is because it has it appears to have medical utility. It's this issue about
@@ -1943,13 +1943,13 @@ It's a pleasure to talk to you.
 Thank you.
 
 [02:29:04] Caller 9:  
-I have a question now about the collective consciousness. Here is I'm rehashing information, I apologize. But evidently, we're affecting the machines as far as the eggs and stuff like that, right? I mean, as far as your testing. Now, is this something that can affect people's minds, per se? Is that something that collectively, as a collective group, can affect something on that level?
+I have a question now about the collective consciousness here. Is this—if I'm rehashing information, I apologize. But evidently, we're affecting the machines as far as the eggs and stuff like that, right? I mean, as far as your testing. Now, is this something that can affect people's minds, per se? Is that something that collectively, as a collective group, can affect something on that level?
 
 [02:29:34] Art Bell:  
 Well, Doctor Radin, I think he may have it a little backwards. It is minds that are doing the affecting, right?
 
 [02:29:44] Caller 9:  
-Understand that, but my question is, is that if all those minds are focused on that task, can that be possible?
+I understand that, but my question is, is that if all those minds are focused on that task, can that be possible?
 
 [02:29:53] Dean Radin:  
 Well, another way of asking the question, perhaps, is if a inanimate electronic circuit appears to be affected by mass mind, then could a living system be influenced by mass mind, including the mind,

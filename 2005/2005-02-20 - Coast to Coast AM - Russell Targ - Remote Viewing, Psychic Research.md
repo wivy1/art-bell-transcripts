@@ -292,7 +292,7 @@ The large animals.
 Yes.
 
 [00:34:41] Caller 5:  
-What I'm thinking is if you remember in the Bible - and I don't have so much faith in the Bible. I study other things - but there was a flood that basically ended everything and it was reborn again.
+What I'm thinking is if you remember in the Bible - and I don't have too much faith in the Bible. I study other things - but there was a flood that basically ended everything and it was reborn again.
 
 [00:34:53] Art Bell:  
 That's right, yes.
@@ -1729,7 +1729,7 @@ And things I hear other people sometimes talk about how they have a bad feeling 
 Then they say that, yes.
 
 [02:46:18] Caller 14:  
-And my question to your guest is: do you use remote viewing in a very general sense to look at how the world is going to go? Are we headed for that kind of a disaster? And what does it mean when these people are all saying, or many of them are saying, pretty much the same thing-that there are things coming: the avian flu, the global warming, the icebergs melting, and so forth.
+And my question to your guest is: can you use remote viewing in a very general sense to look at how the world is going to go? Are we headed for that kind of a disaster? And what does it mean when these people are all saying, or many of them are saying, pretty much the same thing-that there are things coming: the avian flu, the global warming, the icebergs melting, and so forth.
 
 [02:46:47] Art Bell:  
 Let's go for it. This is one -

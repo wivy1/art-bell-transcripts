@@ -270,7 +270,7 @@ Yeah, yeah. So you look at- I would say likely.
 Likely?
 
 [00:30:19] Neil deGrasse Tyson:  
-Yeah, that there's life elsewhere in our galaxy, certainly the universe. But I'm not basing that on wishful thinking, right? You base it on an analysis on what I would think is a sensible analysis of how long the universe has been around, how many stars there are, now the likely and better determined number of planets that would exist around those stars, and how long did it take life to start on Earth. Actually, it started pretty quickly, within a couple hundred million years of when it could have possibly have started.
+Yeah, that there's life elsewhere in our galaxy, certainly the universe. But I'm not basing that on wishful thinking, right? You base it on an analysis on what I would think is a sensible analysis of how long the universe has been around, how many stars there are, now the likely and better determined number of planets that would exist around those stars, and how long did it take life to start on Earth. Actually, it started pretty quickly, within a couple of hundred million years of when it could have possibly have started.
 
 [00:30:52] Art Bell:  
 Right.
@@ -317,10 +317,10 @@ Yeah, what's that about? Why would they be upset?
 I don't know. This is what I'm saying. Somebody's got to study it and figure out what's going on in the human mind, in the human brain, where there are people who are only happy when they're sad.
 
 [00:37:02] Art Bell:  
-Apparently so. Yes. Well, you're right about that. They kind of slunk away. You know. And
+Apparently so. Yes. Well, you're right about that. They kind of slunk away. You know.
 
 [00:37:09] Neil deGrasse Tyson:  
-It's a great website. You can Google it for ends of the world, and it is an endless list of predictions made for the end of the world. They go back thousands of years, and it gives. And not all of them give a date. They say, oh, sometime in the next ten years or so. Ten years goes by, and it makes a note that the world has not ended yet. But what's interesting to me about the end of world scenarios is whoever is telling it to you, it is very likely, I would say, a certainty that they're telling you the world will end in our lifetime. And this, and if you become a believer of that, then you end up joining the movement, and then they become the head of a movement. Whereas if they say, oh, the world is definitely going to end in 150 years, no one's interested, nobody cares.
+And it's a great website. You can Google it for ends of the world, and it is an endless list of predictions made for the end of the world. They go back thousands of years, and it gives. And not all of them give a date. They say, oh, sometime in the next ten years or so. Ten years goes by, and it makes a note that the world has not ended yet. But what's interesting to me about the end of world scenarios is whoever is telling it to you, it is very likely, I would say, a certainty that they're telling you the world will end in our lifetime. And this, and if you become a believer of that, then you end up joining the movement, and then they become the head of a movement. Whereas if they say, oh, the world is definitely going to end in 150 years, no one's interested, nobody cares.
 
 [00:37:56] Art Bell:  
 That's right.
@@ -476,7 +476,7 @@ Perhaps the most underheralded aspect of the space program was the need to minia
 So, what's happened to us? In other words, why can't this case be successfully made to those who hold the purse strings for whatever we want to do?
 
 [00:52:43] Neil deGrasse Tyson:  
-Well, so I wrote a whole book on this. Like it was called Space Chronicles: Facing the Ultimate Frontier. And by the way, that book was- I- My- The title I submitted it with to the publisher was not that title. The title I submitted it with was Failure to Launch: The Dreams and Delusions of Space Enthusiasts. And the sales team said, "Well, we can't sell a book that has the word failure in it." That's and I had a whole argument with them and that I lost. Okay, so here's the thing: many of us who remember the space program, our we will recount it as being the deeds of you know the deeds of explorers. It's in our DNA, perhaps not only as a species but as Americans. Look what we did.
+Well, so I wrote a whole book on this. Like it was called Space Chronicles: Facing the Ultimate Frontier. And by the way, that book was- I- My- The title I submitted it with to the publisher was not that title. The title I submitted it with was Failure to Launch: The Dreams and Delusions of Space Enthusiasts. And the salespeople said, "Oh, we can't sell a book that has the word failure in it." That's and I had a whole argument with them and that I lost. Okay, so here's the thing: many of us who remember the space program, our we will recount it as being the deeds of you know the deeds of explorers. It's in our DNA, perhaps not only as a species but as Americans. Look what we did.
 
 [00:53:34] Art Bell:  
 Yes.
@@ -511,7 +511,7 @@ Right, right, and they don't want that, and so maybe it's the economies that are
 So what I would suggest is if the government says we are going to go into space in a big way, then it becomes highly visible, as going to the moon was highly visible. The government said we're going to put people on Mars, and you know who those astronauts will be? They're in middle school today. Let's select the Mars astronauts today, and there'll be 50 middle school students from across the country. And Teen Beat will follow them, and we're all going to want to know: Are they eating their, you know, their three square meals? Are they getting good grades? And we would grow up with them, and they would be the first pioneers to Mars. And to do that, you're going to have to innovate in countless ways to get people to Mars safely and have them return. Plus, you're going to have to use materials on Mars if we're going to spend any time there, unless you send cargo ships in advance. But all of this has never been done before, which means you're going to have to innovate, and that will turn a sleepy nation, in a sleepy country into an innovation nation, and when you're an innovation nation, that you know that there's something cool about innovating, you have the same attitude towards innovation that Elon Musk has. He wouldn't sit there isolated as a lone genius trying to solve all of our problems because we'd all be part of that same solution path. So I see space as a force operating on our urges to be innovative, whether or not you are actively engaged in aerospace fields, and that would be transformative of our nation.
 
 [00:59:06] Art Bell:  
-Okay. If you were in charge of NASA and you had lots of money and you could set the agenda for our next big goal, what would it be?
+Okay. If you were in charge, if you were in charge of NASA and you had lots of money and you could set the agenda for our next big goal, what would it be?
 
 [00:59:21] Neil deGrasse Tyson:  
 So it's a great question. So I'm gonna give you an unorthodox answer first, and then the longer real answer. My unorthodox answer is I don't want to be head of NASA because the head of NASA reports to the president, and but we as citizens, the president reports to us. And so the real power is not in who's head of an agency. The real power is in the electorate. So if the electorate understands the value of this, then they would only elect into office the people who resonate with that valuation, and then you don't have to run to NASA wouldn't have to run to Washington every two years with hat in hand saying please top up my budget. Those folks would already be in place.
@@ -1004,7 +1004,7 @@ So when I first looked at this problem, it turns out I overestimated the. I was 
 Right.
 
 [01:57:11] Neil deGrasse Tyson:  
-And so, but when I spoke with some colleagues of mine, and then I came to realize that if you burned all the coal and all the gas and all the sequestered carbon for fuel that is there that we were already pulling out of the ground, we will not have a runaway greenhouse effect like Venus. What we'll have is an Earth with no ice caps and a very different coastline, and all the greatest cities of the world would be completely flooded. But we will not have a runaway greenhouse because you just have to go back to a time when there was no buried carbon, and we did have high carbon dioxide levels in the atmosphere, and it's called the Carboniferous period on Earth, where there was heavy growth of plants and the plant and trees, and the trees didn't have anything to have them decompose. So because bacteria had not gotten savvy enough yet to figure out how to digest the was it the lignin or one of the molecules in the tree that made it strong. So the trees grow and they die, they fall over and they do not decompose, and so the world is accumulating this layer of vegetation that is not decomposing, and that would ultimately become the oil reserves. So there was a time when the dinosaurs were around. There was no ice anywhere in the world, and they had much less land because of that fact.
+And so, but when I spoke with some colleagues of mine, and then I came to realize that if you burned all the coal and all the gas and all the sequestered carbon for fuel that is there that we were already pulling out of the ground, we will not have a runaway greenhouse effect like Venus. What we'll have is an Earth with no ice caps and a very different coastline, and all the greatest cities of the world will be completely flooded. But we will not have a runaway greenhouse because you just have to go back to a time when there was no buried carbon, and we did have high carbon dioxide levels in the atmosphere, and it's called the Carboniferous period on Earth, where there was heavy growth of plants and the plant and trees, and the trees didn't have anything to have them decompose. So because bacteria had not gotten savvy enough yet to figure out how to digest the was it the lignin or one of the molecules in the tree that made it strong. So the trees grow and they die, they fall over and they do not decompose, and so the world is accumulating this layer of vegetation that is not decomposing, and that would ultimately become the oil reserves. So there was a time when the dinosaurs were around. There was no ice anywhere in the world, and they had much less land because of that fact.
 
 [01:58:36] Art Bell:  
 Well, what about our submerged? Yeah, what about our submerged cities, Doctor? And the fact that any good growing would move from the central part of the U.S. way up and north into Canada somewhere.
@@ -1070,7 +1070,7 @@ Yeah, hello.
 I just actually wanted to ask if time travel would be possible. Should we say master the, I guess, energy output problem? So.
 
 [02:04:09] Neil deGrasse Tyson:  
-Yes. So, it turns out that if we had the power over the fabric of space and time enough to build wormholes, then there are trajectories around and through wormholes where you can come out in a different time from when you left, like in your past. And this is kind of scary because let's say you did that and then you prevented yourself from building the wormhole to travel back in time to see your past, and you wouldn't have. You have a time paradox, and so there's some people, I think Stephen Hawking included, who are thinking that though we have not discovered it yet, that eventually we will find a fundamental law of physics that prevents backward time travel, just so that we don't suffer from that paradox.
+Yes. So, it turns out that if we had the power over the fabric of space and time enough to build wormholes, then there are trajectories around and through wormholes where you can come out in a different time from when you left, like in your past. And this is kind of scary because let's say you did that and then you prevented yourself from building the wormhole to travel back in time to see your past, and you wouldn't have... You have a time paradox, and so there's some people, I think Stephen Hawking included, who are thinking that though we have not discovered it yet, that eventually we will find a fundamental law of physics that prevents backward time travel, just so that we don't suffer from that paradox.
 
 [02:05:01] Art Bell:  
 All right,
@@ -1262,7 +1262,10 @@ Okay, Simon. Thanks for the question. Where are you, by the way?
 Toronto, Canada.
 
 [02:16:13] Art Bell:  
-Toronto. Okay, you're not actually supposed to be on that line. I should have asked. Binghamton, New York, on the phone. Hi.
+Toronto. Okay, you're not actually supposed to be on that line. I should have asked.
+
+[02:16:17] Art Bell:  
+Binghamton, New York, on the phone. Hi.
 
 [02:16:20] Caller 10:  
 Hey. All right. So you guys know the parallel planetary theory?
@@ -1277,7 +1280,7 @@ Right.
 I don't think so. I don't think so.
 
 [02:16:31] Art Bell:  
-Parallel.
+Parallel planetary?
 
 [02:16:32] Caller 10:  
 I mean, theoretically, if you met yourself in another universe or whatever, if you could take a spaceship, then you flipped a coin, like, you know, I'm sorry, my phone or the things going off. So
