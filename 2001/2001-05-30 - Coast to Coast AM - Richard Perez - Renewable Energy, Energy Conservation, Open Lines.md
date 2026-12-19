@@ -119,7 +119,7 @@ And I start. I called the lady up and I said, "He's out there. He can't get out.
 Yeah.
 
 [00:17:33] Caller 2:  
-Three and one half weeks later, the cat moved out into the house, walked over to the lady and put his paw out. We don't. And she brought him to me, and he was there was a rail and just dehydrated and everything else. But he survived. He's a wonderful cat, black cat. Wouldn't you know?
+Three and one half weeks later, the cat moved out into the house, walked over to the lady and put his paw out. We don't. And she brought him to me, and he was thin as a rail and just dehydrated and everything else. But he survived. He's a wonderful cat, black cat. Wouldn't you know?
 
 [00:17:58] Art Bell:  
 That's an incredible story.
@@ -461,7 +461,7 @@ Oh, okay.
 I'm the only one here. It's the only possibility.
 
 [00:32:55] Caller 7:  
-Okay, what I want to tell you is that I have an idea. I actually have one working of an energy device. The guy tonight you have is indie energy. Not that I tell you about.
+Okay, what I want to tell you is that I have an idea. I actually have one working of an energy device. The guy tonight you have is into energy, and I thought I'd tell you about it.
 
 [00:33:04] Art Bell:  
 What kind of energy device? Free, free, and I knew it. Free, free energy. I'll tell you what. You could easily verify it for yourself. Won't cost anybody a penny. It could power the cities and towns of the world without costing one penny.
