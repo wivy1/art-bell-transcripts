@@ -608,7 +608,25 @@ And I just love it. I call it the bridge over the river.
 Why?
 
 [01:21:40] Dannion Brinkley:  
-Yeah, because there because somewhere along the line, the line, art somewhere in this this grand scheme, the art of free will came into play. That the art of free will that was never conceived that we ourselves would would try to maintain a certain existence out of fear or out of control, so in two ways that we would be afraid of leaving here. I think that that still baffles the spiritual side. I think that they can't figure out what in the hell locks us here, or those people who try to control other people. But also in this, only the greatest of the spiritual beings come into this system. These are the great fighters. These are the great champions. Everyone who's listening to this program is an old ancient, powerful spiritual being with history and heritage and greatness and grandeur, and they give all that up and they separate from it and they come within these bodies to work out an existence that somehow benefits all of men, kind, all of spiritual kind, and keeps in the way that the systems of evolution it keeps broadening the horizons of the ability to the consciousness to comprehend or God, whatever that is. When people ask me, "Is did I see God?" I would know God if I've seen God, seen where God lived and felt that presence of that loving nature. Daniel, Daniel, let me stop you. What? If I don't, if I don't make calls? Okay, Okay, I'm sorry. I'm in trouble. I'm sorry.
+Yeah, because there because somewhere along the line, the line, art somewhere in this this grand scheme, the art of free will came into play. That the art of free will that was never conceived that we ourselves would would try to maintain a certain existence out of fear or out of control, so in two ways that we would be afraid of leaving here. I think that that still baffles the spiritual side. I think that they can't figure out what in the hell locks us here, or those people who try to control other people. But also in this, only the greatest of the spiritual beings come into this system. These are the great fighters. These are the great champions. Everyone who's listening to this program is an old ancient, powerful spiritual being with history and heritage and greatness and grandeur, and they give all that up and they separate from it and they come within these bodies to work out an existence that somehow benefits all of men, kind, all of spiritual kind, and keeps in the way that the systems of evolution it keeps broadening the horizons of the ability to the consciousness to comprehend or God, whatever that is. When people ask me, "Is did I see God?" I would know God if I've seen God, seen where God lived and felt that presence of that loving nature.
+
+[01:23:10] Art Bell:  
+Dannion, Dannion, let me stop you.
+
+[01:23:12] Dannion Brinkley:  
+What?
+
+[01:23:13] Art Bell:  
+If I don't, if I don't make calls...
+
+[01:23:15] Dannion Brinkley:  
+Okay, okay, I'm sorry.
+
+[01:23:16] Art Bell:  
+I'm in trouble.
+
+[01:23:16] Dannion Brinkley:  
+I'm sorry.
 
 [01:23:19] Art Bell:  
 No, no. Let's take a few. Let's let a few people ask you questions. East of the Rockies, someplace or another. You're on the air with Dannion Brinkley. Where are you calling from?

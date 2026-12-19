@@ -858,7 +858,7 @@ On Sunday.
 Correct.
 
 [01:08:03] Richard C. Hoagland:  
-Remind me to come back to that.
+Remind me to come back to that in a minute.
 
 [01:08:05] Art Bell:  
 There was pretty heavy evidence in there, I thought.
@@ -1050,7 +1050,7 @@ Yeah. Well, sometimes things happen that are obvious. I will tell you that we ha
 Well, see that's that, but that's but that's why I asked you. I wonder if they're going to be able to stop us. And you said, well, no, but now you're almost saying, but I'm worried that they might.
 
 [01:17:56] Richard C. Hoagland:  
-No, no, it's Murphy. Whatever can go wrong will go-no, I just, you know, forewarned is forearmed. This is too important, and there's too many other people's reputations and careers and integrity on the line for us to drop a stitch now. And the main thing we don't want to have happen is that you know it's the old joke: if if a tree falls in the forest and there's nobody around to hear it, does it fall?
+No, no, it's Murphy. Whatever can go wrong will go wrong. No, I just, you know, forewarned is forearmed. This is too important, and there's too many other people's reputations and careers and integrity on the line for us to drop a stitch now. And the main thing we don't want to have happen is that you know it's the old joke: if if a tree falls in the forest and there's nobody around to hear it, does it fall?
 
 [01:18:20] Art Bell:  
 Right.
@@ -1206,7 +1206,7 @@ In that context, and I'll close the loop now. In that context, if this is the mo
 No, apparently
 
 [01:32:52] Richard C. Hoagland:  
-Stars were were not the limit.
+The stars were were not the limit.
 
 [01:32:54] Art Bell:  
 I know. Apparently, the problem was we saw something nobody had ever seen before.

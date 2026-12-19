@@ -307,7 +307,7 @@ This is Art Bell. Hang on. There's more following Saint Paul, Minneapolis.
 [00:43:37] Joe Vaughn (ABC News):  
 From ABC News. I'm Joe Vaughn. They listened. Now we wait. Secretary of State Madeleine Albright, after coming out of a meeting in Geneva with Russia's foreign minister,
 
-[00:43:48] Madeleine Albright:  
+[00:43:48] Madeleine Albright (recording):  
 We listened to Foreign Minister Primakov report on his conversations with the Iraqis, and as a result of those, expressed the hope that they would in fact announce a reversal of the decision tomorrow morning.
 
 [00:44:02] Joe Vaughn (ABC News):  

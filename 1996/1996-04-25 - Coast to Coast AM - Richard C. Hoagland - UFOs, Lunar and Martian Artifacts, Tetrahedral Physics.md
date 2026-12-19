@@ -1281,10 +1281,10 @@ Yes.
 Maggie Thatcher, in her opening remarks, looked right at Kerry and said, "The most significant development of the 21st century will be the discovery of extraterrestrial intelligence."
 
 [01:30:40] Art Bell:  
-No kidding,
+No kidding. Maggie Thatcher?
 
 [01:30:41] Richard C. Hoagland:  
-Maggie Thatcher. On tape,
+On tape,
 
 [01:30:42] Art Bell:  
 Do you?
@@ -1887,13 +1887,19 @@ Well, okay, no problem. The
 Common belief is that we should have been in Vietnam.
 
 [02:04:05] Art Bell:  
-Yeah, but I don't want to talk. The common belief, you know, common. I believe we went to the moon, Richard. I have no problem with that. My point
+Yeah, but I don't want to talk about it.
+
+[02:04:06] Richard C. Hoagland:  
+The common belief, you know, common belief...
+
+[02:04:07] Art Bell:  
+Look, I believe we went to the moon, Richard. I have no problem with that.
 
 [02:04:11] Richard C. Hoagland:  
-Politically is don't hold out the common belief because most people believe what they're told. All
+My point politically is don't hold out the common belief because most people believe what they're told.
 
 [02:04:15] Art Bell:  
-Right, shatter it for us. What did they find on the moon that differs in in any measurable way from what we have on Earth?
+All right, shatter it for us. What did they find on the moon that differs in in any measurable way from what we have on Earth?
 
 [02:04:23] Richard C. Hoagland:  
 It's not that it differs; it's a different variety. All right, remember, there is elements and there is Chemistry, and then there's alloys. There are very strange alloys that were found. Samples, for instance, we have we have something on Earth called rare earths, which are things like europium, dysprosium, samarium, things like that. In the lunar samples, in the papers that we have, the abundances of these so-called rare earths go up and down by a factor of a million from grain to grain within the same so-called rock sample, and that can't happen. I mean, just naturally, what would cause one little grain to have a million times more europium than the grain next to it in a piece of rock, unless the rock was really a shattered computer, bashed and battered by untold years of micrometeorite and larger meteorite bombardment, and the element segregation of these rare earth elements, which are very useful for making electronics, was because what we're really looking at is the chemistry of shattered technology, welded and re-welded and welded again by random impacts and the heat and fusion caused by these impacts. And that's why you have weird, bizarre radioactive abundances that go up and down by factors of about a million, as well, only in certain parts of the moon. Not all over the moon, but only on the western side where Apollo 12 landed in the Oceanus Procellarum site. And there are other strange things, like half the weight of the lunar samples turns out now to be in the form of glass. Remember the films of the of the moon where you see the astronauts bounding around on the surface. Oh
@@ -1992,7 +1998,7 @@ Tom Bearden, for years, has been talking about scalar fields.
 Yes.
 
 [02:11:48] Richard C. Hoagland:  
-All right. In the original Maxwell equations, for those that need a translation code, the scalar fields in the Maxwell equations is the key to the hyperdimensional physics I'm talking about. and the same. The scalar fields were hyperdimensional. They were written in these hyperdimensional terms called quaternions, which are geometric operators that are multi-dimensional in Maxwell's original work. Okay. So it all hangs together. The Tesla work, the hyperdimensional nomenclature I used, and Maxwell's scalar nomenclature are all one and the same.
+All right. In the original Maxwell equations, for those that need a translation code, the scalar fields in the Maxwell equations is the key to the hyperdimensional physics I'm talking about. It's one and the same. The scalar fields were hyperdimensional. They were written in these hyperdimensional terms called quaternions, which are geometric operators that are multi-dimensional in Maxwell's original work. Okay. So it all hangs together. The Tesla work, the hyperdimensional nomenclature I used, and Maxwell's scalar nomenclature are all one and the same.
 
 [02:12:26] Art Bell:  
 Well, that this all takes me back to what that other faxer said, and that is that all of this information, if if what we're discussing regarding your physics is accurate, then it would produce weapons that would be our very worst nightmare, and for other people, other smaller countries to get hold of this information would be an outright absolute disaster.

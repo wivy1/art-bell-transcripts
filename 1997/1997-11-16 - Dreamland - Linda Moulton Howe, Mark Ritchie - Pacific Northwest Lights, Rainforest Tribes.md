@@ -17,81 +17,81 @@ Well, hi, Art. And following up your Friday marathon, as the whole country knows
 All right. Right, we did get calls, and we were advised it was a meteor shower.
 
 [00:02:37] Linda Moulton Howe:  
-But one man who disagreed with the meteor explanation should know he was an eyewitness to the entire event, and is president of the Royal Astronomical Society of Canada, based in Vancouver, BC. Ken Henriksen estimates he has spent 400 hours skygazing, and told me:
+But one man who disagreed with the meteor explanation should know he was an eyewitness to the entire event, and is president of the Royal Astronomical Society of Canada, based in Vancouver, BC. Ken Henriksson estimates he has spent 400 hours skygazing, and told me:
 
-[00:02:55] Ken Henriksen (recording):  
+[00:02:55] Ken Henriksson (recording):  
 Yeah, but it was 100%. It was not a meteor storm.
 
 [00:02:58] Linda Moulton Howe (recording):  
 100% that it wasn't a meteor storm?
 
-[00:03:02] Ken Henriksen (recording):  
+[00:03:02] Ken Henriksson (recording):  
 Yeah, there was no way that it was a meteor storm.
 
 [00:03:03] Linda Moulton Howe (recording):  
 What were you doing that caused you to be able to see this?
 
-[00:03:08] Ken Henriksen (recording):  
+[00:03:08] Ken Henriksson (recording):  
 Oh, it's a beautiful night. I was out walking my dog, of all things, and I had walked away from it. I was behind a building from it, and for whatever reason the dog didn't come, so I turned around to go get him, and I looked up, and it just flashed and appeared, and then just shot straight down towards the horizon, and then it traveled about halfway down the sky, almost in a straight line down, very slowly, and then broke up about halfway.
 
 [00:03:34] Linda Moulton Howe (recording):  
 How many pieces?
 
-[00:03:34] Ken Henriksen (recording):  
+[00:03:34] Ken Henriksson (recording):  
 Thirty-six.
 
 [00:03:35] Linda Moulton Howe (recording):  
 Thirty-six pieces. You could count them?
 
-[00:03:38] Ken Henriksen (recording):  
+[00:03:38] Ken Henriksson (recording):  
 Why, 45 seconds is a long time.
 
 [00:03:40] Linda Moulton Howe (recording):  
 So you were able to watch this for 45 seconds?
 
-[00:03:42] Ken Henriksen (recording):  
+[00:03:42] Ken Henriksson (recording):  
 Oh, it was stunning. It was stunning. It took 30 seconds before it broke, so it was, you know, a total of just over a minute, a minute and a quarter.
 
 [00:03:49] Linda Moulton Howe (recording):  
 And you watched that whole thing, and the color was-
 
-[00:03:52] Ken Henriksen (recording):  
+[00:03:52] Ken Henriksson (recording):  
 It was white, white, white, and it left. I don't even know how to describe it. Just streamers of almost like diamond dust on black felt.
 
 [00:04:03] Linda Moulton Howe (recording):  
 And from your point of view as president of the Astronomical Society in Vancouver, why was this not a meteor shower?
 
-[00:04:11] Ken Henriksen (recording):  
+[00:04:11] Ken Henriksson (recording):  
 Well, one is it came in as a solid body that broke up. And I've seen bolides before, big bright bolides. This was close. This was very close. And it just didn't have that characteristic look to it, and it was traveling much too slow. Like I said, the first half took maybe 30 seconds, and the second half took about 45 seconds from the point it broke, started to break up. It was actually decelerating as it was breaking up. There's no way that would have been a bolide. It would have been coming to get that far into the atmosphere. It would have been coming pretty fast. Wouldn't have lasted more than three to ten seconds.
 
 [00:04:46] Linda Moulton Howe (recording):  
 And what you saw with your own eyes lasted about 45 seconds, falling down from the sky.
 
-[00:04:51] Ken Henriksen (recording):  
+[00:04:51] Ken Henriksson (recording):  
 Yeah, the first 30 degrees of it, the first half of it, before it broke up, was about 20 to 30 seconds, and then about halfway down the sky in the north, that's when it started to break up. And after the breakup, it was another 45 seconds before it made landfall.
 
 [00:05:07] Linda Moulton Howe (recording):  
 In the Vancouver area?
 
-[00:05:09] Ken Henriksen (recording):  
+[00:05:09] Ken Henriksson (recording):  
 In the Vancouver area. It missed the city by about 50 kilometers, I'd say.
 
 [00:05:12] Linda Moulton Howe (recording):  
 But it wouldn't have gotten all the way to the Idaho border?
 
-[00:05:16] Ken Henriksen (recording):  
+[00:05:16] Ken Henriksson (recording):  
 No, this was north of Vancouver.
 
 [00:05:18] Linda Moulton Howe (recording):  
 Right, and there was-
 
-[00:05:19] Ken Henriksen (recording):  
+[00:05:19] Ken Henriksson (recording):  
 Yeah, but you would have seen it for 500 miles south.
 
 [00:05:23] Linda Moulton Howe (recording):  
 Well, there are some confusing reports of red objects in formation.
 
-[00:05:28] Ken Henriksen (recording):  
+[00:05:28] Ken Henriksson (recording):  
 They saw close enough to the horizon, just like just the atmospheric diffraction, meaning that the air moving and the water inside the air would have been lensing the light. So you would have been getting reds and blues and all kinds of strange colors.
 
 [00:05:40] Linda Moulton Howe:  

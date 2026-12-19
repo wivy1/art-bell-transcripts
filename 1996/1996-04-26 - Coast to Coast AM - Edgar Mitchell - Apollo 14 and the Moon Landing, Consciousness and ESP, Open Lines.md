@@ -2169,7 +2169,7 @@ Very good.
 About a year ago. Anyway, I don't really have a question per se, other than just a little personal experience that I had. As far as Dr. Mitchell, when you talk about you know the experience of the oneness and whatnot, back in 1988, I was standing on the shore of Jackson Lake, Grand Teton Lodge, Grand Teton Park, and it was a perfectly smooth lake on a on a cloudless, beautiful night. And I was standing there; the whole lake was like a mirror. And all of a sudden, I'm getting this. It's really hard to explain. It's like you said, but if you if you do experience it, you'll never forget it.
 
 [02:49:43] Edgar Mitchell:  
-That's exactly the point. It says the experience is sometimes ineffable, but once you have experienced it, you never forget it, and it's very hard sometimes to explain to someone else unless they've had the same experience. Then you don't need to explain it.
+That's exactly the point. It says the experience is sometimes ineffable, but once you have experienced it, you never forget it, and it's very hard sometimes to explain to someone else unless they've had the same experience. Then you don't need to explain it to them.
 
 [02:49:58] Caller 28 (Matt):  
 Yeah, about the only thing I can say is that about the closest I can come to it is like it was almost like every every single cell in my brain just all of a sudden at once understood the whole thing.
@@ -2729,7 +2729,7 @@ Yes, he did. He said there were most of the astronauts had had some experiences 
 [03:36:27] Edgar Mitchell:  
 I'm sorry, that is simply not true. That's just not true.
 
-I don't know where you're getting your information, but
+I don't know where you're getting your information, but I'm sorry.
 
 [03:36:34] Caller 34:  
 How about his experiences in specific?
@@ -2818,7 +2818,7 @@ Artificial intelligence is just managing information, and we're being very, very
 We are, and it's a, an interesting thing to wonder where the, where it's going.
 
 [03:43:01] Edgar Mitchell:  
-Yeah, and we don't have an answer. It's just going to go where we can take it.
+Yeah, and we don't have an answer to that. It's just going to go where we can take it.
 
 [03:43:06] Art Bell:  
 We're never really going to limit ourselves in terms of, how far we go, are we? I mean, we're always going to have debates about whether we're getting in God's or the Creator's territory, but we're going there anyway, aren't we?

@@ -149,7 +149,7 @@ Wow! It was quite small. If it, you know, when it there was a company formed to 
 Right.
 
 [00:27:46] Jerry Pournelle:  
-Turned out there isn't much. It wasn't very big. It just was a lot of energy moving very fast.
+Turned out there isn't much. It wasn't very big. It just was a lot of energy. It was moving very fast.
 
 [00:27:52] Art Bell:  
 Tell me, if Shoemaker-Levy 9, the pieces from Shoemaker-Levy 9,
@@ -509,7 +509,7 @@ It may be coming back into vogue.
 Yeah, yeah, it could be.
 
 [00:45:40] Art Bell:  
-There have been there are a couple things I want to talk to you about. One is something that I've noticed doing talk radio over the years, and that is things are quickening socially, economically, politically, almost every way you can imagine. Even earth changes, earthquakes, and all the rest of it. There seems to be more of it all going on, and it seems to be happening faster. So we're headed, it seems, like some toward some sort of change.
+There have been a couple, there are a couple things I want to talk to you about. One is something that I've noticed doing talk radio over the years, and that is things are quickening socially, economically, politically, almost every way you can imagine. Even earth changes, earthquakes, and all the rest of it. There seems to be more of it all going on, and it seems to be happening faster. So we're headed, it seems, like some toward some sort of change.
 
 [00:46:09] Jerry Pournelle:  
 It could be, of course, as you get more people and you get the communications are better, of course. I mean, when I was a young man, they had a big tornado in Tupelo, Mississippi. I was in Memphis, and we saw people being brought up to the Memphis hospitals on flatcars from the railroad. There were that many, but nationally, almost nobody knew about it. Today, that would be on television if you see what I mean. I certainly did. Yeah, I think you're right. The pace of bizarre happenings is picking up. It is also the case that more of them get reported.
@@ -848,7 +848,7 @@ Well,
 There you would think that you were reading about Los Angeles until you suddenly realize that there really is a ghost in this story.
 
 [01:06:30] Art Bell:  
-Well, there really may be ghosts.
+Well, there really may be ghosts in this story.
 
 [01:06:33] Jerry Pournelle:  
 Oh, I didn't mean. I don't mean that there might not be. All I mean is that Powers makes it extremely real. That isn't the kind of thing I write, but there are people who do what you might call fantasy with rivets and
