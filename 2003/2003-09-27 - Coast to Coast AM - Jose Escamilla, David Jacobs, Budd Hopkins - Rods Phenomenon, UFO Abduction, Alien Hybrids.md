@@ -707,7 +707,7 @@ I one of the interesting cases. I was a man who was after he was examined and th
 Yes,
 
 [01:22:48] Budd Hopkins:  
-And he was studying this. He realized, off to one side, there was there were three aliens standing, staring at him, observing him intently, as if they were reading his emotions, and as if what he was seeing was actually something was being staged.
+And he was studying this. He realized, off to one side, there was there were three aliens standing, staring at him, observing him intently, as if they were reading his emotions, and as if what he was seeing was actually something that was being staged.
 
 [01:23:03] Art Bell:  
 As if they wanted to understand how we would react to the prospect of death.
@@ -722,7 +722,7 @@ Oh, that's fascinating.
 And they seem fascinated in the way our minds work. We have Dave and I have had many, many, many cases of this. Where and Dave has given the name staging, where these events seem to be staged, and they're little, almost little playlets sometimes. But they're showing things, the abductee, because it's almost a projective test. We think the aliens can tick up the emotions of the viewer, of the human viewer.
 
 [01:23:47] Art Bell:  
-Well, I'm going to be pushing you to the edge of what you're able to comment on. But then again, the same question. Then, then what is the inference we can draw from that? They want to know what our emotions are about something like death. Why? What? What? Toward? what ultimate end?
+Well, I'm going to be pushing you to the edge of what you're able to comment on. But then again, the same question. Then, then what is the inference we can draw from that? They want to know what our emotions are about something like death. Why? What? What? Toward what ultimate end?
 
 [01:24:02] David Jacobs:  
 Well, I tend to look at this just a little differently, and I think that Budd is right. But I think that it's more of a neurological checking, and at least now, and I'm just guessing here, of course. But I think that this is more of a neurological conditioning for future activity.
@@ -1244,7 +1244,7 @@ Right?
 I would think though that the name would imply that they'd be objectively looking at abductions and taking care of those who have experienced them, that sort of thing.
 
 [02:13:50] David Jacobs:  
-The problem is this: everything boils down to financing. I know that the Center for UFO Studies has had trouble in recent years with with money, and the Mutual UFO Organization has, and membership has been falling off. And people, I think, have have become saturated, perhaps a little bit, with the subject. And and and what we need is is really a huge infusion of money and a large people, a large number of people to study this, and and and the people follow the money. If we could, in some way, get a benefactor or the National Institute of Health or or National Science Foundation, whatever it is, to begin to give money in in the millions as they do for other public health phenomena, then suddenly you're going to get a lot of interest in the subject by a lot of people in the scientific community, regardless of the.
+The problem is this: everything boils down to financing. I know that the Center for UFO Studies has had trouble in recent years with with money, and the Mutual UFO Organization has, and membership has been falling off. And people, I think, have have become saturated, perhaps a little bit, with the subject. And and and what we need is is really a huge infusion of money and a large people, a large number of people to study this, and and and the people follow the money. If we could, in some way, get a benefactor or the National Institute of Health or or National Science Foundation, whatever it is, to begin to give money in in the millions as they do for other public health phenomena, then suddenly you're going to get a lot of interest in the subject by a lot of people in the scientific community, regardless of the...
 
 [02:14:39] Art Bell:  
 What do you think might come of such a large scale investigation? What do you think? What kind of conclusions do you think they might come to?
