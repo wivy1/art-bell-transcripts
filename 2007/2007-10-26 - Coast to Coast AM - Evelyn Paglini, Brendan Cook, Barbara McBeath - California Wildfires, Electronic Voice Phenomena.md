@@ -1643,10 +1643,10 @@ Well, you're going to get into theology then, you know, and
 About all I've concluded is that there is another side. That's it. That's, I mean, our voices that we've recorded range in emotion, what they're saying,
 
 [01:34:41] Barbara McBeath:  
-Personalities,
+Personalities, ages.
 
 [01:34:42] Brendan Cook:  
-Ages. There's just no. The only thing I can conclude is I believe you stay the same. So if you're nice, which most people are in life, once you pass on, you're the same way you are. You, you're friendly. You say hi. You know things like that. But every once in a while, you know, and this goes back to like the prison voices. Those voices seem to match the people that would have been in prison.
+There's just no. The only thing I can conclude is I believe you stay the same. So if you're nice, which most people are in life, once you pass on, you're the same way you are. You, you're friendly. You say hi. You know things like that. But every once in a while, you know, and this goes back to like the prison voices. Those voices seem to match the people that would have been in prison.
 
 [01:35:07] Art Bell:  
 That's true, which adds to the I don't know the truth of all this. All right, number 11, and again, still in the exchange, right?
@@ -2442,10 +2442,10 @@ And we have been to a pet cemetery actually, but it was just because it was adja
 Oh, and some of them are on our website.
 
 [02:16:20] Art Bell:  
-Okay, there you go. So on the website, that is very interesting. You know, a lot of us conclude that animals have souls, as do humans, and so it would make sense, I guess, if humans go to the other side, so do our pets. How often have you encountered the sounds of animals? Oh,
+Okay, there you go. So on the website, that is very interesting. You know, a lot of us conclude that animals have souls, as do humans, and so it would make sense, I guess, if humans go to the other side, so do our pets. How often have you encountered the sounds of animals?
 
 [02:16:39] Brendan Cook:  
-It's rare. I mean,
+Oh, it's rare. I mean,
 
 [02:16:40] Barbara McBeath:  
 I think out of all the recordings we've got, I can think offhand about three.

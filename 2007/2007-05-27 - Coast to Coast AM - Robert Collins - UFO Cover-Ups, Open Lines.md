@@ -84,7 +84,13 @@ I missed it, but all right. I wish you the best this week.
 Okay, thank you very very much. It is going to be a pretty wild week around here, and I guess that's only the beginning. But there you go, east of the west of the Rockies. I'm sorry, you're on the air.
 
 [00:18:01] Caller 3:  
-Hello, Art. Hi. San Diego, KOGO 600.
+Hello, Art.
+
+[00:18:02] Art Bell:  
+Hi.
+
+[00:18:02] Caller 3:  
+San Diego, KOGO 600.
 
 [00:18:04] Art Bell:  
 Yes, sir.

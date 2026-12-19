@@ -1259,7 +1259,13 @@ That it will actually quadruple. Actually,
 All right. Listen on the air, John, and I'll get it. I'll get the number for you. Let's see. Number of UFO sightings quadruples. Okay, John, your prediction number is 12. Prediction number 12. There you go, buddy. First-time caller line. You're on the air.
 
 [01:02:07] Caller 25 (Kelly):  
-Hello. Hello. Hi. This is Kelly from Eugene, Oregon.
+Hello.
+
+[01:02:08] Art Bell:  
+Hello.
+
+[01:02:09] Caller 25 (Kelly):  
+Hi. This is Kelly from Eugene, Oregon.
 
 [01:02:12] Art Bell:  
 Okay, Kelly.
