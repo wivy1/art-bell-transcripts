@@ -283,7 +283,7 @@ Well, the difference between us was that he did a kind of a macro study of abduc
 They put her back on the other side of the Delaware River on the Philadelphia side, closer to me, and she bent time and she came right on time. She was only abducted for about a half an hour or 20 minutes or whatever. They just had to do some minor thing with her, but they can do things like that. They follow people. They can they know where they are. They can find them anywhere, and it's clandestine. It's secret. That's the key thing. Without secrecy, there would be no abduction phenomenon. We would have known about it years and years and years ago. We would have known about it in World War II. We would have found out ways by putting the best scientists together. And you got to remember, Einstein was around then, and Frederick and Teller, and Heisenberg, and there were all sorts of major, major, major scientists around who would recognize this as a threat to the as an existential threat.
 
 [00:45:05] Art Bell:  
-All right, hold on, professor. Stay right there. We're at a break point. It's short one, two minutes. We'll be right back. It must be in our political and business structure very deeply now, right? Wonderful, just wonderful. This is Midnight in the Desert. I'm Art Bell.
+All right, hold on, professor. Stay right there. We're at a break point. It's short one, two minutes. We'll be right back. They must be in our political and business structure very deeply now, right? Wonderful, just wonderful. This is Midnight in the Desert. I'm Art Bell.
 
 [00:45:44] Ross Mitchell (recording):  
 Midnight matters are best handled by those that understand how to move in the darkness, like Art Bell. To call the show, please dial 1-952-CALL-ART. That's 1-952-225-5278.
