@@ -236,7 +236,7 @@ Now, are you saying the scanner transmits?
 The unit itself? It pumps out electromagnetic energy. Yeah.
 
 [00:34:48] Brendan Cook:  
-This is kind of along the same lines of the Spiritcom that we played.
+This is kind of along the same lines of the Spiricom that we played.
 
 [00:34:53] Art Bell:  
 Oh yeah, I'm. We'll get to that. We'll get to that. And by the way, EVP itself goes back to. Well, how far?
