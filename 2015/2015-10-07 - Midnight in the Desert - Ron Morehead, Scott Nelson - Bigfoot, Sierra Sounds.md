@@ -1267,7 +1267,10 @@ Certainly not that first one we played. That was incredible. All right, we have 
 Well, I think this is a question that they're asking me, and I don't know what they're saying, but it just sounds intonation is like they want me to say something to them. Respond. I call it the question. They call it question because it's just it's always puzzled me as what they were asking me, and I don't know what it was, and I thought it was kind of unique, so I gave it to you.
 
 [01:40:38] Art Bell:  
-All right, here it comes. Wow. Yes, you could almost hear, almost an inquiry, maybe it maybe one of the sounds you made made them respond in that way, asking, trying to ask you a question, huh?
+All right, here it comes.
+
+[01:41:09] Art Bell:  
+Wow. Yes, you could almost hear, almost an inquiry, maybe it maybe one of the sounds you made made them respond in that way, asking, trying to ask you a question, huh?
 
 [01:41:27] Ron Morehead:  
 I think so. I don't know what, but we were just again when we started off that evening, we just ignored them. That's how you get them to come in. And we were just we had a stove fire going. We can we packed a stove up there years before and assembled it after we got up there on mules. But we were just there. We had built a fire. Basically, had our horses out, and when these things started doing all this stuff, I we got our little recorders out of our saddle bags and set them up and started recording the things. But it was an exciting evening, and that again-that's the evening that we both got to get glimpses of them. My daughter, all guys have just about all of them. So, Al Berry got to get glimpses of these things. My daughter has seen some of them really clearly, and she described it as a seven-foot-tall, slender male, and just broad shoulders. But when it turned, it doesn't turn its-it turns its whole body. It didn't. They don't seem like they-they have a neck. They got to have a neck, but they don't turn their neck.
