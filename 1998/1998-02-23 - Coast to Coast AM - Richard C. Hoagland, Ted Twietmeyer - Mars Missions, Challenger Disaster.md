@@ -1766,7 +1766,7 @@ That's absolutely right.
 So, I mean, from the get-go, the whole SETI concept has very serious fallacies at its core, and I agree with Dr. Kaku that in fact, it probably is not technically the most elegant way of seeing if we're alone. And politically, I can now guarantee you that given NASA's own activities and own behavior on the Cydonia question, remember David Oates on your program revealed that the NASA people are saying in reverse we're involved with Cydonia while declaiming up and down that they could care less. When will it stop?
 
 [02:23:55] Art Bell:  
-Actually, you know what, Richard, that particular reversal, the most incredible reversal that I think I've ever heard of any reversal on any subject out of anybody's mouth. The odds of the word Cydonia ever coming up, ever, ever, ever coming up in reverse are have got to be. There must be as many zeros behind it as there are that that face is a something natural.
+Actually, you know what, Richard, that particular reversal I found to be the most incredible reversal that I think I've ever heard of any reversal on any subject out of anybody's mouth. The odds of the word Cydonia ever coming up, ever, ever, ever coming up in reverse are have got to be. There must be as many zeros behind it as there are that that face is a something natural.
 
 [02:24:24] Richard C. Hoagland:  
 Exactly, are very good comparison.

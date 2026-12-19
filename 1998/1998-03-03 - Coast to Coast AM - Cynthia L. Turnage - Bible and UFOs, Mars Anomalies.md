@@ -1730,7 +1730,7 @@ I see. Right, and see, Tesla's done a lot of research. I've been studying Tesla 
 You bet. All right, thank you very much for the call and take care. So you do have some support out there, Cynthia.
 
 [01:29:59] Cynthia L. Turnage:  
-Well, see, I'm crazy. My husband told me that, and he got it from the same source this guy did. So, you know, this is just people need to start studying and boning up on their physics and their gravitational studies and things like that.
+Well, see, I'm not crazy. My husband told me that, and he got it from the same source this guy did. So, you know, this is just people need to start studying and boning up on their physics and their gravitational studies and things like that.
 
 [01:30:13] Art Bell:  
 All right, here we go. Let's go wild card line. You're on the air with Cynthia Turnage. Hi.

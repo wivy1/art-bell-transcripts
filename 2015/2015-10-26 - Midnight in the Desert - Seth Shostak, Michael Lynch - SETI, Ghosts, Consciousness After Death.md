@@ -610,7 +610,13 @@ No, I meant with your naked eye.
 Oh no, no, no, you can't.
 
 [00:55:38] Art Bell:  
-Okay, you can't. All right, all right. So this must have occurred within seconds, I would presume, right?
+Okay.
+
+[00:55:38] Michael Lynch:  
+You can't.
+
+[00:55:39] Art Bell:  
+All right, all right. So this must have occurred within seconds, I would presume, right?
 
 [00:55:45] Michael Lynch:  
 Yes.
@@ -1124,7 +1130,10 @@ Well, that's a good point. I, you know, some remote viewers are full of baloney.
 Yes, I remember that show.
 
 [01:41:19] Art Bell:  
-That woman was astounding. All right, hold it right there. We've got a break coming up, short one. I'm Art Bell, and we do have a first-time caller line. Let me dig it out here, and, uh, let's see, our first-time caller line is area code 775-285-5800. Area code 775-285-5800. I know there's a lot of people out there that look at orbs and believe in orbs, and I have not been one of them. But I must say, what the doctor has captured on film here seems to me to be a very different sort of animal. Now, I had my producer look, doctor, for the sound you talked about. The I think it was sort of a grunt or a scream you mentioned that was on your website.
+That woman was astounding. All right, hold it right there. We've got a break coming up, short one. I'm Art Bell.
+
+[01:41:27] Art Bell:  
+And we do have a first-time caller line. Let me dig it out here, and, uh, let's see, our first-time caller line is area code 775-285-5800. Area code 775-285-5800. I know there's a lot of people out there that look at orbs and believe in orbs, and I have not been one of them. But I must say, what the doctor has captured on film here seems to me to be a very different sort of animal. Now, I had my producer look, doctor, for the sound you talked about. The I think it was sort of a grunt or a scream you mentioned that was on your website.
 
 [01:42:21] Michael Lynch:  
 No, no, no. It's not on my website. It's on the radio station's website at 97- `971talk.com`. Yeah, and it's under the Dave Glover Show or DGS Halloweens. And I'm sorry, that's owned by the you know the copyrights on the radio station's website.
@@ -1393,8 +1402,11 @@ Now I'm with you. I think that I've been warning a friend who's using this progr
 [02:08:14] Michael Lynch:  
 Speaking of the Ouija board, I later on this week will be doing going back to the Exorcist house in St. Louis, and that's a story within itself.
 
+[02:08:25] Michael Lynch:  
+All right.
+
 [02:08:25] Art Bell:  
-All right. Well, it's a story that'll have to wait. We've got a break coming up. National number area code 952-225-5278, or of course on Skype. Doctor Michael Lynch is here.
+Well, it's a story that'll have to wait. We've got a break coming up. National number area code 952-225-5278, or of course on Skype. Doctor Michael Lynch is here.
 
 [02:08:39] Amy Martin:  
 Dark Matter Network News. This is Amy Martin. It's happy hour. Comet Lovejoy lived up to its name recently by releasing large amounts of alcohol as well as a type of sugar into space, according to new observations by an international team. The discovery marks the first time ethyl alcohol, the type in alcoholic beverages, has been observed in a comet. The finding adds to the evidence that comets could have been a source of the complex organic molecules necessary for the emergence of life. According to one lead author of a paper published in the journal Science Advances, “We found the comet Lovejoy was releasing as much alcohol as in at least 500 bottles of wine every second during its peak activity.” The team found 21 different organic molecules in gas form in the comet, including ethyl alcohol and glycolaldehyde, a simple sugar. Astronomers think comets preserve materials from the ancient gas cloud and dust that formed the solar system. Exploding stars and the winds from red giant stars near the end of their lives produced vast clouds of gas and dust. Solar systems are born when shock waves from stellar winds and other nearby supernova compress and concentrate a cloud of ejected stellar material until dense clumps of that cloud begin to collapse under their own gravity. Through this, these form a new generation of stars and planets. These clouds contain countless dust grains. Carbon dioxide, water, and other gases form a layer of frost on the surface of these grains, just as frost forms on car windows during cold, humid nights. Radiation in space powers chemical reactions in this frost layer to produce complex organic molecules. The ice grains become incorporated into comets and asteroids, some of which impact young planets like ancient Earth, delivering the organic molecules contained within them.

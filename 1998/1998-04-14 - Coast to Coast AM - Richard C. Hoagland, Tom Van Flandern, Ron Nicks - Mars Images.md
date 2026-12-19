@@ -158,10 +158,10 @@ Yes, sir.
 And we are down to one in a billion or less.
 
 [00:28:29] Art Bell:  
-Excuse
+Excuse me. Did you say one in a billion?
 
 [00:28:33] Tom Van Flandern:  
-In a billion chance that those facial features would show up in just the right location, size, shape, orientation, with the a priori hypothesis, the before the fact prediction that this thing, if artificial, would look more like a face.
+One in a billion chance that those facial features would show up in just the right location, size, shape, orientation, with the a priori hypothesis, the before the fact prediction that this thing, if artificial, would look more like a face.
 
 [00:28:53] Art Bell:  
 One in a billion.

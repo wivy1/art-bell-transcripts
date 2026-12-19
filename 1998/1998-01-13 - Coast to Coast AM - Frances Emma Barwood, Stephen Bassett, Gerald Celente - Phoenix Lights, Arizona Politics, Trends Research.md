@@ -182,7 +182,7 @@ Right,
 And the other was groups of people that I have been very supportive of in the past, both constitutionalist and Second Amendment people, and veterans, and so it was quite a mixed group, and I think that they all agreed on one very main issue, and that's that we need to have openness of government and truthfulness in government.
 
 [00:24:30] Art Bell:  
-In the first half hour, your phone was so bad that it was not broadcast quality. I mean, I had to amplify your voice to a point where there was a lot of noise with it, Frances. That's how bad it was, and you said something to me during the break as I had you said a phone man came to your house to check the lines. Now, did you call this phone man to check your lines?
+In the first half hour, your phone was so bad that it was not broadcast quality. I mean, I had to amplify your voice to a point where there was a lot of noise with it, Frances. That's how bad it was, and you said something to me during the break as I had you switching phones. You said a phone man came to your house to check the lines. Now, did you call this phone man to check your lines?
 
 [00:24:57] Frances Emma Barwood:  
 No, I didn't.
