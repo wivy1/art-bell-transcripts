@@ -1259,10 +1259,10 @@ If you were giving Las Vegas odds on our making it to that prior to self-destruc
 Honestly, again, I think I try to be an optimist, but if you look at the record, let's take a look at the record of evolution on Earth.
 
 [01:42:14] Art Bell:  
-I'm asking you to be an odds setter. Yeah,
+I'm asking you to be an odds setter.
 
 [01:42:17] James Gardner:  
-I think the odds are probably against us. I don't know by how much. I just have no way of estimating it. But and the way the reason I say that is because the record of evolution on Earth is that most species perish,
+Yeah, I think the odds are probably against us. I don't know by how much. I just have no way of estimating it. But and the way the reason I say that is because the record of evolution on Earth is that most species perish,
 
 [01:42:35] Art Bell:  
 Come and go,
@@ -1343,7 +1343,10 @@ All right, fascinating stuff. And we're going to open the lines shortly for Jame
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:11] Art Bell:  
-'Tis indeed. We're talking about that hundred pounds of clay and Roy who molded it. My guest is James Gardner, and he's written a book. If you want to read more about it, it's called "Biocosm: The New Scientific Theory of Evolution: Intelligent Life Is the Architect of the Universe." We'll be right back. I'm curious, James. In previous encounters with this audience, since you've been on twice previously, what kind of reception do you usually get to your presentation?
+'Tis indeed. We're talking about that hundred pounds of clay and Roy who molded it. My guest is James Gardner, and he's written a book. If you want to read more about it, it's called "Biocosm: The New Scientific Theory of Evolution: Intelligent Life Is the Architect of the Universe." We'll be right back.
+
+[01:49:42] Art Bell:  
+I'm curious, James. In previous encounters with this audience, since you've been on twice previously, what kind of reception do you usually get to your presentation?
 
 [01:49:53] James Gardner:  
 Very interesting. I have a lot of folks who love the science, the edgy science of it, and then I have a lot of folks who ask me, "Why are you resisting the religious implications?"
@@ -2018,13 +2021,19 @@ Yeah, if the meteorite you know hadn't hit the Earth, dinosaurs might still be i
 Caller,
 
 [02:36:45] Caller 23 (Jeff):  
-But wouldn't there be a better way of doing that than destroying the dinosaurs?
+But wouldn't there be a better way of doing that than destroying the dinosaurs to begin with?
 
 [02:36:49] James Gardner:  
 I'm not sure. I'm not. I'm not sure that I. I think that you know that there might not be a better way. There might that sort of nature, red in tooth and claw, may be part of the process by which complexity emerges and intelligence emerges.
 
 [02:37:08] Caller 23 (Jeff):  
-I would think that the designers could come up with a better plan than destroy 99 percent of all life on Earth to reach some stage of intelligence. But I've read your book. I thoroughly enjoy it. I especially like the naturalistic analysis you take. Thank you. Fine tuning argument.
+I would think that the designers could come up with a better plan than destroy 99 percent of all life on Earth to reach some stage of intelligence. But I've read your book. I thoroughly enjoy it. I especially like the naturalistic analysis you take.
+
+[02:37:22] James Gardner:  
+Thank you.
+
+[02:37:23] Caller 23 (Jeff):  
+Fine tuning argument.
 
 [02:37:24] James Gardner:  
 I really appreciate it.

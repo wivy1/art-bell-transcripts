@@ -95,7 +95,10 @@ Listen, we're at the bottom of the hour. If you really have that story, then hol
 Want to time travel? Go back to past shows on Streamlink. Sign up online at `coasttocoastam.com`. To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:43] Art Bell:  
-Those drums so kick butt, don't they? Hey, good evening, and welcome to the darkness. You've reached Coast to Coast AM, and if you're just joining us, I have on the line a witchy woman, and she'll be right back. All right, back to finish up with my waiting witchy woman. You're on the air once again. All right, now you were starting to mention something about the Darwin Award. Were you referring to the guy who shot at the mouse and hit his girlfriend's dead?
+Those drums so kick butt, don't they? Hey, good evening, and welcome to the darkness. You've reached Coast to Coast AM, and if you're just joining us, I have on the line a witchy woman, and she'll be right back.
+
+[00:24:14] Art Bell:  
+All right, back to finish up with my waiting witchy woman. You're on the air once again. All right, now you were starting to mention something about the Darwin Award. Were you referring to the guy who shot at the mouse and hit his girlfriend's dead?
 
 [00:24:29] Caller 1:  
 No, no, I wasn't referring to that guy, but it's something along those lines.
@@ -320,7 +323,7 @@ On it itself.
 Well, welcome to the club, is what I'd say, sir. There are
 
 [00:35:07] Caller 5 (Alan):  
-There are. I'm sorry. When I grab my binoculars, they're Timber 50s. I can see when kind of an oddly egg oval shape type of window going along the side of the aircraft, and then as it made that nine degree straight turn, it didn't turn at an angle like you would take your right wing and dip it up to make your turn. It just silently made a nine degree turn, and then continued on northbound until it got out of sight.
+There are. I'm sorry. When I grab my binoculars, they're 10 by 50s. I can see when kind of an oddly egg oval shape type of window going along the side of the aircraft, and then as it made that 90-degree straight turn, it didn't turn at an angle like you would take your right wing and dip it up to make your turn. It just silently made a 90-degree turn, and then continued on northbound until it got out of sight.
 
 [00:35:31] Art Bell:  
 Right. All right. Well, that's exactly, sir, what happened to me. Exactly. So I saw exactly the same thing. There is no longer any question. There is no question of these black triangles. I, you know, it's like I don't even need to hear more reports. I really don't. They are there. End of story. I'm not even prepared to have arguments with anybody about that. I saw it. I saw it so close. I could have thrown a damn rock at the thing. So they're real. There's only one question to be answered, just one. Theirs or ours. Both of those would be absolutely fascinating, compelling stories. If it's ours, then we have invented some new way. If it's not a lighter-than-airship, then we have anti-gravity. That would be a big story, especially in view of the oil shortage and the terrible crisis we face. Right? Really big story. Or it's theirs, and that's a really big story. So either way, they're here, they're real, and they're either ours or theirs. And that's those are the only questions that remain. Wildcard line, you are on the air. Hello.
@@ -2093,7 +2096,7 @@ Pretty harsh.
 Pretty harsh. I know, but that's what's going to happen. You're going to see because we you've already see it happening where you know the amount of health the level of healthcare we can provide to our elderly.
 
 [02:44:46] Art Bell:  
-I heard you hear that. No IV for you. No oxygen for you.
+Do you hear that? No IV for you. No oxygen for you.
 
 [02:44:49] Caller 17:  
 Yes, I certainly heard that. I actually have a question for him.
