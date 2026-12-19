@@ -113,7 +113,7 @@ Robotic surgery-it's on the rise as doctors look to make procedures less invasiv
 
 The search for intelligent life in the universe is getting an injection of resources, brains, and money from Silicon Valley. Tech investor Yuri Milner, alongside physicist Stephen Hawking and famed astrophysicist and cosmologist Lord Martin Rees, announced the Breakthrough Initiatives on Monday. Over the next 10 years, Milner will invest some $100 million. It will give scientists access to powerful technology, including some of the best telescopes in the world. Milner said that the idea is to bring a Silicon Valley type approach to the research. It'll be able to gather more data in a single day than any previous search gathered in an entire year. Its scope will include a million nearby stars, the galactic center, 100 nearby galaxies, and the entire plane of the Milky Way. All the data collected will be open to the public, and the hardware and open source software will be compatible with telescopes around the world, so other countries and researchers can join the research. Breakthrough Listen will team up with SETI@home, an existing platform of nine million computers that lets citizen scientists participate in the quest by donating spare computing power. I'm Leo Ashcraft for Dark Matter News.
 
-[00:31:27] Ross Mitchell:  
+[00:31:27] Ross Mitchell (recording):  
 Midnight in the Desert spans the world. To call us from outside the U.S. and Canada only, use Skype with a headset mic if on a computer, and call MITD55. That's MITD55.
 
 [00:31:41] Art Bell:  
@@ -521,7 +521,7 @@ That was one metaphor for that one woman.
 [02:01:33] Art Bell:  
 It made me think of the Native Americans that when they kill an animal, you know I think they thank it and they thank the earth. Just something that occurred to me when you said that. Hold tight, Linda. We'll be right back. We've got to get to the phones. Actually, I'm sure lots of people have questions for you. What a presentation, Linda Moulton Howe.
 
-[02:03:31] Ross Mitchell:  
+[02:03:31] Ross Mitchell (recording):  
 To initiate a dialogue sequence with Art Bell, please coordinate your phalanges and call 1-952-225-5278. That's 1-952-CALL-ART.
 
 [02:03:43] Art Bell:  
