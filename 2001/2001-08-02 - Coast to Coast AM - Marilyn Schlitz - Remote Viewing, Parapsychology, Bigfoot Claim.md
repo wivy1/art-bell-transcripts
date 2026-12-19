@@ -95,7 +95,7 @@ It was just the two of you.
 Correct.
 
 [00:03:12] Art Bell:  
-And you saw something looming. What directly? Did it run right out in front of you, or did just sort of loom up in front of you?
+And you saw something looming. What directly? Did it run right out in front of you, or did it just sort of loom up in front of you?
 
 [00:03:17] Caller 1 (Rob):  
 It like I thought it was a deer at first, start because you know, and it just walked out, but then it squatted down. Like I don't know, like you know, and then that's when we just hit it. So.
@@ -1778,7 +1778,7 @@ Oh, all right. It's a very very good test. It's a random number generator is wha
 All right, we got our new subject for the next round of experiments. Okay, we've heard everybody has heard you commit now to your.
 
 [01:29:21] Art Bell:  
-Well, no, no, they heard the results of my experiment. They didn't hear me commit that.
+Well, no, no, they heard the results of my experiment. They didn't hear me commit to anything.
 
 [01:29:26] Marilyn Schlitz:  
 Well, it's just a natural progression. You now want to develop these capacities, right?
