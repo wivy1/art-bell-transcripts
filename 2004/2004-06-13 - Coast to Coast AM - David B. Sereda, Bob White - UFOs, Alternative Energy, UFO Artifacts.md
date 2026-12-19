@@ -224,7 +224,7 @@ Things like that.
 But I didn't at the beginning. I thought, boy, everybody will be glad to hear about this.
 
 [00:12:25] Art Bell:  
-Did he tell you on what basis when he originally said it? He made that statement. I mean, there must be something that would make him say that.
+Did he tell you on what basis when he originally said it? He made that statement. I mean, there must have been something that would make him say that.
 
 [00:12:35] Bob White:  
 Really, and that's what I've been trying to find out, and that's what the scientist from NASA has told me. We've contacted him, and he's going to do an analysis on it. There's only four laboratories in the world that can do isotope tests on chromium.

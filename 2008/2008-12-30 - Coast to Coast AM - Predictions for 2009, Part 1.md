@@ -2056,7 +2056,10 @@ Oh yeah, if there's something you know in the LA area out in the desert, we cert
 Absolutely, absolutely. All right. It's just it's wonderful to talk to you, Art. I don't know what to tell you, buddy. It's great, and I hope you continue to have your appearances and do Ghost to Ghost, please.
 
 [02:00:55] Art Bell:  
-All right, my friend. Thank you very much for the call. Prediction number thirty one is what it is. It's an awful lot of fun to be on the air. I wouldn't deny that for you know for one second. I do have it in my blood, and I'll just leave it there for now. We'll be right back. Okay, regarding last year's prediction fifty two, Gordon in Florida tells me Philadelphia Phillies won the World Series. Apparently, it was the let's see, Chicago Cubs lost in the first round, didn't make it close to the World Series, so it was Philadelphia Phillies versus Tampa Ray, Tampa Bay Rays. Okay, that's a bonk. Then let us proceed with. You're on the air, Coast to Coast AM on the Wild Card line.
+All right, my friend. Thank you very much for the call. Prediction number thirty one is what it is. It's an awful lot of fun to be on the air. I wouldn't deny that for you know for one second. I do have it in my blood, and I'll just leave it there for now. We'll be right back.
+
+[02:01:13] Art Bell:  
+Okay, regarding last year's prediction fifty two, Gordon in Florida tells me Philadelphia Phillies won the World Series. Apparently, it was the let's see, Chicago Cubs lost in the first round, didn't make it close to the World Series, so it was Philadelphia Phillies versus Tampa Ray, Tampa Bay Rays. Okay, that's a bonk. Then let us proceed with. You're on the air, Coast to Coast AM on the Wild Card line.
 
 [02:01:44] Caller 38 (Ron):  
 Hello, this is Ron calling you from Houston, Texas. How are you? Hello,

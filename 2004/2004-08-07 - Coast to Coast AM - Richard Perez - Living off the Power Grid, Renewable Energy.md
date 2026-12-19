@@ -1020,7 +1020,10 @@ Heat goes right through it. All right, Richard, hold tight right there. Richard 
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:34] Art Bell:  
-I don't know about you, but I've always wondered about R ratings. You know, contractors and people like that, people sell homes, always throw around R ratings, and I've never quite known what they mean. For example, can you convert an R rating to a typical family's savings in, I don't know, heating bills or electricity or whatever? How much does an R rating really mean? In a moment, we'll try and find out. As I said, Richard, contractors and people who sell homes are always throwing around R ratings. It's got R so and so. Is there some way that you can translate in a way that we'll all understand what these R ratings mean in terms of, I don't know, how much electricity you might save or how much heating bill you might save so because it doesn't mean R whatever.
+I don't know about you, but I've always wondered about R ratings. You know, contractors and people like that, people sell homes, always throw around R ratings, and I've never quite known what they mean. For example, can you convert an R rating to a typical family's savings in, I don't know, heating bills or electricity or whatever? How much does an R rating really mean? In a moment, we'll try and find out.
+
+[01:07:10] Art Bell:  
+As I said, Richard, contractors and people who sell homes are always throwing around R ratings. It's got R so and so. Is there some way that you can translate in a way that we'll all understand what these R ratings mean in terms of, I don't know, how much electricity you might save or how much heating bill you might save so because it doesn't mean R whatever.
 
 [01:07:34] Richard Perez:  
 Well, it's not really an absolute value, and in physics, R is really what they call one over U, which is thermal conductivity.
@@ -2217,7 +2220,7 @@ The crunch has to come, I suppose.
 Yes.
 
 [02:40:25] Caller 17:  
-I run a diesel. Are we allowed to mention-
+I run a diesel. Are we allowed to mention brand names?
 
 [02:40:31] Art Bell:  
 No.

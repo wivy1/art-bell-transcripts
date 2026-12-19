@@ -2340,10 +2340,10 @@ I saw Twelve Monkeys this weekend.
 You did. What do you think of Twelve Monkeys?
 
 [02:31:33] Caller 25:  
-I I loved it. I can't wait to see it again. I'm sure there's so many little in a
+I I loved it. I can't wait to see it again. I'm sure there's so many little things that I missed.
 
 [02:31:39] Art Bell:  
-Break. You want to hold on?
+Listen, I'm at a break. You want to hold on?
 
 [02:31:40] Caller 25:  
 Sure.
