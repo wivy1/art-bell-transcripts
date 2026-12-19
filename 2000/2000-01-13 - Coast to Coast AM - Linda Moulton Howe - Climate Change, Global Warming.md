@@ -816,7 +816,7 @@ But can you imagine these poor guys who knew this was going on?
 Yeah,
 
 [01:35:47] Art Bell:  
-Had the measurements and were forbidden to say anything because of national security for all that time. That'd be a that'd be a heavy, to me, that would be a very heavy burden to assume. right, Linda, hold on. We're at the bottom of the hour. I'd like to come back and take some calls.
+Had the measurements and were forbidden to say anything because of national security for all that time. That'd be a that'd be a heavy, to me, that would be a very heavy burden to assume. All right, Linda, hold on. We're at the bottom of the hour. I'd like to come back and take some calls.
 
 [01:36:04] Linda Moulton Howe:  
 Sure.
@@ -1290,7 +1290,7 @@ So I don't know where they would have. I don't know if I could have handled that
 If you're gonna go on IMUS, you got to get a good night's sleep first.
 
 [02:07:32] Caller 11 (Steve):  
-Oh yeah, and you got to be prepared for whatever might come up because I get pretty ratty.
+Oh yeah, and you got to be prepared for whatever might come up because they get pretty rowdy.
 
 [02:07:37] Art Bell:  
 In fact, you know what I was gonna do? Uh huh. I was gonna go on WABC and I was gonna say, "

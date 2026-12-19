@@ -667,7 +667,13 @@ I think they probably could. You think about it. I mean, what makes us visible? 
 Oh, we're wideband trash noise. I mean, we're just making all kinds of noise from this planet.
 
 [00:42:15] Seth Shostak:  
-Well, that doesn't sound very complimentary either, but it is true. It is, and in fact, you can work it out. I mean, you know, we've been broadcasting high-powered television signals into space now for what, 40, 50 years at least, and that's a simple calculation here. That means those early episodes of I Love Lucy are washing over a new star system.
+Well, that doesn't sound very complimentary either.
+
+[00:42:17] Art Bell:  
+But it is true.
+
+[00:42:18] Seth Shostak:  
+It is, and in fact, you can work it out. I mean, you know, we've been broadcasting high-powered television signals into space now for what, 40, 50 years at least, and that's a simple calculation here. That means that those early episodes of I Love Lucy are washing over a new star system.
 
 [00:42:36] Art Bell:  
 How far away is Alpha Centauri?
@@ -1245,7 +1251,7 @@ Yeah. Well, this the camera crew was not out of there real fast actually, but yo
 Yeah.
 
 [01:23:44] Seth Shostak:  
-This big signal shows up on an oscilloscope and people jump out of their chairs and start screaming and you know immediately the door busts open. There's some guys there that you've never heard of before who come in and telling you to shut it all down.
+This big signal shows up on an oscilloscope and people jump out of their chairs and start screaming and you know immediately the door busts open. There's some guys there that you've never heard of before who are coming in and telling you to shut it all down.
 
 [01:23:55] Art Bell:  
 Yeah, but it wouldn't be that long, Seth. I mean you told me yourself, 15 minutes of excitement. Well, if you went to the next step, and Britain, for example, or whoever you call, confirms it's what you think it is, and you get two or three more confirmations, that would be what? A matter of hours. It would only be a matter of hours, right?
@@ -1514,7 +1520,7 @@ You well, I mean, you tell me.
 I think you're right about that, but fortunately the Puerto Rican coffee is A-OK, so maybe that's all right. All right. So your hypothesis is they're going to come in and they're going to tell me they're not going to try and shut it down. There's no way you can shut the observatory down without a whole lot of people noticing because-
 
 [01:38:44] Art Bell:  
-No, right, they're going to come in and they're going to come in a big way and they're going to have a talk with you and they're going to talk to you about national security and request your assistance.
+No, right, they're going to come in and they're going to come in, in a big way and they're going to have a talk with you and they're going to talk to you about national security and request your assistance.
 
 [01:38:54] Seth Shostak:  
 Right. They're going to say we want you to issue a disclaimer.
@@ -1643,7 +1649,7 @@ You think that they could? Well, all right. Now, mind you, they may have called 
 Well, well, you didn't really answer the first question. If I walked in NSA, oh, sit you down, have a conversation. What would I say, Mr. Shostak? Please, for the sake of national security, you're going to be in on this all the way, but we've just got to have a little time here until we figure out whether it is an urgent matter of national security. So we're asking you to do this for your country.
 
 [01:42:57] Seth Shostak:  
-Yeah, but what do they ask me to do? They just ask me not to say anything.
+Yeah, but what are they asking me to do? They're just asking me not to say anything.
 
 [01:43:00] Art Bell:  
 No, they're asking you to. I'm assuming by then, as you point out, a small furor has begun. They're asking you to shut it up for a while.
@@ -1763,7 +1769,7 @@ Not just for a few weeks during which this is going to be in the headlines, but 
 That's right.
 
 [01:48:07] Seth Shostak:  
-And that's such an you know overwhelming thought. It's one thing to talk about it occasionally at a cocktail party, but it's something else to actually think that it's here. Yes. So that's- there's no doubt that I was thinking all that. But the point I really want to make is that that entire time when we thought this might be it, I was looking around for those guys from the NSA.
+And that's such an you know overwhelming thought. It's one thing to talk about it occasionally at a cocktail party, but it's something else to actually think that it's here. Yes. So that's- there's no doubt that I was thinking all that. But the point I really want to make is that in that entire time when we thought this might be it, I was looking around for those guys from the NSA.
 
 [01:48:29] Art Bell:  
 Were you?
