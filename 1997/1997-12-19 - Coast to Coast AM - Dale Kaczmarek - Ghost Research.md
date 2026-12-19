@@ -584,7 +584,7 @@ Yeah, interpretation of photographs and evidence that we've collected during inv
 You've got a website. We've got a link. How many photographs are up on your website?
 
 [01:22:25] Dale Kaczmarek:  
-I believe the current total right now is 12 or that I have, and these are some of the best ones. I have a large collection. I probably have about several hundred that I do have, but I've tried to put the best on for the very beginning. And most of these show either some form of human form, semi-transparent image, and there are some mists and other strange light formations that were captured with ordinary film.
+I believe the current total right now is 12 or 13 that I have, and these are some of the best ones. I have a large collection. I probably have about several hundred that I do have, but I've tried to put the best on for the very beginning. And most of these show either some form of human form, semi-transparent image, and there are some mists and other strange light formations that were captured with ordinary film.
 
 [01:22:53] Art Bell:  
 Okay, when we get back, maybe you can describe some of those for us. And you know, not everybody has a computer, of course. So we'll describe some, and the others they can go up to my website, jump over to yours, and take a look because that's what we're going to be talking about. Dale Kaczmarek is my guest from an area near Chicago. He's not a ghostbuster. He's a ghost investigator. I'm Art Bell, and this is Coast to Coast AM.

@@ -1336,7 +1336,7 @@ Please send me an email with all the other data so that I can check it out. And 
 Okay, and again, Jose's email address is skyfish at PacBell dot net. That's P A C K B E L L.
 
 [01:25:17] Jose Escamilla:  
-Exactly. And I welcome anybody that has any materials, any videos out there, or any theories and things. Please do email us because you know I'm not the - I'm - I don't know. Sometimes I feel like I'm not the one, but all I'm looking for is enough evidence to compile so that we can make more of a solid case until we do the expedition. But I welcome anybody. Please send me your videos.
+Exactly. And I welcome anybody that has any materials, any videos out there, or any theories and things. Please do email us because you know I'm not the - I'm - I don't know. Sometimes I feel like I'm not the real one, but all I'm looking for is enough evidence to compile so that we can make more of a solid case until we do the expedition. But I welcome anybody. Please send me your videos.
 
 [01:25:41] Art Bell:  
 All right.

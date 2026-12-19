@@ -43,7 +43,7 @@ Well, we had a long week here, and I got to didn't get to listen a whole lot dur
 Oh, so you know about the possible alien megastructures out there?
 
 [00:16:46] Caller 1 (Michael):  
-I know about them. I don't know how much work I got accomplished this week, but got a lot of your show listening to.
+I know about them. I don't know how much work I got accomplished this week, but got a lot of your show to listen to.
 
 [00:16:54] Art Bell:  
 All right.
@@ -742,7 +742,7 @@ And I roll down the window and say, "No, thank you, man." And he said, "How the 
 Wow. Has it only happened once, or is it recurring?
 
 [00:53:25] Caller 13 (Thomas):  
-Only to that extent. I have just tiny, small things like I have deja vu all the damn time. Excuse my language, but
+Only to that extent. I have just tiny, small things like I have deja vu all the damn time. Excuse my language, but all the damn time.
 
 [00:53:34] Art Bell:  
 That's all right. Deja vu, though, is you know kind of a normal sensation. A precognitive, exact precognitive dream is something else altogether. That's pretty cool.
@@ -1380,11 +1380,8 @@ If you had an opportunity, sir, if let's say you're dying, you've got a diagnosi
 [01:22:20] Caller 21 (Mario):  
 Very good question. It would depend, I think, on the quality of life.
 
-[01:22:27] Art Bell:  
-Well, the quality of life would be
-
-[01:22:29] Caller 21 (Mario):  
-The senses that I have now.
+[01:22:27] Caller 21 (Mario):  
+Well, the quality of life would be the senses that I have now.
 
 [01:22:31] Art Bell:  
 Well, it would be the internet. You would be hooked up to the internet.
@@ -1714,7 +1711,7 @@ Mm-hmm. Yeah.
 And you don't mention this to your patients.
 
 [01:38:45] Caller 25:  
-There's a lot of people who are a tremendous amount of psychic power. I'm sure you know this.
+There's a lot of people who have a tremendous amount of psychic power. I'm sure you know this.
 
 [01:38:52] Art Bell:  
 Well, I mean that's why I opened the line because I really did want to find these people.
@@ -2035,7 +2032,10 @@ Some kind of second sight.
 Yes, and one time when I was camping and it was nighttime, and I could see when my eyes were closed, I could see the layout of the whole land and like it was daylight with my eyes closed. I don't know what you call it.
 
 [01:53:54] Art Bell:  
-I don't either. That's the best I can do. A second sight. I'm still thinking about mom. That was an upsetting call to me. Mom's chest is going up and down. Four people see it. They take mom away. They bury mom. Mom hears the dirt hitting the top of the casket. More dirt. More dirt. I don't know. Sam, hello there on Skype.
+I don't either. That's the best I can do. A second sight. I'm still thinking about mom. That was an upsetting call to me. Mom's chest is going up and down. Four people see it. They take mom away. They bury mom. Mom hears the dirt hitting the top of the casket. More dirt. More dirt. I don't know.
+
+[01:54:27] Art Bell:  
+Sam, hello there on Skype.
 
 [01:54:29] Caller 29 (Sam):  
 Hi, Art.
@@ -2425,7 +2425,10 @@ Yeah, I tried it, but somehow I don't know how I did that. Yeah, I tried it, but
 Excuse me. You're able to speak to clouds. Clouds.
 
 [02:12:27] Caller 33:  
-Uh huh. Clouds. Clouds make them rain or.
+Uh huh. Clouds.
+
+[02:12:29] Art Bell:  
+Clouds. Make them rain, or-
 
 [02:12:31] Art Bell:  
 Now that's quite a talent. Now, how do you? What do you say to a cloud?

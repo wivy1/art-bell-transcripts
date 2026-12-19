@@ -1516,7 +1516,7 @@ And the weight of the leg-
 The total length when measured out would be more like seven feet?
 
 [01:50:09] James McMullen:  
-Yeah, that you know, I allowed about a foot there because it looked like he had brought the- But there were two of those, which was interesting, and one was a little bit smaller than the other. So I know what you're thinking. Now we have a mating couple here. I don't know. What I did was - totally intrigued. There I was in the midst of, and this was in the '80s. There I was in the midst of another incident with the Bigfoot phenomena. So I staked the place out for three days, and nothing happened. No one came back. I continually went back there, and I'll tell you something interesting about it. Only one time did it look like something visited it again, and then after that, I found raccoon tracks going in it, possum tracks going in it, that type of thing.
+Yeah, that you know, I allowed about a foot there because it looked like he had brought the leg. But there were two of those, which was interesting, and one was a little bit smaller than the other. So I know what you're thinking. Now we have a mating couple here. I don't know. What I did was - totally intrigued. There I was in the midst of, and this was in the '80s. There I was in the midst of another incident with the Bigfoot phenomena. So I staked the place out for three days, and nothing happened. No one came back. I continually went back there, and I'll tell you something interesting about it. Only one time did it look like something visited it again, and then after that, I found raccoon tracks going in it, possum tracks going in it, that type of thing.
 
 [01:50:58] Art Bell:  
 No Bigfoot.

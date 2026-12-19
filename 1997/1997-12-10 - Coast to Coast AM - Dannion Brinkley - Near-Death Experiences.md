@@ -1863,9 +1863,18 @@ Unless I die again, I won't get behind.
 Oh, okay. I thought you said if I die again, then I'll get behind.
 
 [02:32:11] Dannion Brinkley:  
-Oh no, Art, I'm not letting you or anybody else off that easy. I'm staying. I'm staying. There is too much. I believe more in people and what we're here for, and what we're capable of doing collectively to find something we all pray about and change it, and show the power of who we are because we have love and understanding and this thing of fear of death, so that we can make a decision. See, Art, I look at managed care, and you know how fanatical I am about all of that. I do. You know, I drive people crazy with it, but I look at. We must pay attention to in this next congressional 105th or sixth Congress, whatever it is, they're going to take away our rights to vitamin supplements, they're going to change everything that we got in the vitamin supplement. Over my dead body.
+Oh no, Art, I'm not letting you or anybody else off that easy. I'm staying. I'm staying. There is too much. I believe more in people and what we're here for, and what we're capable of doing collectively to find something we all pray about and change it, and show the power of who we are because we have love and understanding and this thing of fear of death, so that we can make a decision. See, Art, I look at managed care, and you know how fanatical I am about all of that.
 
-[02:33:06] Art Bell:  
+[02:32:44] Art Bell:  
+I do.
+
+[02:32:45] Dannion Brinkley:  
+You know, I drive people crazy with it, but I look at. We must pay attention to in this next congressional 105th or sixth Congress, whatever it is, they're going to take away our rights to vitamin supplements, they're going to change everything that we got in the vitamin supplement.
+
+[02:33:05] Art Bell:  
+Over my dead body.
+
+[02:33:06] Dannion Brinkley:  
 Well, over mine too.
 
 [02:33:07] Dannion Brinkley:  

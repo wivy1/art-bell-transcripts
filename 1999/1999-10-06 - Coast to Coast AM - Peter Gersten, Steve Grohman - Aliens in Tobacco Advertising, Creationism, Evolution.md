@@ -1304,10 +1304,16 @@ You're right. He's the only begotten Son. And in fact, Acts 4:12 says, "Neither 
 All right, look, I'm ignoring these callers. I've got to let them on. Wildcard line, you're on the air with Steve Grohman.
 
 [01:36:49] Caller 2:  
-Hi. Hi. I got a line of questioning, and which will eventually lead back to the creation. Well,
+Hi.
+
+[01:36:50] Art Bell:  
+Hi.
+
+[01:36:51] Caller 2:  
+I got a line of questioning, and which will eventually lead back to the creation.
 
 [01:36:56] Art Bell:  
-It's going to have to do it fairly rapidly.
+Well, it's going to have to do it fairly rapidly.
 
 [01:36:57] Caller 2:  
 I'll be concise, and I would appreciate concise answers. But on what you just said, Jesus was asked, "What about those who have not heard of you?" And Jesus said, "All of creation testifies to me." So therefore, I think there are people who have never heard of the Bible, never heard of the name of Jesus, but know of Jesus and will be saved anyway. They know him by spirit, but not by word.
@@ -1586,10 +1592,10 @@ No, I didn't have a loud roar. I had all like the only way I can put it to you i
 Well, okay, well then, see now, mine. I was trying to get rid of it. I thought that it was so horrible the hallucinations, a lot of sleeping and everything, and so the I did get over it, and the way I did was it was I found out it was fear of God. I'd wake up almost so terrified I wish I was dead. So finally, one time I says, "God, if you're here, you must be insane. I hate you. I can't stand you. I said I'm going to die anyway. What the heck was? And so finally I figured out that if there is a God, He would be able to understand my terrible fear at the time and would know that I was irrational or not irrational, but you know, wondering what's going on and not really meaning what you were saying. Yeah, except that even if I was thinking I was meaning what I was saying or close to it, he would understand the tremendous the frailties that we have. And after that, I had no more fear of God in a sense, and I never and the tremendous fears because me thinking that I was going to die seemed to amplify my situation a million percent. After that, I had no more fear of it, and it was and I had no more seizures or like I was taken off towards the ceiling. I felt like I was going to be smashed right up against the ceiling, but it came out to be fear of God. But anyway, I just wanted to tell you, for me, that's how close I came. It sounded like it was like yours.
 
 [01:50:14] Art Bell:  
-Well, I appreciate the call, sir. And I, who is to say they are all the same? They're not, I'm sure. I simply described what I had. It was instantaneous. It was unwanted, unsolicited. There was no warning. I had no control over it. When it came, when it went, it just happened. Well, I was on vacation in Paris, a very romantic place, I might add, for something like that to occur. On my first-time caller line, you are on the air. Hello. Going once. Going twice. Gone. Wildcard line, you're on the air.
+Well, I appreciate the call, sir. And I, who is to say they are all the same? They're not, I'm sure. I simply described what I had. It was instantaneous. It was unwanted, unsolicited. There was no warning. I had no control over it. When it came, when it went, it just happened. Well, I was on vacation in Paris, a very romantic place, I might add, for something like that to occur. On my first-time caller line, you are on the air. Hello. Going once. Going twice. Gone. Wildcard line, you're on the air. Cheerio.
 
 [01:50:51] Caller 5 (Gordon):  
-Cheerio. Hello, Art.
+Hello, Art.
 
 [01:50:52] Art Bell:  
 Yes,
@@ -2186,7 +2192,13 @@ So then when you do lose it, it's cracker.
 Yeah.
 
 [02:15:00] Art Bell:  
-Think I've got the picture. All right. Well, thank you and good luck to you. On the first time caller line, you're on the air. Hello. Hi. Hi.
+Think I've got the picture. All right. Well, thank you and good luck to you. On the first time caller line, you're on the air. Hello.
+
+[02:15:06] Caller 12:  
+Hi.
+
+[02:15:07] Art Bell:  
+Hi.
 
 [02:15:08] Caller 12:  
 I'm calling Art Bell, right?
@@ -2411,7 +2423,13 @@ That was a nice, nice day trip.
 The benefits to living in the desert are many, too many to articulate here. I thank you for the call. Let's break here. At the top of the hour, we will return. I think. You never know, right, Matt? That's it's close there.
 
 [02:21:54] Art Bell:  
-Let's go to the international line. You're on the air. Good morning. Hi there. Hi there.
+Let's go to the international line. You're on the air. Good morning.
+
+[02:21:58] Caller 13:  
+Hi there.
+
+[02:21:59] Art Bell:  
+Hi there.
 
 [02:21:59] Caller 13:  
 Phone for Art.
@@ -3347,10 +3365,16 @@ Oh, anytime. I just did one, as you know, on nanotechnology, with Charles Ostman
 Wow, well, great! I love your show.
 
 [02:53:16] Art Bell:  
-Thank you. Thank you. Take care. Wildcard line, you're on the air.
+Thank you.
 
-[02:53:18] Caller 21:  
-Hi. Hi, Art. I've got a question for you. I heard the best of Art Bell on Monday.
+[02:53:16] Caller 20 (Shane):  
+Thank you.
+
+[02:53:17] Art Bell:  
+Take care. Wildcard line, you're on the air. Hi.
+
+[02:53:19] Caller 21:  
+Hi, Art. I've got a question for you. I heard the best of Art Bell on Monday.
 
 [02:53:23] Art Bell:  
 Yes.
