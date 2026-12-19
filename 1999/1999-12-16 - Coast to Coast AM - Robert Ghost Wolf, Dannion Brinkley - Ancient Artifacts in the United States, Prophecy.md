@@ -1268,7 +1268,7 @@ Well, they're going to see this and they're going to see it. They're going to go
 Well, did you ever try to change Dannion's mind about something?
 
 [01:44:14] Art Bell:  
-We need to talk about that. West of the Rockies, you're on the air with Robert Ghost Wolf. Hi.
+We don't need to talk about that. West of the Rockies, you're on the air with Robert Ghost Wolf. Hi.
 
 [01:44:19] Caller 6 (Barb):  
 Hi, Robert. Hello, Robert. Hello. This is Barb from Missoula. Okay. And I was wondering, first, I've got a couple of questions, but first of all, the bloodline that you spoke of, Robert, would that have anything to do with Christ, the Christ bloodline?
@@ -1297,11 +1297,11 @@ Well, that's a good question.
 [01:45:28] Robert Ghost Wolf:  
 Oh, very, very good question. What do you mean by depth? In other words, depth.
 
-[01:45:31] Caller 6 (Barb):  
-Yeah, physical depth.
+[01:45:31] Art Bell:  
+Yeah, physical depth. In other words, how far down did you begin discovering these artifacts? And was it an accident? Can you tell us the manner of discovery? Was it a farmer out in the middle of his field plowing away?
 
-[01:45:33] Art Bell:  
-In other words, how far down did you begin discovering these artifacts? And was it an accident? Can you tell us the manner of discovery? Was it a farmer out in the middle of his field plowing middle of the field.
+[01:45:44] Robert Ghost Wolf:  
+I was a farmer out in the middle of the field.
 
 [01:45:46] Robert Ghost Wolf:  
 I will say this much at this point is that some of these chambers are 170 feet below the ground. Maybe.

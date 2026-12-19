@@ -34,10 +34,10 @@ And Phoenix, of course, is oh, I don't know, what would you guess? Fifteen, sixt
 Oh, more. Yeah, probably that or a little more. But some of the descriptions, such as seeing it passing behind trees, and the man who had the impression that it was dropping just a short distance away from him, when something like this is so low that it is below the tree line, and it is not they don't have a really really deep horizon. In other words, they're not seeing something that's miles and miles away below the tree line, which doesn't appear to have been the case here. Then it's very very hard to see how this could still be on any kind of a ballistic trajectory because you know it's the for that close to the ground the trajectory is much too flat if the object is moving so slowly it just doesn't make sense.
 
 [00:06:36] Art Bell:  
-No, it doesn't make sense. Doesn't make sense at all.
+No, it doesn't make sense.
 
-[00:06:39] Whitley Strieber:  
-If the reports are accurate, then you know we do have definitely got something unusual here, and if they're not accurate, I mean, if people were confused, well, that's very understandable. But
+[00:06:37] Whitley Strieber:  
+Doesn't make sense at all. If the reports are accurate, then you know we do have definitely got something unusual here, and if they're not accurate, I mean, if people were confused, well, that's very understandable. But
 
 [00:06:49] Art Bell:  
 All right.

@@ -1074,7 +1074,10 @@ Adding to it.
 Yes, adding to it. I do believe. I'll say this much: I do believe these next four years are critical to mankind's survival. And what I mean is, do I mean we'll be wiped off the face of the earth? No, but I think where we'll end up in the next four years will have a big say in how we evolve over the next hundred to two hundred years.
 
 [01:38:19] Art Bell:  
-Hopefully, we do continue to evolve. All right, let's go to Jeremy on Skype. Hi.
+Hopefully, we do continue to evolve.
+
+[01:38:24] Art Bell:  
+All right, let's go to Jeremy on Skype. Hi.
 
 [01:38:29] Caller 4 (Jeremy):  
 Hi, Art. Hi, John.
@@ -1278,7 +1281,7 @@ Do you remember me though?
 Yeah, no, I remember the conversation. Yes, I do.
 
 [01:53:49] Caller 7 (Mike):  
-Okay, in 1975, I was stationed in Ayers Kaserne in Kirchgoens, Germany, and in the middle of the night, I had a flat down on the street. I had a girlfriend, and I'd go home. And my job every day was to walk 12 k's around the post with an M16 with blanks in it, pretending like we were fighting in the Vietnam triangle formation. I was third squad, third platoon. One night they came to my house, two guys, Hilger and Russo. That's all I know of them. With their M16s, and they said, Harris or Mike, you got to come with us right now. It's like two in the morning, and I went, whoa. So we went back to the post. They each gave us a box of 20 rounds of M16s, and said, put it in your ammo pack. And we and usually I had to drag around the 90, but that night they just gave me the sixteen, and we went out the gate, and we started to do our patrol. About four hours into it, because it took all day, four hours into it, Sergeant Johnson came over, said, "Okay, you guys, take ten, and we have your rations. You know the old fashioned rations with the cans. Sit down and eat them." So Hilger and I and Russo sat down on this perch, and on the right side was the base, and on the left side was my flat, my little German apartment. And we were laughing because we were real close, but it was still about two hours hike, and we had to go through a swamp and then load our blanks and all that kind of stuff. So I opened up a can of scrambled eggs and ham. I know it, and I had a P-38 which is a can opener, and Russo said, "Throw it to me." I will use my last name, Mike. So I threw it to him, and all of a sudden, I swear to God, John, and I was telling Linda, "Linda, I got to tell somebody about this." I wrote an 85,000-word book.
+Okay, in 1975, I was stationed in Ayers Kaserne in Kirchgoens, Germany, and in the middle of the night, I had a flat down on the street. I had a girlfriend, and I'd go home. And my job every day was to walk 12 k's around the post with an M16 with blanks in it, pretending like we were fighting in the Vietnam triangle formation. I was third squad, third platoon. One night they came to my house, two guys, Hilger and Russo. That's all I know of them. With their M16s, and they said, Harris or Mike, you got to come with us right now. It's like two in the morning, and I went, whoa. So we went back to the post. They each gave us a box of 20 rounds of M16s, and said, put it in your ammo pack. And we and usually I had to drag around the 90, but that night they just gave me the sixteen, and we went out the gate, and we started to do our patrol. About four hours into it, because it took all day, four hours into it, Sergeant Johnson came over, said, "Okay, you guys, take ten, and we have your rations. You know the old fashioned rations with the cans. Sit down and eat them." So Hilger and I and Russo sat down on this perch, and on the right side was the base, and on the left side was my flat, my little German apartment. And we were laughing because we were real close, but it was still about two hours hike, and we had to go through a swamp and then load our blanks and all that kind of stuff. So I opened up a can of scrambled eggs and ham. I know it, and I had a P-38 which is a can opener, and Russo said, "Throw it to me." I will use my last name, Mike. So I threw it to him, and all of a sudden, I swear to God, John, and I was telling Linda, I was telling Linda, "Linda," and I said, "I got to tell somebody about this." I wrote an 85,000-word book.
 
 [01:55:46] Art Bell:  
 Okay, let's go back. All of a sudden, what?
@@ -1333,6 +1336,9 @@ And under hypnosis, you then recalled actually. That's the part where I'd love. 
 
 [01:59:13] John Burroughs:  
 Well, yeah, that 10-minute clip I've listened to it several times. Yes, the whole tape a few times, but the 10-minute clip it's very moving, and it goes into the part with the interaction with Colonel Halt and the telepathic lights and everything else.
+
+[01:59:27] Art Bell:  
+Mm-hmm.
 
 [01:59:30] Art Bell:  
 You say you want to get back together again with the others involved in this. You really want to do that? Think it's
@@ -1496,7 +1502,10 @@ Okay. Well, here is a question for you. Then maybe you can answer an overall que
 Well, I can again. I want to reiterate: this is hypnosis now, not what I remember. Two things stood out in it: they were here to monitor us. They were going to do the best not to interfere, but if it came at a certain point, I think they. I could only tell you what it appears to be on the hypnosis tape. They had an idea of what went on and what went wrong in the future that brought them back to this time frame to go forward, then to alter what happens to keep it from affecting the future like it did. That's the best I can tell you. So it appears that whatever they're trying to do is to not destroy mankind, but to help mankind.
 
 [02:13:32] Art Bell:  
-Okay, boy, I hope you're right about that. Let's go to Newburgh, New York, on the phone. Hello.
+Okay, boy, I hope you're right about that.
+
+[02:13:35] Art Bell:  
+Let's go to Newburgh, New York, on the phone. Hello.
 
 [02:13:39] Caller 10:  
 Hey there, Art. Glad to hear you back on the air.
@@ -1562,7 +1571,10 @@ That is about right.
 Oh, you know that's interesting. I had not heard that proclamation from NASA, but I'm not surprised. We've been getting warmest records, warmest records, warmest records. So this is just yet another one. And I wonder how close to the break point we are.
 
 [02:17:46] Caller 10:  
-It's now irreversible. Sadly, I wish I did not say it because I have three grandchildren. But my goodness,
+It's now irreversible. Sadly, I wish I did not say it because I have three grandchildren.
+
+[02:17:54] Art Bell:  
+But my goodness-
 
 [02:17:55] Art Bell:  
 No, no, that's quite a statement to make. How do you know it's irreversible? Even I worry that could be the case. I'm just wondering how you know.
