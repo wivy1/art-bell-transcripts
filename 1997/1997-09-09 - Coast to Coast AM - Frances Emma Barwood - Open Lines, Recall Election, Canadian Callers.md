@@ -1100,1621 +1100,1624 @@ So there's kind of an odd justice, and
 If he's really dead, but you know he might well have just sort of taken off and be a feral human being now. Thank you very much for the closet, hard little story, hard little story. What a great environmental statement to cut down a precious tree. God,
 
 [01:38:46] Art Bell:  
-East of the Rockies, you're on the air. Good morning.
-
-[01:38:49] Caller 17:  
-Good morning, Art.
-
-[01:38:50] Art Bell:  
-How are you?
-
-[01:38:51] Caller 17:  
-I'm fine. I'm calling from Montreal.
-
-[01:38:53] Art Bell:  
-Montreal, Canada.
-
-[01:38:55] Caller 17:  
-Yes.
-
-[01:38:55] Art Bell:  
-Ah, glad to have you.
-
-[01:38:56] Caller 17:  
-It's so nice to have somebody intelligent from the United States to be on the air. We've had Mr. Stern there lately.
-
-[01:39:02] Art Bell:  
-I heard Howard made his debut in Canada, and there's this big thing going around the internet. Something about Howard insulted Canadians on the first day he was on.
-
-[01:39:12] Caller 17:  
-Yeah, real racist. He called us scumbags and traitors and
-
-[01:39:17] Art Bell:  
-Oh, that's the way to really ingratiate yourself to your new affiliate and all your listeners. That's great. Congratulations, Howard.
-
-[01:39:25] Caller 17:  
-I want to. I've heard your latest statement about your encounter with a UFO. Oh yes. And I have a twin brother, and in 1958 we did have an encounter, a very close one, and we forgot about it about two years, and it was exactly like the Weiner brothers.
-
-[01:39:47] Art Bell:  
-The Weiner brothers.
-
-[01:39:48] Caller 17:  
-Yes, the one that went for a fishing expedition.
-
-[01:39:53] Art Bell:  
-Yes.
-
-[01:39:53] Caller 17:  
-In the Allagash.
-
-[01:39:55] Art Bell:  
-Yes.
-
-[01:39:55] Caller 17:  
-And it was really weird. We saw a saucer that was about the size of a football field. We were about eight to ten people, and I've never met these people afterwards. And my twin brother and I never spoke about it for about two three years.
-
-[01:40:11] Art Bell:  
-Well, it's as I said. I mean, once you've seen something like this, you're never going to be the same.
-
-[01:40:18] Caller 17:  
-No, and I've been searching for the last forty years about all the information I could get on it. It never happened again. You know, I was suspecting maybe mental disorder or something like that.
-
-[01:40:27] Art Bell:  
-No, no,
-
-[01:40:28] Caller 17:  
-So unbelievable.
-
-[01:40:30] Art Bell:  
-No, no mental disorder. They're really there. What they are, that's another question. But they really are there. No mental disorders. Well, listen, I really appreciate your call from Montreal, and we're real happy to be on the air in Montreal. We're really happy to have you here. Thank you, my friend. Have a nice night. Take care. You cannot see something like that without changing your life. For evermore, you will be unsure of what you saw. You will be wondering what you saw. It will either be. Well, there's only one. I keep saying this because. And I'm really wrong. There are other possibilities. You either saw something military we have that is so far beyond what we admit that it's a gigantic story, or you saw an ET craft, or you something you saw something in the paranormal range. Any of those I would think are possible, and no doubt things I have not thought of. You're on the air, Coast to Coast AM with Art Bell. Where are you calling from, please?
-
-[01:41:34] Caller 18 (Lloyd Brown):  
-Well, Halifax.
-
-[01:41:35] Art Bell:  
-I beg pardon?
-
-[01:41:37] Caller 18 (Lloyd Brown):  
-I'm calling from Halifax.
-
-[01:41:38] Art Bell:  
-Oh, Halifax!
-
-[01:41:39] Caller 18 (Lloyd Brown):  
-Halifax, Nova Scotia.
-
-[01:41:41] Art Bell:  
-Do you know you are my first caller from Nova Scotia?
-
-[01:41:44] Caller 18 (Lloyd Brown):  
-Your first caller from Nova Scotia.
-
-[01:41:47] Art Bell:  
-Well, wait a minute now. I can't hear you too well.
-
-[01:41:50] Caller 18 (Lloyd Brown):  
-Can't hear me too well. My name is Mr. Lloyd Brown from Halifax.
-
-[01:41:56] Art Bell:  
-Yes, sir. But I just I can't hear you real well. It's kind of like your phone is muffled, a little bit muffled.
-
-[01:42:02] Caller 18 (Lloyd Brown):  
-A little bit muffled.
-
-[01:42:03] Art Bell:  
-Now that's a little better if you talk into it.
-
-[01:42:05] Caller 18 (Lloyd Brown):  
-Yeah. Okay.
-
-[01:42:06] Art Bell:  
-Better. Better. Better.
-
-[01:42:07] Caller 18 (Lloyd Brown):  
-Better.
-
-[01:42:08] Art Bell:  
-How's life in Nova Scotia?
-
-[01:42:10] Caller 18 (Lloyd Brown):  
-Yeah. And the topic tonight in Nova Scotia and the
-
-[01:42:18] Art Bell:  
-Yes, sir. Yes, sir.
-
-[01:42:19] Caller 18 (Lloyd Brown):  
-And I like to. I like to like I listen to politics and all that and everything else about the Maritime Provinces and everything else with the government and everything else. But I like me. On the other hand, like Montreal, Quebec is separating from Canada.
-
-[01:42:37] Art Bell:  
-Well, it may.
-
-[01:42:38] Caller 18 (Lloyd Brown):  
-Do you say that?
-
-[01:42:39] Art Bell:  
-It may.
-
-[01:42:40] Caller 18 (Lloyd Brown):  
-Yeah, because I used to say I like to look from somewhere. My Montreal vote, eh?
-
-[01:42:44] Art Bell:  
-Well, how would you vote if you were in Montreal? How would you vote?
-
-[01:42:49] Caller 18 (Lloyd Brown):  
-In Montreal?
-
-[01:42:50] Art Bell:  
-Yep.
-
-[01:42:51] Caller 18 (Lloyd Brown):  
-Going where do you want to go?
-
-[01:42:52] Art Bell:  
-Would you separate?
-
-[01:42:53] Caller 18 (Lloyd Brown):  
-Yeah.
-
-[01:42:54] Art Bell:  
-You would?
-
-[01:42:54] Caller 18 (Lloyd Brown):  
-I said, look, I'm a Newfoundlander. I was born in Newfoundland, eh?
-
-[01:42:57] Art Bell:  
-Yes.
-
-[01:42:58] Caller 18 (Lloyd Brown):  
-That's right. That's my own town, and I got nowhere to live. And Newfoundland is just starting to get bigger. I like long from the Quebec going on, which is Newfoundland, Joey Smallwood, and politics give away Newfoundland all your own. You know.
-
-[01:43:18] Art Bell:  
-Well, wouldn't that kind of separate you in a way if Montreal?
-
-[01:43:22] Caller 18 (Lloyd Brown):  
-No, like what I my advice like advice is separate from Canada, like Quebec go on their own, and the four mainland provinces go on their own, and Canada go on their own whatever way they want to go.
-
-[01:43:37] Art Bell:  
-All right. Well, in other words, que sera, sera. Well, that's my first call from Nova Scotia. I had a hard time understanding him. But then again, I have a hard time understanding a lot of people from Mississippi too. From the high desert, this is Coast to Coast AM.
-
-[01:45:39] Art Bell:  
-Good morning. This is for the next 25 minutes, all Canada. All Canada on all lines. Only Canada. I'm celebrating the fact that we're on coast to coast in Canada. Glad to have you guys on board. Anyway, we'll get back to business here in a moment.
-
-[01:46:26] Art Bell:  
-All right, back to it we go. You're on the air, Coast to Coast AM with Art Bell. Where, pray tell, are you calling from?
-
-[01:46:32] Caller 19:  
-I'm calling from the Golden Horseshoe area, which is in southern Ontario.
-
-[01:46:38] Art Bell:  
-Southern Ontario.
-
-[01:46:40] Caller 19:  
-Yeah.
-
-[01:46:40] Art Bell:  
-Oh, excellent.
-
-[01:46:41] Caller 19:  
-Well, near Toronto.
-
-[01:46:42] Art Bell:  
-Any idea why I could not? Does everybody in Nova Scotia, sound like that man who called me about this time of night?
-
-[01:46:49] Caller 19:  
-Yes, I would think.
-
-[01:46:52] Art Bell:  
-Well, I think what I got from it was that he wanted his area to split off too, but I'm not sure.
-
-[01:46:59] Caller 19:  
-I think everybody lives on their own island in Canada. It's what you call a mosaic. Now you know what a mosaic is, right? Of course. When you look, it's a bunch of little colors, and there's all these pockets of people, whether they're in Nova Scotia or in or out west, or. So he was just a
-
-[01:47:19] Art Bell:  
-He was a pocket person.
-
-[01:47:21] Caller 19:  
-Yeah. Well, I've been listening to your and there's lots of news about this UFO stuff. I myself personally don't believe it myself. I don't believe it whatsoever. We've got enough problems on Earth.
-
-[01:47:34] Art Bell:  
-So even if you were to see one, you wouldn't believe it.
-
-[01:47:39] Caller 19:  
-Yeah, I think that would. I reject what I see. What yes, what you call a doubting Thomas, I guess. What flew over was probably a prank by some engineer students or something, you know.
-
-[01:47:53] Art Bell:  
-Pretty good prank, I'd say.
-
-[01:47:54] Caller 19:  
-Yeah, well, I haven't seen it. I don't have, like, I live in an area where there's more communications going on. I can get Howard Stern, I can get Bill Carroll, I can get Sterling Fox in Vancouver. There's more radio and television waves going through the air in this region than anywhere else in the world.
-
-[01:48:14] Art Bell:  
-Both Canada and American. Yes.
-
-[01:48:17] Caller 19:  
-Yeah, and all I need is an AM radio. I don't. And in television stations, I haven't seen site 51. I haven't seen your UFO.
-
-[01:48:26] Art Bell:  
-Well, do you have? Do you have a computer?
-
-[01:48:30] Caller 19:  
-Well, I have access to one.
-
-[01:48:32] Art Bell:  
-You have access to one. At the library.
-
-[01:48:33] Caller 19:  
-At the library.
-
-[01:48:35] Art Bell:  
-You go. All right. Well, that's fine. You go up to my website and you take a look at the picture of Area 51 that you said say doesn't exist. We've got a real nice photograph of it.
-
-[01:48:45] Caller 19:  
-Well, I didn't say that Area 51 didn't exist. I said that I didn't believe about the UFO. I know there's a lot of wide open spaces. My aunt lives in Phoenix. Hi, Mary.
-
-[01:48:55] Art Bell:  
-And what do you think they do up there?
-
-[01:48:58] Caller 19:  
-In site 51?
-
-[01:48:59] Art Bell:  
-Uh-huh.
-
-[01:49:00] Caller 19:  
-I have no idea. Your Americans are very militarized country. They could be working on any manner of chaos or good works. I'm not sure. Good works, secret.
-
-[01:49:12] Art Bell:  
-What about you Canadians? Do you have an area like that up there somewhere?
-
-[01:49:16] Caller 19:  
-We have plenty of open space.
-
-[01:49:18] Art Bell:  
-No, no, no, no. That isn't what I asked. I said, do you have an area like Area 51?
-
-[01:49:22] Caller 19:  
-An area like Area 51? Well, not too far down the road here, we've got what's called the Manhattan Project area, and there was traces of radioactivity around here from that, from the 1940s.
-
-[01:49:34] Art Bell:  
-Well, I know. Yeah, it's a long time ago. No, I mean something current where they do secret stuff.
-
-[01:49:41] Caller 19:  
-Oh, secret stuff. Has to do with UFOs, or well, now you're looking for a nuclear bomb. Like nothing's not out of the realm of trouble like that. I can't dismiss it, so I would say that exists. But I don't believe in outer space aliens. It's a gimmick for selling television.
-
-[01:50:06] Art Bell:  
-You really really think so?
-
-[01:50:08] Caller 19:  
-Yes, I believe that.
-
-[01:50:09] Art Bell:  
-Well, everybody's entitled to their belief. But when you, I don't know, did you see the movie Contact?
-
-[01:50:16] Caller 19:  
-Nope,
-
-[01:50:17] Art Bell:  
-You didn't.
-
-[01:50:17] Caller 19:  
-No, I didn't see.
-
-[01:50:18] Art Bell:  
-All right. Well, it doesn't matter. You've got real good air there, don't you? In Canada, it's nice and it's cold, and you've got good air, right?
-
-[01:50:27] Caller 19:  
-Well, yeah, north. The southern part's more industrial, and there's sometimes some.
-
-[01:50:32] Art Bell:  
-Well, sometimes when you get up north, you just good look in the good clear winter sky, and you'll see all those stars up there, zillions and zillions of stars. Those are all suns. Majority of them probably have planets going around them.
-
-[01:50:48] Caller 19:  
-Well,
-
-[01:50:48] Art Bell:  
-And one of the lines. Let me finish. One of the lines that they used in Contact I thought was quite profound. They said if you look up there and you contemplate all of that, if there aren't others, it sure is a big waste of space.
-
-[01:51:03] Caller 19:  
-Well, that's not our responsibility. Living on here, Earth is our responsibility.
-
-[01:51:09] Art Bell:  
-All right. Well, that's yeah. I appreciate that. That's like saying though that man is not. If man had been meant to fly, why the good Lord would have put wings on our back? That's kind of the way I look at it. You know, it's like saying that we've been meant to fly; we'd have wings. West of the Rockies in Canada, presumably you're on the air. Hello.
-
-[01:51:31] Caller 20:  
-Hi. How's it going, Art?
-
-[01:51:32] Art Bell:  
-It's going just fine. Where are you?
-
-[01:51:34] Caller 20:  
-Ah, Burnaby, right on the border of Burnaby and New Westminster in British Columbia.
-
-[01:51:39] Art Bell:  
-All right. Welcome to the program.
-
-[01:51:41] Caller 20:  
-Yeah, just I guess that guy back east is up a little bit past his bedtime.
-
-[01:51:45] Art Bell:  
-Well, well, I don't know. I you know, it was the first call I've ever had from Nova Scotia. So
-
-[01:51:53] Caller 20:  
-They mostly talk like that back there. They've got an interesting Celtic sort of tongue.
-
-[01:51:58] Art Bell:  
-Well, that's kind of neat. Then I want another call from Nova Scotia to see if they're all the same.
-
-[01:52:03] Caller 20:  
-Well, they're not all the same in particular regions like Cape Breton and parts of Newfoundland. But
-
-[01:52:11] Art Bell:  
-Was I getting it right? Was he sort of suggesting that Quebec go ahead and split off, and he wanted to split off too?
-
-[01:52:19] Caller 20:  
-I had no idea what he was saying.
-
-[01:52:21] Art Bell:  
-No, you didn't get it, huh?
-
-[01:52:22] Caller 20:  
-No, I just wanted to tell you about the actually to tell you about your last call that we're talking about the you asked if there was any sort of sites in Van in around Canada or whatever, but we have one just off the coast of Vancouver Island called the Nanoose testing site, which right now they're in some sort of kerfuffle about the BC government wants to shut it down.
-
-[01:52:47] Art Bell:  
-What's it called? Tell me what it's called again.
-
-[01:52:49] Caller 20:  
-It's called the Nanoose Bay testing site.
-
-[01:52:51] Art Bell:  
-Uh-huh. And what pray tell, do they do there?
-
-[01:52:53] Caller 20:  
-They do underwater. Supposedly they do underwater torpedo testing.
-
-[01:52:59] Art Bell:  
-Underwater torpedo testing.
-
-[01:53:01] Caller 20:  
-They've got a bunch of the bottom of the ocean, and in that area it's like really soft, silty sand. And what they've got is a bunch of beacons placed all over the bottom, and they track all the ships that go above.
-
-[01:53:18] Art Bell:  
-Oh, that's like our SOSUS stuff that the U.S. has for listening to subs.
-
-[01:53:22] Caller 20:  
-Yeah, something to do with that, anyways. And now they want to the BC government wants to shut it down over this fish war that they're having between Canada and the U.S. So I don't know what's going to happen there. But what I did call about was to ask you if you could investigate about the correlation between the U.S. government grant making a grants on the film industry. As you know, Vancouver's typically called Hollywood North.
-
-[01:53:56] Art Bell:  
-Yeah.
-
-[01:53:56] Caller 20:  
-And I've heard through the grapevine that the American government
-
-[01:54:00] Art Bell:  
-Are we subsidizing your movie industry? Is that what you're saying?
-
-[01:54:04] Caller 20:  
-No. What I've heard is that the Americans, the American governments, or parts or portions. I don't know whether it's the FBI or the CIA or whatever, some institute down in the states makes grants of money, and they're able to use the newest high tech military equipment in their movie as long as they apply for these grants, and that the movie is somehow aimed towards getting the message out that yes, alien contact is here, and supposedly one of my friends saw some.
-
-[01:54:42] Art Bell:  
-Maybe the U.S. government subsidized Contact, huh?
-
-[01:54:45] Caller 20:  
-Perhaps that's the thing they're trying to desensitize the-
-
-[01:54:49] Art Bell:  
-What did you think of that last guy who said there's no way? It's all just you know hype to sell commercials or something.
-
-[01:54:57] Caller 20:  
-The last caller?
-
-[01:54:58] Art Bell:  
-Yeah.
-
-[01:54:58] Caller 20:  
-That was talking about the fact that he doesn't think that there's any life beyond
-
-[01:55:02] Art Bell:  
-That's right. That's right.
-
-[01:55:03] Caller 20:  
-That's right. I think I don't think he's. I think maybe the place where he lives, there's too much light, and he doesn't ever get to see any stars.
-
-[01:55:12] Art Bell:  
-Thanks. Yeah, I kind of feel the same way. He needs to go north. I think I suggested it to him and said it scares him to look up in the sky like that, so he probably doesn't look up. East of the Rockies, you're on the air. Hello.
-
-[01:55:24] Caller 21:  
-Yes, I'm calling from Halifax.
-
-[01:55:27] Art Bell:  
-Halifax, Nova Scotia. Yeah. Well, now wait a minute. You sound pretty good.
-
-[01:55:31] Caller 21:  
-Well, why shouldn't I?
-
-[01:55:33] Art Bell:  
-Well, did you hear the other caller from Nova Scotia?
-
-[01:55:35] Caller 21:  
-Yeah, he's a Newfoundlander. He has a different accent.
-
-[01:55:38] Art Bell:  
-I just couldn't grasp his accent. Maybe you can help me out. What was he saying to me?
-
-[01:55:46] Caller 21:  
-What was he saying?
-
-[01:55:47] Art Bell:  
-Yes, sir.
-
-[01:55:48] Caller 21:  
-He was saying that he wanted to separate from Canada. That's.
-
-[01:55:51] Art Bell:  
-I was right then. Yeah. Yeah, that's what I thought. He was talking about Quebec separating, and I thought I heard him saying that he wanted to separate too.
-
-[01:56:01] Caller 21:  
-Well, I can understand that. Where Churchill Falls is in Labrador, northern Newfoundland. Labrador is part of Newfoundland, although the people in Quebec believe it's part of Quebec, and they've been selling their power to the states at a big profit. Joey Smallwood gave up the electricity to Quebec for next to nothing for 99 years, so he probably is pretty pissed off about that and doesn't want.
-
-[01:56:29] Art Bell:  
-Do you agree with them?
-
-[01:56:31] Caller 21:  
-Oh, totally, totally.
-
-[01:56:33] Art Bell:  
-What's going to happen? What look? I've always wanted to ask this. What will happen to Canada if Quebec and maybe Nova Scotia and other provinces separate? Isn't that going to mean the end of Canada as we know it?
-
-[01:56:49] Caller 21:  
-Well, I think the East Coast of Canada should separate from the rest of the country because we've always been getting the bum deal. We're the oldest part of Canada.
-
-[01:57:02] Art Bell:  
-Right.
-
-[01:57:02] Caller 21:  
-And the rest of the government's just been more or less sucking us dry. So I figure if we separate, maybe it will be the end of Canada as we know it. But
-
-[01:57:14] Art Bell:  
-Yeah, but don't you worry that I mean, how different is any government? Our government sucks us dry down here too, not perhaps to the degree that you're sucked dry, but then you'll have your own little area and you'll be sucking yourselves dry.
-
-[01:57:28] Caller 21:  
-Well, I think we'll prosper because we'll be able to export our goods to the rest of Canada, the rest of the world. We'll be a little more competitive.
-
-[01:57:37] Art Bell:  
-Maybe they'll be so ticked off at you they won't buy.
-
-[01:57:41] Caller 21:  
-Well, that's fine. We can keep our resources in use for ourselves.
-
-[01:57:45] Art Bell:  
-That's true, and I suppose trade with the U.S. and Europe and in Asia.
-
-[01:57:50] Caller 21:  
-Well, sure. I mean, we're trading now only we're not getting any of it.
-
-[01:57:54] Art Bell:  
-Well, there is also... There has also been the proposition forwarded that if the East does split, that the West, several provinces in the West, may join the U.S.
-
-[01:58:08] Caller 21:  
-Yes, that's possible, and the East Coast may join with the U.S., which may or may not be a good thing. But I don't believe Canada is well.
-
-[01:58:19] Art Bell:  
-There goes your health care.
-
-[01:58:21] Caller 21:  
-Well, I mean, we don't have much for health care now. I mean, we do have health care, mind you, probably a little better than what we have in the States, but the money we're paying out in taxes more than covers what our health care costs are.
-
-[01:58:36] Art Bell:  
-Yeah, well, that's socialism.
-
-[01:58:39] Caller 21:  
-Yeah, that's right. It definitely isn't democracy.
-
-[01:58:43] Art Bell:  
-What do you do in Nova Scotia?
-
-[01:58:45] Caller 21:  
-What do I do? I stay up all night and listen to crazy talk shows.
-
-[01:58:50] Art Bell:  
-Crazy talk shows like mine, huh?
-
-[01:58:51] Caller 21:  
-No, I do. I do work. I'm self-employed, and I work at night time.
-
-[01:58:58] Art Bell:  
-So, well, that's time to listen to. That's how I get most of my listeners. That and insomnia.
-
-[01:59:04] Caller 21:  
-Insomnia.
-
-[01:59:05] Art Bell:  
-That's right.
-
-[01:59:08] Caller 21:  
-Here on the East Coast, we have quite a few strange places. We're not sure if they've been visited by UFOs, or exactly what has happened.
-
-[01:59:18] Art Bell:  
-Did you hear the guy who called a little while ago and said he doesn't even look up in the sky because it scares him, and he doesn't believe any of this?
-
-[01:59:25] Caller 21:  
-Well, I see
-
-[01:59:26] Art Bell:  
-From Ontario. I think he was,
-
-[01:59:27] Caller 21:  
-Yeah. Yeah. Well, they can't see the sky too well there. They got a lot of pollution.
-
-[01:59:32] Art Bell:  
-Maybe it is true that if you live in a city all your life and you're used to having pollution, that to go, for example, up north, which is what he said, and to suddenly see the open sky would scare you.
-
-[01:59:45] Caller 21:  
-Yeah, well, a lot of people are afraid of that vastness if they've never experienced it. People on the east coast, I think, appreciate the wilderness and our open skies, and we can see great, great things and weird things. I mean, not all of them are explained. But is it for us to understand everything?
-
-[02:00:08] Art Bell:  
-Maybe not yet, but I've got a feeling we're getting closer.
-
-[02:00:12] Caller 21:  
-Well, I hope so.
-
-[02:00:13] Art Bell:  
-All right, my friend, I've got to scoot. Thanks a million.
-
-[02:00:15] Caller 21:  
-Okay.
-
-[02:00:16] Art Bell:  
-Take care. From Nova Scotia again. All right. West of the Rockies, you're on the air. Good morning. Hello there.
-
-[02:00:26] Caller 22:  
-Hello?
-
-[02:00:26] Art Bell:  
-Hello?
-
-[02:00:27] Caller 22:  
-Yes.
-
-[02:00:28] Art Bell:  
-Turn your radio off, please.
-
-[02:00:29] Caller 22:  
-Okay. Is this Art Bell?
-
-[02:00:31] Art Bell:  
-It is indeed. Yes.
-
-[02:00:33] Caller 22:  
-Hello. I'm calling from Vancouver.
-
-[02:00:35] Art Bell:  
-Vancouver, out west. Yes, sir.
-
-[02:00:38] Caller 22:  
-First time caller, and I have a question for you. Basically, on CNN a few months ago, I heard a news about an archaeological find out in Japan, off of Okinawa.
-
-[02:00:51] Art Bell:  
-You've got it. They have located what appears to be a lost civilization in the waters off Japan and Okinawa, the Ryukyu Islands, and Linda Moulton Howe is going to be reporting on that, I believe, this next week, and they've got videotape on the way.
-
-[02:01:11] Caller 22:  
-Is she reporting on a? Is this on TV or something?
-
-[02:01:13] Art Bell:  
-No, on my show.
-
-[02:01:15] Caller 22:  
-On your show? Oh,
-
-[02:01:15] Art Bell:  
-I don't. I don't know whether you. Do you get Dreamland?
-
-[02:01:19] Caller 22:  
-Ah, no, I don't get Dreamland. No.
-
-[02:01:23] Art Bell:  
-Okay. Well, I think you do on CFUN.
-
-[02:01:29] Caller 22:  
-Okay.
-
-[02:01:30] Art Bell:  
-All right. Check CFUN Sunday evenings at about six o'clock.
-
-[02:01:34] Caller 22:  
-I see. I see.
-
-[02:01:35] Art Bell:  
-All right.
-
-[02:01:36] Caller 22:  
-Yeah, that was interesting because you know it was just like a brief flash on CNN, and I said, well, hell, you know, we'll talk about it in the newspaper or somewhere. That was just pretty important, like we're talking about.
-
-[02:01:46] Art Bell:  
-Big story.
-
-[02:01:47] Caller 22:  
-Ten thousand years old and under sixty foot of water, and precise cuts like the steps of the temple and stuff like that. That was really interesting. I'm surprised you don't hear about it. So it's good to know that someone's looking after.
-
-[02:02:00] Art Bell:  
-No, it's real, and we'll get the story out here, believe me.
-
-[02:02:04] Caller 22:  
-Yeah.
-
-[02:02:05] Art Bell:  
-All right.
-
-[02:02:05] Caller 22:  
-On Dreamland, right?
-
-[02:02:06] Art Bell:  
-Ah, yes, sir. Alrighty. And then on Coast as well. Yes. Oh, yes. They've located artifacts under the ocean off Okinawa, off the Ryukyu Islands, not far from Japan, and these are clear, unambiguous buildings and archaeological finds. So something was there. East of the Rockies, you're on the air. Hi.
-
-[02:02:32] Caller 23 (Patrick):  
-Hey, Art. How you doing?
-
-[02:02:33] Art Bell:  
-I'm okay. Where are you?
-
-[02:02:35] Caller 23 (Patrick):  
-Gander, Newfoundland, at the airport.
-
-[02:02:37] Art Bell:  
-Gander,
-
-[02:02:38] Caller 23 (Patrick):  
-Newfoundland. I'm as far east as you can get in North America and still be in North America.
-
-[02:02:42] Art Bell:  
-How? What time is it there now?
-
-[02:02:45] Caller 23 (Patrick):  
-It's right now four, four fifty-five a.m.
-
-[02:02:51] Art Bell:  
-So you're?
-
-[02:02:53] Caller 23 (Patrick):  
-I'm in the Atlantic time zone.
-
-[02:02:55] Art Bell:  
-Wow.
-
-[02:02:56] Caller 23 (Patrick):  
-I'm leaving on a plane for Ireland. My name's Patrick.
-
-[02:02:59] Art Bell:  
-Patrick, how you doing? Great to hear you. You're my first call from Gander.
-
-[02:03:04] Caller 23 (Patrick):  
-I've enjoyed your show for years.
-
-[02:03:07] Art Bell:  
-Well, really,
-
-[02:03:08] Caller 23 (Patrick):  
-I've been living in the United States in Philadelphia.
-
-[02:03:11] Art Bell:  
-Uh-huh.
-
-[02:03:11] Caller 23 (Patrick):  
-And I'm flying out tonight. This will be the last time I'll be able to hear you for a while, but I get you on the internet.
-
-[02:03:19] Art Bell:  
-Well, you know what you can do. You can call me on our international line. Where is it you're going?
-
-[02:03:23] Caller 23 (Patrick):  
-I'm going to Shannon, Ireland.
-
-[02:03:25] Art Bell:  
-Ah, you can call me from there.
-
-[02:03:26] Caller 23 (Patrick):  
-Okay.
-
-[02:03:27] Art Bell:  
-Ah, free too.
-
-[02:03:29] Caller 23 (Patrick):  
-Good.
-
-[02:03:30] Art Bell:  
-Ah, have you made note of that number? It's 800-893-
-
-[02:03:35] Caller 23 (Patrick):  
-Right
-
-[02:03:36] Art Bell:  
-0903\. You get hold of the AT&T operator and tell her that's the number you want to call.
-
-[02:03:40] Caller 23 (Patrick):  
-Get into the U.S. and then call that.
-
-[02:03:42] Art Bell:  
-Yeah.
-
-[02:03:43] Caller 23 (Patrick):  
-Okay. Well, you have a great show. I have one correction for you on tonight's program.
-
-[02:03:47] Art Bell:  
-All right.
-
-[02:03:47] Caller 23 (Patrick):  
-I listened very intently earlier when you were talking about the suitcase-sized nuclear warheads.
-
-[02:03:53] Art Bell:  
-Yes.
-
-[02:03:54] Caller 23 (Patrick):  
-You mentioned fusion. That's not fusion.
-
-[02:03:56] Art Bell:  
-No, no, no, sir. No, no. The caller said that he would like to use it for power, and I said that would be fusion, and they haven't done that yet. I said all you've got in a suitcase is a big bang,
-
-[02:04:08] Caller 23 (Patrick):  
-But you have fission. The warhead that's in the suitcase, a suitcase-sized nuclear weapon, is fission.
-
-[02:04:15] Art Bell:  
-I understand.
-
-[02:04:16] Caller 23 (Patrick):  
-Whereas a hydrogen bomb or something more deadly than that, cobalt, what have you, that's fusion.
-
-[02:04:23] Art Bell:  
-Well, I we were talking. He was talking about a controlled fusion process,
-
-[02:04:28] Caller 23 (Patrick):  
-Right?
-
-[02:04:28] Art Bell:  
-That you could use for energy,
-
-[02:04:30] Caller 23 (Patrick):  
-Right?
-
-[02:04:31] Art Bell:  
-Okay, sir.
-
-[02:04:32] Caller 23 (Patrick):  
-I've enjoyed the call.
-
-[02:04:33] Art Bell:  
-I appreciate it. Thank you. From Gander, Newfoundland, west of the Rockies, you're on the air. Good morning.
-
-[02:04:38] Caller 24:  
-Hi, Art.
-
-[02:04:39] Art Bell:  
-Hi, where are you?
-
-[02:04:40] Caller 24:  
-I'm in Vancouver. You're getting a lot of calls from Vancouver tonight.
-
-[02:04:43] Art Bell:  
-Well, of course, it's a big place.
-
-[02:04:44] Caller 24:  
-Yeah, we're in North Vancouver. First of all, I hope you had a good vacation.
-
-[02:04:48] Art Bell:  
-I did.
-
-[02:04:51] Caller 24:  
-What do I want to talk about?
-
-[02:04:52] Art Bell:  
-For one thing, I went from 105 degrees to about 65 degrees.
-
-[02:04:59] Caller 24:  
-We were actually the same time you were on your vacation. We were on ours. We were on a little lake up north, and for the first time, I got to experience what it's like to hear the sound of the radio come in and out. And these are all reruns of your show, and it was I was still riveted, even though I had heard the shows before.
-
-[02:05:16] Art Bell:  
-Oh, they were good ones. Oh, listen, I've been on the air so long now that it's like we've got a stock of shows that goes back years and years and years. We've got all kinds of goodies.
-
-[02:05:26] Caller 24:  
-Was that a movie the other day? And I saw that there's a new 007 film coming up, and there was a quick, a brief glimpse of him up north somewhere. But it sure looked like the a mockup of the HAARP array in that movie. Really? So that could be interesting.
-
-[02:05:47] Art Bell:  
-And what else? Gee, why even use a mockup? Why not just go up there and film around the real thing? You know? Well, they were pretty close to it. All right, I've got to scoot. We're at the top of the hour. Thank you very much, Vancouver. Well, that was my Canadian hour. We're all over Canada, and glad to be too. I'm Art Bell. This is Coast to Coast AM.
-
-[02:08:45] Art Bell:  
-Back to the phones, we go east of the Rockies. You're on the air. Good morning.
-
-[02:08:50] Caller 25 (Mike):  
-Good morning. How are you doing?
-
-[02:08:51] Art Bell:  
-I'm doing well. Where are you, sir?
-
-[02:08:53] Caller 25 (Mike):  
-I'm from Saskatoon, Saskatchewan. This is Mike.
-
-[02:08:55] Art Bell:  
-Sas. I can hardly even say that. Let me hear that again.
-
-[02:08:59] Caller 25 (Mike):  
-Saskatoon.
-
-[02:09:00] Art Bell:  
-Saskatoon.
-
-[02:09:01] Caller 25 (Mike):  
-Saskatchewan.
-
-[02:09:02] Art Bell:  
-Saskatchewan.
-
-[02:09:03] Caller 25 (Mike):  
-You know where that is?
-
-[02:09:04] Art Bell:  
-I don't think I—
-
-[02:09:05] Caller 25 (Mike):  
-Right about the middle of Canada.
-
-[02:09:06] Art Bell:  
-I understand. I don't think I could say it three times.
-
-[02:09:10] Caller 25 (Mike):  
-You got to be sober.
-
-[02:09:11] Art Bell:  
-Saskatoon, Saskatchewan. There, perfect. Saskatoon, Saskatchewan. Let me hear you say. You ready for this?
-
-[02:09:17] Caller 25 (Mike):  
-Okay.
-
-[02:09:17] Art Bell:  
-It's a test.
-
-[02:09:18] Caller 25 (Mike):  
-All right.
-
-[02:09:19] Art Bell:  
-Unique New York.
-
-[02:09:20] Caller 25 (Mike):  
-Unique New York.
-
-[02:09:22] Art Bell:  
-Three times fast.
-
-[02:09:24] Caller 25 (Mike):  
-Unique, you. I blew it.
-
-[02:09:28] Art Bell:  
-All right. Anyway, what's what's on your mind?
-
-[02:09:31] Caller 25 (Mike):  
-Okay. Well, I just like to say that for one thing, I'm glad that I did get through, and it seems that you certainly have a great deal of respect and tolerance for Canadians.
-
-[02:09:43] Art Bell:  
-I do.
-
-[02:09:44] Caller 25 (Mike):  
-I've noticed that, you know.
-
-[02:09:45] Art Bell:  
-I do. I'm not Howard.
-
-[02:09:47] Caller 25 (Mike):  
-Yeah. Something. Yeah. exactly. Something that kind of bothered me. Well, was that I—I think it was last week—I was listening to your program, and somebody from Alberta
-
-[02:10:00] Art Bell:  
-Yes.
-
-[02:10:01] Caller 25 (Mike):  
-had written you or faxed you something that you were some sort of a tragedy monger or something.
-
-[02:10:07] Art Bell:  
-Oh yes, yes.
-
-[02:10:07] Caller 25 (Mike):  
-Do you remember that?
-
-[02:10:08] Art Bell:  
-I do.
-
-[02:10:09] Caller 25 (Mike):  
-Yeah, I thought that was rather inappropriate.
-
-[02:10:11] Art Bell:  
-Well, you know, I think that there are people. They're always looking for somebody to blame.
-
-[02:10:18] Caller 25 (Mike):  
-That's right.
-
-[02:10:18] Art Bell:  
-And because I saw it coming, and because I wrote about it, I think that they want to blame the messenger.
-
-[02:10:26] Caller 25 (Mike):  
-That's right.
-
-[02:10:27] Art Bell:  
-And I understand that.
-
-[02:10:28] Caller 25 (Mike):  
-Yeah. Well, that's that's that's that's pretty good of you. But I hope you don't think that most of us up here in the north are, are like that anyway.
-
-[02:10:38] Art Bell:  
-No, I don't think that.
-
-[02:10:39] Caller 25 (Mike):  
-But
-
-[02:10:40] Art Bell:  
-some of you are.
-
-[02:10:41] Caller 25 (Mike):  
-Some, I guess, there's that kind of people everywhere.
-
-[02:10:44] Art Bell:  
-I was in Alaska a couple of weeks ago, and they call Alaska a place for people who don't fit in.
-
-[02:10:51] Caller 25 (Mike):  
-Is that right,
-
-[02:10:52] Art Bell:  
-eh? And northern the northern parts of Canada are pretty much the same way.
-
-[02:10:57] Caller 25 (Mike):  
-I think so. I think you're about right there too. Yes.
-
-[02:10:59] Art Bell:  
-Yeah.
-
-[02:10:59] Caller 25 (Mike):  
-Yes. You have to have a certain air about your attitude.
-
-[02:11:03] Art Bell:  
-But see, where I live, this area too is for a place. It's place where people don't fit in.
-
-[02:11:08] Caller 25 (Mike):  
-God's country. God's country, eh?
-
-[02:11:11] Art Bell:  
-That's it.
-
-[02:11:11] Caller 25 (Mike):  
-Yeah. Well, we're. I'll tell you something though. You've been talking about El Niño.
-
-[02:11:17] Art Bell:  
-Yes.
-
-[02:11:18] Caller 25 (Mike):  
-And I'll tell you, us, us people up here in Saskatoon are certainly looking forward to El Niño.
-
-[02:11:25] Art Bell:  
-Why?
-
-[02:11:26] Caller 25 (Mike):  
-Because well, by the time it gets up here, what it does is it warms up the province. It warms up the northern part of Canada.
-
-[02:11:35] Art Bell:  
-Yeah, but you guys like cold, don't you?
-
-[02:11:36] Caller 25 (Mike):  
-Well, to a certain degree, but when it gets to be forty below for six weeks in a row,
-
-[02:11:42] Art Bell:  
-it gets to be a drag.
-
-[02:11:44] Caller 25 (Mike):  
-Anything anything under that is is balmy. Have you ever have you ever been around when it's forty below?
-
-[02:11:51] Art Bell:  
-As a matter of fact, yes. I lived in Anchorage, so I know what it's like.
-
-[02:11:55] Caller 25 (Mike):  
-Oh, isn't that awful?
-
-[02:11:56] Art Bell:  
-Well, I handled it by heating everything in my life. You know, I had an oil pan heater. I had a heater that heated the water in my car.
-
-[02:12:05] Caller 25 (Mike):  
-That's right. Yeah.
-
-[02:12:05] Art Bell:  
-I had an internal car heater. I'm telling you, I heated everything that moved.
-
-[02:12:11] Caller 25 (Mike):  
-Yeah, that's what you got to do. Yeah. In I worked up northern northern Alberta, and they never shut the vehicles off.
-
-[02:12:20] Art Bell:  
-Well, that's another way to handle it.
-
-[02:12:21] Caller 25 (Mike):  
-Yeah, they kept running.
-
-[02:12:22] Art Bell:  
-But that's why they get a lot ice fog that way too.
-
-[02:12:26] Caller 25 (Mike):  
-Yes. Yes. Oh, it when it's amazing because when I was a kid, fourteen, fifteen, whatever, I remember rolling in the snow and enjoying it. And now, if I have to put a sweater on, I'm getting upset.
-
-[02:12:41] Art Bell:  
-Well,
-
-[02:12:41] Caller 25 (Mike):  
-you know.
-
-[02:12:42] Art Bell:  
-Are there any tropical? There's of course no tropical areas of Canada, but Vancouver, I suppose.
-
-[02:12:48] Caller 25 (Mike):  
-Yeah, then some parts of some parts of Vancouver and Alberta, they get like there's badlands.
-
-[02:12:58] Art Bell:  
-Somewhat, somewhat, somewhat temperate. Anyway,
-
-[02:13:00] Caller 25 (Mike):  
-that's right. That's right. Yeah.
-
-[02:13:01] Art Bell:  
-Well, listen, I gotta scoot, but thank you very, very much for the call.
-
-[02:13:04] Caller 25 (Mike):  
-And thank you very much for having me.
-
-[02:13:06] Art Bell:  
-Take care. Yeah, I still don't understand what Howard did when he went. He's on in a few places in Canada, and first thing he did was insult Canadians. And I, why would he do that? I guess that's Howard. You know, that's how he does things. Maybe he figured he'd come in with a bang. I don't think that would have been my first move. Well, I was reading about that all over the internet. It was driving people crazy. On my international line, you're on the air. Good morning.
-
-[02:13:39] Caller 26:  
-Good morning, Art.
-
-[02:13:40] Art Bell:  
-Where are you?
-
-[02:13:41] Caller 26:  
-I'm in St. Catharines, Ontario.
-
-[02:13:43] Art Bell:  
-Oh man! Once once you get Canada started, you can't stop 'em. I guess.
-
-[02:13:47] Caller 26:  
-That's right, eh? Hey, did you ever hear about the province of Alberta built a UFO landing pad?
-
-[02:13:55] Art Bell:  
-Ah, you know what? I have heard about that.
-
-[02:13:57] Caller 26:  
-And they got all the flags of the world around it.
-
-[02:13:59] Art Bell:  
-And has anything yet landed?
-
-[02:14:03] Caller 26:  
-No. I would be pretty cool though if it did. But I got to tell you a quick funny story about a from a weird sighting that wasn't really exciting. But me and my friend were coming back from Casino Niagara, the new casino we got.
-
-[02:14:19] Art Bell:  
-Yes,
-
-[02:14:19] Caller 26:  
-and we're coming down the highway, and they can see these these orange balls of light in the sky. So we stop, we look. It's over the lake, so we go down to the lake, and we're sitting there looking. We're amazed, you know, high-fiving, screaming, and yelling, going woohoo, you know, trying to call them over and everything.
-
-[02:14:38] Art Bell:  
-Really,
-
-[02:14:39] Caller 26:  
-twenty minutes go by.
-
-[02:14:40] Art Bell:  
-You were high. You saw something like that, and you were high-fiving?
-
-[02:14:43] Caller 26:  
-Yeah,
-
-[02:14:43] Art Bell:  
-well, these in the movies, these are exactly the people that get destroyed by beams.
-
-[02:14:50] Caller 26:  
-Well, that's when I started getting scared. I go, well, said my buddy, we better get back in the car. Let's go somewhere more more lit up because it was like all dark and stuff. We get to we get to lit up area, and we're watching this, and one goes out, and another one lights up right above it, really bright, right over the water. We see smoke. “What’s that?” We looked at each other. Went, “Flares.”
-
-[02:15:12] Art Bell:  
-Flares.
-
-[02:15:13] Caller 26:  
-Flares. We kind of because we were making a lot of noise and it was about eleven o'clock at night.
-
-[02:15:17] Art Bell:  
-The Phoenix of the North.
-
-[02:15:19] Caller 26:  
-That's right. So we we took off. We didn't want to look stupid. But remember the the guy called in earlier from he said he doesn't believe in UFOs and stuff.
-
-[02:15:29] Art Bell:  
-Yeah.
-
-[02:15:30] Caller 26:  
-Well, same area as this guy, and I see I've seen a couple.
-
-[02:15:36] Art Bell:  
-Well, he was even afraid to look at a clear sky, he said.
-
-[02:15:40] Caller 26:  
-I seen, I seen one up close.
-
-[02:15:42] Art Bell:  
-I understand that, though. I I appreciate the call. Thank you. I I I do understand that if you have lived all your life, birthed and brought up in the city, and you've never really seen a clear sky. I can understand that such a sight would scare you, but I can assure you, those of you in that condition, that there is a big sky to be seen. And I would urge you to travel outside of whatever city you're in, given an opportunity on some good, clear, cool night, or to my area here in the desert and get a good look at the sky. And just spend a little time contemplating what you're seeing. And as they said ever so righteously in the movie, you know, Contact. If they're not out there, it's a horrendous waste of space. I mean, we are but a little teeny weeny wee dot in the suburbs of the universe, the galaxy. Oh, we are we we are literally nowhere. We're not even near the center of activity, as you look at things. So to imagine we're the only ones is egocentric, myopic minded. I understand it. I don't really criticize those who believe that. You're entitled to believe whatever you want to believe. But to me, that's much more of a stretch than to imagine there are many others. West of the Rockies, you're on the air. Hi.
-
-[02:17:17] Caller 27 (Song):  
-Yeah. Hi.
-
-[02:17:18] Art Bell:  
-Hello.
-
-[02:17:19] Caller 27 (Song):  
-From Portland.
-
-[02:17:19] Art Bell:  
-Portland, Oregon, huh?
-
-[02:17:21] Caller 27 (Song):  
-Yeah, I figure. I'm hoping your Can Canada thing's over.
-
-[02:17:26] Art Bell:  
-Well, yeah, it's over. It's it it was over 20 minutes ago, but it's like I got them started and they, you know, they couldn't stop.
-
-[02:17:33] Caller 27 (Song):  
-By the way, my name's Song.
-
-[02:17:34] Art Bell:  
-Tom? I'm sorry.
-
-[02:17:35] Caller 27 (Song):  
-Like song, sing a song.
-
-[02:17:37] Art Bell:  
-S-O-N-G?
-
-[02:17:38] Caller 27 (Song):  
-Yep.
-
-[02:17:38] Art Bell:  
-Really?
-
-[02:17:39] Caller 27 (Song):  
-Yep. Anyways, I got a couple thoughts for you tonight.
-
-[02:17:43] Art Bell:  
-I've got something for you first.
-
-[02:17:46] Caller 27 (Song):  
-What?
-
-[02:17:46] Art Bell:  
-This is no criticism of your name at all, okay? But in China, I was in China here not long ago, and the Chinese, you know, here in America, we say, I've got to go to the bathroom, or I've got to go take a right, or something else, but the Chinese are far more civilized. You know what they say?
-
-[02:18:09] Caller 27 (Song):  
-What?
-
-[02:18:09] Art Bell:  
-I've got to go sing a song. I'm serious. That's pretty cool. It actually is. It's a lot more civilized.
-
-[02:18:19] Caller 27 (Song):  
-Wow.
-
-[02:18:21] Art Bell:  
-Anyway, remember that one.
-
-[02:18:24] Caller 27 (Song):  
-I will. Hey, I got a place for those nukes for you. My friend and roommate Alan came up with this.
-
-[02:18:29] Art Bell:  
-Okay.
-
-[02:18:30] Caller 27 (Song):  
-He said they're probably at an all-night Middle Eastern poker party.
-
-[02:18:33] Art Bell:  
-Oh. Yeah. Here's here's two. I'm at everybody adding up one one kiloton.
-
-[02:18:41] Caller 27 (Song):  
-Yep.
-
-[02:18:43] Art Bell:  
-Anyways, you know we're laughing about it, but this is actually horrendously serious.
-
-[02:18:48] Caller 27 (Song):  
-Yeah.
-
-[02:18:49] Art Bell:  
-And you just know out of a hundred, one of them's going to turn up in a bad place. Oh, unfortunately,
-
-[02:18:56] Caller 27 (Song):  
-that's the truth. People will be people.
-
-[02:18:58] Art Bell:  
-Yeah.
-
-[02:19:00] Caller 27 (Song):  
-I got a question for you. When is that interview or show you're going to do about the city they just found underwater by Japan?
-
-[02:19:08] Art Bell:  
-It'll be on Dreamland. I think this coming Sunday. Sunday. Yup. I hope I'm right about that. But Linda has been talking and talking and talking to me about it. There is no question about it. They have found ancient ruins near the Ryukyu Island chain.
-
-[02:19:25] Caller 27 (Song):  
-Right on.
-
-[02:19:26] Art Bell:  
-Which is a place I know because I live there. So, a fascinating story, and one can only imagine what it was and when it was.
-
-[02:19:35] Caller 27 (Song):  
-Well, my other thought that kind of goes along with that is: has anybody ever mentioned to you the batteries that were found in like the Incan cities and back in the Middle East?
-
-[02:19:44] Art Bell:  
-I've heard. I've heard rumors. Yes.
-
-[02:19:47] Caller 27 (Song):  
-So you've heard about those?
-
-[02:19:48] Art Bell:  
-Yep.
-
-[02:19:48] Caller 27 (Song):  
-My friend also came up with the idea that maybe those are like the battery, the used batteries that the ETs used to call up a cab ride.
-
-[02:19:58] Art Bell:  
-All right, sir. On that note, off I go.
-
-[02:20:00] Caller 27 (Song):  
-Okay. Thanks a lot.
-
-[02:20:01] Art Bell:  
-Thank you very much. Yes, I've heard rumors about batteries or things that appear to be batteries. That's that's another thing. Other than imagining ETs, imagine there have been previous civilizations on Earth. Earth is a very strong, long-enduring thing. It's a planet. Yeah, it could be ruined. The atmosphere could be zapped. Whatever. But Earth will continue to be here. As I describe in my book, The Quickening, the only operative question is whether we will continue to be on it, and that's a far more sensitive, tenuous question than a profound question than whether the Earth will be here because I believe it will. We may have been here before, and before, and before. East of the Rockies, you're on the air. Hi.
-
-[02:20:55] Caller 28 (Fred):  
-Hi, Art. This is Fred from McKeesport.
-
-[02:20:57] Art Bell:  
-McKeesport, uh—
-
-[02:20:58] Caller 28 (Fred):  
-Pennsylvania.
-
-[02:20:59] Art Bell:  
-Pennsylvania, all right, welcome.
-
-[02:21:00] Caller 28 (Fred):  
-Welcome yourself. I'll tell you what. You know, I heard that story of your UFO experience for about, what, five or six times now.
-
-[02:21:11] Art Bell:  
-Well, I'm sorry. I, I—
-
-[02:21:12] Caller 28 (Fred):  
-No, no, no. Don't be sorry. They, they requested. I just want to tell you— tell your listeners that from the first time I've heard that story, it has not deviated one iota.
-
-[02:21:24] Art Bell:  
-No. Well, it won't.
-
-[02:21:25] Caller 28 (Fred):  
-No, I'm sure, and that lends itself to the truth. A couple questions for you.
-
-[02:21:30] Art Bell:  
-Sure.
-
-[02:21:31] Caller 28 (Fred):  
-Did you or Ramona have any loss of sleep or anxious moments or insomnia after the encounter?
-
-[02:21:41] Art Bell:  
-Yeah, I can tell you about that. It was really sort of strange. At the time that it occurred, we were strangely uncommunicative. I mean, we both said, "Oh my God," and then we just were silent. And then all the way home, we were silent. We came home and sat down, and were silent, and then we began talking about it to each other, comparing notes. You know,
-
-[02:22:10] Caller 28 (Fred):  
-yeah.
-
-[02:22:10] Art Bell:  
-And we've had many many discussions since then. She doesn't like to talk about it.
-
-[02:22:18] Caller 28 (Fred):  
-Huh.
-
-[02:22:19] Art Bell:  
-My wife does not like to talk about it.
-
-[02:22:20] Caller 28 (Fred):  
-I know. My last UFO encounter was up in Reno, Nevada, and I couldn't sleep for like three to four days after the occurrence or after the sighting, and I was always feeling kind of very anxious and like, is this something was going to happen?
-
-[02:22:36] Art Bell:  
-Yeah.
-
-[02:22:37] Caller 28 (Fred):  
-And it was just very very interesting.
-
-[02:22:42] Art Bell:  
-Very profound. I imagine it affects people, different people in different ways.
-
-[02:22:47] Caller 28 (Fred):  
-Yeah,
-
-[02:22:47] Art Bell:  
-but it has and always will be one of the great experiences of my life. I mean, it was so close, and there was. Oh,
-
-[02:22:55] Caller 28 (Fred):  
-I'll tell you what. You know, like you said earlier this evening, it changes your life forever.
-
-[02:23:00] Art Bell:  
-Unless you're a total moron. Exactly.
-
-[02:23:04] Caller 28 (Fred):  
-I mean, just like you're saying. You know, I lived up in Elko, Nevada, and I was working for the government up there. And just like you say, when you step out on your rear deck or walk out into the sagebrush and you look up that sky, my God, you have to think to yourself, we can't be alone.
-
-[02:23:26] Art Bell:  
-Well, I do think that.
-
-[02:23:28] Caller 28 (Fred):  
-Yeah.
-
-[02:23:29] Art Bell:  
-I appreciate the call, sir. Thank you. From Vince in Minneapolis, regarding the suitcase-sized nuclear bombs. Again, it's like we have to deal with the world governments like they're children. So let's ask: Where did you have them last? I mean, how the hell do you lose 100 warheads? Where did you have them last? Where did you last see them? Like like keys, you know. Where did you last see them? He's right about that. How do you lose 100? Well, the answer is, you don't lose 100 warheads. they are sold. They are pilfered. They are whatevered. But the used to be Soviet Union and Russia now needs money desperately. Hard currency. The mafia is in control of a major portion of what goes on there, and so that really is the answer to your question. Somebody needed the money. They're small. They're easily concealed, and obviously they were sold. You know what you've got to wonder: how many rubles they went for, and then you've got to wonder who paid for them. Then you've got to wonder whoever got them probably wants to make a profit on them because, really, you can only use a nuclear weapon is, unless you're talking about a terrorist, is only useful as a deterrent. Of course, if you're a terrorist, you have a use for it. Otherwise, you don't. Nearly as I can tell. I'm Art Bell, and from the High Desert, this is Coast to Coast AM.
-
-[02:26:17] Unknown Speaker 1 (recording):  
-And once again, here's Art.
-
-[02:26:19] Art Bell:  
-How you doing? Try these on for size. Our ten top uses for a suitcase nuke. Ten, the only way to beat Jordan and the Chicago Bulls. Nine, launch the pyramids. Eight, get those damn gophers. Seven, make a Geo Metro go faster than 50 miles an hour. Now that's an insult. Six, two words. Let's barbecue. Five, next generation of LoJack. Four, bulk tape eraser. Bulk tape eraser. I like that one. Three, test UV protection sunscreen. Two, separate Quebec from Canada. and one Art Bell's fireworks display. I don't know who that was, and I've got several more creative people here who have suggestions. Here's somebody accuse me, Mr. Bell. I was wondering if you would like to respond to a story that I've heard that has to do with you paying off researchers in the field of insomnia, buying patents to certain drugs and other possible cures to insomnia with results then never to be heard about again. You wouldn't happen to have a hidden basement filled with technology that would bring a certain end to insomnia as we know it, would you, Mr. Bell? Well, if I had a basement, I might. Oh, I have got such a cool idea! It just hit me. You know that guy who claimed-the one that's got the letter up on my website-who claimed that he worked at and still works at Area 51. Well, I got a couple of cryptic taped messages from him on my private line, which I gave to him. Now I'm sorry I did, ' cause he-he's never called. But I just realized-who cares? You know what we're going to do tomorrow night? Tomorrow night, I will have an Area 51 employee line. That's it. That's it. I'll do it tomorrow night. We'll have an Area 51 employee line, so pass the word. Anybody who wants to sing, either past or current employees of Area 51, tomorrow night is your night. I will set a line aside for anybody who has either worked at in past years or presently works at Area 51 and wants to spill the beans. That's it. We're going to do it tomorrow night. I just thought of that when I was sitting here thinking, why hasn't that guy called me? And I thought, well, I've had a line for everything else, so why not Area 51 employees tomorrow night? And then I've got a question here that I really can't answer. Art, from Justin in Medford, Oregon, where, by the way, the lightning is crackling all around our network right now. God, this weather is weird. They're having severe lightning storms in the Medford, Oregon area. So, if you hear a crackle or a pop in my signal, you will know it is from the severe lightning at one of the uplink relay points. Anyway, Justin writes, Art, I need to know what is the destructive force of a one-kiloton nuclear suitcase bomb in city blocks.
-
-[02:30:01] Art Bell:  
-In city blocks, and I honestly don't have the answer that. Do any of you in city? How many city blocks would be gone if somebody were to detonate a one-kiloton a device? I don't think it makes any difference whether it was in a suitcase or not. You're talking about one kiloton, right? So, how about it? Who can help out? Plenty of experts out there. In city blocks, how many would be gone if it were to detonate? East of the Rockies, you're on the air. Hello.
-
-[02:30:38] Caller 30:  
-How are we doing, Mister Bell?
-
-[02:30:40] Art Bell:  
-We are doing fine. Are you? Are you a doctor?
-
-[02:30:43] Caller 30:  
-Not really, but I, you know, just, just, just to be different.
-
-[02:30:46] Art Bell:  
-I see.
-
-[02:30:47] Caller 30:  
-I'm calling from Canada, actually. So, good news.
-
-[02:30:50] Art Bell:  
-Oh, where in Canada?
-
-[02:30:52] Caller 30:  
-Quebec City.
-
-[02:30:53] Art Bell:  
-Quebec City.
-
-[02:30:53] Caller 30:  
-The second time I phoned you, so I'll try to make it quick, but interesting. All right. All right. About time travel. You had the time traveler line open in early summer.
-
-[02:31:06] Art Bell:  
-That's right.
-
-[02:31:07] Caller 30:  
-And you had the pilot, supposed pilot.
-
-[02:31:12] Art Bell:  
-Oh yes. It was real good. You know the guy who flew into Area 51. But you know, and what do you think of the idea of opening an Area 51 employee line.
-
-[02:31:22] Caller 30:  
-Well, that's great. The I'll be listening in for tomorrow to find out about that. But the pilot is not the guy who flew in Area 51. I'm not talking about that. I'm talking about the time pilot, who is constantly improving on the future.
-
-[02:31:33] Art Bell:  
-Yes.
-
-[02:31:33] Caller 30:  
-And he said that if he took a newspaper 10 years in the future, various events might not come to pass because of shifting timelines.
-
-[02:31:40] Art Bell:  
-That's right.
-
-[02:31:41] Caller 30:  
-Okay. Well, there's one theory. I had trouble with that because I recorded this conversation and I was listening to him and I had trouble with that. But there is one thing that gave me confidence in that theory because I know you believe in timeline shifts, right?
-
-[02:31:53] Art Bell:  
-Oh yes.
-
-[02:31:53] Caller 30:  
-Okay. Well, I had trouble with that theory, but now I'm beginning to believe because he had that scientist on like two weeks ago. He has a like Asian name. He was talking about. Michio Kaku. Yeah. If you go back and kill your father, he said that scientifically, and he didn't mention the term timeline shift, but it sounded exactly like that, except in scientific terms.
-
-[02:32:16] Art Bell:  
-Well, no, that's exactly right. He said exactly the same thing. That yes, you might blink out or whatever in one timeline, but that wouldn't be true in another.
-
-[02:32:28] Caller 30:  
-Okay, exactly that. In conclusion, I would just like to add. Then you might come with the chicken and the egg again, because is it the time travelers who are causing these shifts? Because if you didn't have any time travel, you didn't have you wouldn't have any timeline shifts, right?
-
-[02:32:41] Art Bell:  
-Right.
-
-[02:32:42] Caller 30:  
-Okay. All right.
-
-[02:32:44] Art Bell:  
-Thank you.
-
-[02:32:44] Caller 30:  
-Thank you.
-
-[02:32:45] Art Bell:  
-Right. From Separatist Center in Quebec City. Yeah, tomorrow night an Area 51 employee line. Now that is going to be interesting. You want to sing tomorrow night's your chance, and I bet we get a zillion calls too. We'll see. How many city blocks would a one-kiloton detonation destroy? I do not have that answer.
-
-[02:33:19] Art Bell:  
 west of the Rockies, you're on the air. Top of the morning.
 
-[02:33:20] Caller 31:  
+[01:38:47] Caller 17:  
 Good morning to you.
 
-[02:33:22] Art Bell:  
+[01:38:49] Art Bell:  
 You're going to have to talk up a little louder into your phone.
 
-[02:33:25] Caller 31:  
+[01:38:52] Caller 17:  
 Okay, I'm in the phone right now.
 
-[02:33:27] Art Bell:  
+[01:38:54] Art Bell:  
 That's better. Where are you?
 
-[02:33:29] Caller 31:  
+[01:38:56] Caller 17:  
 I am in Pahrump, Nevada.
 
-[02:33:31] Art Bell:  
+[01:38:58] Art Bell:  
 You're in Pahrump.
 
-[02:33:32] Caller 31:  
+[01:38:59] Caller 17:  
 Yeah, I'm in Pahrump.
 
-[02:33:34] Art Bell:  
+[01:39:01] Art Bell:  
 Holy smokes!
 
-[02:33:35] Caller 31:  
+[01:39:02] Caller 17:  
 I'm traveling across the country. We're at the Double Eagle right now.
 
-[02:33:38] Art Bell:  
+[01:39:05] Art Bell:  
 The Double Eagle.
 
-[02:33:39] Caller 31:  
+[01:39:06] Caller 17:  
 Yeah.
 
-[02:33:40] Art Bell:  
+[01:39:07] Art Bell:  
 All right.
 
-[02:33:41] Caller 31:  
+[01:39:08] Caller 17:  
 It's a really hot town, like you said it was.
 
-[02:33:44] Art Bell:  
+[01:39:11] Art Bell:  
 Did you say, oh, hot town? Yes. Well, I mean, you know, this is the desert.
 
-[02:33:49] Caller 31:  
+[01:39:16] Caller 17:  
 I know. We just came down from Washington, though, so it's a little bit uncomfortable.
 
-[02:33:53] Art Bell:  
+[01:39:20] Art Bell:  
 Well, it's not bad at this time of night. It's kind of nice, actually, at this time of night.
 
-[02:33:56] Caller 31:  
+[01:39:23] Caller 17:  
 Kind of breezy. But I had a couple things I wanted to talk to you about.
 
-[02:34:00] Art Bell:  
+[01:39:27] Art Bell:  
 All right.
 
-[02:34:02] Caller 31:  
+[01:39:29] Caller 17:  
 One of them is that I met a lady the other day who was talking about cancer, and she said that well, she felt that someone had given her parents cancer, and that several other people were acquiring cancer under the same circumstances. Something to do with the HAARP Project, but it's all secondhand information, and I haven't been able to find anything to back it up.
 
-[02:34:27] Art Bell:  
+[01:39:54] Art Bell:  
 I don't think that HAARP has cranked up enough power to be affecting biological.
 
-[02:34:32] Caller 31:  
+[01:39:59] Caller 17:  
 She was saying that her brother was involved with HAARP, and that it didn't even really amount to an energy source. It was more like had something to do with the biological warfare and the-
 
-[02:34:45] Art Bell:  
+[01:40:12] Art Bell:  
 Well, again, I you know I don't buy it. I think HAARP is a worry when they crank up to a hundred billion watts in that area, but.
 
-[02:34:52] Caller 31:  
+[01:40:19] Caller 17:  
 Yeah, I really think that if they were to make enough power, that would totally more than the power inside the crust of the earth, like the lava and all that. Then there'd be a big eruption. That's what I feel.
 
-[02:35:04] Art Bell:  
+[01:40:31] Art Bell:  
 All right. Well, I appreciate the call.
 
-[02:35:06] Caller 31:  
+[01:40:33] Caller 17:  
 I wanted to tell you something about turmeric. It's a really wonderful root that a lot of people in India use in their food. It's got a dark orange, yellow color.
 
-[02:35:17] Art Bell:  
+[01:40:44] Art Bell:  
 What does it do for you?
 
-[02:35:18] Caller 31:  
+[01:40:45] Caller 17:  
 Well, it's an antioxidant. It's an anti-cancer agent, and it also helps limit the reproduction of HIV one in your system.
 
-[02:35:27] Art Bell:  
+[01:40:54] Art Bell:  
 All right.
 
-[02:35:27] Caller 31:  
+[01:40:54] Caller 17:  
 It does all kinds of things for you, and you can look this up in herb books if you get a chance to go to your local health food store.
 
-[02:35:33] Art Bell:  
+[01:41:00] Art Bell:  
 All right. Thank you very much. Something for cancer and HIV. Well, that makes sense. I mean, anything that would your immune system, whether it was cancer, HIV, or anything else. Anything that would boost your immune system would obviously assist you in fighting either one of those.
 
-[02:35:54] Art Bell:  
+[01:41:21] Art Bell:  
 East of the Rockies, you're on the air. Good morning. Well, he hung up. That was silly. After all that trouble. First time caller line, you're on the air. Hi.
 
-[02:36:03] Caller 32 (Sandra):  
+[01:41:30] Caller 18 (Sandra):  
 Hi, Art.
 
-[02:36:04] Art Bell:  
+[01:41:31] Art Bell:  
 Yes.
 
-[02:36:04] Caller 32 (Sandra):  
+[01:41:31] Caller 18 (Sandra):  
 This is Sandra from Washington.
 
-[02:36:06] Art Bell:  
+[01:41:33] Art Bell:  
 Sandra from Washington. Are you on a portable phone, Sandra?
 
-[02:36:09] Caller 32 (Sandra):  
+[01:41:36] Caller 18 (Sandra):  
 No. Yes. Am I too far away from it?
 
-[02:36:13] Art Bell:  
+[01:41:40] Art Bell:  
 It just, I can tell when you're on a portable.
 
-[02:36:16] Caller 32 (Sandra):  
+[01:41:43] Caller 18 (Sandra):  
 Okay, I'm sorry.
 
-[02:36:17] Art Bell:  
+[01:41:44] Art Bell:  
 It's all right.
 
-[02:36:18] Caller 32 (Sandra):  
+[01:41:45] Caller 18 (Sandra):  
 I was wondering about something. Last night on my way into work, it was about eight fifteen, and I was heading down I-5.
 
-[02:36:27] Art Bell:  
+[01:41:54] Art Bell:  
 Yes.
 
-[02:36:28] Caller 32 (Sandra):  
+[01:41:55] Caller 18 (Sandra):  
 North.
 
-[02:36:29] Art Bell:  
+[01:41:56] Art Bell:  
 Yes.
 
-[02:36:29] Caller 32 (Sandra):  
+[01:41:56] Caller 18 (Sandra):  
 And as I passed through Everett, I noticed some extremely bright lights that were rather low to the ground, and I watched them for quite a while. And they went from the west side of the freeway to the east side of the freeway when I blinked, and I could see them going farther down, away from me. Then, and I was kind of wondering, did anyone else see this last night, or is it just, was it just me?
 
-[02:37:02] Art Bell:  
+[01:42:29] Art Bell:  
 Did anybody what?
 
-[02:37:03] Caller 32 (Sandra):  
+[01:42:30] Caller 18 (Sandra):  
 Did anyone else in the area
 
-[02:37:06] Art Bell:  
+[01:42:33] Art Bell:  
 See the lights?
 
-[02:37:06] Caller 32 (Sandra):  
+[01:42:33] Caller 18 (Sandra):  
 Uh-huh.
 
-[02:37:07] Art Bell:  
+[01:42:34] Art Bell:  
 I don't know. Now, now we'll find out.
 
-[02:37:09] Caller 32 (Sandra):  
+[01:42:36] Caller 18 (Sandra):  
 Okay.
 
-[02:37:10] Art Bell:  
+[01:42:37] Art Bell:  
 All right. I didn't see them. I was here.
 
-[02:37:13] Caller 32 (Sandra):  
+[01:42:40] Caller 18 (Sandra):  
 Oh, I'm sorry. I also wanted to know. I remember last year you had a gentleman on that was from Washington that dealt with unexplained lights.
 
-[02:37:23] Art Bell:  
+[01:42:50] Art Bell:  
 Ah, yes.
 
-[02:37:24] Caller 32 (Sandra):  
+[01:42:51] Caller 18 (Sandra):  
 Could I get some information on how to get a hold of you?
 
-[02:37:29] Art Bell:  
+[01:42:56] Art Bell:  
 Ah, you're talking about Peter Davenport, and it's the UFO Reporting Center in Seattle. It's in the phone book.
 
-[02:37:35] Caller 32 (Sandra):  
+[01:43:02] Caller 18 (Sandra):  
 Oh, okay.
 
-[02:37:35] Art Bell:  
+[01:43:02] Art Bell:  
 All right.
 
-[02:37:36] Caller 32 (Sandra):  
+[01:43:03] Caller 18 (Sandra):  
 I'll look it up. Thank you.
 
-[02:37:36] Art Bell:  
-All right, take care. Here we have yet another Steve. Check this out. Steve, who's got more uses for suitcase nukes. Steve says, throw it into the volcano on Montserrat, as virgins seem to be at a premium. Give it. Your boss as a going-away present. Hold Richard Hoagland hostage with it until he gets to the point. Evacuate Phoenix to see what's buried underneath. Start World War Three for the hell of it. Plant all 100 of them along our northern border in order to stop the threatened Canadian invasion. And my favorite use for a suitcase nuke: send it to Art Bell. He loves getting strange things in the mail, and he's always loved to take things apart and see how they work. Just ask Ma Bell. You know, he's probably right. I would probably try and take it apart. How many city blocks, folks, east of the Rockies? You're on the air.
+[01:43:03] Art Bell:  
+All right, take care.
+
+[01:43:05] Art Bell:  
+East of the Rockies, you're on the air. Good morning.
+
+[01:43:08] Caller 19:  
+Good morning, Art.
+
+[01:43:09] Art Bell:  
+How are you?
+
+[01:43:10] Caller 19:  
+I'm fine. I'm calling from Montreal.
+
+[01:43:12] Art Bell:  
+Montreal, Canada.
+
+[01:43:14] Caller 19:  
+Yes.
+
+[01:43:14] Art Bell:  
+Ah, glad to have you.
+
+[01:43:15] Caller 19:  
+It's so nice to have somebody intelligent from the United States to be on the air. We've had Mr. Stern there lately.
+
+[01:43:21] Art Bell:  
+I heard Howard made his debut in Canada, and there's this big thing going around the internet. Something about Howard insulted Canadians on the first day he was on.
+
+[01:43:31] Caller 19:  
+Yeah, real racist. He called us scumbags and traitors and
+
+[01:43:36] Art Bell:  
+Oh, that's the way to really ingratiate yourself to your new affiliate and all your listeners. That's great. Congratulations, Howard.
+
+[01:43:44] Caller 19:  
+I want to. I've heard your latest statement about your encounter with a UFO. Oh yes. And I have a twin brother, and in 1958 we did have an encounter, a very close one, and we forgot about it about two years, and it was exactly like the Weiner brothers.
+
+[01:44:06] Art Bell:  
+The Weiner brothers.
+
+[01:44:07] Caller 19:  
+Yes, the one that went for a fishing expedition.
+
+[01:44:12] Art Bell:  
+Yes.
+
+[01:44:12] Caller 19:  
+In the Allagash.
+
+[01:44:14] Art Bell:  
+Yes.
+
+[01:44:14] Caller 19:  
+And it was really weird. We saw a saucer that was about the size of a football field. We were about eight to ten people, and I've never met these people afterwards. And my twin brother and I never spoke about it for about two three years.
+
+[01:44:30] Art Bell:  
+Well, it's as I said. I mean, once you've seen something like this, you're never going to be the same.
+
+[01:44:37] Caller 19:  
+No, and I've been searching for the last forty years about all the information I could get on it. It never happened again. You know, I was suspecting maybe mental disorder or something like that.
+
+[01:44:46] Art Bell:  
+No, no,
+
+[01:44:47] Caller 19:  
+So unbelievable.
+
+[01:44:49] Art Bell:  
+No, no mental disorder. They're really there. What they are, that's another question. But they really are there. No mental disorders. Well, listen, I really appreciate your call from Montreal, and we're real happy to be on the air in Montreal. We're really happy to have you here. Thank you, my friend. Have a nice night. Take care. You cannot see something like that without changing your life. For evermore, you will be unsure of what you saw. You will be wondering what you saw. It will either be. Well, there's only one. I keep saying this because. And I'm really wrong. There are other possibilities. You either saw something military we have that is so far beyond what we admit that it's a gigantic story, or you saw an ET craft, or you something you saw something in the paranormal range. Any of those I would think are possible, and no doubt things I have not thought of. You're on the air, Coast to Coast AM with Art Bell. Where are you calling from, please?
+
+[01:45:53] Caller 20 (Lloyd Brown):  
+Well, Halifax.
+
+[01:45:54] Art Bell:  
+I beg pardon?
+
+[01:45:56] Caller 20 (Lloyd Brown):  
+I'm calling from Halifax.
+
+[01:45:57] Art Bell:  
+Oh, Halifax!
+
+[01:45:58] Caller 20 (Lloyd Brown):  
+Halifax, Nova Scotia.
+
+[01:46:00] Art Bell:  
+Do you know you are my first caller from Nova Scotia?
+
+[01:46:03] Caller 20 (Lloyd Brown):  
+Your first caller from Nova Scotia.
+
+[01:46:06] Art Bell:  
+Well, wait a minute now. I can't hear you too well.
+
+[01:46:09] Caller 20 (Lloyd Brown):  
+Can't hear me too well. My name is Mr. Lloyd Brown from Halifax.
+
+[01:46:15] Art Bell:  
+Yes, sir. But I just I can't hear you real well. It's kind of like your phone is muffled, a little bit muffled.
+
+[01:46:21] Caller 20 (Lloyd Brown):  
+A little bit muffled.
+
+[01:46:22] Art Bell:  
+Now that's a little better if you talk into it.
+
+[01:46:24] Caller 20 (Lloyd Brown):  
+Yeah. Okay.
+
+[01:46:25] Art Bell:  
+Better. Better. Better.
+
+[01:46:26] Caller 20 (Lloyd Brown):  
+Better.
+
+[01:46:27] Art Bell:  
+How's life in Nova Scotia?
+
+[01:46:29] Caller 20 (Lloyd Brown):  
+Yeah. And the topic tonight in Nova Scotia and the
+
+[01:46:37] Art Bell:  
+Yes, sir. Yes, sir.
+
+[01:46:38] Caller 20 (Lloyd Brown):  
+And I like to. I like to like I listen to politics and all that and everything else about the Maritime Provinces and everything else with the government and everything else. But I like me. On the other hand, like Montreal, Quebec is separating from Canada.
+
+[01:46:56] Art Bell:  
+Well, it may.
+
+[01:46:57] Caller 20 (Lloyd Brown):  
+Do you say that?
+
+[01:46:58] Art Bell:  
+It may.
+
+[01:46:59] Caller 20 (Lloyd Brown):  
+Yeah, because I used to say I like to look from somewhere. My Montreal vote, eh?
+
+[01:47:03] Art Bell:  
+Well, how would you vote if you were in Montreal? How would you vote?
+
+[01:47:08] Caller 20 (Lloyd Brown):  
+In Montreal?
+
+[01:47:09] Art Bell:  
+Yep.
+
+[01:47:10] Caller 20 (Lloyd Brown):  
+Going where do you want to go?
+
+[01:47:11] Art Bell:  
+Would you separate?
+
+[01:47:12] Caller 20 (Lloyd Brown):  
+Yeah.
+
+[01:47:13] Art Bell:  
+You would?
+
+[01:47:13] Caller 20 (Lloyd Brown):  
+I said, look, I'm a Newfoundlander. I was born in Newfoundland, eh?
+
+[01:47:16] Art Bell:  
+Yes.
+
+[01:47:17] Caller 20 (Lloyd Brown):  
+That's right. That's my own town, and I got nowhere to live. And Newfoundland is just starting to get bigger. I like long from the Quebec going on, which is Newfoundland, Joey Smallwood, and politics give away Newfoundland all your own. You know.
+
+[01:47:37] Art Bell:  
+Well, wouldn't that kind of separate you in a way if Montreal?
+
+[01:47:41] Caller 20 (Lloyd Brown):  
+No, like what I my advice like advice is separate from Canada, like Quebec go on their own, and the four mainland provinces go on their own, and Canada go on their own whatever way they want to go.
+
+[01:47:56] Art Bell:  
+All right. Well, in other words, que sera, sera. Well, that's my first call from Nova Scotia. I had a hard time understanding him. But then again, I have a hard time understanding a lot of people from Mississippi too. From the high desert, this is Coast to Coast AM.
+
+[01:49:58] Art Bell:  
+Good morning. This is for the next 25 minutes, all Canada. All Canada on all lines. Only Canada. I'm celebrating the fact that we're on coast to coast in Canada. Glad to have you guys on board. Anyway, we'll get back to business here in a moment.
+
+[01:50:45] Art Bell:  
+All right, back to it we go. You're on the air, Coast to Coast AM with Art Bell. Where, pray tell, are you calling from?
+
+[01:50:51] Caller 21:  
+I'm calling from the Golden Horseshoe area, which is in southern Ontario.
+
+[01:50:57] Art Bell:  
+Southern Ontario.
+
+[01:50:59] Caller 21:  
+Yeah.
+
+[01:50:59] Art Bell:  
+Oh, excellent.
+
+[01:51:00] Caller 21:  
+Well, near Toronto.
+
+[01:51:01] Art Bell:  
+Any idea why I could not? Does everybody in Nova Scotia, sound like that man who called me about this time of night?
+
+[01:51:08] Caller 21:  
+Yes, I would think.
+
+[01:51:11] Art Bell:  
+Well, I think what I got from it was that he wanted his area to split off too, but I'm not sure.
+
+[01:51:18] Caller 21:  
+I think everybody lives on their own island in Canada. It's what you call a mosaic. Now you know what a mosaic is, right? Of course. When you look, it's a bunch of little colors, and there's all these pockets of people, whether they're in Nova Scotia or in or out west, or. So he was just a
+
+[01:51:38] Art Bell:  
+He was a pocket person.
+
+[01:51:40] Caller 21:  
+Yeah. Well, I've been listening to your and there's lots of news about this UFO stuff. I myself personally don't believe it myself. I don't believe it whatsoever. We've got enough problems on Earth.
+
+[01:51:53] Art Bell:  
+So even if you were to see one, you wouldn't believe it.
+
+[01:51:58] Caller 21:  
+Yeah, I think that would. I reject what I see. What yes, what you call a doubting Thomas, I guess. What flew over was probably a prank by some engineer students or something, you know.
+
+[01:52:12] Art Bell:  
+Pretty good prank, I'd say.
+
+[01:52:13] Caller 21:  
+Yeah, well, I haven't seen it. I don't have, like, I live in an area where there's more communications going on. I can get Howard Stern, I can get Bill Carroll, I can get Sterling Fox in Vancouver. There's more radio and television waves going through the air in this region than anywhere else in the world.
+
+[01:52:33] Art Bell:  
+Both Canada and American. Yes.
+
+[01:52:36] Caller 21:  
+Yeah, and all I need is an AM radio. I don't. And in television stations, I haven't seen site 51. I haven't seen your UFO.
+
+[01:52:45] Art Bell:  
+Well, do you have? Do you have a computer?
+
+[01:52:49] Caller 21:  
+Well, I have access to one.
+
+[01:52:51] Art Bell:  
+You have access to one. At the library.
+
+[01:52:52] Caller 21:  
+At the library.
+
+[01:52:54] Art Bell:  
+You go. All right. Well, that's fine. You go up to my website and you take a look at the picture of Area 51 that you said say doesn't exist. We've got a real nice photograph of it.
+
+[01:53:04] Caller 21:  
+Well, I didn't say that Area 51 didn't exist. I said that I didn't believe about the UFO. I know there's a lot of wide open spaces. My aunt lives in Phoenix. Hi, Mary.
+
+[01:53:14] Art Bell:  
+And what do you think they do up there?
+
+[01:53:17] Caller 21:  
+In site 51?
+
+[01:53:18] Art Bell:  
+Uh-huh.
+
+[01:53:19] Caller 21:  
+I have no idea. Your Americans are very militarized country. They could be working on any manner of chaos or good works. I'm not sure. Good works, secret.
+
+[01:53:31] Art Bell:  
+What about you Canadians? Do you have an area like that up there somewhere?
+
+[01:53:35] Caller 21:  
+We have plenty of open space.
+
+[01:53:37] Art Bell:  
+No, no, no, no. That isn't what I asked. I said, do you have an area like Area 51?
+
+[01:53:41] Caller 21:  
+An area like Area 51? Well, not too far down the road here, we've got what's called the Manhattan Project area, and there was traces of radioactivity around here from that, from the 1940s.
+
+[01:53:53] Art Bell:  
+Well, I know. Yeah, it's a long time ago. No, I mean something current where they do secret stuff.
+
+[01:54:00] Caller 21:  
+Oh, secret stuff. Has to do with UFOs, or well, now you're looking for a nuclear bomb. Like nothing's not out of the realm of trouble like that. I can't dismiss it, so I would say that exists. But I don't believe in outer space aliens. It's a gimmick for selling television.
+
+[01:54:25] Art Bell:  
+You really really think so?
+
+[01:54:27] Caller 21:  
+Yes, I believe that.
+
+[01:54:28] Art Bell:  
+Well, everybody's entitled to their belief. But when you, I don't know, did you see the movie Contact?
+
+[01:54:35] Caller 21:  
+Nope,
+
+[01:54:36] Art Bell:  
+You didn't.
+
+[01:54:36] Caller 21:  
+No, I didn't see.
+
+[01:54:37] Art Bell:  
+All right. Well, it doesn't matter. You've got real good air there, don't you? In Canada, it's nice and it's cold, and you've got good air, right?
+
+[01:54:46] Caller 21:  
+Well, yeah, north. The southern part's more industrial, and there's sometimes some.
+
+[01:54:51] Art Bell:  
+Well, sometimes when you get up north, you just good look in the good clear winter sky, and you'll see all those stars up there, zillions and zillions of stars. Those are all suns. Majority of them probably have planets going around them.
+
+[01:55:07] Caller 21:  
+Well,
+
+[01:55:07] Art Bell:  
+And one of the lines. Let me finish. One of the lines that they used in Contact I thought was quite profound. They said if you look up there and you contemplate all of that, if there aren't others, it sure is a big waste of space.
+
+[01:55:22] Caller 21:  
+Well, that's not our responsibility. Living on here, Earth is our responsibility.
+
+[01:55:28] Art Bell:  
+All right. Well, that's yeah. I appreciate that. That's like saying though that man is not. If man had been meant to fly, why the good Lord would have put wings on our back? That's kind of the way I look at it. You know, it's like saying that we've been meant to fly; we'd have wings. West of the Rockies in Canada, presumably you're on the air. Hello.
+
+[01:55:50] Caller 22:  
+Hi. How's it going, Art?
+
+[01:55:51] Art Bell:  
+It's going just fine. Where are you?
+
+[01:55:53] Caller 22:  
+Ah, Burnaby, right on the border of Burnaby and New Westminster in British Columbia.
+
+[01:55:58] Art Bell:  
+All right. Welcome to the program.
+
+[01:56:00] Caller 22:  
+Yeah, just I guess that guy back east is up a little bit past his bedtime.
+
+[01:56:04] Art Bell:  
+Well, well, I don't know. I you know, it was the first call I've ever had from Nova Scotia. So
+
+[01:56:12] Caller 22:  
+They mostly talk like that back there. They've got an interesting Celtic sort of tongue.
+
+[01:56:17] Art Bell:  
+Well, that's kind of neat. Then I want another call from Nova Scotia to see if they're all the same.
+
+[01:56:22] Caller 22:  
+Well, they're not all the same in particular regions like Cape Breton and parts of Newfoundland. But
+
+[01:56:30] Art Bell:  
+Was I getting it right? Was he sort of suggesting that Quebec go ahead and split off, and he wanted to split off too?
+
+[01:56:38] Caller 22:  
+I had no idea what he was saying.
+
+[01:56:40] Art Bell:  
+No, you didn't get it, huh?
+
+[01:56:41] Caller 22:  
+No, I just wanted to tell you about the actually to tell you about your last call that we're talking about the you asked if there was any sort of sites in Van in around Canada or whatever, but we have one just off the coast of Vancouver Island called the Nanoose testing site, which right now they're in some sort of kerfuffle about the BC government wants to shut it down.
+
+[01:57:06] Art Bell:  
+What's it called? Tell me what it's called again.
+
+[01:57:08] Caller 22:  
+It's called the Nanoose Bay testing site.
+
+[01:57:10] Art Bell:  
+Uh-huh. And what pray tell, do they do there?
+
+[01:57:12] Caller 22:  
+They do underwater. Supposedly they do underwater torpedo testing.
+
+[01:57:18] Art Bell:  
+Underwater torpedo testing.
+
+[01:57:20] Caller 22:  
+They've got a bunch of the bottom of the ocean, and in that area it's like really soft, silty sand. And what they've got is a bunch of beacons placed all over the bottom, and they track all the ships that go above.
+
+[01:57:37] Art Bell:  
+Oh, that's like our SOSUS stuff that the U.S. has for listening to subs.
+
+[01:57:41] Caller 22:  
+Yeah, something to do with that, anyways. And now they want to the BC government wants to shut it down over this fish war that they're having between Canada and the U.S. So I don't know what's going to happen there. But what I did call about was to ask you if you could investigate about the correlation between the U.S. government grant making a grants on the film industry. As you know, Vancouver's typically called Hollywood North.
+
+[01:58:15] Art Bell:  
+Yeah.
+
+[01:58:15] Caller 22:  
+And I've heard through the grapevine that the American government
+
+[01:58:19] Art Bell:  
+Are we subsidizing your movie industry? Is that what you're saying?
+
+[01:58:23] Caller 22:  
+No. What I've heard is that the Americans, the American governments, or parts or portions. I don't know whether it's the FBI or the CIA or whatever, some institute down in the states makes grants of money, and they're able to use the newest high tech military equipment in their movie as long as they apply for these grants, and that the movie is somehow aimed towards getting the message out that yes, alien contact is here, and supposedly one of my friends saw some.
+
+[01:59:01] Art Bell:  
+Maybe the U.S. government subsidized Contact, huh?
+
+[01:59:04] Caller 22:  
+Perhaps that's the thing they're trying to desensitize the-
+
+[01:59:08] Art Bell:  
+What did you think of that last guy who said there's no way? It's all just you know hype to sell commercials or something.
+
+[01:59:16] Caller 22:  
+The last caller?
+
+[01:59:17] Art Bell:  
+Yeah.
+
+[01:59:17] Caller 22:  
+That was talking about the fact that he doesn't think that there's any life beyond
+
+[01:59:21] Art Bell:  
+That's right. That's right.
+
+[01:59:22] Caller 22:  
+That's right. I think I don't think he's. I think maybe the place where he lives, there's too much light, and he doesn't ever get to see any stars.
+
+[01:59:31] Art Bell:  
+Thanks. Yeah, I kind of feel the same way. He needs to go north. I think I suggested it to him and said it scares him to look up in the sky like that, so he probably doesn't look up. East of the Rockies, you're on the air. Hello.
+
+[01:59:43] Caller 23:  
+Yes, I'm calling from Halifax.
+
+[01:59:46] Art Bell:  
+Halifax, Nova Scotia. Yeah. Well, now wait a minute. You sound pretty good.
+
+[01:59:50] Caller 23:  
+Well, why shouldn't I?
+
+[01:59:52] Art Bell:  
+Well, did you hear the other caller from Nova Scotia?
+
+[01:59:54] Caller 23:  
+Yeah, he's a Newfoundlander. He has a different accent.
+
+[01:59:57] Art Bell:  
+I just couldn't grasp his accent. Maybe you can help me out. What was he saying to me?
+
+[02:00:05] Caller 23:  
+What was he saying?
+
+[02:00:06] Art Bell:  
+Yes, sir.
+
+[02:00:07] Caller 23:  
+He was saying that he wanted to separate from Canada. That's.
+
+[02:00:10] Art Bell:  
+I was right then. Yeah. Yeah, that's what I thought. He was talking about Quebec separating, and I thought I heard him saying that he wanted to separate too.
+
+[02:00:20] Caller 23:  
+Well, I can understand that. Where Churchill Falls is in Labrador, northern Newfoundland. Labrador is part of Newfoundland, although the people in Quebec believe it's part of Quebec, and they've been selling their power to the states at a big profit. Joey Smallwood gave up the electricity to Quebec for next to nothing for 99 years, so he probably is pretty pissed off about that and doesn't want.
+
+[02:00:48] Art Bell:  
+Do you agree with them?
+
+[02:00:50] Caller 23:  
+Oh, totally, totally.
+
+[02:00:52] Art Bell:  
+What's going to happen? What look? I've always wanted to ask this. What will happen to Canada if Quebec and maybe Nova Scotia and other provinces separate? Isn't that going to mean the end of Canada as we know it?
+
+[02:01:08] Caller 23:  
+Well, I think the East Coast of Canada should separate from the rest of the country because we've always been getting the bum deal. We're the oldest part of Canada.
+
+[02:01:21] Art Bell:  
+Right.
+
+[02:01:21] Caller 23:  
+And the rest of the government's just been more or less sucking us dry. So I figure if we separate, maybe it will be the end of Canada as we know it. But
+
+[02:01:33] Art Bell:  
+Yeah, but don't you worry that I mean, how different is any government? Our government sucks us dry down here too, not perhaps to the degree that you're sucked dry, but then you'll have your own little area and you'll be sucking yourselves dry.
+
+[02:01:47] Caller 23:  
+Well, I think we'll prosper because we'll be able to export our goods to the rest of Canada, the rest of the world. We'll be a little more competitive.
+
+[02:01:56] Art Bell:  
+Maybe they'll be so ticked off at you they won't buy.
+
+[02:02:00] Caller 23:  
+Well, that's fine. We can keep our resources in use for ourselves.
+
+[02:02:04] Art Bell:  
+That's true, and I suppose trade with the U.S. and Europe and in Asia.
+
+[02:02:09] Caller 23:  
+Well, sure. I mean, we're trading now only we're not getting any of it.
+
+[02:02:13] Art Bell:  
+Well, there is also... There has also been the proposition forwarded that if the East does split, that the West, several provinces in the West, may join the U.S.
+
+[02:02:27] Caller 23:  
+Yes, that's possible, and the East Coast may join with the U.S., which may or may not be a good thing. But I don't believe Canada is well.
+
+[02:02:38] Art Bell:  
+There goes your health care.
+
+[02:02:40] Caller 23:  
+Well, I mean, we don't have much for health care now. I mean, we do have health care, mind you, probably a little better than what we have in the States, but the money we're paying out in taxes more than covers what our health care costs are.
+
+[02:02:55] Art Bell:  
+Yeah, well, that's socialism.
+
+[02:02:58] Caller 23:  
+Yeah, that's right. It definitely isn't democracy.
+
+[02:03:02] Art Bell:  
+What do you do in Nova Scotia?
+
+[02:03:04] Caller 23:  
+What do I do? I stay up all night and listen to crazy talk shows.
+
+[02:03:09] Art Bell:  
+Crazy talk shows like mine, huh?
+
+[02:03:10] Caller 23:  
+No, I do. I do work. I'm self-employed, and I work at night time.
+
+[02:03:17] Art Bell:  
+So, well, that's time to listen to. That's how I get most of my listeners. That and insomnia.
+
+[02:03:23] Caller 23:  
+Insomnia.
+
+[02:03:24] Art Bell:  
+That's right.
+
+[02:03:27] Caller 23:  
+Here on the East Coast, we have quite a few strange places. We're not sure if they've been visited by UFOs, or exactly what has happened.
+
+[02:03:37] Art Bell:  
+Did you hear the guy who called a little while ago and said he doesn't even look up in the sky because it scares him, and he doesn't believe any of this?
+
+[02:03:44] Caller 23:  
+Well, I see
+
+[02:03:45] Art Bell:  
+From Ontario. I think he was,
+
+[02:03:46] Caller 23:  
+Yeah. Yeah. Well, they can't see the sky too well there. They got a lot of pollution.
+
+[02:03:51] Art Bell:  
+Maybe it is true that if you live in a city all your life and you're used to having pollution, that to go, for example, up north, which is what he said, and to suddenly see the open sky would scare you.
+
+[02:04:04] Caller 23:  
+Yeah, well, a lot of people are afraid of that vastness if they've never experienced it. People on the east coast, I think, appreciate the wilderness and our open skies, and we can see great, great things and weird things. I mean, not all of them are explained. But is it for us to understand everything?
+
+[02:04:27] Art Bell:  
+Maybe not yet, but I've got a feeling we're getting closer.
+
+[02:04:31] Caller 23:  
+Well, I hope so.
+
+[02:04:32] Art Bell:  
+All right, my friend, I've got to scoot. Thanks a million.
+
+[02:04:34] Caller 23:  
+Okay.
+
+[02:04:35] Art Bell:  
+Take care. From Nova Scotia again. All right. West of the Rockies, you're on the air. Good morning. Hello there.
+
+[02:04:45] Caller 24:  
+Hello?
+
+[02:04:45] Art Bell:  
+Hello?
+
+[02:04:46] Caller 24:  
+Yes.
+
+[02:04:47] Art Bell:  
+Turn your radio off, please.
+
+[02:04:48] Caller 24:  
+Okay. Is this Art Bell?
+
+[02:04:50] Art Bell:  
+It is indeed. Yes.
+
+[02:04:52] Caller 24:  
+Hello. I'm calling from Vancouver.
+
+[02:04:54] Art Bell:  
+Vancouver, out west. Yes, sir.
+
+[02:04:57] Caller 24:  
+First time caller, and I have a question for you. Basically, on CNN a few months ago, I heard a news about an archaeological find out in Japan, off of Okinawa.
+
+[02:05:10] Art Bell:  
+You've got it. They have located what appears to be a lost civilization in the waters off Japan and Okinawa, the Ryukyu Islands, and Linda Moulton Howe is going to be reporting on that, I believe, this next week, and they've got videotape on the way.
+
+[02:05:30] Caller 24:  
+Is she reporting on a? Is this on TV or something?
+
+[02:05:32] Art Bell:  
+No, on my show.
+
+[02:05:34] Caller 24:  
+On your show? Oh,
+
+[02:05:34] Art Bell:  
+I don't. I don't know whether you. Do you get Dreamland?
+
+[02:05:38] Caller 24:  
+Ah, no, I don't get Dreamland. No.
+
+[02:05:42] Art Bell:  
+Okay. Well, I think you do on CFUN.
+
+[02:05:48] Caller 24:  
+Okay.
+
+[02:05:49] Art Bell:  
+All right. Check CFUN Sunday evenings at about six o'clock.
+
+[02:05:53] Caller 24:  
+I see. I see.
+
+[02:05:54] Art Bell:  
+All right.
+
+[02:05:55] Caller 24:  
+Yeah, that was interesting because you know it was just like a brief flash on CNN, and I said, well, hell, you know, we'll talk about it in the newspaper or somewhere. That was just pretty important, like we're talking about.
+
+[02:06:05] Art Bell:  
+Big story.
+
+[02:06:06] Caller 24:  
+Ten thousand years old and under sixty foot of water, and precise cuts like the steps of the temple and stuff like that. That was really interesting. I'm surprised you don't hear about it. So it's good to know that someone's looking after.
+
+[02:06:19] Art Bell:  
+No, it's real, and we'll get the story out here, believe me.
+
+[02:06:23] Caller 24:  
+Yeah.
+
+[02:06:24] Art Bell:  
+All right.
+
+[02:06:24] Caller 24:  
+On Dreamland, right?
+
+[02:06:25] Art Bell:  
+Ah, yes, sir. Alrighty. And then on Coast as well. Yes. Oh, yes. They've located artifacts under the ocean off Okinawa, off the Ryukyu Islands, not far from Japan, and these are clear, unambiguous buildings and archaeological finds. So something was there. East of the Rockies, you're on the air. Hi.
+
+[02:06:51] Caller 25 (Patrick):  
+Hey, Art. How you doing?
+
+[02:06:52] Art Bell:  
+I'm okay. Where are you?
+
+[02:06:54] Caller 25 (Patrick):  
+Gander, Newfoundland, at the airport.
+
+[02:06:56] Art Bell:  
+Gander,
+
+[02:06:57] Caller 25 (Patrick):  
+Newfoundland. I'm as far east as you can get in North America and still be in North America.
+
+[02:07:01] Art Bell:  
+How? What time is it there now?
+
+[02:07:04] Caller 25 (Patrick):  
+It's right now four, four fifty-five a.m.
+
+[02:07:10] Art Bell:  
+So you're?
+
+[02:07:12] Caller 25 (Patrick):  
+I'm in the Atlantic time zone.
+
+[02:07:14] Art Bell:  
+Wow.
+
+[02:07:15] Caller 25 (Patrick):  
+I'm leaving on a plane for Ireland. My name's Patrick.
+
+[02:07:18] Art Bell:  
+Patrick, how you doing? Great to hear you. You're my first call from Gander.
+
+[02:07:23] Caller 25 (Patrick):  
+I've enjoyed your show for years.
+
+[02:07:26] Art Bell:  
+Well, really,
+
+[02:07:27] Caller 25 (Patrick):  
+I've been living in the United States in Philadelphia.
+
+[02:07:30] Art Bell:  
+Uh-huh.
+
+[02:07:30] Caller 25 (Patrick):  
+And I'm flying out tonight. This will be the last time I'll be able to hear you for a while, but I get you on the internet.
+
+[02:07:38] Art Bell:  
+Well, you know what you can do. You can call me on our international line. Where is it you're going?
+
+[02:07:42] Caller 25 (Patrick):  
+I'm going to Shannon, Ireland.
+
+[02:07:44] Art Bell:  
+Ah, you can call me from there.
+
+[02:07:45] Caller 25 (Patrick):  
+Okay.
+
+[02:07:46] Art Bell:  
+Ah, free too.
+
+[02:07:48] Caller 25 (Patrick):  
+Good.
+
+[02:07:49] Art Bell:  
+Ah, have you made note of that number? It's 800-893-
+
+[02:07:54] Caller 25 (Patrick):  
+Right
+
+[02:07:55] Art Bell:  
+0903\. You get hold of the AT&T operator and tell her that's the number you want to call.
+
+[02:07:59] Caller 25 (Patrick):  
+Get into the U.S. and then call that.
+
+[02:08:01] Art Bell:  
+Yeah.
+
+[02:08:02] Caller 25 (Patrick):  
+Okay. Well, you have a great show. I have one correction for you on tonight's program.
+
+[02:08:06] Art Bell:  
+All right.
+
+[02:08:06] Caller 25 (Patrick):  
+I listened very intently earlier when you were talking about the suitcase-sized nuclear warheads.
+
+[02:08:12] Art Bell:  
+Yes.
+
+[02:08:13] Caller 25 (Patrick):  
+You mentioned fusion. That's not fusion.
+
+[02:08:15] Art Bell:  
+No, no, no, sir. No, no. The caller said that he would like to use it for power, and I said that would be fusion, and they haven't done that yet. I said all you've got in a suitcase is a big bang,
+
+[02:08:27] Caller 25 (Patrick):  
+But you have fission. The warhead that's in the suitcase, a suitcase-sized nuclear weapon, is fission.
+
+[02:08:34] Art Bell:  
+I understand.
+
+[02:08:35] Caller 25 (Patrick):  
+Whereas a hydrogen bomb or something more deadly than that, cobalt, what have you, that's fusion.
+
+[02:08:42] Art Bell:  
+Well, I we were talking. He was talking about a controlled fusion process,
+
+[02:08:47] Caller 25 (Patrick):  
+Right?
+
+[02:08:47] Art Bell:  
+That you could use for energy,
+
+[02:08:49] Caller 25 (Patrick):  
+Right?
+
+[02:08:50] Art Bell:  
+Okay, sir.
+
+[02:08:51] Caller 25 (Patrick):  
+I've enjoyed the call.
+
+[02:08:52] Art Bell:  
+I appreciate it. Thank you. From Gander, Newfoundland, west of the Rockies, you're on the air. Good morning.
+
+[02:08:57] Caller 26:  
+Hi, Art.
+
+[02:08:58] Art Bell:  
+Hi, where are you?
+
+[02:08:59] Caller 26:  
+I'm in Vancouver. You're getting a lot of calls from Vancouver tonight.
+
+[02:09:02] Art Bell:  
+Well, of course, it's a big place.
+
+[02:09:03] Caller 26:  
+Yeah, we're in North Vancouver. First of all, I hope you had a good vacation.
+
+[02:09:07] Art Bell:  
+I did.
+
+[02:09:10] Caller 26:  
+What do I want to talk about?
+
+[02:09:11] Art Bell:  
+For one thing, I went from 105 degrees to about 65 degrees.
+
+[02:09:18] Caller 26:  
+We were actually the same time you were on your vacation. We were on ours. We were on a little lake up north, and for the first time, I got to experience what it's like to hear the sound of the radio come in and out. And these are all reruns of your show, and it was I was still riveted, even though I had heard the shows before.
+
+[02:09:35] Art Bell:  
+Oh, they were good ones. Oh, listen, I've been on the air so long now that it's like we've got a stock of shows that goes back years and years and years. We've got all kinds of goodies.
+
+[02:09:45] Caller 26:  
+Was that a movie the other day? And I saw that there's a new 007 film coming up, and there was a quick, a brief glimpse of him up north somewhere. But it sure looked like the a mockup of the HAARP array in that movie. Really? So that could be interesting.
+
+[02:10:06] Art Bell:  
+And what else? Gee, why even use a mockup? Why not just go up there and film around the real thing? You know? Well, they were pretty close to it. All right, I've got to scoot. We're at the top of the hour. Thank you very much, Vancouver. Well, that was my Canadian hour. We're all over Canada, and glad to be too. I'm Art Bell. This is Coast to Coast AM.
+
+[02:13:04] Art Bell:  
+Back to the phones, we go east of the Rockies. You're on the air. Good morning.
+
+[02:13:09] Caller 27 (Mike):  
+Good morning. How are you doing?
+
+[02:13:10] Art Bell:  
+I'm doing well. Where are you, sir?
+
+[02:13:12] Caller 27 (Mike):  
+I'm from Saskatoon, Saskatchewan. This is Mike.
+
+[02:13:14] Art Bell:  
+Sas. I can hardly even say that. Let me hear that again.
+
+[02:13:18] Caller 27 (Mike):  
+Saskatoon.
+
+[02:13:19] Art Bell:  
+Saskatoon.
+
+[02:13:20] Caller 27 (Mike):  
+Saskatchewan.
+
+[02:13:21] Art Bell:  
+Saskatchewan.
+
+[02:13:22] Caller 27 (Mike):  
+You know where that is?
+
+[02:13:23] Art Bell:  
+I don't think I—
+
+[02:13:24] Caller 27 (Mike):  
+Right about the middle of Canada.
+
+[02:13:25] Art Bell:  
+I understand. I don't think I could say it three times.
+
+[02:13:29] Caller 27 (Mike):  
+You got to be sober.
+
+[02:13:30] Art Bell:  
+Saskatoon, Saskatchewan. There, perfect. Saskatoon, Saskatchewan. Let me hear you say. You ready for this?
+
+[02:13:36] Caller 27 (Mike):  
+Okay.
+
+[02:13:36] Art Bell:  
+It's a test.
+
+[02:13:37] Caller 27 (Mike):  
+All right.
+
+[02:13:38] Art Bell:  
+Unique New York.
+
+[02:13:39] Caller 27 (Mike):  
+Unique New York.
+
+[02:13:41] Art Bell:  
+Three times fast.
+
+[02:13:43] Caller 27 (Mike):  
+Unique, you. I blew it.
+
+[02:13:47] Art Bell:  
+All right. Anyway, what's what's on your mind?
+
+[02:13:50] Caller 27 (Mike):  
+Okay. Well, I just like to say that for one thing, I'm glad that I did get through, and it seems that you certainly have a great deal of respect and tolerance for Canadians.
+
+[02:14:02] Art Bell:  
+I do.
+
+[02:14:03] Caller 27 (Mike):  
+I've noticed that, you know.
+
+[02:14:04] Art Bell:  
+I do. I'm not Howard.
+
+[02:14:06] Caller 27 (Mike):  
+Yeah. Something. Yeah. exactly. Something that kind of bothered me. Well, was that I—I think it was last week—I was listening to your program, and somebody from Alberta
+
+[02:14:19] Art Bell:  
+Yes.
+
+[02:14:20] Caller 27 (Mike):  
+had written you or faxed you something that you were some sort of a tragedy monger or something.
+
+[02:14:26] Art Bell:  
+Oh yes, yes.
+
+[02:14:26] Caller 27 (Mike):  
+Do you remember that?
+
+[02:14:27] Art Bell:  
+I do.
+
+[02:14:28] Caller 27 (Mike):  
+Yeah, I thought that was rather inappropriate.
+
+[02:14:30] Art Bell:  
+Well, you know, I think that there are people. They're always looking for somebody to blame.
+
+[02:14:37] Caller 27 (Mike):  
+That's right.
+
+[02:14:37] Art Bell:  
+And because I saw it coming, and because I wrote about it, I think that they want to blame the messenger.
+
+[02:14:45] Caller 27 (Mike):  
+That's right.
+
+[02:14:46] Art Bell:  
+And I understand that.
+
+[02:14:47] Caller 27 (Mike):  
+Yeah. Well, that's that's that's that's pretty good of you. But I hope you don't think that most of us up here in the north are, are like that anyway.
+
+[02:14:57] Art Bell:  
+No, I don't think that.
+
+[02:14:58] Caller 27 (Mike):  
+But
+
+[02:14:59] Art Bell:  
+some of you are.
+
+[02:15:00] Caller 27 (Mike):  
+Some, I guess, there's that kind of people everywhere.
+
+[02:15:03] Art Bell:  
+I was in Alaska a couple of weeks ago, and they call Alaska a place for people who don't fit in.
+
+[02:15:10] Caller 27 (Mike):  
+Is that right,
+
+[02:15:11] Art Bell:  
+eh? And northern the northern parts of Canada are pretty much the same way.
+
+[02:15:16] Caller 27 (Mike):  
+I think so. I think you're about right there too. Yes.
+
+[02:15:18] Art Bell:  
+Yeah.
+
+[02:15:18] Caller 27 (Mike):  
+Yes. You have to have a certain air about your attitude.
+
+[02:15:22] Art Bell:  
+But see, where I live, this area too is for a place. It's place where people don't fit in.
+
+[02:15:27] Caller 27 (Mike):  
+God's country. God's country, eh?
+
+[02:15:30] Art Bell:  
+That's it.
+
+[02:15:30] Caller 27 (Mike):  
+Yeah. Well, we're. I'll tell you something though. You've been talking about El Niño.
+
+[02:15:36] Art Bell:  
+Yes.
+
+[02:15:37] Caller 27 (Mike):  
+And I'll tell you, us, us people up here in Saskatoon are certainly looking forward to El Niño.
+
+[02:15:44] Art Bell:  
+Why?
+
+[02:15:45] Caller 27 (Mike):  
+Because well, by the time it gets up here, what it does is it warms up the province. It warms up the northern part of Canada.
+
+[02:15:54] Art Bell:  
+Yeah, but you guys like cold, don't you?
+
+[02:15:55] Caller 27 (Mike):  
+Well, to a certain degree, but when it gets to be forty below for six weeks in a row,
+
+[02:16:01] Art Bell:  
+it gets to be a drag.
+
+[02:16:03] Caller 27 (Mike):  
+Anything anything under that is is balmy. Have you ever have you ever been around when it's forty below?
+
+[02:16:10] Art Bell:  
+As a matter of fact, yes. I lived in Anchorage, so I know what it's like.
+
+[02:16:14] Caller 27 (Mike):  
+Oh, isn't that awful?
+
+[02:16:15] Art Bell:  
+Well, I handled it by heating everything in my life. You know, I had an oil pan heater. I had a heater that heated the water in my car.
+
+[02:16:24] Caller 27 (Mike):  
+That's right. Yeah.
+
+[02:16:24] Art Bell:  
+I had an internal car heater. I'm telling you, I heated everything that moved.
+
+[02:16:30] Caller 27 (Mike):  
+Yeah, that's what you got to do. Yeah. In I worked up northern northern Alberta, and they never shut the vehicles off.
+
+[02:16:39] Art Bell:  
+Well, that's another way to handle it.
+
+[02:16:40] Caller 27 (Mike):  
+Yeah, they kept running.
+
+[02:16:41] Art Bell:  
+But that's why they get a lot ice fog that way too.
+
+[02:16:45] Caller 27 (Mike):  
+Yes. Yes. Oh, it when it's amazing because when I was a kid, fourteen, fifteen, whatever, I remember rolling in the snow and enjoying it. And now, if I have to put a sweater on, I'm getting upset.
+
+[02:17:00] Art Bell:  
+Well,
+
+[02:17:00] Caller 27 (Mike):  
+you know.
+
+[02:17:01] Art Bell:  
+Are there any tropical? There's of course no tropical areas of Canada, but Vancouver, I suppose.
+
+[02:17:07] Caller 27 (Mike):  
+Yeah, then some parts of some parts of Vancouver and Alberta, they get like there's badlands.
+
+[02:17:17] Art Bell:  
+Somewhat, somewhat, somewhat temperate. Anyway,
+
+[02:17:19] Caller 27 (Mike):  
+that's right. That's right. Yeah.
+
+[02:17:20] Art Bell:  
+Well, listen, I gotta scoot, but thank you very, very much for the call.
+
+[02:17:23] Caller 27 (Mike):  
+And thank you very much for having me.
+
+[02:17:25] Art Bell:  
+Take care. Yeah, I still don't understand what Howard did when he went. He's on in a few places in Canada, and first thing he did was insult Canadians. And I, why would he do that? I guess that's Howard. You know, that's how he does things. Maybe he figured he'd come in with a bang. I don't think that would have been my first move. Well, I was reading about that all over the internet. It was driving people crazy. On my international line, you're on the air. Good morning.
+
+[02:17:58] Caller 28:  
+Good morning, Art.
+
+[02:17:59] Art Bell:  
+Where are you?
+
+[02:18:00] Caller 28:  
+I'm in St. Catharines, Ontario.
+
+[02:18:02] Art Bell:  
+Oh man! Once once you get Canada started, you can't stop 'em. I guess.
+
+[02:18:06] Caller 28:  
+That's right, eh? Hey, did you ever hear about the province of Alberta built a UFO landing pad?
+
+[02:18:14] Art Bell:  
+Ah, you know what? I have heard about that.
+
+[02:18:16] Caller 28:  
+And they got all the flags of the world around it.
+
+[02:18:18] Art Bell:  
+And has anything yet landed?
+
+[02:18:22] Caller 28:  
+No. I would be pretty cool though if it did. But I got to tell you a quick funny story about a from a weird sighting that wasn't really exciting. But me and my friend were coming back from Casino Niagara, the new casino we got.
+
+[02:18:38] Art Bell:  
+Yes,
+
+[02:18:38] Caller 28:  
+and we're coming down the highway, and they can see these these orange balls of light in the sky. So we stop, we look. It's over the lake, so we go down to the lake, and we're sitting there looking. We're amazed, you know, high-fiving, screaming, and yelling, going woohoo, you know, trying to call them over and everything.
+
+[02:18:57] Art Bell:  
+Really,
+
+[02:18:58] Caller 28:  
+twenty minutes go by.
+
+[02:18:59] Art Bell:  
+You were high. You saw something like that, and you were high-fiving?
+
+[02:19:02] Caller 28:  
+Yeah,
+
+[02:19:02] Art Bell:  
+well, these in the movies, these are exactly the people that get destroyed by beams.
+
+[02:19:09] Caller 28:  
+Well, that's when I started getting scared. I go, well, said my buddy, we better get back in the car. Let's go somewhere more more lit up because it was like all dark and stuff. We get to we get to lit up area, and we're watching this, and one goes out, and another one lights up right above it, really bright, right over the water. We see smoke. “What’s that?” We looked at each other. Went, “Flares.”
+
+[02:19:31] Art Bell:  
+Flares.
+
+[02:19:32] Caller 28:  
+Flares. We kind of because we were making a lot of noise and it was about eleven o'clock at night.
+
+[02:19:36] Art Bell:  
+The Phoenix of the North.
+
+[02:19:38] Caller 28:  
+That's right. So we we took off. We didn't want to look stupid. But remember the the guy called in earlier from he said he doesn't believe in UFOs and stuff.
+
+[02:19:48] Art Bell:  
+Yeah.
+
+[02:19:49] Caller 28:  
+Well, same area as this guy, and I see I've seen a couple.
+
+[02:19:55] Art Bell:  
+Well, he was even afraid to look at a clear sky, he said.
+
+[02:19:59] Caller 28:  
+I seen, I seen one up close.
+
+[02:20:01] Art Bell:  
+I understand that, though. I I appreciate the call. Thank you. I I I do understand that if you have lived all your life, birthed and brought up in the city, and you've never really seen a clear sky. I can understand that such a sight would scare you, but I can assure you, those of you in that condition, that there is a big sky to be seen. And I would urge you to travel outside of whatever city you're in, given an opportunity on some good, clear, cool night, or to my area here in the desert and get a good look at the sky. And just spend a little time contemplating what you're seeing. And as they said ever so righteously in the movie, you know, Contact. If they're not out there, it's a horrendous waste of space. I mean, we are but a little teeny weeny wee dot in the suburbs of the universe, the galaxy. Oh, we are we we are literally nowhere. We're not even near the center of activity, as you look at things. So to imagine we're the only ones is egocentric, myopic minded. I understand it. I don't really criticize those who believe that. You're entitled to believe whatever you want to believe. But to me, that's much more of a stretch than to imagine there are many others. West of the Rockies, you're on the air. Hi.
+
+[02:21:36] Caller 30 (Song):  
+Yeah. Hi.
+
+[02:21:37] Art Bell:  
+Hello.
+
+[02:21:38] Caller 30 (Song):  
+From Portland.
+
+[02:21:38] Art Bell:  
+Portland, Oregon, huh?
+
+[02:21:40] Caller 30 (Song):  
+Yeah, I figure. I'm hoping your Can Canada thing's over.
+
+[02:21:45] Art Bell:  
+Well, yeah, it's over. It's it it was over 20 minutes ago, but it's like I got them started and they, you know, they couldn't stop.
+
+[02:21:52] Caller 30 (Song):  
+By the way, my name's Song.
+
+[02:21:53] Art Bell:  
+Tom? I'm sorry.
+
+[02:21:54] Caller 30 (Song):  
+Like song, sing a song.
+
+[02:21:56] Art Bell:  
+S-O-N-G?
+
+[02:21:57] Caller 30 (Song):  
+Yep.
+
+[02:21:57] Art Bell:  
+Really?
+
+[02:21:58] Caller 30 (Song):  
+Yep. Anyways, I got a couple thoughts for you tonight.
+
+[02:22:02] Art Bell:  
+I've got something for you first.
+
+[02:22:05] Caller 30 (Song):  
+What?
+
+[02:22:05] Art Bell:  
+This is no criticism of your name at all, okay? But in China, I was in China here not long ago, and the Chinese, you know, here in America, we say, I've got to go to the bathroom, or I've got to go take a right, or something else, but the Chinese are far more civilized. You know what they say?
+
+[02:22:28] Caller 30 (Song):  
+What?
+
+[02:22:28] Art Bell:  
+I've got to go sing a song. I'm serious. That's pretty cool. It actually is. It's a lot more civilized.
+
+[02:22:38] Caller 30 (Song):  
+Wow.
+
+[02:22:40] Art Bell:  
+Anyway, remember that one.
+
+[02:22:43] Caller 30 (Song):  
+I will. Hey, I got a place for those nukes for you. My friend and roommate Alan came up with this.
+
+[02:22:48] Art Bell:  
+Okay.
+
+[02:22:49] Caller 30 (Song):  
+He said they're probably at an all-night Middle Eastern poker party.
+
+[02:22:52] Art Bell:  
+Oh. Yeah. Here's here's two. I'm at everybody adding up one one kiloton.
+
+[02:23:00] Caller 30 (Song):  
+Yep.
+
+[02:23:02] Art Bell:  
+Anyways, you know we're laughing about it, but this is actually horrendously serious.
+
+[02:23:07] Caller 30 (Song):  
+Yeah.
+
+[02:23:08] Art Bell:  
+And you just know out of a hundred, one of them's going to turn up in a bad place. Oh, unfortunately,
+
+[02:23:15] Caller 30 (Song):  
+that's the truth. People will be people.
+
+[02:23:17] Art Bell:  
+Yeah.
+
+[02:23:19] Caller 30 (Song):  
+I got a question for you. When is that interview or show you're going to do about the city they just found underwater by Japan?
+
+[02:23:27] Art Bell:  
+It'll be on Dreamland. I think this coming Sunday. Sunday. Yup. I hope I'm right about that. But Linda has been talking and talking and talking to me about it. There is no question about it. They have found ancient ruins near the Ryukyu Island chain.
+
+[02:23:44] Caller 30 (Song):  
+Right on.
+
+[02:23:45] Art Bell:  
+Which is a place I know because I live there. So, a fascinating story, and one can only imagine what it was and when it was.
+
+[02:23:54] Caller 30 (Song):  
+Well, my other thought that kind of goes along with that is: has anybody ever mentioned to you the batteries that were found in like the Incan cities and back in the Middle East?
+
+[02:24:03] Art Bell:  
+I've heard. I've heard rumors. Yes.
+
+[02:24:06] Caller 30 (Song):  
+So you've heard about those?
+
+[02:24:07] Art Bell:  
+Yep.
+
+[02:24:07] Caller 30 (Song):  
+My friend also came up with the idea that maybe those are like the battery, the used batteries that the ETs used to call up a cab ride.
+
+[02:24:17] Art Bell:  
+All right, sir. On that note, off I go.
+
+[02:24:19] Caller 30 (Song):  
+Okay. Thanks a lot.
+
+[02:24:20] Art Bell:  
+Thank you very much. Yes, I've heard rumors about batteries or things that appear to be batteries. That's that's another thing. Other than imagining ETs, imagine there have been previous civilizations on Earth. Earth is a very strong, long-enduring thing. It's a planet. Yeah, it could be ruined. The atmosphere could be zapped. Whatever. But Earth will continue to be here. As I describe in my book, The Quickening, the only operative question is whether we will continue to be on it, and that's a far more sensitive, tenuous question than a profound question than whether the Earth will be here because I believe it will. We may have been here before, and before, and before. East of the Rockies, you're on the air. Hi.
+
+[02:25:14] Caller 31 (Fred):  
+Hi, Art. This is Fred from McKeesport.
+
+[02:25:16] Art Bell:  
+McKeesport, uh—
+
+[02:25:17] Caller 31 (Fred):  
+Pennsylvania.
+
+[02:25:18] Art Bell:  
+Pennsylvania, all right, welcome.
+
+[02:25:19] Caller 31 (Fred):  
+Welcome yourself. I'll tell you what. You know, I heard that story of your UFO experience for about, what, five or six times now.
+
+[02:25:30] Art Bell:  
+Well, I'm sorry. I, I—
+
+[02:25:31] Caller 31 (Fred):  
+No, no, no. Don't be sorry. They, they requested. I just want to tell you— tell your listeners that from the first time I've heard that story, it has not deviated one iota.
+
+[02:25:43] Art Bell:  
+No. Well, it won't.
+
+[02:25:44] Caller 31 (Fred):  
+No, I'm sure, and that lends itself to the truth. A couple questions for you.
+
+[02:25:49] Art Bell:  
+Sure.
+
+[02:25:50] Caller 31 (Fred):  
+Did you or Ramona have any loss of sleep or anxious moments or insomnia after the encounter?
+
+[02:26:00] Art Bell:  
+Yeah, I can tell you about that. It was really sort of strange. At the time that it occurred, we were strangely uncommunicative. I mean, we both said, "Oh my God," and then we just were silent. And then all the way home, we were silent. We came home and sat down, and were silent, and then we began talking about it to each other, comparing notes. You know,
+
+[02:26:29] Caller 31 (Fred):  
+yeah.
+
+[02:26:29] Art Bell:  
+And we've had many many discussions since then. She doesn't like to talk about it.
+
+[02:26:37] Caller 31 (Fred):  
+Huh.
+
+[02:26:38] Art Bell:  
+My wife does not like to talk about it.
+
+[02:26:39] Caller 31 (Fred):  
+I know. My last UFO encounter was up in Reno, Nevada, and I couldn't sleep for like three to four days after the occurrence or after the sighting, and I was always feeling kind of very anxious and like, is this something was going to happen?
+
+[02:26:55] Art Bell:  
+Yeah.
+
+[02:26:56] Caller 31 (Fred):  
+And it was just very very interesting.
+
+[02:27:01] Art Bell:  
+Very profound. I imagine it affects people, different people in different ways.
+
+[02:27:06] Caller 31 (Fred):  
+Yeah,
+
+[02:27:06] Art Bell:  
+but it has and always will be one of the great experiences of my life. I mean, it was so close, and there was. Oh,
+
+[02:27:14] Caller 31 (Fred):  
+I'll tell you what. You know, like you said earlier this evening, it changes your life forever.
+
+[02:27:19] Art Bell:  
+Unless you're a total moron. Exactly.
+
+[02:27:23] Caller 31 (Fred):  
+I mean, just like you're saying. You know, I lived up in Elko, Nevada, and I was working for the government up there. And just like you say, when you step out on your rear deck or walk out into the sagebrush and you look up that sky, my God, you have to think to yourself, we can't be alone.
+
+[02:27:45] Art Bell:  
+Well, I do think that.
+
+[02:27:47] Caller 31 (Fred):  
+Yeah.
+
+[02:27:48] Art Bell:  
+I appreciate the call, sir. Thank you. From Vince in Minneapolis, regarding the suitcase-sized nuclear bombs. Again, it's like we have to deal with the world governments like they're children. So let's ask: Where did you have them last? I mean, how the hell do you lose 100 warheads? Where did you have them last? Where did you last see them? Like like keys, you know. Where did you last see them? He's right about that. How do you lose 100? Well, the answer is, you don't lose 100 warheads. they are sold. They are pilfered. They are whatevered. But the used to be Soviet Union and Russia now needs money desperately. Hard currency. The mafia is in control of a major portion of what goes on there, and so that really is the answer to your question. Somebody needed the money. They're small. They're easily concealed, and obviously they were sold. You know what you've got to wonder: how many rubles they went for, and then you've got to wonder who paid for them. Then you've got to wonder whoever got them probably wants to make a profit on them because, really, you can only use a nuclear weapon is, unless you're talking about a terrorist, is only useful as a deterrent. Of course, if you're a terrorist, you have a use for it. Otherwise, you don't. Nearly as I can tell. I'm Art Bell, and from the High Desert, this is Coast to Coast AM.
+
+[02:30:36] Unknown Speaker 1 (recording):  
+And once again, here's Art.
+
+[02:30:38] Art Bell:  
+How you doing? Try these on for size. Our ten top uses for a suitcase nuke. Ten, the only way to beat Jordan and the Chicago Bulls. Nine, launch the pyramids. Eight, get those damn gophers. Seven, make a Geo Metro go faster than 50 miles an hour. Now that's an insult. Six, two words. Let's barbecue. Five, next generation of LoJack. Four, bulk tape eraser. Bulk tape eraser. I like that one. Three, test UV protection sunscreen. Two, separate Quebec from Canada. and one Art Bell's fireworks display. I don't know who that was, and I've got several more creative people here who have suggestions. Here's somebody accuse me, Mr. Bell. I was wondering if you would like to respond to a story that I've heard that has to do with you paying off researchers in the field of insomnia, buying patents to certain drugs and other possible cures to insomnia with results then never to be heard about again. You wouldn't happen to have a hidden basement filled with technology that would bring a certain end to insomnia as we know it, would you, Mr. Bell? Well, if I had a basement, I might. Oh, I have got such a cool idea! It just hit me. You know that guy who claimed-the one that's got the letter up on my website-who claimed that he worked at and still works at Area 51. Well, I got a couple of cryptic taped messages from him on my private line, which I gave to him. Now I'm sorry I did, ' cause he-he's never called. But I just realized-who cares? You know what we're going to do tomorrow night? Tomorrow night, I will have an Area 51 employee line. That's it. That's it. I'll do it tomorrow night. We'll have an Area 51 employee line, so pass the word. Anybody who wants to sing, either past or current employees of Area 51, tomorrow night is your night. I will set a line aside for anybody who has either worked at in past years or presently works at Area 51 and wants to spill the beans. That's it. We're going to do it tomorrow night. I just thought of that when I was sitting here thinking, why hasn't that guy called me? And I thought, well, I've had a line for everything else, so why not Area 51 employees tomorrow night? And then I've got a question here that I really can't answer. Art, from Justin in Medford, Oregon, where, by the way, the lightning is crackling all around our network right now. God, this weather is weird. They're having severe lightning storms in the Medford, Oregon area. So, if you hear a crackle or a pop in my signal, you will know it is from the severe lightning at one of the uplink relay points. Anyway, Justin writes, Art, I need to know what is the destructive force of a one-kiloton nuclear suitcase bomb in city blocks.
+
+[02:34:20] Art Bell:  
+In city blocks, and I honestly don't have the answer that. Do any of you in city? How many city blocks would be gone if somebody were to detonate a one-kiloton a device? I don't think it makes any difference whether it was in a suitcase or not. You're talking about one kiloton, right? So, how about it? Who can help out? Plenty of experts out there. In city blocks, how many would be gone if it were to detonate? East of the Rockies, you're on the air. Hello.
+
+[02:34:57] Caller 32:  
+How are we doing, Mister Bell?
+
+[02:34:59] Art Bell:  
+We are doing fine. Are you? Are you a doctor?
+
+[02:35:02] Caller 32:  
+Not really, but I, you know, just, just, just to be different.
+
+[02:35:05] Art Bell:  
+I see.
+
+[02:35:06] Caller 32:  
+I'm calling from Canada, actually. So, good news.
+
+[02:35:09] Art Bell:  
+Oh, where in Canada?
+
+[02:35:11] Caller 32:  
+Quebec City.
+
+[02:35:12] Art Bell:  
+Quebec City.
+
+[02:35:12] Caller 32:  
+The second time I phoned you, so I'll try to make it quick, but interesting. All right. All right. About time travel. You had the time traveler line open in early summer.
+
+[02:35:25] Art Bell:  
+That's right.
+
+[02:35:26] Caller 32:  
+And you had the pilot, supposed pilot.
+
+[02:35:31] Art Bell:  
+Oh yes. It was real good. You know the guy who flew into Area 51. But you know, and what do you think of the idea of opening an Area 51 employee line.
+
+[02:35:41] Caller 32:  
+Well, that's great. The I'll be listening in for tomorrow to find out about that. But the pilot is not the guy who flew in Area 51. I'm not talking about that. I'm talking about the time pilot, who is constantly improving on the future.
+
+[02:35:52] Art Bell:  
+Yes.
+
+[02:35:52] Caller 32:  
+And he said that if he took a newspaper 10 years in the future, various events might not come to pass because of shifting timelines.
+
+[02:35:59] Art Bell:  
+That's right.
+
+[02:36:00] Caller 32:  
+Okay. Well, there's one theory. I had trouble with that because I recorded this conversation and I was listening to him and I had trouble with that. But there is one thing that gave me confidence in that theory because I know you believe in timeline shifts, right?
+
+[02:36:12] Art Bell:  
+Oh yes.
+
+[02:36:12] Caller 32:  
+Okay. Well, I had trouble with that theory, but now I'm beginning to believe because he had that scientist on like two weeks ago. He has a like Asian name. He was talking about. Michio Kaku. Yeah. If you go back and kill your father, he said that scientifically, and he didn't mention the term timeline shift, but it sounded exactly like that, except in scientific terms.
+
+[02:36:35] Art Bell:  
+Well, no, that's exactly right. He said exactly the same thing. That yes, you might blink out or whatever in one timeline, but that wouldn't be true in another.
+
+[02:36:47] Caller 32:  
+Okay, exactly that. In conclusion, I would just like to add. Then you might come with the chicken and the egg again, because is it the time travelers who are causing these shifts? Because if you didn't have any time travel, you didn't have you wouldn't have any timeline shifts, right?
+
+[02:37:00] Art Bell:  
+Right.
+
+[02:37:01] Caller 32:  
+Okay. All right.
+
+[02:37:03] Art Bell:  
+Thank you.
+
+[02:37:03] Caller 32:  
+Thank you.
+
+[02:37:04] Art Bell:  
+Right. From Separatist Center in Quebec City. Yeah, tomorrow night an Area 51 employee line. Now that is going to be interesting. You want to sing tomorrow night's your chance, and I bet we get a zillion calls too. We'll see. How many city blocks would a one-kiloton detonation destroy? I do not have that answer.
+
+[02:37:38] Art Bell:  
+Here we have yet another Steve. Check this out. Steve, who's got more uses for suitcase nukes. Steve says, throw it into the volcano on Montserrat, as virgins seem to be at a premium. Give it. Your boss as a going-away present. Hold Richard Hoagland hostage with it until he gets to the point. Evacuate Phoenix to see what's buried underneath. Start World War Three for the hell of it. Plant all 100 of them along our northern border in order to stop the threatened Canadian invasion. And my favorite use for a suitcase nuke: send it to Art Bell. He loves getting strange things in the mail, and he's always loved to take things apart and see how they work. Just ask Ma Bell. You know, he's probably right. I would probably try and take it apart. How many city blocks, folks, east of the Rockies? You're on the air.
 
 [02:38:54] Caller 33:  
 Yes. Hello, Art. Hello. Another caller from Saskatoon, Saskatchewan.
