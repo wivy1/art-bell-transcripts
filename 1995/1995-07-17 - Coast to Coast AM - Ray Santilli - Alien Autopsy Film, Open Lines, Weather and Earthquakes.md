@@ -2808,7 +2808,7 @@ And did you debate how you were going to handle this? I mean, you must have spen
 Yes, we we brought in a good team of people. You know, I because I'm not an expert in certain subjects. The best way to handle anything is always to hire in the experts. And so the the marketing and the the entire campaign was constructed by you know the professionals that we have brought in you know to do it for us.
 
 [02:43:21] Art Bell:  
-Ray Santilli, I know you're busy, very busy, and I appreciate you taking the time out to talk to us. Thank you, thank you, my friend. What time is it now in England, Ray?
+What time is it now in England, Ray?
 
 [02:43:24] Ray Santilli:  
 It's eleven o'clock. It's a cold, wet, miserable day, and probably a lot warmer where you are.
@@ -2818,6 +2818,9 @@ In other words, normal.
 
 [02:43:32] Ray Santilli:  
 Normal.
+
+[02:43:33] Art Bell:  
+Ray Santilli, I know you're busy, very busy, and I appreciate you taking the time out to talk to us. Thank you, thank you, my friend.
 
 [02:43:40] Ray Santilli:  
 Thank you very much.
