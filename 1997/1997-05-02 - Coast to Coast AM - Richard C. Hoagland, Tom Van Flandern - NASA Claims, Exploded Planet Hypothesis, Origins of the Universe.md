@@ -235,7 +235,7 @@ Mm-hmm.
 But in fact, we don't see what's going on. What astronomers' predictions, their mathematical predictions, against the light curves, the spectra, the other sensor data that comes in, and it's usually the best guess. It's incredibly imprecise, which is why you need more good data, and why not having Hubble data from Hale-Bopp is a tragedy in the making before our very eyes.
 
 [00:21:23] Art Bell:  
-All right. Last night, I did indeed question Mr. Savage and Villard, particularly on this subject, Mr. Villard, about Hubble's ability to look at Comet Hale-Bopp either at the closest approach or as it leaves. His comment was that we thought about it, we considered it, but to was too great. What is wrong? Is is that is that an incorrect assessment? Is is there no risk? Some risk? How would you gentlemen characterize that that reply?
+All right. Last night, I did indeed question Mr. Savage and Villard, particularly on this subject, Mr. Villard, about Hubble's ability to look at Comet Hale-Bopp either at the closest approach or as it leaves. His comment was that we thought about it, we considered it, but the risk to the multibillion-dollar telescope was too great. What is wrong? Is is that is that an incorrect assessment? Is is there no risk? Some risk? How would you gentlemen characterize that that reply?
 
 [00:22:05] Richard C. Hoagland:  
 Tom,
@@ -2278,7 +2278,13 @@ True.
 I mean, I could go out. I live in New York City, or right across the river, and it's very bright. You can almost see nothing. I literally could take friends out in the middle of our street, in front of the house, and pass the streetlights, point up, and see Hale-Bopp when it was in the upper skies here in April, without anything. Just just looking at it.
 
 [02:54:37] Art Bell:  
-Try and imagine what it looked like where I am. From yeah, I've been trying. All right. Listen, from KABC Radio. I was just about turning ready off, go to bed when I heard your guest Richard talking about the camera on the Mars mission will have two thousand pixels. Did he really mean two thousand or two million? 
+Try and imagine what it looked like where I am. From—
+
+[02:54:40] Richard C. Hoagland:  
+Yeah, I've been trying.
+
+[02:54:42] Art Bell:  
+All right. Listen, from KABC Radio. I was just about to turn the radio off, go to bed, when I heard your guest Richard talking about the camera on the Mars mission will have two thousand pixels. Did he really mean two thousand or two million? 
 
 My company works on two cameras now for NASA and JPL for IR astronomy. In one case, the camera has two detectors near IR and far IR, and both imaging arrays were one twenty-eight by one twenty-eight, which equals sixteen thousand approximately. The latest camera I'm working on has two ten by ten twenty-four by ten twenty-four detector arrays. That translates to two million pixels. Is it possible NASA is using an imager with as few as two thousand? Okay, it was Tom who
 
