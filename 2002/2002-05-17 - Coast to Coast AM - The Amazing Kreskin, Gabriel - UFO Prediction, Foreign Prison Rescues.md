@@ -239,7 +239,7 @@ I think well, first of all, since you know the world is not the same since nine 
 Still just whisper something in my ear.
 
 [00:25:08] The Amazing Kreskin:  
-It's not the same since and events that happen that could have worldwide attention could take on far greater meaning or significance that obviously than if something like this happened in a time of peace. I don't and yet I don't mean I don't have any fear. I don't feel that there's the presentment of an attack or what have you, but that's all I can say, right? Because listen, it's far be it for me. I'm not reading the thoughts of aliens.
+It's not the same since and events that happen that could have worldwide attention could take on far greater meaning or significance that obviously than if something like this happened in a time of peace. I don't and yet I don't mean I don't have any fear. I don't feel that there's the presentment of an attack or what have you, but that's all I can say, right? Because listen, it's far be it from me. I'm not reading the thoughts of aliens.
 
 [00:25:39] Art Bell:  
 Something to would it be fair to say then something that will be of the magnitude that will attract the attention of the entire world?

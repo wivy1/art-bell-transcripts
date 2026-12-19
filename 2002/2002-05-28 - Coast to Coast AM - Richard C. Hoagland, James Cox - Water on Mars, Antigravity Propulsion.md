@@ -2801,7 +2801,7 @@ Okay, all right. I worked more on the weapon systems for the radar.
 Wait a minute, you were at the same company, General Dynamics?
 
 [02:20:00] Caller 4:  
-No, I wasn't. I was actually in the Navy, and then I was a contractor, but for GE. Okay. And I now work for Space Systems Loral, actually.
+No, I wasn't. I was actually in the Navy, and then I was a contractor a little bit for GE. Okay. And I now work for Space Systems Loral, actually.
 
 [02:20:08] James Cox:  
 Oh, I did apply at Loral up in Palo Alto, I think it was.

@@ -39,7 +39,7 @@ Art.
 Yes.
 
 [00:20:36] Caller 1:  
-Yeah. This is almost a godsend just to be able to speak to you. I mean, I'm not a real long time listener. It's been like maybe about seven months. I I had a friend you know he he sort of turned me on. He said you need to listen to this guy because you're crazy. And I said no, I'm not. But I've been listening to you, and you just
+Yeah. This is almost a godsend just to be able to speak to you. I mean, I'm not a real long time listener. It's been like maybe about seven months. I I had a friend you know he he sort of turned me on, and he said you need to listen to this guy because you're crazy. And I said no, I'm not. But I've been listening to you, and you just
 
 [00:20:57] Art Bell:  
 Don't don't super. Don't rule that out. We have we have crazy people listening. There's no doubt about it, but you know they're welcome. They're absolutely welcome.
@@ -1044,7 +1044,7 @@ It was the smell of the rainforest.
 Yep.
 
 [01:07:18] Hank Wesselman:  
-And it has a very peculiar odor because of the decomposition that occurs on the rainforest floor. I remember thinking as I smelled this completely alien smell, and I watched the windows fogging up with humidity. I remember thinking to myself, "Hank, what have you done?"
+And it has a very peculiar odor because of the decomposition that occurs on the rainforest floor, and I remember thinking as I smelled this completely alien smell, and I watched the windows fogging up with humidity. I remember thinking to myself, "Hank, what have you done?"
 
 [01:07:33] Art Bell:  
 Well, you know, Hank. I, on the other hand, landed in Southeast Asia, and not not shooting. Thank you. I was a medic in the Air Force, but when you get off the airplane there, Hank, it's the same thing.

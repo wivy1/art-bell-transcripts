@@ -119,7 +119,7 @@ Yeah, I can't. I'm not sure which. What do you think the government would think?
 Okay. The government would definitely not tell us. They would wait until there was actually something in the sky, something concrete. Of course, with the technology and the way our media these days is, we I'm sure we'd probably break it before before long, and they would come out with it.
 
 [00:29:39] Art Bell:  
-But the bottom line, sir, is this would be one they couldn't do anything about. I mean, if it really was a planet, we might break apart a little a little rock, you know, a mile or two, whatever. We might do that with with the nukes, but something the size of a planet, we are utterly as human race, we're absolutely helpless. There is nothing we could do that I'm aware of.
+But the bottom line, sir, is this would be one they couldn't do anything about. I mean, if it really was a planet, we might break apart a little a little rock, you know, a mile or two, whatever. We might do that with with the nukes, but something the size of a planet, we are utterly as a human race, we're absolutely helpless. There is nothing we could do that I'm aware of.
 
 [00:29:58] Caller 2:  
 Well, you're very correct, sir. I'll end it by saying that as the bunker doors close, like the one caller said, I'm sure they'll wave at us, and those who will find God, perhaps maybe they will. You know, this will be the great, the end times, as they call it.
@@ -1634,7 +1634,7 @@ And I'll send that to you. And that's the reason I sent it for you to begin with
 Send it to me, sir.
 
 [01:39:48] Caller 24 (David):  
-Because they set off these preliminary earthquakes, and then they set off a four point four. Now, what's interesting, if you look at the Geological Survey, there are no known faults in that area, and it was very unusual to have that kind of seismic activity.
+Because they set off these preliminary earthquakes, and then they set off a four point four. Now, what's interesting, if you look at the Geological Survey, there are no known faults in that area, and it was very unusual that you'd have that kind of seismic activity.
 
 [01:40:03] Art Bell:  
 I don't think that's right. I think they are. There are newly discovered.
@@ -2576,7 +2576,7 @@ Mmm. I don't remember. She said six years. I'm sorry. She did say, like a pendul
 Okay, and
 
 [02:24:04] Art Bell:  
-Anyway, it would be kind of a moot point unless you were one of the ten percent. And oh no, like a hurricane that turns around, hits Florida twice. You know, here it comes.
+Anyway, it would be kind of a moot point unless you were one of the ten percent. And oh no, like a hurricane that turns around and hits Florida twice. You know, here it comes.
 
 [02:24:13] Caller 34 (Ray):  
 Right. The the thing I'm thinking is if it did come next year, and you're looking at the six to seven years, you are looking at about 2012.

@@ -98,7 +98,7 @@ Yeah.
 What were you doing that evening, and where were you, and what exactly happened leading up to these dramatic photographs?
 
 [00:12:43] Felipe Castelo Branco (recording):  
-He was in. I was arriving in the compound five minutes before this happened. I was arriving there because I had come to Campo Grande for- I had to do some stuff here. Then I came back again, and then when I was coming back, there was I could see these stones coming down from the sky. Stones. I was amazed. I stopped the car. Look, what's going on? What's going on? All these people were coming, running there, there, there. They were showing. They were pointing upwards, and I could hear my car. I was like, my car. What's going on? When I looked, you could see this stones, you know, falling. It looked as if it was raining stones. I picked up many of them, and all the other people that were coming, the other 27, they were collecting them the stones as well. They could see them falling. There's light there, and they could see them falling on the roofs, you know, and making the noise, crazy noise. They were like, my God, they all screaming. They were like, they were afraid. They were like, my God, what's going on here? The stones fell for like a few seconds, ten seconds maybe, fifteen seconds. But it was prior to his abduction because he was in his house, and I was arriving with my car, and the stones was falling. And then I drove up the driveway of his house, and we arrived there. We tried to open his bedroom. It was locked, and we broke in. And when we came inside, there was this strange ozone smell and a sour type of smell, you know, very strange.
+He was in. I was arriving in the compound five minutes before this happened. I was arriving there because I had come to Campo Grande for- I had to do some stuff here. Then I came back again, and then when I was coming back, there was I could see these stones coming down from the sky. Stones. I was amazed. I stopped the car. I looked. What's going on? What's going on? All these people were coming, running there, there, there. They were showing. They were pointing upwards, and I could hear my car. I was like, my car. What's going on? When I looked, you could see this stones, you know, falling. It looked as if it was raining stones. I picked up many of them, and all the other people that were coming, the other 27, they were collecting them the stones as well. They could see them falling. There's light there, and they could see them falling on the roofs, you know, and making the noise, crazy noise. They were like, my God, they all screaming. They were like, they were afraid. They were like, my God, what's going on here? The stones fell for like a few seconds, ten seconds maybe, fifteen seconds. But it was prior to his abduction because he was in his house, and I was arriving with my car, and the stones was falling. And then I drove up the driveway of his house, and we arrived there. We tried to open his bedroom. It was locked, and we broke in. And when we came inside, there was this strange ozone smell and a sour type of smell, you know, very strange.
 
 [00:14:17] Linda Moulton Howe (recording):  
 And you're saying sour like vinegar?
@@ -176,7 +176,7 @@ Yes.
 And you all stayed in that room until how long? I mean, and you could look up to the ceiling.
 
 [00:16:45] Felipe Castelo Branco (recording):  
-Yes, when you looked up the ceiling, that was the craziest because it was like a mirror image, you know. We're like, my God! We went through the ceiling and the roof. We're very very impressed. We stayed like for like half an hour taking photos, filming, and then we locked the room.
+Yes, when you looked up the ceiling, that was the craziest because it was like a mirror image, you know. We're like, my God! We went through the ceiling and the roof. We were very, very impressed. We stayed like for like half an hour taking photos, filming, and then we locked the room.
 
 [00:17:02] Art Bell:  
 It is a mirror image.
@@ -590,7 +590,7 @@ That's right.
 Yeah.
 
 [00:55:04] Sylvia Browne:  
-But I work with 320 doctors, and there's no doctor that I know that says that strep does that. You know, I mean, I got a letter from my grandkid's school and said that there's an open mouth. Well, I mean, come on. I mean, I've lived in this world a long time, and I remember back in the '70s that I started picking up things like fibromyalgia and lupus is on the rise.
+But I work with 320 doctors, and there's no doctor that I know that says that strep does that. You know, I mean, I got a letter from my grandkid's school and said that there's an hoof-and-mouth. Well, I mean, come on. I mean, I've lived in this world a long time, and I remember back in the '70s that I started picking up things like fibromyalgia and lupus is on the rise.
 
 [00:55:29] Art Bell:  
 Oh yes.
@@ -1760,7 +1760,7 @@ Yeah, but especially when the mother feels it,
 And still I know, but you're telling people what they want to hear. You're an expert in hypnosis. You haven't you ever been concerned, Sylvia, that you know about the things that you say yourself? I mean, I know that you feel them, and I know you believe them to be true, but don't you ever worry about all this yourself? Or are you so confident, so sure that you're right, so sure all of this is true?
 
 [02:17:10] Sylvia Browne:  
-Oh, so sure, down to the very essence of my soul, I couldn't live with myself. I don't think I would have lived all these years. I would eat myself alive with something, Art. I don't think you can not be true to yourself. You'd be a lunatic picking up tinfoil and string if you did that. You couldn't fool yourself like that.
+Oh, so sure, down to the very essence of my soul, I couldn't live with myself. I don't think I would have lived all these years. I would have eaten myself alive with something, Art. I don't think you can not be true to yourself. You'd be a lunatic picking up tinfoil and string if you did that. You couldn't fool yourself like that.
 
 [02:17:31] Art Bell:  
 I suppose you might be. West of the Rockies, you're on the air with Sylvia Browne. Hello. Hello. Yes. Yes. Go ahead, sir.

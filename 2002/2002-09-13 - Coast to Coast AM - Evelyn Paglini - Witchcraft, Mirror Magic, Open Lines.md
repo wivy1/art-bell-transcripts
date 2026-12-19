@@ -275,7 +275,7 @@ Well, you care what I think. What do you care what I think? I care what you thin
 There's uncertainty there. There's uncertainty. We know that the FBI was forbidden from pursuing bin Laden investigations just prior to 9/11. After the administration had been warned, they put together.
 
 [00:34:58] Art Bell:  
-Oh, give me a break. Give me a break. Goodbye. We, as a matter of fact, did attack one prior time in a prior administration. We attacked Afghanistan. We knew damn well what was going on over there. Not when they would hit exactly, but we knew what was going on over there, and we knew the extremists were had camps going, and that they wanted to kill us, and they proceeded to prove that. I'm not exactly sure where that conversation was going. He was trying to be real as anti-American as he could, but when pressed for the evidence, even the names, which he claims our own FBI, CIA, and entire government can't properly come up with, he didn't have any idea. Wasn't willing to say one of the two. East of the Rockies, you're on the air. Hello.
+Oh, give me a break. Give me a break. Goodbye. We, as a matter of fact, did attack one prior time in a prior administration. We attacked Afghanistan. We knew damn well what was going on over there. Not when they would hit exactly, but we knew what was going on over there, and we knew the extremists were had camps going, and that they wanted to kill us, and they proceeded to prove that. I'm not exactly sure where that conversation was going. He was trying to be real as anti-American as he could, but when pressed for the evidence, or even the names, which he claims our own FBI, CIA, and entire government can't properly come up with, he didn't have any idea. Wasn't willing to say one of the two. East of the Rockies, you're on the air. Hello.
 
 [00:35:47] Caller 6:  
 Good evening, Art.
@@ -1229,7 +1229,7 @@ Well, there's an interesting one. All these secret societies that exist, do many
 It is the glue that holds them together because it is ancient, proven mysteries. It is forces and techniques, beings and entities that you can call upon, and that you can use and manipulate. I always said that the goal, that the nectar of the gods is blood. The metal of the gods, blood.
 
 [01:37:58] Art Bell:  
-You know, I've always known, Evelyn, that you knew so much more than you've said on the radio during all the interviews that we've done. We've sort of taken steps into these areas and then sort of withdrawn from it. And you know, it's kind of like you're giving us little piece at a time. But my general overall impression is that you're into some pretty rough stuff from a witch's point of view.
+You know, I've always known, Evelyn, that you knew so much more than you've said on the radio during all the interviews that we've done. We've sort of taken steps into these areas and then sort of withdrawn from it. And you know, it's kind of like you're giving us a little piece at a time. But my general overall impression is that you're into some pretty rough stuff from a witch's point of view.
 
 [01:38:26] Evelyn Paglini:  
 Yes, I am, and you have gotten more out of me than anybody else has because I wanted to share this knowledge. I wanted to give the opportunity for people to, like I said, take it and own it themselves. But now this knowledge, knowledge owned.
