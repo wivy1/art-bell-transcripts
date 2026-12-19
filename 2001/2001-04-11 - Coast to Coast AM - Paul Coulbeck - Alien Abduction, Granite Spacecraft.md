@@ -2106,7 +2106,7 @@ Yes, but how many have we actually seen fly?
 I don't know. What is it we see flying now? Is that ours?
 
 [02:16:09] Art Bell:  
-You raise a very, very interesting and good point. I hadn't thought about that. East of the Rockies, you're on the air with Paul Coulbeck. Hi.
+Is it theirs? You raise a very, very interesting and good point. I hadn't thought about that. East of the Rockies, you're on the air with Paul Coulbeck. Hi.
 
 [02:16:16] Caller 6:  
 Good morning.
