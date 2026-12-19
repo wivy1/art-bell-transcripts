@@ -11,7 +11,7 @@ Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 ea
 It is. Good morning, everybody. I'm Art Bell from the High Desert to the Nation. This is Coast to Coast AM. The granddaddy of ham radio coming up, the irrepressible Wayne Green. We'll tell you all about him in just a moment.
 
 [00:01:04] Art Bell:  
-All the way from New Hampshire, getting up early, the great grandfather of ham radio, a man who probably sent the first signals with sparks, a man who has been a supporter and honorary member of the American Radio Relay League Board of Directors nearly since day one, owner and publisher of QST magazine. It's Wayne Green.
+All the way from New Hampshire, getting up early, the great grandfather of ham radio, a man who probably sent the first signals with sparks, a man who has been a supporter and honorary member of the Amateur Radio Relay League Board of Directors nearly since day one, owner and publisher of QST magazine. It's Wayne Green.
 
 [00:01:32] Wayne Green:  
 QST? What's that?
@@ -53,7 +53,7 @@ They had a mimeograph machine. So I started Amateur Radio Frontiers, a little ne
 Right.
 
 [00:03:13] Wayne Green:  
-And then in 1955, I got the editor of CQ, who hated the publisher, a better job as the editor of Popular Electronics. And that left CQ without an editor, and I hadn't any thought of that. But pretty soon, I had a call from the publisher asking if I wanted to be editor. So on January 5th, 1955, I became editor of CQ, five years later, I got fired because they owed me over a year's salary. And
+And then in 1955, I got the editor of CQ, who hated the publisher, a better job as the editor of Popular Electronics. And that left CQ without an editor, and I hadn't any thought of that. But pretty soon, I had a call from the publisher asking if I wanted to be editor. So on January 5th, 1955, I became editor of CQ, and five years later, I got fired because they owed me over a year's salary. And
 
 [00:03:53] Wayne Green:  
 So I looked around and went to work for a an advertising agency for a while and didn't like that at all. And decided, oh heck, I'll start my own magazine. So I sold all of the toys that I could.
@@ -74,11 +74,15 @@ And an airplane and a boat. And got enough money together to put out the first i
 So you you did a big roll of the dice.
 
 [00:04:26] Wayne Green:  
-That's right. Well, you know, entrepreneurs do that. anyway, that got me started, and I felt that there was a need for a ham magazine, particularly centered around building things at home and building your own equipment. And it turned out I was
+That's right. Well, you know, entrepreneurs do that.
+
+[00:04:29] Art Bell:  
+Yep.
+
+[00:04:29] Wayne Green:  
+So, anyway, that got me started, and I felt that there was a need for a ham magazine, particularly centered around building things at home and building your own equipment. And it turned out I was right.
 
 [00:04:44] Art Bell:  
-Right.
-
 Oh, all right. What I guess I would like to do, because we have an audience made up mostly of non-hams...
 
 [00:04:51] Wayne Green:  
@@ -202,7 +206,7 @@ So it is just endless opportunities to have fun and and adventure.
 It is fun, isn't it?
 
 [00:09:19] Wayne Green:  
-And I've had a lot of adventures as a result of my interest in amateur radio. It also is the key to success in this life because I think there's any argument that the world is becoming more and more high tech. And amateur radio provides a youngster with the opportunity to get into high tech and to enjoy it and have fun at the same time as learning that are going to be of enormous value as far as a career is concerned.
+And I've had a lot of adventures as a result of my interest in amateur radio. It also is the key to success in this life because I think there's any argument that the world is becoming more and more high tech. And amateur radio provides a youngster with the opportunity to get into high tech and to enjoy it and have fun at the same time as learning things that are going to be of enormous value as far as a career is concerned.
 
 [00:09:50] Art Bell:  
 No, I'll tell you something, Wayne. And this, I bet, is not discussed too frequently. But amateur radio is is kind of an old boys club, and there's a lot of networking that goes on. And I can tell you, in my career, Wayne, I know for a fact that I've received a number of jobs because I was a ham.
@@ -289,7 +293,7 @@ Some people love it.
 CW came very easily to me. Very easily, but I hated it. It was slow, plotting. I'm a person of words. I like to get them out, and sitting there doing it. Even at twenty, I can still do twenty words a minute, but I hate it.
 
 [00:14:20] Wayne Green:  
-Well, I have never been a fan of Morse code either, but for a different reason. I unfortunately have a bent gene or something, which makes it so that I really hate taking orders. The Navy and I had some arguments over that, but because it is mandatory for having most of the ham licenses, I just automatically rebelled against it. And yes, it was easy for me to learn the code. I had no problem with it. Matter of fact, when I was in the Boy Scouts, I had to know the code for a Boy Scout meeting, and so as I was getting dressed to go, I learned it, and I don't think it took me twenty minutes to learn the code enough to be able to use it.
+Well, I have never been a fan of Morse code either, but for a different reason. I unfortunately have a bent gene or something, which makes it so that I really hate taking orders. The Navy and I had some arguments over that, but because it is mandatory for having most of the ham licenses, I just automatically rebelled against it. And yes, it was easy for me to learn the code. I had no problem with it. As a matter of fact, when I was in the Boy Scouts, I had to know the code for a Boy Scout meeting, and so as I was getting dressed to go, I learned it, and I don't think it took me twenty minutes to learn the code enough to be able to use it.
 
 [00:15:05] Art Bell:  
 We're going to get a lot of static here. There's a lot of old timers who, you know, to them, CW is a religion. CW means code.
@@ -307,7 +311,7 @@ I have been championing dropping the code as a an obstacle to getting a ham lice
 Wow, you must have been really unpopular then.
 
 [00:15:44] Wayne Green:  
-Well, never stopped me.
+Well, that's never stopped me.
 
 [00:15:47] Art Bell:  
 No, it hasn't. And anybody who's read your editorials in 73 for years knows that you've got a bent gene.
@@ -325,13 +329,13 @@ Fiddlesticks. Yeah, and I'm being polite.
 All right. Thank you.
 
 [00:16:35] Wayne Green:  
-When you go to any one of the ham flea markets, you see wonderful equipment for very inexpensive. As a matter of fact, you can get your first ham rig for you know under two hundred dollars. That is. And have a little handie-talkie and start getting on the repeaters and talking. And a used, an old used transceiver and one that was built twenty, thirty years ago is just as good as those today, as far as the signals are concerned and the way they operate. So, they don't cost much at all for used transmitter and receiver.
+When you go to any one of the ham flea markets, you see wonderful equipment for very inexpensive. As a matter of fact, you can get your first ham rig for you know under two hundred dollars. That is. And have a little handie-talkie and start getting on the repeaters and talking. And a used, an old used transceiver and one that was built twenty, thirty years ago is just as good as those today, as far as the signals are concerned and the way they operate. So, they don't cost much at all for a used transmitter or receiver.
 
 [00:17:10] Art Bell:  
 All right. Another question people will say is, all right, no-code license. All right. So how much study, how much work do I have to put into getting a license to get on the air so I can talk?
 
 [00:17:21] Wayne Green:  
-Well, we have question and answer manuals which solve that problem, and we have, unfortunately, I guess, a lot of hams who just memorize the manual and answer the questions, and they're fairly simple. You have to be able to answer questions on Ohm's law and a few simple things that they. I don't know if they do now, but they used to teach most of the scientific part of it in high school, and so the first licenses are very simple to get. You have to know the rules and regulations and have a little background on that, have some idea of what the frequencies are the ham bands and so forth, but it's nothing that a person shouldn't be able to learn in about oh two or three days.
+Well, we have question and answer manuals which solve that problem, and we have, unfortunately, I guess, a lot of hams who just memorized the manual and answered the questions, and they're fairly simple. You have to be able to answer questions on Ohm's law and a few simple things that they. I don't know if they do now, but they used to teach most of the scientific part of it in high school, and so the first licenses are very simple to get. You have to know the rules and regulations and have a little background on that, have some idea of what the frequencies are the ham bands and so forth, but it's nothing that a person shouldn't be able to learn in about oh two or three days.
 
 [00:18:07] Art Bell:  
 Okay, some of the old timers will say, you know where that's leading us? It's leading us right down into the same path as the CBers, and ham radio will end up being nothing but a big CB band. I know,
@@ -352,7 +356,7 @@ It is true. Wayne, hold that thought for a moment. We've got a break here at the
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
 
 [00:21:08] Art Bell:  
-Wayne Green, publisher of 73 magazine, not QST. Boy, that was mean. Is my guest, and he's kind of a wild man. We'll get back to him in just moment. In just a moment, you'll understand how truly cruel I was to Wayne with that open that I gave him, that introduction I gave him, because I want to ask him, Wayne, what are the current classes of ham licenses that you can get?
+Wayne Green, publisher of 73 magazine, not QST. Boy, that was mean. Is my guest, and he's kind of a wild man. We'll get back to him in just a moment. In just a moment, you'll understand how truly cruel I was to Wayne with that open that I gave him, that introduction I gave him, because I want to ask him, Wayne, what are the current classes of ham licenses that you can get?
 
 [00:21:39] Wayne Green:  
 Well, we start off with the novice license, which is dirt simple to get, and the technician license, and that is a no-code license. The novice license requires you to be able to demonstrate that you can copy code at five words a minute, which is about so pathetically slow.
@@ -433,7 +437,7 @@ Is extra class, which requires a 20-word-a-minute code test and another even tou
 And that's the top.
 
 [00:26:06] Wayne Green:  
-And that's the top. That doesn't gain you very much over the advanced. There's just a few little slivers of frequency that you can get. mostly a matter of ego, more than actually getting more frequencies to use.
+And that's the top. That doesn't gain you very much over the advanced. There's just a few little slivers of frequency that you can get. It's mostly a matter of ego, more than actually getting more frequencies to use.
 
 [00:26:20] Art Bell:  
 Right, and for those who think I've got a crushing ego, and there are many out there, I only have an advanced.
@@ -442,13 +446,13 @@ Right, and for those who think I've got a crushing ego, and there are many out t
 Well, that's what I have.
 
 [00:26:26] Art Bell:  
-Always it. Okay. Now, the reason I led you through all this is because way back when, when I spent all my years on the island of Okinawa operating as KR6BK, I came home. Finally, decided I had to come home to the United States if I wanted my career to proceed, and so I did. And when I got back here, I found out that the ARRL, or the American Radio Relay League, which is the I guess the largest organization that represents hams, they say.
+Oh, is it? Okay. Now, the reason I led you through all this is because way back when, when I spent all my years on the island of Okinawa operating as KR6BK, I came home. Finally, decided I had to come home to the United States if I wanted my career to proceed, and so I did. And when I got back here, I found out that the ARRL, or the Amateur Radio Relay League, which is the I guess the largest organization that represents hams, they say.
 
 [00:26:54] Wayne Green:  
 Oh, by far,
 
 [00:26:55] Art Bell:  
-Yeah. Yeah, sure. Had gone along with the Federal Communications Commission, or even convince them-I'm not sure which way-to take my privileges as a general class ham and reduce them and create new classes of license. I was so angry. I was so angry, Wayne, when I came back that I used to go on twenty meters and do broadcast anti-ARRL broadcasts. I was so angry at the league, and I remain angry. Dropped my membership, and I'm still angry about that to this day. I mean, I would go make broadcasts on twenty meters. I was so
+Yeah. Yeah, sure. Had gone along with the Federal Communications Commission, or even convinced them-I'm not sure which way-to take my privileges as a general class ham and reduce them and create new classes of license. I was so angry. I was so angry, Wayne, when I came back that I used to go on twenty meters and do broadcast anti-ARRL broadcasts. I was so angry at the league, and I remain angry. Dropped my membership, and I'm still angry about that to this day. I mean, I would go make broadcasts on twenty meters. I was so
 
 [00:27:34] Wayne Green:  
 Well. That was the greatest catastrophe in the history of amateur radio, and it's interesting how it came about. They had one of the board of directors. by the name of Mort Kahn W2KR and he was a multi millionaire as a result of having sold his transmitting manufacturing company to Otis Elevator and so he sat on his yacht out in Long Island Sound and became the Hudson Division director from that position he got the the general manager of ARRL fired and right
@@ -511,7 +515,7 @@ And so forth. So I fought that for a long time, and but we opened up. We made it
 Right?
 
 [00:32:13] Wayne Green:  
-And so forth and so on. By the way, you were mentioning things about bad operating and so forth, and I just started talk about the Japanese. About ninety percent of their licensees over there are no code licensee, and they're allowed on all bands with ten watts of power.
+And so forth and so on. By the way, you were mentioning things about bad operating and so forth, and I just started to talk about the Japanese. About ninety percent of their licensees over there are no code licensees, and they're allowed on all bands with ten watts of power.
 
 [00:32:31] Art Bell:  
 Right.
@@ -520,7 +524,7 @@ Right.
 And when I operate from some strange place, you know, like oh, anywhere over in the in the Pacific area, from Sabah or Brunei or Sarawak, Thailand, and things like that, I am inundated by thousands of these Japanese amateurs, and they are very good operators. They are the best ham operators in the world.
 
 [00:32:56] Art Bell:  
-All right. If Wayne Green was the dictator, and you'd make good one, by the way, of ham radio. And you could either loosen or tighten or change regulations with regard to licensing here in this country. How would you do it?
+All right. If Wayne Green was the dictator, and you'd make a good one, by the way, of ham radio. And you could either loosen or tighten or change regulations with regard to licensing here in this country. How would you do it?
 
 [00:33:12] Wayne Green:  
 Well, first thing I do, of course, is get rid of the Morse code as an obstacle to getting a license.
@@ -547,7 +551,7 @@ Oh, sure, but I was used to that. Back, we had this disaster in 1963 called ince
 So you can use a little handheld kind of radio and transmit a long distance.
 
 [00:35:10] Wayne Green:  
-Instead of being able to talk maybe a half a mile or so, all of a sudden could talk a hundred or two hundred miles,
+That's right. A handheld, instead of being able to talk maybe a half a mile or so, all of a sudden could talk a hundred or two hundred miles,
 
 [00:35:16] Art Bell:  
 Right?
@@ -565,7 +569,7 @@ And because it was so much fun, I loved it. Back in 1970, I was skiing on mounta
 But then I remember a lot of articles began to sneak sneak into 73 about computers.
 
 [00:37:41] Wayne Green:  
-Oh, hundreds of.
+Oh, hundreds of them.
 
 [00:37:42] Art Bell:  
 That's right, and you started to take the heat again. You must really enjoy the hot seat.
@@ -589,7 +593,7 @@ Have you tried slow scan?
 Oh, years ago the old Robot 400. Sure. Oh sure. Years ago.
 
 [00:38:43] Wayne Green:  
-No, I had a lot of fun with that. A little story. When I got word that King Hussein had gotten a ham radio set for Christmas back in 1970, I sent him saying, "Hey, you need somebody to show you how to use that, don't you?"
+No, I had a lot of fun with that. A little story. When I got word that King Hussein had gotten a ham radio set for Christmas back in 1970, I sent him a telegram saying, "Hey, you need somebody to show you how to use that, don't you?"
 
 [00:39:04] Art Bell:  
 Did did you really?
@@ -625,7 +629,7 @@ Back now to Wayne Green, editor of 73 magazine, general rebellious type of guy, 
 Major troublemaker.
 
 [00:41:42] Art Bell:  
-Yeah, major troublemaker. That's you. All right, so there you were with King Hussein telling me ought to train his young people to be technical.
+Yeah, major troublemaker. That's you. All right, so there you were with King Hussein telling him he ought to train his young people to be technical.
 
 [00:41:49] Wayne Green:  
 Well, he got the government around the table, and I explained the benefit to the country of doing this, and how it would provide them with high tech career youngsters, which would save them an awful lot of money, because we are entering into an age of communications and electronics. So they bought it, and the result was that they asked me to write rules and regulations for them so that they could have an amateur radio service, and I did that. And I got out of there just before the big revolution when they when the Palestinians tried to kill the King Hussein.
@@ -637,7 +641,7 @@ Yes,
 And tried to take over the country. So in the midst of all that, he was busy setting up amateur radio stations in all of the schools in Jordan. So in 1973, three years later, I was operating slow-scan television and talking to a chap in Athens on slow scan, and we were swapping pictures of each other and our family and our hand stations and so forth.
 
 [00:42:53] Art Bell:  
-Audience needs to understand slow scan means you can send actually by radio a still photograph these days in color from right here in my house. I could transmit one to a guy in Japan, and he'd see a picture of me in good detailed color printout on his screen. That's called slow scan.
+Audience needs to understand slow scan means you can send actually by radio a still photograph these days in color from right here in my house. I could transmit one to a guy in Japan, and he'd see a picture of me in a good detailed color printout on his screen. That's called slow scan.
 
 [00:43:12] Wayne Green:  
 Right, because it takes several seconds to send the picture over the narrow band that we have available for amateur radio.
@@ -652,7 +656,7 @@ So all of a sudden the voice broke in. W2NSD, this is Juliet Yankee One, and it 
 Right.
 
 [00:43:28] Wayne Green:  
-He he said he was going to be in Washington few days and would like to meet me, so I went down to Washington and met him at Blair House, and he handed me an envelope with two first class round trip tickets for me and my wife to go to Jordan. He says, "I want you to come over and see what you've done." So we went over, and I met over 400 licensed amateurs, all of them in their teens.
+He he said he was going to be in Washington in a few days and would like to meet me, so I went down to Washington and met him at Blair House, and he handed me an envelope with two first class round trip tickets for me and my wife to go to Jordan. He says, "I want you to come over and see what you've done." So we went over, and I met over 400 licensed amateurs, all of them in their teens.
 
 [00:43:54] Art Bell:  
 Wow!
@@ -664,13 +668,13 @@ As I went from he had a driver, the fellow who had been teaching all of these pe
 Wow!
 
 [00:44:38] Wayne Green:  
-So it transformed Jordan from a an agricultural or helped I should say from an agricultural country with shepherds and and so forth into a high tech country.
+So it transformed Jordan from a an agricultural country, or helped, I should say, from an agricultural country with shepherds and and so forth into a high tech country.
 
 [00:44:53] Art Bell:  
 Actually, it's done that for America and every other country around the world.
 
 [00:44:56] Wayne Green:  
-Well, we could do a lot more. I've been plugging to the fundamentals of electronics and electricity taught in all of our public schools, and I'd like to see an eight-year course from grades five through twelve teaching this.
+Well, we could do a lot more. I've been plugging to have the fundamentals of electronics and electricity taught in all of our public schools, and I'd like to see an eight-year course from grades five through twelve teaching this.
 
 [00:45:15] Art Bell:  
 Why are we Why are we not doing it, Wayne?
@@ -759,13 +763,13 @@ What happened to us in every field that you can think of? In electronics, we inv
 That's right.
 
 [00:50:57] Wayne Green:  
-So what's wrong with us? Well. another half hour. But I mean, I have proposed solutions. Now, I mentioned that I was a member of the Economic Development Commission in New Hampshire,
+So what's wrong with us? Well, that's another half hour. But I mean, I have proposed solutions. Now, I mentioned that I was a member of the Economic Development Commission in New Hampshire,
 
 [00:51:11] Art Bell:  
 Right?
 
 [00:51:11] Wayne Green:  
-At the request of the governor, and I told him at the time, said, "If you point me to this commission, I'm going to raise help." And he said, "Well, that's why I'm appointing you." So, the result of it was that I looked into each of these situations-the healthcare, the education, and so forth, and so on-and wrote a series of papers saying, "Well, now here is what I found." And I had-we held hearings by the dozens and dozens. Here's what I found, and here are some proposed solutions to these.
+At the request of the governor, and I told him at the time, I said, "If you point me to this commission, I'm going to raise help." And he said, "Well, that's why I'm appointing you." So, the result of it was that I looked into each of these situations-the healthcare, the education, and so forth, and so on-and wrote a series of papers saying, "Well, now here is what I found." And I had-we held hearings by the dozens and dozens. Here's what I found, and here are some proposed solutions to these.
 
 [00:51:39] Wayne Green:  
 And of course, nobody-I couldn't get people to even read the papers. The legislature. I'd sent them out to the legislature and the governor, and I'd say, "Well, now, did you read this?" Well, I haven't had time to read that yet. And so I finally got fed up and put all of my reports together and published them as a book. And I've been distributing that to anybody that wants to find out that there are some simple, inexpensive solutions to virtually all of our major problems in this country. And I call the book " We the People Declare War on Our Lousy Government." So there is a way to make Congress honest and stop being a bunch of crooks. There is a way to have the bureaus pare themselves down, and for any bureau in the country, any federal or state bureau, to cut itself in half within three years and do it cooperatively and enthusiastically,
@@ -806,7 +810,7 @@ And it required a different kind of studio.
 Absolutely.
 
 [00:55:30] Wayne Green:  
-So I built my own, and pretty soon we're making recordings and doing recordings for independent record companies, and we we manufactured them for over a thousand different companies.
+So I built my own, and pretty soon was making recordings and doing recordings for independent record companies, and we we manufactured them for over a thousand different companies.
 
 [00:55:41] Art Bell:  
 Wow!
@@ -1158,13 +1162,13 @@ Yeah, obviously. I that's right. Absolutely right.
 Obviously, you see, unfortunately, this is self-sustaining because the school system makes it so that we do not have the adventures, the guts to go out and make the changes that need to be changed.
 
 [01:18:13] Art Bell:  
-All right, hold right there. Where's the top of the hour? We'll be right back. Relax.
+All right, hold it right there. Where's the top of the hour? We'll be right back. Relax.
 
 [01:18:44] Ross Mitchell (recording):  
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:19:06] Art Bell:  
-It is that. I'm Art Bell. My guest is Wayne Green, editor in chief of 73 magazine and a lot more magazines and periodicals and general entrepreneur, an out front guy, years ahead of his time. The kind of guy I like to have as a guest. Yeah, he's a rebel. I, I want to devote this hour to moving through as many questions as we can, and I've got some faxes here for you. Are you there? oh. Ooh, Wayne's not there. Ah well, the phone company. I didn't do it. The phone company did it to me. Well, let's see. How can we cure this? There is where there's a will, there's a way. Wayne Green, are you there? Hello. No, wait a minute. Hold on. Let me put you over here. Wayne, are you there?
+It is that. I'm Art Bell. My guest is Wayne Green, editor in chief of 73 magazine and a lot more magazines and periodicals and general entrepreneur, an out front guy, years ahead of his time. The kind of guy I like to have as a guest. Yeah, he's a rebel. I, I want to devote this hour to moving through as many questions as we can, and I've got some faxes here for you. Are you there? Uh-oh. Ooh, Wayne's not there. Ah well, the phone company. I didn't do it. The phone company did it to me. Well, let's see. How can we cure this? There is where there's a will, there's a way. Wayne Green, are you there? Hello. No, wait a minute. Hold on. Let me put you over here. Wayne, are you there?
 
 [01:20:17] Caller 2 (John):  
 Hi, Art.
@@ -1176,10 +1180,10 @@ Oh, good. I'm sorry. The the good old fashioned phone company. Thank you very mu
 Indeed.
 
 [01:20:24] Art Bell:  
-They did us in. Well, that that's not the first time it's ever happened to me. Suddenly, it's a weird thing, Wayne. Have you ever noticed that lately something's been going on with the phone company, and I've been getting an awful lot of I'm sorry, all circuits are busy, type of thing. Very hard to dial out. Maybe it's just a local phenomenon. I I don't know, but it's been deteriorating. What I what I was saying is I want to move through in this hour a bunch of quick questions. Somebody sent me an urgent fax to you. Did you mention the book Kinship with All Life when you were talking about communication with animals. This is something this poor person has been looking for all their life. Is that the title of your book?
+They did us in. Well, that that's not the first time it's ever happened to me. Suddenly, it's a weird thing, Wayne. Have you ever noticed that lately something's been going on with the phone company, and I've been getting an awful lot of I'm sorry, all circuits are busy, type of thing. Very hard to dial out. Maybe it's just a local phenomenon. I I don't know, but it's been deteriorating. What I what I was saying is I want to move through in this hour a bunch of quick questions. Somebody sent me an urgent fax to you. Did you mention the book Kinship with All Life when you were talking about communication with animals? This is something this poor person has been looking for all their life. Is that the title of your book?
 
 [01:21:07] Caller 2 (John):  
-Art, I like to say something to you.
+Art, I'd like to say something to you.
 
 [01:21:10] Art Bell:  
 Okay.
@@ -1223,11 +1227,11 @@ So, in other words, it's not easy.
 [01:22:27] Wayne Green:  
 No, it's by Boone, B, double O, N, E is the fellow's name that wrote it.
 
-[01:22:36] Art Bell:  
-So I'm.
+[01:22:34] Art Bell:  
+Hmm.
 
-[01:22:37] Wayne Green:  
-I can give you. I can even give an ISBN number if you if you want it.
+[01:22:35] Wayne Green:  
+So I'm- I can give you. I can even give an ISBN number if you if you want it.
 
 [01:22:41] Art Bell:  
 Sure.
@@ -1245,7 +1249,7 @@ And let's see.
 That's that's a good title. Books you're crazy if you don't read. Be a good title for a list.
 
 [01:22:59] Wayne Green:  
-It takes me a little time because I've got 49 books here, and I just I just ran into a review of the 50th.
+Well, it takes me a little time because I've got 49 books here, and I just I just ran into a review of the 50th.
 
 [01:23:05] Art Bell:  
 Okay. Kinship with All Life is the name of the book.
@@ -1269,7 +1273,7 @@ Yep.
 Got it.
 
 [01:23:33] Wayne Green:  
-And that's by J. Allen Boone, published by Harper in nineteen fifty four. A $10 book and worth $100.
+And that's by J. Allen Boone, published by Harper in 1954. It's a $10 book and worth $100.
 
 [01:23:41] Art Bell:  
 Do you think? Do you think that it would still be available through Harper?
@@ -1344,7 +1348,7 @@ All right, and the order number I'll give it again for you, Wayne. It's 1-800-27
 Right.
 
 [01:26:43] Art Bell:  
-That's pretty good number. Seventy three, seventy three.
+That's a pretty good number. Seventy three, seventy three.
 
 [01:26:45] Wayne Green:  
 Isn't that an accident?
@@ -1353,7 +1357,7 @@ Isn't that an accident?
 I bet you had to work to get that one. All right. The million people want to talk to you, Wayne. It's a rare opportunity for them. So east of the Rockies, you're on the air with Wayne Green. Where are you calling from, please?
 
 [01:26:57] Caller 3 (Sam):  
-This is Sam calling from Austin, Texas. KFON.
+Yes, this is Sam calling from Austin, Texas. KFON.
 
 [01:27:00] Art Bell:  
 Hi there.
@@ -1554,7 +1558,7 @@ This is Lucky.
 Okay, you got a question?
 
 [01:34:25] Caller 7 (Lucky):  
-Is it possible to convert a a halfway decent ham radio.
+Is it possible to convert a CB to a halfway decent ham radio?
 
 [01:34:33] Wayne Green:  
 Yeah. Oh sure, I've run hundreds of articles on how to do that, hundreds of them.
@@ -1584,10 +1588,10 @@ Now here again, Art Bell.
 Okay, here we go again. In just a moment, Wayne Green, editor-in-chief of 73 magazine, and so much more.
 
 [01:36:04] Wayne Green:  
-I think
+I think so.
 
 [01:36:06] Art Bell:  
-So. Good. We've only got about twenty minutes. It's the stretch run, but again, a lot of people want to talk to you. You're a popular guy.
+Good. We've only got about twenty minutes. It's the stretch run, but again, a lot of people want to talk to you. You're a popular guy.
 
 [01:36:13] Wayne Green:  
 Well, I'm into an awful lot of different things.
@@ -1614,7 +1618,7 @@ Well, I've been running radio equipment for probably thirty years. I run a Colli
 Well, yeah, I can. I think Wayne can too. And we did at the beginning of the program. Wayne and I do seem to agree. The airwaves are free, yes, but we don't want them to be anarchy, or they will not be of use to anybody. So there is the FCC and other equivalent organizations around the world that try and bring some order. I mean, if you want to know what anarchy is, listen to the CB band. Would you agree with that, Wayne?
 
 [01:37:22] Wayne Green:  
-Oh, absolutely. No, we do have to have some control over things. It is a scarce and you just can't say, "Oh, okay, everybody do everything they want," because then a few people will hog it.
+Oh, absolutely. No, we do have to have some control over things. It is a scarce resource, and you just can't say, "Oh, okay, everybody do anything they want," because then a few people will hog it.
 
 [01:37:55] Art Bell:  
 East of the Rockies, you're on the air with Wayne Green. Where are you calling from, please?
@@ -1626,7 +1630,7 @@ I'm calling from Northern Alberta.
 Alberta, Canada. All right.
 
 [01:38:02] Wayne Green:  
-Hi there, Alberta. I was in Edmonton recently. Wonderful area up there.
+Hi there, Alberta. I was up in Edmonton recently. Wonderful area up there.
 
 [01:38:08] Art Bell:  
 Turn your sir, turn your turn your radio off.
@@ -1695,7 +1699,7 @@ Well, I was looking for the address for W6 Oscar Bravo Bravo, and I couldn't fin
 That's me.
 
 [01:41:02] Caller 10 (Dave):  
-Why do Why do you think some hams don't want to reveal their addresses for QSL reports? That's that's
+Why do Why do you think some hams don't want to reveal their addresses for QSL reports and such? That's that's
 
 [01:41:09] Caller 10 (Dave):  
 Arisphone address.
@@ -1881,7 +1885,7 @@ All right, Wildcard Line, you're on the air with Wayne Green. Hi.
 Hi, Wayne. Just I'd like to mention a call to you, K6MYC. You familiar with that call?
 
 [01:49:08] Wayne Green:  
-Sure.
+Oh, sure.
 
 [01:49:09] Caller 17:  
 Well, I'm his XYL.
@@ -1980,7 +1984,7 @@ Denver. All right. Do you have a question?
 Yes, I want to ask him if there's some kind of block you can put on for a ham radio because my neighbor has one and I can't use my phones or TVs or nothing.
 
 [01:50:51] Art Bell:  
-All right. So interference question one and one.
+All right. So, interference question 101.
 
 [01:50:54] Wayne Green:  
 Yeah, that's very simple. There are filters that can go on your equipment. Now the trouble is not his; It's because your equipment is not designed to be operated near any kind of a radio transmitter. And get together with a ham, and he will help you find the filters that you need to put on each of your things that are being interfered with. But all that interference can be cleared completely.
@@ -1989,7 +1993,7 @@ Yeah, that's very simple. There are filters that can go on your equipment. Now t
 All right, there you are. So it doesn't have to be war. West of the Rockies, you're on the air with Wayne Green, and not a lot of time.
 
 [01:51:25] Caller 19 (Rick):  
-Yes, this is Rick from Seattle, Washington, and I've got the classic dumb question: What is the significance of 73 in his magazine?
+Yes, this is Rick from Seattle, Washington, and I've got the classic dumb question: What is the significance of 73 in this magazine?
 
 [01:51:33] Wayne Green:  
 Okay, 73 has to do with the first landline operators out west, the Morse code operators on the landlines, and the gun that opened the West was the Winchester 73. So they signed their messages, "I will you my 73" at the end, and so when the first hams got started, they continued on with that and just headed 73. Makes sense.
@@ -2034,10 +2038,10 @@ Yeah, I was wondering what are the penalties for broadcasting without a license.
 Well, that's a very a very complex situation. We've got a fellow out in California that has been broadcasting without a license and been fighting the FCC in court. They have a a a rule which says that it costs you five hundred dollars, I believe, a day for doing that. But this fellow has been successfully fighting the FCC on that, so we'll see what happens.
 
 [01:52:59] Art Bell:  
-Well, wouldn't it lead if if he should win ultimately? And I know he's had some victories in lower courts. I know you're talking about, and it would lead it would lead certainly to anarchy, wouldn't it, Wayne? It
+Well, wouldn't it lead if if he should win ultimately? And I know he's had some victories in lower courts. I know what you're talking about, and it would lead it would lead certainly to anarchy, wouldn't it, Wayne? It
 
 [01:53:13] Wayne Green:  
-Could, although in some countries have the FM bands open for that sort of thing, and it has not been a major problem as yet.
+Could, although in some countries they have the FM bands open for that sort of thing, and it has not been a major problem as yet.
 
 [01:53:21] Art Bell:  
 Well, those wouldn't be countries with 260 million people, though.
@@ -2046,7 +2050,7 @@ Well, those wouldn't be countries with 260 million people, though.
 No, countries like Sweden with you know 20 million.
 
 [01:53:29] Art Bell:  
-A big difference, Wayne. It has been a pleasure. We've got to have you back. Was very.
+A big difference, Wayne. It has been a pleasure. We've got to have you back. It was a very-
 
 [01:53:36] Wayne Green:  
 Next time, I'll give my fax number.
