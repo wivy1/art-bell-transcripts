@@ -1903,7 +1903,13 @@ An hour? Hours? I've got two hours left, Willie, and I've got nothing but time o
 Not like if I if I'm not you know if you got somebody coming in or something, I don't want to hog the whole show. But I'm having fun.
 
 [01:36:33] Art Bell:  
-If you're having fun, then let's keep going. All right. All right. Willie Nelson is my guest, and we'll just keep going. How about that? This is CBC. Don't hang up, Willie.
+If you're having fun, then let's keep going.
+
+[01:36:36] Willie Nelson:  
+All right.
+
+[01:36:36] Art Bell:  
+All right. Willie Nelson is my guest, and we'll just keep going. How about that? This is CBC. Don't hang up, Willie.
 
 [01:36:44] Caller 17:  
 From that time, a few including you and I was wondering if you have any that you're willing to tell on the air.
@@ -2027,7 +2033,13 @@ Go. you you think that you think that you've been around long enough so that you
 Oh, I I probably I probably was, because I you know I really still think that way a lot.
 
 [01:42:53] Art Bell:  
-Well, it you know when I see you in those kind of parts, it seems like it's really natural for you. Yeah. Feels that way to you when you're doing it?
+Well, it you know when I see you in those kind of parts, it seems like it's really natural for you.
+
+[01:43:01] Willie Nelson:  
+Yeah.
+
+[01:43:01] Art Bell:  
+Feels that way to you when you're doing it?
 
 [01:43:03] Willie Nelson:  
 Yeah, yeah. It's really not a lot of acting involved when in those kind of parts, really.

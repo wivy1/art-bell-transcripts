@@ -1894,7 +1894,13 @@ You guys keep dumping that that toxic waste. Just keep putting it in the rivers.
 So funny if you meet up on one of these things in the middle of the night. Chupacabras in Florida. East of the Rockies, you're on the air. Good morning.
 
 [02:09:12] Caller 19 (Kane):  
-Hi, I'm Kane from Minneapolis. Yes, sir. You've been looking for a witch.
+Hi, I'm Kane from Minneapolis.
+
+[02:09:14] Art Bell:  
+Yes, sir.
+
+[02:09:14] Caller 19 (Kane):  
+You've been looking for a witch.
 
 [02:09:17] Art Bell:  
 Yes.

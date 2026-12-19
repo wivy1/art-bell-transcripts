@@ -377,7 +377,13 @@ Well, I've never seen anything.
 The more, well, I'm talking about the nitty gritty details. The more I'm scouring the web and finding the reports of this professional and that professional and that institute and this institute, every single posting, every single says that Hale is one in a million. It's bigger and brighter and has got more stuff going on. In other words, I've almost used the term comet. It's like if you wanted to see all the pieces of Tom's model assembled in one humongous, gorgeous object designed to be observed and to be learned from, you couldn't do better than Hale-Bopp. And
 
 [00:37:25] Art Bell:  
-So, in your estimation, whatever the risk was, you thought it was fairly minimal compared to the possible rewards of taking a five minute look in Earth's shadow of helping at the risk, in your opinion. And here now we have an agency refusing to take those kind of risks. A good assessment. That's right. All right, gentlemen, stand by. We'll be right back. Top of the hour. This is the CBC Radio Network.
+So, in your estimation, whatever the risk was, you thought it was fairly minimal compared to the possible rewards of taking a five minute look in Earth's shadow of helping at the risk, in your opinion. And here now we have an agency refusing to take those kind of risks. A good assessment? 
+
+[00:37:44] Richard C. Hoagland:  
+That's right.
+
+[00:37:45] Art Bell:  
+All right, gentlemen, stand by. We'll be right back. Top of the hour. This is the CBC Radio Network.
 
 [00:38:01] Ross Mitchell (recording):  
 First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again.
@@ -450,7 +456,13 @@ Yes.
 As opposed to cameras designed by Mike Malin, and that when they were designed by NASA, it was one set of rules, and now that they're designed by individual investigators and built by grad students, there's no way of saying slave labor. You know that the rules have changed. In fact, from the beginning, and I I know about this because I was asked by Goddard to do a history of the orbiting astronomical observatory program from beginning to end, back in the early to mid 60s when it was the honest agency that we keep talking about. And even then, from the contracts I saw and from the other examples that I had to go and compare the OAO experience against, what NASA would do is it would it would basically put out what's called an RFP, a request for proposal, and then scientists around the country at various universities or various laboratories, government labs or NASA center would write up their best
 
 [00:47:18] Richard C. Hoagland:  
-Shot. Would basically give it their best shot and say, I got this neat idea. I want to measure so and so, and this is how I'm going to do it. And this is the results I expect. And this is how much it will cost, et cetera, et cetera. And then NASA would vet these. They would take them in. They'd review them with a committee, a peer review committee, and they would pick scientists A, B, C, and D, and they would designate those guys as the PIs, having nothing to do with Colombo, but being the principal investigator.
+Shot. Would basically give it their best shot and say, I got this neat idea. I want to measure so and so. 
+
+[00:47:22] Art Bell:  
+Right.
+
+[00:47:23] Richard C. Hoagland:  
+And this is how I'm going to do it. And this is the results I expect. And this is how much it will cost, et cetera, et cetera. And then NASA would vet these. They would take them in. They'd review them with a committee, a peer review committee, and they would pick scientists A, B, C, and D, and they would designate those guys as the PIs, having nothing to do with Colombo, but being the principal investigator.
 
 [00:47:43] Art Bell:  
 Right.
@@ -1260,7 +1272,13 @@ Are in fact spaceships, and they're ours, and they are able to violate known law
 Absolutely.
 
 [01:49:28] Richard C. Hoagland:  
-And it can be done in an afternoon. Absolutely. Now, if they're not ours, if they're ETs, all right, let's run the scenario out there. What does this do for us? Well, the first thing you do is you put in a phone call, and you try to get them to run out there and divert this object.
+And it can be done in an afternoon.
+
+[01:49:31] Art Bell:  
+Absolutely.
+
+[01:49:32] Richard C. Hoagland:  
+Now, if they're not ours, if they're ETs, all right, let's run the scenario out there. What does this do for us? Well, the first thing you do is you put in a phone call, and you try to get them to run out there and divert this object.
 
 [01:49:46] Art Bell:  
 Right.
@@ -1656,7 +1674,13 @@ Science, right? That's right, it could, and you could act as moderator and make 
 Idea.
 
 [02:18:21] Richard C. Hoagland:  
-I mean, you'll notice that Tom and I do not agree on everything tonight. Right. But we both respect each other.
+I mean, you'll notice that Tom and I do not agree on everything tonight.
+
+[02:18:24] Art Bell:  
+Right.
+
+[02:18:25] Richard C. Hoagland:  
+But we both respect each other.
 
 [02:18:27] Art Bell:  
 All right.
@@ -1813,7 +1837,13 @@ No, it doesn't. It really doesn't, because in order to make it happen, for whate
 I actually I was following mentally following up on an earlier point in the discussion, so I wasn't. All right. What was the premise?
 
 [02:25:06] Art Bell:  
-The premise is Dan Goldin has said that yes, we're going to try to image Cydonia, and we're going to do that because of so much public interest. In other words, he's saying because the public is putting on a lot of pressure because they want to know about space on Mars. He's saying we're moving toward thinking about imaging Cydonia because of public pressure, and I said no. We should be moving toward imaging Cydonia because of the scientific compelling reasons to do so. Yes. And that should be the argument. Yes. And Richard said that doesn't matter. And I
+The premise is Dan Goldin has said that yes, we're going to try to image Cydonia, and we're going to do that because of so much public interest. In other words, he's saying because the public is putting on a lot of pressure because they want to know about space on Mars. He's saying we're moving toward thinking about imaging Cydonia because of public pressure, and I said no. We should be moving toward imaging Cydonia because of the scientific compelling reasons to do so.
+
+[02:25:34] Tom Van Flandern:  
+Yes.
+
+[02:25:34] Art Bell:  
+And that should be the argument. Yes. And Richard said that doesn't matter. And I
 
 [02:25:44] Art Bell:  
 I said, Doctor, does it matter?
@@ -1884,7 +1914,13 @@ Uh huh. So it would settle this great question, no question about it, about Cydo
 My pleasure.
 
 [02:31:50] Art Bell:  
-And we will definitely do it again. Take care, sir. Okay. Good night. All right. And when Richard C. Hoagland comes back, we're going to open up the lines, and he's going to attempt to answer some questions from the public. So that little announcement saying the phone lines are open finally is about to be true. But I thought what we just did with these gentlemen was very very important. I suspect. I'm sure NASA was listening. We'll see what comes of it. From the High Desert, I'm Art Bell, and this is the CBC Radio Network.
+And we will definitely do it again. Take care, sir.
+
+[02:31:54] Tom Van Flandern:  
+Okay. Good night.
+
+[02:31:55] Art Bell:  
+All right. And when Richard C. Hoagland comes back, we're going to open up the lines, and he's going to attempt to answer some questions from the public. So that little announcement saying the phone lines are open finally is about to be true. But I thought what we just did with these gentlemen was very very important. I suspect. I'm sure NASA was listening. We'll see what comes of it. From the High Desert, I'm Art Bell, and this is the CBC Radio Network.
 
 [02:32:59] Art Bell:  
 I'm Art Bell, live on AM 1500 KSTP.

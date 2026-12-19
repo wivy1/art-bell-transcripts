@@ -917,7 +917,13 @@ Right. So it's pretty much up to date.
 All right, my friend. Thank you very much. West of the Rockies, you're on the air with Keith Rowland. Good morning.
 
 [01:13:12] Caller 14:  
-Hi there. Hi. I have a question for Keith about the chat rooms.
+Hi there.
+
+[01:13:13] Art Bell:  
+Hi.
+
+[01:13:13] Caller 14:  
+I have a question for Keith about the chat rooms.
 
 [01:13:17] Art Bell:  
 All right.
@@ -989,7 +995,13 @@ More time, you know, a little more to do. Sure.
 Wildcard line, you're on the air with Keith Rowland. Good morning.
 
 [01:17:07] Caller 16 (Dan):  
-Oh hi, good morning. This is Dan, the webmaster of the chat club in Denver.
+Oh hi. 
+
+[01:17:08] Art Bell:  
+Good morning.
+
+[01:17:08] Caller 16 (Dan):  
+This is Dan, the webmaster of the chat club in Denver.
 
 [01:17:13] Art Bell:  
 Yes.

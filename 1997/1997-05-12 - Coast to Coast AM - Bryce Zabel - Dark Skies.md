@@ -62,7 +62,13 @@ Well, in this environment, because let's face it, what have the networks done hi
 Ah, right. that's because you guys survive day to day to day. In other words, you've got your overnight ratings, correct?
 
 [00:07:20] Bryce Zabel:  
-Yeah, absolutely. Television, and you you go and scramble for those the next day and pray that you got a twelve share because that's at least somewhat healthy, and fourteen would be better, and the ten is in trouble. And we were getting tens, ten shares. Yeah. Now I have to tell you, by the way, though, in contrast, we are an international success. We're on in all kinds of countries, from Germany to Great Britain, South Africa, Australia, South America. Really? And in in Great Britain, for example, where they basically put a show on and leave it on, and we have, I believe, Monday night at nine o'clock is our timeslot in Great Britain. Last I heard, we had a twenty-one share, which would make you a total hit in the United States, and and even in Great Britain, our numbers are as strong as the ER numbers are in Great Britain. So, here's what everybody's going to want to know. Sure.
+Yeah, absolutely. Television, and you you go and scramble for those the next day and pray that you got a twelve share because that's at least somewhat healthy, and fourteen would be better, and the ten is in trouble. And we were getting tens, ten shares. Yeah. Now I have to tell you, by the way, though, in contrast, we are an international success. We're on in all kinds of countries, from Germany to Great Britain, South Africa, Australia, South America.
+
+[00:07:47] Art Bell:  
+Really?
+
+[00:07:47] Bryce Zabel:  
+And in in Great Britain, for example, where they basically put a show on and leave it on, and we have, I believe, Monday night at nine o'clock is our timeslot in Great Britain. Last I heard, we had a twenty-one share, which would make you a total hit in the United States, and and even in Great Britain, our numbers are as strong as the ER numbers are in Great Britain. So, here's what everybody's going to want to know. Sure.
 
 [00:08:10] Art Bell:  
 Is Dark Skies dead? Not at
@@ -319,10 +325,25 @@ Is it really?
 Yes, it is. You're all over the place. Okay. You're everywhere.
 
 [00:26:29] Caller 2 (Mark):  
-Anyways, from Mr. Bryce, I was wondering if you could maybe let us know if how the general course of the show, the direction, might have gone had it continued, maybe in another season. Well, in fact, that's a that is not a simple question because when Brent Friedman, the co-creator with myself, and I set out the whole scenario, we had basically a five year plan that started with basically Roswell and picked up the story in our pilot in the '60s, with the idea that we would catch up with real time on the eve of the millennium. That we would the show would hit 1999 in 1999. Wow! And that that was the plan, and and would still be the plan if I had my druthers. Now, I have to tell you there are people who would like to cut the cost of the show, and the period is a very expensive part of the show. You can imagine rounding up all those 1960s cars, and and every set you shoot has to be dressed for that. So there are people who would like to say, "Ah, the the period's not important. We'll just put it in the present, and nobody'll notice." I don't happen to share that opinion, but I have to tell you that that thought's been out there. So one way or another, the show is destined to catch up with the present, and the question is when. If I had my brothers, however, though, the first season that we just finished goes from nineteen sixty through nineteen sixty-seven. Our final episode takes place during the summer of love in San Francisco, and the next season would take us from the that that really important year of nineteen sixty-eight all the way through the Nixon Watergate cattle mutilations, and and and then finally in the in the year that followed that we would in fact leap quickly to the present. Oh, okay.
+Anyways, from Mr. Bryce, I was wondering if you could maybe let us know if how the general course of the show, the direction, might have gone had it continued, maybe in another season.
+
+[00:26:40] Bryce Zabel:  
+Well, in fact, that's a that is not a simple question because when Brent Friedman, the co-creator with myself, and I set out the whole scenario, we had basically a five year plan that started with basically Roswell and picked up the story in our pilot in the '60s, with the idea that we would catch up with real time on the eve of the millennium. That we would the show would hit 1999 in 1999.
+
+[00:27:08] Art Bell:  
+Wow!
+
+[00:27:08] Bryce Zabel:  
+And that that was the plan, and and would still be the plan if I had my druthers. Now, I have to tell you there are people who would like to cut the cost of the show, and the period is a very expensive part of the show. You can imagine rounding up all those 1960s cars, and and every set you shoot has to be dressed for that. So there are people who would like to say, "Ah, the the period's not important. We'll just put it in the present, and nobody'll notice." I don't happen to share that opinion, but I have to tell you that that thought's been out there. So one way or another, the show is destined to catch up with the present, and the question is when. If I had my brothers, however, though, the first season that we just finished goes from nineteen sixty through nineteen sixty-seven. Our final episode takes place during the summer of love in San Francisco, and the next season would take us from the that that really important year of nineteen sixty-eight all the way through the Nixon Watergate cattle mutilations, and and and then finally in the in the year that followed that we would in fact leap quickly to the present.
+
+[00:28:17] Caller 2 (Mark):  
+Oh, okay.
 
 [00:28:18] Art Bell:  
-All right. Well, wonderful.
+All right.
+
+[00:28:18] Caller 2 (Mark):  
+Well, wonderful.
 
 [00:28:19] Caller 2 (Mark):  
 Thank you.
@@ -451,7 +472,13 @@ Amazing that you can do that.
 Well, it's not me; it's my webmaster, and he's very, very good at what he does.
 
 [00:36:24] Bryce Zabel:  
-Very resourceful man. By the way, it just struck me we were talking about the Star Trek thing. In point of fact, though, Star Trek, even though they had very strong fan support, actually went away and was only resurrected as movies ten years later. That's right. We need a little faster cure than that, and I think that the internet, the very power that you've just demonstrated with the internet here by being able to take something on the fly and and pass it on like that, is the very reason why. Since the rules have changed, we can save this show a lot faster than a Star Trek was saved.
+Very resourceful man. By the way, it just struck me we were talking about the Star Trek thing. In point of fact, though, Star Trek, even though they had very strong fan support, actually went away and was only resurrected as movies ten years later.
+
+[00:36:39] Art Bell:  
+That's right.
+
+[00:36:41] Bryce Zabel:  
+We need a little faster cure than that, and I think that the internet, the very power that you've just demonstrated with the internet here by being able to take something on the fly and and pass it on like that, is the very reason why. Since the rules have changed, we can save this show a lot faster than a Star Trek was saved.
 
 [00:37:02] Art Bell:  
 Since you mentioned motion picture, now there's another idea.

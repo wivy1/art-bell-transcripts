@@ -2005,7 +2005,7 @@ Yeah. Okay.
 Thank you, dear. Take care. They're just part of the problem. They're the haters, the people wasting their energy with hate, non-productive, energy-absorbing hate. It's it's becoming almost mania. First time.
 
 [02:15:22] Caller 30 (Roy):  
-Hi, Eric. This is Roy from Wisconsin, but I'm in California right now.
+Hi, Art. This is Roy from Wisconsin, but I'm in California right now.
 
 [02:15:25] Art Bell:  
 All right.

@@ -134,7 +134,13 @@ Yes, sir. Yeah, no, that's that's pretty far-fetched, sir. We our astronomers go
 Hubble at its at its peak performance.
 
 [00:15:10] Art Bell:  
-All right, Don. Let me address a question to you. Okay. This is a Don Savage. Don. There was a report called the Brookings Report. Are you familiar with that?
+All right, Don. Let me address a question to you.
+
+[00:15:12] Don Savage:  
+Okay.
+
+[00:15:14] Art Bell:  
+This is a Don Savage. Don. There was a report called the Brookings Report. Are you familiar with that?
 
 [00:15:26] Don Savage:  
 Yes, I am.
@@ -380,7 +386,13 @@ Yes. Wow. very odd. what I'm going to have to do, I guess, is to Ray. I'm going 
 Well, it's certainly an intriguing notion that they they think that based on the way they can interpret the pictures coming back from the Galileo spacecraft that that had a very close flyby of Europa. In fact, it had several of them, and we'll have several more. It looks like the ice surface on there has been moved around quite a bit and crunched up in different patterns by possibly convection, and they think in some of these areas, it looks like there may have been the result of some volcanism, as you suggested. And what you have then is two of the conditions necessary for life. You have an energy source for heat and energy, and possibly nutrients welling up if it is volcanic, coming from the interior. And you have water. And with those two conditions there, then you know what you would need is at that point is the the other necessary ingredients for life that somehow you know got started on the Earth. So it's very intriguing. It's a possibility. Some scientists have gone out on a limb and say they think that there is life there, but we have no evidence for that. But we certainly are intrigued and do want to follow up
 
 [00:46:30] Art Bell:  
-Follow up on that? All right. So we all agree, a very intriguing place to go. So everybody was very shocked when we heard the first report. Of course, said NASA rejects a mission to Europa. Now I understand that it was not quite like that, and that there were presentations by scientists for projects to take up what budget there is to apportion money for missions, and that Europa, I think I can quote accurately here, didn't make the cut, or the two proposals to go to Europa did not make the cut. Is that correct?
+Follow up on that? All right.
+
+[00:46:31] Don Savage:  
+So we all agree.
+
+[00:46:33] Art Bell:  
+A very intriguing place to go. So everybody was very shocked when we heard the first report. Of course, said NASA rejects a mission to Europa. Now I understand that it was not quite like that, and that there were presentations by scientists for projects to take up what budget there is to apportion money for missions, and that Europa, I think I can quote accurately here, didn't make the cut, or the two proposals to go to Europa did not make the cut. Is that correct?
 
 [00:47:10] Don Savage:  
 Yeah. Let me tell you what what this was all about. year, in the middle of last year, there there was a proposal or request for proposals that NASA sent out, which we do periodically for various spacecraft programs. And this particular one was for the Discovery program of small, what we call small, in the neighborhood of 150 to 180 million dollar missions, which historically, let's see, that's a relatively inexpensive planetary spacecraft. And we we requested the scientific community and and spacecraft designers and builders and scientists to propose missions for this. We were going to select five missions at this point, and for further study, they would be funded at a certain level to to then look at in more detail these five missions. Each team would come back later on this year, and out of that five, then one would be selected that would have the greatest chance of of making it to its goal. So right now we have some very exciting things going on in the Discovery program, but you know I'll get into that later. But to address the specific question, there were 34 proposals that came in. Two of them had to do with missions to Europa, and these were made you know as I said again last year. These missions were put together. This was before the recent, you know, big excitement about Europa, and and when you looked at these particular missions that were proposed against and evaluated against the other thirty two and thirty four total by a panel of fifty scientists and engineers, both in and out of NASA, I think the majority were actually outside of NASA that reviewed these proposals. They selected the top five that had the greatest chance of succeeding in their mission and answering some very key questions. And these two Europa missions were just not deemed to among the the best proposals for doing that. Let me tell you the the ones that did make it. We're going to send a we're not going to send a spacecraft. One one of these five would eventually be a mission. One of them proposes to send a spacecraft to study Mercury. Another one the atmosphere of Venus. One mission wants to go to the Martian moons and gather some surface material from there and return them to Earth for study. And one of them wants to one mission wants to collect solar wind and return it to Earth. And one very interesting one it relates to a previous discussion wants to go to a comet nucleus, take images and spectral maps and of at least three comet nuclei, and analyze the dust flowing from
@@ -1090,7 +1102,13 @@ Ah yes, Mr. Bell.
 Yes, sir.
 
 [02:24:38] Caller 8 (Mike):  
-Ah, your your. I was just listening to your interview with NASA, and you did very good on that. Thank you. I can't wait to hear what Hoagland. I was wondering, you know, you advertise that
+Ah, your your. I was just listening to your interview with NASA, and you did very good on that.
+
+[02:24:42] Art Bell:  
+Thank you.
+
+[02:24:43] Caller 8 (Mike):  
+I can't wait to hear what Hoagland. I was wondering, you know, you advertise that
 
 [02:24:49] Art Bell:  
 DHEA. Yes.
@@ -1435,7 +1453,13 @@ Actually, he even said that what they were going to try to do would be to, in ef
 Very exciting.
 
 [02:39:37] Caller 13:  
-I don't know if that's Stardust or not, but Stardust is going to go out and try to capture some of the dust from the tail. Right. Also, some of the solar wind.
+I don't know if that's Stardust or not, but Stardust is going to go out and try to capture some of the dust from the tail.
+
+[02:39:42] Art Bell:  
+Right.
+
+[02:39:42] Caller 13:  
+Also, some of the solar wind.
 
 [02:39:43] Art Bell:  
 Right.

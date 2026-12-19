@@ -1221,7 +1221,7 @@ Yes.
 [01:18:15] Art Bell:  
 Hello.
 
-[01:18:15] Unknown Speaker 2:  
+[01:18:15] Caller 13 (Marie):  
 Hello.
 
 [01:18:15] Caller 13 (Marie):  
@@ -1405,7 +1405,7 @@ Yeah.
 [01:23:19] Caller 15 (Tony):  
 Bob Dole does. He just does not have the passion. I think a lot of the American people want the Republican Party to have. You know, Newt Gingrich has that passion very well, but he doesn't, of course, want to want to take the run.
 
-[01:23:32] Unknown Speaker 3:  
+[01:23:32] Unknown Speaker 2:  
 You're
 
 [01:23:33] Caller 15 (Tony):  
@@ -2305,8 +2305,6 @@ Statler Brothers. Ah, good morning, everybody. I've got a, I've got a fax here, 
 
 Well, on the face of it, that's probably true. Let's see, you're married and you have three children and almost no income, so you pay no tax. Under the Forbes plan, you would pay no tax. But you're probably right. Under the Forbes plan, all deductions. Well, wait a minute. That's not a deduction, though, is it? So I'm look. I'm not a an accountant, and I cannot answer this. Maybe somebody else can. Can anybody tell me what would happen to this man under the Forbes plan? He pays no tax now. He would pay no tax under the Forbes plan, but under the Forbes plan, with all deductions and credits gone, he would lose the credit he has for being disabled. Low income.
 
-“
-
 [01:54:11] Art Bell:  
 west of the Rockies. You're on the air. Hello.
 
@@ -2502,7 +2500,7 @@ But wait a minute now, wait a minute. Bob Dole can hardly stay within 10 points 
 [02:02:17] Caller 28 (Charlie):  
 Well, I think well, Steve Forbes threw, you know, $10 million. $10 million at the guy of negative commercial.
 
-[02:02:24] Unknown Speaker 4:  
+[02:02:24] Unknown Speaker 3:  
 Yeah.
 
 [02:02:24] Caller 28 (Charlie):  
@@ -3169,7 +3167,7 @@ Percent. No, it doesn't.
 [02:37:43] Caller 38:  
 Well, since we're running a deficit already, even if we lost the foreign trade, you're looking at seven hundred billion right there, according to the U. S. You know what's what's been published, in the in the seven hundred billion range. Okay, even if you lost that, since we're running a deficit, you would, you know, you're still gonna. I mean, the U.S. consumer is such that there is a fair amount of people out there would be willing to pay the 30%. So you wouldn't really lose all that. I mean, you would only lose probably about 25% of it.
 
-[02:38:18] Unknown Speaker 5:  
+[02:38:18] Unknown Speaker 4:  
 No,
 
 [02:38:19] Caller 38:  
@@ -3239,7 +3237,7 @@ Right,
 [02:42:29] Caller 39 (Ernie):  
 And exactly what this character call your show does.
 
-[02:42:32] Unknown Speaker 6:  
+[02:42:32] Unknown Speaker 5:  
 Yeah.
 
 [02:42:33] Caller 39 (Ernie):  
@@ -3278,10 +3276,10 @@ For it.
 [02:43:53] Art Bell:  
 No, no, no, no, no, no, no, no. I do not think that preventing. Turn your radio off, please. How many
 
-[02:44:00] Unknown Speaker 7:  
+[02:44:00] Unknown Speaker 6:  
 Other radio on the other room?
 
-[02:44:01] Unknown Speaker 8:  
+[02:44:01] Unknown Speaker 7:  
 Yeah,
 
 [02:44:02] Art Bell:  
@@ -3427,7 +3425,7 @@ Well, my feeling is is that right now, the technology isn't sufficient, and it's
 
 Some problems are very difficult to solve. Internet Relay Chat, as I started to mention, is a real-time service. And how do you censor something in real time without losing that spontaneity that's there? You know, I mean, on a radio show like you have here, you have a tape delay. So if somebody says a bad word, you can hit a button.
 
-[02:50:35] Unknown Speaker 9:  
+[02:50:35] Unknown Speaker 8:  
 That's right.
 
 [02:50:36] Art Bell:  
@@ -3635,7 +3633,7 @@ Well, I I know I heard you talking about that the other day. It's true. The thin
 [03:00:49] Art Bell:  
 Wiretaps
 
-[03:00:50] Unknown Speaker 10:  
+[03:00:50] Unknown Speaker 9:  
 Yes
 
 [03:00:50] Caller 42 (Mark):  

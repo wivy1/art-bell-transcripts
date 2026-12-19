@@ -299,7 +299,13 @@ What's that?
 And let me run it forwards and backwards. And listen to the forward sound. She says, "Ugh." But when you reverse it, where has the G gone? It's you when you're running tapes in reverse. The whole phonetic structure changes altogether, and you can't look at a written text and look at the letters and say, "Well, that's what it's going to sound back." It would say backwards just about what the forward is.
 
 [00:35:48] Art Bell:  
-Right. Yeah. Anything you would put in front of a baby's face, that's exactly what they would think. What's that? Absolutely correct. Baby wonder, you know, at the world. There is another which I can't recall. My favorite, one of my favorites, probably the one where she's in the bath.
+Right. Yeah. Anything you would put in front of a baby's face, that's exactly what they would think. What's that?
+
+[00:35:56] David John Oates:  
+Absolutely correct.
+
+[00:35:57] Art Bell:  
+Baby wonder, you know, at the world. There is another which I can't recall. My favorite, one of my favorites, probably the one where she's in the bath.
 
 [00:36:09] David John Oates:  
 That's it. She mentions my name. Okay, we'll pull that one up too. And she's in the bath, trying to reach out to pick up the cup, and she can't do it. So she reaches out to me for help. And backwards, she says, "David, help me." And the interesting thing is, she actually mentions my name. And that's one of the great things about reverse speech is you get names of people and places and towns in reverse, which is fantastic for finding out information, it just leaves the lie detector for dead. Here we go, David, help me.
@@ -1253,7 +1259,13 @@ I mean, what ships? And what? Who's not getting answered? And the next one says 
 All right. Where are we going to move on to now? Well, how close are we? Are we? Are we? Do you have more on NASA, or are
 
 [01:57:45] David John Oates:  
-We're almost done on NASA. Let me just. Do we have time for a couple more? Yeah, sure. Yeah, okay. Here, here's a funny one. Well, I'll just skip a couple. There, that's the main one on the face on Mars. You know, there's something there. I'm sure. They know there's something there. They're going back there, armed and shielded, the way I see it. And this one's amusing.
+We're almost done on NASA. Let me just. Do we have time for a couple more?
+
+[01:57:51] Art Bell:  
+Yeah, sure.
+
+[01:57:52] David John Oates:  
+Yeah, okay. Here, here's a funny one. Well, I'll just skip a couple. There, that's the main one on the face on Mars. You know, there's something there. I'm sure. They know there's something there. They're going back there, armed and shielded, the way I see it. And this one's amusing.
 
 [01:58:09] Don Savage (recording):  
 Is this a natural change, a climactic change, or is this something that that we're doing to the planet? We just don't know. And it does help to understand how planets change and our two nearest neighbors, Venus and Mars.

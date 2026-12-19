@@ -1045,7 +1045,13 @@ It's not much different in a lot of ways.
 You know, if that's what you want, you know, my personal feeling was I didn't want to stay home ever and depend on my husband for anything. If I wanted to buy my kids something, I didn't want to have to go to my husband and ask him for the money. If I wanted to buy clothes or if I wanted anything, I wanted to be able to make choices in my life based on myself and what I wanted, not because my husband said yes, no, maybe, could be. That just wasn't going to be my way.
 
 [01:40:41] Art Bell:  
-I'm tempted to open the line for feminists. That's good. Is it good?
+I'm tempted to open the line for feminists.
+
+[01:40:47] Rosalie Osias:  
+That's good.
+
+[01:40:48] Art Bell:  
+Is it good?
 
 [01:40:49] Rosalie Osias:  
 Yeah.
@@ -1843,7 +1849,13 @@ That's right. Well, I understand. I have no problem with that. I understand busi
 I think if more women would stop taking the negative position, it's almost like a cop out. You know, all we women say is we want, we want, we want. But when it comes to action, unfortunately, it's the men who play the game and go out and take the risks and don't mind falling down and getting up again. We women seem to be very wimpy when it comes to that. We want, but we're not willing to take the risk. If all the women in the entire country went and did what I did, what is the world? What is the country going to do? Are they going to close up everything? We women really are the support staff for the entire country. You're not going to have banks closed down. You're not going to have companies closed down. They're going to have to deal with it. Think about it. If you don't show up for your boss, is he going to sit at the computer and type?
 
 [02:25:58] Art Bell:  
-I'm trying to sit and imagine a world in which everybody is Rosalie or some version thereof. Wow, things would change, Rosalie. Absolutely. Actually, what I think would happen is that men would soon be second-class citizens.
+I'm trying to sit and imagine a world in which everybody is Rosalie or some version thereof. Wow, things would change, Rosalie.
+
+[02:26:08] Rosalie Osias:  
+Absolutely.
+
+[02:26:09] Art Bell:  
+Actually, what I think would happen is that men would soon be second-class citizens.
 
 [02:26:18] Rosalie Osias:  
 Yeah.
@@ -2383,7 +2395,13 @@ What do you think of that? How did it feel? Five hours. It was good for me.
 Was good for me too.
 
 [02:50:41] Art Bell:  
-All right. Well, then we will again do this someday because you certainly stirred them up, and I'm in the business of stirring pots. It was a blast, actually. Thank you very much, Rosalie. I hope you managed to get a nap before you've got to go off to work.
+All right. Well, then we will again do this someday because you certainly stirred them up, and I'm in the business of stirring pots. It was a blast, actually.
+
+[02:50:49] Rosalie Osias:  
+Thank you very much.
+
+[02:50:51] Art Bell:  
+Rosalie. I hope you managed to get a nap before you've got to go off to work.
 
 [02:50:54] Rosalie Osias:  
 I'll try, but I doubt it.
