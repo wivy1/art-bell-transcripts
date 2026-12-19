@@ -2707,7 +2707,7 @@ Right. So no, I don't think that that is something that should be developed or t
 [02:27:42] Art Bell:  
 All right. Next question.
 
-[02:27:44] Caller 7:  
+[02:27:44] Caller 6 (Richard):  
 Okay, I wondered if you had any ideas on ways of increasing the wisdom of the human species, the who-
 
 [02:27:54] Wayne Green:  
@@ -2725,7 +2725,7 @@ In fact, that's true. That's true. Caller-
 [02:28:28] Wayne Green:  
 Boy, that could change everything. It could make it so people have motivation, have enthusiasm, and you know are learning all of their lives.
 
-[02:28:38] Caller 7:  
+[02:28:38] Caller 6 (Richard):  
 Okay,
 
 [02:28:41] Art Bell:  
