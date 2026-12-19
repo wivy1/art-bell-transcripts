@@ -1423,10 +1423,10 @@ All right. Well, let's head on to some calls. Wildcard line, you're on the air w
 Hello, Art Bell.
 
 [01:40:08] Art Bell:  
-Yes, sir.
+Yes, sir. Where are you?
 
-[01:40:09] Caller 1:  
-Where are you? I'm here at Naples, Illinois.
+[01:40:10] Caller 1:  
+I'm here at Naples, Illinois.
 
 [01:40:11] Art Bell:  
 Okay.

@@ -722,7 +722,7 @@ They're very serious about this. I always thought it would be a little boring, t
 Dalai Lama after Dalai Lama, exactly. Unless they made a mistake somewhere along the line, right? But that's fascinating. Well, if reincarnation is real, and the evidence that you talk about is pretty strong, then the next thing that I'd like to know, I guess, is how it works. And I can't think of anybody better to ask than somebody who's done this research about the nature of reincarnation itself. What do we know? Do we come back right away?
 
 [01:12:46] Brian L. Weiss:  
-Well, I'll tell you. I'm just talking from my own research, and this is with 3,000 patients since Catherine, and more than that individually, many more in groups, but just 3,000 in my office, and we seem to go on. This is the whole idea of consciousness being non-local, being greater than the physical brain or the physical body.
+Well, I'll tell you what. I'm just talking from my own research, and this is with 3,000 patients since Catherine, and more than that individually, many more in groups, but just 3,000 in my office, and we seem to go on. This is the whole idea of consciousness being non-local, being greater than the physical brain or the physical body.
 
 [01:13:05] Art Bell:  
 Here we go again. Everybody's talking about non-locality.
@@ -1610,7 +1610,7 @@ Well, you're waking up. It's been happened. You didn't even miss a one beat. You
 Yeah, you're in the recovery room.
 
 [02:23:38] Caller 7 (John):  
-You're in the recovery room. They said they give you the injection to put you to sleep, and they say count to five, and you're sitting there physically counting one, two, three, four, and they say, "Mr. Williams, can you hear me?" I said, "Sure, I can hear you standing right." And you look around; you're a different room, and it's all done. Well, wasn't no - wasn't no dream, wasn't no floating. How come you don't get no floating at that time?
+You're in the recovery room. They said they give you the injection to put you to sleep, and they say count to five, and you're sitting there physically counting one, two, three, four, and they say, "Mr. Williams, can you hear me?" I said, "Sure, I can hear you standing right." And you look around; you're in a different room, and it's all done. Well, wasn't no - wasn't no dream, wasn't no floating. How come you don't get no floating at that time?
 
 [02:24:02] Art Bell:  
 All right, that's it's a perfectly fair question. As a matter of fact, the out of body experiences, Doctor Weiss, and the casual observations from the ceiling and all that - they're the exception, not the rule. Any idea why?

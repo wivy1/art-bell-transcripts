@@ -308,7 +308,7 @@ Well, one of the earliest things here in the room was a stick of deodorant that 
 One might consider that an insult.
 
 [00:14:24] Tom:  
-Yeah, yeah, you know. And then my wife's in the bathtub, and there's an antique soap dish, very heavy antique soap dish, on the ledge of the tub. But flying across the bathroom, hit the wall.
+Yeah, yeah, you know. And then my wife's in the bathtub, and there's an antique soap dish, very heavy antique soap dish, on the ledge of the tub. Went flying across the bathroom, hit the wall.
 
 [00:14:39] Art Bell:  
 Your wife, your wife saw that.
