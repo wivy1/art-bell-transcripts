@@ -1271,6 +1271,7 @@ That there is a reasonable probability that Apollo 13 was sabotaged. That was de
 [01:37:17] Art Bell:  
 That's that's quite an allegation. That's quite an allegation. All right. When we come back from this break, Richard, please, I want to know about this New York Times story, okay? Because it's something in hand. It's something I've got in my hand, and I want to know why it is that somehow these files, or files actually covering a number of years from the New York Times back then, apparently, apparently are not available or missing. This appears to be the real thing. Is it? We'll ask Richard C. Hoagland when we come back. Absolutely, an incredible story. You're listening to the CBC Radio Network. I'm Art Bell from the High Desert in Portland, Oregon. Later today.
 
+[01:38:17] Art Bell:  
 Back now to Richard C. Hoagland. Richard,
 
 [01:38:19] Richard C. Hoagland:  

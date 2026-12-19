@@ -814,7 +814,7 @@ Yeah, we've got the pictures. That's what I said on the website. People want to 
 These are true stories, everybody.
 
 [01:10:43] Art Bell:  
-Oh yeah,
+Oh, yeah. These are true stories.
 
 [01:10:43] Dannion Brinkley:  
 These true stories that we're telling, I write about in Saved by the Light and At Peace in the Light, and what I'm trying to do with the CIA and what I care about the people on Art Bell. These are true stories. Happens to a guy not from India. Happens to a guy from South Carolina who you're talking to this morning. That what we're talking about is who we all are, Art. What's happening to me doesn't make me unique. Somehow, I'm stupid enough to put myself in a place where I have to learn it the hard way. And second, I have ability to remember what happened to me.
@@ -1785,10 +1785,10 @@ And I prayed for you.
 And I thank you for that.
 
 [02:27:37] Caller 6 (Kathy):  
-And the hospice work-you are very important. You have to take care of yourself and keep it up.
+And the hospice work-you are very important. You have to take care of yourself and keep it up. My father passed away.
 
 [02:27:45] Dannion Brinkley:  
-Passed away. But I can tell you this, Kath. Listen. After the pain that I just went through, I can promise you, I'm doing a lot better.
+But I can tell you this, Kath. Listen. After the pain that I just went through, I can promise you, I'm doing a lot better.
 
 [02:27:57] Caller 6 (Kathy):  
 Okay.

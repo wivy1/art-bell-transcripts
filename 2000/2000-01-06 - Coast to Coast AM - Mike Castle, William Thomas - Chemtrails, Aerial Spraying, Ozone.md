@@ -998,6 +998,9 @@ That's right.
 [01:48:27] Art Bell:  
 All right. So we're on it. Thank you, gentlemen.
 
+[01:48:29] Art Bell:  
+Good night, all.
+
 [01:48:44] Art Bell:  
 West of the Rockies, you're on the air. Hello? Hello.
 

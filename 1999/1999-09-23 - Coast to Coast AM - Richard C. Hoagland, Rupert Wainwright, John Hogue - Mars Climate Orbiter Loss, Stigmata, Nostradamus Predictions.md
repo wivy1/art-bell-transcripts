@@ -405,10 +405,10 @@ I knew nothing of this, folks.
 Tonight, no, the arches know nothing about it.
 
 [00:32:13] Art Bell:  
-Yeah, that's right.
+Yeah, that's right. Nothing.
 
 [00:32:14] Richard C. Hoagland:  
-Nothing. Keep secrets. At least I can. I am here to tell you tonight that literally as we speak, one of the people who is listening, perchance, to the show, is a gentleman named Ron Meyer, who just happens to be the chairman of Universal Pictures, who is an Art Bell fan. He listens to the show. Hi, Ron. All our work and all that.
+Can keep secrets. At least I can. I am here to tell you tonight that literally as we speak, one of the people who is listening, perchance, to the show, is a gentleman named Ron Meyer, who just happens to be the chairman of Universal Pictures, who is an Art Bell fan. He listens to the show. Hi, Ron. All our work and all that.
 
 [00:32:34] Art Bell:  
 Hi, Ron.

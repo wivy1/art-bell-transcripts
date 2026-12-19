@@ -9,7 +9,10 @@ Like a dog with a bone, I'm going to start in a moment with this megastructure s
 
 The Washington Post ran the story called "The Strange Star That Has Serious Scientists Talking About an Alien Megastructure," right? Now these scientists, two of them, Tabetha Boyajian and Jason Wright at Penn State, absolutely for years went through every bit of data they could collect, and one by one, slowly eliminated every single possibility they could think of before they uttered the word "alien." That's right, the word "alien." This star is almost 1,500 light years away, not quite, but almost. It has been obscured at times between 10 and 22 percent, to give you an idea of how obscure that when I say obscured, you know, the light has been obscured by something on a very erratic but predictable basis, and they actually have come up with theories about what it might be, and they certainly know what it isn't. If you take Jupiter and you put it in front of this star, it would reduce the light by one percent. So, what on God's green Earth could reduce it by that much at any time of day? And they made multiple observations. One of the things that they came up with as a theory is something called a Dyson sphere, which is an alien civilization that would be so advanced that they would put up something that would obscure to us the light of a star, while harnessing the power of a star, that would make it, according to Michio Kaku, a Type II civilization. Almost everybody is very, very excited about this. Dr. Kaku said, "If it's true, it'll be the story, the most important story in 500 years." I still question that. That number seems like it would be a bigger number. I think it might, you know, if it was actually an alien civilization, if that's what it comes down to. And believe me when I tell you, these scientists don't utter the word alien easily, not easily at all. They think about their family. They think about their careers. They think about the rest of their life before they ever say the word alien. So I take it very seriously. I've been getting regular word from inside NASA that they also are now, after looking at the data, taking it very seriously, and they are up to 50 percent or better in confidence that it's real. It is what they say it is. In other words, they look at the data and they come to the same conclusions.
 
-Now, I know I get all excited about this. How could I not? How could anybody not? Actually, I want to go for a moment to a good friend. He's been with me for years and years and years. He is the chief guy, the big kahuna at SETI, Seth Shostak. And I have literally dragged him from his bed to be here, his deathbed nearly, not quite, but he had pneumonia and he was very, very, very sick. Nevertheless, he answered the phone and talked to me about this story. Didn't you, Seth?
+Now, I know I get all excited about this. How could I not? How could anybody not?
+
+[00:04:28] Art Bell:  
+Actually, I want to go for a moment to a good friend. He's been with me for years and years and years. He is the chief guy, the big kahuna at SETI, Seth Shostak. And I have literally dragged him from his bed to be here, his deathbed nearly, not quite, but he had pneumonia and he was very, very, very sick. Nevertheless, he answered the phone and talked to me about this story. Didn't you, Seth?
 
 [00:05:02] Seth Shostak:  
 I did indeed, Art.
@@ -247,7 +250,10 @@ Four people were killed, with 17 people remaining hospitalized, five of which ar
 Say it isn't so. Bacon, alongside sausage and other pork products, have been recently classified as carcinogens by the World Health Organization. The report stated that 50 grams of processed meat per day, less than two slices of bacon, increases the chances of developing colorectal cancer by 18. Meanwhile, they also stated that red meats were probably carcinogenic, but had limited evidence to sustain this claim. They still note that red meat has nutritional value as a major source of iron, zinc, and vitamin B12. According to Professor Tim Key of the University of Oxford and Cancer Research UK, this decision doesn't mean you need to stop eating any red and processed meat, but if you eat lots of it, you may want to think about cutting down. He adds, "Eating bacon every once in a while isn't going to do much harm. Having a healthy diet is all about moderation." This has been Amy Martin for Dark Matter Network News.
 
 [00:31:29] Art Bell:  
-Don't call yet. We are actually just beginning with our guest, Michael Lynch, PhD. Has been a parapsychologist for 27 years. Throughout his career, he has investigated ghosts, poltergeist activity, UFOs, and ancient civilizations. That's a lot to take on. Doctor Lynch uses a digital infrared video system and the latest technology to capture evidence of the paranormal. Now, over the past 14 years, he has hosted Paranormal Tuesday at 97.1 FM in St. Louis. Has been on the Discovery Channel, Sci Fi, Fox Family, ABC Family, Destination America Channel, the National Geographic Channel, appearing on shows like Scariest Places on Earth, MTV Fear, and Is It Real? He has also appeared in Shadow Worlds, The Haunted Boy, Children of the Grave Two, and the Soul Catcher documentaries. Here he is. Welcome, Doctor, to Midnight in the Desert.
+Don't call yet. We are actually just beginning with our guest, Michael Lynch, PhD. Has been a parapsychologist for 27 years. Throughout his career, he has investigated ghosts, poltergeist activity, UFOs, and ancient civilizations. That's a lot to take on. Doctor Lynch uses a digital infrared video system and the latest technology to capture evidence of the paranormal. Now, over the past 14 years, he has hosted Paranormal Tuesday at 97.1 FM in St. Louis. Has been on the Discovery Channel, Sci Fi, Fox Family, ABC Family, Destination America Channel, the National Geographic Channel, appearing on shows like Scariest Places on Earth, MTV Fear, and Is It Real? He has also appeared in Shadow Worlds, The Haunted Boy, Children of the Grave Two, and the Soul Catcher documentaries. Here he is.
+
+[00:32:35] Art Bell:  
+Welcome, Doctor, to Midnight in the Desert.
 
 [00:32:39] Michael Lynch:  
 Yes, it's time for the gathering gloom. Watch lights fade from every room.
@@ -544,7 +550,10 @@ I'm sorry.
 I'm sorry. No no you got to just the right point. We'll hold it right there. Suddenly something really awful happens, and we've got video evidence of that at my website. Do what I said: go to `artbell.com`, click on the guest I have for tonight, and start looking at the photographs immediately below. It's a great week. This week, Dead Air.
 
 [00:51:25] Art Bell:  
-See, I can't even wait. My guest is Dr. Michael Lynch, and he's been investigating the paranormal for 27 years. So he should know what he's talking about. And he was just telling us about the series of photographs that I'm telling you right now. You can see at `artbell.com`. I wouldn't direct you up there for, I don't know, just any little old thing. I just wouldn't. You need to see these. Go to my website, click on his photograph, and then the four photographs it will lead you to. Doctor, welcome back. And so, you said suddenly, and I think that's where we broke.
+See, I can't even wait. My guest is Dr. Michael Lynch, and he's been investigating the paranormal for 27 years. So he should know what he's talking about. And he was just telling us about the series of photographs that I'm telling you right now. You can see at `artbell.com`. I wouldn't direct you up there for, I don't know, just any little old thing. I just wouldn't. You need to see these. Go to my website, click on his photograph, and then the four photographs it will lead you to.
+
+[00:52:00] Art Bell:  
+Doctor, welcome back. And so, you said suddenly, and I think that's where we broke.
 
 [00:52:08] Michael Lynch:  
 Suddenly, this gentleman looks down at his arm, and he says, "My arm is on fire. It is just burning." And we pull back his sleeve, and my colleague, who is a registered nurse and also a psychic, looked at the wounds, and so we saw the scratches appear almost before our eyes. There were 17 claw marks, scratches, and they were from the inside out.
@@ -1349,7 +1358,10 @@ Right, thank you.
 Yeah, that entity was trying to get your attention and not trying to lethally harm you. So that entity was in that room while you were there all the time. Now you don't have the ability. We're not telepathic. We don't have the ability to find out what they really wanted, but they were just trying to nudge you to get your attention for some reason.
 
 [02:00:47] Art Bell:  
-All right. Well, it sure gets my attention. You know, some of what we talk about, yeah. You know, you can either believe it or not believe it. But when you have these scratches, I mean, really bad, bad scratches, as depicted on our website, the photograph you sent. My God, I, you know, that just doesn't come from nothing. Or in this case, sort of in a way, I guess it does. Let's go to Silverdale, Washington. Hello.
+All right. Well, it sure gets my attention. You know, some of what we talk about, yeah. You know, you can either believe it or not believe it. But when you have these scratches, I mean, really bad, bad scratches, as depicted on our website, the photograph you sent. My God, I, you know, that just doesn't come from nothing. Or in this case, sort of in a way, I guess it does.
+
+[02:01:13] Art Bell:  
+Let's go to Silverdale, Washington. Hello.
 
 [02:01:16] Caller 4:  
 Hello. Hi. I just want- hi, Art. Hello, Doctor Lynch. I wanted to say years ago I took a class with a lady, and during the class, psychic class, she was talking about the fact that her father, she would go to the Akashic Records that night for the class, and she said she'd always see her father, who had passed. He was a French soldier, and he had passed years before, and he was laying there always with the looked like angels around him, working on him, and she'd see him every night, and they would reassure her he'd be all right. And she told our class one time about it, and I just got kind of guided. We'll work on him tonight by my guides, and the next morning when we went to our class, she said the most wonderful thing had happened. She said he had come that night, and it's the only time he'd ever done it, and he sat on her bed and said he was fine now, and they conversed a little bit, and then he left, and she said, "I know he's fine." And she said, "I didn't see him laying there that night in the Akashic Records, on the way to the Akashic Records." So I think he probably needed to forgive himself for something that happened during the war, is what she felt too. So it was,
@@ -1416,13 +1428,19 @@ A salon manager in Las Vegas has been reported dead this week as her body was di
 A dog aptly named Trigger has accidentally shot its owner, according to reports. Authorities say that the Northern Indiana woman is recovering after being shot point blank in the foot. Indiana conservation officer Jonathan Boyd says she laid her 12 gauge shotgun on the ground with the safety off during a waterfowl hunt Saturday at the Tri-County Fish and Wildlife Area. This has been Amy Martin for Dark Matter Network News.
 
 [02:11:38] Art Bell:  
-Well, okay, my guest is Dr. Michael Lynch, and he's been investigating parapsychology and these kind of events for 27 years. 27 years-that's a very long time-and he's pretty well convinced these orbs that people see are the real McCoy. Now, the orbs that he showed in the photographs, I think are astounding. They're not like the orbs I've seen, just the light blobs that you see in photographs, and a lot of people believe in those. Anyway, if you want to join us, national number is area code 952-225-5278. The first time caller line is area code 775-285-5800, 775-285-5800, and of course on Skype at MITD51 or MITD55. And Doctor, you're back on the air again.
+Well, okay, my guest is Dr. Michael Lynch, and he's been investigating parapsychology and these kind of events for 27 years. 27 years-that's a very long time-and he's pretty well convinced these orbs that people see are the real McCoy. Now, the orbs that he showed in the photographs, I think are astounding. They're not like the orbs I've seen, just the light blobs that you see in photographs, and a lot of people believe in those. Anyway, if you want to join us, national number is area code 952-225-5278. The first time caller line is area code 775-285-5800, 775-285-5800, and of course on Skype at MITD51 or MITD55.
+
+[02:12:35] Art Bell:  
+And Doctor, you're back on the air again.
 
 [02:12:37] Michael Lynch:  
 Yes.
 
 [02:12:38] Art Bell:  
-Okay, let's explore what we've got on the phone for you. And on the first time caller line, you are on the air.
+Okay, let's explore what we've got on the phone for you.
+
+[02:12:42] Art Bell:  
+And on the first time caller line, you are on the air.
 
 [02:12:46] Caller 6:  
 Hello, hello, Art.
