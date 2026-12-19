@@ -1869,7 +1869,7 @@ So the five senses automatically we know they don't tell us everything. Even sci
 That's true. They
 
 [02:00:20] Albert Taylor:  
-Are. So there are far more things out there than our puny little five senses can tell us, and through the out of body experience, that's tapping into that sixth or seventh area, and the experience brings on a knowing. It's not about belief because I wasn't a believer. Believe me, I wasn't a believer at all. I didn't buy into any of this stuff, but through the experiences, it has changed my awareness and it has let me know that I took the whole kitten caboodle. I bet the farm on what the five senses were telling me, and I was wrong.
+Are. So there are far more things out there than our puny little five senses can tell us, and through the out of body experience, that's tapping into that sixth or seventh area, and the experience brings on a knowing. It's not about belief because I wasn't a believer. Believe me, I wasn't a believer at all. I didn't buy into any of this stuff, but through the experiences, it has changed my awareness and it has let me know that I took the whole kit and caboodle. I bet the farm on what the five senses were telling me, and I was wrong.
 
 [02:00:51] Art Bell:  
 Bet the farm. Well, look, I I fail to understand how you can believe in a creator, how you can believe in angelic beings, and the basic goodness of all that is without belief. There's a ying, there's a yang, there's a good, there's a bad, there's a creator, there's probably an enemy of the creator. I mean, why wouldn't all of that follow that if there's one, there would be the other? Because in every other aspect of life, or even what we know about death, there is both,

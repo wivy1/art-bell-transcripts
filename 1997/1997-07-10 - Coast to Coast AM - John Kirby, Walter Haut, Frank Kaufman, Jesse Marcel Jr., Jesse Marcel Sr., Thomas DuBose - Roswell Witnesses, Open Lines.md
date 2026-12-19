@@ -1160,7 +1160,7 @@ Okay. All right. Okay, I'll be listening.
 Right. Thank you. Yeah, it'll make it interesting. Richard and I have a schism in this area, but that's okay. I mean, this is what disagreements are about, and it may well be that Richard will rethink it. It may be that he is rethinking it now. I don't know, or maybe he is going to maintain. We'll find out Monday.
 
 [01:41:30] Art Bell:  
-East of the Rockies.
+East of the Rockies, you're on the air. Hi.
 
 [01:41:31] Caller 3 (Jim):  
 Oh, Art.

@@ -329,7 +329,7 @@ Now there's a new number one overnight program. Art Bell Overnight.
 This station is now the ultimate power in the universe.
 
 [00:27:38] Unknown Speaker 1 (recording):  
-Now, if you're one of the few people not listening to Art Bell, would you turn your radio off for us? If so, good for you. You're talking about it, we are talking about it. News Talk Radio 77 WABC. News Talk Radio 77 WABC.
+Now, if you're one of the few people not listening to Art Bell, would you turn your radio off for us? If so, good for you. If you're talking about it, we are talking about it. News Talk Radio 77 WABC. News Talk Radio 77 WABC.
 
 [00:28:00] Lynn Samuels (recording):  
 Art Bell, this is Lynn Samuels at WABC in New York. I love you.
