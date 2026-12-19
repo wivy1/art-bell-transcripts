@@ -2226,7 +2226,7 @@ Yes, in parts and pieces of him of his concept, much like Tesla, where they took
 I can imagine. Well, again, I can't believe that you've never heard of the Coral Castle in Florida.
 
 [02:19:58] Paul Coulbeck:  
-No,
+No, I have.
 
 [02:19:58] Art Bell:  
 Because I mean, here's a little 100-pound guy, five feet tall, who was moving 20-ton pieces of granite, and nobody knows how he did it, but he built this granite castle, and it sounds like-I mean, obviously, some ancient, advanced ancient slash advanced technology allowed him to do this.

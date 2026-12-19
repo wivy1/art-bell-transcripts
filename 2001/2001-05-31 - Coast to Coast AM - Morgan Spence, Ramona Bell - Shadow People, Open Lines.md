@@ -470,7 +470,10 @@ Yeah, the end of the hour. Yeah. Well, no, I got two things for you.
 Go.
 
 [00:41:53] Caller 6 (Iron Mike):  
-First, I had a 2050 headline for
+First, I had a 2050 headline for you.
+
+[00:41:59] Art Bell:  
+2050 headline.
 
 [00:42:00] Art Bell:  
 Yeah.
@@ -620,7 +623,7 @@ And so, what we do is, is we learn that oh, we don't talk about these sorts of t
 Well, then, really, it's a conditioning process to not see them. In other words, if it's a borderline thing anyway, and it has something to do with frequency, then once we're conditioned, it's nothing, dear. Great imagination, as you said, whatever it is, some sort of little subtle, "Hey, dummy, it's not real" type comment will cause you eventually to not see them.
 
 [00:52:30] Morgan Spence:  
-You know it's quite interesting because psychiatry and psychology are, I believe, like many areas of science, rife with delusions. And the problem is that the delusional person is usually the so-called professional. There are many cases, numerous cases of people who had cancer and were in the early stages of cancer were sent to therapists because nothing could be found wrong with them. And three years later, it turns out that they did have cancer, but in the meantime, they were sort of brainwashed out of it and believed that they weren't sick and that it was in their mind.
+Of course. And you know it's quite interesting because psychiatry and psychology are, I believe, like many areas of science, rife with delusions. And the problem is that the delusional person is usually the so-called professional. There are many cases, numerous cases of people who had cancer and were in the early stages of cancer were sent to therapists because nothing could be found wrong with them. And three years later, it turns out that they did have cancer, but in the meantime, they were sort of brainwashed out of it and believed that they weren't sick and that it was in their mind.
 
 [00:53:03] Art Bell:  
 Right.
@@ -710,7 +713,7 @@ I believe that's one way.
 No, no, one way. No, I think it's two way.
 
 [00:57:54] Morgan Spence:  
-Oh well, I think
+Oh well, I think it's a two-way.
 
 [00:57:55] Art Bell:  
 Anyway, whatever it is, they know what we're talking about.
@@ -1298,7 +1301,7 @@ Exactly. Well, let's say for instance, suddenly you get lost. You take a wrong t
 Yes.
 
 [01:56:34] Morgan Spence:  
-And suddenly now you're going in a completely different direction. You don't recognise anything. Things seem strange. Something seems off. You may not even realise you've gotten off the wrong.
+And suddenly now you're going in a completely different direction. You don't recognise anything. Things seem strange. Something seems off. You may not even realise you've gotten off the wrong turn.
 
 [01:56:43] Art Bell:  
 Usually it's always fault.
