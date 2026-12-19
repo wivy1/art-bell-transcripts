@@ -96,7 +96,7 @@ Yeah, I mean, if you're going to make mountains, something's moving around on th
 Ooh, it was screaming.
 
 [00:13:40] Neil deGrasse Tyson:  
-Yes. So the reason why I'm dragging you through those details is that they could have given it multiple means of transmission and data taking and high bandwidth, but that would have cost weight, and then it would have taken much longer to arrive at its destination. So as it is, the transmission back to us and the data taking of Pluto itself happened through sort of the same channels within the electronics, and so it's a very slow going in the obtaining of the data from Pluto, and they'll continue to feed us for many, many months to come.
+Yes. So the reason why I'm dragging you through those details is that they could have given it multiple means of transmission and data taking and high bandwidth, but that would have cost weight, and then it would have taken much longer to arrive at its destination. So as it is, the transmission back to us and the data taking of Pluto itself happen through sort of the same channels within the electronics, and so it's a very slow going in the obtaining of the data from Pluto, and they'll continue to feed us for many, many months to come.
 
 [00:14:18] Art Bell:  
 What's the baud rate coming back? Do you know? Probably about.
@@ -264,7 +264,13 @@ Well, the way you have to approach that is not saying yes or no. You just have t
 How about probability?
 
 [00:30:14] Neil deGrasse Tyson:  
-Yeah, yeah. So you look at I would say likely that there's life, yeah, that there's life elsewhere in our galaxy, certainly the universe. But I'm not basing that on wishful thinking, right? You base it on an analysis on what I would think is a sensible analysis of how long the universe has been around, how many stars there are, now the likely and better determined number of planets that would exist around those stars, and how long did it take life to start on Earth. Actually, it started pretty quickly, within a couple hundred million years of when it could have possibly have started.
+Yeah, yeah. So you look at- I would say likely.
+
+[00:30:18] Art Bell:  
+Likely?
+
+[00:30:19] Neil deGrasse Tyson:  
+Yeah, that there's life elsewhere in our galaxy, certainly the universe. But I'm not basing that on wishful thinking, right? You base it on an analysis on what I would think is a sensible analysis of how long the universe has been around, how many stars there are, now the likely and better determined number of planets that would exist around those stars, and how long did it take life to start on Earth. Actually, it started pretty quickly, within a couple hundred million years of when it could have possibly have started.
 
 [00:30:52] Art Bell:  
 Right.
@@ -359,7 +365,7 @@ Something smaller than Higgs, I know. I know that's more than Higgs.
 Exactly. Well, we'll consider that there are three kinds of discovery. There's I think something will be there, and I'll look for it, and lo and behold, I find it, and that gives credence to my hypotheses that I put forth to begin the experiment. But another one is it should be there, and I look, and it's not there. That's almost as interesting, maybe more interesting than finding what you're looking for. It's not finding what you're looking for, and then a third one is you find stuff that you never even dreamt should be there, and these are three fascinating outcomes.
 
 [00:42:54] Art Bell:  
-Or how about this one? Something happens that you weren't prepared for.
+All right, how about this one? Something happens that you weren't prepared for.
 
 [00:43:00] Neil deGrasse Tyson:  
 Yes, that can happen at any time.
@@ -368,7 +374,7 @@ Yes, that can happen at any time.
 Yes, yes. Well, that's the one everybody worries about, and I'm not saying it's going to happen. But if you were to ask a scientist at CERN, what is the risk of something catastrophic occurring? How would they answer? Do you think?
 
 [00:43:17] Neil deGrasse Tyson:  
-Yeah, I don't know, but that's a great. Let me think of a way to pose that question slightly differently. So it would be, are you prepared for something to happen that you're not prepared to happen, that's kind of what you're asking.
+Yeah, I don't know, but that's a great. Let me think of a way to pose that question slightly differently. So it would be, are you prepared for something to happen that you're not prepared to happen? I mean, that's kind of what you're asking.
 
 [00:43:36] Art Bell:  
 It is.
@@ -759,7 +765,7 @@ Right, right.
 So there's a definite social trend as well as a scientific technological trend. And look at how many people go to Comic-Con. Have you been? Maybe you've been. Surely you've been to San Diego during Comic-Con. You can't even believe it. Hundreds of thousands of people show up there, and it was surely began as just a small illustrators conference, you know, decades ago. Now look at what it is. It by the way, I said this before. I have this fear that we have actually been visited by aliens, but they happen to land in San Diego during Comic-Con, and nobody noticed.
 
 [01:31:34] Art Bell:  
-That's possible. All right. So when I asked about the reaction to StarTalk, it wasn't so much about the awards, though. I'm very very pleased that you came close to getting it. What I meant is, are you getting a lot of emails? I hope from young people inspired by it.
+That's a puzzle. All right. So when I asked about the reaction to StarTalk, it wasn't so much about the awards, though. I'm very very pleased that you came close to getting it. What I meant is, are you getting a lot of emails? I hope from young people inspired by it.
 
 [01:31:53] Neil deGrasse Tyson:  
 Yes, yes. There are people, and of course, a good news for you as well as others. The fact that people spend time in cars and in fitness centers and other places, the audio medium has previously, I think, was given up for dead a few years back, has risen. The growth of podcasts and ways that people obtain information today may be primarily through just the audio medium. And so there are many people who say, "I listen to you in my drive and I listen to you on the treadmill," because each of these shows that go to National Geographic Channel also airs as an audio podcast and on SiriusXM radio as well.
@@ -1019,7 +1025,7 @@ That's right. All right. Very quickly, we don't have a lot of time. Chelsea, hi.
 Hello. I'd like to know what the nature of the edge of the universe is if there is an edge.
 
 [01:59:55] Neil deGrasse Tyson:  
-Yeah, that's a great question. So there's a bit, little bit of confusion about that. So let me just straighten that out right now. We have what we speak of as the edge of the universe, but it's not an actual edge any more than your horizon at sea is an edge. It's just a horizon. It's a visible horizon beyond which we cannot see. All right, and that's this you know when you look at it, that's where the cosmic microwave background emanates from, and we have no reason to think that the universe doesn't continue well beyond that horizon for the same reasons that the ocean continues beyond your horizon when you're on a ship at sea, and the analogy is very potent for this case. So the question is, how much bigger than our horizon must the universe be? And people have estimated this based on some plausible arguments. And forgive me, but I forgot the number. But some, maybe factors of tens larger, or possibly infinite. But we know it's bigger than our horizon. And so, in that sense, there's no edge where you get to the edge and fall off. Especially if the universe, the actual universe, is infinite. But our visible edge, that's just there, like any horizon at sea that you'd have if you viewed it from a ship's masthead.
+Yeah, that's a great question. So there's a bit, little bit of confusion about that. So let me just straighten that out right now. We have what we speak of as the edge of the universe, but it's not an actual edge any more than your horizon at sea is an edge. It's just a horizon. It's a visible horizon beyond which we cannot see. All right, and that's this you know when you look at it, that's where the cosmic microwave background emanates from, and we have no reason to think that the universe doesn't continue well beyond that horizon for the same reasons that the ocean continues beyond your horizon when you're on a ship at sea. And this analogy is very potent for this case. So the question is, how much bigger than our horizon must the universe be? And there are people who have estimated this based on some plausible arguments. And forgive me, but I forgot the number. But some, maybe factors of tens larger, or possibly infinite. But we know it's bigger than our horizon. And so, in that sense, there's no edge where you get to the edge and fall off. Especially if the universe, the actual universe, is infinite. But our visible edge, that's just there, like any horizon at sea that you'd have if you viewed it from a ship's masthead.
 
 [02:01:24] Art Bell:  
 Cool.
@@ -1043,7 +1049,7 @@ I'm in Hungary.
 Hungary. Okay.
 
 [02:01:54] Neil deGrasse Tyson:  
-Yeah. Okay. Cool. Thanks for calling in from abroad. So we're stuck in a paradigm of mind where when an event happens, you can go point. Oh, it happened right there. All right. But we're less we in our minds. We don't think of events happening at a time. In a coordinate, right? So the Big Bang happened everywhere, 13.7, 13.8 billion years ago. So you, so I can point to it, but I'm pointing backwards on the timeline to show you when it happened, and the when is no less legitimate than where when I'm localizing things in space and time for you. So everything you see participated in that expansion and continues to do so. And if we drop one of the dimensions of this analogy to perhaps shine a little better light on it, and you've probably heard this example before, you think of an expanding balloon. Now all space is now the surface of a balloon. The surface is expanding. If you inflate the balloon, and you say, "Well, where is the center of this expansion? Where is it coming from?" It's not on the surface of the balloon anymore. It is back through time. So you have to look in the time dimension back when the balloon was smaller, and then you can point to that exact moment in space and in time when the universe began.
+Yeah. Okay. Cool. Thanks for calling in from abroad. So we're stuck in a paradigm of mind where when an event happens, you can go point. Oh, it happened right there. All right. But we're less we in our minds. We don't think of events happening at a time. In a coordinate, right? So the Big Bang happened everywhere, 13.7, 13.8 billion years ago. So you, so I can point to it, but I'm pointing backwards on the timeline to show you when it happened, and the when is no less legitimate than where when I'm localizing things in space and time for you. So everything you see participated in that expansion and continues to do so. And if we drop one of the dimensions of this analogy to perhaps shine a little better light on it, and you've probably heard this example before, you think of an expanding balloon. So now all space is now the surface of a balloon. The surface is expanding. If you inflate the balloon, and you say, "Well, where is the center of this expansion? Where is it coming from?" It's not on the surface of the balloon anymore. It is back through time. So you have to look in the time dimension back when the balloon was smaller, and then you can point to that exact moment in space and in time when the universe began.
 
 [02:03:26] Art Bell:  
 Okay. Very quickly to the phones. You're on the air. Hi. Hello.
@@ -1214,10 +1220,10 @@ If you just see the blimp in the sky, in those images, you have no idea how big 
 True.
 
 [02:12:45] Neil deGrasse Tyson:  
-Is it a half a mile across? Is it a toy blimp? Until you came near the trees, until it's something that and it's something behind it and something in front of it. So it makes judging the size very difficult. So at night, there are things you can't see and that's why so many such sightings were reported at night rather than in the daytime. Okay. So I generally have binoculars with me at all times. I pull out my binoculars and try to find out what it is. And if I don't know it, if I can't figure out what it is, I say, oh, it's a mystery. Okay. Were they doing something cool over in Area 51? So
+Is it a half a mile across? Is it a toy blimp? Until you came near the trees, until it's something that and it's something behind it and something in front of it. So it makes judging the size very difficult. So at night, there are things you can't see and that's why so many such sightings were reported at night rather than in the daytime. Okay. So I generally have binoculars with me at all times. I pull out my binoculars and try to find out what it is. And if I don't know it, if I can't figure out what it is, I say, oh, it's a mystery. Okay. Or they're doing something cool over in Area 51. So
 
 [02:13:20] Art Bell:  
-Well, that's my guess. This thing was about 150 feet above me. I'm telling you, Professor, it was close. And get this as a follow up, about a week later, the local newspaper made an inquiry of the Air Force Base Nellis. Nellis reported back in the newspaper. Oh yes, there was a secret mission at about that time that flew over the Pahrump Valley. It was a C-130 aircraft. I was in the Air Force, Professor, and I flew in C-130. I guarantee you would have rattled my teeth at that altitude.
+Well, that's my guess. This thing was about 150 feet above me. I'm telling you, Professor, it was close. And get this as a follow up, about a week later, the local newspaper made an inquiry of the Air Force Base Nellis. Nellis reported back in the newspaper. Oh yes, there was a secret mission at about that time that flew over the Pahrump Valley. It was a C-130 aircraft. I was in the Air Force, Professor, and I flew in C-130. I guarantee you, it would have rattled my teeth at that altitude.
 
 [02:13:57] Neil deGrasse Tyson:  
 Yeah, you can't mistake a C-130, but it could have been a drone, for example. You know, drones are pretty silent, and they would move exactly as you're describing. You're saying defying gravity, therefore it must have been lighter than air. No, it could have had propellers. You know, silent plastic propellers like a drone.
@@ -1247,7 +1253,7 @@ Hi.
 Big fan. Huge fan of Neil deGrasse Tyson too. The multiverse as a comic book fan, I'm already familiar with it. I was wondering if I would ever be able to meet my doppelganger out there.
 
 [02:15:04] Neil deGrasse Tyson:  
-Oh, yes. So what you're implying there is that, given the multiverse, there would be countless other universes in every possible combination of atoms and events and probabilities, and so there's surely one with one that has one person just like you out there, or maybe exactly you. And it's an intriguing thought. I have my skepticism of how large these infinities are. There, it turns out there are hierarchies of infinities. Some infinities are larger than others, and I plan to do some calculations on this to confirm for myself how big that infinity is. Because if it's not a big enough infinity, we're not going to get you. We'll just get sort of other universes, and the variations in all those universes will not be enough to find a universe that'll make someone just like you. It's much more likely that you'll find someone else who looks like you on Earth. So why don't you start there? Be happy with that, because the multiverse of you is a long time coming.
+Oh, yes. So what you're implying there is that, given the multiverse, there would be countless other universes in every possible combination of atoms and events and probabilities, and so there's surely one with one that has one person just like you out there, or maybe exactly you. And it's an intriguing thought. I have my skepticism of how large these infinities are. There, it turns out there are hierarchies of infinities. Some infinities are larger than others, and I plan to do some calculations on this to confirm for myself how big that infinity is. Because if it's not a big enough infinity, we're not going to get you. We'll just get sort of other universes, and the variations in all those universes will not be enough to find a universe that'll make someone just like you. It's much more likely that you'll find someone else who looks like you on Earth. So once you start there, be happy with that, because the multiverse of you is a long time coming.
 
 [02:16:08] Art Bell:  
 Okay, Simon. Thanks for the question. Where are you, by the way?
@@ -1358,7 +1364,7 @@ No, I would try to get data on it. I would get video cameras. I would get sound 
 Yeah.
 
 [02:22:14] Neil deGrasse Tyson:  
-As much data as I possibly could. Then I would say, here's something I saw last night, and here's the data on it, and I would publish that for sure.
+I would get as much data as I possibly could. Then I would say, here's something I saw last night, and here's the data on it, and I would publish that for sure.
 
 [02:22:23] Art Bell:  
 Well, that'd be great if you had all those things handy. But you know, a lot of times when you see these things, A, you're in shock, and B, nothing's handy.
