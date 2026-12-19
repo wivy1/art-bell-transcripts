@@ -459,7 +459,13 @@ Egos are pretty invested in.
 That's okay. Different scientists. Some of them, they go and they get grants, and so they can't even say they know me. You know, publicly, they can't even say they know me because they lose their grant money. And I understand this. You know, I'm independent. You know, I don't depend on politics, so I can sit here and talk with you and tell you I'm going to present all of these things to the public in the right format with the right support system because I want you to have it. And remember, this is only just one of my pieces of hard evidence. And anybody would take a look at this hard documentation and say, "What has happened? What is going on here?" And so I want them to tear it to shreds. I want them to take a look, like I said at the very beginning: is there manipulation of the video? Is there somehow the video was taken from a strange angle that makes it look like the building's not there when it was there all the time? All of that has been gone through because that's how I think. When I deal, when I work with other experts in a variety of fields, I look at their work and I'm critiquing it myself, going, "Is this somebody who can really meet me and bring to the table everything they know, and if they discover something that I have that they realize alters their data, are they willing to advance their data?" Those are the type of people that I'm-
 
 [01:15:17] Art Bell:  
-Yeah, a lot of scientists, of course, are not willing to do that at all. But okay, that's one very good piece of evidence. I will admit, we've got time, so if you have other evidence, other things that you've documented, I'd love to hear about them.
+Yeah, a lot of scientists, of course, are not willing to do that at all.
+
+[01:15:21] Starfire Tor:  
+But many are.
+
+[01:15:23] Art Bell:  
+Okay, that's one very good piece of evidence. I will admit, we've got time, so if you have other evidence, other things that you've documented, I'd love to hear about them.
 
 [01:15:33] Starfire Tor:  
 Great, I'll share them with you.
@@ -491,7 +497,19 @@ You are aware.
 I'm aware, not of what you're talking about. You're making it rain. That I did not know. I'm hearing this for the first time, but I am aware of intention experiments.
 
 [01:21:43] Art Bell:  
-Okay, all right. Well, we did this on the air in front of millions of people, and we did it eight or nine times. Oh, you should definitely look into that because it is as real as a heart attack. So, you call it one thing, call it focusing intention or mass consciousness or whatever you want to call it. But do you see it as different from reality shift manifestation?
+Okay, all right. Well, we did this on the air in front of millions of people, and we did it eight or nine times.
+
+[01:21:48] Starfire Tor:  
+I'm going to want to study that, too.
+
+[01:21:50] Art Bell:  
+Oh, you should definitely look into that because it is as real as a heart attack.
+
+[01:21:52] Starfire Tor:  
+I like it, thank you.
+
+[01:21:55] Art Bell:  
+So, you call it one thing, call it focusing intention or mass consciousness or whatever you want to call it. But do you see it as different from reality shift manifestation?
 
 [01:22:06] Starfire Tor:  
 No, no, no. As I said, I did not discover reality shifts. They are a natural part of the human ability. What I did do was I discovered what it actually is, how it works, the mechanism. And because I discovered the mechanism, I've been able to create protocols that, if you follow my protocols, you get a reality shift. Okay. So. Here's how it worked in a nutshell. I've already explained that the brain is the interface to the core matrix, and even the dreaming brain accesses the streaming data from coexisting timelines. That's mainly what dreams are. So what I've taught is that let's say you have these wildfires in California. In fact, this is exactly how we did it. This is documented. Anybody can come onto my list, or they can join my Facebook, and they can actually see. They can go back and look at the timestamps and read what I wrote and read the responses, including Whitley Strieber's, and you will see that this actually happened. Okay, and yes, those will be very familiar to you now, Art.

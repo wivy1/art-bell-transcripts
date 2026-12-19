@@ -916,7 +916,13 @@ Okay, I kind of get that because Latin's a dead language, and so its meanings ar
 And also they removed 70% of the traditional prayers were ripped out of the mass. So it's not just that they brought it into English; they changed almost everything, and it was done. The Novus Ordo Mass, which was promulgated by Paul VI on April 3, 1969, it was promulgated and devised this new mass with the help of six Protestant ministers, and that's why it's so Protestant. And they ripped out all the prayers and altar railings. No longer there, the tabernacles off to the side. Altar girls are now used, which were condemned specifically by three different popes. You have people all over the altar going into the tabernacle, communion the hand, and it's just all kinds of things that it's circus masses, clown masses, kitty masses, animal masses. This is no exaggeration. This isn't the real mass.
 
 [01:53:13] Art Bell:  
-All right, caller. I think the caller had a second question.
+All right, caller.
+
+[01:53:15] Michael Dimond:  
+It's a different mass.
+
+[01:53:16] Art Bell:  
+Got it. I think the caller had a second question.
 
 [01:53:19] Caller 15 (Kevin):  
 Yeah, the issue of Mary has always kind of bothered me because you know the apparitions of Mary and her giving certain revelations to people that doesn't it doesn't seem to fit with how God is revealed throughout Scripture, where it's either through Scripture or through a prophet. Whereas Mary, I mean, I kind of look at her as she's as alive as my dead grandparents are. You know, Jesus Christ is the only person who is alive and can intercede on her behalf and to
