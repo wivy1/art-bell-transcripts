@@ -1067,7 +1067,7 @@ Those are the reasons, but you know what? There was not a good financial reason 
 Yeah, I know Nevada. I think Nevada makes it pretty hard to do, but go ahead.
 
 [01:16:50] Art Bell:  
-Well, I mean, it's individual. This particular co-op is what I'm talking about. And what they said was, yes, there is provision for this, but it would require that we come out and install a new meter, another meter, which of course you have to pay for, and then they would pay me wholesale. In other words, as I sold power to them, they would pay me the wholesale price, the same price they pay other people who sell them power. Yeah, that's what they would be willing to pay, and so I balance that. These are the things you do if you really have a system like mine. So I balance that against just instead using the power myself, and I would in effect then be offsetting their retail rate. So for me to sell it to them wholesale is really stupid. Instead, I'd be better off using it, which I am myself at what amounts to the retail rate.
+Well, I mean, it's individual. This particular co-op is what I'm talking about. And what they said was, yes, there is provision for this, but it would require that we come out and install a new meter, another meter, which of course you have to pay for, and then they would pay me wholesale. In other words, as I sold power to them, they would pay me the wholesale price, the same price they pay other people who sell them power. Yeah, that's what they would be willing to pay, and so I balanced that. These are the things you do if you really have a system like mine. So I balance that against just instead using the power myself, and I would in effect then be offsetting their retail rate. So for me to sell it to them wholesale is really stupid. Instead, I'd be better off using it, which I am myself at what amounts to the retail rate.
 
 [01:17:48] Mark McLaughlin:  
 Right.
@@ -1388,7 +1388,7 @@ Right now, the U.S. gets less than one percent of its energy electricity. We're 
 We are what we are.
 
 [01:31:19] Mark McLaughlin:  
-Yeah, I know, but I do think there's a lot of people that care. And why do you think GM's so fired up about putting out that vehicle?
+Yeah, I know, but I, I do think there's a lot of people that care. And why do you think GM's so fired up about putting out that vehicle?
 
 [01:31:28] Art Bell:  
 I don't know. After hearing what you said about hybrids, I know. I don't have the slightest idea.
@@ -1838,7 +1838,7 @@ Absolutely. And more specifically, I think propulsion systems and such.
 Are we working on that stuff?
 
 [01:50:53] Mark McLaughlin:  
-NASA's got NASA's spending money on it. You know, there was this guy from Russia who started working as in grad student in Norway.
+NASA's got NASA's spending money on it. You know, there was this guy from Russia who started working as in a, as a grad student in Norway.
 
 [01:51:01] Art Bell:  
 A guy from Russia. We'll pick it up there after the top of the hour. All right.
@@ -2149,8 +2149,8 @@ That's interesting. All right, I've never heard that said before. So and there a
 [02:09:21] WPRO Announcer (recording):  
 News Talk Radio 630 WPRO.
 
-[02:09:44] AccuWeather Forecaster:  
-And colder overnight with a few flurries. Low 22 Tuesday. Brisk and cold, partly sunny. High 34. Partly to mostly cloudy Tuesday night. Low 26. With WPRO's exclusive AccuWeather, I'm Reggie Lux.
+[02:09:44] Reggie Luck:  
+Brisk and colder overnight with a few flurries. Low 22. Tuesday, brisk and cold, partly sunny. High 34. Partly to mostly cloudy Tuesday night. Low 26. With WPRO's exclusive AccuWeather, I'm Reggie Luck.
 
 [02:10:03] WPRO Announcer (recording):  
 You can depend on AccuWeather at News Talk Radio 630 WPRO.
@@ -2582,7 +2582,7 @@ Yeah, we did talk about that.
 Yes. So, yes. I agree with him then.
 
 [02:32:18] Art Bell:  
-Understand, but it's still going to take, and this is what we're covering, that he apparently didn't listen to very carefully, a long period of time for it to become financially viable to do and to transfer our society, which is now absolutely dependent on fossil fuels, and will be for our lifetimes. Yes, I agree with you. I mean, it's something people have to understand. These are the Rockies. You're on the air. Hello.
+Understand, but it's still going to take, and this is what we're re-covering, that he apparently didn't listen to very carefully, a long period of time for it to become financially viable to do and to transfer our society, which is now absolutely dependent on fossil fuels, and will be for our lifetimes. Yes, I agree with you. I mean, it's something people have to understand. East of the Rockies, you're on the air. Hello.
 
 [02:32:42] Caller 24:  
 You were talking about numbers a little bit ago, and the one time that you mentioned numbers, it sounded like that it might be less time than you talk about the rest of the program. I mean, you said $10,000 would be about what the solar energy would cost, but that ought to be payable within eight years. I would say.
