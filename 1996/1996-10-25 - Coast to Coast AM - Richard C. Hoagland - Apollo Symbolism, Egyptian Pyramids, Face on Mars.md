@@ -83,10 +83,10 @@ Wait a minute! You don't have pictures of Atlantis, and you're going to try and 
 What we do have in radio, which is why is my favorite medium, is we have a little cherished quality of the human system, the human imagination, called imagination.
 
 [00:07:03] Art Bell:  
-Theater of the mind,
+Theater of the mind, Richard.
 
 [00:07:04] Richard C. Hoagland:  
-Richard. Exactly, and with all the data that we have presented over the years, we're going to draw upon all of that this evening, in the wee hours of this morning, as the Terminator sweeps westward, and we are going to limn out the most extraordinary puzzle, connecting the dots, as my friend Zohar Anima said in Washington this morning, and by the end of this program, I hope that people will be intrigued. They will want to pursue the evidence we're going to lay out on the worldwide web at Enterprise on our website. They are going to want to join us at Cape Canaveral on the third of November when Doctor Doctor, yes yes Ken I have just promoted you when Engineer Ken Johnston Jr. Formerly at NASA currently at Boeing
+Exactly, and with all the data that we have presented over the years, we're going to draw upon all of that this evening, in the wee hours of this morning, as the Terminator sweeps westward, and we are going to limn out the most extraordinary puzzle, connecting the dots, as my friend Zohar Anima said in Washington this morning, and by the end of this program, I hope that people will be intrigued. They will want to pursue the evidence we're going to lay out on the worldwide web at Enterprise on our website. They are going to want to join us at Cape Canaveral on the third of November when Doctor Doctor, yes yes Ken I have just promoted you when Engineer Ken Johnston Jr. Formerly at NASA currently at Boeing
 
 [00:07:46] Art Bell:  
 Is
@@ -707,10 +707,10 @@ You wanted to be there to be able to reveal that, or at least judge it for yours
 I still do because I now know exactly what they're going to do, and I'm going to lay it out on your show tonight.
 
 [00:48:27] Art Bell:  
-And you do think it's going to be a setup, don't you? Yes,
+And you do think it's going to be a setup, don't you?
 
 [00:48:29] Richard C. Hoagland:  
-I do, and I think we can prove it.
+Yes, I do, and I think we can prove it.
 
 [00:48:32] Art Bell:  
 All right.
