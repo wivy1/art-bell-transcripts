@@ -1293,7 +1293,7 @@ Do I think it could be? Yes, of course I think it could be. Of course I think it
 Oh, sorry about that.
 
 [01:44:24] Art Bell:  
-That's all right.
+That's all right. I'll wait.
 
 [01:44:25] Caller 12 (Gilbert):  
 I knew better.

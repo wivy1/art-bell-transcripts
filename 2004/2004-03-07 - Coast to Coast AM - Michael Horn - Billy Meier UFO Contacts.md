@@ -1466,16 +1466,16 @@ I'll tell you the problem with it. In my, my estimation.
 Please do.
 
 [02:07:00] Michael Horn:  
-I think that when someone's going to say, "Well, this isn't good enough," and that the folks at the Skeptics Organization are the ones who've raised the bar every time.
+I think that when someone's going to say, "Well, this isn't good enough," and that the folks at the Skeptics Organization are the ones who've raised the bar every time. They're going to be able to do it.
 
 [02:07:08] Art Bell:  
-Oh, they'll never be happy. They'll never be happy.
+Oh, they'll never be happy.
 
 [02:07:10] Michael Horn:  
-So, but
+They'll never be happy. So—
 
 [02:07:11] Art Bell:  
-It doesn't matter. Why not go after some negatives anyway?
+But it doesn't matter. Why not go after some negatives anyway?
 
 [02:07:14] Michael Horn:  
 Because here's the real kicker: there still are metal samples available. If you get

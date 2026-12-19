@@ -2630,7 +2630,7 @@ Oh, I know it well. How did you absorb what you heard from Ingo Swann tonight?
 I find him rather interesting. One thing I was curious about asking him some time was: would it interfere with someone who already is sensitive to the other side? I am. I had a near-death experience at the age of four.
 
 [03:01:01] Art Bell:  
-Would it interfere with somebody sensitive?
+Would it interfere with somebody sensitive to the other side?
 
 [03:01:03] Caller 5 (Leslie):  
 Well, would it interfere or would it help? That's what I'm curious about.

@@ -563,7 +563,7 @@ And Paulina Zelitsky's out on a boat in Mexico somewhere. Well, and it could be 
 For the first time in 25 years.
 
 [00:38:12] Art Bell:  
-Yes, but obviously not.
+Yes, but I'm asking you to ask.
 
 [00:38:15] Richard C. Hoagland:  
 Remember what you asked me during one of the New Year shows a couple years ago. My forecast, my prediction.
