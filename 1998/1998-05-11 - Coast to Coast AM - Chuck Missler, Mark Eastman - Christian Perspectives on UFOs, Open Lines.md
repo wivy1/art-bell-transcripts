@@ -2116,7 +2116,13 @@ Yes.
 Yeah. Hybrid. Right.
 
 [02:54:31] Mark Eastman:  
-Art, you know how with the abduction scenario, a lot of the people that, for example, David Jacobs in his book Secret Life wrote about women who claim that they've seen the fruit of the unions. They state that the hybrids are very frail, sickly. In some cases, very frail looking individuals. Yes. Yes. Yes. That would be expected with this whole Nephilim thing, because angels, being immortal beings, the Bible says that God inhabits eternity. Presumably, that's the place where angels dwell as well. They would not be subject to the decaying effect of the second law of thermodynamics, which is a time-bound concept. And so, we would see angelic, in effect, DNA not decaying with the advance of in our time domain, but ours has decayed. So the mixture in the 20th century was not is not like it was, you know, back in the days of Noah. And so the beings we would expect genetically would be more frail, and that's what we see in some of these beings, the grays, you know, especially. So I think would be most likely dealing with a hybrid entity.
+Art, you know how with the abduction scenario, a lot of the people that, for example, David Jacobs in his book Secret Life wrote about women who claim that they've seen the fruit of the unions. They state that the hybrids are very frail, sickly. In some cases, very frail looking individuals.
+
+[02:54:48] Art Bell:  
+Yes. Yes. Yes.
+
+[02:54:49] Mark Eastman:  
+That would be expected with this whole Nephilim thing, because angels, being immortal beings, the Bible says that God inhabits eternity. Presumably, that's the place where angels dwell as well. They would not be subject to the decaying effect of the second law of thermodynamics, which is a time-bound concept. And so, we would see angelic, in effect, DNA not decaying with the advance of in our time domain, but ours has decayed. So the mixture in the 20th century was not is not like it was, you know, back in the days of Noah. And so the beings we would expect genetically would be more frail, and that's what we see in some of these beings, the grays, you know, especially. So I think would be most likely dealing with a hybrid entity.
 
 [02:55:34] Art Bell:  
 So then, are they helping us, or are we helping them?
@@ -2227,7 +2233,13 @@ Hi. This is Roger, KJJR at Kalispell, Montana.
 Hello, Roger.
 
 [03:03:42] Caller 15 (Roger):  
-As I've been listening, I've had a lot of different things come to mind. You just mentioned the cattle mutilations, and I know Great Falls is a big area for that. It sure is. And I was thinking about the life is in the blood, and when you're talking about the nephilim and so forth, and the genetic code, and so all that ties together, I'd say.
+As I've been listening, I've had a lot of different things come to mind. You just mentioned the cattle mutilations, and I know Great Falls is a big area for that.
+
+[03:03:49] Art Bell:  
+It sure is.
+
+[03:03:50] Caller 15 (Roger):  
+And I was thinking about the life is in the blood, and when you're talking about the nephilim and so forth, and the genetic code, and so all that ties together, I'd say.
 
 [03:04:01] Chuck Missler:  
 Yeah, I think Roger, I think you're right. I think most people who studied them and also studied the UFOs tend to link them together. There are some ranchers that feel that the government's screwing around or something, but I think there's a lot of evidence. There's a lot of blood gone. That and they're dropped from great heights. Some of them have the backbones. And there's a number of aspects that seem to characterize the cattle mutilations that certainly are suggestive of some kind of high technology hanky panky.
@@ -2401,7 +2413,13 @@ Well, that's Jason. That's a good question because part we obviously only know w
 All right, first time caller line. You're on the air with Chuck Missler and Dr. Mark Eastman. Hi,
 
 [03:18:02] Caller 18 (Bill):  
-Mr. Bell. Yes, this is Bill up in the Twin Cities. Love your show.
+Mr. Bell.
+
+[03:18:03] Art Bell:  
+Yes.
+
+[03:18:04] Caller 18 (Bill):  
+This is Bill up in the Twin Cities. Love your show.
 
 [03:18:06] Art Bell:  
 Thank you, Bill.

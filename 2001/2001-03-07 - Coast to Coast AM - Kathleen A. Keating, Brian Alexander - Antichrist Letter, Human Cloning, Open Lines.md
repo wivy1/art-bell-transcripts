@@ -389,7 +389,13 @@ Yeah, yeah. I had a question for you. I've been listening intently about the sta
 Yes.
 
 [00:34:18] Caller 4 (Dan):  
-And I wanted to ask you if you'd ever heard of a broadcast called Alternative 3. Oh yes, you have heard that. Sure. What I didn't know about that, if anyone else had heard of that in a long time, This was years ago. I was a kid. I saw this. Yeah, I know. I had no idea what the if it was at the time a hoax or what. I looked at it that way. Is that right?
+And I wanted to ask you if you'd ever heard of a broadcast called Alternative 3.
+
+[00:34:25] Art Bell:  
+Oh, yes.
+
+[00:34:25] Caller 4 (Dan):  
+You have heard that? Sure. What I didn't know about that, if anyone else had heard of that in a long time, This was years ago. I was a kid. I saw this. Yeah, I know. I had no idea what the if it was at the time a hoax or what. I looked at it that way. Is that right?
 
 [00:34:42] Art Bell:  
 Yeah, I looked at it that way.
@@ -1619,7 +1625,13 @@ Yes, sir. I got a couple things for you that'll make some of these people seem l
 Really?
 
 [01:38:00] Caller 17 (Dennis):  
-Oh yeah. All right. Okay. Well, first of all, if the Bible is untrue, then any idea that comes along is as good as the next idea. But if the Bible is true, there are a lot of people in trouble, especially Christians.
+Oh yeah.
+
+[01:38:00] Art Bell:  
+All right.
+
+[01:38:01] Caller 17 (Dennis):  
+Okay. Well, first of all, if the Bible is untrue, then any idea that comes along is as good as the next idea. But if the Bible is true, there are a lot of people in trouble, especially Christians.
 
 [01:38:18] Art Bell:  
 And a lot of my callers.

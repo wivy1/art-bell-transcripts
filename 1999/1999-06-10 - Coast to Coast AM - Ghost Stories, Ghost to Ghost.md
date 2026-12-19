@@ -2049,7 +2049,13 @@ Yeah.
 But as you point out, the Japanese have thought this to be true for more years than we've been alive.
 
 [02:05:20] Caller 16 (Jesse):  
-For centuries. Yes, indeed. But to go back to the story, though, of the school, the women's college where I work, the people who worked there, the security guards, have seen these phantoms, if you will, these ghosts. And in fact, one Sunday morning, it was a couple years ago, one of the security guards was at his post, and he looked up and saw three or four of these phantoms walking down the road. And you know, in Japan, a ghost doesn't have feet.
+For centuries.
+
+[02:05:21] Art Bell:  
+Yes, indeed.
+
+[02:05:21] Caller 16 (Jesse):  
+But to go back to the story, though, of the school, the women's college where I work, the people who worked there, the security guards, have seen these phantoms, if you will, these ghosts. And in fact, one Sunday morning, it was a couple years ago, one of the security guards was at his post, and he looked up and saw three or four of these phantoms walking down the road. And you know, in Japan, a ghost doesn't have feet.
 
 [02:05:54] Art Bell:  
 Yes.

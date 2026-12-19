@@ -1116,7 +1116,13 @@ At the very least, and that would be a what a multi. multi-billion-dollar hit.
 Yes, it would, but you see what I'm saying. It's inconceivable, or at least I hope it's inconceivable, to you that a company could withhold the cure for cancer. But you know, in the same breath, we're talking about withholding the cure to not just cancer, but heart disease, diabetes, Alzheimer's disease, et cetera, et cetera. It's a hundred times more pernicious to withhold the cure to aging, because aging's a disease, just as cancer is a disease.
 
 [01:38:05] Art Bell:  
-I guess we have to get used to thinking of it that way, because I don't right now. No, no, no. Cancer is a disease. Heart disease. I understand that diseases of the brain, but aging-I've never thought of as a disease. I've thought of it as an inevitability, something that, you know, ashes to ashes. I mean, it's meant to be. And
+I guess we have to get used to thinking of it that way, because I don't right now.
+
+[01:38:11] Ronald Klatz:  
+No, no, no.
+
+[01:38:12] Art Bell:  
+Cancer is a disease. Heart disease. I understand that diseases of the brain, but aging-I've never thought of as a disease. I've thought of it as an inevitability, something that, you know, ashes to ashes. I mean, it's meant to be. And
 
 [01:38:31] Ronald Klatz:  
 All you just said-the magic words are " it's meant to be." Well, as long as aging is meant to be, we're never going to find a cure for it. It wasn't until polio was not meant to be that you know the medical profession was free to actually look for new ways of treating the disorder.
