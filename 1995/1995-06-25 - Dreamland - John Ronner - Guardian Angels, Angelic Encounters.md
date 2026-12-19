@@ -218,7 +218,7 @@ Yes, yes.
 As you get older, you tend to realize your own mortality more, and so you think about it more. And
 
 [00:21:44] John Ronner:  
-I think there's a tendency for most of us who develop normally to become more spiritual as we get older. The process is called maturing. I think this is happening in the culture at large. I think the intellectual elite is changing its mind about the basic nature reality, and I think you see signs of this change of mind. You see it in the media, for example.
+I think there's a tendency for most of us who develop normally to become more spiritual as we get older. The process is called maturing. I think this is happening in the culture at large. I think the intellectual elite is changing its mind about the basic nature of reality, and I think you see signs of this change of mind. You see it in the media, for example.
 
 Last year we had a whole raft of specials on angel encounters in which the spiritual and the metaphysical is given the best. I would say that the spiritual and metaphysical subjects are getting the best press today than they ever have in my lifetime, and I have a clear memory going back to the early '60s, and I can remember in the '60s as a you know as a teenager sitting on the front porch of my duplex in Alabama, you know, reading the newspapers or whatever. If anybody dared to express a metaphysical experience, heaven help them, you know, because they were immediately surrounded by an they were immediately followed in the print report or the or the broadcast by an expert saying they had seen the planet Venus or the
 
@@ -281,7 +281,7 @@ To try to ease your transition into oblivion because your body wants to resist t
 Right.
 
 [00:31:35] John Ronner:  
-I've heard, you know, the problem with all of these explanations is they're not explanations. And then don't forget none of them explain where you get this knowledge from.
+I've heard, you know, the problem with all of these explanations is they're non-explanations. And then don't forget none of them explain where you get this knowledge from.
 
 [00:31:42] Art Bell:  
 Don't forget the brain cells dying from the outside moving inward, accounting for what some doctors say is this center core of light.
@@ -297,7 +297,7 @@ Where do they get this knowledge from, and also where do they get this perspecti
 
 Michael Sabom, Atlanta cardiologist, was one of the researchers who followed Raymond Moody. You know, Raymond Moody came out with his book on the near-death experience in the mid nineteen seventies, and woke the whole country up to the near-death experience, but Moody was not actually doing scientific research. He was just collecting anecdotes, and he put it all together into the different stages of the near-death experience, so that people would have a handle on what was going on. And he was followed by researchers like Sabom and Kenneth Ring, the Connecticut psychologist, and Bruce Greyson, and so on, who did scientific research.
 
-Now Sabom addressed the good guesser theory. Okay, the idea that they're just good guesses, they're old hands in the hospital. That's how come they know what's going on.
+Now Sabom addressed the good guesser theory. Okay, the idea that they're just good guessers, they're old hands in the hospital. That's how come they know what's going on.
 
 He got himself two groups: a control group and experimental group. Control group had no recollection whatsoever while they were clinically dead of anything that went on. No recollection of an NDE. The experimental group claimed to have been out-of-body watching the whole thing. Both groups were given questionnaires to fill out before they had a chance to be briefed, you know. After they were resuscitated, to describe what had happened, and of course, you know, the experimental group that claimed to have witnessed all this stuff out-of-body was largely successful in describing what had happened, and the control group that had no recollection, well, they fumbled miserably. They couldn't begin to describe what had happened.
 
@@ -307,7 +307,7 @@ So I, you know, we're back to what we said earlier. There's no scientific proof 
 All right, I want enough. Let me ask you, stop and ask you a question. I don't know whether you happen to catch the 60 Minutes episode or not. Was on a few weeks ago.
 
 [00:34:24] John Ronner:  
-No, I missed it, but tell me about it. I like to hear this.
+No, I missed it, but tell me about it. I'd like to hear this.
 
 [00:34:26] Art Bell:  
 Okay, well, it covered an op. This poor lady had a brain aneurysm, a big one. In other words, a big bulbous expansion of you know a blood vessel or whatever in her brain.
@@ -392,7 +392,7 @@ Later, I tried to find the man that saved the crane and those guys' lives. I cou
 Again, from an anonymous author and location. That was for you, John. What do you think?
 
 [00:43:26] John Ronner:  
-Oh, I think it's a classic story. I really appreciate the fact that he took the time to send it in. It's a this is a this is an example of the angel-in-disguise, or what many people feel would be the angel-in-disguise. And certainly, that's the the facts. the man who facts that-that's his opinion. In this kind of category of experience, the angel looks like a human being, acts like a human being, but there are so many uncanny little details surrounding the incident that by the time it's over, as in the case with this crane operator, the person is convinced that this could not have been a human being after all, despite the fact that it looked to be that way.
+Oh, I think it's a classic story. I really appreciate the fact that he took the time to send it in. It's a this is a this is an example of the angel-in-disguise, or what many people feel would be the angel-in-disguise. And certainly, that's the the facts. the man who faxed that-that's his opinion. In this kind of category of experience, the angel looks like a human being, acts like a human being, but there are so many uncanny little details surrounding the incident that by the time it's over, as in the case with this crane operator, the person is convinced that this could not have been a human being after all, despite the fact that it looked to be that way.
 
 [00:44:02] Art Bell:  
 Wouldn't it almost be necessary on occasion they would disguise themselves in a form that we would understand so as not to totally throw the person off?
@@ -810,10 +810,10 @@ It is.
 How do you respond to that, John? Basically, he's saying the Bible says don't do what you're doing.
 
 [01:19:04] John Ronner:  
-Well, I think some of the biblical writers were of that opinion, and but the ancients had had different opinions about that both ways. Contact. First of all, there are some people who are troubled by the idea that you might want to try to summon the dead. I think Saul got into trouble in the Old Testament for what was it? Going to the witch of Endor to conjure the Samuel, and then he was rebuked by Samuel as a result. That may be as much because Saul defied the will.
+Well, I think some of the biblical writers were of that opinion, and but the ancients had had different opinions about that both ways. Contact. First of all, there are some people who are troubled by the idea that you might want to try to summon the dead. I think Saul got into trouble in the Old Testament for what was it? Going to the witch of Endor to conjure the judge Samuel, and then he was rebuked by Samuel as a result. That may be as much because Saul defied the witch of Endor.
 
 [01:19:36] Caller 4:  
-Give a quick statement because I know you're limited on time. You're talking about intuitive. Yeah, I've led my life that way, and sometimes even take it for granted as something that I seem to either learned or acquired early in life. I ride motorcycle, so you got to be very conscious. But I take it in every form of life activity. I would be on the road, and I think, no, I'm not going to pass this vehicle. No, I'm not going to change lanes. It was just like a mental game or a gut feeling, I guess, for lack of better words. And sure enough, had I have done what most people or you commonly see people do, or maybe done yourself, yes, there would have been an oncoming obstruction of some form or another in the road.
+I'll give a quick statement because I know you're limited on time. You're talking about intuitive. Yeah, I've led my life that way, and sometimes even take it for granted as something that I seem to have either learned or acquired early in life. I ride motorcycle, so you got to be very conscious. But I take it in every form of life activity. I would be on the road, and I think, no, I'm not going to pass this vehicle. No, I'm not going to change lanes. It was just like a mental game or a gut feeling, I guess, for lack of better words. And sure enough, had I have done what most people or you commonly see people do, or maybe done yourself, yes, there would have been an oncoming obstruction of some form or another in the road.
 
 Another, a quick story here. I probably shouldn't mention the person's name because they're no longer living to defend what I'm saying. So you just have to take it at face value. This happened many years ago with a famous short man, black entertainer.
 
@@ -1332,7 +1332,7 @@ There is one new star. The only mention I've heard of it so far has been on the 
 All right. Well, John,
 
 [01:58:51] John Ronner:  
-You're talking about like a you're not talking about a nova. You're not talking
+You're talking about like a—you're not talking about a nova. You're not talking about a nova where a sun goes—
 
 [01:58:55] Art Bell:  
 John, John, John, John. We're out of time.
