@@ -199,7 +199,7 @@ Here we go.
 [00:20:57] Art Bell:  
 All right,
 
-[00:20:57] Recorded witness:  
+[00:20:57] Unknown Speaker 1 (recording):  
 Traveling from Boston to Gilman from. it's a three-hour drive. And what happened was, I was driving, I got pretty close to my destination, and I was on a very desolate road. It's Route Number One Thirty Five, right? Heading northeast on this route, and next to a sign, Mount Misery Road. I remember seeing that. I had noticed some lights in the sky, and I had pulled my car over to the side of the road. And at that point, I think what happened was my rear window defogger came on, and it made like a buzzing noise or something that kind of startled me. I didn't know what it was, and I it's never made that noise before. And I had shut that off and looked up and noticed these lights. And I had gotten out of the car, and about maybe two three hundred feet above me was a huge object. It was, I mean, really big. I can't give you like an estimate on how big it was, but I've flown on big giant planes like seven forty seven. I would say it was maybe twice the size of that, and it was shaped like a boomerang, and it had lights all along the bottom of the. I guess you would call them wings. The boomerang thing itself, whatever the frame of the object was, and on the very bottom of it there was a round bubble like window. I was very scared. I'll tell you, I I didn't know what to do or what what to make of it, and it didn't do anything. It just sat there over the road, and there was nobody around. It was so desolate out there, and the next thing you know, it just shot straight off up in the air, and.
 
 [00:22:25] Art Bell:  

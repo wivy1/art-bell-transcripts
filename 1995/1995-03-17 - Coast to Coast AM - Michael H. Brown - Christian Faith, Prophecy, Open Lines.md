@@ -1371,7 +1371,7 @@ Well, let's put it this way: I've had my own experiences, and I've heard people 
 [02:15:49] Art Bell:  
 No, I'm afraid we're not kidding. Thank you very much for the call, all the way from Calgary. We'd love, love to be on the air in Calgary. So give all that to your program director. We're getting ready to make some moves in Canada, and I'll be telling all of you more about that. Celebrating 151 affiliates here and 100.
 
-[02:16:39] Network Announcer (recording):  
+[02:16:39] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702, seven, 1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [02:17:03] Art Bell:  

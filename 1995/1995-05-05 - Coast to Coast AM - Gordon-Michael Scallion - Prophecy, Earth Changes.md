@@ -1225,7 +1225,7 @@ The southeast portion of the United States is excellent, some of the best portio
 [01:57:37] Art Bell:  
 Gordon, you can almost close your eyes, and as you picture the fracture you talk about in the big one in the center of the United States, you can easily see why what you're saying would occur to the coasts would occur. I can picture that in my mind. Gordon, stay right where you are. Gordon-Michael Scallion is my guest. It's a rough message. If you want more, there'll be more in a moment.
 
-[01:58:09] CBC call-in promo (recording):  
+[01:58:09] Unknown Speaker 1 (recording):  
 You're listening to Coast to Coast A.M. with Art Bell, live on the CBC Radio Network. To call the show toll free from across the nation, dial 1-800-618-8255. That's 1-800-618-8255. The Wildcard Direct Lines are area code 702-727-1295. That's 702-727-1295. And if you've never called the show, try the first-time caller line at 702-727-1222. Anybody east of the Rocky Mountains can use the first-time caller line at 702-727-1222.
 
 When your call is answered, please turn your radio down. Each caller will be allowed up to three minutes, giving more listeners a chance to join in. And now, enjoy Coast to Coast AM with Art Bell.

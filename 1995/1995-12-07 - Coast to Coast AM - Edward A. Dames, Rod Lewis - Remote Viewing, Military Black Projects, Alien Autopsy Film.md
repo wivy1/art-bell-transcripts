@@ -2882,7 +2882,7 @@ So why couldn't he be?
 [03:21:14] Caller 34 (John):  
 Ask any of the shamans. As a matter of fact, the man who told me was a Navajo shaman named, uh—
 
-[03:21:21] Announcer (recording):  
+[03:21:21] Unknown Speaker 1 (recording):  
 Call toll free one eight hundred six one eight eight two five five.
 
 [03:21:26] Art Bell:  

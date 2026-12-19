@@ -2456,7 +2456,7 @@ Another point I wanted to get to on the Freemen situation. I think there's, I've
 [02:37:30] Art Bell:  
 Well, that's, sir, there's been a lot of that that's gone on. It's just that people have ignored it. The Grace Commission is a very good example. They issued a report that documented billions of dollars in waste, not just in military but in all sectors of government. And people chose to attack Peter Grace instead of listening to what he said. We'll be back.
 
-[02:38:25] Announcer:  
+[02:38:25] Ross Mitchell:  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [02:38:50] Art Bell:  
