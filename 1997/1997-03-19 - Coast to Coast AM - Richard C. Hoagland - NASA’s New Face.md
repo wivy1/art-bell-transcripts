@@ -226,7 +226,7 @@ All right, hold that thought. We'll pick up right there when we come back. All r
 [00:22:54] KSTP Station ID:  
 1500 KSTP.
 
-[00:23:05] TRN/CBC network ID (recording):  
+[00:23:05] Ross Mitchell (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [00:23:28] KSTP Station ID (recording):  
@@ -664,7 +664,7 @@ Well, but here's the point: what they've done is to put a comparison side by sid
 [01:05:20] Art Bell:  
 All right, hold that. Hold that thought because we're at the bottom of the hour. We will be right back. Richard C. Hoagland is my guest. We have many things to talk about. Stay right where you are. This is CBC.
 
-[01:05:43] TRN/CBC network ID (recording):  
+[01:05:43] Ross Mitchell (recording):  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:05:52] Art Bell:  
@@ -1294,7 +1294,7 @@ All right, that's where we're going to hold it right now. We're at the bottom of
 [01:48:14] Art Bell:  
 They have a frog levitating. Now, how in God's name can magnetism levitate a biological organism? Well, if you want to see it, it's on my website now, under latest news and items. You go take a look. As they say in the article here, seeing is believing. And during the break, Richard can take a look himself. You're listening to the Independent CBC Radio Network.
 
-[01:48:44] TRN/CBC network ID (recording):  
+[01:48:44] Ross Mitchell (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:49:20] Ross Mitchell (recording):  
@@ -2449,7 +2449,7 @@ All right, hold it right there, Richard. When we come back, we are going to make
 [03:09:00] Art Bell:  
 From the high desert, you're listening to the independent CBC Radio Network. A little new bumper music for you.
 
-[03:09:47] TRN/CBC network ID (recording):  
+[03:09:47] Ross Mitchell (recording):  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [03:09:56] KSTP Station ID (recording):  

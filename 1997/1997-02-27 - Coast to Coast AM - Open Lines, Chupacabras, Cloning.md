@@ -12,7 +12,7 @@ General Schwarzkopf, Norman, Iraqi War, Schwarzkopf, says he doubts that U.S. tr
 [00:21:00] Art Bell:  
 Is there a special woman in your life? If so, then she could sure use a bit of extra help around the house. I'm sure. Absolutely fresh clones is the answer. See your woman's eyes light up when she receives the Magunga shipment of fresh clones in a large triangular crate. More clones than she's ever seen. At Absolutely Fresh Clones, all they grow are clones. As far as the eye can see, they are a clone farm in Southern California. And when you call, they go out and harvest fresh clones. They place a huge selection of the best clones in a large triangular crate, which is then FedExed to you at the very next opportunity. all this for $399.95, which includes shipping and handling. Absolutely fresh clones guarantees their clones will be the freshest and largest shipment of clones that you can get. Their clones, the best workers money can buy. If their clones don't perform to your expectations, return them for a full refund, no questions asked. So, what are you waiting for? Get your special someone out there, out of the house, away from work, and give her clones. Smart guys know that when she has free time, they benefit. Call twenty four hours a day, one eight hundred two clone. That's one eight hundred two clones. Ha ha. We'll probably be right back. This is CBC.
 
-[00:22:49] Network Announcer (recording):  
+[00:22:49] Ross Mitchell (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [00:23:14] Ross Mitchell (recording):  
@@ -474,7 +474,7 @@ Yeah, but you know, the the ocean with the magnetic lines of force of the Earth 
 [00:42:26] Art Bell:  
 That's correct. All right, sir. Thank you very much. It's very much like the whales with their low frequencies talking to each other. Take a break. We'll be right back. This is CBC.
 
-[00:43:40] Network Announcer (recording):  
+[00:43:40] Ross Mitchell (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [00:44:56] Ross Mitchell (recording):  
@@ -714,7 +714,7 @@ That is my question to you. Do you have any sources? I am. I am a letter writer,
 [01:05:17] Art Bell:  
 Well, obviously, begin, thank you, by contacting your state representatives. It's something that can be done, I believe, at the state level, to begin with. Then it may have to travel up the courts. But I've thought this for a very long time. You see, our civil system can be used to literally terrorize somebody financially, because you can charge anybody just about with anything, and they are then, of course, forced to defend themselves, unless they are without means, and then, of course. somebody of a lesser quality will be appointed to defend them. No, I think that the loser in these kinds of things ought to have to pay. And then, if you're really sure you've got a civil case of harm, you're going to bring a case. If you're really sure. But if you're not sure, or if it is frivolous in some manner, then you're not going to bring it because if you lose, you're going to have to cough up the money. And there is a case of somebody what having to cough up $21,000, which for the average person would force them to do exactly what she's doing, and that is put their house on the market, and it would ruin their lives. Now, you all think about it out there. Isn't that a good idea? Sure, bring a case. But if you lose, and the person is declared to be innocent, then you pay. Instead of just hoping you get a judgment, if you don't, well, you terrorize them with legal fees. Does not seem fair to me, and our justice system is about... supposed to be about being fair, right?
 
-[01:07:26] Network Announcer (recording):  
+[01:07:26] Ross Mitchell (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:07:35] Art Bell:  
@@ -1260,7 +1260,7 @@ And that sheriff said the worst thing they can do to these people, they might be
 [01:31:40] Art Bell:  
 Well, I said it earlier, and I really mean it. I'd be in jail, or I'd be up for murder, because if I caught somebody doing something like that, I'd probably-and I know it's irrational-but I'd probably on the spot take their life and go to jail, and then be charged with murder. I, the sick, sick, sick, sick. Those are really sick people, and I think they ought not be walking around. And if it was me they met up with when they were doing one of these deeds, they wouldn't be walking around anymore. All right, we're going to break here at the top of the hour, and welcome back and do more of whatever it is you want to do, it's called open lines. This is the American CBC network.
 
-[01:32:38] CBC call-in liner (recording):  
+[01:32:38] Ross Mitchell (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [01:33:54] Ross Mitchell (recording):  
@@ -1839,7 +1839,7 @@ Has to pay all expenses, and the other person gets to come and go whenever they 
 [01:54:17] Art Bell:  
 Huh. I think he's had a bad experience. What do you folks think? This is CBC.
 
-[01:54:30] TRN/CBC network ID (recording):  
+[01:54:30] Ross Mitchell (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:54:44] Ross Mitchell (recording):  
@@ -2319,7 +2319,7 @@ Yes, it's very very cold.
 [02:14:38] Art Bell:  
 I've got you. Yeah, I've been up on Haleakalā. It's really a secret. All right, well listen, great hearing from you. Thank you for making my night. Okay. See you later. Now if I were a dictator, what do you think I would have done with all those callers who were anyone's paying attention to what I was trying to do, huh? Shredded. That's what with prejudice.
 
-[02:15:32] Network Announcer (recording):  
+[02:15:32] Ross Mitchell (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [02:17:07] Ross Mitchell (recording):  
@@ -2836,7 +2836,7 @@ Sure.
 [02:35:08] Art Bell:  
 All right then, stay right there. Austin, Texas. Once again, boy, we're lighting up Austin. Good morning, everybody. This is CBC.
 
-[02:35:14] TRN/CBC network ID (recording):  
+[02:35:14] Ross Mitchell (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [02:36:48] Ross Mitchell (recording):  
@@ -3393,7 +3393,7 @@ Love you.
 [02:56:45] Art Bell:  
 See you later. That'll do it. At least for this hour, and for some of you altogether. So if you've got to go, goodbye. For the rest of you, we'll be back shortly from the High Desert. This is CBC.
 
-[02:56:59] CBC call-in liner (recording):  
+[02:56:59] Ross Mitchell (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [02:58:29] Ross Mitchell (recording):  
@@ -3979,7 +3979,7 @@ All right, well I've got to run. Thank you, and I'll leave your name at the fron
 [03:17:38] Art Bell:  
 All right, we've got a break here at the bottom of the hour, and we'll be right back from the High Desert, where it's finally dry again. Did a lot of raining yesterday. This is the American CBC Radio Network.
 
-[03:18:08] TRN/CBC network ID (recording):  
+[03:18:08] Ross Mitchell (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [03:18:44] Ross Mitchell (recording):  
