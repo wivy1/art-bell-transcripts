@@ -104,7 +104,13 @@ Yeah, it is a new millennium, huh? Do you feel different?
 I feel a little relieved. I wasn't buying into the whole Gary North gloom and doom end of the world scenario.
 
 [00:26:41] Art Bell:  
-Yeah, it didn't end. Pardon me. It didn't end. Actually, he never. To be fair, he never said it was the world.
+Yeah, it didn't end.
+
+[00:26:42] Caller 2:  
+Pardon me?
+
+[00:26:43] Art Bell:  
+It didn't end. Actually, he never. To be fair, he never said it was the world.
 
 [00:26:48] Caller 2:  
 Well, he was getting a little hot and heavy for me.
@@ -113,7 +119,13 @@ Well, he was getting a little hot and heavy for me.
 He indeed was. He said, " What always worried me more than anything else was the hundreds of thousands of embedded chips. I never could figure out a way around that one.
 
 [00:27:04] Caller 2:  
-Yeah, I am. This is the Zapper fan from San Diego. Yes. I had a few things I wanted to throw out. Okay. First of all, I just found out two weeks after the fact that you had my hero George Carlin on your show on my birthday, and of course I wasn't listening then.
+Yeah, I am. This is the Zappa fan from San Diego.
+
+[00:27:08] Art Bell:  
+Yes.
+
+[00:27:08] Caller 2:  
+I had a few things I wanted to throw out. Okay. First of all, I just found out two weeks after the fact that you had my hero George Carlin on your show on my birthday, and of course I wasn't listening then.
 
 [00:27:19] Art Bell:  
 I had George on for two hours, and you on the 10th of November, I believe. It was absolutely cool.
