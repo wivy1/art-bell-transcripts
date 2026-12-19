@@ -53,7 +53,7 @@ Well, you know, be ironic because we actually go there and discover what it is, 
 We're probably, wow, another channel. Yeah, either way, either way, sir. A fact of the matter is that if that was a reception antenna, then we've got the same enormous story, don't we? If that's a receiving antenna, ludicrous as that sounds, it's not because it is transmitting. But even if it were a receiving antenna, that would mean there would be something out there to receive. Same big story. East of the Rockies, you're on the air. Hello.
 
 [00:26:56] Caller 2 (Bob):  
-Hi, Art. Bob, Gainesville, Florida, ninety-seven-three. The sky.
+Hi, Art. Bob, Gainesville, Florida, 97.3 The Sky.
 
 [00:26:59] Art Bell:  
 Yes, sir.
@@ -82,7 +82,7 @@ I don't know. Maybe.
 Okay.
 
 [00:27:44] Art Bell:  
-You never know. Thank you very much. Maybe. Could it be? Could it be a beacon? That was designed to be found. That we have been just putting off to some sort of a natural phenomena, weird, totally weird, but unknown. Well, now they really don't know. All of their words, beacon, ET, all of the words used on the on the NASA website west of the Rockies. You're on the air. Hello.
+You never know. Thank you very much. Maybe. Could it be? Could it be a beacon? That was designed to be found. That we have been just putting off to some sort of a natural phenomena, weird, totally weird, but unknown. Well, now they really don't know. All of their words, beacon, ET, all of the words used on the on the NASA website. West of the Rockies, you're on the air. Hello.
 
 [00:28:18] Caller 3 (Marie):  
 Hi, Art.
