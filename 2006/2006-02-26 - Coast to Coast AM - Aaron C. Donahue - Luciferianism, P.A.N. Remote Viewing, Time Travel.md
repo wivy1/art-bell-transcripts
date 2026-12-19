@@ -1787,7 +1787,7 @@ Is it the same one that Crowley had for him ushering the new aeon?
 It is, in fact, it's the one that gave us. In fact, I never answered the question about that, and it's a good one. And that has to do with the Liber Al Vel Legis, the code in that book. Yes, is the very same entity that Crowley actually drew a picture of.
 
 [02:10:18] Caller 14 (William):  
-Well, I was just ready to jump into those endeavorers when I called. I got one last question, if I may.
+Well, I was just ready to jump into those endeavors when I called. I got one last question, if I may.
 
 [02:10:23] Aaron C. Donahue:  
 Sure.

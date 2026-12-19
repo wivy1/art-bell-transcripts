@@ -2024,7 +2024,7 @@ Yeah, one of those big ones with the double numbers just hovering.
 You're kidding.
 
 [02:03:44] Pamela Stonebrooke:  
-Oh no! And I've had.
+Oh no! And I've had a lot of things.
 
 [02:03:45] Art Bell:  
 Could you see anybody in the cockpit?

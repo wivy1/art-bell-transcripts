@@ -209,7 +209,7 @@ You saw that photo, huh?
 Oh man! I mean, how the feeling must have been inside you. You know what went through?
 
 [00:24:15] Art Bell:  
-You can't even imagine. It was an unusual opportunity.
+You can't even imagine. It was an unusual opportunity to see.
 
 [00:24:19] Caller 4 (Eric):  
 How you even got there with that government?

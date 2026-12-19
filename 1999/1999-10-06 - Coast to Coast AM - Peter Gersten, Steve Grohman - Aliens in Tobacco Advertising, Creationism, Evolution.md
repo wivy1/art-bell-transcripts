@@ -2105,7 +2105,7 @@ Okay.
 That's good.
 
 [02:12:44] Caller 11 (Maya):  
-Is this art?
+Is this Art?
 
 [02:12:45] Art Bell:  
 Yes.
@@ -3283,8 +3283,11 @@ Maybe you should.
 [02:50:21] Art Bell:  
 No, no, no, no! Don't say that. I'm just waiting for the some person hit the wrong button out there. Kaboom! First time caller line, you're on the air.
 
+[02:50:31] Art Bell:  
+Hi.
+
 [02:50:32] Caller 20 (Shane):  
-Hi. Hi, my name's Shane. I'm calling from Sandy, Utah.
+Hi, my name's Shane. I'm calling from Sandy, Utah.
 
 [02:50:35] Art Bell:  
 Hi, Shane.

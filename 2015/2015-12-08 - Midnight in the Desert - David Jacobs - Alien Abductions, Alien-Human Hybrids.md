@@ -465,7 +465,7 @@ You could have dreamed it or something, you know.
 Sure.
 
 [00:55:41] David Jacobs:  
-So, so we don't know anything that goes on backstage. Oddly enough, even with people who've had long events-three days, five days-there's very little backstage that we know. Sometimes we'll know a little bit more, but really very little. So it's everything is as it should be.
+So, so we don't know anything that goes on backstage. Oddly enough, even with people who've had long events-three days, five days-there's very little backstage that we know. Sometimes they'll know a little bit more, but really very little. So it's everything is as it should be.
 
 [00:56:07] Art Bell:  
 All right. Here's a question for you: At what age, generally, doctor, are these hybrids-ones that can be returned to Earth because they look enough like us. At what point are they returned to Earth?
@@ -749,7 +749,7 @@ Welcome from KBET in Las Vegas, Art. I'd like to ask the doctor a question about
 Okay, it's a good question. It's a fair enough question. People try to imagine when you say insectoid. What? Go ahead, doctor.
 
 [01:36:25] David Jacobs:  
-Most people describe them as looking like, sort of like praying mantises. They have a triangular shaped head. The eyes point straight down. There's no mouth to speak of. From what I can gather, there's no ears, there's no nose or anything like that, and they're very, very thin. Sometimes they wear robes of all things. I do not know why, but people will report this every once in a while. And sometimes these robes have like high collars on the back of their necks. I don't understand it because aliens don't have a sense. Because everything is telepathic, they don't have a sense of music. They don't have a sense of beauty. They don't have a sense of art, literature. They don't have a sense of anything like that. So everything inside is sterile. And the way that hybrids dress while on board is extremely plain. A beige, a pair pants for the males and a pullover shirt, a beige dress for the females with three-quarter length sleeves, and that's it.
+Most people describe them as looking like, sort of like praying mantises. They have a triangular shaped head. The eyes point straight down. There's no mouth to speak of. From what I can gather, there's no ears, there's no nose or anything like that, and they're very, very thin. Sometimes they wear robes of all things. I do not know why, but people will report this every once in a while. And sometimes these robes have like high collars on the back of their necks. I don't understand it because aliens don't have a sense. Because everything is telepathic, they don't have a sense of music. They don't have a sense of beauty. They don't have a sense of art, literature. They don't have a sense of anything like that. So everything inside is sterile. And the way that hybrids dress while on board is extremely plain. A beige, a pair of pants for the males and a pullover shirt, a beige dress for the females with three-quarter length sleeves, and that's it.
 
 [01:37:41] Art Bell:  
 Okay. How tall are they?
@@ -860,7 +860,10 @@ And then I would presume, in the case of the store clerk, for example, that just
 That's probably true. She would not have questioned the idea that the person walked out without paying. It would not have occurred to her to question it.
 
 [01:45:26] Art Bell:  
-Yeah. All right. Let's go to our first time caller line. You're on the air. Hello.
+Yeah. All right. Let's go to our first time caller line. You're on the air.
+
+[01:45:31] Caller 5:  
+Hello.
 
 [01:45:33] Caller 5:  
 Hello.
@@ -1013,7 +1016,7 @@ You'd like to hear some pan flute music before that happens.
 Well, to me, my mind goes straight to you know, like vampirism or you know something like that, to where they're you know like preying on us.
 
 [01:52:47] Art Bell:  
-Well, I think Doctor, thank you, Doctor Jacobs does not think that they have good intentions toward us. Now, what they will do with us and the world after the change comes, so-called change, we have no way of knowing, right, Doctor?
+Well, I think, Doctor... Thank you. Doctor Jacobs does not think that they have good intentions toward us. Now, what they will do with us and the world after the change comes, so-called change, we have no way of knowing, right, Doctor?
 
 [01:53:03] David Jacobs:  
 That's exactly right. They don't tell abductees, and therefore we don't know. Abductees, I mean, hybrids who live here don't know any of this stuff either. All they know is that their task is to live here. They're concentrated on being human, on living here, on meeting people of the opposite sex of this and that. They're humans for all intents and purposes. And but why they're here is is that's their task.
@@ -1315,7 +1318,7 @@ Right.
 How could I find maybe a hypnotherapist or regression therapist that's legitimate to try to get this garbage out of my head?
 
 [02:18:40] David Jacobs:  
-Well, there's only a handful of us around. There's Yvonne Smith in Los Angeles, there's me in the East Coast. There's Jed Turnbull in New York, and a couple of other people. A lot of people have agendas. You have to be very careful. They think that these beings are here to help us, to save us, to heal us, to heal the earth, to heal everything, and they're just wonderful, and their light beams, and they dance with them, and this and that. And that is just not what people tell me, and or my colleague Budd Hopkins, who when he was doing this, were at work.
+Well, there's only a handful of us around. There's Yvonne Smith in Los Angeles, there's me in the East Coast. There's Jed Turnbull in New York, and a couple of other people. A lot of people have agendas. You have to be very careful. They think that these beings are here to help us, to save us, to heal us, to heal the earth, to heal everything, and they're just wonderful, and they're light beams, and they dance with them, and this and that. And that is just not what people tell me, and or my colleague Budd Hopkins, who when he was doing this, were at work.
 
 [02:19:16] Caller 12 (Mark):  
 Okay, well I just I'm in Northern California, and I just if there is any way I can try to find someone that's legitimate, I don't know how. That's what I'm worried about.
@@ -1336,7 +1339,10 @@ Got it.
 At-
 
 [02:21:13] Art Bell:  
-Very quickly, you're on the air with Dr. Jacobs, and not a lot of time. Hi.
+Very quickly, you're on the air with Dr. Jacobs, and not a lot of time.
+
+[02:21:18] Caller 13:  
+Hi.
 
 [02:21:19] Caller 13:  
 Hello.
