@@ -130,7 +130,13 @@ Yes. You just picture yourself, sir. Where are you calling from?
 Daytona Beach, Florida.
 
 [00:16:49] Art Bell:  
-Daytona Beach. Okay, so picture yourself somehow making it to a Miami that is now nothing but a nub of its former self. All the buildings trashed to about one quarter of their size. Nothing but tangled wreckage in the streets. Few people running around on motorcycles like Mad Max, like that, huh? That's post-apocalyptic, for sure.
+Daytona Beach. Okay, so picture yourself somehow making it to a Miami that is now nothing but a nub of its former self. All the buildings trashed to about one quarter of their size. Nothing but tangled wreckage in the streets. Few people running around on motorcycles like Mad Max, like that, huh?
+
+[00:17:13] Caller 2 (Joey):  
+Uh-huh.
+
+[00:17:15] Art Bell:  
+That's post-apocalyptic, for sure.
 
 [00:17:19] Caller 2 (Joey):  
 Yes, sir.
@@ -324,8 +330,11 @@ I, you know, I thought about it, and then I just thought that's just insane.
 [00:22:51] Art Bell:  
 Insane. Okay, so here's the one that's got to be for you. I mean, surely you are addicted to something.
 
-[00:23:03] Caller 3:  
-Ooh, that's scary. Yeah, You know what I'm addicted to?
+[00:23:03] Art Bell:  
+Ooh, that's scary.
+
+[00:23:05] Caller 3:  
+Yeah, you know what I'm addicted to?
 
 [00:23:07] Art Bell:  
 What?
@@ -1381,16 +1390,19 @@ You have a great weekend, Mark, all the way from Switzerland. So, if you're outs
 Hello there.
 
 [01:12:03] Art Bell:  
-Hi. All right. Oh, wonderful. You're obviously calling for one of four reasons.
+Hi. All right.
+
+[01:12:05] Caller 15:  
+Oh, wonderful.
+
+[01:12:06] Art Bell:  
+You're obviously calling for one of four reasons.
 
 [01:12:11] Caller 15:  
 What are my reasons?
 
-[01:12:13] Art Bell:  
-Well,
-
-[01:12:14] Caller 15:  
-I might have had an ulterior motive here.
+[01:12:13] Caller 15:  
+Well, I might have had an ulterior motive here.
 
 [01:12:17] Art Bell:  
 Really?
@@ -1632,7 +1644,7 @@ So even as a dog, it's gross.
 It's a-it's gross, but you gotta eat or you'll die.
 
 [01:26:23] Art Bell:  
-Well, that's true. Trying to think of anything else I can ask you.
+Well, that's true. I'm trying to think of anything else I can ask you.
 
 [01:26:29] Caller 16:  
 Just trying to be quiet because I don't want them to wake up. And
@@ -2581,7 +2593,13 @@ Forgetfulness, tremors in my hands, a lack of the ability to sleep, restlessness
 That doesn't sound like a soulless experience. That sounds like a go to the doctor experience.
 
 [02:07:31] Caller 30:  
-Well, at the end of the eighteen-month period of time, I was mindless, completely mindless, mindless like a block of clay in my head.
+Well, at the end of the eighteen-month period of time, I was mindless.
+
+[02:07:36] Art Bell:  
+Completely mindless?
+
+[02:07:38] Caller 30:  
+Mindless like a block of clay in my head.
 
 [02:07:41] Art Bell:  
 Okay.

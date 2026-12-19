@@ -1042,298 +1042,302 @@ And I hope they can take and solve this in a peaceful, meaningful manner without
 [01:25:05] Art Bell:  
 Quite correct. I couldn't agree more. Thank you very much for the call. And I think in the end that it's going to come down to those who are holed up in that house or compound or farmhouse or whatever it is you want to call it. We get all caught up in terms, and the media does certainly a disservice by describing these people as militia people. They're not, to the best of my knowledge, they certainly are not. They more aptly described, I suppose, as militants. That's the word that I would have chosen. It's the one NBC finally used, and then in the second paragraph of their reporting, it was back to militia again. Farmhouse or compound? I don't know. A place where people are presently holed up and won't come out. What I want to prevent here is a misunderstanding of who these people are. And if you read the various faxes that are flying about in these so-called Patriot fax networks, these are innocent, downtrodden, oppressed people. The government has simply decided to move in on with for no discernible reason, and it's simply not true. And if you want to avoid a tragedy, you will look into this and find that out for yourself. It's not the quote, what was it, Zionist media that's perpetrating all of this. It just simply is not the case. All right, I'll tell you what I'm going to do. I'm going to take care of a little bit of business here. Then I'm going to let the audience at this hour hear a phone call I got from a man who declared himself to be a free man last night. This call really must be heard. So we'll be doing that in just a moment.
 
-What I'm going to do, because it was key, and I realize you will hear in my voice some frustration, and you may feel it yourself as you listen to the following telephone call that occurred last night from a man who said he was a free man in Montana. Listen very carefully to the following telephone call. Roll it, Montana. I believe Bozeman, Montana. You're on the air. Good morning.
+What I'm going to do, because it was key, and I realize you will hear in my voice some frustration, and you may feel it yourself as you listen to the following telephone call that occurred last night from a man who said he was a free man in Montana. Listen very carefully to the following telephone call. Roll it.
 
-[01:27:42] Caller 10:  
+[01:27:36] Art Bell (recording):  
+Montana. I believe Bozeman, Montana. You're on the air. Good morning.
+
+[01:27:42] Caller 10 (recording):  
 Thank you, Art. I guess I've been in the middle of this whole thing for about a year. I was there yesterday in the arraignment. They physically attacked me as I was talking to some of the reporters there, and hauled me to jail.
 
-[01:28:00] Art Bell:  
+[01:28:00] Art Bell (recording):  
 Who physically attacked you?
 
-[01:28:02] Caller 10:  
+[01:28:02] Caller 10 (recording):  
 Oh, the deputy sheriff, the U.S. marshals. I know there was about ten of them.
 
-[01:28:08] Art Bell:  
+[01:28:08] Art Bell (recording):  
 Why did they attack you?
 
-[01:28:10] Caller 10:  
+[01:28:10] Caller 10 (recording):  
 Well, they said that there was a warrant for my arrest out of Bozeman, which there had not been one because I've been fighting
 
-[01:28:19] Art Bell:  
+[01:28:19] Art Bell (recording):  
 On what charge?
 
-[01:28:22] Caller 10:  
+[01:28:22] Caller 10 (recording):  
 Leaving the county.
 
-[01:28:24] Art Bell:  
+[01:28:24] Art Bell (recording):  
 Leaving the county?
 
-[01:28:25] Caller 10:  
+[01:28:25] Caller 10 (recording):  
 Yeah.
 
-[01:28:25] Art Bell:  
+[01:28:25] Art Bell (recording):  
 No, that's not against the law.
 
-[01:28:27] Caller 10:  
+[01:28:27] Caller 10 (recording):  
 No, I know.
 
-[01:28:28] Art Bell:  
+[01:28:28] Art Bell (recording):  
 Well, no. Now, wait, come on now! Don't just fluff over this. People don't issue warrants for no reason. Now, were you ordered to stay in the county because of some prior offense?
 
-[01:28:38] Caller 10:  
+[01:28:38] Caller 10 (recording):  
 Well, they were. They were trying to say that yes, there was an order. That order, if you get into the situation of the emergency war powers act, I don't know if you're familiar with.
 
-[01:28:53] Art Bell:  
+[01:28:53] Art Bell (recording):  
 No, don't hit me with emergency war powers. Tell me.
 
-[01:28:56] Caller 10:  
+[01:28:56] Caller 10 (recording):  
 Well, it all ties into that.
 
-[01:28:57] Art Bell:  
+[01:28:57] Art Bell (recording):  
 Well, all right, fine, but let's keep it so that we can all understand it. Why was there an order for you to remain in the county, or why did they say there was one? For on what grounds?
 
-[01:29:10] Caller 10:  
+[01:29:10] Caller 10 (recording):  
 Well, on and I've been in contact with the Freemen. I guess, unlawful acts. What I would consider from, you know, agents, the county government, basically on the right to travel. And
 
-[01:29:31] Art Bell:  
+[01:29:31] Art Bell (recording):  
 Sir, nobody disputes the right to travel.
 
-[01:29:34] Caller 10:  
+[01:29:34] Caller 10 (recording):  
 Yes, well, they do.
 
-[01:29:35] Art Bell:  
+[01:29:35] Art Bell (recording):  
 No, they don't. Now, now, come on! You're not leveling with me. Why was there an order restricting you to remain within the county? There had to be a reason for that.
 
-[01:29:45] Caller 10:  
+[01:29:45] Caller 10 (recording):  
 Well, probably because they didn't want me talking to the freemen. Okay.
 
-[01:29:49] Art Bell:  
+[01:29:49] Art Bell (recording):  
 No, that's not legal either.
 
-[01:29:51] Caller 10:  
+[01:29:51] Caller 10 (recording):  
 Well, I know it's not legal, but we have a saying up here.
 
-[01:29:55] Art Bell:  
+[01:29:55] Art Bell (recording):  
 Yes.
 
-[01:29:55] Caller 10:  
+[01:29:55] Caller 10 (recording):  
 That is, they can't do that, can they? And they do it, and they do it, and they do it. And anyway, that's kind of what drove Leroy. Leroy Schweitzer came from the same area, went through the same battles that I've been going through for a year on the right to travel.
 
-[01:30:18] Art Bell:  
+[01:30:18] Art Bell (recording):  
 No, no. See, again, you're being very at the moment disingenuous with us because you're not telling us what this is really about.
 
-[01:30:29] Caller 10:  
+[01:30:29] Caller 10 (recording):  
 Well,
 
-[01:30:29] Art Bell:  
+[01:30:29] Art Bell (recording):  
 Nobody they can't order me to not leave the county unless I have done something to justify it. The order has to be based on something that I've done. Maybe I'm charged or I've been convicted of something, or for a specific legal reason, lay that out for us, sir. What is it?
 
-[01:30:49] Caller 10:  
+[01:30:49] Caller 10 (recording):  
 Well, I don't know. You know, I guess I don't know what you're asking for. I'm trying to explain it as good as I can.
 
-[01:30:57] Art Bell:  
+[01:30:57] Art Bell (recording):  
 Well, I'm really sorry, but you're going to have to do better. Now, there is a specific. Let me lay it out slowly and easily so you can understand it. There has to be a specific reason for any court order that would limit your travel. In other words, you would have had to have been convicted of something.
 
-[01:31:16] Caller 10:  
+[01:31:16] Caller 10 (recording):  
 I was not convicted of any.
 
-[01:31:18] Art Bell:  
+[01:31:18] Art Bell (recording):  
 You were not convicted of anything.
 
-[01:31:19] Caller 10:  
+[01:31:19] Caller 10 (recording):  
 No. What what was what did what did happen? Was it stemmed from an issue of a no driver's license?
 
-[01:31:29] Art Bell:  
+[01:31:29] Art Bell (recording):  
 Huh. So you had no driver's license?
 
-[01:31:33] Caller 10:  
+[01:31:33] Caller 10 (recording):  
 Well, I did. Yes, I did have. I mean, not at the time. I've been fighting this thing for a year. Finally, I decided. All right, I have. There are literally hundreds of different Supreme Court cases and other cases that says that we have the right to travel without a license.
 
-[01:31:56] Art Bell:  
+[01:31:56] Art Bell (recording):  
 Oh, now wait a minute! Now wait a minute! A right to travel. See, now you can walk anywhere you want. If nobody's restricting, nobody's restricting your right to walk anywhere you want. But if you want to drive, it's true. The state says, and my state says, and every state says, you must have a driver's license. So you were then taking the position that you don't need a driver's license is that correct?
 
-[01:32:19] Caller 10:  
+[01:32:19] Caller 10 (recording):  
 Well, that was that is correct. I have, like I just said, there are literally hundreds of different law cases going back to, well, I guess since we had automobiles and before that that we could travel, we could use the with the right of ways for our travel without license.
 
-[01:32:45] Art Bell:  
+[01:32:45] Art Bell (recording):  
 Do you?
 
-[01:32:47] Caller 10:  
+[01:32:47] Caller 10 (recording):  
 No.
 
-[01:32:48] Art Bell:  
+[01:32:48] Art Bell (recording):  
 Okay, sir.
 
 One quick question for you. Do you pay income tax, or do you believe that that is also unconstitutional and illegal?
 
-[01:32:55] Caller 10:  
+[01:32:55] Caller 10 (recording):  
 Well, Article One, Section Nine says there will be no direct tax.
 
-[01:33:02] Art Bell:  
+[01:33:02] Art Bell (recording):  
 So
 
-[01:33:03] Caller 10:  
+[01:33:03] Caller 10 (recording):  
 Now, now, but let's wait a minute. Here, you're lumping taxes.
 
-[01:33:08] Art Bell:  
+[01:33:08] Art Bell (recording):  
 Well, I'll tell you why. Because how do you think the roads get there?
 
-[01:33:12] Caller 10:  
+[01:33:12] Caller 10 (recording):  
 Do you do you? Well, in this state, we pay fifty-two cents a gallon for every gallon of gas or diesel fuel that we put into our automobiles. I don't know what it is in your state.
 
-[01:33:23] Art Bell:  
+[01:33:23] Art Bell (recording):  
 Well, in every state, sir, and I presume in Montana, you do have interstate highways. Do you not?
 
-[01:33:28] Caller 10:  
+[01:33:28] Caller 10 (recording):  
 Yes, we do.
 
-[01:33:29] Art Bell:  
+[01:33:29] Art Bell (recording):  
 You do. How do you think those get there?
 
-[01:33:31] Caller 10:  
+[01:33:31] Caller 10 (recording):  
 What did I just say?
 
-[01:33:33] Art Bell:  
+[01:33:33] Art Bell (recording):  
 Ah, you said there was a tax on gasoline, but not all of the money to build those roads, sir, nor many other roads, comes from only that tax. It comes from general revenues and the highway appropriations bill.
 
-[01:33:47] Caller 10:  
+[01:33:47] Caller 10 (recording):  
 Do you pay a tax on every battery, on every belt that you put on your car, on every tire, on every car, on every truck, on every trailer? It could go on and on. There are excise taxes; those are lawful, legitimate taxes. In fact, if you read the Constitution, it says that the lawful taxes are excise taxes, import taxes, and impost duties. Now, we ran this country for a hundred and basically fifty years without income taxes, and it says specifically in the Constitution, in Article One, Section Nine, I think it's that there will be no direct tax. Now they tried back in the early late 1800s, 1900s to get an income tax.
 
-[01:34:42] Art Bell:  
+[01:34:42] Art Bell (recording):  
 All right, I am familiar with the arguments against income tax. Are you? Do you consider yourself a free man?
 
-[01:34:49] Caller 10:  
+[01:34:49] Caller 10 (recording):  
 Yeah,
 
-[01:34:49] Art Bell:  
+[01:34:49] Art Bell (recording):  
 You do.
 
-[01:34:50] Caller 10:  
+[01:34:50] Caller 10 (recording):  
 Now, in conjunction with that, I would like to read a couple of definitions here.
 
-[01:34:56] Art Bell:  
+[01:34:56] Art Bell (recording):  
 All right, read me a definition of a free man.
 
-[01:34:59] Caller 10:  
+[01:34:59] Caller 10 (recording):  
 Okay, this comes. You can go to Black's Law Dictionary or Bouvier's Law Dictionary, and it says what is a free man? One who enjoys liberty, or who is not subject to the will of another. That's first one. Second, one who enjoys or is entitled to a franchise or peculiar privilege. That's from Noah Webster's Dictionary, eighteen twenty eight.
 
-[01:35:24] Art Bell:  
+[01:35:24] Art Bell (recording):  
 Which definition do you subscribe to?
 
-[01:35:28] Caller 10:  
+[01:35:28] Caller 10 (recording):  
 Well, these are all part of the same thing. Those two came out of Webster's, I guess.
 
-[01:35:33] Art Bell:  
+[01:35:33] Art Bell (recording):  
 Okay, one who enjoys a peculiar privilege. That's an interesting definition.
 
-[01:35:38] Caller 10:  
+[01:35:38] Caller 10 (recording):  
 Then in peculiar, it said God's peculiar treasure, holy scriptures. I don't know what that is, but anyway, okay. Let's go to Black's Law Dictionary. A person in the possession and enjoyment of all civil and political rights accorded to the people under a free government. Does that word " free government" ring a bell?
 
-[01:36:04] Art Bell:  
+[01:36:04] Art Bell (recording):  
 Ah, yes, oh, it does, and I believe that ours is a free government, as close to the definition that is of one as exists in the world. And I've seen a lot of them.
 
-[01:36:15] Caller 10:  
+[01:36:15] Caller 10 (recording):  
 Okay, there's another one out of Bouvier's.
 
-[01:36:17] Art Bell:  
+[01:36:17] Art Bell (recording):  
 Have you, sir? I've had enough definitions.
 
-[01:36:20] Caller 10:  
+[01:36:20] Caller 10 (recording):  
 Okay.
 
-[01:36:21] Art Bell:  
+[01:36:21] Art Bell (recording):  
 Have you been to other countries? Have you seen other governments?
 
-[01:36:27] Caller 10:  
+[01:36:27] Caller 10 (recording):  
 Oh yeah,
 
-[01:36:27] Art Bell:  
+[01:36:27] Art Bell (recording):  
 You have. Which one have you seen that you regard as freer than ours?
 
-[01:36:34] Caller 10:  
+[01:36:34] Caller 10 (recording):  
 Well, you know, you hear that kind of argument all the time. Well,
 
-[01:36:38] Art Bell:  
+[01:36:38] Art Bell (recording):  
 No, don't answer the question.
 
-[01:36:39] Caller 10:  
+[01:36:39] Caller 10 (recording):  
 Well,
 
-[01:36:39] Art Bell:  
+[01:36:39] Art Bell (recording):  
 I mean, it's a good question, sir.
 
-[01:36:41] Caller 10:  
+[01:36:41] Caller 10 (recording):  
 Yes, it is, and I'm going to try to explain that.
 
-[01:36:44] Art Bell:  
+[01:36:44] Art Bell (recording):  
 It's a relative term. There's no such thing as total absolute freedom. There are rules and regulations wherever you go and whatever you do. So my question is, which government have you seen that would be freer?
 
-[01:36:55] Caller 10:  
+[01:36:55] Caller 10 (recording):  
 Well, I guess I could say this. I haven't been to China, but I just had a good friend who returned from there,
 
-[01:37:02] Art Bell:  
+[01:37:02] Art Bell (recording):  
 And
 
-[01:37:03] Caller 10:  
+[01:37:03] Caller 10 (recording):  
 And he considered. I mean, you know, they're free.
 
-[01:37:06] Art Bell:  
+[01:37:06] Art Bell (recording):  
 No, they're not.
 
-[01:37:08] Caller 10:  
+[01:37:08] Caller 10 (recording):  
 They're free to go where they want to, to do what they want to do.
 
-[01:37:11] Art Bell:  
+[01:37:11] Art Bell (recording):  
 No, they're not. They cannot own property. They cannot.
 
-[01:37:16] Caller 10:  
+[01:37:16] Caller 10 (recording):  
 Oh,
 
-[01:37:16] Art Bell:  
+[01:37:16] Art Bell (recording):  
 Jeez.
 
-[01:37:17] Caller 10:  
+[01:37:17] Caller 10 (recording):  
 You know.
 
-[01:37:18] Art Bell:  
+[01:37:18] Art Bell (recording):  
 You know. You better take. All right, listen. I want to thank. I can't take any more time. Now,
 
-[01:37:22] Caller 10:  
+[01:37:22] Caller 10 (recording):  
 Wait a minute. I have something that's very important that I'd like to get out to the public.
 
-[01:37:26] Art Bell:  
+[01:37:26] Art Bell (recording):  
 All right, get it out.
 
-[01:37:27] Caller 10:  
+[01:37:27] Caller 10 (recording):  
 This is what's going on with Leroy Schweitzer. He is currently in the Yellowstone County Detention Center.
 
-[01:37:33] Art Bell:  
+[01:37:33] Art Bell (recording):  
 Yes.
 
-[01:37:33] Caller 10:  
+[01:37:33] Caller 10 (recording):  
 They are trying to book him in, and he is, I guess, exerting his constitutional rights not to be booked in. Right now, they have.
 
-[01:37:47] Art Bell:  
+[01:37:47] Art Bell (recording):  
 What have they? What have they charged him with?
 
-[01:37:50] Caller 10:  
+[01:37:50] Caller 10 (recording):  
 Well, I guess though he was one of the two that was arrested at the.
 
-[01:37:57] Art Bell:  
+[01:37:57] Art Bell (recording):  
 I'm aware of that. Yes.
 
-[01:37:58] Caller 10:  
+[01:37:58] Caller 10 (recording):  
 Okay. They, I guess, writing bogus checks or whatever. That's the charge.
 
-[01:38:05] Art Bell:  
+[01:38:05] Art Bell (recording):  
 I see. Well, indeed, you can be booked on such a charge. I mean, that's
 
-[01:38:10] Caller 10:  
+[01:38:10] Caller 10 (recording):  
 Well. That you can be booked if you allow yourself, but you don't have to be that. Another thing you got to volunteer for.
 
-[01:38:18] Art Bell:  
+[01:38:18] Art Bell (recording):  
 All right, thank you very much for the call. What a bunch of tripe!
 
+[01:38:30] Art Bell:  
 All right, there. Yes, now that I listen to it, it reminds me how much tripe it was. You can be volunteered to be booked. They're going to book you on a charge. You don't have to be booked. Only if you volunteer to be booked, do you have to be booked. Gee, maybe that's true in China. Economic survival-it's becoming more difficult every single year. So, how do those of us without college degrees learn to become financially independent. Take charge of our own lives. The answer is simple: the commodities market. And I know that for a lot of people, commodities is a dirty word because the press has made it so. Ken Roberts, though, is a man who makes it a good word. He's nationally renowned, internationally renowned, as being very ethical, very moral, and he doesn't tell you what to invest in. He teaches you how to invest yourself. It's not a get-rich-quick scheme. I've spoken with all sorts of people now who have been through his proven method. It is a simple, step-by-step learning process. You learn how to invest. You do it on paper. You don't risk a penny. Then, when you're ready, you begin using real money. So listen to me closely. This man is making you a real offer here. It is a free money kit. It'll tell you how he does what he does, and how you can do it. And all of this will not cost you a penny. In fact, it might make you a lot of money. So go at least this far. Get the information on what this is. Take a good look and decide for yourself. It's a good offer from a very reputable company. Call one eight hundred gold K R C. That's one eight hundred gold G O L D K R C. One eight hundred gold, as in that which glitters, and then K R C, as in Ken Roberts Company. They'll send you a free money kit. The rest is up to you. West of the Rockies, you're on the air. Would have been on the air. First time caller line, you're on the air. Good morning.
 
 [01:40:59] Caller 11 (Richard):  
