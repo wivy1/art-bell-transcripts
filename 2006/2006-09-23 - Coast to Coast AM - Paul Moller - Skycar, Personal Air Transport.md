@@ -415,10 +415,10 @@ How many people can sit in a Skycar?
 Well, the M400 is a four passenger vehicle. We have had we've done wind tunnel testing on a six passenger, but that's about as big as you can go for the reasons that the laws of physics don't work in your behalf if you get bigger than that. So that's the you change the different configuration, maybe like the V-22 Osprey, the tilt rotor aircraft, if you want to go with more people than that. But up to six people it can be designed.
 
 [00:50:06] Art Bell:  
-Okay, so up to six, but the one you've got will comfortably seat four people. And does it lift vertically and then take off, and
+Okay, so up to six, but the one you've got will comfortably seat four people. And does it lift vertically and then take off?
 
 [00:50:16] Paul Moller:  
-That's a critical thing. That's the hummingbird part of it all. It can take off vertically, it can hover. I mean, if you leave it alone, it'll just sit there and take care of itself. It'll sit there and hover and ask for a demand. Basically, if you don't touch the controls, it'll sit and wait until you give it a command, which of course makes it very easy to fly. I mean, I'm the test pilot, and I'm not in any way a particularly skilled pilot. I can just comfortably sit there and decide slowly what I want to do.
+It does, and that's the critical thing. That's the hummingbird part of it all. It can take off vertically, it can hover. I mean, if you leave it alone, it'll just sit there and take care of itself. It'll sit there and hover and ask for a demand. Basically, if you don't touch the controls, it'll sit and wait until you give it a command, which of course makes it very easy to fly. I mean, I'm the test pilot, and I'm not in any way a particularly skilled pilot. I can just comfortably sit there and decide slowly what I want to do.
 
 [00:50:44] Art Bell:  
 All right. What about rain? Or I have so many questions. What about speed? Forward speed? How fast?
@@ -1040,13 +1040,13 @@ Unreal. I can't blame them though for those kind of prices.
 It's an amazing place. Yeah, that's right. That's right. It's an amazing place. The - they're wonderful people. I - you will not find on the face of the globe a happier people than the Filipino people. They're just naturally happy.
 
 [02:06:35] Caller 20:  
-All right, Art. Thanks a lot, man. You guys just keep doing that great work. Don't give.
+All right, Art. Thanks a lot, man. You guys just keep doing that great work. Don't give up.
 
 [02:06:39] Art Bell:  
 Take care, buddy.
 
 [02:06:40] Caller 20:  
-You mean a lot to all of us.
+Remember, you mean a lot to all of us.
 
 [02:06:41] Art Bell:  
 See you later. Yeah, it is an amazing place. It's absolutely an amazing place. Let's go to the wild card line and say, "Howdy!" You're on the air.
@@ -1159,7 +1159,10 @@ And I got something. You know all these 9/11 conspiracies. I think because there
 [02:14:53] Art Bell:  
 Occam's razor. Occam's razor. What seems most likely probably is. I just this is a big important topic for me, sir. I appreciate the call. I refuse to believe, perhaps naively, that our own government would destroy the Trade Center buildings, the Pentagon, try to destroy the White House. I don't, for one second, believe that. And perhaps that's a naive way to be, but I don't think so. I guess I have some lingering patriotic feeling about my government, about my presidents, whatever they may be. And we've had some difficult presidencies, right? Even at the worst, though, I don't think we've ever seen anything of this sort, and I don't think we've seen it now. I don't think for one second that our government orchestrated what happened on 9/11. I don't think our president did. I think that exactly what seems to have happened is what happened, and maybe that's showing my age. I'm 61 years old now, but I've always been a loyal American, and that's not changing now. Even though the people who do believe in these conspiracies are quick to point out that anybody who does not embrace the 9/11 conspiracy theories is a traitor. That's actually the kind of word they use all the time. Traitor. You are a traitor if you don't embrace this. If you don't think that the U.S. did it all, that we wired extra explosives into the buildings to be sure that they went down. I think there have been enough people who have said that the amount of jet fuel, for example, that was carried by the planes was quite sufficient to begin to weaken the structure of the buildings. And you know, we could go on for a very long time about this, but I'm not going to. I simply will say that, as a matter as an article of faith, I do not, for one second, believe that we destroyed our own buildings, that we crashed a plane into the Pentagon, that we sent one on its way toward the White House, that we did this ourselves. No, sir, I don't believe that. And whatever I may believe about our president, I certainly don't believe he would order something like that. So, there you have it.
 
-Good morning, everybody. Afternoon or evening, whatever it is, wherever you are. I happen to be in Manila, the Philippines. I'm Art Bell. Indeed, here I am, and I see many of you are there. We're in open lines, something I very, very much enjoy. So, in a moment, we get right back to it. We'll be right back. There may now be a medical explanation for shadow people. Now, I'll talk to you more about that tomorrow evening. But there's a certain segment of the medical community, scientific community, that believes they may have discovered a medical reason for what we call the shadow people. First time caller line, you're on the air. Hello.
+Good morning, everybody. Afternoon or evening, whatever it is, wherever you are. I happen to be in Manila, the Philippines. I'm Art Bell. Indeed, here I am, and I see many of you are there. We're in open lines, something I very, very much enjoy. So, in a moment, we get right back to it. We'll be right back.
+
+[02:17:58] Art Bell:  
+There may now be a medical explanation for shadow people. Now, I'll talk to you more about that tomorrow evening. But there's a certain segment of the medical community, scientific community, that believes they may have discovered a medical reason for what we call the shadow people. First time caller line, you're on the air. Hello.
 
 [02:18:25] Caller 25 (Greg):  
 Yeah. Hi.

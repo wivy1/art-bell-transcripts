@@ -641,7 +641,10 @@ I'm not sure. I'm not sure in your case what I'm talking about?
 Well, I can tell you this: at the time of my near death experience, I was a Satanist.
 
 [00:53:40] Art Bell:  
-I'll tell you, always. Oh, you were. That's a good. That's a good place. I got a break. I've got to do a break. Whenever I get into a very interesting guest, I blow off my break. So hang tough. I'll be right back. It never fails. I get into a topic I really want to talk about, and I blow off my breaks. And so we only have time before the next one to to ask you about. You said you were a Satanist.
+I'll tell you, always. Oh, you were. That's a good. That's a good place. I got a break. I've got to do a break. Whenever I get into a very interesting guest, I blow off my break. So hang tough. I'll be right back.
+
+[00:53:54] Art Bell:  
+It never fails. I get into a topic I really want to talk about, and I blow off my breaks. And so we only have time before the next one to to ask you about. You said you were a Satanist.
 
 [00:54:07] Aaron C. Donahue:  
 Yes, I. Yes, in fact, I was really into it. And by the way, I didn't leave this this type of belief system simply because, if you can call it that, my dear Satanist friends, please don't become upset with me. I'm using the language that most Christians. This is a Christian nation. I'm talking to Christians.
