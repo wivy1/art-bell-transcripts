@@ -322,7 +322,10 @@ Get get ready. All right.
 That's I think that's my plan for whatever's coming. I'll get ready.
 
 [00:37:10] Art Bell:  
-All right, Tiff. I've got a guest coming, so I've got to get ready myself. That's what it says. That's that's about the totality of `ready.gov`. I've got to do more investigation. All right. Coming up, investigation we shall do with Ed and Kris Sherwood. It's all about crop circles. I'm Art Bell. Here I am. Ed and Kris Sherwood are internationally known crop circle researchers with more than 30 years together studying, experiencing the worldwide crop circle phenomena. Ed began crop circle research in 1984 and on-site field work back in 1990. Kris, on the other hand, began crop circle research in 1991. Ed and Kris co-founded Millennium Research in January of 1996, a multimedia project created to document and share their combined research concerning crop circles and related phenomena. So, in a moment, Ed and Kris Sherwood. Ed and Kris Sherwood, welcome to the program.
+All right, Tiff. I've got a guest coming, so I've got to get ready myself. That's what it says. That's that's about the totality of `ready.gov`. I've got to do more investigation. All right. Coming up, investigation we shall do with Ed and Kris Sherwood. It's all about crop circles. I'm Art Bell. Here I am. Ed and Kris Sherwood are internationally known crop circle researchers with more than 30 years together studying, experiencing the worldwide crop circle phenomena. Ed began crop circle research in 1984 and on-site field work back in 1990. Kris, on the other hand, began crop circle research in 1991. Ed and Kris co-founded Millennium Research in January of 1996, a multimedia project created to document and share their combined research concerning crop circles and related phenomena. So, in a moment, Ed and Kris Sherwood.
+
+[00:38:15] Art Bell:  
+Ed and Kris Sherwood, welcome to the program.
 
 [00:38:18] Ed Sherwood:  
 Good evening, Art. How are you tonight?
@@ -727,7 +730,7 @@ Made a great study or big study, I should say, of the possible design symbolism 
 He would know.
 
 [01:32:29] Ed Sherwood:  
-He would know. Sure. We have studied the design symbolism of formations that we feel, by a preponderance of evidence, were non-man-made for years, and we have found things in them that are just startling. I mean, also scientific things, things that you would never think to find from a crop circle, things that teaches things, revelatory things, and information that no person could have come up with.
+He would know. Sure. We have studied the design symbolism of formations that we feel, by a preponderance of evidence, were non-man-made for years, and we have found things in them that are just startling. I mean, also scientific things, things that you would never think to find from a crop circle, things that teach us things, revelatory things, and information that no person could have come up with.
 
 [01:33:00] Art Bell:  
 Okay. For example, you said scientific things. I'm interested. Like what?
@@ -1198,7 +1201,7 @@ I figured I could always meditate from eight o'clock morning till off and on dur
 There you go.
 
 [02:11:55] Caller 15 (Carolyn):  
-Very much, sir.
+Thank you very much, sir.
 
 [02:11:56] Art Bell:  
 You're very welcome. Take care. And I, I would think there's probably nothing wrong with some meditation on trying to heal Earth. I I would hesitate to call some great group to bear on all of that right now, but there may come a day when I I will do exactly that. West of the Rockies, you're on the air, Diane.
@@ -1465,7 +1468,7 @@ I'm in Springfield. Oh, I'm in the middle of an ice storm in Springfield here.
 Oh okay.
 
 [02:27:00] Caller 22 (John):  
-But but inch of ice going on. Thanks Art.
+About an inch of ice going on. Thanks, Art.
 
 [02:27:03] Art Bell:  
 You're very welcome and take care. It's weird weather. I don't care what anybody says. We are having profoundly disturbing weather around the country, and part of it is here. Wildcard line, you're on the air, Drew.
