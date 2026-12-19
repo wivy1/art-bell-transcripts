@@ -1066,19 +1066,16 @@ Why were you chasing it?
 I've been chasing this one because it's one that you sent after me.
 
 [02:06:52] Art Bell:  
-Well, part
-
-[02:06:53] Unknown Speaker 5:  
-Of
+Well-
 
 [02:06:53] Caller 13 (J.C.):  
-Your satanic legion of cats.
+Part of your satanic legion of cats.
 
 [02:06:55] Art Bell:  
-There is intent, and if intent could have put a cat on your back, I guess I
+There is intent, and if intent could have put a cat on your back, I guess I did.
 
 [02:07:00] Caller 13 (J.C.):  
-Did. Right off the roof, I heard it screeching. I turned around and there it was, tearing me up, shredding me up like a paper shredder.
+Right off the roof, I heard it screeching. I turned around and there it was, tearing me up, shredding me up like a paper shredder.
 
 [02:07:08] Art Bell:  
 All right, JC. Listen, listen, JC. One of these days, I'm going to do what I did before. I'm going to have you on and let the audience talk to you. I really enjoy doing that. They enjoy doing that.
@@ -1551,7 +1548,7 @@ And during what part? Because I've got a copy.
 [02:32:27] Caller 26 (James):  
 Well, good. our driver is on top of the boat and it's kind of like dark, and he's looking through this thing that he brought, a bag or something, for a gun.
 
-[02:32:38] Unknown Speaker 6:  
+[02:32:38] Unknown Speaker 5:  
 Right.
 
 [02:32:38] Art Bell:  
