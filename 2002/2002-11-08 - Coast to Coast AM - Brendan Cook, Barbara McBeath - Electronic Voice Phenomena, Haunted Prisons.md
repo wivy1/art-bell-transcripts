@@ -1666,8 +1666,11 @@ Did you?
 [01:57:54] Barbara McBeath:  
 Yes, I thought it portrayed. Reality.
 
-[01:57:59] Brendan Cook:  
-I thought it portrayed it very well. And really, you know, another really good movie that kind of gives you an idea of the mentality of a ghost is The Others, especially the end. I mean, it really kind of gives you an idea of what
+[01:57:59] Barbara McBeath:  
+I thought it portrayed it very well.
+
+[01:58:02] Brendan Cook:  
+And really, you know, another really good movie that kind of gives you an idea of the mentality of a ghost is The Others, especially the end. I mean, it really kind of gives you an idea of what
 
 [01:58:16] Art Bell:  
 A ghost goes through.
