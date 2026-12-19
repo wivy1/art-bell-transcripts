@@ -225,7 +225,7 @@ Hey, good morning, or good - well, actually, good evening.
 I'm here in town.
 
 [00:32:57] Art Bell:  
-Oh, in Pahrump?
+Oh, in Pahrump, you mean?
 
 [00:32:58] Caller 5:  
 Yeah, yeah.
@@ -243,7 +243,7 @@ I'm sorry about that. Yeah.
 Yeah. No, it's beyond your control. I think the Halloween poltergeists are after you.
 
 [00:33:11] Art Bell:  
-You know, I hadn't thought about that. But you're right. I mean, actually, we're entering the Halloween zone, right?
+You know, I hadn't thought about that. But you're right. I mean, I said we're entering the Halloween zone, right?
 
 [00:33:16] Caller 5:  
 Yeah.
@@ -279,7 +279,7 @@ No, no, Ghost to Ghost is tomorrow night.
 Yes, I know that. So I don't know what you want. What do you want to hear tonight? A weird story or a ghost? Or-
 
 [00:33:53] Art Bell:  
-I know. Something quick.
+No, something quick.
 
 [00:33:54] Caller 5:  
 Something quick. Well, I had a weird incident when I you way back when in the '70s. Have you been over to the Vietnam Wall, by the way?
