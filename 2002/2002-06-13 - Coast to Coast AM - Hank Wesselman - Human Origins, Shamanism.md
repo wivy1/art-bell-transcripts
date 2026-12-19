@@ -93,7 +93,7 @@ I drive a semi truck. I have for thirty years. I'm like fifty six years old. I'm
 Of course.
 
 [00:22:14] Caller 1:  
-I went out there and I walked through the junk cars and I looked. You know, I finally found what I needed, but I didn't have you know I didn't have the tools to get it out. So I had to go back to the house get the tools. When I came back, it was like getting late in the afternoon. So I went out there. I started taking the radiator out, and about maybe seventy-five to eighty, maybe even a hundred feet away from me, it was just starting to get pitch dark. And then I seen like a glow out in the ah, you know, just out in the junkyard. Okay. What is that? Uh huh. You know, so I eased over there, got a little bit closer, and you could like see the is like the glow was like if you you take those little teeny things, you know, those little rods you break into and they put a light out.
+I went out there and I walked through the junk cars and I looked. You know, I finally found what I needed, but I didn't have you know I didn't have the tools to get it out. So I had to go back to the house get the tools. When I came back, it was like getting late in the afternoon. So I went out there. I started taking the radiator out, and about maybe seventy-five to eighty, maybe even a hundred feet away from me, it was just starting to get pitch dark. And then I seen like a glow out in the ah, you know, just out in the junkyard. Okay. What is that? Uh huh. You know, so I eased over there, got a little bit closer, and you could, like, see the—it was like the glow was like if you you take those little teeny things, you know, those little rods you break into and they put a light out.
 
 [00:23:02] Art Bell:  
 Yes. Light light sticks.
@@ -627,7 +627,13 @@ Yeah.
 And so he believed roughly that.
 
 [00:44:26] Hank Wesselman:  
-He believed roughly that. Must have been a mistake. We hadn't really fastened our seatbelts before he began to lay his trip on me. Big mistake.
+He believed roughly that.
+
+[00:44:27] Art Bell:  
+Must have been a mistake.
+
+[00:44:29] Hank Wesselman:  
+We hadn't really fastened our seatbelts before he began to lay his trip on me. Big mistake.
 
 [00:44:35] Art Bell:  
 Well,
@@ -1053,7 +1059,13 @@ Exactly the same thing, and it takes, as I recall, it took a few weeks to get us
 Yeah, it's true.
 
 [01:07:58] Art Bell:  
-But and that works for almost. It works for many destinations around the world. You get off the plane, and the entire the whole atmosphere is totally different. Yeah, yeah, and so I'm with you. I've done it. It's really interesting.
+But and that works for almost. It works for many destinations around the world. You get off the plane, and the entire the whole atmosphere is totally different.
+
+[01:08:09] Hank Wesselman:  
+Yeah.
+
+[01:08:09] Art Bell:  
+Yeah, and so I'm with you. I've done it. It's really interesting.
 
 [01:08:14] Hank Wesselman:  
 Well, among the Yorubas now, the Yorubas live in Western Nigeria, and you know these people have had contact with outsiders since the missionaries arrived. So, it wasn't so much that I met people there who'd never met outsiders before. Children, yes. I mean, I had the I had these wonderful experiences where I'd be in a market, and here'd be these market women, and they'd spot me, and they had a word in in Yoruba for white people. The word was oyinbo. Oyinbo means peeled.
@@ -1157,7 +1169,7 @@ Well, I think spirits are real. Period would be another way to put it. And so th
 Well, I think so. The difficulty for us as Westerners is that we don't grow up in a culture in which spirits are part of our experienced reality on a day-to-day basis.
 
 [01:12:54] Art Bell:  
-Well, I mean, we call near-death experiences, right?
+Well, I mean, we call it near-death experiences, right?
 
 [01:12:58] Hank Wesselman:  
 Oh, yes. But I'm talking about you know that training that we get in childhood.
@@ -1549,7 +1561,7 @@ I would say about half.
 You really think so?
 
 [01:37:10] Hank Wesselman:  
-I think so. I think so. That this has to do with these evolutionary sleepers who seem to be awakening.
+I think so. I think so. This has to do with these evolutionary sleepers who seem to be awakening.
 
 [01:37:16] Art Bell:  
 Who who's done these studies? Do you know?

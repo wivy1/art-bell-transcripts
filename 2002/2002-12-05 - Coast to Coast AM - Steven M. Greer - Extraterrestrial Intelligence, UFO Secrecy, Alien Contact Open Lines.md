@@ -666,7 +666,7 @@ Well, kind of.
 I mean, they essentially were surprised and shocked and not necessarily happy that she you know woke up.
 
 [00:41:56] Caller 7 (Lorraine):  
-No, I wasn't happy at all. No, I was terrified. You know, and I think I had a lot of nightmares and a lot of.
+No, I wasn't happy at all. No, I was terrified. You know, and I think I had a lot of nightmares and a lot of them.
 
 [00:42:02] Art Bell:  
 So if you were asked friend or foe, your answer is foe, huh?
@@ -914,7 +914,7 @@ And we would like to see those systems supported, and so we have a program right
 Meanwhile, we've got the Bush administration passing legislation that increases mandatorily the gas mileage for the SUVs you talked about, four or five miles a gallon or whatever the hell it is. Not much. I mean, if they really had this technology, then what are they doing? Passing those kind of laws?
 
 [01:22:23] Steven M. Greer:  
-Well, because the people passing those laws are not educated on these issues, and that's just one of the things I was talking to Tom Valone today, who does a lot of work in Washington with this, and he was meeting with the prominent senators of eight on energy issues, and they're actually very open to this, and we're going to be having some further follow up meetings with those people in the next week or two. So I think that you know people assume that because you're a senator or member of Congress that you're omniscient. On the contrary, they're so overwhelmed that they seldom understand these sorts of issues. And I think ultimately the proof of the pudding is going to be in the eating. We need to present some. This is what the challenges I'm putting out there tonight. If someone's got that kind of system for an automobile or a zero point device and it's ready to be properly protected and put out there, they should contact us because there are a whole lot of people on both sides of the aisle in Congress and all over the world waiting for these kinds of solutions. Because remember, George Bush himself said last year in the State of Union that it was a national security imperative that we become independent of imported oil.
+Well, because the people passing those laws are not educated on these issues, and that's just one of the things I was talking to Tom Valone today, who does a lot of work in Washington with this, and he was meeting with the prominent senators of eight on energy issues, and they're actually very open to this, and we're going to be having some further follow up meetings with those people in the next week or two. So I think that you know people assume that because you're a senator or member of Congress that you're omniscient. On the contrary, they're so overwhelmed that they seldom understand these sorts of issues. And I think ultimately the proof of the pudding is going to be in the eating. We need to present some. This is what the challenge is I'm putting out there tonight. If someone's got that kind of system for an automobile or a zero point device and it's ready to be properly protected and put out there, they should contact us because there are a whole lot of people on both sides of the aisle in Congress and all over the world waiting for these kinds of solutions. Because remember, George Bush himself said last year in the State of Union that it was a national security imperative that we become independent of imported oil.
 
 [01:23:28] Art Bell:  
 Oh yeah.
@@ -929,10 +929,10 @@ Not to mention the fact, but apparently it's also a national security imperative
 Yes, isn't that an interesting irony?
 
 [01:23:47] Art Bell:  
-What is?
+Well, it is.
 
 [01:23:48] Steven M. Greer:  
-Yeah, but often the left hand doesn't know what the right hand's doing, and this is the whole problem with compartmentalization. Don't assume that people really have access to the things that we're talking about, and I think that this is important point. That if it's hidden away as tightly as Ben Rich was discussing, I think it's going to be up to the civilian scientific inventor and activist community to push it out there. And I wouldn't be holding my breath for Lockheed Martin or Northrop to open up their bag of tricks and let one of these things come floating over a Super Bowl game.
+Yeah, but often the left hand doesn't know what the right hand's doing, and this is the whole problem with compartmentalization. Don't assume that people really have access to the things that we're talking about, and I think that this is an important point. That if it's hidden away as tightly as Ben Rich was discussing, I think it's going to be up to the civilian scientific inventor and activist community to push it out there. And I wouldn't be holding my breath for Lockheed Martin or Northrop to open up their bag of tricks and let one of these things come floating over a Super Bowl game.
 
 [01:24:24] Art Bell:  
 Oh, trust me, I'm not.
@@ -1707,7 +1707,7 @@ Yeah, sure. Well, you know who put that thought there? I mean, the big question 
 That I don't know. When I looked at the clock again, it had only been like three, two, three, four minutes. Nothing long. I only I've had this happen twice, and I hope to God it never happens again because it scared me to death. I was wide awake.
 
 [02:04:43] Art Bell:  
-Well, I mean, on balance, do you have the feeling and sense that it was a good thing that happened to you or a bad thing that happened to you?
+Well, I mean, on balance, do you have the feeling, in the sense that it was a good thing that happened to you or a bad thing that happened to you?
 
 [02:04:50] Caller 15:  
 I would say a bad thing. I wouldn't want that again. I didn't enjoy that. I didn't enjoy that sound. I didn't enjoy the feeling that I was flying off my bed.
@@ -2604,7 +2604,7 @@ So you're telling us all an awful lot more happened the night of the Phoenix Lig
 Correct.
 
 [02:43:16] Art Bell:  
-I appreciate your calling. I appreciate you telling us the story, and I would appreciate a follow up at my email address, which you know, `artbell@mindspring.com`. West of the Rockies, you're on the air. Hello.
+I appreciate your calling. I appreciate your telling us the story, and I would appreciate a follow up at my email address, which you know, `artbell@mindspring.com`. West of the Rockies, you're on the air. Hello.
 
 [02:43:28] Caller 23:  
 Hello, Art.
