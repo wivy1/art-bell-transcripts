@@ -173,9 +173,9 @@ Amazing. I asked the writers that, and they actually have sessions that aren't e
 How can we kill somebody?
 
 [00:10:22] Hank Cohen:  
-Yeah, they really do focus, and then they try and write to the stunt.
+Yeah, they really do focus, and then they try and write to the stunt. I'm great at it.
 
-[00:10:26] Art Bell:  
+[00:10:32] Art Bell:  
 You know, you said this yourself. I mean, Dead Like Me walks a really, really fine line. I mean, just sort of walking up to the edge of sacrilege, I suppose, for some who view it. You know, I mean, stealing from the dead kind of thing, and I wonder how that line is walked. How fine that must be a real fine line.
 
 [00:10:54] Hank Cohen:  

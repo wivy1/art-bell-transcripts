@@ -845,7 +845,7 @@ Yeah, I know. One feller at one of these seminars, a younger guy who was there w
 He had to go breed.
 
 [00:51:13] Alan Mesher:  
-But you know, I think that the answer to that question, actually, all puns and humor aside, is rather twofold. There are two parts to it. And part one is that one of the purposes of life is to succeed and have a good income and have a stable life and be able to enjoy what you can on the material and emotional levels of life. It's really crucial. You have to do that. And that's what the Western world has really been all about: material success. There's another part of the answer that's a little different. It's more the spiritual context, and that is to know self, to attain a higher level of consciousness, to become one with the higher aspects of our being. Let's call them, for want of better words, the good words, soul and spirit.
+But you know, I think that the answer to that question, actually, all puns and humor aside, is rather twofold. There are two parts to it. And part one is that one of the purposes of life is to succeed and have a good income and have a stable life and be able to enjoy what you can on the material and emotional levels of life. It's really crucial. You have to do that. And that's what the Western world has really been all about: material success. There's another part of the answer that's a little different. It's more of the spiritual context, and that is to know self, to attain a higher level of consciousness, to become one with the higher aspects of our being. Let's call them, for want of better words, the good words, soul and spirit.
 
 [00:52:00] Art Bell:  
 But aren't these two concepts completely at odds?
@@ -1106,7 +1106,7 @@ That's a long time.
 Yeah, yeah, yeah. It's going to get worse before it gets better. I have no doubt about that.
 
 [01:12:52] Art Bell:  
-I'm a little bit conflicted about how to advise people to live through the cusp period. In other words, they live in a world where there's greed, fear, materialism, sex, control, selfishness, all the things you talked about in here, and they've got to live in that world and they've got to manage to prosper in that world, which brings us back to the conversation we are having earlier. I just don't know how they do both at the same time. 20 years, that's a long time.
+I'm a little bit conflicted about how to advise people to live through the cusp period. In other words, they live in a world where there's greed, fear, materialism, sex, control, selfishness, all the things you talked about in here, and they've got to live in that world and they've got to manage to prosper in that world, which brings us back to the conversation we were having earlier. I just don't know how they do both at the same time. 20 years, that's a long time.
 
 [01:13:22] Alan Mesher:  
 It's a long time, you know. But let's think about it this way too. Let's think about in the United States, we've had it very good for a long period of time. Oh, very good. Relatively speaking, we've had it the best of any place in the world.

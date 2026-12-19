@@ -113,7 +113,7 @@ All right, sir.
 Okay, thanks.
 
 [00:13:03] Art Bell:  
-Thank you very much, and take care. This Bin Laden Liquors is great. Again, how to get to it? You go to `artbell.com`. Watch, we'll crash their website. Go to `artbell.com` and let me check now and see if it's still up. When you get there, just click on What's New and go up to News and Other Websites. I think it's the third item down right now. It's called Bin Laden Liquors, the game. Let me click on it and see if I can get there. Yeah, I can get there. You've really got to see this. It is an absolute war mongering riot. You're going to like it. First time caller line, you're on the air. Hello.
+Thank you very much, and take care. This Bin Laden Liquors is great. Again, how to get to it? You go to `artbell.com`. Watch, we'll crash their website. Go to `artbell.com`. In fact, let me check now and see if it's still up. When you get there, just click on What's New and go up to News and Other Websites. I think it's the third item down right now. It's called Bin Laden Liquors, the game. Let me click on it and see if I can get there. Yeah, I can get there. You've really got to see this. It is an absolute war mongering riot. You're going to like it. First time caller line, you're on the air. Hello.
 
 [00:13:44] Caller 3:  
 Yes, I wanted to talk to Art.
@@ -650,7 +650,7 @@ Yes, yes.
 And I wonder how you met him and what your dealings with him were.
 
 [00:52:58] Ralph Sarchie:  
-Well, I was asked to drive him up to a seminar up in Connecticut. I had some friends up there that I worked with, and you know, I just got in touch with Father Martin, and we met myself and my partner Joe Forrester, down to meet him. We built a very good friendship from that first meeting.
+Well, I was asked to drive him up to a seminar up in Connecticut. I had some friends up there that I worked with, and you know, I just got in touch with Father Martin, and we met myself and my partner Joe Forrester, we went down to meet him. We built a very good friendship from that first meeting.
 
 [00:53:22] Art Bell:  
 What was that like?
@@ -1171,7 +1171,7 @@ That's right.
 And they'll measure the atmosphere and then they're going to turn around. They're going to leave, and the family is still going to have their problem. When I go into a home, my main concern is not to get images on film, recordings, EVP, none of that. My concern is to try to get the thing out of the house.
 
 [01:35:19] Art Bell:  
-But do you understand why people want to do that? I mean, for many people out there, of no doubt, less faith in yourself, we want to be sure. We want to know that these things are true, and the only way we know to measure that is with science.
+But do you understand why people want to do that? I mean, for many people out there, of no doubt, less faith than yourself, we want to be sure. We want to know that these things are true, and the only way we know to measure that is with science.
 
 [01:35:34] Ralph Sarchie:  
 Right.

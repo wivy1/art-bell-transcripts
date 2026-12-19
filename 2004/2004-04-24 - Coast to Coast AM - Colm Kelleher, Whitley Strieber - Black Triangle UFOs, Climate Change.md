@@ -276,7 +276,10 @@ There were auroras in the atmosphere there at the time, but this is no aurora. T
 Yeah, I saw something on your website about that.
 
 [00:36:42] Whitley Strieber:  
-Yeah, in a town there where even things that are cut off and isolated are bursting into flames, and there is a major scientific effort taking place in the town now, trying to figure out why.
+Yeah, in a town there where even things that are cut off and isolated are bursting into flames, and there is a major scientific effort taking place in the town now.
+
+[00:36:57] Art Bell:  
+Trying to figure out why.
 
 [00:36:59] Art Bell:  
 Yeah, exactly. Do you think that it could be electromagnetic radiation of some sort?
