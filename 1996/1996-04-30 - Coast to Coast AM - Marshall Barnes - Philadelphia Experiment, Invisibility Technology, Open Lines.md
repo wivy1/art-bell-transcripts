@@ -384,9 +384,6 @@ Discover magazine is talking about it. Scientific American in the March issue of
 [00:41:08] Art Bell:  
 Well, all right, if you're pressed in the same way to prove that the Philadelphia experiment did occur, other than the experiments you've done with optical invisibility, I'll let you think of this during the news break. What things would you cite to say, look, this thing absolutely did happen, and here's my proof. Marshall, think about that one. We'll be back to you. My guest is Marshall Barnes. Subject: The Philadelphia Experiment. Don't move.
 
-[00:41:36] Unknown Speaker 6:  
-The trip back in time continues with Art Bell hosting Coast to Coast AM. More Somewhere in Time coming up. Premiere Networks presents Art Bell, Somewhere in Time. Tonight, featuring Coast to Coast AM from April 30th, 1996.
-
 [00:42:18] Art Bell:  
 And we've got Marshall Barnes, a man who has been investigating the Philadelphia Experiment for three years. He will address Columbus State Community College on this. Coming up May 2nd at 2:45 in the afternoon, we've got him just ahead of that, telling you what he's going to tell them. And he thinks the experiment did occur. And so, if you have questions, we're about to go to the phones here, and it's going to be very interesting. Back to Ohio now, and Marshall Barnes, who's been looking into the Philadelphia experiment for three years solid. Marshall, this fax. A quick comment from you, and then I'd like to go to the phones if we can. Hi, Art. I personally knew Carlos Alene, A L E N E, who was involved in the Philadelphia experiment. He studied with Einstein in preparation for the experiment. In fact, he showed me photos of him and Einstein together. His accounts of what happened during the experiment were incredible. Please ask your guest about Carlos. I wish I had more time to go into more detail. Do you know anything about that?
 
@@ -477,7 +474,7 @@ Oh no, kidding.
 [00:45:45] Caller 2:  
 Yes, it's a naval ordnance center on Foothill Boulevard in Pasadena, and they made rockets and torpedoes here during World War II.
 
-[00:45:54] Unknown Speaker 7:  
+[00:45:54] Unknown Speaker 6:  
 Right.
 
 [00:45:54] Caller 2:  
@@ -684,9 +681,6 @@ Well, he he was on Art Show, and it was a magnificent show.
 [01:00:45] Art Bell:  
 I'm glad you enjoyed it, sir. But there's no reference for him since he didn't happen to hear it. Marshall, hold on. We'll do another 30 minutes of of calls and explanation. Marshall Barnes has been looking into the Philadelphia experiment for three solid years. He would like to repeat it. He believes it occurred, and is in the business of separating the myth of it from what he considers to be the reality. He will, as a matter of fact, give an address on this to Columbus State Community College on the second of May. He will say the U.S. Office of Naval Naval Research has been covering all this up for many many years. We'll be right back.
 
-[01:01:28] Unknown Speaker 6:  
-This is Premiere Networks. That was Art Bell hosting Coast to Coast AM on this Somewhere in Time. Now we take you back to the past on Art Bell, Somewhere in Time.
-
 [01:02:03] Art Bell:  
 My guest is Marshall Barnes, subject of the Philadelphia Experiment. Hello, Art. Please ask Marshall the following question. There was a supposedly prominent investigator into the Philadelphia experiment, maybe five or ten years after the experiment, who arranged an appointment with a reporter to release evidence regarding it? When the reporter arrived, he found the investigator dead for no apparent reason. No evidence around. Did Marshall ever come across this incident or hear about it?
 
@@ -783,7 +777,7 @@ I've always thought they're damn well Freedom of Information Act or not. If it's
 [01:08:06] Marshall Barnes:  
 Exactly, and that's why, for example, I'll check naval records. But for example, there was a guy that Jacques Vallée supposedly has as his witness, okay? And I'm not going to go into all the detail about. But I checked out that guy's whole story, and when I checked out his story, I was looking at naval records that were published, that were already in libraries, that weren't, you know, in other words, they were already released, and it wasn't a situation where the government could fudge something after the fact.
 
-[01:08:32] Unknown Speaker 8:  
+[01:08:32] Unknown Speaker 7:  
 Yes.
 
 [01:08:33] Marshall Barnes:  
@@ -828,7 +822,7 @@ And we ended up with some of the best radar stuff because we had the British hel
 [01:10:20] Caller 10 (Brian):  
 Right? And then they do they do optical stuff too, like they had a couple cranes they kept on the boats. They move out in the middle of the deck, so if it saw optically, it appeared as though it had cranes on the deck, like a cargo ship, or something like that, from a from an optical point of view, but
 
-[01:10:33] Unknown Speaker 9:  
+[01:10:33] Unknown Speaker 8:  
 Right.
 
 [01:10:34] Marshall Barnes:  
@@ -876,7 +870,7 @@ Like what?
 [01:13:12] Caller 11:  
 Well, for one thing, some of the people that were involved actually were missing arms and legs and stuff like that. Afterwards, he said they were actually there, yet, but they were invisible. The people that were on the ship. He was on the adjacent ship. he actually stuck his arm into the force field that surrounded the ship that was involved, and I mean, there's just real incredible stuff. And about some of the people meshing with the metal of the ship, you know, he confirmed that too.
 
-[01:13:47] Unknown Speaker 10:  
+[01:13:47] Unknown Speaker 9:  
 All right.
 
 [01:13:48] Caller 11:  
@@ -1122,31 +1116,31 @@ That's Marshall Barnes on a quest believes the Philadelphia experiment absolutel
 [01:23:35] Art Bell:  
 You bet it is. Once again, Once again, our 243 affiliate is KARN in Little Rock, Arkansas. Good to have you all with us. Now I'll review just a little bit of the. Well, I'll tell you what I'll do first. Actually, somebody sent me something today that I can't identify the person that sent it, but it's somebody up in Microsoft, that big company of Bill’s up there. And as you know, I have been for some time a little reluctant to go to Windows 95, I'm a big computer buff, big computer fan. I've got a couple of Pentiums. I've got now a laptop and so forth and so on. So I'm thoroughly sunk. I'm thoroughly bitten by computers, and love them. But I've been hesitant to go to Windows 95, afraid of it. I've actually gone right up to the point where my finger hovered above. You know, I put in the CD and my finger hovered above the button, ready to go, make the change to Windows 95, and I just can't do it. I've heard so many stories. I've had so many faxes, people saying this and that about it. So I got kind of a kick out of it when somebody sent me this earlier today, from the inner circle, the very inner circle of Microsoft, comes the following production. Employees with too much time on their hands up there, I think.
 
-[01:25:04] Unknown Speaker 11 (recording):  
+[01:25:04] Unknown Speaker 10 (recording):  
 From the producers of Airport 75 comes another epic tale of man versus machine. Charlton Heston stars in Windows 95.
 
-[01:25:14] Unknown Speaker 12 (recording):  
+[01:25:14] Unknown Speaker 11 (recording):  
 Product support, how may I help you?
 
-[01:25:17] Unknown Speaker 13 (recording):  
+[01:25:17] Unknown Speaker 12 (recording):  
 Please, I can't save my document. I need your help.
 
-[01:25:20] Unknown Speaker 12 (recording):  
+[01:25:20] Unknown Speaker 11 (recording):  
 Damn, I'll have to duck you down. You see the save icon? You have to click it once.
 
-[01:25:27] Unknown Speaker 13 (recording):  
+[01:25:27] Unknown Speaker 12 (recording):  
 I can't. I'm scared.
 
-[01:25:29] Unknown Speaker 12 (recording):  
+[01:25:29] Unknown Speaker 11 (recording):  
 Damn it, woman! You've got to try.
 
-[01:25:30] Unknown Speaker 13 (recording):  
+[01:25:30] Unknown Speaker 12 (recording):  
 Okay, okay, I'll click it twice. I mean once. I mean no.
 
-[01:25:32] Unknown Speaker 14 (recording):  
+[01:25:32] Unknown Speaker 13 (recording):  
 No, we're rebooting. We're gonna crash. It's so complicated.
 
-[01:25:41] Unknown Speaker 11 (recording):  
+[01:25:41] Unknown Speaker 10 (recording):  
 Charlton Heston, Karen Black, and George Kennedy as billionaire Bill Gates. Windows 95, upgrading soon near you.
 
 [01:25:52] Art Bell:  
@@ -2682,31 +2676,31 @@ From Basement John: “Art, hot stuff, breaking news: They found Clinton's finge
 [02:42:44] Art Bell:  
 Morning, everybody. This is Coast to Coast AM. Unscreened, uncharted talk radio, all night long, right here. Now, one more time, from the far north country, actually, KOMO country.
 
-[02:43:06] Unknown Speaker 11 (recording):  
+[02:43:06] Unknown Speaker 10 (recording):  
 From the producers of Airport 75 comes another epic tale of man versus machine. Charlton Heston stars in Windows 95.
 
-[02:43:15] Unknown Speaker 12 (recording):  
+[02:43:15] Unknown Speaker 11 (recording):  
 Product support. How may I help you?
 
-[02:43:19] Unknown Speaker 13 (recording):  
+[02:43:19] Unknown Speaker 12 (recording):  
 Please, I can't save my document. I need your help.
 
-[02:43:22] Unknown Speaker 12 (recording):  
+[02:43:22] Unknown Speaker 11 (recording):  
 Damn, I'll have to duck you down. You see the save icon? You have to click it once.
 
-[02:43:29] Unknown Speaker 13 (recording):  
+[02:43:29] Unknown Speaker 12 (recording):  
 I can't. I'm scared.
 
-[02:43:31] Unknown Speaker 12 (recording):  
+[02:43:31] Unknown Speaker 11 (recording):  
 Damn it, woman! You've got to try.
 
-[02:43:32] Unknown Speaker 13 (recording):  
+[02:43:32] Unknown Speaker 12 (recording):  
 Okay, okay, I'll click it twice. I mean once. I mean no.
 
-[02:43:54] Unknown Speaker 14 (recording):  
+[02:43:54] Unknown Speaker 13 (recording):  
 No, we're rebooting. We're gonna crash. It's so complicated.
 
-[02:43:55] Unknown Speaker 11 (recording):  
+[02:43:55] Unknown Speaker 10 (recording):  
 Charlton Heston, Karen Black, and George Kennedy as billionaire Bill Gates. Windows 95, upgrading soon near you.
 
 [02:43:57] Art Bell:  
@@ -2775,7 +2769,7 @@ By the way, I've got to tell you, this is not easy. I our network has a sound li
 [02:45:12] Caller 39 (Paul):  
 I think I could get you two. There, there, there. Two films that I recall have very good horn sounds by themselves, clear, ringing, exactly the kind of thing you're looking for. One of the films is Planet of the Apes. Really, the hunting sequences in Planet of the Apes, where the gorillas are hunting the human beings, they have these hunting horns that they blow, and it's a very chilling kind of sound.
 
-[02:45:33] Unknown Speaker 15:  
+[02:45:33] Unknown Speaker 14:  
 That's
 
 [02:45:35] Caller 39 (Paul):  
@@ -3216,7 +3210,7 @@ Now let yourself feel this.
 [03:02:30] Art Bell:  
 Point of interest, and they are so exciting. You gotta see them sometime. And they do. Morning, everybody. This is Coast to Coast AM, whatever that is.
 
-[03:02:49] Unknown Speaker 16:  
+[03:02:49] Unknown Speaker 15:  
 Oh,
 
 [03:02:52] Art Bell:  
