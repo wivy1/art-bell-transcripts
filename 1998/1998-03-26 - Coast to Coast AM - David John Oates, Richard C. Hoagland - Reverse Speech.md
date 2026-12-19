@@ -1419,6 +1419,12 @@ All right, let's hear it.
 [01:38:12] David John Oates:  
 Through the solar system now.
 
+[01:38:22] Art Bell:  
+Yes, clearly. I could hear it.
+
+[01:38:24] David John Oates:  
+Exactly, clear reversal.
+
 [01:39:00] Richard C. Hoagland:  
 When the images came down in '93 from this spacecraft that we thought disappeared, through that night the source of the Nile was sent out. It was sent out from Mars as pictures received here. The source of the Nile. The Nile is a metaphor for the Egyptian civilization, Art. Not a big leap, just a little leap, okay? It's like when you say the White House, you don't mean the damn building, you mean the president, you mean the administration. That's right. All right. The source of the Nile, the source of that incredible thing they're worshiping, the basis of the Egyptian cosmology, the Egyptian civilization they revere, was sent out from Mars, from the lie of Satellite Seven, which was Mars Observer. Okay,
 

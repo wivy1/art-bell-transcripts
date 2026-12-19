@@ -2209,7 +2209,13 @@ Relevant, isn't it? When they wrote it, they said it really doesn't mean anythin
 Oh yes.
 
 [03:09:18] Art Bell:  
-All right, let's go then. First time caller line, you're on the air with Stewart Best. Hello. Hello?
+All right, let's go then. First time caller line, you're on the air with Stewart Best.
+
+[03:09:22] Caller 11:  
+Hello.
+
+[03:09:24] Art Bell:  
+Hello?
 
 [03:09:25] Caller 11:  
 Mr. Bell.
