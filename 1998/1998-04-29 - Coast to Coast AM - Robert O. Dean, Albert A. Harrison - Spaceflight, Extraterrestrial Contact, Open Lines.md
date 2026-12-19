@@ -1127,7 +1127,7 @@ I'm fixed fine.
 You're fixed fine. All right, then caller, hold on. You want to hold on? I will hold on because it's a very good question, Professor. You've got a good break coming up here. Professor Albert A. Harrison is my guest. His book, After Contact: The Human Response to Extraterrestrial Life. We'll be right back.
 
 [02:00:54] Art Bell:  
-My gosh, that's a pretty song, isn't it? Pretty, pretty song. From the University of California Davis, my guest is Professor Albert A. Harrison, and his book is After Contact. After Contact, mind you, the human response to extraterrestrial life. And I should now ask him, Professor, how would people get your book? Is it generally available in bookstores nationwide? Can they call a number? What do they do?
+My gosh, that's a pretty song, isn't it? Pretty, pretty song. From the University of California at Davis, my guest is Professor Albert A. Harrison, and his book is After Contact. After Contact, mind you, the human response to extraterrestrial life. And I should now ask him, Professor, how would people get your book? Is it generally available in bookstores nationwide? Can they call a number? What do they do?
 
 [02:02:13] Albert A. Harrison:  
 Well, I think that they can check for it at their favorite real or virtual bookstore, and or internet bookstore, I guess is the appropriate term.

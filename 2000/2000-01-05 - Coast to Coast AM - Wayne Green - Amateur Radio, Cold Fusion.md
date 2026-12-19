@@ -1817,7 +1817,7 @@ Well, just think of the applications. Now, the thing that I see coming is the ma
 What a laptop! What a difference it would make.
 
 [02:04:16] Caller 10 (Wayne):  
-That's great. I have one last question, if I may, please, concerning repeaters. Are they powered, or for instance, if there was a massive power outage, would your two meter go out, or would you find they would be self-powered?
+That's great. I have one last question, if I may, please, concerning repeaters. Are they powered, or for instance, if there was a massive power outage, would your two meter go out, or would you find they would be self-powered? How do they get it?
 
 [02:04:28] Wayne Green:  
 Oh,
