@@ -320,7 +320,7 @@ Well, see, it was it started at a different house.
 Oh, it began. All right, so at this different house located where in what
 
 [00:31:59] Deborah Moffitt:  
-When it very first started, it started. It's in Rancho Cucamonga on Archibald and Arrow Freeway, a highway. Excuse me.
+Where it very first started, it started. It's in Rancho Cucamonga on Archibald and Arrow Freeway, a highway. Excuse me.
 
 [00:32:06] Art Bell:  
 I always thought there was something wrong with Rancho Cucamonga. I could never pin it down.
@@ -536,7 +536,7 @@ So then, within a few weeks, the gentleman said, "I'm leaving."
 Don't blame him.
 
 [00:37:47] Deborah Moffitt:  
-Didn't give us a reason why. Just said, "I'm going," and within he told us that on Friday, and by Sunday he was gone.
+Didn't give us a reason why. He just said, "I'm going," and within he told us that on Friday, and by Sunday he was gone.
 
 [00:37:53] Art Bell:  
 Okay, so I would guess that he was experiencing things over there, or tired of getting accused of doing things over there.
@@ -626,7 +626,7 @@ To me it was like I just couldn't understand it, and it was fascinating to me. I
 Don't blame him a bit.
 
 [00:41:03] Deborah Moffitt:  
-But you know, the feeling in the house-there was nothing nasty feeling in the house, you know what I mean? The house didn't feel like an evil presence or something threatening. It was like this, and it became almost like a game when we when I'd go up there to clean, I would go in room into a room and I'd say, if there's something here, move something. I was cleaning, and I'd come back, and something would be moved. So it almost became like this game, where you know it gets you, like it grabs you. Look what I can do.
+But you know, the feeling in the house-there was nothing nasty feeling in the house. Do you know what I mean? The house didn't feel like an evil presence or something threatening. It was like this, and it became almost like a game when we when I'd go up there to clean, I would go in room into a room and I'd say, if there's something here, move something. I was cleaning, and I'd come back, and something would be moved. So it almost became like this game, where you know it gets you, like it grabs you. Look what I can do.
 
 [00:41:32] Art Bell:  
 Debbie, a game is Candy Crush. What you're describing is no game, but I guess you were playing.
@@ -1106,7 +1106,7 @@ All right. So usually, you know, when there's a button and it says "Don't press 
 Okay.
 
 [01:04:20] Art Bell:  
-I'm going to see if I can- My God, what is a mouse doing here? I wonder if it's your influence. I'm going to see if I can get a picture of this. Hold on. What in the world is a mouse doing in my?
+I'm going to see if I can. I'm going to see if I can- My God, what is a mouse doing here? I wonder if it's your influence. I'm going to see if I can get a picture of this. Hold on. What in the world is a mouse doing in my?
 
 [01:04:34] Deborah Moffitt:  
 You know, it's funny because we were infested by rats for two weeks.
@@ -1259,7 +1259,7 @@ Yeah, and they weren't our knives, and they were all kinds of knives-old knives,
 So, at this point, you had no idea. I, well, you were in discussions with this thing, right? I mean, obviously,
 
 [01:11:32] Deborah Moffitt:  
-Up to a point, we weren't because, in a way, like I said at the beginning, the first year or so, he talked at us. He wouldn't really communicate with us. Later on, he started communicating with me, but at this point, he wasn't. Like the last thing was like before the spear came. I'll talk to you about the spear, but before they came, the Indians came, the shamans came.
+Up to a point, we weren't because, in a way, like I said at the beginning, for the first year or so, he talked at us. He wouldn't really communicate with us. Later on, he started communicating with me, but at this point, he wasn't. Like the last thing was like before the spear came. I'll talk to you about the spear, but before they came, the Indians came, the shamans came.
 
 [01:11:53] Art Bell:  
 Indians, okay.
@@ -1373,7 +1373,7 @@ Yes. It took a couple of hours. I would go in. He'd write on the mirror. I'd era
 Oh, Debbie, I don't get how you held up through this.
 
 [01:23:27] Deborah Moffitt:  
-You know what? It's because I didn't have a choice.
+You know what? It's because I didn't have a choice. What can I do?
 
 [01:23:30] Art Bell:  
 Well, okay, yeah, I do get that. I guess I get that. But how? When I say held up, I meant psychologically held up. How? How did you, you know, not go bonkers?
@@ -1427,7 +1427,7 @@ Yeah,
 It would be enough.
 
 [01:25:51] Deborah Moffitt:  
-In the book, Unwelcomed. That's why I actually wrote the second book because the second book actually I just wanted to show people the pictures. There's over 100 pictures in that book of what went on, and that's what's so fascinating. Even me who went through it. See, for 25 years we hid it because once it left, we decided we're not going to talk about it because people said, "Well, don't talk about it because you'll bring it back." So we didn't want it to come back. So we never, for 25 years, we made a vow. We never spoke to a person about it. No one never knew anything about it. Even my kids didn't know about it.
+In the book, Unwelcomed. That's why I actually wrote the second book because the second book actually I just wanted to show people the pictures. There's over 100 pictures in that book of what went on, and that's what's so fascinating. Even me who went through it. See, for 25 years we hid it because once it left, we decided we're not going to talk about it because people said, "Well, don't talk about it because you'll bring it back." So we didn't want it to come back. So we never, for 25 years, we made a vow. We never spoke to a person about it. No one ever knew anything about it. Even my kids didn't know about it.
 
 [01:26:24] Art Bell:  
 You said you indicated that something strange happened. Well, go ahead. Your husband died.
@@ -1840,13 +1840,13 @@ Oh, I'm sorry. I had no idea. My bad.
 So, Robert,
 
 [01:51:43] Caller 2 (Robert De La Riva):  
-Should I start again?
+Can I start again?
 
 [01:51:44] Art Bell:  
 Yes.
 
 [01:51:45] Caller 2 (Robert De La Riva):  
-Hello. I just wanted to say Deborah's story. You've moved me, and we have a research group here, and we have gone through something very similar. We have found that it's the interaction between when the spirits or demons talk to you, and they after the person, someone does need to give permission, but also anyone else, anyone sensitive who can hear them. It's the interaction that seems to give them energy. The more you talk to them, the more they can affect you. There's so many people I found going through this now. I just wanted to let people know that. And the mouse thing that when I was first in a house, when I first started being able to hear, I didn't believe what I was hearing, and it's like they wanted to prove it. And a mouse, a big or a rat, walked up and stared at me. Exactly when Art started saying what had happened to him, chills just tore through my spine. They, this is like the fifth time I've heard this. The fact that it happened live to Art is just flabbergasting. And so that is, I'm very happy to hear that after that man left, after he was put out of the house, that the entity finally did leave. That at least I can tell some of the people here who are still suffering from that that there is hope. They just have to. I wish I knew how your person that helped you made him cough, so you could identify who in fact was giving permission. I would love to know how to do that. Is it a prayer? Is it a ritual? Or if you could elaborate on that, I would love it so much. Thank you.
+Hello. I just wanted to say, Deborah, you've moved me, and we have a research group here, and we have gone through something very similar. We have found that it's the interaction between when the spirits or demons talk to you, and they after the person, someone does need to give permission, but also anyone else, anyone sensitive who can hear them. It's the interaction that seems to give them energy. The more you talk to them, the more they can affect you. There's so many people I found going through this now. I just wanted to let people know that. And the mouse thing that when I was first in a house, when I first started being able to hear, I didn't believe what I was hearing, and it's like they wanted to prove it. And a mouse, a big or a rat, walked up and stared at me. Exactly when Art started saying what had happened to him, chills just tore through my spine. They, this is like the fifth time I've heard this. The fact that it happened live to Art is just flabbergasting. And so that is, I'm very happy to hear that after that man left, after he was put out of the house, that the entity finally did leave. That at least I can tell some of the people here who are still suffering from that that there is hope. They just have to. I wish I knew how your person that helped you made him cough, so you could identify who in fact was giving permission. I would love to know how to do that. Is it a prayer? Is it a ritual? Or if you could elaborate on that, I would love it so much. Thank you.
 
 [01:53:21] Deborah Moffitt:  
 When Gary told him he could go with him, Mister Entity said, "No, I'm not going. I want to stay here." And all I did was say, "No, you're not staying here. You have to leave now. It's time for you to go." And he said, "I won't work with an inferior being." And this is so strange because for a demon, when he talked, he said. Then he wrote. I said, "Well, why won't you go with Gary?" He said he has no integrity. He has no word, and he gave like a list of things. And I thought, what a strange thing for a demon to demand from a person to leave with when he's a demon. Yet he expected the person that he left with to have like integrity. That was so strange.
@@ -2026,7 +2026,7 @@ Hi.
 I have a quick question for you. I know I've heard a lot of people who deal with this type of thing mention that the more you talk about it, the more type of power you give it, and you acknowledge it, and you know, welcome it, and that type of thing. And I know you had mentioned that you weren't really worried about it coming back. I mean, it could be a possibility. What would you do? How would you handle it if it did come back?
 
 [02:01:27] Deborah Moffitt:  
-I truly believe my whole soul, it can't come back here. It won't come back, and it can't come back here. It's gone from here. It's still out there somewhere, tormenting someone, but it's not going to be me or my family.
+I truly believe, believe my whole soul, it can't come back here. It won't come back, and it can't come back here. It's gone from here. It's still out there somewhere, tormenting someone, but it's not going to be me or my family.
 
 [02:01:42] Caller 7 (Chaz):  
 Oh well, let's hope it's not out there. Let's hope it's gone for good.
@@ -2062,7 +2062,7 @@ Okay,
 And it's like, how can this be? It's being taken in the bathroom.
 
 [02:02:17] Caller 7 (Chaz):  
-Wow. Well, the one of the bed was. That was pretty wicked, man.
+Wow. Well, the one of the bed was, whew, that was pretty wicked, man.
 
 [02:02:21] Art Bell:  
 Yeah, that's kind of like out of any horror movie you can name. All right, Chaz, thank you very much, and take care. Let's go to. Oh, how about Benton, Arkansas, on the phone? Hello.
@@ -2137,7 +2137,7 @@ Good morning,
 Matt from New Orleans.
 
 [02:08:46] Art Bell:  
-New Orleans. Yes, you know, I should. We are. By the way, we're working. We're working real hard on WWL in New Orleans.
+New Orleans. Yes, you know, I should add. We are. By the way, we're working. We're working real hard on WWL in New Orleans.
 
 [02:08:54] Caller 9 (Matt):  
 Yes, I read that, and that's going to be unbelievable. That's going to be great. Big monster WWL. You can hear it all the way into North Louisiana.
@@ -2389,10 +2389,10 @@ It's not. It's not though. It's
 It was like a rag or something.
 
 [02:20:39] Art Bell:  
-That's just a what's called a ferrite. It's a ferrite on a cable. And
+That's just a what's called a ferrite. It's a ferrite on a cable.
 
 [02:20:47] Caller 12:  
-It's like where the twist is, or.
+No, like where the twist is? Or-
 
 [02:20:49] Art Bell:  
 It's right below the black and white wires. It's actually sitting on a ferrite, which is a kind of a round thing. So trust me, it's not a mouse.

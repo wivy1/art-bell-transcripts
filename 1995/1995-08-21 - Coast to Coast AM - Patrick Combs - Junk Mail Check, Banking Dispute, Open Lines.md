@@ -116,7 +116,7 @@ Say, Ava, you said the other night that you were finishing up your book,
 That is true.
 
 [00:34:32] Caller 3:  
-Well, sir, I have a suggestion. Saturday nights are very boring, so if you come up with a new show on witchcraft, you can call it Bell Book and Candle, and liven up our lives a little bit.
+Well, sir, I have a suggestion. Saturday nights are very boring, so if you come up with a new show on witchcraft, you can call it Bell, Book and Candle, and liven up our lives a little bit.
 
 [00:34:47] Art Bell:  
 In other words, have me work the seventh day.
@@ -125,7 +125,13 @@ In other words, have me work the seventh day.
 You enjoy it, Art. You enjoy it.
 
 [00:34:53] Art Bell:  
-I know, I know, but you can get too much of a good thing in seven days a week, sir. Basically, my comment is. I love it. But I like your titles, sir. Bell Book and Candle, and you know, I I'm going to do something on witchcraft, but I want I want a witch, I want a witch. I just got. I've got a bulletin here, and we will hold this until the top of the hour. Yes, we'll hold this to the top of the hour. Should I promo it? No. We'll just hold it. I think I've got a surprise coming for you at the top of the hour. We'll see.
+I know, I know, but you can get too much of a good thing in seven days a week, sir. Basically, my comment is...
+
+[00:35:02] Caller 3:  
+I love it.
+
+[00:35:03] Art Bell:  
+But I like your title, sir. Bell, Book and Candle, and you know, I I'm going to do something on witchcraft, but I want I want a witch, I want a witch. I just got. I've got a bulletin here, and we will hold this until the top of the hour. Yes, we'll hold this to the top of the hour. Should I promo it? No. We'll just hold it. I think I've got a surprise coming for you at the top of the hour. We'll see.
 
 [00:37:35] Art Bell:  
 West of the Rockies, you're on the air. Hello.
@@ -212,7 +218,7 @@ No, I don't watch daytime soaps because I said they're not reality. But now with
 I mean, I don't know whether that's about a slam on the soaps or OJ Simpson. I I disagree with you anyway. OJ Simpson is much better than the soaps. When the OJ Simpson trial concludes, and I no longer have it to look forward to, I wonder how life can even continue. Of course it will, but for me, because I'm off on those hours, it is it is at times very exciting. How many of you have noticed, as I said last week, it is far more interesting when when they don't have a witness on the stand. Now that may change, OJ, you know, his witness. But right now, watching the the attorneys go at each other and Judge Ito trying to control it all is downright entertaining. Wildcard line, you're on the air. Hello.
 
 [00:41:39] Caller 6 (Jim):  
-Hey, Arnold. It's Jim calling from Houston.
+Hey, Art. It's Jim calling from Houston.
 
 [00:41:41] Art Bell:  
 Yes, hi, Jim.
@@ -227,10 +233,10 @@ Oh yes.
 I'm involved with MUFON pretty much a lot in Houston, and if I'm gonna be making some copies, if you'd like a copy of that tape, I'd be glad to send you one.
 
 [00:41:57] Art Bell:  
-Well,
+Well, um...
 
 [00:41:58] Caller 6 (Jim):  
-I don't know. You can try to watch it, or
+I don't know. Are you going to try to watch it, or...
 
 [00:42:00] Art Bell:  
 Oh, come on now, am I going to watch it?
@@ -242,7 +248,7 @@ That's a dumb question, huh?
 Yeah, that's a dumb question. Yeah, I've got a satellite dish here, so I'll put it on Fox and grab it off satellite.
 
 [00:42:11] Caller 6 (Jim):  
-Good deal. Let me ask you, Art. You were talking about this UFO thing earlier. You know, you were saying how you you, but have to say no to believing it. Well, let me ask you this: with all of the stuff we always see and read about and pictures and stuff, albeit a lot of it's probably, you know, not UFOs or hoaxes or whatever. Do you leave open the possibility that they could there could be an existence of them?
+Good deal. Let me ask you, Art. You were talking about this UFO thing earlier. You know, you were saying how you, you would have to say no to believing in it. Well, let me ask you this. Well, all of the stuff we always see and read about and pictures and stuff, albeit a lot of it's probably, you know, not UFOs or hoaxes or whatever. Do you leave open the possibility that they could there could be an existence of them?
 
 [00:42:38] Art Bell:  
 Of course.
@@ -309,7 +315,7 @@ I left it in First Interstate safety deposit box.
 But by law, they can't go in there. No,
 
 [00:49:27] Patrick Combs:  
-They can't. No, no, no. NBC report that they wanted to drill the box?
+They can't. No, no, no. Did NBC report that they wanted to drill the box?
 
 [00:49:33] Art Bell:  
 Oh no!
@@ -339,7 +345,7 @@ He didn't. He just said he said. Well, then can you fly back right now to open t
 Huh?
 
 [00:50:18] Patrick Combs:  
-Yeah, I thought it was craziest thing I ever heard. It's like, you know, no sir. And then he said, then is there somebody else that can open the box? And I said, no sir, I'm the only one on the signature card. And then he said, well then, will you give me permission to drill the box? And I said, no sir. And that's when it really took a different turn because I, because he said, why you're not willing to cooperate? And I said, I am willing to cooperate, but now I feel a responsibility for this money. And I expected that it was the the person who wrote the check that was probably out the money. And I just like let's start at the beginning with an official letter. Just send me a letter that says you really work at the bank and that the check really came back.
+Yeah, I thought it was the craziest thing I ever heard. I was like, you know, no sir. And then he said, then is there somebody else that can open the box? And I said, no sir, I'm the only one on the signature card. And then he said, well then, will you give me permission to drill the box? And I said, no sir. And that's when it really took a different turn because I, because he said, why you're not willing to cooperate? And I said, I am willing to cooperate, but now I feel a responsibility for this money. And I expected that it was the the person who wrote the check that was probably out the money. And I just like let's start at the beginning with an official letter. Just send me a letter that says you really work at the bank and that the check really came back.
 
 [00:50:56] Art Bell:  
 Right.
@@ -369,7 +375,7 @@ Yes.
 Well, then, then where is the fraud?
 
 [00:51:31] Patrick Combs:  
-Yeah. Well, that's exactly it. I would, you know, here's the, here's how confident I am that I didn't commit an act of fraud. I would not be talking, you know, on television across the country to sixty million people telling them what I did, if I was an absolutely confident that I had not committed an act of fraud, I know what fraud is now because when he said that to me for the first time, he put fear into me, and my fear said, "Did I accidentally commit fraud? Is my whole life going to go down the tubes on an accident?"
+Yeah. Well, that's exactly it. I would, you know, here's the, here's how confident I am that I didn't commit an act of fraud. I would not be talking, you know, on television across the country to sixty million people telling them what I did, if I wasn't absolutely confident that I had not committed an act of fraud, I know what fraud is now because when he said that to me for the first time, he put fear into me, and my fear said, "Did I accidentally commit fraud? Is my whole life going to go down the tubes on an accident?"
 
 [00:51:59] Art Bell:  
 Sure, sure.
@@ -420,13 +426,19 @@ Because
 What you do to figure out if a check is real is you you look in the law book and you see does it match these four criteria that that every check has got to have and whether they write non negotiable or not it does not matter if it matches those five four criteria it's a check.
 
 [00:53:36] Art Bell:  
-Oh Patrick, so armed with this information, potentially then first interstate if they can't get any satisfaction from you, couldn't go
+Oh Patrick, so armed with this information, potentially then first interstate if they can't get any satisfaction from you...
 
 [00:53:48] Patrick Combs:  
-To them.
+Could go to them.
 
 [00:53:48] Art Bell:  
-Could go to them. Yep, and then then it would be your money. Gee, I wonder. You know, then there's all those other checks out there right now. Isn't this likely to tempt a bunch of those people to do exactly the same thing?
+Could go to them.
+
+[00:53:50] Patrick Combs:  
+Yep.
+
+[00:53:51] Art Bell:  
+And then, then it would be your money. Gee, I wonder. You know, then there's all those other checks out there right now. Isn't this likely to tempt a bunch of those people to do exactly the same thing?
 
 [00:54:07] Patrick Combs:  
 Yeah, it is. It is likely to. I caution people that my story is very different. You know, I caution people because I didn't commit an act of fraud because nowhere in my mind did I ever think that the check would cash. I just never thought it was possible because it said non negotiable. What could
@@ -459,7 +471,7 @@ And and then punched in that many digits. I hadn't either. But when you do it fo
 All right, let's talk timeline. From the time that you made this deposit, how long was it till you suddenly got some kind of statement saying, guess what? There's really all this money in your account?
 
 [00:55:31] Patrick Combs:  
-You ask the right question, Art, because that was the burning question on the lawyer's mind too. This is where the bank legally lost the money. Okay, I put it in on May the twenty-first.
+You asked the right question, Art, because that was the burning question on the lawyer's mind too. This is where the bank legally lost the money. Okay, I put it in on May the twenty-first.
 
 [00:55:41] Art Bell:  
 May twenty-first.
@@ -549,7 +561,7 @@ Success in your career and in your life.
 Did did any part of your book include a stunt like this?
 
 [00:58:53] Patrick Combs:  
-You know the there's one part in my book that reminds me. There's two there's there's two parts of my book that remind me this. Is I put a line in my book, in a chapter called Bold Decisions that does say some of the most exciting, adventurous things in your life will happen because you made a bold and irrational decision. And it was my way of saying to people that we all get inspiration. But if you try and think out every decision as if you're buying a home, sometimes you talk yourself out of a good thing.
+You know the there's one part in my book that reminds me. There's two there's there's two parts in my book that remind me of this. Is I put a line in my book, in a chapter called Bold Decisions that does say some of the most exciting, adventurous things in your life will happen because you made a bold and irrational decision. And it was my way of saying to people that we all get inspiration. But if you try and think out every decision as if you're buying a home, sometimes you talk yourself out of a good thing.
 
 [00:59:23] Art Bell:  
 It's true. In other words, take a chance every now and then in life, right?
@@ -681,7 +693,7 @@ I am currently refusing to give back the money.
 All right, hold it there. That's a good hook. Hold it right there. Patrick Combs is my guest. He'll be right back.
 
 [01:06:34] Art Bell:  
-My guest is Patrick Combs. He puts some junk mail he got into his first interstate account and they credited his account with ninety some odd thousand dollars, ninety ninety five thousand dollars plus, and he still got it. He's got it locked up in a box, in a in a check in a cashier's check. And we were just discussing Patrick. Certainly, your attitude I think is commendable that you wanted to do the right thing. But I've got to be honest with you. If I had the money and I began to see that I might have a legal right to it, I'd think long and hard, long and hard. And I'll tell you what it would depend on, and see if see if you're in agreement with this.
+My guest is Patrick Combs. He put some junk mail he got into his first interstate account and they credited his account with ninety some odd thousand dollars, ninety ninety five thousand dollars plus, and he still got it. He's got it locked up in a box, in a in a check in a cashier's check. And we were just discussing Patrick. Certainly, your attitude I think is commendable that you wanted to do the right thing. But I've got to be honest with you. If I had the money and I began to see that I might have a legal right to it, I'd think long and hard, long and hard. And I'll tell you what it would depend on, and see if see if you're in agreement with this.
 
 [01:07:24] Patrick Combs:  
 Okay.
@@ -702,7 +714,7 @@ You got it.
 Then I don't know. I might give my back up a little bit. That's about what's happening.
 
 [01:07:45] Patrick Combs:  
-You got it. You you put your finger on it. I put it in these words. I put it like this. You know, they would have the money back already if when they first called me, they were nice, friendly, and that's where this whole you know take me to lunch thing came from because I almost imagine that they would. I thought twelve years at their bank, you know, they will when they find out that they legally lost money, they're going to get a VP to call me and treat me really nice and then you know and and thank me for not spending the money right away. Now, but but I'm I refuse to give to give that check back under circumstances where where I'm being intimidated, where I'm where I'm where they're trying to make me give it back out of fear.
+You got it. You you put your finger on it. I put it in these words. I put it like this. You know, they would have the money back already if when they first called me, they were nice, friendly, and that's where this whole you know take me to lunch thing came from because I almost imagined that they would. I thought twelve years at their bank, you know, they will when they find out that they legally lost money, they're going to get a VP to call me and treat me really nice and then you know and and thank me for not spending the money right away. Now, but but I'm I refuse to give to give that check back under circumstances where where I'm being intimidated, where I'm where I'm where they're trying to make me give it back out of fear.
 
 [01:08:25] Art Bell:  
 I mean, you could have gone down and at least got yourself a brand new hundred megahertz Pentium or something like that.
@@ -714,7 +726,7 @@ I would love a brand new color PowerBook, you know, or a brand new Mustang. Exac
 Yeah, you don't happen to know who the teller was, do you? I don't want to name, but I mean, have you had any discussions with the bank about the fate of the teller?
 
 [01:09:41] Patrick Combs:  
-Let me let me tell you this. I worry that a teller will lose their job over this because because the bank made a mistake and people realize that. But but everybody think about this. The tellers get paid $5 an hour and they're part time trained. You know if they make if they make mistakes, it's because they're not being trained the right way. But but I view it differently when a VP makes a makes a customer service mistake because VPs are paid a lot of money and they're supposed to be they're supposed to have excellent social skills and customer service skills. If I wouldn't want anybody lose their job over it, but if someone had to reevaluate the way they were treating their customers or doing their banking business, I would hope that it would be somebody high up in the company.
+Let me let me tell you this. I worry that a teller will lose their job over this because because the bank made a mistake and people realize that. But but everybody think about this. The tellers get paid $5 an hour and they're part time trained. You know if they make if they make mistakes, it's because they're not being trained the right way. But but I view it differently when a VP makes a makes a customer service mistake because VPs are paid a lot of money and they're supposed to be they're supposed to have excellent social skills and customer service skills. If I wouldn't want anybody to lose their job over it, but if someone had to reevaluate the way they were treating their customers or doing their banking business, I would hope that it would be somebody high up in the company.
 
 [01:10:31] Art Bell:  
 Sure. All right. Mike in Portland says the fraud occurred when he punched the numbers into the machine with his card and pin number, and then manually entered the check amount into the machine. How do you respond to that?
@@ -753,7 +765,7 @@ So again, getting back to what you want at this point, you just want a bank vice
 Give us our money back.
 
 [01:12:14] Patrick Combs:  
-Now see, yeah. The more I think about it, the more I think you know. I've got I've got to stop saying you know what I want the bank to do because this is all about what I the way I want to live my life and I don't want to live my life allowing anybody to rule me by fear and intimidation. So I'm just going to do what I have to do to not be ruled by fear and intimidation. And if the bank comes on in any way like that, then I'm going to stand my ground. And I am fully, you know, I'm going to stand my ground. And if the bank doesn't, if if that fear and intimidation factor goes by, then you're going to see me give a check back.
+No, see, yeah. The more I think about it, the more I think you know. I've got I've got to stop saying you know what I want the bank to do because this is all about what I the way I want to live my life and I don't want to live my life allowing anybody to rule me by fear or intimidation. So I'm just going to do what I have to do to not be ruled by fear and intimidation. And if the bank comes on in any way like that, then I'm going to stand my ground. And I am fully, you know, I'm going to stand my ground. And if the bank doesn't, if if that fear and intimidation factor goes by, then you're going to see me give a check back.
 
 [01:12:48] Art Bell:  
 All right, let's take a couple of calls, see what people have to say about this. East of the Rockies, you're on the air with Patrick Combs. Where are you, please?
@@ -879,7 +891,7 @@ Yeah. Go ahead.
 Yeah. It it begs two questions. My my instant response is it's not my money because I didn't earn it at the value and consideration level. I didn't earn the money. It's not mine. But but it also begs a very serious question, which is then what is the law for? You know, are you? Why do we have? Why? Why? Why is there? Why are there tomes and and court cases on what entitles a person legally to money? And you know, if it's not if if if a bank is supposed to dishonor a check by a certain amount of time in order to save people from hardship, and none and we don't follow the rules when it's in our favor, but the bank wants us to follow it when it's in their favor, then you know what are we talking about?
 
 [01:19:12] Art Bell:  
-Yeah, isn't there a monopoly card says bank error in your favor, collect two hundred dollars?
+Yeah, isn't there a Monopoly card that says bank error in your favor, collect two hundred dollars?
 
 [01:19:16] Patrick Combs:  
 Yeah, that's starting to seem like a very ridiculous card to me.
@@ -939,7 +951,7 @@ Okay, we got it off. Hey, just wanted to say I've been listening to Peter all ni
 Patrick.
 
 [01:21:02] Caller 10:  
-Patrick. Is somebody else calling Peter? So I'm. Patrick Combs. Patrick. I just wanted to say that I really commend what you're doing. I think it's pretty cool.
+Patrick. Somebody else called him Peter, so I'm... Patrick Combs. Patrick. I just wanted to say that I really commend what you're doing. I think it's pretty cool.
 
 [01:21:11] Patrick Combs:  
 Thank you very much.
@@ -1111,7 +1123,7 @@ A lot of new stations joining at this hour, so a brief recap. We all get junk ma
 
 And so what he did is he took the check without signing it, and put it in a deposit envelope, put it into the ATM, entered the amount, walked away. Few days later, lo and behold, it showed up in his account. The money was there. Anyway, finally, after enough time passed, he drew the money out of the account, wisely or not, and got a cashier's check for the $95,000 in change, and put it into a safety deposit box. Same first Interstate Bank. You know how they work. The bank keeps a key, and you've got a key, right? Well, after that, the bank all of a sudden went, "Oops, what have we done?" Actually, it took, as I understand it, the Federal Reserve Bank to determine that this was not a proper check, and the bank came back to him.
 
-Now NBC said, "What does he want?" Patrick says he just wants lunch with a bank VP, and that would do it. He'd give the money back. But see, we've got Patrick on the telephone right now. We found him in Kansas City. He's he's exiled in Kansas City, and so we're talking to him about whether he ought to give the money back or what he. And actually, he makes a case. The money is his, and if you would again, legally, in other words, the money is yours. If not morally, Patrick, legally, in in the best legalities you can muster, give us the best case once again for the new audience that this money legally may be yours.
+Now NBC said, "What does he want?" Patrick says he just wants lunch with a bank VP, and that would do it. He'd give the money back. But see, we've got Patrick on the telephone right now. We found him in Kansas City. He's he's exiled in Kansas City, and so we're talking to him about whether he ought to give the money back or what he. And actually, he makes a case. The money is his, and if you would again, legally, in other words, the money is yours. If not morally, Patrick, legally, in in the best legalese you can muster, give us the best case once again for the new audience that this money legally may be yours.
 
 [01:30:56] Patrick Combs:  
 In short, I've got it three different ways. Number one, non-negot the words non-negotiable don't mean anything on a check. Number two, if a bank does not tell you that the check was dishonored within 24 hours after they found out it was bad, then the money legally becomes yours.
@@ -1165,10 +1177,10 @@ No, there isn't. But what I'm saying is, some people-that is a-that's exactly ho
 Right.
 
 [01:33:48] Patrick Combs:  
-You know, you
+You know, you think...
 
 [01:33:48] Art Bell:  
-Think. Oh, should allow. I say, okay.
+Oh, should allow. I see. Okay.
 
 [01:33:50] Patrick Combs:  
 Right.
@@ -1375,13 +1387,10 @@ I am not trying to keep this money. I'm trying to point out to people though tha
 Patrick, let's say I'm a bank vice president, and I'm going to get in touch with you. What's it going to take, bottom line, for you to give me my money back?
 
 [01:47:04] Patrick Combs:  
-We are going to go lunch. We're going to go without lawyers because it's a friendly lunch
-
-[01:47:09] Art Bell:  
-With
+We are going to go to lunch. We're going to go without lawyers because it's a friendly lunch
 
 [01:47:10] Patrick Combs:  
-Two respectable people who are who are trying. See, the last thing I think our country needs is more The last thing I want to do is give people an example of another reason to sue. I would like to publicly give people an example of a reason not to sue and a way to de-escalate problems. And all it would take is sitting down at lunch. And I want to speak first, and I want to say, you know, I know that ethically and morally, I didn't do anything. I mean, that I didn't do anything to earn the money, and I like to have money that I earned. And I would like to hear the vice president of the bank say, you know, we don't, you know, we we legally lost the money, or we legally at least jeopardized our jeopardized our having money. We missed the midnight deadline. You're right. You know, there is such thing as a midnight deadline that we're supposed to follow, and
+with two respectable people who are who are trying. See, the last thing I think our country needs is more lawsuits. The last thing I want to do is give people an example of another reason to sue. I would like to publicly give people an example of a reason not to sue and a way to de-escalate problems. And all it would take is sitting down at lunch. And I want to speak first, and I want to say, you know, I know that ethically and morally, I didn't do anything. I mean, that I didn't do anything to earn the money, and I like to have money that I earned. And I would like to hear the vice president of the bank say, you know, we don't, you know, we we legally lost the money, or we legally at least jeopardized our jeopardized our having money. We missed the midnight deadline. You're right. You know, there is such thing as a midnight deadline that we're supposed to follow, and
 
 [01:48:01] Patrick Combs:  
 And I would give the money back.
@@ -1876,10 +1885,10 @@ I'm sure that's correct. So
 Even if he gets to keep the money, he's going to have a big tax liability on it, $95,000.
 
 [02:18:48] Art Bell:  
-Well, sure, you know, but you run out, you buy some Myers, and you do what you can. But you're right. But that would not occur, I think, until legally it was determined that it was his money.
+Well, sure, you know, but you run out and you buy some IRAs, and you do what you can. But you're right. But that would not occur, I think, until legally it was determined that it was his money.
 
 [02:19:02] Caller 22 (Carl):  
-Well, I'm not sure that, because I think once it goes in his account, that the IRS takes note of it.
+Well, I'm not sure, though, because I think once it goes in his account, that the IRS takes note of it.
 
 [02:19:07] Art Bell:  
 Well, they they take note of it, but if he ultimately does not retain the money, then I doubt they could tax him on it.
@@ -1915,13 +1924,13 @@ I'm listening on KJC. KDCF is it? KDCI. Anyway, De Soto station.
 Okay.
 
 [02:20:33] Caller 23 (Herr Wilhelm):  
-Would you like to have quite a bit of more information on Vendel, Indiana Jones?
+Would you like to have quite a bit of more information on Vendyl, Indiana Jones?
 
 [02:20:39] Art Bell:  
-Well, what can you tell us? He is. He's the archaeologist who's
+Well, what can you tell us? He is. He's the archaeologist who's doing the digging.
 
 [02:20:43] Caller 23 (Herr Wilhelm):  
-Doing the digging. Well, familiar with him. I'm a contributor to his work.
+I'm well familiar with him. I'm a contributor to his work.
 
 [02:20:47] Art Bell:  
 You are.
@@ -1939,7 +1948,7 @@ Yes, a small contributor, and I'm a first-time caller. I was a little disturbed 
 Why
 
 [02:21:03] Caller 23 (Herr Wilhelm):  
-It showed no snow on the mountain, and there evidently must have been a previous expedition, and Vendel was along as the biblical advisor, and on that expedition they deliberately went up there when there was a snow cover over the ark.
+It showed no snow on the mountain, and there evidently must have been a previous expedition, and Vendyl was along as the biblical advisor, and on that expedition they deliberately went up there when there was a snow cover over the ark.
 
 [02:21:25] Art Bell:  
 Right.
@@ -1951,7 +1960,7 @@ So that the ground radar could be slid along the smooth snow without vibration.
 Ah ha!
 
 [02:21:34] Caller 23 (Herr Wilhelm):  
-And to get better imaging of what's below. Now they found out that each of the chambers within the ark were of the same. total area capacity, regardless of the shape of the ark, each of the chambers were the same capacity.
+And to get better imaging of what's below. Now they found out that each of the chambers within the ark were of the same. total area capacity, regardless of the shape of the ark, each of the chambers were of the same capacity.
 
 [02:21:54] Art Bell:  
 Wow! So there's a symmetry to it.
@@ -1993,7 +2002,7 @@ Evidently, it had it was it was as though the sand they used in the concrete had
 Sure. Sure. Well, it it would. I mean, there are minerals, and it may be that what they used had a high mineral content.
 
 [02:24:18] Caller 23 (Herr Wilhelm):  
-Yes. Yes. Now, but further, what you don't know. And by the way, you ought to have Bendel on your program. You can spend ten hours with him easily.
+Yes. Yes. Now, but further, what you don't know. And by the way, you ought to have Vendyl on your program. You can spend ten hours with him easily.
 
 [02:24:28] Art Bell:  
 I'd love to. And if you know of any way I can do that, yes,
@@ -2146,7 +2155,7 @@ Right.
 That's right. I'm. I can't wait to see how this comes out.
 
 [02:29:37] Caller 24:  
-Yeah, we'll keep us posted.
+Yeah, well, keep us posted.
 
 [02:29:38] Art Bell:  
 All right. Well, believe me, we will. This is the program that stays on top of weird stories, no matter how weird they may be. I worry I'm going to get a call from him from in the pokey somewhere. But he did say, coming down to giving the money back or going to the pokey, he would definitely give the money back. That remains to be seen. Wildcard line, you're on the air.
@@ -2360,7 +2369,7 @@ I would like to have seen him put it in an interest-bearing account in another b
 Yeah, I thought about that myself.
 
 [02:37:25] Caller 26:  
-The hardship that he's going to encounter over this, if any, it'd be nice to know he got a little something out of it if he had to give it back, at least enough to pay for his time in trouble.
+The hardship that he's going to encounter over this, if any, it'd be nice to know he got a little something out of it if he had to give it back, at least enough to pay for his time and trouble.
 
 [02:37:36] Art Bell:  
 Well, maybe he'll end up doing us all a favor. Now, I I may have given him this idea, and somebody criticized me for that, but I'll tell you something. I'm sick of getting those checks that really aren't checks myself. And if this stops that practice, then I'm all for it.
@@ -2372,7 +2381,7 @@ I agree completely.
 So
 
 [02:37:55] Caller 26:  
-This is basically poetic justice for the little old lady in South Carolina that I read about a few years back that misunderstood the check and thought she already had one, and went charged up on her credit card.
+This is basically poetic justice for the little old lady in South Carolina that I read about a few years back that misunderstood the check and thought she already had won and went charged up on her credit card.
 
 [02:38:10] Art Bell:  
 Oh no! Now see, I hadn't heard that one. Oh God, that's awful. You mean somebody got one of those? Oh, that's terrible. Little old lady in South Carolina thought she had actually won the money when she saw the check. Went out, ran her credit cards. Oh, that's very sad. Some of the checks do look very, very real. And what really, I guess, annoys me more than anything else is they put them in the kind of envelope where you can just see a part of the check, you know, like a one and a whole bunch of zeros after it and your name. So there is a kind of a poetic justice to it. And frankly, a couple of people hit Patrick pretty hard on the the moral angle. But the truth of the matter is, if you listen to him, he does want to give the money. He's trying to give the money back. He would like to give the money back, and his demands, if you want to call them that, are not that outrageous. Or maybe from your point of view they are. But I mean, the guy's got a life. He's got to continue to have a bank account, and I don't know. I'm sure we'll get more reaction east of the Rockies. You're on the air.
@@ -2492,10 +2501,10 @@ Yeah, it is. I you know I don't think he's going to keep the money by the way he
 I've really, I, I, in a way, I agree with you. I mean, that's that's awful. If you if you have all the records to prove your case, then somebody, some human being at the bank, should be willing to sit down with you and go through it, just as a as as service to a customer.
 
 [02:43:01] Caller 28 (Marian):  
-Right, and especially what I really appreciated. I mean, I you know, $200 to them is not that big of a deal. But to you, but to me, it was a whole week's wages. You know, and and no, I
+Right, and especially what I really appreciated. I mean, I you know, $200 to them is not that big of a deal. But to you, but to me, it was a whole week's wages. You know, and and...
 
 [02:43:15] Art Bell:  
-Hear you. I hear you, and and thank you. I agree with that lady. That's awful. No, I hear you. You know, and it's not just first interstate, but it's all of the banks. Things are changing, and banks are becoming more technical. Everything's being handled now by computer, and there is less chance of human interaction. There was a day in America where you knew your teller. You know, you knew her by or that him by name, and you know things like this didn't get in the way. If there was a mistake, you sat down with them, and you worked it out. A bank was like a partner, and I'm sure from a sure from a PR point of view, they wanted to appear that way today. And in fact, it should be that way. But it is. It sadly, it is changing, and all of us are becoming numb. West of the Rockies, you're on the air. Hello.
+No, I hear you. I hear you, and and thank you. I agree with that lady. That's awful. No, I hear you. You know, and it's not just first interstate, but it's all of the banks. Things are changing, and banks are becoming more technical. Everything's being handled now by computer, and there is less chance of human interaction. There was a day in America where you knew your teller. You know, you knew her by or that him by name, and you know things like this didn't get in the way. If there was a mistake, you sat down with them, and you worked it out. A bank was like a partner, and I'm sure from a sure from a PR point of view, they want it to appear that way today. And in fact, it should be that way. But it is. It sadly, it is changing, and all of us are becoming numb. West of the Rockies, you're on the air. Hello.
 
 [02:44:17] Caller 29 (Milton):  
 Hey York, this is Milton in Phoenix, Arizona.
@@ -2507,7 +2516,7 @@ Hello, Milton. How you doing?
 Real good. You know, I was trying to get a hold when Pat was on the air because I work at a bank here in Phoenix, and I can kind of understand a little bit about where he's coming from. And you had made a comment about how they process the items.
 
 [02:44:36] Art Bell:  
-Yes. Well, I asked a question. In other words, does a human do that or does a machine do it?
+Yes. Well, you know, I asked a question. In other words, does a human do that or does a machine do it?
 
 [02:44:44] Caller 29 (Milton):  
 Well, the machines do it. You see, what happens when a bank when a person takes a check into the bank, they take it into the tellers. Tellers put all their figures into it and give the money out. That's basically all they do. And then it goes over to a bunch of other people who sit there and all they do is encode the dollar amounts on the checks, and then from there it goes into the machines which processes the checks, and all it all does it electronically. And if all those little numbers at the bottom of the check are on there, then the item is good and it'll pocket, and nothing will ever be seen until it's got some way sometime later down the road.
@@ -2552,13 +2561,13 @@ He didn't endorse the check.
 Well, that I believe was a teller's mistake because they're really the only ones who would catch that.
 
 [02:46:39] Art Bell:  
-Can you, man? All right, are you a teller?
+Can you imagine? All right, are you a teller?
 
 [02:46:42] Caller 29 (Milton):  
 No, I'm not. I'm in the operations center.
 
 [02:46:44] Art Bell:  
-Is it possible to understand how a teller? I mean, $95,000-that's big check.
+Is it possible to understand how a teller? I mean, $95,000, that's a big check.
 
 [02:46:49] Caller 29 (Milton):  
 That is.
@@ -2659,14 +2668,17 @@ Well, I'm not sure. I'm not sure he had thought of that attitude. I kind of gave
 [02:51:50] Caller 31:  
 And I am too.
 
+[02:51:51] Art Bell:  
+All right.
+
 [02:51:51] Caller 31:  
-Thanks for your show, Art.
+Thank you for your show, Art.
 
 [02:51:52] Art Bell:  
 Thank you for your call, ma'am. East of the Rockies, you're on the air. Hi.
 
 [02:51:56] Caller 32 (Donna):  
-Hi, this is Donna from Biggsville.
+Hi, this is Donna from Bakersfield.
 
 [02:51:58] Art Bell:  
 Hi, no, no, this is East of the Rockies, dear.
@@ -2702,7 +2714,7 @@ Oh, that rang a bell. I'm not. I'm not making a pun either. Oh boy! When I was y
 Yeah.
 
 [02:52:34] Caller 33:  
-And she gave me X amount of money to go to the store and buy something for. And I went to the store, and they did not have what she wanted.
+And she gave me X amount of money to go to the store and buy something for her. And I went to the store, and they did not have what she wanted.
 
 [02:52:41] Art Bell:  
 Right.
@@ -2717,7 +2729,7 @@ Well, was it supposed to be a ten cent call?
 Well, it was a nickel then.
 
 [02:53:09] Art Bell:  
-Was a nickel?
+It was a nickel?
 
 [02:53:10] Caller 33:  
 Yeah. Or a dime? I don't know, whatever. But anyway, it didn't give me any change. Then I didn't have enough money to get the other things she wanted.
