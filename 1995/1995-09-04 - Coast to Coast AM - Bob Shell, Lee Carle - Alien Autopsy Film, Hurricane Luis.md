@@ -637,7 +637,7 @@ Hello.
 [00:35:08] Art Bell:  
 Hello.
 
-[00:35:09] Unknown Speaker 1:  
+[00:35:09] Caller 4:  
 Hi.
 
 [00:35:10] Art Bell:  
@@ -2717,7 +2717,7 @@ Anyhow, you've had one heck of a night, haven't you?
 [02:47:13] Art Bell:  
 Yeah. As I said, you could wring me out right now and—
 
-[02:47:17] Unknown Speaker 2 (recording):  
+[02:47:17] Unknown Speaker 1 (recording):  
 Call the wild card lines, area 702-727-1295.
 
 [02:47:23] Art Bell:  

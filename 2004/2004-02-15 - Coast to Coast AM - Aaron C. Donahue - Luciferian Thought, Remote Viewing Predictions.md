@@ -850,7 +850,7 @@ Yeah, those days are gone. And you said it yourself that there was one human too
 [01:04:00] Art Bell:  
 Yeah, right in there somewhere. All right, Aaron Donahue, hold on. But somewhere between '85 and '86, there was one more human born than the Earth could bear. And Aaron says that's when. Well, that's when the Earth began to die. I don't know. See how that one rests with your psyche. Does it seem like that could be possible? From the High Desert, I'm Art Bell, and this is Coast to Coast AM.
 
-[01:06:05] Ross Mitchell:  
+[01:06:05] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:45] Art Bell:  

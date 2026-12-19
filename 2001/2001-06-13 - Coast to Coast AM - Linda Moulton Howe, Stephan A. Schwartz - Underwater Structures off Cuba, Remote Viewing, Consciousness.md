@@ -2265,7 +2265,7 @@ Take care. Yeah, he's right about the Wilson antenna. It’s absolutely amazing.
 [02:54:27] Art Bell:  
 I've got a secret source at ABC News, and I say secret because I don't want to give his name and blow his cover. But he gets me a lot of information, and he says, "Hey Art, don't know if you got it, but CIA Factbook covers things like territorial claims." That's the CIA Factbook, folks. According to that, Cuba claims 12 nautical miles, but they also claim a 200 nautical mile exclusive economic zone. For the record, I believe the U.S. also claims a 200 mile exclusive economic zone. Well, gee, we cover each other's territory then, don't we? But it sounds like 12 nautical miles. So this sunken city, in all likelihood, is within 12 nautical miles of Cuba. Oh, there you have it. That's the apparent answer. Wouldn't be an economic zone in question here. It would be 12 nautical miles.
 
-[02:56:01] Art Bell:  
+[02:56:22] Art Bell:  
 All right. Once again, we dive into the night and open lines. Wildcard line, you are on the air. Hello.
 
 [02:56:28] Caller 14:  

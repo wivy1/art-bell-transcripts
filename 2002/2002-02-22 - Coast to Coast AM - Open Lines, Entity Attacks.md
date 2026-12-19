@@ -1654,10 +1654,10 @@ Well, I'd hate to be in a motel room, know I was dying, grab for the drawer, gra
 So true, but I mean, when you're reading the Gideons or whatever, you're probably looking for other things rather than technical issues like replenish the earth.
 
 [01:41:06] Art Bell:  
-Well, you've got to admit it's interesting. I mean, how can you replenish that which was not replenished prior to argument.
+Well, you've got to admit it's interesting. I mean, how can you replenish that which was not replenished prior to that time?
 
-[01:41:17] Caller 20:  
-Except if you study Hebrew, it means to fill, so it's an error in the English translation.
+[01:41:15] Caller 20:  
+Sure, that's a good argument, except if you study Hebrew, it means to fill, so it's an error in the English translation.
 
 [01:41:21] Art Bell:  
 Well, to refill is, I understand, replenish to be refilling.
