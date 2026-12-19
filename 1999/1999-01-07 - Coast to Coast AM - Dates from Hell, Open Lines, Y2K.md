@@ -1167,7 +1167,7 @@ Well, you're, well, you're pretty. Well, sure, because you know I started listen
 [00:58:57] Art Bell:  
 Oh, hold on, hold on, just a moment. We've got to take a break. We'll be right
 
-[00:59:31] Ross Mitchell:  
+[00:59:31] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [01:00:15] Art Bell:  
@@ -2442,1790 +2442,1790 @@ I think I did. That I was not capable, due to causes of psychic nature, of assum
 [01:51:28] Art Bell:  
 I wouldn't know 1095, Article 3 from 1092, Article 7, but I do know that they-they don't like to do that in the church. And so, whatever you did, you must have been a real basket case, because they-they just don't do that. I mean, a lot of people have requested what you have requested, and they just don't do it. First,
 
-[01:51:54] Caller 29 (Joe):  
-All right. I thought this was the date from hell line.
-
-[01:51:55] Art Bell:  
-Oh, it is. Thank you. It is.
-
-[01:51:57] Caller 29 (Joe):  
-Okay. Very good. How you been?
-
-[01:52:00] Art Bell:  
-I'm good.
-
-[01:52:02] Caller 29 (Joe):  
-Listen, listen. I got a story about a date from hell.
-
-[01:52:04] Art Bell:  
-All right.
-
-[01:52:06] Caller 29 (Joe):  
-All right. This is the Bronx Brother. I was 17 years old. Went into Times Square. It's a different kind of date because I was actually soliciting a prostitute.
-
-[01:52:15] Art Bell:  
-Okay. In the there in the Bronx.
-
-[01:52:18] Caller 29 (Joe):  
-Yeah. No, this is in Manhattan, Times Square.
-
-[01:52:20] Art Bell:  
-Manhattan. All right.
-
-[01:52:21] Caller 29 (Joe):  
-Okay. So I'm 17 years old. I'm high on acid, and we're cruising around Times Square, and I see this girl. She's a big girl, right? So you know, she's you know she says, "Hey, honey, you looking for a date?" I'm like, "Yeah, I'm looking for a date." So she jumps in the car.
-
-[01:52:36] Art Bell:  
-Well, and she's actually solicited you.
-
-[01:52:39] Caller 29 (Joe):  
-Right. Well, I was looking for something. She solicited me.
-
-[01:52:42] Art Bell:  
-You were cruising to be solicited.
-
-[01:52:44] Caller 29 (Joe):  
-Yes. Yes. Being 17 and you know all of that and pretty stoned at the time, but so we're cruising around Times Square, and she's sitting next to me, and I'm noticing, you know, she's an awful big girl, and we're, you know, the neon lights are rather strong in Times Square, and I just happen to look over at the right time, and I saw the neon light hitting off the five o'clock shadow,
-
-[01:53:05] Art Bell:  
-Yeah.
-
-[01:53:06] Caller 29 (Joe):  
-And I realized I had a six foot two transvestite in the car, and I'm like to my friend, hey, pull the car over here, okay? And he's like, what's wrong, Joe? And I'm like, well, listen, just pull the car over here. And suddenly the transvestite's like, what's wrong, honey? What's wrong? I'm like, look, get out of the car, and come on, baby, you with me? You my date? I'm like, get out of the freaking car now! And then I just went ballistic and basically booted her out of the car,
-
-[01:53:35] Art Bell:  
-Yeah,
-
-[01:53:35] Caller 29 (Joe):  
-That was my date from hell.
-
-[01:53:37] Art Bell:  
-Well, that's a good one. That's a great one. I'm surprised you had the guts to come on the air and tell a national audience about that.
-
-[01:53:45] Caller 29 (Joe):  
-Oh, hell yes, any time. And I swear to God, it's a true story.
-
-[01:53:50] Art Bell:  
-Oh no, I believe you. I've been to New York. I believe you.
-
-[01:53:52] Caller 29 (Joe):  
-Hey, all right, listen, man. The thing with Curtis.
-
-[01:53:54] Art Bell:  
-Yeah.
-
-[01:53:55] Caller 29 (Joe):  
-You know what I think would be great?
-
-[01:53:56] Art Bell:  
-What?
-
-[01:53:56] Caller 29 (Joe):  
-If you did come to New York and you and Curtis did a couple hours at WABC together.
-
-[01:54:02] Art Bell:  
-I wonder how Curtis would handle that.
-
-[01:54:04] Caller 29 (Joe):  
-I think Curtis would love it.
-
-[01:54:06] Art Bell:  
-You think so?
-
-[01:54:07] Caller 29 (Joe):  
-I think he would love it, and I think it would be one of the greatest several hours on WABC in a long time. Even though they have a very strong lineup this week.
-
-[01:54:15] Art Bell:  
-It really it does sound like fun. I mean,
-
-[01:54:18] Caller 29 (Joe):  
-I think people would be going nuts, and I think you and Curtis would have a good time together.
-
-[01:54:23] Art Bell:  
-I'm considering it.
-
-[01:54:25] Caller 29 (Joe):  
-All right.
-
-[01:54:26] Art Bell:  
-All right. Thanks.
-
-[01:54:27] Caller 29 (Joe):  
-All right. Take care, man.
-
-[01:54:27] Art Bell:  
-Yeah. I'll see you later. Curtis has really been going berserk lately, but only the people in New York and surrounding areas under- you know that. We had this thing going about an hour of air time, and I thought he was going to go to mornings. That's the last thing I heard, and I was going to go after his 5 a.m. hour. I thought, cool, here's a chance to get the final hour on the air. Yeah, well, east of the Rockies, you're on the air.
-
-[01:54:58] Caller 30:  
+[01:51:54] Caller 29:  
 Art Bell?
 
-[01:54:59] Art Bell:  
+[01:51:55] Art Bell:  
 Yes.
 
-[01:55:00] Caller 30:  
+[01:51:56] Caller 29:  
 Hi, I'm calling from Topeka, Kansas, and I called a your one eight hundred number.
 
-[01:55:06] Art Bell:  
+[01:52:02] Art Bell:  
 Yes.
 
-[01:55:07] Caller 30:  
+[01:52:03] Caller 29:  
 East of the Rockies, but I couldn't get a hold of you, and then I called your first time number, and that's been like since two o two o'clock.
 
-[01:55:14] Art Bell:  
+[01:52:10] Art Bell:  
 Well, you've got me now.
 
-[01:55:16] Caller 30:  
+[01:52:12] Caller 29:  
 Cool. I got something really weird to tell you. I had a friend pass away back in ninety seven, and it's like every now and then at night when I go to bed, I get like this weird presence in my room, like somebody is there, but they're not really, but I can't see them.
 
-[01:55:34] Art Bell:  
+[01:52:30] Art Bell:  
 But you can feel the presence of what you're saying, right?
 
-[01:55:38] Caller 30:  
+[01:52:34] Caller 29:  
 Yeah, I mean, like last night I was sleeping, and then I like, and then like, oh, suddenly I wake up, but I can feel like a presence in my room. But I click on my light, and nothing is there, and I can't figure out what it is.
 
-[01:55:54] Art Bell:  
+[01:52:50] Art Bell:  
 Huh?
 
-[01:55:55] Caller 30:  
+[01:52:51] Caller 29:  
 Isn't that kind of weird?
 
-[01:55:56] Art Bell:  
+[01:52:52] Art Bell:  
 Ah, yes. Although I've heard weirder. Yeah. I've heard stories about that go way beyond that, where the presence actually grabs you. Now, how would that be? Eh,
 
-[01:56:09] Caller 30:  
+[01:53:05] Caller 29:  
 that'd be pretty weird too.
 
-[01:56:11] Art Bell:  
+[01:53:07] Art Bell:  
 Or presses you down into the bed, beginning to smother you. And they look up, and you know what they see?
 
-[01:56:20] Caller 30:  
+[01:53:16] Caller 29:  
 What?
 
-[01:56:20] Art Bell:  
+[01:53:16] Art Bell:  
 Glowing red eyes.
 
-[01:56:23] Caller 30:  
+[01:53:19] Caller 29:  
 Whoa! Do you mean kind of like Satanism?
 
-[01:56:25] Art Bell:  
+[01:53:21] Art Bell:  
 Yep.
 
-[01:56:26] Caller 30:  
+[01:53:22] Caller 29:  
 Whoa! That's weird.
 
-[01:56:29] Art Bell:  
+[01:53:25] Art Bell:  
 Yep. And I've even heard worse that I can't talk about. So, you be careful is all I can say. Be careful. On my international line, you're on the air. Good morning.
 
-[01:56:38] Caller 31 (Jeff):  
+[01:53:34] Caller 30 (Jeff):  
 Ah, good morning, Art.
 
-[01:56:40] Art Bell:  
+[01:53:36] Art Bell:  
 Hello.
 
-[01:56:40] Caller 31 (Jeff):  
+[01:53:36] Caller 30 (Jeff):  
 It's Jeff, your Alberta trucker here.
 
-[01:56:42] Art Bell:  
+[01:53:38] Art Bell:  
 Yes, sir. Yeah,
 
-[01:56:43] Caller 31 (Jeff):  
+[01:53:39] Caller 30 (Jeff):  
 sitting in Lloydminster, Saskatchewan, where it's balmy minus 32 this morning.
 
-[01:56:48] Art Bell:  
+[01:53:44] Art Bell:  
 Minus 32 degrees Celsius?
 
-[01:56:50] Caller 31 (Jeff):  
+[01:53:46] Caller 30 (Jeff):  
 You got it.
 
-[01:56:52] Art Bell:  
+[01:53:48] Art Bell:  
 How are the roads?
 
-[01:56:56] Caller 31 (Jeff):  
+[01:53:52] Caller 30 (Jeff):  
 Actually, the roads are great. Roads are good. They haven't had any snow for about a week, so they're all
 
-[01:57:00] Art Bell:  
+[01:53:56] Art Bell:  
 clean. Uh huh. Well, that's still colder than.
 
-[01:57:03] Caller 31 (Jeff):  
+[01:53:59] Caller 30 (Jeff):  
 Well, it's warmer than the thirty-nine we had last night when I came through here.
 
-[01:57:07] Art Bell:  
+[01:54:03] Art Bell:  
 Yeah. Hey,
 
-[01:57:07] Caller 31 (Jeff):  
+[01:54:03] Caller 30 (Jeff):  
 I was just calling there. I was thinking of a couple things. One was, and people talking about getting ready for the Y2K and things they can use.
 
-[01:57:16] Art Bell:  
+[01:54:12] Art Bell:  
 Yes.
 
-[01:57:16] Caller 31 (Jeff):  
+[01:54:12] Caller 30 (Jeff):  
 Nobody's ever really talked too much about communication, and I've been thinking, like you know, something that it's old and not really used too much anymore, but cheap and easy to get a hold of is those old CB radios.
 
-[01:57:29] Art Bell:  
+[01:54:25] Art Bell:  
 It's true.
 
-[01:57:31] Caller 31 (Jeff):  
+[01:54:27] Caller 30 (Jeff):  
 They're not too hard to hook up. You know, a magnetic antenna on the side of your house with a car battery, and it's limited, but you've got communication at least to get out, you know, a mile or so. Anyway.
 
-[01:57:42] Art Bell:  
+[01:54:38] Art Bell:  
 No, you're really right. CB radios are not a bad idea. Ham sets are even a better idea.
 
-[01:57:50] Caller 31 (Jeff):  
+[01:54:46] Caller 30 (Jeff):  
 Now, ham is quite a bit more expensive. You can buy CBs nowadays for what, fifteen, twenty dollars at a you know pawn shop than that.
 
-[01:57:57] Art Bell:  
+[01:54:53] Art Bell:  
 You know what? I haven't even heard CB radio in years and years and years. The last time I heard it, it was like complete anarchy. Is it any better out there now? You should know you're a trucker.
 
-[01:58:08] Caller 31 (Jeff):  
+[01:55:04] Caller 30 (Jeff):  
 Well, you know I drive at night here, so really when you get down to it, I get one or two other drivers a night that I talk to, but other than that, it's pretty much quiet.
 
-[01:58:17] Art Bell:  
+[01:55:13] Art Bell:  
 Really?
 
-[01:58:17] Caller 31 (Jeff):  
+[01:55:13] Caller 30 (Jeff):  
 Yeah, never really hear much of anything. But I'm on it between you know mountain time here, say eight o'clock, eight thirty at night till about six in the morning. So there's really not a lot out here in the middle of nowhere.
 
-[01:58:29] Art Bell:  
+[01:55:25] Art Bell:  
 Huh.
 
-[01:58:29] Caller 31 (Jeff):  
+[01:55:25] Caller 30 (Jeff):  
 Not too many people to talk to, and the other thing I was thinking is you're talking about the dates from hell.
 
-[01:58:34] Art Bell:  
+[01:55:30] Art Bell:  
 Yeah.
 
-[01:58:35] Caller 31 (Jeff):  
+[01:55:31] Caller 30 (Jeff):  
 Yeah, I kind of had the date from hell, but it wasn't her fault or my fault. Well, it was kind of my fault.
 
-[01:58:41] Art Bell:  
+[01:55:37] Art Bell:  
 Very quickly, what was it?
 
-[01:58:42] Caller 31 (Jeff):  
+[01:55:38] Caller 30 (Jeff):  
 Okay, the girl in my apartment I'd been trying to date for about six months finally said yes. And the one night we were up, and she was over at my apartment with watching movies, and had a knock on the door, and it was the police. They came by at just that opportune time to arrest me for an overdue speeding ticket.
 
-[01:58:59] Art Bell:  
+[01:55:55] Art Bell:  
 Oh, great.
 
-[01:59:01] Caller 31 (Jeff):  
+[01:55:57] Caller 30 (Jeff):  
 And she never spoke to me again.
 
-[01:59:03] Art Bell:  
+[01:55:59] Art Bell:  
 That's some way to impress a date. Hey, give me one good big blast on your horn.
 
-[01:59:08] Caller 31 (Jeff):  
+[01:56:04] Caller 30 (Jeff):  
 I'd love to, but it's frozen.
 
-[01:59:10] Art Bell:  
+[01:56:06] Art Bell:  
 Your horn is frozen. Oh God. See you later, sir.
 
-[01:59:15] Caller 31 (Jeff):  
+[01:56:11] Caller 30 (Jeff):  
 Okay. Have a good night.
 
-[01:59:16] Art Bell:  
+[01:56:12] Art Bell:  
 Good night. I didn't know they could freeze, but if if if a big eighteen-wheeler's horn can freeze, think what it could do to you.
 
-[02:00:13] Art Bell:  
+[01:57:09] Art Bell:  
 Remember this, guys. If she's goo— uh, too good to be true, uh, then she probably is.
 
-[02:01:25] Art Bell:  
+[01:58:21] Art Bell:  
 You know what? I think I need a Canadian line. I've been considering that lately, but Canadians are dominating my international line, and yet I want them to have a way to get in. So I think I'm going to get a Canadian line. That's probably why all circuits are busy. You know, I've got about, I've got somewhere between 12 and 15 phone lines that come into my house. 12 and 15, and so all I need is more. Okay. But when you think about it, it makes sense, doesn't it? A Canadian line only, and then close off the east and west to Canadians. Yes. The date from hell. Here I am, and here are the commercials, and then we'll be right back. Here we go again on my date from hell line. You're on the air. Hello.
 
-[02:02:50] Caller 32:  
+[01:59:46] Caller 31:  
 Hello, Art.
 
-[02:02:50] Art Bell:  
+[01:59:46] Art Bell:  
 Yes.
 
-[02:02:51] Caller 32:  
+[01:59:47] Caller 31:  
 Can you hear me?
 
-[02:02:51] Art Bell:  
+[01:59:47] Art Bell:  
 I hear you.
 
-[02:02:52] Caller 32:  
+[01:59:48] Caller 31:  
 Yes.
 
-[02:02:53] Art Bell:  
+[01:59:49] Art Bell:  
 Where are you?
 
-[02:02:54] Caller 32:  
+[01:59:50] Caller 31:  
 I'm calling from my room.
 
-[02:02:55] Art Bell:  
+[01:59:51] Art Bell:  
 Now I can't hear you.
 
-[02:02:56] Caller 32:  
+[01:59:52] Caller 31:  
 Can you hear me now?
 
-[02:02:57] Art Bell:  
+[01:59:53] Art Bell:  
 No, where did you- What happened? What's going on? You're gone. You're history. No. What have you done to your phone?
 
-[02:03:12] Caller 32:  
+[02:00:08] Caller 31:  
 Hello.
 
-[02:03:13] Art Bell:  
+[02:00:09] Art Bell:  
 Yeah, now I hear you.
 
-[02:03:14] Caller 32:  
+[02:00:10] Caller 31:  
 Okay.
 
-[02:03:15] Art Bell:  
+[02:00:11] Art Bell:  
 What's going on there?
 
-[02:03:16] Caller 32:  
+[02:00:12] Caller 31:  
 I don't know. My antenna's coming loose here. I think I've got it now.
 
-[02:03:20] Art Bell:  
+[02:00:16] Art Bell:  
 Okay.
 
-[02:03:22] Caller 32:  
+[02:00:18] Caller 31:  
 Okay. Well, my date from hell is probably one of my most embarrassing.
 
-[02:03:26] Art Bell:  
+[02:00:22] Art Bell:  
 Really.
 
-[02:03:26] Caller 32:  
+[02:00:22] Caller 31:  
 But now that it's years past, it's kind of funny.
 
-[02:03:30] Art Bell:  
+[02:00:26] Art Bell:  
 Yeah, things have a way of finally getting funny. I mean, real tragedies at the time.
 
-[02:03:34] Caller 32:  
+[02:00:30] Caller 31:  
 Yes. Well, I was in high school, about 17 years old, and dating someone whose idea of a nice date was a 12-pack and a truck in the side of the road.
 
-[02:03:45] Art Bell:  
+[02:00:41] Art Bell:  
 Oh yeah.
 
-[02:03:46] Caller 32:  
+[02:00:42] Caller 31:  
 And well, this was only our third date, so his side of the truck was his side, and my side was my side. And not being a real beer drinker, I was on my first beer, and he was drinking beer and throwing the cans out the window. And a policeman. Well, before the policeman came, he spilled a beer on his shorts.
 
-[02:04:08] Art Bell:  
+[02:01:04] Art Bell:  
 On his shorts.
 
-[02:04:09] Caller 32:  
+[02:01:05] Caller 31:  
 And being a hot July night, he decided the best place for his shorts to dry out would be the back, the tailgate of his pickup.
 
-[02:04:18] Art Bell:  
+[02:01:14] Art Bell:  
 Oh no!
 
-[02:04:20] Caller 32:  
+[02:01:16] Caller 31:  
 So he put his shorts on the tailgate of the pickup and got back in the truck.
 
-[02:04:23] Art Bell:  
+[02:01:19] Art Bell:  
 His beer drenched shorts.
 
-[02:04:25] Caller 32:  
+[02:01:21] Caller 31:  
 And a policeman pulled up behind the pickup.
 
-[02:04:30] Art Bell:  
+[02:01:26] Art Bell:  
 Of course.
 
-[02:04:31] Caller 32:  
+[02:01:27] Caller 31:  
 And I thinking, you know, thinking quick, said, "Well, let's tell him we're fighting and that's the reason we pulled over." And so I pretend I'm crying, and the policeman walks up to the window and, you know, "Have you been drinking?" And
 
-[02:04:44] Art Bell:  
+[02:01:40] Art Bell:  
 You mean you guys cooked this story up just while you saw patrol car come?
 
-[02:04:47] Caller 32:  
+[02:01:43] Caller 31:  
 Yes, yes. And I told, you know, I act like I'm crying and just take me home. I can't take this anymore. And my boyfriend is, you know, no, we haven't been drinking. And he says, "Well, what are these beer cans doing here on the side of the pickup?" And my boyfriend says, "Well, they were here when we pulled up." And he says, "Well, I smell beer on your breath? Step out of the pickup."
 
-[02:05:09] Art Bell:  
+[02:02:05] Art Bell:  
 Of course.
 
-[02:05:11] Caller 32:  
+[02:02:07] Caller 31:  
 So he has to step out of the pickup in his underwear and get his shorts off the tailgate of the pickup. And so then, of course, our story looks that much more unbelievable. We're fighting with his pants off, so. He was a nice enough policeman. Just says he took one look at me and, "How old is she?" And dumped the beer out and take her home.
 
-[02:05:35] Art Bell:  
+[02:02:31] Art Bell:  
 So. And that was it.
 
-[02:05:35] Caller 32:  
+[02:02:31] Caller 31:  
 That was my date from hell.
 
-[02:05:36] Art Bell:  
+[02:02:32] Art Bell:  
 Yeah. Yeah, that's a date from hell, all right.
 
-[02:05:38] Caller 32:  
+[02:02:34] Caller 31:  
 Yeah.
 
-[02:05:39] Art Bell:  
+[02:02:35] Art Bell:  
 Well, that'll teach you to fool with the law.
 
-[02:05:41] Caller 32:  
+[02:02:37] Caller 31:  
 Yeah, that's right. Thanks, Art.
 
-[02:05:43] Art Bell:  
+[02:02:39] Art Bell:  
 Thank you. Take care. There would be no way out of that. No way at all. You've been drinking. The cans are littering the side of the road right adjacent to you. You've spilled beer on your own shorts. They're drying in the back of the truck, and the cop car pulls up. Yeah, that would take a few years to be funny, but it is funny. Wildcard line, you're on the air. Hi.
 
-[02:06:12] Caller 33:  
+[02:03:08] Caller 32:  
 Hi, Art.
 
-[02:06:13] Art Bell:  
+[02:03:09] Art Bell:  
 Hello.
 
-[02:06:14] Caller 33:  
+[02:03:10] Caller 32:  
 Hi, how's it going? I've been listening to your show for a couple of years, and I just wanted to say that it's nice to get through. I've never tried calling before, but I just wanted to talk about a couple things, Art.
 
-[02:06:22] Art Bell:  
+[02:03:18] Art Bell:  
 Okay.
 
-[02:06:23] Caller 33:  
+[02:03:19] Caller 32:  
 The first thing I want to talk about, as far as UFOs, I know it's not. This is probably your Dateline in that, but father, like yourself, was in the Air Force, and he was in the Air Force from '72 to '74, stationed at Whiteman Air Force Base.
 
-[02:06:35] Art Bell:  
+[02:03:31] Art Bell:  
 Right.
 
-[02:06:36] Caller 33:  
+[02:03:32] Caller 32:  
 And he had the highest security clearance you could get at the time, which was top secret crypto. And I, you know, I found that out when I was about eight years old.
 
-[02:06:44] Art Bell:  
+[02:03:40] Art Bell:  
 Yes.
 
-[02:06:44] Caller 33:  
+[02:03:40] Caller 32:  
 And I asked him, you know, as far as UFOs, because I've always been interested in things like that. And he had told me that, you know, the analogy he gave me, and I firmly believe this-he's, you know, always been honest and, you know, man of integrity. The analogy that he used was that you may walk down by a ravine and see something, and just have no idea what it, you know, what it is, and keep walking, and that-that was his explanation for it. But so, as far as that, I can, you know, pretty much debunk whatever people don't want to believe. And you know, if we know that there's intelligent life on this planet, you know, there's obviously going to be intelligent life elsewhere. So I just wanted to say that for all the people that you know don't believe in UFOs, and that I think a lot of them can be dismissed as you know experimental aircraft that is flying over you know people's homes and whatnot at strange hours of the night. But if you look at a F-117, you know, 117, a stealth fighter, what kind of looks like you know something that didn't really you know evolve here, you know?
 
-[02:07:45] Art Bell:  
+[02:04:41] Art Bell:  
 Well, it did, and what people should consider is that the F-117 is now really old news, even though it's alien-like, and so you can only imagine. I mean, you have to imagine that they are several generations beyond that with whatever they're testing at Area 51, several generations beyond. And so, what would that look like? I mean, that really is a safe assumption, isn't it? Do we now have craft that defy gravity? I suspect it possible. I really do. First time? No. Date from Hell line. You're on the air.
 
-[02:08:24] Caller 34 (Phyllis):  
+[02:05:20] Caller 33 (Phyllis):  
 Hi there.
 
-[02:08:24] Art Bell:  
+[02:05:20] Art Bell:  
 Hi.
 
-[02:08:25] Caller 34 (Phyllis):  
+[02:05:21] Caller 33 (Phyllis):  
 How are you, Art?
 
-[02:08:26] Art Bell:  
+[02:05:22] Art Bell:  
 Pretty good. Where are you?
 
-[02:08:27] Caller 34 (Phyllis):  
+[02:05:23] Caller 33 (Phyllis):  
 This is Phyllis in Alexandria, Virginia. I listen to WRC.
 
-[02:08:31] Art Bell:  
+[02:05:27] Art Bell:  
 WRC.
 
-[02:08:32] Caller 34 (Phyllis):  
+[02:05:28] Caller 33 (Phyllis):  
 Bethesda, Maryland.
 
-[02:08:34] Art Bell:  
+[02:05:30] Art Bell:  
 Yes, ma'am.
 
-[02:08:35] Caller 34 (Phyllis):  
+[02:05:31] Caller 33 (Phyllis):  
 My date from Hell. I guess it was really more embarrassing than anything. But I had a second date with this guy, and I thought I was going to the movies. Well, he was a truck driver, and he said he had to take a trailer to Delaware, which is not too far from here.
 
-[02:08:52] Art Bell:  
+[02:05:48] Art Bell:  
 Right.
 
-[02:08:53] Caller 34 (Phyllis):  
+[02:05:49] Caller 33 (Phyllis):  
 So I'd never been in one before, and I thought, well, that might be interesting. So we have to go over across the Bay Bridge, and it's very high. And I'd always been over in a car, never higher up, and a in a cab.
 
-[02:09:09] Art Bell:  
+[02:06:05] Art Bell:  
 Oh, things really look different up there.
 
-[02:09:12] Caller 34 (Phyllis):  
+[02:06:08] Caller 33 (Phyllis):  
 Oh yes, it was very scary, and we, God, we dropped the trailer off, and on our way back, you know, I don't know the term for it, but I thought it was doggin' or bulldoggin' when you're just in the cab and the trailer's not there.
 
-[02:09:28] Art Bell:  
+[02:06:24] Art Bell:  
 I don't know what that's called.
 
-[02:09:29] Caller 34 (Phyllis):  
+[02:06:25] Caller 33 (Phyllis):  
 I don't either, but it just about jolts your teeth out of your mouth. I mean, it is such rough riding.
 
-[02:09:35] Art Bell:  
+[02:06:31] Art Bell:  
 Yeah, it I would imagine it bounces around.
 
-[02:09:38] Caller 34 (Phyllis):  
+[02:06:34] Caller 33 (Phyllis):  
 Oh yeah, well he knew about this restaurant. He wanted that we wanted to stop. He wanted us to stop at. So I thought okay. So we drive up in the cab, and you know we're dressed nice.
 
-[02:09:51] Art Bell:  
+[02:06:47] Art Bell:  
 Sure.
 
-[02:09:51] Caller 34 (Phyllis):  
+[02:06:47] Caller 33 (Phyllis):  
 And we get out and. We stand in line, and finally the maître d' comes and takes us to our table. Well, the maître d' pulls the chair out, and my date sits down. And the maître d', you know, he looked at him, and then he looked at me. He had this really funny look on his face.
 
-[02:10:16] Art Bell:  
+[02:07:12] Art Bell:  
 Yeah, like where'd you find this one?
 
-[02:10:17] Caller 34 (Phyllis):  
+[02:07:13] Caller 33 (Phyllis):  
 Right. So I'm standing there with my hands on my hips and thinking, "Are you crazy?"
 
-[02:10:25] Art Bell:  
+[02:07:21] Art Bell:  
 Well, that was.
 
-[02:10:28] Caller 34 (Phyllis):  
+[02:07:24] Caller 33 (Phyllis):  
 I was very mad at the time, but you know, later on, I got. I thought it was funny. But another thing that I'd like to tell you, I made copies or I printed off of the my friend's computer, the MJ-12 documents.
 
-[02:10:42] Art Bell:  
+[02:07:38] Art Bell:  
 Oh,
 
-[02:10:42] Caller 34 (Phyllis):  
+[02:07:38] Caller 33 (Phyllis):  
 That looks very interesting.
 
-[02:10:43] Art Bell:  
+[02:07:39] Art Bell:  
 Oh, of course they are. That must have been a lot of work, though. That
 
-[02:10:46] Caller 34 (Phyllis):  
+[02:07:42] Caller 33 (Phyllis):  
 I've got a whole book here. Yeah.
 
-[02:10:49] Art Bell:  
+[02:07:45] Art Bell:  
 Listen, I'm going to be talking about those tomorrow with Stanton Friedman. While I'm taping Dreamland, one to four o'clock. If you have a computer.
 
-[02:10:56] Caller 34 (Phyllis):  
+[02:07:52] Caller 33 (Phyllis):  
 Oh well, I can. I don't know whether she has. I don't think she has a modem. I mean, you know, pick up the phone and talk. Is that what you mean?
 
-[02:11:06] Art Bell:  
+[02:08:02] Art Bell:  
 No, you can just listen on RealAudio. You know, it's like you go to my website and you click on listen live and audio or whatever it is, and you go over there and listen to Dreamland as we do it.
 
-[02:11:18] Caller 34 (Phyllis):  
+[02:08:14] Caller 33 (Phyllis):  
 Oh, wonderful!
 
-[02:11:19] Art Bell:  
+[02:08:15] Art Bell:  
 And participate. You didn't know that, huh?
 
-[02:11:20] Caller 34 (Phyllis):  
+[02:08:16] Caller 33 (Phyllis):  
 No.
 
-[02:11:21] Art Bell:  
+[02:08:17] Art Bell:  
 Yeah, one to four in the afternoon Pacific time.
 
-[02:11:24] Caller 34 (Phyllis):  
+[02:08:20] Caller 33 (Phyllis):  
 One to four.
 
-[02:11:25] Art Bell:  
+[02:08:21] Art Bell:  
 Yep.
 
-[02:11:25] Caller 34 (Phyllis):  
+[02:08:21] Caller 33 (Phyllis):  
 Okay, and one other thing.
 
-[02:11:27] Art Bell:  
+[02:08:23] Art Bell:  
 Yes.
 
-[02:11:27] Caller 34 (Phyllis):  
+[02:08:23] Caller 33 (Phyllis):  
 I don't know whether you're aware of it or not, but there's about two or three minutes of dead air. You all, you know, goes back to the local station when you take a break,
 
-[02:11:38] Art Bell:  
+[02:08:34] Art Bell:  
 Right?
 
-[02:11:39] Caller 34 (Phyllis):  
+[02:08:35] Caller 33 (Phyllis):  
 And I don't know what it's their fault.
 
-[02:11:41] Art Bell:  
+[02:08:37] Art Bell:  
 No, that's probably on their end. They perhaps are not getting a signal or something, you know, a subaudible tone that is bringing it back at the right time. So who knows?
 
-[02:11:51] Caller 34 (Phyllis):  
+[02:08:47] Caller 33 (Phyllis):  
 Well, I'll call them because they've had other problems too.
 
-[02:11:54] Art Bell:  
+[02:08:50] Art Bell:  
 Okay, let them know.
 
-[02:11:56] Caller 34 (Phyllis):  
+[02:08:52] Caller 33 (Phyllis):  
 Thank you so much. I'm glad you're back, and God bless you, and have a blessed new year.
 
-[02:12:00] Art Bell:  
+[02:08:56] Art Bell:  
 Thank you.
 
-[02:12:01] Caller 34 (Phyllis):  
+[02:08:57] Caller 33 (Phyllis):  
 It's absolutely beautiful. I saw the picture.
 
-[02:12:04] Art Bell:  
+[02:09:00] Art Bell:  
 Which one?
 
-[02:12:05] Caller 34 (Phyllis):  
+[02:09:01] Caller 33 (Phyllis):  
 The twenty year old.
 
-[02:12:06] Art Bell:  
+[02:09:02] Art Bell:  
 Oh, of Ramona.
 
-[02:12:08] Caller 34 (Phyllis):  
+[02:09:04] Caller 33 (Phyllis):  
 Yes, she's absolutely beautiful.
 
-[02:12:09] Art Bell:  
+[02:09:05] Art Bell:  
 Thank you. Thank you very much. Yes, it is a neat picture of her. That's Ramona when she was twenty. That's on the website, and she still is very beautiful, indeed. Wildcard line, you're on the air. Hi.
 
-[02:12:24] Caller 35 (Jeff):  
+[02:09:20] Caller 34 (Jeff):  
 Hi.
 
-[02:12:25] Art Bell:  
+[02:09:21] Art Bell:  
 Hello.
 
-[02:12:26] Caller 35 (Jeff):  
+[02:09:22] Caller 34 (Jeff):  
 I'm Jeff from North Gower, Ontario, Canada.
 
-[02:12:29] Art Bell:  
+[02:09:25] Art Bell:  
 Hi, Jeff.
 
-[02:12:30] Caller 35 (Jeff):  
+[02:09:26] Caller 34 (Jeff):  
 How are you?
 
-[02:12:31] Art Bell:  
+[02:09:27] Art Bell:  
 Pretty well.
 
-[02:12:32] Caller 35 (Jeff):  
+[02:09:28] Caller 34 (Jeff):  
 Well, I think you are. I enjoy your show immensely.
 
-[02:12:35] Art Bell:  
+[02:09:31] Art Bell:  
 Thank you.
 
-[02:12:36] Caller 35 (Jeff):  
+[02:09:32] Caller 34 (Jeff):  
 My date from hell is somewhat a little bit different. I was involved in a ice storm last year.
 
-[02:12:42] Art Bell:  
+[02:09:38] Art Bell:  
 Oh, the terrible ice storm of '98 in Canada.
 
-[02:12:46] Caller 35 (Jeff):  
+[02:09:42] Caller 34 (Jeff):  
 That was a good tap on the shoulder for the Y2K. If people aren't paying attention to Y2K, they should.
 
-[02:12:52] Art Bell:  
+[02:09:48] Art Bell:  
 I know.
 
-[02:12:54] Caller 35 (Jeff):  
+[02:09:50] Caller 34 (Jeff):  
 Meanwhile, the story goes like this: My date from hell, which is the key word " from," when it hit, we were in hell for quite a while. But I have a neighbor. His name is Dick. I've been here for 26 years, and he's lived next door to me. No electricity, no bell. He works on wood, propane, and outhouse. Everything else, self-sufficient. When the ice storm hit, for him, was just another day. He came over here to my house. He said, Jeff, bring your truck over. He cuts wood all throughout the year. He has wood piled up from here to Ottawa, which is quite a ways.
 
-[02:13:46] Art Bell:  
+[02:10:42] Art Bell:  
 Yeah. No. I listen. I understand exactly what you're saying. If you are not dependent on modern day, what we consider to be just conveniences that are almost automatic. And you're not dependent on those in the first place. And everything goes away; you don't care. Doesn't bother you a whit.
 
-[02:14:06] Caller 35 (Jeff):  
+[02:11:02] Caller 34 (Jeff):  
 Well, what we take for granted is what happens. You know, like you said before, you turn on a light switch; it always comes on.
 
-[02:14:13] Art Bell:  
+[02:11:09] Art Bell:  
 I know.
 
-[02:14:13] Caller 35 (Jeff):  
+[02:11:09] Caller 34 (Jeff):  
 All of a sudden, it doesn't anymore.
 
-[02:14:14] Art Bell:  
+[02:11:10] Art Bell:  
 I know. Well, look, what I tell people is what I'll tell you now. If you want to have an interesting experiment, wait until night one night, and go out and be very safe, and just go out to the breaker, or if the breaker is in your house, it's even easier-the main breaker-and just turn it off. You know, that'll cut all the power to your house, and leave it off for an hour or two, or however long you think you can handle it. And if you're in a modern American home or apartment or something like that, you will quickly discover that you live in a useless shell. That if the power were to go away, if the water was not going to be running from the tap, you'd be in pretty big trouble pretty fast. And the way to test that is simply to go throw the breaker and shut it off. See for yourself. East of the Rockies, you're on the air. Hi.
 
-[02:15:20] Caller 36 (Kathy):  
+[02:12:16] Caller 35 (Kathy):  
 Hello.
 
-[02:15:20] Art Bell:  
+[02:12:16] Art Bell:  
 Hello. Extinguish your radio, please.
 
-[02:15:24] Caller 36 (Kathy):  
+[02:12:20] Caller 35 (Kathy):  
 Okay. You know, I hear everybody do this, and they're so surprised when it happens. And now, hey, it happened.
 
-[02:15:30] Art Bell:  
+[02:12:26] Art Bell:  
 That's right.
 
-[02:15:31] Caller 36 (Kathy):  
+[02:12:27] Caller 35 (Kathy):  
 Hi.
 
-[02:15:33] Art Bell:  
+[02:12:29] Art Bell:  
 Hi.
 
-[02:15:33] Caller 36 (Kathy):  
+[02:12:29] Caller 35 (Kathy):  
 I wanted to tell you a date from hell story.
 
-[02:15:36] Art Bell:  
+[02:12:32] Art Bell:  
 Well, that's fine. I'll take them on any line, I guess. Where are you?
 
-[02:15:39] Caller 36 (Kathy):  
+[02:12:35] Caller 35 (Kathy):  
 I'm in Roswell, Georgia.
 
-[02:15:41] Art Bell:  
+[02:12:37] Art Bell:  
 Roswell, Georgia.
 
-[02:15:42] Caller 36 (Kathy):  
+[02:12:38] Caller 35 (Kathy):  
 Yeah, Kathy in Roswell.
 
-[02:15:44] Art Bell:  
+[02:12:40] Art Bell:  
 Okay, Kathy.
 
-[02:15:45] Caller 36 (Kathy):  
+[02:12:41] Caller 35 (Kathy):  
 Yeah, okay. I had a friend that was a scout leader with me, and she was divorced for many years. And she called me one day and said, "I'm really worried about my ex-husband. He seems to be depressed. He has never remarried, and I wonder if you'd go out with him because he just needs somebody to talk to."
 
-[02:16:04] Art Bell:  
+[02:13:00] Art Bell:  
 She was trying to fix you up with her ex-husband because he was depressed.
 
-[02:16:08] Caller 36 (Kathy):  
+[02:13:04] Caller 35 (Kathy):  
 Yeah, she said he needs somebody to talk to, and you've helped a lot of people.
 
-[02:16:14] Art Bell:  
+[02:13:10] Art Bell:  
 But I mean, that doesn't that sort of start the alarm bells ringing right away? Depressed ex-husband.
 
-[02:16:22] Caller 36 (Kathy):  
+[02:13:18] Caller 35 (Kathy):  
 Well, I didn't think too much about it because when I had a lot of friends that knew divorced people, and they would call me and say, "So and so just got divorced. Would you go out with them? Because they're just kind of, you know, out of the loop, and they need somebody." So I would. I felt like you know, a halfway house for like divorced people.
 
-[02:16:43] Art Bell:  
+[02:13:39] Art Bell:  
 I see.
 
-[02:16:45] Caller 36 (Kathy):  
+[02:13:41] Caller 35 (Kathy):  
 Yes. So anyway, I said, "Well, sure. I'll talk to him. We'll go out." So he calls, and we set up a dinner date. We he picks me up, and we drive all the way across town.
 
-[02:16:58] Art Bell:  
+[02:13:54] Art Bell:  
 Right.
 
-[02:16:58] Caller 36 (Kathy):  
+[02:13:54] Caller 35 (Kathy):  
 And he's like, "There's a restaurant out here I want to take you to." Well, he said, no, no, it's on the other side of town. So we go, we drive all the way. Atlanta's a big city.
 
-[02:17:06] Art Bell:  
+[02:14:02] Art Bell:  
 Yes, it is.
 
-[02:17:07] Caller 36 (Kathy):  
+[02:14:03] Caller 35 (Kathy):  
 Okay, because we're in the suburb of Atlanta. So we drive. Then he goes back the other way, and we drove for like two and a half hours. And then he's just driving, wandering aimlessly. And I was like anything, anything's fine.
 
-[02:17:24] Art Bell:  
+[02:14:20] Art Bell:  
 Hello, are we getting close?
 
-[02:17:26] Caller 36 (Kathy):  
+[02:14:22] Caller 35 (Kathy):  
 And so finally we get to this place, and they had things squid and octopus and weird things. And I didn't want to eat it, so he cuts it up in little tiny bits, and he starts forcing me to eat it with his fork, like almost pushing it into my mouth. And I'm like, "No, really, I don't care for it." And he's like, "Eat it." And this is a huge guy, like six, seven, huge. I mean,
 
-[02:17:53] Art Bell:  
+[02:14:49] Art Bell:  
 He forced you to eat.
 
-[02:17:55] Caller 36 (Kathy):  
+[02:14:51] Caller 35 (Kathy):  
 Big, very intimidating, dark, dark eyes, dark hair, but tall, muscular, outdoorsy.
 
-[02:18:02] Art Bell:  
+[02:14:58] Art Bell:  
 And so you ate it.
 
-[02:18:03] Caller 36 (Kathy):  
+[02:14:59] Caller 35 (Kathy):  
 Oh hell yeah, I ate it. I ate what whatever he and cut it in little tiny bits and fed me. So I'm like okay, well, it's getting late, let's go. So I'm trying to make conversation as we're crossing town back our way. And he's, I said, well, what do you like? Are you into sports or games? And he's like, what kind of games? And I said, oh, you know, chess, whatever, you know, games and computer games, whatever. And he, all of a sudden, we're turning down into this woods.
 
-[02:18:39] Art Bell:  
+[02:15:35] Art Bell:  
 Yes.
 
-[02:18:40] Caller 36 (Kathy):  
+[02:15:36] Caller 35 (Kathy):  
 And I said, he said, I have a chess set. And I was like, wait, wait a minute, we're not going the right way. Where are we? Because I was so turned around. And I said, I don't understand where are we going? And he says, Oh, I have a chess set at my place. We're almost there. And I said, Okay, well, I got to go soon. And I got kids at home.
 
-[02:19:02] Art Bell:  
+[02:15:58] Art Bell:  
 Listen, listen, I've got a break here because I've got a bottom of the hour break. We'll get this after the bottom of the hour.
 
-[02:19:09] Caller 36 (Kathy):  
+[02:16:05] Caller 35 (Kathy):  
 Okay.
 
-[02:19:10] Art Bell:  
+[02:16:06] Art Bell:  
 Okay, right there.
 
-[02:21:16] Art Bell:  
+[02:18:12] Art Bell:  
 Good morning, everybody. Dates from Hell and whatever else you want to talk about-fair game for tonight. We'll be right back.
 
-[02:21:30] Art Bell:  
+[02:18:26] Art Bell:  
 All right, you're back on the air again.
 
-[02:21:32] Caller 36 (Kathy):  
+[02:18:28] Caller 35 (Kathy):  
 Hi.
 
-[02:21:34] Art Bell:  
+[02:18:30] Art Bell:  
 Yeah, hi. So here you are, headed out to the woods.
 
-[02:21:37] Caller 36 (Kathy):  
+[02:18:33] Caller 35 (Kathy):  
 Yeah, and we go way back in the woods, and there's this big house back there. And he said, "Come on, I got a chessboard." And I said, "Well, I got to call the kids, so I think okay, I'll go in, I'll call home." And anyway, we get in there. There's no chessboard. He, I'm like, "Who lives here?" And he said, "These people travel; they're gone all the time. They let me live in the basement."
 
-[02:22:01] Art Bell:  
+[02:18:57] Art Bell:  
 Oh, how sick! Oh man, this is Freddy Krueger.
 
-[02:22:07] Caller 36 (Kathy):  
+[02:19:03] Caller 35 (Kathy):  
 Okay.
 
-[02:22:07] Art Bell:  
+[02:19:03] Art Bell:  
 Yeah.
 
-[02:22:08] Caller 36 (Kathy):  
+[02:19:04] Caller 35 (Kathy):  
 And like everything's locked up, so you can't go upstairs. And he says, "You can't call. You can't call." And he pulls like a kitchen chair into the middle of the room, and he says, "Sit down." And in the meantime, he gets a bottle of vodka.
 
-[02:22:24] Art Bell:  
+[02:19:20] Art Bell:  
 Oh man! Oh man!
 
-[02:22:25] Caller 36 (Kathy):  
+[02:19:21] Caller 35 (Kathy):  
 He starts drinking the stuff straight out of the bottle, just downing it. And he's getting-I think-okay, he'll pass out. He'll get drunk and he'll pass out. But he doesn't. And he makes me sit in a chair, and he gets behind me, and I'm trying like not to lose eye contact with him because you don't let a psychopath get behind you.
 
-[02:22:45] Art Bell:  
+[02:19:41] Art Bell:  
 Yeah, I hear you.
 
-[02:22:46] Caller 36 (Kathy):  
+[02:19:42] Caller 35 (Kathy):  
 You shouldn't break eye contact with him. So I'm trying to think of all this stuff I've read in books.
 
-[02:22:51] Art Bell:  
+[02:19:47] Art Bell:  
 Oh, man!
 
-[02:22:51] Caller 36 (Kathy):  
+[02:19:47] Caller 35 (Kathy):  
 And he's behind me. He's got huge hands. He puts these-like I said-he's huge, like six, seven, and big and built and buff. And he puts his hands around my neck and he says, "Do you want to die?" And so I just stay calm because I know I shouldn't show fear or intimidation to this person because they're on a control a power trip. So I'm like, "Not tonight." And I said, "Really? I've got to get home. They're going to be wondering." And he said, "I can make it stop. I can make the pain go away. Do you want to die?"
 
-[02:23:24] Art Bell:  
+[02:20:20] Art Bell:  
 Oh man!
 
-[02:23:25] Caller 36 (Kathy):  
+[02:20:21] Caller 35 (Kathy):  
 This goes on all night long. Okay, I won't drink. He's like-
 
-[02:23:29] Art Bell:  
+[02:20:25] Art Bell:  
 All night long?
 
-[02:23:30] Caller 36 (Kathy):  
+[02:20:26] Caller 35 (Kathy):  
 All night.
 
-[02:23:31] Art Bell:  
+[02:20:27] Art Bell:  
 My God, woman, you've been kidnapped.
 
-[02:23:33] Caller 36 (Kathy):  
+[02:20:29] Caller 35 (Kathy):  
 Yeah. So hours go by and he won't let me out of the chair. And I see a picture of his daughter. His daughter was in my scout troop. And I take her picture and I hold her picture so he has eye contact with the picture, and I keep talking about his daughter because that seems to be his one link with reality, maybe his only link. So I said, "I need to go to the bathroom." So I go in the bathroom, and he stands in the doorway, and he said, "Don't shut the door." And he stands there. Then I come back. He says, "Sit in the chair." So I sit in the chair. It starts all over again. I mean, hours, and he keeps drinking, and he gets another bottle, and he's drinking, and then he lays down on the bed, and he says, "Stay there." So I think finally he's gone to sleep. He's sleeping, and I'll sneak out. And every time I move, he's like, "Boom!" Awake, and he says, "Sit in the chair." Oh well, what am I? You know, I mean, I have. There's nothing I can do. So this goes on. I sit in this.
 
-[02:24:31] Art Bell:  
+[02:21:27] Art Bell:  
 How old were you?
 
-[02:24:33] Caller 36 (Kathy):  
+[02:21:29] Caller 35 (Kathy):  
 I was about thirty-eight.
 
-[02:24:36] Art Bell:  
+[02:21:32] Art Bell:  
 Thirty-eight. All right.
 
-[02:24:38] Caller 36 (Kathy):  
+[02:21:34] Caller 35 (Kathy):  
 And so I sit in the chair all night, and in the morning, he never-he appears to be asleep, but obviously he's never asleep because if I move, he's right on top of it, and he says, "Don't get up, don't move."
 
-[02:24:52] Art Bell:  
+[02:21:48] Art Bell:  
 Yeah.
 
-[02:24:52] Caller 36 (Kathy):  
+[02:21:48] Caller 35 (Kathy):  
 And so he says, "You can lay down next to me or sit in the chair."
 
-[02:24:56] Art Bell:  
+[02:21:52] Art Bell:  
 So you stay in the chair.
 
-[02:24:58] Caller 36 (Kathy):  
+[02:21:54] Caller 35 (Kathy):  
 And so I said, "Can I go to the bathroom again?" He's like, "I'll go with you." You know. Very bizarre. So in the morning, about ten o'clock, he gets up and he's got a station wagon, and he starts throwing all this camping gear in it, and I said, " they're really going to be worried. I mean, they're scared. I haven't come home all night. I have got to get home. I've got to call." And I was extremely calm with him. And so he said, no, we're going fishing. We're going up in the mountains. And I said, no, I don't think so. And I talked to him for a while. And I finally did get home around noon the next day. And I said, they're going to have the police out.
 
-[02:25:41] Art Bell:  
+[02:22:37] Art Bell:  
 Yeah.
 
-[02:25:42] Caller 36 (Kathy):  
+[02:22:38] Caller 35 (Kathy):  
 Every the people know who I'm with, and they're going to be looking for you.
 
-[02:25:47] Art Bell:  
+[02:22:43] Art Bell:  
 Yeah.
 
-[02:25:47] Caller 36 (Kathy):  
+[02:22:43] Caller 35 (Kathy):  
 And I suggest you take me home immediately to head this off because the kids are going to be getting up. They're going to call your ex-wife, and people are going to start looking for us. So I'm not going fishing. I'm not going to the mountains. I'm going home. I'm going home now.
 
-[02:26:05] Art Bell:  
+[02:23:01] Art Bell:  
 Yeah.
 
-[02:26:06] Caller 36 (Kathy):  
+[02:23:02] Caller 35 (Kathy):  
 And he got in. He didn't say another word. Got in the car and silently drove me home. Dropped me off. And I went inside and called his ex-wife. And I said, what were you thinking? And I told her, and she goes, Oh, I thought he was over all of that.
 
-[02:26:25] Art Bell:  
+[02:23:21] Art Bell:  
 Oh no, my God.
 
-[02:26:26] Caller 36 (Kathy):  
+[02:23:22] Caller 35 (Kathy):  
 And she's like, Well, that's why I divorced him because he held a shotgun on me when I was pregnant. And then I heard all these other bizarre stories about him. And so she goes, Well, I was really worried because his last girlfriend disappeared, and we didn't know any family that she had, and we can't find her. Like, oh, well, maybe she went fishing. I don't know.
 
-[02:26:49] Art Bell:  
+[02:23:45] Art Bell:  
 This is the date with Freddy Krueger.
 
-[02:26:52] Caller 36 (Kathy):  
+[02:23:48] Caller 35 (Kathy):  
 Yeah. This is. It was truly the date from hell.
 
-[02:26:55] Art Bell:  
+[02:23:51] Art Bell:  
 Nine and a half something or another. I mean, God.
 
-[02:26:58] Caller 36 (Kathy):  
+[02:23:54] Caller 35 (Kathy):  
 It was truly bad.
 
-[02:27:00] Art Bell:  
+[02:23:56] Art Bell:  
 That really happened to you?
 
-[02:27:01] Caller 36 (Kathy):  
+[02:23:57] Caller 35 (Kathy):  
 Oh yeah. Oh yeah.
 
-[02:27:03] Art Bell:  
+[02:23:59] Art Bell:  
 Didn't you call the police?
 
-[02:27:05] Caller 36 (Kathy):  
+[02:24:01] Caller 35 (Kathy):  
 No, no, because I really didn't want to stir the waters. And he lives in this town, and he would be around occasionally. I ran into him again at a nightclub.
 
-[02:27:15] Art Bell:  
+[02:24:11] Art Bell:  
 No.
 
-[02:27:15] Caller 36 (Kathy):  
+[02:24:11] Caller 35 (Kathy):  
 He was completely dressed in camouflage. This guy is massive. He, I found out he ran away in high school and jumped a steamer and went to Cuba to fight with Che Guevara or something.
 
-[02:27:28] Art Bell:  
+[02:24:24] Art Bell:  
 Right.
 
-[02:27:28] Caller 36 (Kathy):  
+[02:24:24] Caller 35 (Kathy):  
 And they sent him back. This is the mentality.
 
-[02:27:31] Art Bell:  
+[02:24:27] Art Bell:  
 They sent him back?
 
-[02:27:32] Caller 36 (Kathy):  
+[02:24:28] Caller 35 (Kathy):  
 They sent him back because he was a minor. That's how long ago he was older. And I ran into him in this club, and that I was with his ex-wife, and she had remarried. And she said, "Oh, when they see each other, there's going to be a fight." And these are two big guys. One looks like a linebacker.
 
-[02:27:49] Art Bell:  
+[02:24:45] Art Bell:  
 Now excuse me one second. What were you doing with this guy's ex-wife? You shouldn't have had another thing to do with her ever.
 
-[02:27:55] Caller 36 (Kathy):  
+[02:24:51] Caller 35 (Kathy):  
 We were joint scout leaders together. We had a scout troop that we were co-leaders of. She was a great girl.
 
-[02:28:03] Art Bell:  
+[02:24:59] Art Bell:  
 Oh yeah, just great.
 
-[02:28:04] Caller 36 (Kathy):  
+[02:25:00] Caller 35 (Kathy):  
 Oh no, she really meant no harm, but she was
 
-[02:28:07] Art Bell:  
+[02:25:03] Art Bell:  
 Fixed you up with a psychopath.
 
-[02:28:09] Caller 36 (Kathy):  
+[02:25:05] Caller 35 (Kathy):  
 Well, she wasn't married to him very long. She left him.
 
-[02:28:12] Art Bell:  
+[02:25:08] Art Bell:  
 Obviously, but I mean, what kind of friend would fix up another friend with somebody who would virtually, I mean that's kidnapping and that's torture and that's a lot of things, very serious things.
 
-[02:28:27] Caller 36 (Kathy):  
+[02:25:23] Caller 35 (Kathy):  
 And I think it certainly qualifies as the date from hell though.
 
-[02:28:32] Art Bell:  
+[02:25:28] Art Bell:  
 Ah, it wins the entire award for the night.
 
-[02:28:34] Caller 36 (Kathy):  
+[02:25:30] Caller 35 (Kathy):  
 And I can still remember that so vividly. You want to die? You want to die? I can stop it. I can make it all stop. And I'm just like.
 
-[02:28:43] Art Bell:  
+[02:25:39] Art Bell:  
 I can make the pain go away.
 
-[02:28:45] Caller 36 (Kathy):  
+[02:25:41] Caller 35 (Kathy):  
 And I was like, you know, when I want to die, I'll come to you. You are the person I'm going to come.
 
-[02:28:51] Art Bell:  
+[02:25:47] Art Bell:  
 Is that what you told him? You actually?
 
-[02:28:54] Caller 36 (Kathy):  
+[02:25:50] Caller 35 (Kathy):  
 Well, yeah, because you couldn't show fear.
 
-[02:28:57] Art Bell:  
+[02:25:53] Art Bell:  
 Actually, you know, you did all the right things, but I don't know how you would imagine how you could do it.
 
-[02:29:03] Caller 36 (Kathy):  
+[02:25:59] Caller 35 (Kathy):  
 And you can't show intimidation. You can't let them get a power, an emotion that they can play off of.
 
-[02:29:11] Art Bell:  
+[02:26:07] Art Bell:  
 Yep.
 
-[02:29:11] Caller 36 (Kathy):  
+[02:26:07] Caller 35 (Kathy):  
 Well, I've known, I've been in my life. I don't know why, but I've been put in a lot of bizarre circumstances for some reason.
 
-[02:29:19] Art Bell:  
+[02:26:15] Art Bell:  
 Yeah. Or yes.
 
-[02:29:20] Caller 36 (Kathy):  
+[02:26:16] Caller 35 (Kathy):  
 It's after it's over that I, you know, go. Oh my God! I'm calm when it's happening.
 
-[02:29:28] Art Bell:  
+[02:26:24] Art Bell:  
 All right. You win the award. I give up. Nobody's going to top it. Thank you.
 
-[02:29:34] Caller 36 (Kathy):  
+[02:26:30] Caller 35 (Kathy):  
 Yeah. Well, thanks. And hey, it's great to talk to you.
 
-[02:29:38] Art Bell:  
+[02:26:34] Art Bell:  
 And to you as well.
 
-[02:29:39] Caller 36 (Kathy):  
+[02:26:35] Caller 35 (Kathy):  
 And hi, Tom. I have yeah. I got all the CNN listening to you here in Atlanta. The night shift at CNN. Tons of people. I got so many people turned on to you. This is so cool.
 
-[02:29:50] Art Bell:  
+[02:26:46] Art Bell:  
 All right.
 
-[02:29:50] Caller 36 (Kathy):  
+[02:26:46] Caller 35 (Kathy):  
 Well, thanks a bunch.
 
-[02:29:51] Art Bell:  
+[02:26:47] Art Bell:  
 Yep. See you later. That wins the award. That's it. Contest over. If it was a contest, it's over. That wasn't. That really was the date from hell. I mean, that's not a date. My God, that's a movie. That's a movie. And she handled that so well. One little mistake, as she said, empowering this guy with fear. And you've all seen the same movies I've seen. You know what happens. I know what happens. He pulls. He slowly pulls the skin from her, or he gets out a large needle full of blue stuff, and you know whatever. My God, West of the Rockies, you're on the air. Hello.
 
-[02:30:37] Caller 37 (Barbara):  
+[02:27:33] Caller 36 (Barbara):  
 Hello, Art.
 
-[02:30:38] Art Bell:  
+[02:27:34] Art Bell:  
 Yes, hi.
 
-[02:30:39] Caller 37 (Barbara):  
+[02:27:35] Caller 36 (Barbara):  
 Hi, this is Barbara from Missoula, Montana.
 
-[02:30:42] Art Bell:  
+[02:27:38] Art Bell:  
 Hi, Barbara.
 
-[02:30:43] Caller 37 (Barbara):  
+[02:27:39] Caller 36 (Barbara):  
 Hi. And I was just calling because I have a kind of a Y2K story from Montana here.
 
-[02:30:50] Art Bell:  
+[02:27:46] Art Bell:  
 Okay.
 
-[02:30:50] Caller 37 (Barbara):  
+[02:27:46] Caller 36 (Barbara):  
 It sounds kind of interesting.
 
-[02:30:53] Art Bell:  
+[02:27:49] Art Bell:  
 What is it?
 
-[02:30:53] Caller 37 (Barbara):  
+[02:27:49] Caller 36 (Barbara):  
 Well, apparently the people here that are on food stamps have not received their food stamps this month because the computers in California did not send them out the way they were supposed to, the way they normally do automatically.
 
-[02:31:12] Art Bell:  
+[02:28:08] Art Bell:  
 How do you know it's because of Y2K?
 
-[02:31:14] Caller 37 (Barbara):  
+[02:28:10] Caller 36 (Barbara):  
 Well, I'm not. I'm not sure on the Y2K. They told you know I was told that it was a computer problem, and it was just after the rollover, from you know from December to January.
 
-[02:31:27] Art Bell:  
+[02:28:23] Art Bell:  
 Yep, yep. Did you hear what I've been saying about all circuits are busy?
 
-[02:31:32] Caller 37 (Barbara):  
+[02:28:28] Caller 36 (Barbara):  
 Yeah.
 
-[02:31:33] Art Bell:  
+[02:28:29] Art Bell:  
 You heard that earlier, right? I. It just occurred to me. I wonder if the phone companies beginning to have Y2K related problems.
 
-[02:31:44] Caller 37 (Barbara):  
+[02:28:40] Caller 36 (Barbara):  
 It's possible. I know when I called the food stamp office here just to see what they'd say.
 
-[02:31:50] Art Bell:  
+[02:28:46] Art Bell:  
 Yes,
 
-[02:31:50] Caller 37 (Barbara):  
+[02:28:46] Caller 36 (Barbara):  
 They. They. It was well the holidays you know has been causing it, but I talked to a caseworker who said it was definitely the computers.
 
-[02:32:02] Art Bell:  
+[02:28:58] Art Bell:  
 All right. Oh, I appreciate the call. Thank you. Definitely the computers. I'm getting a lot of. I really should tell you all, for your sakes, that I know the way the media is playing this right now, and maybe I'm a focus point for this kind of information. But I'm getting real serious now when I tell you I'm getting a lot of reports of Y2K related failures already occurring now in '99. I'm really getting a lot of reports, folks. So, you know, I don't know what that means. It may mean that people are going to blame every little glitch on Y2K, but I'm getting a lot of serious reports that do appear directly related to the date change problem, and that's just now at the beginning of 1999. So, you know, I think there is something to this, but I'll monitor my mail and my email, and I'll kind of keep you informed as we go along toward 2000. I'm getting a lot of stuff. First-time caller line, actually, date from hell line. You're on the air. Hello.
 
-[02:33:15] Caller 38 (Kathy):  
+[02:30:11] Caller 37 (Kathy):  
 Got a good date from hell story.
 
-[02:33:17] Art Bell:  
+[02:30:13] Art Bell:  
 You do. Where are you?
 
-[02:33:18] Caller 38 (Kathy):  
+[02:30:14] Caller 37 (Kathy):  
 I'm Kathy from Woodbridge, New Jersey.
 
-[02:33:20] Art Bell:  
+[02:30:16] Art Bell:  
 Oh, Kathy.
 
-[02:33:21] Caller 38 (Kathy):  
+[02:30:17] Caller 37 (Kathy):  
 Yeah, happy New Year, Art.
 
-[02:33:22] Art Bell:  
+[02:30:18] Art Bell:  
 Thank you.
 
-[02:33:22] Caller 38 (Kathy):  
+[02:30:18] Caller 37 (Kathy):  
 First time this year. And after that story, I wasn't. I was thinking maybe I shouldn't tell this story because it's a little. Well, it's not risque, but it's not X-rated, but it almost got X-rated. And I says after that story, forget it. I can tell this.
 
-[02:33:36] Art Bell:  
+[02:30:32] Art Bell:  
 You mean after that lady's story?
 
-[02:33:38] Caller 38 (Kathy):  
+[02:30:34] Caller 37 (Kathy):  
 No, this is that was terrible. That was for Doctor Laura. Whew, that was terrible.
 
-[02:33:43] Art Bell:  
+[02:30:39] Art Bell:  
 I don't even think Doctor Laura does she get stuff like that?
 
-[02:33:46] Caller 38 (Kathy):  
+[02:30:42] Caller 37 (Kathy):  
 Well, I think a 38 year old woman should have known better. After
 
-[02:33:50] Art Bell:  
+[02:30:46] Art Bell:  
 Yeah, but
 
-[02:33:51] Caller 38 (Kathy):  
+[02:30:47] Caller 37 (Kathy):  
 Would you Art? Would you have got back in that car with him after the restaurant?
 
-[02:33:55] Art Bell:  
+[02:30:51] Art Bell:  
 After the restaurant? No, no, no. But Kathy, there is there's a certain law that applies here. It's the very same law that sends every woman in a low cut dress down to the basement where the evil noise is coming from. That's where they always go.
 
-[02:34:16] Caller 38 (Kathy):  
+[02:31:12] Caller 37 (Kathy):  
 Don't touch that door. Whatever you do, don't go to that door.
 
-[02:34:20] Art Bell:  
+[02:31:16] Art Bell:  
 Yeah, that's right. They go right there.
 
-[02:34:22] Caller 38 (Kathy):  
+[02:31:18] Caller 37 (Kathy):  
 Better believe it. Well, I was an idiot too because I had a, I had I was it was 1971 and I had three, three dates from hell in one month. But I'll get to the one that's easy to tell. A girlfriend set me up. She says, "Look, I don't want to go to this house at this party. I want you to be double date with me." Well, I don't even know who the hell I'm dating here, you know?
 
-[02:34:48] Art Bell:  
+[02:31:44] Art Bell:  
 Sure.
 
-[02:34:48] Caller 38 (Kathy):  
+[02:31:44] Caller 37 (Kathy):  
 And being 18 years old, you know, I'm game. We go to this house and it's a very very nice house, but four guys live in this house all by themselves.
 
-[02:35:00] Art Bell:  
+[02:31:56] Art Bell:  
 Four guys.
 
-[02:35:01] Caller 38 (Kathy):  
+[02:31:57] Caller 37 (Kathy):  
 Yeah, and they're in their twenties.
 
-[02:35:03] Art Bell:  
+[02:31:59] Art Bell:  
 Yeah,
 
-[02:35:04] Caller 38 (Kathy):  
+[02:32:00] Caller 37 (Kathy):  
 And bring some wine, you know, whatever, you know, and we eat a nice dinner, and they're all sitting around watching TV, and the stereo's playing at the same time, and all hell starts to break loose, and the guy that I'm with, kind of wrestling type, you know, the very cropped short hair,
 
-[02:35:28] Art Bell:  
+[02:32:24] Art Bell:  
 Yes,
 
-[02:35:28] Caller 38 (Kathy):  
+[02:32:24] Caller 37 (Kathy):  
 And big bone, almost like yeah, almost like a linebacker, you know,
 
-[02:35:31] Art Bell:  
+[02:32:27] Art Bell:  
 Yeah,
 
-[02:35:32] Caller 38 (Kathy):  
+[02:32:28] Caller 37 (Kathy):  
 And have nothing in common. Guys who hardly have nothing,
 
-[02:35:34] Art Bell:  
+[02:32:30] Art Bell:  
 Like they don't have necks.
 
-[02:35:36] Caller 38 (Kathy):  
+[02:32:32] Caller 37 (Kathy):  
 I have nothing in common with this guy.
 
-[02:35:38] Art Bell:  
+[02:32:34] Art Bell:  
 Yeah, right.
 
-[02:35:38] Caller 38 (Kathy):  
+[02:32:34] Caller 37 (Kathy):  
 I don't even like the same kind of music, and I'm I guess I was being a little nasty towards him. I said I gotta. I told my girlfriend I think I have to get ready to go. I'm only there an hour, and I getting all ready to go. And he splits. He goes, which we think is into the bathroom. And she says, "Well, why don't you just say goodbye to so and so?" I, you know, I says, "Well, I'll wait till he gets out of the bathroom." He comes out of the bathroom wearing a robe, a big chenille robe, you know. And then he sits down in this big chair, and he starts. He says, "Well, I just want to tell everybody something that's been on my mind." And then he stands up, now, Art. He stands up and drops the robe, and he's bare. You know what?
 
-[02:36:26] Art Bell:  
+[02:33:22] Art Bell:  
 Yeah, totally.
 
-[02:36:27] Caller 38 (Kathy):  
+[02:33:23] Caller 37 (Kathy):  
 And around his waist, he has a six shooter, and then he grabs a hold of the six shooter, and he shoots two into the ceiling, and he says, "I'm in the mood to make some love." I'm not kidding. He gets up, he starts, and he goes, "And it's you, Kathy. It's you I want." And he starts aiming the gun, and he's drunk as hell, and he starts aiming the gun. Bang! And he misses me. Bang!
 
-[02:36:57] Art Bell:  
+[02:33:53] Art Bell:  
 He shoots at you?
 
-[02:36:59] Caller 38 (Kathy):  
+[02:33:55] Caller 37 (Kathy):  
 Art, he was blowing this thing. He forget about it. I took off. I ran out the back door, and Art, I must have run four to six blocks. I never looked back. The next, I got across the street, across the highway. I heard shots. The next day, I asked my girlfriend, "Did everybody get out of there?" And she says, "Yeah, we finally. Some of the guys finally got him, and they tripped him after he ran around the grounds for like three or four times. And they hit him over the head with a bottle."
 
-[02:37:36] Art Bell:  
+[02:34:32] Art Bell:  
 You know what? This really isn't funny. Unbelievable.
 
-[02:37:38] Caller 38 (Kathy):  
+[02:34:34] Caller 37 (Kathy):  
 It wasn't funny, Art. I was crying.
 
-[02:37:40] Art Bell:  
+[02:34:36] Art Bell:  
 Of course,
 
-[02:37:41] Caller 38 (Kathy):  
+[02:34:37] Caller 37 (Kathy):  
 I was scared out of my mind.
 
-[02:37:42] Art Bell:  
+[02:34:38] Art Bell:  
 It probably seemed like you were going to die.
 
-[02:37:44] Caller 38 (Kathy):  
+[02:34:40] Caller 37 (Kathy):  
 Yelling some really profound things, profanities at me, which I can't say over the phone. You can imagine. But I never went on a blind date again.
 
-[02:37:54] Art Bell:  
+[02:34:50] Art Bell:  
 Never again. Geez, and I just awarded this last lady,
 
-[02:37:59] Caller 38 (Kathy):  
+[02:34:55] Caller 37 (Kathy):  
 And I'm telling you, I know that my girlfriend's out there. She's in Atlanta, and if you know who I am, baby, and you remember it was 1971, and we can still sit down, and that's the first thing they think of when they see old Kathy.
 
-[02:38:14] Art Bell:  
+[02:35:10] Art Bell:  
 Yeah, and do they laugh now?
 
-[02:38:16] Caller 38 (Kathy):  
+[02:35:12] Caller 37 (Kathy):  
 Yeah, they laugh now, but it wasn't them that the gun was pointed at. You know, Art, I wouldn't be here if he hit me,
 
-[02:38:23] Art Bell:  
+[02:35:19] Art Bell:  
 Buck naked,
 
-[02:38:23] Caller 38 (Kathy):  
+[02:35:19] Caller 37 (Kathy):  
 Forget about it.
 
-[02:38:24] Art Bell:  
+[02:35:20] Art Bell:  
 Buck naked with a-
 
-[02:38:25] Caller 38 (Kathy):  
+[02:35:21] Caller 37 (Kathy):  
 Buck naked and linebacker, big neck, crew cut.
 
-[02:38:29] Art Bell:  
+[02:35:25] Art Bell:  
 Yeah, I know.
 
-[02:38:30] Caller 38 (Kathy):  
+[02:35:26] Caller 37 (Kathy):  
 Hilarious, isn't it?
 
-[02:38:31] Art Bell:  
+[02:35:27] Art Bell:  
 Same kind of guys that got in the NFL.
 
-[02:38:33] Caller 38 (Kathy):  
+[02:35:29] Caller 37 (Kathy):  
 It's funny now, but it wasn't funny then, ma'am.
 
-[02:38:36] Art Bell:  
+[02:35:32] Art Bell:  
 Kathy, thank you.
 
-[02:38:37] Caller 38 (Kathy):  
+[02:35:33] Caller 37 (Kathy):  
 Thank you, Art.
 
-[02:38:39] Art Bell:  
+[02:35:35] Art Bell:  
 That's a close contest with the last call I had. My gosh. Walks out with a bathrobe and rips the robe and says, "I'm in the mood for love," and starts shooting. Really, all this makes you just feel like going down and asking somebody for a date, doesn't it? The world is full of Freddy Kruegers now, or something. East of the Rockies, you're on the air. Hello.
 
-[02:39:13] Caller 39 (Ray):  
+[02:36:09] Caller 38 (Ray):  
 Hello.
 
-[02:39:13] Art Bell:  
+[02:36:09] Art Bell:  
 Hi.
 
-[02:39:14] Caller 39 (Ray):  
+[02:36:10] Caller 38 (Ray):  
 Is this Art Bell?
 
-[02:39:14] Art Bell:  
+[02:36:10] Art Bell:  
 It is.
 
-[02:39:15] Caller 39 (Ray):  
+[02:36:11] Caller 38 (Ray):  
 Oh, all right. My name's Ray. I'm from Myrtle Beach.
 
-[02:39:19] Art Bell:  
+[02:36:15] Art Bell:  
 Yes.
 
-[02:39:19] Caller 39 (Ray):  
+[02:36:15] Caller 38 (Ray):  
 And I have what I would call a pre-date from hell.
 
-[02:39:23] Art Bell:  
+[02:36:19] Art Bell:  
 A predate tale. Really?
 
-[02:39:25] Caller 39 (Ray):  
+[02:36:21] Caller 38 (Ray):  
 Well, it's an incident that happened to me in Manhattan. I was working for a large real estate firm, and I went over one day to cash my check at the bank, and forgotten that I was smoking a cigarette, so when I got into the bank and it was a nicely polished floor, marble floor, I was looking for an ashtray and I couldn't find one, and so I just cut the cigarette. And the lady in front of me in the line had a mink coat on, long beautiful hair, very attractive, and she turned to me and said, "Would you mind putting out that cigarette?" I said, "No," but I just can't find a place right now to put it out. So the line progressed. She went ahead and did her business, and then I went up to the teller and I did mine. And out of the corner of my eye, I saw her standing there,
 
-[02:40:07] Art Bell:  
+[02:37:03] Art Bell:  
 Yeah,
 
-[02:40:08] Caller 39 (Ray):  
+[02:37:04] Caller 38 (Ray):  
 Waiting for me, and I turned, and as I did, she gave me a karate kick. I mean, just turned sideways and
 
-[02:40:17] Art Bell:  
+[02:37:13] Art Bell:  
 What? She gave you a karate kick?
 
-[02:40:19] Caller 39 (Ray):  
+[02:37:15] Caller 38 (Ray):  
 Oh yeah, right on the shin, you know, and it really hurt. So she had on winter boots. I had on a pair of. We were all wearing western boots at that time in New York for some reason. It was just a thing, a fad.
 
-[02:40:31] Art Bell:  
+[02:37:27] Art Bell:  
 Yeah.
 
-[02:40:31] Caller 39 (Ray):  
+[02:37:27] Caller 38 (Ray):  
 And then I turned and I kicked her.
 
-[02:40:35] Art Bell:  
+[02:37:31] Art Bell:  
 You.
 
-[02:40:35] Caller 39 (Ray):  
+[02:37:31] Caller 38 (Ray):  
 I said, well, let me get myself out of this bank because before you know it, she'll be screaming that you know I caused the incident when she actually caused it.
 
-[02:40:43] Art Bell:  
+[02:37:39] Art Bell:  
 When she kicked first.
 
-[02:40:44] Caller 39 (Ray):  
+[02:37:40] Caller 38 (Ray):  
 She did.
 
-[02:40:45] Art Bell:  
+[02:37:41] Art Bell:  
 Yeah. Kicked her back. Listen. Can you hold on?
 
-[02:40:49] Caller 39 (Ray):  
+[02:37:45] Caller 38 (Ray):  
 Yeah, sure.
 
-[02:40:49] Art Bell:  
+[02:37:45] Art Bell:  
 Stay right there.
 
-[02:43:12] Art Bell:  
+[02:40:08] Art Bell:  
 You know, I really have got to tell you, when you do open lines and you don't screen calls. This is what usually happens. It's just beyond belief that I would get two calls of the nature that I got in the last hour. I mean, think about it a little bit. What are the odds? Words to this are great. Really just about describes every woman on the face of the earth. We'll be right back.
 
-[02:44:39] Art Bell:  
+[02:41:35] Art Bell:  
 Anyway, we were in the middle of a story here.
 
-[02:44:41] Caller 39 (Ray):  
+[02:41:37] Caller 38 (Ray):  
 Yeah. So anyway, at this point, she's screaming now, and I'm saying to myself, "Here we are in this bank, and before we know it, the police are going to come."
 
-[02:44:53] Art Bell:  
+[02:41:49] Art Bell:  
 Sure,
 
-[02:44:53] Caller 39 (Ray):  
+[02:41:49] Caller 38 (Ray):  
 Somebody's going to call them, thinking that I accosted her.
 
-[02:44:56] Art Bell:  
+[02:41:52] Art Bell:  
 Yeah, sure.
 
-[02:44:57] Caller 39 (Ray):  
+[02:41:53] Caller 38 (Ray):  
 And at the time, all the realtors in my group, anyway, we're all carrying guns. We all had permits to carry. But I said, I don't need this aggravation. I said, let me get out of here. So I walked out the door onto Madison, and then I realized I can't go back to my office. She's following me. She's ranting and raving about the smoking, and I apologize in the meantime to the woman. I said, I'm sorry. I didn't realize I had the cigarette. But anyway, she wouldn't stop. She's following me. So I turned up to Park Avenue and walked north, and I was up to around my office on 47th. I guess I was up to 51st Street, thereabouts on Park.
 
-[02:45:32] Art Bell:  
+[02:42:28] Art Bell:  
 Yeah,
 
-[02:45:33] Caller 39 (Ray):  
+[02:42:29] Caller 38 (Ray):  
 And she's still behind me.
 
-[02:45:35] Art Bell:  
+[02:42:31] Art Bell:  
 Oh man!
 
-[02:45:35] Caller 39 (Ray):  
+[02:42:31] Caller 38 (Ray):  
 Back down to Madison, and on the way back down, I stopped at Chock full o'Nuts. She came in the door after me, continued to scream and yell, and I got my coffee and donut, and I walked back out. And my golfing buddy at the time was the chief engineer at the Condé Nast Building, so I walked down to his building.
 
-[02:45:55] Art Bell:  
+[02:42:51] Art Bell:  
 Had you, by the way, I have to ask a question: Had you, during all of this, since the bank lit up another cigarette?
 
-[02:46:02] Caller 39 (Ray):  
+[02:42:58] Caller 38 (Ray):  
 Oh, you know, I don't remember. I was thinking about it before, and I don't think I did. No,
 
-[02:46:07] Art Bell:  
+[02:43:03] Art Bell:  
 I can imagine.
 
-[02:46:08] Caller 39 (Ray):  
+[02:43:04] Caller 38 (Ray):  
 I was too embarrassed and occupied with this woman behind me, you know. So anyway, I get down to Pat's building, and I walked in the lobby and sure enough in the morning he would stand by the concierge. And I explained to him what happened in the bank. I said, "Patrick, this woman won't stop." And she's ranting in his lobby now. And this building is where they shoot Vogue magazine and Glamour magazine all the Condé Nast publications.
 
-[02:46:33] Art Bell:  
+[02:43:29] Art Bell:  
 Sure.
 
-[02:46:34] Caller 39 (Ray):  
+[02:43:30] Caller 38 (Ray):  
 And Pat said, all right, I'll get one of the guys. So he got one of the guys one of the maintenance men, and they took me up to the third floor I think it was and there was a staircase that emptied out into the street from there so I didn't have to go back in the lobby. So he held her in the lobby. I got back to the office and somehow, don't ask me how because I looked all around. I didn't see her. She had a mink coat on down to the floor. I mean, she was beautiful woman and she must have saw me in the street and followed me anyway, because not two hours later was a call in about a bomb scare in the building. We had to evacuate my building.
 
-[02:47:10] Art Bell:  
+[02:44:06] Art Bell:  
 What even a bomb scare?
 
-[02:47:14] Caller 39 (Ray):  
+[02:44:10] Caller 38 (Ray):  
 This could only happen in New York City, you know. I mean, yeah, I guess it was she because, you know, it was just too coincidental, you know.
 
-[02:47:23] Art Bell:  
+[02:44:19] Art Bell:  
 Oh, these anti-smokers-they're getting out of hand. That's the most horrible story.
 
-[02:47:29] Caller 39 (Ray):  
+[02:44:25] Caller 38 (Ray):  
 That's my predate story. Anyway, it never came to. She was attractive. I was really going to ask her out, but she couldn't have stood a smoker anyway.
 
-[02:47:38] Art Bell:  
+[02:44:34] Art Bell:  
 Yeah, well, you know where you probably ended up in a chair in the middle of the room somewhere.
 
-[02:47:42] Caller 39 (Ray):  
+[02:44:38] Caller 38 (Ray):  
 Probably.
 
-[02:47:43] Art Bell:  
+[02:44:39] Art Bell:  
 Oh god! Horrid little story, but I appreciate it. Thank you.
 
-[02:47:47] Caller 39 (Ray):  
+[02:44:43] Caller 38 (Ray):  
 Yeah, I'll take care.
 
-[02:47:49] Art Bell:  
+[02:44:45] Art Bell:  
 What does that remind me of? I saw a movie. Remember the movie where? What was the name of that movie? She was. She finally ended up clubbing the guy's legs so he couldn't leave. Here's another one. This is from Michael in San Diego, and I won't identify Michael more than because listen to what he says here. I'm going to read it except for one word that I've got to modify. All right. Boy, Art, do I have a date from hell story for you, and it's all your fault. It's recent too. Six months ago, I go out on a date with this 33-year-old woman who's a playwright, we go to bed on the first date. All seems sensual and good. I have a hard time sleeping. She seems to be sound asleep. I get up, turn her radio on. It's about one o'clock in the morning, and turn to KOGO 600. Richard Hoagland was on. I don't remember what he was saying. Not 15 minutes later, she wakes up, goes to the bathroom, and returns with evil on her face. Says, "Why are you listening to Art Bell?" I say, "I like his show." She says, "My ex-husband was an Art Bell freak." She said, "He'd never come to bed or pay attention to me or make love to me until Art Bell was over at 4:00 a.m." She cried, "I effing hate Art Bell." Then she kicked me out. Wouldn't return any calls. Jeez, Art Richard, thanks. One hundred percent true, Mike. I don't know what to say about that one. This you know, when I asked for date from hell stories, I imagined humor, but I'm getting real date from hell stories. You just, you never know. You just never know. Wild card line, you're on the air.
 
-[02:50:12] Caller 40 (Mike):  
+[02:47:08] Caller 39 (Mike):  
 Hi, Art.
 
-[02:50:13] Art Bell:  
+[02:47:09] Art Bell:  
 Hello there.
 
-[02:50:14] Caller 40 (Mike):  
+[02:47:10] Caller 39 (Mike):  
 This is Mike calling from Philly,
 
-[02:50:16] Art Bell:  
+[02:47:12] Art Bell:  
 Philadelphia.
 
-[02:50:17] Caller 40 (Mike):  
+[02:47:13] Caller 39 (Mike):  
 Listening on 1210.
 
-[02:50:18] Art Bell:  
+[02:47:14] Art Bell:  
 W P
 
-[02:50:20] Caller 40 (Mike):  
+[02:47:16] Caller 39 (Mike):  
 WPHT.
 
-[02:50:20] Art Bell:  
+[02:47:16] Art Bell:  
 H T. Yes.
 
-[02:50:21] Caller 40 (Mike):  
+[02:47:17] Caller 39 (Mike):  
 I hate to change the mood of this your conversation.
 
-[02:50:23] Art Bell:  
+[02:47:19] Art Bell:  
 It's all right. It's open lines.
 
-[02:50:26] Caller 40 (Mike):  
+[02:47:22] Caller 39 (Mike):  
 My question was Speaking Wind and Ghost Wind, or Ghost Wolf.
 
-[02:50:32] Art Bell:  
+[02:47:28] Art Bell:  
 Speaking Wind, yes, the late Speaking Wind.
 
-[02:50:35] Caller 40 (Mike):  
+[02:47:31] Caller 39 (Mike):  
 Yeah, sorry to hear that.
 
-[02:50:36] Art Bell:  
+[02:47:32] Art Bell:  
 Robert Ghost Wolf, yes.
 
-[02:50:38] Caller 40 (Mike):  
+[02:47:34] Caller 39 (Mike):  
 He was talking about the fifth world.
 
-[02:50:40] Art Bell:  
+[02:47:36] Art Bell:  
 Yes.
 
-[02:50:42] Caller 40 (Mike):  
+[02:47:38] Caller 39 (Mike):  
 Could the third world have been the lost city of Atlantis?
 
-[02:50:49] Art Bell:  
+[02:47:45] Art Bell:  
 I don't know.
 
-[02:50:51] Caller 40 (Mike):  
+[02:47:47] Caller 39 (Mike):  
 I was just wondering that.
 
-[02:50:52] Art Bell:  
+[02:47:48] Art Bell:  
 You know, I'm the wrong guy to ask. I mean, I guess Robert Ghost Wolf might be able to answer that for you. I don't know. I'm sorry, I can't. I do think that we're in for a change. Now I don't know if that's a change of a present venue, as in our Earth to another dimension. I don't know. And I don't know what the third dimension is. First time, no, date from hell line. You're on the air.
 
-[02:51:26] Caller 41 (Mike):  
+[02:48:22] Caller 40 (Mike):  
 Yeah, Art. Got kind of a humorous one for you.
 
-[02:51:29] Art Bell:  
+[02:48:25] Art Bell:  
 Well, that'd be good because what I've been getting lately is stark terror.
 
-[02:51:34] Caller 41 (Mike):  
+[02:48:30] Caller 40 (Mike):  
 Yeah, and actually, it wasn't a date. It was just, it's just going out with a friend. And so, my friend and I had a had met, and I'm Mike in San Francisco, by the way.
 
-[02:51:46] Art Bell:  
+[02:48:42] Art Bell:  
 Yes.
 
-[02:51:47] Caller 41 (Mike):  
+[02:48:43] Caller 40 (Mike):  
 And my friend and I had just met, and we had dinner at a restaurant near the Symphony Hall. So from there, we walked down to the Symphony Hall, and we saw Mahler's First Symphony, Michael Tilson Thomas conducting the San Francisco Symphony.
 
-[02:52:03] Art Bell:  
+[02:48:59] Art Bell:  
 Yes.
 
-[02:52:04] Caller 41 (Mike):  
+[02:49:00] Caller 40 (Mike):  
 Wonderful dinner, wonderful music, and at that point, I was still driving my Geo, and we had walked out of the Symphony and had walked up Franklin Street to my car, and in seven years of driving that car, had never had any mechanical problems at all. And get in the car, the battery is completely completely dead.
 
-[02:52:35] Art Bell:  
+[02:49:31] Art Bell:  
 Oh yes.
 
-[02:52:36] Caller 41 (Mike):  
+[02:49:32] Caller 40 (Mike):  
 So the symphony has just let out. So traffic on this one way street is just terrible. And so I get out, you know, pop the hood, and then I think, well, you know, I'm going to try to flag someone down to give me a jump.
 
-[02:52:53] Art Bell:  
+[02:49:49] Art Bell:  
 Of course.
 
-[02:52:56] Caller 41 (Mike):  
+[02:49:52] Caller 40 (Mike):  
 So I get back in the car. Well, you know, my friend is there, and so he's like trying to wave down somebody to give us some help. So, I get back in the car, and put the car in neutral. I think, well, I'm just going to back up, so someone will be able to pull in front of my car to actually to perform the to jump the car.
 
-[02:53:17] Art Bell:  
+[02:50:13] Art Bell:  
 Yes.
 
-[02:53:18] Caller 41 (Mike):  
+[02:50:14] Caller 40 (Mike):  
 And at that point, the power steering is off because the battery is dead, of course.
 
-[02:53:23] Art Bell:  
+[02:50:19] Art Bell:  
 That's right.
 
-[02:53:24] Caller 41 (Mike):  
+[02:50:20] Caller 40 (Mike):  
 So you. My hand, and so I'm trying to turn the wheel. My hand slips off the steering wheel. I literally punch myself in the nose. And so I'm getting out of the car. Blood is like dripping from my face.
 
-[02:53:42] Art Bell:  
+[02:50:38] Art Bell:  
 Yeah.
 
-[02:53:42] Caller 41 (Mike):  
+[02:50:38] Caller 40 (Mike):  
 And we're trying to just flag someone down to give us a jump. Finally,
 
-[02:53:49] Art Bell:  
+[02:50:45] Art Bell:  
 Yeah, people are really going to stop with blood all over the place.
 
-[02:53:52] Caller 41 (Mike):  
+[02:50:48] Caller 40 (Mike):  
 Yeah, like you know, my friend said, "Hey, Mike, maybe you should just pretend that you were just mugged. Maybe we would, you know, get some help." But finally, these girls and these cute girls in a Jeep came by,
 
-[02:54:05] Art Bell:  
+[02:51:01] Art Bell:  
 Yeah,
 
-[02:54:06] Caller 41 (Mike):  
+[02:51:02] Caller 40 (Mike):  
 And they saw us, and you know, we waved at them, and then they just kind of looked at us funny and kept driving. And they apparently went around the block, and they finally stopped and gave us a jump. And they said, "Oh, you know, we weren't going to stop, but we figured, hey, you know, everyone needs some karma in the bank." So you know, good karma for these wonderful girls who gave us a jump. So finally the evening ended, but it felt as if it was never going to.
 
-[02:54:40] Art Bell:  
+[02:51:36] Art Bell:  
 I hear you. Well, that's a moderately intriguing story. At least the girls got some karma. Don't know what you got. Interesting fax. Ah, Art. I recall you're speaking about the crime problem in South Africa a few months back. Well, earlier tonight I watched the Fox Files episode concerning this. Apparently, the farmers in South Africa are the victims of terrible crimes. Farmers arm themselves when they simply work in their fields. Farmers' wives have to train and carry handguns in order to go for a simple walk. The police are reporting that most of these terrible crimes are being committed by former farm employees. Not only are these criminals robbing, but they are murdering farmers and their families as well, simply because of hatred, according to reports. Jeff in North Carolina. I cannot add enough emphasis. I was in South Africa, as you know, not long ago, and in Johannesburg, and then I was north of Johannesburg near the Kruger Park, and then I was in Cape Town, and Johannesburg is a truly, truly frightening place, where people are machine gunning each other. Where, you know, you really cannot imagine how bad it is. In America, we would consider it beyond anarchy. I mean, it was-it's the Mad Max scenario. And Africa is one scary place right now. And I'll tell you why it's happening. It's basically happening because Nelson Mandela will not institute control. Now, as you know, apartheid ended. Nelson Mandela is the president of South Africa, and he's a well-intentioned man. But because he is afraid politically that if he were to clamp down, he would look like the previous regime, he's reacting in exactly the opposite way, and not clamping down on anything. And the result is beyond anarchy. I mean, it is a truly frightening place. And I recommend to any of you who are even considering a trip to Africa to consider very hard before you go. Now, this will change eventually, as all things do. But right now, I'm telling you right now that Africa is one scary, crime-ridden, dangerous place to be, and that doesn't apply necessarily to all parts of Africa, but South Africa right now is in big trouble, crime-wise. Big trouble. They have people on the streets there. The beggars on the streets solicit money by wearing signs. All of them now, not just some. All of them that say, "I don't do crime." You know, it's like, "Give me money, 'cause I don't do crime. I'm one of the few that don't do crime." And they're right. They are one of the few that don't do crime. Everybody else does. First-time caller line. You're on the air. Hi.
 
-[02:58:16] Caller 42 (Kaya):  
+[02:55:12] Caller 41 (Kaya):  
 Hi, is this Art Bell?
 
-[02:58:20] Art Bell:  
+[02:55:16] Art Bell:  
 It is.
 
-[02:58:22] Caller 42 (Kaya):  
+[02:55:18] Caller 41 (Kaya):  
 This is Kaya from Colorado.
 
-[02:58:25] Art Bell:  
+[02:55:21] Art Bell:  
 Kaya from Colorado, how you doing, Kaya?
 
-[02:58:28] Caller 42 (Kaya):  
+[02:55:24] Caller 41 (Kaya):  
 Ah, pretty good. I had a date story, date from hell story to share.
 
-[02:58:33] Art Bell:  
+[02:55:29] Art Bell:  
 Okay. What kind of phone are you on, hon?
 
-[02:58:35] Caller 42 (Kaya):  
+[02:55:31] Caller 41 (Kaya):  
 Now I'm on a cellular phone, and it's probably not great sounding.
 
-[02:58:40] Art Bell:  
+[02:55:36] Art Bell:  
 All right, we'll do the best we can. Go ahead.
 
-[02:58:43] Caller 42 (Kaya):  
+[02:55:39] Caller 41 (Kaya):  
 Okay. Ah, I'm a former centerfold model for a men's magazine. Well, many men's magazines, but
 
-[02:58:55] Art Bell:  
+[02:55:51] Art Bell:  
 Really,
 
-[02:58:56] Caller 42 (Kaya):  
+[02:55:52] Caller 41 (Kaya):  
 This one, this particular deal I was working on in California, we were doing a video shoot that was a pay-per-view thing, and this magazine that I was doing this for-they're probably the second most popular men's magazine around.
 
-[02:59:17] Art Bell:  
+[02:56:13] Art Bell:  
 Yes.
 
-[02:59:18] Caller 42 (Kaya):  
+[02:56:14] Caller 41 (Kaya):  
 Okay. So one of the guys I was working with-he was the he was directing the shoot, and he was the owner of the magazine's son.
 
-[02:59:35] Art Bell:  
+[02:56:31] Art Bell:  
 Uh huh.
 
-[02:59:36] Caller 42 (Kaya):  
+[02:56:32] Caller 41 (Kaya):  
 So I don't want to say.
 
-[02:59:39] Art Bell:  
+[02:56:35] Art Bell:  
 Yeah, don't. You don't have to.
 
-[02:59:40] Caller 42 (Kaya):  
+[02:56:36] Caller 41 (Kaya):  
 Okay. Well, anyway, we did the shoot, you know, all day long, and it was pretty fun. We shot in Beverly Hills, and then afterwards, the guy asked me if I wanted to go out and do something. And there was another pet. Excuse me, I blew it. Another girl that was working on the same thing, and this other guy that was a friend of the owner's son.
 
-[03:00:10] Art Bell:  
+[02:57:06] Art Bell:  
 Mm-hmm.
 
-[03:00:10] Caller 42 (Kaya):  
+[02:57:06] Caller 41 (Kaya):  
 So we ended up going to this place in L.A. called the Mousetrap, and a bunch of other places. And then we broke off into couples. And I ended up going back to the hotel where I was staying with the guy, the owner's son. He went to his room and I was going to go to my room. He actually walked me to my room and then asked if I wanted to come up to his room.
 
-[03:00:44] Art Bell:  
+[02:57:40] Art Bell:  
 Right.
 
-[03:00:44] Caller 42 (Kaya):  
+[02:57:40] Caller 41 (Kaya):  
 He wanted to show me something.
 
-[03:00:46] Art Bell:  
+[02:57:42] Art Bell:  
 Huh.
 
-[03:00:47] Caller 42 (Kaya):  
+[02:57:43] Caller 41 (Kaya):  
 And well, actually, okay. Before that, we went into my room.
 
-[03:00:51] Art Bell:  
+[02:57:47] Art Bell:  
 So she was in bed with a guy.
 
-[03:00:54] Caller 42 (Kaya):  
+[02:57:50] Caller 41 (Kaya):  
 So yeah, she was in bed with somebody. So since my room was occupied, I decided to go up upstairs to the owner of the magazine's son's room.
 
-[03:01:04] Art Bell:  
+[02:58:00] Art Bell:  
 Yes.
 
-[03:01:05] Caller 42 (Kaya):  
+[02:58:01] Caller 41 (Kaya):  
 So then the thing was is that he kept telling me that he there was something that he really wanted to show me.
 
-[03:01:12] Art Bell:  
+[02:58:08] Art Bell:  
 Show you, yeah. So such an original line.
 
-[03:01:14] Caller 42 (Kaya):  
+[02:58:10] Caller 41 (Kaya):  
 So so we get in there into his room, and he starts unbuttoning his shirt, and I start getting sort of nervous. And he says, "Don't worry, I'm not going to touch you." And so he says-
 
-[03:01:34] Art Bell:  
+[02:58:30] Art Bell:  
 Wait a minute, the tension is too much for me. We're at a break point. Can you do it after the break?
 
-[03:01:40] Caller 42 (Kaya):  
+[02:58:36] Caller 41 (Kaya):  
 Sure, I'd love to.
 
-[03:01:41] Art Bell:  
+[02:58:37] Art Bell:  
 All right, good, good, good. I've got to hear the rest of this. Rarely do I get to talk to a centerfold for the second most popular men's magazine. This has really been some night. I'm Art Bell, and this is Coast to Coast AM. As the old saying goes, "Don't touch that dial."
 
-[03:04:04] Art Bell:  
+[03:01:00] Art Bell:  
 Good morning, everybody from the high desert where it's about forty five degrees out there right now. Actually, rather moderate. That's plus Fahrenheit forty five degrees. All right. I want you to listen to me very, very carefully now. All right. I'm about to tell you of two things that you should have for whatever may come this way. One of them is storable food, and I it's been I've been waiting and waiting and waiting and waiting to be able to tell you about this. No, you know what? I've got a young lady on the line who's on a cellular, and she's a centerfold, and you don't keep centerfolds waiting. So I will tell you about all of this after we go back to her, because I'm really curious. So get out your pen and pencil and give you time to get that all together. Are you still there?
 
-[03:05:03] Caller 42 (Kaya):  
+[03:01:59] Caller 41 (Kaya):  
 Yes, I'm here.
 
-[03:05:04] Art Bell:  
+[03:02:00] Art Bell:  
 Okay. So where were we?
 
-[03:05:07] Caller 42 (Kaya):  
+[03:02:03] Caller 41 (Kaya):  
 Okay. We were in the hotel room.
 
-[03:05:14] Art Bell:  
+[03:02:10] Art Bell:  
 With the son of the publisher owner.
 
-[03:05:18] Caller 42 (Kaya):  
+[03:02:14] Caller 41 (Kaya):  
 Right.
 
-[03:05:18] Art Bell:  
+[03:02:14] Art Bell:  
 Right.
 
-[03:05:19] Caller 42 (Kaya):  
+[03:02:15] Caller 41 (Kaya):  
 Of the second most popular men's magazine.
 
-[03:05:22] Art Bell:  
+[03:02:18] Art Bell:  
 Yes.
 
-[03:05:23] Caller 42 (Kaya):  
+[03:02:19] Caller 41 (Kaya):  
 Around. Okay. So, like I said, he wanted to show me something. So okay, I'm up there, and he starts unbuttoning his shirt. I'm getting nervous, and he starts playing with his nipples. And now I'm really getting nervous, and he says that you know don't worry, he's not going to touch me. He just wants to show me something. And so I know we're on the radio, so I'm just going to try to say this, you know, without saying anything wrong here. But then he takes off his pants, and he's not wearing any underwear.
 
-[03:05:59] Art Bell:  
+[03:02:55] Art Bell:  
 Now, are you sure that I can go here? I mean, we're on national radio here.
 
-[03:06:05] Caller 42 (Kaya):  
+[03:03:01] Caller 41 (Kaya):  
 Well, I'm going to tell you, I'm going to tell you what he did.
 
-[03:06:09] Art Bell:  
+[03:03:05] Art Bell:  
 I'm not sure.
 
-[03:06:10] Caller 42 (Kaya):  
+[03:03:06] Caller 41 (Kaya):  
 And I'm not going to use the wrong word.
 
-[03:06:12] Art Bell:  
+[03:03:08] Art Bell:  
 But I'm not certain. I really want to know what. Well, maybe I want to know, but I don't know if I want to know on the air.
 
-[03:06:20] Caller 42 (Kaya):  
+[03:03:16] Caller 41 (Kaya):  
 It's unbelievable. I mean, I have never ever ever seen this before in my life.
 
-[03:06:25] Art Bell:  
+[03:03:21] Art Bell:  
 All right, well, I've got a button that erases seven seconds here. You go ahead, tell me, and we'll see. So.
 
-[03:06:33] Caller 42 (Kaya):  
+[03:03:29] Caller 41 (Kaya):  
 Well, okay. He laid down on the floor.
 
-[03:06:37] Art Bell:  
+[03:03:33] Art Bell:  
 Yeah.
 
-[03:06:38] Caller 42 (Kaya):  
+[03:03:34] Caller 41 (Kaya):  
 And he rolled his legs like up, so he was sort of standing on his shoulders.
 
-[03:06:47] Art Bell:  
+[03:03:43] Art Bell:  
 Yeah.
 
-[03:06:47] Caller 42 (Kaya):  
+[03:03:43] Caller 41 (Kaya):  
 Then he rolled his legs back, sort of like touching the ground, like over his head.
 
-[03:06:54] Art Bell:  
+[03:03:50] Art Bell:  
 No, I'm afraid that we couldn't go there. On another show, we might have been able to go there, but I'm not going there. Not, not, not at all. Not at two thirty in the morning, or three, or four, or five thirty, or whatever it is in the morning. I'm not going there. I'm sure it was for you, young lady, a horrible, horrible experience, as well as something that probably should be immediately reported to some wholly-owned subsidiary of the, you know, the Guinness Book of World Records or something. But, man, Wildcard Line, you're on the air. Hello.
 
-[03:07:44] Caller 43 (Dave):  
+[03:04:40] Caller 42 (Dave):  
 Yeah. Thanks for sparing us from that.
 
-[03:07:46] Art Bell:  
+[03:04:42] Art Bell:  
 Oh, oh, you. I could.
 
-[03:07:47] Caller 43 (Dave):  
+[03:04:43] Caller 42 (Dave):  
 Yeah, I just got some visuals on it. Oh. Anyway, this is Dave from San Jose, KSFO.
 
-[03:07:53] Art Bell:  
+[03:04:49] Art Bell:  
 Yes.
 
-[03:07:53] Caller 43 (Dave):  
+[03:04:49] Caller 42 (Dave):  
 Great show. Yeah, I was wondering. You know, I just, I made some Christmas gifts, some checks to people for Christmas, and I'm getting these emails back from these people saying that the checks are coming back from the bank and saying insufficient address, not insufficient funds. And I just got off the phone. Believe it or not,
 
-[03:08:10] Art Bell:  
+[03:05:06] Art Bell:  
 What the hell does that mean?
 
-[03:08:12] Caller 43 (Dave):  
+[03:05:08] Caller 42 (Dave):  
 Well, this is what I wanted to find out. So then I maybe an hour ago I was just on the phone with my bank, and I won't mention which one it is, with like B of whatever. And I go, you know, what's happening here? And they're like, well, no, we don't show anything like that. And I go, what does insufficient address mean?
 
-[03:08:28] Art Bell:  
+[03:05:24] Art Bell:  
 Right.
 
-[03:08:29] Caller 43 (Dave):  
+[03:05:25] Caller 42 (Dave):  
 And they're like, we, you know, we honestly we don't know. I don't show any checks being bounced back. I go, well, you know, they have them in their hands, and they're coming from you. So I'm kind of thinking maybe this is another Y2K glitch.
 
-[03:08:43] Art Bell:  
+[03:05:39] Art Bell:  
 At this point, I'm calling somebody back who's got one of these insufficient address stamps on my check, and I'm going to cart it down in my bank and say, "What the hell's this?"
 
-[03:08:53] Caller 43 (Dave):  
+[03:05:49] Caller 42 (Dave):  
 Well, what I'm going to do is these people are obviously I'm in San Jose, they're down in Laguna Beach, but what I'll have to do tomorrow is maybe it's on their bank side or something, but I've never even heard of that before, so I'll check into it obviously tomorrow. And I was wondering on something else: Have you noticed that after we bombed Iraq, I was, and this was in December, in a four-week period of time, you had, you know, remember when the Russians, you know, protested against it?
 
-[03:09:21] Art Bell:  
+[03:06:17] Art Bell:  
 Yes.
 
-[03:09:21] Caller 43 (Dave):  
+[03:06:17] Caller 42 (Dave):  
 Everybody was like, "Yeah, big deal." The Russians.
 
-[03:09:23] Art Bell:  
+[03:06:19] Art Bell:  
 Yeah.
 
-[03:09:23] Caller 43 (Dave):  
+[03:06:19] Caller 42 (Dave):  
 Well, when I read these articles, it was real quick. Was Russia and Belarus got together? Then the EU got real cozy with the Chinese and then the Chinese, Russian, and India want to get together and have a strategic, what they call a strategic triangle, and then Russia deployed those nuke missiles and they're all combat ready. And this is within a four week span. And I haven't even heard this on the news. I just caught this at different wire services on the net. And when you look at all of this stuff, and Russia's going to export twenty percent more weapons down to the areas because they're exploiting you know their obvious hatred of us now. When you look at it and put all these stories together, it's almost like in one month of December the whole world literally shifted and we've been like totally isolated. I don't know if you've been following that or.
 
-[03:10:21] Art Bell:  
+[03:07:17] Art Bell:  
 Yeah, I'm following.
 
-[03:10:21] Caller 43 (Dave):  
+[03:07:17] Caller 42 (Dave):  
 Okay.
 
-[03:10:21] Art Bell:  
+[03:07:17] Art Bell:  
 I follow all the news all the time.
 
-[03:10:25] Caller 43 (Dave):  
+[03:07:21] Caller 42 (Dave):  
 Right.
 
-[03:10:25] Art Bell:  
+[03:07:21] Art Bell:  
 I'm a news junkie.
 
-[03:10:26] Caller 43 (Dave):  
+[03:07:22] Caller 42 (Dave):  
 It's amazing just the speed of how that happened over that short period of time.
 
-[03:10:31] Art Bell:  
+[03:07:27] Art Bell:  
 It is, and I've seen it occur as well. I really appreciate your call.
 
-[03:10:34] Caller 43 (Dave):  
+[03:07:30] Caller 42 (Dave):  
 Okay.
 
-[03:10:35] Art Bell:  
+[03:07:31] Art Bell:  
 Thank you very much. He's, of course, exactly correct. West of the Rockies, you're on the air. Hi.
 
-[03:10:44] Art Bell:  
+[03:07:40] Art Bell:  
 Yes.
 
-[03:10:46] Caller 44:  
+[03:07:42] Caller 43:  
 You're talking about the Bob Crane flashlight.
 
-[03:10:49] Art Bell:  
+[03:07:45] Art Bell:  
 Yes.
 
-[03:10:49] Caller 44:  
+[03:07:45] Caller 43:  
 Yeah. When you talk about it has three LEDs, is that enough to actually illuminate to see where you're going in the dark?
 
-[03:10:58] Art Bell:  
+[03:07:54] Art Bell:  
 Yes, it is. It is. Yep. Oh, cool. It's it's amazing technology, actually. Amazing. For one thing, there was never such a thing as white LED light, but they combined LEDs in some new way so that the combination of the colors make white, and it's bright enough that if you shine it in your eye, it hurts your eye.
 
-[03:11:22] Caller 44:  
+[03:08:18] Caller 43:  
 Isn't that amazing? Yeah, that that's the missing element for LEDs because you have the reds and the greens.
 
-[03:11:28] Art Bell:  
+[03:08:24] Art Bell:  
 That's right.
 
-[03:11:29] Caller 44:  
+[03:08:25] Caller 43:  
 But the, the whites are missing.
 
-[03:11:30] Art Bell:  
+[03:08:26] Art Bell:  
 That's right. Well, now we have white.
 
-[03:11:33] Unknown Speaker 1:  
+[03:08:29] Unknown Speaker 1:  
 Okay.
 
-[03:11:34] Caller 45 (Jeff):  
+[03:08:30] Caller 44 (Jeff):  
 Okay. Hey, I didn't. I've been listening. I don't. Evidently, there must be a delay or something on the transmission. Are you on the air now?
 
-[03:11:45] Art Bell:  
+[03:08:41] Art Bell:  
 Yeah, six second, seven second delay actually.
 
-[03:11:48] Caller 45 (Jeff):  
+[03:08:44] Caller 44 (Jeff):  
 Yeah.
 
-[03:11:49] Art Bell:  
+[03:08:45] Art Bell:  
 So if you say something bad, I can erase it like you were never there.
 
-[03:11:53] Caller 45 (Jeff):  
+[03:08:49] Caller 44 (Jeff):  
 Yeah. This is Jeff in Santa Monica, California. Do you hear that? We had a power outage on this side of the continent.
 
-[03:12:03] Art Bell:  
+[03:08:59] Art Bell:  
 When?
 
-[03:12:03] Caller 45 (Jeff):  
+[03:08:59] Caller 44 (Jeff):  
 I would say about 10:25 for about twenty minutes.
 
-[03:12:09] Art Bell:  
+[03:09:05] Art Bell:  
 In Santa Monica.
 
-[03:12:10] Caller 45 (Jeff):  
+[03:09:06] Caller 44 (Jeff):  
 In Santa Monica, what do you call it? Palos Verdes down there in San Pedro.
 
-[03:12:18] Art Bell:  
+[03:09:14] Art Bell:  
 And what are they saying caused it?
 
-[03:12:20] Caller 45 (Jeff):  
+[03:09:16] Caller 44 (Jeff):  
 They don't know yet, but it just knocked out the whole area. The whole area was black. And I was thinking, oh boy, this could be the first symptoms of the Y2K stuff with controllers in the power station.
 
-[03:12:35] Art Bell:  
+[03:09:31] Art Bell:  
 You know what I think? I think that. Thank you very much for the information. I think that if this kind of stuff begins to happen, they're not going to say. They're not going to tell us the truth. They're not going to tell us that it's Y2K related. I bet you they won't tell us. A lot of that information, I'll bet you, will be held back. But you know me; I think that way. First time caller line, you're on the air. Hi.
+
+[03:09:59] Caller 45 (Joe):  
+All right. I thought this was the date from hell line.
+
+[03:10:00] Art Bell:  
+Oh, it is. Thank you. It is.
+
+[03:10:02] Caller 45 (Joe):  
+Okay. Very good. How you been?
+
+[03:10:05] Art Bell:  
+I'm good.
+
+[03:10:07] Caller 45 (Joe):  
+Listen, listen. I got a story about a date from hell.
+
+[03:10:09] Art Bell:  
+All right.
+
+[03:10:11] Caller 45 (Joe):  
+All right. This is the Bronx Brother. I was 17 years old. Went into Times Square. It's a different kind of date because I was actually soliciting a prostitute.
+
+[03:10:20] Art Bell:  
+Okay. In the there in the Bronx.
+
+[03:10:23] Caller 45 (Joe):  
+Yeah. No, this is in Manhattan, Times Square.
+
+[03:10:25] Art Bell:  
+Manhattan. All right.
+
+[03:10:26] Caller 45 (Joe):  
+Okay. So I'm 17 years old. I'm high on acid, and we're cruising around Times Square, and I see this girl. She's a big girl, right? So you know, she's you know she says, "Hey, honey, you looking for a date?" I'm like, "Yeah, I'm looking for a date." So she jumps in the car.
+
+[03:10:41] Art Bell:  
+Well, and she's actually solicited you.
+
+[03:10:44] Caller 45 (Joe):  
+Right. Well, I was looking for something. She solicited me.
+
+[03:10:47] Art Bell:  
+You were cruising to be solicited.
+
+[03:10:49] Caller 45 (Joe):  
+Yes. Yes. Being 17 and you know all of that and pretty stoned at the time, but so we're cruising around Times Square, and she's sitting next to me, and I'm noticing, you know, she's an awful big girl, and we're, you know, the neon lights are rather strong in Times Square, and I just happen to look over at the right time, and I saw the neon light hitting off the five o'clock shadow,
+
+[03:11:10] Art Bell:  
+Yeah.
+
+[03:11:11] Caller 45 (Joe):  
+And I realized I had a six foot two transvestite in the car, and I'm like to my friend, hey, pull the car over here, okay? And he's like, what's wrong, Joe? And I'm like, well, listen, just pull the car over here. And suddenly the transvestite's like, what's wrong, honey? What's wrong? I'm like, look, get out of the car, and come on, baby, you with me? You my date? I'm like, get out of the freaking car now! And then I just went ballistic and basically booted her out of the car,
+
+[03:11:40] Art Bell:  
+Yeah,
+
+[03:11:40] Caller 45 (Joe):  
+That was my date from hell.
+
+[03:11:42] Art Bell:  
+Well, that's a good one. That's a great one. I'm surprised you had the guts to come on the air and tell a national audience about that.
+
+[03:11:50] Caller 45 (Joe):  
+Oh, hell yes, any time. And I swear to God, it's a true story.
+
+[03:11:55] Art Bell:  
+Oh no, I believe you. I've been to New York. I believe you.
+
+[03:11:57] Caller 45 (Joe):  
+Hey, all right, listen, man. The thing with Curtis.
+
+[03:11:59] Art Bell:  
+Yeah.
+
+[03:12:00] Caller 45 (Joe):  
+You know what I think would be great?
+
+[03:12:01] Art Bell:  
+What?
+
+[03:12:01] Caller 45 (Joe):  
+If you did come to New York and you and Curtis did a couple hours at WABC together.
+
+[03:12:07] Art Bell:  
+I wonder how Curtis would handle that.
+
+[03:12:09] Caller 45 (Joe):  
+I think Curtis would love it.
+
+[03:12:11] Art Bell:  
+You think so?
+
+[03:12:12] Caller 45 (Joe):  
+I think he would love it, and I think it would be one of the greatest several hours on WABC in a long time. Even though they have a very strong lineup this week.
+
+[03:12:20] Art Bell:  
+It really it does sound like fun. I mean,
+
+[03:12:23] Caller 45 (Joe):  
+I think people would be going nuts, and I think you and Curtis would have a good time together.
+
+[03:12:28] Art Bell:  
+I'm considering it.
+
+[03:12:30] Caller 45 (Joe):  
+All right.
+
+[03:12:31] Art Bell:  
+All right. Thanks.
+
+[03:12:32] Caller 45 (Joe):  
+All right. Take care, man.
+
+[03:12:32] Art Bell:  
+Yeah. I'll see you later. Curtis has really been going berserk lately, but only the people in New York and surrounding areas under- you know that. We had this thing going about an hour of air time, and I thought he was going to go to mornings. That's the last thing I heard, and I was going to go after his 5 a.m. hour. I thought, cool, here's a chance to get the final hour on the air. Yeah, well, east of the Rockies, you're on the air.
 
 [03:13:04] Caller 46 (Cindy Lou):  
 Hello.
