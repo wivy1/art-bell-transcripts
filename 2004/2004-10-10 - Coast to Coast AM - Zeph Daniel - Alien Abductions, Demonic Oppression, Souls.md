@@ -1906,10 +1906,10 @@ I had it triggered me right then, and then I went to a healer for help. I and th
 A 72-hour hold, they call it.
 
 [02:31:07] Zeph Daniel:  
-Well, and that was her suggestion.
+Well, and that was her suggestion when I explained what was happening.
 
 [02:31:10] Art Bell:  
-All right. What was happening? Hold on for a moment. Not 72 hours, but just a very few less, and we'll be right back. I'm Art Bell, and this is Coast to Coast AM, like a freight train through the night.
+All right. Hold on for a moment. Not 72 hours, but just a very few less, and we'll be right back. I'm Art Bell, and this is Coast to Coast AM, like a freight train through the night.
 
 [02:32:11] Ross Mitchell (recording):  
 Wanna take a ride? To talk with Art Bell, call the Wildcard Line at 1-775-727-1295. The first time caller line is 1-775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 1-800-893-0903.

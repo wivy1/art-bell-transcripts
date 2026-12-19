@@ -1065,7 +1065,7 @@ Holy mackerel!
 While he was in the hospital, and I shot, I saw photographs of this that his mother, as it were, showed me. They put his infant daughter on his chest while the I think about three months he spent in the hospital. And as the young woman was, the young girl was about four at that time. And the grandmother or mother of this young man said that the daughter and her son were just absolutely inseparable. God. And you know people often ask me. All they say, well, you know, they'll start telling me a story and they'll say, oh, I guess you're bored by this. You've heard so many of them. And I always say, yes, yes, I find this so boring. You're telling me that your heart stopped beating for twenty minutes and you got out of your body and you saw light, and you, yeah, I find that very boring. And of course, what I'm getting at there is that this never gets boring. No. This is intrinsically fascinating.
 
 [02:20:25] Art Bell:  
-Of course.
+Of course it is.
 
 [02:20:25] Raymond Moody:  
 And inspiring too. I mean, it does give hope because just as we can't say for sure that this does show that there's a life after death, we can't say that it's not either. We just don't know. And certainly, it really does change the lives of the people to whom it happens.
@@ -1194,7 +1194,7 @@ Get out of body, or it happens to people sometimes just spontaneously. So you do
 So far, each person has said exactly that, and then I've talked to all these people, interviewed many people on OBEs, and it does seem like they're sort of exactly a similar process at that point. In other words, out of the body, but able to observe everything around them.
 
 [02:31:57] Raymond Moody:  
-That's right, and sometimes able to accurately describe what was going on in the circumstance too. As I've known from many of my patients and from people who've related this.
+That's right, and sometimes able to accurately describe what was going on in the circumstance too. As I've known from many of my patients and from people who've related this to me.
 
 [02:32:10] Art Bell:  
 Well, so many doctors have heard that. How do they explain that? I mean, the person is out cold. They've got no heart moving. They've got nothing feeding the brain. They couldn't possibly know these things, but they know them.

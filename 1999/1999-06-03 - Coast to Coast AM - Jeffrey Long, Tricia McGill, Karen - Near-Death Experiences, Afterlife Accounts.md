@@ -2037,7 +2037,7 @@ And also, both of you, should we? I repeat again, should we be studying this?
 Yes.
 
 [01:50:51] Jeffrey Long:  
-Oh, well, let me tell you something. Trish and I have spent a huge amount of time studying this because we perceive it's important, it's significant, it meets scientific evidential criterion in the sense that it is reproducible, it is studyable.
+Oh, well, let me tell you something. Trish and I have spent a huge amount of time studying this because we perceive it's important, it's significant, it's reproducible, it meets scientific evidential criterion in the sense that it is reproducible, it is studyable.
 
 [01:51:07] Art Bell:  
 I know, I know, I know.

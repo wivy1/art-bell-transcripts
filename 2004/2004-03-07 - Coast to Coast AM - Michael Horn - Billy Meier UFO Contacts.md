@@ -1613,7 +1613,7 @@ All right, all right. Back to the phones. First time caller line, you're on the 
 Hi.
 
 [02:16:39] Caller 2:  
-Yes, sir. I'm not saying I believe or disbelieve any of it. I've been listening to it since the show started. One thing, or a couple of things, I'm going to comment on. First of all, I think you're 100% correct. In the rest of the world does see the United States as I believe. Anyway, if anything I hear from the news, that they were better than everybody else, and I can see how they would think that. But on a couple of notes, one thing I heard him talking about earlier is he's one set of photographs that were taken. He would go off into the woods or whatever, and bring back these negatives right to these people who were waiting for it to do the test on it,
+Yes, sir. I'm not saying I believe or disbelieve any of it. I've been listening to it since the show started. One thing, or a couple of things, I'd like to comment on. First of all, I think you're 100% correct. In the rest of the world does see the United States as I believe. Anyway, if anything I hear from the news, that we're better than everybody else, and I can see how they would think that. But on a couple of notes, one thing I heard him talking about earlier is he's one set of photographs that were taken. He would go off into the woods or whatever, and bring back these negatives right to these people who were waiting for it to do the test on it,
 
 [02:17:15] Art Bell:  
 Yes.

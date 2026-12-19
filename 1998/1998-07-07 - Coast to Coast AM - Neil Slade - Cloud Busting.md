@@ -974,10 +974,16 @@ You bet.
 So a certain level of reptilian behavior is it can be handled and it's not destructive.
 
 [00:53:35] Art Bell:  
-Okay. All right. That makes sense.
+Okay. All right.
 
-[00:53:37] Neil Slade:  
-Absolutely. Okay. So this is what the mammal brain does. Now, also in the mammal brain, the mammal brain contains gateway switches which can which control the flow of energy to even higher, more advanced parts of the brain. Inside the mammal brain, the mammal brain is halfway between the most advanced parts, which is the outer layers of the brain, right? And the most primitive parts. So, and we'll get to how that works in a second. The outermost layer of the brain is called of the human brain is called the primate brain and the frontal lobes. Now, this is like the gray matter and the white wrinkly matter. When we look at a brain, this is what we think of when we see Frankenstein's brain in a jar.
+[00:53:36] Neil Slade:  
+Does that make sense?
+
+[00:53:37] Art Bell:  
+Absolutely.
+
+[00:53:38] Neil Slade:  
+Okay. So this is what the mammal brain does. Now, also in the mammal brain, the mammal brain contains gateway switches which can which control the flow of energy to even higher, more advanced parts of the brain. Inside the mammal brain, the mammal brain is halfway between the most advanced parts, which is the outer layers of the brain, right? And the most primitive parts. So, and we'll get to how that works in a second. The outermost layer of the brain is called of the human brain is called the primate brain and the frontal lobes. Now, this is like the gray matter and the white wrinkly matter. When we look at a brain, this is what we think of when we see Frankenstein's brain in a jar.
 
 [00:54:21] Art Bell:  
 The only one I can remember, Young Frankenstein. Remember Abby Normal?

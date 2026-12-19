@@ -2533,7 +2533,7 @@ Did you explain to me how someone with the ability to remote view would forget t
 Wasn't that remarkable? Well. Well. You know, they do so many projects that, and very interesting projects that. Yes, I guess it could happen. I mean, here's a guy who uncovered stuff in Egypt. Here's a guy who went in a submarine more than 300 feet down to conduct an experiment. I mean, he's been at it for years. So yeah, he could have, you know.
 
 [03:04:30] Caller 17:  
-Yeah, just maybe I'm trying to connect it to those. I think Targ and the other guy you had on when you asked when that big pregnant pause when you had.
+Yeah, just maybe I'm trying to connect it to those. I think Targ and the other guy you had on when you asked him, when that big pregnant pause, when you asked him.
 
 [03:04:39] Art Bell:  
 Yeah, they're all. Yeah, that's right. They're all. They're all friends. They all know each other. Exactly. Right up at their level.

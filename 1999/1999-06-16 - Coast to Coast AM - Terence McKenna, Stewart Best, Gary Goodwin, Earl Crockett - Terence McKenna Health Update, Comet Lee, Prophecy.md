@@ -2074,7 +2074,7 @@ I'm in Nanaimo.
 Okay.
 
 [03:02:12] Caller 9:  
-And just wondering, your guest has ever seen a movie with Orson Welles narrating it about Nostradamus?
+And I was just wondering, your guest has ever seen a movie with Orson Welles narrating it about Nostradamus?
 
 [03:02:20] Art Bell:  
 Oh, the famous movie about Nostradamus with Orson Welles.
