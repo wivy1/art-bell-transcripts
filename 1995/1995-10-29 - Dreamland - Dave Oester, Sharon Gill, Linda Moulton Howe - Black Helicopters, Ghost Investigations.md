@@ -18,10 +18,10 @@ And Susanville is in northeastern California, about halfway between Alturas and 
 
 Well, since my report last Sunday, I have received communications from two different residents who have noticed unusual black helicopter activity after the mutilations, and some as recently as this past Friday.
 
-One eyewitness account is from Phil Leroy, a large equipment operator who lives in Red Bluff, California, which is about 100 miles west of Susanville. Three nights after the two mutilated cows were found in Susanville, Mr. Leroy was out walking his dogs around midnight. The dog suddenly had a peculiar reaction to something that Mr. Leroy could not see. And
+One eyewitness account is from Phil Leroy, a large equipment operator who lives in Red Bluff, California, which is about 100 miles west of Susanville. Three nights after the two mutilated cows were found in Susanville, Mr. Leroy was out walking his dogs around midnight. The dog suddenly had a peculiar reaction to something that Mr. Leroy could not see.
 
 [00:01:49] Phil Leroy:  
-All of a sudden, both of them, the hair stands up on the back of their neck, and they start growling and just barking under their breath, a little under their breath. You know, they're not barking out loud. Well, I'm trying to figure out what the heck's going on because I'm - I thought maybe there was some coyotes out here because we've got a coyote pack around the creek area. So I'm sitting there, and I can see something over, I don't know, 500, 600 yards from where I'm at, and it's dark night. In other words, there's no full moon or anything. It's just the ambient light in the area, and I could see something moving up and down a little bit over there.
+And all of a sudden, both of them, the hair stands up on the back of their neck, and they start growling and just barking under their breath, a little under their breath. You know, they're not barking out loud. Well, I'm trying to figure out what the heck's going on because I'm - I thought maybe there was some coyotes out here because we've got a coyote pack around the creek area. So I'm sitting there, and I can see something over, I don't know, 500, 600 yards from where I'm at, and it's dark night. In other words, there's no full moon or anything. It's just the ambient light in the area, and I could see something moving up and down a little bit over there.
 
 [00:02:34] Linda Moulton Howe:  
 Meaning like a light?
