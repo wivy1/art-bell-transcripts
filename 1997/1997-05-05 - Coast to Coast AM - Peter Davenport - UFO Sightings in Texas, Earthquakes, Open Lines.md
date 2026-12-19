@@ -32,8 +32,18 @@ Right.
 And now my antennas were out because it was clear that this young gal, as bright as she was and as very eloquent as she was, was emotionally involved with what had just happened to her and a friend of hers. The two of them were out walking in Flower Mound, Texas, walking their pets, engrossed in deep conversation. She said, the attention of both of them was drawn to something directly above them, and she said, never in her life has she seen anything the likes of it. She admitted that it was so dramatic a sighting this evening that she and her friend just grabbed onto one another and stood there holding on to each other while they watched this object directly above them drifting again to the northeast.
 
 [00:08:13] Art Bell:  
-All right, did they describe it? Yeah, it was described almost identically to the description we just taken from Round Rock, Texas, a matter of a few minutes earlier. By now, your antennas are twirling. I'm sure they are indeed. Is perhaps the wrong analogy for a UFO investigator, but that's the one I'm stuck with. By this time, I was attuned to what was going on, hoping to get a few more calls. And indeed, we did get a third call. It came in from yet another suburb of Dallas, Lancaster, Texas, and the gentleman who called is very skilled with regard to astronomy. I won't go too deeply into his background, but he described essentially the the very same object, the very same sighting that had just been described to us by those two young women.
+All right, did they describe it?
 
+[00:08:15] Peter Davenport:  
+Yeah, it was described almost identically to the description we just taken from Round Rock, Texas, a matter of a few minutes earlier.
+
+[00:08:21] Art Bell:  
+By now, your antennas are twirling, I'm sure.
+
+[00:08:24] Peter Davenport:  
+They are indeed. Is perhaps the wrong analogy for a UFO investigator, but that's the one I'm stuck with. By this time, I was attuned to what was going on, hoping to get a few more calls. And indeed, we did get a third call. It came in from yet another suburb of Dallas, Lancaster, Texas, and the gentleman who called is very skilled with regard to astronomy. I won't go too deeply into his background, but he described essentially the the very same object, the very same sighting that had just been described to us by those two young women.
+
+[00:09:00] Art Bell:  
 Now you're talking about a professional man.
 
 [00:09:02] Peter Davenport:  
@@ -106,8 +116,12 @@ Right.
 And he thinks that he saw it too.
 
 [00:13:21] Art Bell:  
-All right. Well, I appreciate the report. There's another one for you, Peter. Mm-hmm. so something happened. Something certainly happened in Texas, didn't it? Yeah, it sure did. This is not only reminiscent of the sighting over Arizona. That was on the 13th of March, a Thursday night. I'll never forget that night, Art. It's probably the most dramatic night of calls I've taken since I've become the director of the UFO Reporting Center here in Seattle. It was just one call right after the other, nose to tail, nose to tail.
+All right. Well, I appreciate the report. There's another one for you, Peter. Mm-hmm. so something happened. Something certainly happened in Texas, didn't it?
 
+[00:13:31] Peter Davenport:  
+Yeah, it sure did. This is not only reminiscent of the sighting over Arizona. That was on the 13th of March, a Thursday night. I'll never forget that night, Art. It's probably the most dramatic night of calls I've taken since I've become the director of the UFO Reporting Center here in Seattle. It was just one call right after the other, nose to tail, nose to tail.
+
+[00:13:50] Art Bell:  
 All right. Well, I like developing stories, things that are happening right now. Here's another one. East of the Rockies, you're on the air. Where are you calling from, please?
 
 [00:13:58] Caller 2 (Eric):  
