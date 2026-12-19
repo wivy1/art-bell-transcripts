@@ -1753,8 +1753,11 @@ Well, it would probably cause our extinction if you're referring to the current 
 [02:09:53] Caller 13:  
 Hi Art. Hi, Professor.
 
-[02:09:54] Art Bell:  
-Hello. Where are you, hun? Where are you?
+[02:09:54] J. Richard Gott III:  
+Hello.
+
+[02:09:55] Art Bell:  
+Where are you, hun? Where are you?
 
 [02:09:58] Caller 13:  
 Oh, I'm sorry. I'm in Seattle.
