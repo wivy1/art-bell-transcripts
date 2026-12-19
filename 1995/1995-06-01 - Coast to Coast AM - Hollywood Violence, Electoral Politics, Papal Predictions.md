@@ -2364,7 +2364,7 @@ Sounds like a play on Rush's book, but no, I haven't read it. No.
 Yes, by Bob Frissell, and it's available from Frog Limited Press.
 
 [02:41:53] Art Bell:  
-Frog Limited Press.
+Frog Limited Press?
 
 [02:41:55] Caller 41:  
 Yeah, and it talks about the Philadelphia Experiment and the alien creatures and the fourth dimension and Egypt and Atlantis and.
@@ -2381,7 +2381,7 @@ From Frog Press, you don't even get it, do you?
 [02:42:11] Caller 41:  
 Oh yeah, jumps around. I'm sorry.
 
-[02:42:13] Art Bell:  
+[02:42:13] Caller 41:  
 Thank you.
 
 [02:42:13] Caller 41:  
@@ -2406,7 +2406,7 @@ And to you.
 Welcome back from your trip. This is Richard calling from PV,
 
 [02:42:38] Art Bell:  
-Congo
+KOGO
 
 [02:42:38] Caller 42 (Richard):  
 Country.
