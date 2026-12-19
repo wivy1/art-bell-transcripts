@@ -503,7 +503,10 @@ Well, my daughter's college fund is going down because it's tied to the market. 
 You know, I don't know. I can't say. You know, but again, I don't give financial advice. But I'm bullish on gold.
 
 [00:47:52] Art Bell:  
-All right, gotcha. Thank you, buddy. Thank you for being on. Peter Robbins is an investigative writer specializing in the subject of UFOs. He has been involved in the field more than 35 years as a writer, researcher, investigator, lecturer, activist, and author. A regular fixture on radio shows in the U.S. and U.K., Peter has appeared as a guest on and been consultant to numerous TV programs and documentaries. Spoken on UFOs related subjects for local, regional, national, and international conferences, public service groups, assorted schools, universities, business libraries, and scientific organizations. Peter is the co-author of the British bestseller *Left at East Gate* (that was a good one): *A Firsthand Account of the Rendlesham Forest UFO Incident, Its Cover-Up and Investigation*, as well as the author of Deliberate Deception: A Case of Disinformation in the UFO Research Community. No! Disinformation in ufology? It can't be. So, Peter Robbins, welcome.
+All right, gotcha. Thank you, buddy. Thank you for being on.
+
+[00:47:55] Art Bell:  
+Peter Robbins is an investigative writer specializing in the subject of UFOs. He has been involved in the field more than 35 years as a writer, researcher, investigator, lecturer, activist, and author. A regular fixture on radio shows in the U.S. and U.K., Peter has appeared as a guest on and been consultant to numerous TV programs and documentaries. Spoken on UFOs related subjects for local, regional, national, and international conferences, public service groups, assorted schools, universities, business libraries, and scientific organizations. Peter is the co-author of the British bestseller *Left at East Gate* (that was a good one): *A Firsthand Account of the Rendlesham Forest UFO Incident, Its Cover-Up and Investigation*, as well as the author of Deliberate Deception: A Case of Disinformation in the UFO Research Community. No! Disinformation in ufology? It can't be. So, Peter Robbins, welcome.
 
 [00:49:06] Peter Robbins:  
 Hey, stranger. Long time no speak.
@@ -1059,13 +1062,13 @@ Well, the first-I guess it was two hours or so. All the first part was what I wo
 Okay. So, what did Charles say that is so bad?
 
 [01:36:31] Peter Robbins:  
-Yeah. For the last half hour of his talk, he simply switched gears, and he directed every comment, dozens and dozens of data points, at my co-author Larry Warren, who is the whistleblower? Who is the person that broke this case wide open, made it the situation happen that it went totally worldwide in October of 1980?
+Yeah. For the last half hour of his talk, he simply switched gears, and he directed every comment, dozens and dozens of data points, at my co-author Larry Warren, who is the whistleblower? Who is the person that broke this case wide open, made it the situation happen that it went totally worldwide in October of 1983.
 
 [01:37:00] Art Bell:  
 Comments of what
 
 [01:37:01] Peter Robbins:  
-Bear that out?
+Anybody can bear that out.
 
 [01:37:01] Art Bell:  
 Right. Comments of what nature?
