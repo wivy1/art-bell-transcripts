@@ -938,7 +938,7 @@ Well, it's not going to be a generation; it's going to be within the next five y
 My hat. Okay, all right. Hanging your hat on that. Fine.
 
 [01:14:28] Edward A. Dames:  
-Hanging my hat. There's one thing I want to interrupt you for. One thing. I I I have a bone to pick with your your with the Bug Sport cartoonist Ted, Bastion. His last week's Bug Sport, which is still on your website on remote viewing, he's got me remote viewing a gray, and then the gray uses me my my ectoplasm as a not only a coat rack but a hat rack too.
+Hanging my hat. There's one thing. I don't want to interrupt you for one thing. I I I have a bone to pick with your your with the Bugsport cartoonist Ted Bastien. His last week's Bugsport, which is still on your website on remote viewing, he's got me remote viewing a gray, and then the gray uses me my my ectoplasm as a not only a coat rack but a hat rack too.
 
 [01:14:51] Art Bell:  
 Really?

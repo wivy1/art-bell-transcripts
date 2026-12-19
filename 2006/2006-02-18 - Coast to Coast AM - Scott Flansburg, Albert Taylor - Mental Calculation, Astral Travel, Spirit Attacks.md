@@ -952,7 +952,7 @@ Right.
 But yes, when this thing happens to you, here's what I'm skeptical about, Albert. It look, it's a living human brain, and I'm not saying that I'm not. Here's what I'm saying: maybe my brain, in that unusual condition, I was in Paris, France, away from home, sleeping habits different, long plane trip, all the rest of it. Maybe my brain did something that made me think that happened to me. Our brains are just capable of so much,
 
 [01:06:22] Albert Taylor:  
-Yeah.
+Yes, they are.
 
 [01:06:23] Art Bell:  
 And that's why I reached out to you for the stories, the proof stories.
@@ -1348,7 +1348,7 @@ Well, the part of the astral plane is here, and part of it is not here. And the 
 Right
 
 [01:26:29] Albert Taylor:  
-This mud kind of thing. So it is, you know, I don't have enough proof to say yes, but I do know that there is a lot of sexual energy in beings on the astral plane at the lower aspect of it. And if there, if the wall or the veil between the physical and the astral is thin, maybe there is some cases where it's able to bleed over and actually reach out and affect.
+This mud kind of thing. So it is, you know, I don't have enough proof to say yes, but I do know that there is a lot of sexual energy in beings on the astral plane at the lower aspect of it. And if there, if the wall or the veil between the physical and the astral is thin, maybe there is some cases where it's able to bleed over and actually reach out and affect some of the people in the physical.
 
 [01:26:53] Art Bell:  
 And I take it that thin wall you just mentioned is would be thinnest at the lowest level.

@@ -350,7 +350,7 @@ Fire away.
 Okay. I was. It was. I don't know. It was one morning. I was sleeping and I heard this noise outside my window, and it was the most god awful. What the hell is that?
 
 [00:27:44] Art Bell:  
-Kind of annoying?
+Kind of noise, yes.
 
 [00:27:45] Caller 7:  
 Oh my God, you know, and it wouldn't stop. I said, "Is it a rusty door? Is it? You know, I mean, what is this?"
