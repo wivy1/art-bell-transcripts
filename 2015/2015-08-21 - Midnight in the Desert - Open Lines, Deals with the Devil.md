@@ -1444,7 +1444,7 @@ I mean, I you know I prayed and prayed even to God, you know that just she would
 Yes,
 
 [01:01:38] Caller 16:  
-Yeah, went unanswered. I kind of lost faith, and yeah, I started praying.
+Yeah, went unanswered. I kind of lost faith, and, you know, I started praying.
 
 [01:01:47] Art Bell:  
 I suppose you were saying things like, "What kind of God wouldn't take her away?" Right.
@@ -1793,7 +1793,13 @@ Yeah.
 All these people that have made deals with the devil, ken, because you dinnae know if you if you're going when you die if you're going to lose your soul.
 
 [01:15:56] Art Bell:  
-Well, yeah, what I mean, I know, but people seem to be willing to do it for things like, well, women, sex,
+Well, yeah.
+
+[01:15:56] Caller 19 (Raymond):  
+You know what I mean?
+
+[01:15:57] Art Bell:  
+I know, but people seem to be willing to do it for things like, well, women, sex,
 
 [01:16:04] Caller 19 (Raymond):  
 Yeah,
@@ -1832,7 +1838,7 @@ I honestly dinnae ken what I phoned for. To be honest, I was just going to phone
 Time travel would be up pretty near the high end of the list, but I don't know. I'm still exploring subjects, and I think it's going to be a long time before I get done. So I honestly, honestly, can't answer that. If you forced me into a an answer, I would say time travel for now, but you know, we'll see.
 
 [01:16:55] Caller 19 (Raymond):  
-No problem. It was good talking anyway, Art.
+No problem. It was good talking to you anyway, Art.
 
 [01:16:57] Art Bell:  
 Good talking to you too. Take care. That's some accent you've got there, Scotland. The cool thing is the worldwide reach that we've got here. It's just amazing. I mean, anywhere in the world can hear us now. In Scotland and places, Bern, Switzerland, for example? I think it's morning, so people are actually-if they sound a little groggy, you know-it's early morning. They're sitting there with their morning coffee or tea or something. Anyway, internationally, it's MITD55 into Skype, and then it's an absolutely free call. And here, I think we have somebody who has made a deal with the devil. Hello.
@@ -1973,7 +1979,7 @@ Yes,
 I am from a small little town, Kingsbury, California.
 
 [01:22:00] Art Bell:  
-Oh, Matthew, Matthew, you're on my international line, so I'm going to have to ask you to call. I'm sorry, Matthew. Really, I am. I have to enforce that. If I don't enforce it, everybody breaks that rule. So you're going to have to use the 51 line, 55 MITD 55. Is you know, it's for people outside the country, right? In the rest of the world, and it's not easy for them to get through, especially through the rush of people calling from North America, so that's why we set it up. And I, if I don't enforce it, then they won't be able to get through. It's just that simple. But I appreciate the sentiment. I do, Mike. Hello there. You're on the air. Mike.
+Oh, Matthew, Matthew, you're on my international line, so I'm going to have to ask you to call. I'm sorry, Matthew. Really, I am. I have to enforce that. If I don't enforce it, everybody breaks that rule. So you're going to have to use the 51 line, 55 MITD 55. Is you know, it's for people outside the country, right? In the rest of the world, and it's not easy for them to get through, especially through the rush of people calling from North America, so that's why we set it up. And I, if I don't enforce it, then they won't be able to get through. It's just that simple. But I appreciate the sentiment. I do. Mike, hello there. You're on the air. Wait a minute, Matthew. Mike?
 
 [01:22:48] Caller 23 (Mike):  
 Yes, sir. How am I sounding?
