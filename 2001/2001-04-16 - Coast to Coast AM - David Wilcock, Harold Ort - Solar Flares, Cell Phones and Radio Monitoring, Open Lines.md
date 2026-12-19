@@ -1610,7 +1610,13 @@ And to the large extent they are, but people will be people, Art, and people kno
 Big bucks.
 
 [01:36:43] Harold Ort:  
-Yeah. And there isn't a broadcaster alive, or I say not a broadcaster, but the cell industry would love to take more of our- Well, they would love 2 meters. Wouldn't they love 440? Sure. So you know we've got to be good boys and girls, and most people, really most people, 99% of the folks I speak with, are staunchly behind Riley Hollingsworth. He's a good man. Yeah, he is. He's a hard worker, and he tells it like it is.
+Yeah. And there isn't a broadcaster alive, or I say not a broadcaster, but the cell industry would love to take more of our- Well, they would love 2 meters. Wouldn't they love 440? Sure. So you know we've got to be good boys and girls, and most people, really most people, 99% of the folks I speak with, are staunchly behind Riley Hollingsworth. He's a good man.
+
+[01:37:06] Art Bell:  
+Yeah, he is.
+
+[01:37:06] Harold Ort:  
+He's a hard worker, and he tells it like it is.
 
 [01:37:11] Art Bell:  
 And he's actually beginning to get things to sound better on the bands.

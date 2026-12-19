@@ -620,7 +620,13 @@ Really?
 There's a certain amount of operational things that there's- well, now.
 
 [01:03:01] Art Bell:  
-Gee, wait a minute, wait a minute. They closed down the program, said it didn't work. So why would they keep the stamp of classification on it?
+Gee, wait a minute.
+
+[01:03:05] Russell Targ:  
+Wait a minute.
+
+[01:03:05] Art Bell:  
+They closed down the program, said it didn't work. So why would they keep the stamp of classification on it?
 
 [01:03:11] Russell Targ:  
 You certainly might ask. That would be a very fair question. Okay. Before I would in Miracles of Mind, we describe the whole ins and outs of the CIA program, and I got the material released to me under Freedom of Information, still with secret stamps on it. But before I would publish that, I wanted a letter from CIA saying you can publish this stuff. And in fact, I published a letter from the CIA to me along with the documents, so that people don't even think about sending me to prison.

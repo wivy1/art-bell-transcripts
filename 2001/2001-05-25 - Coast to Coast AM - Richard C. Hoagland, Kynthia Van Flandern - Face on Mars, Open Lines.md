@@ -11,7 +11,13 @@ From the high desert in the Great American Southwest, I bid you all good evening
 Sure.
 
 [00:08:10] Art Bell:  
-Okay, good. Very good. You're back now. Richard, sit right there while I introduce Kynthia, and then away we go. All right.
+Okay, good.
+
+[00:08:13] Richard C. Hoagland:  
+Very good.
+
+[00:08:13] Art Bell:  
+You're back now. Richard, sit right there while I introduce Kynthia, and then away we go. All right.
 
 [00:08:20] Richard C. Hoagland:  
 Okay.

@@ -1015,7 +1015,13 @@ Yeah, it's not. It is paranormal, for lack of a better word, and it is creepy. B
 Ed, and it can be photographed. Can I ask you anything about the nature of this projection or this poltergeist? In other words, can something like this actually harm a child? Or since the child is in effect projecting the energy that allows it, would it? I'm not even sure of what I'm asking. Ed, I guess I'm asking if it can be dangerous in any way.
 
 [01:40:29] Ed Dames:  
-Only the no, it doesn't have a mind of its own. It's just energy. It can be dangerous only to the extent that, in certain cases, I mean, knives and forks and spoons have flown across the room, right? Because energy has lifted it up. That's right. It may have some a magnetic component that we don't understand. I certainly don't understand it, but I know where its origin is and its source.
+Only the no, it doesn't have a mind of its own. It's just energy. It can be dangerous only to the extent that, in certain cases, I mean, knives and forks and spoons have flown across the room, right? Because energy has lifted it up.
+
+[01:40:43] Art Bell:  
+That's right.
+
+[01:40:44] Ed Dames:  
+It may have some a magnetic component that we don't understand. I certainly don't understand it, but I know where its origin is and its source.
 
 [01:40:51] Art Bell:  
 All right, whatever it is, and you have described what it is. This poltergeist on Trevor is not a shadow person.

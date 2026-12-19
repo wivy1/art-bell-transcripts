@@ -1658,7 +1658,13 @@ Yeah, I also had another question that I've thought about, and it kind of relate
 Well, our galactic position is rather remote. If you look at where the Earth and our Sun is compared to the rest of everything, we're kind of in the suburbs here.
 
 [02:20:22] Caller 9 (Kevin):  
-Yeah, I know, but we're rotating in the galaxy constantly, yes. And we have recently come into a new region of space that I some say is more energetic than where we have been.
+Yeah, I know, but we're rotating in the galaxy.
+
+[02:20:25] Art Bell:  
+Constantly, yes.
+
+[02:20:26] Caller 9 (Kevin):  
+And we have recently come into a new region of space that I some say is more energetic than where we have been.
 
 [02:20:36] Art Bell:  
 So I have heard, yes.
@@ -1688,7 +1694,13 @@ So if it's that deep down, it could have been there tens of thousands of years a
 Yeah, that's exactly that's right. And that is where many have speculated Atlantis might be. That's an astounding story. That's why I said, Keith, if you're able to find it, the Reuters story. I sure would like to get it up on the website so people can read the entire story. It's a lot longer than what I have read. Of course, U.S. companies are embargoed and not allowed to participate in any investigation because of our lack of relationship with Cuba, Castro's Cuba. West of the Rockies, you're on the air. Hi.
 
 [02:23:31] Caller 10:  
-Morning, Art. Good morning. That was a great show tonight. You know, in the Bible, it says there was a race on earth before man, and I'm just wondering what that city. I mean, you know, you never know. I've got an idea for a guest that I think will put chills down your back. He, this guy just won the Associated Press Broadcast Award for investigative journalism, and story went on to win the Edward R. Murrow Award, which I guess, is a pretty big deal. But a few years ago, who is he? His name's John Stevens.
+Morning, Art.
+
+[02:23:32] Art Bell:  
+Good morning.
+
+[02:23:33] Caller 10:  
+That was a great show tonight. You know, in the Bible, it says there was a race on earth before man, and I'm just wondering what that city. I mean, you know, you never know. I've got an idea for a guest that I think will put chills down your back. He, this guy just won the Associated Press Broadcast Award for investigative journalism, and story went on to win the Edward R. Murrow Award, which I guess, is a pretty big deal. But a few years ago, who is he? His name's John Stevens.
 
 [02:24:10] Art Bell:  
 John Stevens, and what does John Stevens do?

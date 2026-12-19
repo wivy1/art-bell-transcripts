@@ -1202,7 +1202,13 @@ Yeah. Good morning.
 You're going to have to yell at us a little bit. You're not too strong. Thank you.
 
 [01:54:49] Caller 10:  
-Yeah. Okay. I just wanted to bring up a couple of things here, and I'm going to probably depress a lot of people here, but I'm going to say it anyway. I go back probably to probably like 1956 as far as anything active in studying UFOs. So it's been a long time, right? And you know, it seems like I've been through the gamut of the whole thing all the way back from then. It's almost like when you get to the top of the hill, you know, you think that that's the end of the road, and there's always another road ahead. You know, and I wish him a lot of luck in what he's doing and stuff like that. But a little bit of analysis here. This is the questions that I have as far as the impression that he gave me and gave the audience is that it's the United States is the one who has the black projects, which we do, and there's probably a lot of stuff that's covered up. But this is a global thing. It's a something that's happening around the world and not just the United States.
+Yeah. Okay. I just wanted to bring up a couple of things here, and I'm going to probably depress a lot of people here, but I'm going to say it anyway. I go back probably to probably like 1956 as far as anything active in studying UFOs. So it's been a long time.
+
+[01:55:02] Art Bell:  
+Right.
+
+[01:55:02] Caller 10:  
+And you know, it seems like I've been through the gamut of the whole thing all the way back from then. It's almost like when you get to the top of the hill, you know, you think that that's the end of the road, and there's always another road ahead. You know, and I wish him a lot of luck in what he's doing and stuff like that. But a little bit of analysis here. This is the questions that I have as far as the impression that he gave me and gave the audience is that it's the United States is the one who has the black projects, which we do, and there's probably a lot of stuff that's covered up. But this is a global thing. It's a something that's happening around the world and not just the United States.
 
 [01:55:48] Art Bell:  
 So, agreed.

@@ -44,7 +44,13 @@ Yes.
 And it said that this company was based in British Columbia, and so I went to operators there and asked for advanced digital communications in both of the area codes in British Columbia, and the operator came up with a company that she said was that name and went by ADC. And I talked with people there about this story, they knew nothing. They referred me to their international headquarters in Minneapolis. They knew nothing. An executive director of communications called me back even in the evening and said she was very puzzled. They didn't know anything about this. They didn't do any underwater exploration. They were a broadband telecommunications company. I said, "Ask her." I said, "Well, can you try to find out what company is using the same letters that you're using?" And she said that she would. She called me back again and said that she had not been able to come up with anything on that company.
 
 [00:09:35] Art Bell:  
-So it's looking. I remember you called me right, and you said, "Hey, Art, I'm not sure this is real. This may be a Kemp." I think she said, "Yeah," and I said it might be, but it is Reuters. Yeah, so you kept on going.
+So it's looking. I remember you called me right, and you said, "Hey, Art."
+
+[00:09:39] Linda Moulton Howe:  
+I'm not sure this is real.
+
+[00:09:41] Art Bell:  
+"This may be a Kemp." I think she said, "Yeah," and I said it might be, but it is Reuters. Yeah, so you kept on going.
 
 [00:09:49] Linda Moulton Howe:  
 Yeah, so the next thing was getting in touch with National Geographic, and for a while no one there knew anything about this until finally a man in their science department called me with a woman reference. Her name is Barbara Moffet. She's director of plans and programs in the communications office for the National Geographic Society in Washington D.C. She knew nothing either much, and she said though that she had a copy of the Reuters story and that she would do some checking with her superiors to see if in fact she could say anything on the record for radio.

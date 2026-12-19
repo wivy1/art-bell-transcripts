@@ -173,7 +173,13 @@ Wow.
 The big collapse is going to come in 2005. Every single indicator that I've seen, every Elliott wave I've done, every chart I've done, has everything hitting a wall in 2005.
 
 [00:46:54] Art Bell:  
-All right. Listen, one other quick thing. Maybe you have nothing to say on this, but yesterday Earth dodged a bullet. Oh yeah, yeah. We had a blast from the sun that perhaps was an X22 biggest one they've ever seen since they've been recording these kinds of things. And it's like if it had been two days earlier, would have hit Earth, probably knocked out the majority of satellites and done a lot more damage. Really would have clobbered the economy. Have you seen anything at all about the sun?
+All right. Listen, one other quick thing. Maybe you have nothing to say on this, but yesterday Earth dodged a bullet.
+
+[00:47:01] Sean David Morton:  
+Oh, yeah.
+
+[00:47:01] Art Bell:  
+Yeah. We had a blast from the sun that perhaps was an X22 biggest one they've ever seen since they've been recording these kinds of things. And it's like if it had been two days earlier, would have hit Earth, probably knocked out the majority of satellites and done a lot more damage. Really would have clobbered the economy. Have you seen anything at all about the sun?
 
 [00:47:20] Sean David Morton:  
 Well, absolutely, because the financial markets are all related directly back to the sun, because the sun controls the most primal function in the human body, which is the limbic system. The entire markets and all economies run on two basic principles: greed and fear. And what happens is when people get greedy, they buy. When they get afraid, they sell. What happens at a solar whenever you have usually a massive solar ejecta, it triggers something in the limbic system of the brain, and you have these massive collapses in the market. And for the last few years, as we've seen, I mean, there's a reason why the market is as huge as it is.

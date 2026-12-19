@@ -1001,7 +1001,13 @@ Okay, Will Thomas. Other media are going to be interested in this. I think best 
 Okay, my website with full documentation and an updated press release, `lifeboatnews.com`. Media can reach me by email: WillThomas. One word: WillThomas at Telus, T-E-L-U-S dot net. Art, I've sent out over 100 press releases to major newspapers, radio, magazines throughout the U.S. and Canada. I have gotten one response. I am urging all listeners tonight: go to your local media, local and national media, and insist that they cover this story.
 
 [00:40:42] Art Bell:  
-All right. Well, now you've got a little something to cover, at least. Yes. Will Thomas? That's W-I-L-L-T-H-O-M-A-S, right?
+All right. Well, now you've got a little something to cover, at least.
+
+[00:40:45] William Thomas:  
+Yes.
+
+[00:40:45] Art Bell:  
+Will Thomas? That's W-I-L-L-T-H-O-M-A-S, right?
 
 [00:40:49] William Thomas:  
 Yes.
@@ -2242,8 +2248,8 @@ Been out there? Yeah, come out yet?
 [02:20:44] Art Bell:  
 Yes, yes. Well, so we feel a little disturbed about that out here. A first-time caller line. You're on the air with Professor Kosko. Hello.
 
-[02:20:52] Caller 3:  
-Hello.
+[02:20:52] Bart Kosko:  
+Hello?
 
 [02:20:53] Art Bell:  
 Hello. You're on the air, sir.

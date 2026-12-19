@@ -593,7 +593,7 @@ And I just- I had to repeat my name over and over and over again. I had to help 
 Did he punch you?
 
 [00:27:36] Deek Richards:  
-Yeah, he did.
+Yeah, he did. Yeah.
 
 [00:27:36] Art Bell:  
 I remember. All right. So anyway, you guys, do you know what you're dealing with? I mean, obviously these are not humans. It's a spaceship or something.
@@ -653,7 +653,7 @@ Yes, black suits, black skin-tight suits. Like-
 Which covered their whole-
 
 [00:28:49] Deek Richards:  
-Aerobic workers in leotards.
+Aerobic workers. Yeah, in leotards.
 
 [00:28:52] Art Bell:  
 There you go. There you go. Like leotards. All right.
