@@ -116,7 +116,7 @@ Columbia, South Carolina.
 All right, Paul, go ahead.
 
 [00:31:33] Caller 3 (Paul):  
-Well, thirty years ago, I dreamed about buildings falling down in New York City, and then 9/11 happened. Five buildings fell down. Thirty years ago, also, I dreamed about a tidal wave hitting New York City, and that it froze and became a solid sheet of ice. And I saw previews of the movie. Haven't seen the movie yet, where it shows New York freezing over, and then the movie trailers, which shows tornadoes. And every time I dream about tornadoes, they happen. Like April 19th, I dreamed about three tornadoes, and forty of them hit Illinois. So I don't think it's science. I think it's more. I don't think it's science fiction. I think it moves more science.
+Well, thirty years ago, I dreamed about buildings falling down in New York City, and then 9/11 happened. Five buildings fell down. Thirty years ago, also, I dreamed about a tidal wave hitting New York City, and that it froze and became a solid sheet of ice. And I saw previews of the movie. Haven't seen the movie yet, where it shows New York freezing over, and then the movie trailers, which shows tornadoes. And every time I dream about tornadoes, they happen. Like April 19th, I dreamed about three tornadoes, and forty of them hit Illinois. So I don't think it's science. I think it's more. I don't think it's science fiction. I think the movie is more science.
 
 [00:32:12] Art Bell:  
 Well, have you ever thought of the following possibility: Maybe you're doing it. Maybe you're making this happen. Maybe it's you, like with the Krell in Forbidden Planet, where those meters keep going up, and you're using endless amounts of power to turn your imagination into horrible reality, sir. I appreciate. I know. I appreciate your call.
@@ -1130,7 +1130,10 @@ No, nor even go into Zecharia Sitchin's work. There, all these cycles is what I'
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:10] Art Bell:  
-Yeah, how about the Hopi? You could add them to the list, right? Andrea in Portales, New Mexico says, "Art, the Hopi Indians agree with your guest. It is indeed the precession of the equinoxes that causes the earth changes, and thus it is a natural cycle. One volcano eruption pollutes the air more than all six billion years of us do in one year, or all six billion of us do in one year." Very, very interesting. We'll be right back. It's funny. It did just occur to me that not just Robert Felix, but all of these people, even including the Hopi, you can add to the long list of those who predict something is going to occur, and in a certain procession by a certain time. Robert. So how do we know how close to the edge of this moment of repeat we are?
+Yeah, how about the Hopi? You could add them to the list, right? Andrea in Portales, New Mexico says, "Art, the Hopi Indians agree with your guest. It is indeed the precession of the equinoxes that causes the earth changes, and thus it is a natural cycle. One volcano eruption pollutes the air more than all six billion years of us do in one year, or all six billion of us do in one year." Very, very interesting. We'll be right back.
+
+[01:49:54] Art Bell:  
+It's funny. It did just occur to me that not just Robert Felix, but all of these people, even including the Hopi, you can add to the long list of those who predict something is going to occur, and in a certain procession by a certain time. Robert. So how do we know how close to the edge of this moment of repeat we are?
 
 [01:50:25] Robert Felix:  
 Well, one of the things that I'm looking at is I'm watching the El Ninos because I believe that those El Ninos are an indication of what's to come. Now, in 1982, we had the El Nino of the century. I mean, had you ever heard of El Nino before 1982?
@@ -1522,7 +1525,7 @@ Yes.
 [02:16:12] Robert Felix:  
 During the last ice age, sea levels were 370 feet lower than they are today. Absolutely.
 
-[02:16:20] Caller 9:  
+[02:16:20] Art Bell:  
 That's correct. Yes.
 
 [02:16:21] Robert Felix:  

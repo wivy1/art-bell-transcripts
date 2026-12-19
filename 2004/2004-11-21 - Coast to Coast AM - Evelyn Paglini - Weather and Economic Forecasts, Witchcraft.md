@@ -561,7 +561,7 @@ Wow!
 And so again, because of that, and because of an interruption of some sign in fuel, there is going to be a shortage of fuel. And what I started seeing, and I started warning my clients, is for God's sake, make sure that you check your heating system, make sure you have enough fuel, and if something does happen, do not try to heat your homes in the wrong way.
 
 [00:52:19] Art Bell:  
-Yeah, or burn yourself.
+Yeah, or burn your house.
 
 [00:52:20] Evelyn Paglini:  
 Because I'm seeing deaths. I'm seeing fire, Art.
@@ -1590,7 +1590,7 @@ No, no, no. I mean, what's available there? I mean,
 Oh, there they can receive a free how-to catalog that will contain rituals like prosperity, better business, psychic self-defense, love, romance, etc.
 
 [01:57:31] Art Bell:  
-You give those away?
+Do you give those away?
 
 [01:57:32] Evelyn Paglini:  
 No, I don't. But in the catalog, they can learn what to go to any metaphysical store and buy what essential oils to use, and if they would require instructions, I will send them free.
@@ -2349,7 +2349,7 @@ Fine, sir, and how are you?
 Oh, okay. I had a quick question. Why haven't most Americans seen exactly what's going on in front of their face when it's so obvious? Or do you think there's a?
 
 [02:39:22] Art Bell:  
-We are referring to what?
+Well, you're referring to what?
 
 [02:39:24] Caller 20 (Chris):  
 The election, day by day things. Or do you think there's a government psychic warfare going on?
