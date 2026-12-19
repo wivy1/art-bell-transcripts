@@ -650,7 +650,13 @@ Well, America. Why don't you take your computer and just print up a little? Can'
 I could do that. Yes, I could do that if I cared enough.
 
 [00:45:41] Caller 9:  
-I see. Oh, how are you going to get Canadians mad at these. Oh boy, dangerous, dangerous. We're ready to go. We're ready to go now. Anyways,
+I see.
+
+[00:45:42] Art Bell:  
+Uh-oh.
+
+[00:45:43] Caller 9:  
+Oh, how are you going to get Canadians mad at these. Oh boy, dangerous, dangerous. We're ready to go. We're ready to go now. Anyways,
 
 [00:45:50] Art Bell:  
 Look, we know what you Canadians are up to anyway.

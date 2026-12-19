@@ -2872,7 +2872,13 @@ Also, can you get Shirley MacLaine on as a guest this year?
 I would love to get Shirley.
 
 [01:56:23] Caller 39 (Tim):  
-We talked about that the entire evening last night. Really? Yeah. We said of all the people, we'd really like to hear you interview. Shirley MacLaine would be a great one.
+We talked about that the entire evening last night.
+
+[01:56:26] Art Bell:  
+Really?
+
+[01:56:26] Caller 39 (Tim):  
+Yeah. We said of all the people, we'd really like to hear you interview. Shirley MacLaine would be a great one.
 
 [01:56:31] Art Bell:  
 I would love to get her on.

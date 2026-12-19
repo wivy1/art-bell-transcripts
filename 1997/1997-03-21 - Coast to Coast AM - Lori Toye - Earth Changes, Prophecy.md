@@ -1318,8 +1318,8 @@ Okay. So with all of the rising water levels that she's speaking of, does she fo
 [01:56:44] Lori Toye:  
 No. In fact, in the prophecies, there would be a time, of course, that there would be free floating ocean glaciers, but that we would see an overall warming of the Earth's climate. At least that's what I was shown in the prophecies. more of a tropical type of environment, but it's interesting because there are certain areas in the world map where it's going to get colder. So many changes just overall in the in the overall scheme of the planet.
 
-[01:57:17] Caller 6 (Roger):  
-Okay, all right,
+[01:57:17] Art Bell:  
+Okay. All right.
 
 [01:57:19] Art Bell:  
 Thank you very much, caller. First time caller line, you're on the air. Hi.
@@ -1439,7 +1439,13 @@ Good morning, Art. Good morning, Lori.
 Good morning.
 
 [02:03:54] Caller 9 (Smoker Dave):  
-It's Smoker Dave in Mesa, Arizona. Mesa. All right. Hello to everybody at work. And real quick, Art, back in one of your previous newsletters from a couple years ago.
+It's Smoker Dave in Mesa, Arizona.
+
+[02:03:57] Art Bell:  
+Mesa. All right.
+
+[02:03:58] Caller 9 (Smoker Dave):  
+Hello to everybody at work. And real quick, Art, back in one of your previous newsletters from a couple years ago.
 
 [02:04:04] Art Bell:  
 Yes.

@@ -331,7 +331,7 @@ I never saw the movie.
 [00:40:21] Art Bell:  
 Oh, you never saw something about it. Really, all right. Well, I will tell you a little more about it after the break, and we'll discuss it. Stay right there. Dr. Barbie Taylor is my guest, and she is in Las Vegas. She'll be back right after the news, as will I.
 
-[00:40:44] Unknown Speaker 1:  
+[00:40:44] Unknown Speaker 1 (recording):  
 This is CBC. Here again, Art Bell.
 
 [00:40:49] Art Bell:  

@@ -1138,7 +1138,13 @@ Well, it is the most rewarding work that I can find to do. Because if I have bee
 That's right. All right, first time caller line. You're on the air with Dannion Brinkley. Good morning.
 
 [01:52:54] Caller 4 (Adam):  
-Good morning, and thank you so much for the work you're doing. Sure. I appreciate your ventilating some of these issues with the sunlight. There is. I'm Adam. I'm from L.A. KABC.
+Good morning, and thank you so much for the work you're doing.
+
+[01:52:57] Art Bell:  
+Sure.
+
+[01:52:58] Caller 4 (Adam):  
+I appreciate your ventilating some of these issues with the sunlight. There is. I'm Adam. I'm from L.A. KABC.
 
 [01:53:06] Art Bell:  
 Yes, sir. Hi, Adam.
@@ -1648,7 +1654,13 @@ Oh yes, and that's the most wondrous part about it. While we were discussing the
 We can indeed, and we better, because there's people waiting. First time caller line, you're on the air with Dannion Brinkley. Hello.
 
 [02:30:14] Caller 8 (Dick):  
-Hi, Art. This is Dick in Houston. Hi, Dick. Dannion?
+Hi, Art. This is Dick in Houston.
+
+[02:30:17] Art Bell:  
+Hi, Dick.
+
+[02:30:17] Caller 8 (Dick):  
+Dannion?
 
 [02:30:17] Dannion Brinkley:  
 Hi, Dick.

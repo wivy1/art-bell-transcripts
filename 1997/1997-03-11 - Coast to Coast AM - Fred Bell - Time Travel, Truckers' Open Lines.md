@@ -1821,7 +1821,13 @@ Last last meeting we had standing room only, and we by the end of the month we'l
 All right, well if you've really got t-shirts, I'm expecting one.
 
 [01:41:02] Caller 9 (Tim):  
-You it's on it's on its way. Actually, there's two on the way. Oh really? Well, I can't forget Ramona.
+You it's on it's on its way. Actually, there's two on the way.
+
+[01:41:05] Art Bell:  
+Oh, really?
+
+[01:41:05] Caller 9 (Tim):  
+Well, I can't forget Ramona.
 
 [01:41:07] Art Bell:  
 Thank you. Oh, I've got a story to tell about Ramona. After, as a matter of fact, I will tell it after this break. This one will blow you away, Tim.
@@ -2021,7 +2027,13 @@ I I really would love to hear more stuff on Steven Gibbs. I've I know you, me, a
 Well, I I also would like to solicit. Thank you. Right now, anybody else who's got a good guest for me on the subject of time travel, I'm definitely stuck on this. I know it's a soft spot right here in the middle of my head. Time travel. I am absolutely fascinated by it, and I really do think it winds into Tesla technology, winds into the technology used during the so-called Philadelphia experiment, and the propulsion technology that so many people talk about. And I know this is going to fly over a lot of heads out there, but I'm telling you, somewhere there is somebody working on a time machine with today's technology, and I am bound and determined to find them. So if you know of a person like that, fax me at area code seven o two seven two seven eight four nine nine, or send me email at art bell at aol dot com, Art Bell at aol dot com. Try and provide a phone number. West of the Rockies, you're on the air.
 
 [02:00:10] Caller 13 (David):  
-Art, yes. This is David Nagura.
+Art?
+
+[02:00:11] Art Bell:  
+Yes.
+
+[02:00:11] Caller 13 (David):  
+This is David Nagura.
 
 [02:00:12] Art Bell:  
 Hello.
@@ -3564,7 +3576,13 @@ Yeah, it was just I experienced exact same thing about the same time here about 
 That's right.
 
 [02:59:00] Caller 49 (Mike):  
-And it was magnificent. Absolutely awesome. I was expecting, you know, trying to look for a star, you know, I mean, and then when I saw it, it's like yeah, it's noticeable.
+And it was magnificent.
+
+[02:59:02] Art Bell:  
+Absolutely awesome.
+
+[02:59:03] Caller 49 (Mike):  
+I was expecting, you know, trying to look for a star, you know, I mean, and then when I saw it, it's like yeah, it's noticeable.
 
 [02:59:11] Art Bell:  
 Oh, it's noticeable, all right. Just like Hale-Bopp, sir, get out and see that Hale-Bopp is not only noticeable; it will bowl you over. First-time caller line, you're on the air.

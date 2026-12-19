@@ -620,7 +620,13 @@ Art.
 Yes, where are you, please? Yes.
 
 [01:37:24] Caller 2:  
-Thank you. I'm in Central New Jersey. Okay. Okay. I'm on WCTC New Brunswick.
+Thank you. I'm in Central New Jersey.
+
+[01:37:26] Art Bell:  
+Okay.
+
+[01:37:27] Caller 2:  
+Okay. I'm on WCTC New Brunswick.
 
 [01:37:31] Art Bell:  
 I, you know, I love those call letters. WCTC. Right. That's coast to coast.
@@ -2295,8 +2301,11 @@ So, anyway, check out the learning channel all week. All right. It's been great 
 [03:13:46] Art Bell:  
 I'll give it a shot. All right. Thanks. Thank you very much for the call. Yeah, I guess it would depend on how close you were to the speed of light. I mean, if you were very close, then your headlight would only shine for a very short amount of distance, and the moment it exceeded the speed of light, it would become infinite, and you would lose track of it. West of the Rockies, you're on the air.
 
+[03:14:10] Art Bell:  
+Hi.
+
 [03:14:11] Caller 35 (Brother Bob):  
-Hi. Hi. This is Brother Bob. All right. Very good show tonight.
+Hi. This is Brother Bob, Art. Very good show tonight.
 
 [03:14:15] Art Bell:  
 Thank you.
@@ -2319,8 +2328,11 @@ Right, but it was beautiful.
 [03:15:01] Art Bell:  
 Yes, and if you'll just wait a couple of weeks, as Hale-Bopp approaches the closest point to the sun, it is definitely possible that Hale-Bopp will begin to brighten. Even though it's a little further away from Earth, it is closer to the source of that which is causing the outgassing, the sun's energy. It may brighten. Wildcard line, you're on the air.
 
+[03:15:26] Art Bell:  
+Hi.
+
 [03:15:27] Caller 36:  
-Hi. Oh, good morning, Mr. Bell.
+Oh, good morning, Mr. Bell.
 
 [03:15:29] Art Bell:  
 Good morning.
