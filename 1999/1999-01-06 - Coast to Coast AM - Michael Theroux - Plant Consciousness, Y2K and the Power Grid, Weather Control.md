@@ -974,7 +974,7 @@ Yes, and what this person proposed was that you set the dates back on your compu
 Yeah, you're right. So that would just it would postpone the problem. But what about embedded chips?
 
 [01:11:44] Michael Theroux:  
-Well, like I said, I've talked to embedded systems designers in Silicon Valley. Several of them. I have received emails from embedded systems designers, and they, you know, basically they're saying, look, if you have any embedded systems problems, bring them to us. We'll fix them. And as of yet, no one has found an embedded systems problem. I've looked at equipment. Now think about this. I was thinking about this earlier. If you have a VCR as an embedded system, and those things they do have a date function in them, so that you can, you know, watch your favorite programs later, record them.
+Well, like I said, I've talked to embedded systems designers in Silicon Valley. Several of them. I have received emails from embedded systems designers, and they, you know, basically they're saying, look, if you have any embedded systems problems, bring them to us. We'll fix them. And as of yet, no one has found an embedded systems problem. I've looked at equipment. Now think about this. I was thinking about this earlier. If you have a VCR that has an embedded system in it, and those things they do have a date function in them, so that you can, you know, watch your favorite programs later, record them.
 
 [01:12:23] Art Bell:  
 Oh yeah! Listen, I'm going to tell you. I got an email from a guy who tried it, and he suggested others don't. It was an older VCR, granted, but he set the date to you know December 31st, 1999. Let it roll over, and his VCR locked up solid. No eject, no play, no anything. I mean, it just flat locked up.

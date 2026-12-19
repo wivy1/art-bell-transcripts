@@ -2325,10 +2325,10 @@ My question is, you got a caller on earlier, and he was talking about my radio w
 No, Greys. Greys. Greys. You know, the Greys.
 
 [02:32:53] Caller 27:  
-No, you need. I'm. What I'm asking you to do is just kind of give me some information about that.
+No, you need. I'm. What I'm asking you to do is just kind of give me some information about that. Very brief summary or something.
 
 [02:32:57] Art Bell:  
-The extra. Brief summary. The extraterrestrials. They call them the Greys, and he went to his minister and he asked about the Greys, and the minister said, "How did you know about that?" And it freaked him out, and it would me too. So I said, "Have your minister call me. I want to talk to that fellow." It's as though he knows all about the Greys, and he wanted to know how this fellow knew. Like it was a big secret in the church, you know. That's interesting. So you follow me now?
+The extra. The extraterrestrials. They call them the Greys, and he went to his minister and he asked about the Greys, and the minister said, "How did you know about that?" And it freaked him out, and it would me too. So I said, "Have your minister call me. I want to talk to that fellow." It's as though he knows all about the Greys, and he wanted to know how this fellow knew. Like it was a big secret in the church, you know. That's interesting. So you follow me now?
 
 [02:33:35] Caller 27:  
 I do follow you now.
