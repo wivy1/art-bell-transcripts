@@ -2173,7 +2173,10 @@ And you hear that during whatever else is going on.
 This recording that you have.
 
 [02:40:41] Art Bell:  
-All right, hold on a moment. All right, she's referring, and I've got what I consider to be the real McCoy here, the real recording of what are called the voices from hell. Now, these were recorded by Siberian scientists who drilled what is the deepest hole that's ever been drilled into the earth. This was a Reuters story, and you can get copies of it and read it for yourself. Lowered microphones into the hole and recorded these seemingly hellish voices, and I will go ahead and play it, and I'm going to listen for what she said. And she said there was a sort of a male over voice, and see if any of you hear it. Here is that recording. You know, it's funny now that you mention it. Especially toward the end part of the recording, I did hear something, and-
+All right, hold on a moment. All right, she's referring, and I've got what I consider to be the real McCoy here, the real recording of what are called the voices from hell. Now, these were recorded by Siberian scientists who drilled what is the deepest hole that's ever been drilled into the earth. This was a Reuters story, and you can get copies of it and read it for yourself. Lowered microphones into the hole and recorded these seemingly hellish voices, and I will go ahead and play it, and I'm going to listen for what she said. And she said there was a sort of a male over voice, and see if any of you hear it. Here is that recording.
+
+[02:41:56] Art Bell:  
+You know, it's funny now that you mention it. Especially toward the end part of the recording, I did hear something, and-
 
 [02:42:13] Caller 26 (Linda):  
 It almost sounds like these, you know, like movies you've seen of, you know, of Satan or a demon or whatever. It has that tone to it, even, you know. But I didn't know if there's any kind of technology the way that could be isolated.
