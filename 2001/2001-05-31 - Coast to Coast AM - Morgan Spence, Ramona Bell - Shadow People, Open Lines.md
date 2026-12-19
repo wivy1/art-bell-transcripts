@@ -143,7 +143,7 @@ But I think it's something that we overlook. Actually, it's different.
 Okay.
 
 [00:29:02] Caller 1:  
-Has something to do with women.
+It has something to do with women.
 
 [00:29:04] Art Bell:  
 Women?
@@ -284,7 +284,7 @@ Okay, because there was subjects I've listened you talk about before from differ
 Yes.
 
 [00:34:34] Caller 3:  
-And I've read a book called Area 51, but this gentleman named Robert Doherty.
+And I've read a book called Area 51 by this gentleman named Robert Doherty.
 
 [00:34:38] Art Bell:  
 Yes.
@@ -392,7 +392,7 @@ I couldn't sleep for two hours. I got up.
 I wouldn't sleep for two days. So apparently, the shadow people have a sense of humor.
 
 [00:38:36] Caller 4 (Ruth):  
-Well, I don't know. You know, the first thing that came into my mind was I know someone is getting close to going on the other side, and I thought, oh gee, I wonder if they've already gone. But I thought I don't believe in stuff like this. But that actually happened, and I called about three people that I'm close to and told them what happened. And they said, oh gee, Louise, maybe that's let's see, what does some people meditate and they say they can transform their spirit to another location or something? And I thought, oh, I don't know, but I don't want to get caught up in that realm.
+Well, I don't know. You know, the first thing that came into my mind was I know someone is getting close to going on the other side, and I thought, oh gee, I wonder if they've already gone. But I thought I don't believe in stuff like this. But that actually happened, and I called about three people that I'm close to and told them what happened. And they said, oh gee, Louise, maybe that's let's see, what is it? Some people meditate and they say they can transform their spirit to another location or something? And I thought, oh, I don't know, but I don't want to get caught up in that realm.
 
 [00:39:09] Art Bell:  
 As in out of body travel.
@@ -794,7 +794,7 @@ Well, I believe they're probably not certain things. First, let me qualify every
 Well, you're talking to a linear audience for the most part. So if you want to talk about spherical logic, you're going to have to explain to us what it is.
 
 [01:10:06] Morgan Spence:  
-All right. Well, spherical logic basically is that instead of following point A to point B to point C, you and then stopping when you think you've got it figured out, you continue on and you go around a 360 degree circle until you get back to your original point of starting, and then you take it from there and go three dimensional with it, and you look at as many other things seriously as you would of this one point. So basically, you know, we have, for example, I've encountered physicians who are convinced that this is sort of a chemical thing in the brain, and because they've been able to reproduce these sorts of phenomenon in the patient by giving them certain chemicals, they've determined that this must be what's really causing this.
+All right. Well, spherical logic basically is that instead of following point A to point B to point C, you and then stopping when you think you've got it figured out, you continue on and you go around a 360 degree circle until you get back to your original point of starting, and then you take it from there and go three dimensional with it, and you look at as many other things as seriously as you would of this one point. So basically, you know, we have, for example, I've encountered physicians who are convinced that this is sort of a chemical thing in the brain, and because they've been able to reproduce these sorts of phenomenon in the patient by giving them certain chemicals, they've determined that this must be what's really causing this.
 
 [01:10:52] Art Bell:  
 DMT, for example.
@@ -896,7 +896,7 @@ I don't think so. I believe maybe some of them could be, but again, I try to sta
 If I read between your voice, you're probably unconvinced there really are even demons, as in the biblical sense.
 
 [01:15:10] Morgan Spence:  
-Well, I don't know. I probably not in a literal sense, but it's been presented through the religious texts.
+Well, I don't know. I probably not in a literal sense that it's been presented through the religious texts.
 
 [01:15:17] Art Bell:  
 Okay.
@@ -1004,7 +1004,7 @@ I've looked at all of them
 All right. There's a great range of things that they have seen. There's obvious commonalities, big time, in what they've seen, but all the way up to what seem to be demons and awful things that you would not really, you know, if you die. I mean, most of us wouldn't would not want to imagine that we would pass into a world with beings sharing the world with beings that looked like that list that we saw there.
 
 [01:23:30] Morgan Spence:  
-Exactly. Well, and I don't know that literally it's heaven and hell, but I do believe that it's possibly your energy vibration and whatever it's aligned with is where you're going to be attracted. What's going to attract your energy and suck it in? You know, you could compare it to a black hole. If you have energy that's sort of nearby one black hole, you're going to get sucked into that one. And if your energy vibrates at a different level, perhaps you might get sucked into a different one. And so it's quite interesting because perhaps it could almost approach resembling heaven and hell, at least in a very general sense, not necessarily in the literal human sense, the fairy tale sense that we've sort of bought into. But certainly I believe that's a possibility. I also believe that these beings for whatever reason are attracted to strong emotion, and I believe another one of your callers said the same thing, that they-
+Exactly. Well, and I don't know that literally it's heaven and hell, but I do believe that it's possibly your energy vibration and whatever it's aligned with is where you're going to be attracted to. What's going to attract your energy and suck it in? You know, you could compare it to a black hole. If you have energy that's sort of nearby one black hole, you're going to get sucked into that one. And if your energy vibrates at a different level, perhaps you might get sucked into a different one. And so it's quite interesting because perhaps it could almost approach resembling heaven and hell, at least in a very general sense, not necessarily in the literal human sense, the fairy tale sense that we've sort of bought into. But certainly I believe that's a possibility. I also believe that these beings for whatever reason are attracted to strong emotion, and I believe another one of your callers said the same thing, that they-
 
 [01:24:25] Art Bell:  
 Actually, many people have said the following, that yes, they're attracted to strong emotion, particularly appearing to feed on fear.
@@ -1358,7 +1358,7 @@ But if there's a vibrational disturbance or some sort of extreme shift in, it co
 Right.
 
 [02:01:55] Morgan Spence:  
-It could throw your energy awareness or soul energy awareness or what have you over to the other parallel universe, even for a split second, and then you might come back. And so I frequently find myself feeling that something has just shifted, and I'm not sure quite what it is, or I have sort of a memory lapse for just a moment, or I might go into a fugue state where I do things and I seem to be aware of them when I'm doing them, but then a few minutes later I have absolutely no memory of it at all. Almost like I've been sort of sleepwalking, and it makes me wonder where did I just go? And we say things like absent-minded professors and whatnot, but it could be possible that when we are firing away, and it would even make sense in the context of people who are extremely intellectual because you're firing away and you've got all these neurotransmitters going, and then suddenly it's an overload, and somehow your energy awareness gets swept over somewhere else. Now I don't, you know, I don't know exactly what might cause some of these occurrences, but I suspect it could have something to do with the fact that doorways open up, and we find ourselves in a different universe without even knowing it.
+It could throw your energy awareness or soul energy awareness or what have you over to the other parallel universe, even for a split second, and then you might come back. And so I frequently find myself feeling that something has just shifted, and I'm not sure quite what it is, or I have sort of a memory lapse for just a moment, or I might go into a fugue state where I do things and I seem to be aware of them when I'm doing them, but then a few minutes later I have absolutely no memory of it at all. Almost like I've been sort of sleepwalking, and it makes me wonder where did I just go? And we say things like absent-minded professors and whatnot, but it could be possible that when we are firing away, and it would even make sense in the context of people who are extremely intellectual because you're firing away and you've got all these neurotransmitters going, and then suddenly it's an overload, and somehow your energy awareness gets sucked over somewhere else. Now I don't, you know, I don't know exactly what might cause some of these occurrences, but I suspect it could have something to do with the fact that doorways open up, and we find ourselves in a different universe without even knowing it.
 
 [02:03:08] Art Bell:  
 Yes, yes, exactly. Now, here's my point: if that's true, then we're like the human watching the fish in its little two dimensional world, and we really don't have a whole lot of control, honestly, over what's happening. Even on a global scale, things could be shifting all the time, manipulated by external forces, and we would have absolutely zero control over it, at least right now.
@@ -1586,7 +1586,7 @@ Well, I see a lot of. Typically, it's difficult to study shadow people, in my ex
 Oh, you bet.
 
 [02:23:06] Morgan Spence:  
-And so they may have problems with some of their technologies, and sometimes they may not always be able to be cloaked. And with to abductions, our perspective is that it's terrifying. And again, as I said earlier in the show, the primitive response seems to be that if it's frightening to me and if I've never experienced it before, it must be evil.
+And so they may have problems with some of their technologies, and sometimes they may not always be able to be cloaked. And with regard to abductions, our perspective is that it's terrifying. And again, as I said earlier in the show, the primitive response seems to be that if it's frightening to me and if I've never experienced it before, it must be evil.
 
 [02:23:29] Art Bell:  
 Yes.
@@ -1721,7 +1721,7 @@ And the question I would have is, could it be that that the reason they were imm
 Got you. I had a college professor the other night saying what they're doing is sexual or reproductive in nature, and so that might have been the next step if she hadn't. Bottom of the hour. We'll be right back.
 
 [02:34:32] Art Bell:  
-Good morning. We're talking about shadow people and time and the nature of time and all kinds of related stuff. But basically about shadow people. And by the way, she's got a brand new website up. They're writing a book called Shadow Beings: Reality Unveiled. I say they. Of course, that would be my guest, Dr. Morgan Spence, and Dr. C. A. Reed, her partner in. Don't want to say crime. It's not a crime to write a book. It's a good thing about shadow beings. They've got a website up too, and we've got a link to it on my website. Check it out. It's a brand new website. We'll ask about it in a moment. For now, where you are. There is more to come.
+Good morning. We're talking about shadow people and time and the nature of time and all kinds of related stuff. But basically about shadow people. And by the way, she's got a brand new website up. They're writing a book called Shadow Beings: Reality Unveiled. I say they. Of course, that would be my guest, Dr. Morgan Spence, and Dr. C. A. Reed, her partner in... I don't want to say crime. It's not a crime to write a book. It's a good thing about shadow beings. They've got a website up too, and we've got a link to it on my website. Check it out. It's a brand new website. We'll ask about it in a moment. For now, where you are. There is more to come.
 
 Back into the night we go with my guest, Dr. Morgan Spence, and welcome back, Doctor.
 
