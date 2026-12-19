@@ -458,13 +458,13 @@ Listening to you on WPRO.
 Right.
 
 [00:39:33] Caller 10 (Blaine):  
-This is kind of a personal question to ask you. Not too personal, I hope. You can tell me to bug off if it is.
+I have kind of a personal question to ask you. Not too personal, I hope. You can tell me to bug off if it is.
 
 [00:39:39] Art Bell:  
 Okay.
 
 [00:39:40] Caller 10 (Blaine):  
-Been listening to you for a long time, and I remember actually back in.
+I've been listening to you for a long time, and I remember actually back in.
 
 [00:39:44] Art Bell:  
 Ah, bug off!
@@ -2248,7 +2248,7 @@ How you doing?
 Okay.
 
 [02:17:55] Caller 13 (Dan):  
-Yeah, nice talk to you, Art. Got a great show, Benjamin.
+Yeah, nice talk to you, Art. You've got a great show. Benjamin?
 
 [02:18:01] Benjamin Baruch:  
 Yes.

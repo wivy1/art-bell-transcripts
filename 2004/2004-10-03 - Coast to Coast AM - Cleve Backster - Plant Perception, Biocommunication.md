@@ -2249,10 +2249,10 @@ That's right. You got to lay the law down.
 Do you honestly believe that? I mean, that
 
 [02:35:30] Cleve Backster:  
-I do, because it's not your words; it's the imagery that helps you formulate your words. And even though you may speak them out loud, the plant is picking up the imagery and thinking
+I do, because it's not your words; it's the imagery that helps you formulate your words. And even though you may speak them out loud, the plant is picking up the imagery.
 
 [02:35:42] Art Bell:  
-Of itself in a trash can.
+Thinking of itself in a trash can.
 
 [02:35:43] Cleve Backster:  
 Yeah, I've had a number of people give me examples of that.

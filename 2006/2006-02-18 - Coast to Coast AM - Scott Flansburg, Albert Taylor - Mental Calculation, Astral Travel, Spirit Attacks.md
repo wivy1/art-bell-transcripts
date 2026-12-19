@@ -1846,7 +1846,7 @@ You haven't, Art.
 No.
 
 [01:52:21] Albert Taylor:  
-Ten years, Art.
+It's been ten years, Art.
 
 [01:52:22] Art Bell:  
 No, I haven't changed. I find those beginning things truly terrifying, and I yank myself out of them every single time.
