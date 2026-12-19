@@ -1531,7 +1531,10 @@ That's an amazing stat. All right, thank you very much. Hold it right there. We'
 Coming to you from geosynchronous orbit at the speed of light. This is Dark Matter with Art Bell. To call Art, please light up the lines at 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:30:05] Art Bell:  
-Well, you certainly have lit up the lines; they're blazing, and so we're going to get right back to it. Matthew Alper is my guest. His book is one that you're going to want to check out if you're not afraid to be challenged. Then I would say The God Part of the Brain is for you, Matthew. Where is your book available now?
+Well, you certainly have lit up the lines; they're blazing, and so we're going to get right back to it. Matthew Alper is my guest. His book is one that you're going to want to check out. If you're not afraid to be challenged, then I would say The God Part of the Brain is for you.
+
+[02:30:23] Art Bell:  
+Matthew, where is your book available now?
 
 [02:30:27] Matthew Alper:  
 Any Barnes & Noble, and that counts for around the world. Going into Russian this week, actually.

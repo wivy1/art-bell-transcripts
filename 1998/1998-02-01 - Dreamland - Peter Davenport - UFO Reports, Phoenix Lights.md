@@ -420,20 +420,116 @@ Okay. Okay. Thank
 [00:30:00] Art Bell:  
 By now he's wondering what's going on.
 
-[00:30:04] Michigan Tape (recording):  
-Central Charlie two one sending one down. Thanks for all the traffic, Captain. Already.
+[00:30:04] Unknown Speaker 5 (recording):  
+Central Charlie two one sending one down.
+
+[00:30:07] Unknown Speaker 4 (recording):  
+Thanks for all the traffic, Captain. Already.
 
 [00:30:17] Art Bell:  
 Now listen very carefully.
 
-[00:30:21] Michigan Tape (recording):  
-911\. I call that's not a really emergency. We just called them off the field. They're out there making airplanes. Yeah, we've got a car on the way over there. Let's see, right now. I got a couple other calls. Really, I see them too. We're out of it now. I mean, they're just kind of hanging there. They came up as a group and they kind of split. I bet some kind of hot ring you. Yeah, yeah, buddy.
+[00:30:20] Unknown Speaker 4 (recording):  
+911.
+
+[00:30:21] Unknown Speaker 6 (recording):  
+You guys busy?
+
+[00:30:23] Unknown Speaker 4 (recording):  
+A little bit.
+
+[00:30:24] Unknown Speaker 6 (recording):  
+This call's not really an emergency. We just called them off the field. They're out there. They ain't airplanes.
+
+[00:30:30] Unknown Speaker 4 (recording):  
+Yeah, we've got a car on the way over there. Let's see, right now. I got a couple other calls.
+
+[00:30:36] Unknown Speaker 6 (recording):  
+Really, I see them too.
+
+[00:30:39] Unknown Speaker 4 (recording):  
+Where are they now?
+
+[00:30:40] Unknown Speaker 6 (recording):  
+I mean, they're just kind of hanging there. They came up as a group and they kind of split. I bet some kind of hot air balloon. Yeah, yeah, buddy.
 
 [00:30:58] Art Bell:  
 By now the 911 fellow wants to know what's going on. He's about to make a call.
 
-[00:31:20] Michigan Tape (recording):  
-Under the trench? Yeah, this is an emergency, so feel free to cut me off if something comes in. And I feel kind of silly calling my son and sister that I call. Any Air Force airplanes or helicopters flying around in Allegan or Ottawa County tonight? There was that report South Stratford Way in that area of lights, and they're checking it out. Stratford Way. Now where would that be? We're right on Ottawa on the county line. Yeah, it's down in that area, Holland City. Right down, right Holland City. Okay, because we saw them heading southeast of the county line of Ottawa County. Right on the county line over in the engine. Yeah, we've got them checking it out. They say it's something to do with radio towers down in the area. It has something to do with what? Radio towers down in the area. They're in the air. Why don't you tell them what Now was that a real high hill? Mhm. Right on the county line there. It was like at a 45 degree angle to the ground. Uh huh. There's like probably four or five lights, and they were all flashing right in a row from the top all the way down to the bottom. Uh huh. And it was sitting there for a while, and then it leveled off, and then it moved southeast. It was up in the air quite a bit. Okay. Yeah, we've got an officer down in the area checking on it right now. Okay. Okay. Yep. Took off real fast. Okay. Yeah, we'll let them know. All right. Okay. Thank you. Bye bye.
+[00:31:20] Unknown Speaker 4 (recording):  
+Central Dispatch.
+
+[00:31:22] Unknown Speaker 7 (recording):  
+Yeah, this is a non-emergency, so feel free to cut me off if something comes in. And I feel kind of silly calling, but my son insisted that I call. Any Air Force airplanes or helicopters flying around in Allegan or Ottawa County tonight?
+
+[00:31:35] Unknown Speaker 4 (recording):  
+There was that report South Stratford Way in that area of lights, and they're checking it out.
+
+[00:31:40] Unknown Speaker 7 (recording):  
+Stratford Way?
+
+[00:31:41] Unknown Speaker 4 (recording):  
+Yep.
+
+[00:31:42] Unknown Speaker 7 (recording):  
+Now where would that be? We're right on Ottawa on the county line.
+
+[00:31:45] Unknown Speaker 4 (recording):  
+Yeah, it's down in that area, Holland City.
+
+[00:31:48] Unknown Speaker 7 (recording):  
+Pardon?
+
+[00:31:49] Unknown Speaker 4 (recording):  
+Right down, right Holland City.
+
+[00:31:51] Unknown Speaker 7 (recording):  
+Okay, because we saw them heading southeast of the county line of Ottawa County. Right on the county line over in the engine.
+
+[00:32:00] Unknown Speaker 4 (recording):  
+Yeah, we've got them checking it out. They say it's something to do with radio towers down in the area.
+
+[00:32:06] Unknown Speaker 7 (recording):  
+It has something to do with what?
+
+[00:32:08] Unknown Speaker 4 (recording):  
+Radio towers down in the area. They're in the air.
+
+[00:32:12] Unknown Speaker 7 (recording):  
+Why don't you tell them what you saw?
+
+[00:32:15] Unknown Speaker 8 (recording):  
+Okay, that was at a real high hill.
+
+[00:32:17] Unknown Speaker 4 (recording):  
+Mhm.
+
+[00:32:18] Unknown Speaker 8 (recording):  
+Right on the county line there. It was like at a 45 degree angle to the ground.
+
+[00:32:23] Unknown Speaker 4 (recording):  
+Uh huh.
+
+[00:32:24] Unknown Speaker 8 (recording):  
+There's like probably four or five lights, and they were all flashing right in a row from the top all the way down to the bottom.
+
+[00:32:29] Unknown Speaker 4 (recording):  
+Uh huh.
+
+[00:32:30] Unknown Speaker 8 (recording):  
+And it was sitting there for a while, and then it leveled off, and then it moved southeast. It was up in the air quite a bit.
+
+[00:32:37] Unknown Speaker 4 (recording):  
+Okay. Yeah, we've got an officer down in the area checking on it right now.
+
+[00:32:40] Unknown Speaker 8 (recording):  
+Okay. Okay. Yep. Took off real fast.
+
+[00:32:44] Unknown Speaker 4 (recording):  
+Okay. Yeah, we'll let them know.
+
+[00:32:45] Unknown Speaker 8 (recording):  
+All right. Okay. Thank you. Bye bye.
 
 [00:32:47] Art Bell:  
 All right. By now, the 911 dispatcher is getting very, very curious about what's going on. And again, he's about to start to try to make calls to figure out what is going on, and now that's what you're going to hear. He's now dialing up what he thinks is the weather service. All right, so he decides that that is not a good number, and so he's going to call a number where he can reach a human being. That's what you're listening to. 911 dispatcher. Here we go.
@@ -474,37 +570,37 @@ I wonder if that's our southwest from 16th and Ashokan area. Yeah. Yeah, he says
 [00:50:04] Art Bell:  
 All right. Now you've got a situation where the man at the National Weather Center doesn't believe that he's been talking to the people at the 911 service.
 
-[00:50:13] Unknown Speaker 5 (recording):  
+[00:50:13] Unknown Speaker 9 (recording):  
 Kent County have reached an automated attendant. Our offices are currently closed.
 
 [00:50:20] Art Bell:  
 That was attempt number one. Now, listen,
 
-[00:50:22] Unknown Speaker 6 (recording):  
+[00:50:22] Unknown Speaker 10 (recording):  
 Captain. Dispatch.
 
 [00:50:24] Jack Bushong (recording):  
 Yeah, this is the National Weather Service in Muskegon. I was going to make sure that the person who called me was really a sheriff, not a county, not a ho.
 
-[00:50:33] Unknown Speaker 6 (recording):  
+[00:50:33] Unknown Speaker 10 (recording):  
 He was one of our dispatchers.
 
 [00:50:34] Jack Bushong (recording):  
 Oh, okay. Calling about the.
 
-[00:50:36] Unknown Speaker 6 (recording):  
+[00:50:36] Unknown Speaker 10 (recording):  
 We've been chasing them all over down that way.
 
 [00:50:38] Jack Bushong (recording):  
 Pardon?
 
-[00:50:39] Unknown Speaker 6 (recording):  
+[00:50:39] Unknown Speaker 10 (recording):  
 We've been chasing lights down all over down that way.
 
 [00:50:42] Jack Bushong (recording):  
 So, so what really is going on?
 
-[00:50:45] Unknown Speaker 6 (recording):  
+[00:50:45] Unknown Speaker 10 (recording):  
 No, no, I still got a car out in the area. Can you hold on for a second?
 
 [00:50:48] Art Bell:  
@@ -607,25 +703,25 @@ Okay.
 [01:09:44] Peter Davenport (recording):  
 What'd you see?
 
-[01:09:45] Unknown Speaker 7 (recording):  
+[01:09:45] Unknown Speaker 11 (recording):  
 Well, we were between layers of clouds. There was a layer at about 3,500 feet, which pops and put any lights from any city. We went through Cleveland and Detroit. You couldn't see anything. We were in the clear at 16,000 feet. There was another layer, I'd say, about 20,000 feet above us. You couldn't see the moon. So we were definitely. You couldn't see any light. Nothing else. I'd say now Cleveland would have this better than I would. I'd reckon we were about ninety miles out of Saginaw, Michigan, and out of nowhere, it just appeared this big, bright white light right in front of us.
 
 [01:10:35] Peter Davenport (recording):  
 Uh huh.
 
-[01:10:35] Unknown Speaker 7 (recording):  
+[01:10:35] Unknown Speaker 11 (recording):  
 And you know, I was concerned that it was going to hit us. You know, I just figured it was another airplane, and we just all of a sudden turned its lights, and there it was. It was airborne because we asked for lower because I mean, this was at the same altitude as we were, so I wanted to get lower. So we started to go lower.
 
 [01:10:56] Peter Davenport (recording):  
 Uh huh.
 
-[01:10:57] Unknown Speaker 7 (recording):  
+[01:10:57] Unknown Speaker 11 (recording):  
 I descended through 9,500 feet, and I was looking at it, and it was above us. Cleveland was trying to get an altitude and location report, and I said, I believe something on the tape said I said it was about 10,000 feet, and I said I will guarantee you it is airborne.
 
 [01:11:13] Peter Davenport (recording):  
 Mm hmm.
 
-[01:11:14] Unknown Speaker 7 (recording):  
+[01:11:14] Unknown Speaker 11 (recording):  
 Well, we were cleared down to 4,000 feet at that time, and I started to level off, and I looked up and it was right in our window again. And when it would jump, it was a matter of less than a second. It was over there, but you could see like a I don't know flash. I don't it just a little trail of the path it took. That you know, if it was just myself and my first officer that saw it, to be honest with you, I probably wouldn't have said nothing. I told I probably would have told him to keep his mouth shut because I'm not getting into all this stuff. But other aircraft saw it at the same time. Like there was a Northwest commuter that saw and another fighter plane was a softball, and then around it, like the ring of. And the first officer I was flying with, we couldn't even depict the color. It was just fluorescent swirl of bright light, bright different light. It wasn't like a red or green, nothing.
 
 [01:12:29] Art Bell:  
@@ -721,13 +817,13 @@ Why don't I play a short one? A lot of people think that these UFOs do not appea
 [01:21:42] Art Bell:  
 All right.
 
-[01:21:43] Unknown Speaker 8 (recording):  
+[01:21:43] Unknown Speaker 12 (recording):  
 Okay, sure. I was on my roof with my telescope, looking at the moon, and I was just gazing up in the sky. And there was an airplane that was kind of crossing the moon, and of course I was just staring at it. And right across where the airplane was flying, of course the airplane was at a higher altitude than this object. And I'm staring in the sky, and it was this huge-looking, almost boomerang-looking shaped object with about I would say 50 to 70 lights.
 
 [01:22:14] Peter Davenport (recording):  
 Uh-huh.
 
-[01:22:14] Unknown Speaker 8 (recording):  
+[01:22:14] Unknown Speaker 12 (recording):  
 And they were dull lights. They were about maybe orange, yellow, but very dull, almost like a rust color. And they weren't flashing, and it was just kind of going, moving very slow across the sky. And it was going towards, I would say, maybe not east. Well, well, I would say east. It was just kind of moving really slow, and then it kind of went over this golf course that was just built around my area, and it's a really well, very illuminated golf course. And when it got to the lights, it just kind of disappeared. I couldn't see the lights anymore.
 
 [01:22:49] Peter Davenport:  
@@ -795,73 +891,73 @@ All right.
 [01:29:14] Peter Davenport (recording):  
 What happened?
 
-[01:29:16] Unknown Speaker 9 (recording):  
+[01:29:16] Unknown Speaker 13 (recording):  
 Well. Okay. Best I can describe it. I was driving my van east on route. I wrote it all down.
 
 [01:29:26] Peter Davenport (recording):  
 Mhm.
 
-[01:29:26] Unknown Speaker 9 (recording):  
+[01:29:26] Unknown Speaker 13 (recording):  
 I was driving my van east on route 313 in Bedminster Township, Pennsylvania.
 
 [01:29:32] Peter Davenport (recording):  
 Mhm. Where is that roughly, east or west?
 
-[01:29:35] Unknown Speaker 9 (recording):  
+[01:29:35] Unknown Speaker 13 (recording):  
 It's south southeast Pennsylvania. Okay. Doyle. It's near Doylestown, Pennsylvania. Okay. And it was approximately 2:30 a.m.
 
 [01:29:45] Peter Davenport (recording):  
 Yeah.
 
-[01:29:46] Unknown Speaker 9 (recording):  
+[01:29:46] Unknown Speaker 13 (recording):  
 First thing I saw was three shooting stars. One right after the other. They were very very bright.
 
 [01:29:53] Peter Davenport (recording):  
 Mhm.
 
-[01:29:53] Unknown Speaker 9 (recording):  
+[01:29:53] Unknown Speaker 13 (recording):  
 Like the brightest I'd seen.
 
 [01:29:55] Peter Davenport (recording):  
 Mhm.
 
-[01:29:56] Unknown Speaker 9 (recording):  
+[01:29:56] Unknown Speaker 13 (recording):  
 They were right in front of me. They were off in the sky in the distance. So I just thought, cool, you know, shooting stars. Yeah. Didn't think a whole lot of it.
 
 [01:30:03] Peter Davenport (recording):  
 Mm-hmm.
 
-[01:30:06] Unknown Speaker 9 (recording):  
+[01:30:06] Unknown Speaker 13 (recording):  
 I was driving down the road. A couple, it was like two or three minutes after that, they were bluish green in color. I was driving my truck. When all of a sudden the engine of my truck turned off. Mm-hmm. The lights went out in my truck. I was going down a hill, a steep hill. Mm-hmm. And the truck stopped. Mm-hmm. It stopped kind of abruptly, but my body wasn't thrown forward into the windshield or anything. I, everything just stopped. Mm-hmm. I don't know how else to describe this except I felt something move through my truck.
 
 [01:30:46] Peter Davenport (recording):  
 Really?
 
-[01:30:46] Unknown Speaker 9 (recording):  
+[01:30:46] Unknown Speaker 13 (recording):  
 You ever go to a rock and roll concert?
 
 [01:30:50] Peter Davenport (recording):  
 Years ago, yes.
 
-[01:30:51] Unknown Speaker 9 (recording):  
+[01:30:51] Unknown Speaker 13 (recording):  
 Okay. You ever see one of these laser beams that shoot out across the?
 
 [01:30:57] Peter Davenport (recording):  
 Oh yeah, sure.
 
-[01:30:59] Unknown Speaker 9 (recording):  
+[01:30:59] Unknown Speaker 13 (recording):  
 Okay. It kind of it felt like that, but only it wasn't something. I may seem a little hysterical right now. Sorry.
 
 [01:31:07] Peter Davenport (recording):  
 I'm sure I know they're upsetting. It can be upsetting experiences.
 
-[01:31:11] Unknown Speaker 9 (recording):  
+[01:31:11] Unknown Speaker 13 (recording):  
 Well, what freaks me out was after that happened, after I felt something pass through the truck and move my body, I reached up and I turned my ignition key and nothing of it. Didn't break. It didn't anything. The truck was on me, and all it was stopped up. Then I felt this thing that I can only describe that way. There's no color to it. It just that's the only way I can describe it. And I couldn't move my hand. I went to turn the key, and I couldn't move my hand. I wasn't scared or anything at the time. I was perfectly calm.
 
 [01:31:56] Peter Davenport (recording):  
 Yeah.
 
-[01:31:58] Unknown Speaker 9 (recording):  
+[01:31:58] Unknown Speaker 13 (recording):  
 I don't know. I guess maybe I was in shock or something.
 
 [01:32:03] Peter Davenport:  
