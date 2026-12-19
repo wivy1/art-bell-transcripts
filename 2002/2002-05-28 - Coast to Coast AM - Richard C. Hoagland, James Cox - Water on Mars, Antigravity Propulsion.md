@@ -191,7 +191,13 @@ Well, the short answer is no. Let me tell you why.
 Okay.
 
 [00:05:59] Richard C. Hoagland:  
-The conventional model says you have nine planets, right? That they accreted more or less from this lenticular, lens-shaped, pie plate-shaped cloud, right? Gravitationally collected, so you have these little nine balls of spinning stuff called planets orbiting a star called the Sun.
+The conventional model says you have nine planets, right?
+
+[00:06:02] Art Bell:  
+Mm-hmm.
+
+[00:06:03] Richard C. Hoagland:  
+That they accreted more or less from this lenticular, lens-shaped, pie plate-shaped cloud, right? Gravitationally collected, so you have these little nine balls of spinning stuff called planets orbiting a star called the Sun.
 
 [00:06:16] Art Bell:  
 Right.
@@ -230,7 +236,13 @@ Yes,
 You would obviously get warmer and warmer soil as you go closer and closer to the core, and at some modest depth, you know, a mile or two, you may have enough temperature geothermal heat coming up to melt the ice, so it would be liquid water, and they're basically speculating that there would be there they might be microbes in those underground pools, but that's again arm waving, because you've got to explain the distribution of water under the current conditions.
 
 [00:08:05] Art Bell:  
-Under the current conditions, right? But again, this is looking back to how it all happened in their model. Yeah, in their model, if you just look ahead to what it means. For example, doesn't this mean a lot of people will want to know this? That a flight to Mars, a manned flight to Mars, is now not only possible but probably inevitable if this water is real and they say it is now. So, isn't it inevitable we're going to go to Mars?
+Under the current conditions, right? But again, this is looking back to how it all happened.
+
+[00:08:11] Richard C. Hoagland:  
+In their model.
+
+[00:08:11] Art Bell:  
+Yeah, in their model, if you just look ahead to what it means. For example, doesn't this mean a lot of people will want to know this? That a flight to Mars, a manned flight to Mars, is now not only possible but probably inevitable if this water is real and they say it is now. So, isn't it inevitable we're going to go to Mars?
 
 [00:08:37] Richard C. Hoagland:  
 It's inevitable, and it's a hundred times cheaper tonight than it was last night.
@@ -341,13 +353,19 @@ So they are flatly, I think, all those people all around town, except of course 
 Yes,
 
 [00:14:21] Richard C. Hoagland:  
-They talk about this as now spurring discussion of a manned Mars mission. Of course, they could care less what George does or does not want, but the guys at NASA so want a manned Mars mission that they're downplaying this so that nobody like us will sit on the radio and speculate about this as a next announcement.
+They talk about this as now spurring discussion of a manned Mars mission.
+
+[00:14:25] Art Bell:  
+Of course.
+
+[00:14:26] Richard C. Hoagland:  
+They could care less what George does or does not want, but the guys at NASA so want a manned Mars mission that they're downplaying this so that nobody like us will sit on the radio and speculate about this as a next announcement.
 
 [00:14:38] Art Bell:  
 Well, they knew we would.
 
 [00:14:39] Richard C. Hoagland:  
-I would hope they would. By now, let me review one thing. I had a communique during the break from somebody who wanted me to explain why Mars pre catastrophe was such a wonderful benign place and what happened to it.
+I would hope they would by now. Let me review one thing. I had a communique during the break from somebody who wanted me to explain why Mars pre catastrophe was such a wonderful benign place and what happened to it.
 
 [00:14:54] Art Bell:  
 Okay.
@@ -367,8 +385,11 @@ Richard, two months ago there was this big story saying Mars was melting.
 [00:15:36] Richard C. Hoagland:  
 Yes.
 
-[00:15:37] Art Bell:  
-How can it melt even now? Well, if it does now, there are some pretty serious implications. I was going to say the property
+[00:15:37] Richard C. Hoagland:  
+How can it melt even now?
+
+[00:15:41] Art Bell:  
+Well, if it does now, there are some pretty serious implications. I was going to say the property
 
 [00:15:46] Richard C. Hoagland:  
 Will become a premium.
@@ -407,7 +428,7 @@ I do, but you know,
 But you were right. I have no problem. When someone's dead right, they're right.
 
 [00:16:23] Richard C. Hoagland:  
-Crucial in science are to when you're right to be acknowledged that you're right, because the only way you get to keep doing things science is to write. If you're wrong too many times, nobody will ever listen to you. They won't read your papers, and they won't take you seriously, and they won't look at the stuff that you're pointing at. Now it's obvious that the honest guys at NASA are looking at this image, showing the concentration of blue at the equator,
+It's crucial in science when you're right to be acknowledged that you're right, because the only way you get to keep doing things in science is to write. If you're wrong too many times, nobody will ever listen to you. They won't read your papers, and they won't take you seriously, and they won't look at the stuff that you're pointing at. Now it's obvious that the honest guys at NASA are looking at this image, showing the concentration of blue at the equator,
 
 [00:16:47] Art Bell:  
 Yeah,
@@ -503,7 +524,7 @@ And what we see are a series of basins, catchments, with these incredibly regula
 That is what it looks like,
 
 [00:20:39] Richard C. Hoagland:  
-And knocked down all the skyscrapers. The foundations would all accumulate the sediments, and the LA Basin for a while would be a flat mud sea all the way up to the San Gabriel Mountains. Right.
+And knocked down all the skyscrapers. The foundations would all accumulate the sediments, and then the LA Basin for a while would be a flat mud sea all the way up to the San Gabriel Mountains, right?
 
 [00:20:50] Art Bell:  
 Right.
@@ -635,7 +656,7 @@ With multiple layers.
 All right. So it would be, but it would be a pretty big concern.
 
 [00:28:04] Richard C. Hoagland:  
-Obvious that we must be concerned. But that's the glass half empty. The glass half full is if what we're looking at is real, and there's no doubt now that it is. Mars has got to have been flourishing with life.
+It's obvious that we must be concerned. But that's the glass half empty. The glass half full is if what we're looking at is real, and there's no doubt now that it is. Mars has got to have been flourishing with life.
 
 [00:28:18] Art Bell:  
 Yes.
@@ -1985,7 +2006,7 @@ Patent application.
 Yeah, I can't even give you a plug for it if you're not.
 
 [01:44:17] James Cox:  
-What I'm doing is selling the back issues are available.
+What I'm doing is selling the back issues that are available.
 
 [01:44:20] Art Bell:  
 Oh, you have back issues like
@@ -2129,10 +2150,13 @@ Oh sure.
 And how does your landlord handle it?
 
 [01:49:29] James Cox:  
-They know I'm a good tenant and I'm very respectful of my neighbors. So there's really hasn't been any problem. No problem. Yeah. Okay.
+They know I'm a good tenant and I'm very respectful of my neighbors. So there's really hasn't been any problem. No problem. Yeah.
+
+[01:49:38] Art Bell:  
+Okay.
 
 [01:49:39] Art Bell:  
-And the man below uses even then no problem.
+And the man below you, even then, no problem?
 
 [01:49:43] James Cox:  
 The only problem is at night. He needs to you know get his sleep. But during the day it's you know people turn their radios up and are allowed to make a little bit of noise. But basically at night you know after nine o'clock when people want to get their sleep you have to.

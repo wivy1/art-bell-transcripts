@@ -400,11 +400,15 @@ Well, you know it's interesting because we you know we've been working you know 
 [01:19:13] Art Bell:  
 All right, Larry, hold it right there. These segments just disappear like the coastline in Louisiana and several other states. My God, it's running fast. Larry Schweiger is my guest. He's the chief executive officer of the National Wildlife Federation. From Manila in the Philippines, other side of the world, I'm Art Bell.
 
+[01:19:35] Art Bell:  
 Good morning from the other side of the world. It's a pretty rough topic we're on tonight. Incidentally, little breaking news I'm getting where there's been a 7.1 earthquake somewhere near the Solomon Islands, and we are getting a lot of earthquakes, folks. A lot of and we're getting quite a few eruptions of volcanoes. The Taal Volcano north of us here is in a severe warning stage, and so just all over the world, we're getting all sorts of things that are happening that are not good: earthquakes, extensive flooding, and in the middle of this, we're dealing with America's worst oil spill by a gigantic margin.
 
 There was one other, by the way, even worse, called the Ixtoc I, and we'll get to that. And that was also, I believe, in the Gulf, and so there may be some lessons from it, or not. I don't know, but something is going on with Mother Earth. You don't have to be a rocket scientist or a geologist to know that something unusual is going on all around us right now. A kind of a, if you'll excuse the phrase, a kind of a quickening in everything.
 
-We'll get back to my guest Larry Schweiger, Chief Executive Officer of the National Wildlife Federation, in a moment. Welcome back, Larry.
+We'll get back to my guest Larry Schweiger, Chief Executive Officer of the National Wildlife Federation, in a moment.
+
+[01:21:03] Art Bell:  
+Welcome back, Larry.
 
 [01:21:05] Larry Schweiger:  
 Thank you.
@@ -433,7 +437,7 @@ Yeah. So you know, we're really talking about, and I should also say that our mi
 That's right. Well, of course, it also could be the precursor to a war. I mean, wars are fought when people begin to get hungry, when people begin to get displaced and don't have land. Wars have been fought over water, and future wars certainly will be. All kinds of things will begin to happen. Well, no, correct that. They're already happening. These things are already occurring. We're in the middle of it right now, and one has to wonder where it becomes too late to turn back. Does it? You know, a lot of scientists have talked about that-that there could be a kind of a trigger point where the melting produces more melting, which produces more melting, more sunlight absorption, and so forth and so on. And there could be a trigger point where there's no going back. Do you subscribe to that?
 
 [01:25:53] Larry Schweiger:  
-I would subscribe to the notion that when you have these patterns that we're seeing, for example, we're melting out the Arctic ice, and you know, scientists are now predicting that within a few years that we'll have a complete melt out of the Arctic in late summer season, so called the summer nadir, and if that happens, you know we've taken a reflector the size of continental United States minus Arizona, and this the surface would bounce light back into space from the reflection on ice, and we've turned it into a energy absorbing sea. We're about 80% or 90% of the total energy coming in is absorbed by the water, and so you've taken a giant reflector and turned it into an absorber, and so that's what I mean by natural feedbacks, and those feedbacks then start to spill over, and we're seeing that already spill over to the nearby countryside where they warm up the tundra, which has enormous quantities of carbon, both in terms of the ability to produce carbon dioxide and also methane, and we're seeing that start to thaw out and warm up and decompose and give off its own carbon dioxide and its own methane.
+I would subscribe to the notion that when you have these patterns that we're seeing, for example, we're melting out the Arctic ice, and you know, scientists are now predicting that within a few years that we'll have a complete melt out of the Arctic in late summer season, so called the summer nadir, and if that happens, you know we've taken a reflector the size of continental United States minus Arizona, and this the surface would bounce light back into space from the reflection on ice, and we've turned it into a energy absorbing sea where about 80% or 90% of the total energy coming in is absorbed by the water, and so you've taken a giant reflector and turned it into an absorber, and so that's what I mean by natural feedbacks, and those feedbacks then start to spill over, and we're seeing that already spill over to the nearby countryside where they warm up the tundra, which has enormous quantities of carbon, both in terms of the ability to produce carbon dioxide and also methane, and we're seeing that start to thaw out and warm up and decompose and give off its own carbon dioxide and its own methane.
 
 And we're also seeing boreal forests that used to get so cold in the winter time that it froze out insects. They're now not freezing out the insects, and we're seeing explosions of insect populations, particularly bark beetles, and they are killing the boreal forest, which add further to the carbon equation. So humans are the primary source of the carbon problem, but they are by our actions we're leading to these feedbacks, and at some point you cross a threshold where the feedbacks are so severe that they will, in fact, cause grave consequences to the planet.
 
@@ -459,7 +463,7 @@ Okay, so looking back a million years, Larry, you're saying that in cycles over 
 [01:32:06] Larry Schweiger:  
 Actually, yeah, we actually have good ice records going back 800,000 years that show the pattern that I just described and the scientists have estimated that we have not seen the levels that we're currently seeing for probably about a million years. But you know, clearly we know in the last 800,000 years from the ice record, we know that we've not been anywhere near this, and it's been you know we're about 100 parts per million above what we've previously seen.
 
-And you know, we also know that the you know the Earth in the ancient time was actually much warmer than is today. But we also know that the Earth was very different. It was inhabited by cold-blooded animals and had a lot of ferns and other you know vegetative species that handle low light conditions. And you know, as you heat up the Earth, you put more moisture in the sky, and you lower the amount of over time. You will lower the amount of sunlight entering the system, and that ultimately will be the stabilizer that occurs. But unfortunately, the planet will be enveloped in a cloud when that happens. So it's not
+And you know, we also know that the you know the Earth in the ancient time was actually much warmer than it is today. But we also know that the Earth was very different. It was inhabited by cold-blooded animals and had a lot of ferns and other you know vegetative species that handle low light conditions. And you know, as you heat up the Earth, you put more moisture in the sky, and you lower the amount of over time. You will lower the amount of sunlight entering the system, and that ultimately will be the stabilizer that occurs. But unfortunately, the planet will be enveloped in a cloud when that happens. So it's not
 
 [01:33:20] Art Bell:  
 Well, if you go back to the time you just talked about, when the levels were that high, if humans had been on the Earth, how would they have fared?
@@ -485,7 +489,7 @@ Have they since been vindicated?
 [01:36:49] Larry Schweiger:  
 And they have been, and you know, both from a British panel of scientists as well as a panel of independent scientists who looked at Dr. Michael Mann's work at Penn State University, and these studies have been vindicated. The scientists have been cleared of scientific wrongdoing, and the science remains intact. And sadly, that story has not been told, you know, the way it needs to be.
 
-Every time we discover something in science, particularly environmental science, the scientist involved becomes the target of you know huge pressure. When Rachel Carson proved that DDT was damaging bird reproduction, they attacked Rachel Carson, and she responded by asking who speaks and why. But nonetheless, she became a victim of their attacks. When Doctor Herbert Needleman proved lead was interfering with children's mental development, he was attacked. They filed an academic complaint against him. He was later proven to be right, but nonetheless, Herb and had a had to spend a great deal of his own money defending himself before an academic attack from those who were being affected.
+Every time we discover something in science, particularly environmental science, the scientists involved becomes the target of you know huge pressure. When Rachel Carson proved that DDT was damaging bird reproduction, they attacked Rachel Carson, and she responded by asking who speaks and why. But nonetheless, she became a victim of their attacks. When Doctor Herbert Needleman proved that lead was interfering with children's mental development, he was attacked. They filed an academic complaint against him. He was later proven to be right, but nonetheless, Herb and had a had to spend a great deal of his own money defending himself before an academic attack from those who were being affected.
 
 [01:38:20] Art Bell:  
 So have we caught? Have we caught the people who broke in?
@@ -595,6 +599,7 @@ Indeed. All right, stay right where you are, Larry. And when we come back, we wi
 [01:59:05] Art Bell:  
 Good morning, all. Here I am. Larry Schweiger is my guest. He's the chief executive officer of the National Wildlife Federation. This is your opportunity to ask him questions. I've certainly monopolized the first part of the show with him. So many questions, and now it's your turn. So that's what we're going to do when we get back, which we will in a moment.
 
+[01:59:32] Art Bell:  
 By the way, as always, I'd love to hear from you. Feel free to email me. I answer all those that I'm able to. I'm Art Bell, A-R-T-B-E-double-L at mindspring.com. That's M-I-N-D-S-P-R-I-N-G dot com. `artbell@mindspring.com`. All right, Larry, if you're ready, we're going to go to the phones and-
 
 [01:59:56] Larry Schweiger:  
@@ -629,6 +634,7 @@ But I think the larger climate change phenomenons that we're seeing, particularl
 [02:03:57] Art Bell:  
 I just maybe I'm wrong. I you know when I was younger, I was Republican myself. Many years, a decade, more than a decade ago, I became a libertarian, and then the environmental mess, I guess, moved me a little further. And I just politically, I'm still a libertarian, very much so. But I see this. My God, I see this as something that is threatening our existence, and to not pay attention to that, to not begin to actually do something is just beyond everything I know and can imagine.
 
+[02:04:36] Art Bell:  
 Anyway, wild card line. I hope wild card line, you're on the air. Good morning,
 
 [02:04:42] Caller 2 (Cornelius):  
@@ -644,11 +650,12 @@ Hello.
 Hello.
 
 [02:05:50] Caller 3:  
-Oh, okay. Yeah. Hi, Art. Hey, Larry. I've well a bit of a comment and a question for each of you. One was I'm sure you've probably heard about electricity, wireless electricity, like you know how it converts electricity into a magnetic wave and everything. And yeah, well, anyway, I think if we like use a form of taxation and actually supply free electricity to the entire world, we could well end our dependence on oil for one thing. And on top of that, we could actually I think if we boost the magnetic field of the Earth enough, we might be able to stop the charged particles and electromagnetic radiation coming from the sun from destroying our own electrical infrastructure.
+Oh, okay. Yeah. Hi, Art. Hey, Larry. I have a bit of a comment and a question for each of you. One was I'm sure you've probably heard about electricity, wireless electricity, like you know how it converts electricity into a magnetic wave and everything. And yeah, well, anyway, I think if we like use a form of taxation and actually supply free electricity to the entire world, we could well end our dependence on oil for one thing. And on top of that, we could actually I think if we boost the magnetic field of the Earth enough, we might be able to stop the charged particles and electromagnetic radiation coming from the sun from destroying our own electrical infrastructure.
 
 [02:06:36] Art Bell:  
 Well, I don't know how we provide free electricity to everybody. I don't have a clue how we do that. Nothing in life is free, and that includes solar panels, wind generation, ocean wave generation, hydroelectric, all of it. Nothing is free. So I don't know about providing free stuff to everybody, but beginning to move into the in all of those directions is something that, ladies and gentlemen, if we don't do, I mean, that's about it for us. That's how I feel these days.
 
+[02:07:08] Art Bell:  
 Good morning. You're on the air. I think that'd be first-time caller line.
 
 [02:07:15] Caller 4:  
@@ -751,7 +758,7 @@ And in light of what we're dealing with now, this horrible disaster-I mean, we a
 
 And my God, the poor people down there have lost their livelihoods. I mean, we're talking to millions of people. I mean, we think the Wall Street disaster in 2008 and 2009 was horrible. Wait until this happens. I mean, we learned many years ago that whenever there's a big hit on the economy, it takes anywhere from nine to 12 months before it actually trickles down throughout the rest of the economy and affects all Americans.
 
-And my question to your distinguished guest, I would like to ask, in fact, plead with you, Larry. Please, you are in a very unique position in history, quite literally, where you have the ear of a very distinguished former Vice President in the United States, who has a lot of integrity and character, and who has been on the forefront of defending the environment as well as promoting the development alternate fuels. I would like to ask you, respectfully, sir, when you visit with your friend this weekend, will you please ask him, plead with him, on behalf of the American public, to shift his platform and to put focus and effort and pressure on the current administration to literally develop immediately, put together the equivalent of a Manhattan Project to start developing alternate forms of energy to get us off of oil, to get us away from the dangers that we're facing now. And Art, it's been a pleasure. I appreciate and respect you tremendously. We love you, and we wish you well.
+And my question to your distinguished guest, I would like to ask, in fact, plead with you, Larry. Please, you are in a very unique position in history, quite literally, where you have the ear of a very distinguished former Vice President of the United States, who has a lot of integrity and character, and who has been in the forefront of defending the environment as well as promoting the development of alternate fuels. I would like to ask you, respectfully, sir, when you visit with your friend this weekend, will you please ask him, plead with him, on behalf of the American public, to shift his platform and to put focus and effort and pressure on the current administration to literally develop immediately, put together the equivalent of a Manhattan Project to start developing alternate forms of energy to get us off of oil, to get us away from the dangers that we're facing now. And Art, it's been a pleasure. I appreciate and respect you tremendously. We love you, and we wish you well.
 
 [02:23:47] Art Bell:  
 Okay, my friend, and if you would like to tackle that one, Larry, please proceed.
@@ -762,6 +769,7 @@ Well, let me say that Al Gore about two years ago gave a very powerful speech in
 [02:24:58] Art Bell:  
 If our president doesn't do this soon, it's going to be too late. His political capital is rapidly evaporating, and new presidents, particularly with the kind of problems this president has, with our economy and now the oil spill, he's just not going to be able to have the political oomph to get it done if it's not done very, very quickly. So I don't know, it saddens me.
 
+[02:25:25] Art Bell:  
 Let's go to I guess it would be east of the Rockies or west of the Rockies. I'm not sure they're not marked here. You're on the air. Good morning. Hello.
 
 [02:25:34] Caller 8:  
@@ -846,9 +854,10 @@ You know, I had actually thought the same thing. Very good call. In other words,
 Well, those are really good points. I think, particularly going back to the original point, which is that we're allowing people to do things that are very, very dangerous, and you know we need to have good plans in place before we do that and understand the full implications. And that's why this decision by this local judge, who incidentally owns stock in eight oil companies, to go back to drilling offshore is just so appalling. Because he's basically saying, "Turn your headlights off and continue to drive down the highway," and that's irrational. And you know, I think the president and the administration have been trying to be prudent here. And when you've got a judge telling you not to be prudent, it's really, really troubling.
 
 [02:36:52] Art Bell:  
-It is. It is absolutely amazing to me as well when something of this magnitude happens that you don't stop for whatever period of time is required to figure out what in the hell went wrong so it doesn't happen again. I'm aware there are other wells, deeper wells, in fact, than the one that blew up and is giving us a problem right now. And so, yes, of course, you pause, Larry.
+It is. It is absolutely amazing to me as well when something of this magnitude happens that you don't stop for whatever period of time is required to figure out what in the hell went wrong so it doesn't happen again. I'm aware there are other wells, deeper wells, in fact, than the one that blew up and is giving us a problem right now. And so, yes, of course, you pause.
 
-It has been my pleasure, believe me, to have you on the air with us tonight. The time is all gone. The program's over, and that's it.
+[02:37:14] Art Bell:  
+Larry, it has been my pleasure, believe me, to have you on the air with us tonight. The time is all gone. The program's over, and that's it.
 
 [02:37:23] Larry Schweiger:  
 Well, thank you.
