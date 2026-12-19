@@ -44,7 +44,10 @@ Okay, you know, in the past, it's kind of been a a little war of words on differ
 Well, let me stop you right there. Before we get into this specific incident, I would like to know what is your relationship generally with the rest of the city council and the mayor. In other words, is there some political animosity that preceded this?
 
 [00:07:48] Frances Emma Barwood:  
-It's kind of been things that have happened, you know, over the last five and a half years. I am not afraid to ask questions, and I've been told on numerous occasions that it would be better off if I just kept my mouth shut and didn't ask questions. And but there's a lot of things that you know I I find if it's things that the city did that I don't feel is right. I'll ask the question as to you know, is it constitutional, or you know, do we feel that we are fighting our citizens, you know, stuff like that, and because of that, you know, there's been a little friction.
+It's kind of been things that have happened, you know, over the last five and a half years. I am not afraid to ask questions, and I've been told on numerous occasions that it would be better off if I just kept my mouth shut and didn't ask questions.
+
+[00:08:07] Frances Emma Barwood:  
+And but there's a lot of things that you know I I find if it's things that the city did that I don't feel is right. I'll ask the question as to you know, is it constitutional, or you know, do we feel that we are fighting our citizens, you know, stuff like that, and because of that, you know, there's been a little friction.
 
 [00:08:30] Art Bell:  
 A little friction.

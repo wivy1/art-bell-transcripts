@@ -1726,6 +1726,7 @@ Got you. I had a college professor the other night saying what they're doing is 
 [02:34:32] Art Bell:  
 Good morning. We're talking about shadow people and time and the nature of time and all kinds of related stuff. But basically about shadow people. And by the way, she's got a brand new website up. They're writing a book called Shadow Beings: Reality Unveiled. I say they. Of course, that would be my guest, Dr. Morgan Spence, and Dr. C. A. Reed, her partner in... I don't want to say crime. It's not a crime to write a book. It's a good thing about shadow beings. They've got a website up too, and we've got a link to it on my website. Check it out. It's a brand new website. We'll ask about it in a moment. For now, where you are. There is more to come.
 
+[02:35:27] Art Bell:  
 Back into the night we go with my guest, Dr. Morgan Spence, and welcome back, Doctor.
 
 [02:35:52] Morgan Spence:  
