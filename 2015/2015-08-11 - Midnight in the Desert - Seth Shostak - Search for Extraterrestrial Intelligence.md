@@ -80,7 +80,13 @@ Well, yeah. I mean, I don't know what you mean by small. If you don't have an or
 Okay, I made a poor choice. Pluto.
 
 [00:11:24] Seth Shostak:  
-Well, Pluto. Well, Pluto. Actually, we can see things on Pluto that are you know I don't know the size of a football field, something like that, and that's pretty good given the fact that the cameras that made those photos, which were aboard the New Horizons spacecraft, they had one shot. You know that that spacecraft didn't land on Pluto, obviously, but it didn't even go into orbit around Pluto, which would give you you know weeks, months, maybe years to make these photos. It just sailed right by at a speed that you know it was by the whole planet in a few minutes. It didn't take very long, so you get that one shot. It's sort of like you're in your car and you see something interesting there on the sidewalk as you're going down the street. You grab your camera and you take a couple of pictures, and that's all you get. So it's really amazing that they've got these incredibly detailed photos of Pluto.
+Well, Pluto.
+
+[00:11:25] Art Bell:  
+Pluto.
+
+[00:11:26] Seth Shostak:  
+Well, Pluto. Actually, we can see things on Pluto that are you know I don't know the size of a football field, something like that, and that's pretty good given the fact that the cameras that made those photos, which were aboard the New Horizons spacecraft, they had one shot. You know that that spacecraft didn't land on Pluto, obviously, but it didn't even go into orbit around Pluto, which would give you you know weeks, months, maybe years to make these photos. It just sailed right by at a speed that you know it was by the whole planet in a few minutes. It didn't take very long, so you get that one shot. It's sort of like you're in your car and you see something interesting there on the sidewalk as you're going down the street. You grab your camera and you take a couple of pictures, and that's all you get. So it's really amazing that they've got these incredibly detailed photos of Pluto.
 
 [00:12:16] Art Bell:  
 All right, it is, but telescopes don't see a whole lot, right?
@@ -152,7 +158,7 @@ It has. Well, the computer. Yeah, a lot of this is indeed, as you suggest, it's 
 I know it's depressing.
 
 [00:18:08] Seth Shostak:  
-Right? It's depressing, but it's good for the Silicon Valley. So they'll sell you a new laptop, a new computer, whatever it is. The same is true for SETI. Every couple of years, the equipment gets so much better that the search becomes faster. So I think that's what keeps me interested.
+Right? It's depressing, but it's good for the Silicon Valley. So they'll sell you a new laptop, a new computer, whatever it is. The same is true for SETI. Every couple of years, the equipment gets so much better that the search becomes faster. So I think that that's what keeps me interested.
 
 [00:18:23] Art Bell:  
 All right, we well actually, not everybody knows about the Wow signal. Let's go over that incredible event that occurred to SETI. You had what you called the Wow signal, which is?
@@ -304,7 +310,7 @@ We weren't even hearing it. It was just numbers on a screen.
 Okay, modulation is the intelligence that would be included in the carrier?
 
 [00:31:33] Seth Shostak:  
-Exactly. So it was a radio signal without any message, if you will. But only because if there was a message, you know, would take a different kind of equipment to find that. It turns out it's much harder to find the message than it is just to find the on-the-air sign, if you will.
+Exactly. So it was a radio signal without any message, if you will. But only because if there was a message, you know, it would take a different kind of equipment to find that. It turns out it's much harder to find the message than it is just to find the on-the-air sign, if you will.
 
 [00:31:47] Art Bell:  
 Okay. So then, to sum up, other than that great excitement, and of course the Wow signal, which you kind of dismissed, there's been nothing in all these years in all these planetary systems we pointed at nothing.
@@ -721,7 +727,7 @@ Well, what do you mean? So what? Well, they would come. They would they would wi
 They could be very powerful. But again, we all we did was pick up their signal. They didn't know that we did that. And the other thing is the fact that it's old information. In this case, your example there, Art, 1,000 years old. So what? I read Julius Caesar in high school. That information was 2,000 years old. It was still interesting to read, and Julius Caesar wasn't going to attack me for it, and I didn't have to worry about the fact that if I talked back to him, he was now more advanced, anything like that. So what? I mean, the fundamental point is that if you pick up a signal, yes, it's old. It might only be 10 or 20 or 50 or 100 or 500 years old. It might be 1,000 years old. A million is much much farther than any of us ever have looked.
 
 [00:56:40] Art Bell:  
-Let's stay in the middle, but 500 years. My God, Seth, think of us if you can even try and imagine us 500 years from now.
+Let's stay in the middle, but 500. 500 years. My God, Seth, think of us if you can even try and imagine us 500 years from now.
 
 [00:56:51] Seth Shostak:  
 Yeah,
@@ -730,7 +736,7 @@ Yeah,
 No, that's scary.
 
 [00:56:52] Seth Shostak:  
-Well, I hope we have the cure for death, Art, but yes, okay, but there's an advantage to all this too, and Mario may been going in this direction. That if you hear from a society that's very much more advanced than we are, right? I mean, maybe you hear from them just when they're at the same level that we are, but it's more likely they're more advanced because they really need those powerful transmitters for us to hear them. Then maybe they can teach us something, and the fact that they're not there anymore, or their society has moved on to who knows what, you know. Well, that's just the way it is. But it might still be very interesting to hear from them, even though you're reading newspapers, if you will, from last week or last month or ten years ago. But if it's the only newspaper you get, it's still interesting to read it.
+Well, I hope we have the cure for death, Art, but yes, okay, but there's an advantage to all this too, and Mario may have been going in this direction. That if you hear from a society that's very much more advanced than we are, right? I mean, maybe you hear from them just when they're at the same level that we are, but it's more likely they're more advanced because they really need those powerful transmitters for us to hear them. Then maybe they can teach us something, and the fact that they're not there anymore, or their society has moved on to who knows what, you know. Well, that's just the way it is. But it might still be very interesting to hear from them, even though you're reading newspapers, if you will, from last week or last month or ten years ago. But if it's the only newspaper you get, it's still interesting to read it.
 
 [00:57:38] Art Bell:  
 It would be interesting. I certainly agree with you, but it also could be catastrophic. That thought in mind, Walnut Creek, you're on the air with Seth. It's Midnight. Hi.
@@ -760,7 +766,7 @@ Yeah, yeah.
 Maybe you just weren't moving quick enough.
 
 [00:59:28] Caller 2:  
-No, I know I'm lazy. I just.
+No, I know I'm lazy. I just... I just.
 
 [00:59:36] Art Bell:  
 There are subatomic things moving really slowly, and so slowly you can't see them, or so tiny. Yeah. Yeah.
@@ -769,7 +775,13 @@ There are subatomic things moving really slowly, and so slowly you can't see the
 Okay.
 
 [00:59:43] Art Bell:  
-I've never heard anybody. Thank you. I've never heard anybody ask that question. So, just based on that alone, you should win something. I don't know what, but you should win something. Let's see. We have to take a quick break, so why don't I go ahead and do that? Seth, welcome back on.
+I've never heard anybody. Thank you. I've never heard anybody ask that question. So, just based on that alone, you should win something. I don't know what, but you should win something.
+
+[00:59:56] Art Bell:  
+Let's see. We have to take a quick break, so why don't I go ahead and do that?
+
+[01:00:04] Art Bell:  
+Seth, welcome back on.
 
 [01:00:06] Seth Shostak:  
 Thanks, Art.
@@ -805,7 +817,10 @@ Come on! I need an answer here.
 Well, the answer is yes. The answer is yes. You know, look. You know, I could make excuses and so forth and so on, but the facts are we would do that. And there's a lot of historical precedent for naming telescopes after the guy who writes the check.
 
 [01:01:04] Art Bell:  
-Yeah, he really likes stuff named after him. So there you have it. Let's go where to? I don't know. Wilmington, North Carolina. Hi, it's midnight. You're on with Seth.
+Yeah, he really likes stuff named after him. So there you have it.
+
+[01:01:09] Art Bell:  
+Let's go where to? I don't know. Wilmington, North Carolina. Hi, it's midnight. You're on with Seth.
 
 [01:01:17] Caller 3 (Gabrielle):  
 Hi, Art. Thank you for taking my call. This is Gabrielle, Eastern Paranormal, and I sent you a message through the wormhole. What I would like to ask your guest is Frank Sumption. He was the developer of the first ghost boxes that we had, and now we have the shack hacks and ghost boxes, and people are making them. We're getting voices coming through them, claiming that they're interdimensional beings.
@@ -1088,7 +1103,10 @@ Yes.
 Yes. You know that's the hard part.
 
 [01:20:39] Art Bell:  
-It's impossible, Seth. It's just not mathematically possible. But I guarantee you, it happened. All right, James. James on Skype. You're on with Seth. It's midnight. Go.
+It's impossible, Seth. It's just not mathematically possible. But I guarantee you, it happened.
+
+[01:20:45] Art Bell:  
+All right, James. James on Skype. You're on with Seth. It's midnight. Go.
 
 [01:20:50] Caller 7 (James):  
 Yes, sir. Art, how are you doing tonight?
@@ -1139,7 +1157,7 @@ Well, maybe NASA doesn't want you to see oil drops.
 Well, maybe not. But there are a lot of us who looked at something like that, and frankly, it really did look like they were coming up out of the atmosphere.
 
 [01:23:21] Seth Shostak:  
-Well, it does. But that's a common problem, actually, in the whole UFO realm, that people will say, you know, well, it was moving at thousands of miles an hour, and it was this far away, and that kind of thing. And you know, if you're going to say that, you need some way to gauge that. You can't just say because that's what it seemed like to you that it was moving very fast, because you know you can only tell how fast it's moving if you know either well, you need to know how far away it is. You need to know how far away it is, and if it's something in the night sky, it's pretty hard to tell how far away it is. You know, it might be 100 miles up, and it might be 1,000 miles up, and it might be 10 feet up, and you know, it might look.
+Well, it does. It does. But that's a common problem, actually, in the whole UFO realm, that people will say, you know, well, it was moving at thousands of miles an hour, and it was this far away, and that kind of thing. And you know, if you're going to say that, you need some way to gauge that. You can't just say because that's what it seemed like to you that it was moving very fast, because you know you can only tell how fast it's moving if you know either well, you need to know how far away it is. You need to know how far away it is, and if it's something in the night sky, it's pretty hard to tell how far away it is. You know, it might be 100 miles up, and it might be 1,000 miles up, and it might be 10 feet up, and you know, it might look.
 
 [01:23:58] Art Bell:  
 You think it's just a drop of oil, huh?
@@ -1484,7 +1502,7 @@ Yeah. Well, I don't lie to the New York Times, so it wasn't Frank Rothschild, wh
 I have no idea. I just picked a name.
 
 [01:43:02] Seth Shostak:  
-Okay. Well, it was Bill Broad. Actually, he still writes for the New York Times, and he, yeah, yeah, I mean, I actually met the guy, and he said, "So what about that signal you're following?" That's what he said. That was his first sentence, and I said, "Well, we are following a signal, but you know, we're trying to check it out, and I'll know more in three hours. Can you wait three hours?" He says, "I'll call you back in three hours." And in three hours, we had tracked it down. It was a European Solar Research satellite, and the you know the telemetry, the signals coming back from that satellite with the data that was necessary for that satellite happened to be on the same frequencies we were looking, and it was in the right part of the sky, and all that. So there was little doubt that's what it was.
+Okay. Well, it was Bill Broad. Actually, he still writes for the New York Times, and he, yeah, yeah, I mean, I actually met the guy, and he said, "So what about that signal you're following?" That's what he said. That was his first sentence, and I said, "Well, we are following a signal, but you know, we're trying to check it out, and I'll know more in three hours. Can you wait three hours?" He says, "I'll call you back in three hours." And in three hours, we had tracked it down. It was a European Solar Research satellite, and the you know the telemetry, the signals coming back from that satellite with the data that was necessary for that satellite happened to be on the same frequencies we were looking, and it was in the right part of the sky, and all that. So there was little doubt that that's what it was.
 
 [01:43:42] Art Bell:  
 So you flatly deny that you would have to, you know, if the big thing came in, you'd have to notify the government before whoever from the New York Times.
@@ -1637,7 +1655,7 @@ Well, we have looked into fractal antennas. In fact, a guy by the name of Nathan
 High gain, low noise, you know,
 
 [01:52:52] Seth Shostak:  
-Yeah, it might be broadband, that kind of thing. Those are things that you might look at. We're building some new feeds, some new receivers, if you will, that are able to tune the radio dial all the way from 1 gigahertz to 15 gigahertz. Thanks to a gentleman down in San Diego, who's given the money for that.
+Yeah, it might. It might be broadband, that kind of thing. Those are things that you might look at. We're building some new feeds, some new receivers, if you will, that are able to tune the radio dial all the way from 1 gigahertz to 15 gigahertz. Thanks to a gentleman down in San Diego, who's given the money for that.
 
 [01:53:09] Art Bell:  
 Very exciting.
@@ -1783,7 +1801,7 @@ Oh, it's kind of crazy. I can email you, so I'll get to that. Okay. But for Seth
 Mostly airplanes, right?
 
 [02:06:10] Caller 15 (Twala):  
-I mean, four five years, like stuff out of the ordinary. That's very quiet. You would say it's probably at about 2,000 to 4,000 feet. And I don't know if Seth is familiar with different types of formations or anything of that sort, because one time I've seen a bundle that was in a trapezoid shape. And what they did was they stayed in a formation, very quiet. And once they were probably about 15 miles up, out of sight, they all came together, bundled, swirled really fast, and just shot in every direction.
+I mean, four or five years, like stuff out of the ordinary. That's very quiet. You would say it's probably at about 2,000 to 4,000 feet. And I don't know if Seth is familiar with different types of formations or anything of that sort, because one time I've seen a bundle that was in a trapezoid shape. And what they did was they stayed in a formation, very quiet. And once they were probably about 15 miles up, out of sight, they all came together, bundled, swirled really fast, and just shot in every direction.
 
 [02:06:54] Art Bell:  
 Caller, you're not. This is you're not preaching to the choir here at all because Seth doesn't believe that they're here. So, no matter what you say, it's really not going to matter. He's searching for signals out there and is absolutely convinced they have not yet come here.
