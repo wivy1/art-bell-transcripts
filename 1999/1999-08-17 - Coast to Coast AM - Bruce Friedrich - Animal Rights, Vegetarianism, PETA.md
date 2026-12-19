@@ -1579,7 +1579,7 @@ That's true. You know, in all of medical history, no one with a cholesterol leve
 Oh, I know. He's really hot.
 
 [01:40:57] Bruce Friedrich:  
-Yes, there's a couple of really good quotes here.
+He has a couple of really good quotes here.
 
 [01:41:00] Art Bell:  
 All right, well, that's one, I guess, huh? That you say nobody with a cholesterol level of under 123 has ever had a heart attack.
