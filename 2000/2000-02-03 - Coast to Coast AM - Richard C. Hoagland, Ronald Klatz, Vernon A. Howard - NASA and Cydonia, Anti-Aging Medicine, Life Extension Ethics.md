@@ -2451,10 +2451,10 @@ We do it all the time. I have patients who are on this program who are in their 
 All right, listen. This program is ending. We're flat out of time. So, a final word.
 
 [03:22:34] Ronald Klatz:  
-Give that last number again, or could you give that number again so people can call?
+Give that last number again, or could you give that number again so people can call? Of course, for that free twenty-five dollar package, huh?
 
-[03:22:37] Art Bell:  
-Of course, for that free twenty-five dollar package, huh? 1-877-477-9577. And, uh, Dr. Howard, any final words?
+[03:22:40] Art Bell:  
+1-877-477-9577. And, uh, Dr. Howard, any final words?
 
 [03:22:49] Vernon A. Howard:  
 I would like to thank you both very much for making this both a pleasurable as well as an adventurous time.
