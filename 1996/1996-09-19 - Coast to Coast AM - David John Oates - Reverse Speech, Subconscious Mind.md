@@ -1987,8 +1987,11 @@ I'm just curious to know what came out when that baby said, "What's that?" To ab
 [02:06:23] Art Bell:  
 Okay, you've got it a little wrong. If you listen on the air, I'll repeat it for you. These were infants, and I believe it was a seven-month-old, his seven-month-old child, and because he is very interested in reverse speech, he was running around the house. He had twin girls, and recording, you know, baby babble, baby babble, and he was holding this tape recorder in front of his baby's pretty little baby face, and she uttered some baby babble, but reversed, reversed, it clearly was, "What's that?" In a child's voice, "What's that?" You know, obviously referring to the tape recorder being held in front of the child's face. It stood your hair right up on end. I guarantee. I really don't know what to tell you, except that of course our program is new in Canada, and they're sort of you know trying it out on you all to see how you like it, and so if you like it, why, call them up and tell them, "It sure would be nice if you would carry more of the program." If you hate it, call up and say, "Get that crazy man off our airwaves." West of the Rockies, you're on the air.
 
-[02:07:43] Caller 9 (Dennis):  
-Hi, Art.
+[02:07:43] Art Bell:  
+Hi.
+
+[02:07:44] Caller 9 (Dennis):  
+Art?
 
 [02:07:45] Art Bell:  
 Yes, sir.

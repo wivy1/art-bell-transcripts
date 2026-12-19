@@ -530,7 +530,7 @@ Perhaps not. Perhaps not, Richard. But if this material leads to an understandin
 [01:06:08] Richard C. Hoagland:  
 Well, let me let me let me beg to differ with you.
 
-[01:06:10] Unknown Speaker 2:  
+[01:06:10] Unknown Speaker 1:  
 You may not.
 
 [01:06:12] Richard C. Hoagland:  
@@ -548,7 +548,7 @@ Well, it is-it is a very liberal interpretation indeed to imagine that our creat
 [01:08:14] Richard C. Hoagland:  
 But art! You're buying the wisdom and the folklore and the stuff that's going on out there. No,
 
-[01:08:19] Unknown Speaker 3:  
+[01:08:19] Unknown Speaker 2:  
 No,
 
 [01:08:19] Richard C. Hoagland:  
@@ -820,7 +820,7 @@ A lot of
 [01:36:58] Richard C. Hoagland:  
 Richard folks. Yes, there are.
 
-[01:36:59] Unknown Speaker 1:  
+[01:36:59] Unknown Speaker 3:  
 Yes,
 
 [01:36:59] Richard C. Hoagland:  
@@ -1235,8 +1235,11 @@ I certainly will.
 [01:59:46] Richard C. Hoagland:  
 Steve is an artist and a cartoonist, and he did the most hysterical parody of our presentations at the Cape Art. You have to fax the copy to Art Bell.
 
+[01:59:55] Art Bell:  
+All right.
+
 [01:59:55] Caller 10 (Steve):  
-All right. Okay. Thank you. I'm sure you feel fine tonight, Richard, but I'd like to give you a stroke. And I'm sure I don't speak for me. I'd like to make a comment first that I believe that you know Dana's spirit reflects how a lot of friends of mine and myself were pulled in about three years ago to all of this data, and how we all discovered how one data point connects to another. Now, with me, it was you know I went to Stan McDaniel, Horace Crater, Hancock, Erjavec, and I've been working with you know Richard for a little while. And the more one absorbs and follows up and spreads the word about how how all of this data that you know Richard and his colleagues speaks of, we see how it converges, and the more one is pulled into the inevitability and the truth of taking back what's ours, it's just really very profound. And we're in a position to redefine the history of our planet. And all of this knowledge has the capacity to transform all of us in a very positive way, if it's acknowledged. So why should we be afraid? That is a in you know my opinion. There's a fine line between anger and fear.
+Okay. Thank you. I'm sure you feel fine tonight, Richard, but I'd like to give you a stroke. And I'm sure I don't speak for me. I'd like to make a comment first that I believe that you know Dana's spirit reflects how a lot of friends of mine and myself were pulled in about three years ago to all of this data, and how we all discovered how one data point connects to another. Now, with me, it was you know I went to Stan McDaniel, Horace Crater, Hancock, Erjavec, and I've been working with you know Richard for a little while. And the more one absorbs and follows up and spreads the word about how how all of this data that you know Richard and his colleagues speaks of, we see how it converges, and the more one is pulled into the inevitability and the truth of taking back what's ours, it's just really very profound. And we're in a position to redefine the history of our planet. And all of this knowledge has the capacity to transform all of us in a very positive way, if it's acknowledged. So why should we be afraid? That is a in you know my opinion. There's a fine line between anger and fear.
 
 [02:01:17] Art Bell:  
 Yes there is. Yes there is. And one generally generates the other. Thank you, my friend Richard. Hold tight. We'll be right back. You're listening to the CBC Radio Network. I'm Art Bell. And then we'll go into the stretch run here in just
@@ -1338,22 +1341,58 @@ Mighty men, men of renown. Ask yourself who these giants were.
 Well, that's what I'm saying. I'm saying that all you said tonight goes right along with what the Bible says. says, but hasn't contradicted it.
 
 [02:09:01] Richard C. Hoagland:  
-See, in fact, I think the Bible is a lot more astonishing and amazing than most people believe because they've been listening to ministers as opposed to really, really getting into what the words are saying. And that's a very good point. Also, one of the other things I have for you on your video about the moon and the structure that was found on one of the moon photographs that led you to discover that there might have been hexagonal structures on the moon. Yes. Have you done any more research on that, and have you found out any more information? Bob Fiertek, one of the architects, has, and in this new video series, we're going to probably produce two or three videos from the filming we've been doing in the last couple of three months, starting with the press conference back in March. All that will be laid out with 3D computer graphics. There's some astonishing things to show you. because I was using the tetrahedral geometry, and I'm thinking about getting the Wallace patent for an anti-gravity device. And if I get it working, or I'll send you one. All right. And you can hook it up to your geo.
+See, in fact, I think the Bible is a lot more astonishing and amazing than most people believe because they've been listening to ministers as opposed to really, really getting into what the words are saying.
 
-[02:09:54] Unknown Speaker 6:  
-I'll look forward to that. It'll be a beta test for
+[02:09:10] Caller 13 (Chris):  
+And that's a very good point. Also, one of the other things I have for you on your video about the moon and the structure that was found on one of the moon photographs that led you to discover that there might have been hexagonal structures on the moon.
+
+[02:09:24] Richard C. Hoagland:  
+Yes.
+
+[02:09:25] Caller 13 (Chris):  
+Have you done any more research on that, and have you found out any more information?
+
+[02:09:28] Richard C. Hoagland:  
+Bob Fiertek, one of the architects, has, and in this new video series, we're going to probably produce two or three videos from the filming we've been doing in the last couple of three months, starting with the press conference back in March. All that will be laid out with 3D computer graphics. There's some astonishing things to show you.
+
+[02:09:45] Caller 13 (Chris):  
+Because I was using the tetrahedral geometry, and I'm thinking about getting the Wallace patent for an anti-gravity device. And if I get it working, or I'll send you one.
+
+[02:09:53] Richard C. Hoagland:  
+All right.
+
+[02:09:53] Caller 13 (Chris):  
+And you can hook it up to your geo.
+
+[02:09:54] Art Bell:  
+I'll look forward to that.
+
+[02:09:56] Caller 13 (Chris):  
+It'll be a beta test for you.
 
 [02:09:57] Art Bell:  
-You. I want to just be able to float to Las Vegas. You know, I'm not even floating that mountain anymore, except in the air.
+I want to just be able to float to Las Vegas. You know, I'm not even floating that mountain anymore, except in the air.
 
 [02:10:02] Caller 13 (Chris):  
 Well, I don't blame it.
 
 [02:10:02] Art Bell:  
-All right. Thank you very much for that. All have a good one. Take care, Richard. We've done
+All right. Thank you very much for that. All-
 
-[02:10:07] Art Bell:  
-It again. We've done it again. We've done it again. Oh my God! That means I can't answer Sandy Mendoza in Washington about Arthur Clarke. Remember the question about Arthur Clarke?
+[02:10:05] Caller 13 (Chris):  
+Have a good one.
+
+[02:10:06] Art Bell:  
+Take care. Richard, we've done it again.
+
+[02:10:07] Richard C. Hoagland:  
+We've done it again.
+
+[02:10:09] Art Bell:  
+We've done it again.
+
+[02:10:10] Richard C. Hoagland:  
+Oh my God! That means I can't answer Sandy Mendoza in Washington about Arthur Clarke. Remember the question about Arthur Clarke?
 
 [02:10:15] Art Bell:  
 I absolutely do. And if if you can do it quickly, do it. Is Arthur C. Clarke a Mason?

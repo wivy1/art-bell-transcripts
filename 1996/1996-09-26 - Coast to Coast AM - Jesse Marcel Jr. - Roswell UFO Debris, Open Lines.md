@@ -1088,7 +1088,13 @@ Okay, I sure do appreciate it.
 Okay, take care. When you go to a bookstore, generally you've got to have something to go on. You can't say a book about this is something that happened in the Gulf War. You've got to have the author's name or the title of the book. First time caller line, you're on the air. Hi.
 
 [01:11:52] Caller 6 (Rick):  
-Art Bell. Yes. How's it going? My name's Rick in Arvada.
+Art Bell?
+
+[01:11:53] Art Bell:  
+Yes.
+
+[01:11:53] Caller 6 (Rick):  
+How's it going? My name's Rick in Arvada.
 
 [01:11:55] Art Bell:  
 Hello.
@@ -1291,7 +1297,7 @@ Jennifer, thank you.
 [01:18:01] Caller 9 (Nathan):  
 Yeah, Jennifer, thank you.
 
-[01:18:04] Unknown Speaker 6:  
+[01:18:04] Caller 9 (Nathan):  
 Okay.
 
 [01:18:05] Art Bell:  
@@ -1615,7 +1621,7 @@ Lot of questions that Eddie, Eddie, Eddie, Eddie, slow up, sorry. You said he wa
 [01:35:36] Caller 12 (Eddie):  
 Yes, he was convincing.
 
-[01:35:37] Unknown Speaker 7:  
+[01:35:37] Unknown Speaker 6:  
 No,
 
 [01:35:37] Art Bell:  
@@ -1660,7 +1666,7 @@ I'm doing.
 [01:36:41] Caller 13 (Tim):  
 I have a question for you.
 
-[01:36:42] Unknown Speaker 8:  
+[01:36:42] Unknown Speaker 7:  
 Okay.
 
 [01:36:42] Caller 13 (Tim):  
@@ -1669,7 +1675,7 @@ If you're if you're driving along and somebody tails you in the car. What do you
 [01:36:53] Art Bell:  
 If I'm in a car and somebody is tailgating me, is that what you're asking?
 
-[01:36:56] Unknown Speaker 9:  
+[01:36:56] Unknown Speaker 8:  
 Right,
 
 [01:36:56] Caller 13 (Tim):  
@@ -1687,7 +1693,7 @@ It is a strange question. I
 [01:37:10] Caller 13 (Tim):  
 Know that you're probably you're probably packing.
 
-[01:37:13] Unknown Speaker 10:  
+[01:37:13] Unknown Speaker 9:  
 No.
 
 [01:37:15] Caller 13 (Tim):  
@@ -1861,13 +1867,13 @@ Right?
 [01:44:20] Caller 15 (Jonathan):  
 You know, over the Pacific.
 
-[01:44:21] Unknown Speaker 12:  
+[01:44:21] Art Bell:  
 Okay.
 
 [01:44:22] Caller 15 (Jonathan):  
 And I was lucky enough to be standing there when I was just struck, just dumbfounded, because I literally was looking in the right direction at the right time, and it just started to spark slowly and then burn solidly, just at the horizon line, just above the horizon.
 
-[01:44:47] Unknown Speaker 13:  
+[01:44:47] Unknown Speaker 10:  
 Mm-hmm.
 
 [01:44:47] Caller 15 (Jonathan):  
@@ -2413,7 +2419,7 @@ Right, but I was told because I had the sleep paralysis for quite a long time, a
 [02:06:53] Art Bell:  
 Well, now that may be. It's been called a grand or minor mal seizure. huh. So that could be.
 
-[02:06:59] Unknown Speaker 14:  
+[02:06:59] Unknown Speaker 11:  
 And
 
 [02:07:00] Caller 22 (Paul):  
@@ -2494,7 +2500,7 @@ Like that.
 [02:09:09] Art Bell:  
 All right, sir. Thank you very much. My I know my modem does not sound like that. No modem sounds like that. It may be that an alarm system look sounds like that, but modems are very distinctive. Slower speed modems with what appears to sound like a single tone, a very different sound for the higher speed modems. It's also not a fax tone. We'll be back.
 
-[02:09:51] Unknown Speaker 15:  
+[02:09:51] Unknown Speaker 12:  
 Dinard.
 
 [02:10:41] Art Bell:  
@@ -2527,7 +2533,7 @@ Yes.
 [02:15:01] Art Bell:  
 It's Art. It's Art Bell, Post Office Box, four seven five five.
 
-[02:15:09] Unknown Speaker 16:  
+[02:15:09] Unknown Speaker 13:  
 Yes.
 
 [02:15:09] Art Bell:  
@@ -2578,7 +2584,7 @@ How you doing, it?
 [02:17:44] Caller 25 (Ed):  
 Okay, a couple of very diverse questions. First, Jackie Gleason, the late comedian.
 
-[02:17:51] Unknown Speaker 17:  
+[02:17:51] Art Bell:  
 Yes.
 
 [02:17:53] Caller 25 (Ed):  
@@ -2602,7 +2608,7 @@ Suppose that would be Tesla, California, right?
 [02:18:32] Caller 25 (Ed):  
 Yes, that's it. Was near Livermore, California.
 
-[02:18:36] Unknown Speaker 18:  
+[02:18:36] Unknown Speaker 14:  
 Huh.
 
 [02:18:37] Caller 25 (Ed):  
@@ -2740,7 +2746,7 @@ Yes, but
 [02:25:00] Caller 28:  
 Even
 
-[02:25:01] Unknown Speaker 19:  
+[02:25:01] Unknown Speaker 15:  
 Yes,
 
 [02:25:01] Caller 28:  
@@ -2833,7 +2839,7 @@ So it is not unreasonable to believe that there would be a creature that would s
 [02:27:14] Caller 28:  
 Well, yeah, that's true, and a lot do. But why would it suddenly appear now? You know,
 
-[02:27:18] Unknown Speaker 20:  
+[02:27:18] Unknown Speaker 16:  
 I mean. Well, I don't know.
 
 [02:27:20] Art Bell:  
@@ -2881,8 +2887,11 @@ An article in Outside Magazine. I
 [02:28:48] Art Bell:  
 Think. Here we go. All right, sir. Thank you. All right, so the chupacabra now seen in New England. Tisk tisk, sir. Spreading rumors like that. East of the Rockies, you're on the air.
 
+[02:28:59] Art Bell:  
+Hi.
+
 [02:29:00] Caller 29:  
-Hi. Hi, sir. I'm calling from Murfreesboro, Tennessee.
+Hi, sir. I'm calling from Murfreesboro, Tennessee.
 
 [02:29:02] Art Bell:  
 Yes, sir.
@@ -2911,7 +2920,7 @@ Right. Well, yeah,
 [02:29:22] Art Bell:  
 I guess
 
-[02:29:22] Unknown Speaker 21:  
+[02:29:22] Unknown Speaker 17:  
 The
 
 [02:29:23] Caller 29:  
@@ -2944,7 +2953,7 @@ Right, and number two, and I'll hang up and listen to you. I was told to ask wha
 [02:29:52] Art Bell:  
 Well, it is very interesting, and that's a very difficult question. But I'll try and answer it in a nutshell. Art's Parts were sent anonymously from Charleston, South Carolina, by a man who claims his father was on the retrieval team at Roswell, New Mexico, and he claims these parts are from a crashed extraterrestrial vehicle of some kind. We received them better than a half year ago, and we have been testing them all over the country in labs all over the country. We have a lot of anomalous results. As a matter of fact, right now we have got a video that you can get just by going up to my website. It will run on any 486 computer with a math co processor. You can download it. You can see the tests that were run at Redstone Arsenal down in Alabama, and they are completely anomalous, absolutely fascinating. We've had them at Carnegie in Washington. We've talked to rare metals manufacturers, and so far nobody knows what we've got. That's what we affectionately call Art's Parts. We'll be right back.
 
-[02:31:38] Unknown Speaker 22:  
+[02:31:38] Unknown Speaker 18:  
 Jesse Marcel
 
 [02:32:28] Art Bell:  
