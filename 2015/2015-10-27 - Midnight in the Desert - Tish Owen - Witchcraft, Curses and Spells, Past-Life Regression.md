@@ -17,7 +17,13 @@ And here's some more dangerous stuff. The U.S. Navy sailed a warship, and it's a
 
 The Cassini spacecraft is about to get an icy shower. It is going to do something really interesting. It's going to go right through frozen particles that are erupting from the South Pole, Enceladus, the one of the moons, one of Saturn's many moons, actually, and it's got it's going to go through frozen moisture. Now it's going fast, 19,000 miles an hour, so it's going to go through it really quickly. Nevertheless, it's dangerous. Hopefully, it makes it through.
 
-One more item from The Anomalist. It seems that cosmonauts, Russians, got more than their fair share of anomalous experiences while orbiting Earth in the early years of the Russian space program. As we learn more, as reports come out of Russia that we didn't get before, everything from seeing a disappearing island (I like that one) in the Indian Ocean as they watched, to even stranger accounts of bizarre occurrences, they called the space whisperer. Now, what would that be? Go home. Go home. I don't know. All right. So, coming up in a moment, we have Tish Owen. In 1991, Tish Owen opened the Goddess and the Moon, a metaphysical shop in downtown Nashville, Tennessee. Country music stars Taylor Swift, Reba McEntire, Keith Urban, and Trisha Yearwood have had her perform at divination parties. How about that? The Atlantic City Tourism Board, Showtime Network, Dell Computers, and many more have hired her for readings as well. And you know, as I read this, I wondered what did Dell want with her, and did Showtime put a you know a curse on HBO? Dell Computers? Who knows what they might have been up to? Anyway, she's been a fixture at Sherrilyn Kenyon romance and fiction writer conventions. Really, on November second, she will appear at the A&E show "Cursed," a five-part program about the Bell Witch. Nice name, huh? Who is a local legend. Tish has appeared on radio, TV, been featured in magazines and newspapers, writes, and is editor of Green Egg Magazine, the oldest pagan magazine in the country. She is also a host on Green Egg Radio. Tish is a practicing witch, and has been for twenty years. She has performed at a pagan church, serving pagans in religion and life. She is the coordinator for Pagan Unity Festival, a four-day event in Middle Tennessee that is eighteen years old and draws people from all over the country. Pagan authors, practitioners of magic, we're going to be asking about that. Music and workshops fill the weekend. This happens every May. Tish also coordinates Spirit Fest, a metaphysical event that is now in its fifth year and happens every October. She was part of the response to my request for a spell casting, cauldron stirring, and so forth and so on. Witch. You get the idea, right? So we'll see about Trish in just a moment. Tish Owen's picture is, well, it won't make your blood run cold, but it may depending on what kind of fifth grade teacher you had. Hi, Tish. Welcome to the program.
+One more item from The Anomalist. It seems that cosmonauts, Russians, got more than their fair share of anomalous experiences while orbiting Earth in the early years of the Russian space program. As we learn more, as reports come out of Russia that we didn't get before, everything from seeing a disappearing island (I like that one) in the Indian Ocean as they watched, to even stranger accounts of bizarre occurrences, they called the space whisperer. Now, what would that be? Go home. Go home. I don't know.
+
+[00:08:28] Art Bell:  
+All right. So, coming up in a moment, we have Tish Owen. In 1991, Tish Owen opened the Goddess and the Moon, a metaphysical shop in downtown Nashville, Tennessee. Country music stars Taylor Swift, Reba McEntire, Keith Urban, and Trisha Yearwood have had her perform at divination parties. How about that? The Atlantic City Tourism Board, Showtime Network, Dell Computers, and many more have hired her for readings as well. And you know, as I read this, I wondered what did Dell want with her, and did Showtime put a you know a curse on HBO? Dell Computers? Who knows what they might have been up to? Anyway, she's been a fixture at Sherrilyn Kenyon romance and fiction writer conventions. Really, on November second, she will appear at the A&E show "Cursed," a five-part program about the Bell Witch. Nice name, huh? Who is a local legend. Tish has appeared on radio, TV, been featured in magazines and newspapers, writes, and is editor of Green Egg Magazine, the oldest pagan magazine in the country. She is also a host on Green Egg Radio. Tish is a practicing witch, and has been for twenty years. She has performed at a pagan church, serving pagans in religion and life. She is the coordinator for Pagan Unity Festival, a four-day event in Middle Tennessee that is eighteen years old and draws people from all over the country. Pagan authors, practitioners of magic, we're going to be asking about that. Music and workshops fill the weekend. This happens every May. Tish also coordinates Spirit Fest, a metaphysical event that is now in its fifth year and happens every October. She was part of the response to my request for a spell casting, cauldron stirring, and so forth and so on. Witch. You get the idea, right? So we'll see about Trish in just a moment. Tish Owen's picture is, well, it won't make your blood run cold, but it may depending on what kind of fifth grade teacher you had.
+
+[00:11:02] Art Bell:  
+Hi, Tish. Welcome to the program.
 
 [00:11:05] Tish Owen:  
 Hi, Art. I'm trying to stop laughing.
@@ -122,10 +128,10 @@ Tiny tender babies. But we only use organic local.
 I'm messing with you. So you know what I guess I really want to know, Tish, is whether magic is real.
 
 [00:14:51] Tish Owen:  
-I believe that it is real. I've seen some pretty amazing things. I feel like that we have been able to, or I've been able to change the course of things because it is just using energy. We all have the power to pull in energy and utilize it. Why do you think people pray, Art? Same reason.
+I believe that it is real. I've seen some pretty amazing things. I feel like that we have been able to, or I've been able to change the course of things because it is just using energy. We all have the power to pull in energy and utilize it. Why do you think people pray, Art?
 
 [00:15:11] Art Bell:  
-Yeah, I agree. Same reason.
+Same reason. Yeah, I agree. Same reason.
 
 [00:15:14] Tish Owen:  
 Same reason. It's the same reason. And you can. We have a little more bells and whistles because we have cauldrons, but you can you utilize the energy to effect change, to bend things to your will, to make things better or to make things happier.
@@ -1978,7 +1984,7 @@ And it wakes you up, and you're like, "Oh my gosh! Okay, what just happened? "
 [01:51:33] Art Bell:  
 That's very interesting. I didn't know that. Thank you very much, caller. Yeah. Okay.
 
-[01:51:39] Tish Owen:  
+[01:51:39] Art Bell:  
 Next time, push through it and see if you can actually get out because that's when the fun starts.
 
 [01:51:45] Caller 8 (Josh):  
