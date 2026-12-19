@@ -1250,7 +1250,7 @@ Yeah.
 You would?
 
 [01:42:54] Caller 18 (Lloyd Brown):  
-I said, look, I'm a Newfoundland. I was born in Newfoundland, eh?
+I said, look, I'm a Newfoundlander. I was born in Newfoundland, eh?
 
 [01:42:57] Art Bell:  
 Yes.
