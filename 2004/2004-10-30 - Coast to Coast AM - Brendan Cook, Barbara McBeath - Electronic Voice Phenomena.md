@@ -1980,8 +1980,26 @@ Yeah. More, much more frequently than we would like. A lot.
 [02:14:01] Art Bell:  
 Here it is, folks.
 
-[02:14:03] Rawlins prison field recording:  
-We know that there was a dungeon. Have you guys ever read that diary we sell, Sweet Smell of Sagebrush? No. Well, Sweet Smell of Sagebrush is Stanley Hudson. He was here four different times, and he talks about the dungeon, so we know that there was a dungeon. He was an inmate? Yeah. Okay. Four times. Four different times. And he talks about the dungeon, so we know that. Four different times. And he talks about the dungeon.
+[02:14:03] Unknown Speaker 2 (recording):  
+We know that there was a dungeon. Have you guys ever read that diary we sell, Sweet Smell of Sagebrush?
+
+[02:14:08] Brendan Cook (recording):  
+No.
+
+[02:14:10] Unknown Speaker 2 (recording):  
+Well, Sweet Smell of Sagebrush is Stanley Hudson. He was here four different times, and he talks about the dungeon, so we know that there was a dungeon.
+
+[02:14:17] Brendan Cook (recording):  
+He was an inmate?
+
+[02:14:18] Unknown Speaker 2 (recording):  
+Yeah.
+
+[02:14:19] Rawlins prison field recording:  
+Okay. Four times.
+
+[02:14:21] Unknown Speaker 2 (recording):  
+Four different times. And he talks about the dungeon, so we know that. Four different times. And he talks about the dungeon.
 
 [02:14:28] Art Bell:  
 Oh my God, that's awful. That's absolutely awful. That's a. That is a tortured scream. That's like somebody getting whipped.
@@ -1998,8 +2016,26 @@ It was a book. It was actually a diary of one of the inmates, and as you hear in
 [02:15:02] Art Bell:  
 Boy, you really brought it on tonight. Here it is again.
 
-[02:15:05] Rawlins prison field recording:  
-We know that there was a dungeon. Have you guys ever read that diary we sell, Sweet Smell of Sagebrush? No. Well, Sweet Smell of Sagebrush is Stanley Hudson. He was here four different times, and he talks about the dungeon. So we know that there was a dungeon. He was an inmate? Yeah. Okay. Four times. Four different times, and he talks about the dungeon. So we know that. Four different times, and he talks about the dungeon. So we know that.
+[02:15:05] Unknown Speaker 2 (recording):  
+We know that there was a dungeon. Have you guys ever read that diary we sell, Sweet Smell of Sagebrush?
+
+[02:15:10] Brendan Cook (recording):  
+No.
+
+[02:15:12] Unknown Speaker 2 (recording):  
+Well, Sweet Smell of Sagebrush is Stanley Hudson. He was here four different times, and he talks about the dungeon. So we know that there was a dungeon.
+
+[02:15:19] Brendan Cook (recording):  
+He was an inmate?
+
+[02:15:20] Unknown Speaker 2 (recording):  
+Yeah.
+
+[02:15:21] Rawlins prison field recording:  
+Okay. Four times.
+
+[02:15:23] Unknown Speaker 2 (recording):  
+Four different times, and he talks about the dungeon. So we know that. Four different times, and he talks about the dungeon. So we know that.
 
 [02:15:32] Art Bell:  
 I had, you know, I just had to turn my mic off. That, that, otherwise I can't resist saying something. That was horrible. Yeah. That was horrible.
@@ -2145,7 +2181,7 @@ Because of activity taking place in this house. The lady that lives there-it was
 [02:22:54] Brendan Cook:  
 And I think, you know, honestly, she was probably the most disturbed by the activity. Out of all the people we've come in contact with, yes, that have activity happening in their home, she was the most disturbed. I mean, it bothered her to a point where I mean, she was just upset when she would talk to us about it. All right, let's play this. Here we go.
 
-[02:23:15] Unknown Speaker 2 (recording):  
+[02:23:15] Unknown Speaker 3 (recording):  
 The room is always cold, and it-I mean, just walk in here, it is cold. I don't-I don't like this room. Every time I slept in here, I've had nightmares.
 
 [02:23:33] Art Bell:  
@@ -2157,7 +2193,7 @@ Yes.
 [02:23:40] Art Bell:  
 Go to bed. Now everybody, listen again. Now that I've told you, see if that's what you hear.
 
-[02:23:45] Unknown Speaker 2 (recording):  
+[02:23:45] Unknown Speaker 3 (recording):  
 The room is always cold, and it-I mean, just walk in here, it is cold. I don't-I don't like this room. Every time I slept in here, I've had
 
 [02:24:01] Art Bell:  
@@ -2517,13 +2553,13 @@ All right. Now this one. This was at a business in Evanston, Wyoming, and the em
 [02:45:48] Art Bell:  
 All right, I think most people are familiar with that. Here you go.
 
-[02:45:50] Unknown Speaker 3 (recording):  
+[02:45:50] Unknown Speaker 4 (recording):  
 Well, you don't really need me to stay, though, do you? Or do you want me to stay?
 
 [02:46:02] Art Bell:  
 Please stay here. It's a child's voice again. Obviously, a little more indistinct, a little harder to decipher. But I do think that's what's said.
 
-[02:46:13] Unknown Speaker 3 (recording):  
+[02:46:13] Unknown Speaker 4 (recording):  
 Well, you don't really need me to stay, though, do you? Or do you want me to stay?
 
 [02:46:24] Art Bell:  
