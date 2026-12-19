@@ -1177,13 +1177,13 @@ I guess the underpinning of my contribution reflects evolution and devolution. Y
 Interesting question, actually. Yes.
 
 [02:29:37] Peter Ward:  
-Well, going to Mars is going to be an interesting and expensive proposition. Colonizing Mars is so fantastically expensive; it's all about economics. They call it the dismal science. But where would the money come from to build the unbelievable technology it would take and energy consumption to send a viable colony of humans there. It would be a whole lot easier to colonize Antarctica. At least you could breathe the air there.
+Well, going to Mars is going to be an interesting and expensive proposition. Colonizing Mars is so fantastically expensive; it's all about economics. They call it the dismal science. But where would the money come from to build the unbelievable technology it would take and energy consumption to send a viable colony of humans there? It would be a whole lot easier to colonize Antarctica. At least you could breathe the air there.
 
 [02:30:06] Art Bell:  
 What about the prospect, Professor, of not sending people to Mars, but sending machines to Mars and attempting to terraform, or the beginning to terraform, Mars, beginning to try to restore an atmosphere we could live with, so to speak?
 
 [02:30:25] Peter Ward:  
-That would certainly be much more sensible. It would certainly be a whole lot cheaper. My own sense of it is that we just cannot afford to keep all of our eggs on one planet in one proverbial basket. My thought is that we actually send up fertilized eggs frozen to some body in space, be at the backside of the moon, be at an orbiting colony. That if we are hit by some gigantic comet, Hale-Bopp, for instance, that we have the ability to bring back the species. It's crazy to have every bit of our genome on this planet and this planet alone.
+That would certainly be much more sensible. It would certainly be a whole lot cheaper. My own sense of it is that we just cannot afford to keep all of our eggs on one planet in one proverbial basket. My thought is that we actually send up fertilized eggs frozen to some body in space, be it the backside of the moon, be it an orbiting colony. That if we are hit by some gigantic comet, Hale-Bopp, for instance, that we have the ability to bring back the species. It's crazy to have every bit of our genome on this planet and this planet alone.
 
 [02:30:59] Art Bell:  
 Very interesting. All right, to all the way to Florida, Thomas in Florida. You're on with Professor Ward. Hi.
