@@ -927,7 +927,13 @@ There's a picture of me, Laurie, just like that. Have you seen it on my website?
 I have not.
 
 [01:15:20] Art Bell:  
-Oh, you haven't? No. I did a program with a woman named Harlot, a Satan worshipper, Laurie. Her name was Harlot. This was one scary, scary lady. She, toward the end of the program, said, "I've ensured that my child, my son, is going to hell with me." She took steps to ensure her son would go to hell with her. I mean, this was one scary lady.
+Oh, you haven't?
+
+[01:15:21] Laurie Jacobson:  
+No.
+
+[01:15:23] Art Bell:  
+I did a program with a woman named Harlot, a Satan worshipper, Laurie. Her name was Harlot. This was one scary, scary lady. She, toward the end of the program, said, "I've ensured that my child, my son, is going to hell with me." She took steps to ensure her son would go to hell with her. I mean, this was one scary lady.
 
 [01:15:49] Laurie Jacobson:  
 Yeah.

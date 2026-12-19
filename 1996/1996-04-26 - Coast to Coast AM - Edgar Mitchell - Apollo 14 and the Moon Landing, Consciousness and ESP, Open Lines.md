@@ -1118,7 +1118,19 @@ Oh.
 That was taken in 1967. Yes. And is a view out of an airplane cockpit window.
 
 [01:16:34] Art Bell:  
-Would you Would you turn down your radio, please? Okay. Thank you. A view, an eight-millimeter film, a view outside a airplane cockpit window. Yes. Uh huh.
+Would you Would you turn down your radio, please?
+
+[01:16:36] Caller 22:  
+Okay.
+
+[01:16:37] Art Bell:  
+Thank you. A view, an eight-millimeter film, a view outside a airplane cockpit window.
+
+[01:16:45] Caller 22:  
+Yes.
+
+[01:16:45] Art Bell:  
+Uh huh.
 
 [01:16:46] Caller 22:  
 And in the film, I put it under microscope and I can make out an absolute elliptical shaped object that is glowing with a very bright white light because the light is reflecting into the cockpit window. I have twelve years of experience working in technical areas, and I work now as I guess I'm repairing computer robotics boards.

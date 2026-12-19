@@ -1936,10 +1936,10 @@ Oh,
 I had a government agent line open earlier.
 
 [02:25:55] George Carlin:  
-Really? Yeah. You know, my biggest sadness is that I do go to sleep. Not my biggest sadness. Listen to this hyperbole, God, I gotta slap myself. One of my disappointments is that I don't get to hear you every night all the way through, and that I don't get to hear you every night. I do go to sleep a little bit early. Down here in Las Vegas, I do go to sleep late, but I'm usually writing at night and working on my computer. Okay,
+Really? Yeah. You know, my biggest sadness is that I do go to sleep. Not my biggest sadness. Listen to this hyperbole, God, I gotta slap myself. One of my disappointments is that I don't get to hear you every night all the way through, and that I don't get to hear you every night. I do go to sleep a little bit early. Down here in Las Vegas, I do go to sleep late, but I'm usually writing at night and working on my computer.
 
 [02:26:20] Art Bell:  
-Then listen to me. Tomorrow night,
+Okay, then listen to me. Tomorrow night,
 
 [02:26:21] George Carlin:  
 I don't—
@@ -3000,7 +3000,13 @@ I know
 It's
 
 [03:26:07] Caller 17:  
-Great. Yep, it's something else, and and you know this is one of the things I like about the you know the Solar Max, you know when everything is really going up and everything like that. I have a guess a question. I don't know how you can get in touch with this guy, but I guess if I write you and send you this guy's letter, maybe you could get in touch with him. Send you an address. All right. His name is Allan Weiner. He's with WBCQ of the Planet. Really? Yeah, he's it's a relatively new shortwave radio station down in Monticello, Maine—
+Great. Yep, it's something else, and and you know this is one of the things I like about the you know the Solar Max, you know when everything is really going up and everything like that. I have a guess a question. I don't know how you can get in touch with this guy, but I guess if I write you and send you this guy's letter, maybe you could get in touch with him. Send you an address. All right. His name is Allan Weiner. He's with WBCQ of the Planet.
+
+[03:26:36] Art Bell:  
+Really?
+
+[03:26:37] Caller 17:  
+Yeah, he's it's a relatively new shortwave radio station down in Monticello, Maine—
 
 [03:26:43] Art Bell:  
 What kind of, what kind of stuff does he talk about?
