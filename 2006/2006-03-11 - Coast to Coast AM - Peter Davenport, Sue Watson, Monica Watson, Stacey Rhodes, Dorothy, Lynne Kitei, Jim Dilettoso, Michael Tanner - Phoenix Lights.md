@@ -431,7 +431,7 @@ That'd be enough to do DNA.
 Exactly, and I've talked to George probably three times, and I can't get anything done. The guy has talked to you.
 
 [00:35:57] Art Bell:  
-What does he want done?
+What is it you want done?
 
 [00:35:58] Caller 8 (Steve):  
 Well, I'd love to have a show about dinosaurs because the today's dinosaurs are not your father's dinosaurs. And the guy to talk to his name is Robert Bakker, B A K K E R.

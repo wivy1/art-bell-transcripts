@@ -1090,13 +1090,13 @@ That's right. We used to think that a garden variety supernova wouldn't be that 
 Okay,
 
 [01:38:52] Michio Kaku:  
-And it's pointed at us. We are staring down the crosshairs of an unstable star. Now the bad news is, maybe 8,000 years ago it already exploded.
+And it's pointed at us. We are staring down the crosshairs of an unstable star. Now, the bad news is, the bad news is, maybe 8,000 years ago it already exploded.
 
 [01:39:05] Art Bell:  
-That's what I was about to ask you. In other words, we're looking back 8,000 years and we're seeing it look not exactly stable.
+That's what I was about to ask you. In other words, we're looking back 8,000 years and we're seeing it look not exactly stable, yes?
 
 [01:39:11] Michio Kaku:  
-Yes. Yeah, you can actually see a video of it spinning. The Hubble Space Telescope and other telescopes have been tracking it very carefully, and you can actually see on the web the spinning double star system. So we know we're staring down the gun barrel because we know the axis of rotation of this double star. So the bad news is, maybe 8,000 years ago it already blew up, and we're too stupid to know it. And you're doing your laundry tomorrow, and without warning, a gamma ray burst comes by and fries you, and you're dead. You're dust. You're toast.
+Yeah, you can actually see a video of it spinning. The Hubble Space Telescope and other telescopes have been tracking it very carefully, and you can actually see on the web the spinning double star system. So we know we're staring down the gun barrel because we know the axis of rotation of this double star. So the bad news is, maybe 8,000 years ago it already blew up, and we're too stupid to know it. And you're doing your laundry tomorrow, and without warning, a gamma ray burst comes by and fries you, and you're dead. You're dust. You're toast.
 
 [01:39:43] Art Bell:  
 There were a number of Israeli scientists who believed that a gamma ray burst is what killed the dinosaurs.

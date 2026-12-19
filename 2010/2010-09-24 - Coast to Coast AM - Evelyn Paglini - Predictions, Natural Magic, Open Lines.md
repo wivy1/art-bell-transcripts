@@ -400,6 +400,7 @@ And so that still goes out there. The breeding of infants, just for that reason,
 [00:57:33] Art Bell:  
 Nothing scares me like that, Evelyn. Nothing. I know the program you're talking about, and you know that one. I mean, to my dying day, I will remember as probably one of the scariest programs I've ever done in my whole life. She was not she wasn't with the rest of us. This woman really was evil. She really was evil, and she had given her child to the devil. That's right. Just an incredible program. All right, we've got to take a break here, Evelyn. So much to do tonight. A spiritual warrior named Dr. Evelyn Paglini is my guest. Aside from the predictions, we'll talk a lot about what witchcraft is and what it is not. From the other side of the world, I'm Art Bell. That would be me.
 
+[00:58:28] Art Bell:  
 Now coming up in a moment, I'm going to ask Dr. Paglini about the economy. I really want to know about the economy. I hear the economists in the U.S. have declared the recession over. Obviously, they don't get down to the street very frequently because, according to my friends, people I talk to, it's anything but over with this many people out of work. And I know, you know, the economists suggest that the job market in any recovery is the last thing to return. But most economists now are predicting the job situation is going to get even worse. Double digits. It's actually already in double digits. You know, according to their figures, we're near 10% unemployment, just barely under 10%, and it will hit double figures again. Now, yes, the stock market has recovered substantially, but you know the stock market is the market, and it's-I don't know what to say about it, and I don't know whether I believe in this market recovery anyway. If you look back to the Great Depression, you'll find there was exactly this-the kind of period we're having right now, where everybody is talking about the market recovering, and then of course she went the second time, and the second time she went, it turned out to be the Great Depression. Now, people express concern about the possibility of a double dip. That's sort of a mild phrase; doesn't sound too bad. Double dip, right? But when they had the double dip in the Great Depression, that's exactly what it became was Great Depression. So I want to ask about the economy. It's important to everybody. It's worrisome, and I'm telling you, as I talk to my friends, there are stores closing en masse. There are houses empty. The rate at which banks are taking them back has never been seen before, at least in our life, my lifetime, never. So it's they may consider it over. I don't, and I'm sure many of you don't. And we'll find out what Evelyn thinks in a moment.
 
 [01:00:47] Art Bell:  
@@ -643,7 +644,10 @@ What do you say to people who say, "Look, I'm a Christian. This is nonsense," yo
 Well, you are, and God has also provided all of nature, the herbs, and the essential oils that you use for protection or for attraction are given to us by whom? And so, why can we not tap into the repellent or the attraction of it and use it for ourselves, for our homes, for our-
 
 [01:17:07] Art Bell:  
-Let's take love as an example. I've seen a number of movies about witchcraft where you know a spell is used to cause somebody to fall in love with somebody else, and it always seems to go wrong. In other words, they seem to they almost become a stalker of that person. They get so hooked on that person, they think they're so in love with that person that they can't stop. And we're on a break. We see. I don't watch the clock, Evelyn. When I get involved in something like this, it gets so wild. So we'll ask about this when we get back. But everybody's seen the movies where you know, Love Potion Number Nine or whatever is used, and then I suppose abused. Be right back. It is. Love is probably the best reason to be alive, wouldn't you say? I mean, what would the world really be without love? Not much, not much at all. So, love is central to everything. Can somebody have a spell put on them? Can they be made to fall in love? I think the answer to that is yes. We'll ask Evelyn about love in a moment.
+Let's take love as an example. I've seen a number of movies about witchcraft where you know a spell is used to cause somebody to fall in love with somebody else, and it always seems to go wrong. In other words, they seem to they almost become a stalker of that person. They get so hooked on that person, they think they're so in love with that person that they can't stop. And we're on a break. We see. I don't watch the clock, Evelyn. When I get involved in something like this, it gets so wild. So we'll ask about this when we get back. But everybody's seen the movies where you know, Love Potion Number Nine or whatever is used, and then I suppose abused. Be right back.
+
+[01:17:52] Art Bell:  
+It is. Love is probably the best reason to be alive, wouldn't you say? I mean, what would the world really be without love? Not much, not much at all. So, love is central to everything. Can somebody have a spell put on them? Can they be made to fall in love? I think the answer to that is yes. We'll ask Evelyn about love in a moment.
 
 [01:18:23] Art Bell:  
 All right, we're back. Every now and then we lose a connection. It just occurs. It's one of those things when you do a show from the other side of the world. Evelyn Paglini, Dr. Evelyn Paglini, is my guest, and in a moment we're going to talk about love. But just very quickly, I would like to give out my email address. So, grab a pen, and then I'm going to allow Evelyn to give out whatever information, contact information she would like to. If you'd like to get hold of me, I'm trying my best. I really am to answer my emails, and I'm really putting an effort into it. So if you want to fire me an email, I am Art Bell, A R T B E L L at mindspring dot com. That's Art Bell, A R T B E L L lowercase at mindspring, M-I-N-D-S-P-R-I-N-G dot com. That's it, Evelyn. Before we get too deep into the show, I want to allow you to do the same thing. Whether it's a newsletter you have, or a book, or anything else, or I know you do individual, or you used to do individual consultations for people on occasion.
@@ -1045,7 +1049,10 @@ Right. Glaucoma, yes. So you know, there it is. And just in these difficult fina
 It would certainly help the economy.
 
 [01:47:47] Art Bell:  
-It certainly, certainly would. All right, let's go to the middle, upper middle, Bismarck, North Dakota, and Patrick. You're on the air.
+It certainly, certainly would.
+
+[01:47:50] Art Bell:  
+All right, let's go to the middle, upper middle, Bismarck, North Dakota, and Patrick. You're on the air.
 
 [01:47:58] Caller 8 (Patrick):  
 Hi. Hi. I've seen a little bird when I was sitting outside of a bar at around six five in the morning, and it's called the Airen, but I know it's a it's you know a sacred being, and I wanted to know if she had seen it, and there's a few other things that I'd like to mention, like the satanic symbol of Baphomet, and you have the right hand path and the left hand path, or kind of like a yin and yang thing, and I think most times that you would see an image of Baphomet, it's evil, but I think I've actually seen a benevolent form, but the idea of a neutral energy or a gray energy, you know, like you got your yin and yang, and then a druid trinity symbol, which would be like a gray kind of you know ominous force that that kind of controls the yin and the yang. And I am dealing with psychic attack by people every day. I'm hearing people say "da god" to me, and that's from the Necronomicon. And I've delved into the Necronomicon, and it has helped me. But I'm suffering with a lot of demons, and I'd like to be a stronger, superior person than I am now. And I've talked to an exorcist in town here, and you know he's pondering whether you would do it. And usually when I talk to him, I sound like an idiot. But he says I would have to give up all my spiritual beliefs that weren't Christian, and you know that doesn't sound like a good compromise for me because I see so much virtue in like Hindu mystical and Buddhism, and you know. But the thing that occurred to me, which it would be a blessing there, is I don't know if you've ever heard of animism, but animism is a belief of spirits everywhere. You know, even outer space and animate objects, people, animals, trees, whatever, streams and rivers, and the sun. You know, but you know I think the virtue of animism would be there if I were to turn over to the mystic Christian. And I want to know if she thinks that I should be exorcised the demons by the Catholic priesthood here.
@@ -1119,9 +1126,13 @@ And I'm going to send the wolf after you.
 [01:56:27] Art Bell:  
 All right, hold that thought. Perhaps just keep holding that thought. Send a wolf after me. My goodness, we're at another break point, boy. We've got a whiz bang thunderstorm going on out there. The power is flickering back and forth, and so I'll cross fingers. Hope it all sticks together for the remainder of the show, which is with Evelyn Paglini. Be right back.
 
+[01:56:52] Art Bell:  
 I am a creature of the night. There's no question about that. It's interesting. Occasionally, when you fly from the United States to the flip side of the world, it sort of resets you, and for a while you're up during the day. But you know, I've done this show for so many years, decades actually, that slowly, you know, I think, oh, now it's wonderful. I'm over here, and I can actually stay awake during the day. All that changes, and the slow creep begins until eventually I'm staying awake once again until two or three, typically three o'clock in the morning is when we go to bed, and it doesn't seem to matter, even though I have that sort of opportunity when I fly from here to there or there to here to turn it all around. I slowly creeped, staying up late again, and that's me, a creature of the night.
 
-We have two seasons here in the Philippines: summer and the rainy season. And we are presently in the rainy season with a very violent thunderstorm over us right now. So the internet's in and out, and the power is going every now and then. So we'll see how this hour goes with Dr. Evelyn Paglini and your calls. It'll continue in a moment. The weather here is very much like Florida or Hawaii. You know, it's the tropics, and so when it rains, it pours. That old expression really, really does have effect here. All right, Evelyn Paglini. By the way, she's got a phone number. Probably the easiest way for most of you, which is area code 818-700-9345. If you didn't get it earlier, 818-700-9345, and please call during the day, not now. There's nobody there to answer now. Evelyn, if you're ready, we will continue.
+We have two seasons here in the Philippines: summer and the rainy season. And we are presently in the rainy season with a very violent thunderstorm over us right now. So the internet's in and out, and the power is going every now and then. So we'll see how this hour goes with Dr. Evelyn Paglini and your calls. It'll continue in a moment.
+
+[01:58:15] Art Bell:  
+The weather here is very much like Florida or Hawaii. You know, it's the tropics, and so when it rains, it pours. That old expression really, really does have effect here. All right, Evelyn Paglini. By the way, she's got a phone number. Probably the easiest way for most of you, which is area code 818-700-9345. If you didn't get it earlier, 818-700-9345, and please call during the day, not now. There's nobody there to answer now. Evelyn, if you're ready, we will continue.
 
 [01:58:51] Evelyn Paglini:  
 Yes.
@@ -1208,7 +1219,10 @@ And your recommendation to her, Evelyn?
 A hell of a cleansing.
 
 [02:05:58] Art Bell:  
-Okay, `mysticalblend.com`. Let's go to the wildcard line without knowing the name and the city. You're on the air, so give them to us.
+Okay, `mysticalblend.com`.
+
+[02:06:01] Art Bell:  
+Let's go to the wildcard line without knowing the name and the city. You're on the air, so give them to us.
 
 [02:06:06] Caller 10 (Cornelius):  
 Art Bell, Miss Doctor Paglini, God bless you. This is Cornelius from Alexandria, Louisiana. I love you, Art, and George, and your call screener, Gina. Y'all are all great. Look, Art, I was the one that predicted if the Saints win the Super Bowl, it'd be the end of the world. So, what I wanted to ask Doctor Paglini, if the Saints go undefeated this year and win the Super Bowl, will it be the end of the world? And one more question: Will Iran and Israel go to war? And I'll take my answer off the air. God bless you all.
@@ -1259,7 +1273,10 @@ Well, to some degree, I don't agree with the fact that there was no there is coi
 No, and the woman was very specific to her.
 
 [02:09:18] Art Bell:  
-Yeah, yeah. So let's go to the whatever it is. I guess West of the Rockies, perhaps, or no, first time caller line. How about that? You're on the air.
+Yeah, yeah.
+
+[02:09:20] Art Bell:  
+So let's go to the whatever it is. I guess West of the Rockies, perhaps, or no, first time caller line. How about that? You're on the air.
 
 [02:09:32] Caller 12 (Brittany):  
 Hi, this is Brittany. I'm 20 years old, and I have really bad panic attacks, and I have anxiety attacks. I have a job, and it's hard for me to make friends. The only people that I'm friends with are 30 years older than me, and I've never had a boyfriend. And I just want to know if I'm going to be okay. I'm always scared, and I worry constantly. You know, if I'm ever going to be okay.

@@ -1249,7 +1249,7 @@ All right, Mark in Lima, Ohio. Your turn with Catherine. Good morning.
 [02:31:04] Caller 8 (Mark):  
 Yes, Catherine. Great show again. I've heard you and Gerald Celente use the term economic warfare. You used it earlier. Is the warfare nation against nation? Is it the government against the people? And if it's the government against the people, how can we not have major civil unrest, which would be a pretty easy way to do some depopulation?
 
-And I got to bring this up about food. I've heard you say a lot of times about co-op kind of things. Well, you know, in a co-op near Cleveland was raided by a SWAT team, and everything was confiscated and no reason for it. So, I agree with what you say. We got to kind of band together, but I believe that that's already being fought against by whoever is fighting against us.
+And I got to bring this up about food. I've heard you say a lot of times about co-op kind of things. Well, you know, in a co-op near Cleveland was raided by a SWAT team, and everything was confiscated and no reason for it. So, I agree with what you say. We got to kind of band together, but I believe that that's already being fought against by whoever is fighting against us. And that's the question.
 
 [02:31:54] Catherine Austin Fitts:  
 Right. Right. Good. Good point. I don't disagree, and it's going to take tremendous organization at a local level to checkmate some of that. You know, it's- I don't mean to say that this process is going to be easy.
