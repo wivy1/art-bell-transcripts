@@ -220,7 +220,7 @@ Oh my.
 Yeah. So that's very very precise.
 
 [00:24:43] Art Bell:  
-Yes, indeed it is. We have right now, and with all the study you've done, how convinced? I mean, you heard the guest that Linda had. He suggested a 51 probability that the items on Mars, the structures, are artificial.
+Yes, indeed it is. We have right now, and with all the study you've done, how convinced? I mean, you heard the guest that Linda had. He suggested a 51% probability that the items on Mars, the structures, are artificial.
 
 [00:25:02] Stanley McDaniel:  
 Mm-hmm.
@@ -237,7 +237,7 @@ That is that any reasonable degree of doubt regarding whether these objects are 
 One would imagine that with even a 20 or 30% probability, that would be more than enough under the circumstances.
 
 [00:26:08] Stanley McDaniel:  
-That would seem to be the case. Now, my judgment is this: I have gone through, as far as I know, all the research that's ever been done on this thing-I certainly may have missed some-but I hope that that research, from the point of view of scientific methodology, as is understood in the area of philosophy of science, and I have found that the data consistently tilts in the direction of artificiality. There has not been one single test performed on the available data that does not tilt in that direction, rather than tending to disprove the artificial nature of the object.
+That would seem to be the case. Now, my judgment is this: I have gone through, as far as I know, all the research that's ever been done on this thing-I certainly may have missed some-but I look at that research, from the point of view of scientific methodology, as is understood in the area of philosophy of science, and I have found that the data consistently tilts in the direction of artificiality. There has not been one single test performed on the available data that does not tilt in that direction, rather than tending to disprove the artificial nature of the object.
 
 So I would say that the chances are higher than 51%. As a matter of fact, if you get really deeply into the data, it begins to get-you begin to feel a chill on the back of your neck because it just looks like you've got to say these things have got to be artificial.
 

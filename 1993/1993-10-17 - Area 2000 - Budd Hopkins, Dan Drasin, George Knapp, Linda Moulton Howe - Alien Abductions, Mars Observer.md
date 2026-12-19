@@ -517,7 +517,7 @@ And of course, the saddest thing about this is that as children, very often the 
 So once the child, as now an adult, is looking into this and can ventilate a lot of the fear and a lot of the anger, which is virtually inevitable, and can have that sense that there's nothing the matter with them. They're perfectly normal. It's just that they've acted in a strange way because they've had these terrible fears. The fear that this woman can't go by an open window and has got to close the at night. It has to get the blinds down at the age of 35 with the whole family.
 
 [00:52:30] Art Bell:  
-That's really more like a phobia at this point.
+That's really more like a phobia at this point, isn't it?
 
 [00:52:32] Budd Hopkins:  
 Oh well, the phobias-that's one of the most fascinating things, Art, of the way phobias can often be explained away when and can actually be lessened when the person realizes, as is often the case, the phobia is connected with a UFO experience.
@@ -528,7 +528,7 @@ The actress Mare Winningham, who was in the film Intruders, called me and had me
 Well, their eyes. Of course, sharks' eyes are just dead cold.
 
 [00:53:22] Budd Hopkins:  
-Yeah, but the point is, he realized the gray skin and the haunting eyes and the coldness. When he began thinking about it.
+Yeah, but the point is, he realized the gray skin and the haunting eyes and the coldness, when he began thinking about it, associated with the alien.
 
 [00:53:31] Art Bell:  
 Oh, I see.

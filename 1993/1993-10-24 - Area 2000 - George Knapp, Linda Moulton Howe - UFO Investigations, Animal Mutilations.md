@@ -975,7 +975,7 @@ How's that going? All right, thanks, Jim.
 Let's hope Douglas Adams wasn't right about all that.
 
 [01:26:31] Art Bell:  
-All right, thank you. And good evening. Out of state, you're on the air from Jackie Gonzalez Hotel, George Knapp. Where are you calling from, please?
+All right, thank you. And good evening. Out of state, you're on the air from Jackie Gaughan's Plaza Hotel with George Knapp. Where are you calling from, please?
 
 [01:26:39] Caller 11:  
 Calling from Riverside, California. Good evening, Mr. Bell and Mr. Knapp.

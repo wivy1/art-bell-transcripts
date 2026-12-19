@@ -1688,7 +1688,13 @@ Okay, if you want it to happen in front of you, then what you can do is heighten
 That's good. I like that one. East of the Rockies, you're on the air with Dr. Paglini. Hello.
 
 [01:42:47] Caller 14:  
-Good evening, Art, and merry meet, Evelyn. Merry meet. I wanted to get your opinion on something. I would say about four to five years ago, I was kind of what you would say spiritually numb. I wasn't interested in spirituality. I wasn't on any kind of quest. Certain things did happen, but at this time, I was being a studious college student and skeptical. And I guess you could say, lately, I've been the past four years. There's just been so much happening, and finally, my family let me in on some stuff. But my question is, I get this feeling that there's a lot of us that have all been here together at some other place before, and that somehow we reincarnated and we're here to serve that purpose that we knew that was going to be coming about. I guess basically to mass in his own.
+Good evening, Art, and merry meet, Evelyn.
+
+[01:42:50] Evelyn Paglini:  
+Merry meet.
+
+[01:42:52] Caller 14:  
+I wanted to get your opinion on something. I would say about four to five years ago, I was kind of what you would say spiritually numb. I wasn't interested in spirituality. I wasn't on any kind of quest. Certain things did happen, but at this time, I was being a studious college student and skeptical. And I guess you could say, lately, I've been the past four years. There's just been so much happening, and finally, my family let me in on some stuff. But my question is, I get this feeling that there's a lot of us that have all been here together at some other place before, and that somehow we reincarnated and we're here to serve that purpose that we knew that was going to be coming about. I guess basically to mass in his own.
 
 [01:43:38] Evelyn Paglini:  
 You're right on, honey. A very good question. There have been so many people that have been reincarnated in this time slot in order to not only experience but to help in the transformation of society and its evolution of the soul.
@@ -2066,7 +2072,13 @@ I sure will.
 All right, sir. Take care. West of the Rockies, you're on the air with Doctor Paglini. Hello. Hello. Oh, damn that button. West of the Rockies, you're on the air with Doctor Paglini. Hello.
 
 [02:03:25] Caller 21:  
-Oh, hello. Hi. Third time's a charm. Yes, Doctor Paglini. Yes. I've been raised in a Christian fundamental background, and I will say that the Bible stories, especially from the Old Testament, have in recent years taken on new meaning for me. And I think I don't know. It just seems like there's a lot that they don't tell us in our basic fundamental faith. When you look back in the Old Testament about Joshua marching around Jericho and it falling, and Daniel in the lion's den, and different things, there are all these interventions that were done, and Christ even had, you know, in the New Testament had his miracles, and it does teach us many things that you've talked about, like we're in a battle against principalities and spirits, and teaches us how to tune more to pray together is good, and I've learned to pray to bind the enemy and use oil. Excellent. Excellent. And these are all, but these are kind of like almost some people in some of the fundamental groups kind of think of as heresy. And I, but I'm open-minded, and I don't I believe it all works together. My main question and my curiosity is why do you feel you have to use candles and certain oils? I mean, I believe in putting like olive oil around and things like that, but to go through the ritual of a candle with a certain color.
+Oh, hello. Hi. Third time's a charm. Yes, Doctor Paglini.
+
+[02:03:31] Evelyn Paglini:  
+Yes.
+
+[02:03:32] Caller 21:  
+I've been raised in a Christian fundamental background, and I will say that the Bible stories, especially from the Old Testament, have in recent years taken on new meaning for me. And I think I don't know. It just seems like there's a lot that they don't tell us in our basic fundamental faith. When you look back in the Old Testament about Joshua marching around Jericho and it falling, and Daniel in the lion's den, and different things, there are all these interventions that were done, and Christ even had, you know, in the New Testament had his miracles, and it does teach us many things that you've talked about, like we're in a battle against principalities and spirits, and teaches us how to tune more to pray together is good, and I've learned to pray to bind the enemy and use oil. Excellent. Excellent. And these are all, but these are kind of like almost some people in some of the fundamental groups kind of think of as heresy. And I, but I'm open-minded, and I don't I believe it all works together. My main question and my curiosity is why do you feel you have to use candles and certain oils? I mean, I believe in putting like olive oil around and things like that, but to go through the ritual of a candle with a certain color.
 
 [02:04:57] Art Bell:  
 It's a really good question. Yeah, why? What is the meaning of candles that are certain colors and the oils and all of the trappings that seem to go with this, Evelyn? What? What? Why do those help? Why do those? Why are those part of it?

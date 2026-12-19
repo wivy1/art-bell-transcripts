@@ -305,10 +305,10 @@ I think you're right. I think he could.
 Yeah, these people that that are the terrorists, if they are truly religious, they would pray before their event. And that may be what that spike was before the twin towers thing.
 
 [00:16:07] Art Bell:  
-This man, thank you very much, is absolutely right. It could be that it could be a lot of things. The spikes began about four hours, I believe, two or four hours before the event really got big during the event and continued after the event. Now the eternal question is: where did the spikes come from? Did they come from that side in anticipation? Did they come from our side in anticipation? There's just no way to know, and only further experimentation in this field would tell us. It's just that I have not completely reconciled my desire to go there yet. I'm really thinking very hard about the matter, and will continue to do so. West of the Rockies, you're on the air. Hi. Oh no, I wasn't supposed to go there anyway. Wildcard line, you're on the air. Hello.
+This man, thank you very much, is absolutely right. It could be that it could be a lot of things. The spikes began about four hours, I believe, two or four hours before the event really got big during the event and continued after the event. Now the eternal question is: where did the spikes come from? Did they come from that side in anticipation? Did they come from our side in anticipation? There's just no way to know, and only further experimentation in this field would tell us. It's just that I have not completely reconciled my desire to go there yet. I'm really thinking very hard about the matter, and will continue to do so. West of the Rockies, you're on the air. Hi. Oh no, I wasn't supposed to go there anyway. Wildcard line, you're on the air.
 
-[00:17:14] Caller 4:  
-Yes, all right.
+[00:17:13] Caller 4:  
+Hello. Yes, Art?
 
 [00:17:14] Art Bell:  
 Yes, another cell phone breaks through.
@@ -1034,7 +1034,10 @@ That's this one. You know my network up in Oregon. Just as we do here in this ho
 Now, GIS, the Ghost Investigators Society, GIS was started by Jenny Nielsen, Roger and Barbara McBeath, and Brendan Cook. Brendan is the webmaster of the GIS website. `www.ghostpix.com`. He's been conducting ghost research and ghost investigations in the field for the last three years. Brendan was very skeptical about electronic voice phenomena until he first recorded it for himself. That was about three and a half years ago. His desire to learn how EVP happens has been the driving force in his continuation of conducting ghost research and investigations. His goal is to help explain the phenomena of EVP. Since Barbara was a small child and able to read, she has researched and read everything she could get her hands on concerning true ghost experiences from true ghost stories of experiencers, as we get here on the air, to case files from ghost researchers in the field, plus her own interviews with those who have experienced ghost phenomena. Although she grew up with grandparents who had practiced spiritualism, and she indulged in it herself, at least until she reached young adulthood, her views have changed over the years toward the entities that she used to deal with in her seances and the ghosts that linger in our realm. She was raised not to fear the entities who were in her house as a child, and does not fear the ghosts who remain among us. She has been researching and investigating for over 30 years. Well, welcome back to the program, you two.
 
 [00:50:35] Barbara McBeath:  
-Thank you. It's nice to be back. Thank you, Art.
+Thank you. It's nice to be back.
+
+[00:50:37] Brendan Cook:  
+Thank you, Art.
 
 [00:50:38] Art Bell:  
 And Barbara, your last name, I do pronounce Macbeth. Is that correct?
