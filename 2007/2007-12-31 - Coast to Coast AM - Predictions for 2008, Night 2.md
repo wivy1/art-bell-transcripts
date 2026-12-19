@@ -794,7 +794,10 @@ Okay, I'm trying to understand what form a new market,
 Like maybe I don't know if it's like a barter system or something like that, where the middle class and lower middle class help each other more.
 
 [00:39:30] Art Bell:  
-All right. Well, that's actually very interesting. All right, your prediction is number 72, and it is a unique prediction indeed. A new kind of market, maybe barter makes the middle class rich. Well, why not? We'll be right back. Here I am. We're taking predictions for 2008. Now, racing from the Mountain States, Happy New Year there, toward the Pacific Coast, and me here in the High Desert, and all of you who are out west. Should be quite a celebration in Las Vegas, just over the hill from me. Every year, I have been doing exactly what I'm doing right now, and I've always missed the celebration in Las Vegas, and I understand it's really something. Perhaps one of these years. All right. If you have a good, psychically centered prediction, call me. If you don't, don't. Allow those who really have received the real thing to get through. In a moment, we continue. All right, back to the phones, back to your predictions, and tonight is indeed the last opportunity to record a numbered prediction, and we do assign each one a number. East of the Rockies, you're on the air. Hi.
+All right. Well, that's actually very interesting. All right, your prediction is number 72, and it is a unique prediction indeed. A new kind of market, maybe barter makes the middle class rich. Well, why not? We'll be right back.
+
+[00:39:47] Art Bell:  
+Here I am. We're taking predictions for 2008. Now, racing from the Mountain States, Happy New Year there, toward the Pacific Coast, and me here in the High Desert, and all of you who are out west. Should be quite a celebration in Las Vegas, just over the hill from me. Every year, I have been doing exactly what I'm doing right now, and I've always missed the celebration in Las Vegas, and I understand it's really something. Perhaps one of these years. All right. If you have a good, psychically centered prediction, call me. If you don't, don't. Allow those who really have received the real thing to get through. In a moment, we continue. All right, back to the phones, back to your predictions, and tonight is indeed the last opportunity to record a numbered prediction, and we do assign each one a number. East of the Rockies, you're on the air. Hi.
 
 [00:40:50] Caller 17 (Russ):  
 Well, Happy New Year to you, Mister Art Bell.
@@ -1457,7 +1460,10 @@ You're quite welcome.
 [01:16:20] Art Bell:  
 And take care. And your prediction is number 85. Now that's interesting. Two very similar descriptions of a UFO, this gentleman saying, "North, tracks north from Arizona and ends up over water, apparently disabled or in some distress." Boy, wouldn't it be something to get an undeniable, an absolutely undeniable thing of that magnitude, sighting of that magnitude? Even better if you know. I don't really want something to crash, but I do want some undeniable proof of what so many millions of us have been seeing in our skies. I've had two unambiguous sightings - two sightings where you went, "Wow, that's not from here," that kind of thing. And when you get something like that, it changes your life. And it drove me in the direction of this program and doing what we do. So, would I like to see something like that before leaving this planet? You bet I would.
 
-From the high desert and the great American Southwest, I'm Art Bell. Happy New Year here on the West Coast. Just had an opportunity to go in the other room and watch the New Year come in in Las Vegas. My goodness, what a celebration! So, I'm sure many of the rest of you did as well. I wonder if people on the East Coast waited out to see Las Vegas, or wait for the next day to see it on CNN, and they will, of course, repeat it. So if you missed it, you'll get to see it. It was really something. All right, we're doing predictions for the year that we're now in for a couple of more hours. Then we will seal them, put them in the Bell family vault, and bring them out next year and see how you did. No pros, no remote viewers or psychics, professional psychics or any of that. Just all of you making predictions for what you think is going to occur as this brand new year winds out. I'm Art Bell, and we'll be right back. Well, all right, back to the lines we go. Your predictions continue. Let's make it west of the Rockies. You're on the air. Happy New Year, and welcome.
+From the high desert and the great American Southwest, I'm Art Bell. Happy New Year here on the West Coast. Just had an opportunity to go in the other room and watch the New Year come in in Las Vegas. My goodness, what a celebration! So, I'm sure many of the rest of you did as well. I wonder if people on the East Coast waited out to see Las Vegas, or wait for the next day to see it on CNN, and they will, of course, repeat it. So if you missed it, you'll get to see it. It was really something. All right, we're doing predictions for the year that we're now in for a couple of more hours. Then we will seal them, put them in the Bell family vault, and bring them out next year and see how you did. No pros, no remote viewers or psychics, professional psychics or any of that. Just all of you making predictions for what you think is going to occur as this brand new year winds out. I'm Art Bell, and we'll be right back.
+
+[01:18:42] Art Bell:  
+Well, all right, back to the lines we go. Your predictions continue. Let's make it west of the Rockies. You're on the air. Happy New Year, and welcome.
 
 [01:18:50] Caller 31:  
 Happy New Year to you too. I would like to predict, and then I can explain why I believe this to be that this year, the seven-year agreement between the UN and Israel and Palestine will be confirmed.
@@ -1514,7 +1520,7 @@ About 40 minutes.
 Yeah. So you didn't hear about the landing?
 
 [01:20:54] Caller 32 (Sean):  
-Oh, jeez. I thought they were.
+Oh, jeez. I thought they would have landed.
 
 [01:20:56] Art Bell:  
 You didn't. You didn't hear about the landing? Are you serious?
@@ -2213,7 +2219,10 @@ Well, it's me.
 California. Hello.
 
 [01:55:20] Art Bell:  
-Hello. All right. See, you messed around too long. We don't have the time. I'll try and put you on hold. Stay right there. Here I am, the new year now racing toward Alaska, the Hawaiian Islands. That's it, folks. 2008. It's here and it's coming to you quickly. If it's not there yet, so what we're doing is predictions. One more hour of predictions for this year, and we will begin. Interestingly enough, with prediction number 101 in a moment. All right, I tried to squeeze one last prediction in, but the gentleman thought it was not me. Let's see if he's convinced by now. You're back on the air again, sir. If you waited, hello.
+Hello. All right. See, you messed around too long. We don't have the time. I'll try and put you on hold. Stay right there.
+
+[01:55:28] Art Bell:  
+Here I am, the new year now racing toward Alaska, the Hawaiian Islands. That's it, folks. 2008. It's here and it's coming to you quickly. If it's not there yet, so what we're doing is predictions. One more hour of predictions for this year, and we will begin. Interestingly enough, with prediction number 101 in a moment. All right, I tried to squeeze one last prediction in, but the gentleman thought it was not me. Let's see if he's convinced by now. You're back on the air again, sir. If you waited, hello.
 
 [01:56:06] Caller 46 (Rick):  
 It is you, Art. It's Rick in Concord, California. First of all, congratulations on kicking the nicotine. I need to do that.

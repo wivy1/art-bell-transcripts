@@ -605,7 +605,10 @@ Oh, I understand. Here's the problem.
 Well, okay. Okay, but if you understand, then explain to me how that would be.
 
 [00:50:02] Kent Hovind:  
-Sure. The word replenish back in the 1600s meant fill. That's all it meant.
+Sure. The word replenish back in the 1600s meant fill.
+
+[00:50:07] Art Bell:  
+That's all it meant.
 
 [00:50:08] Art Bell:  
 Okay.
@@ -626,7 +629,7 @@ Well, if there's that much change in meaning and things, then how can you know t
 You mean the version of the creation or the version of the Bible?
 
 [00:50:50] Art Bell:  
-Well, the version of that you believe creation, obviously. If you admit flaws, replenish- replenish meaning then versus the meaning now, then wouldn't those same errors apply to probably what you believe?
+Well, the version of that you believe creation, obviously. If you admit flaws, plenish, replenish, the meaning then versus the meaning now, then wouldn't those same errors apply to probably what you believe?
 
 [00:51:07] Kent Hovind:  
 Well, no, I didn't. I didn't say there's any flaws. What's happened? The English language has changed. When I was a kid, the word "cool" meant not hot.
@@ -722,7 +725,7 @@ Forty-four hundred years.
 That'd be about twenty-four hundred BC. Which you get is Noah and his family getting off the ark about forty-four hundred years ago. You have highly intelligent people living four hundred years for the first few generations, so the accumulated knowledge would not be lost so quickly like it is today. You know.
 
 [00:56:53] Art Bell:  
-By the way, Doctor, have they found the ark? Is that thing on Ararat? Is the ark found?
+By the way, Doctor, have they found the ark? Is it that thing on Ararat? Is the ark found?
 
 [00:56:58] Kent Hovind:  
 Well, there's quite a controversy about where it is, and even among creationists and Christians, there are two competing theories.
@@ -773,7 +776,7 @@ Right?
 So they really got, yeah, they got big. But the Bible says in Genesis chapter 1, verses 29 and 30, that everything was vegetarian before, at least before the fall, and probably before the flood. So these big T-Rex would not be harmful to people. There's been quite a few studies on T-Rex that indicate the bones of his face are kind of thin and
 
 [00:59:37] Art Bell:  
-Right. But what I'm asking is how they got from that big to today's little smallots.
+Right. But what I'm asking is how they got from that big to today's little small ones.
 
 [00:59:43] Kent Hovind:  
 Well, I don't know. I'm sure quite a few of the species are totally extinct. They're gone. I think people killed many. The climate changes after the flood would have wiped out quite a few also. All through history, they're known as dragons, and there are many reported slayings of dragons, even in the last few hundred years.
@@ -1034,7 +1037,7 @@ Yeah, it's a bad book if it's not true because it's making claims that are simpl
 Really?
 
 [01:13:01] Kent Hovind:  
-Oh, it's very difficult. Had one last week in Pennsylvania, two to three days ago, and that's the last one on the books. So if you get any professors that are brave enough to defend their religion.
+Oh, it's very difficult. I had one last week in Pennsylvania, two to three days ago, and that's the last one on the books. So if you get any professors that are brave enough to defend their religion.
 
 [01:13:11] Art Bell:  
 Well, see, they, you know, they wouldn't say it's a religion. You know that.
@@ -1054,8 +1057,11 @@ Okay.
 [01:13:57] Kent Hovind:  
 Science magazine, volume 141: living mollusk shells carbon-dated 2,300 years old. They're still alive. Antarctic Journal, volume 6, page 211: a freshly killed seal was carbon-dated 1,300 years old. They just killed it. Science magazine, volume 224: shells from living snails, carbon-dated 27,000 years old. I mean, I can give you a list as long as my leg of examples where it just doesn't work. Here's a quote from proceedings from the 12th Nobel Symposium. He said, "If a carbon-14 date supports our theories, we put it in the main text. If it does not entirely contradict them, we put it in a footnote. If it is completely out of date, we just drop it." They pick the dates they want. Here's the Anthropological Journal of Canada, volume 19. This guy said, "No matter how useful it is, though, the radiocarbon method is still not capable of yielding accurate and reliable results. There are gross discrepancies. The chronology is uneven and relative, and the accepted dates are actually selected dates. The whole blessed thing is nothing but 13th century alchemy, and it all depends on which funny paper you read."
 
+[01:15:13] Kent Hovind:  
+I agree.
+
 [01:15:13] Art Bell:  
-I agree. So nothing less is at stake here than whether the Bible is a good book or a bad book.
+So nothing less is at stake here than whether the Bible is a good book or a bad book.
 
 [01:15:20] Kent Hovind:  
 Well, it's- see, the creation-evolution question.
@@ -1628,7 +1634,10 @@ Yes, sir.
 Hey, what are you guys doing? Chilling like villains?
 
 [01:44:09] Art Bell:  
-Yes. I've been to Winnipeg. Beautiful place.
+Yes.
+
+[01:44:10] Kent Hovind:  
+I've been to Winnipeg. Beautiful place.
 
 [01:44:12] Caller 9:  
 Thank you. At any rate, I got a point for the doctor. It can pretty much prove his point, like we're talking about. And I also want to mention about last night's program as well.
@@ -1781,7 +1790,7 @@ Well, I think there's an assumption you're missing here.
 What's that?
 
 [01:54:50] Kent Hovind:  
-When they found the coelacanths, the big fish in the Indian Ocean, you know, that they had said had been dead for 70 million years, they found some. They've got, you know, quite a few species have been found, specimens have been found. People looked at the coelacanth and said, "Wow, look at this! It survived for 70 million years." It never dawned on them to consider that possibly their whole worldview is wrong. And even what you just said, you know, Michael Cremo has a picture of the bell found in a lump of coal, or the iron pot found in a lump of coal, or I got his book here in front of me, page 113, the gold chains. People broke open a lump of coal and there's a gold chain inside.
+When they found the coelacanths, the big fish in the Indian Ocean, you know, that they had said had been dead for 70 million years, they found some. They've got, you know, quite a few species have been found, or specimens have been found. People looked at the coelacanth and said, "Wow, look at this! It survived for 70 million years." It never dawned on them to consider that possibly their whole worldview is wrong. And even what you just said, you know, Michael Cremo has a picture of the bell found in a lump of coal, or the iron pot found in a lump of coal, or I got his book here in front of me, page 113, the gold chains. People broke open a lump of coal and there's a gold chain inside.
 
 [01:55:25] Art Bell:  
 Right.
@@ -2477,7 +2486,7 @@ Well, no, that's not true. In order to make the Pangaea map,
 Look at them. You look at the.
 
 [02:25:55] Kent Hovind:  
-But I know. I taught earth science. So when you look at the Pangaea map, you know they put all the continents together and it looks really cute. The problem is they had to shrink Africa about 35% to make them fit. They took out all of Mexico, all of Central America. They twisted Africa one way, twisted Europe the other way. And people ask me all the time, "You think the continents were ever connected?" I say, "What do you mean, were they? They still are." There's never been a time when they weren't. You know, the low places are full of water. That's all. It doesn't mean it's hollow down there.
+But I know. I taught earth science. So when you look at the Pangaea map, you know they put all the continents together and it looks really cute. The problem is they had to shrink Africa about 35% to make them fit. They took out all of Mexico, all of Central America. They twisted Africa one way, twisted Europe the other way. And people ask me all the time, "Do you think the continents were ever connected?" I say, "What do you mean, were they? They still are." There's never been a time when they weren't. You know, the low places are full of water. That's all. It doesn't mean it's hollow down there.
 
 [02:26:20] Art Bell:  
 That's true. That's true. All right. First-time caller line. Time is close to up, but you're on the air with Dr. Kent Hovind.
@@ -2510,7 +2519,13 @@ Oh, I do too. I mean, that's a lot of nostrils.
 Yes, there it is. I mean, and then you
 
 [02:26:59] Art Bell:  
-On one boat. Yeah, it is a problem. And Dr. Hovind has said that he doesn't have an answer for all of this, but that doesn't mean that.
+On one boat. Yeah.
+
+[02:27:00] Kent Hovind:  
+It is a problem.
+
+[02:27:01] Art Bell:  
+And Dr. Hovind has said that he doesn't have an answer for all of this, but that doesn't mean that.
 
 [02:27:05] Kent Hovind:  
 Well, but let me ask him a question though. Art, if you find it hard to believe, do you find do you believe in evolution?
@@ -2591,4 +2606,16 @@ All right.
 Outside the U.S., 850. Website is `drdino.com`. D-R-D-I-N-O dot com.
 
 [02:29:58] Art Bell:  
-Good enough. Listen, my friend, thank you so much for being here. All right, have a good night. We'll do it again. All right, bye bye. Take care. He sounds every bit as lively as he did years ago, maybe even a little more so. It's been a pleasure. It really has. Tomorrow night, William Thomas contrails. For now, I'm Art Bell from the High Desert. Ta-ta.
+Good enough. Listen, my friend, thank you so much for being here.
+
+[02:30:01] Kent Hovind:  
+All right.
+
+[02:30:02] Art Bell:  
+Have a good night. We'll do it again. All right.
+
+[02:30:04] Kent Hovind:  
+Bye bye.
+
+[02:30:05] Art Bell:  
+Take care. He sounds every bit as lively as he did years ago, maybe even a little more so. It's been a pleasure. It really has. Tomorrow night, William Thomas contrails. For now, I'm Art Bell from the High Desert. Ta-ta.

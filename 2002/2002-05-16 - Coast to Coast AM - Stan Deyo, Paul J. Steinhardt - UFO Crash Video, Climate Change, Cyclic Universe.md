@@ -686,7 +686,7 @@ So there's something more subtle going on, and it has to do with the fact that t
 Wow.
 
 [00:56:16] Paul J. Steinhardt:  
-And then when you get to stronger forms where gravity gravitational field is even stronger, like in the presence of a large cluster of galaxies, then you see dramatic deviations from Newton's laws. Not you know you could have even more dramatic deviations, and then it turns out what we've discovered is that the universe is filled with a form of energy which is far from our everyday experience, something with a very large negative pressure, which cause which when you again when you put that into Einstein's theory says instead of doing what everything else we're familiar with does, which is gravitationally attract, this stuff actually gravitationally repels, and because it's most of the stuff in the universe, it's causing the expansion of the universe to speed up now rather than-
+And then when you get to stronger forms where gravity gravitational field is even stronger, like in the presence of a large cluster of galaxies, then you see dramatic deviations from Newton's laws. Not you know you could have even more dramatic deviations, and then it turns out what we've discovered is that the universe is filled with a form of energy which is far from our everyday experience, something with a very large negative pressure, which cause which when you again when you put that into Einstein's theory, it says, instead of doing what everything else we're familiar with does, which is gravitationally attract, this stuff actually gravitationally repels, and because it's most of the stuff in the universe, it's causing the expansion of the universe to speed up now rather than-
 
 [00:56:58] Art Bell:  
 Yes, but doesn't that sort of underscore something from nature? In other words, with any magnet, everybody knows we've got you know two poles that attract, and then you can reverse it and it repels. So, if we have the one force in nature, then doesn't it make sense that we have this other force that you're describing that repels?
@@ -836,7 +836,7 @@ We would. We would have evidence that it was coming.
 Oh, really?
 
 [01:10:43] Paul J. Steinhardt:  
-Well, the first thing would be happening, which is the part that we're already seeing, is that the universe begins to accelerate. That's a very, very early warning of maybe trillion year, maybe a trillion years ahead of us, or a hundred trillion years ahead of us is when this next cycle would begin.
+Well, the first thing that would be happening, which is the part that we're already seeing, is that the universe begins to accelerate. That's a very, very early warning of maybe trillion year, maybe a trillion years ahead of us, or a hundred trillion years ahead of us is when this next cycle would begin.
 
 [01:10:59] Art Bell:  
 Good.
@@ -848,7 +848,7 @@ And as we get very close to it, if you imagine some future, you know, far future
 The laws of physics, as we know them, would begin changing in front of our eyes.
 
 [01:11:28] Paul J. Steinhardt:  
-That's the way the conventional yes, yes, and there was the sort of conventional elementary textbook laws of physics would begin to change because really behind it all is a more subtle law of physics which incorporates the our everyday experience but expands it to include effects that would be occurring at this-
+That's the way the conventional yes, yes, and there was the sort of conventional elementary textbook laws of physics would begin to change because really behind it all is a more subtle law of physics which incorporates the our everyday experience but expands it to include effects that would be occurring at this time.
 
 [01:11:46] Art Bell:  
 Could you describe what some of those effects would be, or is that too far out on a limb?
@@ -956,7 +956,7 @@ Yes, it's a fundamental limitation that was forced upon us.
 So one certainly then has to contemplate the possibility that although we may get to other planets, the likelihood of our reaching out, really reaching out, with what we can see in physics right now, really presents us with a more or less hopeless situation.
 
 [01:23:06] Paul J. Steinhardt:  
-Certainly limits us to a small neighborhood.
+It certainly limits us to a small neighborhood.
 
 [01:23:11] Art Bell:  
 So then, one might imagine that it would be possible that you would never, ever, or it might even be probable that you would never ever contact other life, even though we imagine it to be there.
@@ -1247,7 +1247,7 @@ Well, one of the things that we've pointed out in this model is in proposing the
 Professor, have you heard reports that some of our early spacecraft that are now way out there are experiencing a strange phenomena? They're beginning to slow up inexplicably. They're beginning to slow up, and the farther out they get, the more they're beginning to slow. Have you heard any of those reports?
 
 [01:59:51] Paul J. Steinhardt:  
-Yeah, I'm familiar with what you're talking about, and it's been an interesting. It's inside an interesting analysis may be the cause of that, and the causes range from anything could be that there's more matter between us and them than we thought, to the matter equaling. There are just physical effects that weren't properly accounted for.
+Yeah, I'm familiar with what you're talking about, and it's been an interesting. It's inside an interesting analysis may be the cause of that, and the causes range from anything—it could be that there's more matter between us and them than we thought, to the matter equaling. There are just physical effects that weren't properly accounted for.
 
 [02:00:20] Art Bell:  
 Matter equaling resistance.
@@ -1361,7 +1361,7 @@ Thank you.
 You deal in it's such an interesting field that you're in, theoretical physics. Such a constantly changing field. Are most people in your field fairly open-minded? In other words, as they see changes like yours coming along, would you regard the great percentage of people in your field as open-minded, or more apt to be protective of cherished paradigms and papers that have been written and so forth?
 
 [02:13:10] Paul J. Steinhardt:  
-I think I'm proud to say that I think the people in my field are very open-minded. In order for an idea to be a good idea, it has to satisfy certain criteria, and it has to explain things that we observe. But if it does that, I think people are very open-minded to new ideas. Think sometimes the public has the idea that we're kind of wedded. I mean, I often get letters from the public saying, you know, scientists are so wedded to Einstein and his theories that you're not willing to recognize there might be problems with them, and they don't understand that we'd be more than proud to be the first person to find those problems if we could prove that they were there. But so indeed, we're very open. I think the community as a whole is a very open-minded.
+I think I'm proud to say that I think the people in my field are very open-minded. In order for an idea to be a good idea, it has to satisfy certain criteria, and it has to explain things that we observe. But if it does that, I think people are very open-minded to new ideas. I think sometimes the public has the idea that we're kind of wedded. I mean, I often get letters from the public saying, you know, scientists are so wedded to Einstein and his theories that you're not willing to recognize there might be problems with them, and they don't understand that we'd be more than proud to be the first person to find those problems if we could prove that they were there. But so indeed, we're very open. I think the community as a whole is a very open-minded.
 
 [02:13:56] Art Bell:  
 There was this interesting study done some years ago, the Brookings study, which you may never have heard of, but basically the Brookings Institute was commissioned to sort of rummage around with the concept of alien, some alien life form showing up here on Earth, and they basically decided that the groups that would have the greatest difficulty with such an occurrence would be your group, scientists, that they would instead of the Bible Belt going berserk, and there might be some of that, and other social institutions collapsing. Scientists like yourself would have the most difficulty with it. I'm sure you would argue with that, wouldn't you?
@@ -1610,7 +1610,7 @@ Is it possible that some of the computational capability would come from another
 That's what theoretical physics tends to do. It tugs and pulls on even your wildest dreams. My guest is Dr. Paul Steinhardt, and that's the business he's in from Princeton. I'm Art Bell. This is Coast, and we'll be right back.
 
 [02:32:54] Art Bell:  
-My guest is Dr. Paul Steinhardt, and he's the Albert Einstein Professor in Science at Princeton University, member of the faculty in both the Department of Physics and Department of Astrophysical Sciences. Received his B.S. in Physics at Caltech, M.A. in Physics in '75, Ph.D. in Physics '78 at Harvard. A Fellow of the American Physical Society and a member of the National Academy of Sciences. So you know who you're listening to here. Back now to my guest, who's got two books: one called "Quasicrystals: The State of the Art," and the other, "The Physics of Quasicrystals." What are quasicrystals?
+My guest is Dr. Paul Steinhardt, and he's the Albert Einstein Professor in Science at Princeton University, a member of the faculty in both the Department of Physics and Department of Astrophysical Sciences. Received his B.S. in Physics at Caltech, M.A. in Physics in '75, Ph.D. in Physics '78 at Harvard. A Fellow of the American Physical Society and a member of the National Academy of Sciences. So you know who you're listening to here. Back now to my guest, who's got two books: one called "Quasicrystals: The State of the Art," and the other, "The Physics of Quasicrystals." What are quasicrystals?
 
 [02:33:37] Paul J. Steinhardt:  
 That's a good question. That's pretty far from cosmology. They're a new kind of solid that we proposed in the 1980s, which can have symmetries which ordinary crystals can't. So it's been known for thousands of years that crystals only assume certain forms, and for example, they cannot have five-fold symmetry. And what we showed was that there's actually a way of making ordering atoms to have five-fold symmetry and other what were thought disallowed symmetries. And at the same time, people in the laboratory have managed to synthesize new materials with these novel symmetries. And so it's a whole separate field of endeavor that I work in to try to understand their properties.
@@ -1793,4 +1793,10 @@ Professor, it has been such a pleasure. We're out of time. Show's over. Boom! Ju
 Well, thank you very much. I've enjoyed your questions very much, and the audience. And I'm really glad to hear that you're feeling better.
 
 [02:52:04] Art Bell:  
-Thank you, and good night, my friend. Take care, Professor Paul Steinhardt. From the high desert, I'm Art Bell. Good night.
+Thank you, and good night, my friend.
+
+[02:52:06] Paul J. Steinhardt:  
+Take care.
+
+[02:52:07] Art Bell:  
+Professor Paul Steinhardt. From the high desert, I'm Art Bell. Good night.
