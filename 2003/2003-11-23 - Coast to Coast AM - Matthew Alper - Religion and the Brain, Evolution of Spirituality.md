@@ -215,7 +215,13 @@ Fine.
 I happened on that show just as it was beginning on the solar eclipse. Oh. Oh my gosh. What a program!
 
 [00:36:41] Art Bell:  
-What a program! Believe it. Discovery HD and or even just Discovery, I guess,
+What a program!
+
+[00:36:43] Caller 4 (Kathy):  
+I can't believe it.
+
+[00:36:44] Art Bell:  
+Discovery HD and or even just Discovery, I guess,
 
 [00:36:47] Caller 4 (Kathy):  
 But it was beautiful. The sky, it was so clear, and then they showed. You could even see the mountain peaks. They said of the moon, and then they saw the black spots on the sun.

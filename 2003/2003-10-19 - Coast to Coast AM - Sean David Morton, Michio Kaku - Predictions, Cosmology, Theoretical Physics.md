@@ -902,7 +902,7 @@ No. Who knows what's really out there?
 But I mean, the smallest things are like universes of their own.
 
 [01:28:58] Michio Kaku:  
-That's right. There's a new law of physics opening up each time you go to a new realm, and so the world of quarks obeys what is called the quantum theory, but the world of the very large, when we talk about 10 million light years, right? The world of the very large obeys the theory of relativity, and so the astonishing thing is that even though we can go by powers of ten from the quarks all the way to the Big Bang and the larger universe and back again, physics we can't do that yet. Physics is not continuous. We have the theories are very big, and we have the theories are very small, and the two theories have to be unified together to give us a theory that will work over all these powers of ten, and we don't have that yet. That of course is what we think string theory will solve. We think that is the leading candidate which will give us a theory that is uniform throughout all these powers of ten. But right now we have to use two theories in order to understand these two realms: the realm of the atom and the realm of the galaxies and the universe.
+That's right. There's a new law of physics opening up each time you go to a new realm, and so the world of quarks obeys what is called the quantum theory, but the world of the very large, when we talk about 10 million light years, right? The world of the very large obeys the theory of relativity, and so the astonishing thing is that even though we can go by powers of ten from the quarks all the way to the Big Bang and the larger universe and back again, physics we can't do that yet. Physics is not continuous. We have the theory of the very big, and we have the theory of the very small, and the two theories have to be unified together to give us a theory that will work over all these powers of ten, and we don't have that yet. That of course is what we think string theory will solve. We think that is the leading candidate which will give us a theory that is uniform throughout all these powers of ten. But right now we have to use two theories in order to understand these two realms: the realm of the atom and the realm of the galaxies and the universe.
 
 [01:30:00] Art Bell:  
 That little one inch, perhaps one inch equation that would bring everything together, Professor. If I were to ask you for, you know, I asked you to tell us what it would bring us. If you had that solved, what kind of bomb could you make?
@@ -1112,10 +1112,10 @@ That's because yeah, that's because they are in free fall.
 Yes,
 
 [01:44:23] Michio Kaku:  
-And they're falling at the same rate the rocket ship falls, and so we have this illusion that there's no gravity in outer space. Many textbooks get this wrong, by the way. There's plenty of gravity out of space. You know that's how this.
+And they're falling at the same rate the rocket ship falls, and so we have this illusion that there's no gravity in outer space. Many textbooks get this wrong, by the way. There's plenty of gravity in outer space, you know.
 
 [01:44:36] Art Bell:  
-But not enough to pull you toward any specific place. I mean you have you push off. You have velocity. You float across.
+That's how this is going to be. But not enough to pull you toward any specific place. I mean you have you push off. You have velocity. You float across.
 
 [01:44:48] Michio Kaku:  
 Only because in a spaceship you're in free fall.

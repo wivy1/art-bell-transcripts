@@ -1921,10 +1921,19 @@ Well, if there's a crossroads for the whole world, depending on what's going on,
 That'll be the day.
 
 [01:36:02] Caller 26 (Susan):  
-Well, but that will be the day.
+Well—
+
+[01:36:03] Art Bell:  
+But that will be the day.
 
 [01:36:04] Art Bell:  
-That's what you're saying. All right, good enough. Okay. It's number twenty-five. Thank you. But I'll tell you, if I were, if our fate as a planet depended upon our behavior, our ethical, moral behavior, well, see you on the other side, baby. East of the Rockies, you're on the air.
+That's what you're saying.
+
+[01:36:04] Caller 26 (Susan):  
+That's what happens.
+
+[01:36:05] Art Bell:  
+All right, good enough. Okay. It's number twenty-five. Thank you. But I'll tell you, if I were, if our fate as a planet depended upon our behavior, our ethical, moral behavior, well, see you on the other side, baby. East of the Rockies, you're on the air.
 
 [01:36:28] Caller 27 (Ramona):  
 Hi.
