@@ -278,7 +278,7 @@ Unbreakable.
 And it's like one of my buddy's girlfriends. I didn't know like she reads people. I never knew that. Yeah. And she told me when she was staring at me and she was like, "You have someone that watches over you." And I thought, you know, she was weird, you know. But then after a while, I started thinking about all this stuff and went, "Well, maybe this is true."
 
 [00:29:02] Art Bell:  
-Well, listen, sir, I don't know what to tell you. Try not to test it. Yeah. All right. Take care. Try not to test that a lot. That sure sounds like unbreakable though. That'd be something? You imagine that? Did you see the movie Unbreakable? I guess that it would begin to dawn on you slowly, the way it did in that movie. You know, and you'd go home and you'd ask your wife or your lover or whatever. Can you remember the last time I was sick? That's how it began. Then he went in, talked to his boss. Can you remember the last time I had a sick day? And it took off from there. Unbreakable was an interesting movie. No matter what would happen to you, you just you know you would not. I believe he came out of a totally fatal train wreck, was the only one to walk away and did it without a scratch. You know that kind of a story. West of the Rockies, you're on the air. Hello.
+Well, listen, sir, I don't know what to tell you. Try not to test it. Yeah. All right. Take care. Try not to test that a lot. That sure sounds like unbreakable though. That'd be something? You imagine that? Did you see the movie Unbreakable? I guess that it would begin to dawn on you slowly, the way it did in that movie. You know, and you'd go home and you'd ask your wife or your lover or whatever. Can you remember the last time I was sick? That's how it began. Then he went in and talked to his boss. Can you remember the last time I had a sick day? And it took off from there. Unbreakable was an interesting movie. No matter what would happen to you, you just you know you would not. I believe he came out of a totally fatal train wreck, was the only one to walk away and did it without a scratch. You know that kind of a story. West of the Rockies, you're on the air. Hello.
 
 [00:29:57] Caller 5 (Dan):  
 Hi, Art. Hello. Dan in Idaho Falls.
@@ -916,7 +916,7 @@ Do you happen to know how NASA explains these massive vegetation? What do they s
 I don't know. I don't know exactly. I think, if I'm not mistaken, I think they were they talk of something having to do with permafrost in regard to these trees, but or these vegetation areas that we're calling that. But you would have to ask them for more elaboration on it. But of course, as you know, NASA very rarely, ever, you know, confronts the thing head on.
 
 [01:00:49] Art Bell:  
-Well, as you know, there's been a recent big change at NASA, the head of the helm,
+Well, as you know, there's been a recent big change at NASA, at the head of the helm,
 
 [01:00:54] Michael C. Luckman:  
 Yeah.
@@ -1003,7 +1003,7 @@ I'm not sure at what resolution. The I had asked Tom Van Flandern, by the way, t
 All right, we were talking about polls a minute ago. Yeah. For a long time, the American public didn't want really a damn thing to do with going to Mars. It was going to cost a whole lot of money. Now, all of a sudden, those numbers do appear to be changing in favor of a manned mission to Mars. Yeah. Now, have we been getting slow release information designed to do exactly that and build us toward, you know, a consensus to? By God, we've got to get to Mars. Do you believe that's been going on?
 
 [01:07:53] Michael C. Luckman:  
-Yeah, I think so. I think so. I don't think that all these pictures necessarily would be available to us. Obviously, when they dumped 65,000 pictures out, they knew that it'd be pored over by people like you and me and so many other scientists, astronomers, whatnot. And so they allowed them out. I think that that says quite a lot right there. There is also a very much a I would say a political effect.
+Yeah, I think so. I think so. I don't think that all these pictures necessarily would be available to us. Obviously, when they dumped 65,000 pictures out, they knew that it would be pored over by people like you and me and so many other scientists, astronomers, and whatnot. And so they allowed them out. I think that that says quite a lot right there. There is also a very much a I would say a political effect.
 
 [01:08:22] Art Bell:  
 Well, I know, but that's a little like you know if you if you're an attorney, you're in the middle of a lawsuit. You request a document, and they bring in a warehouse. You know, and they bring in a warehouse of documents, and you've got to go through that warehouse to maybe find the document you're looking for. They can drown you in information.
@@ -1243,7 +1243,7 @@ Hopefully.
 There are many in the UFO community, Michael, that believe there are good guys and bad guys among the Heinz 57 aliens that are out there.
 
 [01:22:44] Michael C. Luckman:  
-Well, I do. I don't know about the variety, the number. You know, I don't know about that, but I do think that the majority of the beings out there are positive. But I also think there could be some absolutely vicious ones out there. You know, but on the other hand, I think that you know, looking at the overall situation that we find ourselves in, that it would make sense for us to you know attempt a contact as opposed to just not doing that.
+Well, I do. I don't know about the variety, the number of, you know, I don't know about that, but I do think that the majority of the beings out there are positive. But I also think there could be some absolutely vicious ones out there. You know, but on the other hand, I think that you know, looking at the overall situation that we find ourselves in, that it would make sense for us to you know attempt a contact as opposed to just not doing that.
 
 [01:23:11] Art Bell:  
 Maybe, maybe, Michael. But I mean, how do we look through the keyhole before we open the door?
@@ -1389,7 +1389,7 @@ Yeah, I do. But the fact, of course, the ultimate indication that they, at least
 To which you would say, "What?"
 
 [01:38:27] Michael C. Luckman:  
-I don't know what the answer is. I mean, you could say in regard to God for those who believe in God, I'm one of them. That you know, how do you explain churches burning down, millions of other tragedies happening throughout history? I don't know what the answer.
+I don't know what the answer is. I mean, you could say in regard to God for those who believe in God, I'm one of them. That you know, how do you explain churches burning down, millions of other tragedies happening throughout history? I don't know what the answer is.
 
 [01:38:42] Art Bell:  
 Well, I certainly don't know what the answer is with regard to God's thing. Maybe it's free will. I don't know. But with regard to aliens, one answer might be that they don't have our best interests necessarily at heart. Maybe they're waiting for us to blow ourselves the hell off the face of the Earth, which we've come pretty close to a few times already.
@@ -1473,7 +1473,7 @@ Once again, here is Michael C. Luckman, and Michael, it looks like the your webs
 Cosmic Majority has met up with the Art Bell Majority, and I'm told it's slowing to a crawl and actually sort of stopped right now.
 
 [01:48:09] Michael C. Luckman:  
-Oh God. Well, you know, I got to tell you that we got just in the announcement on your website, we got 10,000, actually about 10,800 hits.
+Oh God. Well, you know, I got to tell you that we got just from the announcement on your website, we got 10,000, actually about 10,800 hits.
 
 [01:48:21] Art Bell:  
 You mean just as we had you listed as a guest?
@@ -1503,7 +1503,7 @@ Yeah.
 And I'm getting a lot of messages like that, and one of them is somebody a voice that you will recognize. It's Richard C. Hoagland. Richard, you're on the air with Michael.
 
 [01:49:25] Richard C. Hoagland:  
-Evening, guys. Hi. How you doing, Michael? It's been
+Evening, guys. Hi. How you doing, Michael? It's been a while.
 
 [01:49:31] Art Bell:  
 Yeah, it's been a while.
@@ -1674,7 +1674,7 @@ How long have I known about it?
 Have you known about it?
 
 [01:53:20] Michael C. Luckman:  
-I've known about it in recent times. I mean, not from the very beginning, but I've known about it recently.
+Well, I've known about it in recent times. I mean, not from the very beginning, but I've known about it recently.
 
 [01:53:24] Richard C. Hoagland:  
 Well, how long?
@@ -1879,7 +1879,14 @@ Let me very quickly check something on my website just before we jump into the p
 
 Okay, just before we get back to Michael, Richard and Linda in Seattle sent this to me about an hour ago. "Hello, Art. I don't know if you read your email." Obviously, I do. "But I thought I would send you this redesigned picture of yours, sort of back to you. I looked at your website and loved the site with your visit to the site where Somewhere in Time the movie was made." Yes, I did go there with my soulmate, my wife. "My wife and I also loved the movie. Time traveling is something I find fascinating. I'd love to go back to Michelangelo and Leonardo's time and just stay there and learn painting from them. I was surprised your wife was is from another country. That's cool. When you mentioned that you were in the Air Force and were stationed in Okinawa, that was even more cool. I'm a product of a mixed marriage. My father was in the Air Force stationed in Japan in the '50s and married my cute little Japanese mom, thus I was born in southern Japan. Enough about me, Mr. Bell. Thank you for the program. My wife found you on the radio a few years back, and we've listened to you on a regular basis since. Your topics are refreshing." Years back, let's see. Let me plow through all the nice things they're saying. "Some of your topics stir my artistic imagination and gives me great subject matter to paint, like your wife. When I saw one particular sight of Ramona standing in that beautiful wine-colored dress in a nice flowing pose, you know, I thought I'd make something mysterious from it, send it to you. Hope I didn't make you mad by redoing the picture. If you look at the picture, you created a nicely composed shot." Thank you. I did, yes, with the hotel in the background. "It would make for a great full-size painting in oils, very 19th century. Well, sir, thank you again for your show. You're awesome." Well, I'm going to eliminate the kudos here. What she sent was the most beautiful picture that she did, and here it is. It's now on my website at `artbell.com`. It's entitled Ramona Somewhere in Time Painting, and it's awesome. I mean, this really is awesome work. You know, it comes from a real photograph that we took at the hotel, and all she did was a little artistic work with it, and it really is cool. That is my wife, Ramona, my soulmate, and that is the hotel from Somewhere in Time, in the background, and that's exactly where we took that photograph. And that's on my website right now. Really, really cool. So I want to thank Richard and Linda in Seattle, and Ramona will be waking up shortly. She's taking a nap. When she wakes up, I'm sure she's going to be very complimentary. It's a beautiful picture, and she has very long hair, as you can see, and that's caught very well in this as well. Really cool. On my website right now at `artbell.com`, first item under what's new. You might let me know what you think, but that's a real photograph, a little artistic interpretation. Really, really cool. So we just slammed that right up on the site just this minute.
 
-All right, back now to Michael C. Luckman. And Michael, if you're ready, I've got the public ready for you. Absolutely ready. Here they come. Let's see what happens. First time caller, you're on the air with Michael Luckman. Hi.
+[02:12:05] Art Bell:  
+All right, back now to Michael C. Luckman. And Michael, if you're ready, I've got the public ready for you.
+
+[02:12:11] Michael C. Luckman:  
+Absolutely ready.
+
+[02:12:12] Art Bell:  
+Here they come. Let's see what happens. First time caller, you're on the air with Michael Luckman. Hi.
 
 [02:12:18] Caller 10:  
 Hi. How are you?
@@ -2191,7 +2198,7 @@ Oh, hi. This is Julie from Philadelphia.
 Yes.
 
 [02:30:06] Caller 15 (Julie):  
-My line is absolutely fascinating, and I just wondered, could Michael tell us how we could get involved with the Cosmic Number? What is it, Cosmic Majority?
+I find this absolutely fascinating, and I just wondered, could Michael tell us how we could get involved with the Cosmic Number? What is it, Cosmic Majority?
 
 [02:30:19] Michael C. Luckman:  
 `Cosmicmajority.com`. Yeah. Well, once we can get our website back out, apparently everyone's been trying to get through, and you would go to `cosmicmajority.com`, or you could send us a an email at nebula- neb- I'm sorry, `nebula2002@aol.com`, and we'll be happy to give you membership information.
@@ -2251,7 +2258,7 @@ What type of effect? What's the time frame of that? Does it happen every 3,500, 
 All right, let's ask about that. There are many who feel that Mr. Sitchin's planet or the star associated with it is indeed on the way. The rumors are everywhere. I assume you've heard them, Michael.
 
 [02:32:11] Michael C. Luckman:  
-I have heard them. I have heard them. Two scientists recently just made some kind of a statement regard to it. What effect will it have? Well, I guess it remains to be seen. Yeah, I mean it could be catastrophic theoretically. And if we, you know, go by as the planet comes closer, the gravitational pull could cause all kinds of different problems. I'm not so sure about a actual pole shift, which would be the ultimate worst thing that could happen. But we'll just have to see.
+I have heard them. I have heard them. Two scientists recently just made some kind of a statement in regard to it. What effect will it have? Well, I guess it remains to be seen. Yeah, I mean it could be catastrophic theoretically. And if we, you know, go by as the planet comes closer, the gravitational pull could cause all kinds of different problems. I'm not so sure about a actual pole shift, which would be the ultimate worst thing that could happen. But we'll just have to see.
 
 [02:32:41] Art Bell:  
 Pole shift would be really bad. Really, very bad. Yeah. East of the Rockies, you're on the air with Michael C. Luckman. Hi.
