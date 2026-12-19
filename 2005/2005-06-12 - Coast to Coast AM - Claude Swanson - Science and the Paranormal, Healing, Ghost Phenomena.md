@@ -637,7 +637,7 @@ Where he would go into you know the basement of a shielded room at Stanford, and
 Well, I would assume the first thing you did was verify that this really was being done. Did you do that?
 
 [00:41:11] Claude Swanson:  
-I did. Yeah. There's once you have that first clue, and start looking at the literature. I found out where there were published papers about this and books. And the more you look, the more you find. And there's just an enormous literature out there, even in the '80s. But unfortunately, growing up in this country, we have we're kind of taught that this stuff is all hoax. It's all you know, someone's making it up. Not don't believe it, especially in the sciences. That's the prevailing culture.
+I did. Yeah. There's once you have that first clue, and start looking at the literature. I found out where there were published papers about this and books. And the more you look, the more you find. And there's just an enormous literature out there, even in the '80s. But unfortunately, growing up in this country, we have we're kind of taught that this stuff is all hoax. It's all you know, someone's making it up. I don't believe it. Especially in the sciences, that's the prevailing culture.
 
 [00:41:40] Art Bell:  
 I would certainly think so. I mean, at Princeton or MIT, you know, eyebrows will be raised and people will chuckle and so forth.
@@ -1387,7 +1387,13 @@ No. Oh my God.
 That's wonderful. No, I haven't.
 
 [01:33:56] Art Bell:  
-It's remarkable stuff. It's contemporary. It's real time. It's you know, change resistor and capacitors so and so to improve the ability for me to get through that kind of stuff. I'll tell you what. Something new, for example, this thing on orbs, which I've always had kind of in my gray box, if you will. Gray box is a good way to put it. To steal that from my friend up north. It really has always been in a gray box. But how exciting is it? The concept of using a flash, but not as you would use it with a camera, but instead looking just out at the flash itself and looking for the orb to get an actual visual sighting of what we capture on film, but don't believe. That's kind of exciting. I wonder how many of you will give that a try. I wonder what other really good evidence there is, Doctor. The best of the best, as it were. You just gave us a really good one.
+It's remarkable stuff. It's contemporary. It's real time. It's you know, change resistor and capacitors so and so to improve the ability for me to get through that kind of stuff. I'll tell you what. Something new, for example, this thing on orbs, which I've always had kind of in my gray box, if you will.
+
+[01:34:18] Claude Swanson:  
+Gray box is a good way to put it.
+
+[01:34:22] Art Bell:  
+To steal that from my friend up north. It really has always been in a gray box. But how exciting is it? The concept of using a flash, but not as you would use it with a camera, but instead looking just out at the flash itself and looking for the orb to get an actual visual sighting of what we capture on film, but don't believe. That's kind of exciting. I wonder how many of you will give that a try. I wonder what other really good evidence there is, Doctor. The best of the best, as it were. You just gave us a really good one.
 
 [01:35:18] Claude Swanson:  
 Well, I can tell you a couple examples in terms of healing. There's been a lot of research done in the past 15 years on energy healers of various types, both remote and nearby. One healer I know is named Michael Stellitano, who lives in Las Vegas, and he's working with Professor Joie Jones, who's a professor at UC Irvine. And they take cells and they irradiate them, so they damage them basically with irradiation. And they know about how many normally die after that. And then Michael, who is in Las Vegas, hundreds of miles away, will then attempt to connect with the cells and send energy to them to heal them, and they're getting like 90% healing recovery rate. Very dramatic improvements over the normal rate.

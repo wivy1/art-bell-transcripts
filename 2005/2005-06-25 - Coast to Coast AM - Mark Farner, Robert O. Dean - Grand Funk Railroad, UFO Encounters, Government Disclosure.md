@@ -2363,7 +2363,7 @@ You haven't seen the really good photograph.
 You're probably right. Really good photograph?
 
 [02:15:39] Robert O. Dean:  
-They're classified, Art. They're classified top secret. I saw one little bit, a piece that was classified that I was shown, and I could walk away with it.
+They're classified, Art. They're classified top secret. I saw one little bit, a piece that was classified that I was shown, and I couldn't walk away with it.
 
 [02:15:50] Art Bell:  
 Well, isn't that interesting?

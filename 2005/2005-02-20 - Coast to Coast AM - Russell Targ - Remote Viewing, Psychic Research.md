@@ -985,7 +985,7 @@ Parallel processing.
 Yes, multitasking. Code breaking.
 
 [01:31:01] Russell Targ:  
-After the CIA sent us off looking at the NSA facility in Virginia, we became friendly with some of the people at the NSA and said, "No, no, we were spying on you. It's just all the CIA's fault." And we began to talk with people at the NSA. Maybe we could investigate the security of their codes. Would they give us a piece of code and we would try and read it psychically?
+After the CIA sent us off looking at the NSA facility in Virginia, we became friendly with some of the people at the NSA and said, "No, no, we weren't spying on you. It's just all the CIA's fault." And we began to talk with people at the NSA. Maybe we could investigate the security of their codes. Would they give us a piece of code and we would try and read it psychically?
 
 [01:31:33] Art Bell:  
 No kidding.
