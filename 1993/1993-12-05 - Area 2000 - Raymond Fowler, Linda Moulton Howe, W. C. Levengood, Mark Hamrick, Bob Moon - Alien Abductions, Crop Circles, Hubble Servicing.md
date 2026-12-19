@@ -4,7 +4,7 @@
 **Guests:** Raymond Fowler, Linda Moulton Howe, W. C. Levengood  
 **Topics:** Alien Abductions, Crop Circles, Hubble Servicing  
 
-[00:00:02] Area 2000 opening announcement (recording):  
+[00:00:02] Unknown Speaker 1 (recording):  
 The following program is made possible by a grant from the Bigelow Foundation. Welcome to Area 2000. This program introduces our listeners to the scientific approach to discussion of two particular subjects: UFOs and near death and after death experiences.
 
 To contact the Bigelow Foundation during the work week, call Angela Thompson between 9 a.m. and 5 p.m. at area code 702-456-1606. That's Angela Thompson at area code 702-456-1606. And now, Area 2000.
@@ -222,7 +222,7 @@ I think this is the first step, a statistical study like this, and I think it mu
 [00:24:32] Art Bell:  
 All right, Ray, hold on just one sec while I ID the station, and we'll be right back. This is Area 2000. I'm Art Bell. It's Sunday evening.
 
-[00:24:44] KDWN Station ID:  
+[00:24:44] Unknown Speaker 2:  
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
 
 [00:24:55] Art Bell:  
@@ -438,7 +438,7 @@ Okay.
 [00:53:48] Art Bell:  
 All right, you're listening to Area 2000 on a Sunday evening from KDWN, The Talk of the West. I'm Art Bell. We'll be right back.
 
-[00:54:00] KDWN Station ID:  
+[00:54:00] Unknown Speaker 2:  
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
 
 [00:54:07] Mark Hamrick:  
@@ -456,10 +456,10 @@ Oh, I'm ready.
 [00:54:38] Thomas Akers (recording):  
 Okay. They say you got a go for release.
 
-[00:54:40] Unknown Speaker 1:  
+[00:54:40] Unknown Speaker 3:  
 Expect twenty pulses on the arm. Okay, no hands! Is going to be twenty pulses on the heart rate for a shut burn.
 
-[00:54:48] Unknown Speaker 1 (recording):  
+[00:54:48] Unknown Speaker 4 (recording):  
 Okay.
 
 [00:54:49] Bob Moon:  
@@ -681,7 +681,7 @@ Usually you don't have an object that comes down and goes from point A to B. You
 [01:19:36] Art Bell:  
 Oh, that's fascinating. All right, Ray, we're at the bottom of the hour and I'm going to ID the station and then perhaps we'll take a few calls if you're up for it. All right, stay right there. Ray Fowler is my guest. This is Area 2000
 
-[01:19:54] KDWN Station ID:  
+[01:19:54] Unknown Speaker 2:  
 From Jackie Gaughan's Plaza downtown. This is KDWN Las Vegas.
 
 [01:20:00] Art Bell:  

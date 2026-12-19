@@ -366,7 +366,7 @@ you know our our two local papers, very liberal over the weekend, were discussin
 [00:40:09] Art Bell:  
 I'm a strong supporter of it today, always have been. I agree. There would have been hundreds of thousands of U.S. casualties. And Jerry, I'll tell you something. I think the psychology then is applicable today under certain conditions, and I'll talk about that after the top of the hour, Jerry. I've got to run. We have news. Thank you very much. That's Jerry in Minneapolis from KSTP. I can't believe we're going to have KSTP and WSTP. That's really pretty cool. Anyway,
 
-[00:41:33] Announcer:  
+[00:41:33] Unknown Speaker 2:  
 This is the CBC Radio Network.
 
 [00:41:35] Art Bell:  
@@ -1565,7 +1565,7 @@ Oh, you were disappointed.
 [01:39:59] Caller 22 (Wayne):  
 Well, I didn't get a very- you know, you see a really good movie, and and at the end of it, you have a good feeling, you know. And then you see a a movie that's not so good, and and sometimes you might even have a, you know, kind of a bad feeling.
 
-[01:40:12] Unknown Speaker 2:  
+[01:40:12] Unknown Speaker 3:  
 Yeah.
 
 [01:40:12] Caller 22 (Wayne):  
@@ -2278,7 +2278,7 @@ Yes.
 [02:09:10] Art Bell:  
 Hello.
 
-[02:09:11] Unknown Speaker 3:  
+[02:09:11] Unknown Speaker 4:  
 Oh.
 
 [02:09:12] Art Bell:  
@@ -2516,7 +2516,7 @@ Yeah, I, you know, to be honest, I, I can't. I'm not an expert on clocks or or t
 
 You know, people say to say to me, well, you know, do we think the film is a hoax? And the only thing I can say is that when we first got this footage and first acquired it here in January of this year, you know we could have sold it a hundred times over, taken some money and walked away in January, and with no further commitment at all. The only reason that we still have the film and that we're working with the film is is just a show of of our confidence in the fact that it's genuine, and you know we will work with it because hopefully we will have something that will last a good few years and that will be of benefit to everyone.
 
-[02:30:21] Unknown Speaker 4:  
+[02:30:21] Unknown Speaker 5:  
 Well,
 
 [02:30:21] Ray Santilli:  
@@ -2528,7 +2528,7 @@ I would, listen, Ray. I also want to say to you that I don't blame you a bit. If
 [02:30:39] Ray Santilli:  
 No, I, you know, there are a couple of things. Firstly, you know, there are elements of the UFO community that are very upset that you know that we have the film because we're a commercial organisation. Well, you know, we haven't spent you know years in the library or you know going through various books and researching the subject, and you know, so I can understand that you know that us having the film is is probably not the ideal situation for them. But you know, if we hadn't been a commercial company, we wouldn't have found it in the first place.
 
-[02:31:06] Unknown Speaker 5:  
+[02:31:06] Unknown Speaker 6:  
 That's
 
 [02:31:07] Ray Santilli:  
@@ -2555,7 +2555,7 @@ And it doesn't help, you know, because what's been happening in in each instance
 [02:32:58] Art Bell:  
 Okay, okay, that's very important. Now I had not heard that before. Kodak has now come back and said the film was manufactured in 27, 47, or 60. Yeah,
 
-[02:33:07] Unknown Speaker 6:  
+[02:33:07] Unknown Speaker 7:  
 So
 
 [02:33:08] Ray Santilli:  
@@ -2828,7 +2828,7 @@ You take care. That's Ray Santilli in London, England. And there you've got it. 
 [02:43:55] Art Bell:  
 You're listening to the CBC Radio Network out across America and beyond. We'll be right back.
 
-[02:44:54] Announcer (recording):  
+[02:44:54] Unknown Speaker 8 (recording):  
 Network.
 
 [02:44:54] Art Bell:  

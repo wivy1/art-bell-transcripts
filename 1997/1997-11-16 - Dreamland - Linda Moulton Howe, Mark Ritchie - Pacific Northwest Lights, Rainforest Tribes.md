@@ -13,7 +13,7 @@ Another Sunday, another Dreamland. Good evening, everybody. If you want an updat
 [00:01:41] Linda Moulton Howe:  
 Well, hi, Art. And following up your Friday marathon, as the whole country knows by now, that Friday evening, November fourteenth, between 9:12 and 9:15 p.m. Pacific Standard Time, hundreds of residents in Washington and Oregon reported seeing a huge flash of light, followed by what some compared to a Fourth of July fireworks explosion. And in fact, there were eyewitness reports in Canada as well. Some people even captured the event on videotape, and the bright objects have been shown on TV news yesterday and today in Canada and the United States. Police, fire, and sheriff's offices were contacted for an explanation, and here's an example of one sheriff's dispatcher response.
 
-[00:02:30] Sheriff's Dispatcher (recording):  
+[00:02:30] Unknown Speaker 1 (recording):  
 All right. Right, we did get calls, and we were advised it was a meteor shower.
 
 [00:02:37] Linda Moulton Howe:  
@@ -97,37 +97,37 @@ They saw close enough to the horizon, just like just the atmospheric diffraction
 [00:05:40] Linda Moulton Howe:  
 Those red objects in formation that I mentioned to the astronomer came from a report that Peter Davenport at the UFO Reporting Center in Seattle received from Tonasket, Washington, in the Okanogan National Forest. Tonasket is almost in the center of Washington and not far from the Canadian border, east and a little south of Vancouver, not north, as the astronomer saw the debris falling. Perhaps the object seen through the lower atmosphere might have looked red to witnesses in Tonasket, or possibly there was something else moving in the sky further east. Here's what the Okanogan County Sheriff's dispatcher told me when I called.
 
-[00:06:19] Okanogan County Sheriff's Dispatcher (recording):  
+[00:06:19] Unknown Speaker 2 (recording):  
 That it appeared to be- well, matter of fact, I'll read you what I have.
 
 [00:06:22] Linda Moulton Howe (recording):  
 Thank you.
 
-[00:06:24] Okanogan County Sheriff's Dispatcher (recording):  
+[00:06:24] Unknown Speaker 2 (recording):  
 Unidentified red lights flying in a formation through the county in a northward direction. That's it.
 
 [00:06:33] Linda Moulton Howe (recording):  
 And you're reading from what?
 
-[00:06:34] Okanogan County Sheriff's Dispatcher (recording):  
+[00:06:34] Unknown Speaker 2 (recording):  
 I'm reading from our main file list.
 
 [00:06:38] Linda Moulton Howe (recording):  
 And how many people called in with that description?
 
-[00:06:41] Okanogan County Sheriff's Dispatcher (recording):  
+[00:06:41] Unknown Speaker 2 (recording):  
 I don't have that precise information,
 
 [00:06:44] Linda Moulton Howe (recording):  
 But more than half a dozen?
 
-[00:06:47] Okanogan County Sheriff's Dispatcher (recording):  
+[00:06:47] Unknown Speaker 2 (recording):  
 I somewhere right at that number.
 
 [00:06:50] Linda Moulton Howe (recording):  
 And the color was definitely described as red.
 
-[00:06:54] Okanogan County Sheriff's Dispatcher (recording):  
+[00:06:54] Unknown Speaker 2 (recording):  
 It says red.
 
 [00:06:55] Linda Moulton Howe:  
@@ -199,7 +199,7 @@ They were just gone. Well, there was no movement. They didn't disappear. They di
 [00:11:15] Linda Moulton Howe:  
 About that same time, back west toward Vancouver, in Abbotsford, British Columbia, apparently pieces of the Russian rocket were falling to the ground. The John and Pat Kramer family even heard and felt huge booms.
 
-[00:11:28] Kramer Family Member (recording):  
+[00:11:28] Unknown Speaker 3 (recording):  
 It sounded like almost fireworks, except they were quite a bit stronger. Like you know, it impacted the walls a little bit more. You know, the percussion. So it was you know fairly strong, and there were about you know maybe four, five, or six booms. And I was just actually talking to my daughter since that phone call, and she saw them in the sky. And we actually, the TV stations here showed them. They looked like streaks of light with bright spots and sort of like you know, almost like fireworks.
 
 [00:12:03] Linda Moulton Howe:  

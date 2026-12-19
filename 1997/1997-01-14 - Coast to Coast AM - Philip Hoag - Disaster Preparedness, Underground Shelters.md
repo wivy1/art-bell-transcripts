@@ -163,7 +163,7 @@ Now you said reformed Soviet Union. Maybe Russia is still a pretty strange place
 [00:17:46] Ross Mitchell:  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
-[00:17:57] CBC network ID:  
+[00:17:57] Unknown Speaker 1:  
 This is the CBC Radio Network.
 
 [00:18:00] Art Bell:  
@@ -582,7 +582,7 @@ Not only that, they borrowed money from Western banks and built blast-hardened f
 [00:56:11] Art Bell:  
 Philip, hold on. We're at the bottom of the hour. We'll be right back and talk about that. This is CBC.
 
-[00:56:16] CBC network ID:  
+[00:56:16] Unknown Speaker 1:  
 This is the CBC Radio Network.
 
 [00:56:27] Art Bell:  
@@ -1092,7 +1092,7 @@ All I can say is I would be very careful of the people that paint a picture of t
 [01:36:36] Art Bell:  
 You know that's easily said, Philip. But most of the population lives on the coast. As a matter of fact, most of them live in the cities. Hold on, we'll be right back to you, and we will discuss that. That is where the population is in the cities on the coast. I'm Art Bell, and this is CBC.
 
-[01:37:03] CBC network ID:  
+[01:37:03] Unknown Speaker 1:  
 This is the CBC Radio Network.
 
 [01:37:05] Art Bell:  
@@ -1849,7 +1849,7 @@ Of course there is. Of course there is. We'll be right back. This is CBC.
 [02:13:11] Art Bell:  
 By the way, we got to talk about signals. Will in one moment.
 
-[02:13:40] CBC network ID:  
+[02:13:40] Unknown Speaker 1:  
 This is the CBC Radio Network.
 
 [02:13:54] Art Bell:  
@@ -2357,7 +2357,7 @@ When a patient comes to a physician and you close that door and you start talkin
 [02:34:39] Unknown Speaker 3:  
 The Clinton administration announced last month the doctors who prescribe or recommend marijuana will face loss of their federal authority to prescribe any drugs.
 
-[02:34:47] Unknown Speaker 1:  
+[02:34:47] Unknown Speaker 4:  
 Now, here again, Art Bell.
 
 [02:34:49] Art Bell:  
@@ -2903,7 +2903,7 @@ Oh, okay.
 [02:51:54] Art Bell:  
 All right. Take care. That's a lot of work digging. Here in the desert, particularly where we have caliche, boy, I don't know. I might rather have to just go and die than have to dig through this caliche. It's probably going to be my fate. But I'm really one of those who would not generally make the shelter. Although it probably makes sense to do so. If you listen to my guest carefully, I think he made a very very good case. I'd be one of the ones out there knocking. Let me in. Let me in. Bottom of the hour. We'll be right back. This is the American CBC Radio Network.
 
-[02:52:35] CBC network ID:  
+[02:52:35] Unknown Speaker 1:  
 This is the CBC Radio Network.
 
 [02:52:43] Art Bell:  

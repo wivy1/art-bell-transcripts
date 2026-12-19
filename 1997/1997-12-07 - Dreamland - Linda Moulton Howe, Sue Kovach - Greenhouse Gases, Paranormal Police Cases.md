@@ -85,7 +85,7 @@ Look forward.
 [00:16:47] Art Bell:  
 Take care, Linda Moulton Howe. I'm Art Bell.
 
-[00:16:52] Network Announcer (recording):  
+[00:16:52] Unknown Speaker 1 (recording):  
 This is Dreamland with Art Bell. Now here again is Art.
 
 [00:16:56] Art Bell:  
@@ -397,16 +397,16 @@ He estimates he was doing at least 100 miles an hour because the roads were dese
 [00:36:39] Art Bell:  
 All right, Sue, we're at the top of the hour. Hold on, that was a real beaut. That really was a beauty. Now, fortunately, the object I saw simply traveled beyond me and kept on floating across the valley. Had it chased me… From the high desert, this is Dreamland.
 
-[00:37:00] USA Radio News:  
+[00:37:00] Unknown Speaker 2:  
 Public hearings start tomorrow in Baltimore into the explosion of TWA Flight 800, John Seaman's niece was among the 230 who died in the blast. He says he'll be there for the entire week of hearings.
 
 [00:37:14] John Seaman:  
 We want the problem fixed. We don't want this happening to anyone else.
 
-[00:37:19] USA Radio News:  
+[00:37:19] Unknown Speaker 2:  
 Last month, the FBI ruled out a bomb blast or missile attack as possible causes that led to mechanical failure.
 
-[00:37:25] Network Announcer (recording):  
+[00:37:25] Unknown Speaker 1 (recording):  
 This is Dreamland with Art Bell. Now, here again is Art.
 
 [00:37:30] Art Bell:  
@@ -640,7 +640,7 @@ Well, I said it took some time, and there were some that I didn't get. So, but I
 [00:53:44] Art Bell:  
 All right, Sue, hold on. We'll be right back to you. I've got an idea that might be kind of fun. When we begin taking calls, maybe you can sense what I'm up to. From an area near Dreamland, this is Dreamland.
 
-[00:53:59] Network Announcer (recording):  
+[00:53:59] Unknown Speaker 1 (recording):  
 This is Dreamland with Art Bell. Now again, here's Art.
 
 [00:54:03] Art Bell:  
@@ -943,16 +943,16 @@ But privately, a newspaper reporter in the area told me that he had been told th
 [01:11:18] Art Bell:  
 All right, Sue. Fascinating. You might be interested to know all the lines are loaded. Right. We'll see. All right. Again, I want to restrict all of my lines to officers of the law, firefighters, people in official positions who have seen things they're willing to talk about. Now you can use a pseudonym here, of course, but we would love to hear the stories. And what we just got was typical of exactly what I'm looking for. There's no question about it. I believed every word that man said. How about you? From an area near Dreamland, this is Dreamland.
 
-[01:11:56] USA Radio News:  
+[01:11:56] Unknown Speaker 3:  
 U.S. News and World Report says the Justice Department has offered a deal to Clinton friend Charlie Trie. Connie Lawn tells us more.
 
 [01:12:07] Connie Lawn:  
 There are reports the Justice Department has given an ultimatum to Charlie Trie. It has told him to enter into a plea bargain or face the possibility of indictment. The Justice Department and congressional investigators really want Trie to testify. They believe he is instrumental in many illegal campaign fundraising activities. They want him to shed light, if possible, on improper actions that might have been taken by the administration or the Democratic National Committee. Connie Lawn, USA Radio News, Washington.
 
-[01:12:37] USA Radio News:  
+[01:12:37] Unknown Speaker 3:  
 Key Republicans are staffing up criticism of Attorney General Janet Reno, demanding that the FBI mount an independent investigation of campaign finance. Reno says, despite her decision not to appoint an independent prosecutor, her department's own probe is not over. This is USA Radio News.
 
-[01:12:57] Network Announcer (recording):  
+[01:12:57] Unknown Speaker 1 (recording):  
 This is Dreamland with Art Bell. Now here again is Art.
 
 [01:13:01] Art Bell:  

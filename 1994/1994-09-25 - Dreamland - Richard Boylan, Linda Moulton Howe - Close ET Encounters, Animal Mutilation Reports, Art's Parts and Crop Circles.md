@@ -355,7 +355,7 @@ All of these poor therapists and medical professionals sitting out here in isola
 [00:41:42] Art Bell:  
 All right, Doctor, we've got to hold it there. We're at the top of the hour. Stay right there. We'll be back to you. Doctor Richard Boylan is my guest. More in a moment.
 
-[00:42:36] Unknown Speaker 1:  
+[00:42:36] Unknown Speaker 2:  
 Talk 102.
 
 [00:42:45] Ross Mitchell:  
@@ -488,7 +488,7 @@ Yeah, and you know, the '70s we started having close encounters. The '80s we had
 [01:03:11] Art Bell:  
 Long tail. Hold it, hold, Doctor. Hold it right there for a moment. We'll be right back with Dr. Richard Boylan.
 
-[01:03:31] Unknown Speaker 2:  
+[01:03:31] Unknown Speaker 3:  
 Radio net.
 
 [01:03:35] Art Bell:  
@@ -541,7 +541,7 @@ No four one, sir. Four
 [01:04:57] Caller 1:  
 One.
 
-[01:04:57] Unknown Speaker 3:  
+[01:04:57] Unknown Speaker 4:  
 Four one.
 
 [01:04:57] Art Bell:  
@@ -804,7 +804,7 @@ Almost nobody have heard anything.
 [01:23:50] Art Bell:  
 Okay, Doctor, we've got to pause here. Every line is lit. Stay right where you are. We'll be right back. Doctor Richard Boylan is my guest coming up on the hour.
 
-[01:29:12] Unknown Speaker 4:  
+[01:29:12] Unknown Speaker 5:  
 Richard
 
 [01:29:16] Art Bell:  
@@ -1112,5 +1112,5 @@ Take care, Doctor Richard Boylan. Boy, time goes quickly, doesn't it? If you wou
 [01:55:40] Art Bell:  
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe but don't see. Please join us again next week at this time for Dreamland.
 
-[01:56:20] WTAZ station ID:  
+[01:56:20] Unknown Speaker 6:  
 WTAZ, Morton-Peoria.

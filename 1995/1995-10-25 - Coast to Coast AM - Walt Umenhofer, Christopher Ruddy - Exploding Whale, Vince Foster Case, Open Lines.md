@@ -316,10 +316,10 @@ The dynamite was buried primarily on the leeward side of the big mammal, so as m
 [00:26:10] Art Bell:  
 What's going on now on the screen is a countdown: ten, nine, eight, seven, six, five, four, three, two, one.
 
-[00:26:24] KATU bystander 1:  
+[00:26:24] Unknown Speaker 1:  
 Hey, look at that!
 
-[00:26:29] KATU bystander 2:  
+[00:26:29] Unknown Speaker 2:  
 All right, Fred, you can take your hands out of your ears. Here comes pieces of...
 
 [00:26:37] Paul Linnman:  
@@ -759,10 +759,10 @@ Take care, partner.
 [00:43:14] Walt Umenhofer:  
 See you later.
 
-[00:43:15] Unknown Speaker 1:  
+[00:43:15] Unknown Speaker 3:  
 What
 
-[00:43:47] Unknown Speaker 2:  
+[00:43:47] Unknown Speaker 4:  
 Kind
 
 [00:44:29] Art Bell:  
@@ -1523,7 +1523,7 @@ Yeah.
 [02:02:47] Caller 16 (Diane):  
 It seems to me, and you know, you mentioned Watergate as the beginning of the graft and corruption, but I think it goes back to Chappaquiddick. Money and power seem to be able to buy a man out of any, or a woman out of any kind of horrific act they want to perform. I heard another one coming back from my second home in Oregon today. I was driving back to California, and I never listened to Tom Leykis, but it came on and it was an interesting topic.
 
-[02:03:16] Unknown Speaker 3:  
+[02:03:16] Unknown Speaker 5:  
 Mm-hmm.
 
 [02:03:17] Caller 16 (Diane):  
@@ -2008,7 +2008,7 @@ Then you will get one.
 [02:30:26] Caller 23 (Elwood):  
 And so we haven't received anything quite. We haven't received.
 
-[02:30:29] Unknown Speaker 4:  
+[02:30:29] Unknown Speaker 6:  
 Okay,
 
 [02:30:30] Art Bell:  
@@ -2116,10 +2116,10 @@ The dynamite was buried primarily on the leeward side of the big mammal, so as m
 [02:46:35] Art Bell:  
 Now on the screen you'd be seeing a countdown like for a shuttle launch: ten, nine, eight, seven, six, five, four, three, two, one. You get the idea.
 
-[02:46:50] KATU bystander 1:  
+[02:46:50] Unknown Speaker 1:  
 Hey, look at that!
 
-[02:46:56] KATU bystander 2:  
+[02:46:56] Unknown Speaker 2:  
 All right, Fred, you can take your hands out of your ears. Here comes pieces of...
 
 [02:47:03] Paul Linnman:  
