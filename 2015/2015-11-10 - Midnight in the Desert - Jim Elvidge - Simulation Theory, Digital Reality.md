@@ -1343,7 +1343,7 @@ Hi, Art.
 Hi.
 
 [02:15:55] Caller 15 (Ted):  
-I'm Ted, calling from Tracy, California, and I had two questions, but if you don't have time since the end of the show, I can just ask one.
+Hi, Jim. I'm Ted, calling from Tracy, California, and I had two questions, but if you don't have time since the end of the show, I can just ask one.
 
 [02:16:04] Art Bell:  
 Okay,

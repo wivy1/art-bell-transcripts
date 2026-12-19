@@ -2070,10 +2070,10 @@ Boy, that's a fact.
 So that's what I can say about that.
 
 [02:07:04] Art Bell:  
-Okay.
+Okay. All right.
 
 [02:07:05] Gregory Paxson:  
-All right. When I want to explore a past life, I have someone regress me. I don't try to do it myself because I need an hour and a half or two hours to really get into it and savor the whole thing.
+When I want to explore a past life, I have someone regress me. I don't try to do it myself because I need an hour and a half or two hours to really get into it and savor the whole thing.
 
 [02:07:16] Art Bell:  
 Yeah, it makes complete sense to me. On Skype, Chaz, you're on the air with Gregory. Hi.

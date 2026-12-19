@@ -1315,7 +1315,13 @@ It is.
 Yes, yes. But there was an FBI document I read, and I think it's I think I mentioned it in UFO- The Government UFO Files, where an FBI agent had gone to a lecture in 1960 of I think it was George Van Tassel in Denver, and he commented at the time that the audience skewed very old, and it was you know little gray haired ladies and gray haired men, and there wasn't a lot of youngsters in the audience, and so I think we're but somehow somewhere the youngsters like me came from to move on. But I don't know. I guess I don't know personally anybody. Anybody? I don't know anybody myself.
 
 [02:04:41] Art Bell:  
-All right. I guess that's the answer. All right. Well, there is the answer, but that is not a good answer. I mean, it's an answer. It's a kind of a negative answer if you believe in the future of ufology. So maybe when it really does come around, if it really does come around, there'll be nobody to look up and report because the geezers are gone.
+All right.
+
+[02:04:41] Kevin D. Randle:  
+I guess that's the answer.
+
+[02:04:42] Art Bell:  
+All right. Well, there is the answer, but that is not a good answer. I mean, it's an answer. It's a kind of a negative answer if you believe in the future of ufology. So maybe when it really does come around, if it really does come around, there'll be nobody to look up and report because the geezers are gone.
 
 [02:05:08] Amy Martin:  
 Dark Matter Network News. This is Amy Martin. GhostSec, also known as GhostSecurity, a hacktivist group said to be an offshoot of Anonymous, has been attacking thousands of ISIS social media accounts and public websites since earlier this year. The group has now reported that the Islamic State is experimenting with currency, specifically gold and Bitcoin. Anti-ISIS hackers from GhostSec followed a chain of transactions to one wallet with 23 million dollars and another with over three million in bitcoins. Ghost Security Group has confirmed that ISIS is extensively using Bitcoin for funding their operations and that the group has managed to uncover several Bitcoin addresses used by them. No evidence was given, such as the Bitcoin wallet addresses, but the hackers say they cannot go into more detail at the moment on current investigations. Ghost Sec is rumored to have 12 core members, some of whom work 16 hours a day and seven days a week. Meanwhile, Anonymous's Red Cult group, which had initiated operations against ISIS social media accounts, reportedly had its Facebook group entitled "Report ISIS Accounts" removed and banned just hours before the Paris attacks.

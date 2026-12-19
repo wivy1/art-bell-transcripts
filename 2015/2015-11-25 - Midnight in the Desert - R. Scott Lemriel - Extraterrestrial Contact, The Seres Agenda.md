@@ -1558,8 +1558,17 @@ For setting themselves up. Okay. All right. Thank you, ma'am.
 [02:02:38] R. Scott Lemriel:  
 All right. They won't set themselves up that way.
 
-[02:02:39] Art Bell:  
-No. Okay. As tall as they are, no. You know, Scott. I'm not trying to be mean to you. It's just that other than HU, there is we. I want. I'm the kind of person. I'm a hands-on person. I want proof. I want proof, and you know I might even be willing to give the HU thing a try.
+[02:02:39] R. Scott Lemriel:  
+No.
+
+[02:02:40] Art Bell:  
+Okay.
+
+[02:02:41] R. Scott Lemriel:  
+As tall as they are, no.
+
+[02:02:43] Art Bell:  
+You know, Scott. I'm not trying to be mean to you. It's just that other than HU, there is we. I want. I'm the kind of person. I'm a hands-on person. I want proof. I want proof, and you know I might even be willing to give the HU thing a try.
 
 [02:03:07] R. Scott Lemriel:  
 Okay, here's what I would suggest. You know the situation you're having with this intruder.
@@ -2003,10 +2012,10 @@ Yeah.
 Do you have a question?
 
 [02:23:17] Caller 9:  
-Oh yeah, I just wanted. No, I just wanted to salute you. I'm so glad you're back on the air. All right. I actually moved to Pahrump to be your neighbor, and but you moved away. I've just been fascinated by what you do, and I want you to stay skeptical. Okay. I like it better when you're when you ask the hard questions. All right.
+Oh yeah, I just wanted. No, I just wanted to salute you. I'm so glad you're back on the air. All right. I actually moved to Pahrump to be your neighbor, and but you moved away. I've just been fascinated by what you do, and I want you to stay skeptical. Okay. I like it better when you're when you ask the hard questions.
 
 [02:23:35] Art Bell:  
-I appreciate the call. Thank you. And look, Scott, I appreciate you coming on, but again, please do me a favor, and if you honestly are communicating with these people, tell them you need their help. Tell them.
+All right. I appreciate the call. Thank you. And look, Scott, I appreciate you coming on, but again, please do me a favor, and if you honestly are communicating with these people, tell them you need their help. Tell them.
 
 [02:23:51] R. Scott Lemriel:  
 Oh. That's a done deal, Art. That's already considered that a done deal.
