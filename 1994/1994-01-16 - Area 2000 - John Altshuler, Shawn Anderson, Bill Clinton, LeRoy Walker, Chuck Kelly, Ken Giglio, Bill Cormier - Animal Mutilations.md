@@ -80,13 +80,13 @@ No, I don't blame you.
 [00:09:23] John Altshuler:  
 And I can assure you that there are a number of findings that are really pretty unusual. Pretty bizarre. And if we look at the findings that have occurred in these animals that have been found, there are a number of them that are very very difficult to explain in terms of what we as people, enormously capable as we are, in fact most are capable of doing. They're relatively well-known material that simply would defy human capability.
 
-And the examples, or a number of them, would include, would include one that these animals are found in a relatively trashed area. They're found out and found dead, you know, anywhere from a hundred feet to several hundred yards, or even miles, from the nearest road, the nearest farmhouse, ranch home, and the animals are found without any tracks, be it the hirsular tracks or human tracks of any kind. Even though the ground may be wet, difficult to understand how that happens, but it does.
+And the examples, or a number of them, would include, would include one that these animals are found in a relatively trackless area. They're found out and found dead, you know, anywhere from a hundred feet to several hundred yards, or even miles, from the nearest road, the nearest farmhouse, ranch home, and the animals are found without any track, vehicular tracks or human tracks of any kind. Even though the ground may be wet, difficult to understand how that happens, but it does.
 
 [00:10:44] Art Bell:  
-Is that typical, Doctor? More so than not, that they're found in
+Is that typical, Doctor? More so than not, that they're found in every case?
 
 [00:10:50] John Altshuler:  
-Never case. I have I have checked in a number of cases where clearly the cause of death in the animal has been predator attack. I mean, just it's obvious. It doesn't take a lot of imagination to figure that out.
+I have I have checked in a number of cases where clearly the cause of death in the animal has been predator attack. I mean, just it's obvious. It doesn't take a lot of imagination to figure that out.
 
 [00:11:04] Art Bell:  
 Right.
@@ -260,7 +260,7 @@ And at the end of the meeting, at the end of my presentation, which was I think 
 
 That afternoon, we had a two and a half hour workshop. There were I don't know twelve or so ten maybe workshop, and every doctor that presented a paper during that morning session had a workshop for two and a half hours.
 
-And I thought, boy, I really have to do this one. And I figured that nobody would be in the workshop. And I thought, well, I'll go there and I'll just see one or two people. Well, I walked down there about fifteen minutes before the students start, and there was a large crowd. And I got down towards the room that I had been assigned, and I could not get in the door.
+And I thought, boy, I really, I blew this one. And I figured that nobody would be in the workshop. And I thought, well, I'll go there and I'll just see one or two people. Well, I walked down there about fifteen minutes before I was due to start, and there was a large crowd. And I got down towards the room that I had been assigned, and I could not get in the door.
 
 [00:31:59] Art Bell:  
 Oh boy!
@@ -375,7 +375,7 @@ All right. Yeah. Yeah. Let me try this angle of attack. In the investigations th
 [00:42:13] John Altshuler:  
 I can't give you percentages, but out of the ones that have been currently unexplained, that have not been that have not been predator or surgical behavior or other natural causes, I would make a off-the-cuff guess probably somewhere around 50%.
 
-There have been a number of cases that have something anything identified or anything unusual during usual life, and other situations that have been rather unusual lights that are unexplained. The observation of unmarked helicopters is going.
+There have been a number of cases where there's not been anything identified or anything unusual, no unusual light, and other situations that have been rather unusual lights that are unexplained. The observation of unmarked helicopters is going.
 
 [00:42:53] Art Bell:  
 That's a high percentage.
@@ -417,9 +417,7 @@ Pretty much, yeah.
 Are you getting any help now from other colleagues, or are you still pretty much out there on your own?
 
 [00:47:05] John Altshuler:  
-Are you asking if I'm getting help about the thermometer on my car? Well, of course, that's something wrong with your lost air conditioning. am 70 degrees below.
-
-I'm alone at the moment. I know there are a number of veterinarians that seem to be beginning to have a little bit more of an open mind and an interest in investigative work regarding mutilation.
+Are you asking about getting someone? I'm alone at the moment. I know there are a number of veterinarians that seem to be beginning to have a little bit more of an open mind and an interest in investigative work regarding mutilation.
 
 [00:47:32] Art Bell:  
 Well, I know this. The Bigelow Foundation, in an effort to get cooperation from veterinarians, has taken certain steps and is implementing a program to try to get better reporting on this, and that, no doubt, is going to help. And of course, the other thing is the time factor from the time something like this is found until until somebody like yourself gets to make an examination.

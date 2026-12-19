@@ -961,580 +961,580 @@ All right.
 Well, they had another thing on the radio, or some type of rumor saying that on this plane there were two used to be bodyguards of Clinton's. They were on their way to England to tell their story to a newspaper there.
 
 [01:37:13] Art Bell:  
-All right, thank you. Well, I don't know about that one. Every time somebody is killed, somebody wants to blame it on the president. This president is not my favorite person, as you know, but I don't give a lot of weight to those rumors. I don't think this president is having people killed. I don't think this president is actively involved or even was in bringing drugs in. I don't buy into that stuff. My arguments with the presidents, with the presidents, with this president, is a political one, and I think that that is the way. If Bob Dole is to be successful, very unlikely possibility, in running against this president, it isn't going to be with that kind of material. It's going to be with the issues, not allegations and accusations and rumors. And I think that conservatives opposed to the president are best served by not forwarding that kind of baloney, because that is not what's going to take him out of office. It's going to be a battle on the issues. It may be that a lot of people see the issues as. not a battle that Bob Dole can win, and so they say this sort of thing. Well, there were a couple of guys on there who had the real goods on Clinton, you know, and they had 800 taken down because of that. Well, come on, First time caller line, you're on the air.
+All right, thank you. Well, I don't know about that one. Every time somebody is killed, somebody wants to blame it on the president. This president is not my favorite person, as you know, but I don't give a lot of weight to those rumors. I don't think this president is having people killed. I don't think this president is actively involved or even was in bringing drugs in. I don't buy into that stuff. My arguments with the presidents, with the presidents, with this president, is a political one, and I think that that is the way. If Bob Dole is to be successful, very unlikely possibility, in running against this president, it isn't going to be with that kind of material. It's going to be with the issues, not allegations and accusations and rumors. And I think that conservatives opposed to the president are best served by not forwarding that kind of baloney, because that is not what's going to take him out of office. It's going to be a battle on the issues. It may be that a lot of people see the issues as. not a battle that Bob Dole can win, and so they say this sort of thing. Well, there were a couple of guys on there who had the real goods on Clinton, you know, and they had 800 taken down because of that. Well, come on.
 
-[01:38:51] Caller 21 (Leonard):  
-Hi. Hi, Art. This is Leonard in Bonney Lake, Washington.
-
-[01:38:55] Art Bell:  
-Bonney Lake, Washington.
-
-[01:38:56] Caller 21 (Leonard):  
-Yeah, I'm just up the hill and from Puyallup.
-
-[01:38:58] Art Bell:  
-Yes, sir.
-
-[01:38:58] Caller 21 (Leonard):  
-Something I thought I'd call and tell you about.
-
-[01:39:00] Art Bell:  
-All right.
-
-[01:39:01] Caller 21 (Leonard):  
-Involving the taxes and everything.
-
-[01:39:03] Art Bell:  
-Yes.
-
-[01:39:03] Caller 21 (Leonard):  
-I used to watch a program on Channel Nine called Japan Today, and twice they talked about Japan's economic problems,
-
-[01:39:11] Art Bell:  
-Right?
-
-[01:39:12] Caller 21 (Leonard):  
-And twice the answer was from the Clinton administration to correct their economic troubles was to cut their taxes across the board.
-
-[01:39:21] Art Bell:  
-So,
-
-[01:39:24] Caller 21 (Leonard):  
-On the other hand, he raised our taxes. You know, the highest tax increase ever.
-
-[01:39:29] Art Bell:  
-So after he promised middle class tax break, remember? Yeah.
-
-[01:39:33] Caller 21 (Leonard):  
-But anyway, anybody that wants a government to tax them has got to be sick. That's all I can say. But this is the truth. This isn't anything I heard on Limbaugh or any of that other stuff. I'm a little nervous, but it's something that I heard with my own ears and saw on TV.
-
-[01:39:49] Art Bell:  
-I appreciate the input, sir. I do, and I look. I said this to the two liberal callers. The one thing I will admit is that both sides promise things and do things they think you will like. It's just that Bill Clinton does a little better. That's all. Bill Clinton is a true expert at telling the American people what they want to hear. That's politics, and he is a very astute politician. That's all. A little bit better at it than Bob Dole, or maybe even a lot better at it than Bob Dole. And in America, we have become a nation of people who are pleased when we are told what we want to hear. Everything's going to be okay. I'm really quite conservative. I will cut your taxes. I will do this. I will do that. I will improve the educational system and welfare as we know it. And he will. He'll do whatever he's got to do to get back into office. Period. That's the man we're dealing with. West of the Rockies, you're on the air. Hello.
-
-[01:40:58] Caller 22 (Roberta):  
-Yes, this is Roberta from Nor from Norwalk, California.
-
-[01:41:02] Art Bell:  
-Hi, Roberta.
-
-[01:41:03] Caller 22 (Roberta):  
-Yes. Okay. There's two main things here about that troopers on the plane. That was purely a rumor. That was not true. I'm sure. Those two troopers are alive and well in Arkansas.
-
-[01:41:22] Art Bell:  
-Yeah, I'm sure.
-
-[01:41:23] Caller 22 (Roberta):  
-Larry Nichols brought that verified that because they are two of his witnesses. Also, there was, however, from a trustworthy source to Art Bell, not Art Bell, to Ray Briem. I don't know if you know Ray Briem. He's one. I know
-
-[01:41:43] Art Bell:  
-Ray very well.
-
-[01:41:44] Caller 22 (Roberta):  
-Okay, Ray gave it as from a very trustworthy source, but unverified that it was from Friendly Fire, and a great deal of detail was given, though I didn't write it all down.
-
-[01:41:57] Art Bell:  
-Yes, I've got a number of faxes about that. You
-
-[01:42:00] Caller 22 (Roberta):  
-Have the information, but he said it did come from an extremely good source, and he doesn't normally give that unless give it out over the air unless he trusts the information at least somewhat, but he did say he didn't have it verified. Okay, the second thing that I wanted to ask you about, or to to tell you about, Kennedy was a supply-sider. He did cut taxes, and it raised
-
-[01:42:28] Art Bell:  
-Revenues.
-
-[01:42:29] Caller 22 (Roberta):  
-Yeah,
-
-[01:42:29] Art Bell:  
-Yeah, it always does, ma'am. So
-
-[01:42:31] Caller 22 (Roberta):  
-The thing is, Kennedy is one of their own, and he was a supply-sider.
-
-[01:42:36] Art Bell:  
-No, that's how can they
-
-[01:42:36] Caller 22 (Roberta):  
-All come out against
-
-[01:42:37] Art Bell:  
-Him? Well, because it's fashionable to do that now. That's why I I thought my rainforest analogy was a good one. I thought it up just at that very moment, and maybe I'll repeat it and refine it.
-
-[01:43:26] Art Bell:  
-Top of the morning.
-
-[01:43:36] Unknown Speaker 6:  
-Oh
-
-[01:43:37] Unknown Speaker 7:  
-Shit!
-
-[01:43:37] Art Bell:  
-It's a weird night. Big full moon up there. The magnetic poles seem to be shifting. Let me read you what I've got again. It just keeps going. Art, I'm 20 degrees off now on my east sighting. I'll get out my tripod, level it, shoot the sun in the morning, let you know. Also, if I'm still off, I'll check with some navy friends and have them set their reference stable element to true. If they're off, I hope no one's doing a live fire exercise. Robin in San Diego, Art. If there's a shift in true north, how do pilots adjust for that? Could that account for so many military planes crashing? Diane, KGA, Spokane. Or this, dear Art, on the magnetic north deviation. Please note that it was brought forth on a short wave program recently that the sun is in the process of reversing its magnetic polarity. We're going to be in for quite a ride. Well, I don't know. Without being able to reference the content, I also just got a fax from Major Dames, PSI TECH's Major Dames. And so I thought I would take this opportunity, Major, since I know you're out there, to invite you to come back and do another program. Are you busy tomorrow night, Major? Would you like to come on and do it? He sent me some information that cannot be made public yet. But how about a show tomorrow night, Major? Are you interested? Sure, that'd be fun to do right in the middle of the Democrats' convention, wouldn't it? Then, this, dear Art, I think it would be extremely ironic if the quote missile photograph end quote was not substantial enough for the FBI to prove or disprove the TWA missile theory, but instead would force the FBI to finally publicly admit to the existence of UFOs, Sean, in Reno. So that's some of the stuff we're looking at, and I've got the story on this guy with the rats in Billings. I I really want to hear about this. It wasn't in Missoula. It was in Billings, and I I want to hear from some some people in Billings. So maybe we'll try and hold a line open. I will hold a line open in a minute. For as a matter of fact, let me set aside a line for people in Billings. Call us at area code. Everybody else, hold off, please. Area code 702-727-1222. Billings, Montana only. Everybody else, drop off that line, please, and let people in Billings. This is a very important story about the man with the rats. I want to hear about it. 702-727-1222. From Billings, Montana, tear gas, water cannon have failed to drive out Robert Doran from his motel home. This is a brand new story where he's been barricaded now for two days, keeping police from confiscating his pet rats. Police have had to evacuate the area around the townhouse motel in downtown Billings because Dorton fired several shots from a room that neighbors said has been his home for eight years. Standoff began Monday when Dorton refused to open his door to an animal control officer who was responding to complaints. Tenants of the motel said they'd seen, get this, folks, two rats the size of cats in Dorton's room. He was seen kissing one of the rodents and referred to them as " quote my brothers." End quote. They're referring to this now as a kind of Freeman thing. It's the big rat standoff in Billings, and so I'm holding a line open here for a while in for Billings for Montana people in the area who know about this standoff. How many of you would kiss a rat?
-
-[01:48:21] Art Bell:  
-On my Montana line, you're on the air. Hello. Oh, wait a minute. Now you're on the air. Hello.
-
-[01:48:27] Caller 23 (Mike):  
-Yeah, this is Mike in Forsyth.
-
-[01:48:29] Art Bell:  
-Forsyth,
-
-[01:48:29] Caller 23 (Mike):  
-Montana. Yeah, I'm 100 miles east of Billings.
-
-[01:48:32] Art Bell:  
-What do you know about this?
-
-[01:48:33] Caller 23 (Mike):  
-Well, he's this guy. He's got, like you said, he's got two cats or two rats, as big as tom cats.
-
-[01:48:39] Art Bell:  
-They're
-
-[01:48:40] Caller 23 (Mike):  
-Big, I guess.
-
-[01:48:41] Art Bell:  
-Yeah.
-
-[01:48:42] Caller 23 (Mike):  
-And they closed the high school down.
-
-[01:48:44] Art Bell:  
-What?
-
-[01:48:45] Caller 23 (Mike):  
-Yeah, they closed the central high school down. There's several schools in Billings. They closed the central high school down because they don't want nobody shot. You know.
-
-[01:48:53] Art Bell:  
-High school is in some proximity to the motel. I take it.
-
-[01:48:57] Caller 23 (Mike):  
-Yes, sir. Yep.
-
-[01:48:59] Art Bell:  
-Wow.
-
-[01:49:00] Caller 23 (Mike):  
-And they got streets closed. Some of the there's a couple of the main big streets that run through there. They got them blocked
-
-[01:49:05] Art Bell:  
-Off. Holy smokes! And all of this because of a couple of rats.
-
-[01:49:09] Caller 23 (Mike):  
-Well, he's got like 16 of them in there, I guess.
-
-[01:49:11] Art Bell:  
-Oh, that's a lot. Especially in the motel room, that's no good.
-
-[01:49:15] Caller 23 (Mike):  
-Yeah, he's in his bathroom. Or this is when they put the tear gas in there.
-
-[01:49:20] Art Bell:  
-He took off into the bath. So that's how he escaped the tear gas.
-
-[01:49:24] Caller 23 (Mike):  
-Yeah, he locked himself in the bathroom and put a mattress up against the doors.
-
-[01:49:27] Art Bell:  
-Yeah.
-
-[01:49:28] Caller 23 (Mike):  
-And then he's got gas mask and everything.
-
-[01:49:31] Art Bell:  
-I suppose he brought all his rats in with him.
-
-[01:49:33] Caller 23 (Mike):  
-Yeah, I suppose he did. So he didn't die.
-
-[01:49:36] Art Bell:  
-Or at least he
-
-[01:49:37] Caller 23 (Mike):  
-Calls them their brother his brothers.
-
-[01:49:39] Art Bell:  
-That's what he calls. That's right. He kisses them too.
-
-[01:49:41] Caller 23 (Mike):  
-Oh yeah, he's a. He must be a different different type of guy.
-
-[01:49:45] Art Bell:  
-I wouldn't.
-
-[01:49:45] Caller 23 (Mike):  
-He's in a town and house motel.
-
-[01:49:48] Art Bell:  
-Man, I wouldn't kiss a rat.
-
-[01:49:50] Caller 23 (Mike):  
-Oh me neither. They're ugly.
-
-[01:49:51] Art Bell:  
-Well, they are, and they have. They got sharp little teeth. I mean, these are rodents. Now, as loving as a rat might be able to become, who knows? You put a rat on Science Diet, maybe it grows.
-
-[01:50:01] Caller 23 (Mike):  
-Yeah.
-
-[01:50:02] Art Bell:  
-But still, it it would it could bite and. Ugh.
-
-[01:50:07] Caller 23 (Mike):  
-Yeah, they got to have a lot of diseases, you know.
-
-[01:50:09] Art Bell:  
-So then you're verifying this story is true.
-
-[01:50:11] Caller 23 (Mike):  
-Oh yeah, it's very true. Yeah, I I know know know for a fact it is. Yeah, it's still going on right now.
-
-[01:50:16] Art Bell:  
-You know, Montana just has not had it too good this year.
-
-[01:50:21] Caller 23 (Mike):  
-No, we had them weirdos over in Jordan.
-
-[01:50:23] Art Bell:  
-There's been some problems in Montana, and now it's rats. All right. Well, thank you very much for the call and the confirmation of that story. There you've got it, folks. A rat. I would like to see a rat as big as a cat, like my cat, Abby, seventeen pounds. Can you imagine a rat that big, or a small dog even? I can actually understand, and people have been sending faxes saying, you know, they make good pets. Maybe they do. Maybe rats are somehow loving, but the kissing part-that's really going too far. East of the Rockies, you're on the air. Hello.
-
-[01:51:04] Caller 24 (Cindy):  
-Hello, Art. This is Cindy in Kansas City.
-
-[01:51:06] Art Bell:  
-Cindy, you're going to have to sneak up on that phone and yell at us.
-
-[01:51:09] Caller 24 (Cindy):  
-Okay, I'm in Kansas City.
-
-[01:51:11] Art Bell:  
-Right.
-
-[01:51:12] Caller 24 (Cindy):  
-Okay. I don't know if it's my area or what, but I've heard three calls now, including my own, of people that have seen the same tape on television that I have of this missile blowing this airplane.
-
-[01:51:25] Art Bell:  
-Well, I saw. I saw it too. I saw it too. Well,
-
-[01:51:29] Caller 24 (Cindy):  
-I know, but when I saw it, it was the very night that that happened. In.
-
-[01:51:35] Art Bell:  
-I think, though, really, I think it was a demonstration of what a shoulder-fired missile can do. It hit a drone. That's what I think you're talking about. And there has been no video that I know of of a missile of a missile hitting a 747 aircraft, and they're very easily discernible.
-
-[01:51:53] Caller 24 (Cindy):  
-That very first night, you also saw witnesses that I that saw this.
-
-[01:51:59] Art Bell:  
-That's true.
-
-[01:52:00] Caller 24 (Cindy):  
-But you don't see them anymore either on television.
-
-[01:52:03] Art Bell:  
-That's true.
-
-[01:52:05] Caller 24 (Cindy):  
-And also, Art, I've been waiting for this report from the Farsight Institute in Atlanta. are you going to give that soon?
-
-[01:52:12] Art Bell:  
-I I am going to give it. Yes.
-
-[01:52:14] Caller 24 (Cindy):  
-Well, we're waiting.
-
-[01:52:15] Art Bell:  
-All right, all right, all right. I'll get it on. Thank you.
-
-[01:52:17] Caller 24 (Cindy):  
-Oh, great. Bye bye.
-
-[01:52:18] Art Bell:  
-Bye bye. All right. It is interesting. Let me see if I can get it out. And don't forget, Ed Dames, if you're out there, you're invited to do a show with me tomorrow night. If you want to, send me a fax and let me know. Where is my Farsight Institute? It is a competitive. Here it is. Here it is. All right. Farsight student Example Number Four. The target for this session was the largest pyramid in Egypt. After three pages of preliminary data, the viewer drew the sketch that is linked below. In the sketch, there is the obvious drawing of the pyramid, but the session also revealed some ideas that may be relevant to how the pyramids were constructed. The session seemed to suggest the builders may have piled up dirt to cover the pyramid as it was being constructed, layer upon layer. In this way, the builders would not have to lift any large rocks. Rather, they could simply place the blocks on logs or even stone dowels and push the blocks over the dirt and into place on the rising pyramid. After another layer of stones was placed, the builders could then raise the ground level by piling up more dirt around the pyramid and begin to roll the next layer of stones into place and so forth. After the pyramid was finished, the builders would then dig it out of the dirt, thereby exposing it. Note the offset ground levels in the sketch. The vertical line above the pyramid may represent the lined-up logs or dowels on which the stone blocks were placed. The session did not resolve these points definitively by any means, but the viewer was clearly quote on target end quote with the pyramid. The viewer also constructed a timeline and located the time of the target about 3,000 years ago. As with all other training sessions at the Farsight Institute, the viewer was doing the session totally " quote blind" end quote. In other words, without any conscious identifying information regarding what the target was to be. So there you've got it. And if we have Graham Hancock back on, we will ask him about that. First-time caller line, you're on the air. Good morning.
-
-[01:54:44] Caller 25 (Mike):  
-Good morning, Art. This Mike from Billings, Montana.
-
-[01:54:47] Art Bell:  
-Oh, hi, Mike. How you doing?
-
-[01:54:48] Caller 25 (Mike):  
-Well, pretty good this morning. Yourself?
-
-[01:54:50] Art Bell:  
-Well, I'm okay. I'm amazed at this story,
-
-[01:54:54] Caller 25 (Mike):  
-It is rather strange, but we've had our share of strange stories lately.
-
-[01:54:59] Art Bell:  
-It has been a hard year for Montana, hasn't it?
-
-[01:55:01] Caller 25 (Mike):  
-That it has. That it has.
-
-[01:55:03] Art Bell:  
-So this is true. They've actually called off school because of it.
-
-[01:55:07] Caller 25 (Mike):  
-Yes, they're Billings Central. It's a couple blocks away from the motel.
-
-[01:55:11] Art Bell:  
-One of the people in Billings, I mean, well, you're a person in Billings, so you tell me. What do you think about this? This guy is he being mistreated, or are the authorities responding in a proper way?
-
-[01:55:26] Caller 25 (Mike):  
-Well, I think they might have. I mean, spraying the water cannon in there and everything a little harsh for guy with rats. It is over now. I work in an office building about four or five blocks away from there, and you can see where the police used to have the street barricaded, and it's no longer barricaded.
-
-[01:55:44] Art Bell:  
-So they've got them out. Yep. And the rats?
-
-[01:55:47] Caller 25 (Mike):  
-I would imagine so. Listening to the scanner earlier, I heard them sending some trucks over there and an animal control officer. So.
-
-[01:55:56] Art Bell:  
-Well, you know, I can understand that he really shouldn't be doing that in a motel.
-
-[01:56:02] Caller 25 (Mike):  
-Well, that'd be true.
-
-[01:56:03] Art Bell:  
-I hope though that they don't kill his rats.
-
-[01:56:07] Caller 25 (Mike):  
-It sounded like they were taking them away down to the pound or something.
-
-[01:56:10] Art Bell:  
-Yeah. Well, I hope they don't. I mean, these are. I suppose you could love a rat. I don't. I don't know how, but I guess you could. And and and the story going around Billings was really that this guy was kissing his rats.
-
-[01:56:25] Caller 25 (Mike):  
-Yeah, they they said that there was. I think it got exaggerated with each telling, but that was right from the beginning, so I believe that's probably true.
-
-[01:56:37] Art Bell:  
-It just brings back to me that that old saying in the movie: "No tongues, no tongues." All right. Well, thank you very much for the call and and take care. I mean, kissing rats. Wildcard line, you're on the air. Good morning.
-
-[01:56:56] Caller 26:  
-Hello, Art. Yes, sir. It's good to talk to you after listening to you for so long. Where are you? I'm in Flagstaff.
-
-[01:57:05] Art Bell:  
-Flagstaff, New Mex or Flagstaff, Arizona. Excuse
-
-[01:57:07] Caller 26:  
-Me. Flagstaff, California.
-
-[01:57:09] Art Bell:  
-You in California?
-
-[01:57:10] Caller 26:  
-No, you're right. Flagstaff, Arizona, but it's becoming Flagstaff, California.
-
-[01:57:15] Art Bell:  
-I know.
-
-[01:57:16] Caller 26:  
-Let me ask you if you will repeat what you just mentioned only briefly at the very beginning of the show. The information that you had regarding a report somewhere in the Southwest regarding
-
-[01:57:34] Art Bell:  
-Oh yes
-
-[01:57:35] Caller 26:  
-People on the ground fighting with a hovering UFO.
-
-[01:57:38] Art Bell:  
-Yeah, yeah. I'll read you what I've got.
-
-[01:57:40] Caller 26:  
-Thank you.
-
-[01:57:41] Art Bell:  
-Yes, here it is: UFO confrontation in the Southwest last night. Question mark D R. Early this morning, between eight fifteen and eight forty-five, a newscaster on Las Vegas radio station KJUL announced between songs that quote the National UFO Research Department is seeking witnesses to an event in the Southwest that occurred last night that could be described as a battle between people on the ground and a hovering craft. He was adamant the story was real. I called the station who indicated the programming was syndicated from satellite originated with Westwood One in the L A area. Maybe it was on the Leykis show. Anyway, I contacted Westwood One. They told me they'd investigate the matter get back to me tomorrow. So he also contacted CNN in Atlanta who had no record of the story. So anybody know anything about it? Signed Wayne in Las Vegas, east of the Rockies. You're on the air. Hello.
-
-[01:58:44] Caller 27 (Paul):  
-Hello, Art.
-
-[01:58:44] Art Bell:  
-Yes, sir.
-
-[01:58:45] Caller 27 (Paul):  
-Hey, this is Paul in Somerville, Texas.
-
-[01:58:48] Art Bell:  
-Yes, Sir.
-
-[01:58:49] Caller 27 (Paul):  
-And I've been looking at your photograph here, and I've got a computer program where I can really play with the pixels on this thing, and and it looks to me like we've definitely got some type of missile here. Well, if
-
-[01:59:02] Art Bell:  
-It isn't that, look, I'll say it again. You know, you know, you're looking at it. It's pretty indistinct. Well, that's true. However, it is obviously something. It is cylindrical. It seems to have a flare coming from behind it. Right. It's in flight at the right time in the right place, and I think it absolutely cannot be ignored.
-
-[01:59:27] Caller 27 (Paul):  
-Well, now in this photograph, there are apparently two very small bright sources. One being the apparent flare at the end of the cylinder,
-
-[01:59:39] Art Bell:  
-Correct.
-
-[01:59:40] Caller 27 (Paul):  
-And then there's what appears to be a sunspot or something, some reflection or something up to the upper right of that.
-
-[01:59:47] Art Bell:  
-Yeah, there may be those who say, "Well, is that supposed to be the 747?" I, I wouldn't have the slightest idea.
-
-[01:59:54] Caller 27 (Paul):  
-Well, the reason I was calling is I've been playing with this thing and adjusting the various the greens and the reds and the hues and the contrast and everything. Right. And I've got a very clear image of four wings on this cylinder,
-
-[02:00:09] Art Bell:  
-Four wings.
-
-[02:00:10] Caller 27 (Paul):  
-Four wings, and it looks like they're possibly. I've been trying to discern what would be fins on the end of it, but it looks like, and it also appears to be traveling horizontally across the. I quite agree. Across the water,
-
-[02:00:27] Art Bell:  
-I quite agree, but it's a little hard to know the angle of the photograph. In other words, whether it was taken at a proper angle, and the reference is so far off that it's you know you really can't depend on what you're seeing there. It almost looks like the missile is going down instead of up.
-
-[02:00:46] Caller 27 (Paul):  
-Well, that's what that's exactly what I was getting at. You can, with some enhancement, you can see that that there's it appears to be going there. There seems to be something similar to a cylinder going in several different directions, but there's the main cylinder, which this flare is at the end of. I'll call it a flare, I guess. Yeah. I've been adjusting for colors, and I can see clearly that there is some orange or yellow tint to that. I believe
-
-[02:01:14] Art Bell:  
-That's correct. Yes.
-
-[02:01:16] Caller 27 (Paul):  
-And I'm seeing now. I don't know very much about missiles, but something along the line of a Nexa set or something like that is coming to mind. Something that has now I don't know what I'm talking about with the Nexa set, but something that has like a pair of wings on each side of it that go out in sort of a V from the body, and that's-I can see four wings. I can see two definitely on the right side. Do
-
-[02:01:43] Art Bell:  
-You mean to say wings or fins?
-
-[02:01:45] Caller 27 (Paul):  
-I mean something that appears to be wings up toward the, away from the end of the where the flare is. I'd say about midway into the, almost midway into the cylinder, and then in there appears to be quite possibly I can see. It looks like one, at least one fin, which is at a different angle from the other ones, from the from the wings. It appears. Oh, you're
-
-[02:02:10] Art Bell:  
-Seeing more in it than I did.
-
-[02:02:12] Caller 27 (Paul):  
-Well, I've really been playing with this thing ever since you came on the air.
-
-[02:02:16] Art Bell:  
-Well, I'll tell you, you can drive yourself crazy with that kind of thing. You can get down to the pixel range, and you can begin to see pictures of our Lord in the middle of it, and all kinds of things. If you spend too much time at the pixel level, but look, I think that the photograph, as it sits, cannot be ignored, and obviously is not being, since the FBI went and grabbed it up. So, I, you know, I don't know what to say about this, folks, except that I thought you should see it. The photograph is up there now. The link to the photograph on the MSNBC website. You can get it by going to my website, which is `www.artbell.com`. Remember, about two hundred people said they saw something rising toward that aircraft. And this photograph, whatever you think of it, was the right place at the right time at the right angle. You tell me what it is. It is not nothing.
-
-[02:04:13] Art Bell:  
-Once again, I do seem to be here. Sometimes it surprises me. Another day on Earth. How about that, dear Art? I saw the photo of the missile on a daytime talk show called Day and Date. So I guess it's getting around now. The photo was enlarged, but it was clear that it was some kind of missile. When I was in the Air Force, I was able to see many types of missiles. The missile in the photo was too large for a Stinger, too long and slender for a Phoenix, but it did remind me of a Sparrow or Sidewinder. That photo is in my mind anyway. It sure is in the right direction for the FBI. Yeah, obviously that's Jeff in Denver. Art, this is your old retired border buddy. I've written you a couple of times about the TWA crash. I had a gut feeling, from the first, that it was a missile that brought down the plane because of the denials from the first eyewitnesses, are simply not reliable. Two hundred eyewitnesses saying the same thing, not reliable. Your own air force pilot saying it was a missile, unreliable. That's a sure tip off. And you know the people who are saying these initial witnesses are now not being heard from are dead right. They're not. There are several things problematic about the way this investigation is going. One is the news conferences, which are less than revealing, and in my opinion, somewhat hypocritical. In other words, they're saying we are definitely releasing to you all the information as it gets to us, and then in the next sentence, they're saying, " Yes, we're just telling you about the chemical traces now because it just broke in the media." Yes, we knew ten days ago. So, little hypocrisy there. That's a problem. All the eyewitnesses they had that now you no longer hear from. That to me is a problem. So I don't know what to think about all of this, and all I can do is pass on to you what I get. And I think this photograph is absolutely important. All right, it's important. I don't care what you say. It's important. This was a photograph taken at the right time, at the right place, at the right angle, and it caught something streaking through the sky. Whatever in the hell it is, it was something at that, you know, just seconds before that airplane exploded. So it's important. You want to see it? Go up to my web page and take a look, dear Art. I am 65 miles due east of you in Henderson, Nevada. I have two compasses, both read a 12-degree shift from magnetic north. I know it's accurate because I align my telescope to true north, Polaris, and can physically see the difference. Is this a sudden shift or has it been occurring gradually over the past few days? Well, at least the last couple of days, I would say. We began hearing about it yesterday, and strangely, Keith in Magnetic Volcano now does not see any Delta, but everybody else is. So I don't know what to tell you about that. East of the Rockies, you're on the air.
-
-[02:07:39] Caller 28:  
-Yeah. All right. How you doing?
-
-[02:07:41] Art Bell:  
-Okay.
-
-[02:07:42] Caller 28:  
-Yeah, I was just wanting to ask you something. I listen to Dreamland every Sunday night, or most of it anyway.
-
-[02:07:47] Art Bell:  
-Yes, sir. Where are you?
-
-[02:07:49] Caller 28:  
-Okay, I'm in Memphis, Tennessee. Memphis.
-
-[02:07:52] Art Bell:  
-All right.
-
-[02:07:53] Caller 28:  
-Okay, I wanted to ask you about the old alien autopsy. I thought there's supposed to be some new 35 millimeter film on that, or some something.
-
-[02:08:05] Art Bell:  
-I had a visit. I haven't told the audience this, sir. If you if you listen on the radio, I'll tell you what I know. Okay.
-
-[02:08:13] Caller 28:  
-Okay.
-
-[02:08:14] Art Bell:  
-I had a visit. I'll tell you as much as I can about this. I had a visit from the man who has the exclusive rights. To broadcast the alien autopsy, the same one we saw on Fox, but he has the rights for Japan. This man and a translator, and somebody else from Japan, came to see me last weekend. Or was it the weekend before? I guess it would have been the weekend prior. And without giving you any specifics, I can tell you that there has been more film promised, and that's all I can tell you right now. To the best of my knowledge, nobody has disproven or shot a hole in the alien autopsy that we've all seen. Now, whether enough testing has been done on the actual film, not leader, but the film itself, is up in the air. There have been a lot of complaints about the phone cord and the, you know, a lot of other things, the clock, and so forth and so on. But there has been no definitive hole shot yet in that film, as far as I know. First-time caller line, you're on the air. Hello.
-
-[02:09:50] Caller 29:  
-Hello, is this the Art Bell Show?
-
-[02:09:52] Art Bell:  
-It is. Yes. Where are you?
-
-[02:09:53] Caller 29:  
-I'm located in California.
-
-[02:09:55] Art Bell:  
-All right. You're a little hard to hear, so you'll have to speak up. Go right ahead.
-
-[02:09:59] Caller 29:  
-I'm calling. I have an idea regarding the changing of the magnetic field due north. Yes. We recently have had several major power outages here, and I have heard through an unconfirmed source of some major testing going on in the North Pole, and I would just like to present that to Art, and maybe he could research research it more.
-
-[02:10:24] Art Bell:  
-I'll tell him about it.
-
-[02:10:26] Caller 29:  
-Okay.
-
-[02:10:27] Art Bell:  
-All right.
-
-[02:10:28] Caller 29:  
-Thank you.
-
-[02:10:28] Art Bell:  
-Thank you, sir. Yep. First chance I get.
-
-[02:10:31] Art Bell:  
+[01:38:51] Art Bell:  
 East of the Rockies, you're on the air. Hi, hello. Going once. Is this Art Bell? Yes, it is. Turn that radio off. hello. Hello. Turn that radio off, sir.
 
-[02:10:45] Caller 30 (Kevin):  
+[01:39:05] Caller 21 (Kevin):  
 All right, top buddy. This is Kevin in Leavenworth. Leavenworth, Kansas. Yeah.
 
-[02:10:50] Art Bell:  
+[01:39:10] Art Bell:  
 Uh huh. Home of the containment facility.
 
-[02:10:53] Caller 30 (Kevin):  
+[01:39:13] Caller 21 (Kevin):  
 Yeah, pretty close to all of
 
-[02:10:56] Art Bell:  
+[01:39:16] Art Bell:  
 It. Yes.
 
-[02:10:57] Caller 30 (Kevin):  
+[01:39:17] Caller 21 (Kevin):  
 Yeah, I got on the radio the other night, Jerry Brown.
 
-[02:11:02] Art Bell:  
+[01:39:22] Art Bell:  
 Yes.
 
-[02:11:03] Caller 30 (Kevin):  
+[01:39:23] Caller 21 (Kevin):  
 Okay, and he was talking about legalizing drugs.
 
-[02:11:05] Art Bell:  
+[01:39:25] Art Bell:  
 Was he?
 
-[02:11:07] Caller 30 (Kevin):  
+[01:39:27] Caller 21 (Kevin):  
 Yeah, I believe he was.
 
-[02:11:08] Art Bell:  
+[01:39:28] Art Bell:  
 What did he say?
 
-[02:11:09] Caller 30 (Kevin):  
+[01:39:29] Caller 21 (Kevin):  
 Well, he said he wanted to legalize them to because it would reduce crime.
 
-[02:11:15] Art Bell:  
+[01:39:35] Art Bell:  
 How does he know that?
 
-[02:11:17] Caller 30 (Kevin):  
+[01:39:37] Caller 21 (Kevin):  
 I don't know. I believe that's what I heard him saying.
 
-[02:11:20] Art Bell:  
+[01:39:40] Art Bell:  
 Well, I've thought about that a lot. Let's take the case of the young gang member that's selling drugs. Okay. Uh huh. And let's think about it for a moment. We legalize drugs. Oh no! Now he has no product to peddle on the streets, right? Right. Now, ask yourself this: Is this young, enterprising gang member going to say, " Oh no, that's the end of my career. Let me quickly go get a job at Burger King because that's all. Because that's all that's left to me. Or is he going to begin doing something else, most likely against the law, to continue to live in the style to which he has become accustomed?
 
-[02:12:06] Caller 30 (Kevin):  
+[01:40:26] Caller 21 (Kevin):  
 Exactly. I mean, it's so destructive. Drugs are anyway, so I can't even fathom the thought of some ass wanting to make them legal.
 
-[02:12:19] Art Bell:  
+[01:40:39] Art Bell:  
 Well, I understand. I wouldn't call Jerry an ass. I understand that there's a genuine argument in behalf of taking the profit out of it, but I honestly don't believe it would suddenly convert those who are selling drugs and living a life of crime to become saints and burger flippers? No way.
 
-[02:12:40] Caller 30 (Kevin):  
+[01:41:00] Caller 21 (Kevin):  
 Oh no, it's too much money to be made in dealing drugs.
 
-[02:12:43] Art Bell:  
-Well, no, even if they took it out, they're going to find something else. I mean, they're going to start breaking into homes, they're going to start stealing things or hitting people over the head, whatever it takes. They're not going to go get a legitimate job. So that's my attitude about that.
+[01:41:03] Art Bell:  
+Well, no, even if they took it out, they're going to find something else. I mean, they're going to start breaking into homes, they're going to start stealing things or hitting people over the head, whatever it takes. They're not going to go get a legitimate job. So that's my attitude about that. First time caller line, you're on the air.
+
+[01:41:18] Caller 22 (Leonard):  
+Hi. Hi, Art. This is Leonard in Bonney Lake, Washington.
+
+[01:41:22] Art Bell:  
+Bonney Lake, Washington.
+
+[01:41:23] Caller 22 (Leonard):  
+Yeah, I'm just up the hill and from Puyallup.
+
+[01:41:25] Art Bell:  
+Yes, sir.
+
+[01:41:25] Caller 22 (Leonard):  
+Something I thought I'd call and tell you about.
+
+[01:41:27] Art Bell:  
+All right.
+
+[01:41:28] Caller 22 (Leonard):  
+Involving the taxes and everything.
+
+[01:41:30] Art Bell:  
+Yes.
+
+[01:41:30] Caller 22 (Leonard):  
+I used to watch a program on Channel Nine called Japan Today, and twice they talked about Japan's economic problems,
+
+[01:41:38] Art Bell:  
+Right?
+
+[01:41:39] Caller 22 (Leonard):  
+And twice the answer was from the Clinton administration to correct their economic troubles was to cut their taxes across the board.
+
+[01:41:48] Art Bell:  
+So,
+
+[01:41:51] Caller 22 (Leonard):  
+On the other hand, he raised our taxes. You know, the highest tax increase ever.
+
+[01:41:56] Art Bell:  
+So after he promised middle class tax break, remember? Yeah.
+
+[01:42:00] Caller 22 (Leonard):  
+But anyway, anybody that wants a government to tax them has got to be sick. That's all I can say. But this is the truth. This isn't anything I heard on Limbaugh or any of that other stuff. I'm a little nervous, but it's something that I heard with my own ears and saw on TV.
+
+[01:42:16] Art Bell:  
+I appreciate the input, sir. I do, and I look. I said this to the two liberal callers. The one thing I will admit is that both sides promise things and do things they think you will like. It's just that Bill Clinton does a little better. That's all. Bill Clinton is a true expert at telling the American people what they want to hear. That's politics, and he is a very astute politician. That's all. A little bit better at it than Bob Dole, or maybe even a lot better at it than Bob Dole. And in America, we have become a nation of people who are pleased when we are told what we want to hear. Everything's going to be okay. I'm really quite conservative. I will cut your taxes. I will do this. I will do that. I will improve the educational system and welfare as we know it. And he will. He'll do whatever he's got to do to get back into office. Period. That's the man we're dealing with. West of the Rockies, you're on the air. Hello.
+
+[01:43:25] Caller 23 (Roberta):  
+Yes, this is Roberta from Nor from Norwalk, California.
+
+[01:43:29] Art Bell:  
+Hi, Roberta.
+
+[01:43:30] Caller 23 (Roberta):  
+Yes. Okay. There's two main things here about that troopers on the plane. That was purely a rumor. That was not true. I'm sure. Those two troopers are alive and well in Arkansas.
+
+[01:43:49] Art Bell:  
+Yeah, I'm sure.
+
+[01:43:50] Caller 23 (Roberta):  
+Larry Nichols brought that verified that because they are two of his witnesses. Also, there was, however, from a trustworthy source to Art Bell, not Art Bell, to Ray Briem. I don't know if you know Ray Briem. He's one. I know
+
+[01:44:10] Art Bell:  
+Ray very well.
+
+[01:44:11] Caller 23 (Roberta):  
+Okay, Ray gave it as from a very trustworthy source, but unverified that it was from Friendly Fire, and a great deal of detail was given, though I didn't write it all down.
+
+[01:44:24] Art Bell:  
+Yes, I've got a number of faxes about that. You
+
+[01:44:27] Caller 23 (Roberta):  
+Have the information, but he said it did come from an extremely good source, and he doesn't normally give that unless give it out over the air unless he trusts the information at least somewhat, but he did say he didn't have it verified. Okay, the second thing that I wanted to ask you about, or to to tell you about, Kennedy was a supply-sider. He did cut taxes, and it raised
+
+[01:44:55] Art Bell:  
+Revenues.
+
+[01:44:56] Caller 23 (Roberta):  
+Yeah,
+
+[01:44:56] Art Bell:  
+Yeah, it always does, ma'am. So
+
+[01:44:58] Caller 23 (Roberta):  
+The thing is, Kennedy is one of their own, and he was a supply-sider.
+
+[01:45:03] Art Bell:  
+No, that's how can they
+
+[01:45:03] Caller 23 (Roberta):  
+All come out against
+
+[01:45:04] Art Bell:  
+Him? Well, because it's fashionable to do that now. That's why I I thought my rainforest analogy was a good one. I thought it up just at that very moment, and maybe I'll repeat it and refine it.
+
+[01:45:53] Art Bell:  
+Top of the morning.
+
+[01:46:03] Unknown Speaker 6:  
+Oh
+
+[01:46:04] Unknown Speaker 7:  
+Shit!
+
+[01:46:04] Art Bell:  
+It's a weird night. Big full moon up there. The magnetic poles seem to be shifting. Let me read you what I've got again. It just keeps going. Art, I'm 20 degrees off now on my east sighting. I'll get out my tripod, level it, shoot the sun in the morning, let you know. Also, if I'm still off, I'll check with some navy friends and have them set their reference stable element to true. If they're off, I hope no one's doing a live fire exercise. Robin in San Diego, Art. If there's a shift in true north, how do pilots adjust for that? Could that account for so many military planes crashing? Diane, KGA, Spokane. Or this, dear Art, on the magnetic north deviation. Please note that it was brought forth on a short wave program recently that the sun is in the process of reversing its magnetic polarity. We're going to be in for quite a ride. Well, I don't know. Without being able to reference the content, I also just got a fax from Major Dames, PSI TECH's Major Dames. And so I thought I would take this opportunity, Major, since I know you're out there, to invite you to come back and do another program. Are you busy tomorrow night, Major? Would you like to come on and do it? He sent me some information that cannot be made public yet. But how about a show tomorrow night, Major? Are you interested? Sure, that'd be fun to do right in the middle of the Democrats' convention, wouldn't it? Then, this, dear Art, I think it would be extremely ironic if the quote missile photograph end quote was not substantial enough for the FBI to prove or disprove the TWA missile theory, but instead would force the FBI to finally publicly admit to the existence of UFOs, Sean, in Reno. So that's some of the stuff we're looking at, and I've got the story on this guy with the rats in Billings. I I really want to hear about this. It wasn't in Missoula. It was in Billings, and I I want to hear from some some people in Billings. So maybe we'll try and hold a line open. I will hold a line open in a minute. For as a matter of fact, let me set aside a line for people in Billings. Call us at area code. Everybody else, hold off, please. Area code 702-727-1222. Billings, Montana only. Everybody else, drop off that line, please, and let people in Billings. This is a very important story about the man with the rats. I want to hear about it. 702-727-1222. From Billings, Montana, tear gas, water cannon have failed to drive out Robert Doran from his motel home. This is a brand new story where he's been barricaded now for two days, keeping police from confiscating his pet rats. Police have had to evacuate the area around the townhouse motel in downtown Billings because Dorton fired several shots from a room that neighbors said has been his home for eight years. Standoff began Monday when Dorton refused to open his door to an animal control officer who was responding to complaints. Tenants of the motel said they'd seen, get this, folks, two rats the size of cats in Dorton's room. He was seen kissing one of the rodents and referred to them as " quote my brothers." End quote. They're referring to this now as a kind of Freeman thing. It's the big rat standoff in Billings, and so I'm holding a line open here for a while in for Billings for Montana people in the area who know about this standoff. How many of you would kiss a rat?
+
+[01:50:48] Art Bell:  
+On my Montana line, you're on the air. Hello. Oh, wait a minute. Now you're on the air. Hello.
+
+[01:50:54] Caller 24 (Mike):  
+Yeah, this is Mike in Forsyth.
+
+[01:50:56] Art Bell:  
+Forsyth,
+
+[01:50:56] Caller 24 (Mike):  
+Montana. Yeah, I'm 100 miles east of Billings.
+
+[01:50:59] Art Bell:  
+What do you know about this?
+
+[01:51:00] Caller 24 (Mike):  
+Well, he's this guy. He's got, like you said, he's got two cats or two rats, as big as tom cats.
+
+[01:51:06] Art Bell:  
+They're
+
+[01:51:07] Caller 24 (Mike):  
+Big, I guess.
+
+[01:51:08] Art Bell:  
+Yeah.
+
+[01:51:09] Caller 24 (Mike):  
+And they closed the high school down.
+
+[01:51:11] Art Bell:  
+What?
+
+[01:51:12] Caller 24 (Mike):  
+Yeah, they closed the central high school down. There's several schools in Billings. They closed the central high school down because they don't want nobody shot. You know.
+
+[01:51:20] Art Bell:  
+High school is in some proximity to the motel. I take it.
+
+[01:51:24] Caller 24 (Mike):  
+Yes, sir. Yep.
+
+[01:51:26] Art Bell:  
+Wow.
+
+[01:51:27] Caller 24 (Mike):  
+And they got streets closed. Some of the there's a couple of the main big streets that run through there. They got them blocked
+
+[01:51:32] Art Bell:  
+Off. Holy smokes! And all of this because of a couple of rats.
+
+[01:51:36] Caller 24 (Mike):  
+Well, he's got like 16 of them in there, I guess.
+
+[01:51:38] Art Bell:  
+Oh, that's a lot. Especially in the motel room, that's no good.
+
+[01:51:42] Caller 24 (Mike):  
+Yeah, he's in his bathroom. Or this is when they put the tear gas in there.
+
+[01:51:47] Art Bell:  
+He took off into the bath. So that's how he escaped the tear gas.
+
+[01:51:51] Caller 24 (Mike):  
+Yeah, he locked himself in the bathroom and put a mattress up against the doors.
+
+[01:51:54] Art Bell:  
+Yeah.
+
+[01:51:55] Caller 24 (Mike):  
+And then he's got gas mask and everything.
+
+[01:51:58] Art Bell:  
+I suppose he brought all his rats in with him.
+
+[01:52:00] Caller 24 (Mike):  
+Yeah, I suppose he did. So he didn't die.
+
+[01:52:03] Art Bell:  
+Or at least he
+
+[01:52:04] Caller 24 (Mike):  
+Calls them their brother his brothers.
+
+[01:52:06] Art Bell:  
+That's what he calls. That's right. He kisses them too.
+
+[01:52:08] Caller 24 (Mike):  
+Oh yeah, he's a. He must be a different different type of guy.
+
+[01:52:12] Art Bell:  
+I wouldn't.
+
+[01:52:12] Caller 24 (Mike):  
+He's in a town and house motel.
+
+[01:52:15] Art Bell:  
+Man, I wouldn't kiss a rat.
+
+[01:52:17] Caller 24 (Mike):  
+Oh me neither. They're ugly.
+
+[01:52:18] Art Bell:  
+Well, they are, and they have. They got sharp little teeth. I mean, these are rodents. Now, as loving as a rat might be able to become, who knows? You put a rat on Science Diet, maybe it grows.
+
+[01:52:28] Caller 24 (Mike):  
+Yeah.
+
+[01:52:29] Art Bell:  
+But still, it it would it could bite and. Ugh.
+
+[01:52:34] Caller 24 (Mike):  
+Yeah, they got to have a lot of diseases, you know.
+
+[01:52:36] Art Bell:  
+So then you're verifying this story is true.
+
+[01:52:38] Caller 24 (Mike):  
+Oh yeah, it's very true. Yeah, I I know know know for a fact it is. Yeah, it's still going on right now.
+
+[01:52:43] Art Bell:  
+You know, Montana just has not had it too good this year.
+
+[01:52:48] Caller 24 (Mike):  
+No, we had them weirdos over in Jordan.
+
+[01:52:50] Art Bell:  
+There's been some problems in Montana, and now it's rats. All right. Well, thank you very much for the call and the confirmation of that story. There you've got it, folks. A rat. I would like to see a rat as big as a cat, like my cat, Abby, seventeen pounds. Can you imagine a rat that big, or a small dog even? I can actually understand, and people have been sending faxes saying, you know, they make good pets. Maybe they do. Maybe rats are somehow loving, but the kissing part-that's really going too far. East of the Rockies, you're on the air. Hello.
+
+[01:53:31] Caller 25 (Cindy):  
+Hello, Art. This is Cindy in Kansas City.
+
+[01:53:33] Art Bell:  
+Cindy, you're going to have to sneak up on that phone and yell at us.
+
+[01:53:36] Caller 25 (Cindy):  
+Okay, I'm in Kansas City.
+
+[01:53:38] Art Bell:  
+Right.
+
+[01:53:39] Caller 25 (Cindy):  
+Okay. I don't know if it's my area or what, but I've heard three calls now, including my own, of people that have seen the same tape on television that I have of this missile blowing this airplane.
+
+[01:53:52] Art Bell:  
+Well, I saw. I saw it too. I saw it too. Well,
+
+[01:53:56] Caller 25 (Cindy):  
+I know, but when I saw it, it was the very night that that happened. In.
+
+[01:54:02] Art Bell:  
+I think, though, really, I think it was a demonstration of what a shoulder-fired missile can do. It hit a drone. That's what I think you're talking about. And there has been no video that I know of of a missile of a missile hitting a 747 aircraft, and they're very easily discernible.
+
+[01:54:20] Caller 25 (Cindy):  
+That very first night, you also saw witnesses that I that saw this.
+
+[01:54:26] Art Bell:  
+That's true.
+
+[01:54:27] Caller 25 (Cindy):  
+But you don't see them anymore either on television.
+
+[01:54:30] Art Bell:  
+That's true.
+
+[01:54:32] Caller 25 (Cindy):  
+And also, Art, I've been waiting for this report from the Farsight Institute in Atlanta. are you going to give that soon?
+
+[01:54:39] Art Bell:  
+I I am going to give it. Yes.
+
+[01:54:41] Caller 25 (Cindy):  
+Well, we're waiting.
+
+[01:54:42] Art Bell:  
+All right, all right, all right. I'll get it on. Thank you.
+
+[01:54:44] Caller 25 (Cindy):  
+Oh, great. Bye bye.
+
+[01:54:45] Art Bell:  
+Bye bye. All right. It is interesting. Let me see if I can get it out. And don't forget, Ed Dames, if you're out there, you're invited to do a show with me tomorrow night. If you want to, send me a fax and let me know. Where is my Farsight Institute? It is a competitive. Here it is. Here it is. All right. Farsight student Example Number Four. The target for this session was the largest pyramid in Egypt. After three pages of preliminary data, the viewer drew the sketch that is linked below. In the sketch, there is the obvious drawing of the pyramid, but the session also revealed some ideas that may be relevant to how the pyramids were constructed. The session seemed to suggest the builders may have piled up dirt to cover the pyramid as it was being constructed, layer upon layer. In this way, the builders would not have to lift any large rocks. Rather, they could simply place the blocks on logs or even stone dowels and push the blocks over the dirt and into place on the rising pyramid. After another layer of stones was placed, the builders could then raise the ground level by piling up more dirt around the pyramid and begin to roll the next layer of stones into place and so forth. After the pyramid was finished, the builders would then dig it out of the dirt, thereby exposing it. Note the offset ground levels in the sketch. The vertical line above the pyramid may represent the lined-up logs or dowels on which the stone blocks were placed. The session did not resolve these points definitively by any means, but the viewer was clearly quote on target end quote with the pyramid. The viewer also constructed a timeline and located the time of the target about 3,000 years ago. As with all other training sessions at the Farsight Institute, the viewer was doing the session totally " quote blind" end quote. In other words, without any conscious identifying information regarding what the target was to be. So there you've got it. And if we have Graham Hancock back on, we will ask him about that. First-time caller line, you're on the air. Good morning.
+
+[01:57:11] Caller 26 (Mike):  
+Good morning, Art. This Mike from Billings, Montana.
+
+[01:57:14] Art Bell:  
+Oh, hi, Mike. How you doing?
+
+[01:57:15] Caller 26 (Mike):  
+Well, pretty good this morning. Yourself?
+
+[01:57:17] Art Bell:  
+Well, I'm okay. I'm amazed at this story,
+
+[01:57:21] Caller 26 (Mike):  
+It is rather strange, but we've had our share of strange stories lately.
+
+[01:57:26] Art Bell:  
+It has been a hard year for Montana, hasn't it?
+
+[01:57:28] Caller 26 (Mike):  
+That it has. That it has.
+
+[01:57:30] Art Bell:  
+So this is true. They've actually called off school because of it.
+
+[01:57:34] Caller 26 (Mike):  
+Yes, they're Billings Central. It's a couple blocks away from the motel.
+
+[01:57:38] Art Bell:  
+One of the people in Billings, I mean, well, you're a person in Billings, so you tell me. What do you think about this? This guy is he being mistreated, or are the authorities responding in a proper way?
+
+[01:57:53] Caller 26 (Mike):  
+Well, I think they might have. I mean, spraying the water cannon in there and everything a little harsh for guy with rats. It is over now. I work in an office building about four or five blocks away from there, and you can see where the police used to have the street barricaded, and it's no longer barricaded.
+
+[01:58:11] Art Bell:  
+So they've got them out. Yep. And the rats?
+
+[01:58:14] Caller 26 (Mike):  
+I would imagine so. Listening to the scanner earlier, I heard them sending some trucks over there and an animal control officer. So.
+
+[01:58:23] Art Bell:  
+Well, you know, I can understand that he really shouldn't be doing that in a motel.
+
+[01:58:29] Caller 26 (Mike):  
+Well, that'd be true.
+
+[01:58:30] Art Bell:  
+I hope though that they don't kill his rats.
+
+[01:58:34] Caller 26 (Mike):  
+It sounded like they were taking them away down to the pound or something.
+
+[01:58:37] Art Bell:  
+Yeah. Well, I hope they don't. I mean, these are. I suppose you could love a rat. I don't. I don't know how, but I guess you could. And and and the story going around Billings was really that this guy was kissing his rats.
+
+[01:58:52] Caller 26 (Mike):  
+Yeah, they they said that there was. I think it got exaggerated with each telling, but that was right from the beginning, so I believe that's probably true.
+
+[01:59:04] Art Bell:  
+It just brings back to me that that old saying in the movie: "No tongues, no tongues." All right. Well, thank you very much for the call and and take care. I mean, kissing rats. Wildcard line, you're on the air. Good morning.
+
+[01:59:23] Caller 27:  
+Hello, Art. Yes, sir. It's good to talk to you after listening to you for so long. Where are you? I'm in Flagstaff.
+
+[01:59:32] Art Bell:  
+Flagstaff, New Mex or Flagstaff, Arizona. Excuse
+
+[01:59:34] Caller 27:  
+Me. Flagstaff, California.
+
+[01:59:36] Art Bell:  
+You in California?
+
+[01:59:37] Caller 27:  
+No, you're right. Flagstaff, Arizona, but it's becoming Flagstaff, California.
+
+[01:59:42] Art Bell:  
+I know.
+
+[01:59:43] Caller 27:  
+Let me ask you if you will repeat what you just mentioned only briefly at the very beginning of the show. The information that you had regarding a report somewhere in the Southwest regarding
+
+[02:00:01] Art Bell:  
+Oh yes
+
+[02:00:02] Caller 27:  
+People on the ground fighting with a hovering UFO.
+
+[02:00:05] Art Bell:  
+Yeah, yeah. I'll read you what I've got.
+
+[02:00:07] Caller 27:  
+Thank you.
+
+[02:00:08] Art Bell:  
+Yes, here it is: UFO confrontation in the Southwest last night. Question mark D R. Early this morning, between eight fifteen and eight forty-five, a newscaster on Las Vegas radio station KJUL announced between songs that quote the National UFO Research Department is seeking witnesses to an event in the Southwest that occurred last night that could be described as a battle between people on the ground and a hovering craft. He was adamant the story was real. I called the station who indicated the programming was syndicated from satellite originated with Westwood One in the L A area. Maybe it was on the Leykis show. Anyway, I contacted Westwood One. They told me they'd investigate the matter get back to me tomorrow. So he also contacted CNN in Atlanta who had no record of the story. So anybody know anything about it? Signed Wayne in Las Vegas, east of the Rockies. You're on the air. Hello.
+
+[02:01:11] Caller 28 (Paul):  
+Hello, Art.
+
+[02:01:11] Art Bell:  
+Yes, sir.
+
+[02:01:12] Caller 28 (Paul):  
+Hey, this is Paul in Somerville, Texas.
+
+[02:01:15] Art Bell:  
+Yes, Sir.
+
+[02:01:16] Caller 28 (Paul):  
+And I've been looking at your photograph here, and I've got a computer program where I can really play with the pixels on this thing, and and it looks to me like we've definitely got some type of missile here. Well, if
+
+[02:01:29] Art Bell:  
+It isn't that, look, I'll say it again. You know, you know, you're looking at it. It's pretty indistinct. Well, that's true. However, it is obviously something. It is cylindrical. It seems to have a flare coming from behind it. Right. It's in flight at the right time in the right place, and I think it absolutely cannot be ignored.
+
+[02:01:54] Caller 28 (Paul):  
+Well, now in this photograph, there are apparently two very small bright sources. One being the apparent flare at the end of the cylinder,
+
+[02:02:06] Art Bell:  
+Correct.
+
+[02:02:07] Caller 28 (Paul):  
+And then there's what appears to be a sunspot or something, some reflection or something up to the upper right of that.
+
+[02:02:14] Art Bell:  
+Yeah, there may be those who say, "Well, is that supposed to be the 747?" I, I wouldn't have the slightest idea.
+
+[02:02:21] Caller 28 (Paul):  
+Well, the reason I was calling is I've been playing with this thing and adjusting the various the greens and the reds and the hues and the contrast and everything. Right. And I've got a very clear image of four wings on this cylinder,
+
+[02:02:36] Art Bell:  
+Four wings.
+
+[02:02:37] Caller 28 (Paul):  
+Four wings, and it looks like they're possibly. I've been trying to discern what would be fins on the end of it, but it looks like, and it also appears to be traveling horizontally across the. I quite agree. Across the water,
+
+[02:02:54] Art Bell:  
+I quite agree, but it's a little hard to know the angle of the photograph. In other words, whether it was taken at a proper angle, and the reference is so far off that it's you know you really can't depend on what you're seeing there. It almost looks like the missile is going down instead of up.
+
+[02:03:13] Caller 28 (Paul):  
+Well, that's what that's exactly what I was getting at. You can, with some enhancement, you can see that that there's it appears to be going there. There seems to be something similar to a cylinder going in several different directions, but there's the main cylinder, which this flare is at the end of. I'll call it a flare, I guess. Yeah. I've been adjusting for colors, and I can see clearly that there is some orange or yellow tint to that. I believe
+
+[02:03:41] Art Bell:  
+That's correct. Yes.
+
+[02:03:43] Caller 28 (Paul):  
+And I'm seeing now. I don't know very much about missiles, but something along the line of a Nexa set or something like that is coming to mind. Something that has now I don't know what I'm talking about with the Nexa set, but something that has like a pair of wings on each side of it that go out in sort of a V from the body, and that's-I can see four wings. I can see two definitely on the right side. Do
+
+[02:04:10] Art Bell:  
+You mean to say wings or fins?
+
+[02:04:12] Caller 28 (Paul):  
+I mean something that appears to be wings up toward the, away from the end of the where the flare is. I'd say about midway into the, almost midway into the cylinder, and then in there appears to be quite possibly I can see. It looks like one, at least one fin, which is at a different angle from the other ones, from the from the wings. It appears. Oh, you're
+
+[02:04:37] Art Bell:  
+Seeing more in it than I did.
+
+[02:04:39] Caller 28 (Paul):  
+Well, I've really been playing with this thing ever since you came on the air.
+
+[02:04:43] Art Bell:  
+Well, I'll tell you, you can drive yourself crazy with that kind of thing. You can get down to the pixel range, and you can begin to see pictures of our Lord in the middle of it, and all kinds of things. If you spend too much time at the pixel level, but look, I think that the photograph, as it sits, cannot be ignored, and obviously is not being, since the FBI went and grabbed it up. So, I, you know, I don't know what to say about this, folks, except that I thought you should see it. The photograph is up there now. The link to the photograph on the MSNBC website. You can get it by going to my website, which is `www.artbell.com`. Remember, about two hundred people said they saw something rising toward that aircraft. And this photograph, whatever you think of it, was the right place at the right time at the right angle. You tell me what it is. It is not nothing.
+
+[02:06:40] Art Bell:  
+Once again, I do seem to be here. Sometimes it surprises me. Another day on Earth. How about that, dear Art? I saw the photo of the missile on a daytime talk show called Day and Date. So I guess it's getting around now. The photo was enlarged, but it was clear that it was some kind of missile. When I was in the Air Force, I was able to see many types of missiles. The missile in the photo was too large for a Stinger, too long and slender for a Phoenix, but it did remind me of a Sparrow or Sidewinder. That photo is in my mind anyway. It sure is in the right direction for the FBI. Yeah, obviously that's Jeff in Denver. Art, this is your old retired border buddy. I've written you a couple of times about the TWA crash. I had a gut feeling, from the first, that it was a missile that brought down the plane because of the denials from the first eyewitnesses, are simply not reliable. Two hundred eyewitnesses saying the same thing, not reliable. Your own air force pilot saying it was a missile, unreliable. That's a sure tip off. And you know the people who are saying these initial witnesses are now not being heard from are dead right. They're not. There are several things problematic about the way this investigation is going. One is the news conferences, which are less than revealing, and in my opinion, somewhat hypocritical. In other words, they're saying we are definitely releasing to you all the information as it gets to us, and then in the next sentence, they're saying, " Yes, we're just telling you about the chemical traces now because it just broke in the media." Yes, we knew ten days ago. So, little hypocrisy there. That's a problem. All the eyewitnesses they had that now you no longer hear from. That to me is a problem. So I don't know what to think about all of this, and all I can do is pass on to you what I get. And I think this photograph is absolutely important. All right, it's important. I don't care what you say. It's important. This was a photograph taken at the right time, at the right place, at the right angle, and it caught something streaking through the sky. Whatever in the hell it is, it was something at that, you know, just seconds before that airplane exploded. So it's important. You want to see it? Go up to my web page and take a look, dear Art. I am 65 miles due east of you in Henderson, Nevada. I have two compasses, both read a 12-degree shift from magnetic north. I know it's accurate because I align my telescope to true north, Polaris, and can physically see the difference. Is this a sudden shift or has it been occurring gradually over the past few days? Well, at least the last couple of days, I would say. We began hearing about it yesterday, and strangely, Keith in Magnetic Volcano now does not see any Delta, but everybody else is. So I don't know what to tell you about that. East of the Rockies, you're on the air.
+
+[02:10:06] Caller 29:  
+Yeah. All right. How you doing?
+
+[02:10:08] Art Bell:  
+Okay.
+
+[02:10:09] Caller 29:  
+Yeah, I was just wanting to ask you something. I listen to Dreamland every Sunday night, or most of it anyway.
+
+[02:10:14] Art Bell:  
+Yes, sir. Where are you?
+
+[02:10:16] Caller 29:  
+Okay, I'm in Memphis, Tennessee. Memphis.
+
+[02:10:19] Art Bell:  
+All right.
+
+[02:10:20] Caller 29:  
+Okay, I wanted to ask you about the old alien autopsy. I thought there's supposed to be some new 35 millimeter film on that, or some something.
+
+[02:10:32] Art Bell:  
+I had a visit. I haven't told the audience this, sir. If you if you listen on the radio, I'll tell you what I know. Okay.
+
+[02:10:40] Caller 29:  
+Okay.
+
+[02:10:41] Art Bell:  
+I had a visit. I'll tell you as much as I can about this. I had a visit from the man who has the exclusive rights. To broadcast the alien autopsy, the same one we saw on Fox, but he has the rights for Japan. This man and a translator, and somebody else from Japan, came to see me last weekend. Or was it the weekend before? I guess it would have been the weekend prior. And without giving you any specifics, I can tell you that there has been more film promised, and that's all I can tell you right now. To the best of my knowledge, nobody has disproven or shot a hole in the alien autopsy that we've all seen. Now, whether enough testing has been done on the actual film, not leader, but the film itself, is up in the air. There have been a lot of complaints about the phone cord and the, you know, a lot of other things, the clock, and so forth and so on. But there has been no definitive hole shot yet in that film, as far as I know. First-time caller line, you're on the air. Hello.
+
+[02:12:17] Caller 30:  
+Hello, is this the Art Bell Show?
+
+[02:12:19] Art Bell:  
+It is. Yes. Where are you?
+
+[02:12:20] Caller 30:  
+I'm located in California.
+
+[02:12:22] Art Bell:  
+All right. You're a little hard to hear, so you'll have to speak up. Go right ahead.
+
+[02:12:26] Caller 30:  
+I'm calling. I have an idea regarding the changing of the magnetic field due north. Yes. We recently have had several major power outages here, and I have heard through an unconfirmed source of some major testing going on in the North Pole, and I would just like to present that to Art, and maybe he could research research it more.
+
+[02:12:51] Art Bell:  
+I'll tell him about it.
+
+[02:12:53] Caller 30:  
+Okay.
+
+[02:12:54] Art Bell:  
+All right.
+
+[02:12:55] Caller 30:  
+Thank you.
+
+[02:12:55] Art Bell:  
+Thank you, sir. Yep. First chance I get.
 
 [02:12:58] Art Bell:  
 West of the Rockies, you're on the air. Hello.
