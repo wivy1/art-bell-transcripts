@@ -223,10 +223,10 @@ Look, my point is that by in your own words in your own press release today, it 
 No, it was not intentional deception.
 
 [00:15:46] Art Bell:  
-It
+You came onto my program and said what you said...
 
 [00:15:46] The Amazing Kreskin:  
-Was a way of showing. It was a way of showing. How ruthlessly people are conditioned.
+It was a way of showing. It was a way of showing. How ruthlessly people are conditioned.
 
 [00:15:52] Art Bell:  
 Ruthless, yeah, that's right.

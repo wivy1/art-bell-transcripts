@@ -1607,7 +1607,7 @@ Well, right, and I believe it's a long process. And again, look at our own anima
 Yeah.
 
 [02:26:23] Morgan Spence:  
-And that's sort of disturbing because it suggests that they are probably alien beings who would do the same things to us. And I believe it doesn't has happened. And yet, the truth is, what do we do to people who we can catch anyway who are doing this to endangered species? Well, we punish them, and so we are incredibly motivated to protect the species, and therefore that includes helping to eliminate anything that causes a threat to the species, even if it's within our own species.
+And that's sort of disturbing because it suggests that they are probably alien beings who would do the same things to us. And I believe it does and has happened. And yet, the truth is, what do we do to people who we can catch anyway who are doing this to endangered species? Well, we punish them, and so we are incredibly motivated to protect the species, and therefore that includes helping to eliminate anything that causes a threat to the species, even if it's within our own species.
 
 [02:26:54] Art Bell:  
 All right. Let me bring somebody else on. A lot of people here. Wildcard line, you're on the air with Dr. Morgan Spence. Hi.

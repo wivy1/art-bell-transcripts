@@ -2112,7 +2112,7 @@ Yeah.
 But in space, it would be much bigger and quite dramatic. And if you get the right angle, you get a nice little rainbow. But I know of no photograph showing that occurring on either the spacecraft or, more importantly, on the space suits, because the problem exists on the spacesuits as well.
 
 [02:16:32] Art Bell:  
-Well, then they have heat exchangers. What were called heat exchangers.
+Well, didn't they have heat exchangers, what were called heat exchangers?
 
 [02:16:35] Marcus Allen:  
 Well, that's right. If you have a heat exchanger, you have to exchange the heat from one medium into another medium.
