@@ -38,13 +38,13 @@ Old Cuomo country, but he's no longer here.
 Ah, no, but he's still on our TV screens.
 
 [00:04:22] Michael H. Brown:  
-Yeah, he still, he still pops up, doesn't it?
+Yeah, he still, he still pops up, doesn't he?
 
 [00:04:23] Art Bell:  
 Yeah, he sells. I think he's selling Doritos with the, the ex-governor of Texas.
 
 [00:04:28] Michael H. Brown:  
-Instead of selling some of the things that we're sold here.
+Instead of selling some of the things that were sold here.
 
 [00:04:33] Art Bell:  
 All right, Michael. Let's - instead of reading, I've got sort of a bio on you here, but I thought I would let you tell us what you have done and how you have come to The Final Hour. In other words, what is your history? You were a journalist, right?
@@ -146,10 +146,10 @@ Yeah, and I started to have experiences indicating to me that it was a real forc
 Catholic? You returned.
 
 [00:14:37] Michael H. Brown:  
-I returned to church very quickly in 1983 after after this dream I had, and in which I saw an evil face.
+I returned to the church very quickly in 1983 after after this dream I had, and in which I saw an evil face.
 
 [00:14:47] Art Bell:  
-Why? All right, yeah. Let's talk about that. Oh, an evil face. So your dream? Yeah. Tell us about your dream. I guess we we ought to understand what it is that made you turn this corner so dramatically.
+Why? All right, yeah. Let's talk about that a little. Oh, an evil face. So your dream? Yeah. Tell us about your dream. I guess we we ought to understand what it is that made you turn this corner so dramatically.
 
 [00:14:58] Michael H. Brown:  
 Again, this is a part of really a series of events that occurred over several months. But one night, I was coming back from socializing down in the- actually, in the lower East Village of Manhattan, and it's Friday night, single at the time, and I came home. Again, it was it was fast lane stuff, you know. And again, it was right at the- towards the end of this mafia book I was writing.
@@ -236,7 +236,7 @@ Well, not all of it. I mean, for for instance, you take the near-death experienc
 We have to be careful, Art. I mean, I I know I know parapsychology inside out. I mean, I I was to Mind Science Foundation. I I interviewed J. B. Rhine, who coined the expression ESP. You know, I mean, I I used to investigate scientific experiments with this stuff and wrote a book about it. And I, I understand that a lot of a lot of it is valid, but a lot of it can get into occultism, and that degenerates very quickly into New Age and witchcraft and all of these other things that you have to be very careful about.
 
 [00:24:21] Art Bell:  
-Here's a very good- we'll get to that. A very good question for you. If I were to ask you, what is the best evidence that there really, really is God? What would you say?
+Here's a very good- we'll get to that. A very good question for you. If I were to ask you, what is the best evidence that there really, really is a God? What would you say?
 
 [00:24:33] Michael H. Brown:  
 Well, geez, to me, there's so much evidence. I guess life itself is the best indication to me. I mean, to think that all of this organization came out of chaos is is ridiculous. I mean, what are the odds that just a mass of of water and soil would produce the high-level organisms that we see all around us and that we are ourselves?
@@ -291,7 +291,7 @@ The Final Hour is, talks about the final hour of of our era, and what I say in t
 That's right.
 
 [00:28:39] Michael H. Brown:  
-That that say that we're approaching, as I said, some type of major series of events, and that are going to break down or purify us, break down this evil, purify us from this evil, and lead us into some type of major reawakening. Are these that we do need a wake-up call?
+That that say that we're approaching, as I said, some type of major series of events, and that are going to break down or purify us, break down this evil, purify us from this evil, and lead us into some type of major reawakening. And I think that we do need a wake-up call.
 
 [00:29:01] Art Bell:  
 Are these the final days?
@@ -514,7 +514,7 @@ And that's because they are seeing things like this. Some people are seeing UFOs
 But Michael, yours was clearly spiritual. Mine was such a gray area. I saw a craft, something that almost could not have been of this earth, and so I'm left wondering, out in the middle of nowhere, what it was. But your experience was kind of spiritual and and seemed very clear.
 
 [00:52:03] Michael H. Brown:  
-I know, and I've run into people, including a brother of mine, who saw this craft pretty low in the sky, not not too much higher than a house, go over his head. It was enormous one time years ago. And again, you think, gee, it seems mechanical, doesn't it? And but but you don't know with this type phenomena. Again, maybe it was. How do I know what you saw? How do I know? I know from the type of person you are that you saw something, but you - I couldn't, I couldn't pretend to know and explain exactly what it is you saw, what a lot of people have seen. But I do know that the descriptions of quite a few of these cases reeks of spiritual phenomena.
+I know, and I've run into people, including a brother of mine, who saw this craft pretty low in the sky, not not too much higher than a house, go over and said it was enormous one time years ago. And again, you think, gee, it seems mechanical, doesn't it? And but but you don't know what this type of phenomena. Again, maybe it was. How do I know what you saw? How do I know? I know from the type of person you are that you saw something, but, you know, I couldn't, I couldn't pretend to know and explain exactly what it is you saw, what a lot of people have seen. But I do know that the descriptions of quite a few of these cases reeks of spiritual phenomena.
 
 [00:52:43] Art Bell:  
 All right, you investigated. I know you investigated telekinesis, didn't you?
@@ -631,8 +631,14 @@ All right, Michael, hold on. We'll get back to you in just a moment.
 
 I'm about to open up the telephone lines. If you would like to ask Michael a question, come now. First-time callers at area code 702-727-1222. 702-727-1222. The wildcard direct dial lines, area code 702-727-1295. 702-727-1295. Toll-free west of the Rockies, it's 1-800-618-8255. 1-800-618-8255. East of the Rockies, 1-800-825-5033. East of the Rockies, 1-800-825-5033. In just a moment, Michael Brown will be back and will begin with your calls. Stay right where you are.
 
+[01:00:04] Ross Mitchell (recording):  
+Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
+
+[01:00:28] Art Bell:  
+Here again, I am.
+
 [01:00:30] Art Bell:  
-Here's a fax just got in for Michael Brown and I guess myself. Message: “I was asleep at 2 a.m. when your show starts here in Ohio, and in a dream I was sitting next to you and you were reading Michael Brown's book to me. My wife and mother were also in the room. You took a break from your reading. You gave me the book so I could look it over. The book was very old and shaped like a frame, like picture frame, with small print on aged paper with a hollow center area. In the center area there was an old doll and loose rose petals. I woke up with a start and there you were, introducing Michael Brown.”
+Here's a fax just got in for Michael Brown and I guess myself. Message: “I was asleep at 2 a.m. when your show starts here in Ohio, and in a dream I was sitting next to you and you were reading Michael Brown's book to me. My wife and mother were also in the room. You took a break from your reading. You gave me the book so I could look it over. The book was very old and shaped like a frame, like a picture frame, with small print on aged paper with a hollow center area. In the center area there was an old doll and loose rose petals. I woke up with a start and there you were, introducing Michael Brown.”
 
 And Michael Brown is my guest, and my faxer wants to know if he interprets dreams. And actually, in view of how he got started on this journey, that's probably a pretty good question, and one we will pose with your calls in just a moment.
 
@@ -661,7 +667,7 @@ Eugene, Oregon. All right.
 [01:02:54] Caller 1:  
 Yeah, Michael, I wondered if you'd ever considered that. My own belief is that we create our own reality, and my own personal belief is that evil doesn't really exist except in our minds. And like people that you meet, we're all capable of what we would consider evil acts, but we're innately good. There's nothing innately evil about us as people. And I believe the same is probably true of other spiritual entities.
 
-I've had experiences in out-of-body experiences, and I've had experiences that scared the heck out of me. I was with a positive attitude. I was always able to, you know, overcome and go, move beyond.
+I've had experiences and out-of-body experiences, and I've had experiences that scared the heck out of me. I was with a positive attitude. I was always able to, you know, overcome and go, move beyond.
 
 [01:03:39] Art Bell:  
 All right. Well, it's a good question. Let's frame it this way: evil. Each one of us with individual evil possibilities within versus real evil. And you are convinced, Michael, there is real evil.
@@ -806,7 +812,7 @@ I, with some hesitation, because it's a shocker, I recommend it to you.
 Now, the trumpets of Gabriel.
 
 [01:14:18] Michael H. Brown:  
-Well, I mean, biblically, whether it's in Book of Revelation or elsewhere, the trumpet is, is used to announce something, and of course, Gabriel is, is the angel who announced the coming of Jesus to Mary.
+Well, I mean, biblically, whether it's in the Book of Revelation or elsewhere, the trumpet is, is used to announce something, and of course, Gabriel is, is the angel who announced the coming of Jesus to Mary.
 
 And is there a significance with an announcement of of major events coming? I mean, the- say all these alleged hitchhikers saying that Gabriel is bringing the trumpet to his lips. Does that mean chastisement? Does that mean like what you mentioned with that with events coming in in the world? A lot of people think that we're on the verge of of some type of manifestation of of Christ's power, type of, perhaps, phenomenon that will bring people back. I don't know, but again, this comes- this hitchhiker phenomenon comes right from a- is, is not related at all to Marian apparitions, and yet it's part of of the supernatural episode.
 
@@ -833,7 +839,7 @@ Well, I just know I feel it. I'm not a particularly religious person. I should t
 
 And this seems to jive with what you're saying, jive with what Gordon Michael Scallion and others are saying. And as I listen to you talk about an event followed by another larger event, and recalling what Gordon Michael Scallion said, you're both walking down exactly the same path from different perspectives, and that sort of scares me a little.
 
-Let's get back to phones. We got so many calls here. West of the Rockies, you're on the air with Michael Brown.
+Let's get back to the phones. We've got so many calls here. West of the Rockies, you're on the air with Michael Brown.
 
 [01:17:50] Caller 4 (Tom):  
 Hello, Art. My name's Tom. I'm calling from Vancouver, Washington.
@@ -1002,7 +1008,7 @@ But I do think that we're right now in Revelation 12, and we're starting to begi
 Michael from AP down in San Diego, would you ask your guest his impression of Hal Lindsey's writings and Elizabeth Clare Prophet's teachings?
 
 [01:36:28] Michael H. Brown:  
-Elizabeth Clare Prophet, from what I understand is, and I don't know anything about her, but certainly a lot of people say that gets into this New Age stuff, and I like to stay away from that.
+Elizabeth Clare Prophet, from what I understand is, and I don't know anything about her, but certainly a lot of people say that it gets into this New Age stuff, and I'd like to stay away from that.
 
 And Hal Lindsey, Hal Lindsey's a Christian. He gets into a lot of biblical prophecy from the Protestant perspective or from the non-denominational perspective. I - he goes, he goes further than I do. He, he says, he says some things in a stronger way than I, I would as a journalist. Again, I, as I mentioned, I can't, I can't sit here from my vantage point and tell you that we're in the the last days or that we're approaching some final coming or final judgment.
 
@@ -1065,10 +1071,13 @@ Well, you know, there's so many references in the Bible to vessel. I just, while
 [01:39:17] Art Bell:  
 All right, Michael, we've got to pause here. It's the bottom of the hour. Michael Brown is my guest. He is the journalist that broke the Love Canal story. From a Christian perspective, he's talking about his new book now, The Final Hour, the century of good versus evil. And there is more. And we'll tell you, by the way, in just a moment, how to get this book. We'll be right back.
 
-[01:40:25] Art Bell:  
-Good morning, everybody. My guest is Michael Brown, investigative journalist and now an author, his book The Final Hour is the one we're spending a lot of time with. Michael has a very distinguished background.
+[01:40:00] Ross Mitchell (recording):  
+Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
-He's in Albany, New York, and we will be getting back to Michael in just a moment. I've got a number of faxes, a number of questions, and we're going to find out. In fact, we're going to pry the information from him about exactly how you go about getting his book. And because it is somewhat Christian in nature, you can't walk into any bookstore. I presume you can walk into some and get them. We'll find out exactly how you can get them. So get a pencil and paper ready. Now, once again, here's Michael Brown from Albany. Michael,
+[01:40:25] Art Bell:  
+Good morning, everybody. My guest is Michael Brown, an investigative journalist and now an author, his book The Final Hour is the one we're spending a lot of time with. Michael has a very distinguished background.
+
+He's in Albany, New York, and we will be getting back to Michael in just a moment. I've got a number of faxes, a number of questions, and we're going to find out, or in fact, we're going to pry the information from him about exactly how you go about getting his book. And because it is somewhat Christian in nature, you can't walk into any bookstore. I presume you can walk into some and get them. We'll find out exactly how you can get them. So get a pencil and paper ready. Now, once again, here's Michael Brown from Albany. Michael,
 
 [01:41:32] Michael H. Brown:  
 Yes.
@@ -1077,7 +1086,7 @@ Yes.
 Let's tell him how to get your book. I guess, I guess you can't walk into any bookstore and get it.
 
 [01:41:39] Michael H. Brown:  
-Well, you can in some, but you can order it through Walden's, the Christian bookstores, the Catholic bookstores, and - but in some parts of the country, there's a problem because the secular stores don't often carry some of the Christian prophecies, even though the books sell as much as what they do carry, but there is an 800 number that's available Monday morning, and and Dick can call that and get the book also.
+Well, you can in some, but you can order it through Walden's, the Christian bookstores, the Catholic bookstores, and - but in some parts of the country, there's a problem because the secular stores don't often carry some of the Christian prophecies, even though the books sell as much as what they do carry, but there is an 800 number that's available Monday morning, and, and they can call that and get the book also.
 
 [01:42:07] Art Bell:  
 Okay. All right. Excellent. I'd like to, in the remaining time, spend as much time on the phones as we can. On the first-time caller line, you're on the air with Michael Brown. Hi.
@@ -1089,10 +1098,10 @@ Hi. Calling from Sault Ste. Marie, Ontario.
 Ontario. Yes.
 
 [01:42:23] Caller 8:  
-Yeah, for Canada, there. Yeah, I just had a question, or actually a comment, I guess, for Michael there. This is about all the Bible, the Book of Revelations. There, it had this thing that was mentioned a couple times about this Babylon the Great thing, eh? And I just wondered if Michael, Mr. Brown, there knew anything about that, what that was, or anything.
+Yeah, from Canada, there. Yeah, I just had a question, or actually a comment, I guess, for Michael there. This is about all the Bible, the Book of Revelations. There, it had this thing that was mentioned a couple times about this Babylon the Great thing, eh? And I just wondered if Michael, Mr. Brown, there knew anything about that, what that was, or anything.
 
 [01:42:43] Michael H. Brown:  
-Well, certainly, if you look in the Book of Revelation and you see the reference there to to Babylon, it's very striking. It's it seems like nearly a description of where I used to live, New York City, or I guess you could say Los Angeles too.
+Well, certainly, if you look at the Book of Revelation and you see the reference there to to Babylon, it's very striking. It's it seems like nearly a description of where I used to live, New York City, or I guess you could say Los Angeles too.
 
 [01:42:58] Art Bell:  
 Yes.
@@ -1116,7 +1125,7 @@ As all chastisement does.
 Here's the fax. My wife has been following the apparitions for some time now. She receives something called the Blue Letter that reports on what Mary has revealed to the visionaries. Right. Since she began appearing, the message has been to pray, pray, pray, especially as a family. Let's see, as a family. I'm sorry. Recently, she revealed to the visionaries that people have been responding to her plea for prayer, praying, fasting, and penance, and have some in in in some way alleviated or decreased the degree of one of the seven secrets which have been revealed to the visionaries. So, I guess suggesting there has been progress.
 
 [01:44:57] Michael H. Brown:  
-That's - I think that that's true to some regard. At least things have been postponed. Now that seventh secret at Medjugorje, was it the seventh or eighth that was lessened? There occurred - that's been reported now several years back. So again, pointing out that these can be conditional prophecies.
+That's - I think that that's true in some regard. At least things have been postponed. Now that seventh secret at Medjugorje, was it the seventh or eighth that was lessened? There occurred - that's been reported now several years back. So again, pointing out that these can be conditional prophecies.
 
 However, I think if you take things in its totality, we've got a long way to go if we're going to prevent, like I said, major purifications from coming. But I like that fact because it shows that there's there's hope. There's a lot of hope. We can we can pray our way out of this.
 
@@ -1186,7 +1195,7 @@ All right. On the first-time caller line, you're on the air with Michael Brown.
 Hello, I'm on?
 
 [01:51:20] Art Bell:  
-You're on. Turn your radio on.
+You're on. Turn your radio off.
 
 [01:51:22] Caller 11:  
 Oh, great. Okay.
@@ -1252,13 +1261,13 @@ Watch out for viruses. In the last couple of days, there has been a report of th
 Pleasure being with you, Art.
 
 [01:59:07] Art Bell:  
-And I hope lots of people call up and order your book, The Trumpet of Gabriel and The Final Hour. All I can say is, Michael, thank you.
+And I hope lots of people call up and order your book. 1-800-576-6477. The Trumpet of Gabriel and The Final Hour. All I can say is, Michael, thank you.
 
 [01:59:21] Michael H. Brown:  
 Well, thank you.
 
 [01:59:22] Art Bell:  
-It's a pleasure. It's been a great three hours. Take care, Michael.
+It was a pleasure. It's been a great three hours. Take care, Michael.
 
 [01:59:25] Michael H. Brown:  
 You take care too.
@@ -1384,7 +1393,7 @@ Well, let's put it this way: I've had my own experiences, and I've heard people 
 No, I'm afraid we're not kidding. Thank you very much for the call, all the way from Calgary. We'd love, love to be on the air in Calgary. So give all that to your program director. We're getting ready to make some moves in Canada, and I'll be telling all of you more about that. Celebrating 151 affiliates here and 100.
 
 [02:16:39] Ross Mitchell (recording):  
-Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702, seven, 1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
+Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [02:17:03] Art Bell:  
 Good morning, everybody, and I want to take a second out, really, to thank all of you, all of you all across the country, who have helped make this what it is today. And as I said, we are now celebrating, incredibly, just incredible. It seems like yesterday we were celebrating a hundred affiliates, and as of the close of business, I mean the network business, you know, the office, yesterday, we have now one hundred and fifty-one affiliates on this program, and an even one hundred affiliates as of this coming Sunday on Dreamland. So, it is an occasion, I guess, to stop in the rapid growth and say thank you. You know it wouldn't happen without all of you, and so thank you, and I mean that from my heart. Now, this Sunday, KDWN Las Vegas is going to begin carrying the first two hours of Dreamland, and I would like to ask that you do not call. You will not get the last hour yet. There is a contractual obligation that presently prohibits that, but soon, with luck, you will indeed get all three hours of Dreamland, and it will begin this coming weekend, this Sunday, tomorrow actually, with the first two hours of Dreamland beginning at seven o'clock Pacific Coast Time on KDWN 720, Las Vegas. "Hi, Art. You usually go off at 4:00 a.m. on Friday night, but you're on this evening till five. I think it's down in Texas. I would have faxed earlier.
