@@ -2319,7 +2319,13 @@ Now, I will tell you this: prior to nine eleven, and people are welcome to go ba
 You know what I suspect? They're operating through feeling mode rather than through thinking mode, and they can feel it, but consciously they're not aware of exactly what it is.
 
 [02:36:13] Art Bell:  
-Yeah, that that makes sense. Makes sense to me. Wildcard line, you're on the air with Doctor Hank Wesselman. Hello. Hello. Yes, sir.
+Yeah, that that makes sense. Makes sense to me. Wildcard line, you're on the air with Doctor Hank Wesselman. Hello.
+
+[02:36:21] Caller 2 (The Prophet):  
+Hello?
+
+[02:36:21] Art Bell:  
+Yes, sir.
 
 [02:36:22] Caller 2 (The Prophet):  
 Hi, this is the Prophet again.
