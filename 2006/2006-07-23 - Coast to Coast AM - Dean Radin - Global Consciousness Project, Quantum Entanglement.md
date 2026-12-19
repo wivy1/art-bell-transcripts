@@ -600,7 +600,7 @@ Well, it may be unknown, but I I've had this subtle feeling for some time that u
 Yeah, it could feed on itself. It's possible. But as I said, whether the minds of people can cause the world literally to heat up - that that's not so clear to me. We can probably,
 
 [01:24:50] Art Bell:  
-Conversely, whether we could cause it to cool down.
+Or conversely, whether we could cause it to cool down.
 
 [01:24:52] Dean Radin:  
 Yeah, I think we collectively we can tweak it. We can do we can push it in various ways, but for very large scale effects like pushing an asteroid out of orbit or something of that sort, that I'm not so sure about.

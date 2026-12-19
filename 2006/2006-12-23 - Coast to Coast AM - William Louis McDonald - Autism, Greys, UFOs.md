@@ -1052,11 +1052,8 @@ Seven out of every ten fathers who have an autistic child say adios to the mom, 
 [02:35:01] Art Bell:  
 Yeah, I don't know how you're doing it. I really don't.
 
-[02:35:03] William Louis McDonald:  
-You know,
-
 [02:35:03] Art Bell:  
-I've seen the effects of it, and I don't know how.
+You know, I've seen the effects of it, and I don't know how.
 
 [02:35:07] William Louis McDonald:  
 You you get used to it, Art. You know, I mean, listen,

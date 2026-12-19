@@ -753,6 +753,7 @@ Onward and upward, in every sense of the word. To Mars we go, huh? I certainly h
 
 There's something I've noticed over the years to be an absolute truth, and it may or may not have to do with what my guest is going to talk about tonight. But I thought I'd relate it to you anyway. I don't know how many of you are technological nuts the way I am, but you know I'm radio all the way. I mean, we own a radio station now. We've I've got ham radio, which has been wrapped around me all my life. Every form of technology you can imagine, I'm the baby. You know, I'm the guinea pig. I'll try it first, whatever it is, as you well know, and having so much technology around me, computers everywhere-I mean, everywhere-I've really learned this lesson. I have learned that technology does bite back, and inevitably for me, it always bites back on Friday night or Saturday morning. Now, this would be a time when any tech support is not available, when parts are not available, and of course, then comes Sunday when even the local Radio Shack is not open. In our case here, and you there's it's impossible to get parts. So, in other words, not only does technology bite back, but it seems to know when to bite back, which has always bothered me a lot. I mean, there's more truth in this than I could ever impart to you. I have had so many things fail going into the weekend when you cannot possibly do anything about it that I should have kept a list, hundreds of things actually. So, Dr. Tenner has indeed written "When Things Bite Back: Technology and the Revenge of Unintended Consequences." I expect it's deeper than what I just related to you, but we'll see. Dr. Tenner received the A.B. from Princeton, the Ph.D. from the University of Chicago. As a science editor at Princeton University Press, he published works of Richard Feynman and Primo Levi, among others. As an independent writer since '91, he's received fellowships of the Guggenheim Foundation and the Woodrow Wilson Center for Scholars. Has been a visiting scholar at Rutgers and the Institute for Advanced Study, and a contributor to the New York Times, U.S. News, Wilson Quarterly, and other publications. He now has a visiting position at the Princeton English Department. Why Things Bite Back has been translated into German, Japanese, Portuguese, Italian, and Chinese. Twice, once in Taiwan and once in Shanghai. Now, if things universally bite back, and apparently they do, or there would not be all these translations. Then it must be some sort of universal law. Anyway, coming up in a moment, Dr. Edward Tenner.
 
+[00:46:16] Art Bell:  
 Well, Dr. Tenner, welcome to the program.
 
 [00:46:18] Edward Tenner:  
@@ -792,7 +793,7 @@ Yes, it's a feature of safety technology that people will change their behavior 
 We have a very bad connection. I'm sorry. I'm starting to lose you here now. Yes, a little better. Okay.
 
 [00:50:18] Edward Tenner:  
-I'm sorry. Well, that's another case. Just when we are trying to have this interview, the telephone system has decided to illustrate the very point we're talking.
+I'm sorry. Well, that's another case. Just when we are trying to have this interview, the telephone system has decided to illustrate the very point we're talking about.
 
 [00:50:33] Art Bell:  
 Yeah, we've tried to make several connections here without a great deal of luck. All right. Anyway, so a sawmill. I can imagine there would be a place where you would make lots of safety regulations, lest your employees cut off limbs.
@@ -893,6 +894,7 @@ The number one item that interests me beyond all reason is time travel, as you k
 
 Well, here's an interesting one. Before I go to the phones, imagine that our radio antennas picked up a signal from aliens in a galaxy far away. What would we want to say back to them? Would we want to make them like us? Would we want to be honest about our human failings? We're woefully unprepared to reply to a message from the stars, according to a psychologist, Douglas Vakoch, whose job is to think about just that. What should we say to aliens that would reflect something universal about all six billion of us on Earth? And I wonder how you would answer that question. In other words, I don't know. When you meet somebody, and I'm talking now about an individual earthly basis, when you meet somebody, you put your best foot forward, which many times means that you tell little white lies or even gray lies about yourself, one way or the other, or you try and talk yourself up a little bit, right? You put your best foot forward. Now, if we were talking to an alien race, had the opportunity to respond to a radio or light signal, as you know, SETI is off looking at light here shortly. They think they may make contact. If we were to make contact, what indeed would we say back to an alien race what we what would we say? Would we put our best foot forward? Would we not tell the aliens about the wars we've had, about nuclear power, about putting nuclear weapons into space? Would we not tell them about our failings socially? Would we advertise ourselves as a highly advanced society, fully prepared and peaceful, and oh yes, peaceful, no wars, not down here, folks? Or would we tell them the unvarnished truth? This kind of an interesting question, isn't it?
 
+[01:09:51] Art Bell:  
 Wildcard line, you're on the air. Open lines all the way. Go ahead. Hello. Hello. Yes, you're on the air, sir.
 
 [01:09:59] Caller 1 (Rick):  
@@ -1290,7 +1292,7 @@ Exactly. So it's just, and every time she would get in the car,
 So the car wanted her to fall out.
 
 [01:30:17] Caller 6 (Mike):  
-He hated her. I think it was because she hated that car so much when she first got it, and I love it. I love that car. I still have the car.
+It hated her. I think it was because she hated that car so much when she first got it, and I loved it. I love that car. I still have the car.
 
 [01:30:25] Art Bell:  
 It's very important to make a car or something as complex as a car even more complex. Understand that you like it.
@@ -1560,7 +1562,7 @@ I don't know. A round ball following me down the freeway. That I thought, well, 
 All right. Well, no, I don't, except the following, as I've mentioned in the last several shows to various guests. There is now actually been a measurement of plasma balls. They're very interesting. They don't appear to be related to ball lightning or anything of that sort, but they are plasma balls, and they are capable of doing something that physics says they cannot do: maintaining themselves in the atmosphere, even growing in size. And that just cannot be. You know, the general laws just suggest that anything created that would sustain itself in the could not sustain itself in the atmosphere would slowly simply burn out or go boom. But it would not sustain itself and or increase in size. So I have no idea what we're talking about here, but I've heard others explain what you're talking about. Wildcard line, you are on the air.
 
 [01:46:36] Caller 11 (Cat):  
-Good morning, Richard.
+Good morning, Art.
 
 [01:46:37] Art Bell:  
 Good morning, sir. Where are you?
@@ -1593,7 +1595,7 @@ Well, I would agree with them.
 And I still have a little bit of a problem. Batteries still go dead on me. Do not like cordless phones, or I even have trouble with handhelds.
 
 [01:48:11] Art Bell:  
-Yeah. See, we have two distinct classes of people here. Would seem one that would seem to be good with equipment like this, and then there's you.
+Yeah. See, we have two distinct classes of people here. It would seem one that would seem to be good with equipment like this, and then there's you.
 
 [01:48:21] Caller 11 (Cat):  
 Yeah. Well, even security lights have a tendency to go out once I get out of my vehicle, and it's a great RF shield. But that's a nice thing about steel cars. But you step out of them, and you just watch the security lights die, and sometimes street lights.
@@ -1833,7 +1835,7 @@ Turn your radio off, please.
 Oh, I'm sorry about that.
 
 [01:56:49] Art Bell:  
-Right, all right.
+All right. All right.
 
 [01:56:50] Caller 14:  
 I just had a couple of comments. One about the technological devices striking back.
@@ -2030,7 +2032,7 @@ They used to just break. There you are. And her, she could not keep a light bulb
 This is exactly the kind of thing we're talking about.
 
 [02:05:58] Caller 17 (Sam):  
-Yeah. Yeah. I mean, it was actually pretty scary because most times she was angry at me.
+Yeah. Yeah. I mean, it was actually pretty scary because most of the time she was angry at me.
 
 [02:06:02] Art Bell:  
 Oh, really?
@@ -2165,7 +2167,10 @@ Maybe. Don't forget his belt buckle.
 It well, or else they also could have been from a Spetsnaz from Russia to prevent us from defeating the germ warfare.
 
 [02:12:30] Art Bell:  
-Well, it could have been almost anything, sir. I would have no way of knowing, nor would Mel. It's the whole concept of men in black. I wonder if I really believe in that. If there really is a if some sort of group, organized group, that goes around squashing things that we have no- I don't want to say no right to know about, from their point of view, no right to know about. A sort of a put out the fire squad, a paranormal put out the fire squad. I don't put it beyond a reason that there would be such a group, and of course it wouldn't take a whole lot of doing on their part for the myth to grow, and for us all to believe in it. First time caller line, you're on the air. Hello.
+Well, it could have been almost anything, sir. I would have no way of knowing, nor would Mel. It's the whole concept of men in black. I wonder if I really believe in that. If there really is a if some sort of group, organized group, that goes around squashing things that we have no- I don't want to say no right to know about, from their point of view, no right to know about. A sort of a put out the fire squad, a paranormal put out the fire squad. I don't put it beyond a reason that there would be such a group, and of course it wouldn't take a whole lot of doing on their part for the myth to grow, and for us all to believe in it.
+
+[02:13:16] Art Bell:  
+First-time caller line, you're on the air. Hello.
 
 [02:13:19] Caller 20 (Ulysses):  
 Hi, my name is Ulysses from Texas.
@@ -2233,7 +2238,13 @@ I actually encountered a rectangular UFO, and just like what you said, made no n
 [02:16:13] Art Bell:  
 All right. Well, I understand perfectly what you're saying, and if you think about it, if a craft is able to in essence defy gravity, then and it's not required to make aerodynamic flight, then the shape would not be important, right? It could be a rectangle. It could be even a square. It really would not matter if its flight did not depend on aerodynamic, in other words, on lift, as aircraft as we understand them do. And it was actually defying gravity. Then you would have all sorts of designs that would not even care whether they looked sleek and pointed, and air flowed around them in a certain way to give them lift. And on and on and on and on. Right? They would be any shape you can imagine, and just about every shape you can imagine. Whatever would be convenient for the user would, in all probability, be the shape. So, yes, yes, indeed. I can imagine all kinds of odd craft out there. It would simply make what would be and actually what would be convenient might be square, or it might be a triangle, or it might be whatever was pleasing to your eye, because it doesn't have to fly. It just defies gravity and moves above and around you silently. Heaven knows we have plenty of reports of that kind of thing, don't we?
 
-Talking to somebody earlier today about music and music absolutely keys memories in your mind, memories that haven't been around for a long time. You'll hear a specific piece of music and boom, it's like time travel. You're right back there. I wonder what does that. All of a sudden, you're back there. The people that were around you, what you were doing, your environment, it all comes back like a scent returned. You know, it's really odd, isn't it? Anyway, I'm Art Bell, and this is the home of odd, Coast to Coast AM. Stay right there, we're in open lines. And now back into the dark of night we go. First time caller line, you're on the air. Good morning.
+Talking to somebody earlier today about music and music absolutely keys memories in your mind, memories that haven't been around for a long time. You'll hear a specific piece of music and boom, it's like time travel. You're right back there. I wonder what does that. All of a sudden, you're back there. The people that were around you, what you were doing, your environment, it all comes back like a scent returned. You know, it's really odd, isn't it? Anyway, I'm Art Bell, and this is the home of odd, Coast to Coast AM. Stay right there, we're in open lines.
+
+[02:18:49] Art Bell:  
+And now back into the dark of night we go.
+
+[02:18:52] Art Bell:  
+First-time caller line, you're on the air. Good morning.
 
 [02:18:55] Caller 21:  
 Good morning, Art.
@@ -2299,7 +2310,10 @@ I sure do. Did you hear the story from Russia?
 Yes, I did. And did you ever think that if you ever succeeded in going back in time, that somewhere out here is probably a wire recording of you trying to talk to us from the past? Knowing your technical expertise, you would have gotten yourself to anything that would have recorded your voice. And somewhere laying in some dusty attic might just be your recording trying to tell us something.
 
 [02:24:36] Art Bell:  
-You certainly know I would try, sir. So I'll continue to check around. Okay, you bet. Some sort of message from the past. Of course, there's been so much audio of me that I wonder if I would recognize it or just sort of slop over it. That in itself is a very interesting question. Yes, the scientist working on what he claims is virtually an H.G. Wells time machine in Russia is only sending it back. He's only working on going to the past and only a very few minutes so far. But even that is startling if true. If he's been able to go a very few minutes into the past, and he's done this according to the story to be able to be sure he's going to recover his machine and to get messages, God, that's fascinating! Really, really, really fascinating. East of the Rockies, you are on the air. Hello.
+You certainly know I would try, sir. So I'll continue to check around. Okay, you bet. Some sort of message from the past. Of course, there's been so much audio of me that I wonder if I would recognize it or just sort of slop over it. That in itself is a very interesting question. Yes, the scientist working on what he claims is virtually an H.G. Wells time machine in Russia is only sending it back. He's only working on going to the past and only a very few minutes so far. But even that is startling if true. If he's been able to go a very few minutes into the past, and he's done this according to the story to be able to be sure he's going to recover his machine and to get messages, God, that's fascinating! Really, really, really fascinating.
+
+[02:25:34] Art Bell:  
+East of the Rockies, you are on the air. Hello.
 
 [02:25:38] Caller 23:  
 How are you doing, Art?
