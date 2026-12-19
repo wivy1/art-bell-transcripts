@@ -1480,14 +1480,6 @@ and of course we are creating them in our image,
 [02:12:56] Art Bell:  
 as we may have been.
 
-[02:15:06] Art Bell:  
-This one gives me the shivers every time I hear it. Every time. Something about being a ghost.
-
-[02:16:00] Art Bell:  
-God, I love this song. It's Gordon Lightfoot, you know.
-
-I know, I know. I let things go too long sometimes, but I just can't. I just can't help myself. Good morning, Brad Steiger. We'll be right back.
-
 [02:17:19] Art Bell:  
 An interesting synchronicity with regard to the book that we have written, called The Source, that is available as of tonight. First time ever, and for a very short time, you, if you can get through. And if you can't get through tonight, I know the lines are really jammed. If you can't get through tonight, tomorrow or the next day, it won't be that soon that I'll give up signing. You'll get a dual autograph copy, Brad Steiger and Art Bell. But let me tell you something interesting about The Source, and I think Brad probably will verify this. As you all know, there have been some really horrendous events in my life that have been taking place that I've been going through, and I, on the one hand, dread, and on the other hand, pray for the day when I can tell you about them. And that day will come, and may be sooner than later, actually. But during the time that this book was under construction, it's like the locusts fell on me, and they fell and fell and fell, and really the locusts fell on Brad at the same time. It was a very, very, very unusual period of time in both of our lives. Would that be fair to say, Brad, without-
 
@@ -2175,6 +2167,15 @@ That's the choice. That's the choice we make. I think it's the choice we make ev
 
 [02:52:12] Art Bell:  
 Yeah, I think you're right. I just sort of, I just wonder. We make that choice every day. Right now, I'm not too encouraged. I try to hold out a little, little hope, but I'm not too encouraged right now. We'll be right back.
+
+[02:52:52] Art Bell:  
+This one gives me the shivers every time I hear it. Every time. Something about being a ghost.
+
+[02:53:44] Art Bell:  
+God, I love this song. It's Gordon Lightfoot, you know.
+
+[02:54:46] Art Bell:  
+I know, I know. I let things go too long sometimes, but I just can't. I just can't help myself. Good morning, Brad Steiger. We'll be right back.
 
 [02:55:11] Art Bell:  
 Oh, she's a sweetheart. Let me tell you. Here we go back to Brad Steiger. Brad, are you there?
