@@ -1244,7 +1244,10 @@ We're talking about Mars. Actually, solving the mystery of Mars to some degree t
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:00:03] Art Bell:  
-What good is Mars? Guess you might want to ask yourself that question. What good is Mars? Well, maybe a day when we need it. Because didn't we just decide a little while ago that planets can die? Wait a minute, planets can die, and that means one day our planet could die, like Mars died. Yeah, we might need it. That is so cool. Not one thunderclap, but two. I just realized I could do that. I did it actually by mistake. That's the way most of these things get started, right? I realized I could do it by mistake, and now I realize I can do it on purpose. Check this out. One more time. A big dual thunderclap. Watch this. Oh, that's really cool. All right, back now to Richard C. Hoagland. Richard, you're back on the air again.
+What good is Mars? Guess you might want to ask yourself that question. What good is Mars? Well, maybe a day when we need it. Because didn't we just decide a little while ago that planets can die? Wait a minute, planets can die, and that means one day our planet could die, like Mars died. Yeah, we might need it. That is so cool. Not one thunderclap, but two. I just realized I could do that. I did it actually by mistake. That's the way most of these things get started, right? I realized I could do it by mistake, and now I realize I can do it on purpose. Check this out. One more time. A big dual thunderclap. Watch this. Oh, that's really cool.
+
+[01:01:01] Art Bell:  
+All right, back now to Richard C. Hoagland. Richard, you're back on the air again.
 
 [01:01:05] Richard C. Hoagland:  
 Sounds like New Mexico.
@@ -1508,13 +1511,13 @@ And it's really the hardest. Richard, hold on. We're at the top of the hour. We 
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:20:34] Art Bell:  
-Yes, certainly is. Good morning, everybody. We've got the visuals up now to go with the discussion we're about to have. Let me tell you how to get to them. All right, you go to `artbell.com`, and when you get there, you go to program over on the left hand side. Simply go to tonight's guest info. Repeating tonight's guest info. There you will see the name Richard C. Hoagland. The first thing you'll see is images, Mars illustrations for tonight. Click on that. There are going to be nine illustrations there that we're going to be talking about. So if you start up to the web right now, you'll be able to follow along with us. Again, `artbell.com`. Go to program tonight's guest info, and right under the name Richard C. Hoagland, you'll see the images for tonight. Click on those and follow along with us. Richard C. will be right back. Stay right where you are. All right, back now to Richard C. Hoagland. Figure number one, the first figure is sort of an introductory photograph, I suppose. It's a photograph of Mars, and boy, is it a good photograph of Mars, Richard?
+Yes, certainly is. Good morning, everybody. We've got the visuals up now to go with the discussion we're about to have. Let me tell you how to get to them. All right, you go to `artbell.com`, and when you get there, you go to program over on the left hand side. Simply go to tonight's guest info. Repeating tonight's guest info. There you will see the name Richard C. Hoagland. The first thing you'll see is images, Mars illustrations for tonight. Click on that. There are going to be nine illustrations there that we're going to be talking about. So if you start up to the web right now, you'll be able to follow along with us. Again, `artbell.com`. Go to program tonight's guest info, and right under the name Richard C. Hoagland, you'll see the images for tonight. Click on those and follow along with us. Richard C. will be right back. Stay right where you are.
 
-[01:21:37] Richard C. Hoagland:  
-That's
+[01:21:26] Art Bell:  
+All right, back now to Richard C. Hoagland. Figure number one, the first figure is sort of an introductory photograph, I suppose. It's a photograph of Mars, and boy, is it a good photograph of Mars, Richard?
 
-[01:21:38] Art Bell:  
-Really a pretty picture of Mars.
+[01:21:37] Art Bell:  
+That's really a pretty picture of Mars.
 
 [01:21:39] Richard C. Hoagland:  
 Isn't that gorgeous?
