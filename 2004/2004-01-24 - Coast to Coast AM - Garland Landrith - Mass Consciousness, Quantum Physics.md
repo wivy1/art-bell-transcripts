@@ -217,7 +217,7 @@ Well, yes, actually, we have a combination spray, alien and UFO repellent. $19.9
 Right. Well, I've noticed a lot of people call in from that area, and it's kind of got me freaked out because I'm going to be in some pretty secluded areas all summer,
 
 [00:18:18] Art Bell:  
-Dark areas, garden, dark wooded areas where things could come out of the bushes and from behind the trees, and you could be part of the ground before you know it hits you.
+Dark areas, garden, dark wooded areas where things could come out of the bushes and from behind the trees, and you could be part of the ground before you know what hit you.
 
 [00:18:28] Caller 4:  
 Yeah.
@@ -960,7 +960,7 @@ Yes, and that's beautifully put. I think they have done some experiments that ha
 Yeah.
 
 [01:00:38] Garland Landrith:  
-On what they found is that, for instance, they were trying to study electrons for many years, and they kept trying to measure these electrons, and they kept getting you know disparate results. So what they did was they finally said, "Well, let's just try to shoot this atom right into a screen. We're not try to measure it, and let's see what we find. Where this electron is and how fast it's moving."
+On what they found is that, for instance, they were trying to study electrons for many years, and they kept trying to measure these electrons, and they kept getting you know disparate results. So what they did was they finally said, "Well, let's just try to shoot this atom right into a screen. Let's not try to measure it, and let's see what we find. Where this electron is and how fast it's moving."
 
 [01:00:58] Art Bell:  
 Yeah.

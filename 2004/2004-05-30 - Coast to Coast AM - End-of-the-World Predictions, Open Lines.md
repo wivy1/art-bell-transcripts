@@ -1573,7 +1573,7 @@ Why is that?
 Well, because there's so many planets and so many suns and so many systems, for there not to be intelligent life out there seems nigh on to impossible to me.
 
 [01:23:32] Caller 22:  
-And I also heard that this guy had a theory that the planets are all cells. Every planet is cells, as fun as a cell, and that we're just we're like we're genes and a body, a big body.
+And I also heard that this guy had a theory that the planets are all cells. Every planet is cells. The sun is a cell, and that we're just we're like we're genes and a body, a big body.
 
 [01:23:43] Art Bell:  
 Yeah, yeah, I've heard that theory too. That we're just part of some gigantic greater thing. But you know, I'm kind of a pragmatist, and I think the first most likely solution is the one you ought to look at, and that is, we are here, and we don't appear to be part of something larger. I mean, we could be a speck on a boot of a galactic giant, but I think probably we are who we appear to be. West of the Rockies, you appear to be on the air. Hello.

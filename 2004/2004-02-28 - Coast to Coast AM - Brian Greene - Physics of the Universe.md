@@ -815,7 +815,7 @@ Well, we're on our way to perhaps proving a theory that I and many others have s
 That's the answer to everything, right?
 
 [01:04:45] Brian Greene:  
-Perhaps to everything.
+The answer perhaps to everything.
 
 [01:04:46] Art Bell:  
 Hold on, Doctor. We'll get right back to you. Doctor Brian Greene is my guest. Yes, that one little equation, perhaps no longer than your thumb, that I'm told would provide the answer to everything. The equation that would literally answer all our questions. I guess about ourselves and God and the afterlife and everything. From the high desert, this is Coast to Coast AM.

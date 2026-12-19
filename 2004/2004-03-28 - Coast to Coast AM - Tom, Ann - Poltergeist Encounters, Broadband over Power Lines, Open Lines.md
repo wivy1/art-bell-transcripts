@@ -26,7 +26,7 @@ Yes, I am.
 Yeah. All right. So, when I mean, you're not the kind of person who'd be given to flights of fancy, right?
 
 [00:03:11] Tom:  
-No, absolutely not. A very, very serious person, a scientist, and I believe what I see.
+No, absolutely not. I'm a very, very serious person, a scientist, and I believe what I see.
 
 [00:03:18] Art Bell:  
 I'm same way. Show it to me.

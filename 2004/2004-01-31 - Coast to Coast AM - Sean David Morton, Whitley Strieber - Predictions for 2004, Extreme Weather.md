@@ -808,13 +808,13 @@ That's pretty much all we do now. We don't really have an industrial society any
 No, we really don't, do we?
 
 [01:21:30] Sean David Morton:  
-We're moving from all of our industries been shipped overseas. So we're now, and that's going to be the that's going to be the other biggest challenge in the next two years, is this huge transformation of the workforce that nobody is really addressing because they're going to have to completely retrain the job market from manufacturing to service, and even now, the biggest trend is, and this is one of the things that the immigration department, these big computer companies have specifically requested visas for large groups of Indians and Pakistanis into this country that are taking technical support jobs at $40,000 to $60,000 that used to be white collar jobs paying anywhere between $150,000 and $200,000. And next time you call tech support, listen.
+We're moving from— all of our industry has been shipped overseas. So we're now— and that's going to be the that's going to be the other biggest challenge in the next two years, is this huge transformation of the workforce that nobody is really addressing because they're going to have to completely retrain the job market from manufacturing to service, and even now, the biggest trend is, and this is one of the things that the immigration department, these big computer companies have specifically requested visas for large groups of Indians and Pakistanis into this country that are taking technical support jobs at $40,000 to $60,000 that used to be white collar jobs paying anywhere between $150,000 and $200,000. And next time you call tech support, listen.
 
 [01:22:14] Art Bell:  
 Don't tell me I've called tech support about two, three times in the last couple of weeks, and you go to India or the Philippines. You go to all kinds of places. It's absolutely astounding.
 
 [01:22:24] Sean David Morton:  
-Call and they route Dell computers doing it, AOL is doing it. They route your call directly to India.
+Call and they route— Dell Computer is doing it, AOL is doing it. They route your call directly to India.
 
 [01:22:30] Art Bell:  
 Satellite companies are doing it. The it's amazing, absolutely amazing.
