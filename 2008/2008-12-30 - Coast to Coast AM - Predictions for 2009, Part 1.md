@@ -859,7 +859,7 @@ Yes, it's smoking dot com. Well, you know, Art, you had that problem with smokin
 Every two days?
 
 [01:05:31] Caller 17 (Steve):  
-Yeah, yeah. There's about 500,000 people die every day. Actually, it's not the you know Blue Oyster Cult said 40,000, but it's actually 500,000. And 800,000 people are born every day.
+Yeah, yeah. There's about 500,000 people die every day. Actually, it's not the you know Blue Öyster Cult said 40,000, but it's actually 500,000. And 800,000 people are born every day.
 
 [01:05:46] Art Bell:  
 Are you involved in this search engine?
