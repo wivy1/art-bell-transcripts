@@ -1389,19 +1389,19 @@ Well, I'd like to stay, and I would also, if anybody has to go, I just like to l
 [01:57:27] Art Bell:  
 Oh, listen, everybody will still be here. Don't worry, everybody's still here, and we'll get the information out when we get back. I'm Art Bell, and this is Coast to Coast AM.
 
-[01:57:51] Unknown Speaker 1:  
+[01:57:51] Unknown Speaker 1 (recording):  
 Unscreened calls mean Art Bell never knows exactly what's coming next.
 
-[01:57:56] Caller 12:  
+[01:57:56] Caller 12 (recording):  
 Hi, I just wanted to tell you that I've been taking you to bed with me every night since November, and I am one satisfied woman. You've done an- I'm obsessed. You've done an excellent job.
 
-[01:58:10] Unknown Speaker 1:  
+[01:58:10] Unknown Speaker 1 (recording):  
 Coast to Coast AM with Art Bell. He satisfies.
 
-[01:58:13] Caller 12:  
+[01:58:13] Caller 12 (recording):  
 I am one satisfied woman.
 
-[01:58:16] Art Bell:  
+[01:58:16] Art Bell (recording):  
 You know we should save that tape and use it as a promo.
 
 [01:58:29] Ross Mitchell (recording):  
