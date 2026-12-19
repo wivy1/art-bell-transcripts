@@ -2058,7 +2058,13 @@ Yes.
 She said, "People are not ready for the truth. And besides, if I told the truth, some researchers would get very upset, and it might affect their health." And that was the end of the discussion. And this same person later wrote an email to a colleague of mine. Said, "Those who know don't tell." And I don't agree with that point of view. I think it's our job to, in a responsible way, if we uncover a very important truth, like other researchers have done in the past, we made you know reference to Galileo and Copernicus. I think even though if the mainstream doesn't agree, science is not a popularity contest. Okay, it's just not a popularity contest.
 
 [02:46:34] Art Bell:  
-All right, let's squeeze one more. And wildcard line, you're on the air with Dr. Hein. Hello. Hello. I can barely hear you.
+All right, let's squeeze one more. And wildcard line, you're on the air with Dr. Hein. Hello.
+
+[02:46:39] Caller 3 (James):  
+Hello.
+
+[02:46:40] Art Bell:  
+I can barely hear you.
 
 [02:46:41] Caller 3 (James):  
 Hello.
