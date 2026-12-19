@@ -209,7 +209,10 @@ Oh, hi.
 Hi, honey. If you would contact me with the photographs at `artbell@mindspring.com`, I will do two things. One, I will get the photographs up for all to see, and two, I will put you in touch with a reporting agency to get this investigated pronto.
 
 [00:28:33] Caller 3 (Laura):  
-Right, do the wild thing at 775-727-1295.
+Right.
+
+[00:28:35] Ross Mitchell (recording):  
+Do the wild thing at 775-727-1295.
 
 [00:28:40] Art Bell:  
 Oh, hold on! I don't want you to give your last name on the air, honey.
