@@ -71,7 +71,7 @@ Out, decided by
 Astronomy peer review committees.
 
 [00:08:55] Art Bell:  
-All right. In the letter, it suggested the major contribution of Hubble estimate the size of the nucleus. Would it be true or not that in 1995, Mr. Weaver himself, Dr. Weaver, would it be? Yes. I would presume Dr. Weaver said our current best preliminary estimate is 40 kilometers or 25 miles. In other words, that was way back in 1995, and since that time, we had expected to get much photographs with much better resolution, which seemingly never came. In other words, there is a suggestion that there has been a deliberate, I'm not sure what the right word would be, a degrading of the sharpness of the photographs since the 1995 photographs.
+All right. In the letter, it suggested the major contribution of Hubble was to estimate the size of the nucleus. Would it be true or not that in 1995, Mr. Weaver himself, Dr. Weaver, would it be? Yes. I would presume Dr. Weaver said our current best preliminary estimate is 40 kilometers or 25 miles. In other words, that was way back in 1995, and since that time, we had expected to get much photographs with much better resolution, which seemingly never came. In other words, there is a suggestion that there has been a deliberate, I'm not sure what the right word would be, a degrading of the sharpness of the photographs since the 1995 photographs.
 
 [00:09:57] Ray Villard:  
 Want to address that? Oh wow. Well, Hubble has very sharp vision, but again, if you think of Hale-Bopp, a nucleus 25 miles across that's millions of miles away. If you do a little geometry, you figure out that that's way below even Hubble's resolution limits, and Hubble never truly resolved the nucleus. Estimates were based on the brightness of the nucleus and other behavior.
@@ -583,7 +583,7 @@ Sure. Sure. But that's to my to my knowledge about the the ice crystals. That's 
 Else.
 
 [01:14:42] Art Bell:  
-How is does one account for the right angle turns and the apparent interceptions and that sort of thing that one observes in that footage? And now there's an is it STS 80, I think, or 82? I'm not sure. some even more intriguing footage, very much like STS 48.
+How is does one account for the right angle turns and the apparent interceptions and that sort of thing that one observes in that footage? And now there's an is it STS 80, I think, or 82? I'm not sure, that has provided some even more intriguing footage, very much like STS 48.
 
 [01:15:06] Don Savage:  
 I'm not aware of anything from STS 80. This, I mean, I you know, hate to say I can't answer that, but I really don't know
@@ -790,7 +790,7 @@ All right, I've got to stop you right there. I'm sorry. Clock says I've got to s
 Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [01:44:31] Art Bell:  
-Well, once again, here I am. My guests are Don Savage and Ray Villard from NASA, and we'll get right back to them. Do you drink bottled water from Alaska or Hawaii? Call nine one eight six eight seven zero four zero four. All right, back to my guests now, Don Savage and Ray Villard from NASA. And Don, I would like to again say, with regard to these asteroids, many of them, as you mentioned, that cross our orbit one of of them is going to head toward us. And my question to you was: In your opinion, are we doing enough right now in in trying to observe them and know if one is headed our way?
+Well, once again, here I am. My guests are Don Savage and Ray Villard from NASA, and we'll get right back to them. Do you drink bottled water from Alaska or Hawaii? Call nine one eight six eight seven zero four zero four. All right, back to my guests now, Don Savage and Ray Villard from NASA. And Don, I would like to again say, with regard to these asteroids, many of them, as you mentioned, that cross our orbit, one of these days one of them is going to head toward us. And my question to you was: In your opinion, are we doing enough right now in in trying to observe them and know if one is headed our way?
 
 [01:45:15] Don Savage:  
 I think what we're doing now is starting on a the the right path, which is to to catalog and identify all of the Earth-crossing asteroids that that could potentially threaten the Earth. And we think there's probably about two thousand. I believe we have identified in the neighborhood of a few hundred of these that we know their orbits very well. And at this point, I want to reassure everybody: There's none none of these asteroids that that we know of are on a collision course with the Earth any time soon. But there are plenty that we don't know.

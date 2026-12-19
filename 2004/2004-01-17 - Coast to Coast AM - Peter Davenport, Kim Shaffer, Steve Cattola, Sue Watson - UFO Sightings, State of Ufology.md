@@ -1909,7 +1909,7 @@ In regards, well, I'm still thinking about it. To the very first caller you had 
 Yeah.
 
 [02:42:15] Caller 8:  
-But anyway, I thought I'd mention that if people still listening, then you can get on the internet and order those tapes. The thing that Peter was talking about in the very beginnings about the radar, man, that's spooky.
+But anyway, I thought I'd mention that if he was still listening, then you can get on the internet and order those tapes. The thing that Peter was talking about in the very beginning is about the radar. Man, that's spooky.
 
 [02:42:30] Peter Davenport:  
 Yeah.

@@ -1610,7 +1610,10 @@ Yeah.
 Yeah. The Green Egg was originally the, I guess, the brainchild of Oberon Zell. Now he's called Oberon. He was Tim Zell originally, and he created this magazine, which was the first pagan publication ever.
 
 [01:33:07] Art Bell:  
-All right, listen. Do you want to? Do you want to hold on? We've got a break, short break coming up. You want to hold on? Actually, from what I'm reading, you apparently like her. Let me just note here from Amber: Hey, once again, we love this show. Please have her back as our resident witch. Hands down, my favorite so far in MITD. Somebody who doesn't like the fact that she talked about hemlock, but hey, you were warned about this show. Somebody else saying really enjoying this gal. She keeps it real. I nominate her to be the house witch. That's a very high nomination. We could call her the Bell Witch. Somebody else says Teresa says, "Great, perfect actually for Halloween," and so there you go, getting better and better. So Tish, you're back on, and caller, you're back on too. Welcome.
+All right, listen. Do you want to? Do you want to hold on? We've got a break, short break coming up. You want to hold on? Actually, from what I'm reading, you apparently like her. Let me just note here from Amber: Hey, once again, we love this show. Please have her back as our resident witch. Hands down, my favorite so far in MITD. Somebody who doesn't like the fact that she talked about hemlock, but hey, you were warned about this show. Somebody else saying really enjoying this gal. She keeps it real. I nominate her to be the house witch. That's a very high nomination. We could call her the Bell Witch. Somebody else says Teresa says, "Great, perfect actually for Halloween," and so there you go, getting better and better.
+
+[01:33:55] Art Bell:  
+So, Tish, you're back on, and caller, you're back on too. Welcome.
 
 [01:34:00] Caller 4 (Joy):  
 Hi.
@@ -1919,7 +1922,10 @@ Yes, I understand. Is it always beneficial to know and remember those things, or
 Right, but that's why you give all the prehypnotics and posthypnotics coming in and out, and a lot of times, if there was a reason or that somebody you know made you die for whatever reason, then I think it is beneficial to see why that happened and what to do next or how to resolve it. But it's because you were a guy with a sword and you were fighting for the king, and you got, you know, blown up by a, you know, treasure. What is it? Anyway, somebody dropped a rock on your head. Then I don't know that it's beneficial, but it might give you an idea of why you're afraid of rocks falling out of the sky.
 
 [01:49:44] Art Bell:  
-Sure, mine. I'm afraid of rocks falling out of the sky all the time, thousands of miles an hour. Josh, welcome to the program on Skype. You're on the air.
+Sure, mine. I'm afraid of rocks falling out of the sky all the time, thousands of miles an hour.
+
+[01:49:50] Art Bell:  
+Josh, welcome to the program on Skype. You're on the air.
 
 [01:49:54] Caller 8 (Josh):  
 Hey, Art, dead air. Love it.
@@ -2511,13 +2517,19 @@ We've talked about curses, hexes, spells. Most of those carry a negative connota
 Okay. Yeah. Curses and hexes, not so much. Spells, and you know, I wrote this little book about spells, and the there are you have to look at the karma, always the karma, and so yes, if you've got your cousin and or your brother, your whatever, and they're a drug addict, and so to do a spell for sobriety and for clarity. Then yes, I think that does have positive. Even though you really are working against somebody's free will, it's their free will to take that pill or shoot up that heroin or whatever it is. But I think that's a positive. At least, at the very least, you're throwing some positive energy at it. Okay.
 
 [02:17:32] Art Bell:  
-All right. Let's go overseas to Marto, wherever he is. Marto, where are you? Hello, Marto. Well, unfortunately, Marto left the line. That's too bad. Let's go to the phone, and you're on the air with Tish. Hi. Hello.
+All right. Let's go overseas to Marto, wherever he is. Marto, where are you? Hello, Marto. Well, unfortunately, Marto left the line. That's too bad.
+
+[02:17:45] Art Bell:  
+Let's go to the phone, and you're on the air with Tish. Hi. Hello.
 
 [02:17:54] Caller 14 (Marto):  
 Testing.
 
 [02:17:56] Art Bell:  
-Marto said testing, so he wasn't ready to go on the air on the phone line, hello. Going once.
+Marto said testing, so he wasn't ready to go on the air.
+
+[02:18:00] Art Bell:  
+On the phone line, hello. Going once.
 
 [02:18:03] Caller 15:  
 I just wanted to recommend that you name your Halloween show "Mid Fright in the Desert."

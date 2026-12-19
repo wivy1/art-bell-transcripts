@@ -1572,7 +1572,7 @@ This is Eden in Chula Vista.
 Okay.
 
 [02:40:00] Caller 19 (Eden):  
-California KOGO 600. This is just so incredible. I was just thinking now. You know, been on hold for a bit, but I was just thinking what to tell you, Art. I've been listening to you since the first show I listened to you on. It was Jonathan Reed. It was a Jonathan Reed show.
+California KOGO 600. This is just so incredible. I was just thinking now. You know, I've been on hold for a bit, but I was just thinking what to tell you, Art. I've been listening to you since the first show I listened to you on. It was Jonathan Reed. It was a Jonathan Reed show.
 
 [02:40:23] Art Bell:  
 What a coincidence. Okay, we don't have a lot of time, so

@@ -2099,7 +2099,7 @@ Quite true. So the prospects for today's graduates, today's job seekers, pretty 
 I think it's very bleak unless you certainly have the skills to be an entrepreneur. I don't know where you take the education that you've certainly spent a great deal of money for. If we're talking about engineers or we're talking about MBAs, I don't know where you go and earn the kind of money necessary to repay that student loan.
 
 [02:49:48] Art Bell:  
-And so the ones most likely to make it then are the ones who have an idea, who are entrepreneur entrepreneurs, and they're going to get out there and start their own business or go off trading with the Chinese. I mean, they're the ones that are going to make it, right?
+And so the ones most likely to make it then are the ones who have an idea, who are entrepreneur entrepreneurs, and they're going to get out there and start their own business or go off trading with a Chinese company. I mean, they're the ones that are going to make it, right?
 
 [02:50:05] Joseph Meyer:  
 I'm afraid to have to say that's the way I see it right now, Art, unless it changes.

@@ -1521,7 +1521,7 @@ Right.
 Why don't they just put their special phone on the on the internet? You know.
 
 [02:45:18] Art Bell:  
-Well, I would think actually that could be done, and thank you. And maybe somebody will do that. I would. I think that could be done, but why couldn't you just as easily, if if if in effect it's converting the spoken word to something that a person who is deaf can read, you could do that from the radio as well, or from a satellite feed, or from anything else. You wouldn't need the internet. That would be but one source. East of the Rockies.
+Well, I would think actually that could be done, and thank you. And maybe somebody will do that. I would. I think that could be done, but why couldn't you just as easily, if if if in effect it's converting the spoken word to something that a person who is deaf can read, you could do that from the radio as well, or from a satellite feed, or from anything else. You wouldn't need the internet. That would be but one source. East of the Rockies, you're on the air. Hi.
 
 [02:45:54] Caller 17 (John):  
 Yes, sir. This is John in Peoria.

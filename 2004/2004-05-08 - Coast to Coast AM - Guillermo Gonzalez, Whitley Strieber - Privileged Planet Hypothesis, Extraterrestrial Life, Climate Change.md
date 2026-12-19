@@ -1126,7 +1126,7 @@ So my personal belief, because now even though there could be, if the universe i
 Let's for a second just imagine that we do receive such a signal. What conclusions might you begin to jump to on the basis of that? Would we be facing a civilization that is very much likely, more likely to be very much more advanced than we are scientifically and perhaps in every way? Would you?
 
 [01:37:53] Guillermo Gonzalez:  
-I would say yes, because civilization on Earth has only existed about 8,000 or 9,000 years, and the ability to build radio telescopes has only existed for about a hundred years. And the probability that another civilization exists out there is that it would be considerably older than us.
+I would say yes, because civilization on Earth has only existed about 8,000 or 9,000 years, and the ability to build radio telescopes has only existed for about a hundred years. And the probability of another civilization, if it's out there, is that it would be considerably older than us.
 
 [01:38:15] Art Bell:  
 It got the signal to us.
@@ -1321,7 +1321,7 @@ Yes.
 And how the Earth is a remarkable system and being able to preserve, record and preserve the state of its environment at every instant. You can think of the Earth as containing literally millions of little data recorders going on all at the same time, natural data recorders.
 
 [01:54:40] Art Bell:  
-Well, some of those little recorders you speak about, and I'm talking about ice cores now. That's right, recently found in Peru have some very troubling stories to tell about some plants that were flash frozen some time ago. I've been reading about that.
+Well, some of those little recorders you speak about, and I'm talking about ice cores now. That's right, recently found in Peru have some very troubling stories to tell about some plants that were flash frozen some time ago. Have you been reading about that?
 
 [01:54:56] Guillermo Gonzalez:  
 I haven't heard about that one in particular, but the last very big global change in climate occurred during the Younger Dryas around 12,000 years ago. Over a period of about 10 years, the Earth entered a very short-lived ice age at that time, and then came out of it very quickly, also. And but the important thing about the Earth's data records, tree rings and ice cores and corals and marine sediments, is that they allow us to develop and refine our climate models to reconstruct the past climate changes, so that we can predict changes in the future with some confidence. So it actually improves our survival chances. Well, because we have this important record.
@@ -1837,7 +1837,7 @@ That's right.
 But still,
 
 [02:27:59] Guillermo Gonzalez:  
-Maybe there's on average one civilization per large galaxy, or every ten or a hundred galaxies. That's the possibility given the numbers that are given in the book. Again in the book, we don't say that we're definitely alone in the universe. But another related question is why all this space? Why all these galaxies? Seems like an awful lot of waste, just for one inhabited planet.
+Maybe there's on average one civilization per large galaxy, or every ten or a hundred galaxies. That's the possibility, given the numbers that I give in the book. Again in the book, we don't say that we're definitely alone in the universe. But another related question is why all this space? Why all these galaxies? Seems like an awful lot of waste, just for one inhabited planet.
 
 [02:28:27] Art Bell:  
 It does.
