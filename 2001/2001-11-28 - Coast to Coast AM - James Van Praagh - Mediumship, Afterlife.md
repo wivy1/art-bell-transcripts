@@ -209,10 +209,10 @@ Well, nothing, nothing is as good.
 But I tell you, I can listen to you on five different radio stations now.
 
 [00:17:00] Art Bell:  
-Not only that, but you don't even have to put battery in there.
+Not only that, but you don't even have to put a battery in there.
 
 [00:17:03] Caller 3 (Frank):  
-That's what I love about it. I go outside in the daytime and
+That's what I love about it. I can go outside in the daytime and
 
 [00:17:06] Art Bell:  
 That's right.
@@ -389,7 +389,7 @@ Well, there are a lot of people out there who send me email and say, "Art, you k
 Answer me. That's right. That's right. Just check out Revelation 11:11.
 
 [00:26:01] Art Bell:  
-And what would I? We're not quoting it directly. What's 11:11?
+And what would I say? Without quoting it directly, what's 11:11?
 
 [00:26:03] Caller 7 (Evelyn):  
 No, no, I don't want to quote it. I wouldn't do that.
@@ -1397,7 +1397,7 @@ Yes.
 So things seem to change in natural order.
 
 [01:33:23] Art Bell:  
-Absolutely correct. So therefore, what is the difference in the nature of what occurs between those who are older and die a nice natural death and better whatever at an old age, and those who die at a very very young age?
+Absolutely correct. So therefore, what is the difference in the nature of what occurs between those who are older and die a nice natural death in bed or whatever at an old age, and those who die at a very very young age?
 
 [01:33:37] James Van Praagh:  
 Well, from a soul's point of view, there is no such thing as time, as we create time. For instance, it's all just experiences, and what that soul needs to learn. Some souls come back there with their blueprint because I do believe we all have a blueprint when we come back on this earth. And I think that there are some souls who just need the experience of birth and then they're completed, or need the experience of ten years, twenty years, and they're finished. Who need an experience of a tragic life, tragic death, for some reason. Maybe it's a karmic thing from a previous incarnation. Maybe their death, and I've run into a lot of this of children leaving their parents. You know, children who pass over. It's to teach the parents in many situations detachment and guilt, getting over, learning to forgive, learning to deal with guilt.
@@ -1769,7 +1769,7 @@ Oh, definitely. Why do we think we have bestsellers and movies and TV shows abou
 Well, then, as bleak as some things seem in the world right now, really that is a kind of a positive thing. There's a real spiritual renaissance going on, isn't there?
 
 [01:55:34] James Van Praagh:  
-You bet there is. I mean, the consciousness of the planet is changing so much. You can have me on your show ten years ago talking. Well, maybe your show I could have, but many shows they wouldn't even go near this type of thing. When I first tried selling my first book, Talking to Heaven, I cannot tell you how many publishers, at least twenty publishers, turned it down. They said no one would be interested in this sort of book. No one would want to talk to the dead if morose. Well, now look at it. They can't get enough of them. So yes, there's definitely been a consciousness.
+You bet there is. I mean, the consciousness of the planet is changing so much. You can have me on your show ten years ago talking. Well, maybe your show I could have, but many shows they wouldn't even go near this type of thing. When I first tried selling my first book, Talking to Heaven, I cannot tell you how many publishers, at least twenty publishers, turned it down. They said no one would be interested in this sort of book. No one would want to talk to the dead. It's morose. Well, now look at it. They can't get enough of them. So yes, there's definitely been a consciousness change.
 
 [01:55:59] Art Bell:  
 Well, nothing succeeds like success, of course. This is to remind you of that photograph you're going to send me, right?
@@ -1922,7 +1922,7 @@ But how do we know whether we're encountering an angel, a spirit guide, or somet
 I would ask. Go within. Close your eyes. Start a light meditation and just try to adapt and yourself to the energy that's around you, and tune into that energy. You know, every one of us when we walk into a room, we feel something. We meet someone, we feel something. It's exactly the same thing. In the book, I talk all about that: how you become aware of those energies around you, how you see them, how you feel them, how you hear them. You must practice with it because it isn't something you're used to doing. Your brain isn't used to condition that way on an everyday basis. But if you become aware of it and you learn to use it, then you'll be able to sense those energies exactly where they're coming from, what their origin is, and what they want from you. Or, you know, many times there are spirits who are walking around, not even where they're dead. And I've done spirit rescues where I've had to tell spirits they've passed over, go towards the light, ask for someone who's passed over. You know, you send them this thought. Right. And I've done many rescues that way, and they were a lot of the shadows that I've seen around those sorts of beings.
 
 [02:08:15] Art Bell:  
-Young mother send me a photograph that I put on the website and everybody saw it of her son, her young son, lying in bed with this shadow being on top of her son, with hands reaching up to choke him.
+I had a young mother send me a photograph that I put on the website and everybody saw it of her son, her young son, lying in bed with this shadow being on top of her son, with hands reaching up to choke him.
 
 [02:08:31] James Van Praagh:  
 Oh my God!
@@ -2018,7 +2018,7 @@ You bet.
 No question about it. It's on the way, and I guess I'd like to get your- you're so spiritual. What is your take on this?
 
 [02:15:30] James Van Praagh:  
-Interesting, how man another example of a man tries to be God or play God. That's just one nuclear bomb. Another one. You know, I believe that everything has a true spark of God, every living form, to replicate a physical body. What appears to be, you know, I don't know because it hasn't been perfected yet. I think it's wrong, number one. I don't think we should play God. I don't know as far as the spiritual. I'm sure from a spiritual point of view, you know, very aware of it. Spirit is very aware these things are happening. You know, man has given so many choices, given so many opportunities to do great things. You know, and this could be a great thing. I think it'd be a wonderful thing if it's used in the correct manner. For
+Interesting, how man another example of a man tries to be God or play God. That's just one nuclear bomb. Another one. You know, I believe that everything has a true spark of God, every living form, to replicate a physical body. What appears to be, you know, I don't know because it hasn't been perfected yet. I think it's wrong, number one. I don't think we should play God. I don't know as far as the spiritual. I'm sure from a spiritual point of view, you know, very aware of it. Spirit is very aware of these things that are happening. You know, man has given so many choices, given so many opportunities to do great things. You know, and this could be a great thing. I think it'd be a wonderful thing if it's used in the correct manner. For
 
 [02:16:22] Art Bell:  
 I'm not sure what the correct manner is.
@@ -2264,13 +2264,22 @@ Check out my website.
 I will. Thank you. I wondered if you could explain a little bit about the differences between what you do, which is positive mediumship, and the types of negative mediumship, where people allow themselves to be taken over or used. You know, they get out of the way so that so an entity can actually
 
 [02:29:41] James Van Praagh:  
-Right, trance mediumship. Right. Well, you know, again, I mean, it's hard to say this because I know some wonderful physical mediums who do trance work. You know, like attracts like, and if you're working from a high vibration of energy and a loving energy, you will attract that. I personally have done it to trance, but I do not like it. And the reason I don't like it is because I'm a control freak. I like to be in control. I'm on the physical earth. I want to stay on the earth. There's no reason for me to walk out of the earth this time. I'm really leery of those who do trance. I'm sorry to say, I'm very leery. And I must, when someone goes into trance, I must hear what that message, the nuances of that message are, in order to know if that person is real or it's their ego getting through and doing that. Because I've seen so much of that where it's ego. But I also must say to you, there is some overshadowing of spirit where there could be. You have to listen to the truth of that message, what it sounds like. As far as evil trance work, I really don't know what you mean by evil per se. When they go into trance.
+Right, trance mediumship. Right. Well, you know, again, I mean, it's hard to say this because I know some wonderful physical mediums who do trance work. You know, like attracts like, and if you're working from a high vibration of energy and a loving energy, you will attract that. I personally have gone into trance, but I do not like it. And the reason I don't like it is because I'm a control freak. I like to be in control. I'm on the physical earth. I want to stay on the earth. There's no reason for me to walk out of the earth this time. I'm really leery of those who do trance. I'm sorry to say, I'm very leery. And I must, when someone goes into trance, I must hear what that message, the nuances of that message are, in order to know if that person is real or it's their ego getting through and doing that. Because I've seen so much of that where it's ego. But I also must say to you, there is some overshadowing of spirit where there could be. You have to listen to the truth of that message, what it sounds like. As far as evil trance work, I really don't know what you mean by evil per se. When they go into trance.
 
 [02:30:45] Art Bell:  
-All right. Listen, we're rapidly running out of time, but I want to cover a couple of things. Your new book is, I guess, in bookstores now. Right now, `amazon.com`, all the usual suspects.
+All right. Listen, we're rapidly running out of time, but I want to cover a couple of things. Your new book is, I guess, in bookstores now.
+
+[02:30:55] James Van Praagh:  
+Right now.
+
+[02:30:55] Art Bell:  
+`amazon.com`, all the usual suspects.
 
 [02:30:58] James Van Praagh:  
-That's right, Heaven and Earth. Yep.
+That's right.
+
+[02:30:58] Art Bell:  
+Heaven and Earth. Yep.
 
 [02:31:00] Art Bell:  
 How do you like this book compared to your first?
