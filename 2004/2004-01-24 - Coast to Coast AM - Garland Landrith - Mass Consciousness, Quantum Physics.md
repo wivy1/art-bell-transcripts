@@ -1971,7 +1971,10 @@ Yeah, but remember remote viewing. They seem to believe that $20 million, 20 yea
 To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll-free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:11:04] Art Bell:  
-It's about as interesting as it gets. This is Doctor Garland Landrith tonight. We're talking about mass consciousness projection of mass consciousness, and I guess in a way, simplified, just right down to the power of the mind. But with stats to back up what we're saying, stay right there. Well, all right, Doctor Landrith, welcome back. You've got a website, by the way, don't you?
+It's about as interesting as it gets. This is Doctor Garland Landrith tonight. We're talking about mass consciousness projection of mass consciousness, and I guess in a way, simplified, just right down to the power of the mind. But with stats to back up what we're saying, stay right there.
+
+[02:11:37] Art Bell:  
+Well, all right, Doctor Landrith, welcome back. You've got a website, by the way, don't you?
 
 [02:11:42] Garland Landrith:  
 Yes, I do.

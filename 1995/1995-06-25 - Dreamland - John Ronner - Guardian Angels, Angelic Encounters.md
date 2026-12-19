@@ -171,6 +171,7 @@ The folks at UFO Facts World Report want to thank all of you out there because t
 
 Find out what's happening at the government level and what's happening worldwide. Call 1-800-830-9830. Operators are ready for your call 24 hours a day. Let me give the number again. It's 1-800-830-9830. Or send a check for $19.95 to UFO Facts Report, or just UFO Facts, actually, Post Office Box 2757, Anaheim, California, ZIP code 92814. Your UFO Facts World Report newsletter carries an unconditional money-back guarantee from the publishers. Again, 1-800-830-9830.
 
+[00:18:58] Art Bell:  
 Back now to John Ronner. John, John, I'm not sure how to approach this. There is something that I call the quickening. Maybe it's real. Maybe it's not. I've done, you know, I've been doing talk radio for about ten years now.
 
 [00:19:15] John Ronner:  

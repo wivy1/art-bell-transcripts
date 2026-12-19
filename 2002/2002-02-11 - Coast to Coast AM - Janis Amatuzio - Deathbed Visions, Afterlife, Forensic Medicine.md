@@ -1151,7 +1151,10 @@ Something, Doctor. Hold on. When we get back, I'll tell you what. During the bre
 Reach Art Bell in the Kingdom of Nye from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [01:59:56] Art Bell:  
-My guest is Dr. Janis Amatuzio. She's an M.E. and kind of a heavyweight in the area, and we're talking about life and death, and we're going to the phones with all of you shortly. Once again, Doctor Janis Amatuzio, Doctor, welcome back.
+My guest is Dr. Janis Amatuzio. She's an M.E. and kind of a heavyweight in the area, and we're talking about life and death, and we're going to the phones with all of you shortly.
+
+[02:00:31] Art Bell:  
+Once again, Doctor Janis Amatuzio, Doctor, welcome back.
 
 [02:00:34] Janis Amatuzio:  
 Thank you.
