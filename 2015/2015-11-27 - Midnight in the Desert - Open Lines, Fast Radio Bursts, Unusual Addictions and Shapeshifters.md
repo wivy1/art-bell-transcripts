@@ -2507,10 +2507,10 @@ Yeah, the news story you have.
 Yes.
 
 [02:00:57] Caller 29 (Mike):  
-About fast radio bursts. Bursts from Australia.
+About fast radio bursts.
 
 [02:01:01] Art Bell:  
-Yes.
+Bursts? From Australia? Yes.
 
 [02:01:02] Caller 29 (Mike):  
 Yep. This has been debunked already.
