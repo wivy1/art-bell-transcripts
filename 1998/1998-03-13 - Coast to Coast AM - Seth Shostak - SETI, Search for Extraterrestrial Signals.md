@@ -293,7 +293,7 @@ Wow! Is it really a thousand feet?
 It's by far the largest radio antenna in the world, radio telescope.
 
 [00:25:30] Art Bell:  
-In fact, it's so big that if I understood what I saw correctly, the dish itself does not move, but the feed horn moves.
+That's astounding. In fact, it's so big that if I understood what I saw correctly, the dish itself does not move, but the feed horn moves.
 
 [00:25:39] Seth Shostak:  
 That's what happens. Indeed, it sits there, and the receivers move back and forth at the focus.
@@ -680,7 +680,7 @@ To reacquire the signal,
 And try and reacquire it. And in this case, in late June, the signal came back, and then we moved the antenna off again, and the signal went away. We moved it back, it came back, and we did that half a dozen times.
 
 [00:50:56] Art Bell:  
-What was the nature of the signal? Modulated carrier?
+What was the nature of the signal? Modulated carrier? What was it?
 
 [00:51:00] Seth Shostak:  
 Well, you have to keep in mind that we average the signal over ten minutes. We what they say we integrate it. It's sort of like making a time exposure with your camera.
@@ -1934,10 +1934,10 @@ Juneau, Alaska, capital of Alaska.
 Very real honor to speak to your guest there. I think you were up here last summer, Art. I'm sorry I didn't get a chance to meet with you then. About seven years ago, I received a letter from Carl Sagan, and I must say that I feel the same way tonight that I felt when I opened that letter because of the honor I feel being able to address your guest there. I do have a couple of questions. The first, I would refer to the movie Contact when the galaxies were colliding back into a single point. That's always impressed me as being very illustrative of the principle: is what is within is without. And I wonder if your guest could elaborate on that. I know Carl Sagan had mentioned at one point he theorized that the entire observable universe could actually be a single oscillating electron. Also, we hear a lot about the Drake Equation.
 
 [02:19:25] Art Bell:  
-Wait a minute, one, hold it, sir, hold it, hold it, hold it, hold it, hold it, sir.
+Wait a minute, one, hold it, sir, hold it, hold it, hold it, hold it, hold it, sir. Hello. Hello, sir. Hello. He's not listening.
 
-[02:19:31] Caller 9 (Steve):  
-Listening. I wonder if Seth could elaborate on that equation and if there's been any recent update to that calculation.
+[02:19:32] Caller 9 (Steve):  
+I wonder if Seth could elaborate on that equation and if there's been any recent update to that calculation.
 
 [02:19:38] Art Bell:  
 Ah, sir, can you hear me?

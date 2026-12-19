@@ -287,7 +287,7 @@ Oh, I'm so happy to talk to you again. You were talking about the heads of the m
 Yes.
 
 [00:30:27] Caller 4:  
-I heard that they interviewed some monkeys the other day in Aspen that they wanted to experiment with that procedure, and they all had the same answer. Do you know what it was?
+I heard that they interviewed some monkeys the other day and asked them if they wanted to experiment with that procedure, and they all had the same answer. Do you know what it was?
 
 [00:30:38] Art Bell:  
 What?
