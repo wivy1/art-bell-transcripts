@@ -1466,10 +1466,10 @@ Arizona. And you say this because of what? You say this because you know what he
 I I have experiences that correlate with what he's saying, and when someone tells the truth, you can tell if if you know what you're listening for. And what he says is true. I would also like to say that in physics, there are an infinite number of two-dimensional spaces in three-dimensional space, which correlates. There are an infinite number of three-dimensional spaces in fourth and fifth-dimensional space.
 
 [01:08:59] Art Bell:  
-All right. Well, gone beyond me. I understand the third dimension. I'm not sure I understand the fifth or segments within each one of them. I'm not sure which. Can
+All right. Well, gone beyond me. I understand the third dimension. I'm not sure I understand the fifth or segments within each one of them. I'm not sure which.
 
 [01:09:09] Caller 11:  
-You imagine a cube?
+Can you imagine a cube?
 
 [01:09:10] Art Bell:  
 Yes.
@@ -1904,10 +1904,10 @@ Well, I don't know that I would have put it that way, but I, yeah, if there is a
 Yeah.
 
 [01:31:22] Art Bell:  
-So what do I know? I just I know it wasn't a good day for Stan. I'll say that it wasn't. And
+So what do I know? I just I know it wasn't a good day for Stan. I'll say that it wasn't.
 
 [01:31:27] Caller 19:  
-After last weekend, I just hope they can swim.
+And after last weekend, I just hope they can swim.
 
 [01:31:32] Art Bell:  
 You have a good point, and I imagine they're having to contend with the swollen and overflowing rivers, the way mere mortals are.

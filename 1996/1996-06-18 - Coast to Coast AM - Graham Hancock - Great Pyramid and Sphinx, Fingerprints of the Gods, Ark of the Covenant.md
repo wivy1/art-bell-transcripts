@@ -397,10 +397,10 @@ All right, give us the short version.
 Okay, the short version is this: we've all heard of continental drift. We've all heard of plate tectonics. We all now know that the continents of the Earth move around on the surface of the Earth very, very slowly, like the pieces of a jigsaw puzzle. Look at West Africa and the east coast of South America. You can see that they once fitted together and that they've drifted apart. And this, by the way, this theory of continental drift was not accepted when it was first proposed in 1916. It was universally ridiculed, and it took more than 50 years for geologists to come to terms with the fact that it is a reality. But now it's the basis of all modern geology. The theory of earth crust displacement is not contradictory with continental drift. It doesn't rule. It does not contradict it. It actually works together with it. It suggests that from time to time there's another motion of the Earth's crust. In addition to the continents rearranging themselves in relation to one another, sometimes the entire outer crust of the earth can shift in one piece around the body of the earth, like the loose skin of an orange,
 
 [00:49:05] Art Bell:  
-Kind of a continental little game you play with chairs where you run around. Everything shifts all. Everything
+Kind of a continental little game you play with chairs where you run around. Everything shifts all the way down.
 
 [00:49:12] Graham Hancock:  
-Shifts at once. The whole thing moves at once. And when this happens, land that is in very cold parts of the planet, close to one or other of the poles, is cataclysmically shifted into warm parts of the planet. And land that is in warm parts of the planet is cataclysmically shifted into cold parts of the planet.
+Everything shifts at once. The whole thing moves at once. And when this happens, land that is in very cold parts of the planet, close to one or other of the poles, is cataclysmically shifted into warm parts of the planet. And land that is in warm parts of the planet is cataclysmically shifted into cold parts of the planet.
 
 [00:49:33] Art Bell:  
 And what's the best evidence for this?

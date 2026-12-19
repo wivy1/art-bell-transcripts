@@ -535,7 +535,7 @@ Well, I do. Well, anyway, I have a couple questions, Doctor. First one. This is 
 It's purely speculative, sir. I have no idea.
 
 [00:30:30] Caller 4:  
-Okay. Now you said that the communication on this thing is on the K band, and your satellite dish that you get your signals back and forth, so that you can communicate with all the different affiliates.
+Okay. Now you said that the communication on this thing is on the K band, and your satellite dish that you get your signals back and forth, so that you can communicate with all the different affiliates in the program.
 
 [00:30:42] Art Bell:  
 Well, no. Let me be specific. The link that I have from here to Oregon, as well as the link from Oregon to New Jersey, is on the Ku band.
