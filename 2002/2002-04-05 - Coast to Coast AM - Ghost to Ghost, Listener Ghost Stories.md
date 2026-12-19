@@ -1848,7 +1848,7 @@ No. As a matter of fact, we never returned to the apartment.
 [02:47:47] Art Bell:  
 I don't blame you. I've got to go because we're running out of time. But I don't blame you at all. If you were lying on a bed and the bed came up off the ground, now let's think about the chain of logic here. What would you do? You would imagine, certainly, somebody or something was under your bed. You damn well call 911 like that man did, wouldn't you? I certainly would. Well, I wanted physical manifestation stories tonight, and I'm certainly getting them, aren't I? I'd do the same thing. Yeah, I'd call 911, or either that or be keyed out of there and call 911 from a phone booth. So I buy that one all the way. All the way, I might add, from Canada, from the high desert. I'm Art Bell. This is Coast to Coast AM.
 
-[02:50:39] ABC News Announcer:  
+[02:50:39] Unknown Speaker 2 (recording):  
 Arrive in Israel till next Friday, and maybe by then Israel will pull back its forces. I don't think anybody believes Israel will still be doing that when Mr. Powell actually arrives here. The question is, are they going to talk immediately to end the war as soon as possible, or will they try to finish what they went into the occupied territories to do in three or four days? And remember, this was an operation the Israeli originally planned takes place over four to eight weeks, and everybody expects, I think, an intensification at least in the short term. President Bush says major events in the Middle East don't happen overnight. Many assure the Israelis will withdraw as soon as possible. The president is entertaining British Prime Minister Tony Blair at Mr. Bush's Texas ranch over the weekend. Mr. Blair spent some time discussing Middle East policy there, he said.
 
 The head of an illustrious Roman Catholic archdiocese, Cardinal Roger Mahony, has been accused of sexual abuse by a California woman who says Mahony abused her when she was a Catholic high school student back in the 1970s, says Flora Mae Hickman.
@@ -1856,13 +1856,13 @@ The head of an illustrious Roman Catholic archdiocese, Cardinal Roger Mahony, ha
 [02:51:35] Flora Mae Hickman:  
 I had called a few days. It was about a week later after I was at high school, and when I went to explain to them, I told them I had a problem that happened at Memorial. And when I went to explain to them, they just told me to go back inside. That was it.
 
-[02:51:50] ABC News Announcer:  
+[02:51:50] Unknown Speaker 2 (recording):  
 Cardinal Mahony denies the accusation. He's called for an investigation. But Hickman says...
 
 [02:51:54] Flora Mae Hickman:  
 I'm not making this up just to get on TV or to put anyone down. But.
 
-[02:52:02] ABC News Announcer:  
+[02:52:02] Unknown Speaker 2 (recording):  
 You're listening to ABC News.
 
 [02:52:11] KOMO Announcer:  

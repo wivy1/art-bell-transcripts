@@ -4,7 +4,7 @@
 **Guest:** Mel Waters  
 **Topics:** Mel's Hole, Holiday Replay Compilation  
 
-[00:00:29] Announcer:  
+[00:00:29] Unknown Speaker 1:  
 This is a special holiday rebroadcast of Coast to Coast AM with Art Bell. From January 29th and December 20th of this year, it's Art and his guest Mel Waters talking about Mel's hole. And now the best of Coast to Coast AM.
 
 [00:00:49] Ross Mitchell:  
@@ -2743,7 +2743,7 @@ Good night, Art.
 [02:00:55] Art Bell:  
 Yikes! All right, from the high desert, I have no further comment. I'm Art Bell.
 
-[02:01:15] Announcer:  
+[02:01:15] Unknown Speaker 1:  
 Continuing the story of Mel and Mel's Hole from just last Friday, December 20th. Here is Art and Mel Waters on the best of Coast to Coast AM.
 
 [02:01:27] Art Bell:  

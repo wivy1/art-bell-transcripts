@@ -1159,7 +1159,7 @@ This is—
 [01:47:09] Art Bell:  
 Hold on, Whitley. We're—we're at a break. Whitley Strieber is my guest, and he's telling you what's going on in the larger world right now. But I think he's suggesting that it's manifesting itself in the Gulf of Mexico with this horrible scenario and this horrible hurricane that's apparently about to hit New Orleans. From the High Desert, I'm Art Bell.
 
-[01:49:31] Announcer (recording):  
+[01:49:31] Unknown Speaker 1 (recording):  
 ... to Coast AM with Art Bell.
 
 [01:49:34] Art Bell:  
@@ -1711,7 +1711,7 @@ Thanks, man.
 [02:30:39] Art Bell:  
 Take care. I'm Art Bell, and this is Coast to Coast AM, watching Katrina.
 
-[02:32:47] Announcer (recording):  
+[02:32:47] Unknown Speaker 1 (recording):  
 ... with Art Bell.
 
 [02:32:50] Art Bell:  
@@ -2383,7 +2383,7 @@ Coast to coast, and worldwide on the Internet, this is Coast to Coast AM with Ar
 [03:15:57] Art Bell:  
 It is. And remember, folks, I'm reserving three of these lines away for people in the affected area only. First-time caller, 775-727-1222. The wild card line, 775-727-1295. And east of the Rockies, 1-800-825-5033. Now, if you're calling on any other line, you're welcome, and we'll certainly take your comments. But for obvious reasons, we're trying to keep it to those in the particular affected area and get an idea as best we can from you. What's going on? What it's when you know what it is like right now? What you're experiencing? We're getting to that point in the program. Fifth hour of the show underway.
 
-[03:16:46] Unknown Speaker 1:  
+[03:16:46] Unknown Speaker 2:  
 With int...
 
 [03:16:58] Art Bell:  
