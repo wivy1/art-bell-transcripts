@@ -185,7 +185,7 @@ Oh yeah, and I was really really happy that night. So can you please upload it, 
 I don't know. Email me. We'll make a deal. Okay. I'll see you later. Oh man. Well, that was the first reaction of that type that I've heard of so far. Well, the stuff I got. That's the best yet. Well, let's see here. All right, sir. I'm not absolutely certain which one it was, but call your wife. Get her in. Is she in there? She's there. All right. You all have a good night there now. East of the Rockies, you're on the air. Hello.
 
 [00:26:20] Caller 5 (Mark):  
-Yeah, so Art.
+Yes, Art.
 
 [00:26:21] Art Bell:  
 Yes.

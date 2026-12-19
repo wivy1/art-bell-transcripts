@@ -2042,7 +2042,10 @@ I really appreciate it.
 So thank you very much.
 
 [02:37:26] Art Bell:  
-Thank you. Take care. East of the Rockies. You're on the air with James Gardner. Good morning.
+Thank you. Take care.
+
+[02:37:27] Art Bell:  
+East of the Rockies, you're on the air with James Gardner. Good morning.
 
 [02:37:31] Caller 24:  
 Good morning, George. Good morning, James.
