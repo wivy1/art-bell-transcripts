@@ -296,7 +296,7 @@ Frankly, that's it. That's exactly right. They cooked it up, and the idea was th
 Was it a handshake deal?
 
 [00:32:29] Joel Martin:  
-Yeah, handshake.
+Yeah, a handshake deal.
 
 [00:32:29] Art Bell:  
 All right.
@@ -548,7 +548,7 @@ And he said, "Do you want to do this another time?" He said, "I've never heard o
 God, how did you? How did you even do that?
 
 [00:43:08] Joel Martin:  
-I don't know. I swear to God, I don't know. I really don't know. I was in I was all I can think of is I was in a state of shock. My daughter, to this day, I've never really discussed it in public until now, but she never she's never forgiven me for it. She said, "Daddy, how could you do that? How could you sit down and do it?"
+I don't know. I swear to God, I don't know. I really don't know. I was in I was all I can think of is I was in a state of shock. My daughter, to this day, I've never really discussed it in public until now, but she never she's never forgiven me for it. She said, "Daddy, how could you do that? How could you sit down and do what you did?"
 
 [00:43:26] Art Bell:  
 Well, a state of shock would explain it. The news was that your wife had been run over or hit by a car.
@@ -1695,7 +1695,10 @@ All right, to Colorado Springs. Hello.
 Hi. Good evening, Art. And I just wanted to make a comment. I so appreciate you, Bill Birnes, and Joel Martin, because each in your own way are searching for the truth. And you've done it on other shows, Art. I've heard Bill do it, and I've heard Joel. And I just really appreciate a talk show host in the paranormal world that seeks out truth.
 
 [02:13:34] Art Bell:  
-Well, thank you on behalf of Bill, both of us. Thank you very much. I don't, you know, if you're not looking for truth, then what the hell you're doing? Al on Skype, you're on the air.
+Well, thank you on behalf of Bill, both of us. Thank you very much. I don't, you know, if you're not looking for truth, then what the hell are you doing?
+
+[02:13:44] Art Bell:  
+Al on Skype, you're on the air.
 
 [02:13:47] Caller 9 (Al):  
 Hi there.
@@ -1908,7 +1911,10 @@ Okay.
 Okay. Thanks for accepting my call. Okay. I only have one point. I like to say that. Well, I hope that a lot of people buy this man's book and then remember being fascinated by the talk show is one good part of the nighttime audience, but it's important to also read out loud the book because the book's going to prove that the listener is also truly involved in the understanding of whatever speculation regarding any theories out there. It's just important to read the book too because the book's going to entertain in a different way.
 
 [02:23:11] Art Bell:  
-I'm sure they hope that everybody will buy the book. Indeed, Red Oak, Texas. Hello, you're on the air. I think you're on the air. Let me make sure of that. Red Oak, Texas. You're on the air.
+I'm sure they hope that everybody will buy the book, indeed.
+
+[02:23:14] Art Bell:  
+Red Oak, Texas. Hello, you're on the air. I think you're on the air. Let me make sure of that. Red Oak, Texas. You're on the air.
 
 [02:23:24] Caller 14:  
 Hello. Can you hear me?
