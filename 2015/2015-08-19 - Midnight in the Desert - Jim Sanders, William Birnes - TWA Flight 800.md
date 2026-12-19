@@ -359,7 +359,7 @@ That is accurate, right?
 That's accurate.
 
 [00:47:02] Art Bell:  
-All right, then this is a good place to stop. Hold it right there. Hi again, everybody. Bill Burns and Jim Sanders are my guests, and we're discussing the downing of TWA Flight 800. I've got a bunch of messages here, and I want you guys to hear these. I'm going to read a few. Kingslayer says absolutely chilling stuff. I remember being young, too young, worth mentioning, and listening to your original broadcast of the disaster and feeling absolutely betrayed. That was my first brush with cynicism. It's been a long road. Me too.
+All right, then this is a good place to stop. Hold it right there. Hi again, everybody. Bill Birnes and Jim Sanders are my guests, and we're discussing the downing of TWA Flight 800. I've got a bunch of messages here, and I want you guys to hear these. I'm going to read a few. Kingslayer says absolutely chilling stuff. I remember being young, too young, worth mentioning, and listening to your original broadcast of the disaster and feeling absolutely betrayed. That was my first brush with cynicism. It's been a long road. Me too.
 
 [00:47:41] Jim Sanders:  
 Yes.
@@ -617,7 +617,7 @@ Yeah, exactly.
 I personally believe that the audience that develops off of this is going to have to bang away at Fox. Fox is the only network that didn't get dirty over this, and Fox because it was brand new. It didn't even hardly exist at that time, and they gave me the lead that led me to the video 19 years later. But even Fox, it's because I work the right side of the street. When I was in politics, I was a Republican, and I worked professional politics. So Fox, as far as I'm concerned, with their 40 of the audience, is the one that people should really need to be banging away at.
 
 [01:11:29] Art Bell:  
-All right, hold it right there, guys. When I get back, I think we're going to open the phone lines, and if there's holes to shoot, pardon me, wasn't really a pun. I know the audience will shoot them. If you agree, if you've seen the video, if you have comments, you're welcome to make them. I'm going to open the phone lines, and we'll see what we get for these gentlemen: Bill Burns, Jim Sanders,
+All right, hold it right there, guys. When I get back, I think we're going to open the phone lines, and if there's holes to shoot, pardon me, wasn't really a pun. I know the audience will shoot them. If you agree, if you've seen the video, if you have comments, you're welcome to make them. I'm going to open the phone lines, and we'll see what we get for these gentlemen: Bill Birnes, Jim Sanders,
 
 [01:11:56] Leo Ashcraft:  
 Dark Matter News. I'm Leo Ashcraft. Google says four successive lightning strikes on one of its cloud infrastructure facilities in Europe last week permanently wiped out some customers' data stored on disks. Google called the incident exceptional and apologized to those affected. Google said the series of unlucky strikes happened on August 13 at its data center in Belgium. The lightning briefly knocked out power to systems that host customers' data and allow clients to run virtual machines in the cloud. Google says the lightning struck a local utility grid, and as a result, the grid lost power. Lightning did not strike the data center directly, according to a Google representative. A video shot in early August of 2015 appears to show a human-like figure or humanoid flying in the skies above Los Angeles, and it has gone viral. The site was captured by not one but three different cameras as a part of a UFO Channel Research Group's event. In the three videos, you can see the same sequence. The UFO was recorded at the same time but through different angles. Video quality varies from each camera, and it appears to be real and not CGI, and maybe a humanoid sky anomaly that appeared to everyone at Sequoia Park that day. People can be heard in shock in the background of the videos. It appears to have separations in its spacesuit and a visor that you can see its face, which makes you wonder if it indeed is a humanoid inside. While Dark Matter News is unable to verify the authenticity of the video, the fact that it was shot by multiple people from different angles and on different cameras certainly makes it worth watching. Take a look at the video yourself. Let us know what you think at `darkmatternews.com`. Dark Matter News continues in just a moment. Open Minds TV is reporting that an Oklahoma witness near Tulsa reported watching and videotaping a cigar-shaped object descending in the western sky. This testimony comes from Case sixty-nine thousand two hundred from the Mutual UFO Network. The witness says they were driving home from work on Highway one sixty-nine northbound. They say they noticed it slowly descending in the western sky during the sunset. It was falling slowly enough to catch their attention. They pulled out their cell phone and took a photo and began recording video. The case was investigated by Oklahoma field investigator Eugene Zavodny, who closed the case as unknown. He states in a report that it appeared to be cylindrical with axis vertical, the length about three times the diameter. The top end of the object was not sharply defined. Because the video was taken with the car moving, it is not possible to tell if the object was moving other than it was slowly descending. The object was behind scattered low clouds, indicating that it was a considerable distance away. The witness lost sight of it when it descended enough to slip behind buildings and trees. And in another unrelated UFO story from OpenMinds TV and MUFON Case sixty nine thousand five thirty, an Iowa witness at the Iowa State Fair wants to know what the object was following. The presidential candidate Donald Trump's helicopter about 1 p.m. on August 15. In the photos, you clearly see something dark and black behind Trump's helicopter. The weather conditions prevented the witness from looking too closely at the photo immediately after taking it. He said it was hard to see the helicopter because of the glare on the screen. But later that day, as he was sitting in the shade, he said he got his phone out to see how the picture had come out, and that's when he noticed the object in the photo. The witness said he didn't see the other object while taking the photo. Iowa Mufon is investigating. The object could be a number of things, from a second helicopter to a bird. Photo analysis should be able to pinpoint exactly what the object is. This is the speech that Trump was making at a fair that was offering rides on his helicopter to children, and one in which he called himself Batman. That Trump. For Dark Matter News, I'm Leo Ashcraft.
@@ -635,13 +635,13 @@ Okay, are you now ready?
 Yeah.
 
 [01:17:45] Art Bell:  
-All right, let's do it. We think we are. All right, Bill Burns, Jim Sanders, and somebody on Skype named Scott.
+All right, let's do it. We think we are. All right, Bill Birnes, Jim Sanders, and somebody on Skype named Scott.
 
 [01:17:53] Caller 1 (Scott):  
 Hello, Art. How am I coming in?
 
 [01:17:55] Art Bell:  
-Fine. Go right ahead.
+Fine, fine. Go right ahead.
 
 [01:17:57] Caller 1 (Scott):  
 All right, great. I just want to tell you that for everybody that is on, that's listening to you, and they do tweets. Also, they wish that that you had a fourth hour. Well, I maybe. Oh, I'm sorry, Art, but maybe Phil Hendry could do the fourth hour if you didn't want to do it.
@@ -779,7 +779,7 @@ Okay. Obviously late to the program.
 I caught it from the beginning, but maybe I wasn't listening.
 
 [01:24:41] Art Bell:  
-Okay. Why is it only coming out now? A good question. This was wrestled from the FBI when Bill Burns and Jim. I'm sorry,
+Okay. Why is it only coming out now? A good question. This was wrestled from the FBI when Bill Birnes and Jim. I'm sorry,
 
 [01:24:52] Jim Sanders:  
 Years, but it took until April of this year.
@@ -1262,7 +1262,7 @@ All right. Well, then we'll talk about that when we get back.
 Dark Matter News. I'm Leo Ashcraft. Well, what do you do with a defunct salt mine that dates back to the Middle Ages? Well, obviously, you build an amusement park in it. At least that's the concept behind Salina Turda, a museum and a tourist attraction located in Transylvania. That's right, Transylvania in Romania, and it's built into what began as a salt mine in the year 1075. As a mine, it was fully operational for several centuries until 1932. At that point, it was being used to store cheese. Then, in 1992, the main mine cavern was converted into a subterranean amusement park, complete with fairground classics like mini golf, bowling, a Ferris wheel, and a carousel. Even an otherworldly underground lake for visitors to paddle around in rowboats. Tourists enter the park via an elevator built into centuries-old vertical shafts that used to transport miners, and are slowly lowered 120 meters into the earth. On the trip down, they can admire the eerie beauty of the mine itself, the shimmering marbled texture of the cavern walls. Stark lighting and futuristic design give this mine the space-age look of a colony built inside an asteroid. The cavern has a constant temperature of 53 degrees and 80% humidity. But the air in the cavern is also some of the cleanest on Earth because the surrounding minerals keep it free of allergens and bacteria, making it an asthmatic's paradise. Fun for you and your wheezy friends. Forget LSD, eyes are the new high. Of course, we're not talking about consuming eyeballs, but rather staring intensely into a pair of them for a prolonged period of time. Apparently, this can make people enter an altered state of consciousness. So says researcher Giovanni Caputo from the University of Urbino in Italy. But this isn't his first staring contest study. A few years ago, the scientists recruited some 50 volunteers and got them to gaze upon their reflections in a mirror for 10 minutes in a dimly lit room. For many of them, it took less than one minute to start experiencing something trippy. Their faces began to warp and change, taking on the appearance of animals, monsters, or even deceased family members. A phenomenon imaginatively named the Strange Face Illusion. But it seems the bizarre effects are even more dramatic when the mirror is swapped for another person. Each pair sat in chairs in a dimly lit room and positioned about three feet apart. Half of the pairs sat opposite one another, gazing at each other's neutral expressions, while the others sat back to back, staring at the wall. After 10 minutes, participants then filled in a questionnaire about their experiences in the room, which revealed some rather intriguing effects, according to the British Psychological Society, those in the group that faced one another described higher levels of attenuated color intensity than controls. With noises seeming louder than they should, time seemed to slow down, and they felt spaced out. Additionally, almost 90% of them said their partner's face appeared deformed. 75% saw monstrous beings, and 15% even saw traits of the relative's face emerge on their partner. He hypothesizes that these hallucinations, so-called strange face apparitions, could be a consequence of snapping back to reality after entering a dissociative state brought about by the lack of sensory stimulation. If you're looking for milepost 420, you won't find it in Idaho. Idaho transportation officials say the mile marker has been replaced with 419.9 signs to curb thieves eager to own a number associated with the marijuana enthusiasts. Turns out Iowa isn't alone on this problem. States like Washington and Colorado have also replaced 420 signs with 419.9 after consistently having to replace them after thefts by supposed sticky-fingered stoners. I'm Leo Ashcraft for Dark Matter News.
 
 [02:01:16] Art Bell:  
-If I were one of these two gentlemen, I don't know what I'd do at this point. I really don't. Bill Birnes and Jim Sanders are here, and they sort of have blown the lid on TWA 800 and the lid that doesn't isn't that really hard to come off when you look at the video? It's a newly released video. People are asking where `artbell.com`. When you see the picture of Bill Burns and Jim Sanders, click on that. It will set up down below, and you'll see two still photographs, and you'll see a video as well. The video is conclusively damning. I think it's going to be the right way to put it. So, gentlemen, welcome back. Thanks. We were talking about secrets and how you could keep such a damning secret for so long. For example, from at least part of a submarine crew, if not all, or whoever fired the missile, and then so many more that would have had to have been involved in the cover-up, right?
+If I were one of these two gentlemen, I don't know what I'd do at this point. I really don't. Bill Birnes and Jim Sanders are here, and they sort of have blown the lid on TWA 800 and the lid that doesn't isn't that really hard to come off when you look at the video? It's a newly released video. People are asking where `artbell.com`. When you see the picture of Bill Birnes and Jim Sanders, click on that. It will set up down below, and you'll see two still photographs, and you'll see a video as well. The video is conclusively damning. I think it's going to be the right way to put it. So, gentlemen, welcome back. Thanks. We were talking about secrets and how you could keep such a damning secret for so long. For example, from at least part of a submarine crew, if not all, or whoever fired the missile, and then so many more that would have had to have been involved in the cover-up, right?
 
 [02:02:21] Jim Sanders:  
 I can answer this question real easily.
@@ -1337,7 +1337,7 @@ Yeah, I have the photos. I'm the only guy that could get the photos because when
 All right. Anything else, caller?
 
 [02:11:58] Caller 18 (Bob):  
-No. I just appreciate you giving me the opportunity. At thanks very much.
+No. I just appreciate you giving me the opportunity. Thanks very much.
 
 [02:12:02] Art Bell:  
 Ah, you're very welcome. Take care. Let's try Marty somewhere else out the country. Hello, Marty.
@@ -1403,10 +1403,10 @@ All right. Well, I'm glad you were here to tell it, both of you.
 Good. Thanks for having us on.
 
 [02:17:10] Art Bell:  
-Thank you very much. Thank you both, and good night. Good
+Thank you very much. Thank you both, and good night.
 
-[02:17:13] William Birnes:  
-Night.
+[02:17:12] William Birnes:  
+Good night.
 
 [02:17:15] Art Bell:  
 Well, there you have it-the story of Flight 800. I wish you all, in whatever time zone you reside in, to have a good night. Don't have nightmares. And yeah, I guess they don't always tell us the truth, do they? Good night.
