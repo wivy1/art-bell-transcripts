@@ -26,7 +26,7 @@ The statistical work is through the five books of Moses, and one of the astonish
 It resolves the two. All right, so that the average human being can understand what we're talking about here. People say codes in the Bible, baloney. The Bible says and means exactly what it says and means. There's no need for hidden meaning in the Bible. It means just what it says. As you read Genesis, it means precisely what it says. How do you argue that's not so? I mean,
 
 [00:07:28] Stan Tenen:  
-Well, there's a couple of different problems with that. One, I'm not a Bible scholar in terms of the understanding of the narrative stories in the Bible. Obviously, I read the Bible. I read through the Hebrew Bible. We read through the Hebrew Bible on a yearly cycle in Judaism. So I've read through the Hebrew Bible and the English translations, and I'm just not an expert in that.
+Well, there's a couple of different problems with that. One, I'm not a Bible scholar in terms of the understanding of the narrative stories in the Bible. Obviously, I've read the Bible. I've read through the Hebrew Bible. We read through the Hebrew Bible on a yearly cycle in Judaism. So I've read through the Hebrew Bible and the English translations, and I'm just not an expert in that.
 
 [00:07:51] Art Bell:  
 All right. Can we talk about Genesis?
@@ -83,7 +83,7 @@ What are they?
 They are patterns that were also discovered statistically, but they are of much lower statistical reliability because it's not really known what proper statistical test to make. All of statistical science is based on having a model. If you open up any introductory book on statistics, the first thing the author will say in the introduction, in the preface, in the first chapter is, "The statistics is a wonderful science, but let's not forget we can't rely on statistical discoveries unless we have a model that helps to explain the context for the discovery." Now that's the missing piece. Without a context, we can't sort gratuitous, fortuitous, accidental, coincidental codes from really important ones.
 
 [00:13:36] Art Bell:  
-Right. My question then was, how does Michael Drosnin come up with Bible codes which seem to predict future events, prophecy, and you come up with Bible codes that reach an entirely different conclusion? In other words, if there is a statistical reality,
+Well, all right. My question then was, how does Michael Drosnin come up with Bible codes which seem to predict future events, prophecy, and you come up with Bible codes that reach an entirely different conclusion? In other words, if there is a statistical reality,
 
 [00:13:56] Stan Tenen:  
 Yeah, let's tell them what the conclusion is so they can compare the two.
@@ -98,19 +98,19 @@ That's important. Yes, it is. Assuming people know this.
 Yes, it is.
 
 [00:14:04] Stan Tenen:  
-No, let me. I'm using an example that I think the majority of people listening will be familiar with. This is not from Jewish tradition, but it's based on Jewish tradition and it's Christian teaching. The idea is that the Torah, if I can use in this context, is not a fish of prophecy. It's a fishing pole of prophecy. It's not that they wrote down explicit prophecies. People mistake this. It's not a book like Nostradamus that's telling us explicitly what's going to happen on a particular date in the future. That's a fish. Instead, my theory is that the text is woven as a kind of exercise that a person can do when they read the text, and that that leads them to a state of consciousness that can enable them possibly, if they're a sage, if they're appropriately saintly, that can lead them to a state of prophecy possibly. Now, I don't even know if such a thing really can happen, but there's a big difference between a list of prophecies that are a bunch of fish piled up, and a method by which appropriately educated and caring and saintly people could achieve the level of knowledge of some of the sages and prophets of Judaism and later Christianity.
+No, let me use an example that I think the majority of people listening will be familiar with. This is not from Jewish tradition, but it's based on Jewish tradition and it's Christian teaching. The idea is that the Torah, if I can use in this context, is not a fish of prophecy. It's a fishing pole of prophecy. It's not that they wrote down explicit prophecies. People mistake this. It's not a book like Nostradamus that's telling us explicitly what's going to happen on a particular date in the future. That's a fish. Instead, my theory is that the text is woven as a kind of exercise that a person can do when they read the text, and that that leads them to a state of consciousness that can enable them possibly, if they're a sage, if they're appropriately saintly, that can lead them to a state of prophecy possibly. Now, I don't even know if such a thing really can happen, but there's a big difference between a list of prophecies that are a bunch of fish piled up, and a method by which appropriately educated and caring and saintly people could achieve the level of knowledge of some of the sages and prophets of Judaism and later Christianity.
 
 [00:15:20] Art Bell:  
 All right, cut it short. If I can recall properly, in the last program there was an aha moment, which came in the second hour, in which you talked about geometric patterns, which would enable a person to, in effect, and I'm going to be simplistic here, but enter an altered state. And for example, with respect to Genesis, literally experience creation.
 
 [00:15:47] Stan Tenen:  
-Let's tell the story because people actually we got an enormous response to that show. Close to 500 inquiries, which I'm really quite overwhelmed with. I appreciate it, but I do have that. I asked this question. They asked this question. Can I tell a little more detail about this experience that's known in the Talmudic tradition, which most people don't know about? There's a famous story about Rabbi Akiva. Now, Rabbi Akiva was a great sage. He was one of the people attributed as one of the people that we believe wrote down some of the Kabbalistic, some of the more so-called mystical texts in Judaism, the Sefer Yetzirah, for instance. He was known to be an expert on the alphabet.
+Let's tell the story because people actually we got an enormous response to that show. Close to 500 inquiries, which I'm really quite overwhelmed with and I appreciate it, but I do have that. I asked this question. They asked this question. Can I tell a little more detail about this experience that's known in the Talmudic tradition, which most people don't know about? There's a famous story about Rabbi Akiva. Now, Rabbi Akiva was a great sage. He was one of the people attributed as one of the people that we believe wrote down some of the Kabbalistic, some of the more so-called mystical texts in Judaism, the Sefer Yetzirah, for instance. He was known to be an expert on the alphabet.
 
 [00:16:28] Art Bell:  
 Okay.
 
 [00:16:29] Stan Tenen:  
-He's mentioned in the Talmud. He lived less than a century after the founder of Christianity, and that whole circle, so it's in the same period in the same cultural context. Actually, he is said to have gone, has done a special meditation. Now, first, let's ask ourselves: where would a Orthodox rabbi find a meditation that they would dare to do? Yes. Obviously, only looking into traditional texts, they weren't going to do something they made up themselves. There's a lot of teachings that you shouldn't do that.
+He's mentioned in the Talmud. He lived less than a century after the founder of Christianity, and that whole circle, so it's in the same period in the same cultural context. Actually, he is said to have gone, has done a special meditation. Now, first, let's ask ourselves: where would an Orthodox rabbi find a meditation that they would dare to do? Yes. Obviously, only looking into traditional texts, they weren't going to do something they made up themselves. There's a lot of teachings that you shouldn't do that.
 
 [00:17:00] Art Bell:  
 You bet.
@@ -137,7 +137,7 @@ Well, but it would be you would imagine no matter how shocking it would be confi
 Well, I don't know all of the story and all of the details.
 
 [00:20:08] Art Bell:  
-We'll pick up on this after the bottom of the hour. We're at the bottom of the hour. We've got a break here. Networks have to do that. Stand by. Stan Tenen is my guest. We're talking Bible codes. We'll be right back.
+We'll pick up on this after the bottom of the hour. We're at the bottom of the hour. We've got a break here. Networks have to do that. Stand by, Stan. Stand by, Stan. Stan Tenen is my guest. We're talking Bible codes. We'll be right back.
 
 [00:21:48] Art Bell:  
 I wonder if you can understand the profound nature of what we're talking about. I wonder how many of you remember interviews done long, long ago now with many very famous prophets. I wonder if any of you recall that, for example, Gordon Michael Scallion, with regard to his prophecy, claimed that prior to acquiring the power that he got, he saw an array of geometric patterns. Do any of you recall that? If not, know it now. One of the great prophets, I believe, modern day, is Gordon Michael Scallion, and he told his story, weaved his tale, as for you, Stan, very powerfully. And one of the things he said with regard to the condition that allowed him to acquire his prophecy was the vision of geometric patterns that appeared to him, and then he began to acquire the power. What Stan Tenen is talking about is geometric patterns as well, leading to a state that one can reach called Pardes meditation. We'll talk more about that in a moment. If it seems confusing to you, stick with this, and we'll try and make it clear. It's finally all clearing up for me. Back now to Stan Tenen. Stan, hi. As you heard me mention on the air, one of the guys that I consider to be the real McCoy is Gordon Michael Scallion. And prior to his acquire, he used to describe his ability to do prophecy as seeing three TV screens. It was just the analogy he used so that the audience could understand it. One would be brighter and colorful, and the other two faded and less likely, indicating there is nothing locked in stone. But the most likely prophecy was the brightest picture that he would see. But before he acquired this ability to prophesy, he had an experience where he just about died, and he was in the hospital and saw this array, this incredible array of geometric patterns. That's exactly what he said, and it sort of resonated when you talked about geometric patterns leading to this. Was it Pardes meditation? Paradise. It's paradise. The words are paradise. I'm sorry. Okay, paradise. Say
@@ -209,7 +209,7 @@ Well, I did. In fact, what I did is I'm a technically minded person. I attempted
 Yeah, your BS is in physics.
 
 [00:31:05] Stan Tenen:  
-Yeah, it's just a BS. I've done a little extra work, but it's only a Bachelor of Science. I'm not. I'm not a PhD. I'm you know genius in physics either. What I attempted to do was make a kind of graph paper that would enable me to more easily draw the Hebrew letters. And I found that what I ended up drawing was a series of circles. And when I looked at this circle pattern and stared at it and meditated on it did kind of elicit this same feeling that I've had before. And I still have the pattern. We actually published it in our journal a number of years ago. The circle pattern. It was just, well, What it did is it basically was designed to confuse the eye, so you couldn't gain a sense of perspective.
+Yeah, it's just a BS. I've done a little extra work, but it's only a Bachelor of Science. I'm not. I'm not a PhD. I'm you know genius in physics either. What I attempted to do was make a kind of graph paper that would enable me to more easily draw the Hebrew letters. And I found that what I ended up drawing was a series of circles. And when I looked at this circle pattern and stared at it and meditated on it, it did kind of elicit the same feeling that I've had before. And I still have the pattern. We actually published it in our journal a number of years ago. The circle pattern. It was just, well, What it did is it basically was designed to confuse the eye, so you couldn't gain a sense of perspective.
 
 [00:31:50] Art Bell:  
 May I stop you and present you with something that I would like you to consider, Stan? I had a guest on named Doug Ruby. Doug Ruby has deciphered crop circles. Now this is not going to be as outlandish as you might imagine. If you draw a circle, and then you draw a half circle above it, or a and then a half circle below it. Now that's what you've got. You've got a circle, and you've got a half. How do I describe this? Hemisphere. Yeah, a half hemisphere. Another half. You have nothing. But if you take that and you spin it, what you then have is two complete circles. As you achieve rotation, as you begin to rotate this, suddenly you have in the spinning two complete circles, discernible to the eye. And what Mr. Ruby discovered, he's an airline pilot, by the way, is he discovered that if you take crop circles and put them on paper and go through an elaborate business and end up spinning them, they suddenly make all the sense in the world, and isn't it a little bit like the way you have approached the Bible? In other words, these are patterns as well, and they're not understood until you do the right thing with them.
@@ -344,7 +344,7 @@ Okay, well that's a careless person in any context. That's not just here. But if
 Yes, you can.
 
 [00:56:40] Stan Tenen:  
-And in fact, we are suffering. One of the reasons we haven't done the animation so far is because we haven't gotten the funding. And one of the reasons our funding dried up was because a plagiarist took this work and made believe he was us, and still doing it. So you know, you can't win with that. You have to you just have to go forward.
+And in fact, we are suffering. One of the reasons we haven't done the animation so far is because we haven't gotten any funding. And one of the reasons our funding dried up was because a plagiarist took this work and made believe he was us, and still doing it. So you know, you can't win with that. You have to you just have to go forward.
 
 [00:56:58] Art Bell:  
 I can imagine though that with computer 3D graphics, you could take the letters, you could form the shapes, show how they are formed.
@@ -380,7 +380,7 @@ Well, I guess it depends on how practiced you are. There are several really good
 All right. What I want to do when we come back, Stan, is ask you about NDEs, the near-death experience, and what you think that is. I have interviewed many, many, many people. And frankly, what a lot like what you said you went through when you got near or into the Pardes experience. We'll be back.
 
 [01:02:37] Art Bell:  
-Are you grasping this? The original Aramaic text of the Bible, Coding within it, coding not complicated, but simple actually, designed to allow you to experience what is written in the Bible, or to experience, if you will, paradise or creation, to actually understand and become involved with process as it was or is designed to be. Are you grasping this? We'll get back to my guest Stan Tenen in a moment. Back now to Stan Tenen. Stan, you're back on the air. All right.
+Are you grasping this? The original Aramaic text of the Bible, Coding within it, coding not complicated, but simple actually, designed to allow you to experience what is written in the Bible, or to experience, if you will, paradise or creation, to actually understand and become involved with the process as it was or is designed to be. Are you grasping this? We'll get back to my guest Stan Tenen in a moment. Back now to Stan Tenen. Stan, you're back on the air. All right.
 
 [01:03:27] Stan Tenen:  
 Can I make a couple of comments on what we left off with?
@@ -389,13 +389,13 @@ Can I make a couple of comments on what we left off with?
 You may.
 
 [01:03:35] Stan Tenen:  
-You are mentioning near death experiences.
+You were mentioning near death experiences.
 
 [01:03:37] Art Bell:  
 Yes, near death, and I want to interject one other aspect or question, and that has to do with soul travel. I've interviewed a bunch of people about soul travel, and the traveling with your soul seems very close to the NDE experience. Both of which seem very close to your Pardes experience.
 
 [01:03:59] Stan Tenen:  
-They're very insightful. There are definite connections. Let me be clear with the audience, though. This is my understanding is a work in progress. I don't really have all the answers. I haven't experienced much revelation, and I'm speaking as a researcher. And some of what I'm saying is accomplished fact. We have been able to show that the coded patterns in the Hebrew Bible lead to the construction of the alphabet, for instance. But we haven't been able to. No one I know has done these meditations. I've been studying this for nearly 30 years. The sages of the Talmud were elderly, learned persons who were pious all their lives before they had access to these levels. So one of the real questions, which you mentioned earlier, is safety here. What's the difference between a haphazard approach and a safe approach?
+You're very insightful. There are definite connections. Let me be clear with the audience, though. This is my understanding is a work in progress. I don't really have all the answers. I haven't experienced much revelation, and I'm speaking as a researcher. And some of what I'm saying is accomplished fact. We have been able to show that the coded patterns in the Hebrew Bible lead to the construction of the alphabet, for instance. But we haven't been able to. No one I know has done these meditations. I've been studying this for nearly 30 years. The sages of the Talmud were elderly, learned persons who were pious all their lives before they had access to these levels. So one of the real questions, which you mentioned earlier, is safety here. What's the difference between a haphazard approach and a safe approach?
 
 [01:04:51] Art Bell:  
 I don't know, and I'll tell you this: I would not begin to try it, Stan. I wouldn't begin to try it. I'm nowhere near that fire.
@@ -437,7 +437,7 @@ I think that it would be arrogant of me to say that there's any soul that's perm
 No, I hate to say this, Stan, but I think that if every American were to suddenly have this experience, 90% of us would be lost in the nether world and utter vegetables when we came back.
 
 [01:11:39] Stan Tenen:  
-That's the Pardes. That's why the story of Rabbi Akiva and his three companions is to tell us what happens if we think we're ready, we're not quite ready.
+That's the Pardes. That's why the story of Rabbi Akiva and his three companions is to tell us what happens if we think we're ready, but we're not quite ready.
 
 [01:11:48] Art Bell:  
 Exactly. But
@@ -449,7 +449,7 @@ I'm not going to judge other people on that. I know people that I would never ha
 Well, okay, ready or not, I still have to say again: if you were actually able to produce a videotape with the geometric patterns, you might be producing something extremely dangerous for somebody to view. And even somebody who is not ready might view it and sitting there in some level of concentration on these geometric patterns, they might slip into a place they can't come back from.
 
 [01:12:36] Stan Tenen:  
-Well, you're both right, but I think you're making an assumption you don't have to make.
+Well, you're both right, but I think you're making a presumption you don't have to make.
 
 [01:12:41] Art Bell:  
 I'm just making a guess.
@@ -539,13 +539,13 @@ But I don't know any saints. I'm not going to be a saint. But I do know I would 
 Yes.
 
 [01:21:18] Stan Tenen:  
-To the extent I'm aware of those possibilities, and I would also like the people I know to be able to grow and improve and enjoy their lives better. I mean, grow and improve doesn't mean that he ends up with the most toys. Wins. Sure. It means that we all can share an enjoyable and fulfilling life together.
+To the extent I'm aware of those possibilities, and I would also like the people I know to be able to grow and improve and enjoy their lives better. I mean, grow and improve doesn't mean that he who ends up with the most toys wins. Sure. It means that we all can share an enjoyable and fulfilling life together.
 
 [01:21:34] Art Bell:  
 So again, encapsulated, those who have had NDEs or have experienced soul travel or some other form of meditation that gives them great insight or abilities, even abilities they come out of it able to prophesize or whatever, are in effect stumbling into it, bumbling into it. And what you have is you have discovered a woven ability to actually enter this state at will through codes in the Bible. That sums it up.
 
 [01:22:07] Stan Tenen:  
-Yeah, basically this is the time-proven path that the great sages of the Western world have recommended. It's this path that that all of our great leaders looked into and attempted to tread on, and of this is that that it's a tested formula. It's not somebody's Rube Goldberg machine, which may or may not work.
+Yeah, basically this is the time-proven path that the great sages of the Western world have recommended. It's this path that that all of our great leaders looked into and attempted to tread on, and so the benefit of this is that that it's a tested formula. It's not somebody's Rube Goldberg machine, which may or may not work.
 
 [01:22:28] Art Bell:  
 All right,
@@ -584,7 +584,7 @@ Some of them are speculative and people shouldn't believe me, and others that I 
 Maybe it does.
 
 [01:27:51] Stan Tenen:  
-All right. You were going to go to the pyramids. Yeah, I give a little context here.
+All right. You were going to go to the pyramids. Can I give a little context here?
 
 [01:27:57] Art Bell:  
 Sure. I just want to say one thing before you open up, and that is, for years and years, Stan, I have felt drawn to Giza, drawn to the pyramids, and come hell or high water, I'm going in October. I, as a matter of fact, I had a choice of many, many tours that I could go on this year, and I scratched them all out and said, I want to go to Egypt and I want to see the pyramids, and I desperately do, and I'm going to, one way or the other. I'm in October. I'm going, and there's something about the pyramids. I can't put my finger on it. I'm just a layman, but I know there's something there. There's something that relates. I've had discussions with many people about the pyramids.
@@ -599,7 +599,7 @@ So you tell me.
 Maybe we'll do it tonight.
 
 [01:28:45] Art Bell:  
-Yeah, maybe we'll do it. It says the Great Pyramid has been called the Bible in stone. This something you sent me. So set it up.
+Yeah, maybe we'll do it. It says the Great Pyramid has been called the Bible in stone. This is something you sent me. So set it up.
 
 [01:28:54] Stan Tenen:  
 Well, first let's back up a little and give a little context here. We were talking before about safe and dangerous and all of that.
@@ -707,7 +707,7 @@ Yeah, I.
 I've heard this story before, by the way, so I have reason to believe you here.
 
 [01:40:14] Art Bell:  
-You do. You've heard. Well, besides believing, I've never heard this one. This, I don't mean to be insulted, Stan. I've never heard it, and I had no reason to believe it, and I had high doubts.
+You do. You've heard. Well, besides believing, I've never heard this one. This, I don't need to be insulted, Stan. I've never heard it, and I had no reason to believe it, and I had high doubts about it.
 
 [01:40:23] Stan Tenen:  
 There was a report which was I heard a story. Now this is a story that there was an Egypt pyramid conference a number of years ago, I believe, down the Virginia Beach area, where one of the main speakers couldn't show at the last minute, and they had a substitute come in and give an off-the-cuff report, and that there was statements made to the effect that they had found chambers in the Great Pyramid that contained what I understood to be some form of sand, not limestone, that would be silicate, so it may be different. That was radioactive, and that the person reporting it didn't know if it was just mildly radioactive or very radioactive. If it was mildly radioactive, that's not so extraordinary. There are there is limestone that tends to be mildly radioactive. It's not serious or dangerous. It might be enough to make your watch light up.
@@ -749,7 +749,7 @@ One of the people in the room stomped out in the middle, muttering, "This is the
 That may well be.
 
 [01:46:56] Stan Tenen:  
-I'm not trying to criticize, defend, or promote the stories in the Bible, and the patterning that I'm talking about is not directly related to the stories that we all know and either love or hate, depending on how you feel about the Bible. I'm saying that as a scientist, I examined the document, and I found woven into it, and I use the word woven because I think the text actually was woven into it, patterns that I recognized, and I looked for an explanation for them, and the explanation I'm finding is is pretty far fetched. If you haven't looked into this for yourself, I obviously it's far fetched. If it weren't far fetched, we'd all know about it already, and it is something I don't think people should believe. I think they should check out what I'm saying. On our website, there's actually a statement of the relationship of the three Abrahamic covenants, Judaism, Christianity, and Islam, to something I call the car-passing trick, and the point I make is don't believe any of this unless you do the experiments for yourself, and these are not necessarily scary experiments any more than normal dreaming would be scary, or normal daydreaming or fantasizing would be scary. Obviously, people can do crazy things in any context, but there are simple things you can do to demonstrate for yourself whether or not there is a basis for what I'm saying. And while I haven't reached the heights of any of these things, I've done some of these simple experiments.
+I'm not trying to criticize, defend, or promote the stories in the Bible, and the patterning that I'm talking about is not directly related to the stories that we all know and either love or hate, depending on how you feel about the Bible. I'm saying that as a scientist, I examined the document, and I found woven into it, and I use the word woven because I think the text actually was woven, woven into it, patterns that I recognized, and I looked for an explanation for them, and the explanation I'm finding is is pretty far fetched. If you haven't looked into this for yourself, I obviously it's far fetched. If it weren't far fetched, we'd all know about it already, and it is something I don't think people should believe. I think they should check out what I'm saying. On our website, there's actually a statement of the relationship of the three Abrahamic covenants, Judaism, Christianity, and Islam, to something I call the car-passing trick, and the point I make is don't believe any of this unless you do the experiments for yourself, and these are not necessarily scary experiments any more than normal dreaming would be scary, or normal daydreaming or fantasizing would be scary. Obviously, people can do crazy things in any context, but there are simple things you can do to demonstrate for yourself whether or not there is a basis for what I'm saying. And while I haven't reached the heights of any of these things, I've done some of these simple experiments.
 
 [01:48:27] Art Bell:  
 All right, give us an example.
@@ -770,7 +770,7 @@ It's like looking for love.
 Yeah.
 
 [01:50:17] Art Bell:  
-You know, you look and you finally say, I'm destined to be single without a soul, made all my life, and then, boom! The minute you give up, there she is.
+You know, you look and you look and you look and you look and you finally say, "I'm destined to be single without a soulmate all my life." And then, boom! The minute you give up, there she is.
 
 [01:50:28] Stan Tenen:  
 It's also the principle of which anything is created in the world. Babies come into the world this way. First, we know, we see, we intellectualize, we see our partner at a distance, and we think, we decide we want a child, we fantasize about it. Then we have to live with our partner, and that's work and passion and compassion. We have to literally make love, and that making love process, which is core of the petite mort, the little death, is in fact a giving up. And then, when the child is ultimately born, we have to release that child into the world and let go of it, and so the creative process, even in that most elemental of human experiences, is the same. It's based on in this form of analysis. This isn't the only way you can analyze it, of course. These three three conditions that all have to be present. You have to know what you're doing. You have to work hard at it, and you have to let go of it. Now, I wrote up on the internet a little experiment you can do when you're driving along behind a guy that's driving too slowly, and there's no way to pass. And I describe in detail how you think about what you want, how you put in the appropriate effort, how you let go.
@@ -827,7 +827,7 @@ It's that kind of thing. And then when while you're doing this, you allow yourse
 Yes,
 
 [01:54:44] Stan Tenen:  
-You will notice if this works for you that something will come up and the obstacle will disappear. Either Farmer Brown will pull over, or the road will widen and it'll be a passing zone, or something will happen that enables you to safely get past the obstacle. Happens at the very moment you really let go of your trying to do this anyway. You've dropped your ego, and you'll know when it's going to work because you'll realize when you're faking it and you only think you dropped your ego and you still want to get past the guy. Damn it!
+You will notice if this works for you that something will come up and the obstacle will disappear. Either Farmer Brown will pull over, or the road will widen and it'll be a passing zone, or something will happen that enables you to safely get past the obstacle. It happens at the very moment you really let go of your trying to do this anyway. You've dropped your ego, and you'll know when it's going to work because you'll realize when you're faking it and you only think you dropped your ego and you still want to get past the guy. Damn it!
 
 [01:55:17] Art Bell:  
 Yeah.
@@ -947,7 +947,7 @@ Limestone, and if we examine limestone carefully, we discover something truly as
 Yes.
 
 [02:00:51] Stan Tenen:  
-The pyramid is made of limestone. Limestone predominantly calcium carbonate. The pyramid limestone is not that pure. The outer casing stones were much purer, but predominantly calcium carbonate. Calcium carbonate is a very interesting material. It's the most common mineral on the face of the earth after the silicates, after the granitic materials. All of the calcium carbonate on the surface of the planet-I believe this is true. Maybe our listeners will correct me-is the result of the dissolving and recrystallizing of invertebrate skeletons. This is bone that's been dissolved or crushed and compacted and crystallized, and so it's the ash of life. The pyramid, a calcium carbonate structure, sits on a limestone outcropping at Giza.
+The pyramid is made of limestone. Limestone is predominantly calcium carbonate. The pyramid limestone is not that pure. The outer casing stones were much purer, but predominantly calcium carbonate. Calcium carbonate is a very interesting material. It's the most common mineral on the face of the earth after the silicates, after the granitic materials. All of the calcium carbonate on the surface of the planet-I believe this is true. Maybe our listeners will correct me-is the result of the dissolving and recrystallizing of invertebrate skeletons. This is bone that's been dissolved or crushed and compacted and crystallized, and so it's the ash of life. The pyramid, a calcium carbonate structure, sits on a limestone outcropping at Giza.
 
 [02:01:42] Art Bell:  
 Believe that's right. Yes.
@@ -962,7 +962,7 @@ All right, Stan. When we come back, I would like to open the phone lines. There'
 The material being presented this morning is something that you apparently either get and understand, or reject and get angry at. That is what I'm concluding by reading what I'm getting from many of you out there. Back to Stan and your questions coming up. This should be very, very interesting. Very interesting. Back now to Stan Tenen, who has a B.S. in physics, and has been researching Bible codes, derived from ancient Aramaic, that produce geometric shapes that induce a condition which actually allows one to experience what is described in the Bible. Not to read it, not to have an understanding of what you read, but to actually experience it. That's what he is saying is contained in this woven tapestry of information in the coding of the Bible. And now we have begun to talk about the pyramids as well. And I'm going to open the phone lines, and so anything can happen. Stan, are you there?
 
 [02:06:36] Stan Tenen:  
-Right here.
+I'm here.
 
 [02:06:36] Art Bell:  
 All right, anything can happen once we open the phone line. So let's see what the audience has to say. All right, first time caller line, you're on the air with Stan Tenen. Good morning.
@@ -1061,7 +1061,7 @@ It's an idealization that you find when you use mathematical methods to compare 
 Absolutely makes sense. Wildcard line, you're on the air with Stan Tenen. Hi.
 
 [02:15:06] Caller 2:  
-Hi. I wanted to ask a couple questions. One was when you were talking about the identification with God being overwhelming, and this is what Carl Jung said, that an unmediated realization of God could be overwhelming people.
+Hi. I wanted to ask a couple questions. One was when you were talking about the identification with God being overwhelming, and this is what Carl Jung said, that an unmediated realization of God could be overwhelming to people.
 
 [02:15:35] Stan Tenen:  
 Yes, that appears to be true.
@@ -1070,7 +1070,7 @@ Yes, that appears to be true.
 And yes, this is kind of an empirical thing in the 20th century that he realized. And the other thing I wanted to ask you was, like, do you know if, or do you have any opinion about Whether the people who actually wrote the Bible had did this deliberately and encoded that message into the Bible, or it was something like a David John Oates reverse speech.
 
 [02:16:19] Art Bell:  
-All right. That's very good. I think we get it. In other words, was this an intentional encoding, or I don't know whether you know about Mr. Oates who does reverse speech, and it seems to be reverse speech is fascinating. You just play something backwards, and every few seconds there will appear this congruent sentence that appears to come from the unconscious, which either is always congruent with what's being said forward, but either reveals it to be a lie or the truth. So, did the people who write the Bible know what they were doing, or is this coding something that was probably not a conscious thing at the writing?
+All right, all right, all right. That's very good. I think we get it. In other words, was this an intentional encoding, or I don't know whether you know about Mr. Oates who does reverse speech, and it seems to be reverse speech is fascinating. You just play something backwards, and every few seconds there will appear this congruent sentence that appears to come from the unconscious, which either is always congruent with what's being said forward, but either reveals it to be a lie or the truth. So, did the people who write the Bible know what they were doing, or is this coding something that was probably not a conscious thing at the writing?
 
 [02:17:07] Stan Tenen:  
 Well, I don't know if there's a simple answer, but let me give you an analogy. Is the number pi written by our mathematicians, or is it intrinsic to be discovered in the world? Obviously, it's discovered. Yes. But it's also we choose the number system, we choose to do the calculations, and we choose to interpret them. My understanding of the experience of Moses is that because of his great humility, his ego dropped out, and he was able to experience a kind of unification of the conscious and the physical world, and that that unfurled through him in a way that he could express in Hebrew letters that represented the path of the feelings that he received and experienced. That what the sequence of letters in the Hebrew Bible represents is literally, as best can be recorded, the experience of Moses in detecting this pattern and in receiving it from, well, we can say God. You don't have to believe in God. Wherever it manifested from, we could come from nature, like pi does. You don't have to believe in God to discover pi. I prefer to believe the stories as we're given them, but that's my choice. I can't prove they really happened. I do know that honorable people wrote the stories, so I believe that they chose things to say that they believed to be literally true. But that's not really dependent on the experience that Moses had directly. Moses, I think, wrote down a sequence of Hebrew letters, which are pretty much analogous to the process a mathematician uses when they calculate and write down the sequence of digits in pi, that Moses was recording something intrinsic to the relationship between consciousness and physicality, and that's what the Bible, at the letter level, the sequence of Hebrew letters, actually represents. And you know, there's a possible proof or confirmation of this. If I'm right, then these Bible codes, which consist of these equal interval letter skip patterns, which I'm saying appear to mean that the text is woven of these patterns, and so that these equal skips are like looking at stripes on a Navajo rug.
@@ -1091,7 +1091,7 @@ Have you ever noticed that music has a lot of the same properties? Music is math
 I am here.
 
 [02:24:39] Art Bell:  
-All right. I promised people active phone lines, so we got to do it. East of the Rockies, you're on the air with Stan Tenen. Good morning.
+All right. I promised people active phone lines, so we've got to do it. East of the Rockies, you're on the air with Stan Tenen. Good morning.
 
 [02:24:45] Caller 3 (Janie):  
 Good morning. My name is Janie, and I live in Fort Myers, Florida.
@@ -1172,7 +1172,7 @@ It's not in the room.
 Okay. I was just going to make a slight. I guess it's probably a major comparison. Most religions, when people are trying to find God, they're either in prayer, or if they can't find God, then they're asking for God, so their hands are outstretched. So it's fairly symbolic that it would come back to the hands themselves. Yes. And with regards to the pyramid, it's probably something that God had created and left there as a testament, and the Egyptians in their evolution and everything else probably moved into it at some point in time. And they'll probably find at some point in time that there will probably be a connection between Moses and the Pharaohs, and something to do with the golden calf that might actually be hidden somewhere in the Great Pyramid itself.
 
 [02:30:04] Stan Tenen:  
-Well, I know people hold beliefs like that, and everyone really has a right to their beliefs and to work through them. I'm trying not to pay a lot of attention to traditional teachings in at the word level. I've been trying to do, spite of my personal beliefs, an analysis of the physics of what I see, and in the case of the Bible text, the sequences of letters. And so, I heard the story that you've just told us from others. I think that it's important that you work through what you believe to be true, but it's not something that I can focus on.
+Well, I know people hold beliefs like that, and everyone really has a right to their beliefs and to work through them. I'm trying not to pay a lot of attention to traditional teachings in at the word level. I've been trying to do, in spite of my personal beliefs, an analysis of the physics of what I see, and in the case of the Bible text, the sequences of letters. And so, I heard the story that you've just told us from others. I think that it's important that you work through what you believe to be true, but it's not something that I can focus on.
 
 [02:30:44] Caller 4 (Stephen):  
 Yeah.
@@ -1199,7 +1199,7 @@ Hi.
 Hi.
 
 [02:31:46] Caller 5 (Rebecca):  
-And Mr. Tenen, I just want to say that I deeply love you. Love what you're doing, and you may not consider yourself much of a saint, but I consider you a spiritual giant. You know, you're not a Pharisee, but let's face it, the Pharisees were the ones that crucified Christ. They missed it altogether. The question I have is, I've always had a deep desire in my heart, being a Christian, to get a pure translation of the Bible, and I've been told that as I've never quite trusted the translations that I'm reading, and I've been told that there's been changes made. Like this is like a crude example, but when it was originally written, it was written something like, "My stomach would praise the Lord," and when it was translated, it would be translated something like "My soul would praise the Lord." Or they change what was originally said. And I was wondering if your works are going to help to get back to the original translation of the Bible.
+And Mr. Tenen, I just want to say that I deeply, deeply love you, love what you're doing, and you may not consider yourself much of a saint, but I consider you a spiritual giant. You know, you're not a Pharisee, but let's face it, the Pharisees were the ones that crucified Christ. They missed it altogether. The question I have is, I've always had a deep desire in my heart, being a Christian, to get a pure translation of the Bible, and I've been told that as I've never quite trusted the translations that I'm reading, and I've been told that there's been changes made. Like this is like a crude example, but when it was originally written, it was written something like, "My stomach would praise the Lord," and when it was translated, it would be translated something like "My soul would praise the Lord." Or they change what was originally said. And I was wondering if your works are going to help to get back to the original translation of the Bible.
 
 [02:32:50] Stan Tenen:  
 Well, yes, actually, if these theories that we're working with check out, then one of the things we've discovered by taking an analytic, scientific approach is that we've actually found a way of rationally assigning meanings to each of the Hebrew letters.
@@ -1214,7 +1214,7 @@ And we've discovered that the meanings we found by this rational analytic proces
 Oh, that's beautiful.
 
 [02:33:41] Stan Tenen:  
-And that's also why Jews are taught. In my opinion, this isn't the rabbinic teaching. This is from my work. That's why I believe Jewish tradition teaches that you don't carry outside of the home on the Sabbath. You sit within yourself. You don't take outside and do work. And so, if you go to the letter level and read it letter by letter, you can get a more accurate sense of the meaning. In terms of translations of the Hebrew Bible, I think your best. To proceed would be to get as many different translations as you can find and do your own comparison.
+And that's also why Jews are taught. In my opinion, this isn't the rabbinic teaching. This is from my work. That's why I believe Jewish tradition teaches that you don't carry outside of the home on the Sabbath. You sit within yourself. You don't take outside and do work. And so, if you go to the letter level and read it letter by letter, you can get a more accurate sense of the meaning. In terms of translations of the Hebrew Bible, I think your best way to proceed would be to get as many different translations as you can find and do your own comparison.
 
 [02:34:16] Caller 5 (Rebecca):  
 Right.
@@ -1337,13 +1337,13 @@ Okay. Well, best and easiest way is if you can get up on the internet. We have a
 Right.
 
 [02:40:12] Stan Tenen:  
-And you can write to us for introductory information on our work, which is not about pyramids and is mostly about the alphabet and the text genesis.
+And you can write to us for introductory information on our work, which is not about pyramids and is mostly about the alphabet and the text of Genesis.
 
 [02:40:22] Art Bell:  
 Sure.
 
 [02:40:22] Stan Tenen:  
-But we'll send you introductory packet. We're Meru Foundation, M-E-R-U, P.O. Box 503, 503, and that's in Sharon, S-H-A-R-O-N, Sharon, Massachusetts. Massachusetts is M-A, and the zip is 02067.
+But we'll send you an introductory packet. We're Meru Foundation, M-E-R-U, P.O. Box 503, 503, and that's in Sharon, S-H-A-R-O-N, Sharon, Massachusetts. Massachusetts is M-A, and the zip is 02067.
 
 [02:40:44] Art Bell:  
 All right. Is there any phone number?

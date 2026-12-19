@@ -260,7 +260,7 @@ Great Bend, Kansas, yes sir.
 And that's KVGB, and that is 1590.
 
 [00:32:30] Art Bell:  
-That's a way to do it.
+That's the way to do it.
 
 [00:32:32] Caller 5 (Russell):  
 Uh huh. And I'd like to say a patriotic poem for tonight's show.
@@ -662,7 +662,10 @@ Oh, so you mean you're surprised to hear what he just said?
 Well, I'm just surprised that he thought about it at all because of his age.
 
 [00:54:53] Art Bell:  
-Well, doing what you guys do, how could you not think about it? Oh well, and listen, we got a break coming up, and then we'll start with EVP. We've got recordings coming up that, again, whether you consider them to be ghosts, the dearly departed or not so dearly departed, you know, we were glad to see him go. Whether you think it's that or whether you think it's some sort of evil entity, either way, it's pretty freaky stuff. So prepare yourself, tie down, buckle in, and after the break, we enter the world of EVP. Literally, into the night now we go with Brendan Cook and Barbara McBeath of GIS. All right, you two, here we go. What what leads it off tonight?
+Well, doing what you guys do, how could you not think about it? Oh well, and listen, we've got a break coming up, and then we'll start with EVP. We've got recordings coming up that, again, whether you consider them to be ghosts, the dearly departed or not so dearly departed, you know, we were glad to see him go. Whether you think it's that or whether you think it's some sort of evil entity, either way, it's pretty freaky stuff. So prepare yourself, tie down, buckle in, and after the break, we enter the world of EVP.
+
+[00:55:42] Art Bell:  
+Literally, into the night now we go with Brendan Cook and Barbara McBeath of GIS. All right, you two, here we go. What what leads it off tonight?
 
 [00:55:54] Brendan Cook:  
 All right. Well, we decided we'd start this off with a kid's voice.
@@ -704,7 +707,7 @@ A perfect circle. I wonder. Okay. Well, let's let's listen. Here it is, folks.
 Come and see Brendan if it if it makes a
 
 [00:57:14] Art Bell:  
-Yeah, you know, I hear it. Perfect circle. I I heard it right at the end. One more time. Listen very carefully, everybody. Somehow my brain didn't hear it until the very last play. It's replayed three times. The the EVP itself, in this case, obviously a child's voice, is replayed three times after the original sentence and response. So listen very very carefully. It does say perfect circle. I think.
+Yeah, you know, I hear it. Perfect circle. I I heard it right at the end. One more time. Listen very carefully, everybody. Somehow my brain didn't hear it until the very last play. It's replayed three times. The the EVP itself, in this case, obviously a child's voice, is replayed three times after the original sentence and response. So listen very very carefully. It does say a perfect circle, I think.
 
 [00:57:39] Barbara McBeath (recording):  
 Come and see Brendan. If it it makes a difference at the
@@ -1031,7 +1034,7 @@ Because I thought I had seen the light, and it turned out to be just a reflectio
 Ah, ah, well, that's good and honest. I this is this is such freaky stuff. I, I don't know. I, I, it makes me question the nature of, of death. It really, it really does. And I guess maybe it should make us all question the nature of death, huh?
 
 [01:10:11] Brendan Cook:  
-Well, I'm not sure how freaky it. It definitely is fascinating, though.
+Well, I'm not sure how freaky it is. It definitely is fascinating, though.
 
 [01:10:15] Art Bell:  
 No, I say freaky, not not in a freak show kind of way, just in a scary kind of way.
@@ -1163,13 +1166,19 @@ Any real thoughts on which it meant?
 No, not really.
 
 [01:17:26] Art Bell:  
-All right, let's see if I know. Wait a minute here. Let me let me get the right CD in here, or that's not going to work at all. When when we're doing these kinds of shows, I've got to end up shuffling CDs back and forth, folks. So sorry about that. Okay, here it comes now. All right, now say I'm not sure of that one. I'm not sure. I you're saying it says have them come back? Probably. Is that right?
+All right, let's see if I know. Wait a minute here. Let me let me get the right CD in here, or that's not going to work at all. When when we're doing these kinds of shows, I've got to end up shuffling CDs back and forth, folks. So sorry about that. Okay, here it comes now.
+
+[01:17:54] Art Bell:  
+All right, now, see, I'm not as sure of that one. I'm not as sure. I, you're saying it says have them come back? Probably. Is that right?
 
 [01:18:03] Barbara McBeath:  
 Yes.
 
 [01:18:04] Art Bell:  
-I can't make that one out. I'm being honest with you. As easy, let me try again. Okay, the one word I can get out of that clearly is "come back." I do get that at the end, but I can't tell about the first part. I bet you sit around the table arguing about this stuff. Excuse me, discussing what it is you just heard all the time, especially when you get something like this.
+I can't make that one out. I'm being honest with you. As easy, let me try again.
+
+[01:18:14] Art Bell:  
+Okay, the one word I can get out of that clearly is "come back." I do get that at the end, but I can't tell about the first part. I bet you sit around the table arguing about this stuff. Excuse me, discussing what it is you just heard all the time, especially when you get something like this.
 
 [01:18:33] Brendan Cook:  
 We do.
@@ -1421,7 +1430,7 @@ Well, it was right directly after that.
 Yeah, obviously. Yeah, yeah, yeah. All right, hold on, you two. We'll be right back. I'm going to check with Keith and see if he got what I sent him. This is one weird story coming out of a one weird story out of Montana, and we've got photographs to go with it too. So I'll see if Keith has received yet, is in the process of sending. This is live radio and internet interactive at its very best. We managed to get this up tonight. You've never seen anything quite like this, or maybe you'll be able to explain it quickly, easily, and we'll dispatch this as nothing. But right now, to me, it's as weird as what we're hearing tonight.
 
 [01:32:56] Art Bell:  
-Even cyberspace is kind of weird sometimes, isn't it? it? I mean, I've sent this to Keith ten, twelve times, and it just it disappears in the ether. Flat disappears. Really weird stuff. All right, now back to my guests, and back to more EVP. We've got a little more to go before we can get to phone calls because we've got pretty good list tonight. So number seventeen, I guess, is what's coming up next.
+Even cyberspace is kind of weird sometimes, isn't it? it? I mean, I've sent this to Keith ten, twelve times, and it just it disappears in the ether. Flat disappears. Really weird stuff. All right, now back to my guests, and back to more EVP. We've got a little more to go before we can get to phone calls because we've got a pretty good list tonight. So number seventeen, I guess, is what's coming up next.
 
 [01:33:23] Brendan Cook:  
 All right, this one, Art, was recorded in the warden's house of the prison.
@@ -1538,7 +1547,7 @@ Five recorders. I know that's interesting. And how frequently does an EVP show u
 Quite a lot of the time it does. The EVPs do record on all recorders. There are times, as we've mentioned, that they don't show up on a lot of them. They'll show up on one recorder, and then the other four won't have the same voice.
 
 [01:38:11] Art Bell:  
-Why is that weird?
+Boy, is that weird.
 
 [01:38:12] Brendan Cook:  
 It is. It's almost a phenomena inside of phenomena.
@@ -1685,7 +1694,7 @@ All right, let's let's rush now because I want to get a segment in a phone call.
 This one was quite unusual. I recorded this. You will hear me say, "Will you talk with us?" And you'll hear this yoo-hoo. Brendan also heard this on his real time, but he did not record it on his real time player.
 
 [01:45:20] Art Bell:  
-Oh no, that's weird.
+Oh, now that's weird.
 
 [01:45:21] Brendan Cook:  
 It is.
@@ -2099,7 +2108,7 @@ It is.
 Yes, it is.
 
 [02:02:33] Brendan Cook:  
-The reason it's just so clear and loud. Okay. But then again, that goes back to what we were saying that even though they're loud, they're not so easy to discern what's being said.
+The reason is it's just so clear and loud. Okay. But then again, that goes back to what we were saying that even though they're loud, they're not so easy to discern what's being said.
 
 [02:02:43] Art Bell:  
 Yeah. Let's all listen again, number sixteen. And actually, number sixteen, they think, and I thought too, was very clear, and I thought it said out by the south side. Listen.
