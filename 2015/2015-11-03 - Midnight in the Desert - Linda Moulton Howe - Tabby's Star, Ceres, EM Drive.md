@@ -27,7 +27,7 @@ Yeah, I've got a Roswell phone line. I, you know, it was one of those things. Wh
 Yeah.
 
 [00:07:17] Art Bell:  
-Have a Roswell.
+Have a Roswell phone.
 
 [00:07:18] Linda Moulton Howe:  
 Add a little magic to our connection.
