@@ -2081,7 +2081,13 @@ Everybody else is wrong, but the other guy.
 Well, yeah, but I mean, like with the with Armageddon and stuff coming, and it seems like you know, this pope and that pope, where like the Roman Catholic Church played a major role in the whole ordeal.
 
 [01:59:37] Art Bell:  
-Well, how many major churches that you know of, caller? Well, wait a minute. Let me finish the question. Okay. How many major churches, like something the size of the Catholic Church, or the Buddhists, or the what you name it, believe that their own church is surrounded with evil? That the center of their own church, in this case the Vatican, is surrounded with evil. How many other major religions do you believe?
+Well, how many major churches that you know of, caller? Well, wait a minute. Let me finish the question.
+
+[01:59:42] Caller 6 (Mike):  
+Okay.
+
+[01:59:42] Art Bell:  
+How many major churches, like something the size of the Catholic Church, or the Buddhists, or the what you name it, believe that their own church is surrounded with evil? That the center of their own church, in this case the Vatican, is surrounded with evil. How many other major religions do you believe?
 
 [02:00:05] Caller 6 (Mike):  
 Point well taken.

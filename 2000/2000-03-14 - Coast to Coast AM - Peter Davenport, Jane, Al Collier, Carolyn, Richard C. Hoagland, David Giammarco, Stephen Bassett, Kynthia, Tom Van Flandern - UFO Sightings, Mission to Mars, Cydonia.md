@@ -149,7 +149,13 @@ Well, she has a predilection and an interest in this, and she has spent a lot of
 Yep.
 
 [00:09:39] Richard C. Hoagland:  
-And furthermore, what she described is very consistent with aerodynamic behavior. Remember how she talked about the sparks going over the dome? Oh yes. Well, if for some reason this thing was emitting some kind of luminescent particles, then the flow patterns as she described would be exactly what you'd expect.
+And furthermore, what she described is very consistent with aerodynamic behavior. Remember how she talked about the sparks going over the dome?
+
+[00:09:47] Art Bell:  
+Oh yes.
+
+[00:09:47] Richard C. Hoagland:  
+Well, if for some reason this thing was emitting some kind of luminescent particles, then the flow patterns as she described would be exactly what you'd expect.
 
 [00:09:57] Art Bell:  
 Well, somebody came out and dug up something and took it away, and we've got photographs of the area.
@@ -1016,7 +1022,13 @@ He left himself open. McCain may or may not have strong views on this. I think h
 Okay, Stephen, we're about out of time here. Do you want to direct the audience towards some sort of effort to do
 
 [01:27:25] Stephen Bassett:  
-All this? Well, all of these types of fax is Dick is conveniently made available on his website. They can go there get that information. The other thing I want to mention tonight: this is breaking news, and this is important. Yes, in Missouri, the ballot initiative language is now virtually approved by the Secretary of State. What that means is that there's seven weeks to gather 75,000 signatures, which will ensure that that call for congressional hearings actually goes on the November election ballot and make history. Your listeners out there, particularly those in Saint in the Missouri, or those capable of going to Saint Missouri, who are willing to volunteer because there'll be no paid signature gatherers. This is all grassroots. Willing to go to Missouri or in Missouri and are prepared to collect signatures, need to act right now. They have got to call Bruce Whitteman, the director of this effort in Missouri, at this number and say, I want to collect these signatures. Here's my address. Here's my phone. The number is 1-800-489-4836. All right, which, 4-UFO. So that's 489-4UFO, 800-489-4836, and we're going to need about five hundred people, collect about two hundred signatures in about seven weeks. I think that they'll have a lot, not much trouble. I think people will be more than happy to sign this. The movie is going to be playing throughout all of Missouri during this, raising a lot of interest, and they can make history. But they can't think about it. They got to get out there and they got to call now and get going.
+All this? Well, all of these types of fax is Dick is conveniently made available on his website. They can go there get that information. The other thing I want to mention tonight: this is breaking news, and this is important.
+
+[01:27:36] Art Bell:  
+Yes.
+
+[01:27:37] Stephen Bassett:  
+In Missouri, the ballot initiative language is now virtually approved by the Secretary of State. What that means is that there's seven weeks to gather 75,000 signatures, which will ensure that that call for congressional hearings actually goes on the November election ballot and make history. Your listeners out there, particularly those in Saint in the Missouri, or those capable of going to Saint Missouri, who are willing to volunteer because there'll be no paid signature gatherers. This is all grassroots. Willing to go to Missouri or in Missouri and are prepared to collect signatures, need to act right now. They have got to call Bruce Whitteman, the director of this effort in Missouri, at this number and say, I want to collect these signatures. Here's my address. Here's my phone. The number is 1-800-489-4836. All right, which, 4-UFO. So that's 489-4UFO, 800-489-4836, and we're going to need about five hundred people, collect about two hundred signatures in about seven weeks. I think that they'll have a lot, not much trouble. I think people will be more than happy to sign this. The movie is going to be playing throughout all of Missouri during this, raising a lot of interest, and they can make history. But they can't think about it. They got to get out there and they got to call now and get going.
 
 [01:28:57] Art Bell:  
 All right. Well, let's get them going. Stephen, as always, thank you for coming on the program and sort of giving us the political side of this. And it's a big one too.

@@ -2045,10 +2045,10 @@ Yeah, well, they wore silver suits, and they lined up alongside of me. Five of t
 I think you mean Dannion, Dannion Brinkley.
 
 [02:13:06] Caller 11 (Dina):  
-Yeah. And then a woman stuck her head out of this ball of light. Oh, jeez, they did it to her, too. Whitley, you know, I wonder about all these stories of light beings and all these stories of ETs, and I think it's all mixed up together. I keep coming back to that.
+Yeah. And then a woman stuck her head out of this ball of light. Oh, jeez, they did it to her, too. Whitley, you know, I wonder about all these stories of light beings and all these stories of ETs, and I think it's all mixed up together.
 
-[02:13:26] Whitley Strieber:  
-You know, I don't believe in ETs really. I think that this is something, in a way, bigger than that. You know that maybe there are people who are in some way connected more with other planets than this one, but that the primary meaning of it is not like scientists who have come from another planet, who are studying us, that the primary meaning of it is something that's that we haven't really grasped yet. That's kind of beyond our knowledge in a way, and that they also, as are we, beyond our own knowledge, because we have lost, we've dropped the thread, we've lost the history of mankind. We don't know who we are or where we came from.
+[02:13:24] Whitley Strieber:  
+I keep coming back to that. You know, I don't believe in ETs really. I think that this is something, in a way, bigger than that. You know that maybe there are people who are in some way connected more with other planets than this one, but that the primary meaning of it is not like scientists who have come from another planet, who are studying us, that the primary meaning of it is something that's that we haven't really grasped yet. That's kind of beyond our knowledge in a way, and that they also, as are we, beyond our own knowledge, because we have lost, we've dropped the thread, we've lost the history of mankind. We don't know who we are or where we came from.
 
 [02:14:14] Art Bell:  
 I think that's right.

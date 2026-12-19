@@ -1260,7 +1260,25 @@ Right? But I have seen examples where it's been demonic and where it's been from
 Himself.
 
 [02:11:36] Art Bell:  
-I understand. West of the Rockies, you're on the air with Dr. Hugh Ross and Dr. Fuz Rana. Hi. Hello. Hello. Yes, hi. You're on the air.
+I understand. West of the Rockies, you're on the air with Dr. Hugh Ross and Dr. Fuz Rana.
+
+[02:11:40] Caller 7 (Jeff):  
+Hi.
+
+[02:11:41] Art Bell:  
+Hello.
+
+[02:11:42] Caller 7 (Jeff):  
+Hello.
+
+[02:11:42] Art Bell:  
+Yes.
+
+[02:11:42] Caller 7 (Jeff):  
+Hi.
+
+[02:11:43] Art Bell:  
+You're on the air.
 
 [02:11:43] Caller 7 (Jeff):  
 Oh, okay. I'm sorry I didn't realize that I was on. I'm in. I'm Jeff calling from Anchorage.

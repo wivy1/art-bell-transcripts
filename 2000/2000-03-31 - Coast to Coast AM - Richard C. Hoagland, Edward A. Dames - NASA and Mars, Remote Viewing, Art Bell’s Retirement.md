@@ -865,7 +865,13 @@ Yeah, we don't know. This one, we don't, we really don't know. And anyway, it's 
 Please.
 
 [01:57:32] Ed Dames:  
-I like you are very interested in UFOs and the idea of extraterrestrials. Sure. Swann and I go way back in terms of this arena. You know, long, long before there was a PSI TECH, you know, Swann, and Ed Dames were looking at the UFO problem. Well, lately, what I've decided to do was to look at the idea of extraterrestrial intelligence artifacts on planet Earth, because artifacts don't move around like things in the sky. You can go to them, and it would be a reasonable person would say that wasn't made here, and then maybe deduce some things about intelligence that left it behind, right? Reasonable, yes. I pursued that as a project, but I got a few surprises when I did that because take me long to realize that I was on to something, and I began to sketch this something. And this something was not a an artificial object. It was a valley, very big, broad valley. But when you go in remote viewing, the search terms are literal: extraterrestrial artifacts, present time. And I'm sketching a valley in response to that that particular search term. The valley happens to be the Great Rift Valley in Africa. The center of mass of my sketches was Tanzania, and that it was just the valley itself. So I did some more work. And to make a long story short, we don't have a lot of time. Do you know what the artifact is? This great extraterrestrial artifact.
+I like you are very interested in UFOs and the idea of extraterrestrials. Sure. Swann and I go way back in terms of this arena. You know, long, long before there was a PSI TECH, you know, Swann, and Ed Dames were looking at the UFO problem. Well, lately, what I've decided to do was to look at the idea of extraterrestrial intelligence artifacts on planet Earth, because artifacts don't move around like things in the sky. You can go to them, and it would be a reasonable person would say that wasn't made here, and then maybe deduce some things about intelligence that left it behind, right?
+
+[01:58:22] Art Bell:  
+Reasonable, yes.
+
+[01:58:23] Ed Dames:  
+I pursued that as a project, but I got a few surprises when I did that because take me long to realize that I was on to something, and I began to sketch this something. And this something was not a an artificial object. It was a valley, very big, broad valley. But when you go in remote viewing, the search terms are literal: extraterrestrial artifacts, present time. And I'm sketching a valley in response to that that particular search term. The valley happens to be the Great Rift Valley in Africa. The center of mass of my sketches was Tanzania, and that it was just the valley itself. So I did some more work. And to make a long story short, we don't have a lot of time. Do you know what the artifact is? This great extraterrestrial artifact.
 
 [01:59:26] Art Bell:  
 No.
@@ -958,7 +964,13 @@ I think that there is a hell. I think there's a heaven. I think that heaven and 
 And heaven is a prepared place.
 
 [02:10:49] Art Bell:  
-Sometimes, some sometimes you have one foot in hell and the other on a banana. Okay, on a banana. Just hope we don't slip. Okay, all right. Thank you, thank you, sir, and take care. Wildcard line, you're on the air with Major Ed Dames.
+Sometimes, some sometimes you have one foot in hell and the other on a banana. Okay, on a banana. Just hope we don't slip. Okay, all right.
+
+[02:10:59] Caller 1:  
+Thank you.
+
+[02:10:59] Art Bell:  
+Thank you, sir, and take care. Wildcard line, you're on the air with Major Ed Dames.
 
 [02:11:03] Caller 2:  
 Hi, how you doing?
@@ -1093,7 +1105,13 @@ Oh, okay. And I wanted to ask you also if you had any information or comment on,
 Nope, I don't have any knowledge of that. And as far as I'm concerned, it's apocryphal.
 
 [02:19:55] Art Bell:  
-And not going to happen. Right. So California's safe.
+And not going to happen.
+
+[02:19:56] Ed Dames:  
+Right.
+
+[02:19:57] Art Bell:  
+So California's safe.
 
 [02:19:58] Ed Dames:  
 I didn't say that. California is not necessarily. I just didn't say it would be submarine.

@@ -1202,7 +1202,13 @@ Okay, there are going to be a lot of people. You're going to get a lot of feedba
 I call them clients.
 
 [01:53:48] Art Bell:  
-Clients. Yes. Yes. You do that.
+Clients?
+
+[01:53:49] R. Leo Sprinkle:  
+Yes.
+
+[01:53:49] Art Bell:  
+Yes. Yes. You do that.
 
 [01:53:50] R. Leo Sprinkle:  
 Yes, I do. It's a limited private practice, but sometimes people will come from other states and spend a day or so, and we'll go through ET encounters or past lives or both, depending upon their interests, and some people find very helpful. Other people are interested in past life readings, and I do that long distance or or a sitting session and get information that I don't know whether it's knowledge or not. I don't know whether it's true or not, but many people say that the information is helpful in getting a kind of a sketch of their plans and their activities in this lifetime and the spiritual journey that they're on.
@@ -1303,7 +1309,13 @@ And about God. Oh,
 By the way, tomorrow night you're going to want to be here because tomorrow night I'm going to have a very, very, very, very interesting lady on who worked with the late Father Malachi Martin. Oh. Oh yes, and she's Kathleen Keating, and she's written a book called A Final Warning, The Final Warning. And it's all about the kind of stuff that Malachi talked about. Should be a really interesting program.
 
 [02:04:36] Caller 7 (Rob):  
-Yeah, he's a wonderful man. He's done a lot. Yes. Yeah, it's too bad. Yeah, God, where was I? The UFO thing-it's-it's-it's-it's amazing. The thing is, if you're familiar, Japan-the Japanese seem to really like the UFO phenomenon. They do. And here in America, they're scared of it. It's funny. In Japan, they embrace it. Here, we're terrified by
+Yeah, he's a wonderful man. He's done a lot.
+
+[02:04:39] Art Bell:  
+Yes.
+
+[02:04:39] Caller 7 (Rob):  
+Yeah, it's too bad. Yeah, God, where was I? The UFO thing-it's-it's-it's-it's amazing. The thing is, if you're familiar, Japan-the Japanese seem to really like the UFO phenomenon. They do. And here in America, they're scared of it. It's funny. In Japan, they embrace it. Here, we're terrified by
 
 [02:05:01] Art Bell:  
 It. Oh, look-the Japanese embrace it so much that they have sent film crews over here, bugging the hell out of me. I don't know how many times they go after the stories, whereas our press-you know-if UFO gets in a gets in the shot, they try and turn the camera.
@@ -1773,7 +1785,11 @@ When you're able to send it. Please do send it to me. There is something about t
 [02:25:05] Caller 17:  
 Hi, Art.
 
-Hello. I got a question for you.
+[02:25:07] Art Bell:  
+Hello?
+
+[02:25:07] Caller 17:  
+I got a question for you.
 
 [02:25:09] Art Bell:  
 All right.

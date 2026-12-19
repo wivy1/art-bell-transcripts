@@ -343,7 +343,13 @@ In Texas, the pilots who saw the triangle in Texas. You know the big 747 drivers
 No, we did. We didn't actually interview those.
 
 [00:37:09] Art Bell:  
-You didn't interview them. No. Well, that was another really very important case. I mean, trained observers who were just absolutely blown away, and I hear phones going like crazy in the background.
+You didn't interview them.
+
+[00:37:10] Colm Kelleher:  
+No.
+
+[00:37:11] Art Bell:  
+Well, that was another really very important case. I mean, trained observers who were just absolutely blown away, and I hear phones going like crazy in the background.
 
 [00:37:24] Colm Kelleher:  
 Well, that's that's the 24-hour hotline going.
@@ -888,7 +894,13 @@ You know, what really kicks me off about you is that you sound so logical, and t
 When
 
 [01:20:09] Art Bell:  
-You know, I just got a fax from somebody named Brian in Fort Wayne, Indiana, and you know what he says here? He says, "Art, I can't believe you've got this guy on your show again. He's so full of crap. Sorry, but there's just too much proof of God's existence." So I called Brian up and said, "You want a shot at him?" And Brian said, "Oh no, I need a lot of time to prepare. I can't do that." Ryan, where's your faith? Your study, your belief. Why do you need to prepare? I don't understand. The reason I bring him back is because what he says is so damn logical that I don't know if you're not challenged by it, then you're just you're not thinking. And I would think anybody who would want to be secure in their faith would consider something like you're hearing tonight. At the very least, consider what you're hearing tonight, and then reject it on equally solid grounds. At the very least, Brian, I am disappointed in you. Oh, hey, Brian in Fort Wayne, if you're sitting out there seething and have changed your mind, send me a fax. In the meantime, a doctor in Denver, Colorado, has done what Brian has not in facts, and so Matthew, I have a question for you posed by this doctor. Okay, you ready for a big one? Do you believe in the color red?
+You know, I just got a fax from somebody named Brian in Fort Wayne, Indiana, and you know what he says here? He says, "Art, I can't believe you've got this guy on your show again. He's so full of crap. Sorry, but there's just too much proof of God's existence." So I called Brian up and said, "You want a shot at him?" And Brian said, "Oh no, I need a lot of time to prepare. I can't do that." Ryan, where's your faith? Your study, your belief. Why do you need to prepare? I don't understand. The reason I bring him back is because what he says is so damn logical that I don't know if you're not challenged by it, then you're just you're not thinking. And I would think anybody who would want to be secure in their faith would consider something like you're hearing tonight. At the very least, consider what you're hearing tonight, and then reject it on equally solid grounds. At the very least, Brian, I am disappointed in you. Oh, hey, Brian in Fort Wayne, if you're sitting out there seething and have changed your mind, send me a fax. In the meantime, a doctor in Denver, Colorado, has done what Brian has not in facts, and so Matthew, I have a question for you posed by this doctor.
+
+[01:21:51] Matthew Alper:  
+Okay.
+
+[01:21:52] Art Bell:  
+You ready for a big one? Do you believe in the color red?
 
 [01:21:59] Matthew Alper:  
 Do I believe in the color red? Yes,

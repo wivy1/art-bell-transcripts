@@ -416,7 +416,13 @@ And even then.
 And even then, right? So it's obvious that the Department of Defense, unless they're going an extra mile, is going to provide me with any information. But I was thinking maybe at least you know somebody reported that they saw the object to the DOD.
 
 [00:30:47] Art Bell:  
-Well, they took you down the Green Mile, is what they did. Right now, I'm telling you, Peter. Damn it, appeal.
+Well, they took you down the Green Mile, is what they did.
+
+[00:30:50] Peter Gersten:  
+Right.
+
+[00:30:50] Art Bell:  
+Now, I'm telling you, Peter. Damn it, appeal.
 
 [00:30:55] Peter Gersten:  
 Well, the appeal takes money and it takes time, and there's different priorities now. And in order for me to file an appeal and follow through with it, and that's definite argument in California, then it takes support. And unless my membership and your listeners are behind that, there's really no reason to appeal. Because the only reason I do these things is for my constituency, for my membership, for my subscribers. And if they're not interested in me filing an appeal and supporting that, then there are other things that I can find to do, such as NASA, and that's going to be one of the
@@ -1529,7 +1535,13 @@ All right, you good for one more hour?
 I guess so.
 
 [01:56:23] Art Bell:  
-Oh, good. All right then, take a break. You are? Are you? Oh, I'm. Hey, I'm always good for another hour. Okay. Stay right where you are. I'm Art Bell. This is Coast to Coast AM.
+Oh, good. All right then, take a break. You are? Are you? Oh, I'm. Hey, I'm always good for another hour.
+
+[01:56:29] Ingo Swann:  
+Okay.
+
+[01:56:30] Art Bell:  
+Stay right where you are. I'm Art Bell. This is Coast to Coast AM.
 
 [01:57:58] Ross Mitchell:  
 West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -2249,7 +2261,7 @@ Well, that's one of the better points I thought that was brought up last night. 
 Absolutely,
 
 [02:46:32] Art Bell:  
-Not possible. No blood in their heart, not, not, not, not possible in my opinion.
+Uh-uh. Not possible. No blood in their heart, not, not, not, not possible in my opinion.
 
 [02:46:38] Caller 2 (Tim):  
 And not only that, are we know like.

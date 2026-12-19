@@ -1118,7 +1118,13 @@ So I turn around because the TV was in the corner. Okay, so I had my back to bas
 Right.
 
 [01:02:10] Caller 6 (Joanne):  
-All right. So I turn around and I look for you know what fell down, but I didn't see anything. So I thought, okay, maybe it's just me because you know when you have no furniture in a room, it's an echo, like a big sound. That's right. So I turn back to the TV and I keep watching the movie and then like maybe three minutes later I heard this like snook against the wall.
+All right. So I turn around and I look for you know what fell down, but I didn't see anything. So I thought, okay, maybe it's just me because you know when you have no furniture in a room, it's an echo, like a big sound.
+
+[01:02:24] Art Bell:  
+That's right.
+
+[01:02:25] Caller 6 (Joanne):  
+So I turn back to the TV and I keep watching the movie and then like maybe three minutes later I heard this like snook against the wall.
 
 [01:02:34] Art Bell:  
 Snook.
@@ -2459,7 +2465,13 @@ Nothing human.
 No, no. Whatever it was, it had to weigh a ton because of the way it was walking. And I went up there and looked, and of course, nothing. But this was early on a Saturday morning.
 
 [02:28:10] Art Bell:  
-Well, I don't know what to tell you, sir. I would just be very careful in life. That's all. Yeah. You take care.
+Well, I don't know what to tell you, sir. I would just be very careful in life. That's all.
+
+[02:28:19] Caller 19:  
+Yeah.
+
+[02:28:20] Art Bell:  
+You take care.
 
 [02:28:21] Caller 19:  
 You too.

@@ -719,7 +719,7 @@ Were you angry at them? Were you showing?
 No, not at that point.
 
 [00:51:07] Art Bell:  
-Were you showing off? There's nothing wrong with that, by the way. I mean, that's what it was. That's what it was. I mean, I can understand.
+Were you showing off? There's nothing wrong with that, by the way. I mean, if that's what it was, that's what it was. I mean, I can understand.
 
 [00:51:13] Bob Lazar:  
 No, it really wasn't that. You know, and that that would actually be an easy answer, but it really wasn't that. If I recall, that we didn't start butting heads until after that.
@@ -761,7 +761,7 @@ Hovering, moving. Yeah.
 Mm-hmm. It just lifted off the ground and hovered around.
 
 [00:52:55] Art Bell:  
-Do you have any idea now? Of course, you actually-it's another story. But I mean, you of course got to see the real McCoy. You saw how many saucers ultimately at S-4?
+Do you have any idea now? Of course, you actually-it's another story. But I mean, you of course got in to see the real McCoy. You saw how many saucers ultimately at S-4?
 
 [00:53:07] Bob Lazar:  
 Well, there were nine total.
@@ -1274,7 +1274,7 @@ But then again, you are Bob Lazar. It is a missile silo, and to be honest, you h
 Can't.
 
 [01:32:15] Art Bell:  
-Can't, are unable to.
+Can't, can't, or unable to.
 
 [01:32:20] Bob Lazar:  
 Concerning the UFO information?
@@ -1594,8 +1594,23 @@ I don't know. I find that kind of hard to believe.
 [01:55:06] Art Bell:  
 So then John has gone too far for you.
 
-[01:55:10] Bob Lazar:  
-Is that right? I'm sure he's listening. I'm sure he's listening. That John knows he's gone too far for me. John's convinced that there are people living on or some sort of beings living on Venus and some other local planets. That's right. And that drives me crazy.
+[01:55:10] Art Bell:  
+Is that right?
+
+[01:55:12] Bob Lazar:  
+I'm sure he's listening.
+
+[01:55:13] Art Bell:  
+I'm sure he's listening.
+
+[01:55:15] Bob Lazar:  
+That John knows he's gone too far for me. John's convinced that there are people living on or some sort of beings living on Venus and some other local planets.
+
+[01:55:25] Art Bell:  
+That's right.
+
+[01:55:26] Bob Lazar:  
+And that drives me crazy.
 
 [01:55:28] Art Bell:  
 Does it?
@@ -1604,7 +1619,7 @@ Does it?
 Yeah, it absolutely does, and a bunch of the things he says.
 
 [01:55:32] Art Bell:  
-Well, he's convinced there are artifacts on the moon, gigantic artifacts on the moon and Mars, and others have said that as well. Richard C. Hoagland and others have said there are things on the moon. In fact, you know what? There's a speculation that the president of the United States, Mr. George Bush, is about to make a speech in which he said he's going to say the United States is going to go back to the moon. There's going to be a shuttle mission to go back to the moon.
+Well, he's convinced there are artifacts on the moon, gigantic artifacts on the moon and Mars, and others have said that as well. Richard C. Hoagland and others have said there are things on the moon. In fact, you know what? There's a speculation that the president of the United States, Mr. George Bush, is about to make a speech in which he's going to say the United States is going to go back to the moon. There's going to be a shuttle mission to go back to the moon.
 
 [01:56:01] Bob Lazar:  
 I heard that.
@@ -1661,7 +1676,7 @@ That always seemed more sensible to me, to make a small moon base as opposed to 
 Oh, really? Why?
 
 [01:58:15] Bob Lazar:  
-Well, for various reasons. First of all, the space station is limited in what it can do, and I know a moon base is much more difficult to get to. It doesn't have to be large, but you can at least try some and test out some technology on, you know, on trying to manufacture fuel, do some small refining, see what you can get from the surrounding environment. You know, there have been reports. I think the, I don't know, was it the Cassini, some radar mapping craft over the past four or five years detected that there were supposed large frozen areas of water.
+Well, for various reasons. First of all, the space station is limited in what it can do, and I know a moon base is much more difficult to get to. It doesn't have to be large, but you can at least try some and test out some technology on, you know, on trying to manufacture fuel, do some small refining, see what you can get from the surrounding environment. You know, there have been reports. I think the, I don't know, was it the Cassini, some radar mapping craft over the past four or five years detected that there were supposedly large frozen areas of water.
 
 [01:58:50] Art Bell:  
 That's correct
@@ -1808,7 +1823,7 @@ Why do you think instead it ended up here in Nevada?
 I don't know.
 
 [02:05:55] Art Bell:  
-I don't know. I mean, because obviously they're going to be more people conceivably seeing what's going on,
+I don't know. I mean, because obviously there are going to be more people conceivably seeing what's going on,
 
 [02:06:05] Bob Lazar:  
 There's got to be a reason. Somebody must have, you know.
@@ -1868,7 +1883,7 @@ We love you, baby, because we do. We're going to let you talk with Bob Lazar in 
 All right.
 
 [02:11:02] Art Bell:  
-It's fun, Bob. Don't worry. It's actually it's fun.
+It's fun, Bob. Don't worry. It's actually fun. It's fun.
 
 [02:11:07] Bob Lazar:  
 What's the John Lear test, by the way?
@@ -2537,4 +2552,4 @@ Take care and good night.
 Thanks.
 
 [02:50:45] Art Bell:  
-He always he's a totally excellent interview. Anytime you talk to him, Bob Lazar from the high desert in the middle of the night. I'm Art Bell. See you tomorrow night. Bye.
+He always—he's a totally excellent interviewer anytime you talk to him. Bob Lazar from the high desert in the middle of the night. I'm Art Bell. See you tomorrow night. Bye.

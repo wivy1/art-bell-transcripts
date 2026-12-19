@@ -134,7 +134,7 @@ And it's not a Cessna.
 No,
 
 [00:09:14] Gene DeVito:  
-And what was really amazing was when it faded out and reappeared again, several miles west. It was only like two or three seconds, you know. I think well, just travel from there to there so fast, unless it was another one that popped up, but I don't think so because it was at the same latitude, you know. Then it, just then it faded out, then shot back again to the left, and I could see it when it got bright again. Of course, there was no sound, and it just hummed, you know. It was just really weird.
+And what was really amazing was when it faded out and reappeared again, several miles west. It was only like two or three seconds, you know. I think well, just travel from there to there so fast, unless it was another one that popped up, but I don't think so because it was at the same latitude, you know. Then it, just then it faded out, then shot back again to the left, and I could see it when it got bright again. Of course, there was no sound, and it just hovered, you know. It was just really weird.
 
 [00:09:43] Art Bell:  
 Of course, was there anybody else in your house that also saw it?

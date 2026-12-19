@@ -311,10 +311,16 @@ Yeah, I would have gone up in smoke a long time ago. I'm afraid.
 That's right. Did Did you see the movie Contact?
 
 [00:38:20] Larry Dossey:  
-Yes,
+Yes, many times.
 
-[00:38:20] Art Bell:  
-Many times. Many times. Oh, good. You're a fan, like I am.
+[00:38:21] Art Bell:  
+Many times.
+
+[00:38:21] Larry Dossey:  
+Oh, good.
+
+[00:38:22] Art Bell:  
+You're a fan, like I am.
 
 [00:38:23] Larry Dossey:  
 Yeah.
@@ -779,8 +785,8 @@ Dossey,
 [01:22:33] Art Bell:  
 Okay. Caller.
 
-[01:22:36] Caller 1 (Jim):  
-Hello.
+[01:22:36] Art Bell:  
+Hello?
 
 [01:22:37] Caller 1 (Jim):  
 Hello.
@@ -2029,7 +2035,13 @@ I've got you. I I've always wondered about that. In other words, in heaven or in
 First time callers, area code 775-727-1222. First time caller line, you're on the air.
 
 [02:32:46] Caller 22:  
-Hi. Hi. Hello. Wondering how he was relating stuff to the bio feedback and all that stuff. I was wondering if there's any relation to like, well, myself personally, my body temperature is always hot.
+Hi. Hi.
+
+[02:32:48] Art Bell:  
+Hello.
+
+[02:32:48] Caller 22:  
+Wondering how he was relating stuff to the bio feedback and all that stuff. I was wondering if there's any relation to like, well, myself personally, my body temperature is always hot.
 
 [02:33:05] Art Bell:  
 Yes.

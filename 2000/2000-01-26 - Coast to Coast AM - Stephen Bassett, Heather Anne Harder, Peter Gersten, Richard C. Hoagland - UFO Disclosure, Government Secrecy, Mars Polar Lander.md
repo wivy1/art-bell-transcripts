@@ -1099,7 +1099,13 @@ Stephen, as always, thank you, and I think the the whole concept of getting ques
 Always great to be on your show, Art, and good luck. And I'll now turn on the radio here and find out what the bomb is.
 
 [01:55:50] Art Bell:  
-All right, good good night, Stephen. Good night, Stephen Bassett. Everybody, all right, Richard. I guess this is it.
+All right, good good night, Stephen.
+
+[01:55:52] Stephen Bassett:  
+Good night.
+
+[01:55:52] Art Bell:  
+Stephen Bassett. Everybody, all right, Richard. I guess this is it.
 
 [01:55:58] Richard C. Hoagland:  
 Okay. Well, as you know, I sent you a fax earlier tonight by a interesting set of coincidences. There's been a major story developing broke in the Denver Post yesterday,
@@ -1413,8 +1419,12 @@ Now think about this. All right.
 Now I am thinking about it.
 
 [02:12:06] Richard C. Hoagland:  
-All right. Now you-that's why I did in the last half hour the setup on UHF signals and how they are transmitted. Yes.
+All right. Now you-that's why I did in the last half hour the setup on UHF signals and how they are transmitted.
 
+[02:12:11] Art Bell:  
+Yes.
+
+[02:12:12] Richard C. Hoagland:  
 Because if the Stanford dish is looking at Mars when the Mars Polar Lander is supposed to be in view, yes, meaning it's in the southern hemisphere with that hemisphere turned toward Earth, right? And the lander is really on the other side of the planet, approaching one of the limbs, because the the time that you would listen is when the spacecraft is near the horizon.
 
 [02:12:34] Art Bell:  

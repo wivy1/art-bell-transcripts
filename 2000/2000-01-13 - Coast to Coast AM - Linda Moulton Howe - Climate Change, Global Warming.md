@@ -92,7 +92,13 @@ Hi. Hi. I have a radiation alert.
 Of what kind?
 
 [00:27:11] Caller 1:  
-The whole earth. For all of us. Yes. Yesterday and today, the radiation from neutrino annihilations is so high that you can actually feel the heat being generated.
+The whole earth.
+
+[00:27:13] Art Bell:  
+For all of us?
+
+[00:27:14] Caller 1:  
+Yes. Yesterday and today, the radiation from neutrino annihilations is so high that you can actually feel the heat being generated.
 
 [00:27:24] Art Bell:  
 Now, are you referring to radiation from the sun?
@@ -178,7 +184,13 @@ Okay.
 Welcome back.
 
 [00:29:23] Art Bell:  
-Wait a minute. I have I have echo. All right. Thank you. It's good to be back.
+Wait a minute. I have I have echo.
+
+[00:29:24] Caller 2 (Larry):  
+All right.
+
+[00:29:25] Art Bell:  
+Thank you. It's good to be back.
 
 [00:29:27] Caller 2 (Larry):  
 Okay. Yes. And Rollye did a great job while you were gone.
@@ -1770,7 +1782,13 @@ There's a change underway in Russia right now, and they're it's moving in revers
 Yeah, I think you're. I mean, when you get a chance to read the fax, it's right there in black and white.
 
 [02:31:38] Art Bell:  
-All right, I'll look for it. Thank you very much. And you know, I really don't know what to do about Russia's inability to monitor a launch from North America. They're pretty paranoid in Russia, and this is pretty scary stuff. Should we launch satellites and give them the satellites? Well, they wouldn't trust us anyway. Plus, who the hell wants to spend money for Russia's defense against us? But on the other hand, it's really, really, really really dangerous for them not to know that we are not launching. You know, should there be some sort of launch from somewhere, say in Scandinavia, that they misread? Well, you know how it goes. East of the Rocky, do the wild thing at 775-727-1295. Ron, we're not allowed to give last names out on the air. Okay, well, so let's begin again because I had to take that out.
+All right, I'll look for it. Thank you very much. And you know, I really don't know what to do about Russia's inability to monitor a launch from North America. They're pretty paranoid in Russia, and this is pretty scary stuff. Should we launch satellites and give them the satellites? Well, they wouldn't trust us anyway. Plus, who the hell wants to spend money for Russia's defense against us? But on the other hand, it's really, really, really really dangerous for them not to know that we are not launching. You know, should there be some sort of launch from somewhere, say in Scandinavia, that they misread? Well, you know how it goes. East of the Rocky, do the wild thing at 775-727-1295. Ron, we're not allowed to give last names out on the air.
+
+[02:32:41] Caller 19 (Ron):  
+Okay, well.
+
+[02:32:42] Art Bell:  
+So let's begin again because I had to take that out.
 
 [02:32:45] Caller 19 (Ron):  
 That'll work. Okay, this is Ron from Fayetteville.

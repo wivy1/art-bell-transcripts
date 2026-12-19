@@ -1019,7 +1019,13 @@ Really?
 Yeah.
 
 [01:12:04] Art Bell:  
-All right. Oh, that makes sense. Now, obviously, you then go to somebody who knows something about skulls, right? I've got to lead you through this in some way. I don't know how. That's
+All right. Oh, that makes sense. Now, obviously, you then go to somebody who knows something about skulls.
+
+[01:12:16] Lloyd Pye:  
+Right.
+
+[01:12:17] Art Bell:  
+I've got to lead you through this in some way. I don't know how. That's
 
 [01:12:19] Lloyd Pye:  
 Fine.

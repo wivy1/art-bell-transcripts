@@ -358,7 +358,13 @@ In that way, cosmically, ultimately, it wouldn't work out. That there's some sor
 Yeah, I didn't come in that door. I knew I'd never heard the word ESP. I was raised in a very anti-mystical family. I don't think anybody in the family ever knew a psychic, talked about one, ever been one, or been two one, strictly mostly cops. All
 
 [00:17:19] Art Bell:  
-Right. Once again, here's Beverly Jaegers. Beverly, welcome back. All right. You predicted the shuttle disaster, didn't
+Right. Once again, here's Beverly Jaegers. Beverly, welcome back.
+
+[00:17:28] Beverly Jaegers:  
+Well, thank you.
+
+[00:17:29] Art Bell:  
+All right. You predicted the shuttle disaster, didn't
 
 [00:17:35] Art Bell:  
 You?
@@ -2403,7 +2409,19 @@ Something that was going on in the atmosphere. Yes.
 Has there been any more developments with that? I was just kind of curious. I printed out a picture off the website, and I got out a road map, and I looked at it real close, and I did find that there was either a major city or a large military base right by, or directly over those circles.
 
 [02:08:59] Art Bell:  
-Well, let me put it to you this way: the people that talked about that didn't fare very well. Now, it could have been coincidental, but two or three people that talked about that topic actually, a couple died, and one had had a heart attack, very serious heart attack. And I am not saying that there is a direct relationship because I cannot prove that, but I can tell you that it seemed like more than just a coincidence. West of the Rockies, you're on the air. Hi. Hello. Hello. Yes. Turn your radio off, please.
+Well, let me put it to you this way: the people that talked about that didn't fare very well. Now, it could have been coincidental, but two or three people that talked about that topic actually, a couple died, and one had had a heart attack, very serious heart attack. And I am not saying that there is a direct relationship because I cannot prove that, but I can tell you that it seemed like more than just a coincidence. West of the Rockies, you're on the air.
+
+[02:09:36] Caller 12:  
+Hi.
+
+[02:09:38] Art Bell:  
+Hello?
+
+[02:09:38] Caller 12:  
+Hello?
+
+[02:09:39] Art Bell:  
+Yes. Turn your radio off, please.
 
 [02:09:41] Caller 12:  
 Oh, Art.
@@ -2454,7 +2472,13 @@ Oh, she talks. She her books talk about just about every subject that you love.
 All right. Well, if she's out there, she'll contact me, and and I'd be glad to proceed. That's what I would say. It seemed
 
 [02:11:17] Art Bell:  
-To me like I talked to her once. I, I can't recall. It may have been a scheduling problem or some reason why we couldn't get her on, or she couldn't come on. I can't remember. First time caller line, you're on the air. Hi. Hello. Hello. Turn your radio off, please. Yes, sir. There you are. You're on the air.
+To me like I talked to her once. I, I can't recall. It may have been a scheduling problem or some reason why we couldn't get her on, or she couldn't come on. I can't remember. First time caller line, you're on the air. Hi. Hello. Hello. Turn your radio off, please.
+
+[02:11:33] Caller 13 (John):  
+Yes, sir.
+
+[02:11:34] Art Bell:  
+There you are. You're on the air.
 
 [02:11:36] Caller 13 (John):  
 Art Bell.

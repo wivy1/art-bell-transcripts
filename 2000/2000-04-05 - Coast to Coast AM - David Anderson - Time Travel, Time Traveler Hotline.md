@@ -869,7 +869,13 @@ And how weird it must be to think that you are going to do it. I mean, this is s
 No, no, no. I have white hair in the person I met, so I think it's probably 30 years. Yeah,
 
 [00:36:04] Art Bell:  
-Well, 30 years, but there's 30 years are cosmically is a, you know, it's a blink in time. There's nothing. It's nothing. All right. Well, listen. Thank you very, very much for calling.
+Well, 30 years, but there's 30 years are cosmically is a, you know, it's a blink in time. There's nothing. It's nothing.
+
+[00:36:12] Caller 5 (Bob):  
+All right.
+
+[00:36:12] Art Bell:  
+Well, listen. Thank you very, very much for calling.
 
 [00:36:15] Caller 5 (Bob):  
 Okay.
@@ -2759,7 +2765,19 @@ Well, I don't know if that's exactly fair to say that he was getting more out th
 That's one of the questions that we've been unable to obtain funding on right now to pursue. But you said it well, Art. Is that when we initiate the field, the amount of the energy we're applying is not is fault is is less than what we should have to apply to keep it open. So there's is like I said earlier, I think either there's an energy source that is providing that missing energy to maintain the field the way the laws of physics say it must be maintained, or the laws of physics are wrong. And I vote for the former.
 
 [03:12:40] Art Bell:  
-But it could be the latter, which will really cause a tangle. Yes. Yes. All right. Wildcard line, you're on the air with Dr. Anderson. Good morning.
+But it could be the latter, which will really cause a tangle.
+
+[03:12:45] David Anderson:  
+Yes.
+
+[03:12:46] Art Bell:  
+Yes.
+
+[03:12:46] David Anderson:  
+All right.
+
+[03:12:47] Art Bell:  
+Wildcard line, you're on the air with Dr. Anderson. Good morning.
 
 [03:12:50] Caller 15:  
 Yes. Do I understand correctly that when you have the field in the slow down mode, that light going in would be blue shifted, and I mean red shifted, and light coming out is blue shifted?

@@ -791,7 +791,13 @@ You know, although waiting on the phone, but one thing to interject: if I'm a de
 So the fascinating thing is that those messages from Mary or whomever are happening more to unchurched than churched people, according to this survey, and I found that fascinating.
 
 [01:14:20] Art Bell:  
-All right, let's say hello to a few people. First time caller line, you're on the air with Brad Steiger. Good morning. Hello. Oh, I didn't push the button. First time caller line. Now you're on the air. Hi.
+All right, let's say hello to a few people. First time caller line, you're on the air with Brad Steiger. Good morning.
+
+[01:14:26] Brad Steiger:  
+Hello?
+
+[01:14:27] Art Bell:  
+Oh, I didn't push the button. First time caller line. Now you're on the air. Hi.
 
 [01:14:30] Caller 1 (John):  
 Hi, Art. Hi, Brad.
@@ -863,7 +869,13 @@ I believe animals have souls, Brad.
 Oh, I do too.
 
 [01:17:59] Art Bell:  
-I have three cats, and they're all very individual souls, personalities, souls, slash. Wildcard line. You're on the air with Brad Steiger and Art Bell. Good morning. Hello. Going once. Hello.
+I have three cats, and they're all very individual souls, personalities, souls, slash. Wildcard line. You're on the air with Brad Steiger and Art Bell. Good morning.
+
+[01:18:10] Brad Steiger:  
+Hello.
+
+[01:18:12] Art Bell:  
+Going once. Hello.
 
 [01:18:14] Caller 2 (Bill):  
 Hello.
@@ -886,7 +898,7 @@ Hi, Bill.
 [01:18:22] Caller 2 (Bill):  
 Good morning, gentlemen.
 
-[01:18:22] Art Bell:  
+[01:18:22] Brad Steiger:  
 Good morning.
 
 [01:18:23] Caller 2 (Bill):  
@@ -2507,7 +2519,13 @@ Just stunned, not with the retort of the researcher, but sort of stunned. I unde
 Yeah. Well, thank you very much.
 
 [02:57:33] Art Bell:  
-Right. Thank you. Thank you. I've heard a lot of stories like that, and they really are eerie.
+Right. Thank you.
+
+[02:57:34] Caller 18 (Jamie):  
+Thank you.
+
+[02:57:35] Art Bell:  
+I've heard a lot of stories like that, and they really are eerie.
 
 [02:57:38] Brad Steiger:  
 Oh yeah,
