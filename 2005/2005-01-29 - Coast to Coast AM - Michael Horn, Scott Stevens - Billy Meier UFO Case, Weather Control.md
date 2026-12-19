@@ -641,7 +641,10 @@ All right.
 And they're just not behaving.
 
 [00:56:06] Art Bell:  
-They're just not behaving. Hold that thought. We're going to take our break. Hold that thought, and we will be back in a moment. Okay, out there, follow along with us. We've got the link to WeatherWars.info, and I'm on the Best of Squares page. So if you're able to get to the internet, follow along with us. If not, then let's let Scott before the bottom of the hour explain what it is because that's what's important about these clouds. That's not right, where that leads you to believe somebody's got a hand in all this.
+They're just not behaving. Hold that thought. We're going to take our break. Hold that thought, and we will be back in a moment.
+
+[00:56:29] Art Bell:  
+Okay, out there, follow along with us. We've got the link to WeatherWars.info, and I'm on the Best of Squares page. So if you're able to get to the internet, follow along with us. If not, then let's let Scott before the bottom of the hour explain what it is because that's what's important about these clouds. That's not right, where that leads you to believe somebody's got a hand in all this.
 
 [00:56:59] Scott Stevens:  
 Well, what's curious is that we're dealing with a gas or a fluid, and when you're studying meteorology, fluid dynamics or dynamics is one of the courses or fundamentals of the atmosphere that you need to begin to understand. Okay, you can basically forecast. You need to know how it operates, and we don't find squares showing up in fluids and gases naturally free flowing fluids. In the old days, we used to call cirrus clouds mares' tails, just long straight wisps with a bit of a curl on the end. And now they have sharp hooks and turn at hard right angles in very very short distances.

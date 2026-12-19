@@ -525,7 +525,7 @@ All right, my friend. Anyway, listen. Thanks, and take care. In the middle of th
 Okay. Thanks a lot, Art.
 
 [00:30:54] Art Bell:  
-Right. Bye. I wonder how many of the rest of you have this eerie feeling that we're seeing the beginning of a larger change. But you know, you know, I know that everybody goes, "Hey, oh well, it's just a cycle," you know, and they were due, and probably that's right. But it has a feel; it really does, of more than just a cycle. First-time caller line. You're on the air. Hello.
+Right. Bye. I wonder how many of the rest of you have this eerie feeling that we're seeing the beginning of a larger change. But you know, you know, I know that everybody's going to say, "Oh well, it's just a cycle," you know, and they were due, and probably that's right. But it has a feel; it really does, of more than just a cycle. First-time caller line. You're on the air. Hello.
 
 [00:31:19] Caller 9:  
 Hello, Art. I'm calling from Pensacola, Florida.
