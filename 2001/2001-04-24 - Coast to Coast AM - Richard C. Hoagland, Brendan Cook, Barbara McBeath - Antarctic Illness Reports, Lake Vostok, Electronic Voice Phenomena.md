@@ -733,25 +733,25 @@ All right, that's something to think about. Hold on, you two. Maybe it accounts 
 [00:52:13] KOMO announcer:  
 KOMO Seattle.
 
-[00:54:28] Bill Fox:  
-From ABC News. I'm Bill Fox. The worst may be over, as some officials think, but there will likely be some serious flood problems for at least a week and a half in towns along the Mississippi River. The flood crest is happening along the river in towns in several states now. Red Cross spokesman Peter Tidman says he believes the water will start to recede in a couple of days.
+[00:54:28] Gil Fox:  
+From ABC News. I'm Gil Fox. The worst may be over, as some officials think, but there will likely be some serious flood problems for at least a week and a half in towns along the Mississippi River. The flood crest is happening along the river in towns in several states now. Red Cross spokesman Peter Tidman says he believes the water will start to recede in a couple of days.
 
 [00:54:43] Red Cross spokesman:  
 The pressure is still on the dikes and the levees. Things could change rapidly if a break occurs. So the government and National Guard and the community is watching very closely and hoping that this is the high point. That water will quickly go down and they can get back to somewhere of a normal life in the next week.
 
-[00:55:03] Bill Fox:  
+[00:55:03] Gil Fox:  
 While the Mississippi River crested in Davenport, Iowa, officials boiled over at the remarks of FEMA director Joe Allbaugh, who wondered if U.S. taxpayers really should pay for the flood damage that he says could have been prevented with a flood wall. Says Davenport mayor Phil Yerington, he is outraged at those comments.
 
 [00:55:18] Phil Yerington (recording):  
 We're not opposed to any type of flood control or flood protection, including a seawall, but we want somebody to come in and let us know that it's going to work. A lot of our problem is backup water through sewers and through the streets, and putting up a flood wall may not be the best spending of federal tax dollars.
 
-[00:55:36] Bill Fox:  
+[00:55:36] Gil Fox:  
 They're resting now, with the rescue plane's engine still running, as they sit at the South Pole, where the rescue crew will take off in the morning if all is well, and they will airlift a seriously ill American doctor who needs hospital surgery from the South Pole to the coast. Says ABC's Joe Goldman.
 
 [00:55:51] Joe Goldman (ABC News):  
 The plane will make its way back to the outer edge of the Antarctic Peninsula, in the Rothera Base, which is a ten-hour flight, and from there, there's another plane waiting if they choose to relay to the other plane and go the next six hours for the final leg to get to the mainland at Punta Arenas in the very southern part of Chile.
 
-[00:56:14] Bill Fox:  
+[00:56:14] Gil Fox:  
 It's a risky mission in the Antarctic winter, and the first of its kind, they say. You're listening to ABC News.
 
 [00:56:21] KOMO announcer:  
@@ -1367,8 +1367,8 @@ Yes.
 [01:50:41] Art Bell:  
 But it would make sense that they would, frankly, be there all the time. All right. Hold on, you two. Brendan Cook and Barbara McBeath from GIS, the Ghost Investigators Society, and boy, mean, think of a jealous, vindictive, angry ghost with some power to slap you, for starters.
 
-[01:53:53] ABC News anchor:  
-From ABC News. I'm Joe Fox. Floods run away in Davenport, Iowa, and in other towns along the Mississippi River. Despite levees and sandbags, floodwaters seem to get through. In Davenport, the water is just inches below an all-time record, and it may remain high for a week and a half, they say. While they battle the flood along the Mississippi, the mayor of Davenport is furious at comments from the head of FEMA, Joe Allbaugh, who wondered out loud if U.S. taxpayers should be footing the bill for floods in Davenport that he says might have been prevented if they had a flood wall. Mayor Phil Yerington says, "I thought it was an inappropriate comment to make when you don't know anything about our community. You have not been able to see what we've done to respond and keep the damage to a minimum this time. An unobstructed riverfront is who we are. That's our identity." In the meantime, the sandbag levee they worked so hard on in Davenport, Iowa, seems to be holding. They didn't dare shut off the plane's engines. It's almost 90 degrees below zero at the South Pole. They'd never get them started again if they did shut them down, and so while the crew took a ten-hour rest on the ground, the rescue plane's motors continue running. The ski-equipped plane is to take off this morning, airlifting a seriously ill American doctor out to get medical attention. It's a daring rescue from the South Pole, the first ever in the Antarctic winter, they say. The head of the Senate Intelligence Committee says he is shocked by the downing of that plane with American missionaries aboard in Peru, and he says he agrees with the suspension of the U.S. aid program to stop drug trafficking in Peru while the investigation of the incident's carried out. Says Senator Richard Shelby, "If the procedures can be improved to where we will not be killing innocent people, I think it's very important to do so." Shelby says he's sure it was a lack of communication between the U.S. drug interdiction program people and the Peruvian Air Force that resulted in that tragic incident. Nevertheless, he says, if something can't be done, maybe that program is in peril. You're listening to ABC News.
+[01:53:53] Gil Fox:  
+From ABC News. I'm Gil Fox. Floods run away in Davenport, Iowa, and in other towns along the Mississippi River. Despite levees and sandbags, floodwaters seem to get through. In Davenport, the water is just inches below an all-time record, and it may remain high for a week and a half, they say. While they battle the flood along the Mississippi, the mayor of Davenport is furious at comments from the head of FEMA, Joe Allbaugh, who wondered out loud if U.S. taxpayers should be footing the bill for floods in Davenport that he says might have been prevented if they had a flood wall. Mayor Phil Yerington says, "I thought it was an inappropriate comment to make when you don't know anything about our community. You have not been able to see what we've done to respond and keep the damage to a minimum this time. An unobstructed riverfront is who we are. That's our identity." In the meantime, the sandbag levee they worked so hard on in Davenport, Iowa, seems to be holding. They didn't dare shut off the plane's engines. It's almost 90 degrees below zero at the South Pole. They'd never get them started again if they did shut them down, and so while the crew took a ten-hour rest on the ground, the rescue plane's motors continue running. The ski-equipped plane is to take off this morning, airlifting a seriously ill American doctor out to get medical attention. It's a daring rescue from the South Pole, the first ever in the Antarctic winter, they say. The head of the Senate Intelligence Committee says he is shocked by the downing of that plane with American missionaries aboard in Peru, and he says he agrees with the suspension of the U.S. aid program to stop drug trafficking in Peru while the investigation of the incident's carried out. Says Senator Richard Shelby, "If the procedures can be improved to where we will not be killing innocent people, I think it's very important to do so." Shelby says he's sure it was a lack of communication between the U.S. drug interdiction program people and the Peruvian Air Force that resulted in that tragic incident. Nevertheless, he says, if something can't be done, maybe that program is in peril. You're listening to ABC News.
 
 [02:00:45] Ross Mitchell:  
 West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
