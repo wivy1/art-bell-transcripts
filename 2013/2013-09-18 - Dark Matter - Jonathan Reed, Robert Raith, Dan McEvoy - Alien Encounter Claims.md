@@ -2128,7 +2128,13 @@ You bet.
 You said that he communicated with you, and another caller asked that question, and you answered it pretty good. Have you ever gotten any feelings about what they're looking for? What are why are they here? I know they're here checking out plant life, that kind of thing. Us, but what is their purpose? Is there something more that they're wanting to do?
 
 [02:47:49] Jonathan Reed:  
-Yes, there. Wonderful question. Okay, it's very involved. The answer, but the short answer is yes. I have a pretty good idea of what they are doing, they are caretakers. They are caretakers of life, not only of plant life but all life. This planet is nothing more than a huge, huge melting pot of life, a jewel in the universe, as some would say. Where beings, where creatures, are have been put possibly to thrive and survive, and maybe we are the same. Maybe we are part of that group that was put here, and that we are also being carefully tended to, carefully loved.
+Yes, there is.
+
+[02:47:50] Art Bell:  
+Wonderful question.
+
+[02:47:51] Jonathan Reed:  
+Okay, it's very involved. The answer, but the short answer is yes. I have a pretty good idea of what they are doing, they are caretakers. They are caretakers of life, not only of plant life but all life. This planet is nothing more than a huge, huge melting pot of life, a jewel in the universe, as some would say. Where beings, where creatures, are have been put possibly to thrive and survive, and maybe we are the same. Maybe we are part of that group that was put here, and that we are also being carefully tended to, carefully loved.
 
 [02:48:41] Art Bell:  
 Were you made aware of his mission? I mean, for example, that encounter in the woods and the obelisk. There, he had to be in the middle of some mission or movement or something to be there at that time for you to have that encounter. What was Freddie doing? Was that-Were you ever made aware?
@@ -2188,10 +2194,10 @@ Okay. Have you ever heard of Robert Ghost Wolf?
 Yes, in fact, I have spoken with Robert Ghost Wolf many times.
 
 [02:51:08] Art Bell:  
-I've interviewed him. Sure.
+I've interviewed him.
 
 [02:51:10] Caller 6:  
-I remember. I've been a longtime listener since '93. He described a lot of futuristic events happening due to fluctuation in vibrational levels, and I wonder, like you're surmising, is that this is an interdimensional being?
+Sure. I remember. I've been a longtime listener since '93. He described a lot of futuristic events happening due to fluctuation in vibrational levels, and I wonder, like you're surmising, is that this is an interdimensional being?
 
 [02:51:28] Jonathan Reed:  
 Absolutely, absolutely. I we felt the same way, and when talking with Robert, he said the same thing that this was definitely that.
@@ -2227,10 +2233,10 @@ They would. They absolutely would. There's no question about it.
 So I was very careful in locating it, just a little bit out of the actual site when I wrote about it.
 
 [02:56:46] Art Bell:  
-Good, because you know what you're saying is the absolute truth. Dark Matter. You're on the air with Dr. Reed. Hello,
+Good, because you know what you're saying is the absolute truth. Dark Matter. You're on the air with Dr. Reed.
 
-[02:56:54] Caller 7:  
-Art Roswell. Roswell. Thank you for taking my call.
+[02:56:53] Caller 7:  
+Hello. Art Roswell. Roswell. Thank you for taking my call.
 
 [02:56:56] Art Bell:  
 Thank you. Thank you.
@@ -2482,7 +2488,13 @@ Yeah, especially pizza rolls.
 But and he only drank water, only water.
 
 [03:09:35] Art Bell:  
-Okay, that was answered previously, and that caller knew that pizza rolls was a crack. Okay. Yeah, Dark Matter, you're on the air. Hello. With Doctor Reed, yes. Hi.
+Okay, that was answered previously, and that caller knew that pizza rolls was a crack. Okay. Yeah, Dark Matter, you're on the air.
+
+[03:09:43] Caller 12:  
+Hello.
+
+[03:09:44] Art Bell:  
+With Doctor Reed, yes. Hi.
 
 [03:09:46] Caller 12:  
 Yes, I was wondering, did when he when the alien was peering into Reed's mind, did he notice if it had any brain damage from the injury? Also, the entire time it was out of the freezer, did he ever notice it having any scarring or if the injury had healed, if it regenerated at all?
