@@ -373,7 +373,7 @@ Ah, not- probably not even a quarter of a mile. You know, we- me and Ken Peterso
 
 But Ken and I both seem to realize about the same time that, you know, here we are flying down the road like this. But it was- it was like as soon as I could see that it wasn't following us. As soon as you could tell from looking in the rearview mirror and the other guys looking back and it's not following us. Whatever it is, it's still way back there. We've got a quarter of a mile distance between us. In fact, in the trees, we've lost sight of it.
 
-And then, then it's not quite so panic. It's like, you know, what do we do? We- we left Travis back there.
+And then, then it's not quite so panicky. It's like, you know, what do we do? We- we left Travis back there.
 
 [00:15:41] Art Bell:  
 Yeah, in a way, you're like Travis. Common sense returned about a quarter mile down the road.
@@ -402,7 +402,7 @@ No.
 [00:16:39] Mike Rogers:  
 And I, I said, you know, finally we- you know, "We're going to have to go back." You know, and somebody in the back, Allen, I think, yells out, "What?" You know, we- we left Travis back there, and, you know, he- he certainly looked hurt. We need to go back.
 
-And of course, you know, a quarter of a mile down the road, it didn't take very long to get there at the speed I was traveling, and- and this is not something that took- well, we started arguing about this, and after a couple of minutes, we got out of the truck, all of us but one, I think, and we stood out there on the other side- the truck- side of the truck, away from this thing, because I'd made a left-hand turn, and now this thing was looking back to the north and across through the forest there, and I really couldn't see any, any light or anything at all. We'd put enough distance between us and the forest was thick enough through the quarter mile of foliage there that we couldn't see a thing.
+And of course, you know, a quarter of a mile down the road, it didn't take very long to get there at the speed I was traveling, and- and this is not something that took- well, they started arguing about this, and after a couple of minutes, we got out of the truck, all of us but one, I think, and we stood out there on the other side- the truck- side of the truck, away from this thing, because I'd made a left-hand turn, and now this thing was looking back to the north and across through the forest there, and I really couldn't see any, any light or anything at all. We'd put enough distance between us and the forest was thick enough through the quarter mile of foliage there that we couldn't see a thing.
 
 [00:17:44] Art Bell:  
 Yeah, dark again.
@@ -470,7 +470,7 @@ All right. Both of you stay right there.
 [00:20:54] Art Bell:  
 Stay planted, everybody. I've got guests, Mike Rogers, who was the crew chief, along with Travis Walton. Travis is also here, and we're talking about an incident that occurred, an abduction, the abduction of Travis Walton, as depicted in Fire in the Sky, and sometimes not as depicted in Fire in the Sky. In other words, we're getting the real story.
 
-Travis had already encountered the the vehicle, the craft, whatever it is you want to call it, and it had thrown a light on him, zapped him backwards, literally almost blowing him up. Mike and the rest of the guys had taken off down the hill. They were down the hill, as a matter of fact, about a quarter of a mile away. Finally decided to turn around and go go back and get Travis as soon as they calm down after that truck careened down the hill. And they're just about to start back up, and we'll get to them in just a moment. Let me take care of the commercial continuity right now.
+Travis had already encountered the the vehicle, the craft, whatever it is you want to call it, and it had thrown a light on him, zapped him backwards, literally almost blowing him up. Mike and the rest of the guys had taken off down the hill. They were down the hill, as a matter of fact, about a quarter of a mile away. Finally decided to turn around and go go back and get Travis as soon as they calmed down after that truck careened down the hill. And they're just about to start back up, and we'll get to them in just a moment. Let me take care of the commercial continuity right now.
 
 [00:22:05] Art Bell:  
 Back now with Mike Rogers and Travis Walton. Welcome back, both of you.
@@ -572,7 +572,7 @@ Yeah, I just knew that we needed to look for him before the authorities were not
 Yeah.
 
 [00:28:14] Mike Rogers:  
-And, and that was my feeling. So this was a discussion on the way back into town, and so by the time we got there, it was Ken Peterson that called, and the reason he called was because he was very firm. He was he was the guy in the movie that was even though they changed his name- he is depicted as the choir boy, the, the steadfast-
+And, and that was my feeling. So this was a discussion on the way back into town, and so by the time we got there, it was Ken Peterson that called, and the reason he called was because he was very firm. He was he was the guy in the movie that was even though they changed his name- he was depicted as the choir boy, the, the steadfast-
 
 [00:28:34] Art Bell:  
 The church-going fellow.
@@ -622,7 +622,7 @@ See, there were a lot more law authorities altogether involved, and to get all t
 I've got you.
 
 [00:29:52] Mike Rogers:  
-That was done several times in the movie because the movie involved a lot more characters everywhere along, and they had to simplify, I guess, is the only explanation I know of. But it makes sense that they would do that.
+That was done several times in the movie because the movie involved a lot more characters everywhere along, and they had to simplify that, I guess, is the only explanation I know of. But it makes sense that they would do that.
 
 [00:30:04] Art Bell:  
 Well, there was one point there where I guess just before the the law arrived, you said, "Look, we're going to stick with our story," or somebody said, "We're going to stick with our story." Was there a general agreement to do that?
@@ -677,13 +677,13 @@ Mm-hmm. Did you really get together, the two of you at the end, as they showed, 
 We've been out there a few times.
 
 [00:33:31] Art Bell:  
-Few times?
+A few times?
 
 [00:33:31] Travis Walton:  
 I might try to avoid.
 
 [00:33:35] Art Bell:  
-All right, back now, Mike, to you. So this went on. There was five days, pure hell. I mean, Travis was gone for five days. What did that- what happened? You talked to the police the first time, I guess. They arrived and you started telling them this story.
+All right, back now, Mike, to you. So this went on. There was five days of pure hell. I mean, Travis was gone for five days. What did that- what happened? You talked to the police the first time, I guess. They arrived and you started telling them this story.
 
 [00:33:55] Mike Rogers:  
 Yeah, it was it was a very harrowing five days. Believe me, it it was the worst five days of my life, and it didn't get much better the next several days after that. But, yeah, they- the sheriff, although he's always held held a line publicly that he's skeptical.
@@ -695,7 +695,7 @@ Mm-hmm.
 I think he was the only one of the three police officers that we met with that that night that gave us a glimmer of hope. He he partly believed, at least- at least he- his mind was open to the possibility that what we were saying altogether was true.
 
 [00:34:31] Art Bell:  
-Here's a guy who probably knew you. It's pretty small town there, and he he knew your character. So,
+Here's a guy who probably knew you. It's pretty small town there, and he he knew your characters. So,
 
 [00:34:37] Mike Rogers:  
 Well, in reality, he had actually had a sighting himself not too long before that, a few months or years before that. And I guess from what I've heard, this this was what made him at least open open-minded to the possibility. He never just totally believed it, but it left him open enough to where he could take what we were saying serious to an extent.
@@ -843,6 +843,7 @@ It was full-blown. Yeah.
 [00:41:04] Art Bell:  
 All right, you two, hold on just a moment. We'll be right back.
 
+[00:41:13] Art Bell:  
 Back now to Mike Rogers and Travis Walton. Hi there, you two. We're back on. All right. Now here we are in town. They're beginning to suspect you strongly, and the other guys of murder. Maybe Dalis. Maybe all of you. They don't know, and they keep asking questions. At some point, according to the movie, they wanted you to take a lie detector test. Is that right?
 
 [00:41:38] Mike Rogers:  
@@ -877,10 +878,10 @@ Well, that's what I-that's what I would have been worried about. That, you know,
 Huh. Yeah.
 
 [00:43:51] Art Bell:  
-That-that about right?
+That- is that about right?
 
 [00:43:53] Mike Rogers:  
-Well, no, we weren't worried. You know, we knew we're telling the truth. I had no idea how how polygraph machines worked. You know, we just were basing our feelings entirely on on his attitude. He was a very stern guy, and very experienced, obviously. And it was just the the way we felt because of the way he was acting. It made us feel very intimidated, and we felt like he he was being too skeptical. He was acting extremely skeptical, and he popped me on the back of the arm with his with the back of his fingers. You know, on my arm with the back of his fingers, and he said, "You're not lying, are you?" And popped me on the shoulder, you know,
+Well, no, we weren't worried. You know, we knew we were telling the truth. I had no idea how how polygraph machines worked. You know, we just were basing our feelings entirely on on his attitude. He was a very stern guy, and very experienced, obviously. And it was just the the way we felt because of the way he was acting. It made us feel very intimidated, and we felt like he he was being too skeptical. He was acting extremely skeptical, and he popped me on the back of the arm with his with the back of his fingers. You know, on my arm with the back of his fingers, and he said, "You're not lying, are you?" And popped me on the shoulder, you know,
 
 [00:44:34] Art Bell:  
 Boy, boy, you know, I'd be thinking he's trying to get the graph to spike.
@@ -906,7 +907,7 @@ But you know, these lie detector tests, it's not just like they ask you a series
 Oh boy!
 
 [00:45:45] Mike Rogers:  
-So, you know, you really get grilled, and so you don't you don't just go through the thing one time. What happened is Allen had gone through like two run-throughs of this thing, and somewhere along the line, and more or less in the middle of the testing series, something happened between him and the examiner where Allen got mad, thought that indeed this guy was bought off by the government for some reason, and and that in combination, that feeling because of something that the examiner said to him, and so he gets up and he pulls himself loose from the machine and he stomps out of the the room and and came back and I think I think he was like the second one tested. There was one before him, and he he had drawn the straw for second, I'd drawn straws for like fifth or something like that. So at that point, I volunteered to go in ahead of my my schedule, fifth place in line and went next after Allen, because I figured that somebody needed to to cool the situation down. I knew that we we couldn't just all get up and walk out, but because of Allen's anger, because knowing Allen's personality, I figured that his reaction there was was more his personality than anything, and we we didn't want to have this thing end that way.
+So, you know, you really get grilled, and so you don't you don't just go through the thing one time. What happened is Allen had gone through like two run-throughs of this thing, and somewhere along the line, and more or less in the middle of the testing series, something happened between him and the examiner where Allen got mad, thought that indeed this guy was bought off by the government for some reason, and and that in combination, that feeling because of something that the examiner had said to him, and so he gets up and he pulls himself loose from the machine and he stomps out of the the room and and came back and I think I think he was like the second one tested. There was one before him, and he he had drawn the straw for second, I'd drawn straws for like fifth or something like that. So at that point, I volunteered to go in ahead of my my schedule, fifth place in line and went next after Allen, because I figured that somebody needed to to cool the situation down. I knew that we we couldn't just all get up and walk out, but because of Allen's anger, because knowing Allen's personality, I figured that his reaction there was was more his personality than anything, and we we didn't want to have this thing end that way.
 
 So I I went in next, and the examiner kind of explained a little bit of what happened with Allen, but he wouldn't tell me a whole lot. He just he just said, well, you know, he thought I was the next one in. Only those guys knew who was in order because we'd drawn straws among us to go, you know, in order.
 
@@ -1047,7 +1048,7 @@ It was, it was just such a shock. It just, you know, combined with the pain and,
 Were they just standing around you, or were they communicating among themselves? Can you recall?
 
 [00:53:39] Travis Walton:  
-Well, they were, you know, kind of standing over me. At least one of them was closer than the others. And when I saw them, I just involuntarily sort of lashed out at them. And I, I was just so weak that it was just more of a push than anything. And my, my arm hit him in the chest and knocked him back into, to the other one.
+Well, they were, you know, kind of standing over me. At least one of them was closer than the others. And when I saw him, I just involuntarily sort of lashed out at him. And I, I was just so weak that it was just more of a push than anything. And my, my arm hit him in the chest and knocked him back into, to the other one.
 
 [00:54:02] Art Bell:  
 Did he feel- I've never talked to anybody who's hit an alien before. Did he go over easily?
@@ -1224,12 +1225,16 @@ Yeah, there was like panels where light was coming through. You know, whether th
 He hurried me out of this large room, down a hallway to another room, where there were some more people like him.
 
 [01:00:47] Art Bell:  
-All right, that's where we're going to have to break it off. You two take it easy for a few moments. It's a great cliffhanger point anyway, and we'll be right back. It absolutely is. I make no guarantees about getting to the telephone. We're going to let this story unwind as it needs to unwind.
+All right, that's where we're going to have to break it off. You two take it easy for a few moments. It's a great cliffhanger point anyway, and we'll be right back.
 
+[01:00:58] Art Bell:  
+It absolutely is. I make no guarantees about getting to the telephone. We're going to let this story unwind as it needs to unwind.
+
+[01:01:06] Art Bell:  
 And in just a moment, we will return to our guests, Travis Walton, the abductee, Mike Rogers, the crew chief in the group in which Mr. Walton was present when he was abducted. We'll get back to them in just a moment.
 
 [01:01:29] Art Bell:  
-Right, back now to my guests, Mike Rogers and Travis Walton. Hi there, you two. We're back again. Travis, I just got a fax from somebody in Washington, and they asked the following: "Though there are many questions I'd like to ask both Mike and Travis, my main question is why the human-type being, the one who showed Travis the star map, was never shown in the movie?"
+All right, back now to my guests, Mike Rogers and Travis Walton. Hi there, you two. We're back again. Travis, I just got a fax from somebody in Washington, and they asked the following: "Though there are many questions I'd like to ask both Mike and Travis, my main question is why the human-type being, the one who showed Travis the star map, was never shown in the movie?"
 
 [01:01:56] Travis Walton:  
 Yeah, that's very curious, you know. And I've always been really amazed at how many times I've been interviewed over the years in which this, this being is just kind of like excluded from, from the report. You know, it came off that way from the very start.
@@ -1312,7 +1317,7 @@ Oh, yeah. You know, I just ran just as hard as I could down across the bridge. T
 Did you? Let me ask you, Travis. Did you know where you were when you, when you regained consciousness and looked around? Did you recognize where you were?
 
 [01:05:33] Travis Walton:  
-Well, at first I didn't, but I figured out the stretch of road and the lights down there, where I must be. And, and then ran down into the town. The closer I got, of course, the more I knew that it was the town.
+Well, at first I didn't, but I figured out the stretch of road and the lights down there, where I must be. And, I then ran down into the town. The closer I got, of course, the more I knew that it was the town.
 
 [01:05:48] Art Bell:  
 Sure.
@@ -1409,7 +1414,7 @@ Yeah, when, when you go through something like this tonight with Mike, and you s
 [01:09:51] Travis Walton:  
 Yeah, you know, it never failed to just get me all wrenched up inside. And for a long time, I didn't talk about it hardly at all.
 
-But when the movie happened, you know, I was kind of in a situation where, you know, I was being pressed for large numbers of interviews all of a sudden, and I was afraid that it was going to just make me so sick of the subject I'd never could speak of it again. It would just build up to a point where it'd get worse and worse. But actually, it kind of had a desensitizing effect on me.
+But when the movie happened, you know, I was kind of in a situation where, you know, I was being pressed for large numbers of interviews all of a sudden, and I was afraid that it was going to just make me so sick of the subject I never could speak of it again. It would just build up to a point where it'd get worse and worse. But actually, it kind of had a desensitizing effect on me.
 
 [01:10:19] Art Bell:  
 Yeah.
@@ -1425,9 +1430,9 @@ Well, there were only three of us that took these- this new series of tests.
 
 What happened was there was a fellow by the name of Jerry Black who caught wind of the movie being made, just, just as the movie was beginning to be filmed, yeah, back in the summer of 1992. And Jerry Black approached the screenwriter Tracy Tormé on the phone at first, and, and he was trying to get Tracy to cease the- the movie to chop it off because he said that, you know, this, this whole thing is a hoax.
 
-Jerry Black, a personal friend of some major skeptics, although he himself is a believer in the UFO phenomena, and that was his first initial approach to this thing.
+Jerry Black was a personal friend of some major skeptics, although he himself is a believer in the UFO phenomena, and that was his first initial approach to this thing.
 
-And then after launching eventually a whole new investigation into the thing, because Jerry Black, a UFO investigator, he came to the point to where he thought, well, what we need now is, is some new tests because the first tests, everybody took them, everybody passed, even Allen Dalis, of course, according to the police report that was- finally came through after all these years, showed that Allen passed the part of the test that he took, but what Jerry Black wanted for his own personal conclusion to his investigation was a new lie detector test for me and Travis and Allen Dalis, who he considered to be the lead characters of the thing. Allen, because Allen was not only lead character but was the one who had an inconclusive test in 1975.
+And then after launching eventually a whole new investigation into the thing, because Jerry Black is a UFO investigator, he came to the point to where he thought, well, what we need now is, is some new tests because the first tests, everybody took them, everybody passed, even Allen Dalis, of course, according to the police report that was- finally came through after all these years, showed that Allen passed the part of the test that he took, but what Jerry Black wanted for his own personal conclusion to his investigation was a new lie detector test for me and Travis and Allen Dalis, who he considered to be the lead characters of the thing. Allen, because Allen was not only a lead character but was the one who had an inconclusive test in 1975.
 
 So in February, first week of February in 1993, just a month and a half before the movie came out, we all submitted to a new lie detector test, and Jerry Black chose the same state police polygraph examiner, Cyrus Gilson, who then had, you know, 20 years’ experience, something like that. He, he had been in it all these years since then, and he was a very experienced examiner at the time in 1975.
 
@@ -1479,10 +1484,10 @@ Right. No, I understand that, that you were not the one called, but surely someb
 [01:15:14] Mike Rogers:  
 Well, see, this is where I kind of got left out. Everything that happened when Travis's brother and brother-in-law went out and and picked him up, he- he was- actually had already been transported down to Phoenix, and was beginning this this process of of being analyzed by doctors and hypnotists and psychotherapists and every every expert that they could throw at him.
 
-I didn't even know that he was returned for almost a whole day after he had actually been returned. I- nobody even told me for a long time. Of course, when I did learn of it, you know, I was elated. I was, I was thrilled. I was, I was relieved. You know, and-
+I didn't even know that he was returned for almost a whole day after he had actually been returned. I- nobody had even told me for a long time. Of course, when I did learn of it, you know, I was elated. I was, I was thrilled. I was, I was relieved. You know, and-
 
 [01:15:57] Travis Walton:  
-Well, you see, what happened at the time was my brother had been watching what had been happening to my mother and and the way the the police and the media were just unmerciful. You know, she'd had to be sedated and and the kinds of things that were being done to the family and in the community and everything. They just felt that, you know, he said, "That mob is not going to get hold of this guy."
+Well, you see, what happened at the time was my brother had been watching what had been happening to my mother and and the way the the police and the media were just unmerciful. You know, she'd had to be sedated and and the kinds of things that were being done to the family and in the community and everything. They just felt that, you know, he said, "Oh, that mob is not going to get hold of this guy."
 
 [01:16:20] Art Bell:  
 How, how were they treating it in the media, Travis? Well, you must have read all the clippings now. Were they making a big joke out of it? Was it a murder mystery in the media? What were they doing?
@@ -1583,7 +1588,7 @@ For some craft to come back, and for you to then understand exactly what happene
 Yeah, in other words, we would like for the mystery to be solved. You know, by, by somehow, some- maybe not being the person that gets out there and solves it, but you know, it would be nice for it to be known. If it's going to remain a mystery, I'd just as soon get on with my life.
 
 [01:20:49] Art Bell:  
-Yeah, I can understand that, getting- wanting to get on with your life. Travis, what of of your whole experience, of what you remember of it, was the the worst and most terrifying moment for you? I mean, when you flash back on it and you think of the worst, what was that worst moment?
+Yeah, I can understand that, getting- wanting to get on with your life. Travis, what of of your whole experience, of what you remember of it, what was the the worst and most terrifying moment for you? I mean, when you flash back on it and you think of the worst, what was that worst moment?
 
 [01:21:10] Travis Walton:  
 Now, well, you know, suddenly seeing them and their eye- the way their eyes just seem to look into me.
