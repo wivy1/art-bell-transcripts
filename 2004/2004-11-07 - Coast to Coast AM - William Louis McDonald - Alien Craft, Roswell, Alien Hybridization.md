@@ -510,6 +510,18 @@ Probably not in the U.S. It certainly made a big splash in the German airwaves, 
 [00:40:26] Art Bell:  
 I realize that, sir, and that's the reason. That's the reason I trotted it right out here as soon as I got the text. This man is exactly right. Listen, Sean Hogan has gone to a lot of trouble. So through the top of the hour, just a few moments away, I want you to hear Sean Hogan's work. I think you heard it once, but you never heard the final polished product. So let's play a bit of this for you.
 
+[00:40:49] Art Bell (recording):  
+First-time caller line, you are on the air.
+
+[00:40:53] Art Bell (recording):  
+As it passed overhead, the stars and the nearly full moon at the time went away.
+
+[00:41:00] Art Bell (recording):  
+This is going to be something.
+
+[00:42:03] Art Bell (recording):  
+Wildcard line, you're on the air.
+
 [00:43:21] Art Bell:  
 Ladies and gentlemen, that's Sean Hogan, and I am Art Bell. See you in a moment.
 
