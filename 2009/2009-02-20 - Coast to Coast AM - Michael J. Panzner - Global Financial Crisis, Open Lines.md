@@ -262,7 +262,13 @@ Okay, I don't mean to laugh, but our economy is too big to do that. There's not 
 Well, it's just a thought I was going to throw out there, and thank you for taking my call.
 
 [00:31:29] Art Bell:  
-Thank you for making it, and have a very, very good morning. On the first-time caller line, you're on the air. Turn your radio off, please. Turn your radio off, please. There you go. Okay. And got to get it all the way off. All right. Hello. I guess not. Too bad. They waited. They tried. They turned down the radio, and then they didn't speak. West of the Rockies, you're on the air. Good morning.
+Thank you for making it, and have a very, very good morning.
+
+[00:31:32] Art Bell:  
+On the first-time caller line, you're on the air. Turn your radio off, please. Turn your radio off, please. There you go. Okay. And got to get it all the way off. All right. Hello. I guess not. Too bad. They waited. They tried. They turned down the radio, and then they didn't speak.
+
+[00:31:56] Art Bell:  
+West of the Rockies, you're on the air. Good morning.
 
 [00:31:59] Caller 5 (David):  
 Good morning.
@@ -364,7 +370,10 @@ Too many people to house. Too many whatever.
 Yeah, eventually the everything is going to shut down because it's just going to be too much, too much to handle, and people are going to rely on too much. All the things that we have are going to be obsolete because we're taking advantage of everything. It's called overpopulation. It's called overpollution. It's called because of things that are happening too fast. Things are going too quick.
 
 [00:36:36] Art Bell:  
-All right, I think I've got the picture. I don't know that I would attribute it to overpopulation. Actually, the population in the United States is fairly stable and perhaps even a little on the decline. And if you look at, for example, China right now, you're talking about some serious population, and they still have GDP that is positive. It's not to say they're going to not get in some trouble because obviously their exports aren't being scooped up as they were. But you know, I worldwide, I guess, population surely is an issue, but I'm not sure that it is the focus nor the reason for the current financial disaster. Wildcard line, you are on the air. Good morning.
+All right, I think I've got the picture. I don't know that I would attribute it to overpopulation. Actually, the population in the United States is fairly stable and perhaps even a little on the decline. And if you look at, for example, China right now, you're talking about some serious population, and they still have GDP that is positive. It's not to say they're going to not get in some trouble because obviously their exports aren't being scooped up as they were. But you know, I worldwide, I guess, population surely is an issue, but I'm not sure that it is the focus nor the reason for the current financial disaster.
+
+[00:37:20] Art Bell:  
+Wildcard line, you are on the air. Good morning.
 
 [00:37:25] Caller 7 (Tommy):  
 Hi, this is Tommy in Texas.
@@ -558,7 +567,7 @@ You know, you get episodes like the Madoff thing, for example, or the Stanford F
 Well, since you mentioned Madoff and Stanford, do you think there are many of these yet ahead of us? Now, of course, when you know when the I guess the tide goes down, then all of these people have been doing this kind of thing suddenly are exposed because they can't come up with the money that everybody wants, and so we begin discovering them as we are now. Are there many more of them out there?
 
 [01:16:05] Michael J. Panzner:  
-I think that's absolutely the case. Whether they're on the same scale, probably not. I mean, I don't know the answer to that. I mean, there's something to be said for the fact that because they were fairly large, it was easier to sort of see them come out, you know, come to light sooner because you're just talking about a lot of money, and money is tight in many respects. So, but yeah, I mean, but if you look, you know, I think you're referring to the quote from Warren Buffett that when the tide goes out, we see who's naked. And in fact, that's the truth. And that's what we've had historically when you've had sort of booms end, economic booms and financial crises unfold. It really exposes a lot of rot. And you know, if you think about it, if everybody's making money, they don't really pay a lot of attention to the sort of the small details and the due diligence. They just say, you know what, I'm making money. The times are good. Let it roll. And it's only when the sort of things turn around and they're suddenly feeling pressure and they start to sort of dig more deeply because they're worried about losing money. That's when you find out. You know, all this stuff comes out. So a lot of people think frauds happen during the hard times. They do, but it's surprising how many people got away with during the good times because it was so easy.
+I think that's absolutely the case. Whether they're on the same scale, probably not. I mean, I don't know the answer to that. I mean, there's something to be said for the fact that because they were fairly large, it was easier to sort of see them come out, you know, come to light sooner because you're just talking about a lot of money, and money is tight in many respects. So, but yeah, I mean, but if you look, you know, I think you were referring to the quote from Warren Buffett that when the tide goes out, we see who's naked. And in fact, that's the truth. And that's what we've had historically when you've had sort of booms end, economic booms and financial crises unfold. It really exposes a lot of rot. And you know, if you think about it, if everybody's making money, they don't really pay a lot of attention to the sort of the small details and the due diligence. They just say, you know what, I'm making money. The times are good. Let it roll. And it's only when the sort of things turn around and they're suddenly feeling pressure and they start to sort of dig more deeply because they're worried about losing money. That's when you find out. You know, all this stuff comes out. So a lot of people think frauds happen during the hard times. They do, but it's surprising how many people got away with during the good times because it was so easy.
 
 [01:17:24] Art Bell:  
 It was amazing. I mean, to imagine something the size of what $50 billion-they say-in the Madoff case-that's just incredible. And now they're saying that nobody can even find any evidence of actual trades that were ever made.
