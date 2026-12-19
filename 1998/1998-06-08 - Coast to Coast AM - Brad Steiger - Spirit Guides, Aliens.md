@@ -1126,13 +1126,13 @@ Oh, sure.
 Putting this information out to the public. And my question for Mr. Steiger is, have you done any investigation into Aboriginal Dreamtime? And if you did, what did you learn?
 
 [01:44:10] Brad Steiger:  
-If you mean Aboriginal, like in Australia?
+If you mean Aboriginal…
 
-[01:44:13] Caller 4 (Wolf):  
-Yeah.
+[01:44:12] Caller 4 (Wolf):  
+Like in Australia.
 
-[01:44:14] Brad Steiger:  
-Okay. Because Aboriginal also means our own original people, of course. So on this continent, yes, I have done a great deal of research with Aboriginal Dreamtime, but I've not done any with the Australian people, other than correspondence and people who've sent me material, but no direct experience.
+[01:44:13] Brad Steiger:  
+Yeah. Okay. Because Aboriginal also means our own original people, of course. So on this continent, yes, I have done a great deal of research with Aboriginal Dreamtime, but I've not done any with the Australian people, other than correspondence and people who've sent me material, but no direct experience.
 
 [01:44:32] Caller 4 (Wolf):  
 But it's you would say it's pretty much the same.
