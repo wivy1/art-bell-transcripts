@@ -97,7 +97,7 @@ Ah, yes, I know.
 And so we're...
 
 [00:28:42] Art Bell:  
-It was very troubled. They were on the air and off the air, and satellite troubles, and that's what I say. There's no point going into all the reasons for it. But yeah.
+It was very troubled. They were on the air and off the air, and satellite troubles, and that's what I say. There's no point in going into all the reasons for it. But yeah.
 
 [00:28:53] Caller 1 (George):  
 By the way, we were awfully disappointed. We didn't get your Halloween show.
@@ -112,7 +112,7 @@ But that's all right.
 Anyway, as you well know, KSD has a gigantic signal, and this will open it up to all of St. Louis and well beyond.
 
 [00:29:11] Caller 1 (George):  
-Ah, by the way, do you know if we're going to get the full three hours back or Roger Fredinburg or not?
+Ah, by the way, do you know if we're going to get the full three hours back of Roger Fredinburg or not?
 
 [00:29:17] Art Bell:  
 Yes, you are.
@@ -157,7 +157,7 @@ Yes, it can happen.
 How are you doing tonight?
 
 [00:30:17] Art Bell:  
-Very well.
+Very well, thank you.
 
 [00:30:17] Caller 2:  
 You sound upbeat.
@@ -355,7 +355,7 @@ I know it was very, a very interesting one. Now, as far as the, the creation sit
 Yes.
 
 [00:37:43] Caller 4:  
-You know, you've often asked that, and I think the fellow that answered, "Better take our free will of choice," would be the actually the only way that everyone could know that that was a supreme being. And he said he'd never do that. But my husband says there's only one new thing on this earth, and that's a baby, because it's a fresh from and a fresh over.
+You know, you've often asked that, and I think the fellow that answered that to take our free will of choice would be the actually the only way that everyone could know that that was a supreme being. And he said he'd never do that. But my husband says there's only one new thing on this earth, and that's a baby, because it's a fresh from and a fresh over.
 
 [00:38:04] Art Bell:  
 Yeah, I know. Well, I thought some evidence of creation might have been the, the birth of stars. You're talking about babies. The photograph yesterday, ma'am, was absolutely...
@@ -430,7 +430,7 @@ Right.
 So I'm, I'm, you know, I was watching Talkback Live on CNN yesterday, and they were trying to feed us this crap. Compassion, my tail end. The compassion we ought to be feeling is for our own people.
 
 [00:40:22] Caller 5 (Chris):  
-Correct. She made the comment of why did he have to do this, especially at Christmas time? Don't she know that they're tearing families apart? And a little light bulb just lit up above my head, it dawned on me, well, that President Clinton, you know, I believe he is a communist, and they really the Communist Manifesto doesn't really protect families; they protect individuals. So he wants he's
+Correct. She made the comment of why did he have to do this, especially at Christmas time? Don't she know that they're tearing families apart? And a little light bulb just lit up above my head, and it dawned on me, well, that President Clinton, you know, I believe he is a communist, and they really the Communist Manifesto doesn't really protect families; they protect individuals. So he wants he's
 
 [00:40:48] Art Bell:  
 Not The families, sir.
@@ -477,7 +477,7 @@ I was wondering last night you were talking to Stan Deyo.
 Yes.
 
 [00:47:26] Caller 6:  
-Okay, I live in Stockton, which is about forty miles south of Sacramento. I was wondering what the implications be of what's going on L.A. over here in Sacramento. Well, I'm about forty miles south there.
+Okay, I live in Stockton, which is about forty miles south of Sacramento. I was wondering what would the implications be of what's going on L.A. over here in Sacramento. Well, I'm about forty miles south there.
 
 [00:47:38] Art Bell:  
 Are you familiar with the term gurgle?
@@ -492,7 +492,7 @@ Well, it's not a term, I suppose. It's just a word, isn't it? Gurgle.
 Mm-hmm.
 
 [00:47:47] Art Bell:  
-Gurgle, gurgle. That would be a term. But look, Nevada. Depending on whose future maps are... you want to read, Nevada also is with the fishes. So you know, I mean, we got to live this one day at a time. And where are you going to hide? Right.
+Gurgle, gurgle. That would be a term. But look, Nevada. Depending on whose future maps are... you want to read, Nevada also is with the fishes. So you know, I mean, we've got to live this one day at a time. And where are you going to hide? Right.
 
 [00:48:05] Caller 6:  
 That's true.
@@ -560,7 +560,7 @@ Did you happen to see the Hubble picture?
 Yes.
 
 [00:51:16] Art Bell:  
-Okay, well that was kind of like watching Genesis, sir, in action. That's the way I viewed it. Kind of like watching Genesis in action. God, it was incredible. Absolutely, a stopper. And I called my wife and I said, "You've got to see this." Just awesome. I've got to have that photograph. I don't care what it takes. I've got to have it. Creation, actual, in progress, creation, albeit seven thousand years ago, but creation. It almost looked like... I would call it... I, I love naming things. The tree of life. Didn't it look like a giant tree trunk with branches, and at the end of the branches, like a lit Christmas tree, the birth of stars. Totally awesome.  
+Okay, well that was kind of like watching Genesis, sir, in action. That's the way I viewed it. Kind of like watching Genesis in action. God, it was incredible. Absolutely, a stopper. And I called my wife in. I said, "You've got to see this." Just awesome. I've got to have that photograph. I don't care what it takes. I've got to have it. Creation, actual, in progress, creation, albeit seven thousand years ago, but creation. It almost looked like... I would call it... I, I love naming things. The tree of life. Didn't it look like a giant tree trunk with branches, and at the end of the branches, like a lit Christmas tree, the birth of stars. Totally awesome.  
 
 East of the Rockies, you're on the air. Hi. Hello?
 
@@ -613,7 +613,7 @@ Okay. Am I live right now?
 You still have your radio on, don't you?
 
 [00:53:00] Caller 8:  
-Sorry, I'm sitting down in the solar way and trying to get away from it. But
+Sorry, I'm sitting down in the cellar way and trying to get away from it. But
 
 [00:53:05] Art Bell:  
 I see. Well, it's confusing because there is a delay. That's the first thing about AM radio you've got to know. Talk shows, we have a delay, seven seconds, and if you sit there listening to your own voice, it's going to make you sound very confused.
@@ -643,7 +643,7 @@ Oh, okay. Well, that's even well, that's just as tricky. I. Yes, it is. It is. A
 No, it's the first night you've heard us. I took calls from Rochester all for about an hour last night. Nothing but. Okay,
 
 [00:54:03] Caller 8:  
-Then second night.
+Then that's the second night.
 
 [00:54:04] Art Bell:  
 Yeah.
@@ -811,7 +811,7 @@ The Mighty WMC. Yes, sir.
 Yes. You were talking with the guy about the FM station, the AM station, the paperwork being just about the same. At all.
 
 [01:00:23] Art Bell:  
-Well, now it depends on which filing. If you're filing a very complicated filing where you're putting up a very directional AM signal, then, yes, it does get far more complicated. All your
+Well, now it depends on what you're filing. If you're filing a very complicated filing where you're putting up a very directional AM signal, then, yes, it does get far more complicated. All your
 
 [01:00:35] Caller 10:  
 Field strength readings and
@@ -847,7 +847,7 @@ Six thousand. Are you going to use an SCA also?
 I think so. Yeah.
 
 [01:01:20] Caller 10:  
-Ah, we're going to put something special on there for special subscribers.
+Ah, do I put something special on there for special subscribers?
 
 [01:01:26] Art Bell:  
 Well, it's a definite possibility. Oh yeah, look, we're, we're going to do the whole thing. I'm really looking forward to it. I'm very excited about it. And you've got to admit, it's a pretty cool day. You know, the filing date closed, so I can talk about it now. The filing date closure was November second, the seventy-fifth anniversary of broadcasting. Pretty neat, huh?
@@ -900,7 +900,7 @@ I'm surprised. First time I tried to call and got in there.
 Well, that's why we have this first time caller line, so that people trying to get through can get through.
 
 [01:08:07] Caller 11 (Ron):  
-Right on. I just wanted to leave you message that I also sent you the, the picture of the I call it the pre-birth of the star through AOL.
+Right on. I just wanted to leave you a message that I also sent you the, the picture of the I call it the pre-birth of the star through AOL.
 
 [01:08:16] Art Bell:  
 Now, will it come in in some sort of hex form?
@@ -924,7 +924,7 @@ Now, did you actually see it turn to a star? Did it go that far? Well,
 The one they showed on the network, yes.
 
 [01:09:08] Caller 11 (Ron):  
-Okay. Well, the picture that, that NASA releases, it's like these dark, almost like tree trunk fingers.
+Okay. Well, the picture that, that NASA released is like these dark, almost like tree trunk fingers.
 
 [01:09:17] Art Bell:  
 That's what I saw. Tree trunks. Yeah.
@@ -936,7 +936,7 @@ Yeah, conglomerating together, but they don't fit into the
 One on the network actually showed a star out on the end of one of the branches of the trunk. It's the only way I can think to put it, and several stars, and it was just an amazing thing. You thought, you thought creepy, huh?
 
 [01:09:41] Caller 11 (Ron):  
-Well, that was my first reaction. It's kind of a kind of scary looking. You know, first time ever seen anything quite like that.
+Well, that was my first reaction. It's kind of a kind of scary looking. You know, the first time I've ever seen anything quite like that.
 
 [01:09:49] Art Bell:  
 Well,
@@ -1035,7 +1035,7 @@ Sir, sir, your second story is in conflict with your first.
 Well, maybe the same asteroid that deposited all the oil, killed the dinosaurs, and the dinosaurs. However, the biomass in, in the living dinosaurs wouldn't fuel a Honda Civic for more than a year or two.
 
 [01:12:37] Art Bell:  
-All right, thank you. Well, I appreciate your theories, but I think it is generally accepted, is it not, that the dinosaurs contributed greatly to the substance we know as raw petroleum. I think that is true. At least that's what I always thought. Maybe I'm wrong. Now, at first, he said there's nothing going to hit the Earth, and then he said, "Well, the oil came from a a grazing," he called it, of the Earth by an asteroid. Can't have it both ways, or I guess maybe you can. East of the Rockies, you're on the air. Good morning.
+All right, thank you. Well, I appreciate your theories, but I think it is generally accepted, is it not, that the dinosaurs contributed greatly to the substance we know as raw petroleum. I think that is true. At least that's what I always thought. Maybe I'm wrong. Now, at first, he said there's nothing going to hit the Earth, and then he said, "Well, the oil came from a a grazing," he called it, of the Earth by an asteroid. You can't have it both ways, or I guess maybe you can. East of the Rockies, you're on the air. Good morning.
 
 [01:13:15] Caller 13 (Eddie):  
 Hello, Art.
@@ -1116,7 +1116,7 @@ Okay. Well, first of all, I just I also heard through a friend of mine that you 
 I did the morning show on KENI. Yeah.
 
 [01:16:01] Caller 14 (Jeff):  
-Well, I was real surprised because, geez, how come he left? You know, after listening to your shows for the last couple of nights, and a friend of mine tell me I used to listen to you all the time. I, I said, geez, I guess maybe you, you didn't like Alaska or something.
+Well, I was real surprised because, geez, how come he left? You know, after listening to your shows for the last couple of nights, and a friend of mine told me he used to listen to you all the time. I, I said, geez, I guess maybe you, you didn't like Alaska or something.
 
 [01:16:14] Art Bell:  
 No, you're wrong. I lived there, three years, and I loved it. I absolutely loved it.
@@ -1242,7 +1242,7 @@ Madman Markham.
 Wonderful. What's he up to now?
 
 [01:22:21] Art Bell:  
-More of the same. Now, he didn't go into detail, and he was supposed to call me up at nine o'clock tonight, and didn't. But Madman, Madman's telephone is disconnected because I warned him. I told him if he gave out his phone number on a national show like this, and people were calling him up from Hawaii in the middle of the night, and you know he wouldn't get any sleep, and he was turning into more of a madman, and so we had to disconnect his phone. But Madman will come back on and do an encore performance and tell us how his experiments have gone. So it'll be interesting.
+More of the same. Now, he didn't go into detail, and he was supposed to call me up at nine o'clock tonight, and didn't. But Madman, Madman's telephone is disconnected because I warned him. I told him if he gave out his phone number on a national show like this, and people were calling him up from Hawaii in the middle of the night, and you know he wasn't getting any sleep, and he was turning into more of a madman, and so he had to disconnect his phone. But Madman will come back on and do an encore performance and tell us how his experiments have gone. So it'll be interesting.
 
 It'll be coming on one of these days soon.
 
@@ -1541,7 +1541,7 @@ Would you?
 Yeah, it could wait.
 
 [01:50:14] Art Bell:  
-All right, thank you. I appreciate. I mean, I, I, you know, it's kind of open to everything. But if I get going with ghost stories, I won't be able to stop it. You know what I mean?
+All right, thank you. I appreciate it. I mean, I, I, you know, it's kind of open to everything. But if I get going with ghost stories, I won't be able to stop it. You know what I mean?
 
 [01:50:22] Caller 17:  
 I know. Hey, you have a, you have a Kenwood eight thirty.
@@ -1553,7 +1553,7 @@ I do.
 I had a Kenwood TS-930.
 
 [01:50:29] Art Bell:  
-And it still got tubes in it, glow in the dark tubes, and I'm not giving it up.
+And it's still got tubes in it, glow in the dark tubes, and I'm not giving it up.
 
 [01:50:33] Caller 17:  
 You know what? I, I wouldn't blame you because I had a TS-930 with automatic antenna tuner and the whole nine yards.
@@ -1598,7 +1598,7 @@ I'm in Las Vegas.
 Fabulous Las Vegas. KVEG eight four zero.
 
 [01:51:32] Caller 18:  
-Affirmative. Anyway, the reason I called was that I got a little audio tape that I'd like to send you, and I don't know where to send it.
+Affirmative. Anyway, the reason I called was that I've got a little audio tape that I'd like to send you, and I don't know where to send it.
 
 [01:51:44] Art Bell:  
 And so you wish my address?
@@ -1652,10 +1652,10 @@ Even, even the ones that got them twice.
 Oh, yes, sir, you're absolutely correct. They are very impressive indeed, aren't they?
 
 [01:52:35] Caller 18:  
-Yes, they are. Anyway, Art, I love Dreamland and try to tune in every time I can get you. I just wish that KVEG aired... would aired live. Yeah.
+Yes, they are. Anyway, Art, I love Dreamland and I try to tune you in every time I can get you. I just wish that KVEG aired... would air it live. Yeah.
 
 [01:52:45] Art Bell:  
-Well, thing is, at least they're airing it, sir. And ten o'clock is not a bad hour to start Dreamland. So
+Well, the thing is, at least they're airing it, sir. And ten o'clock is not a bad hour to start Dreamland. So
 
 [01:52:51] Caller 18:  
 That's true.
@@ -1877,7 +1877,7 @@ Yeah, but the first thing is Linda Moulton Howe, and she had a thing on PBS.
 Yes. Mm-hmm.
 
 [01:58:22] Caller 21 (Jeremiah):  
-For like, I think it was three-hour special called Strange Harvest.
+For like, I think it was a three-hour special called Strange Harvest.
 
 [01:58:25] Art Bell:  
 Yes.
@@ -2357,7 +2357,7 @@ And I get you in about sixteen different ways, probably on the coast here.
 You do well.
 
 [02:36:50] Caller 27:  
-I get five or six stations. I get as far as Spokane, sometimes Salt Lake, sometimes Reno, sometimes Eugene, sometimes Portland.
+I can get five or six stations. I get as far as Spokane, sometimes Salt Lake, sometimes Reno, sometimes Eugene, sometimes Portland.
 
 [02:36:59] Art Bell:  
 All depends on the atmosphere.
@@ -2375,7 +2375,7 @@ I want to ask you something else.
 Sure.
 
 [02:37:11] Caller 27:  
-With all the things that we... you talk about on your show, how do you balance it without getting too anxious about the possibilities of the things that could happen? I know, you know, you encourage people not get paranoid.
+With all the things that we... you talk about on your show, how do you balance it without getting too anxious about the possibilities of the things that could happen? I know, you know, you encourage people not to get paranoid.
 
 [02:37:26] Art Bell:  
 No, I do. I do, and I balance myself in a lot of different ways, ma'am. And I don't always succeed, and I don't mean to give that impression. There are times when I am affected by what I do, but I try. I mean, you know, life is life, and if a comet's going to come crashing in Earth, basically, I can't stop it.
@@ -2535,7 +2535,7 @@ I can give you three of them.
 Wow.
 
 [02:48:29] Caller 29 (Nick):  
-I have the web address to NASA, and if you want that, I can get that to you over the air.
+I have the web address to NASA, and if you want that, I can give that to you over the air.
 
 [02:48:34] Art Bell:  
 Well, you're, you're welcome. Is it a long address?
@@ -2555,7 +2555,7 @@ That's how I did it.
 All right. There you go. These long. These. I'm telling you, I let people give out web addresses, and it's, it's just almost impossible. I mean, it goes on and on and on and on. They've got to figure out an easier way to get addresses on the web.
 
 [02:49:14] Caller 29 (Nick):  
-Oh yeah, definitely. They, they're just getting too long now. They got I mean almost thirty characters at least now. I know. And then they get longer and longer. You get files and stuff like that. I know. They'll shorten up eventually. Hey, what about that picture, though? I
+Oh yeah, definitely. They, they're just getting too long now. They got I mean almost thirty characters at least now. I know. And then they get longer and longer as you get files and stuff like that. I know. Don't shorten up eventually. Hey, what about that picture, though? I
 
 [02:49:27] Art Bell:  
 Think I've never in my life seen anything like it. I look forward to the high quality image that I'll get on my computer.
@@ -2567,13 +2567,13 @@ Oh yeah, they got three different kinds. They got a real general medium color re
 When you, yeah, when you looked at it, and when you sit there and look at it, what kind of feeling comes over you?
 
 [02:49:49] Caller 29 (Nick):  
-A sheer awesome and power. That's the best way to describe it. And to be honest, I'm not a real religious person, but when I did see that, it did kind of like it looks like almost the hand of God or something like that. That's what I thought. I saw the three fingers, almost like the hand of God, you know, encompassing a star or something. It is pretty amazing sight. And I can't even believe how big this is. I mean, they, they found the news that this thing-the Earth is one little dot on this page.
+A sheer awesome and power. That's the best way to describe it. And to be honest, I'm not a real religious person, but when I did see that, it did kind of like it looks like almost the hand of God or something like that. That's what I thought. I saw the three fingers, almost like the hand of God, you know, encompassing a star or something. It is a pretty amazing sight. And I can't even believe how big this is. I mean, they, they said on the news that this thing-the Earth is one little dot on this page.
 
 [02:50:15] Art Bell:  
 Sir, it seems illogical to me that there, that there is not a, a higher force behind it.
 
 [02:50:22] Caller 29 (Nick):  
-Yeah, it's incredible. It's just amazing. This actual seven thousand years ago. You know where we where we seven thousand years from now? So
+Yeah, it's incredible. It's just amazing. This actual seven thousand years ago. You know, where are we, where are we seven thousand years from now? So
 
 [02:50:29] Art Bell:  
 Yeah, I... it's wonderful. I mean, it's almost like a 2010 where you know something wonderful is going to happen. Well, that photograph is almost something wonderful.
@@ -2756,7 +2756,7 @@ You do.
 Yeah. I mean, well, not with you, but by myself.
 
 [02:59:30] Art Bell:  
-Well, that'd be all right. You have to go with me.
+Well, that'll be all right. You don't have to go with me.
 
 [02:59:33] Caller 31 (Joseph):  
 I'm always interested in. I called you about the crop circles a while back.
@@ -2828,7 +2828,7 @@ I thank you, my friend. Okay, take care. I'm not an investigator. I am... I repe
 Back we go east of the Rockies. You're on the air. Hi.
 
 [03:04:03] Caller 33:  
-How you doing tonight?
+How are you doing tonight?
 
 [03:04:04] Art Bell:  
 Okay. Where are you?
@@ -2870,7 +2870,7 @@ That was a computerized digital enhancement. The, the actual video that she had 
 Well, the reason you can't get anybody interested is because Linda Thompson hurt herself.
 
 [03:05:50] Caller 33:  
-Well, I agree with that, but I'm saying, as an individual, let's, let's set her aside and say, yes, she's, she's a nutcase. I don't disagree with that. I
+Well, I agree with that, but I'm saying, as an individual, let's, let's set her aside and say, yes, she's, she's a nutcase. I don't disagree with that at all. I
 
 [03:06:00] Art Bell:  
 Didn't say that.
