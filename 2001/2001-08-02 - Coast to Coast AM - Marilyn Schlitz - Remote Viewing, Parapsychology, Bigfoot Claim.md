@@ -728,10 +728,10 @@ Frances and Tricky.
 Hello, Frances.
 
 [00:28:00] Caller 2 (Frances):  
-Hi. How are you? Anyway, the fellow with the Bigfoot, if he had to lift it up with a winch, and now he has the Y2K fallout shelter.
+Hi. How are you? Anyway, the fellow with the Bigfoot, if he had to lift it up with a winch, and now he has it in the Y2K fallout shelter.
 
 [00:28:10] Art Bell:  
-What he said.
+That's what he said.
 
 [00:28:11] Caller 2 (Frances):  
 How did he get it in there?

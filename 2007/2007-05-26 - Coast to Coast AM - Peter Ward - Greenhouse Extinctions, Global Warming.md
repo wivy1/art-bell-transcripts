@@ -365,7 +365,13 @@ They want nothing but death and destruction for your planet and your people.
 Well, we don't need. All right, thank you for the call. We don't need aliens to accomplish that. On a daily basis, we bring death and destruction to our fellow Earthlings all the time, on a fairly mass scale, actually. East of the Rockies, you're on the air.
 
 [00:29:17] Caller 8 (Frank):  
-Hello, Art. Hi. This is Frank calling from Brooklyn, New York.
+Hello, Art.
+
+[00:29:18] Art Bell:  
+Hi.
+
+[00:29:18] Caller 8 (Frank):  
+This is Frank calling from Brooklyn, New York.
 
 [00:29:21] Art Bell:  
 Yes, Frank.
@@ -422,7 +428,13 @@ Okay, well, I hope you do. He's, you know, time's getting on for him. Hey, you s
 All right. Well, I'm sure based on that, somebody will do exactly that and Google your name. First time caller line, you're on the air.
 
 [00:34:17] Caller 11 (Ron):  
-Hello, Art. Hello. Hello.
+Hello, Art.
+
+[00:34:18] Art Bell:  
+Hello.
+
+[00:34:19] Caller 11 (Ron):  
+Hello.
 
 [00:34:20] Art Bell:  
 Hello.

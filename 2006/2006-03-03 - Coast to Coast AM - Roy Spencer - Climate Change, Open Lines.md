@@ -2223,7 +2223,13 @@ Is that an urban legend? And so when this guy sleeps with his girlfriend, he fin
 Yeah, I appreciate it. Thank you. It's getting difficult, isn't it, on the internet to separate urban legend from fact? Very difficult. East of the Rockies, you're on the air. Hello.
 
 [02:24:30] Caller 25:  
-Hello. Hi. Is it me?
+Hello.
+
+[02:24:31] Art Bell:  
+Hi.
+
+[02:24:31] Caller 25:  
+Is it me?
 
 [02:24:32] Art Bell:  
 It well, it sounds like you, but we can't know for sure.

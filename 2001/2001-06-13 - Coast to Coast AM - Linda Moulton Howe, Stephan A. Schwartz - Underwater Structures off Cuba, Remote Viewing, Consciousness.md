@@ -520,7 +520,7 @@ Ah, that's true. And I am.
 Don't go too long.
 
 [00:53:41] Stephan A. Schwartz:  
-Actually, standing out next to a little creek.
+I'm actually standing out next to a little creek.
 
 [00:53:43] Art Bell:  
 Are you really?

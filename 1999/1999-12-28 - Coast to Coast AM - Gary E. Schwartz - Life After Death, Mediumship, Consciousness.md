@@ -368,7 +368,7 @@ That's right.
 You it wouldn't that be about the same thing as audio feedback?
 
 [00:55:17] Gary E. Schwartz:  
-Yes, exactly. In fact, we call it video feedback.
+Yes, exactly. As a matter of fact, we called it video feedback.
 
 [00:55:19] Art Bell:  
 Right.

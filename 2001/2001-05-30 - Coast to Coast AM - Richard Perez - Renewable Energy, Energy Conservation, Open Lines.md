@@ -62,7 +62,10 @@ No, but that's what
 Terms of literature.
 
 [00:15:17] Art Bell:  
-No, that's what web searches are for. So you go to a you know one of the search engines, enter that, and I'm sure you'll get all the world's information. That's what's good about the internet. If you have if you don't have the internet, wonder why you ought to get it. That's the answer. Any subject you care to know about can be discerned, boom, like that. You can go to one of the many find search engines on the web, enter a single word or a phrase, and literally have in front of you all of the information possible on that subject, including the one you just mentioned. So, if you've been iffy on the internet, you know, should I really get a computer and get involved? Yes, you should. It is a resource that in today's world you can't do without. You really, I mean, you could do without it. You can say, "The hell with it." But if you really want good information, the internet is the only way. West of the Rockies, you're on the air. Hello.
+No, that's what web searches are for. So you go to a you know one of the search engines, enter that, and I'm sure you'll get all the world's information. That's what's good about the internet. If you have if you don't have the internet, wonder why you ought to get it. That's the answer. Any subject you care to know about can be discerned, boom, like that. You can go to one of the many find search engines on the web, enter a single word or a phrase, and literally have in front of you all of the information possible on that subject, including the one you just mentioned. So, if you've been iffy on the internet, you know, should I really get a computer and get involved? Yes, you should. It is a resource that in today's world you can't do without. You really, I mean, you could do without it. You can say, "The hell with it." But if you really want good information, the internet is the only way.
+
+[00:16:23] Art Bell:  
+West of the Rockies, you're on the air. Hello.
 
 [00:16:26] Caller 2:  
 Hello.
@@ -988,6 +991,7 @@ No, no, no, no. I think the blackouts have everybody interested.
 [01:06:27] Art Bell:  
 Oh no, I agree with Richard. If you actually experience a blackout, you get really interested really fast. But that's not the majority of the nation just yet. It's a lot in California, and so those of you in California know when, without warning, it just goes out. Your house is like a tomb. Now, in parts of California, the temperatures reach life-threatening heights. I mean, they really do, life-threatening. You literally in the California desert, as well as the Nevada desert, you can't live. You just can't live. And with these sort of triple-digit temperatures beginning to spread like locusts, then the blackouts are going to spread like locusts too. And as they occur, I'm telling you just, if you want to know what it's like, I used to say this to everybody: just go outside if you know what you're doing and throw the main breaker on your house and turn off all the power and go back inside. It's like a tomb. If it's at night, it's exactly like a tomb. It's really frightening, and so that gets your attention very, very fast, and you begin thinking about energy independence like that. So Richard's, of course, correct. But the second and very good motivator also is when you open up your electric bill and you go, "Oh my God, what's happened here?" And all of a sudden, it doesn't fit into the budget the way it used to. That's the second big eye opener. We'll get right back to Richard Perez, who is editor in chief and publisher of Home Power Magazine. He's been doing it a lot longer than the new guy.
 
+[01:08:35] Art Bell:  
 Oh, make no mistake about it. The Bush administration has said the blackouts will likely roll across the country all the way to New York, all the way to the northeast part of the country. You think that is going to happen, Richard?
 
 [01:08:47] Richard Perez:  
