@@ -1339,1514 +1339,1514 @@ I'm with you. I hope they treat it with some respect.
 Well, it should be. It. Thank you very much for the call. It should be treated with some respect and let the people decide for themselves. It'll be coming up Monday night, the 28th, and it's going to be some. We'll be right back.
 
 [02:11:31] Art Bell:  
-East of the Rockies, you're on the air. Hello.
-
-[02:11:35] Caller 25 (Chris):  
-Hello, Art.
-
-[02:11:36] Art Bell:  
-Yes, turn your radio off, please.
-
-[02:11:37] Caller 25 (Chris):  
-I just did. Sorry about that.
-
-[02:11:38] Art Bell:  
-Good.
-
-[02:11:39] Caller 25 (Chris):  
-This is Chris calling from Austin.
-
-[02:11:40] Art Bell:  
-Yes, sir.
-
-[02:11:41] Caller 25 (Chris):  
-Ah, I just wanted to make a note on your. You had talked about the brain, people using the brain for healing themselves.
-
-[02:11:51] Art Bell:  
-Yes.
-
-[02:11:52] Unknown Speaker 2:  
-Yes.
-
-[02:11:52] Caller 25 (Chris):  
-I had just recently read. I think in Discover magazine, you said something about you believe we only use ten percent of our brain.
-
-[02:11:59] Art Bell:  
-Whatever it is,
-
-[02:12:00] Caller 25 (Chris):  
-Something like that.
-
-[02:12:00] Art Bell:  
-Yeah.
-
-[02:12:01] Caller 25 (Chris):  
-I just read that. with their MRI studies and stuff they're doing now, that we use 100% of our brain.
-
-[02:12:10] Art Bell:  
-Well, that is indeed a new discovery because I had not heard that.
-
-[02:12:17] Caller 25 (Chris):  
-Yeah, you know they can measure the magnetic resonances of whatever you're thinking about, apparently. Mm-hmm. And they put people in there and have them think about different things, and they can measure which parts of the brain are being used. And apparently they've got most of it all mapped.
-
-[02:12:38] Art Bell:  
-Well, that's news to me. Certainly news to me. And when did they manage to map the part that gives people special powers like precognition? I I hadn't heard that either.
-
-[02:12:49] Caller 25 (Chris):  
-That well, you got me there.
-
-[02:12:51] Art Bell:  
-Okay. Well, I had to get you somewhere. All right, thank you. I don't know if that's true or not. Some of the rest of you may want to comment. Do we use a hundred percent of our brain? I don't think so. All traditional science that I've heard of all my life indicated something like ten percent. Now maybe that's wrong. West of the Rockies, you're on the air.
-
-[02:13:10] Art Bell:  
 First-time caller line, you're on the air. Hi.
 
-[02:13:12] Caller 26:  
+[02:11:33] Caller 25:  
 Hi, Art Bell.
 
-[02:13:13] Art Bell:  
+[02:11:34] Art Bell:  
 Yes.
 
-[02:13:14] Caller 26:  
+[02:11:35] Caller 25:  
 All right, I have a comment on racism.
 
-[02:13:16] Art Bell:  
+[02:11:37] Art Bell:  
 All right.
 
-[02:13:17] Caller 26:  
+[02:11:38] Caller 25:  
 Okay, I just think that there'll always be racism until we stop categorizing people as white people and black people.
 
-[02:13:24] Art Bell:  
+[02:11:45] Art Bell:  
 Well, and that will not occur until there are no more white and black people. In other words, until we're all gray or whatever.
 
-[02:13:30] Caller 26:  
+[02:11:51] Caller 25:  
 Well, you know, I just think that you know, there's no such thing as white garbage or black garbage. There's just just garbage, period.
 
-[02:13:40] Art Bell:  
+[02:12:01] Art Bell:  
 Yeah, that's fair statement.
 
-[02:13:41] Caller 26:  
+[02:12:02] Caller 25:  
 Okay.
 
-[02:13:42] Art Bell:  
+[02:12:03] Art Bell:  
 Thanks. Thanks. I've always thought that one day, as intermarriage continues, the races will sort of, color-wise, simply disappear, and then we're going to really need somebody to hate. And see, what are we going to do then? When the color differences or the religious differences-they may not disappear, but the color differences will. I suppose we can then all still fight over religion. Heaven forbid we don't have anything to hate for, huh? Wildcard line, you're on the air.
 
-[02:14:11] Art Bell:  
+[02:12:32] Art Bell:  
 West of the Rockies, you're on the air,
 
-[02:14:13] Caller 27 (Doctor Democrat):  
+[02:12:34] Caller 26 (Doctor Democrat):  
 Doctor Democrat.
 
-[02:14:14] Art Bell:  
+[02:12:35] Art Bell:  
 Mmm. Well,
 
-[02:14:15] Caller 27 (Doctor Democrat):  
+[02:12:36] Caller 26 (Doctor Democrat):  
 Good morning, Art.
 
-[02:14:16] Art Bell:  
+[02:12:37] Art Bell:  
 Good morning.
 
-[02:14:16] Caller 27 (Doctor Democrat):  
+[02:12:37] Caller 26 (Doctor Democrat):  
 I want to talk about Scallion and Clinton. First Scallion.
 
-[02:14:21] Art Bell:  
+[02:12:42] Art Bell:  
 All right.
 
-[02:14:21] Caller 27 (Doctor Democrat):  
+[02:12:42] Caller 26 (Doctor Democrat):  
 The reason this guy, let me explain why he.
 
-[02:14:23] Art Bell:  
+[02:12:44] Art Bell:  
 Who do you regard as having the greater credibility?
 
-[02:14:27] Caller 27 (Doctor Democrat):  
+[02:12:48] Caller 26 (Doctor Democrat):  
 Clinton, and I'll explain that. Scallion. The reason he has such accuracy in his predictions is very simple.
 
-[02:14:36] Art Bell:  
+[02:12:57] Art Bell:  
 Yes. Yes.
 
-[02:14:37] Caller 27 (Doctor Democrat):  
+[02:12:58] Caller 26 (Doctor Democrat):  
 He can't lose. He he provides cover for every prediction he has. Now let's take a look at the West Coast prediction from Vancouver to Baja.
 
-[02:14:46] Art Bell:  
+[02:13:07] Art Bell:  
 Yes.
 
-[02:14:47] Caller 27 (Doctor Democrat):  
+[02:13:08] Caller 26 (Doctor Democrat):  
 He says in the next seven weeks we're on alert.
 
-[02:14:50] Art Bell:  
+[02:13:11] Art Bell:  
 That'd be more like the next five weeks or six.
 
-[02:14:53] Caller 27 (Doctor Democrat):  
+[02:13:14] Caller 26 (Doctor Democrat):  
 Right, right. But then he goes on and says, if it doesn't happen, then we're going to go into another cycle in December and January.
 
-[02:14:59] Art Bell:  
+[02:13:20] Art Bell:  
 And he said though he did pin it down and say it will complete before the year 1995 is out.
 
-[02:15:07] Caller 27 (Doctor Democrat):  
+[02:13:28] Caller 26 (Doctor Democrat):  
 No, but he says we're in another window of opportunity, January, I believe. But anyhow, if you listen to his tapes, and I've been listening to this Onionhead, and the thing of it is, he always provides cover because when when something goes wrong, it doesn't go against his record. But when something goes right, he says, "See, I told you so."
 
 Now, Mr. Clinton, ever since Mr. Clinton came into office, everything that's supposed to be up is up. Everything that's supposed to be down is down. And I don't care what issue you go through. The deficit is down. It's supposed to be down. The trade deficit is down. It's supposed to be down. Exports are up. They're supposed to be up. The standard of living, according to the latest prediction, is supposed to go up next year because inflation is supposed to come in at three percent. While the average increase in wages is supposed to be over four percent, so that means the standard living is going to go up at least one percent for most people.
 
-[02:15:58] Art Bell:  
+[02:14:19] Art Bell:  
 Wait a minute, wait a minute now, Doug. Why don't you confine yourself to what is up rather than what might be predicted to be up?
 
-[02:16:05] Caller 27 (Doctor Democrat):  
+[02:14:26] Caller 26 (Doctor Democrat):  
 SAT scores are up on a national level. They're at the highest rate since I guess two decades, according to the wire service. So Clinton said he was the education president. He promised that in '92, and that's one promise he has delivered. I mean, the results are right there. So everything you talk about, show me what's show me what's worse since Clinton came into office. I can't think of anything. And this guy deserves to be reelected, and that's why he's ahead in every poll. Art, I don't care what poll you match him one on one against anybody, he wins. If you match a three-way race, a four-way race, there's only one scenario that he might lose, and that's if Jesse Jackson gets in the race. He only loses by one point to Dole at that at that factor.
 
-[02:16:49] Art Bell:  
+[02:15:10] Art Bell:  
 All right, thanks. Well, you know about the last part. He really is correct. Like it or not, believe it or not, all of the latest polls show that Bill Clinton will beat Bob Dole substantially. I might add, in a head-on race, I'm sure you've seen it. Clinton will woop Dole straight out and by quite a bit. Now, of course, you know what does a poll mean right now, and you don't know until you get into a campaign what really is going on. However, you should hear these polls as you would hear the rattle of a snake, warning you that you're about to be bitten and come down with the severe illness that's going to last at least another four long, hard to bear years. I do not underestimate Bill Clinton. I do not underestimate the capacity of the American people to again be taken in by somebody who will tell people exactly what they want to hear. In other words, I don't think Bill Clinton's going to be a pushover at all in the election. I don't think Bob Dole can beat Bill Clinton. I don't think any of the other candidates, including Pat Buchanan, can beat Bill Clinton. I speak of presently announced candidates. I think that a Phil Gramm was not so much strong in the Iowa poll as Bob Dole was weak. I'm frankly disenchanted entirely with the presidential possibilities for a race at this point. And if you want to know the person I think that would give Clinton a run for his money, it's the Speaker of the House, Newt Gingrich. Think what you will of him. The man is extremely intelligent, very fast on his feet, would put on a campaign that wouldn't take any crapola from the the Clinton campaign, and there's going to be a lot of that chucked. And could answer everything quickly and efficiently, and would run a good campaign. That's my view. I know you may hate his guts, or you may not agree with me, or you may think somebody else is a better candidate. That's my pragmatic look at it. I don't think anybody else that I can imagine right now, that is presently even considering running, would have the chance against Clinton that Newt Gingrich would have.
 
-[02:19:43] Art Bell:  
+[02:18:04] Art Bell:  
 West of the Rockies, you're on the air.
 
-[02:19:46] Caller 28:  
+[02:18:07] Caller 27:  
 All right. I guess I agree with you on Newt Gingrich being a very able candidate for presidency. I still think that Pat Buchanan would make a better president.
 
-[02:19:55] Art Bell:  
+[02:18:16] Art Bell:  
 Oh, that's a different question.
 
-[02:19:57] Caller 28:  
+[02:18:18] Caller 27:  
 Yeah,
 
-[02:19:57] Art Bell:  
+[02:18:18] Art Bell:  
 That's a different question. The question right now, the big one, is who could beat Bill Clinton?
 
-[02:20:04] Caller 28:  
+[02:18:25] Caller 27:  
 Well, I'm not sure that he's going to be as formidable as you think he is next year, but let's wait and see.
 
-[02:20:09] Art Bell:  
+[02:18:30] Art Bell:  
 Well, the polls now are on my side.
 
-[02:20:12] Caller 28:  
+[02:18:33] Caller 27:  
 Oh yeah.
 
-[02:20:13] Art Bell:  
+[02:18:34] Art Bell:  
 And the the campaign that he he did last also is on my side. Oh, by the way, you know, I heard the other day. I said, and everybody said, it looked like George Bush almost was uninterested in the campaign. Was not doing well. Seemed to not have his act together. There was a report that George Bush was having heart trouble during the campaign.
 
-[02:20:39] Caller 28:  
+[02:19:00] Caller 27:  
 Yeah.
 
-[02:20:40] Art Bell:  
+[02:19:01] Art Bell:  
 And I'll tell you what, that'll throw you off your stride.
 
-[02:20:44] Caller 28:  
+[02:19:05] Caller 27:  
 You bet. I didn't know about that atomic threat either against Saddam. The reason I call is you seem somewhat intrigued by a communication you received from Steve in Santa Barbara.
 
-[02:20:57] Art Bell:  
+[02:19:18] Art Bell:  
 Well, I've had a number of
 
-[02:20:59] Caller 28:  
+[02:19:20] Caller 27:  
 considered the Earth to be an inert rock.
 
-[02:21:02] Art Bell:  
+[02:19:23] Art Bell:  
 Yeah, that's right.
 
-[02:21:02] Caller 28:  
+[02:19:23] Caller 27:  
 I suggested he put down those McDonald hamburgers and Kentucky Fried Chicken and Domino's pizzas and switch over to eating gravel and sand because if that's what our heritage is or what we're supposed to grow from, he weighs now I'm sure considerably more than he did when he was born, and we didn't get that way by a dead planet. We have life abundantly around us, and a lot of people don't tap into it, and I think that it's one of the purposes for religion would be to give people a knowledge of that, and then expressing thanks for the goodness we do have by all the gifts we receive from our creator.
 
-[02:21:51] Art Bell:  
+[02:20:12] Art Bell:  
 All right, sir. Thank you. I wouldn't argue with any of that. Nor can I affirm it to be absolutely so. I, you know, I don't want to really get back into this living earth thing again, but so I won't. First-time caller line, you're on the air.
 
-[02:22:13] Caller 29 (Tony):  
+[02:20:34] Caller 28 (Tony):  
 Hi, Art. This is Tony from Cleveland. I just sent you a fax a little while ago. I've been trying to get through for a while.
 
-[02:22:20] Art Bell:  
+[02:20:41] Art Bell:  
 Cleveland, Ohio.
 
-[02:22:21] Caller 29 (Tony):  
+[02:20:42] Caller 28 (Tony):  
 Yes, I'm listening to you on satellite.
 
-[02:22:23] Art Bell:  
+[02:20:44] Art Bell:  
 On satellite. All right. Well, we're going to be in Cleveland before you know it.
 
-[02:22:28] Caller 29 (Tony):  
+[02:20:49] Caller 28 (Tony):  
 Really?
 
-[02:22:29] Art Bell:  
+[02:20:50] Art Bell:  
 Mm. Well, I can't say.
 
-[02:22:31] Caller 29 (Tony):  
+[02:20:52] Caller 28 (Tony):  
 Okay. Are you a Earth Changes Report subscriber?
 
-[02:22:37] Art Bell:  
+[02:20:58] Art Bell:  
 Yes, I get it.
 
-[02:22:39] Caller 29 (Tony):  
+[02:21:00] Caller 28 (Tony):  
 In January, I think Gordon-Michael Scallion predicted that Clinton or the presidency would not survive. Did you happen to see that?
 
-[02:22:51] Art Bell:  
+[02:21:12] Art Bell:  
 I remember something about it. I'm at a break. Do you wish to hold on?
 
-[02:22:57] Caller 29 (Tony):  
+[02:21:18] Caller 28 (Tony):  
 Sure.
 
-[02:22:58] Art Bell:  
+[02:21:19] Art Bell:  
 In that case, you're holding. Holding in Cleveland. We'll be back with more in a moment. This is CBC.
 
-[02:24:04] Art Bell:  
+[02:22:25] Art Bell:  
 Here again, I am. I got a another fax from somebody. You know, talking about JIF files. A JIF file is a computer. It's a computer extension, which means it's a graphics kind of file, and it is spelled J-I-F. Excuse me, G-I-F, but said as though it were a j jiff. I and I am getting so many faxes about it. It's driving me nuts. I don't care. That's what it is. You guys call it what you want-a GIF file, a GIF file, an extension by any other name would still produce a picture that you will find fascinating. That's the only way to put it. All right. So get off my case on this thing. Our computer bulletin board again is up and running at area code 702 at speeds to 28.8. 702-727-1709. 702-727-1709. And I am going to, I think, open a Windows 95 line here in a little while. So those of you who like me are curious about Windows 95, which is out this morning, and I know I know a bunch. You fanatics ran out there at midnight and got it. You've already got it loaded by now, and you've been playing with it by now. So once again, doing live radio, I will do what I feel like doing, which is finding out about Windows 95. And so we will take comments on Windows 95 on a special line here shortly. I've got a caller holding. You're back on the air.
 
-[02:25:48] Caller 29 (Tony):  
+[02:24:09] Caller 28 (Tony):  
 Hello, Art.
 
-[02:25:48] Art Bell:  
+[02:24:09] Art Bell:  
 Yes.
 
-[02:25:49] Caller 29 (Tony):  
+[02:24:10] Caller 28 (Tony):  
 Hi. I just sent you a fax about Zecharia Sitchin and Gordon-Michael Scallion.
 
-[02:25:54] Art Bell:  
+[02:24:15] Art Bell:  
 That's right. I've got it. Yes, sir. I've got it.
 
-[02:25:57] Caller 29 (Tony):  
+[02:24:18] Caller 28 (Tony):  
 That that trip that I took with Zecharia Sitchin was pretty fantastic in January.
 
-[02:26:02] Art Bell:  
+[02:24:23] Art Bell:  
 To the pyramids.
 
-[02:26:03] Caller 29 (Tony):  
+[02:24:24] Caller 28 (Tony):  
 Yeah, inside the Giza pyramid.
 
-[02:26:05] Art Bell:  
+[02:24:26] Art Bell:  
 Right.
 
-[02:26:06] Caller 29 (Tony):  
+[02:24:27] Caller 28 (Tony):  
 Cheops, and then when I came home, I had subscribed to Gordon-Michael Scallion's ECR Earth Changes Report.
 
-[02:26:15] Art Bell:  
+[02:24:36] Art Bell:  
 Right.
 
-[02:26:16] Caller 29 (Tony):  
+[02:24:37] Caller 28 (Tony):  
 And I guess he had just been there in January that same year. And after reading all his stuff, I kind of got scared because he's been awfully right.
 
-[02:26:27] Art Bell:  
+[02:24:48] Art Bell:  
 I know.
 
-[02:26:28] Caller 29 (Tony):  
+[02:24:49] Caller 28 (Tony):  
 And I've.
 
-[02:26:30] Art Bell:  
+[02:24:51] Art Bell:  
 He's been so right that a lot of people are responding with anger, and I can understand that because they. I mean, who in the world wants to believe that what he sees coming is coming? Nobody would want to believe that, and so a natural reaction to a prediction of that sort is anger. And I understand that, and I don't fault anybody for what however they want to feel about it is fine. I'm simply intrigued with the man. I've talked over the years to a lot of people like him, sir, and I've never met anybody like him.
 
-[02:27:02] Caller 29 (Tony):  
+[02:25:23] Caller 28 (Tony):  
 I think he's a good wake-up call for America.
 
-[02:27:05] Art Bell:  
+[02:25:26] Art Bell:  
 Yeah, yeah, he sure is. Thank you. All right, I hereby declare that now my Windows 95 line. Now this is only for people that have picked up the new Windows since midnight, whatever your local time is, and have already loaded it, brave souls that you are, into your computer, and have now played with it. So my Windows 95 line is now open at area code 702-727-1222. Not me. I'm chicken. I just I'm chicken. I'm. It's going to be a while. I'm going to listen to some of you before I make my move. But it is a big event in the computer world. The release of Windows 95 by Microsoft occurred at midnight. And back for those of you on the east coast, that was some time ago. You should have been able to play with it for quite a while now. Windows 95 only at area code 702-727-1222. Anybody else calling that number will be totally wasting their money. Windows 95 line only. Wildcard line, you're on the air. Hi.
 
-[02:28:25] Caller 30 (Crystal):  
+[02:26:46] Caller 29 (Crystal):  
 Oh, hi, Art Bell.
 
-[02:28:25] Art Bell:  
+[02:26:46] Art Bell:  
 Hello.
 
-[02:28:26] Caller 30 (Crystal):  
+[02:26:47] Caller 29 (Crystal):  
 Oh, hi, hi. This is Crystal from Seattle.
 
-[02:28:29] Art Bell:  
+[02:26:50] Art Bell:  
 Hi, Crystal.
 
-[02:28:30] Caller 30 (Crystal):  
+[02:26:51] Caller 29 (Crystal):  
 Hi. There's a zillion things I could talk about, but you know what? I'm in love.
 
-[02:28:35] Art Bell:  
+[02:26:56] Art Bell:  
 With?
 
-[02:28:36] Caller 30 (Crystal):  
+[02:26:57] Caller 29 (Crystal):  
 With Charlie Liberal.
 
-[02:28:38] Art Bell:  
+[02:26:59] Art Bell:  
 Oh.
 
-[02:28:39] Caller 30 (Crystal):  
+[02:27:00] Caller 29 (Crystal):  
 He. I'm an attractive, successful, master's degree woman up here, and...
 
-[02:28:44] Art Bell:  
+[02:27:05] Art Bell:  
 Well, let's make a match. All right, uh, let's find out about you. How tall are you?
 
-[02:28:48] Caller 30 (Crystal):  
+[02:27:09] Caller 29 (Crystal):  
 I'm five-three, hundred and ten pounds.
 
-[02:28:50] Art Bell:  
+[02:27:11] Art Bell:  
 Hundred and ten. That's about right.
 
-[02:28:51] Caller 30 (Crystal):  
+[02:27:12] Caller 29 (Crystal):  
 Long red hair.
 
-[02:28:52] Art Bell:  
+[02:27:13] Art Bell:  
 Long red hair.
 
-[02:28:53] Caller 30 (Crystal):  
+[02:27:14] Caller 29 (Crystal):  
 Yes.
 
-[02:28:54] Art Bell:  
+[02:27:15] Art Bell:  
 And what is it that attracts you to Charlie?
 
-[02:28:59] Caller 30 (Crystal):  
+[02:27:20] Caller 29 (Crystal):  
 Every all his viewpoints.
 
-[02:29:01] Art Bell:  
+[02:27:22] Art Bell:  
 Oh well, wait a minute. I've got to know. How old are you?
 
-[02:29:03] Caller 30 (Crystal):  
+[02:27:24] Caller 29 (Crystal):  
 Well, that. Okay, I'll be real honest.
 
-[02:29:07] Art Bell:  
+[02:27:28] Art Bell:  
 Be honest.
 
-[02:29:07] Caller 30 (Crystal):  
+[02:27:28] Caller 29 (Crystal):  
 As Charlie's honest, I'm 45.
 
-[02:29:09] Art Bell:  
+[02:27:30] Art Bell:  
 45?
 
-[02:29:09] Caller 30 (Crystal):  
+[02:27:30] Caller 29 (Crystal):  
 I look 35. Childless by choice.
 
-[02:29:12] Art Bell:  
+[02:27:33] Art Bell:  
 Well, maybe you know, maybe he goes for older women. But
 
-[02:29:15] Caller 30 (Crystal):  
+[02:27:36] Caller 29 (Crystal):  
 you know what? I mean, some of the things he says are so terrific. The only thing I didn't agree with him on, and I, and what really turned me off one time was when he said he would eat his German Shepherd, because I have a Golden Retriever. I would die for it.
 
-[02:29:28] Art Bell:  
+[02:27:49] Art Bell:  
 Anybody who would eat, anybody who would eat a German Shepherd would definitely gobble down a Golden Retriever, no problem.
 
-[02:29:36] Caller 30 (Crystal):  
+[02:27:57] Caller 29 (Crystal):  
 But the other things, like his viewpoints he just said about the universe were fantastic. Some other things he talked about in the past about men when they're older, you know, and becoming successful, and then they leave their wives for some younger babes. I mean, and you know, he's just-he's really-he's really terrific. I mean, he-he is just so. I-he-he has a lot of ethics, and is very, very intelligent. And I agree with a lot of things that he says. I hate to attack you, but you are so sexist. You are so sexist.
 
-[02:30:06] Art Bell:  
+[02:28:27] Art Bell:  
 Sexist? Yeah, I am sort of.
 
-[02:30:09] Caller 30 (Crystal):  
+[02:28:30] Caller 29 (Crystal):  
 Yes, you are. Yeah.
 
-[02:30:10] Art Bell:  
+[02:28:31] Art Bell:  
 I don't-I don't mind admitting it. I am.
 
-[02:30:12] Caller 30 (Crystal):  
+[02:28:33] Caller 29 (Crystal):  
 And but I, you know, I love you too. I mean, I think that I-I think you have your wife. You're really talented and stuff. But your poor wife. She must, you know, you-you know, when you talked about the other day about this millionaire, this billionaire that you know had this relationship.
 
-[02:30:26] Art Bell:  
+[02:28:47] Art Bell:  
 Twenty-six-year-old, yeah.
 
-[02:30:27] Caller 30 (Crystal):  
+[02:28:48] Caller 29 (Crystal):  
 Yeah, with this nineteen or.
 
-[02:30:28] Art Bell:  
+[02:28:49] Art Bell:  
 I-I thought I thought he did just fine. From as far as I'm concerned.
 
-[02:30:33] Caller 30 (Crystal):  
+[02:28:54] Caller 29 (Crystal):  
 What about you know? So when you get to be that age and you're really wealthy and really successful, you're going to go out and have an affair with a 19-year-old? What about your wife that's been with you 50 years?
 
-[02:30:42] Art Bell:  
+[02:29:03] Art Bell:  
 I didn't say I would do that.
 
-[02:30:43] Caller 30 (Crystal):  
+[02:29:04] Caller 29 (Crystal):  
 Well,
 
-[02:30:44] Art Bell:  
+[02:29:05] Art Bell:  
 but I mean, I don't even know. By the time I get to be 89 years old, I don't even know if my wife will be alive.
 
-[02:30:51] Caller 30 (Crystal):  
+[02:29:12] Caller 29 (Crystal):  
 Well, what about now?
 
-[02:30:51] Art Bell:  
+[02:29:12] Art Bell:  
 But if I had a—look, look. Look. If I was single, you know, I'm I'm I'm I'm trying to set up a situation here. I'm not saying—how could you conclude from that that I would run out and cheat on my wife? That isn't what I said. I said that I thought the guy with a billion dollars and the 26-year-old had every right to do that, and he wasn't out cheating on his wife. He just had a hell of a lot of money, and did you see that twenty-six-year-old down in Texas? Ooh, ten on a scale. And so what? The guy. So what? That's what I'm saying.
 
-[02:31:27] Caller 30 (Crystal):  
+[02:29:48] Caller 29 (Crystal):  
 Well, why not? You know, why not someone his own age? Why not some woman eighty-nine or something?
 
-[02:31:32] Art Bell:  
+[02:29:53] Art Bell:  
 Because he wanted a twenty-six-year-old.
 
-[02:31:34] Caller 30 (Crystal):  
+[02:29:55] Caller 29 (Crystal):  
 And he's seeing life just like in the very physical sense.
 
-[02:31:37] Art Bell:  
+[02:29:58] Art Bell:  
 And so, what's wrong with what he did?
 
-[02:31:40] Caller 30 (Crystal):  
+[02:30:01] Caller 29 (Crystal):  
 Well, I mean, yeah, you know, in some ways, what the point you're making is does have some validity in that. You know, he was using her probably for her body, but then again, she. In the same
 
-[02:31:49] Art Bell:  
+[02:30:10] Art Bell:  
 light, dear, that Charlie might consider you, despite the age difference. I mean, I mean, come on. The guy had a billion dollars. He wanted a twenty-six-year-old. She wanted him. It was a match. It was a match. It was a match. It was a match made at the central bank. Come on.
 
-[02:32:10] Caller 30 (Crystal):  
+[02:30:31] Caller 29 (Crystal):  
 Oh, come on! She was using him for his money. Look,
 
-[02:32:14] Art Bell:  
+[02:30:35] Art Bell:  
 lots of lots of good deals are made when both parties are happy.
 
-[02:32:21] Caller 30 (Crystal):  
+[02:30:42] Caller 29 (Crystal):  
 Well, I think you know we need to look beyond this world of just form, and that's the whole thing behind you know spirituality. It's like going within, and because we all age, our bodies wear out.
 
-[02:32:31] Art Bell:  
+[02:30:52] Art Bell:  
 Well, maybe spiritually they absolutely loved each other. How do you know?
 
-[02:32:37] Caller 30 (Crystal):  
+[02:30:58] Caller 29 (Crystal):  
 That's true. I mean, you know, I keep an open mind, but I mean, I guess what she said to him just after they were married was, "Bye, honey. I'm going to Greece now," and she took off.
 
-[02:32:47] Art Bell:  
+[02:31:08] Art Bell:  
 Yeah, well, all right, I've got to take off too. In the older in the in the current or a contemporary sense, I am sexist. It's true. I believe in a lot of old-fashioned things, and I'm old-fashioned because I'm old. I'm fifty. Old. Not really. Actually, in my mind, I'm definitely not. But I was raised in a certain way, and you know, as far as I'm concerned, they can take this whole politically correct thing and place it, you know, in the orifice of their choice. I don't care. I'm not going to be part of it. Eventually, I'm going to die, and then some other politically correct guy can do a program like this, and things will be different. Until then, I am I am kind of sexist. I like men being men, and I like women being women. I like women in dresses rather than pants. I could really go on and on and on. And I have no ill feelings toward the 89-year-old who scooped up the 26-year-old ten on a scale of ten, and had a great last year. So what? That's what I say. So what? They both got out of the relationship apparently what they sought. And I don't begrudge him one moment of it-not one moment. Wildcard line, you're on the air.
 
-[02:34:22] Caller 31 (Dan):  
+[02:32:43] Caller 30 (Dan):  
 Hello, Art.
 
-[02:34:24] Art Bell:  
+[02:32:45] Art Bell:  
 Yes.
 
-[02:34:25] Caller 31 (Dan):  
+[02:32:46] Caller 30 (Dan):  
 Yeah, this is Dan from Seattle.
 
-[02:34:26] Art Bell:  
+[02:32:47] Art Bell:  
 Hi, Dan.
 
-[02:34:29] Caller 31 (Dan):  
+[02:32:50] Caller 30 (Dan):  
 The KOMO line's burning up here tonight.
 
-[02:34:31] Art Bell:  
+[02:32:52] Art Bell:  
 Oh.
 
-[02:34:33] Caller 31 (Dan):  
+[02:32:54] Caller 30 (Dan):  
 Yeah, you just had Crystal on the line from Seattle.
 
-[02:34:36] Art Bell:  
+[02:32:57] Art Bell:  
 Oh, yes.
 
-[02:34:38] Caller 31 (Dan):  
+[02:32:59] Caller 30 (Dan):  
 Anyway, wanted to talk to you about Gordon Michael Scallion.
 
-[02:34:41] Art Bell:  
+[02:33:02] Art Bell:  
 Is Crystal a frequent Seattle caller?
 
-[02:34:44] Caller 31 (Dan):  
+[02:33:05] Caller 30 (Dan):  
 Crystal.
 
-[02:34:45] Art Bell:  
+[02:33:06] Art Bell:  
 Yes.
 
-[02:34:45] Caller 31 (Dan):  
+[02:33:06] Caller 30 (Dan):  
 I don't think I've heard her before.
 
-[02:34:48] Art Bell:  
+[02:33:09] Art Bell:  
 She definitely she had a voice.
 
-[02:34:52] Caller 31 (Dan):  
+[02:33:13] Caller 30 (Dan):  
 Yeah, she had a nice voice. But I don't know, Charlie, Charlene Lebrun. I can't imagine she going for that one.
 
-[02:35:00] Art Bell:  
+[02:33:21] Art Bell:  
 No.
 
-[02:35:00] Caller 31 (Dan):  
+[02:33:21] Caller 30 (Dan):  
 Anyway, back to Gordon-Michael Scallion.
 
-[02:35:02] Art Bell:  
+[02:33:23] Art Bell:  
 Yes.
 
-[02:35:04] Caller 31 (Dan):  
+[02:33:25] Caller 30 (Dan):  
 Appreciate you playing the tape.
 
-[02:35:05] Art Bell:  
+[02:33:26] Art Bell:  
 Well, it's relevant. I mean, considering what's going on right now.
 
-[02:35:09] Caller 31 (Dan):  
+[02:33:30] Caller 30 (Dan):  
 Well, I hadn't heard it before, and it was interesting to me because you held over the second half, or was talking about the Martinique events down in the Caribbean Islands.
 
-[02:35:21] Art Bell:  
+[02:33:42] Art Bell:  
 Yes, sir.
 
-[02:35:21] Caller 31 (Dan):  
+[02:33:42] Caller 30 (Dan):  
 And and correct me if I'm wrong, but didn't he mention something about volcanic activity with Vesuvius?
 
-[02:35:28] Art Bell:  
+[02:33:49] Art Bell:  
 Yes, sir.
 
-[02:35:28] Caller 31 (Dan):  
+[02:33:49] Caller 30 (Dan):  
 And Etna.
 
-[02:35:29] Art Bell:  
+[02:33:50] Art Bell:  
 Yes, sir.
 
-[02:35:30] Caller 31 (Dan):  
+[02:33:51] Caller 30 (Dan):  
 Well, I think I can understand why he's so tired. Well, last time I checked, Etna is in Sicily, in the Mediterranean, and Vesuvius is in Western Italy. Oh, well, now
 
-[02:35:45] Art Bell:  
+[02:34:06] Art Bell:  
 Then you've got to look more carefully in the Caribbean.
 
-[02:35:48] Caller 31 (Dan):  
+[02:34:09] Caller 30 (Dan):  
 What's that?
 
-[02:35:49] Art Bell:  
+[02:34:10] Art Bell:  
 You've got to look more carefully in the Caribbean.
 
-[02:35:51] Caller 31 (Dan):  
+[02:34:12] Caller 30 (Dan):  
 Are there are there other volcanoes named Etna and Vesuvius? Other than the two famous ones?
 
-[02:35:58] Art Bell:  
+[02:34:19] Art Bell:  
 I I guess I'm not a geography expert, but he named those, and then I believe two other possible active volcanic volcanoes north and south of those two.
 
-[02:36:14] Caller 31 (Dan):  
+[02:34:35] Caller 30 (Dan):  
 So I remember I mentioned Edgar Cayce and discussions about Pelée.
 
-[02:36:19] Art Bell:  
+[02:34:40] Art Bell:  
 Yes.
 
-[02:36:20] Caller 31 (Dan):  
+[02:34:41] Caller 30 (Dan):  
 And then I was just kind of completely blown out of the water when he brought up Vesuvius and Etna, because I know those are two very famous long active volcanoes in the Mediterranean.
 
-[02:36:31] Art Bell:  
+[02:34:52] Art Bell:  
 Mm-hmm.
 
-[02:36:32] Caller 31 (Dan):  
+[02:34:53] Caller 30 (Dan):  
 And I absolu… you know, I'm no, uh, 100% Caribbean expert either, but I don't…
 
-[02:36:38] Art Bell:  
+[02:34:59] Art Bell:  
 Well, he mentioned. He mentioned. Excuse me. He he mentioned the adjacency to to Martinique, and I know exactly where Martinique is. I was there three years ago, so I I promise you that's in the Caribbean.
 
-[02:36:53] Caller 31 (Dan):  
+[02:35:14] Caller 30 (Dan):  
 Well, I'll do a little more checking on it. Pull out my localized maps and see what I can find out.
 
-[02:36:58] Art Bell:  
+[02:35:19] Art Bell:  
 All right. Thank you. And in addition, and I don't have it now in front of me. There is volcanic activity, Dogonit. Yeah, Montserrat. Montserrat. I don't need to find it. That's that's what it was. Montserrat has, according to USGS and a lot of the others, an 80 percent chance of erupting shortly, and they are presently evacuating. West of the Rockies, you're on the air.
 
-[02:37:31] Caller 32:  
+[02:35:52] Caller 31:  
 Good morning, Art. I'm calling from Kansas City, Missouri.
 
-[02:37:33] Art Bell:  
+[02:35:54] Art Bell:  
 Kansas City, yes, sir.
 
-[02:37:34] Caller 32:  
+[02:35:55] Caller 31:  
 Thank you, sir. I have a question about Hale-Bopp.
 
-[02:37:37] Art Bell:  
+[02:35:58] Art Bell:  
 Yes.
 
-[02:37:38] Caller 32:  
+[02:35:59] Caller 31:  
 Has anyone done any post-perihelion calculations for the comet?
 
-[02:37:44] Art Bell:  
+[02:36:05] Art Bell:  
 Um.
 
-[02:37:44] Caller 32:  
+[02:36:05] Caller 31:  
 In other words...
 
-[02:37:45] Art Bell:  
+[02:36:06] Art Bell:  
 Yes.
 
-[02:37:46] Caller 32:  
+[02:36:07] Caller 31:  
 Uh, so it will miss us both, coming in toward perihelion and out back toward aphelion.
 
-[02:37:50] Art Bell:  
+[02:36:11] Art Bell:  
 That's my understanding.
 
-[02:37:52] Caller 32:  
+[02:36:13] Caller 31:  
 All right. Thanks so much.
 
-[02:37:53] Art Bell:  
+[02:36:14] Art Bell:  
 Oh, you're welcome. Now, the only caution I would offer there is, it's got an awful lot of influence on it between where it is now outside the orbit, farther out considerably than the orbit of Jupiter, and getting this close in. And estimates that put it at one—one point five AU down to point seven, zero point seven AU. Well, I'm not saying it's going to change, and it may well not change. And I'm not an astronomer, but I've seen things change before. One day scientists say this, and the next day they say that. Well, based on this new information, so in other words, the possibility of change, I believe, exists. And whether it will pass exactly as they say or be influenced in some other way between now and then remains to be seen. I can tell you a lot about Montserrat. The total area is 100 square miles, the comparative area about six tenths the time times the size of Washington, D.C. No land boundaries. Coastline forty kilometers. Maritime claims. Exclusive fishing zone. I pulled up two pages of information on Montserrat here. Disputes none. Climate tropical. Terrain volcanic islands, mostly mountainous. Small coastal lowland. Natural resources negligible. Land use: arable land 20 percent, permanent crops zero percent, meadows and pastures 10 percent, forest land woodland 40 percent, other 30 percent. Environment subject to severe hurricanes from June through November. Note located four kilometers southeast of Puerto Rico in the Caribbean Sea. The people of Montserrat, population as of 1992, 13,000. Population projected for the year 2010, 13,000. No change. Population for the year 2025, 13,000. Isn't that interesting? Population density, 333.3 people per square mile. Wow. That's remarkable. It will take 87.74 years, they say, for the population to double. Total births, two hundred and twenty-nine. Birth rate, seventeen point six, and so. I've got two pages of this in Montserrat. That's why. That's why you have a computer, because it gives you instant information as no other source can on just a whole range of topics. Speaking of computers, on my Windows 95 line, you're on the air.
 
-[02:40:59] Caller 33:  
+[02:39:20] Caller 32:  
 Hello.
 
-[02:41:00] Art Bell:  
+[02:39:21] Art Bell:  
 Hello.
 
-[02:41:01] Caller 33:  
+[02:39:22] Caller 32:  
 Yeah, I was.
 
-[02:41:03] Art Bell:  
+[02:39:24] Art Bell:  
 Now
 
-[02:41:03] Caller 33:  
+[02:39:24] Caller 32:  
 they found the Ark of the Covenant.
 
-[02:41:05] Art Bell:  
+[02:39:26] Art Bell:  
 Well, no, sorry, sir, that's my Windows 95 line. You're talking about the Ark of the Covenant. We're talking about the Ark, Noah's Ark, and the Ark of the Covenant, but on another line is where you'll have to do that because I'm holding that line open for anybody who has bought Windows 95, and I'm going to get serious about it too, in this next hour, and has used it. Windows 95 line, you're on the air.
 
-[02:41:34] Caller 34 (Glenn):  
+[02:39:55] Caller 33 (Glenn):  
 Hi, Art.
 
-[02:41:34] Art Bell:  
+[02:39:55] Art Bell:  
 Hello.
 
-[02:41:35] Caller 34 (Glenn):  
+[02:39:56] Caller 33 (Glenn):  
 Yes, I've had. This is Glenn from West Bend, Wisconsin.
 
-[02:41:38] Art Bell:  
+[02:39:59] Art Bell:  
 Yes.
 
-[02:41:38] Caller 34 (Glenn):  
+[02:39:59] Caller 33 (Glenn):  
 And I've had Windows 95 for about three months now.
 
-[02:41:41] Art Bell:  
+[02:40:02] Art Bell:  
 Oh, you have. And so then, what can you tell us all? Is it God's gift to IBM?
 
-[02:41:48] Caller 34 (Glenn):  
+[02:40:09] Caller 33 (Glenn):  
 Well, it's a big system hog, memory-wise. I'm running thirty-two megs of memory.
 
-[02:41:54] Art Bell:  
+[02:40:15] Art Bell:  
 Oh, you are.
 
-[02:41:55] Caller 34 (Glenn):  
+[02:40:16] Caller 33 (Glenn):  
 And it's it's still a little bit slower than Windows, and I have a Pentium 100 here, and it does run a little bit slower than Windows 3.1.
 
-[02:42:03] Art Bell:  
+[02:40:24] Art Bell:  
 Well, yeah, but I-that's not my major question about it.
 
-[02:42:07] Caller 34 (Glenn):  
+[02:40:28] Caller 33 (Glenn):  
 Okay.
 
-[02:42:07] Art Bell:  
+[02:40:28] Art Bell:  
 My major question is, how does it treat your formerly DOS-based programs, that kind of thing?
 
-[02:42:14] Caller 34 (Glenn):  
+[02:40:35] Caller 33 (Glenn):  
 Beautifully.
 
-[02:42:15] Art Bell:  
+[02:40:36] Art Bell:  
 Really?
 
-[02:42:15] Caller 34 (Glenn):  
+[02:40:36] Caller 33 (Glenn):  
 Yes. I-you can run. You can have graphical windows, so you can like be playing a game in a window. I think that's cool.
 
-[02:42:22] Art Bell:  
+[02:40:43] Art Bell:  
 But how would it do with say a scanner? I've got a scanner.
 
-[02:42:25] Caller 34 (Glenn):  
+[02:40:46] Caller 33 (Glenn):  
 Oh, it would do very well.
 
-[02:42:26] Art Bell:  
+[02:40:47] Art Bell:  
 And that's a DOS-based program. I could bring that up and run it, no sweat.
 
-[02:42:30] Caller 34 (Glenn):  
+[02:40:51] Caller 33 (Glenn):  
 Mm-hmm.
 
-[02:42:32] Art Bell:  
+[02:40:53] Art Bell:  
 Boy, I'll tell you, I'm-I'm scared. All right, sir. Thank you. There is one good report on Windows.
 
-[02:43:30] Art Bell:  
+[02:41:51] Art Bell:  
 Now the iron hand of dictatorship comes down. I just heard on the Associated Press that the release of Windows 95 in Seattle was one of the most major events they've ever seen. There were people waiting at midnight to grab it, and so I know that a lot of you have probably, as you're listening to me, you're loading in Windows 95. Actually, you ought to have it loaded by now, unless you did something wrong, and so I am opening a Windows 95 line, only for those people that have just installed Windows 95. I want your immediate opinion, your review. This is live talk radio, and I might add, we're on in the Seattle area, as you all know, on KOMO and then earlier on KVI. And so this is it, folks. Windows 95 line exclusively for this whole hour.
 
-[02:44:35] Art Bell:  
+[02:42:56] Art Bell:  
 Area code 702-727-1222, 702-727-1222. If you call that line for any other reason, you'd be wasting your money. East of the Rockies, you are on the air. Good morning.
 
-[02:44:52] Caller 35 (Robert):  
+[02:43:13] Caller 34 (Robert):  
 Good morning, Art.
 
-[02:44:53] Art Bell:  
+[02:43:14] Art Bell:  
 Turn your radio off, please.
 
-[02:44:55] Caller 35 (Robert):  
+[02:43:16] Caller 34 (Robert):  
 All right. This is Robert in Fort Wayne, Indiana.
 
-[02:44:58] Art Bell:  
+[02:43:19] Art Bell:  
 Hi, Robert.
 
-[02:44:59] Caller 35 (Robert):  
+[02:43:20] Caller 34 (Robert):  
 And
 
-[02:44:59] Art Bell:  
+[02:43:20] Art Bell:  
 Turn your radio off, please, Robert.
 
-[02:45:01] Caller 35 (Robert):  
+[02:43:22] Caller 34 (Robert):  
 Okay, I'm trying to get this here.
 
-[02:45:03] Art Bell:  
+[02:43:24] Art Bell:  
 We will wait. Okay. All right.
 
-[02:45:04] Caller 35 (Robert):  
+[02:43:25] Caller 34 (Robert):  
 What I was calling to talk to you about is the drug problem in the United States.
 
-[02:45:10] Art Bell:  
+[02:43:31] Art Bell:  
 Yes.
 
-[02:45:10] Caller 35 (Robert):  
+[02:43:31] Caller 34 (Robert):  
 And I'm 17 years old. You know, some people are probably going to say, you know, teenagers talking about drug problems. Well, I'm not going to lie. You know, I've tried marijuana, and I'm not glorifying that or anything. But what I don't understand is, you know, I've heard about the national debt and all this. Why doesn't the government just, you know, like take over this drug problem, and you know, like say, well, if you're not addicted to it, you can't have it. You know, but try to help the people that are, and you know, if they've got to give them drugs, then give the people that are already addicted drugs, and try to keep away from the other people because I think that would
 
-[02:45:41] Art Bell:  
+[02:44:02] Art Bell:  
 And make money and reduce the deficit.
 
-[02:45:44] Caller 35 (Robert):  
+[02:44:05] Caller 34 (Robert):  
 Yeah.
 
-[02:45:45] Art Bell:  
+[02:44:06] Art Bell:  
 God, that's great. And and let me add to it. As long as we're going to do that, then I live here in a state where prostitution, you know, is legal.
 
-[02:45:54] Caller 35 (Robert):  
+[02:44:15] Caller 34 (Robert):  
 Yeah.
 
-[02:45:55] Art Bell:  
+[02:44:16] Art Bell:  
 In in many counties here. Uh huh. So why not have the government go into prostitution too? I mean, there's really no difference, and they could, you know, you know, the government's cut from prostitutes. That'd be big.
 
-[02:46:10] Caller 35 (Robert):  
+[02:44:31] Caller 34 (Robert):  
 Yeah.
 
-[02:46:11] Art Bell:  
+[02:44:32] Art Bell:  
 Gee, about twenty, thirty, forty percent each time a trick is turned in behalf of the government, and we could reduce the debt even more.
 
-[02:46:22] Caller 35 (Robert):  
+[02:44:43] Caller 34 (Robert):  
 I mean, I just don't see any, you know, need. I don't see. I think I personally think that the.
 
-[02:46:28] Art Bell:  
+[02:44:49] Art Bell:  
 So is that a good idea?
 
-[02:46:30] Caller 35 (Robert):  
+[02:44:51] Caller 34 (Robert):  
 I don't think that prostitution is because. Well,
 
-[02:46:32] Art Bell:  
+[02:44:53] Art Bell:  
 Why not? Because it's what differences are between that and drugs?
 
-[02:46:35] Caller 35 (Robert):  
+[02:44:56] Caller 34 (Robert):  
 Because you're not hooked to prostitution, you know. You can.
 
-[02:46:37] Art Bell:  
+[02:44:58] Art Bell:  
 Well, there's lots of people that are hooked on prostitution.
 
-[02:46:40] Caller 35 (Robert):  
+[02:45:01] Caller 34 (Robert):  
 They're mental. Not. They. I don't think they're mentally hooked. They. They just.
 
-[02:46:44] Art Bell:  
+[02:45:05] Art Bell:  
 I would say sex is right up on there, up there in terms of human drive, right along with with the need for drugs.
 
-[02:46:51] Caller 35 (Robert):  
+[02:45:12] Caller 34 (Robert):  
 So if that's the case, then how come we don't have places and hospitals offering help for people that are addicted to prostitution?
 
-[02:46:58] Art Bell:  
+[02:45:19] Art Bell:  
 Well, that's a that's a very good question. Maybe we ought to have. I was giving you, sir, a ridiculous example to try to tell you why our government shouldn't be in these businesses, prostitution or drugs or anything else. That's not the purpose of our government. We need to have a long talk one night about why we have government, what government should be doing, legitimately, and what it sure as hell ought not be doing. And it should not be in the drug business, nor should it be in the prostitution business.
 
 First time caller line, you're on the air. Hi. Oh hello. Oh I'm sorry. You're this is my Windows 95 line.
 
-[02:47:44] Caller 36:  
+[02:46:05] Caller 35:  
 You better believe it.
 
-[02:47:45] Art Bell:  
+[02:46:06] Art Bell:  
 Where are you?
 
-[02:47:46] Caller 36:  
+[02:46:07] Caller 35:  
 I'm in Santa Ana, California.
 
-[02:47:48] Art Bell:  
+[02:46:09] Art Bell:  
 Okay, turn your radio off.
 
-[02:47:50] Caller 36:  
+[02:46:11] Caller 35:  
 It's off now.
 
-[02:47:51] Art Bell:  
+[02:46:12] Art Bell:  
 Okay. Did you just get Windows 95?
 
-[02:47:56] Caller 36:  
+[02:46:17] Caller 35:  
 I just got it tonight. I installed it.
 
-[02:47:58] Art Bell:  
+[02:46:19] Art Bell:  
 Yes.
 
-[02:47:59] Caller 36:  
+[02:46:20] Caller 35:  
 Installation went absolutely perfect, and I love it.
 
-[02:48:02] Art Bell:  
+[02:46:23] Art Bell:  
 Really?
 
-[02:48:03] Caller 36:  
+[02:46:24] Caller 35:  
 Yes.
 
-[02:48:04] Art Bell:  
+[02:46:25] Art Bell:  
 Now, do you miss having all the icons arranged neatly on the screen the way you did with your previous Windows?
 
-[02:48:11] Caller 36:  
+[02:46:32] Caller 35:  
 No, I mean it's different, but you adjust to it right away.
 
-[02:48:16] Art Bell:  
+[02:46:37] Art Bell:  
 Really?
 
-[02:48:16] Caller 36:  
+[02:46:37] Caller 35:  
 Yeah.
 
-[02:48:17] Art Bell:  
+[02:46:38] Art Bell:  
 All right. Now, how about I keep? I'm going to keep asking this. Are all your DOS-based programs playing okay in Windows?
 
-[02:48:25] Caller 36:  
+[02:46:46] Caller 35:  
 Yeah, I just played Panzer General and it worked perfect. And I tried Aces Over Europe and that ran perfectly. So, so far, those two games, which are pretty advanced, complex games, ran flawlessly.
 
-[02:48:38] Art Bell:  
+[02:46:59] Art Bell:  
 How much memory do you have?
 
-[02:48:40] Caller 36:  
+[02:47:01] Caller 35:  
 Eight megabytes. And by the way, my system is running faster than it's ever run before.
 
-[02:48:47] Art Bell:  
+[02:47:08] Art Bell:  
 Really?
 
-[02:48:48] Caller 36:  
+[02:47:09] Caller 35:  
 It's a 486 50-megahertz system.
 
-[02:48:51] Art Bell:  
+[02:47:12] Art Bell:  
 50\. Yeah. Well, that sounds like a pretty good review so far. So you're a happy camper.
 
-[02:48:58] Caller 36:  
+[02:47:19] Caller 35:  
 Right now, I am 100 happy. I even accessed. Now,
 
-[02:49:03] Art Bell:  
+[02:47:24] Art Bell:  
 Did you install this over 3.1?
 
-[02:49:06] Caller 36:  
+[02:47:27] Caller 35:  
 I sure did. Yeah.
 
-[02:49:07] Art Bell:  
+[02:47:28] Art Bell:  
 Okay.
 
-[02:49:08] Caller 36:  
+[02:47:29] Caller 35:  
 And by the way, I also successfully accessed America Online. Went into the internet, went into World Wide Web, and everything worked perfectly.
 
-[02:49:19] Art Bell:  
+[02:47:40] Art Bell:  
 All the graphics look proper.
 
-[02:49:21] Caller 36:  
+[02:47:42] Caller 35:  
 In fact, the graphics came up faster than they had ever come up before. I couldn't believe it.
 
-[02:49:28] Art Bell:  
+[02:47:49] Art Bell:  
 Now, so you're almost getting me interested here.
 
-[02:49:30] Caller 36:  
+[02:47:51] Caller 35:  
 Yeah, I was very skeptical. Very skeptical. I was not going to do this.
 
-[02:49:36] Art Bell:  
+[02:47:57] Art Bell:  
 Did you run out and buy it at midnight?
 
-[02:49:37] Caller 36:  
+[02:47:58] Caller 35:  
 I sure did.
 
-[02:49:38] Art Bell:  
+[02:47:59] Art Bell:  
 Yeah.
 
-[02:49:39] Caller 36:  
+[02:48:00] Caller 35:  
 Yeah. Yeah. Right now, this looks just fantastic.
 
-[02:49:43] Art Bell:  
+[02:48:04] Art Bell:  
 All right. Well, that's very encouraging. Very encouraging.
 
-[02:49:46] Caller 36:  
+[02:48:07] Caller 35:  
 It really is for me too.
 
-[02:49:47] Art Bell:  
+[02:48:08] Art Bell:  
 All right, my friend. Thank you. There, there he is. Oh, now see, that's good to hear. I admit it. I'm, I'm afraid of it. Intrigued by, drawn to, magnetically drawn to, wanting to grab. I've got it on a CD, you know, and I grab that CD and I put it in my hand and I look at it and I even, as I said, I put it in my CD drive and closed the door and started the process and then chickened out and stopped it. I don't know what I'm worried about. I've got tape backup, I you know, but it's just that. On my Windows 95 line, you're on the air. Hello.
 
-[02:50:33] Caller 37 (Clinton):  
+[02:48:54] Caller 36 (Clinton):  
 Hello, Art. This is Clinton,
 
-[02:50:35] Art Bell:  
+[02:48:56] Art Bell:  
 Oklahoma City. Oklahoma City. Yes, sir.
 
-[02:50:37] Caller 37 (Clinton):  
+[02:48:58] Caller 36 (Clinton):  
 Yes, I have OS/2 and got the Windows 95. And Windows 95 did just fine, except for some files. They were real old DOS programs that I had problems with. But overall, it's doing pretty good.
 
-[02:50:55] Art Bell:  
+[02:49:16] Art Bell:  
 Well, did it just flat refuse to run some of the older stuff?
 
-[02:51:00] Caller 37 (Clinton):  
+[02:49:21] Caller 36 (Clinton):  
 Yeah, it got piled up in the hard drive. I had prepped the machine with Norton Utilities for Windows, and we've experienced some people over here having virus programs. There's got a lot of virus programs running through the system when you download.
 
-[02:51:20] Art Bell:  
+[02:49:41] Art Bell:  
 Right.
 
-[02:51:21] Caller 37 (Clinton):  
+[02:49:42] Caller 36 (Clinton):  
 And your 16-bit virus protection programs don't work with Windows 95.
 
-[02:51:26] Art Bell:  
+[02:49:47] Art Bell:  
 Yeah, now I've heard that. Thank you for that virus protection. You know, I I once had a virus in my computer, Michelangelo. Actually, I've had it in there twice. And the present DOS system. I know a lot of eyes are glazing over out there, but this is a big event. Windows 95. The present DOS system, 6.2 or 2.2, whatever you've got has MSAV, which is a wonderfully effective virus eliminator. And I've heard people say, "Well, there is no virus protection in Windows 95." So if you do a lot of telecommunicating, you might have reason to be concerned. Now I don't know whether that's true or not, but that's second person who told me that. See, that makes me vacillate again. Do you see why I'm worried? Who wants a virus? Not me. Wildcard line, you're on the air.
 
-[02:52:19] Caller 38:  
+[02:50:40] Caller 37:  
 Radio Free America.
 
-[02:52:20] Art Bell:  
+[02:50:41] Art Bell:  
 Well, good morning.
 
-[02:52:21] Caller 38:  
+[02:50:42] Caller 37:  
 Good morning. Listen, I wanted to get to the arc, but on the Joshua Tree Toads polls would be the same polls that had Pataki. I mean, Cuomo by 16.
 
-[02:52:32] Art Bell:  
+[02:50:53] Art Bell:  
 Yeah,
 
-[02:52:33] Caller 38:  
+[02:50:54] Caller 37:  
 Yeah, those polls. Yeah, they're polling America. Anyway, on the ark, you had a lady call in about some religious references to the flood. However, I think the Bible is the only reference point that specifically points out the mountains of Ararat as the resting place of the ark. So, one would have to come to the conclusion that there would be humongous support in in you know the Bible's version of the story, so to speak.
 
-[02:53:04] Art Bell:  
+[02:51:25] Art Bell:  
 I do conclude that.
 
-[02:53:06] Caller 38:  
+[02:51:27] Caller 37:  
 And it's what's really amazing. And another lady called in. It was about the cubits, which they're not precisely sure about. And she she could actually be correct with her measurements on that. A lot of people say you know 450 feet long, but it might be longer. They're not sure about that. So this is really a fascinating story. Art, I wanted to ask you, what was the date that they that they said that that showed up on the satellite?
 
-[02:53:36] Art Bell:  
+[02:51:57] Art Bell:  
 Well, people are confusing that. the the actual The way I understand the story is the very day of the creation of Israel, 1948. There was an earthquake.
 
-[02:53:49] Caller 38:  
+[02:52:10] Caller 37:  
 Right.
 
-[02:53:50] Art Bell:  
+[02:52:11] Art Bell:  
 Then, but but I do not have the date. Years later, when satellite imagery and it was satellite imagery, so obviously it was years later. First detected the apparent presence of what seems to be or may be the Ark.
 
-[02:54:03] Caller 38:  
+[02:52:24] Caller 37:  
 If you could maybe find out what you know is possibly as specific a date that that satellite photograph was taken. Well,
 
-[02:54:13] Art Bell:  
+[02:52:34] Art Bell:  
 I think it was not long after that that we began hearing about it, and so I'm taking a wild stab now. I've been hearing about this. It seems like for about four or five years now, and so that I'll bet that's about when.
 
-[02:54:30] Caller 38:  
+[02:52:51] Caller 37:  
 Oh, it's really a fascinating story. Also, lastly, to the lady that kind of cheated you out for being a sexist.
 
-[02:54:37] Art Bell:  
+[02:52:58] Art Bell:  
 Oh yeah.
 
-[02:54:37] Caller 38:  
+[02:52:58] Caller 37:  
 Maybe she can get Charlie into Mills College.
 
-[02:54:41] Art Bell:  
+[02:53:02] Art Bell:  
 By today's standards, I am a sexist, and I'm even sort of proud. So
 
-[02:54:46] Caller 38:  
+[02:53:07] Caller 37:  
 Am I. I guess I'll talk to you later.
 
-[02:54:48] Art Bell:  
+[02:53:09] Art Bell:  
 See you later. Anybody see Shannon last night? On my Windows 95 line, you're on the air.
 
-[02:54:55] Caller 39:  
+[02:53:16] Caller 38:  
 Yes, I did actually have a problem with my video card.
 
-[02:55:00] Art Bell:  
+[02:53:21] Art Bell:  
 Oh, your video card?
 
-[02:55:02] Caller 39:  
+[02:53:23] Caller 38:  
 Yeah.
 
-[02:55:03] Art Bell:  
+[02:53:24] Art Bell:  
 A conflict? Oh.
 
-[02:55:05] Caller 39:  
+[02:53:26] Caller 38:  
 Well, it wasn't a conflict. It's one of those 16 million color cards.
 
-[02:55:09] Art Bell:  
+[02:53:30] Art Bell:  
 Right.
 
-[02:55:10] Caller 39:  
+[02:53:31] Caller 38:  
 But it only works as a regular 16 color card under Windows 95.
 
-[02:55:16] Art Bell:  
+[02:53:37] Art Bell:  
 Well, Windows 95 should have installed new drivers.
 
-[02:55:21] Caller 39:  
+[02:53:42] Caller 38:  
 Yeah, but didn't recognize. Didn't
 
-[02:55:23] Art Bell:  
+[02:53:44] Art Bell:  
 Recognize your card, huh?
 
-[02:55:26] Caller 39:  
+[02:53:47] Caller 38:  
 So I would recommend that people check out beforehand that they can get Windows 95 drivers for the equipment.
 
-[02:55:34] Art Bell:  
+[02:53:55] Art Bell:  
 Well. it's it'll be interesting to see how many people have the same exact problem. They supposedly had drivers that would cover about everything that's out there. Now you may be proof they don't. Thank you, thank you very much for the the call, sir. Thanks. A little problem. I'm going to put that one down. I too have a video card that gives me 16 million colors. You know, two megs of video RAM. And I know I'm kind of being chicken, but I'm one of those who I'm so happy with what I've got now that it's hard to imagine I I could be happier. My computers are running at the moment. You know, you get very angry at them, and it has not always been this way, but they're running very well. And so there's the the old saying, "Don't fix it if it ain't broken," right? Well, it ain't broken. Nevertheless, the temptation to fix it remains. Windows 95 line, you're on the air.
 
-[02:56:38] Caller 40:  
+[02:54:59] Caller 39:  
 Hi, Art.
 
-[02:56:39] Art Bell:  
+[02:55:00] Art Bell:  
 Hello.
 
-[02:56:40] Caller 40:  
+[02:55:01] Caller 39:  
 I was running. I I just got done installing it. It's running fine.
 
-[02:56:44] Art Bell:  
+[02:55:05] Art Bell:  
 Really?
 
-[02:56:45] Caller 40:  
+[02:55:06] Caller 39:  
 Yeah.
 
-[02:56:46] Art Bell:  
+[02:55:07] Art Bell:  
 What kind of -
 
-[02:56:47] Caller 40:  
+[02:55:08] Caller 39:  
 No problems at all.
 
-[02:56:47] Art Bell:  
+[02:55:08] Art Bell:  
 What, what, what kind of computer?
 
-[02:56:50] Caller 40:  
+[02:55:11] Caller 39:  
 Compaq.
 
-[02:56:51] Art Bell:  
+[02:55:12] Art Bell:  
 Oh, a, a laptop?
 
-[02:56:54] Caller 40:  
+[02:55:15] Caller 39:  
 No, no, it's a regular four standing model.
 
-[02:56:57] Art Bell:  
+[02:55:18] Art Bell:  
 Four eighty six. Yeah. how many megs of memory?
 
-[02:57:01] Caller 40:  
+[02:55:22] Caller 39:  
 Sixteen.
 
-[02:57:01] Art Bell:  
+[02:55:22] Art Bell:  
 Sixteen. Okay. See, I've got eight. I haven't updated yet, but I understand it runs on eight. Oh, yeah. Yeah,
 
-[02:57:09] Caller 40:  
+[02:55:30] Caller 39:  
 It's doing multitasking real smooth.
 
-[02:57:11] Art Bell:  
+[02:55:32] Art Bell:  
 Yeah, that's what I've heard. Do you have a lot of applications?
 
-[02:57:14] Caller 40:  
+[02:55:35] Caller 39:  
 I was defragging my Burnley drive. I've got several drives hooked up and several SCSI devices, and it recognized all of them.
 
-[02:57:24] Art Bell:  
+[02:55:45] Art Bell:  
 Really?
 
-[02:57:25] Caller 40:  
+[02:55:46] Caller 39:  
 And I had no problems whatsoever.
 
-[02:57:26] Art Bell:  
+[02:55:47] Art Bell:  
 But but when I say a lot of applications, I wasn't asking you so much about hardware as software.
 
-[02:57:31] Caller 40:  
+[02:55:52] Caller 39:  
 I haven't really tried most of my older applications, but I think they're going to be okay. I had one problem. It didn't like my Logitech mouse driver.
 
-[02:57:44] Art Bell:  
+[02:56:05] Art Bell:  
 Really?
 
-[02:57:44] Caller 40:  
+[02:56:05] Caller 39:  
 And it just told me that I should upgrade it. And other than that, everything worked fine.
 
-[02:57:51] Art Bell:  
+[02:56:12] Art Bell:  
 Then did you not? Did your mouse driver then not work? Or
 
-[02:57:55] Caller 40:  
+[02:56:16] Caller 39:  
 It works, but I couldn't program the center and the right right button on it.
 
-[02:58:03] Art Bell:  
+[02:56:24] Art Bell:  
 Oh, oh, I see, I see, I see, I see. All right, well, no, that makes sense. All right, well, so far, look. After you've gone through some of your old applications, let me hear from you again. All right?
 
-[02:58:13] Caller 40:  
+[02:56:34] Caller 39:  
 Sure will.
 
-[02:58:13] Art Bell:  
+[02:56:34] Art Bell:  
 Because that's the only thing that's scaring me a little bit. We'll be right back.
 
-[02:58:19] Caller 41:  
+[02:56:40] Caller 40:  
 Yeah, I'm still from Sacramento. I was curious how many system operators that run bulletin boards that they're having any problems, like you know, front end, front door type thing with the Windows 95. Think about that.
 
-[02:58:32] Art Bell:  
+[02:56:53] Art Bell:  
 I
 
-[02:58:33] Caller 41:  
+[02:56:54] Caller 40:  
 I'm skeptical, like you.
 
-[02:58:35] Art Bell:  
+[02:56:56] Art Bell:  
 I know I have been.
 
-[02:58:36] Caller 41:  
+[02:56:57] Caller 40:  
 I'm going to put this thing in there, man. I'm doing fine under DOS.
 
-[02:58:39] Art Bell:  
+[02:57:00] Art Bell:  
 Well, I know. I know. I've I've heard though, and this is the truth that I think it's the truth that bulletin board operators are going to love it more than almost anybody else because of the true multitasking, a real advantage in bulletin board operation. So
 
-[02:58:58] Caller 41:  
+[02:57:19] Caller 40:  
 That's curious because I read a lot of quick mail and stuff like that. That, that's offline mail, for people to understand what that is. But anyhow, there's a lot of articles in there of problems after problems after problems with Windows 95 that I've... And I've read nothing but problems for, you know, like system operators and stuff.
 
-[02:59:16] Art Bell:  
+[02:57:37] Art Bell:  
 Yeah, well, look, I'm with you. I'm staying with 3.11 in until I get a lot of calls saying, Art, you're crazy if you don't go to Windows 95. Yeah, I agree there. So yeah,
 
-[02:59:26] Caller 41:  
+[02:57:47] Caller 40:  
 For multitasking, it would make sense from a user's point. But you know, if you're offering something to somebody, then you know, you I don't know. Like you said, if it's not broken, why mess with it? Like if the car engine's dirty, why clean it?
 
-[02:59:40] Art Bell:  
+[02:58:01] Art Bell:  
 Yeah, But you know, that's also a little like saying, it sure is fun driving my my 25 year old Lincoln. car, when you could be driving a brand new, you know, whiz bang something or another. And so, you know, you got yours
 
-[02:59:58] Caller 41:  
+[02:58:19] Caller 40:  
 Backed up on tape. I got my Windows 3.1 and DOS 3.1 backed up on CD ROM.
 
-[03:00:04] Art Bell:  
+[02:58:25] Art Bell:  
 Oh,
 
-[03:00:04] Caller 41:  
+[02:58:25] Caller 40:  
 That's yeah. See, I don't worry about viruses at all. If I go down, I'm up in three hours.
 
-[03:00:09] Art Bell:  
+[02:58:30] Art Bell:  
 That's cool.
 
-[03:00:10] Caller 41:  
+[02:58:31] Caller 40:  
 Yeah.
 
-[03:00:10] Art Bell:  
+[02:58:31] Art Bell:  
 All right. Well, I appreciate it. Thank you. Yeah.
 
-[03:00:12] Caller 41:  
+[02:58:33] Caller 40:  
 Thanks for talking there.
 
-[03:00:14] Art Bell:  
+[02:58:35] Art Bell:  
 You bet. I feel we feel exactly the same way, sir. We're both chicken. I'll be right back.
 
-[03:00:48] Unknown Speaker 3:  
+[02:59:09] Unknown Speaker 2:  
 So you think you-
 
-[03:02:05] Art Bell:  
+[03:00:26] Art Bell:  
 Ah, good morning. From the high desert, I'm Art Bell, and it's good to be here. I'm tempted. I'm so tempted. I've got a Windows 95 line open. Windows 95 only. On my Windows 95 line, you're on the air. 702-727-1222. Here are the top ten recipes for Charlie: ten poodle with noodle, nine terrier tacos, eight German Shepherd pudding, seven Pomeranian porridge, six Dachshund dumplings, five Chihuahua and chips, four Lassie lasagna, three Beagle on a bagel, two Akita in a pita, and one Pitbull pot pie. From Steve O in Santa Barbara.
 
-[03:03:06] Caller 42 (Jim):  
+[03:01:27] Caller 41 (Jim):  
 Good morning, Art. This is Jim in San Francisco. KSFO.
 
-[03:03:09] Art Bell:  
+[03:01:30] Art Bell:  
 Hi, Jim. How you doing?
 
-[03:03:10] Caller 42 (Jim):  
+[03:01:31] Caller 41 (Jim):  
 Oh, great. Yeah, I'm going to hold off on that kind of stuff for a while. I got the three to one, but it's always best to wait about six months or a year.
 
-[03:03:18] Art Bell:  
+[03:01:39] Art Bell:  
 Well, that's of course that's the wise thing to do, and it's the sensible, or to use a Bushism, a prudent thing to do.
 
-[03:03:27] Caller 42 (Jim):  
+[03:01:48] Caller 41 (Jim):  
 Yeah.
 
-[03:03:28] Art Bell:  
+[03:01:49] Art Bell:  
 But I'm dying to put it in there.
 
-[03:03:30] Caller 42 (Jim):  
+[03:01:51] Caller 41 (Jim):  
 Yeah. Probably not. It's that much difference. I mean, you're more like other than multitasking. Won't notice that much difference anyway.
 
-[03:03:35] Art Bell:  
+[03:01:56] Art Bell:  
 Oh, I don't know. I, you know, people are saying it really is that that it really is. It. I mean, it's an utterly, completely different operating system. It's using a new DOS seven something or another, and it it. You're right. It multi tasks and it's fast and it's user friendly and all the rest. I mean, it's really tempting.
 
-[03:03:58] Caller 42 (Jim):  
+[03:02:19] Caller 41 (Jim):  
 Yeah. Are you a Pentium based?
 
-[03:04:01] Art Bell:  
+[03:02:22] Art Bell:  
 No. I've got a old sixty six two here, and I've also got a hundred megahertz laptop.
 
-[03:04:12] Caller 42 (Jim):  
+[03:02:33] Caller 41 (Jim):  
 Yeah, I got a forty six laptop. What kind of RAM are you using? You use more than four?
 
-[03:04:18] Art Bell:  
+[03:02:39] Art Bell:  
 No, yeah, eight megs in both both computers, and I've got a 540 hard drive on both.
 
-[03:04:23] Caller 42 (Jim):  
+[03:02:44] Caller 41 (Jim):  
 Yeah, you'd be right.
 
-[03:04:24] Art Bell:  
+[03:02:45] Art Bell:  
 So, you know, I've got all I need, but I still I I can't, you know, I linger over the click continue, and I I can't make my finger do it.
 
-[03:04:36] Caller 42 (Jim):  
+[03:02:57] Caller 41 (Jim):  
 It just takes a while for the bugs to work out after it's been released to open.
 
-[03:04:38] Art Bell:  
+[03:02:59] Art Bell:  
 Yeah, I I know I know, but I want to and I don't want to. It's that's why I have this line open. anyway, you don't qualify. You don't have it yet.
 
-[03:04:47] Caller 42 (Jim):  
+[03:03:08] Caller 41 (Jim):  
 Yes, sir. Oh, I
 
-[03:04:48] Art Bell:  
+[03:03:09] Art Bell:  
 See. That's that's right. Thank you. That's right. I just broke my own rule. Supposed to be people only put Windows 95 in. Only if you ran out at midnight and got it, and you've loaded it in, and you're reacting now on my Windows 95 line, you're on the air.
 
-[03:05:05] Caller 43 (Dave):  
+[03:03:26] Caller 42 (Dave):  
 Thank you. I own a. I'm in Honolulu.
 
-[03:05:07] Art Bell:  
+[03:03:28] Art Bell:  
 Yes, sir.
 
-[03:05:08] Caller 43 (Dave):  
+[03:03:29] Caller 42 (Dave):  
 My name is Dave. And I've forgot the radio station here. I'm sorry. I listen to it every night. It's a wonderful station.
 
-[03:05:14] Art Bell:  
+[03:03:35] Art Bell:  
 Well, how can you forget it? It's KHVH. In Honolulu.
 
-[03:05:18] Caller 43 (Dave):  
+[03:03:39] Caller 42 (Dave):  
 Right. Local, all new.
 
-[03:05:19] Art Bell:  
+[03:03:40] Art Bell:  
 Yes.
 
-[03:05:19] Caller 43 (Dave):  
+[03:03:40] Caller 42 (Dave):  
 I own one of. I'm a computer consultant, and I built computers here in Honolulu for many years.
 
-[03:05:25] Art Bell:  
+[03:03:46] Art Bell:  
 Yes, sir.
 
-[03:05:25] Caller 43 (Dave):  
+[03:03:46] Caller 42 (Dave):  
 And I just want to let you know that I've been a official beta test site for many months, and I've been banging on Windows 95 for over a year and a half. And it's a great program. And this is where we're going into the future right now to make this transition. You are going, and you and I and everybody else are going to have problems. For example, I'm using Adaptec AHA-2940 Fast Wide SCSI 3 Hard Disk Drive Controller with a 2 gigabyte hard drive.
 
-[03:05:52] Art Bell:  
+[03:04:13] Art Bell:  
 Right.
 
-[03:05:53] Caller 43 (Dave):  
+[03:04:14] Caller 42 (Dave):  
 And well, just this will give you about 155 megabytes per second data transfer rate in burst mode speed. Windows 95 didn't have drivers for it. I'm using a Matrox, one of their high-end video cards you can possibly buy, about a $1,000 card with four megs of VRAM.
 
-[03:06:09] Art Bell:  
+[03:04:30] Art Bell:  
 And it didn't recognize.
 
-[03:06:10] Caller 43 (Dave):  
+[03:04:31] Caller 42 (Dave):  
 No, it didn't have drivers for it.
 
-[03:06:12] Art Bell:  
+[03:04:33] Art Bell:  
 Now, see, you're the you're the second person who said that it hasn't had drivers for the video card.
 
-[03:06:17] Caller 43 (Dave):  
+[03:04:38] Caller 42 (Dave):  
 Yes, sir. But as soon as I went out to Matrox and they're up in Canada and you know called their BBS and downloaded it, called Adaptec and downloaded the drivers. Boom, everything is coming up. But the antivirus program such as McAfee's, which is absolutely about the best you can buy.
 
-[03:06:32] Art Bell:  
+[03:04:53] Art Bell:  
 I agree.
 
-[03:06:33] Caller 43 (Dave):  
+[03:04:54] Caller 42 (Dave):  
 Norton's and PC Tools, these kinds of, and even Photoshop, if you're into multimedia like I am.
 
-[03:06:40] Art Bell:  
+[03:05:01] Art Bell:  
 I am. And I do have Norton and I do have PC Tools, and you're going to tell me they're not going to run?
 
-[03:06:46] Caller 43 (Dave):  
+[03:05:07] Caller 42 (Dave):  
 No, and don't even try because you can really, you know, you can have long file names, and now in Windows 95, right. And you try Norton's on it, you're going to trash it. You're going to hurt yourself. So don't, don't even try. WordPerfect for Windows, a lot of people use that. I use Microsoft Word, but WordPerfect has got some bugs in it that's going to lock you up and give you some problems if you're doing certain things. Otherwise, a Quicken version 4.0, Quicken 3 runs better on Windows 95 than Quicken version 4.0 does.
 
-[03:07:15] Art Bell:  
+[03:05:36] Art Bell:  
 All right, but you've given me more on the negative side than on the positive side.
 
-[03:07:19] Caller 43 (Dave):  
+[03:05:40] Caller 42 (Dave):  
 Well, no, it's a good program. What it is is it's a transition program to get us from 16-bit operating systems.
 
-[03:07:25] Art Bell:  
+[03:05:46] Art Bell:  
 To 32-bit, yeah, I know.
 
-[03:07:26] Caller 43 (Dave):  
+[03:05:47] Caller 42 (Dave):  
 To 32-bit, and Windows NT is really where we should be right now. But that's made mainly for file servers.
 
-[03:07:32] Art Bell:  
+[03:05:53] Art Bell:  
 Right.
 
-[03:07:32] Caller 43 (Dave):  
+[03:05:53] Caller 42 (Dave):  
 And
 
-[03:07:34] Art Bell:  
+[03:05:55] Art Bell:  
 Right, I know somebody who just installed Windows NT, as a matter of fact.
 
-[03:07:37] Caller 43 (Dave):  
+[03:05:58] Caller 42 (Dave):  
 All right, well, one one good thing, if I could say it, please.
 
-[03:07:40] Art Bell:  
+[03:06:01] Art Bell:  
 Yes.
 
-[03:07:40] Caller 43 (Dave):  
+[03:06:01] Caller 42 (Dave):  
 And I listen to you every night, and I love your show. But Microsoft is coming out with is Microsoft Office and Office Professional, and it's all recompiled and all done up for Windows 95. So anybody that's using Word and Excel and all those fine programs like that, in the next 30 to 60 days, you're going to see a complete flood of new applications recompiled and built for Windows 95.
 
-[03:08:03] Art Bell:  
+[03:06:24] Art Bell:  
 Ah, very good point.
 
-[03:08:04] Caller 43 (Dave):  
+[03:06:25] Caller 42 (Dave):  
 It's a good place to be.
 
-[03:08:05] Art Bell:  
+[03:06:26] Art Bell:  
 All right, sir. Thank you. Yeah, but maybe it's not a good place to be yet. And you know what you just told me kind of supports what I was my deepest fears. And that is that a number of applications might not work. I really don't worry that it. You know, I have a Phantom 64 video card, and I don't worry that it won't recognize that. I think it would. I'm not so sure about the scanning device. I'm not so sure about a light weather device card and some of the rest of that. I'm just not sure. But. But you know this man is right about one thing, and that is you're going to see a flood of rewritten applications for Windows 95 over the next few months. Maybe that'll make life a lot easier. Maybe a lot of what I depend on right now will be rewritten to be compatible. East of the Rockies, you're on the air.
 
-[03:09:08] Caller 44 (Sandy):  
+[03:07:29] Caller 43 (Sandy):  
 Ah yes, this is Sandy in Ottawa, Illinois.
 
-[03:09:11] Art Bell:  
+[03:07:32] Art Bell:  
 Hello, Sandy.
 
-[03:09:12] Caller 44 (Sandy):  
+[03:07:33] Caller 43 (Sandy):  
 Hello. I am sorry you've gone off of our radio now for our agricultural report. So I don't know if anyone has answered this, but you had a gentleman that was a little sarcastic about Mr. Scallion.
 
-[03:09:31] Art Bell:  
+[03:07:52] Art Bell:  
 Oh yes.
 
-[03:09:32] Caller 44 (Sandy):  
+[03:07:53] Caller 43 (Sandy):  
 And he did not say that Vesuvius and Etna were in the Caribbean. He said that there were lava vents underground connected that connected all of them.
 
-[03:09:46] Art Bell:  
+[03:08:07] Art Bell:  
 And then he mentioned activity, I believe, on on each side of Martinique, correct?
 
-[03:09:52] Caller 44 (Sandy):  
+[03:08:13] Caller 43 (Sandy):  
 Right.
 
-[03:09:52] Art Bell:  
+[03:08:13] Art Bell:  
 That's what I thought.
 
-[03:09:53] Caller 44 (Sandy):  
+[03:08:14] Caller 43 (Sandy):  
 Yes. So people should not be sarcastic unless they they hear the words, but they don't listen to what they really are.
 
-[03:10:02] Art Bell:  
+[03:08:23] Art Bell:  
 Well, he qualified it.
 
-[03:10:04] Caller 44 (Sandy):  
+[03:08:25] Caller 43 (Sandy):  
 Right. All right. Thank you.
 
-[03:10:07] Art Bell:  
+[03:08:28] Art Bell:  
 Thank you, and have a have a good morning. Wildcard line, you're on the air. Hello. Hello there. Well, that's too bad. You wasted a call. West of the Rockies, you're on the air.
 
-[03:10:20] Caller 45:  
+[03:08:41] Caller 44:  
 How you doing, Art?
 
-[03:10:21] Art Bell:  
+[03:08:42] Art Bell:  
 Okay.
 
-[03:10:22] Caller 45:  
+[03:08:43] Caller 44:  
 I just wanted to say about the Windows 95.
 
-[03:10:25] Art Bell:  
+[03:08:46] Art Bell:  
 Yes.
 
-[03:10:26] Caller 45:  
+[03:08:47] Caller 44:  
 It's amazing you guys are so excited to have something that's so close to a Macintosh now. Because that's what that's the way the whole Macintosh system is built up. It's so easy, and the bugs are worked out already. I'm
 
-[03:10:39] Art Bell:  
+[03:09:00] Art Bell:  
 I'm not jumping in on this one. I'm not going to do it.
 
-[03:10:42] Caller 45:  
+[03:09:03] Caller 44:  
 It's just it's just so funny because everybody's going like, oh, Windows 95, it's wonderful. It's so easy. That's the way Macintosh is built up. It's amazing.
 
-[03:10:51] Art Bell:  
+[03:09:12] Art Bell:  
 Sir, really amazing, sir. All right, all right, fine. All right, I'll tell you, I'll tell you that I think Macintoshes are going to be full of dust in garages all over America over the next ten years, and it's going. It's going to IBM.
 
-[03:11:07] Caller 45:  
+[03:09:28] Caller 44:  
 Not with the PowerPCs.
 
-[03:11:08] Art Bell:  
+[03:09:29] Art Bell:  
 Yeah, well.
 
-[03:11:09] Caller 45:  
+[03:09:30] Caller 44:  
 The power. The PowerPC chips are blowing away the Pentiums. Yeah. The Intel's.
 
-[03:11:16] Art Bell:  
+[03:09:37] Art Bell:  
 I don't know why I'm doing this. You baited me into it.
 
-[03:11:19] Caller 45:  
+[03:09:40] Caller 44:  
 I didn't mean to bait you, but I mean it. Just it just surprised me because when I when I looked at just watching on TV about the 95.
 
-[03:11:28] Art Bell:  
+[03:09:49] Art Bell:  
 Yes.
 
-[03:11:29] Caller 45:  
+[03:09:50] Caller 44:  
 And the whole the whole way it's all set up is the way Macintosh has been doing it for years.
 
-[03:11:35] Art Bell:  
+[03:09:56] Art Bell:  
 All right now now you're beginning you're beginning
 
-[03:11:37] Caller 45:  
+[03:09:58] Caller 44:  
 This is great this is wonderful
 
-[03:11:38] Art Bell:  
+[03:09:59] Art Bell:  
 Sir you're repeating yourself
 
-[03:11:39] Caller 45:  
+[03:10:00] Caller 44:  
 I know I'm sorry about that but I mean it it is amazing with the PowerPCs because people always said that the Macintoshes weren't good because they didn't have the speed that the IBMs had, but with the PowerPCs, they do have the speed now. In fact, they've you know they've got beyond the speed. I think the newest ones they're 132 megahertz.
 
-[03:12:00] Art Bell:  
+[03:10:21] Art Bell:  
 Well, there'll be I understand that there'll be 130 or 40 megahertz chip out shortly for IBM.
 
-[03:12:07] Caller 45:  
+[03:10:28] Caller 44:  
 Shortly, but Macintosh is already there, so I don't think you'll be I don't think you'll be seeing the Macintosh.
 
-[03:12:12] Art Bell:  
+[03:10:33] Art Bell:  
 I'm blowing you. I'm blowing. I can't listen any more of this.
 
-[03:12:14] Caller 45:  
+[03:10:35] Caller 44:  
 Okay. Well, have a good evening, Art, and all you guys with the 95s, have fun.
 
-[03:12:22] Art Bell:  
+[03:10:43] Art Bell:  
 First time caller line. No, no, no, no. On my Windows 95 line, you're on the air.
 
-[03:12:29] Caller 46 (Douglas):  
+[03:10:50] Caller 45 (Douglas):  
 Hello.
 
-[03:12:29] Art Bell:  
+[03:10:50] Art Bell:  
 Hello.
 
-[03:12:30] Caller 46 (Douglas):  
+[03:10:51] Caller 45 (Douglas):  
 Hi. I just sir, curious. What's making you decide not to hold up to go to Windows 95?
 
-[03:12:38] Art Bell:  
+[03:10:59] Art Bell:  
 Well, I mean, have you been listening?
 
-[03:12:40] Caller 46 (Douglas):  
+[03:11:01] Caller 45 (Douglas):  
 Yeah, I mean, you know that the fact is that I'm here in the Seattle area.
 
-[03:12:44] Art Bell:  
+[03:11:05] Art Bell:  
 You're in Seattle. Do you have Windows 95?
 
-[03:12:47] Caller 46 (Douglas):  
+[03:11:08] Caller 45 (Douglas):  
 Yes, I have. I've worked worked with it for quite a long time.
 
-[03:12:51] Art Bell:  
+[03:11:12] Art Bell:  
 Another beta tester.
 
-[03:12:53] Caller 46 (Douglas):  
+[03:11:14] Caller 45 (Douglas):  
 Sort of.
 
-[03:12:54] Art Bell:  
+[03:11:15] Art Bell:  
 Yeah.
 
-[03:12:55] Caller 46 (Douglas):  
+[03:11:16] Caller 45 (Douglas):  
 I'm a little closer to the product than that.
 
-[03:12:58] Art Bell:  
+[03:11:19] Art Bell:  
 Oh oh oh. So so let's let's just let it out then. You work for Microsoft.
 
-[03:13:04] Caller 46 (Douglas):  
+[03:11:25] Caller 45 (Douglas):  
 I work with Microsoft. Yes.
 
-[03:13:06] Art Bell:  
+[03:11:27] Art Bell:  
 All right, fine.
 
-[03:13:07] Caller 46 (Douglas):  
+[03:11:28] Caller 45 (Douglas):  
 Yeah, I'm.
 
-[03:13:08] Art Bell:  
+[03:11:29] Art Bell:  
 All right, give me your best argument.
 
-[03:13:10] Caller 46 (Douglas):  
+[03:11:31] Caller 45 (Douglas):  
 One thing is, is you can back out. You have ability to back out, and you can still leave your present Windows DOS configuration there, so if you're worried, there's one part possibilities right there. Is you can leave it there and not have to worry about it. You can stay there and decide what to go with. Another thing is, is for a lot of people, it is much easier use system than Windows 3.1 was. Well, I
 
-[03:13:37] Art Bell:  
+[03:11:58] Art Bell:  
 Think it is going to be easier for a lot of people, but you know that I don't care about that. Okay.
 
-[03:13:44] Caller 46 (Douglas):  
+[03:12:05] Caller 45 (Douglas):  
 What what do you what do what what are you? I mean,
 
-[03:13:48] Art Bell:  
+[03:12:09] Art Bell:  
 I am in obvious look. Obviously, I admit it. I'm intrigued by an entire new operating system. That's what this is. I recognize that.
 
-[03:13:55] Caller 46 (Douglas):  
+[03:12:16] Caller 45 (Douglas):  
 That that's good and that's exciting, and that's what what we you know what people. One of the good things about people should have. I mean, one of the things is, is you know, your disk disk tools and your virus software.
 
-[03:14:07] Art Bell:  
+[03:12:28] Art Bell:  
 Yes.
 
-[03:14:07] Caller 46 (Douglas):  
+[03:12:28] Caller 45 (Douglas):  
 Yes, that's going to go bye-bye because of the fact that we use a different file system now with the long file names, which those softwares aren't aware of. There's that growing pain for everyone there.
 
-[03:14:17] Art Bell:  
+[03:12:38] Art Bell:  
 Yeah.
 
-[03:14:17] Caller 46 (Douglas):  
+[03:12:38] Caller 45 (Douglas):  
 It it and most of the manufacturers are ready or will be ready shortly for those.
 
-[03:14:24] Art Bell:  
+[03:12:45] Art Bell:  
 Ah, but hold it, hold it now, pause. Sure. Doesn't that make a case for prudence? In other words, for sitting back and saying, "Look, I've - 3.11 is running great. All my applications are running great. Why am I not smarter to wait until the bugs are out, the applications are rewritten, many of them for Windows 95. Why is it not smarter to do that?"
 
-[03:14:52] Caller 46 (Douglas):  
+[03:13:13] Caller 45 (Douglas):  
 Well, one, Art. By the way, my name is Douglas. The one thing which you got here is we already have inside the product a disk defragmenter. We have we have we have a disk scanner for bad sectors and stuff already in the product. So you do have some basic disk tools with you today.
 
-[03:15:09] Art Bell:  
+[03:13:30] Art Bell:  
 Okay, okay. What about the virus question? Now that that's that's important because I do a lot of telecommunicating and upping up and downloading. And so now address that.
 
-[03:15:22] Caller 46 (Douglas):  
+[03:13:43] Caller 45 (Douglas):  
 On that, I from what I understood is, and I don't want to speak for the companies to cast checks for them. So what I've understand is a couple of them are supposedly tomorrow. You might want to go give them a call. They probably have something already there for you.
 
-[03:15:36] Art Bell:  
+[03:13:57] Art Bell:  
 Well, that's a guess.
 
-[03:15:37] Caller 46 (Douglas):  
+[03:13:58] Caller 45 (Douglas):  
 That's something I think you should feel fairly confident about. About that way, a lot of them are there. The other thing is, is that a lot of your virus software. Yes. I have found it to work work fairly well for people, as long as they use. I've used McAfee's under it before, to their later versions, to do it. Another thing with virus software, what you have to realize.
 
-[03:16:01] Art Bell:  
+[03:14:22] Art Bell:  
 Can you use the old DOS MSAV? Will it do you any good with Windows 95?
 
-[03:16:08] Caller 46 (Douglas):  
+[03:14:29] Caller 45 (Douglas):  
 It'll catch the viruses which it knows about today. The one thing with virus software in general is that virus software you always have to constantly upgrade it anyway because unfortunately there's jerks in the computer world who want to damage your machines for some kicks. I don't understand why, but that way. So that's with it there too. I mean, even under DOS, Windows 3.1.
 
-[03:16:28] Art Bell:  
+[03:14:49] Art Bell:  
 All right, sir. Listen, I I really appreciate the call. Thank you. That's obviously somebody on the inside. I've got a couple things I've got to do here. This has been fun. It's really tempting. You never know what I'll do when I get off the air here. You never know. I'm kind of hyped up about it.
+
+[03:15:17] Art Bell:  
+East of the Rockies, you're on the air. Hello.
+
+[03:15:21] Caller 46 (Chris):  
+Hello, Art.
+
+[03:15:22] Art Bell:  
+Yes, turn your radio off, please.
+
+[03:15:23] Caller 46 (Chris):  
+I just did. Sorry about that.
+
+[03:15:24] Art Bell:  
+Good.
+
+[03:15:25] Caller 46 (Chris):  
+This is Chris calling from Austin.
+
+[03:15:26] Art Bell:  
+Yes, sir.
+
+[03:15:27] Caller 46 (Chris):  
+Ah, I just wanted to make a note on your. You had talked about the brain, people using the brain for healing themselves.
+
+[03:15:37] Art Bell:  
+Yes.
+
+[03:15:38] Unknown Speaker 3:  
+Yes.
+
+[03:15:38] Caller 46 (Chris):  
+I had just recently read. I think in Discover magazine, you said something about you believe we only use ten percent of our brain.
+
+[03:15:45] Art Bell:  
+Whatever it is,
+
+[03:15:46] Caller 46 (Chris):  
+Something like that.
+
+[03:15:46] Art Bell:  
+Yeah.
+
+[03:15:47] Caller 46 (Chris):  
+I just read that. with their MRI studies and stuff they're doing now, that we use 100% of our brain.
+
+[03:15:56] Art Bell:  
+Well, that is indeed a new discovery because I had not heard that.
+
+[03:16:03] Caller 46 (Chris):  
+Yeah, you know they can measure the magnetic resonances of whatever you're thinking about, apparently. Mm-hmm. And they put people in there and have them think about different things, and they can measure which parts of the brain are being used. And apparently they've got most of it all mapped.
+
+[03:16:24] Art Bell:  
+Well, that's news to me. Certainly news to me. And when did they manage to map the part that gives people special powers like precognition? I I hadn't heard that either.
+
+[03:16:35] Caller 46 (Chris):  
+That well, you got me there.
+
+[03:16:37] Art Bell:  
+Okay. Well, I had to get you somewhere. All right, thank you. I don't know if that's true or not. Some of the rest of you may want to comment. Do we use a hundred percent of our brain? I don't think so. All traditional science that I've heard of all my life indicated something like ten percent. Now maybe that's wrong. West of the Rockies, you're on the air.
 
 [03:16:56] Caller 47:  
 This is Coma Vic in Kennewick.
