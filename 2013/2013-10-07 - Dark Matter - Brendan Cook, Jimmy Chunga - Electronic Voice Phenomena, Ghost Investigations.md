@@ -816,8 +816,11 @@ Yeah.
 [01:10:29] Art Bell:  
 Well, one thing's for darn sure-that's a child.
 
-[01:10:31] Brendan Cook:  
-Yeah, exactly, and that's the key point. I mean, you know, we would love to know nothing more than what exactly that voice is saying, but the key is there's a child's voice there that shouldn't be there. I mean, it shouldn't exist.
+[01:10:31] Jimmy Chunga:  
+Yeah, exactly.
+
+[01:10:32] Brendan Cook:  
+And that's the key point. I mean, you know, we would love to know nothing more than what exactly that voice is saying, but the key is there's a child's voice there that shouldn't be there. I mean, it shouldn't exist.
 
 [01:10:45] Art Bell:  
 That's in the middle of a mausoleum, right?
@@ -1290,10 +1293,10 @@ Aye, aye, aye.
 And, of course, the family can't hear it. And you know, the thing that really, really sticks with me is that horrible growl at the end of that. Yeah.
 
 [01:43:38] Art Bell:  
-What do you mean the family can't hear it? What do you mean?
+What do you mean the family can't hear it?
 
-[01:43:41] Jimmy Chunga:  
-They don't. They don't hear the demon speaking. As the little boy doesn't hear it, the dad doesn't hear it.
+[01:43:40] Jimmy Chunga:  
+What do you mean? They don't. They don't hear the demon speaking. As the little boy doesn't hear it, the dad doesn't hear it.
 
 [01:43:47] Brendan Cook:  
 Yeah. When this happened, I mean, it's it goes back to what we were saying about EVP. They're not hearing any of this. And then, can you imagine what a shock that is to go back and hear it?
@@ -1511,8 +1514,11 @@ And that wouldn't be residual. And I'm kind of like you are. I really struggle w
 [01:52:58] Art Bell:  
 I wonder. I wonder if when she, you said you never recorded her voice again after that. I wonder if once she realized she was dead, she moved on.
 
-[01:53:07] Brendan Cook:  
-Exactly. I mean, and that and it's cliched. I mean, it's completely cliched to say that, but that's the truth. I mean, once she realized, you know what? I'm not supposed to be here. These people are looking for me. I thought I was part of them, and now I'm gone.
+[01:53:07] Jimmy Chunga:  
+Exactly.
+
+[01:53:08] Brendan Cook:  
+I mean, and that and it's cliched. I mean, it's completely cliched to say that, but that's the truth. I mean, once she realized, you know what? I'm not supposed to be here. These people are looking for me. I thought I was part of them, and now I'm gone.
 
 [01:53:22] Art Bell:  
 Got it.
@@ -2600,8 +2606,12 @@ Oh, hello. Yes, I'm Ernesto. Nice to meet you, Roswell and everything. Thank you
 You wait a minute. You heard it live in the room.
 
 [03:00:44] Caller 3 (Ernesto):  
-Yes, a voice, and which is very rare.
+Yes, a voice.
 
+[03:00:46] Brendan Cook:  
+Which is very rare.
+
+[03:00:48] Caller 3 (Ernesto):  
 Yes, and what is really interesting is it sounded very much like your demonic samples. It was really interesting when you said that and you played some of those. And what happened was it sounded like a very large whisper.
 
 [03:01:01] Art Bell:  
