@@ -2148,7 +2148,7 @@ Good morning, Art.
 Hello.
 
 [02:37:20] Caller 24:  
-I've been trying to get a hold of you for two weeks. Patience finally paid off, and I know you just got through. I just got through. Hear you saying you didn't want any suggestions for your book, but I've been
+I've been trying to get a hold of you for two weeks. Patience finally paid off, and I know you just got through. I just got through. Hear you saying you didn't want any suggestions for your book, but I've been trying to get through.
 
 [02:37:32] Art Bell:  
 Well. It's like, see, now you started on the air, and you can't get it stopped.

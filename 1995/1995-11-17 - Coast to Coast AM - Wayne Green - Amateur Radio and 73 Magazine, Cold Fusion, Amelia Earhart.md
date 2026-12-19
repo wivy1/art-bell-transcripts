@@ -392,7 +392,7 @@ Yeah.
 And they set up a lookup table in their mind of the different letters of the code. And then when they hear dot a dot it, they say, Oh yes, that's C, and they write it down. Well, unfortunately, what you're doing is setting up the lookup table in one side of the brain, and writing it down with the other, and that means that the information has to shuttle back and forth between the left- and right-hand side of the brain. Well, you approach the clock speed of the brain, which is about ten words per minute, and the fact is that you cannot copy any faster, and they call that a plateau because when you get up there, you just can't go faster.
 
 [00:23:41] Art Bell:  
-And that stops a lot of people.
+And that stops a lot of people trying to get it.
 
 [00:23:43] Wayne Green:  
 Truth is, the 13-word-a-minute requirement is fiendishly designed to be just above that.

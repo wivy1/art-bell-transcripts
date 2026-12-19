@@ -1550,7 +1550,10 @@ Zero eight what?
 Two zero.
 
 [02:37:55] Art Bell:  
-That's area code 505-771-0820. Okay, and is it L A N D or L U N D?
+That's area code 505-771-0820.
+
+[02:38:01] Caller 9:  
+Okay, and is it L A N D or L U N D?
 
 [02:38:04] Richard C. Hoagland:  
 Well, it used to be L U N D a long time ago. It's now L A N D.
@@ -1595,7 +1598,19 @@ Does Wernher von Braun figure into that?
 Yes. There's a very important book by a gal named Linda Hunt, who used to be the head of the investigative unit, executive producer at CNN, who I am in the process of getting hold of. And by the time we're ready to do this particular program, I will have some information from this Hunt that I think will be very important as part of the whole puzzle.
 
 [02:40:16] Art Bell:  
-I look forward to that. All right, caller. Thank you. Thank you very much. West of the Rockies, you're on the air with Richard C. Hoagland, and we're almost out of time. Hello. Hello. Hi. Where are you, sir?
+I look forward to that. All right, caller.
+
+[02:40:19] Caller 10 (Anthony):  
+Thank you.
+
+[02:40:19] Art Bell:  
+Thank you very much. West of the Rockies, you're on the air with Richard C. Hoagland, and we're almost out of time. Hello.
+
+[02:40:27] Caller 11 (Dane):  
+Hello.
+
+[02:40:27] Art Bell:  
+Hi. Where are you, sir?
 
 [02:40:30] Caller 11 (Dane):  
 My name is Dane. I'm calling from Anchorage, Alaska.
@@ -1622,7 +1637,13 @@ It's only gonna get deeper.
 Yes, it is. It's a wake-up call for everybody now.
 
 [02:40:53] Richard C. Hoagland:  
-And isn't it extraordinary? Yes, it is. Isn't it about time? You know. You know. I'm looking at this picture, and the more I look at it, guys, the more astonished I am. This one picture we have up on the web. There is amazing structure in buildings here. They're absolutely right. There is absolutely wondrous things down
+And isn't it extraordinary?
+
+[02:40:55] Caller 11 (Dane):  
+Yes, it is.
+
+[02:40:56] Richard C. Hoagland:  
+Isn't it about time? You know. You know. I'm looking at this picture, and the more I look at it, guys, the more astonished I am. This one picture we have up on the web. There is amazing structure in buildings here. They're absolutely right. There is absolutely wondrous things down
 
 [02:41:15] Art Bell:  
 Anything? Anything? Quick, caller.
