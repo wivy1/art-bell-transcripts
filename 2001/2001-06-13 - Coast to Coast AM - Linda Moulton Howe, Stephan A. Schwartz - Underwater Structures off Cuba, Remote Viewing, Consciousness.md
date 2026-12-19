@@ -2806,10 +2806,10 @@ It's still not broadcasting right now.
 No. Okay. Ciao, ciao. West of the Rockies, you're on the air. Hello.
 
 [03:18:12] Caller 10 (Mho):  
-Oh, Art, it's Mo again.
+Oh, Art, it's Mho again.
 
 [03:18:14] Art Bell:  
-Mo, you're only allowed to call once, partner.
+Mho, you're only allowed to call once, partner.
 
 [03:18:16] Caller 10 (Mho):  
 Oh no, but I'm on a different line.

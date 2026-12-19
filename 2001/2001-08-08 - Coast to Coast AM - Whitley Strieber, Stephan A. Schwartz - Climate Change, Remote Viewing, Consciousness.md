@@ -211,7 +211,7 @@ Even if you are, I mean, well, it's true.
 Now, look, have you checked? Have you checked into the revenues of the oil companies and what they've been reporting lately?
 
 [00:19:12] Whitley Strieber:  
-Yeah, they've been doing very well, and the oil company is not necessarily going to want conservation, but a chemical company might, like DuPont, made an independent commitment to make a massive reduction in its carbon dioxide emissions as a company, and they have found out that their conservation efforts are a big profit center, because the way you do that is you become more efficient, and more efficient means more money, conserve more profits. Conservation and productivity are the same thing.
+Yeah, they've been doing very well, and the oil company is not necessarily going to want conservation, but a chemical company might, like DuPont, made an independent commitment to make a massive reduction in its carbon dioxide emissions as a company, and they have found out that their conservation efforts are a big profit center, because the way you do that is you become more efficient, and more efficient means more money. More profits. Conservation and productivity are the same thing.
 
 [00:19:45] Art Bell:  
 What do we do if we have two years of virtual crop failures in the Midwest?
@@ -220,10 +220,10 @@ What do we do if we have two years of virtual crop failures in the Midwest?
 Well, if that happens, then or anywhere, it's not just in the Midwest. If it
 
 [00:19:59] Art Bell:  
-If that's worldwide, I'm selfishly thinking of the effect on the U.S.
+If that's worldwide, I'm selfishly thinking of the effect on the U.S., of course.
 
 [00:20:04] Whitley Strieber:  
-Of course, on the U.S. Well, the first effect would be that we would soon our own grain reserves would get depleted, and if we couldn't buy grain from abroad, would we have to go get it and force them to give it to us?
+On the U.S. Well, the first effect would be that we would soon our own grain reserves would get depleted, and if we couldn't buy grain from abroad, would we have to go get it and force them to give it to us?
 
 [00:20:18] Art Bell:  
 I would presume the possibility of the grain belt moving north toward Canada. Would you think that might occur?
