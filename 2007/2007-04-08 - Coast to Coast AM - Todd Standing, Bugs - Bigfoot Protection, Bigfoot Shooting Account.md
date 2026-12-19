@@ -727,7 +727,7 @@ Okay.
 Felt like they were just around, and the whole group was moving and whatnot.
 
 [00:48:00] Art Bell:  
-That's fair. All right, so you're only telling me what you actually know about, but they have day watchers, so that means they have a level of fairly sophisticated organization and social structure.
+Oh, no, that's fair. All right, so you're only telling me what you actually know about, but they have day watchers, so that means they have a level of fairly sophisticated organization and social structure.
 
 [00:48:14] Todd Standing:  
 But that question has been brought up to me many times, and actually, I've seen even there are examples of just birds. Birds, when you approach a nest, a bird will come and tweet at you and get you to follow it to get you away from the nest. Well, that doesn't necessarily
@@ -1000,7 +1000,7 @@ Completely separate. Gigantopithecus, which is a very well known and somewhat do
 Certainly,
 
 [01:26:02] Todd Standing:  
-Pandas don't have camouflage. They-they actually, without bamboo, they die. When you talk about gorillas, they-they have the ability to eat more kinds of food and vegetation. They have hands and they can dig. They're just far more adept to survive, especially since they almost always live in communities. So, you know, pandas survived. Why can't Gigantopithecus? Well, and then people say, well, there's no, you know, they couldn't possibly exist because we'd know about it. They find five new species of primate every year. I was all stunned about four years ago when they found this new species of primate, and then I talked to a biologist, and he said they find new species of primate like five, six a year. The giant squid was a myth until what six months ago?
+Pandas don't have camouflage. They-they actually, without bamboo, they die. When you talk about gorillas, they-they have the ability to eat more kinds of food and vegetation. They have hands and they can dig. They're just far more adept to survive, especially since they almost always live in communities. So, you know, pandas survived. Why can't Gigantopithecus? Well, and then people say, well, there's no, you know, they couldn't possibly exist because we didn't know about it. They find five new species of primate every year. I was all stunned about four years ago when they found this new species of primate, and then I talked to a biologist, and he said they find new species of primate like five, six a year. The giant squid was a myth until what six months ago?
 
 [01:26:42] Art Bell:  
 That's right.

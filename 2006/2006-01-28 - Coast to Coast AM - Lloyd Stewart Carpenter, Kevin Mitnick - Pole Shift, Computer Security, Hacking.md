@@ -259,6 +259,9 @@ That's not too far off round, really.
 [00:25:18] Lloyd Stewart Carpenter:  
 But it's just a very interesting thing that all of a sudden around the equator, it's wider now than it was around the pole than it is around the poles, and that's only happened in the last since 1997, 1997, actually, very brief period.
 
+[00:25:30] Art Bell:  
+All right, well, are you...
+
 [00:25:32] Art Bell:  
 All right, Lloyd, are you adding all of this up? I'm talking now about the weather changes. I'm talking about the poles melting. What we've seen-that's really frightening stuff, in my opinion. And the weather is really frightening.
 

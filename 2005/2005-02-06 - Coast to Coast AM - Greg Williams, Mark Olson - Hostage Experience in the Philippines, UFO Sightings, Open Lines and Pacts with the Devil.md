@@ -1032,7 +1032,7 @@ And I could tell it was spinning from the turning of the clouds, like a storm ri
 Okay, we're kind of short on time here, so -
 
 [01:19:52] Caller 3 (Bill):  
-Okay. And so my brother had binoculars. He said he saw leading windows on the side. What happened is we continue on our trip. We go into Maryland, nineteen. I look to my right. I see this little pea shaped thing coming again, and all of a sudden it increased to the size of a golf ball, and I noticed it didn't have a 3D look to it, and if you draw a circle like five feet in diameter, it was shimmering. So I said to myself, "This is like a projected image. I manipulate an image." So I get out of the car. I have the camcorder. I turn to my left and I'm looking at a UFO across the road, the size of a VW. It was a metallic brown. I could see dark windows on it, and I couldn't tell if it was spinning.
+Okay. And so my brother had binoculars. He said he saw leading windows on the side. What happened is we continue on our trip. We go into Maryland, nineteen. I look to my right. I see this little pea shaped thing coming again, and all of a sudden it increased to the size of a golf ball, and I noticed it didn't have a 3D look to it, and if you draw a circle like five feet in diameter, it was shimmering. So I said to myself, "This is like a projected image, a manipulated image." So I get out of the car. I have the camcorder. I turn to my left and I'm looking at a UFO across the road, the size of a VW. It was a metallic brown. I could see dark windows on it, and I couldn't tell if it was spinning.
 
 [01:20:41] Art Bell:  
 Well, that's pretty close up. So you got this on film?

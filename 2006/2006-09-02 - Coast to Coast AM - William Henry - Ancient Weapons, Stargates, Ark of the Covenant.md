@@ -376,7 +376,7 @@ I do. I absolutely think it's inevitable. And what I think is going to spark it 
 Well, William, looking around the world right now, I don't see that understanding settling in very well across the world. It's going to take something massive and gigantic to begin a movement of that sort. How is it? How do you see it happening?
 
 [00:50:32] William Henry:  
-Well, I always like to point people to the Book of Isaiah. It refers to a time when what maybe interpretive is interpreted as enlightenment will spread across the world. It refers to a time when the light of the sun will increase by seven times, and the light of the moon will increase by seven times, and a new vibration, if you will, will spread over the planet. It's curious to me that that statement comes from Isaiah 30:26. Isaiah 30:25 gives us a clue about when this increase in the light or enlightenment will occur, and it says it will happen after the towers fall.
+Well, I always like to point people to the Book of Isaiah. It refers to a time when what may be interpreted as enlightenment will spread across the world. It refers to a time when the light of the sun will increase by seven times, and the light of the moon will increase by seven times, and a new vibration, if you will, will spread over the planet. It's curious to me that that statement comes from Isaiah 30:26. Isaiah 30:25 gives us a clue about when this increase in the light or enlightenment will occur, and it says it will happen after the towers fall.
 
 [00:51:12] Art Bell:  
 After the towers fall. Well, if the light of the sun increased by seven, there'd be universal death.
