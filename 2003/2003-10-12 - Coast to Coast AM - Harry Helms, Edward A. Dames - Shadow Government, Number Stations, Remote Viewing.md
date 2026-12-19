@@ -954,7 +954,7 @@ Well, once we know they're real, that we want the next thing. We want contact. L
 What do you mean we, Tonto? I thought this one over, and maybe, and maybe not, because I'm not so sure they're friendly. But that's a that's another topic. We'll get to that topic. Right now, let's stick with what we've got here. Right now, information on us has been gathered for thousands of years. I presume that these sightings that we have in our skies are part of that process.
 
 [01:10:22] Edward A. Dames:  
-I'm not information material. I'm not considering the agency out there, which I think are progenitors, actually, but I'm wondering why they monkey with us. I think we really are the planet of the apes, and and that we are dealing, as far as my team is concerned, with with an intelligence that's far superior to us. You know, hundreds of thousands, if not millions, of years ahead technologically speaking.
+I'm not information material. I'm not considering the agency out there, which I think are our progenitors, actually, but I'm wondering why they monkey with us. I think we really are the planet of the apes, and and that we are dealing, as far as my team is concerned, with with an intelligence that's far superior to us. You know, hundreds of thousands, if not millions, of years ahead technologically speaking.
 
 [01:10:47] Art Bell:  
 It would make sense.
@@ -1116,7 +1116,7 @@ Really, really, there wouldn't be that. Oh, it's just that again. The novelty, t
 All right, Ed, I'm still not sure that you answered my question fully. You you talk to me about the gathering of materials and that you've monitored that, but how do you project that it's an extraterrestrial agency that's absolutely responsible for doing the collecting. How do you know that part?
 
 [01:23:18] Edward A. Dames:  
-Here's what we know. They are capable of of at least transdimensional movement. They can move into another dimension. I won't get into all the technicalities that allow us to know that, but they can move into another dimension, in and out that way. That could be time. It could be a space dimension, but they can do that. Number two, the agency is directly connected, directly connected with an underground area on the planet Mars, and that underground area is a real operation center that has been responsible for an untold number of so-called UFO encounters of the second kind and sometimes third kind, and we know a lot about that underground post. There's most of the things that are moving around in there and are creating these spheres that cut crop circles and and and project other things down here in terra firma are sentient machines. They are not carbon-based life forms. They they're machines that are extremely intelligent.
+Here's what we know. They are capable of of at least transdimensional movement. They can move into another dimension. I won't get into all the technicalities that allow us to know that, but they can move into another dimension, in and out that way. That could be time. It could be a space dimension, but they can do that. Number two, the agency is directly connected, directly connected with an underground area on the planet Mars, and that underground area is a real operation center that has been responsible for an untold number of so-called UFO close encounters of the second kind and sometimes third kind, and we know a lot about that underground post. There's most of the things that are moving around in there and are creating these spheres that cut crop circles and and and project other things down here in terra firma are sentient machines. They are not carbon-based life forms. They they're machines that are extremely intelligent.
 
 [01:24:27] Art Bell:  
 I remember a number of years ago, Ed, when you said one night something is alive, or something is coming alive,
@@ -1227,7 +1227,7 @@ Yeah.
 Let's say, for instance, the U.S. had a a secret project to assassinate the leaders of of the the U.K. or Australia, and that we felt for some reason that we need to take out the prime ministers of those countries or the or the presidents of those countries. Now you wouldn't want history to know about that, would you?
 
 [01:34:41] Art Bell:  
-No, but I think be more likely France.
+No, but I think it would be more likely France.
 
 [01:34:43] Edward A. Dames:  
 Don't get me started. Right. Okay. Even better example. That's what I mean. Those kinds of things too. And in the case of China, the most secret weapons program is similar to that. It's very diabolical and it's very brilliant, as one might guess. But it's like that. It's something that is not as powerful as a nuclear weapon, but its existence telegraphs and indicates what it the extent that that country is willing to go to to become number one in the world, China makes fifty-year plans. We make ten.
@@ -1298,10 +1298,13 @@ I would agree with that. I agree.
 [01:36:58] Edward A. Dames:  
 Okay, that did not go unnoticed by the People's Republic of China leaders, did it?
 
-[01:37:02] Art Bell:  
+[01:37:02] Edward A. Dames:  
 Nothing goes unnoticed.
 
-Their their intelligence is superb. Very good point. Very good point. They're an economic giant and getting bigger by the minute.
+Their their intelligence is superb.
+
+[01:37:04] Art Bell:  
+Very good point. Very good point. They're an economic giant and getting bigger by the minute.
 
 [01:37:09] Edward A. Dames:  
 Mm-hmm. Their and their intelligence is superb. They stole our our our some of the most sophisticated nuclear the D five missile. They stole the the the technology the D five missile, one of our most sophisticated nuclear missiles.
@@ -1474,7 +1477,7 @@ It is indeed. In a moment, we'll talk with Major Ed Dames about the about an upd
 [01:49:49] Edward A. Dames:  
 Yeah, sure. When we search the global mind, or what we call the Matrix, and we use that term long before Hollywood did, as remote viewers, mind is outside of time, so you can look over the horizon and describe things that are big just as easily as you can describe something that's already happened or something that's happening now.
 
-So of mind as perhaps the fifth dimension, as a good hypothetical example, and time is perhaps the fourth. If, in fact, you know we're doing that right now for Japanese TV. This month we are special, and we're going to describe the next catastrophic Japanese earthquake, something that is very close, very interesting to the Japanese people. We're going to describe the next catastrophic earthquake. It's what location, not city necessarily, but where the the most damage and loss of life will be. Where that will be in Japan, and then we have to backtrack and look at because because we don't we can't pull attach a calendar time to that. We have to look at the nearest recognizable preceding event.
+So think of mind as perhaps the fifth dimension, as a good hypothetical example, and time is perhaps the fourth. If, in fact, you know we're doing that right now for Japanese TV. This month we are special, and we're going to describe the next catastrophic Japanese earthquake, something that is very close, very interesting to the Japanese people. We're going to describe the next catastrophic earthquake. It's what location, not city necessarily, but where the the most damage and loss of life will be. Where that will be in Japan, and then we have to backtrack and look at because because we don't we can't pull attach a calendar time to that. We have to look at the nearest recognizable preceding event.
 
 [01:51:08] Art Bell:  
 Event, yes, I understand.
@@ -1537,7 +1540,7 @@ Yes.
 So what I'll do on the second remote viewing colloquium when when that is given and that's called called timeline. What we're doing when we present that is we're looking at these very very critical events in human history coming up, and we are going to tag them with markers. When you see this happen, whether it's the Academy Awards or something else like that, then the next thing you'll see will be this. So we can bracket and bracket these these critical events into some type of a window, because we cannot pull out calendrical time and remote viewing. Calendar time doesn't work. It's not part of this global mind. It's a convention that doesn't appear to to be practical.
 
 [01:54:39] Art Bell:  
-Well, you know how radio listeners are. When they hear a prediction made on a radio show, they nail it down, and they expect it to happen within a certain amount of time. They're very, you know, we all have a very short attention span, and if it doesn't happen pretty quick, then they're going to say, "Well, it just is not so." I've seen a lot of your predictions manifest over time, not exactly at the time that you said it would happen necessarily. I've seen you miss some of those. This is a case of that, I guess, but that doesn't mean it won't happen. You're saying it's still going to happen, right?
+Well, you know how radio listeners are, Ed. When they hear a prediction made on a radio show, they nail it down, and they expect it to happen within a certain amount of time. They're very, you know, we all have a very short attention span, and if it doesn't happen pretty quick, then they're going to say, "Well, it just is not so." I've seen a lot of your predictions manifest over time, not exactly at the time that you said it would happen necessarily. I've seen you miss some of those. This is a case of that, I guess, but that doesn't mean it won't happen. You're saying it's still going to happen, right?
 
 [01:55:16] Edward A. Dames:  
 It's a fait accompli. It's going to happen. Yeah.
@@ -1570,7 +1573,7 @@ We we can do it. We can do it. It's going to take. And by the time, if let's see
 Okay. All right. This is something that you and I have talked about for years now, and it's stuck in everybody's craw as well as should. The kill shot from the sun. You you suggest that our star, our sun, is going to go on a rampage and begin to affect, or your word, terminate, Earth's living system dynamics, and you, with a little dark humor, suggests please cancel any long-term plans for your future. Now, I've this is something that actually has worried me for some time, Ed. I've been looking at the dynamics of the sun, and I've been looking at some real hard science, which would indicate that every now and then a sun like ours, which is thought to be stable, like ours, relatively stable, suddenly does something very does a very unstable thing, and that could result in virtually a planet becoming sterilized or scorched or who knows. But I've been watching our sun very closely. You obviously still feel that this so-called kill shot or problem with our sun is ahead of us; that it's going to occur.
 
 [01:58:40] Edward A. Dames:  
-Yes, I absolutely do. More than ever, we've done more and more work on this because it's geophysically it's such it's an it's a precedent. We've never seen anything like this before on terra firma, so it was difficult to work out all of the geophysics and the physics involved in this particular thing. We didn't know what we're looking at. We're just observers as remote viewers. We had to take all the observations and fit them into some type of known science. We did that, and what's what's coming down in our lifetime, yours and mine, is a whole bunch of globes of protons from our sun, slamming into Earth, and I don't mean just one, I mean a few, a few shots, so the Earth will get it like a rotisserie as it spins, and with a whole bunch, a glob of protons, mass from the sun, slamming into the atmosphere, and that's going to happen in our lifetime, Earth.
+Yes, I absolutely do. More than ever, we've done more and more work on this because it's geophysically it's such it's an it's a precedent. We've never seen anything like this before on terra firma, so it was difficult to work out all of the geophysics and the physics involved in this particular thing. We didn't know what we were looking at. We're just observers as remote viewers. We had to take all the observations and fit them into some type of known science. We did that, and what's what's coming down in our lifetime, yours and mine, is a whole bunch of globes of protons from our sun, slamming into Earth, and I don't mean just one, I mean a few, a few shots, so the Earth will get it like a rotisserie as it spins, and with a whole bunch, a glob of protons, mass from the sun, slamming into the atmosphere, and that's going to happen in our lifetime, Earth.
 
 [01:59:33] Art Bell:  
 That's really interesting because there was just a science fiction movie out that I do recommend. By the way, I mean it's not one of the greatest ever made, but it was pretty good scientifically called The Core. And in the movie The Core, the Earth for a period of time loses its magnetic field. The magnetic field essentially protects us against blasts from the sun. That's what it's there for, at least. blasts that we've known in the past, ones that the magnetic field can handle, it shows a magnetic field that virtually halts, stops.
@@ -2024,8 +2027,11 @@ Well, he talked about the weapon that he sees they have regarding the killing of
 [02:33:52] Caller 4:  
 That's true. That, of course, that will destroy the economy in the United States or sabotage it in a way. I want to elaborate on that quickly. I'm in the export and import. I deal with the Chinese, several Chinese company on a daily basis. On the contrary, China rely heavily on the economy in the United States. Many Chinese workers going to work every day thanking the U.S. because without the U.S. they won't be employed. And if the Chinese will sabotage, I mean Tiananmen Square gave up the leadership in China a wake-up call. They're changing a little bit policies within China itself. Talking to my counterparts from China, that question always comes up: What do you think about the economy? Where where is it going? They tell me, look, you know, without the United States, we are zero. And now, I I mean, I want to. Let me interrupt.
 
-[02:34:57] Edward A. Dames:  
-Yeah, let me interrupt too. Let me interrupt. Are you saying you're talking about right now? Right now in China. By the way, I speak the language fluently.
+[02:34:57] Art Bell:  
+Yeah, let me interrupt too.
+
+[02:34:59] Edward A. Dames:  
+Let me interrupt. Are you saying you're talking about right now? Right now in China. By the way, I speak the language fluently.
 
 I know the culture well.
 

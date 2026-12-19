@@ -754,7 +754,7 @@ Well, that was what Star Wars was part of. What it was all about.
 Part. But Star Wars was a long time ago, and albeit, it takes a long time for technology to mature. So Star Wars is just now maturing, but actually, some of the original concepts there, the technologies changed and evolved. But let me let me continue with my hypothesis. No
 
 [01:03:28] Art Bell:  
-Means.
+By all means.
 
 [01:03:29] Edward A. Dames:  
 We're going to have to choose sides on this one. India and Pakistan both want to be the superpower in South Asia. They can only be one, right? And it's going to be India. So, what I think would happen is the following: We have deep space platforms and other intelligence gathering systems that can see a missile being readied in a silo.
@@ -1240,7 +1240,7 @@ Well, that's pretty big.
 Yeah, it is, and so I honestly I don't have the answer in this case. I would very much like to roll the cell up, but the work required to do that is tremendous, and I don't have the resources to do it right now. So I actually use things like the Chandra Levy case and the missing children cases to to hone our skills to make sure we get better and better and better to put together quick reaction teams to support nest nuclear emergency search teams and counterterrorism task forces. All
 
 [01:35:49] Art Bell:  
-Right, hold it right there, and we'll readdress this when we get back. I mean that is a very important point. Can you change the outcome of events that are remote viewed as being Probably inevitable. A really interesting question. All right, I think this may be the place where Ed Dames gets to put on his well-worn prophet of doom hat, Doctor Doomsday, Doctor Doom. This program has dealt with something really, really interesting, very controversial. Some call it Nibiru, some call it Planet X, Nemesis, whatever. And you know, I always thought it was mythology, frankly, and I don't know. I've you know Zachary, I've had on many times, and he's a fascinating man, and he could well be correct. He could be all wet. Who knows? But I've always thought of it, frankly, to be honest with you, more as myth than anything else. But then I had some guests on Mark Hazelwood and many others who have talked about Planet X. Now, Planet X, as I keep saying, was just myth to me until I saw this abcnews. dot com article, which said that there is indeed an object out there on the edge of our solar system that that is. They're not quite sure what it is. It could be. They suggest a burned out sun or a large planet. They they really don't know. It's kind of speculative, but there is solid science suggesting there is something out there. So, you know, obviously that makes the subject of Planet X a very interesting one to tackle. And apparently, Ed has tackled the question of Planet X. Is that right, Ed?
+Right, hold it right there, and we'll readdress this when we get back. I mean that is a very important point. Can you change the outcome of events that are remote viewed as being Probably inevitable. It's a really interesting question. All right, I think this may be the place where Ed Dames gets to put on his well-worn prophet of doom hat, Doctor Doomsday, Doctor Doom. This program has dealt with something really, really interesting, very controversial. Some call it Nibiru, some call it Planet X, Nemesis, whatever. And you know, I always thought it was mythology, frankly, and I don't know. I've you know Zachary, I've had on many times, and he's a fascinating man, and he could well be correct, or he could be all wet. Who knows? But I've always thought of it, frankly, to be honest with you, more as myth than anything else. But then I had some guests on Mark Hazelwood and many others who have talked about Planet X. Now, Planet X, as I keep saying, was just myth to me until I saw this abcnews. dot com article, which said that there is indeed an object out there on the edge of our solar system that that is. They're not quite sure what it is. It could be. They suggest a burned out sun or a large planet. They they really don't know. It's kind of speculative, but there is solid science suggesting there is something out there. So, you know, obviously that makes the subject of Planet X a very interesting one to tackle. And apparently, Ed has tackled the question of Planet X. Is that right, Ed?
 
 [01:37:54] Edward A. Dames:  
 Actually, we haven't tackled it, Art. It sort of tackled us over the years.
@@ -1594,7 +1594,7 @@ It's a fluke. As far as we're concerned, we don't like this because it means tha
 I see. My question is, could an average person such as myself not only train in remote viewing, but could we become employed in this field?
 
 [02:01:05] Art Bell:  
-Ah, oh, that is a rather interesting question, Ed. A lot of people would aspire to employed in this field.
+Ah, oh, that is a rather interesting question, Ed. A lot of people would aspire to be employed in this field.
 
 [02:01:15] Edward A. Dames:  
 There's the Technical Remote Viewing Institute. If you go to the web page, my web page, you can get there by hitting `remoteviewing2002.com`. That'll get you there fast. You'll see the levels of courses. It takes 120 hours of instruction to become qualified to do this as a vocation. People who complete TRV 300, that course, they go on to to do their own to put together their own business. But people
@@ -1675,7 +1675,7 @@ The protocols of that that Doctor David Hawkins has. Do you know Hawkins, percha
 No, I don't. But I am familiar with kinesiology.
 
 [02:05:20] Caller 9 (Don):  
-Yeah, I do not know him. But isn't I was going to ask you just a couple quick questions, and I'll go because I know other people trying to get on here. One, have you guys pinpointed a pretty close date to where you feel the actual passage is going to be?
+Yeah, I do not know him. But isn't I was going to ask you just a couple quick questions, and I'll go because I know other people are trying to get on here. One, have you guys pinpointed a pretty close date to where you feel the actual passage is going to be?
 
 [02:05:34] Edward A. Dames:  
 We can't do it. We can't do it, Don. It's just something. Our mind is outside of time, and we don't have any any scale, any way of registering the the time. We can do it indirectly, but it's a lot of work.
@@ -1774,7 +1774,7 @@ Yeah.
 From from the North Pole.
 
 [02:12:27] Art Bell:  
-Exactly, just like a beacon, it was said. Listen, Ed, hold on, we'll pick up on that, just like a beacon. From the North Pole there, Jupiter. Scientists are not saying it's they believe extraterrestrial or anything like that necessarily, but they are suggesting that it's just like a beacon. All right, there is one matter that I absolutely have to clean up. You know, in view of the announcement just made about all the water on Mars, the incredible announcement, the canceling of the news conference by NASA about the water on Mars, saying virtually that the leaks had set it all. I wonder what leaks are talking about. it's just astounding circumstances with regard to Mars. Ed did say a number of things about Mars. One of which was that there were robots on Mars. are those somebody asks our robots?
+Exactly, just like a beacon, it was said. Listen, Ed, hold on, we'll pick up on that, just like a beacon. From the North Pole there, Jupiter. Scientists are not saying it's they believe extraterrestrial or anything like that necessarily, but they are suggesting that it's just like a beacon. All right, there is one matter that I absolutely have to clean up. You know, in view of the announcement just made about all the water on Mars, the incredible announcement, the canceling of the news conference by NASA about the water on Mars, saying virtually that the leaks had set it all. I wonder what leaks are talking about. it's just astounding circumstances with regard to Mars. Ed did say a number of things about Mars. One of which was that there were robots on Mars. Ed, are those—somebody asks—our robots?
 
 [02:13:35] Edward A. Dames:  
 No, they're not ours. They belong to someone else. They're actually sentient machines. They're very. First, we thought they were actual life forms, but they're not. They're machines. They were placed there. They they're doing something. They were
@@ -1970,7 +1970,7 @@ Amazing. Thank you, both. Have a good evening.
 [02:25:26] Art Bell:  
 Yeah.
 
-Yeah. You too. Sounds like a great future. I think that Americans would make truly lousy slaves.
+Yeah. You too. Sounds like a great future. I would think that Americans would make truly lousy slaves.
 
 [02:25:34] Edward A. Dames:  
 All right. Before we leave tonight, I did want to point something out. I I hope that picture on your website in your gallery is a hoax. I I hope to God it is because it is one
@@ -2066,7 +2066,7 @@ That's a 24/7 number, so they could call it right now or tomorrow or whatever, r
 Correct, and there are live operators there.
 
 [02:31:14] Art Bell:  
-Okay, good. 1-800-441-8547. Always, always Ed. Boy, it's always something to have you on with me, and we'll do it again very soon. You're always a bundle of surprises. What I expect is never what I get, and that's great.
+Okay, good. 1-800-441-8547. Well, as always, Ed, boy, it's always something to have you on with me, and we'll do it again very soon. You're always a bundle of surprises. What I expect is never what I get, and that's great.
 
 [02:31:30] Edward A. Dames:  
 Stay well, Art, so we can do it again.
