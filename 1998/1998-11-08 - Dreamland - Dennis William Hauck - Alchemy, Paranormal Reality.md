@@ -230,7 +230,7 @@ Thank you.
 [00:16:53] Art Bell:  
 I really do want to talk about out-of-body experiences. It was the doggonedest thing that happened to me, and I've told the story now too many times, but it was too important. It occurred in Paris, and I can tell this very quickly. I was out of my normal routine. I was on vacation, and I was in a hotel room in Paris, not far from the Eiffel Tower, and all of a sudden, without warning, without notice, without "How do you do?" I was- I shot up out of my body like a rocket ship, and I was up above Paris in the state of ecstasy is the only word I can use. Extreme ecstasy. I was shocked, surprised, so surprised that I zoomed right back into my body. But Dennis, I've had a lot of dreams in my life, and I know they're dreams when I wake up. This was not a dream. This was something utterly and entirely different. There is no question about it. I was out of my body, and when we come back, I want to talk to you about OBEs because the people who are proponents of the OBE experience say, without question and qualification, they are safe. You have nothing to worry about. I'm not so sure. Even having had one myself, I'm not so sure. From the high desert, this is Dreamland.
 
-[00:19:32] Announcer:  
+[00:19:32] Unknown Speaker 1 (recording):  
 Art Bell has returned to your radio.
 
 [00:19:34] Ross Mitchell:  

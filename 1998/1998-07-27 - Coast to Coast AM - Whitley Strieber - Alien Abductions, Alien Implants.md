@@ -340,7 +340,7 @@ Correct.
 [00:25:13] Art Bell:  
 We've got others, people like Gordon Michael Scallion, saying California is going into the ocean along with a lot of the rest of the coastline. It gets a lot of people thinking about what may be coming, and that kind of it kind of sets them on a road toward consideration of the whole thing, and maybe gets them a bit more spiritual, and maybe that's how we avoid the serious consequen—
 
-[00:25:41] Announcer:  
+[00:25:41] Unknown Speaker 1 (recording):  
 Call the wildcard lines, area 702-727-1295.
 
 [00:25:46] Art Bell:  
@@ -841,7 +841,7 @@ Well, me too. I understand what you're saying, but there is kind of a peacefulne
 [00:38:47] Art Bell:  
 Well, then you've made the right judgment. I had a wonderful picture that somebody sent me. I think it was of the Wisconsin State Building, and there was a lightning bolt striking the Wisconsin State Legislature Building, and the caption at the top was Executive Veto. We'll be right back.
 
-[00:40:23] Network Announcer:  
+[00:40:23] Unknown Speaker 2 (recording):  
 Coast to Coast AM, from the Kingdom of Nye.
 
 [00:40:26] Art Bell:  

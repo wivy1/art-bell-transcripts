@@ -811,13 +811,13 @@ Well, I can tell you, I'm concerned. I guess the next question, obvious question
 [01:21:55] Art Bell:  
 And my guest is Professor Paul W. Dixon. I'm going to try and encapsulate this for you, those of you joining at this hour. But it is absolutely a remarkable thing he's telling me. I've never heard it before, and so I suspect you never have either. But going on now in Chicago is the building of, I guess, an accelerator. I guess that's the way to put it. That will actually have the possibility of creating here on Earth, if there is a miscalculation easily made, a supernova which would not only vaporize our planet completely, but vaporize virtually everything out to about 50 light years. Are we kidding? Is he kidding? No. Three times nominated for a Nobel Prize, he apparently had quite a bit to do with stopping the accelerator in Texas, and now he is very very concerned about what's going on in Chicago at Fermilab, where they are building this new faster, greater, more powerful machine accelerator. I guess, and I'm a little weak on that point. We'll check in a moment, but he is very, very serious, and we could be literally months away from extinction, as a planet, as a system, and he's trying to warn the world, and that's why he's here. We'll get back to him in a moment. Well, that really is odd. For some reason, I cannot seem to get back to the professor. The number provided here, all of a sudden, is not going through. Isn't that strange? I've had some of the strangest stuff happen to me as a talk show host, particularly when I'm doing this kind of interview. Let me try this again, and let's see what happens. We should get the professor, but let's see what we get.
 
-[01:24:09] Telephone Intercept Recording:  
+[01:24:09] Unknown Speaker 1 (recording):  
 We're sorry, you have reached a number that has been disconnected.
 
 [01:24:12] Art Bell:  
 You've got to be kidding!
 
-[01:24:14] Telephone Intercept Recording:  
+[01:24:14] Unknown Speaker 1 (recording):  
 If you feel you have reached,
 
 [01:24:15] Art Bell:  

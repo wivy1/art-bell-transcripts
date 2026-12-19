@@ -1566,7 +1566,7 @@ There are about a dozen alternate hypotheses that have been explored, and with 2
 [02:10:51] Art Bell:  
 Gotcha. All right, Doctor, hold on. Stay right where you are. Doctor Paul Shuch, who is the executive director of the SETI League, is my guest, and he's offering you the opportunity to be part of all this. And that means any of you, not just the technically inclined, but any of you, you can be part of all this.
 
-[02:12:50] Announcer:  
+[02:12:50] Unknown Speaker 1 (recording):  
 With Art Bell,
 
 [02:12:51] Art Bell:  

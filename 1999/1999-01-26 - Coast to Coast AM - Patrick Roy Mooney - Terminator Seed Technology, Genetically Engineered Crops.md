@@ -2282,7 +2282,7 @@ Okay.
 [02:48:07] Art Bell:  
 In fact, I have a recommendation for him. I found it.
 
-[02:48:10] Announcer (recording):  
+[02:48:10] Unknown Speaker 1 (recording):  
 Don’t wear that fat. Whack it with Fat Whacker!
 
 [02:48:15] Art Bell:  
@@ -2352,7 +2352,7 @@ Anyway, I. This was. I didn't have a car yet, so I had to take a bus every day f
 
 Now, as you know, we have 33 evil eyes on my website now, and here's a grandmother from St. Louis who writes, "Art, I thought number 10 was bad until I saw number 25. 28 is really cool." So there you are. That's from Easy Grandma in St. Louis, home of the Cardinals, Blues, and tonight the Pope. Wonder if he's listening. Wonder if he's considering the new rules that have come from the Vatican about exorcism and the reasons for exorcism, because he is, after all, going to meet with our president, right? First time caller line, you're on the air. Hello.
 
-[02:57:29] Unknown Speaker 1 (recording):  
+[02:57:29] Unknown Speaker 2 (recording):  
 Call the wildcard lines area 702-727-1295.
 
 [02:57:35] Art Bell:  
@@ -2553,7 +2553,7 @@ Play it- Hold on, hold on, hold on. I understand. Hold on, we'll be right back.
 [03:04:44] Art Bell:  
 All right, this guy's name is Frodo. Frodo lives 202 feet in the air in a tree. I mean, this is the story I'm getting. Now, I bet you Frodo is not awake at this hour, and probably doesn't have his cell phone on, but I am going to. I'm gonna. I think I'm going to try and call Frodo and see what we get. I hope I don't wake somebody up in the middle of the night or something.
 
-[03:05:09] Unknown Speaker 2:  
+[03:05:09] Unknown Speaker 3:  
 The defense of Fall Creek continues. Please leave a detailed message for Frodo, any of the trolls or Ewoks, or for the ancient old growth trees here at Fall Creek. Peace.
 
 [03:05:20] Art Bell:  

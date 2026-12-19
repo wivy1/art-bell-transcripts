@@ -190,7 +190,7 @@ The loss of my dog. I had had this dog for five years.
 [00:23:41] Art Bell:  
 Trust me, I know. I lost one the same way. Well, not the same way, but I lost one. Doctor, hold on. Doctor Jonathan Reed is here. He's the one you're listening to, along with Robert Raith, who is documenting all of this. And there is a lot of documentation for- beginning with the photographs on my website right now at `www.artbell.com`, rescanned, higher res. Go take a look, and in a moment I've got some audio from the videotape, and you're about to hear it.
 
-[00:24:23] KOMO news intro:  
+[00:24:23] Unknown Speaker 2 (recording):  
 The news now from KOMO News Talk 1000, KOMO, Seattle's news, traffic, and weather station, and the home of the Huskies.
 
 [00:24:34] Jeff French:  
@@ -427,7 +427,7 @@ Got it.
 [00:52:08] Art Bell:  
 So excellent. Stand by, everybody. Robert, thank you for standing by while we unwind this story once again, and then we're going to take calls from all of you. So, if you have questions or observations, stand by because your calls are coming up. And by all means, get up on the web; you've got to see the rescanned photographs. They're absolutely incredible.
 
-[00:54:46] KOMO news intro:  
+[00:54:46] Unknown Speaker 2 (recording):  
 The top stories now from KOMO News Talk 1000, KOMO, Seattle's news, traffic and weather station.
 
 [00:54:57] Dorothy McIntyre:  
@@ -466,7 +466,7 @@ Steve Largent has been too slow and too small his whole life, and this is just o
 [00:58:19] Eric Heintz:  
 Dunn will no longer be a part of the Republican leadership group because she's decided not to seek re-election as Conference Vice Chair, the number five leadership position in the House. The National Weather Service is monitoring rather large Pacific storm, which is tracking toward the northwest. Heavy rain and strong winds are forecast for the Puget Sound area beginning this afternoon through Saturday. Winds of up to 50 miles an hour could hit the coast and the northwest interior, and flooding is once again a possibility on some western Washington rivers. We'll check on the news, or rather, we'll check on the traffic outlook and the weather right after this.
 
-[00:58:52] Unknown Speaker 2 (recording):  
+[00:58:52] Unknown Speaker 3 (recording):  
 With the growing concern about the year 2000 computer crisis and its direct threat to our food supplies, more and more Americans have begun to buy large amounts of emergency food stocks. Frankly, there's beginning to be a run on emergency food supplies. Many dehydrated food companies are backordered six to eight months. This is not so with PermaPak, the leader in emergency food preparedness for over 45 years. We have food in stock right now for you and your family. Call 1-800-664-4808. That's 1-800-664-4808, and arrange for your food allocation. Very soon, reserves may not be available, or the already high demands upon the emergency food industry may cause prices to skyrocket. Call 1-800-664-4808. That's PermaPak at 800-664-4808, or visit their website at `wellprepared.com`. That's `wellprepared.com`.
 
 [00:59:53] Eric Heintz:  
@@ -796,7 +796,7 @@ And the freezer was gone.
 [01:23:01] Art Bell:  
 Gone. Hold on, Doctor. We're at the bottom of the hour. We'll be right back. This is Coast to Coast AM.
 
-[01:23:18] KOMO Station ID:  
+[01:23:18] Unknown Speaker 4 (recording):  
 KOMO News Talk 1000, KOMO, Seattle's news, traffic and weather station.
 
 [01:23:25] Eric Heintz:  
@@ -1348,7 +1348,7 @@ Yes, I have.
 [01:51:06] Art Bell:  
 All right, we're at the top of the hour, so everybody hold on. We'll come back. I definitely want to hear about that. Dr. Reed has been threatened. Well, as he said, we've only heard about a fifth of what actually occurred. You're listening to the account of Dr. Jonathan Reed and Robert Raith, who documented it and is writing a book about it. I'm Art Bell, and this is Coast to Coast AM.
 
-[01:53:42] KOMO news intro:  
+[01:53:42] Unknown Speaker 2 (recording):  
 The news now from KOMO News Talk 1000, KOMO, Seattle's news, traffic and weather station, and the home of the Huskies.
 
 [01:53:50] Dorothy McIntyre:  
@@ -1390,7 +1390,7 @@ When you've done your time for your crime, we're not done with you yet. We're go
 [01:57:00] Eric Heintz:  
 Locke is asking for $15 million to reduce the caseloads of individual parole officers. Locke also wants to redeploy correction staff to neighborhoods where released offenders live and work, provide administrative hearings for violations of release conditions, pay for additional sanctions such as jail time, work release, and electronic monitoring, and provide drug treatment and job placement for indigent offenders required to use those services. Emergency rules have been imposed by the state of Washington on loggers in an effort to protect threatened salmon runs. The new rules require further environmental review before roads can be built into forest land and trees are cut within 200 feet of streams in sensitive spawning areas. We take a look at the KOMO forecast and a look at traffic right after this.
 
-[01:57:44] Unknown Speaker 2 (recording):  
+[01:57:44] Unknown Speaker 3 (recording):  
 With the growing concern about the year 2000 computer crisis and its direct threat to our food supplies, more and more Americans have begun to buy large amounts of emergency food stocks. Frankly, there's beginning to be a run on emergency food supplies. Many dehydrated food companies are back ordered six to eight months. This is not so with PermaPak, the leader in emergency food preparedness for over 45 years. We have food in stock right now for you and your family. Call 1-800-664-4808. That's 1-800-664-4808, and arrange for your food allocation. Very soon, reserves may not be available, or the already high demands upon the emergency food industry may cause prices to skyrocket. Call 1-800-664-4808. That's PermaPak at 800-664-4808, or visit their website at `wellprepared.com`. That's `wellprepared.com`.
 
 [01:58:42] Eric Heintz:  
@@ -1738,13 +1738,13 @@ Thank you.
 [02:21:56] Art Bell:  
 All right, we'll be right back, and we'll ask about his girlfriend and neighbors by fax. I'm Art Bell. This is Coast to Coast AM.
 
-[02:22:16] KOMO news intro:  
+[02:22:16] Unknown Speaker 2 (recording):  
 The top stories now from KOMO News Talk 1000, KOMO, Seattle's news, traffic, and weather station.
 
 [02:22:22] Eric Heintz:  
 Good morning, KOMO News. Time 1:29. I'm Eric Heintz with a look at this hour's top local stories. A 12-year-old Mercer Island girl is dead following an allergic reaction after she ate a chocolate chip cookie containing peanuts that a neighbor had baked. Christine Casner immediately suffered a reaction and was taken to Overlake Hospital in Bellevue, where she died less than an hour later. There have been 16 deaths related to peanut allergies in the United States so far this year. Shoppers are being warned to have a keen eye out when shopping at area malls this holiday season. A woman and her young child were abducted this week while heading to their car after a trip to the Alderwood Mall. The woman was forced to withdraw cash and drive the suspect to Everett, where he fled on foot. The suspect is described as a white male in his 20s or 30s with a medium build and brown hair. Anyone with information is asked to contact police immediately. Washington State Congresswoman Jennifer Dunn is urging fellow Republicans to pull together after hard-fought challenge to become House Majority Leader. Texas Representative Dick Armey will keep his seat after fending off challenges from Dunn and former Seattle Seahawk and Oklahoma Congressman Steve Largent. Dunn says it's important for Republican Party members to put their political differences aside and stay united. Taking a look at the KOMO 24 Traffic Network. So far, everything looks good out there. Again, just one thing to pass on for the commute tomorrow, and that is that the Bridge, the University Bridge is closed until 5 a.m. today as some repair work is going on there. Exclusive KOMO Weather Forecast calls for rain overnight, heading into tomorrow morning, with highs near 50 degrees. I'm Eric Heintz on KOMO News Talk 1000, Seattle's news and weather station.
 
-[02:25:51] Unknown Speaker 2:  
+[02:25:51] Unknown Speaker 3 (recording):  
 With the growing concern about the year 2000 computer crisis and its direct threat to our food supplies, more and more Americans have begun to buy large amounts of emergency food stocks. Frankly, there's beginning to be a run on emergency food supplies. Many dehydrated food companies are back ordered six to eight months. This is not so with PermaPak, the leader in emergency food preparedness for over 45 years. We have food in stock right now for you and your family. Call 1-800-664-4808. That's 1-800-664-4808, and arrange for your food allocation. Very soon, reserves may not be available, or the already high demands upon the emergency food industry may cause prices to skyrocket. Call 1-800-664-4808. That's PermaPak at 800-664-4808, or visit their website at `wellprepared.com`. That's `wellprepared.com`.
 
 [02:28:29] Ross Mitchell:  
@@ -2293,10 +2293,10 @@ Thank you.
 [02:49:24] Art Bell:  
 Okay. Thank you very much for the call. And gentlemen, hold on. We are at yet the top of another hour. We're going to do one more hour. Yeah, in many or most markets. And by the way, if you want a copy of this program, call 1-800-917-4278. 1-800-917-4278.
 
-[02:51:43] Unknown Speaker 2 (recording):  
+[02:51:43] Unknown Speaker 3 (recording):  
 With the growing concern about the year 2000 computer crisis and its direct threat to our food supplies, more and more Americans have begun to buy large amounts of emergency food stocks. Frankly, there's beginning to be a run on emergency food supplies. Many dehydrated food companies are back ordered six to eight months. This is not so with PermaPak, the leader in emergency food preparedness for over 45 years. We have food in stock right now for you and your family. Call 1-800-664-4808. That's 1-800-664-4808, and arrange for your food allocation. Very soon, reserves may not be available, or the already high demands upon the emergency food industry may cause prices to skyrocket. Call 1-800-664-4808. That's PermaPak at 800-664-4808, or visit their website at `wellprepared.com`. That's `wellprepared.com`.
 
-[02:52:43] KOMO Station ID:  
+[02:52:43] Unknown Speaker 4 (recording):  
 First, fast, KOMO News Talk 1000, KOMO, Seattle's news, traffic, and weather station.
 
 [02:52:56] Dorothy McIntyre:  
@@ -2341,7 +2341,7 @@ Now Coast to Coast with Art Bell on KOMO News Talk 1000.
 [02:59:20] Ross Mitchell:  
 Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell.
 
-[03:04:20] KOMO news intro:  
+[03:04:20] Unknown Speaker 2 (recording):  
 From KOMO News Talk 1000, KOMO, Seattle's news, traffic, and weather station, and the home of the Huskies.
 
 [03:04:29] Dorothy McIntyre:  
@@ -2374,10 +2374,10 @@ Oh, a futile effort and a waste of time.
 [03:08:09] Tom Daniel:  
 The Stevens Pass ski area didn't officially open until Tuesday. It doesn't officially open until Tuesday, that is, but that didn't stop some diehard snowboarders from hiking to the top.
 
-[03:08:17] Unknown Speaker 3 (recording):  
+[03:08:17] Unknown Speaker 5 (recording):  
 Only took about two and a half hours.
 
-[03:08:20] Unknown Speaker 4 (recording):  
+[03:08:20] Unknown Speaker 6 (recording):  
 So we finally made it. People get excited when there's new snow in the hills, you know.
 
 [03:08:24] Tom Daniel:  
@@ -2805,7 +2805,7 @@ To be quite honest, the enemy didn't look like it was what I was in my freezer. 
 [03:32:11] Art Bell:  
 Yeah, and we'll talk about that in a moment too. The connection between those who we vote for and say they lead us, and those like the ones that or the one that Doctor Reed met up with in the woods in Washington. Okay, once again to get a copy of this program, if you didn't hear it all, this is the comprehensive program tonight. Call 1-800-917-4278. That's 1-800-917-4278. Don't touch that dial.
 
-[03:32:59] KOMO news intro:  
+[03:32:59] Unknown Speaker 2 (recording):  
 The top stories now from KOMO News Talk 1000, KOMO, Seattle's news, traffic, and weather station.
 
 [03:33:03] Tom Daniel:  
@@ -2823,7 +2823,7 @@ This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 [03:39:27] Art Bell:  
 The information you're hearing tonight, or any night for that matter, is presented for your consideration, and I understand that many of you feel violently one way or the other about it. That's understandable. It's very controversial material, but this is the place where you can hear it. I don't know where else you can. I'm Art Bell, and it's called Coast to Coast AM. Glad to have you along. In a moment, my guests will be right back.
 
-[03:40:16] Unknown Speaker 5 (recording):  
+[03:40:16] Unknown Speaker 7 (recording):  
 What could be more cutting edge than Art's unique guests or his phenomenal website? The answer, you. Now you, the listener, can help decide the content of the Art Bell After Dark newsletter. Send in your stories, photos, artwork, strange experiences, even news clippings. The best submissions will be published in the After Dark newsletter. You'll continue to get photos from Art's website and Art's articles, as well as stories and pictures you send in. You won't want to miss a single issue. To subscribe, call 1-800-917-4278, or send $39.95, foreign a little more, to P.O. Box 3130, Central Point, Oregon 97502. Send your submissions to the same address. Articles must be typed. Do not send originals of photo or art as submissions become property of CBC. Subscribe now. Call 1-800-917-4278. 1-800-917-4278.
 
 [03:41:13] Art Bell:  
@@ -3288,7 +3288,7 @@ Thank you.
 [04:00:13] Art Bell:  
 All right, there you have it, folks. Again, to get a copy of this program, call 1-800-917-4278. Indeed, a classic. 1-800-917-4278 from the High Desert. Good night.
 
-[04:02:50] KOMO Station ID:  
+[04:02:50] Unknown Speaker 4 (recording):  
 KOMO, News Talk 1000 KOMO, Seattle's news, traffic and weather station.
 
 [04:03:26] Doug Limerick:  
@@ -3315,7 +3315,7 @@ ABC's Morton Dean in Baghdad. You're listening to ABC News.
 [04:05:33] Tom Daniel:  
 KOMO news time is 3:02. Good morning. I'm Tom Daniel with this hour's top local stories. Portland police say a man wanted in connection with a triple homicide in Michigan may be traveling in the Northwest. Michael Cleary is suspected of shooting three people to death in Michigan last year. Police believe Cleary had been working at a tree farm in Port Angeles using a false name. Police say that Cleary left Port Angeles after they inadvertently tipped off the man, coworkers knew as Jose Zargos, aka Michael Cleary, now police believe that Cleary has been spotted in Portland cashing a check. He is still at large. And a memorial service was held Saturday for a nine-year-old boy who was slashed to death in Oceanside, California. And Brandon Wilson, a 20-year-old transient from Wisconsin, has reportedly confessed to the killing. Law enforcement officials in Washington are looking at criminal records to determine if Wilson could be a suspect in unsolved cases here. Wilson passed through Washington and six other states besides California during the last two years. And a woman was rescued last night from the Cedar Valley- from the Cedar River near Renton. Sources say the woman lives near the river, which is off the Maple Valley Highway. Officials said that the woman's dog fell into the river. She apparently went in to save her pet. Unfortunately, or rather fortunately, she was able to hang on to some branches. She hung on to that spot for about a half an hour until rescuers got to her. The woman was taken to Valley Medical Center, treated for hypothermia. She's doing well, hospital officials say. And with the temperature dropping, forecasters agree we're in between storms. Light snow continues to fall in the Cascades as folks await the 1998-99 ski season opening. Meantime, those temperatures drop. The temperature drops rather, and whatever is slushy and wet is turning to ice. Saturday night, folks coming over Snoqualmie Pass were expecting the worst.
 
-[04:07:17] Unknown Speaker 6 (recording):  
+[04:07:17] Unknown Speaker 8 (recording):  
 A foot overnight. It stopped last night. We stayed here at the inn. Came up here for the day. Figured we better just stay the night.
 
 [04:07:23] Tom Daniel:  
@@ -3464,13 +3464,13 @@ Right, not the solar wind, the solar radiation pressure. Actually, the solar win
 [04:31:30] Art Bell:  
 All right, we're going to have to hold it right there, and we'll be right back. This is Coast to Coast AM. I'm Art Bell with Linda Moulton Howe. So she's not going to hit us.
 
-[04:31:42] KOMO news intro:  
+[04:31:42] Unknown Speaker 2 (recording):  
 The news now from KOMO News Talk 1000, KOMO, Seattle's news, traffic, and weather station, and the home of the Huskies.
 
 [04:31:58] Tom Daniel:  
 KOMO News Time is 3:29. Good morning, Tom Daniel here with the top local stories. The Makah Tribe and the Sea Shepherd Society will meet today to try and bring some calm to the storm of acrimony that surrounds the tribe's upcoming whale hunt. They'll gather at the Neah Bay Coast Guard Station for a lunch meeting. The anti-whaling group withdrew at least one of the ships that's been at Neah Bay since the end of September, awaiting to harass tribal hunters. And a Washington State Patrol trooper was seriously injured late last night after a rollover accident at 277th North of Auburn. Trooper Anthony Whitney's car was the only one involved. Crews had to use the jaws of life and cutting tools to free him. Apparently, he was racing to help another officer when his when a vehicle failed to yield to his flashing lights. His car then went out of control and rolled over. And America Online and Netscape could be joining forces in the web war with Microsoft today. The companies might announce a plan a buyout rather by AOL that would see the online firm distributing Netscape's web browser instead of Microsoft's Explorer. And a secretive trade of whales was carried out this weekend by the Point Defiance Zoo and SeaWorld of San Diego. 16-year-old Sikku, a female beluga whale, was sent to San Diego for two juvenile males, Beethoven and Turner. It's all part of a breeding program for whales in which facilities around the country are participating. The secrecy was in effect to thwart animal rights protesters. Once again, this reminder: we've got that hydraulic fluid spill downtown. Avoid that area if at all you can. If you can at all, that's around Second Avenue downtown, around Madison. Currently, downtown Seattle is partly cloudy and 40 at KOMO News Talk 1000.
 
-[04:36:50] KOMO station disclaimer:  
+[04:36:50] Unknown Speaker 9 (recording):  
 The opinions expressed by the participants of this show do not constitute station editorials. They do not necessarily reflect the opinions of the staff, advertisers, management, or ownership of KOMO Radio. Nor are the views restricted in any way.
 
 [04:37:47] Ross Mitchell:  

@@ -2182,7 +2182,7 @@ Oh, I, I think it exists, all right. Listen, I'm sorry, I've got to leave you so
 [03:12:28] Art Bell:  
 It sure is. Good morning. From Ed Dames. Psi Tech’s Ed Dames. Art, an asset in the spy business is an in-place agent operative. Had Colonel Lunev accepted the invitation to be, in quotes, doubled,Double agent. In other words, he would indeed have been one of our highest-ranking assets. Instead, he chose to defect. Good program. The Russian military does consider the U.S. to be the scariest, most unpredictable, and dangerous nation in the world. Lunev's warning about a possible future China-Russia alliance should not be taken lightly. I couldn't agree more. Listen, if there was a headline that came out of the interview, and there was, you might have missed it, but it was clear. Stanislav Lunev, the highest-ranking ever defector from the Soviet military intelligence service, just told us, with regard to seismic weapons, that yes, indeed, the Soviets have and are testing, as late as earlier this year, a project that uses natural energy, not nuclear devices, but some sort of natural energy, a machine, he said, to cause earthquakes, called Mercury 18. So, if there is a headline out of this program, and there is, that is it. You just heard from the highest-ranking source you're ever going to hear from about the ability to actually cause earthquakes, and the specific name of the project, Mercury 18. Internatio—
 
-[03:14:20] Announcer (recording):  
+[03:14:20] Unknown Speaker 1 (recording):  
 Call the wildcard lines. Area 702-727-1295.
 
 [03:14:24] Caller 18 (John):  

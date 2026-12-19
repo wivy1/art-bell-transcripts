@@ -973,7 +973,7 @@ I don't know, but I think that's in Revelations. In fact, all the rest of what w
 [01:12:17] Art Bell:  
 Well, there's a lot of people out there, me included, who know, unknowing, that something's coming, as likely this as anything else. Well, I warned you, and I will now warn you again. Those things you're going to hear tonight may well be disturbing. If you are disturbed by them, turn your radio off. Get the kids out of the room. From the high desert, this is Coast to Coast.
 
-[01:14:20] KNCO announcer:  
+[01:14:20] Unknown Speaker 1 (recording):  
 The weekday evening broadcast lineup for KNCO News Talk 83 starts off with the Roy Ruff show from six to seven Monday through Thursday. Denis Peirce's long-running fishing show airs live Friday night from six to seven and repeats on tape from six to seven in the morning Saturdays. You'll hear Bruce Williams from seven to ten weekday evenings. Overnight with Art Bell's Coast to Coast begins at 10 p.m. So enjoy your weekday evenings and overnights with Roy Ruff, Denis Peirce, Bruce Williams, and Art Bell on KNCO News Talk 83. KNCO Grass Valley, a service of Nevada County Broadcasters, in our twentieth year. KNCO News Talk 83.
 
 [01:14:59] Dorothy McIntyre:  
@@ -994,7 +994,7 @@ His personal life, yeah, he probably kind of did tell a fib.
 [01:16:22] Jim Ryan:  
 But it's a fib that Barry Machinsky of Santa Clarita, California, is willing to overlook. Others, though, are not so quick to forgive.
 
-[01:16:29] Unknown Speaker 1:  
+[01:16:29] Unknown Speaker 2:  
 I think he kind of defiles the office of the president, I think.
 
 [01:16:32] Jim Ryan:  
@@ -1015,7 +1015,7 @@ Eleven people were slightly injured Sunday when a Dallas-bound AirTran flight wi
 [01:19:57] Dorothy McIntyre:  
 I'm Dorothy McIntyre, ABC News.
 
-[01:20:02] KNCO announcer:  
+[01:20:02] Unknown Speaker 3 (recording):  
 KNCO Grass Valley, a service of Nevada County Broadcasters, in our 20th year of excellence. KNCO News Talk 83.
 
 [01:21:56] Art Bell:  
@@ -1199,7 +1199,7 @@ Yes, I know. That is what is something perhaps akin to that because we have done
 [01:39:12] Art Bell:  
 All right, Ed, hold on. We're at the bottom of the hour. We're going to shortly take calls. If you have a question for Ed Dames, come on ahead. You can tell what kind of night it is. I guess it's a good way to go out on the way down, huh? I'm Art Bell, and this is Coast to Coast AM. Stay right where you are. Yeah, I haven't heard it all yet.
 
-[01:39:51] KNCO announcer:  
+[01:39:51] Unknown Speaker 3 (recording):  
 KNCO Grass Valley, a service of Nevada County Broadcasters. In our twentieth year. KNCO News Talk 83.
 
 [01:41:32] Art Bell:  
