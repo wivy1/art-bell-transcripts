@@ -647,7 +647,13 @@ All right. On our first time caller line, you're on the air with Budd Hopkins. G
 Yes, I'm calling from Nye County.
 
 [01:01:35] Art Bell:  
-Nye County. All right. Turn your radio off, please, sir.
+Nye County.
+
+[01:01:36] Caller 1:  
+All right.
+
+[01:01:37] Art Bell:  
+Turn your radio off, please, sir.
 
 [01:01:39] Caller 1:  
 The radio off, please.

@@ -15,7 +15,13 @@ We've done a number of programs on Mars and on the artifacts that may or may not
 As is the case, just about every program, we're going to go all the way first, though, back to Philadelphia, Pennsylvania, where we're going to get yet another glimpse into another reality, Glimpses of Other Realities. It's a segment. Her name is Linda Moulton Howe, very popular, and so now all the way back to Philadelphia, Pennsylvania, and good evening, Linda.
 
 [00:01:24] Linda Moulton Howe:  
-Hi, Art. Hi. I also will have something to contribute on the Mars story tonight.
+Hi, Art.
+
+[00:01:25] Art Bell:  
+Hi.
+
+[00:01:25] Linda Moulton Howe:  
+I also will have something to contribute on the Mars story tonight.
 
 [00:01:31] Art Bell:  
 Good.

@@ -1351,7 +1351,13 @@ All right, thank you. I guess it would be, wouldn't it?
 I can't argue with that, and I don't think anything that we're talking about is inconsistent with religion. I think a lot of what the aliens or these visitors have communicated to abductees and others they've communicated with is that they- their own religious beliefs are not all that consistent. Inconsistent.
 
 [01:46:32] Art Bell:  
-All right, George, we're out of time. Okay, we're out of time. I have no choice. I wish we could go on for hours, but we can't. You've been a wonderful guest. I'm going to have you back as a guest.
+All right, George, we're out of time.
+
+[01:46:34] George Knapp:  
+Okay.
+
+[01:46:34] Art Bell:  
+We're out of time. I have no choice. I wish we could go on for hours, but we can't. You've been a wonderful guest. I'm going to have you back as a guest.
 
 [01:46:40] George Knapp:  
 I'm here.

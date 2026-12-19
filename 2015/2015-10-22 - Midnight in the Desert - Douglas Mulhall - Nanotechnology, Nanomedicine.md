@@ -175,7 +175,7 @@ Okay.
 [00:26:11] Art Bell:  
 And we will be right back. My guest is Douglas Mulhall, and we're just about to hear, I think, about what Cuba did about the particular strain they had, and only they did it apparently. Bacterial meningitis, bad stuff, definitely can kill you. And as he pointed out, it goes to the brain, up the spine to the brain.
 
-[00:27:08] Ross Mitchell:  
+[00:27:08] Ross Mitchell (recording):  
 Feel free to sniff our packets. Then, with a smile on your face, please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:27:20] Art Bell:  
@@ -703,7 +703,7 @@ Because it's called the Environmental Protection Encouragement Agency. But it's 
 [01:15:20] Art Bell:  
 Unfortunately, Douglas, you've got to hold it there. We've got a break. Midnight in the Desert, talking small stuff.
 
-[01:15:56] Ross Mitchell:  
+[01:15:56] Ross Mitchell (recording):  
 Want to take a ride? Your conductor Art Bell will punch your ticket when you call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:16:07] Art Bell:  
@@ -903,7 +903,7 @@ Well, yeah, right.
 [01:35:19] Art Bell:  
 Okay, hold on please, Douglas. We're going to take calls shortly.
 
-[01:35:57] Ross Mitchell:  
+[01:35:57] Ross Mitchell (recording):  
 Midnight matters are best handled by those that understand how to move in the darkness, like Art Bell. To call the show, please dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:36:10] Art Bell:  

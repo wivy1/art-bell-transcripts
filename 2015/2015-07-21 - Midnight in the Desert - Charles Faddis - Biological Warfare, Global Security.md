@@ -868,7 +868,7 @@ Well, as has been said by any number of people, the first thing is this: as long
 [01:45:17] Art Bell:  
 All right, Charles. Hold on. We're going to take a break. We will be back. We will open the phone lines. So all those numbers you've been hearing, now's the time to act. From the High Desert, I'm Art Bell, and this is Midnight in the Desert.
 
-[01:46:37] Ross Mitchell:  
+[01:46:37] Ross Mitchell (recording):  
 Midnight matters are best handled by those that understand how to move in the darkness, like Art Bell. To call the show, please dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:46:51] Art Bell:  

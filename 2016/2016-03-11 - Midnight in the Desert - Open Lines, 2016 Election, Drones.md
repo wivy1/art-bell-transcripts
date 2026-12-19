@@ -410,7 +410,13 @@ Hello.
 How have you been?
 
 [00:49:41] Art Bell:  
-Very well indeed, thank you. How about yourself?
+Very well indeed.
+
+[00:49:42] Caller 6:  
+Thank you.
+
+[00:49:43] Art Bell:  
+How about yourself?
 
 [00:49:44] Caller 6:  
 Oh, I've been good.
@@ -610,7 +616,13 @@ I- Like I said. I mean, they really should have taken the shirt too.
 Okay.
 
 [00:55:31] Art Bell:  
-Right. Thank you. I anyway, I get where you're coming from. Okay. I just don't agree with it, but that's all Right.
+Right. Thank you. I anyway, I get where you're coming from.
+
+[00:55:35] Caller 8 (Heather):  
+Okay.
+
+[00:55:36] Art Bell:  
+I just don't agree with it, but that's all Right.
 
 [00:55:39] Caller 8 (Heather):  
 Okay.
@@ -1186,7 +1198,13 @@ Josh.
 Yes, from but from Arizona.
 
 [01:28:32] Art Bell:  
-From Arizona, oh, Josh. Yeah, you're on the international Skype connection, so I'm sorry, but you're going to have to call on the other one. That's so cruel, right? I didn't take his jacket, but you know he's going to have to call on the other one. Let's go to the phone lines and say hello. You're on the air. Hello, hello, Milwaukee, Wisconsin. Attention. Are you there or not? Going once, going twice, going three times. You're gone, and West Virginia would appear to be next.
+From Arizona, oh, Josh.
+
+[01:28:34] Caller 16 (Josh):  
+Yeah.
+
+[01:28:35] Art Bell:  
+You're on the international Skype connection, so I'm sorry, but you're going to have to call on the other one. That's so cruel, right? I didn't take his jacket, but you know he's going to have to call on the other one. Let's go to the phone lines and say hello. You're on the air. Hello, hello, Milwaukee, Wisconsin. Attention. Are you there or not? Going once, going twice, going three times. You're gone, and West Virginia would appear to be next.
 
 [01:29:09] Caller 17:  
 That's me, Art.

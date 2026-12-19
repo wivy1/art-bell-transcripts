@@ -1342,7 +1342,7 @@ I want to be like in a small town, like I'm in right now. All
 [01:59:46] Art Bell:  
 Right, got it. Hold it. We'll be right back. This is Midnight in the Desert.
 
-[02:00:05] Ross Mitchell:  
+[02:00:05] Ross Mitchell (recording):  
 Midnight matters are best handled by those that understand how to move in the darkness, like Art Bell. To call the show, please dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [02:00:20] Art Bell:  

@@ -215,7 +215,13 @@ Oh well,
 That was honest to God, a really spooky house.
 
 [00:32:11] Art Bell:  
-I understand, and I heartily appreciate your story. Okay, it was a good one. Thank you. That was a good one.
+I understand, and I heartily appreciate your story.
+
+[00:32:14] Caller 3:  
+Okay.
+
+[00:32:15] Art Bell:  
+It was a good one. Thank you. That was a good one.
 
 Why is it, do you think, that people always compulsively, almost, do what they've been instructed not to do? Why I joked about, you know, in the horror stories where they always go directly to the basement. It kills me. No, I screamed. No, not the basement. They open the door and down they go, where they're eaten alive by something inevitably. But even in real life, listen to that lady. Listen to the story we just got. Something told her not to do that, and what's the first thing she did? She forced herself to do it.
 
