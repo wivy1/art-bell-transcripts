@@ -947,10 +947,10 @@ I'm. I have not watched. What's it all about?
 Well, Investigation Discovery is a one of the Discovery Channels, one of the networks that-
 
 [01:23:13] Art Bell:  
-Oh yes, it's just. I
+Oh, yes. Yes, yes, yes. I understand that.
 
 [01:23:16] Todd Robbins:  
-Features true crime, and we wanted to do something a little bit different, something along the lines of The Twilight Zone or Alfred Hitchcock Presents. And so I am the host. I am on camera introducing the stories, and the stories are all true. In each episode, we do three stories, and they're all about murder and mayhem, very quirky that have an ironic twist to them. And the fun thing about it, the darkly fun thing, is you'll see a scene in which a man and woman are sitting there, and they get into an argument. She picks up a knife and is going to stab him, and the camera pulls back from the table they're sitting at, and at the other side of the table, eating a salad is me. And I look up at the camera and say, "And this is where things took an ugly turn." So it has this very dark, wry
+And it features true crime, and we wanted to do something a little bit different, something along the lines of The Twilight Zone or Alfred Hitchcock Presents. And so I am the host. I am on camera introducing the stories, and the stories are all true. In each episode, we do three stories, and they're all about murder and mayhem, very quirky that have an ironic twist to them. And the fun thing about it, the darkly fun thing, is you'll see a scene in which a man and woman are sitting there, and they get into an argument. She picks up a knife and is going to stab him, and the camera pulls back from the table they're sitting at, and at the other side of the table, eating a salad is me. And I look up at the camera and say, "And this is where things took an ugly turn." So it has this very dark, wry
 
 [01:24:03] Art Bell:  
 Sure.
@@ -1079,7 +1079,16 @@ All right, hold
 It's about-
 
 [01:35:11] Art Bell:  
-All right, hold it right there. We've got a quick break. Presidency is an interesting topic, and I guess I just I have one more question. Then we'll go to the phones for Todd. I promise. And that is this, Todd. You've said that. Well, you've attended seances, right? You and so have you ever seen a seance that you regard as legit?
+All right, hold it right there. We've got a quick break. Presidency is an interesting topic.
+
+[01:35:16] Art Bell:  
+And I guess I just- I have one more question. Then we'll go to the phones for Todd. I promise. And that is this, Todd. You've said that. Well, you've attended seances, right?
+
+[01:35:30] Todd Robbins:  
+Yeah.
+
+[01:35:31] Art Bell:  
+And so, have you ever seen a seance that you regard as legit?
 
 [01:35:39] Todd Robbins:  
 Yeah, actually,
