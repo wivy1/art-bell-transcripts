@@ -2137,7 +2137,13 @@ What?
 That was your brethren that said that in the past.
 
 [02:38:10] J. Richard Gott III:  
-Oh, scientists! Yeah, we're scientists. Can be wrong in the past, but Leonardo da Vinci was smart enough to know that if birds could fly, then in principle, so could we. The laws of physics did not stop a bird from flying, so you could imagine a flying machine. So, like I said, we see particles that are going fast enough to allow time travel to the future. Right today, professor, and so we could do it too.
+Oh, scientists! Yeah, we're scientists. Can be wrong in the past, but Leonardo da Vinci was smart enough to know that if birds could fly, then in principle, so could we. The laws of physics did not stop a bird from flying, so you could imagine a flying machine. So, like I said, we see particles that are going fast enough to allow time travel to the future, right today.
+
+[02:38:35] Art Bell:  
+Professor.
+
+[02:38:36] J. Richard Gott III:  
+And so we could do it too.
 
 [02:38:37] Art Bell:  
 We're out of time.
