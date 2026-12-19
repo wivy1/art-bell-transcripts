@@ -595,10 +595,10 @@ Well, Challenger was another case in point. I didn't know that I was skipping ti
 So it's not even a barrier that you consciously break through when you remote view. If that's where it goes, that's where it goes.
 
 [00:28:23] Beverly Jaegers:  
-Yes. To be accurate, I mean we've been testing this for years, both ways. We started out doing reconstructing what happened during the crime, which is the work of the squad, and so we will be given certain items from the crime scene, and from that we will reconstruct what happened during the crime and possibly just before, because that might be evidential. Usually
+Yes. To be accurate, I mean we've been testing this for years, both ways. We started out doing reconstructing what happened during the crime, which is the work of the squad, and so we will be given certain items from the crime scene, and from that we will reconstruct what happened during the crime and possibly just before, because that might be evidential.
 
 [00:28:50] Beverly Jaegers:  
-Is.
+It usually is.
 
 [00:28:50] Art Bell:  
 Okay, here's here's a tough one for you. I have heard from a number of remote viewers that they they who have worked with the police that they really can't stand doing that kind of work because you literally have to live that crime, that you literally remote view that crime, and it that takes so much out of you to do. I suppose it would, you know, vary depending on individuals. But to have to remote view a crime like
@@ -913,7 +913,7 @@ And yet there is there there are natural sensitives, aren't there? Like Ingo, In
 I knew Ingo.
 
 [00:50:41] Art Bell:  
-I talked to Ingo here just a couple weeks ago. We keep missing each other, trying to get a date set up. We can have him on the air, but I mean, he's a natural psychic, right?
+I talked to Ingo here just a couple of weeks ago. We keep missing each other, trying to get a date set up. We can have him on the air, but I mean, he's a natural psychic, right?
 
 [00:50:50] Beverly Jaegers:  
 He's never told me any different. When I met him with Suzelle Truman, oh goodness sakes! Alex Danis and Ingo and Ron Warmus and there were so many of them. But Ron eventually came to realize that he too had been trained by his mother, who used to give him envelopes with photographs, and which is a training technique that can be used. And Ingo never was forthcoming about how he started.
@@ -1126,7 +1126,7 @@ We don't either.
 You don't either. So, in other words, you don't sit and talk to the dead.
 
 [01:06:36] Beverly Jaegers:  
-Oh, golly, no. No, no, no. That's not. That's not part of. No, we're not asked to do that. We don't want to do that. someone has died doesn't mean they have become a misheent. We work a lot with scientists. We work a lot with crime. We work with Wall Street. We work with archaeology. We work with things like that that can be proven. You know, the only ten-they say we use ten percent of our mind. Well, we're working with the other ten percent.
+Oh, golly, no. No, no, no. That's not. That's not part of. No, we're not asked to do that. We don't want to do that. Just because someone has died doesn't mean they have become omniscient. We work a lot with scientists. We work a lot with crime. We work with Wall Street. We work with archaeology. We work with things like that that can be proven. You know, the only ten-they say we use ten percent of our mind. Well, we're working with the other ten percent.
 
 [01:07:06] Art Bell:  
 The other ten percent. And nevertheless, you are aware that there is something that follows this physical existence. In other words, we are-we are more than just our physical.
