@@ -820,175 +820,175 @@ I'm just wondering: has anybody else ever told you about something like this, or
 [01:33:13] Art Bell:  
 Not about a green head, but what we'll do is toss it out to the audience, Dan. It's very interesting. One aspect of your story, though, is familiar to me, and that is that whether it's a green head of an old lady, or it's a shadow person, or some other form of spirit, the fact that the spirit, when it realizes it is being seen, is as surprised, or more surprised, or shocked than you, is a recurring theme. Very much a recurring theme. We're hearing that again and again and again and again, and it's almost as though something, some other dimensional entity, or you know, I don't know the right words to use. We really don't know whether it's a ghost, whether it's something from another dimension, extraterrestrial, whatever it is. They seem to be under the working assumption that they cannot be seen by us, and when they are, when they realize that they're seen, they are suddenly more shocked than we are, and that's very much a recurring theme. So there's certainly something going on. As usual, Coast to Coast AM is a little ahead of the curve. The rest of the world in reporting or even being willing to talk about a subject like this, so I think you're onto something. I think you're all onto something. Those of you who have said that these entities are shocked when they realize we can see them, there's something to it. All right, let's go to wildcard line one. Wesley in Iowa apparently has made some sort of deal with the devil. In fact, may even be a Satanist. Is that correct, Wesley?
 
-[01:34:55] Caller 17 (Wesley and Josie):  
+[01:34:55] Caller 17 (Wesley):  
 Yep, that's absolutely correct. It's an honor to talk to you, Art Bell. Okay, I'm a Satanist. My wife introduced me to it. We first came into the. I don't know if you've heard of Anton LaVey.
 
 [01:35:09] Art Bell:  
 Ah, Anton LaVey. Yes, of course.
 
-[01:35:12] Caller 17 (Wesley and Josie):  
+[01:35:12] Caller 17 (Wesley):  
 Yeah, well, she introduced me to Anton LaVey type Satanism first, and I was very interested from the start. I've met people that were saying this before, and I was just really impressed by it. And I did make a deal with the devil in a sense. I actually offered him my soul, but what he told me was, "I don't want your soul. I just want your allegiance." And I was completely convinced, you know.
 
 [01:35:50] Art Bell:  
 Well, but Wesley, those who give their allegiance to the devil ultimately give their soul, don't they?
 
-[01:35:56] Caller 17 (Wesley and Josie):  
+[01:35:56] Caller 17 (Wesley):  
 Yeah, in the sense, I mean, I don't. I'm not afraid.
 
 [01:35:59] Art Bell:  
 And then wait a minute. You mentioned that your wife was a Satanist. Apparently, before you met her.
 
-[01:36:06] Caller 17 (Wesley and Josie):  
+[01:36:06] Caller 17 (Wesley):  
 Oh, technically no, because she was kind of like an atheist, agnostic when I met her.
 
 [01:36:14] Art Bell:  
 Oh yeah, but that's a big jump, Wesley, from being agnostic or even an atheist to being a Satanist. That's a big jump.
 
-[01:36:24] Caller 17 (Wesley and Josie):  
+[01:36:24] Caller 17 (Wesley):  
 Actually, the jump got even bigger because she used to be Christian. Then she became kind of like searching for another religion, and she turned to Satanism, and it appealed to her. And she introduced me to it. I was actually born and raised an atheist.
 
 [01:36:38] Art Bell:  
 How did she bring that up? I mean, were you just sitting around one evening and she said, "Hey, listen, honey, I'm in league with the devil now, and I'll tell you all about it. And you can join me if you want."
 
-[01:36:56] Caller 17 (Wesley and Josie):  
+[01:36:56] Caller 17 (Wesley):  
 Yes.
 
 [01:36:56] Art Bell:  
 Is that how it happened?
 
-[01:36:58] Caller 17 (Wesley and Josie):  
+[01:36:58] Caller 17 (Wesley):  
 Yeah, it's kind of. She was like, you know, hey, I'm a Satanist. I'm like, oh. And she sent me a internet link. We were talking online because we were dating online at first. We're now married.
 
 [01:37:09] Art Bell:  
 Oh, so she told. Oh, she told you this online.
 
-[01:37:12] Caller 17 (Wesley and Josie):  
+[01:37:12] Caller 17 (Wesley):  
 Yeah.
 
 [01:37:13] Art Bell:  
 So you had a moment there where you could make a decision to run like hell, but you didn't.
 
-[01:37:18] Caller 17 (Wesley and Josie):  
+[01:37:18] Caller 17 (Wesley):  
 No, I was actually I was fascinated by. I wanted to know more about it. More I got to know about it, the more interested I got. And I'm actually communicating with the devil or Satan, whatever you want to call it, and I've gone to a lot of websites, especially one in particular. I'm not going to mention it because
 
 [01:37:40] Art Bell:  
 No, no, don't mention the name of the website. But you're telling me you talk to Satan, Satan talks back to you?
 
-[01:37:46] Caller 17 (Wesley and Josie):  
+[01:37:46] Caller 17 (Wesley):  
 Yeah, it's kind of like you know, I don't know what it is exactly. It's kind of like talking to God in a sense, you know. But it's what I found out from a lot of sources and for myself as well is that he lives in the four-dimensional plane, like in a which is kind of like if you I don't know if you ever heard of fourth density.
 
 [01:38:08] Art Bell:  
 No.
 
-[01:38:10] Caller 17 (Wesley and Josie):  
+[01:38:10] Caller 17 (Wesley):  
 Like we're supposed to move into fourth density and become something bigger, like 2012.
 
 [01:38:16] Art Bell:  
 Well, I've heard that there could be. There are many who believe there's going to be a big shift, of course, in 2012. Yes. Wesley, we're at a break point here. Can I have you hold on through the break?
 
-[01:38:30] Caller 17 (Wesley and Josie):  
+[01:38:30] Caller 17 (Wesley):  
 Yeah, sure.
 
 [01:38:31] Art Bell:  
 Okay. Your is. By the way, is your wife there?
 
-[01:38:34] Caller 17 (Wesley and Josie):  
+[01:38:34] Caller 17 (Wesley):  
 Yeah, she is there.
 
 [01:38:36] Art Bell:  
 Would she be willing to say something on the radio?
 
-[01:38:39] Caller 17 (Wesley and Josie):  
+[01:38:39] Caller 17 (Wesley):  
 I'm sure she would. Here.
 
 [01:38:40] Art Bell:  
 All right. Well, during the break. Well, no, no, no, no. Hold on. We'll talk to her after the break. It's break time. I'm Art Bell. This is Coast to Coast AM. Wanna take a ride? You got to be careful about rides you accept, you know, that long black hearse. It'll get you from here to there, but, oh, it's a hell of a ride! All righty, then. This is beginning to get quite interesting. Let's bring back Wesley. Wesley, are you there?
 
-[01:39:35] Caller 17 (Wesley and Josie):  
+[01:39:35] Caller 17 (Josie):  
 Well, his wife is now. Sorry.
 
 [01:39:37] Art Bell:  
 Oh, oh, there you are.
 
-[01:39:39] Caller 17 (Wesley and Josie):  
+[01:39:39] Caller 17 (Josie):  
 Yep, he handed me the phone.
 
 [01:39:41] Art Bell:  
 Oh, good. What is your first name?
 
-[01:39:44] Caller 17 (Wesley and Josie):  
+[01:39:44] Caller 17 (Josie):  
 I'm Josie.
 
 [01:39:46] Art Bell:  
 I'm sorry. Say again.
 
-[01:39:47] Caller 17 (Wesley and Josie):  
+[01:39:47] Caller 17 (Josie):  
 Josie.
 
 [01:39:48] Art Bell:  
 Josie.
 
-[01:39:49] Caller 17 (Wesley and Josie):  
+[01:39:49] Caller 17 (Josie):  
 Yep.
 
 [01:39:50] Art Bell:  
 Josie, Josie, Josie. So, Josie, you went from being Christian to agnostic to well, I guess all the way then to the devil. Is that well? Is it really the devil? Is it Lucifer? What? Are you a Satanist?
 
-[01:40:09] Caller 17 (Wesley and Josie):  
+[01:40:09] Caller 17 (Josie):  
 Well, yeah, we're kind of what I mean. People always say, "Oh, you're probably just some gothic kid because you're a Satanist and want attention," and it's not that way. We don't follow all of LaVey's preachings. I mean, yeah, he was a good guy. He came up with a lot of great ideas, but I don't. Where I used when I first became a Satanist, I did follow his preachings, but then I kind of evolved and looked into spiritual Satanism more.
 
 [01:40:37] Art Bell:  
 Well, let's find out how long this. How old are you now?
 
-[01:40:40] Caller 17 (Wesley and Josie):  
+[01:40:40] Caller 17 (Josie):  
 I am 24.
 
 [01:40:42] Art Bell:  
 24, and when did you make the conversion to Satanism?
 
-[01:40:48] Caller 17 (Wesley and Josie):  
+[01:40:48] Caller 17 (Josie):  
 Around 18.
 
 [01:40:49] Art Bell:  
 Around 18. Well, that's quite a while. And then you met your husband online.
 
-[01:40:54] Caller 17 (Wesley and Josie):  
+[01:40:54] Caller 17 (Josie):  
 Yes.
 
 [01:40:56] Art Bell:  
 And you went through the usual " What's your sign?" Thing, and then you got down to a " No, by the way, I'm a Satanist." How did he react when you told?
 
-[01:41:06] Caller 17 (Wesley and Josie):  
+[01:41:06] Caller 17 (Josie):  
 I usually ask people, "Do you have a religion?" You know, when I'm talking to someone online, "Hey, do you have a religion?"
 
 [01:41:13] Art Bell:  
 Sure.
 
-[01:41:14] Caller 17 (Wesley and Josie):  
+[01:41:14] Caller 17 (Josie):  
 And then they'll say, "Yeah, I'm this or that," and he said, "Well, I'm kind of atheist, basically." He was raised atheist, so I said, "Well," and then he asked the rhetorical question, "Do you have a religion?" And I said, "Well, yeah, but I don't want you to get scared. I'm a Satanist. I mean, we don't sacrifice babies, don't drink blood."
 
 [01:41:35] Art Bell:  
 You don't drink blood?
 
-[01:41:36] Caller 17 (Wesley and Josie):  
+[01:41:36] Caller 17 (Josie):  
 No, no.
 
 [01:41:38] Art Bell:  
 Well, look, an atheist. I just don't understand how you make that leap. An atheist doesn't believe in anything. An atheist thinks you die, and then that's it, baby. It's blackness and good sleep or whatever. But you know, no consciousness whatsoever after life. So, wouldn't it be as difficult to go from being an atheist to a Christian as it would be to go from an atheist to being a you know believer in the devil?
 
-[01:42:04] Caller 17 (Wesley and Josie):  
+[01:42:04] Caller 17 (Josie):  
 Yeah, well, he wasn't. I guess you can't. You wouldn't call him your typical atheist. I mean, he believes in a soul and that there is life after death. You know.
 
 [01:42:14] Art Bell:  
 Oh well, that's not an atheist.
 
-[01:42:16] Caller 17 (Wesley and Josie):  
+[01:42:16] Caller 17 (Josie):  
 Okay, agnostic. Sorry.
 
 [01:42:18] Art Bell:  
 That might be an agnostic. Yeah.
 
-[01:42:19] Caller 17 (Wesley and Josie):  
+[01:42:19] Caller 17 (Josie):  
 Yeah, because he believed that there is something more, but doesn't really know a name for it.
 
 [01:42:24] Art Bell:  
@@ -1006,115 +1006,115 @@ Right.
 [01:42:33] Art Bell:  
 So how did you charm him into well moving to the dark side?
 
-[01:42:40] Caller 17 (Wesley and Josie):  
+[01:42:40] Caller 17 (Josie):  
 I just told him what I was, and then he asked me to explain it, so I explained it the best I could, and I said, "Well, here, look at this link; it'll tell you more than I know." Then he got interested and read more and more and liked it more and more, and we talked about it. Yeah, you know the whole we don't sacrifice kids, animals, drink blood-all the common.
 
 [01:43:04] Art Bell:  
 Okay, those are things you don't do. What do you do?
 
-[01:43:08] Caller 17 (Wesley and Josie):  
+[01:43:08] Caller 17 (Josie):  
 Just it's just almost like it's like okay, take Christianity, and you know how you thank God for whatever for having no holes in your socks or.
 
 [01:43:21] Art Bell:  
 Yeah, sure. Whatever.
 
-[01:43:22] Caller 17 (Wesley and Josie):  
+[01:43:22] Caller 17 (Josie):  
 Yeah, it's basically they believe God is great and He was a creator of man. Well, in a sense, we believe Satan was.
 
 [01:43:33] Art Bell:  
 I see.
 
-[01:43:34] Caller 17 (Wesley and Josie):  
+[01:43:34] Caller 17 (Josie):  
 And
 
 [01:43:34] Art Bell:  
 So then you thank Satan for what you get in life?
 
-[01:43:39] Caller 17 (Wesley and Josie):  
+[01:43:39] Caller 17 (Josie):  
 Right.
 
 [01:43:41] Art Bell:  
 Now, do you think that Satan is a more powerful force on Earth, able to give you more in life than is God?
 
-[01:43:50] Caller 17 (Wesley and Josie):  
+[01:43:50] Caller 17 (Josie):  
 I really don't know for sure, but I guess I've always been the black sheep, in a sense. You know, everyone is devoutly Christian in my family.
 
 [01:44:03] Art Bell:  
 Have you, well, come out of the dark closet with regard to your family? You've told them you're a Satanist.
 
-[01:44:11] Caller 17 (Wesley and Josie):  
+[01:44:11] Caller 17 (Josie):  
 Well, yeah, my mom doesn't like it. She said, "Well, I'm still going to pray for you every night," and it's like, Mom.
 
 [01:44:15] Art Bell:  
 I bet that didn't go over well at all.
 
-[01:44:18] Caller 17 (Wesley and Josie):  
+[01:44:18] Caller 17 (Josie):  
 No, and it's like, Mom, how would you like me to pray for you to the devil? I don't want you to pray for me to your God.
 
 [01:44:27] Art Bell:  
 I see.
 
-[01:44:28] Caller 17 (Wesley and Josie):  
+[01:44:28] Caller 17 (Josie):  
 I mean, you can say, "I'll think."
 
 [01:44:29] Art Bell:  
 That's a good point. So you threatened to pray to the devil for her?
 
-[01:44:32] Caller 17 (Wesley and Josie):  
+[01:44:32] Caller 17 (Josie):  
 Right.
 
 [01:44:33] Art Bell:  
 Huh.
 
-[01:44:34] Caller 17 (Wesley and Josie):  
+[01:44:34] Caller 17 (Josie):  
 I mean, because there's this whole lack of respect. I mean, they think everyone wants to be prayed for. I'll pray for you. Well, you know what? What if I don't believe in God? I will just say, you know what? I'll be thinking of you, and ask me if I want you to pray to God for me.
 
 [01:44:53] Art Bell:  
 No, do you think that? Do you think that Wesley honestly believes as you believe, or do you think that he was just sort of wowed into Satanism because of your feminine charms?
 
-[01:45:09] Caller 17 (Wesley and Josie):  
+[01:45:09] Caller 17 (Josie):  
 I honestly think that he believes because he seems to have a stronger link with Satan and our protector demons than I do.
 
 [01:45:23] Art Bell:  
 Oh, well, has Satan provided well in life for you?
 
-[01:45:30] Caller 17 (Wesley and Josie):  
+[01:45:30] Caller 17 (Josie):  
 Yes, I believe he provided us with each other because we were both at that point in our life. We're like, you know what? Forget the opposite sex. We're just so frustrated with it, and then we met each other.
 
 [01:45:43] Art Bell:  
 So many bad experiences, and then through the power of the devil, you met, and you're living happily ever after.
 
-[01:45:54] Caller 17 (Wesley and Josie):  
+[01:45:54] Caller 17 (Josie):  
 I suppose, minus health factors.
 
 [01:45:59] Art Bell:  
 Well, okay. Don't you worry just a little bit about you know I mean life is short, right?
 
-[01:46:07] Caller 17 (Wesley and Josie):  
+[01:46:07] Caller 17 (Josie):  
 Right.
 
 [01:46:07] Art Bell:  
 So at the end of this life, do you expect to go to a different destination than some of the others?
 
-[01:46:17] Caller 17 (Wesley and Josie):  
+[01:46:17] Caller 17 (Josie):  
 Honestly, no. And if I do, I don't care.
 
 [01:46:23] Art Bell:  
 Really?
 
-[01:46:24] Caller 17 (Wesley and Josie):  
+[01:46:24] Caller 17 (Josie):  
 Yeah. I mean, I don't think I'm going to quote my husband here. He's a brilliant man. Because, I mean, he comes up with so many things. I mean, he talks about how the souls are like we're twin souls. I guess you would say
 
 [01:46:42] Art Bell:  
 Soulmates.
 
-[01:46:44] Caller 17 (Wesley and Josie):  
+[01:46:44] Caller 17 (Josie):  
 No, it's different than soulmates. We were once a soul, one soul, and then we split into a separate soul or each separate souls, and then reincarnated into these bodies.
 
 [01:46:57] Art Bell:  
 Well, what about the old traditional hellfire and brimstone, and you know, all of that? I mean, that's a pretty rough, rough thing to face as a possibility after death.
 
-[01:47:10] Caller 17 (Wesley and Josie):  
+[01:47:10] Caller 17 (Josie):  
 Yeah, but I don't think I don't worry too much about that. I mean, if because I mean, hell is a mythical place, and as is heaven, and so how are you going to have that your ethereal soul or eirethel, whatever the word is, soul be tortured and punished for all eternity?
 
 [01:47:35] Art Bell:  
@@ -1126,103 +1126,103 @@ Right.
 [01:47:41] Art Bell:  
 So on the one hand, you're saying you believe in the devil. On the other, you're saying hell and heaven are both mythical places, implying they're not real. Is that so?
 
-[01:47:52] Caller 17 (Wesley and Josie):  
+[01:47:52] Caller 17 (Josie):  
 Right, and they're both mythical places. But I mean, it's just I don't believe that you know we are going to get like sent to hell just because.
 
 [01:48:06] Art Bell:  
 Well, where else do you think you're going?
 
-[01:48:09] Caller 17 (Wesley and Josie):  
+[01:48:09] Caller 17 (Josie):  
 Well, for one, the devil, I believe, is everywhere.
 
 [01:48:16] Art Bell:  
 Well, I think I probably agree with that. Yes.
 
-[01:48:20] Caller 17 (Wesley and Josie):  
+[01:48:20] Caller 17 (Josie):  
 I mean, I don't. You look at a tree, and some people might see God. Other people might see some ancient spirit from some other religion.
 
 [01:48:33] Art Bell:  
 I mean, what do you imagine, Motel 666, or what?
 
-[01:48:37] Caller 17 (Wesley and Josie):  
+[01:48:37] Caller 17 (Josie):  
 No, I just kind of imagine, or how we kind of both believe that when it's over, we kind of just go to a collective waiting room, so to speak, where you kind of hang out with other people who have also passed over.
 
 [01:48:53] Art Bell:  
 Yes,
 
-[01:48:54] Caller 17 (Wesley and Josie):  
+[01:48:54] Caller 17 (Josie):  
 And that there's no fire, brimstone, or clouds and harps.
 
 [01:49:01] Art Bell:  
 But again, I just I don't see how you can avoid that belief and believe in Lucifer and the devil. I, you know, if the devil is real, then he's a the number one fallen angel, the real bad guy, the anti-God. And it seems to me that what awaits you is not what awaits those who believe in God. Or maybe I'm the one who's mixed up. I don't know.
 
-[01:49:33] Caller 17 (Wesley and Josie):  
+[01:49:33] Caller 17 (Josie):  
 Well, from what I have heard from Satan myself, is that I'm not going to be if I go to hell.
 
 [01:49:39] Art Bell:  
 Yes,
 
-[01:49:40] Caller 17 (Wesley and Josie):  
+[01:49:40] Caller 17 (Josie):  
 I'm not going to be one of the ones who are tortured. I'm going to be kind of one of his henchmen or henchwomen, if you will.
 
 [01:49:50] Art Bell:  
 Ah, the devil's assistant.
 
-[01:49:51] Caller 17 (Wesley and Josie):  
+[01:49:51] Caller 17 (Josie):  
 Right, like you know, he gets those chains.
 
 [01:49:55] Art Bell:  
 And then, do you think you can have some influence on him with regard to the fate of Wesley?
 
-[01:50:02] Caller 17 (Wesley and Josie):  
+[01:50:02] Caller 17 (Josie):  
 The devil?
 
 [01:50:03] Art Bell:  
 Yeah. In other words, if you're going to be the devil's assistant when you pass, then what about Wesley? Is he also going to be, you know, sort of privileged down there?
 
-[01:50:14] Caller 17 (Wesley and Josie):  
+[01:50:14] Caller 17 (Josie):  
 I think so. I mean, because I mean, we both done our little dabbling in the Ouija board. When I was like thirteen, I asked the Ouija board with my friends, and I said, "Is anybody here the devil's advocate kind of thing, assistant?" And the
 
 [01:50:36] Art Bell:  
 God, that was a great movie.
 
-[01:50:37] Caller 17 (Wesley and Josie):  
+[01:50:37] Caller 17 (Josie):  
 Yeah, that was and the planchette thing turned directly to me, and I was like, "Oh, okay."
 
 [01:50:47] Art Bell:  
 Have the two of you had any? Have you spawned yet? Have you had a baby yet?
 
-[01:50:54] Caller 17 (Wesley and Josie):  
+[01:50:54] Caller 17 (Josie):  
 No, we were told we're going to have the Antichrist.
 
 [01:50:58] Art Bell:  
 If you that you would have the Antichrist if you propagate?
 
-[01:51:03] Caller 17 (Wesley and Josie):  
+[01:51:03] Caller 17 (Josie):  
 Yeah, apparently that's what I was told by Satan.
 
 [01:51:06] Art Bell:  
 Ah, so then do you plan to avoid that, or are you looking forward to the little Antichrist?
 
-[01:51:12] Caller 17 (Wesley and Josie):  
+[01:51:12] Caller 17 (Josie):  
 I'm looking forward to it.
 
 [01:51:13] Art Bell:  
 Really?
 
-[01:51:14] Caller 17 (Wesley and Josie):  
+[01:51:14] Caller 17 (Josie):  
 Yeah, and we're even thinking about the name Damien at some point.
 
 [01:51:18] Art Bell:  
 Damien, of course.
 
-[01:51:20] Caller 17 (Wesley and Josie):  
+[01:51:20] Art Bell:  
 That was a good movie too.
 
 [01:51:23] Art Bell:  
 You don't have two phones in the house, do you? I mean, we can't get Wesley on the phone at the same time, can we?
 
-[01:51:29] Caller 17 (Wesley and Josie):  
+[01:51:29] Caller 17 (Josie):  
 No, we're on a cell. I'm on the cell phone.
 
 [01:51:31] Art Bell:  
@@ -1234,49 +1234,49 @@ Right.
 [01:51:33] Art Bell:  
 Well, so then you and Wesley are equally committed, you would say?
 
-[01:51:39] Caller 17 (Wesley and Josie):  
+[01:51:39] Caller 17 (Josie):  
 Right. Yeah.
 
 [01:51:41] Art Bell:  
 When do you plan on having little Wesley or little Damien? Excuse me.
 
-[01:51:52] Caller 17 (Wesley and Josie):  
+[01:51:52] Caller 17 (Josie):  
 Preferably when we get our life settled. You know, like better emotional stability.
 
 [01:52:00] Art Bell:  
 Ah,
 
-[01:52:00] Caller 17 (Wesley and Josie):  
+[01:52:00] Caller 17 (Josie):  
 Because like right now I'm trying to recover from my self-mutilation problem.
 
 [01:52:06] Art Bell:  
 Self-mutilation problem?
 
-[01:52:08] Caller 17 (Wesley and Josie):  
+[01:52:08] Caller 17 (Josie):  
 Right.
 
 [01:52:12] Art Bell:  
 Don't you? Aren't you at all concerned that self-mutilation might be? Well, I don't know. Sort of a, you know, a symptom of your belief system.
 
-[01:52:26] Caller 17 (Wesley and Josie):  
+[01:52:26] Caller 17 (Josie):  
 I don't know. I think it has more to do with the fact of my major depressive disorder, and
 
 [01:52:36] Art Bell:  
 Okay, well, do you think that you will ever give this up and turn to the light?
 
-[01:52:46] Caller 17 (Wesley and Josie):  
+[01:52:46] Caller 17 (Josie):  
 I really don't know. I mean, I'm keeping an open mind, which my mom is happy about. You know, if she sends me emails about God and stuff, I read them. I don't just delete them right away. I'll read them, but if you get the kind of crap that okay, if you don't pass this on, you're going to have seven million years of bad luck. Then okay, sorry, bye.
 
 [01:53:07] Art Bell:  
 I don't know about those things either. All right, well, listen, you and Wesley, take care and try and cut down on the self-mutilation thing. That's not good.
 
-[01:53:16] Caller 17 (Wesley and Josie):  
+[01:53:16] Caller 17 (Josie):  
 I haven't done it since August, so
 
 [01:53:18] Art Bell:  
 That's good. That's good. Yeah, that's good. Yeah. All right. Well, listen. Say hi to Wesley for me, and I wish you all good luck.
 
-[01:53:28] Caller 17 (Wesley and Josie):  
+[01:53:28] Caller 17 (Josie):  
 Okay. Thank you.
 
 [01:53:29] Art Bell:  
