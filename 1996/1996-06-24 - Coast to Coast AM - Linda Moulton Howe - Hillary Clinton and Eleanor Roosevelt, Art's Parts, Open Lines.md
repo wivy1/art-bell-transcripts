@@ -465,174 +465,174 @@ Yeah. the The past two weeks, I have talked to over two dozen people in universi
 [00:44:44] Art Bell:  
 All right.
 
-[00:44:45] Linda Moulton Howe:  
+[00:44:45] Linda Moulton Howe (recording):  
 You are a metallurgist at Sandia.
 
-[00:44:47] Unknown Speaker 2:  
+[00:44:47] Unknown Speaker 2 (recording):  
 Mm-hmm.
 
-[00:44:48] Linda Moulton Howe:  
+[00:44:48] Linda Moulton Howe (recording):  
 I am a science journalist in Philadelphia, and I have been trying to identify some material that was brought to me to identify.
 
-[00:44:58] Unknown Speaker 2:  
+[00:44:58] Unknown Speaker 2 (recording):  
 Uh-huh. And
 
-[00:44:59] Linda Moulton Howe:  
+[00:44:59] Linda Moulton Howe (recording):  
 I I was referenced to Sandia from many people as being possibly an area that might have more information about this than I've been able to find out so far. And I'll tell you what we've learned, and then maybe you could give me your insights. They have two pieces that are approximately one and a half inches long, by about one inch wide, and the thickness is approximately two to three millimeters because it is not perfectly even. Then, in a scanning electron microscope EDS analysis so far, it is made up of fifteen or twenty layers alternating this way, one to two microns of what appears so far to be pure bismuth, and the next layer is 100 to 200 microns of magnesium zinc, and the percentage of magnesium zinc appears at this point. They're going to do some more refined analysis to be approximately 95 to 96 percent magnesium, and maybe three percent or so zinc. That's why they're going to do some more analysis because they're a little puzzled.
 
-[00:46:14] Unknown Speaker 2:  
+[00:46:14] Unknown Speaker 2 (recording):  
 Yeah.
 
-[00:46:15] Linda Moulton Howe:  
+[00:46:15] Linda Moulton Howe (recording):  
 Now, and the what I've just described to you are the alternating layers that make up the two to three millimeters.
 
-[00:46:24] Unknown Speaker 2:  
+[00:46:24] Unknown Speaker 2 (recording):  
 Right. Boy, that's a weird one.
 
-[00:46:30] Linda Moulton Howe:  
+[00:46:30] Linda Moulton Howe (recording):  
 Yeah,
 
-[00:46:31] Unknown Speaker 2:  
+[00:46:31] Unknown Speaker 2 (recording):  
 I don't have any idea. I've never heard of any such a laminate like that. So then, you know, I don't know where to tell you to go, unless you go to some place like Dow Chemical that makes the magnesium.
 
-[00:46:45] Unknown Speaker 3:  
+[00:46:45] Unknown Speaker 3 (recording):  
 We don't do anything like that here within the Dow Chemical company. We don't do anything regarding sheet or plate. I guess, and that's kind of where my thoughts are going with this. I don't know what the I don't know how that induces, how your what that induces is going to to be for this. What would bismuth and magnesium layered like that? What would that be able to function as? That's a tough one.
 
-[00:47:20] Unknown Speaker 3:  
+[00:47:20] Unknown Speaker 3 (recording):  
 Top, I couldn't really say anything. I thought for a while, mag is used maybe for light elemental purposes and all that, but bismuth is a heavy one. Of course, it's only two microns of bismuth compared to hundreds of microns of mag. Other than some high strength reinforcement, after top, I can't think of anything else.
 
 Now there might be some commercial alloys with those characteristics, but I wouldn't be able to see how they would get that discrete layer.
 
-[00:47:54] Linda Moulton Howe:  
+[00:47:54] Linda Moulton Howe (recording):  
 Meaning
 
-[00:47:56] Unknown Speaker 3:  
+[00:47:56] Unknown Speaker 3 (recording):  
 The you know of the bismuth in there. You know, this company, World's Largest Producer of Magnesium, is Dow, D O W Chemical.
 
-[00:48:04] Linda Moulton Howe:  
+[00:48:04] Linda Moulton Howe (recording):  
 Right.
 
-[00:48:05] Unknown Speaker 3:  
+[00:48:05] Unknown Speaker 3 (recording):  
 Now I know they have a million and one alloys that they produce, and maybe they would be the ones to give a call. Maybe they can take a guess as to how someone would have got the slayer magnesium. I'm sorry, bismuth between the magnesium. I don't know.
 
-[00:48:21] Linda Moulton Howe:  
+[00:48:21] Linda Moulton Howe (recording):  
 Okay, now from your standpoint of working with exotic metals, what is the problem with sputtering bismuth on magnesium?
 
-[00:48:33] Unknown Speaker 4:  
+[00:48:33] Unknown Speaker 4 (recording):  
 Okay, I can't give you a definitive answer. I've never heard of it done. We do work with some exotic ones. I mean, we have some yttrium, neodymium, magnesium, and silver magnesium.
 
-[00:48:44] Linda Moulton Howe:  
+[00:48:44] Linda Moulton Howe (recording):  
 And is that for superconductors?
 
-[00:48:46] Unknown Speaker 4:  
+[00:48:46] Unknown Speaker 4 (recording):  
 No, no, just for castings for helicopters. That this is stuff that we make every day, you know, for big cases for helicopters.
 
-[00:48:55] Linda Moulton Howe:  
+[00:48:55] Linda Moulton Howe (recording):  
 Mm-hmm. And
 
-[00:48:57] Unknown Speaker 4:  
+[00:48:57] Unknown Speaker 4 (recording):  
 Not ever had any bismuth come across my my desk.
 
-[00:49:00] Linda Moulton Howe:  
+[00:49:00] Linda Moulton Howe (recording):  
 Not ever.
 
-[00:49:01] Unknown Speaker 4:  
+[00:49:01] Unknown Speaker 4 (recording):  
 No, never.
 
-[00:49:03] Linda Moulton Howe:  
+[00:49:03] Linda Moulton Howe (recording):  
 A Bureau of Mines, which is like an expert in in bismuth material, and they may be able to help you. I don't know. And I wondered if you could even tell me who works with bismuth in one to two micron film.
 
-[00:49:18] James Payne:  
+[00:49:18] James Payne (recording):  
 I've never heard of anything like that.
 
-[00:49:25] Linda Moulton Howe:  
+[00:49:25] Linda Moulton Howe (recording):  
 Do you know what this is?
 
-[00:49:28] James Payne:  
+[00:49:28] James Payne (recording):  
 I I'll tell you. I haven't the slightest idea.
 
 I would-that was found in New Mexico,
 
-[00:49:33] Linda Moulton Howe:  
+[00:49:33] Linda Moulton Howe (recording):  
 Right?
 
-[00:49:34] James Payne:  
+[00:49:34] James Payne (recording):  
 In the desert,
 
-[00:49:35] Linda Moulton Howe:  
+[00:49:35] Linda Moulton Howe (recording):  
 Right.
 
-[00:49:36] James Payne:  
+[00:49:36] James Payne (recording):  
 It's news to me. I, I frankly would would see if you can get in touch with the metallurgist at Sandia National Laboratories. And you're asking if I know what this is?
 
-[00:49:46] James Payne:  
+[00:49:46] James Payne (recording):  
 Yeah. I have no idea.
 
-[00:49:49] James Payne:  
+[00:49:49] James Payne (recording):  
 But I mean, I could make some wild guesses, but I really don't know.
 
-[00:49:53] Linda Moulton Howe:  
+[00:49:53] Linda Moulton Howe (recording):  
 Do you know anybody who manufactures with bismuth and magnesium like this?
 
-[00:49:58] James Payne:  
+[00:49:58] James Payne (recording):  
 I haven't had a chance to look up look it up yet. it's using bismuth in an alloy is extremely rare to begin with. It's normally considered a trans element, which is undesirable in almost any material you use.
 
-[00:50:11] Linda Moulton Howe:  
+[00:50:11] Linda Moulton Howe (recording):  
 Really?
 
-[00:50:12] James Payne:  
+[00:50:12] James Payne (recording):  
 Yeah. It destroys most steels and things like that. Essentially, reduces their fracture toughness down to nothing. The one thing they do seem to use it for is for superplastic research.
 
-[00:50:21] Linda Moulton Howe:  
+[00:50:21] Linda Moulton Howe (recording):  
 Superplastic research.
 
-[00:50:22] James Payne:  
+[00:50:22] James Payne (recording):  
 Yeah, that's where you where you have metals that you can essentially keep on stretching out to two hundred, three hundred percent their length. And there's a possibility, not much, but there's a possibility that this is some sort of superplastic research. Because that's the only place I've seen bismuth used on a regular basis.
 
-[00:50:39] Linda Moulton Howe:  
+[00:50:39] Linda Moulton Howe (recording):  
 Okay,
 
 Now is there a plastic, a superplastic manufacturer I could go to?
 
-[00:50:45] James Payne:  
+[00:50:45] James Payne (recording):  
 Most of the bismuth alloys that they they don't actually use them commercially. They're just research. So I'd have to find a university that's done some research with it. It's usually bismuth tin because that elongates to four hundred, five hundred percent. It's one of the most superplastic alloys around, elongates to 400 to 500 percent.
 
 That's really probably is really stretching because I don't. Just looking by the thickness of the layers, I can't see how this would be involved in some sort of superplastic thing. And I think magnesium zinc is still a puzzle.
 
-[00:51:17] Linda Moulton Howe:  
+[00:51:17] Linda Moulton Howe (recording):  
 Okay.
 
-[00:51:18] James Payne:  
+[00:51:18] James Payne (recording):  
 And there's also I talked to one of the guys down at Metal Matrix Composites because this is technically a metal matrix, and he used to work for McDonnell Douglas, and he guessed that there's a chance, considering where it was found, that this might have been part of a targeting drone. The reason you might get a very strange alloy and layer composition is when they put up these targeting drones, they try to reproduce the thermal signature and the radar signature of the aircraft they're trying to imitate.
 
-[00:51:49] Linda Moulton Howe:  
+[00:51:49] Linda Moulton Howe (recording):  
 Huh.
 
-[00:51:49] James Payne:  
+[00:51:49] James Payne (recording):  
 And so this might just be a materials combination that was put there because it had the right reflectivity and thermal properties.
 
-[00:51:59] Linda Moulton Howe:  
+[00:51:59] Linda Moulton Howe (recording):  
 Is there somebody I could talk to specifically about a metal matrix work this way, as well as the superplastic research?
 
-[00:52:08] James Payne:  
+[00:52:08] James Payne (recording):  
 I could put you through to Ted Muhar. He, when I talked to him, he was basically baffled. He had never heard of anything like this. What I'll do is I'm gonna I'm gonna look through what I've got on just bismuth in general, see what I can find, what they've used it for in the past, and I'll see if I can find a match or anything close to this magnesium zinc alloy.
 
-[00:52:26] Linda Moulton Howe:  
+[00:52:26] Linda Moulton Howe (recording):  
 Great.
 
-[00:52:27] James Payne:  
+[00:52:27] James Payne (recording):  
 And I'll see who's been doing research and if there's anyone doing research currently,
 
-[00:52:31] Linda Moulton Howe:  
+[00:52:31] Linda Moulton Howe (recording):  
 That's what I need. Okay. And you are James Payne at the Department of Defense Metals Information Analysis Center. And where are you located?
 
-[00:52:42] James Payne:  
+[00:52:42] James Payne (recording):  
 We're also located at Purdue. We have four centers here for materials. We have a metal center, the metal matrix center, a ceramics center, and a high-temperature materials center.
 
-[00:52:51] Linda Moulton Howe:  
+[00:52:51] Linda Moulton Howe (recording):  
 Okay, so you guys-if anybody should be able to come up with somebody who's doing this research, you all
 
-[00:52:56] James Payne:  
+[00:52:56] James Payne (recording):  
 Should. Yeah, that's that's our job to keep the DoD informed on what research is going on in materials.
 
 [00:53:04] Linda Moulton Howe:  

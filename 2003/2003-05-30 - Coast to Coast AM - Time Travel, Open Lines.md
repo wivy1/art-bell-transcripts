@@ -28,7 +28,10 @@ Now the war. You know, I still, I'm not really, I'm not really sure why we fough
 Premiere Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George here's special guest host Art Bell.
 
 [00:22:45] Art Bell:  
-She sings, "Life is a circle." Well, maybe it is. She actually denies it. That's the way I look at. I think life, in fact, everything is a circle, a never-ending circle, an oscillation, pictures and things that go on apparently forever. That's something to contemplate. That's a sort of what we were talking about last night. If you'd like to continue some of that discussion tonight, I would love to. Think of it: an oscillation, a never-ending oscillation that just goes on forever. So our perception here as human beings on Earth is that there is no beginning, there is no end; it just keeps on going. Now, I suppose that it would be fair to suggest that a large percentage of the callers who are going to call the time traveler line are yanking our chains, and they probably are. However, I am so convinced that time travel is real and that time travelers are out there that I do think only you can be the judge, and of course I will sit here and judge as well as we listen about the veracity of the caller. But I'm telling you, they're out there, and if we have to go through nine strange ones to get to one real one, and we really do get to one real one, then it's worth it. And I think I've had in the past some real ones on the line when it comes to time travel. So let's make a first effort and say, on the special time traveler line, you're on the air. Hello there. You're not going to speak, huh?
+She sings, "Life is a circle." Well, maybe it is. She actually denies it. That's the way I look at it. I think life, in fact, everything is a circle, a never-ending circle, an oscillation, pictures and things that go on apparently forever. That's something to contemplate. That's a sort of what we were talking about last night. If you'd like to continue some of that discussion tonight, I would love to. Think of it: an oscillation, a never-ending oscillation that just goes on forever. So our perception here as human beings on Earth is that there is no beginning, there is no end; it just keeps on going. Now, I suppose that it would be fair to suggest that a large percentage of the callers who are going to call the time traveler line are yanking our chains, and they probably are. However, I am so convinced that time travel is real and that time travelers are out there that I do think only you can be the judge, and of course I will sit here and judge as well as we listen about the veracity of the caller. But I'm telling you, they're out there, and if we have to go through nine strange ones to get to one real one, and we really do get to one real one, then it's worth it. And I think I've had in the past some real ones on the line when it comes to time travel.
+
+[00:24:25] Art Bell:  
+So let's make a first effort and say, on the special time traveler line, you're on the air. Hello there. You're not going to speak, huh?
 
 [00:24:37] Caller 1 (Steve):  
 Yeah.
@@ -708,7 +711,10 @@ All right. Well, you know,
 It was very real.
 
 [00:50:22] Art Bell:  
-All right. Yes, I've got that right. Well, I don't. I don't. I guess, in a sense, that might qualify as time travel, but that's awfully loose. Now, what am I talking about when I'm talking about time travel? I'm talking about real, real time travel, which I suppose is laughable unto itself in a way, isn't it? Because we don't really know that time travel is real. I just strongly suspect that it is, very strongly, and we will encounter one. Her experience was interesting, though, wasn't it? What a surprise! You're going to meet dead people. Well, she must not have heard correctly because it turns out she was the one that was dead, and that was her death. And she's going to go to a line when she dies. I, I just, I can't even imagine that. Lines are bad enough in life, but now we're going to have to face them in death as well. I mean, somehow, you feature this misty, never-ending line of people who've just died, you know, waiting for their processing or whatever. Wildcard line, you're on the air. Hello.
+All right. Yes, I've got that right. Well, I don't. I don't. I guess, in a sense, that might qualify as time travel, but that's awfully loose. Now, what am I talking about when I'm talking about time travel? I'm talking about real, real time travel, which I suppose is laughable unto itself in a way, isn't it? Because we don't really know that time travel is real. I just strongly suspect that it is, very strongly, and we will encounter one. Her experience was interesting, though, wasn't it? What a surprise! You're going to meet dead people. Well, she must not have heard correctly because it turns out she was the one that was dead, and that was her death. And she's going to go to a line when she dies. I, I just, I can't even imagine that. Lines are bad enough in life, but now we're going to have to face them in death as well. I mean, somehow, you feature this misty, never-ending line of people who've just died, you know, waiting for their processing or whatever.
+
+[00:51:25] Art Bell:  
+Wildcard line, you're on the air. Hello.
 
 [00:51:27] Caller 7 (Joe):  
 Good morning, Art.
@@ -926,7 +932,10 @@ From coast to coast and worldwide on the internet, this is Coast to Coast AM wit
 [01:05:49] Art Bell:  
 Isn't it a wonderful world? And it continues to turn and turning on it with you. All of you are the people you're listening to tonight. Something you're going to want to bear very closely in mind as you travel around the spinning world. Anyway, good morning. The time traveler line is area code 775-727-1222, and I'm very serious about that. Only those that have traveled in time. If that's not you, just hang the phone up, and we'll give somebody who actually has traveled in time an opportunity to call. In the meantime, a quick break, and then we're right back.
 
-You know that commercial reminds me. Larry King owes me an interview. I went on Larry King's program for an hour, and then I made him promise that he would do an interview with me, which he never did. So, Larry, or Larry's handlers, who also, by the way, spewed out several promises in that regard, it's time to fulfill them. Now, one of these days, I'll be back filling in once again for George, no doubt, and I expect a call to the producers of this program from Larry King or his people, agreeing to do an interview. Come on, Larry, to be fun. I'd love to do a, love to interview Larry King. Turn the tables around, interview Larry King. He's been quite something over the years, hadn't he? One of the very few, by the way, that has successfully made the transition from radio to television. Most talk show hosts who try TV fall flat on their faces. Not Larry. West of the Rockies. You are on the air. Good morning.
+You know that commercial reminds me. Larry King owes me an interview. I went on Larry King's program for an hour, and then I made him promise that he would do an interview with me, which he never did. So, Larry, or Larry's handlers, who also, by the way, spewed out several promises in that regard, it's time to fulfill them. Now, one of these days, I'll be back filling in once again for George, no doubt, and I expect a call to the producers of this program from Larry King or his people, agreeing to do an interview. Come on, Larry, to be fun. I'd love to do a, love to interview Larry King. Turn the tables around, interview Larry King. He's been quite something over the years, hadn't he? One of the very few, by the way, that has successfully made the transition from radio to television. Most talk show hosts who try TV fall flat on their faces. Not Larry.
+
+[01:07:33] Art Bell:  
+West of the Rockies. You are on the air. Good morning.
 
 [01:07:36] Caller 10 (Kimberly):  
 Good morning.
@@ -1163,7 +1172,10 @@ I know, sir, but that's a universe filled with things like planets and suns and 
 Okay, now we're just going just for a second. Now let's assume that it was that way, that it was totally empty, it did start to curve, and when it reached this point of infinite curvature, it started breaking up as foam. This is called multiplying interconnectedness. That's what Albert Einstein called it. And each one of those little points is coming into existence and disappearing randomly, and each one of those points is connected to the other point on this side of the universe and on the other side of the universe. What happens to one point will happen to the other. Now we've got to assume this, but if we do assume it, we can explain how matter came into existence because each of these little points are points of energy. I know we had to, you know, take you know a giant leap of faith there.
 
 [01:20:06] Art Bell:  
-Yeah, well, sir, it's the same giant leap of faith that you have to take regarding the Big Bang. You're just requiring us to take the leap at a different point. That's all. You're sort of pushing forward this theory about empty space being responsible for the creation of matter. But still, when it gets to that instant, you're making us take the giant leap of faith. It's just as hard to take, frankly, with regard to the Big Bang. The whole it came out of something smaller than a quark. Everything that now is that you can see all the stars, all the planets, is just every bit as big of a leap of faith your way as it is the old Big Bang way. East of the Rockies, you're on the air. Hello.
+Yeah, well, sir, it's the same giant leap of faith that you have to take regarding the Big Bang. You're just requiring us to take the leap at a different point. That's all. You're sort of pushing forward this theory about empty space being responsible for the creation of matter. But still, when it gets to that instant, you're making us take the giant leap of faith. It's just as hard to take, frankly, with regard to the Big Bang. The whole it came out of something smaller than a quark. Everything that now is that you can see all the stars, all the planets, is just every bit as big of a leap of faith your way as it is the old Big Bang way.
+
+[01:20:48] Art Bell:  
+East of the Rockies, you're on the air. Hello.
 
 [01:20:51] Caller 13:  
 Hello.
@@ -1244,7 +1256,10 @@ All right, thank you very much. Take care. Yes, I generate electricity here, and
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [01:26:40] Art Bell:  
-That's such a nice mellow song, isn't it? Good morning, everybody. This is Coast to Coast AM on a Friday night, Saturday morning. Open lines with all of them, with the exception of the time travel line. Time travelers only. Area code 775-727-1222. All other lines are good for whatever it is you'd like to talk about. Sort of a tradition here on Friday nights, Saturday mornings, and we'll get right back to it. Back into the night we go. Good morning. You're on the air, Coast to Coast AM with Art Bell for George Noory, and you're on the Time Traveler line, which means that you must be a time traveler, right?
+That's such a nice mellow song, isn't it? Good morning, everybody. This is Coast to Coast AM on a Friday night, Saturday morning. Open lines with all of them, with the exception of the time travel line. Time travelers only. Area code 775-727-1222. All other lines are good for whatever it is you'd like to talk about. Sort of a tradition here on Friday nights, Saturday mornings, and we'll get right back to it.
+
+[01:27:19] Art Bell:  
+Back into the night we go. Good morning. You're on the air, Coast to Coast AM with Art Bell for George Noory, and you're on the Time Traveler line, which means that you must be a time traveler, right?
 
 [01:27:31] Caller 14 (Cross):  
 This is true. Yep.
@@ -1280,7 +1295,7 @@ Okay. and when did this occur, and where did you go, or?
 Actually, it's happened on multiple occasions. The first time I went to the year 2045.
 
 [01:28:08] Art Bell:  
-Now, there's a very good year because that's within reach. I mean, almost all of us alive today. No, many of us alive today will live to see that year. I may not, but we'd certainly have a natural curiosity about the year 2045. Not that far in the future. What lies ahead? Can you give us any hint? What did you see?
+Now, there's a very good year because that's within reach. I mean, almost all of us alive today. Or, no, many of us alive today will live to see that year. I may not, but we'd certainly have a natural curiosity about the year 2045. Not that far in the future. What lies ahead? Can you give us any hint? What did you see?
 
 [01:28:31] Caller 14 (Cross):  
 It's actually more of a, I guess you could say, a medieval or tribal setting. There is no technology. It's more of an inner peace kind of atmosphere. People are on a one-on-one basis with each other, almost more on a telepathic level than actually through technology of cell phones or computers. In fact, there is no technology to be found. It's almost
@@ -1514,7 +1529,7 @@ Big telescopes,
 Really. But it's a substantial telescope, and the fact that they have it to themselves means that they can use it every single night
 
 [01:40:33] Art Bell:  
-And look in exactly the direction and what they can look and try and find what it is they're looking. The question is, what are they looking for, sir?
+And look in exactly the direction and what they can look and try and find what it is they're looking at. The question is, what are they looking for, sir?
 
 [01:40:43] Caller 17 (Joe):  
 Oh, the whole the whole works. That is, you know, everything from every specialty, beginning at galaxy studies, elementary studies of stellar evolution. That is, you know, the lifetime, the life cycle of normal stars, supernovae, even planetary work.
@@ -1640,7 +1655,10 @@ We'll make time for your story. I wonder if that has to do with time travel. Goo
 Premiere Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George here's special guest host Art Bell.
 
 [01:47:23] Art Bell:  
-Once again, I appear to be here. Hello, everybody. How you doing? Good morning. We're in the middle of open lines. Anything you want to talk about? Fair game. Time travel line is off by itself, though. Only time traveler is at 775-727-1222. Otherwise, it's open country. We'll be right back. Welcome back, creatures of the night. First time, actually, time traveler line, but we're talking about a ship here, weren't we? You're back on the air again. We were talking about a ship. You were saying something about being on a ship, right?
+Once again, I appear to be here. Hello, everybody. How are you doing? Good morning. We're in the middle of open lines. Anything you want to talk about? Fair game. Time travel line is off by itself, though. Only time travelers at 775-727-1222. Otherwise, it's open country. We'll be right back.
+
+[01:47:53] Art Bell:  
+Welcome back, creatures of the night. First time call, actually, time traveler line, but we were talking about a ship here, weren't we? You're back on the air again. We were talking about a ship. You were saying something about being on a ship, right?
 
 [01:48:07] Caller 18 (Steve):  
 Yes, sir.
@@ -1844,7 +1862,10 @@ All right.
 Okay.
 
 [01:56:53] Art Bell:  
-All right. I'm going to look for that, and we. I will find a way. I can assure you to get it to the website. This is really intriguing to me. As I described earlier in the show, all of these deep questions that we ponder-how it all began, whether there was a big bang, whether it's a steady state or expanding or contracting universe-who knows? But I think there's every possibility it may be, in essence, never ending. And that process can definitely-an oscillation. That process can be proven. You can prove it to yourself. You've just got to imagine you have endless definition by pointing a camera connected to a computer, or connected to a monitor. At, you know, just point the camera at the monitor and look at the swirling, changing. Of course, as you move, it will change and swirl, but it, in essence, it's looking into infinity. It's a feedback loop. Now, if he really toyed with that for an extended number of hours, and really grabbed a picture from, I don't know, the 1930s or 40s or something like that, then he might really have done it. He might really have done it. He might have grabbed a little bit of the past, and maybe that's a way to do it. And that's a pretty exciting thought when you mull it over a little bit. Pretty exciting that in those swirls, if you're able to stop and pluck a little bit of something from it, you might come up with essentially a portrait of the past right there. Wouldn't that be something for our ghost GIS type people to investigate? East of the Rockies, you're on the air. Hello.
+All right. I'm going to look for that, and we. I will find a way. I can assure you to get it to the website. This is really intriguing to me. As I described earlier in the show, all of these deep questions that we ponder-how it all began, whether there was a big bang, whether it's a steady state or expanding or contracting universe-who knows? But I think there's every possibility it may be, in essence, never ending. And that process can definitely-an oscillation. That process can be proven. You can prove it to yourself. You've just got to imagine you have endless definition by pointing a camera connected to a computer, or connected to a monitor. At, you know, just point the camera at the monitor and look at the swirling, changing. Of course, as you move, it will change and swirl, but it, in essence, it's looking into infinity. It's a feedback loop. Now, if he really toyed with that for an extended number of hours, and really grabbed a picture from, I don't know, the 1930s or 40s or something like that, then he might really have done it. He might really have done it. He might have grabbed a little bit of the past, and maybe that's a way to do it. And that's a pretty exciting thought when you mull it over a little bit. Pretty exciting that in those swirls, if you're able to stop and pluck a little bit of something from it, you might come up with essentially a portrait of the past right there. Wouldn't that be something for our ghost GIS type people to investigate?
+
+[01:58:35] Art Bell:  
+East of the Rockies, you're on the air. Hello.
 
 [01:58:37] Caller 20 (Dan):  
 Yeah.
@@ -2561,7 +2582,10 @@ Yeah, yeah.
 And as my body merged with my essence, there was a tremendous flash. And up to that time, I hadn't had any pain or any sensation. And when my body merged with my essence, it hurt. That's the best way I can describe.
 
 [02:32:53] Art Bell:  
-Well, that's absolutely incredible. Thank you very much. That's that is an amazing story, and it's kind of in the right context, frankly. A lightning hit is an unimaginable amount of voltage and electromagnetic energy just coursing through your body. So the effects that it could produce probably would include one in that category. Very, very, very interesting. Wildcard line, you're on the air. Good morning.
+Well, that's absolutely incredible. Thank you very much. That's that is an amazing story, and it's kind of in the right context, frankly. A lightning hit is an unimaginable amount of voltage and electromagnetic energy just coursing through your body. So the effects that it could produce probably would include one in that category. Very, very, very interesting.
+
+[02:33:22] Art Bell:  
+Wildcard line, you're on the air. Good morning.
 
 [02:33:25] Caller 26 (Kathleen):  
 Hi, Art. This is Kathleen. I'm in Middle Georgia.
@@ -2654,7 +2678,10 @@ I think somehow it is a time shift in some way, and of course, since the movies 
 So I think that somehow you know maybe we have perception of time.
 
 [02:37:13] Art Bell:  
-Well, you see, I had one of these things happen to me, and I once in my life I really appreciate your call. Thank you, mass déjà vu. That is really intriguing, isn't it? I too have had one extremely serious encounter with déjà vu, and then one with precognition. So I've been down that lane, and so you know, hearing about a mass occurrence, a mass déjà vu, suggests that the phenomena would not be attached to an individual or only an individual. It's so easy to dismiss when it's that because you think, well, you know, a little misfire in a neuron, right? But if it happens to ten or twelve people out of a group, then it's got to be something else entirely, doesn't it? East of the Rockies, you're on the air. Hello.
+Well, you see, I had one of these things happen to me, and I once in my life I really appreciate your call. Thank you, mass déjà vu. That is really intriguing, isn't it? I too have had one extremely serious encounter with déjà vu, and then one with precognition. So I've been down that lane, and so you know, hearing about a mass occurrence, a mass déjà vu, suggests that the phenomena would not be attached to an individual or only an individual. It's so easy to dismiss when it's that because you think, well, you know, a little misfire in a neuron, right? But if it happens to ten or twelve people out of a group, then it's got to be something else entirely, doesn't it?
+
+[02:38:08] Art Bell:  
+East of the Rockies, you're on the air. Hello.
 
 [02:38:10] Caller 27 (Mark):  
 Hello.
