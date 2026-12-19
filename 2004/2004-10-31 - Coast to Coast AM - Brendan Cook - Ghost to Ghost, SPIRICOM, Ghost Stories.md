@@ -140,15 +140,15 @@ What's that again? Was amazing. Sure, I'm sure it is amazing. Yeah. And they wer
 You perhaps noted that Dr. Mueller turned aside from the microphone to talk with another spirit person standing in the lab. William was unable to see him visually, or clairvoyantly, or to hear him clairaudiently. The spirit who told Dr. Mueller his name was Nathaniel, seemingly, could not talk through Spiricom. With Dr. Mueller as intermediary, William and Nathaniel discussed boyhood activities, including pranks in which they had both participated more than half a century ago. The contacts with Dr. Mueller were sporadic. Days and even weeks would pass with no contact, even though William left the electronic equipment turned on. Then Dr. Mueller would pay an unexpected visit, like this one.
 
 [00:54:02] William O'Neil (recording):  
-Coffee. I'm sorry, doctor.
+I'm coming, Doctor. I'm coming. Oh, boy. I'm sorry, Doctor. I'm sorry. Oh, boy. I just went downstairs for a cup of coffee. I'm sorry, Doctor.
 
-[00:54:15] George Meek (recording):  
+[00:54:25] George Meek (recording):  
 Then, equally frustrating, there would be a totally unexplained termination of contact in the midst of a very useful conversation. Here is an example.
 
 [00:54:35] William O'Neil (recording):  
-I understand. Well, a lot of things I don't understand. Without the suggestion, doctor. boy.
+I understand. Well, a lot of things I don't understand. Do you have any suggestions, Doctor? Do you have any suggestions? Dr. Mueller? Dr. Mueller? Oh, boy. Dr. Mueller, are you there, sir? Oh, my God. Dr. Mueller? Oh, boy.
 
-[00:54:47] George Meek (recording):  
+[00:55:07] George Meek (recording):  
 In the early months of our conversations with doctor Mueller, the electromagnetic factors, the phase of the moon, sunspots, or other unknown factors, resulted in poor quality of doctor Mueller's voice, as you will notice in this excerpt, in which doctor Mueller responds to Williams' mention of possible surgery. These comments and his observations and his own death, fourteen years previously, are worth careful listening, even though the poor quality may try your patience.
 
 [00:56:14] Tape recording:  
