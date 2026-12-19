@@ -439,7 +439,13 @@ Once again, Stephen Simon. Stephen, I'm going to tell you a very brief story abo
 Oh sure, the Robin asks Cuba, "Where's God in all of this?" And Cuba looks upward and says, "Oh, he's there, smiling down at us, shouting down at us that he loves us, and wondering why we can't hear him."
 
 [00:44:19] Art Bell:  
-You think? Now, how much debate was there about how much of that?
+You think?
+
+[00:44:20] Stephen Simon:  
+That's fine.
+
+[00:44:21] Art Bell:  
+Now, how much debate was there about how much of that?
 
 [00:44:26] Stephen Simon:  
 How long have we got? When you're going to do a movie that entirely takes place in the afterlife and deals with everyone's beliefs, the debate is extensive, long, and unending, and heated.
@@ -1147,7 +1153,7 @@ Wow, oh my goodness!
 It was- my dad pretty much forced me to watch the first five minutes of it, and then I was completely glued to it when he sees that penny, and my heart just sank, and it continues to sink. And I was just recently married, and we went to Maui, and for our honeymoon, and we were at a video store in Maui, and this girl comes in and asks the guy at the front desk if they have this movie called Somewhere in Time, and the idiot says, "I've never heard that movie before," and I almost slapped him right there. But I helped her find it, and she ended up renting it before the end of the night. The question I wanted to ask you, first of all, was it your decision not to further develop the relationship between the parents and the children prior to the afterlife scenes where Robin Williams is reflected back on conversations with his son and with his daughter?
 
 [01:37:15] Stephen Simon:  
-Well, again, none of those things are ever one person's decision. That's a joint, you know, effort on behalf of the producers, the director, and the writer, and the financing entity, and the actors. You know, it's a very hard thing to say one thing. That was something that we talked about deal, and we really decided not to do more of it, simply for the sense of the pacing of the film. And originally, the film started off the way it was originally written. The film actually started off with the car accident, and that the entire all of the relationships with the children and with his wife were done in flashback and kind of in a very disjointed way to give the audience the sense that the main character had, which is jumping around in time. We found it was very confusing for the audience, and so we actually re-edited the film to make it much more linear. And we did have a lot of conversations about should we do more with the family, and ultimately for reasons of pacing, and for reasons of the mystery of the film, we decided not to. But there was a lot of conversation as to whether or not maybe we should have.
+Well, again, none of those things are ever one person's decision. That's a joint, you know, effort on behalf of the producers, the director, and the writer, and the financing entity, and the actors. You know, it's a very hard thing to say one thing. That was something that we talked about a great deal, and we really decided not to do more of it, simply for the sense of the pacing of the film. And originally, the film started off the way it was originally written. The film actually started off with the car accident, and that the entire all of the relationships with the children and with his wife were done in flashback and kind of in a very disjointed way to give the audience the sense that the main character had, which is jumping around in time. We found it was very confusing for the audience, and so we actually re-edited the film to make it much more linear. And we did have a lot of conversations about should we do more with the family, and ultimately for reasons of pacing, and for reasons of the mystery of the film, we decided not to. But there was a lot of conversation as to whether or not maybe we should have.
 
 [01:38:25] Caller 5 (Bill):  
 That's very really interesting. And the second part is for both of you to speculate on, Mr. Bell. I've listened to your show for quite some time, and I'm really, really fond of it. My therapist says not to listen because she thinks it's a reason for my panic attacks. But I just wanted to ask you. I've listened to your shows about the afterlife and near-death experiences for quite some time.

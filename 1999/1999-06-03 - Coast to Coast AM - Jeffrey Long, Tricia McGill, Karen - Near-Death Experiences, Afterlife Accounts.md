@@ -1368,7 +1368,7 @@ Right.
 Then before my birth, then I had chosen basically what my lessons were going to be, and agreed upon a time when I was going to die.
 
 [01:12:23] Art Bell:  
-Seems like pretty much of a done deal to me. But obviously not. I mean, that must be the hook in this story. Obviously not. I mean, obviously not. How in heaven's name did you get back?
+Seems like pretty much of a done deal to me. But obviously not. I mean, that must be the hook in this story. Obviously not. I mean, here you are. How in heaven's name did you get back?
 
 [01:12:41] Karen:  
 Do you want me to skip right to that?
@@ -1886,7 +1886,10 @@ You're the first one I've ever heard of, Karen. What an incredibly remarkable.
 [01:42:43] Tricia McGill:  
 Isn't this an interesting NDE, Art?
 
-[01:42:45] Jeffrey Long:  
+[01:42:45] Art Bell:  
+Oh, interesting.
+
+[01:42:46] Jeffrey Long:  
 I wonder how many of your listeners would walk away from heaven. I mean, from- see that love, that connection, know that that's home, be with the ones that they knew that they were supposed to be with before life and after life, and walk.
 
 [01:42:57] Art Bell:  
