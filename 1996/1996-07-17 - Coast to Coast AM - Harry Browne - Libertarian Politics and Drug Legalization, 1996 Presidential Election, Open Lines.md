@@ -496,10 +496,10 @@ Yes.
 And as with any other kind of land or property, those individuals should claim property.
 
 [01:26:36] Art Bell:  
-They are parcelled out with the public good in mind, and those who apply and get licenses must prove they serve the public interest as
+They are parcelled out with the public good in mind, and those who apply and get licenses must prove they serve the public interest as a matter of interest.
 
 [01:26:46] Harry Browne:  
-Defined by the politicians. And you know who they are.
+As defined by the politicians. And you know who they are.
 
 [01:27:00] Art Bell:  
 Yeah, I do. All right, Harry. Hold on. We're going to come back, and when we do, we will take calls. And believe me, we'll get calls. Every line's been ringing minute one. So Harry Browne, back in a moment.
@@ -649,13 +649,13 @@ I do too. He's he seems to be a fine man, and I've read some of the things he's 
 Okay, just wondering. Thank you. Right.
 
 [01:36:16] Art Bell:  
-Thank you. I. I guess I will say what I heard earlier today, and it may or may not be true, but I've heard that the Ken Hamlin show may well be off the air in a couple of months.
+Thank you. I. I guess I will say what I heard earlier today, and it may or may not be true, but I've heard that the Ken Hamblin show may well be off the air in a couple of months.
 
 [01:36:32] Harry Browne:  
 Oh, that's too bad.
 
 [01:36:33] Art Bell:  
-Not exactly sure what's occurred. That's a pretty strong broadcast rumor that that went out today. It may be entirely wrong. I hope it is. West of the Rockies, you're on the air with Harry Browne. Hi.
+I'm not exactly sure what's occurred. That's a pretty strong broadcast rumor that that went out today. It may be entirely wrong. I hope it is. West of the Rockies, you're on the air with Harry Browne. Hi.
 
 [01:36:46] Caller 3:  
 Hi, Art. How are you?

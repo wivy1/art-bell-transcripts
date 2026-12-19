@@ -1409,10 +1409,10 @@ Seems like just maybe 10 seconds, 15 seconds, and then I slowly realize that I'm
 And have you read LaBerge?
 
 [02:20:42] Caller 6 (John):  
-Yeah, I've read some of his work, and I've also had of three or four coming close to OBEs, and I didn't know what they were until listened to one of Art Bell's shows. One of his guests describe how he was really scared when it happened, and I could relate to that because there was kind of a buzzing sound.
+Yeah, I've read some of his work, and I've also had of three or four coming close to OBEs, and I didn't know what they were until I listened to one of Art Bell's shows. One of his guests describe how he was really scared when it happened, and I could relate to that because there was kind of a buzzing sound.
 
 [02:21:11] J. Timothy Green:  
-And did your OBEs begin during the sleep state?
+And can I ask, did your OBEs begin during the sleep state?
 
 [02:21:16] Caller 6 (John):  
 Yes, it was always during the sleep state, and I felt like I wanted to sit up in bed, but I couldn't. I felt paralyzed,
