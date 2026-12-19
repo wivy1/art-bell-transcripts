@@ -638,7 +638,7 @@ Project Blue Book, since 1953, was probably just a public information group that
 
 But the real reports that had scientific value would go somewhere else.
 
-But this is back in the '50s. I talked to a person, a very reliable person who was a in photography, and he told me that he had seen many gun camera and stills of the heat of Elton himself. He wouldn't give me any details. All he would do is admit that that was being done and it was standard operating procedure.
+But this is back in the '50s. I talked to a person, a very reliable person who was a in photography, and he told me that he had seen many gun camera and stills that he developed them himself. He wouldn't give me any details. All he would do is admit that that was being done and it was standard operating procedure.
 
 Dr. Hynek told me that when fighter planes took gun camera photographs, that they would land and they would be debriefed and the canister would be taken somewhere never to be seen again.
 

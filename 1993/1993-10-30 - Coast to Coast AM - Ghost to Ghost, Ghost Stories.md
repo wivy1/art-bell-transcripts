@@ -2036,7 +2036,7 @@ And I'm trying not to laugh because you know I'm kind of hiding under the covers
 This boat, yeah.
 
 [02:29:51] Caller 34:  
-And you know, I told him, I says, hey, turn on the lights, you know, and he heard the, you know, the way I was saying it, and he turned on the lights, and I had him check the front door and the windows, and there was nobody there. And needless to say, you know, I had like friends stay over like the next week or so. And
+And you know, I told him, I says, hey, turn on the lights, you know, and he heard the, you know, the way I was saying it, and he turned on the lights, and I had him check the front door and the windows, and there was nobody there. And needless to say, you know, I had like friends stay over like the next week or so. And I was sleeping there.
 
 [02:30:09] Art Bell:  
 And yeah,
