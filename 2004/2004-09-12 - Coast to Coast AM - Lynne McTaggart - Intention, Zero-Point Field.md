@@ -1660,7 +1660,7 @@ Well, remember we're talking about you know if you get back to the whole idea of
 Gotcha.
 
 [02:52:14] Lynne McTaggart:  
-Hard to get our minds around, but that's possibly the way it works. And also the idea of thinking that you were dead and you weren't, or picking up information-it's like kids who have reincarnation views.
+It's hard to get our minds around, but that's possibly the way it works. And also the idea of thinking that you were dead and you weren't, or picking up information-it's like kids who have reincarnation views.
 
 [02:52:26] Art Bell:  
 Lynne, I think it's lighter bandwidth. I've got to stop you. We're out of time. Show's over. We gotta go. It's been a joy having you on the air.

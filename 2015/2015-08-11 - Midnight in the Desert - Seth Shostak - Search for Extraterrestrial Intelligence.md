@@ -358,7 +358,7 @@ That's right.
 All right. Something I want you to hear. Hold on, just a second, and you'll get a chance to respond to it. This is a Dr. Steven Greer, and I know that you know that name. So, what I want you to do is listen very carefully.
 
 [00:35:14] Steven Greer (recording):  
-Now I'm going to say something here because this is enough years after it happened. A few years ago, there was a show called Coast to Coast with Art Bell, and it was on the cover of Time magazine. And I was one of his favorite guests. And when I'd be on that show, it really lit things up at certain agencies. And one time I was on his show, and a few years back, towards the end of his career there, and this issue came up, and I said, "Well, you know, I have a source high up in SETI that confirms to me that they in fact have received interplanetary signals, but in a kind of phased, not normal array. It was kind of a pulsed Array, and that it was kept secret and covered up." And the SETI people were furious. Subsequently, Seth Shostak got on the show and just said, "Well, Dr. Greer knew what he was talking about, and he probably talked to some volunteer computer operator because we have all this network of volunteers." What Art Bell didn't know, and which Seth Shostak didn't know, and which I'm going to say now because it's enough water gone under the bridge, is that the guy who told me that was the founder of the SETI project and the Drake Equation, Dr. Drake. He told me that they had had that contact. Moreover, a man who had been one of Carl Sagan's best friends, the best man at his wedding, confirmed it, and he had been present when the Wow signal came in at Harvard.
+Now I'm going to say something here because this is enough years after it happened. A few years ago, there was a show called Coast to Coast with Art Bell, and it was on the cover of Time magazine. And I was one of his favorite guests. And when I'd be on that show, it really lit things up at certain agencies. And one time I was on his show, and a few years back, towards the end of his career there, and this issue came up, and I said, "Well, you know, I have a source high up in SETI that confirms to me that they in fact have received interplanetary signals, but in a kind of phased, not normal array. It was kind of a pulsed Array, and that it was kept secret and covered up." And the SETI people were furious. Subsequently, Seth Shostak got on the show and just said, "Well, Dr. Greer knew what he was talking about, and he probably talked to some volunteer computer operator because we have all this network of volunteers." What Art Bell didn't know, and which Seth Shostak didn't know, and which I'm going to say now because it's enough water gone under the bridge, is that the guy who told me that was the founder of the SETI project and the Drake Equation, Dr. Drake. He told me that, that they had had that contact. Moreover, a man who had been one of Carl Sagan's best friends, the best man at his wedding, confirmed it, and he had been present when the Wow signal came in at Harvard.
 
 [00:37:03] Art Bell:  
 Okay, there you have it. I'd like to get your reaction to that.
@@ -520,7 +520,7 @@ But do you ever do it?
 No, no, it's just a thought, innocent.
 
 [00:44:41] Seth Shostak:  
-That's the difference. And in any case, Mister Greer, I've had to occasionally debate him on the radio. But he just makes stuff up. I hate to say this, but he just makes stuff up.
+That's the difference. And in any case, in any case, Mister Greer, I've had to occasionally debate him on the radio. But he just makes stuff up. I hate to say this, but he just makes stuff up.
 
 [00:44:54] Art Bell:  
 So that's where you stand in response to that statement. He made it up.
@@ -742,7 +742,7 @@ Well, I hope we have the cure for death, Art, but yes, okay, but there's an adva
 It would be interesting. I certainly agree with you, but it also could be catastrophic. That thought in mind, Walnut Creek, you're on the air with Seth. It's Midnight. Hi.
 
 [00:57:49] Caller 2:  
-Hi, Art. It's an honor to speak to you. And I'm calling from Walnut Creek, California. Good evening, Seth. I'm not a comedian. I'm not trying to be funny. There's just some weird things that pop up in my head every so often, and I've wondered. Nobody can seem to answer this question. I've emailed people. Nobody gets back to me. Nobody has an answer. I'm wondering: Is there anything slower than not moving?
+Hi, Art. It's an honor to speak to you. And I'm calling from Walnut Creek, California. Good evening, Seth. I'm not a comedian. I'm not trying to be funny. There's just some weird things that pop up in my head every so often, and I've wondered. Nobody can seem to answer this question. I'll email people. Nobody gets back to me. Nobody has an answer. I'm wondering: Is there anything slower than not moving?
 
 [00:58:16] Art Bell:  
 Is there anything slower than not moving? I think it's interesting twist on how high is the sky, right?
@@ -889,7 +889,7 @@ Well, I'm not joking with my answer because the answer to that question is yeah,
 Exactly.
 
 [01:04:17] Seth Shostak:  
-That could happen. And in the case of finding ET, one thing that I think is a good contender for turning up something that we're not expecting is simply the increasing amount of imaging of the sky being done with really big telescopes, and they keep building big telescopes. You know, when I was a kid, the big biggest telescope was the one in Mount Palomar, the 200-inch telescope in Southern California. Today, they're telescopes that are much much bigger than that, and they're building one in Hawaii that's the mirror is 30 meters across. Well, that's like 100 feet. You know, the Palomar telescope is 200 inch. It's 100 feet across, and you know, when you have those kinds of instruments looking at the sky, I mean, who's to say they may they might trip across something that we don't expect.
+That could happen. And in the case of finding ET, one thing that I think is a good contender for turning up something that we're not expecting is simply the increasing amount of imaging of the sky being done with really big telescopes, and they keep building big telescopes. You know, when I was a kid, the big biggest telescope was the one in Mount Palomar, the 200-inch telescope in Southern California. Today, there are telescopes that are much much bigger than that, and they're building one in Hawaii that's the mirror is 30 meters across. Well, that's like 100 feet. You know, the Palomar telescope is 200 inch. It's 100 feet across, and you know, when you have those kinds of instruments looking at the sky, I mean, who's to say they may they might trip across something that we don't expect.
 
 [01:05:00] Art Bell:  
 Moreover, who's to say that somebody doesn't invent some silly little thing that they call a ghost box that resonates in some crazy way that would make you and I laugh just thinking about it right now, but actually works.
@@ -961,7 +961,7 @@ No, they wouldn't.
 No, but the casinos might toss them out after a while. I don't know, but I, you know, ESP has been tested occasionally. You know, they've run some experiments and they say, "Okay, look, you claim you can do it," and they put people who claim they can do it into you know a testing situation where they're trying to send the you know the color of a card or whatever it is to somebody in another room, and it doesn't work. It doesn't work.
 
 [01:08:27] Caller 4 (Ken):  
-One last comment: the CIA has used it in remote viewing, so I know that some of it's proven, some of it's not. But I appreciate all those answers, and it was really good talking to you. And keep up the good work.
+Just one last comment: the CIA has used it in remote viewing, so I know that some of it's proven, some of it's not. But I appreciate all those answers, and it was really good talking to you. And keep up the good work.
 
 [01:08:40] Art Bell:  
 All right, Ken. Thanks. All right, thank you, thank you, Seth. Hold on, we are at this nice longer bottom of the hour break.
@@ -1232,7 +1232,7 @@ Okay? I will promise to send it to you, and I'll send it to Seth as well.
 All right, excellent. Thank you. I do think that's what happens when you go too deep with not enough pixels. You begin to see, frankly, what you want to see, or your imagination can run. It's like looking at clouds, kind of. Do you agree with that, Seth?
 
 [01:29:02] Seth Shostak:  
-No, absolutely. That that's the problem. I mean, we're our brains are really good at recognizing things that we already know about in you know complicated visual images, like in a forest and so what? I mean, you can see why we're so good at that because 100,000 years ago, it was really important that you recognize things like predators, for example, in a complicated landscape. So, and yet a lot of times you would think, oh man, that's a lion, I better get out of here, and it's not a lion, you know. But it's better to err on the side of caution from the standpoint of your own survival and your own genetic inheritance. Okay, than not to. So we're really good at that. We're good at seeing things with very little information.
+No, absolutely. That that's the problem. I mean, we're our brains are really good at recognizing things that we already know about in you know complicated visual images, like in a forest and so what? I mean, you can see why we're so good at that because 100,000 years ago, it was really important that you recognize things like predators, for example, in a complicated landscape. So, and yet a lot of times you would think, oh man, that's a lion, I better get out of here, and it's not a lion, you know. But it's better to err on the side of caution from the standpoint of your own survival and your own genetic inheritance. Okay, than not to. So we're really good at that. We're really good at seeing things with very little information.
 
 [01:29:42] Art Bell:  
 We are. Denton, Texas. Your turn. It's midnight for you.
@@ -1840,7 +1840,10 @@ Go ahead.
 Hey, Art. Hey, Seth. I just dedicated an Alienware laptop that I have to BOINC for SETI@home, and I was hoping he can talk a little bit about that and how it works.
 
 [02:10:06] Art Bell:  
-You bet. Of course, he can. Seth, we haven't talked about SETI@home, and we haven't talked about it in a long, long time. What is SETI@home? How can people help? Is it still a viable thing to be doing?
+You bet. Of course, he can.
+
+[02:10:09] Art Bell:  
+Seth, we haven't talked about SETI@home, and we haven't talked about it in a long, long time. What is SETI@home? How can people help? Is it still a viable thing to be doing?
 
 [02:10:21] Seth Shostak:  
 Well, it is. It's not our project, though. I have to say that you're talking about BOINC. That's the I guess the operating system for it, or the environment in which it runs. But that's a University of California Berkeley project. They do SETI as well. In fact, they just got a very large, a private donation to do more SETI. But that's SETI@home. I think has had on the order of 10 million people that have downloaded the SETI@home screensaver, and it's used to reduce the data that they collect. They use the Arecibo telescope primarily for those data, and you know you get tremendous compute power when you have 10 million people running their home computers.

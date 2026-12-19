@@ -2873,4 +2873,4 @@ Indeed. Thank you, doctor.
 Thank you. Good night.
 
 [02:46:30] Art Bell:  
-Good night. All right, we're going to cut the program about one hour short again tonight. Probably do that for the next night or so to try and gauge how my wobbly spine is able to handle this many hours of sitting. In the meantime, what we're going to do is repeat the first hour. In the meantime, I'm Art Bell from the High Desert. Good night.
+Good night. All right, we're going to cut the program about one hour short again tonight. Probably do that for the next night or so to try and gauge how my wobbly spine is able to handle this many hours of sitting. In the meantime, what we're going to do is repeat the first hour. There's a very interesting caller. Actually, I called him in the first hour. In the meantime, I'm Art Bell from the High Desert. Good night.

@@ -1710,7 +1710,7 @@ It is bizarre, but you know what? No one can fault the research because we didn'
 Yes.
 
 [01:51:46] Garland Landrith:  
-There's no experimental bias in these studies, and it's really funny because people are trying to criticize it all the time, and they fall on their face because there's really no criticism.
+There's no experimental bias in any of these studies, and it's really funny because people are trying to criticize it all the time, and they fall on their face because there's really no criticism.
 
 [01:51:54] Art Bell:  
 And automobile accidents? What there?
@@ -2475,7 +2475,7 @@ Yeah, I would. You know, again, I think it's entirely possible. I think they rev
 Well, it might further erode your research from a credibility point of view to do so. But I'm telling you that eventually you're going to want to look at that. First time caller line, you're on the air with Dr. Landrith. Hello.
 
 [02:44:02] Caller 22:  
-Hello. I wanted to ask Art Bell and Dr. Landrith to explain the difference between meditating with a blank mind as opposed to meditating by concentrating on a certain problem, I think there's a difference between the two.
+Hello. I wanted to ask Art Bell and Dr. Landrith to explain the difference between meditating with a blank mind as opposed to meditating by concentrating on a certain problem. I think there's a big difference between the two.
 
 [02:44:17] Art Bell:  
 All right. Well, here let me give this example. There's a form of Buddhism called Nichiren Shoshu Soka Gakkai, in which you chant Nam-myoho-renge-kyo, Nam-myoho-renge-kyo, Nam-myoho-renge-kyo, and you try to attain things in this lifetime. Millions of Japanese believe in this, and others around the world, for that matter, they believe that it is reasonable to go into a state of meditation, which chanting is sort of, and try and obtain a material thing, a raise or a promotion at work or a new refrigerator or whatever you happen to need. Going for material things. What about that, doctor?
