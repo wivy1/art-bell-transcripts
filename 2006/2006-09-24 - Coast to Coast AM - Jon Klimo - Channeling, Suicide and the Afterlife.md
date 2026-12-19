@@ -236,10 +236,10 @@ I've been bothered by them all my life, and you guys have put the name to them. 
 Are you sure it's not the TPJ part of your brain over there on the left part of you know left side?
 
 [00:26:43] Caller 5 (Mike):  
-I'm not too intuitive that way. You know, I've never seen one, but I feel them. You know, and get the wake up with sleep paralysis, and it's just they're inorganic beings and they feed.
+I'm not too intuitive that way. You know, I've never seen one, but I feel them. You know, and get the wake up with sleep paralysis, and it's just they're inorganic beings and they feed off our emotions, and they're...
 
-[00:26:59] Art Bell:  
-May be, Mike. It may be. I have no way of knowing. This is just sort of a stab in the dark, if you will. Cute, huh? Shadow people stab in the dark. Anyway, it's a stab in the dark. And just because science is able to recreate the feeling or the sensation of being followed, or somebody there with you, or somebody moving with you, does not mean that it's not real. It just means they can recreate that feeling. As for example, science has been able to duplicate with electrode implants in the brain the emotions and feelings that one has during an NDE as well. Doesn't mean that NDEs are not real. It just means that scientists have found a region of the brain where they can seem to activate that sort of thing. A wild card line. You're on the air. Hello.
+[00:27:02] Art Bell:  
+Well, that may be, Mike. It may be. I have no way of knowing. This is just sort of a stab in the dark, if you will. Cute, huh? Shadow people stab in the dark. Anyway, it's a stab in the dark. And just because science is able to recreate the feeling or the sensation of being followed, or somebody there with you, or somebody moving with you, does not mean that it's not real. It just means they can recreate that feeling. As for example, science has been able to duplicate with electrode implants in the brain the emotions and feelings that one has during an NDE as well. Doesn't mean that NDEs are not real. It just means that scientists have found a region of the brain where they can seem to activate that sort of thing. A wild card line. You're on the air. Hello.
 
 [00:27:49] Caller 6:  
 Mr. Bell. How are you, my friend?
@@ -407,7 +407,10 @@ I've got about twenty seconds here.
 Okay, and one or two of them was pulling a load with on sticks, and after they passed, we went, we got out and looked, and there was no tracks or anything. But boy, we got our stuff up, and we got out of there.
 
 [00:37:43] Art Bell:  
-All right, buddy. Thank you for the call. You obviously had an encounter with something. And on that note, we'll take a break. And boy, when we get back, I'm Art Bell. Jon Klimo is my guest. He's coming right up. He has an undergraduate and graduate degree, both from Brown University, and a doctorate in psychology. So it's Doctor Klimo, actually. He's been continuously teaching in doctoral programs for the past 32 years, and is currently starting his seventh year as a core faculty member in the clinical program at San Francisco Bay Area campus of the American Schools of Professional Psychology, Argosy University. As a lifelong multidisciplinarian, he has done extensive research, writing, teaching, and presentations in the area of creativity, intuition, imagination, parapsychology, consciousness studies-my favorite-new paradigm thought and new science, ufology, extraterrestrialology. Now that's a new one on me. Metaphysics and the transpersonal domain. This year, he co-authored with Pam Heath "Suicide: What Really Happens in the Afterlife? Channeled Messages from the Dead." So, in a moment, Jon Klimo. Doctor Klimo, welcome to Coast to Coast AM.
+All right, buddy. Thank you for the call. You obviously had an encounter with something. And on that note, we'll take a break. And boy, when we get back, I'm Art Bell. Jon Klimo is my guest. He's coming right up. He has an undergraduate and graduate degree, both from Brown University, and a doctorate in psychology. So it's Doctor Klimo, actually. He's been continuously teaching in doctoral programs for the past 32 years, and is currently starting his seventh year as a core faculty member in the clinical program at San Francisco Bay Area campus of the American Schools of Professional Psychology, Argosy University. As a lifelong multidisciplinarian, he has done extensive research, writing, teaching, and presentations in the area of creativity, intuition, imagination, parapsychology, consciousness studies-my favorite-new paradigm thought and new science, ufology, extraterrestrialology. Now that's a new one on me. Metaphysics and the transpersonal domain. This year, he co-authored with Pam Heath "Suicide: What Really Happens in the Afterlife? Channeled Messages from the Dead." So, in a moment, Jon Klimo.
+
+[00:39:31] Art Bell:  
+Doctor Klimo, welcome to Coast to Coast AM.
 
 [00:39:35] Jon Klimo:  
 Thank you for having me on.

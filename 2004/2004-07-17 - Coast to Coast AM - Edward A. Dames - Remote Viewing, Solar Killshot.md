@@ -980,10 +980,10 @@ Well, that's why my team looked at the nearest preceding recognizable event, lar
 Sure, sure.
 
 [01:24:52] Edward A. Dames:  
-And what popped out of that was that particular event-a space shuttle being forced down, back having to abort a mission because meteors were coming, were endangering it.
+And what popped out of that was that particular event-a space shuttle being forced down, back having to abort a mission because meteors were coming, were endangering it. Now that's a unique event.
 
-[01:25:04] Art Bell:  
-Now that's a unique event. What percentage of people do you see surviving such an event, Ed?
+[01:25:06] Art Bell:  
+What percentage of people do you see surviving such an event, Ed?
 
 [01:25:14] Edward A. Dames:  
 I don't know. My, I don't know. I honestly don't know.
