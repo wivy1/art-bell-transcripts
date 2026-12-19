@@ -1792,10 +1792,10 @@ Okay. All right. East of the Rockies. You're on air with Dr. Brian Weiss. Where 
 Which is that east of the Rockies?
 
 [02:37:15] Art Bell:  
-That's you.
+That's you. Yes.
 
 [02:37:16] Caller 10 (Tom):  
-Yes. Okay. I didn't hear the east.
+Okay. I didn't hear the east.
 
 [02:37:17] Art Bell:  
 Yes.

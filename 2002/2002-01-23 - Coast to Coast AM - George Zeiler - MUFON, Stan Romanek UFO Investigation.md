@@ -286,7 +286,13 @@ I haven't like seen a formula for that.
 Well, I there is no formula. There are sort of rough ways to you know you hold it up and you say well it was roughly the size of if you have reference objects, but otherwise it's very difficult to say how unless you know how big something is and what its altitude is, it's very, very difficult, very difficult to come up with any sort of speed estimate. Now of course when they get radar on it and that sort of thing, then they can do that and they have measured some incredible speeds on radar speeds that normal man would not be capable of and of course would turn us to jelly. The g forces involved would turn us to jelly. West of the Rockies, you're on the air. Hello.
 
 [00:36:01] Caller 7 (Bob):  
-Well, hello, Mister Bell. Hello there. You got Southbound Bob here in California.
+Well, hello, Mister Bell.
+
+[00:36:02] Art Bell:  
+Hello there.
+
+[00:36:03] Caller 7 (Bob):  
+You got Southbound Bob here in California.
 
 [00:36:07] Art Bell:  
 Southbound, huh?
