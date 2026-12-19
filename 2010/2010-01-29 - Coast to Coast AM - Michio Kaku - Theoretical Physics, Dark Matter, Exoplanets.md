@@ -719,25 +719,25 @@ That's being done at UCLA with the artificial retina. You can now put a chip in 
 [02:15:40] Art Bell:  
 All the way to Florida, and a first-time caller. Hi, you're on with Art Bell and Dr. Michio Kaku.
 
-[02:15:47] Caller 4 (Dave):  
+[02:15:47] Caller 4:  
 Ah, yes, you said Dave, correct?
 
 [02:15:50] Art Bell:  
 No, I didn't say Dave. I said Florida.
 
-[02:15:52] Caller 4 (Dave):  
+[02:15:52] Caller 4:  
 Oh, sorry, sir. Ah, yes, I wasn't even sure if I was up, but ah, yes, you were just talking about those body scanners. I'm not really sure if I agree with those being installed in all the airports because I heard they're actually naked body scanners. But that's kind of a side issue. I had a question for Michio Kaku, real quick.
 
 [02:16:07] Art Bell:  
 Yes, fire away.
 
-[02:16:09] Caller 4 (Dave):  
+[02:16:09] Caller 4:  
 Ah, yes, sir. You guys were talking about global warming a little bit ago, and I'm still kind of up in the air on the whole issue, as a lot of people still are. I really, I agree with you, Art, that those emails were not really a smoking gun.
 
 [02:16:23] Art Bell:  
 Well, I never found anything. I, you know, I saw a lot of embarrassing stuff and silly stuff, but I really never found, and I did a lot of reading. I, you know, because I, I've been convinced about global warming, so I wanted to see if there was something there.
 
-[02:16:38] Caller 4 (Dave):  
+[02:16:38] Caller 4:  
 Yes, sir. I myself, like I said, I'm not too convinced just yet. And there is a lot of information in those emails that does seem to suggest that there could be some sort of corruption and funny business going on. But my question to the professor, real quick, was just about there's like some sort of petition, and it looks like it was signed by over 31,000 American scientists rejecting global warming. I'm just wondering more about that, and you guys' take on that.
 
 [02:17:06] Art Bell:  
