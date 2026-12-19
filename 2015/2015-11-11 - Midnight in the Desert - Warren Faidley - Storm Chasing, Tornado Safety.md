@@ -569,7 +569,10 @@ All right, well let's try a couple of calls here. Shall we and see what's out th
 Yes, my name-
 
 [01:22:18] Art Bell:  
-Okay, something is up and it's not good with your audio. I don't know what's going on, but you're hard to hear. Hello. Going once, going twice, and gone. You'll have to work that out. Frequently, when you start out on Skype, the best thing you can do is go to the Skype Echo Server, and you can talk into it. It will then play that back to you, and you can decide whether you sound good or bad. And if you sound bad, you can fix it before you call. Anyway, let's go to the phone and Lexington, I think Tennessee. Hello.
+Okay, something is up and it's not good with your audio. I don't know what's going on, but you're hard to hear. Hello. Going once, going twice, and gone. You'll have to work that out. Frequently, when you start out on Skype, the best thing you can do is go to the Skype Echo Server, and you can talk into it. It will then play that back to you, and you can decide whether you sound good or bad. And if you sound bad, you can fix it before you call. Anyway, let's go to the phone and Lexington, I think Tennessee.
+
+[01:22:56] Caller 2:  
+Hello.
 
 [01:22:58] Caller 2:  
 Yes, hello. Hey, man, this is so cool talking to Art Bell. And I've listened to you for years and years and years. I'm a truck driver, and but anyway, yeah, the storm thing. I just kind of had a curious about some. I was several years ago. I was trucking through Kansas on I-70 between Ellis and Hays, and it was at night. And I drove into a dadgum tornado. Didn't realize it, and wind got so bad. I pulled over on the shoulder road, set my park parking brakes on the truck, and man, it was rocking real bad. I had to holler at my co-driver and have him jump in the passenger seat, put a seat belt down. But anyway, ended up turning my rig over while I was sitting there. But the question I had is the wind was of course, when it got so, you know, it was shaking my truck so bad, I had to park. Well, it seemed like the wind was hitting me at a 45 degree angle on my left side, which would be the north side, and then as we were sitting there, it just looked like the wind kind of rotated around a little bit, then hitting us straight on, and then it started hitting us on the about a 45 degree angle to the right, and shortly after that, that's when it picked our rig up and turned us over. So I was curious: was I like dead center of that thing, or what do you suppose was going on?
@@ -653,7 +656,10 @@ Sure,
 It's just a very unfortunate thing. But again, it goes back to what I was saying earlier about the dry line creeping a little bit further to the east and the storms initiating out just far enough so by the time they reach Oklahoma City, they're reaching their maximum potential, and that's generally when they're going to produce the most violent tornadoes.
 
 [01:30:30] Art Bell:  
-Okay, real quick, we've covered most things that I wanted to cover. Wichita, Kansas, you're on the air with Warren. Hi,
+Okay, real quick, we've covered most things that I wanted to cover. Wichita, Kansas, you're on the air with Warren.
+
+[01:30:37] Caller 4:  
+Hi.
 
 [01:30:38] Caller 4:  
 Hi, Mr. Bell. I have a question. I actually live in a smaller town, El Dorado, on the outside of Wichita.
@@ -743,7 +749,10 @@ Well, it's entirely possible. Entirely and knocking on wood, I've got a little w
 Well, good luck to you.
 
 [01:39:48] Art Bell:  
-Thank you very much for the call and take care. Yes, that many towers up in the air. Everybody used to say to me, "Boy, are you going to get hit by lightning?" And virtually everything else has, in fact, actually get this, folks. I get this purple stuff that forms during a storm up toward the top of my towers. It's like plasma. Actually, it's not like plasma. I think it is plasma. And then there'll be a lightning strike, and the plasma around all the towers will boom disappear, and then it will build up again. So slowly over the years, I've come to trust that I'm not going to get hit. Knocking again, but it's a strange setup. It really is. People look at it and go, "Oh boy, are you in trouble?" Well, not necessarily. Let's go to Silverdale, Washington. Hello.
+Thank you very much for the call and take care. Yes, that many towers up in the air. Everybody used to say to me, "Boy, are you going to get hit by lightning?" And virtually everything else has, in fact, actually get this, folks. I get this purple stuff that forms during a storm up toward the top of my towers. It's like plasma. Actually, it's not like plasma. I think it is plasma. And then there'll be a lightning strike, and the plasma around all the towers will boom disappear, and then it will build up again. So slowly over the years, I've come to trust that I'm not going to get hit. Knocking again, but it's a strange setup. It really is. People look at it and go, "Oh boy, are you in trouble?" Well, not necessarily. Let's go to Silverdale, Washington.
+
+[01:40:39] Caller 6:  
+Hello.
 
 [01:40:40] Caller 6:  
 Hi, Art.

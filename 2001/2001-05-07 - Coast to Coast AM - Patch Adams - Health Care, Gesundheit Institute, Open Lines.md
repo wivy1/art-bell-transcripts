@@ -5,7 +5,10 @@
 **Topics:** Health Care, Gesundheit Institute, Open Lines  
 
 [00:00:24] Art Bell:  
-From the high desert in the great American Southwest, I bid you all good evening and/or good morning wherever you may be across this great land of ours. From the island of Guam, commercially out across the date line, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole, and worldwide on the internet, this is Coast to Coast AM, and I'm Art Bell. Good morning. We are going to do something a little different tonight. Normally, we start out in the second hour with a guest. Tonight, we're going to start out in the first hour with a guest, and he is Patch Adams. Patch Adams. You may recall, I'm sure most of you, the movie about Patch Adams' life, played by Robin Williams. In fact, the real Patch Adams is here tonight, an MD, a social revolutionary. It says on the back of his book, who has devoted his life to giving away healthcare. Doctor, clown, man of many hats, indeed. Adams is the founder of the Gesundheit Institute, a home-based medical practice in West Virginia that has treated more than 15,000 people for free. Whether it means putting on a red clown nose for sick children or taking a disturbed patient outside to roll down a hill with him, Adams does whatever he has to do to help heal. In his frequent lectures and performances at medical schools and international conferences, his irrepressible energy cuts right through the businesslike facade of the medical industry to address how the need for a caring relationship between doctor and patient is at the very heart of true medicine. This is the story of Patch Adams' lifetime quest to transform the healthcare system, and he has extremely strong opinions on that, which is all right. Gaining supporters from across the country, the Gesundheit Institute will soon build a free, full-scale hospital that will be open to anyone in the world. Ambitious, yes; impossible, not for those who know Patch. It is an astounding story you're about to hear, if you'll tell it for us. Coming up in a moment. Doctor Patch Adams. This is going to be, I think, very interesting. From the hills, I don't know about the hills. From West Virginia, here is Patch Adams. Hello, Patch.
+From the high desert in the great American Southwest, I bid you all good evening and/or good morning wherever you may be across this great land of ours. From the island of Guam, commercially out across the date line, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole, and worldwide on the internet, this is Coast to Coast AM, and I'm Art Bell. Good morning. We are going to do something a little different tonight. Normally, we start out in the second hour with a guest. Tonight, we're going to start out in the first hour with a guest, and he is Patch Adams. Patch Adams. You may recall, I'm sure most of you, the movie about Patch Adams' life, played by Robin Williams. In fact, the real Patch Adams is here tonight, an MD, a social revolutionary. It says on the back of his book, who has devoted his life to giving away healthcare. Doctor, clown, man of many hats, indeed. Adams is the founder of the Gesundheit Institute, a home-based medical practice in West Virginia that has treated more than 15,000 people for free. Whether it means putting on a red clown nose for sick children or taking a disturbed patient outside to roll down a hill with him, Adams does whatever he has to do to help heal. In his frequent lectures and performances at medical schools and international conferences, his irrepressible energy cuts right through the businesslike facade of the medical industry to address how the need for a caring relationship between doctor and patient is at the very heart of true medicine. This is the story of Patch Adams' lifetime quest to transform the healthcare system, and he has extremely strong opinions on that, which is all right. Gaining supporters from across the country, the Gesundheit Institute will soon build a free, full-scale hospital that will be open to anyone in the world. Ambitious, yes; impossible, not for those who know Patch. It is an astounding story you're about to hear, if you'll tell it for us. Coming up in a moment, Doctor Patch Adams.
+
+[00:03:06] Art Bell:  
+This is going to be, I think, very interesting. From the hills, I don't know about the hills. From West Virginia, here is Patch Adams. Hello, Patch.
 
 [00:03:17] Patch Adams:  
 Hi. I'm actually speaking to you from Virginia.
@@ -1085,7 +1088,10 @@ All right, we take unscreened calls, so you can expect anything.
 I. They can hate me. I don't care.
 
 [01:19:56] Art Bell:  
-All right. Well, some will. East of the Rockies, you're on the air with Patch Adams. Good morning.
+All right. Well, some will.
+
+[01:19:58] Art Bell:  
+East of the Rockies, you're on the air with Patch Adams. Good morning.
 
 [01:20:01] Caller 1:  
 Good morning.
@@ -1106,7 +1112,10 @@ Mr. Adams, I had a similar experience like you about the involuntary, and it was
 Thank you. Thank you.
 
 [01:21:09] Art Bell:  
-Take care, sir. Y'all, that you write about that and write about that and write about that in your book. West of the Rockies. You're on the air with Dr. Patch Adams.
+Take care, sir. Y'all, that you write about that and write about that and write about that in your book.
+
+[01:21:14] Art Bell:  
+West of the Rockies, you're on the air with Dr. Patch Adams.
 
 [01:21:18] Caller 2:  
 Hello.
