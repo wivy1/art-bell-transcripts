@@ -331,7 +331,7 @@ Well, I can assure you, you are not your average born again, because I have talk
 East of the Rockies, you're on the air. Hi.
 
 [00:55:44] Caller 5 (Linda):  
-Hi. I would wonder.
+Hi. I was wondering—
 
 [00:55:45] Art Bell:  
 You're gonna have to yell at us, dear. Where are you?
@@ -1296,7 +1296,7 @@ Do you know he's the mayor of a little town here in Colorado?
 Is he really?
 
 [01:50:35] Caller 17 (Lynn):  
-Yep, Ouray, Colorado. It's so in southwestern part of state.
+Yep, Ouray, Colorado. It's in the southwestern part of the state.
 
 [01:50:39] Art Bell:  
 No kidding.

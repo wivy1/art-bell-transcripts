@@ -728,7 +728,7 @@ Ah, you know, on that dive, it was probably only about two hours in the water, b
 Well, I've certainly heard icebergs calve in Alaska, and it sounds like a gunshot going off or a loud kaboom. I can't imagine what it sounds like underwater.
 
 [00:54:41] Jill Heinerth:  
-It reverberates like in your chest. You can feel it, you know, in your sternum. Just something like that breaks.
+It reverberates like in your chest. You can feel it, you know, in your sternum just as something like that breaks.
 
 [00:54:49] Art Bell:  
 Really?
@@ -1010,7 +1010,7 @@ Well, you know, I've done a couple of other projects in the Arctic, and I dived 
 Really?
 
 [01:09:19] Jill Heinerth:  
-To going back. I know a lot more, and I might you know plan things a little differently. But what an opportunity that was!
+So going back, I know a lot more, and I might you know plan things a little differently. But what an opportunity that was!
 
 [01:09:27] Art Bell:  
 Ah, yeah, absolutely, once in a lifetime.
@@ -1507,7 +1507,7 @@ Is it?
 Absolutely.
 
 [01:42:58] Art Bell:  
-Convinced of that?
+Are you convinced of that?
 
 [01:43:00] Jill Heinerth:  
 I am. I have no doubt in my mind.
@@ -1696,7 +1696,7 @@ I'm one of those listeners that heard you 30 years ago or whatever, and I met yo
 I was at KDWN in Las Vegas. Yes,
 
 [01:53:42] Caller 3 (Frank):  
-I had a little break and I just got a brief minute to talk to you, but then every night I would just listen to you. I'm sure there's hundreds, if not thousands, just like me listening right now, saying, trying to say, "Hey, welcome back again," even though you've been welcome back. Oh, it's very interesting about the cave and the underwater caves, Pahrump, are you back in the Nye County, sir?
+And you had a little break, and I just got a brief minute to talk to you, but then every night I would just listen to you. I'm sure there's hundreds, if not thousands, just like me listening right now, saying, trying to say, "Hey, welcome back again," even though you've been welcome back. Oh, it's very interesting about the cave and the underwater caves, Pahrump, are you back in the Nye County, sir?
 
 [01:54:05] Art Bell:  
 Yes, yes.
@@ -2217,7 +2217,10 @@ Well, it's a pretty cool idea, though, I think, actually.
 Yeah.
 
 [02:26:11] Art Bell:  
-All right, caller. Thank you. I'm sorry. We're at the end of the program. We just- it's all the time gone. Jill, it has been an incredible pleasure having you on the air. We'll have to do another show. The things you have done, my God, woman! The things you have done, and you're going to keep doing them, huh?
+All right, caller. Thank you. I'm sorry. We're at the end of the program. We just- it's all the time gone.
+
+[02:26:18] Art Bell:  
+Jill, it has been an incredible pleasure having you on the air. We'll have to do another show. The things you have done, my God, woman! The things you have done, and you're going to keep doing them, huh?
 
 [02:26:30] Jill Heinerth:  
 Absolutely.

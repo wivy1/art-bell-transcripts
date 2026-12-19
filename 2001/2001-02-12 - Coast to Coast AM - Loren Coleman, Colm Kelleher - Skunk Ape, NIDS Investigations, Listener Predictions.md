@@ -347,7 +347,7 @@ Exactly, that's what I... That's... and I would rather... What's wonderful about
 Are you at all? I bet it has. Are you at all concerned, Loren, that a bunch of guys named Bubba with guns are going to go get him one of these?
 
 [00:36:48] Loren Coleman:  
-Well, I think that you know, in talking to the sheriff's department down there, they're very worried about that. And the woman in her letters that she didn't want people trampling through her yard and different things. And that does happen. It occasionally in all of the monster scares you have you know five or six people that are arrested. But what happens very quickly is law enforcement do their job, and people see that the only people that are going to hurt are other hunters. So that usually disappears quite quickly.
+Well, I think that you know, in talking to the sheriff's department down there, they're very worried about that. And the woman in her letter said she didn't want people trampling through her yard and different things. And that does happen. It occasionally in all of the monster scares you have you know five or six people that are arrested. But what happens very quickly is law enforcement do their job, and people see that the only people that are going to hurt are other hunters. So that usually disappears quite quickly.
 
 [00:37:19] Art Bell:  
 Would this be a legitimate target for a hunter?

@@ -733,7 +733,7 @@ Indiana. Out there, out there, right in the middle, huh?
 Yeah, and it's cold here.
 
 [00:57:08] Art Bell:  
-Is it? Winter has arrived. I think it's well on its way, sir. You know, when I was doing the interview yesterday in Kansas City, everybody was saying it's snowing, it's snowing, and I was sitting here about seventy degrees. Well, you're one of the fortunate ones. You say that now, but then midsummer, I tell people, "Well, just hit 117 today," and they think harder about it.
+Is it? Winter has arrived. I think it's well on its way, sir. You know, when I was doing the interview yesterday in Kansas City, everybody was saying it's snowing, it's snowing, and I was sitting here about seventy degrees. Well, you're one of the fortunate ones. Well, you say that now, but then in midsummer, I tell people, "Well, just hit 117 today," and they think harder about it.
 
 [00:57:33] Caller 9:  
 Right,

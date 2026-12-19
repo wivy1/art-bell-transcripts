@@ -71,7 +71,7 @@ With what?
 He won't say, and adds, quote, "They are expected to pull through." Sherve claims the salt was, quote, "because they'd run out of cooking salt at the base." Huh.
 
 [00:09:54] Art Bell:  
-Now, now this is early in the year. Everything was just closing down, or had closed down. No more flights in. No, the end of the year. Why would they- why in the hell would they be out of salt already? I don't believe that. Salt is critical to human life. They would- they would have enough of a supply of salt there to last, you know, until the next plane comes.
+Now, now this is early in the year. Everything was just closing down, or it closed down. No more flights in. No, the end of the year. Why would they- why in the hell would they be out of salt already? I don't believe that. Salt is critical to human life. They would- they would have enough of a supply of salt there to last, you know, until the next plane comes.
 
 [00:10:12] Richard C. Hoagland:  
 No, because it's life-threatening if you don't have salt. In fact, do you know, Art, that they have IVs prepared for people who have dehydration from lack of salt?
@@ -110,7 +110,7 @@ There is currently- and this is really bizarre. Everything about this, Art, is n
 Right.
 
 [00:11:37] Richard C. Hoagland:  
-It's like improv. It's like amateur night. It's like somebody is making decisions and putting out stories on the fly, not thinking of the reverberations two days later.
+It's like improv. It's like amateur night. It's like somebody is making decisions and putting out stories on the fly, not thinking of their reverberations two days later.
 
 [00:11:47] Art Bell:  
 Right. Go ahead.

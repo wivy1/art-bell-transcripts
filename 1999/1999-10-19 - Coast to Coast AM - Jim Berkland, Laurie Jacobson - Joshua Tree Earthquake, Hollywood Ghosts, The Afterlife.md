@@ -1704,7 +1704,13 @@ Over the years, I've had a chance to add various spiritual occurrences that happ
 I just bet it's real happy moment around your house when something like that happens.
 
 [02:22:54] Caller 4:  
-Little signals, little signals. Now, for Laurie, we all stand around looking at each other. Who's next? Will it be? Yeah. So for Laurie, though, being in Los Angeles, I've heard about the Variety Arts Center, and I wonder if Laurie's aware of it because through a friend of mine, a ghost story was related where maybe three people in the bar area, who is an old entertainment building in downtown Los Angeles, they there were about three people having a drink.
+Little signals, little signals. Now, for Laurie, we all stand around looking at each other.
+
+[02:22:58] Art Bell:  
+Who's next?
+
+[02:22:59] Caller 4:  
+Who will it be? Yeah. So for Laurie, though, being in Los Angeles, I've heard about the Variety Arts Center, and I wonder if Laurie's aware of it because through a friend of mine, a ghost story was related where maybe three people in the bar area, who is an old entertainment building in downtown Los Angeles, they there were about three people having a drink.
 
 [02:23:21] Art Bell:  
 Tell you what, sir, can you hold that story? Otherwise, we won't do it justice. We'll be back right after the break, which is now. I'm Art Bell.

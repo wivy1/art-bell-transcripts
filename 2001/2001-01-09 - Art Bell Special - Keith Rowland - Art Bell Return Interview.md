@@ -290,7 +290,7 @@ Well, let's clear up a few other things that... Questions have come up along the
 Sure.
 
 [00:15:54] Keith Rowland:  
-There was a few things that happened that we just kind of need to clear up about. When you left, it was like all of a sudden you disappeared entirely off the internet. We had to take all of the content about you off of the website, and now it became coasttocoastam.com. Tell people a bit about whose decision that was. People think the network just, you know, yanked you right off.
+There was a few things that happened that we just kind of need to clear up about. When you left, it was like all of a sudden you disappeared entirely off the internet. We had to take all of the content about you off of the website, and now it became coasttocoastam.com. Tell people a little bit about whose decision that was. People think the network just, you know, yanked you right off.
 
 [00:16:15] Art Bell:  
 Now people think... Yeah, that's right. People think that was Premiere, and that's not true. That was me. I immediately requested when I was off the air that my material come down, all my material come down from the website, and I did that for a number of reasons. One, of course, I was striving to be as non-public as I could, but also, you know, it was Mike Siegel, and Mike Siegel does not need to live with the images of Art Bell and all his personal doings and all the rest of that on the website. So no, I felt that should come down, and I called you and asked you to take it down and talk to Premiere about it, and they agreed. So down it came.

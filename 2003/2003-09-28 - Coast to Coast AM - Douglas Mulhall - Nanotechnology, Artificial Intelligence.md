@@ -557,7 +557,7 @@ Isn't this ultimately, when you look out, I don't know. You tell me how many yea
 No, it's funny you should say that because James Ellenbogen, who is a very well-known scientist working on nanotechnology, said just a little while ago, and it's quite well known now. We tend to overestimate what we can do in a year and underestimate what we can do in ten years. So you hear a lot of hype from.
 
 [00:56:15] Art Bell:  
-Well, sometimes Douglas, sometimes, and sometimes it's the other way around. Sometimes we way overestimate what might happen. And a good, you know, one of the subjects that you cover, I guess, and could cover, would be robots. Now, I remember we were promised when I was young that by the time I was the age I am now, or even sooner, we would be served. Every one of our needs would be taken care by a robot. Robotics was going to, you know, do all the slave work of the world, and things were going to be wonderful. Well, hey, they just barely got a robot in Japan to sort of jump up from a sitting position, and they thought that was the cat's meow. So we haven't come so far in robotics.
+Well, sometimes Douglas, sometimes, and sometimes it's the other way around. Sometimes we way overestimate what might happen. And a good, you know, one of the subjects that you cover, I guess, and could cover, would be robots. Now, I remember we were promised when I was young that by the time I was the age I am now, or even sooner, we would be served. Every one of our needs would be taken care of by a robot. Robotics was going to, you know, do all the slave work of the world, and things were going to be wonderful. Well, hey, they just barely got a robot in Japan to sort of jump up from a sitting position, and they thought that was the cat's meow. So we haven't come so far in robotics.
 
 [00:56:57] Douglas Mulhall:  
 That is true, but I'll just. of give the other take on that. There are several hundred thousand robots in the world today, and most of the work that they do, we don't see. So the robots that were supposed to be serving us aren't here yet. But the robots that are manufacturing our cars and our electronics, yeah, they're here. Computers are very much here.
@@ -1702,7 +1702,7 @@ Hi, can you hear me?
 All right, just fine.
 
 [02:38:16] Caller 14:  
-Okay, great. Two short questions, and I'll get off and listen on the radio. One on the stairway to heaven or space elevator. If that's in the Pacific, or if it's anywhere in anywhere, actually, I guess, wouldn't it be affected by weather and like? Tell you weather and number two on the diamond creation, creating a larger diamond flawlessly and using it for laser technology. I'll get off the phone and listen on the radio.
+Okay, great. Two short questions, and I'll get off and listen to it on the radio. One on the stairway to heaven or space elevator. If that's in the Pacific, or if it's anywhere in anywhere, actually, I guess, wouldn't it be affected by weather and like? Tell you weather and number two on the diamond creation, creating a larger diamond flawlessly and using it for laser technology. I'll get off the phone and listen on the radio.
 
 [02:38:47] Art Bell:  
 Okay.
