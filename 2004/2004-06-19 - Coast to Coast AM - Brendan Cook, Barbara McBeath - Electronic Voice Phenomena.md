@@ -1758,7 +1758,13 @@ Yes.
 Uh-huh. Let's listen to this.
 
 [02:05:56] Barbara McBeath (recording):  
-Where's the little, where's the little pin that was
+Where's the little, where's the little pin that was in it?
+
+[02:05:59] Brendan Cook (recording):  
+It's in it.
+
+[02:06:00] Barbara McBeath (recording):  
+In what?
 
 [02:06:20] Art Bell:  
 Oh, that's no good at all. That's in your. That's in your house, Barbara.
@@ -1856,14 +1862,14 @@ No, this isn't my voice.
 [02:13:46] Art Bell:  
 Oh, oh, I see. Oh, all right, here we go.
 
-[02:13:59] Brendan Cook (recording):  
+[02:13:50] Brendan Cook (recording):  
 I can see it fine. Just one screw I have to take out.
 
 [02:14:01] Art Bell:  
 Well, I personally have always thought that there was some other force that hung around computers. That's pretty good though. This might help, and a woman's voice. One more time.
 
 [02:14:13] Brendan Cook (recording):  
-I can see it fine.
+I can see it fine. Just one screw I have to take out.
 
 [02:14:24] Art Bell:  
 Are you sure that's not Barbara's voice?
