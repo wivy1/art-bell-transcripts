@@ -134,8 +134,8 @@ Hello.
 [00:21:44] Art Bell:  
 Yes, sir.
 
-[00:21:47] Caller 5 (Mike):  
-Yeah, this is Mike. We're just south of Oklahoma City, there.
+[00:21:46] Caller 5 (Mike):  
+Oh, hi, Art. Yeah, this is Mike. We're just south of Oklahoma City, there.
 
 [00:21:52] Art Bell:  
 Yes, sir.
@@ -1614,7 +1614,7 @@ Anyway, go ahead. No. So when I was in junior high, we went to- Whisper it. Char
 You know what? You're really nervous, aren't you?
 
 [01:22:32] Caller 21 (Krista):  
-Yeah.
+Yeah. I am.
 
 [01:22:33] Art Bell:  
 All right, just relax. Take a nice deep breath. When you were in junior high, you went. You sounded like Charleston. Is that right?
@@ -1737,7 +1737,7 @@ Hey.
 Hey.
 
 [01:26:32] Caller 22:  
-Hear me?
+Can you hear me?
 
 [01:26:32] Art Bell:  
 I hear you.
@@ -2337,7 +2337,7 @@ Probably not hard to do with a four-year-old. I'm sure you were totally freaking
 Oh yeah, totally, and so, and you know, excuse me, I'm a little nervous.
 
 [01:54:51] Art Bell:  
-That's right. Take a deep breath. Try to remember.
+It's all right. Take a deep breath. Try to remember.
 
 [01:54:57] Caller 30 (Connor):  
 So yeah, I have these distinct memories of I would they would put me to bed. I hear this voice. I'd cry. It'd go away. They'd come back in the room. They'd check things out. They'd leave because there wouldn't be anything there, and they wouldn't hear anything. And then a couple minutes later, it'd start talking to me again. And the only thing that I remember, the only sentence I really distinctly remember, is one time it asked me if I wanted to die.
@@ -2766,7 +2766,7 @@ Well, it was quite a show. And shadow people is quite a topic. And I used to sor
 Well, I'm a night owl and I'll sit at my workbench, and sometimes I'll see stuff out of the corner of my eye, and I figure, well, 99% of them are just something that I can't explain. But who knows? Maybe.
 
 [02:13:40] Art Bell:  
-Yeah, and then all of a sudden, when you least expected, here comes that 1%.
+Yeah, and then all of a sudden, when you least expect it, here comes that 1%.
 
 [02:13:45] Caller 36 (Eric):  
 Yes. Well.
