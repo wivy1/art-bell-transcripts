@@ -20,7 +20,19 @@ Howe, an investigative journalist, an Emmy award-winning investigative journalis
 Just that remote viewing is only 15% reliable. I see only plus media this past week.
 
 [00:01:59] Ingo Swann (recording):  
-Nobody knows the real story of remote viewing. The media has no idea what remote viewing is. The American public certainly has no idea, and so they're all getting off on this. Haha! Look at the government spending, wasting money on psychic research. Well, it wasn't psychic research. It was threat analysis of this kind of stuff by the Soviet Union. And if it was imperative at the time, then that threat analysis would be undertaken. Everybody improved it from Congress. sixty-five percent accuracy. Oh yeah. We wouldn't have been a business without. Yes, we had to become competitive or compatible, at least, with these other conventional forms of intelligence gathering, or we wouldn't have had a penny more.
+Nobody knows the real story of remote viewing. The media has no idea what remote viewing is. The American public certainly has no idea, and so they're all getting off on this. Haha! Look at the government spending, wasting money on psychic research. Well, it wasn't psychic research. It was threat analysis of this kind of stuff by the Soviet Union. And if it was imperative at the time, then that threat analysis would be undertaken. Everybody improved it from Congress.
+
+[00:02:34] Linda Moulton Howe (recording):  
+But from your point of view, how strong and reliable was remote viewing during those Cold War years?
+
+[00:02:41] Ingo Swann (recording):  
+We had to aim for 65% in order to be competitive with the other conventional forms of intelligence gathering, and we did achieve that.
+
+[00:02:51] Linda Moulton Howe (recording):  
+You would achieve 65% accuracy?
+
+[00:02:53] Ingo Swann (recording):  
+Oh yeah. We wouldn't have been a business without. Yes, we had to become competitive or compatible, at least, with these other conventional forms of intelligence gathering, or we wouldn't have had a penny more.
 
 [00:03:05] Linda Moulton Howe (recording):  
 And if you could be that reliable, then why would there be at this point in the fall of 1995 the kind of release from the Central Intelligence Agency that has just come out that questions this and says it's only 15% reliable?
@@ -56,7 +68,7 @@ Every time I've seen it happen with me or with other people, it's so amazing. Ea
 What would be one of your best?
 
 [00:05:10] Ingo Swann (recording):  
-Oh, one of the best ones was probably the one that happened. One of those that happened in 1973 after I said to the project at SRI that we would offer remote viewing as foretelling by the sponsors, you know. So they shipped out a coordinate, and there was a thing to do about it. And it turned out to be, I thought the coordinate was in the middle of the Atlantic Ocean. I said, there's only water here. And so Dr. Puthoff, who was working with me, said, well, I mean, he said, well, there must be something around here. Look around and see what you can see. So in the haze of this sort of land sticking up, and I said, well, there's a seashore we got over there. So it turned out that this was an island. And I said, well, I can call it an island, but that's not enough data to show that this is, well, that's just an average guess that there would be an island here. So we decided that I should draw the contour of the island. And we didn't have paper big enough in this locked room we were in.
+Oh, one of the best ones was probably the one that happened. One of those that happened in 1973 after I said to the project at SRI that we would offer remote viewing as foretelling by the sponsors, you know. So they shipped out a coordinate, and there was a thing to do about it. And it turned out to be, I thought the coordinate was in the middle of the Atlantic Ocean. I said, there's only water here. And so Dr. Puthoff, who was working with me, said, well, I mean, he said, well, there must be something around here. Look around and see what you can see. So in the haze of this sort of land sticking up, and I said, well, there's a seashore we got over there. So it turned out that this was an island. And I said, well, I can call it an island, but that's not enough data to show that this is, well, that's just an average guess that there would be an island here. So we decided that I should draw the contour of the island. And we didn't have paper big enough in this locked room we were in, so we had to put a lot of sheets together as I was tracing the shoreline of this island. And it's almost a perfect match for the island, which is Kerguelen Island in the South Atlantic.
 
 And then I put some buildings on it and everything, and they had some outhouses which were sort of horse tents, and there was bird doo doo everywhere, you know, the birds were in abundance, lots of them, so much fun. And it turned out not only was the contour really recognizable at that island in all respects, but that it happened to be a joint Soviet-French research installation. And when the gossip got out that their secret remote, their secret research station had been penetrated by a psychic, they protested. The French and the Soviets protested to Washington unofficially. That got into the gossip lights too, so we were blown away.
 
@@ -64,13 +76,25 @@ And then I put some buildings on it and everything, and they had some outhouses 
 Well, how did they protest in writing to the president?
 
 [00:07:17] Ingo Swann (recording):  
-I don't know how they protested. The phone call, the fish board was lighting up. Oh, boy, what a fuss you've made here. But you were that accurate.
+I don't know how they protested. The phone call, the switchboard was lighting up. Oh, boy, what a fuss you've made here.
+
+[00:07:25] Linda Moulton Howe (recording):  
+But you were that accurate?
 
 [00:07:27] Ingo Swann (recording):  
 Well, I mean, you know, if you look at it, you can say 65% very easily, and more, actually. And this is before our project got classified even. That's been popping up in the public domain. So that was the first one that really blew us away, not only because of the remote viewing and the quality of it, but because of the repercussions and the impact it caused. That you were that accurate that two foreign nations would actually respond to Washington. That was a spontaneous thing. You can call that spontaneous RV. It was definitely 65% or more efficient. And do you know what the result was? What? We got offered more money.
 
 [00:08:15] Unknown Speaker 1 (recording):  
-Right. Right. Okay, that's the bottom line, right? And it kept going on like that for at least 20 years. And it kept going on like that for, well, for 18 years that I know of, actually. Well, isn't there a point where you were remote viewing at least one Soviet submarine and saw something that was like a disk behind it? Yes. That was so top secret that one. And Howard Blum put it in his book out there. Right. And I think out of all of it, it just blew me away. Because I know what the tickets were on that one, you know. Yeah.
+Right. Right. Okay, that's the bottom line, right? And it kept going on like that for at least 20 years.
+
+[00:08:21] Ingo Swann (recording):  
+And it kept going on like that for, well, for 18 years that I know of, actually.
+
+[00:08:26] Linda Moulton Howe (recording):  
+Well, isn't there a point where you were remote viewing at least one Soviet submarine and saw something that was like a disk behind it?
+
+[00:08:37] Ingo Swann (recording):  
+Yes. That was so top secret that one. And Howard Blum put it in his book *Out There*. Right. Right, that's how he got a hold of it. It just blew me away. Because I know what the tickets were on that one, you know. Yeah.
 
 [00:08:55] Linda Moulton Howe (recording):  
 Well, did you personally, I mean, do you feel at this day it was a UFO behind a submarine?
@@ -103,10 +127,7 @@ Well, this complicates this particular issue. I'll only say that I know we are n
 Right.
 
 [00:11:15] Linda Moulton Howe:  
-From the master
-
-[00:11:16] Linda Moulton Howe:  
-Teacher and the inventor of remote viewing, that he has a different view on the reliability and the ability for remote viewing to work with other intelligence gathering methods to find some things that they might not have found otherwise.
+So there it is from the master teacher and the inventor of remote viewing, that he has a different view on the reliability and the ability for remote viewing to work with other intelligence gathering methods to find some things that they might not have found otherwise.
 
 [00:11:36] Art Bell:  
 Sometimes the flow of my program scares me. I don't know how we do it. In other words, we'll open up on some topic during the week, and there you will be with somebody popping up right on Dreamline. That's incredible, absolutely incredible. All right, Linda. As usual, we're way short on time, so let us have your address, contact number, fax numbers, date of birth, social security number, whatever. Okay.
@@ -160,7 +181,7 @@ Oh, I didn't know that.
 Oh yes, you can hear it right there. At any rate, so you were an astronaut, eh?
 
 [00:14:39] Dr. Brian O'Leary:  
-Yeah, that's not really. That's certainly an impressive credential. I was in the astronaut program in 1967 and 68, and that was just of course that was during the Apollo program, and I was appointed to go to Mars. I just completed my PhD work at Berkeley about Mars, and I was selected as an astronaut to go to Mars, and then cut it out from the program, and when that happened, I
+Yeah, that's not really. That's certainly an impressive credential. I was in the astronaut program in 1967 and 68, and that was just of course that was during the Apollo program, and I was appointed to go to Mars. I had just completed my PhD work at Berkeley about Mars, and I was selected as an astronaut to go to Mars, and then cut it out from the program, and when that happened, I
 
 [00:15:02] Art Bell:  
 Yeah. Before you sort of disavow that, though. Well, you know what I'm interested.
@@ -204,10 +225,10 @@ By then the peak interest had waned. There's so many things wrong with our count
 Absolutely, I couldn't agree with you more, and that's when I, you know, I started to get out of my box. When I was on the faculty, it was interesting. Introduction. You said facilities at Cornell, Princeton. I was actually in the faculty. I was a professor in each of those universities. But when I was at Princeton in 1979, I myself had a remote viewing experience. Oh, you heard the interview with Ingo Swann. It was most interesting, and it
 
 [00:18:01] Dr. Brian O'Leary:  
-Just totally violated my paradigm at that time. Well, let's look. Where I was in the physics department of Princeton being proper mainstream materialistic physicist.
+Just totally violated my paradigm at that time. Well, let's look. Where I was in the physics department of Princeton being a proper mainstream materialistic physicist.
 
 [00:18:09] Art Bell:  
-Yes. Well, why don't you tell us about? Are you willing to tell us about that, Doctor?
+Yes. Well, why don't you tell us about it? Are you willing to tell us about that, Doctor?
 
 [00:18:14] Dr. Brian O'Leary:  
 Sure, I'll tell you a little bit about it. It was I was sitting opposite a total stranger. It was the last day of a training or workshop. This one happened to be Life Spring, and it was my first experience at trying out some of these exercises to get a person into a state of blissful meditation. And so that kind of perked me and got me into a state, and and I started to I was sitting opposite a total stranger who gave me the name of a man, his age, and the fact he was in Malatone, Pennsylvania, and I was supposed to have this person guest start talking about him. This this woman who was a total stranger knew the man very well. So I started describing him, and I said he was a journalist and meteorologist, and he liked to spend a lot of time on Maui and lost his wife by death.
@@ -243,13 +264,13 @@ Well, you mean the mind over matter effects?
 Yes.
 
 [00:21:27] Dr. Brian O'Leary:  
-About one part in five thousand, but I can elaborate on that story and talk about filtering techniques to amplify effects to as much as one part in five. But at any rate, if you just take the data cumulatively, you find that in the trials where people attempt to influence the results, you do get results, and sometimes it's opposite of intention. But the point is, it's non-random. And so they've been doing these experiments now in Princeton for now 16 years, the same length of time that I've been exploring new science. And their results, I think, are very important. That provides the database you need from a scientific perspective to establish beyond any reasonable doubt that psychokinesis is real. That, in other words, we humans can, in fact, virtually all of us can influence outcomes in the material world. And that's a very exciting result.
+About one part in five thousand, but I can elaborate on that story and talk about filtering techniques to amplify effects to as much as one part in five. But at any rate, if you just take the data cumulatively, you find that in the trials where people attempt to influence the results, you do get results, and sometimes it's the opposite of intention. But the point is, it's non-random. And so they've been doing these experiments now in Princeton for now 16 years, the same length of time that I've been exploring new science. And their results, I think, are very important. That provides the database you need from a scientific perspective to establish beyond any reasonable doubt that psychokinesis is real. That, in other words, we humans can, in fact, virtually all of us can influence outcomes in the material world. And that's a very exciting result.
 
 [00:22:20] Art Bell:  
 Oh, we we can influence outcomes. Can we influence material objects? In other words, can we actually produce? anybody documented? I know the Russians have worked heavily on it. Physical movement of an object with the power of the mind. Oh
 
 [00:22:36] Dr. Brian O'Leary:  
-Yes, they've done a lot of experiments on that too. I myself haven't attended any of those, but probably the most dramatic demonstrations of that kind of thing that I've seen in my world travels. And by the way, my trilogy is based on my world travels, photojournalistically. I've been around the world many times, and Thomas Green Morton in Brazil. I visited him. He's written up in the Second Coming of Science, and he he was able to like bend spoons at a distance. He was able to materialize perfume from the back of his hand and roll down his fingers to the fingertips and form puddles on the table. And there was a case, you know, about the eight martini. Well, he he had a fifth of rum. The more that he drank, the more he was able to do, which is kind of the opposite of Sibaba, who is another very very talented, an Indian swami that's very well known. And I have now visited him privately and personally, or with small groups, on four occasions now over the last three years, and I've seen him manifest many many things
+Yes, there have been a lot of experiments on that too. I myself haven't attended any of those, but probably the most dramatic demonstrations of that kind of thing that I've seen in my world travels. And by the way, my trilogy is based on my world travels, photojournalistically. I've been around the world many times, and Thomas Green Morton in Brazil. I visited him. He's written up in the Second Coming of Science, and he he was able to like bend spoons at a distance. He was able to materialize perfume from the back of his hand and roll down his fingers to the fingertips and form puddles on the table. And there was a case, you know, about the eight martini. Well, he he had a fifth of rum. The more that he drank, the more he was able to do, which is kind of the opposite of Sai Baba, who is another very very talented, an Indian swami that's very well known. And I have now visited him privately and personally, or with small groups, on four occasions now over the last three years, and I've seen him manifest many many things
 
 [00:23:39] Art Bell:  
 Out of thin air. Doctor, that would that that leads us down an interesting path. The influence of chemicals on on with regard to attaining some sort of altered state. Now you mentioned alcohol. What about the what about the the large group of drugs in the LSD family? That that sort of hallucinogenic type thing.
@@ -303,7 +324,7 @@ That's great. I think that that's another then thread, at least, of evidence. Yo
 Well, how do you how do you attack? As a matter of fact, we've got to take a break, but when we come back, I will ask you how you attack the UFO field scientifically. I would like to know that because that's what we try to do here. Maybe that'll give us some leads. We'll be back to you, Dr. O'Leary, in just one moment. Why put up with those hard water spots on your glassware, windows, and cars? Why do you keep putting up with a crusty lime buildup in your sinks, faucets, shower walls? You know how annoying it is. So why wait? Call today and order water conditioning. Join me and my wife and thousands of other homeowners who are using this no salt, no chemical, no maintenance way of controlling our hard water problem. Just measure the size of your main water line, get out your credit card, call in today, and you can have Gmx protecting your home within three days. A six hundred dollar one time investment protects your home from hard water damage for a lifetime. Satisfaction guaranteed or your money back. And guess what?
 
 [00:28:13] Dr. Brian O'Leary:  
-Right, and I would think that first of all, the scientific method is, of course, the method that's used now within the context of current science, which I think can tell us a lot more than we've we've given ourselves credit for. And certainly in the UFO phenomenon, such things animal mutilations and multiple witness sightings and you know all of the relatively hard evidence I would say is is something that that comes from the scientific method more or less. A lot of it is the collection of data. The problem is now the interpretation of the data, and that is of course where where there are as many theories as there are investigators, and part of the problem there is that that the UFO phenomenon obviously has such a high degree of weirdness that we have to be humble. It's sort of like the a Coke bottle falls out of the sky and you're a Bushman and what you make of it, or an Aboriginal is walking through the bush and he sees a 747 flying overhead. He'll have his own mythology about what's going on, but he won't have the foggiest notion of what's really going on. Besides certain threads of evidence that come out with such things as, of course, reverse engineering at Area 51 and genetic engineering through the abduction phenomenon and so forth, the ecological crisis and mandate and various channeled works and so forth. All of those things are common threads of messages that seem to be coming forward, but we still don't really know what's going on. The whole question and debate. It was interesting. I was just at a briefing of the board of directors of the Institute of Noetic Sciences, and Steve Greer of CSETI and Jacques Vallée and I made presentations about all of this. And although Vallee and Greer and other people might have various interpretations of it. What's going on? We really don't know. We we do know one thing, and that is that we're dealing with dimensions beyond time and space. Yeah. And obviously, when we get into those realms, it's very hard for us to develop some kind of coherent philosophy or theory. That's what makes it so laughable for folks like Carl Sagan, God bless him, to assert that the UFO phenomenon are are is just hallucinations and abductions are hallucinations, and to just totally and summarily dismiss the the evidence from crop circles and from the anomalies on Mars and so forth.
+Right, and I would think that first of all, the scientific method is, of course, the method that's used now within the context of current science, which I think can tell us a lot more than we've we've given ourselves credit for. And certainly in the UFO phenomenon, such things as the ground traces and animal mutilations and multiple witness sightings and you know all of the relatively hard evidence I would say is is something that that comes from the scientific method more or less. A lot of it is the collection of data. The problem is now the interpretation of the data, and that is of course where where there are as many theories as there are investigators, and part of the problem there is that that the UFO phenomenon obviously has such a high degree of weirdness that we have to be humble. It's sort of like the a Coke bottle falls out of the sky and you're a Bushman and what you make of it, or an Aboriginal is walking through the bush and he sees a 747 flying overhead. He'll have his own mythology about what's going on, but he won't have the foggiest notion of what's really going on. Besides certain threads of evidence that come out with such things as, of course, reverse engineering at Area 51 and genetic engineering through the abduction phenomenon and so forth, the ecological crisis and mandate and various channeled works and so forth. All of those things are common threads of messages that seem to be coming forward, but we still don't really know what's going on. The whole question and debate. It was interesting. I was just at a briefing of the board of directors of the Institute of Noetic Sciences, and Steve Greer of CSETI and Jacques Vallée and I made presentations about all of this. And although Vallee and Greer and other people might have various interpretations of it. What's going on? We really don't know. We we do know one thing, and that is that we're dealing with dimensions beyond time and space. Yeah. And obviously, when we get into those realms, it's very hard for us to develop some kind of coherent philosophy or theory. That's what makes it so laughable for folks like Carl Sagan, God bless him, to assert that the UFO phenomenon are are is just hallucinations and abductions are hallucinations, and to just totally and summarily dismiss the the evidence from crop circles and from the anomalies on Mars and so forth.
 
 [00:30:37] Art Bell:  
 Why do you think he does that? Do you think he has a specific agenda?
@@ -312,7 +333,7 @@ Why do you think he does that? Do you think he has a specific agenda?
 I don't know, to be honest with you. I I taught with him at Cornell. We were both professors of astronomy at Cornell way back in 1968, and I worked very closely with him. But that's before my own worldview shifted. It was before I myself considered it okay to look at UFO phenomena and related phenomena. But I I can say one thing is that folks like Carl, there there is a very strong ethic within what's called the scientific community to stay inside the box. To in a peer pressure and funding, those are the two big variables that guide the research choices of scientists like like Sagan. I know because I was there. I did it myself for many years. I was in the mainstream, so I know how that works.
 
 [00:31:25] Art Bell:  
-So in other words, for fear for fear of losing some funding, you might not utter sentence or a word you might otherwise utter. Oh,
+So in other words, for fear for fear of losing some funding, you might not utter a sentence or a word you might otherwise utter. Oh,
 
 [00:31:34] Dr. Brian O'Leary:  
 That's right. That's right. In other words, when it comes to belief system, and boy, there's been some really good research done on this, and we're really right up against it. I just, of course, finished my tour and my new book, Miracle in the Void, and I went all over the country, figure eights, and doing whole life expos here and there, and doing radio and television, and I really got a sense that what we're dealing with here is that some, many, many people have such strong beliefs that they don't want to hear about this stuff.
@@ -348,7 +369,7 @@ Okay, that that I can address quite well because that's an area that I've been q
 Yes.
 
 [00:34:51] Dr. Brian O'Leary:  
-And there's also, of course, the McDaniel report. So what I want to do is kind of just fill you all in on on the status of research and so forth. Is that a number of years ago, Hoagland and others noticed that this very strange object that was photographed by the Viking orbiter in 1976 on the surface of Mars. This is an unmanned reconnaissance probe that was sent up then. took a picture of an object that looked like a large mesa that resembled a human face staring straight up into space. It's about a mile across and quite large, and looks very sphinx-like, almost with a headdress. And when the scientists first looked at that, and I know these people very well because I I was involved in the Mariner missions myself as as a scientist at JPL and so forth, that that these people, because the possibility that it might actually be an artifact, just was so totally alien to the world view of the scientists that were present. After a little nervous, self-conscious laughter, that looks like a face. They pronounced the object being nothing but a pile of rocks that just resembles a human face, just like sometimes you look up in the mountains around Greenland there and see faces in rocks. But as the sun changed changed its angle, Vince De Pietro, a researcher for Goddard Space Flight Center, and Greg Mullenar noticed that there was a second picture in another orbit that showed the face at a different sun angle, and it was still very face-like.
+And there's also, of course, the McDaniel report. So what I want to do is kind of just fill you all in on on the status of research and so forth. Is that a number of years ago, Hoagland and others noticed that this very strange object that was photographed by the Viking orbiter in 1976 on the surface of Mars. This is an unmanned reconnaissance probe that was sent up then. It took a picture of an object that looked like a large mesa that resembled a human face staring straight up into space. It's about a mile across and quite large, and looks very sphinx-like, almost with a headdress. And when the scientists first looked at that, and I know these people very well because I I was involved in the Mariner missions myself as as a scientist at JPL and so forth, that that these people, because the possibility that it might actually be an artifact, just was so totally alien to the world view of the scientists that were present. After a little nervous, self-conscious laughter, that looks like a face. They pronounced the object being nothing but a pile of rocks that just resembles a human face, just like sometimes you look up in the mountains around Greenland there and see faces in rocks. But as the sun changed changed its angle, Vince DiPietro, a researcher for Goddard Space Flight Center, and Greg Molenaar noticed that there was a second picture in another orbit that showed the face at a different sun angle, and it was still very face-like.
 
 [00:36:21] Art Bell:  
 Yes.
@@ -378,7 +399,7 @@ And of course, there have been allegations that perhaps NASA actually did get pi
 Richard C. Hoagland's work is based on something that he calls tetrahedral physics. Now, do examined that? Have you looked at that?
 
 [00:39:48] Dr. Brian O'Leary:  
-I haven't, to be honest with you. You know, each of these subjects could take a scientist months to do. So I have to make my choices, and it's very difficult to do so. I do know one thing is that Dick Hulman. I admire his work a lot. He's an excellent speaker, and I think he has a lot of very valid points to raise. However, sometimes arguments based on geometry or latitudes and that kind of thing, I think, need tighter criteria to pin it down. If you know what I mean. All
+I haven't, to be honest with you. You know, each of these subjects could take a scientist months to do. So I have to make my choices, and it's very difficult to do so. I do know one thing is that Dick Hoagland. I admire his work a lot. He's an excellent speaker, and I think he has a lot of very valid points to raise. However, sometimes arguments based on geometry or latitudes and that kind of thing, I think, need tighter criteria to pin it down. If you know what I mean. All
 
 [00:40:14] Art Bell:  
 Right. Well, then let's let us skip then quickly to the moon. He has said has photographs that he claims show shards and what he claims may even be old buildings or cities on the moon.
@@ -399,19 +420,19 @@ Shift the gears.
 Yes. Well, that's that's really been my love over the last three years. About three years ago, I I began to investigate this concept. I couldn't ignore it anymore. There were too many people reminding me of Nikola Tesla and various concepts, T. Henry Moray, and these other people in history that came up with devices that evidently produced more electricity than went into it.
 
 [00:41:35] Dr. Brian O'Leary:  
-And and of course, my initial reaction was like would be like any mainstream scientist. That smacks of perpetual motion. It makes no sense. That's bunk. And so I said, well, okay, I'm just going to spend some time at this. And so I first visited with Thomas Bearden, very talented researcher on these questions. And I began to find that 19th century physics, going into the 20th century, went in a kind of a strange direction because a lot of physicists had forgotten what was called a scalar term or a term in Maxwell's equations of electromagnetics. To to kind of bring this down to earth, basically I I think what's going on here, and this is according to the most recent theories of Harold Puthoff, Bernie Hays, and other people who have published some of these ideas in the peer-reviewed mainstream physics literature. So here we're talking about mainstream physics theories, not conjecture or or even metaphysics. And what Puthoff and others have come up with, and what what I've already come up with myself, virtually independently of that, as well as physicist and Apollo 14 astronaut Ed Mitchell and a number of other people. A number of us have been working on this question for a number of years, and we're all coming together, speaking the same language, and it's really good news. And basically, what it is, Art, is that the vacuum of space and all of time and space is flooded with an all-pervasive electromagnetic field called the zero-point field. And it's called the zero-point field because at absolute zero temperatures, when you think that all molecular motion and therefore all energy ceases to exist, the energy does in fact exist, but it is homogeneous and isotropic. It means it's the same everywhere and the same in all directions. And what that basically means is that it's virtually undetectable and untappable unless you start to do something like accelerate a charge, an electromagnetic charge within that time-space matrix. So to make a long story reasonably short, people have been coming up with devices ever since the time of Faraday in the 19th century that have magnets that are located on wheels that are spun up at a certain threshold RPM. And lo and behold, because of the acceleration in the circular motion of the magnets, they interact with the zero point field and create anomalous amounts of electricity. And these things have been observed in the laboratory for a number of years. But now the technology for rotating magnetic wheels, cold fusion devices, which many of us believe is a form of zero point energy, solid state devices, a number of electrostatic devices, Tesla coils, and so forth. What I discovered was that not only is the theory palatable, it's absolutely necessary. In other words, one has to hypothesize that this field does exist, and that these are the conditions for which you can tap that energy. And the energy is virtually unlimited. It basically, I think, another way of saying is that it comes from dimensions beyond time and space, and totally floods all of time and space. All right, Doctor. One cubic centimeter of it is enough to evaporate all the oceans on the Earth.
+And and of course, my initial reaction was like would be like any mainstream scientist. That smacks of perpetual motion. It makes no sense. That's bunk. And so I said, well, okay, I'm just going to spend some time at this. And so I first visited with Thomas Bearden, very talented researcher on these questions. And I began to find that 19th century physics, going into the 20th century, went in a kind of a strange direction because a lot of physicists had forgotten what was called a scalar term or a term in Maxwell's equations of electromagnetics. To to kind of bring this down to earth, basically I I think what's going on here, and this is according to the most recent theories of Harold Puthoff, Bernie Hays, and other people who have published some of these ideas in the peer-reviewed mainstream physics literature. So here we're talking about mainstream physics theories, not conjecture or or even metaphysics. And what Puthoff and others have come up with, and what what I've already come up with myself, virtually independently of that, as well as physicist and Apollo 14 astronaut Ed Mitchell and a number of other people. A number of us have been working on this question for a number of years, and we're all coming together, speaking the same language, and it's really good news. And basically, what it is, Art, is that the vacuum of space and all of time and space is flooded with an all-pervasive electromagnetic field called the zero-point field. And it's called the zero-point field because at absolute zero temperatures, when you think that all molecular motion and therefore all energy ceases to exist, the energy does in fact exist, but it is homogeneous and isotropic. It means it's the same everywhere and the same in all directions. And what that basically means is that it's virtually undetectable and untappable unless you start to do something like accelerate a charge, an electromagnetic charge within that time-space matrix. So to make a long story reasonably short, people have been coming up with devices ever since the time of Faraday in the 19th century that have magnets that are located on wheels that are spun up at a certain threshold RPM. And lo and behold, because of the acceleration in the circular motion of the magnets, they interact with the zero point field and create anomalous amounts of electricity. And these things have been observed in the laboratory for a number of years. But now the technology for rotating magnetic wheels, cold fusion devices, which many of us believe is a form of zero point energy, solid state devices, a number of electrostatic devices, Tesla coils, and so forth. What I discovered was that not only is the theory palatable, it's absolutely necessary. In other words, one has to hypothesize that this field does exist, and that these are the conditions for which you can tap that energy. And the energy is virtually unlimited. It basically, I think, another way of saying it is that it comes from dimensions beyond time and space, and totally floods all of time and space. All right, Doctor. One cubic centimeter of it is enough to evaporate all the oceans on the Earth.
 
 [00:44:46] Art Bell:  
 Doctor, is the second law of thermodynamics invalid?
 
 [00:44:52] Dr. Brian O'Leary:  
-Well, within the context, and again, we talk about boxes. If you talk about, remember now, the laws of thermodynamics are systems that are in quote equilibrium,
+Well, within the context, and again, we talk about boxes. If you talk about, remember now, the laws of thermodynamics are based on systems that are in quote equilibrium,
 
 [00:45:02] Art Bell:  
 Okay,
 
 [00:45:02] Dr. Brian O'Leary:  
-And non-equilibrium thermodynamics becomes very, very, a very sticky wicket for those that that want the universe to be simple, and people like Julia Prigogine, who won the Nobel Prize in Chemistry for chaos theory, his discovery of chaos theory, found that when systems are out of equilibrium, that there are conditions under which they can go through phase changes or enormous shifts in short amounts of time, and some of these ideas that Prigogine has come up with, John Archibald Wheeler, a Nobel laureate physicist, who also hypothesized the zero point energy field, because a lot of the concepts of quantum theory must the field. There is now an emerging consensus among those mainstream physicists who have chosen to look at the question that this field doesn't it doesn't exist, and as therefore, the underlying principle for a number of things like anti gravity propulsion, nonlinear, non Newtonian motions that you see in the UFO phenomenon, and a whole it just explains a whole host of different phenomena. But the good news about all of this is that is that it can also solve our energy crisis and stop the greenhouse effect.
+And non-equilibrium thermodynamics becomes very, very, a very sticky wicket for those that that want the universe to be simple, and people like Ilya Prigogine, who won the Nobel Prize in Chemistry for chaos theory, his discovery of chaos theory, found that when systems are out of equilibrium, that there are conditions under which they can go through phase changes or enormous shifts in short amounts of time, and some of these ideas that Prigogine has come up with, John Archibald Wheeler, a Nobel laureate physicist, who also hypothesized the zero point energy field, because a lot of the concepts of quantum theory must depend on the existence of the field. There is now an emerging consensus among those mainstream physicists who have chosen to look at the question that this field doesn't it doesn't exist, and as therefore, the underlying principle for a number of things like anti gravity propulsion, nonlinear, non Newtonian motions that you see in the UFO phenomenon, and a whole it just explains a whole host of different phenomena. But the good news about all of this is that is that it can also solve our energy crisis and stop the greenhouse effect.
 
 [00:46:18] Art Bell:  
 All right, stop there for just a moment. We'll be right back to you. My guest is Dr. Brian O'Leary. We're talking energy. We'll be right back to Maui, Hawaii, and Dr. O'Leary. Doctor, you're saying that some of that was pretty technical stuff, and
@@ -444,7 +465,7 @@ Well, it sure as hell isn't establishment stuff. So this,
 No, it isn't. In fact, I I find myself, if anything, and this is very sad, but very often ridiculed for what I consider very detailed photojournalistic work. But then again, we're talking. Yeah, you know, there's a great Bertrand Russell quote. I love this one. Is is that the the resistance to a new idea is is proportional to the square of its importance?
 
 [00:51:31] Dr. Brian O'Leary:  
-And so, for example, let's take the question of energy, and then we'll get back to the books in a moment. Yes, fine. But and the question of energy, we're talking about a two trillion dollar highly polluting energy infrastructure, mostly the burning of oil worldwide, we we know we only have 40 years of oil left. Twenty years ago, I was a more presidential candidate, Morris Udall's energy advisor and speechwriter for his presidential candidacy, and I also orchestrated hearings for for the Interior House Interior Committee and subcommittee on energy and the environment. And this was 20 years ago, 1975. And during that time, we had an energy crisis. We had a perception that we had to develop alternative energy sources. And at that time, I was unaware of the zero point energy or free energy. And it was only over the last three years that I did my in-depth research, which resulted in Miracle in the Void. So that that book is just out and it's doing very well. By the way, it's been praised by people like Whitley Strieber and Tom Bearden, Bruce DePalma, and a number of other very well. Dennis Weaver, the actor.
+And so, for example, let's take the question of energy, and then we'll get back to the books in a moment. Yes, fine. But and the question of energy, we're talking about a two trillion dollar highly polluting energy infrastructure, mostly due to the burning of oil worldwide, we we know we only have 40 years of oil left. Twenty years ago, I was a more presidential candidate, Morris Udall's energy advisor and speechwriter for his presidential candidacy, and I also orchestrated hearings for for the Interior House Interior Committee and subcommittee on energy and the environment. And this was 20 years ago, 1975. And during that time, we had an energy crisis. We had a perception that we had to develop alternative energy sources. And at that time, I was unaware of the zero point energy or free energy. And it was only over the last three years that I did my in-depth research, which resulted in Miracle in the Void. So that that book is just out and it's doing very well. By the way, it's been praised by people like Whitley Strieber and Tom Bearden, Bruce DePalma, and a number of other very well known- Dennis Weaver, the actor.
 
 [00:52:41] Art Bell:  
 Oh, here let me put in a plug. It says Whitley said, and I had him on here a couple of weeks ago. Whitley said, "I love this brilliantly conceived, wise and wonderful book." That's that's quite a wonderful quote from Whitley.
@@ -462,7 +483,7 @@ We all need to help one another through it.
 How do they get your book?
 
 [00:55:17] Dr. Brian O'Leary:  
-Okay, yeah. Let's get to the punchline here. Yes, you can get Miracle in the Void in the states for twenty-five dollars postpaid by calling eight hundred eight four two three eight, and I'll repeat that for you. That's 800-842-8338. And I'm also offering a special of my trilogy of books, which really describes the full gamut of my explorations over the last ten years, and that includes my books, *Exploring Inner and Outer Space*, *The Second Coming of Science*, and *Miracle in the Void*. And that can be obtained for fifty five dollars postpaid by calling the same eight hundred number. That is 800-842-8338.
+Okay, yeah. Let's get to the punchline here. Yes, you can get Miracle in the Void in the states for twenty-five dollars postpaid by calling 800-842-8338, and I'll repeat that for you. That's 800-842-8338. And I'm also offering a special of my trilogy of books, which really describes the full gamut of my explorations over the last ten years, and that includes my books, *Exploring Inner and Outer Space*, *The Second Coming of Science*, and *Miracle in the Void*. And that can be obtained for fifty five dollars postpaid by calling the same eight hundred number. That is 800-842-8338.
 
 [00:56:04] Art Bell:  
 Very good. All right, I've got a bunch of people that would like to ask you questions, so let's let's take a couple. First time caller line, you're on the air with Dr. O'Leary. Where are you calling from, please?
@@ -546,7 +567,7 @@ What that means, from my point of view, is you see, I looked at the ecological q
 Do you believe that?
 
 [01:02:07] Dr. Brian O'Leary:  
-If that were the case, then we're going to have to convert from a fossil fuel economy, energy economy worldwide. You know, we have tripled our oil consumption since 1975 when I worked with Mo Udall, and that's not good for the Earth. And I think most of us at some level realize that. So in a way, it forces the issue of economics, politics, and all sorts of things. It's like a Pandora's box, like the UFO question, and that's that's why I studied the two questions in my new book in parallel, because I I see the two are very related, not only in terms of technology, but in terms of the influence on a philosophically, economically, spiritually, and so forth.
+If that were the case, then we're going to have to convert from a fossil fuel economy, energy economy worldwide. You know, we have tripled our oil consumption since 1975 when I worked with Mo Udall, and that's not good for the Earth. And I think most of us at some level realize that. So in a way, it forces the issue of economics, politics, and all sorts of things. It's like a Pandora's box. It's like the UFO question, and that's that's why I studied the two questions in my new book in parallel, because I I see the two are very related, not only in terms of technology, but in terms of the influence on us philosophically, economically, spiritually, and so forth.
 
 [01:02:48] Art Bell:  
 All right, all right. Let's let's try to get one more in here. Wildcard line, you're on the air with Doctor O'Leary. Hi.
@@ -576,7 +597,7 @@ Well, that makes it more like a regulation than a law.
 Yeah, it's a regulation under a limited set of circumstances. It's a limiting case of reality, just like Newton's laws are a limiting case of reality. And so, yeah, it applies over a range of circumstances here in the Earth, but it doesn't hold the whole universe in its grip. And a number of Nobel laureates have pointed that out since the explication of that second law. So it's no big deal. It's just that we haven't been aware of this energy source primarily because it behaves the same in all directions and the same at all points. It's very similar to the problem of trying to weigh a beaker of water underneath the surface of the ocean. Oh,
 
 [01:05:09] Art Bell:  
-There's a good parallel. That's a very good parallel. Doctors, stand by. We're at the top of the hour. Relax. You've got about seven minutes. My guest is Doctor Brian O'Leary from an area near Greenland. This is Greenland.
+There's a good parallel. That's a very good parallel. Doctors, stand by. We're at the top of the hour. Relax. You've got about seven minutes. My guest is Doctor Brian O'Leary from an area near Dreamland. This is Dreamland.
 
 [01:05:25] Caller 2 (Bob):  
 Any numbers for so I can learn more about the capabilities?
@@ -645,10 +666,10 @@ By the way, do you have a a favorite of the two theories? These beings, assuming
 Well, I think it's both. I think it's both of the above. It seems like there's enough information that that is so, and I think that also interdimensionality is a concept which is getting more and more popular among even mainstream physicists who are positing that that is absolutely necessary to unify the known physical laws. But then put on top of that the phenomena of consciousness and psychokinesis and so forth, and then we really are coming up with a unified field theory that that makes sense. And so I think that that's part of what I'm very excited about is unifying all the sciences.
 
 [01:10:24] Art Bell:  
-All right, doctor. Here's a fact. Art, of course, this is why the feds raided and sanitized the home and lab of Tesla, he was probably 50 years ahead of everybody else in developing free energy. A thousand years ahead of where the government and energy companies wanted him to be. You agree, Doctor?
+All right, doctor. Here's the fax: "Art, of course, this is why the feds raided and sanitized the home and lab of Tesla, he was probably 50 years ahead of everybody else in developing free energy. A thousand years ahead of where the government and energy companies wanted him to be." You agree, Doctor?
 
 [01:10:42] Dr. Brian O'Leary:  
-Yeah. Well, yeah, yeah. The Tesla question was-I mean, the history of Tesla consumes many books. I'm not a Tesla scholar, so once again, I don't want to claim any special knowledge about this. But it's pretty obvious that Tesla was developing some technologies that were way out there, including free energy. And J.P. Morgan, who funded him, owned all the copper mines around. And at that point, Morgan was running ahead with Edison's grid system, which, ironically, was based on Tesla's or alternating current invention. So it's kind of a long story, a long history. But Tesla was was pretty suppressed, basically, and and that's what has happened to all the inventors since then.
+Yeah. Well, yeah, yeah. The Tesla question was-I mean, the history of Tesla consumes many books. I'm not a Tesla scholar, so once again, I don't want to claim any special knowledge about this. But it's pretty obvious that Tesla was developing some technologies that were way out there, including free energy. And J.P. Morgan, who funded him, owned all the copper mines around. And at that point, Morgan was running ahead with Edison's grid system, which, ironically, was based on Tesla's AC, or alternating current, invention. So it's kind of a long story, a long history. But Tesla was was pretty suppressed, basically, and and that's what has happened to all the inventors since then.
 
 [01:11:26] Art Bell:  
 All right, east of the Rockies, you're on the air with Doctor O'Leary. Hello. Hello. Yes, sir. Where are you?
@@ -699,16 +720,16 @@ Yeah, this is Fritz from Phoenix.
 Hi, Fritz.
 
 [01:14:10] Caller 5 (Fritz):  
-Doctor, do you recall back in September '89 there was a tremendous UFO landing in Voronezh, in Russia, back there in September, on a playground where the children saw the UFO land, and the evidence came out. Yeah,
+Doctor, do you recall back in September '89 there was a tremendous UFO landing in Voronezh, in Russia, back there in September, on a playground where the children saw the UFO land, and the entities came out. Yeah,
 
 [01:14:24] Dr. Brian O'Leary:  
 I read the news reports. I haven't done any detailed investigation of that incident.
 
 [01:14:29] Caller 5 (Fritz):  
-And of course, the the whole Eastern Bloc of UFO researchers went over there to check it out. And when the media asked the researchers how they can be so certain it was a UFO landing, the answer was, " Yes, we did it with biolocation. So biolocation-that's the Russian word for about viewing-and they were way ahead of our time.
+And of course, the the whole Eastern Bloc of UFO researchers went over there to check it out. And when the media asked the researchers how they can be so certain it was a UFO landing, the answer was, " Yes, we did it with biolocation. So biolocation-that's the Russian word for remote viewing-and they were way ahead of our time.
 
 [01:14:50] Dr. Brian O'Leary:  
-Yeah, that's that's a very good point, and I noticed that in the news clipping. And indeed, yes, the the Eastern Bloc countries have have been doing research on these kinds of things for a lot longer. On the other hand, there's so much leapfrogging going on in research in general in the areas of consciousness, not not only remote viewing, but but things like oh, the the power of prayer or of being able to being able to amplify mind over matter effects such as the Bob John discovered at Princeton to be much larger. There was a group called Bendrift that came up with some results that were very great. Let me in other words, the ultimate technology from all of this is being able to create our own material reality. Now, Doctor,
+Yeah, that's that's a very good point, and I noticed that in the news clipping. And indeed, yes, the the Eastern Bloc countries have have been doing research on these kinds of things for a lot longer. On the other hand, there's so much leapfrogging going on in research in general in the areas of consciousness, not not only remote viewing, but but things like oh, the the power of prayer or of being able to being able to amplify mind over matter effects such as the Bob Jahn discovered at Princeton to be much larger. There was a group called Bendrift that came up with some results that were very great. Let me in other words, the ultimate technology from all of this is being able to create our own material reality. Now, Doctor,
 
 [01:15:37] Art Bell:  
 Right?
@@ -780,7 +801,7 @@ Yes. Can you expand on the themes of what Neil Armstrong spoke about it a few ye
 I would. Well, we already asked about the comet, but with regard to Neil Armstrong, Doctor O'Leary, he has made so many statements that seem sort of halfway out on a limb. You know, there are things that we will discover that will boggle our mind, and he said these kinds of things at the White House from an astronaut who's been there. What do you make of Neil Armstrong?
 
 [01:19:13] Dr. Brian O'Leary:  
-I don't know. I didn't know Neil too well in the program, to be honest with you. And I, Art, and I, I did know Buzz Aldrin, and Buzz. You know, it's there's a question there. I, the only thing that I can say a number of us recently? And I want to give you some up-to-date news. It's more than just the quote from Armstrong, which I think is very related to this. And I did want to talk about this. It's really important. Is that a number of us have founded and formed what's called the Starlight Coalition, and also a congressional initiative? And the idea is to to bring forward those credible witnesses, whether they be astronauts, former military, or current military and intelligence people who have had UFO experiences or eyewitnessed events. And that what we would like to do is to urge the president. Well, we have done already to issue an executive order granting immunity against prosecution for violating secrecy oaths.
+I don't know. I didn't know Neil too well in the program, to be honest with you. And I, Art, and I, I did know Buzz Aldrin, and Buzz. You know, it's there's a question there. I, the only thing that I can say is that a number of us recently- And I want to give you some up-to-date news. It's more than just the quote from Armstrong, which I think is very related to this. And I did want to talk about this. It's really important. Is that a number of us have founded and formed what's called the Starlight Coalition, and also a congressional initiative? And the idea is to to bring forward those credible witnesses, whether they be astronauts, former military, or current military and intelligence people who have had UFO experiences or eyewitnessed events. And that what we would like to do is to urge the president. Well, we have done already to issue an executive order granting immunity against prosecution for violating secrecy oaths.
 
 [01:20:18] Art Bell:  
 Oh
@@ -795,19 +816,19 @@ Oh, is that ever a good idea? We're at the bottom of the hour, so hang tight. We
 A
 
 [01:21:44] Art Bell:  
-Little suspicious. It's Christmas time from Kus G M X. Remember, you get a signed copy of my book. Okay, we're just about there. We'll take care of the rest of the commercial message in right now. Right. Now back to Maui, Hawaii. I trust. And Doctor, are you there?
+Little suspicious. It's Christmas time from Kus G M X. Remember, you get a signed copy of my book. Okay, we're just about there. We'll take care of the rest of the commercial messaging right now. Right.
+
+[01:22:07] Art Bell:  
+Now back to Maui, Hawaii, I trust. And Doctor, are you there?
 
 [01:22:11] Dr. Brian O'Leary:  
-Yes, I am. All right. I'm glad to be back.
+Yes, I am, Art. I'm glad to be back.
 
 [01:22:14] Art Bell:  
-Yeah, I'm glad to. All right. I listen. Before we get back into where you were headed, you were in the Apollo program, so there had to have been times when you and Buzz Aldrin, or you and any other astronaut who did make it into space. Got sit down and have a few martinis or ten together. Did they ever?
+Yeah, I'm glad to be back, too. All right. I listen. Before we get back into where you were headed, you were in the Apollo program, so there had to have been times when you and Buzz Aldrin, or you and any other astronaut who did make it into space. Got to sit down and have a few martinis or ten together. Did they ever?
 
-[01:22:36] Unknown Speaker 4:  
-Well,
-
-[01:22:37] Dr. Brian O'Leary:  
-One of them happened to me. I wish it had, of course. And but in a way, maybe it's good because it means I'm being just totally honest. That there really is nothing that I know that they told me. And I did. It's interesting because you know I mentioned just before the break that this group called the Starlight Coalition, which was convened by Lawrence Rockefeller and Stephen Greer,
+[01:22:36] Dr. Brian O'Leary:  
+Well, that didn't happen to me. I wish it had, of course. And but in a way, maybe it's good because it means I'm being just totally honest. That there really is nothing that I know that they told me. And I did. It's interesting because you know I mentioned just before the break that this group called the Starlight Coalition, which was convened by Lawrence Rockefeller and Stephen Greer,
 
 [01:22:59] Art Bell:  
 Apollo
@@ -822,16 +843,16 @@ Yes.
 And so far, I have ten out of ten very stern no answers. Well, that's not unexpected, and it doesn't mean that. My guess, I'll give you a guess, is that some people probably saw something and some didn't, and the ones that didn't weren't debriefed and they're still probably in denial as scientists, as most scientists are, about the whole UFO phenomenon because of cultural things. That it's culturally we're so diversified. It's really amazing.
 
 [01:23:45] Art Bell:  
-All right, here's here's one from Los Angeles and the same from San Francisco. They're both the same. Larry listening to Casavola in San Francisco and Tom from L. A. Wants to know. All right, please quit pussy footing around. There are two obvious questions I'd like answered about this free energy thing, and I'm willing to buy the books to find out. One, where can I get the blueprints for one of these things? Two, where can I see one working?
+All right, here's here's one from Los Angeles and the same from San Francisco. They're both the same. Larry listening to KSFO in San Francisco and Tom from L. A. wants to know: "Art, please quit pussyfooting around. There are two obvious questions I'd like answered about this free energy thing, and I'm willing to buy the books to find out. One, where can I get the blueprints for one of these things? Two, where can I see one working?"
 
 [01:24:13] Dr. Brian O'Leary:  
-Okay. Well, yeah, the book does give several names of several organizations that are that are are taking care of these things. I can give you a number. It's in Colorado. It's called the International Association for New Science, and we're planning a symposium April 27th to 29th. All right.
+Okay. Well, yeah, the book does give several names of several organizations that are that are are taking care of these things. I can give you a number. It's in Colorado. It's called the International Association for New Science, and we're planning a symposium April 27th to 29th.
 
 [01:24:34] Art Bell:  
-Can you
+All right, can you actually-
 
 [01:24:34] Dr. Brian O'Leary:  
-Actually have some actual devices demonstrated and people coming to present their results.
+We'll have some actual devices demonstrated and people coming to present their results.
 
 [01:24:40] Art Bell:  
 All right. What is that number, please?
@@ -843,7 +864,13 @@ It's area code nine seven zero seven three one,
 Three seven three one, and that's that's where you can see them actually demonstrated.
 
 [01:24:53] Dr. Brian O'Leary:  
-Well, it's an organization called the International Association for New Science. It's an organization that I co-founded, and it's out of Fort Collins, Colorado, and we will be hosting this meeting in Denver, April twenty seventh to twenty ninth. Okay, and that that would be a great meeting to come to. And the other thing is to just yes, buy my books because they give you all the information you need to go to the resources that you need to get into this field more in depth. All right, and the number to buy your book again is one eight hundred. Yes, 1-800-842-8338, and I'll say that again is 1-800-842-8338. Miracle in the Void is is the the latest of my New Science trilogy, and that's available for twenty five dollars postpaid if you call that number, and you'll get it by Christmas. Or the whole trilogy of books, my New Science trilogy, which includes my other books, Exploring Inner and Outer Space, The Second Coming of Science, and Miracle in the Void, which is really a compilation of ten years of personal odyssey and photojournalistic and scientific journeys in layman's language to all of these realms of UFOdom and base on Mars and crop circles and.
+Well, it's an organization called the International Association for New Science. It's an organization that I co-founded, and it's out of Fort Collins, Colorado, and we will be hosting this meeting in Denver, April twenty seventh to twenty ninth. Okay, and that that would be a great meeting to come to. And the other thing is to just yes, buy my books because they give you all the information you need to go to the resources that you need to get into this field more in depth.
+
+[01:25:23] Art Bell:  
+All right, and the number to buy your book again is 1-800-
+
+[01:25:27] Dr. Brian O'Leary:  
+Yes, 1-800-842-8338, and I'll say that again is 1-800-842-8338. Miracle in the Void is is the the latest of my New Science trilogy, and that's available for twenty five dollars postpaid if you call that number, and you'll get it by Christmas. Or the whole trilogy of books, my New Science trilogy, which includes my other books, Exploring Inner and Outer Space, The Second Coming of Science, and Miracle in the Void, which is really a compilation of ten years of personal odyssey and photojournalistic and scientific journeys in layman's language to all of these realms of UFOdom and face on Mars and crop circles and-
 
 [01:26:14] Art Bell:  
 I'm curious about
@@ -885,19 +912,19 @@ Will these devices be encumbered by patents, or will it be possible since they'v
 Good question.
 
 [01:27:46] Caller 8 (Doug):  
-Will they be in comfort?
+Will they be encumbered?
 
 [01:27:48] Dr. Brian O'Leary:  
 Protected by the patent system, but unfortunately, the patent system has been very biased against these kinds of developments in this country. So it's been extremely difficult to successfully consummate a patent in this field in this country and and not run the risk of either having your device confiscated by the Department of Defense, such as what happened with Adam Trombley, or or or to have your the patent law make it such that a big boy could buy you out, make a minor modification, and then run with the money. Sure. That's part of what's happening here. Is that there's a lot of greed and competitiveness, and and that's bottling up the system. It's like there's a big log jam here. All right. bringing forward free energy, whereas Japan is moving right ahead with it.
 
 [01:28:33] Art Bell:  
-You know, that's a good and bad answer. West of the Rockies, you're on the air with Doctor O'Leary. Hello. Yes, Doctor, calling from Vancouver, Washington.
+You know, that's a good and bad answer. West of the Rockies, you're on the air with Doctor O'Leary. Hello.
 
-[01:28:41] Caller 9:  
-Hi. Good evening. I just wanted to know whether this free energy is the same type of energy that was talked about as a universal chi energy from the Chinese philosophers.
+[01:28:38] Caller 9:  
+Yes, Doctor. Calling from Vancouver, Washington. Hi. Good evening. I just wanted to know whether this free energy is the same type of energy that was talked about as a universal chi energy from the Chinese philosophers.
 
 [01:28:56] Dr. Brian O'Leary:  
-I believe it is, and that's an excellent question because I work with chi or ki. The Aikido, the Japanese call it ki. Aikido is a wonderful technique to learn how to do things like bend metal, bend spoons, and that sort of thing. And I even teach that in workshops. And yes, I believe. It's a great question because, in a way, that's that's the lead-in between free energy and consciousness. Because free energy or zero-point energy, I think what's happening is that our human bodies can interact with the zero-point field to produce what we call life energy or ki energy, and and of course that's been directly measured in the laboratory and as well established not only in the Chinese and Japanese traditions, but it's actually a provable scientific psychokinetic reality.
+I believe it is, and that's an excellent question because I work with chi or ki. The Aikido, the Japanese call it ki. Aikido is a wonderful technique to learn how to do things like bend metal, bend spoons, and that sort of thing. And I even teach that in workshops. And yes, I believe. It's a great question because, in a way, that's that's the lead-in between free energy and consciousness. Because free energy or zero-point energy, I think what's happening is that our human bodies can interact with the zero-point field to produce what we call life energy or ki energy, and and of course that's been directly measured in the laboratory and it's well established not only in the Chinese and Japanese traditions, but it's actually a provable scientific psychokinetic reality.
 
 [01:29:43] Art Bell:  
 All right, east of the Rockies, you're on the air with Doctor O'Leary. Where are you calling from, please?
@@ -969,7 +996,7 @@ I'm calling from Joshua Tree.
 Joshua Tree. All right. In California, nanotechnology is does that have application to the free energy? It might.
 
 [01:33:35] Dr. Brian O'Leary:  
-I don't. I'm somewhat familiar with Eric Rexler's work, and I respect him as a colleague and a person that I had worked with in the past, who has proposed nanotechnology. I think that that's just another way of saying that these are technologies based on very minuscule scales. And indeed, free energy has to do with interactions with this zero point field, which is really the what the 19th century physicists call the ether, or that which precedes the manifestation of matter and energy. And there have been a lot of words used for this. Nanotechnology, I'm sure, would come into play with this, just like quantum theory. Quantum physics now, I think, is going to be useful in pointing out that yes, not only is the zero point field real, but that quantum theory itself and some of the paradoxes within it can be reconciled. And you ask an excellent question, and that's worth researching.
+I don't. I'm somewhat familiar with Eric Drexler's work, and I respect him as a colleague and a person that I had worked with in the past, who has proposed nanotechnology. I think that that's just another way of saying that these are technologies based on very minuscule scales. And indeed, free energy has to do with interactions with this zero point field, which is really the what the 19th century physicists call the ether, or that which precedes the manifestation of matter and energy. And there have been a lot of words used for this. Nanotechnology, I'm sure, would come into play with this, just like quantum theory. Quantum physics now, I think, is going to be useful in pointing out that yes, not only is the zero point field real, but that quantum theory itself and some of the paradoxes within it can be reconciled. And you ask an excellent question, and that's worth researching.
 
 [01:34:33] Art Bell:  
 All right, west of the Rockies. Without much time, you're on the air with Doctor O'Leary. Where are you calling from, please?
@@ -1029,4 +1056,4 @@ Well, thank you, Jack.
 No problem.
 
 [01:36:14] Art Bell:  
-All right, Jack. I guess that's it. Just a compliment. Very nice, Doctor. We are way out of time. I'm going to give the number to get your your book, your latest book, of course, Miracle in the Void, and your other materials. One eight hundred. Thank you, and good night, Doctor. That's Doctor Brian O'Leary, astronaut scientist with a very long academic set of credentials. And all I can say to Lone Eagle is, you should be ashamed of yourself, Lone Eagle. After hearing all of this, I did not hear a lot of establishment there, and I just don't know how Lone Eagle did. That refers to an earlier fact. My my book, *The Art of Talk*, is available.
+All right, Jack. I guess that's it. Just a compliment. Very nice, Doctor. We are way out of time. I'm going to give the number to get your your book, your latest book, of course, Miracle in the Void, and your other materials. One eight hundred. Thank you, and good night, Doctor. That's Doctor Brian O'Leary, astronaut scientist with a very long academic set of credentials. And all I can say to Lone Eagle is, you should be ashamed of yourself, Lone Eagle. After hearing all of this, I did not hear a lot of establishment there, and I just don't know how Lone Eagle did. That refers to an earlier fax. My my book, *The Art of Talk*, is available.
