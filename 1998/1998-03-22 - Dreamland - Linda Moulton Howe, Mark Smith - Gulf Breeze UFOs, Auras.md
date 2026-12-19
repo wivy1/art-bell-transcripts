@@ -473,7 +473,7 @@ And you just you touch the photographic plate. They zap you with I think it's 37
 Sure.
 
 [00:38:52] Mark Smith:  
-And they measure the energy field around the in this case the tips of your fingers, and then they change the plate. They need to take my hand out of the machine. They said, "Okay, now do your breathing exercise, your meditative breathing exercise." I did 30 seconds worth of deep breathing and had the test redone immediately, and it's like triple the size of light emanations, perfect halos around the tips of the fingers,
+And they measure the energy field around the in this case the tips of your fingers, and then they change the plate. They didn't even take my hand out of the machine. They said, "Okay, now do your breathing exercise, your meditative breathing exercise." I did 30 seconds worth of deep breathing and had the test redone immediately, and it's like triple the size of light emanations, perfect halos around the tips of the fingers,
 
 [00:39:22] Art Bell:  
 Which you would interpret as greater spiritual radiation,

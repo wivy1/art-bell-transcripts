@@ -1042,7 +1042,19 @@ Good morning, everybody. Pass the word. There has been a major archaeological fi
 No, no, we won't.
 
 [01:54:42] Art Bell:  
-You've got to get close to- It's impossible. Obviously, they wouldn't last a month. Yeah. All right. So then, one question, my question, and I'm sure many's many questions would come of a similar nature, and that is, how do you then continue to investigate, authenticate, and date this find?
+You've got to get close to the phone.
+
+[01:54:44] Robert Ghost Wolf:  
+It's impossible.
+
+[01:54:46] Art Bell:  
+Obviously.
+
+[01:54:47] Robert Ghost Wolf:  
+They wouldn't last a month.
+
+[01:54:49] Art Bell:  
+Yeah. All right. So then, one question, my question, and I'm sure many's many questions would come of a similar nature, and that is, how do you then continue to investigate, authenticate, and date this find?
 
 [01:55:06] Robert Ghost Wolf:  
 We have to go back, and we have to collect more samples and everything else that goes along with that, and then authenticating the age. We also have to go back and continue to find the other formations that are not yet disclosed.

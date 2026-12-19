@@ -338,7 +338,7 @@ New images, yes. And again, Tom does not have to comment, but he can look and en
 Dr. Van Flandern, the first night we had the raw images of the face on Mars. What were your thoughts then? A week ago, when we had those first blurry non-images,
 
 [01:02:59] Tom Van Flandern:  
-Thoughts were disappointment in the quality of the images. I did not appreciate how raw images meant. Yes.
+My very first thoughts were disappointment in the quality of the images. I did not appreciate how raw images meant. Yes.
 
 [01:03:19] Richard C. Hoagland:  
 And now, forty-two shades of gray is pretty raw.
