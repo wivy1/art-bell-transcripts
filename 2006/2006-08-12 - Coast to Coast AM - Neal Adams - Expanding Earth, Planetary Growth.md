@@ -287,7 +287,7 @@ I guess you know I mean you're telling me it happened, but in this day and age, 
 Yeah. Well, you know what? It was actually it was a couple weeks before the Super Bowl, and I did turn it over to Homeland Security, and I actually drove to the precinct and actually got one of the detectives to actually drive over the vehicle because they agreed that something was going on. And the police got there. They said, "Yeah, you know what? You're right. Something is fishy about it, but we have, you know, we can't, you know, find anything on the plate." And I said, "Well, of course, because it's a rented car." So they just left it as it was. Nothing happened.
 
 [00:39:57] Art Bell:  
-Why? That's pretty weird stuff, buddy.
+Boy, that's pretty weird stuff, buddy.
 
 [00:40:01] Caller 7 (TJ):  
 Yeah.
@@ -1182,10 +1182,16 @@ Yes, I do. I picked up the phone when I heard him - heard you referring about th
 Well, considering that Venus is about the size of the Earth, to describe it as a comet is probably not very good, and since its orbit seems to be a fixed orbit, I probably would kind of negate that too. So, I guess scientifically, you'd kind of have to say that's a little difficult to swallow.
 
 [02:38:03] Art Bell:  
-Okay, first-time caller line. Not a lot of time, but you're on the air with Neal Adams. Hi. Hello there. First-time caller line.
+Okay, first-time caller line. Not a lot of time, but you're on the air with Neal Adams.
+
+[02:38:07] Caller 16:  
+Hi.
+
+[02:38:09] Art Bell:  
+Hello there. First-time caller line.
 
 [02:38:12] Caller 16:  
-I'm sorry.
+Can you hear me? I'm sorry.
 
 [02:38:12] Art Bell:  
 Yes, I hear you.
