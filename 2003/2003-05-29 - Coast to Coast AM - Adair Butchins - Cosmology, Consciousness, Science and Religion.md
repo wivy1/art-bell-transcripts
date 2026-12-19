@@ -1742,8 +1742,11 @@ That's, yeah. This is one of those things you just wouldn't believe unless you s
 [02:44:43] Caller 11 (Steve):  
 Yeah, I do. I would just like to observe that this continual denial of the creative force, or even though we admit there is this possibility of it in the design, if the universe is expanding and our guest knows this. Then why is that not considered change? And why the assumption that the creator isn't making that change?
 
-[02:45:10] Art Bell:  
-That's question number one. Well, that's a really good one. Actually, it's the only one we'll have time for. Adair.
+[02:45:10] Caller 11 (Steve):  
+That's question number one.
+
+[02:45:11] Art Bell:  
+Well, that's a really good one. Actually, it's the only one we'll have time for. Adair?
 
 [02:45:17] Adair Butchins:  
 Well, one can assume that if a creator a god exists that he is causing the universe to expand and eventually we'll all end up in the heat death. What is normally thought of as a creator is that he is eventually going to cause complete change of universe and we're going to get a judgment day and the resurrection of the dead, and that would be an arbitrary change of the universe.
