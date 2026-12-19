@@ -153,7 +153,7 @@ Gerald, why isn't that already happening? Why isn't that happening concurrent wi
 And this is what we're saying. Now it's going to start happening. Now, when these stores become more empty, you're going to see the real collapse start to come. We believe in around February. It's really going to be felt because there's going to be a big upsurge of hope with the inauguration coming up, and then the hard numbers and the cold winter set in. We believe that that's the date that we're putting on when the collapse becomes recognizable. There's going to be office parks empty. There's going to be office buildings empty, and there's going to be huge sections of malls empty. That also takes a terrible psychological effect when you go into a building to work and your coworkers are no longer there, and there are empty floors above and below you.
 
 [00:20:09] Art Bell:  
-Okay. All right, Gerald. Hold it right there. That sounds like the Big D. It sounds like you're talking about the Big D, and that's exactly what we'll ask when we get back from the High Desert, which is kind of white at the moment, melting but still white. I'm Art Bell.
+Okay. All right, Gerald. Hold it right there. That sounds like the Big D. It sounds like you're talking about the Big D, and that's exactly what we'll ask when we get back. From the High Desert, which is kind of white at the moment, melting but still white. I'm Art Bell.
 
 Credit default swaps are insurance-like contracts. They promise to cover losses on certain securities in the event of a default. They typically apply to municipal bonds, corporate debt, and mortgage securities, and are sold by banks, hedge funds, and others. The buyer, now listen, because this is what's got us in trouble. The buyer of the credit default insurance pays premiums over a period of time in return for peace of mind, knowing that losses will be covered should a default occur, it's supposed to work very much like someone taking out home insurance to protect against losses from fire and theft.
 
@@ -1096,7 +1096,7 @@ I would imagine if you're due one, you'll get one. But are you asking about a fu
 No.
 
 [02:13:30] Art Bell:  
-You just worried that they've stimulated the various too large to fail companies so much that they're not going to have enough money to send us for our tax income tax refund? Is that it?
+Are you just worried that they've stimulated the various too large to fail companies so much that they're not going to have enough money to send us for our tax income tax refund? Is that it?
 
 [02:13:42] Caller 3 (Jason):  
 That's it, right there.
