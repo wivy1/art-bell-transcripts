@@ -1772,7 +1772,7 @@ Sorry. Go ahead.
 And you had the first question. I'm sorry, what the first question was?
 
 [02:43:17] Caller 15:  
-The first question was, are you catching a whole lot of static from the oil industry regarding how efficient these vehicles?
+The first question was, are you catching a whole lot of static from the oil industry regarding how efficient these vehicles are being?
 
 [02:43:24] Paul Moller:  
 Well, I think that you know anything that increases our freedom is going to be utilized even more than perhaps in the past we've utilized it. So, while it may be fuel efficient, I think that the oil industry probably is going. Maybe they'll be threatened by the fact that we can run on alcohol, for example. But from the point of view of fuel consumption, generally, you know, every year we use more fuel because people want more freedom. They want to go further. They want to go faster, and this is going to allow them to do that
