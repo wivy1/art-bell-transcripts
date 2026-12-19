@@ -10,7 +10,7 @@ Welcome to Dreamland, a program dedicated to an examination of areas in the huma
 [00:00:34] Art Bell:  
 Sunday evening, and once again, Dreamland. Good evening, everybody. I'm Art Bell from the High Desert. And boy, do we have a program planned for you this evening. All kinds of interesting things, beginning with a Linda Moulton Howe report, which was taped at our affiliate, which we want to give, certainly want to give credit for, in Roswell, New Mexico. We will do that. We will also speak briefly with Peter Davenport, who is the director of the National UFO Reporting Center up in Seattle. And I'll tell you what, there have been a lot of sightings. We are in a definite flurry, right in the middle of it, right now.
 
-First thing I'd like to do though is to welcome a whole bevy of new radio stations to the Dreamland program, and they are as follows: WQBE AM in Charleston, West Virginia. Welcome to the network. Great to have you with us. I think you're going to enjoy Dreamland. It is a very different kind of program, as you're about to find out. WMFD AM in Wilmington, North Carolina. Welcome to Dreamland. They are 630 on the dial in Wilmington. KTIX AM in Pendleton, Oregon. Welcome to the network. Let's see, they're 1240 on the dial. WARD AM in Pittston, Pennsylvania. That's WARD in Pittston, Pennsylvania, and they're 1550 on the dial. Welcome. WINI. That be Winnie, WINI AM in Murfreesboro, Illinois. Interesting, we've got a Murfreesboro, Tennessee, and a Murfreesboro, Illinois, now. Two Murfreesboros. What are the odds of that? They're 1420 on the dial. Welcome. I think you're going to enjoy it. This seems like a lot. I know it is. This program is growing very quickly. WLMA AM in Greenwood, South Carolina. Welcome to Dreamland. For now, a total of one hundred and twenty-five affiliates on Dreamland. Minus, of course, takes away by its nightly exhibition of boredom. Where that preempts us, and so in just a moment, that was quite a bit, wasn't it? Linda Moulton Howe.
+First thing I'd like to do though is to welcome a whole bevy of new radio stations to the Dreamland program, and they are as follows: WQBE AM in Charleston, West Virginia. Welcome to the network. Great to have you with us. I think you're going to enjoy Dreamland. It is a very different kind of program, as you're about to find out. WMFD AM in Wilmington, North Carolina. Welcome to Dreamland. They are 630 on the dial in Wilmington. KTIX AM in Pendleton, Oregon. Welcome to the network. Let's see, they're 1240 on the dial. WARD AM in Pittston, Pennsylvania. That's WARD in Pittston, Pennsylvania, and they're 1550 on the dial. Welcome. WINI. That be Winnie, WINI AM in Murfreesboro, Illinois. Interesting, we've got a Murfreesboro, Tennessee, and a Murfreesboro, Illinois, now. Two Murfreesboros. What are the odds of that? They're 1420 on the dial. Welcome. I think you're going to enjoy it. This seems like a lot. I know it is. This program is growing very quickly. WLMA AM in Greenwood, South Carolina. Welcome to Dreamland. For now, a total of one hundred and twenty-five affiliates on Dreamland. Minus, of course, whatever baseball takes away by its nightly exhibition of boredom. Where that preempts us, and so in just a moment, that was quite a bit, wasn't it? Linda Moulton Howe.
 
 We all know that information is important. Information really is what it's all about. And for those of you who like to look over the edge, we've got something very, very special. It's called UFO Facts World Report, and it is a hot monthly newsletter packed with just the kind of information I know a lot of you are looking for: the latest hard-hitting data on UFO sightings, encounters, abductions, and more. Taking information from all around the country and the world, UFO Facts newsletters put together by a staff of professional journalists and sent to you every month, so you get the latest developments in this timely and elusive (that's for sure) subject. For an introductory price of just $19.95 a year, you'll have access to all this information. UFO Facts plugs you into the best thinkers, the best analysts on the subject. Find out what's happening from government cover-ups to the nuts and bolts of encounters and abductions. Call 1-800-890-9830. That's 1-800-830-9830. Operators are waiting to take your credit card order twenty-four hours a day, or send your check for nineteen ninety-five to Box 2757, Anaheim, California 92814. The publisher, as a matter of fact, guarantees you'll love UFO facts, or you get your money back. 1-800-830-9830. 
 
@@ -30,11 +30,11 @@ I'm glad to be on again, Linda.
 Well, what is the latest on New Mexico Congressman Steven Schiff's request for the Government Accounting Office to investigate the Roswell crash and make a report?
 
 [00:06:38] Stanton Friedman (recording):  
-Well, rumors for weeks were that yesterday we would get the GAO report finally. Thank goodness was the thought. You know, a year and a half.
+Well, the rumors for weeks were that yesterday we would get the GAO report finally. Thank goodness was the thought. You know, a year and a half.
 
 Now, my inside sources tell me it probably won't be ready until August. What's going to be in it? I don't know. Nobody else seems to know. We do know that Congressman Schiff gave specific instructions to the GAO not long ago as to what things they must cover. So whether it's going to be a little report, a big report, whether it's going to have anything useful that they might have found, I do know that the GAO stirred up a lot of government agencies about going through old records.
 
-And I know that, for example, out of the blue, I get a letter from the Army Counterintelligence, the Army Freedom of Information Act office, requesting I had made several years ago for counterintelligence corps stuff on UFOs, where I was told they had nothing. Out of the blue, oh, we did another search years later, and we found all this stuff here. You can have copies free. Nothing terribly exciting.
+And I know that, for example, out of the blue, I get a letter from the Army Counterintelligence, the Army Freedom of Information Act office, requests that I had made several years ago for counterintelligence corps stuff on UFOs, where I was told they had nothing. Out of the blue, oh, we did another search years later, and we found all this stuff here. You can have copies free. Nothing terribly exciting.
 
 [00:07:36] Linda Moulton Howe (recording):  
 But all about flying discs?
@@ -78,7 +78,7 @@ No, just before that. Just after the release of last fall's Air Force thing.
 About Project Mogul being the answer to what was first reported as the crash of a flying saucer.
 
 [00:11:07] Stanton Friedman (recording):  
-Yeah, and the Mogul explanation doesn't hold up, and people who look at the cases know that it doesn't hold up. Now, one hope and the kind of thing that could happen as a result of this festival, down here, is that new witnesses will finally come forward. Hearing that so many other people are talking, why shouldn't they? One of the things that worries me, of course, is that could mean that new phony witnesses come forward. Just as the police have people who only confess the crimes, so how to sort this out when you don't have a budget becomes very difficult.
+Yeah, and the Mogul explanation doesn't hold up, and people who look at the cases know that it doesn't hold up. Now, one hope, and it's the kind of thing that could happen as a result of this festival, down here, is that new witnesses will finally come forward. Hearing that so many other people are talking, why shouldn't they? One of the things that worries me, of course, is that could mean that new phony witnesses come forward. Just as the police have people who only confess the crimes, so how to sort this out when you don't have a budget becomes very difficult.
 
 [00:11:38] Linda Moulton Howe (recording):  
 And if the government is perpetuating yet a second lie over the first lie, it raises an even bigger question: Why, fifty years later, would the government still have a policy of silence on something that would seem so fundamental to a democracy, which would be sharing at least information about contact with something other than humans?
@@ -125,7 +125,7 @@ Absolutely.
 [00:16:24] Peter Davenport:  
 They're both going to be in Seattle next weekend for the annual MUFON (Mutual UFO Network) International Symposium. I'm looking forward to seeing them both here. Our listeners might want to have something to write with nearby because I'm going to be giving that number out where they can call to make reservations if they'd like to come and join us in Seattle. It's going to be a most exciting program up here.
 
-But one comment I wanted to make about what Stan Friedman and Linda were just saying is, you know, our president could stop all of this debate very easily if he were simply to make a statement, preferably in writing, to the effect that anybody who works for the United States government who knows anything about UFOs is free to speak, and moreover, should speak on this subject. I think it's high time, and it seems appropriate to be making this point on a holiday that is supposed to celebrate the preeminence of the American people over their government and their public servants. It seems appropriate at that time to be appealing to our government. In fact, more than appealing, insisting that they come clean on the subject of UFOs over America.
+But one comment I wanted to make about what Stan Friedman and Linda were just saying is, you know, our president could stop all of this debate very easily if he were simply to make a statement, preferably in writing, to the effect that anybody who works for the United States government who knows anything about UFOs is free to speak, and moreover, should speak on this subject. I think it's high time, and it seems appropriate to be making this point on a holiday that is supposed to celebrate the preeminence of the American people over their government and their public servants. It seems appropriate at that time to be appealing to our government. In fact, more than appealing, insisting that they come clean on this subject of UFOs over America.
 
 [00:17:44] Art Bell:  
 Well, you're in the hot spot. I mean, you get all the reports, so you, you tell me, is this real? Is this some mass hypnotic problem people are having? Is it? What is your honest assessment after getting all these reports?
@@ -157,7 +157,7 @@ Quit the talking and start talking. Call now and get in on the conversation on T
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:21:08] Art Bell:  
-Certainly is now back to the director of the National UFO Reporting Center in Seattle, Peter Davenport. And Peter, I've just got a quick fax here. "Art, just wanted to get this in before you bring Mr. Davenport on from Seattle. Unusual flurries of UFO activity, such as is being reported in Seattle, is often, but not always, connected with impending Earth change activity. Is he aware of any seismic activity around Mount Rainier?"
+It certainly is. Now, back to the director of the National UFO Reporting Center in Seattle, Peter Davenport. And Peter, I've just got a quick fax here. "Art, just wanted to get this in before you bring Mr. Davenport on from Seattle. Unusual flurries of UFO activity, such as is being reported in Seattle, is often, but not always, connected with impending Earth change activity. Is he aware of any seismic activity around Mount Rainier?"
 
 [00:21:40] Peter Davenport:  
 There's been a lot of discussion in the local press about a bulge that appears to be growing on, I think it's on the northwest side of Mount Rainier, but we're out of my field. I don't know a thing about volcanoes. I don't know a thing about earthquakes.
@@ -166,7 +166,7 @@ There's been a lot of discussion in the local press about a bulge that appears t
 All right, well, that's, that's close enough. We've got a small amount of time, so if you would, the story about the police-I heard that before, and it's fascinating. Tell it.
 
 [00:22:02] Peter Davenport:  
-It is fascinating. [unclear: It will spindlingly report.] Thirteen nights ago, we got a report from a young gentleman in southwest Iowa. He recounted to me about a five-hour period on the preceding night when he and another gentleman were pursuing some strange ship, strange lights in the sky in southwestern Iowa. Well, it was only one report, so you mentally put a double asterisk by it and hope that somebody else calls to confirm it. Well, my wishes were fulfilled. 
+It is fascinating. [unclear: It will spindlingly report.] Thirteen nights ago, we got a report from a young gentleman in southwest Iowa. He recounted to me about a five-hour period on the preceding night when he and another gentleman were pursuing some strange ships, strange lights in the sky in southwestern Iowa. Well, it was only one report, so you mentally put a double asterisk by it and hope that somebody else calls to confirm it. Well, my wishes were fulfilled. 
 
 The next morning, Wednesday, the 21st of June, I got a call from the Cameron, Missouri Police Department. Very nice young police officer called to report a cluster of events that they had experienced and recorded out there. They had an emergency dispatch team, an ambulance, a fire truck, and some police and highway patrolmen have something go right over them. Apparently, the object was seen from many points in the state of Missouri. They, to cut to the chase, they spent two hours on foot looking for the debris from what they concluded must have been some kind of crash, some kind of airliner that had hit the ground.
 
@@ -197,16 +197,16 @@ Huh.
 So the the phenomenon is very bizarre. It's very difficult to describe. Four months of calls and just the few minutes we have here.
 
 [00:24:16] Art Bell:  
-All right. You had a couple of reports. Do you want to go and try and air one of those?
+All right. You had a couple of reports. Do you want to go ahead and try and air one of those?
 
 [00:24:20] Peter Davenport:  
-Let me play just a brief report we took on the fifteenth of March this year. This comes from a retired senior airline pilot who saw something very close to the nation's capital, and is very interesting. Here we go. About forty seconds worth of report.
+Let me play just a brief report we took on the fifteenth of March this year. This comes from a retired senior airline pilot who saw something very close to the nation's capital, and it's very interesting. Here we go. About forty seconds worth of report.
 
 [00:24:36] Art Bell:  
 All right. Now from Peter Davenport.
 
 [00:24:38] Unknown Speaker 2 (recording):  
-This was at 11:27. Uh huh. And we were heading approximately two hundred fifty degrees on. were heading westbound on Route 123, approaching Chain Bridge Road in McLean, Virginia. Uh huh. And we saw this real bright object. We first noticed it about 35 degrees above the horizon. Okay. And it went all the way to the horizon. Mm hmm. It was white, and it looked like to us it had like a little grainy tint.
+This was at 11:27. Uh huh. And we were heading approximately two hundred fifty degrees on- we were heading westbound on Route 123, approaching Chain Bridge Road in McLean, Virginia. Uh huh. And we saw this real bright object. We first noticed it about 35 degrees above the horizon. Okay. And it went all the way to the horizon. Mm hmm. It was white, and it looked like to us it had like a little greenish tint.
 
 [00:25:09] Peter Davenport:  
 That report goes on for about 20 minutes, but that object that was seen descending almost vertically, just west of Washington, D.C.
@@ -224,10 +224,10 @@ Right.
 Within seconds, perhaps minutes, it was over Jefferson City, Missouri, then it turned back east after hovering over Jefferson City for about seven seconds.
 
 [00:25:37] Art Bell:  
-Now, see, this is where suddenly it becomes not a reentering object, not not the space shuttle, not space station Mir or a satellite. Those things don't turn around, go anywhere.
+Now, see, this is where suddenly it becomes not a reentering object, not not the space shuttle, not a space station Mir or a satellite. Those things don't turn around and go anywhere.
 
 [00:25:49] Peter Davenport:  
-That is correct. It went over St. Louis, St. Louis, Missouri. It gave rise to hundreds, perhaps thousands, of calls to the 911 service there. It stopped over Collinsville, Illinois, for about 40 seconds. It then streaked down to Jackson, Tennessee. At least this is our presumed, the presumed track of the object. We seem to hover over Jackson, Tennessee, for about 30 seconds. At that point, it spewed out a huge cloud of red sparks, and the last thing the witness saw of it, it was streaking southwest from Tennessee. That was the fifteenth of March this year, and we've taken many, many calls very similar to the one you just heard.
+That is correct. It went over St. Louis, St. Louis, Missouri. It gave rise to hundreds, perhaps thousands, of calls to the 911 service there. It stopped over Collinsville, Illinois, for about 40 seconds. It then streaked down to Jackson, Tennessee. At least this is our presumed, the presumed track of the object. It was seen to hover over Jackson, Tennessee, for about 30 seconds. At that point, it spewed out a huge cloud of red sparks, and the last thing the witness saw of it, it was streaking southwest from Tennessee. That was the fifteenth of March this year, and we've taken many, many calls very similar to the one you just heard.
 
 [00:26:31] Art Bell:  
 Well, we're sure in the middle of something.
@@ -259,7 +259,7 @@ Well, thank you very much. Thank you for having me.
 Elaine, first of all, you may want to comment before we get into anything else on some of what you've heard here at the beginning of the program. We appear to be going through a real flurry of UFO activity in the country right now.
 
 [00:28:19] Elaine Stevens:  
-Which is very interesting to me. A lot of the people that I have worked with in hypnosis, in either doing past life regression session with them. In one instance, I was doing what I call a hair of self session, where the person was seeking guidance from within themselves. And in many, many cases, people will spontaneously remember contact that they've had, either earlier in this life or, strangely enough, even in past lives.
+Which is very interesting to me. A lot of the people that I have worked with in hypnosis, in either doing a past life regression session with them. In one instance, I was doing what I call a hair of self session, where the person was seeking guidance from within themselves. And in many, many cases, people will spontaneously remember contact that they've had, either earlier in this life or, strangely enough, even in past lives.
 
 [00:28:52] Art Bell:  
 All right. Well, I'm really curious about that. How do you bump into that? In other words, I assume that normally when you do hypnotherapy, you're doing it for rather mundane reasons, you know, to help them quit smoking or to lose weight or something like that. Happens. Right. How do you suddenly either bump into somebody's past life or, even more interestingly, some sort of contact with ETs?
@@ -323,7 +323,7 @@ Oh yes, I love them.
 Do you? Is that a different or greater level or deeper level of hypnosis than the kind of concentration exercise we just talked about?
 
 [00:32:53] Elaine Stevens:  
-Well, what it is, a stage hypnotist is really a very skilled hypnotist, and what they do is they can, they'll, they'll ask for volunteers. Have you ever been to a show and seen a stage?
+Well, what it is, a stage hypnotist is really a very skilled hypnotist, and what they do is they can, they'll, they'll ask for volunteers. Have you ever been to a show and seen a stage hypnotist?
 
 [00:33:06] Art Bell:  
 I have, yes.
@@ -342,7 +342,7 @@ So, in other words, out of thirty, they find several really good,
 Really good subjects. Then that's who they do their show with.
 
 [00:34:13] Art Bell:  
-I've got you. So then, it is the people themselves that are able to go into a deeper state, rather than the ability of the hypnotherapist to take everybody to that same state.
+I've got you. So then, it is the people themselves that are able to go into a deeper state, rather than the ability of the hypnotherapist to take everybody to that same deep state.
 
 [00:34:27] Elaine Stevens:  
 Yeah, you can't take everyone to that state, and what's happening? It's a demonstration, really, of the incredible power of the human mind.
@@ -358,6 +358,7 @@ Fascinating. All right, hold tight just a moment. We'll be right back to you. A 
 
 North American Trading has done a very wise thing. You see, not very long ago, we interviewed Steve Jurich, who's an investment analyst with North American Trading of Scottsdale, Arizona. We talked about every aspect of the economy. We talked about inflation, the possibility of recession, the possibility of devaluation. It happened in Mexico, as you know. The peso has been devalued by about half. Could it happen here? A lot of very informed people, including Steve Jurich, think certainly it is possible. We talked about just about every aspect of the economy one could ever hope to hear about. The interview lasted oh, forty, forty-five minutes, and North American Trading's done, as I said, a very wise thing. They've copied this interview with our permission, and they're making copies available to you free of charge. All you've got to do is pick up the telephone and call them and ask. So do it. Call North American Trading and ask for the Art Bell interview with Steve Jurich. The number to call is 1-800-877-9799. That's 1-800-877-9799. Now be sure and ask for the tape on currency devaluation. 1-800-877-9799. 
 
+[00:38:45] Art Bell:  
 Back now to Elaine. I can't remember the name of the the movie Elaine, but there have been a lot of movies about a mind control making people do things they don't want to do. Now you said somebody doesn't want to be hypnotized or they're uncomfortable. They just open their eyes.
 
 [00:39:03] Art Bell:  
@@ -481,6 +482,7 @@ So if you have a computer, call our bulletin board at area code 702-727-1709. Ag
 
 The next issue of our newsletter is coming out in color once again. It's hot stuff. It's got all the good photographs, I took them, of the Orient, the Tokyo, Bangkok, Hong Kong trip, and you've got to order it by midnight tonight, or you will not get that issue. Don't miss it. You can order it by calling 1-800-917-4278. That's 1-800-917-4278. By the way, also a big article on Tesla in the coming issue, and even my wife wrote an article. It's a, it's fun to get. The newsletter is I think $29.95 a month, and you'll love it. 1-800-917-4278.
 
+[00:46:54] Art Bell:  
 And now back to Elaine Stevens. Elaine, are you there?
 
 [00:46:58] Elaine Stevens:  
@@ -522,7 +524,13 @@ He does past and future life.
 Yes, I've done future lives also.
 
 [00:49:37] Art Bell:  
-Oh, you have. All right. Well, let's begin with past lives.
+Oh, you have?
+
+[00:49:38] Elaine Stevens:  
+Oh, of course.
+
+[00:49:39] Art Bell:  
+Well, let's begin with past lives.
 
 [00:49:41] Elaine Stevens:  
 All right.
@@ -633,7 +641,13 @@ The aneurysm. Did you see it?
 No, I didn't.
 
 [00:53:57] Art Bell:  
-Okay. The aneurysm was, you know, a big bulbous thing in her brain, and the doctors determined that to operate on her would burst it and she would die.
+Okay. The aneurysm was, you know, a big bulbous thing in her brain.
+
+[00:54:01] Elaine Stevens:  
+Right.
+
+[00:54:01] Art Bell:  
+And the doctors determined that to operate on her would burst it and she would die.
 
 So it was inoperable, except they have this amazing new procedure where they reduce the temperature of your body, and they did in her case. Drained all of the blood. I said all of the blood from her body.
 
@@ -721,10 +735,11 @@ Oh yes, and and a great deal of work like that is done.
 [00:58:36] Art Bell:  
 Have you ever seen? I'll tell you what. Let's hold that question. We'll be right back to Elaine Stevens, and we're sort of off track right now, but it is a very interesting track, and we'll be taking telephone calls shortly. Stay right where you are.
 
-Elaine, before the bottom of the hour, what's the best actual evidence? In other words, have you ever asked anything anybody about a past life? Once you get into it, and you're talking to somebody, or about getting memories of somebody who lived in a prior life. There ought to be things you can nail down, descriptions of places or things that Elaine can then go investigate and say, "Well, yes, by God, it's true." Yeah.
+[00:59:06] Art Bell:  
+Elaine, before the bottom of the hour, what's the best actual evidence? In other words, have you ever asked anybody about a past life? Once you get into it, and you're talking to somebody, or about getting memories of somebody who lived in a prior life. There ought to be things you can nail down, descriptions of places or things that Elaine can then go investigate and say, "Well, yes, by God, it's true." Yeah.
 
 [00:59:35] Elaine Stevens:  
-When I first started doing past life regression, Art, I spent more time at the library than I did in my office. I would do regressions, and I would think, "How in heaven's name could they know that, or is that accurate?" And I would run off to the library, and I would get the encyclopedias or whatever reference sort of books I needed.
+When I first started doing past life regressions, Art, I spent more time at the library than I did in my office. I would do regressions, and I would think, "How in heaven's name could they know that, or is that accurate?" And I would run off to the library, and I would get the encyclopedias or whatever reference sort of books I needed.
 
 [00:59:55] Art Bell:  
 I bet.
@@ -762,7 +777,7 @@ Oh, but I think all of the gifts we have. I think that each of us has something 
 Yes.
 
 [01:01:19] Elaine Stevens:  
-And that something special and shiny and bright, something we do well, an ability to communicate or be loving in the world, those abilities have been honed and learned
+And that something special and shiny and bright, something we do well, an ability to communicate or be loving in the world, those abilities have been honed and learned through many lives.
 
 [01:01:30] Art Bell:  
 But Elaine, that's more like a genetic memory than it is a consciousness. On that note, we've got a break here at the bottom of the hour, and we will come back to that point because I think it's a pretty important one. If you're concerned about a continuation of consciousness, at least I guess that's a bit better than the the switch in the off position. We'll be right back.
@@ -771,7 +786,7 @@ But Elaine, that's more like a genetic memory than it is a consciousness. On tha
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [01:02:39] Art Bell:  
-Yes, it is. Dave in Chula Vista just sent me a fax and said I just stated that my newsletter is $29.95 a month. If I did, he goes on. Inflation really has arrived. It's not. If I said that, that's wrong. It's $29.95 a year, and it comes to you every month. That's what I meant to say. Just $29.95 a year, and the reason I'm emphasizing hitting it so hard today is the deadline is midnight tonight to get the one order that'll get you the new color. We've got this great issue coming out; you really ought not miss it. The number to call is- a year, $29.95 a year. The number to call for the Art Bell After Dark newsletter before midnight, please, is 1-800-917-4278. 1-800-917-4278.
+Yes, it is. Dave in Chula Vista just sent me a fax and said I just stated that my newsletter is $29.95 a month. If I did, he goes on. Inflation really has arrived. It's not. If I said that, that's wrong. It's $29.95 a year, and it comes to you every month. That's what I meant to say. Just $29.95 a year, and the reason I'm emphasizing hitting it so hard today is the deadline is midnight tonight to get the one ordered that will get you the new color. We've got this great issue coming out; you really ought not miss it. The number to call is- a year, $29.95 a year. The number to call for the Art Bell After Dark newsletter before midnight, please, is 1-800-917-4278. 1-800-917-4278.
 
 Now, pycnogenols- what are they? They're antioxidants. That's believable.
 
@@ -936,7 +951,7 @@ It'll help you because knowledge is always power. And once you have that memory 
 You can deal with it.
 
 [01:12:24] Elaine Stevens:  
-Is gone.
+The fear is gone.
 
 [01:12:24] Art Bell:  
 You can suddenly deal with it. No, that suddenly
@@ -1057,6 +1072,7 @@ From the kingdom of Nye, we continue with your calls on Dreamland with Art Bell.
 [01:20:13] Art Bell:  
 Here I am, and back to Elaine Stevens in just a moment, and a question from St. Thomas, all the way out in the Virgin Isle, U.S. Virgin Islands. 
 
+[01:21:47] Art Bell:  
 All right, Elaine, are you there?
 
 [01:21:48] Elaine Stevens:  
@@ -1220,16 +1236,16 @@ Elaine, the way I understand or seem to equate what is going on, seems like we'r
 And then, when we live the present, the conscious, we are in turmoil and do not know things that I do have. I wish I could sidebar with you. I'd love to tell you who I am or have been told, and where we could explore this.
 
 [01:28:27] Art Bell:  
-Well, we could do that over the air. We could do that without the court reporter, perhaps.
+Well, we could do that. Not over the air. We could do that without the court reporter, perhaps.
 
 [01:28:29] Caller 4:  
-Right. Well, anyway, does all this take this lightly?
+Right. Well, anyway, does all this take this lightly, Art?
 
 [01:28:33] Art Bell:  
 I understand. Does this come, sir? Does this come to a point? Do you have a question for her?
 
 [01:28:38] Caller 4:  
-What does she feel about the idea of, like I said, the the conscious versus the physical entity, and yet we're in turmoil. I mean, the physical entity. We like so we live a DNA trait versus the complex and the confusion that we're subconsciously see. This is where I can't put it together. How this soul comes.
+What does she feel about the idea of, like I said, the the conscious versus the physical entity, and yet we're in turmoil. I mean, the physical entity. Like I said, we live a DNA trait versus the complex and the confusion that we're subconsciously see. This is where I can't put it together. How this soul comes.
 
 [01:29:03] Art Bell:  
 Well, if you can't put it together, then then we're having a hard time getting it. I'm not clear on the question. Are you Elaine?
@@ -1270,7 +1286,13 @@ No, it's not.
 Okay. How do they get “Whispers of the Mind,” or how do they get in contact with you?
 
 [01:30:10] Elaine Stevens:  
-Well, “Whispers of the Mind” is no longer available in bookstores. It's been that horrible word for an author, remaindered. So, what they need to do is contact me personally. I have copies available, and I can be reached at P.O. Box 477, Virginia City, Nevada, 89440. And my phone number, if anyone would like to call.
+Well, “Whispers of the Mind” is no longer available in bookstores. It's been that horrible word for an author, remaindered. So, what they need to do is contact me personally. I have copies available.
+
+[01:30:24] Art Bell:  
+Okay.
+
+[01:30:24] Elaine Stevens:  
+And I can be reached at P.O. Box 477, Virginia City, Nevada, 89440. And my phone number, if anyone would like to call.
 
 [01:30:38] Art Bell:  
 No, wait a minute. Hold it.
@@ -1424,7 +1446,8 @@ That's right. We just soak that right up. All right, Elaine, that's a good answe
 
 Do you like to look over the edge? Well, most of the people who listen to this program do. And here is a publication I think you can not do without. It's called UFO Facts World Report, and it's a very hot monthly newsletter which is packed with all the info you've been looking for, the hard to get stuff on UFO sightings, encounters, abductions, everything going on. Gleaning information from around the country, around the world, UfoFax newsletter is put together by a staff of professional journalists, sent you every single month so you get the latest developments on this timely and very elusive subject. They've got an introductory price going of just $19.95 a year. You'll get access to all this information. Find out what's happening close to you and around the world. Call 1-800-830-9830. That's 1-800-830-9830. Operators are anxious to take your call with a credit card handy, twenty four hours a day, or send your check to, well, for $19.95, of course, to Box 2757, Anaheim, California, ZIP code 92814. The publisher guarantees you'll find UFO facts indispensable, or you get your money back. Everybody should advertise this way. 1-800-830-9830. 
 
-Back now to Elaine Stevens. You there, Elaine?
+[01:38:42] Art Bell:  
+Back now to Elaine Stevens. Are you there, Elaine?
 
 [01:38:45] Elaine Stevens:  
 I'm right here with you.
@@ -1439,7 +1462,7 @@ Well, thank you.
 It's kind of like when your son or daughter begins asking you how high is the sky. These are not easy questions. East of the Rockies, you're on the air with Elaine Stevens. Hi.
 
 [01:39:02] Caller 6:  
-Hi. How you doing?
+Hi. How are you doing?
 
 [01:39:03] Art Bell:  
 Fine. Where are? Where?
@@ -1451,13 +1474,13 @@ St. Louis, Missouri.
 All right.
 
 [01:39:06] Caller 6:  
-Or I think the movie might have been talked about earlier was Manchurian Candidate. Thank you.
+Or I think the movie might have been talking about earlier was Manchurian Candidate. Thank you.
 
 [01:39:11] Elaine Stevens:  
 That's it. I remember that.
 
 [01:39:13] Caller 6:  
-Very good movie. I was going to talk about this past life regression. I've done a couple of things in reference that you were talking about mirrors, and I don't know if you're talking about. You were talking about candles, and there's a thing that you can do with a mirror next, and you stare at the candle, and you keep your eyes open for about 45 minutes, and in that, I started to fall asleep. Before I did, I saw an old Chinese man. I also did hypnotherapy with a man named Sontag. I don't know if you're familiar with him. And in that, I saw myself as an African chief. Now the strict strange thing with many wives, and the strange thing about that, I went to Bombay about a year later, and I saw a man by the name of, he's called the Shadow Reader, and what he is, he's a direct descendant of Brahmoo, who lived at the time of Krishna, and what he does is he measures your shadow, and in that he saw that my past two lives, I was an African chief with 300 wives.
+Very good movie. I was going to talk about this past life regression. I've done a couple of things in reference that you were talking about mirrors, and I don't know if you're talking about. You were talking about candles, and there's a thing that you can do with a mirror next to you, and you stare at the candle, and you keep your eyes open for about 45 minutes, and in that, I started to fall asleep. But before I did, I saw an old Chinese man. I also did hypnotherapy with a man named Sontag. I don't know if you're familiar with him. And in that, I saw myself as an African chief. Now the strict strange thing with many wives, and the strange thing about that, I went to Bombay about a year later, and I saw a man by the name of, he's called the Shadow Reader, and what he is, he's a direct descendant of Brahmoo, who lived at the time of Krishna, and what he does is he measures your shadow, and in that he saw that my past two lives, I was an African chief with 300 wives.
 
 [01:40:09] Art Bell:  
 Oh, you know, here we go. Now, see, this is a perfect example of what I was just talking about: an African chief, not, not, not one of the tribe, but the chief with 300 wives. Yeah. Now, to me, this sounds more like fantasy than it does a real past life.
@@ -1846,10 +1869,10 @@ Wow!
 And then, as he got involved emotionally in what was happening again, he would begin speaking German.
 
 [01:58:59] Art Bell:  
-See, I consider that to be you could do enough research to know that person couldn't speak German. And I'm telling you, if I suddenly started hearing German, the hairs on the back of my neck would go. They
+See, I consider that to be- you could do enough research to know the person couldn't speak German. And I'm telling you, if I suddenly started hearing German, the hairs on the back of my neck would go straight out.
 
 [01:59:09] Elaine Stevens:  
-Did. They did. The hairs on the back of my neck stood straight out.
+They did. They did. The hairs on the back of my neck stood straight out.
 
 [01:59:13] Art Bell:  
 All right, east of the Rockies, you're on the air with Elaine Stevens. Hi. Hi. I can barely hear you.
@@ -1882,7 +1905,7 @@ Where a term pregnancy is terminated.
 When does life begin? In other words, let's begin there. All right.
 
 [01:59:45] Elaine Stevens:  
-Teaphone again.
+Tough one again.
 
 [01:59:46] Art Bell:  
 Uh huh. Is the soul with the with a child at the moment of conception? Is that your belief?
