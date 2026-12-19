@@ -181,7 +181,7 @@ Absolutely.
 [00:31:35] Caller 3 (Bob):  
 Now you move forward about forty-nine million nine hundred and ninety thousand years,
 
-[00:31:41] Art Bell:  
+[00:31:41] Caller 3 (Bob):  
 And here we are.
 
 [00:31:42] Caller 3 (Bob):  
@@ -617,7 +617,7 @@ Not at all. Not at all. We pulled up to, we stopped the jeep in the same locatio
 Right.
 
 [01:10:56] Dan:  
-And we got out, and we still had a visual on where it had stopped. I got out of the jeep, picked up a fairly good sized log, and I heaved it, and nearly hitting the tree that I threw it that it was hiding behind, and it didn't budge. It stayed after it didn't move, we both decided that it was best just to get in the jeep and go ahead and get out of there because we neither one of us were sure what we had just seen. It was total silence all the way out of the woods. We didn't talk about it all the way out of the woods. It was we were pretty much in shock of what we just saw.
+And we got out, and we still had a visual on where it had stopped. I got out of the jeep, picked up a fairly good sized log, and I heaved it, and nearly hitting the tree that I threw it that it was hiding behind, and it didn't budge. It stayed there. After that happened, after it didn't move, we both decided that it was best just to get in the jeep and go ahead and get out of there because we neither one of us were sure what we had just seen. It was total silence all the way out of the woods. We didn't talk about it all the way out of the woods. It was we were pretty much in shock of what we just saw.
 
 [01:11:38] Art Bell:  
 I understand. And then apparently, once again, you saw something.
@@ -785,7 +785,7 @@ Trueseekers.
 All right, tell me something, Dan. Would you have reported this if you had been alone?
 
 [01:20:26] Dan:  
-I'm sorry. Would I have reported if?
+I'm sorry. Would I have reported it if?
 
 [01:20:27] Art Bell:  
 In other words, if you had been alone when this occurred, instead of with another police officer, would you have reported this?
