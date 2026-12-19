@@ -1132,7 +1132,7 @@ And at that point, I just relaxed and went with it. I thought, okay, and got jus
 [02:02:45] Albert Taylor:  
 Wow.
 
-[02:02:52] Caller 1 (Keith):  
+[02:02:46] Caller 1 (Keith):  
 After that, I got a vibration that it wasn't a buzz in my body. It was like waves of vibration going from my head to my feet.
 
 [02:02:57] Albert Taylor:  
