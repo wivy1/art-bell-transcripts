@@ -1354,6 +1354,9 @@ And I'd like to apologize too to all the people that when I got on the phone, th
 [01:37:42] Art Bell:  
 I know. I thank you, my friend, and I hope you make it through. Yeah, we're going to have. Let me promote this again because it is important. He was on 60 Minutes this last Sunday. It was actually all things considered with Kevorkian, with the story on Russia, and the story on the man who wrote the Turner Diaries. One of the best 60 Minutes programs in probably the last year or two. This Turner Diaries thing. Unbelievable. So I'm going to have Dr. Pierce on. I talked with Dr. Pierce earlier today, and I asked what I thought of his book, and I told him honestly what I thought of his book. But I said that will not preclude you're getting a fair interview, and by that I mean that I'm not going to rip him apart. I'm going to let him say what he wants to say, and you might have a hint if you saw the 60 Minutes program of what he believes. And we will listen fairly because that's what I do on this program. And despite what my own personal circumstance may be or the way I feel, I will do that as you must have learned by now for anybody. We'll be right back.
 
+[01:40:00] Art Bell:  
+And now you're on the air, coast to coast, AM with Art Bell. Where are you, please?
+
 [01:40:08] Caller 17 (Doctor):  
 I'm in Vancouver.
 
@@ -1713,7 +1716,7 @@ Oh, I I fully believe that we should be armed and ready, but I don't think we sh
 Well, look, what you just said really does not bear on what I said. It's interesting, but yes, we have contacts with the Russians. It is safer to do so to be talking to them than not. But again, I say, and I mean it, you better look carefully at a president who opposes any kind of missile, ballistic missile defense for this country. It's in the news this morning, and it ought to be higher in the news. We'll be right back.
 
 [01:58:32] Art Bell:  
-I'm going to read you something, and this will be a test. If it makes you angry, then you're in one camp. If you agree with it, then you're in another. Art, the more articulate Freeman supporters, invariably obfuscate the fundamental issue surrounding the Montana standoff with a mind-numbing flurry of pseudo-historical revisionism and paranoia, conspiratorial fearmongering regarding what they see as the evil monolithic federal government. The real issue in this unfortunate situation is grown men hiding behind helpless children in defense of a poorly defined, morally indefensible crackpot political philosophy, whose first principle seems to be that the federal government does something wrong and dishonorable, then so can I. And now you're on the air, coast to coast, AM with Art Bell. Where are you, please?
+I'm going to read you something, and this will be a test. If it makes you angry, then you're in one camp. If you agree with it, then you're in another. Art, the more articulate Freeman supporters, invariably obfuscate the fundamental issue surrounding the Montana standoff with a mind-numbing flurry of pseudo-historical revisionism and paranoia, conspiratorial fearmongering regarding what they see as the evil monolithic federal government. The real issue in this unfortunate situation is grown men hiding behind helpless children in defense of a poorly defined, morally indefensible crackpot political philosophy, whose first principle seems to be that the federal government does something wrong and dishonorable, then so can I.
 
 [01:59:52] Art Bell:  
 Sir,
