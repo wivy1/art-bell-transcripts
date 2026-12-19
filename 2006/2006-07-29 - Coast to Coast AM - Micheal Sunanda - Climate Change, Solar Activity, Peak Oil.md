@@ -978,7 +978,7 @@ And I just wanted to say thank you for being on the air. I've enjoyed your progr
 Okay, I wouldn't venture to say whether there's actually a connection between what's going on in the Middle East and the heat of the sun. I think that as times in the world become more stressful, and I can read story after story after story about the world becoming hotter, about the oceans having more dead zones in them, and about the air pollution and all the rest of the things that are going wrong in the world right now, and I can certainly imagine that as there is more stress on the world, oh, in terms of getting energy, for example, that that's going to bring about wars. With respect to what's going on in the Middle East right now, I understand what Israel is doing. I understand why they're doing what they're doing. It seems to me that it boils down to I don't know, kind of like self-defense. I mean, if somebody's lobbing rockets at you, eventually you lob back, or you do something to try to stop them from lobbing rockets at you. And so that's what Israel is doing now. Whether this will escalate beyond anybody's control into something really awful, I have no idea. The Bible tells us that will be the region and that will be the place. Whether or not it's the time right now, I do not know. First time caller line, you're on the air. Hi,
 
 [02:07:35] Caller 17:  
-Hello, Art, from the Big Island.
+Aloha, Art, from the Big Island.
 
 [02:07:38] Art Bell:  
 Yes, sir. Yes, sir. The Big Island.
