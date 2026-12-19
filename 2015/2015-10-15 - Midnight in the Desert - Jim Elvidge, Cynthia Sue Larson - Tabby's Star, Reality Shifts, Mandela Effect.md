@@ -667,7 +667,7 @@ A giant mound near the moon's south pole appears to be a volcanic structure, unl
 My guest is Dr. Cynthia Larson, and the discussion is centered on reality shifting. That's right, reality shifting. She talks about the Mandela effect, and I certainly have been around that one myself. It's not the only example that she cites, and I'm sure or will cite. But again, I want to come back so that I can understand. You make reference to CERN, the Large Hadron Collider, and it's the question is written as though it might be responsible for these reality shifts. And is that what you believe that that actually the collisions they're doing are affecting the human psyche or whatever in some way directly?
 
 [01:14:39] Cynthia Sue Larson:  
-Right. What I'm suggesting is we've finally reached a point where more than two thirds of the physicists who are surveyed believe that you and I and every object, no matter how large, is actually in a superposition. So, like you've heard of Schrödinger's cat, that's alive and dead.
+Right. What I'm suggesting is we've finally reached a point where more than two thirds of the physicists who are surveyed believe that you and I and every object, no matter how large, is actually in a superposition. So, like we've heard of Schrödinger's cat, that's alive and dead.
 
 [01:14:58] Art Bell:  
 Yes.
@@ -1310,7 +1310,10 @@ And for those who think that I'm dancing on my guests, not just stepping on them
 Yes, exactly. I did co-author a paper on this called "When Worlds Collide" and presented it with an anthropologist at a conference. It's such a common phenomena, and I'm glad that someone called in with that one because I think unless people hear about it, they might not realize what's going on. And it's a very special relationship where two people trust each other well enough to believe the other person instead of just assuming that they're wrong and you know they're obviously totally screwed up or something.
 
 [02:05:50] Art Bell:  
-It wasn't called in. It came as a computer message through what I call the wormhole, and I get them as I do the program. Trish, you're on the air with Doctor Larson. Hi.
+It wasn't called in. It came as a computer message through what I call the wormhole, and I get them as I do the program.
+
+[02:05:57] Art Bell:  
+Trish, you're on the air with Doctor Larson. Hi.
 
 [02:06:01] Caller 8 (Trish):  
 Hello there, Art. Can you hear me okay?
@@ -1442,13 +1445,16 @@ All right. Well, say hello to the vaguely lovables for me.
 Hello, vaguely lovable BellGabbers.
 
 [02:14:33] Art Bell:  
-Why? I didn't mean literally, but okay. Thank you very much. Okay, let's go to the phone. I guess you're on the air with Dr. Larson. Hello.
+Why? I didn't mean literally, but okay. Thank you very much.
+
+[02:14:37] Art Bell:  
+Okay, let's go to the phone, I guess. You're on the air with Dr. Larson. Hello.
 
 [02:14:45] Caller 11:  
 Hi. Before I get to my main point, I just experienced a time stream thing while on hold. It might have just been a technical glitch, but prior to the last break, I heard the caller ask his question, and then you went to break, and then all of a sudden, I heard the call again from the very start.
 
 [02:15:11] Art Bell:  
-That was not a quantum jump. That was me bringing up the audio so that everybody could hear it during the news. The people that were on hold, so they could hear it. I do that occasionally. I bring up the news so people can understand that they're still connected. But I can understand why you felt like you had a jump.
+That was not a quantum jump. That was me bringing up the audio so that everybody could hear it during the news, the people that were on hold, so they could hear it. I do that occasionally. I bring up the news so people can understand that they're still connected. But I can understand why you felt like you had a jump.
 
 [02:15:33] Caller 11:  
 Okay, now a couple nights ago, you had a guest on who presented a theory that, if is true, I think might explain all of this. It was the idea that your memory, that people's memories are stored outside of their bodies, and sort of like an astral plane or some place where basically it's stored. And if that was the case, then maybe something can get in there and sort of corrupt the data and alter our memories.
@@ -1529,7 +1535,7 @@ Remember when you- yeah, the particles.
 Yes.
 
 [02:19:09] Caller 13:  
-Is it possible at all for that to be true? Maybe of people that for that there's a person maybe that's just the opposite of when I go up, they go down somewhere in around.
+Is it possible at all for that to be true? Maybe of people that for that there's a person maybe that's just the opposite of when I go up, they go down somewhere around.
 
 [02:19:22] Art Bell:  
 Kind of what the doctor's saying in a way. Yes.
