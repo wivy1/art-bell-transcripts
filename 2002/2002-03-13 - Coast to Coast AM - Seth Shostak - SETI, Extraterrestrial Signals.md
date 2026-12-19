@@ -1124,7 +1124,7 @@ Well, because of course you know all the signals, no matter how interesting they
 Yes, yes, yes.
 
 [01:40:37] Seth Shostak:  
-But this particular observing run has been interesting because, lamentably, the second telescope that we normally use to check out whether signals are ET or just AT and T, if you will, just interference, right? That telescope in Jodrell Bank, England, is not working. It's got a mechanical problem that has developed just as our observing run was getting underway.
+But this particular observing run has been interesting because, lamentably, the second telescope that we normally use to check out whether signals are ET or just AT&T, if you will, just interference, right? That telescope in Jodrell Bank, England, is not working. It's got a mechanical problem that has developed just as our observing run was getting underway.
 
 [01:41:01] Art Bell:  
 Yes,
@@ -1148,13 +1148,13 @@ It's slower than when you have two telescopes, and it takes longer to decide. He
 Yes.
 
 [01:41:44] Seth Shostak:  
-And so we've had lots of interesting signals so far. They've all turned out to be interference, but you know, just a minute ago, Joe yelled, "We're going off," which
+And so we've had lots of interesting signals so far. They've all turned out to be interference, but you know, just a minute ago, Jill yelled, "We're going off," which
 
 [01:41:55] Art Bell:  
 Going off. What does that mean?
 
 [01:41:56] Seth Shostak:  
-Yeah. Well, it it sounds like something wrong with our mental state, but actually that's not it. It just means that the telescope has found a signal that it thinks is interesting enough to go look at another part of the sky and see if we.
+Yeah. Well, it it sounds like something wrong with our mental state, but actually that's not it. It just means that the telescope has found a signal that it thinks is interesting enough to go look at another part of the sky and see if we can see it.
 
 [01:42:08] Art Bell:  
 Oh, I see, and then come back and see it.
