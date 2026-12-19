@@ -383,10 +383,16 @@ What are you doing here?
 Well, what I can tell you is that I'm speaking to you from the year 2035 through a vortex.
 
 [00:41:10] Art Bell:  
-Oh, you mean you are not in my time? I'm
+Oh, you mean you are not in my time?
 
 [00:41:13] Caller 6 (Jameson):  
-In the year 2035 as we're now. Yes, sir.
+I'm in the year 2035 as we're speaking to you.
+
+[00:41:15] Art Bell:  
+Right now!
+
+[00:41:16] Caller 6 (Jameson):  
+Yes, sir.
 
 [00:41:17] Art Bell:  
 Oh, that's excellent.

@@ -1421,7 +1421,7 @@ But tempt me. Give me a reason.
 Okay. One book he wrote was called The Ultimate Frontier. That was his first book back in '63. And concerning Maitreya and that subject, he wrote a little bit about that in a book he wrote in '86. I think it was called Spiritual Seeker's Guidebook.
 
 [01:56:37] Art Bell:  
-Yes. So it's the sort of thing.
+Yes. So it's quite fascinating. Same sort of thing.
 
 [01:56:43] Caller 12:  
 Pardon?

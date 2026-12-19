@@ -1083,12 +1083,12 @@ All right. In the meantime, let me ask you about this. Art, as I'm sure both you
 Okay, I will get to that right after I give this address. All right, I have found the box.
 
 [01:16:37] Art Bell:  
-Oh, you found it.
+Oh, you found it. Okay.
 
-[01:16:37] Richard C. Hoagland:  
-Okay.
+[01:16:38] Richard C. Hoagland:  
+I found it, yes.
 
-[01:16:37] Art Bell:  
+[01:16:38] Art Bell:  
 All right, go ahead.
 
 [01:16:39] Richard C. Hoagland:  

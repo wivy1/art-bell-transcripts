@@ -1453,7 +1453,7 @@ Hyperdimensional words?
 What people used to call words of power. And they affected me when he uttered them.
 
 [01:20:21] Art Bell:  
-In other words, you understood you were hearing important or powerful words, but you didn't understand the precise meaning of, right?
+In other words, you understood you were hearing important or powerful words, but you didn't understand the precise meaning of them, right?
 
 [01:20:29] Whitley Strieber:  
 At the time, I didn't even notice that some of them weren't in English. At least not in English, as I understand it. But then later, when I realized that there were some words that had contained whole, vast, complicated ideas.

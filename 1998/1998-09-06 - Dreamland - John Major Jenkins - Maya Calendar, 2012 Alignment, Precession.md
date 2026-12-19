@@ -347,7 +347,7 @@ I've wondered the same thing about George Bush, actually. All right, I see getti
 Yeah, that's a scary thing to consider. This might, in fact, be a situation in which the Earth has to go through a dying, and whatever survives after that is where the long journey to spiritual unfolding picks up the game again. That's a little daunting.
 
 [00:42:25] Art Bell:  
-It's a little daunting. In fact, you can look at it as completely daunting. In other words, that in effect, the entire cycle ends. Life as we know it, our life, all life ends, and then at some point begins again. That, couldn't it?
+It's a little daunting. In fact, you can look at it as completely daunting. In other words, that in effect, the entire cycle ends. Life as we know it, our life, all life ends, and then at some point begins again. It could be that, couldn't it?
 
 [00:42:46] John Major Jenkins:  
 Right, it could be. But I like to think of, you know, this basically boils down to the question of whether the world and the cosmos and life is is malevolent or benevolent, or let's say, is God a wrathful deity or is is God? You know, it's those two kind of things.
@@ -896,7 +896,7 @@ There are. I would, you know, I. Well, personally, in my own work with mythologi
 Oh, you would say yes. Yeah. So many New Age devotees would not say yes. That you surprised me.
 
 [01:36:36] John Major Jenkins:  
-Oh, you know, I've worked with other people that are doing incredible work with the Galactic Center, and they're looking at ancient mythologies. Jay Weidner and Vincent Bridges are writing a book called "Monument to the Edge of Time." It's a fascinating exploration.
+Oh, you know, I've worked with other people that are doing incredible work with the Galactic Center, and they're looking at ancient mythologies. For example, Jay Weidner and Vincent Bridges are writing a book called "Monument to the Edge of Time." It's a fascinating exploration.
 
 [01:36:52] Art Bell:  
 Oh, it's fascinating title, "Monument to the Edge of Time."

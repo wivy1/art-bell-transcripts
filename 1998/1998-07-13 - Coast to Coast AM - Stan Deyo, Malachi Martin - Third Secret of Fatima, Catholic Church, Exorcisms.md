@@ -702,7 +702,13 @@ I know. Do not be afraid, because your fear, does not come from God, and your fe
 I was very lucky that. Unfortunately, there are some people that were left behind that I lived with.
 
 [01:26:56] Malachi Martin:  
-I know, but you know, it's every man for himself when it comes down to this. That's true. Try to do your best. Pray for them because unless they get grace from Christ, they won't be changed. But do not fear.
+I know, but you know, it's every man for himself when it comes down to this.
+
+[01:27:02] Caller 1:  
+True, I suppose.
+
+[01:27:03] Malachi Martin:  
+Try to do your best. Pray for them because unless they get grace from Christ, they won't be changed. But do not fear.
 
 [01:27:13] Art Bell:  
 All right, caller.

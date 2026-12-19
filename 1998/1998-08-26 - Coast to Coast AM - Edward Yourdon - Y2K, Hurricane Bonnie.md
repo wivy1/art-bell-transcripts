@@ -218,7 +218,7 @@ It's partially true. I've gotten to the point where I don't even go into much de
 I know, I know, but that's not us. We got all the time in the world, Harrison.
 
 [00:32:52] Edward Yourdon:  
-Okay. Well, let me give you the relatively short explanation. One of the things that I think this point is look at year two thousand as an approaching hurricane, the way the North Carolina people did a few days ago, and say, "All right, I see it coming. I better factor this into my plans without panicking." In my case, it turns out that completely aside from year two thousand, the youngest of my three kids is heading off to college this fall.
+Okay. Well, let me give you the relatively short explanation. One of the things that I think you can do at this point is look at year two thousand as an approaching hurricane, the way the North Carolina people did a few days ago, and say, "All right, I see it coming. I better factor this into my plans without panicking." In my case, it turns out that completely aside from year two thousand, the youngest of my three kids is heading off to college this fall.
 
 [00:33:21] Art Bell:  
 Right.
@@ -1370,7 +1370,7 @@ Final segment. You're not used to staying up this late, are you?
 Not since I was a younger fellow, programming all night long.
 
 [02:14:40] Art Bell:  
-No. Well, I thank you for doing that. I used to do that too. I stayed. As a matter of fact, programming is, it's like an addiction. Actually, isn't it?
+No. Well, I thank you for doing that. I used to do that too. I used to stay up. As a matter of fact, programming is, it's like an addiction. Actually, isn't it?
 
 [02:14:51] Edward Yourdon:  
 It can be. Yeah. Yeah.
@@ -1415,7 +1415,7 @@ No, no, no, no, no. No, no. The planes won't fall out of the sky. And if there w
 However, have you ever seen the air traffic pattern over Kennedy? It's a mess. All right. Well, that'll do for that call. And I, you know, I'm neglectful here. I'm sorry, Marcia. You're back on the air again with Ed Yourdon.
 
 [02:19:29] Caller 5 (Marcia):  
-Very interesting conversations. Anyway, this university is evidently going to be turning out seven-week wonders, Y2K technologists trained in COBOL. I had already heard on a Senate hearing that for every four and a half lines of code that are scrubbed, an error is introduced into the system. What's going to happen when these new people start working?
+Good. No problem with that. Very interesting conversation. Anyway, this university is evidently going to be turning out seven-week wonders, Y2K technologists trained in COBOL. I had already heard on a Senate hearing that for every four and a half lines of code that are scrubbed, an error is introduced into the system. What's going to happen when these new people start working?
 
 [02:19:54] Edward Yourdon:  
 Okay, it's the University of Maryland you're talking about. I think it's the only one back east that has that particular program. And like everything else, it's better than nothing. It's not clearly going to be the ultimate solution to anything, but it'll provide a few more COBOL programmers. That is not really where we have the problem at the moment. We've got more tools and automated helpers and things like that for the COBOL programs than anything else. We really need people who can fix old assembly language programs and some of the other more arcane languages. But you've raised a very interesting point. If it's a relatively young, inexperienced person who's gotten a seven-week crash course, he's not going to be a heavyweight programmer. I don't care how smart he or she might be. And one of the problems with a lot of this non-compliant software is that, as I had said at the very beginning of the program, it was written twenty or thirty years ago in a period where you had to pull every trick in the book. Every you know, write the most intricate, squeeze tight logic to make it work. It's not the sort of thing that a 21-year-old kid with seven weeks of training is going to be able to get in and fix without introducing, as you were saying, a lot of brand new bugs. Okay, it's not one out of four. By the way, it's more like one out of a hundred or one out of a thousand. But even so, that's still enough to cause a lot of trouble

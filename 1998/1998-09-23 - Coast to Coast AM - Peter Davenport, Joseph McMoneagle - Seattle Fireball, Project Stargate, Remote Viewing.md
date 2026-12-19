@@ -109,7 +109,7 @@ Well, there's actually two reasons. The primary reason has to do with the fact t
 The suggestion there is that somebody is able to mentally, somehow, even subconsciously, discern where a particular danger is, psychically, I guess you could say, and avoid that danger, and that bullet doesn't hit them. Is that right?
 
 [00:14:44] Joseph McMoneagle:  
-Yeah, in effect, they essentially zig instead of zag at the right time. It's probably because psychic functioning in general is probably taking place somewhere in the primitive brain and not in the more modern areas.
+Yeah, in effect, they essentially zig instead of zag at the right time. It's probably because psychic functioning in general is probably taking place somewhere in the primitive brain and not in the more modern areas of the brain.
 
 [00:15:04] Art Bell:  
 Oh, no kidding! Most people I've talked to have thought that the psychic ability occurred in the frontal lobe portion of the brain, not in the more basic parts of the brain.
@@ -1093,7 +1093,7 @@ And sort of give that as an explanation for what I mean. The Russians did a very
 So, are you saying that that would be more of a telepathic or even psychokinetic influence?
 
 [01:39:41] Joseph McMoneagle:  
-Well, their assumption was that it was psychokinetic, but in reality, it may have been that the person who made the selection of the two groups at the very beginning, knowing what the outcome needed to be, made the appropriate selection.
+Well, their assumption was that it was psychokinetic, but in reality, it may have been that the person who made the selection of the two groups at the very beginning, knowing what the outcome needed to be, made the appropriate selection of the two groups.
 
 [01:39:55] Art Bell:  
 You're a very, very careful man. Hold on, Joe. We're at the bottom of the hour. We'll do another segment. Joe McMoneagle is my guest. He's our nation's first remote viewer. There were others.

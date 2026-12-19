@@ -800,7 +800,7 @@ God, it was exciting.
 Yeah, exciting. That's what's so tough about it. You think about it; it's so exciting, and that brings you back. So you have to, if you expose yourself to many, many, many times, then you become a little bit better at handling the excitement and that type of thing. But the fact that you did it once, what I find out a lot in the people that I taught, when you open the gate once, usually it stays open. So the fact that you had one once means that you can have many, many more.
 
 [01:06:00] Art Bell:  
-Would I need to produce circumstances similar to Paris to have another one? I wonder.
+Would I- would I need to produce circumstances similar to Paris to have another one? I wonder.
 
 [01:06:12] Albert Taylor:  
 In some cases, it depends on the individual. That may work for you again, but in some other cases, it could just happen spontaneously when you go to sleep at night. It just depends. So sometimes that I try to do it and I achieve it, and then there's some other times that it just happens. So and I've known people who didn't prepare for it, didn't have any idea, and all of a sudden they had a spontaneous, and they hadn't done anything to change their sleeping.
