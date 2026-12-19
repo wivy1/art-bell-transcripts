@@ -1298,10 +1298,10 @@ It would bankrupt the United States of America to build an antimatter bomb. We c
 So, so it just wouldn't be practical.
 
 [02:13:18] Michio Kaku:  
-That's right. But we know it exists, and one day, if we can harvest it may take us to the stars. You know, just like on Star Trek. Or it
+That's right. But we know it exists, and one day, if we can harvest it may take us to the stars. You know, just like on Star Trek.
 
 [02:13:26] Art Bell:  
-May blow us. Or it may blow us to the stars. Is it possible that the Hadron Collider will essentially tell us where to find antimatter, and if we do find it, will we do the right thing with it, whatever that is?
+Or it may blow us. Or it may blow us to the stars. Is it possible that the Hadron Collider will essentially tell us where to find antimatter, and if we do find it, will we do the right thing with it, whatever that is?
 
 [02:13:43] Michio Kaku:  
 Well, the Large Hadron Collider will produce copious quantities of antiprotons, and if you then hit antiprotons with positrons, as you mentioned before, anti-electrons, then you get anti-atoms, and we have in fact made anti-atoms. Not very many; you can probably count them on your hand. But we've actually made anti-hydrogen, anti-atoms, and sooner or later we'll make anti-helium, and sooner or later we'll have anti-chemistry. But that's of course far away. It takes an enormous amount of energy to create these things, but the Large Hadron Collider will create large quantities of antimatter

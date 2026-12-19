@@ -1292,7 +1292,7 @@ To really gain back your prana, your energy that which you have depleted with th
 And do you see them as you last remember them, or as you best remember them? In what manner do you see them?
 
 [01:29:26] James Van Praagh:  
-Okay, they will appear to you as you will remember them, because that's how you can recognize them. So they will project that image to you, so you recognize them. But at the same time, we find that when people pass over, let's say the age seventy, eighty, ninety, up in years, when they get to the other side, they have the ability to go back to the prime of their life, the time that they liked the most about themselves, they loved the most, they had the strength that they had, that enjoyed. What happens is after you've adapted over there to your new sense of where you are, there is what's called a life review, which as Dannion Brinkley talks about this as well.
+Okay, they will appear to you as you will remember them, because that's how you can recognize them. So they will project that image to you, so you recognize them. But at the same time, we find that when people pass over, let's say the age seventy, eighty, ninety, up in years, when they get to the other side, they have the ability to go back to the prime of their life, the time that they liked the most about themselves, they loved the most, they had the strength that they had, that they enjoyed. What happens is after you've adapted over there to your new sense of where you are, there is what's called a life review, which as Dannion Brinkley talks about this as well.
 
 [01:30:03] Art Bell:  
 Oh yes.
@@ -1493,7 +1493,7 @@ They do.
 They occupy people, and if something that strong is coming at you, there must be some greater force you can use.
 
 [01:38:29] James Van Praagh:  
-Love, love. That's really what it is. Love. There are many techniques I do, and one of the ones I also do is when I scan the aura, and I start from the top of the head down to the midsection, to the bottom, and then I go to either side, the back, and again, it's really having a relationship with your space and knowing yourself. And you can tell when there's something foreign there, when there's something does not feel right. Yes. And many times you'll get a visual of it. I've seen things where it's been. Now this might sound weird. I'm sure you might have heard lizard people or snake people. Have ever heard that experience before?
+Love, love. That's really what it is. Love. There are many techniques I do, and one of the ones I also do is when I scan the aura, and I start from the top of the head down to the midsection, to the bottom, and then I go to either side, the back, and again, it's really having a relationship with your space and knowing yourself. And you can tell when there's something foreign there, when there's something does not feel right. Yes. And many times you'll get a visual of it. I've seen things where it's been. Now this might sound weird. I'm sure you might have heard lizard people or snake people. Have you ever heard that experience before?
 
 [01:39:01] Art Bell:  
 I have heard of them.
@@ -2333,7 +2333,7 @@ Yeah, it's called "Beyond," and that'll be on next September.
 Are you going to do? Is it going to be a show where you're going to do readings? You're going to have guests?
 
 [02:31:55] James Van Praagh:  
-Oh, it's great. We did the pilot. The way it's going to work is it's an hour show right now. We have guests in the audience that you're reading for, but we also have other people on, paranormal people on, who are going to do their work. I go out to locations. I do haunted houses. I go out to locations where there were plane crashes or whatever, the different psychic phenomena or different types of phenomena, UFO phenomena, all that sort of thing will be explored, and it'll be interesting.
+Oh, it's great. We did the pilot. The way it's going to work is it's an hour show right now. We have guests in the audience I do readings for, but we also have other people on, paranormal people on, who are going to do their work. I go out to locations. I do haunted houses. I go out to locations where there were plane crashes or whatever, the different psychic phenomena or different types of phenomena, UFO phenomena, all that sort of thing will be explored, and it'll be interesting.
 
 [02:32:19] Art Bell:  
 Wow!

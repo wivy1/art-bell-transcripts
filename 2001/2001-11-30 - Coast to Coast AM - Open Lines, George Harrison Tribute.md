@@ -355,7 +355,7 @@ Now, back a couple of years ago, I tried to plan a trip to the Egypt site when t
 Yes,
 
 [00:34:01] Caller 8 (Tim):  
-And hopefully I would have been lucky enough to meet Mr. Hoagland. Unfortunately, I had to cancel, and of course, the whole thing was called off as well. But it's not around the same longitude as Illinois or latitude or longitude, latitude. I forget which one it is, but
+And hopefully I would have been lucky enough to meet Mr. Hoagland. Unfortunately, I had to cancel, and of course, the whole thing was called off as well. But isn't that around the same longitude as Illinois? Or latitude or longitude, latitude. I forget which one it is, but
 
 [00:34:21] Art Bell:  
 I, I'm not really sure. I have no idea if it's close in lateral lines. I have no idea. I mean, you get out a globe and you can decide for yourself. But I can tell you this: if you get the opportunity to go to Egypt and Giza, you should go. My wife and I were very fortunate, along with some of you, to go to Egypt, and Egypt was amazing. It gives you a whole new sort of look at life. To go and to look at something that ancient and that incredible and that impossible, and as you actually walk in it and you touch it and you look at it, you have a sense of wonder and awe that it could ever have been done because it can't even be done today. They can't duplicate what was done then. Not even close. Nobody has a clue how it was done. There was some sort of technology that they had that we probably could still have if we had remembered. But apparently we've forgotten. First time caller line, you're on the air. Hi.
@@ -934,7 +934,7 @@ Yes, you do a great job, Art. We listen to you practically every night, and I wa
 Oh, incredible report! Yes.
 
 [01:08:10] Caller 17:  
-Just a comment about David Blaine. Just to one thing, I noticed when I watched those programs during his levitation act that he always seems to back himself off from his audience, the media audience. So he requires about like a ten foot clearance from the audience before he does his levitation.
+Just a comment about David Blaine. Just to one thing, I noticed when I watched those programs during his levitation act that he always seems to back himself off from his audience, immediate audience. So he requires about like a ten foot clearance from the audience before he does his levitation.
 
 [01:08:26] Art Bell:  
 Yeah, but even so, ten feet isn't much. You can clearly see if someone's standing on there. Look, here I am. I can stand on one toe. I can do that. Well, I get there. I'm on one toe. But I don't even look like I'm levitating. I look like I'm standing on one toe.
@@ -2014,7 +2014,10 @@ Yeah, I always thought there was something to that. I mean that we were bred to 
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:08:14] Art Bell:  
-My website has rotating front pages. You know, you get a new picture almost every time you click, and I just happened to click on it this time, and it shows a simulation of human DNA, the human DNA strand. It says Art Bell at the top. Then at the bottom, over the DNA strand, it says, "Wanna take a ride?" Oh my God! Think about that. That's going to be a ride, all right. It's going to be a ride for the whole human race. Strange times ahead, folks. Thunder before its time. All right, back to the lines. First time caller line, you're on the air. Hello.
+My website has rotating front pages. You know, you get a new picture almost every time you click, and I just happened to click on it this time, and it shows a simulation of human DNA, the human DNA strand. It says Art Bell at the top. Then at the bottom, over the DNA strand, it says, "Wanna take a ride?" Oh my God! Think about that. That's going to be a ride, all right. It's going to be a ride for the whole human race. Strange times ahead, folks. No thunder before its time.
+
+[02:09:05] Art Bell:  
+All right, back to the lines. First time caller line, you're on the air. Hello.
 
 [02:09:09] Caller 31 (Paul):  
 This is Paul in District Heights, Maryland.

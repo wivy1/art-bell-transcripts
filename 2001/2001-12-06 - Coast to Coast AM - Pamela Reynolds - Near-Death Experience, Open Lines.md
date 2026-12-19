@@ -377,13 +377,13 @@ How you doing this evening?
 I'm just fine, sir.
 
 [00:29:51] Caller 7 (Dan):  
-It was not a. This could be called near-death experience. A friend of mine was thrown from a car with head injuries, etc., and we took her to the- They had said she was stable, and they checked her out and everything, and they had her in just a room, like a they'd already checked her into a room.
+It was not a. This could be called near-death experience. A friend of mine was thrown from a car with head injuries, etc., and we took her to the hospital. They had said she was stable, and they checked her out and everything, and they had her in just a room, like a they'd already checked her into a room.
 
 [00:30:11] Art Bell:  
 Right.
 
 [00:30:11] Caller 7 (Dan):  
-While she was in there, she died. The nurse said they had to wheel her down the hallway, which was I forget how many feet, to another room where they were going to resuscitate her. It was where the other equipment was. And when they did, they resuscitated her, and she said, "I was above my body the whole time." And they said, "Well, we don't believe that." She said, "I named twenty-seven different instances that happened in that hallway, not conversations, but things that happened while I was dead." And she did, and to this day, they just said, "We don't understand," and wrote it off.
+While she was in there, she died. The nurse said they had to wheel her down the hallway, which was I forget how many feet, to another room where they were going to resuscitate her. It was where the other equipment was. And when they did, they resuscitated her, and she said, "I was above my body the whole time." And they said, "Well, we don't believe that." She said, "I'll name twenty-seven different instances that happened in that hallway, not conversations, but things that happened while I was dead." And she did, and to this day, they just said, "We don't understand," and wrote it off.
 
 [00:30:47] Art Bell:  
 I know,
@@ -2054,13 +2054,13 @@ No.
 Okay, well he did. He also encountered a lot of what you encountered, but you know his attitude about life-threatening stuff now is exactly that he laughs at people.
 
 [01:38:31] Pamela Reynolds:  
-Yeah, and that's the bad news.
+Yeah, and that's the bad news?
 
 [01:38:34] Art Bell:  
-That's bad. Oh no!
+That's the bad news.
 
 [01:38:35] Pamela Reynolds:  
-Beat me, hurt me, let me die.
+Oh, no. Beat me, hurt me, let me die.
 
 [01:38:37] Art Bell:  
 He says it just like that. He says it exactly like that.

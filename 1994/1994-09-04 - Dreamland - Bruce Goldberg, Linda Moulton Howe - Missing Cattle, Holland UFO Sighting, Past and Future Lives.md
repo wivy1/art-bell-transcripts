@@ -892,13 +892,10 @@ Yeah, well, that's the time thing. See, I I was aware of all things being forwar
 And Art, you know, when he was explaining to you about the helicopter and trying to give you perspective on that before and after, my perception of that and how I've tried to explain it to people since is if you were sitting in the in the middle of of your bed or a vastness somewhere, and you stacked all the books that you've ever read and all the books that you will ever read around you, and you could experience each one of those books completely as though the day you were reading them, and you could appreciate them all at one time, but that whole experience was just the ability to read.
 
 [01:30:21] Art Bell:  
-That's a good analogy. It's a
+That's a good analogy.
 
-[01:30:22] Caller 4:  
-Very good analogy. Instead of using letters in a book, if you if you put that as energy itself and just
-
-[01:30:27] Bruce Goldberg:  
-Absorbing the energy just like you would feel the rays of the sun, then you really get the concept of the space-time continuum.
+[01:30:22] Bruce Goldberg:  
+It's a very good analogy. Instead of using letters in a book, if you if you put that as energy itself and just absorbing the energy just like you would feel the rays of the sun, then you really get the concept of the space-time continuum.
 
 [01:30:33] Caller 4:  
 Yeah, that was just my simplest way to explain it to people because I haven't told too many people because they think I'm a little screwy.
@@ -913,10 +910,10 @@ Very thanks. Thank you very much, ma'am.
 Okay, thanks. Bye
 
 [01:30:52] Art Bell:  
-Bye. That was a good one too.
+Bye. That was a good one too. That was a very good one.
 
 [01:30:54] Bruce Goldberg:  
-That was a very good one. But I have something else to bring up too, just to show you where people are coming from. Because what she's describing is something that really is attainable. What I do when I work with my patients in Los Angeles here, what I do is I give them self-hypnotic tapes so they can go into both past lives, future lives, superconscious mind taps. They can go to the soul plane area to go in between the life to see how they choose their next life to access their higher self. These are things that are attainable by the average person even without seeing someone like myself. So this is a very natural experience, and you know it's something that they don't have to just be a specifically chosen person to do. Everybody can
+But I have something else to bring up too, just to show you where people are coming from. Because what she's describing is something that really is attainable. What I do when I work with my patients in Los Angeles here, what I do is I give them self-hypnotic tapes so they can go into both past lives, future lives, superconscious mind taps. They can go to the soul plane area to go in between the life to see how they choose their next life to access their higher self. These are things that are attainable by the average person even without seeing someone like myself. So this is a very natural experience, and you know it's something that they don't have to just be a specifically chosen person to do. Everybody can
 
 [01:31:30] Art Bell:  
 Why don't we go and tell them? How do first of all? How do we get your book? How do we get your tapes?
