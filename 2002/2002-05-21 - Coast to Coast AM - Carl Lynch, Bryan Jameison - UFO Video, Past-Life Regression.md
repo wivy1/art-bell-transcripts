@@ -122,13 +122,13 @@ At that point, we got in the truck and let's we said let's go follow the damn th
 No, it was moving.
 
 [00:25:16] Carl Lynch:  
-Well, it was moving just under like the speed of your regular air traffic. Wasn't going super slow. And but you know we realized there's no way we were going to catch up with it in the truck. I got probably close to two minutes of a video of this thing.
+Well, it was moving just under like the speed of your regular air traffic. Wasn't going super slow. And but you know we realized there's no way we were going to catch up with it in the truck. So I got probably close to two minutes of a video of this thing.
 
 [00:25:35] Art Bell:  
-Yeah. So you finally- I mean, at what you just said, what?
+Yeah. So you finally- I mean, at what you just said, what? Given up and going to continue where we were headed, or?
 
-[00:25:41] Carl Lynch:  
-Given up and going to continue where we were headed, or we went back to my brother's house and showed him. He was the first one I got to see it through the viewfinder of the camcorder.
+[00:25:45] Carl Lynch:  
+We went back to my brother's house and showed him. He was the first one I got to see it through the viewfinder of the camcorder.
 
 [00:25:50] Art Bell:  
 Really?
@@ -1538,7 +1538,7 @@ No, quite often they think it's a baloney after they're done with it.
 Oh, really?
 
 [01:43:36] Bryan Jameison:  
-Oh, sure. I mean, during the process, somebody will be regressed into some past life, and they'll say, you know, I've got to be making this all up. And I say, well, what are you doing? Well, I'm eating gruel. Well, how does your gruel taste? You know, and it tastes horrible. So, you know, it's just not the kind of experiences that people would choose to fantasize. And at least half of the people that I regress the first ten years in doing this didn't believe in reincarnation and didn't believe in past lives and didn't believe that
+Oh, sure. I mean, during the process, somebody will be regressed into some past life, and they'll say, you know, I've got to be making this all up. And I say, well, what are you doing? Well, I'm eating gruel. Well, how does your gruel taste? You know, and they say it's horrible. So, you know, it's just not the kind of experiences that people would choose to fantasize. And at least half of the people that I regress the first ten years in doing this didn't believe in reincarnation and didn't believe in past lives and didn't believe that
 
 [01:44:03] Art Bell:  
 Some of the trouble with all this is that people have guilt about things they've done in this life, and so when they turn to fantasy, they in effect are punishing themselves. Now, that could be true, couldn't it?
@@ -1670,7 +1670,7 @@ I bumped onto a couple of artists that were artists in past lives. One of them a
 But that's the closest you've come.
 
 [01:50:10] Bryan Jameison:  
-That's as close to a celebrity or somebody historically prominent as you get. You haven't bumped into both of them. Felt their lives as artists, which right now their paintings would be worth an awful lot of money, but at the time they did it, they thought they'd wasted their entire life.
+That's as close to a celebrity or somebody historically prominent as you could get. You haven't bumped into both of them. Felt their lives as artists, which right now their paintings would be worth an awful lot of money, but at the time they did it, they thought they'd wasted their entire life.
 
 [01:50:24] Art Bell:  
 So you haven't bumped into Caesar or Cleopatra yet?

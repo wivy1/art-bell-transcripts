@@ -914,7 +914,7 @@ And I, oh God, you know, you're just trying to- yep.
 Yep. Yep.
 
 [01:07:17] Dannion Brinkley:  
-Well, when she hit my chest and I didn't feel it, when she hit my chest and I didn't feel it, that was the end of all that life stuff. All of a sudden, I'm back in that blue-gray place, and I'm floating, and I roll over, like a- like rolling over or changing perspective is a better term. And I see her frantically working on me. I see myself. Tommy gets there. I didn't know what auras were then, Art. I never heard of aura, and I wouldn't have given a crap what an aura was.
+Well, when she hit my chest and I didn't feel it, when she hit my chest and I didn't feel it, that was the end of all that life stuff. All of a sudden, I'm back in that blue-gray place, and I'm floating, and I roll over, like a- like rolling over or changing perspective is a better term. And I see her frantically working on me. I see myself. Tommy gets there. I didn't know what auras were then, Art. I never heard of an aura, and I wouldn't have given a crap what an aura was.
 
 [01:07:48] Art Bell:  
 Yeah, I want to understand this though. Here you are now, out again of your body after getting whacked, and you didn't feel it so obviously. You were gone again, but yes. Were you? You were in the room above the room. You were observing this from what sort of vantage point?
@@ -1223,7 +1223,7 @@ But if Granddaddy caught you, or Grandmother caught you, you're still going to h
 Yeah.
 
 [01:32:11] Dannion Brinkley:  
-All right. Now this was the place that I- this is me as honest as I know how to be. All was the place where I felt, and as this being came closer to me, I have, after 25 years, I have heard every description of this being, and after seeing this being three times in the last 25 years, everybody says Buddha, Krishna, God. This being is moving, living energy, as though you could look at love. You could take love as we feel it in our hearts and our minds for something,
+All right. Now this was the place that I- this is me as honest as I know how to be. This was the place where I felt, and as this being came closer to me, I have, after 25 years, I have heard every description of this being, and after seeing this being three times in the last 25 years, everybody says Buddha, Krishna, God. This being is moving, living energy, as though you could look at love. You could take love as we feel it in our hearts and our minds for something,
 
 [01:32:43] Art Bell:  
 But we can't picture love. But you can't. I mean, we understand the emotion, love, but we can't visualize love as a concept that forms itself out of whatever background you were in. Is there any way to describe it in physical terms,
@@ -3182,7 +3182,7 @@ Oh yeah. As soon as you agree to do a program to experiment on them, we'll start
 There's a lot of signs right now, Dan, that the other side is becoming more apparent without any machines at all. All around, I think people are beginning to see some pretty strange things.
 
 [03:23:17] Dannion Brinkley:  
-But look at the computer. But I, you know, I've seen people lift out of their bodies, sit at the bedside. I've seen family members come get them. But for me, Art, because I'm there out of 296 times, I've probably seen something like this 15 times.
+But look at the computer. But I, you know, I've seen people lift out of their bodies, sitting at the bedside. I've seen family members come get them. But for me, Art, because I'm there out of 296 times, I've probably seen something like this 15 times.
 
 [03:23:32] Art Bell:  
 I got you. All right, Dan, hold on. West of the Rockies, you're on the air.
