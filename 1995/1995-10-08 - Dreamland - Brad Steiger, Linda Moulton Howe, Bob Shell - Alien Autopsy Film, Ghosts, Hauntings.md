@@ -31,7 +31,7 @@ And last night there was considerable conversation about whether the cameraman d
 Oh boy, that gave me a little heart jump. So he's no doubt then still alive, or at least you're told.
 
 [00:02:42] Linda Moulton Howe:  
-Yes, they were telling me on Thursday, and as part of the conversation in trying to clarify, is this man alive or not? I also talked with Bob Shell in Washington.
+Yes, they were telling me on Thursday, and as part of the conversation and trying to clarify, is this man alive or not? I also talked with Bob Shell in Washington.
 
 [00:02:56] Art Bell:  
 Ah.
@@ -43,7 +43,7 @@ And he had a very interesting comment to make about his own dealings into the in
 Right.
 
 [00:03:22] Linda Moulton Howe:  
-And he says with great firmness that he has not worked for the agency for 30 years, but many of these men do keep friendships with some of the people that they worked with. And I'm now going to play you an excerpt of one of his conversations recently with one of those colleagues who then referred him to yet another man, actively in intelligence, who has an extraordinary thing to say about the panels that we have seen in the debris footage that has the two six-fingered hands side by side in what is now referred to as the panels or the boxes that the creatures were clutching to their chests, according to the cameraman when they came on the scene to retrieve them. Now, first is Bob Shell, and then I'm going to have some more comments and play another very brief audio of an extraordinary statement left on my message machine.
+And he says with great firmness that he has not worked for the agency for 30 years, but many of these men do keep friendships with some of the people that they worked with. And I'm now going to play you an excerpt of one of his conversations recently with one of those colleagues who then referred him to yet another man, actively in intelligence, who has an extraordinary thing to say about the panels that we have seen in the debris footage that has the two six-fingered hands side by side in what is now referred to as the panels or the boxes that the creatures were clutching to their chests, according to the cameraman when they came on the scene to retrieve them. So now, first is Bob Shell, and then I'm going to have some more comments and play another very brief audio of an extraordinary statement left on my message machine.
 
 [00:04:27] Art Bell:  
 All right, here comes Bob Shell, and he is an FBI photo consultant analyst.
@@ -79,7 +79,7 @@ I doubt that he did. I know he knows a lot about this stuff.
 Okay. Well, I won't interrupt any further.
 
 [00:05:09] Bob Shell (recording):  
-But I don't think he was ever officially involved in. But anyway, I called him up when I first got into this, and I said, Jim, let me tell you this story. I told him about the film, and I said, well, maybe it is. And he said, well, I figured it was a matter of time. And I said, Jim, am I getting myself in any personal danger by getting involved in this? He said, let me get back to - let me get back to you on that. So he called me back three days later after talking to some of his friends. He said, Bob, I don't think you have anything to worry about because if they had wanted this hushed up, Santilli and the cameraman both would have been dead a week ago.
+But I don't think he was ever officially involved in it. But anyway, I called him up when I first got into this, and I said, Jim, let me tell you this story. I told him about the film, and I said, well, maybe it is. And he said, well, I figured it was a matter of time. And I said, Jim, am I getting myself in any personal danger by getting involved in this? He said, let me get back to - let me get back to you on that. So he called me back three days later after talking to some of his friends. He said, Bob, I don't think you have anything to worry about because if they had wanted this hushed up, Santilli and the cameraman both would have been dead a week ago.
 
 [00:05:55] Linda Moulton Howe (recording):  
 He said that. Yeah.
@@ -88,7 +88,7 @@ He said that. Yeah.
 Okay. And so, based on that assurance from him, I went ahead and got involved in it. And I have had no sign that anybody is monitoring me, following me. Nobody's threatened me. I see no intelligence involvement at all, which really surprises the hell out of me.
 
 [00:06:17] Linda Moulton Howe (recording):  
-Anything else? Any other information that comes to you from sources verifying it in some way?
+Anything else? Any other information that's come to you from sources verifying it in some way?
 
 [00:06:26] Bob Shell (recording):  
 Only that I have talked to one man who was referred to me by my other friend.
@@ -97,7 +97,7 @@ Only that I have talked to one man who was referred to me by my other friend.
 By Jim.
 
 [00:06:34] Bob Shell (recording):  
-Yeah, this man is an active intelligence officer, very high level, who says that he has personally seen those control panels, the things with the handprints,
+Yeah, this man is an active intelligence officer, very high level, who says that he has personally seen one of those control panels, the things with the handprints,
 
 [00:06:50] Linda Moulton Howe (recording):  
 Right?
@@ -202,10 +202,11 @@ Thank you.
 [00:15:03] Art Bell:  
 Take care. That's Linda Moulton Howe, as I said, acknowledged to be the world's expert on crop circles, animal mutilations, and deeply involved, as you can hear, in this autopsy business.
 
-And by the way, the wreckage photographs-I repeat, the wreckage photographs-to include, listen very carefully now, the panels that Linda just talked about, a very, very good resolution picture of those panels, and the bar with the glyph on it are available on our bulletin board service, which is open now and 24 hours a day. You're welcome to go in there and download one photo- a pho- photo- hello there. Photograph, GIF file, actually, every day, free of charge. That number is area code 702-727-1709. 702-727-1709. Author of more than - I know, it's unbelievable - but a hundred books on the strange and unknown. Here he draws upon his forty years as a psychic researcher to select the eeriest, spookiest, scariest true stories from his own investigations and from his extensive files of paranormal and mysterious. Steiger and his wife Sherry live in Forest City, Iowa, with cats, ghosts, and Scandinavian pixies. We're gonna have to find out what those are. But his latest book, which I do not have a copy of, by the way, is The Awful Thing in the Attic. But you can well imagine that with over 100 books under his belt, that's hard for me to imagine. 100 books under your belt. At any rate, Brad Steiger coming up right after the break.
+And by the way, the wreckage photographs-I repeat, the wreckage photographs-to include, listen very carefully now, the panels that Linda just talked about, a very, very good resolution picture of those panels, and the bar with the glyph on it are available on our bulletin board service, which is open now and 24 hours a day. You're welcome to go in there and download one photo- a pho- photo- hello there. Photograph, GIF file, actually, every day, free of charge. That number is area code 702-727-1709. 702-727-1709. Author of more than - I know, it's unbelievable - but a hundred books on the strange and unknown. Here he draws upon his forty years as a psychic researcher to select the eeriest, spookiest, scariest true stories from his own investigations and from his extensive files of the paranormal and mysterious. Steiger and his wife Sherry live in Forest City, Iowa, with cats, ghosts, and Scandinavian pixies. We're gonna have to find out what those are. But his latest book, which I do not have a copy of, by the way, is The Awful Thing in the Attic. But you can well imagine that with over 100 books under his belt, that's hard for me to imagine. 100 books under your belt. At any rate, Brad Steiger coming up right after the break.
 
-Let me just tell you very quickly that my book, The Art of Talk, is hopefully you've got a pen and pencil there now. My book, The Art of Talk, is available to be ordered right now. Will be shipping this week. Shipping this week if you order now. In addition, I poured my heart and soul into that book, and I think you're going to love it. It is of the highest quality. It's a hardcover book, and you can order it right now, throughout the night, if you can get through. The number is 1-800-864-7991. Take it down, 1-800-864-7991. Now, when we come back, it's off to the strange world of Brad Steiger. This is something I've been waiting for some time to do. A large honor indeed to interview Brad Steiger. It is next.
+Let me just tell you very quickly that my book, The Art of Talk, is hopefully you've got a pen and pencil there now. My book, The Art of Talk, is available to be ordered right now. We'll be shipping this week. Shipping this week if you order now. In addition, I poured my heart and soul into that book, and I think you're going to love it. It is of the highest quality. It's a hardcover book, and you can order it right now, throughout the night, if you can get through. The number is 1-800-864-7991. Take it down, 1-800-864-7991. Now, when we come back, it's off to the strange world of Brad Steiger. This is something I've been waiting for some time to do. A large honor indeed to interview Brad Steiger. It is next.
 
+[00:18:00] Art Bell:  
 And the world famous Brad Steiger. Brad, welcome to the program.
 
 [00:18:09] Brad Steiger:  
@@ -271,7 +272,7 @@ The one th-
 [00:19:59] Brad Steiger:  
 I, I couldn't, I really had no choice, Art. I, um, the, they- when I was five, and I've told this in a number of books, but I had a close encounter with what today we commonly think of as an alien being. I didn't know if it was an elf, a fairy, or whatever. This happened just before I was five.
 
-Interestingly, just only recently, I met a woman who now lives in California, who grew up in the neighboring Iowa town next to mine, who had an experience with the same being at the same time, and we knew it was probably the same or at least a similar being, I should say, because she had an artist commissioned to paint this being. And when I walked into this art gallery, I was overcome because that was the being. I've had several artists try to replicate as I described it, but this was absolutely the closest.
+Interestingly, just only recently, I met a woman who now lives in California, who grew up in the neighboring Iowa town next to mine, who had an experience with the same being at the same time, and we knew it was probably the same or at least a similar being, I should say, because she had an artist commissioned to paint this being. And when I walked into this art gallery, I was overcome because that was the being. I've had several artists try to replicate as I've described it, but this was absolutely the closest.
 
 [00:20:53] Art Bell:  
 Well, do the best you can for us. What was this being? What did it look like?
@@ -323,7 +324,7 @@ It's extremely gory. I went through a piece of machinery that completely could h
 Oh my God!
 
 [00:26:08] Brad Steiger:  
-So again, this was on my parents' wedding anniversary. We were hurrying to get the chores and the work finished so we could go out to eat that night and so celebrate their anniversary, and this is how they ended up celebrating.
+So again, this was on my parents' wedding anniversary, so we were hurrying to get the chores and the work finished so we could go out to eat that night and so celebrate their anniversary, and this is how they ended up celebrating.
 
 So they decided to make a run, and again I was in and out of the body. I went up to first a beautiful light, and then I realized that I was dying. And again the classic, I'm too young to die. I'm 11 years old. And then I thought of my mother. You know my mother. How's my mother going to receive this? And I was instantly beside her. I thought of my friends, and I was instantly beside each one of them. I was free of the limitations of time and space.
 
@@ -331,7 +332,7 @@ So they decided to make a run, and again I was in and out of the body. I went up
 In pain?
 
 [00:26:54] Brad Steiger:  
-No pain. Absolutely no pain. Then, as I said, I was out of the body. I came back to my body, I was farther and farther away from my body. It was harder to get back to my body, and I kept moving toward this light. And then I had a moment of panic when I realized I am dying. And I was shown something I cannot put into words. I've written 134 books, thousands of articles and short stories. Words fail me. I was shown a series of geometric designs, is the only thing I can say. Seeing those designs somehow told me there was a form, a meaning, a sense to life, and I was in a state of ecstasy.
+No pain. Absolutely no pain. Then, as I said, I was out of the body. If I came back to my body, I was farther and farther away from my body. It was harder to get back to my body, and I kept moving toward this light. And then I had a moment of panic when I realized I am dying. And I was shown something I cannot put into words. I've written 134 books, thousands of articles and short stories. Words fail me. I was shown a series of geometric designs, is the only thing I can say. Seeing those designs somehow told me there was a form, a meaning, a sense to life, and I was in a state of ecstasy.
 
 [00:27:45] Art Bell:  
 I've never heard anybody say that before. Geometric designs.
@@ -411,7 +412,7 @@ There's no point. I have had, you know, I certainly am a human being who enjoys.
 I know.
 
 [00:32:12] Brad Steiger:  
-Who then, after they've had their they return, and they don't care who argues with them because they've seen. Now they know they have experienced. So I taught college for a number of years, and the bright young ladies in the department used to set me up with the scientists. So every lunch for me became a debating society. And when I was young and earnest, I did that. I debated, I debated, and tried to sway with intellect and knowledge and footnotes.
+Who then, after they've had their experience, they return, and they don't care who argues with them because they've seen. Now they know they have experienced. So I taught college for a number of years, and the bright young ladies in the department used to set me up with the scientists. So every lunch for me became a debating society. And when I was young and earnest, I did that. I debated, I debated, and tried to sway with intellect and knowledge and footnotes.
 
 And now I realize these are individual mystical experiences. And once you have had one, you cannot be dissuaded. You cannot be told. You don't care what someone thinks or if someone believes or disbelieves because you know it is that noetic sense of knowing. It's beyond reason. Must be beyond intellect.
 
@@ -469,7 +470,7 @@ What I've tried to do in this book, this current book, it is a collection of som
 That's right.
 
 [00:37:02] Brad Steiger:  
-So, in the haunted houses, I really began with the whole idea. I mean, I was like a botanist. If I heard a rare flower was blooming in Brazil, then I went there to be there when the moon came up. So that-that was my attitude. I wanted to investigate as many as possible. And in those days, as I say, I was extremely intellectual. I mean, I was rationalizing, explaining away everything. And then I ran up against things that, you know, could not be explained by squirrels in the attic or knocking water pipes. I mean things that really were [unclear: on the ken].
+So, in the haunted houses, I really began with the whole idea. I mean, I was like a botanist. If I heard a rare flower was blooming in Brazil, then I went there to be there when the moon came up. So that-that was my attitude. I wanted to investigate as many as possible. And in those days, as I say, I was extremely intellectual. I mean, I was rationalizing and explaining away everything. And then I ran up against things that, you know, could not be explained by squirrels in the attic or knocking water pipes. I mean things that really were [unclear: on the ken].
 
 [00:37:37] Art Bell:  
 Sure.
@@ -547,7 +548,7 @@ Yes.
 [00:41:39] Brad Steiger:  
 And the basement, you know, the floor was unlevel, so it had to move uphill, and then it had to part of the cement kind of stopped it. So it normally, even if it did blow in the wind, it would be stopped by this little raising part segment of the floor. But this would move itself and try to close and lock me in to the room.
 
-Now I had a friend of mine, husky, former Green Beret, whose buddy always goes with me. Used to go in these cases. There are some other good-sized men there. So I said, hold the door open. You know, don't let it close because we're trying to pick up impressions here. Sure. When I finally, then when we finished, I said, okay, the darn door wants to be locked. They're closed. Close it and lock it. Well, that was the wrong thing to say, and I said it was a little too much of an attitude. I
+Now I had a friend of mine, a husky former Green Beret, whose buddy always goes with me. Used to go in these cases. There are some other good-sized men there. So I said, hold the door open. You know, don't let it close because we're trying to pick up impressions here. Sure. When I finally, then when we finished, I said, okay, the darn door wants to be locked or closed. Close it and lock it. Well, that was the wrong thing to say, and I said it with a little too much of an attitude. I
 
 [00:42:29] Art Bell:  
 See.
@@ -599,7 +600,7 @@ Ah, so you had insulted this entity.
 [00:45:12] Brad Steiger:  
 Yes, I had. Yes, I had, and I have learned to be circumspect since I was young. Then I was much younger then. Well, then the explorations of different houses, different areas. Again, you were talking. You know how to. We said. I said I don't try to convince people anymore.
 
-There was this one, the house again. Originally, the police asked us to investigate at the time, because so many phenomena. This was a marvelous home, beautiful home in which a former local politician had lived, and when he passed away, his two maiden daughters lived there until their death. But several people had seen every night from the field in which the old stables had been, Papa would materialize, walk across the lawn and into the house, and then you could hear the daughters talking to Papa. I mean, he would come back each night to them who now were getting up in years themselves. I suppose to them they simply went back in time, and it was Papa coming in from checking the horses and having a normal evening with them. So we investigated. The caretaker was very cooperative. The police officer had put me onto the case? You know, was a good friend. He'd taken crop circle pictures for me. He'd taken from. He was the eye in the sky. Sure. The traffic airplane cop.
+There was this one, the house again. Originally, the police asked us to investigate at the time, because so many phenomena. This was a marvelous home, beautiful home in which a former local politician had lived, and when he passed away, his two maiden daughters lived there until their death. But several people had seen every night from the field in which the old stables had been, Papa would materialize, walk across the lawn and into the house, and then you could hear the daughters talking to Papa. I mean, he would come back each night to them who now were getting up in years themselves. I suppose to them they simply went back in time, and it was Papa coming in from checking the horses and having a normal evening with them. So we investigated. The caretaker was very cooperative. The police officer who had put me onto the case, you know, was a good friend. He'd taken crop circle pictures for me. He'd taken from. He was the eye in the sky. Sure. The traffic airplane cop.
 
 [00:46:43] Art Bell:  
 Yes.
@@ -622,7 +623,10 @@ I'm sure shooting at it would have been poorly advised.
 Poorly advised, but I did stick my fingers into it, and it was a tingly, tingly cold feeling. You know, like we feel the cold spot in haunted houses.
 
 [00:48:24] Art Bell:  
-Kind of like I've got on my spine. Brad, hold there for just a second. Oh boy, if that doesn't raise the hackles on the back of your huh, tingly, huh?  The hand into an entity in a tingling feeling. Now, see, you must have been in the classic Steiger mode because there's no way in the world that I'd put my hand inside any entity.
+Kind of like I've got on my spine. Brad, hold me there for just a second. Oh boy, if that doesn't raise the hackles on the back of your huh, tingly, huh?
+
+[00:48:42] Art Bell:  
+The hand into an entity in a tingling feeling. Now, see, you must have been in the classic Steiger mode because there's no way in the world that I'd put my hand inside any entity.
 
 [00:48:55] Brad Steiger:  
 But I have this insatiable curiosity.
@@ -634,10 +638,10 @@ Yeah, obviously, obviously, you're lucky to still be here, from my point of view
 Well, I've been told that by many people.
 
 [00:49:04] Art Bell:  
-I'm sure you have. So, did you just hold your hand in there or pull it out? Or why?
+I'm sure you have. So, did you just hold your hand in there or pull it out, or what?
 
 [00:49:09] Brad Steiger:  
-I, I was respectful. I'd learned respect by that time, you see. And I just, but I just had to. I mean, it was such a, you know, where are you going to get an opportunity like this again? I've, the majority of hauntings are sounds, their feelings, their moans, their groans.
+I, I was respectful. I'd learned respect by that time, you see. And I just, but I just had to. I mean, it was such a, you know, where are you going to get an opportunity like this again? I've, the majority of hauntings are sounds, they're feelings, they're moans, they're groans.
 
 [00:49:26] Art Bell:  
 Yes.
@@ -682,7 +686,7 @@ Good, and you will when we come back. We'll be right back.
 Let me get it straight now. Young woman is going to what is the music? Okay, just let me give me a minute now. Anyway, she goes to this particular office, and much as the case you related, suddenly when she goes there, it is not. She even looks out the window. It's not the campus of today. It's the campus of many years ago. A woman is sitting at the desk, smiles. A very tall woman, a very elegant woman, stands up, walks towards her as if to say, "May I help you?" And I think it was in the what is now one of the music rehearsal or practice rooms. Was at one time then part of the administration. So, finally, then she had - I mean, it was just she was so convinced she had gone back in time when she described it. So eventually, then in a generations, couple generations old yearbook, they found the woman that she had seen, who was a faculty member and described as very statuesque, and it was the picture of the woman she had seen. They were able to trace it. They were able to go back. So here again, she had literally walked back in time. I've had other cases in hotel rooms where people again have walked onto another floor, where obviously it's another time. It's a fascinating, fascinating area.
 
 [00:53:42] Art Bell:  
-Is it worth trying? If somebody wanted to actually try to travel in time, I remember how it was done in Somewhere. Eliminate every possible reference to the current modern world, and then went into a state of very strong concentration and in despair, and then finally, at the right moment, of course, he did travel in time. I wonder, do you think that is possible?
+Is it worth trying? If somebody wanted to actually try to travel in time, I remember how it was done in *Somewhere in Time*: eliminated every possible reference to the current modern world, and then went into a state of very strong concentration and in despair, and then finally, at the right moment, of course, he did travel in time. I wonder, do you think that is possible?
 
 [00:54:07] Brad Steiger:  
 I think it is possible. Now we did it through hypnosis. We did this live on television.
@@ -716,7 +720,8 @@ Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1
 [00:56:44] Art Bell:  
 I've made a deal with Mr. Steiger. Thirty more minutes, he's all mine. Top of the hour after the news, he's all yours, and we'll open the lines then. Hang tight, everybody. We'll get there. Night.
 
-All right, back now to the very much world famous Brad Steiger and Brad. We cut ourselves a little deal here. Your - I absolutely - I'm an animal lover. I love cats and I guess your wife has authored. Did she author or co-author with you a book on animals?
+[00:56:59] Art Bell:  
+All right, back now to the very much world famous Brad Steiger and Brad. We cut ourselves a little deal here. Your - I absolutely love - I'm an animal lover. I love cats and I guess your wife has authored. Did she author or co-author with you a book on animals?
 
 [00:57:17] Brad Steiger:  
 Yes, we have co-authored *Strange Powers of Pets*, *More Strange Powers of Pets*, and now the new one, *The Mystery of Animal Intelligence*. And she feels especially proud of this one because this was written for the teenage audience. It is - be a selection of Scholastic books, so you know the kids get that right in the school with their catalogs and so forth. Or it will be on in bookstores as well too. The myst- and this is all, 100 percent scientific research, The Mystery of Animal Intelligence, and then part of the deal.
@@ -725,7 +730,7 @@ Yes, we have co-authored *Strange Powers of Pets*, *More Strange Powers of Pets*
 What is the - well, before you leave it? I want to understand a little bit about it. What is the premise? How does it approach trying to understand animal intelligence?
 
 [00:58:04] Brad Steiger:  
-The - what we're trying to do in this book is to gain a respect for animal intelligence. We have many recognized zoologists, biologists, and so forth to say that animals are strictly conditioned reflexes.
+The - what we're trying to do in this book is to gain a respect for animal intelligence. We have many recognized zoologists, biologists, and so forth who say that animals are strictly conditioned reflexes.
 
 [00:58:20] Art Bell:  
 That's right. Let me stop you right there. I talked to somebody not very long ago, who said, you know, if I see a raccoon or a rabbit, and I'm driving down the street. I swerve and I squash them every time I get a chance. You know, I thought when I heard that, Brad, if a person, to me, that's almost as much of a sin personally as killing a human being. Now, obviously, it isn't, but the intentional, mindless taking of life.
@@ -863,7 +868,7 @@ Well, Bernard Heuvelmans is the Belgian scientist who has written a number of bo
 Yes.
 
 [01:08:44] Brad Steiger:  
-Ivan Sanderson was one of my mentors. He was a regular on the Garry Moore Morning Show. He was the zoologist that came on like people do others, David Letterman or Johnny Carson.
+Ivan Sanderson was one of my mentors. He was a regular on the Garry Moore Morning Show. He was the zoologist that came on like people do, whether it's David Letterman or Johnny Carson.
 
 [01:08:57] Art Bell:  
 Yes.
@@ -901,7 +906,7 @@ Yes. Now, of course, it's almost de rigueur. You know. That's right. I don't hav
 Oh, that's true. But now I'll move you from there right into the hardware phase. This is from Rick in Reno. He says, "Art, I don't know if you're aware of this, and I wasn't, but Brad co-wrote Al Bielek's book, 'The Philadelphia Experiment and Other UFO Conspiracies.' Actually, I think he probably did about 90% of the writing." And Rick would like to know how much credibility you attach to the Bielek story. I've interviewed Al Bielek. Mm-hmm. Fascinating individual. Mm-hmm. A real story of hardware and time. Yeah. So that kind of brings us full circle. What did you think of his story?
 
 [01:13:21] Brad Steiger:  
-Well, I've been very honest with this. When I did, I did the A-L-E-N-D-E A-N-D-E letters in the '60s, and I wrote a book on the Philadelphia Experiment. Then, it grew out of an article I wrote for Saga Magazine. Remember that wonderful magazine?
+Well, I've been very honest with this. When I did, I did the Allende, Allende letters in the '60s, and I wrote a book on the Philadelphia Experiment. Then, it grew out of an article I wrote for Saga Magazine. Remember that wonderful magazine?
 
 [01:13:41] Art Bell:  
 I do.
@@ -913,7 +918,7 @@ And it brought me the most incredible mail of people who claimed to have had rel
 Yes, sir.
 
 [01:13:57] Brad Steiger:  
-I have to say that something happened. Al, at the time, was the one who quietly provided me with a lot of the information and research. Now, Al, over the year, has become a friend. Wife and I were probably the only people, other than two or three relatives, at his mother's funeral. For example, we've loved this man, and we've had him in our home. We were totally astonished when Al began to say that he was a participant.
+I have to say that something happened. Al, at the time, was the one who quietly provided me with a lot of the information and research. Now, Al, over the year, has become a friend. My wife and I were probably the only people, other than two or three relatives, at his mother's funeral. For example, we've loved this man, and we've had him in our home. We were totally astonished when Al began to say that he was a participant.
 
 [01:14:34] Art Bell:  
 Yes.
@@ -949,7 +954,7 @@ Call Art Bell toll-free west of the Rockies at 1-800-618-8255. 1-800-618-8255. E
 It certainly is. My guest, the incredible, world famous Brad Steiger,
 
 [01:16:10] Brad Steiger:  
-Psychologically, or who brought in discordant energies that really raised Cain. And I've had this happen with Phi Beta Kappas. I've had this happen with Dean's List A students, who again thought intellectually they were superior to all this nonsense, yes, and just were almost psychologically destroyed. So I say, don't play around with.
+Psychologically, or who brought in discordant energies that really raised Cain. And I've had this happen with Phi Beta Kappas. I've had this happen with Dean's List A students, who again thought intellectually they were superior to all this nonsense, yes, and just were almost psychologically destroyed. So I say, don't play around with it.
 
 [01:16:35] Art Bell:  
 Suppose somebody said, "All right, fine. I take it seriously. I want to try to examine this world as Brad Steiger and others have done. I want a serious approach to it. How do you then advise them? We're not going to party it up, but we do want to try a séance or we do want to try a Ouija board or something like that." Then what would you say?
@@ -1006,7 +1011,7 @@ Boise, Idaho.
 Boise, Idaho. All right, Brad. This also occurs to me. Mm-hmm. That's the reason that call resonates with me. Uh-huh. I'll get a little skin mark on one side, then I'll get it in the same place on the other. Interesting. Interesting. What physically could explain? You're not a doctor. I'm not a doctor. No. No. What could explain that?
 
 [01:19:22] Brad Steiger:  
-Again, I think it is your innate desire to be in balance, and that's really the key. I guess that's maybe I didn't mean to sound pompous a minute ago, and I said how seriously we should take it. But the key to all of this is, as my friend Sun Bear would say, the medicine priest, walk in balance. We have to be in balance before we approach any of these spiritual disciplines or spiritual tasks. I think you may have within you, my friend, just an innate desire to be in balance, which expresses itself even, even physical rashes.
+Again, I think it is your innate desire to be in balance, and that's really the key. I guess that's maybe I didn't mean to sound pompous a minute ago when I said how seriously we should take it. But the key to all of this is, as my friend Sun Bear would say, the medicine priest, walk in balance. We have to be in balance before we approach any of these spiritual disciplines or spiritual tasks. I think you may have within you, my friend, just an innate desire to be in balance, which expresses itself even, in physical rashes.
 
 [01:19:54] Art Bell:  
 Boy, did you hit that one on the head? East of the Rockies, you're on the air with Brad Steiger. Hi.
@@ -1054,7 +1059,7 @@ So definitely.
 I know exactly what you're talking about with those images. Isn't that something so few people have responded? And suddenly, look at the feedback we're getting tonight of people who've had that experience.
 
 [01:20:41] Art Bell:  
-I really appreciate your calling. All of it. All right. I interviewed Robert Monroe of the Monroe Institute. Mr. Monroe talks of speaks of multi-levels of ascension. Mm hmm. Is that your view of things? Are there multi - multiple levels of ascension?
+I really appreciate your calling. All of you. All right. I interviewed Robert Monroe of the Monroe Institute. Mr. Monroe talks of speaks of multi-levels of ascension. Mm hmm. Is that your view of things? Are there multi - multiple levels of ascension?
 
 [01:21:06] Brad Steiger:  
 Oh boy, I think there almost have to be, Art. I've always avoided terminology like that. I try to keep everything as simple.
@@ -1063,7 +1068,7 @@ Oh boy, I think there almost have to be, Art. I've always avoided terminology li
 But we have to use words.
 
 [01:21:17] Brad Steiger:  
-We have to use words. Certainly when you're in that, you know, non - nonverbal state when all of this comes together in eternal now. But then you do have to try to translate it. I think there have to be levels, just as I believe in powers and principalities. I believe in hierarchies. I - I'm reluctant and one there's one part of me again that mean cold intellectual part that doesn't want to, and then there's the part of me that experiences and explores that says you have to. I mean, you have to somehow try to put it. Maybe you're dealing with the infinite, but you do have to put it in finite terms if you're going to communicate.
+We have to use words. Certainly when you're in that, you know, non - nonverbal state when all of this comes together in eternal now. But then you do have to try to translate it. And I think there have to be levels, just as I believe in powers and principalities. I believe in hierarchies. I - I'm reluctant and one there's one part of me again that mean cold intellectual part that doesn't want to, and then there's the part of me that experiences and explores that says you have to. I mean, you have to somehow try to put it. Maybe you're dealing with the infinite, but you do have to put it in finite terms if you're going to communicate.
 
 [01:21:55] Art Bell:  
 All right. Are we at, do you suppose, the lowest level? In other words, in our physical bodies, are we at the lowest level? Is everything up beyond us, or are there lower levels, or what do you imagine? I'm. I know I'm asking for a lot of speculation.
@@ -1089,7 +1094,7 @@ Hi, Art. Hi, Brad. Hi. I'm calling from California.
 Okay.
 
 [01:23:47] Caller 3:  
-And I met Brad in 1983 at a [unclear: Dick Strutzman] conference in Arizona, and he told me that I was telling him some of the things that had happened to me, and he told me to write about it. And I am a writer, but I find that I'm - I always have a writing block when it comes to the abductions that I've had and other things.
+And I met Brad in 1983 at a Dick Sutphen conference in Arizona, and he told me that I was telling him some of the things that had happened to me, and he told me to write about it. And I am a writer, but I find that I'm - I always have a writing block when it comes to the abductions that I've had and other things.
 
 [01:24:07] Art Bell:  
 Mm-hmm. It's a good question, Brad. When you're trying to apply, obviously you're successful with that many books. How do you find words to describe the indescribable?
@@ -1102,6 +1107,7 @@ So a little meditation on her part. All right, Brad, sit tight. We'll be back to
 
 And I want to take one more opportunity, if I could, please. My publisher notified me that the first edition of my new book is going to be very shortly gone. I want to thank everybody who has gone crazy buying it. It's out shipping this week. If you would like a copy of my new book called The Art of Talk, which covers Dreamland topics, covers talk radio, covers my life, and by the way, we've got a photograph of a ghost in there. That's what I wanted to talk to you about. Photograph of a ghost. Boy, have I got a good one. It's in my book, and we'll talk about it when we come back. My book. If you'd like to order it, The Art of Talk, call now. 1-800-864-7991. That's 1-800-864-7991. World famous Brad Steiger to get a copy of this program. I repeat now to get a copy of this program, you may call 1-800-917-4278. 1-800-917-4278. And I mentioned a photograph of a ghost in my book. I'm going to be asking. It is in my book. I - there are so many photographs in my book that it's hard to recall them all. But since we're talking about this area, I do have a very very sharp photograph, the best I've ever seen of a ghost. Brad has many in his book. We'll talk to you about that in a moment. Again, the number to order my book before the first edition runs out-I can't believe that's occurring-is 1-800-864-7991. 1-800-864-7991. Do I sound excited about it? I am. Yes.
 
+[01:27:25] Art Bell:  
 Brad Steiger. Hi, Brad.
 
 [01:27:27] Brad Steiger:  
@@ -1129,7 +1135,7 @@ Yeah, well, I've got some of my favorites in the book, as you might suspect.
 Sure.
 
 [01:28:42] Brad Steiger:  
-And then I have the handwriting of a ghost. The famous Borley Rectory in England, called England's most haunted house for years. The entity began writing when one pastor, or this is Presbyterian, moved in, and his wife seemed to really somehow activate this sympathy, a sort of a sympathetical rapport with the entity, and began write to Marianne, the priest - pastor's wife. So one of the investigators of that famous case, Borley Rectory, burned some years ago, but sent me specimens of that handwriting of a ghost. I've included that in the book as well.
+And then I have the handwriting of a ghost. The famous Borley Rectory in England, called England's most haunted house for years. The entity began writing when one pastor, or this is Presbyterian, moved in, and his wife seemed to really somehow activate this sympathy, a sort of a sympathetical rapport with the entity, and began to write to Marianne, the priest - pastor's wife. So one of the investigators of that famous case, Borley Rectory, burned some years ago, but sent me specimens of that handwriting of a ghost. I've included that in the book as well.
 
 [01:29:31] Art Bell:  
 All right. How do people get your latest?
@@ -1159,7 +1165,7 @@ They want to ask for The Awful Thing in the Attic.
 Huh? You know, how come you decided to call that instead of the awful thing in the basement? Everybody knows that bad things are usually in the basement.
 
 [01:30:13] Brad Steiger:  
-Yes, but in a house in architecture, what is the attic? What does that represent? The mind. So the basement is the earthy part where maybe demons exist, but the demons that exist in the mind might be even more fearsome than those that exist in the basement.
+Yes, but in a house in architecture, what is the attic? What does that represent? The mind. So the basement is the earthy part where maybe demons exist, but the demons that exist in the mind might be even more fierce than those that exist in the basement.
 
 [01:30:33] Art Bell:  
 Oh boy, you wouldn't go so far as to say that the better things are in the attic and the more evil, darker things are in the basement.
@@ -1180,10 +1186,10 @@ Ah. All right. Where are you, sir?
 Abilene, Kansas.
 
 [01:31:16] Art Bell:  
-Abilene, Kansas. It's a good question, Brad. It
+Abilene, Kansas. It's a good question, Brad.
 
 [01:31:19] Brad Steiger:  
-Is a good question. These were so colorful and so intricate. Now I have seen some very intricate crop circles, but who can say? Who can say? Maybe this is the prime - primum mobile. You know, maybe that's what I touched, and maybe that's what's showing up in the crop circles.
+It is a good question. These were so colorful and so intricate. Now I have seen some very intricate crop circles, but who can say? Who can say? Maybe this is the prime - primum mobile. You know, maybe that's what I touched, and maybe that's what's showing up in the crop circles.
 
 [01:31:37] Art Bell:  
 Have you seen images?
@@ -1207,7 +1213,7 @@ Jesus is whomever you wish him to be, whomever you want him. This is a powerful.
 That's wonderful. West of the Rockies, you're on the air with Brad Steiger. Hi.
 
 [01:32:24] Caller 5:  
-Yes, hi, Brad. Years ago, you wrote an introduction to a book written by Paul Twitchell called In My Soul I Am Free. And for the listeners who don't know, Paul Twitchell is an out-of-body traveler, a la Robert Monroe. Yeah. And I was wondering, since Paul Twitchell left the physical plane, I believe was around 1971, if you could share some of your experiences with him. I have heard incredible things about this man, who I even heard was able to change the local weather, according to his wishes, and several other phenomenal stories.
+Yes, hi, Brad. Years ago, you wrote an introduction to a book written by Paul Twitchell called In My Soul I Am Free. And for the listeners who don't know, Paul Twitchell is an out-of-body traveler, a la Robert Monroe. Yeah. And I was wondering, since Paul Twitchell left the physical plane, I believe it was around 1971, if you could share some of your experiences with him. I have heard incredible things about this man, who I even heard was able to change the local weather, according to his wishes, and several other phenomenal stories.
 
 [01:33:07] Brad Steiger:  
 Well, I guess you know from reading the introduction. I was present one of those times when he changed the weather.
@@ -1287,7 +1293,7 @@ Well, that's. I think we are here for that reason. I think this is schoolhouse E
 And yet, more and more these days, Brad, there seems to be evidence of the opposite. You know, someone takes a wrong turn down an alley, and children are shot by gangs who have nothing better to do.
 
 [01:38:50] Brad Steiger:  
-This is all part of this unrest, and as I said, these scientists, Art, had studied every aspect of human endeavor, including sociological eruptions, including political unrest, including all of these things. I don't think I've ever been so disappointed. I've been so blessed to have so many of my books achieve you know hundreds, thousands, million copies and so forth. This book did nothing. I think it's one of the most. And I'm not bragging because I edited it. I took this material. I'm not taking credit for this material. I was privileged to put it together. And as I say, I got permission from France, from England, from Europe. Can we quote this? Can we quote that? There were maps and diagrams and charts. It just disappeared.
+This is all part of this unrest, and as I said, these scientists, Art, had studied every aspect of human endeavor, including sociological eruptions, including political unrest, including all of these things. I don't think I've ever been so disappointed. I've been so blessed to have so many of my books achieve you know hundreds, thousands, million copies and so forth. This book did nothing. I think it's one of the most important. And I'm not bragging because I edited it. I took this material. I'm not taking credit for any of this material. I was privileged to put it together. And as I say, I got permission from France, from England, from Europe. Can we quote this? Can we quote that? There were maps and diagrams and charts. It just disappeared.
 
 [01:39:34] Art Bell:  
 Okay. Here's something that I want to ask you that I've been wondering about myself. I have had great success, Brad. You have had great success in your field. Are there quiet moments where you wonder and ponder why and why you're so successful? Whether something special has been given to you, or whether you owe something because of it, or I think every person who achieves some level of success has serious moments of pondering why
@@ -1306,6 +1312,7 @@ And again, I feel blessed. And I feel that people say, my goodness, why do you k
 [01:41:33] Art Bell:  
 Those people worry me as well. Stand by, Brad. We'll be right back. A little bit of business, then we'll be right back.
 
+[01:41:39] Art Bell:  
 Back now, a couple minutes for the bottom of the hour. You there, Brad?
 
 [01:41:42] Brad Steiger:  
@@ -1357,10 +1364,10 @@ And the coming of the Blue Star Kachina.
 Mm-hmm.
 
 [01:42:23] Caller 6:  
-And there is a strong belief amongst the Hopi and other Indian tribes that this Hale-Bopp could be a fulfillment of their prophecy.
+And there is a strong belief amongst the Hopi Indians and other Indian tribes that this Hale-Bopp could be a fulfillment of their prophecy.
 
 [01:42:30] Brad Steiger:  
-Oh, you have - what tribe are you?
+Oh, exactly. You have - what tribe are you?
 
 [01:42:34] Caller 6:  
 I am just researching.
@@ -1407,13 +1414,13 @@ Hi, Jack. Mr. Steiger.
 Yes.
 
 [01:44:25] Caller 7 (Jack):  
-I have. I'm wondering if your familiarity with an author by the name of Brant B R A N D T Kyle from Berkeley, California, published The War in Heaven, 1989, his own press called S.R. Press. He, like yourself, has a - an attention toward - addresses the importance of attention and manifestation and how it empowers the manifestation.
+I have. I'm wondering if your familiarity with an author by the name of Brandt, B-R-A-N-D-T, Kyle from Berkeley, California, published The War in Heaven, 1989, his own press called S.R. Press. He, like yourself, has a - an attention toward - addresses the importance of attention in manifestation and how it empowers the manifestation.
 
 [01:44:47] Unknown Speaker 5:  
 Mm-hmm.
 
 [01:44:48] Caller 7 (Jack):  
-And that perhaps there might be, rather than field of daisies at the edge of the cliff, beyond that, in empowering manifestations and the cultural symbols that we pay attention to and aside from rather than the idea of perceiving conflict as empowering the dark side, rather than acknowledging that there is a war in heaven and that this time of transformation might be a final contest.
+And that perhaps there might be, rather than a field of daisies at the edge of the cliff, beyond that, in empowering manifestations and the cultural symbols that we pay attention to and aside from rather than the idea of perceiving conflict as empowering the dark side, rather than acknowledging that there is a war in heaven and that this time of transformation might be a final contest.
 
 [01:45:13] Art Bell:  
 All right.
@@ -1428,13 +1435,13 @@ All right. You're absolutely right. You've read enough of my books to know that 
 Well, if it is a war and we are the prize, seems like we ought to be rooting for one side or the other, eh?
 
 [01:46:54] Brad Steiger:  
-Well, and that's the ticklish part because by their works you shall know them. But again, as my wife always says so well, how does the negative, the dark side, present itself? It will never present us as ugly monsters. This always going to be the seductive, beautiful things of the - that they will throw at us to delude us and seduce us.
+Well, and that's the ticklish part because by their works you shall know them. But again, as my wife always says so well, how does the negative, the dark side, present itself? It will never present us as ugly monsters. It's always going to be the seductive, beautiful things of the - that they will throw at us to delude us and seduce us.
 
 [01:47:14] Art Bell:  
 Well,
 
 [01:47:14] Brad Steiger:  
-Requires balance. It requires discipline and discernment.
+It requires balance. It requires discipline and discernment.
 
 [01:47:18] Art Bell:  
 Try this on for size. I'll let it haunt you the way it has haunted me.
@@ -1472,7 +1479,7 @@ Okay.
 There you go. Go ahead, man.
 
 [01:49:16] Caller 8:  
-I wonder if Mr. Steiger has opinion on meditation or transcendental meditation.
+I wanted to ask Mr. Steiger his opinion on meditation or Transcendental Meditation.
 
 [01:49:23] Art Bell:  
 All right. I guess that's we've been talking a lot about that. In other words, that is the path to the greater understanding, is it not?

@@ -162,7 +162,10 @@ Yeah, well, it's a lot of fun to do. That's a hobby I've been engaged in for yea
 Oh, I think most of these are coming out of San Diego or this area.
 
 [00:19:58] Art Bell:  
-Oh no! At night, my friend, with a good antenna and a good radio, you can actually listen to the world. I mean, you can hear virtually the whole world in the early hours of the morning, particularly nearing sunrise. You get unusual conditions, and if you're listening very carefully and you know what to listen for, you can hear little islands in the Pacific. You can hear the Caribbean, South America. The whole world opens up to you. AM DXing, that is to say, listening for faraway AM stations is absolutely a blast. From the high desert, I'm Art Bell. We'll be right back. We've had a lot of people that have talked about Area 51 over the years. Very few that have talked about Wright Pat, and certainly of them, nobody who was ever actually in the Air Force there as a guest telling us about Wright Pat. But that's what's that's what's up on the board for tonight. Coming up in about a half hour, between now and then, nothing but unscreened open line calls. We'll be right back. Incidentally, the chair referred to by the caller earlier apparently was a Montauk chair, associated allegedly with time travel, not remote viewing. Although perhaps there's in a way a kind of a connection. Let's go east of the Rockies and say howdy. You're on the air.
+Oh no! At night, my friend, with a good antenna and a good radio, you can actually listen to the world. I mean, you can hear virtually the whole world in the early hours of the morning, particularly nearing sunrise. You get unusual conditions, and if you're listening very carefully and you know what to listen for, you can hear little islands in the Pacific. You can hear the Caribbean, South America. The whole world opens up to you. AM DXing, that is to say, listening for faraway AM stations is absolutely a blast. From the high desert, I'm Art Bell. We'll be right back.
+
+[00:20:34] Art Bell:  
+We've had a lot of people that have talked about Area 51 over the years. Very few that have talked about Wright Pat, and certainly of them, nobody who was ever actually in the Air Force there as a guest telling us about Wright Pat. But that's what's that's what's up on the board for tonight. Coming up in about a half hour, between now and then, nothing but unscreened open line calls. We'll be right back. Incidentally, the chair referred to by the caller earlier apparently was a Montauk chair, associated allegedly with time travel, not remote viewing. Although perhaps there's in a way a kind of a connection. Let's go east of the Rockies and say howdy. You're on the air.
 
 [00:21:15] Caller 4:  
 Hey, what's up, Art?
@@ -173,8 +176,8 @@ You at the moment, sir.
 [00:21:18] Caller 4:  
 Great. Question for you. Haven't heard from the GIS in a while. Are they
 
-[00:21:25] Art Bell:  
-Scheduled for a show very soon?
+[00:21:25] Caller 4:  
+scheduled for a show very soon?
 
 [00:21:27] Caller 4:  
 Okay, wonderful. Okay, that's all I needed to know.
@@ -2115,7 +2118,10 @@ You are, yes.
 Well, I'd like to talk about possibly, you know, once we get climate control under wraps and figuring out a global warming and all that, possibly using Mars as a test dummy before we try it on Earth, but just to try different things to the measure and pretty much just figure out as a test dummy for controlling Earth.
 
 [02:16:34] Art Bell:  
-Well, I'm not sure we're at all ready to change or affect the climate of Mars, but the concept of terraforming Mars is something that absolutely fascinates me. There are certain things we could do, certain launches we could make, programs we could do that would begin to terraform Mars. Now, it would take a very long time to do, but there's no no reason to imagine that if we wanted to, we could not begin a program, or we could begin a program if we wished to initiate eventually an atmosphere on Mars to put things that would become green, you know, release some of the water, start an atmosphere on Mars. Wouldn't that be something? I'm Art Bell. Tim in Denton, Texas, also enjoyed the Lord of War movie. That really was good, good movie. And he reminds me of a quote, and it was, "Where there's a will, there's a weapon." Where there's a will, there's a weapon. We'll be right back. Tamara in LA asks, "Which election was scary to you? The presidential election in two two thousand four, or the congressional election?" Of course, the presidential election is what I was referring to. That was just downright scary, and I would I would think that an awful lot of you would agree with me. It was disputed. It was recounted. It was kind of unsure, and it was just well. It was in this democracy, downright scary. Wildcard line, you are on the air. Hello.
+Well, I'm not sure we're at all ready to change or affect the climate of Mars, but the concept of terraforming Mars is something that absolutely fascinates me. There are certain things we could do, certain launches we could make, programs we could do that would begin to terraform Mars. Now, it would take a very long time to do, but there's no no reason to imagine that if we wanted to, we could not begin a program, or we could begin a program if we wished to initiate eventually an atmosphere on Mars to put things that would become green, you know, release some of the water, start an atmosphere on Mars. Wouldn't that be something? I'm Art Bell. Tim in Denton, Texas, also enjoyed the Lord of War movie. That really was good, good movie. And he reminds me of a quote, and it was, "Where there's a will, there's a weapon." Where there's a will, there's a weapon. We'll be right back.
+
+[02:17:41] Art Bell:  
+Tamara in LA asks, "Which election was scary to you? The presidential election in two two thousand four, or the congressional election?" Of course, the presidential election is what I was referring to. That was just downright scary, and I would I would think that an awful lot of you would agree with me. It was disputed. It was recounted. It was kind of unsure, and it was just well. It was in this democracy, downright scary. Wildcard line, you are on the air. Hello.
 
 [02:18:11] Caller 34 (Dave):  
 Hello.
