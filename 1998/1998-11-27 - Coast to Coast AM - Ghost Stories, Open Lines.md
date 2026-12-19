@@ -547,7 +547,10 @@ Thank you for listening, Art. I hope your audience keeps in mind that the loved 
 All right. Take care, sir. Aloha. All right. That's it. Tonight, all we're doing, as you can already tell, are ghost stories. Real ghost stories. And it's so easy to do. You know why? Because there are so many of them. Almost as many of them as there are you. We'll be right back.
 
 [00:43:28] Art Bell:  
-Actually, it's Ghost to Ghost, Dan. That's right. Ghost stories all night long, all lines. If you have a particularly good one, send me a one-page fax. Tempt me, and I'll call you and let you tell it. Otherwise, we'll take incoming as they come, all night long. My suggestion: turn down the lights, turn up the radio, find a comfortable place, and stay in it. Because there is one thing that is true about this kind of phenomena. It is- when you listen to it, when you consider it, sometimes it manifests. All right, I'm on my way toward being caught up here. Sorry about that. I get caught up in the stories, and it just happens. Here is a gentleman who works or did work. Actually, he did the same thing I did in a 911 dispatch center. I guess fire dispatch center. Where are you, sir?
+Actually, it's Ghost to Ghost, Dan. That's right. Ghost stories all night long, all lines. If you have a particularly good one, send me a one-page fax. Tempt me, and I'll call you and let you tell it. Otherwise, we'll take incoming as they come, all night long. My suggestion: turn down the lights, turn up the radio, find a comfortable place, and stay in it. Because there is one thing that is true about this kind of phenomena. It is- when you listen to it, when you consider it, sometimes it manifests.
+
+[00:44:13] Art Bell:  
+All right, I'm on my way toward being caught up here. Sorry about that. I get caught up in the stories, and it just happens. Here is a gentleman who works or did work. Actually, he did the same thing I did in a 911 dispatch center. I guess fire dispatch center. Where are you, sir?
 
 [00:44:30] Caller 6:  
 I'm in Birch Bay, Washington.
