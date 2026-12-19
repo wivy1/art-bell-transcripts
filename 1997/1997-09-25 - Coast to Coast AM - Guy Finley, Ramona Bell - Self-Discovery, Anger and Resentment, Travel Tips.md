@@ -92,7 +92,7 @@ Yes. And that's what I saw that so clearly. And yet, when I examined it as best 
 Well, if you look at America generally, all across America, we are for the most part not a spiritual people. We are a very very material people.
 
 [00:11:30] Guy Finley:  
-Right. That's exactly right. And this is a I think one of the pressing issues in most of the books that I write is how did this come about? Because you know really our founding fathers, the Constitution, and I don't want to get into it too deeply because I'm not a scholar of these things. But we were not intended to be a democracy, but a republic, and you know all of this business based on the principles of God, and lots of people thought it was divine providence that even got us over here. So everything kind of went screwy in the last couple hundred years. And
+Right. That's exactly right. And this is a I think one of the pressing issues in most of the books that I write is how did this come about? Because you know really our founding fathers, the Constitution, and I don't want to get into it too deeply because I'm not a scholar of these things. But we were not intended to be a democracy, but a republic, and you know it was all of this business based on the principles of God, and lots of people thought it was divine providence that even got us over here. So everything kind of went screwy in the last couple hundred years. And
 
 [00:12:12] Art Bell:  
 So you think we are not what our founding fathers intended for us to be?
@@ -1071,7 +1071,7 @@ Yeah. And I'm I guess what I'm saying is that at a certain point, Art, I think t
 Yes, but a properly directed anger can cause you to grow, Guy.
 
 [01:26:48] Caller 2:  
-That's where I wanted to come in. Sometimes I'll get stuck. I'll get in those situations, and instead of maybe dealing with what I should have done, although it might get me in trouble, I'll think of something to say to a rebuttal to something that would have made me mad at the time. Hours later, and maybe punch my pillow, you know, and then and never deal with it and never bring it up. And that's I was thinking that maybe this your book is probably for someone more like me than compared to someone like Art who was not afraid of that knock on the door if he was to be a salesman and not afraid of the answer no. Where I'm that type, and I might get this book. What would you say to that?
+That's where I wanted to come in. Sometimes I'll get stuck. I'll get in those situations, and instead of maybe dealing with what I should have done, although it might get me in trouble, I'll think of something to say to a rebuttal to something that would have made me mad at the time. Hours later, and maybe punch my pillow, you know, and then and never deal with it and never bring it up. And that's I was thinking that maybe this your book is probably for someone more like me than compared to someone like Art who was not afraid of that knock on the door if he was, you know, to be a salesman and not afraid of the answer no. Where I'm that type, and I might get this book. What would you say to that?
 
 [01:27:34] Guy Finley:  
 I'm suggesting that much of our life is spent with the view that we need to overpower situations that seem to be taking power away from us.

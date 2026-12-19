@@ -574,10 +574,10 @@ All right. I mean, really put him to the test, folks. Demand that he have proof 
 Hi. Hi, Art. It's been a while since I last talked to you. I was the one that sent in a tape to you of Willie Nelson and another interview of Dr. David Viscott, or the late Dr. David Viscott talking with the professor from Temple.
 
 [00:42:31] Art Bell:  
-Yes,
+Yes, sir.
 
 [00:42:31] Caller 12:  
-I haven't heard you mention any of it yet.
+And I haven't heard you mention any of it yet.
 
 [00:42:33] Art Bell:  
 No, I have not yet.
@@ -2914,7 +2914,7 @@ Just got your book this weekend, and I've read about half of it so far, and it's
 You're a fast study.
 
 [03:00:42] Caller 37 (Eric):  
-Unusual for me.
+Well, that's unusual for me.
 
 [03:00:44] Art Bell:  
 Well, I'm glad you're enjoying it. It is a good book.

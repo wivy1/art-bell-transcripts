@@ -803,7 +803,7 @@ Right, because that's there's a lot of technology, and it seems kind of funny we
 Yeah.
 
 [01:00:55] Caller 7 (Gary):  
-I also want to suggest a couple guests that you had on before I go, and now I can't remember their names, but there were pretty good shows, and I started listening back in November.
+I also want to suggest a couple guests that you had on before I go, and now I can't remember their names, but there were pretty good shows, and I started listening to them back in November.
 
 [01:01:06] Art Bell:  
 What were they about?
@@ -1109,7 +1109,7 @@ Yeah, but you see, that's what it would not have. Well, thank you very much. And
 Hello, Art Bell.
 
 [01:16:00] Art Bell:  
-Yes, sir.
+Yes, sir. Where are you?
 
 [01:16:01] Caller 12:  
 How you doing?

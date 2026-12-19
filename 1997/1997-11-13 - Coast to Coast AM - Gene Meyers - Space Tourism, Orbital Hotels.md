@@ -143,7 +143,7 @@ Number two would be about six, and from that point on, they'd be about four each
 $4 billion. And each one of these would carry and hold 300 tourists.
 
 [00:30:42] Gene Meyers:  
-Right, and they wouldn't be jammed in the way they are in Remember, a crowded 747 can hold about 500 people.
+Right, and they wouldn't be jammed in the way they are in a 747. Remember, a crowded 747 can hold about 500 people.
 
 [00:30:49] Art Bell:  
 Oh, I know.
@@ -392,7 +392,7 @@ There probably wouldn't be. There would be, you know, the whole thrill of it. I 
 No, no, I understand, but I mean, eventually, you know, after the probably they wouldn't let you smoke up there. Boy, there's a downside. Anyway, but I was going to say after the cigarette, why then you're going to go to sleep, and when you go to sleep, you don't want to be sort of floating around, bumping into things, so you wouldn't have a traditional bed as we know them.
 
 [00:54:41] Gene Meyers:  
-But now the astronauts on the shuttle sleep in sleeping bags attached to the wall, and something like that. You know, a variation of that may be what would end up being used here.
+But now the astronauts on the shuttle sleep in sleeping bags that are attached to the wall, and something like that. You know, a variation of that may be what would end up being used here.
 
 [00:54:52] Art Bell:  
 I see.
@@ -404,7 +404,7 @@ The big advantage of these ring stations is that people could go back to their s
 Activities.
 
 [00:55:19] Gene Meyers:  
-Pleasurable activities, right? One of the other things that that a lot of seniors find not seniors, but I guess guys my age, I hate to say, from on up, find fascinating is that when you're in zero g, all of the astronauts have commented on this. The blood that gravity normally pulls down to your legs, right, floats up to your upper body. So your chest fills out. The astronauts' chests expand by two to three inches, which I would think would be fascinating to women in their forties and beyond.
+Pleasurable activities, right? One of the other things that that a lot of seniors find not seniors, but I guess guys my age, I hate to say, from their 50s on up, find fascinating is that when you're in zero g, all of the astronauts have commented on this. The blood that gravity normally pulls down to your legs, right, floats up to your upper body. So your chest fills out. The astronauts' chests expand by two to three inches, which I would think would be fascinating to women in their forties and beyond.
 
 [00:55:54] Art Bell:  
 You mean they suddenly bloom?
@@ -494,7 +494,7 @@ To talk with Art Bell from east of the Rockies, dial 1-800-825-5033. That's 1-80
 Once again, here I am. Can you imagine, folks? I mean, sit back and think about it for a moment. How about thirty days in space on a luxurious space station, where you'd have pleasures in the night and the day? Which, by the way, would occur every roughly ninety minutes. You'd hit the terminator, so you'd have nighttime every ninety minutes. Oh my! Carnal delights. Every ninety minutes. But how many people would die in space? Well, anyway, we'll get back to Mr. Gene Meyers and his incredible idea in a moment. All right. Back now to Gene Meyers. Gene, here we are again. Now, who have you approached about this?
 
 [01:03:37] Gene Meyers:  
-Well, initially, when I first learned about this thing, I went to the aerospace companies. Martin Marietta, which was the company that built the tanks back then, Rockwell, shuttles,
+Well, initially, when I first learned about this thing, I went to the aerospace companies. Martin Marietta, which was the company that built the tanks back then, Rockwell, who built the shuttles,
 
 [01:03:45] Art Bell:  
 Right?
@@ -1199,7 +1199,7 @@ All right. Good. Then we'll do that next hour, and we'll really, honestly, folks
 Art Bell is taking your calls on the wildcard line at area code 702-727-1295. That's area code 702-727-1295. First-time callers may reach Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell.
 
 [02:04:31] Art Bell:  
-It is tomorrow night, or more likely tonight, actually. Whitley Strieber will be my guest, and Whitley boy has Whitley got something for you, and I'm not even going to give it away. That's tomorrow night. Then Monday night, Tuesday morning, it's going to be David Adair. Remember David? David's a rocket scientist. As a matter of fact, a friend of Gene's. And guess what? David just called. And while he doesn't have computer presentations of the photographs available yet, David Adair just faxed me a conceptual picture of this space station. This our globe, and what I did is I took the fax and held it up in front of my studio live cam. So if you want to see what it would look like, go on up to my website right now and click on the studio live studio cam, and you will see. It is `www.artbell.com`. Again, my guest Gene Meyers, the idea absolutely out of this world, and we're going to get to your calls, and we'll take calls, a lot of calls here coming up this hour. I promise. All right. Back now to my guests. We're going to really try to lay into the easy to do because there are so many questions, and just one more comes to mind, and that is this. Again, it's a very sensitive subject. NASA doesn't talk about sex in space, but obviously, it's going to be something widely explored by anybody who could manage to get on board this luxurious space station that you have planned. Do you have? Is there any way that we can talk about it here on the air? Any conception, any idea of what sex in space would be like compared to sex down here on the ground?
+It is tomorrow night, or more likely tonight, actually. Whitley Strieber will be my guest, and Whitley boy has Whitley got something for you, and I'm not even going to give it away. That's tomorrow night. Then Monday night, Tuesday morning, it's going to be David Adair. Remember David? David's a rocket scientist. As a matter of fact, a friend of Gene's. And guess what? David just called. And while he doesn't have computer presentations of the photographs available yet, David Adair just faxed me a conceptual picture of this space station, this tourist paradise that would circle our globe. And what I did is I took the fax and held it up in front of my studio live cam. So if you want to see what it would look like, go on up to my website right now and click on the studio live studio cam, and you will see. It is `www.artbell.com`. Again, my guest Gene Meyers, the idea absolutely out of this world, and we're going to get to your calls, and we'll take calls, a lot of calls here coming up this hour. I promise. All right. Back now to my guests. We're going to really try to lay into the easy to do because there are so many questions, and just one more comes to mind, and that is this. Again, it's a very sensitive subject. NASA doesn't talk about sex in space, but obviously, it's going to be something widely explored by anybody who could manage to get on board this luxurious space station that you have planned. Do you have? Is there any way that we can talk about it here on the air? Any conception, any idea of what sex in space would be like compared to sex down here on the ground?
 
 [02:06:41] Gene Meyers:  
 Well, I've actually given probably more thought to this than I should have. But it, but a lot of people that have you know that that have asked me about this. This is one of the first questions, well not the first, but probably the third question that comes up after they get to know me a little bit. I would think that just from a sensation point of view, being able to float with absolutely nothing touching you, no no walls or no bed sheets or not floating in water, having no contact with anything on your skin except the touch of your partner. Your partner would be a incredibly. I think it would just magnify the sensations. Even something as simple as a kiss, you know, closing your eyes and being touched in different places by this person with no other physical contact going on at all, would be, I would think, astounding. Astounding. You can, you know, the positions you can pretty much leave that up to your imagination. In fact, I spoke with a television producer a couple of days ago. When I told him that the first of these habitable tanks could be ready in about eighteen months, yes, he asked if these zero g suites might be set up inside that, and I said, yeah, that would be a test, you know, case to go ahead and do different layouts for those zero g rooms, and he said, "Would it be possible to?" What it came down to is he wanted to do a like a two hour video on sex in space, but do it in a very refined sort of way. You know, there'd be a lot of preparations for the flight and what the suites would look like and what the eventual ring station would look like and that sort of thing. But then he wanted to know if it'd be possible with the first construction crews that went up to actually send up a one or two couples whose main purpose on the station would be to go through these different romantic possibilities.
@@ -1283,7 +1283,7 @@ So you would build velocity very slowly.
 Yeah, you build velocity slowly. The figures I've seen on the fuel requirements are about twice as much fuel as it takes to get all of the tanks in orbit in the first place. You can actually fly the space shuttle to the moon and back if you had an additional external tank full of fuel sitting in orbit. The shuttle could drop off the empty tank that it used to get into orbit, then attach itself to this.
 
 [02:14:59] Art Bell:  
-Could one of these stations consistently going between the Earth and the Moon?
+Could you keep one of these stations consistently going between the Earth and the Moon?
 
 [02:15:07] Gene Meyers:  
 Yeah, that's that would be the most economical way to do it as far as fuel goes. You'd burn up a lot of fuel getting it up to this velocity, and then you could set it in this sort of automatic figure eight trajectory where it would go up to the Moon and swing around the back of the Moon and come back out and break out on its own, or with a very very slight expenditure of fuel, break out and head back for the Earth.
@@ -1469,7 +1469,7 @@ It's pretty long, and they've gotten it down now to about four. I think four or 
 As far as I know, I thought that the turnaround time was just that the shuttle has to land horizontally, then they have to take that shuttle to the assembly building, stand it upright, attach the boosters to the tank, attach the whole thing to the tank, move this, and then move it out of the assembly building to the launch pad. Just that process is what takes so much time.
 
 [02:34:12] Gene Meyers:  
-Yeah, that's one of the very time-consuming aspects of it. Another is that they literally have to pull out a lot of the guts of the shuttle and replace it on each flight because some of the original components were not designed for you know to last anywhere near 20 years. That that whole fleet was only supposed to be in five to ten years, and then they were supposed to be replaced.
+Yeah, that's one of the very time-consuming aspects of it. Another is that they literally have to pull out a lot of the guts of the shuttle and replace it on each flight because some of the original components were not designed for you know to last anywhere near 20 years. That that whole fleet was only supposed to be in operation for five to ten years, and then they were supposed to be replaced.
 
 [02:34:33] Art Bell:  
 So you're saying all of this could be vastly improved in a second generation, which would be about a quarter of the price.
@@ -1778,7 +1778,7 @@ All right. A little more to go, Gene, and we're all done. Gene Meyers is my gues
 Art Bell is taking your calls in the Kingdom of Nye, from east of the Rockies at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222. That's 702-727-1222. This is Coast to Coast AM with Art Bell. Now here again is Art.
 
 [03:05:16] Art Bell:  
-It is, and I keep interrupting Ross. Sorry about that. That's Ross, the voice of God. Wanna take a ride? Never going to forget that in contact. It seems to apply. Gene Meyers is my guest, and we're talking about Space Islands Project. Now, literally putting something up there that actually many somethings ultimately that would accommodate three hundred guests at once. Two weeks a month, circling the Earth in zero g or half g. How does that sound? I know your dad. Maybe going to the moon. Another one that you could hitch a ride with and moon, literally skimming the surface of the moon, and then returning to Earth. All of this possible in a very few years, for real, folks. For real, not science fiction, but what could be science fact in a very, very short time. So, if you have any questions or comments for Gene, you're welcome to make them. We've got a final segment coming up. Absolutely. Now, again, back to Gene Meyers, who's probably getting heavy lidded by now and beginning to slowly get tired, huh?
+It is, and I keep interrupting Ross. Sorry about that. That's Ross, the voice of God. Wanna take a ride? Never going to forget that in contact. It seems to apply. Gene Meyers is my guest, and we're talking about Space Islands Project. Now, literally putting something up there that actually many somethings ultimately that would accommodate three hundred guests at once. Two weeks a month, circling the Earth in zero g or half g. How does that sound? I know your dad. Maybe going to the moon. Another one that you could hitch a ride with and go to the moon, literally skimming the surface of the moon, and then returning to Earth. All of this possible in a very few years, for real, folks. For real, not science fiction, but what could be science fact in a very, very short time. So, if you have any questions or comments for Gene, you're welcome to make them. We've got a final segment coming up. Absolutely. Now, again, back to Gene Meyers, who's probably getting heavy lidded by now and beginning to slowly get tired, huh?
 
 [03:06:33] Gene Meyers:  
 Well, I used to work graveyard and second shift for probably 15 of the last 20 years. I really like the night shift, people.

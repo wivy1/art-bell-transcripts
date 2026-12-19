@@ -356,7 +356,7 @@ Well, I learned more about him actually through being there while he was there t
 So he never talked to you about it. He never admitted the crime.
 
 [00:33:05] Merle Haggard:  
-Oh, he never admitted the crime to anybody. He wrote two books while he was there. One on carbon paper, and he wrote one book and got it out, and he stirred up so much problems for him that they didn't want him to write another one. So he wrote another one on carbon paper.
+Oh, he never admitted the crime to anybody. He wrote two books while he was there. One of them on carbon paper, and he wrote one book and got it out, and he stirred up so much problems for him that they didn't want him to write another one. So he wrote another one on carbon paper.
 
 [00:33:20] Art Bell:  
 Huh? So he was a very bright man,
@@ -413,7 +413,7 @@ I really believe, Art, there is an increased endeavor from the dark side to make
 Yeah, I would have to agree. You know, if there's really evil, and I think there is, if there's really God, then there's probably the opposite. There's opposites for everything else. So
 
 [00:38:56] Merle Haggard:  
-Well, that's the way I look How could there be the evil on this earth without there being the opposite somewhere else?
+Well, that's the way I look at the - how could there be the evil on this earth without there being the opposite somewhere else?
 
 [00:39:08] Art Bell:  
 That's right. That's right. And I wonder if the evil side is going through some sort of stronger time or working on being victorious or something. I don't know.
@@ -464,7 +464,7 @@ That was some kind of, uh, what was that officially? Isolation?
 The—it was a turning point for me. It was that it was isolation. It was actually where my life turned around. I never went back. I never had any more problems. I came out and I was one of the two percent that go to jail and come out and was fortunate in the fact that I was able to prove my worth out here with my talent and had it catch hold early on in my parole and was able to get off parole and then later on President Reagan gave me a full and unconditional pardon.
 
 [00:48:34] Art Bell:  
-You think of jails? I mean, you said you're among the two percent, but you also said that you know you learned a lot about how to commit crimes in jail. So you must have some views on jail in general. Are these just training places for, in other words, should the young be separated from the hard criminals? Should there not be jail the way we know it? How would you change?
+What do you think of jails? I mean, you said you're among the two percent, but you also said that you know you learned a lot about how to commit crimes in jail. So you must have some views on jail in general. Are these just training places for, in other words, should the young be separated from the hard criminals? Should there not be jail the way we know it? How would you change?
 
 [00:48:55] Merle Haggard:  
 I tell you, it's become a business now, and we're putting each other in jail for things that that we wouldn't have gone to jail for a few years ago. This it's not a dope war that we got going on. We're a drug war. It's a war against the people and the people's privacy. The security at the airports is ridiculous. They haven't found one bomb, and they've cost the public an enormous amount of money. The airline's a lot of money. They scare the hell out of people.

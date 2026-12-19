@@ -1097,7 +1097,7 @@ So that's the only reason I called.
 Oh, that's plenty. That's plenty of reason to call, my friend.
 
 [01:02:48] Caller 11 (James):  
-I listen to you, since my son's now 17, on 610 AM in Columbus, Ohio, is where I listened to you from back in the day.
+I listened to you, since my son's now 17, on 610 AM in Columbus, Ohio, is where I listened to you from back in the day.
 
 [01:03:00] Art Bell:  
 Okay, well, thank you very, very much for the call. And yes.
@@ -1990,7 +1990,7 @@ But now here you are, so you've got to finish up your story.
 [01:45:17] Caller 18 (James):  
 Okay. Well, this girl, she seemed to try to warn me to stay off this road, to stay away from the church. And now that we're actually seeing this little girl that was from my nightmares standing on the porch of this abandoned church, flailing around at two or three o'clock in the morning when there are no houses in the area. There's no houses on this road. It's just a little side road that this church happens to reside on now. What is a five or six year old girl who just- It's just unnatural.
 
-And as we're going down the road, my friend asked me if I'm seeing the same thing that he's seeing. I said I don't know. I'm too terrified to look over in that direction. So I, as we're going down the road, a huge owl swoops down at our car, almost smashing our windshield. Needless to say, we never went down that road ever again. But my friends who did happen to travel down that road said that it's always an eerie feeling whenever they stopped at the church, you know the church would just happen to be a stopping point to get a spooky feeling.
+And as we're going down the road, my friend asked me if I'm seeing the same thing that he's seeing. I said I don't know. I'm too terrified to look over in that direction. So I, as we're going down the road, a huge owl swoops down at our car, almost smashing our windshield. Needless to say, we never went down that road ever again. But my friends who did happen to travel down that road said that it's always an eerie feeling whenever they stop at the church. You know, the church just happened to be a stopping point to get a spooky feeling.
 
 [01:46:36] Art Bell:  
 Yeah, I'm more concerned about the girl. Anything more on her?
@@ -2068,7 +2068,7 @@ Mhm.
 Even while you're in the dream, I hear you. Yes. Yeah.
 
 [01:49:46] Caller 19:  
-Well, I was in the dream. So, but then I realized he's walking towards the payphone, which is facing me, and he's got his back to me, and I suddenly realize, "Wait a minute! If I pay attention right now, real close, I can probably tell."
+While I was in the dream. So, but then I realized he's walking towards the payphone, which is facing me, and he's got his back to me, and I suddenly realize, "Wait a minute! If I pay attention right now, real close, I can probably tell."
 
 [01:50:00] Art Bell:  
 Oh, you're kidding! Kidding! You're going to get his number.
@@ -2092,7 +2092,7 @@ So I watched him, and I could see just I couldn't see the numbers, but I could s
 Oh sure.
 
 [01:50:22] Caller 19:  
-And I knew I figured out which numbers he pushed, and I kind of forced myself to wake up, and I'm repeating the number over and over and over, force myself somehow to wake up. I turn on the light. I told my friend, "Oh my God, get me a pen. I've got to write this number down." And I wrote it down, but it was like two o'clock in the morning.
+And I knew I figured out which numbers he pushed, and I kind of forced myself to wake up, and I'm repeating the number over and over and over. Forced myself somehow to wake up. I turned on the light. I told my friend, "Oh my God, get me a pen. I've got to write this number down." And I wrote it down, but it was like two o'clock in the morning.
 
 [01:50:41] Art Bell:  
 Huh.
@@ -2738,7 +2738,7 @@ Yes, sir.
 [02:20:57] Caller 24 (Michael):  
 So, in the gold on the top of this hill, as well, there's a mausoleum dedicated to one of the Dashwood family who had his heart. He died in the Crusades. He had, excuse me, while I'm a cough. He had his heart brought back because he died there in the Holy Land. Brought back and there was a whole huge mausoleum built just to hold his heart.
 
-Now this might sound a bit spooky, but it wasn't. It was a beautiful, beautiful setting. So he sits down on the edge of this graveyard, looking down the valley towards Oxford, and he gets a beer out, half a dozen girls and half a dozen lads, and months, and as you can imagine, we sort of broke up and mixed up into groups.
+Now this might sound a bit spooky, but it wasn't. It was a beautiful, beautiful setting. So we sit down on the edge of this graveyard, looking down the valley towards Oxford, and he gets a beer out, half a dozen girls and half a dozen lads, and months, and as you can imagine, we sort of broke up and mixed up into groups.
 
 [02:21:54] Art Bell:  
 Okay, Michael, we're short on time here, so we've got to get to it.

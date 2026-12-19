@@ -1667,10 +1667,10 @@ You caught me in the middle of eating some lunch here. I wanted to ask a questio
 Lunch.
 
 [02:35:58] Art Bell:  
-I was going to say the same thing.
+I was going to say the same thing as well.
 
 [02:36:00] Caller 9 (David):  
-I work at night.
+Well, I work at night.
 
 [02:36:01] Art Bell:  
 Oh, okay.
