@@ -381,13 +381,10 @@ And so and I and it's like I took off out the door and around the corner, and ju
 Doesn't sound like it to me.
 
 [00:37:17] Caller 6 (Craig):  
-I don't know. So what do you? How do you? What do? What do you take from that? Art. That's
+I don't know. So what do you—how do you—what do—what do you take from that, Art?
 
 [00:37:22] Art Bell:  
-I don't know. Are you? Are you going?
-
-[00:37:23] Caller 6 (Craig):  
-Experience.
+That's a strange experience. I don't know. Are you? Are you going?
 
 [00:37:23] Art Bell:  
 Are you? Did you go to Alaska?
