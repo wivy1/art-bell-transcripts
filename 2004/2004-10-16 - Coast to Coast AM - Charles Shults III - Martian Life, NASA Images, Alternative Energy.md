@@ -397,7 +397,13 @@ What are the implications? Assuming that NASA suddenly announced that yes, irref
 Well, first off, it would mean that many of the conclusions that they had drawn and stuck to very publicly over years past were in fact completely wrong. And so you could see that any of the things that they'd said about the conditions on Mars would then be called into question. And there are a lot of very good people who've done research and posted things, and their name is attached to this, and their reputations would suffer. And there obviously would not be everyone in on such a plot, you know. Surely there are many very good and honest people working on this data, and they're just dying to say what they've discovered. And they're obviously being told by someone, no, you're not allowed to say that, or well, we'll eventually get around to saying that. Implications, well, I suppose there's not very many government agencies I trust. I don't know about you.
 
 [00:57:26] Art Bell:  
-No, you know, as I've grown, when I was young, Sir Charles, I did trust them, and most Americans did. I can, I'm old enough. I'll be 60 in June, and so I can remember a day when, boy, I'll tell you what, when the FBI came on TV and said something, you could take it to the bank. Absolutely. I mean, there was that day in America, and we have had so many lies told to us, and so many conspiracies that frankly have come true, that Americans have become rather cynical, and I'm one of them. That happens with age, as you watch these things unfold. And so no, we don't trust government.
+No, you know, as I've grown, when I was young, Sir Charles, I did trust them, and most Americans did. I can, I'm old enough. I'll be 60 in June, and so I can remember a day when, boy, I'll tell you what, when the FBI came on TV and said something, you could take it to the bank.
+
+[00:57:47] Charles Shults III:  
+Absolutely.
+
+[00:57:48] Art Bell:  
+I mean, there was that day in America, and we have had so many lies told to us, and so many conspiracies that frankly have come true, that Americans have become rather cynical, and I'm one of them. That happens with age, as you watch these things unfold. And so no, we don't trust government.
 
 [00:58:09] Charles Shults III:  
 Well, and that's exactly the thing. When I was a child, I thought NASA was the greatest thing there ever was, and I was very inspired. And the actions of the astronauts, very courageous people who went and risked their lives for exploration and discovery, without a question, that's a fantastic thing. And it took a great number of very honest, hardworking, and technically minded people to put that program together to get things to work, and to then to make discoveries of this sort over the last few months, it really is disheartening to say the least. I've got almost no confidence in anything presented by NASA at this point.
@@ -1720,7 +1726,13 @@ It's so endearing.
 And you know that antenna that you've got, Art. That's a tremendous induction area. It gets inducing currents throughout its entire circumference.
 
 [02:41:56] Art Bell:  
-It is. It is something to behold. It really is. All right, thank you very much, caller, and take care. First time caller line, you're on the air with Sir Charles Shults. Hello.
+It is. It is something to behold. It really is.
+
+[02:41:59] Caller 14:  
+All right.
+
+[02:41:59] Art Bell:  
+Thank you very much, caller, and take care. First time caller line, you're on the air with Sir Charles Shults. Hello.
 
 [02:42:04] Caller 15 (Tom):  
 Well, hi, Art. This is Tom in San Diego, listening on 600 KOGO.
@@ -1756,7 +1768,13 @@ Yes.
 Practical way to get this mass up there that we need to generate this electric.
 
 [02:43:04] Art Bell:  
-Oh, what a wonderful question! Very good question. Yes. You know they're working on it right now. Actually, proposing it officially in NASA, an elevator to space. What do you know?
+Oh, what a wonderful question!
+
+[02:43:06] Charles Shults III:  
+Very good question, yes.
+
+[02:43:07] Art Bell:  
+You know they're working on it right now. Actually, proposing it officially in NASA, an elevator to space. What do you know?
 
 [02:43:16] Charles Shults III:  
 Okay, I'll take the last one first. The space elevator. Basically, this would be made of fullerene compounds, a whisker of material made of carbon that's stronger than diamond. And estimates that I've worked on show that a length 3,400 kilometers long could support its own weight.
@@ -1927,7 +1945,13 @@ I knew it,
 But you know, you have to maintain some discretion.
 
 [02:51:00] Art Bell:  
-What a place to leave somebody like me! I'm truly sorry about that. Right, it has been a pleasure having you here, it really has, and we're going to do it again. Absolutely, my friend. Take care.
+What a place to leave somebody like me! I'm truly sorry about that. Right, it has been a pleasure having you here, it really has, and we're going to do it again.
+
+[02:51:13] Charles Shults III:  
+Absolutely, my friend.
+
+[02:51:14] Art Bell:  
+Take care.
 
 [02:51:15] Charles Shults III:  
 Thank you.

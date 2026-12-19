@@ -2393,7 +2393,13 @@ And it, NASA, what is it? The Jet Propulsion Laboratory was involved with it for
 All right, look, a lot of people want to talk to you. West of the Rockies. You're on the air with Robert Dean. Good morning.
 
 [02:16:49] Caller 6 (Robert):  
-Good morning, Art. Hi. I'm a longtime listener. My name is Robert. I'm in New Mexico.
+Good morning, Art.
+
+[02:16:50] Art Bell:  
+Hi.
+
+[02:16:51] Caller 6 (Robert):  
+I'm a longtime listener. My name is Robert. I'm in New Mexico.
 
 [02:16:54] Art Bell:  
 Yes, sir.

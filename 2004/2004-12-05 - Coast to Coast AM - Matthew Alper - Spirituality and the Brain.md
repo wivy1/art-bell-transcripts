@@ -1569,7 +1569,13 @@ You know, the first time, folks on the show, Matthew was so naive, and it was so
 Actually, in the end, it was for the best. I mean, yes, of course, I got the usual hate calls, just like I still get hate emails. But in the end, I got calls from bookstores all across the country, and once again, I want to thank you, as I have many times. You are my patron saint, and the day that I do see God and I believe in angels, I'm going to know that you were sent as my guardian.
 
 [02:05:43] Art Bell:  
-Oh boy, I am going to have hard time sleeping with that one tonight. Yeah. All right. So your email address is?
+Oh boy, I am going to have hard time sleeping with that one tonight.
+
+[02:05:48] Matthew Alper:  
+Yeah.
+
+[02:05:48] Art Bell:  
+All right. So your email address is?
 
 [02:05:52] Matthew Alper:  
 Well, what I if people go to W W dot `godpart.com`,

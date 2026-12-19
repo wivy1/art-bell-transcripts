@@ -392,7 +392,13 @@ That's right.
 All right. All right. Let's very quickly, John. What the heck is the Hutchison effect? What is it really?
 
 [00:42:11] John Hutchison:  
-In a nutshell. Sure. I'll try my best. It's using a lot of RF frequencies, electrostatic energy, high voltage types of effect, and it seems to form at a distance away from the operating apparatus to create a known- There's been papers written up on this by Andrei Sakharov and René-Louis Vallée. It causes a sort of interdimensional shift.
+In a nutshell? 
+
+[00:42:12] Art Bell:  
+Sure.
+
+[00:42:12] John Hutchison:  
+I'll try my best. It's using a lot of RF frequencies, electrostatic energy, high voltage types of effect, and it seems to form at a distance away from the operating apparatus to create a known- There's been papers written up on this by Andrei Sakharov and René-Louis Vallée. It causes a sort of interdimensional shift.
 
 [00:42:38] Art Bell:  
 You're now believing it's an interdimensional shift. Please back up for me. You said RF fields, right?

@@ -1709,7 +1709,13 @@ I'm sure that's certainly true, Jim.
 Yeah, you know, like I said before, it's like it doesn't really matter who does it first. It's like somebody has to step up to the plate and say, "Hey, look, this is that we're in a very dangerous situation." You know, a lot of different on a lot of different levels, and we need to you know develop a real practical, you know, cost-effective plan to get out of the mess we're in, and you know, and energy security plays a you know one role in it. I mean, it's like you know we say, oh gee, my payback is a long time, but you know what happens when your computer crashes because you do you know don't have energy coming from the normal source? You know what does that cost? And what happens if you don't have energy and it's 117 degrees for five days because you don't have solar? You know, there's you know it's almost like the poison is so cheap we have to keep taking it.
 
 [01:38:33] Art Bell:  
-Yes, the poison is so cheap we have to keep taking it. And even though the gas prices are high, your statement is also true. People may be hurting, they may be screaming and complaining, but they're still paying and they're still receiving. So for as long as that can go on, Jim, is there any real chance, any real hope of the kind of change that you're talking about? It may occur on a small scale, but it's not going to really get underway until what this caller said begins to happen. Skyscrapers getting turned off for a couple hours. Oh yeah, then you start looking at alternatives.
+Yes, the poison is so cheap we have to keep taking it. And even though the gas prices are high, your statement is also true. People may be hurting, they may be screaming and complaining, but they're still paying and they're still receiving. So for as long as that can go on, Jim, is there any real chance, any real hope of the kind of change that you're talking about? It may occur on a small scale, but it's not going to really get underway until what this caller said begins to happen. Skyscrapers getting turned off for a couple hours.
+
+[01:39:05] Jim Bell:  
+Oh yeah.
+
+[01:39:06] Art Bell:  
+Then you start looking at alternatives.
 
 [01:39:08] Jim Bell:  
 Well, we have experienced that here. You know, people are kind of aware, but we get lulled. You know, like you said before, with the gas price, they go up and they go down a little bit, and they oh what a relief, and then they go up a little higher. You know, they always keep going a little bit higher. You know, and we kind of get lulled into it, and it didn't devastate our life, so we put up with it. And you know, with peak oil and things like that looming ahead of us, you know, there's, you know, peak oil is basically the point where, you know, there's not enough energy on a day to day basis to supply everybody, everybody's demand for it.

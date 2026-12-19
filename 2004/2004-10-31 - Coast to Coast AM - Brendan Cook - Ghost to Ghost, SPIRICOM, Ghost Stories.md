@@ -230,7 +230,13 @@ Oh my god!
 And I had bruises on my ankles. It was, you know, I'm four years old.
 
 [01:03:05] Art Bell:  
-Four years old. You're right. A four year old would not know what should not be.
+Four years old.
+
+[01:03:07] Caller 1 (Gene):  
+You're right.
+
+[01:03:07] Art Bell:  
+A four year old would not know what should not be.
 
 [01:03:11] Caller 1 (Gene):  
 Well, we, as a family, years later, the final straw was my dad got locked in the basement. We had a trap door in the back of the house, and all of us were gone. I don't know if we're grocery shopping or whatever, but he was down that basement, and the cold spot freezer, big Sears cold spot freezer, chest freezer, wind up over the top of the trap door, and it's got a half of beef in it, and it must weigh four or five hundred pounds. And we get home, my mom has to get the neighbors to come over and pull this thing off. And I swear it was probably about two weeks later. My mom wakes those kids up one morning and says, "We're moving today."
@@ -878,10 +884,16 @@ Okay, you've got a radio on, don't you, Holly?
 Yeah.
 
 [01:43:06] Art Bell:  
-Turn it off. Okay. All right. Tum tum. We'll wait while Holly tries to get to the radio. Have it close by, folks, so you can turn it off right away. Okay. All right, Holly. Now the curtains move. Yeah,
+Turn it off. Okay. All right. Tum tum. We'll wait while Holly tries to get to the radio. Have it close by, folks, so you can turn it off right away.
+
+[01:43:18] Caller 11 (Holly):  
+Okay.
+
+[01:43:19] Art Bell:  
+All right, Holly. Now the curtains move.
 
 [01:43:23] Caller 11 (Holly):  
-It does it all the time, and then now my loved ones who passed away in the past is coming into my sleep now. Like my uncle, my boyfriend, that passed away, ninety-six.
+Yeah, it does it all the time, and then now my loved ones who passed away in the past is coming into my sleep now. Like my uncle, my boyfriend, that passed away, ninety-six.
 
 [01:43:33] Art Bell:  
 You mean your dreams?
