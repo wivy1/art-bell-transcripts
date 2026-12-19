@@ -662,7 +662,7 @@ I think that if we all recognize that we are facing major challenges in our home
 Ah, in Montana, do your neighbors understand you for the most part, or misunderstand your message and what you're saying for the most part?
 
 [01:08:13] Elizabeth Clare Prophet:  
-Well, we we've had the royalty Teton Ranch since 1981 when we purchased it, and it's now 1997. So our neighbors, the people in Montana, the people in the in the capital, and so forth, they've gotten to know us, and we get along very well with the people of Montana, for the most part.
+Well, we we've had the Royal Teton Ranch since 1981 when we purchased it, and it's now 1997. So our neighbors, the people in Montana, the people in the in the capital, and so forth, they've gotten to know us, and we get along very well with the people of Montana, for the most part.
 
 [01:08:35] Art Bell:  
 All right, I'd like to let a few in the audience ask you questions, if you would not mind.
@@ -1649,7 +1649,7 @@ Yes, we had occasion. Bob in Pocatello. We had occasion to to visit the Church U
 You actually went over and visited, huh?
 
 [02:13:23] Caller 18 (Bob):  
-Yeah, yeah. You know, we had made some acquaintances up in the park of some pretty sensitive and talented people, and and their their ranch is oh, of course their property goes up from Gardner to South Interest. And I might to this lady was concerned about the buffalo being killed. I might say the state of Montana is doing the killing of the buffalo. And
+Yeah, yeah. You know, we had made some acquaintances up in the park of some pretty sensitive and talented people, and and their their ranch is oh, of course their property goes up from Gardiner to South Entrance. And I might to this lady was concerned about the buffalo being killed. I might say the state of Montana is doing the killing of the buffalo. And
 
 [02:13:47] Art Bell:  
 Yeah, I know there's big fight going on about that. They they just sort of wanted to lump her in with that.
