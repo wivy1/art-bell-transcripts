@@ -357,7 +357,7 @@ I'm sorry?
 Patrick.
 
 [00:15:45] Art Bell:  
-Patrick. Okay, Patrick. Okay, you are going to get to listen to stories from people on Skype, along with the rest of the jury. I'm putting you on hold right now. None of the jurors should hang up. That would be some kind of terrible disqualification or something. I don't know. Again, these stories should come from real life, if possible. They should be compelling. You can make them up. You can lie your butt off if you want to. I don't care. Just do it well. Make them believe. The jury is waiting for you at Skype. MITD51 or MITD55. That was hard. Thanks, Skype. Thanks for all that. I appreciate it. I thought I could put a whole bunch of people on hold, but apparently not. All right, I'm no Judge Ito. I'm tough, so. You've got a story. We're here.
+Patrick. Okay, Patrick. Okay, you are going to get to listen to stories from people on Skype, along with the rest of the jury. I'm putting you on hold right now. None of the jurors should hang up. That would be some kind of terrible disqualification or something. I don't know. Again, these stories should come from real life, if possible. They should be compelling. You can make them up. You can lie your butt off if you want to. I don't care. Just do it well. Make them believe. The jury is waiting for you at Skype. MITD51 or MITD55. That was hard. Thank you, Skype. Thanks for all that. I appreciate it. I thought I could put a whole bunch of people on hold, but apparently not. All right, I'm no Judge Ito. I'm tough, so. You've got a story. We're here.
 
 [00:17:04] Ross Mitchell (recording):  
 Take a walk on the wild side of midnight. From the Kingdom of Nye. This is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
@@ -549,7 +549,7 @@ Really?
 Yeah, I mean, I served in the military. I was in the United States Air Force. Two minutes in, I'm surprised he. I knew guys who worked on flight crews. If you put your bag over a line, they would jack you up. Okay. And he didn't sound like he got very jacked up. I mean, the $650 fine is a lot, but
 
 [00:25:09] Art Bell:  
-Okay. All right. Well, he's really in. All right, Johnny. Hold it there. So trash, Tom.
+Okay. All right. Well, he was really in. All right, Johnny. Hold it there. So trash, Tom.
 
 [00:25:16] Caller 9 (Tom):  
 I'm gonna say trash too because you know you were - he was just going to eat a sandwich and to look around and he's saying -
@@ -1479,7 +1479,7 @@ Well, it's pretty good. I'll make it really quick.
 Okay. Good.
 
 [00:55:41] Caller 26 (Richard):  
-I was me and a friend were working for a place putting in telephone towers. We're pouring a concrete base.
+I was me and a friend were working for a place putting in cell phone towers. We're pouring a concrete base.
 
 [00:55:47] Art Bell:  
 Yes.
@@ -3366,7 +3366,7 @@ You got them.
 Good on you, Ed.
 
 [01:56:34] Art Bell:  
-All right, everybody, hold on. We might have time to do. Let's go here. Hello there, Ryan, I believe.
+All right. All right, everybody, hold on. We might have time to do. Let's go here. Hello there, Ryan, I believe.
 
 [01:56:43] Caller 46 (Ryan):  
 Hey, Art, how's it going?
@@ -3686,7 +3686,7 @@ And everyone here who is not a Time Traveler, please sign up. It will cost you t
 All right, thank you. It's very kind, Richard. Now your story.
 
 [02:10:15] Caller 48 (Richard):  
-Well, Art, here's the story. Until I was fourteen, I did not realise that my parents weren't my parents. They were my grandparents. So, a lot of your people won't know who this person even is, but back in the day, I was terrified by a guy called Frankenstein in the old black and white movies, and a guy called Boris Karloff. So I used to go to England from Northern Ireland, and I used to go to England, and I used to see a man who I thought was my brother, but he wasn't my brother. He was actually my father. I didn't realise this, but my father had been a stage hypnotist. And one day he said to me, "Let's go. We're going to go and have lunch with a man, and his name is Bill Pratt, and we're going to go and have lunch with -" And we went out and we had lunch. And I'll never forget the woman that served me the what he called. She wasn't. She was the most beautiful of women, not in a Playboy sense, but her skin was perfection, Art. Never forget it. I never forget the smell. She served us a little trays of fish pie.
+Well, Art, here's the story. Until I was fourteen, I did not realise that my parents weren't my parents. They were my grandparents. So, a lot of your people won't know who this person even is, but back in the day, I was terrified by a guy called Frankenstein in the old black and white movies, and a guy called Boris Karloff. So I used to go to England from Northern Ireland, and I used to go to England, and I used to see a man who I thought was my brother, but he wasn't my brother. He was actually my father. I didn't realise this, but my father had been a stage hypnotist. And one day he said to me, "Let's go. We're going to go and have lunch with a man, and his name is Bill Pratt, and we're going to go and have lunch with -" And we went out and we had lunch. And I'll never forget the woman that served me the what he called. She wasn't. She was the most beautiful of women, not in a Playboy sense, but her skin was perfection, Art. Never forget it. I never forget the smell. She served us a little trays, little trays of fish pie.
 
 [02:11:43] Art Bell:  
 Okay, and the story is.
