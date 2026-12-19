@@ -428,7 +428,13 @@ That's okay.
 And I'm originally from the Northeast too. I should be able to pick up on that. Okay, we don't have a lot of time. So you got her car?
 
 [00:41:17] Caller 6 (James):  
-Yes, tape deck's been broken for two years. Yes. Never worked. She just drove home from work. Blah blah.
+Yes, tape deck's been broken for two years.
+
+[00:41:20] Art Bell:  
+Yes.
+
+[00:41:21] Caller 6 (James):  
+Never worked. She just drove home from work. Blah blah.
 
 [00:41:23] Art Bell:  
 Yes.
@@ -440,7 +446,13 @@ Called a bunch of buddies.
 Yes.
 
 [00:41:25] Caller 6 (James):  
-They throw a tape in. It plays for the you know usually it shredded it didn't come in at all nothing been totally dead for years. And it works. Plays for the whole night. Pull the tape out. No tape ever worked again.
+They throw a tape in. It plays for the first time. You know, usually it shredded it, didn't come out at all, nothing. Been totally dead for years.
+
+[00:41:32] Art Bell:  
+And?
+
+[00:41:33] Caller 6 (James):  
+And it works. Plays for the whole night. Pull the tape out. No tape ever worked again.
 
 [00:41:42] Art Bell:  
 No tape ever worked again.
