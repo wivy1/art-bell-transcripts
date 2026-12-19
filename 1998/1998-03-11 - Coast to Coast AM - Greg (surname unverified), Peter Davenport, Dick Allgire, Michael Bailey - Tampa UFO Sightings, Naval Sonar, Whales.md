@@ -107,31 +107,37 @@ You will hear some of the whale sounds. You'll hear my voice with three intervie
 All right. Well, that's a good balance. We'll get to hear from everybody involved.
 
 [00:12:09] Dick Allgire:  
-Yeah. Here we go. Cory Chouest sits about seven miles off Puako on the Big Island. Welcome to the ultimate whale watching vessel.
+Yeah. Here we go.
+
+[00:12:10] Dick Allgire (recording):  
+Cory Chouest sits about seven miles off Puako on the Big Island. Welcome to the ultimate whale watching vessel.
 
 [00:12:18] Unknown Speaker 1 (recording):  
 I got a blow, humpback, single whale.
 
-[00:12:23] Dick Allgire:  
+[00:12:23] Dick Allgire (recording):  
 On board, U.S. Navy personnel keep a close watch for whales and other marine mammals. Down below in the high-tech operations center, they listen. Scientists on board are trying to find out if low-frequency sonar affects humpback whales. The final goal is to deploy a new sonar system to track submarines.
 
-[00:12:45] Joe Johnson:  
+[00:12:45] Joe Johnson (recording):  
 For the Navy, as far as the mission, is an anti-submarine warfare detection system. The idea here is we put out a signal, we process echoes back, and we can detect submarines at significantly long ranges.
 
-[00:12:56] Dick Allgire:  
+[00:12:56] Dick Allgire (recording):  
 Behind the ship, they tow several miles of underwater microphones. Directly beneath the ship, 300 feet down, the underwater speakers. This is what they look like. They put out up to 195 decibels of sound. Scientists say the sound dissipates rapidly in water and is only loud for less than a mile. They listen to whales and emit the sonar. The sonar is the low tone. The higher tones are
 
-[00:13:34] Kurt Fristrup:  
+[00:13:34] Kurt Fristrup (recording):  
 The animals naturally have highly variable patterns and what we have to do is to study them enough times under natural conditions when we're not transmitting, and then again under transmission conditions, and see when you factor out all of the natural variability, if there's an offset in their behavior, if under experimental conditions they do something differently.
 
-[00:13:54] Dick Allgire:  
+[00:13:54] Dick Allgire (recording):  
 If the whales react, they stop the transmission. Greenpeace claims Navy divers were injured by the same type of sonar.
 
-[00:14:02] Michael Bailey:  
+[00:14:02] Michael Bailey (recording):  
 We're concerned that same Cold War technology is being inflicted upon the whales, Hawaii's whales, and that there is no way that these researchers can tell. There is no way they can tell if a whale's experienced memory loss. They have no way to tell if a whale has a seizure. There's no way they can tell if a female whale stops giving milk to its baby, and that's the crux of our argument right now.
 
-[00:14:24] Dick Allgire:  
-The testing will continue for the next three weeks until the end of March. Then the data will be collected for an environmental impact statement. Dick Allgire, News 4, aboard the research vessel Cory Chouest off the Kona coast of the Big Island. Okay, that was the report. And again, that is copyright material from KITV ABC, and courtesy has to be given to them.
+[00:14:24] Dick Allgire (recording):  
+The testing will continue for the next three weeks until the end of March. Then the data will be collected for an environmental impact statement. Dick Allgire, News 4, aboard the research vessel Cory Chouest off the Kona coast of the Big Island.
+
+[00:14:38] Dick Allgire:  
+Okay, that was the report. And again, that is copyright material from KITV ABC, and courtesy has to be given to them.
 
 [00:14:46] Art Bell:  
 Thank you, boy. Thank you, Dick, for that.
@@ -757,31 +763,31 @@ Yeah. Okay. I need to turn my TV up. It's on my VCR here, Seinfeld. Okay, here i
 [01:09:44] Art Bell:  
 All right, fire away.
 
-[01:09:46] Dick Allgire:  
+[01:09:46] Dick Allgire (recording):  
 Cory Chouest sits about seven miles off Puako on the Big Island. Welcome to the ultimate whale watching vessel.
 
 [01:09:52] Unknown Speaker 1 (recording):  
 I got a blow, humpback, single whale.
 
-[01:09:58] Dick Allgire:  
+[01:09:58] Dick Allgire (recording):  
 On board, U.S. Navy personnel keep a close watch for whales and other marine mammals. Down below in the high tech operations center, they listen. Scientists on board are trying to find out if low frequency sonar affects humpback whales. The final goal is to deploy a new sonar system to track submarines.
 
-[01:10:20] Joe Johnson:  
+[01:10:20] Joe Johnson (recording):  
 The motivation for the Navy, as far as the mission, is an anti-submarine warfare detection system. The idea here is we put out a signal, we process echoes back, and we can detect submarines at significantly long ranges.
 
-[01:10:33] Dick Allgire:  
+[01:10:33] Dick Allgire (recording):  
 Behind the ship, they tow several miles of underwater microphones. Directly beneath the ship, 300 feet down, the underwater speakers. This is what they look like. They put out up to 195 decibels of sound. Scientists say the sound dissipates rapidly in water and is only loud for less than a mile. They listen to whales and emit the sonar. The sonar is the low tone. The higher tones are the whales.
 
-[01:10:57] Kurt Fristrup:  
+[01:10:57] Kurt Fristrup (recording):  
 Animals naturally have highly variable patterns, and what we have to do is study them enough times under natural conditions when we're not transmitting, and then again under transmission conditions, and see when you factor out all of the natural variability, if there's an offset in their behavior, if under experimental conditions they do something differently.
 
-[01:11:30] Dick Allgire:  
+[01:11:30] Dick Allgire (recording):  
 If the whales react, they stop the transmission. Greenpeace claims Navy divers were injured by the same type of sonar.
 
-[01:11:37] Michael Bailey:  
+[01:11:37] Michael Bailey (recording):  
 We're concerned the same Cold War technology is being inflicted upon the whales, Hawaii's whales, and that there's no way that these researchers can tell. There is no way they can tell if a whale's experienced memory loss. There's no way to tell if a whale has a seizure. There's no way they can tell if a female whale stops giving milk to its baby, and that's the crux of our argument
 
-[01:12:00] Dick Allgire:  
+[01:12:00] Dick Allgire (recording):  
 Testing will continue for the next three weeks until the end of March. Then the data will be collected for an environmental impact statement. Dick Allgire, News 4, aboard the research vessel Cory Chouest, off the Kona coast of the Big Island.
 
 [01:12:13] Art Bell:  
