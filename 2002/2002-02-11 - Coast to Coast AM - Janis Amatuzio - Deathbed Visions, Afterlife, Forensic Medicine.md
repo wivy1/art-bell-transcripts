@@ -247,7 +247,13 @@ Okay. I just I'm not looking.
 [00:30:42] Art Bell:  
 I'll tell you a little story about how I ate when I was there, that might amuse you, sir. Yeah, I spent a year, a year, a decade, oh, better than a decade, on Okinawa. And first in the Air Force at Kadena Air Force Base on Okinawa, and then, following that, working for the only commercial English-speaking broadcast station in the Far East, KSBK. In fact, I got an email from somebody who had some tapes from KSBK on Okinawa, and I wrote back to them and asked with me on it. And I wrote back and asked and begged they send me copies, and I hope I get them. If I do, I'll play them for you. It's remarkable stuff.
 
-Anyway, Okinawa was a kind of an interesting place, and I lived when I went back in Naha, which is the main city, capital city of was of Okinawa, and now a prefecture actually, the island is a prefecture of Japan. But it wasn't then. At any rate, I lived as a civilian. You know, once I came back and I was no longer associated with the air force, I liked it so much I went back. Then I had to sort of live as a Japanese person, an Okinawan would live, and that means that I had to eat mostly what they would eat. And so the only way you could do it would be to go into a restaurant, and they had many of those, and all the menus were put on little little strips of paper that would hang from above the counter, and of course not knowing how to read Kanagani at that point, and certainly not Kanji, still can't read Kanji. What I was forced to do would be I would go into the restaurant and I would just look at the pieces of paper, not knowing what any of them meant, and I would point at one of them, and they would bring me stuff. Now, sometimes there was stuff in this bowl that you know, like you wouldn't recognize, floating stuff like teeth. I mean, not really teeth, I suppose, but you know, you never quite tell exactly what it was. It's floating in there, and sometimes you'd get rice, which was always easy and good, and sometimes you'd get other things that were indiscernible, and so, but you ate them, you know. And instead of starving to death, you ate them. But that's the way you had order until I learned. And you know, I made friends and I began to learn which strip to point to. West of the Rockies, you are on the air. Hello, hello there. Going once, going twice, gone. First-time caller line. You're on the air.
+Anyway, Okinawa was a kind of an interesting place, and I lived when I went back in Naha, which is the main city, capital city of was of Okinawa, and now a prefecture actually, the island is a prefecture of Japan. But it wasn't then. At any rate, I lived as a civilian. You know, once I came back and I was no longer associated with the air force, I liked it so much I went back. Then I had to sort of live as a Japanese person, an Okinawan would live, and that means that I had to eat mostly what they would eat. And so the only way you could do it would be to go into a restaurant, and they had many of those, and all the menus were put on little little strips of paper that would hang from above the counter, and of course not knowing how to read Kanagani at that point, and certainly not Kanji, still can't read Kanji. What I was forced to do would be I would go into the restaurant and I would just look at the pieces of paper, not knowing what any of them meant, and I would point at one of them, and they would bring me stuff. Now, sometimes there was stuff in this bowl that you know, like you wouldn't recognize, floating stuff like teeth. I mean, not really teeth, I suppose, but you know, you never quite tell exactly what it was. It's floating in there, and sometimes you'd get rice, which was always easy and good, and sometimes you'd get other things that were indiscernible, and so, but you ate them, you know. And instead of starving to death, you ate them. But that's the way you had order until I learned. And you know, I made friends and I began to learn which strip to point to.
+
+[00:33:13] Art Bell:  
+West of the Rockies, you are on the air. Hello, hello there. Going once, going twice, gone.
+
+[00:33:19] Art Bell:  
+First-time caller line. You're on the air.
 
 [00:33:21] Caller 5 (Leonard):  
 Hello, Art.
@@ -583,7 +589,7 @@ Okay, we've got a break coming up. When we get back, I would very very much like
 Yes, that's it. That is the ultimate question.
 
 [00:58:31] Art Bell:  
-All right, hold it right there. I've always said that it really is the ultimate question. That's why we deal with it a lot here on this program. I'm Art Bell from the High Desert.
+All right, hold it right there. I've always said that. It really is the ultimate question. That's why we deal with it a lot here on this program. I'm Art Bell from the High Desert.
 
 [00:58:56] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -750,10 +756,10 @@ I was just overwhelmed, and she I could actually the tears were rolling down my 
 Well, of course, the explanation the skeptics would give in a case like this is simple, and that is that her own mind, of course, produced all of this as a protective mechanism for her to deal with her grief. Right?
 
 [01:16:57] Janis Amatuzio:  
-Oh, absolutely. And what I say to the skeptics is, you know, that not everything that counts can be counted. You know, not everything that's meaningful can be measured. And to this lady, this was the world. This was her husband was the world.
+Oh, absolutely. And what I say to the skeptics is, you know, that not everything that counts can be counted. You know, not everything that's meaningful can be measured. And to this lady, this was the world. This was…
 
 [01:17:14] Art Bell:  
-Yes, I understand that. I have a soulmate as well. We spoon-that's the only way we sleep. So of course I understand, and it's unthinkable to lose somebody like that. And I suppose if there was any way that, in fact, your loved one could come back to you or give you some message of solace, that would be the number one priority after dying, wouldn't it?
+Her husband was the world. Yes, I understand that. I have a soulmate as well. We spoon-that's the only way we sleep. So of course I understand, and it's unthinkable to lose somebody like that. And I suppose if there was any way that, in fact, your loved one could come back to you or give you some message of solace, that would be the number one priority after dying, wouldn't it?
 
 [01:17:37] Janis Amatuzio:  
 Absolutely, it would. And you know, these occurrences seem to be the thing that maybe begins the healing. I've sometimes said that maybe grief is like a big wound. You know, it hurts. It gets our immediate attention, and we really just don't know how we heal. But you know, even physicians don't even know how wounds heal, but we know that we do.
@@ -969,7 +975,7 @@ There are many people like this doctor that, for a period of time, though it beg
 I have only read about those.
 
 [01:37:40] Art Bell:  
-Uh huh. All right, stay right where you are. I mean, to the degree in Dannion's case that it became like a noise that he couldn't block out no matter how hard he tried. He would hear others' thoughts to the point where he had to be alone. I'm Art Bell. This is Coast to Coast AM with Dr. Janis Amatuzio. M.E., stay right there.
+Uh huh. All right, stay right where you are. I mean, to the degree in Dannion's case that it became like a noise that he couldn't block out no matter how hard he'd try. He would hear others' thoughts to the point where he had to be alone. I'm Art Bell. This is Coast to Coast AM with Dr. Janis Amatuzio. M.E., stay right there.
 
 [01:38:28] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -1175,7 +1181,13 @@ Left?
 What left? What left? And you know, I don't know that we are ever going to be any better at measuring. But as you and I have been talking the last hour or two, I think we're beginning to understand. We're understanding, and that understanding is really coming through what is for us an unlikely source, and that is stories. I know in other cultures, sometimes Native American cultures, stories play a very important role in helping us find meaning.
 
 [02:02:06] Art Bell:  
-Indeed, that always has not been as important a source in our current culture. But why? Why do you think that is?
+Indeed.
+
+[02:02:07] Janis Amatuzio:  
+That always has not been as important a source in our current culture.
+
+[02:02:13] Art Bell:  
+But why? Why do you think that is?
 
 [02:02:15] Janis Amatuzio:  
 I think because we like to rely on science because we have begun to be able to measure things and explain things, and some of our technological advances are astonishing. But I think it's always a balance. I think we have to balance, you know, the mystery and the mastery, and the mystery is usually explained by the stories, and the mastery is explained by the science.
@@ -1294,7 +1306,7 @@ Thank you.
 Take care. There are stories like that, doctor, and I've heard them, and I've heard some really amazing stories. Every bit as detailed and on the other side horrific as the good ones. There was a young lady. Get this: she was a church volunteer. Her name was Sarah. Most moving story I ever heard. I play it again and again if I could. And she was on her way home from church. Get this: church volunteer work, and she was hit by a car. Oh my! Really hard from the rear, and it just it threw her. I don't know, 150 feet or something or another, and she was dead. She was clinically dead for a very long period of time. I can't recall how long, but she went to a hellish place, and she described it in incredible detail. More like a visitor than a you know a permanent resident, but she got to travel around and look in these various areas where she saw what she described as millions of tormented souls. And it was you would have had to have heard the story. My relating it just is insufficient, but it went on for hours. It was incredible. So there are these things. Do you believe, doctor, that there is a? See how can I ask this? Do you believe in good and evil?
 
 [02:12:50] Janis Amatuzio:  
-Yes, I do. I believe they're opposite polarities of.
+Yes, I do. I believe there are opposite polarities.
 
 [02:12:55] Art Bell:  
 Opposite polarities, right?
@@ -1407,7 +1419,7 @@ So this is really a new book, isn't it?
 It's just out. I just published it.
 
 [02:20:52] Art Bell:  
-How did you feel when you finished? I've written a few books myself, and I'm always curious when you finally put the last touch on it and sent it off. How do you feel?
+How did you feel when you finished? I've written a few books myself, and I'm always curious when you finally put the last touch on it and sent it off. How did you feel?
 
 [02:21:02] Janis Amatuzio:  
 Exhilarated and like sending a child off to college. All of those mixed emotions.
