@@ -575,16 +575,25 @@ But we're actively listening for it. We're listening for these lower fidelity, t
 All right, fine. Let's try another. Yet another. All right. Are these all at the antique store?
 
 [00:54:34] Patrick Burns:  
-Yeah, yeah. Those so far, those last two were at the antique shop. This one, quite simply, is nothing more than creepy cackling female laughter that you'll hear, and you want to talk. We were mentioning a little while ago. You had said how the EVPs come through as breathy, whispery voices, and people ask, do you ever get actual vocalizations of an actual voice? We do. It's much more rare, but it does happen. This is an example of a vocalization. You're going to hear a very very hearty female laughter coming through on this recording. So we'll go ahead and cue it up here. 18th at 11:05 p.m. Standing outside 432 Abercorn. Who wants to sleep?
+Yeah, yeah. Those so far, those last two were at the antique shop. This one, quite simply, is nothing more than creepy cackling female laughter that you'll hear, and you want to talk. We were mentioning a little while ago. You had said how the EVPs come through as breathy, whispery voices, and people ask, do you ever get actual vocalizations of an actual voice? We do. It's much more rare, but it does happen. This is an example of a vocalization. You're going to hear a very very hearty female laughter coming through on this recording. So we'll go ahead and cue it up here.
+
+[00:55:21] Patrick Burns (recording):  
+18th at 11:05 p.m. Standing outside 432 Abercorn. Who wants to sleep?
 
 [00:55:38] Art Bell:  
-That you know. That sounded. What did that sound like? A kind of an interesting kind of laugh, actually. Go ahead, do it again, please. I'm not getting it. Hello. Not getting Patrick now either. Hello, Patrick. My goodness. Oh, there is an interesting little sign that says there's trouble with this call. Skype is. Test something very quickly. He just totally went away, and I mean, totally went away. Let's see what we've got here. I think everything is okay on this end. Yes, it is. So what do we do? Let's end this call and call him back. This time I'll call Patrick, and we'll see if we have any better luck. So that was kind of a strange laugh. I wanted to hear it again, and I'm sure I will. And it's indicating there's a problem with the internet connection between myself and Patrick. So it looks like Patrick may be offline. That's what I'm getting at the moment. He's not trying to call me back, so. Well yes he is. Let's give it a shot. All right, Patrick. It seems you went away there.
+That you know. That sounded. What did that sound like? A kind of an interesting kind of laugh, actually. Go ahead, do it again, please.
+
+[00:55:49] Art Bell:  
+I'm not getting it. Hello. Not getting Patrick now either. Hello, Patrick. My goodness. Oh, there is an interesting little sign that says there's trouble with this call. Skype is. Test something very quickly. He just totally went away, and I mean, totally went away. Let's see what we've got here. I think everything is okay on this end. Yes, it is. So what do we do? Let's end this call and call him back. This time I'll call Patrick, and we'll see if we have any better luck. So that was kind of a strange laugh. I wanted to hear it again, and I'm sure I will. And it's indicating there's a problem with the internet connection between myself and Patrick. So it looks like Patrick may be offline. That's what I'm getting at the moment. He's not trying to call me back, so. Well yes he is. Let's give it a shot.
+
+[00:57:03] Art Bell:  
+All right, Patrick. It seems you went away there.
 
 [00:57:06] Patrick Burns:  
 I'm back.
 
 [00:57:07] Art Bell:  
-All right. Welcome back. Did you hit the wrong button or did you?
+All right. Welcome back. Did you hit the wrong button, or did you-
 
 [00:57:11] Patrick Burns:  
 No, I think it's just a ghost in the machine.
@@ -696,6 +705,9 @@ Fire away.
 
 [01:02:18] Patrick Burns:  
 All right. This one, we're dipping into my old catalog here. Some of these recordings predate my tenure on Haunting Evidence. This is another one. It was conducted at a restaurant called Anthony's Fine Dining in Atlanta, and you're going to hear a voice in this recording that says, "Oh my God."
+
+[01:02:40] Unknown Speaker 2 (recording):  
+Oh my God.
 
 [01:02:51] Art Bell:  
 Now, I wonder if Elizabeth could hear that. Do that one more time for me, please, and remember turn that pot down right away when you're done.
@@ -814,7 +826,7 @@ All right. This one, another name comes through. This was in Calhoun Square as w
 [01:10:28] Patrick Burns (recording):  
 If Amy's not here, who's here?
 
-[01:10:31] Unknown Speaker 2 (recording):  
+[01:10:31] Unknown Speaker 3 (recording):  
 Chuck. Chuck. Chuck.
 
 [01:10:36] Art Bell:  
@@ -835,7 +847,7 @@ Yeah.
 [01:10:48] Patrick Burns:  
 Let me play it again.
 
-[01:10:52] Unknown Speaker 2 (recording):  
+[01:10:52] Unknown Speaker 3 (recording):  
 Chuck. Chuck. Chuck.
 
 [01:10:58] Art Bell:  
@@ -851,7 +863,10 @@ It almost sounds like Chuck E. or something like that. I can't quite put my fing
 The clock strikes 12, and Midnight in the Desert is pounding packets your way on the Dark Matter Digital Network. To call the show, please direct your finger digits to dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:12:19] Art Bell:  
-That's a number, but don't call yet. Hold off. We've got more of these to do. And Patrick, I know you're listening. Go back and cue up the cat fight again. I got so much comment on that, and I agree with these people. Cindy says that wasn't a cat. I've heard all kinds of cat fights, and I've never heard that sound. Rick in Honolulu says cats sound a bit demonic, and I also agree with that. And many comments on the audio. Listen to me very carefully when I say you need earbuds. Trust me on this. Call Bob Crane. I don't know how much they are now, $9.95 or whatever they are. Get the earbuds and listen to it that way, because coming out of a little you know phone speaker or an iPad or something like that, it's not going to do justice to what you're trying to hear. But in actual terms of fidelity that we're sending to you, it is superb. It is above average. It's way better than you're going to hear generally on radio. So do as I ask and get earbuds. If not Bob Crane's, then somebody's. Please, you'll see the gigantic difference. All right, back to Patrick. I want to hear the cat thing again.
+That's a number, but don't call yet. Hold off. We've got more of these to do. And Patrick, I know you're listening. Go back and cue up the cat fight again. I got so much comment on that, and I agree with these people. Cindy says that wasn't a cat. I've heard all kinds of cat fights, and I've never heard that sound. Rick in Honolulu says cats sound a bit demonic, and I also agree with that. And many comments on the audio. Listen to me very carefully when I say you need earbuds. Trust me on this. Call Bob Crane. I don't know how much they are now, $9.95 or whatever they are. Get the earbuds and listen to it that way, because coming out of a little you know phone speaker or an iPad or something like that, it's not going to do justice to what you're trying to hear. But in actual terms of fidelity that we're sending to you, it is superb. It is above average. It's way better than you're going to hear generally on radio. So do as I ask and get earbuds. If not Bob Crane's, then somebody's. Please, you'll see the gigantic difference.
+
+[01:13:34] Art Bell:  
+All right, back to Patrick. I want to hear the cat thing again.
 
 [01:13:38] Patrick Burns:  
 Okay, here it comes. Here it comes.
@@ -913,7 +928,7 @@ And that is not the Ovilus. That's not- The Ovilus has a very monotone computer 
 [01:16:09] Patrick Burns (recording):  
 Please make your presence known to us.
 
-[01:16:12] Unknown Speaker 3 (recording):  
+[01:16:12] Unknown Speaker 4 (recording):  
 Chuck. Chuck. Chuck.
 
 [01:16:16] Art Bell:  
@@ -1144,7 +1159,7 @@ Her name comes through. She was present with me on this tour this evening, and y
 [01:29:33] Patrick Burns (recording):  
 We're on the south side of 432 Abercorn.
 
-[01:29:38] Unknown Speaker 2 (recording):  
+[01:29:38] Unknown Speaker 3 (recording):  
 Marley. Marley. Marley. Marley.
 
 [01:29:44] Patrick Burns:  
@@ -1168,7 +1183,7 @@ I wonder how your wife reacts to hearing her name in one.
 [01:29:59] Patrick Burns:  
 Yeah, she's listening in on the show on the stream in the other room. I'm sure when the when it catches up with her and she's actually hearing that, she's probably going to be a little put off by it. I just tried to amplify it a little bit. Let's see if this make helps any.
 
-[01:30:18] Unknown Speaker 2 (recording):  
+[01:30:18] Unknown Speaker 3 (recording):  
 Marley. Marley. Marley.
 
 [01:30:25] Art Bell:  
@@ -1202,7 +1217,10 @@ That's right. You know. All right, hold tight. We're going to break here. And wh
 Wanna take a ride? From the high desert and the Great American Southwest, this is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:32:34] Art Bell:  
-Well, all right. Okay. Thank you, Wormhole. We have a response here. Anthony says an interesting app for Android is Ghost Radar Connect. Great for starting off. And guess what, Anthony? I checked, and Ghost Radar Connect is also available on. Not that I'm doing ads for people's apps because it does cost. Boy, it looks interesting though. We've got it on Apple as well. Ghost Radar Connect. I am going to buy it right now. There. Didn't even have to put in my. Oh yes, I do. Well, I'll buy it here in a moment. Welcome back, Patrick.
+Well, all right. Okay. Thank you, Wormhole. We have a response here. Anthony says an interesting app for Android is Ghost Radar Connect. Great for starting off. And guess what, Anthony? I checked, and Ghost Radar Connect is also available on. Not that I'm doing ads for people's apps because it does cost. Boy, it looks interesting though. We've got it on Apple as well. Ghost Radar Connect. I am going to buy it right now. There. Didn't even have to put in my. Oh yes, I do. Well, I'll buy it here in a moment.
+
+[01:33:18] Art Bell:  
+Welcome back, Patrick.
 
 [01:33:20] Patrick Burns:  
 Thank you.
@@ -1214,13 +1232,13 @@ So there is one by the way. It's called Ghost Radar Connect.
 Yes.
 
 [01:33:29] Art Bell:  
-Just so you know, have you heard of it? Oh, you are.
+Just so you know, have you heard of it? Oh, you are?
 
 [01:33:33] Patrick Burns:  
 Yeah. Yep. And I've got a bit of an echo going on here.
 
 [01:33:38] Art Bell:  
-You do.
+You do?
 
 [01:33:39] Patrick Burns:  
 Yeah. Let's see. Does that help?
@@ -1724,6 +1742,9 @@ Yes.
 I get so scared that I almost can't breathe.
 
 [01:54:44] Art Bell:  
+But you don't believe in ghosts.
+
+[01:54:45] Art Bell:  
 But you don't believe in ghosts, right?
 
 [01:54:48] Caller 3 (Abby):  
@@ -1805,7 +1826,10 @@ I gotta go, Abby. I gotta go.
 Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA. Well, you know. To call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:58:14] Art Bell:  
-I really, really do like that one. Hi everybody. My guest is a ghost hunter, Patrick Burns, and he's been playing EVPs for us. And some people love them, some people don't like them, some people believe them, some people give us nervous giggles. It just, you know, I guess it depends on who you are and who is this. You're on the air with Patrick.
+I really, really do like that one. Hi everybody. My guest is a ghost hunter, Patrick Burns, and he's been playing EVPs for us. And some people love them, some people don't like them, some people believe them, some people give us nervous giggles. It just, you know, I guess it depends on who you are.
+
+[01:58:36] Art Bell:  
+And who is this? You're on the air with Patrick.
 
 [01:58:39] Caller 4 (Tom):  
 Hello.
@@ -1976,7 +2000,10 @@ Yeah, I'm the one who said that. Think how many people in the world have died.
 But like, what's so intriguing is like, well, at least with the guys last week, it seemed like a lot of what they had was like in with the context of what they were asking, but like I guess more of what we heard this week, not necessarily was in the context, but just like I don't know, just
 
 [02:06:58] Art Bell:  
-Yeah, yeah, that's fair. That's fair. I appreciate your call. Thank you very much. And by the way, go into Skype and configure in Skype for your headset as opposed to what other device it had in there. But then you have to remember and go down and save it. If you don't save it, the next time you open Skype, it'll go right back to where it was. We'll have a some kind of Skype training session or something some night. It really does work. I, you know, people are exasperated when I talk about it. But the fact of the matter is, we have had incredible luck with getting people to configure properly, and they're sounding better and better and better and better all the time. On the phone, you're on the air. Hi.
+Yeah, yeah, that's fair. That's fair. I appreciate your call. Thank you very much. And by the way, go into Skype and configure in Skype for your headset as opposed to what other device it had in there. But then you have to remember and go down and save it. If you don't save it, the next time you open Skype, it'll go right back to where it was. We'll have a some kind of Skype training session or something some night. It really does work. I, you know, people are exasperated when I talk about it. But the fact of the matter is, we have had incredible luck with getting people to configure properly, and they're sounding better and better and better and better all the time.
+
+[02:07:45] Art Bell:  
+On the phone, you're on the air. Hi.
 
 [02:07:48] Caller 8:  
 Yes. Hi, Art. Hi, Patrick.
