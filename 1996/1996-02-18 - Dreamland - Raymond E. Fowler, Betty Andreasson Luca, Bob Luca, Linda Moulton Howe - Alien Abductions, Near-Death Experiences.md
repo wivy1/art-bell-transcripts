@@ -326,7 +326,7 @@ Well, it was similar, but the the beings that I have been involved with were sli
 In what manner did they communicate to you?
 
 [00:47:07] Betty Andreasson Luca:  
-That was through mental telepathy, through the mind. But the elders spoke directly to
+That was through mental telepathy, through the mind. But the elders spoke directly to me.
 
 [00:47:16] Art Bell:  
 As in out loud.
@@ -350,7 +350,7 @@ Was there any specific message that they wanted you to bring back? I understand 
 Mm-hmm. The watchers said that man would become sterile, and with the population explosion, you wonder, well, how could that possibly be? But there has been a lot of information collected by the medical field that is showing that.
 
 [00:47:50] Art Bell:  
-I know. Yes. There's a New Yorker magazine article, as I told Raymond, suggesting that the sperm count in man is dropping worldwide at a pace that it should keep up, will go to zero within one generation.
+I know. Yes. There's a New Yorker magazine article, as I told Raymond, suggesting that the sperm count in man is dropping worldwide at a pace that, should it keep up, will go to zero within one generation.
 
 [00:48:06] Betty Andreasson Luca:  
 Mm-hmm. And we see all the problems with the different viruses that is just running rampant, and so forth. So, I mean, there is so much that is involved here. Also, the the chemicals that have been used on our our produce and everything, the ground is saturated by it, and that can be picked up in the DNA of of the people from all over the world. It shows that this. What happens is the chemicals break down to estrogen, and it's causing a problem and possibly sterility in in certain people.
@@ -868,7 +868,7 @@ Oh my goodness.
 So, are we dealing with a some kind of another intelligence that has Bigfoot working for it, also on our planet? That's a big question mark. I don't know.
 
 [01:43:25] Art Bell:  
-It is a big question mark. Or is it just some is because one more manifestation of these beings.
+It is a big question mark. Or is it just some- or is Bigfoot one more manifestation of these beings?
 
 [01:43:34] Linda Moulton Howe:  
 Well, it certainly leaves tracks. There is a colleague of mine in Illinois who has been studying this for a long time, and he has photographed a cluster of Paris footprints left in many parts of this country that range from the so-called three foot, which I think is more consistent with the Yeti over in the other part of the world in the Mount Everest area, to deep prints. I mean, they're huge, they're long, they're obviously it's something that's heavy and deep, and that would have to be a physical creature that would leave those tracks. But how do you reconcile that with the rancher in Montana in 1976 who shot with a .30-86 rifle at an eight foot tall hairy creature that he said looked like a big primate standing in front of him, and when he shot, that creature disappeared in a flash of light.
