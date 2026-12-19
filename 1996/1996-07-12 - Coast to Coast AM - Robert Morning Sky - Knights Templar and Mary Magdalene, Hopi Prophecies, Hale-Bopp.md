@@ -1630,11 +1630,8 @@ Hello.
 [02:19:09] Caller 31:  
 I have a few things I can go all over with this. The transuniversal idea, you know, people from another place came here.
 
-[02:19:18] Robert Morning Sky:  
-Real
-
-[02:19:20] Caller 31:  
-Easy for me to see that this planet could have just easily been an exile prison, so to speak. left here, and this whole idea of these forms of religion is kind of like a light kissing way to get out of prison, appease the warden, and he will go back. And after the last five thousand documented years, it's been diluted and corrupted so bad that we have a bunch of people running around, you know, insanely with this idea. And what I'd like to know is if it has that crossed your concept of what's been, what's gone on, what's going on.
+[02:19:18] Caller 31:  
+It's real easy for me to see that this planet could have just easily been an exile prison, so to speak. left here, and this whole idea of these forms of religion is kind of like a light kissing way to get out of prison, appease the warden, and maybe we'll go back. And after the last five thousand documented years, it's been diluted and corrupted so bad that we have a bunch of people running around, you know, insanely with this idea. And what I'd like to know is if it has that crossed your concept of what's been, what's gone on, what's going on.
 
 [02:20:16] Robert Morning Sky:  
 Regards to this being like a penal colony,
@@ -1657,7 +1654,7 @@ Hi.
 [02:21:56] Caller 32 (Aden):  
 Okay. Yes, this is a great show tonight. A couple of quick questions. First, on short wave one time, I heard excerpts of the earlier portion of a BBC documentary on the Templars in France, and I wonder if you know about that. And also, what about the spearhead of Aquinas? I think it is in the museum in Vienna. And could you give your contact number again?
 
-[02:22:20] Art Bell:  
+[02:22:20] Robert Morning Sky:  
 Oh yes.
 
 [02:22:21] Robert Morning Sky:  
@@ -1720,8 +1717,11 @@ Well, a lot of people out there with a lot of questions. I think that if they do
 [02:28:13] Art Bell:  
 All right. Well, there's another another reference for everybody then. First time caller line. You're on the air with Robert Morning Sky.
 
-[02:28:21] Caller 35 (Joyce):  
-Hi. Hi.
+[02:28:21] Art Bell:  
+Hi.
+
+[02:28:22] Caller 35 (Joyce):  
+Hi.
 
 [02:28:23] Art Bell:  
 Yes.
