@@ -17,7 +17,7 @@ Oh well, we're we're happy to have you.
 Great.
 
 [00:05:32] Art Bell:  
-As I said, Sunstroke. You know, I read years ago and loved it. I just absolutely loved it. I don't know what it is about this kind of novel. If I were ever write one, it would be of this genre, David.
+As I said, Sunstroke. You know, I read years ago and loved it. I just absolutely loved it. I don't know what it is about this kind of novel. If I were to ever write one, it would be of this genre, David.
 
 [00:05:44] David Kagan:  
 Terrific.
@@ -755,10 +755,10 @@ Very briefly, a satellite in geosynchronous orbit, whether it's a gigantic solar
 It's true.
 
 [01:04:44] David Kagan:  
-In that region, which we're talking about, which is 22,300 miles above that area, they are exposed to sunlight 24 hours a day, regardless of ground conditions. Whether it's night or day on Earth makes no difference. These satellites are constantly exposed to sunlight, as you mentioned at the beginning of the program. It's because such a satellite in geostationary orbit, the speed, its velocity in space precisely matches the orbital speed of the Earth, which is at that altitude, three thousand five hundred and eighty miles an hour.
+In that region, which we're talking about, which is 22,300 miles above that area, they are exposed to sunlight 24 hours a day, regardless of ground conditions. Whether it's night or day on Earth, it makes no difference. These satellites are constantly exposed to sunlight, as you mentioned at the beginning of the program. It's because such a satellite in geostationary orbit, the speed, its velocity in space precisely matches the orbital speed of the Earth, which is at that altitude, three thousand five hundred and eighty miles an hour.
 
 [01:05:31] Art Bell:  
-All right, let's try this one out. Why do we need to go to space to harness electricity? Cannot not be done here on Earth, as you know. They're experimenting with cold fusion and all these other processes, zero point energy they talk about, and
+All right, let's try this one out. Why do we need to go to space to harness electricity? Can that not be done here on Earth? As you know, they're experimenting with cold fusion and all these other processes, zero point energy they talk about, and
 
 [01:05:49] David Kagan:  
 Fusion,
@@ -782,7 +782,7 @@ Yeah, I you hear a lot about it, but I I've yet to see an actual demonstration. 
 Right. Let's talk real briefly about ground-based solar collectors. These are terrific. We live in the Great Southwest. We live in a wonderful desert region of the U.S., which is exposed. I believe we have far more days of sunlight than anywhere else in the country. We're proud of it here in Arizona. I tell you, I love the sun.
 
 [01:07:05] Art Bell:  
-Mo, same here. I've got solar panels on my roof.
+Well, same here. I've got solar panels on my roof.
 
 [01:07:08] David Kagan:  
 Great, that's terrific. And we've got a solar hot water heater, and it's powered by the rays of the sun. But at night, the water goes cold because no sunlight will reach.
@@ -851,22 +851,25 @@ The beam will dissipate the molecules of the clouds, and that gets along gets ba
 HAARP project, if
 
 [01:10:57] David Kagan:  
-There were any ground-based observers that had were able to report the fact to the press, it would have been observed. Now, as far we know, microwaves are invisible. You look at your oven, you turn it on, you don't see anything in there. But what will be visible in regards to the solar power satellite will be the structure itself in space. These specular reflections; these are the incident sunlight reflections that will occur just from sunlight and reflecting off the enormous solar cell arrays. It will be to such an extent that each one of these ultimate-sized satellites will produce the equivalent in light output to a quarter moon. Oh, you're
+There were any ground-based observers that had were able to report the fact to the press, it would have been observed. Now, as far as we know, microwaves are invisible. You look at your oven, you turn it on, you don't see anything in there. But what will be visible in regards to the solar power satellite will be the structure itself in space. These specular reflections; these are the incident sunlight reflections that will occur just from sunlight and reflecting off the enormous solar cell arrays. It will be to such an extent that each one of these ultimate-sized satellites will produce the equivalent in light output to a quarter moon.
 
-[01:11:44] Art Bell:  
-Kidding! It'll be as bright as
+[01:11:42] Art Bell:  
+Oh, you're kidding! It'll be as bright as-
+
+[01:11:45] David Kagan:  
+No, I'm not kidding.
 
 [01:11:46] David Kagan:  
 Bright
 
 [01:11:47] Art Bell:  
-As a
+As a quarter moon?
 
 [01:11:47] David Kagan:  
-Quarter moon. Yes, this is established. This is all in the documents that are available in certain quarters. The this has been written up. Now, something that bright will interfere with optical astronomy. This has been written up. Oh, I'm
+Yes, this is established. This is all in the documents that are available in certain quarters. The this has been written up. Now, something that bright will interfere with optical astronomy. This has been written up.
 
 [01:12:03] Art Bell:  
-Sure it would.
+Oh, I'm sure it would.
 
 [01:12:03] David Kagan:  
 Yes,
@@ -1037,7 +1040,7 @@ Phoenix.
 In the great Southwest.
 
 [01:28:18] Art Bell:  
-Yes, all the great Southwest.
+Yes, oh, the Great Southwest.
 
 [01:28:20] David Kagan:  
 Oh, I love it. Love it.
@@ -1049,7 +1052,7 @@ So do I. And you're right. We've got plenty of sun here.
 We sure do.
 
 [01:28:25] Art Bell:  
-And in Gig Harbor, Washington says, " Following, dear art, with this and so many other scientific projects now being undertaken both secretly and simply, quietly out of the public scrutiny, it appears that nobody could put our situation more accurately and succinctly than God did. He said, ' Remember,' he said, ' gee, I'm quoting God. Your wise men will become fools.' End quote.
+Ann in Gig Harbor, Washington, says, following: "Dear Art, with this and so many other scientific projects now being undertaken both secretly and simply, quietly out of the public scrutiny, it appears that nobody could put our situation more accurately and succinctly than God did. He said, remember, he said, quote, gee, I'm quoting God, quote, 'Your wise men will become fools.' End quote."
 
 [01:28:51] David Kagan:  
 Very appropriate.
@@ -1205,7 +1208,7 @@ Correct. Atmospheric attenuation and loss of signal through something very simpl
 Okay. The the only other law I know of that comes to play here is one that I've been familiar with ever since I began playing with electronics, and that's that was written by a guy named Murphy.
 
 [01:39:43] David Kagan:  
-Sir. Yes, sir. Murphy's law will always come into play. I love Murphy's law.
+Yes, sir. Yes, sir. Murphy's law will always come into play. I love Murphy's law.
 
 [01:39:49] Art Bell:  
 If anything can go wrong, it will.
@@ -1343,7 +1346,7 @@ Austin, Texas.
 Austin. All right.
 
 [01:50:13] Caller 5:  
-Couple of questions. First of all, I'm sure David is aware that these CFC gases, chloro chloro carbons, are actually much heavier than ambient atmospheric air, and that there is no CFC gases up at altitude. And in fact, if you take a can of Freon and put some in a balloon, tie the balloon, it will sink to the floor rather than rise as it would if it had helium in it. So, my question has to do with them spraying those gases from the aircraft, ostensibly, or the excuse that they're giving is to go up there and gobble up the CFCs. But there are no CFCs up there damaging the ozone.
+A couple of questions. First of all, I'm sure David is aware that these CFC gases, chloro chloro carbons, are actually much heavier than ambient atmospheric air, and that there is no CFC gases up at altitude. And in fact, if you take a can of Freon and put some in a balloon, tie the balloon, it will sink to the floor rather than rise as it would if it had helium in it. So, my question has to do with them spraying those gases from the aircraft, ostensibly, or the excuse that they're giving is to go up there and gobble up the CFCs. But there are no CFCs up there damaging the ozone.
 
 [01:50:56] Art Bell:  
 All right. Well, that of course is a great controversy, but, um, let-
@@ -1355,7 +1358,7 @@ So, so what are they up to is, is the first question.
 All right. First, hold on. Stop there, David. Do you agree with that premise regarding CFCs?
 
 [01:51:08] David Kagan:  
-Well, unfortunately, there is too much been documented on chlorofluorocarbons and their presence for these last one hundred years. Their presence up in the stratosphere, and their interaction with ozone molecules has been greatly documented by the government, by NASA, by the National Oceanic and Atmospheric Administration, and by the European Ozone Stratospheric Experiment that was conducted two years ago,
+Well, unfortunately, there's too much that's been documented on chlorofluorocarbons and their presence for these last one hundred years. Their presence up in the stratosphere, and their interaction with ozone molecules has been greatly documented by the government, by NASA, by the National Oceanic and Atmospheric Administration, and by the European Ozone Stratospheric Experiment that was conducted two years ago,
 
 [01:51:42] Art Bell:  
 Caller, I I do think he's correct about that. I believe they've done the measurements many times over now. So, I too have always been in some doubt about CFCs and destruction of the ozone and all the rest of it. But it's pretty well documented.
@@ -1487,7 +1490,7 @@ I don't know if you're familiar with the the game SimCity 2000, but they have on
 Great, thank you. Yep.
 
 [01:57:16] David Kagan:  
-Interesting piece of information. As it worked its way into entertainment, what's next?
+Interesting piece of information. It's worked its way into entertainment. What's next?
 
 [01:57:21] Art Bell:  
 Well, it seems like anything that can be imagined is almost underway, and anything that can be imagined can be done. And you're only a jump or two ahead of the actual construction of the hardware to do what we're talking about tonight.
@@ -1514,7 +1517,7 @@ Yes, sir.
 Mr. Kagan, in Southwest Texas, there's an optical phenomenon they see. They call the Marfa lights. There's slow moving lights they see in the horizon. Have you ever heard of that, or have any idea what that might be?
 
 [01:58:10] David Kagan:  
-As a possibility, as what I said earlier, it could be cosmic ray phenomenon that are impacting our atmosphere at this time, or it could be ball lightning. The those are two possible explanations for this phenomenon to which you're referring.
+It's a possibility, as what I said earlier, it could be cosmic ray phenomena that are impacting our atmosphere at this time, or it could be ball lightning. The those are two possible explanations for this phenomenon to which you're referring.
 
 [01:58:26] Art Bell:  
 The only thing that would argue against that is why in that specific area of Texas.
@@ -1631,13 +1634,19 @@ Well, you know, another one said, "If nominated, I won't run. If elected, I won'
 That's right.
 
 [02:17:52] Caller 9:  
-My staff that we put together for you is-we realize that there is a possibility that you can save America from the your talk show. I'm convinced that if if America is spared from going down the drain like all other great nations, it'll be the conservative talk show host that saves this country. So keep up the good work. But thank you. There's a possibility that you might be able to do a better job as president.
+My staff that we've put together for you is-we realize that there is a possibility that you can save America from the your talk show. I'm convinced that if if America is spared from going down the drain like all other great nations, it'll be the conservative talk show host that saves this country. So keep up the good work.
+
+[02:18:14] Art Bell:  
+Thank you.
+
+[02:18:15] Caller 9:  
+But there's a possibility that you might be able to do a better job as president.
 
 [02:18:19] Art Bell:  
 Well, no, then leave me alone. If you think I can do a good job from here, leave me alone. I like what I'm doing. I don't want to be a victim of the Peter Principle, which, as you know, says people will eventually be elevated to a position for which they are not qualified.
 
 [02:18:32] Caller 9:  
-Well, nevertheless, we're staff is evaluating whether to try to get you the Republican nomination or run you as an independent, then we'll let you know what our plans are. All right. What did you What did you think of my slogan for the campaign? I sent you two, three weeks ago. I'm not. I won't give you that last word, so don't bleep me. But it went. It went. Don't reelect that.
+Well, nevertheless, we're staff is evaluating whether to try to get you the Republican nomination or run you as an independent, and we'll let you know what our plans are. All right. What did you What did you think of my slogan for the campaign? I sent you two, three weeks ago. I'm not. I won't give you that last word, so don't bleep me. But it went. It went. Don't reelect that.
 
 [02:18:51] Art Bell:  
 Oh yeah. No no no. Don't say it. I remember it. Yes.
@@ -3111,7 +3120,7 @@ I have never fallen in.
 I the the thing is, you know,
 
 [03:17:28] Art Bell:  
-I not not one. But I mean, if you've actually been getting up totally every day for eighteen years,
+I- not, not once. But I mean, if you've actually been getting up totally every day for eighteen years,
 
 [03:17:32] Caller 26 (Mike):  
 Well, no.

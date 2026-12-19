@@ -1130,7 +1130,7 @@ Micro change. Sure.
 That does not prove that the dog and the rose have a common ancestor.
 
 [01:22:45] Art Bell:  
-All right. On that note, doctor, we've got a break. We're a network. We live with these time constraints, but we'll be back. Grab a cup of something, and we'll be right back. This is Coast to Coast AM.
+All right. On that note, doctor, we've got a break. We're a network. We live with these time constraints, but we'll be back. Grab a cup of something, and we'll be right back. This is Coast to Coast AM. I'm Art Bell.
 
 [01:23:20] Ross Mitchell (recording):  
 To talk with Art Bell from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. Now, here again is Art Bell.
