@@ -1326,7 +1326,7 @@ And in Revelation 8, it talks about a fiery mountain coming out of the sky and h
 Well, it says the waters and the ocean.
 
 [02:10:59] Caller 10:  
-And is that going to cause a big tidal wave? And are they not going to lift the caps off both poles?
+And isn't that going to cause a big tidal wave? And isn't that going to lift the caps off both poles?
 
 [02:11:04] Whitley Strieber:  
 Well, it would have to be pretty big. If- let me put it this way: if an asteroid a couple of miles across hit in the middle of, say, the Atlantic, it would create tidal waves that would inundate Kansas City, and would certainly-

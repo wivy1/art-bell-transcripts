@@ -2463,10 +2463,10 @@ A kitchen witch. That's just sort of an expression that means you're married and
 Oh no, it works well if you're married and have a child. Basically, I use herbs and things like that to keep my family healthy, and I have my own herb garden, and that really works out quite well because I'm able to use the rhythms of nature, things like that, to my advantage.
 
 [02:29:02] Art Bell:  
-Well, my wife does a lot of that-herbs and so forth and so on-but I'm not sure that qualifies one as
+Well, my wife does a lot of that-herbs and so forth and so on-but I'm not sure that qualifies one as a witch.
 
 [02:29:11] Caller 22 (Janine):  
-But you can use a lot of the knowledge that you find as a witch when you study and make your black book, to for your everyday life. I mean, it's like any other religion. You can incorporate it into your daily life.
+No, it doesn't, but you can use a lot of the knowledge that you find as a witch when you study and make your black book, to for your everyday life. I mean, it's like any other religion. You can incorporate it into your daily life.
 
 [02:29:24] Art Bell:  
 On the other hand, I'm not altogether sure. I should qualify. I really mean this too. I'm not altogether sure my wife is not a witch. I'm serious.
