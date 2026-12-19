@@ -1191,572 +1191,572 @@ thanks a lot.
 [01:00:52] Art Bell:  
 In that case, you're welcome a lot. Have a nice night.
 
-[01:00:59] Caller 15 (Matt):  
+[01:00:57] Art Bell:  
+By the way, they're changing my area code. What a pain in the butt that is. Let me tell you, I'm going to have to have Ross do new bumpers for me, and I'm going to have a whole new area code. Las Vegas will remain 702, but the rest of us in the outlying districts are going to have a new area code, something like 775 or something like that. They changed my zip code, they changed my area code. Tomorrow I'll probably get mail, and I'll have a new social security number or something. On my date from hell line, you're on the air. Hello.
+
+[01:01:35] Caller 15 (Matt):  
 This is Matt in Atlanta. Listen to you on WGST.
 
-[01:01:02] Art Bell:  
+[01:01:38] Art Bell:  
 Hey, Matt, how you doing?
 
-[01:01:03] Caller 15 (Matt):  
+[01:01:39] Caller 15 (Matt):  
 Good, thank you. Got a real weird one. It's kind of terrible that I call all the time when you're on a topic, on a more important topic. But nevertheless, wanted to share this.
 
-[01:01:14] Art Bell:  
+[01:01:50] Art Bell:  
 This is a very important topic.
 
-[01:01:16] Caller 15 (Matt):  
+[01:01:52] Caller 15 (Matt):  
 Yeah, but you know how it is. Some nights when you're talking about other issues.
 
-[01:01:20] Art Bell:  
+[01:01:56] Art Bell:  
 Yes.
 
-[01:01:20] Caller 15 (Matt):  
+[01:01:56] Caller 15 (Matt):  
 Besides the dates, but what happened was a few years ago, there was a young lady, beautiful, beautiful. I mean, just undescribably beautiful.
 
-[01:01:28] Art Bell:  
+[01:02:04] Art Bell:  
 Yes.
 
-[01:01:29] Caller 15 (Matt):  
+[01:02:05] Caller 15 (Matt):  
 And I'd gotten to know her, you know, through conversations and whatnot. So we started dating, and we'd been on dates for a few weeks, you know, movies, dinner, whatnot. And so on this particular date, she had invited me to stay the night with her, which of course I didn't refuse.
 
-[01:01:46] Art Bell:  
+[01:02:22] Art Bell:  
 Of course not.
 
-[01:01:47] Caller 15 (Matt):  
+[01:02:23] Caller 15 (Matt):  
 Yeah, of course not. So you know, we went to bed, and we were actually in the bed sleeping. We weren't, you know, involved in any activity. But her roommate came home, and guess you know had figured out that I was in there, and started tearing the house up. And I thought, well, this is kind of strange. And she, of course, got up and went out and confronted her, and they started to tear the house up. And I thought, well, this.
 
-[01:02:12] Art Bell:  
+[01:02:48] Art Bell:  
 They both then began to tear up the house.
 
-[01:02:13] Caller 15 (Matt):  
+[01:02:49] Caller 15 (Matt):  
 Yeah, I mean, you know, so I got up and got all my clothes quickly and went in there, and the house was turned upside down, you know, and so I intervened. I mean, they were both small women, and you know, six four, two hundred pounds. So you know, I stepped between them and I told the one, the roommate, I said, you know, that maybe it was none of my business, but that you know, I didn't think that she should be hitting, you know, the other one, and
 
-[01:02:36] Art Bell:  
+[01:03:12] Art Bell:  
 It's a very rude way to come home, at the very least.
 
-[01:02:38] Caller 15 (Matt):  
+[01:03:14] Caller 15 (Matt):  
 Yeah, and never. And besides being just a strange situation, so of course the one, the militant one called the police, and they came and
 
-[01:02:47] Art Bell:  
+[01:03:23] Art Bell:  
 The police.
 
-[01:02:48] Caller 15 (Matt):  
+[01:03:24] Caller 15 (Matt):  
 Yeah, and as it turns out, Art, and this is kind of weird, but they were romantically involved, the two women, and I was there.
 
-[01:02:56] Art Bell:  
+[01:03:32] Art Bell:  
 Oh my God!
 
-[01:02:57] Caller 15 (Matt):  
+[01:03:33] Caller 15 (Matt):  
 Yeah,
 
-[01:02:58] Art Bell:  
+[01:03:34] Art Bell:  
 You were in bed with.
 
-[01:02:59] Caller 15 (Matt):  
+[01:03:35] Caller 15 (Matt):  
 Yeah, well, I didn't know. I mean, she gave no indication and didn't tell me up front, and so I had to explain to the police that you know, no, I hadn't.
 
-[01:03:06] Art Bell:  
+[01:03:42] Art Bell:  
 I'm sure you know, out of curiosity, how did police handle that?
 
-[01:03:09] Caller 15 (Matt):  
+[01:03:45] Caller 15 (Matt):  
 Well, they you know, of course, could tell I was my intention was you know I was not a there causing any trouble, and so they went you know they were.
 
-[01:03:19] Art Bell:  
+[01:03:55] Art Bell:  
 You were a victim, actually.
 
-[01:03:20] Caller 15 (Matt):  
+[01:03:56] Caller 15 (Matt):  
 Yeah, big time. And anyways, they the two girls had run down the beach. They lived on the beach, and they were still cat fighting or whatever you want to call it. And I told them what I you know knew of the situation, and they said I could leave. And nevertheless, I never went with that young lady again.
 
-[01:03:39] Art Bell:  
+[01:04:15] Art Bell:  
 Oh God, that was a date from hell. Well said, sir. And I'll be thinking about that for some time. Oh my God, you know I've heard of some pretty sad stories about people coming home early and getting surprised, but that one takes the cake, all right. Something like that could absolutely scar you for life. On my international line, you're on the air. Hello.
 
-[01:04:08] Caller 16:  
+[01:04:44] Caller 16:  
 Hi, Art Bell.
 
-[01:04:09] Art Bell:  
+[01:04:45] Art Bell:  
 Yes.
 
-[01:04:10] Caller 16:  
+[01:04:46] Caller 16:  
 How are you doing tonight?
 
-[01:04:11] Art Bell:  
+[01:04:47] Art Bell:  
 Pretty well, actually. Wait a minute. Not with all that echo. My God, all that echo. There, I think that's better. Where are you?
 
-[01:04:17] Caller 16:  
+[01:04:53] Caller 16:  
 I'm in Winnipeg, Manitoba.
 
-[01:04:19] Art Bell:  
+[01:04:55] Art Bell:  
 Winnipeg, Manitoba,
 
-[01:04:21] Caller 16:  
+[01:04:57] Caller 16:  
 Canada.
 
-[01:04:21] Art Bell:  
+[01:04:57] Art Bell:  
 Yes.
 
-[01:04:22] Caller 16:  
+[01:04:58] Caller 16:  
 Thirty below.
 
-[01:04:24] Art Bell:  
+[01:05:00] Art Bell:  
 Is it really a real thirty below?
 
-[01:04:27] Caller 16:  
+[01:05:03] Caller 16:  
 It's honestly thirty below.
 
-[01:04:28] Art Bell:  
+[01:05:04] Art Bell:  
 Not wind chill. You mean real thirty below?
 
-[01:04:30] Caller 16:  
+[01:05:06] Caller 16:  
 Well, Celsius. So I guess, in American, it would be about twenty-five below.
 
-[01:04:35] Art Bell:  
+[01:05:11] Art Bell:  
 God.
 
-[01:04:36] Caller 16:  
+[01:05:12] Caller 16:  
 But it's cool. It's a cool one, you know.
 
-[01:04:38] Art Bell:  
+[01:05:14] Art Bell:  
 Yeah.
 
-[01:04:39] Caller 16:  
+[01:05:15] Caller 16:  
 Anyway, the reason I'm calling, I might have a little bit of a Y2K update you might be interested in.
 
-[01:04:45] Art Bell:  
+[01:05:21] Art Bell:  
 I am indeed in any.
 
-[01:04:47] Caller 16:  
+[01:05:23] Caller 16:  
 Okay. Got a friend who's in the military reserve, and we were talking the other day
 
-[01:04:54] Art Bell:  
+[01:05:30] Art Bell:  
 In Canada.
 
-[01:04:55] Caller 16:  
+[01:05:31] Caller 16:  
 Yeah, he's based in Winnipeg here,
 
-[01:04:57] Art Bell:  
+[01:05:33] Art Bell:  
 Right?
 
-[01:04:57] Caller 16:  
+[01:05:33] Caller 16:  
 And he was told there'll be no leave between November and March of 2000.
 
-[01:05:03] Art Bell:  
+[01:05:39] Art Bell:  
 Wow!
 
-[01:05:04] Caller 16:  
+[01:05:40] Caller 16:  
 And he's kind of a bit of a naive guy, and he says, " Well, why? That seems to be a little bit in the future tense." He says, " Why would that be?" And they said, " Well, we're just going to tell you now that you will probably be either in riot control, curfew enforcement, or Bosnia,
 
-[01:05:23] Art Bell:  
+[01:05:59] Art Bell:  
 Or Bosnia,
 
-[01:05:24] Caller 16:  
+[01:06:00] Caller 16:  
 Or Bosnia."
 
-[01:05:25] Art Bell:  
+[01:06:01] Art Bell:  
 They throw that one in.
 
-[01:05:26] Caller 16:  
+[01:06:02] Caller 16:  
 Yeah, and he says that's all we're saying right now. So, I was a little bit taken back when he said that because I
 
-[01:05:32] Art Bell:  
+[01:06:08] Art Bell:  
 Yeah, the Canadian government appears to be very, very open, you know, about all of this, and I.
 
-[01:05:37] Caller 16:  
+[01:06:13] Caller 16:  
 Yeah, I know. You were asking the caller last night, and I was kind of racking my brain, wondering why they are. But
 
-[01:05:44] Art Bell:  
+[01:06:20] Art Bell:  
 This is actually, I think, what I'm about to say is, meant as a compliment, and maybe you can help me out with this. But I have found Canadians, as a general rule, to be a very polite, reserved, even, you know, not very.
 
-[01:06:05] Caller 16:  
+[01:06:41] Caller 16:  
 Yeah,
 
-[01:06:05] Art Bell:  
+[01:06:41] Art Bell:  
 The least likely to riot, you know.
 
-[01:06:09] Caller 16:  
+[01:06:45] Caller 16:  
 Yeah, I know. I don't know. I think they're maybe looking for a worst case scenario, perhaps. I think the ice storms last year gave a pretty good scare, but people behaved down there pretty good in Montreal. So I don't understand.
 
-[01:06:21] Art Bell:  
+[01:06:57] Art Bell:  
 I mean, if Canadians would riot, imagine what would be going on here where I am.
 
-[01:06:27] Caller 16:  
+[01:07:03] Caller 16:  
 Yeah, like we're basically we're labeled as apathetic, sometimes a little too much for our own good. You know what I mean?
 
-[01:06:34] Art Bell:  
+[01:07:10] Art Bell:  
 So it's hard to believe what could cause Canadians to riot.
 
-[01:06:38] Caller 16:  
+[01:07:14] Caller 16:  
 Well, you know, people do funny things when their kids get hungry, right?
 
-[01:06:43] Art Bell:  
+[01:07:19] Art Bell:  
 Ah, that's true.
 
-[01:06:45] Caller 16:  
+[01:07:21] Caller 16:  
 You know, I mean, Canadians don't get too upset over politics or things that don't affect them, you know, directly. That is.
 
-[01:06:53] Art Bell:  
+[01:07:29] Art Bell:  
 Now, your attitude about politics is much like mine. Not much of what is done in Washington, nor I assume your capital, very much affects your everyday life.
 
-[01:07:02] Caller 16:  
+[01:07:38] Caller 16:  
 No, it doesn't. No, it's a bunch of BS. As far as I'm concerned, I mean, it makes humorous reading sometimes, but at least your politics has got some humor attached to it-a little bit of scandal, you know. But you know, ours-the I guess the big deal last year was the pepper spray, you know.
 
-[01:07:20] Art Bell:  
+[01:07:56] Art Bell:  
 Pepper spray?
 
-[01:07:21] Caller 16:  
+[01:07:57] Caller 16:  
 Yeah, I don't know the whole story about that, but apparently there were some protesters when President or Prime Minister Chrétien was doing some rally, and the police pepper sprayed them at his orders, apparently, at his alleged orders.
 
-[01:07:36] Art Bell:  
+[01:08:12] Art Bell:  
 Really?
 
-[01:07:36] Caller 16:  
+[01:08:12] Caller 16:  
 Really? Bit of a peppergate going on. I mean, these people were supposedly peaceful protesters, whatever. I mean, that's the extent of our scandal up here. And
 
-[01:07:47] Art Bell:  
+[01:08:23] Art Bell:  
 Well, that's not much.
 
-[01:07:48] Caller 16:  
+[01:08:24] Caller 16:  
 No, that's pretty tame. So, like you say, like I was a little bit taken back when my friend in the army said that. You know, I mean, riot control, curfew enforcement.
 
-[01:07:59] Art Bell:  
+[01:08:35] Art Bell:  
 Now that that actually scares me when I consider the good nature of Canadians and they are thinking there's going to be riots. I'm worried.
 
-[01:08:06] Caller 16:  
+[01:08:42] Caller 16:  
 Yeah, and this guy wasn't. He's not taking the sensationalism because he really, in his estimation,
 
-[01:08:12] Art Bell:  
+[01:08:48] Art Bell:  
 No Canadians are.
 
-[01:08:13] Caller 16:  
+[01:08:49] Caller 16:  
 No. Well, Y2K to him is a bunch of BS. He says, you know, I'm taking a little more seriously myself. But
 
-[01:08:18] Art Bell:  
+[01:08:54] Art Bell:  
 Well, I think I would be based on what he said. Thank you, and what I'm hearing about Canada, they are seriously mobilizing military forces up there. Now, why would they be doing that? Particularly for a nation of people who are basically very calm. Canadians are really calm. Even I wouldn't say apathetic exactly, but just laid back. You know, Canadians-they're pretty laid back-and that they are making those kind. We're not laid back. You know, we riot at the drop of a feather here. And so, if they're preparing like that up there, that worries me a little bit. First time? No, no, no. On my date from Hell line, you're on the air.
 
-[01:09:03] Caller 17:  
+[01:09:39] Caller 17:  
 Hi, Art.
 
-[01:09:03] Art Bell:  
+[01:09:39] Art Bell:  
 Hello.
 
-[01:09:04] Caller 17:  
+[01:09:40] Caller 17:  
 How are you?
 
-[01:09:05] Art Bell:  
+[01:09:41] Art Bell:  
 Ah, pretty good, thank you.
 
-[01:09:06] Caller 17:  
+[01:09:42] Caller 17:  
 Great. I've got a great date from Hell story for you.
 
-[01:09:09] Art Bell:  
+[01:09:45] Art Bell:  
 All right.
 
-[01:09:10] Caller 17:  
+[01:09:46] Caller 17:  
 Me and a girlfriend. This is a few years after high school. Had met these two guys and decided we were going to go to a party with them.
 
-[01:09:16] Art Bell:  
+[01:09:52] Art Bell:  
 Yeah.
 
-[01:09:17] Caller 17:  
+[01:09:53] Caller 17:  
 They asked us to drive.
 
-[01:09:19] Art Bell:  
+[01:09:55] Art Bell:  
 You to drive.
 
-[01:09:19] Caller 17:  
+[01:09:55] Caller 17:  
 All right, not a problem.
 
-[01:09:20] Art Bell:  
+[01:09:56] Art Bell:  
 They wanted you to drive.
 
-[01:09:22] Caller 17:  
+[01:09:58] Caller 17:  
 Yeah, they wanted us to drive.
 
-[01:09:23] Art Bell:  
+[01:09:59] Art Bell:  
 Well, it's 1990s, I guess. Why not?
 
-[01:09:26] Caller 17:  
+[01:10:02] Caller 17:  
 Yeah, why not? You know. So we decided. All right, we drive. We went about 65 miles to Ventura, California, for this party.
 
-[01:09:35] Art Bell:  
+[01:10:11] Art Bell:  
 Yeah.
 
-[01:09:36] Caller 17:  
+[01:10:12] Caller 17:  
 And these guys decided that we should put out.
 
-[01:09:41] Art Bell:  
+[01:10:17] Art Bell:  
 What?
 
-[01:09:42] Caller 17:  
+[01:10:18] Caller 17:  
 My girlfriend. And we said no. You know that's not happening. And so they decided they'd get out of the car and go and party, get drunk, and hit on all the other women. And we said, well, all right. That's the way you want to be. We sat there and we watched them get drunk. And then said, okay, we're getting ready to leave. And they said, okay. We went and they followed us to the car. We got in the car, locked the doors, and promptly left them.
 
-[01:10:07] Art Bell:  
+[01:10:43] Art Bell:  
 And left them?
 
-[01:10:09] Caller 17:  
+[01:10:45] Caller 17:  
 Yeah.
 
-[01:10:09] Art Bell:  
+[01:10:45] Art Bell:  
 Now, who did the car belong to?
 
-[01:10:11] Caller 17:  
+[01:10:47] Caller 17:  
 My girlfriend. We decided that we'd had enough of their BS and just got in the car and promptly left them about sixty-five miles from home.
 
-[01:10:24] Art Bell:  
+[01:11:00] Art Bell:  
 Ah, that's pretty cold.
 
-[01:10:26] Caller 17:  
+[01:11:02] Caller 17:  
 I know.
 
-[01:10:28] Art Bell:  
+[01:11:04] Art Bell:  
 But I would say deserved. I mean, but
 
-[01:10:30] Caller 17:  
+[01:11:06] Caller 17:  
 I don't know if we were the date from hell or if they were.
 
-[01:10:33] Art Bell:  
+[01:11:09] Art Bell:  
 Yeah, I imagine they might call and be telling me the same story, huh?
 
-[01:10:38] Caller 17:  
+[01:11:14] Caller 17:  
 Probably, huh? Just thought you'd like that.
 
-[01:10:43] Art Bell:  
+[01:11:19] Art Bell:  
 Yep, very interesting. Thank you, and take care. At one, I'll tell you a story. At one time in Las Vegas, they used to have a big problem with prostitution in Las Vegas. Now prostitution in some Nevada counties is perfectly legal, and they have houses of prostitution that are legal. But it is not legal in Las Vegas. It diverts people from gambling, so they don't allow it there. And the sheriff used to round up all the prostitutes in town. When they decided finally they were going to do something about it, you know, they would go up and down the strip and they would round up every single prostitute they saw or thought might be a prostitute, and they would put them in buses and they would cart them outside of town. Yeah, I mean generally here they are in hot pants or whatever they're in, and high heels and all the rest of it, and they would cart them miles and miles and miles out of town, and just make them get off the bus and walk back to Las Vegas, and that-that was their punishment. There's another part to this story that I'll have to tell you sometime. First-time caller line, actually, date from hell line. You're on the air.
 
-[01:11:57] Caller 18:  
+[01:12:33] Caller 18:  
 Hello.
 
-[01:11:58] Art Bell:  
+[01:12:34] Art Bell:  
 Hello.
-
-[01:11:59] Caller 18:  
-I'm calling from California.
-
-[01:12:01] Art Bell:  
-Okay.
-
-[01:12:01] Caller 18:  
-And I have a date from hell with a twist.
-
-[01:12:03] Art Bell:  
-With a twist.
-
-[01:12:05] Caller 18:  
-Yes. A gentleman I had known for oh, ten, fifteen years asked me out on a date, and the first date he ever took me on was to a movie called Motel Hell. Have you ever seen that movie?
-
-[01:12:21] Art Bell:  
-I haven't. But is it a Freddy Krueger kind of thing?
-
-[01:12:24] Caller 18:  
-You should rent it sometime. It's. I thought it was horrible, and he laughed through the whole thing. But the twist is, we've been married almost twenty years.
-
-[01:12:33] Art Bell:  
-Oh, so really?
 
 [01:12:35] Caller 18:  
+I'm calling from California.
+
+[01:12:37] Art Bell:  
+Okay.
+
+[01:12:37] Caller 18:  
+And I have a date from hell with a twist.
+
+[01:12:39] Art Bell:  
+With a twist.
+
+[01:12:41] Caller 18:  
+Yes. A gentleman I had known for oh, ten, fifteen years asked me out on a date, and the first date he ever took me on was to a movie called Motel Hell. Have you ever seen that movie?
+
+[01:12:57] Art Bell:  
+I haven't. But is it a Freddy Krueger kind of thing?
+
+[01:13:00] Caller 18:  
+You should rent it sometime. It's. I thought it was horrible, and he laughed through the whole thing. But the twist is, we've been married almost twenty years.
+
+[01:13:09] Art Bell:  
+Oh, so really?
+
+[01:13:11] Caller 18:  
 Yes.
 
-[01:12:36] Art Bell:  
+[01:13:12] Art Bell:  
 Was the movie a horror movie or was it a comedy?
 
-[01:12:39] Caller 18:  
+[01:13:15] Caller 18:  
 It was a spoof. It was a movie about a man named Farmer John who caused people to have car accidents, and then he buried them in his yard, and he had the best tasting bacon, et cetera.
 
-[01:12:56] Art Bell:  
+[01:13:32] Art Bell:  
 Oh my!
 
-[01:12:57] Caller 18:  
+[01:13:33] Caller 18:  
 That he sold. It was really funny, but I was grossed out. You know, people were buried. Their head was sticking out the ground, and their body was under the ground. It was hysterical. And I thought, how could you bring, how could you take me to this movie?
 
-[01:13:14] Art Bell:  
+[01:13:50] Art Bell:  
 What a class act, huh?
 
-[01:13:16] Caller 18:  
+[01:13:52] Caller 18:  
 Yeah. He laughed.
 
-[01:13:19] Art Bell:  
+[01:13:55] Art Bell:  
 But somehow things must have improved.
 
-[01:13:21] Caller 18:  
+[01:13:57] Caller 18:  
 Pardon?
 
-[01:13:22] Art Bell:  
+[01:13:58] Art Bell:  
 I said somehow between the two of you things must have improved.
 
-[01:13:25] Caller 18:  
+[01:14:01] Caller 18:  
 Yes, yes. The next movie was Raiders of the Lost Ark. I did it. Anyway, Art, I love you. I love listening to you.
 
-[01:13:33] Art Bell:  
+[01:14:09] Art Bell:  
 Thanks for the call.
 
-[01:13:34] Caller 18:  
+[01:14:10] Caller 18:  
 Uh-huh.
 
-[01:13:35] Art Bell:  
+[01:14:11] Art Bell:  
 Take care. People, their head sticking out of the ground and the best bacon in town. Great, huh? Wildcard line, you're on the air. Hi.
 
-[01:13:42] Caller 19:  
+[01:14:18] Caller 19:  
 Is this Mr. Bell?
 
-[01:13:43] Art Bell:  
+[01:14:19] Art Bell:  
 Yes, it is.
 
-[01:13:44] Caller 19:  
+[01:14:20] Caller 19:  
 Mr. Bell, I'm with the Center for Cult Awareness, and I'm calling because I've been informed that you're advising people to prepare for the year 2000.
 
-[01:13:51] Art Bell:  
+[01:14:27] Art Bell:  
 I am indeed.
 
-[01:13:52] Caller 19:  
+[01:14:28] Caller 19:  
 And even more disturbingly, that you're engaging in the dissemination of secret numbers.
 
-[01:13:56] Art Bell:  
+[01:14:32] Art Bell:  
 I am indeed. I am. I'm giving out secret numbers every night.
 
-[01:14:00] Caller 19:  
+[01:14:36] Caller 19:  
 Now we are highly disturbed by these allegations, and so I was calling to inform you.
 
-[01:14:04] Art Bell:  
+[01:14:40] Art Bell:  
 They're not allegations. I'm telling you, I'm doing it.
 
-[01:14:06] Caller 19:  
+[01:14:42] Caller 19:  
 Okay. Well, we're disturbed at this behavior, and I'm calling to tell you.
 
-[01:14:09] Art Bell:  
+[01:14:45] Art Bell:  
 Oh, yeah. But who cares?
 
-[01:14:11] Caller 19:  
+[01:14:47] Caller 19:  
 The center cares about that very much.
 
-[01:14:14] Art Bell:  
+[01:14:50] Art Bell:  
 Well, so what? What are they going to do? Give me an award of some kind, or what?
 
-[01:14:22] Caller 19:  
+[01:14:58] Caller 19:  
 That's not our activity, Mr. Bell.
 
-[01:14:25] Art Bell:  
+[01:15:01] Art Bell:  
 No. You mean you guys get rougher, huh?
 
-[01:14:28] Caller 19:  
+[01:15:04] Caller 19:  
 We don't engage in any particular action.
 
-[01:14:32] Art Bell:  
+[01:15:08] Art Bell:  
 How do we know that? How do we know that your anti-cult activities don't include liquidations?
 
-[01:14:40] Caller 19:  
+[01:15:16] Caller 19:  
 Ah. Well, Mr. Bell, you're not. I'm not the one being subject to scrutiny here. It's you, and so I'm just calling to inform you that we're monitoring you. We have downloaded the photo that you posted on your website of the.
 
-[01:14:55] Art Bell:  
+[01:15:31] Art Bell:  
 Oh, good.
 
-[01:14:56] Caller 19:  
+[01:15:32] Caller 19:  
 Millennium Master.
 
-[01:14:57] Art Bell:  
+[01:15:33] Art Bell:  
 You mean where I have my? It's still there, by the way. I'm giving the press every opportunity. I'll erase it sometime tonight, but I've got my black robe on. It says MM Millennium Master is what that means. Also MM is Roman numeral for 2000, as you well know. And I have a crown. You can see that as well. And I have done this to aid organizations like yours in writing hit pieces about me.
 
-[01:15:20] Caller 19:  
+[01:15:56] Caller 19:  
 Well, I'm sure you're going to continue to be monitored, Mr. Bell. Thank you very much.
 
-[01:15:23] Art Bell:  
+[01:15:59] Art Bell:  
 You're welcome. Have a good morning. So who cares? You know, I mean, that's the bottom line of that. Who cares? Cult awareness groups say, "I know what I've got. I know what's coming this year. I know already. I know." And so I've decided I'm going to help the press in every way I can. They want to paint me this way. Let them paint me this way. Use that photograph with your stories. It'll really impress your readers. It's very catchy, you know, very catchy. The only effect that I was unable to get in the photograph, I might try another. I couldn't get my eyes wide enough. You know, any good real cult leader has to have wide, psychotically wide open eyes. East of the Rockies, you're on the air. Hello.
 
-[01:16:13] Caller 20:  
+[01:16:49] Caller 20:  
 Oh, hello. Is this Art?
 
-[01:16:14] Art Bell:  
+[01:16:50] Art Bell:  
 Yes. Turn your radio off, please.
 
-[01:16:16] Caller 20:  
+[01:16:52] Caller 20:  
 Yeah. Hold on. One second.
 
-[01:16:18] Art Bell:  
+[01:16:54] Art Bell:  
 All right. I'll stand by while you do that. Everybody, get your radio close to the phone.
 
-[01:16:23] Caller 20:  
+[01:16:59] Caller 20:  
 Yes. Yeah. Nice. I'm shocked that I got through. I'm calling from New York City.
 
-[01:16:27] Art Bell:  
+[01:17:03] Art Bell:  
 All right.
 
-[01:16:28] Caller 20:  
+[01:17:04] Caller 20:  
 The reason why I'm calling is I'm on a midnight tour, and I happened to listen to your show about two weeks ago. You had a remote viewer.
 
-[01:16:35] Art Bell:  
+[01:17:11] Art Bell:  
 Yes.
 
-[01:16:36] Caller 20:  
+[01:17:12] Caller 20:  
 And he made a statement saying that there'll be an incident in Shea Stadium.
 
-[01:16:41] Art Bell:  
+[01:17:17] Art Bell:  
 That's what he said.
 
-[01:16:42] Caller 20:  
+[01:17:18] Caller 20:  
 Okay. I contacted the NYPD, the intelligence division.
 
-[01:16:47] Art Bell:  
+[01:17:23] Art Bell:  
 Yes.
 
-[01:16:47] Caller 20:  
+[01:17:23] Caller 20:  
 And I'm a little nervous.
 
-[01:16:50] Art Bell:  
+[01:17:26] Art Bell:  
 I understand.
 
-[01:16:50] Caller 20:  
+[01:17:26] Caller 20:  
 They thought I was completely nuts. Well, they wouldn't take it at all.
 
-[01:16:55] Art Bell:  
+[01:17:31] Art Bell:  
 Well, of course they wouldn't take it. Why would they take it? I mean, this is something that was remote viewed, and the police-you know-police departments everywhere don't pay a lot of attention to what psychics or prophecies say. They just-they don't pay attention.
 
-[01:17:14] Caller 20:  
+[01:17:50] Caller 20:  
 Right. Well, I-I got the watch, the duty officer, and he just dissed me. So what I did is I sat down and I wrote a letter to the.
 
-[01:17:23] Art Bell:  
+[01:17:59] Art Bell:  
 Tell. Look, here's what you do. Tell him to call Curtis. Curtis Sliwa. He'll vouch for me.
 
-[01:17:29] Caller 20:  
+[01:18:05] Caller 20:  
 Right. Oh, it's not you. It's-it's the legitimacy of what a remote viewer is. It's hard to describe one to somebody who doesn't know what one is,
 
-[01:17:37] Art Bell:  
+[01:18:13] Art Bell:  
 I wouldn't try it,
 
-[01:17:38] Caller 20:  
+[01:18:14] Caller 20:  
 And that's what I did when I tried to explain what a remote viewer is, and that they're going to blow something up possibly at Shea Stadium. He says, you know, basically you're nuts. So I wrote a letter to the commanding officer of the intelligence division.
 
-[01:17:51] Art Bell:  
+[01:18:27] Art Bell:  
 What to say?
 
-[01:17:51] Caller 20:  
+[01:18:27] Caller 20:  
 Explaining what a threat, what a remote viewer is, and it warrants at least some investigation. I'd hate to see something happen out at Shea, of course, in July because I live in a vicinity. But anyhow, I just thought that I wanted to let you know that I'm not even sure what a remote viewer is or if it's legitimate. But if the guy has credentials and he did work for NSA and this and that, it warrants further study.
 
-[01:18:19] Art Bell:  
+[01:18:55] Art Bell:  
 Well, he did work for the government remote viewing program. He did.
 
-[01:18:23] Caller 20:  
+[01:18:59] Caller 20:  
 No. I understand, but I'm saying, I as a citizen, you know, I listen to you. I don't know what if that's true or not, but I believe it to be true. You know what I'm saying? I don't doubt it. But
 
-[01:18:34] Art Bell:  
+[01:19:10] Art Bell:  
 So obviously, I mean, they're not going to send any sort of enforcement folks over there based on what you said, right?
 
-[01:18:39] Caller 20:  
+[01:19:15] Caller 20:  
 No, but I was going to contact the people at Shea itself.
 
-[01:18:44] Art Bell:  
+[01:19:20] Art Bell:  
 Well, look, why not just do as I said and go to Curtis and he and his gang of green hats or whatever they are will go over there and.
 
-[01:18:51] Caller 20:  
+[01:19:27] Caller 20:  
 Well, I think he would have a more hostile view than the detective that answers the phone. But anyhow, it's nice to speak with you. I work in the nights and you really make my night go by. So I thank you much for taking the call. And I'm shocked that I'm speaking to you. Really, it's a pleasure.
 
-[01:19:09] Art Bell:  
+[01:19:45] Art Bell:  
 Well, I'm glad you called.
 
-[01:19:10] Caller 20:  
+[01:19:46] Caller 20:  
 Thank you.
 
-[01:19:11] Art Bell:  
+[01:19:47] Art Bell:  
 New York City, WABC. I've got those jingles, you know. That was sort of a lifelong dream of mine to get WABC's old jingle package. And I grew up with that. I grew up with that, Cousin Brucie. WABC, boy, I grew up with that. And no matter where I moved around the northeast part of the country, WABC was always there, always there because they've got a signal that's everywhere in the northeast and beyond. All right, this is Coast to Coast AM doing not much of anything, and we'll be right back to do some more of it.
-
-[01:21:30] Art Bell:  
-By the way, they're changing my area code. What a pain in the butt that is. Let me tell you, I'm going to have to have Ross do new bumpers for me, and I'm going to have a whole new area code. Las Vegas will remain 702, but the rest of us in the outlying districts are going to have a new area code, something like 775 or something like that. They changed my zip code, they changed my area code. Tomorrow I'll probably get mail, and I'll have a new social security number or something. On my date from hell line, you're on the air. Hello.
 
 [01:22:06] Art Bell:  
 I've got a couple of things for you. One is to consider whether Truster would be helpful in this whole date from hell thing, to prevent dates from hell. I mean, during the initial, usually there's a phone conversation, right? And you would slam the Truster on the line, and you would ask her a few critical questions, and if she failed, well. So tomorrow night... Tonight, no no guests. Open lines. Whatever you want to do. Tomorrow night, nothing but. Stephen Bassett will be here. Joe, Joseph Firmage, and he's a rare catch. Joseph Firmage is the gazillionaire who had something to do with the MJ-12 documents. He's really, I guess, at the top of the food chain here. Dr. Steven Greer, and he'll have some announcements. Going to be a lot of disclosure tomorrow night. Serious stuff. Richard C. Hoagland, Enterprise Mission. Peter Gersten, attorney. William J. Birnes. James. I'm going to try to pronounce it this time. Erjavec. Erjavec. That's close anyway, uh, who's an environmental geologist and has something to do with the Society for Planetary SETI Research, and Jim Marrs, of course, author of Alien Agenda. And so it's going to be a heck of a night tomorrow night, but tonight we are doing nothing of consequence. We're just doing open lines, and we also have one line that we are developing into our date from hell line. I just thought that'd be fun to do, and it has been. Had some really weird stories. Really weird. So anyway, if you have ever been on a date from hell, you know I could, I have a couple myself, but I'm a I'm a little hesitant to tell them because the people out there might be really embarrassed, and they know who they are, and I might really embarrass them. There have been a couple, though. Boy, I'll tell you, not as bad as some of what I've heard tonight on my date from hell line. You're on the air. Hello. Hello,
