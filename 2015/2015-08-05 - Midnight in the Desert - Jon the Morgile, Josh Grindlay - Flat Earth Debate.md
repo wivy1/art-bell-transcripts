@@ -325,7 +325,13 @@ And that has nothing to do with its velocity relative to the ground. That's the 
 The laws of motion state that an object in motion will tend to maintain its velocity until enacted upon by some other force. And with all due respect, Doctor, don't you consider several jet engines attached to a plane some other force?
 
 [00:22:44] Josh Grindlay:  
-That's what's propelling the plane over the Earth, the surface of the Earth. That's the frame of reference that we've just defined. The problem is not the frame of reference. The spinning has nothing to do with the motion of the plane from New York to LA.
+That's what's propelling the plane over the Earth, the surface of the Earth. That's the frame of reference that we've just defined.
+
+[00:22:51] Jon the Morgile:  
+The problem is not the frame of reference.
+
+[00:22:53] Josh Grindlay:  
+The spinning has nothing to do with the motion of the plane from New York to LA.
 
 [00:22:57] Jon the Morgile:  
 The problem is that you are incapable of even theorizing that our world is anything but a spinning globe.
@@ -479,7 +485,7 @@ No, no. Well, then you're but you're misunderstanding though. You got to underst
 That means if I were walking from A to B, all those maps being wrong, I could get there much faster or much longer than my map would have told me. Is that what you're saying?
 
 [00:37:53] Jon the Morgile:  
-Oh, well, the maps still work because, like, okay, you can walk around.
+No, well, the maps still work because, like, okay, you can walk around.
 
 [00:37:57] Josh Grindlay:  
 They're wrong, but they still work. Okay.
@@ -605,7 +611,7 @@ So let's do Hubble for a second.
 Yeah, good. Hubble.
 
 [00:42:33] Josh Grindlay:  
-I want to hear about Hubble. So we got this beautiful telescope up there, except it's not above a globe. It's above this flat plane. How is it getting those gorgeous pictures? Things that we couldn't even imagine. Are those all photoshopped as well?
+I want to hear about Hubble. So we've got this beautiful telescope up there, except it's not above a globe. It's above this flat plane. How is it getting those gorgeous pictures? Things that we couldn't even imagine. Are those all photoshopped as well?
 
 [00:42:45] Jon the Morgile:  
 And you know, it's amazing that science. And you can prove I can. I can prove to you that the Earth has no curvature, and I can prove to you that the Earth is stationary.
@@ -671,7 +677,7 @@ No, no, no, Jon, they didn't. Do you know the experiment the Greeks did in a wel
 And that's why we can go 40 miles into the air with a weather balloon and there's no curvature of the horizon.
 
 [00:44:46] Josh Grindlay:  
-Jon, the Greeks proved there was curvature. They measured the diameter of the Earth.
+Jon, the Greeks proved there was curvature, and they measured the diameter of the Earth.
 
 [00:44:51] Jon the Morgile:  
 We can see it with our own eyes.
@@ -1346,7 +1352,7 @@ So you've regurgitated the programming is all you've done.
 Well, actually, I think he's done a great job, Doctor. I want to have you back and talk about black holes, pulsars, all kinds of good things.
 
 [01:20:15] Josh Grindlay:  
-Okay, well, we'll be happy to do that at some point. But this is quite disappointing to see that there could still be this view out there amongst a small segment of society. I know from what little I've heard of this group, but it just shows that our whole education system still has a ways to go. Although on the whole, it is doing well because most people, everybody, I would say, has generally been taught and not felt that they've been brainwashed or whatever Jon may be suggesting into some very peculiar view. But instead, is the in a world of learning of the general scientific realm is there for the most part.
+Okay, well, we'll be happy to do that at some point. But this is quite disappointing to see that there could still be this view out there amongst a small segment of society. I know from what little I've heard about this group, but it just shows that our whole education system still has a ways to go. Although on the whole, it is doing well because most people, everybody, I would say, has generally been taught and not felt that they've been brainwashed or whatever Jon may be suggesting into some very peculiar view. But instead, is the in a world of learning of the general scientific realm is there for the most part.
 
 [01:21:05] Art Bell:  
 All right, doctor, I'm going to break it off with you and say thank you, and I want to have you back and talk about all the other stuff if we can do that.
@@ -1367,7 +1373,7 @@ All right, so Jon, we've still got you and time for a final statement from you, 
 Sure, and you know I appreciate you having me on, Art. It's been a real honor. I'm flattered. I disagree with the doctor, you know, and I think he's certainly a very smart, intelligent person, but I really have looked at this. I've thought about it. I wouldn't be out here shouting from the rooftops that I believe that we live on a flat, you know, stationary plane, unless I had scrutinized it, verified it, and unfortunately, the even the scientific people of the world are simply unable to even just hypothesize that we live on anything but a globe. And in fact, if you do look at the evidence and scrutinize it, and in certain things we can verify and prove, the globe Earth model, the heliocentric model, is indeed wrong.
 
 [01:22:11] Art Bell:  
-Okay. Well, you know, again, from my point of view, as I listened, and I wouldn't have missed this for all the world. So many things have to either be wrong, or fake, or just so far out for anybody to grasp what it is that you've been saying. But nevertheless, listen. I appreciate you being here tonight. I appreciate you making the argument. People who have never heard this argument made before probably have their chins on their chests. I appreciate you being here, Jon. Take care.
+Okay. Well, you know, again, from my point of view, as I listened, and I wouldn't have missed this for all the world. So many things have to either be wrong, or fake, or just so far out for anybody to grasp what it is that you've been saying. But nevertheless, listen. I appreciate your being here tonight. I appreciate your making the argument. People who have never heard this argument made before probably have their chins on their chests. I appreciate you being here, Jon. Take care.
 
 [01:22:45] Jon the Morgile:  
 Thank you, Art.
@@ -1388,7 +1394,7 @@ It seems like close encounters of the window seat kind are happening more freque
 To initiate a dialogue sequence with Art Bell, please coordinate your phalanges and call 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:28:22] Art Bell:  
-Ah, that was radio gold, or as one caller said not long ago, radio platinum. If anybody ever tells you the Earth is flat, you're going to want to refer them to that 90 minutes of radio that we just did. It was remarkable from so many different perspectives. One, it was an example of a highly credentialed man putting up with 90 minutes more than I thought he could possibly take. Number two, it was an example of somebody who is obviously very bright, named Jon, not his real name, because he didn't want to be known as a flat Earth guy, you know, in business, and that's fine. But he was obvious. He had a pretty decent level of intellect, right? Didn't he? He was pretty smart. He was arguing a lot of points that you had to be reasonably well educated to argue, even if you're wrong. And so the big question is, what happened to Jon? How could he so fervently suddenly believe what he apparently believes? I blew right through a break, so we wouldn't have to stop, and we could get the full 90 minutes in. And I'm telling you right now, you've got to point this 90 minutes of radio out to somebody you know.
+Ah, that was radio gold, or as one caller said not long ago, radio platinum. If anybody ever tells you the Earth is flat, you're going to want to refer them to that 90 minutes of radio that we just did. It was remarkable from so many different perspectives. One, it was an example of a highly credentialed man putting up with 90 minutes more than I thought he could possibly take. Number two, it was an example of somebody who was obviously very bright, named Jon, not his real name, because he didn't want to be known as a flat Earth guy, you know, in business, and that's fine. But he was obviously, he had a pretty decent level of intellect, right? Didn't he? He was pretty smart. He was arguing a lot of points that you had to be reasonably well educated to argue, even if you're wrong. And so the big question is, what happened to Jon? How could he so fervently suddenly believe what he apparently believes? I blew right through a break, so we wouldn't have to stop, and we could get the full 90 minutes in. And I'm telling you right now, you've got to point this 90 minutes of radio out to somebody you know.
 
 We're going to open lines, and here are the numbers. The public number is area code that was some hour and a half. Area code 952-225-5278, 952-225-5278. Now we also have Skype, and I invite you to call us for free from virtually anywhere in the world by Skype. North America, America, and Canada can call by calling us at MITD51. That's you know MITD as in Midnight in the Desert, 51. People outside the United States and Canada can call by dialing MITD55, MITD55. Best way to call so everybody loves your call because you'll sound great. If you've got a, you know, an iPhone 6 or an Android of some sort, put these in so you can dial anytime you want. Because you never know when you're going to hear something that so frustrates you that if you don't call, you'll explode. The last 90 minutes were, frankly, a lot like that in every way. Evan, I'm going to put you on the air on Skype. Hello.
 
@@ -1458,11 +1464,8 @@ Hi, Art. First time caller, longtime listener. I just wanted to say two things. 
 [01:38:07] Art Bell:  
 Sure.
 
-[01:38:07] Caller 2:  
-And
-
 [01:38:09] Art Bell:  
-He will come back. He will. We talked about that. He knew what he was facing tonight. I think you know he deserves a gold star for even facing off like this on the subject.
+And he will come back. He will. We talked about that. He knew what he was facing tonight. I think you know he deserves a gold star for even facing off like this on the subject.
 
 [01:38:21] Caller 2:  
 Yes, sir. Yep. So the other thing was for Jon. I don't know if he's still on the line with us.
@@ -2047,7 +2050,7 @@ I will do that. I will send that to you.
 I'm so glad you found us. Great to hear you again. Listen, I am curious. How did you find us all the way over in Japan?
 
 [02:09:08] Caller 10 (Michelle):  
-Actually, I clicked on a link on Facebook about something today, and then it showed me a one of those related article things about you starting up this new show. And I immediately freaked out because I listen to you online with old shows and stuff all the time, constantly. Well, hearing something new, I was like, well, immediately tell me what it is.
+Actually, I clicked on a link on Facebook about something today, and then it showed me a one of those related article things about you starting up this new show. And I immediately freaked out because I listen to you online with old shows and stuff all the time, constantly. But hearing something new, I was like, well, immediately tell me what it is.
 
 [02:09:29] Art Bell:  
 Do me a friend and do me a favor and tell your friends.
