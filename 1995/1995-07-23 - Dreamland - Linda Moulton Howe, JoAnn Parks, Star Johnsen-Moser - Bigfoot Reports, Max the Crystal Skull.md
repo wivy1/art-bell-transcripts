@@ -4,7 +4,7 @@
 **Guests:** Linda Moulton Howe, JoAnn Parks, Star Johnsen-Moser  
 **Topics:** Bigfoot Reports, Max the Crystal Skull
 
-[00:00:13] Unknown Speaker 1 (recording):  
+[00:00:13] Art Bell (recording):  
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
 
 [00:00:34] Art Bell:  
@@ -942,7 +942,7 @@ All right. Well, you're on the air.
 [00:59:53] Caller 11:  
 Wonderful. I'm calling tonight about the skull.
 
-[00:59:59] Unknown Speaker 2:  
+[00:59:59] Unknown Speaker 1:  
 Yes.
 
 [01:00:01] Caller 11:  
