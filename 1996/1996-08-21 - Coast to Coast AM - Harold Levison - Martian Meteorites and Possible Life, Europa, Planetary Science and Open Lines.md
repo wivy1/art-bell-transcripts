@@ -35,7 +35,7 @@ Yes, I actually came home the day of the news, the press conference, and spent t
 I see. So it was a two-hour press conference. Did you sit there watching all that with your jaw hanging open? Were you surprised?
 
 [00:07:24] Harold Levison:  
-I was surprised. I also was. I also had a great deal of skepticism, and I still do. Matter of fact, I think the scientists involved also are skeptical. Don't think anybody is really claiming that they found proof that life once existed on Mars. What they're saying is, is there's a line of evidence—four different points in their argument, actually— which leads them to conclude that the simplest explanation, if you call it simple, is that life on Mars created what we see.
+I was surprised. I also was. I also had a great deal of skepticism, and I still do. As a matter of fact, I think the scientists involved also are skeptical. I don't think anybody is really claiming that they found proof that life once existed on Mars. What they're saying is, is there's a line of evidence—four different points in their argument, actually— which leads them to conclude that the simplest explanation, if you call it simple, is that life on Mars created what we see.
 
 [00:08:00] Art Bell:  
 All right. Let's try it from this point of view. If you had been the lead scientist, team leader, who was looking into all of this with the evidence they had, would you have gone public at that time?
@@ -47,7 +47,7 @@ I think so. I think so. They were very clever in what they did, and they were al
 Sure.
 
 [00:08:46] Harold Levison:  
-This case, they were very very careful and didn't tell the media until after they had the paper accepted for publication.
+In this case, they were very very careful and didn't tell the media until after they had the paper accepted for publication.
 
 [00:08:54] Art Bell:  
 So they had peer review.
@@ -65,7 +65,7 @@ Now I must point out that's only two referees in the whole world. The rest of th
 All right. Had you been a referee, I take it you would have agreed. Go ahead and go public.
 
 [00:09:13] Harold Levison:  
-Maybe. Maybe. So you have to realize that the lines of evidence that they use come from very different fields in the astronomical community. The astronomical community is not this big monolith type thing where everybody, all astronomers, have the same expertise in various areas. This particular work required people who were experts on fossils on Earth, geologists, something about atmospheric science. All that needed to be wrapped together in order to produce what they produce. I'm an astronomer, so I only know something about one area of this whole piece of work. And as you said, that's the actual dynamics or the orbital evolution of the rock once it left Mars to the point where it hit Earth.
+Maybe. Maybe. So you have to realize that the lines of evidence that they use come from very different fields in the astronomical community. The astronomical community is not this big monolith type thing where everybody, all astronomers, have the same expertise in various areas. This particular work required people who were experts on fossils on Earth, geologists, something about atmospheric science. All that needed to be wrapped together in order to produce what they produced. I'm an astronomer, so I only know something about one area of this whole piece of work. And as you said, that's the actual dynamics or the orbital evolution of the rock once it left Mars to the point where it hit Earth.
 
 [00:10:02] Art Bell:  
 All right. Well, we'll get to that in a second. What? When was this found? This meteorite.
@@ -233,7 +233,7 @@ And so they're finding organic material in this rock.
 If our Mars lander had analyzed this rock, would it have found what our scientists now claim they found within this meteorite?
 
 [00:19:08] Harold Levison:  
-Well, I mean, there's two answers to that. The first answer to that is it couldn't analyze this rock; it could only analyze dirt, and so that's one of the fundamental issues about what Voyager-I mean, excuse me-what Viking found. First of all, Viking, because it was the first spacecraft ever to land on another planet, they were very careful, and they chose the safest place for it to land, not necessarily the scientifically most interesting place for it to land. So it's like sending a, what now technologically is a very primitive spacecraft. After all, it landed 10 years ago, excuse me, 20 years ago. That landing a very relatively primitive spacecraft in Antarctica, right on an ice sheet, and trying to figure out what the environment of Earth is like. So it's not a very good measure, I think, of where of the more interesting places on Mars, the river valleys and the low points where we see, sometimes we see fogs in the photograph, indicating that there may be some kind of condensation water, and so that's really where we need to go study. And so far, that hasn't been done.
+Well, I mean, there's two answers to that. The first answer to that is it couldn't analyze this rock; it could only analyze dirt, and so that's one of the fundamental issues about what Voyager-I mean, excuse me-what Viking found. First of all, Viking, because it was the first spacecraft ever to land on another planet, they were very careful, and they chose the safest place for it to land, not necessarily the scientifically most interesting place for it to land. So it's like sending a, what now technologically is a very primitive spacecraft. After all, it landed 10 years ago, excuse me, 20 years ago. That landing a very relatively primitive spacecraft in Antarctica, right on an ice sheet, and trying to figure out what the environment of Earth is like. So it's not a very good measure, I think, of where of the more interesting places on Mars, the river valleys and the low points where we see, sometimes we see fogs in the photographs, indicating that there may be some kind of condensation water, and so that's really where we need to go study. And so far, that hasn't been done.
 
 [00:20:22] Art Bell:  
 Why the Antarctic? They're talking now. I read you the story from Reuters here. That's clearing this hour, and they're talking about going back to the Antarctic, where they expect or hope to find up to a thousand more meteorites from Mars. And why the Antarctic? Why not North Dakota or anywhere else?
@@ -245,10 +245,10 @@ It's easier to find these rocks in Antarctica. After all, if you a rock, I don't
 I've got you.
 
 [00:21:05] Harold Levison:  
-Any rocks, sort of look. If you see a rock there, it's probably a meteorite.
+Any rock sort of looks, if you see a rock there, it's probably a meteorite.
 
 [00:21:10] Art Bell:  
-Aha! Very, very interesting.
+Uh-huh. Very, very interesting.
 
 [00:21:11] Harold Levison:  
 So that makes it easier to find these kinds.
@@ -266,7 +266,7 @@ Now, back to Doctor Levison. Doctor, are you there?
 I am.
 
 [00:23:49] Art Bell:  
-Good. All right. Let's approach it this way. Somebody just sent me a fax from a place called South Lyon, Michigan, and says this rock is much more likely from Earth, says. Come on, Art. A rock from Mars, 50 million years ago. Isn't it more likely that it came from Earth? How about Hudson Bay or Guatemala after an asteroid hit? This whole topic is not observable, so it is not science, but religious faith. Signed, Ron, in Michigan. So it sounds to me like perhaps a religious objection, very thinly veiled. But he's saying it is on the part of science, a kind of a religious faith, Doctor. How would you respond to that?
+Good. All right. Let's approach it this way. Somebody just sent me a fax from a place called South Lyon, Michigan, and says this rock is much more likely from Earth. It says, Come on, Art. A rock from Mars, 50 million years ago. Isn't it more likely that it came from Earth? How about Hudson Bay or Guatemala after an asteroid hit? This whole topic is not observable, so it is not science, but religious faith. Signed, Ron, in Michigan. So it sounds to me like perhaps a religious objection, very thinly veiled. But he's saying it is on the part of science, a kind of a religious faith, Doctor. How would you respond to that?
 
 [00:24:33] Harold Levison:  
 Not science. I, to be honest with you, I don't know what that means. It seems to me that this isotropic isotopic dating or fingerprinting that we've done on this rock is very, very convincing to me.
@@ -275,7 +275,7 @@ Not science. I, to be honest with you, I don't know what that means. It seems to
 Okay,
 
 [00:24:49] Harold Levison:  
-I was, for a long time, very skeptical. The early work done on this subject, worked 20 years ago, argued that you couldn't get the rocks off the planet in order to get them to move between the planets.
+I was, for a long time, very skeptical. The early work done on this subject, work 20 years ago, argued that you couldn't get the rocks off the planets in order to get them to move between the planets.
 
 [00:25:05] Art Bell:  
 Right,
@@ -349,7 +349,7 @@ There's a fundamental difference between the Earth and Mars. Is what would cover
 Yes,
 
 [00:28:11] Harold Levison:  
-Volcanic eruption,
+Volcanic eruptions,
 
 [00:28:12] Art Bell:  
 Yes,
@@ -358,7 +358,7 @@ Yes,
 That kind of thing. Right, that doesn't exist on Mars today.
 
 [00:28:15] Art Bell:  
-However, if we look at your earlier model of Mars, the one you talked about earlier, there must have been some sort of catastrophic, either short-term or long-term change in the atmosphere and situation on Mars to make it what it is today.
+However, if we look at your earlier model of Mars, the one you talked about earlier, there must have been some sort of catastrophic, either short-term or long-term change in the atmosphere and the situation on Mars to make it what it is today.
 
 [00:28:32] Harold Levison:  
 Yes, but the surface of Mars is a lot older than the surface of Earth, and we can date surfaces in the solar system by counting craters.
@@ -379,7 +379,7 @@ There is the highlands, which have been pulverized by meteorites, and there are 
 Right.
 
 [00:29:02] Harold Levison:  
-The seas on the Moon, the dark areas, don't have a lot of craters on. That argues that the that it's relatively young.
+The seas on the Moon, the dark areas, don't have a lot of craters on them. That argues that the that it's relatively young.
 
 [00:29:09] Art Bell:  
 Okay.
@@ -433,7 +433,7 @@ Or, study what we see a little bit better. Remember, I asked you all these when 
 Are we able, Doctor, to take microbial life in any form into space with the shuttle and or otherwise? And does it survive even limited times in the vacuum of in the coldest space?
 
 [00:34:13] Harold Levison:  
-No, I don't know the answer to that question. I don't know if the experiments ever been done.
+No, I don't know the answer to that question. I don't know if the experiment's ever been done.
 
 [00:34:17] Art Bell:  
 Would should it be?
@@ -469,7 +469,7 @@ That's right, in a very similar way, in a very similar place to this particular 
 Oh, that's fascinating.
 
 [00:35:43] Harold Levison:  
-And in fact, they studied asteroids of many different ages in order to make sure they're not that there's something special about this particular rock when it landed. And all the rocks of all the ages that they studied all were negative.
+And matter of fact, they studied asteroids of many different ages in order to make sure they're not that there's something special about this particular rock when it landed. And all the rocks of all the ages that they studied all were negative.
 
 [00:35:58] Art Bell:  
 If they go back to the Antarctic, would you expect they would be able to find many, many more rocks that were from Mars?
@@ -496,7 +496,7 @@ Right.
 I, you know, that's a whole that's a political issue, not a scientific issue. But undoubtedly, an impact will happen on the Earth that will cause global changes in the environment sometime in the future. I think that it has to happen. But the timescales are so long compared to even the history of the human race that I don't know if it's worth worrying about or not,
 
 [00:37:33] Art Bell:  
-Except that we might be nothing more than the future seeds for life elsewhere in the cosmos. I mean, you've got to pick a daisy and you go, and it just scatters and creates new daisies. And I wonder if that's not what eventually occurs-nearly all life everywhere. It flourishes and then something bangs into it, virtually extinguishing life, but seeding life elsewhere. Is that possibly the process that goes on?
+Except that we might be nothing more than the future seeds for life elsewhere in the cosmos. I mean, you've got to pick a daisy and you can go, and it just scatters and creates new daisies. And I wonder if that's not what eventually occurs-nearly all life everywhere. It flourishes and then something bangs into it, virtually extinguishing life, but seeding life elsewhere. Is that possibly the process that goes on?
 
 [00:38:03] Harold Levison:  
 That again is really speculative, and there are, I know, people who have argued that that may actually be the case. It's very hard for me to believe that that these rocks could get out of our solar system very easily, and then actually find another solar system and hit another planet. I find that very very hard to believe. The probability of that happening, I would say, is quite small. It's not zero. It's quite small, and no one's really done the calculation.
@@ -538,7 +538,7 @@ Lines of investigation. Yes.
 It seems to me that the real one of the real missing pieces of evidence in this whole exercise, if you read the paper, is the inability for them to actually chemically analyze one of these tiny fossils. We have yet, as far as I understand, we do not have the technology to analyze, chemically analyze something that small. And it seems to me that what the next, I think, from the point of view of the people that actually wrote the proposal and the people, I mean, wrote the paper, and the people that are doing this particular line of research is not only to collect more meteorites, but to develop the technology necessary to analyze those very small samples. Because it seems to me, from what again, from what I understand, I'm not an expert, that they can do that with the fossils of bacteria that we find on the earth. Okay, these guys are a hundred times smaller, and therefore they can't do it with these guys. And I think they may be able to make a much more convincing case if they can do that.
 
 [00:42:34] Art Bell:  
-All right, doctor, relax. We've got a top of the hour break. We'll come back, talk of a couple of more things, ask about your work a little bit, and then open the lines and let people ask some questions.
+All right, doctor, relax. We've got a top of the hour break. We'll come back, talk of a couple of more things, ask about your work a little bit, and then open the lines and let the people ask some questions.
 
 [00:42:45] Harold Levison:  
 Sure.
@@ -607,7 +607,7 @@ To less extent, but it does happen. The Earth does lose part of its atmosphere.
 That's unsettling.
 
 [00:53:53] Harold Levison:  
-Well, not not fast. I wouldn't worry about it.
+Well, not not fast enough. I wouldn't worry about it.
 
 [00:53:55] Art Bell:  
 Okay. Here are three questions about the Mars rock from a man in Alhambra that he doesn't think can be answered. Let's try them. How large a mark would be made on the surface of Mars to eject rocks at Martian escape velocity, rocks large enough to survive the upward journey through a Martian atmosphere, space travel for many years, then a fiery re-entry into the Earth's atmosphere, and why do we not see such a huge impact area on barren Mars? Well, I guess we answered that one already. Apparently, we do. What evidence of scorching from re-entry through Earth's atmosphere would be found on the outer surface of the rocks, and what kind of microbes could survive such a scorching?
@@ -616,7 +616,7 @@ Okay. Here are three questions about the Mars rock from a man in Alhambra that h
 Well, indeed, that's how they identified these things as meteorites. Is that the outer surface has a crust that's been burned, and matter of fact, one of the interesting facts about this rock is when they found the organic material on it. One of the questions that they asked is whether that could be contamination, and what they found is that the burned surface of the rock didn't have any of these materials on it because it was probably they were probably destroyed during the entry process into the Earth. Okay, it was only when they got deep inside that they saw the organic material.
 
 [00:55:10] Art Bell:  
-All right, so the answer is they have been deep inside. In other words, they sawed this sucker in half or something.
+All right, so the answer is they have been deep inside. In other words, they've sawed this sucker in half or something.
 
 [00:55:14] Harold Levison:  
 Oh, there are pieces of it all over the place.
@@ -649,7 +649,7 @@ I mean, we haven't really. Again, the only place we've visited is Antarctica. We
 Does all of this add great argument to continuing our space program. In fact, for going to Mars, taking human beings to Mars.
 
 [00:57:58] Harold Levison:  
-I don't think it increases. Well, let me take a step back. I think that's very premature position to take. I think there's a lot more work to be done on the Martian meteorites that we have. As I was explaining, trying to do a chemical analysis of the fossils themselves. I don't know if you're aware, but three Mars missions are being launched this year.
+I don't think it increases. Well, let me take a step back. I think that's a very premature position to take. I think there's a lot more work to be done on the Martian meteorites that we have. As I was explaining, trying to do a chemical analysis of the fossils themselves. I don't know if you're aware, but three Mars missions are being launched this year.
 
 [00:58:23] Art Bell:  
 Yes.
@@ -670,7 +670,7 @@ All right, aren't an interesting point. If there was higher life forms on Mars, 
 I still think there would be evidence of that on the surface, and let me point out that although the impact that killed off the dinosaurs was catastrophic, to say the least, it did not destroy all life on Earth. It didn't even come close to destroying all life on Earth. The it would take an impact much, much, much, much larger than something that like the KT boundary impact to destroy all life on Earth.
 
 [01:00:34] Art Bell:  
-No right. Out on a limb here for a second, there are many people doing work that has looked at the Cydonia region of Mars. They have found what they think are artifacts that are not natural. They've done mathematical studies that seem to show that these objects are not natural. What is your view of this? You know, the face on Mars, the so-called pyramids, and so forth and so on. Have you looked at that?
+All right. Out on a limb here for a second, there are many people doing work that has looked at the Cydonia region of Mars. They have found what they think are artifacts that are not natural. They've done mathematical studies that seem to show that these objects are not natural. What is your view of this? You know, the face on Mars, the so-called pyramids, and so forth and so on. Have you looked at that?
 
 [01:01:03] Harold Levison:  
 Well, not. I mean, I'm obviously curious about it, and I've read some things about it. And although my research area it's not my research area, my feeling about it is that the pyramids, as far as I understand it, can be explained by the wind patterns we see on Mars and as erosion artifacts. The face on Mars is, I think, just a coincidence. And I think the story I can tell is that I don't know if you recall, a little, I guess that was a year and a half or two years ago, Galileo flew by an asteroid called Ida
@@ -679,7 +679,7 @@ Well, not. I mean, I'm obviously curious about it, and I've read some things abo
 Yes
 
 [01:01:48] Harold Levison:  
-And it sent back a picture and the first picture it sent back looked remarkably like an Easter Island statue right I was we everybody that was standing around me when I first saw that picture all agreed it looked remarkably like it but none of the other photographs of it looked anything like it right and I think before you can really I've seen lot you know this picture that face on Mars and it is intriguing right but before you really can answer you know that there's a quote by Carl Sagan, which essentially says that incredible claims require incredible proof.
+And it sent back a picture and the first picture it sent back looked remarkably like an Easter Island statue right I was we everybody that was standing around me when I first saw that picture all agreed it looked remarkably like it but none of the other photographs of it looked anything like it right and I think before you can really I've seen lot you know this picture of the face of Mars and it is intriguing right but before you really can answer you know that there's a quote by Carl Sagan, which essentially says that incredible claims require incredible proof.
 
 [01:02:27] Art Bell:  
 Indeed,
@@ -772,7 +772,7 @@ Yes, and I must admit I don't know off the top of my head the escape velocity fr
 All right. He then wants to know how much volume or mass would make it through our atmosphere at those speeds, whatever it would be, escape velocity from Mars, and then impact on Earth. In other words, how much mass would likely make it through to crash into Antarctica?
 
 [01:11:49] Harold Levison:  
-The, I, you know, I don't really. It's the answer to that question is a function of how big the rock originally was. All right, and I really don't know the answer to that for this particular meteorite. It could be that most of it survives. Little things like the things that cause meteors are very small. They can be as small as a dust grain or something about the size of your thumbnail, and they don't make it through the atmosphere at all. So it depends on really how big the initial object was.
+The, I, you know, I don't really. It's the answer to that question is a function of how big the rock originally was. All right, and I really don't know the answer to that for this particular meteorite. It could be that most of it survived. Little things like the things that cause meteors are very small. They can be as small as a dust grain or something about the size of your thumbnail, and they don't make it through the atmosphere at all. So it depends on really how big the initial object was.
 
 [01:12:21] Art Bell:  
 Would an object have, in effect, left Mars as a rock, or would it have left more or less in liquid form?
@@ -802,7 +802,7 @@ I find it very hard to believe that we've been trading material with Europa. If 
 Uh huh. All right.
 
 [01:17:18] Harold Levison:  
-I the the arguments for an ocean I think are very compelling. It's right on the hairy edge. The models show some models show it could be warm ice, and some models show it would be liquid. But if it turns out to be liquid, then I think Europa is the place to really go look for life. But it's going to be tough because Europa is covered by a sheet of ice, a crust of ice.
+I the the arguments for an ocean I think are very compelling. It's right on the hairy edge. The models show some models show it could be warm ice, and some models show it would be liquid. But if it indeed turns out to be liquid, then I think Europa is the place to really go look for life. But it's going to be tough because Europa is covered by a sheet of ice, a crust of ice.
 
 [01:17:50] Art Bell:  
 How thick? How thick do you think it would be?
@@ -910,7 +910,7 @@ Right. In Europa, they may that activity may have been extinct for millions of y
 Do you think that many of these questions will be answered in your lifetime, my lifetime?
 
 [01:25:15] Harold Levison:  
-Which specific question?
+Which specific questions?
 
 [01:25:16] Art Bell:  
 Well, for example, Europa, whether there is life beyond the microbial stage, might we answer that in our lifetimes, or is that a generation or two or five away?
@@ -970,7 +970,7 @@ What we've what has been discovered in the last few years is a belt of comets, v
 Right?
 
 [01:32:16] Harold Levison:  
-Who was a very famous American (actually was Dutch, but he spent his professional career in the U.S.) planetary scientist, and he suggests that this ring may have been there 50 years ago, and that idea sort of faded away from favor mainly because no one would have a chance to be able to observe this thing, and it was sort of forgotten about, and pretty much rediscovered. The idea was rediscovered about 10 or 15 years ago, but the first proof that it was there was actually only gotten in 1992. So here's a whole new region of the solar system, previously unguessed, that we're currently studying.
+Who was a very famous American (actually was Dutch, but he spent his professional career in the U.S.), a planetary scientist, and he suggests that this ring may have been there 50 years ago, and that idea sort of faded away from favor mainly because no one would have a chance to be able to observe this thing, and it was sort of forgotten about, and pretty much rediscovered. The idea was rediscovered about 10 or 15 years ago, but the first proof that it was there was actually only gotten in 1992. So here's a whole new region of the solar system, previously unguessed, that we're currently studying.
 
 [01:33:00] Art Bell:  
 All right, very good. Let I promised we'll go to the phone, so let's do a little bit of that. First-time caller line. You're on the air with Dr. Levison. Where are you calling from, please?
@@ -1099,10 +1099,10 @@ And but that's very short lived, right? It only occurs during the formation of t
 Right, but if the surface is flexing because of those gravitational forces from Jupiter, could it be altering the pressures enough, you know, to the surface and into the core?
 
 [01:41:05] Harold Levison:  
-Oh, well, that's exactly what's going on. The rocky core of Europa. I'm sorry, I misunderstood your question. It's exactly what's going on. It's the grinding of the rock, and as the shape of the satellite changes as it goes around Jupiter, Jupiter's tide. That's exactly what's heating things up.
+Oh, well, that's exactly what's going on. The rocky core of Europa. I'm sorry, I misunderstood your question. That's exactly what's going on. It's the grinding of the rock, and as the shape of the satellite changes as it goes around Jupiter, Jupiter's tide. That's exactly what's heating things up.
 
 [01:41:22] Caller 3 (Jason):  
-But then the water could be very warm, and the fissures could be result of escaping gases from the rock source.
+But then the water could be very warm, and the fissures could be a result of escaping gases from the rock source.
 
 [01:41:29] Art Bell:  
 All right, let's ask about a specific. Imagine this: tens of miles of ice; below it, the water. What kind of temperature could you speculate? And I know it's speculation, doctor. What kind of temperature of the water might we imagine?
@@ -1156,7 +1156,7 @@ I haven't heard anybody make that claim, but it is true that no one really under
 All right. Well, very good. East of the Rockies. You're on the air with Doctor Levison in Boulder, Colorado. Hello.
 
 [01:44:46] Caller 4:  
-Yeah, Art. How you doing?
+Yeah, Art. How are you doing?
 
 [01:44:47] Art Bell:  
 I'm fine. Where are you?
@@ -1324,7 +1324,7 @@ Yes, first of all, they mainly rain. They mainly rain out. Okay, but on top of t
 Okay.
 
 [01:59:07] Harold Levison:  
-So I think there's observational evidence that the raining in of stuff is doesn't have global effects.
+So I think there's observational evidence that the raining in of stuff is doesn't have a global effect.
 
 [01:59:18] Art Bell:  
 Yeah, not a big effect. All right, let me turn the question around on you then. What about conversely? What would a great deal of space travel-that is to say, objects like the shuttle and so forth-leaving the atmosphere with great force? Would that possibly have an effect?
@@ -1387,7 +1387,7 @@ It turns out the angle doesn't have a large effect.
 Oh, interesting.
 
 [02:01:33] Harold Levison:  
-If you look at craters on the Moon, for example, go out with a telescope and look at craters on the moon.
+If you look at craters on the Moon, for example, go out with a pair of binoculars and look at craters on the moon.
 
 [02:01:39] Caller 6 (Virgil):  
 Yeah,
@@ -1438,10 +1438,10 @@ No, it was bacteria.
 Bacteria, bacteria, microbacteria. Is it? Do you think it might be possible for a meteor to strike Mars and then come and strike the Earth, and there would be a splashing effect, and from the heat generated, that that could be something that would be both a combination of Mars and Earth that has splashed up into the atmosphere and then or up above the atmosphere and then gone for thousands of years around the Earth and eventually landed and was found.
 
 [02:03:48] Harold Levison:  
-I'm not exactly sure exactly what you're
+I'm not exactly sure exactly what you're asking.
 
 [02:03:52] Art Bell:  
-In other words, sir, there is evidence that sufficient evidence, apparently, so that it is not ambiguous. In other words, this did come from Mars. They have determined.
+Yeah, in other words, sir, there is evidence that sufficient evidence, apparently, so that it is not ambiguous. In other words, this did come from Mars. They have determined.
 
 [02:04:04] Caller 7 (John):  
 There's no question that that it couldn't be a something compiled from the strike generating heat, so that they would merge.
@@ -1452,8 +1452,11 @@ No, because if it got that hot, all evidence of the fossils and all evidence of 
 [02:04:19] Caller 7 (John):  
 That makes sense.
 
+[02:04:20] Art Bell:  
+Right?
+
 [02:04:21] Harold Levison:  
-So the impact itself, although it was very violent, probably didn't heat the rock very hard. Although that very high. Although that is a controversy on all this, and there's some people that are questioning this whole result because they believe that the rock at one point was very hot.
+So the impact itself, although it was very violent, probably didn't heat the rock very hard. Although that is very high. Although that is a controversy on all this, and there's some people that are questioning this whole result because they believe that the rock at one point was very hot.
 
 [02:04:37] Caller 7 (John):  
 Yes, I understand that the impacts, wherever they would occur, would generate a tremendous amount of heat.
@@ -1483,7 +1486,7 @@ I'm not exactly sure again of that answer. They certainly have found thousands o
 So fairly prolific, then.
 
 [02:05:26] Harold Levison:  
-So they are not rare. Mars and Mars meteorites are a small fraction of those, right? But there are large number of meteorites from the asteroid belt, particular that are found in Antarctica.
+So they are not rare. Mars and Mars meteorites are a small fraction of those, right? But there are large number of meteorites from the asteroid belt, in particular that are found in Antarctica.
 
 [02:05:42] Art Bell:  
 So Mars meteorites, at least, are fairly rare. Mm-hmm.
@@ -1591,7 +1594,7 @@ Hi, this is Rich in Upper One, Anchorage, Alaska.
 Yes, hi, Rich.
 
 [02:09:10] Caller 10 (Rich):  
-Got a question for the doctor.
+I've got a question for the doctor.
 
 [02:09:12] Art Bell:  
 Sure.
@@ -1609,7 +1612,7 @@ Well, no. I think that's very unlikely. There's a fundamental difference between
 That's right.
 
 [02:10:02] Harold Levison:  
-There's no thick atmosphere on Europa. Remember, the Earth is got such a nice, comfortable place to live with regard to temperature because it's got this thick blanket of gas.
+There's no thick atmosphere on Europa. Remember, the Earth has got such a nice, comfortable place to live with regard to temperature because it's got this thick blanket of gas.
 
 [02:10:17] Art Bell:  
 Right.
@@ -1639,7 +1642,7 @@ It's cautiously a ten.
 Wow.
 
 [02:14:06] Harold Levison:  
-The reason why I think, like, I think it's one of the most important scientific discoveries, if it's right, in the century. I, the idea that there's life elsewhere than on the Earth is really spectacular discovery. Now, that's not what this is, but it really is sort of leading in that direction. So, I cautiously give it a ten.
+The reason why I think, like, I think it's one of the most important scientific discoveries, if it's right, in the century. I, the idea that there's life elsewhere than on the Earth is really a spectacular discovery. Now, that's not what this is, but it really is sort of leading in that direction. So, I cautiously give it a ten.
 
 [02:14:34] Art Bell:  
 If in the next few years they recover a lot more meteorites, or some more meteorites, and also discover fossilized life of varying sorts, or even something more exciting like plant life or a small animal fossils, or something like that, I take it then the excitement level would go through the roof.
@@ -1660,7 +1663,7 @@ Yeah.
 Now, I would like to know your outlook for as far as jobs are concerned. What can a PhD expect to find a job, or does he have to do a lot of postdoctoral work, or where do you see it's going? I know it's highly political and.
 
 [02:15:30] Harold Levison:  
-It's highly political. The field is shrinking drastically due to budget cuts by the federal government, and my feeling is that the field will be something like a third smaller in five years. It's not a very good outlook, and the people it's going to hurt the most are the young people, especially when it comes to situations like postdocs or a situation that I'm in. I'm a what's called a soft money position. That is, I have to raise my salary from grants, which I write. I've got four or five of them to various federal agencies, and it's very hard to break into those programs. And as the money tightens up on those programs, the tendency is going to be to fund people who they know will produce, who are the people that are already established, rather than newcomers. I, you know, I think it's great. You should go to graduate school. It's going to be the best few years of your life. I feel that way, and the, you know, it's an investment in just the activity of actually doing science. And you have to look at it that way. It's going to be very tough to get a job again.
+It's highly political. The field is shrinking drastically due to budget cuts by the federal government, and my feeling is that the field will be something like a third smaller in five years. It's not a very good outlook, and the people it's going to hurt the most are the young people, especially when it comes to situations like postdocs or a situation that I'm in. I'm a what's called a soft money position. That is, I have to raise my salary from grants, which I write. I've got four or five of them to various federal agencies, and it's very hard to break into those programs. And as the money tightens up on those programs, the tendency is going to be to fund people who they know will produce, who are the people that are already established, rather than newcomers. I, you know, I think it's great. You should go to graduate school. It's going to be the best few years of your life. I feel that way, and the, you know, it's an investment in just the activity of actually doing science. And you have to look at it that way. It's going to be very tough to get a job at the end.
 
 [02:16:54] Art Bell:  
 Well, not what you wanted to hear, but the straight stuff. There you go, caller.
@@ -1675,7 +1678,7 @@ Good luck. Good luck, doctor. Why, I mean, I understand that times are tough. Mo
 Well, I certainly think so, but I think a politician would answer, "You can only pay for certain things, and society has to decide what is more important to it." And I think that you know, astronomy, although the numbers sound large when you look at it in just you know, in terms of what our salaries are, for example, is actually a fairly small amount compared to other things in the federal budget. And I think that it, this is again my personal belief, is that it's shortsighted. That science has a lot of very does a lot of very positive things on many levels in our society, and by I'm not destroying is too strong a word, but by decreasing the scientific output, I think it has very negative long-term effects on society.
 
 [02:18:20] Art Bell:  
-Doctor, if you had your way, and money was no object, and you could direct the priorities of the U.S. manned space program, and you could say, all right, let's go to the moon, or let's go to Mars, or let's go to Europa, or you know, we just really we're pouring the bucks in, and you could set the priorities. What would you want to go look at first?
+Doctor, if you had your way, and money was no object, and you could direct the priorities of the U.S. manned space program, and you could say, all right, let's go to the moon, or let's go to Mars, or let's go to Europa, or you know, we just really were pouring the bucks in, and you could set the priorities. What would you want to go look at first?
 
 [02:18:45] Harold Levison:  
 With the manned program?
@@ -1696,7 +1699,7 @@ Yes, I think, and a technological judgment. Really, we do not have the technolog
 It's true. So your first target of interest, with all the money around that you would need, would still be Mars.
 
 [02:19:54] Harold Levison:  
-I'm not sure about that. I think we need to get the answers that the current crops of spacecraft are going to give us. Right. This is a step-by-step process. You learn a little, and then you try to make a judgment about what the next thing to do. And if your goal is to find life, for example, then or understand the formation of the solar system, you would send spacecraft to different places.
+I'm not sure about that. I think we need to get the answers that the current crops of spacecraft are going to give us. Right. This is a step-by-step process. You learn a little, and then you try to make a judgment about what's the next thing to do. And if your goal is to find life, for example, then or understand the formation of the solar system, you would send spacecraft to different places.
 
 [02:20:22] Art Bell:  
 Do you subscribe to the Big Bang theory?
@@ -1741,7 +1744,7 @@ That would be nice. Wildcard line, you're on the air with Dr. Levison in Boulder
 Yeah, this is Walt … Reno. Since there is there a particular reason why our solar system lies in a relatively flat plane? Why it couldn't be planets circling in all sorts of planes relative to the sun and relative to each other?
 
 [02:24:48] Harold Levison:  
-Yes, that's actually fairly well understood. And what happened is that the sun and the planets, but most of the mass in the solar system is the Sun. They formed by a collapsing gas cloud that was much much bigger than the size of the solar system. And that cloud had what's called angular momentum, and it's imagine what it is. It's sort of a rotation. And as you know as a dancer or a skater, their arms are out. They bring their arms in. They spin faster and faster and faster. Right. That happens when the solar system formed. As this cloud, which wasn't rotating very fast to begin with, collapsed down to something the size of the solar system, it started rotating very fast. And what happens in that situation is that there's so much of this angular momentum, this rotation, that the sun, in order to form, needed to spew out. Well, spew out is not exactly the right word. Needed to create this disk around it that had most of that angular momentum because the sun itself could not get all that angular momentum in it, and the planets formed from that disk. So there's really very good understanding of the physics that formed the disk from which the planets formed.
+Yes, that's actually fairly well understood. And what happened is that the sun and the planets, but most of the mass in the solar system is the Sun. They formed by a collapsing gas cloud that was much much bigger than the size of the solar system. And that cloud had what's called angular momentum, and it's imagine what it is. It's sort of a rotation. And as you know as a dancer or a skater, their arms are out. They bring their arms in. They spin faster and faster and faster. Right. That happened when the solar system formed. As this cloud, which wasn't rotating very fast to begin with, collapsed down to something the size of the solar system, it started rotating very fast. And what happens in that situation is that there's so much of this angular momentum, this rotation, that the sun, in order to form, needed to spew out. Well, spew out is not exactly the right word. Needed to create this disk around it that had most of that angular momentum because the sun itself could not get all that angular momentum in it, and the planets formed from that disk. So there's really very good understanding of the physics that formed the disk from which the planets formed.
 
 [02:26:11] Caller 12 (Walt):  
 So theoretically, it could not be in any other way.
@@ -1804,7 +1807,7 @@ My friends who do atmospheric modeling of the Earth tell me that if that were to
 And we would not have human beings wouldn't be trotting about right now.
 
 [02:28:48] Harold Levison:  
-That's right. So you have to ask, well, why doesn't it happen to the Earth? And the reason it doesn't happen for the Earth is because we have a large moon, right? And the moon stabilizes the obliquity of the Earth. That's what these models have shown. Well, large moons are rare, right? Of all the major planets, if you ignore Pluto for a moment, the Earth has the largest moon compared to its own mass of any other planet in the solar system.
+That's right. So you have to ask, well, why doesn't it happen to the Earth? And the reason it doesn't happen to the Earth is because we have a large moon, right? And the moon stabilizes the obliquity of the Earth. That's what these models have shown. Well, large moons are rare, right? Of all the major planets, if you ignore Pluto for a moment, the Earth has the largest moon compared to its own mass of any other planet in the solar system.
 
 [02:29:15] Art Bell:  
 So we have to consider at least the possibility that we are alone.
@@ -1828,7 +1831,7 @@ Good morning. This is Carl from Carlin from Murfreesboro, Tennessee.
 Yes, sir.
 
 [02:29:56] Caller 13 (Carl):  
-My question is about the impact that happened on the Earth just not too long ago, and the Siberian forest in Russia. And what have we learned about it, and what that what it might have been.
+My question is about the impact that happened on the Earth just not too long ago, in the Siberian forest in Russia. And what have we learned about it, and what that what it might have been.
 
 [02:30:10] Harold Levison:  
 There was a there was just a meeting on that. I didn't go to it about a month ago. Actually, I think the current belief and scientific thinking on that is was it was a comet that hit the atmosphere, and it was so small enough comet that it couldn't penetrate the atmosphere. So as it was streaking through the Earth's atmosphere, it blew up, and so the actual explosion which occurred above the atmosphere was very violent, knocked down all those trees, but yet did not leave a crater.
@@ -1897,7 +1900,7 @@ Yeah, you could talk. You could say that,
 Doctor. Thank you, and hold on a moment. We'll be right back to you.
 
 [02:34:23] Art Bell:  
-Well, if this kind of stuff doesn't fascinate you, you better check yourself for a pulse. Doctor Harold Levison is my guest from Boulder, Colorado, and he's staying up really late. We'll get back to him in just a moment.
+Well, if this kind of stuff doesn't fascinate you, you better check yourself for a pulse. Doctor Harold F. Levison is my guest from Boulder, Colorado, and he's staying up really late. We'll get back to him in just a moment.
 
 [02:34:46] Unknown Speaker 2:  
 Wait.
@@ -1933,7 +1936,7 @@ No, I'm surprised we didn't get this one a long time ago.
 Me too, actually.
 
 [02:37:04] Art Bell:  
-All right, doctor, have at it.
+All right, Doctor, how about it?
 
 [02:37:07] Harold Levison:  
 Well, I'm going to go back to an argument I made a little while ago about the fact that science is a philosophy of life, and it doesn't preclude religion. I know some very religious scientists, and I know some scientists who are not religious, and I don't. So I don't think the one really impinges on the other very strongly. I know arguments in both directions. To answer a question about Fred Hoyle's statistics on the formation of molecules, I'm not personally familiar with his work in that regard. I do know that experiments as far back as the 60s and 70s show that it's very easy to get organic material out of inorganic material by putting in some energy source. There's there was work by Stanley Miller, I think, I think in the 50s or 60s, where he took ammonia and methane and common gases that are found in the atmospheres of Jupiter and Saturn, and put sparks through it to simulate lightning. Lightning, and he ended up with simple proteins and amino acids and the basic building blocks of life. I don't think that it's hard to get the basic chemicals from which life formed.
@@ -1972,7 +1975,7 @@ Well, hello, Art.
 Hello. Where are you?
 
 [02:40:24] Caller 17 (Scott):  
-I'm out of Milwaukee here. This is Scott.
+I'm out in Milwaukee here. This is Scott.
 
 [02:40:25] Art Bell:  
 Hi, Scott.
@@ -2062,7 +2065,7 @@ All right. The salt flats out here. Would that be a good place to look for meteo
 That's a good question. The salt flats of near Salt Lake City, Doctor. Would it be an equally good location to look for errant rocks that might be meteorites?
 
 [02:45:05] Harold Levison:  
-I would have to think about that. One advantage of looking in Antarctica not only do you have these ice sheets, but the runoff from large areas as ice moves around and it melts a little bit down there tends to concentrate all the rocks in one place. So there's a much higher density than just the average density that you would expect over the Earth.
+I would have to think about that. One advantage of looking in Antarctica is not only do you have these ice sheets, but the runoff from large areas as ice moves around and it melts a little bit down there tends to concentrate all the rocks in one place. So there's a much higher density than just the average density that you would expect over the Earth.
 
 [02:45:28] Art Bell:  
 I see,
@@ -2104,7 +2107,7 @@ Okay. And can I ask you another question?
 Sure.
 
 [02:47:34] Caller 20 (Dan):  
-You believe in the Big Bang?
+Do you believe in the Big Bang?
 
 [02:47:36] Art Bell:  
 Yeah, he already said so.
@@ -2176,7 +2179,7 @@ Well, there are quite a few meteors from Mars around, and like I said, the one t
 What is the new, Doctor? What is the new technology that allowed them, after being in possession of this rock for so long, to suddenly come out and say what they have said with regard to it?
 
 [02:50:17] Harold Levison:  
-It's the. It's. There's a lot of things, and again, you're asking. My expertise is not in this area. of it is there's been a lot of advance in the last few years in the study of microfossils on the Earth. So previous to this time, we really didn't have a good feel for what microfossils look like to even compare to the Martian meteor. Ah. You know, there's technology being able to do chemicals, chemical analyses of smaller bits and that kind of thing. So there's sort of been a lot of advances on a lot of fronts that allow them to be able to do this.
+It's the. It's. There's a lot of things, and again, you're asking. My expertise is not in this area. Part of it is there's been a lot of advance in the last few years in the study of microfossils on the Earth. So previous to this time, we really didn't have a good feel for what microfossils look like to even compare to the Martian meteor. Ah. You know, there's technology being able to do chemicals, chemical analyses of smaller bits and that kind of thing. So there's sort of been a lot of advances on a lot of fronts that allow them to be able to do this.
 
 [02:50:58] Art Bell:  
 All right, a gentleman earlier mentioned antimatter. There is matter. Is there antimatter?
