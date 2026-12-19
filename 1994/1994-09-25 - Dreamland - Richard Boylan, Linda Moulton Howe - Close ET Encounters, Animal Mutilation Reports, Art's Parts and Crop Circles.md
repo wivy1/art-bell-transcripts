@@ -1109,7 +1109,7 @@ I always enjoy it, Art, and thank you for wonderful hosting here.
 [01:55:08] Art Bell:  
 Take care, Doctor Richard Boylan. Boy, time goes quickly, doesn't it? If you would like a copy of this particular program, and I'll bet you do, you can get it by calling 1-800-917-4-ART beginning right now. That's this evening's Dreamland at 1-800-917-4-ART. I'm Art Bell from the High Desert. Good night.
 
-[01:55:40] Art Bell:  
+[01:55:40] Art Bell (recording):  
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe but don't see. Please join us again next week at this time for Dreamland.
 
 [01:56:20] Unknown Speaker 6:  
