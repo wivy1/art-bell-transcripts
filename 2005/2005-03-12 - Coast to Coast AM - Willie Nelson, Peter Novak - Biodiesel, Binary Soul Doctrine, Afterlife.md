@@ -1345,7 +1345,7 @@ Oh.
 You listened to your moral voice of your unconscious, you embraced it. You recognized it. You tried to integrate its messages into the way you live your life. Then you would not divide yourself in two in life, and then you would not divide apart when you die.
 
 [01:57:58] Art Bell:  
-Got it. Got it. Got it. Got it. Got it. That's why you said some people reincarnate. You believe, and some do not. Correct.
+Got it. Got it. Got it. Got it. Got it. That's why you said some people reincarnate. You believe, and some do not. Is that correct?
 
 [01:58:08] Peter Novak:  
 Right. Right. And I also think that's why some people, like you know, some of the most exalted, most advanced Hindu holy men and Buddhist holy men, they claim that they have reincarnated with memory. They have not divided apart between lives.
@@ -1633,7 +1633,7 @@ You realize that seems terribly unfair.
 No, I think that's completely fair.
 
 [02:18:25] Art Bell:  
-Well, no, how is that fair? Now, now, Peter, listen to me. If it's a conscious part of the mind that reincarnates with absolutely no memories of prior behavior, right? Then it's getting karma that is punishing it like a little black cloud following it around, right? For something it has no memory of. Now, where's the fairness in that?
+Well, no, how is that fair? Now, now, Peter, listen to me. If it's a conscious part of the mind that reincarnates with absolutely no memories of prior behavior, right? Then it's getting karma that is punishing it like a little black cloud following it around, punishing it for something it has no memory of. Now, where's the fairness in that?
 
 [02:18:49] Peter Novak:  
 Okay, well,

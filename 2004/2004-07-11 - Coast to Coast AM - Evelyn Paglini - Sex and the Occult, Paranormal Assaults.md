@@ -777,7 +777,10 @@ All right. I'll hold it right there. Evelyn, Doctor Evelyn Paglini is my guest. 
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:07] Art Bell:  
-I want to warn you, you know, witchcraft, witchcraft, spellcraft, like anything else, has good and bad, and you're going to hear about both tonight. So, the standard sort of sexual content, paranormal content, witchcraft content, but look out, it's going to get strange. And I absolutely love sax. That's S-A-X, saxophone. But the other is all right too. We'll be right back. Even though this is level one that we're talking about right now, Evelyn.
+I want to warn you, you know, witchcraft, witchcraft, spellcraft, like anything else, has good and bad, and you're going to hear about both tonight. So, the standard sort of sexual content, paranormal content, witchcraft content, but look out, it's going to get strange. And I absolutely love sax. That's S-A-X, saxophone. But the other is all right too. We'll be right back.
+
+[01:06:54] Art Bell:  
+Even though this is level one that we're talking about right now, Evelyn.
 
 [01:07:00] Evelyn Paglini:  
 Correct.
