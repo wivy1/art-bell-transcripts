@@ -1391,8 +1391,14 @@ What I don't know what you mean.
 [02:02:17] Caller 13:  
 Using the wheat fields as an Etch A Sketch.
 
-[02:02:19] Art Bell:  
-But how? How? Yes.
+[02:02:19] Colm Kelleher:  
+But how?
+
+[02:02:21] Caller 13:  
+How?
+
+[02:02:21] Art Bell:  
+Yes.
 
 [02:02:22] Caller 13:  
 How?
