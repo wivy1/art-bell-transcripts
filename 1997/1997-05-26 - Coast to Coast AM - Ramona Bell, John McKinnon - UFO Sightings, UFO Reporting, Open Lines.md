@@ -3643,7 +3643,13 @@ I don't either.
 Anyway, great show. Let somebody else get on.
 
 [03:26:18] Art Bell:  
-All right, thank you. Bye. Take care. Not in our generation, but it's coming. West of the Rockies, you're on the air. Hi.
+All right, thank you.
+
+[03:26:19] Caller 56 (Billy):  
+Bye.
+
+[03:26:20] Art Bell:  
+Take care. Not in our generation, but it's coming. West of the Rockies, you're on the air. Hi.
 
 [03:26:27] Caller 57 (Gina):  
 Hello, Art. This is Gina from Sacramento.
@@ -3652,7 +3658,7 @@ Hello, Art. This is Gina from Sacramento.
 Hi, Gina.
 
 [03:26:32] Caller 57 (Gina):  
-You know, I've heard you complain that there is time travel. How come you've never heard from time travelers?
+You know, I've heard you complain that if there is time travel, how come you've never heard from time travelers?
 
 [03:26:39] Art Bell:  
 Well, if there's time travel, then where are the time travelers? Yes.
@@ -3682,13 +3688,19 @@ That's waiting to hear.
 All right, I'll do it. Thank you. That's Gina. Sure, Gina. Why not? East of the Rockies, you're on the air. Hi.
 
 [03:27:08] Caller 58:  
-Yes, I have a clarification for you. Clarify. About the girl who had her arms cut off.
+Yes, I have a clarification for you.
+
+[03:27:11] Art Bell:  
+Clarify.
+
+[03:27:12] Caller 58:  
+About the girl who had her arms cut off.
 
 [03:27:15] Art Bell:  
 Yes.
 
 [03:27:15] Caller 58:  
-The man with the prison, they let him out.
+The man went to prison, they let him out?
 
 [03:27:17] Art Bell:  
 Yes.
