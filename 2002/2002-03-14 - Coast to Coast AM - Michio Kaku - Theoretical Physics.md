@@ -79,7 +79,7 @@ All right, just for the sake of this discussion. Let us assume that all of this 
 Well, this would be an enormous big step with a lot of ifs that have to be satisfied. Of course, we're talking about inexhaustible sources of energy almost for free. This would be comparable to the unleashing of steam power about 150 years ago. Steam power, of course, was the energy source that energized the Industrial Revolution and took the feudal societies of ancient Europe into the the locomotive age. And it was the locomotive, of course, that helped to colonize the United States within just hundred years, a twinkling of an eye, and so it was steam power that revolutionized the last century, and so we're talking about a new leap in on that scale. If these results pan out,
 
 [00:08:29] Art Bell:  
-Well, you know, that's interesting because it has always seemed like a race to me between self-destruction on the one hand and attaining Type One status on the other hand. As you have so always clearly pointed out, maybe we ought to go over for the audience again what the different types of civilizations are, and we will. But it's been a race: do we self-destruct or do we make it to to Type One? And I think it's still too close to call, don't you?
+Well, you know, that's interesting because it has always seemed like a race to me between self-destruction on the one hand and attaining Type One status on the other hand. As you have so always clearly pointed out, maybe we ought to go over it for the audience again what the different types of civilizations are, and we will. But it's been a race: do we self-destruct or do we make it to to Type One? And I think it's still too close to call, don't you?
 
 [00:09:01] Michio Kaku:  
 That's right. See, any society in outer space, coming out of the swamp, rising to attain modern status, would inevitably discover element 92, uranium. It's inevitable. They would discover hydrogen, helium, lithium, and eventually they hit the number 92, uranium. And also, they of course they discover plastics and hydrocarbon chemistry and pollution. So it's inevitable that they will face two very important milestones. One is the ability to blow themselves apart, and the other is the ability to poison themselves to death. Okay, this is inevitable in outer space. So the transition from a type zero economy, which is based on basically oil and coal, that is dead plants. planets. A Type Zero civilization may never make it to a Type One civilization, which is truly planetary, a planetary society, a society based totally on planetary energy, capable, for example, of controlling earthquakes, of controlling the weather, of having cities on the ocean, totally in command of anything planetary. We may not, we may not make it because we have those two very destructive aspects of the industrial age: that is, nuclear weapons and pollution. And in outer space, perhaps that's one of the reasons why Type Zero civilizations never make it to Type One, and perhaps that's why our radio telescopes don't pick up signals.
@@ -127,7 +127,7 @@ But ultimately, millions would be poisoned.
 That's right.
 
 [00:12:41] Art Bell:  
-Doctor, hold on. We're at the bottom of the hour.
+Doctor, hold on. We're at the bottom of the hour. Dr. Michio Kaku is my guest.
 
 [00:12:54] Art Bell:  
 Well, I made a sort of a a slip there, and I said nuclear physicist. Certainly, is not that. But you were given the opportunity to be that, weren't you?
@@ -844,7 +844,7 @@ The problem is our bone structure is very weak, and if you try to lift a car, if
 Okay.
 
 [00:57:52] Michio Kaku:  
-Our skeletal system won't support superhuman kinds of feats.
+Because our skeletal system won't support superhuman kinds of feats.
 
 [00:57:56] Art Bell:  
 All right. Check this out. I read a story. It's from the Guardian in Great Britain last night. It sounds crazy, the stuff of science fantasy. But a respected American surgeon says that within five years, he will be able to graft wings and tails on onto human beings. His name is Johann Hari, and he's a plastic surgeon. And here's what he's saying. He's saying he can put wings on humans, and that in the same way that when you have an arm cut off, your your your pathways, your neural pathways, are still telling your brain that that limb is there. You know you have the shadow limb effect. And he claims that he could move human fat out and take some rib structure and build wings on a human being. And that as time went on, the opposite process would occur and neural pathways would actually be formed.
@@ -877,7 +877,7 @@ Yes.
 So if you could somehow get rid of the rejection mechanism by drugs, suppress it, then in principle you may be able to hook up the neurons. But then of course the the coding of the neurons could be slightly different. We have to match the neurons to make sure there's a compatibility between the neurons of a human and the neurons of an animal. Okay. So and then we would have to learn how to wiggle it. We would be like children learning how to walk.
 
 [01:00:00] Art Bell:  
-Be possible for a new once you had done some work for new neural pathways to actually develop?
+But would it be possible for a new—once you had done some work—for new neural pathways to actually develop?
 
 [01:00:09] Michio Kaku:  
 Yes, neural pathways develop and they reinnervate themselves. They grow. Okay.
@@ -1505,7 +1505,7 @@ Have you heard about this recent story about this incredible gigawatt transmissi
 Mm hmm. Well, I haven't heard about that. However, Jupiter is an enormous emitter of electromagnetic radiation. Oh yeah. It just staggers the imagination how much radiation comes out of Jupiter. Our space probes were practically blinded when they they got close to Jupiter, so we have to be very careful. but it's so far the radiation that we've observed is not necessarily consistent with any pattern. You're suggesting that there's some kind of pattern here.
 
 [01:41:24] Art Bell:  
-Well, the scientists who just took another look at it apparently they saw this back in the 70s and sort of just passed by it and came back to another look at it here recently, and they were using words like beacon, and they mentioned E.T. Really interesting.
+Well, the scientists who just took another look at it apparently they saw this back in the 70s and sort of just passed by it and came back and took another look at it here recently, and they were using words like beacon, and they mentioned E.T. Really interesting.
 
 [01:41:39] Michio Kaku:  
 Who knows? You know, we we we have the Galileo space probe probe orbiting around Jupiter, and we have the capability of monitoring it, so we'd be able to pick up radiation. Even though of course the Galileo spacecraft is slowly degrading with time, we had the ability to to monitor the radiation there, and you know the next missions could be focused on Europa, a moon of Jupiter. So it would be very important that we know exactly what the the fields of Jupiter are. If we put a probe on Europa to look for the possibility of fish or worms that can swim inside the oceans of Europa,

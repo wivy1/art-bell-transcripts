@@ -53,7 +53,7 @@ I think so. I know that during Gulf War One, down in Australia, I was I've just 
 Sure, sure.
 
 [00:16:12] Stan Deyo:  
-And I asked him why he did that, and he said because two men in suits that come out from America collecting all the maps that were of a certain resolution are you know are below, but you know before people could access them on the Middle East, and so I you know I guess the guy didn't have any reason to lie to me about it, and so I assume the same thing is probably happening here because of the reason you stated. But Holly was anyway; she was going into to look for this wind maps in the library, thinking maybe there was an old book published or something. And we contacted a few people on the internet that we know in professional places in the government, and those maps are not available. They just don't make them anymore. You know, strangely enough, they wouldn't admit to anything other than that. So Holly went up to the desk in this bookstore to get one of the chaps there to help us, and he came back over, and you know she started asking about look, I need a book here that has something to do with wind roses, you know, and he said he didn't blink an eye, and she said, "Look, you probably don't know what a wind rose is. It's one of those little dots over a city that has arrows going out to show the prevailing winds at certain times a day." He says, "Oh, I know what you're talking about. I know." He says, "Now he's not going to find much here at all because all the books, you know, the maps and stuff of that caliber have been taken off the shelves and recalled across the country." And then walked off.
+And I asked him why he did that, and he said because two men in suits that come out from America collecting all the maps that were of a certain resolution are you know are below, but you know before people could access them on the Middle East, and so I you know I guess the guy didn't have any reason to lie to me about it, and so I assume the same thing is probably happening here because of the reason you stated. But Holly was anyway; she was going into to look for this wind maps in the library, thinking maybe there was an old book published or something. And we contacted a few people on the internet that we know in professional places in the government, and those maps are not available. They just don't make them anymore. You know, strangely enough, they wouldn't admit to anything other than that. So Holly went up to the desk in this bookstore to get one of the chaps there to help us, and he came back over, and you know she started asking about look, I need a book here that has something to do with wind roses, you know, and he said he didn't blink an eye, and she said, "Look, you probably don't know what a wind rose is. It's one of those little dots over a city that has arrows going out to show the prevailing winds at certain times a day." He says, "Oh, I know what you're talking about. I know." He says, "No, he's not going to find much here at all because all the books, you know, the maps and stuff of that caliber have been taken off the shelves and recalled across the country." And then walked off.
 
 [00:17:38] Art Bell:  
 Well, terrorism is but one possible example. I, you know, I'll go out on a limb and speculate on another. The weather's going totally berserk, Stan. I mean, totally berserk. We have had the most violent season of weather in this spring that we've had in all of recorded human history. I mean, they're having melon-sized hail in Nebraska. They're having sixty tornadoes out of one or two storms. They're having it's just unbelievable what's going on in the Midwest.
@@ -83,7 +83,7 @@ No, you're right. When we get into what this guy told us, you'll hear a lot of t
 Well, we'll get to all that in a moment after the break. You know, this message that you sent me from the Director of FEMA. That's right, isn't it? Yeah. FEMA's director was asked a question about what do you see as the biggest challenge facing FEMA in 2000 and beyond, and he laid it out: the weather, severe storms, droughts, all over the next 10 years, extreme weather, and he wonders if FEMA can keep up with it, and hopes that they just keep doing what they're doing and do it better. That they're going to be able to keep up with it. But I mean, inherent in his answer was a gigantic warning, if you read it.
 
 [00:19:43] Stan Deyo:  
-Yep, almost certainly. I tell you that book that you guys put together, the Global Superstorm.
+Yep. Oh, most certainly. I'll tell you, that book that you guys put together, the Global Superstorm.
 
 [00:19:49] Art Bell:  
 Yes.
@@ -358,7 +358,7 @@ What, what, what asteroid?
 Oh, yeah. Well, from a number of other people who are having dreams and visions from across the spectrum, we get quite a bit of that. And I asked him about what we had heard, and he would neither confirm or deny. He, I said, well, would they officially tell us? And he says, well, I'm not sure. And they're apparently from all the data that's been collected. It's going to hit in the North Atlantic and make a tsunami all the way up into the Appalachians, about 1,200 feet altitude above sea level, and wipe the whole East Coast. And if you look at the USGS maps, the zones they've marked are right where they talked about this flash occurring.
 
 [00:42:19] Art Bell:  
-All right, brother. Listen, we're out of time. Okay. I really appreciate you coming on and telling everybody about this, including me tonight.
+All right, brother. Listen, we're out of time. Okay. I really appreciate your coming on and telling everybody about this, including me tonight.
 
 [00:42:25] Stan Deyo:  
 Hey, no problem. Tell Ed I said hi.
@@ -832,7 +832,7 @@ Maybe Ed, and maybe it goes dormant with a season and comes back too, like some 
 Well, Artie, you have to look at the reservoir of the virus. In this case, for SARS that appears to be human, but let's just say for argument purposes that it's human. Okay, what we're faced with now is something much much more serious, much more serious because we've got at least something like West Nile, if not West Nile itself, being transmitted by mosquitoes to birds and other animals. You, it's too cost prohibitive to control those two vectors. There's no way to do it, and it's going to spread fast with the warm weather, and it's already got a foothold here. West Nile, at least in the U.S. and a couple of more right behind it. That's what's going to take the economy down. That years ago on your show, years ago, six or seven years ago, I said the cause of the next economic collapse of all things, and we didn't. We thought it was so silly. I didn't even want to say it on the air. I said the cause of the next global economic collapse will be disease.
 
 [01:24:12] Art Bell:  
-Well, I remember that. I remember that very well indeed. We should dig it up from the archives and play it. No, you're absolutely right. You did certainly say that, and that's what I've been. I was trying to point out a little earlier. For whatever you've missed, you've had a lot of really big hits. It's just that your detractors tend to, like with the CIA, and you know, they just go after the failures or the misses or the things that have not yet occurred, and they bring those to mind when they come after you. It's the normal human way to react to the news that you give out, you know, news of catastrophes and disasters and the darker side of things. Ed Dames is my guest. I'm Art Bell from the High Desert. Riding this horse throughout the night, known as Coast to Coast AM. Stay right there.
+Well, I remember that. I remember that very well indeed. We should dig it up from the archives and play it. No, you're absolutely right. You did certainly say that, and that's what I've been. I was trying to point out a little earlier. For whatever you've missed, you've had a lot of really big hits. It's just that your detractors tend to, like with the CIA, and you know, they just go after the failures or the misses or the things that have not yet occurred, and they bring those to mind when they come after you. It's the normal human way to react to the kind of news that you give out, you know, news of catastrophes and disasters and the darker side of things. Ed Dames is my guest. I'm Art Bell from the High Desert. Riding this horse throughout the night, known as Coast to Coast AM. Stay right there.
 
 [01:26:37] Ross Mitchell:  
 Premiere Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George here's special guest host Art Bell.
@@ -862,7 +862,7 @@ They'll need these skills.
 They'll need these skills.
 
 [01:29:11] Edward A. Dames:  
-Yeah, they'll need
+Yeah, they'll need these skills.
 
 [01:29:12] Art Bell:  
 To live to survive. What do you mean?
@@ -1054,7 +1054,7 @@ But I couldn't do it too long without being. I need to work. I love my job, so i
 Oh, I yes, about you being on Japanese TV every month.
 
 [01:41:34] Edward A. Dames:  
-Yeah, big special on Asahi TV Channel 10. I'm pretty well known in Japan now, and that's what look. The Japanese television, the entertainment industry, has paid me to do what I've wanted to do in the states, and that is to locate missing children and to solve child murders. And so that's what I've been able to do.
+Yeah, big special on Asahi TV Channel 10. I'm pretty well known in Japan now, and that's what look. The Japanese television, the entertainment industry, has paid me to do what I've wanted to do in the states, and that is to locate missing children and to solve child murders. And so that's what I've been able to do in Japan.
 
 [01:41:53] Art Bell:  
 Do you find more cooperation from government officials, local police, you know, agencies of varying sorts in Japan than you do here.
@@ -1141,7 +1141,7 @@ But the way they were processing information was what was interesting to me beca
 So their eyesight means more to them than the acoustic abilities.
 
 [01:51:50] Edward A. Dames:  
-Yes, they're extremely inquisitive. As they become conscious in the morning when they wake up, anything that's changed in the water, even a small thing, will be immediately recognized and investigated.
+Yes, they're extremely inquisitive. As they become conscious in the morning when they wake up, for instance, anything that's changed in the water, even a small thing, will be immediately recognized and investigated.
 
 [01:52:00] Art Bell:  
 Why have they befriended, in some cases, saved human beings?
@@ -1995,7 +1995,7 @@ There's a helplessness. Yeah, I feel more helpless than I've ever felt before, a
 After being in the presence of that kind of power
 
 [02:42:30] Edward A. Dames:  
-After being in yes in the ideational presence of that. Yeah, it's one of the few times in my career. Whereas, for instance, when I was looking at what was uppermost in your mind during the break, you didn't know at the conscious level I was remote viewing. At unconscious level, you do, but it didn't matter. It was such an insignificant thing. But this thing did. It knew I was looking at it.
+After being in yes in the ideational presence of that. Yeah, it's one of the few times in my career. Whereas, for instance, when I was looking at what was uppermost in your mind during the break, you didn't know at the conscious level that I was remote feeling. At an unconscious level, you do, but it didn't matter. It was such an insignificant thing. But this thing did. It knew I was looking at it.
 
 [02:42:56] Art Bell:  
 Yes. Yes. Unimaginable. West of the Rockies, you're on the air with Major Ed Dames. Good morning.
@@ -2178,7 +2178,7 @@ All right. Listen, show's ending, so you're going to be in a few cities coming u
 Our workshops are toll free 1-866-607-8439, or go to `remoteviewing2003.com` and tell your kids `readyourparentsmind.com` and `readyourteachersmind.com`. Watch those sites.
 
 [02:50:35] Art Bell:  
-I wonder who picked the title of that one. `readyourteachersmind.com`. All right, Ed, it's been a pleasure as always, and when I'm back next, well, who knows? We'll talk again for sure.
+I wonder who picked the title of that one. `readyourteachersmind.com`. All right, Ed, it's been a pleasure as always, and when I'm back next, well, who knows? We'll talk to you again for sure.
 
 [02:50:46] Edward A. Dames:  
 Okay, stop by this weekend if you want.
