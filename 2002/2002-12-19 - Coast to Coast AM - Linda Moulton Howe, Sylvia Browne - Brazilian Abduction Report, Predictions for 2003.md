@@ -2297,7 +2297,13 @@ It's awfully good. Awfully good.
 Well, you better be, because I've always said you're only as good as your last reading. You know.
 
 [02:40:56] Art Bell:  
-Yeah, I know. That's right. Or your last show, whatever.
+Yeah, I know.
+
+[02:40:57] Sylvia Browne:  
+That's right.
+
+[02:40:58] Art Bell:  
+Or your last show, whatever.
 
 [02:40:59] Sylvia Browne:  
 That's right.

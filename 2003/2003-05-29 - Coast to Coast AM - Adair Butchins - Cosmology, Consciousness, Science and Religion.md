@@ -1073,7 +1073,13 @@ Do they care about us?
 Now, I personally don't believe that.
 
 [01:54:22] Art Bell:  
-Oh, you don't? Okay. Well, again, you are a great presenter of theories, and I'm most curious what you do believe. In other words, the purpose behind the book that you have written. Surely, in the presentation of these very series, you have come to some conclusions, have you not? That present the reader.
+Oh, you don't? Okay. Well, again, you are a great presenter of theories.
+
+[01:54:26] Adair Butchins:  
+Yes.
+
+[01:54:26] Art Bell:  
+And I'm most curious what you do believe. In other words, the purpose behind the book that you have written. Surely, in the presentation of these very series, you have come to some conclusions, have you not? That present the reader.
 
 [01:54:42] Adair Butchins:  
 Yes. So I'll tell you what conclusions I've come to. The conclusions I've come to is my own view, as I said before, is first of all that the universe is orderly. Events occur according to the laws of physics and mathematics. As I said, we cannot prove tomorrow gravitational attraction will not suddenly change, or the speed of light will change. I do not believe that the universe is arbitrary. I believe it follows rules and it is orderly. Now, this consideration could support an argument for God, but it seems to rule out the concept of the resurrection, the new earth, and a new heaven as a specific event in space-time, rather than transcendent imagery. As I said, the arbitrary changes in the laws of physics and biology necessary for bodily resurrection of the dead contradict the idea of an orderly physical universe. So again,

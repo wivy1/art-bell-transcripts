@@ -439,7 +439,7 @@ Bright spots. You know, normally somebody would do an MRI on somebody and find b
 [00:39:16] Caller 4 (Grace):  
 That's who did it. It was the neurosurgeon that did this.
 
-[00:39:21] Caller 4 (Grace):  
+[00:39:21] Art Bell:  
 Yes.
 
 [00:39:22] Art Bell:  
@@ -1688,7 +1688,7 @@ Yeah, pretty much. Yeah.
 Okay. Well, I met some people who told me that they were people that received writings, and they received a writing from space people for me.
 
 [01:49:06] Art Bell:  
-Automatic writings? Yes.
+Automatic writings? That kind of thing? Yes.
 
 [01:49:08] Caller 18 (Steve):  
 And they read it to me, and it sounded more like me than me.

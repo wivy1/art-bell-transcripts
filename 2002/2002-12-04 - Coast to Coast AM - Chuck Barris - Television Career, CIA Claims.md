@@ -236,7 +236,13 @@ You got in that building.
 Yes, sir.
 
 [00:10:58] Art Bell:  
-And you saw the ships. Yes. Describe to me and everybody what you saw, please.
+And you saw the ships?
+
+[00:11:00] Caller 1 (Paulette):  
+Yes.
+
+[00:11:00] Art Bell:  
+Describe to me and everybody what you saw, please.
 
 [00:11:03] Caller 1 (Paulette):  
 Okay. Well, it was kind of dark in there because he just turned on the lights up towards the front.
@@ -1121,7 +1127,7 @@ Did you worry? Did you worry about that at all? I mean, that you might make peop
 I'm a worrier, Art. I worry about everything.
 
 [01:11:26] Art Bell:  
-I do too. Total class type A personality, right?
+I do too. I do, too. Total class type A personality, right?
 
 [01:11:30] Chuck Barris:  
 Yeah, all major. I mean, major. You know, I worry about my wife, which is whether she's dressed warmly enough. I worry about what's going to happen with the book. I worry about what's going to happen with the weather. Whether United Airlines, I'm going to be able to fly out there to California with him. I read somewhere that they taped a wing on with a piece of scotch tape. I don't know if any of that stuff is true, but I got plenty of grounds to worry about.
@@ -2132,7 +2138,7 @@ Hi there. Where are you?
 I'm in the Great Northwestern Lower Michigan.
 
 [02:14:10] Art Bell:  
-Yes, sir.
+Yes, sir. Yes, sir.
 
 [02:14:11] Caller 11:  
 This is great. You know, great going back and remembering all this, love the Unknown Comic, love Gene, Gene the Dancing Machine, love the "Is So Lonesome in the Saddle Since My Horse Died." That was great. Still is great. Never, never had a clue that Chuck Barris was so big and responsible for so much. All that stuff. Oh yeah. And by the way, Art, thanks for the overnight show. Great live interactive.

@@ -934,6 +934,9 @@ Okay.
 [00:56:53] George Lutz:  
 Kathy has a ministry that feeds thousands of people in Phoenix every year, homeless people.
 
+[00:56:58] Art Bell:  
+Uh-huh.
+
 [00:57:00] Art Bell:  
 Then you met this, and you're going to have to help me with his name, Father Ralph, is it?
 

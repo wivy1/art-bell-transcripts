@@ -85,6 +85,9 @@ I just had to call one time before you went off the air. I've tried for years an
 [00:18:14] Art Bell:  
 Well, now you've made it.
 
+[00:18:15] Caller 2:  
+Now I've made it.
+
 [00:18:17] Caller 2:  
 Made a little trip out to Pahrump this year. I loved your town.
 

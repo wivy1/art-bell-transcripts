@@ -75,9 +75,9 @@ When I saw the horse laying there, I saw a large wound in the side of his neck w
 Could you see any tracks on that moist ground?
 
 [00:05:15] Bill Hill (recording):  
-It was a fresh snow, and the other horses hadn't been down in that lower pasture, and there were no tracks down there, and there was no tracks when I walked up to it.
+Absolutely none. It was a fresh snow, and the other horses hadn't been down in that lower pasture, and there were no tracks down there, and there was no tracks when I walked up to it.
 
-So we went back to the phone, called the sheriff's department, and a deputy came out. And when he came out, we got our flashlights and we walked a little closer. And at that time, I also observed there was a large patch of skin off the belly towards the the rear end, and it was probably a foot, a foot and a half in diameter, and it went around behind the base of the penis, and there wasn't any skin on his penis either.
+So we went back to the phone, called the sheriff's department, and a deputy come out. And when he came out, we got our flashlights and we walked a little closer. And at that time, I also observed there was a large patch of skin off the belly towards the the rear end, and it was probably a foot to a foot and a half in diameter, and it went around behind the base of the penis, and there wasn't any skin on his penis either.
 
 [00:05:57] Linda Moulton Howe (recording):  
 So it was as if the hide had been removed, hide-deep, down to the surface of the muscle, and that the surface hide of the penis was removed also.
@@ -97,9 +97,9 @@ They would have had to walk several hundred feet in in the open to walk up to th
 
 So we walked, made a big circle around the area where the horse was. We walked into the neighbor's pasture between the highway and our place, which the highway is about five, six hundred feet away. And we made a big, big loop all the way around, and we walked down into a pasture behind us, and we found no tracks at all, no evidence where anybody had been on the property at all.
 
-It probably had been snowing, maybe an hour, two hours. There was a couple inches of snow on the ground. It was a wet snow, and for the way that the blood was steaming coming out of the hole in the neck, it it appeared very warm, and the snow was still melting on the horse.
+It probably had been snowing, maybe an hour or two hours. There was a couple inches of snow on the ground. It was a wet snow, and for the way that the blood was steaming coming out of the hole in the neck, it it appeared very warm, and the snow was still melting on the horse.
 
-When I looked at it, I I didn't really realize it till I went up to the sheriff's office and got the pictures of it today. There was snow underneath the horse, and there was snow in a place, in places where it couldn't- the horse couldn't have been laying there, and it snowed snowed over him. There had to been snow on the ground where the horse was was laid down. It was pretty obvious to us that he died right where he right where he dropped. But the only wound that we could see was a hole in the neck.
+When I looked at it, I I didn't really realize it till I went up to the sheriff's office and got the pictures of it today. There was snow underneath the horse, and there was snow in a place, in places where it couldn't- the horse couldn't have been laying there, and it snowed snowed over him. There had to have been snow on the ground where the horse was was laid down. It was pretty obvious to us that he died right where he right where he dropped. But the only wound that we could see was a hole in the neck.
 
 [00:08:44] Linda Moulton Howe (recording):  
 And this removal of the hide.
@@ -326,7 +326,7 @@ I'm sorry, billion with a B.
 [00:25:27] Michael Cremo:  
 Billion with a B. This is a grooved metallic sphere that was found in South Africa by miners. They're mining near a town called Ottosdal in South Africa, a mineral called pyrophyllite. And when the miners go into these deposits, they're finding perfectly round metal spheres. And this metal is very hard. It's so hard that you can't even scratch it with a steel point, which means it's about as hard as diamonds. And some of these, one of these spheres in particular, had three parallel grooves going around its equator. And no one has come up with a natural explanation for how these things could have been formed.
 
-Now, a lot of them are kept in a natural history museum in a little town called Klerksdorp in South Africa, and the - Roelf Marx, who is the curator there, sent us some photographs of these objects, which you can see some in our book. But the, the, the mineral deposits in which these things are found, in which the miners found them, are over two billion years old. Now, so that's taking us back quite far.
+Now, a lot of them are kept in a natural history museum in a little town called Klerksdorp in South Africa, and the - Roelf Marx, who was the curator there, sent us some photographs of these objects, which you can see some in our book. But the, the, the mineral deposits in which these things are found, in which the miners found them, are over two billion years old. Now, so that's taking us back quite far.
 
 [00:26:50] Art Bell:  
 Sure is.
@@ -451,7 +451,7 @@ Where?
 For example, there have been sightings of dinosaur-like creatures in Africa, in the Congo region. There's quite a quite a huge body of literature about that. Not very well known, but you have, for example, some French researchers have published a very massive book about these sightings.
 
 [00:39:18] Art Bell:  
-All right, we're going to hold it right there, Michael. We're at the top of the hour, and we will soon soon get the telephone lines open. And I feel as though I had to have a special dinosaur line, just in case anybody's got a line on a dinosaur out there. Fascinating. He suggests, indeed, they have been spotted possibly in the Congo. I had no idea.
+All right, we're going to hold it right there, Michael. We're at the top of the hour, and we will soon soon get the telephone lines open. And I feel as though I ought to have a special dinosaur line, just in case anybody's got a line on a dinosaur out there. Fascinating. He suggests, indeed, they have been spotted possibly in the Congo. I had no idea.
 
 All right, we're going to break here at the top of the hour, and we'll be back. Michael Cremo is my guest. His book, "The Hidden History of the Human Race." And indeed, it is very different than I have imagined. We'll be back with more. You're listening to the CBC Radio Network.
 
@@ -472,13 +472,13 @@ Now, children, they can't go to the library and make up a very elaborate past li
 I, too, find children to be very credible in these areas. All right, I hate to rush you, but we've got to do that. Here's another one: Is it possible that life has been brought to this planet numerous times, and [unclear: like plants, hot] we keep dying as a species? Our sponsors, the ETs, I guess, may not want to waste a perfectly good planet and have continued to recycle this place for millions of years. Good theory.
 
 [00:43:04] Michael Cremo:  
-Well, the part- I don't know that I could agree with every detail of it, but the part, the first part that was mentioned-that we've got multiple origins on this planet, we didn't come just once. It's an ongoing process. That is something that I agree with, and I think the evidence supports it. Especially if you look down through history at what different people have reported, you get a lot of evidence of different extraterrestrial contacts, different descents of human species on this planet, and I think I think that's very well supported by the evidence.
+Well, the part- I don't know that I could agree with every detail of it, but the part, the first part that was mentioned-that we've got multiple origins on this planet, we didn't come just once. It's an ongoing process. That is something that I fully agree with, and I think the evidence supports it. Especially if you look down through history at what different peoples have reported, you get a lot of evidence of different extraterrestrial contacts, different descents of human species on this planet, and I think I think that's very well supported by the evidence.
 
 [00:43:46] Art Bell:  
 Uh-huh. And that's a good place to break into evidence. If I were to ask you, Michael, what is your best evidence? What is the evidence that supports your theory that man, along with other creatures on the planet, have been around so long? Give me the best stuff you've got. What would you give me?
 
 [00:44:05] Michael Cremo:  
-Right. And this is- I think really have to pay this attention to the evidence because if we're going to- an alternative explanation to the evolutionary doctrine that is now so dominant, we have to show that that evidence is- that theory is not supported by the evidence. Otherwise, why even talk about these alternatives?
+Right. And this is- I think we really have to pay this attention to the evidence because if we're going to- an alternative explanation to the evolutionary doctrine that is now so dominant, we have to show that that evidence is- that theory is not supported by the evidence. Otherwise, why even talk about these alternatives?
 
 So let's let's look at some discoveries that were made by some California gold miners back in the in the gold rush days. They were digging tunnels thousands of feet into solid rock in the sides of mountains. Now, I've talked with geologists in the state of California, and they say that this rock in these mountains is at least 10 million and as much as 50 million years old. Now, inside these tunnels, these miners were finding human skeletons. They were finding obsidian spear points. They were finding all kinds of human artifacts. These were collected together by a man named J. D. Whitney, who was the state geologist of California at the time, and he wrote a massive book about them, which was published by Harvard University in 1883.
 
@@ -514,7 +514,7 @@ A lot of power, a lot of prestige, a lot of money is involved in all this. There
 So you're saying governments are involved in this?
 
 [00:49:05] Michael Cremo:  
-We see that basically this idea of Darwinian evolution is being enforced on the American education system by the full power of the United States government through its judicial system. In other words, the scientists have got the United States government suppressing this evidence. Now, this is- and preventing it from being taught in in the schools, so to me, it's not at all surprising how, how, how a very powerful elite group of people making use of every every resource that they have can keep this evidence suppressed. And I can give you some very good examples of that that are going on even today.
+We see that basically this idea of Darwinian evolution is being enforced on the American education system by the full power of the United States government through its judicial system. In other words, the scientists have got the United States government suppressing this evidence. Now, this is- and preventing it from being taught in in the schools, so to me, it's not at all surprising how, how, how a very powerful elite group of people making use of every every resource that they have can keep this evidence suppressed. And I could give you some very good examples of that that are going on even today.
 
 [00:49:52] Art Bell:  
 Well, still, it's incredible, Michael. When-
@@ -528,7 +528,7 @@ But it is saying that all of these organizations and all of these scientists, in
 [00:50:16] Michael Cremo:  
 That's right, and this is going on in in many areas.
 
-Well, I can tell you a person that I know personally who was a victim of this kind of treatment. It's Virginia Steen-McIntyre, a geologist who was working with the U.S. Geological Survey. Now, in in the 1960s, some anthropologists went down to Mexico at a place called Hueyatlaco, which is near Puebla, which is near Mexico City, and they uncovered some human artifacts there, some advanced stone tools. And when the anthropologists dig up something like that, they want to know how old it is. So what they do is they call in a geologist,
+Well, I can tell you a person that I know personally who was a victim of this kind of treatment. It's Virginia Steen-McIntyre, a geologist who was working with the U.S. Geological Survey. Now, in in the 1960s, some anthropologists went down to Mexico at a place called Hueyatlaco, which is near Puebla, which is just near Mexico City, and they uncovered some human artifacts there, some advanced stone tools. And when the anthropologists dig up something like that, they want to know how old it is. So what they do is they call in a geologist,
 
 [00:51:02] Art Bell:  
 Right?
@@ -554,7 +554,7 @@ Yes.
 [00:52:06] Michael Cremo:  
 So, so to have this evidence at 250,000 years in Mexico was shocking.
 
-Now the anthropologists, they were shocked because it would ruin their careers. They were expecting, "Oh, well, we'll get a-"
+Now the anthropologists, they were shocked because it would ruin their careers. They were expecting, "Oh, well, we'll get a date."
 
 So, Virginia Steen-McIntyre, she decided she was going to stick with her dates. She- now here's what happened to her. She couldn't get them published. She couldn't get the reports published. She was labeled a maverick and a publicity seeker in her profession. She she lost the teaching position that she held at an American university, and finally, she she was forced out of her job, and she couldn't work as an archaeologist, I mean, a geologist, again.
 
@@ -594,7 +594,7 @@ And Harvard University has convened a secret academic committee, and the report 
 Really?
 
 [00:54:02] Michael Cremo:  
-And his attorneys say that this report will be used to attempt to take away his tenure and perhaps even to to a malpractice suit against him.
+And his attorneys say that this report will be used to attempt to take away his tenure and perhaps even to institute a malpractice suit against him.
 
 [00:54:14] Art Bell:  
 Oh, I'm so sorry to hear that.
@@ -612,19 +612,19 @@ That's correct.
 And what procedure is that?
 
 [00:54:46] Michael Cremo:  
-He has until, according to the communications I saw, he has until March 15 to offer a a defense. And I think researchers around the country who are sympathetic to him are being asked to write to the administration, the- of Harvard University, in support of him.
+He has until, according to the communications I saw, he has until March 15th to offer a a defense. And I think researchers around the country who are sympathetic to him are being asked to write to the administration, the- of Harvard University, in support of him.
 
 [00:55:12] Art Bell:  
 I'm so sorry to hear about that. I'm so sorry to hear about that. I thought we had taken a step forward, and this sounds like one, maybe two, to the, the rear.
 
 [00:55:23] Michael Cremo:  
-Yeah, Art, and and this is- these are the that convinced me that it isn't so hard to see why evidence that goes against the standard views can be suppressed in other areas as well.
+Yeah, Art, and and this is- these are the things that convinced me that it isn't so hard to see why evidence that goes against the standard views can be suppressed in other areas as well.
 
 [00:55:45] Art Bell:  
 It's a pretty good example, all right. And I'm sorry to hear it. All right, I would like to begin taking some calls, if you would. Boy, that's really shocking news about Professor Mack. I- but when did you get that news?
 
 [00:56:00] Michael Cremo:  
-This arrived in the mail a couple months ago here at our offices, and it was directed to my co-author, Richard Thompson, who is the author of a book called Alien Identities, which deals with UFO UFO questions.
+This arrived in the mail a couple of months ago here at our offices, and it was directed to my co-author, Richard Thompson, who is the author of a book called Alien Identities, which deals with UFO UFO questions.
 
 [00:56:17] Art Bell:  
 All right, let us begin taking a few calls. Michael, on west of the Rockies, you're on the air with Michael Cremo. Good evening.
@@ -636,7 +636,7 @@ Good evening, Art Bell. This is Ed. I'm in Whittier, Los Angeles, California.
 Hello, Ed. A very good evening to you.
 
 [00:56:30] Caller 1 (Ed):  
-Been very interested. I've been following your program off of other stations and got shifted off a KSFO.
+I've been very interested. I've been following your program off of other stations and it got shifted off of KSFO.
 
 I picked you up in my car. I don't have a phone there. I can't get it in my house, but that's where I'm calling you from.
 
@@ -646,13 +646,13 @@ I understand.
 [00:56:44] Caller 1 (Ed):  
 My friend. I have something that perhaps you'll laugh. But about a year ago, I came across a series of books beginning in 1982, published by a credentialed person in Southern California who is a transcriber.
 
-The astounding thing about it is, and I'm shaking to even tell you this because I don't expect it to be believed, but there has been in print now since 1991 something called the New Revelation of the Lord Jesus Christ. It is 760-odd pages. In quotes, it's not a channel job.
+The astounding thing about it is, and I'm shaken to even tell you this because I don't expect it to be believed, but there has been in print now since 1991 something called the New Revelation of the Lord Jesus Christ. It is 760-odd pages. In quotes, it's not a channel job.
 
 [00:57:22] Art Bell:  
 All right, can you give us a brief idea of what it is about?
 
 [00:57:26] Caller 1 (Ed):  
-Yes, sir. It starts with a premise that the spiritual progression in the what is known as the multiverse, universe, planet Earth, everywhere, is now such that a direct revelation can be put into plain English instead of the language of correspondences that is used in the Bible, because at that time humanity and much else was in its infancy and had to be told like, "Don't touch this radiator." It was "or else," no explanations. The astounding thing is that it sets forth, in quotes, as I say.
+Yes, sir. It starts with the premise that the spiritual progression in the what is known as the multiverse, universe, planet Earth, everywhere, is now such that a direct revelation can be put into plain English instead of the language of correspondences that is used in the Bible, because at that time humanity and much else was in its infancy and had to be told like, "Don't touch this radiator." It was "or else," no explanations. The astounding thing is that it sets forth, in quotes, as I say.
 
 [00:58:04] Art Bell:  
 Gotta hurry here.
@@ -671,7 +671,8 @@ I've heard similar things. I'm not aware of that exact book. No.
 [00:58:32] Art Bell:  
 All right. Well, all I can say is you should, sir, share the source with us. We're at the bottom of the hour, so please feel free to share the source. Fax or write to me, let me know how to get hold of it, and we will do some investigation. That's all I can promise. Michael Cremo is my guest. The Hidden History of the Human Race, his book. We'll be right back.
 
-Now, Michael Cremo, Michael, here is yet another fact. "Your guest's theory on the origin of man is nearly identical to the descriptions by Randolph Winters in his book on the Pleiadians." That's from Richard in- I'm sorry, from John in Richland, Washington. Now, Michael, does that sound familiar to you? Do you know about Randolph Winters?
+[00:58:54] Art Bell:  
+Now, Michael Cremo, Michael, here is yet another fax: "Your guest's theory on the origin of man is nearly identical to the descriptions by Randolph Winters in his book on the Pleiadians." That's from Richard in- I'm sorry, from John in Richland, Washington. Now, Michael, does that sound familiar to you? Do you know about Randolph Winters?
 
 [00:59:20] Michael Cremo:  
 I'm not familiar with all the details of his his idea. What I will say is, I think one of the characteristics of what I'm presenting is that it is not unique. You know, I- as I've said, it's something that you will find mentioned in channeled communications. You will find it mentioned in, you know, this idea of the cosmic hierarchy. Of- and as I said, practically every cultural and spiritual tradition that's ever existed.
@@ -749,7 +750,7 @@ Hi, Jack.
 Hi. I wanted to ask your guest if he knows the air date of the Sightings program that he said he taped a couple of weeks ago.
 
 [01:03:30] Art Bell:  
-That's good question.
+That's a good question.
 
 [01:03:31] Michael Cremo:  
 Oh, that show. I'm sorry. That show has already aired. It aired this past winter. I forget what day it aired. I usually check. It's already been on, on the air.
@@ -761,7 +762,7 @@ All right. Already been on.
 I will mention, however, that I'm now working on a- as a consultant to- for one of the major networks for a, a television special. I can't reveal too much about it, but it'll be coming out in the fall.
 
 [01:03:58] Caller 3 (Jack):  
-All right. Also, I want to ask quickly. I went to tell someone in my house what you were already talking about, and I came back. You mentioned about something too bad about Dr.- Professor Mack. Is that that John Mack, the one who did alien investigations?
+All right. Also, I want to ask quickly. I went to tell someone in my house what you were already talking about, and I came back. You mentioned about something not too bad about Dr.- Professor Mack. Is that that John Mack, the one who did alien investigations?
 
 [01:04:11] Art Bell:  
 Right. Yes, sir.
@@ -785,7 +786,7 @@ Hello, this is Fritz from Phoenix.
 Yes, Fritz.
 
 [01:04:55] Caller 4 (Fritz):  
-Well, over and over again, there's one mystery that baffled mankind for so many years, and I'm sure every one of you listening, the radio audience here, is aware of it: that the Yeti or the Abominable Snowman, Sasquatch, or the Bigfoot definitely has a connection with UFO. In my opinion, they're all under the umbrella of the extraterrestrial presence, and they were brought here to our planet for whatever reasons. Michael, can you accept that?
+Well, over and over again, there's one mystery that baffled mankind for so many years, and I'm sure every one of you listening, the radio audience here, is aware of it: that the Yeti or the Abominable Snowman, Sasquatch, or the Bigfoot definitely have a connection with UFO. In my opinion, they're all under the umbrella of the extraterrestrial presence, and they were brought here to our planet for whatever reasons. Michael, can you accept that?
 
 [01:05:22] Art Bell:  
 Well, that is Michael's theory of how we got here.
@@ -797,7 +798,7 @@ Well, I would say that we all have an extraterrestrial origin if we trace it bac
 I wonder why the extraterrestrials decided to put so many varieties of human beings here. Any thoughts on that?
 
 [01:05:54] Michael Cremo:  
-Well, it would appear that now, from ancient Sanskrit writings, we learn that there are 400,000 human species scattered throughout the universe. So we may begin, and it would appear also from the UFO literature that there are many types of aliens. There are the standard Greys. There are the so-called Nordic type. It would appear there, there you also have a variety. So it doesn't surprise me that we may have been visited many times, and that human history may be much more complex than we've been led to imagine.
+Well, it would appear that now, from ancient Sanskrit writings, we learn that there are 400,000 human species scattered throughout the universe. So we may be getting- and it would appear also from the UFO literature that there are many types of aliens. There are the standard Greys. There are the so-called Nordic type. It would appear there, there you also have a variety. So it doesn't surprise me that we may have been visited many times, and that human history may be much more complex than we've been led to imagine.
 
 [01:06:38] Art Bell:  
 Michael, when you stick with simple archaeology, when you simply challenge traditional scientific theories regarding how long we've been here and how we developed, it seems to me you're on one ground.
@@ -877,7 +878,7 @@ Sarasota, Florida.
 Excellent. Go ahead. You're on the air.
 
 [01:10:57] Caller 5:  
-Okay. What comes to my mind- I admit I missed about half hour of your show here, but I'm thinking about a photograph I saw that claims to be a sandal print with a crushed trilobite underneath, which predates most life forms on this planet by several million years.
+Okay. What comes to my mind- I admit I missed about a half hour of your show here, but I'm thinking about a photograph I saw that claims to be a sandal print with a crushed trilobite underneath, which predates most life forms on this planet by several million years.
 
 [01:11:25] Michael Cremo:  
 Yes, sir. What you're talking about is the Meister footprint discovered by Robert Meister in Utah. And my co-author Richard Thompson went and visited Mr. Meister. He's no longer living, but at the time he was living, and we obtained photographs, our own photographs of those footprints.
@@ -1012,7 +1013,7 @@ Yes, I am.
 [01:16:10] Caller 8 (Ed):  
 Yeah. About four years ago, there was an article that was written about the genetic study that was trying to correlate orangutans back to humans, and the study concluded that this wasn't feasible. But the genetic study put man all the way back 150,000 to 200,000 years ago, and the origin took place somewhere near Egypt, and this was a very, very precise scientific study.
 
-And when they were ready to release their findings, they found out that Japan had done exactly almost identical, similar study, and the data, you know, was very, very comparable to one to the other. And it stated that they didn't know how man started, and they were kind of tongue-in-cheek by calling it Eve as a starting of origin of man, 150,000 to 200,000 years ago. And this was done in a very, very scientific genetic basis. Could you answer on that, please?
+And when they were ready to release their findings, they found out that Japan had done exactly almost identical, similar study, and the data, you know, was very, very comparable to one or the other. And it stated that they didn't know how man started, and they were kind of tongue-in-cheek by calling it Eve as a starting of origin of man, 150,000 to 200,000 years ago. And this was done in a very, very scientific genetic basis. Could you answer on that, please?
 
 [01:17:07] Michael Cremo:  
 Well, it's very interesting. What happened was, is that a couple of years later, that African Eve hypothesis was shot down because other scientists came and proved that the statistics that were used in, in those reports just did not work.
@@ -1020,7 +1021,7 @@ Well, it's very interesting. What happened was, is that a couple of years later,
 [01:17:31] Art Bell:  
 All right. On that note, we've got a break right here. It is the top of the hour. Relax for a few moments, Michael, and we'll come back to you. Michael Cremo is my guest. His book, The Hidden History of the Human Race. And there's a lot. We'll be back. This is CBC.
 
-[01:17:55] Unknown Speaker 1:  
+[01:17:55] Unknown Speaker 1 (recording):  
 Hot Talk.
 
 [01:18:12] Ross Mitchell (recording):  
@@ -1033,6 +1034,7 @@ The listeners to my regular weeknight program, no doubt, will appreciate this.
 
 Let me begin this hour. We're going to take care of our commercial content here. The C. Crane Company.
 
+[01:19:25] Art Bell:  
 So, now: "Art, could you ask your guest if he's heard about the rock that was found in Death Valley by some rockhounds, that when cut in half contained a ceramic diode? The rock was dated somewhere around 500,000 years ago." Michael?
 
 [01:19:45] Michael Cremo:  
@@ -1042,7 +1044,7 @@ I've heard about it. I haven't been able to get any very detailed information ab
 The clear implication of that would be either alien technology or technology once before developed by man, long forgotten, and now, of course, full circle. But it would suggest one of those two.
 
 [01:20:07] Michael Cremo:  
-Well, I think you're absolutely right there. And the whole idea of cyclical time, things coming and going, is idea that I'm very much in favor of.
+Well, I think you're absolutely right there. And the whole idea of cyclical time, things coming and going, is an idea that I'm very much in favor of.
 
 Actually, if you look at Aristotle back in the time of the Greeks, he had the same idea. He said the great inventions of human civilization have been made time and time and time again in the course of cyclical time.
 
@@ -1062,16 +1064,16 @@ Yeah, sir. From the Tri-Cities.
 Tri-Cities, Washington.
 
 [01:21:20] Caller 9:  
-Yes. Yes. There's an anagram for some of these different- for these artifacts, artifacts out of time or something like that. I've read several books about this. Oh, the gold chain found with two lumps of coal at either end, and like an art school in France where you could see where somebody had corrected, made correction lines and stuff, and there were normal people wearing trousers and shirts with buttons and stuff like that. Was wondering if he had heard about any of this.
+Yes. Yes. There's an anagram for some of these different- for these artifacts, artifacts out of time or something like that. I've read several books about this. Oh, the gold chain found with two lumps of coal at either end, and like an art school in France where you could see where somebody had corrected, made correction lines and stuff, and there were normal people wearing trousers and shirts with buttons and stuff like that. I was wondering if he had heard about any of this.
 
 [01:22:00] Michael Cremo:  
-Yes, I have. Of course, that anagram you're talking about is OOPArt, out-of-place artifacts. And the gold chain, I've got a case of that in in the book, The Hidden History of the Human Race.
+Yes, I have. Of course, that anagram you're talking about is OOPArts, out-of-place artifacts. And the gold chain, I've got a case of that in in the book, The Hidden History of the Human Race.
 
 [01:22:15] Art Bell:  
-Michael, how do they generally dismiss what you're calling OOPArt? How do they dismiss it? As I
+Michael, how do they generally dismiss what you're calling OOPArt? How do they dismiss it? As I-
 
 [01:22:22] Michael Cremo:  
-Understand, yes, out-of-place artifacts.
+How do they dismiss out-of-place artifacts?
 
 [01:22:23] Art Bell:  
 Yeah, that's right. I mean, do they call it fantasy of people at the time or what?
@@ -1097,15 +1099,15 @@ And it's a hardback, very nice book. I've got it here: 1-800-443-3361. And incre
 On the wildcard line, you're on the air with Michael Cremo. Hi.
 
 [01:23:55] Caller 10:  
-Hi there, Mr. Cremo. You mentioned technology, or we're talking about technology just a couple minutes ago. Do you have any detailed information, or any kind of information about what different kinds of technologies were used by man in his more advanced stage as he was planted on the planet?
+Hi there, Mr. Cremo. You mentioned technology, or we were talking about technology just a couple minutes ago. Do you have any detailed information, or any kind of information about what different kinds of technologies were used by man in his more advanced stage as he was planted on the planet?
 
 [01:24:16] Michael Cremo:  
-From the reports that you get from many ancient writings, it would appear they had some very advanced technology. Right. From the ancient Sanskrit writings of India, you find what are called vimanas or spaceships of various kinds. Right. We've actually got reports in from coal mines of polished stone walls being found in coal mines two miles deep underneath the ground.
+From the reports that you get from many ancient writings, it would appear they had some very advanced technologies. Right. From the ancient Sanskrit writings of India, you find what are called vimanas or spaceships of various kinds. Right. We've actually got reports in from coal mines of polished stone walls being found in coal mines two miles deep underneath the ground.
 
 So, from varieties of sources, whether we're talking about archaeology or ancient writings, it would appear that civilizations in the very, very distant past may have had technologies superior to those of today, even.
 
 [01:25:10] Caller 10:  
-Okay, and, and those technologies, would you know if they were more tied in with the natural forces of the earth rather than an artificial type technology?
+Okay, and, and those technologies, would you know if they were more tied in with the natural forces of the earth rather than an artificial type of technology?
 
 [01:25:19] Art Bell:  
 All right, that's good. In other words, were they in tune with the planet in some way that we were not, or presently are not, Michael?
@@ -1260,7 +1262,7 @@ Well, our bodies have been- In other words, there's a process of reproduction th
 [01:33:57] Caller 13:  
 If I could say one thing, see, the problem I have, okay, we have vestigial parts in our body, like a tailbone, an appendix. I mean, useless stuff to us as Homo sapiens.
 
-And another thing too, if man's been around this long, you know, why isn't there a fossil record of actual bodies back, you know, 500 million years?
+And another thing too, if man's been around this long, you know, why isn't there a fossil record of actual bodies back, you know, 500 million years ago?
 
 [01:34:21] Art Bell:  
 Well, but there is, according to Michael Cremo, right, Michael?
@@ -1280,19 +1282,19 @@ That, that may be giving too much credit. I'd say the higher-
 Okay, Michael. I'm sorry. We're at a break point. We'll be, we'll be right back. This is CBC.
 
 [01:36:15] Art Bell:  
-Well, on May 13, we're going on vacation. Going to Hong Kong, China, into Red China if you'd like to come along on that side trip. Then Bangkok, and then back home. The whole thing will last about eight days. Unfortunately, it is now on a space-available basis, which means you call the number I give you if there is any space left, or if they can find any, or if they have a cancellation, they will get you in. It's name of the game. It's getting late, so if you would like to come along, I'll be there. My wife will be there. Bob and Sue Crane will be there. A lot of people are going to be there. If you'd like to come along, call 1-800-633-2732. That number is good at, oh, I think, about 8 o'clock in the morning Pacific Coast time. 1-800-633-2732.
+Well, on May 13th, we're going on vacation. Going to Hong Kong, China, into Red China if you'd like to come along on that side trip. Then Bangkok, and then back home. The whole thing will last about eight days. Unfortunately, it is now on a space-available basis, which means you call the number I give you if there is any space left, or if they can find any, or if they have a cancellation, they will get you in. It's the name of the game. It's getting late, so if you would like to come along, I'll be there. My wife will be there. Bob and Sue Crane will be there. A lot of people are going to be there. If you'd like to come along, call 1-800-633-2732. That number is good at, oh, I think, about 8 o'clock in the morning Pacific Coast time. 1-800-633-2732.
 
 My guest is Michael Cremo. His book and his theory, The Hidden History of the Human Race. Actually, he represents it really as more than that, because he says he has evidence, evidence of man being far, far older than anybody else can guess, and we'll get a millions of years, or even hundreds of millions of years, or even billions of years, and we'll get back to them in just a moment.
 
 "The human race has been around for over several million or billion years. Would it be out of the realm of possibility that we achieved advanced space travel before? And if so, why would we not leave the planet in time of disaster and later return to rebuild and bring that same technology? Therefore, we should be more advanced." Roger, in Sparks, Nevada. He's saying, why haven't we been back? In other words, if there was an earlier civilization that achieved space travel and went somewhere else, why have we not been back?
 
 [01:38:24] Michael Cremo:  
-Well, I'd say to Roger, this has to do with the whole idea of cyclical time. As a matter of fact, from what we can see, and this, this appears to be even true geologically speaking, is that the Earth has, has in fact been through a series of devastations. We find this mentioned in many ancient writings, including the ancient Sanskrit writings of India. There are periodic devastations where advanced civilizations are wiped out, and then after that, there has to be a process again, an extraterrestrial process of bringing the humans and civilization back to this planet again.
+Well, I'd say to Roger, this has to do with the whole idea of cyclical time. As a matter of fact, from what we can see, and this, this appears to be even true geologically speaking, is that the Earth has, has in fact been through a series of devastations. We find this mentioned in many ancient writings, including the ancient Sanskrit writings of India. There are periodic devastations where advanced civilizations are wiped out, and then after that, there has to be a process again, an extraterrestrial process of bringing the humans and civilizations back to this planet again.
 
 And it just may be that right at the moment we're in a, in a downswing in one of these vast cosmic time cycles where the level of civilization tends to be going down rather than up.
 
 [01:39:27] Art Bell:  
-Well, let me sort of back that up, Michael. I do a daily talk show that deals with events going on on a daily basis, politics, human behavior, and all the rest of it. And many times I have observed, and I see, I feel many times- Now, I realize my observation is very short. We are all mortal, and we don't have a lot of time to look at the bigger picture. But a lot of times, Michael, it seems as though our social behavior is deteriorating, as though socially we are devolving, not evolving. Would you comment?
+Well, let me sort of back that up, Michael. I do a daily talk show that deals with events going on on a daily basis, politics, human behavior, and all the rest of it. And many times I have observed, and I see, I feel many times- Now, I realize my observation span is very short. We are all mortal, and we don't have a lot of time to look at the bigger picture. But a lot of times, Michael, it seems as though our social behavior is deteriorating, as though socially we are devolving, not evolving. Would you comment?
 
 [01:40:02] Michael Cremo:  
 According to the ancient Sanskrit writings, we are in what is called the Kali Yuga, which is, in, in this cycle of time, a period in which human behavior is predicted to devolve.
@@ -1380,7 +1382,7 @@ That means you're a little-
 So I think I think I think we've got to look off of this planet for the origin of all the species, whether we're talking about the mammals in the oceans or the ones walking around on, on the land. And I think there are all kinds of extraterrestrial contacts that have taken place.
 
 [01:45:49] Art Bell:  
-Okay, let me throw a little let me throw a little monkey wrench, maybe, in all of this. Okay, Michael, how would you account for new species? Not only do some species, according to science, become extinct, but there are new species that appear on the planet. Now, are these carried down by our extraterrestrial friends, or are they just a product of nature and and the evolution of mammals and all matter on this earth? In other words, how do these new species get here?
+Okay, let me throw a little let me throw a little monkey wrench, maybe, in all of this. Okay, Michael, how would you account for new species? Not only do some species, according to scientists, become extinct, but there are new species that appear on the planet. Now, are these carried down by our extraterrestrial friends, or are they just a product of nature and and the evolution of mammals and all matter on this earth? In other words, how do these new species get here?
 
 [01:46:25] Michael Cremo:  
 On the wider cosmic scale, from the information that I've gathered from various sources, including the ancient writings of various countries, including the Sanskrit writings of India, is that there is a fixed number of species, numbering in the millions, on the universal level, and these may be imported to the Earth that we know on different time scales.
@@ -1476,10 +1478,10 @@ You know, it's very interesting that I've been finding that I've been able to go
 Okay, the question again. From which camp do you think you find more stringent objection, scientific or religious?
 
 [01:52:22] Michael Cremo:  
-The most, the most objection I have been finding is from those who are in mainstream scientific establishment. That is where the most opposition that I have encountered has been coming from.
+The most, the most objection I have been finding is from those who are in the mainstream scientific establishment. That is where the most opposition that I have encountered has been coming from.
 
 [01:52:38] Art Bell:  
-I would imagine that would be true because at least your theories involve a concept of creation that religious folks might be able to be more comfortable with than the scientific people.
+I would imagine that would be true because at least your theories involve a concept of creation that the religious folks might be able to be more comfortable with than the scientific people.
 
 [01:52:50] Michael Cremo:  
 I see.
@@ -1519,7 +1521,7 @@ That's right. So that they- it creates the sense of being involved in the comput
 So, in one sense, you could say that the person is being implanted into the virtual reality system inside the computer. So, I think you're mentioning soul, and I think what we really are is we are souls who have been implanted by some system into the- a virtual reality.
 
 [01:54:45] Art Bell:  
-That is where we're going to have to end it, Michael. Very quickly, because we're out of time. Where can they get your book?
+All right. That is where we're going to have to end it, Michael. Very quickly, because we're out of time. Where can they get your book?
 
 [01:54:51] Michael Cremo:  
 The book is available by an 800 number, 1-800-443-3361. It's also available at Barnes & Noble and other book chains.
