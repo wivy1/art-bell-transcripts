@@ -307,7 +307,7 @@ Otherwise, it's a fake. And while I'm waiting, I still am hanging on the subject
 [00:39:50] Art Bell:  
 Indeed. All right, Father. Hold on. We'll be right back to you after the top of the hour news. Means you've got a pretty good break, so feel free to go and grab a glass of water or whatever, and get comfortable, and we'll be back to you from the High Desert. I'm Art Bell, and there will be an announcement. I think we'll do it at midnight, with regard to what's coming up in Phoenix this coming Monday. If you get an opportunity, run up to the web page at `www.artbell.com` and look at the live cam. Take a look, see, and see what you think.
 
-[00:40:53] Ross Mitchell:  
+[00:40:53] Ross Mitchell (recording):  
 From the Kingdom of Nye, Coast to Coast AM continues with Art Bell.
 
 [00:40:58] Art Bell:  
