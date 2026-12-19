@@ -1163,10 +1163,10 @@ All right. Well, please don't. If you haven't, don't give it out because we get 
 Oh, I see. Okay, well, that's all I wanted to say was that that psychiatry has been used a lot for political dissension.
 
 [01:22:38] Art Bell:  
-All right, gotcha. I guess you agree. First time caller line, you're on the air with Dr. Patch Adams. Hello.
+All right, gotcha. I guess you agree. First time caller line, you're on the air with Dr. Patch Adams.
 
-[01:22:43] Caller 3:  
-Yes.
+[01:22:42] Caller 3:  
+Hello? Yes.
 
 [01:22:44] Art Bell:  
 Yes. Where are you?
@@ -1178,7 +1178,7 @@ I'm in Kentucky. How are you doing?
 Fine, sir. Go ahead.
 
 [01:22:48] Caller 3:  
-Okay. First, I'd like to say that I'm not a longtime listener, but it's been a good show, and I wanted to hear this show with Mr. Adams. And I'm sure there is a way through his website to donate money for his cause.
+Okay. First of all, I'd like to say that I'm not a longtime listener, but it's been a good show, and I wanted to hear this show with Mr. Adams. And I'm sure there is a way through his website to donate money for his cause.
 
 [01:23:02] Art Bell:  
 Well, I'm sure the address is there. Sure.
