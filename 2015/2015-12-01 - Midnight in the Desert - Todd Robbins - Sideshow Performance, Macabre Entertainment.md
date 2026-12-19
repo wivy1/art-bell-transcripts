@@ -736,7 +736,7 @@ Yeah, because the other thing about it is there's so much shock value to this, a
 Who taught you to eat light bulbs?
 
 [01:06:13] Todd Robbins:  
-I learned it from an old guy named Red. Red Garland was his name, and he was worked and he did a an act. He was known as the human garbage disposal or the human ostrich at times.
+I learned it from an old guy named Red. Red Garland was his name, and he was worked and he did a an act. He was known as the Human Garbage Disposal or the Human Ostrich at times.
 
 [01:06:25] Art Bell:  
 Wonderful.
@@ -1328,7 +1328,7 @@ Really? And he goes, yeah. And he said, "By the way, Doctor LaVey is a big fan o
 Maybe he liked, you know, the I don't know how to put this the mood that you put people in as they watched you devour glass.
 
 [01:53:05] Todd Robbins:  
-That might have- might be part of it. He you know, people that work in the carnival and sideshows and places like that. There's a little phrase called " with it," which means you're with it for it and never against it. And once you get involved, it's very much like being in the military. Anyone who's ever been in the military, whether they're you know World War II or any of the other conflicts, or even if they never went to war, there's a bond.
+That might have- might be part of it. He you know, people that work in the carnival and sideshows and places like that. There's a little phrase called "with it," which means you're with it for it and never against it. And once you get involved, it's very much like being in the military. Anyone who's ever been in the military, whether they're you know World War II or any of the other conflicts, or even if they never went to war, there's a bond.
 
 [01:53:35] Art Bell:  
 Of course, yes.
