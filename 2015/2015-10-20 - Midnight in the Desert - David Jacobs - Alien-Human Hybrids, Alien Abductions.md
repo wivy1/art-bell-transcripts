@@ -17,7 +17,7 @@ This is from `theanomalist.com`, and I trust them. And we've got our own story u
 
 Millions of fans cried out in joy as they saw the latest trailer for Star Wars. It's called The Force Awakens. I can feel it almost in my bones. Right, the Force awakens in all of us. But Luke Skywalker is not in the marketing clip. How could that possibly be? Could the Force not be with Luke? We'll have to wait and see, I guess. Maybe they did it intentionally just to freak everybody out. Oh no, Luke's gone. 61 wingsuit skydivers have flown into the record books, creating a diamond-shaped formation while soaring right over California. Before breaking apart, floating to the ground, the group set the record for the largest such formation Saturday at Skydive Perris, 80 miles southeast of Los Angeles. Cool, pretty cool stuff, huh? There's a story floating around about Ivanka Trump. When she was six years old, this is Trump's daughter, right? She's actually a class act. I'm sure you've seen her on something. Anyway, at six, she had gotten a Barbie for Christmas, while her two brothers had gotten Legos and an Erector set, so she grabbed some superglue, locked herself in the bedroom, and built a unbreakable Lego model of Trump Tower. My father has scolded me, she said, but never was so proud. And I've got to say that Ivanka Trump is kind of an interesting gal. She's very sophisticated. She's gone to the best schools, of course, and she is a force. There's no question about it. Ivanka Trump is something to behold. So she's extremely literate, and she's going. Well, she's already arrived, actually. But it's not like spoon in the mouth, you know. This girl has it together. Oh, Vice President Biden is sounding like he may run against Hillary, and he sort of hit at Clinton a little bit.
 
-One more thing I want to say, then we'll take a break and do tonight's important business with Dr. Jacobs. We are accepting Halloween ghost stories. This is going to be tough, but here's how you do it. If you've got a good ghost story, we haven't even named the program yet. Don't even know what I'm going to call it. Send your ghost story with a telephone number where we can reach you at airtime. But actually, no, we. It's just me. So I have to do it during a break. But if you've got a class A ghost story, and I mean scary stuff, I want scary stuff. Email me just a very short little summary and your phone number. Send it to `artbell@knye.com`. That's Art Bell, A R T B E L L at KNYE, Kilowatt Nancy Yokohama Easy. `artbell@knye.com`. Okay, so there you have it. Coming up is Doctor David Jacobs, and this is about no less than an invasion of Earth. Insufficient for- I mean, when somebody says invasion of Earth, it's not like you say, oh yeah, do the show and then say next. No, no, no. We need to hear more, and so we shall. Invasion.
+One more thing I want to say, then we'll take a break and do tonight's important business with Dr. Jacobs. We are accepting Halloween ghost stories. This is going to be tough, but here's how you do it. If you've got a good ghost story, we haven't even named the program yet. Don't even know what I'm going to call it. Send your ghost story with a telephone number where we can reach you at airtime. But actually, no, we. It's just me. So I'll have to do it during a break. But if you've got a class A ghost story, and I mean scary stuff, I want scary stuff. Email me just a very short little summary and your phone number. Send it to `artbell@knye.com`. That's Art Bell, A R T B E L L at KNYE, Kilowatt Nancy Yokohama Easy. `artbell@knye.com`. Okay, so there you have it. Coming up is Doctor David Jacobs, and this is about no less than an invasion of Earth. Insufficient for- I mean, when somebody says invasion of Earth, it's not like you say, oh yeah, do the show and then say next. No, no, no. We need to hear more, and so we shall. Invasion.
 
 [00:13:29] Ross Mitchell (recording):  
 Take a walk on the wild side of midnight. From the Kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
@@ -41,7 +41,7 @@ All right. So when you're talking about an invasion of Earth, as I said earlier,
 Yeah, I can't get away from it. It is true. That is what I'm saying, and it's. On one hand, I want to tell everybody. I want to scale up from the highest mountaintops. On the other hand, it's profoundly embarrassing, and I sound like an idiot.
 
 [00:17:29] Art Bell:  
-Huh? You know, see, that sounds like a rational person to me. You sound very rational when you say that. I understand. It makes you sound like an idiot. We're being invaded. Makes you think of movies, the pod people, whatever.
+Huh? You know, see, that sounds like a rational person to me. You sound very rational when you say that. I understand. It makes you sound like an idiot. We're being invaded. It makes you think of movies, the pod people, whatever.
 
 [00:17:43] David Jacobs:  
 Right.
@@ -71,13 +71,13 @@ So you're saying in the middle of a vegetable section of a Walmart or something-
 Generally speaking, what would happen would be the abductee would take a hybrid. Now, there's obviously a long lead up to this, rather than just at random, but would take a hybrid, a known hybrid that he or she has worked with, and take them into a supermarket to show them, for example, what a supermarket is, how it works, what the food is like, how you would cook certain foods, how you handle other foods, like let's just say a carton of eggs, how you check out, how you get change, how you put stuff back in the basket or the cart, and then you know go out into the parking lot and put it in the car, stuff like that.
 
 [00:19:42] Art Bell:  
-All right, so you sort of jumped ahead to the training that you're talking about now, I believe.
+All right, so you've sort of jumped ahead to the training that you're talking about now, I believe.
 
 [00:19:47] David Jacobs:  
 Right.
 
 [00:19:48] Art Bell:  
-But so all right, so let's back up because a lot of people probably are just tuning in tonight, saying, "What? Invasion of Earth? What, what, what, what?" So you maintain that there were abductions that were going on, and that slowly people have started showing up that are human-alien hybrids. Yes?
+But so all right, so let's back up because a lot of people probably are just tuning in tonight, saying, "What? What? Invasion of Earth? What, what, what, what?" So you maintain that there were abductions that were going on, and that slowly people have started showing up that are human-alien hybrids. Yes?
 
 [00:20:13] David Jacobs:  
 Right. Actually, Budd Hopkins first discovered this back in the early '90s or late in the 1980s. Now I think about it, and he called these beings hybrids. The first time we'd ever seen it was a woman claimed that she was given a baby to hold who looked sort of half alien and half human. By alien, she meant a gray alien, and it was an astonishing case that I had never heard before, and never had he heard of anything like that before. And he said that he called it a hybrid baby, and from that time on, there were lots of cases like that, and we saw them as toddlers, as kids, as older kids, as adolescents, and as young adults, and adults. So, and they became sort of a staple of the abduction phenomenon. Although a lot of people would just go up, would be abducted, and just have table procedures, and then just sort of come back down.
@@ -149,7 +149,7 @@ All right, all right, hold on, doctor, hold on, we've got to take a break.
 It's not radio, but it is what's next. To cast your ray of light into the darkness, please call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:26:50] Art Bell:  
-That's no joke. We are what's next. Hi everybody. I am Art Bell. Professor David Jacobs is here. Professor Jacobs is saying the Earth is being invaded. His book, aptly, is called "Walking Among Us," and this is serious stuff. Actually, is quite serious stuff. Professor, just a quick off-the-wall question: How old, if they have grown in linear years, how old would you imagine the oldest human hybrid today to be?
+That's no joke. We are what's next. Hi everybody. I am Art Bell. Professor David Jacobs is here. Professor Jacobs is saying the Earth is being invaded. His book, aptly, is called "Walking Among Us," and this is serious stuff. Actually, it's quite serious stuff. Professor, just a quick off-the-wall question: How old, if they have grown in linear years, how old would you imagine the oldest human hybrid today to be?
 
 [00:27:31] David Jacobs:  
 Well, the oddity of that is that people do not report elderly hybrids. They 70 or 80 or whatever. They, we just don't get those. We might, and they might just look the same as they did when they were 50, for all I know. But we don't know if that's the case, or if in fact they die early. I would doubt that, or if they're used for behind-the-scenes tasks, or if they're just jettisoned into deep space. Who knows what?
@@ -206,7 +206,7 @@ Right, but I think that these aliens who are just abducting aliens are the ones 
 To my point,
 
 [00:34:24] David Jacobs:  
-Seems to be one major unified group that is doing this, that is doing what I call planetary acquisition. They are taking over this planet for reasons that we do not know, and will eventually, I think, supplant humans just through the process of not hybridization, but the process of not only hybridization but making abductees, because abductees are intergenerational, and which means that if one person is an abductee and gets married to a person who's not an abductee, and they have four kids or two kids rather, those two kids will be abductees, and then whoever they get married to, almost certainly non-abductees, all their children will be abductees, and eventually everybody in the world will be an abductee.
+It seems to be one major unified group that is doing this, that is doing what I call planetary acquisition. They are taking over this planet for reasons that we do not know, and will eventually, I think, supplant humans just through the process of not hybridization, but the process of not only hybridization but making abductees, because abductees are intergenerational, and which means that if one person is an abductee and gets married to a person who's not an abductee, and they have four kids or two kids rather, those two kids will be abductees, and then whoever they get married to, almost certainly non-abductees, all their children will be abductees, and eventually everybody in the world will be an abductee.
 
 [00:35:17] Art Bell:  
 And then it's done deal. They've got the planet.
@@ -760,7 +760,7 @@ Well, just one of the things. Just something about the logic part of it. I was t
 Okay.
 
 [01:39:36] David Jacobs:  
-Right. Well, actually, the thing you think you're saying there, which has always puzzled us from the very beginning, was why do they have to come back to women and to men, and keep getting well, especially women keep getting-
+Right. Well, actually, the salient thing you're saying there, which has always puzzled us from the very beginning, was why do they have to come back to women and to men, and keep getting well, especially women keep getting-
 
 [01:39:47] Art Bell:  
 Eggs?
@@ -820,7 +820,7 @@ Okay. I thought you said earlier you-
 Well, it's a big deal, sir. It's breaking news. And so is the collider news. But we've got Professor Jacobs on right now, and I wouldn't put an invasion exactly down as you know minor news. It's big. So what have you got?
 
 [01:43:29] Caller 3:  
-Right. Okay, for Professor Jacobs, King Tut, I saw a picture where he had a stillborn child, and I mean, to me, it looked like the spitting image of a gray. And supposedly, his father, I think it was Thutmose or some, was a very strange-looking guy. I mean, had elongated head, and then we've got the elongated skulls from Peru and South America. So, you think they could have been working on this hybrid thing for a really long time?
+Right. Okay, for Professor Jacobs, King Tut, I saw a picture where he had a stillborn child, and I mean, to me, it looked like the spitting image of a gray. And supposedly, his father, I think it was Thutmose or something, was a very strange-looking guy. I mean, had elongated head, and then we've got the elongated skulls from Peru and South America. So, you think they could have been working on this hybrid thing for a really long time?
 
 [01:44:03] David Jacobs:  
 No, the evidence just doesn't go back that far. You know, the thing is, is that if you keep creating hybrids and you're doubling your efforts every time somebody gets married, and there's you know eventually everybody's going to be a hybrid. It seems to me. I'm I don't mean hybrid. I mean abductees. Eventually everybody will be an abductee if you keep doubling abductees just through marrying non-abductees, and it would probably take a couple of centuries. I had a guy work it out once, and a mathematician, and he said it would take seven generations. But let's just say it takes 20 generations or whatever. That means if it started in the year 5000 BC, you know by the year 1000 - 4000 BC, everybody would have been an abductee, and if it started, you know, in the 14th century by the 17th century or 16th century, everybody in the world would be abducted. So it's it doesn't go back that far, because we know that there's only a-
@@ -853,7 +853,7 @@ And well, this event took place in 1917, and the guy who wrote just said he just
 Early 1900s.
 
 [01:46:50] David Jacobs:  
-And then I met people who had a family history. Three generations of abductees were standing in front of me, is what it boiled down to, at a conference I was at, and they talked about their great-grandfather who had this unusual experience. It was a family story. He in some way found himself in a dark area, a cave. They thought, and so he ran out, and then he quote fainted in a field, and when he woke up, there was a giant rabbit staring into his eyes. And this is a family story. And then there was the 1896, 1897 mystery airship wave, which is somewhat correlated to that too. So that's why I say with not much certainty, but a little bit, we could say it might go back to the late 19th century, last quarter of the 19th century, and with more certainty to the teens, and with a lot more certainty to the '20s and '30s, and obviously to the '40s when everybody was starting to see UFOs all over the place. But and you have to remember though that the UFOs are basically their workshops; they're carrying aliens who are doing their work. It's- We used to think that they're visiting, that they're.
+And then I met people who had a family history. Three generations of abductees were standing in front of me, is what it boiled down to, at a conference I was at, and they talked about their great-grandfather who had this unusual experience. It was a family story. He in some way found himself in a dark area, a cave. They thought, and so he ran out, and then he quote fainted in a field, and when he woke up, there was a giant rabbit staring into his eyes. And this is a family story. And then there was the 1896, 1897 mystery airship wave, which is so much correlated to that too. So that's why I say with not much certainty, but a little bit, we could say it might go back to the late 19th century, last quarter of the 19th century, and with more certainty to the teens, and with a lot more certainty to the '20s and '30s, and obviously to the '40s when everybody was starting to see UFOs all over the place. But and you have to remember though that the UFOs are basically their workshops; they're carrying aliens who are doing their work. It's- We used to think that they're visiting, that they're.
 
 [01:48:08] Art Bell:  
 All right, right. Here's another question for you. Then, if it began in the early tens or twenties or thirties, whatever, somewhere back there, how far through their agenda do you think they are now?
@@ -907,7 +907,7 @@ Hi, Gary.
 Hi, I'm in Oakland, California, and I have a question for Dr. Jacobs. Have you ever pondered the concept that maybe there is no grand design or grand scheme behind why the abductions themselves are happening? That maybe what really is going on is we are a stop along the line in a school curriculum where they show up, they do this thing to people, and they're graded. You know, it's just like people being, you know, going through a biology class and they have to dissect a frog or something like that.
 
 [01:52:52] David Jacobs:  
-Well, I guess that there's a possibility of that, except that they the phenomenon just keeps expanding and expanding and expanding in very logical ways. You get the sense that they've done this before. That we are. I ask the question in the book.
+Well, I guess that there's a possibility of that, except that they the phenomenon just keeps expanding and expanding and expanding in very logical ways. You get the sense that they've done this before. That we are. I asked the question in the book.
 
 [01:53:13] Art Bell:  
 You mean like on other planets?
@@ -1056,7 +1056,7 @@ Hi.
 [02:00:48] Caller 9 (Mike):  
 Yeah.
 
-[02:00:49] Art Bell:  
+[02:00:49] Caller 9 (Mike):  
 Hello, sir.
 
 [02:00:50] Caller 9 (Mike):  
@@ -1096,7 +1096,7 @@ Question for Doctor Jacobs.
 Fire away.
 
 [02:01:27] Caller 10 (John):  
-Okay. An incident in Russia where there were a bunch of elites throwing a party, and it looks like the power went out suddenly. And when it did, a bunch of these people's eyes lit up, just like their retinas lit up. And it so startled the guests that many of the guests took off as a result. And there was a band member who spoke about this later, and it's on a YouTube video.
+Okay. They had an incident in Russia where there were a bunch of elites throwing a party, and it looks like the power went out suddenly. And when it did, a bunch of these people's eyes lit up, just like their retinas lit up. And it so startled the guests that many of the guests took off as a result. And there was a band member who spoke about this later, and it's on a YouTube video.
 
 [02:01:56] Art Bell:  
 Yeah, I heard something about this.
@@ -1219,10 +1219,10 @@ Okay.
 Don't ask me how I know that, but I know it.
 
 [02:12:39] Art Bell:  
-All right, let's go outside the country. I think all the way to Romania. Hello.
+All right, let's go outside the country. I think all the way to Romania.
 
 [02:12:43] Caller 12:  
-I've got a question for Professor Jacobs.
+Hello. Well, I've got a question for Professor Jacobs.
 
 [02:12:50] Art Bell:  
 Go ahead.
@@ -1399,4 +1399,4 @@ You definitely need help, Professor, and I mean that in the most scientific of w
 Thanks for having me, Art. I really appreciate it.
 
 [02:20:55] Art Bell:  
-Good night, sir. Okay, that's it for tonight. We really could have gone on. God, what a program! So, good night, everybody. All the time zones around the world. It's been a pleasure being with you, and I've enjoyed serving man. I'm sorry. I can't help it. Good night, everybody. See you tomorrow night.
+Good night, sir. Okay, that's it for tonight. We really could have gone on. My God, what a program! So, good night, everybody. All the time zones around the world. It's been a pleasure being with you, and I've enjoyed serving man. I'm sorry. I can't help it. Good night, everybody. See you tomorrow night.

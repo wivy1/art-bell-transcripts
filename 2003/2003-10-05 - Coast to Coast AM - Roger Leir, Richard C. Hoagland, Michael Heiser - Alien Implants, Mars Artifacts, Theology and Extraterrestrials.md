@@ -515,7 +515,7 @@ Chopped Liver? There's a title for a book, "Chopped Liver," huh?
 Chopped Liver.
 
 [00:41:38] Art Bell:  
-All right. Well, as always, Doctor Leir, it's a pleasure having you here, and I want to thank you for all the work you do in behalf of those who want to know what the hell's going on out there. Thank you.
+All right. Well, as always, Doctor Leir, it's a pleasure having you here, and I want to thank you for all the work you do on behalf of those who want to know what the hell's going on out there. Thank you.
 
 [00:41:49] Roger Leir:  
 You're welcome, Mark.
@@ -530,16 +530,19 @@ All your love, all your love. All your
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295 to talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:44:19] Art Bell:  
-It is indeed a brand new weekend version. How y'all doing? And by the way, we're here all of Saturday and all of Sunday night. And so, if your radio station doesn't carry all of Saturday and all of Sunday night, call them up and say, "Hey, what's up? What are you doing in the middle of the night when you could be doing something much better?" Right on the mark is Richard C. Hoagland, a former space science museum curator. It's hard to picture him in that role. A former NASA consultant, and during the historic Apollo missions to the moon, was science advisor to Walter C. Cronkite, CBS News. Past nineteen years, Hoagland has been leading an outside scientific team in a critically acclaimed independent analysis of possible intelligently designed artifacts on Mars, and annoying legions of people. In the past four years, he and his team's investigators have been quietly extended to include over 30 years of previously hidden data from NASA. That's part why he's annoyed people. NASA, the Soviet and Pentagon missions to the Moon. Now, he's a remarkable man, and what I would suggest as a beginning point for all of us that are computer capable is that you immediately go to your computer for the conversation that's about to ensue, and go to `enterprisemission.com`. There'll be a link certainly on the coast to coast AM website. Get to `enterprisemission.com`, and you're going to want to. And I know that everything's going to go berserk here. You're going to want to go to the page that shows. There's a link there that says *The Light Finally Dawns at Cydonia*, and you're going to want to get that picture on your computer screen for what's coming, and it's coming next. And here is Richard C. Hoagland. Yay, Richard!
+It is indeed a brand new weekend version. How y'all doing? And by the way, we're here all of Saturday and all of Sunday night. And so, if your radio station doesn't carry all of Saturday and all of Sunday night, call them up and say, "Hey, what's up? What are you doing in the middle of the night when you could be doing something much better?" Right on the mark is Richard C. Hoagland, a former space science museum curator. It's hard to picture him in that role. A former NASA consultant, and during the historic Apollo missions to the moon, was science advisor to Walter C. Cronkite, CBS News. Past nineteen years, Hoagland has been leading an outside scientific team in a critically acclaimed independent analysis of possible intelligently designed artifacts on Mars, and annoying legions of people. In the past four years, he and his team's investigators have been quietly extended to include over 30 years of previously hidden data from NASA. That's part of why he's annoyed people. NASA, the Soviet and Pentagon missions to the Moon. Now, he's a remarkable man, and what I would suggest as a beginning point for all of us that are computer capable is that you immediately go to your computer for the conversation that's about to ensue, and go to `enterprisemission.com`. There'll be a link certainly on the coast to coast AM website. Get to `enterprisemission.com`, and you're going to want to. And I know that everything's going to go berserk here. You're going to want to go to the page that shows. There's a link there that says *The Light Finally Dawns at Cydonia*, and you're going to want to get that picture on your computer screen for what's coming, and it's coming next.
+
+[00:46:25] Art Bell:  
+And here is Richard C. Hoagland. Yay, Richard!
 
 [00:46:30] Richard C. Hoagland:  
-Know, we got to stop meeting like this.
+You know, we've got to stop meeting like this.
 
 [00:46:31] Art Bell:  
 Yeah, it's been running for years and years. How you doing, buddy?
 
 [00:46:35] Richard C. Hoagland:  
-I'm doing great. You?
+I'm doing great. And you?
 
 [00:46:37] Art Bell:  
 I'm just fine.
@@ -614,7 +617,10 @@ Right?
 And I had never gone to Roswell. I wanted to take Robin down there and see a few friends. You know, like Paul Davids was going to be there, and Larry Landsman from Sci-Fi, and I'd never been part of the Roswell circus. So while I'm there, kind of taking a vacation, they released this picture. So I get back and I get caught up on email, and someone sent me, you know, some links and said, "Take a look at this." And what was unusual, first of all, is that it was the first morning shot of Cydonia we've ever had,
 
 [00:49:25] Art Bell:  
-Showing the with light on the eastern on the eastern side of the face and other structures.
+Showing with light on the eastern side.
+
+[00:49:27] Richard C. Hoagland:  
+On the eastern side of the face and other structures.
 
 [00:49:30] Art Bell:  
 All right, and so so you might explain to the audience the sun actually on Mars at the moment this is taken really is not over the horizon.
@@ -1508,7 +1514,10 @@ Remember earlier on the telephone, we were talking about. You said you enjoyed l
 Want to take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:27:23] Art Bell:  
-Is there just one God, man's God, or do you think that He's God for all? No, feeling we'll talk about stuff like that coming up. Mike Heiser earned a master's degree in ancient history with emphasis in Egyptology and ancient Palestine, and earned a second master's degree in Hebrew and Semitic languages. Mike's graduate work has resulted in his ability to do translation work in over a dozen ancient languages. He recently completed work on his first academic paper in English in the last fifty years on the subject. Make that the first paper, not his, on the subject of Nibiru. You know Nibiru, right? Mike has also had a lifelong interest in the paranormal, particularly ufology. His interest prompted him to write *The Facade* two years ago, which is a fictionalization of Mike's thoughts on two questions: Could mainstream Christianity and Judaism accommodate a genuine ET reality? And is there any relationship between the modern ET and abduction phenomena and various ancient texts, biblical and otherwise, that describe human encounters with serpentine beings? I guess that's really serpentine anyway. Coming up in a moment, we're going to talk about this and whose God he is anyway. That kind of thing. Stay right there. Once again, Richard C. Hoagland. Here he is, Richard.
+Is there just one God, man's God, or do you think that He's God for all? No, feeling we'll talk about stuff like that coming up. Mike Heiser earned a master's degree in ancient history with emphasis in Egyptology and ancient Palestine, and earned a second master's degree in Hebrew and Semitic languages. Mike's graduate work has resulted in his ability to do translation work in over a dozen ancient languages. He recently completed work on his first academic paper in English in the last fifty years on the subject. Make that the first paper, not his, on the subject of Nibiru. You know Nibiru, right? Mike has also had a lifelong interest in the paranormal, particularly ufology. His interest prompted him to write *The Facade* two years ago, which is a fictionalization of Mike's thoughts on two questions: Could mainstream Christianity and Judaism accommodate a genuine ET reality? And is there any relationship between the modern ET and abduction phenomena and various ancient texts, biblical and otherwise, that describe human encounters with serpentine beings? I guess that's really serpentine anyway. Coming up in a moment, we're going to talk about this and whose God he is anyway. That kind of thing. Stay right there.
+
+[01:29:04] Art Bell:  
+Once again, Richard C. Hoagland. Here he is, Richard.
 
 [01:29:09] Richard C. Hoagland:  
 Hi there.
@@ -1547,7 +1556,7 @@ Yeah, yeah, two years ago actually. Someone at the University of Wisconsin, the 
 Well, she's a very smart lady. Yeah. Because this is, I think, the central core issue. We were discussing prior to your arrival the possibility that we've already been to Mars, for example. Not suggesting we have evidence that we have, but just you know perhaps perhaps so, and done in a clandestine way. Now why? And why don't we know about it? Well, because of this very reason we're about to discuss. I think it's a central core question that's going to be have to be answered and resolved. But Mike, let me ask you just straight out: Do you think that there exists evidence of extraterrestrial presence, whether it's abductions or crop formations or other hard physical evidence, or maybe crashed aliens' bodies we still have from Roswell? In other words, do you think extraterrestrial presence is a reality?
 
 [01:32:48] Michael Heiser:  
-Well, the way I would answer that is, I think that what Richard is doing is the best, most scientific way to go at that issue. know, to the coast audience, Richard C. Hoagland and Mike Heiser, we seem like the odd couple.
+Well, the way I would answer that is, I think that what Richard is doing is the best, most scientific way to go at that issue. I know, to the coast audience, Richard C. Hoagland and Mike Heiser, we seem like the odd couple.
 
 [01:33:03] Art Bell:  
 Then that's a no, isn't it? I mean, is that a no?
@@ -2195,7 +2204,10 @@ Now that that alone will generate a reason for people to come back in the next h
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:10:10] Art Bell:  
-Yeah, you're going home, but where's home? Maybe that's the question. God, man and ET is what we're talking about with Mike Heiser and Richard C. Hoagland. We'll get right back to them. Once again, Richard C. Hoagland and Mike Heiser. I'm Art Bell, gentlemen. Before we launch back into this, because it's hard to stop once you start, go ahead and promo God, Man, and ET. When it's going to happen? How they get tickets? That kind of thing. One more time.
+Yeah, you're going home, but where's home? Maybe that's the question. God, man and ET is what we're talking about with Mike Heiser and Richard C. Hoagland. We'll get right back to them.
+
+[02:10:34] Art Bell:  
+Once again, Richard C. Hoagland and Mike Heiser. I'm Art Bell. Gentlemen, before we launch back into this, because it's hard to stop once you start, go ahead and promo God, Man, and ET. When it's going to happen? How they get tickets? That kind of thing. One more time.
 
 [02:10:48] Michael Heiser:  
 Okay, it's October 25th, which is a Saturday.
@@ -2439,8 +2451,8 @@ I was going to say, Richard, we should bring in Dave Flynn's work here.
 [02:27:54] Richard C. Hoagland:  
 Well, do we want to really give it away?
 
-[02:27:56] Michael Heiser:  
-Because that's a really cool.
+[02:27:56] Richard C. Hoagland:  
+No, because that's really cool.
 
 [02:27:57] Art Bell:  
 Oh yeah, we do want to give it away. Let me let me what is it? What is it?
@@ -2812,7 +2824,7 @@ So I have titled my talk very provocatively. For certain people, The Gods of Cyd
 The Gods of Cydonia.
 
 [02:48:27] Michael Heiser:  
-And that is an updated title too. Last couple weeks.
+And that is an updated title too. The last couple of weeks.
 
 [02:48:32] Art Bell:  
 You just threw that in to totally plaster somebody. Oh my! Well, all right. It has been a pleasure having you both on, and one final time. It's going to be when, where, and phone number. Quick, Mike.
