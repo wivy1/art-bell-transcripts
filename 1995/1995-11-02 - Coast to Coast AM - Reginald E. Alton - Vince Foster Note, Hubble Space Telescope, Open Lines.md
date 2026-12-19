@@ -1008,7 +1008,7 @@ Couple billion years from now, the planet will probably go tits up on us, but th
 You know, I'm sure the dinosaurs were saying that, walking around, crunching on the ground, eating leaves, saying, "Hey, isn't this cool? Nothing can ever happen." And then look what happened.
 
 [01:11:39] Caller 12:  
-It's depressing.
+It's depressing, isn't it?
 
 [01:11:41] Art Bell:  
 Well, not really, because if it hadn't, where would we get our oil?
