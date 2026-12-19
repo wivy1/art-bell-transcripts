@@ -337,7 +337,7 @@ The next generation comes. More young people are accepting the fact that there i
 [00:41:43] Art Bell:  
 All right, we've got to break away here. Okay. Stay right there. We'll be right back. This is the CBC Radio Network.
 
-[00:42:15] Ross Mitchell:  
+[00:42:15] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell.
 
 [00:42:18] Art Bell:  
@@ -605,7 +605,7 @@ The problem is that after 14 years of my investigation, I have yet to see a sing
 Still, wouldn't it be strange, Linda, if in the end all of this circled back to your original concerns and that the ETs have concerns that were very similar to yours?
 
 [01:07:23] Linda Moulton Howe:  
-Right. It would be very ironic if, in the end-
+Right. It would be very ironic if, in the end, all of this was an environmental contamination story
 
 [01:07:30] Linda Moulton Howe:  
 Of concern, both by ETs and humans.
@@ -764,7 +764,7 @@ I do believe in Jesus Christ, and I think that it's all tied in. I believe that 
 Right.
 
 [01:16:14] Caller 7 (Martin):  
-Give you a call, but-
+Give you a call, but I've done a lot of research.
 
 [01:16:15] Linda Moulton Howe:  
 Yeah, yeah, you call me. Yeah, call me or write me, and I'll make a point here because Art and Dreamland listeners know that I played an interview excerpt. I think it was in April. In fact, I know it was April, from a conversation that I did with Robert Emenegger, who was the author of UFOs, Past, Present, and Future in 1974, and was involved with that documentary production with Allan Sandler.
@@ -793,25 +793,25 @@ But I want to stress that truth is truth. That no matter how long we humans clin
 [01:19:34] Art Bell:  
 All right, onward. Wildcard line, you're on the air with Linda Moulton Howe.
 
-[01:19:37] Caller 8:  
+[01:19:37] Caller 8 (Sunshine):  
 Hi.
 
 [01:19:41] Art Bell:  
 Yes, sir.
 
-[01:19:41] Caller 8:  
-And Linda, it's a sunshine art.
+[01:19:41] Caller 8 (Sunshine):  
+And Linda, this is Sunshine, Art.
 
 [01:19:41] Art Bell:  
 Ah, yes.
 
-[01:19:41] Caller 8:  
+[01:19:41] Caller 8 (Sunshine):  
 And I had the idea on about the birds or, you know, the other animals eating on the dead animal.
 
 [01:19:50] Linda Moulton Howe:  
 Right.
 
-[01:19:51] Caller 8:  
+[01:19:51] Caller 8 (Sunshine):  
 Right. I think it has everything to do, probably, with no flow of blood because, you know, they know that it's not a natural death. Without the blood is not a natural thing.
 
 [01:20:00] Art Bell:  
@@ -869,7 +869,7 @@ We'll do.
 [01:23:10] Art Bell:  
 All right, thank you. And let me give out that number again. It is area code 215-491-9840. Once again, area code 215-491-9840. Also a good number, by the way, to order Linda Moulton Howe's documentary at $35, or A Strange Harvest 1993. Actually, that is the documentary. Glimpses of Other Realities at $45. Linda Moulton Howe, our guest, back right after the top of the hour. This-
 
-[01:23:45] Ross Mitchell:  
+[01:23:45] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell.
 
 [01:24:03] Art Bell:  
@@ -947,13 +947,13 @@ I'm calling from Bellevue, KVI.
 Yes, ma'am.
 
 [01:31:47] Caller 11 (Martha):  
-Martha.
+My name is Martha.
 
 [01:31:48] Art Bell:  
 Hi, Martha.
 
 [01:31:49] Caller 11 (Martha):  
-Hi. I have been trying to call about crop circles. I understand that there was a sighting in Chehalis, and I'd like to go see it on July 12, and wanted to know she knew anything about it, and I'd also like to ask her if she thinks there's any connection with the crop circles and UFOs.
+Hi. I have been trying to call about crop circles. I understand that there was a sighting in Chehalis, and I'd like to go see it on July 12, and wanted to know if she knew anything about it, and I'd also like to ask her if she thinks there's any connection with the crop circles and UFOs.
 
 [01:32:05] Art Bell:  
 All right. Thank you. Crop circles and UFOs. I guess the answer is a general yes. What about the Chehalis circles, Linda?
