@@ -2784,10 +2784,10 @@ I listen to KGA.
 In Spokane.
 
 [03:06:13] Caller 23:  
-Yeah, and my name sounds
+Yeah, and my name—
 
 [03:06:15] Art Bell:  
-Like you're you're you have a very hollow sound. Are you on a speaker phone?
+Sounds like you're you're you have a very hollow sound. Are you on a speaker phone?
 
 [03:06:20] Caller 23:  
 No, I've extended. second line away from my main line. Maybe it's weaker. Is it?
@@ -3036,7 +3036,13 @@ Oh, really?
 Yes.
 
 [03:16:02] Art Bell:  
-All right. my fax number. Are you prepared? Yes, sir. Area code seven o two.
+All right. my fax number. Are you prepared?
+
+[03:16:04] Caller 25:  
+Yes, sir.
+
+[03:16:05] Art Bell:  
+Area code seven o two.
 
 [03:16:07] Caller 25:  
 Uh huh.

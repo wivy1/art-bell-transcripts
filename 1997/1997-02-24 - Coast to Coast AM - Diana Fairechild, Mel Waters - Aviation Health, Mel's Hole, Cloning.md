@@ -1080,10 +1080,16 @@ And you guys didn't even date anymore.
 Not anymore. Not much.
 
 [01:13:39] Art Bell:  
-All right. East of the Rockies, you're on the air with Diana Fairechild. Hello. Hi.
+All right. East of the Rockies, you're on the air with Diana Fairechild. Hello.
 
 [01:13:43] Caller 6:  
-Hi. I have a question. I take frequent trips to Spain now and then, and I play guitar. And I have a problem taking, getting the guitar on, in the bag, in with me, you know, as carry-on. And I've had guitars destroyed in the baggage department. Do you have any suggestions on how I could get it on with me?
+Hi.
+
+[01:13:43] Art Bell:  
+Hi.
+
+[01:13:44] Caller 6:  
+I have a question. I take frequent trips to Spain now and then, and I play guitar. And I have a problem taking, getting the guitar on, in the bag, in with me, you know, as carry-on. And I've had guitars destroyed in the baggage department. Do you have any suggestions on how I could get it on with me?
 
 [01:14:05] Art Bell:  
 Where are you, sir?

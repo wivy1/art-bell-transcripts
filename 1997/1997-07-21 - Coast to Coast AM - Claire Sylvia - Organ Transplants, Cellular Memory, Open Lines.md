@@ -3457,7 +3457,10 @@ Well, it sounds to me like the most successful transplants are the ones that hav
 Absolutely, and it's been proven over and over.
 
 [03:29:23] Art Bell:  
-All right, I surely appreciate your call. My program is coming to a dead end here. I've got to abide by the clock, so you're going to get the honors. Unbelievable!
+All right, I surely appreciate your call. My program is coming to a dead end here. I've got to abide by the clock, so you're going to get the honors.
+
+[03:29:31] Caller 44 (Carrie):  
+Unbelievable!
 
 [03:29:32] Caller 44 (Carrie):  
 Yes, from Austin, Texas, to the rest of the universe. Good night.
