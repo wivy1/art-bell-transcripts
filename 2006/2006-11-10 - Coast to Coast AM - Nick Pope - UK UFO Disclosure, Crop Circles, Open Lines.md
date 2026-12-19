@@ -1101,7 +1101,7 @@ I am a super Christian conservative. You know me. You know what I stand for. You
 So you continue to carry the water, do you?
 
 [02:20:05] J.C.:  
-Excuse me. I continue to wage the war against media pornography, corruption, and disgustation that I see woman is going to be running things in the House. A woman is meant to clean the house, not run the house.
+Excuse me. I continue to wage the war against media pornography, corruption, and disgustation that I see going across our nation. And it's disgusting that a woman is going to be running things in the House. A woman is meant to clean the house, not run the house.
 
 [02:20:24] Art Bell:  
 See, that's why your woman ran away. That's why Edna split in the first place, JC, is because of that attitude.
