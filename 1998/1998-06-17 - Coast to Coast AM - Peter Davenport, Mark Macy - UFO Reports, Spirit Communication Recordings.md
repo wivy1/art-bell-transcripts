@@ -1757,9 +1757,9 @@ KOMO, Seattle's news, traffic, and weather station. From ABC News. I'm Joe Vaugh
 Very pleased to be home and back on English soil.
 
 [02:41:28] Joe Vaughn:  
-First though, then later after that news conference, she'll head home to her home in Elton, her hometown, where ABC's Linda Alban is waiting.
+First though, then later after that news conference, she'll head home to her home in Elton, her hometown, where ABC's Linda Albin is waiting.
 
-[02:41:36] Unknown Speaker 7:  
+[02:41:36] Linda Albin:  
 A rainy homecoming for Louise Woodward, the British au pair, flying back first class from Boston with her father and a Massachusetts state trooper. She looked tired but composed upon her arrival at Heathrow Airport. Here in Elton, Woodward's hometown, there are yellow ribbons everywhere, and in some windows, posters that read "Justice for Louise."
 
 [02:41:55] Joe Vaughn:  
@@ -2227,7 +2227,7 @@ All right. You said you had one more to play.
 [03:29:04] Mark Macy:  
 Yeah. This is as I mentioned earlier. It's very difficult for our spirit colleagues to contact us, especially if they've been away from the Earth for a while. They have to revert to old patterns of thinking and acting that were that they were used to on Earth that they've long forgotten. And with this is a contact from Scott Joplin. He was a ragtime composer. He composed the music for a movie that came out a few years ago called The Sting. And he's been in contact with us a little bit off and on for the past ten years. And this was his very first contact with Earth after he had died. It came in 1987. He called Maggy Harsch-Fischbach in Luxembourg, and you can tell the difficulty he had trying to just say the word hello at the beginning of the conversation. It took about four efforts before he could finally say hello. Okay, so you'll hear that now.
 
-[03:30:08] Unknown Speaker 8 (recording):  
+[03:30:08] Unknown Speaker 7 (recording):  
 Hello? Hello? Hello? Hello? Hello? Hello? I'm Mr. Chaplin. Tell me if you want to speak. Chaplin. Chaplin Scott. Hello? Chaplin. Yes, I can hear you. Okay. I'm Mr. Chaplin. I'm here with me. Hello, Mr. Chaplin. I'm here with me. Hello. Mr. Chaplin. Yes? We see...
 
 [03:30:32] Mark Macy:  
@@ -2306,13 +2306,13 @@ Thank you very much for the opportunity. I really enjoyed it.
 We'll have you back again. Thank you. Take care, Mark. Okay, that's Mark Macy from INIT. If you want to know more about it, go to my website and go down and click on the link by Mark Macy's name. Anybody out there thinks that there might be another side and that communication from it might be possible? That for them to get to us, they have to become as individual from the collective as we have to become collective from the individual. Pretty fascinating concept. In the dead of night from the high desert, this is Coast to Coast.
 
 [03:39:42] Joe Vaughn:  
-From ABC News. I'm Joe Vaughn. Louise Woodward is hoping to close the door behind her now and resume a normal life in England, the former au pair convicted in the U.S. for killing an eight-month-old boy in her care returned to her homeland during the night. ABC's Linda Alvin is here with us live now from the village of Elton, where Woodward finally has been reunited with her family. Linda.
+From ABC News. I'm Joe Vaughn. Louise Woodward is hoping to close the door behind her now and resume a normal life in England, the former au pair convicted in the U.S. for killing an eight-month-old boy in her care returned to her homeland during the night. ABC's Linda Albin is here with us live now from the village of Elton, where Woodward finally has been reunited with her family. Linda.
 
-[03:40:00] Unknown Speaker 7:  
+[03:40:00] Linda Albin:  
 Joe, a rainy homecoming for Louise Woodward here in Elton. The van carrying Louise Woodward from the Manchester Airport has just turned into Marsh Lane. The street sign decorated with two yellow ribbons. Woodward driving up to the family's red brick home. In the window, there is a poster which says Justice for Louise. A few supporters standing outside the house, and Louise for the first time walking through her front door in nearly two years to be reunited with her sister Vicky. Joe.
 
 [03:40:28] Joe Vaughn:  
-ABC's Linda Alvin from Elton, England. Louise Woodward has returned home. Earlier at a news conference arranged for at Manchester Airport, she said the lawsuit that had been filed in Boston and by the parents of the young boy she was convicted for killing really had no point.
+ABC's Linda Albin from Elton, England. Louise Woodward has returned home. Earlier at a news conference arranged for at Manchester Airport, she said the lawsuit that had been filed in Boston and by the parents of the young boy she was convicted for killing really had no point.
 
 [03:40:45] Louise Woodward (recording):  
 Contrary to any rumors and any speculation that I've heard in America, I've not told my story.
