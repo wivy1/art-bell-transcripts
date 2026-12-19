@@ -59,7 +59,13 @@ Yes, that's right. And in fact, on Dr. Carlotto's website is a stereogram, two i
 Well, okay, doctor, what do you conclude from it?
 
 [00:13:44] Tom Van Flandern:  
-Well, just describing what we see first, and then I'll tell you the bottom line. Sure. First, the surrounding desert is remarkably flat and featureless. Suddenly, out of this flat, dark, featureless desert, we have a 400 meter tall enclosure that completely surrounds the mesa. It's a very regular height all the way around,
+Well, just describing what we see first, and then I'll tell you the bottom line.
+
+[00:13:49] Art Bell:  
+Sure.
+
+[00:13:52] Tom Van Flandern:  
+First, the surrounding desert is remarkably flat and featureless. Suddenly, out of this flat, dark, featureless desert, we have a 400 meter tall enclosure that completely surrounds the mesa. It's a very regular height all the way around,
 
 [00:14:18] Art Bell:  
 Sort of like the objects that rise from the flatness of Giza.
@@ -1172,7 +1178,19 @@ You meant the moon. All right.
 This was the Pilgrim Project back before Apollo. The mission to Mars could be, how should we say, made practical if you were to take the space station as it is being designed and basically reconfigure it somewhat, so you would send it to Mars. It doesn't care where it lives. It's already designed. It's already going to be lofted into orbit. It's already going to have its own power. All it would need would be appropriate nuclear rocket engines and a source of fuel, and it could go to Mars and take a crew of astronauts to explore Cydonia.
 
 [02:16:48] Art Bell:  
-And the president actually earlier in the day suggested that he might go to Mars. That's what he said. I would like to see a poll of the American public regarding how much agreement there would be with that proposition. Maybe more than you would imagine. That's what he said. West of the Rockies, you're on the air with Richard C. Hoagland. Hi.
+And the president actually earlier in the day suggested that he might go to Mars.
+
+[02:16:52] Richard C. Hoagland:  
+That's what he said.
+
+[02:16:53] Art Bell:  
+I would like to see a poll of the American public regarding how much agreement there would be with that proposition. Maybe more than you would imagine.
+
+[02:17:01] Richard C. Hoagland:  
+That's what he said.
+
+[02:17:02] Art Bell:  
+West of the Rockies, you're on the air with Richard C. Hoagland. Hi.
 
 [02:17:09] Caller 3:  
 Yes, yes, Los Angeles, California, folks. Yes, yes. How you doing, Mr. Bell?
@@ -1448,7 +1466,13 @@ Keep up the good work, Richard. I really hope to see you on Ted Koppel's Nightli
 Well, that may actually happen. But before you see me there, you're going to see me in San Diego because I am going to do an Art Bell Chat Club on my birthday on the 25th with David Oates. And let me give that number again for information because if you want to see these photographs and you want to see what we're able to do with them in the next couple of weeks, those folks in Southern California are going to have a chance to really get up close and personal. So that number is 888-338-8581. That's 1-800. I'm sorry, 1-888-338-8581. And you can also get the Monuments of Mars at that number. And for people that order it through the number, I will sign it.
 
 [02:32:53] Art Bell:  
-Okay. I would assume that by the time you are displaying photographs in San Diego, you will have had lots of time to pore over all this new data. Absolutely. All right, west of the Rockies, you're on the air with Richard C. Hoagland. Hi.
+Okay. I would assume that by the time you are displaying photographs in San Diego, you will have had lots of time to pore over all this new data.
+
+[02:33:02] Richard C. Hoagland:  
+Absolutely.
+
+[02:33:03] Art Bell:  
+All right, west of the Rockies, you're on the air with Richard C. Hoagland. Hi.
 
 [02:33:07] Caller 7 (Suliman):  
 Hi, how are you doing? Good morning to both of you. And my name is Suliman. I'm calling from Richmond, California. Yes, listening to you through KSFO. And it's interesting, just as you started to have listeners on, they started to jam the station up here. I wanted to communicate a story to both of you, since you are both now torchbearers of the truth for mankind in regards to the Mars scenario. In 1976, I was involved in a plethora of astral projections and also UFO, the UFO phenomenon. Since five years old, I had been contacted from that period forward, and I sent this. I had a situation where, through astral projection, I had had this opportunity to see the planet Mars. And as I approached Mars and through this astral projection, I was allowed to float or fly above its surface. And I ended up in a canyon area that was large, like the Grand Canyon. And it was as I continued my traveling over the surface, it was a reddish color. I came up on the bottom side, and as I came up to the left of me was this giant pyramid. It was a kind of beige, red, reddish color. And to the right there were about four or five buildings, of which three or four had been dilapidated, and I could see in the areas that had been dilapidated there were books, there were artifacts, there were glasses, there were various other things that were basically there. Now I communicated this story with the MUFON organization in Los Angeles, and I had also faxed information to you, Richard C. Hoagland, oh about five or six months ago, and also recently to the Art Bell show. And two years ago, I had faxed this information to Ted Koppel and Diane Sawyer, and I didn't basically get a response, but they are in the process now of taking pictures of that area. And in 1976, I was shown one was frame 52 and the other was frame 352 that would show this particular scenario. So I wanted to pass this information on to you.

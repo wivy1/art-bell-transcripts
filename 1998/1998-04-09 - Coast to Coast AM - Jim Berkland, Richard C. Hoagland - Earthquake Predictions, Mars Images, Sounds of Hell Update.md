@@ -254,7 +254,13 @@ That's right. Very, very a fast form of unusual cancer.
 Yeah, like Jack Ruby. Most disturbing, and I just hope there's a few more pioneers out there that have the guts to stay with what they know to be true.
 
 [00:25:38] Art Bell:  
-Well, there. Unfortunately, there are not too many people, Jim, who can stand the ridicule. I can, because I think in my case I don't give a damn. I guess I'm just, you know, I like pursuing things that are interesting. Yeah, they stimulate me. And I'll tell you what. Yesterday, Steve Benson down in Arizona did a cartoon of me. Probably saw that. It showed Benson's view. It's called syndicated all over the place, and it shows a clown's face, and it says the face on Mars, and then on the clown's bow tie, it says Art Bell. So, you know,
+Well, there. Unfortunately, there are not too many people, Jim, who can stand the ridicule. I can, because I think in my case I don't give a damn. I guess I'm just, you know, I like pursuing things that are interesting.
+
+[00:25:53] Jim Berkland:  
+Yeah, they stimulate me.
+
+[00:25:55] Art Bell:  
+And I'll tell you what. Yesterday, Steve Benson down in Arizona did a cartoon of me. Probably saw that. It showed Benson's view. It's called syndicated all over the place, and it shows a clown's face, and it says the face on Mars, and then on the clown's bow tie, it says Art Bell. So, you know,
 
 [00:26:18] Jim Berkland:  
 Yeah. I was called a clown. I was called a clown by leading light at the U.S. Geological Survey.

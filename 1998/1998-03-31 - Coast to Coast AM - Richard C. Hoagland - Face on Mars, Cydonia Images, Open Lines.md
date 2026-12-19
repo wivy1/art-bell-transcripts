@@ -692,7 +692,13 @@ No, that was McDowall's boss.
 Yeah, that's right. A professor or somebody or another. Yeah, the head chef. Yeah, that's right. And of course, it finally broke out, what occurred with the movie, but the point is, could there be something? I mean, in order to do what you're suggesting, NASA might do with these photographs, there would have to be something equally a threatening to all of mankind, were it to be known. Is that what you imagine motivates them to do this? And if not, then what?
 
 [01:17:39] Richard C. Hoagland:  
-All right, we have to divide the NASA's here. See, I have been accused by some people of being extreme. No. Yes. No. Now, but I have never said what Dr. McDaniel said that I just quoted. NASA is about to commit the most egregious crime against science in the history of science.
+All right, we have to divide the NASA's here. See, I have been accused by some people of being extreme.
+
+[01:17:47] Art Bell:  
+No.
+
+[01:17:47] Richard C. Hoagland:  
+Yes. No. Now, but I have never said what Dr. McDaniel said that I just quoted. NASA is about to commit the most egregious crime against science in the history of science.
 
 [01:17:58] Art Bell:  
 Well, that's what reminded me of the Planet of the-
@@ -1157,7 +1163,13 @@ They're right on symbolic schedule. Okay. He sends the computer command to have 
 Richard, they are. If this really has, if what you are describing now has been done, then they've got you. Forget it. These pictures are already sitting in buffers, waiting, and as you point out, they will simply issue an instruction to dump the buffers, and we'll get what they've already cooked up. If that happens, forget it. There's no guy at a console who's going to be able to save it.
 
 [02:12:11] Richard C. Hoagland:  
-Well, now where are they? Let's track through the process. We've got three opportunities in this month, right? Let's assume the pictures come down, and we look at them, and they don't show any of the things we expect if the intelligence hypothesis is correct. Yes. Maybe not the lawn furniture, but certainly an extraordinary, complicated geometry and high resolution. If we get the city, or we get the fort, or we get the D&M, or something like that. Right. And Carlotto is one of the people who's going to be looking with an eagle eye, right? And one of the things, one of the tests he's going to apply is this fractal imaging technique,
+Well, now where are they? Let's track through the process. We've got three opportunities in this month, right? Let's assume the pictures come down, and we look at them, and they don't show any of the things we expect if the intelligence hypothesis is correct.
+
+[02:12:24] Art Bell:  
+Yes.
+
+[02:12:24] Richard C. Hoagland:  
+Maybe not the lawn furniture, but certainly an extraordinary, complicated geometry and high resolution. If we get the city, or we get the fort, or we get the D&M, or something like that. Right. And Carlotto is one of the people who's going to be looking with an eagle eye, right? And one of the things, one of the tests he's going to apply is this fractal imaging technique,
 
 [02:12:44] Art Bell:  
 Right?

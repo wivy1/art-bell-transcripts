@@ -257,7 +257,13 @@ Ah, okie dokie.
 Thank you very much. Going to hell, going straight to hell, not passing go. Yes, indeed. No, I wouldn't go down. No, of course I wouldn't go down. And by the way, while we're on the subject of holes, I've got a new article here, if I can find it. Here it is. Local geologist finds deep hole. The mines closed in 1986. In 1990, three teens were found dead in the main corridor. Then nothing. We had been hoping for an opportunity to explore the old cavern for several years," said Dr. Glenn Quanstrom, professor of geology at Creekside Community College, wherever that is. But regional authorities were skittish, considering the history of the place. The history includes several sudden cave-ins and poison gas. That aside, last week Dr. Quanstrom received permission to explore the abandoned mine shafts, long a source of long local curiosity and legend. But no legend could compare with what Dr. Quanstrom's team found. There must, he said, be a bottom, but we just haven't found it yet. The team was unprepared for such a deep hole, but did lower two miles. I repeat, two miles of makeshift line down it. It would have taken more if we had it, said one of the diggers with the team. This is really exciting stuff. Dr. Quanstrom is not quite as vocal about it, but is obviously excited to explore further. So there you go, a two-mile deep hole, and they are going to continue. This is in Concord, California. They are going to continue to try and determine exactly how deep it is. It's a newspaper article, and so if you think these hole stories are bogus, you are wrong. They are absolutely real. East of the Rockies, you're on the air. Hello,
 
 [00:28:39] Caller 5 (Kansas Corn-servative):  
-Art Bell, my good friend. Yes, hello. Yeah, let me give the old Ron Brown treatment to this here radio.
+Art Bell, my good friend.
+
+[00:28:41] Art Bell:  
+Yes, hello.
+
+[00:28:41] Caller 5 (Kansas Corn-servative):  
+Yeah, let me give the old Ron Brown treatment to this here radio.
 
 [00:28:45] Art Bell:  
 All right, let's
@@ -293,7 +299,13 @@ If I'm sure you've listened to CNN a lot of times because I've heard you say so 
 Yes, on the CNN.
 
 [00:29:26] Caller 5 (Kansas Corn-servative):  
-Nobody can imitate his voice, but this is CNN. You know, just shakes the whole room. That's right. Wouldn't it be nice if you got that voice that this is UFO, just like.
+Nobody can imitate his voice, but this is CNN. You know, just shakes the whole room.
+
+[00:29:31] Art Bell:  
+That's right.
+
+[00:29:31] Caller 5 (Kansas Corn-servative):  
+Wouldn't it be nice if you got that voice that this is UFO, just like.
 
 [00:29:37] Art Bell:  
 Well, I've got my announcer. He's pretty good. He's pretty close.

@@ -20,10 +20,22 @@ First time caller. I'm calling from Edmonton, Alberta.
 Oh yes.
 
 [00:08:59] Caller 1:  
-Unfortunately, is this open line right now, I hope? Sure. Okay, because the station up here stopped carrying you.
+Unfortunately, is this open line right now, I hope?
+
+[00:09:01] Art Bell:  
+Sure.
+
+[00:09:02] Caller 1:  
+Okay, because the station up here stopped carrying you.
 
 [00:09:05] Art Bell:  
-CJ. Well, it used to be CJCA. Right. And they actually of all things turned in their license to the government.
+CJ. Well, it used to be CJCA.
+
+[00:09:08] Caller 1:  
+Right.
+
+[00:09:08] Art Bell:  
+And they actually of all things turned in their license to the government.
 
 [00:09:15] Caller 1:  
 Yeah, well, that's because they had this guy on who was always trashing them, so the government took the license away. But that's how things run up here, right?

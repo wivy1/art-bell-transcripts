@@ -89,7 +89,13 @@ That's correct.
 All right. So if they wanted to answer us, their signal back to us, assuming they could generate one, would not yet arrive for another 50 years?
 
 [00:10:43] Seth Shostak:  
-Also correct. Now take the case where they're only twenty five light years away. After all, there are stars that close. Sure. Okay. So they picked us up twenty five years ago, and they sent a message back, say, and we could be picking that up today. In fact, I think that was more or less the premise in Contact.
+Also correct. Now take the case where they're only twenty five light years away. After all, there are stars that close.
+
+[00:10:50] Art Bell:  
+Sure.
+
+[00:10:50] Seth Shostak:  
+Okay. So they picked us up twenty five years ago, and they sent a message back, say, and we could be picking that up today. In fact, I think that was more or less the premise in Contact.
 
 [00:11:01] Art Bell:  
 By the way, the premise that got you here was somebody sent me a fax saying that Wolf 359 or something or another, a very popular science fiction star, I understand, had sent you a signal that you had received that you had a hit at SETI, what is called a hit, and that was totally false, right?
@@ -380,7 +386,13 @@ Yeah.
 This relates to what's called bandwidth. In other words, how narrow an area can you look at? How when you point at a star system, say fifty light years out, or Alpha Centauri, when you point at that, which is close, how much are you hearing? You're hearing Alpha Centauri, and how much more?
 
 [00:29:00] Seth Shostak:  
-Well, you can look at it this way. I mean, it depends on you know which of these antennas you're using, of course. That's right. Where on the dial you're listening, because it also depends on the frequency and so forth. But typically, the system we're using now, for example, that that antenna is looking at a. It sort of has a target area, if you will, on the sky that's something like a quarter of the full moon, if you will. You can picture that. That's for the listeners. That's like taking a dime, having somebody hold a dime fifteen feet away from you, and see how much of the sky that that covers. Another way to look at it, it's sort of like looking at the sky through a cocktail straw. Well, now you can imagine if you're pointing that at a nearby star. Of course, you know you'd be sensitive to any signals coming from the star. But nobody expects ET to be on a star. Of course, it's a little toasty.
+Well, you can look at it this way. I mean, it depends on you know which of these antennas you're using, of course.
+
+[00:29:06] Art Bell:  
+That's right.
+
+[00:29:06] Seth Shostak:  
+Where on the dial you're listening, because it also depends on the frequency and so forth. But typically, the system we're using now, for example, that that antenna is looking at a. It sort of has a target area, if you will, on the sky that's something like a quarter of the full moon, if you will. You can picture that. That's for the listeners. That's like taking a dime, having somebody hold a dime fifteen feet away from you, and see how much of the sky that that covers. Another way to look at it, it's sort of like looking at the sky through a cocktail straw. Well, now you can imagine if you're pointing that at a nearby star. Of course, you know you'd be sensitive to any signals coming from the star. But nobody expects ET to be on a star. Of course, it's a little toasty.
 
 [00:29:47] Art Bell:  
 Let me try another approach. Quasars emit very powerful radio signals, right?

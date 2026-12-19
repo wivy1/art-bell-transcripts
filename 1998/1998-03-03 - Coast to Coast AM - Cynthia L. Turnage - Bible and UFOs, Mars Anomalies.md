@@ -2336,7 +2336,13 @@ Oh, there.
 Hello there. Where are you?
 
 [02:00:39] Caller 23 (Jeff):  
-This is Jeff calling from Minneapolis, Minnesota. Yes, sir. And I might have a simple explanation for the clouds? Could they not possibly be dust from meteor strikes or anything like that? Since there's
+This is Jeff calling from Minneapolis, Minnesota.
+
+[02:00:41] Art Bell:  
+Yes, sir.
+
+[02:00:42] Caller 23 (Jeff):  
+And I might have a simple explanation for the clouds? Could they not possibly be dust from meteor strikes or anything like that? Since there's
 
 [02:00:54] Cynthia L. Turnage:  
 Not that floats for a long time in the atmosphere.
@@ -2471,7 +2477,13 @@ You're welcome. I don't. I'm not even going to answer that because it has nothin
 Yeah, I don't even know why he asked that, frankly. But all right, he apparently he wanted to get on here and take shots at Hoagland. I get I think that was his mission. First-time caller line? You're on the air with Cynthia Turnage. Hello. Who are you calling, sir? I don't even think he hears out of it. I think it was a truck or something. Yeah, it was a truck. Wildcard line. You're on the air with Cynthia Turnage. Hi.
 
 [02:06:15] Caller 25 (Dan):  
-Hi, Arthur. It's Dan in Northern Virginia. Yes. It's a great program. It takes a Texan like her to do some groundbreaking work.
+Hi, Arthur. It's Dan in Northern Virginia.
+
+[02:06:18] Art Bell:  
+Yes.
+
+[02:06:19] Caller 25 (Dan):  
+It's a great program. It takes a Texan like her to do some groundbreaking work.
 
 [02:06:25] Art Bell:  
 Hi.

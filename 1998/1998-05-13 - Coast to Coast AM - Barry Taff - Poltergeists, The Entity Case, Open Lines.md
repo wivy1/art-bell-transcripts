@@ -968,7 +968,19 @@ That's a hard question to answer, Art, because the problem, the reason it's hard
 My guess, and that's all it is, because we'd have to do the study, and maybe we're going to. But my guess would be that Brookings would be every bit as true today as it was 30 years ago. I'd almost be willing to lay money on it.
 
 [01:46:08] Barry Taff:  
-I think it'd be more true today because when I've lectured about this subject matter over the last, let's say, 25 to 30 years, and I bring this up, especially around Christmas or Easter, the reaction is almost knee-jerk in response. It's fear, it's paranoia, and it's extreme. The irritability levels skyrocket. Anger and anxiety.
+I think it'd be more true today because when I've lectured about this subject matter over the last, let's say, 25 to 30 years, and I bring this up, especially around Christmas or Easter. 
+
+[01:46:17] Art Bell:  
+Yes.
+
+[01:46:18] Barry Taff:  
+The reaction is almost knee-jerk in response. It's fear, it's paranoia, and it's extreme. The irritability levels skyrocket.
+
+[01:46:28] Art Bell:  
+Anger.
+
+[01:46:28] Barry Taff:  
+And anxiety.
 
 [01:46:29] Art Bell:  
 A lot of anger.

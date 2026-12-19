@@ -1004,7 +1004,13 @@ So, if you would like to take the opportunity during the between now and the bot
 Yeah, that sounds like a good idea. I'll see if I can find it.
 
 [01:31:40] Art Bell:  
-All right, I'm going to put you on hold, Peter. Very good. All right. In the meantime, Kal, you're back on with Jim. Jim, you want to interject something here?
+All right, I'm going to put you on hold, Peter.
+
+[01:31:42] Peter Davenport:  
+Very good.
+
+[01:31:43] Art Bell:  
+All right. In the meantime, Kal, you're back on with Jim. Jim, you want to interject something here?
 
 [01:31:51] Jim Dilettoso:  
 Yeah, this is great. I wonder if I should order some popcorn.
@@ -1250,7 +1256,13 @@ Thank you. When I got that documentation, I was shocked and hurt to find out it'
 Well, you have made up stories earlier. Radio stations may be concerned about that.
 
 [01:41:49] Kal Korff:  
-Jim, please don't interrupt me. Okay. Okay. All right. So they write you back, and they essentially said that roughly that know they were going to put me on anyway, and then they started asking you questions about did you or didn't you have a PhD or claim that you had one from McGill University, etc., etc. I did, and as I noted, Jim, please don't interrupt. And as I noted, as far as I know, and maybe you have, but as far as I know, you didn't respond and didn't even supply proof about the issue of you know claiming you had a PhD from McGill when the truth is you didn't. We've been over that on other shows like MSNBC where you finally admitted only because I kept asking you that that statement wasn't true. And it's nothing personal, Jim, but here's the issue: I've made mistakes, but I have never gone around and said I have a PhD When I don't, and if anybody says that, it doesn't matter who they are. It hurts the credibility of the field of ufology.
+Jim, please don't interrupt me. Okay. Okay.
+
+[01:41:53] Art Bell:  
+All right.
+
+[01:41:53] Kal Korff:  
+So they write you back, and they essentially said that roughly that know they were going to put me on anyway, and then they started asking you questions about did you or didn't you have a PhD or claim that you had one from McGill University, etc., etc. I did, and as I noted, Jim, please don't interrupt. And as I noted, as far as I know, and maybe you have, but as far as I know, you didn't respond and didn't even supply proof about the issue of you know claiming you had a PhD from McGill when the truth is you didn't. We've been over that on other shows like MSNBC where you finally admitted only because I kept asking you that that statement wasn't true. And it's nothing personal, Jim, but here's the issue: I've made mistakes, but I have never gone around and said I have a PhD When I don't, and if anybody says that, it doesn't matter who they are. It hurts the credibility of the field of ufology.
 
 [01:42:52] Art Bell:  
 All right. In fact, your in fact your words, Kal. Let me read you your own words again from this same letter that you have told us you wrote. I care very much, you say, about the credibility of ufology. That's why, as an objective researcher, I call it as it is. Jim Dilettoso is a voting fraud and con artist. Case closed. His photo analyses are not scientific, and now they have been disproven yet again for the umpteenth time for nearly twenty years now. People are finally waking up to this fact. I am on other things, and it goes on from there. But clearly, clearly, you called him a fraud and a con artist. Are those your words?
@@ -1742,7 +1754,13 @@ Art.
 Call the wild card lines, area 702-727-1295.
 
 [02:11:28] Art Bell:  
-Hold it! Hold it! Hold it! Hold it! That I can't air. Okay, I'm sorry. That I'm not going to air.
+Hold it! Hold it! Hold it! Hold it! That I can't air.
+
+[02:11:32] Jim Dilettoso:  
+Okay, I'm sorry.
+
+[02:11:33] Art Bell:  
+That I'm not going to air.
 
 [02:11:34] Kal Korff:  
 Okay, Art Docc Hilford was with Jim Dilettoso years ago. His quote is something to this effect: "It's a lie." Well, fine, Jim, but he says you're a con artist, and the tape is out there. Who is nineteen years old? I didn't record the tape. I never knew who Hilford was. I heard a copy of the tape when he was on. I. What I think it was Erskine Show, if I remember in Phoenix, his radio show.
@@ -2234,7 +2252,13 @@ All right, one at a time. Go ahead.
 Okay, sure. Art, I realize that sometimes I'm very blunt and probably not for the best of the field of ufology, but you know I care very much about ufology. And you know, let's say that Jim really does know about photo analysis. I think for the good of the field, that the next time he gets a UFO video, regardless of who takes it, to keep the UFO field from being tarred and feathered with a track record of fake documents, phony PhD credentials, those analysis should be done by somebody who is above reproach. And don't even give them to me because we don't want the Meier guy saying, "Oh, that's just Kal Korff." And you know, you asked me earlier why I call him a con artist. You tell me, Art, or anybody, what adjective I should use.
 
 [02:38:09] Art Bell:  
-Kal, I think you proved it. Okay, you proved it. End of argument. But what I said to you, Kal, I think deserves a response. In other words, when they're your words, whether you're uttering them about me or Dilettoso or whoever, if they're your words, Kal, then you should know it to be personally true before you say it.
+Kal, I think you proved it.
+
+[02:38:11] Kal Korff:  
+Okay.
+
+[02:38:11] Art Bell:  
+You proved it. End of argument. But what I said to you, Kal, I think deserves a response. In other words, when they're your words, whether you're uttering them about me or Dilettoso or whoever, if they're your words, Kal, then you should know it to be personally true before you say it.
 
 [02:38:29] Kal Korff:  
 I agree with you. And in the incident with you and I, Art, I was wrong and my source was wrong. Now, bottom line is I'm responsible because if a source is incorrect and I pass on that information before I've done the due diligence, then you do it wrong.
@@ -2678,7 +2702,13 @@ Hi, Art. It's Cal in Oregon.
 Hello. How you doing?
 
 [03:09:39] Caller 8 (Cal):  
-Fine. It was tough. Mister Korff makes it the man that just was talking, I agree with. It's really sad because I always liked Mr. Dilettoso's delivery and his information. I didn't necessarily believe or disbelieve before tonight, but Mr. Korff, I find it fascinating that he can split hairs and tell you anything and everything about Dilettoso's information and books and life and all this. And he doesn't even know his own quotes. He doesn't even know his own books. He couldn't even give you the right page for the right picture that you were looking at. And then you know you said you asked him for photos to be you know put up on your website. And he immediately comes back right after you said that and says, "Oh, I'm sorry, I didn't get the invitation." Excuse me, this man's thought processes, I think, were very revealing tonight.
+Fine. It was tough. Mister Korff makes it the man that just was talking, I agree with. It's really sad because I always liked Mr. Dilettoso's delivery and his information. I didn't necessarily believe or disbelieve before tonight, but Mr. Korff, I find it fascinating that he can split hairs and tell you anything and everything about Dilettoso's information and books and life and all this. And he doesn't even know his own quotes. He doesn't even know his own books. He couldn't even give you the right page for the right picture that you were looking at. And then you know you said you asked him for photos to be you know put up on your website.
+
+[03:10:30] Art Bell:  
+Yes.
+
+[03:10:30] Caller 8 (Cal):  
+And he immediately comes back right after you said that and says, "Oh, I'm sorry, I didn't get the invitation." Excuse me, this man's thought processes, I think, were very revealing tonight.
 
 [03:10:43] Art Bell:  
 I thought the whole thing was revealing. Very. I mean, I as I listened and as the debate continued, I found myself swinging back and forth and back and forth. And then it's like toward the end, the last couple of hours, I thought Korff, despite the problems that you mentioned, and I agree with you on that, came up with a knockout punch.

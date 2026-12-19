@@ -2091,10 +2091,10 @@ Well, you know, a lot of this again goes back to energy medicine. Goes back to s
 Amazing stuff. Yeah. Okay, Mac on Skype. You're on the air.
 
 [02:11:58] Caller 11 (Mac):  
-Yes, I'm calling from Arkansas. But
+Yes, I'm calling from Arkansas.
 
-[02:12:01] Art Bell:  
-You're going to have to get really close to your computer because it sounds like you're in a hollow tunnel. So look for that little tiny hole in the computer where the mic is and get right up to it.
+[02:12:00] Art Bell:  
+Okay, but you're going to have to get really close to your computer because it sounds like you're in a hollow tunnel. So look for that little tiny hole in the computer where the mic is and get right up to it.
 
 [02:12:10] Caller 11 (Mac):  
 Is that better right there?
@@ -2130,7 +2130,7 @@ RLS is a real difficult problem to treat. It's very painful and it's very compli
 Well, all right. Somewhere in Wisconsin, I believe you're on the air.
 
 [02:14:06] Caller 12 (Riley):  
-Thank you, Art. My name is Riley. I'm calling from Oshkosh, Wisconsin.
+Thank you, Art. My name is Riley. I'm calling from Osceola, Wisconsin.
 
 [02:14:09] Art Bell:  
 Hey, Riley, you're gonna have to speak up, good and loud.
@@ -2184,7 +2184,7 @@ Okay. Well, the American Academy of Anti-Aging Medicine is the world's largest p
 Way to go, doctor! It's been a pleasure having you on the air.
 
 [02:18:23] Ronald Klatz:  
-So happy you're back.
+I'm so happy you're back.
 
 [02:18:25] Art Bell:  
 Thank you, and we will do it again, my friend.

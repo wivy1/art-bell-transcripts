@@ -1098,7 +1098,13 @@ I have had a fax of concern from his friend in Texas, but nothing directly from 
 Oh, geez.
 
 [02:17:40] Art Bell:  
-All right. Yeah. Scary stuff. All right, my friend. I wish I could tell you more, but that's it for now. When I get any news, it could come at any moment. I'll certainly let you know. First time caller line, you're on the air. Hi.
+All right.
+
+[02:17:43] Gordon-Michael Scallion:  
+Yeah, scary stuff.
+
+[02:17:46] Art Bell:  
+All right, my friend. I wish I could tell you more, but that's it for now. When I get any news, it could come at any moment. I'll certainly let you know. First time caller line, you're on the air. Hi.
 
 [02:17:58] Caller 8:  
 Hello. I have a couple of comments for you.

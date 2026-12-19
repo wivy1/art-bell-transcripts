@@ -791,7 +791,13 @@ That's right.
 So, I'm still not sure that I understand. You said, imagine nothing. I'll try. It's hard, but I imagine nothing, nothing, and then something-a unit of something-and then, then what? Well, from the kaboom.
 
 [01:54:53] Tom Van Flandern:  
-No, no boom. No boom. We just start with one unit of substance and develop all the properties we possibly can, which, with one unit of substance, mainly means we're impressed with the absence of properties.
+No, no boom.
+
+[01:54:55] Art Bell:  
+No boom.
+
+[01:54:57] Tom Van Flandern:  
+We just start with one unit of substance and develop all the properties we possibly can, which, with one unit of substance, mainly means we're impressed with the absence of properties.
 
 [01:55:13] Art Bell:  
 Okay.
@@ -1341,7 +1347,19 @@ Doctor, we are at the top of the hour. I have one more hour of program left, but
 I'm sorry to say that's true, although this has been a delight.
 
 [02:42:53] Art Bell:  
-It has been a delight, and I really, really thank you for coming on tonight. Was in such short notice, I really appreciate it. Is when next time I have you on, I want to know why planets are round. Okay, all right. So we'll hold that question, Doctor. Thank you, thank you, and good night. That's Doctor Tom Van Flandern. I'm Art Bell, and this is Coast to Coast AM.
+It has been a delight, and I really, really thank you for coming on tonight. Was in such short notice, I really appreciate it. Is when next time I have you on, I want to know why planets are round.
+
+[02:43:06] Tom Van Flandern:  
+Okay.
+
+[02:43:07] Art Bell:  
+All right. So we'll hold that question, Doctor. Thank you. 
+
+[02:43:10] Tom Van Flandern:  
+Thank you.
+
+[02:43:11] Art Bell:  
+And good night. That's Doctor Tom Van Flandern. I'm Art Bell, and this is Coast to Coast AM.
 
 [02:44:23] Art Bell:  
 Morning, everybody. I'm actually thinking of going to Africa later this year, maybe into Kenya. You ever get that feeling, a place you want to go?

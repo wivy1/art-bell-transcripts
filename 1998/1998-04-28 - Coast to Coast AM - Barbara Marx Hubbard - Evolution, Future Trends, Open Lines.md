@@ -110,7 +110,13 @@ Well, there are a lot of theoretical physicists who agree with you. One of them 
 Yes,
 
 [00:09:33] Art Bell:  
-He would consider us now a Type Zero civilization, right? One that burns fossil fuels and is forced to use the finite resources of Earth.
+He would consider us now a Type Zero civilization. 
+
+[00:09:36] Barbara Marx Hubbard:  
+Right.
+
+[00:09:36] Art Bell:  
+One that burns fossil fuels and is forced to use the finite resources of Earth.
 
 [00:09:42] Barbara Marx Hubbard:  
 Yes,
@@ -422,7 +428,13 @@ By choice.
 By choice.
 
 [00:40:15] Art Bell:  
-But the only time that people get to that point is when they become economically well off and wish to begin to protect that wealth. And as I said to you earlier, we've got. It's one thing to discuss this country, which is already more or less made it economically, right? And another thing to discuss: the third world, where they want what we have, and they're still having babies at a rate that would scare you to death.
+But the only time that people get to that point is when they become economically well off and wish to begin to protect that wealth. And as I said to you earlier, we've got. It's one thing to discuss this country, which is already more or less made it economically. 
+
+[00:40:33] Barbara Marx Hubbard:  
+Right.
+
+[00:40:34] Art Bell:  
+And another thing to discuss: the third world, where they want what we have, and they're still having babies at a rate that would scare you to death.
 
 [00:40:40] Barbara Marx Hubbard:  
 I know, I know. So what? What we have to understand and learn is how to have the proper development in the third world. Now, you may be very much aware of new ways of doing this. For example, the microcredit loans, the loans to the very poor that got started in Bangladesh in the Grameen Bank.

@@ -881,7 +881,13 @@ Fear or love.
 Yeah, exactly. And I love what you've been saying, Lori, because you're right on. And I know people do need to know where to go for help, and that's the kind of thing I can offer: is how to get this information.
 
 [01:24:29] Art Bell:  
-All right. Well, we sure appreciate the call, ma'am. Thank you. And again, I kind of marvel at my own reaction to all of this. I really marvel at it. I'm not afraid of it. I think I even believe it's inevitable, Lori, and I'm not afraid of it. I'm just not afraid of it. I'm not, even though I pretty firmly believe it's on the way, it's going to happen and happen where I am. I'm not even interested in picking up sticks and going away to a safe place. How do you figure?
+All right. Well, we sure appreciate the call, ma'am.
+
+[01:24:31] Caller 3:  
+Thank you.
+
+[01:24:31] Art Bell:  
+And again, I kind of marvel at my own reaction to all of this. I really marvel at it. I'm not afraid of it. I think I even believe it's inevitable, Lori, and I'm not afraid of it. I'm just not afraid of it. I'm not, even though I pretty firmly believe it's on the way, it's going to happen and happen where I am. I'm not even interested in picking up sticks and going away to a safe place. How do you figure?
 
 [01:25:04] Lori Toye:  
 I think you're the exception to the rule. Most people that I know who call us, they want to know where a safe place is, and but that's not really our purpose. I would say we're more here to say, hey, safety begins within the heart, and you know, you're an example of that. Art, you feel safe. It doesn't. You don't. You know, you're not really upset that these changes happening. Instead, you accept it, and you know you just keep on moving on to make the world a better place.
