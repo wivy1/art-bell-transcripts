@@ -13,7 +13,10 @@ The following story from Dover, Delaware. Several flesh-eating pet lizards. Now,
 Hey, incidentally, if you've checked out my webcam photo, I have my favorite little FBI T-shirt on. It says FBI Sniper Unit, and you can see that on the webcam photo, but you can never read what's below it. And my wife points out, I should pass that on. It says FBI Sniper Unit, big letters, and down below, lower letters that you can't see on the webcam, it says, "You can run, you can run, but why die tired?"
 
 [00:27:19] Art Bell:  
-All right, look, I'm going to be looking for interdimensional beings tonight. I'm going to be looking for your talking pets. Tonight, I'm going to be looking for levitators or people who claim they can levitate and are willing to explain how they do it. And I am going to be offering you- oh, and vanishings. We're looking for any stories of plucked from life vanishings. And then, of course, if you could perform one miracle, but one miracle, what would it be? Other than that, open lines. Any of those lines are free for any of those responses. And so we begin. Wildcard line, you're on the air. Hello.
+All right, look, I'm going to be looking for interdimensional beings tonight. I'm going to be looking for your talking pets. Tonight, I'm going to be looking for levitators or people who claim they can levitate and are willing to explain how they do it. And I am going to be offering you- oh, and vanishings. We're looking for any stories of plucked from life vanishings. And then, of course, if you could perform one miracle, but one miracle, what would it be? Other than that, open lines. Any of those lines are free for any of those responses. And so we begin.
+
+[00:28:21] Art Bell:  
+Wildcard line, you're on the air. Hello.
 
 [00:28:23] Caller 1 (Dean):  
 Yes, sir. This is Dean calling from Tampa, Florida.
@@ -151,7 +154,10 @@ There you go. Oh, I'll be damned.
 She gets closer than that, but that's good enough for tonight. I thank you so much for the opportunity.
 
 [00:33:15] Art Bell:  
-Yo, you're very welcome. Thank you. Stogie finally coughed up something. I don't know if it wasn't exactly hi, but it was. It did sound like an attempt to make a human sound, didn't it? I wonder if Stogie gives out a good, clear hi at other times. That's cool. That's really neat. Now I don't know why animals would do that. Why they would actually learn a human word, but apparently they can. To hear a dog speak is pretty weird stuff. We'll see what happens by the time the night is over. West of the Rockies, you are on the air. Hello.
+Yo, you're very welcome. Thank you. Stogie finally coughed up something. I don't know if it wasn't exactly hi, but it was. It did sound like an attempt to make a human sound, didn't it? I wonder if Stogie gives out a good, clear hi at other times. That's cool. That's really neat. Now I don't know why animals would do that. Why they would actually learn a human word, but apparently they can. To hear a dog speak is pretty weird stuff. We'll see what happens by the time the night is over.
+
+[00:33:48] Art Bell:  
+West of the Rockies, you are on the air. Hello.
 
 [00:33:50] Caller 3 (Tom):  
 Hi, Art. This is Seeing the Other Side, Tom in Mesa, Arizona, 550 KFYI.
@@ -217,7 +223,10 @@ And that would be.
 Shadows with no substance in the shape of men.
 
 [00:35:39] Art Bell:  
-Ah, you're right. Ah, thank you. Shadow people, of course. What a topic that is, shadow people. It never stops. Ever since we began, I've been getting a steady flow of information on shadow people. It has never stopped. I've had thousands and thousands of emails on the subject. Interesting times, to be sure. First time caller line, you are on the air. Hello. Hello.
+Ah, you're right. Ah, thank you. Shadow people, of course. What a topic that is, shadow people. It never stops. Ever since we began, I've been getting a steady flow of information on shadow people. It has never stopped. I've had thousands and thousands of emails on the subject. Interesting times, to be sure.
+
+[00:36:06] Art Bell:  
+First time caller line, you are on the air. Hello. Hello.
 
 [00:36:11] Caller 4:  
 Yes. Yes. Yes. First, I have to prod him with my electromagnetic stun gun, prodicator here to get him to talk a little bit here. There we go. We got a little electricity there. Okay, now can you talk to Art Max? Can you talk to him? What was that talking?
@@ -331,7 +340,10 @@ Yes.
 And I noticed this reoccurring tattoo on the inner thigh or the lower stomach.
 
 [00:41:52] Art Bell:  
-The daughters of Phaedra. Well, Phaedra was a very unlucky Greek goddess, you know. That's what Lee Hazlewood told us the other night, and one of his granddaughters is named Phaedra. It is. There's something fascinating about the name Phaedra. It is a really unique name, and I wonder how our discussion of this now is going to affect the number of people. Is there any way you can find out nine months or a year from now after playing this bumper music and talking about the name Phaedra? Is there any way nine months from now to look at birth records across the U.S. and find out how many Phaedras there suddenly are? Does anybody know if that can be done with computers? You ought to be able to do just about anything. First-time caller line, you are on the air. Hello.
+The daughters of Phaedra. Well, Phaedra was a very unlucky Greek goddess, you know. That's what Lee Hazlewood told us the other night, and one of his granddaughters is named Phaedra. It is. There's something fascinating about the name Phaedra. It is a really unique name, and I wonder how our discussion of this now is going to affect the number of people. Is there any way you can find out nine months or a year from now after playing this bumper music and talking about the name Phaedra? Is there any way nine months from now to look at birth records across the U.S. and find out how many Phaedras there suddenly are? Does anybody know if that can be done with computers? You ought to be able to do just about anything.
+
+[00:42:43] Art Bell:  
+First-time caller line, you are on the air. Hello.
 
 [00:42:45] Caller 7 (Lloyd):  
 Hi, Art.
@@ -475,7 +487,10 @@ Yes.
 Personally, what do you think is going to happen? That something has to happen with all of this predictions coming up. What do you personally think?
 
 [00:51:52] Art Bell:  
-All right, all right. What do I really think? What I don't know, I don't know any more than the day that I wrote the day, the weeks and months. I wrote The Quickening. I understood when I wrote that book that things were changing exponentially, changing at a very rapid pace, and that all of this was headed somewhere. But you see, I'm a talk show host. I am not a psychic. I am not a remote viewer, and I am not a guru of any sort. I interview people of that sort. So, what do I think is going to happen? I don't know. I, when I wrote the book, The Quickening, I simply had a profound inner sense that we were racing toward some event, some massive, incredible event. That was kind of the point, the whole point of the book, and it documented the changes going on in every aspect of society that pointed to that. Now, that's as far as I can go. Otherwise, I don't see things in dreams. I don't consult a crystal ball, even though I do have one, by the way. I have a crystal ball. I don't consult it and make predictions myself. So, that's the best I can do in answering you, sir. I have not developed an absolute belief about anything, but something's coming. Wildcard line, you're on the air. Hello.
+All right, all right. What do I really think? What I don't know, I don't know any more than the day that I wrote the day, the weeks and months. I wrote The Quickening. I understood when I wrote that book that things were changing exponentially, changing at a very rapid pace, and that all of this was headed somewhere. But you see, I'm a talk show host. I am not a psychic. I am not a remote viewer, and I am not a guru of any sort. I interview people of that sort. So, what do I think is going to happen? I don't know. I, when I wrote the book, The Quickening, I simply had a profound inner sense that we were racing toward some event, some massive, incredible event. That was kind of the point, the whole point of the book, and it documented the changes going on in every aspect of society that pointed to that. Now, that's as far as I can go. Otherwise, I don't see things in dreams. I don't consult a crystal ball, even though I do have one, by the way. I have a crystal ball. I don't consult it and make predictions myself. So, that's the best I can do in answering you, sir. I have not developed an absolute belief about anything, but something's coming.
+
+[00:53:22] Art Bell:  
+Wildcard line, you're on the air. Hello.
 
 [00:53:26] Caller 10 (Rick):  
 Hi, Rick in Toronto, Mojo 640 and CKTB 610.
@@ -679,7 +694,10 @@ And to this very day, as far as you know, still gone.
 And the record, you know, the bureaucracy shows that the car was abandoned, and he went to a gas station and apparently changed his stated intention.
 
 [01:01:54] Art Bell:  
-I can't tell you how I appreciate your call, but that is exactly what I'm talking about. It has happened more than you know. People in this world, in the middle of their everyday lives, are apparently just plucked from life, pulled instantly from life, as in a total disappearing act. It has happened more than once. Let me remind you of some of the things that I would like you to call about tonight. Perform one miracle, and one lady got carried away, and she put a whole lot of miracles in there, but it did add up to chaos. She was right. Well, anyway, just one miracle. What would it be? We would like a line dedicated. These are all lines, really, to vanishings, and you just heard a story of a vanishing. To people who claim they can levitate off the ground, actually lift themselves. That's the wrong word. Not lift nor jump, but actually float above the ground. And we would like you to explain how you do it. Somebody who can get their pet to talk. That was a funny call. You know the guy was putting us on, but it was funny. But if your pet can talk, I'm not going to get over that one for a while. And then, of course, interdimensional beings. Any of you claiming to be interdimensional beings? On my first time caller line, you are on the air. Hello.
+I can't tell you how I appreciate your call, but that is exactly what I'm talking about. It has happened more than you know. People in this world, in the middle of their everyday lives, are apparently just plucked from life, pulled instantly from life, as in a total disappearing act. It has happened more than once. Let me remind you of some of the things that I would like you to call about tonight. Perform one miracle, and one lady got carried away, and she put a whole lot of miracles in there, but it did add up to chaos. She was right. Well, anyway, just one miracle. What would it be? We would like a line dedicated. These are all lines, really, to vanishings, and you just heard a story of a vanishing. To people who claim they can levitate off the ground, actually lift themselves. That's the wrong word. Not lift nor jump, but actually float above the ground. And we would like you to explain how you do it. Somebody who can get their pet to talk. That was a funny call. You know the guy was putting us on, but it was funny. But if your pet can talk, I'm not going to get over that one for a while. And then, of course, interdimensional beings. Any of you claiming to be interdimensional beings?
+
+[01:03:28] Art Bell:  
+On my first time caller line, you are on the air. Hello.
 
 [01:03:31] Caller 13:  
 Hi, Art. You're asking about miracles.
@@ -712,7 +730,7 @@ I was thinking about how can people complain about the economy and deficits, yet
 Well, we're consumers. What can I say? You know, we consume, we buy, we like stuff.
 
 [01:05:36] Caller 14:  
-Wouldn't we be better off if we tried to export more than we import?
+But we'd be better off if we tried to export more than we import?
 
 [01:05:41] Art Bell:  
 Oh, absolutely.
@@ -757,7 +775,7 @@ But they just disappeared.
 Yeah, and before that though, he saw a UFO. Oh well. The light enveloped his car. You know, I couldn't hear his radio. That's you know, couldn't remember a thing afterwards. He was heading through my town to you know meet some of his friends.
 
 [01:11:53] Art Bell:  
-Well, I don't know what to say about that. That's pretty weird. I'd love to see an account of that in a newspaper something, you don't have anything, do you?
+Well, I don't know what to say about that. That's pretty weird. I'd love to see an account of that in a newspaper or something. You don't have anything, do you?
 
 [01:12:02] Caller 15:  
 I have a website.
@@ -949,7 +967,7 @@ No, hold it. People look like they were what?
 Stilted, you know, like Twilight Zone. You know what I mean? There were some cars. There was some dust. You know, like following us. We on this dirt road, but when we left there, nobody said goodbye. And my cousin said, "I really want to get out of here." She said, "This is just too weird for me." There were about five people around, three or four calls. I want to go back and see if that place is really there. I'm kind of scared too, though.
 
 [01:20:09] Art Bell:  
-All right, all right. Thank you very much for the call. And there are some pretty strange places out here in the American desert. There really are some pretty strange things that happened out here in the very, very remote desert. And a lot of people have always said, "Well, how come this stuff always happens out there, where there's absolutely nobody?" And well, just because it does. And there is an area between Los Angeles and Las Vegas that you pass through called Baker, California, and there is a strange sort of-I call it the triangle. I just pick that name, you know, the Baker triangles. People would understand what I mean. But within a certain range of Baker, in almost any direction, some pretty strange things have happened. I mean, really strange. Wildcard line, you're on the air. Hello.
+All right, all right. Thank you very much for the call. And there are some pretty strange places out here in the American desert. There really are some pretty strange things that happened out here in the very, very remote desert. And a lot of people have always said, "Well, how come this stuff always happens out there, where there's absolutely nobody?" And well, just because it does. And there is an area between Los Angeles and Las Vegas that you pass through called Baker, California, and there is a strange sort of-I call it the triangle. I just pick that name, you know, the Baker Triangle, so people would understand what I mean. But within a certain range of Baker, in almost any direction, some pretty strange things have happened. I mean, really strange. Wildcard line, you're on the air. Hello.
 
 [01:21:01] Caller 19:  
 Hello, Art. You were talking about miracles.
@@ -1162,7 +1180,7 @@ Yeah, that's right. But I mean, you know, in the name of the concert stadiums, t
 Well, keep writing to him. In fact, the person you really ought to write to is Ted Turner. I mean, you sound like another Ted Turner. Ted has done a lot of that stuff. Themes, definitely. Done a lot of good works. I don't know that he's built any. Has he built a theme park? I'm not sure whether he's done that or not. I don't think so. But it's something he would do. Trying to think of a good name for it right now. The Ted Turner theme park. What would you call it? I'm Art Bell, and this is Coast to Coast AM. Friday night, Saturday morning, folks. Great night, love it. Open lines all night long. Anything you want to talk about is fair game.
 
 [01:31:36] Art Bell:  
-Good morning, everybody. Open lines, Friday night, Saturday morning style. We are discussing a whole variety of things. We're discussing interdimensional beings, or looking for them, if that would be you. We are listening for pets that can talk. My, what an episode we've had there! Levitators-anybody able to levitate off the ground? We are talking about vanishings. That's particularly interesting. And then, of course, the miracle question: if you could perform one, but one miracle, what would that be? And after you've thought it over very carefully, would it really be a miracle, or would it be curse.
+Good morning, everybody. Open lines, Friday night, Saturday morning style. We are discussing a whole variety of things. We're discussing interdimensional beings, or looking for them, if that would be you. We are listening for pets that can talk. My, what an episode we've had there! Levitators-anybody able to levitate off the ground? We are talking about vanishings. That's particularly interesting. And then, of course, the miracle question: if you could perform one, but one miracle, what would that be? And after you've thought it over very carefully, would it really be a miracle, or would it be a curse?
 
 [01:33:15] Art Bell:  
 All right. Once again, back to the lines. First time caller line. You're on the air.
@@ -1765,7 +1783,10 @@ Because if our society were to change,
 Yeah,
 
 [02:03:27] Art Bell:  
-And believe me, deliveries and goods and items and things you need for living would be at they would be at an all time premium, and the people who would bring those, have a good day. Okay. Take care. Don't wish for disaster, but that would be the very first. They would rise to heroic levels, indeed. Truck drivers are generally pretty cool people, you know. I've got an RV, and we get the RV on the road from time to time, and you get to talk to truckers on CB, and they are the nicest people. And a lot of them, of course, have heard me because they're just out driving late at night, and that's what I like-late night driving, nothing like it. East of the Rockies, you're on the air.
+And believe me, deliveries and goods and items and things you need for living would be at they would be at an all time premium, and the people who would bring those, have a good day. Okay. Take care. Don't wish for disaster, but that would be the very first. They would rise to heroic levels, indeed. Truck drivers are generally pretty cool people, you know. I've got an RV, and we get the RV on the road from time to time, and you get to talk to truckers on CB, and they are the nicest people. And a lot of them, of course, have heard me because they're just out driving late at night, and that's what I like-late night driving, nothing like it.
+
+[02:04:10] Art Bell:  
+East of the Rockies, you're on the air.
 
 [02:04:12] Caller 33 (Dennis):  
 Hi. Hello. Hello. This is Dennis from Houston.
@@ -1981,7 +2002,10 @@ Should be good. Yes.
 Yeah. Okay. You take care.
 
 [02:10:44] Art Bell:  
-All right. Take care. All the way from Korea. I wonder if that could be done. If you could actually monitor the fast blasts as I do, some pretty strange stuff comes over there. I'll tell you. Some pretty strange stuff. That's one of those things where I'm not sure it would be good for the public to have access. It's like the U.S. government, right? But it might be fun. It is pretty wild. I mean, it's like one of those things where anything goes, and I get everything fast blasted. You just would not believe. Maybe you would. First time caller line, you're on the air. Hello.
+All right. Take care. All the way from Korea. I wonder if that could be done. If you could actually monitor the fast blasts as I do, some pretty strange stuff comes over there. I'll tell you. Some pretty strange stuff. That's one of those things where I'm not sure it would be good for the public to have access. It's like the U.S. government, right? But it might be fun. It is pretty wild. I mean, it's like one of those things where anything goes, and I get everything fast blasted. You just would not believe. Maybe you would.
+
+[02:11:21] Art Bell:  
+First time caller line, you're on the air. Hello.
 
 [02:11:23] Caller 36 (AJ):  
 Hello. Hello. Hi, this is AJ from Indianapolis.
