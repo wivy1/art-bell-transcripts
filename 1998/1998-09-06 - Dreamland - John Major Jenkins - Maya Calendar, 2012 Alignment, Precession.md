@@ -62,16 +62,16 @@ I live near Death Valley. You bet I see it from one side of the sky to the other
 And this is an important question: How did the Maya know where the galactic center is? You know, we tend to think that that discovery took the advent of radio telescopes in the 1920s.
 
 [00:11:33] Art Bell:  
-Is my impression?
+That's my impression.
 
 [00:11:35] John Major Jenkins:  
-Yeah, but if you think about it, if you're actually out there, our Milky Way is spiral shaped and it's saucer shaped. You've probably seen absolute Hubble telescope images of galaxies, and they have this bulge in the center. They almost look like a flying saucer kind of image.
+Yeah, but if you think about it, if you're actually out there, our Milky Way is spiral shaped and it's saucer shaped. You've probably seen Hubble telescope images of galaxies, and they have this bulge in the center. They almost look like a flying saucer kind of image.
 
 [00:11:52] Art Bell:  
 Exactly.
 
 [00:11:53] John Major Jenkins:  
-Well, there is a part of the Milky Way. It's in the region of Sagittarius that is very bright and very and this is the nuclear cauldron of the galactic center, and it's visible simply with the naked eye. Now the Maya would have been looking at the Milky Way, and in their mythology, they thought of the Milky Way as the Great Mother. So that bulging white part of the Milky Way that houses the galactic center, they thought of that as the womb of the cosmic mother, of the cosmic mother, which of course is intuitively a correct interpretation of that place in the sky. It is the creation place. It is the center and heart of our galaxy, and everything in our galaxy, including us, has come from that.
+Well, there is a part of the Milky Way. It's in the region of Sagittarius that is very bright and very wide. And this is the nuclear cauldron of the galactic center, and it's visible simply with the naked eye. Now the Maya would have been looking at the Milky Way, and in their mythology, they thought of the Milky Way as the Great Mother. So that bulging white part of the Milky Way that houses the galactic center, they thought of that as the womb of the cosmic mother, of the cosmic mother, which of course is intuitively a correct interpretation of that place in the sky. It is the creation place. It is the center and heart of our galaxy, and everything in our galaxy, including us, has come from that.
 
 [00:12:40] Art Bell:  
 But how, in order to make an observation about where they were in the galaxy, they would have had to observe a cycle for how long?
