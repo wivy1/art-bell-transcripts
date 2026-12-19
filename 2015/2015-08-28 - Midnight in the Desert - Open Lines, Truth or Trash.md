@@ -2232,7 +2232,7 @@ How you doing?
 Good. Do you have a story?
 
 [01:17:39] Caller 35 (Mike):  
-Yeah, my story is about my cat.
+Yeah. Yeah, my story is about my cat.
 
 [01:17:43] Art Bell:  
 Okay.
@@ -2358,7 +2358,7 @@ All right. Happened about 15, 20 years ago. I was staying with a friend in anoth
 Yeah.
 
 [01:21:42] Caller 4 (Kaal):  
-And then I got so angry. And I turned around to everyone and said, "Come on, how can it be? I walked 30 minutes to get here.
+And then I got so angry. And I turned around to everyone. I said, "Come on, how can it be? I walked 30 minutes to get here.
 
 [01:21:53] Art Bell:  
 Yes.
@@ -2439,7 +2439,7 @@ I saw it on TV. All right. Sorry, buddy. They think that's absolute trash. All f
 I'm going to tell you that this is definitely true. There was a power box next.
 
 [01:23:44] Art Bell:  
-Okay, that's all I need. Thank you. It's definitely true, huh? So the jury got it all wrong. You know what though? I'm with the jury. This is somebody named N.B. I believe. Hello. Is NB correct? Maybe not. Wait a minute, somebody's on hold here. The Skype is messing with me. NB, hello. Going once. Going twice. Go on. Let's start fresh and try with. My goodness. A N K H. Is that right?
+Okay, that's all I need. Thank you. It's definitely true, huh? So the jury got it all wrong. You know what though? I'm with the jury. This is somebody named N.B. I believe. Hello. Is NB correct? Maybe not. Wait a minute, somebody's on hold here. This Skype is messing with me. NB, hello. Going once. Going twice. Go on. Let's start fresh and try with. My goodness. A N K H. Is that right?
 
 [01:24:23] Caller 36 (Ankh):  
 Yeah, that's good enough, Art.
@@ -3507,7 +3507,7 @@ Okay.
 He's crafted it so well, and he's got you to buy in on it, kind of on a personal level. Yeah, you're right. You might know, and everything. I'm going to say, I'm going to say trash.
 
 [02:01:44] Art Bell:  
-Okay. All right. You said it, Ed.
+Okay. All right. You've said it. Ed?
 
 [02:01:47] Caller 24 (Ed):  
 I'm going to say trash as well, because I would have been like, sure, I can build you anything you want. Here's my price.
