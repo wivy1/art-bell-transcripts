@@ -905,7 +905,13 @@ Right.
 That was done with nuclear weapons, and it just totally destroyed everybody in that Sumerian region. You know, a lot of the people were killed, and the ones that escaped had to go off into other countries. And
 
 [00:46:57] Art Bell:  
-All right, Cynthia. A lot of people who are listening to you will say the aliens that you're talking about are actually angels. That when they mix with human beings and there is offspring, they are nephilim.
+All right, Cynthia. A lot of people who are listening to you will say the aliens that you're talking about are actually angels.
+
+[00:47:06] Cynthia L. Turnage:  
+That's right, they are.
+
+[00:47:08] Art Bell:  
+And that when they mix with human beings and there is offspring, they are nephilim.
 
 [00:47:14] Cynthia L. Turnage:  
 Well, okay, that's a good point, and I brought that out in my book. As a matter of fact, this is really really good. The word Nephilim, there's two ways to write that. If you write it and you separate Neph and a leem by using a Hebrew character yod, that indicates that that person is a hybrid, that they are born between the daughters of men, talked about in Genesis six one through four, and one of the Nephilim, one of those who came down from heaven, because that's what that word means. It means those who came down from heaven. And I find that rather intriguing. And when you write the name of Jesus Christ in Hebrew, his name was Yeshua. Right. It actually has one of those yods separating the Y from the Shua.
