@@ -449,7 +449,7 @@ Well, who's to say it's subjective? Who is to say?
 Well, me. You said everything is.
 
 [01:02:18] Fred Alan Wolf:  
-Suppose you woke up in that world and you thought you were dreaming it, and then it just lasted longer and longer. Well, you think, well, maybe this is the real world.
+Suppose you woke up in that world and you thought you were dreaming it, and then it just lasted longer and longer and longer and longer and longer. Well, you think, well, maybe this is the real world.
 
 [01:02:28] Art Bell:  
 Exactly. So we have moved now from staying with the Hollywood analogies. We've moved from Contact to Somewhere in Time.
@@ -925,7 +925,7 @@ Yeah, I would say so. This was a time that, you know, it's a difficult time in m
 Sure.
 
 [01:36:22] Fred Alan Wolf:  
-It was a tough time. It was tough for everybody. I can't say I'm exactly proud of the way I do things then. I was you know headstrong and young and eager to explore the world and probably got married much too young for my age. It was like 23 and started having children by the time I was 25. I mean it was just more than I could bear and so.
+It was a tough time. It was tough for everybody. I can't say I'm exactly proud of the way I did things then. I was you know headstrong and young and eager to explore the world and probably got married much too young for my age. I was like 23 and started having children by the time I was 25. I mean it was just more than I could bear and so.
 
 [01:36:45] Art Bell:  
 But had you not made the move, you'd probably be a tenured, pot bellied, fat, dumb, and happy.

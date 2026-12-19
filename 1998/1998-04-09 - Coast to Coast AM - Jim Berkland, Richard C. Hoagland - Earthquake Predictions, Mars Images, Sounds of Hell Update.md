@@ -557,7 +557,7 @@ That were like fingerprints.
 We've all seen them, and if you haven't, on my website we've got that raw image. You can see them. They're streaks. Yes.
 
 [00:45:39] Richard C. Hoagland:  
-Well, what he did was follow my recommendation, and he went back in his website, which is also linked in the healing frequencies section of Enterprise.
+Well, what he did was follow my recommendation, and he went back in Malin's own files on his website, which is also linked in the healing frequencies section of Enterprise.
 
 [00:45:50] Art Bell:  
 Yes,
@@ -1592,7 +1592,7 @@ Ah, it really is gratifying. All right, it's Jim Berkland, just in Glen Ellen. T
 And I am back to where I was raised in the Valley of the Moon. So I have returned to my roots, and I really feel completed.
 
 [01:54:29] Art Bell:  
-That's good to hear, Jim. Ah, that's good to hear. I don't know that there really is anything more in life than achieving what you wanted to achieve. I really thank you. Particularly, by the way, folks, he did this on very, very short notice tonight. He sent me a fax, and I went with Mars and earthquakes and all the rest of it. Jim, thank you so much.
+That's good to hear, Jim. Ah, that's good to hear. I don't know that there really is anything more in life than achieving what you wanted to achieve. I really thank you. Particularly, by the way, folks, he did this on very, very short notice tonight. He sent me a fax, and I said, "Wow." And away we went with Mars and earthquakes and all the rest of it. Jim, thank you so much.
 
 [01:54:50] Jim Berkland:  
 It's always a pleasure, Art.

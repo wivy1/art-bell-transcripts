@@ -71,7 +71,7 @@ Hey, I'm really glad to hear that.
 It was something else, you know.
 
 [00:13:34] Art Bell:  
-And between that, ABC doing a story on head transplants.
+And between that, between that and ABC doing a story on head transplants.
 
 [00:13:38] Caller 1 (Ken):  
 Yeah.

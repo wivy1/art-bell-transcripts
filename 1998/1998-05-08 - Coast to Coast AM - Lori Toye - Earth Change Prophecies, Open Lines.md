@@ -893,7 +893,13 @@ All right. Well, we sure appreciate the call, ma'am.
 Thank you.
 
 [01:24:31] Art Bell:  
-And again, I kind of marvel at my own reaction to all of this. I really marvel at it. I'm not afraid of it. I think I even believe it's inevitable, Lori, and I'm not afraid of it. I'm just not afraid of it. I'm not, even though I pretty firmly believe it's on the way, it's going to happen and happen where I am. I'm not even interested in picking up sticks and going away to a safe place. How do you figure?
+And again, I kind of marvel at my own reaction to all of this. I really marvel at it. I'm not afraid of it. I think I even believe it's inevitable, Lori, and I'm not afraid of it.
+
+[01:24:46] Lori Toye:  
+It's part of a revolutionary process.
+
+[01:24:48] Art Bell:  
+I'm just not afraid of it. I'm not, even though I pretty firmly believe it's on the way, it's going to happen and happen where I am. I'm not even interested in picking up sticks and going away to a safe place. How do you figure?
 
 [01:25:04] Lori Toye:  
 I think you're the exception to the rule. Most people that I know who call us, they want to know where a safe place is, and but that's not really our purpose. I would say we're more here to say, hey, safety begins within the heart, and you know, you're an example of that. Art, you feel safe. It doesn't. You don't. You know, you're not really upset that these changes happening. Instead, you accept it, and you know you just keep on moving on to make the world a better place.
@@ -977,7 +983,7 @@ Right.
 It's going to be better than it ever was. But there's going to be a lot of people that will die. But if you're in the grace of God, you don't have to worry about that.
 
 [01:29:10] Art Bell:  
-Maybe that's why I'm not worried, and I don't know that I'm necessarily in.
+Maybe that's why I'm not worried, and I don't know that I'm necessarily in the kingdom of God.
 
 [01:29:14] Caller 4:  
 But you're okay with yourself and your conscience, and you're a good person for the most part, what are you fearing? Because no matter what happens, God's going to be with us.

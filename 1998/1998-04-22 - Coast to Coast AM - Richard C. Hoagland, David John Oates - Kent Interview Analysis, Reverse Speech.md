@@ -410,7 +410,7 @@ Well, yes, I, you know, once somebody has lied, I'm hesitant to believe anything
 Well, there were two things. He asked me to call him back, which I did, and he had split. So he abrogated the agreement that he would talk to me further because I wanted to go through in point by point some of these reversals to basically ask him what was on your mind when you were saying these things. Number two, he did not want me to do tonight we're doing now. He wanted me to tell you off the air that he had owned up, that he had confessed, that we had caught him.
 
 [00:35:22] Art Bell:  
-No, I don't do things off.
+No, I don't do things off the air.
 
 [00:35:23] Richard C. Hoagland:  
 He did not want me to do it on the air.
@@ -872,7 +872,7 @@ And you know he's given us a few unpleasant subtleties there as he's putting the
 That's an unusual reversal. Goodbye, you used him. Now I think this is internal dialogue. He's talking to himself. He either used you or used Richard or used someone else. But let's run it. Okay, yeah, very clear. Goodbye, you used him. Okay, and that is whoever him is. The whole trend is still there. This is a there is ulterior motive, hidden agenda. One of you, I'm very careful about what I document in reverse. There's a lot of reversals I do not document because they're not clear enough to play on the air. Hence, I would generally only get half a picture instead of a full picture, but I am confident that the half a picture I've got is at least accurate. And my whole approach to reversal analysis is to be cautious. And I teach my students in class. I'd rather document ten reversals that we can be absolutely sure of, and have at least that half of the picture.
 
 [01:00:23] Art Bell:  
-All right, David, hold it right there. At least enough to determine that you felt he wasn't telling the truth. From the High Desert, this is Coast to Coast AM. We'll be right
+All right, David, hold it right there. At least enough to determine that you felt he wasn't telling the truth. From the High Desert, this is Coast to Coast AM. We'll be right back.
 
 [01:01:13] Ross Mitchell (recording):  
 Fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499. 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast with Art Bell. Now here again is Art.
@@ -956,7 +956,7 @@ Now the reversal is-he talking about the bigwigs down there? The reversal actual
 Oh no no no! I heard it. No, I heard it. I heard it. They planned to kill him.
 
 [01:04:29] David John Oates:  
-Yeah, well, the actual him was actually quite pronounced when I found I just and I just stepped on it.
+Yeah, well, the actual hum was actually quite pronounced when I found it. I just cut the gain, and I just stepped on it.
 
 [01:04:35] Art Bell:  
 So can you turn up the gain, David?
