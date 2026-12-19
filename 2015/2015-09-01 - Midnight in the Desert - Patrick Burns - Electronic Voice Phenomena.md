@@ -869,7 +869,13 @@ I'm sorry. Either way, I guess. Okay. All right, onward we go. And listen to me,
 That's not my phone, by the way. I'm not stuck on an Android. I hold on to it. It's a glorified audio recorder.
 
 [01:14:41] Art Bell:  
-No, you said Android. You meant BlackBerry. Yes. So you actually have an Android as well.
+No, you said Android. You meant BlackBerry.
+
+[01:14:44] Patrick Burns:  
+Yes.
+
+[01:14:46] Art Bell:  
+So you actually have an Android as well?
 
 [01:14:49] Patrick Burns:  
 I do have an Android. Yes, I haven't used this phone as my phone in probably five or six years, but I hold on to it as a glorified audio recorder because of what I get on it.
@@ -906,6 +912,9 @@ And that is not the Ovilus. That's not- The Ovilus has a very monotone computer 
 
 [01:16:09] Patrick Burns (recording):  
 Please make your presence known to us.
+
+[01:16:12] Unknown Speaker 3 (recording):  
+Chuck. Chuck. Chuck.
 
 [01:16:16] Art Bell:  
 Oh boy, that one is really really really good and clear. I don't know if it means good, but clear anyway.

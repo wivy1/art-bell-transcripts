@@ -283,7 +283,7 @@ Well, the the interesting thing is I've talked to a number of doctors who've see
 All right, well, let's do that. I'm going to be speaking apparently with Mr. Santilli. Other than who photographed it, what else would you most like to ask Ray if you could ask him?
 
 [00:17:05] Kevin Randle:  
-What I would like to do, I think what's critical is we get a number of experts in there, and and you you spoke of one, a pathologist, to see if the procedures are proper for-
+What I would like to do, I think what's critical is we get a number of experts in there, and and you you spoke of one, a pathologist, to see if the procedures are proper for an autopsy.
 
 [00:17:15] Art Bell:  
 But I mean, any other questions for Ray Santilli?
@@ -316,7 +316,7 @@ Right, Kevin Randle, co-author of The Truth About the UFO Crash at Roswell. I'm 
 Talk is cheap, so get your money's worth. We're Talk 102.
 
 [00:18:36] Ross Mitchell (recording):  
-8255\. 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio.
+8255\. 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:18:53] Art Bell:  
 Certainly is Sunday evening, Dreamland underway. Ahead, Dr. James R. Lewis, who has written among other things, I understand, the Encyclopedia of Afterlife Beliefs and Phenomena, and I think that'll be well worth our exploration. It is, as you well know, one of my favorite subjects. Also, just to add to, and I think he'll probably have some comment on the larger picture here. A fax that just came in. Hi, Art. In the last 24 hours, there have been four, count 'em, small earthquakes centered about a mile north of Bellevue, Washington, Bellevue, of course, a Seattle suburb, directly across, east across Lake Washington. These are quakes in the 2.7 to 3.1 range. However, as you know, there has been some recent concern about geologic activity near Mount Rainier, so I thought I would note that for you.
@@ -632,13 +632,13 @@ All right. Ah, My mother's husband, my stepdad,
 Yeah,
 
 [00:43:34] Art Bell:  
-Marriage of 30 years, died within the week.
+Married for 30 years, died within the week.
 
 [00:43:38] James R. Lewis:  
 Yeah,
 
 [00:43:38] Art Bell:  
-Within this week. Perhaps she's listening right now. Yeah, and I'm going to fold this into a question about communicating. Is it possible, doctor, to communicate with those who have passed on?
+Within this week. In fact she's listening right now. Yeah, and I'm going to fold this into a question about communicating. Is it possible, doctor, to communicate with those who have passed on?
 
 [00:43:50] James R. Lewis:  
 Well, again, certainly worldwide, that has been a belief that has crossed all cultural boundaries, all boundaries of of area, all all boundaries of religion, and very frequently people report talking to the deceased immediately after they they're dead or shortly thereafter.
@@ -769,6 +769,7 @@ Fascinating, Doctor. Hold on just one moment. We'll be right back to you. My gue
 
 Back briefly to the subject of UFOs. Don't forget, we have the five most incredible still photographs of the alleged Roswell autopsy that you've ever seen. They're on our bulletin board. It's open 24 hours a day, up to 28 baud rate at the telephone numbers area code 702-727-1709. 702-727-1709. It is not the only source of information, though. UFO Facts is another. It is a it's a newsletter which is just absolutely packed with the kind of info all of you I know are looking for. Hard data on UFO sightings, encounters, abductions, everything that's going on as it goes on. Gleaning information from all around the country and the world, UFO Facts newsletter is put together by a staff of very professional journalists, and sent to you every month, so you know what's going on. The phone number, free to call, free phone number. Anyway, 1-800-830-9830.
 
+[00:55:01] Art Bell:  
 Back now to Doctor Lewis. Doctor Lewis, let me ask. We're moving through a lot of territory here before we get phone lines open. Thank you. Is there magic? Is there magic? Is there magic? As in, oh, voodoo. As in certain practices by certain people and cultures around the world that claim to what, to me anyway, would be the ability to do magic. It's a good word for it because it's way beyond my understanding.
 
 [00:55:38] James R. Lewis:  
@@ -892,10 +893,10 @@ Santa Clara.
 Santa Clara. Okay, welcome to the show. Go ahead.
 
 [01:06:03] Caller 1:  
-You mean I'm talking to a man?
+You mean I'm talking to him now?
 
 [01:06:04] Art Bell:  
-Yes, absolutely. You're on here.
+Yes, absolutely. You're on the air.
 
 [01:06:07] Caller 1:  
 Oh, I got a question. I want to know something about apparition. This was about, oh, five, six months ago now. I was sitting up in bed watching TV and I fell asleep. And all of a sudden I woke up and along the edge of my bed was a little man about four feet long and he had a brilliant colored red, green clothes and I mean I started I screamed and I turned. He said pick up my phone. I was going to call 911.
@@ -1074,7 +1075,10 @@ This is Talk 102. Think of us as food for the mind.
 From Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [01:19:09] Art Bell:  
-Dreamland in the nighttime from the High Desert. Doctor James R. Lewis is my guest, author of The Encyclopedia of Afterlife Beliefs and Phenomena. We'll get back to him in just a moment. Now, every twentieth frame, Doctor Lewis of the, of The Exorcist. What about that?
+Dreamland in the nighttime from the High Desert. Doctor James R. Lewis is my guest, author of The Encyclopedia of Afterlife Beliefs and Phenomena. We'll get back to him in just a moment.
+
+[01:21:14] Art Bell:  
+Now, every twentieth frame, Doctor Lewis of the, of The Exorcist. What about that?
 
 [01:21:21] James R. Lewis:  
 Well, remember when they used to in movies they would flash up like popcorn or Coke or something for just a fraction of a second that you couldn't see or you couldn't see consciously.
@@ -1121,10 +1125,10 @@ So let's throw that out just for information.
 Where would one look up look up the particulars on that? Is there like a book?
 
 [01:22:56] Caller 4:  
-Well, I'll tell you what. I thought I'm one of the afternoon tabloid shows. Oh, copy or one of those one of those deals. But St. Louis University has a a well-respected Catholic theology seminary there, so I might just go to the, the theology department and ask around.
+Well, I'll tell you what. I thought I'm one of the afternoon tabloid shows. Oh, copy or one of those one of those deals. But St. Louis University has a a well-respected Catholic theology seminary there, so I might just go to the, the theology department and ask around about it.
 
 [01:23:16] Art Bell:  
-Good start. That's that's something. Thank you very much, St. Louis, Missouri.
+Boy, that's a good start. That's that's something. Thank you very much, St. Louis, Missouri.
 
 Art Bell and guest. This is a fax. Dave from Redwood City says, Robert Monroe was definitely on the right track. I've had some of the same experiences. The power of will is awesome, but only if your will is allowed. Rudolf Steiner best explains it. The theory of dimensions, belief systems, and vibrational frequencies is the key to the whole process.
 
@@ -1205,7 +1209,7 @@ And then the, the very next day, I went over to to with this friend of mine over
 It is. It is an interesting line, Doctor. People who see entities or ghosts or spirits are there. Do you find that as you study cases like that, that they say their expectations are met of what that entity ought to look like, or that it was completely outside what they could have even imagined? It's an important question.
 
 [01:27:39] James R. Lewis:  
-Well, I think the answer to that is mixed because I think that seeing so-called ghosts ranges- is not a simple phenomenon because sometimes I think people do simply project and see something that's not there.
+Well, I think the answer to that is mixed because I think that the experience of seeing so-called ghosts ranges- is not a simple phenomenon because sometimes I think people do simply project and see something that's not there.
 
 [01:28:01] Art Bell:  
 You understand the implication of the question. In other words, if they if they see what they expect to see, then obviously the chances they made it up in their own mind are greater.
@@ -1355,7 +1359,7 @@ But it's a nature-worshipping religion, and that's pretty- and pretty much the b
 You're quite welcome.
 
 [01:36:43] Caller 9 (Joanne):  
-And I've heard about the reincarnation, and that's a big part of witchcraft, also.
+And I've heard about the reincarnation, and that's a big part of Wicca, also.
 
 [01:36:52] Unknown Speaker 9:  
 Uh-huh.
@@ -1479,4 +1483,4 @@ Hi, are Doctor Lewis?
 Very quickly, ma'am.
 
 [01:40:57] Caller 13:  
-Yeah, this I'm calling Kiko Cal.
+Yeah, this is, I'm calling from Chico, California.
