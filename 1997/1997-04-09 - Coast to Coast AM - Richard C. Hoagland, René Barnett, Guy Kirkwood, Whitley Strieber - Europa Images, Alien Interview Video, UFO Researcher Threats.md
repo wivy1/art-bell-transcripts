@@ -265,16 +265,16 @@ We'll get your impressions in depth here in in a few moments. Renee doesn't have
 Okay.
 
 [00:17:08] Art Bell:  
-Now, Renee, I had a call tonight from Doctor Lear.
+Now, Renee, I had a call tonight from Doctor Leir.
 
 [00:17:15] René Barnett:  
 Yes.
 
 [00:17:16] Art Bell:  
-Dr. Lear was apparently also invited to come and view the film along with the rest of the group.
+Dr. Leir was apparently also invited to come and view the film along with the rest of the group.
 
 [00:17:25] René Barnett:  
-Actually, no. He just accompanied Alice Levy. We were not expecting Dr. Lear. Oh. To to be with the group.
+Actually, no. He just accompanied Alice Levy. We were not expecting Dr. Leir. Oh. To to be with the group.
 
 [00:17:35] Art Bell:  
 I see.
@@ -286,7 +286,7 @@ And as it turned out, he he did wish to see the video, and I was hoping to be al
 Who saw the video?
 
 [00:17:56] René Barnett:  
-Yeah. And who saw it? And since there had been no prior agreement. Unfortunately, Dr. Lear wasn't able to see it at that time. However, he was invited to get in touch with Rocket Pictures at a later time and possibly arrange to see it.
+Yeah. And who saw it? And since there had been no prior agreement. Unfortunately, Dr. Leir wasn't able to see it at that time. However, he was invited to get in touch with Rocket Pictures at a later time and possibly arrange to see it.
 
 [00:18:12] Art Bell:  
 I see. So he may yet get to view it.
@@ -295,7 +295,7 @@ I see. So he may yet get to view it.
 Absolutely.
 
 [00:18:15] Art Bell:  
-All right. He called me earlier, and he was somewhat upset. He said I was the only one with a solid scientific background, and he thought that the reasons given by Rocket were not sufficient. That you know, first apparently he said there was not a release signed, and and everybody said, well, here we'll fix that. Just take one of these and erase that, and put the name down there, and we'll have a release. And then the fellow from Rocket, he says, according to Dr. Lear, said, " Well, my boss, I can't do this without my boss's permission, and I don't think my boss would be there if I called him, and so he never called him. Is that is that correct to the best of both your recollections?
+All right. He called me earlier, and he was somewhat upset. He said I was the only one with a solid scientific background, and he thought that the reasons given by Rocket were not sufficient. That you know, first apparently he said there was not a release signed, and and everybody said, well, here we'll fix that. Just take one of these and erase that, and put the name down there, and we'll have a release. And then the fellow from Rocket, he says, according to Dr. Leir, said, " Well, my boss, I can't do this without my boss's permission, and I don't think my boss would be there if I called him, and so he never called him. Is that is that correct to the best of both your recollections?
 
 [00:18:59] René Barnett:  
 Well, some to an extent, what had happened was there was a prior agreement as to who would be there, and the releases that were signed were releases for Strange Universe.
@@ -535,25 +535,25 @@ And that implant was studied through the auspices of the National Institute for 
 No scar where something entered.
 
 [00:31:32] Whitley Strieber:  
-No, and no no point of entry visible. And the object showed up on X-ray and was subsequently removed by Doctor Lear. So the the mystery there is the fact that the object existed.
+No, and no no point of entry visible. And the object showed up on X-ray and was subsequently removed by Doctor Leir. So the the mystery there is the fact that the object existed.
 
 [00:31:44] Art Bell:  
-What was I presume you've had conversations with Doctor Lear? Doctor Lear is not somebody I know other than a phone conversation earlier tonight. Maybe you can tell me a little bit about Doctor Lear.
+What was I presume you've had conversations with Doctor Leir? Doctor Leir is not somebody I know other than a phone conversation earlier tonight. Maybe you can tell me a little bit about Doctor Leir.
 
 [00:31:55] Whitley Strieber:  
-Sure, I can characterize Doctor Lear. Go
+Sure, I can characterize Doctor Leir. Go
 
 [00:31:58] Art Bell:  
 Right ahead.
 
 [00:31:58] Whitley Strieber:  
-Roger Leir is a is he's a podiatrist and works, by the way, with other surgeons in this because he's he's not authorized to do surgeries above the ankle and doesn't. He's very religious about that. He is a MuPhi member who, who as a scientist, a amateur became interested in the fact that these witnesses witnesses were often reporting that they had objects in their body. Lear is a very practical, down to earth guy, and his attitude was all right. If people say they have these things in them, let's look and see.
+Roger Leir is a is he's a podiatrist and works, by the way, with other surgeons in this because he's he's not authorized to do surgeries above the ankle and doesn't. He's very religious about that. He is a MuPhi member who, who as a scientist, a amateur became interested in the fact that these witnesses witnesses were often reporting that they had objects in their body. Leir is a very practical, down to earth guy, and his attitude was all right. If people say they have these things in them, let's look and see.
 
 [00:32:31] Art Bell:  
 Sure.
 
 [00:32:32] Whitley Strieber:  
-And he looked and he saw, and by goodness, he started taking them out of people, and got involved with another surgeon who, who I won't name, who doesn't, I don't think, wants to be named, and who works with him. He's one of the Lear is one of the most honest, straightforward people I've ever met. These are a pleasure to to know as a human being and a. a scientist of a kind that we don't have enough of, in the sense that he's really only interested in what's there. He's not he's not terribly interested in theories. He doesn't he doesn't come at things with a set of beliefs. He just comes at them, and if they're there, he reacts to that. If they're not there, then he reacts to that.
+And he looked and he saw, and by goodness, he started taking them out of people, and got involved with another surgeon who, who I won't name, who doesn't, I don't think, wants to be named, and who works with him. He's one of the Leir is one of the most honest, straightforward people I've ever met. These are a pleasure to to know as a human being and a. a scientist of a kind that we don't have enough of, in the sense that he's really only interested in what's there. He's not he's not terribly interested in theories. He doesn't he doesn't come at things with a set of beliefs. He just comes at them, and if they're there, he reacts to that. If they're not there, then he reacts to that.
 
 [00:33:17] Art Bell:  
 Hands on,
@@ -571,13 +571,7 @@ Exactly.
 And I, by the way, I briefly discussed with him the Alien autopsy film, and he said, "You know, Art, I'm one of the few remaining true believers." He thinks the Alien Autopsy film, and he'd be glad to come on the show and talk about it, is absolutely genuine. Well,
 
 [00:33:55] Whitley Strieber:  
-I think you ought
-
-[00:33:55] Art Bell:  
-To
-
-[00:33:55] Whitley Strieber:  
-Have Roger Lier on the show. I think he's fascinating.
+I think you ought to have Roger Leir on the show. I think he's fascinating.
 
 [00:33:58] Art Bell:  
 I I was afraid to get too many people on. I oh no, I mean
