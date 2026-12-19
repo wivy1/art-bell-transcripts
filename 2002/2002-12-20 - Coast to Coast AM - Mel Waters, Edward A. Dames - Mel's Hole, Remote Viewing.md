@@ -2245,7 +2245,13 @@ For a number of reasons, no, and anyway, it's time to just to act on the informa
 East of the Rockies, you're on the air with Major Ed Dames. Hello.
 
 [02:32:48] Caller 6 (Mike):  
-Hi. Hi. Ah, this is Mike in Minneapolis.
+Hi.
+
+[02:32:48] Art Bell:  
+Hi.
+
+[02:32:50] Caller 6 (Mike):  
+Ah, this is Mike in Minneapolis.
 
 [02:32:51] Art Bell:  
 Hello, Mike.
