@@ -3721,7 +3721,10 @@ Yeah, sure.
 Stay right there.
 
 [02:43:12] Art Bell:  
-You know, I really have got to tell you, when you do open lines and you don't screen calls. This is what usually happens. It's just beyond belief that I would get two calls of the nature that I got in the last hour. I mean, think about it a little bit. What are the odds? Words to this are great. Really just about describes every woman on the face of the earth. We'll be right back. Anyway, we were in the middle of a story here.
+You know, I really have got to tell you, when you do open lines and you don't screen calls. This is what usually happens. It's just beyond belief that I would get two calls of the nature that I got in the last hour. I mean, think about it a little bit. What are the odds? Words to this are great. Really just about describes every woman on the face of the earth. We'll be right back.
+
+[02:44:39] Art Bell:  
+Anyway, we were in the middle of a story here.
 
 [02:44:41] Caller 39 (Ray):  
 Yeah. So anyway, at this point, she's screaming now, and I'm saying to myself, "Here we are in this bank, and before we know it, the police are going to come."
