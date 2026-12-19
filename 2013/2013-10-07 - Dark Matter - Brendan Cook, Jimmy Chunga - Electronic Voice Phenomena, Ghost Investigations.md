@@ -1038,7 +1038,7 @@ That's very concerning. Yeah, that's very concerning. That's very clear. I'm not
 [01:25:54] Jimmy Chunga:  
 Really?
 
-You don't hear any accent at all.
+You don't hear any accent at all?
 
 [01:25:57] Art Bell:  
 I don't. Maybe somebody else does. We're about to do it again so people can listen. But this one has no context. It just showed up on the recorder and it's awfully clear. Listen again.
@@ -1851,7 +1851,7 @@ Well, and at one point their altar, because I mean I don't know enough about wit
 I am familiar with people who work in the craft. Okay. All right. So the actual EVP here is, well, "Is anyone here?" Now, who says that?
 
 [02:08:41] Brendan Cook:  
-Well, you're going to hear is me. You're going to hear me say is anyone Brendan Brendan says anyone want to talk to me and then there's going to be this kid and this goes back to what Jimmy was saying about kids not being you know kids.
+Well, you're going to hear is me. You're going to hear me say, "Is anyone here? Anyone want to talk to me?" And then there's going to be this kid and this goes back to what Jimmy was saying about kids not being you know kids.
 
 [02:08:55] Art Bell:  
 Right.
@@ -2229,7 +2229,7 @@ There's no context. There's. This is one of those instances where we left a reco
 Yes.
 
 [02:30:28] Brendan Cook:  
-And pretty much left the building at this point, and you know, you go back on audio a day later and look at the spectrogram, you know, to see.
+And pretty much left the building at this point, and you know, you go back on audio a day later and look at the spectrograph, you know, to see.
 
 [02:30:41] Unknown Speaker 15:  
 Sure.
@@ -2484,7 +2484,7 @@ And also, Art the recorders they record the same frequency that the human ears c
 That's the point. It's how do you explain it?
 
 [02:52:30] Caller 1 (Eddie):  
-How can you not hear?
+How can you not hear it?
 
 [02:52:31] Brendan Cook:  
 Look at like the hundreds of people that have done it, and just say, "Okay, well, I didn't think this existed." And
@@ -2502,18 +2502,16 @@ At this point, you don't even have to get a recorder. I mean, use your smartphon
 Okay. And even use your smartphone. I don't care. Although you probably need more volume to listen. Well, I guess with headphones it would be. Yeah, headphones.
 
 [02:53:02] Caller 1 (Eddie):  
-Yeah, yeah. That's how I've been listening to him, Art, and with the fidelity through Sirius. I mean, it's really uncanny how much you can pick up, especially the first three that you did. It sounded like the EVP, the voice wasn't even taking on the reverb characteristics of the room at all. It sounded like they were in like a dark chamber, and you know the investigator's voice sounded like it was in like a plate or a hall in you know a much smaller room. Which I thought, well, how can that be? And then the later ones, you know, the last 15 or so, you did the voice, the reverberation sounded almost exact
+Yeah, yeah. That's how I've been listening to him, Art, and with the fidelity through Sirius. I mean, it's really uncanny how much you can pick up, especially the first three that you did. It sounded like the EVP, the voice wasn't even taking on the reverb characteristics of the room at all. It sounded like they were in like a dark chamber, and you know the investigator's voice sounded like it was in like a plate or a hall in you know a much smaller room. Which I thought, well, how can that be? And then the later ones, you know, the last 15 or so, you did the voice, the reverberation sounded almost exact to-
 
 [02:53:40] Brendan Cook:  
-To yeah. And I think a lot of that has to do with, I mean, the difference in what we're using, I mean, how we're recording stuff.
+Yeah. And I think a lot of that has to do with, I mean, the difference in what we're using, I mean, how we're recording stuff.
 
 [02:53:48] Jimmy Chunga:  
 The ones that were played later were there were more traditional analog recordings in the later EVPs that you heard. The ones that we played first were some of the newer, more digital ones.
 
-But
-
 [02:54:00] Caller 1 (Eddie):  
-Again, that offers no explanation whatsoever. So, do you guys believe that that you the digital is better than the analog as far as recording EVPs, or have you noticed a difference, especially with the audio artifacts and things, especially with the digital stuff?
+But again, that offers no explanation whatsoever. So, do you guys believe that that you the digital is better than the analog as far as recording EVPs, or have you noticed a difference, especially with the audio artifacts and things, especially with the digital stuff?
 
 [02:54:17] Jimmy Chunga:  
 Let me tell you this: I know people that will drop hundreds of dollars on really top-end digital recorders, and it's been our experience that you know the traditional cassette tapes and lower-end digital recorders tend to work better simply because they don't filter out as much white noise, so it allows us to kind of to differentiate a little bit easier, but again, that doesn't mean that the higher end stuff isn't going to pick things up. We use a very expensive condenser mic, and we get you know lots of data from it. So again, we can't really point to one thing that works better than another. They're just kind of different.
@@ -2585,7 +2583,7 @@ Yes, hello, Art. It's a great honor to speak with you and your guests. I want to
 Okay, you don't have a very good connection. Say that again, please.
 
 [02:58:58] Caller 2:  
-I'm sorry. I'll say it a lot clearer. The acts of life affect the appearance of the dead in every tiny detail. Everything is imprinted upon the soul, often in surprising ways. Most dead appear as innocent children, longing for sensual hoping that the body will be sparked that system.
+I'm sorry. I'll say it a lot clearer. The acts of life affect the appearance of the dead in every tiny detail. Everything is imprinted upon the soul, often in surprising ways. Most dead appear as innocent children, longing for sensual lives and hoping that the body will be sparked that system.
 
 [02:59:18] Art Bell:  
 Wow. Okay. Yeah, that seems to be spot on. Were you gentlemen aware of that?
@@ -2811,7 +2809,7 @@ Hi,
 Dark. Go ahead, sir.
 
 [03:11:39] Caller 8:  
-My question was: me and my wife were wondering if we went to cemetery where our friends have been buried, which they haven't passed away very long, if it would be a good idea to put a recorder out and try to get answers, or should we just let time pass and then go up?
+My question was: me and my wife were wondering if we went to cemetery where our friends have been buried, which they haven't passed away very long, if it would be a good idea to put a recorder out and try to get answers, or should we just let time pass and then go up and do it?
 
 [03:11:56] Art Bell:  
 Well, I've got a question for you. If you got a response, would you want it?
@@ -2925,7 +2923,7 @@ Hi. Would that be me?
 It would.
 
 [03:15:59] Caller 11:  
-Oh, great. Yeah, I just wanted to ask the guys while they were doing recording to these if they've ever felt a presence. The reason why I ask is just occasionally, sometimes I feel a presence around me, and it's kind of like a really eerie feeling. And I've been in places where I know people have passed away before, and one time it was like I was at work and I'm outside, and it was like in the middle of the night, and I had this very eerie feeling, and felt like I had a finger run down my back. But oh yeah, it was a presence.
+Oh, great. Yeah, I just wanted to ask the guys while they were doing recording to DVDs, if they've ever felt a presence. The reason why I ask is just occasionally, sometimes I feel a presence around me, and it's kind of like a really eerie feeling. And I've been in places where I know people have passed away before, and one time it was like I was at work and I'm outside, and it was like in the middle of the night, and I had this very eerie feeling, and felt like I had a finger run down my back. But oh yeah, it was a presence.
 
 [03:16:41] Brendan Cook:  
 Well, and here's the thing, like that's the difference I think between Chunga and I is I am the last person that will feel something. I have felt something twice, and that's pretty much it. I have had something pretty much scratch slash slap me, and then the boy episode that we played tonight. Other than that, I don't feel anything. Something could beat me on the head, and I would not feel a thing. Whereas
