@@ -83,7 +83,7 @@ Check. They just flew over.
 The pilot pointed it out to them, and they just, you know, their jaws dropped.
 
 [00:06:45] Art Bell:  
-I mean, what did he say, ladies and gentlemen? To the left side of the aircraft, now you'll see a flying saucer on the ground in the desert. I mean, what?
+The pilot, I mean, what did he say? "Ladies and gentlemen, to the left side of the aircraft, now you'll see a flying saucer on the ground in the desert." I mean, what?
 
 [00:06:52] Caller 1 (Thomas):  
 Yeah, some like that. That happens all the time, right? And you know, he told the story about it, and what he told them was that he had been flying another couple up to the Grand Canyon area.
@@ -200,7 +200,7 @@ It looks like it may perhaps have skipped on the ground once, as what I.
 Oh! Oh! Very good point. That's exactly what that is.
 
 [00:09:35] Caller 1 (Thomas):  
-It looks like it may have skipped once and then
+It looks like it may have skipped once and then landed.
 
 [00:09:37] Art Bell:  
 There's a burn area there, or a I'd say burn area.
@@ -1977,7 +1977,10 @@ Ron "Mad Max" Fink, hold on, we'll get right back to you. Yeah. Oh, that sounds 
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 1-800-825-5033. From West of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:27:37] Art Bell:  
-It certainly is, and I just tried to send that MPEG to Ron, who'd really get a kick out of it, and my ISP rejected it as spam. It thinks it's spam. You see, it's a robot that is not that intelligent because it's not spam. It happens to be very funny, but the ISP thinks it's spam. Filtering for me, that's what robots can do for you. We'll get back to Ron, Mad Max, Fink in a moment. Stay right there. All right. Well, I'm trying to send it again here, Ron. So maybe I- I don't know. Rejected. It was, you know, it rejected it again. It took the almost whole thing, then said rejected because it thinks it's spam. So there is an example of a stupid program, not or misunderstanding what it's got hold of somehow or another, somewhere along the line, might not be my ISP. It might be, you know, the master ISP or something else along the line. But it's deciding it's spam, which it's not. And so translate that to your business. And in making these decisions, I mean, look at what just happened to me. If you're in a car and you've got a car making decisions for you, have we really advanced far enough to really have that a car being able to make decisions for you?
+It certainly is, and I just tried to send that MPEG to Ron, who'd really get a kick out of it, and my ISP rejected it as spam. It thinks it's spam. You see, it's a robot that is not that intelligent because it's not spam. It happens to be very funny, but the ISP thinks it's spam. Filtering for me, that's what robots can do for you. We'll get back to Ron, Mad Max, Fink in a moment. Stay right there.
+
+[01:28:12] Art Bell:  
+All right. Well, I'm trying to send it again here, Ron. So maybe I- I don't know. Rejected. It was, you know, it rejected it again. It took the almost whole thing, then said rejected because it thinks it's spam. So there is an example of a stupid program, not or misunderstanding what it's got hold of somehow or another, somewhere along the line, might not be my ISP. It might be, you know, the master ISP or something else along the line. But it's deciding it's spam, which it's not. And so translate that to your business. And in making these decisions, I mean, look at what just happened to me. If you're in a car and you've got a car making decisions for you, have we really advanced far enough to really have that a car being able to make decisions for you?
 
 [01:29:03] Ron Fink:  
 Not yet. We're getting there. That's what the purpose of the challenge is for. The concept is that when
@@ -2802,11 +2805,15 @@ And I can understand completely why he was.
 Apparently, you can because you sound concerned. I don't know if I should use the word frightened, not frightened by sentience, short of having the compassion. Oh, hold on, Ron. We'll be right back. Ron "Mad Max" Fink is my guest. We're talking robotics, and oh, we really are. This is fun. We'll get to the phones in the next hour. Good evening. Good morning. I'm Art Bell.
 
 [02:07:42] Ross Mitchell (recording):  
-The official website of Coast to Coast AM is `www.coasttocoastam.com`. Log on now. Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+The official website of Coast to Coast AM is `www.coasttocoastam.com`. Log on now.
+
+[02:09:21] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:10:03] Art Bell:  
 And who would have thought that one conduit to a sentient being would be the ability to dream? That one knocked me off my feet a little bit. Ron "Mad Max" Fink is my guest, and you're about to have an opportunity to ask him questions about any of this. You know, sentience for a robot, and that's a road we still have to do a little traveling on our own here, or the race, or the vehicles he's building, or what he's doing, or his dream. This is pretty wild stuff. Stay right where you are.
 
+[02:10:44] Art Bell:  
 I want to remind this group one more time. All of you now, listen to me very carefully. On the 28th and the 31st of this month. That's right, last day of the year. We get to bring in the new year, as we traditionally have with your predictions. Now, I want to stress this one more time because I want a good hit rate this year. So that means that to make your prediction, you just don't grab it out of the air, yank it out of the air, and make it. I want you to sit in a comfortable, quiet place. Let your mind wander into blank areas and try to pluck a prediction for the year 2004 from it. That's going to be on the mark, and that's really your best bet for doing this and for us to get a good group of hits for next year. So I'm going to be depending on you now, and I really mean that. Take a moment out, just set aside a little time in your life to go through the process and try to imagine a major event that's going to occur next year. We'll be taking those predictions, and I expect nothing but hits. All right, let's rock. First time caller line, you are on the air with Ron "Mad Max" Fink.
 
 [02:12:05] Caller 9:  
@@ -3491,13 +3498,19 @@ Well, you know, you're the kind of guy who's going to be fun to have back on aga
 They're going to have to run the what do you call it? The word just slipped my brain. They're going to gauntlet. Gauntlet. Yeah. They are going to have to run the gauntlet. It will be a challenge.
 
 [02:48:25] Art Bell:  
-And it'll probably be videoed. It'll probably be on the does. Any idea when the Discovery Channel might run such a thing?
+And it'll probably be videoed. It'll probably be on the Discovery. Any idea when the Discovery Channel might run such a thing?
 
 [02:48:33] Ron Fink:  
 Well, we're in Popular Science in the March issue. We're also in the Journal of Automotive Engineering, also in March, and we are in Wired.
 
 [02:48:46] Art Bell:  
-Oh, and in Wired too. You made Wired, huh? Yes, that's hot stuff.
+Oh, and in Wired too. You made Wired, huh?
+
+[02:48:48] Ron Fink:  
+Yes.
+
+[02:48:48] Art Bell:  
+That's hot stuff.
 
 [02:48:49] Ron Fink:  
 And also, we talked about the Racing Federation there, in all three of those venues. And we don't know exactly, but we're in contact with someone at the Nevada Film Commission who said that there's already some movies and documentaries planned to be filmed here in Nevada.

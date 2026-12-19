@@ -248,10 +248,10 @@ I wanted to do a follow-up call. You had a gentleman on last fall that was talki
 That's right.
 
 [00:33:37] Caller 2 (Ralph):  
-Wonder if you could provide a little follow-up information.
+I wonder if you could provide a little follow-up information.
 
 [00:33:40] Art Bell:  
-Actually, right this second, I can't. I don't know what current status is. What else they've dug up, whether they've been back there or anything else. So I would have to go back, and I will do so, to one of the parties. You know, there's a lot of fighting going on about that. A lot of researchers, sir. I may or may not know this, and if you don't, then let everybody know at the same time. A lot of researchers on those caves, those Illinois caves.
+Actually, right this second, I can't. I don't know what the current status is. What else they've dug up, whether they've been back there or anything else. So I would have to go back, and I will do so, to one of the parties. You know, there's a lot of fighting going on about that. A lot of researchers, sir. You may or may not know this, and if you don't, then let everybody know at the same time. A lot of researchers on those caves, those Illinois caves.
 
 [00:34:05] Caller 2 (Ralph):  
 Yes.
@@ -302,7 +302,7 @@ Ah, thank you very much. Well, I've been listening since 1999 before the whole Y
 Yes, sir.
 
 [00:34:53] Caller 3 (Patrick):  
-Never thought I'd be this nervous, though.
+I never thought I'd be this nervous, though.
 
 [00:34:55] Art Bell:  
 Ah, it's not bad. It takes you a few minutes, and then it's just like a phone call, you know.
@@ -575,7 +575,7 @@ Four years. Did you, by any chance, get an opportunity to listen to the program 
 I was able to catch some of it tonight.
 
 [00:52:30] Art Bell:  
-You caught some of it. All right. I thought my guest last night, beyond just any reasonable doubt whatsoever, proved the continued existence of consciousness.
+Oh, you caught some of it. All right. I thought my guest last night, beyond just any reasonable doubt whatsoever, proved the continued existence of consciousness.
 
 [00:52:42] Barbara McBeath:  
 My kind of person.
@@ -656,7 +656,7 @@ I believe that any place that's associated with the dead has activity. But for s
 My- yes, my concept of consciousness surviving physical death is you know the physical body rots away, worms crawl in, worms crawl out, and the consciousness, as was explained by my distinguished guest last night, continues in a stream just as surely as the light from the stars that we see continues in a stream. An elegant explanation of how it all occurs. I thought, and interaction back this way. Yes, indeed, he said. Certainly would be possible for an organized system. It was quite elegant what he had to say about all of this last night. Quite convincing, but somehow you two, it's worried me a lot that these dead entities, consciousnesses, whatever you want to call them, associate with their old rotting or perhaps even a burned physical body. That part I don't like.
 
 [00:59:52] Brendan Cook:  
-You know, there are some religions, Art, and we've brought this up before. They that once you die, for a certain period of time, you stay by your body. They believe that the body might be resurrected, and they're supposed to stay by their body until that happens.
+You know, there are some religions, Art, and we've brought this up before. They believe that once you die, for a certain period of time, you stay by your body. They believe that the body might be resurrected, and they're supposed to stay by their body until that happens.
 
 [01:00:11] Art Bell:  
 Which religions would those be?
@@ -1427,7 +1427,7 @@ That it's some kind of serious sin that we don't know about, more serious than w
 Oh yeah.
 
 [01:54:38] Art Bell:  
-In other words, hell might be repeating something that you did that was wrong? Yes. Who I don't think yeah that would be horrible. It'd be absolutely horrible. Okay. Let's continue. I you know I every show that we do, I want to get. In fact, here's something I have to get in now before it gets too late. A lot of people are going to want to contact you. For obvious reasons, there will be requests. I'm sure for you to come and visit a specific location for obvious reasons. You know, people want to hear from loved ones that are gone. I don't know if it's a good idea or not, but I know you're going to get some of that, and people just will want to converse with you. Many people out there doing their own EVP work, and I know that you try and encourage people to do it themselves, right?
+In other words, hell might be repeating something that you did that was wrong? Yes. Who I don't think yeah that would be horrible. It'd be absolutely horrible. Okay. Let's continue. I you know I every show that we do, I want to get. In fact, here's something I have to get in now before it gets too late. A lot of people are going to want to contact you. For obvious reasons, there will be requests. I'm sure for you to come and visit a specific location for obvious reasons. You know, people want to hear from loved ones that are gone. I don't know if it's a good idea or not, but I know you're going to get some of that, and people just will want to converse with you. Many people out there are doing their own EVP work, and I know that you try and encourage people to do it themselves, right?
 
 [01:55:30] Brendan Cook:  
 Yes, we do.
@@ -1571,7 +1571,7 @@ Well, that one clearly to me says, "S-head, I'm near the light." That's what I h
 Yes, and that's what we've heard. You know, from the many times that we've played it back.
 
 [02:04:07] Art Bell:  
-Yeah. Okay. Well, here, you know, it was I to me it was pretty obvious that it was the bad word, one of the bad seven bad words. Probably can only say at this time of the morning. Actually, you can do that legally, but I don't do it unless it's in a context. And this is clearly in a context. And I'm going to play it again. But I want to ask you how often? Because obviously we don't do this frequently on radio, you know. Allow this kind of language, or could be interpreted to be kind of language. That'll keep me on the edge here to go out over the air. So, how often do you get bad language included in EVPs?
+Yeah. Okay. Well, here, you know, it was I to me it was pretty obvious that it was the bad word, one of the bad seven bad words. Probably you can only say it at this time of the morning. Actually, you can do that legally, but I don't do it unless it's in a context. And this is clearly in a context. And I'm going to play it again. But I want to ask you how often? Because obviously we don't do this frequently on radio, you know. Allow this kind of language, or could be interpreted to be kind of language. That'll keep me on the edge here to go out over the air. So, how often do you get bad language included in EVPs?
 
 [02:04:45] Brendan Cook:  
 Not a whole lot. I mean, we do get it, but maybe fifteen percent of the time. I mean,
@@ -1805,7 +1805,7 @@ Well, you've got to understand that's the net result in a lot of cases. I mean, 
 I think it really comes down. It all comes down to the way you look at it. I mean, if you, like we do, and view them as just people. I mean, they're not demons. They haven't turned evil because they've passed on. You just view them as regular people that don't have a body. It's really not something that bothers you.
 
 [02:23:30] Art Bell:  
-Well, it might not bother you, but it does bother some of us. I mean, these are just regular people minus bodies. Now that's, on the face of it, that sounds pretty good. But you know, it's a big statement when you think about it. These regular people without bodies. That says more than it just says when it rolls off the lips. All right. Anyway, onward number what eighteen.
+Well, it might not bother you, but it does bother some of us. I mean, these are just regular people minus bodies. Now that's, on the face of it, that sounds pretty good. But you know, it's a big statement when you think about it. These are regular people without bodies. That says more than it just says when it rolls off the lips. All right. Anyway, onward number what eighteen.
 
 [02:23:53] Barbara McBeath:  
 This one, we were at a bar. It's an old establishment. It's been, I think, at one time it was a general store. It's now a biker bar, and they've the workers that work in there. They've had experiences there, and you'll hear Jenny say, "That's weird," and this EVP will say, "So is the bar."
@@ -1979,7 +1979,13 @@ Unless that spirit, that ghost, is has very strong energy themselves. They may h
 All right, hold on. We'll be right back. This coast, we're going to go to the phones here in a moment.
 
 [02:33:38] Art Bell:  
-Coming to you this night from this side and that This is really interesting. Welcome back, you two. I got a whole slew of messages here. You know, number twenty, the one you thought was saying "bat face."
+Coming to you this night from this side and that side.
+
+[02:33:55] Art Bell:  
+This is really interesting.
+
+[02:34:09] Art Bell:  
+Welcome back, you two. I got a whole slew of messages here. You know, number twenty, the one you thought was saying "bat face."
 
 [02:34:17] Barbara McBeath:  
 Yes.
@@ -2288,7 +2294,10 @@ You're in Utah. Have you ever tried going into California, into the gold camp co
 We have so many places that we want to go.
 
 [02:45:56] Caller 11:  
-I would think that if you're in Utah, that would be a place that would be fairly accessible. Not too far away from you. In the foothills of California, where a lot of the gold camps were, there were a lot of tragedies, and oh, I know the cemeteries there are quite old.
+I would think that if you're in Utah, that would be a place that would be fairly accessible. Not too far away from you. In the foothills of California, where a lot of the gold camps were, there were a lot of tragedies.
+
+[02:46:06] Barbara McBeath:  
+Oh, I know. A lot of the cemeteries there are quite old.
 
 [02:46:09] Barbara McBeath:  
 Yes, we have areas like that around here where we're at also, but there are so many locations that we would love to get to.
@@ -2357,7 +2366,7 @@ Well, you were in the middle of one of your voices, and the tape recorder went o
 You mean it? You mean it just clicked off?
 
 [02:47:53] Caller 12:  
-It clicked off because it was the end of the tape.
+It clicked off because it was at the end of the tape.
 
 [02:47:54] Art Bell:  
 Yeah, there's gonna be a lot of people who are not gonna sleep fully soundly tonight.
