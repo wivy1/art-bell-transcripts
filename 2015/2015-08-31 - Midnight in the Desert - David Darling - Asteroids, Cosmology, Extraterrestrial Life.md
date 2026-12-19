@@ -37,7 +37,7 @@ And I forgot to mention to everybody that you are not around the corner because 
 I am. I am, and it's just gone 5 a.m. here, so I've got the strong coffee on, and yeah, west coast of Scotland is where I'm based. The east coast of Scotland, rather.
 
 [00:10:37] Art Bell:  
-I think I mentioned to you prior to the show. I've been around the world about three or four times now, and never set foot in Scotland. I've flown over it, but never have set foot. And it's a place I want to go. It's bucket list thing.
+I think I mentioned to you prior to the show. I've been around the world about three or four times now, and never set foot in Scotland. I've flown over it, but never have set foot. And it's a place I want to go. It's a bucket list thing.
 
 [00:10:51] David Darling:  
 Oh, you should come. It's great. Yeah, beautiful scenery and great people. Yeah.
@@ -205,7 +205,7 @@ Well, the reason I say this, doctor, is because not only would people have that 
 If I was the ruler of the world, I would release the information. I would let people know exactly what was happening, so they could make. And yes, you're right. It would cause panic, obviously, but I think it's. I prefer people to know what's happening anyway, so they can then make their own decisions about it. And there may be some rational decisions you can make. It may be even an object of that size isn't necessarily going to wipe out all life or even human life if we made some sensible precautions. Certainly, with several years to go, you could make, for example, large underground bunkers into which you could probably send thousands, tens of thousands, possibly hundreds of thousands of people, so that the race might survive after it's safe to go back to the surface. Those sort of preparations would be difficult to make in the dark. So my own preference would be to release the information. And in fact, I think that's probably what would happen. I think people would get wind of it, and I think pretty soon everybody would know about it. There would be panic. Obviously, there'd be a lot of discussion as well. There would be people who say, "Wait a minute, I'm not sure I'm prepared to believe this. Let's make sure. Let's check." You know, because these are difficult things. We wouldn't know. We wouldn't know that far out that it was actually on a collision course. All we could say is that it's going to come fairly close.
 
 [00:32:08] Art Bell:  
-All right, great. I've got a message from Chelsea through the wormhole. That's a sort of a computerized thing. People can send me messages, and she says, "I've always thought-" She's obviously seen the movie. "Always thought if you broke up an asteroid or a comet, even if the remaining pieces were headed for Earth, they'd be small enough to burn up harmlessly in the atmosphere." Is that right?
+All right, all right. I've got a message from Chelsea through the wormhole. That's a sort of a computerized thing. People can send me messages, and she says, "I've always thought-" She's obviously seen the movie. "Always thought if you broke up an asteroid or a comet, even if the remaining pieces were headed for Earth, they'd be small enough to burn up harmlessly in the atmosphere." Is that right?
 
 [00:32:33] David Darling:  
 Well, the small pieces would. Anything smaller than about say a hundred feet across probably would. That's what happened with the Russian asteroid or meteor, if you like. It's what happened in was it 1908 with the Tunguska event. That was another big, an even bigger object actually that exploded over Siberia.
@@ -286,7 +286,7 @@ No, it doesn't surprise me at all. I think people are romantic by nature. They s
 Well, I assume they are vetted psychologically, and that is sort of a subject of its own. Could you be considered stable once you know the facts of what you're going to if you make it to Mars? If you make it to Mars, how could you be psychologically stable and say, "Okay, send me"?
 
 [00:45:49] David Darling:  
-It depends what we're talking about. It depends if we're talking about these where the public can sign up for it. I think this was the was it the Mars 100 mission? I can't remember what it was.
+It depends what we're talking about. It depends if we're talking about these where the public can sign up for it. I think this was the was it the Mars 100 mission? I can't remember what it was called.
 
 [00:46:01] Art Bell:  
 Yeah, something like that.
@@ -336,7 +336,7 @@ So the type of things that would indicate a technological civilization. So if we
 Okay, let's talk for a moment about intelligent life, Doctor. Isn't it possible that intelligent life could evolve in an utterly different way than we have evolved, and they don't have radio transmitters. They don't have iPhone sixes or any of that stuff because they don't need it because they've evolved in some utterly alien way.
 
 [00:52:42] David Darling:  
-Yes, yes, it's the short answer to that. And if you think of the progress that even if you look at a species like ourselves, the human race, how far we've come in the past century or so.
+Yes, yes, that's the short answer to that. And if you think of the progress that even if you look at a species like ourselves, the human race, how far we've come in the past century or so.
 
 [00:52:56] Art Bell:  
 Amazing.
@@ -536,7 +536,7 @@ Off the grid. I'm living on the Sea of Cortez, south of San Felipe.
 Okay.
 
 [01:17:50] Caller 3 (Art):  
-And boy, is it hot down here. Let me tell you. Anyway, I've been listening to you, Art, since I was studying mechanical engineering at the University of Utah, and one of the old buildings they tore down now, overnight pulling overnighters to get ready for exams and that and thermodynamics and whatever, and so I've studied mathematics to pretty high degree and I have a mathematical probability study that I derived using Carl Sagan's figures out of Cosmos, absolutely proving that evolution is mathematically impossible.
+And boy, is it hot down here. Let me tell you. Anyway, I've been listening to you, Art, since I was studying mechanical engineering at the University of Utah, and one of the old buildings they tore down now, overnight pulling overnighters to get ready for exams and that and thermodynamics and whatever, and so I've studied mathematics to a pretty high degree and I have a mathematical probability study that I've derived using Carl Sagan's figures out of Cosmos, absolutely proving that evolution is mathematically impossible.
 
 [01:18:30] Art Bell:  
 Really?
@@ -695,7 +695,7 @@ I'm not. Yeah, I guess fast radio bursts. I'm not so familiar with that. Is this
 No, there. I believe they're shortwave radio communications. Just about 20 seconds of some sort of audio at a time. And they've been heard since 2001. At least that's the records I can find at the moment. And the last one happened last year in 20- May of 2014.
 
 [01:28:42] Art Bell:  
-Okay, well I monitor short waves here myself very carefully. I'm a ham operator, and I haven't seen any news about what you're talking about in the short wave bands. Would you be so kind as to send me something on this? Do you have anything written?
+Okay, well I monitor short waves, sir, myself very carefully. I'm a ham operator, and I haven't seen any news about what you're talking about in the short wave bands. Would you be so kind as to send me something on this? Do you have anything written?
 
 [01:29:00] Caller 5 (Timothy):  
 I found newspaper articles, Art about it, and I can send it to you over Twitter over your Twitter feed.
@@ -776,7 +776,7 @@ Okay, well that's quite a step for you to take. Now, if you're willing to take t
 I don't think the two are necessarily related. It doesn't mean that the one discounts the other or proves it in any way. I think you can conceive of this idea of consciousness being out there without there being a God. And by the way, if you ask somebody or ask me whether I believe in God or not. The first thing I'm going to say is, "What do you mean by God?" And then I might be able to give you an answer. If you mean something that is supernatural and existed before the universe, then that is one thing. If you say, "Okay, it's some sort of intelligence behind the universe," then that would be another thing. You could imagine a highly advanced alien intelligence could be almost have godlike powers. So, if you're going to ask about that, then you need to define exactly what you mean by God-a Christian God, an Eastern God, some kind of other God, you know. And I'm open-minded about that.
 
 [01:36:35] Art Bell:  
-Any kind of God.
+Any kind of- any kind of God.
 
 [01:36:38] David Darling:  
 I'm open-minded about it. I guess I have. I would regard myself as a spiritual person in the sense that I think there are things beyond science, and I can buy into the idea of a benign intelligence behind the universe, but I don't have a strong commitment to it. I don't have a strong feel. I certainly don't follow any particular orthodox religions, but I'm open to the idea that there is a being behind the universe.
@@ -1279,8 +1279,11 @@ Yeah, yeah, we were the left behind. We were the leftovers.
 [02:11:47] Art Bell:  
 Okay.
 
-[02:11:48] Caller 15 (Michael):  
-Why not? What do you think about something like that?
+[02:11:48] Art Bell:  
+Why not?
+
+[02:11:50] Caller 15 (Michael):  
+What do you think about something like that?
 
 [02:11:51] David Darling:  
 Oh, I think it's an interesting idea. It's it would make a great story. Nothing wrong with it in principle. I mean, humans started to evolve millions of years ago. There was certainly time for us to have several civilization peaks in the past, and to have evolved space travel. There was actually time for it. The question is, where's the evidence that it actually happened? So, nothing wrong with the idea in principle. It's just, you know, tell me why I should believe in it. But if we do find life, you know, relics of advanced life in the solar system, whether they are our ancestors or not, who knows? I don't see the evidence that there was that actually happening. That would be my point.
