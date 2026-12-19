@@ -1492,7 +1492,7 @@ Well, see, your perspective is a more evolved understanding of the phenomenon. B
 I agree, and but I think that if you interject the "I" instead of an understanding that it's more of a soul state that they don't have to worry about. Oh, yeah.
 
 [02:38:53] Art Bell:  
-You got to understand, caller, that we've got to use language that addresses the average person. They're sitting out there scared out of their wits about this, and so we're trying to speak their language. I
+All right, but you've got to understand, caller, that we've got to use language that addresses the average person. They're sitting out there scared out of their wits about this, and so we're trying to speak their language. I
 
 [02:39:03] Caller 5 (Peter):  
 Understand. Just one other thing too about: Have you ever done anything about OBE? And I'm using your words, artwork.

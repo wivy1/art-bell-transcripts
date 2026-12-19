@@ -133,19 +133,28 @@ So that pain, that pain is part of what we are here to experience.
 [00:16:14] Malachi Martin:  
 That's right. If I have pain, if I have a toothache, if I have a breech birth with a child, if I lose a child, if I have arthritis, if I get a disease, if it can be and should be used to merge with the sufferings, the meritorious sufferings of Jesus Christ. That's the basic Christian doctrine. For those who are not Christian, I know it's not much consolation, but it still operates on their in their case.
 
-[00:16:40] Art Bell:  
+[00:16:37] Art Bell:  
 Well, I'm afraid it makes sense. Doctors, stand by. We're at the bottom of the hour, and we'll be right back. This is going to be an interesting evening. I'm Art Bell.
 
-[00:16:50] Malachi Martin:  
-Of the transsexuality or the transsexual operations, they are not. In no way can you say that that signifies ipso facto possession at all. That's an illusion.
+[00:16:47] Art Bell:  
+This is a really good question. We talked about possessions, and we talked about exorcism on the last program.
 
-[00:17:04] Art Bell:  
-With regard to transsexuality, homosexuality.
-
-[00:17:07] Malachi Martin:  
+[00:16:53] Malachi Martin:  
 Yes.
 
-[00:17:09] Art Bell:  
+[00:16:54] Art Bell:  
+Are transsexuals possessed?
+
+[00:16:58] Malachi Martin:  
+No, not of themselves. Not because of their transsexuality or the transsexual operations. They are not. In no way can you say that that signifies ipso facto possession at all. That's an illusion.
+
+[00:17:12] Art Bell:  
+With regard to transsexuality, homosexuality.
+
+[00:17:13] Malachi Martin:  
+Yes.
+
+[00:17:14] Art Bell:  
 What advice do you give if somebody comes to you and Father, I'm a, I'm a homosexual. I'm struggling with myself. I don't like what I am and what I'm doing, but I'm driven and I can't stop. How do you advise? What do you say?
 
 [00:17:29] Malachi Martin:  

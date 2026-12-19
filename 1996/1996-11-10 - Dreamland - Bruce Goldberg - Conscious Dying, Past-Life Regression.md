@@ -1202,10 +1202,10 @@ Right. And you might also want to lighten up the the the numbing of the arms and
 What I think that maybe there is something I don't know evil or wrong about it because because one time I was I was paralyzed in a in darkness to start coming in.
 
 [01:10:16] Bruce Goldberg:  
-Well, again, see now when you when you do this yourself and if you're not protecting yourself with a white light, that's a problem. I always recommend always, and all my tapes have white light protection. If you use, for example, the superconscious mind tap and then follow with the out of body experience, both of them have white light
+Well, again, see now when you when you do this yourself and if you're not protecting yourself with a white light, that's a problem. I always recommend always, and all my tapes have white light protection. If you use, for example, the superconscious mind tap and then follow with the out of body experience, both of them have white light protection.
 
 [01:10:30] Art Bell:  
-Problem that that implies danger.
+Well, you said a problem. That that implies danger.
 
 [01:10:33] Bruce Goldberg:  
 No, it doesn't. Even if a person, for example, remember his higher self is always with him. If, for example, there was a negative entity, let's call it a demonic, a demonic entity is equivalent to us. It would be like a guy going in with a tank to a country that lives in bamboo hut. Demonic entity could wipe you up and have you for breakfast in a New York minute. Okay, but the reason why it doesn't is because your higher self is always there with its white light brilliance protecting you. That's why I say it's never dangerous.
